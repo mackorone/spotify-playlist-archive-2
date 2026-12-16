@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6i7txhF59QA.md) - [plain]
 
 > 신나는 트로트 멜로디를 즐겨보세요! \(커버: Park Ji Hyeon \(박지현\)\) Enjoy the joyful sound of Korean trot!
 
-[Spotify](https://open.spotify.com/user/spotify) - 30,217 likes - 156 songs - 9 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 30,218 likes - 156 songs - 9 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [이 밤의 부르스](https://open.spotify.com/track/47FVxwms1m8EgiDIBultN7) | [Park Ji Hyeon](https://open.spotify.com/artist/2CFHyUZhzBjMd5w0CPzP1Q) | [이 밤의 부르스](https://open.spotify.com/album/55Zdslqng0sbjyGtH64M2v) | 3:38 |
+| 1 | [Blues In The Night](https://open.spotify.com/track/47FVxwms1m8EgiDIBultN7) | [Park Ji Hyeon](https://open.spotify.com/artist/2CFHyUZhzBjMd5w0CPzP1Q) | [Blues In The Night](https://open.spotify.com/album/55Zdslqng0sbjyGtH64M2v) | 3:38 |
 | 2 | [ToTo](https://open.spotify.com/track/0sRcVXli6eqbPASpVXTWB2) | [Lim Young Woong](https://open.spotify.com/artist/75MOYjGEyyH5U4ZFHOPvxR) | [IM HERO 10](https://open.spotify.com/album/2TUvT4qiM53MI8ErBpiG3D) | 3:08 |
 | 3 | [Love's Battery](https://open.spotify.com/track/3ODnfFXZP7hLp2fn2KpGGG) | [HONG JIN YOUNG](https://open.spotify.com/artist/5LwiBgLTllBUiqQGNiQ7jY) | [Love's Battery](https://open.spotify.com/album/03IVWQyi8lzS4t2WQKu5iI) | 3:26 |
 | 4 | [Bomb Bomb Bomb](https://open.spotify.com/track/2rnmV5epJdodKpmFVJmbDL) | [MYTRO](https://open.spotify.com/artist/03hzPQyRS7Rd6v6oGnYTzZ) | [LOVESTRUCK SISTERS Episode 5](https://open.spotify.com/album/5bH5jDdREPIt5uxyGx955M) | 3:27 |

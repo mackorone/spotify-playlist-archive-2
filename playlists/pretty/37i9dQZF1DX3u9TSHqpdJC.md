@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3u9TSHqpdJC.md) - [plain]
 
 > The best 75 tracks from Fresh Finds Pop in 2026 chosen by pop editors\. Cover: Julia Campbell\. Artwork by Paola Saliby
 
-[Spotify](https://open.spotify.com/user/spotify) - 247,615 likes - 75 songs - 3 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 247,654 likes - 75 songs - 3 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3u9TSHqpdJC.md) - [plain]
 | 18 | [BUTTERF\-LIES](https://open.spotify.com/track/1noA2W44E4YqekIJwudFO2) | [Mira Housey](https://open.spotify.com/artist/5xb6Nx1wcbMsvyQjN1jKmg) | [BUTTERF\-LIES](https://open.spotify.com/album/4bpXUnxUEyqVyQHGPVIgGI) | 2:08 |
 | 19 | [Serendipity](https://open.spotify.com/track/3NiKbi4pbAq7BIv5SGTC5d) | [Mel Raeburn](https://open.spotify.com/artist/1CWlz48famjsJ93jCyxgNj) | [Serendipity](https://open.spotify.com/album/3MBvaSHJ6OjxcIo39Bz5Qo) | 3:22 |
 | 20 | [Piece of Your Love](https://open.spotify.com/track/51vU8qy0LN1SD8wf1U6WLp) | [GRESLEY](https://open.spotify.com/artist/3jH7tPNd2gFLXAekbpUCOf) | [Songs I Wrote Since She Left](https://open.spotify.com/album/3aNf0dE1084J6qV0NvLbQP) | 3:25 |
-| 21 | [Run Rabbit](https://open.spotify.com/track/1R3Gy6oW42C8atZHSy8om4) | [Mollie Elizabeth](https://open.spotify.com/artist/7a5GcLbKGNuyqIfl6mw99Z) | [Run Rabbit](https://open.spotify.com/album/4AFXEVdwVYAX7IcDjGF0bO) | 3:09 |
+| 21 | [Rabbit Run \(Run Rabbit\)](https://open.spotify.com/track/1R3Gy6oW42C8atZHSy8om4) | [Mollie Elizabeth](https://open.spotify.com/artist/7a5GcLbKGNuyqIfl6mw99Z) | [Rabbit Run \(Run Rabbit\)](https://open.spotify.com/album/4AFXEVdwVYAX7IcDjGF0bO) | 3:09 |
 | 22 | [Magic](https://open.spotify.com/track/2dD0TQWTHOA7CArgLCFM60) | [D'Leesa](https://open.spotify.com/artist/0G1rpAGzZYHuIf8X0VFF2a) | [Magic](https://open.spotify.com/album/3TWDRBwvDaMP4sQcPNrJQ7) | 3:33 |
 | 23 | [made for love](https://open.spotify.com/track/0wcH106ZfD71Vw2riAZnGv) | [Quiet Houses](https://open.spotify.com/artist/6oeIyvCenamQzsTMYnuZTC) | [we're all in love](https://open.spotify.com/album/2SpcNHbHyQAgcdQ2UzS0bF) | 3:56 |
 | 24 | [famous ☆](https://open.spotify.com/track/0ZWqKdFeC1PBNa80CcDBzu) | [YiiiNKA](https://open.spotify.com/artist/1RtPlRQt00Wh0AXsaLFgZ2) | [famous ☆](https://open.spotify.com/album/3SdPb7fFOqsJjVsdCOy1nN) | 2:21 |

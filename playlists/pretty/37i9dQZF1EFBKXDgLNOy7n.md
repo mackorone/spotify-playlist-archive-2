@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBKXDgLNOy7n.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/1uu0bFedEiZmJYPoqdB6uH">Shane MacGowan</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 67 likes - 104 songs - 5 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 69 likes - 104 songs - 5 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBKXDgLNOy7n.md) - [plain]
 | 3 | [Sally MacLennane](https://open.spotify.com/track/2779hybiMKwid1gcrFVMzH) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Rum Sodomy & The Lash \(Expanded Edition\)](https://open.spotify.com/album/2wRH4pcI8TIQFCK1MeByWO) | 2:45 |
 | 4 | [For the Dancing and the Dreaming](https://open.spotify.com/track/6tQa9SU9Bzs5y5zfctqOki) | [John Powell](https://open.spotify.com/artist/3EAHF3jdnHHdko5DBrhRUP), [Jon Thor Birgisson](https://open.spotify.com/artist/22ayr50bQdbc22zdAQnzLp), [Gerard Butler](https://open.spotify.com/artist/7H25O93TTUoaZ0ZaFk318U), [Craig Ferguson](https://open.spotify.com/artist/2PR2ENQmCqZieMHOA0XwCE), [Mary Jane Wells](https://open.spotify.com/artist/6ROxoxnCSQMA6WBNLtaGB1) | [How to Train Your Dragon 2 \(Music from the Motion Picture\)](https://open.spotify.com/album/1VYM3uIZXGJGa7T8jGHG5z) | 3:06 |
 | 5 | [A Rainy Night in Soho](https://open.spotify.com/track/6Phlvy4vI8cIrM0puZLgSt) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Rum Sodomy & The Lash \(Expanded Edition\)](https://open.spotify.com/album/2wRH4pcI8TIQFCK1MeByWO) | 4:43 |
-| 6 | [The Irish Rover](https://open.spotify.com/track/2hnuDgn9udvpDIbW2h3oJE) | [The Dubliners](https://open.spotify.com/artist/72RvmgEg2omdlMV9aExO6a) | [40 Years](https://open.spotify.com/album/2Tuo3kdSBjECGxu5Wowftu) | 4:10 |
+| 6 | [The Irish Rover](https://open.spotify.com/track/3xKTJ2IrMKR4zbcFj1Pk5m) | [The Dubliners](https://open.spotify.com/artist/72RvmgEg2omdlMV9aExO6a), [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [St\. Patrick's Day Fest](https://open.spotify.com/album/1OUfOF8lG88MgHi072gpl2) | 4:03 |
 | 7 | [A Pair of Brown Eyes](https://open.spotify.com/track/32soEc9h0wDy1BEjV5egeh) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Rum Sodomy & The Lash \(Expanded Edition\)](https://open.spotify.com/album/2wRH4pcI8TIQFCK1MeByWO) | 5:01 |
 | 8 | [If I Should Fall from Grace with God](https://open.spotify.com/track/1Z5rTFsClLFgsIGuZ7Ymt2) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [If I Should Fall from Grace with God \(Expanded Edition\)](https://open.spotify.com/album/4V92Puney9WxGPecKtLG4L) | 2:20 |
 | 9 | [Whiskey in the Jar](https://open.spotify.com/track/1rJCuds0vDMAjF5RdZU7bq) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH), [The Dubliners](https://open.spotify.com/artist/72RvmgEg2omdlMV9aExO6a) | [Hell's Ditch \(Expanded Edition\)](https://open.spotify.com/album/6vWXyEHqnvo4C5xniFTmR8) | 2:41 |
@@ -113,4 +113,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBKXDgLNOy7n.md) - [plain]
 | 103 | [Jukebox](https://open.spotify.com/track/0NDw8k6zPWHrwnt44UiqpP) | [The Popes](https://open.spotify.com/artist/6UXBk0CSeNtXrU0Wdk02uR) | [Holloway Boulevard](https://open.spotify.com/album/2BmBfwSRZDR0lASzmmgd29) | 3:04 |
 | 104 | [The Recruiting Sergeant](https://open.spotify.com/track/7HFnL3qiZEXSPfsyAQOkiL) | [ReGael](https://open.spotify.com/artist/5ASDQpBDLlyOOVBIb7GrWe) | [Coastlines](https://open.spotify.com/album/7sOkvlVTIH003fO40bdB6z) | 2:23 |
 
-Snapshot ID: `AckX0gAAAABAdfmjv1SVkkKlFdPVWuNY`
+Snapshot ID: `AckbzgAAAAC68beDjMb3wT/eHBbOahPI`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUBCiFp3lAyi.md) - [plain]
 
 > Your personalized GTA radio station\. Explore <a href="spotify:webview:editorial\-gta\-vi">Grand Theft Auto VI</a> and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 770,053 likes - 100 songs - 6 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 770,205 likes - 100 songs - 6 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

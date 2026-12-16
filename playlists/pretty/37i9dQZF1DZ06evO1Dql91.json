@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 3142,
+  "num_followers": 3144,
   "original_name": "This Is Infinity Song",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax3gAAAAAABLzhHCAixZfYoRhX8c/bEz",
+  "snapshot_id": "ax8xgAAAAABjN9Fxf5IfnZPNWdUJWy39",
   "tracks": [
     {
       "added_at": null,
@@ -680,9 +680,9 @@
           "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
         }
       ],
-      "duration_ms": 250509,
-      "name": "Becoming",
-      "url": "https://open.spotify.com/track/1gxw2HNkbC48PXDQ4VRHMz"
+      "duration_ms": 244551,
+      "name": "Outside Myself",
+      "url": "https://open.spotify.com/track/1a9AguakS4flm9g2UYavhm"
     },
     {
       "added_at": null,
@@ -712,9 +712,9 @@
           "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
         }
       ],
-      "duration_ms": 244551,
-      "name": "Outside Myself",
-      "url": "https://open.spotify.com/track/1a9AguakS4flm9g2UYavhm"
+      "duration_ms": 250509,
+      "name": "Becoming",
+      "url": "https://open.spotify.com/track/1gxw2HNkbC48PXDQ4VRHMz"
     },
     {
       "added_at": null,

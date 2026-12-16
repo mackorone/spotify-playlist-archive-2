@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-02",
-  "description": " Artistas para descubrir \ud83d\udcf8 Trouve Feraud",
+  "description": " Artistas para descubrir ",
   "name": "RADAR Argentina",
   "tracks": [
     {
@@ -1383,6 +1383,28 @@
     },
     {
       "album": {
+        "name": "Contestador",
+        "url": "https://open.spotify.com/album/4fvP3q0tQyZUfySPPEjaP3"
+      },
+      "artists": [
+        {
+          "name": "GERO",
+          "url": "https://open.spotify.com/artist/0yJdH7HHacvB0UopMceKZl"
+        },
+        {
+          "name": "Facundo Casta\u00f1o Montoya",
+          "url": "https://open.spotify.com/artist/4dXtpo9qIdpfR8renHkzqW"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160538,
+      "name": "Contestador",
+      "url": "https://open.spotify.com/track/6E6YsDbJ8GIb5eUKydPEhQ"
+    },
+    {
+      "album": {
         "name": "Corte Caco",
         "url": "https://open.spotify.com/album/3jRcPC8PeHaKhVbffJPggb"
       },
@@ -1608,7 +1630,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 167754,
       "name": "Diablo Que Soy",
       "url": "https://open.spotify.com/track/34spvmbaocIBAynTOD4h4y"
@@ -3632,7 +3654,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 205819,
       "name": "Lo mejor",
       "url": "https://open.spotify.com/track/7FcL1jwNdxTTqpGOzfxYGC"
@@ -3712,7 +3734,7 @@
       ],
       "date_added": "2026-05-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 197260,
       "name": "LOS COLONOS",
       "url": "https://open.spotify.com/track/7MktbGIccRK3UxTfzcLN2l"
@@ -3930,6 +3952,24 @@
       "duration_ms": 229943,
       "name": "Mar\u00eda",
       "url": "https://open.spotify.com/track/5B3NOiIZkfykH0dk5YekiM"
+    },
+    {
+      "album": {
+        "name": "MA\u00d1ANA - RADAR Jam // Festival RADAR 2026, Buenos Aires",
+        "url": "https://open.spotify.com/album/7iXkYBHXuBphbp4RHXQbiY"
+      },
+      "artists": [
+        {
+          "name": "trouve feraud",
+          "url": "https://open.spotify.com/artist/5wYoljDrAYqKBnbncgw27o"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171419,
+      "name": "MA\u00d1ANA - RADAR Jam // Festival RADAR 2026, Buenos Aires",
+      "url": "https://open.spotify.com/track/6k2XlyQKx3erFxldL8kmAK"
     },
     {
       "album": {
@@ -5029,6 +5069,24 @@
     },
     {
       "album": {
+        "name": "Nota de Voz - RADAR Jam // Festival RADAR 2026, Buenos Aires",
+        "url": "https://open.spotify.com/album/1nNJk7F5GZohvwy163G7bq"
+      },
+      "artists": [
+        {
+          "name": "esperanzah.",
+          "url": "https://open.spotify.com/artist/1vRM1MjuevPK5oTTYOoZS6"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175786,
+      "name": "Nota de Voz - RADAR Jam // Festival RADAR 2026, Buenos Aires",
+      "url": "https://open.spotify.com/track/2EO1eQQV9oXLajTBTDeFLM"
+    },
+    {
+      "album": {
         "name": "P\u00e1nico y Distorsi\u00f3n",
         "url": "https://open.spotify.com/album/7hhroFtSzsFx9L9ALmKESc"
       },
@@ -5194,6 +5252,24 @@
       "duration_ms": 268474,
       "name": "Opio",
       "url": "https://open.spotify.com/track/6wFGtHWcSHSAgV4da6APS8"
+    },
+    {
+      "album": {
+        "name": "OTRA NOCHE MAS (RADAR Jam // Festival RADAR 2026, Buenos Aires)",
+        "url": "https://open.spotify.com/album/1aiddvxTjcAi6eLI188xTq"
+      },
+      "artists": [
+        {
+          "name": "TOBIKA",
+          "url": "https://open.spotify.com/artist/2aJA34lnMLsr3deynZN9I5"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186441,
+      "name": "OTRA NOCHE MAS - RADAR Jam // Festival RADAR 2026, Buenos Aires",
+      "url": "https://open.spotify.com/track/6TLPf0NJofsGWGeezmBqoO"
     },
     {
       "album": {
@@ -6672,6 +6748,24 @@
       "duration_ms": 184700,
       "name": "TODA LA VIDA",
       "url": "https://open.spotify.com/track/7fRUzowe7mqS8QkHzTMcJZ"
+    },
+    {
+      "album": {
+        "name": "TODA LA VIDA - RADAR Jam // Festival RADAR 2026, Buenos Aires",
+        "url": "https://open.spotify.com/album/5KrrcrdXqJMWoOFy6TWTFC"
+      },
+      "artists": [
+        {
+          "name": "BALTA",
+          "url": "https://open.spotify.com/artist/0fK15xltvfnzQHY9dde4qZ"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 305776,
+      "name": "TODA LA VIDA - RADAR Jam // Festival RADAR 2026, Buenos Aires",
+      "url": "https://open.spotify.com/track/3OeJ3mrvOW90dFzkFYBkQy"
     },
     {
       "album": {

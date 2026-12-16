@@ -1,15 +1,31 @@
 {
   "description": "Celebra las fiestas en compa\u00f1\u00eda de la selecci\u00f3n musical de Vero y B\u00e1rbara \ud83c\udf84\ud83c\udf85\ud83c\udffb",
-  "num_followers": 116820,
+  "num_followers": 116807,
   "original_name": "Una Navidad con Las Damitas Histeria ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANDcOhptzRdV0YFSMb8OtZyhoTOG",
+  "snapshot_id": "AAAAAPhu/o7AuopjkYEw1ff5N+N6roX7",
   "tracks": [
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
+      "album": {
+        "name": "Las Damitas Histeria",
+        "url": "https://open.spotify.com/album/0ob7mZuMUpwT0tMHMLXfoc"
+      },
+      "artists": [
+        {
+          "name": "Las Damitas Histeria",
+          "url": "https://open.spotify.com/show/0ob7mZuMUpwT0tMHMLXfoc"
+        }
+      ],
+      "duration_ms": 4317313,
+      "name": "T4 E35 - Cosas que odio de la Navidad",
+      "url": "https://open.spotify.com/episode/4iDVKZlwBFKClcKbxcGML5"
+    },
+    {
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Christmas Time Is Here b/w Christmas Time Is Here (Version Mary)",
         "url": "https://open.spotify.com/album/5ChEH0yrY32PuizMC4qnSv"
@@ -25,7 +41,7 @@
       "url": "https://open.spotify.com/track/3hpvCB2XjiN6RVedOQ2437"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Have Yourself a Merry Little Christmas",
         "url": "https://open.spotify.com/album/5P6ipsN2cYH8Bp2DokqkHf"
@@ -41,7 +57,7 @@
       "url": "https://open.spotify.com/track/6KktzUnQSJZC3iZSwj812R"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Christmas Saves The Year",
         "url": "https://open.spotify.com/album/5bh5kgZddiyd5ObXOP9Exu"
@@ -57,7 +73,7 @@
       "url": "https://open.spotify.com/track/6ZTFZm4IEFnMSDfO6mVgMY"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "La Mejor M\u00fasica Navide\u00f1a",
         "url": "https://open.spotify.com/album/1JWEolxSf2FPXP8akSKPrW"
@@ -73,7 +89,7 @@
       "url": "https://open.spotify.com/track/7fJxXWOWPJxb0vEfv7WBLo"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Christmas & Chill",
         "url": "https://open.spotify.com/album/6yi7FjzeCHGVJJAdWRYAmk"
@@ -89,7 +105,7 @@
       "url": "https://open.spotify.com/track/2ZFX853E9oi99D6WaPYUg8"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "fruitcake",
         "url": "https://open.spotify.com/album/7EisdwWcodpmHxgpGVE5Pg"
@@ -105,7 +121,7 @@
       "url": "https://open.spotify.com/track/5mi0HQrZMhRb2MRdFiUP6v"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Everyday Is Christmas (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
@@ -121,7 +137,7 @@
       "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Una Navidad Con Matisse",
         "url": "https://open.spotify.com/album/3B994PoU9wHZrxXFdUDOTo"
@@ -141,7 +157,7 @@
       "url": "https://open.spotify.com/track/0q2BYFO6ilmH7noQfXIGVZ"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Una Navidad Con Matisse",
         "url": "https://open.spotify.com/album/3B994PoU9wHZrxXFdUDOTo"
@@ -157,7 +173,7 @@
       "url": "https://open.spotify.com/track/2UzMTyxKUFlLSsb3e2qpWx"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Esta Navidad",
         "url": "https://open.spotify.com/album/4MzodijC3J2tsvBa6N2vFC"
@@ -173,7 +189,7 @@
       "url": "https://open.spotify.com/track/5uFttoab2ThZzNt5kfML29"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Make It To Christmas",
         "url": "https://open.spotify.com/album/78M2SymJDiLORvKBQHgmKl"
@@ -189,7 +205,7 @@
       "url": "https://open.spotify.com/track/6RS6rcjnWrdfVuu2U2W2dj"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Merry Christmas Lil Mama: The Gift That Keeps On Giving",
         "url": "https://open.spotify.com/album/1ytfpLuUC11zEpbq4yM9Uu"
@@ -209,7 +225,7 @@
       "url": "https://open.spotify.com/track/12hnXm77qf59xZXGXh5n1r"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Wrapped In Red",
         "url": "https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ"
@@ -225,7 +241,7 @@
       "url": "https://open.spotify.com/track/2nMZx7QHerfo4Wv37xNUEC"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Christmas Tree Farm",
         "url": "https://open.spotify.com/album/5JnnrTE35MQagEnEkFthiF"
@@ -241,7 +257,7 @@
       "url": "https://open.spotify.com/track/2mvabkN1i2gLnGAPUVdwek"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "A Very Trainor Christmas",
         "url": "https://open.spotify.com/album/2Mb2HvX9H2J98qOvZGdsFf"
@@ -257,7 +273,7 @@
       "url": "https://open.spotify.com/track/2rkb8ijsPapKDMEh0cSe8I"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Cozy Little Christmas",
         "url": "https://open.spotify.com/album/5IxObv8TvRsYE6DGKnbrXn"
@@ -273,7 +289,7 @@
       "url": "https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "You Make It Feel Like Christmas",
         "url": "https://open.spotify.com/album/58qdMDlJaZBYleY7Bf0gNc"
@@ -293,7 +309,7 @@
       "url": "https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Like It's Christmas",
         "url": "https://open.spotify.com/album/2SOQX9qSOQhxc0PsI5LNnu"
@@ -309,7 +325,7 @@
       "url": "https://open.spotify.com/track/1OjmlSFuzYflWjSMTCyTJv"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Merry Christmas",
         "url": "https://open.spotify.com/album/3pqY0b5nEKoWwSrrwMwqMK"
@@ -329,7 +345,7 @@
       "url": "https://open.spotify.com/track/3bH2Eu9A9ymI4UnGHRmoXg"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Santa Tell Me",
         "url": "https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97"
@@ -345,7 +361,7 @@
       "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Wrapped In Red",
         "url": "https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ"
@@ -361,7 +377,7 @@
       "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "When Christmas Comes Around...",
         "url": "https://open.spotify.com/album/5sVFXIMrFRKBtDOexVlBBU"
@@ -381,7 +397,7 @@
       "url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "You Make It Feel Like Christmas (Deluxe Edition - 2020)",
         "url": "https://open.spotify.com/album/0xXKtxOYqLBTjcefyh8Oz8"
@@ -401,7 +417,7 @@
       "url": "https://open.spotify.com/track/4NyRyGgAdWJdovsFZUY9Fd"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Todo Es Posible En Navidad",
         "url": "https://open.spotify.com/album/0N6EhZwUx9nXKFGWmYmOsU"
@@ -417,7 +433,7 @@
       "url": "https://open.spotify.com/track/6BXGTQLFPeeTg1gQozCN7L"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Christmas (Deluxe 10th Anniversary Edition)",
         "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
@@ -437,7 +453,7 @@
       "url": "https://open.spotify.com/track/0IO5Zhu9xU1x00tQEKKvTX"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "8 Days Of Christmas",
         "url": "https://open.spotify.com/album/0MnAbxbwU1Rjg8hbGzKjYZ"
@@ -453,7 +469,7 @@
       "url": "https://open.spotify.com/track/7o4HtESXicUqk3oRqngIsS"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Let It Snow Baby...Let It Reindeer",
         "url": "https://open.spotify.com/album/3ZH2C93zp7IX6WC8rH8W1z"
@@ -469,7 +485,7 @@
       "url": "https://open.spotify.com/track/5XAQVsXvdN8Kk0U9b2soBm"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Punk Rock Christmas",
         "url": "https://open.spotify.com/album/0t4F6flsnJPTxR6sJOzE2X"
@@ -485,7 +501,7 @@
       "url": "https://open.spotify.com/track/04aI0FBMStKl72KSdD0PeZ"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Don't Waste Your Wishes",
         "url": "https://open.spotify.com/album/30huok00bCQ0TxIJDtz09w"
@@ -505,7 +521,7 @@
       "url": "https://open.spotify.com/track/0VnM98fVPYamafDoW7yza7"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Christmas Truce (Radio Edit)",
         "url": "https://open.spotify.com/album/05DJDv0uVcvpLIhUGRkpHf"
@@ -521,7 +537,7 @@
       "url": "https://open.spotify.com/track/4QZ5EkACuHH0bmrvUtCB3V"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Mi Burrito Sabanero",
         "url": "https://open.spotify.com/album/19xSe7tEQ0lf8id4zWFoqG"
@@ -537,7 +553,7 @@
       "url": "https://open.spotify.com/track/63ZgEUIfqdbDgrYL7xOlX2"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Navidad Sin Ti",
         "url": "https://open.spotify.com/album/6Lbxz5y0LwkvXNMDNw0Pj2"
@@ -561,7 +577,7 @@
       "url": "https://open.spotify.com/track/3woYgvJ27klbzzHrrhVsnL"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "A Very Vicious Christmas",
         "url": "https://open.spotify.com/album/2HQgAhrZLZtpwh95h6y4kw"
@@ -577,7 +593,7 @@
       "url": "https://open.spotify.com/track/0odRbkISd8Apst77sp0FBR"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Elvis' Christmas Album",
         "url": "https://open.spotify.com/album/6zk4RKl6JFlgLCV4Z7DQ7N"
@@ -593,7 +609,7 @@
       "url": "https://open.spotify.com/track/5b1jXYUOgAX5QAHXPVHdld"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Krampus (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/76vVHIQCL8UUj2EQW9HZpA"
@@ -613,7 +629,7 @@
       "url": "https://open.spotify.com/track/1Yckaz86fM5kXmnTbPZOUR"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Foquitos De Navidad (Perreo)",
         "url": "https://open.spotify.com/album/1hdGpz7uTy8jzNpcsleivn"
@@ -629,7 +645,7 @@
       "url": "https://open.spotify.com/track/16Nhl4CYUI8xtq9ic8Q2oE"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Christmas Songs",
         "url": "https://open.spotify.com/album/6C89e7cpRmYu1SSKK3GcwS"
@@ -645,7 +661,7 @@
       "url": "https://open.spotify.com/track/1Hal68E1MbcY7GPcsQbqVm"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Rock 'N' Roll Rarities",
         "url": "https://open.spotify.com/album/1DILNh7maaYyKxe15V9xLq"
@@ -661,7 +677,7 @@
       "url": "https://open.spotify.com/track/2pnPe4pJtq7689i5ydzvJJ"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Navidades Luis Miguel",
         "url": "https://open.spotify.com/album/0tu9kY2tDMuuuI6GtSDH9i"
@@ -677,7 +693,7 @@
       "url": "https://open.spotify.com/track/0IrKbfhVKW0xpPEzRDeSUb"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "A Christmas Gift For You From Elefant Records",
         "url": "https://open.spotify.com/album/3SqYZvkP4WMh72Bd1wfpZg"
@@ -693,7 +709,7 @@
       "url": "https://open.spotify.com/track/0do5kFgGb1RHfLxIdgpE8K"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Sin Restricciones",
         "url": "https://open.spotify.com/album/1AHlMa2wtRfyS8ZGyv6NbD"
@@ -709,7 +725,7 @@
       "url": "https://open.spotify.com/track/2vl3UJhBeIzAVA2pa4rTEy"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Flamazo Navideno",
         "url": "https://open.spotify.com/album/3WJ8Xb2JXfhoJSa9QAm2Fo"
@@ -725,7 +741,7 @@
       "url": "https://open.spotify.com/track/2q4Qi61qRZSMrgxm1UShXO"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "ven a mi casa esta navidad",
         "url": "https://open.spotify.com/album/3aAKIMnGWS3onBBquYKECS"
@@ -741,7 +757,7 @@
       "url": "https://open.spotify.com/track/3ELI7WxrRSvTuzWnVuUT4H"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Santa Claus del centro comercial",
         "url": "https://open.spotify.com/album/29Flf0tShVNj8bOV0ARAia"
@@ -757,7 +773,7 @@
       "url": "https://open.spotify.com/track/4AUf91Qt7BE6aQPh4npE2d"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Christmas Time (Don't Let the Bells End)",
         "url": "https://open.spotify.com/album/4XzNQosYnRNJ29QYsMV98V"
@@ -773,7 +789,7 @@
       "url": "https://open.spotify.com/track/46w8k81V0eSBx64XuVHxT2"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Encuentros con entidades",
         "url": "https://open.spotify.com/album/2yr7ln77nOyA7RzE6T4X4I"
@@ -789,7 +805,7 @@
       "url": "https://open.spotify.com/track/7oiy5thvNy39FWhfHfdgj8"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "O Holy Night",
         "url": "https://open.spotify.com/album/3cmsfC00zdOPjc1d3CqjXK"
@@ -805,7 +821,7 @@
       "url": "https://open.spotify.com/track/7MIdnR2ZXfucsjkAMQlSwj"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "Everything In Time (B-Sides, Rarities, Remixes)",
         "url": "https://open.spotify.com/album/6o0hJKIPX1rYmVHaab30di"
@@ -821,7 +837,7 @@
       "url": "https://open.spotify.com/track/4D0J6CjPiBSG8nA5OXlhZ2"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "La Ciudad Liberada",
         "url": "https://open.spotify.com/album/7H2OIQCPLo1Qc1aBt00DIH"
@@ -837,7 +853,7 @@
       "url": "https://open.spotify.com/track/4CsB1yGwl7eu4mPJt34otA"
     },
     {
-      "added_at": "2026-12-15 04:30:20",
+      "added_at": "2026-12-15 23:33:16",
       "album": {
         "name": "No Time (For Christmas)",
         "url": "https://open.spotify.com/album/36v2ond9wCTCk4OPmorQcg"

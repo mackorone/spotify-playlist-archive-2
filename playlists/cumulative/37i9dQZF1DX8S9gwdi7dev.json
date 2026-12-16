@@ -2185,6 +2185,24 @@
     },
     {
       "album": {
+        "name": "Rabbit Run (Run Rabbit)",
+        "url": "https://open.spotify.com/album/4AFXEVdwVYAX7IcDjGF0bO"
+      },
+      "artists": [
+        {
+          "name": "Mollie Elizabeth",
+          "url": "https://open.spotify.com/artist/7a5GcLbKGNuyqIfl6mw99Z"
+        }
+      ],
+      "date_added": "2026-10-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189111,
+      "name": "Rabbit Run (Run Rabbit)",
+      "url": "https://open.spotify.com/track/1R3Gy6oW42C8atZHSy8om4"
+    },
+    {
+      "album": {
         "name": "Descendants (Original TV Movie Soundtrack)",
         "url": "https://open.spotify.com/album/6notdj85QIGeqR1zKqT3Oh"
       },
@@ -2252,24 +2270,6 @@
       "duration_ms": 190185,
       "name": "Royals",
       "url": "https://open.spotify.com/track/7BFI9QZPQKgYuR2HhDgwbG"
-    },
-    {
-      "album": {
-        "name": "Run Rabbit",
-        "url": "https://open.spotify.com/album/4AFXEVdwVYAX7IcDjGF0bO"
-      },
-      "artists": [
-        {
-          "name": "Mollie Elizabeth",
-          "url": "https://open.spotify.com/artist/7a5GcLbKGNuyqIfl6mw99Z"
-        }
-      ],
-      "date_added": "2026-10-19",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 189111,
-      "name": "Run Rabbit",
-      "url": "https://open.spotify.com/track/1R3Gy6oW42C8atZHSy8om4"
     },
     {
       "album": {

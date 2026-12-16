@@ -1,12 +1,12 @@
 {
   "description": "Spotify\u304c\u6ce8\u76ee\u3059\u308b\u3001J-Hip Hop\u306e\u300c\u305d\u306e\u5148\u300d\u3092\u62c5\u3046\u30d5\u30ec\u30c3\u30b7\u30e5\u306a\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u3002Cover: Joe Cupertino",
-  "num_followers": 7115,
+  "num_followers": 7116,
   "original_name": "+81 Connect FRESH",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGdieguPWKzzitwbobayacZIedBf",
+  "snapshot_id": "AAAAAC1jyVsYQkEERUbHPXT3uZgFNm1N",
   "tracks": [
     {
       "added_at": "2026-12-15 15:00:17",
@@ -95,6 +95,26 @@
       "duration_ms": 170322,
       "name": "I Should (feat. Lisa lil vinci)",
       "url": "https://open.spotify.com/track/2VZe6yj1mEqUq8sOnyNZB3"
+    },
+    {
+      "added_at": "2026-12-16 04:09:51",
+      "album": {
+        "name": "\u5927\u96ea",
+        "url": "https://open.spotify.com/album/1EblRHiFWn9VUO3AXmCOxs"
+      },
+      "artists": [
+        {
+          "name": "Filix\u738b",
+          "url": "https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC"
+        },
+        {
+          "name": "Yog*",
+          "url": "https://open.spotify.com/artist/4Yu1jfEQO3TLm9sT1JapUw"
+        }
+      ],
+      "duration_ms": 170434,
+      "name": "\u3057\u3083\u30fc\u306d\u30fc\u308f (feat. Yog*)",
+      "url": "https://open.spotify.com/track/0cdx4Gr1GPb0sPLB4yHxZa"
     },
     {
       "added_at": "2026-12-08 15:00:32",

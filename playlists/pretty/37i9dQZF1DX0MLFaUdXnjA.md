@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0MLFaUdXnjA.md) - [plain]
 
 > Sit back and relax to the chillest pop\.  Cover: Sarah Lola
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,743,788 likes - 100 songs - 5 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,743,527 likes - 100 songs - 5 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Missing You](https://open.spotify.com/track/7xTdAjTny3OdzBKUHE6Yer) | [Sarah Lola](https://open.spotify.com/artist/1BLuDhATwVggi6ciHsgNNe) | [Love Before Loss](https://open.spotify.com/album/7AkgMVrO4VEi8iqIKrv6AL) | 2:43 |
-| 2 | [Girl of the moment](https://open.spotify.com/track/1F7xMt8gQywT4aJ2Vi8eZj) | [Say Now](https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn) | [Say what you see](https://open.spotify.com/album/2H9148vrCwSS9qB0SIv5xp) | 3:35 |
-| 3 | [I Won’t Cry](https://open.spotify.com/track/6JtquM5z5dHAasE2FneWgP) | [Remi Wolf](https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d) | [Mud](https://open.spotify.com/album/19cvoEE5d3pMkxLFL5TsAG) | 4:20 |
-| 4 | [Calico Christmas](https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO) | [Lana Del Rey](https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa) | [Calico Christmas](https://open.spotify.com/album/2f7JhEmEf2GbjY4DFHYz04) | 4:17 |
+| 2 | [I Won’t Cry](https://open.spotify.com/track/6JtquM5z5dHAasE2FneWgP) | [Remi Wolf](https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d) | [Mud](https://open.spotify.com/album/19cvoEE5d3pMkxLFL5TsAG) | 4:20 |
+| 3 | [Calico Christmas](https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO) | [Lana Del Rey](https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa) | [Calico Christmas](https://open.spotify.com/album/2f7JhEmEf2GbjY4DFHYz04) | 4:17 |
+| 4 | [Girl of the moment](https://open.spotify.com/track/1F7xMt8gQywT4aJ2Vi8eZj) | [Say Now](https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn) | [Say what you see](https://open.spotify.com/album/2H9148vrCwSS9qB0SIv5xp) | 3:35 |
 | 5 | [Know You Now](https://open.spotify.com/track/6jX2jM91Kw2Ltx0HBOoYxG) | [Carol Ades](https://open.spotify.com/artist/3WuoKYR1zeLGxR29c53Vdr) | [Know You Now](https://open.spotify.com/album/5u0oKPb50L6AODrNjiyLLR) | 4:21 |
 | 6 | [world apart](https://open.spotify.com/track/5yvdLLukxLxZNQMlTq5yPV) | [Hudson Stone](https://open.spotify.com/artist/2i8MybJZlckvB0dnB8oLFH) | [world apart](https://open.spotify.com/album/1XDzsSEMlSfLdAOjGOVqxY) | 3:03 |
 | 7 | [Love Don’t Come For Free](https://open.spotify.com/track/65E8WX6GeWQtJM6kT4sbgG) | [Stevie Bill](https://open.spotify.com/artist/72TRHiF9vPzDe78D4PmHWv) | [Love Don’t Come For Free](https://open.spotify.com/album/2vhtlxhGL1jnS4NVBeAUnr) | 4:01 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0MLFaUdXnjA.md) - [plain]
 | 99 | [Picture You](https://open.spotify.com/track/5KtvumPgVZmt8wg9xONE0T) | [Chappell Roan](https://open.spotify.com/artist/7GlBOeep6PqTfFi59PTUUN) | [The Rise and Fall of a Midwest Princess](https://open.spotify.com/album/0EiI8ylL0FmWWpgHVTsZjZ) | 3:07 |
 | 100 | [Headphones On](https://open.spotify.com/track/1efXUbx5gsLd2sqjszBtx1) | [Addison Rae](https://open.spotify.com/artist/4gvjmrtzydbMpyJaXUtwvP) | [Headphones On](https://open.spotify.com/album/7f72kJL3HyP6q6wW7Zvayn) | 4:00 |
 
-Snapshot ID: `AAAAAGanQdZuAtTJVjaNkla/nZd0d3mW`
+Snapshot ID: `AAAAAL0vIwU59/gp3FL7MeeGSF9fGcY1`

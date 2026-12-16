@@ -430,7 +430,7 @@
       ],
       "date_added": "2023-01-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 213200,
       "name": "El Chin Pun Cuaz",
       "url": "https://open.spotify.com/track/4huuYKuzBzWDFXWhbDdUyV"
@@ -484,7 +484,7 @@
       ],
       "date_added": "2024-03-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 147613,
       "name": "El Muchacho Asf\u00e1ltico",
       "url": "https://open.spotify.com/track/4zv3VW5WYh2FtJCQrDDPoB"
@@ -718,7 +718,7 @@
       ],
       "date_added": "2023-01-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 120426,
       "name": "Guaca Rocker",
       "url": "https://open.spotify.com/track/3lgoiNLqXfykqFZzBLHs1r"
@@ -758,6 +758,24 @@
       "duration_ms": 273800,
       "name": "Guacarrock de la Malinche",
       "url": "https://open.spotify.com/track/6AuKBBMkYpw1ikHJCKr2HV"
+    },
+    {
+      "album": {
+        "name": "Forjando Patria",
+        "url": "https://open.spotify.com/album/0YSBhmwpyfCPjuAEoOyV7L"
+      },
+      "artists": [
+        {
+          "name": "Botellita De Jerez",
+          "url": "https://open.spotify.com/artist/4Uj1AIKANgEZWS7y3cDIjC"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 336986,
+      "name": "Guadalupe",
+      "url": "https://open.spotify.com/track/0fjuUuTM6bgNoM86jOaIj8"
     },
     {
       "album": {

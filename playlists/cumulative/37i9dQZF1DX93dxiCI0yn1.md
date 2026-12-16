@@ -4,7 +4,7 @@
 
 > 【FINALS進出をかけた視聴者投票は12/20\(日\)から】ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を毎週更新。 マイライブラリに保存して毎週チェックしよう。
 
-503 songs - 1 day 0 hr 4 min
+504 songs - 1 day 0 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -464,6 +464,7 @@
 | [ビッチ \(feat\. kZm\)](https://open.spotify.com/track/42s0JwvwIIsqByDCGmRLFb) | [wood pure luvheart](https://open.spotify.com/artist/30RL8eEQZ4jNfEkuBsElvx), [kZm](https://open.spotify.com/artist/5SUZZLj572XZVj1KwvHeY2) | [ビッチ \(feat\. kZm\)](https://open.spotify.com/album/2dgFSEnfdg141xPTyOA8mN) | 3:27 | 2026-11-27 |  |
 | [ビリケン \- Biriken](https://open.spotify.com/track/3iXoKmxINNTdkRodeChM1d) | [Creepy Nuts](https://open.spotify.com/artist/0pWR7TsFhvSCnbmHDjWgrE) | [LEGION](https://open.spotify.com/album/5lnXktiHS3ays84EqOYAVw) | 2:30 | 2026-10-06 | 2026-10-21 |
 | [ビリケン \- Biriken](https://open.spotify.com/track/4uw7rnFgYs9g3pdexIIL7L) | [Creepy Nuts](https://open.spotify.com/artist/0pWR7TsFhvSCnbmHDjWgrE) | [ビリケン \- Biriken](https://open.spotify.com/album/5Um8TaZJ6QluqpqlMMs2db) | 2:30 | 2024-07-04 | 2026-10-07 |
+| [ファー \(feat\. Reichi\)](https://open.spotify.com/track/0yOM1qI214yI23wlKQMn0o) | [Filix王](https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC), [Reichi](https://open.spotify.com/artist/5BQWK2wChHTnJKqmgR9D3D) | [大雪](https://open.spotify.com/album/1EblRHiFWn9VUO3AXmCOxs) | 2:18 | 2026-12-16 |  |
 | [ブチ上げ戦隊](https://open.spotify.com/track/4rhmrNfQ3OvcIRqpEtMDo1) | [Leon Fanourakis](https://open.spotify.com/artist/7yfnGPsbG9usGg1F5DWK3N), [SANTAWORLDVIEW](https://open.spotify.com/artist/1Vf1H37mPCwbwQXf4NI14R), [Xansei](https://open.spotify.com/artist/0jHoReQVZQrgyI6E4ZIbOz), [LEX](https://open.spotify.com/artist/2KpK4apOMD6evPHoPggSVF) | [ブチ上げ戦隊](https://open.spotify.com/album/0yut5m07xsoOC8OlM9yBTg) | 4:01 | 2024-02-27 | 2024-07-04 |
 | [ブチ上げ戦隊 \(feat\. LEX\)](https://open.spotify.com/track/1oM9uXjKVqhxNts0XCERWW) | [Leon Fanourakis](https://open.spotify.com/artist/7yfnGPsbG9usGg1F5DWK3N), [SANTAWORLDVIEW](https://open.spotify.com/artist/1Vf1H37mPCwbwQXf4NI14R), [Xansei](https://open.spotify.com/artist/0jHoReQVZQrgyI6E4ZIbOz), [LEX](https://open.spotify.com/artist/2KpK4apOMD6evPHoPggSVF) | [XEONWORLDVIEW DELUXE](https://open.spotify.com/album/2P7wUQVBdSXHsCGfSViugP) | 3:59 | 2024-07-04 | 2026-10-07 |
 | [ベリースモール](https://open.spotify.com/track/5wTKru7YOFVZe5nGxv2FKy) | [VERRY SMoL](https://open.spotify.com/artist/1kfzDm0CR9FLumg2G3jhk9) | [ベリースモール](https://open.spotify.com/album/0n32GcYZa5gobkc0zGrpN2) | 2:07 | 2026-10-06 | 2026-11-22 |

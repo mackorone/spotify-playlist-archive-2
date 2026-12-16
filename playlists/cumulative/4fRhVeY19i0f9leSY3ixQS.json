@@ -18636,7 +18636,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 191000,
       "name": "GET SOMETHING!",
       "url": "https://open.spotify.com/track/6YkhSznRxIR435KoMRJ0Hu"
@@ -35496,7 +35496,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 165723,
       "name": "Paranoia",
       "url": "https://open.spotify.com/track/34gsr87ouP8s2JFvGuVtEO"
@@ -37794,6 +37794,28 @@
       "duration_ms": 188461,
       "name": "Raccontami",
       "url": "https://open.spotify.com/track/1Vuatfg0KLn8LKfhysJTLg"
+    },
+    {
+      "album": {
+        "name": "Racecar",
+        "url": "https://open.spotify.com/album/5PvenWgFq8JQJLZ2tfZRp0"
+      },
+      "artists": [
+        {
+          "name": "Stew",
+          "url": "https://open.spotify.com/artist/7mbmZJrmUeRaNQ3eMIUEFQ"
+        },
+        {
+          "name": "Lyla George",
+          "url": "https://open.spotify.com/artist/2Yh3B8OtHziAIdpNYzQdWa"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108000,
+      "name": "Racecar",
+      "url": "https://open.spotify.com/track/5kmv4gotEsBdNedq0o151t"
     },
     {
       "album": {
@@ -48254,6 +48276,24 @@
       "duration_ms": 171959,
       "name": "The Night on Fire",
       "url": "https://open.spotify.com/track/3H4RWWL4RAqP8ewNclLZfS"
+    },
+    {
+      "album": {
+        "name": "The Noise",
+        "url": "https://open.spotify.com/album/1baa1tMVm8wSu9HQCk29Pe"
+      },
+      "artists": [
+        {
+          "name": "All Our Fires",
+          "url": "https://open.spotify.com/artist/6BVWS7lP8uQdZsdCfLkhWC"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237966,
+      "name": "The Noise",
+      "url": "https://open.spotify.com/track/2CXk6f6SCwI4lAUrsaiGQo"
     },
     {
       "album": {

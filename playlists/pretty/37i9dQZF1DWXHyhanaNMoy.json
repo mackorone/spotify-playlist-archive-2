@@ -1,12 +1,12 @@
 {
   "description": "Motion & good vibes! Cover: Spanker, Frenna & Carel",
-  "num_followers": 333226,
+  "num_followers": 333198,
   "original_name": "La Vida Loca",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOAnmb1XjlXC9p6iszCS/JL2uakB",
+  "snapshot_id": "AAAAAInY0jn8gfh78AUzY+dXJywaMsWp",
   "tracks": [
     {
       "added_at": "2026-12-10 23:01:16",
@@ -171,6 +171,34 @@
     {
       "added_at": "2026-12-10 23:01:16",
       "album": {
+        "name": "ON MY MIND",
+        "url": "https://open.spotify.com/album/7nPxG2TQvbpJwHVByf5yzq"
+      },
+      "artists": [
+        {
+          "name": "Burleson",
+          "url": "https://open.spotify.com/artist/2LrUyWIbWXIs6rruqS8rw8"
+        },
+        {
+          "name": "MeoKidd",
+          "url": "https://open.spotify.com/artist/4ZZaPbicmQeuSRcPlbv4o6"
+        },
+        {
+          "name": "Bailey KBC",
+          "url": "https://open.spotify.com/artist/3Cf9anMB3CrNzdcOgeLVC4"
+        },
+        {
+          "name": "Omachh",
+          "url": "https://open.spotify.com/artist/3aOOX1imR5rxI4Gx7BiPbK"
+        }
+      ],
+      "duration_ms": 147692,
+      "name": "ON MY MIND",
+      "url": "https://open.spotify.com/track/6u10JAZUf3iSmLqVML1xvp"
+    },
+    {
+      "added_at": "2026-12-10 23:01:16",
+      "album": {
         "name": "Pick one",
         "url": "https://open.spotify.com/album/22TSCitOoUrJORzfollIVZ"
       },
@@ -291,34 +319,6 @@
       "duration_ms": 140769,
       "name": "Bruk Out",
       "url": "https://open.spotify.com/track/2orzQOODmU0MrB3ABFT51g"
-    },
-    {
-      "added_at": "2026-12-10 23:01:16",
-      "album": {
-        "name": "ON MY MIND",
-        "url": "https://open.spotify.com/album/7nPxG2TQvbpJwHVByf5yzq"
-      },
-      "artists": [
-        {
-          "name": "Burleson",
-          "url": "https://open.spotify.com/artist/2LrUyWIbWXIs6rruqS8rw8"
-        },
-        {
-          "name": "MeoKidd",
-          "url": "https://open.spotify.com/artist/4ZZaPbicmQeuSRcPlbv4o6"
-        },
-        {
-          "name": "Bailey KBC",
-          "url": "https://open.spotify.com/artist/3Cf9anMB3CrNzdcOgeLVC4"
-        },
-        {
-          "name": "Omachh",
-          "url": "https://open.spotify.com/artist/3aOOX1imR5rxI4Gx7BiPbK"
-        }
-      ],
-      "duration_ms": 147692,
-      "name": "ON MY MIND",
-      "url": "https://open.spotify.com/track/6u10JAZUf3iSmLqVML1xvp"
     },
     {
       "added_at": "2026-12-10 23:01:16",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdl8xYyG9Dm1.md) - [plain]
 
 > The latest straight bars and Afro\-Trap\. Cover: Baby Daiz
 
-[Spotify](https://open.spotify.com/user/spotify) - 234,161 likes - 69 songs - 3 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 234,177 likes - 69 songs - 3 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

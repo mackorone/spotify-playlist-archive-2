@@ -1059,6 +1059,24 @@
     },
     {
       "album": {
+        "name": "D'eux",
+        "url": "https://open.spotify.com/album/4BBhjKBUJZxBGsmTCH4BHM"
+      },
+      "artists": [
+        {
+          "name": "C\u00e9line Dion",
+          "url": "https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236826,
+      "name": "Regarde-moi",
+      "url": "https://open.spotify.com/track/5d07ePL3KTdUFXGnMk3Wlg"
+    },
+    {
+      "album": {
         "name": "Savoir Aimer",
         "url": "https://open.spotify.com/album/6f6O9rhUAlFv9y18O2AZ0p"
       },
@@ -1160,7 +1178,7 @@
       ],
       "date_added": "2023-02-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 245560,
       "name": "Tellement je t'aime",
       "url": "https://open.spotify.com/track/4leqIALehUHLsdMSWZAdGG"

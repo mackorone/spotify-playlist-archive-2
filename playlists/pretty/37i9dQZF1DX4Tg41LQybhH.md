@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4Tg41LQybhH.md) - [plain]
 
 > Your personalized GTA San Andreas radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,730 likes - 148 songs - 11 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,814 likes - 148 songs - 11 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

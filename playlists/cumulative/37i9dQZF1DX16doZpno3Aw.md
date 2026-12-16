@@ -4,7 +4,7 @@
 
 > all the best instrumentals & sounds from the internet  ∼ 🫀
 
-287 songs - 15 hr 3 min
+288 songs - 15 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -243,6 +243,7 @@
 | [Succession \(Main Title Theme\)](https://open.spotify.com/track/0bSHwuTOZVJUXWT03H9oD2) | [Nicholas Britell](https://open.spotify.com/artist/18oYqNtcLUHrqO7LfX7qni) | [Succession: Season 1 \(HBO Original Series Soundtrack\)](https://open.spotify.com/album/7IONINkxycqA3eIKlVZ7Bj) | 1:42 | 2025-02-27 |  |
 | [Sun and Thunder \(Interlude 1.1\)](https://open.spotify.com/track/2HpXqQp27j6zvFR3dMzF6m) | [The Red Brothers](https://open.spotify.com/artist/0cFyKKkV7vUXtY2uDGa4J6) | [Nature P.1](https://open.spotify.com/album/5gwsCsmAciPBVy021Da18G) | 1:46 | 2026-04-20 | 2026-06-30 |
 | [Sunday](https://open.spotify.com/track/6hljcHcXCHYsYJph2WmENk) | [HNNY](https://open.spotify.com/artist/6Yae9Ia1nq6JLLojBzwN1r) | [Sunday](https://open.spotify.com/album/4VTOytGXwnkNkggIND58d8) | 3:00 | 2025-02-27 |  |
+| [Sunset in Girona](https://open.spotify.com/track/0gueecMrOEPoAHtvPQQQz9) | [Noah Preminger](https://open.spotify.com/artist/2WUAJpHBpYwRyY17woH3f0), [Max Light](https://open.spotify.com/artist/6yoS76N7K5FWdyu5abOzDv) | [Stitching Life](https://open.spotify.com/album/68EpCSWyLFQynMt7nXFcmb) | 4:41 | 2026-12-16 |  |
 | [Swimming](https://open.spotify.com/track/0sTjyzgd2K5htQpU8ienNe) | [Flawed Mangoes](https://open.spotify.com/artist/4MrQDA45Gd0llLrwFUzimG) | [Swimming](https://open.spotify.com/album/7dGLag4xmWGKjyokzYJP8q) | 3:08 | 2025-02-27 | 2025-09-24 |
 | [take a moment to breathe\. \- Instrumental](https://open.spotify.com/track/3lQmOV3OBO7O9FR7oCC8v1) | [normal the kid](https://open.spotify.com/artist/3qPVBAEhS0Rc09oB4O065V) | [take a moment to breathe.](https://open.spotify.com/album/22V9tEtQVgB85xG24ozhS3) | 3:38 | 2025-04-04 |  |
 | [Take Five](https://open.spotify.com/track/1YQWosTIljIvxAgHWTp7KP) | [The Dave Brubeck Quartet](https://open.spotify.com/artist/4iRZAbYvBqnxrbs6K25aJ7) | [Time Out](https://open.spotify.com/album/0nTTEAhCZsbbeplyDMIFuA) | 5:28 | 2025-07-04 |  |

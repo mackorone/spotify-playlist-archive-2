@@ -2,7 +2,7 @@
 
 ### [Hit Maghribi](https://open.spotify.com/playlist/37i9dQZF1DX4NdDHVFmygr)
 
-> Les hits marocains du moment\. Cover: LAZARO
+> Les hits marocains du moment\. Cover: Zouhair Bahaoui, RYM
 
 559 songs - 1 day 5 hr 39 min
 

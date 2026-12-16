@@ -1,12 +1,12 @@
 {
-  "description": "Your home for the hottest in Arabic pop\nCover: Ramy Sabry",
-  "num_followers": 604383,
+  "description": "Your home for the hottest in Arabic pop\nCover: Adam",
+  "num_followers": 604382,
   "original_name": "Yalla ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA7ciYOReLWI4al+xXXBLtISRgbj",
+  "snapshot_id": "AAAAADQu3GvHml0Yi7TbjwfQEIWcq3lf",
   "tracks": [
     {
       "added_at": "2026-12-08 15:22:25",
@@ -25,38 +25,6 @@
       "url": "https://open.spotify.com/track/0TxHFK6dWMKbGte974Vie8"
     },
     {
-      "added_at": "2026-12-02 08:04:12",
-      "album": {
-        "name": "\u0627\u0644\u0642\u0645\u0631",
-        "url": "https://open.spotify.com/album/5RdwG4WQd1R7t6gABF6v2b"
-      },
-      "artists": [
-        {
-          "name": "Ramy Sabry",
-          "url": "https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc"
-        }
-      ],
-      "duration_ms": 203337,
-      "name": "\u0644\u0648 \u062a\u0639\u0631\u0641",
-      "url": "https://open.spotify.com/track/77ZOB2eqNN47xcnNQ08Fws"
-    },
-    {
-      "added_at": "2026-11-24 12:11:15",
-      "album": {
-        "name": "Taa",
-        "url": "https://open.spotify.com/album/0xTqq2XWlJ2Uwro9azO9Ia"
-      },
-      "artists": [
-        {
-          "name": "AL SHAMI",
-          "url": "https://open.spotify.com/artist/597R32EkdYgLMf1tQcHF8k"
-        }
-      ],
-      "duration_ms": 189000,
-      "name": "Taa",
-      "url": "https://open.spotify.com/track/2rfqNjnN5W4qKN5VwGHL3a"
-    },
-    {
       "added_at": "2026-12-01 07:18:51",
       "album": {
         "name": "Elissar",
@@ -71,26 +39,6 @@
       "duration_ms": 232483,
       "name": "Kashf El Hisab",
       "url": "https://open.spotify.com/track/3mMgqBa9UcgmPdT6r2rtXx"
-    },
-    {
-      "added_at": "2026-11-24 12:11:15",
-      "album": {
-        "name": "Habeitek",
-        "url": "https://open.spotify.com/album/7FFkwNEUU5r3NlNSXNCmjH"
-      },
-      "artists": [
-        {
-          "name": "Amr Diab",
-          "url": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
-        },
-        {
-          "name": "Orange",
-          "url": "https://open.spotify.com/artist/2xlHEDzOINtGVm6XQ9pn3W"
-        }
-      ],
-      "duration_ms": 212692,
-      "name": "Lola El Banat",
-      "url": "https://open.spotify.com/track/0Vo4u6tAmqikBgieiJ3Nca"
     },
     {
       "added_at": "2026-12-02 08:04:12",
@@ -127,6 +75,22 @@
     {
       "added_at": "2026-12-02 08:04:12",
       "album": {
+        "name": "\u0627\u0644\u0642\u0645\u0631",
+        "url": "https://open.spotify.com/album/5RdwG4WQd1R7t6gABF6v2b"
+      },
+      "artists": [
+        {
+          "name": "Ramy Sabry",
+          "url": "https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc"
+        }
+      ],
+      "duration_ms": 203337,
+      "name": "\u0644\u0648 \u062a\u0639\u0631\u0641",
+      "url": "https://open.spotify.com/track/77ZOB2eqNN47xcnNQ08Fws"
+    },
+    {
+      "added_at": "2026-12-02 08:04:12",
+      "album": {
         "name": "Sebeeny",
         "url": "https://open.spotify.com/album/7tn2NCuvtigiytFDsmqoRh"
       },
@@ -143,18 +107,18 @@
     {
       "added_at": "2026-11-24 12:11:15",
       "album": {
-        "name": "Helm Jdeed",
-        "url": "https://open.spotify.com/album/5ZgAeKJHthmhzvoabJtQe9"
+        "name": "Taa",
+        "url": "https://open.spotify.com/album/0xTqq2XWlJ2Uwro9azO9Ia"
       },
       "artists": [
         {
-          "name": "Fadel Chaker",
-          "url": "https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs"
+          "name": "AL SHAMI",
+          "url": "https://open.spotify.com/artist/597R32EkdYgLMf1tQcHF8k"
         }
       ],
-      "duration_ms": 249740,
-      "name": "Nam El Layl",
-      "url": "https://open.spotify.com/track/2uqIiVBK8U2swhAuhq1CgG"
+      "duration_ms": 189000,
+      "name": "Taa",
+      "url": "https://open.spotify.com/track/2rfqNjnN5W4qKN5VwGHL3a"
     },
     {
       "added_at": "2026-12-01 07:18:51",
@@ -187,6 +151,42 @@
       "duration_ms": 231428,
       "name": "\u0628\u062a\u0642\u064a \u0634\u0631\u0643",
       "url": "https://open.spotify.com/track/5EXYXl0SUjptbGJsmfnsnJ"
+    },
+    {
+      "added_at": "2026-11-24 12:11:15",
+      "album": {
+        "name": "Habeitek",
+        "url": "https://open.spotify.com/album/7FFkwNEUU5r3NlNSXNCmjH"
+      },
+      "artists": [
+        {
+          "name": "Amr Diab",
+          "url": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
+        },
+        {
+          "name": "Orange",
+          "url": "https://open.spotify.com/artist/2xlHEDzOINtGVm6XQ9pn3W"
+        }
+      ],
+      "duration_ms": 212692,
+      "name": "Lola El Banat",
+      "url": "https://open.spotify.com/track/0Vo4u6tAmqikBgieiJ3Nca"
+    },
+    {
+      "added_at": "2026-11-24 12:11:15",
+      "album": {
+        "name": "Helm Jdeed",
+        "url": "https://open.spotify.com/album/5ZgAeKJHthmhzvoabJtQe9"
+      },
+      "artists": [
+        {
+          "name": "Fadel Chaker",
+          "url": "https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs"
+        }
+      ],
+      "duration_ms": 249740,
+      "name": "Nam El Layl",
+      "url": "https://open.spotify.com/track/2uqIiVBK8U2swhAuhq1CgG"
     },
     {
       "added_at": "2026-11-09 06:02:37",
@@ -557,6 +557,22 @@
       "url": "https://open.spotify.com/track/0doV1IQwKHcjQPOynrbgH9"
     },
     {
+      "added_at": "2026-12-08 15:22:25",
+      "album": {
+        "name": "\u0623\u062d\u0644\u0627\u0645 \u0645\u0627 \u062a\u062d\u0642\u0642\u062a\u0634",
+        "url": "https://open.spotify.com/album/5ulb57VEcynop87Fgp6l7z"
+      },
+      "artists": [
+        {
+          "name": "Maha Ftouni",
+          "url": "https://open.spotify.com/artist/2alZWWB8btL8F9NCeoR1Xn"
+        }
+      ],
+      "duration_ms": 225000,
+      "name": "\u0623\u062d\u0644\u0627\u0645 \u0645\u0627 \u062a\u062d\u0642\u0642\u062a\u0634",
+      "url": "https://open.spotify.com/track/4eX6jhQeLhbUR2tVu5h7hy"
+    },
+    {
       "added_at": "2026-11-09 06:02:37",
       "album": {
         "name": "Yaah",
@@ -587,6 +603,22 @@
       "duration_ms": 245934,
       "name": "Ma Tlaenash",
       "url": "https://open.spotify.com/track/4v45WEriBh2zHJKVj62syO"
+    },
+    {
+      "added_at": "2026-12-16 11:23:27",
+      "album": {
+        "name": "Sa3at",
+        "url": "https://open.spotify.com/album/3eZV1k6PRIiWWwuhk0yTeK"
+      },
+      "artists": [
+        {
+          "name": "Almas",
+          "url": "https://open.spotify.com/artist/3HctDes7HXVEnK9uuejru0"
+        }
+      ],
+      "duration_ms": 246798,
+      "name": "Sa3at",
+      "url": "https://open.spotify.com/track/726AxmjvUXbflo5YUrxIsg"
     },
     {
       "added_at": "2026-11-09 06:02:37",
@@ -647,22 +679,6 @@
       "duration_ms": 219544,
       "name": "\u064a\u0627 \u062d\u0628\u064a\u0628\u0646\u0627 | \u0631\u064a\u062f\u0628\u064f\u0644 \u0645\u0632\u064a\u0643\u0627 \u0635\u0627\u0644\u0648\u0646\u0627\u062a",
       "url": "https://open.spotify.com/track/5oPC64i6f85E7NkyImgKP9"
-    },
-    {
-      "added_at": "2026-12-08 15:22:25",
-      "album": {
-        "name": "\u0623\u062d\u0644\u0627\u0645 \u0645\u0627 \u062a\u062d\u0642\u0642\u062a\u0634",
-        "url": "https://open.spotify.com/album/5ulb57VEcynop87Fgp6l7z"
-      },
-      "artists": [
-        {
-          "name": "Maha Ftouni",
-          "url": "https://open.spotify.com/artist/2alZWWB8btL8F9NCeoR1Xn"
-        }
-      ],
-      "duration_ms": 225000,
-      "name": "\u0623\u062d\u0644\u0627\u0645 \u0645\u0627 \u062a\u062d\u0642\u0642\u062a\u0634",
-      "url": "https://open.spotify.com/track/4eX6jhQeLhbUR2tVu5h7hy"
     },
     {
       "added_at": "2026-11-09 06:02:37",
@@ -851,26 +867,6 @@
       "duration_ms": 216153,
       "name": "Ahla Rasma",
       "url": "https://open.spotify.com/track/4TOTz0WysSu9eI40QT2vZp"
-    },
-    {
-      "added_at": "2026-11-09 06:02:37",
-      "album": {
-        "name": "Maleket Gamal El Kon",
-        "url": "https://open.spotify.com/album/2o3FieURTMsE0wPBPqFogl"
-      },
-      "artists": [
-        {
-          "name": "Tamer Hosny",
-          "url": "https://open.spotify.com/artist/4cGfgRmpFc9zgZMfuSXhqy"
-        },
-        {
-          "name": "AL SHAMI",
-          "url": "https://open.spotify.com/artist/597R32EkdYgLMf1tQcHF8k"
-        }
-      ],
-      "duration_ms": 173207,
-      "name": "Maleket Gamal El Kon",
-      "url": "https://open.spotify.com/track/2UaswhFiFjhWfIBpiVSfEt"
     }
   ],
   "unique_name": "Yalla ",

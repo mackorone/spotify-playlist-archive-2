@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2QYsoI8NDDe.md) - [plain]
 
 > ¡Las poderosas, las reinas, las chacalosas! Estas son la mujeres quebrando barreras en la Música Mexicana\. Cover: Las Marias
 
-[Spotify](https://open.spotify.com/user/spotify) - 574,258 likes - 136 songs - 7 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 574,242 likes - 136 songs - 7 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -2,9 +2,9 @@
 
 ### [Varsity Bars](https://open.spotify.com/playlist/37i9dQZF1DXdWMJMjqz9bm)
 
-> a little rap, a little pop, a little country..\. sometimes\. BLACKBEAR on the cover.
+> a little rap, a little pop, a little country..\. sometimes\. earfzilla on the cover.
 
-902 songs - 1 day 17 hr 7 min
+904 songs - 1 day 17 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -324,6 +324,7 @@
 | [Girlfriend](https://open.spotify.com/track/1TL63QISHYXzqPPBESPzQf) | [Saam Sultan](https://open.spotify.com/artist/3SgILNFTHSwmacOonffY93) | [Girlfriend](https://open.spotify.com/album/4CYOeeob1ECLSdMJGRYK02) | 3:07 | 2026-11-20 |  |
 | [Girls](https://open.spotify.com/track/1IbwVEskI2zH0dM4pnmWfU) | [Justus Bennetts](https://open.spotify.com/artist/4PcesEvU9iICf7dwNt5B3l) | [Girls](https://open.spotify.com/album/0ELNO6pSJy9iq7FJG2DKVM) | 2:20 | 2022-06-10 | 2022-07-07 |
 | [girls like you](https://open.spotify.com/track/6rPwolS0uPBqqe2KGOSTcU) | [Obai](https://open.spotify.com/artist/54u3tnWEeHQ7UfY0FXJZ8h) | [girls like you](https://open.spotify.com/album/6LcODo6pn4vz9XokfBsmfN) | 2:17 | 2023-11-10 | 2024-06-01 |
+| [GIVE IT ALL](https://open.spotify.com/track/6MbhjBsn3wSrJpXow9OUSp) | [BigXthaPlug](https://open.spotify.com/artist/6qxpnaukVayrQn6ViNvu9I) | [BETTER OVER TIME](https://open.spotify.com/album/0Iccs76G7e4e403S9VRqiA) | 2:00 | 2026-12-15 |  |
 | [go](https://open.spotify.com/track/4H448E9IQ0TV4nmLRMJ2BH) | [nate sib](https://open.spotify.com/artist/4TNu2ZIE566yKwEhOT8eTv) | [for us](https://open.spotify.com/album/0dLV7pFGKpSsJBMQr0FAjf) | 2:19 | 2025-05-16 | 2025-07-05 |
 | [god damn!](https://open.spotify.com/track/40e2TPl5w4fmHJkIgwAM3U) | [viisi](https://open.spotify.com/artist/50zXB0O7zGiSb4ZcF1GP7Z) | [god damn!](https://open.spotify.com/album/1Txk1kbTVJZqvdU2ZsJwpv) | 1:56 | 2023-07-21 | 2024-03-16 |
 | [golden hour](https://open.spotify.com/track/5odlY52u43F5BjByhxg7wg) | [JVKE](https://open.spotify.com/artist/164Uj4eKjl6zTBKfJLFKKK) | [this is what \_\_\_\_ feels like \(Vol\. 1\-4\)](https://open.spotify.com/album/69AaAkdktFGnk9POmHENkT) | 3:29 | 2022-11-21 | 2023-06-17 |
@@ -846,6 +847,7 @@
 | [used to](https://open.spotify.com/track/7uoVZumpiY5md0zudUujPU) | [pluko](https://open.spotify.com/artist/01qbSocTDAe2DmKayS89A5), [Cassette Tapes](https://open.spotify.com/artist/720HJ3Ql6chO1V56okaUSV) | [COLOR BLIND](https://open.spotify.com/album/6eNQ3KPfctSXB2jO0pfmKi) | 2:47 | 2021-11-16 | 2022-02-19 |
 | [VENUS & SERENA](https://open.spotify.com/track/3qoYryTUWLwuhEP0MQfTht) | [Arizona Zervas](https://open.spotify.com/artist/0vRvGUQVUjytro0xpb26bs) | [VENUS & SERENA](https://open.spotify.com/album/1Et2QznKpIxcgMPBm7YxnO) | 2:46 | 2026-02-06 | 2026-07-22 |
 | [villains](https://open.spotify.com/track/0eaWFvBi1kPbhKgvOx0Adz) | [PmBata](https://open.spotify.com/artist/3jeXY6LJU0ZiKhXoXa9rRw) | [villains](https://open.spotify.com/album/11VKtnnjZ81tDFAoB5u412) | 2:33 | 2022-12-09 | 2023-05-06 |
+| [vintage vuitton](https://open.spotify.com/track/6Rvi7T8vQkkIYQcp1DWm3u) | [earfzilla](https://open.spotify.com/artist/65SDZetBIC5qK27DoJUx0f) | [vintage vuitton](https://open.spotify.com/album/6l9qksdtvLKaFg6SZv1Xem) | 1:26 | 2026-12-15 |  |
 | [vintage vuitton](https://open.spotify.com/track/6fuVQuXh7Bq4eMKUT994dd) | [earfzilla](https://open.spotify.com/artist/65SDZetBIC5qK27DoJUx0f) | [the after glow](https://open.spotify.com/album/2OYqbmOlEATNjnA9OVC18F) | 1:26 | 2026-11-24 |  |
 | [Voices](https://open.spotify.com/track/5vZ9IyT4e6K4ePtor70TV9) | [Calabasas](https://open.spotify.com/artist/1hTxTWi0qO9VGuG9elXEcZ), [Marc E\. Bassy](https://open.spotify.com/artist/3tQx1LPXbsYjE9VwN1Peaa) | [Voices](https://open.spotify.com/album/398FPx4zBx9VosF0SdbFxp) | 2:51 | 2021-11-16 | 2022-02-26 |
 | [Voices \(feat\. Oliver Tree\)](https://open.spotify.com/track/2LWJ0zNei0z2WjHHwSNUkx) | [KSI](https://open.spotify.com/artist/1nzgtKYFckznkcVMR3Gg4z), [Oliver Tree](https://open.spotify.com/artist/6TLwD7HPWuiOzvXEa3oCNe) | [Voices \(feat\. Oliver Tree\)](https://open.spotify.com/album/3oFZmnzIemQRpB0JOLzXRe) | 3:08 | 2023-01-27 | 2024-06-01 |

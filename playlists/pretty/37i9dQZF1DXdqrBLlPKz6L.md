@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdqrBLlPKz6L.md) - [plain]
 
 > Solo trap colombiano\. Lo demás, pico y chao 💋\. Foto: Kris R.
 
-[Spotify](https://open.spotify.com/user/spotify) - 47,815 likes - 29 songs - 1 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 47,829 likes - 29 songs - 1 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

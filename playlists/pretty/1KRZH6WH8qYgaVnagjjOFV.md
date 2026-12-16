@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/1KRZH6WH8qYgaVnagjjOFV.md) - [plain]
 
 > Christian Hits Now \| Best Christian songs of 2026\. NEW CHRISTIAN MUSIC! New Music Friday! Cover: <a href="https://open.spotify.com/artist/7yAymwuYh9RcpX84GSNIq2?si=qRGgP9VyQ5K94cbE8yXDNw">Josiah Queen</a> Halloween fall music  , soaking worship , jelly roll worship  dolly parton rip dolly parton
 
-[SOZO Playlists ](https://open.spotify.com/user/sozoofficial) - 371,354 likes - 154 songs - 9 hr 45 min
+[SOZO Playlists ](https://open.spotify.com/user/sozoofficial) - 371,316 likes - 154 songs - 9 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [out of breath](https://open.spotify.com/track/54REGEH2eXUz959sUIEmwb) | [Josiah Queen](https://open.spotify.com/artist/7yAymwuYh9RcpX84GSNIq2) | [Damascus Road](https://open.spotify.com/album/4X7OVZ40bdXlArLiO2PYUY) | 2:44 |
 | 2 | [Left It In The River](https://open.spotify.com/track/7pE8ZqTCkioWUkdjh7W27u) | [Jamie MacDonald](https://open.spotify.com/artist/0cZttbEqSCC76paqdgVLL4) | [Jamie MacDonald](https://open.spotify.com/album/0y3pWJZ5j2JPYI2K3vPzZp) | 2:58 |
 | 3 | [Heaven On My Mind](https://open.spotify.com/track/5b7IxnWT2Zy4XtGFenLqGs) | [TobyMac](https://open.spotify.com/artist/5VX8hxrcfJWwaTLiqGUHG3), [Forrest Frank](https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ) | [Heaven On My Mind](https://open.spotify.com/album/4wWhd8j1TtcaXmdD2EgkFm) | 3:01 |
-| 4 | [What A Miracle Feels Like](https://open.spotify.com/track/1oEl1JTGnCzu9pFtXtQhCK) | [Tauren Wells](https://open.spotify.com/artist/3SKza3YPBri1k43LB1Tqy4) | [Breathe On It](https://open.spotify.com/album/6MVFE0ur2YQDrG6Hdo5V0w) | 6:19 |
+| 4 | [What A Miracle Feels Like \- Studio](https://open.spotify.com/track/1oEl1JTGnCzu9pFtXtQhCK) | [Tauren Wells](https://open.spotify.com/artist/3SKza3YPBri1k43LB1Tqy4) | [Breathe On It](https://open.spotify.com/album/6MVFE0ur2YQDrG6Hdo5V0w) | 6:19 |
 | 5 | [Who I Am To You](https://open.spotify.com/track/0m8LZQ4U90ztxmsanrSx9g) | [Anne Wilson](https://open.spotify.com/artist/75JvBeqW4BJ4xgnbMAq6MN) | [Who I Am To You](https://open.spotify.com/album/4EOaaVcUrGgEA1lg2DBd8v) | 3:10 |
 | 6 | [Doxology \(All Praise\)](https://open.spotify.com/track/1DzcXks7Lsa4Zc6wuB2yt4) | [Cody Carnes](https://open.spotify.com/artist/7apN8bBgl19E0Ona9pvPq0), [Kari Jobe Carnes](https://open.spotify.com/artist/3VTWrobRnI633EBuUSfyw3) | [Doxology \(All Praise\)](https://open.spotify.com/album/0u87RNAoGcLHPxpmJljLWm) | 6:59 |
 | 7 | [demons](https://open.spotify.com/track/5HXFe0eb5lCfJpsqoqIbRS) | [Josiah Queen](https://open.spotify.com/artist/7yAymwuYh9RcpX84GSNIq2) | [demons](https://open.spotify.com/album/6KAkZgA0rnazv1gQKLcOyW) | 3:10 |

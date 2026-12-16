@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax3gAAAAAADBUoPcDVvEhyB+u3dDNM/R",
+  "snapshot_id": "ax8xgAAAAADJQoCt3dzwnMvWncQ7tK8d",
   "tracks": [
     {
       "added_at": null,
@@ -260,9 +260,9 @@
           "url": "https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj"
         }
       ],
-      "duration_ms": 224647,
-      "name": "Bleep Bloop",
-      "url": "https://open.spotify.com/track/0R8bN6f8C1lYzKHXZXMzdR"
+      "duration_ms": 138935,
+      "name": "My Bones",
+      "url": "https://open.spotify.com/track/10PZkDsZgIziek73hpqrsT"
     },
     {
       "added_at": null,
@@ -308,9 +308,9 @@
           "url": "https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj"
         }
       ],
-      "duration_ms": 138935,
-      "name": "My Bones",
-      "url": "https://open.spotify.com/track/10PZkDsZgIziek73hpqrsT"
+      "duration_ms": 224647,
+      "name": "Bleep Bloop",
+      "url": "https://open.spotify.com/track/0R8bN6f8C1lYzKHXZXMzdR"
     },
     {
       "added_at": null,

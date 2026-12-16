@@ -4,7 +4,7 @@
 
 > 日本のインディー・サウンドを特集。The freshest indie sounds from Japan\. cover: HOME
 
-4,193 songs - 11 day 1 hr 45 min
+4,193 songs - 11 day 1 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1113,6 +1113,7 @@
 | [Is The New Album Out Yet?](https://open.spotify.com/track/5ifURZDS0giN09C2usZ7uq) | [Otoboke Beaver](https://open.spotify.com/artist/0HutkALC7kq2L8b9bnZUkq) | [Is The New Album Out Yet?](https://open.spotify.com/album/40GWsNlzUiu4BNVUK3Osr6) | 1:32 | 2026-04-14 | 2026-05-27 |
 | [Is There A Place For You There?](https://open.spotify.com/track/5eWhdtbo3MkD7gTNLxI8yx) | [Shintaro Sakamoto](https://open.spotify.com/artist/4U7i0wRZh9IIHbjuECMyIq) | [Is There A Place For You There?](https://open.spotify.com/album/5abd0pNQtTTfryxayijgcd) | 4:31 | 2025-11-18 | 2026-01-17 |
 | [ISEI \- Live](https://open.spotify.com/track/5yqfQrV58tECLnLjus0rHr) | [bed](https://open.spotify.com/artist/5nJqGF6KUDFS2jVMW9Oix9) | [ISEI \(Live\)](https://open.spotify.com/album/0R0u6CpTlOXPtwmO7AS4iz) | 4:13 | 2023-08-01 | 2023-08-16 |
+| [Iseijin](https://open.spotify.com/track/4eFPeMOzzdIHcndl9TM1cW) | [MONONKVL](https://open.spotify.com/artist/74wEL751mFGO8riAZadLmM) | [Planetary M](https://open.spotify.com/album/1yrZT8uqIYOtmMrRIHDPsA) | 2:45 | 2026-12-15 |  |
 | [Ishibiki Geba Geba Ondo \(feat\. Takefumi Tsujimura\)](https://open.spotify.com/track/6wTGnYp7DJxqHVLECwz0ku) | [VIDEOTAPEMUSIC](https://open.spotify.com/artist/7yyl43NN4h6ZFP1DnbzeaJ), [Takefumi Tsujimura](https://open.spotify.com/artist/05TvTWVEFhrx2BWQOcaUAW) | [Ishibiki Geba Geba Ondo](https://open.spotify.com/album/72Z6zxXIjwK135VjP1iAcf) | 3:35 | 2025-08-05 | 2025-08-13 |
 | [Isoga ba Maware](https://open.spotify.com/track/15Yfq0CAo96UoqOCOpn1pI) | [Kekko Seikatsu](https://open.spotify.com/artist/28PyR5nglcwKOCcjb7BDeA) | [monju](https://open.spotify.com/album/7u2KlIhurUrZB8QSGORbgy) | 4:34 | 2026-04-14 | 2026-04-22 |
 | [Isshoukonomama](https://open.spotify.com/track/60cWyPsmoAicYR6UHQyqoI) | [Mega Shinnosuke](https://open.spotify.com/artist/72owWXEwmyfKq3ajrajPAN) | [Isshoukonomama](https://open.spotify.com/album/4HuZRJ6P8hZxYhQ7CsHfVh) | 4:43 | 2023-05-30 | 2023-06-07 |
@@ -2449,7 +2450,6 @@
 | [Toxic](https://open.spotify.com/track/78i2d6aQU7ybQb09keIB88) | [AFJB](https://open.spotify.com/artist/7B9qARg3Qvpx87Iij3vsTj), [MUD](https://open.spotify.com/artist/6MeckwC4hczGmKEunXKC1Q) | [Toxic](https://open.spotify.com/album/704Egx3Elq12jWZCqDKXxZ) | 4:07 | 2023-09-19 | 2023-09-27 |
 | [TOY](https://open.spotify.com/track/2NcL3BcH9PwVJsYD1s5n9c) | [カブトムシ](https://open.spotify.com/artist/3ceBUhYjqv2J3TbIBXdZSa) | [Panorama Pig](https://open.spotify.com/album/47QCclBzhV8FRhcsEfFRZ4) | 4:18 | 2026-03-24 | 2026-04-01 |
 | [Traces](https://open.spotify.com/track/5b9sdOfsG30qP4ig5zYwDh) | [Michael Kaneko](https://open.spotify.com/artist/36a3BbcVBJMiBGeHzpAxHb) | [Reprise](https://open.spotify.com/album/0e27fGyK96o3H2zGv2WKNu) | 3:13 | 2026-11-03 |  |
-| [Track 2](https://open.spotify.com/track/4eFPeMOzzdIHcndl9TM1cW) | [MONONKVL](https://open.spotify.com/artist/74wEL751mFGO8riAZadLmM) | [Planetary M](https://open.spotify.com/album/1yrZT8uqIYOtmMrRIHDPsA) | 0:00 | 2026-12-15 |  |
 | [Tragedy \(feat\. Chara\)](https://open.spotify.com/track/7EevhKZpfpdBsTa1SH1XXK) | [Gliiico](https://open.spotify.com/artist/0ZNWpCvfaeqJo4sbjlBUmK), [Chara](https://open.spotify.com/artist/2v3eFzDOUnyWP1drW2dPTp) | [Tragedy \(feat\. Chara\)](https://open.spotify.com/album/5gzGABgxD4wfYSY20OHfgQ) | 3:27 | 2024-10-01 | 2024-10-28 |
 | [TRAIN SONG](https://open.spotify.com/track/6QspHcDs2LV4GCX9UIH0H3) | [Have a Nice Day!](https://open.spotify.com/artist/3OQMlq2KOx38J3D9v6aw93) | [DYSTOPIA ROMANCE 5.0](https://open.spotify.com/album/4CgJ5LCT4Or4gf5KYgGLKP) | 3:55 | 2025-04-08 | 2025-04-16 |
 | [trance train](https://open.spotify.com/track/2zGJlbSribLuRKuxN9sPhM) | [4s4ki](https://open.spotify.com/artist/5yCWuaBlu42BKsnW89brND), [YULTRON](https://open.spotify.com/artist/3n2H1XlCyS1WQ0vyVUFEma) | [44th Dimension](https://open.spotify.com/album/0ITDLzVqGFgMWmQeFnmOAN) | 2:58 | 2025-01-28 | 2025-03-17 |
@@ -2553,7 +2553,7 @@
 | [WABISABI](https://open.spotify.com/track/24VnIHZn36lqgWU8sRctn3) | [nikiie](https://open.spotify.com/artist/3TOoTfdVrwDi68aAnrPu7Z) | [WABISABI](https://open.spotify.com/album/5zUFysUWNY9NId9QB5WFLp) | 3:28 | 2023-10-03 | 2023-10-11 |
 | [WABISABI](https://open.spotify.com/track/4rDSi6jw4qPQyyjOMCAOOm) | [nikiie](https://open.spotify.com/artist/3TOoTfdVrwDi68aAnrPu7Z) | [WABISABI](https://open.spotify.com/album/0sk0LboSOCSWowAjmYoALm) | 3:28 | 2023-10-03 | 2023-10-05 |
 | [WACHA](https://open.spotify.com/track/5PZ9S7rWyCQ8fdT4pPXG1T) | [ORESKABAND](https://open.spotify.com/artist/56OQWVhAWYw1yRxD0R2HSR) | [WACHA](https://open.spotify.com/album/20pjam3Y6492zdq31Ow3eo) | 3:19 | 2023-04-18 | 2023-04-26 |
-| [wagamama](https://open.spotify.com/track/570BVRNLi0Q9Ll4INps1jV) | [Sagiri Sól](https://open.spotify.com/artist/7lMbNnC8YEcy8zZDekmhcb), [荒巻勇仁](https://open.spotify.com/artist/2BW1NoGfCO50tNcfZ9Hzkv) | [wagamama](https://open.spotify.com/album/4bqf7U8G1jr32eeEDNXReF) | 4:11 | 2026-11-10 |  |
+| [wagamama](https://open.spotify.com/track/570BVRNLi0Q9Ll4INps1jV) | [Sagiri Sól](https://open.spotify.com/artist/7lMbNnC8YEcy8zZDekmhcb), [Yujin Aramaki](https://open.spotify.com/artist/2VRiqiGtazeRfwKgYg5dlQ) | [wagamama](https://open.spotify.com/album/4bqf7U8G1jr32eeEDNXReF) | 4:11 | 2026-11-10 |  |
 | [waiting for me & you :\)](https://open.spotify.com/track/40Hpo7zHapC61E90XrmIyl) | [Aoto](https://open.spotify.com/artist/3hcgrXE2f4dTzHc1WS4JGs) | [waiting for me & you :\)](https://open.spotify.com/album/7EYIkcFcHntzJ8lGuEyLZm) | 3:45 | 2023-08-15 | 2023-08-23 |
 | [Wake up soon](https://open.spotify.com/track/0siU3JMlnOYfANLVyYXX0D) | [illiomote](https://open.spotify.com/artist/3WT4BJFKhoWN3Mc8TDcH7v) | [Wake up soon](https://open.spotify.com/album/1GRLAC0RJNALOdCRj8pugK) | 3:00 | 2023-03-07 | 2023-03-15 |
 | [Wakusei](https://open.spotify.com/track/65UKCCxa82b4HGlx6zHJfT) | [ohayoumadayarou](https://open.spotify.com/artist/0ZL5ugOFvjh3jWzGS35hKb) | [Wakusei](https://open.spotify.com/album/0fFvAQDktmPVKp4VLI8GEZ) | 3:12 | 2025-11-11 | 2025-11-19 |

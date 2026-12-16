@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 
 > Your personalized GTA Vice City radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,877 likes - 102 songs - 7 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 11,058 likes - 102 songs - 7 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

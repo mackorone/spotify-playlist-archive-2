@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZy0j22jjWNA.md) - [plain]
 
 > New morning mercies\. ☀️
 
-[Spotify](https://open.spotify.com/user/spotify) - 126,824 likes - 100 songs - 6 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 126,829 likes - 100 songs - 6 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZy0j22jjWNA.md) - [plain]
 | 99 | [You Have Made Me Glad](https://open.spotify.com/track/2o6XwbRgn42tK3EphA7Tkv) | [Harvest](https://open.spotify.com/artist/2VbBcqyGs1Q6BPDH9XVQjV) | [Glad](https://open.spotify.com/album/0TBJXPXOzn8eT4X9RP23SE) | 4:08 |
 | 100 | [Declaring Glory \(The Earth Sings its Refrain\)](https://open.spotify.com/track/25iY8eJunK34VUw67CGfv2) | [The Porter's Gate](https://open.spotify.com/artist/3lFjLxwdFzhGr9fhWzE0SW), [Jon Guerra](https://open.spotify.com/artist/0T5EH22oyMja9UmN0Rz95o), [Audrey Assad](https://open.spotify.com/artist/1GKYNY4rIPnOuTfC0J1IWw), [Page CXVI](https://open.spotify.com/artist/5TB43hYVZMxI193JCzyQJb) | [Declaring Glory \(The Earth Sings its Refrain\)](https://open.spotify.com/album/2PFCrEIXHm6Cx5F6Awk6qI) | 4:23 |
 
-Snapshot ID: `AAAAACXoVC9fTd8MLj9yFN87gNaCLre2`
+Snapshot ID: `AAAAAIVcjFNAjSMAuOQaw4cRWU0wy6Jg`

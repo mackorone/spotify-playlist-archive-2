@@ -6712,7 +6712,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 196625,
       "name": "Fate",
       "url": "https://open.spotify.com/track/1j1nIG5Lp7vMu7lz49HYOT"
@@ -14982,7 +14982,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 271933,
       "name": "Out on the Weekend - 2009 Remaster",
       "url": "https://open.spotify.com/track/7DqktFsRwJa0XDFPMjV1xJ"
@@ -24316,6 +24316,24 @@
       "duration_ms": 232666,
       "name": "\u6b63\u3057\u3044\u8857",
       "url": "https://open.spotify.com/track/6HV4pHx1HpJxV8tYf5Fp4q"
+    },
+    {
+      "album": {
+        "name": "\u6d6e\u8e81",
+        "url": "https://open.spotify.com/album/0PjUemJfxRF4GTwVHJ6Dml"
+      },
+      "artists": [
+        {
+          "name": "Faye Wong",
+          "url": "https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156666,
+      "name": "\u7121\u5e38",
+      "url": "https://open.spotify.com/track/0jtSFAf3BJP0QX0VJU1Luo"
     },
     {
       "album": {

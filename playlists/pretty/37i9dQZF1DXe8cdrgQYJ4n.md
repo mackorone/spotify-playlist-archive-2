@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe8cdrgQYJ4n.md) - [plain]
 
 > Single and thriving\. Confidence\-boosting K\-pop tracks for loving yourself\. 혼자여도 빛나는 나를 위해, 자신감을 높여주는 음악을 들어보세요.
 
-[Spotify](https://open.spotify.com/user/spotify) - 21,384 likes - 60 songs - 3 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 21,385 likes - 60 songs - 3 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

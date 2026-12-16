@@ -11573,6 +11573,24 @@
     },
     {
       "album": {
+        "name": "U & I",
+        "url": "https://open.spotify.com/album/25pqVBr2l9TX991CVYhgIz"
+      },
+      "artists": [
+        {
+          "name": "DJ Seinfeld",
+          "url": "https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237969,
+      "name": "U & I",
+      "url": "https://open.spotify.com/track/7eo41j7dIQhLHIn3NNEgZP"
+    },
+    {
+      "album": {
         "name": "U Can\u2019t Come Home",
         "url": "https://open.spotify.com/album/6L71fSWcS2PbjB6B9slBqO"
       },

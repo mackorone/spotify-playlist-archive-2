@@ -4,7 +4,7 @@
 
 > The perfect backdrop to an evening spent relaxing in solitude.
 
-588 songs - 2 day 4 hr 11 min
+589 songs - 2 day 4 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -478,6 +478,7 @@
 | [Stream](https://open.spotify.com/track/16w6mm1Wg1dD9Nqkl720O0) | [Tord Gustavsen Trio](https://open.spotify.com/artist/3aTJxwDLCqCNvjrG7USP1a) | [Stream](https://open.spotify.com/album/4pH0Oy0jxql2EanMDhiMde) | 7:03 | 2022-03-10 |  |
 | [Street Of Dreams](https://open.spotify.com/track/6lpUeTYRtxreTFCUkUHYxr) | [Bill Charlap Trio](https://open.spotify.com/artist/5isSr1JUeHt5cgh8oWz1Ja) | [Street Of Dreams](https://open.spotify.com/album/61y1rgjqARtBJxEn4WEPPr) | 5:20 | 2021-11-14 | 2026-03-21 |
 | [Summer Rain](https://open.spotify.com/track/4eoJSIPKVrVbeTgXm6x7RP) | [The New Conrad Miller Trio](https://open.spotify.com/artist/2htYviZDtSDGwh3RcGIYGp) | [Con Alma](https://open.spotify.com/album/5o1glhabZSTcpB2Sv9dUNf) | 6:19 | 2023-08-03 | 2026-01-15 |
+| [Sunset in Girona](https://open.spotify.com/track/0gueecMrOEPoAHtvPQQQz9) | [Noah Preminger](https://open.spotify.com/artist/2WUAJpHBpYwRyY17woH3f0), [Max Light](https://open.spotify.com/artist/6yoS76N7K5FWdyu5abOzDv) | [Stitching Life](https://open.spotify.com/album/68EpCSWyLFQynMt7nXFcmb) | 4:41 | 2026-12-16 |  |
 | [Swept Away](https://open.spotify.com/track/2HfccyKw1vmXFEoOH87FCT) | [Marc Johnson](https://open.spotify.com/artist/3AT9157jK9F2gMSViMdRUH), [Eliane Elias](https://open.spotify.com/artist/4qKIiUdFND09cgGOc5kfoR) | [Swept Away](https://open.spotify.com/album/3Y9niedNuNGE9JcdX9qrIj) | 6:18 | 2020-05-02\* |  |
 | [Tango for One](https://open.spotify.com/track/66zKqUaMX5F445Ux0FRNwt) | [Søren Bebe Trio](https://open.spotify.com/artist/32sqNe2WFtog9WufAVd8EI) | [Tango for One](https://open.spotify.com/album/4NUENIWtAH1KL422uAhE5A) | 4:24 | 2026-08-21 |  |
 | [Tarde](https://open.spotify.com/track/2EXxg3UZwWqMCgs1gUHEgU) | [Ryan Keberle’s Collectiv do Brasil](https://open.spotify.com/artist/0PavNAppAaVNfy94CBCmWg) | [Sonhos da Esquina](https://open.spotify.com/album/7mKm2xYfdqz3DUzxOVaSAQ) | 5:32 | 2022-03-17 | 2023-10-04 |

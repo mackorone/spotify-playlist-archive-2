@@ -8435,6 +8435,24 @@
     },
     {
       "album": {
+        "name": "Just For Me",
+        "url": "https://open.spotify.com/album/2Kp4MmQE1LLsfNAN2GmoaB"
+      },
+      "artists": [
+        {
+          "name": "Kiss the Scientist",
+          "url": "https://open.spotify.com/artist/1alVwzJcTRfM6ZpYogjETs"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144874,
+      "name": "Just For Me",
+      "url": "https://open.spotify.com/track/3BdX3874yqU5q3GlBKdUGq"
+    },
+    {
+      "album": {
         "name": "Karma Too Close",
         "url": "https://open.spotify.com/album/1e0UiI1obOMLnuCmfQESyJ"
       },

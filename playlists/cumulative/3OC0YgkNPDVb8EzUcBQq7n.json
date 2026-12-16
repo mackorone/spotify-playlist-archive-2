@@ -2767,6 +2767,24 @@
     },
     {
       "album": {
+        "name": "Rabbit Run (Run Rabbit)",
+        "url": "https://open.spotify.com/album/4AFXEVdwVYAX7IcDjGF0bO"
+      },
+      "artists": [
+        {
+          "name": "Mollie Elizabeth",
+          "url": "https://open.spotify.com/artist/7a5GcLbKGNuyqIfl6mw99Z"
+        }
+      ],
+      "date_added": "2026-11-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189111,
+      "name": "Rabbit Run (Run Rabbit)",
+      "url": "https://open.spotify.com/track/1R3Gy6oW42C8atZHSy8om4"
+    },
+    {
+      "album": {
         "name": "Relationships",
         "url": "https://open.spotify.com/album/1suyd6SSJJq9yOu1tH4LB1"
       },
@@ -2818,24 +2836,6 @@
       "duration_ms": 251327,
       "name": "Run Away With Me",
       "url": "https://open.spotify.com/track/6uIKIVwiGB6duZ0rVGYDee"
-    },
-    {
-      "album": {
-        "name": "Run Rabbit",
-        "url": "https://open.spotify.com/album/4AFXEVdwVYAX7IcDjGF0bO"
-      },
-      "artists": [
-        {
-          "name": "Mollie Elizabeth",
-          "url": "https://open.spotify.com/artist/7a5GcLbKGNuyqIfl6mw99Z"
-        }
-      ],
-      "date_added": "2026-11-04",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 189111,
-      "name": "Run Rabbit",
-      "url": "https://open.spotify.com/track/1R3Gy6oW42C8atZHSy8om4"
     },
     {
       "album": {

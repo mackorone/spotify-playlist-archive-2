@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSrqNVMcxGKc.md) - [plain]
 
 > Tous les classiques du rap français dans une seule playlist ! Photo : 113
 
-[Spotify](https://open.spotify.com/user/spotify) - 399,680 likes - 60 songs - 4 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 399,689 likes - 60 songs - 4 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSrqNVMcxGKc.md) - [plain]
 | 43 | [La fièvre](https://open.spotify.com/track/0t4J6vsfIb5wtYcSdht9yy) | [Suprême NTM](https://open.spotify.com/artist/4ko6Ysxtvx9EY9GEFslrIz) | [Paris sous les bombes](https://open.spotify.com/album/6JebPktdIx7M8WzADPZaD8) | 4:05 |
 | 44 | [Les flammes du mal](https://open.spotify.com/track/341Hd6DCztJk6CW6j0tTzz) | [Passi](https://open.spotify.com/artist/41o2A93SPxIUxsy5HQjvul), [White & Spirit](https://open.spotify.com/artist/7vnq1R9eOl216EvDl4wcpa) | [Ma 6\-t va crack\-er \(Bande originale du film\)](https://open.spotify.com/album/4gjm9znE6pvMv0gf6X8BCw) | 4:09 |
 | 45 | [Aiguisé comme une lame](https://open.spotify.com/track/4JTviRADkTsRQiP2XciEXn) | [Raggasonic](https://open.spotify.com/artist/4OrbnwBMY5oJJZuJpxr66U), [Suprême NTM](https://open.spotify.com/artist/4ko6Ysxtvx9EY9GEFslrIz) | [raggasonic](https://open.spotify.com/album/2X2celqGIyavwzarmQaPG7) | 4:03 |
-| 46 | [Undaground connexion](https://open.spotify.com/track/0HHG5v9DKrvsCuXG1pUJ5p) | [Assasin](https://open.spotify.com/artist/5Rvs4rQWz3s8S1U9HQDJXO), [Supernatural](https://open.spotify.com/artist/3imos1CMHVKIIqsh3RWcl9) | [100% Classique Rap Français, vol\. 1](https://open.spotify.com/album/52EIzWwL809gvcGzoVGCrr) | 6:13 |
+| 46 | [Undaground connexion](https://open.spotify.com/track/0HHG5v9DKrvsCuXG1pUJ5p) | [Assasin](https://open.spotify.com/artist/6ltqwWgtBaBBXkDAbWih7H), [Supernatural](https://open.spotify.com/artist/3imos1CMHVKIIqsh3RWcl9) | [100% Classique Rap Français, vol\. 1](https://open.spotify.com/album/52EIzWwL809gvcGzoVGCrr) | 6:13 |
 | 47 | [Dans ma rue \- High for the Chronic !](https://open.spotify.com/track/3DTl0VOkyprQN95ljYlHDj) | [Doc Gynéco](https://open.spotify.com/artist/4GX9CqwqWtb76wuXwbXR6b) | [Première consultation \(Edition 20ème anniversaire\)](https://open.spotify.com/album/0VB37oH6NUjdAlKlpU40yn) | 4:01 |
 | 48 | [Patate de forain](https://open.spotify.com/track/2VMzuaMP2YP6F0xIA4hoch) | [Seth Gueko](https://open.spotify.com/artist/5SZayIKDZvxXaJrxLfnIRN), [Sefyu](https://open.spotify.com/artist/2OULCPo7k0vPKlEZimhaVc) | [Barillet plein](https://open.spotify.com/album/1uPOLMHkIj1AUWfEiCHyUv) | 4:14 |
 | 49 | [Si loin de toi](https://open.spotify.com/track/6VxXw3DSh1IKt24Lf66SJK) | [Pit Baccardi](https://open.spotify.com/artist/5Gf71JW8QjF77ELQ94JX38), [Pierro](https://open.spotify.com/artist/58hXWiom9Djj8r2N3P56To) | [Pit Baccardi](https://open.spotify.com/album/6ELMmC0DMrd6ImIWT3z2Ov) | 4:36 |

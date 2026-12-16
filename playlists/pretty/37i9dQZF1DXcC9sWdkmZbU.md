@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcC9sWdkmZbU.md) - [plain]
 
 > Christian & Gospel songs for the whole family.
 
-[Spotify](https://open.spotify.com/user/spotify) - 153,823 likes - 100 songs - 5 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 153,832 likes - 100 songs - 5 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcC9sWdkmZbU.md) - [plain]
 | 99 | [Great Friend](https://open.spotify.com/track/0X6blOgOOxkQKOSt4jCsLz) | [3 Little Words](https://open.spotify.com/artist/23K2JBtvsNQYioId55a62H) | [Great Friend](https://open.spotify.com/album/0DCZaJXr3Y5pHFM4dLcAVG) | 2:43 |
 | 100 | [A Better Song \(Inspired by the book, “The Heart Who Wanted to Sing” by Beth Guckenberger\)](https://open.spotify.com/track/6Bzg7W7srn2n91cazUIcHR) | [Yancy](https://open.spotify.com/artist/3hm9cA8c92CwJnCIaGqaEu) | [A Better Song \(Inspired by the book, “The Heart Who Wanted to Sing” by Beth Guckenberger\)](https://open.spotify.com/album/5aByZBN1zW6INKgllKgd4z) | 3:21 |
 
-Snapshot ID: `AAAAAC1z+p0Ers8nhxaQjSpEk0iz9PwV`
+Snapshot ID: `AAAAADRA+DtkwL4wgEsTMJKAW496T+qE`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 
 > 洋楽を中心に今週の新曲をチェック。Justice, Post Malone, The Chainsmokers, Bebe Rexha and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 176,802 likes - 54 songs - 3 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 176,782 likes - 54 songs - 3 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 | 14 | [I Will Wait For You](https://open.spotify.com/track/1Ok9fT7UlX5bdQjdYBpu3b) | [The Chainsmokers](https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp) | [I Will Wait For You](https://open.spotify.com/album/4o7H2YxsDqUqY8T4egTNex) | 3:34 |
 | 15 | [Chair](https://open.spotify.com/track/4cZmqx53yxuKUeCO6QADtD) | [Kyary Pamyu Pamyu](https://open.spotify.com/artist/7Gh6fW49xfXLP8DTWaLVJP) | [Chair](https://open.spotify.com/album/1ZF4hY4w3jss6ibmGUH2FT) | 2:29 |
 | 16 | [Don't Latch](https://open.spotify.com/track/5XfnwGkjonWkFyIIokY4Sp) | [BXKS](https://open.spotify.com/artist/2YEOMpI5fq8pz4BeJjoAsQ) | [Don't Latch](https://open.spotify.com/album/4sQxu6oK7f8i6c30lmWiVe) | 1:27 |
-| 17 | [Angel Of My Dreams](https://open.spotify.com/track/3GZraTxinfV1O3h3AlMzFN) | [JADE](https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3) | [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1) | 3:17 |
+| 17 | [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg) | [JADE](https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3), [Lara Raj](https://open.spotify.com/artist/6s4Dce8eaUfrEDjwPkLfzG) | [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1) | 3:33 |
 | 18 | [Summer Is A State of Mind](https://open.spotify.com/track/6RUoZKdOqUib3POoMx3H9I) | [Bebe Rexha](https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb) | [DIRTY BLONDE: CHEMICAL CUT](https://open.spotify.com/album/2UJ9Bh6ng8pQnDGZDtnA90) | 3:17 |
 | 19 | [バディーズ](https://open.spotify.com/track/4UtXKlLiT9lJfdVa6UVFnZ) | [SixTONES](https://open.spotify.com/artist/7dhueqtbx2NVq1leXyqaNl) | [バディーズ](https://open.spotify.com/album/56eP6c78fcXlYvoLzccC3E) | 3:11 |
 | 20 | [TURN UP](https://open.spotify.com/track/3UxuWsHQ9QNDezkLHw1oHN) | [TAKARA](https://open.spotify.com/artist/1jud6e6wDZvCfqWeAcEZk0) | [2:FACE](https://open.spotify.com/album/3GXdSIY2CwJQX3fubdoEzE) | 2:56 |
@@ -63,4 +63,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 | 53 | [Ever Since You Left](https://open.spotify.com/track/725iWHRSbIZHQhQAH1CmQN) | [Wyclef Jean](https://open.spotify.com/artist/7aBzpmFXB4WWpPl2F7RjBe), [1Panic](https://open.spotify.com/artist/4OdVeyyzpTjMdSPP3L5fUm), [Lila Iké](https://open.spotify.com/artist/0uAUrmEQbwcDFzg0v7VicO) | [One Night In Kingston \- Quantum Leap, Vol\. 3](https://open.spotify.com/album/2Zu2JHBSlEFNPfOm1f9SdO) | 3:53 |
 | 54 | [lilac](https://open.spotify.com/track/2PYVsk7e1l7WT4Ei1B4EB3) | [Oklou](https://open.spotify.com/artist/6fFcUOFcbjeIuEomuUthkw), [Rob](https://open.spotify.com/artist/08MbVpIfR68DibfHcDYaUe) | [In Waves \(Original Soundtrack\)](https://open.spotify.com/album/2GIrthQ8FcBeNKLrXpwayO) | 4:00 |
 
-Snapshot ID: `AAAAAJWNXLBoCb9A0icNKm17TzxA5+AX`
+Snapshot ID: `AAAAAPOgj8bIkg4yThTUiBgv28T6qyYM`

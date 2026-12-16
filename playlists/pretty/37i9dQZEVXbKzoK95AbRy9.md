@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKzoK95AbRy9.md) - [plain]
 
 > Your weekly update of the most played tracks right now \- Brazil.
 
-[Spotify](https://open.spotify.com/user/spotify) - 249,918 likes - 50 songs - 3 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 249,951 likes - 50 songs - 3 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKzoK95AbRy9.md) - [plain]
 | 49 | [Diário de um Cafajeste](https://open.spotify.com/track/6kaWah1Acn1dtNjAy6sm1p) | [DJ Oreia](https://open.spotify.com/artist/1b8S7EPzdckRyIh0uSbOMI), [Mc Lele JP](https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY), [MC Meno K](https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK), [MC Ryan SP](https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY), [MC Tuto](https://open.spotify.com/artist/6aoGgTKGqtsjj48ymcNs4Z), [Mc Negão Original](https://open.spotify.com/artist/4LHTgACY32k94VDjenF0nP) | [Diário de um Cafajeste](https://open.spotify.com/album/3KcnMYtFSEkkHfNsy6KwuA) | 5:57 |
 | 50 | [OLHA A MORAL \- Ao Vivo](https://open.spotify.com/track/5pf1m4jd25Z23seuTewHv3) | [Luan Santana](https://open.spotify.com/artist/3qvcCP2J0fWi0m0uQDUf6r) | [ALÉM DO REGISTRO \(Ao Vivo\)](https://open.spotify.com/album/2ASWQHJFKO2fRk1mwHurwr) | 2:39 |
 
-Snapshot ID: `MrQ8oAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrUpWAAAAAAAAAAAAAAAAAAAAAAAAGVu`

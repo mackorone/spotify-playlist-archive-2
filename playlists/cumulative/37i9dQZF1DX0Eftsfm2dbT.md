@@ -4,7 +4,7 @@
 
 > ヒップホップの最新トレンドをここでチェック！ Cover: Awich, Kohjiya, T\-Pablow / 水曜更新。マイライブラリに保存して毎週チェックしよう
 
-3,267 songs - 6 day 18 hr 56 min
+3,268 songs - 6 day 18 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2956,6 +2956,7 @@
 | [こんな日は](https://open.spotify.com/track/7HKhGLOcEBQoRLOCZqhcg5) | [LANA](https://open.spotify.com/artist/4dEHIhldHT2U8CMQ6nNgDT), [Elle Teresa](https://open.spotify.com/artist/3eP3EbQEnina3kh1UTNvbj) | [こんな日は](https://open.spotify.com/album/2G0dlVPEasPaP53aWvS9Z9) | 3:07 | 2026-03-17 | 2026-07-01 |
 | [さいわい](https://open.spotify.com/track/7ijZPuMcgOupG4jlhfDcdy) | [VOLOJZA](https://open.spotify.com/artist/4668NHC8JYfpDOCBKAW5md) | [さいわい](https://open.spotify.com/album/6ppBcqPjlkkXiLhGs3fQuq) | 2:16 | 2024-08-07 | 2024-08-21 |
 | [さなぎ](https://open.spotify.com/track/2TwgPsYzfrAsMKNuup3s4H) | [Yaffle](https://open.spotify.com/artist/2BbGifSrMGEgvUXLypUWzV), [Skaai](https://open.spotify.com/artist/4L05lOQs0iZSVhrnnqS66E) | [ブルーピリオド\(Music From The Motion Picture\)](https://open.spotify.com/album/0ScXALKmtqwtcpjkoaJTyz) | 2:37 | 2024-08-07 | 2024-09-04 |
+| [しゃーねーわ \(feat\. Yog\*\)](https://open.spotify.com/track/0cdx4Gr1GPb0sPLB4yHxZa) | [Filix王](https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC), [Yog\*](https://open.spotify.com/artist/4Yu1jfEQO3TLm9sT1JapUw) | [大雪](https://open.spotify.com/album/1EblRHiFWn9VUO3AXmCOxs) | 2:50 | 2026-12-16 |  |
 | [しょうがない \(feat\. Jellyy\)](https://open.spotify.com/track/2pfwEVhSY8grQUdmkGZ0o0) | [Nagatomi](https://open.spotify.com/artist/5LyOGpd5lN1H7H6yaMyss4), [jellyy](https://open.spotify.com/artist/5dSu6mjOtLlmE209ifesMt) | [NAGATOMI; PART ONE](https://open.spotify.com/album/7G8PyFLtYfgqKcEeND7ZVr) | 3:05 | 2026-12-01 |  |
 | [ずっとフロウ](https://open.spotify.com/track/3Gr9mtAwzuZ5bvWD9P9KQQ) | [Nyture](https://open.spotify.com/artist/21WTkPiS6pwSvpdwhzXyUJ) | [ずっとフロウ](https://open.spotify.com/album/4WYQObkTiYyFHqcNHooTRp) | 2:14 | 2024-07-30 | 2024-08-07 |
 | [そういえばさ](https://open.spotify.com/track/67tDM0mNG094Pjs7OYrEoG) | [LIL SOFT TENNIS](https://open.spotify.com/artist/4W0x6vtaXBRGr5hPMYcrmQ) | [そういえばさ](https://open.spotify.com/album/51WVp8jC7FRxncclDbzdGR) | 2:18 | 2024-07-02 | 2024-08-14 |

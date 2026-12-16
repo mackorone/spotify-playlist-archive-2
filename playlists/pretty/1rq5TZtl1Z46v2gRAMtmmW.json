@@ -1,12 +1,12 @@
 {
   "description": "",
-  "num_followers": 32086,
+  "num_followers": 32096,
   "original_name": "Ninja Tune // New Releases",
   "owner": {
     "name": "Ninja Tune",
     "url": "https://open.spotify.com/user/ninja-tune"
   },
-  "snapshot_id": "AAASheKJ3j0TKGPN969/iCCyyGpE1hzt",
+  "snapshot_id": "AAAShsXNLX8xyiW+rOxkxv8zg0Q/KYDf",
   "tracks": [
     {
       "added_at": "2026-10-20 19:13:48",
@@ -1955,6 +1955,22 @@
       "duration_ms": 193903,
       "name": "All About You",
       "url": "https://open.spotify.com/track/4NCWtl5MC0XUA7cG6ztTIB"
+    },
+    {
+      "added_at": "2026-12-15 22:52:55",
+      "album": {
+        "name": "U & I",
+        "url": "https://open.spotify.com/album/25pqVBr2l9TX991CVYhgIz"
+      },
+      "artists": [
+        {
+          "name": "DJ Seinfeld",
+          "url": "https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q"
+        }
+      ],
+      "duration_ms": 237969,
+      "name": "U & I",
+      "url": "https://open.spotify.com/track/7eo41j7dIQhLHIn3NNEgZP"
     }
   ],
   "unique_name": "Ninja Tune // New Releases",

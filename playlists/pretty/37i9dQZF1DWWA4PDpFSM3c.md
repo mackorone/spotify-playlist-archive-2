@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWA4PDpFSM3c.md) - [plain]
 
 > Mellow down the mood with these Telugu tracks<br/>Cover: Dear Comrade
 
-[Spotify](https://open.spotify.com/user/spotify) - 114,658 likes - 50 songs - 3 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 114,681 likes - 50 songs - 3 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWA4PDpFSM3c.md) - [plain]
 | 15 | [Arare Arare](https://open.spotify.com/track/4siD8OfWU2SrxAam41kgpJ) | [Karthik](https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD) | [Happy Days](https://open.spotify.com/album/3zwlmA5XSHN0ovt9Y0Vkjk) | 4:59 |
 | 16 | [Rooba Rooba](https://open.spotify.com/track/7gVqTSJ4Mr5uKkM9yhQKop) | [Shahil Hada](https://open.spotify.com/artist/4Rn2NNAPBegkcTSPz54jcc), [Chinmayi](https://open.spotify.com/artist/5UJ2sHO2ELrgW6aXeRLTQQ) | [Orange](https://open.spotify.com/album/4lydrnVdmsWCMMfk0S8Khj) | 5:14 |
 | 17 | [Atu Itu Ooguthu](https://open.spotify.com/track/24K2mrj2EdYowxLweHaEAl) | [Mickey J\. Meyer](https://open.spotify.com/artist/0WiZi3Q419nMpAQEqfBCbk), [Sreerama Chandra](https://open.spotify.com/artist/2bfyLSCw72lQ5qoD8cdVBB), [Anantha Sriram](https://open.spotify.com/artist/5wE0KHIPasAq9oKW3PkDpq) | [Life Is Beautiful](https://open.spotify.com/album/31evgMUroCibkdMwan4s0W) | 5:27 |
-| 18 | [Muvvala Navakala](https://open.spotify.com/track/2ejFoHXs1ik9nCJeFaajmu) | [Devi Sri Prasad](https://open.spotify.com/artist/5sSzCxHtgL82pYDvx2QyEU), [S\. P\. Balasubrahmanyam](https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8), [K\. S\. Chithra](https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH) | [Pournamy](https://open.spotify.com/album/1kzQvmk8hEdMWXqM31ddaE) | 5:07 |
+| 18 | [Muvvala Navakala](https://open.spotify.com/track/2ejFoHXs1ik9nCJeFaajmu) | [Devi Sri Prasad](https://open.spotify.com/artist/5sSzCxHtgL82pYDvx2QyEU), [S\. P\. Balasubrahmanyam](https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8), [K\. S\. Chithra](https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH), [Sirivennela Seetharama Sastry](https://open.spotify.com/artist/6AgipdEVghvFGPxilhdrBO) | [Pournamy](https://open.spotify.com/album/1kzQvmk8hEdMWXqM31ddaE) | 5:07 |
 | 19 | [Taanu Nenu](https://open.spotify.com/track/4mWLe7ZircrFST9RPCQklC) | [A.R\. Rahman](https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG), [Vijay Prakash](https://open.spotify.com/artist/4iA6bUhiZyvRKJf4FNVX39), [Anantha Sriram](https://open.spotify.com/artist/5wE0KHIPasAq9oKW3PkDpq) | [Saahasam Swaasaga Saagipo](https://open.spotify.com/album/2AVXf1Pdi3oud8FQ6NcC2S) | 4:13 |
 | 20 | [Chilipiga](https://open.spotify.com/track/5J3Gykr4QdXzgbRGlusUrM) | [Karthik](https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD) | [Orange](https://open.spotify.com/album/4lydrnVdmsWCMMfk0S8Khj) | 5:28 |
 | 21 | [Ramachakkani Sitha](https://open.spotify.com/track/7l5fS4lbkdwzteVyE6s2IO) | [Gayathri](https://open.spotify.com/artist/2Ah48tA0TPqph0m9snNNxM) | [Godavari](https://open.spotify.com/album/2OyJ5P81elIOSPFSj2gnkE) | 3:51 |

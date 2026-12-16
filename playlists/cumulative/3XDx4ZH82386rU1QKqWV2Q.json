@@ -585,6 +585,24 @@
     },
     {
       "album": {
+        "name": "Afterglow",
+        "url": "https://open.spotify.com/album/5F7PP9suOSsrZTjbbHZpo8"
+      },
+      "artists": [
+        {
+          "name": "August Eliasson",
+          "url": "https://open.spotify.com/artist/2SV8FIOw3l2WcH0Ym4044S"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 287644,
+      "name": "Afterglow",
+      "url": "https://open.spotify.com/track/6YxMq0oo0aa0l8zzLEFst4"
+    },
+    {
+      "album": {
         "name": "Ain't No Biz",
         "url": "https://open.spotify.com/album/5DtHQH7HINe0bChMotibhI"
       },
@@ -7611,6 +7629,32 @@
     },
     {
       "album": {
+        "name": "I'LL SEE MYSELF OUT",
+        "url": "https://open.spotify.com/album/3uO7tOfEi6ecI0tLecVcBg"
+      },
+      "artists": [
+        {
+          "name": "Penn Francis",
+          "url": "https://open.spotify.com/artist/0czpVQFfFZB1V0mWwqaQmr"
+        },
+        {
+          "name": "Ron Castaway",
+          "url": "https://open.spotify.com/artist/01X3mwo3XymPJlbeYdWWjG"
+        },
+        {
+          "name": "Killmoure",
+          "url": "https://open.spotify.com/artist/2nUFyoPjIZL5ppBI5nd3jl"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145750,
+      "name": "ICEWALL",
+      "url": "https://open.spotify.com/track/2CJCGdu60T3KQJ4sbgaOTd"
+    },
+    {
+      "album": {
         "name": "IDONTWANNAWAKEUP",
         "url": "https://open.spotify.com/album/01pnnJ4Ls3pQsCnJTOWd5R"
       },
@@ -11987,6 +12031,24 @@
     },
     {
       "album": {
+        "name": "Pique",
+        "url": "https://open.spotify.com/album/3CEugfaE8zjSJg8uRR5u5g"
+      },
+      "artists": [
+        {
+          "name": "ofSAiNT",
+          "url": "https://open.spotify.com/artist/1AouCGvSjZCGl99egROZVj"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 113538,
+      "name": "Pique",
+      "url": "https://open.spotify.com/track/5mCQ2WOAg3DrSvrW8qUwSK"
+    },
+    {
+      "album": {
         "name": "PISTOL RAIN",
         "url": "https://open.spotify.com/album/1aRwdtXo8iFghwZiH88yW4"
       },
@@ -12978,7 +13040,7 @@
       ],
       "date_added": "2026-09-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 99288,
       "name": "RITMADA QUE VICIA",
       "url": "https://open.spotify.com/track/6eADbwVSH7H6WM0SKxnq3g"
@@ -16756,6 +16818,24 @@
       "duration_ms": 175400,
       "name": "Way Too Lit",
       "url": "https://open.spotify.com/track/7h6TIAagxDA1F1ava16ly0"
+    },
+    {
+      "album": {
+        "name": "We Fell in Love",
+        "url": "https://open.spotify.com/album/71pVkAvcpriGL8iXQTfbuk"
+      },
+      "artists": [
+        {
+          "name": "Electro Skunk",
+          "url": "https://open.spotify.com/artist/5ZMWndjd61gX4aO6GRgy7F"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 323571,
+      "name": "We Fell in Love",
+      "url": "https://open.spotify.com/track/1Xl4ultpNG4HvNbuEmPLS4"
     },
     {
       "album": {

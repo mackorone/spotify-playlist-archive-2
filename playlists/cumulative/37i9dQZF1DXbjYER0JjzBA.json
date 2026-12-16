@@ -153,6 +153,24 @@
     },
     {
       "album": {
+        "name": "A Very Special Christmas 2",
+        "url": "https://open.spotify.com/album/2GNgVTfKQEKi4k5RMjoQkM"
+      },
+      "artists": [
+        {
+          "name": "Tom Petty and the Heartbreakers",
+          "url": "https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254200,
+      "name": "Christmas All Over Again",
+      "url": "https://open.spotify.com/track/30SNjazZhzunhAWCjhdyyD"
+    },
+    {
+      "album": {
         "name": "Harry Potter and The Sorcerer's Stone Original Motion Picture Soundtrack",
         "url": "https://open.spotify.com/album/6zeHM5CV0CjcS0K8ouWE4N"
       },
@@ -225,6 +243,32 @@
     },
     {
       "album": {
+        "name": "A Very Jonas Christmas Movie (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/1IJDQOKfMGSDKy1St3nJVc"
+      },
+      "artists": [
+        {
+          "name": "Jonas Brothers",
+          "url": "https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD"
+        },
+        {
+          "name": "Disney",
+          "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO"
+        },
+        {
+          "name": "Kenny G",
+          "url": "https://open.spotify.com/artist/6I3M904Y9IwgDjrQ9pANiB"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204697,
+      "name": "Coming Home This Christmas",
+      "url": "https://open.spotify.com/track/5HmoDF89unDD6P2Mhylpcx"
+    },
+    {
+      "album": {
         "name": "Frozen (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/2lfqRceJLjF8rSeo5P7SWW"
       },
@@ -266,7 +310,7 @@
       ],
       "date_added": "2023-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 182158,
       "name": "First Christmas (That I Loved You) - From The Netflix Film Let It Snow",
       "url": "https://open.spotify.com/track/5GEVVAnsDePwDMHKDunpda"
@@ -338,7 +382,7 @@
       ],
       "date_added": "2023-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 225440,
       "name": "Gumption",
       "url": "https://open.spotify.com/track/207Bvb5saweIULXphE94Y8"
@@ -432,7 +476,7 @@
       ],
       "date_added": "2023-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 154960,
       "name": "I Still Believe in Santa Claus - North Pole Mix",
       "url": "https://open.spotify.com/track/3TZgrPPkcfK9Ti1vibMTOD"
@@ -867,6 +911,24 @@
     },
     {
       "album": {
+        "name": "You Make It Feel Like Christmas (Deluxe Edition \u2013 2025)",
+        "url": "https://open.spotify.com/album/0dkmNHHdcA7nn9v0hAFhQS"
+      },
+      "artists": [
+        {
+          "name": "Gwen Stefani",
+          "url": "https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173366,
+      "name": "Shake The Snow Globe",
+      "url": "https://open.spotify.com/track/5MjHwSUJJQLI3Dtta9ktbT"
+    },
+    {
+      "album": {
         "name": "The Muppet Christmas Carol (Special Anniversary Edition)",
         "url": "https://open.spotify.com/album/63DYbHrvwaBaWVjqQkNvT0"
       },
@@ -936,6 +998,24 @@
       "duration_ms": 197560,
       "name": "This Christmas",
       "url": "https://open.spotify.com/track/3W6PmtGTyLwWBWUYplSWHT"
+    },
+    {
+      "album": {
+        "name": "Under the Tree (from \u201cThat Christmas\u201d)",
+        "url": "https://open.spotify.com/album/3HcgqKuPvj9ZpqLCny0GWg"
+      },
+      "artists": [
+        {
+          "name": "Ed Sheeran",
+          "url": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242826,
+      "name": "Under the Tree (from \u201cThat Christmas\u201d)",
+      "url": "https://open.spotify.com/track/3emyfamOMxgrus8oZQh6Mx"
     },
     {
       "album": {
@@ -1070,7 +1150,7 @@
       ],
       "date_added": "2023-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 46133,
       "name": "Winter In St. Louis",
       "url": "https://open.spotify.com/track/4hR1I8PGsnERdIDW8izZeZ"

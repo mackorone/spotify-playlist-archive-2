@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 232762,
+  "num_followers": 232753,
   "original_name": "This Is Danna Paola",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax3gAAAAAABBYmGuLnS/ai9WuR+taEEp",
+  "snapshot_id": "ax8xgAAAAACZjnfIen/62jLj6uHV6huq",
   "tracks": [
     {
       "added_at": null,
@@ -271,22 +271,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Time to relax and coffee",
-        "url": "https://open.spotify.com/album/1KTRu0TJU0AyRdINq9dTjV"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 244800,
-      "name": "\u00bfD\u00f3nde Estabas T\u00fa?",
-      "url": "https://open.spotify.com/track/6WiX2LOrtQIguRV4E65XxM"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "SIE7E",
         "url": "https://open.spotify.com/album/4J7EXFsYW1SmRWmYAjwhEo"
       },
@@ -339,26 +323,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "No Es Cierto",
-        "url": "https://open.spotify.com/album/6EQfZS6wgjOXRCWYn0oJmg"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        },
-        {
-          "name": "Noel Schajris",
-          "url": "https://open.spotify.com/artist/2uEjXyVi0SA1HPpj3zquXh"
-        }
-      ],
-      "duration_ms": 225653,
-      "name": "No Es Cierto",
-      "url": "https://open.spotify.com/track/5hl0gS2hIUvHpfPA6UJj9m"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Atrevete A So\u00f1ar 2",
         "url": "https://open.spotify.com/album/2DgWjUzPYqDRv7Pmjxewsr"
       },
@@ -388,9 +352,9 @@
           "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
         }
       ],
-      "duration_ms": 234773,
-      "name": "Lo Que No Sabes",
-      "url": "https://open.spotify.com/track/0WMeFfdrLoRjDoVX0vTFnG"
+      "duration_ms": 213120,
+      "name": "Dos Extra\u00f1os",
+      "url": "https://open.spotify.com/track/1z1LcSfNDUhV6ndRTtzxro"
     },
     {
       "added_at": null,
@@ -427,24 +391,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Atardeceres de Verano",
-        "url": "https://open.spotify.com/album/3QU6brOObs54Jq7bzFttcu"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 194506,
-      "name": "Valientes",
-      "url": "https://open.spotify.com/track/6IudR7OBnluTKlVEQqyW3A"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Atrevete A So\u00f1ar 2",
-        "url": "https://open.spotify.com/album/2DgWjUzPYqDRv7Pmjxewsr"
+        "name": "No Es Cierto",
+        "url": "https://open.spotify.com/album/6EQfZS6wgjOXRCWYn0oJmg"
       },
       "artists": [
         {
@@ -452,65 +400,13 @@
           "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
         },
         {
-          "name": "Mateo",
-          "url": "https://open.spotify.com/artist/3ZSqOgN2W2NrJ0kDoMj2g0"
+          "name": "Noel Schajris",
+          "url": "https://open.spotify.com/artist/2uEjXyVi0SA1HPpj3zquXh"
         }
       ],
-      "duration_ms": 199880,
-      "name": "Pintando El Amor",
-      "url": "https://open.spotify.com/track/4gYGT8ud6atK0SfaEs0uBN"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "SIE7E",
-        "url": "https://open.spotify.com/album/4J7EXFsYW1SmRWmYAjwhEo"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 213120,
-      "name": "Dos Extra\u00f1os",
-      "url": "https://open.spotify.com/track/1z1LcSfNDUhV6ndRTtzxro"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Final Feliz",
-        "url": "https://open.spotify.com/album/7yskYPx7h5lDnkodIustQX"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        },
-        {
-          "name": "Barloe Team",
-          "url": "https://open.spotify.com/artist/4okiIReqptfBJ5UULmWycZ"
-        }
-      ],
-      "duration_ms": 185091,
-      "name": "Final Feliz",
-      "url": "https://open.spotify.com/track/38iq8FKQMjISfPQegqNcKQ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Latin Hits Refrescantes Vol. 4",
-        "url": "https://open.spotify.com/album/5TUsc500VVN393ummI7E8Z"
-      },
-      "artists": [
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 219693,
-      "name": "Ag\u00fcita",
-      "url": "https://open.spotify.com/track/4vYcR1Q8JLdJbE9hLtwD59"
+      "duration_ms": 225653,
+      "name": "No Es Cierto",
+      "url": "https://open.spotify.com/track/5hl0gS2hIUvHpfPA6UJj9m"
     },
     {
       "added_at": null,
@@ -543,6 +439,94 @@
       "duration_ms": 252693,
       "name": "A Coro",
       "url": "https://open.spotify.com/track/05pGkT84ls0HKjT3voEdzC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "SIE7E",
+        "url": "https://open.spotify.com/album/4J7EXFsYW1SmRWmYAjwhEo"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "duration_ms": 234773,
+      "name": "Lo Que No Sabes",
+      "url": "https://open.spotify.com/track/0WMeFfdrLoRjDoVX0vTFnG"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Atardeceres de Verano",
+        "url": "https://open.spotify.com/album/3QU6brOObs54Jq7bzFttcu"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "duration_ms": 194506,
+      "name": "Valientes",
+      "url": "https://open.spotify.com/track/6IudR7OBnluTKlVEQqyW3A"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Final Feliz",
+        "url": "https://open.spotify.com/album/7yskYPx7h5lDnkodIustQX"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        },
+        {
+          "name": "Barloe Team",
+          "url": "https://open.spotify.com/artist/4okiIReqptfBJ5UULmWycZ"
+        }
+      ],
+      "duration_ms": 185091,
+      "name": "Final Feliz",
+      "url": "https://open.spotify.com/track/38iq8FKQMjISfPQegqNcKQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Atrevete A So\u00f1ar 2",
+        "url": "https://open.spotify.com/album/2DgWjUzPYqDRv7Pmjxewsr"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        },
+        {
+          "name": "Mateo",
+          "url": "https://open.spotify.com/artist/3ZSqOgN2W2NrJ0kDoMj2g0"
+        }
+      ],
+      "duration_ms": 199880,
+      "name": "Pintando El Amor",
+      "url": "https://open.spotify.com/track/4gYGT8ud6atK0SfaEs0uBN"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Latin Hits Refrescantes Vol. 4",
+        "url": "https://open.spotify.com/album/5TUsc500VVN393ummI7E8Z"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "duration_ms": 219693,
+      "name": "Ag\u00fcita",
+      "url": "https://open.spotify.com/track/4vYcR1Q8JLdJbE9hLtwD59"
     },
     {
       "added_at": null,
@@ -983,6 +967,22 @@
       "duration_ms": 216613,
       "name": "Azul Como El Cielo",
       "url": "https://open.spotify.com/track/789JcJns6FfSw5TFiDPjcT"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Canciones para Ni\u00f1os",
+        "url": "https://open.spotify.com/album/3ZGpUddvw2c7D4XN6zqk2N"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "duration_ms": 249160,
+      "name": "Principe Azul",
+      "url": "https://open.spotify.com/track/5Hrh5H6N0DhoUjCQrZ2Ww7"
     }
   ],
   "unique_name": "This Is Danna Paola",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX13sApGEHdQm.md) - [plain]
 
 > Our editors' picks for the pop songs that have defined the streaming era.
 
-[Spotify](https://open.spotify.com/user/spotify) - 57,992 likes - 100 songs - 5 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 58,048 likes - 100 songs - 5 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

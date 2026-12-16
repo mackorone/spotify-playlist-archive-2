@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYs2pvwxWA7l.md) - [plain]
 
 > The hottest Afropop records on the planet\.  Cover: Mr Eazi
 
-[Spotify](https://open.spotify.com/user/spotify) - 663,051 likes - 69 songs - 3 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 663,091 likes - 69 songs - 3 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

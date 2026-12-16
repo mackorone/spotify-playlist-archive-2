@@ -4,7 +4,7 @@
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-523 songs - 1 day 5 hr 59 min
+526 songs - 1 day 6 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -194,6 +194,7 @@
 | [Gold \- Radio Edit](https://open.spotify.com/track/1uSzgdzEJaTqGlPmduRzgg) | [Rob le Duc](https://open.spotify.com/artist/1sTi49hyM8Eu6oqU39raFt) | [Gold](https://open.spotify.com/album/4dVtF1fyCW3lp2Uxov1VfE) | 3:36 | 2025-12-18 | 2026-04-06 |
 | [Gone](https://open.spotify.com/track/2BZQryI25jRcuW7j3Vwrze) | [Nico Annello](https://open.spotify.com/artist/0nHk7N31XWz5AFgj9K314m) | [Gone](https://open.spotify.com/album/0vOqx6pKD7dIYjfMlObQD2) | 2:42 | 2025-02-01 | 2026-06-12 |
 | [Good Luck, Babe!](https://open.spotify.com/track/0WbMK4wrZ1wFSty9F7FCgu) | [Chappell Roan](https://open.spotify.com/artist/7GlBOeep6PqTfFi59PTUUN) | [Good Luck, Babe!](https://open.spotify.com/album/1WAjjRMfZjEXtB0lQrAw6Q) | 3:38 | 2025-01-24 |  |
+| [Grace no dey fail](https://open.spotify.com/track/70CBI7soTEMtd8dRBKe5HF) | [Mr.k](https://open.spotify.com/artist/6lSxJQqDIfQCYrQi1T8AZy) | [No hope without you Jesus](https://open.spotify.com/album/5PL9Dt26CPep8vqEg1cfjw) | 2:44 | 2026-12-16 |  |
 | [GRAVEDAD CERO](https://open.spotify.com/track/7w669MjidJHHl2Xz8RnqwX) | [eneteka](https://open.spotify.com/artist/6RHLAgaaDfd253CDttKmKn) | [NIÑO PROBLEMA](https://open.spotify.com/album/5ylmrdvMnQzN7ANzrCzVHc) | 2:10 | 2025-05-08 | 2026-04-06 |
 | [Guess featuring billie eilish](https://open.spotify.com/track/3WOhcATHxK2SLNeP5W3v1v) | [Charli xcx](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5), [Billie Eilish](https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH) | [Guess featuring billie eilish](https://open.spotify.com/album/3ThlxfLSy4bfKzxWqmC7VN) | 2:23 | 2025-01-24 | 2026-06-12 |
 | [Gust of Wind](https://open.spotify.com/track/0jOgtUgw1nPs4AQbnyEwOW) | [The Sea Birds](https://open.spotify.com/artist/75s8s8imlt1qNn1CBqFiOs) | [Worries of a Different Kind](https://open.spotify.com/album/7BZLLgHMEcp2zOR7d30u5N) | 3:24 | 2025-02-01 | 2026-06-12 |
@@ -238,6 +239,7 @@
 | [Just Say Something](https://open.spotify.com/track/6Z9vUesMHpVW9ufQYxW6On) | [Emilio Lanza](https://open.spotify.com/artist/1zAaMxkPsK3txhiVZ7Jpc1) | [Just Say Something](https://open.spotify.com/album/26zVCkftrkXa9nksjAYcZl) | 3:02 | 2025-02-01 | 2026-06-12 |
 | [Juárez Número Uno](https://open.spotify.com/track/5k3EFe2Ro3WmRRNS9OIPdm) | [Juárez Número Uno](https://open.spotify.com/artist/0JEE0kJdxKbAXfIXE0tn83) | [Juárez Número Uno](https://open.spotify.com/album/7HLAvi8XC3mCR19THzUPMx) | 4:02 | 2025-02-03 | 2026-06-12 |
 | [Kahin Aur](https://open.spotify.com/track/0It8lDO1jSTnFLuIUJARS0) | [Sanjay Yadav](https://open.spotify.com/artist/3IPSIoCcyoedJZS8htdJh5) | [Kahin Aur](https://open.spotify.com/album/5hJIc6FgCVIINSOrvSeRh2) | 3:16 | 2026-12-10 |  |
+| [Kalb](https://open.spotify.com/track/6yGCXTvfvfyZ6vpRgtIvg3) | [ASHR](https://open.spotify.com/artist/4hwlJWgl7nGmOW5BU73JI4) | [Kalb](https://open.spotify.com/album/3cHMqNDY9J1F0vX74anTAl) | 3:43 | 2026-12-16 |  |
 | [La Casualidad](https://open.spotify.com/track/5G2aZ1f8eExLLsEWEpETZL) | [Junior Hodie](https://open.spotify.com/artist/6aghE4xmKWwUiM42X2BiJR) | [La Casualidad](https://open.spotify.com/album/5lh5hKld470xi0EyFtU8RR) | 3:19 | 2025-10-11 | 2026-04-06 |
 | [La Clave que Mueve el Eje](https://open.spotify.com/track/2Av3rDnW8ZZU3q3FIcIeFG) | [LIUBO MIRA](https://open.spotify.com/artist/04YU4zYJaZXvCzAQNhrpsn) | [Corazón Programable](https://open.spotify.com/album/3CHzef5RiMMDRyTdyspNgZ) | 2:09 | 2026-06-17 | 2026-10-08 |
 | [La facturita](https://open.spotify.com/track/6zaZp1V5MtIu2h6UXqJP33) | [AYLEN K](https://open.spotify.com/artist/32u1mB2ePFhYEe8LdTKRd5) | [La facturita](https://open.spotify.com/album/30CQKoyzW3zdjYD2Ab5qJa) | 2:08 | 2025-04-26 | 2026-04-06 |
@@ -462,6 +464,7 @@
 | [Time Away](https://open.spotify.com/track/4xMXO0JY8qmv54Irn16VEF) | [Disco Dreams](https://open.spotify.com/artist/5KRlBkGzQFsekajKbhN7WX) | [Mystic Daze](https://open.spotify.com/album/2PdHmqqIYXFH8tOJdGSJLF) | 4:09 | 2025-02-01 | 2026-06-12 |
 | [TODAVIA CREO EN EL AMOR](https://open.spotify.com/track/2ieoYpTIQTG45FIANsmHu1) | [Norbiwyso](https://open.spotify.com/artist/3n92Nht0BNvgrdonVb1lF4) | [TODAVIA CREO EN EL AMOR](https://open.spotify.com/album/5fOn4GW1qIVB1OHxSDRhDs) | 4:44 | 2026-08-31 |  |
 | [Tongue Tied](https://open.spotify.com/track/7hTRYTXdR4twrGXkw1nyQV) | [Sydney Millevoi](https://open.spotify.com/artist/7i1n4od9gfL75dN0Qvrlbq) | [Eyes on Me](https://open.spotify.com/album/315ESeMykvtrd9Et0WzxLx) | 3:52 | 2026-12-07 |  |
+| [Too Late](https://open.spotify.com/track/5PIlvuXYooJvQ2d2n6zLX6) | [Kahléa K](https://open.spotify.com/artist/1Y86kvcTKsc7AxN3BM8M5z) | [Too Late](https://open.spotify.com/album/48upehwvqqa3sINX7h8w6I) | 3:38 | 2026-12-16 |  |
 | [Too Sweet](https://open.spotify.com/track/19XpFsce28aByvCC4g89tJ) | [Hozier](https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS) | [Unreal Unearth: Unaired](https://open.spotify.com/album/48qd9sU3xqYJbKaxHCciJL) | 4:11 | 2025-01-24 | 2026-06-12 |
 | [Torn Between Head and Heart](https://open.spotify.com/track/1Z3uDLN5F4y44nZtRhjj7v) | [PM not AM](https://open.spotify.com/artist/59FYG63fAJ258g4kNk3Ast) | [Torn Between Head and Heart](https://open.spotify.com/album/6L5yQsi7FTytXQmwd2TMPe) | 4:12 | 2026-09-04 |  |
 | [Tot pel Futbol](https://open.spotify.com/track/4JH3jAg74uvJGUpGyywgL2) | [IrenA](https://open.spotify.com/artist/1taYiurk4eCkkKvrAI6uYx) | [Tot pel Futbol](https://open.spotify.com/album/3nxZhBc9aMUkbXafvHfs1h) | 3:23 | 2025-08-14 | 2026-04-06 |

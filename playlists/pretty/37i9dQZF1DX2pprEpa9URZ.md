@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2pprEpa9URZ.md) - [plain]
 
 > Deep electronic and organic house sounds, inspired by the folk music of Africa, Latin America and the Middle East.
 
-[Spotify](https://open.spotify.com/user/spotify) - 926,561 likes - 75 songs - 6 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 926,630 likes - 75 songs - 6 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -33,7 +33,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2pprEpa9URZ.md) - [plain]
 | 23 | [Forlorn Hope](https://open.spotify.com/track/1Xs3LqFit5BSZPrGyxJBYw) | [Oceanvs Orientalis](https://open.spotify.com/artist/3gNEIgLeknpwkNViU8WAhg) | [Forlorn Hope](https://open.spotify.com/album/4HsVqD7Kd3nWAmeXFDHWTx) | 8:40 |
 | 24 | [Casablanca](https://open.spotify.com/track/1Am4yQgjawTWCy3dZsNWpJ) | [Lilya Mandre](https://open.spotify.com/artist/463i9LIHaALBtaNMxiNffW), [VXSION](https://open.spotify.com/artist/1mhfrC0qmYcAcAX6yM1tXJ) | [Casablanca](https://open.spotify.com/album/2G4vviYLIiVAspd8iGdihA) | 4:45 |
 | 25 | [Boho](https://open.spotify.com/track/3RMeetVInlc8rcg5m5j8PZ) | [Slow Nomaden](https://open.spotify.com/artist/4zygNhOWWhflJVjoHMul6K) | [Boho](https://open.spotify.com/album/0ADygtQU38R8k7pSQFcEkU) | 4:53 |
-| 26 | [I See The Sun](https://open.spotify.com/track/5VDeDeUUar6zrLw3XZAdCX) | [Antdot](https://open.spotify.com/artist/3of9b8iUxyXtfnwwahfUNx), [Maz](https://open.spotify.com/artist/6gYwbDKcqhLitCTlgF1oZn), [Dougwav](https://open.spotify.com/artist/3XNHVw99EepjC8ElMiyLJd) | [I See The Sun](https://open.spotify.com/album/4etM1UCLaOIDvemwbX1x3w) | 4:05 |
+| 26 | [I See The Sun](https://open.spotify.com/track/5VDeDeUUar6zrLw3XZAdCX) | [Antdot](https://open.spotify.com/artist/3of9b8iUxyXtfnwwahfUNx), [Maz](https://open.spotify.com/artist/6gYwbDKcqhLitCTlgF1oZn), [Dougwav](https://open.spotify.com/artist/3XNHVw99EepjC8ElMiyLJd), [Lloyd Soul](https://open.spotify.com/artist/7GFaUvyAniFM9ofWbUCTEn) | [I See The Sun](https://open.spotify.com/album/4etM1UCLaOIDvemwbX1x3w) | 4:05 |
 | 27 | [Fata Morgana](https://open.spotify.com/track/7walQouy5fsUKIOLfvnGOJ) | [Lassjo](https://open.spotify.com/artist/2g504CS5Du2Mtuffv3ALth) | [Fata Morgana](https://open.spotify.com/album/2rLEqB3NEHclyYWEAjHdlz) | 5:09 |
 | 28 | [No Limit](https://open.spotify.com/track/2DI6ENBWR8yKF6g4OyWaIV) | [Solkatt](https://open.spotify.com/artist/1G79HjKLqjevxhllvfICNl) | [No Limit](https://open.spotify.com/album/1w5eD6s225bx4Hj2UB18yD) | 3:55 |
 | 29 | [Se Va, Se Va](https://open.spotify.com/track/3xfeZrc1eCICCFahDQFaWO) | [Santi & Tuğçe](https://open.spotify.com/artist/437O1jQdyOOhIS1M41xQaC) | [Se Va, Se Va](https://open.spotify.com/album/2g5wS2owEKwdMLEhovzAba) | 7:29 |

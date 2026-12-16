@@ -4,7 +4,7 @@
 
 > FurryRadio.com, furry music for furs, by furs.
 
-659 songs - 1 day 10 hr 49 min
+660 songs - 1 day 10 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -312,6 +312,7 @@
 | [Just Be Competent](https://open.spotify.com/track/2q5JF3bRPDeAS8EO8KIjEH) | [r u s s e l b u c k](https://open.spotify.com/artist/3Si34xQXMZlrics4njesF2) | [Just Be Competent](https://open.spotify.com/album/1y1d8qRhQtD3UkkUFHsJOS) | 2:36 | 2025-01-25 |  |
 | [JUST BE COMPETENT \- Bloghaund Remix](https://open.spotify.com/track/6VUZ2V81dooTC389OVGPKN) | [r u s s e l b u c k](https://open.spotify.com/artist/3Si34xQXMZlrics4njesF2), [Bloghaund](https://open.spotify.com/artist/0Yq2l9IYcajREGYOUijlqI) | [RAVEPOP REMIXES](https://open.spotify.com/album/68lxAjDdbnmQrI1BPdLYKO) | 3:14 | 2026-05-05 | 2026-05-18 |
 | [JUST BE COMPETENT \- Verplex Remix](https://open.spotify.com/track/5gmcppRwcODprYFD4em39y) | [r u s s e l b u c k](https://open.spotify.com/artist/3Si34xQXMZlrics4njesF2), [Verplex](https://open.spotify.com/artist/18ntTe4n8s186NjAUNvxX4) | [RAVEPOP REMIXES](https://open.spotify.com/album/68lxAjDdbnmQrI1BPdLYKO) | 3:18 | 2026-05-05 |  |
+| [KATNIP](https://open.spotify.com/track/3rOUry9wvlrVbs8DrktT2t) | [Kiosrel](https://open.spotify.com/artist/1tla3JdQBlNg58GAAF59K0) | [KATNIP](https://open.spotify.com/album/13giDOtZFdSpa1Y3egXPWn) | 3:00 | 2026-12-16 |  |
 | [Kid Again](https://open.spotify.com/track/71xsIJOqLiH544H7RbeHrc) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo), [Stephanafro](https://open.spotify.com/artist/3EKlD3ejEcFDsUe5ZvjzMf) | [Raised by Aliens](https://open.spotify.com/album/1mTM51rvOXPen3pVzekCf3) | 2:55 | 2024-12-06 | 2026-03-01 |
 | [Kill Me](https://open.spotify.com/track/1aPUJE7BWylI4cjpQQRBs8) | [Joseph Barmon](https://open.spotify.com/artist/6XmkZvLVh3ct1FReteWY7t), [OSVLD](https://open.spotify.com/artist/5sEPLBlT091Kqqt58rCqlM) | [Kill Me](https://open.spotify.com/album/7AtO7tTV3q9V0V95Ku9SSA) | 3:26 | 2025-09-01 |  |
 | [kiss u on the lips :3c](https://open.spotify.com/track/5KBgzYcGy7cKvkLwiKRdEt) | [curbside daisy ❁](https://open.spotify.com/artist/11nbxqR254lFazQRVjNA0Z) | [kiss u on the lips :3c](https://open.spotify.com/album/0PittEt72JGuC0kGZ5kCYW) | 3:41 | 2026-08-27 |  |

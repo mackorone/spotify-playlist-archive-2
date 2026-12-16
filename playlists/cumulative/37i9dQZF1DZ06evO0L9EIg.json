@@ -472,7 +472,7 @@
       ],
       "date_added": "2026-10-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 69649,
       "name": "Entering The Meeting",
       "url": "https://open.spotify.com/track/5Ieb0EQzY1q2aCIibjcWHR"
@@ -1518,7 +1518,7 @@
       ],
       "date_added": "2026-11-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 75334,
       "name": "So Be It",
       "url": "https://open.spotify.com/track/3ZJ81lCOZqJ8XC41YbHuMt"
@@ -1620,7 +1620,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 115374,
       "name": "Surrender Or Suicide",
       "url": "https://open.spotify.com/track/4BuDOu5mdp2H6zvMBHs9rs"
@@ -1804,6 +1804,24 @@
       "duration_ms": 70064,
       "name": "Walk of Doubt",
       "url": "https://open.spotify.com/track/5IP352PPY5GDptNnR0qceo"
+    },
+    {
+      "album": {
+        "name": "Pressure (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3OJkX1hyiTh2A8mB0b3Y9K"
+      },
+      "artists": [
+        {
+          "name": "Volker Bertelmann",
+          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 56318,
+      "name": "Welcome Aboard",
+      "url": "https://open.spotify.com/track/7exXvGMHxikyk5E7gvw4ps"
     },
     {
       "album": {

@@ -1412,10 +1412,32 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 250413,
       "name": "The Irish Rover",
       "url": "https://open.spotify.com/track/2hnuDgn9udvpDIbW2h3oJE"
+    },
+    {
+      "album": {
+        "name": "St. Patrick's Day Fest",
+        "url": "https://open.spotify.com/album/1OUfOF8lG88MgHi072gpl2"
+      },
+      "artists": [
+        {
+          "name": "The Dubliners",
+          "url": "https://open.spotify.com/artist/72RvmgEg2omdlMV9aExO6a"
+        },
+        {
+          "name": "The Pogues",
+          "url": "https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243800,
+      "name": "The Irish Rover",
+      "url": "https://open.spotify.com/track/3xKTJ2IrMKR4zbcFj1Pk5m"
     },
     {
       "album": {

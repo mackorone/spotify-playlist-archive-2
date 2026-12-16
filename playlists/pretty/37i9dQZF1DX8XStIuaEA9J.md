@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8XStIuaEA9J.md) - [plain]
 
 > 今、日本のティーンエイジャーに聴かれている話題曲をひとつのプレイリストに。Cover: あいみょん
 
-[Spotify](https://open.spotify.com/user/spotify) - 206,289 likes - 75 songs - 4 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 206,283 likes - 75 songs - 4 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -82,6 +82,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8XStIuaEA9J.md) - [plain]
 | 72 | [バロン](https://open.spotify.com/track/6lSFbukSZrPoRvUbsGmgGn) | [syudou](https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa) | [UKA](https://open.spotify.com/album/3Ny0YtVTGx1Ll2jmvYeHYI) | 2:55 |
 | 73 | [TRICK STAR](https://open.spotify.com/track/4Pt00G3XrrhXOxXCUvhBKX) | [go!go!vanillas](https://open.spotify.com/artist/0aqPTOZlKG6ltJHv7BNlsm) | [TRICK STAR](https://open.spotify.com/album/5OjXQWEixp2wKn6XvfcOfM) | 4:22 |
 | 74 | [DND](https://open.spotify.com/track/38Ly5TWg9E7B7inRwrcAbs) | [Litty](https://open.spotify.com/artist/7bpKgZBJlORKsMKNMoGwc0) | [DND](https://open.spotify.com/album/21z1fNY6xXjnVRc9H35nDb) | 2:26 |
-| 75 | [Track 5](https://open.spotify.com/track/2z4vPsXH6pnqQo8VHqbKgG) | [八木勇征](https://open.spotify.com/artist/4biRiGQt7y2IUY49qdyvXn) | [Puzzle](https://open.spotify.com/album/3JHOExVG32RnuAdL8KVxiB) | 0:00 |
+| 75 | [未来](https://open.spotify.com/track/2z4vPsXH6pnqQo8VHqbKgG) | [八木勇征](https://open.spotify.com/artist/4biRiGQt7y2IUY49qdyvXn) | [Puzzle](https://open.spotify.com/album/3JHOExVG32RnuAdL8KVxiB) | 4:12 |
 
-Snapshot ID: `AAAAAEp1zuuzX0/sKmmZWyqsktH8pvb2`
+Snapshot ID: `AAAAAN2CuWKGchMLuGwoYFYVIfxNBoNZ`

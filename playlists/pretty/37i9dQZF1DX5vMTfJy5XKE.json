@@ -1,12 +1,12 @@
 {
   "description": "'Tis the season! All new holiday releases. Cover: LISA",
-  "num_followers": 286096,
+  "num_followers": 286441,
   "original_name": "New Music Holiday",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFI/NEOV2zx5+zXv8zj8fLmSiEna",
+  "snapshot_id": "AAAAAKs4xJ+Gcr/KcnSfZbm/9trx9osE",
   "tracks": [
     {
       "added_at": "2026-12-04 05:01:38",
@@ -41,20 +41,20 @@
       "url": "https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO"
     },
     {
-      "added_at": "2026-12-11 05:00:52",
+      "added_at": "2026-12-15 21:45:03",
       "album": {
-        "name": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
-        "url": "https://open.spotify.com/album/1XSO3UTv1hWYgNdjHJs5mQ"
+        "name": "Merry Christmas Baby",
+        "url": "https://open.spotify.com/album/0jbTULxjplLO5HKXJzyncX"
       },
       "artists": [
         {
-          "name": "The Kid LAROI",
-          "url": "https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J"
+          "name": "Corey Kent",
+          "url": "https://open.spotify.com/artist/3sUpZrkehiGBaMzs2h9Mmc"
         }
       ],
-      "duration_ms": 184040,
-      "name": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
-      "url": "https://open.spotify.com/track/2nRr84tbRCJuEIVgG0EHvx"
+      "duration_ms": 222117,
+      "name": "Merry Christmas Baby",
+      "url": "https://open.spotify.com/track/0N9ogpfJroqYJ2Sxnw4yWT"
     },
     {
       "added_at": "2026-11-13 05:41:06",
@@ -75,22 +75,6 @@
       "duration_ms": 194733,
       "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
       "url": "https://open.spotify.com/track/06tOzNfqvoD38Fo5lfg459"
-    },
-    {
-      "added_at": "2026-11-06 19:01:16",
-      "album": {
-        "name": "take me home (4 christmas)",
-        "url": "https://open.spotify.com/album/50o3Wm98DQENFLiiX3zd5B"
-      },
-      "artists": [
-        {
-          "name": "Olivia Rodrigo",
-          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-        }
-      ],
-      "duration_ms": 177685,
-      "name": "take me home (4 christmas)",
-      "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu"
     },
     {
       "added_at": "2026-11-06 19:01:16",
@@ -133,6 +117,38 @@
       "url": "https://open.spotify.com/track/7lePfle9Ylyr5wYgxfQ1wV"
     },
     {
+      "added_at": "2026-12-11 05:00:52",
+      "album": {
+        "name": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+        "url": "https://open.spotify.com/album/1XSO3UTv1hWYgNdjHJs5mQ"
+      },
+      "artists": [
+        {
+          "name": "The Kid LAROI",
+          "url": "https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J"
+        }
+      ],
+      "duration_ms": 184040,
+      "name": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+      "url": "https://open.spotify.com/track/2nRr84tbRCJuEIVgG0EHvx"
+    },
+    {
+      "added_at": "2026-11-06 19:01:16",
+      "album": {
+        "name": "take me home (4 christmas)",
+        "url": "https://open.spotify.com/album/50o3Wm98DQENFLiiX3zd5B"
+      },
+      "artists": [
+        {
+          "name": "Olivia Rodrigo",
+          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+        }
+      ],
+      "duration_ms": 177685,
+      "name": "take me home (4 christmas)",
+      "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu"
+    },
+    {
       "added_at": "2026-11-13 05:41:06",
       "album": {
         "name": "Christmas in New York",
@@ -163,6 +179,22 @@
       "duration_ms": 208880,
       "name": "2000 Miles - Spotify Singles Holiday",
       "url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg"
+    },
+    {
+      "added_at": "2026-12-04 05:01:38",
+      "album": {
+        "name": "Run Run Rudolph",
+        "url": "https://open.spotify.com/album/2zY7eN2JttpaRmulu4f36W"
+      },
+      "artists": [
+        {
+          "name": "Russell Dickerson",
+          "url": "https://open.spotify.com/artist/1E2AEtxaFaJtH0lO7kgNKw"
+        }
+      ],
+      "duration_ms": 154325,
+      "name": "Run Run Rudolph",
+      "url": "https://open.spotify.com/track/0KdRbQf8jmAUyWswnI50Ek"
     },
     {
       "added_at": "2026-11-06 19:01:16",
@@ -199,18 +231,22 @@
     {
       "added_at": "2026-12-04 05:01:38",
       "album": {
-        "name": "Run Run Rudolph",
-        "url": "https://open.spotify.com/album/2zY7eN2JttpaRmulu4f36W"
+        "name": "Making Spirits Bright",
+        "url": "https://open.spotify.com/album/2HnhORNPxE928xi4BtDkZK"
       },
       "artists": [
         {
-          "name": "Russell Dickerson",
-          "url": "https://open.spotify.com/artist/1E2AEtxaFaJtH0lO7kgNKw"
+          "name": "Straight No Chaser",
+          "url": "https://open.spotify.com/artist/1yQ8S4xdGOGbUcpaPR6hCM"
+        },
+        {
+          "name": "Rachel Platten",
+          "url": "https://open.spotify.com/artist/3QLIkT4rD2FMusaqmkepbq"
         }
       ],
-      "duration_ms": 154325,
-      "name": "Run Run Rudolph",
-      "url": "https://open.spotify.com/track/0KdRbQf8jmAUyWswnI50Ek"
+      "duration_ms": 171000,
+      "name": "(Everybody's Waiting For) The Man With The Bag",
+      "url": "https://open.spotify.com/track/0H302go8SJTb5Tx7nz2ofC"
     },
     {
       "added_at": "2026-12-04 05:01:38",
@@ -247,6 +283,22 @@
     {
       "added_at": "2026-12-04 05:01:38",
       "album": {
+        "name": "A Little More In December",
+        "url": "https://open.spotify.com/album/4dSVozG1xOZHZIpwh410Yk"
+      },
+      "artists": [
+        {
+          "name": "Alexander Stewart",
+          "url": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT"
+        }
+      ],
+      "duration_ms": 232672,
+      "name": "A Little More In December",
+      "url": "https://open.spotify.com/track/3LRK5kdFxvmVJJpB8JoviI"
+    },
+    {
+      "added_at": "2026-12-04 05:01:38",
+      "album": {
         "name": "No Time (For Christmas)",
         "url": "https://open.spotify.com/album/36v2ond9wCTCk4OPmorQcg"
       },
@@ -261,24 +313,36 @@
       "url": "https://open.spotify.com/track/1ylayol0d2m0UWdZXb2u6d"
     },
     {
-      "added_at": "2026-12-04 05:01:38",
+      "added_at": "2026-12-15 21:45:03",
       "album": {
-        "name": "Making Spirits Bright",
-        "url": "https://open.spotify.com/album/2HnhORNPxE928xi4BtDkZK"
+        "name": "Hard Candy Christmas",
+        "url": "https://open.spotify.com/album/4LnmKYUbHkS0aUzKVwLfJi"
       },
       "artists": [
         {
-          "name": "Straight No Chaser",
-          "url": "https://open.spotify.com/artist/1yQ8S4xdGOGbUcpaPR6hCM"
-        },
-        {
-          "name": "Rachel Platten",
-          "url": "https://open.spotify.com/artist/3QLIkT4rD2FMusaqmkepbq"
+          "name": "spill tab",
+          "url": "https://open.spotify.com/artist/3qqkHeEhezlIaNj1vFYH2r"
         }
       ],
-      "duration_ms": 171000,
-      "name": "(Everybody's Waiting For) The Man With The Bag",
-      "url": "https://open.spotify.com/track/0H302go8SJTb5Tx7nz2ofC"
+      "duration_ms": 187653,
+      "name": "Hard Candy Christmas",
+      "url": "https://open.spotify.com/track/5gDX9qzWe021nwTnXfNYyc"
+    },
+    {
+      "added_at": "2026-11-27 05:01:19",
+      "album": {
+        "name": "Cool Yule",
+        "url": "https://open.spotify.com/album/6mqjVoYkVwezpun0oeYMwS"
+      },
+      "artists": [
+        {
+          "name": "Valerie Broussard",
+          "url": "https://open.spotify.com/artist/6eVWXmKBW7Iltub01D9R1c"
+        }
+      ],
+      "duration_ms": 169968,
+      "name": "Cool Yule",
+      "url": "https://open.spotify.com/track/1KSSphLCYcEXow0CtgSlmL"
     },
     {
       "added_at": "2026-12-04 05:01:38",
@@ -361,22 +425,6 @@
       "url": "https://open.spotify.com/track/4ryiqhPWIIyPEpVRj3CLIj"
     },
     {
-      "added_at": "2026-12-04 05:01:38",
-      "album": {
-        "name": "A Little More In December",
-        "url": "https://open.spotify.com/album/4dSVozG1xOZHZIpwh410Yk"
-      },
-      "artists": [
-        {
-          "name": "Alexander Stewart",
-          "url": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT"
-        }
-      ],
-      "duration_ms": 232672,
-      "name": "A Little More In December",
-      "url": "https://open.spotify.com/track/3LRK5kdFxvmVJJpB8JoviI"
-    },
-    {
       "added_at": "2026-11-25 04:01:35",
       "album": {
         "name": "Last Christmas",
@@ -407,22 +455,6 @@
       "duration_ms": 219133,
       "name": "Maybe This Christmas",
       "url": "https://open.spotify.com/track/009byrI27sP1tWKdW9j7p1"
-    },
-    {
-      "added_at": "2026-11-27 05:01:19",
-      "album": {
-        "name": "Cool Yule",
-        "url": "https://open.spotify.com/album/6mqjVoYkVwezpun0oeYMwS"
-      },
-      "artists": [
-        {
-          "name": "Valerie Broussard",
-          "url": "https://open.spotify.com/artist/6eVWXmKBW7Iltub01D9R1c"
-        }
-      ],
-      "duration_ms": 169968,
-      "name": "Cool Yule",
-      "url": "https://open.spotify.com/track/1KSSphLCYcEXow0CtgSlmL"
     },
     {
       "added_at": "2026-12-04 05:01:38",
@@ -475,6 +507,22 @@
       "duration_ms": 261135,
       "name": "Driving Home For Christmas",
       "url": "https://open.spotify.com/track/5YDR4nY3VttZpKSocw7Qqq"
+    },
+    {
+      "added_at": "2026-12-15 21:45:03",
+      "album": {
+        "name": "Dance on Christmas",
+        "url": "https://open.spotify.com/album/3kuCdAVVbat7O8B3s9Lgdy"
+      },
+      "artists": [
+        {
+          "name": "BE:FIRST",
+          "url": "https://open.spotify.com/artist/4wCW8kZ8LL7QIdcE8EOKPP"
+        }
+      ],
+      "duration_ms": 223745,
+      "name": "Dance on Christmas",
+      "url": "https://open.spotify.com/track/70kkcyjSpxTaS9pnOE5Jlk"
     },
     {
       "added_at": "2026-12-11 05:00:52",

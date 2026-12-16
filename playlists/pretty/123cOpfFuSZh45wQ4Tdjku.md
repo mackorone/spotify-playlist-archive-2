@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/123cOpfFuSZh45wQ4Tdjku.md) - [plain]
 
 > mostly furry
 
-[Arcana](https://open.spotify.com/user/31pthgv6rb2dvvjpngxwmd2ztjx4) - 1,360 likes - 606 songs - 1 day 6 hr 39 min
+[Arcana](https://open.spotify.com/user/31pthgv6rb2dvvjpngxwmd2ztjx4) - 1,359 likes - 607 songs - 1 day 6 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -614,5 +614,6 @@ pretty - [cumulative](/playlists/cumulative/123cOpfFuSZh45wQ4Tdjku.md) - [plain]
 | 604 | [4K CARPET](https://open.spotify.com/track/1i1ZJOquYT2x2PCHJjO9oX) | [passengerprincess](https://open.spotify.com/artist/1q6wY1iLFFyx75yoKiemZ3) | [PASSENGERPRINCESS](https://open.spotify.com/album/6Sm7ZO5A4G1gVWqUJXeut9) | 2:00 |
 | 605 | [Raccoon Tails & Knotted Dicks](https://open.spotify.com/track/6SWgngUmmY4ISVjN71vdHB) | [4lung](https://open.spotify.com/artist/0OJS9aMfVg5cd30ZXyHU9L) | [The New 4lung Album](https://open.spotify.com/album/7ktcibSjb9UykTwVGR92NU) | 3:14 |
 | 606 | [LEND A HAND](https://open.spotify.com/track/52s35bRrkuccMPh1m9lkbU) | [UrvTek](https://open.spotify.com/artist/3YRcEMe1SRTPBGYbiRtBGh) | [LEND A HAND](https://open.spotify.com/album/6bxTosM5SJ2pWfMxacr8d1) | 3:10 |
+| 607 | [Bomb Pop](https://open.spotify.com/track/0FH54Y3UTQg6cvJXAsKZZ5) | [Studi01](https://open.spotify.com/artist/6JahkHwKoCgQsAc2wxYKy3), [Saveraedae](https://open.spotify.com/artist/4VWETuX770BlSBar73PmjU), [Fógeti](https://open.spotify.com/artist/7lNxTZX4PrTciRWhLHnkLf) | [Bomb Pop](https://open.spotify.com/album/5QJD30YJswSHp7pZGTtWqQ) | 2:24 |
 
-Snapshot ID: `AAACNdjNPur1ronuzxpaUTZqycCrWW1x`
+Snapshot ID: `AAACNmMzO4DavhJISJ5qeaFsq6zQOHE4`

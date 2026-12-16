@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pl0LI8OPKfGbvmFUNdiDj.md) - [plain]
 
 > Hand\-picked songs by unsigned bands and independent artists\. Updated Daily.
 
-[pma4real](https://open.spotify.com/user/jasonwaroff) - 1,429 likes - 58 songs - 3 hr 20 min
+[pma4real](https://open.spotify.com/user/jasonwaroff) - 1,431 likes - 59 songs - 3 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -66,5 +66,6 @@ pretty - [cumulative](/playlists/cumulative/2pl0LI8OPKfGbvmFUNdiDj.md) - [plain]
 | 56 | [Faded Frame](https://open.spotify.com/track/7cp30T4Tq9svGTTdC3zpc6) | [Jack Dahlqvist](https://open.spotify.com/artist/3J2oT5Sue8H2uhUVDvw1bI) | [Faded Frame](https://open.spotify.com/album/7oIHG7kk5S9199mAIv5FWF) | 3:31 |
 | 57 | [Forget\-Me\-Not](https://open.spotify.com/track/0oGA4vdW816Yx0hRbKOsB1) | [Beach Of Diamonds](https://open.spotify.com/artist/79oochOGUxGcTYLQtJh7Pc) | [Forget\-Me\-Not](https://open.spotify.com/album/3hTIA1NpCyxxro5aT8TTxo) | 2:59 |
 | 58 | [strange!](https://open.spotify.com/track/1ghrdMu33eFpiGQlxEm4kW) | [Wavediffraction](https://open.spotify.com/artist/76q0NXdh3xAMgtSVhmpHpd) | [strange!](https://open.spotify.com/album/3dCR2wuIZsgHtpRSaicUlt) | 2:14 |
+| 59 | [Count On Me](https://open.spotify.com/track/55OA3f60b3lh4jOInfAd4Z) | [Gregg Lindor](https://open.spotify.com/artist/6objSyYBvfA8DCERGN7ukc) | [Sex, Drugs & A Breakfast Burrito](https://open.spotify.com/album/0eck7VPIed8k8V00x6EXjY) | 3:42 |
 
-Snapshot ID: `AAAE07P6doPh6thwXUnfIrrd1+Ogd1y8`
+Snapshot ID: `AAAE1K7+UiSgWpZgklbdq5iWbVayiu9I`

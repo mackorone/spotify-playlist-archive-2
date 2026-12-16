@@ -4,7 +4,7 @@
 
 > Adicta a mi novia
 
-573 songs - 1 day 9 hr 32 min
+574 songs - 1 day 9 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -443,6 +443,7 @@
 | [バカ通信 \(feat\. 知声\)](https://open.spotify.com/track/4BC7to7tQh5gF7BsuccT60) | [isonosuke](https://open.spotify.com/artist/59J6Ko7gRBJamo9e1jAl9x), [Chis\-A](https://open.spotify.com/artist/4kmZaUQhElz6uF2s4Bd1Av) | [バカ通信](https://open.spotify.com/album/6ezc0MKyRoMRf1zWricVch) | 2:29 | 2024-07-08 |  |
 | [バグ \(feat\. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&鏡音レン\)](https://open.spotify.com/track/3Lu59KjuBy96vEaMBgGPud) | [25時、ナイトコードで。](https://open.spotify.com/artist/1VMXuPyhNldYomz8ojLKP7) | [ノマド/バグ](https://open.spotify.com/album/5mZsk1IhSXRG4N2I37CRty) | 2:51 | 2024-02-19 |  |
 | [バッドエンド・エトセトラ](https://open.spotify.com/track/7jG8STJAaqnVZOETHa8bUV) | [ないきすと！](https://open.spotify.com/artist/6LjAPlaRzCuuoih9wyrS1k) | [バッドエンド・エトセトラ](https://open.spotify.com/album/3kDQISpwrueaYPtrvJGI3b) | 1:53 | 2025-10-30 |  |
+| [パイロマニア](https://open.spotify.com/track/3beFEeuH5gZFNoAZvQ6Len) | [いめ44](https://open.spotify.com/artist/4CSVdny5D5zLXpPvNYQ37y) | [パイロマニア](https://open.spotify.com/album/3rXclflAauGpCsy8tQHe8k) | 3:53 | 2026-12-16 |  |
 | [パステルレイン](https://open.spotify.com/track/6LgbWb24tqwQYOz2LznkMD) | [Sangatsu no Phantasia](https://open.spotify.com/artist/5WmX340gDNLIAyUcg4MzWN) | [ガールズブルー・ハッピーサッド](https://open.spotify.com/album/4zJnne9ViG9kIR8o8AntfK) | 3:32 | 2023-06-19 |  |
 | [パメラ](https://open.spotify.com/track/0kdCJN0s1FB37IJoHWaZEk) | [balloon](https://open.spotify.com/artist/49sPDY14qlYMAdi6WDsvva) | [パメラ](https://open.spotify.com/album/5ZJTnfc4A7HFzZx0DEKanl) | 3:16 | 2026-05-04 |  |
 | [パンダヒーロー \- ORIGINAL](https://open.spotify.com/track/0vENG11oPsLk9PCCH28M7S) | [hachi](https://open.spotify.com/artist/6ptdMFoqgQZRoccAYK9Opd) | [OFFICIAL ORANGE](https://open.spotify.com/album/3LCFnbLjqO5qTbX23ZXaPI) | 3:47 | 2026-05-04 |  |

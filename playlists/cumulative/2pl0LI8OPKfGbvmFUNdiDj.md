@@ -4,7 +4,7 @@
 
 > Hand\-picked songs by unsigned bands and independent artists\. Updated Daily.
 
-645 songs - 1 day 12 hr 38 min
+646 songs - 1 day 12 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -140,6 +140,7 @@
 | [Coping](https://open.spotify.com/track/0OzYP6QaMX7DIQaBkaIHv6) | [Cam Get'm](https://open.spotify.com/artist/5fma43UccUMYLftsgZWoWh), [Yung Father](https://open.spotify.com/artist/1u060weQXyTEVdGPZEfIM7) | [Coping](https://open.spotify.com/album/5oWwyfSLZVbtxJ6lGquURw) | 3:50 | 2025-11-08 | 2025-12-01 |
 | [Correr](https://open.spotify.com/track/39jAEMhAqeRWdw2rDI8EBK) | [Danilo Pira](https://open.spotify.com/artist/7A4czDJpi2rhwdubWHp4X2) | [Correr](https://open.spotify.com/album/7w3lPNSFILQgJR8SQirOrj) | 3:14 | 2025-11-22 | 2026-01-05 |
 | [Corvette](https://open.spotify.com/track/2f00jSGdTKm1YE8BxQWcBj) | [Dunkan](https://open.spotify.com/artist/6P9VaNZCHkUT18kxHx1uky) | [Corvette](https://open.spotify.com/album/3C09GULk61FzBBdHWW6ylt) | 2:50 | 2026-01-18 | 2026-02-21 |
+| [Count On Me](https://open.spotify.com/track/55OA3f60b3lh4jOInfAd4Z) | [Gregg Lindor](https://open.spotify.com/artist/6objSyYBvfA8DCERGN7ukc) | [Sex, Drugs & A Breakfast Burrito](https://open.spotify.com/album/0eck7VPIed8k8V00x6EXjY) | 3:42 | 2026-12-16 |  |
 | [Courtside](https://open.spotify.com/track/0RboKHUm0oq4oxzj1iSpxZ) | [mrj1ggy](https://open.spotify.com/artist/3BGUIB3F45xlpxXVHNZTrk) | [Courtside](https://open.spotify.com/album/6MUs9obnjquwWNqCmlhNgO) | 1:40 | 2025-11-18 | 2026-01-05 |
 | [CULTIST](https://open.spotify.com/track/2p0MRLv6SoGfL66JLp2vKa) | [SPYROL](https://open.spotify.com/artist/4RRp58MyXF2GEX50W3QdMv) | [CULTIST](https://open.spotify.com/album/2HH4A7x59P8IyiAWTYcwD9) | 2:50 | 2025-11-17 | 2026-01-05 |
 | [Culture Shock](https://open.spotify.com/track/5Jrc2c2Kp0EshetMSq4X3E) | [CallMeWhoElse](https://open.spotify.com/artist/3sLFnlQ8XFsPNqZ2ly2cCo) | [Culture Shock](https://open.spotify.com/album/3mPqFAPHc5MCQeqKsdwE1J) | 1:50 | 2025-12-23 | 2026-01-15 |

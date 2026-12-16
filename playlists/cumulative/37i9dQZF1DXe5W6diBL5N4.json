@@ -35059,6 +35059,24 @@
     },
     {
       "album": {
+        "name": "Blues In The Night",
+        "url": "https://open.spotify.com/album/55Zdslqng0sbjyGtH64M2v"
+      },
+      "artists": [
+        {
+          "name": "Park Ji Hyeon",
+          "url": "https://open.spotify.com/artist/2CFHyUZhzBjMd5w0CPzP1Q"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218000,
+      "name": "Blues In The Night",
+      "url": "https://open.spotify.com/track/47FVxwms1m8EgiDIBultN7"
+    },
+    {
+      "album": {
         "name": "bluescreen",
         "url": "https://open.spotify.com/album/6syQENwrbxw2L266pROpdn"
       },
@@ -328010,24 +328028,6 @@
       "duration_ms": 258573,
       "name": "\uc774 \ubc24\uc744 \uc9c0\ub098",
       "url": "https://open.spotify.com/track/11KcLs1eRcTGZQ82tJntVx"
-    },
-    {
-      "album": {
-        "name": "\uc774 \ubc24\uc758 \ubd80\ub974\uc2a4",
-        "url": "https://open.spotify.com/album/55Zdslqng0sbjyGtH64M2v"
-      },
-      "artists": [
-        {
-          "name": "Park Ji Hyeon",
-          "url": "https://open.spotify.com/artist/2CFHyUZhzBjMd5w0CPzP1Q"
-        }
-      ],
-      "date_added": "2026-12-14",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 218000,
-      "name": "\uc774 \ubc24\uc758 \ubd80\ub974\uc2a4",
-      "url": "https://open.spotify.com/track/47FVxwms1m8EgiDIBultN7"
     },
     {
       "album": {

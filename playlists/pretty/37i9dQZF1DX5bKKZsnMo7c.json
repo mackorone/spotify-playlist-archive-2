@@ -1,12 +1,12 @@
 {
   "description": "Dramatic, theatrical pop: PEGGY it's your moment!",
-  "num_followers": 571928,
+  "num_followers": 571941,
   "original_name": "Limelight",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPqF5SJVAd5Nlrcx5PR90eKR5Ads",
+  "snapshot_id": "AAAAAFxodir/qpSEvHLaKa8Gf1qR0D6F",
   "tracks": [
     {
       "added_at": "2026-11-13 05:02:49",
@@ -25,10 +25,10 @@
       "url": "https://open.spotify.com/track/5u74bjEr8UeSVFcBAcYGtP"
     },
     {
-      "added_at": "2026-10-30 04:01:31",
+      "added_at": "2026-10-02 04:02:24",
       "album": {
-        "name": "People Pleaser",
-        "url": "https://open.spotify.com/album/6vYVu3wSl9OedjOU8n8pVX"
+        "name": "Kiss The Ring",
+        "url": "https://open.spotify.com/album/3jhhlghXYx4hPeWRaptUXm"
       },
       "artists": [
         {
@@ -36,25 +36,9 @@
           "url": "https://open.spotify.com/artist/7a5GcLbKGNuyqIfl6mw99Z"
         }
       ],
-      "duration_ms": 150070,
-      "name": "Bang Bang",
-      "url": "https://open.spotify.com/track/58odKZK2mHgBy5rw6AQL6u"
-    },
-    {
-      "added_at": "2026-11-22 23:47:35",
-      "album": {
-        "name": "Everything On Fire",
-        "url": "https://open.spotify.com/album/4mMXxB95GryASboT4X11jV"
-      },
-      "artists": [
-        {
-          "name": "Maia Toakley",
-          "url": "https://open.spotify.com/artist/1B1J5gTh5qjRAykIQMX8Ka"
-        }
-      ],
-      "duration_ms": 228240,
-      "name": "Everything On Fire",
-      "url": "https://open.spotify.com/track/004G3nON9ejsOF4Fnb5eX3"
+      "duration_ms": 191904,
+      "name": "Kiss The Ring",
+      "url": "https://open.spotify.com/track/3uiUQodPW2SoJkzg7J6Bfd"
     },
     {
       "added_at": "2026-11-26 03:06:39",
@@ -77,22 +61,6 @@
       "url": "https://open.spotify.com/track/1U7QuT205EmqaSHniqN8xO"
     },
     {
-      "added_at": "2026-04-08 17:34:45",
-      "album": {
-        "name": "Big Disgrace",
-        "url": "https://open.spotify.com/album/3iyn2K7YlhKie8qrmUV6lS"
-      },
-      "artists": [
-        {
-          "name": "Haute & Freddy",
-          "url": "https://open.spotify.com/artist/66T34XqGkEWbzKWALSBDuR"
-        }
-      ],
-      "duration_ms": 187658,
-      "name": "Shy Girl",
-      "url": "https://open.spotify.com/track/2LIOTreGvPk5GdpeGUqYIu"
-    },
-    {
       "added_at": "2026-11-13 05:02:49",
       "album": {
         "name": "New to the City",
@@ -107,6 +75,38 @@
       "duration_ms": 212501,
       "name": "I Want to Push You in Front of the Subway",
       "url": "https://open.spotify.com/track/0dl7gKsFn8eb78zJ0Pghi9"
+    },
+    {
+      "added_at": "2026-11-22 23:47:35",
+      "album": {
+        "name": "Everything On Fire",
+        "url": "https://open.spotify.com/album/4mMXxB95GryASboT4X11jV"
+      },
+      "artists": [
+        {
+          "name": "Maia Toakley",
+          "url": "https://open.spotify.com/artist/1B1J5gTh5qjRAykIQMX8Ka"
+        }
+      ],
+      "duration_ms": 228240,
+      "name": "Everything On Fire",
+      "url": "https://open.spotify.com/track/004G3nON9ejsOF4Fnb5eX3"
+    },
+    {
+      "added_at": "2026-04-08 17:34:45",
+      "album": {
+        "name": "Big Disgrace",
+        "url": "https://open.spotify.com/album/3iyn2K7YlhKie8qrmUV6lS"
+      },
+      "artists": [
+        {
+          "name": "Haute & Freddy",
+          "url": "https://open.spotify.com/artist/66T34XqGkEWbzKWALSBDuR"
+        }
+      ],
+      "duration_ms": 187658,
+      "name": "Shy Girl",
+      "url": "https://open.spotify.com/track/2LIOTreGvPk5GdpeGUqYIu"
     },
     {
       "added_at": "2026-11-09 19:59:54",
@@ -293,10 +293,10 @@
       "url": "https://open.spotify.com/track/42J7aNa2mO69y98CQRdFis"
     },
     {
-      "added_at": "2026-10-02 04:02:24",
+      "added_at": "2026-10-30 04:01:31",
       "album": {
-        "name": "Kiss The Ring",
-        "url": "https://open.spotify.com/album/3jhhlghXYx4hPeWRaptUXm"
+        "name": "People Pleaser",
+        "url": "https://open.spotify.com/album/6vYVu3wSl9OedjOU8n8pVX"
       },
       "artists": [
         {
@@ -304,9 +304,9 @@
           "url": "https://open.spotify.com/artist/7a5GcLbKGNuyqIfl6mw99Z"
         }
       ],
-      "duration_ms": 191904,
-      "name": "Kiss The Ring",
-      "url": "https://open.spotify.com/track/3uiUQodPW2SoJkzg7J6Bfd"
+      "duration_ms": 150070,
+      "name": "Bang Bang",
+      "url": "https://open.spotify.com/track/58odKZK2mHgBy5rw6AQL6u"
     },
     {
       "added_at": "2026-10-16 04:01:22",

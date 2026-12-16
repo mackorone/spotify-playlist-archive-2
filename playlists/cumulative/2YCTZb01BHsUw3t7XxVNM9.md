@@ -2,9 +2,9 @@
 
 ### [Japanese Hardstyle/Hardcore \| J\-Core \| WeebCore \|](https://open.spotify.com/playlist/2YCTZb01BHsUw3t7XxVNM9)
 
-> Western orientated Hardcore&\#x2F;Hardstyle Music by Japanese Artists \(L.U\. 26.06.01\)
+> Western orientated Hardcore&\#x2F;Hardstyle Music by Japanese Artists
 
-576 songs - 1 day 15 hr 10 min
+577 songs - 1 day 15 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -252,6 +252,7 @@
 | [Ice Pick](https://open.spotify.com/track/1gRh73tSAtlBFwtq3kFLUz) | [NNN](https://open.spotify.com/artist/1Eq9mbt2DLzrKFuQJ7msEQ) | [JAPANESE STREAM HARDCORE VOL.7](https://open.spotify.com/album/1leIzjC3IG0jIxQlGC3W1e) | 5:24 | 2019-03-30 |  |
 | [ICEBLAST](https://open.spotify.com/track/5IXrCcv5epBC2b3LKmyROC) | [DJ Myosuke](https://open.spotify.com/artist/0GsEX8wr2fhu19PIwQh1oG), [Filthy](https://open.spotify.com/artist/2MKQpQHZ3OsTKUEzR0DAcT) | [THE PSYCHO BLAST Vol.3](https://open.spotify.com/album/03PTxUquPm3nwuaIZzmsX4) | 3:35 | 2019-02-03 |  |
 | [Iceborn](https://open.spotify.com/track/220D9qgVbmzl6GajhZKiyj) | [Aoi Sumito](https://open.spotify.com/artist/1LYxLNWGFFHFsV2022FIgi) | [Cruel Wounds](https://open.spotify.com/album/5eMgD9hxqA37sV6OJHl6QK) | 5:15 | 2025-10-24 |  |
+| [ICONIC \- Yuyoyuppe Remix](https://open.spotify.com/track/4XSOyFKi2W4meHvEPCVcLe) | [花冷え。](https://open.spotify.com/artist/4N2I7VsF86h59tbsvVoB1h), [Yuyoyuppe](https://open.spotify.com/artist/43SpPuptZj45KCN2EHWHDW) | [バリバリBuddy](https://open.spotify.com/album/7BZmQWeVnxq5dw9lwCUmLn) | 3:48 | 2026-12-15 |  |
 | [Identity Crisis](https://open.spotify.com/track/4Y3Oi7HIlz0Yykl6BsAe3H) | [6th](https://open.spotify.com/artist/1OC1dqSbe6zNiv0NBtODX1) | [JAPANESE STREAM HARDCORE VOL.7](https://open.spotify.com/album/1leIzjC3IG0jIxQlGC3W1e) | 5:03 | 2019-02-03 |  |
 | [Idiot](https://open.spotify.com/track/4GYA4TIkbJbblzRSUpw9sF) | [Massive New Krew](https://open.spotify.com/artist/1D3hV1Gke8LLRSn1aymglN) | [Idiot](https://open.spotify.com/album/1V0yIEWS8VwNcXNiEL15fX) | 2:40 | 2022-11-04 |  |
 | [IGNITE](https://open.spotify.com/track/4Db7S2wX2niEZ8aIoqkzhy) | [USAO](https://open.spotify.com/artist/25iPl8VJFDu38JMFF6uMXI), [Massive New Krew](https://open.spotify.com/artist/1D3hV1Gke8LLRSn1aymglN) | [IGNITE](https://open.spotify.com/album/5DFjJ4r8PbfXp6R9XsWmLS) | 2:36 | 2025-07-23 |  |

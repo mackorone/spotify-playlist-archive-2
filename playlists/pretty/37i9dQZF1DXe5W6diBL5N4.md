@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe5W6diBL5N4.md) - [plain]
 
 > Enjoy the freshest K\-Pop new releases \(Cover: JIHYO\) \(국내 최신곡을 플레이리스트로 만나보세요!\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 366,240 likes - 115 songs - 6 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 366,224 likes - 115 songs - 6 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe5W6diBL5N4.md) - [plain]
 | 6 | [This Time Last Year](https://open.spotify.com/track/4KI8Ba6LYzezVsFoZChtUc) | [BUMKEY](https://open.spotify.com/artist/3vhZuZdMksbnJwoE3AwpXq), [Hanhae](https://open.spotify.com/artist/1CjHzclPOS2unF1vRtgurF), [Eluphant](https://open.spotify.com/artist/59YukrTVTiGNpuhyw3v4dB), [JEON WOONG](https://open.spotify.com/artist/7HkRTmxvjlJxL3lEOSxpqN), [Lee Eun Sang](https://open.spotify.com/artist/23oRZ1WSV1YCPk3Ra7ivzJ) | [BRANDNEW YEAR 2026 'A BRANDNEW YESTERDAY'](https://open.spotify.com/album/2VHdc8B1QxWFzppO2J9bi1) | 3:26 |
 | 7 | [NOISE](https://open.spotify.com/track/3N4i0aKXVdPlmt9K5fmIDe) | [KIM JI WOONG](https://open.spotify.com/artist/5e51asJO6l5s7jEKKZfbxi) | [NOISE IN BLUE](https://open.spotify.com/album/1UQiwTnTcH2BpfMG6w6bVr) | 2:49 |
 | 8 | [Still](https://open.spotify.com/track/3Jqtj5Ser4odhQPjSpQ51Q) | [DK](https://open.spotify.com/artist/4l7mkcB0cZgIQrcd2AsQI3) | [Still](https://open.spotify.com/album/7yFDArxk0qMgdIHdmmLZPV) | 3:50 |
-| 9 | [이 밤의 부르스](https://open.spotify.com/track/47FVxwms1m8EgiDIBultN7) | [Park Ji Hyeon](https://open.spotify.com/artist/2CFHyUZhzBjMd5w0CPzP1Q) | [이 밤의 부르스](https://open.spotify.com/album/55Zdslqng0sbjyGtH64M2v) | 3:38 |
+| 9 | [Blues In The Night](https://open.spotify.com/track/47FVxwms1m8EgiDIBultN7) | [Park Ji Hyeon](https://open.spotify.com/artist/2CFHyUZhzBjMd5w0CPzP1Q) | [Blues In The Night](https://open.spotify.com/album/55Zdslqng0sbjyGtH64M2v) | 3:38 |
 | 10 | [Our Separate Ways](https://open.spotify.com/track/3tqmJUcvBqXHyhLWONbRa4) | [YOOK SUNGJAE](https://open.spotify.com/artist/7mFGOWJEkdlJBCXcJ5EWi9) | [Our Separate Ways](https://open.spotify.com/album/6SsvtHDtdcb3aUy6cM6Upi) | 3:59 |
 | 11 | [Snowball](https://open.spotify.com/track/5V6mifJFHI5xr9Ywi9rg0f) | [N.Flying](https://open.spotify.com/artist/2ZmXexIJAD7PgABrj0qQRb) | [Winter Special Single 'Snowball'](https://open.spotify.com/album/7FUDqcLBA1GHLSGBFGnVHU) | 3:19 |
 | 12 | [Trippin’](https://open.spotify.com/track/7klgQFY46eaT4WMK9j4FTg) | [Sii](https://open.spotify.com/artist/0X9TIFzB6y6kA2pZBcRmLu), [z4vwm](https://open.spotify.com/artist/6BTe3rPFBdbCbXhb83PjKI) | [Trippin’](https://open.spotify.com/album/4nrY33m6HqJQmp9560s3Cs) | 2:54 |

@@ -3319,6 +3319,24 @@
     },
     {
       "album": {
+        "name": "Las Damitas Histeria",
+        "url": "https://open.spotify.com/album/0ob7mZuMUpwT0tMHMLXfoc"
+      },
+      "artists": [
+        {
+          "name": "Las Damitas Histeria",
+          "url": "https://open.spotify.com/show/0ob7mZuMUpwT0tMHMLXfoc"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 4317313,
+      "name": "T4 E35 - Cosas que odio de la Navidad",
+      "url": "https://open.spotify.com/episode/4iDVKZlwBFKClcKbxcGML5"
+    },
+    {
+      "album": {
         "name": "Bacilos (Re-Issue)",
         "url": "https://open.spotify.com/album/3oCkAeDln8FVoGIOvf9TNl"
       },

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8TNYCX6wdOv.md) - [plain]
 
 > Editor's picks of the best of Made in Singapore in 2026\. Cover: LAYYI
 
-[Spotify](https://open.spotify.com/user/spotify) - 414 likes - 50 songs - 2 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 415 likes - 50 songs - 2 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8TNYCX6wdOv.md) - [plain]
 | 35 | [However Long It Takes \(Go!\)](https://open.spotify.com/track/5Im0t3P370wcX6ntTSvEAi) | [RENE](https://open.spotify.com/artist/7oUwiz9DwD9EpLfuhd9xAg) | [Ready For Rapture](https://open.spotify.com/album/4LNnJ0DltJFSv7Wd7kMitx) | 4:00 |
 | 36 | [失眠 \(心碎版\)](https://open.spotify.com/track/7LnGwlEDF50RzyXM1xGWlD) | [Marcus Lee](https://open.spotify.com/artist/18G699wFEzXLGHsgsDZyYj) | [失眠 \(心碎版\)](https://open.spotify.com/album/5bT4wVpJKE6rm1Li3dIyJl) | 3:10 |
 | 37 | [who u gon luv?](https://open.spotify.com/track/20nhihuA7KeXmCUI6qFoHw) | [karan](https://open.spotify.com/artist/6QJpQL2sOAE4yKLSHFyjy8), [Aditya Ojha](https://open.spotify.com/artist/1As4gXpkB3Vkwox0WRlbzT) | [who u gon luv?](https://open.spotify.com/album/4tGLytQBWinIda9HFKqtm9) | 2:44 |
-| 38 | [37.5 度](https://open.spotify.com/track/5iq2yWbXpE4sRZU1eNA4u5) | [黄俊荣 Amsden](https://open.spotify.com/artist/1DYqdyhbVTiFmGd70wMl1m) | [37.5 度](https://open.spotify.com/album/4p6tPT7EVjGe3ax2Xf6A3z) | 3:32 |
+| 38 | [37.5 度](https://open.spotify.com/track/5iq2yWbXpE4sRZU1eNA4u5) | [黃俊榮 Amsden](https://open.spotify.com/artist/1DYqdyhbVTiFmGd70wMl1m) | [37.5 度](https://open.spotify.com/album/4p6tPT7EVjGe3ax2Xf6A3z) | 3:32 |
 | 39 | [我知道愛我不容易](https://open.spotify.com/track/15FRgY8DV4l6wLZ3Eel0a2) | [Shelby Wang](https://open.spotify.com/artist/2Ei4OyOgbi3w0smNgmBBv0) | [我知道愛我不容易](https://open.spotify.com/album/2dfpNoYdtLMPfh2dOrId9x) | 3:30 |
 | 40 | [landline](https://open.spotify.com/track/1EojlwgtPOCD2C4jRaYfZB) | [Chelsea Cara](https://open.spotify.com/artist/7byrDnFqEOBAWyWRFuYUrJ) | [landline](https://open.spotify.com/album/1dWnFRpEZ0dNl7Uv6bBjzx) | 2:57 |
 | 41 | [真相（新传媒戏剧《至死不渝》插曲）](https://open.spotify.com/track/26YuUvkWdgVeqlhGnQyeKI) | [Tay Kewei](https://open.spotify.com/artist/7CEGCiUDMO8Xr257mqIJl2), [Alfred Sim](https://open.spotify.com/artist/3epKmTu8QPqArqY6gEVfyS) | [真相（新传媒戏剧《至死不渝》插曲）](https://open.spotify.com/album/5EwSSmTWr9jxhibXWBkOIV) | 4:26 |

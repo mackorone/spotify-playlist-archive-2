@@ -4,7 +4,7 @@
 
 > Les plus grands hits français des années 90\. Photo: Céline Dion
 
-69 songs - 4 hr 54 min
+70 songs - 4 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -65,12 +65,13 @@
 | [Mon papa à moi est un gangster](https://open.spotify.com/track/230WQfgxWrDowOttZT7Lhq) | [Stomy Bugsy](https://open.spotify.com/artist/6vDYFCXQbWPqlUEyBaVbMW) | [Le calibre qu'il te faut](https://open.spotify.com/album/5IuN6I7Al7EaSNEhlE2SMe) | 6:01 | 2023-02-28 |  |
 | [Paris a le Blues](https://open.spotify.com/track/2fJy6kGyMOusAwdzTmxIN3) | [Mad In Paris](https://open.spotify.com/artist/3fsoaS1PLh7xYiJsVb7QR0) | [Mad In Paris](https://open.spotify.com/album/6FGWuEYu8CKh6CQgrB6aoA) | 4:51 | 2023-02-28 | 2025-08-10 |
 | [Pour que tu m'aimes encore](https://open.spotify.com/track/6qlpXtA29VcxCNgLWR5IWx) | [Céline Dion](https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK) | [D'Eux](https://open.spotify.com/album/0DdTKXdgMLcSqccdyj6D9p) | 4:14 | 2023-02-28 |  |
+| [Regarde\-moi](https://open.spotify.com/track/5d07ePL3KTdUFXGnMk3Wlg) | [Céline Dion](https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK) | [D'eux](https://open.spotify.com/album/4BBhjKBUJZxBGsmTCH4BHM) | 3:56 | 2026-12-16 |  |
 | [Savoir aimer](https://open.spotify.com/track/0x8GIrcAO8msuslNoTKIXM) | [Florent Pagny](https://open.spotify.com/artist/0g7hZVprd3orBpMrSLWeJ9) | [Savoir Aimer](https://open.spotify.com/album/6f6O9rhUAlFv9y18O2AZ0p) | 4:41 | 2023-02-28 |  |
 | [Sensualité](https://open.spotify.com/track/6ri4yWOtcfGpTcigL2YeBe) | [Axelle Red](https://open.spotify.com/artist/3gX7V7VCwOBz90t62hQHMw) | [Sans plus attendre](https://open.spotify.com/album/4hohzFtQgP88UliHfUWGnt) | 3:52 | 2023-02-28 |  |
 | [Si tu veux m'essayer](https://open.spotify.com/track/3eIdv7Lh8zzsQV5SI8ni7z) | [Florent Pagny](https://open.spotify.com/artist/0g7hZVprd3orBpMrSLWeJ9) | [Rester Vrai](https://open.spotify.com/album/2FGyjN6ri4SYTmunXvCnwx) | 4:02 | 2023-02-28 | 2025-08-10 |
 | [Sur la route](https://open.spotify.com/track/4O1JvKJX1rRjrtZUSoWrkr) | [De Palmas](https://open.spotify.com/artist/2tE58Zyy0x7jy0sn8l661c) | [la derniere annee](https://open.spotify.com/album/4RsCznr9KijetUXt2Q7rd4) | 3:41 | 2023-02-28 |  |
 | [Tandem](https://open.spotify.com/track/25OwpdcXx3Ash6MvxcjaY4) | [Vanessa Paradis](https://open.spotify.com/artist/1FmxE030Xe2H8Bn9bdv6Pd) | [Variations Sur Le Meme T'Aime](https://open.spotify.com/album/7cX5HHUqHdFK4nJqqJVtVU) | 3:30 | 2026-05-18 |  |
-| [Tellement je t'aime](https://open.spotify.com/track/4leqIALehUHLsdMSWZAdGG) | [Faudel](https://open.spotify.com/artist/3z7JrEEE9McrDXpYigPncZ) | [L'essentiel Faudel](https://open.spotify.com/album/0Vu3IkVBDFEzkSSAYfDo60) | 4:05 | 2023-02-28 |  |
+| [Tellement je t'aime](https://open.spotify.com/track/4leqIALehUHLsdMSWZAdGG) | [Faudel](https://open.spotify.com/artist/3z7JrEEE9McrDXpYigPncZ) | [L'essentiel Faudel](https://open.spotify.com/album/0Vu3IkVBDFEzkSSAYfDo60) | 4:05 | 2023-02-28 | 2026-12-16 |
 | [Tomber la chemise](https://open.spotify.com/track/1oYBDCV6FgdaP4cH0K1d0r) | [Zebda](https://open.spotify.com/artist/0eOdRJIL6L8AInJLre2uIP) | [Essence Ordinaire](https://open.spotify.com/album/194N0QfvQdmsZi4eoIMuLw) | 4:23 | 2023-02-28 |  |
 | [Tomber la chemise](https://open.spotify.com/track/7JGmpugbdiVWskY1S3EmTY) | [Zebda](https://open.spotify.com/artist/0eOdRJIL6L8AInJLre2uIP) | [Essence Ordinaire](https://open.spotify.com/album/7otu4JDWUXUIosul8HLfMF) | 4:23 | 2023-02-28 | 2024-04-19 |
 | [Tu m'oublieras](https://open.spotify.com/track/616O2jmafiModH0RgonGqf) | [Larusso](https://open.spotify.com/artist/07sMHU0vu01xrz1gnNrNry) | [Simplement](https://open.spotify.com/album/5BXw5K0WzAncb6uMnCrnyW) | 3:39 | 2023-02-28 |  |

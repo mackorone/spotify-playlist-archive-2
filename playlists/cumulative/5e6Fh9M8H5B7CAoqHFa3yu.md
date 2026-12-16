@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,952 songs - 7 day 4 hr 6 min
+2,956 songs - 7 day 4 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -554,7 +554,7 @@
 | [Daily Bread](https://open.spotify.com/track/7HDLrxZBWschpv2fUkCv0c) | [R\-Juna](https://open.spotify.com/artist/0aQXmVGvxpQmQ3UbZttDBb) | [Dubs and Praises](https://open.spotify.com/album/3sY7rsSxS37DDDnAzfRFvq) | 5:28 | 2024-07-06 |  |
 | [Dammit \- Live/1999](https://open.spotify.com/track/6RdOHWeSdDyLjkOPjM4LLj) | [blink\-182](https://open.spotify.com/artist/6FBDaR13swtiWwGhX1WQsP) | [The Mark, Tom And Travis Show \(The Enema Strikes Back!\) \[Live\]](https://open.spotify.com/album/1rkcABZWlix3sYH6XLUSAz) | 3:05 | 2025-02-04 |  |
 | [Dance it with Me](https://open.spotify.com/track/0R6YvH3Wgcz5NSx1H2NvIz) | [Vinny Peach](https://open.spotify.com/artist/2sMvGeQMLrn7Y21zljtp75) | [Dance it with Me](https://open.spotify.com/album/4psi3LKEvKCfgQNojJsSp4) | 2:52 | 2026-03-01 |  |
-| [DANCE WITH THE WOLF](https://open.spotify.com/track/5sjdPdzRztJYDmHTZIylhY) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [DANCE WITH THE WOLF](https://open.spotify.com/album/2VLd8MMi4QouRVoD7C2O6g) | 3:07 | 2025-10-23 |  |
+| [DANCE WITH THE WOLF](https://open.spotify.com/track/5sjdPdzRztJYDmHTZIylhY) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [DANCE WITH THE WOLF](https://open.spotify.com/album/2VLd8MMi4QouRVoD7C2O6g) | 3:10 | 2025-10-23 |  |
 | [Dancin' with Danger](https://open.spotify.com/track/5Ugi0BTGgAde3kg3opPeb7) | [Max Matthew](https://open.spotify.com/artist/3fWkFZChTcp5KaFox9eimn) | [Dancin' with Danger](https://open.spotify.com/album/6NtJMEpjG0ceRRfUUuXNQQ) | 2:55 | 2025-07-18 |  |
 | [Dancing Barefoot](https://open.spotify.com/track/0un15avZb7pJyat6QDgNqe) | [MC 900 Ft\. Jesus](https://open.spotify.com/artist/2S8nYaxyItH72O4dhRWTPq) | [Welcome To My Dream](https://open.spotify.com/album/4InNADufitzJWnZQ1b6h08) | 4:30 | 2026-02-07 |  |
 | [Danger](https://open.spotify.com/track/7tjdbdGvdJgcQhWOiDkgcU) | [The Vantages](https://open.spotify.com/artist/1z4CM1QRehEITEf4DAaqKK) | [Danger](https://open.spotify.com/album/4gQjAd5z6YAQlMolMKfSs0) | 3:40 | 2025-11-08 |  |
@@ -703,6 +703,7 @@
 | [DUELE QUERERTE](https://open.spotify.com/track/1Dt7MBL51x8SOhwBmVoZuj) | [KEVRA](https://open.spotify.com/artist/1jzfJ40gUGYrwJuk1d7cOM) | [DUELE QUERERTE](https://open.spotify.com/album/33jcVi1fGgSsmADFlk1TaS) | 2:26 | 2026-07-27 |  |
 | [Duende \(Misled Convoy's Kumara Dub\)](https://open.spotify.com/track/0vCxjyh3wo8US3SPkJcb8L) | [SUBSET](https://open.spotify.com/artist/7GmkyfxnMFA1ZSyb87dVNl), [Misled Convoy](https://open.spotify.com/artist/7MBKunpbP0Iz8b9Wx1SSVu) | [Decoded](https://open.spotify.com/album/4y6SuS8cQwkUhoojsG86RY) | 6:38 | 2024-03-17 |  |
 | [Duna Surf](https://open.spotify.com/track/07unJbxGo2TlbT6IgoYKOe) | [Zelda Mab](https://open.spotify.com/artist/3tRheBiXq85niJZd1pN84U) | [Del Vento e Del Mare](https://open.spotify.com/album/5K5ARVaWTrVKw7yEKvcCpt) | 3:16 | 2026-07-10 |  |
+| [Dusk Pink](https://open.spotify.com/track/6BzxWP7ohOgCguVPcqK5DM) | [Renaab](https://open.spotify.com/artist/5WnwanjuuzzkvlRwBjBT3s) | [The Sound of Renaab](https://open.spotify.com/album/1BfOklDPhD1LOXVuTaHty7) | 3:08 | 2026-12-16 |  |
 | [Dust](https://open.spotify.com/track/6qEV9JCPiO4gsxymtj2CSe) | [Foad Jafari](https://open.spotify.com/artist/0bD1tTxPLVkAFvaHliwAnk) | [Dust](https://open.spotify.com/album/4zVrVrwaGuyVbKUXHRn6Wt) | 2:36 | 2025-08-12 |  |
 | [Dust in the Room](https://open.spotify.com/track/2ULiW8r0snqSpRuwBmKKI2) | [Ira Math](https://open.spotify.com/artist/66H8aEE5Qipre5Wsqc8TCO) | [Dust in the Room](https://open.spotify.com/album/338j0m2h8jLHBIAR2UinDn) | 3:38 | 2026-07-07 |  |
 | [Dwell in Love](https://open.spotify.com/track/6fr7DfM1Lg1g5b2MQhNGXW) | [Messian Dread](https://open.spotify.com/artist/04yVvk0AJ4uHQwNoQbXROj) | [Dangerous Discomixes](https://open.spotify.com/album/6gMtNJyVlKsMQSexWFyb4H) | 5:26 | 2024-05-01 |  |
@@ -1606,6 +1607,7 @@
 | [Mi Piaci](https://open.spotify.com/track/3zSlNcv2dBJRtGXAHs2WZI) | [Giuseppe Luca Rossitto](https://open.spotify.com/artist/5QnhAqWKyLyvz2mVeyp1So) | [Mi Piaci](https://open.spotify.com/album/7mnsDOmktahrGHryyMkG5Y) | 3:23 | 2025-02-28 |  |
 | [Mia cara](https://open.spotify.com/track/3jFBCZ4r9HjSNLNk8C1d3a) | [Cristian Nevola](https://open.spotify.com/artist/5obCJ7rIcd96XExURB2NTv) | [Amaroamore](https://open.spotify.com/album/4YRkPuAuBGSCFzD4Inbum7) | 3:23 | 2022-08-16 |  |
 | [Mia danz ma zu an Glasl Wein](https://open.spotify.com/track/2YrLwazAHjiPusDIloEk9k) | [Da Miche](https://open.spotify.com/artist/53Fd3yx5vQQ9ANNSf2NqFL) | [Mia danz ma zu an Glasl Wein](https://open.spotify.com/album/4ct9NHIgNB1DUD005yRHPd) | 6:10 | 2026-09-28 |  |
+| [Midnight Beauty \- Instrumental Version](https://open.spotify.com/track/5K2RsamPmIu4y2P1kuco18) | [The Angel Like Expression](https://open.spotify.com/artist/06V6ySWi7NaVILdQxZT2s8) | [Midnight Beauty \(Instrumental Version\)](https://open.spotify.com/album/3zjrV41UHqztq3715qBDgN) | 4:31 | 2026-12-16 |  |
 | [midnight dreamer](https://open.spotify.com/track/3iVkTfyubirkIru8B8bN1r) | [Cold Water](https://open.spotify.com/artist/5kazB8wdgdWlnTuByuKYVw) | [midnight dreamer](https://open.spotify.com/album/1BHH7PJxdZRvzxAiHBl02D) | 1:36 | 2026-10-30 |  |
 | [Midnight Rain Memories](https://open.spotify.com/track/03iJkNfAoB0zr5pBZxl1Mi) | [Celo Relax](https://open.spotify.com/artist/7clLuVpdgcqkETFLfdLlOw) | [Midnight Rain Memories](https://open.spotify.com/album/4Aj1gfLDaIKBGb4uPx5Cqa) | 2:46 | 2026-10-10 |  |
 | [Midnight Snow](https://open.spotify.com/track/78PlhkOzWF00jT3x7ALb73) | [Celo Relax](https://open.spotify.com/artist/7clLuVpdgcqkETFLfdLlOw) | [Midnight Snow](https://open.spotify.com/album/73Gribf2AUb6iTWdjBf3U1) | 2:27 | 2026-10-05 |  |
@@ -2506,6 +2508,7 @@
 | [The Game \- Hiit 30\-10](https://open.spotify.com/track/2BR62nsHpvauPBnCm1JCpO) | [CROSSFIT WORKOUT](https://open.spotify.com/artist/25dYdNv02BZie634eo6Ezm) | [Hiit 30/10](https://open.spotify.com/album/0nPCoEyWJs2ZHwUGaBcSan) | 1:26 | 2024-03-08 |  |
 | [The Garden](https://open.spotify.com/track/2qxHPdPGlS57jEEaOZEe82) | [CrisVola](https://open.spotify.com/artist/2UHuefqH026GvDNMJjmsTo) | [The Garden](https://open.spotify.com/album/7fkzC9YeVBhfFBPyeqm9wY) | 3:11 | 2022-08-13 |  |
 | [The Ghost Pirate](https://open.spotify.com/track/0Pb35kHuAwFQTH054uY2cJ) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [The Ghost Pirate](https://open.spotify.com/album/6uxrv6u2UsLyvbNMFlzCaU) | 3:11 | 2025-10-31 |  |
+| [The Glass Is Your Friend \(Padel Song\)](https://open.spotify.com/track/2bhGG3ywGJ2kqJJsGZSoGb) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [PROVAI AUTUMN](https://open.spotify.com/album/2RJxMPa3Jl6cDAs3iSH0sY) | 2:24 | 2026-12-16 |  |
 | [The Glass Is Your Friend \(Padel Song\)](https://open.spotify.com/track/3L6mTCCK0Ntj1QhJu5pDpn) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [The Glass Is Your Friend \(Padel Song\)](https://open.spotify.com/album/3sDMC57oljLQWOniNRwskJ) | 2:24 | 2025-11-05 |  |
 | [The Hangover](https://open.spotify.com/track/5JHhw83CFd8RKbNVZJMRqz) | [Chris Mohead](https://open.spotify.com/artist/2x99P9SkKleI2muhh0VYFt), [SKIN\-E](https://open.spotify.com/artist/5YUmNCxEziEd8T6ed4fAQQ) | [The Kickback](https://open.spotify.com/album/4NUAtn8dhZODnlkdXKOA6y) | 4:25 | 2025-10-07 |  |
 | [The HodgeTwins Theme Tune \- Original](https://open.spotify.com/track/62Y0yCZ6SlTjHpT2WAmjkq) | [MNIB](https://open.spotify.com/artist/5lKWiFsG07JzfOqEDUizem) | [The Bear at the Zoo](https://open.spotify.com/album/2zOoG6nIXHAJ1ts0fCJr4K) | 1:55 | 2025-05-12 |  |
@@ -2889,6 +2892,7 @@
 | [Your Favorite Gospels \- Christian Industrial Discomix](https://open.spotify.com/track/3eGqnEgG6f6ZJTrlCzWNRw) | [Messian Dread](https://open.spotify.com/artist/04yVvk0AJ4uHQwNoQbXROj) | [Tunes For Thoughts](https://open.spotify.com/album/1N9A7fipWS65oAObMYN37U) | 2:57 | 2024-05-01 |  |
 | [Your Master](https://open.spotify.com/track/5WbwqwvS1xDcoOimeDP0ho) | [Winged Leo](https://open.spotify.com/artist/6FIlzSOpLzIl19EAxNvAc8) | [Your Master](https://open.spotify.com/album/0VKcbvzXUc4g1QbadvPaCo) | 3:00 | 2025-05-25 |  |
 | [Your Name \- Extended Mix](https://open.spotify.com/track/6o4Hg2RBPDEDo1t7pJs9v5) | [BORG](https://open.spotify.com/artist/3WTG0yiZeK06xTHAnzCzar) | [Your Name](https://open.spotify.com/album/4xHTkzZpKFz6wtYmlAkhCd) | 4:50 | 2024-10-06 |  |
+| [Your Voice](https://open.spotify.com/track/251IOIa0yz2cdxW3wjEXk9) | [Meiko Schäffer](https://open.spotify.com/artist/5iP7h3R0vElzHOJoj7vfyQ), [Dawson Meier](https://open.spotify.com/artist/5ENutAo5Zgj0ktmjZw1Cze) | [He Is Here](https://open.spotify.com/album/4k5cs1O1aJc070NILRWN4h) | 3:29 | 2026-12-16 |  |
 | [Youthman Stepwise \- Bass Cut](https://open.spotify.com/track/02hy0VNXlcVT3NzM92ClBU) | [Negritage](https://open.spotify.com/artist/3JcS5pm4XJZnSXwejIiqSn) | [Guetto Roots Of Dub](https://open.spotify.com/album/03lGqOUTOHHID1tGCWRiVO) | 4:05 | 2024-05-01 |  |
 | [Zanzibar Dub](https://open.spotify.com/track/0T8BZWRrVfcIInO2gBi26C) | [DubRaJah](https://open.spotify.com/artist/4c5I4mGasi5eQMN0alj1Bu) | [Enkang](https://open.spotify.com/album/3BzGmTXAb0AcL6ZlcfEw5a) | 3:35 | 2024-03-25 |  |
 | [Zauberer](https://open.spotify.com/track/35gAa14ojFAoGMpB9KoE8i) | [Ragoody Orchestra](https://open.spotify.com/artist/5A9I1XyVWkXRTKv8VVePMD) | [Zauberer](https://open.spotify.com/album/5NBukRmeAsgNWAmSB83c6s) | 2:34 | 2025-06-10 |  |

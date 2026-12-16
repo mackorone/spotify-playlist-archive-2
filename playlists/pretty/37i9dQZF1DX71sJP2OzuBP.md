@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX71sJP2OzuBP.md) - [plain]
 
 > 上班時間很長，就讓最新最動聽的華台語歌陪你，舒服輕聽一起渡過吧！
 
-[Spotify](https://open.spotify.com/user/spotify) - 66,785 likes - 116 songs - 7 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 66,783 likes - 116 songs - 7 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX71sJP2OzuBP.md) - [plain]
 | 59 | [我的錯](https://open.spotify.com/track/37VmIUYqNg03Chr0a1BXTD) | [Karencici](https://open.spotify.com/artist/6v6qfXRvTRGGsmGfDvtMIK) | [我的錯](https://open.spotify.com/album/4WzURT9ZH0ulk9zKCPmYv9) | 2:40 |
 | 60 | [最後一次這樣](https://open.spotify.com/track/0nLcKjLIYmCQM7kicJigIi) | [魚翔Yu Xiang](https://open.spotify.com/artist/6z2Zc7kXoJetjvEMGsCUJG) | [最後一次這樣](https://open.spotify.com/album/6vHsulF0uCwiKhXTiR21DJ) | 4:54 |
 | 61 | [等月落星稀](https://open.spotify.com/track/0EjOT2WkOcLDzlFfFKFcbF) | [崔子格](https://open.spotify.com/artist/6UHbp6BjDzZtVMDLjJi1Bl) | [等月落星稀](https://open.spotify.com/album/7kgNENoj3b7ABU8e1Pi2zn) | 3:38 |
-| 62 | [那句我沒說](https://open.spotify.com/track/1ouAsmnoogYMfsoPQE9Jt1) | [黄俊荣 Amsden](https://open.spotify.com/artist/1DYqdyhbVTiFmGd70wMl1m), [小鼠](https://open.spotify.com/artist/3f6QoiFQMluzCKHSZlH7JX) | [那句我沒說](https://open.spotify.com/album/0YjgCCR4KxP2Og5QVsaM5S) | 3:02 |
+| 62 | [那句我沒說](https://open.spotify.com/track/1ouAsmnoogYMfsoPQE9Jt1) | [黃俊榮 Amsden](https://open.spotify.com/artist/1DYqdyhbVTiFmGd70wMl1m), [小鼠](https://open.spotify.com/artist/3f6QoiFQMluzCKHSZlH7JX) | [那句我沒說](https://open.spotify.com/album/0YjgCCR4KxP2Og5QVsaM5S) | 3:02 |
 | 63 | [最會裝沒事的人](https://open.spotify.com/track/3rsHzGmkNxgw65ywJRvaWy) | [張語噥](https://open.spotify.com/artist/3PWY4Z5OjA9aABPh5ipDk8), [宏兒 Kuan Hong](https://open.spotify.com/artist/2aKuUj6H873hTJpLeBFENe) | [最會裝沒事的人](https://open.spotify.com/album/4iAKZJD5Wl2NqYqXI98ueX) | 4:12 |
 | 64 | [飛蛾與蝴蝶 \- Netflix影集《如果我不曾見過太陽》片尾曲\_晝夜版](https://open.spotify.com/track/3s89J7KZTnlhDH567nJjq3) | [C.Y](https://open.spotify.com/artist/2OasGr7TmpHG8pfhWztDV8), [ZORN](https://open.spotify.com/artist/5kx270TOOpivruI1KMKSrg) | [飛蛾與蝴蝶 \(Netflix影集《如果我不曾見過太陽》片尾曲\_晝夜版\)](https://open.spotify.com/album/60fKjfuoHNHLf6Y5bTygDK) | 3:50 |
 | 65 | [雨落下](https://open.spotify.com/track/7A4lR8EJnv0B6oB8OVH7om) | [鄭馥儀](https://open.spotify.com/artist/0hV47C30VMq4Yi6zAQwPUB) | [雨落下](https://open.spotify.com/album/7yqPR4xJoubsPPU2xdsSWt) | 4:34 |

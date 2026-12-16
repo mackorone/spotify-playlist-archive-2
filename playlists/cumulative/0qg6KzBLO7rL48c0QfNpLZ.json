@@ -1732,7 +1732,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 226666,
       "name": "Anchor",
       "url": "https://open.spotify.com/track/3UYwayqgUBQjIpNTqQk5n6"
@@ -3053,6 +3053,32 @@
     },
     {
       "album": {
+        "name": "Balance Remixes",
+        "url": "https://open.spotify.com/album/4fUIY6PAk7lzpDxMGPOKr5"
+      },
+      "artists": [
+        {
+          "name": "Dias Ridge",
+          "url": "https://open.spotify.com/artist/4Tn3M7czIarbhSFOmHYVMu"
+        },
+        {
+          "name": "Pole Folder",
+          "url": "https://open.spotify.com/artist/6wRhh29ZNdh6Aq8nKd4aDr"
+        },
+        {
+          "name": "Christian Hornbostel",
+          "url": "https://open.spotify.com/artist/2q2lnF9Vc1tio0AGOPFJ78"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288000,
+      "name": "Balance - Pole Folder & Christian Hornbostel Radio Remix",
+      "url": "https://open.spotify.com/track/5YcxQ7XqGTE2onU9Rj2rZC"
+    },
+    {
+      "album": {
         "name": "Ball Game",
         "url": "https://open.spotify.com/album/25TlpLYtuJVErWpAJa2n3a"
       },
@@ -3130,7 +3156,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 243045,
       "name": "Bathing in Light",
       "url": "https://open.spotify.com/track/6MwimWR7jINuPLjwNdQQ9X"
@@ -28746,6 +28772,24 @@
       "duration_ms": 156206,
       "name": "open your eyes",
       "url": "https://open.spotify.com/track/42GpbubDXqr4Z0wyRmHMEu"
+    },
+    {
+      "album": {
+        "name": "Orbis",
+        "url": "https://open.spotify.com/album/01ORqoe1ddepZujOyBVd81"
+      },
+      "artists": [
+        {
+          "name": "Christian Hornbostel",
+          "url": "https://open.spotify.com/artist/2q2lnF9Vc1tio0AGOPFJ78"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 390243,
+      "name": "Orbis",
+      "url": "https://open.spotify.com/track/6qUVsVLJyRLkHpm3BGl5eH"
     },
     {
       "album": {

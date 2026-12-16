@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-1,041 songs - 2 day 16 hr 47 min
+1,046 songs - 2 day 17 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -30,6 +30,7 @@
 | [A World Unworthy](https://open.spotify.com/track/0P9JvhaP1lhIjyNW05sXmS) | [At First Light](https://open.spotify.com/artist/2ts6Mf4W62omG4A0Nq7rPC) | [A World Unworthy](https://open.spotify.com/album/0AN1545siaaLj6E0TrL1Re) | 5:14 | 2026-11-05 |  |
 | [Abandono](https://open.spotify.com/track/6R993gafBxnGWUwymORDml) | [Condoizelles](https://open.spotify.com/artist/5zltVdFyM13oCtomjbvwme) | [Considerações sobre a paisagem](https://open.spotify.com/album/4vQzOdbdQ9ttVKoFdOCJK4) | 5:18 | 2026-04-15 | 2026-06-25 |
 | [About a Girl](https://open.spotify.com/track/6osg5L0yTjCa4ExGLYa9Tm) | [Kutas](https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq) | [About a Girl](https://open.spotify.com/album/3C6PoM9SZ4OwNjpZReQxNB) | 2:45 | 2025-11-26 | 2025-12-17 |
+| [Acceptance](https://open.spotify.com/track/7lXThBSVnTLF5aKiJ9BLuJ) | [South of the Sun](https://open.spotify.com/artist/0RbXSaNSsVfaIXgw9lOCMy) | [Tree of Life, Pt\. 1](https://open.spotify.com/album/3MGhy09ZHc1iBkOV1qkQmD) | 8:18 | 2026-12-16 |  |
 | [Acelem Var](https://open.spotify.com/track/16OZv0IlDqBmnoQkiOX4u5) | [Duygu Teker](https://open.spotify.com/artist/0wmdJHxnoAfP796heG1bQR) | [Acelem Var](https://open.spotify.com/album/7vp2tC97GqhjGh6f1epTVN) | 3:57 | 2026-12-07 |  |
 | [ACT YOUR WAGE](https://open.spotify.com/track/6HcIr2p7VT5BrAdbManafE) | [Faisal Ryan](https://open.spotify.com/artist/1YqLPQqfuH43PCN5HhwBFP) | [ACT YOUR WAGE](https://open.spotify.com/album/21oePuj5IH2GlpGjJPfWnY) | 3:06 | 2025-11-24 | 2025-12-17 |
 | [Adam and Eve \- Eden Mix](https://open.spotify.com/track/3IvdG736Iecgv3kcMgT6R6) | [Stane](https://open.spotify.com/artist/7eLnp0P9jfpkziT43TV8tG) | [Adam and Eve \(Eden Mix\)](https://open.spotify.com/album/6CDVznzZkibrHhoX94mKm1) | 3:46 | 2026-10-17 |  |
@@ -435,6 +436,7 @@
 | [If Just Dreaming Isn’t Enought, Sorry! \(Version 2026\)](https://open.spotify.com/track/60UE0B8OoZy3b468b038iM) | [Mathias Neto](https://open.spotify.com/artist/5QrUJ71HRSZ4O2wVAJkKZG) | [Rock Worlds Collision](https://open.spotify.com/album/3texjmqZN34PmF4sQcYQ4l) | 5:43 | 2026-01-11 | 2026-03-18 |
 | [If OnlyYesterday](https://open.spotify.com/track/5k5Y3JQ5JJnOcD7lKCKUvN) | [Chuck Idol](https://open.spotify.com/artist/7tRZLgsr5C5jvrhZD3NSAV) | [If OnlyYesterday](https://open.spotify.com/album/38ilHQ9tI9apNnEiN6NAfF) | 3:16 | 2026-11-13 | 2026-12-02 |
 | [Il Collezionista](https://open.spotify.com/track/0iwgPOvuMNhgVKAwymVymg) | [L'orca](https://open.spotify.com/artist/3Otlm558Nxk1NbixN4qgmp), [Walter](https://open.spotify.com/artist/2dopOJYUmdcTqBAIf6JNfR) | [Il Collezionista & Su Di Dosso](https://open.spotify.com/album/6LCSfJ0p09qp1LvxDOYPcY) | 4:12 | 2025-09-21 | 2026-07-12 |
+| [Il nome della rosa](https://open.spotify.com/track/37W3GreobT54Acss2asnPw) | [Massimo Riserbo](https://open.spotify.com/artist/24iV1JA6b3mjCOgvUcDBqw) | [Il nome della rosa](https://open.spotify.com/album/7FIJyOvpJQWV8EkfY9vrAZ) | 3:44 | 2026-12-15 |  |
 | [Illusions](https://open.spotify.com/track/7LBdDqv4QmIhxcWitoYnXm) | [Black Notes](https://open.spotify.com/artist/2ogThNcfXZQLO2FbpNmho3) | [Black Notes\. Vol.II](https://open.spotify.com/album/08a2eDYDFAAkQJQgp2r6gY) | 3:32 | 2026-12-12 |  |
 | [In a Way Anyway](https://open.spotify.com/track/5VSywl4e3DG6JPpnpjTlji) | [Blews](https://open.spotify.com/artist/18HYO86jbN3uqsjDja6Cgx) | [In a Way Anyway](https://open.spotify.com/album/7jiJQXgJCBJSmuo4CEcEOu) | 3:11 | 2025-10-08 | 2025-11-28 |
 | [In the Evening](https://open.spotify.com/track/4EiKqVV6Ll2JIcB5PDwh4f) | [Jumping Warpigs](https://open.spotify.com/artist/2bVJ0nmmBgKlHSKrtDK11t) | [Blues](https://open.spotify.com/album/4m0VKD21IwFXkpOi8F9seF) | 3:22 | 2026-03-16 | 2026-04-21 |
@@ -584,6 +586,7 @@
 | [Mudar de Piel](https://open.spotify.com/track/2iVaOqACkiNCF4MkM0NYfC) | [Danilo Pira](https://open.spotify.com/artist/7A4czDJpi2rhwdubWHp4X2) | [Mudar de Piel](https://open.spotify.com/album/1fsjBeNdhP2RtQPTOUMknM) | 3:16 | 2026-12-03 |  |
 | [MUJER ESPAÑOLA](https://open.spotify.com/track/72T2vuQ6yNiJo0eajDRje3) | [Vástago](https://open.spotify.com/artist/6G3hE13qUdyo5k3xHBktOV) | [MUJER ESPAÑOLA](https://open.spotify.com/album/644Cr2kvQskcuzHe9ySrm4) | 3:46 | 2026-07-30 | 2026-08-15 |
 | [Mumma Ginge](https://open.spotify.com/track/2YMGqzi0WwxUqvYaUyOZar) | [Clayton James Scott](https://open.spotify.com/artist/5kK7BW8ULLKubONyG9Jzok) | [Mumma Ginge](https://open.spotify.com/album/5R7U0RQnOvLHfKmrGPUBoN) | 3:35 | 2025-11-03 | 2025-12-17 |
+| [Mundo Cruel](https://open.spotify.com/track/2J91Nty2n0mHh53EJ88Y2e) | [Damian Tritta](https://open.spotify.com/artist/6HkwiKiTEBNGbv891DsEKi) | [Mundo Cruel](https://open.spotify.com/album/6jIIb4mzeQQOgfkLxkPrBB) | 2:45 | 2026-12-15 |  |
 | [Mundo Infeliz](https://open.spotify.com/track/4wD588EI0N67gAXGGDaN98) | [Lo Que Nunca Fuimos](https://open.spotify.com/artist/6fjRwIsTHVRTAELwXewKBI) | [El Viejo Y Querido Punk Rock](https://open.spotify.com/album/3KcAhyLdLNx9oMuXoLn6F4) | 3:10 | 2026-07-13 | 2026-08-01 |
 | [Musa](https://open.spotify.com/track/5SmyJGIEQq637JAr7UhHgi) | [Crux Revival](https://open.spotify.com/artist/0eYk6cHTXjqdFH2VBhPNIV) | [Musa](https://open.spotify.com/album/0ooKSwNu7s4beFsWp6S3bE) | 4:28 | 2026-09-07 | 2026-09-20 |
 | [Music to Me](https://open.spotify.com/track/3Wvm5TDj6xx7am68wNPdej) | [Matthew Bruce](https://open.spotify.com/artist/0gOjczvkySl2dLCAzhp52M) | [Music to Me](https://open.spotify.com/album/0nk3C7wBQ2qlv6nt3ywHuG) | 3:08 | 2026-12-03 |  |
@@ -800,6 +803,7 @@
 | [Shots Fired](https://open.spotify.com/track/1CUbH9qBSyMz7cdvUnapiF) | [AudioCide](https://open.spotify.com/artist/2a1Pi1SeB9Uvo5yKa2QPel) | [Shots Fired](https://open.spotify.com/album/6kuzz2EA3vlhegoE0WxyQa) | 4:40 | 2026-10-07 | 2026-12-02 |
 | [Sick!](https://open.spotify.com/track/2A00B4SjJEASXKfu4zJ8c8) | [Pet Taxi](https://open.spotify.com/artist/2nQkFrDhzQcQVI2ZIW8n5A) | [Sick!](https://open.spotify.com/album/1lXKY85pNjdwFbkpAy4Nj5) | 2:59 | 2026-07-06 | 2026-08-01 |
 | [Sideways Thru Time](https://open.spotify.com/track/69frz2HsGAuNaF2XX2FKsp) | [Amani Burnham](https://open.spotify.com/artist/32dCeVCZ26g53CDEETZOLD) | [Roots & Wings](https://open.spotify.com/album/2E7yNO54IXDhJwDdRZ5ZM0) | 3:02 | 2026-08-29 |  |
+| [SIGHT SEEKER \- Live](https://open.spotify.com/track/2D5NTLWMMGmnWyE2yZwB7N) | [Trinity Aliens](https://open.spotify.com/artist/474QILfXBzOPrLt52iN4R0) | [SIGHT SEEKER \(Live\)](https://open.spotify.com/album/28zlMrsCBzvam1G7Rb5mNI) | 4:24 | 2026-12-16 |  |
 | [Silent Echoes](https://open.spotify.com/track/16WVG0kmE2NtSAhiNjV7eB) | [Grid Theory](https://open.spotify.com/artist/4Dt9fumbYJMr5YeP1ROBj0) | [The Rewire](https://open.spotify.com/album/6PbM4JsNZhazfxdCkKykQU) | 3:52 | 2026-11-30 |  |
 | [Silk](https://open.spotify.com/track/2VqLPBZXPZRdC28oPsXWBH) | [The Sway](https://open.spotify.com/artist/6cabGpsisry0tJA3maWIo9) | [Silk](https://open.spotify.com/album/0vec6giGjk5XCpsGt8qGpB) | 5:05 | 2026-08-20 | 2026-12-02 |
 | [Silver stream](https://open.spotify.com/track/02G5hYmq30lppq3ApFFVyQ) | [Latencia 0](https://open.spotify.com/artist/6HS2Rmxcd00zEKWt6AIn43) | [Silver stream](https://open.spotify.com/album/6Vkuv7FT3vkKcutqitEITZ) | 3:01 | 2026-05-06 | 2026-05-26 |
@@ -1045,6 +1049,7 @@
 | [біли троянди](https://open.spotify.com/track/3V6RRSOeREtm9aZBFSdLyH) | [Gigakript](https://open.spotify.com/artist/4HSmSVozX7LDAlWRpfqL8T) | [Тільки Рок](https://open.spotify.com/album/3gWo1Y2sznqFno2yJobq7q) | 4:57 | 2026-10-03 | 2026-12-02 |
 | [Золотом](https://open.spotify.com/track/5WvI8UliUjXmDLudsTwxlN) | [Маша Яблокова](https://open.spotify.com/artist/4sB4FO6pJwDMBwRJC8ntrq) | [Золотом](https://open.spotify.com/album/0Yc22TF8FZ8r8IqtG98LRM) | 3:53 | 2026-04-06 | 2026-04-21 |
 | [Магеллани](https://open.spotify.com/track/0vzLHz2n2BNjmO8LYQqmdL) | [Ретровай](https://open.spotify.com/artist/1CtJwth1WytrNQOo5DItA1) | [Магеллани](https://open.spotify.com/album/7djdPXZ65EKCdl1r1idR3a) | 2:15 | 2025-09-28 | 2025-12-17 |
+| [Страшная сила](https://open.spotify.com/track/4Pd2JFchSJb8svVhszInOF) | [два человека](https://open.spotify.com/artist/7gGbw0UB6Ce83qzGSKsKqJ) | [Страшная сила](https://open.spotify.com/album/3vO07Fxz9h4RciOjjCEOBo) | 3:41 | 2026-12-15 |  |
 | [Чёрный корвет](https://open.spotify.com/track/5o0IWfBaNiVpiA9NGdxkq7) | [Aleks Qt](https://open.spotify.com/artist/29OA00wnsr71wqUiL3dzD1) | [Чёрный корвет](https://open.spotify.com/album/1k4vR9gRobAO2Cofs6mvDQ) | 3:38 | 2026-03-03 | 2026-03-18 |
 | [ระบอบคนดีย์](https://open.spotify.com/track/5zUsphAgpU4UGylDBhvQPo) | [Voice Of Shadows](https://open.spotify.com/artist/38a2cPIoXbazYegAHZhCsk) | [ระบอบคนดีย์](https://open.spotify.com/album/13t9HIsLrolynv3PydDoR8) | 4:23 | 2026-12-14 |  |
 | [クロスドライブ](https://open.spotify.com/track/6y5wWoR1Mip8sYYHafd1B5) | [Mothership](https://open.spotify.com/artist/5gUFa7DzvlfNwLHO3eFqtr) | [クロスドライブ](https://open.spotify.com/album/3UKTOGvCLLvUmSKPRjL6aa) | 3:52 | 2026-12-06 |  |

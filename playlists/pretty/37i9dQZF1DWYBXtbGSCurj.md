@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBXtbGSCurj.md) - [plain]
 
 > O Trap brasileiro puro ouro, pra você garimpar lançamentos\. Foto: Caio Luccas, Phl Notunrboy
 
-[Spotify](https://open.spotify.com/user/spotify) - 607,425 likes - 75 songs - 3 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 607,402 likes - 75 songs - 3 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBXtbGSCurj.md) - [plain]
 | 15 | [RELIKIA NINO ABRAVANEL](https://open.spotify.com/track/13SQK14cHpQhT5QCUhOKfR) | [THE BOX](https://open.spotify.com/artist/7gHzR22tDNSWGS4HkvvPgw), [Novin](https://open.spotify.com/artist/1YNtt5DQ4OZQR1b4JBG55o), [Bebeto](https://open.spotify.com/artist/2KHYG7vNRKtN0e3xdueQdz) | [THE BOX TAPES \- VOL\. 4](https://open.spotify.com/album/1HlVvELocPkAIUulpRYkJ7) | 2:13 |
 | 16 | [ALEXA 2](https://open.spotify.com/track/6kaoeiLnbEP6eBbc02x7zL) | [LH CHUCRO](https://open.spotify.com/artist/3Im4m6K9QvxFBUJIOttSuH), [Drummond](https://open.spotify.com/artist/11SKuSqWt1KyNO22CSTsiq) | [MINHA VIDA É UM FILME](https://open.spotify.com/album/6CotXWudVAAlGGMZAHn5a8) | 2:30 |
 | 17 | [Profetiza](https://open.spotify.com/track/38J82YaWnE1vPp2wunyZRy) | [Lezin](https://open.spotify.com/artist/2JcdqbrYd99HWzPaBRCSfp), [Papatunes](https://open.spotify.com/artist/6GqnuhmLkkKX5pmBEyg1OD) | [Profetiza](https://open.spotify.com/album/2IKZ3qQg3vuKblNCHXgQdp) | 2:55 |
-| 18 | [FREESTYLE 2027](https://open.spotify.com/track/4RCcggkbDEItpHmLoR5qAV) | [LPT Zlatan](https://open.spotify.com/artist/5U55IfWwerZXAqb1WNNfCX), [Toledo](https://open.spotify.com/artist/7I4OIWw3Zm4lUmt2QHnz30), [Wall Hein](https://open.spotify.com/artist/5wEgjH2s4SAiffRmzkBqHB), [GDM](https://open.spotify.com/artist/1aZEF5IIFQAA2Z4bGFGihH) | [FREESTYLE 2027](https://open.spotify.com/album/1gPCa6u37M7AzrGccIChYT) | 2:21 |
+| 18 | [FREESTYLE 2027](https://open.spotify.com/track/4RCcggkbDEItpHmLoR5qAV) | [LPT Zlatan](https://open.spotify.com/artist/5U55IfWwerZXAqb1WNNfCX), [Toledo](https://open.spotify.com/artist/7I4OIWw3Zm4lUmt2QHnz30), [Wall Hein](https://open.spotify.com/artist/5wEgjH2s4SAiffRmzkBqHB), [Bvga Beatz](https://open.spotify.com/artist/7saGN6a32YNpiMPo2SWJxE), [GDM](https://open.spotify.com/artist/1aZEF5IIFQAA2Z4bGFGihH) | [FREESTYLE 2027](https://open.spotify.com/album/1gPCa6u37M7AzrGccIChYT) | 2:21 |
 | 19 | [SymSesh \#003 \- Linguagem do Dinheiro](https://open.spotify.com/track/6TueSclE52Xzy5BPUb5TxP) | [kouth](https://open.spotify.com/artist/2KMezb1S2TuirqGVavMXqY), [Cashley](https://open.spotify.com/artist/2Qwqi6HFAxi1QZSS0fQrPC), [Necroez](https://open.spotify.com/artist/6mfg3kWylXNvu6hwrPEcTZ), [SYMSESH](https://open.spotify.com/artist/2HSd4mxyhiYrKnMkluyjV4) | [SymSesh \#003 \- Linguagem do Dinheiro](https://open.spotify.com/album/2TntoHAxE10v6QAzfasvW7) | 2:05 |
 | 20 | [Vingança](https://open.spotify.com/track/2e2y23UL6F6vYfI9vHvS7b) | [MD Chefe](https://open.spotify.com/artist/6yZKPB8eRoJesHjtxPxSLs), [Delta7](https://open.spotify.com/artist/4kZTC2MdZt3AgKWBvS17C3) | [Vingança / Willy Ronca](https://open.spotify.com/album/0mZ16RbRKJInvGjrtENfsX) | 2:23 |
 | 21 | [Tudo Meu](https://open.spotify.com/track/12hC9usCR9DVLbaZYLdTR6) | [Kisha zO](https://open.spotify.com/artist/2R2j4v3NGFzYkaxJCaExpu), [LINS](https://open.spotify.com/artist/15VsaSOIGZwFh9OWwl5KcT) | [Tudo Meu](https://open.spotify.com/album/2vfyR4Ag5MnLRiVFRoMqCc) | 2:14 |

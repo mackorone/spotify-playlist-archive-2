@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYhr4P5Boce5.md) - [plain]
 
 > Songs of faith, hope, and the greatest of these, LOVE.
 
-[Spotify](https://open.spotify.com/user/spotify) - 210,547 likes - 100 songs - 5 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 210,545 likes - 100 songs - 5 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYhr4P5Boce5.md) - [plain]
 | 99 | [only ever you](https://open.spotify.com/track/1kRS98JpcP9LIsj2zlRR8q) | [Jordan Blaine](https://open.spotify.com/artist/553lq8J2X0RKxYbQkO512x) | [only ever you](https://open.spotify.com/album/0n7c9xU5CLRGjr3TxwZgLO) | 2:27 |
 | 100 | [Be with you](https://open.spotify.com/track/2uUKp2IXHZ6vPAlE7wFjzR) | [Estella Kirk](https://open.spotify.com/artist/4KVIc4NXmxjAe1UTWsJ8zG) | [Be with you](https://open.spotify.com/album/0XqFHiZ2liZy2TG6936Tww) | 3:26 |
 
-Snapshot ID: `AAAAAD4VX7JBBsXQmmD9kPK9xSm2x1qR`
+Snapshot ID: `AAAAAE6ODSUVC/P30oixMSKE73Z6acvj`

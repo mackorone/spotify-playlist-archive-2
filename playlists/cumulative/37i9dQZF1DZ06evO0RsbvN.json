@@ -340,7 +340,7 @@
       ],
       "date_added": "2022-08-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-05",
+      "date_removed": null,
       "duration_ms": 170501,
       "name": "Big Boy Blues",
       "url": "https://open.spotify.com/track/5JeFDCfyd6QvlKVFvws7oi"
@@ -1572,7 +1572,7 @@
       ],
       "date_added": "2026-02-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-18",
+      "date_removed": null,
       "duration_ms": 187013,
       "name": "Down in the Basement",
       "url": "https://open.spotify.com/track/6W2lAYG8V3vQaKwMDG8BbG"
@@ -1626,7 +1626,7 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 194453,
       "name": "Explaining the Blues",
       "url": "https://open.spotify.com/track/6mlsoT68jin8jXYG9iS5DC"
@@ -4802,7 +4802,7 @@
       ],
       "date_added": "2022-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 174846,
       "name": "Southern Blues",
       "url": "https://open.spotify.com/track/5zeFs3tJsUxWYrDE4GcLOC"

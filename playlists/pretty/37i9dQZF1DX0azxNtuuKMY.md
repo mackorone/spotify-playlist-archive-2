@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0azxNtuuKMY.md) - [plain]
 
 > Your personalized GTAV radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,157 likes - 380 songs - 1 day 2 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,237 likes - 380 songs - 1 day 2 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

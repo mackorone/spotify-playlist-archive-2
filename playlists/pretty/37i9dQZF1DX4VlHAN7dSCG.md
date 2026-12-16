@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 
 > 硬地主流都在開花！Cover: aDAN 薛詒丹
 
-[Spotify](https://open.spotify.com/user/spotify) - 20,605 likes - 65 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 20,614 likes - 65 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 | 2 | [不聞不詳](https://open.spotify.com/track/6ncUsvm2VB4Z9zLhFOAhN7) | [Hello Nico](https://open.spotify.com/artist/7x9dgKNOqskk2exnmjOEKo) | [超人之子](https://open.spotify.com/album/0orWDLyylPHtyJjAzNdCUX) | 4:08 |
 | 3 | [就這麼一首歌](https://open.spotify.com/track/54rFjjuOcWxa2slFBlDJYn) | [aDAN](https://open.spotify.com/artist/4sbZb3GwHmK7Ou1PVA4U5z) | [就這麼一首歌](https://open.spotify.com/album/2LF2AyQb7jCfyctRCavc4E) | 3:48 |
 | 4 | [Stop Running](https://open.spotify.com/track/47gP2F7QanpJRa5rX6OZv0) | [落日飛車 Sunset Rollercoaster](https://open.spotify.com/artist/7BqRcZsHYYQeqMAOp7e532) | [Stop Running](https://open.spotify.com/album/1oXdSBEJl73KOhZVzPenoA) | 2:59 |
-| 5 | [擁抱](https://open.spotify.com/track/25XVVl8gQIzpKKprBS9w1h) | [竇靖童](https://open.spotify.com/artist/3BE5bmdNoQkPW4qTPH1npC) | [女也 2](https://open.spotify.com/album/6YmR6lDOn6VFGSBn9uu0dy) | 3:51 |
+| 5 | [擁抱](https://open.spotify.com/track/25XVVl8gQIzpKKprBS9w1h) | [Leah Dou](https://open.spotify.com/artist/7mShFo2eYgVBQFZBCilhtl) | [女也 2](https://open.spotify.com/album/6YmR6lDOn6VFGSBn9uu0dy) | 3:51 |
 | 6 | [還好你在身邊](https://open.spotify.com/track/7pafChCCMXNJpkXXumniAs) | [The Chairs](https://open.spotify.com/artist/4IlxI05VmVDx8ShdgKEnLK) | [還好你在身邊](https://open.spotify.com/album/2htvkiFoyIMrP9m5o8KcLq) | 3:21 |
 | 7 | [如天使一樣拯救](https://open.spotify.com/track/11AkHRU4WI7KaK1ub0Dd0L) | [Wendy Wander](https://open.spotify.com/artist/5YVLwkimiEhl8L409NfySF) | [The House Of](https://open.spotify.com/album/2l0RVblgUpMkdcKNGyFjdh) | 3:39 |
 | 8 | [You'll See \(Remastered 2026\)](https://open.spotify.com/track/0vLxOWifBURqRVmkFMen8i) | [Tizzy Bac](https://open.spotify.com/artist/6Rv0ndBVPEQJ7KagPDtC5H) | [我想你會變成這樣都是我害的 \(20th Anniversary Remaster\)](https://open.spotify.com/album/3kkBOh0ZKLM1SWPdU6ncvU) | 6:38 |

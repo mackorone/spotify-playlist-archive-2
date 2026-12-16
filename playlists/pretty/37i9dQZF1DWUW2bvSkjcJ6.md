@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 
 > Neue Musik von Imagine Dragons, Lil Baby, ZAH1DE, The Chainsmokers, Roosevelt & vielen mehr!
 
-[Spotify](https://open.spotify.com/user/spotify) - 940,078 likes - 68 songs - 3 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 940,018 likes - 68 songs - 3 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2pb4Ji.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 404,039 likes - 50 songs - 2 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 404,036 likes - 50 songs - 2 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2pb4Ji.md) - [plain]
 | 49 | [As We Fall](https://open.spotify.com/track/3TSwNdu7pPP8FTAwVRkhQp) | [League of Legends](https://open.spotify.com/artist/47mIJdHORyRerp4os813jD) | [As We Fall](https://open.spotify.com/album/5SPOAJVfmVlYaYMVOmGJ62) | 3:09 |
 | 50 | [The Call](https://open.spotify.com/track/2bj9MqdPoKA9dDyei6sCGL) | [League of Legends](https://open.spotify.com/artist/47mIJdHORyRerp4os813jD), [2WEI](https://open.spotify.com/artist/4SGDDnlwi5G42HTGzYl2Fc), [Louis Leibfried](https://open.spotify.com/artist/0t9nu4uUtGK24BUkWa5b4R), [Edda Hayes](https://open.spotify.com/artist/0zJa53LLSg4TcZ5Lm4zFB8) | [The Call](https://open.spotify.com/album/4x9k7voA2f4djwKMWtzRL5) | 3:42 |
 
-Snapshot ID: `ax3gAAAAAACEwQzxxTnnVUNeWGY5cPQf`
+Snapshot ID: `ax8xgAAAAABa0CR1KnUAmqyi849QF89i`

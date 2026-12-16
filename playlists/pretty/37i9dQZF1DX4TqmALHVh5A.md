@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4TqmALHVh5A.md) - [plain]
 
 > La scène française branchée sur courant alternatif\. Photo: BLOWSOM.
 
-[Spotify](https://open.spotify.com/user/spotify) - 119,888 likes - 49 songs - 2 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 119,884 likes - 49 songs - 2 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4TqmALHVh5A.md) - [plain]
 | 20 | [en boucle](https://open.spotify.com/track/1yRXXXP6YtzTkl8wYm55xc) | [sutus](https://open.spotify.com/artist/2zhKldgogbxkvmfN5HbNaO) | [en boucle](https://open.spotify.com/album/3ILVwygB9g5ep0R6Q55S43) | 2:55 |
 | 21 | [Say Hi](https://open.spotify.com/track/0XtWqGX9BQuefHIFCYVyeX) | [Jeanne Added](https://open.spotify.com/artist/5TEGxYftTkeKmLXkZjHNUE) | [Say Hi](https://open.spotify.com/album/0MRQbz0CqCOeC7soHfy8Ai) | 3:51 |
 | 22 | [TOMBÉ](https://open.spotify.com/track/0b1nPA8ukVrE1SecPpaCu3) | [AYMCE](https://open.spotify.com/artist/1ovoVBIGwzatbn4eJuyJcv), [PINKY](https://open.spotify.com/artist/6TF8edpxRiFN2W8ohVzN3U) | [DES PRESSIONS DE STAR \#0](https://open.spotify.com/album/0KTbruDImtgZ2pjGxERABb) | 3:29 |
-| 23 | [Pire que ça](https://open.spotify.com/track/64Ambv9fsz9RRYH4Q5hd4e) | [Epal](https://open.spotify.com/artist/1yAAfCWSrvLmtqH2MlnQE8) | [Pire que ça](https://open.spotify.com/album/7zSOqEekmYszbgumDjBk8G) | 3:05 |
+| 23 | [pire que ça](https://open.spotify.com/track/64Ambv9fsz9RRYH4Q5hd4e) | [Epal](https://open.spotify.com/artist/1yAAfCWSrvLmtqH2MlnQE8) | [pire que ça](https://open.spotify.com/album/7zSOqEekmYszbgumDjBk8G) | 3:05 |
 | 24 | [SEULE DANS MA CHAMBRE \(Feat\. Yoa\)](https://open.spotify.com/track/34OUEUW1n3eF0lYXpRA3Hv) | [Jäde](https://open.spotify.com/artist/52CEzAtIDEJInO8yL0blFB), [Yoa](https://open.spotify.com/artist/7d1ctWXfrUvAe804Zld3Gy) | [SEULE DANS MA CHAMBRE \(Feat\. Yoa\)](https://open.spotify.com/album/5FsnPofMkq7TD7HisPhyfc) | 2:41 |
 | 25 | [Le + beau des hasards](https://open.spotify.com/track/3F5j88H0YRf1oBbtp9R6Et) | [Samson](https://open.spotify.com/artist/77iNi69gKE9UE8S8XobyOO) | [Le + beau des hasards](https://open.spotify.com/album/3Gr56HY8VFrnJ1g3hJh4X7) | 2:56 |
 | 26 | [Cayenne](https://open.spotify.com/track/0DO7v4CyK57TKT4y4ll5OQ) | [Piero](https://open.spotify.com/artist/3HqtDt5Dc85FRuObSs5omX) | [Cayenne](https://open.spotify.com/album/6geuAb0FDJInjjwPcIDI1r) | 3:15 |

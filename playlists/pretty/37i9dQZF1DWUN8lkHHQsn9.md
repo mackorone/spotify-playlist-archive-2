@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUN8lkHHQsn9.md) - [plain]
 
 > Bądź sobą ✨ Posłuchaj głosu polskich artystów LGBTQIA+\. Cover:  <a href="spotify:artist:2uJ59FpkNK76iqMlZSUtkM">agatheanneg</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,118 likes - 100 songs - 5 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,111 likes - 100 songs - 5 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUN8lkHHQsn9.md) - [plain]
 | 99 | [Drap mnie](https://open.spotify.com/track/6dkbUSu6hHnWeKtSpHEmAb) | [DIMoN](https://open.spotify.com/artist/6dxSlnodoLHLVoeiQ602RM) | [Doskonale](https://open.spotify.com/album/3IqbO4JQwOXpRvht7A1PB7) | 3:02 |
 | 100 | [rom\-com](https://open.spotify.com/track/0yRWI0NaGJKuRfFvQPXW1n) | [Meg Mell](https://open.spotify.com/artist/4HXy7mRjbdJwHHia5eG48k), [izdeb](https://open.spotify.com/artist/2qxZhFhW3LoxfSrXnm497e) | [rom\-com](https://open.spotify.com/album/5dXJyDYM8eXKRkAZYerKf8) | 4:28 |
 
-Snapshot ID: `AAAAAILwgwsiomACLjKjmuZgP0Jzqbj5`
+Snapshot ID: `AAAAACv3CVIfRTh1TEvdI3Y4IfeRGvUq`

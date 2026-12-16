@@ -1,13 +1,61 @@
 {
   "description": "The full collection of Spotify Singles recordings. Cover: Mack Keane",
-  "num_followers": 240018,
+  "num_followers": 240015,
   "original_name": "Spotify Singles: Complete Collection",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFOSS9nQg8boYfzn4UUXuQP+Gbhi",
+  "snapshot_id": "AAAAAPbkDrHP1GNOMuUdwhg/lZyy18kq",
   "tracks": [
+    {
+      "added_at": "2026-12-15 22:39:04",
+      "album": {
+        "name": "Merry Christmas Darling - Spotify Singles Holiday",
+        "url": "https://open.spotify.com/album/4fFQ7GjtFMfBs31YZbowFU"
+      },
+      "artists": [
+        {
+          "name": "NIKI",
+          "url": "https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh"
+        }
+      ],
+      "duration_ms": 157927,
+      "name": "Merry Christmas Darling - Spotify Singles Holiday",
+      "url": "https://open.spotify.com/track/4ukTFyAEnLtqAYC1uw57aD"
+    },
+    {
+      "added_at": "2026-12-15 22:39:04",
+      "album": {
+        "name": "2000 Miles - Spotify Singles Holiday",
+        "url": "https://open.spotify.com/album/4dEwGrcucC4SyfXviDQSlf"
+      },
+      "artists": [
+        {
+          "name": "Freya Skye",
+          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
+        }
+      ],
+      "duration_ms": 208880,
+      "name": "2000 Miles - Spotify Singles Holiday",
+      "url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg"
+    },
+    {
+      "added_at": "2026-12-15 22:39:04",
+      "album": {
+        "name": "Have Yourself a Merry Little Christmas - Spotify Singles Holiday",
+        "url": "https://open.spotify.com/album/7t09nW9EJhj2oaOH8QbHxV"
+      },
+      "artists": [
+        {
+          "name": "Lykke Li",
+          "url": "https://open.spotify.com/artist/6oBm8HB0yfrIc9IHbxs6in"
+        }
+      ],
+      "duration_ms": 195901,
+      "name": "Have Yourself a Merry Little Christmas - Spotify Singles Holiday",
+      "url": "https://open.spotify.com/track/6liolbDYbru5D2WdNOWpoQ"
+    },
     {
       "added_at": "2026-09-22 13:49:34",
       "album": {

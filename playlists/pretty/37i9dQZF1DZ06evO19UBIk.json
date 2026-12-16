@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 698062,
+  "num_followers": 698087,
   "original_name": "This Is The Doors",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax3gAAAAAABS/F4KU8xRV6zot4jAk0ak",
+  "snapshot_id": "ax8xgAAAAABz13y64gNnBzTMX4+dnMMc",
   "tracks": [
     {
       "added_at": null,
@@ -631,6 +631,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Unbound and Dangerous (Live)",
+        "url": "https://open.spotify.com/album/3c7VtC9lWojBO5yQdr5FMZ"
+      },
+      "artists": [
+        {
+          "name": "The Doors",
+          "url": "https://open.spotify.com/artist/22WZ7M8sxp5THdruNY3gXt"
+        }
+      ],
+      "duration_ms": 107671,
+      "name": "Dead Cats, Dead Rats (Live, 1970) - 2026 Mix",
+      "url": "https://open.spotify.com/track/7BZuIdyEVEcK3pvRw1yHJt"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "An American Prayer",
         "url": "https://open.spotify.com/album/7qj6lZyChZxDGAqzTArHHQ"
       },
@@ -647,22 +663,6 @@
       "duration_ms": 63773,
       "name": "Bird of Prey",
       "url": "https://open.spotify.com/track/0psPuObi7UupQnXjaex39e"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Unbound and Dangerous (Live)",
-        "url": "https://open.spotify.com/album/3c7VtC9lWojBO5yQdr5FMZ"
-      },
-      "artists": [
-        {
-          "name": "The Doors",
-          "url": "https://open.spotify.com/artist/22WZ7M8sxp5THdruNY3gXt"
-        }
-      ],
-      "duration_ms": 107671,
-      "name": "Dead Cats, Dead Rats (Live, 1970) - 2026 Mix",
-      "url": "https://open.spotify.com/track/7BZuIdyEVEcK3pvRw1yHJt"
     },
     {
       "added_at": null,

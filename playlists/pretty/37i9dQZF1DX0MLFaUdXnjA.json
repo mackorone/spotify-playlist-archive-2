@@ -1,12 +1,12 @@
 {
   "description": "Sit back and relax to the chillest pop.  Cover: Sarah Lola",
-  "num_followers": 1743788,
+  "num_followers": 1743527,
   "original_name": "Chill Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGanQdZuAtTJVjaNkla/nZd0d3mW",
+  "snapshot_id": "AAAAAL0vIwU59/gp3FL7MeeGSF9fGcY1",
   "tracks": [
     {
       "added_at": "2026-12-11 05:01:36",
@@ -23,22 +23,6 @@
       "duration_ms": 163319,
       "name": "Missing You",
       "url": "https://open.spotify.com/track/7xTdAjTny3OdzBKUHE6Yer"
-    },
-    {
-      "added_at": "2026-11-13 05:00:09",
-      "album": {
-        "name": "Say what you see",
-        "url": "https://open.spotify.com/album/2H9148vrCwSS9qB0SIv5xp"
-      },
-      "artists": [
-        {
-          "name": "Say Now",
-          "url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
-        }
-      ],
-      "duration_ms": 215766,
-      "name": "Girl of the moment",
-      "url": "https://open.spotify.com/track/1F7xMt8gQywT4aJ2Vi8eZj"
     },
     {
       "added_at": "2026-11-25 00:16:49",
@@ -71,6 +55,22 @@
       "duration_ms": 257896,
       "name": "Calico Christmas",
       "url": "https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO"
+    },
+    {
+      "added_at": "2026-11-13 05:00:09",
+      "album": {
+        "name": "Say what you see",
+        "url": "https://open.spotify.com/album/2H9148vrCwSS9qB0SIv5xp"
+      },
+      "artists": [
+        {
+          "name": "Say Now",
+          "url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
+        }
+      ],
+      "duration_ms": 215766,
+      "name": "Girl of the moment",
+      "url": "https://open.spotify.com/track/1F7xMt8gQywT4aJ2Vi8eZj"
     },
     {
       "added_at": "2026-12-11 05:01:36",

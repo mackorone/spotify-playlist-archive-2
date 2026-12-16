@@ -2469,6 +2469,24 @@
     },
     {
       "album": {
+        "name": "Sex, Drugs & A Breakfast Burrito",
+        "url": "https://open.spotify.com/album/0eck7VPIed8k8V00x6EXjY"
+      },
+      "artists": [
+        {
+          "name": "Gregg Lindor",
+          "url": "https://open.spotify.com/artist/6objSyYBvfA8DCERGN7ukc"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222368,
+      "name": "Count On Me",
+      "url": "https://open.spotify.com/track/55OA3f60b3lh4jOInfAd4Z"
+    },
+    {
+      "album": {
         "name": "Courtside",
         "url": "https://open.spotify.com/album/6MUs9obnjquwWNqCmlhNgO"
       },

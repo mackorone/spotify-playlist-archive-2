@@ -1,12 +1,12 @@
 {
   "description": "mostly furry",
-  "num_followers": 1360,
+  "num_followers": 1359,
   "original_name": "My favourite furry songs",
   "owner": {
     "name": "Arcana",
     "url": "https://open.spotify.com/user/31pthgv6rb2dvvjpngxwmd2ztjx4"
   },
-  "snapshot_id": "AAACNdjNPur1ronuzxpaUTZqycCrWW1x",
+  "snapshot_id": "AAACNmMzO4DavhJISJ5qeaFsq6zQOHE4",
   "tracks": [
     {
       "added_at": "2026-10-12 04:18:08",
@@ -10611,6 +10611,30 @@
       "duration_ms": 190219,
       "name": "LEND A HAND",
       "url": "https://open.spotify.com/track/52s35bRrkuccMPh1m9lkbU"
+    },
+    {
+      "added_at": "2026-12-16 03:29:51",
+      "album": {
+        "name": "Bomb Pop",
+        "url": "https://open.spotify.com/album/5QJD30YJswSHp7pZGTtWqQ"
+      },
+      "artists": [
+        {
+          "name": "Studi01",
+          "url": "https://open.spotify.com/artist/6JahkHwKoCgQsAc2wxYKy3"
+        },
+        {
+          "name": "Saveraedae",
+          "url": "https://open.spotify.com/artist/4VWETuX770BlSBar73PmjU"
+        },
+        {
+          "name": "F\u00f3geti",
+          "url": "https://open.spotify.com/artist/7lNxTZX4PrTciRWhLHnkLf"
+        }
+      ],
+      "duration_ms": 144000,
+      "name": "Bomb Pop",
+      "url": "https://open.spotify.com/track/0FH54Y3UTQg6cvJXAsKZZ5"
     }
   ],
   "unique_name": "My favourite furry songs",

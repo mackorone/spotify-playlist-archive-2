@@ -9,7 +9,7 @@
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [3 new words](https://open.spotify.com/track/3Cb6ugHGixDiw1KDWn2CFp) | [lullaboy](https://open.spotify.com/artist/7zrkFhYAp6dBxsydmJkouN) | [coming home](https://open.spotify.com/album/7yIK6hMVN9eJrb4hS2ANOE) | 2:54 | 2024-12-04 | 2025-12-04 |
-| [37.5 度](https://open.spotify.com/track/5iq2yWbXpE4sRZU1eNA4u5) | [黄俊荣 Amsden](https://open.spotify.com/artist/1DYqdyhbVTiFmGd70wMl1m) | [37.5 度](https://open.spotify.com/album/4p6tPT7EVjGe3ax2Xf6A3z) | 3:32 | 2026-12-02 |  |
+| [37.5 度](https://open.spotify.com/track/5iq2yWbXpE4sRZU1eNA4u5) | [黃俊榮 Amsden](https://open.spotify.com/artist/1DYqdyhbVTiFmGd70wMl1m) | [37.5 度](https://open.spotify.com/album/4p6tPT7EVjGe3ax2Xf6A3z) | 3:32 | 2026-12-02 |  |
 | [Air Guitar](https://open.spotify.com/track/1ZL73Fic49PdXUSvL69wh8) | [Sobs](https://open.spotify.com/artist/2gj35CRyiuvuJ5VzjkX52i) | [Air Guitar](https://open.spotify.com/album/0KZcDNYKaKv4mq93fIUDau) | 3:03 | 2023-11-29 | 2024-12-05 |
 | [Aku Cemas](https://open.spotify.com/track/2HWqQLpgafUt2OhIN05IrF) | [Subsonic Eye](https://open.spotify.com/artist/6nRhwtv2bwuDvPijPCjcie) | [Aku Cemas](https://open.spotify.com/album/5Lbnb719nyF6y1ZjeHBJEg) | 3:04 | 2025-12-03 | 2026-12-02 |
 | [All You Had To Do](https://open.spotify.com/track/2fXJIXFwPZd1ikOWO0s1xC) | [Tay Kewei](https://open.spotify.com/artist/7CEGCiUDMO8Xr257mqIJl2) | [All You Had To Do](https://open.spotify.com/album/5zvuBhjoffN1OW1ElmwBGX) | 3:30 | 2024-12-04 | 2025-12-04 |

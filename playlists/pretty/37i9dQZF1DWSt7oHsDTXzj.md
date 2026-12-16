@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSt7oHsDTXzj.md) - [plain]
 
 > The ultimate seasonal \(indie\) playlist, ft Lana Del Rey
 
-[Spotify](https://open.spotify.com/user/spotify) - 276,027 likes - 75 songs - 4 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 276,149 likes - 75 songs - 4 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSt7oHsDTXzj.md) - [plain]
 | 74 | [When I Get Home for Christmas](https://open.spotify.com/track/3KyVary6bJfAK5cZCWgW1j) | [Snow Patrol](https://open.spotify.com/artist/3rIZMv9rysU7JkLzEaC5Jp) | [When I Get Home for Christmas](https://open.spotify.com/album/50ctfjOYbjIn56CfxUxdZD) | 4:16 |
 | 75 | [Christmas Eve](https://open.spotify.com/track/14Fwh9s4gh59vpBRwMTvIt) | [Kate Nash](https://open.spotify.com/artist/5vBKu1igxFo6g1sHADkIdg) | [Christmas Eve](https://open.spotify.com/album/6gOpp25FmV5bPhanf4gHNY) | 5:08 |
 
-Snapshot ID: `AAAAAFczYsBkHTpZxGREmf/aAq9G4ul8`
+Snapshot ID: `AAAAAHjeD6t1puTRllyWcKEnUIdMsRIA`

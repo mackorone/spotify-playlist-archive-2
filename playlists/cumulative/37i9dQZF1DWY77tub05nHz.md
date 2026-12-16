@@ -4,7 +4,7 @@
 
 > Vos enfants les connaissent par coeur\. Et vous ?
 
-49 songs - 1 hr 33 min
+50 songs - 1 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -55,7 +55,8 @@
 | [Un petit chat gris](https://open.spotify.com/track/52YNTCTXFMzJkRaXkSUNc2) | [Clipounets chansons enfants et bébés](https://open.spotify.com/artist/1Pso9oWgZVjDd1JpF1noEt) | [Ma main est une fleur, 44 comptines et jeux de doigts](https://open.spotify.com/album/2dvVNJpbznXL8v1tss7iyD) | 0:38 | 2022-02-18 |  |
 | [Un éléphant qui se balançait \- Les plus belles comptines d'Okoo](https://open.spotify.com/track/23dwpRvxImSXGWXSFJ2ldh) | [Tété](https://open.spotify.com/artist/0eykNIBJy8E8Cyd00Y5fqx) | [Les plus belles comptines d'Okoo \(Edition Deluxe\)](https://open.spotify.com/album/0nZ0Q8MFYfrSEXDTleUIH4) | 2:06 | 2022-02-18 | 2024-04-19 |
 | [Un éléphant qui se balançait \- Les plus belles comptines d'Okoo](https://open.spotify.com/track/7mwevPAnZ4aEhZzFXO6Blb) | [Tété](https://open.spotify.com/artist/0eykNIBJy8E8Cyd00Y5fqx) | [Les plus belles comptines d'Okoo](https://open.spotify.com/album/73rdKrKBXqKV17QpOC9Mck) | 2:06 | 2022-02-18 |  |
-| [Une souris verte](https://open.spotify.com/track/4wbTTaqEfNsSb5MlhrSEDG) | [La Reine des chansons pour enfants et bébés](https://open.spotify.com/artist/38LDl2oddqYUi1eEE1uw2Q) | [Comptines pour enfants et bébés](https://open.spotify.com/album/6FecQTEh8B3mWK9KOJJUXF) | 0:43 | 2022-02-18 |  |
+| [Une souris verte](https://open.spotify.com/track/4WnFEbqO1M2OZt6QHOetdj) | [\-M\-](https://open.spotify.com/artist/6soPpJHlCtN6SY8pWlfbC6), [Pénélope Bagieu](https://open.spotify.com/artist/7u2WbSMc4Qsih4TGvnzaDy) | [Les Comptines de \-M\-](https://open.spotify.com/album/6VjTmvYhvNgGaEmpdREalS) | 1:48 | 2026-12-16 |  |
+| [Une souris verte](https://open.spotify.com/track/4wbTTaqEfNsSb5MlhrSEDG) | [La Reine des chansons pour enfants et bébés](https://open.spotify.com/artist/38LDl2oddqYUi1eEE1uw2Q) | [Comptines pour enfants et bébés](https://open.spotify.com/album/6FecQTEh8B3mWK9KOJJUXF) | 0:43 | 2022-02-18 | 2026-12-16 |
 | [Vole, vole, vole papillon](https://open.spotify.com/track/7GaJX6Rzid7yJp6bPRyLUZ) | [Le Chœur des enfants](https://open.spotify.com/artist/58qpouPnLYMIzR5CgBSool) | [69 comptines et jeux chantés des tout\-petits](https://open.spotify.com/album/5485Wpk0c5HlWpfM6oV1Et) | 1:08 | 2022-02-18 |  |
 
 \*This playlist was first scraped on 2023-09-29. Prior content cannot be recovered.

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-09",
-  "description": "Nh\u1eefng \ud83c\udfb6  m\u1edbi m\u1ebb t\u1eeb c\u00e1c ngh\u1ec7 s\u0129 c\u00f3 th\u1ec3 b\u1ea1n ch\u01b0a bi\u1ebft, \u0111\u01b0\u1ee3c c\u00e1c bi\u00ean t\u1eadp Spotify ch\u1ecdn l\u1ef1a b\u1eb1ng c\u1ea3 tr\u00e1i tim. \u1ea2nh b\u00eca: Annie. Thi\u1ebft k\u1ebf: Isu Kim",
+  "description": "Nh\u1eefng \ud83c\udfb6  m\u1edbi m\u1ebb t\u1eeb c\u00e1c ngh\u1ec7 s\u0129 c\u00f3 th\u1ec3 b\u1ea1n ch\u01b0a bi\u1ebft, \u0111\u01b0\u1ee3c c\u00e1c bi\u00ean t\u1eadp Spotify ch\u1ecdn l\u1ef1a b\u1eb1ng c\u1ea3 tr\u00e1i tim. \u1ea2nh b\u00eca: Mina Young. Thi\u1ebft k\u1ebf: Isu Kim",
   "name": "Fresh Finds Vietnam",
   "tracks": [
     {
@@ -596,6 +596,32 @@
       "duration_ms": 248163,
       "name": "2512",
       "url": "https://open.spotify.com/track/5SR4uyxcgtXPNlZbghFZu7"
+    },
+    {
+      "album": {
+        "name": "FACING",
+        "url": "https://open.spotify.com/album/7kqV9nkKnulSQIIdbJLTQu"
+      },
+      "artists": [
+        {
+          "name": "MayBae",
+          "url": "https://open.spotify.com/artist/15RKeJqxSbkcmwkBFoALjs"
+        },
+        {
+          "name": "HuanV",
+          "url": "https://open.spotify.com/artist/3d2sn7QK2dqpIZweMbRP6A"
+        },
+        {
+          "name": "Hi\u1ebfu Vinylls",
+          "url": "https://open.spotify.com/artist/0R6KOQa3fTRenQSxA9l2ey"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230649,
+      "name": "26 (TooSick)",
+      "url": "https://open.spotify.com/track/244bk99wvN9DV37IZGH1AE"
     },
     {
       "album": {
@@ -11993,6 +12019,24 @@
     },
     {
       "album": {
+        "name": "DO IT ALL",
+        "url": "https://open.spotify.com/album/6gpwZZICtiRCEsYbzuoUdw"
+      },
+      "artists": [
+        {
+          "name": "ESCAH",
+          "url": "https://open.spotify.com/artist/4UmwkWlY3H5sSi8OG4nUDQ"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196848,
+      "name": "DO IT ALL",
+      "url": "https://open.spotify.com/track/3yh87aGjXHPGOQaNzAVXGa"
+    },
+    {
+      "album": {
         "name": "DO4LOVE",
         "url": "https://open.spotify.com/album/4AGMuDhPA7Z9qwm58JJ7e9"
       },
@@ -13252,7 +13296,7 @@
       ],
       "date_added": "2026-07-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 223999,
       "name": "Em Kh\u00f4ng \u0110\u1ee3i N\u1eefa",
       "url": "https://open.spotify.com/track/4AIvRzLqtz1xIur3iOfydw"
@@ -14222,7 +14266,7 @@
       ],
       "date_added": "2026-07-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 223061,
       "name": "Feel",
       "url": "https://open.spotify.com/track/0dtycZhIfCICZtFd0f1ry5"
@@ -14826,6 +14870,24 @@
       "duration_ms": 208958,
       "name": "GH\u00c9T",
       "url": "https://open.spotify.com/track/2SQeoBBhT9wtMZn3eBy9zh"
+    },
+    {
+      "album": {
+        "name": "Gh\u00e9t anh th\u01b0\u01a1ng anh",
+        "url": "https://open.spotify.com/album/7r4bENB3bSay646q5zEgQp"
+      },
+      "artists": [
+        {
+          "name": "XIRI",
+          "url": "https://open.spotify.com/artist/4VvQ3s4Q9jGYUoFhulQend"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234374,
+      "name": "Gh\u00e9t anh th\u01b0\u01a1ng anh",
+      "url": "https://open.spotify.com/track/0K6OcF8vvqeVRtgrIptnJf"
     },
     {
       "album": {
@@ -18262,7 +18324,7 @@
       ],
       "date_added": "2026-07-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 240285,
       "name": "I Need Ya (Nh\u1eefng Khi Anh Say)",
       "url": "https://open.spotify.com/track/2uUB1h0ER3CrWjMxrYfomd"
@@ -20840,7 +20902,7 @@
       ],
       "date_added": "2026-05-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 207382,
       "name": "Lemon Flower",
       "url": "https://open.spotify.com/track/7BshuBWUbOVPcZxsPyIIyg"
@@ -28473,6 +28535,24 @@
     },
     {
       "album": {
+        "name": "nh\u1eefng gi\u1ea5c m\u01a1",
+        "url": "https://open.spotify.com/album/2I1qph7gKAL1oVNcA65r4d"
+      },
+      "artists": [
+        {
+          "name": "Lamsaomai",
+          "url": "https://open.spotify.com/artist/3hrUCCkimtOpuDxC8jtq7G"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213333,
+      "name": "nh\u1eefng gi\u1ea5c m\u01a1",
+      "url": "https://open.spotify.com/track/2LZMNDJyLWu3xu8jGAJTFJ"
+    },
+    {
+      "album": {
         "name": "Nh\u1eefng H\u00e0nh Tr\u00ecnh Kh\u00f4ng Nhau",
         "url": "https://open.spotify.com/album/56OchTKZ4ipmAms1pSq5rG"
       },
@@ -32639,6 +32719,28 @@
     },
     {
       "album": {
+        "name": "Sao em c\u1ee9 u s\u1ea7u",
+        "url": "https://open.spotify.com/album/4V94y1EfY70ySIjHAsBvgY"
+      },
+      "artists": [
+        {
+          "name": "Kameo",
+          "url": "https://open.spotify.com/artist/1uZ230lTVPSlvnLsfGc6fj"
+        },
+        {
+          "name": "Hamolie",
+          "url": "https://open.spotify.com/artist/4mF5F7PYoLtqRpkJqtfwCa"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 265500,
+      "name": "Sao em c\u1ee9 u s\u1ea7u",
+      "url": "https://open.spotify.com/track/1K8ncbac9mS3IAiMgQmEGO"
+    },
+    {
+      "album": {
         "name": "Sao Em Kh\u00f4ng N\u00f3i Ra",
         "url": "https://open.spotify.com/album/0FRjDRoKUs7Sl2lsMdOJej"
       },
@@ -32894,7 +32996,7 @@
       ],
       "date_added": "2026-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 219659,
       "name": "Sau H\u00f4m \u1ea4y",
       "url": "https://open.spotify.com/track/709KfvzyR0p4xXhaxBuo1j"
@@ -33054,7 +33156,7 @@
       ],
       "date_added": "2026-07-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 190344,
       "name": "Sau \u0110\u00eam Nay",
       "url": "https://open.spotify.com/track/67uG482X4avjDoOd5Osvdk"
@@ -36917,6 +37019,24 @@
     },
     {
       "album": {
+        "name": "Th\u1eddi gian l\u00e0 k\u1ebb x\u1ea5u",
+        "url": "https://open.spotify.com/album/4szeIBjeWSJQ9uxAq4ZMSQ"
+      },
+      "artists": [
+        {
+          "name": "Kh\u1edd Band",
+          "url": "https://open.spotify.com/artist/1wIxLY0SfHN4TAHWLuBsj8"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 315428,
+      "name": "Th\u1eddi gian l\u00e0 k\u1ebb x\u1ea5u",
+      "url": "https://open.spotify.com/track/3Ac4fSNj9ZrD85NOMAYSNP"
+    },
+    {
+      "album": {
         "name": "v\u01b0\u01a1ng",
         "url": "https://open.spotify.com/album/3GpwPqchy6hBlywdr73xKT"
       },
@@ -37486,7 +37606,7 @@
       ],
       "date_added": "2026-05-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 143674,
       "name": "Treat Me Right",
       "url": "https://open.spotify.com/track/3DvQVlCLFC3BJKgL1dRObm"
@@ -39552,6 +39672,24 @@
       "duration_ms": 282860,
       "name": "T\u1ea1i Sao Ta Kh\u00f4ng Gi\u1eef L\u1ea5y",
       "url": "https://open.spotify.com/track/4GeNbxdsWEq9ECRC2WouSl"
+    },
+    {
+      "album": {
+        "name": "T\u1ea1i Sao?",
+        "url": "https://open.spotify.com/album/4r96WJl16MTpN9KUTzQupj"
+      },
+      "artists": [
+        {
+          "name": "Y\u00caN",
+          "url": "https://open.spotify.com/artist/7DpIwGCLh4be2lEEPZ0xNR"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227500,
+      "name": "T\u1ea1i Sao?",
+      "url": "https://open.spotify.com/track/0FTv0pXkId1CXswY3H5dFX"
     },
     {
       "album": {
@@ -42793,6 +42931,24 @@
     },
     {
       "album": {
+        "name": "What's this",
+        "url": "https://open.spotify.com/album/6JmbzzYV5ACcHOF3VIcRbu"
+      },
+      "artists": [
+        {
+          "name": "Mina Young",
+          "url": "https://open.spotify.com/artist/204u7fdJOUtQk2tMppK8m0"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209664,
+      "name": "What's this",
+      "url": "https://open.spotify.com/track/67l97FJTqy3VDW84q9by7j"
+    },
+    {
+      "album": {
         "name": "What's Your Problem?",
         "url": "https://open.spotify.com/album/6apUi3bnReuohPQqI8MfWc"
       },
@@ -44762,7 +44918,7 @@
       ],
       "date_added": "2026-05-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 269714,
       "name": "\u00d4m \u0111\u1ea5t n\u01b0\u1edbc",
       "url": "https://open.spotify.com/track/6IQdWP9RykrpPdOI81SqBw"
@@ -47132,6 +47288,28 @@
       "duration_ms": 250145,
       "name": "\u0110\u1eebng Bu\u00f4ng Tay",
       "url": "https://open.spotify.com/track/73VNP6sf8Kwpe3c1qPyMrc"
+    },
+    {
+      "album": {
+        "name": "M\u00f9a M\u01b0a Cu\u1ed1iii",
+        "url": "https://open.spotify.com/album/2X19H6J1bcQLlnWdV6ppgS"
+      },
+      "artists": [
+        {
+          "name": "CLOUDY",
+          "url": "https://open.spotify.com/artist/46ueqzSgPLB48aQ0WkrUCt"
+        },
+        {
+          "name": "D\u0169ng D.x",
+          "url": "https://open.spotify.com/artist/6kY1oakVubd3QDOkoDKqXP"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206585,
+      "name": "\u0110\u1eebng B\u1ecf Em \u0110i",
+      "url": "https://open.spotify.com/track/3MvH46BRVTC6ECZZfDnqME"
     },
     {
       "album": {

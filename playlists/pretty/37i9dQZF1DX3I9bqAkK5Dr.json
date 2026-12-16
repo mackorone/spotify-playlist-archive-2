@@ -1,12 +1,12 @@
 {
   "description": "Check out the emerging independent tracks from these Telugu Artists!\nCover : Prudhvi Chandra",
-  "num_followers": 47315,
+  "num_followers": 47321,
   "original_name": "Telugu Indie",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGDAgt6A0F7OoS1J1/31MpOuxI3T",
+  "snapshot_id": "AAAAAAsQKb6oX/pJouTIFEytOMKgVdQf",
   "tracks": [
     {
       "added_at": "2026-12-11 01:07:05",
@@ -1793,22 +1793,6 @@
       "url": "https://open.spotify.com/track/7cfGuk9jnkts1y6PozHrgL"
     },
     {
-      "added_at": "2026-05-01 00:31:27",
-      "album": {
-        "name": "Cheliya",
-        "url": "https://open.spotify.com/album/1GX7iRuOaLtEb5NJ4oWYOD"
-      },
-      "artists": [
-        {
-          "name": "Uday Kiran Banoth",
-          "url": "https://open.spotify.com/artist/2XxwISl75ci55rgUswJmzI"
-        }
-      ],
-      "duration_ms": 228837,
-      "name": "Cheliya",
-      "url": "https://open.spotify.com/track/2UnjIOmRH41lHXX0vLSa97"
-    },
-    {
       "added_at": "2026-08-07 05:26:26",
       "album": {
         "name": "Vama",
@@ -1987,6 +1971,30 @@
       "duration_ms": 218339,
       "name": "Paruvaanney",
       "url": "https://open.spotify.com/track/74PtAdlx7LTxjziT5LCr19"
+    },
+    {
+      "added_at": "2026-12-16 07:23:26",
+      "album": {
+        "name": "Mounaalalo",
+        "url": "https://open.spotify.com/album/74S1cVkQUYA6wVKLFpkvcK"
+      },
+      "artists": [
+        {
+          "name": "Siri Xander",
+          "url": "https://open.spotify.com/artist/1YN9DIwQxOUnAzfgOWWiNR"
+        },
+        {
+          "name": "Arra Aria Khayal",
+          "url": "https://open.spotify.com/artist/3ktOCDucYtvRTm3UZosG93"
+        },
+        {
+          "name": "Kittu Vissapragada",
+          "url": "https://open.spotify.com/artist/5UDv7yHHkED5J7nXh3yoiy"
+        }
+      ],
+      "duration_ms": 178124,
+      "name": "Mounaalalo",
+      "url": "https://open.spotify.com/track/6MfV9jrDVS12PeZz8kT8IH"
     }
   ],
   "unique_name": "Telugu Indie",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVlypmfyCIGr.md) - [plain]
 
 > 独自の進化を遂げる日本のポップ文化。「キラキラポップ」なナンバーをひとつのプレイリストに。Curated by ふくりゅう（音楽コンシェルジュ）Cover: 荒巻勇仁
 
-[Spotify](https://open.spotify.com/user/spotify) - 79,975 likes - 80 songs - 4 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 79,972 likes - 80 songs - 4 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVlypmfyCIGr.md) - [plain]
 | 79 | [いつかのメリークリスマス](https://open.spotify.com/track/3Ro8jrbsWu0VSk1odLLYuo) | [B'z](https://open.spotify.com/artist/7i9bNUSGORP5MIgrii3cJc) | [FRIENDS](https://open.spotify.com/album/5DUJDNjmhCTIvgtKgdEquH) | 5:34 |
 | 80 | [THIS NIGHT](https://open.spotify.com/track/5SQ0adGu8RaKoVVwxxLU4E) | [TM NETWORK](https://open.spotify.com/artist/6aXIcqTy3R1dqSml9HQZUB) | [humansystem](https://open.spotify.com/album/58SWLBeVneUkX5mfW3PGno) | 4:57 |
 
-Snapshot ID: `AAAAABN7qC7pFHewkOux4znld+QMVV4w`
+Snapshot ID: `AAAAAGqFubfFmkPcft+Vos/yomFyrXy3`

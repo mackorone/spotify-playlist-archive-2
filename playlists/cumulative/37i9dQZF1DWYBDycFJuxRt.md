@@ -2,9 +2,9 @@
 
 ### [New Music Wednesday](https://open.spotify.com/playlist/37i9dQZF1DWYBDycFJuxRt)
 
-> 今週も話題の新曲を最速で。 Cover: Bialystocks \*👉 <a href="https://spice.eplus.jp/articles/351042">連動記事</a>をSPICEでチェック!
+> 今週も話題の新曲を最速で。 Cover: Bialystocks \*👉 <a href="https://spice.eplus.jp/articles/351254">連動記事</a>をSPICEでチェック!
 
-17,340 songs - 46 day 3 hr 16 min
+17,341 songs - 46 day 3 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -244,6 +244,7 @@
 | [2026/11/18 桑田佳祐が新曲をリリース！w.o.d.のアルバム、STARGLOWのアルバムも！the Poの新曲、Black petrolと沖縄のバンドHOMEのO\-PNGが主宰するレーベル「0.14」とのコラボ曲もピックアップ！](https://open.spotify.com/episode/4AfEdI9lonMIASKxnHJ7Fu) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/show/6sN6lkCV6rvwMDupBRK68E) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/album/6sN6lkCV6rvwMDupBRK68E) | 18:44 | 2026-11-18 | 2026-11-25 |
 | [2026/11/25 宇多田ヒカルのインタビュー配信！スピッツ、寺久保伶矢のニューアルバムも！supercellの新曲もピックアップ！](https://open.spotify.com/episode/5HBW2qa5hibuL6H0pBBKX4) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/show/6sN6lkCV6rvwMDupBRK68E) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/album/6sN6lkCV6rvwMDupBRK68E) | 51:08 | 2026-11-25 | 2026-12-02 |
 | [2026/12/09 折坂悠太がニューアルバムをリリース！SATOH、吉井和哉、Yogee New Wavesのニューアルバムもピックアップ！、Laura day romanceの新曲も！](https://open.spotify.com/episode/4dTvkW7b82x300x0lQe9H9) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/show/6sN6lkCV6rvwMDupBRK68E) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/album/6sN6lkCV6rvwMDupBRK68E) | 21:11 | 2026-12-09 | 2026-12-15 |
+| [2026/12/16 Bialystocksがニューアルバムをリリースしてカバーに！米津玄師の新曲も！小袋成彬、HOMEの新曲、Awich、Kohjiya、T\-Pablowのコラボ曲もピックアップ！](https://open.spotify.com/episode/4CCUeAI9pBX43liOcvrhRB) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/show/6sN6lkCV6rvwMDupBRK68E) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/album/6sN6lkCV6rvwMDupBRK68E) | 18:37 | 2026-12-16 |  |
 | [2026/12/2 Official髭男dismが新曲をリリース！Daoko、CASIOPEAのニューアルバム、Iga NanaのニューEP、PLAVEとRIIZEのコラボ曲も！](https://open.spotify.com/episode/6VVWVGiX8CrMIvoDsm8t3p) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/show/6sN6lkCV6rvwMDupBRK68E) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/album/6sN6lkCV6rvwMDupBRK68E) | 19:33 | 2026-12-02 | 2026-12-09 |
 | [2026/2/11 サカナクションが新曲「いらない」をリリース！Jeremy Quartusインタビュー配信！SUPER BEAVERの新曲、UAとMFSのコラボ新曲もピックアップ！！](https://open.spotify.com/episode/1cf3EfXIlTgtPJptTGZyP0) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/show/6sN6lkCV6rvwMDupBRK68E) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/album/6sN6lkCV6rvwMDupBRK68E) | 1:19:33 | 2026-02-11 | 2026-02-18 |
 | [2026/2/18 藤原さくらがニューアルバムをリリース！m\-floのインタビューも！中島健人のニューアルバム、OddRe:のメジャーデビュー曲もピックアップ！](https://open.spotify.com/episode/0VxKGfnUf0i5fH2Hgutxu7) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/show/6sN6lkCV6rvwMDupBRK68E) | [New Music Wednesday \[Podcast Edition\]](https://open.spotify.com/album/6sN6lkCV6rvwMDupBRK68E) | 1:06:05 | 2026-02-18 | 2026-02-25 |
@@ -10326,7 +10327,6 @@
 | [Trace](https://open.spotify.com/track/3gISKkx0tIGgkXBNUey4qc) | [DURDN](https://open.spotify.com/artist/5u1MCRvQ3cA2Y9BpLSZIeg) | [Trace](https://open.spotify.com/album/2EVfxenOjheLe4lZJw3HWu) | 4:49 | 2026-12-15 |  |
 | [Trace](https://open.spotify.com/track/5x9WF5tsjeTZNBQmVmmqe5) | [milet](https://open.spotify.com/artist/45ft4DyTCEJfQwTBHXpdhM) | [The Story of Us](https://open.spotify.com/album/60naGDgc9FpNszd6YFrhHB) | 4:00 | 2026-03-03 | 2026-03-11 |
 | [Traces](https://open.spotify.com/track/5b9sdOfsG30qP4ig5zYwDh) | [Michael Kaneko](https://open.spotify.com/artist/36a3BbcVBJMiBGeHzpAxHb) | [Reprise](https://open.spotify.com/album/0e27fGyK96o3H2zGv2WKNu) | 3:13 | 2026-11-03 | 2026-11-11 |
-| [Track 5](https://open.spotify.com/track/2z4vPsXH6pnqQo8VHqbKgG) | [八木勇征](https://open.spotify.com/artist/4biRiGQt7y2IUY49qdyvXn) | [Puzzle](https://open.spotify.com/album/3JHOExVG32RnuAdL8KVxiB) | 0:00 | 2026-12-15 |  |
 | [Track Suit \(Feat\. Tade Dust\)](https://open.spotify.com/track/4xKgqKp5f2MPk8zmUQkrex) | [BLASÉ](https://open.spotify.com/artist/6XsOOgLCtnkkOv2uhZXuB0), [Tade Dust](https://open.spotify.com/artist/5IECecf5uGto7A00WNAkD9) | [Debugging](https://open.spotify.com/album/1mKifxJ2tQAlcGj4Kfwugz) | 2:51 | 2024-05-21 | 2024-05-29 |
 | [tragedy](https://open.spotify.com/track/2gBHAPP6S0KYN7v0586hCd) | [Chilli Beans.](https://open.spotify.com/artist/48apiuEaHdddhdRvfFjPB7) | [tragedy](https://open.spotify.com/album/1tORqfJ2N9ZMMSeDgZq3E9) | 2:43 | 2025-04-29 | 2025-05-07 |
 | [Tragedy](https://open.spotify.com/track/3USyknoDIPjjPn2rxJQQCL) | [JAPANDA](https://open.spotify.com/artist/0pWjgVjEsnv3AREqtGYbdx) | [Tragedy](https://open.spotify.com/album/41ZfDkmAE82KPR7b8ulmcC) | 3:56 | 2024-01-23 | 2024-01-31 |
@@ -15882,6 +15882,7 @@
 | [未成人](https://open.spotify.com/track/1QOHvuqSmCEPqRsEGvLgXD) | [Yujin Aramaki](https://open.spotify.com/artist/2VRiqiGtazeRfwKgYg5dlQ) | [未成人](https://open.spotify.com/album/3iLUblYEUlFp5A5RV6bTLe) | 4:01 | 2023-08-29 | 2023-09-06 |
 | [未成年だった](https://open.spotify.com/track/4VQ5q3c59vnSlZ448cpOfP) | [grating hunny](https://open.spotify.com/artist/2eW8gcgFVJCQ1DixDrVF52) | [未成年だった](https://open.spotify.com/album/4etvX5Y1D6ypgZfBhoDsi3) | 4:40 | 2025-09-16 | 2025-09-24 |
 | [未春](https://open.spotify.com/track/0hooPidAo4DcSiAcgOYyLR) | [ちゃくら](https://open.spotify.com/artist/4y8KqtQgzRVDnQ072O7Vqr) | [未春](https://open.spotify.com/album/4LJr1v0W5Q2BlA76cItj8h) | 4:58 | 2025-02-25 | 2025-03-05 |
+| [未来](https://open.spotify.com/track/2z4vPsXH6pnqQo8VHqbKgG) | [八木勇征](https://open.spotify.com/artist/4biRiGQt7y2IUY49qdyvXn) | [Puzzle](https://open.spotify.com/album/3JHOExVG32RnuAdL8KVxiB) | 4:12 | 2026-12-15 |  |
 | [未来](https://open.spotify.com/track/0mgiUNBi9Nvh3dAHAvQOS6) | [明るい赤ちゃん](https://open.spotify.com/artist/4XU1iGcrARM9uqtvGoGuER) | [Beam](https://open.spotify.com/album/4TeYR0Av6rCISfKIUVYYQo) | 4:00 | 2023-04-18 | 2023-04-26 |
 | [未来で逢いたい](https://open.spotify.com/track/7ECQe4BiTGhWxI8sq7AXbm) | [ケプラ](https://open.spotify.com/artist/1vJQ33eLhZQw9PHiHoA8ZJ) | [未来で逢いたい](https://open.spotify.com/album/0TJKj2ILVclOQRzGq88R4n) | 4:44 | 2023-08-29 | 2023-09-06 |
 | [未来の一端](https://open.spotify.com/track/5WFxSwTEyOohhZgKhgNf8x) | [久遠](https://open.spotify.com/artist/1UIdyPdJbSt7J5siWAugUq) | [未来の一端](https://open.spotify.com/album/7iIMtTyJu40nfgo3JUJbsL) | 3:32 | 2026-04-07 | 2026-04-15 |

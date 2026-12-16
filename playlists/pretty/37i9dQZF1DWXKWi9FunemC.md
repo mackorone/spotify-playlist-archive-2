@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXKWi9FunemC.md) - [plain]
 
 > For those who like a little bit of coffee with their Jesus.
 
-[Spotify](https://open.spotify.com/user/spotify) - 405,861 likes - 200 songs - 11 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 405,874 likes - 200 songs - 11 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXKWi9FunemC.md) - [plain]
 | 199 | [Arizona](https://open.spotify.com/track/6O6s8Ozp1qHdbAJvlEirMN) | [IMRSQD](https://open.spotify.com/artist/3SjPZFpbGUgmdGqpLIZ2lc) | [Arizona](https://open.spotify.com/album/5oYnJgSK8BTQR1AwUzgF6z) | 2:22 |
 | 200 | [can we go back?](https://open.spotify.com/track/1sFe6QY3NKZyithQsM8p34) | [Shaylee Simeone](https://open.spotify.com/artist/0gp2s7j9MdVVkcu7UIfpHQ), [Savannah Locke](https://open.spotify.com/artist/0GGJB62JqywhEnwBPGwOGb) | [can we go back?](https://open.spotify.com/album/5EVAsySKxqcy4FbJ2fnuDU) | 4:06 |
 
-Snapshot ID: `AAAAAPHZVZE0fIDKoh7UWAfltSr2OKM0`
+Snapshot ID: `AAAAAKBpwZPQJUMz8jFFAJ1f9Kn1nQ9E`

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2459,
+  "num_followers": 2461,
   "original_name": "This Is Gustavo Dudamel",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax3gAAAAAABbGHwPV/8Gn/nJbH6QWCQx",
+  "snapshot_id": "ax8xgAAAAAD44/vGJAY5H/sN3cV2ODXC",
   "tracks": [
     {
       "added_at": null,
@@ -176,16 +176,8 @@
           "url": "https://open.spotify.com/artist/1rV5NNLfWbeGqkDHqpkL5p"
         },
         {
-          "name": "Gregorio Nieto",
-          "url": "https://open.spotify.com/artist/2pWETDhFJlOUsmU9s8829M"
-        },
-        {
-          "name": "The Bach Choir",
-          "url": "https://open.spotify.com/artist/7aBHoHldT814X9KS3cXIoM"
-        },
-        {
-          "name": "The Boy Choristers of Winchester Cathedral",
-          "url": "https://open.spotify.com/artist/1aPbjvNpEWshO8HV7WOWGq"
+          "name": "Sergio Tiempo",
+          "url": "https://open.spotify.com/artist/7kIK193iuLPugEvQGoirww"
         },
         {
           "name": "Philharmonia Orchestra",
@@ -196,9 +188,9 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 337413,
-      "name": "My Fatherland",
-      "url": "https://open.spotify.com/track/1SZmCwyjY8sEd7jYXke9gn"
+      "duration_ms": 394573,
+      "name": "Margam",
+      "url": "https://open.spotify.com/track/65x7GET2zcEI0CfYebn7LG"
     },
     {
       "added_at": null,
@@ -288,8 +280,16 @@
           "url": "https://open.spotify.com/artist/1rV5NNLfWbeGqkDHqpkL5p"
         },
         {
-          "name": "Sergio Tiempo",
-          "url": "https://open.spotify.com/artist/7kIK193iuLPugEvQGoirww"
+          "name": "Gregorio Nieto",
+          "url": "https://open.spotify.com/artist/2pWETDhFJlOUsmU9s8829M"
+        },
+        {
+          "name": "The Bach Choir",
+          "url": "https://open.spotify.com/artist/7aBHoHldT814X9KS3cXIoM"
+        },
+        {
+          "name": "The Boy Choristers of Winchester Cathedral",
+          "url": "https://open.spotify.com/artist/1aPbjvNpEWshO8HV7WOWGq"
         },
         {
           "name": "Philharmonia Orchestra",
@@ -300,9 +300,9 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 394573,
-      "name": "Margam",
-      "url": "https://open.spotify.com/track/65x7GET2zcEI0CfYebn7LG"
+      "duration_ms": 337413,
+      "name": "My Fatherland",
+      "url": "https://open.spotify.com/track/1SZmCwyjY8sEd7jYXke9gn"
     },
     {
       "added_at": null,
@@ -476,9 +476,9 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 32626,
-      "name": "Rhapsody on a Theme of Paganini, Op. 43: Var. 9. L'istesso tempo",
-      "url": "https://open.spotify.com/track/339hPl0mIVrJDsd96P8h50"
+      "duration_ms": 35013,
+      "name": "Rhapsody on a Theme of Paganini, Op. 43: Var. 8. Tempo I",
+      "url": "https://open.spotify.com/track/1RycyBUI4zrMxUA4k6cmEb"
     },
     {
       "added_at": null,
@@ -576,9 +576,9 @@
           "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
         }
       ],
-      "duration_ms": 35013,
-      "name": "Rhapsody on a Theme of Paganini, Op. 43: Var. 8. Tempo I",
-      "url": "https://open.spotify.com/track/1RycyBUI4zrMxUA4k6cmEb"
+      "duration_ms": 32626,
+      "name": "Rhapsody on a Theme of Paganini, Op. 43: Var. 9. L'istesso tempo",
+      "url": "https://open.spotify.com/track/339hPl0mIVrJDsd96P8h50"
     },
     {
       "added_at": null,
@@ -687,30 +687,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "New Year's Concert 2017 / Neujahrskonzert 2017",
-        "url": "https://open.spotify.com/album/5ppcI0MWkfvKH064fMMYXQ"
-      },
-      "artists": [
-        {
-          "name": "Johann Strauss II",
-          "url": "https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM"
-        },
-        {
-          "name": "Gustavo Dudamel",
-          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
-        },
-        {
-          "name": "Wiener Philharmoniker",
-          "url": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ"
-        }
-      ],
-      "duration_ms": 162253,
-      "name": "Tik-Tak Polka, Polka schnell, Op. 365",
-      "url": "https://open.spotify.com/track/5VfUlaZXibyCocOEJsSnl4"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Dvo\u0159\u00e1k: Symphonies Nos. 7-9",
         "url": "https://open.spotify.com/album/6b7rzLJNjDot2WLtTyFQwt"
       },
@@ -731,6 +707,30 @@
       "duration_ms": 591586,
       "name": "Symphony No. 8 in G Major, Op. 88, B. 163: I. Allegro con brio",
       "url": "https://open.spotify.com/track/3Xg6nZtQsjamXL7vDrdNMl"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "New Year's Concert 2017 / Neujahrskonzert 2017",
+        "url": "https://open.spotify.com/album/5ppcI0MWkfvKH064fMMYXQ"
+      },
+      "artists": [
+        {
+          "name": "Johann Strauss II",
+          "url": "https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        },
+        {
+          "name": "Wiener Philharmoniker",
+          "url": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ"
+        }
+      ],
+      "duration_ms": 162253,
+      "name": "Tik-Tak Polka, Polka schnell, Op. 365",
+      "url": "https://open.spotify.com/track/5VfUlaZXibyCocOEJsSnl4"
     },
     {
       "added_at": null,
@@ -787,30 +787,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "New Year's Concert 2017 / Neujahrskonzert 2017",
-        "url": "https://open.spotify.com/album/5ppcI0MWkfvKH064fMMYXQ"
-      },
-      "artists": [
-        {
-          "name": "Johann Strauss I",
-          "url": "https://open.spotify.com/artist/4WMHJgeJCssiGW3ssUT7eb"
-        },
-        {
-          "name": "Gustavo Dudamel",
-          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
-        },
-        {
-          "name": "Wiener Philharmoniker",
-          "url": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ"
-        }
-      ],
-      "duration_ms": 214946,
-      "name": "Radetzky-Marsch, Op. 228",
-      "url": "https://open.spotify.com/track/0AuMBvPEM7o3U3xvfErFt7"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Dvo\u0159\u00e1k: Symphonies Nos. 7-9",
         "url": "https://open.spotify.com/album/6b7rzLJNjDot2WLtTyFQwt"
       },
@@ -831,6 +807,30 @@
       "duration_ms": 454306,
       "name": "Symphony No. 7 in D Minor, Op. 70, B. 141: III. Scherzo. Vivace",
       "url": "https://open.spotify.com/track/5SNUNIE3AsANf6wBF4gcmg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "New Year's Concert 2017 / Neujahrskonzert 2017",
+        "url": "https://open.spotify.com/album/5ppcI0MWkfvKH064fMMYXQ"
+      },
+      "artists": [
+        {
+          "name": "Johann Strauss I",
+          "url": "https://open.spotify.com/artist/4WMHJgeJCssiGW3ssUT7eb"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        },
+        {
+          "name": "Wiener Philharmoniker",
+          "url": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ"
+        }
+      ],
+      "duration_ms": 214946,
+      "name": "Radetzky-Marsch, Op. 228",
+      "url": "https://open.spotify.com/track/0AuMBvPEM7o3U3xvfErFt7"
     }
   ],
   "unique_name": "This Is Gustavo Dudamel",

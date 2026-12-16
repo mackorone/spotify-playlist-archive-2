@@ -1462,7 +1462,7 @@
       ],
       "date_added": "2022-01-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 146523,
       "name": "Daisy",
       "url": "https://open.spotify.com/track/0AUvWawuP0ibk4SQ3sIZjk"
@@ -4114,6 +4114,28 @@
       "duration_ms": 217573,
       "name": "Not Your Man",
       "url": "https://open.spotify.com/track/1fQknzJ5j8dreu0zjTkFpl"
+    },
+    {
+      "album": {
+        "name": "Nowhere To Be",
+        "url": "https://open.spotify.com/album/15HV3dH7og2O3BI7NKpgYe"
+      },
+      "artists": [
+        {
+          "name": "Jared Benjamin",
+          "url": "https://open.spotify.com/artist/0pu0ZEMZtgePMOE6m19Cne"
+        },
+        {
+          "name": "Diana",
+          "url": "https://open.spotify.com/artist/3lxzzKcBsDoqtKasgJnWSw"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169696,
+      "name": "Nowhere To Be",
+      "url": "https://open.spotify.com/track/0d4svYwKzjm25mmnDZaPzX"
     },
     {
       "album": {

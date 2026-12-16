@@ -392,7 +392,7 @@
       ],
       "date_added": "2025-03-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 159560,
       "name": "Arrowhead",
       "url": "https://open.spotify.com/track/59VAMnorUAUOTzINy5KEpD"
@@ -968,7 +968,7 @@
       ],
       "date_added": "2023-09-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 173715,
       "name": "Chessie",
       "url": "https://open.spotify.com/track/0WIQLsu3mwen4hXLFEaAlh"
@@ -1166,7 +1166,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 197600,
       "name": "Cooler",
       "url": "https://open.spotify.com/track/7eKabJnGgkzWctW0F237Fr"
@@ -1184,7 +1184,7 @@
       ],
       "date_added": "2026-03-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 197693,
       "name": "Cooler",
       "url": "https://open.spotify.com/track/2cdoxlerkmCNrwfCpxtXHj"
@@ -2088,7 +2088,7 @@
       ],
       "date_added": "2024-06-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 157743,
       "name": "Fluff My Pillow",
       "url": "https://open.spotify.com/track/4SBD0bAYfLzq3ggGwRMqaR"
@@ -2110,6 +2110,24 @@
       "duration_ms": 193251,
       "name": "footfalls",
       "url": "https://open.spotify.com/track/4aWl99tclfT8tXnNOUBv0t"
+    },
+    {
+      "album": {
+        "name": "Blurred Away",
+        "url": "https://open.spotify.com/album/70hdn5Yv2a0p3pGyoNBQWc"
+      },
+      "artists": [
+        {
+          "name": "Oakwood",
+          "url": "https://open.spotify.com/artist/26QUnNKXoLwA4M7EPXMVCf"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 127066,
+      "name": "Footnote",
+      "url": "https://open.spotify.com/track/03Yddkwpg9BDiaVRMNYDSX"
     },
     {
       "album": {
@@ -2958,6 +2976,24 @@
       "duration_ms": 132597,
       "name": "I Used To Go To This Bar",
       "url": "https://open.spotify.com/track/4dGdKPmja3lhKGl2go1Fje"
+    },
+    {
+      "album": {
+        "name": "Majority Rule",
+        "url": "https://open.spotify.com/album/2jfVpSaKBL1aa1jqKHkzst"
+      },
+      "artists": [
+        {
+          "name": "The Ritornello Form",
+          "url": "https://open.spotify.com/artist/08oILBdHqyDxQgLG81f29X"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215079,
+      "name": "I.F.W.",
+      "url": "https://open.spotify.com/track/74e5zCQxe6RjeZMtJh8zrO"
     },
     {
       "album": {
@@ -3823,6 +3859,24 @@
     },
     {
       "album": {
+        "name": "July, December",
+        "url": "https://open.spotify.com/album/6czdZb41UZqY7bP7IGEGpq"
+      },
+      "artists": [
+        {
+          "name": "Racecourse",
+          "url": "https://open.spotify.com/artist/3kqBqarOm3KKPkElP9yPAB"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226500,
+      "name": "My Chair",
+      "url": "https://open.spotify.com/track/3fb9f1lEBgOBE8rQcl5V44"
+    },
+    {
+      "album": {
         "name": "Ferried Away",
         "url": "https://open.spotify.com/album/2GAlwex2k6grIDP3ieQf6c"
       },
@@ -3834,7 +3888,7 @@
       ],
       "date_added": "2024-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 147392,
       "name": "My Fault",
       "url": "https://open.spotify.com/track/50FpCfseTjaMAWQ9q1Krfl"
@@ -4432,7 +4486,7 @@
       ],
       "date_added": "2023-02-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 145602,
       "name": "Pyramid",
       "url": "https://open.spotify.com/track/3EeM9ImuhVIkPMfKofSENY"
@@ -5815,6 +5869,24 @@
     },
     {
       "album": {
+        "name": "All The Cages Holding Us Will One Day Turn To Dust",
+        "url": "https://open.spotify.com/album/0crvmPS8wCDZIAKgiSVE6B"
+      },
+      "artists": [
+        {
+          "name": "Snag",
+          "url": "https://open.spotify.com/artist/2Mt6pz45tFKZ7K5ahaaHVg"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147501,
+      "name": "Unarrest Me",
+      "url": "https://open.spotify.com/track/5tFPrf2pg3ssnSuwMyua2Q"
+    },
+    {
+      "album": {
         "name": "Up In Smoke",
         "url": "https://open.spotify.com/album/72mtL1x8ai5V2A6MqgJ86o"
       },
@@ -5830,6 +5902,24 @@
       "duration_ms": 174000,
       "name": "Up In Smoke",
       "url": "https://open.spotify.com/track/3xmmbIkpcPanFEMBYlPvsf"
+    },
+    {
+      "album": {
+        "name": "Within Dreams",
+        "url": "https://open.spotify.com/album/4IzQFnaEIseFzvMYgdQvWB"
+      },
+      "artists": [
+        {
+          "name": "Feels Like Heaven",
+          "url": "https://open.spotify.com/artist/7a6QX0IDmM5mXo3bMB1oeO"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145173,
+      "name": "Volvo (On The Road)",
+      "url": "https://open.spotify.com/track/2oKZ6jL08byMcea1Bn4Q84"
     },
     {
       "album": {

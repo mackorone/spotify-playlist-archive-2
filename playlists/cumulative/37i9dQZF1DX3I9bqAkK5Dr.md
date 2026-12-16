@@ -4,7 +4,7 @@
 
 > Check out the emerging independent tracks from these Telugu Artists!<br/>Cover : Prudhvi Chandra
 
-620 songs - 1 day 12 hr 46 min
+621 songs - 1 day 12 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -72,7 +72,7 @@
 | [Cheliya](https://open.spotify.com/track/1wsl9JcJIvSz56VryENzXd) | [Sai Madhav](https://open.spotify.com/artist/43jyzHaxxei3yv3UpVmfUc) | [Cheliya](https://open.spotify.com/album/7tCG8Tc5htb5zErVwrySJp) | 4:27 | 2025-04-12 | 2025-09-23 |
 | [Cheliya](https://open.spotify.com/track/5lhfZHPPPvgHsvlEoQIEZC) | [Sid Sriram](https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN) | [Cheliya](https://open.spotify.com/album/3hqJlxtPFccOcBIVlqHKTk) | 3:03 | 2025-11-20 | 2026-06-12 |
 | [Cheliya](https://open.spotify.com/track/2jiVEfxgGsN4Q1oQ2f2QFy) | [The Fantasia Men](https://open.spotify.com/artist/5IbZwIG4wFy8JgdIDR76kk) | [Cheliya](https://open.spotify.com/album/5FpUAQhHUYOCDxWwLrrBnL) | 4:35 | 2023-04-26 | 2023-07-04 |
-| [Cheliya](https://open.spotify.com/track/2UnjIOmRH41lHXX0vLSa97) | [Uday Kiran Banoth](https://open.spotify.com/artist/2XxwISl75ci55rgUswJmzI) | [Cheliya](https://open.spotify.com/album/1GX7iRuOaLtEb5NJ4oWYOD) | 3:48 | 2026-05-01 |  |
+| [Cheliya](https://open.spotify.com/track/2UnjIOmRH41lHXX0vLSa97) | [Uday Kiran Banoth](https://open.spotify.com/artist/2XxwISl75ci55rgUswJmzI) | [Cheliya](https://open.spotify.com/album/1GX7iRuOaLtEb5NJ4oWYOD) | 3:48 | 2026-05-01 | 2026-12-16 |
 | [Cheliya Choodave](https://open.spotify.com/track/714hV4u9N5EAmHrssrweuv) | [Fleep & Arin](https://open.spotify.com/artist/2zRyvhoEFi8FPPf32qOVSl) | [Cheliya Choodave](https://open.spotify.com/album/4XCnaErpM5mfWqq8W5dGo0) | 3:21 | 2026-01-30 | 2026-08-07 |
 | [Cheppave Cheliya](https://open.spotify.com/track/1qhBKQdbMO4VfOZfyof28Y) | [Oliver Kim](https://open.spotify.com/artist/4A4siCgJtEqDbtmotaNVgs) | [Cheppave Cheliya](https://open.spotify.com/album/26vE3bRx6ijKcIudIE8B7L) | 3:52 | 2024-02-02 | 2024-08-03 |
 | [Cheruvai Nuvve Cherukoleva \(Rewind\)](https://open.spotify.com/track/2rXEHGGb48Nn8m7PAxe6FW) | [Avishek Majumder](https://open.spotify.com/artist/2zw5aIyhFyxnCoU5rVpbeO), [Arpita Mukherjee](https://open.spotify.com/artist/5ncTuEg7Nr4mL0SqlXLy8P) | [Cheruvai Nuvve Cherukoleva \(Rewind\)](https://open.spotify.com/album/1UHLGOufMmi6lV2E9iKkZD) | 3:41 | 2025-09-10 | 2025-12-06 |
@@ -291,6 +291,7 @@
 | [Missu Mida Crushu](https://open.spotify.com/track/7tkGFbKkMRJrOv1nS5Ctoa) | [Ashwamithra](https://open.spotify.com/artist/479xIG0ma8GfSy7cKF7bCn), [K Nagabhushan Rao](https://open.spotify.com/artist/1uu3ok7BaqKBDxw6X87NXO), [Siddharth Panneer](https://open.spotify.com/artist/2w2IIUYmrkJnM2c46cX7CB) | [Missu Mida Crushu](https://open.spotify.com/album/6EH0LSqCSDgMeFWccGX3Ls) | 3:23 | 2025-04-17 | 2025-07-11 |
 | [Modhatisari](https://open.spotify.com/track/6yUJX6h3v12PMAD1T6dsev) | [Madhu Mady](https://open.spotify.com/artist/3XXYrOqQ1xzKsuDgvTun6A), [DaKrish](https://open.spotify.com/artist/3loSOILEnkRrBpuwUnjxaD) | [Modhatisari](https://open.spotify.com/album/3rPCSsZ3lM53VPC9qzYcKu) | 3:22 | 2023-02-10 | 2023-10-17 |
 | [Mosam](https://open.spotify.com/track/4xKUTPkJajClzsQuNtFjU0) | [Karthik Clazix](https://open.spotify.com/artist/2aOAbLS45uroV7HtTUVtZ6) | [Mosam](https://open.spotify.com/album/11MbaXM3cacleXh59yRNVl) | 2:52 | 2025-03-04 | 2025-09-05 |
+| [Mounaalalo](https://open.spotify.com/track/6MfV9jrDVS12PeZz8kT8IH) | [Siri Xander](https://open.spotify.com/artist/1YN9DIwQxOUnAzfgOWWiNR), [Arra Aria Khayal](https://open.spotify.com/artist/3ktOCDucYtvRTm3UZosG93), [Kittu Vissapragada](https://open.spotify.com/artist/5UDv7yHHkED5J7nXh3yoiy) | [Mounaalalo](https://open.spotify.com/album/74S1cVkQUYA6wVKLFpkvcK) | 2:58 | 2026-12-16 |  |
 | [Mounam](https://open.spotify.com/track/1OKlwdTKmEmwN2ETdJRa0H) | [Gershom Penugula](https://open.spotify.com/artist/1X1xyTwRLksTzUnLzWvN3K), [Akshita Manthina](https://open.spotify.com/artist/1GEqfOP0cVdwqoqJWYOXdq) | [Mounam](https://open.spotify.com/album/3Swoe45Oou7qyXqBL2xVRC) | 4:22 | 2024-01-29 | 2025-02-14 |
 | [Mounam](https://open.spotify.com/track/3COqF1lLItjkhOSGJPRtA2) | [Niteesh](https://open.spotify.com/artist/3iu4ocNZqxRdlR7m8VuICs) | [Lekha](https://open.spotify.com/album/69fz15ObWrTqavZz2ygTxf) | 3:40 | 2022-07-18 | 2023-05-27 |
 | [Mudhugumma](https://open.spotify.com/track/7yMMBZ5Rx6M42NgbMX0EHj) | [Oliver Kim](https://open.spotify.com/artist/4A4siCgJtEqDbtmotaNVgs) | [Mudhugumma](https://open.spotify.com/album/7zsLUiPZL2Ldt0BTNwGRxA) | 2:14 | 2026-07-17 |  |

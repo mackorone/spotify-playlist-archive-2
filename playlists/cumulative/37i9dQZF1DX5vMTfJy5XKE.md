@@ -4,7 +4,7 @@
 
 > 'Tis the season! All new holiday releases\. Cover: LISA
 
-1,280 songs - 2 day 20 hr 30 min
+1,283 songs - 2 day 20 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -321,6 +321,7 @@
 | [Da Stanotte in Poi \(From This Moment On\) \- Christmas version](https://open.spotify.com/track/5evg7Ca0uMSwgL3FcKl60O) | [Andrea Bocelli](https://open.spotify.com/artist/3EA9hVIzKfFiQI0Kikz2wo), [Shania Twain](https://open.spotify.com/artist/5e4Dhzv426EvQe3aDb64jL) | [Duets \(30th Anniversary / Deluxe\)](https://open.spotify.com/album/3UEzA6DDImhecCAzqNyQ01) | 3:55 | 2024-12-03 | 2025-09-27 |
 | [Daddy's Kissing Santa Claus](https://open.spotify.com/track/5pagGK3C5ZXWii8jNadpf7) | [Havanna Winter](https://open.spotify.com/artist/3QWgcNcKtobgBgbhGoQXDC) | [Daddy's Kissing Santa Claus](https://open.spotify.com/album/0QQ1coSdVAAy67iH1gS7CQ) | 2:06 | 2022-12-02 | 2023-10-10 |
 | [Dance Again](https://open.spotify.com/track/2nczx4CnQaE6a9WpfQpYxY) | [Lemony Rug](https://open.spotify.com/artist/3W8SYXmxfkh6bvQ41VjSFY) | [Dance Again](https://open.spotify.com/album/5Neaw5nr7xDUXk3s6sC1X3) | 3:41 | 2024-12-13 | 2025-09-27 |
+| [Dance on Christmas](https://open.spotify.com/track/70kkcyjSpxTaS9pnOE5Jlk) | [BE:FIRST](https://open.spotify.com/artist/4wCW8kZ8LL7QIdcE8EOKPP) | [Dance on Christmas](https://open.spotify.com/album/3kuCdAVVbat7O8B3s9Lgdy) | 3:43 | 2026-12-15 |  |
 | [Dead by Xmas](https://open.spotify.com/track/1ZTPI3OI726WrlvH5O2qR0) | [Sohodolls](https://open.spotify.com/artist/1KNXft7nnRQj82sENi7WGN) | [Dead by Xmas](https://open.spotify.com/album/22kcuMi9eUIwCxQzbIjmv1) | 3:24 | 2022-12-09 | 2023-10-14 |
 | [dear santa](https://open.spotify.com/track/0kAllljYVZIuntRxyw9KOF) | [emlyn](https://open.spotify.com/artist/1qMJAm3nqZq6AsqeaAk2m1) | [dear santa](https://open.spotify.com/album/5895JDGi3kkWEvkBf8LE7z) | 3:17 | 2022-11-04 | 2023-10-04 |
 | [Dear Santa](https://open.spotify.com/track/5zqzV32ifPJ9XhqfyjYrBy) | [OneRepublic](https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ) | [Dear Santa](https://open.spotify.com/album/2hhMU1z6iEq0UxYMBdp9xp) | 2:49 | 2023-10-20 | 2024-10-19 |
@@ -444,6 +445,7 @@
 | [Happy Xmas \(War Is Over\)](https://open.spotify.com/track/0J0zdHM1qVQpNmc7cx5zRZ) | [The KVB](https://open.spotify.com/artist/0BzJFLqchxKNQyEwswwQ40) | [Happy Xmas \(War Is Over\)](https://open.spotify.com/album/7AMbJ3T898Vk1coBwlQ1nI) | 4:00 | 2024-10-11 | 2025-09-27 |
 | [Happy Xmas \(War Is Over\)](https://open.spotify.com/track/6M3psbHFfLJbYNK0n2Mw1B) | [Yoko Ono](https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ), [The Flaming Lips](https://open.spotify.com/artist/16eRpMNXSQ15wuJoeqguaB) | [Happy Xmas \(War Is Over\)](https://open.spotify.com/album/0q9qPcq5tk3GQx1r4U65SZ) | 3:26 | 2024-11-29 | 2025-09-27 |
 | [Hard Candy Christmas](https://open.spotify.com/track/0QCB5Emh3cNls0KJY48DDy) | [Cody Belew](https://open.spotify.com/artist/57mO2JxS9Ce0dX4ZJsUlfk) | [The Joy of Christmastime](https://open.spotify.com/album/2Ny28wbrxLwaJSdpzvNvrk) | 2:54 | 2024-11-15 | 2025-09-27 |
+| [Hard Candy Christmas](https://open.spotify.com/track/5gDX9qzWe021nwTnXfNYyc) | [spill tab](https://open.spotify.com/artist/3qqkHeEhezlIaNj1vFYH2r) | [Hard Candy Christmas](https://open.spotify.com/album/4LnmKYUbHkS0aUzKVwLfJi) | 3:07 | 2026-12-15 |  |
 | [Hard Candy Christmas \- Spotify Singles Holiday](https://open.spotify.com/track/7ARgYvIGWXcAyKCmxZMqEW) | [Caylee Hammack](https://open.spotify.com/artist/1ok6sI97SuTRNc7Hjj7Uj9) | [Hard Candy Christmas \(Spotify Singles Holiday\)](https://open.spotify.com/album/2rnJ0VBNmS5pdFrbY9p8YI) | 4:09 | 2021-12-24 | 2022-11-12 |
 | [Hark! The Herald Angels Sing](https://open.spotify.com/track/3SrvLPdiK7TpraE8gZ2BJw) | [Home Free](https://open.spotify.com/artist/2MSlGNpwXDScUdspOK6TS7) | [Hark! The Herald Angels Sing](https://open.spotify.com/album/2saqIsSf0pCBCViucnHK2a) | 3:04 | 2024-10-18 | 2025-09-27 |
 | [Have Yourself A Merry Little Christmas](https://open.spotify.com/track/1uCJxPGpqw7PAC6RrMkv0F) | [Ally Brooke](https://open.spotify.com/artist/6TXM1kV4L8DsDAkAfbOPYk), [Dinah Jane](https://open.spotify.com/artist/59KQTERLpPa7M0F25fRH6V) | [Under The Tree](https://open.spotify.com/album/5U25anIJWmH57WGzfqs6HP) | 3:28 | 2023-12-01 | 2024-10-26 |
@@ -756,6 +758,7 @@
 | [Merry Christmas](https://open.spotify.com/track/3bH2Eu9A9ymI4UnGHRmoXg) | [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V), [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [Merry Christmas](https://open.spotify.com/album/3pqY0b5nEKoWwSrrwMwqMK) | 3:28 | 2021-12-24 | 2022-11-12 |
 | [Merry Christmas \(Welcome to the Family\)](https://open.spotify.com/track/3aHc7HHDB2HXk3N76TgCH2) | [Brett Eldredge](https://open.spotify.com/artist/0qSX3s5pJnAlSsgsCne8Cz) | [Merry Christmas \(Welcome to the Family\)](https://open.spotify.com/album/0E0pHnydub2gfVIUr8Cyi3) | 4:33 | 2024-09-27 | 2025-10-25 |
 | [Merry Christmas Baby](https://open.spotify.com/track/6D8wCrMu4k5YCqaj3Eos5b) | [ADONA](https://open.spotify.com/artist/2O8CMGDnzYHpcZOSNVoLdQ) | [Merry Christmas Baby](https://open.spotify.com/album/1ZySrUUAGLFmf5kq2wMqNR) | 3:05 | 2022-11-18 | 2023-10-04 |
+| [Merry Christmas Baby](https://open.spotify.com/track/0N9ogpfJroqYJ2Sxnw4yWT) | [Corey Kent](https://open.spotify.com/artist/3sUpZrkehiGBaMzs2h9Mmc) | [Merry Christmas Baby](https://open.spotify.com/album/0jbTULxjplLO5HKXJzyncX) | 3:42 | 2026-12-15 |  |
 | [Merry Christmas Baby \[with Keb' Mo'\]](https://open.spotify.com/track/1H62J4ULsAQ7WIGmI4bcC2) | [Kristin Chenoweth](https://open.spotify.com/artist/3DgcBA7P0ji5co7Z1Gfp2Q), [Keb' Mo'](https://open.spotify.com/artist/6iDaoPZVgxrTkndDCisX8F) | [HAPPINESS is…Christmas!](https://open.spotify.com/album/6CMgL701fxsN5Qb6pZN49j) | 5:14 | 2021-12-24 | 2022-10-24 |
 | [Merry Christmas Darling \- Spotify Singles Holiday](https://open.spotify.com/track/4ukTFyAEnLtqAYC1uw57aD) | [NIKI](https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh) | [Merry Christmas Darling \- Spotify Singles Holiday](https://open.spotify.com/album/4fFQ7GjtFMfBs31YZbowFU) | 2:37 | 2026-10-14 |  |
 | [Merry Christmas Everyone](https://open.spotify.com/track/1i8CcDppn6MXGbtNlityNh) | [Esther Graf](https://open.spotify.com/artist/1FXdfOOisB3d3hfZOjhjID) | [Merry Christmas Everyone](https://open.spotify.com/album/3WcNH0VhpVTa7mGdHtkORw) | 2:52 | 2022-11-18 | 2023-10-04 |

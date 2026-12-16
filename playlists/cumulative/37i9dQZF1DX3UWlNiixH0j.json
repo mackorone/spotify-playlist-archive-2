@@ -20975,6 +20975,24 @@
     },
     {
       "album": {
+        "name": "Planetary M",
+        "url": "https://open.spotify.com/album/1yrZT8uqIYOtmMrRIHDPsA"
+      },
+      "artists": [
+        {
+          "name": "MONONKVL",
+          "url": "https://open.spotify.com/artist/74wEL751mFGO8riAZadLmM"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165453,
+      "name": "Iseijin",
+      "url": "https://open.spotify.com/track/4eFPeMOzzdIHcndl9TM1cW"
+    },
+    {
+      "album": {
         "name": "Ishibiki Geba Geba Ondo",
         "url": "https://open.spotify.com/album/72Z6zxXIjwK135VjP1iAcf"
       },
@@ -46043,24 +46061,6 @@
     },
     {
       "album": {
-        "name": "Planetary M",
-        "url": "https://open.spotify.com/album/1yrZT8uqIYOtmMrRIHDPsA"
-      },
-      "artists": [
-        {
-          "name": "MONONKVL",
-          "url": "https://open.spotify.com/artist/74wEL751mFGO8riAZadLmM"
-        }
-      ],
-      "date_added": "2026-12-15",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 2",
-      "url": "https://open.spotify.com/track/4eFPeMOzzdIHcndl9TM1cW"
-    },
-    {
-      "album": {
         "name": "Tragedy (feat. Chara)",
         "url": "https://open.spotify.com/album/5gzGABgxD4wfYSY20OHfgQ"
       },
@@ -48064,8 +48064,8 @@
           "url": "https://open.spotify.com/artist/7lMbNnC8YEcy8zZDekmhcb"
         },
         {
-          "name": "\u8352\u5dfb\u52c7\u4ec1",
-          "url": "https://open.spotify.com/artist/2BW1NoGfCO50tNcfZ9Hzkv"
+          "name": "Yujin Aramaki",
+          "url": "https://open.spotify.com/artist/2VRiqiGtazeRfwKgYg5dlQ"
         }
       ],
       "date_added": "2026-11-10",

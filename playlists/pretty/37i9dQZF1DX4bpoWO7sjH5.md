@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4bpoWO7sjH5.md) - [plain]
 
 > Música navideña para celebrar el nacimiento de nuestro Salvador\. Portada: Israel & New Breed, Unified Sound, Adrienne Bailon\-Houghton, Claudette Bailon, Diana Marie, Travy Joe, Aaron Moses, & Nate Diaz
 
-[Spotify](https://open.spotify.com/user/spotify) - 41,285 likes - 150 songs - 9 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 41,299 likes - 150 songs - 9 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4bpoWO7sjH5.md) - [plain]
 | 149 | [Navidad es Jesús](https://open.spotify.com/track/6Bpreva8hza5SyW0Ob3kbl) | [Rojo](https://open.spotify.com/artist/5NvKO965JkIJanRuKQPVN6), [Marcos Witt](https://open.spotify.com/artist/4x7kxyIgzgtrHYDQ8SCzo2) | [Navidad Es Jesús](https://open.spotify.com/album/523eoKL0T2oGzMg6W0Cvyf) | 5:26 |
 | 150 | [Al mundo paz](https://open.spotify.com/track/0iXYn3CZgv5IOKyjy3pFmP) | [Christine D'Clario](https://open.spotify.com/artist/6JaSyvyg28SHC0Of8YE6M9) | [Navidad Vol\. 1](https://open.spotify.com/album/09CzmGJuKKU1uGQbH0fama) | 2:55 |
 
-Snapshot ID: `AAAAAG435XZF1LpJjo63567B9cHCgzAZ`
+Snapshot ID: `AAAAAJWFo+q/gDAVkho3dbJqnBFx4KRD`

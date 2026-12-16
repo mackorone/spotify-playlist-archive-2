@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3UWlNiixH0j.md) - [plain]
 
 > 日本のインディー・サウンドを特集。The freshest indie sounds from Japan\. cover: HOME
 
-[Spotify](https://open.spotify.com/user/spotify) - 72,525 likes - 100 songs - 6 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 72,523 likes - 100 songs - 6 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3UWlNiixH0j.md) - [plain]
 | 8 | [Flashback](https://open.spotify.com/track/4ufeL31Koayj58xzIFYzOc) | [Bialystocks](https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe) | [Savanna](https://open.spotify.com/album/57kwIExzxgge0hdGfiVrmF) | 4:14 |
 | 9 | [Swirling](https://open.spotify.com/track/4MgpbY6YOlC3R6q6cjyqb3) | [Luby Sparks](https://open.spotify.com/artist/7qEdobpYOByvjiT4ux4vEq) | [Out of the blue](https://open.spotify.com/album/1vB7RWyf7qjqZlfQCfW8iX) | 3:57 |
 | 10 | [踏跡](https://open.spotify.com/track/1bpvQfLRDVMFGjvLrP2IMQ) | [スーパー登山部](https://open.spotify.com/artist/5evTVfgO40erEFI5qBxtQ9) | [踏跡](https://open.spotify.com/album/27KkbZ0YIJ3SMQq0BFF6fe) | 3:21 |
-| 11 | [Track 2](https://open.spotify.com/track/4eFPeMOzzdIHcndl9TM1cW) | [MONONKVL](https://open.spotify.com/artist/74wEL751mFGO8riAZadLmM) | [Planetary M](https://open.spotify.com/album/1yrZT8uqIYOtmMrRIHDPsA) | 0:00 |
+| 11 | [Iseijin](https://open.spotify.com/track/4eFPeMOzzdIHcndl9TM1cW) | [MONONKVL](https://open.spotify.com/artist/74wEL751mFGO8riAZadLmM) | [Planetary M](https://open.spotify.com/album/1yrZT8uqIYOtmMrRIHDPsA) | 2:45 |
 | 12 | [Set me free](https://open.spotify.com/track/4vs2L2I77D4mVL8V2af833) | [寺久保伶矢](https://open.spotify.com/artist/5p9vfpKQ32WYNdtyt6oSlE), [REJAY](https://open.spotify.com/artist/4eepZmdBOvo2dDxaifOphe) | [DUAL V](https://open.spotify.com/album/3rciSwDJatc8QhpkEbNpM8) | 5:24 |
 | 13 | [Amazon](https://open.spotify.com/track/1znFs4PyXHA3Z8CfM6KAG8) | [山二つ](https://open.spotify.com/artist/0VmvWJ3kETXL0UFmXYj2lB) | [島島](https://open.spotify.com/album/48bWhlhidpe0PlREJRa0Lk) | 3:59 |
 | 14 | [Senro](https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1) | [Mei Semones](https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR) | [Senro](https://open.spotify.com/album/4oyYLcyuJrw8TOamIvCqiH) | 5:08 |
@@ -59,7 +59,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3UWlNiixH0j.md) - [plain]
 | 49 | [Julie and Jamie](https://open.spotify.com/track/34dMdQ4cm7ZvTDv7AHqimW) | [Superfriends](https://open.spotify.com/artist/1w9UTy3PbCpWNFxvE4cqjy) | [Julie and Jamie](https://open.spotify.com/album/5tXufhB13R8tQYMsHz4vTY) | 3:43 |
 | 50 | [Blue Ocean](https://open.spotify.com/track/1eCI8O2TR8AFaG6nYXKe0I) | [Sala](https://open.spotify.com/artist/6PCEjMwZEdp6lUJv7z2prW) | [Low Tide](https://open.spotify.com/album/4FGYTtArb2kCDwEfmRU8Mc) | 3:36 |
 | 51 | [Dance with you \(single ver.\)](https://open.spotify.com/track/4jZp4KCWjKJgAHcIU3pcF4) | [SYAYOS](https://open.spotify.com/artist/0QEbTRkYvm2IWaHmAnxop7) | [Dance with you \(single ver.\)](https://open.spotify.com/album/4IIV3LgP9rLcTjJrENwX4R) | 3:01 |
-| 52 | [wagamama](https://open.spotify.com/track/570BVRNLi0Q9Ll4INps1jV) | [Sagiri Sól](https://open.spotify.com/artist/7lMbNnC8YEcy8zZDekmhcb), [荒巻勇仁](https://open.spotify.com/artist/2BW1NoGfCO50tNcfZ9Hzkv) | [wagamama](https://open.spotify.com/album/4bqf7U8G1jr32eeEDNXReF) | 4:11 |
+| 52 | [wagamama](https://open.spotify.com/track/570BVRNLi0Q9Ll4INps1jV) | [Sagiri Sól](https://open.spotify.com/artist/7lMbNnC8YEcy8zZDekmhcb), [Yujin Aramaki](https://open.spotify.com/artist/2VRiqiGtazeRfwKgYg5dlQ) | [wagamama](https://open.spotify.com/album/4bqf7U8G1jr32eeEDNXReF) | 4:11 |
 | 53 | [Nostalgia](https://open.spotify.com/track/0Mt3r3hVbDMkruQp8jHB6p) | [MONONKVL](https://open.spotify.com/artist/74wEL751mFGO8riAZadLmM) | [Nostalgia](https://open.spotify.com/album/3UftzcIs9GttJOXFDzYOqK) | 3:11 |
 | 54 | [カチャースン・サンバ](https://open.spotify.com/track/4vmZCAim6aAfz6wzvGWXKX) | [上川周平とじゃがいもフィルハーモニー](https://open.spotify.com/artist/1OHwj4FfWaDbQkWn0u8uJt) | [カチャースン・サンバ](https://open.spotify.com/album/6Em1ZRunnI0dMZb7TCE2hh) | 3:29 |
 | 55 | [wha! \- feat\. JOE NISHIZAWA & IBUKI](https://open.spotify.com/track/6Gb5SvMVoZ8R09SMrVCtxK) | [VivaOla](https://open.spotify.com/artist/5t8n1FYliYmJ4tqtITVbF9), [JOE NISHIZAWA](https://open.spotify.com/artist/2FZbvgjOvl4K9FPIzvtVAk), [IBUKI](https://open.spotify.com/artist/6g5o8nOQuVhZkJ7EVIEwGQ) | [wha! \(feat\. JOE NISHIZAWA & IBUKI\)](https://open.spotify.com/album/3ttq3mZAbKwOn4kna3GUBT) | 3:03 |

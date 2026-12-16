@@ -4,7 +4,7 @@
 
 > Spotifyが注目する、J\-Hip Hopの「その先」を担うフレッシュなアーティスト。Cover: Joe Cupertino
 
-2,229 songs - 4 day 4 hr 43 min
+2,230 songs - 4 day 4 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2058,6 +2058,7 @@
 | [ここだけの話](https://open.spotify.com/track/5FDNqoyZar8nR6UFyEiiet) | [XiangXiang](https://open.spotify.com/artist/01c8z28ktjAntBWGBmZEjo) | [ここだけの話](https://open.spotify.com/album/1Wrcje1Do8IoaLbLcyNDhO) | 2:04 | 2026-10-28 | 2026-11-18 |
 | [こっから](https://open.spotify.com/track/77PKKmH8DqQqNMWzYfXy2A) | [FANI](https://open.spotify.com/artist/7KsWPNNxVKsPuzFiFqipjL) | [こっから](https://open.spotify.com/album/4T27d4lSYqjatZ50Jk6QwN) | 2:15 | 2025-04-08 | 2025-04-16 |
 | [こんなもん](https://open.spotify.com/track/0ReudWNq34DkPfI7zrn7Sw) | [シラフ](https://open.spotify.com/artist/4NTgCBuUgWbeOPuUwj2I5V) | [こんなもん / 旅人](https://open.spotify.com/album/3mnxaBXgjdyjNV3wwHTqpz) | 2:52 | 2024-10-29 | 2025-02-14 |
+| [しゃーねーわ \(feat\. Yog\*\)](https://open.spotify.com/track/0cdx4Gr1GPb0sPLB4yHxZa) | [Filix王](https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC), [Yog\*](https://open.spotify.com/artist/4Yu1jfEQO3TLm9sT1JapUw) | [大雪](https://open.spotify.com/album/1EblRHiFWn9VUO3AXmCOxs) | 2:50 | 2026-12-16 |  |
 | [しょうがない \(feat\. Jellyy\)](https://open.spotify.com/track/2pfwEVhSY8grQUdmkGZ0o0) | [Nagatomi](https://open.spotify.com/artist/5LyOGpd5lN1H7H6yaMyss4), [jellyy](https://open.spotify.com/artist/5dSu6mjOtLlmE209ifesMt) | [NAGATOMI; PART ONE](https://open.spotify.com/album/7G8PyFLtYfgqKcEeND7ZVr) | 3:05 | 2026-12-01 |  |
 | [すこしだけ](https://open.spotify.com/track/52CtBnv9YBmJwPtQZMUVu1) | [Yxn KILA](https://open.spotify.com/artist/0BVQbSpbT1tf2mNcudbe9Q) | [すこしだけ](https://open.spotify.com/album/0rOwABoXQ8rp9gN1b6ADyN) | 2:07 | 2026-11-24 | 2026-12-15 |
 | [ずっとフロウ](https://open.spotify.com/track/3Gr9mtAwzuZ5bvWD9P9KQQ) | [Nyture](https://open.spotify.com/artist/21WTkPiS6pwSvpdwhzXyUJ) | [ずっとフロウ](https://open.spotify.com/album/4WYQObkTiYyFHqcNHooTRp) | 2:14 | 2024-07-30 | 2024-08-28 |

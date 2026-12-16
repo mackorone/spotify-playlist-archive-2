@@ -1,12 +1,12 @@
 {
   "description": "heartbreak feels good in a place like sad hour, with Emelie Trahan",
-  "num_followers": 2389734,
+  "num_followers": 2389694,
   "original_name": "sad hour",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGGTT5M3osw9M64+OQ/cusv/Ak6b",
+  "snapshot_id": "AAAAAE8FsVBwe3sSMnnoIezVW2vgGI7F",
   "tracks": [
     {
       "added_at": "2026-12-04 05:02:02",
@@ -1345,6 +1345,22 @@
       "url": "https://open.spotify.com/track/6xZCDUaY4XzlhCSHKSW7rf"
     },
     {
+      "added_at": "2026-12-15 22:32:51",
+      "album": {
+        "name": "I Wanted You",
+        "url": "https://open.spotify.com/album/7Db3B51FzOSqHTA8CnddCs"
+      },
+      "artists": [
+        {
+          "name": "JYT",
+          "url": "https://open.spotify.com/artist/1xL72kHj5mvMJyFKLj0rg4"
+        }
+      ],
+      "duration_ms": 171166,
+      "name": "I Wanted You",
+      "url": "https://open.spotify.com/track/0S0V7qO8vMfiThOSt5T42w"
+    },
+    {
       "added_at": "2024-09-13 04:05:55",
       "album": {
         "name": "Who Do I Call Now? (Hellbent)",
@@ -2427,22 +2443,6 @@
       "duration_ms": 183537,
       "name": "Meet Me At The Cafe",
       "url": "https://open.spotify.com/track/0I4BZ46wgUqbazXhHATA1V"
-    },
-    {
-      "added_at": "2026-08-07 04:02:17",
-      "album": {
-        "name": "Pretty Ugly",
-        "url": "https://open.spotify.com/album/1TmgctcS57hCkBysw77AUI"
-      },
-      "artists": [
-        {
-          "name": "Sabyna",
-          "url": "https://open.spotify.com/artist/4Pke6JkdRNWAHttfVvnvP6"
-        }
-      ],
-      "duration_ms": 169720,
-      "name": "Pretty Ugly",
-      "url": "https://open.spotify.com/track/00Mir9uJyfvH1qJYFOUmsn"
     }
   ],
   "unique_name": "sad hour",

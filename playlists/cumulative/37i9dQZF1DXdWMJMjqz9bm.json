@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-06",
-  "description": "a little rap, a little pop, a little country... sometimes. BLACKBEAR on the cover.",
+  "description": "a little rap, a little pop, a little country... sometimes. earfzilla on the cover.",
   "name": "Varsity Bars",
   "tracks": [
     {
@@ -6066,6 +6066,24 @@
       "duration_ms": 137789,
       "name": "girls like you",
       "url": "https://open.spotify.com/track/6rPwolS0uPBqqe2KGOSTcU"
+    },
+    {
+      "album": {
+        "name": "BETTER OVER TIME",
+        "url": "https://open.spotify.com/album/0Iccs76G7e4e403S9VRqiA"
+      },
+      "artists": [
+        {
+          "name": "BigXthaPlug",
+          "url": "https://open.spotify.com/artist/6qxpnaukVayrQn6ViNvu9I"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120000,
+      "name": "GIVE IT ALL",
+      "url": "https://open.spotify.com/track/6MbhjBsn3wSrJpXow9OUSp"
     },
     {
       "album": {
@@ -16150,6 +16168,24 @@
       "duration_ms": 153926,
       "name": "villains",
       "url": "https://open.spotify.com/track/0eaWFvBi1kPbhKgvOx0Adz"
+    },
+    {
+      "album": {
+        "name": "vintage vuitton",
+        "url": "https://open.spotify.com/album/6l9qksdtvLKaFg6SZv1Xem"
+      },
+      "artists": [
+        {
+          "name": "earfzilla",
+          "url": "https://open.spotify.com/artist/65SDZetBIC5qK27DoJUx0f"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 86964,
+      "name": "vintage vuitton",
+      "url": "https://open.spotify.com/track/6Rvi7T8vQkkIYQcp1DWm3u"
     },
     {
       "album": {

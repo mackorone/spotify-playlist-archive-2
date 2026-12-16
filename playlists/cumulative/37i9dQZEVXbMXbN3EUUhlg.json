@@ -582,7 +582,7 @@
       ],
       "date_added": "2024-10-26",
       "date_added_asterisk": false,
-      "date_removed": "2025-01-21",
+      "date_removed": null,
       "duration_ms": 195572,
       "name": "300 no 7",
       "url": "https://open.spotify.com/track/6YdJ2jJOo143KhXT9qvQVe"
@@ -2092,7 +2092,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-15",
+      "date_removed": null,
       "duration_ms": 133913,
       "name": "Ai Beb\u00ea",
       "url": "https://open.spotify.com/track/1tBccUSs900N2FRmoYXchz"
@@ -9180,7 +9180,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 426666,
       "name": "Contagem Regressiva 2",
       "url": "https://open.spotify.com/track/20XfYXeABLuSrsZvmDG4Ef"
@@ -10416,7 +10416,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 213191,
       "name": "Deixe Me Ir (feat. Pablo Martins) - Ac\u00fastico 1Kilo",
       "url": "https://open.spotify.com/track/6JKkP9ABQzYZUFSKSVDKIc"
@@ -10898,7 +10898,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 192022,
       "name": "DESFILE B\u00c9LICO",
       "url": "https://open.spotify.com/track/5zghRet0cSO1q8HW5KOrr5"
@@ -12166,6 +12166,28 @@
       "duration_ms": 191154,
       "name": "Dois Gumes - Ao Vivo",
       "url": "https://open.spotify.com/track/6Exec6nPRIwvAEu3N8pVnT"
+    },
+    {
+      "album": {
+        "name": "Dois Lados",
+        "url": "https://open.spotify.com/album/3nnzlDZUdbp8Kdkh3NQSIR"
+      },
+      "artists": [
+        {
+          "name": "Davi Motta",
+          "url": "https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5"
+        },
+        {
+          "name": "DLIMA7",
+          "url": "https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161508,
+      "name": "Dois Lados",
+      "url": "https://open.spotify.com/track/2ljKrvT1QAagYrPChI87YB"
     },
     {
       "album": {
@@ -14214,7 +14236,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 170658,
       "name": "Eu Duvido - Ao Vivo",
       "url": "https://open.spotify.com/track/3YppiISUkHejCcxEF75Tql"
@@ -16762,7 +16784,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 163600,
       "name": "Fogo e Gasolina / Fala Baixinho",
       "url": "https://open.spotify.com/track/1wE8UKXro5pIbRXQm0AOkl"
@@ -26810,7 +26832,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 167399,
       "name": "Nem Balancei",
       "url": "https://open.spotify.com/track/05DdX8vwi9kiPbWr3fkeZp"
@@ -29168,7 +29190,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 159444,
       "name": "OLHA A MORAL - Ao Vivo",
       "url": "https://open.spotify.com/track/5pf1m4jd25Z23seuTewHv3"
@@ -29708,7 +29730,7 @@
       ],
       "date_added": "2025-10-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 192367,
       "name": "P do Pecado - Ao Vivo",
       "url": "https://open.spotify.com/track/38Ps9Kui6qJjpVqdBOfN5M"
@@ -31684,7 +31706,7 @@
       ],
       "date_added": "2026-09-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 174183,
       "name": "Plano C - Ao Vivo",
       "url": "https://open.spotify.com/track/6xQwzsTwW0GFeYfADodNsc"
@@ -34524,16 +34546,20 @@
           "url": "https://open.spotify.com/artist/7me0S5Z40qVWj3gzyK8aC3"
         },
         {
-          "name": "Humberto & Ronaldo",
-          "url": "https://open.spotify.com/artist/1zEo6Fk1iaaOYFlFPBHCFn"
-        },
-        {
           "name": "Mc Don Juan",
           "url": "https://open.spotify.com/artist/7Lmrb6KcIzfkmgbtokjsAL"
         },
         {
+          "name": "MC Jvila",
+          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+        },
+        {
           "name": "Sofia Reis",
           "url": "https://open.spotify.com/artist/1LkRepfjV4zoEgl8IopZtX"
+        },
+        {
+          "name": "Humberto & Ronaldo",
+          "url": "https://open.spotify.com/artist/1zEo6Fk1iaaOYFlFPBHCFn"
         },
         {
           "name": "Camila Miranda",
@@ -34550,10 +34576,6 @@
         {
           "name": "Davi Motta",
           "url": "https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5"
-        },
-        {
-          "name": "MC Jvila",
-          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
         },
         {
           "name": "Iguzin",
@@ -35216,7 +35238,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 159230,
       "name": "Ritmo Era Uma Vez",
       "url": "https://open.spotify.com/track/3GZfGZMwHkXFGTvRjCSXNb"
@@ -36124,6 +36146,10 @@
         {
           "name": "Ana Liz",
           "url": "https://open.spotify.com/artist/3IGD9W9i4JwkWkGSRH6tND"
+        },
+        {
+          "name": "Ana Castela",
+          "url": "https://open.spotify.com/artist/2CKOmarVWvWqkNWUatHCex"
         }
       ],
       "date_added": "2026-12-12",
@@ -42514,7 +42540,7 @@
       ],
       "date_added": "2026-03-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 162580,
       "name": "Tubar\u00f5es - Ao Vivo",
       "url": "https://open.spotify.com/track/3JojUdNlifAfB5J9dLvJ9H"

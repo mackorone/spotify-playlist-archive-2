@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/2YCTZb01BHsUw3t7XxVNM9.md) - [plain]
 
 ### [Japanese Hardstyle/Hardcore \| J\-Core \| WeebCore \|](https://open.spotify.com/playlist/2YCTZb01BHsUw3t7XxVNM9)
 
-> Western orientated Hardcore&\#x2F;Hardstyle Music by Japanese Artists \(L.U\. 26.06.01\)
+> Western orientated Hardcore&\#x2F;Hardstyle Music by Japanese Artists
 
-[SONGBIRD\-CN](https://open.spotify.com/user/megustager) - 975 likes - 576 songs - 1 day 15 hr 10 min
+[SONGBIRD\-CN](https://open.spotify.com/user/megustager) - 975 likes - 577 songs - 1 day 15 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -584,5 +584,6 @@ pretty - [cumulative](/playlists/cumulative/2YCTZb01BHsUw3t7XxVNM9.md) - [plain]
 | 574 | [G.L.I.T.C.H\. \(feat\. KASANE TETO\)](https://open.spotify.com/track/3vYUTMzvOUFDkNdx82mKXa) | [Yuta Imai](https://open.spotify.com/artist/3sMoBcuGm33knrJxEoJY5k), [Kasane Teto](https://open.spotify.com/artist/4JX0GdKx8EduY2Ck7qac4H) | [NO HERO](https://open.spotify.com/album/4Ri9luwHwCxfsoVzt9Qhb6) | 2:08 |
 | 575 | [G.H.O.S.T\. \(feat\. KASANE TETO\)](https://open.spotify.com/track/3PoY4JlR0gk38oKxiCxVjb) | [Yuta Imai](https://open.spotify.com/artist/3sMoBcuGm33knrJxEoJY5k), [Kasane Teto](https://open.spotify.com/artist/4JX0GdKx8EduY2Ck7qac4H) | [G.H.O.S.T\. \(feat\. KASANE TETO\)](https://open.spotify.com/album/292ckVfntPDDXgYeo0URYB) | 2:37 |
 | 576 | [Kowloon](https://open.spotify.com/track/0Myl9VfzXUVC2DmxA28moC) | [Massive New Krew](https://open.spotify.com/artist/1D3hV1Gke8LLRSn1aymglN), [Yuta Imai](https://open.spotify.com/artist/3sMoBcuGm33knrJxEoJY5k) | [Kowloon](https://open.spotify.com/album/7IWkvEyBowUA1MN9ZMQg6n) | 2:58 |
+| 577 | [ICONIC \- Yuyoyuppe Remix](https://open.spotify.com/track/4XSOyFKi2W4meHvEPCVcLe) | [花冷え。](https://open.spotify.com/artist/4N2I7VsF86h59tbsvVoB1h), [Yuyoyuppe](https://open.spotify.com/artist/43SpPuptZj45KCN2EHWHDW) | [バリバリBuddy](https://open.spotify.com/album/7BZmQWeVnxq5dw9lwCUmLn) | 3:48 |
 
-Snapshot ID: `AAACn0eLAsHMI4aVtWCDDs4Nh0jCeRHm`
+Snapshot ID: `AAACoTZEFQepbKCvoVmdrrR7p3IDbjuE`

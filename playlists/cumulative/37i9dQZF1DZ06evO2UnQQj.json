@@ -354,7 +354,7 @@
       ],
       "date_added": "2026-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 124000,
       "name": "Bandida ou Artista",
       "url": "https://open.spotify.com/track/2LqMGPTf3r5YTqicJySA9c"
@@ -1794,7 +1794,7 @@
       ],
       "date_added": "2025-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 217142,
       "name": "Filhas do Improv\u00e1vel",
       "url": "https://open.spotify.com/track/4eCrVm8DjkZlJKSct8OJAj"
@@ -3396,7 +3396,7 @@
       ],
       "date_added": "2025-11-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 164439,
       "name": "Pensando em N\u00f3s",
       "url": "https://open.spotify.com/track/7J79yyOY75Kc3GM6sSc02N"
@@ -4230,6 +4230,32 @@
       "duration_ms": 261817,
       "name": "Rap Sujo",
       "url": "https://open.spotify.com/track/1MyA9Xq5ZbDDeEf99lXTQH"
+    },
+    {
+      "album": {
+        "name": "Eunice",
+        "url": "https://open.spotify.com/album/4ZwsuuI6g01ilMAdzJDhEy"
+      },
+      "artists": [
+        {
+          "name": "Avila Beatz",
+          "url": "https://open.spotify.com/artist/7xUdVOv7jgGkwdfMlvxaRf"
+        },
+        {
+          "name": "Clara Lima",
+          "url": "https://open.spotify.com/artist/4XdUyu7YX6zgKLi34JYQSG"
+        },
+        {
+          "name": "Alta Rec",
+          "url": "https://open.spotify.com/artist/4S88NckzXHTMwvXw7kY0Ii"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138875,
+      "name": "RECOLHE",
+      "url": "https://open.spotify.com/track/3LbmfumsnE99rIVMDbbGct"
     },
     {
       "album": {

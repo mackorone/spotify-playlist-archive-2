@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzaqVxgwaoV.md) - [plain]
 
 > Presentando a: Los Tres Reyes Magos y el que se perdió 👑 👑 👑 Con Fruko, Joe Arroyo y Rodolfo Aicardi en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 144,569 likes - 80 songs - 5 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 144,574 likes - 80 songs - 5 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

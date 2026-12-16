@@ -1,12 +1,12 @@
 {
   "description": "The perfect soundtrack to those long nights over dinner",
-  "num_followers": 2032021,
+  "num_followers": 2031979,
   "original_name": "Dinner with Friends",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAH/Zb9lSfljS8LnpHjx0iyl5glO1",
+  "snapshot_id": "AAAAAFTCE5lMblbSrtxRYA6kHr//bUy4",
   "tracks": [
     {
       "added_at": "2026-02-23 16:34:18",
@@ -1597,6 +1597,22 @@
       "url": "https://open.spotify.com/track/7D0q9XQg10KdlrjdDrrHph"
     },
     {
+      "added_at": "2026-12-15 19:11:09",
+      "album": {
+        "name": "Missing the subway",
+        "url": "https://open.spotify.com/album/5Z2WvyzIVMAYhpXDcQysaU"
+      },
+      "artists": [
+        {
+          "name": "Orca",
+          "url": "https://open.spotify.com/artist/3c2nSvBJwDuvmxFBKlc854"
+        }
+      ],
+      "duration_ms": 202278,
+      "name": "Missing the subway",
+      "url": "https://open.spotify.com/track/2YLyRWt01Ap3r4qu1EAS2f"
+    },
+    {
       "added_at": "2026-04-10 14:31:32",
       "album": {
         "name": "Miss Michigan",
@@ -1663,22 +1679,6 @@
       "duration_ms": 191454,
       "name": "My Kind of Freak",
       "url": "https://open.spotify.com/track/2ObIu129zXkIbMtGdZode0"
-    },
-    {
-      "added_at": "2026-03-27 15:31:42",
-      "album": {
-        "name": "Personal Attack",
-        "url": "https://open.spotify.com/album/7L98NY5FMgbWulnhUuNN6j"
-      },
-      "artists": [
-        {
-          "name": "Mychelle",
-          "url": "https://open.spotify.com/artist/2JXmEUolvdLFZc1PoLGC71"
-        }
-      ],
-      "duration_ms": 155897,
-      "name": "Personal Attack",
-      "url": "https://open.spotify.com/track/5d5YR87TA2KNR5MR6A0LIQ"
     }
   ],
   "unique_name": "Dinner with Friends",

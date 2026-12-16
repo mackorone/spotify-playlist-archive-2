@@ -64913,6 +64913,28 @@
     },
     {
       "album": {
+        "name": "\u5927\u96ea",
+        "url": "https://open.spotify.com/album/1EblRHiFWn9VUO3AXmCOxs"
+      },
+      "artists": [
+        {
+          "name": "Filix\u738b",
+          "url": "https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC"
+        },
+        {
+          "name": "Yog*",
+          "url": "https://open.spotify.com/artist/4Yu1jfEQO3TLm9sT1JapUw"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170434,
+      "name": "\u3057\u3083\u30fc\u306d\u30fc\u308f (feat. Yog*)",
+      "url": "https://open.spotify.com/track/0cdx4Gr1GPb0sPLB4yHxZa"
+    },
+    {
+      "album": {
         "name": "NAGATOMI; PART ONE",
         "url": "https://open.spotify.com/album/7G8PyFLtYfgqKcEeND7ZVr"
       },

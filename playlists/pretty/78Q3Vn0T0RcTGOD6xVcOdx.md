@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-[Nuvora](https://open.spotify.com/user/11141650175) - 558 likes - 132 songs - 7 hr 30 min
+[Nuvora](https://open.spotify.com/user/11141650175) - 559 likes - 135 songs - 7 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -140,5 +140,8 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 | 130 | [Amagunanzi](https://open.spotify.com/track/7wDat5DC1OES5kyC3NCJIt) | [darkJsmoke](https://open.spotify.com/artist/4Wne7ZUaz9Urqbvi8CxFmv) | [Amagunanzi](https://open.spotify.com/album/5YD5o4OYwG3MPDf3a0H9Kg) | 2:34 |
 | 131 | [Ogilizibe Diomuze](https://open.spotify.com/track/3IBjxLOD98kT26JFyf6s5c) | [Agulata Bezi](https://open.spotify.com/artist/7rXpdySW5wz7zFaosZYCBH) | [Ogilizibe Diomuze](https://open.spotify.com/album/2YjchNG5M4Y42zJ4IFrOvn) | 3:23 |
 | 132 | [My Healer](https://open.spotify.com/track/58mrQsFKrfD8nnV0310z0x) | [Faaji](https://open.spotify.com/artist/3tAbgpK2JSdF6BIDpdHFAe) | [My Healer](https://open.spotify.com/album/5E90EfAEOugdDkdD1Dd5Yn) | 2:52 |
+| 133 | [Too Late](https://open.spotify.com/track/5PIlvuXYooJvQ2d2n6zLX6) | [Kahléa K](https://open.spotify.com/artist/1Y86kvcTKsc7AxN3BM8M5z) | [Too Late](https://open.spotify.com/album/48upehwvqqa3sINX7h8w6I) | 3:38 |
+| 134 | [Kalb](https://open.spotify.com/track/6yGCXTvfvfyZ6vpRgtIvg3) | [ASHR](https://open.spotify.com/artist/4hwlJWgl7nGmOW5BU73JI4) | [Kalb](https://open.spotify.com/album/3cHMqNDY9J1F0vX74anTAl) | 3:43 |
+| 135 | [Grace no dey fail](https://open.spotify.com/track/70CBI7soTEMtd8dRBKe5HF) | [Mr.k](https://open.spotify.com/artist/6lSxJQqDIfQCYrQi1T8AZy) | [No hope without you Jesus](https://open.spotify.com/album/5PL9Dt26CPep8vqEg1cfjw) | 2:44 |
 
-Snapshot ID: `AAADf8tdhIH1cgs9yJGh8ojjhvXuH/qF`
+Snapshot ID: `AAADguDCHu5SqXYUAHgZyRG1BGoBuL5X`

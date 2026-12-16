@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-09-21",
-  "description": "The best new music by independent artists and labels from the MENA region. Updates every Wednesday. Cover: Kenzy. Artwork: Isu Kim",
+  "description": "The best new music by independent artists and labels from the MENA region. Updates every Wednesday. Cover: Jacklin. Artwork: Isu Kim",
   "name": "Fresh Finds Arabia",
   "tracks": [
     {
@@ -753,6 +753,24 @@
     },
     {
       "album": {
+        "name": "Ansaky Ezay - \u0627\u0646\u0633\u0627\u0643\u064a \u0627\u0632\u0627\u064a",
+        "url": "https://open.spotify.com/album/2ZzhP23inAK74tLREo9w73"
+      },
+      "artists": [
+        {
+          "name": "Mazen Jr",
+          "url": "https://open.spotify.com/artist/3QlNKGwTJjD5ihaVsYbbLb"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178901,
+      "name": "Ansaky Ezay - \u0627\u0646\u0633\u0627\u0643\u064a \u0627\u0632\u0627\u064a",
+      "url": "https://open.spotify.com/track/25Mw4eYew9YypzqhO8linc"
+    },
+    {
+      "album": {
         "name": "ARMANI",
         "url": "https://open.spotify.com/album/4FXXZelcECRt63G4Yq3Nc1"
       },
@@ -1176,6 +1194,24 @@
       "duration_ms": 214000,
       "name": "Bashbah Emmbareh",
       "url": "https://open.spotify.com/track/2GXbUELoVg9MCAXh7ZyAwq"
+    },
+    {
+      "album": {
+        "name": "BATAL",
+        "url": "https://open.spotify.com/album/7K0S6aAlejsCn5Llb0lRH3"
+      },
+      "artists": [
+        {
+          "name": "Mazen Blax",
+          "url": "https://open.spotify.com/artist/3SEMRk04Q5FHsuCUYbVElb"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168260,
+      "name": "BATAL",
+      "url": "https://open.spotify.com/track/1jG47mnt254zvFDGVwBDrR"
     },
     {
       "album": {
@@ -4954,7 +4990,7 @@
       ],
       "date_added": "2026-05-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 196000,
       "name": "Love TKO",
       "url": "https://open.spotify.com/track/3HMfqbXxvOXdYpjXaZChNH"
@@ -5182,7 +5218,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 193714,
       "name": "Mahontsh",
       "url": "https://open.spotify.com/track/5YwqzqGDFcP7gDCMDq4BVY"
@@ -5370,7 +5406,7 @@
       ],
       "date_added": "2026-04-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 205766,
       "name": "Mashy Fe Tare2",
       "url": "https://open.spotify.com/track/50Tkn3IN2WVVTCnj0Imcy9"
@@ -5501,6 +5537,24 @@
     },
     {
       "album": {
+        "name": "Mazloom",
+        "url": "https://open.spotify.com/album/1qU2NpMvo0N4hbr4dodvPJ"
+      },
+      "artists": [
+        {
+          "name": "JAYYTUNESS",
+          "url": "https://open.spotify.com/artist/2OJmmPF982VI5gNy2URHPz"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175312,
+      "name": "Mazloom",
+      "url": "https://open.spotify.com/track/7hRJllVuQdwjYj2avHba70"
+    },
+    {
+      "album": {
         "name": "Me & I",
         "url": "https://open.spotify.com/album/5yFRQNF9WFXhtQwmHH4lvn"
       },
@@ -5602,7 +5656,7 @@
       ],
       "date_added": "2025-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 157647,
       "name": "MESH MOSTA2",
       "url": "https://open.spotify.com/track/4ChpOTg7RlVxB5BcKRK5Jl"
@@ -9046,7 +9100,7 @@
       ],
       "date_added": "2025-06-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 134291,
       "name": "weily weily weily",
       "url": "https://open.spotify.com/track/29iUFCOui4EQiOOdjozX6e"
@@ -9386,6 +9440,28 @@
       "duration_ms": 163960,
       "name": "Yama",
       "url": "https://open.spotify.com/track/6mgHzbVngrw8dIwGl73a44"
+    },
+    {
+      "album": {
+        "name": "Yemken Bokra",
+        "url": "https://open.spotify.com/album/2NWrgD74ZMRXGgSjAUw7y7"
+      },
+      "artists": [
+        {
+          "name": "Fzaza",
+          "url": "https://open.spotify.com/artist/5EWsT8t0NtJpMvH6KAgcOi"
+        },
+        {
+          "name": "Skemo",
+          "url": "https://open.spotify.com/artist/1JviJSmVUuU1AQurKlFUjw"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143991,
+      "name": "Yemken Bokra",
+      "url": "https://open.spotify.com/track/3UwtcM7ZBCVajSMbsl5CqJ"
     },
     {
       "album": {
@@ -9819,6 +9895,24 @@
     },
     {
       "album": {
+        "name": "\u0628\u062c\u0645\u064a\u0644\u0647 \u0627\u0644\u0633\u0644\u0627\u0645",
+        "url": "https://open.spotify.com/album/5wCuQ1cAxqyUw5pRFJ61et"
+      },
+      "artists": [
+        {
+          "name": "Jacklin",
+          "url": "https://open.spotify.com/artist/0KRFe1Krmb9OyuBGvc0Lxy"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201739,
+      "name": "\u0628\u062c\u0645\u064a\u0644\u0647 \u0627\u0644\u0633\u0644\u0627\u0645",
+      "url": "https://open.spotify.com/track/53aM4sWZDWZT7MZcuuZm1f"
+    },
+    {
+      "album": {
         "name": "\u0628\u0631\u0642\u0635 \u0639\u0644 \u0627\u062d\u0632\u0627\u0646",
         "url": "https://open.spotify.com/album/0fYArJcRhUrpU4YYZ1ihqw"
       },
@@ -10015,6 +10109,24 @@
     },
     {
       "album": {
+        "name": "\u0631\u0648\u0645\u064a\u0648",
+        "url": "https://open.spotify.com/album/7FjY0vyEd48SMhzHhWnwrC"
+      },
+      "artists": [
+        {
+          "name": "RAMY",
+          "url": "https://open.spotify.com/artist/7nLFVXAvSbhHfbBMHbr0nS"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155537,
+      "name": "\u0631\u0648\u0645\u064a\u0648",
+      "url": "https://open.spotify.com/track/5kPUj4pfgZOHnWHZxBO6AI"
+    },
+    {
+      "album": {
         "name": "\u0632\u0631\u0627\u0632\u064a\u0631",
         "url": "https://open.spotify.com/album/3YzaCPbtlVeOcgiObkDj15"
       },
@@ -10180,7 +10292,7 @@
       ],
       "date_added": "2025-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 204173,
       "name": "\u063a\u0627\u0644\u064a\u0629 \u0639\u0644\u064a\u0627",
       "url": "https://open.spotify.com/track/2V0UuB9SnKJFQ6ubekgI6Y"

@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/1uu0bFedEiZmJYPoqdB6uH">Shane MacGowan</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-104 songs - 5 hr 41 min
+105 songs - 5 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -84,7 +84,8 @@
 | [The Dunes](https://open.spotify.com/track/3d9QANjxZtm9YuBP0wtYMx) | [Jah Wobble's Invaders Of The Heart](https://open.spotify.com/artist/3f2ld0zljQSyarVWTmaYbd) | [The Celtic Poets](https://open.spotify.com/album/2CiGYsscnebb5IJY9xcj4T) | 5:06 | 2026-11-12 |  |
 | [The Gentleman Soldier](https://open.spotify.com/track/2ZJ6E8eYv2Z9LxyqwABRnI) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Rum Sodomy & The Lash \(Expanded Edition\)](https://open.spotify.com/album/2wRH4pcI8TIQFCK1MeByWO) | 2:04 | 2026-11-12 |  |
 | [The Ghost of a Smile](https://open.spotify.com/track/3YQNsiXk4mrVkpaU7ItSdk) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Hell's Ditch \(Expanded Edition\)](https://open.spotify.com/album/6vWXyEHqnvo4C5xniFTmR8) | 2:56 | 2026-11-12 |  |
-| [The Irish Rover](https://open.spotify.com/track/2hnuDgn9udvpDIbW2h3oJE) | [The Dubliners](https://open.spotify.com/artist/72RvmgEg2omdlMV9aExO6a) | [40 Years](https://open.spotify.com/album/2Tuo3kdSBjECGxu5Wowftu) | 4:10 | 2026-11-12 |  |
+| [The Irish Rover](https://open.spotify.com/track/2hnuDgn9udvpDIbW2h3oJE) | [The Dubliners](https://open.spotify.com/artist/72RvmgEg2omdlMV9aExO6a) | [40 Years](https://open.spotify.com/album/2Tuo3kdSBjECGxu5Wowftu) | 4:10 | 2026-11-12 | 2026-12-16 |
+| [The Irish Rover](https://open.spotify.com/track/3xKTJ2IrMKR4zbcFj1Pk5m) | [The Dubliners](https://open.spotify.com/artist/72RvmgEg2omdlMV9aExO6a), [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [St\. Patrick's Day Fest](https://open.spotify.com/album/1OUfOF8lG88MgHi072gpl2) | 4:03 | 2026-12-15 |  |
 | [The Leaving of Liverpool](https://open.spotify.com/track/5JBIhsEjGqcV4OZfBgtGih) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Red Roses for Me \(Expanded Edition\)](https://open.spotify.com/album/34iDTYlDC64HeosvJQ3VhK) | 3:43 | 2026-11-12 |  |
 | [The Limerick Rake](https://open.spotify.com/track/4CWQo9R3eNXy5h4ppT2I9W) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Peace and Love \(Expanded Edition\)](https://open.spotify.com/album/3tXDO01loDIUNfOWqBK4XD) | 3:12 | 2026-11-12 |  |
 | [The Old Main Drag](https://open.spotify.com/track/1z192RMSddIrYXlQb9psik) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Rum Sodomy & The Lash \(Expanded Edition\)](https://open.spotify.com/album/2wRH4pcI8TIQFCK1MeByWO) | 3:19 | 2026-11-12 |  |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6syClqvfM5aBL0Me93lq5Z.md) - [plain]
 
 > Dead dove, don&\#x27;t eat
 
-[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 1 like - 71 songs - 4 hr 11 min
+[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 1 like - 72 songs - 4 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,5 +79,6 @@ pretty - [cumulative](/playlists/cumulative/6syClqvfM5aBL0Me93lq5Z.md) - [plain]
 | 69 | [You Always Want to Bomb the Middle East](https://open.spotify.com/track/69bEOna47yZgFx2vO1E73N) | [Cheekface](https://open.spotify.com/artist/32kCEAvtuFzIZA15zrhQDW) | [Too Much to Ask](https://open.spotify.com/album/233GvGeKMsNHQgGvclrhC6) | 3:47 |
 | 70 | [White Fang Safari](https://open.spotify.com/track/4adeVZNfp9gq4hBKIFzfpH) | [Victor Jones](https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD) | [Zookeeper](https://open.spotify.com/album/1Ph02KpjfaJpG1d1AISmhp) | 2:48 |
 | 71 | [Scooby](https://open.spotify.com/track/7FgzUrj1BpgYc4cQrmxoBC) | [corook](https://open.spotify.com/artist/1rNVlQNJSIESCd5mixdqMt) | [Scooby](https://open.spotify.com/album/3edm79zZr6X8YesYYew0F8) | 3:41 |
+| 72 | [God King Google](https://open.spotify.com/track/75Ai1lF2wr762XNR1Euimz) | [Rain McMey](https://open.spotify.com/artist/2R6pdnNMUXqLyw3pFZ4LRe) | [God King Google](https://open.spotify.com/album/4QDRB2CWlFSth8TRGxRoMs) | 3:00 |
 
-Snapshot ID: `AAAATDomL5f7lZRp2NvOzkeLYzAZN8D3`
+Snapshot ID: `AAAATVEIG2WYdfGML7ZSCwmMJ4hyO9L0`

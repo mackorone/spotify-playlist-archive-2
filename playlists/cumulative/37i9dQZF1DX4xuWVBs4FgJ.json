@@ -5609,6 +5609,24 @@
     },
     {
       "album": {
+        "name": "Missing the subway",
+        "url": "https://open.spotify.com/album/5Z2WvyzIVMAYhpXDcQysaU"
+      },
+      "artists": [
+        {
+          "name": "Orca",
+          "url": "https://open.spotify.com/artist/3c2nSvBJwDuvmxFBKlc854"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202278,
+      "name": "Missing the subway",
+      "url": "https://open.spotify.com/track/2YLyRWt01Ap3r4qu1EAS2f"
+    },
+    {
+      "album": {
         "name": "Missing You",
         "url": "https://open.spotify.com/album/2jJlynVhghoeXJXjfbEXyg"
       },
@@ -6262,7 +6280,7 @@
       ],
       "date_added": "2026-03-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 155897,
       "name": "Personal Attack",
       "url": "https://open.spotify.com/track/5d5YR87TA2KNR5MR6A0LIQ"

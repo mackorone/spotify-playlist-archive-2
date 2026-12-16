@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 199463,
+  "num_followers": 199468,
   "original_name": "This Is Louis Armstrong",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax3gAAAAAAAizm42MsQHcVfnB8D6bOfa",
+  "snapshot_id": "ax8xgAAAAACGQuh52BcTphZU9oWdfbag",
   "tracks": [
     {
       "added_at": null,
@@ -383,8 +383,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "On Her Majesty's Secret Service (Original Motion Picture Soundtrack / Expanded Edition)",
-        "url": "https://open.spotify.com/album/4BVd2gkQNWj30YN5P3r8Av"
+        "name": "Volume 1: Rhythm Saved The World (1935-1936)",
+        "url": "https://open.spotify.com/album/2ce0x6CSfBLGz5QIOYKlc4"
       },
       "artists": [
         {
@@ -392,9 +392,9 @@
           "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
         }
       ],
-      "duration_ms": 195560,
-      "name": "We Have All The Time In The World - Remastered 2003",
-      "url": "https://open.spotify.com/track/0OAnoLrIVxpdne3mkVLrwr"
+      "duration_ms": 164066,
+      "name": "Thanks A Million - Single Version",
+      "url": "https://open.spotify.com/track/5YC4L8ovbwq4iwzk3Ng0hm"
     },
     {
       "added_at": null,
@@ -439,8 +439,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Volume 1: Rhythm Saved The World (1935-1936)",
-        "url": "https://open.spotify.com/album/2ce0x6CSfBLGz5QIOYKlc4"
+        "name": "On Her Majesty's Secret Service (Original Motion Picture Soundtrack / Expanded Edition)",
+        "url": "https://open.spotify.com/album/4BVd2gkQNWj30YN5P3r8Av"
       },
       "artists": [
         {
@@ -448,9 +448,9 @@
           "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
         }
       ],
-      "duration_ms": 164066,
-      "name": "Thanks A Million - Single Version",
-      "url": "https://open.spotify.com/track/5YC4L8ovbwq4iwzk3Ng0hm"
+      "duration_ms": 195560,
+      "name": "We Have All The Time In The World - Remastered 2003",
+      "url": "https://open.spotify.com/track/0OAnoLrIVxpdne3mkVLrwr"
     },
     {
       "added_at": null,
@@ -875,26 +875,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Great Reunion",
-        "url": "https://open.spotify.com/album/6wzvXoJA93qyTqjf4Ebeoz"
-      },
-      "artists": [
-        {
-          "name": "Louis Armstrong",
-          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
-        },
-        {
-          "name": "Duke Ellington",
-          "url": "https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A"
-        }
-      ],
-      "duration_ms": 297640,
-      "name": "Solitude",
-      "url": "https://open.spotify.com/track/3dtBmo7lvR8FVeWybUX7su"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Work From Home with Louis Armstrong",
         "url": "https://open.spotify.com/album/3U8WS8pUUXfuoqFpnTmATq"
       },
@@ -911,6 +891,26 @@
       "duration_ms": 194133,
       "name": "When It's Sleepy Time Down South - Alternative Lyric Version",
       "url": "https://open.spotify.com/track/13u468o9iYKzEqMwf52uUQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Great Reunion",
+        "url": "https://open.spotify.com/album/6wzvXoJA93qyTqjf4Ebeoz"
+      },
+      "artists": [
+        {
+          "name": "Louis Armstrong",
+          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        },
+        {
+          "name": "Duke Ellington",
+          "url": "https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A"
+        }
+      ],
+      "duration_ms": 297640,
+      "name": "Solitude",
+      "url": "https://open.spotify.com/track/3dtBmo7lvR8FVeWybUX7su"
     },
     {
       "added_at": null,

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZDMxPJhrYOE.md) - [plain]
 
 > De stærkeste nye sange fra de seneste par måneder\. Så er du opdateret! Tobias Rahim på forsiden
 
-[Spotify](https://open.spotify.com/user/spotify) - 105,409 likes - 80 songs - 4 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 105,408 likes - 80 songs - 4 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZDMxPJhrYOE.md) - [plain]
 | 79 | [He Likes Boys](https://open.spotify.com/track/5FvbcPcVuIp7kmQV7qTpTo) | [Chloe Qisha](https://open.spotify.com/artist/1WNmfSqydnt1FDJKg3l6lw) | [Fantasize](https://open.spotify.com/album/4iimDF0uw3Y6oS1BDpKggD) | 3:34 |
 | 80 | [Lad Det Brænde](https://open.spotify.com/track/4tCRLYfh6l9ZO8uW0LWwy8) | [MAS](https://open.spotify.com/artist/3Tg0bQKDqc4ONwmKywDq72) | [Lad Det Brænde](https://open.spotify.com/album/2uLAGT444QyqYy2TNsiYvE) | 2:30 |
 
-Snapshot ID: `AAAAAD83eGePHbQX7F1CiqTOFNBZL3Vn`
+Snapshot ID: `AAAAANjjzNllAkYPSji1wp1tQVuZPZe8`

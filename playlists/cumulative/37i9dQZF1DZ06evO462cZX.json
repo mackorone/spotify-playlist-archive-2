@@ -943,6 +943,32 @@
     },
     {
       "album": {
+        "name": "Hands Up (Deorro & Dave Mak Hard Remix)",
+        "url": "https://open.spotify.com/album/0DPuaLpBB1YgNID3NudibS"
+      },
+      "artists": [
+        {
+          "name": "Deorro",
+          "url": "https://open.spotify.com/artist/6VD4UEUPvtsemqD3mmTqCR"
+        },
+        {
+          "name": "Dave Mak",
+          "url": "https://open.spotify.com/artist/3L17EqHYfIfGDdsf9vc05U"
+        },
+        {
+          "name": "Nico La Nova",
+          "url": "https://open.spotify.com/artist/0lTU6uFgbYZ37bZDNy0pbK"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125466,
+      "name": "Hands Up - Deorro & Dave Mak Hard Remix",
+      "url": "https://open.spotify.com/track/1fS7PVx6GVd20vub4RhGVZ"
+    },
+    {
+      "album": {
         "name": "Hija de Su",
         "url": "https://open.spotify.com/album/5gzoFIcBf6wguzBK1z7wfl"
       },
@@ -1712,7 +1738,7 @@
       ],
       "date_added": "2024-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 206228,
       "name": "Rise and Shine",
       "url": "https://open.spotify.com/track/7siCapq5ZwC8UkLeIGvxbc"

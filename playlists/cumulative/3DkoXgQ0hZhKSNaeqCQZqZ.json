@@ -6013,6 +6013,24 @@
     },
     {
       "album": {
+        "name": "KATNIP",
+        "url": "https://open.spotify.com/album/13giDOtZFdSpa1Y3egXPWn"
+      },
+      "artists": [
+        {
+          "name": "Kiosrel",
+          "url": "https://open.spotify.com/artist/1tla3JdQBlNg58GAAF59K0"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180841,
+      "name": "KATNIP",
+      "url": "https://open.spotify.com/track/3rOUry9wvlrVbs8DrktT2t"
+    },
+    {
+      "album": {
         "name": "Raised by Aliens",
         "url": "https://open.spotify.com/album/1mTM51rvOXPen3pVzekCf3"
       },

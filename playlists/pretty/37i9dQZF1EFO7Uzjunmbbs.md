@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFO7Uzjunmbbs.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/21JhxcGHq3awKEjLrsnRD8">Emily Weisband</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,093 likes - 219 songs - 12 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,094 likes - 219 songs - 12 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -126,8 +126,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFO7Uzjunmbbs.md) - [plain]
 | 116 | [He Did It](https://open.spotify.com/track/0hylElUN1yBarrV6GPhxdP) | [Evvie McKinney](https://open.spotify.com/artist/7G7JWOsGhDMily2HtfzcIZ) | [Love, Evvie McKinney](https://open.spotify.com/album/19TJHZlE3D6OZ6lNSYGMQb) | 2:54 |
 | 117 | [Done It By Now](https://open.spotify.com/track/4G6uUGW2M8pKgSSlAMp8iS) | [Restless Road](https://open.spotify.com/artist/5XLWHp9tjK7PWm7SMcvo2q) | [Done It By Now](https://open.spotify.com/album/5sPOAtvoraeS9ak1oVVgdi) | 3:24 |
 | 118 | [Tell You Enough](https://open.spotify.com/track/3ZpOfxlomk5LipI7GvETCT) | [Jessie James Decker](https://open.spotify.com/artist/0GzIauSfKRc5BlNXpTWAGz) | [The Woman I've Become](https://open.spotify.com/album/1BWUybJrDIFyZmrMbZHkyu) | 3:07 |
-| 119 | [New Salt](https://open.spotify.com/track/0G5f1pg9GN5FloOuiKx50b) | [Emily Weisband](https://open.spotify.com/artist/1am9EW2QubqpkCbg29vu5n) | [New Salt](https://open.spotify.com/album/0vbqMLbvqvuBg3LfHltak2) | 3:30 |
-| 120 | [Out of This Car](https://open.spotify.com/track/7BnOc1s24pCVsCKxJFLIFq) | [Emily Weisband](https://open.spotify.com/artist/1am9EW2QubqpkCbg29vu5n) | [Out of This Car](https://open.spotify.com/album/5sIovGQp1OlZ7oHjBqP3aM) | 2:59 |
+| 119 | [Out of This Car](https://open.spotify.com/track/7BnOc1s24pCVsCKxJFLIFq) | [Emily Weisband](https://open.spotify.com/artist/1am9EW2QubqpkCbg29vu5n) | [Out of This Car](https://open.spotify.com/album/5sIovGQp1OlZ7oHjBqP3aM) | 2:59 |
+| 120 | [New Salt](https://open.spotify.com/track/0G5f1pg9GN5FloOuiKx50b) | [Emily Weisband](https://open.spotify.com/artist/1am9EW2QubqpkCbg29vu5n) | [New Salt](https://open.spotify.com/album/0vbqMLbvqvuBg3LfHltak2) | 3:30 |
 | 121 | [End Like This](https://open.spotify.com/track/2XQ9qspv08LdIeEONum55C) | [Lily Rose](https://open.spotify.com/artist/3lkwNhvm2fbh4q8CIe47n3) | [I Know What I Want](https://open.spotify.com/album/1Wvf60FOFXg3rFqtYX1r6C) | 2:53 |
 | 122 | [Grow Young With You](https://open.spotify.com/track/40BMOboIh9QMSRQfiagS3w) | [Jessie James Decker](https://open.spotify.com/artist/0GzIauSfKRc5BlNXpTWAGz) | [Grow Young With You](https://open.spotify.com/album/6JJRmHFa9NvHxa6vm6NU93) | 3:08 |
 | 123 | [Iconic](https://open.spotify.com/track/4ITfuldRlsdWBZWzZ8nykt) | [Rachael Fahim](https://open.spotify.com/artist/0l7PmxcaTok6bxl67BX6XT) | [Iconic](https://open.spotify.com/album/1IZ1XLQY0PfS7ZaxC1XSsT) | 2:35 |
@@ -181,8 +181,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFO7Uzjunmbbs.md) - [plain]
 | 171 | [That's Why \(You Love Me\)](https://open.spotify.com/track/6X92IuYTb2HX56BvpKn1xj) | [Danielle Bradbery](https://open.spotify.com/artist/5iqStkZi6QmG8sgQZQrfGN) | [Danielle](https://open.spotify.com/album/5FVRKekEp0D2cUH0hK59zV) | 2:38 |
 | 172 | [Crashlanded](https://open.spotify.com/track/4RbWBrPEvvC1KiAXVdfRG9) | [Madeline Edwards](https://open.spotify.com/artist/3eJCIS7ytlYvT3pgReuWWa) | [Crashlanded](https://open.spotify.com/album/0x2OmXAe36pO4S5Ygiurk4) | 3:07 |
 | 173 | [Not Believe](https://open.spotify.com/track/70APqtXv1yAVqhsdbX6Vdc) | [Ross Copperman](https://open.spotify.com/artist/5nHR37FDSU4I0QQta0AZ1C) | [Not Believe](https://open.spotify.com/album/0LIqUSWvwfA4Vw2t7Qe6QO) | 3:25 |
-| 174 | [Strange Times](https://open.spotify.com/track/7kOD9GBPbRmKBC9ulD7dp3) | [Macy Martin](https://open.spotify.com/artist/3jtrkW7BFCTcFA6HXPv0O9) | [Strange Times](https://open.spotify.com/album/67w9yTbAFGNRHjmH4vju7v) | 3:16 |
-| 175 | [TOUGH ACT TO FOLLOW](https://open.spotify.com/track/6UNYxJ3tYP0NOghZCAiKuB) | [Lily Rose](https://open.spotify.com/artist/3lkwNhvm2fbh4q8CIe47n3) | [TOUGH ACT TO FOLLOW](https://open.spotify.com/album/6sEddEBgaoufGwSBTRGD4i) | 3:16 |
+| 174 | [TOUGH ACT TO FOLLOW](https://open.spotify.com/track/6UNYxJ3tYP0NOghZCAiKuB) | [Lily Rose](https://open.spotify.com/artist/3lkwNhvm2fbh4q8CIe47n3) | [TOUGH ACT TO FOLLOW](https://open.spotify.com/album/6sEddEBgaoufGwSBTRGD4i) | 3:16 |
+| 175 | [Strange Times](https://open.spotify.com/track/7kOD9GBPbRmKBC9ulD7dp3) | [Macy Martin](https://open.spotify.com/artist/3jtrkW7BFCTcFA6HXPv0O9) | [Strange Times](https://open.spotify.com/album/67w9yTbAFGNRHjmH4vju7v) | 3:16 |
 | 176 | [Get Your Hopes Up](https://open.spotify.com/track/0v6hfuz02fAwjXs8afteqQ) | [Sugarland](https://open.spotify.com/artist/0hYxQe3AK5jBPCr5MumLHD) | [There Goes The Neighborhood](https://open.spotify.com/album/6ORGhksRXVC73wovtSdx4O) | 3:20 |
 | 177 | [Trust You \- with Emily Weisband](https://open.spotify.com/track/5nApMDFzAX1yg8rKCmTjfq) | [Ross Copperman](https://open.spotify.com/artist/5nHR37FDSU4I0QQta0AZ1C), [Emily Weisband](https://open.spotify.com/artist/1am9EW2QubqpkCbg29vu5n) | [Trust You \(with Emily Weisband\)](https://open.spotify.com/album/2QLlIALXN4iTQP9ecqRhcy) | 2:42 |
 | 178 | [Scars to Prove It](https://open.spotify.com/track/5afIFNtGZ9fRl1ZnWblazo) | [Thomason](https://open.spotify.com/artist/73fNf3ENJ2EA0UbJhmSaDV) | [Livin' Left to Do](https://open.spotify.com/album/6yMiR9tsCtAhOlnZ3ELpNU) | 3:00 |
@@ -202,9 +202,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFO7Uzjunmbbs.md) - [plain]
 | 192 | [When It Does](https://open.spotify.com/track/1NrwlrgbnfktQh1PgFPAtT) | [Edwin McCain](https://open.spotify.com/artist/0L6Gwm0JDrgIQJfjarWSUR) | [Lucky](https://open.spotify.com/album/4SGrVDWSlMWaMxvxI97AhP) | 2:54 |
 | 193 | [Loved](https://open.spotify.com/track/40ZUHESzoQNzcyNJurwTzQ) | [Emily Weisband](https://open.spotify.com/artist/1am9EW2QubqpkCbg29vu5n) | [I Call It Being Human](https://open.spotify.com/album/3FVWw3nnNmvi2XCjKERKMN) | 3:32 |
 | 194 | [Medicine](https://open.spotify.com/track/3Nwe0XkIDBieb5kduMJbRn) | [Yo! & The Electric](https://open.spotify.com/artist/0CwrsohUqP5LgjlOHaMEVP) | [Sparticus](https://open.spotify.com/album/7AJ1SNnTOdLGdn8cMbXMeA) | 5:54 |
-| 195 | [Love Someone](https://open.spotify.com/track/4cKLbe0RxfMFsi3EzCU03X) | [Kaysha](https://open.spotify.com/artist/2DBaDAcrh5sf17yR1qbnsy) | [I'm Ready](https://open.spotify.com/album/7JKnJRhigNYvS1VIxiIf40) | 4:56 |
-| 196 | [Hard to Get](https://open.spotify.com/track/0NgdFOmr56bRwXxt5dJSTk) | [Runaway Angel](https://open.spotify.com/artist/7uBdWuUee67V5BFxF4jwFw) | [Zero](https://open.spotify.com/album/6m33gNlty6hNuXGs0XqoNe) | 2:47 |
-| 197 | [Something in the Whiskey](https://open.spotify.com/track/7Gpc8w0bmSF1jUbzR9EId5) | [Thomason](https://open.spotify.com/artist/73fNf3ENJ2EA0UbJhmSaDV) | [Something in the Whiskey](https://open.spotify.com/album/6wZ1EOtgaljKpjLP29PuRf) | 2:42 |
+| 195 | [Something in the Whiskey](https://open.spotify.com/track/7Gpc8w0bmSF1jUbzR9EId5) | [Thomason](https://open.spotify.com/artist/73fNf3ENJ2EA0UbJhmSaDV) | [Something in the Whiskey](https://open.spotify.com/album/6wZ1EOtgaljKpjLP29PuRf) | 2:42 |
+| 196 | [Love Someone](https://open.spotify.com/track/4cKLbe0RxfMFsi3EzCU03X) | [Kaysha](https://open.spotify.com/artist/2DBaDAcrh5sf17yR1qbnsy) | [I'm Ready](https://open.spotify.com/album/7JKnJRhigNYvS1VIxiIf40) | 4:56 |
+| 197 | [Hard to Get](https://open.spotify.com/track/0NgdFOmr56bRwXxt5dJSTk) | [Runaway Angel](https://open.spotify.com/artist/7uBdWuUee67V5BFxF4jwFw) | [Zero](https://open.spotify.com/album/6m33gNlty6hNuXGs0XqoNe) | 2:47 |
 | 198 | [Scares Me More](https://open.spotify.com/track/4l8Xiv0TMpmNRMwNXcHjfa) | [Patrick Murphy](https://open.spotify.com/artist/2GV1qOwwdkJFVbDL4u6rlh) | [Half The Story](https://open.spotify.com/album/7tRgVDhL6xVKvyyYvORp8O) | 3:37 |
 | 199 | [Lately](https://open.spotify.com/track/5k54dKjmXxwsNeZMMlhEAJ) | [Conscious Tone](https://open.spotify.com/artist/6DQg5pGAhuLIIVrPRPLoNO) | [Thoughts](https://open.spotify.com/album/5CMCpSbvDTesUjn80fvVFD) | 2:38 |
 | 200 | [Living Proof](https://open.spotify.com/track/2CDg1Tmj5qsdvA7tJzORkm) | [Kristen Merlin](https://open.spotify.com/artist/4erQOBtz2mUtLXtcsRcvjy) | [Humans Being](https://open.spotify.com/album/7F4O0JUyAoPDuFS94YBPAo) | 3:34 |
@@ -228,4 +228,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFO7Uzjunmbbs.md) - [plain]
 | 218 | [Stay](https://open.spotify.com/track/7AYev376NUrJ1JaxmfhKyM) | [Andenix](https://open.spotify.com/artist/1vxk9sFXF2O4fUymcUUllP), [Josh Knox](https://open.spotify.com/artist/7ynWG75kdenNhClpJwwx4M) | [Stay](https://open.spotify.com/album/2tXewxcwpzvvZw7prXByPS) | 4:07 |
 | 219 | [Heartache](https://open.spotify.com/track/1ANoywqSXzofnUGE2ZXENq) | [Lil JJ Reynolds](https://open.spotify.com/artist/6tOlcdCH7l4MwVW8EyHBDC) | [Heartache](https://open.spotify.com/album/0R8XSYdAgRsBc5saCdVQUl) | 3:12 |
 
-Snapshot ID: `AckX0gAAAABMqRvBpfUwPYkMjODbLIEj`
+Snapshot ID: `AckbzgAAAACGJKWgjOPHcp0aT1UfkWKR`

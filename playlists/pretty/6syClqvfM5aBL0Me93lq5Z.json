@@ -6,7 +6,7 @@
     "name": "Zero625",
     "url": "https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm"
   },
-  "snapshot_id": "AAAATDomL5f7lZRp2NvOzkeLYzAZN8D3",
+  "snapshot_id": "AAAATVEIG2WYdfGML7ZSCwmMJ4hyO9L0",
   "tracks": [
     {
       "added_at": "2023-03-21 04:49:43",
@@ -1207,6 +1207,22 @@
       "duration_ms": 221280,
       "name": "Scooby",
       "url": "https://open.spotify.com/track/7FgzUrj1BpgYc4cQrmxoBC"
+    },
+    {
+      "added_at": "2026-12-16 08:39:13",
+      "album": {
+        "name": "God King Google",
+        "url": "https://open.spotify.com/album/4QDRB2CWlFSth8TRGxRoMs"
+      },
+      "artists": [
+        {
+          "name": "Rain McMey",
+          "url": "https://open.spotify.com/artist/2R6pdnNMUXqLyw3pFZ4LRe"
+        }
+      ],
+      "duration_ms": 180606,
+      "name": "God King Google",
+      "url": "https://open.spotify.com/track/75Ai1lF2wr762XNR1Euimz"
     }
   ],
   "unique_name": "Politik",

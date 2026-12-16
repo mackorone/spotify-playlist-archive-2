@@ -4,7 +4,7 @@
 
 > just trying our best 📸 Sasha Cee
 
-2,966 songs - 6 day 5 hr 43 min
+2,967 songs - 6 day 5 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -103,7 +103,7 @@
 | [All I Ever Asked](https://open.spotify.com/track/2F9DCIJ7ZXHhNkiIlIIOkw) | [Rachel Chinouriri](https://open.spotify.com/artist/4wrzxtBZw20ufDstKyTnnP) | [All I Ever Asked](https://open.spotify.com/album/2FuT85CBZhzZ8dndFdtwXn) | 3:35 | 2022-03-11 | 2025-08-01 |
 | [All I Ever Asked \(with sombr\)](https://open.spotify.com/track/3h1SACNX5U6CytntiBHEZn) | [Rachel Chinouriri](https://open.spotify.com/artist/4wrzxtBZw20ufDstKyTnnP), [sombr](https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S) | [All I Ever Asked \(with sombr\)](https://open.spotify.com/album/5QJmeE6V1Rs9CdYvt7II8x) | 3:37 | 2025-02-07 | 2025-03-15 |
 | [ALL I WANT IS YOU](https://open.spotify.com/track/77Fi5t6oOR6mdAHD2WA08Z) | [The Kid LAROI](https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J) | [ALL I WANT IS YOU](https://open.spotify.com/album/1ZZTPaYWIlSf2fto9DSsSl) | 2:15 | 2025-06-06 | 2025-06-21 |
-| [All I'm Thinking About](https://open.spotify.com/track/6ZWHDNIoroLVwZtzKqKecV) | [Jem Cassar\-Daley](https://open.spotify.com/artist/589TqkGa2orXeVV4EK653j) | [All I'm Thinking About](https://open.spotify.com/album/0GDtriJLRRqlcWSu6BUgpz) | 3:30 | 2026-07-24 |  |
+| [All I'm Thinking About](https://open.spotify.com/track/6ZWHDNIoroLVwZtzKqKecV) | [Jem Cassar\-Daley](https://open.spotify.com/artist/589TqkGa2orXeVV4EK653j) | [All I'm Thinking About](https://open.spotify.com/album/0GDtriJLRRqlcWSu6BUgpz) | 3:30 | 2026-07-24 | 2026-12-16 |
 | [all in](https://open.spotify.com/track/5opwNmeshg0vKQubNjYxzL) | [Harvey Brittain](https://open.spotify.com/artist/2xrhDfConcV9D7c1tUqueP), [salem ilese](https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT) | [all in](https://open.spotify.com/album/1nH0Jv90Q136kKjiNxDgu8) | 2:26 | 2025-09-05 | 2025-11-08 |
 | [All In \(feat\. Georgia Ku & JRM\)](https://open.spotify.com/track/0mYafDBrC2cpMah8sxTybJ) | [Bearson](https://open.spotify.com/artist/3SPEPveuGIJZQPCHmNg4wg), [Georgia Ku](https://open.spotify.com/artist/5mYakBbBzPMQTfkVMIgiDM), [JRM](https://open.spotify.com/artist/4EnVza8C7nWRg6dMdnIL0U) | [All In \(feat\. Georgia Ku & JRM\)](https://open.spotify.com/album/00ew8QkkWRD4RZTTenerjW) | 2:59 | 2020-02-19 | 2020-03-20 |
 | [All My Exes' Moms](https://open.spotify.com/track/3ikuDKc66w7CH9hRgc2KfX) | [Brooke Alexx](https://open.spotify.com/artist/76OGIUhWyFyKOvhRuueDa7) | [All My Exes' Moms](https://open.spotify.com/album/7D78EyeNCsv7f8fAlYLrvx) | 2:05 | 2022-09-02 | 2024-03-23 |
@@ -2849,6 +2849,7 @@
 | [What Are You Waiting For](https://open.spotify.com/track/54zcjcLY7yDAOdViuHcrhQ) | [d4vd](https://open.spotify.com/artist/5y8tKLUfMvliMe8IKamR32) | [What Are You Waiting For](https://open.spotify.com/album/4qp5j55H9mKYb6HqNXtfXm) | 2:24 | 2025-03-28 | 2025-06-21 |
 | [What Everybody Wants](https://open.spotify.com/track/6xkghIDZwnZtTfpjEqccrr) | [Chelsea Cutler](https://open.spotify.com/artist/5JMLG56F1X5mFmWNmS0iAp) | [When I Close My Eyes \(Deluxe\)](https://open.spotify.com/album/6M3X8VGDuFXvqoj1mLS0eV) | 2:30 | 2022-03-04 | 2022-03-26 |
 | [What Happened to Forever?](https://open.spotify.com/track/6ICGj9koDOkKXNda8lEpMH) | [Luke Alvin](https://open.spotify.com/artist/484n5top8RJk6NL3mGasDc) | [What Happened to Forever?](https://open.spotify.com/album/60xOgVSjEdjBG4rfZllE03) | 2:31 | 2022-09-09 | 2022-09-26 |
+| [What Happened to Love](https://open.spotify.com/track/5DHe3wk4ojJTmQWP5V1rhX) | [Kaleb Cohen](https://open.spotify.com/artist/0OBwcfakkopHjezAQGbgl8) | [What Happened to Love](https://open.spotify.com/album/3q27YlRlD2usc43fmAwZCT) | 3:07 | 2026-12-15 |  |
 | [What Happens Now?](https://open.spotify.com/track/4cQ8Os8Gf1GgAkzoFQg8Az) | [Dasha](https://open.spotify.com/artist/7Ez6lTtSMjMf2YSYpukP1I) | [What Happens Now?](https://open.spotify.com/album/40HsqPqeSR9Xe3IyAJWr6e) | 2:33 | 2024-04-05 | 2024-07-09 |
 | [What I Want](https://open.spotify.com/track/7uvxkcv7FWVh4wE91I8Bi2) | [MUNA](https://open.spotify.com/artist/6xdRb2GypJ7DqnWAI2mHGn) | [MUNA](https://open.spotify.com/album/4ndTvTrNwgUfRw4g1R2B4l) | 4:03 | 2022-06-24 | 2023-04-23 |
 | [What If I Love You](https://open.spotify.com/track/4i4WsUvJEgB4V6AyONAJe8) | [Gatlin](https://open.spotify.com/artist/1KGcdM5KxCVydaHe29QAj9) | [What If I Love You](https://open.spotify.com/album/71cvc2lqbA7DL44y45Cf9s) | 2:38 | 2023-12-08 | 2025-01-25 |

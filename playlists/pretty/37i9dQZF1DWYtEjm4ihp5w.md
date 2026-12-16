@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYtEjm4ihp5w.md) - [plain]
 
 > Cover: Shaw
 
-[Spotify](https://open.spotify.com/user/spotify) - 451,734 likes - 50 songs - 2 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 451,754 likes - 50 songs - 2 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,26 +15,26 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYtEjm4ihp5w.md) - [plain]
 | 5 | [Khlini Nassi](https://open.spotify.com/track/1hrxlhiRJgit7GjWqvSoK9) | [7ari](https://open.spotify.com/artist/292jMVlKq180yzi8WRaVU6) | [Khlini Nassi](https://open.spotify.com/album/3dq100F3s1gFL4kDGq0MBo) | 3:09 |
 | 6 | [Sabor](https://open.spotify.com/track/6ao9bWBTMbQbQ5LYcZs8Fh) | [Gustavo 51](https://open.spotify.com/artist/2rHNFU9YnHNRjqpcT6VxPY), [ElGrandeToto](https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx) | [Sabor](https://open.spotify.com/album/3alWcWRQJzK8fpodvbPMQU) | 3:48 |
 | 7 | [CARAPACE](https://open.spotify.com/track/5Xy0qqP85xyAD7epPutFDo) | [Shaw](https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1) | [CARAPACE](https://open.spotify.com/album/3jPN88bqcOFS8Mx7OzgxVX) | 2:49 |
-| 8 | [Chemkara](https://open.spotify.com/track/6ogFiUOgCO5Td1WiYDPTNs) | [Bo9al](https://open.spotify.com/artist/0DF2Pcrc3dY80zqbmgKHCF) | [Paranormal](https://open.spotify.com/album/3w6eeGeDIxMGrTGqwpLtxU) | 2:55 |
-| 9 | [PARANOÏAQUE](https://open.spotify.com/track/1UIxNpRP57J00xb8IQ6RyY) | [Shaw](https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1), [Inkonnu](https://open.spotify.com/artist/7ggM69yllqpMykcU8Tror4) | [PARANOÏAQUE](https://open.spotify.com/album/3xfSHo9LFtLKJDqT2XWDtq) | 3:19 |
+| 8 | [Tou7chtk II](https://open.spotify.com/track/700E7jrNHdviOf3hueC7cp) | [Aujiss](https://open.spotify.com/artist/3EmUIvtqE5NxhLi9LowaFt) | [Pierrot](https://open.spotify.com/album/7yx2hYUuxrdWMQOJeqFynA) | 2:31 |
+| 9 | [Chemkara](https://open.spotify.com/track/6ogFiUOgCO5Td1WiYDPTNs) | [Bo9al](https://open.spotify.com/artist/0DF2Pcrc3dY80zqbmgKHCF) | [Paranormal](https://open.spotify.com/album/3w6eeGeDIxMGrTGqwpLtxU) | 2:55 |
 | 10 | [Chkoun M3aya](https://open.spotify.com/track/1izsSnCtljIREILbHdPS8H) | [Yvzid](https://open.spotify.com/artist/1hiAzHtDperYB5FhcWzJsW) | [Chkoun M3aya](https://open.spotify.com/album/2PygRKscoQ5GHYGEt3Ppwz) | 2:42 |
-| 11 | [La3ib Olympi](https://open.spotify.com/track/3MOt43yACL2Xq9cHfRQn0v) | [ONZY](https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD), [Figoshin](https://open.spotify.com/artist/7vg7wkmGzMEM7p2ZkMPHJS) | [Salon Oscar](https://open.spotify.com/album/6IEu9Dws6OI8HseNtQezQI) | 3:25 |
-| 12 | [Couci Couca](https://open.spotify.com/track/0xzlFAGrJHRYDrpk7x8dWe) | [Draganov](https://open.spotify.com/artist/2g8Pu5gVtDpkYGsP3RLepJ), [TIF](https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH) | [UFUL](https://open.spotify.com/album/5awnUcwNt3LJln1uyKyxy3) | 3:05 |
-| 13 | [PRINCES DE LA VILLE](https://open.spotify.com/track/04oqFPC9D6wBX00Mm2ozR4) | [Tchubi](https://open.spotify.com/artist/4ouJcIm4Q12DGd0FpPSXO1), [Hoba Hoba Spirit](https://open.spotify.com/artist/2aZPgvcYQD2z4NIoO8x8Gi) | [A MAN WITH A GUN](https://open.spotify.com/album/1fPQXsgkWCQIvcLMgOeztV) | 3:37 |
-| 14 | [Tou7chtk II](https://open.spotify.com/track/700E7jrNHdviOf3hueC7cp) | [Aujiss](https://open.spotify.com/artist/3EmUIvtqE5NxhLi9LowaFt) | [Pierrot](https://open.spotify.com/album/7yx2hYUuxrdWMQOJeqFynA) | 2:31 |
-| 15 | [KILOWAT](https://open.spotify.com/track/5m5HDOt6RIKVsBGAm2uyN0) | [Stormy](https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh) | [DESPERADO](https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo) | 2:44 |
-| 16 | [AGOGO](https://open.spotify.com/track/3JoLDRWBBqGpGgOurrya6q) | [7ari](https://open.spotify.com/artist/292jMVlKq180yzi8WRaVU6) | [AGOGO](https://open.spotify.com/album/6pI6IwMoJ22KvSHLJ1Qwzl) | 3:07 |
-| 17 | [Gen Z Girl](https://open.spotify.com/track/5RHMJ0D3NdDZJbyyzk2VyK) | [ONZY](https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD) | [Gen Z Girl](https://open.spotify.com/album/3p0Yk1rIxm1GakEmcqAOgA) | 3:22 |
-| 18 | [LONDON](https://open.spotify.com/track/09BRjwpXc3um3eNdkhcKyE) | [ISSAM](https://open.spotify.com/artist/37lslcg6zP6eAQAONiYvWN) | [LONDON](https://open.spotify.com/album/1wimGChdlbkWCuDuqXor5h) | 2:10 |
-| 19 | [Zone De Confort](https://open.spotify.com/track/37yXgJjCGtxlgdUUja8oZH) | [Figoshin](https://open.spotify.com/artist/7vg7wkmGzMEM7p2ZkMPHJS) | [Zone De Confort](https://open.spotify.com/album/0g9VI7L7jbsDc80OG822us) | 3:04 |
-| 20 | [9OWA](https://open.spotify.com/track/3vWP59HuuZOgpsd834VKbt) | [Najm](https://open.spotify.com/artist/06zZhrjGip0peNfom4XCYI) | [THUGCLUB x 9OWA](https://open.spotify.com/album/4lDnrD66KUn4cURbXktMgc) | 2:35 |
-| 21 | [Ched Liman](https://open.spotify.com/track/2EbhfcrvhCr5A8imrLCnji) | [Demon324](https://open.spotify.com/artist/4wbeaTvUNEa4WUdiF9iWom), [LFERDA](https://open.spotify.com/artist/0bmKQDkU4J3gUykZS8tb6v) | [Codes](https://open.spotify.com/album/7dtAAZlKpY4hLzCkjN7kzH) | 2:45 |
+| 11 | [PARANOÏAQUE](https://open.spotify.com/track/1UIxNpRP57J00xb8IQ6RyY) | [Shaw](https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1), [Inkonnu](https://open.spotify.com/artist/7ggM69yllqpMykcU8Tror4) | [PARANOÏAQUE](https://open.spotify.com/album/3xfSHo9LFtLKJDqT2XWDtq) | 3:19 |
+| 12 | [La3ib Olympi](https://open.spotify.com/track/3MOt43yACL2Xq9cHfRQn0v) | [ONZY](https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD), [Figoshin](https://open.spotify.com/artist/7vg7wkmGzMEM7p2ZkMPHJS) | [Salon Oscar](https://open.spotify.com/album/6IEu9Dws6OI8HseNtQezQI) | 3:25 |
+| 13 | [Couci Couca](https://open.spotify.com/track/0xzlFAGrJHRYDrpk7x8dWe) | [Draganov](https://open.spotify.com/artist/2g8Pu5gVtDpkYGsP3RLepJ), [TIF](https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH) | [UFUL](https://open.spotify.com/album/5awnUcwNt3LJln1uyKyxy3) | 3:05 |
+| 14 | [PRINCES DE LA VILLE](https://open.spotify.com/track/04oqFPC9D6wBX00Mm2ozR4) | [Tchubi](https://open.spotify.com/artist/4ouJcIm4Q12DGd0FpPSXO1), [Hoba Hoba Spirit](https://open.spotify.com/artist/2aZPgvcYQD2z4NIoO8x8Gi) | [A MAN WITH A GUN](https://open.spotify.com/album/1fPQXsgkWCQIvcLMgOeztV) | 3:37 |
+| 15 | [Revenge.](https://open.spotify.com/track/3r9oV83QBGdKv6MOzAy9Ac) | [PLYLIST](https://open.spotify.com/artist/3s2IJ6our3HssoUtzDd4QW) | [Revenge.](https://open.spotify.com/album/3vI7TbbZ9RYTOD123k0wNu) | 2:22 |
+| 16 | [KILOWAT](https://open.spotify.com/track/5m5HDOt6RIKVsBGAm2uyN0) | [Stormy](https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh) | [DESPERADO](https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo) | 2:44 |
+| 17 | [AGOGO](https://open.spotify.com/track/3JoLDRWBBqGpGgOurrya6q) | [7ari](https://open.spotify.com/artist/292jMVlKq180yzi8WRaVU6) | [AGOGO](https://open.spotify.com/album/6pI6IwMoJ22KvSHLJ1Qwzl) | 3:07 |
+| 18 | [Ched Liman](https://open.spotify.com/track/2EbhfcrvhCr5A8imrLCnji) | [Demon324](https://open.spotify.com/artist/4wbeaTvUNEa4WUdiF9iWom), [LFERDA](https://open.spotify.com/artist/0bmKQDkU4J3gUykZS8tb6v) | [Codes](https://open.spotify.com/album/7dtAAZlKpY4hLzCkjN7kzH) | 2:45 |
+| 19 | [LONDON](https://open.spotify.com/track/09BRjwpXc3um3eNdkhcKyE) | [ISSAM](https://open.spotify.com/artist/37lslcg6zP6eAQAONiYvWN) | [LONDON](https://open.spotify.com/album/1wimGChdlbkWCuDuqXor5h) | 2:10 |
+| 20 | [Zone De Confort](https://open.spotify.com/track/37yXgJjCGtxlgdUUja8oZH) | [Figoshin](https://open.spotify.com/artist/7vg7wkmGzMEM7p2ZkMPHJS) | [Zone De Confort](https://open.spotify.com/album/0g9VI7L7jbsDc80OG822us) | 3:04 |
+| 21 | [9OWA](https://open.spotify.com/track/3vWP59HuuZOgpsd834VKbt) | [Najm](https://open.spotify.com/artist/06zZhrjGip0peNfom4XCYI) | [THUGCLUB x 9OWA](https://open.spotify.com/album/4lDnrD66KUn4cURbXktMgc) | 2:35 |
 | 22 | [shetana](https://open.spotify.com/track/0kW1NmONG0dtHGHxrkPHgo) | [Valerieblud](https://open.spotify.com/artist/2sAr8PmoTckWWSYzAEf5nX) | [hated gummo](https://open.spotify.com/album/4ygfhl1detXw7Qsrcssh6Q) | 2:51 |
 | 23 | [CESAR](https://open.spotify.com/track/4Re910e8EhQCrvUW7Yp9IC) | [Abduh](https://open.spotify.com/artist/3Urq8zrlV3dLnLnL40xqWk) | [OLYMPICS](https://open.spotify.com/album/4cpZ5lDJdxU4AxY9G42dp8) | 2:33 |
 | 24 | [Risala](https://open.spotify.com/track/5iM87ni0SUEA0xcWOG8NQF) | [Kira7](https://open.spotify.com/artist/4Dx76KCxqLn2RB7fwtgW17), [FRIZZY](https://open.spotify.com/artist/6lje8MItIXqiZ1fvg4ti3a) | [Risala](https://open.spotify.com/album/0fEiC5AgwQAhOrvDFW7sRU) | 3:16 |
 | 25 | [LAMARA](https://open.spotify.com/track/2evEgI8mF6pghXh7Vh7lhj) | [Dizzy DROS](https://open.spotify.com/artist/5eA2wbwYcQ2iOJ3uc8byIh), [Inkonnu](https://open.spotify.com/artist/7ggM69yllqpMykcU8Tror4) | [AFLAM](https://open.spotify.com/album/1vItvhhDGdNB7pydJRG2pz) | 2:59 |
-| 26 | [CANDYSHOP](https://open.spotify.com/track/6USOPDKalJAI5Zcu0T1RNt) | [Stormy](https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh) | [DESPERADO](https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo) | 2:30 |
-| 27 | [Revenge.](https://open.spotify.com/track/3r9oV83QBGdKv6MOzAy9Ac) | [PLYLIST](https://open.spotify.com/artist/3s2IJ6our3HssoUtzDd4QW) | [Revenge.](https://open.spotify.com/album/3vI7TbbZ9RYTOD123k0wNu) | 2:22 |
+| 26 | [Gen Z Girl](https://open.spotify.com/track/5RHMJ0D3NdDZJbyyzk2VyK) | [ONZY](https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD) | [Gen Z Girl](https://open.spotify.com/album/3p0Yk1rIxm1GakEmcqAOgA) | 3:22 |
+| 27 | [CANDYSHOP](https://open.spotify.com/track/6USOPDKalJAI5Zcu0T1RNt) | [Stormy](https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh) | [DESPERADO](https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo) | 2:30 |
 | 28 | [Jamaican](https://open.spotify.com/track/3YqxmbZW7LLyt7ZG0WlMCK) | [7liwa](https://open.spotify.com/artist/7fmcLXdUj5tVr806b7Uzt3) | [Jamaican](https://open.spotify.com/album/4NaZZ5lcaDevJRlSwkwYEh) | 2:53 |
 | 29 | [ALTER EGO](https://open.spotify.com/track/40CuKUccAO41clJy6BWqzq) | [L'morphine](https://open.spotify.com/artist/4vyibjuGePnrB7BzbHkA6u) | [KAIZEN](https://open.spotify.com/album/7hOMhbsWbzTNupVFeRnoJt) | 2:52 |
 | 30 | [Lhouma](https://open.spotify.com/track/3cUcxgPW9sVomnspNZbaHA) | [Yvzid](https://open.spotify.com/artist/1hiAzHtDperYB5FhcWzJsW) | [Lhouma](https://open.spotify.com/album/4dlbre35ZWgCEqdgdAt70S) | 3:32 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYtEjm4ihp5w.md) - [plain]
 | 49 | [CVP](https://open.spotify.com/track/3ZHISEni91oxZLbjDmtsAy) | [ElGrandeToto](https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx) | [SALGOAT \(Vol\. 2\)](https://open.spotify.com/album/2uTTqkwq1aAU7fj99UcOoF) | 2:47 |
 | 50 | [OMAR](https://open.spotify.com/track/1EbiUYXaBSCEShyNcuywcl) | [Dizzy DROS](https://open.spotify.com/artist/5eA2wbwYcQ2iOJ3uc8byIh) | [AFLAM](https://open.spotify.com/album/1vItvhhDGdNB7pydJRG2pz) | 3:03 |
 
-Snapshot ID: `AAAAAFemBls1RARU6+7bueu2SyH5DpES`
+Snapshot ID: `AAAAAFvqKrOt4+oNd8TqSukKx2iI18ra`

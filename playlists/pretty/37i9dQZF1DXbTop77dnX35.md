@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 
 > New Music from Flavour, Teni, Blaqbonez,   Bien, Mr Eazi, Rich the Kid and more
 
-[Spotify](https://open.spotify.com/user/spotify) - 235,409 likes - 57 songs - 2 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 235,465 likes - 57 songs - 2 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -61,7 +61,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 | 51 | [Motion \(with Jack Harlow\)](https://open.spotify.com/track/2TEC4FaIKRVy0xVTnQqWM6) | [BNYX®](https://open.spotify.com/artist/6os1temnovzJIEGRUmn3fG), [Jack Harlow](https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ) | [Motion \(with Jack Harlow\)](https://open.spotify.com/album/4GP7DDcorslppybo3FYeVj) | 2:04 |
 | 52 | [Rapper \- Refix](https://open.spotify.com/track/3vi1kdWRSlxPTDmtuBavce) | [Toxic Lyrikali](https://open.spotify.com/artist/53nMUZwbwGd2cdY8P8EsHD), [NSG](https://open.spotify.com/artist/31Ua7zSTJxegjyd49ujbSA) | [Rapper \(Refix\)](https://open.spotify.com/album/51wwK90vsMn5mQh5smFtqt) | 3:45 |
 | 53 | [i'm landing in cape town ii](https://open.spotify.com/track/0wHxnx6ROqrLH5SdXWQGyo) | [VERBB](https://open.spotify.com/artist/7btDUoOpCkFj1zrIEZKL1b), [Flvcko](https://open.spotify.com/artist/4Qy1zji1L6cPruDyDHnved), [RAF DON](https://open.spotify.com/artist/5HwVzGSClc5RsQBjkTE4Aq), [Otega](https://open.spotify.com/artist/08Fcm7JKxT1qummaWUzavs) | [i'm landing in cape town ii](https://open.spotify.com/album/7tYidUHNaEjenP8whFRR9M) | 2:39 |
-| 54 | [Choppam](https://open.spotify.com/track/727irq2osasA9B35K5AmRb) | [Afriika](https://open.spotify.com/artist/4qDYtsCftbWvEudygsrsZA), [Mdiva](https://open.spotify.com/artist/6VMTGNJEqfbbLD6JvMx3fw), [Heera YGL](https://open.spotify.com/artist/3p1T6ZNBDYvvM55QS5XwJw), [Tobi Nation](https://open.spotify.com/artist/7pzMp7mAU2KRlAjtYuKoje) | [Choppam](https://open.spotify.com/album/72J629sARMPyovxGqV2LNZ) | 2:47 |
+| 54 | [Choppam](https://open.spotify.com/track/727irq2osasA9B35K5AmRb) | [Afriika](https://open.spotify.com/artist/4qDYtsCftbWvEudygsrsZA), [Mdiva](https://open.spotify.com/artist/6VMTGNJEqfbbLD6JvMx3fw), [Heera Ygl](https://open.spotify.com/artist/3p1T6ZNBDYvvM55QS5XwJw), [Tobi Nation](https://open.spotify.com/artist/7pzMp7mAU2KRlAjtYuKoje) | [Choppam](https://open.spotify.com/album/72J629sARMPyovxGqV2LNZ) | 2:47 |
 | 55 | [Control](https://open.spotify.com/track/4RVZt0XxXGm9u5ehqFgv3V) | [Kofi](https://open.spotify.com/artist/2MjVr5NjCCoPSEkXnl92Ld), [Othello Beats](https://open.spotify.com/artist/1LLPPqAA6Oz43N8JeITYdx) | [Phone Home \(Extended Coverage\)](https://open.spotify.com/album/3kMejs1YppSVYL7uYn1UNT) | 1:42 |
 | 56 | [Mi Amor](https://open.spotify.com/track/680LIDhsE2MqnxKMCaSdLt) | [Lemon Adisa](https://open.spotify.com/artist/12rRvGu4TetZ3pcPLBZQz3) | [Lemonade](https://open.spotify.com/album/0xBytzu18TCXqHMaBE8Vbh) | 2:26 |
 | 57 | [Chokolo \- Demo](https://open.spotify.com/track/2H4fQDWElvWZspRDPjinW6) | [StarrJay](https://open.spotify.com/artist/7AxvbckwKGtP7HWqMcnM5M) | [Chokolo \(Demo\)](https://open.spotify.com/album/2HkR0bhEmrGuCRUDWnAPzQ) | 2:26 |

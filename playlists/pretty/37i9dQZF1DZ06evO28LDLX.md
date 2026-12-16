@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO28LDLX.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 396 likes - 50 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 397 likes - 50 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO28LDLX.md) - [plain]
 | 49 | [Danzas españolas, Op\. 37: V\. Andaluza \(Playera\)](https://open.spotify.com/track/0UBIdVOxNgYMU8MjvTVYhO) | [Enrique Granados](https://open.spotify.com/artist/2xmzOWZeQCDksIQcLcnRrT), [Stephen Hough](https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP) | [Granados: Danzas españolas, Op\. 37: V\. Andaluza \(Playera\)](https://open.spotify.com/album/0jNKhUj2hAvAiWhHK5LT4Y) | 4:02 |
 | 50 | [6 Klavierstücke, Op\. 118: No\. 3, Ballade in G Minor](https://open.spotify.com/track/6BYXOqn0wbqiXvM2NX95Vm) | [Johannes Brahms](https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq), [Stephen Hough](https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP) | ["A Classical Evening" \- Music by Chopin & More](https://open.spotify.com/album/7zbaOlgmFWGhDYby9QGRyP) | 3:22 |
 
-Snapshot ID: `ax3gAAAAAAAuZoHqzew4QLnUeMNdUGOM`
+Snapshot ID: `ax8xgAAAAACO/cMpbZuxj7hE2iSLjMV6`

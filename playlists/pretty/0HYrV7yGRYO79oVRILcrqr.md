@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,088 likes - 193 songs - 12 hr 12 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,090 likes - 198 songs - 12 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -201,5 +201,10 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 191 | [Empty Rooms](https://open.spotify.com/track/7rwHLXxqUXc6zkQzjycHDp) | [Ryan Carter](https://open.spotify.com/artist/4Ovl9uvPDW9amj3ID8oNgN) | [Evermore](https://open.spotify.com/album/24ltLOkhGryuDKwUPoOgnC) | 4:01 |
 | 192 | [Comment est\-ce possible](https://open.spotify.com/track/4Y3BYLNrFNhyNamR64llYt) | [Al 29](https://open.spotify.com/artist/0LebYgYvKDz6SzsFyoeWxs) | [Comment est\-ce possible](https://open.spotify.com/album/5brBc80xAaWhWNWsN1zXc1) | 2:41 |
 | 193 | [Junto a Você](https://open.spotify.com/track/0asNRDoTJwotvMZ4f4DjAv) | [Old Crow](https://open.spotify.com/artist/1pRtZmdNN5EkXAn1bVDRrI) | [Junto a Você](https://open.spotify.com/album/4JGTu2FgtF2SlE3YkvDhnz) | 3:43 |
+| 194 | [Il nome della rosa](https://open.spotify.com/track/37W3GreobT54Acss2asnPw) | [Massimo Riserbo](https://open.spotify.com/artist/24iV1JA6b3mjCOgvUcDBqw) | [Il nome della rosa](https://open.spotify.com/album/7FIJyOvpJQWV8EkfY9vrAZ) | 3:44 |
+| 195 | [Mundo Cruel](https://open.spotify.com/track/2J91Nty2n0mHh53EJ88Y2e) | [Damian Tritta](https://open.spotify.com/artist/6HkwiKiTEBNGbv891DsEKi) | [Mundo Cruel](https://open.spotify.com/album/6jIIb4mzeQQOgfkLxkPrBB) | 2:45 |
+| 196 | [Страшная сила](https://open.spotify.com/track/4Pd2JFchSJb8svVhszInOF) | [два человека](https://open.spotify.com/artist/7gGbw0UB6Ce83qzGSKsKqJ) | [Страшная сила](https://open.spotify.com/album/3vO07Fxz9h4RciOjjCEOBo) | 3:41 |
+| 197 | [Acceptance](https://open.spotify.com/track/7lXThBSVnTLF5aKiJ9BLuJ) | [South of the Sun](https://open.spotify.com/artist/0RbXSaNSsVfaIXgw9lOCMy) | [Tree of Life, Pt\. 1](https://open.spotify.com/album/3MGhy09ZHc1iBkOV1qkQmD) | 8:18 |
+| 198 | [SIGHT SEEKER \- Live](https://open.spotify.com/track/2D5NTLWMMGmnWyE2yZwB7N) | [Trinity Aliens](https://open.spotify.com/artist/474QILfXBzOPrLt52iN4R0) | [SIGHT SEEKER \(Live\)](https://open.spotify.com/album/28zlMrsCBzvam1G7Rb5mNI) | 4:24 |
 
-Snapshot ID: `AAAN4iYtlXj9tFldCLXEznNv+ArHIV6V`
+Snapshot ID: `AAAN5wgMa8A/WMnMDQ7bJTlNEF2mdB60`

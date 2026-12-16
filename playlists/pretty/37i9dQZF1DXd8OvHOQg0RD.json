@@ -6,10 +6,10 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPwotZGfDkPoBzDUou4Ph6VEApwZ",
+  "snapshot_id": "AAAAAGMVQWy5kpKsdknsUrO5bzMLQxvo",
   "tracks": [
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Nanpa B\u00e1sico : No Me Mori (live) - 2026 RADAR Fest Bogot\u00e1",
         "url": "https://open.spotify.com/album/00F5woGb4w9iJB7RJgVvvg"
@@ -25,7 +25,7 @@
       "url": "https://open.spotify.com/track/6gMx1F1Igfi2j9cYTT8Xag"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Luister La Voz: La Mar\u00eda (Live) - 2026 RADAR Fest Bogot\u00e1",
         "url": "https://open.spotify.com/album/0hb5gHfbYYwJPAOo84H0FS"
@@ -41,7 +41,7 @@
       "url": "https://open.spotify.com/track/2BCwCDOi2nC9f7yEqLE5Ll"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Irepelusa: BRUJA (live) - 2026 RADAR Fest Bogot\u00e1",
         "url": "https://open.spotify.com/album/2AorZUMZpDIeTa6VwwrmeG"
@@ -57,7 +57,7 @@
       "url": "https://open.spotify.com/track/4iI1D66mKIv7B1VZDAfoZf"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Lady Arias: Joropo Estileto (live) - 2026 RADAR Fest Bogot\u00e1",
         "url": "https://open.spotify.com/album/39hpkzGSvV9NUP8r4JMPHM"
@@ -73,7 +73,39 @@
       "url": "https://open.spotify.com/track/3N2Wps8hDAF3nraf9X6uSG"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
+      "album": {
+        "name": "Topboy TGR: UNA CARTA (live) - 2026 RADAR Fest Bogot\u00e1",
+        "url": "https://open.spotify.com/album/0IbK80BvEGNot7ctbiqdSi"
+      },
+      "artists": [
+        {
+          "name": "Topboy TGR",
+          "url": "https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei"
+        }
+      ],
+      "duration_ms": 181761,
+      "name": "Topboy TGR: UNA CARTA (live) - 2026 RADAR Fest Bogot\u00e1",
+      "url": "https://open.spotify.com/track/0Ly1OtjTlsT6eotz3cqNza"
+    },
+    {
+      "added_at": "2026-12-16 02:04:11",
+      "album": {
+        "name": "Hector Nazza: Amo Aqu\u00ed (live) - 2026 RADAR Fest Bogot\u00e1",
+        "url": "https://open.spotify.com/album/50KDh9BjxppzgDLt5Nbjyg"
+      },
+      "artists": [
+        {
+          "name": "Hector Nazza",
+          "url": "https://open.spotify.com/artist/1WGxt0iUo8qfQlzwIAlxQB"
+        }
+      ],
+      "duration_ms": 206677,
+      "name": "Hector Nazza: Amo Aqu\u00ed (live) - 2026 RADAR Fest Bogot\u00e1",
+      "url": "https://open.spotify.com/track/7M8cZTMhlg0D6guoNwXxnJ"
+    },
+    {
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Keke Minowa: Hotter Than Hot (live) - 2026 RADAR Fest Bogot\u00e1",
         "url": "https://open.spotify.com/album/25yKRctim4WFZ8W69JJK6t"
@@ -89,7 +121,7 @@
       "url": "https://open.spotify.com/track/6kEJefDYzBbYAHpzjfUiYU"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "No se Equivoque Conmigo (live) - 2026 RADAR Fest Bogot\u00e1",
         "url": "https://open.spotify.com/album/40vhWXPUy8ZRnftjmRo4rm"
@@ -105,7 +137,7 @@
       "url": "https://open.spotify.com/track/1VrRG7NhORAVVXx3RzKonC"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Duelo",
         "url": "https://open.spotify.com/album/5lyKUk7jLN0Tue0ThuW9kl"
@@ -125,7 +157,7 @@
       "url": "https://open.spotify.com/track/0Qe2g06yzLBuuSvVmFiweP"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "HECHO M13RD4",
         "url": "https://open.spotify.com/album/6sJJd1j1ekg8p8grveeydi"
@@ -145,7 +177,7 @@
       "url": "https://open.spotify.com/track/19CSJpQj9eit5CX5m5L5nr"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Ozono",
         "url": "https://open.spotify.com/album/7JGAHHakO4wCP80zsAc2WQ"
@@ -165,7 +197,7 @@
       "url": "https://open.spotify.com/track/0jDoFNt16cYJtiqk5TATxv"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Vulnerable",
         "url": "https://open.spotify.com/album/2Bs2QzwFcOXKsDKLc3AHOW"
@@ -185,7 +217,7 @@
       "url": "https://open.spotify.com/track/6PaWvDvvMdUl08MnYckMIW"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "XQ TAN DIFERENTE (\u2260)",
         "url": "https://open.spotify.com/album/2KHxyvNleQ8KwEOPtnFxQR"
@@ -201,7 +233,7 @@
       "url": "https://open.spotify.com/track/26XATEOVMxsXkOe5dIRviP"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "SOLO QUIERO TUS BESOS",
         "url": "https://open.spotify.com/album/4IWG8em9jtO7U2iwMd2vMZ"
@@ -217,7 +249,7 @@
       "url": "https://open.spotify.com/track/6oAsBeek5aAjl9Qrv0dgai"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Ah Llano Pa' Ser Bonito",
         "url": "https://open.spotify.com/album/1zyqHEPgHYYEXLj9JoBY78"
@@ -233,7 +265,7 @@
       "url": "https://open.spotify.com/track/0vXAApedf0rCfxBcYD3LEy"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "El Coleador de mis Sue\u00f1os",
         "url": "https://open.spotify.com/album/3ktl86rStxStYEBnvFWq11"
@@ -249,7 +281,7 @@
       "url": "https://open.spotify.com/track/4cm5iamEAJESM0HvCKjF43"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "M\u00edrame Bonito (La Estereof\u00f3nica)",
         "url": "https://open.spotify.com/album/2O44i0VSKPzN755AhCXMoK"
@@ -269,7 +301,7 @@
       "url": "https://open.spotify.com/track/7gf00mIqj6zdlKKbjOuNfp"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Calavera",
         "url": "https://open.spotify.com/album/3hhdMwVC2xZClhBsUpyib9"
@@ -285,7 +317,7 @@
       "url": "https://open.spotify.com/track/4w7Zr6ltEWuHbDKO0uw1Bj"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "+ BULLSHIT",
         "url": "https://open.spotify.com/album/2fpizgi6ekOCj8meNum056"
@@ -305,7 +337,7 @@
       "url": "https://open.spotify.com/track/6pEXuYv7tsIJ1EUEQoYySS"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "M\u00c1S DE AH\u00cd (Remix)",
         "url": "https://open.spotify.com/album/7vNpgZdlMDiRwaASBm706E"
@@ -333,7 +365,7 @@
       "url": "https://open.spotify.com/track/1aPvpAAX9lB2WpEqkK012u"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Rosas de Verano",
         "url": "https://open.spotify.com/album/0z1hykBfviWDG7wWP1Ax7H"
@@ -353,7 +385,7 @@
       "url": "https://open.spotify.com/track/72G5FD5FNmMN2ytOoyaLfM"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Gracias Dios",
         "url": "https://open.spotify.com/album/59Xbz8hxfgnxgaFbucrLXR"
@@ -373,7 +405,7 @@
       "url": "https://open.spotify.com/track/4i1rUFUE77nkQQBeDXVfCD"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Pelinegra",
         "url": "https://open.spotify.com/album/4JuX8uo2Z2hememSjuoOSK"
@@ -393,7 +425,7 @@
       "url": "https://open.spotify.com/track/3Huo8FfIN5pph8cwHvgUiM"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Que Tin y Que Tan",
         "url": "https://open.spotify.com/album/6I3EDRLLHEek6mF7yGKcMu"
@@ -409,7 +441,7 @@
       "url": "https://open.spotify.com/track/7lkoSBTAVsOAZFko4ONiCo"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Las Cartas",
         "url": "https://open.spotify.com/album/11dgrn7EJGUahgVLAN7peO"
@@ -425,7 +457,7 @@
       "url": "https://open.spotify.com/track/16sWY7hupi79VkiwVbwWVs"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "El Joropo es Mujer",
         "url": "https://open.spotify.com/album/6SEhTplJ1zEDhi1UjsmRju"
@@ -441,7 +473,7 @@
       "url": "https://open.spotify.com/track/3Nlmn6CFCrYRpxeeafNJf6"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Nervios de Acero",
         "url": "https://open.spotify.com/album/4mgz5bozgsnhuvwBl2TEzC"
@@ -457,7 +489,7 @@
       "url": "https://open.spotify.com/track/5gFysiPo3c6XsoXzCL7W4J"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Niche Panda",
         "url": "https://open.spotify.com/album/6hdnwXDgyzi8wNkZtUHLZs"
@@ -493,7 +525,7 @@
       "url": "https://open.spotify.com/track/1JwNMcliavqYycPo3WzRcv"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "Gozo",
         "url": "https://open.spotify.com/album/5nwew6RLRIyHkkhvTLDF0p"
@@ -513,7 +545,7 @@
       "url": "https://open.spotify.com/track/1oB3MZMdrEohSLhefLqrml"
     },
     {
-      "added_at": "2026-12-15 04:59:03",
+      "added_at": "2026-12-16 02:04:11",
       "album": {
         "name": "El Joropo es Mujer",
         "url": "https://open.spotify.com/album/6SEhTplJ1zEDhi1UjsmRju"

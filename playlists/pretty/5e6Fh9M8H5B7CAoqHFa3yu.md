@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,011 songs - 7 day 7 hr 35 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,015 songs - 7 day 7 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -1595,7 +1595,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 1585 | [exact thing I hate...](https://open.spotify.com/track/7af0ay5kbN9M2DEa2leRAu) | [Zoe Gabrielle](https://open.spotify.com/artist/18o0M5S6lejez1ZWSQH2aq) | [Big Fucking Whoop](https://open.spotify.com/album/3HuPTPGIIwc6w7mRzbv16e) | 2:31 |
 | 1586 | [Tangos del Faro](https://open.spotify.com/track/270GWGgNiEAAZUtxAez1mR) | [Pablo Despeyroux](https://open.spotify.com/artist/5PIQKptSn7b9KGsMrK296N) | [Tangos del Faro](https://open.spotify.com/album/0X3taN5MoZX5eziEccExu1) | 2:31 |
 | 1587 | [Vampire Cult Party](https://open.spotify.com/track/7JqX7ZowCtPMsXKeNmL1CM) | [Syd Ghan](https://open.spotify.com/artist/6jqn1p8d9Wx0VglR9EQsw9) | [Vampire Cult Party](https://open.spotify.com/album/6nagg5o1QlYDPuChtkX0HD) | 2:36 |
-| 1588 | [DANCE WITH THE WOLF](https://open.spotify.com/track/5sjdPdzRztJYDmHTZIylhY) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [DANCE WITH THE WOLF](https://open.spotify.com/album/2VLd8MMi4QouRVoD7C2O6g) | 3:07 |
+| 1588 | [DANCE WITH THE WOLF](https://open.spotify.com/track/5sjdPdzRztJYDmHTZIylhY) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [DANCE WITH THE WOLF](https://open.spotify.com/album/2VLd8MMi4QouRVoD7C2O6g) | 3:10 |
 | 1589 | [FIRST](https://open.spotify.com/track/0fefDKmSDmws0zzhIJzdG8) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST](https://open.spotify.com/album/4G5ugJrdVIQM3l3MaTsFpi) | 3:49 |
 | 1590 | [NOSTALGIA](https://open.spotify.com/track/3ep2vgJQeCVf2tHVW4QOLV) | [Kerco](https://open.spotify.com/artist/2My3jbzL64ADZUTa3nxhSA) | [AMELIORATION](https://open.spotify.com/album/1HC5qbtCbPFrwxbERDSxvv) | 2:33 |
 | 1591 | [Rev it up Love it up](https://open.spotify.com/track/6BUYlmmSfOaUdXF8aTlXtf) | [Bumblebird](https://open.spotify.com/artist/4lVB3K4TyKgC359oQUasTv) | [Bumblebird Vibes](https://open.spotify.com/album/2y5INfrDqnYawCcr8lelxC) | 3:41 |
@@ -3019,5 +3019,9 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3009 | [외로운](https://open.spotify.com/track/5bkAjRU9TqX2WYllFctSye) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [외로운](https://open.spotify.com/album/0eXigaP8ZlhbdbkBkB4o1B) | 3:54 |
 | 3010 | [Get Filthy](https://open.spotify.com/track/0zbdMQjAntOAPq0Sm60m3T) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [Get Filthy](https://open.spotify.com/album/3KoEB2vDsCh4Vs5uPV1RUZ) | 3:29 |
 | 3011 | [ayana](https://open.spotify.com/track/2ERkNqdQHrUfX8RNQ0jZhZ) | [Lofi u](https://open.spotify.com/artist/7tOkG8CZx1DrlER0naUlOr) | [ayana](https://open.spotify.com/album/1iON9GlwuYkDBJT4OrR7ru) | 2:40 |
+| 3012 | [The Glass Is Your Friend \(Padel Song\)](https://open.spotify.com/track/2bhGG3ywGJ2kqJJsGZSoGb) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [PROVAI AUTUMN](https://open.spotify.com/album/2RJxMPa3Jl6cDAs3iSH0sY) | 2:24 |
+| 3013 | [Midnight Beauty \- Instrumental Version](https://open.spotify.com/track/5K2RsamPmIu4y2P1kuco18) | [The Angel Like Expression](https://open.spotify.com/artist/06V6ySWi7NaVILdQxZT2s8) | [Midnight Beauty \(Instrumental Version\)](https://open.spotify.com/album/3zjrV41UHqztq3715qBDgN) | 4:31 |
+| 3014 | [Your Voice](https://open.spotify.com/track/251IOIa0yz2cdxW3wjEXk9) | [Meiko Schäffer](https://open.spotify.com/artist/5iP7h3R0vElzHOJoj7vfyQ), [Dawson Meier](https://open.spotify.com/artist/5ENutAo5Zgj0ktmjZw1Cze) | [He Is Here](https://open.spotify.com/album/4k5cs1O1aJc070NILRWN4h) | 3:29 |
+| 3015 | [Dusk Pink](https://open.spotify.com/track/6BzxWP7ohOgCguVPcqK5DM) | [Renaab](https://open.spotify.com/artist/5WnwanjuuzzkvlRwBjBT3s) | [The Sound of Renaab](https://open.spotify.com/album/1BfOklDPhD1LOXVuTaHty7) | 3:08 |
 
-Snapshot ID: `AAAMlJJfcYldZ+ezE1+UVBmGcaKJ/UgK`
+Snapshot ID: `AAAMmEdgLhyVcYGZgmNnTID+a99pylu7`

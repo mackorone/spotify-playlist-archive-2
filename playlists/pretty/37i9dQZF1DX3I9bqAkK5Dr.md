@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3I9bqAkK5Dr.md) - [plain]
 
 > Check out the emerging independent tracks from these Telugu Artists!<br/>Cover : Prudhvi Chandra
 
-[Spotify](https://open.spotify.com/user/spotify) - 47,315 likes - 100 songs - 5 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 47,321 likes - 100 songs - 5 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -96,17 +96,17 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3I9bqAkK5Dr.md) - [plain]
 | 86 | [Naatu](https://open.spotify.com/track/4E27f7DTuAJQu8WuuaJvA3) | [HIGHMIC](https://open.spotify.com/artist/6TxPwq9acQ5DsjllDCwaAE), [MC NYCTO](https://open.spotify.com/artist/6Xnv7vYQMQYe8puYAp1suA), [Trishul Beats](https://open.spotify.com/artist/2NymkQcUWoYwzaR1fTcR6c) | [Naatu](https://open.spotify.com/album/6hmjIW4ZgfMZApLMOSpxIj) | 3:17 |
 | 87 | [Scroll Chey Bro](https://open.spotify.com/track/6nckWGR1ytNzQlCaOZ9BVW) | [Likhith Dorbala](https://open.spotify.com/artist/3PchR7lSIh9Po7xqsnFRPR) | [Scroll Chey Bro](https://open.spotify.com/album/4bYJHZvpDfH3J7W4HeJFob) | 3:26 |
 | 88 | [Red Flower \(Erra Puvvu\)](https://open.spotify.com/track/7cfGuk9jnkts1y6PozHrgL) | [Hyderabadi Chora](https://open.spotify.com/artist/4wU2EE3uFSZXdNim67tKSI) | [Red Flower \(Erra Puvvu\)](https://open.spotify.com/album/2vFGHO9MyKTe1pntPSs7MC) | 2:38 |
-| 89 | [Cheliya](https://open.spotify.com/track/2UnjIOmRH41lHXX0vLSa97) | [Uday Kiran Banoth](https://open.spotify.com/artist/2XxwISl75ci55rgUswJmzI) | [Cheliya](https://open.spotify.com/album/1GX7iRuOaLtEb5NJ4oWYOD) | 3:48 |
-| 90 | [Vama](https://open.spotify.com/track/4J6bdFMvKZZMWpq2JlMtzI) | [Eknaath](https://open.spotify.com/artist/52KBH8rcaOrSUejVA7KBoU) | [Vama](https://open.spotify.com/album/4sU3Hi2qeHG46T0QeZTTtW) | 3:18 |
-| 91 | [Fdfs](https://open.spotify.com/track/3Gh6xq7IhK65SjzwMfBLpe) | [brownkiddreams](https://open.spotify.com/artist/2RJmN0J5H4v0i9SQ0wDrPY) | [FDFS](https://open.spotify.com/album/1GpCQJAgUc3tzabF8q0IPX) | 2:25 |
-| 92 | [STILL BROKE](https://open.spotify.com/track/3Qc1fKGNonv6pkAMdCF16X) | [RONNY](https://open.spotify.com/artist/4ca4GWjoD2LcyhM2s3a5BP) | [STREET CODES](https://open.spotify.com/album/2nAQzBtj9Y1XHSEocxpaDR) | 2:06 |
-| 93 | [Cinema Hero](https://open.spotify.com/track/6G36WnbhnONz66AfcPyM8v) | [Lavanya Ande](https://open.spotify.com/artist/6tIs8ewliINzIbwJo8vrJ5) | [Cinema Hero](https://open.spotify.com/album/4JMNPcBIno4BiRrajOnmzc) | 2:34 |
-| 94 | [Step Vey](https://open.spotify.com/track/3xlfOfGSZBxmBfu5oe34RG) | [Yo STAR KRISH](https://open.spotify.com/artist/1lO7kwj88vBhvLqktA06tn) | [Step Vey](https://open.spotify.com/album/7K6nDnG7QdiD928bpZ8ic4) | 2:43 |
-| 95 | [Pinfluence](https://open.spotify.com/track/5EMknPYdCpUZ2tKT9wXHbX) | [Pin 16](https://open.spotify.com/artist/0mCdCD4FmI2jzwanY21bLb) | [Pinfluence](https://open.spotify.com/album/68vXPPOjNtK7kOcPbGLUSf) | 2:15 |
-| 96 | [24 / 26 \- Freeverse](https://open.spotify.com/track/7bgOjaDrhlMYTQCIMQ14Tg) | [Straightoutskx](https://open.spotify.com/artist/0PAT6abajvOaw3MQcnVAxa) | [24 / 26 \- Freeverse](https://open.spotify.com/album/7sNHmYK6XlTC4MnFgrxGqE) | 2:05 |
-| 97 | [Aura Boom](https://open.spotify.com/track/23qJDwM9PfbKIphfrmGGyn) | [WAZIR HASAN](https://open.spotify.com/artist/3D9uI1cClaMp0BzcBxYEoC) | [Aura Boom](https://open.spotify.com/album/2SqaZa8A4vFEkX7SFmpE3A) | 3:12 |
-| 98 | [Vennela](https://open.spotify.com/track/3nruLH0QSVjjTixTM2i7H6) | [Hemachandra Vedala](https://open.spotify.com/artist/26R3WRFIf6FbbNAQuMIjkN), [Baidurjya Banerjee](https://open.spotify.com/artist/2qnVYtcJJ7SzjuOJdxTuNZ) | [Vennela](https://open.spotify.com/album/5jP2efNCyQOAMtwnmBIlx7) | 3:06 |
-| 99 | [Naa Valla Kaademo](https://open.spotify.com/track/4xtn0WiAAMmuzvoKN52Uwd) | [Yo STAR KRISH](https://open.spotify.com/artist/1lO7kwj88vBhvLqktA06tn) | [Naa Valla Kaademo](https://open.spotify.com/album/5MuwcL5oeTdcEoCYnyaTLW) | 2:45 |
-| 100 | [Paruvaanney](https://open.spotify.com/track/74PtAdlx7LTxjziT5LCr19) | [ARKA](https://open.spotify.com/artist/3jcPhfHFIpbx1W1MhvtM1L) | [Paruvaanney](https://open.spotify.com/album/2JkxzS1XgCRhO88JsQO5Fp) | 3:38 |
+| 89 | [Vama](https://open.spotify.com/track/4J6bdFMvKZZMWpq2JlMtzI) | [Eknaath](https://open.spotify.com/artist/52KBH8rcaOrSUejVA7KBoU) | [Vama](https://open.spotify.com/album/4sU3Hi2qeHG46T0QeZTTtW) | 3:18 |
+| 90 | [Fdfs](https://open.spotify.com/track/3Gh6xq7IhK65SjzwMfBLpe) | [brownkiddreams](https://open.spotify.com/artist/2RJmN0J5H4v0i9SQ0wDrPY) | [FDFS](https://open.spotify.com/album/1GpCQJAgUc3tzabF8q0IPX) | 2:25 |
+| 91 | [STILL BROKE](https://open.spotify.com/track/3Qc1fKGNonv6pkAMdCF16X) | [RONNY](https://open.spotify.com/artist/4ca4GWjoD2LcyhM2s3a5BP) | [STREET CODES](https://open.spotify.com/album/2nAQzBtj9Y1XHSEocxpaDR) | 2:06 |
+| 92 | [Cinema Hero](https://open.spotify.com/track/6G36WnbhnONz66AfcPyM8v) | [Lavanya Ande](https://open.spotify.com/artist/6tIs8ewliINzIbwJo8vrJ5) | [Cinema Hero](https://open.spotify.com/album/4JMNPcBIno4BiRrajOnmzc) | 2:34 |
+| 93 | [Step Vey](https://open.spotify.com/track/3xlfOfGSZBxmBfu5oe34RG) | [Yo STAR KRISH](https://open.spotify.com/artist/1lO7kwj88vBhvLqktA06tn) | [Step Vey](https://open.spotify.com/album/7K6nDnG7QdiD928bpZ8ic4) | 2:43 |
+| 94 | [Pinfluence](https://open.spotify.com/track/5EMknPYdCpUZ2tKT9wXHbX) | [Pin 16](https://open.spotify.com/artist/0mCdCD4FmI2jzwanY21bLb) | [Pinfluence](https://open.spotify.com/album/68vXPPOjNtK7kOcPbGLUSf) | 2:15 |
+| 95 | [24 / 26 \- Freeverse](https://open.spotify.com/track/7bgOjaDrhlMYTQCIMQ14Tg) | [Straightoutskx](https://open.spotify.com/artist/0PAT6abajvOaw3MQcnVAxa) | [24 / 26 \- Freeverse](https://open.spotify.com/album/7sNHmYK6XlTC4MnFgrxGqE) | 2:05 |
+| 96 | [Aura Boom](https://open.spotify.com/track/23qJDwM9PfbKIphfrmGGyn) | [WAZIR HASAN](https://open.spotify.com/artist/3D9uI1cClaMp0BzcBxYEoC) | [Aura Boom](https://open.spotify.com/album/2SqaZa8A4vFEkX7SFmpE3A) | 3:12 |
+| 97 | [Vennela](https://open.spotify.com/track/3nruLH0QSVjjTixTM2i7H6) | [Hemachandra Vedala](https://open.spotify.com/artist/26R3WRFIf6FbbNAQuMIjkN), [Baidurjya Banerjee](https://open.spotify.com/artist/2qnVYtcJJ7SzjuOJdxTuNZ) | [Vennela](https://open.spotify.com/album/5jP2efNCyQOAMtwnmBIlx7) | 3:06 |
+| 98 | [Naa Valla Kaademo](https://open.spotify.com/track/4xtn0WiAAMmuzvoKN52Uwd) | [Yo STAR KRISH](https://open.spotify.com/artist/1lO7kwj88vBhvLqktA06tn) | [Naa Valla Kaademo](https://open.spotify.com/album/5MuwcL5oeTdcEoCYnyaTLW) | 2:45 |
+| 99 | [Paruvaanney](https://open.spotify.com/track/74PtAdlx7LTxjziT5LCr19) | [ARKA](https://open.spotify.com/artist/3jcPhfHFIpbx1W1MhvtM1L) | [Paruvaanney](https://open.spotify.com/album/2JkxzS1XgCRhO88JsQO5Fp) | 3:38 |
+| 100 | [Mounaalalo](https://open.spotify.com/track/6MfV9jrDVS12PeZz8kT8IH) | [Siri Xander](https://open.spotify.com/artist/1YN9DIwQxOUnAzfgOWWiNR), [Arra Aria Khayal](https://open.spotify.com/artist/3ktOCDucYtvRTm3UZosG93), [Kittu Vissapragada](https://open.spotify.com/artist/5UDv7yHHkED5J7nXh3yoiy) | [Mounaalalo](https://open.spotify.com/album/74S1cVkQUYA6wVKLFpkvcK) | 2:58 |
 
-Snapshot ID: `AAAAAGDAgt6A0F7OoS1J1/31MpOuxI3T`
+Snapshot ID: `AAAAAAsQKb6oX/pJouTIFEytOMKgVdQf`

@@ -4,7 +4,7 @@
 
 > Celebra las fiestas en compañía de la selección musical de Vero y Bárbara 🎄🎅🏻
 
-202 songs - 13 hr 7 min
+203 songs - 14 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -187,6 +187,7 @@
 | [Solo Se Vive una Vez](https://open.spotify.com/track/0ATzislS5SvAp69hjHczej) | [Azucar Moreno](https://open.spotify.com/artist/2WrKqjMRKr5MitNYaNgvl3) | [Esclava De Tu Piel](https://open.spotify.com/album/4cllWOyTixZqsWOLj5BvPB) | 3:31 | 2022-01-25 | 2026-10-10 |
 | [Sonámbulo](https://open.spotify.com/track/1REic58cYyhigipyNC2mRL) | [Porter](https://open.spotify.com/artist/7eBQrhxTHcor6gcbcLhqE5) | [La Historia Sin Fin](https://open.spotify.com/album/6k6jrCUKBeZflALDUS8UF3) | 4:24 | 2026-10-09 | 2026-12-15 |
 | [Sueño \(LSD\)](https://open.spotify.com/track/74kuRBzQxZDO5RnsXDW0Su) | [Francisco Barrios "El Mastuerzo"](https://open.spotify.com/artist/3XpVeU9QMwzOD4OkN6UsBM) | [Tributo a la Otra Kanción Popular Mexikana \(Rolópera en Seis Movimientos\)](https://open.spotify.com/album/7cHYTPfOpGeiciXq6gORf3) | 0:55 | 2026-10-09 | 2026-12-15 |
+| [T4 E35 \- Cosas que odio de la Navidad](https://open.spotify.com/episode/4iDVKZlwBFKClcKbxcGML5) | [Las Damitas Histeria](https://open.spotify.com/show/0ob7mZuMUpwT0tMHMLXfoc) | [Las Damitas Histeria](https://open.spotify.com/album/0ob7mZuMUpwT0tMHMLXfoc) | 1:11:57 | 2026-12-15 |  |
 | [Tabaco y Chanel](https://open.spotify.com/track/48svUiwMMYQRPyesVEnof1) | [Bacilos](https://open.spotify.com/artist/1mux8L6xg2Cmrc7k0wQczl) | [Bacilos \(Re\-Issue\)](https://open.spotify.com/album/3oCkAeDln8FVoGIOvf9TNl) | 5:12 | 2022-01-25 | 2026-10-10 |
 | [Te Espero En Navidad](https://open.spotify.com/track/0do5kFgGb1RHfLxIdgpE8K) | [Axolotes Mexicanos](https://open.spotify.com/artist/31IVfzTQ5bAPL8XMrO6dVx) | [A Christmas Gift For You From Elefant Records](https://open.spotify.com/album/3SqYZvkP4WMh72Bd1wfpZg) | 2:51 | 2026-12-15 |  |
 | [Te Quiero Comer La Boca](https://open.spotify.com/track/6Y5k0NupErwLzOQXDxfVFa) | [La Mosca](https://open.spotify.com/artist/60nua3AsVSfADZtg5Hdz3W) | [Buenos Muchachos](https://open.spotify.com/album/5a1eBYCKsIcd5yIHtKBUzM) | 3:24 | 2022-01-25 | 2026-10-10 |

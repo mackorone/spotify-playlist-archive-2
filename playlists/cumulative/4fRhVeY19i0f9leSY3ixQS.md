@@ -4,7 +4,7 @@
 
 > The NEW radio! Huge playlist to brighten long days, from all genres\. Shuffle it! New music added daily :\) www.aradio.stream
 
-3,062 songs - 7 day 2 hr 13 min
+3,064 songs - 7 day 2 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1026,7 +1026,7 @@
 | [Get off of Me](https://open.spotify.com/track/7tSfhvC4tNAezWhJHnCrWp) | [All Coasted](https://open.spotify.com/artist/5v3VyJ81s4oLEqTPnHEtD6) | [Get off of Me](https://open.spotify.com/album/79uzQzdrwRWmYVe2noqyAC) | 2:27 | 2026-04-16 | 2026-05-18 |
 | [Get Outta My Head](https://open.spotify.com/track/7hKZGgTrWm2S8jvGLs9Pdl) | [TV Screams](https://open.spotify.com/artist/00mAGDlNPbLOc8Bugv6iz4) | [Get Outta My Head](https://open.spotify.com/album/4IXPVKy739ap5syrDJguG5) | 2:38 | 2026-04-04 | 2026-04-24 |
 | [Get Rad](https://open.spotify.com/track/5mldB7JJoRKyHyOgvypPqy) | [ON HIGH](https://open.spotify.com/artist/27nJCt3mSstgKXi0uXlEMh) | [Get Rad](https://open.spotify.com/album/1uB45Wndyp9M9Zm4D8wFem) | 2:42 | 2026-07-24 | 2026-08-13 |
-| [GET SOMETHING!](https://open.spotify.com/track/6YkhSznRxIR435KoMRJ0Hu) | [The Grapes](https://open.spotify.com/artist/7FJVysywvfT6y3XG2OsPZo) | [farmoretrivial](https://open.spotify.com/album/0qi35zl7qpUTnpW8GTmXk3) | 3:11 | 2026-11-16 |  |
+| [GET SOMETHING!](https://open.spotify.com/track/6YkhSznRxIR435KoMRJ0Hu) | [The Grapes](https://open.spotify.com/artist/7FJVysywvfT6y3XG2OsPZo) | [farmoretrivial](https://open.spotify.com/album/0qi35zl7qpUTnpW8GTmXk3) | 3:11 | 2026-11-16 | 2026-12-16 |
 | [GFY](https://open.spotify.com/track/6oWuRFYxv9GTz2Nrf3Y7BP) | [Undercity Kings](https://open.spotify.com/artist/0MI2WP1twJJQV3OnFY6Slm) | [Fun Sucker](https://open.spotify.com/album/334p9QnEnPk7HTKGoqNxlP) | 1:37 | 2026-05-12 | 2026-06-13 |
 | [Ghost In The Tide](https://open.spotify.com/track/50SPgAAHSZshpCHZ30AJow) | [Cryptronik](https://open.spotify.com/artist/0vbG9klL79IuVQ8RJGDI2n) | [Dawn Of The Forsaken](https://open.spotify.com/album/5njzvnU561N8bqimIG9oaU) | 3:50 | 2025-12-24 | 2026-01-15 |
 | [Ghost is Worn](https://open.spotify.com/track/4W10VgYJxuZHDNMkAFxGG7) | [If by Whiskey](https://open.spotify.com/artist/2BN3IyVjJZIgTjYeK2FEu5) | [Ghost is Worn](https://open.spotify.com/album/2GXth5jI8gVaHj9usItgyF) | 2:51 | 2025-12-16 | 2026-01-22 |
@@ -1950,7 +1950,7 @@
 | [Paper Trails](https://open.spotify.com/track/1lk7GZY3qP2LCRslE9pXki) | [King Dead](https://open.spotify.com/artist/4V4u70VKUuR6WNRQgfUjc4) | [King Dead](https://open.spotify.com/album/1s7Kbr7RRnXbMaWImSYC1L) | 9:12 | 2025-12-27 | 2026-01-22 |
 | [Paracetamol](https://open.spotify.com/track/3PgbBtLJi2MQ3MeWOy3u8C) | [Vitamin Dead](https://open.spotify.com/artist/0HYZ4yzHvtXD5dgts4G4n3) | [Paracetamol](https://open.spotify.com/album/6Sc3HRkHaktWhLjfUeA7UC) | 2:22 | 2026-09-03 | 2026-10-04 |
 | [Paradust](https://open.spotify.com/track/27ekYjKIHUJO3d4y8xJGkY) | [HEADCANNON](https://open.spotify.com/artist/2tStR3BVxSg9R87VXBaVCq) | [Sucker Bet](https://open.spotify.com/album/6mzUppPbexOulDlp66HDJl) | 4:27 | 2026-10-12 | 2026-11-12 |
-| [Paranoia](https://open.spotify.com/track/34gsr87ouP8s2JFvGuVtEO) | [Black Grouse](https://open.spotify.com/artist/5jzQOtU6ojkmCHcQhffLk4) | [Paranoia](https://open.spotify.com/album/7cztImoabH0nnQFCja9TKR) | 2:45 | 2026-10-09 |  |
+| [Paranoia](https://open.spotify.com/track/34gsr87ouP8s2JFvGuVtEO) | [Black Grouse](https://open.spotify.com/artist/5jzQOtU6ojkmCHcQhffLk4) | [Paranoia](https://open.spotify.com/album/7cztImoabH0nnQFCja9TKR) | 2:45 | 2026-10-09 | 2026-12-16 |
 | [Paranoia](https://open.spotify.com/track/5VCwbqnX5NQY8UQzIiOPAA) | [Sorin Marz](https://open.spotify.com/artist/48kGjnsvitw9XkswqhQKhn) | [Collapse](https://open.spotify.com/album/6QwYqm9CtT6WgBxz1NQ9cx) | 3:00 | 2026-05-12 | 2026-06-13 |
 | [Paranoid Clown](https://open.spotify.com/track/1kXsBAH2zE7qxkfAmWAenn) | [Sludder](https://open.spotify.com/artist/3gvJAv34H2rDst0emEFO8n) | [Paranoid Clown](https://open.spotify.com/album/4FjqObTunaclJi07rhRvWO) | 2:09 | 2026-02-02 | 2026-03-06 |
 | [Paraphernalia](https://open.spotify.com/track/7b0fz8XxexVbzS6pBP3N6n) | [RICHARICHAR](https://open.spotify.com/artist/4plmWBEKn6dN7OtE3SacfK) | [PARAPHERNALIA EP](https://open.spotify.com/album/4wW58yp1I2U4VhDXJOEMIj) | 3:14 | 2026-04-11 | 2026-05-13 |
@@ -2076,6 +2076,7 @@
 | [Quiero irme de aca](https://open.spotify.com/track/76MovDHLzCfqKoPZRxLPWG) | [Chulengos](https://open.spotify.com/artist/0yQnTg2ffha0IqbTWTvwsd) | [Disco Chulengo](https://open.spotify.com/album/33rrbWOnJKy0pEDCQDbFDH) | 1:56 | 2026-01-14 | 2026-02-03 |
 | [Quokkas serving chicken dinner](https://open.spotify.com/track/5OIJ2fCKKpoccgDyxwSiWt) | [W.C.U.](https://open.spotify.com/artist/0fYons6jBj4Vn9AE61Hgkv) | [Wir stehen hier](https://open.spotify.com/album/3hRWcsqotdRpZuLYqkLDuf) | 2:24 | 2025-12-31 | 2026-01-22 |
 | [Raccontami](https://open.spotify.com/track/1Vuatfg0KLn8LKfhysJTLg) | [Il Seme dell’Odio](https://open.spotify.com/artist/5la2YsUPhBE0i0ABd5hPJ8) | [Finché Resta Luce](https://open.spotify.com/album/1YDgzFnTt7pLL5nkxtYsid) | 3:08 | 2026-11-30 |  |
+| [Racecar](https://open.spotify.com/track/5kmv4gotEsBdNedq0o151t) | [Stew](https://open.spotify.com/artist/7mbmZJrmUeRaNQ3eMIUEFQ), [Lyla George](https://open.spotify.com/artist/2Yh3B8OtHziAIdpNYzQdWa) | [Racecar](https://open.spotify.com/album/5PvenWgFq8JQJLZ2tfZRp0) | 1:48 | 2026-12-15 |  |
 | [Radio garage](https://open.spotify.com/track/7fJU72ClbJ40XCFXb8S0xS) | [The Blue Book Project](https://open.spotify.com/artist/4vsdpjZzJltgjuNUeIsc9O) | [Radio garage](https://open.spotify.com/album/1hSIGO6O6LPmmDfduCO3tz) | 2:33 | 2026-09-25 | 2026-10-26 |
 | [Radio Silence](https://open.spotify.com/track/2pYRR2kmClRQfY13gJf7v8) | [The Savage Hearts](https://open.spotify.com/artist/0P9ejp1MT9rNQaufi5Rvq0) | [Radio Silence](https://open.spotify.com/album/0M3o34t4JsGiCei4LtzKlk) | 3:22 | 2026-01-06 | 2026-01-29 |
 | [RAGNAROK](https://open.spotify.com/track/3ganiNjhw9fWaBdVpfXDt4) | [Bjergborn](https://open.spotify.com/artist/0KS0l5gMsKpxcG8x1L5Ddn) | [GOÐAVERK](https://open.spotify.com/album/6CRNHhAB2zyIBoNMJ2QjZq) | 4:57 | 2026-02-02 | 2026-02-27 |
@@ -2648,6 +2649,7 @@
 | [The New Truth](https://open.spotify.com/track/7vRZffaACmVfs1q8UzaJEP) | [Sludder](https://open.spotify.com/artist/3gvJAv34H2rDst0emEFO8n) | [Arteries](https://open.spotify.com/album/3bp5LFD6NGbt2vWAzer0zu) | 3:15 | 2026-03-16 | 2026-04-17 |
 | [The Next Sunny Town](https://open.spotify.com/track/07lzsvXVhMn23nsQq2yqcH) | [Indricity](https://open.spotify.com/artist/13FkYlaq1njtlY98IFnlp6) | [The Next Sunny Town](https://open.spotify.com/album/2wuV8uR2jxxHrGuajbSpGr) | 4:16 | 2026-08-25 | 2026-09-25 |
 | [The Night on Fire](https://open.spotify.com/track/3H4RWWL4RAqP8ewNclLZfS) | [LuumixX](https://open.spotify.com/artist/0YM7PRuqPpBZUzqnD5Wh6n), [DJ Mokka](https://open.spotify.com/artist/2HsoBly6mGxZkMKZ0XjAyr) | [The Night on Fire](https://open.spotify.com/album/6GZszizjAdpKzt1Zbq5o7r) | 2:51 | 2025-11-28 | 2025-12-24 |
+| [The Noise](https://open.spotify.com/track/2CXk6f6SCwI4lAUrsaiGQo) | [All Our Fires](https://open.spotify.com/artist/6BVWS7lP8uQdZsdCfLkhWC) | [The Noise](https://open.spotify.com/album/1baa1tMVm8wSu9HQCk29Pe) | 3:57 | 2026-12-16 |  |
 | [The One](https://open.spotify.com/track/4H2PVXZMwH0TnSTuMfHHs2) | [Iettry](https://open.spotify.com/artist/0SaKqSGuTUgkjd3ms0iBMB) | [The One](https://open.spotify.com/album/70kBGUnNybdymYnu6x2oz4) | 2:42 | 2026-07-02 | 2026-08-26 |
 | [The One](https://open.spotify.com/track/48jclVmNBWXsphL69bRatg) | [Internet Romance](https://open.spotify.com/artist/2XeleVtPv8IBvzy6T1zHnY) | [The One](https://open.spotify.com/album/3eEmxk6Y05TnyXRRKsVasV) | 4:13 | 2026-03-05 | 2026-04-06 |
 | [The One I've Never Met Who I Long For](https://open.spotify.com/track/5gJiUz1Zvsdg3uxTSmfff2) | [Jont](https://open.spotify.com/artist/27PAZpDiy0LBXUVkQ7D2UY) | [The One I've Never Met Who I Long For](https://open.spotify.com/album/0wMwzqtR7WwKnTe9HJtRyH) | 2:59 | 2026-02-03 | 2026-02-27 |

@@ -2043,6 +2043,24 @@
     },
     {
       "album": {
+        "name": "Blues In The Night",
+        "url": "https://open.spotify.com/album/55Zdslqng0sbjyGtH64M2v"
+      },
+      "artists": [
+        {
+          "name": "Park Ji Hyeon",
+          "url": "https://open.spotify.com/artist/2CFHyUZhzBjMd5w0CPzP1Q"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218000,
+      "name": "Blues In The Night",
+      "url": "https://open.spotify.com/track/47FVxwms1m8EgiDIBultN7"
+    },
+    {
+      "album": {
         "name": "Fire Trot Semi-Finals, Three Legends Round PART 2",
         "url": "https://open.spotify.com/album/4fYhKUpf4TanrKk3XAQIIj"
       },
@@ -21176,24 +21194,6 @@
       "duration_ms": 187000,
       "name": "\uc73c\ub738 \ud0c0\ub839",
       "url": "https://open.spotify.com/track/4hc4QlUdU1EsiGQ7jqnmqf"
-    },
-    {
-      "album": {
-        "name": "\uc774 \ubc24\uc758 \ubd80\ub974\uc2a4",
-        "url": "https://open.spotify.com/album/55Zdslqng0sbjyGtH64M2v"
-      },
-      "artists": [
-        {
-          "name": "Park Ji Hyeon",
-          "url": "https://open.spotify.com/artist/2CFHyUZhzBjMd5w0CPzP1Q"
-        }
-      ],
-      "date_added": "2026-12-15",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 218000,
-      "name": "\uc774 \ubc24\uc758 \ubd80\ub974\uc2a4",
-      "url": "https://open.spotify.com/track/47FVxwms1m8EgiDIBultN7"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2BCjruDQhfl.md) - [plain]
 
 > Tracks voor de juiste vibe\. Cover: Dior & Dylisa
 
-[Spotify](https://open.spotify.com/user/spotify) - 192,818 likes - 69 songs - 3 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 192,807 likes - 69 songs - 3 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

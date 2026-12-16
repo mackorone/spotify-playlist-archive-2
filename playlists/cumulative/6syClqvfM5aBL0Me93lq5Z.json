@@ -223,6 +223,24 @@
     },
     {
       "album": {
+        "name": "God King Google",
+        "url": "https://open.spotify.com/album/4QDRB2CWlFSth8TRGxRoMs"
+      },
+      "artists": [
+        {
+          "name": "Rain McMey",
+          "url": "https://open.spotify.com/artist/2R6pdnNMUXqLyw3pFZ4LRe"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180606,
+      "name": "God King Google",
+      "url": "https://open.spotify.com/track/75Ai1lF2wr762XNR1Euimz"
+    },
+    {
+      "album": {
         "name": "Americanachronism",
         "url": "https://open.spotify.com/album/7kTXiQqgNWxeaZHq3efuVn"
       },

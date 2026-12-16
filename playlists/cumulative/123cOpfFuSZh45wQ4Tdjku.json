@@ -1067,6 +1067,32 @@
     },
     {
       "album": {
+        "name": "Bomb Pop",
+        "url": "https://open.spotify.com/album/5QJD30YJswSHp7pZGTtWqQ"
+      },
+      "artists": [
+        {
+          "name": "Studi01",
+          "url": "https://open.spotify.com/artist/6JahkHwKoCgQsAc2wxYKy3"
+        },
+        {
+          "name": "Saveraedae",
+          "url": "https://open.spotify.com/artist/4VWETuX770BlSBar73PmjU"
+        },
+        {
+          "name": "F\u00f3geti",
+          "url": "https://open.spotify.com/artist/7lNxTZX4PrTciRWhLHnkLf"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "Bomb Pop",
+      "url": "https://open.spotify.com/track/0FH54Y3UTQg6cvJXAsKZZ5"
+    },
+    {
+      "album": {
         "name": "Tundra Fox Music",
         "url": "https://open.spotify.com/album/5Mes2PsdAWigtNwpYE2wpv"
       },

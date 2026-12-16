@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-09",
-  "description": "Todos los mi\u00e9rcoles, lo nuevo de la escena independiente espa\u00f1ola. Foto: La Rate Timide.",
+  "description": "Todos los mi\u00e9rcoles, lo nuevo de la escena independiente espa\u00f1ola. Foto: sacai\u271e ",
   "name": "Fresh Finds Espa\u00f1a",
   "tracks": [
     {
@@ -10081,6 +10081,24 @@
     },
     {
       "album": {
+        "name": "Amigo Invisible",
+        "url": "https://open.spotify.com/album/52e7TnteanmCU7V4FgZp8u"
+      },
+      "artists": [
+        {
+          "name": "Juan Anselmo",
+          "url": "https://open.spotify.com/artist/59rrpl4VEJ34sIXu4JFp8W"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129000,
+      "name": "Amigo Invisible",
+      "url": "https://open.spotify.com/track/1RpcRh0s3MHrik0Jp7pNmx"
+    },
+    {
+      "album": {
         "name": "Amigo M\u00edo",
         "url": "https://open.spotify.com/album/7KhwNPJutT0njTtjWjLbaG"
       },
@@ -16452,7 +16470,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 130977,
       "name": "Baile de la reyerta",
       "url": "https://open.spotify.com/track/11XVQOjlNe1nhwFwXFR4pV"
@@ -21434,7 +21452,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 194913,
       "name": "Caballo",
       "url": "https://open.spotify.com/track/7AAM8uC7CSaRwtshPOuJ59"
@@ -25083,6 +25101,24 @@
     },
     {
       "album": {
+        "name": "Castilla es amarilla",
+        "url": "https://open.spotify.com/album/2TVKSzxEmpOpoAcMo4QvF7"
+      },
+      "artists": [
+        {
+          "name": "Agua de Madrid",
+          "url": "https://open.spotify.com/artist/11XbzasT70vQZUoUemJxfD"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172881,
+      "name": "Castilla es amarilla",
+      "url": "https://open.spotify.com/track/62KndGJykI8g8LbylQbf5j"
+    },
+    {
+      "album": {
         "name": "castillo del olvido",
         "url": "https://open.spotify.com/album/6MGY3h9pzRy3m20DUWbESP"
       },
@@ -25612,6 +25648,24 @@
       "duration_ms": 171562,
       "name": "Cena en Soho",
       "url": "https://open.spotify.com/track/59AKkrRp64AHVjzaXqb5AF"
+    },
+    {
+      "album": {
+        "name": "Cenar Chino",
+        "url": "https://open.spotify.com/album/0V0xU8QdPLXNOXbBOUcN42"
+      },
+      "artists": [
+        {
+          "name": "Pijama",
+          "url": "https://open.spotify.com/artist/04dVJZ2PkVMBWV66isRjTr"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199875,
+      "name": "Cenar Chino",
+      "url": "https://open.spotify.com/track/5aGXfDaz60HB9AahfEdCya"
     },
     {
       "album": {
@@ -37367,6 +37421,24 @@
     },
     {
       "album": {
+        "name": "deja de gritar y s\u00fabete a mi caballo",
+        "url": "https://open.spotify.com/album/0Hib4PloxSz9FiC6I7O3GR"
+      },
+      "artists": [
+        {
+          "name": "julia de arco",
+          "url": "https://open.spotify.com/artist/1xcWruysQvgQWZw3VIgYgI"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135216,
+      "name": "deja de gritar y s\u00fabete a mi caballo",
+      "url": "https://open.spotify.com/track/5DT9ukoY7aQujbCezFos4Q"
+    },
+    {
+      "album": {
         "name": "Deja las drogas",
         "url": "https://open.spotify.com/album/1pfvbgaOQpvbaNKYmxeWmY"
       },
@@ -46676,7 +46748,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 133202,
       "name": "El lim\u00f3n",
       "url": "https://open.spotify.com/track/41cKVUKXdwnSPm8RsJaYPv"
@@ -51790,7 +51862,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 172822,
       "name": "Erecciones Generales",
       "url": "https://open.spotify.com/track/0YMBdPbIT35cXGSCVn6Jol"
@@ -61904,6 +61976,24 @@
       "duration_ms": 125991,
       "name": "GRIS",
       "url": "https://open.spotify.com/track/1Uhtp4LoA7qxapCAimRaOz"
+    },
+    {
+      "album": {
+        "name": "GRISES",
+        "url": "https://open.spotify.com/album/2yUzAMIwPu32WIXne7nDp5"
+      },
+      "artists": [
+        {
+          "name": "natxo",
+          "url": "https://open.spotify.com/artist/6P7AHRoOhZJBgVjOuPL64R"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163384,
+      "name": "GRISES",
+      "url": "https://open.spotify.com/track/0EBFQKKXAljvGwi4bk4DIH"
     },
     {
       "album": {
@@ -88636,7 +88726,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 163508,
       "name": "Ma\u00f1anas de domingo",
       "url": "https://open.spotify.com/track/31U2HH0rZED6GKsf52yGnf"
@@ -112348,7 +112438,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 198000,
       "name": "over",
       "url": "https://open.spotify.com/track/0xbLBpaNupOGQZFqWhTsPH"
@@ -123295,6 +123385,24 @@
     },
     {
       "album": {
+        "name": "Que se acabe el invierno",
+        "url": "https://open.spotify.com/album/1dvPQ6KYdTgDm0VbcVEmSG"
+      },
+      "artists": [
+        {
+          "name": "HOLOGRAMMA",
+          "url": "https://open.spotify.com/artist/7akSnRWtc7SsxdZSq0Evkm"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175846,
+      "name": "Que se acabe el invierno",
+      "url": "https://open.spotify.com/track/7KMkCvyFO528tsHFGuwEee"
+    },
+    {
+      "album": {
         "name": "QUE SE SEPA",
         "url": "https://open.spotify.com/album/098VoKRfjRYLF8vtAa8PeS"
       },
@@ -132964,7 +133072,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 258576,
       "name": "SexyHOT",
       "url": "https://open.spotify.com/track/28I9DF0YnYCiVdyxIEQbFF"
@@ -148940,7 +149048,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-16",
       "duration_ms": 178278,
       "name": "Trapo",
       "url": "https://open.spotify.com/track/1pwa60GknQwUCDQpUECufS"
@@ -157111,6 +157219,24 @@
     },
     {
       "album": {
+        "name": "Venus Como Un Chaval",
+        "url": "https://open.spotify.com/album/2vhOCMUpy9aXi9ad7GdU7m"
+      },
+      "artists": [
+        {
+          "name": "Claudia Zuazo",
+          "url": "https://open.spotify.com/artist/38PTakSfrLtihwgUbgnKZV"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 279000,
+      "name": "Venus Como Un Chaval",
+      "url": "https://open.spotify.com/track/20XOMdwzS9aYMbcvo7kFXw"
+    },
+    {
+      "album": {
         "name": "Venus Geminis",
         "url": "https://open.spotify.com/album/5uLlqVN9GReo9UOAowI9Ly"
       },
@@ -162800,6 +162926,24 @@
       "duration_ms": 186214,
       "name": "Yuuuuuuuuu",
       "url": "https://open.spotify.com/track/1ltESONZwR4ypbWAcRD02U"
+    },
+    {
+      "album": {
+        "name": "Yves",
+        "url": "https://open.spotify.com/album/2aIOb2UKxKU9zLm9GnB7j1"
+      },
+      "artists": [
+        {
+          "name": "Pagafantas",
+          "url": "https://open.spotify.com/artist/3tK9yOouaJ56vcGh4uEooV"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 265424,
+      "name": "Yves",
+      "url": "https://open.spotify.com/track/0jTopkfQNWM1qOhUD8XWbS"
     },
     {
       "album": {

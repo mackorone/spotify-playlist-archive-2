@@ -1,12 +1,12 @@
 {
   "description": "The best new indie music, indie folk &amp; rock discoveries. Fresh songs for your daily chill, focus and road trips. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists. Updated daily with new releases \u2014 hit save to stay tuned!",
-  "num_followers": 1347,
+  "num_followers": 1346,
   "original_name": "New Indie Music",
   "owner": {
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAab6EkL51mYNj/nsX/jpJiUaxSL+IH",
+  "snapshot_id": "AAAadL1nMKfDon0cz6F44jUaNnEdgqcN",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -175,6 +175,22 @@
       "duration_ms": 223839,
       "name": "Kontrolle zur\u00fcck",
       "url": "https://open.spotify.com/track/5vtnTY6EHpWE8jQ7Y2VVnf"
+    },
+    {
+      "added_at": "2026-12-16 08:01:20",
+      "album": {
+        "name": "Under the Mistletoe Glow",
+        "url": "https://open.spotify.com/album/2Y4MVucRkXgkod0t6aFpPj"
+      },
+      "artists": [
+        {
+          "name": "Eric Lawrence",
+          "url": "https://open.spotify.com/artist/6UgJu34MLxR5sbUI4Ng2OT"
+        }
+      ],
+      "duration_ms": 143960,
+      "name": "Under the Mistletoe Glow - Instrumental",
+      "url": "https://open.spotify.com/track/1QQI02CIkdrmW0dJH9yaa6"
     },
     {
       "added_at": "2026-11-09 20:22:46",
@@ -2363,6 +2379,70 @@
       "duration_ms": 236000,
       "name": "Si\u00e9ntete bien",
       "url": "https://open.spotify.com/track/2DgQem0PHBaeS2SeNs3nAa"
+    },
+    {
+      "added_at": "2026-12-16 08:00:33",
+      "album": {
+        "name": "Ankhiyan Samandar",
+        "url": "https://open.spotify.com/album/7Cw5vxfcJ9wKYQgNoccJRK"
+      },
+      "artists": [
+        {
+          "name": "prabrish",
+          "url": "https://open.spotify.com/artist/0hpuTfpwAuIRSHER2Sk3XR"
+        }
+      ],
+      "duration_ms": 210910,
+      "name": "Ankhiyan Samandar",
+      "url": "https://open.spotify.com/track/36NGv3xucEC2ae2ee8brxl"
+    },
+    {
+      "added_at": "2026-12-16 08:00:36",
+      "album": {
+        "name": "Three Good Motown Puns",
+        "url": "https://open.spotify.com/album/0rHNfIKgzKZPMRlg57Qfj5"
+      },
+      "artists": [
+        {
+          "name": "The Multides",
+          "url": "https://open.spotify.com/artist/0EBOhu8N5TYGpwRIWe1oQG"
+        }
+      ],
+      "duration_ms": 196022,
+      "name": "Three Good Motown Puns",
+      "url": "https://open.spotify.com/track/52YlgRaJn2bzOeasVwQ1Sr"
+    },
+    {
+      "added_at": "2026-12-16 08:00:43",
+      "album": {
+        "name": "it pains me so to see you go",
+        "url": "https://open.spotify.com/album/0p053FzsoFVO5XgyTzcfMa"
+      },
+      "artists": [
+        {
+          "name": "st. vertigo",
+          "url": "https://open.spotify.com/artist/70WKemDhjBfENJtnTC9qXl"
+        }
+      ],
+      "duration_ms": 238320,
+      "name": "silver glass",
+      "url": "https://open.spotify.com/track/68tSDU7kwc3fqYEFQsEX4T"
+    },
+    {
+      "added_at": "2026-12-16 08:00:43",
+      "album": {
+        "name": "Timelaps",
+        "url": "https://open.spotify.com/album/2kf64gZrr57bmI30zFv2XP"
+      },
+      "artists": [
+        {
+          "name": "DOXAN",
+          "url": "https://open.spotify.com/artist/5X246ObvluQlKKfjS2nZVJ"
+        }
+      ],
+      "duration_ms": 324000,
+      "name": "Timelaps",
+      "url": "https://open.spotify.com/track/5PYU6j7op28iiGZWhYOAzv"
     }
   ],
   "unique_name": "New Indie Music",

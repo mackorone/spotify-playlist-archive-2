@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1rq5TZtl1Z46v2gRAMtmmW.md) - [plain]
 
 > 
 
-[Ninja Tune](https://open.spotify.com/user/ninja-tune) - 32,086 likes - 106 songs - 6 hr 29 min
+[Ninja Tune](https://open.spotify.com/user/ninja-tune) - 32,096 likes - 107 songs - 6 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -114,5 +114,6 @@ pretty - [cumulative](/playlists/cumulative/1rq5TZtl1Z46v2gRAMtmmW.md) - [plain]
 | 104 | [Rising Up](https://open.spotify.com/track/3IWZTh5IP1bcrJoTLu4hWH) | [Carlita](https://open.spotify.com/artist/1GVbOnrND8b3eh2JZ4opw8), [Cleo Simone](https://open.spotify.com/artist/5J88KX5m3P3TxnoUo1h2Ne) | [Telepathy](https://open.spotify.com/album/4fA6Xs32GLxwCWIksGhJIG) | 3:20 |
 | 105 | [Modern Dystopia](https://open.spotify.com/track/6IqHpduxivldFZLl346XkU) | [DJ Seinfeld](https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q), [Peter Xan](https://open.spotify.com/artist/2szFgPvkzJHtlrmuVdhSBP) | [Modern Dystopia](https://open.spotify.com/album/3rVmNlXzEkRlsXa8l4jAU1) | 3:23 |
 | 106 | [All About You](https://open.spotify.com/track/4NCWtl5MC0XUA7cG6ztTIB) | [49th & Main](https://open.spotify.com/artist/0nnF48t4C8uqGS5HPnCN3F) | [All About You](https://open.spotify.com/album/2IJJpADlzqeKPDnCtdOHGx) | 3:13 |
+| 107 | [U & I](https://open.spotify.com/track/7eo41j7dIQhLHIn3NNEgZP) | [DJ Seinfeld](https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q) | [U & I](https://open.spotify.com/album/25pqVBr2l9TX991CVYhgIz) | 3:57 |
 
-Snapshot ID: `AAASheKJ3j0TKGPN969/iCCyyGpE1hzt`
+Snapshot ID: `AAAShsXNLX8xyiW+rOxkxv8zg0Q/KYDf`
