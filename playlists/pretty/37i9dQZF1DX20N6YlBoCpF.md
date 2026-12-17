@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX20N6YlBoCpF.md) - [plain]
 
 > Al die nuutste Afrikaanse musiek met Chris Steyn, Bernice West, Droomsindroom, Ruan Josh en meer!
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,243 likes - 100 songs - 5 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,248 likes - 100 songs - 5 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX20N6YlBoCpF.md) - [plain]
 | 99 | [Zippo](https://open.spotify.com/track/6wxS3pz5LQWFMByAQHJcOi) | [ROUX](https://open.spotify.com/artist/7DcOlr46gvsY4Mw9qIqzwZ) | [Zippo](https://open.spotify.com/album/4s7MuhvpAEi8UjFk85YEzU) | 3:33 |
 | 100 | [Vir Die Son](https://open.spotify.com/track/1Us7LmK5SCvFL0IKd8Yuiq) | [Droomsindroom](https://open.spotify.com/artist/36P4zQxOGCSabr44bXS8kW) | [Vir Die Son](https://open.spotify.com/album/1UTImZMj29h2IciSuq9Kk5) | 3:24 |
 
-Snapshot ID: `AAAAAEcjkZFOHTm0CJBaSQO++OBiJF0N`
+Snapshot ID: `AAAAAL/PXLJViO4XvJ4mpvxnPdwHUQiO`

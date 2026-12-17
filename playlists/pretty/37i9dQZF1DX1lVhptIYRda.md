@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lVhptIYRda.md) - [plain]
 
 > Join Spotify and St\. Jude in the fight against childhood cancer at MusicGives.org ❤️ Cover: Tucker Wetmore
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,605,704 likes - 50 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,605,156 likes - 50 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lVhptIYRda.md) - [plain]
 | 49 | [Moonshine](https://open.spotify.com/track/3inqjrjGhwqq77Kq1wI0zf) | [Zach Top](https://open.spotify.com/artist/4FGPzWzgjURDNT7JQ8pYgH) | [Moonshine](https://open.spotify.com/album/1LLHDptETZR8lRR5wkFS8n) | 3:08 |
 | 50 | [Kingdom of Fear](https://open.spotify.com/track/4Es6f0zquGHCrv9Hespx9W) | [Cameron Whitcomb](https://open.spotify.com/artist/6dhXvR5MsnlwYguRuqoapR) | [Kingdom of Fear](https://open.spotify.com/album/6nE9zag2eaoLn58KZSqRVZ) | 2:41 |
 
-Snapshot ID: `AAAAANPz9XhgKHikv8zSNUpHgdq1Vvqf`
+Snapshot ID: `AAAAAJ9zOJ9HPkWQJTQnH4kBu7i3CaeX`

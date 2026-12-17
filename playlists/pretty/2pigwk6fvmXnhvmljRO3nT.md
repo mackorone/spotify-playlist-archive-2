@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 
 > 
 
-[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,558 songs - 21 day 17 hr 30 min
+[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,561 songs - 21 day 17 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -8566,5 +8566,8 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 | 8556 | [Rainy Lullaby \(Feat\. Lee go do\)](https://open.spotify.com/track/50uXeJFrBdlECHpuNjxNi8) | [J.BASS](https://open.spotify.com/artist/1xIJdlCfkIVsdO5Egsu8ln), [이고도](https://open.spotify.com/artist/38XPiylfk5upjuzcr0BkZu) | [Rainy Lullaby](https://open.spotify.com/album/1WbecnYmnTwekNjaeLZyvq) | 2:39 |
 | 8557 | [Dim The Lights](https://open.spotify.com/track/3bZn4tpxnuwwexVSTqyvMg) | [James Alyn](https://open.spotify.com/artist/2kkcOVicqa6SBIZqBSUCy5) | [2019](https://open.spotify.com/album/6g4eyoBXydjgecxElEgxMM) | 4:21 |
 | 8558 | [CHASE!](https://open.spotify.com/track/0G9AVuZ44K6QKsFOX4wgJ9) | [優木せつ菜 \(CV.楠木ともり\)](https://open.spotify.com/artist/4CS5ASqHbFf9YKjlkkd2cN) | [TOKIMEKI Runners](https://open.spotify.com/album/0Q4gKnmasxP1M5f9ptBKJG) | 4:18 |
+| 8559 | [530](https://open.spotify.com/track/79mEFisvTUZcVGUxPM0dYc) | [DONDA](https://open.spotify.com/artist/1t9YWEQIh5ciiliO2C8Mew), [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x), [Ye](https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq) | [DONDA 2](https://open.spotify.com/album/1ZkGNUz1un0b3Z7EsJl3ci) | 2:02 |
+| 8560 | [リンダ リンダ](https://open.spotify.com/track/5xO0ynhnuVy9dLLOTAabac) | [パ\-ランマウム](https://open.spotify.com/artist/5I1aEYkdNib5fVrGMyREVy) | [映画「リンダ リンダ リンダ」 \(オリジナル・サウンドトラック\)](https://open.spotify.com/album/4mYQrJxldeKaHf8GDTmNYf) | 2:38 |
+| 8561 | [スマイリーを探して](https://open.spotify.com/track/0XgoXio6L2d5tFhIq0K0ty) | [Serani Poji](https://open.spotify.com/artist/6JzJhoOtjzVLZpMi3Ppz3T) | [ワンルームサバイバル](https://open.spotify.com/album/2AbeJ3WRfsuNBj60drWwWi) | 4:31 |
 
-Snapshot ID: `AAAOpfwDeEIdw6vq4MI0U0HLaL3rFUTD`
+Snapshot ID: `AAAOqIIWyk1Bkpk7UzS7werqZq7wqser`

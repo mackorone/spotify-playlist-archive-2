@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Lvxss1qTW2.md) - [plain]
 
 > The future hits of today\. Up Next: Scottyolorin
 
-[Spotify](https://open.spotify.com/user/spotify) - 126,746 likes - 80 songs - 3 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 126,796 likes - 80 songs - 3 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Lvxss1qTW2.md) - [plain]
 | 79 | [Better Than Ever](https://open.spotify.com/track/6Hajw1GZYeKFwGuXU9nSUZ) | [NO11](https://open.spotify.com/artist/1bu3a0AAJbZazQJV0tbywD), [Pa Salieu](https://open.spotify.com/artist/290nCNEce1y6rfoJiO2rK7), [SPINALL](https://open.spotify.com/artist/2NtQA3PY9chI8l65ejZLTP) | [Better Than Ever](https://open.spotify.com/album/0rxApZNEt17klwrRynMhGf) | 2:22 |
 | 80 | [Drown](https://open.spotify.com/track/5E5bLHiNsdt4G8sGuY8r2k) | [Morravey](https://open.spotify.com/artist/7CIv1IE8oNZQwpeQGHDofV) | [Little Miss Sunshine](https://open.spotify.com/album/7EYTEeaHaO8361CgGRNK7f) | 2:34 |
 
-Snapshot ID: `AAAAAHygFTepdhtEKRBniT1KGRQ0tLNn`
+Snapshot ID: `AAAAAFHAqyeizRuqNvVrthAKKiXvWM0j`

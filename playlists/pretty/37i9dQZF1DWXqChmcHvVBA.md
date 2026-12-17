@@ -2,21 +2,21 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXqChmcHvVBA.md) - [plain]
 
 ### [RKT  & Turreo](https://open.spotify.com/playlist/37i9dQZF1DWXqChmcHvVBA)
 
-> 📸 LA JOAQUI
+> 📸 Dj Tao & L\-Gante
 
-[Spotify](https://open.spotify.com/user/spotify) - 950,349 likes - 99 songs - 4 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 950,401 likes - 99 songs - 4 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [YAKUZA](https://open.spotify.com/track/0Y7LxtU53G1J25lUoGYQSU) | [La Joaqui](https://open.spotify.com/artist/60XHOAhvEBiV6BGBOv8ClM), [Martin Vegas](https://open.spotify.com/artist/0Hj71XvNxPsd4X5umdCmgp) | [YAKUZA](https://open.spotify.com/album/21ks7wa25berrzcq5qCZtK) | 2:18 |
-| 2 | [El sonido que retumba](https://open.spotify.com/track/2gHIg1ZcVEmDG4NogyNa2r) | [Lezcano Alan](https://open.spotify.com/artist/4JeRrGerAf9K5h4sp7Usjz) | [El sonido que retumba](https://open.spotify.com/album/27THwCYU41VM14Rl3ph21n) | 2:14 |
-| 3 | [BIGOTAZO](https://open.spotify.com/track/06lvZD7D36hKmmzxYHH5Ve) | [Callejero Fino](https://open.spotify.com/artist/6GRwwWAtmusrgAL5JF9Dfr), [Lea in the Mix](https://open.spotify.com/artist/1r9N4yRWfeyTu4VEWU1yoP) | [BIGOTAZO](https://open.spotify.com/album/23H48HSaJ3a82Nkt9fxr9Y) | 1:19 |
-| 4 | [Estrellas](https://open.spotify.com/track/5rtWZ8eT9XoUnQptkePm1q) | [DJ Tao](https://open.spotify.com/artist/5CA5IqbsFr4hpNLdjgO0BU), [L\-Gante](https://open.spotify.com/artist/4YYxffPVDFe9XoqqbRW6Bq) | [Primera en casa](https://open.spotify.com/album/49QJoewT4KkqK2KWW6gklM) | 2:25 |
-| 5 | [PERRA](https://open.spotify.com/track/0QQthhuTn2aYB0ZxILCf48) | [Lezcano Alan](https://open.spotify.com/artist/4JeRrGerAf9K5h4sp7Usjz) | [PERRA](https://open.spotify.com/album/3v7GytozWQfABUcQ09OqFB) | 2:03 |
-| 6 | [WANDA NARA](https://open.spotify.com/track/2tQLMiPffqSsHdQEUvlwfT) | [La Joaqui](https://open.spotify.com/artist/60XHOAhvEBiV6BGBOv8ClM), [Martin Vegas](https://open.spotify.com/artist/0Hj71XvNxPsd4X5umdCmgp) | [WANDA NARA](https://open.spotify.com/album/6uTB0GBCq0kZHfzvRLchFB) | 2:01 |
-| 7 | [MÍA](https://open.spotify.com/track/79XRfEseZUgGESo8zfDn2b) | [Callejero Fino](https://open.spotify.com/artist/6GRwwWAtmusrgAL5JF9Dfr), [Martin Vegas](https://open.spotify.com/artist/0Hj71XvNxPsd4X5umdCmgp) | [MÍA](https://open.spotify.com/album/4yRpuHZBILhQLHsFmoIDSG) | 2:13 |
-| 8 | [NO LES DA](https://open.spotify.com/track/6pryujEohwqSNKGTW33SKE) | [Callejero Fino](https://open.spotify.com/artist/6GRwwWAtmusrgAL5JF9Dfr), [Lea in the Mix](https://open.spotify.com/artist/1r9N4yRWfeyTu4VEWU1yoP) | [MEGA CALLEJERO FINO RKT 2](https://open.spotify.com/album/5W9hkZ6wujcnIFUuj3Czzz) | 1:20 |
-| 9 | [Tropihuella](https://open.spotify.com/track/0ydQX3nxc7i7nboQ7l5xph) | [DJ Tao](https://open.spotify.com/artist/5CA5IqbsFr4hpNLdjgO0BU), [Ponte Perro](https://open.spotify.com/artist/2I223MQt4d0n5rhwLdlEq5) | [Primera en casa](https://open.spotify.com/album/49QJoewT4KkqK2KWW6gklM) | 1:57 |
+| 1 | [Estrellas](https://open.spotify.com/track/5rtWZ8eT9XoUnQptkePm1q) | [DJ Tao](https://open.spotify.com/artist/5CA5IqbsFr4hpNLdjgO0BU), [L\-Gante](https://open.spotify.com/artist/4YYxffPVDFe9XoqqbRW6Bq) | [Primera en casa](https://open.spotify.com/album/49QJoewT4KkqK2KWW6gklM) | 2:25 |
+| 2 | [YAKUZA](https://open.spotify.com/track/0Y7LxtU53G1J25lUoGYQSU) | [La Joaqui](https://open.spotify.com/artist/60XHOAhvEBiV6BGBOv8ClM), [Martin Vegas](https://open.spotify.com/artist/0Hj71XvNxPsd4X5umdCmgp) | [YAKUZA](https://open.spotify.com/album/21ks7wa25berrzcq5qCZtK) | 2:18 |
+| 3 | [El sonido que retumba](https://open.spotify.com/track/2gHIg1ZcVEmDG4NogyNa2r) | [Lezcano Alan](https://open.spotify.com/artist/4JeRrGerAf9K5h4sp7Usjz) | [El sonido que retumba](https://open.spotify.com/album/27THwCYU41VM14Rl3ph21n) | 2:14 |
+| 4 | [BIGOTAZO](https://open.spotify.com/track/06lvZD7D36hKmmzxYHH5Ve) | [Callejero Fino](https://open.spotify.com/artist/6GRwwWAtmusrgAL5JF9Dfr), [Lea in the Mix](https://open.spotify.com/artist/1r9N4yRWfeyTu4VEWU1yoP) | [BIGOTAZO](https://open.spotify.com/album/23H48HSaJ3a82Nkt9fxr9Y) | 1:19 |
+| 5 | [Tropihuella](https://open.spotify.com/track/0ydQX3nxc7i7nboQ7l5xph) | [DJ Tao](https://open.spotify.com/artist/5CA5IqbsFr4hpNLdjgO0BU), [Ponte Perro](https://open.spotify.com/artist/2I223MQt4d0n5rhwLdlEq5) | [Primera en casa](https://open.spotify.com/album/49QJoewT4KkqK2KWW6gklM) | 1:57 |
+| 6 | [PERRA](https://open.spotify.com/track/0QQthhuTn2aYB0ZxILCf48) | [Lezcano Alan](https://open.spotify.com/artist/4JeRrGerAf9K5h4sp7Usjz) | [PERRA](https://open.spotify.com/album/3v7GytozWQfABUcQ09OqFB) | 2:03 |
+| 7 | [WANDA NARA](https://open.spotify.com/track/2tQLMiPffqSsHdQEUvlwfT) | [La Joaqui](https://open.spotify.com/artist/60XHOAhvEBiV6BGBOv8ClM), [Martin Vegas](https://open.spotify.com/artist/0Hj71XvNxPsd4X5umdCmgp) | [WANDA NARA](https://open.spotify.com/album/6uTB0GBCq0kZHfzvRLchFB) | 2:01 |
+| 8 | [MÍA](https://open.spotify.com/track/79XRfEseZUgGESo8zfDn2b) | [Callejero Fino](https://open.spotify.com/artist/6GRwwWAtmusrgAL5JF9Dfr), [Martin Vegas](https://open.spotify.com/artist/0Hj71XvNxPsd4X5umdCmgp) | [MÍA](https://open.spotify.com/album/4yRpuHZBILhQLHsFmoIDSG) | 2:13 |
+| 9 | [NO LES DA](https://open.spotify.com/track/6pryujEohwqSNKGTW33SKE) | [Callejero Fino](https://open.spotify.com/artist/6GRwwWAtmusrgAL5JF9Dfr), [Lea in the Mix](https://open.spotify.com/artist/1r9N4yRWfeyTu4VEWU1yoP) | [MEGA CALLEJERO FINO RKT 2](https://open.spotify.com/album/5W9hkZ6wujcnIFUuj3Czzz) | 1:20 |
 | 10 | [RALLY RKT](https://open.spotify.com/track/50cvu5bC8yxm5Jml6uhJv1) | [Ponte Perro](https://open.spotify.com/artist/2I223MQt4d0n5rhwLdlEq5) | [RALLY RKT](https://open.spotify.com/album/6fENA6vbTJV2pceXO0c74W) | 2:10 |
 | 11 | [MAYONESA](https://open.spotify.com/track/3WQUldTRSMLO5mIElhHzb8) | [DobleP](https://open.spotify.com/artist/2eXWodjj5K1vVq2CSjl036), [Ventu](https://open.spotify.com/artist/3yi6WvXQcDeVjqHRSMi9D6), [Matt Sebastian](https://open.spotify.com/artist/47LeSViBakxCTkCjQ1NYdt), [VERNAZ](https://open.spotify.com/artist/1CbPE1OSRQZheK22pe5T57) | [LA ÚLTIMA PARADA](https://open.spotify.com/album/0PYnrbWKLplX2dPjsCod1A) | 1:50 |
 | 12 | [AUTOMOVIL](https://open.spotify.com/track/1zevLuf24oKHPlrGycvrzT) | [Salastkbron](https://open.spotify.com/artist/3WMlRpW5JWuDI95TcEWt3r) | [AUTOMOVIL](https://open.spotify.com/album/1MIeD2YR6SwNL4nxlgQvqR) | 2:48 |
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXqChmcHvVBA.md) - [plain]
 | 98 | [Que Explote](https://open.spotify.com/track/78lhT9AhhHv53wYiR9JOrQ) | [El negro tecla](https://open.spotify.com/artist/6M6pyt8k3EjvbFo1pZFS75), [Nahuel The Coach](https://open.spotify.com/artist/0hlv0auaYL5p7H0M27Gtrg) | [Que Explote](https://open.spotify.com/album/2ikm0etD5vqrXUnu8vtTNx) | 2:43 |
 | 99 | [SUPUESTAMENTE](https://open.spotify.com/track/1NSFGv6QemZiHiZfMY7F46) | [elaggume](https://open.spotify.com/artist/5RopQXy9tobYADC0GZyLVb), [Pereiraremix](https://open.spotify.com/artist/0sE8WmITfzXJwYGdtbo8B0) | [SUPUESTAMENTE](https://open.spotify.com/album/45Aq4OYxS70A7L6mwQWr2T) | 2:18 |
 
-Snapshot ID: `AAAAACUNcksT2c8MbmeUQS0axSfw7xIL`
+Snapshot ID: `AAAAABeXxq5JS5wTvpvpMqGuFlZsM6gL`

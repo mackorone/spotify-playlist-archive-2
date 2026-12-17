@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 
 > Neue Musik von Imagine Dragons, Lil Baby, ZAH1DE, The Chainsmokers, Roosevelt & vielen mehr!
 
-[Spotify](https://open.spotify.com/user/spotify) - 940,018 likes - 68 songs - 3 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 939,976 likes - 68 songs - 3 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,4 +77,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 | 67 | [LIFETIME](https://open.spotify.com/track/2yYxn5L2D4L7FrPTAdDvy4) | [M Huncho](https://open.spotify.com/artist/491U1PrV1EoQuhM0aUCn9r) | [LIFETIME](https://open.spotify.com/album/76gBx5vYxMTw89AsHGkon5) | 3:30 |
 | 68 | [Part of Me](https://open.spotify.com/track/6QSA3LJG6ZHoj3Xrxs9d2m) | [Noa Dear](https://open.spotify.com/artist/22pvoqQ30AljyB7Vxi0F0U) | [Part of Me](https://open.spotify.com/album/37MGk01Epd1rDYiOq4jN25) | 3:24 |
 
-Snapshot ID: `AAAAANM53ZP8jePV5/5P1KVsixL/559c`
+Snapshot ID: `AAAAADT5FKIR6HBXpbFX0TNUO95/wq42`

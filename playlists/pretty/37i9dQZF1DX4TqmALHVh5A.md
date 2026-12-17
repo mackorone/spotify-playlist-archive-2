@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4TqmALHVh5A.md) - [plain]
 
 > La scène française branchée sur courant alternatif\. Photo: BLOWSOM.
 
-[Spotify](https://open.spotify.com/user/spotify) - 119,884 likes - 49 songs - 2 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 119,880 likes - 49 songs - 2 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4TqmALHVh5A.md) - [plain]
 | 48 | [Amour cowboy](https://open.spotify.com/track/50a2na7jfYRMMaTk27H00T) | [Elle en été](https://open.spotify.com/artist/3clftljp65DnlVlGRRneEW) | [qui es\-tu \(pour de vrai\) ?](https://open.spotify.com/album/5Rd8KY6vAN3iVuf2yvJJPN) | 2:27 |
 | 49 | [L'inconscience de la mer](https://open.spotify.com/track/3OKveSrqgOY2FBz9Jff24n) | [La Foudre](https://open.spotify.com/artist/6BaPvVeHpgRiJPxj0OfFbg) | [L'inconscience de la mer](https://open.spotify.com/album/6j7cjZrdf3d3Pdx6LHcNKZ) | 3:28 |
 
-Snapshot ID: `AAAAAPtudWWFaGS+JmCUDsWcUBL6xE1W`
+Snapshot ID: `AAAAAJCSJIjCfbqyLBImpB3IxkG6jOQV`

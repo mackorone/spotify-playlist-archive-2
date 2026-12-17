@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,572 songs - 12 day 23 hr 50 min
+5,574 songs - 12 day 23 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -952,6 +952,7 @@
 | [Core 'E Napule](https://open.spotify.com/track/6DChRh7VWzjW7BasHalJIy) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Bella Napoli](https://open.spotify.com/album/3NXa6sKx07JAVNXVjJhgUA) | 3:50 | 2025-09-18 |  |
 | [Core 'E Napule \(another\)](https://open.spotify.com/track/1vMxpQWtiokOkSSSYojUJf) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Bella Napoli](https://open.spotify.com/album/3NXa6sKx07JAVNXVjJhgUA) | 3:25 | 2025-05-27 |  |
 | [CORPORATE INDIE BAND.](https://open.spotify.com/track/6oYBqFfCLBkxv3tgjaFJvX) | [Swansea Sound](https://open.spotify.com/artist/4a46xFkb4UbninRPwylTa9) | [CORPORATE INDIE BAND.](https://open.spotify.com/album/6KRloQE0WDvde6t6m3gyjF) | 3:35 | 2025-11-05 |  |
+| [Corteza](https://open.spotify.com/track/2uDkkzQD9ePPyuewBZncRh) | [LLPana](https://open.spotify.com/artist/4QWfgpilKrrmsF5yU9lDtk) | [Corteza](https://open.spotify.com/album/3qVYsp21NvlmKu11DRzJTl) | 3:28 | 2026-12-16 |  |
 | [Cosmic Connection](https://open.spotify.com/track/0gdnO5z2rOwJleoFEpiCiv) | [Willow Creek](https://open.spotify.com/artist/1Dl4eYUATA4sTfXHPYEZnF) | [Unfolding Joy](https://open.spotify.com/album/1qPiWwek5lSYMsWgc5juKW) | 5:39 | 2026-04-29 |  |
 | [Cosmic Connection \(rocky\)](https://open.spotify.com/track/6gEYhazwHEDUl9Uo7v75PY) | [Willow Creek](https://open.spotify.com/artist/1Dl4eYUATA4sTfXHPYEZnF) | [Unfolding Joy](https://open.spotify.com/album/1qPiWwek5lSYMsWgc5juKW) | 5:09 | 2026-04-29 |  |
 | [Cosmic Dance Party](https://open.spotify.com/track/5IL54VZhR8IBa89dGitk0Y) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Dance party](https://open.spotify.com/album/4WVqgRgI0JXVNMrPExMSvf) | 2:23 | 2025-09-12 |  |
@@ -3586,6 +3587,7 @@
 | [Outlaw](https://open.spotify.com/track/6rGaEVsfWKNjsciPwtXQpC) | [Sunset Black](https://open.spotify.com/artist/3pARkfTZuMZlfV8WujY3gk), [Gent Jack](https://open.spotify.com/artist/2AbQjpqeCOrrCZfMPYlfeY) | [Outlaw](https://open.spotify.com/album/7sVv57xJ2OgY0tTX902Dno) | 2:24 | 2026-05-11 |  |
 | [Outlaw Skirt](https://open.spotify.com/track/4XJvokji3XG9cUZKeySQ2W) | [The Twinpims](https://open.spotify.com/artist/6UrRv5Q70wkn1urhQBqItL) | [Outlaw Skirt](https://open.spotify.com/album/5BDmrCwm1kQCo46Rsrmmq7) | 2:43 | 2026-05-07 |  |
 | [OUTSIDE INSIDE](https://open.spotify.com/track/2rezhgCrZIjXalg8hRl6PS) | [AN.GA](https://open.spotify.com/artist/48MGjcil56lYnTupg2P3Vm) | [OUTSIDE INSIDE](https://open.spotify.com/album/3qP9IXW5Il0PEraTKQ3ksZ) | 3:38 | 2025-05-31 |  |
+| [Over It](https://open.spotify.com/track/2kj6TZScNoIT7XkmHaNzf5) | [Michael Barrow & the Tourists](https://open.spotify.com/artist/1mhe70fSiQDyc16JVlhBUE) | [Over It](https://open.spotify.com/album/2QMH3GnAnZDiHobPxWdlYI) | 3:11 | 2026-12-17 |  |
 | [Overdrive](https://open.spotify.com/track/2Tn8LRCMlEMA3VWzMKn07v) | [Riptide River](https://open.spotify.com/artist/34jMmxTuTBIR5DnbUE9AkX) | [Overdrive](https://open.spotify.com/album/2enRTMrOe25fNz0EtZ3rBp) | 2:48 | 2025-09-26 |  |
 | [Overflowing with Joy](https://open.spotify.com/track/5DcNKSzVspTK6quIdB2eb6) | [Yoga Meditation](https://open.spotify.com/artist/6bXLqExfY3jgaJU0Uuyhd2) | [Zazen Meditation](https://open.spotify.com/album/6wu0bKtuotQ0bV8N3Y1ieR) | 4:27 | 2025-06-04 |  |
 | [OverTh!nking](https://open.spotify.com/track/0HhzQxtC4tF558LQINYrsK) | [LUCKI](https://open.spotify.com/artist/5tQMB0cuNXdCtzovGt55uD) | [OverTh!nking](https://open.spotify.com/album/5BBgGOiNfWKdnHGmYaUjqb) | 1:35 | 2025-07-28 |  |

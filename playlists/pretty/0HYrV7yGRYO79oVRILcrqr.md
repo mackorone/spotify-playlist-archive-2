@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,090 likes - 198 songs - 12 hr 35 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,091 likes - 201 songs - 12 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -206,5 +206,8 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 196 | [Страшная сила](https://open.spotify.com/track/4Pd2JFchSJb8svVhszInOF) | [два человека](https://open.spotify.com/artist/7gGbw0UB6Ce83qzGSKsKqJ) | [Страшная сила](https://open.spotify.com/album/3vO07Fxz9h4RciOjjCEOBo) | 3:41 |
 | 197 | [Acceptance](https://open.spotify.com/track/7lXThBSVnTLF5aKiJ9BLuJ) | [South of the Sun](https://open.spotify.com/artist/0RbXSaNSsVfaIXgw9lOCMy) | [Tree of Life, Pt\. 1](https://open.spotify.com/album/3MGhy09ZHc1iBkOV1qkQmD) | 8:18 |
 | 198 | [SIGHT SEEKER \- Live](https://open.spotify.com/track/2D5NTLWMMGmnWyE2yZwB7N) | [Trinity Aliens](https://open.spotify.com/artist/474QILfXBzOPrLt52iN4R0) | [SIGHT SEEKER \(Live\)](https://open.spotify.com/album/28zlMrsCBzvam1G7Rb5mNI) | 4:24 |
+| 199 | [Angel o Demonio](https://open.spotify.com/track/2WB7oIzoI9eM9O9wSc32Gy) | [El Bardo](https://open.spotify.com/artist/6eljOiTOJ80xq0cTLxWHWO) | [Angel o Demonio](https://open.spotify.com/album/6f7jcF88aFAtdRsW5JbXND) | 3:52 |
+| 200 | [Crazy Ways](https://open.spotify.com/track/6tYtj02WIBtCOiBZzPnBxK) | [Martin Bennett](https://open.spotify.com/artist/1VmiZoekRuEgjav7sfxNgU) | [Crazy Ways](https://open.spotify.com/album/4XpMqrhjCqcPjtlNanOAlq) | 3:33 |
+| 201 | [The Power of Love](https://open.spotify.com/track/5wEKd1SU8tgkVK7IzSqiI1) | [Carl Speaks](https://open.spotify.com/artist/4kYWW4xqLmYW5ocMbp2xwY) | [Back to the Love](https://open.spotify.com/album/0cRpXv6h8Jm8rsa3jb4J2m) | 4:09 |
 
-Snapshot ID: `AAAN5wgMa8A/WMnMDQ7bJTlNEF2mdB60`
+Snapshot ID: `AAAN6nPrsCrOhAYh/L+p5uI6f1O5Ylx0`

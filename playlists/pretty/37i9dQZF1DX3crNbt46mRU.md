@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 
 > This week's top new releases, including Imagine Dragons, Lil Baby, Monet192, The Chainsmokers, ZAH1DE & many more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,620 likes - 84 songs - 4 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,621 likes - 84 songs - 4 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -93,4 +93,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 | 83 | [LIFETIME](https://open.spotify.com/track/2yYxn5L2D4L7FrPTAdDvy4) | [M Huncho](https://open.spotify.com/artist/491U1PrV1EoQuhM0aUCn9r) | [LIFETIME](https://open.spotify.com/album/76gBx5vYxMTw89AsHGkon5) | 3:30 |
 | 84 | [Part of Me](https://open.spotify.com/track/6QSA3LJG6ZHoj3Xrxs9d2m) | [Noa Dear](https://open.spotify.com/artist/22pvoqQ30AljyB7Vxi0F0U) | [Part of Me](https://open.spotify.com/album/37MGk01Epd1rDYiOq4jN25) | 3:24 |
 
-Snapshot ID: `AAAAAGpv48F76/HKPd6TVnX61VZT2RUL`
+Snapshot ID: `AAAAANMhrolpG827zpByo9qYXuA6c4Kj`

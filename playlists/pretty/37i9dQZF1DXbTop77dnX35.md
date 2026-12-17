@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 
 > New Music from Flavour, Teni, Blaqbonez,   Bien, Mr Eazi, Rich the Kid and more
 
-[Spotify](https://open.spotify.com/user/spotify) - 235,465 likes - 57 songs - 2 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 235,503 likes - 57 songs - 2 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -66,4 +66,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 | 56 | [Mi Amor](https://open.spotify.com/track/680LIDhsE2MqnxKMCaSdLt) | [Lemon Adisa](https://open.spotify.com/artist/12rRvGu4TetZ3pcPLBZQz3) | [Lemonade](https://open.spotify.com/album/0xBytzu18TCXqHMaBE8Vbh) | 2:26 |
 | 57 | [Chokolo \- Demo](https://open.spotify.com/track/2H4fQDWElvWZspRDPjinW6) | [StarrJay](https://open.spotify.com/artist/7AxvbckwKGtP7HWqMcnM5M) | [Chokolo \(Demo\)](https://open.spotify.com/album/2HkR0bhEmrGuCRUDWnAPzQ) | 2:26 |
 
-Snapshot ID: `AAAAALLcNCmWfgx5OaowV3HAETh/MnPi`
+Snapshot ID: `AAAAAB/rxeyw0t4TLu3R8uSj3wAstDUV`

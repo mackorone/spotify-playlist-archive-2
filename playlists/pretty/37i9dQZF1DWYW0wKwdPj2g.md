@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYW0wKwdPj2g.md) - [plain]
 
 > In the mood for live Christian and Gospel music? This is the one\. Cover: Kaestrings
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,375 likes - 100 songs - 14 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,420 likes - 100 songs - 14 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYW0wKwdPj2g.md) - [plain]
 | 99 | [Miracles \- Live](https://open.spotify.com/track/3Q5qMXzeGQLF8yBYORBBEC) | [Kingdmusic](https://open.spotify.com/artist/3BJmyFO1PAwy3kW5YzdvQL), [Yanga](https://open.spotify.com/artist/6hYAMcoLpV4o9xxjXrPfsr) | [Miracles \(Live\)](https://open.spotify.com/album/5ot55zEgaTcXoVGF5Rn7Tc) | 10:55 |
 | 100 | [My Lover \(Live\)](https://open.spotify.com/track/2GYMuD74LVwPQRz5KrFzid) | [Mercy Chinwo](https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp) | [My Lover \(Live\)](https://open.spotify.com/album/2C37Rmrh9wdDDFNii8pfCq) | 7:15 |
 
-Snapshot ID: `AAAAANv9jZIUxJgZT+knV7UBm2NZ7Y9J`
+Snapshot ID: `AAAAAEmb+jskP0XArZ8Hs8xEFqy6AzD9`

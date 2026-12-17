@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXQXM7agvwjO.md) - [plain]
 
 > Hottest indie sounds from Asia\. Cover: IV of Spades \(Philippines\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 150,207 likes - 100 songs - 6 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 150,204 likes - 100 songs - 6 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXQXM7agvwjO.md) - [plain]
 | 99 | [Mt\. Whateverest](https://open.spotify.com/track/0ea3Hxi24z3KGVj1QSuQKm) | [The F16s](https://open.spotify.com/artist/5PVlXEAvlt6SfYpWBYTM4C) | [Mt\. Whateverest](https://open.spotify.com/album/0V92BX3phDqZkAKFpcPYww) | 4:01 |
 | 100 | [In Love](https://open.spotify.com/track/6YbbP3KeuaWkp1rfeTc5sp) | [Galdive](https://open.spotify.com/artist/0aMrhUHnOzfiPcMc2PGiaT) | [In Love](https://open.spotify.com/album/3dURM2tziLzPaTXD7ZpCGp) | 2:43 |
 
-Snapshot ID: `AAAAAEcKqQ/Pwn5oI0ECzxrymziMgSoF`
+Snapshot ID: `AAAAAPyI1bRSG3896316Vof3dMorWYpK`

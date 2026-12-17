@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ViL9RcFABv.md) - [plain]
 
 > Uma playlist de pura alma pop! Foto: Lucas Maia
 
-[Spotify](https://open.spotify.com/user/spotify) - 124,571 likes - 75 songs - 4 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 124,576 likes - 75 songs - 4 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ViL9RcFABv.md) - [plain]
 | 74 | [As Coisas Mais Lindas](https://open.spotify.com/track/2Q2h6whOKs095Q4G9z8I1E) | [Tiago Nacarato](https://open.spotify.com/artist/3mwYj8Nb9VZbAnLpli7l8X) | [As Coisas Mais Lindas](https://open.spotify.com/album/4bcESBW9Altd4nYxVIYqbW) | 4:01 |
 | 75 | [Deixa Doer](https://open.spotify.com/track/4ba1ODbItagL18R4D6Ozk6) | [M1ke](https://open.spotify.com/artist/3tQ4msrV9tC9rzrAUK3mdv), [Beatriz Felício](https://open.spotify.com/artist/6nZmaIuTbjARpkPABXWu8T), [LilBoy Bruce](https://open.spotify.com/artist/7tXm14yok4jpYlP6RB5QMn) | [Deixa Doer](https://open.spotify.com/album/58EHe5gxvijrBVl1CsTcTi) | 3:14 |
 
-Snapshot ID: `AAAAAEDbsuo13CdNPj0KRg2JeecNGlSN`
+Snapshot ID: `AAAAAPefmvrL4N0dJbagDlPyuowuTVnW`

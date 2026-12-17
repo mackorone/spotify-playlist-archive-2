@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ROOw5S4Xdq.md) - [plain]
 
 > Ouça os últimos lançamentos da música Cristã\. Foto: Julliany Souza
 
-[Spotify](https://open.spotify.com/user/spotify) - 387,173 likes - 49 songs - 4 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 387,208 likes - 49 songs - 4 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ROOw5S4Xdq.md) - [plain]
 | 48 | [Evangelho de Fariseus](https://open.spotify.com/track/6Nqvhdv1gYfew3ty24Vuit) | [AYMEÊ](https://open.spotify.com/artist/2ab8aC5t1MroJyBCYV1FWD) | [Artista Estranha](https://open.spotify.com/album/2nHRFb6CqXmSjgP2GMPo98) | 5:09 |
 | 49 | [Jesus é Demais \(Ao Vivo\)](https://open.spotify.com/track/7vbNocLRdHoWa8jIxuIrBW) | [Família Cavalcanty](https://open.spotify.com/artist/68ClCwCtcofBZISAuAB5NU) | [Jesus é Demais \(Ao Vivo\)](https://open.spotify.com/album/6YjKvktA01WrFrAwhbjNx2) | 3:29 |
 
-Snapshot ID: `AAAAAMthw5LdRhlxKzgucxpvp+TBEImi`
+Snapshot ID: `AAAAAEKQ0kdAybRDHMmxQcHPESOMl91H`

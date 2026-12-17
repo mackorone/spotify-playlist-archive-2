@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1E4BblKgmiu0DK.md) - [plain]
 | 49 | [Suffer](https://open.spotify.com/track/1MZX9N4qyJXVYaov5qO7qG) | [Die Mannequin](https://open.spotify.com/artist/4dsQdwx28xN2CRQn39V66C) | [FINO + BLEED](https://open.spotify.com/album/2BhBF3MkIPQiUroerXpjNA) | 2:42 |
 | 50 | [Groupie](https://open.spotify.com/track/68eyV7PfPk2SE066AbZ2Hj) | [Cassie Steele](https://open.spotify.com/artist/7hLUUmcH0567GWqnQLy75X) | [Destructo Doll](https://open.spotify.com/album/7rKgMO4NUPEw2q8XEcv4IW) | 2:58 |
 
-Snapshot ID: `AAAAAHJ5moFgBHdj0I3wUvnNq2JhkECV`
+Snapshot ID: `AAAAAJnsKR6rw4GbbrZyZRZq6E+YGC4E`

@@ -2,7 +2,7 @@
 
 ### [RKT  & Turreo](https://open.spotify.com/playlist/37i9dQZF1DWXqChmcHvVBA)
 
-> 📸 LA JOAQUI
+> 📸 Dj Tao & L\-Gante
 
 346 songs - 15 hr 35 min
 

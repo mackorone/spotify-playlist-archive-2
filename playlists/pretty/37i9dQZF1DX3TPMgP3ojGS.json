@@ -1,29 +1,13 @@
 {
   "description": "Soft (the quietest of them all), subtle, no words needed. Take a sip and enjoy the music of composers from around the world.",
-  "num_followers": 490602,
+  "num_followers": 490656,
   "original_name": "Coffee and Piano",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJwI0BuYuR0bVVnwp8Mjlv3l9OIw",
+  "snapshot_id": "AAAAABieiz030Rr6Z3wuG9Ji4BVMXG3X",
   "tracks": [
-    {
-      "added_at": "2026-05-08 09:59:25",
-      "album": {
-        "name": "Cataverdis",
-        "url": "https://open.spotify.com/album/7tGqajhsfJf24VmrE96j9s"
-      },
-      "artists": [
-        {
-          "name": "Ren Lockhart",
-          "url": "https://open.spotify.com/artist/2o6Pj478mXZrEZbEFnAbXp"
-        }
-      ],
-      "duration_ms": 149629,
-      "name": "Cataverdis",
-      "url": "https://open.spotify.com/track/6Qqto6duuFLcAUvTEsacwS"
-    },
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
@@ -39,6 +23,22 @@
       "duration_ms": 155500,
       "name": "Arbor",
       "url": "https://open.spotify.com/track/0BDaM0EnJiCl6jmWAIERk3"
+    },
+    {
+      "added_at": "2026-05-08 09:59:25",
+      "album": {
+        "name": "Cataverdis",
+        "url": "https://open.spotify.com/album/7tGqajhsfJf24VmrE96j9s"
+      },
+      "artists": [
+        {
+          "name": "Ren Lockhart",
+          "url": "https://open.spotify.com/artist/2o6Pj478mXZrEZbEFnAbXp"
+        }
+      ],
+      "duration_ms": 149629,
+      "name": "Cataverdis",
+      "url": "https://open.spotify.com/track/6Qqto6duuFLcAUvTEsacwS"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -323,22 +323,6 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
-        "name": "Les Soir",
-        "url": "https://open.spotify.com/album/2pRy5vvv9wU2guTJuw1X9m"
-      },
-      "artists": [
-        {
-          "name": "Mes Croquis",
-          "url": "https://open.spotify.com/artist/7p0rpxmlHJrDNXr8CP2JhW"
-        }
-      ],
-      "duration_ms": 144875,
-      "name": "Les Soir",
-      "url": "https://open.spotify.com/track/0WM2fu4FoREAkHiD25SAOj"
-    },
-    {
-      "added_at": "2026-05-08 09:59:25",
-      "album": {
         "name": "Quiet Eyes",
         "url": "https://open.spotify.com/album/1KnEqKgjw9ryJcHvIgKHL0"
       },
@@ -351,6 +335,22 @@
       "duration_ms": 141451,
       "name": "Quiet Eyes",
       "url": "https://open.spotify.com/track/2oafUifmaR1uBS3o9o7uLO"
+    },
+    {
+      "added_at": "2026-05-08 09:59:25",
+      "album": {
+        "name": "Les Soir",
+        "url": "https://open.spotify.com/album/2pRy5vvv9wU2guTJuw1X9m"
+      },
+      "artists": [
+        {
+          "name": "Mes Croquis",
+          "url": "https://open.spotify.com/artist/7p0rpxmlHJrDNXr8CP2JhW"
+        }
+      ],
+      "duration_ms": 144875,
+      "name": "Les Soir",
+      "url": "https://open.spotify.com/track/0WM2fu4FoREAkHiD25SAOj"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -419,22 +419,6 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
-        "name": "D\u00e9sir",
-        "url": "https://open.spotify.com/album/6ebN9IykUukkxB4bdMxs3t"
-      },
-      "artists": [
-        {
-          "name": "Valerie Renaud",
-          "url": "https://open.spotify.com/artist/1GgQvtLPuHNOXTFtsUO7Lq"
-        }
-      ],
-      "duration_ms": 163479,
-      "name": "D\u00e9sir",
-      "url": "https://open.spotify.com/track/3yeIp7ZvFx2WGhsdPqIj8Z"
-    },
-    {
-      "added_at": "2026-05-08 09:59:25",
-      "album": {
         "name": "Peace flow",
         "url": "https://open.spotify.com/album/26L1oUjqDrhosLQuYdHAcm"
       },
@@ -463,6 +447,22 @@
       "duration_ms": 128724,
       "name": "Evening Star",
       "url": "https://open.spotify.com/track/5HbLcDxxjtJ0800p6RjoeH"
+    },
+    {
+      "added_at": "2026-05-08 09:59:25",
+      "album": {
+        "name": "D\u00e9sir",
+        "url": "https://open.spotify.com/album/6ebN9IykUukkxB4bdMxs3t"
+      },
+      "artists": [
+        {
+          "name": "Valerie Renaud",
+          "url": "https://open.spotify.com/artist/1GgQvtLPuHNOXTFtsUO7Lq"
+        }
+      ],
+      "duration_ms": 163479,
+      "name": "D\u00e9sir",
+      "url": "https://open.spotify.com/track/3yeIp7ZvFx2WGhsdPqIj8Z"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -547,18 +547,18 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
-        "name": "Lofoten",
-        "url": "https://open.spotify.com/album/0FsLOcwk1jL1yB1e64LKXD"
+        "name": "Fiume",
+        "url": "https://open.spotify.com/album/7o91RvyJGtNZmoVe68zkSk"
       },
       "artists": [
         {
-          "name": "Otto Noir",
-          "url": "https://open.spotify.com/artist/7mpTE0q7VN3TGP1kpn4uIS"
+          "name": "Carluccio",
+          "url": "https://open.spotify.com/artist/06bxyT4bXPZaKsInaJ75UL"
         }
       ],
-      "duration_ms": 161913,
-      "name": "Lofoten",
-      "url": "https://open.spotify.com/track/3cn7PHrN7FdhOrH2wqPeKe"
+      "duration_ms": 140124,
+      "name": "Fiume",
+      "url": "https://open.spotify.com/track/0kpHSnJTru2qYTk0WFDsyA"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -595,18 +595,18 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
-        "name": "Fiume",
-        "url": "https://open.spotify.com/album/7o91RvyJGtNZmoVe68zkSk"
+        "name": "Lofoten",
+        "url": "https://open.spotify.com/album/0FsLOcwk1jL1yB1e64LKXD"
       },
       "artists": [
         {
-          "name": "Carluccio",
-          "url": "https://open.spotify.com/artist/06bxyT4bXPZaKsInaJ75UL"
+          "name": "Otto Noir",
+          "url": "https://open.spotify.com/artist/7mpTE0q7VN3TGP1kpn4uIS"
         }
       ],
-      "duration_ms": 140124,
-      "name": "Fiume",
-      "url": "https://open.spotify.com/track/0kpHSnJTru2qYTk0WFDsyA"
+      "duration_ms": 161913,
+      "name": "Lofoten",
+      "url": "https://open.spotify.com/track/3cn7PHrN7FdhOrH2wqPeKe"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -643,22 +643,6 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
-        "name": "Sequoia",
-        "url": "https://open.spotify.com/album/6cczip33Jhl51tkYf5tS8E"
-      },
-      "artists": [
-        {
-          "name": "Amos Coelllo",
-          "url": "https://open.spotify.com/artist/2YbV6GhzqjW9j2ebq8ua5X"
-        }
-      ],
-      "duration_ms": 166788,
-      "name": "Sequoia",
-      "url": "https://open.spotify.com/track/0w5Kd5Vqg37VZupZCEZVhi"
-    },
-    {
-      "added_at": "2026-05-08 09:59:25",
-      "album": {
         "name": "Sakura",
         "url": "https://open.spotify.com/album/2BarWHunh4UHpIHvj1Xoka"
       },
@@ -671,6 +655,22 @@
       "duration_ms": 136421,
       "name": "Suki Desu",
       "url": "https://open.spotify.com/track/7geHCfvKGWHQ9d24S2a2aa"
+    },
+    {
+      "added_at": "2026-05-08 09:59:25",
+      "album": {
+        "name": "Sequoia",
+        "url": "https://open.spotify.com/album/6cczip33Jhl51tkYf5tS8E"
+      },
+      "artists": [
+        {
+          "name": "Amos Coelllo",
+          "url": "https://open.spotify.com/artist/2YbV6GhzqjW9j2ebq8ua5X"
+        }
+      ],
+      "duration_ms": 166788,
+      "name": "Sequoia",
+      "url": "https://open.spotify.com/track/0w5Kd5Vqg37VZupZCEZVhi"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -691,22 +691,6 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
-        "name": "Under",
-        "url": "https://open.spotify.com/album/0tVEjAfGFPBdtvql2BUHKs"
-      },
-      "artists": [
-        {
-          "name": "Hideyuki Hashimoto",
-          "url": "https://open.spotify.com/artist/3NMfMCA11Xo7RUc91o64Og"
-        }
-      ],
-      "duration_ms": 159000,
-      "name": "Turn",
-      "url": "https://open.spotify.com/track/0y7I045qDUH1carkgTB2UG"
-    },
-    {
-      "added_at": "2026-05-08 09:59:25",
-      "album": {
         "name": "Ocean Heart",
         "url": "https://open.spotify.com/album/7ogcQaTj5cbsbDdmo6REqL"
       },
@@ -719,22 +703,6 @@
       "duration_ms": 172000,
       "name": "Ocean Heart",
       "url": "https://open.spotify.com/track/4TXzJ0L5gMumCwrlEgyRZL"
-    },
-    {
-      "added_at": "2026-05-08 09:59:25",
-      "album": {
-        "name": "A Rose",
-        "url": "https://open.spotify.com/album/4uZB2x6Fnj3JznsdZY2tBA"
-      },
-      "artists": [
-        {
-          "name": "Natalee Marlowe",
-          "url": "https://open.spotify.com/artist/0xpi7Cnrj85a5mifMxgCfS"
-        }
-      ],
-      "duration_ms": 147810,
-      "name": "A Rose",
-      "url": "https://open.spotify.com/track/0XAHH61ykmd5UpOF7w7Ky8"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -755,6 +723,22 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
+        "name": "A Rose",
+        "url": "https://open.spotify.com/album/4uZB2x6Fnj3JznsdZY2tBA"
+      },
+      "artists": [
+        {
+          "name": "Natalee Marlowe",
+          "url": "https://open.spotify.com/artist/0xpi7Cnrj85a5mifMxgCfS"
+        }
+      ],
+      "duration_ms": 147810,
+      "name": "A Rose",
+      "url": "https://open.spotify.com/track/0XAHH61ykmd5UpOF7w7Ky8"
+    },
+    {
+      "added_at": "2026-05-08 09:59:25",
+      "album": {
         "name": "Wake with me",
         "url": "https://open.spotify.com/album/3L3SYoTKzulJPAhsVd0tXy"
       },
@@ -767,38 +751,6 @@
       "duration_ms": 135647,
       "name": "Wake with me",
       "url": "https://open.spotify.com/track/4xTvAj3iYFWOoeaErsNwbj"
-    },
-    {
-      "added_at": "2026-05-08 09:59:25",
-      "album": {
-        "name": "Lupi",
-        "url": "https://open.spotify.com/album/5NMoaa8SgFEwrCKK3gJN68"
-      },
-      "artists": [
-        {
-          "name": "Sayuri Hayashi Egnell",
-          "url": "https://open.spotify.com/artist/1pW8cCL6NXZeIFavTetTVF"
-        }
-      ],
-      "duration_ms": 172482,
-      "name": "Blue Skies Are Coming",
-      "url": "https://open.spotify.com/track/29WaVQCJPqk7thJmKPNhQv"
-    },
-    {
-      "added_at": "2026-05-08 09:59:25",
-      "album": {
-        "name": "La Belle Epoque",
-        "url": "https://open.spotify.com/album/7hiSVCKLapC4UIqtKv6yYi"
-      },
-      "artists": [
-        {
-          "name": "Isaac Cassidy",
-          "url": "https://open.spotify.com/artist/3QoWofhE474wVe9XdvQrHJ"
-        }
-      ],
-      "duration_ms": 163124,
-      "name": "La Belle Epoque",
-      "url": "https://open.spotify.com/track/7bk5U14iArhfEeazvoP3L5"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -835,18 +787,18 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
-        "name": "Ellie",
-        "url": "https://open.spotify.com/album/5v7bkrqDm8YY8kWWgRQ7cw"
+        "name": "La Belle Epoque",
+        "url": "https://open.spotify.com/album/7hiSVCKLapC4UIqtKv6yYi"
       },
       "artists": [
         {
-          "name": "Aeyes Libe",
-          "url": "https://open.spotify.com/artist/2PUFZI4SN9XsFMf0i7qEwv"
+          "name": "Isaac Cassidy",
+          "url": "https://open.spotify.com/artist/3QoWofhE474wVe9XdvQrHJ"
         }
       ],
-      "duration_ms": 178000,
-      "name": "Ellie",
-      "url": "https://open.spotify.com/track/4QfPxrgEAfWt0DEjrR1CXw"
+      "duration_ms": 163124,
+      "name": "La Belle Epoque",
+      "url": "https://open.spotify.com/track/7bk5U14iArhfEeazvoP3L5"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -863,6 +815,54 @@
       "duration_ms": 142763,
       "name": "Full Bloom",
       "url": "https://open.spotify.com/track/04i9TIi97Aoh1xjrCCM0aI"
+    },
+    {
+      "added_at": "2026-05-08 09:59:25",
+      "album": {
+        "name": "Under",
+        "url": "https://open.spotify.com/album/0tVEjAfGFPBdtvql2BUHKs"
+      },
+      "artists": [
+        {
+          "name": "Hideyuki Hashimoto",
+          "url": "https://open.spotify.com/artist/3NMfMCA11Xo7RUc91o64Og"
+        }
+      ],
+      "duration_ms": 159000,
+      "name": "Turn",
+      "url": "https://open.spotify.com/track/0y7I045qDUH1carkgTB2UG"
+    },
+    {
+      "added_at": "2026-05-08 09:59:25",
+      "album": {
+        "name": "Ellie",
+        "url": "https://open.spotify.com/album/5v7bkrqDm8YY8kWWgRQ7cw"
+      },
+      "artists": [
+        {
+          "name": "Aeyes Libe",
+          "url": "https://open.spotify.com/artist/2PUFZI4SN9XsFMf0i7qEwv"
+        }
+      ],
+      "duration_ms": 178000,
+      "name": "Ellie",
+      "url": "https://open.spotify.com/track/4QfPxrgEAfWt0DEjrR1CXw"
+    },
+    {
+      "added_at": "2026-05-08 09:59:25",
+      "album": {
+        "name": "Release from silence",
+        "url": "https://open.spotify.com/album/3CFaQNYtGUK5Y669NHFBgQ"
+      },
+      "artists": [
+        {
+          "name": "Patrick Buote",
+          "url": "https://open.spotify.com/artist/7ICIWajOxziHTqP1yzsz74"
+        }
+      ],
+      "duration_ms": 137642,
+      "name": "Release from silence",
+      "url": "https://open.spotify.com/track/2t9Fi5LCyFyha1EfaPqVD9"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -895,22 +895,6 @@
       "duration_ms": 200250,
       "name": "Afterlight",
       "url": "https://open.spotify.com/track/0X3mDFl8poPzyNQmrTe9fr"
-    },
-    {
-      "added_at": "2026-05-08 09:59:25",
-      "album": {
-        "name": "Release from silence",
-        "url": "https://open.spotify.com/album/3CFaQNYtGUK5Y669NHFBgQ"
-      },
-      "artists": [
-        {
-          "name": "Patrick Buote",
-          "url": "https://open.spotify.com/artist/7ICIWajOxziHTqP1yzsz74"
-        }
-      ],
-      "duration_ms": 137642,
-      "name": "Release from silence",
-      "url": "https://open.spotify.com/track/2t9Fi5LCyFyha1EfaPqVD9"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -963,6 +947,22 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
+        "name": "After The Storm",
+        "url": "https://open.spotify.com/album/3LMyS8dC4dPSbIU7uGu4hV"
+      },
+      "artists": [
+        {
+          "name": "Florian Palmer",
+          "url": "https://open.spotify.com/artist/1uEslan6MADlkRjoKgLKXB"
+        }
+      ],
+      "duration_ms": 169285,
+      "name": "After The Storm",
+      "url": "https://open.spotify.com/track/29vKgz3LXrTMqbxy71p0Fr"
+    },
+    {
+      "added_at": "2026-05-08 09:59:25",
+      "album": {
         "name": "notturno",
         "url": "https://open.spotify.com/album/6RFb2UNyefebVq8C0o5Xv3"
       },
@@ -979,18 +979,18 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
-        "name": "After The Storm",
-        "url": "https://open.spotify.com/album/3LMyS8dC4dPSbIU7uGu4hV"
+        "name": "Lupi",
+        "url": "https://open.spotify.com/album/5NMoaa8SgFEwrCKK3gJN68"
       },
       "artists": [
         {
-          "name": "Florian Palmer",
-          "url": "https://open.spotify.com/artist/1uEslan6MADlkRjoKgLKXB"
+          "name": "Sayuri Hayashi Egnell",
+          "url": "https://open.spotify.com/artist/1pW8cCL6NXZeIFavTetTVF"
         }
       ],
-      "duration_ms": 169285,
-      "name": "After The Storm",
-      "url": "https://open.spotify.com/track/29vKgz3LXrTMqbxy71p0Fr"
+      "duration_ms": 172482,
+      "name": "Blue Skies Are Coming",
+      "url": "https://open.spotify.com/track/29WaVQCJPqk7thJmKPNhQv"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -1139,22 +1139,6 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
-        "name": "The Tree",
-        "url": "https://open.spotify.com/album/6sGfG3gk3pzhPFSDJV1bij"
-      },
-      "artists": [
-        {
-          "name": "Ludovico Einaudi",
-          "url": "https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj"
-        }
-      ],
-      "duration_ms": 199166,
-      "name": "The Tree",
-      "url": "https://open.spotify.com/track/6eir7TDacjXjFscPxDFHC4"
-    },
-    {
-      "added_at": "2026-05-08 09:59:25",
-      "album": {
         "name": "Ala",
         "url": "https://open.spotify.com/album/2Xwt6dmjCWZkOkkhWcWlfa"
       },
@@ -1167,6 +1151,22 @@
       "duration_ms": 120741,
       "name": "Ala",
       "url": "https://open.spotify.com/track/0vzSIBAqnN1HzvWrPbh6VF"
+    },
+    {
+      "added_at": "2026-05-08 09:59:25",
+      "album": {
+        "name": "The Tree",
+        "url": "https://open.spotify.com/album/6sGfG3gk3pzhPFSDJV1bij"
+      },
+      "artists": [
+        {
+          "name": "Ludovico Einaudi",
+          "url": "https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj"
+        }
+      ],
+      "duration_ms": 199166,
+      "name": "The Tree",
+      "url": "https://open.spotify.com/track/6eir7TDacjXjFscPxDFHC4"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -1427,22 +1427,6 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
-        "name": "Symbios",
-        "url": "https://open.spotify.com/album/2GpcAcNttDQAU3wXWgEEHE"
-      },
-      "artists": [
-        {
-          "name": "Ever So Blue",
-          "url": "https://open.spotify.com/artist/6LwcYWG1molG0KW2xwnPd2"
-        }
-      ],
-      "duration_ms": 173161,
-      "name": "Symbios",
-      "url": "https://open.spotify.com/track/36QUkXZd5QuCItDvIPSbH0"
-    },
-    {
-      "added_at": "2026-05-08 09:59:25",
-      "album": {
         "name": "The Piano Whisperer",
         "url": "https://open.spotify.com/album/6YY3fbUoQYSacQglLohdQU"
       },
@@ -1455,6 +1439,22 @@
       "duration_ms": 169617,
       "name": "A Time of Wonder",
       "url": "https://open.spotify.com/track/2SiUDrcdc9iewegA0TmH6s"
+    },
+    {
+      "added_at": "2026-05-08 09:59:25",
+      "album": {
+        "name": "Symbios",
+        "url": "https://open.spotify.com/album/2GpcAcNttDQAU3wXWgEEHE"
+      },
+      "artists": [
+        {
+          "name": "Ever So Blue",
+          "url": "https://open.spotify.com/artist/6LwcYWG1molG0KW2xwnPd2"
+        }
+      ],
+      "duration_ms": 173161,
+      "name": "Symbios",
+      "url": "https://open.spotify.com/track/36QUkXZd5QuCItDvIPSbH0"
     },
     {
       "added_at": "2026-05-08 09:59:25",
@@ -1587,6 +1587,22 @@
     {
       "added_at": "2026-05-08 09:59:25",
       "album": {
+        "name": "Eclipsis",
+        "url": "https://open.spotify.com/album/58AH9ExVBQglcFuAUpIl4t"
+      },
+      "artists": [
+        {
+          "name": "Ryley Moss",
+          "url": "https://open.spotify.com/artist/0qWu3rMcE5Hp0gcAUjPPAG"
+        }
+      ],
+      "duration_ms": 146079,
+      "name": "Eclipsis",
+      "url": "https://open.spotify.com/track/2vcdqUMFMbKYvqzBYsVZDn"
+    },
+    {
+      "added_at": "2026-05-08 09:59:25",
+      "album": {
         "name": "Dark Night of the Soul",
         "url": "https://open.spotify.com/album/2z7fcGI8oW7BXab2U9ikK1"
       },
@@ -1599,26 +1615,6 @@
       "duration_ms": 399666,
       "name": "The Approaching Night",
       "url": "https://open.spotify.com/track/4eoDPVbSx04PlypRDwjsXk"
-    },
-    {
-      "added_at": "2026-05-08 09:59:25",
-      "album": {
-        "name": "Ravel: The Complete Solo Piano Works",
-        "url": "https://open.spotify.com/album/2I4Npa3S0lc14yerFPlLOj"
-      },
-      "artists": [
-        {
-          "name": "Maurice Ravel",
-          "url": "https://open.spotify.com/artist/17hR0sYHpx7VYTMRfFUOmY"
-        },
-        {
-          "name": "Seong-Jin Cho",
-          "url": "https://open.spotify.com/artist/1p0J5PXJQMVqk5uVV4T1ja"
-        }
-      ],
-      "duration_ms": 398613,
-      "name": "Pavane pour une infante d\u00e9funte, M. 19",
-      "url": "https://open.spotify.com/track/2IDo6WzaIJ6hDh4i0fEmzJ"
     }
   ],
   "unique_name": "Coffee and Piano",

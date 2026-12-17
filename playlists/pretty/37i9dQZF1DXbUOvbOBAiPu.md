@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 
 > New music from Justice x Djo, Ão, SCH, ISHA & SEAN MACSON, Bebe Rexha & more  ...
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,347 likes - 99 songs - 5 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,344 likes - 99 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 | 98 | [Bad Entry](https://open.spotify.com/track/2uQO8I8SwBisUZiq11zH1l) | [LB aka LABAT](https://open.spotify.com/artist/02fHczhlgEBCCjzjsNvJAh), [Rosaliedu38](https://open.spotify.com/artist/5vkbTElqrLRvkM3SoheTQj), [sanderscore](https://open.spotify.com/artist/4qRM4cQmyqJASLvompfXg6) | [Feel So Good Around U \(Deluxe\)](https://open.spotify.com/album/2ZiYIyubMv9b39mDMVRqmh) | 2:24 |
 | 99 | [Cœur Noir](https://open.spotify.com/track/5pWQUxsP9GgHXiaqzuC5du) | [Joshuwa](https://open.spotify.com/artist/4kqMYBeJskRusgMbyVAjV6) | [Cœur Noir](https://open.spotify.com/album/3bHqfGGMm0lfuyQKnom8EG) | 4:08 |
 
-Snapshot ID: `AAAAANZ+tUmcB8UQFriGCG9dyRzCFHoK`
+Snapshot ID: `AAAAAMZnYs4OJB6UyIxA+Yqsdeduhr1Y`

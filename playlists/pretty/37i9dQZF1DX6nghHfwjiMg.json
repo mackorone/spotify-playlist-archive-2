@@ -1,12 +1,12 @@
 {
   "description": " Artistas para descubrir ",
-  "num_followers": 57398,
+  "num_followers": 57395,
   "original_name": "RADAR Argentina",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEU8IyR6J3P+ej5wjGzWffZdTT0q",
+  "snapshot_id": "AAAAAOsg9bRvedzKbxcICsIV2yTS1sUd",
   "tracks": [
     {
       "added_at": "2026-12-15 23:00:34",
@@ -27,22 +27,6 @@
     {
       "added_at": "2026-12-15 23:00:34",
       "album": {
-        "name": "OTRA NOCHE MAS (RADAR Jam // Festival RADAR 2026, Buenos Aires)",
-        "url": "https://open.spotify.com/album/1aiddvxTjcAi6eLI188xTq"
-      },
-      "artists": [
-        {
-          "name": "TOBIKA",
-          "url": "https://open.spotify.com/artist/2aJA34lnMLsr3deynZN9I5"
-        }
-      ],
-      "duration_ms": 186441,
-      "name": "OTRA NOCHE MAS - RADAR Jam // Festival RADAR 2026, Buenos Aires",
-      "url": "https://open.spotify.com/track/6TLPf0NJofsGWGeezmBqoO"
-    },
-    {
-      "added_at": "2026-12-15 23:00:34",
-      "album": {
         "name": "TODA LA VIDA - RADAR Jam // Festival RADAR 2026, Buenos Aires",
         "url": "https://open.spotify.com/album/5KrrcrdXqJMWoOFy6TWTFC"
       },
@@ -55,6 +39,38 @@
       "duration_ms": 305776,
       "name": "TODA LA VIDA - RADAR Jam // Festival RADAR 2026, Buenos Aires",
       "url": "https://open.spotify.com/track/3OeJ3mrvOW90dFzkFYBkQy"
+    },
+    {
+      "added_at": "2026-12-15 23:00:34",
+      "album": {
+        "name": "Diablo Que Soy - RADAR Jam // Festival RADAR 2026, Buenos Aires",
+        "url": "https://open.spotify.com/album/57DnFVGLXZ57IimYaUI7FD"
+      },
+      "artists": [
+        {
+          "name": "Catalina Ammaturo",
+          "url": "https://open.spotify.com/artist/2qDGiovKpP5yS5jD2WfH7a"
+        }
+      ],
+      "duration_ms": 210410,
+      "name": "Diablo Que Soy - RADAR Jam // Festival RADAR 2026, Buenos Aires",
+      "url": "https://open.spotify.com/track/0Ho94rjasu5MOZX0GD8GTY"
+    },
+    {
+      "added_at": "2026-12-15 23:00:34",
+      "album": {
+        "name": "OTRA NOCHE MAS (RADAR Jam // Festival RADAR 2026, Buenos Aires)",
+        "url": "https://open.spotify.com/album/1aiddvxTjcAi6eLI188xTq"
+      },
+      "artists": [
+        {
+          "name": "TOBIKA",
+          "url": "https://open.spotify.com/artist/2aJA34lnMLsr3deynZN9I5"
+        }
+      ],
+      "duration_ms": 186441,
+      "name": "OTRA NOCHE MAS - RADAR Jam // Festival RADAR 2026, Buenos Aires",
+      "url": "https://open.spotify.com/track/6TLPf0NJofsGWGeezmBqoO"
     },
     {
       "added_at": "2026-12-15 23:00:34",

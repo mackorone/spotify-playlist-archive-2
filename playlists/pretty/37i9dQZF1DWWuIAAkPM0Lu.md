@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 
 > Endelig fredag, og endelig ny musik bl.a\. med Post Malone, Djo og mange flere!!!
 
-[Spotify](https://open.spotify.com/user/spotify) - 130,823 likes - 54 songs - 2 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 130,816 likes - 54 songs - 2 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -63,4 +63,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 | 53 | [C'mon be yourself](https://open.spotify.com/track/1MBoADj1QdVkvPelctx9b7) | [Darya Turial](https://open.spotify.com/artist/0Br41kb4mBG1vNpDGfBVdh) | [C'mon be yourself](https://open.spotify.com/album/6ecp2YHACPwPDjeP56kLl3) | 3:11 |
 | 54 | [Surreal](https://open.spotify.com/track/15BFwNsXfRmJyLMdzMiZlu) | [Jasper Tygner](https://open.spotify.com/artist/2D7akgJBXcsp8Y2FKdPJCh), [Megra](https://open.spotify.com/artist/75JMPNQ1B2A6WZydvs06Ok) | [Surreal](https://open.spotify.com/album/7xvpFo5XEShjQQsZGdav2o) | 3:34 |
 
-Snapshot ID: `AAAAADsP0sNmh5W3Up8BHQllLPzVgbWe`
+Snapshot ID: `AAAAADPu6cKOJ6sfZSrpGO/SxBp2/BWc`

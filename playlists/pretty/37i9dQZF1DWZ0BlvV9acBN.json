@@ -1,12 +1,12 @@
 {
   "description": "Grandes sucessos e novidades do rock Crist\u00e3o. Foto: Colo de Deus",
-  "num_followers": 148223,
+  "num_followers": 148213,
   "original_name": "Templo do Rock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAE5Q/MTsq7MAWcRXD98JN81hf7h7",
+  "snapshot_id": "AAAAAOPaf5O5QZ4cixDKOw5nA5lkuyKM",
   "tracks": [
     {
       "added_at": "2026-11-20 13:11:40",
@@ -183,6 +183,26 @@
     {
       "added_at": "2026-11-20 13:11:40",
       "album": {
+        "name": "Medley Corinhos de Fogo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3E46QWTq6mddhz4o67GAjH"
+      },
+      "artists": [
+        {
+          "name": "AtituD",
+          "url": "https://open.spotify.com/artist/7Ee6ZsG5CPerynOMJ4fu9p"
+        },
+        {
+          "name": "Jedson Aguiar",
+          "url": "https://open.spotify.com/artist/0CPfWYNtRHXEU2SnIZKNDg"
+        }
+      ],
+      "duration_ms": 164247,
+      "name": "Medley Corinhos de Fogo - Ao Vivo",
+      "url": "https://open.spotify.com/track/6f4FTnfOe8EJjbskXRnBHj"
+    },
+    {
+      "added_at": "2026-11-20 13:11:40",
+      "album": {
         "name": "Onde Tem Lenha",
         "url": "https://open.spotify.com/album/47FqGv4uJ97rwJ6L894DJI"
       },
@@ -203,26 +223,6 @@
       "duration_ms": 594705,
       "name": "Onde Tem Lenha",
       "url": "https://open.spotify.com/track/4C8R3nxWiBNaDqEMixBRKz"
-    },
-    {
-      "added_at": "2026-11-20 13:11:40",
-      "album": {
-        "name": "Medley Corinhos de Fogo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3E46QWTq6mddhz4o67GAjH"
-      },
-      "artists": [
-        {
-          "name": "AtituD",
-          "url": "https://open.spotify.com/artist/7Ee6ZsG5CPerynOMJ4fu9p"
-        },
-        {
-          "name": "Jedson Aguiar",
-          "url": "https://open.spotify.com/artist/0CPfWYNtRHXEU2SnIZKNDg"
-        }
-      ],
-      "duration_ms": 164247,
-      "name": "Medley Corinhos de Fogo - Ao Vivo",
-      "url": "https://open.spotify.com/track/6f4FTnfOe8EJjbskXRnBHj"
     },
     {
       "added_at": "2026-11-20 13:11:40",
@@ -311,22 +311,6 @@
     {
       "added_at": "2026-11-20 13:11:40",
       "album": {
-        "name": "Yeshua",
-        "url": "https://open.spotify.com/album/2ubpSKz1ULV8ECWpKcBj20"
-      },
-      "artists": [
-        {
-          "name": "Os Bravos",
-          "url": "https://open.spotify.com/artist/1fR2eijp4FoQX7RmBUeyEm"
-        }
-      ],
-      "duration_ms": 346917,
-      "name": "Yeshua",
-      "url": "https://open.spotify.com/track/7D3qbQOrea1ME7B7cUrYau"
-    },
-    {
-      "added_at": "2026-11-20 13:11:40",
-      "album": {
         "name": "467 (Cabo da Nau)",
         "url": "https://open.spotify.com/album/3lSHJXrLKFXruAg3A156HA"
       },
@@ -339,6 +323,22 @@
       "duration_ms": 157090,
       "name": "467 (Cabo da Nau)",
       "url": "https://open.spotify.com/track/2Vi9LfNvtOrtkTKFUiNinI"
+    },
+    {
+      "added_at": "2026-11-20 13:11:40",
+      "album": {
+        "name": "Yeshua",
+        "url": "https://open.spotify.com/album/2ubpSKz1ULV8ECWpKcBj20"
+      },
+      "artists": [
+        {
+          "name": "Os Bravos",
+          "url": "https://open.spotify.com/artist/1fR2eijp4FoQX7RmBUeyEm"
+        }
+      ],
+      "duration_ms": 346917,
+      "name": "Yeshua",
+      "url": "https://open.spotify.com/track/7D3qbQOrea1ME7B7cUrYau"
     },
     {
       "added_at": "2026-11-20 13:11:40",
@@ -667,22 +667,6 @@
     {
       "added_at": "2026-11-20 13:11:40",
       "album": {
-        "name": "Castelo Forte (Ao Vivo)",
-        "url": "https://open.spotify.com/album/56P5YZIPLleJ4Go7mMS91q"
-      },
-      "artists": [
-        {
-          "name": "AtituD",
-          "url": "https://open.spotify.com/artist/7Ee6ZsG5CPerynOMJ4fu9p"
-        }
-      ],
-      "duration_ms": 223440,
-      "name": "Castelo Forte - Ao Vivo",
-      "url": "https://open.spotify.com/track/5ZEYjMZz5grx0I0EWJjOO1"
-    },
-    {
-      "added_at": "2026-11-20 13:11:40",
-      "album": {
         "name": "Na Corte do Egito (Ao Vivo)",
         "url": "https://open.spotify.com/album/3lTqEzslNX3gZMziSjskmz"
       },
@@ -695,6 +679,22 @@
       "duration_ms": 284693,
       "name": "Na Corte do Egito - Ao Vivo",
       "url": "https://open.spotify.com/track/1kPt4OCB6h0lFRR7QAYY7e"
+    },
+    {
+      "added_at": "2026-11-20 13:11:40",
+      "album": {
+        "name": "Castelo Forte (Ao Vivo)",
+        "url": "https://open.spotify.com/album/56P5YZIPLleJ4Go7mMS91q"
+      },
+      "artists": [
+        {
+          "name": "AtituD",
+          "url": "https://open.spotify.com/artist/7Ee6ZsG5CPerynOMJ4fu9p"
+        }
+      ],
+      "duration_ms": 223440,
+      "name": "Castelo Forte - Ao Vivo",
+      "url": "https://open.spotify.com/track/5ZEYjMZz5grx0I0EWJjOO1"
     },
     {
       "added_at": "2026-11-20 13:11:40",
@@ -747,6 +747,22 @@
     {
       "added_at": "2026-11-20 13:11:40",
       "album": {
+        "name": "Tudo \u00e9 Teu / Nova Criatura / Rede ao Mar",
+        "url": "https://open.spotify.com/album/4LNn5OkVpjCZv5c8aKc4N4"
+      },
+      "artists": [
+        {
+          "name": "MORADA",
+          "url": "https://open.spotify.com/artist/2tswayWsUGjUwpvN8KRwuN"
+        }
+      ],
+      "duration_ms": 304556,
+      "name": "Tudo \u00e9 Teu / Nova Criatura / Rede ao Mar",
+      "url": "https://open.spotify.com/track/4G2fqa20Hkj8uTDwMOzfrr"
+    },
+    {
+      "added_at": "2026-11-20 13:11:40",
+      "album": {
         "name": "Leva-Me Al\u00e9m (One ao Vivo)",
         "url": "https://open.spotify.com/album/1yXUH8hiDcbLrN2XW4Zy1L"
       },
@@ -771,18 +787,18 @@
     {
       "added_at": "2026-11-20 13:11:40",
       "album": {
-        "name": "Tudo \u00e9 Teu / Nova Criatura / Rede ao Mar",
-        "url": "https://open.spotify.com/album/4LNn5OkVpjCZv5c8aKc4N4"
+        "name": "Minha Esperan\u00e7a",
+        "url": "https://open.spotify.com/album/0VGHwJPGZYKmlB6noaeDoq"
       },
       "artists": [
         {
-          "name": "MORADA",
-          "url": "https://open.spotify.com/artist/2tswayWsUGjUwpvN8KRwuN"
+          "name": "Tarik Mohallem",
+          "url": "https://open.spotify.com/artist/1gRga6tLnfNeH5SvLkB4n5"
         }
       ],
-      "duration_ms": 304556,
-      "name": "Tudo \u00e9 Teu / Nova Criatura / Rede ao Mar",
-      "url": "https://open.spotify.com/track/4G2fqa20Hkj8uTDwMOzfrr"
+      "duration_ms": 321696,
+      "name": "Minha Esperan\u00e7a",
+      "url": "https://open.spotify.com/track/0302SCCtovTOMWh2R56ICI"
     },
     {
       "added_at": "2026-11-20 13:11:40",
@@ -799,22 +815,6 @@
       "duration_ms": 247459,
       "name": "O Come\u00e7o, o Fim e o Meio",
       "url": "https://open.spotify.com/track/1Gr6dxItPYXuz6DFF8Yfag"
-    },
-    {
-      "added_at": "2026-11-20 13:11:40",
-      "album": {
-        "name": "Minha Esperan\u00e7a",
-        "url": "https://open.spotify.com/album/0VGHwJPGZYKmlB6noaeDoq"
-      },
-      "artists": [
-        {
-          "name": "Tarik Mohallem",
-          "url": "https://open.spotify.com/artist/1gRga6tLnfNeH5SvLkB4n5"
-        }
-      ],
-      "duration_ms": 321696,
-      "name": "Minha Esperan\u00e7a",
-      "url": "https://open.spotify.com/track/0302SCCtovTOMWh2R56ICI"
     },
     {
       "added_at": "2026-11-20 13:11:40",

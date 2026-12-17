@@ -4,7 +4,7 @@
 
 > Naye Indie gaano ka khazana, featuring Shubha Mudgal, Alif, sudan, Tsumyoki and other exciting artists.
 
-1,698 songs - 3 day 21 hr 39 min
+1,699 songs - 3 day 21 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -154,6 +154,7 @@
 | [Baatein Ankahi](https://open.spotify.com/track/6VuPelGxBidVYznwlkwUaM) | [Kappi Kat](https://open.spotify.com/artist/7yB0vks4iLj3AI16Rwlh7f) | [Baatein Ankahi](https://open.spotify.com/album/01VYxRraiMd0nfk5zWv6JC) | 3:24 | 2023-09-08 | 2023-10-07 |
 | [Baaton](https://open.spotify.com/track/2d5RyNcpBc8d5NTCz5M8aK) | [When Chai Met Toast](https://open.spotify.com/artist/04hYGGSjYtLekuuJXEGrIl) | [Baaton](https://open.spotify.com/album/5lFlOlonnrtMTc9HPl1za4) | 2:05 | 2025-10-10 | 2026-01-15 |
 | [Baavre Ho Gaye](https://open.spotify.com/track/6eqPTXbERj4fj48rKzT0TZ) | [Suzonn](https://open.spotify.com/artist/3xZ9z6k4Suc2O8cAiwMt7h) | [Baavre Ho Gaye](https://open.spotify.com/album/29GwKSimTP6XMlop401he1) | 3:48 | 2024-05-03 | 2024-09-21 |
+| [Baawla](https://open.spotify.com/track/0aw9qUydDd4Y253zlKcqzl) | [DONNI£](https://open.spotify.com/artist/4pT4uhS01avUmbvVTJzybq), [Rohit Maan](https://open.spotify.com/artist/4LOzNO0TMGuwQDEs3tc83n), [Rishita Malkania](https://open.spotify.com/artist/2iYRleECSrB0io7EdpIWFz), [LAKSH](https://open.spotify.com/artist/4EGa6ia0ocaQEZpSwJyqOV), [Trxppy](https://open.spotify.com/artist/69klT1vBrFrVOy4zPBYjwJ) | [Baawla](https://open.spotify.com/album/5WvrdoaEGaEOCs3ZFRhOpF) | 2:19 | 2026-12-11 |  |
 | [Baawra](https://open.spotify.com/track/2Repz4eP8qEqOVz8CltLZ0) | [Kushagra](https://open.spotify.com/artist/2IKfr1JgPRXmXKAWwrABc6), [Tanishka Bahl](https://open.spotify.com/artist/0RZSHotYnUAsA9mzApotQw), [Geet](https://open.spotify.com/artist/3jWuXbAR2GuuGrY0WgDA7W) | [Baawra](https://open.spotify.com/album/58CpJdSRp7B0Hg96V45ch1) | 4:28 | 2024-08-09 | 2024-12-07 |
 | [Baawra Mann](https://open.spotify.com/track/1PYbrx8dVS1fpbjPWILEzG) | [Shunya](https://open.spotify.com/artist/5Oz3oUJpLWYpDMv75dkvc0) | [Baawra Mann](https://open.spotify.com/album/7h2nzvqLaUZnMqwbDTreRN) | 4:12 | 2025-11-21 | 2026-01-24 |
 | [Back 2 U](https://open.spotify.com/track/6sEVxXlAcot28Q8JZRqLv4) | [Zephyrtone](https://open.spotify.com/artist/57GVEttnzshGnLYIJCFeKo) | [Back 2 U](https://open.spotify.com/album/2iLdPmEWDk3QiMLQgaXVKa) | 3:20 | 2026-08-28 | 2026-11-14 |
@@ -599,7 +600,7 @@
 | [I'm Coming Home](https://open.spotify.com/track/2jSzZzNlmi9kIh1QHGUYNg) | [When Chai Met Toast](https://open.spotify.com/artist/04hYGGSjYtLekuuJXEGrIl) | [I'm Coming Home](https://open.spotify.com/album/0FBJyrE6rFKntb4lRDA9GA) | 2:45 | 2025-12-05 | 2026-02-28 |
 | [I'm Lost](https://open.spotify.com/track/5WfRAy9N9zpqNABjETWsan) | [Karthik Sambhapur](https://open.spotify.com/artist/3mnwuCeoiNmqQ8sSnNcApJ), [Asha Bhat](https://open.spotify.com/artist/6cYELvB5Xi5UqGzitD1U96) | [I'm Lost](https://open.spotify.com/album/6syl0p9pfqObU5mqHwLmDP) | 1:37 | 2023-12-01 | 2023-12-23 |
 | [I'm Someone New](https://open.spotify.com/track/7hG3voGIQnOEYRqcUQ5hbD) | [Prateek Kuhad](https://open.spotify.com/artist/0tC995Rfn9k2l7nqgCZsV7) | [I'm Someone New](https://open.spotify.com/album/5QwDXdYTzUiaY6geFpTgZX) | 4:13 | 2024-06-28 | 2024-08-03 |
-| [Ibaadat](https://open.spotify.com/track/1slyVQqUEBVmnsnAnlozEv) | [Arijit Anand](https://open.spotify.com/artist/4SCDbi4KztQTP0HoOuCNjK), [Toxiyls](https://open.spotify.com/artist/4rjd74W27PzN0ErBIY4oMO) | [Ibaadat](https://open.spotify.com/album/3b173vnXgCxEM3FnDqYsZV) | 3:34 | 2026-12-04 | 2026-12-13 |
+| [Ibaadat](https://open.spotify.com/track/1slyVQqUEBVmnsnAnlozEv) | [Arijit Anand](https://open.spotify.com/artist/4SCDbi4KztQTP0HoOuCNjK), [Toxiyls](https://open.spotify.com/artist/4rjd74W27PzN0ErBIY4oMO) | [Ibaadat](https://open.spotify.com/album/3b173vnXgCxEM3FnDqYsZV) | 3:34 | 2026-12-04 |  |
 | [Ibadat](https://open.spotify.com/track/5dVAIwFQL6zh42WhG68ySk) | [Karan Nawani](https://open.spotify.com/artist/7rhiZksPc6NrFYY2x0iajU) | [Ibadat](https://open.spotify.com/album/3jIftDearbbeAnE7Sad8Kd) | 3:02 | 2024-02-23 | 2024-03-30 |
 | [Idhar Zara Sa Dekh Lo](https://open.spotify.com/track/04sAXlM1Lxu1k6Yqr1hTHf) | [Shikhar](https://open.spotify.com/artist/3PPDiyfJdSIL8UW8EeFmjM), [Yashika Sikka](https://open.spotify.com/artist/0lve5IC1Fy0kxyzy8deBih) | [Idhar Zara Sa Dekh Lo](https://open.spotify.com/album/75W6MsVbgjJm9n5Mk3WKNB) | 2:51 | 2026-05-22 | 2026-08-28 |
 | [Ik Dafa](https://open.spotify.com/track/2gBnaF4e3aPLQhUDfSdAxE) | [Kunal Pandit](https://open.spotify.com/artist/2X38jO2RYETr4jcb77rAnr) | [Ik Dafa](https://open.spotify.com/album/0cTTS1ZqfV4L5QzecWI7UN) | 3:18 | 2024-11-29 | 2024-12-18 |
@@ -1265,7 +1266,7 @@
 | [Reply](https://open.spotify.com/track/4s4aRzq3XGJdMa7ifENl0a) | [Anami](https://open.spotify.com/artist/47YNJp3c0vE0WGNq42Wd8p) | [Reply](https://open.spotify.com/album/1Zsy8P4YKy66M0at0VVmwG) | 2:58 | 2024-10-25 | 2025-01-18 |
 | [Resham Ki Dor](https://open.spotify.com/track/0gnUcv3ZvRuW4McbtUw2wl) | [Aditya A](https://open.spotify.com/artist/4wwYGgSpeBtvk5WX6HBqzw) | [Resham Ki Dor](https://open.spotify.com/album/5WajFYo8cctUuWxTk29rSU) | 2:26 | 2025-08-22 | 2025-11-14 |
 | [Reverence](https://open.spotify.com/track/2VB5XN4H1tfwAkYWi2pRHX) | [Savera](https://open.spotify.com/artist/3CVXA5TAWpmfGPqyMqXpPb) | [Reverence](https://open.spotify.com/album/25aob4c9VgfF6LwCN0G45D) | 3:57 | 2026-04-03 | 2026-05-02 |
-| [Ribcage](https://open.spotify.com/track/5sDAKW3OQc84UMnrhuFVyO) | [Tejas](https://open.spotify.com/artist/4CK1oDthUad8mQBb8GAcfl) | [Ribcage](https://open.spotify.com/album/34dtTMu26fdXVONfe6ZeL4) | 3:28 | 2026-10-02 |  |
+| [Ribcage](https://open.spotify.com/track/5sDAKW3OQc84UMnrhuFVyO) | [Tejas](https://open.spotify.com/artist/4CK1oDthUad8mQBb8GAcfl) | [Ribcage](https://open.spotify.com/album/34dtTMu26fdXVONfe6ZeL4) | 3:28 | 2026-10-02 | 2026-12-17 |
 | [Rihaa](https://open.spotify.com/track/1BSHXk8ZlYzL5lXepb2Shi) | [Anand Bhaskar Collective](https://open.spotify.com/artist/45m11y8OUyx5EgHiKvEC3c) | [Rihaa](https://open.spotify.com/album/3R2O1pJlzKd1uWk6m2BHjk) | 4:29 | 2026-09-11 | 2026-11-27 |
 | [Ring of Fire](https://open.spotify.com/track/4UWAREEb848f2oxm929axM) | [Dhruv Visvanath](https://open.spotify.com/artist/5npIe0yBbHoAwQ5XYVVEwn) | [Ring of Fire](https://open.spotify.com/album/1c9BDmWn2SXhImd0s2tyCH) | 2:28 | 2023-04-14 | 2023-05-27 |
 | [Romeo.](https://open.spotify.com/track/0BGkzaDbOlO8l0PosWFyyt) | [som.](https://open.spotify.com/artist/4SfYrm8nXbR7IOK04PWwU6) | [Romeo.](https://open.spotify.com/album/3FILmWCBKJpKZ2oqmspw8r) | 5:36 | 2026-07-10 | 2026-09-26 |
@@ -1606,7 +1607,7 @@
 | [Tumse Mohobbat Kahin](https://open.spotify.com/track/1ecrEAs62B52EXI5MSfyx9) | [Hansika Pareek](https://open.spotify.com/artist/0RVfcqug2nB820dxIGycIW), [Shubham Agrawal](https://open.spotify.com/artist/0hXmRbCfPzmsKcTkYy0jev) | [Tumse Mohobbat Kahin](https://open.spotify.com/album/6uDM5gtP7UwCPuAMGc6PYy) | 3:25 | 2024-05-17 | 2024-06-29 |
 | [Tuta Ghar](https://open.spotify.com/track/18PhievyCcXWhRpSBIZEpc) | [Kumar Aryan](https://open.spotify.com/artist/5UyrJLIDHKLNu4mQdU5sgR) | [Tuta Ghar](https://open.spotify.com/album/4EjAqyJjOg6C0eH4GAXuUT) | 2:42 | 2023-05-05 | 2023-07-08 |
 | [Tuu](https://open.spotify.com/track/4xjl6sWP6L2CxuuJ2Ue3U0) | [Akanksha Bhandari](https://open.spotify.com/artist/2U5K35Kwj0LqkfG3ENnnSL) | [Tuu](https://open.spotify.com/album/4c71J6heXCYsJP6IVrzHFp) | 3:10 | 2024-05-17 | 2024-08-31 |
-| [u & me](https://open.spotify.com/track/4KomDcGtjlKIQUNcYJBkLJ) | [Dhruv Kapoor](https://open.spotify.com/artist/25RpK0wKK891C05JinG9ii) | [u & me](https://open.spotify.com/album/5M5SGTV3mIEeFl4gKz17FJ) | 2:46 | 2026-11-27 |  |
+| [u & me](https://open.spotify.com/track/4KomDcGtjlKIQUNcYJBkLJ) | [Dhruv Kapoor](https://open.spotify.com/artist/25RpK0wKK891C05JinG9ii) | [u & me](https://open.spotify.com/album/5M5SGTV3mIEeFl4gKz17FJ) | 2:46 | 2026-11-27 | 2026-12-17 |
 | [Ud Chala](https://open.spotify.com/track/73jcoLvB2tUA8R2fOB8skM) | [KhoslaRaghu](https://open.spotify.com/artist/20tfEk8GA9lO1i0cZsslKS) | [Ud Chala](https://open.spotify.com/album/01cnDRpYwguQFYD17oM37A) | 4:27 | 2023-04-14 | 2023-05-20 |
 | [Ud Ke Chali](https://open.spotify.com/track/0zVhqtuCf3QCozl1NewYyT) | [Komorebi](https://open.spotify.com/artist/33wbulGqQSccMOCox5UdIS) | [Ud Ke Chali](https://open.spotify.com/album/2hkVPBR8j7cZWNmCdWer5f) | 3:55 | 2023-10-13 | 2023-11-25 |
 | [Udaan](https://open.spotify.com/track/5yL8CBAxa5ijWGKndCTG9T) | [Antariksh](https://open.spotify.com/artist/4RzIOJu74yNYeSHL3ri60l) | [Udaan](https://open.spotify.com/album/2IKuIWZXFYHQKRLnrbjx7L) | 3:40 | 2025-12-05 | 2026-02-28 |

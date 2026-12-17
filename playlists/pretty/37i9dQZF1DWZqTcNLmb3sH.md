@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZqTcNLmb3sH.md) - [plain]
 
 > Check out the latest hits from Sandalwood!<br/>Cover : Anna from Mexico
 
-[Spotify](https://open.spotify.com/user/spotify) - 77,431 likes - 100 songs - 5 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 77,433 likes - 100 songs - 5 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZqTcNLmb3sH.md) - [plain]
 | 99 | [Shivanna Anthem \(From "Bail"\)](https://open.spotify.com/track/2WEGZF77EAl5UaifButQXh) | [B\. Ajaneesh Loknath](https://open.spotify.com/artist/3PjvC3vaZ6wh5FK6PZ4Dd5), [Aniruddha Sastry](https://open.spotify.com/artist/4eBhDqKsVw41KLAgusBZPa), [Trilok Trivikrama](https://open.spotify.com/artist/6MTe5fJI1DmWQXzfh9KHhw) | [Shivanna Anthem \(From "Bail"\)](https://open.spotify.com/album/0Sv00veNPFe96uquhu3bHc) | 3:01 |
 | 100 | [Kottana Jaratari Seere \(From "Hulibeera"\)](https://open.spotify.com/track/5VMHayQfxKBgDOIRXpDvn7) | [Sangeetha Katti](https://open.spotify.com/artist/20K7c4KKuOy98zaujRNNTg), [Veer Samarth](https://open.spotify.com/artist/4y7yOpyqmE7aXMngtperyb), [Madarangi Mallikarjun](https://open.spotify.com/artist/2ktFFkZNsfkZhUyombzw0Y) | [Kottana Jaratari Seere \(From "Hulibeera"\)](https://open.spotify.com/album/2PMEg7xjxCqjBneGAiSQ1k) | 2:31 |
 
-Snapshot ID: `AAAAADFeK8t14XO/pBSNUvXHwO8AqTUJ`
+Snapshot ID: `AAAAAC2SugI1yo6qjkVmZ6VSRADNZJl/`

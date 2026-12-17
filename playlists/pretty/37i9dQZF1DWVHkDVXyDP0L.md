@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVHkDVXyDP0L.md) - [plain]
 
 > New and local indie noise\. Cover: Mac The Knife
 
-[Spotify](https://open.spotify.com/user/spotify) - 60,669 likes - 100 songs - 5 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 60,665 likes - 100 songs - 5 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVHkDVXyDP0L.md) - [plain]
 | 99 | [State Of Things](https://open.spotify.com/track/75cxH1EOqK8BINNC6UZ8eB) | [Stimpies](https://open.spotify.com/artist/5nAezeFdtBCXFbNF4Jwue4) | [State of Things](https://open.spotify.com/album/6lxm19PHeFqiezAsITMXyR) | 3:55 |
 | 100 | [Don't Make It Dumb](https://open.spotify.com/track/0VjkZBCzjcSFHO2xnkTTfq) | [ONIERA](https://open.spotify.com/artist/1ggoBYRQRypWatHXHnT2IC) | [Don't Make It Dumb](https://open.spotify.com/album/3Af2tDEzhP4so9jbgqBuYl) | 4:46 |
 
-Snapshot ID: `AAAAAEJUqUa77zPtmmcv+0oLS6H4BbT7`
+Snapshot ID: `AAAAAJZHPIikRub1Jo44pXmQcruMooqm`

@@ -1,12 +1,12 @@
 {
   "description": "groovy.",
-  "num_followers": 198033,
+  "num_followers": 198041,
   "original_name": "Psych & Groove",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMmzoV1SIMMYAa9ZXuVIeutQugd4",
+  "snapshot_id": "AAAAAAtKKEHMbR0vYt9By3QNGZ8xFXrg",
   "tracks": [
     {
       "added_at": "2026-09-18 04:00:59",
@@ -27,22 +27,6 @@
     {
       "added_at": "2026-09-18 04:00:59",
       "album": {
-        "name": "Ode to Joy",
-        "url": "https://open.spotify.com/album/023pQhsaEoks0T6AfL5cry"
-      },
-      "artists": [
-        {
-          "name": "Wilco",
-          "url": "https://open.spotify.com/artist/2QoU3awHVdcHS8LrZEKvSM"
-        }
-      ],
-      "duration_ms": 213127,
-      "name": "Love Is Everywhere (Beware)",
-      "url": "https://open.spotify.com/track/0cWKIr2hzxT6vuxFrCzcMz"
-    },
-    {
-      "added_at": "2026-09-18 04:00:59",
-      "album": {
         "name": "Live at Electric Lady",
         "url": "https://open.spotify.com/album/2bxBgkzYqo9WBQgl0ZraY6"
       },
@@ -55,6 +39,22 @@
       "duration_ms": 224946,
       "name": "Amoeba - Recorded At Electric Lady Studios",
       "url": "https://open.spotify.com/track/04FtOyX3Gb1XPDiuioA3cN"
+    },
+    {
+      "added_at": "2026-09-18 04:00:59",
+      "album": {
+        "name": "Ode to Joy",
+        "url": "https://open.spotify.com/album/023pQhsaEoks0T6AfL5cry"
+      },
+      "artists": [
+        {
+          "name": "Wilco",
+          "url": "https://open.spotify.com/artist/2QoU3awHVdcHS8LrZEKvSM"
+        }
+      ],
+      "duration_ms": 213127,
+      "name": "Love Is Everywhere (Beware)",
+      "url": "https://open.spotify.com/track/0cWKIr2hzxT6vuxFrCzcMz"
     },
     {
       "added_at": "2026-09-18 04:00:59",
@@ -147,22 +147,6 @@
     {
       "added_at": "2026-09-18 04:00:59",
       "album": {
-        "name": "Light Up Gold",
-        "url": "https://open.spotify.com/album/6NpTqYfk9dZfMbSbaHYNtP"
-      },
-      "artists": [
-        {
-          "name": "Parquet Courts",
-          "url": "https://open.spotify.com/artist/23NIwARd4vPbxt3wwNnJ6k"
-        }
-      ],
-      "duration_ms": 311680,
-      "name": "Stoned and Starving",
-      "url": "https://open.spotify.com/track/2YpKV2BEmWBLIGEHBXrv0N"
-    },
-    {
-      "added_at": "2026-09-18 04:00:59",
-      "album": {
         "name": "V.",
         "url": "https://open.spotify.com/album/5KjpFRvPpExlRIuDQqwhNk"
       },
@@ -175,6 +159,22 @@
       "duration_ms": 447998,
       "name": "Staring At The Sun",
       "url": "https://open.spotify.com/track/0Ku9zP02uHYS4HH6jNLxV0"
+    },
+    {
+      "added_at": "2026-09-18 04:00:59",
+      "album": {
+        "name": "Light Up Gold",
+        "url": "https://open.spotify.com/album/6NpTqYfk9dZfMbSbaHYNtP"
+      },
+      "artists": [
+        {
+          "name": "Parquet Courts",
+          "url": "https://open.spotify.com/artist/23NIwARd4vPbxt3wwNnJ6k"
+        }
+      ],
+      "duration_ms": 311680,
+      "name": "Stoned and Starving",
+      "url": "https://open.spotify.com/track/2YpKV2BEmWBLIGEHBXrv0N"
     },
     {
       "added_at": "2026-09-18 04:00:59",
@@ -307,22 +307,6 @@
     {
       "added_at": "2026-09-18 04:00:59",
       "album": {
-        "name": "Dream Within a Dream",
-        "url": "https://open.spotify.com/album/5NnQzQNyUQMwiHTzNrrGdx"
-      },
-      "artists": [
-        {
-          "name": "Tristen",
-          "url": "https://open.spotify.com/artist/136eH4t69aKT2UuS36z3Qo"
-        }
-      ],
-      "duration_ms": 168080,
-      "name": "Dream Within a Dream",
-      "url": "https://open.spotify.com/track/7wuHX0sgGELdVbZMSfKTgw"
-    },
-    {
-      "added_at": "2026-09-18 04:00:59",
-      "album": {
         "name": "Microcastle",
         "url": "https://open.spotify.com/album/4wJ585ippGitIpRcGs1GD7"
       },
@@ -335,6 +319,22 @@
       "duration_ms": 350920,
       "name": "Nothing Ever Happened",
       "url": "https://open.spotify.com/track/0Q2vqScvfcZOmxoXlW4p0V"
+    },
+    {
+      "added_at": "2026-09-18 04:00:59",
+      "album": {
+        "name": "Dream Within a Dream",
+        "url": "https://open.spotify.com/album/5NnQzQNyUQMwiHTzNrrGdx"
+      },
+      "artists": [
+        {
+          "name": "Tristen",
+          "url": "https://open.spotify.com/artist/136eH4t69aKT2UuS36z3Qo"
+        }
+      ],
+      "duration_ms": 168080,
+      "name": "Dream Within a Dream",
+      "url": "https://open.spotify.com/track/7wuHX0sgGELdVbZMSfKTgw"
     },
     {
       "added_at": "2026-09-18 04:00:59",
@@ -563,18 +563,18 @@
     {
       "added_at": "2026-09-18 04:00:59",
       "album": {
-        "name": "Officially",
-        "url": "https://open.spotify.com/album/2JLycznyORfKJDAxKa5Zbv"
+        "name": "YTI\u2143A\u018e\u042f",
+        "url": "https://open.spotify.com/album/3bclTvGr69frcDsVw2VJVO"
       },
       "artists": [
         {
-          "name": "Way Dynamic",
-          "url": "https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk"
+          "name": "Bill Callahan",
+          "url": "https://open.spotify.com/artist/7gqsi6aBSkRMJoL9psKqMr"
         }
       ],
-      "duration_ms": 205144,
-      "name": "Officially",
-      "url": "https://open.spotify.com/track/2f2OVYYAuKikmGFZrJNHdy"
+      "duration_ms": 363706,
+      "name": "Partition",
+      "url": "https://open.spotify.com/track/2zoJ9SMaicLiQc22enBTII"
     },
     {
       "added_at": "2026-09-18 04:00:59",
@@ -595,18 +595,18 @@
     {
       "added_at": "2026-09-18 04:00:59",
       "album": {
-        "name": "YTI\u2143A\u018e\u042f",
-        "url": "https://open.spotify.com/album/3bclTvGr69frcDsVw2VJVO"
+        "name": "Officially",
+        "url": "https://open.spotify.com/album/2JLycznyORfKJDAxKa5Zbv"
       },
       "artists": [
         {
-          "name": "Bill Callahan",
-          "url": "https://open.spotify.com/artist/7gqsi6aBSkRMJoL9psKqMr"
+          "name": "Way Dynamic",
+          "url": "https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk"
         }
       ],
-      "duration_ms": 363706,
-      "name": "Partition",
-      "url": "https://open.spotify.com/track/2zoJ9SMaicLiQc22enBTII"
+      "duration_ms": 205144,
+      "name": "Officially",
+      "url": "https://open.spotify.com/track/2f2OVYYAuKikmGFZrJNHdy"
     },
     {
       "added_at": "2026-09-18 04:00:59",
@@ -707,22 +707,6 @@
     {
       "added_at": "2026-09-18 04:00:59",
       "album": {
-        "name": "Existential Beast",
-        "url": "https://open.spotify.com/album/4ZDplu8ljG8eGyrtDH7rfd"
-      },
-      "artists": [
-        {
-          "name": "Miranda Lee Richards",
-          "url": "https://open.spotify.com/artist/78zeWQTQM1r7qFCfu2ILZc"
-        }
-      ],
-      "duration_ms": 367480,
-      "name": "Golden Gate",
-      "url": "https://open.spotify.com/track/0i8ea8zOfRjFSpjcaEy7Zp"
-    },
-    {
-      "added_at": "2026-09-18 04:00:59",
-      "album": {
         "name": "To Who Knows Where",
         "url": "https://open.spotify.com/album/5NAczxw7gfuk2RaADp1aMn"
       },
@@ -735,6 +719,22 @@
       "duration_ms": 199586,
       "name": "To Who Knows Where",
       "url": "https://open.spotify.com/track/4WmR52KdbGjBNYswu0vCxq"
+    },
+    {
+      "added_at": "2026-09-18 04:00:59",
+      "album": {
+        "name": "Existential Beast",
+        "url": "https://open.spotify.com/album/4ZDplu8ljG8eGyrtDH7rfd"
+      },
+      "artists": [
+        {
+          "name": "Miranda Lee Richards",
+          "url": "https://open.spotify.com/artist/78zeWQTQM1r7qFCfu2ILZc"
+        }
+      ],
+      "duration_ms": 367480,
+      "name": "Golden Gate",
+      "url": "https://open.spotify.com/track/0i8ea8zOfRjFSpjcaEy7Zp"
     },
     {
       "added_at": "2026-09-18 04:00:59",

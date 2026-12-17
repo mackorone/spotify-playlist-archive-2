@@ -1,12 +1,12 @@
 {
   "description": "Hymns for darker hours.",
-  "num_followers": 280484,
+  "num_followers": 280525,
   "original_name": "Dark Ambient",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABkZWXSzA/CutUQhDH1mcvLJFjLE",
+  "snapshot_id": "AAAAACf5iSBW3fu8YdM9SDlh5QuQbl6a",
   "tracks": [
     {
       "added_at": "2026-12-11 16:59:37",
@@ -439,6 +439,22 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
+        "name": "Sandl\u00f3a",
+        "url": "https://open.spotify.com/album/5bxoucRv54ThMvQ2kAZSgF"
+      },
+      "artists": [
+        {
+          "name": "Snorri Hallgr\u00edmsson",
+          "url": "https://open.spotify.com/artist/0cz823HlK1N6jNAIztyYHs"
+        }
+      ],
+      "duration_ms": 215400,
+      "name": "Sandl\u00f3a",
+      "url": "https://open.spotify.com/track/0ONcTpuI4HC0nOGCbPjGsa"
+    },
+    {
+      "added_at": "2026-12-11 16:59:37",
+      "album": {
         "name": "Immaru",
         "url": "https://open.spotify.com/album/3IGVAGeEdTO1EQeD0q6J7k"
       },
@@ -459,18 +475,18 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
-        "name": "Sandl\u00f3a",
-        "url": "https://open.spotify.com/album/5bxoucRv54ThMvQ2kAZSgF"
+        "name": "Lost Album",
+        "url": "https://open.spotify.com/album/3dQUZig6JH9AP8kj96lpNv"
       },
       "artists": [
         {
-          "name": "Snorri Hallgr\u00edmsson",
-          "url": "https://open.spotify.com/artist/0cz823HlK1N6jNAIztyYHs"
+          "name": "58918012",
+          "url": "https://open.spotify.com/artist/3SocIm1Z2zkHRvPCibwQus"
         }
       ],
-      "duration_ms": 215400,
-      "name": "Sandl\u00f3a",
-      "url": "https://open.spotify.com/track/0ONcTpuI4HC0nOGCbPjGsa"
+      "duration_ms": 576000,
+      "name": "Pressure",
+      "url": "https://open.spotify.com/track/1m4VTEIOiIMEeidzm9z4Zt"
     },
     {
       "added_at": "2026-12-11 16:59:37",
@@ -491,22 +507,6 @@
       "duration_ms": 233727,
       "name": "Awake in a Dream",
       "url": "https://open.spotify.com/track/5j7F86E3n8QRhcp6utovjJ"
-    },
-    {
-      "added_at": "2026-12-11 16:59:37",
-      "album": {
-        "name": "Lost Album",
-        "url": "https://open.spotify.com/album/3dQUZig6JH9AP8kj96lpNv"
-      },
-      "artists": [
-        {
-          "name": "58918012",
-          "url": "https://open.spotify.com/artist/3SocIm1Z2zkHRvPCibwQus"
-        }
-      ],
-      "duration_ms": 576000,
-      "name": "Pressure",
-      "url": "https://open.spotify.com/track/1m4VTEIOiIMEeidzm9z4Zt"
     },
     {
       "added_at": "2026-12-11 16:59:37",
@@ -543,22 +543,6 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
-        "name": "Rocky Coast Calmness",
-        "url": "https://open.spotify.com/album/5wrGIVt1ItxXxZtajcXEFi"
-      },
-      "artists": [
-        {
-          "name": "Tomasz Bednarczyk",
-          "url": "https://open.spotify.com/artist/3OBZFNaAHGXOZ7PWgbkwPT"
-        }
-      ],
-      "duration_ms": 356571,
-      "name": "Rocky Coast Calmness",
-      "url": "https://open.spotify.com/track/7v10FgbUR3UgzlvityZ6eC"
-    },
-    {
-      "added_at": "2026-12-11 16:59:37",
-      "album": {
         "name": "in/between.",
         "url": "https://open.spotify.com/album/0NRiEqM3p6ytRYhlvCvA5o"
       },
@@ -571,6 +555,22 @@
       "duration_ms": 130909,
       "name": "entity.",
       "url": "https://open.spotify.com/track/67BaHy0IDZNcw4hxCGZ7UO"
+    },
+    {
+      "added_at": "2026-12-11 16:59:37",
+      "album": {
+        "name": "Rocky Coast Calmness",
+        "url": "https://open.spotify.com/album/5wrGIVt1ItxXxZtajcXEFi"
+      },
+      "artists": [
+        {
+          "name": "Tomasz Bednarczyk",
+          "url": "https://open.spotify.com/artist/3OBZFNaAHGXOZ7PWgbkwPT"
+        }
+      ],
+      "duration_ms": 356571,
+      "name": "Rocky Coast Calmness",
+      "url": "https://open.spotify.com/track/7v10FgbUR3UgzlvityZ6eC"
     },
     {
       "added_at": "2026-12-11 16:59:37",
@@ -627,22 +627,6 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
-        "name": "Northern Spirit",
-        "url": "https://open.spotify.com/album/3z9ysNmG6n81nNSaziusQL"
-      },
-      "artists": [
-        {
-          "name": "Alyas",
-          "url": "https://open.spotify.com/artist/0RRYSk01k1iJQbsi83Oh2S"
-        }
-      ],
-      "duration_ms": 246000,
-      "name": "Northern Spirit",
-      "url": "https://open.spotify.com/track/723CVJbxvyZCQlGCVQkXCJ"
-    },
-    {
-      "added_at": "2026-12-11 16:59:37",
-      "album": {
         "name": "something's watching.",
         "url": "https://open.spotify.com/album/5leU4vv0J6lVEBL5lRhUIW"
       },
@@ -655,6 +639,22 @@
       "duration_ms": 149133,
       "name": "something's watching.",
       "url": "https://open.spotify.com/track/18lw6lxS9U5VO19ttMvoMC"
+    },
+    {
+      "added_at": "2026-12-11 16:59:37",
+      "album": {
+        "name": "Northern Spirit",
+        "url": "https://open.spotify.com/album/3z9ysNmG6n81nNSaziusQL"
+      },
+      "artists": [
+        {
+          "name": "Alyas",
+          "url": "https://open.spotify.com/artist/0RRYSk01k1iJQbsi83Oh2S"
+        }
+      ],
+      "duration_ms": 246000,
+      "name": "Northern Spirit",
+      "url": "https://open.spotify.com/track/723CVJbxvyZCQlGCVQkXCJ"
     },
     {
       "added_at": "2026-12-11 16:59:37",
@@ -1035,6 +1035,26 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
+        "name": "Where Shadows Cross",
+        "url": "https://open.spotify.com/album/1dk1O5iKnW1rcNogvKlqOi"
+      },
+      "artists": [
+        {
+          "name": "Warmth",
+          "url": "https://open.spotify.com/artist/687UOpjghQt4KG3gfqJy5d"
+        },
+        {
+          "name": "Fionnlagh",
+          "url": "https://open.spotify.com/artist/5EG6Uwsagvsrl6ukTGuqeh"
+        }
+      ],
+      "duration_ms": 156879,
+      "name": "Where Shadows Cross",
+      "url": "https://open.spotify.com/track/01PSwIYcSK1go1pMU4WpCK"
+    },
+    {
+      "added_at": "2026-12-11 16:59:37",
+      "album": {
         "name": "Ambavi",
         "url": "https://open.spotify.com/album/1M6QRkZzYvIYZ97f15zwBl"
       },
@@ -1059,22 +1079,18 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
-        "name": "Transcend",
-        "url": "https://open.spotify.com/album/38Sxp6afQ9t8zLWarjfWJ5"
+        "name": "This Stolen Country of Mine (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5C5ZkhlDDMKQnSmVG1x58u"
       },
       "artists": [
         {
-          "name": "Respira",
-          "url": "https://open.spotify.com/artist/6u9COHFMoQroLZ3tfh9s7e"
-        },
-        {
-          "name": "Atm\u00f8sph\u00e4re",
-          "url": "https://open.spotify.com/artist/4aGsKbTLPMWGYvIPWiqPhj"
+          "name": "Alva Noto",
+          "url": "https://open.spotify.com/artist/1zrqDVuh55auIRthalFdXp"
         }
       ],
-      "duration_ms": 457639,
-      "name": "Transcend",
-      "url": "https://open.spotify.com/track/2M0EmEypUn9U1YHgNocVGi"
+      "duration_ms": 410181,
+      "name": "Confrontation 1",
+      "url": "https://open.spotify.com/track/5Im1AfLERv9rAIgBNX8yDp"
     },
     {
       "added_at": "2026-12-11 16:59:37",
@@ -1095,18 +1111,22 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
-        "name": "This Stolen Country of Mine (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5C5ZkhlDDMKQnSmVG1x58u"
+        "name": "Transcend",
+        "url": "https://open.spotify.com/album/38Sxp6afQ9t8zLWarjfWJ5"
       },
       "artists": [
         {
-          "name": "Alva Noto",
-          "url": "https://open.spotify.com/artist/1zrqDVuh55auIRthalFdXp"
+          "name": "Respira",
+          "url": "https://open.spotify.com/artist/6u9COHFMoQroLZ3tfh9s7e"
+        },
+        {
+          "name": "Atm\u00f8sph\u00e4re",
+          "url": "https://open.spotify.com/artist/4aGsKbTLPMWGYvIPWiqPhj"
         }
       ],
-      "duration_ms": 410181,
-      "name": "Confrontation 1",
-      "url": "https://open.spotify.com/track/5Im1AfLERv9rAIgBNX8yDp"
+      "duration_ms": 457639,
+      "name": "Transcend",
+      "url": "https://open.spotify.com/track/2M0EmEypUn9U1YHgNocVGi"
     },
     {
       "added_at": "2026-12-11 16:59:37",
@@ -1147,26 +1167,6 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
-        "name": "Where Shadows Cross",
-        "url": "https://open.spotify.com/album/1dk1O5iKnW1rcNogvKlqOi"
-      },
-      "artists": [
-        {
-          "name": "Warmth",
-          "url": "https://open.spotify.com/artist/687UOpjghQt4KG3gfqJy5d"
-        },
-        {
-          "name": "Fionnlagh",
-          "url": "https://open.spotify.com/artist/5EG6Uwsagvsrl6ukTGuqeh"
-        }
-      ],
-      "duration_ms": 156879,
-      "name": "Where Shadows Cross",
-      "url": "https://open.spotify.com/track/01PSwIYcSK1go1pMU4WpCK"
-    },
-    {
-      "added_at": "2026-12-11 16:59:37",
-      "album": {
         "name": "Kinesthesia",
         "url": "https://open.spotify.com/album/2ZdAP7EYlFz4iH89riAGx1"
       },
@@ -1203,6 +1203,22 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
+        "name": "A/B (moments bleus la nuit)",
+        "url": "https://open.spotify.com/album/3OOiHyGZA02nQCVxdM6pLE"
+      },
+      "artists": [
+        {
+          "name": "Passa Tempo",
+          "url": "https://open.spotify.com/artist/6Qpnrt9GMCBN54ec9eTsAu"
+        }
+      ],
+      "duration_ms": 144000,
+      "name": "pour le po\u00e8me (flou v)",
+      "url": "https://open.spotify.com/track/5abIAZR04R2tdeASvQxcQN"
+    },
+    {
+      "added_at": "2026-12-11 16:59:37",
+      "album": {
         "name": "Digressions",
         "url": "https://open.spotify.com/album/5dzNjLlC4M35rakoVQr6SU"
       },
@@ -1219,18 +1235,18 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
-        "name": "A/B (moments bleus la nuit)",
-        "url": "https://open.spotify.com/album/3OOiHyGZA02nQCVxdM6pLE"
+        "name": "Flares",
+        "url": "https://open.spotify.com/album/6Yv3ekSm9BZZUMNYGThQET"
       },
       "artists": [
         {
-          "name": "Passa Tempo",
-          "url": "https://open.spotify.com/artist/6Qpnrt9GMCBN54ec9eTsAu"
+          "name": "George Rigby",
+          "url": "https://open.spotify.com/artist/2UEHkOF3Huut1NMjnbE6MI"
         }
       ],
-      "duration_ms": 144000,
-      "name": "pour le po\u00e8me (flou v)",
-      "url": "https://open.spotify.com/track/5abIAZR04R2tdeASvQxcQN"
+      "duration_ms": 288750,
+      "name": "Flares",
+      "url": "https://open.spotify.com/track/281H1In7yvWliTGR2B2k9Q"
     },
     {
       "added_at": "2026-12-11 16:59:37",
@@ -1251,22 +1267,6 @@
       "duration_ms": 334000,
       "name": "Procession",
       "url": "https://open.spotify.com/track/3aY7DXuLSjhZWylrsxZlvS"
-    },
-    {
-      "added_at": "2026-12-11 16:59:37",
-      "album": {
-        "name": "Indifference",
-        "url": "https://open.spotify.com/album/2NOcwQdh1hOi3YudH6pwD9"
-      },
-      "artists": [
-        {
-          "name": "Warmth",
-          "url": "https://open.spotify.com/artist/687UOpjghQt4KG3gfqJy5d"
-        }
-      ],
-      "duration_ms": 176250,
-      "name": "Indifference - Slowed",
-      "url": "https://open.spotify.com/track/1gjBYuGJM1RPLKrhQy5Sjo"
     },
     {
       "added_at": "2026-12-11 16:59:37",
@@ -1295,22 +1295,6 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
-        "name": "Flares",
-        "url": "https://open.spotify.com/album/6Yv3ekSm9BZZUMNYGThQET"
-      },
-      "artists": [
-        {
-          "name": "George Rigby",
-          "url": "https://open.spotify.com/artist/2UEHkOF3Huut1NMjnbE6MI"
-        }
-      ],
-      "duration_ms": 288750,
-      "name": "Flares",
-      "url": "https://open.spotify.com/track/281H1In7yvWliTGR2B2k9Q"
-    },
-    {
-      "added_at": "2026-12-11 16:59:37",
-      "album": {
         "name": "Magelungsverket",
         "url": "https://open.spotify.com/album/5nup9Yq25vKalN4aMOA2Bs"
       },
@@ -1323,6 +1307,22 @@
       "duration_ms": 279529,
       "name": "M\u00e4lardynen",
       "url": "https://open.spotify.com/track/386aGHpZXtzvSMGy3gFqkX"
+    },
+    {
+      "added_at": "2026-12-11 16:59:37",
+      "album": {
+        "name": "Indifference",
+        "url": "https://open.spotify.com/album/2NOcwQdh1hOi3YudH6pwD9"
+      },
+      "artists": [
+        {
+          "name": "Warmth",
+          "url": "https://open.spotify.com/artist/687UOpjghQt4KG3gfqJy5d"
+        }
+      ],
+      "duration_ms": 176250,
+      "name": "Indifference - Slowed",
+      "url": "https://open.spotify.com/track/1gjBYuGJM1RPLKrhQy5Sjo"
     },
     {
       "added_at": "2026-12-11 16:59:37",
@@ -1343,22 +1343,6 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
-        "name": "Neptuno - Hypnotic Frequencies Vol. 1",
-        "url": "https://open.spotify.com/album/2sMtWzkAFoWsD6ZKhxmiVo"
-      },
-      "artists": [
-        {
-          "name": "Nacho Maldonado",
-          "url": "https://open.spotify.com/artist/4K6VsMmNzvyjrkVFdncNRH"
-        }
-      ],
-      "duration_ms": 245333,
-      "name": "Galaxias Marinas",
-      "url": "https://open.spotify.com/track/0PpQpnhNATKzPlOnjklGb1"
-    },
-    {
-      "added_at": "2026-12-11 16:59:37",
-      "album": {
         "name": "Slow for an Instant",
         "url": "https://open.spotify.com/album/5mvpoUhwH6b4FkrhJ8xu4j"
       },
@@ -1371,6 +1355,22 @@
       "duration_ms": 260000,
       "name": "Still Like the South Wind",
       "url": "https://open.spotify.com/track/7sNvDW0u0GIMgMf0rysTQz"
+    },
+    {
+      "added_at": "2026-12-11 16:59:37",
+      "album": {
+        "name": "Neptuno - Hypnotic Frequencies Vol. 1",
+        "url": "https://open.spotify.com/album/2sMtWzkAFoWsD6ZKhxmiVo"
+      },
+      "artists": [
+        {
+          "name": "Nacho Maldonado",
+          "url": "https://open.spotify.com/artist/4K6VsMmNzvyjrkVFdncNRH"
+        }
+      ],
+      "duration_ms": 245333,
+      "name": "Galaxias Marinas",
+      "url": "https://open.spotify.com/track/0PpQpnhNATKzPlOnjklGb1"
     },
     {
       "added_at": "2026-12-11 16:59:37",
@@ -1455,6 +1455,22 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
+        "name": "Kingen",
+        "url": "https://open.spotify.com/album/0NbcRh4G7C3tJITIKhLLkf"
+      },
+      "artists": [
+        {
+          "name": "Michiru Aoyama",
+          "url": "https://open.spotify.com/artist/75cLQlfceOKJMop2LqS4Fu"
+        }
+      ],
+      "duration_ms": 182499,
+      "name": "kuuponn",
+      "url": "https://open.spotify.com/track/4DKMaGdiaLZfF258DtJieo"
+    },
+    {
+      "added_at": "2026-12-11 16:59:37",
+      "album": {
         "name": "Sometimes underwater (feels like home)",
         "url": "https://open.spotify.com/album/4ub2LzKfuW0gKMItp5ZFNp"
       },
@@ -1491,22 +1507,6 @@
       "duration_ms": 227708,
       "name": "Hope and Fate",
       "url": "https://open.spotify.com/track/7lh7iHO2MpF1PPISdhiAS8"
-    },
-    {
-      "added_at": "2026-12-11 16:59:37",
-      "album": {
-        "name": "Kingen",
-        "url": "https://open.spotify.com/album/0NbcRh4G7C3tJITIKhLLkf"
-      },
-      "artists": [
-        {
-          "name": "Michiru Aoyama",
-          "url": "https://open.spotify.com/artist/75cLQlfceOKJMop2LqS4Fu"
-        }
-      ],
-      "duration_ms": 182499,
-      "name": "kuuponn",
-      "url": "https://open.spotify.com/track/4DKMaGdiaLZfF258DtJieo"
     },
     {
       "added_at": "2026-12-11 16:59:37",
@@ -1587,22 +1587,6 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
-        "name": "Silkworms",
-        "url": "https://open.spotify.com/album/2mdi7sz4i7gVr4cg8lD5MY"
-      },
-      "artists": [
-        {
-          "name": "Hannu Karjalainen",
-          "url": "https://open.spotify.com/artist/1jrtEzcK5ERQoXAFVcQV00"
-        }
-      ],
-      "duration_ms": 575471,
-      "name": "Silkworms",
-      "url": "https://open.spotify.com/track/31Vk1L8CuFKyBH86bx8owb"
-    },
-    {
-      "added_at": "2026-12-11 16:59:37",
-      "album": {
         "name": "Time Travel",
         "url": "https://open.spotify.com/album/0YcPJToykCH6HMPk9R0gPm"
       },
@@ -1619,18 +1603,18 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
-        "name": "Building Reflections",
-        "url": "https://open.spotify.com/album/75KSdcNz3VGxu0jNIjGj0G"
+        "name": "Silkworms",
+        "url": "https://open.spotify.com/album/2mdi7sz4i7gVr4cg8lD5MY"
       },
       "artists": [
         {
-          "name": "Nature of Wires",
-          "url": "https://open.spotify.com/artist/3UbV4twUaN8yLN3MYKgmMi"
+          "name": "Hannu Karjalainen",
+          "url": "https://open.spotify.com/artist/1jrtEzcK5ERQoXAFVcQV00"
         }
       ],
-      "duration_ms": 195200,
-      "name": "Hunter",
-      "url": "https://open.spotify.com/track/10Q1McczOHRWTzRIVAeeaL"
+      "duration_ms": 575471,
+      "name": "Silkworms",
+      "url": "https://open.spotify.com/track/31Vk1L8CuFKyBH86bx8owb"
     },
     {
       "added_at": "2026-12-11 16:59:37",
@@ -1651,6 +1635,22 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
+        "name": "Building Reflections",
+        "url": "https://open.spotify.com/album/75KSdcNz3VGxu0jNIjGj0G"
+      },
+      "artists": [
+        {
+          "name": "Nature of Wires",
+          "url": "https://open.spotify.com/artist/3UbV4twUaN8yLN3MYKgmMi"
+        }
+      ],
+      "duration_ms": 195200,
+      "name": "Hunter",
+      "url": "https://open.spotify.com/track/10Q1McczOHRWTzRIVAeeaL"
+    },
+    {
+      "added_at": "2026-12-11 16:59:37",
+      "album": {
         "name": "Blue Window",
         "url": "https://open.spotify.com/album/5zfa586cmW4HGRZFTtmbGu"
       },
@@ -1667,22 +1667,6 @@
     {
       "added_at": "2026-12-11 16:59:37",
       "album": {
-        "name": "Waves (Oliver Doerell & Helga Raimondi Rework)",
-        "url": "https://open.spotify.com/album/5t2W6cCG2GjfC1gRVZv1eB"
-      },
-      "artists": [
-        {
-          "name": "Vetle N\u00e6r\u00f8",
-          "url": "https://open.spotify.com/artist/1FjMgsUfnOoSWTHuVzAukf"
-        }
-      ],
-      "duration_ms": 314454,
-      "name": "Waves - Oliver Doerell & Helga Raimondi Rework",
-      "url": "https://open.spotify.com/track/5oXGS29Qa8Pv7ITfKLm9X4"
-    },
-    {
-      "added_at": "2026-12-11 16:59:37",
-      "album": {
         "name": "Contrail",
         "url": "https://open.spotify.com/album/32ksiUukA1qPs0FrHTklxr"
       },
@@ -1695,6 +1679,22 @@
       "duration_ms": 281133,
       "name": "Contrail",
       "url": "https://open.spotify.com/track/0kUaVSpFJ1c5If3fK3S8CX"
+    },
+    {
+      "added_at": "2026-12-11 16:59:37",
+      "album": {
+        "name": "Waves (Oliver Doerell & Helga Raimondi Rework)",
+        "url": "https://open.spotify.com/album/5t2W6cCG2GjfC1gRVZv1eB"
+      },
+      "artists": [
+        {
+          "name": "Vetle N\u00e6r\u00f8",
+          "url": "https://open.spotify.com/artist/1FjMgsUfnOoSWTHuVzAukf"
+        }
+      ],
+      "duration_ms": 314454,
+      "name": "Waves - Oliver Doerell & Helga Raimondi Rework",
+      "url": "https://open.spotify.com/track/5oXGS29Qa8Pv7ITfKLm9X4"
     },
     {
       "added_at": "2026-12-11 16:59:37",

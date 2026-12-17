@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 
 > The best new rock & alternative tracks every week\. Cover: Letdown.
 
-[Spotify](https://open.spotify.com/user/spotify) - 959,765 likes - 206 songs - 11 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 959,775 likes - 206 songs - 11 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -215,4 +215,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 | 205 | [Mostly Dramatic](https://open.spotify.com/track/5BQY3ykajui3JvUcRnYEOb) | [Wavves](https://open.spotify.com/artist/6bUJpbekaIlq2fT5FMV2mQ), [Prison Affair](https://open.spotify.com/artist/7zsy26T28IR0WxwVRZ9Aai) | [Mostly Dramatic](https://open.spotify.com/album/5dLWYeU0BWvXBPly6XkIbJ) | 3:33 |
 | 206 | [Whatever You Want](https://open.spotify.com/track/5tTbRCNaDmEmi1SjMEb42k) | [White China](https://open.spotify.com/artist/5BN7KGVNvNFLWYw8mKrrNo) | [Whatever You Want](https://open.spotify.com/album/2bQUBit5DReqFgaXk4gSd0) | 5:23 |
 
-Snapshot ID: `AAAAABcqLPjKx/m38mAU6jVGb1BaEmQs`
+Snapshot ID: `AAAAAPEDGl52rjqV5sourxqPsDX3esTB`

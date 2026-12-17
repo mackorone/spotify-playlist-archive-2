@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 
 > Nuovi brani di Marco Mengoni, Night Skinny, Imagine Dragons con Lil Baby, okgiorgio con i PARISI e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 372,113 likes - 86 songs - 4 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 372,091 likes - 86 songs - 4 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -95,4 +95,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 | 85 | [La Rete](https://open.spotify.com/track/12ZiPHjAynROeiiStkyb6t) | [Fremir](https://open.spotify.com/artist/3HeUHyEVWRuTvmYQmgDBb1) | [La Rete](https://open.spotify.com/album/5BcV3kJBQDTKEPSzGRzCHB) | 3:22 |
 | 86 | [Mi piaci così](https://open.spotify.com/track/6jr99C2YL0yMUkcNf8MUQo) | [Clode](https://open.spotify.com/artist/4wJwVMQ2Dm2VIwxzMAvriE) | [Mi piaci così](https://open.spotify.com/album/3mSN0IEe945cdlnudV2Sfg) | 2:38 |
 
-Snapshot ID: `AAAAAPrD4LC5n2yXqYiKLpri6dM+1EYs`
+Snapshot ID: `AAAAAD5ZbdoXjSwtKmO0dEzZS1AYaLdm`

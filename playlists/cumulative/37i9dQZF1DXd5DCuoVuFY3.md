@@ -4,7 +4,7 @@
 
 > For your lounge room DF!
 
-349 songs - 23 hr 10 min
+350 songs - 23 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -44,6 +44,7 @@
 | [Bon Bon \- Confidence Man Remix](https://open.spotify.com/track/5JjzX4mDn31502bewW6Pdn) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO), [Confidence Man](https://open.spotify.com/artist/0RwXnFrEoI8tltFvYpJgP6) | [Bon Bon \(Confidence Man Remix\)](https://open.spotify.com/album/6YXVjUWdAmequtMQ5aO8ui) | 3:52 | 2025-03-21 | 2025-04-03 |
 | [Born Slippy \(Nuxx\)](https://open.spotify.com/track/7xQYVjs4wZNdCwO0EeAWMC) | [Underworld](https://open.spotify.com/artist/1PXHzxRDiLnjqNrRn2Xbsa) | [1992 \- 2012](https://open.spotify.com/album/68wdXsJmyuDfbozV2rDjXq) | 7:36 | 2025-01-26 |  |
 | [Both Of Us \- Edit](https://open.spotify.com/track/75rGONmoi48LLYBFaGiYsv) | [Jayda G](https://open.spotify.com/artist/3NKVm2Jedcf6ibJr6pMUVx) | [Both Of Us](https://open.spotify.com/album/6tKMQ3udmP1PErZYHKXnqA) | 3:49 | 2024-12-26 | 2025-01-27 |
+| [Bounce \(feat\. Kelis\) \- Radio Edit](https://open.spotify.com/track/36cmM3MBMWWCFIiQ90U4J8) | [Calvin Harris](https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY), [Kelis](https://open.spotify.com/artist/0IF46mUS8NXjgHabxk2MCM) | [18 Months](https://open.spotify.com/album/7w19PFbxAjwZ7UVNp9z0uT) | 3:42 | 2025-01-26 |  |
 | [Boy's a liar Pt\. 2](https://open.spotify.com/track/6AQbmUe0Qwf5PZnt4HmTXv) | [PinkPantheress](https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t), [Ice Spice](https://open.spotify.com/artist/3LZZPxNDGDFVSIPqf4JuEf) | [Boy's a liar Pt\. 2](https://open.spotify.com/album/6cVfHBcp3AdpYY0bBglkLN) | 2:11 | 2023-11-30 |  |
 | [Brighter Days \- Dajae\- Underground Mix '93](https://open.spotify.com/track/09IT6ZbPsY5EioVEqeyq4j) | [Cajmere](https://open.spotify.com/artist/7lIBLhQHKay3r1xtO3VtWT), [Dajae](https://open.spotify.com/artist/79Gg0tmzETfnVrOUjgXPeE) | [It's Time](https://open.spotify.com/album/4C0vF98YQZ2DJF3nG36vGl) | 5:27 | 2024-12-26 | 2025-01-27 |
 | [Buffalo](https://open.spotify.com/track/0qhwYlFazoBSyT95NSCsTl) | [The Aston Shuffle](https://open.spotify.com/artist/4Jv9I6DAbcjDa8HGFAjv94) | [Buffalo](https://open.spotify.com/album/1gd53Ok0ixL17NLgepViUB) | 2:45 | 2025-03-21 | 2025-04-03 |
@@ -196,7 +197,7 @@
 | [Love Again \- Imanbek Remix](https://open.spotify.com/track/0zg8u9UUlvwSvBJYEjhgDT) | [Dua Lipa](https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we), [Imanbek](https://open.spotify.com/artist/5rGrDvrLOV2VV8SCFVGWlj) | [Love Again \(Imanbek Remix\)](https://open.spotify.com/album/1P0qTV2aAW913jN2rDjnl7) | 3:34 | 2023-11-30 | 2025-12-22 |
 | [Love Island \- Crusy Remix](https://open.spotify.com/track/7c0BRudc5okr41hm3oIbOe) | [Fatboy Slim](https://open.spotify.com/artist/4Y7tXHSEejGu1vQ9bwDdXW), [Crusy](https://open.spotify.com/artist/6oIoaURalGEtkYTswOLoft) | [Love Island \(Crusy Remix\)](https://open.spotify.com/album/7GyfgetCKgGtbWYcwm4jTR) | 5:48 | 2025-03-21 | 2025-04-03 |
 | [Love Tonight \(Edit\)](https://open.spotify.com/track/6OufwUcCqo81guU2jAlDVP) | [Shouse](https://open.spotify.com/artist/2TcGJdSOiOvITBzhvfX8XB) | [Love Tonight](https://open.spotify.com/album/5KXv2MHeoLSqZ96jRuFF9H) | 4:01 | 2023-11-30 | 2026-07-11 |
-| [Magnets](https://open.spotify.com/track/7nRmfGNhHKEEu5o8yFXLXt) | [Disclosure](https://open.spotify.com/artist/6nS5roXSAGhTGr34W6n7Et), [Lorde](https://open.spotify.com/artist/163tK9Wjr9P9DmM0AVK7lm) | [Caracal \(Deluxe\)](https://open.spotify.com/album/08ipn1MH7xqgoqhUbtvCTy) | 3:19 | 2025-01-26 |  |
+| [Magnets](https://open.spotify.com/track/7nRmfGNhHKEEu5o8yFXLXt) | [Disclosure](https://open.spotify.com/artist/6nS5roXSAGhTGr34W6n7Et), [Lorde](https://open.spotify.com/artist/163tK9Wjr9P9DmM0AVK7lm) | [Caracal \(Deluxe\)](https://open.spotify.com/album/08ipn1MH7xqgoqhUbtvCTy) | 3:19 | 2025-01-26 | 2026-12-17 |
 | [Make Luv \- Live](https://open.spotify.com/track/3UZK9yD18Mtzb6MgYBmuLW) | [Room 5](https://open.spotify.com/artist/0AEbDFXbsssoSoC3pj91eq), [Oliver Cheatham](https://open.spotify.com/artist/25MNkA39C5jjxApUl812ic) | [Music & You](https://open.spotify.com/album/6jLeSCEqT7sAo0un1aOpSh) | 3:32 | 2024-12-26 | 2025-01-27 |
 | [Make Me Wanna \- Edit](https://open.spotify.com/track/3ZrXachhiDtL7ODU28ZmLM) | [The Trip](https://open.spotify.com/artist/0wy1aZ1F0C9LYA49ol6QQW) | [Clubdance2025](https://open.spotify.com/album/38GvCNUppScL5sneNaOmlV) | 4:51 | 2025-12-21 | 2026-02-23 |
 | [Mangomouse](https://open.spotify.com/track/4T4Sxm68x4VBFbRKsPkz4V) | [Saoirse](https://open.spotify.com/artist/7AZxq55YIas0vYM7L82XKX) | [The Monogamous EP](https://open.spotify.com/album/14I262UhmAEyKZdUtrqoHW) | 6:37 | 2025-03-21 | 2025-04-03 |

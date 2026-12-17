@@ -2,7 +2,7 @@
 
 ### [Bipolar Superstar Radio](https://open.spotify.com/playlist/37i9dQZF1E4tfR7pI5SYMM)
 
-> With Autoimmune, Bad Scullianz, Sanguine and more
+> With Autoimmune, Raga Rockers, Spidergawd and more
 
 1,334 songs - 3 day 17 hr 1 min
 

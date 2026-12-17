@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHP1ZSqrubgV+iSL0YsYOkSEqrZZ",
+  "snapshot_id": "AAAAAN467i7PPgOvY+wrDeVMThCPmdQc",
   "tracks": [
     {
       "added_at": "2020-02-10 14:27:21",
@@ -75,18 +75,18 @@
     {
       "added_at": "2020-02-10 14:27:21",
       "album": {
-        "name": "De Fik Erin",
-        "url": "https://open.spotify.com/album/6MAHQABck8mc1vPPwUHf0W"
+        "name": "Best Of De Poema's",
+        "url": "https://open.spotify.com/album/7K7UuRdTTDFwLkiNrWN9dg"
       },
       "artists": [
         {
-          "name": "The Opposites",
-          "url": "https://open.spotify.com/artist/23951Pg9PiLB8Uza3k12g6"
+          "name": "De Poema's",
+          "url": "https://open.spotify.com/artist/27aNYoqLUzogd4oSliq1Md"
         }
       ],
-      "duration_ms": 212706,
-      "name": "Slaap",
-      "url": "https://open.spotify.com/track/4pdhkd4q0efLlNXGFWHR99"
+      "duration_ms": 280386,
+      "name": "Zij Maakt Het Verschil",
+      "url": "https://open.spotify.com/track/4ptF2Hvq7PdsDKXV0o7x2M"
     },
     {
       "added_at": "2020-02-10 14:27:21",
@@ -107,18 +107,18 @@
     {
       "added_at": "2020-02-10 14:27:21",
       "album": {
-        "name": "Best Of De Poema's",
-        "url": "https://open.spotify.com/album/7K7UuRdTTDFwLkiNrWN9dg"
+        "name": "De Fik Erin",
+        "url": "https://open.spotify.com/album/6MAHQABck8mc1vPPwUHf0W"
       },
       "artists": [
         {
-          "name": "De Poema's",
-          "url": "https://open.spotify.com/artist/27aNYoqLUzogd4oSliq1Md"
+          "name": "The Opposites",
+          "url": "https://open.spotify.com/artist/23951Pg9PiLB8Uza3k12g6"
         }
       ],
-      "duration_ms": 280386,
-      "name": "Zij Maakt Het Verschil",
-      "url": "https://open.spotify.com/track/4ptF2Hvq7PdsDKXV0o7x2M"
+      "duration_ms": 212706,
+      "name": "Slaap",
+      "url": "https://open.spotify.com/track/4pdhkd4q0efLlNXGFWHR99"
     },
     {
       "added_at": "2020-02-10 14:27:21",
@@ -155,30 +155,6 @@
     {
       "added_at": "2020-02-10 14:27:21",
       "album": {
-        "name": "Begin Twintig",
-        "url": "https://open.spotify.com/album/7v3UktLA1JnkuZK3kq2ym9"
-      },
-      "artists": [
-        {
-          "name": "The Opposites",
-          "url": "https://open.spotify.com/artist/23951Pg9PiLB8Uza3k12g6"
-        },
-        {
-          "name": "Dio",
-          "url": "https://open.spotify.com/artist/2Np3tBLhkFCcJPun4KhrDQ"
-        },
-        {
-          "name": "Willie Wartaal",
-          "url": "https://open.spotify.com/artist/4usBxmpmHRVy92QbcWk0M7"
-        }
-      ],
-      "duration_ms": 221720,
-      "name": "Dom, Lomp & Famous",
-      "url": "https://open.spotify.com/track/1GqYqYucjdgU2mYggk9BrM"
-    },
-    {
-      "added_at": "2020-02-10 14:27:21",
-      "album": {
         "name": "Onderweg",
         "url": "https://open.spotify.com/album/6aNqB0DO4ni5VNDEjDwH8g"
       },
@@ -207,6 +183,30 @@
       "duration_ms": 234586,
       "name": "Als Je Lacht",
       "url": "https://open.spotify.com/track/0jIcyUmf5aANj4ZAaHTizi"
+    },
+    {
+      "added_at": "2020-02-10 14:27:21",
+      "album": {
+        "name": "Begin Twintig",
+        "url": "https://open.spotify.com/album/7v3UktLA1JnkuZK3kq2ym9"
+      },
+      "artists": [
+        {
+          "name": "The Opposites",
+          "url": "https://open.spotify.com/artist/23951Pg9PiLB8Uza3k12g6"
+        },
+        {
+          "name": "Dio",
+          "url": "https://open.spotify.com/artist/2Np3tBLhkFCcJPun4KhrDQ"
+        },
+        {
+          "name": "Willie Wartaal",
+          "url": "https://open.spotify.com/artist/4usBxmpmHRVy92QbcWk0M7"
+        }
+      ],
+      "duration_ms": 221720,
+      "name": "Dom, Lomp & Famous",
+      "url": "https://open.spotify.com/track/1GqYqYucjdgU2mYggk9BrM"
     },
     {
       "added_at": "2022-12-22 07:38:40",
@@ -241,22 +241,6 @@
       "url": "https://open.spotify.com/track/0BVy4Py6rXaTjPagS1L7z3"
     },
     {
-      "added_at": "2020-02-10 14:27:21",
-      "album": {
-        "name": "Dicht bij jou",
-        "url": "https://open.spotify.com/album/4yy5Ku8m6RLG7T2oReQWIe"
-      },
-      "artists": [
-        {
-          "name": "Frans Bauer",
-          "url": "https://open.spotify.com/artist/0v4CvkMzWBQ1wZIMl2BqQW"
-        }
-      ],
-      "duration_ms": 198813,
-      "name": "Heb Je Even Voor Mij",
-      "url": "https://open.spotify.com/track/7B78M515588woNjQFBdGcJ"
-    },
-    {
       "added_at": "2023-04-12 19:49:41",
       "album": {
         "name": "Zien",
@@ -275,6 +259,22 @@
       "duration_ms": 246000,
       "name": "Voorbij",
       "url": "https://open.spotify.com/track/5dOov14V6FD3sEjDZMiRS6"
+    },
+    {
+      "added_at": "2020-02-10 14:27:21",
+      "album": {
+        "name": "Dicht bij jou",
+        "url": "https://open.spotify.com/album/4yy5Ku8m6RLG7T2oReQWIe"
+      },
+      "artists": [
+        {
+          "name": "Frans Bauer",
+          "url": "https://open.spotify.com/artist/0v4CvkMzWBQ1wZIMl2BqQW"
+        }
+      ],
+      "duration_ms": 198813,
+      "name": "Heb Je Even Voor Mij",
+      "url": "https://open.spotify.com/track/7B78M515588woNjQFBdGcJ"
     },
     {
       "added_at": "2020-02-10 14:27:21",
@@ -331,22 +331,6 @@
     {
       "added_at": "2020-02-10 14:27:21",
       "album": {
-        "name": "Het Beste Van..",
-        "url": "https://open.spotify.com/album/1tlZBVZOrEwfu67wF7W41c"
-      },
-      "artists": [
-        {
-          "name": "Jeroen Van Der Boom",
-          "url": "https://open.spotify.com/artist/5zEUGwAdlfTQqKplCJJuua"
-        }
-      ],
-      "duration_ms": 234893,
-      "name": "Een Wereld",
-      "url": "https://open.spotify.com/track/0ydAL1Cfrj9hYcaamOvN1r"
-    },
-    {
-      "added_at": "2020-02-10 14:27:21",
-      "album": {
         "name": "Luid En Duidelijk",
         "url": "https://open.spotify.com/album/2CkRlPC91z87ZCXrQS83P1"
       },
@@ -359,6 +343,22 @@
       "duration_ms": 274933,
       "name": "Binnen",
       "url": "https://open.spotify.com/track/6BXM76LZQ1KJ3j7ONB2jBY"
+    },
+    {
+      "added_at": "2020-02-10 14:27:21",
+      "album": {
+        "name": "Het Beste Van..",
+        "url": "https://open.spotify.com/album/1tlZBVZOrEwfu67wF7W41c"
+      },
+      "artists": [
+        {
+          "name": "Jeroen Van Der Boom",
+          "url": "https://open.spotify.com/artist/5zEUGwAdlfTQqKplCJJuua"
+        }
+      ],
+      "duration_ms": 234893,
+      "name": "Een Wereld",
+      "url": "https://open.spotify.com/track/0ydAL1Cfrj9hYcaamOvN1r"
     },
     {
       "added_at": "2020-02-10 14:27:21",
@@ -411,22 +411,6 @@
     {
       "added_at": "2020-02-10 14:27:21",
       "album": {
-        "name": "My Way - The Hits",
-        "url": "https://open.spotify.com/album/17byQ9D5BJbBWK6VT6BgGD"
-      },
-      "artists": [
-        {
-          "name": "Herman Brood",
-          "url": "https://open.spotify.com/artist/2wFgBXIgWwnxTU1UsgtGSq"
-        }
-      ],
-      "duration_ms": 283293,
-      "name": "My Way",
-      "url": "https://open.spotify.com/track/2PSAQqjeeDG3QKWv8Jaiz5"
-    },
-    {
-      "added_at": "2020-02-10 14:27:21",
-      "album": {
         "name": "Onderweg",
         "url": "https://open.spotify.com/album/6aNqB0DO4ni5VNDEjDwH8g"
       },
@@ -443,6 +427,22 @@
       "duration_ms": 268466,
       "name": "Lopen Op Het Water",
       "url": "https://open.spotify.com/track/3w0op8UIfndZVmTiQzo4z1"
+    },
+    {
+      "added_at": "2020-02-10 14:27:21",
+      "album": {
+        "name": "My Way - The Hits",
+        "url": "https://open.spotify.com/album/17byQ9D5BJbBWK6VT6BgGD"
+      },
+      "artists": [
+        {
+          "name": "Herman Brood",
+          "url": "https://open.spotify.com/artist/2wFgBXIgWwnxTU1UsgtGSq"
+        }
+      ],
+      "duration_ms": 283293,
+      "name": "My Way",
+      "url": "https://open.spotify.com/track/2PSAQqjeeDG3QKWv8Jaiz5"
     },
     {
       "added_at": "2021-11-22 15:25:46",
@@ -579,6 +579,26 @@
     {
       "added_at": "2020-02-10 14:27:21",
       "album": {
+        "name": "Het Land Van",
+        "url": "https://open.spotify.com/album/6T95R8cncgESOF3Kxb45iF"
+      },
+      "artists": [
+        {
+          "name": "Lange Frans",
+          "url": "https://open.spotify.com/artist/5I2d294l90n7EMWVNUZczE"
+        },
+        {
+          "name": "Baas B",
+          "url": "https://open.spotify.com/artist/2UYP8NXUoN2bFx7sylWQ14"
+        }
+      ],
+      "duration_ms": 262728,
+      "name": "Het Land Van - Live",
+      "url": "https://open.spotify.com/track/2l8NsdEw2CS0vvd773OXLT"
+    },
+    {
+      "added_at": "2020-02-10 14:27:21",
+      "album": {
         "name": "Vandaag",
         "url": "https://open.spotify.com/album/61Hj7eJ70YRLYd8XOMCVHt"
       },
@@ -591,22 +611,6 @@
       "duration_ms": 211853,
       "name": "Pak Maar M'n Hand",
       "url": "https://open.spotify.com/track/3jw3qNLVrfLgLodYh0I7id"
-    },
-    {
-      "added_at": "2020-02-10 14:27:21",
-      "album": {
-        "name": "De Stilte Voorbij",
-        "url": "https://open.spotify.com/album/1aUGHhcpj1sfNQlcsd0UL2"
-      },
-      "artists": [
-        {
-          "name": "Abel",
-          "url": "https://open.spotify.com/artist/4jZgb7ktwlvOA56nlmbaFH"
-        }
-      ],
-      "duration_ms": 189986,
-      "name": "Onderweg",
-      "url": "https://open.spotify.com/track/1EtcyegB7JLkAwwqiPyeJ6"
     },
     {
       "added_at": "2020-02-10 14:27:21",
@@ -627,22 +631,18 @@
     {
       "added_at": "2020-02-10 14:27:21",
       "album": {
-        "name": "Het Land Van",
-        "url": "https://open.spotify.com/album/6T95R8cncgESOF3Kxb45iF"
+        "name": "De Stilte Voorbij",
+        "url": "https://open.spotify.com/album/1aUGHhcpj1sfNQlcsd0UL2"
       },
       "artists": [
         {
-          "name": "Lange Frans",
-          "url": "https://open.spotify.com/artist/5I2d294l90n7EMWVNUZczE"
-        },
-        {
-          "name": "Baas B",
-          "url": "https://open.spotify.com/artist/2UYP8NXUoN2bFx7sylWQ14"
+          "name": "Abel",
+          "url": "https://open.spotify.com/artist/4jZgb7ktwlvOA56nlmbaFH"
         }
       ],
-      "duration_ms": 262728,
-      "name": "Het Land Van - Live",
-      "url": "https://open.spotify.com/track/2l8NsdEw2CS0vvd773OXLT"
+      "duration_ms": 189986,
+      "name": "Onderweg",
+      "url": "https://open.spotify.com/track/1EtcyegB7JLkAwwqiPyeJ6"
     },
     {
       "added_at": "2020-02-10 14:27:21",

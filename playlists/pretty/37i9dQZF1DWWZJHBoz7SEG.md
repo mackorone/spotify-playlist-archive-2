@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 
 > Empieza el maratón Guadalupe \- Reyes con El Bogueto, DJ Drewther y el So So Sonido La Ch Ch Changa
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,264,368 likes - 70 songs - 3 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,264,316 likes - 70 songs - 3 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 | 14 | [Me Extrañarás](https://open.spotify.com/track/5dUIMGVDq5YKRkV5WDI46U) | [Herencia LP](https://open.spotify.com/artist/5srVfJZQAf3WfEIt2q6O9T), [Santa Fe Klan](https://open.spotify.com/artist/4tm8CEdm4pkQsEh4jIr9Yp) | [Me Extrañarás](https://open.spotify.com/album/7vmzDLijJN7yzEPbIRd8lx) | 3:35 |
 | 15 | [¿Qué Dijimos?](https://open.spotify.com/track/3hFJk1A9wJXAoa0HFc6Dg3) | [Alfredo Olivas](https://open.spotify.com/artist/5xYNmNkaWRqu3e5F4UXME8) | [¿Qué Dijimos?](https://open.spotify.com/album/7kkMzfhqF4Bfq4RV1PfOnL) | 2:59 |
 | 16 | [Lulú](https://open.spotify.com/track/2iamuL2M7tlq2TK9qt6rcb) | [Nes](https://open.spotify.com/artist/3dC19P4w1BbDuwCailjybv), [El Bogueto](https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP) | [Lulú](https://open.spotify.com/album/1f8nWoqJrZGJbxxNmOtUuw) | 2:31 |
-| 17 | [Top Gyal Remix \(feat\. Konshens\)](https://open.spotify.com/track/3N2K5ngR6nfkVl2UfN07Dr) | [Kybba](https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA), [Sech](https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht), [Hamilton](https://open.spotify.com/artist/2Gke7HMz6MgNWSX71pBMyX), [EL RM](https://open.spotify.com/artist/3iTAQxRGntO3VhpGLt2C3P), [Konshens](https://open.spotify.com/artist/3nwYsifpwrKmCIpw4i0HDW) | [Top Gyal Remix \(feat\. Konshens\)](https://open.spotify.com/album/5sGxddoIkqrs3ro9aEXD9k) | 2:54 |
+| 17 | [Top Gyal Remix \(feat\. Sech\)](https://open.spotify.com/track/3N2K5ngR6nfkVl2UfN07Dr) | [Kybba](https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA), [Konshens](https://open.spotify.com/artist/3nwYsifpwrKmCIpw4i0HDW), [Hamilton](https://open.spotify.com/artist/2Gke7HMz6MgNWSX71pBMyX), [EL RM](https://open.spotify.com/artist/3iTAQxRGntO3VhpGLt2C3P), [Sech](https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht) | [Top Gyal Remix \(feat\. Sech\)](https://open.spotify.com/album/5sGxddoIkqrs3ro9aEXD9k) | 2:54 |
 | 18 | [LOS ANORMALES \- Remix](https://open.spotify.com/track/5E4HAOl4xhu1tfJLGnMaQ5) | [Farruko](https://open.spotify.com/artist/329e4yvIujISKGKz1BZZbO), [Wisin](https://open.spotify.com/artist/3E6xrwgnVfYCrCs0ePERDz), [Hanzel La H](https://open.spotify.com/artist/5VKY4vo0U20tbsQi6OdH9o), [Yomo](https://open.spotify.com/artist/4myAXQmMuS1lZe8T6Y7eBg) | [LOS ANORMALES \(Remix\)](https://open.spotify.com/album/0iVKqILnsBvzS78geHKa6B) | 4:34 |
 | 19 | [The Night's Coming \(feat\. Djo\)](https://open.spotify.com/track/7cIQ25VGsRz0R8mMPJlTX5) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm) | [Grand Theft Auto VI: The Album \(Deluxe Edition\)](https://open.spotify.com/album/2TvymMflJX5hNrLGnah8sj) | 4:18 |
 | 20 | [Dandelion \- Femme Illustrée Rework](https://open.spotify.com/track/55NASKdmkb1Jd6oIuINVtg) | [New Constellations](https://open.spotify.com/artist/5WF5jtgP0H31QTl5g4WxW9), [Sofish](https://open.spotify.com/artist/2RDGc14pPXYlnN55kzJYeB) | [Dandelion \(Femme Illustrée Rework\)](https://open.spotify.com/album/5DYqBrdpX8pmXigS23dZnp) | 3:00 |
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 | 69 | [Rakataka](https://open.spotify.com/track/0ry7GKnGaDqvIyRKKRb5WE) | [Rasboy](https://open.spotify.com/artist/7krnA0uUdmzg5DQ9wSRoCH), [MyhoodMX](https://open.spotify.com/artist/0dDLiSAwjdUIAU6NPviKgF), [DimeloooLexx](https://open.spotify.com/artist/0pQdk4uZKj9CljcSt9jCSO) | [Rakataka](https://open.spotify.com/album/7k6fVF2YJHCGfqGBwhEPMR) | 2:48 |
 | 70 | [Triplico](https://open.spotify.com/track/6TXyeFGirVUB134vuYlERn) | [DobleFilo](https://open.spotify.com/artist/7GngFO995uQKPXfSdyLyPF), [Mando](https://open.spotify.com/artist/5je9bD2UleIqUBGMNnFyPc) | [Triplico](https://open.spotify.com/album/0lYTjc4nF6RhHj1frW9xA5) | 2:33 |
 
-Snapshot ID: `AAAAANzaSi9ie82TaU28KNJAQj/JcOnw`
+Snapshot ID: `AAAAAHYC9qXy6+pNi6LUdJAqyjoQVBNy`

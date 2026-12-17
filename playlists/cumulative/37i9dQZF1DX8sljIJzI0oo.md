@@ -2,9 +2,9 @@
 
 ### [Fuego](https://open.spotify.com/playlist/37i9dQZF1DX8sljIJzI0oo)
 
-> Rey Quinto is bringing the heat this week\. Tap in every Thursday for a refresh  <a href="https://asheardonfuego.substack.com/p/issue\-001\-introducing\-as\-heard\-on?r=8i1o2e&utm\_campaign=post&utm\_medium=web">\(and subscribe to our substack!\)</a>
+> Hades66 is bringing the heat this week\. Tap in every Thursday for a refresh  <a href="https://asheardonfuego.substack.com/p/issue\-001\-introducing\-as\-heard\-on?r=8i1o2e&utm\_campaign=post&utm\_medium=web">\(and subscribe to our substack!\)</a>
 
-3,064 songs - 6 day 20 hr 36 min
+3,065 songs - 6 day 20 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -207,7 +207,7 @@
 | [ANDO](https://open.spotify.com/track/6hwGwCfCwHoSJQw7AYPEQu) | [Jere Klein](https://open.spotify.com/artist/35oGZihZclGoTVuICPXRP9), [Gittobeatz](https://open.spotify.com/artist/4rRwh9ghjocFABAwIwnunp) | [ANDO](https://open.spotify.com/album/6UJ9acnNOzxZCq9lv8Mo8D) | 2:52 | 2024-03-21 | 2024-03-29 |
 | [ANDO XXIL](https://open.spotify.com/track/0LxKI4Y1yMuJZzdJKcttU0) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo) | [ANDO XXIL](https://open.spotify.com/album/2VlUUrcJ3eXaSZmU4djR3P) | 2:50 | 2025-05-29 | 2025-06-09 |
 | [Andrea](https://open.spotify.com/track/44XjoNvtwevktFKjvVe1vH) | [Bad Bunny](https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X), [Buscabulla](https://open.spotify.com/artist/0MoaBi6dSquXp6rrlqlF8R) | [Un Verano Sin Ti](https://open.spotify.com/album/3RQQmkQEvNCY4prGKE6oc5) | 5:39 | 2022-08-12 | 2023-09-16 |
-| [Angelica](https://open.spotify.com/track/3Lx0H14e8dLCWoJfuBFjTu) | [Brray](https://open.spotify.com/artist/1GKIlPFdcewHtpDVCQ8zmJ), [FANTA ROSARIO](https://open.spotify.com/artist/60QJavT1315GeS57lU0YXN) | [Angelica](https://open.spotify.com/album/77SZzs3nPXDqOOQ88DuEgm) | 3:28 | 2026-11-26 |  |
+| [Angelica](https://open.spotify.com/track/3Lx0H14e8dLCWoJfuBFjTu) | [Brray](https://open.spotify.com/artist/1GKIlPFdcewHtpDVCQ8zmJ), [FANTA ROSARIO](https://open.spotify.com/artist/60QJavT1315GeS57lU0YXN) | [Angelica](https://open.spotify.com/album/77SZzs3nPXDqOOQ88DuEgm) | 3:28 | 2026-11-26 | 2026-12-17 |
 | [Angelica](https://open.spotify.com/track/6YSDgb1AtIe39n8lygzERd) | [Brray](https://open.spotify.com/artist/1GKIlPFdcewHtpDVCQ8zmJ), [FANTA ROSARIO](https://open.spotify.com/artist/60QJavT1315GeS57lU0YXN) | [Kobe Brray 8](https://open.spotify.com/album/2tWsIeTy1Ta8dywMaD0zm8) | 3:28 | 2026-11-12 | 2026-12-03 |
 | [Angelito](https://open.spotify.com/track/1gRaHuKLW9Uo9qYkb7MvGP) | [Bad Gyal](https://open.spotify.com/artist/4F4pp8NUW08JuXwnoxglpN), [Trueno](https://open.spotify.com/artist/2x7PC78TmgqpEIjaGAZ0Oz) | [Angelito](https://open.spotify.com/album/1MbNQm1oxXxqPboTVHsc9o) | 2:10 | 2025-01-23 | 2025-03-14 |
 | [ANTAGONISTA](https://open.spotify.com/track/25MXhQD6t6jkWhYcuGBcjt) | [Belén Aguilera](https://open.spotify.com/artist/5fmYDIdgEkSgLdL6esxgfp) | [ANTAGONISTA](https://open.spotify.com/album/7ofQ6GsdNL01Kki0GVaNrZ) | 2:12 | 2023-02-10 | 2023-02-18 |
@@ -935,6 +935,7 @@
 | [EN LA ORILLA](https://open.spotify.com/track/76IxtHU8QbwvGBMKJdu307) | [Alejo](https://open.spotify.com/artist/50sIhX3HytFEwQXZJLUZQE) | [EN LA ORILLA](https://open.spotify.com/album/2UuKMLldn6bnJkdG85N2oq) | 3:11 | 2025-08-14 | 2025-08-22 |
 | [En la Urus](https://open.spotify.com/track/1eCwg3Db7ISFFOehnJ8MKO) | [Debians](https://open.spotify.com/artist/09qVSIokv31IKHQGv7PkNd), [Remers](https://open.spotify.com/artist/5bVgn8ImAnQDIB1NjxfSvb) | [4Play](https://open.spotify.com/album/7nadGAPvo3ciZlC7Toep7X) | 3:29 | 2025-05-01 | 2025-05-09 |
 | [En Las Noches Frias](https://open.spotify.com/track/5ADrOgdsPV1BjT8RmlV6PC) | [Ñengo Flow](https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz) | [Real G 4 Life](https://open.spotify.com/album/6oGXALVuSmMjwfXZeOCw7e) | 4:15 | 2023-04-13 | 2023-04-21 |
+| [En Ley](https://open.spotify.com/track/0siu4TQnSCbEvzrKAc6YC7) | [Dei V](https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP) | [AfterTaste](https://open.spotify.com/album/0oE8B3gXausiohnGVUP7Tz) | 2:42 | 2026-12-17 |  |
 | [En Mi Cuarto](https://open.spotify.com/track/2Doh4izLZGrUD3yOSs9y9G) | [Jhayco](https://open.spotify.com/artist/6nVcHLIgY5pE2YCl8ubca1), [Skrillex](https://open.spotify.com/artist/5he5w2lnU9x7JFhnwcekXX) | [Timelezz](https://open.spotify.com/album/3AwzfcsXeljU7JkG5GQn8Y) | 3:16 | 2023-01-05 | 2023-01-13 |
 | [en mis senti](https://open.spotify.com/track/6ISpA3TnDKUT7DrZniNDSi) | [paopao](https://open.spotify.com/artist/5AS4y4rlmbUYDCdg35qmI9) | [en mis senti](https://open.spotify.com/album/2VGkPWcXxzmail4Xj3axpl) | 3:16 | 2023-11-23 | 2023-12-01 |
 | [En Otra Vida](https://open.spotify.com/track/0rrarGZv1ByDl0aootANBf) | [RMAND](https://open.spotify.com/artist/168fXFOgXniYN0j9XVMdOK) | [De Vuelta Al Mundo](https://open.spotify.com/album/7aGYNNQwNDJC2q3XyQOeSs) | 3:52 | 2023-08-17 | 2023-08-25 |

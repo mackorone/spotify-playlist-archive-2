@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 
 > All the New Joints featuring J\. Cole, Wale, Larry June and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 400,166 likes - 50 songs - 2 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 400,215 likes - 50 songs - 2 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 | 49 | [Lord, Help Ya](https://open.spotify.com/track/63uy5NCOE1goxGQSzRDZCy) | [Meyhem Lauren](https://open.spotify.com/artist/4lph4e07jjlKkioG1bQx95), [Meeco](https://open.spotify.com/artist/6n5aqrtqKxRHEdap5f4vgQ), [DJ Access](https://open.spotify.com/artist/6pgLZsB8Z4kotoAiX8yW3T) | [Lord, Help Ya](https://open.spotify.com/album/4lHRgfxv7MNxN5yctrfBvO) | 2:53 |
 | 50 | [Club Door](https://open.spotify.com/track/7Aczz5UmXWDHTWUWgNOnfA) | [ttbby](https://open.spotify.com/artist/7iQZSmY2GLAivue7ty2MRi), [Lynn](https://open.spotify.com/artist/3YGjCVq7bfP2wT3jzbaxab) | [Club Door](https://open.spotify.com/album/6RMy1Hvo1yOcRLxRWrhQho) | 2:45 |
 
-Snapshot ID: `AAAAAP9z3O7PP99XAoG87coYNTz7XnB2`
+Snapshot ID: `AAAAAFOa6xBa4DCzLkGNqWUV4TivshNb`

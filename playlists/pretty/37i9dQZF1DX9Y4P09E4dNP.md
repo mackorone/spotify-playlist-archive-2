@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9Y4P09E4dNP.md) - [plain]
 
 > The big Hip\-Life hits rn\. Cover: Sarkodie
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,175 likes - 70 songs - 3 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,185 likes - 70 songs - 3 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9Y4P09E4dNP.md) - [plain]
 | 69 | [For the Popping \(Apicki\)](https://open.spotify.com/track/4D9vIj4ROKR27KJTadMYHm) | [King Paluta](https://open.spotify.com/artist/7b6IvXftHBf6fYfFRsEhQT) | [For the Popping \(Apicki\)](https://open.spotify.com/album/5CtdJ87mUJ2a8WJWXyFwKq) | 2:57 |
 | 70 | [Speak](https://open.spotify.com/track/4XC9UfqbR62OauedPdMiSH) | [Gyakie](https://open.spotify.com/artist/1zO1FWFxxNUCqUuGATxZQZ) | [Speak](https://open.spotify.com/album/3Vmrr3643mlR3hTBlJ9NtT) | 2:40 |
 
-Snapshot ID: `AAAAAAAoTM+/06wn6gu0cXF01ykXnE0x`
+Snapshot ID: `AAAAAPLNc2N3cY0eEccd2HS9NKcfDwfW`

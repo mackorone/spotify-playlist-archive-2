@@ -4,7 +4,7 @@
 
 > Brand new music from Monstercat, all in one place.
 
-1,358 songs - 3 day 3 hr 9 min
+1,359 songs - 3 day 3 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -232,6 +232,7 @@
 | [Cheat Code](https://open.spotify.com/track/7JJnlfOlh7dmQhjRDkyG0x) | [Pegboard Nerds](https://open.spotify.com/artist/0lLY20XpZ9yDobkbHI7u1y), [REDLESS](https://open.spotify.com/artist/30j2u2oo0Q8v2pBjnb3ctJ) | [Cheat Code](https://open.spotify.com/album/41N4WEXPbcLCJ5rgOQc6FC) | 2:50 | 2022-06-30 | 2022-09-13 |
 | [cheemistry](https://open.spotify.com/track/43GqjsNEuDm8wVdJZdwLWO) | [Zachz Winner](https://open.spotify.com/artist/3eb6CZwogsXvGkmEUYa9XV) | [cheemistry](https://open.spotify.com/album/5euhcmT7aP4W7mrL9JWlPy) | 1:56 | 2025-04-24 | 2025-07-17 |
 | [Choir of the Banshees](https://open.spotify.com/track/72ijk2ClDkcZ5FgD4IM1n8) | [Caster](https://open.spotify.com/artist/4z7OnrBHTHdfpjNKl7NGox) | [Sorcerer’s Symphony](https://open.spotify.com/album/1ajS5QuEOLZXMVG7TG9twW) | 4:11 | 2024-02-07 | 2024-05-01 |
+| [Christmas Tune](https://open.spotify.com/track/11YFJgJuTZA9TyW4BkdPC6) | [Explorers of the Internet](https://open.spotify.com/artist/3DiAzykvjcMWUCjVJ8ofhW) | [Christmas Tune](https://open.spotify.com/album/6RIXaW2MSt5OglE0Kr8dDZ) | 4:56 | 2026-12-16 |  |
 | [Chroma](https://open.spotify.com/track/0Yf9BcL40KJplKTDwmpIPw) | [Skybreak](https://open.spotify.com/artist/2858y2JiMYIst8dY4WXGi3) | [Chroma](https://open.spotify.com/album/36V5r5FbxC2I0U1rCZn2Li) | 4:10 | 2023-11-27 | 2024-03-09 |
 | [Chromatically](https://open.spotify.com/track/6tr6rSUNVlBtTZUf0fFzKl) | [Haywyre](https://open.spotify.com/artist/7aUSp5cOZlwEtd5zPC795k) | [Chromatically](https://open.spotify.com/album/238tOstpXzMOcfrLzWQtfY) | 3:18 | 2024-01-25 | 2024-04-16 |
 | [CHROME//REFLECT](https://open.spotify.com/track/0e9sx5NaCRz6FMEsOCPrIy) | [One True God](https://open.spotify.com/artist/35Of0m0cvpLYrmQ6qd5ocp), [EDDIE](https://open.spotify.com/artist/0LgrViZrCyMgg5MfTc33bd) | [CHROME//REFLECT](https://open.spotify.com/album/0tdA3VrgYUk5mdWEvzA2Kh) | 2:52 | 2026-10-21 |  |

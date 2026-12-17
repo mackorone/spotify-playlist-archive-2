@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX07Bg0Q5GozA.md) - [plain]
 
 > New music off the beaten track\. Cover: Roosevelt
 
-[Spotify](https://open.spotify.com/user/spotify) - 436,905 likes - 75 songs - 4 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 436,878 likes - 75 songs - 4 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX07Bg0Q5GozA.md) - [plain]
 | 74 | [Raw](https://open.spotify.com/track/6UJhLeYdYqiEQJGBqBAlSN) | [Âme](https://open.spotify.com/artist/5muFO8VqYRCRW13EkvX564), [Rhye](https://open.spotify.com/artist/2AcUPzkVWo81vumdzeLLRN) | [Love Is The Dance](https://open.spotify.com/album/3GMbNTMjPI2gJULzw5RaK5) | 4:00 |
 | 75 | [Wo, man \- Edit](https://open.spotify.com/track/1SF8DK4wmqKcxehSfheLPS) | [Peggy Gou](https://open.spotify.com/artist/2mLA48B366zkELXYx7hcDN), [Ayra Starr](https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq) | [Wo, man \(Edit\)](https://open.spotify.com/album/2QTswa6ASdPGZ6DXfQWrax) | 3:20 |
 
-Snapshot ID: `AAAAAJgyCgBSYkDq34R+YdEbQmJ3FAZS`
+Snapshot ID: `AAAAAHtuv9ePI9TAahnO7gKCkYD9yVhQ`

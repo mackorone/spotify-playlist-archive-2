@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7oMO417tEZs.md) - [plain]
 
 > ⁺‧₊˚⋆a curated space for all the hidden gems⋆˚₊‧⁺ cover: Dj Cinéma Quartier Latin
 
-[Spotify](https://open.spotify.com/user/spotify) - 188,759 likes - 85 songs - 4 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 188,776 likes - 85 songs - 4 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7oMO417tEZs.md) - [plain]
 | 84 | [Fall Behind](https://open.spotify.com/track/2XFKKhYD6Wro0HlOmTkwLI) | [Perfect Person](https://open.spotify.com/artist/2GObAMII1pHqdP7JmJ4uaZ) | [Perfect Person](https://open.spotify.com/album/7DifoesqiYcCgcBVSCXetr) | 2:35 |
 | 85 | [－･･ ･ ･－－･ ･－ ･－･ － ･･－ ･－･ ･](https://open.spotify.com/track/4S0TvmAnhdoEXmCTmiFNp6) | [･ ･－･ ･－ ･･･ ･ －･･](https://open.spotify.com/artist/0EUOiLsLpv9g7H9YCzUnBS) | [－･･ ･ ･－－･ ･－ ･－･ － ･･－ ･－･ ･](https://open.spotify.com/album/6V2s6MGb8X7C9eZfDhF7Jy) | 7:10 |
 
-Snapshot ID: `AAAAAFpsEnuIcnYbPgOBusslXQK6/YLz`
+Snapshot ID: `AAAAACe/6errj1n4AxAoK+UFruJlaG1L`

@@ -4,7 +4,7 @@
 
 > Heavy Metal forever\. Classics to brand new tracks across heavy, power, doom, thrash, and sludge\. Cover: Trivium
 
-1,285 songs - 3 day 21 hr 28 min
+1,287 songs - 3 day 21 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -119,7 +119,7 @@
 | [Bleeding From Every Hole](https://open.spotify.com/track/3Jb540uExs8VjCqeM9iiJR) | [Crowbar](https://open.spotify.com/artist/3xtIpqzIOfQUxKce8BU4Ka) | [Bleeding From Every Hole](https://open.spotify.com/album/2BF7ZYn0pjFlDOV87JHlN3) | 3:05 | 2022-03-22 | 2022-04-02 |
 | [Bliss](https://open.spotify.com/track/6dbruyCMT67nVbPvMiz07U) | [Tungsten](https://open.spotify.com/artist/529eA6ZaD8bWorDonM2wnm) | [Bliss](https://open.spotify.com/album/1cJgIaKTSOnv35U8QhFxJA) | 4:12 | 2022-04-08 | 2022-07-27 |
 | [Blood and Thunder](https://open.spotify.com/track/3jagGO7eHHuaD53ibehkux) | [Mastodon](https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT) | [Leviathan](https://open.spotify.com/album/6khFoLWnJZDQvZ7Pijym3b) | 3:48 | 2022-08-12 | 2024-07-06 |
-| [Blood Dynasty](https://open.spotify.com/track/6n976ZUAIzsbxpKTK8KZLA) | [Arch Enemy](https://open.spotify.com/artist/0DCw6lHkzh9t7f8Hb4Z0Sx) | [Blood Dynasty](https://open.spotify.com/album/31wydmj2g8I7IcLDYSknfQ) | 3:51 | 2025-01-10 |  |
+| [Blood Dynasty](https://open.spotify.com/track/6n976ZUAIzsbxpKTK8KZLA) | [Arch Enemy](https://open.spotify.com/artist/0DCw6lHkzh9t7f8Hb4Z0Sx) | [Blood Dynasty](https://open.spotify.com/album/31wydmj2g8I7IcLDYSknfQ) | 3:51 | 2025-01-10 | 2026-12-17 |
 | [Blood from Above](https://open.spotify.com/track/3OzBsTYpopjRDRwcoC0Cpw) | [Stryper](https://open.spotify.com/artist/6lE1ly8K8H7u8k2ej2plvv) | [Blood from Above](https://open.spotify.com/album/1nbTmFgmG415Yl9bZlMMII) | 3:21 | 2022-03-22 | 2022-04-15 |
 | [Blood Oath \- Edit](https://open.spotify.com/track/1xEX1oeaTTGcAqeV2TZ3Vx) | [DOWN](https://open.spotify.com/artist/1m0B9ak05G0jqDY4ACLhQu) | [Blood Oath](https://open.spotify.com/album/7rJ0TEl4npNhzTC8GHaZBV) | 4:14 | 2026-09-18 |  |
 | [Blood Of The Elves](https://open.spotify.com/track/5yxBjLv4Zh3VLp4kSvoZyG) | [Blind Guardian](https://open.spotify.com/artist/7jxJ25p0pPjk0MStloN6o6) | [Blood Of The Elves](https://open.spotify.com/album/76PsSP8KP5hfMj6Lv4baRS) | 4:37 | 2022-05-27 | 2025-02-15 |
@@ -360,6 +360,7 @@
 | [Eyes Wide Open](https://open.spotify.com/track/3W5VyYUtZtQKCYfeJtbO20) | [Kittie](https://open.spotify.com/artist/0ImEDe9tW5n4pxHOK39zIc) | [Eyes Wide Open](https://open.spotify.com/album/6J8NO4P9dHdKmYzw24nmKp) | 3:53 | 2024-03-08 | 2024-07-27 |
 | [F.T.W\. 84](https://open.spotify.com/track/4DJDtYrUMZl1WteQCSKEBX) | [Rob Zombie](https://open.spotify.com/artist/3HVdAiMNjYrQIKlOGxoGh5) | [The Great Satan](https://open.spotify.com/album/1UE3oGyftp6WFWQXOPdz8I) | 3:55 | 2026-02-27 |  |
 | [Face of a Stranger](https://open.spotify.com/track/5YAsSHVStxtvvwV00I5YS1) | [Dirkschneider & The Old Gang](https://open.spotify.com/artist/73DIu6RIaKNp8t620RoMmX), [U.D.O.](https://open.spotify.com/artist/2aWjaq32aRQo58dw0w8NM6) | [Face of a Stranger](https://open.spotify.com/album/2dCDKEr7baSxy6M8ougCDx) | 4:57 | 2021-12-17 | 2022-07-27 |
+| [Faces Of Pain](https://open.spotify.com/track/3s3jIZL3bfOKfbzT1wDuz6) | [Grave Digger](https://open.spotify.com/artist/6mfghV4I1CD17FOhDKq7cJ) | [Faces Of Pain](https://open.spotify.com/album/3H1NYCz9SecIWFxXvnMHQf) | 3:35 | 2026-12-15 |  |
 | [Fall In Line](https://open.spotify.com/track/7ftpyir5ygZkv92mbZMFqi) | [Mushroomhead](https://open.spotify.com/artist/18absyD7lQaXUDBXnyzU8M) | [Fall in Line](https://open.spotify.com/album/7ru1OonrDxyPDGx3zi6MqT) | 4:44 | 2024-06-21 | 2025-05-01 |
 | [Fall Of Man \(feat\. Matthew K\. Heafy\)](https://open.spotify.com/track/2rCtd6DcWfIJIy7AFSlrdt) | [Sophie Lloyd](https://open.spotify.com/artist/6jOoEU2E2d2kGbxw33oJs3), [Matthew K\. Heafy](https://open.spotify.com/artist/2YRpsoIsb4KGe66E7hfEx5) | [Fall Of Man \(feat\. Matthew K\. Heafy\)](https://open.spotify.com/album/30vZNuVyzbDmTBt1ftIFcE) | 3:38 | 2023-03-03 | 2023-06-14 |
 | [Fall to Ascend](https://open.spotify.com/track/0upqZcB5Dq5xeIgYWol8Z4) | [Sons Of Apollo](https://open.spotify.com/artist/3oBGGy1VOs6IHOa1ZdUx2f) | [Fall to Ascend](https://open.spotify.com/album/4mQXlEaXmCJ7o3Tlyv644R) | 5:06 | 2022-03-22 | 2022-04-21 |
@@ -618,7 +619,7 @@
 | [Let Sleeping Corpses Lie](https://open.spotify.com/track/6OHdACPsqiigqRCy0VsIY6) | [Bloody Hammers](https://open.spotify.com/artist/6MC1i9hToT9dRxdN4hIHEW) | [Let Sleeping Corpses Lie](https://open.spotify.com/album/2DTYFmqQOxZQUSX712BmOg) | 5:16 | 2021-12-17 | 2022-07-29 |
 | [Let There Be Shred](https://open.spotify.com/track/18HAI5WUpc0f18ZpCDrPa0) | [Megadeth](https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf) | [Let There Be Shred](https://open.spotify.com/album/5ccNJ8oSnyKPgTwK0ntWHz) | 3:58 | 2025-12-19 | 2026-07-14 |
 | [Letting Go](https://open.spotify.com/track/5ei4t0Agr7hUFzIzQj7SOt) | [Gus G.](https://open.spotify.com/artist/6LEttL8kbm67tcEy84Qh5O) | [Fearless](https://open.spotify.com/album/4ZVyPMrFbg1uezaQrYF9hx) | 4:10 | 2021-12-17 | 2022-07-18 |
-| [Liars Linger](https://open.spotify.com/track/7rddgyIBTlyKbq5vsQEd7v) | [Eleine](https://open.spotify.com/artist/2L2rV1gDa17HwFcFCWBIAx) | [Liars Linger](https://open.spotify.com/album/35Z5dVCttlGoPxxBNEGY6B) | 6:07 | 2026-09-18 |  |
+| [Liars Linger](https://open.spotify.com/track/7rddgyIBTlyKbq5vsQEd7v) | [Eleine](https://open.spotify.com/artist/2L2rV1gDa17HwFcFCWBIAx) | [Liars Linger](https://open.spotify.com/album/35Z5dVCttlGoPxxBNEGY6B) | 6:07 | 2026-09-18 | 2026-12-17 |
 | [Life's a Bitch](https://open.spotify.com/track/1KyA5lXW7cAgMLwxRdVAu3) | [Accept](https://open.spotify.com/artist/3JDIAtVrJdQ7GFOX26LYpv) | [Life's a Bitch](https://open.spotify.com/album/6zlNESSvqvwfRqKsAkFHjn) | 3:46 | 2021-12-17 | 2022-08-20 |
 | [Light And Shadow](https://open.spotify.com/track/1ZNNG5R3vubOwrUNuLRhmL) | [Amorphis](https://open.spotify.com/artist/2UOVgpgiNTC6KK0vSC77aD) | [Light And Shadow](https://open.spotify.com/album/6IGSMlmG6IsidEUEetpfwp) | 4:18 | 2025-06-06 | 2025-08-16 |
 | [Lightning](https://open.spotify.com/track/5YezFqlDub2RcIDSCPcpu1) | [British Lion](https://open.spotify.com/artist/5z5jrGRiONDfGvQydFriQh) | [Lightning](https://open.spotify.com/album/4VVnWvGhgOoLhlMnEiktnw) | 5:49 | 2021-12-17 | 2022-07-28 |
@@ -1052,6 +1053,7 @@
 | [The Art Of Being Alone](https://open.spotify.com/track/4tPx1qTsAr7kwB4oKAoMCu) | [Beyond The Black](https://open.spotify.com/artist/6swnqiL41Bd4gO2fnAXXrf), [Lord Of The Lost](https://open.spotify.com/artist/28eLrVsohdXynlnIzQ2VvI) | [The Art Of Being Alone](https://open.spotify.com/album/64XgHGWD8KkYDrDI1wp9OX) | 4:19 | 2025-09-12 | 2025-12-20 |
 | [The Best Is yet to Come](https://open.spotify.com/track/0ojGXbSAH6INkZX24Kfs2u) | [Accept](https://open.spotify.com/artist/3JDIAtVrJdQ7GFOX26LYpv) | [Too Mean to Die](https://open.spotify.com/album/1Ua7bczSzWunvSHJQ44tQD) | 4:47 | 2021-12-17 | 2022-08-20 |
 | [The Bitter Truth](https://open.spotify.com/track/27f65EiuDGegM0kGdYEWKF) | [Savage Messiah](https://open.spotify.com/artist/1kOg7VnU8brFniiq9RnR9X) | [The Bitter Truth](https://open.spotify.com/album/4boSzLSBAFRrlmEh9ntxL9) | 4:03 | 2021-12-17 | 2022-05-12 |
+| [The Blood Is Calling](https://open.spotify.com/track/265ehbGAc8WLu7SOC0cpPb) | [Æther Realm](https://open.spotify.com/artist/0zDqgJmDuaocA7TMvJX1d1) | [Season of Bloodshed](https://open.spotify.com/album/3gBOzTLLtWYGUoke6mBns1) | 5:23 | 2026-12-15 |  |
 | [The Book of Heavy Metal \(March of the Metallians\)](https://open.spotify.com/track/07Vk1JPd5MgBJxdrMpnLNh) | [Dream Evil](https://open.spotify.com/artist/1bkf8u8ot6vEpWTJFBzKZB) | [The Book of Heavy Metal](https://open.spotify.com/album/6ZWMfxSgjm7dlS6jbypNDW) | 5:25 | 2021-12-17 | 2024-11-05 |
 | [The Call of the Mountains](https://open.spotify.com/track/0vTEksNDRuJxDMLOOgn0fA) | [Eluveitie](https://open.spotify.com/artist/5X0N2k3qMnI8kSrGJT3kfT) | [Origins](https://open.spotify.com/album/5hY8AfvL9ZoJPkluEvee9w) | 4:13 | 2026-04-27 |  |
 | [The Catalyst](https://open.spotify.com/track/4UGvNbuucQ1mCf3tiq7ZuQ) | [Amaranthe](https://open.spotify.com/artist/2KaW48xlLnXC2v8tvyhWsa) | [The Catalyst](https://open.spotify.com/album/0Rfiyvva6juwbWHRApI5Hj) | 3:40 | 2024-03-08 |  |

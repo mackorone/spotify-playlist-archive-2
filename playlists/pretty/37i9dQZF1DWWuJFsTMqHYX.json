@@ -1,12 +1,12 @@
 {
   "description": "The hottest music from the hottest desert. Cover: Tinariwen.",
-  "num_followers": 481524,
+  "num_followers": 481553,
   "original_name": "Sahara",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHtZbDwZDs1l2Rp2oFne/4vT5u8o",
+  "snapshot_id": "AAAAAE83vvRpf7i8bIf8A+mJa1nf9sQC",
   "tracks": [
     {
       "added_at": "2026-11-16 06:51:29",
@@ -191,22 +191,6 @@
     {
       "added_at": "2026-11-16 06:51:29",
       "album": {
-        "name": "Fasiya",
-        "url": "https://open.spotify.com/album/7h7MgG54nO4RvaPj01CEX6"
-      },
-      "artists": [
-        {
-          "name": "Sona Jobarteh",
-          "url": "https://open.spotify.com/artist/7JksKqLDuYE8QYj2WjiNQr"
-        }
-      ],
-      "duration_ms": 308053,
-      "name": "Mamak\u00e9",
-      "url": "https://open.spotify.com/track/520tnSeFL0qGLxD7I7YsxQ"
-    },
-    {
-      "added_at": "2026-11-16 06:51:29",
-      "album": {
         "name": "Victor D\u00e9m\u00e9",
         "url": "https://open.spotify.com/album/4psXSB62XvHZ0c3fg2udob"
       },
@@ -219,6 +203,22 @@
       "duration_ms": 249560,
       "name": "Dj\u00f4n'Maya",
       "url": "https://open.spotify.com/track/2JlQOgJZdvQ5YJrVxY13wQ"
+    },
+    {
+      "added_at": "2026-11-16 06:51:29",
+      "album": {
+        "name": "Fasiya",
+        "url": "https://open.spotify.com/album/7h7MgG54nO4RvaPj01CEX6"
+      },
+      "artists": [
+        {
+          "name": "Sona Jobarteh",
+          "url": "https://open.spotify.com/artist/7JksKqLDuYE8QYj2WjiNQr"
+        }
+      ],
+      "duration_ms": 308053,
+      "name": "Mamak\u00e9",
+      "url": "https://open.spotify.com/track/520tnSeFL0qGLxD7I7YsxQ"
     },
     {
       "added_at": "2026-11-16 06:51:29",
@@ -411,22 +411,6 @@
     {
       "added_at": "2026-11-16 06:51:29",
       "album": {
-        "name": "Bedia",
-        "url": "https://open.spotify.com/album/0kYFx3FSDDd4igHJ0ZGdWd"
-      },
-      "artists": [
-        {
-          "name": "Rajery",
-          "url": "https://open.spotify.com/artist/3PxqYlOoVs3HftCle5jaNB"
-        }
-      ],
-      "duration_ms": 151826,
-      "name": "Pk 18",
-      "url": "https://open.spotify.com/track/2PdCpqwqkFbGB0dJXFMsvu"
-    },
-    {
-      "added_at": "2026-11-16 06:51:29",
-      "album": {
         "name": "Degg Gui",
         "url": "https://open.spotify.com/album/06B14KCKiA5UbBebBZiuLx"
       },
@@ -451,18 +435,18 @@
     {
       "added_at": "2026-11-16 06:51:29",
       "album": {
-        "name": "Amoudou",
-        "url": "https://open.spotify.com/album/12OPu793Jldrmt0fMkXpby"
+        "name": "Bedia",
+        "url": "https://open.spotify.com/album/0kYFx3FSDDd4igHJ0ZGdWd"
       },
       "artists": [
         {
-          "name": "Sarah & Ismael",
-          "url": "https://open.spotify.com/artist/54iTijiayB88SSI44m1Slt"
+          "name": "Rajery",
+          "url": "https://open.spotify.com/artist/3PxqYlOoVs3HftCle5jaNB"
         }
       ],
-      "duration_ms": 287999,
-      "name": "Amoudou",
-      "url": "https://open.spotify.com/track/1QnWVnnt2AOT7psq22mO5I"
+      "duration_ms": 151826,
+      "name": "Pk 18",
+      "url": "https://open.spotify.com/track/2PdCpqwqkFbGB0dJXFMsvu"
     },
     {
       "added_at": "2026-11-16 06:51:29",
@@ -479,6 +463,22 @@
       "duration_ms": 290800,
       "name": "Tisnant an Chatma",
       "url": "https://open.spotify.com/track/32ORiXJSpjsxEBh53n03U4"
+    },
+    {
+      "added_at": "2026-11-16 06:51:29",
+      "album": {
+        "name": "Amoudou",
+        "url": "https://open.spotify.com/album/12OPu793Jldrmt0fMkXpby"
+      },
+      "artists": [
+        {
+          "name": "Sarah & Ismael",
+          "url": "https://open.spotify.com/artist/54iTijiayB88SSI44m1Slt"
+        }
+      ],
+      "duration_ms": 287999,
+      "name": "Amoudou",
+      "url": "https://open.spotify.com/track/1QnWVnnt2AOT7psq22mO5I"
     },
     {
       "added_at": "2026-11-16 06:51:29",
@@ -851,6 +851,22 @@
     {
       "added_at": "2026-11-16 06:51:29",
       "album": {
+        "name": "Samba",
+        "url": "https://open.spotify.com/album/4nMZahJAJVwPJxFT8d9rbN"
+      },
+      "artists": [
+        {
+          "name": "Vieux Farka Tour\u00e9",
+          "url": "https://open.spotify.com/artist/4PmxbsWP1u0TnvqcrIA9ze"
+        }
+      ],
+      "duration_ms": 338292,
+      "name": "Bonheur",
+      "url": "https://open.spotify.com/track/5kViRh5yrBIftTjX44FMwJ"
+    },
+    {
+      "added_at": "2026-11-16 06:51:29",
+      "album": {
         "name": "The Routes of Slavery",
         "url": "https://open.spotify.com/album/5iRJeFmgDETMCRPFP0Y1pp"
       },
@@ -891,22 +907,6 @@
       "duration_ms": 281093,
       "name": "Manden Mandinkadenou (Chant de griot)",
       "url": "https://open.spotify.com/track/0irBIwMyqnB2MtUww6P6iY"
-    },
-    {
-      "added_at": "2026-11-16 06:51:29",
-      "album": {
-        "name": "Samba",
-        "url": "https://open.spotify.com/album/4nMZahJAJVwPJxFT8d9rbN"
-      },
-      "artists": [
-        {
-          "name": "Vieux Farka Tour\u00e9",
-          "url": "https://open.spotify.com/artist/4PmxbsWP1u0TnvqcrIA9ze"
-        }
-      ],
-      "duration_ms": 338292,
-      "name": "Bonheur",
-      "url": "https://open.spotify.com/track/5kViRh5yrBIftTjX44FMwJ"
     },
     {
       "added_at": "2026-11-16 06:51:29",

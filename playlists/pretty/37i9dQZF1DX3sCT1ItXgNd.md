@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3sCT1ItXgNd.md) - [plain]
 
 > Lo mejor del pop en español\. Foto: Martin Garrix, Aitana.
 
-[Spotify](https://open.spotify.com/user/spotify) - 989,921 likes - 50 songs - 2 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 989,833 likes - 50 songs - 2 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3sCT1ItXgNd.md) - [plain]
 | 49 | [Día uno \(Sin ti\)](https://open.spotify.com/track/5Lnj8mnQeVfsVURhXG2q2Q) | [Pole.](https://open.spotify.com/artist/7D62OQfwvslnxJn9DkZm2F) | [Día uno \(Sin ti\)](https://open.spotify.com/album/3j5X9S8e6tPZeDNas2pBFB) | 3:09 |
 | 50 | [TÚ SIN YO](https://open.spotify.com/track/5AfQY75NZq66n15hw9TNVC) | [Maria Becerra](https://open.spotify.com/artist/1DxLCyH42yaHKGK3cl5bvG), [Big One](https://open.spotify.com/artist/2OhUNb01gLwygOizYvTm0e) | [TÚ SIN YO](https://open.spotify.com/album/0nXSt89ulEI3AjZOrDIdLk) | 3:23 |
 
-Snapshot ID: `AAAAAMSPLU6M8jbZvV0fCgrMNdTgxFk3`
+Snapshot ID: `AAAAAA65yHvkcHzbXps+qLz3FQ9Cn4fo`

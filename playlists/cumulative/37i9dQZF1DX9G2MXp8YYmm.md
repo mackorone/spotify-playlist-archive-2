@@ -4,7 +4,7 @@
 
 > Popun sevilen isimleri\. Kapak: Ersay Üner
 
-842 songs - 1 day 19 hr 0 min
+843 songs - 1 day 19 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -364,7 +364,7 @@
 | [Haybeden](https://open.spotify.com/track/0FHOupsqeuju8lxk8Y0zRZ) | [Gökçe Kırgız Taner](https://open.spotify.com/artist/4ByD5ORLo9bbAzCJA8PnSd) | [Kendime](https://open.spotify.com/album/2DzutanSlouqXHHxHqQ1I0) | 3:24 | 2024-07-11 | 2024-07-24 |
 | [hayran](https://open.spotify.com/track/6OeYAmYvqsE7zK1SsmaWDB) | [Sıla](https://open.spotify.com/artist/5gFPi3KWXEwA9bLEO47Ow0) | [Kafa Yüksek Kalp Kırık](https://open.spotify.com/album/7IUMrOHPr9bmQ375K5nhaT) | 2:39 | 2026-04-02 | 2026-07-22 |
 | [Hayranım](https://open.spotify.com/track/2gtEcc5Beh1U3E0iQdzlCK) | [Melis Fis](https://open.spotify.com/artist/59P035Jvn8eSY86obDOHZ8) | [Hayranım](https://open.spotify.com/album/2y01hNlJgoiRoNNWGou42l) | 2:34 | 2025-10-16 | 2025-12-12 |
-| [Hazırım İnan Kaybolmaya](https://open.spotify.com/track/3j2xBX2pv5LTISBa5qwOxr) | [Mert Demir](https://open.spotify.com/artist/1Zj4GtouAnxHq4qw7ooLfm) | [Hazırım İnan Kaybolmaya](https://open.spotify.com/album/2mnWqcerQOD5zLTcwNnVx9) | 3:09 | 2026-07-16 |  |
+| [Hazırım İnan Kaybolmaya](https://open.spotify.com/track/3j2xBX2pv5LTISBa5qwOxr) | [Mert Demir](https://open.spotify.com/artist/1Zj4GtouAnxHq4qw7ooLfm) | [Hazırım İnan Kaybolmaya](https://open.spotify.com/album/2mnWqcerQOD5zLTcwNnVx9) | 3:09 | 2026-07-16 | 2026-12-17 |
 | [Heba](https://open.spotify.com/track/2h3bkUUJtSn1Q4yhNvfnbf) | [Emre Şen](https://open.spotify.com/artist/6iwyshiTx9dTCK2w6pBBqn), [Tan Taşçı](https://open.spotify.com/artist/2rNgr1pkSDfxQTYhqCT45D) | [Heba](https://open.spotify.com/album/7FFIUBzawvny6iMmohY7Zo) | 2:47 | 2024-10-24 | 2024-11-27 |
 | [Hep Mi Leyla](https://open.spotify.com/track/28alChPhCKQF70YsYvPWaL) | [Halodayı](https://open.spotify.com/artist/1oR56GSDAFgtdKmSl6qU1r), [Derya Bedavacı](https://open.spotify.com/artist/6eBKQVpzyvlMoQaR7buvX8) | [Hep Mi Leyla](https://open.spotify.com/album/7wb3tD3kAQ8UQ5FZuVN72W) | 3:15 | 2025-02-13 | 2025-02-28 |
 | [Her İki Durumda](https://open.spotify.com/track/0UCXX2vvVqhoFVdFL4XZa5) | [Soner Sarıkabadayı](https://open.spotify.com/artist/4T83el9VQDI0zOyU9zcYNq), [Sefo](https://open.spotify.com/artist/1ITjgqpqMDJlqZGAK3mlPQ), [Aerro](https://open.spotify.com/artist/1pJzB49ODjAOHUBRtKQK6A) | [Her İki Durumda](https://open.spotify.com/album/4O8buhpWrEtD6bvEeoGf8o) | 3:10 | 2025-09-04 |  |
@@ -393,6 +393,7 @@
 | [İki Yüzlü](https://open.spotify.com/track/19cd8B5VZx4mycUZWGqtpx) | [KARM6](https://open.spotify.com/artist/6NDMASsBLAUDX3QsJvki3r) | [İki Yüzlü](https://open.spotify.com/album/1YvlffOquz3CPcqnaGfnsO) | 2:51 | 2026-11-10 | 2026-12-15 |
 | [İlaç](https://open.spotify.com/track/6RRRcmV4Vu4AfuImAxIJc6) | [Irmak Arıcı](https://open.spotify.com/artist/3WKZeiNOV5dnANlQnjL95B) | [İlaç](https://open.spotify.com/album/3ehOYFz1tCCCUWNDTps4Hb) | 2:44 | 2025-01-16 | 2025-01-24 |
 | [İlk Görüşte Diyenler](https://open.spotify.com/track/2Nl4cwR8yS6DOhm1EPiLYD) | [Göksel İpekçi](https://open.spotify.com/artist/43lVodpMDfdEkkoowuyEkr), [Safiye](https://open.spotify.com/artist/3J5L8phe7TP0vhoiXdJizP) | [İlk Görüşte Diyenler](https://open.spotify.com/album/72X7xDZufFTCg3zxNOCYtV) | 2:33 | 2025-09-04 | 2025-09-19 |
+| [İlk Göz Ağrım](https://open.spotify.com/track/1g0LBARswa3KCABJCSy2E8) | [Fundyy](https://open.spotify.com/artist/0Qd3WxeIl4mgfd2KYLwE7H) | [İlk Göz Ağrım](https://open.spotify.com/album/4el6M1g8oAoGSHsXXHyV4B) | 2:49 | 2026-12-15 |  |
 | [İLLET](https://open.spotify.com/track/7syhC3Xm19FmCvdBn0OhCb) | [Aleyna Kalaycıoğlu](https://open.spotify.com/artist/3TKB1G75mSojFCZPks5KGJ) | [İLLET](https://open.spotify.com/album/157x0FbZg7xCelE3G1v8Pe) | 2:08 | 2025-10-09 | 2025-10-17 |
 | [İmdadım](https://open.spotify.com/track/6Bd1IXmQB9YZa7yI8j98fM) | [Eypio](https://open.spotify.com/artist/6h5P3J0j1x2lhiDk9w4deZ), [Zara](https://open.spotify.com/artist/1B4KdcJA6Dh1MlAiezqc08) | [İmdadım](https://open.spotify.com/album/616fhHuuWrVXPz8gpHR8Yd) | 2:09 | 2024-06-27 | 2026-01-30 |
 | [İmkansız Bir Aşk Denir](https://open.spotify.com/track/7oWgtgmSgC9XCRcnj7NF0r) | [Ziynet Sali](https://open.spotify.com/artist/7zVYyYhGZxvPHPuhzReYHP) | [İmkansız Bir Aşk Denir](https://open.spotify.com/album/0ZpK4LGEPGWmhkhPsZrj5b) | 3:17 | 2024-06-27 | 2024-07-12 |

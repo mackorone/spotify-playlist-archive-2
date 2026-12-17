@@ -1091,6 +1091,36 @@
     },
     {
       "album": {
+        "name": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+        "url": "https://open.spotify.com/album/1k6iLkZUwx883YvGNAj0ZP"
+      },
+      "artists": [
+        {
+          "name": "Vikram Montrose",
+          "url": "https://open.spotify.com/artist/0aXLGxJ65wok0y1bVG6flg"
+        },
+        {
+          "name": "Dev Negi",
+          "url": "https://open.spotify.com/artist/4AGic6fJ1gkc8R73iq1rax"
+        },
+        {
+          "name": "Meggha Bali",
+          "url": "https://open.spotify.com/artist/7oGJfQzTX3UMsN098bd5mF"
+        },
+        {
+          "name": "Raamlaxman",
+          "url": "https://open.spotify.com/artist/3NrBdnoJXea3CcD3RKv2iv"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240457,
+      "name": "Gabbar Singh (From \"Hero Ki Horrorine\")",
+      "url": "https://open.spotify.com/track/2gTb4vhHu8vFT7PeXrbrA7"
+    },
+    {
+      "album": {
         "name": "Aisha (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/4h2SfJt00zfnnoQSCuOmkc"
       },
@@ -2930,7 +2960,7 @@
       ],
       "date_added": "2022-06-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 199029,
       "name": "The Punjaabban Song",
       "url": "https://open.spotify.com/track/4vjVTc6cqDwZJ40ILlEpEx"

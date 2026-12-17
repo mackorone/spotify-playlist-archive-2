@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ntWKaOqGAp.md) - [plain]
 
 > 日本ロックシーンの話題曲をひとつのプレイリストに。The biggest Japanese rock hits right now\. Cover: 羊文学 Hitsujibungaku
 
-[Spotify](https://open.spotify.com/user/spotify) - 272,892 likes - 100 songs - 6 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 272,888 likes - 100 songs - 6 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ntWKaOqGAp.md) - [plain]
 | 99 | [school](https://open.spotify.com/track/4mxtlYKUNIrFrOEexqghqf) | [Maki](https://open.spotify.com/artist/6UW7Pcu9boprqMAXaePWZA) | [school](https://open.spotify.com/album/1SV4xems3MToDpHCLdxQUl) | 3:03 |
 | 100 | [OK](https://open.spotify.com/track/1RrLkKcjUkA4YhZ5vfw3h8) | [OKAMOTO'S](https://open.spotify.com/artist/3X1afU2VL6MV0AJacARH7T) | [OK](https://open.spotify.com/album/60IOCG5sYKBkOeHDQqkZ19) | 2:30 |
 
-Snapshot ID: `AAAAAORuMIA1aD2s7Q8vJSbn0TGgtr+H`
+Snapshot ID: `AAAAAIoU0SsaekVvRvEGnESOOBTjhRoL`

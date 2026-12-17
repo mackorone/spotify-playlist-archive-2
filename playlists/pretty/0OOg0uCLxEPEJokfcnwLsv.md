@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,547 likes - 95 songs - 5 hr 46 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,548 likes - 96 songs - 5 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -103,5 +103,6 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 93 | [Burden](https://open.spotify.com/track/7wtz2OrBGsiq4Hs07fCAo6) | [The Kiffs](https://open.spotify.com/artist/3xZRG3IdVeo6jeVNitBYeX) | [Burden](https://open.spotify.com/album/2ZQogt3Tl8FayEKXNx0KR8) | 4:12 |
 | 94 | [Nights Into Days](https://open.spotify.com/track/5EAF8yTW6L37IFpr3Vilyc) | [Xellay](https://open.spotify.com/artist/2BchMZ58NcNDLLerRnF0NR) | [Nights Into Days](https://open.spotify.com/album/1F2tD3nAMioevG0dKprvaA) | 3:11 |
 | 95 | [If the Lights Go Out](https://open.spotify.com/track/1oKiW2P1nPZRujmYpzvkwN) | [No Promises](https://open.spotify.com/artist/3omWGSxvLutpW1CqPb0FSO) | [If the Lights Go Out](https://open.spotify.com/album/4BhS3KPFMiUUCFSk6u6pfv) | 4:53 |
+| 96 | [Running Away](https://open.spotify.com/track/3IdgfJzNlctF8JVMjcreDB) | [Elysium](https://open.spotify.com/artist/2NC1GXUAZDH9D8uu809kXg) | [Running Away](https://open.spotify.com/album/7o947LoPV98tTy5DjgUBZG) | 4:42 |
 
-Snapshot ID: `AAAHh0nPQPiPbQ6u+QoiezexgKRWqEWF`
+Snapshot ID: `AAAHiNopqYtXPWaAKdEkPEfY0C9P1wT5`

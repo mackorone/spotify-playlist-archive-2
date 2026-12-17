@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBXtbGSCurj.md) - [plain]
 
 > O Trap brasileiro puro ouro, pra você garimpar lançamentos\. Foto: Caio Luccas, Phl Notunrboy
 
-[Spotify](https://open.spotify.com/user/spotify) - 607,402 likes - 75 songs - 3 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 607,369 likes - 75 songs - 3 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBXtbGSCurj.md) - [plain]
 | 74 | [Isso é Rio de Janeiro](https://open.spotify.com/track/4pcxU7ItI0DMvbzzuGCDa7) | [Meno Tody](https://open.spotify.com/artist/2mNP0EIVZICxF8NJ46SG0L), [Oruam](https://open.spotify.com/artist/4yGgbQJMq9orWypwqtdzYT) | [Isso é Rio de Janeiro](https://open.spotify.com/album/7guapBlp7zYExPexgE0RVt) | 2:31 |
 | 75 | [Vai pra cima](https://open.spotify.com/track/7I0uU3wE32OrvYykfkIk1q) | [Dfideliz](https://open.spotify.com/artist/0oNOkdVXXFaWC9tPb7Ol10), [Jé](https://open.spotify.com/artist/4xKfNBUXa00go8RU9TwwkI), [Trap Select](https://open.spotify.com/artist/1VlNGdzvBRtCDPi18GuX91) | [Vai ser sempre nós](https://open.spotify.com/album/6PDIBE83EvajobdAN8m3QF) | 3:04 |
 
-Snapshot ID: `AAAAAHmUL0EtqBBO7+o56UabLkMLUQYS`
+Snapshot ID: `AAAAAHjDKjEMBye07w/FOcfwOpHwrgDx`

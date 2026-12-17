@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSvFcCTKoddA.md) - [plain]
 
 > Découvrez les créateurs de demain.
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,853 likes - 12 songs - 13 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,854 likes - 12 songs - 13 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Les Romanov et la fin du tsar system \(1/4\) avec Adèle Sautereau](https://open.spotify.com/episode/0rPAUsckGF8067pXpBBJ7p) | [Star System](https://open.spotify.com/show/2o8ybGgnD97uo0VxomH4AV) | [Star System](https://open.spotify.com/album/2o8ybGgnD97uo0VxomH4AV) | 47:10 |
-| 2 | [Kurzawa: « Ils m’ont tous trahi et les médias m’ont dépeint en méchant! Je suis prêt à dire la vérité !](https://open.spotify.com/episode/6NgnMKC7cccz7haShMm0zv) | [The Elevate House](https://open.spotify.com/show/1YpvMNPlYbZm9hpktkSvPX) | [The Elevate House](https://open.spotify.com/album/1YpvMNPlYbZm9hpktkSvPX) | 1:44:13 |
+| 2 | [Kurzawa: L’argent a failli détruire ma carrière ! C’est le plus gros problème du football !](https://open.spotify.com/episode/6NgnMKC7cccz7haShMm0zv) | [The Elevate House](https://open.spotify.com/show/1YpvMNPlYbZm9hpktkSvPX) | [The Elevate House](https://open.spotify.com/album/1YpvMNPlYbZm9hpktkSvPX) | 1:44:13 |
 | 3 | [Ambre vous met un tunnel sur la lumière](https://open.spotify.com/episode/7AEq2tHx6Fyj1krz8PNwJW) | [Tunnel par Anna Toumazoff](https://open.spotify.com/show/2FO7wD5YSJOdQSat4xTLri) | [Tunnel par Anna Toumazoff](https://open.spotify.com/album/2FO7wD5YSJOdQSat4xTLri) | 1:01:53 |
 | 4 | [J’ai enquêté sur la TERRIFIANTE légende du Loch Ness](https://open.spotify.com/episode/1VmGvFFiiD1BNivxf3YPaU) | [Les Histoires Sombres et Morbides \- LEOW](https://open.spotify.com/show/1UqMGwKCHXjRJ0PYLMFvhg) | [Les Histoires Sombres et Morbides \- LEOW](https://open.spotify.com/album/1UqMGwKCHXjRJ0PYLMFvhg) | 45:49 |
 | 5 | [Tu ne peux pas être mon ami.e si...](https://open.spotify.com/episode/6NXaKAyViKhDBFpZhsPWek) | [Femmes au bord de la crise de nerfs](https://open.spotify.com/show/3duaATT2IJo31MFmyxv0Nf) | [Femmes au bord de la crise de nerfs](https://open.spotify.com/album/3duaATT2IJo31MFmyxv0Nf) | 31:48 |
@@ -21,4 +21,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSvFcCTKoddA.md) - [plain]
 | 11 | [Le slim politique](https://open.spotify.com/episode/1LjgbjFRXGzGSOQCi9Jn8t) | [Femmes au bord de la crise de nerfs](https://open.spotify.com/show/3duaATT2IJo31MFmyxv0Nf) | [Femmes au bord de la crise de nerfs](https://open.spotify.com/album/3duaATT2IJo31MFmyxv0Nf) | 37:47 |
 | 12 | [4 HISTOIRES FLIPPANTES RACONTÉES PAR LES ABONNÉS \(Le Salon des Mystères \#33\)](https://open.spotify.com/episode/7EsWazATneJKdEVhaidGLE) | [Les Histoires Sombres et Morbides \- LEOW](https://open.spotify.com/show/1UqMGwKCHXjRJ0PYLMFvhg) | [Les Histoires Sombres et Morbides \- LEOW](https://open.spotify.com/album/1UqMGwKCHXjRJ0PYLMFvhg) | 1:21:31 |
 
-Snapshot ID: `AAAAAFsXXqR/fP/4RAnLh89uE4ezf6Ae`
+Snapshot ID: `AAAAAD1M38TjlwpEj6X8C6ZBJA3DhtQX`

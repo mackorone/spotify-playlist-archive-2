@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcqUzwhNmKv.md) - [plain]
 
 > The Word Alive are on top of today's best Metal playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,660,096 likes - 100 songs - 6 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,660,114 likes - 100 songs - 6 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcqUzwhNmKv.md) - [plain]
 | 99 | [Shrine](https://open.spotify.com/track/663lLE4Rhv6P8WRu0DZgyJ) | [Chat Pile](https://open.spotify.com/artist/4yRSUmhuSJ3KcIMljdh4fH) | [Who Loves The Sun](https://open.spotify.com/album/2ITnf8HOokOJxjv483Dszk) | 4:37 |
 | 100 | [Shackled to Our Vice](https://open.spotify.com/track/7gtXAA8FixXsXGzQc3DkD1) | [Disfear](https://open.spotify.com/artist/2rYMvTD6SxQHgOXhVUdTRc) | [Shackled to Our Vice](https://open.spotify.com/album/2LQ9EFAC0R1jV0I1BaiDjZ) | 3:56 |
 
-Snapshot ID: `AAAAAFawPs4ltBSnHHXqT/QfuupoCh4s`
+Snapshot ID: `AAAAADF3iCIMFT31/R1bdyUwdxJr8XJE`

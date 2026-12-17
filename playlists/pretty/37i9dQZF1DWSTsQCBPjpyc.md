@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSTsQCBPjpyc.md) - [plain]
 
 > Blues meets funk\. Cover: Eric Gales
 
-[Spotify](https://open.spotify.com/user/spotify) - 68,174 likes - 77 songs - 5 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 68,188 likes - 77 songs - 5 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Didn't I Keep Runnin'](https://open.spotify.com/track/1nH7bZ7xWEhsaSP3pax31s) | [Eric Bibb](https://open.spotify.com/artist/2uNcfNhlVJUyEX0t0NG1m1) | [Didn't I Keep Runnin'](https://open.spotify.com/album/0G1CMLfaqiXJ39DpUHWHL2) | 4:19 |
 | 2 | [See Red](https://open.spotify.com/track/60vDLd0xrkO70FzmoIwlDX) | [Deltaphonic](https://open.spotify.com/artist/0St0UP4Ko93saAbyvRGhx8) | [See Red](https://open.spotify.com/album/4tQ1NxFt9xnkglAlalC8sx) | 2:03 |
-| 3 | [Poor No More](https://open.spotify.com/track/6EwJ0WKcu1NGRkJS649ZVk) | [Adam Wakefield](https://open.spotify.com/artist/6vVB9hUpiPCp5SWAYwSzUt) | [Precious Child](https://open.spotify.com/album/1lccqWh19drTKyPHvaqwRn) | 4:22 |
+| 3 | [Poor No More](https://open.spotify.com/track/6EwJ0WKcu1NGRkJS649ZVk) | [Adam Wakefield](https://open.spotify.com/artist/6vVB9hUpiPCp5SWAYwSzUt) | [Adam Wakefield](https://open.spotify.com/album/1lccqWh19drTKyPHvaqwRn) | 4:22 |
 | 4 | [Still Shakin'](https://open.spotify.com/track/5XVDZOgVr8gjAnfiqiQMgi) | [North Mississippi Allstars](https://open.spotify.com/artist/714osTgzZrkyf3SGjggpfY) | [Still Shakin'](https://open.spotify.com/album/1oBWu0oEzg5PJcSqy9RIX3) | 4:05 |
 | 5 | [The Middle](https://open.spotify.com/track/6timHv8NQ0srGzNyoqvqjJ) | [Kenny Wayne Shepherd](https://open.spotify.com/artist/1riHqX633Kup3mJAw8WR8p) | [Dirt On My Diamonds, Vol\. 2](https://open.spotify.com/album/56ZOoXwxlC5UfRqsEc5mOG) | 3:55 |
 | 6 | [I Want My Crown](https://open.spotify.com/track/2a1BbbIpOE0YBxLgejQNDU) | [Eric Gales](https://open.spotify.com/artist/3x8RBu8okCCBLi5vnY4UyV), [Joe Bonamassa](https://open.spotify.com/artist/2SNzxY1OsSCHBLVi77mpPQ) | [I Want My Crown](https://open.spotify.com/album/5aBZChPvzX0D1LJluxXd6y) | 4:19 |
@@ -86,4 +86,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSTsQCBPjpyc.md) - [plain]
 | 76 | [Heart of Saint Paul](https://open.spotify.com/track/6Rm50WcWlHBu0X0TQyLKnU) | [Bernard Allison](https://open.spotify.com/artist/0oLmGtqMpKAAVNJyJ71AcI) | [Chills & Thrills](https://open.spotify.com/album/7A2FDUfoCPcnp7OcUiL4vO) | 3:20 |
 | 77 | [Phone Booth](https://open.spotify.com/track/3uOs9LzMSrkvqKj0fWyiiP) | [The Robert Cray Band](https://open.spotify.com/artist/6cAtGdArQhrU7tTBoeWY3P) | [Heavy Picks\-The Robert Cray Band Collection](https://open.spotify.com/album/4vxRqmFB4Tp4zXYV2HITXI) | 3:29 |
 
-Snapshot ID: `AAAAAIfIfrPTsV4knId+za4fC4364d/z`
+Snapshot ID: `AAAAAGpGq1eQcb5PGXYFZ52Pung/bP3I`

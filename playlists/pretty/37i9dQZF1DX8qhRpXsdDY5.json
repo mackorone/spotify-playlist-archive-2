@@ -1,47 +1,15 @@
 {
   "description": "Beloved Latin classics to get you in the Christmas spirit. Cover: Luis Miguel",
-  "num_followers": 236484,
+  "num_followers": 236634,
   "original_name": "Latin Christmas Classics",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABV2QG5MlaScEq2Say1KQ+BnKKlX",
+  "snapshot_id": "AAAAAIrwZraH2GysSCsML8la5sXZWI6h",
   "tracks": [
     {
-      "added_at": "2025-12-04 18:43:31",
-      "album": {
-        "name": "Feliz Navidad",
-        "url": "https://open.spotify.com/album/3No96PtEFyRfX1oELmZTPu"
-      },
-      "artists": [
-        {
-          "name": "Jos\u00e9 Feliciano",
-          "url": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF"
-        }
-      ],
-      "duration_ms": 181794,
-      "name": "Feliz Navidad",
-      "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972"
-    },
-    {
-      "added_at": "2025-12-04 18:43:31",
-      "album": {
-        "name": "Navidades Luis Miguel",
-        "url": "https://open.spotify.com/album/0tu9kY2tDMuuuI6GtSDH9i"
-      },
-      "artists": [
-        {
-          "name": "Luis Miguel",
-          "url": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
-        }
-      ],
-      "duration_ms": 154653,
-      "name": "Navidad, Navidad",
-      "url": "https://open.spotify.com/track/683fOEDnFrDuFM9oMpuEhK"
-    },
-    {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Navidades Luis Miguel",
         "url": "https://open.spotify.com/album/0tu9kY2tDMuuuI6GtSDH9i"
@@ -57,7 +25,23 @@
       "url": "https://open.spotify.com/track/0IrKbfhVKW0xpPEzRDeSUb"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
+      "album": {
+        "name": "Feliz Navidad",
+        "url": "https://open.spotify.com/album/3No96PtEFyRfX1oELmZTPu"
+      },
+      "artists": [
+        {
+          "name": "Jos\u00e9 Feliciano",
+          "url": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF"
+        }
+      ],
+      "duration_ms": 181794,
+      "name": "Feliz Navidad",
+      "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972"
+    },
+    {
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Eterna Navidad",
         "url": "https://open.spotify.com/album/2yVigxuJ464aicCUE2cl81"
@@ -105,7 +89,7 @@
       "url": "https://open.spotify.com/track/0vLLRQTHEvIidczOP4JROU"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Eterna Navidad",
         "url": "https://open.spotify.com/album/2yVigxuJ464aicCUE2cl81"
@@ -121,7 +105,7 @@
       "url": "https://open.spotify.com/track/3qqxSpnpYCMkg6opoFRjA3"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Me Volvi A Acordar De Ti",
         "url": "https://open.spotify.com/album/5UDp9amJcdxcM86mM0Hwiy"
@@ -137,7 +121,43 @@
       "url": "https://open.spotify.com/track/0BgKO3jvcTWhJ8Y8egyAn1"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
+      "album": {
+        "name": "Navidades Luis Miguel",
+        "url": "https://open.spotify.com/album/0tu9kY2tDMuuuI6GtSDH9i"
+      },
+      "artists": [
+        {
+          "name": "Luis Miguel",
+          "url": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
+        }
+      ],
+      "duration_ms": 154653,
+      "name": "Navidad, Navidad",
+      "url": "https://open.spotify.com/track/683fOEDnFrDuFM9oMpuEhK"
+    },
+    {
+      "added_at": "2026-12-17 00:36:54",
+      "album": {
+        "name": "Navidad en Cada Esquina (It's Beginning To Look A Lot Like Christmas)",
+        "url": "https://open.spotify.com/album/2JTU2Rxwgbo5V4z8bZFicL"
+      },
+      "artists": [
+        {
+          "name": "Camilo",
+          "url": "https://open.spotify.com/artist/28gNT5KBp7IjEOQoevXf9N"
+        },
+        {
+          "name": "Evaluna Montaner",
+          "url": "https://open.spotify.com/artist/52qzWdNUp6ebjcNsvgZSiC"
+        }
+      ],
+      "duration_ms": 225433,
+      "name": "Navidad en Cada Esquina (It's Beginning To Look A Lot Like Christmas)",
+      "url": "https://open.spotify.com/track/58jcOMyS7lEP03aHGSFdCU"
+    },
+    {
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Asalto Navide\u00f1o: Vol. 1 & 2",
         "url": "https://open.spotify.com/album/2m2jXwkrxiFkmfjYArZRQw"
@@ -161,59 +181,7 @@
       "url": "https://open.spotify.com/track/0LdlVrH3R9PCfaVNNVANgl"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
-      "album": {
-        "name": "Navidad en Cada Esquina (It's Beginning To Look A Lot Like Christmas)",
-        "url": "https://open.spotify.com/album/2JTU2Rxwgbo5V4z8bZFicL"
-      },
-      "artists": [
-        {
-          "name": "Camilo",
-          "url": "https://open.spotify.com/artist/28gNT5KBp7IjEOQoevXf9N"
-        },
-        {
-          "name": "Evaluna Montaner",
-          "url": "https://open.spotify.com/artist/52qzWdNUp6ebjcNsvgZSiC"
-        }
-      ],
-      "duration_ms": 225433,
-      "name": "Navidad en Cada Esquina (It's Beginning To Look A Lot Like Christmas)",
-      "url": "https://open.spotify.com/track/58jcOMyS7lEP03aHGSFdCU"
-    },
-    {
-      "added_at": "2025-12-04 18:43:31",
-      "album": {
-        "name": "Navidades Luis Miguel",
-        "url": "https://open.spotify.com/album/0tu9kY2tDMuuuI6GtSDH9i"
-      },
-      "artists": [
-        {
-          "name": "Luis Miguel",
-          "url": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
-        }
-      ],
-      "duration_ms": 212466,
-      "name": "Blanca Navidad",
-      "url": "https://open.spotify.com/track/77J6wE54qpAb2iGegfCVFu"
-    },
-    {
-      "added_at": "2025-12-04 18:43:31",
-      "album": {
-        "name": "Noche Buena Y Navidad (Rockin' Around The Christmas Tree)",
-        "url": "https://open.spotify.com/album/09q2zFwQEfVn3XN5EkkEu5"
-      },
-      "artists": [
-        {
-          "name": "Brenda Lee",
-          "url": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
-        }
-      ],
-      "duration_ms": 123626,
-      "name": "Noche Buena Y Navidad (Rockin' Around The Christmas Tree)",
-      "url": "https://open.spotify.com/track/2oGrSrg08RVLHeqFH1eaHZ"
-    },
-    {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Flamazo Navideno",
         "url": "https://open.spotify.com/album/3WJ8Xb2JXfhoJSa9QAm2Fo"
@@ -229,7 +197,39 @@
       "url": "https://open.spotify.com/track/2q4Qi61qRZSMrgxm1UShXO"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
+      "album": {
+        "name": "Noche Buena Y Navidad (Rockin' Around The Christmas Tree)",
+        "url": "https://open.spotify.com/album/09q2zFwQEfVn3XN5EkkEu5"
+      },
+      "artists": [
+        {
+          "name": "Brenda Lee",
+          "url": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
+        }
+      ],
+      "duration_ms": 123626,
+      "name": "Noche Buena Y Navidad (Rockin' Around The Christmas Tree)",
+      "url": "https://open.spotify.com/track/2oGrSrg08RVLHeqFH1eaHZ"
+    },
+    {
+      "added_at": "2026-12-17 00:36:54",
+      "album": {
+        "name": "Navidades Luis Miguel",
+        "url": "https://open.spotify.com/album/0tu9kY2tDMuuuI6GtSDH9i"
+      },
+      "artists": [
+        {
+          "name": "Luis Miguel",
+          "url": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
+        }
+      ],
+      "duration_ms": 212466,
+      "name": "Blanca Navidad",
+      "url": "https://open.spotify.com/track/77J6wE54qpAb2iGegfCVFu"
+    },
+    {
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "El preg\u00f3n",
         "url": "https://open.spotify.com/album/1Z27GPKKGRGUpayXPsVej2"
@@ -245,7 +245,7 @@
       "url": "https://open.spotify.com/track/2gSexK7Je8Szlo7nm0vvJB"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Luis Aguil\u00e9. Sus Grabaciones En Discos Showman Vol.2 (1968-1974)",
         "url": "https://open.spotify.com/album/7wApPeeumUwWYWH1p788Mr"
@@ -261,23 +261,7 @@
       "url": "https://open.spotify.com/track/57eNUK2UE7zdckmKlZjJqk"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
-      "album": {
-        "name": "Navidades Luis Miguel",
-        "url": "https://open.spotify.com/album/0tu9kY2tDMuuuI6GtSDH9i"
-      },
-      "artists": [
-        {
-          "name": "Luis Miguel",
-          "url": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
-        }
-      ],
-      "duration_ms": 125186,
-      "name": "Lleg\u00f3 La Navidad",
-      "url": "https://open.spotify.com/track/2P3RQbqU5xw1heCZSSVyL5"
-    },
-    {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Ven A Mi Casa Esta Navidad",
         "url": "https://open.spotify.com/album/6Ff42qXok850iV7nee00V1"
@@ -293,7 +277,7 @@
       "url": "https://open.spotify.com/track/3Vrn9BAwRqcMh1jgNzgSNf"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Eterna Navidad",
         "url": "https://open.spotify.com/album/2yVigxuJ464aicCUE2cl81"
@@ -309,7 +293,23 @@
       "url": "https://open.spotify.com/track/2LD9KV4a5SH6e6OBM4fdyU"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
+      "album": {
+        "name": "Navidades Luis Miguel",
+        "url": "https://open.spotify.com/album/0tu9kY2tDMuuuI6GtSDH9i"
+      },
+      "artists": [
+        {
+          "name": "Luis Miguel",
+          "url": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
+        }
+      ],
+      "duration_ms": 125186,
+      "name": "Lleg\u00f3 La Navidad",
+      "url": "https://open.spotify.com/track/2P3RQbqU5xw1heCZSSVyL5"
+    },
+    {
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Una Navidad Con Gilberto",
         "url": "https://open.spotify.com/album/6vX1tbiWHuHkths8Gtq1xc"
@@ -325,7 +325,7 @@
       "url": "https://open.spotify.com/track/4f1tQ7QYq0WihANZEdAGCp"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "RCA 100 A\u00f1os De Musica",
         "url": "https://open.spotify.com/album/42xizzB2aLakQDBNIhEQJg"
@@ -341,23 +341,7 @@
       "url": "https://open.spotify.com/track/6NjhADkaWwGYO0R7eZXyI4"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
-      "album": {
-        "name": "Feliz Christmas (Vol.1)",
-        "url": "https://open.spotify.com/album/2Z3UcWtQd6WSEudALv1IJW"
-      },
-      "artists": [
-        {
-          "name": "Morat",
-          "url": "https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD"
-        }
-      ],
-      "duration_ms": 154453,
-      "name": "Rockin' Around The Christmas Tree",
-      "url": "https://open.spotify.com/track/735OBE2WvfM3QeP5knHcdn"
-    },
-    {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Navidad",
         "url": "https://open.spotify.com/album/0tlvyGSyHvVL1lynTDROgO"
@@ -373,7 +357,23 @@
       "url": "https://open.spotify.com/track/2CapttHWShlkLfzrjMNqW3"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
+      "album": {
+        "name": "Feliz Christmas (Vol.1)",
+        "url": "https://open.spotify.com/album/2Z3UcWtQd6WSEudALv1IJW"
+      },
+      "artists": [
+        {
+          "name": "Morat",
+          "url": "https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD"
+        }
+      ],
+      "duration_ms": 154453,
+      "name": "Rockin' Around The Christmas Tree",
+      "url": "https://open.spotify.com/track/735OBE2WvfM3QeP5knHcdn"
+    },
+    {
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Navidad con Pandora",
         "url": "https://open.spotify.com/album/6A6jIdmnSirfsVE8D8ONJV"
@@ -389,7 +389,7 @@
       "url": "https://open.spotify.com/track/2z90VCXCVOH5SbaoVSnkjf"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Navidad Con Tatiana",
         "url": "https://open.spotify.com/album/2Cy7J8on5jZmK64zEcvc5z"
@@ -405,7 +405,7 @@
       "url": "https://open.spotify.com/track/5bEBGopE3OBIAo0lOMexAy"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Navidad",
         "url": "https://open.spotify.com/album/1ka6zJZBNKDyV1nKk7N9SR"
@@ -421,7 +421,7 @@
       "url": "https://open.spotify.com/track/3OzLDDrhnx5PqdrNQYQm7i"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Feliz Christmas (Vol.1)",
         "url": "https://open.spotify.com/album/2Z3UcWtQd6WSEudALv1IJW"
@@ -437,7 +437,7 @@
       "url": "https://open.spotify.com/track/2o9Gsb0lejeTmJ06F2R5hh"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Regalo de Reyes",
         "url": "https://open.spotify.com/album/1KWTF4UxkeaEgeUpVSglQo"
@@ -453,7 +453,7 @@
       "url": "https://open.spotify.com/track/5uWlCqWGU5hyFXoi1secps"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Memorias de Navidad",
         "url": "https://open.spotify.com/album/1zTDuNOo7R4b1u3fjSL5w5"
@@ -469,7 +469,7 @@
       "url": "https://open.spotify.com/track/47mV5gXQdmvOZYQzVTNqcJ"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Mi Navidad (Edici\u00f3n Especial En Espa\u00f1ol)",
         "url": "https://open.spotify.com/album/5cHGo1b8Ubhl6HGZw6RIkN"
@@ -485,7 +485,7 @@
       "url": "https://open.spotify.com/track/6F89Ii7pfMzniZ4ueP5xDp"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Abriendo Puertas",
         "url": "https://open.spotify.com/album/58L3coHWC8BOho10VpDHXV"
@@ -501,7 +501,7 @@
       "url": "https://open.spotify.com/track/39hWBcO7wRuxaUF6iKc73q"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Asi Soy...",
         "url": "https://open.spotify.com/album/0kzj1twqOvvdZHc9VElEpR"
@@ -517,7 +517,7 @@
       "url": "https://open.spotify.com/track/6aqXCQOtMuKbpdE5OdIsK9"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Parranda All-Stars: Navidad",
         "url": "https://open.spotify.com/album/20qL5xJyoIfwnzyZGVY5BI"
@@ -533,7 +533,7 @@
       "url": "https://open.spotify.com/track/1imzVwkMqRDohhFbxuxv9j"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Bailando",
         "url": "https://open.spotify.com/album/7fATF75IvCclXfUHJZZmG6"
@@ -549,7 +549,7 @@
       "url": "https://open.spotify.com/track/4exuqc3lTPEpkiKS8uPKpm"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Tarjeta De Navidad, VOL. II",
         "url": "https://open.spotify.com/album/6quAUDl5w1TszBZCC6Qj75"
@@ -569,7 +569,7 @@
       "url": "https://open.spotify.com/track/3SMJ6uEe3DbBZ4xsRtXg5R"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Christmas Through Your Eyes",
         "url": "https://open.spotify.com/album/6E6TrU7oUDqYXgpkyOJYnf"
@@ -585,7 +585,7 @@
       "url": "https://open.spotify.com/track/4GUkYV8IMQiEsliScEZ0jf"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Navidad en America",
         "url": "https://open.spotify.com/album/1YFFQDQgGIqc6rhGa97FXH"
@@ -601,7 +601,7 @@
       "url": "https://open.spotify.com/track/2ccmP0Y9mO8VAsJ1tA8HUX"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Love & Christmas",
         "url": "https://open.spotify.com/album/0xxMYzTP9WOD4PJnAM7wZn"
@@ -617,7 +617,7 @@
       "url": "https://open.spotify.com/track/2UwNxIMMnQBoHE97RYry2k"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Los 3 Reyes Magos",
         "url": "https://open.spotify.com/album/3giDYIPFNlfwNFIi6Z8ZUq"
@@ -633,7 +633,7 @@
       "url": "https://open.spotify.com/track/0LjIptp63zmCOz6O1V7QQB"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Diego Torres Sinf\u00f3nico",
         "url": "https://open.spotify.com/album/49vYU4qT2wQXGJdhY8Bx97"
@@ -649,7 +649,7 @@
       "url": "https://open.spotify.com/track/6pY7Gm2HvHDzNedY4YtF8b"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Nuestra Navidad",
         "url": "https://open.spotify.com/album/2Qor7EZHAQTWGObOaSXaSm"
@@ -665,7 +665,7 @@
       "url": "https://open.spotify.com/track/3yBqAQPT5YGuEVbmhsghPs"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Nuestra Navidad",
         "url": "https://open.spotify.com/album/1O7QyLYHlgNncDGgjaDvR4"
@@ -681,7 +681,23 @@
       "url": "https://open.spotify.com/track/0Gv1UhtOeQToknqz6hi9CD"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
+      "album": {
+        "name": "Dios Me Se\u00f1al\u00f3",
+        "url": "https://open.spotify.com/album/2wpm5727wmmFOtmmmtjf3N"
+      },
+      "artists": [
+        {
+          "name": "Lucha Villa",
+          "url": "https://open.spotify.com/artist/2LYsttKhPVXOf7qD8kTCr1"
+        }
+      ],
+      "duration_ms": 148259,
+      "name": "Tu Adi\u00f3s Es Mi Navidad",
+      "url": "https://open.spotify.com/track/0GA7enjACq1tLPVnJ9pDI1"
+    },
+    {
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "All I Want For Christmas Is You",
         "url": "https://open.spotify.com/album/5y9dShHJfKeQthsVcCSvuE"
@@ -701,23 +717,7 @@
       "url": "https://open.spotify.com/track/1NyPrCfqvms4t5yNGtu9Fy"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
-      "album": {
-        "name": "Dios Me Se\u00f1al\u00f3",
-        "url": "https://open.spotify.com/album/2wpm5727wmmFOtmmmtjf3N"
-      },
-      "artists": [
-        {
-          "name": "Lucha Villa",
-          "url": "https://open.spotify.com/artist/2LYsttKhPVXOf7qD8kTCr1"
-        }
-      ],
-      "duration_ms": 148259,
-      "name": "Tu Adi\u00f3s Es Mi Navidad",
-      "url": "https://open.spotify.com/track/0GA7enjACq1tLPVnJ9pDI1"
-    },
-    {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Laura Xmas (Deluxe)",
         "url": "https://open.spotify.com/album/1F9v00h2yWamoUDrGCrsJ3"
@@ -737,7 +737,7 @@
       "url": "https://open.spotify.com/track/0lsfg3xlaWdXtRqVKMpq5z"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Nuestra Navidad",
         "url": "https://open.spotify.com/album/1O7QyLYHlgNncDGgjaDvR4"
@@ -757,7 +757,7 @@
       "url": "https://open.spotify.com/track/7rRhq2CEg8JhFKdtX5vIzz"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Noche de Paz",
         "url": "https://open.spotify.com/album/1OyILXUvwLyWD6rXN0vDOW"
@@ -773,7 +773,7 @@
       "url": "https://open.spotify.com/track/1V3LF91qeF9EeBY7GM84S4"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Sweet Christmas Ukulele & Jazz",
         "url": "https://open.spotify.com/album/0GKnPhTHDcxSmIsnAC5wzi"
@@ -789,7 +789,7 @@
       "url": "https://open.spotify.com/track/7k14Hgdg2U6nM5cF2QtQYE"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Navidad Mexicana",
         "url": "https://open.spotify.com/album/6Buy4rhHYa7wVcSN8fePK7"
@@ -805,7 +805,7 @@
       "url": "https://open.spotify.com/track/5BgP3UYLNQI8QnaLHM2otE"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Mi Navidad",
         "url": "https://open.spotify.com/album/0dk75UOmEo9FjBX7MJ4ZEK"
@@ -821,7 +821,7 @@
       "url": "https://open.spotify.com/track/6KSTgcCbtpR2AjK1dmC2pR"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Eterna Navidad (US Version)",
         "url": "https://open.spotify.com/album/78v5jMZria78NZVsostS4t"
@@ -837,7 +837,7 @@
       "url": "https://open.spotify.com/track/5InDcyTXOBg3inzbwbSYQj"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Christmas (Deluxe Special Edition)",
         "url": "https://open.spotify.com/album/7uVimUILdzSZG4KKKWToq0"
@@ -857,7 +857,7 @@
       "url": "https://open.spotify.com/track/6ZdxGOaZoNzbGrBLjUcrUs"
     },
     {
-      "added_at": "2025-12-04 18:43:31",
+      "added_at": "2026-12-17 00:36:54",
       "album": {
         "name": "Eterna Navidad",
         "url": "https://open.spotify.com/album/19dK1Gq4fsFhoOXHdx5DPb"

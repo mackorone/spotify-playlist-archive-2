@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWkrGNlIHxPl.md) - [plain]
 
 > Global crossovers by Arab artists\. Cover: Nadine El Roubi
 
-[Spotify](https://open.spotify.com/user/spotify) - 168,506 likes - 50 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 168,517 likes - 50 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWkrGNlIHxPl.md) - [plain]
 | 49 | [Strong Enough](https://open.spotify.com/track/6HBSPmhSQfD2ftLDcQnoye) | [kiiko](https://open.spotify.com/artist/4Ep8X40XkFWjCDSViceiQy) | [Strong Enough](https://open.spotify.com/album/3dYM0BYJAqAFdlyWoGrKXM) | 3:08 |
 | 50 | [MOVE](https://open.spotify.com/track/7KkZsYEhcAEvQJIP5iauyZ) | [Rita Kamale](https://open.spotify.com/artist/4O67ere8Zi4xRPeR90umD0), [ALBI X](https://open.spotify.com/artist/4RbGljqjA1uq3D5Og5AE56) | [MOVE](https://open.spotify.com/album/0lf0yUHujZT9dNmTGTWbla) | 3:06 |
 
-Snapshot ID: `AAAAAHRxnu/tuB85SxJ3ovVKPXsis9xB`
+Snapshot ID: `AAAAAPiS5qRkcp30ZysQKmh8400RCIJC`

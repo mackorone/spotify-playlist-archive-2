@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1YGbV4eeC1J.md) - [plain]
 
 > What is your love language? Say it in Swahili\.  Cover: Yammi
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,504 likes - 60 songs - 3 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,527 likes - 60 songs - 3 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1YGbV4eeC1J.md) - [plain]
 | 59 | [Aje](https://open.spotify.com/track/3ZnHvodgfo2Wzo10z9oZPX) | [Kethan](https://open.spotify.com/artist/5xpwtUlXeMP8sywThx4tMh) | [Aje](https://open.spotify.com/album/1BpeAxmgnX9cjgrcoOnLCj) | 3:49 |
 | 60 | [Pole](https://open.spotify.com/track/5QcJEd09y1NUi2QxNw7MIz) | [Yammi](https://open.spotify.com/artist/6yV5HfoLnS2Yn7qKtS2fIK) | [After All](https://open.spotify.com/album/6skxQDk7Zs9qVRkQKPDNdf) | 3:16 |
 
-Snapshot ID: `AAAAAHtOgb/Nt79pYzQb2L5I1isadC+C`
+Snapshot ID: `AAAAABotA9j29iRNDkEaT4YlWnMwXGHk`

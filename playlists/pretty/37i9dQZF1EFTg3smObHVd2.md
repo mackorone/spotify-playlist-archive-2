@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFTg3smObHVd2.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/2WIAmGdvEpT3tP6sPn2Fxg">Autumn Rowe</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 392 likes - 105 songs - 6 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 392 likes - 105 songs - 6 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -110,8 +110,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFTg3smObHVd2.md) - [plain]
 | 100 | [Damn Good Life](https://open.spotify.com/track/0OHd0l2dXa5HFbuw9pu6TU) | [Brittney Spencer](https://open.spotify.com/artist/6YM5gRpMJkP0kUWRcvlHT3) | [My Stupid Life \(The Party That I Almost Missed\)](https://open.spotify.com/album/72eTTNHbA8QydOaUSZWFug) | 3:27 |
 | 101 | [I Got It](https://open.spotify.com/track/650YU5QbVUh9piLJlVVirQ) | [Jules Halpern](https://open.spotify.com/artist/7K5b86z7l451wp57waF0Py) | [I Got It](https://open.spotify.com/album/6fZy2iKh3dvL0NUnSW5eVE) | 2:29 |
 | 102 | [Overture](https://open.spotify.com/track/54mkEjtwbCxboaylazkznr) | [Illinois Speed Press](https://open.spotify.com/artist/2PAoh4IMpWBjSOozxs6uaC) | [Illinois Speed Press](https://open.spotify.com/album/6B18D8NOyAPkNabk4k5Aav) | 3:26 |
-| 103 | [Like The First Time](https://open.spotify.com/track/3ILRrgErUM2ffPmT6cJiQW) | [Lil Eddie](https://open.spotify.com/artist/5CY0QKsbUBpQJIE2yycsYi) | [Emotional \(Bonus Track Version\)](https://open.spotify.com/album/6OtZ98sd2pn9qaFr5NLUdG) | 3:08 |
+| 103 | [Like The First Time](https://open.spotify.com/track/1LOu9CEh6EaSZ7wotLQijk) | [Lil Eddie](https://open.spotify.com/artist/5CY0QKsbUBpQJIE2yycsYi) | [Emotional](https://open.spotify.com/album/3r5PV3uG3UqZCPHpLnclSI) | 3:46 |
 | 104 | [Livewire](https://open.spotify.com/track/46AbOV6ziHvcRa7klwiJwc) | [Cairo Gold](https://open.spotify.com/artist/0MURvFYyuOVvECDJkCCgAV) | [Cairo Gold](https://open.spotify.com/album/3tA1PiUa8QrgjEKVjpHAwe) | 3:12 |
 | 105 | [Have You Seen My Light](https://open.spotify.com/track/0BeaAtd0znjz9AfXAyD1XW) | [Autumn Rowe](https://open.spotify.com/artist/3gCzQpKxnHhJgOYpZRcEfH) | [October 8](https://open.spotify.com/album/6PTt3Rv4JQrQ6NkT1Fgn7z) | 3:07 |
 
-Snapshot ID: `AckbsAAAAABPa+jiTf0w1LTuaoJ32p1F`
+Snapshot ID: `AckfrAAAAACR36Rk2bwQA4J74c0ZUbyN`

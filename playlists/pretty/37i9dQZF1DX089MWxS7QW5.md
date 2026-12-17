@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX089MWxS7QW5.md) - [plain]
 
 > 한국 R&B\. The new & fresh K\-R&B is here\. \(Cover: Bryan Chase, DIMO REX\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,783 likes - 51 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,789 likes - 51 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -60,4 +60,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX089MWxS7QW5.md) - [plain]
 | 50 | [COT \(feat\. MILLI\)](https://open.spotify.com/track/3vAte5domSgArlZsXlPFhC) | [PAAK](https://open.spotify.com/artist/03sYskre0oa1U6nuso7EEL), [MILLI](https://open.spotify.com/artist/1eVPKI2R4NlX6P5FIuMXis) | [NAMU!](https://open.spotify.com/album/4P0gl1yPbph5fkA6hu1KHd) | 2:42 |
 | 51 | [To You Who Want My Downfall](https://open.spotify.com/track/5zk55KR533Us6j3XibdzHc) | [Park Se Jung](https://open.spotify.com/artist/4NegBbNnbzZqSOWOKpRpyx) | [To You Who Want My Downfall](https://open.spotify.com/album/32C6eogH4cKjn5pcKePJ8v) | 2:22 |
 
-Snapshot ID: `AAAAANPCm/yZYfPsYPbagTBemUdczXU2`
+Snapshot ID: `AAAAABYv2tfV/vpBsgvGbAKCSaXrPnVN`

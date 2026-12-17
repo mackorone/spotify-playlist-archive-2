@@ -1,12 +1,12 @@
 {
   "description": "The best Canadian songs of the year, handpicked by Spotify Canada editors. Cover: Angine de Poitrine",
-  "num_followers": 3730,
+  "num_followers": 3759,
   "original_name": "Editors' Picks: Best Canadian Songs of 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIOLcS8ChuXwicJ0GfOnqKQiNn9/",
+  "snapshot_id": "AAAAAOP7+VAoztTWDrK7UYG0r8BmLJdz",
   "tracks": [
     {
       "added_at": "2026-12-02 12:18:43",
@@ -771,22 +771,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Greyhound",
-        "url": "https://open.spotify.com/album/1o5qIyhha8idsRxsDtadeP"
-      },
-      "artists": [
-        {
-          "name": "Katie Tupper",
-          "url": "https://open.spotify.com/artist/4uReB9HwMdEgwDXredJoVW"
-        }
-      ],
-      "duration_ms": 211669,
-      "name": "Disappear",
-      "url": "https://open.spotify.com/track/7ecFrdTfBsazcrZwE3iluC"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Sure",
         "url": "https://open.spotify.com/album/0SU94xgKeZccltp7hn3yWi"
       },
@@ -799,6 +783,22 @@
       "duration_ms": 275000,
       "name": "Wouldn't Say",
       "url": "https://open.spotify.com/track/0z8Y7rDrEiDWS1KXras9em"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Greyhound",
+        "url": "https://open.spotify.com/album/1o5qIyhha8idsRxsDtadeP"
+      },
+      "artists": [
+        {
+          "name": "Katie Tupper",
+          "url": "https://open.spotify.com/artist/4uReB9HwMdEgwDXredJoVW"
+        }
+      ],
+      "duration_ms": 211669,
+      "name": "Disappear",
+      "url": "https://open.spotify.com/track/7ecFrdTfBsazcrZwE3iluC"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -855,22 +855,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Alouette!",
-        "url": "https://open.spotify.com/album/3DH22OuM4KWNsKDevq3j3n"
-      },
-      "artists": [
-        {
-          "name": "Les Louanges",
-          "url": "https://open.spotify.com/artist/57GQLJX1O8guO5PVj46e6l"
-        }
-      ],
-      "duration_ms": 243593,
-      "name": "La journ\u00e9e va \u00eatre chaude",
-      "url": "https://open.spotify.com/track/1GZSjUkrNhIu4BZIsqXg1K"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "FromTheMud. (Northside Edition)",
         "url": "https://open.spotify.com/album/6KBOS8WbwmKkDq6tiI7ykq"
       },
@@ -903,6 +887,22 @@
       "duration_ms": 468965,
       "name": "NewNorthside.",
       "url": "https://open.spotify.com/track/72zA92ni5UqA5XIDXAhSVc"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Alouette!",
+        "url": "https://open.spotify.com/album/3DH22OuM4KWNsKDevq3j3n"
+      },
+      "artists": [
+        {
+          "name": "Les Louanges",
+          "url": "https://open.spotify.com/artist/57GQLJX1O8guO5PVj46e6l"
+        }
+      ],
+      "duration_ms": 243593,
+      "name": "La journ\u00e9e va \u00eatre chaude",
+      "url": "https://open.spotify.com/track/1GZSjUkrNhIu4BZIsqXg1K"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1095,6 +1095,22 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
+        "name": "Songs for Young Lovers",
+        "url": "https://open.spotify.com/album/5agREQ6KfWPSuKzydYRLs5"
+      },
+      "artists": [
+        {
+          "name": "Johnny Orlando",
+          "url": "https://open.spotify.com/artist/6aX6KqXgEcARRHwvWxHcFW"
+        }
+      ],
+      "duration_ms": 149786,
+      "name": "Charlotte",
+      "url": "https://open.spotify.com/track/2tUyNJHCz9R8h8wAg34ZG3"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
         "name": "Best of Our Possible Lives",
         "url": "https://open.spotify.com/album/7sMzhU19W3Kmjj8SAm3lVC"
       },
@@ -1111,22 +1127,6 @@
       "duration_ms": 202980,
       "name": "Cowboy Dreams (feat. Cat Clyde)",
       "url": "https://open.spotify.com/track/30VE5CVb8ByqM1HcU28hOK"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
-        "name": "Songs for Young Lovers",
-        "url": "https://open.spotify.com/album/5agREQ6KfWPSuKzydYRLs5"
-      },
-      "artists": [
-        {
-          "name": "Johnny Orlando",
-          "url": "https://open.spotify.com/artist/6aX6KqXgEcARRHwvWxHcFW"
-        }
-      ],
-      "duration_ms": 149786,
-      "name": "Charlotte",
-      "url": "https://open.spotify.com/track/2tUyNJHCz9R8h8wAg34ZG3"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1343,22 +1343,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Always",
-        "url": "https://open.spotify.com/album/0wh6MXvWPhQhgJ2GHWV6So"
-      },
-      "artists": [
-        {
-          "name": "Valley",
-          "url": "https://open.spotify.com/artist/7blXVKBSxdFZsIqlhdViKc"
-        }
-      ],
-      "duration_ms": 211204,
-      "name": "Vending Machine",
-      "url": "https://open.spotify.com/track/2QD4hC0sbrUJLtrNsRJYz6"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Deux places au cimeti\u00e8re",
         "url": "https://open.spotify.com/album/2Gar69x6vCCYKUfuTLvVUf"
       },
@@ -1371,6 +1355,22 @@
       "duration_ms": 213064,
       "name": "Cimeti\u00e8re",
       "url": "https://open.spotify.com/track/4ATBchsxcAjYF9fd8cNfIr"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Always",
+        "url": "https://open.spotify.com/album/0wh6MXvWPhQhgJ2GHWV6So"
+      },
+      "artists": [
+        {
+          "name": "Valley",
+          "url": "https://open.spotify.com/artist/7blXVKBSxdFZsIqlhdViKc"
+        }
+      ],
+      "duration_ms": 211204,
+      "name": "Vending Machine",
+      "url": "https://open.spotify.com/track/2QD4hC0sbrUJLtrNsRJYz6"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1391,18 +1391,22 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "transmutations",
-        "url": "https://open.spotify.com/album/3Fig23wl4QG9f6mXGlSWmi"
+        "name": "Some Kind Of Life",
+        "url": "https://open.spotify.com/album/7tns2iVsn2p6SSp3M0Ecv3"
       },
       "artists": [
         {
-          "name": "Purity Ring",
-          "url": "https://open.spotify.com/artist/1TtJ8j22Roc24e2Jx3OcU4"
+          "name": "Perfect Person",
+          "url": "https://open.spotify.com/artist/2GObAMII1pHqdP7JmJ4uaZ"
+        },
+        {
+          "name": "Holostar",
+          "url": "https://open.spotify.com/artist/5gWquiuT3fPa76GxQlDT0k"
         }
       ],
-      "duration_ms": 205000,
-      "name": "lemonlime",
-      "url": "https://open.spotify.com/track/1gJOHaHQj1FBNLkKMNgOEi"
+      "duration_ms": 196923,
+      "name": "Here & Now",
+      "url": "https://open.spotify.com/track/2wKWrbIoKxMIFiD4HOgfo9"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1423,22 +1427,18 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Some Kind Of Life",
-        "url": "https://open.spotify.com/album/7tns2iVsn2p6SSp3M0Ecv3"
+        "name": "transmutations",
+        "url": "https://open.spotify.com/album/3Fig23wl4QG9f6mXGlSWmi"
       },
       "artists": [
         {
-          "name": "Perfect Person",
-          "url": "https://open.spotify.com/artist/2GObAMII1pHqdP7JmJ4uaZ"
-        },
-        {
-          "name": "Holostar",
-          "url": "https://open.spotify.com/artist/5gWquiuT3fPa76GxQlDT0k"
+          "name": "Purity Ring",
+          "url": "https://open.spotify.com/artist/1TtJ8j22Roc24e2Jx3OcU4"
         }
       ],
-      "duration_ms": 196923,
-      "name": "Here & Now",
-      "url": "https://open.spotify.com/track/2wKWrbIoKxMIFiD4HOgfo9"
+      "duration_ms": 205000,
+      "name": "lemonlime",
+      "url": "https://open.spotify.com/track/1gJOHaHQj1FBNLkKMNgOEi"
     },
     {
       "added_at": "2026-12-02 12:18:43",

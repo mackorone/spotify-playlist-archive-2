@@ -2042,7 +2042,7 @@
       ],
       "date_added": "2022-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 158769,
       "name": "Carol",
       "url": "https://open.spotify.com/track/2xj95O03WOqX9oWnT6jGXO"
@@ -2746,7 +2746,7 @@
       ],
       "date_added": "2024-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-11",
+      "date_removed": null,
       "duration_ms": 146411,
       "name": "Come Check",
       "url": "https://open.spotify.com/track/36Dswj5u2J8eNiwTI3JILf"
@@ -8966,7 +8966,7 @@
       ],
       "date_added": "2024-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 174578,
       "name": "Moon Walk",
       "url": "https://open.spotify.com/track/3YwotDcCJreaemW9Zb2PP8"
@@ -11768,6 +11768,28 @@
       "duration_ms": 154320,
       "name": "Ripples",
       "url": "https://open.spotify.com/track/3zOoTfA801wwUrYiOWOv2u"
+    },
+    {
+      "album": {
+        "name": "Riser",
+        "url": "https://open.spotify.com/album/2JoarVj85Jv5ljHptbjPYS"
+      },
+      "artists": [
+        {
+          "name": "Linn Mori",
+          "url": "https://open.spotify.com/artist/2XJEj3lY4tkVx0IH5Ue69E"
+        },
+        {
+          "name": "Lonely Girl",
+          "url": "https://open.spotify.com/artist/0oNkYl0JGIr9hFJHQlakdw"
+        }
+      ],
+      "date_added": "2026-11-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117677,
+      "name": "Riser",
+      "url": "https://open.spotify.com/track/5RDSaP9g5N0i4wMp0Twpap"
     },
     {
       "album": {

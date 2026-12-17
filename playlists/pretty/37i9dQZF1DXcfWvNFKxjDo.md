@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 
 > Die heißesten neuen Dance Tracks in einer Playlist\. Cover: KOBOSIL
 
-[Spotify](https://open.spotify.com/user/spotify) - 352,549 likes - 69 songs - 3 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 352,548 likes - 69 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -78,4 +78,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 | 68 | [The Portal](https://open.spotify.com/track/5jQJndGHgUi5HcbTi3gOjs) | [Charlotte de Witte](https://open.spotify.com/artist/1lJhME1ZpzsEa5M0wW6Mso), [Avalon](https://open.spotify.com/artist/0SFwBkGokPRtTX212zO7xo), [GMS](https://open.spotify.com/artist/1jLsr1sNO2WshuzmSibSIt), [Age of Acid](https://open.spotify.com/artist/0YogsXKqBux48FK5lqYY9F) | [The Portal EP](https://open.spotify.com/album/1I1YX0pkJIFLYUF5JcEmph) | 10:42 |
 | 69 | [Born To Rave](https://open.spotify.com/track/2F8Ekz8EJfyxfFQ2s7slid) | [T78](https://open.spotify.com/artist/5FgLkieOqGXPn01dnbJp9Z) | [Born To Rave](https://open.spotify.com/album/3sOMvhuTSwfotlbfsS6R8j) | 3:21 |
 
-Snapshot ID: `AAAAAJCPKquYkiH6zw9BXzBqvH2FIxuK`
+Snapshot ID: `AAAAALkRKr+LQhSJURUy3qLW8BXqxvFi`

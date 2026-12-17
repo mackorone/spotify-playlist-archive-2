@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWQRwui0ExPn.md) - [plain]
 
 > chill beats, lofi vibes, new tracks every week...
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,523,715 likes - 237 songs - 8 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,523,623 likes - 237 songs - 8 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -246,4 +246,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWQRwui0ExPn.md) - [plain]
 | 236 | [slow river](https://open.spotify.com/track/4LQ0TjIFk38xXNJVNoonSW) | [ourchase](https://open.spotify.com/artist/1zvfbLdrzYE5C41tjeLwkW) | [slow river](https://open.spotify.com/album/2gYHxVHpe9qcjLKFSxwkpe) | 1:43 |
 | 237 | [Past Times](https://open.spotify.com/track/1jtrK7M7haKLdMoqnxwSlU) | [Banks](https://open.spotify.com/artist/6L9h5cN2DNOoMqFRgIv7uU), [deja blue](https://open.spotify.com/artist/6dNmwsvBgfxpRBwoSyqYMy) | [Past Times](https://open.spotify.com/album/4H3N7XRNr7ZvslUj3GTPq0) | 2:06 |
 
-Snapshot ID: `AAAAAJFK89E4L/HW2X85TAdkaAJtpnNR`
+Snapshot ID: `AAAAAP+vbWTYNg7ndn91drE2F/L6oK8R`

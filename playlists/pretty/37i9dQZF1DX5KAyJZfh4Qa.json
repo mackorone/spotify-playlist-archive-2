@@ -1,12 +1,12 @@
 {
   "description": "it's just one of those days w/ Holidays in United States",
-  "num_followers": 88362,
+  "num_followers": 88381,
   "original_name": "emo right now",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADz6GTsTBAzQPLXd0rOkegtHJY1W",
+  "snapshot_id": "AAAAAPIc9Giaj48OCf1Ez5KTbH7uCkMG",
   "tracks": [
     {
       "added_at": "2026-12-15 21:14:28",
@@ -531,22 +531,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "I Only Let You Down Now",
-        "url": "https://open.spotify.com/album/54jVCGB1tNcY9LGIPLWKQD"
-      },
-      "artists": [
-        {
-          "name": "Ben Quad",
-          "url": "https://open.spotify.com/artist/2FdTMoKlQiI4m0158FbrQE"
-        }
-      ],
-      "duration_ms": 198200,
-      "name": "I Only Let You Down Now",
-      "url": "https://open.spotify.com/track/2paGtGSGmvg24yEf6z4rVX"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "And a Big Load",
         "url": "https://open.spotify.com/album/6johubE9tj9mVKstuoxUtx"
       },
@@ -559,6 +543,22 @@
       "duration_ms": 173791,
       "name": "And a Big Load",
       "url": "https://open.spotify.com/track/5mxDaiHCQ4btY3slwG5l5b"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "I Only Let You Down Now",
+        "url": "https://open.spotify.com/album/54jVCGB1tNcY9LGIPLWKQD"
+      },
+      "artists": [
+        {
+          "name": "Ben Quad",
+          "url": "https://open.spotify.com/artist/2FdTMoKlQiI4m0158FbrQE"
+        }
+      ],
+      "duration_ms": 198200,
+      "name": "I Only Let You Down Now",
+      "url": "https://open.spotify.com/track/2paGtGSGmvg24yEf6z4rVX"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -579,22 +579,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "an exchange of information",
-        "url": "https://open.spotify.com/album/6dBqqCPNxtdUOJQHfYOycU"
-      },
-      "artists": [
-        {
-          "name": "Oso Oso",
-          "url": "https://open.spotify.com/artist/63GTn25wbdRNX3ijCHvYxD"
-        }
-      ],
-      "duration_ms": 254413,
-      "name": "know you know me better",
-      "url": "https://open.spotify.com/track/70pWmkmNaqWlguxTrj2vrU"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "July, December",
         "url": "https://open.spotify.com/album/6czdZb41UZqY7bP7IGEGpq"
       },
@@ -611,22 +595,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "Wisher",
-        "url": "https://open.spotify.com/album/0EfjNXqCOimYUWpx3xkr4O"
-      },
-      "artists": [
-        {
-          "name": "Ben Quad",
-          "url": "https://open.spotify.com/artist/2FdTMoKlQiI4m0158FbrQE"
-        }
-      ],
-      "duration_ms": 205679,
-      "name": "It's Just A Title",
-      "url": "https://open.spotify.com/track/0LHJeXwTtI6PS0hmnm8Bes"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "mayfly daydream",
         "url": "https://open.spotify.com/album/10RI1a4An0kJObybZBHyu1"
       },
@@ -639,6 +607,38 @@
       "duration_ms": 200867,
       "name": "some kind of necromancer",
       "url": "https://open.spotify.com/track/713LDNkag733I6sKVT49p4"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "an exchange of information",
+        "url": "https://open.spotify.com/album/6dBqqCPNxtdUOJQHfYOycU"
+      },
+      "artists": [
+        {
+          "name": "Oso Oso",
+          "url": "https://open.spotify.com/artist/63GTn25wbdRNX3ijCHvYxD"
+        }
+      ],
+      "duration_ms": 254413,
+      "name": "know you know me better",
+      "url": "https://open.spotify.com/track/70pWmkmNaqWlguxTrj2vrU"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "Wisher",
+        "url": "https://open.spotify.com/album/0EfjNXqCOimYUWpx3xkr4O"
+      },
+      "artists": [
+        {
+          "name": "Ben Quad",
+          "url": "https://open.spotify.com/artist/2FdTMoKlQiI4m0158FbrQE"
+        }
+      ],
+      "duration_ms": 205679,
+      "name": "It's Just A Title",
+      "url": "https://open.spotify.com/track/0LHJeXwTtI6PS0hmnm8Bes"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -851,22 +851,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "Medina Ohio",
-        "url": "https://open.spotify.com/album/5Tz7YUNbcQr7F5KUxequvN"
-      },
-      "artists": [
-        {
-          "name": "McCafferty",
-          "url": "https://open.spotify.com/artist/7s3OoIocX1gTOnEvCg2VV8"
-        }
-      ],
-      "duration_ms": 218760,
-      "name": "Medina Ohio",
-      "url": "https://open.spotify.com/track/3bpiG12mjNR0KGZZhtWjnP"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "Stressed Out",
         "url": "https://open.spotify.com/album/2YG4p63IcJhVJgnkwEdq2u"
       },
@@ -879,6 +863,22 @@
       "duration_ms": 188533,
       "name": "Stressed Out",
       "url": "https://open.spotify.com/track/2Y6HzhgSjYWeTO61VSHpl5"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "Medina Ohio",
+        "url": "https://open.spotify.com/album/5Tz7YUNbcQr7F5KUxequvN"
+      },
+      "artists": [
+        {
+          "name": "McCafferty",
+          "url": "https://open.spotify.com/artist/7s3OoIocX1gTOnEvCg2VV8"
+        }
+      ],
+      "duration_ms": 218760,
+      "name": "Medina Ohio",
+      "url": "https://open.spotify.com/track/3bpiG12mjNR0KGZZhtWjnP"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -915,6 +915,22 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
+        "name": "Daniel Loves Mandy Forever",
+        "url": "https://open.spotify.com/album/6iNqx69oidA8qAjImlrjMX"
+      },
+      "artists": [
+        {
+          "name": "Growing Pains",
+          "url": "https://open.spotify.com/artist/7gs3Tf4aBE9fD2bS9TzoGc"
+        }
+      ],
+      "duration_ms": 196746,
+      "name": "Daniel Loves Mandy Forever",
+      "url": "https://open.spotify.com/track/1HpEUcqxVojx9Ih64XnqJL"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
         "name": "the whaler",
         "url": "https://open.spotify.com/album/3k9zFidsO5YuOnIgKWkUI0"
       },
@@ -927,6 +943,22 @@
       "duration_ms": 234651,
       "name": "yes! yes! a thousand times yes!",
       "url": "https://open.spotify.com/track/4dSataK59s0m0UpNnQX0Ed"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "Shaking Hand",
+        "url": "https://open.spotify.com/album/0e8Wa6LD98MLMUHmH8b7mq"
+      },
+      "artists": [
+        {
+          "name": "Shaking Hand",
+          "url": "https://open.spotify.com/artist/3HPGoeMdjOGfyi1GGl0G0J"
+        }
+      ],
+      "duration_ms": 283160,
+      "name": "In For a\u2026 Pound!",
+      "url": "https://open.spotify.com/track/61eB7URzZDMWNywmlda4HX"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -963,34 +995,18 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "Shaking Hand",
-        "url": "https://open.spotify.com/album/0e8Wa6LD98MLMUHmH8b7mq"
+        "name": "Majority Rule",
+        "url": "https://open.spotify.com/album/2jfVpSaKBL1aa1jqKHkzst"
       },
       "artists": [
         {
-          "name": "Shaking Hand",
-          "url": "https://open.spotify.com/artist/3HPGoeMdjOGfyi1GGl0G0J"
+          "name": "The Ritornello Form",
+          "url": "https://open.spotify.com/artist/08oILBdHqyDxQgLG81f29X"
         }
       ],
-      "duration_ms": 283160,
-      "name": "In For a\u2026 Pound!",
-      "url": "https://open.spotify.com/track/61eB7URzZDMWNywmlda4HX"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
-        "name": "Daniel Loves Mandy Forever",
-        "url": "https://open.spotify.com/album/6iNqx69oidA8qAjImlrjMX"
-      },
-      "artists": [
-        {
-          "name": "Growing Pains",
-          "url": "https://open.spotify.com/artist/7gs3Tf4aBE9fD2bS9TzoGc"
-        }
-      ],
-      "duration_ms": 196746,
-      "name": "Daniel Loves Mandy Forever",
-      "url": "https://open.spotify.com/track/1HpEUcqxVojx9Ih64XnqJL"
+      "duration_ms": 215079,
+      "name": "I.F.W.",
+      "url": "https://open.spotify.com/track/74e5zCQxe6RjeZMtJh8zrO"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1027,22 +1043,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "Rearrange My Mind",
-        "url": "https://open.spotify.com/album/58WYQfF84BzVY18WH2TTbn"
-      },
-      "artists": [
-        {
-          "name": "Alien Boy",
-          "url": "https://open.spotify.com/artist/65vqyT3OjG2zvb3cO1s44j"
-        }
-      ],
-      "duration_ms": 249899,
-      "name": "Now Yr Calling Me Baby",
-      "url": "https://open.spotify.com/track/6nOrl4RgyvPCaF6ZWiNx4V"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "Bored of Being Sad",
         "url": "https://open.spotify.com/album/268knqkvUpS3Q9TnpuhSoT"
       },
@@ -1059,18 +1059,18 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "Majority Rule",
-        "url": "https://open.spotify.com/album/2jfVpSaKBL1aa1jqKHkzst"
+        "name": "Rearrange My Mind",
+        "url": "https://open.spotify.com/album/58WYQfF84BzVY18WH2TTbn"
       },
       "artists": [
         {
-          "name": "The Ritornello Form",
-          "url": "https://open.spotify.com/artist/08oILBdHqyDxQgLG81f29X"
+          "name": "Alien Boy",
+          "url": "https://open.spotify.com/artist/65vqyT3OjG2zvb3cO1s44j"
         }
       ],
-      "duration_ms": 215079,
-      "name": "I.F.W.",
-      "url": "https://open.spotify.com/track/74e5zCQxe6RjeZMtJh8zrO"
+      "duration_ms": 249899,
+      "name": "Now Yr Calling Me Baby",
+      "url": "https://open.spotify.com/track/6nOrl4RgyvPCaF6ZWiNx4V"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1107,22 +1107,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "Taking Inventory Of A Frozen Lake",
-        "url": "https://open.spotify.com/album/0UvHCTESDa8zKUFDIDsW8u"
-      },
-      "artists": [
-        {
-          "name": "Thursday",
-          "url": "https://open.spotify.com/artist/61awhbNK16ku1uQyXRsQj5"
-        }
-      ],
-      "duration_ms": 257084,
-      "name": "Taking Inventory Of A Frozen Lake",
-      "url": "https://open.spotify.com/track/6qEhqLzsiYzipyTdOR0YKe"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "Stay Golden",
         "url": "https://open.spotify.com/album/3eOka6weED6Atrxap8V15u"
       },
@@ -1135,6 +1119,22 @@
       "duration_ms": 154221,
       "name": "Full Speed Ahead",
       "url": "https://open.spotify.com/track/1UyoYp34XuQEfW7Id7q4Vy"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "Taking Inventory Of A Frozen Lake",
+        "url": "https://open.spotify.com/album/0UvHCTESDa8zKUFDIDsW8u"
+      },
+      "artists": [
+        {
+          "name": "Thursday",
+          "url": "https://open.spotify.com/artist/61awhbNK16ku1uQyXRsQj5"
+        }
+      ],
+      "duration_ms": 257084,
+      "name": "Taking Inventory Of A Frozen Lake",
+      "url": "https://open.spotify.com/track/6qEhqLzsiYzipyTdOR0YKe"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1171,6 +1171,22 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
+        "name": "Needling",
+        "url": "https://open.spotify.com/album/68oGDNFhfrLaMXBpWEaYUs"
+      },
+      "artists": [
+        {
+          "name": "Form Affinity",
+          "url": "https://open.spotify.com/artist/0orFu8YKJg9dqJRyVFxU1Z"
+        }
+      ],
+      "duration_ms": 175500,
+      "name": "Goodbye, Columbus",
+      "url": "https://open.spotify.com/track/2qtbSxZOoJyoxZSfnlCM4V"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
         "name": "RIB VAULTS",
         "url": "https://open.spotify.com/album/7G0Irw62tSGLe7TRa5NKkJ"
       },
@@ -1203,22 +1219,6 @@
       "duration_ms": 166373,
       "name": "It Was Real To Me",
       "url": "https://open.spotify.com/track/0frCZbVGC6kdgLGYOewWMz"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
-        "name": "Needling",
-        "url": "https://open.spotify.com/album/68oGDNFhfrLaMXBpWEaYUs"
-      },
-      "artists": [
-        {
-          "name": "Form Affinity",
-          "url": "https://open.spotify.com/artist/0orFu8YKJg9dqJRyVFxU1Z"
-        }
-      ],
-      "duration_ms": 175500,
-      "name": "Goodbye, Columbus",
-      "url": "https://open.spotify.com/track/2qtbSxZOoJyoxZSfnlCM4V"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1303,6 +1303,22 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
+        "name": "The Refrigerator",
+        "url": "https://open.spotify.com/album/6BJcPDec1HjMQ0H3WyWckR"
+      },
+      "artists": [
+        {
+          "name": "Remember Sports",
+          "url": "https://open.spotify.com/artist/2DftUzexejBW6l00wmnMoc"
+        }
+      ],
+      "duration_ms": 226158,
+      "name": "Selfish",
+      "url": "https://open.spotify.com/track/6fm6TUCKTUw2woqtALN3NX"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
         "name": "Pool Kids // POOL",
         "url": "https://open.spotify.com/album/7l53P1GftnthQCpHQ3LwFX"
       },
@@ -1319,18 +1335,18 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "The Refrigerator",
-        "url": "https://open.spotify.com/album/6BJcPDec1HjMQ0H3WyWckR"
+        "name": "All The Cages Holding Us Will One Day Turn To Dust",
+        "url": "https://open.spotify.com/album/0crvmPS8wCDZIAKgiSVE6B"
       },
       "artists": [
         {
-          "name": "Remember Sports",
-          "url": "https://open.spotify.com/artist/2DftUzexejBW6l00wmnMoc"
+          "name": "Snag",
+          "url": "https://open.spotify.com/artist/2Mt6pz45tFKZ7K5ahaaHVg"
         }
       ],
-      "duration_ms": 226158,
-      "name": "Selfish",
-      "url": "https://open.spotify.com/track/6fm6TUCKTUw2woqtALN3NX"
+      "duration_ms": 147501,
+      "name": "Unarrest Me",
+      "url": "https://open.spotify.com/track/5tFPrf2pg3ssnSuwMyua2Q"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1355,22 +1371,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "Cooler",
-        "url": "https://open.spotify.com/album/09u6OZ2HbGNibfg7IaYb2V"
-      },
-      "artists": [
-        {
-          "name": "Sincere Engineer",
-          "url": "https://open.spotify.com/artist/5l1QyUoZFlqTKJ1NrbCTu1"
-        }
-      ],
-      "duration_ms": 197693,
-      "name": "Cooler",
-      "url": "https://open.spotify.com/track/2cdoxlerkmCNrwfCpxtXHj"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "the CIA",
         "url": "https://open.spotify.com/album/1zGMd5eXQY9rPrXL0tVeEe"
       },
@@ -1383,6 +1383,22 @@
       "duration_ms": 282203,
       "name": "the CIA",
       "url": "https://open.spotify.com/track/71VFHN459tdGGWOLpMdYMi"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "Cooler",
+        "url": "https://open.spotify.com/album/09u6OZ2HbGNibfg7IaYb2V"
+      },
+      "artists": [
+        {
+          "name": "Sincere Engineer",
+          "url": "https://open.spotify.com/artist/5l1QyUoZFlqTKJ1NrbCTu1"
+        }
+      ],
+      "duration_ms": 197693,
+      "name": "Cooler",
+      "url": "https://open.spotify.com/track/2cdoxlerkmCNrwfCpxtXHj"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1403,22 +1419,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "life till bones",
-        "url": "https://open.spotify.com/album/3vT9PayicuM9sEo0tONUmS"
-      },
-      "artists": [
-        {
-          "name": "Oso Oso",
-          "url": "https://open.spotify.com/artist/63GTn25wbdRNX3ijCHvYxD"
-        }
-      ],
-      "duration_ms": 179480,
-      "name": "the country club",
-      "url": "https://open.spotify.com/track/3XZzkDZH6p4VjJU0qmxsgl"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "Big-Box Store Heart",
         "url": "https://open.spotify.com/album/75mVfcdDcjhv79ZfZcc8MM"
       },
@@ -1431,6 +1431,22 @@
       "duration_ms": 215948,
       "name": "Big-Box Store Heart",
       "url": "https://open.spotify.com/track/1bsQdpUK4Br6sWYC08iRmZ"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "life till bones",
+        "url": "https://open.spotify.com/album/3vT9PayicuM9sEo0tONUmS"
+      },
+      "artists": [
+        {
+          "name": "Oso Oso",
+          "url": "https://open.spotify.com/artist/63GTn25wbdRNX3ijCHvYxD"
+        }
+      ],
+      "duration_ms": 179480,
+      "name": "the country club",
+      "url": "https://open.spotify.com/track/3XZzkDZH6p4VjJU0qmxsgl"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1483,22 +1499,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "winning the high school talent show didnt make me more confident like i thought it would",
-        "url": "https://open.spotify.com/album/0YsUvXxQwssOCVqNS7007m"
-      },
-      "artists": [
-        {
-          "name": "empty parking lot",
-          "url": "https://open.spotify.com/artist/5PbZSC1skXoz4QHNor8JiB"
-        }
-      ],
-      "duration_ms": 255228,
-      "name": "winning the high school talent show didnt make me more confident like i thought it would",
-      "url": "https://open.spotify.com/track/10dYa9nzrib15HF4Z0dMu0"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "This Is Teamwork!",
         "url": "https://open.spotify.com/album/3nXSKrQ2LlnZNz1T1dz91E"
       },
@@ -1515,18 +1515,18 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "losing color",
-        "url": "https://open.spotify.com/album/2IVl8x8CX1g8SprMwKk7KF"
+        "name": "winning the high school talent show didnt make me more confident like i thought it would",
+        "url": "https://open.spotify.com/album/0YsUvXxQwssOCVqNS7007m"
       },
       "artists": [
         {
-          "name": "Tiny Voices",
-          "url": "https://open.spotify.com/artist/09slOICvQXnXEGDUSjmEaD"
+          "name": "empty parking lot",
+          "url": "https://open.spotify.com/artist/5PbZSC1skXoz4QHNor8JiB"
         }
       ],
-      "duration_ms": 173133,
-      "name": "losing color",
-      "url": "https://open.spotify.com/track/33XrcSHayHIeASunOekfvw"
+      "duration_ms": 255228,
+      "name": "winning the high school talent show didnt make me more confident like i thought it would",
+      "url": "https://open.spotify.com/track/10dYa9nzrib15HF4Z0dMu0"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1547,18 +1547,18 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "NUMB",
-        "url": "https://open.spotify.com/album/6qkJORPQBeXP9DOqV6u4wR"
+        "name": "losing color",
+        "url": "https://open.spotify.com/album/2IVl8x8CX1g8SprMwKk7KF"
       },
       "artists": [
         {
-          "name": "Have Mercy",
-          "url": "https://open.spotify.com/artist/2UvzehEVGcYTPKNwJSZ2kM"
+          "name": "Tiny Voices",
+          "url": "https://open.spotify.com/artist/09slOICvQXnXEGDUSjmEaD"
         }
       ],
-      "duration_ms": 240953,
-      "name": "Numb",
-      "url": "https://open.spotify.com/track/4OxACWNlVfc3KxcCaLy9mf"
+      "duration_ms": 173133,
+      "name": "losing color",
+      "url": "https://open.spotify.com/track/33XrcSHayHIeASunOekfvw"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1575,6 +1575,22 @@
       "duration_ms": 206317,
       "name": "Weekend Fever",
       "url": "https://open.spotify.com/track/7nOTJuYsNzXGDRDYStxAvA"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "NUMB",
+        "url": "https://open.spotify.com/album/6qkJORPQBeXP9DOqV6u4wR"
+      },
+      "artists": [
+        {
+          "name": "Have Mercy",
+          "url": "https://open.spotify.com/artist/2UvzehEVGcYTPKNwJSZ2kM"
+        }
+      ],
+      "duration_ms": 240953,
+      "name": "Numb",
+      "url": "https://open.spotify.com/track/4OxACWNlVfc3KxcCaLy9mf"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1623,22 +1639,6 @@
       "duration_ms": 191997,
       "name": "C.A.S.E.Y",
       "url": "https://open.spotify.com/track/4ntOjUIBQDpFURoAv7FSPR"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
-        "name": "All The Cages Holding Us Will One Day Turn To Dust",
-        "url": "https://open.spotify.com/album/0crvmPS8wCDZIAKgiSVE6B"
-      },
-      "artists": [
-        {
-          "name": "Snag",
-          "url": "https://open.spotify.com/artist/2Mt6pz45tFKZ7K5ahaaHVg"
-        }
-      ],
-      "duration_ms": 147501,
-      "name": "Unarrest Me",
-      "url": "https://open.spotify.com/track/5tFPrf2pg3ssnSuwMyua2Q"
     }
   ],
   "unique_name": "emo right now",

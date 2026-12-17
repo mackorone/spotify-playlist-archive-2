@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/43eWkIiNDbimyD35iong1G.md) - [plain]
 
 > The best wedding songs for your first dance, walking down the aisle &amp; reception party\. Romantic acoustic vibes, love classics &amp; sing\-along dance hits featuring Bruno Mars, Ed Sheeran, John Legend, and more\. Updated weekly for 2026/2027 weddings.
 
-[Topsify US](https://open.spotify.com/user/warnermusicus) - 207,226 likes - 151 songs - 9 hr 6 min
+[Topsify US](https://open.spotify.com/user/warnermusicus) - 207,226 likes - 150 songs - 9 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -158,6 +158,5 @@ pretty - [cumulative](/playlists/cumulative/43eWkIiNDbimyD35iong1G.md) - [plain]
 | 148 | [Spinning Around](https://open.spotify.com/track/2aC0wqs9bJne2CcueEvvdr) | [Kylie Minogue](https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA) | [Wedding Songs](https://open.spotify.com/album/55aDarji66T5sb3cWEpDWS) | 3:27 |
 | 149 | [Take On Me](https://open.spotify.com/track/1ZGKtkU4lTZLSaJtsjkQ9y) | [a\-ha](https://open.spotify.com/artist/2jzc5TC5TVFLXQlBNiIUzE) | [Viral Hits: Rewind](https://open.spotify.com/album/0In57J2lQkZVXSkFTmzuut) | 3:44 |
 | 150 | [Locked Out of Heaven](https://open.spotify.com/track/096akzdwi93mbRPxAQrgjF) | [Bruno Mars](https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C) | [Wedding Songs](https://open.spotify.com/album/55aDarji66T5sb3cWEpDWS) | 3:53 |
-| 151 | [You've Got The Love](https://open.spotify.com/track/6u9RqxALwkjJ1ukB1y8vuP) | [Florence + The Machine](https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG) | [Lungs \(Deluxe Edition\)](https://open.spotify.com/album/2FgknX5e7fJlriQtxvpLhZ) | 2:48 |
 
-Snapshot ID: `AAAEyMfXb3GAIxmv/xAy9R+n6fGwYjjX`
+Snapshot ID: `AAAEyc7zYTNMZ/SoEKCS9tnnarlmJ7IN`

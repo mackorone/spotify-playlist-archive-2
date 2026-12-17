@@ -4,7 +4,7 @@
 
 > may include sad indie rock songs.
 
-285 songs - 14 hr 59 min
+286 songs - 15 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -96,6 +96,7 @@
 | [get out](https://open.spotify.com/track/2bmYyUBGyxpnlXju3sBPys) | [Hysterla](https://open.spotify.com/artist/0G3bBeMDThPyX9dvj3Zy0X) | [There Is No Empty Space](https://open.spotify.com/album/5jvip1TnDykAUQy8ZYILGv) | 3:19 | 2023-04-11 | 2023-06-14 |
 | [Great Big Warm House](https://open.spotify.com/track/6fa26PelzveVeTbCM0YysH) | [filous](https://open.spotify.com/artist/2IjiuEObrCKyZvSb8xLxG9), [Golden Vessel](https://open.spotify.com/artist/6bJCrLZcvsBMzve04BmgwS) | [Great Big Warm House](https://open.spotify.com/album/4LVIvUvR4C6by4BpvurDTm) | 2:22 | 2023-06-30 | 2026-03-14 |
 | [Green](https://open.spotify.com/track/3FvATEo4dW73WFpm61cp5z) | [sundots](https://open.spotify.com/artist/0K7RoGabPQO08yJDhsvvL5) | [Green](https://open.spotify.com/album/70Z8jgEF6OctG5nojkCpVF) | 3:52 | 2023-06-30 |  |
+| [Half Life](https://open.spotify.com/track/3hLqXovZIiSNQG03g9SuVv) | [Allison Lorenzen](https://open.spotify.com/artist/7dxUhk4hThNRAyXJXdGK9T) | [Half Life](https://open.spotify.com/album/2KB09NSeTKLOZSK8GKYTcT) | 4:36 | 2026-12-16 |  |
 | [Harmonies with a Kitchen Fan](https://open.spotify.com/track/3TcHC070MvqUtqCwIak6Qp) | [rainy lips](https://open.spotify.com/artist/03QyVMRnSCQBCgEcItZLPr), [Claire Boyer](https://open.spotify.com/artist/6r6rfdIwKZOJBYaQHBs7yp) | [Harmonies with a Kitchen Fan](https://open.spotify.com/album/5Ipzb1m4GvsZF9H3vLEwnR) | 2:10 | 2024-05-17 |  |
 | [Hey Bunny](https://open.spotify.com/track/6dkPmbwmIHvDXVG67ADlOj) | [Baby Bugs](https://open.spotify.com/artist/3TBTcHpZ3aV1g8rk8i1zb5) | [Hey Bunny](https://open.spotify.com/album/4yIIE1mHGuQIA4kbTZo0H3) | 2:58 | 2023-03-06 | 2024-05-18 |
 | [Hickory](https://open.spotify.com/track/5CbNVlWdXkBCu4IiGGz44L) | [Olivia O.](https://open.spotify.com/artist/3iyac4PtyadMKV4uaTgKYE) | [Hickory](https://open.spotify.com/album/7ECrhykJzsa5Mi9HtQYlBk) | 5:05 | 2023-08-18 |  |

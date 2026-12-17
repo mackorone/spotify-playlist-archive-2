@@ -758,7 +758,7 @@
       ],
       "date_added": "2026-01-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 167832,
       "name": "All Good Things (Come To An End)",
       "url": "https://open.spotify.com/track/5I97xVqU6oRY3ErMUVz4qB"
@@ -8538,7 +8538,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 232835,
       "name": "Happiness Is So Sad",
       "url": "https://open.spotify.com/track/5Vz9XUiw2emOIRLobTMEkD"
@@ -11767,6 +11767,28 @@
     },
     {
       "album": {
+        "name": "left/right",
+        "url": "https://open.spotify.com/album/1k05g2mdEz0kqr7n0gSKD4"
+      },
+      "artists": [
+        {
+          "name": "LAVINIA",
+          "url": "https://open.spotify.com/artist/3VASiWHuSkZzujob6UXob6"
+        },
+        {
+          "name": "Ely Oaks",
+          "url": "https://open.spotify.com/artist/2MdFJmUQf3ckA99IhFF9my"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 115000,
+      "name": "left/right",
+      "url": "https://open.spotify.com/track/2RoT7cCsrJXD61qE5VWzLV"
+    },
+    {
+      "album": {
         "name": "Breathe",
         "url": "https://open.spotify.com/album/0S1SKVI7D7OKqSgTVFQeku"
       },
@@ -12454,7 +12476,7 @@
       ],
       "date_added": "2026-03-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 136666,
       "name": "Loco Loco",
       "url": "https://open.spotify.com/track/1mZnxNzp17JrPyzDzkoiiC"
@@ -15211,6 +15233,28 @@
     },
     {
       "album": {
+        "name": "Nur Dich",
+        "url": "https://open.spotify.com/album/15WqAJKzOnb5qo5VrK55Hg"
+      },
+      "artists": [
+        {
+          "name": "KOBOSIL",
+          "url": "https://open.spotify.com/artist/2ZvIFwl0BuQgHqWvDE80hC"
+        },
+        {
+          "name": "LoSin",
+          "url": "https://open.spotify.com/artist/2V2TjlO4cIpjrPqCHoKurj"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175500,
+      "name": "Nur Dich",
+      "url": "https://open.spotify.com/track/0HADhMmMkB2BMPV0K2Hazp"
+    },
+    {
+      "album": {
         "name": "Oblivion",
         "url": "https://open.spotify.com/album/1W4Ubpu9smoA6FK1AjM5Ui"
       },
@@ -15810,6 +15854,24 @@
       "duration_ms": 179400,
       "name": "Out Of Orbit",
       "url": "https://open.spotify.com/track/2bfkSuZk5XUmITzopKV0BU"
+    },
+    {
+      "album": {
+        "name": "OV3RDRIVE",
+        "url": "https://open.spotify.com/album/5ZiurMUuAb1lxufMIA6ANg"
+      },
+      "artists": [
+        {
+          "name": "ECZODIA",
+          "url": "https://open.spotify.com/artist/3EYdIeVPZ8IXT0Uiq7h0R2"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270000,
+      "name": "OV3RDRIVE",
+      "url": "https://open.spotify.com/track/2KUqEOifI26492P82vZkb3"
     },
     {
       "album": {
@@ -17404,7 +17466,7 @@
       ],
       "date_added": "2026-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 114103,
       "name": "Reasons",
       "url": "https://open.spotify.com/track/1nZz6nJgjcinLKZ40Ulrjj"
@@ -18954,6 +19016,32 @@
       "duration_ms": 123574,
       "name": "So verdammt kaputt",
       "url": "https://open.spotify.com/track/00gbdxkWIuXEBlGqXV5ouw"
+    },
+    {
+      "album": {
+        "name": "SOLITAIRE",
+        "url": "https://open.spotify.com/album/09yrgJhGBvAVdkblU1GuzJ"
+      },
+      "artists": [
+        {
+          "name": "Alan Walker",
+          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
+        },
+        {
+          "name": "Khalid",
+          "url": "https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny"
+        },
+        {
+          "name": "ERA",
+          "url": "https://open.spotify.com/artist/4D0CepDROoLM09ht1sM5cu"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209514,
+      "name": "SOLITAIRE",
+      "url": "https://open.spotify.com/track/6XZXo92Y3QWKjIESnOttel"
     },
     {
       "album": {

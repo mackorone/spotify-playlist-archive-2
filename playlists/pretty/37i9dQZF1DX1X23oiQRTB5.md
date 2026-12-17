@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1X23oiQRTB5.md) - [plain]
 
 > SCH au top de la première playlist de rap français.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,417,657 likes - 40 songs - 1 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,417,396 likes - 40 songs - 1 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1X23oiQRTB5.md) - [plain]
 | 39 | [Dégun](https://open.spotify.com/track/42KE76b1zWzeyFYYz6xKTF) | [Lagui](https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4) | [Dégun](https://open.spotify.com/album/41PYeXwfA8Tenh0HajTLud) | 2:58 |
 | 40 | [Poulet Roti](https://open.spotify.com/track/2sfibS4Ny890PpiP0XqiKs) | [RK](https://open.spotify.com/artist/2s7fZ34RK8RUJQ2ewsh6I5), [Konieur](https://open.spotify.com/artist/3OFleM2K9wTLzf0wry6He3) | [Poulet Roti](https://open.spotify.com/album/0iMSWgjGwMktiWhHHeWzDw) | 2:58 |
 
-Snapshot ID: `AAAAAHQH7qZ0ZtbLaeymrzuAaYG1ZUcm`
+Snapshot ID: `AAAAAOTEt+OtVyfm5teEQO48xjdSAAgd`

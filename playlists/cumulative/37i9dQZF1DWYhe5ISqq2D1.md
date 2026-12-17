@@ -4,7 +4,7 @@
 
 > 日本のシンガーソングライターを特集。Featuring Japanese Singer\-Songwriters\. Cover: OSHIKIKEIGO
 
-1,871 songs - 4 day 21 hr 6 min
+1,872 songs - 4 day 21 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -512,7 +512,7 @@
 | [MOVE MOVE](https://open.spotify.com/track/2XFGQmZxs3nFoTvYOhufgO) | [a子](https://open.spotify.com/artist/4ckGkK52pqm5j41Voz7lg4) | [MOVE MOVE](https://open.spotify.com/album/2y2XVJGL0hihtyKQJLq1UR) | 3:36 | 2025-07-08 | 2025-07-23 |
 | [Ms.Sunshine](https://open.spotify.com/track/3PL0wgqzHGC88KAxQSysXC) | [kiki vivi lily](https://open.spotify.com/artist/5D21ZneiMBeuS22kVg2sxE), [Sweet William](https://open.spotify.com/artist/43eSnxk6MsmXsLOlbYo8VQ) | [Ms.Sunshine](https://open.spotify.com/album/7j1l29Ti2xp76Dj0Q5XlLm) | 4:11 | 2025-07-22 | 2025-09-03 |
 | [MUJO](https://open.spotify.com/track/2K1VBJVc8Y2N8L4GttF1ja) | [Kazuya Yoshii](https://open.spotify.com/artist/4tgnOBWTNWUtp3uhUiLCkj) | [イキモノエネジー](https://open.spotify.com/album/2sYYEPrUuOboBPY07RAG27) | 4:09 | 2026-10-20 | 2026-10-22 |
-| [MUJO](https://open.spotify.com/track/6yXfrAofIwIYl3vdl6rN8W) | [Kazuya Yoshii](https://open.spotify.com/artist/4tgnOBWTNWUtp3uhUiLCkj) | [MUJO](https://open.spotify.com/album/7Ju5q0g98VDLgoaNXhMvML) | 4:09 | 2026-10-21 |  |
+| [MUJO](https://open.spotify.com/track/6yXfrAofIwIYl3vdl6rN8W) | [Kazuya Yoshii](https://open.spotify.com/artist/4tgnOBWTNWUtp3uhUiLCkj) | [MUJO](https://open.spotify.com/album/7Ju5q0g98VDLgoaNXhMvML) | 4:09 | 2026-10-21 | 2026-12-17 |
 | [MUSCLE](https://open.spotify.com/track/21SbN2vk35fWGJg4c1NNXH) | [ん・フェニ](https://open.spotify.com/artist/0EQ1hpoirQ1oH1wFvQb8x0) | [MUSCLE](https://open.spotify.com/album/5NCs8vIvupas8amL97FUZm) | 3:28 | 2026-08-25 | 2026-09-02 |
 | [Muse](https://open.spotify.com/track/3kxWlWgC3xOyJo7udidnLS) | [Broken Kangaroo](https://open.spotify.com/artist/2x88RJdG7aCmPZQAzlGUeo) | [Muse](https://open.spotify.com/album/5tfZXsANtBfqdHcbtESQsX) | 4:16 | 2024-07-09 | 2024-07-17 |
 | [MY DESIGN](https://open.spotify.com/track/6Sr4WaWGF0SLgFbc9mA6M7) | [.ENDRECHERI.](https://open.spotify.com/artist/2Xe4i1wmyan14oNqhrTS78) | [new chapter purple](https://open.spotify.com/album/1mBVZIBAokxwuYmqnVrcOL) | 3:22 | 2026-08-11 | 2026-08-19 |
@@ -866,7 +866,7 @@
 | [Yamamba Mambo](https://open.spotify.com/track/2P0BVinCbzbms7RTrXycvS) | [Yuta Orisaka](https://open.spotify.com/artist/27ZpqmpHDgVgmAcBULfzTH) | [Yamamba Mambo](https://open.spotify.com/album/7eKhFdL07gefRkZLPAAp9v) | 4:39 | 2025-06-03 | 2025-06-11 |
 | [YETI](https://open.spotify.com/track/4TFJVIYjTBFAkQKMsPAEUi) | [中野ミホ](https://open.spotify.com/artist/1VGKPNzzfAx82OG0sWXtLS) | [YETI](https://open.spotify.com/album/3AYPP1RzPIXUuOG0EN6fAt) | 4:33 | 2024-07-09 | 2024-07-17 |
 | [Yoake](https://open.spotify.com/track/2Jzph4eqOjYGycBWklRYWZ) | [ermhoi](https://open.spotify.com/artist/3kabIShRaQYKg8afAZ1kIc), [HIMI](https://open.spotify.com/artist/4EJMnz9nmmkBVlZcQjauTy) | [Yoake](https://open.spotify.com/album/5TDv5ADdQQhVL29gQDRg93) | 4:41 | 2026-02-24 | 2026-03-18 |
-| [yokaze](https://open.spotify.com/track/2AvVVhk0dp4806AkLqsdvJ) | [tonun](https://open.spotify.com/artist/4eF1tYcUa9voNDX7xVTrZG) | [yokaze](https://open.spotify.com/album/5gNiDwrNpfkG46vInJ0jjR) | 3:03 | 2026-11-17 |  |
+| [yokaze](https://open.spotify.com/track/2AvVVhk0dp4806AkLqsdvJ) | [tonun](https://open.spotify.com/artist/4eF1tYcUa9voNDX7xVTrZG) | [yokaze](https://open.spotify.com/album/5gNiDwrNpfkG46vInJ0jjR) | 3:03 | 2026-11-17 | 2026-12-17 |
 | [Yomigaeri \- with 槇原敬之 & 絢香](https://open.spotify.com/track/4TZXfiwGLqW6UMPwda1uAD) | [VK Blanka](https://open.spotify.com/artist/0PYPjvZaOa7bsCq26JOX8d), [Noriyuki Makihara](https://open.spotify.com/artist/3vVDusnDA0LcPH3NvZpoyM), [ayaka](https://open.spotify.com/artist/22FsmLO3ZyvgWBy5QbfcQi) | [Knightclub](https://open.spotify.com/album/5ybZQ4G0UTWCYkFJOM1Ozw) | 3:13 | 2024-08-27 | 2024-09-11 |
 | [YOROSHIKU!!!](https://open.spotify.com/track/1KKEV2FQlfiU7wjKwtbCRp) | [jo0ji](https://open.spotify.com/artist/5Wfhi0FggHCfOSa3ux39fk) | [I\-BULL](https://open.spotify.com/album/0v4nc64jQYVwNexCyLTqhi) | 2:56 | 2026-09-01 | 2026-11-25 |
 | [Yoru ni Sugatte](https://open.spotify.com/track/4g9sdO5Gst3mwW70UV1C36) | [マコトコンドウ](https://open.spotify.com/artist/5LGNw6Zr6yaFM9px1QiTwc) | [Yoru ni Sugatte](https://open.spotify.com/album/1UGtM5acyccUmrgr0uLceN) | 3:16 | 2025-02-25 | 2025-03-05 |
@@ -995,7 +995,7 @@
 | [だいすき remix 2026](https://open.spotify.com/track/5Su1enb2RY8u6MXigP5mbQ) | [Yasuyuki Okamura](https://open.spotify.com/artist/6ZaIdsp9xfWC1QJlxR1TBL) | [瞬発的に恋しよう](https://open.spotify.com/album/2EXnrIEvdWP7W6RsFs35Va) | 3:56 | 2026-05-26 | 2026-07-22 |
 | [だぅと](https://open.spotify.com/track/6t8gY5UnbyQ8d8Reh8M8SI) | [Naoto Inti Raymi](https://open.spotify.com/artist/77SZmOd2zA3L3n9x697iWb) | [だぅと](https://open.spotify.com/album/5n1nO5R6Hr3JjfKWVuFsk2) | 2:23 | 2025-07-15 | 2025-09-03 |
 | [だけ](https://open.spotify.com/track/21SLsjKBgjLTZn8o5svyLE) | [マコトコンドウ](https://open.spotify.com/artist/5LGNw6Zr6yaFM9px1QiTwc) | [432](https://open.spotify.com/album/7sNNWjEeyJkfuK0Y7pa4qR) | 3:20 | 2024-07-30 | 2024-08-07 |
-| [だってさ](https://open.spotify.com/track/28zAuYW0pg0U6OrxGftQMj) | [syudou](https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa) | [だってさ](https://open.spotify.com/album/4waTxBv2CkZwFqSIkMS8o8) | 3:13 | 2026-11-03 |  |
+| [だってさ](https://open.spotify.com/track/28zAuYW0pg0U6OrxGftQMj) | [syudou](https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa) | [だってさ](https://open.spotify.com/album/4waTxBv2CkZwFqSIkMS8o8) | 3:13 | 2026-11-03 | 2026-12-17 |
 | [ちょうどいい \(feels just right\)](https://open.spotify.com/track/2oTAoZQX2fpb5lPBseqI9r) | [7co](https://open.spotify.com/artist/6NufSYYINeynKg28cGEB2p), [王ADEN](https://open.spotify.com/artist/4ecBfM4xa6ZLDr7P8lsyTV) | [ちょうどいい \(feels just right\)](https://open.spotify.com/album/597UQi8HEN44PpKpVS2Buv) | 3:47 | 2025-11-04 | 2026-02-12 |
 | [ちょっとそこまで](https://open.spotify.com/track/6mmafpdQDT48UlzFCWTLcT) | [まおた](https://open.spotify.com/artist/6IhcIUsBfU3iBMB87ShNTT) | [ちょっとそこまで](https://open.spotify.com/album/452ia8jzE3MZxYuETYXdrZ) | 4:15 | 2026-06-09 | 2026-06-17 |
 | [つくし](https://open.spotify.com/track/3fLHgcamKWZUG8qv6HrhoW) | [にしな](https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70) | [つくし](https://open.spotify.com/album/7C9g2DBFNVJ2drlDCzquCI) | 4:27 | 2025-02-04 | 2025-06-12 |
@@ -1236,7 +1236,7 @@
 | [バグダッドカフェで待ち合わせ](https://open.spotify.com/track/2Oq6qQrmAynTHYaB1G5ksC) | [Keiichi Sokabe](https://open.spotify.com/artist/5L2Y03AcUOXCgvRMTy2Gwq) | [バグダッドカフェで待ち合わせ](https://open.spotify.com/album/654Da6LeEDdhYPgnryAiEt) | 4:16 | 2025-02-18 | 2025-02-26 |
 | [バケモノ](https://open.spotify.com/track/52EsnKcbjM1KTV8GPym53i) | [のへる](https://open.spotify.com/artist/7z0pq7J460PuilxvczP4gg) | [バケモノ](https://open.spotify.com/album/27vIdwBhT4bc2TSlOvQzBK) | 3:18 | 2025-04-08 | 2025-04-16 |
 | [バブル \- Bubble](https://open.spotify.com/track/0czwFOJ6lZAcV0FgZOyKpa) | [tuki.](https://open.spotify.com/artist/1Y5vJqABeI6QI6R95EDV6o) | [バブル \- Bubble](https://open.spotify.com/album/6ndrC8VMLmXj8W5ORtUO1B) | 3:18 | 2026-08-25 |  |
-| [バロン](https://open.spotify.com/track/6lSFbukSZrPoRvUbsGmgGn) | [syudou](https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa) | [UKA](https://open.spotify.com/album/3Ny0YtVTGx1Ll2jmvYeHYI) | 2:55 | 2026-11-03 | 2026-12-15 |
+| [バロン](https://open.spotify.com/track/6lSFbukSZrPoRvUbsGmgGn) | [syudou](https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa) | [UKA](https://open.spotify.com/album/3Ny0YtVTGx1Ll2jmvYeHYI) | 2:55 | 2026-11-03 |  |
 | [バーゲンセール](https://open.spotify.com/track/1s2zRN7iZsHAfAFVAp3yt5) | [音田 雅則](https://open.spotify.com/artist/7KSbqXHO0xzNQhzaIWILIo) | [バーゲンセール](https://open.spotify.com/album/095tdiHOZ8p8icawhCWW55) | 2:25 | 2024-07-02 | 2024-12-18 |
 | [バースデー](https://open.spotify.com/track/0hWDOEdBKn5AegGVruHUc0) | [柚凪。](https://open.spotify.com/artist/4ko7VgzAJUqs6zrTNAUGYk) | [バースデー](https://open.spotify.com/album/5PazxviRqQwIXjOcnlUh6A) | 3:11 | 2026-08-25 | 2026-09-09 |
 | [パズル](https://open.spotify.com/track/2vdoeTuRLpYeyo3JZC9yzR) | [Lilas](https://open.spotify.com/artist/1qM11R4ylJyQiPJ0DffE9z) | [パズル](https://open.spotify.com/album/374nxZf7LeBYBvUVKx4fMt) | 3:16 | 2026-01-20 | 2026-06-24 |
@@ -1313,7 +1313,7 @@
 | [ラストティーン](https://open.spotify.com/track/16LZJJN61lQjFxtvNzhU9d) | [『ユイカ』](https://open.spotify.com/artist/2EqaSEa0WkE59Aca9iXSYj) | [ラストティーン](https://open.spotify.com/album/4dqUl348QY8vyDhornJnAK) | 3:38 | 2025-01-07 | 2025-12-03 |
 | [ラストナイトは踊らせて](https://open.spotify.com/track/6Q2Tx1jGsBWaqsFZCMBXeI) | [℃\-want you!](https://open.spotify.com/artist/1oePCCijpoxaCwJSzNahwa) | [ラストナイトは踊らせて](https://open.spotify.com/album/1BX9qY8Cj9IY1up5QoRbNL) | 3:38 | 2025-09-23 | 2025-10-01 |
 | [ラストルック](https://open.spotify.com/track/2L4YerbAdOwJCaFrZ88UFT) | [須田景凪](https://open.spotify.com/artist/5dWE3G7COO82G6vRy2Hpum) | [ラストルック](https://open.spotify.com/album/2B6eAg7z7p2jOx6EFUhnQS) | 3:07 | 2025-07-15 | 2025-10-22 |
-| [ラッキー](https://open.spotify.com/track/2nqgcGVlHKjCgVf7s2AD1d) | [Furui Riho](https://open.spotify.com/artist/6OgsusVzVrkzCvbXpv6GWh) | [ラッキー](https://open.spotify.com/album/6hpC9SlFsWO5j7n9K4krRY) | 3:30 | 2026-07-08 | 2026-12-15 |
+| [ラッキー](https://open.spotify.com/track/2nqgcGVlHKjCgVf7s2AD1d) | [Furui Riho](https://open.spotify.com/artist/6OgsusVzVrkzCvbXpv6GWh) | [ラッキー](https://open.spotify.com/album/6hpC9SlFsWO5j7n9K4krRY) | 3:30 | 2026-07-08 |  |
 | [ラッキーカラー](https://open.spotify.com/track/5Fzv7ho7XOwvvEOvxFnnTp) | [Aimyon](https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6) | [ラッキーカラー](https://open.spotify.com/album/6LYuCN75nHet5fz8Cvzs8H) | 3:38 | 2024-07-09 | 2024-12-25 |
 | [ラブとピース](https://open.spotify.com/track/7McrUOr41CllamAuxWUsbt) | [HIRAIDAI](https://open.spotify.com/artist/7JthQ6zwNzfxRfIEjp6wUs) | [ラブとピース](https://open.spotify.com/album/26pxQ6Y4m84hbPRKNsYgGo) | 3:27 | 2025-06-17 | 2025-07-30 |
 | [ラブにダイブ](https://open.spotify.com/track/7EnfUONqAHWRCyNRdoEBYC) | [ano](https://open.spotify.com/artist/7Il739Q5W4yJUYC3hfnX6z) | [ラブにダイブ](https://open.spotify.com/album/6u3XxHQ0VHR56gggWZ7BCW) | 3:51 | 2026-09-08 | 2026-11-04 |
@@ -1431,6 +1431,7 @@
 | [叫ぼう](https://open.spotify.com/track/07k4QmppKWu2hqMufPkIbH) | [Keach Arimoto](https://open.spotify.com/artist/2cwNtDJKPSK4Q3nP2Q6Tjo) | [叫ぼう／必然](https://open.spotify.com/album/6BwipEeQgqd7QDkYpqKZRM) | 4:20 | 2024-10-08 | 2024-11-06 |
 | [右目に稲妻](https://open.spotify.com/track/5lafnugWrfK5XuP9AYYZ3p) | [Arata Manako](https://open.spotify.com/artist/5LwF68vjoBv2DWlUZNGa0G) | [良くなった動物](https://open.spotify.com/album/1fvgKlQKtpUOtL07PQKqNX) | 3:47 | 2026-06-16 | 2026-06-24 |
 | [名残花](https://open.spotify.com/track/6lErKN4EysaPnOHi2tIEz3) | [HIRAIDAI](https://open.spotify.com/artist/7JthQ6zwNzfxRfIEjp6wUs) | [名残花](https://open.spotify.com/album/0PjZtQv4wuulggoIDxPwQt) | 3:14 | 2026-08-04 |  |
+| [君が笑うまで](https://open.spotify.com/track/1gihIOZOPx8m4QZXi933Zl) | [SUDA MASAKI](https://open.spotify.com/artist/6n4SsAp5VjvIBg3s9QCcPX) | [君が笑うまで](https://open.spotify.com/album/2T5NVuADz9G0CTD2KsyKYw) | 3:42 | 2026-12-15 |  |
 | [君と生きて君と死にたい！](https://open.spotify.com/track/76m7HVNSn9boYZqzfdMuXq) | [Tatsuya Kitani](https://open.spotify.com/artist/7mvhRvEAHiCTQHUnH7fgnv) | [PURE](https://open.spotify.com/album/5R0dCdjb1aDADy623EOLpg) | 3:29 | 2026-11-03 |  |
 | [君のこと好き](https://open.spotify.com/track/2fI7cBYrV7JHJe7uKCvpVO) | [Daisuke Kawaguchi](https://open.spotify.com/artist/0VH9h3rIcos3V0UVQRpTN2) | [Elsewhere](https://open.spotify.com/album/7k3076ZIvQfc8bvAqzDvtL) | 3:05 | 2026-09-01 | 2026-09-09 |
 | [君のヒーロー](https://open.spotify.com/track/27bqdCSVJk7TrXJZvr6CN2) | [Toaka](https://open.spotify.com/artist/0xFsJRSOYJmmuozISzreTR) | [君のヒーロー](https://open.spotify.com/album/6r2CYwG0Na2anxJmUmP9Wh) | 3:32 | 2024-12-03 | 2025-01-22 |

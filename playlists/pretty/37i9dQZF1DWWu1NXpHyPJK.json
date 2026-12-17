@@ -1,12 +1,12 @@
 {
   "description": "Allerbeste songs van de 90's! Cover: No Doubt",
-  "num_followers": 90049,
+  "num_followers": 90053,
   "original_name": "90's Allerbeste",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFZZHqZB7CCSuXUHLyeG4fdQlqTX",
+  "snapshot_id": "AAAAAMUFeWMahF4lgXYpMflbmLtAvOKt",
   "tracks": [
     {
       "added_at": "2024-12-31 20:44:36",
@@ -27,22 +27,6 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
-        "name": "Mama Said",
-        "url": "https://open.spotify.com/album/7A3LlV59lh4KljWa7I6Tks"
-      },
-      "artists": [
-        {
-          "name": "Lenny Kravitz",
-          "url": "https://open.spotify.com/artist/5gznATMVO85ZcLTkE9ULU7"
-        }
-      ],
-      "duration_ms": 242640,
-      "name": "It Ain't Over 'Til It's Over",
-      "url": "https://open.spotify.com/track/6VnpKLtfNH4Dk09YSGPSyR"
-    },
-    {
-      "added_at": "2024-12-31 20:44:36",
-      "album": {
         "name": "Believe",
         "url": "https://open.spotify.com/album/0jZfbz0dNfDjPSg0hYJNth"
       },
@@ -55,6 +39,22 @@
       "duration_ms": 239026,
       "name": "Believe",
       "url": "https://open.spotify.com/track/2goLsvvODILDzeeiT4dAoR"
+    },
+    {
+      "added_at": "2024-12-31 20:44:36",
+      "album": {
+        "name": "Mama Said",
+        "url": "https://open.spotify.com/album/7A3LlV59lh4KljWa7I6Tks"
+      },
+      "artists": [
+        {
+          "name": "Lenny Kravitz",
+          "url": "https://open.spotify.com/artist/5gznATMVO85ZcLTkE9ULU7"
+        }
+      ],
+      "duration_ms": 242640,
+      "name": "It Ain't Over 'Til It's Over",
+      "url": "https://open.spotify.com/track/6VnpKLtfNH4Dk09YSGPSyR"
     },
     {
       "added_at": "2024-12-31 20:44:36",
@@ -299,22 +299,6 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
-        "name": "Home",
-        "url": "https://open.spotify.com/album/6errc1YD0IKeT3sudfomvO"
-      },
-      "artists": [
-        {
-          "name": "Deep Blue Something",
-          "url": "https://open.spotify.com/artist/5N5RfI8FFXk4WQ8kkjE407"
-        }
-      ],
-      "duration_ms": 257373,
-      "name": "Breakfast At Tiffany's",
-      "url": "https://open.spotify.com/track/1uzWOoJdADfstQuFtQFTUn"
-    },
-    {
-      "added_at": "2024-12-31 20:44:36",
-      "album": {
         "name": "Mr. Vain",
         "url": "https://open.spotify.com/album/0eVj6uUqoagjDPSOmz2rRj"
       },
@@ -327,6 +311,22 @@
       "duration_ms": 257466,
       "name": "Mr. Vain - Original Radio Edit",
       "url": "https://open.spotify.com/track/4ih3dyFZoeTdaeJW9mPbOI"
+    },
+    {
+      "added_at": "2024-12-31 20:44:36",
+      "album": {
+        "name": "Home",
+        "url": "https://open.spotify.com/album/6errc1YD0IKeT3sudfomvO"
+      },
+      "artists": [
+        {
+          "name": "Deep Blue Something",
+          "url": "https://open.spotify.com/artist/5N5RfI8FFXk4WQ8kkjE407"
+        }
+      ],
+      "duration_ms": 257373,
+      "name": "Breakfast At Tiffany's",
+      "url": "https://open.spotify.com/track/1uzWOoJdADfstQuFtQFTUn"
     },
     {
       "added_at": "2024-12-31 20:44:36",
@@ -427,6 +427,22 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
+        "name": "...But Seriously (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2sS9l8uc3d3UsK9unJyrD8"
+      },
+      "artists": [
+        {
+          "name": "Phil Collins",
+          "url": "https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp"
+        }
+      ],
+      "duration_ms": 291586,
+      "name": "Something Happened on the Way to Heaven - 2016 Remaster",
+      "url": "https://open.spotify.com/track/4ziqqoW1o3P5EhNqK6CPb1"
+    },
+    {
+      "added_at": "2024-12-31 20:44:36",
+      "album": {
         "name": "Blue Lines (2012 Mix/Master)",
         "url": "https://open.spotify.com/album/5mAPk4qeNqVLtNydaWbWlf"
       },
@@ -443,22 +459,6 @@
       "duration_ms": 308426,
       "name": "Unfinished Sympathy - 2012 Mix/Master",
       "url": "https://open.spotify.com/track/0j5FJJOmmnXPd0XajFWkMF"
-    },
-    {
-      "added_at": "2024-12-31 20:44:36",
-      "album": {
-        "name": "...But Seriously (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2sS9l8uc3d3UsK9unJyrD8"
-      },
-      "artists": [
-        {
-          "name": "Phil Collins",
-          "url": "https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp"
-        }
-      ],
-      "duration_ms": 291586,
-      "name": "Something Happened on the Way to Heaven - 2016 Remaster",
-      "url": "https://open.spotify.com/track/4ziqqoW1o3P5EhNqK6CPb1"
     },
     {
       "added_at": "2024-12-31 20:44:36",
@@ -743,6 +743,22 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
+        "name": "Almost Heaven",
+        "url": "https://open.spotify.com/album/15g36gwo1i1sQOheZG7GHh"
+      },
+      "artists": [
+        {
+          "name": "The Kelly Family",
+          "url": "https://open.spotify.com/artist/5KU4DdFlZy6aiI5u6nhywP"
+        }
+      ],
+      "duration_ms": 191586,
+      "name": "Fell In Love With An Alien",
+      "url": "https://open.spotify.com/track/7ByhqIL2dqk4W0jPTkWc9A"
+    },
+    {
+      "added_at": "2024-12-31 20:44:36",
+      "album": {
         "name": "Eros",
         "url": "https://open.spotify.com/album/5MDsDepmrXoKkYwY8ZyS3r"
       },
@@ -759,22 +775,6 @@
       "duration_ms": 291133,
       "name": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
       "url": "https://open.spotify.com/track/63RAhyfI3l2612x8q53BOh"
-    },
-    {
-      "added_at": "2024-12-31 20:44:36",
-      "album": {
-        "name": "Almost Heaven",
-        "url": "https://open.spotify.com/album/15g36gwo1i1sQOheZG7GHh"
-      },
-      "artists": [
-        {
-          "name": "The Kelly Family",
-          "url": "https://open.spotify.com/artist/5KU4DdFlZy6aiI5u6nhywP"
-        }
-      ],
-      "duration_ms": 191586,
-      "name": "Fell In Love With An Alien",
-      "url": "https://open.spotify.com/track/7ByhqIL2dqk4W0jPTkWc9A"
     },
     {
       "added_at": "2024-12-31 20:44:36",
@@ -1019,22 +1019,6 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
-        "name": "Ultimate Collection: Maria McKee",
-        "url": "https://open.spotify.com/album/5x7nIDj7mL0iyWuDOsZBye"
-      },
-      "artists": [
-        {
-          "name": "Maria McKee",
-          "url": "https://open.spotify.com/artist/30GIF9g2UJ1ifn45kSMTFf"
-        }
-      ],
-      "duration_ms": 224706,
-      "name": "Show Me Heaven - From \"Days Of Thunder\"",
-      "url": "https://open.spotify.com/track/7vOhmiURT3Bv8iFeNxw7Oh"
-    },
-    {
-      "added_at": "2024-12-31 20:44:36",
-      "album": {
         "name": "Het Beste Van",
         "url": "https://open.spotify.com/album/0OBrc6S3HOR26jYN2CqUcc"
       },
@@ -1047,6 +1031,22 @@
       "duration_ms": 211266,
       "name": "Als Ze Er Niet Is",
       "url": "https://open.spotify.com/track/1IQLFJXaUNVkFI4QzMmrxe"
+    },
+    {
+      "added_at": "2024-12-31 20:44:36",
+      "album": {
+        "name": "Ultimate Collection: Maria McKee",
+        "url": "https://open.spotify.com/album/5x7nIDj7mL0iyWuDOsZBye"
+      },
+      "artists": [
+        {
+          "name": "Maria McKee",
+          "url": "https://open.spotify.com/artist/30GIF9g2UJ1ifn45kSMTFf"
+        }
+      ],
+      "duration_ms": 224706,
+      "name": "Show Me Heaven - From \"Days Of Thunder\"",
+      "url": "https://open.spotify.com/track/7vOhmiURT3Bv8iFeNxw7Oh"
     },
     {
       "added_at": "2024-12-31 20:44:36",
@@ -1379,22 +1379,6 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
-        "name": "Tragic Kingdom",
-        "url": "https://open.spotify.com/album/22MtHr01EzeL6jmc5uwpHC"
-      },
-      "artists": [
-        {
-          "name": "No Doubt",
-          "url": "https://open.spotify.com/artist/0cQbJU1aAzvbEmTuljWLlF"
-        }
-      ],
-      "duration_ms": 263000,
-      "name": "Don't Speak",
-      "url": "https://open.spotify.com/track/7H8zey5My6uNdD2TxeCb9F"
-    },
-    {
-      "added_at": "2024-12-31 20:44:36",
-      "album": {
         "name": "SNAP! The Power Greatest Hits",
         "url": "https://open.spotify.com/album/3SxQyJ7t7NVkUrJYh0TZqi"
       },
@@ -1407,6 +1391,22 @@
       "duration_ms": 225866,
       "name": "Rhythm Is A Dancer - 7\" Edit",
       "url": "https://open.spotify.com/track/5iEDwEp82uLN3X6llJdqen"
+    },
+    {
+      "added_at": "2024-12-31 20:44:36",
+      "album": {
+        "name": "Tragic Kingdom",
+        "url": "https://open.spotify.com/album/22MtHr01EzeL6jmc5uwpHC"
+      },
+      "artists": [
+        {
+          "name": "No Doubt",
+          "url": "https://open.spotify.com/artist/0cQbJU1aAzvbEmTuljWLlF"
+        }
+      ],
+      "duration_ms": 263000,
+      "name": "Don't Speak",
+      "url": "https://open.spotify.com/track/7H8zey5My6uNdD2TxeCb9F"
     },
     {
       "added_at": "2024-12-31 20:44:36",
@@ -1619,34 +1619,34 @@
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
-        "name": "Love Shine a Light (15th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/29gNuIQQWjYgtsDOeoYkTk"
+        "name": "Would I Lie To You",
+        "url": "https://open.spotify.com/album/0LnItV3dnYTejvxvJsW20n"
       },
       "artists": [
         {
-          "name": "Katrina & The Waves",
-          "url": "https://open.spotify.com/artist/2TzHIUhVpeeDxyJPpQfnV3"
+          "name": "Charles & Eddie",
+          "url": "https://open.spotify.com/artist/5rIhaCHkbFVvLJpKHWwOJD"
         }
       ],
-      "duration_ms": 187947,
-      "name": "Love Shine a Light",
-      "url": "https://open.spotify.com/track/0WdBh2BQOq9U7PMk6sWzMz"
+      "duration_ms": 204586,
+      "name": "Would I Lie To You?",
+      "url": "https://open.spotify.com/track/1A3iXoekVzV95cq89XiiuX"
     },
     {
       "added_at": "2024-12-31 20:44:36",
       "album": {
-        "name": "The New Best Of (All Hits & Remixes) 2016",
-        "url": "https://open.spotify.com/album/39gSR80KryAcX955TARfGg"
+        "name": "Stoosh",
+        "url": "https://open.spotify.com/album/2tpuwkJIorBM1pScIxGQfs"
       },
       "artists": [
         {
-          "name": "Backstreet Boys",
-          "url": "https://open.spotify.com/artist/5rSXSAkZ67PYJSvpUpkOr7"
+          "name": "Skunk Anansie",
+          "url": "https://open.spotify.com/artist/5HlXA01kcjssYDT7EoqUJF"
         }
       ],
-      "duration_ms": 233106,
-      "name": "Quit Playing Games (With My Heart)",
-      "url": "https://open.spotify.com/track/10TwZnDyL3tfpwBV85Wevs"
+      "duration_ms": 207360,
+      "name": "Hedonism (Just Because You Feel Good)",
+      "url": "https://open.spotify.com/track/625QR3rZtbYlpKm2JisGab"
     }
   ],
   "unique_name": "90's Allerbeste",

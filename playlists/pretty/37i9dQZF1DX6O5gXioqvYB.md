@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6O5gXioqvYB.md) - [plain]
 
 > tutte le migliori novità indie 🇮🇹 okgiorgio & PARISI in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 35,977 likes - 99 songs - 5 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,978 likes - 99 songs - 5 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6O5gXioqvYB.md) - [plain]
 | 98 | [ARRIVEDERCI IN LOOP](https://open.spotify.com/track/5RmogtY0wHc9jDcGSq0dQz) | [SPX](https://open.spotify.com/artist/2y7uWLFkNsp7cXp2lWq6RC), [43.Nove](https://open.spotify.com/artist/356cdFod8ZWqU9dhTNbnFW) | [SPX](https://open.spotify.com/album/6WvWpqda96JAho3X0AUv8f) | 2:41 |
 | 99 | [INNAMORATI AL PIANO BAR](https://open.spotify.com/track/4vBiaQ93Oegn46jiDhQ1KB) | [Napoleone](https://open.spotify.com/artist/4nQ1upAEMpLOBRRajwOoaG), [Amelie](https://open.spotify.com/artist/4ZrD9k2OfF3CyKZMoctm7t) | [INNAMORATI AL PIANO BAR](https://open.spotify.com/album/3AROVh7fhSONA4cTkybyIS) | 2:57 |
 
-Snapshot ID: `AAAAAA3t7aUtVd52WvGTqyB7RsDFhhiY`
+Snapshot ID: `AAAAAGTjiYgpslkjcz6WVa7qRq5hZArN`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXciq74vrQmM8.md) - [plain]
 
 > welcome to our universe ft\. yeule
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,091,282 likes - 80 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,091,265 likes - 80 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXciq74vrQmM8.md) - [plain]
 | 79 | [RUIN](https://open.spotify.com/track/2st4vlXAwO2CkbselM90Hw) | [HEALTH](https://open.spotify.com/artist/6FfjnGXMhxSsJTuGLWBDth) | [ADDENDUM](https://open.spotify.com/album/1UaramdOq4gCYt4PW3mQgB) | 3:23 |
 | 80 | [Drag Path](https://open.spotify.com/track/0TlcczkVTGpinpkGJpT81L) | [Twenty One Pilots](https://open.spotify.com/artist/3YQKmKGau1PzlVlkL1iodx) | [Drag Path](https://open.spotify.com/album/27KwvdCscr3IQtSbnyAZpo) | 3:44 |
 
-Snapshot ID: `AAAAAGOnQ/+mki5AkjMiCUhDm6fisNQA`
+Snapshot ID: `AAAAAI1ODR6QPZeLVQ/mVV1tnHbKAoP1`

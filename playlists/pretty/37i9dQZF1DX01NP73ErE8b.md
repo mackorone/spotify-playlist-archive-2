@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX01NP73ErE8b.md) - [plain]
 
 > le canzoni di cui siamo ossessionati 💛 Gazzelle in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 644,546 likes - 80 songs - 4 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 644,529 likes - 80 songs - 4 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX01NP73ErE8b.md) - [plain]
 | 79 | [DEDICA](https://open.spotify.com/track/5ETMm9vLDEK6rvuSH6OUK0) | [Ernia](https://open.spotify.com/artist/3fhMfkPPzksWuw0hEm4ldm) | [PER SOLDI E PER AMORE](https://open.spotify.com/album/1JEkXSngDEfx9tLPCOjPgd) | 3:30 |
 | 80 | [portami a ballare in primavera](https://open.spotify.com/track/39J4IyWQJWcBPU6tMnlD07) | [faccianuvola](https://open.spotify.com/artist/5KVUHVqS6B5MZKXf5PXDg1) | [il dolce ricordo della nostra disperata gioventù](https://open.spotify.com/album/1nUcm1FiMWkZ2u2xT3FvoD) | 3:50 |
 
-Snapshot ID: `AAAAAIq0Ejg+u7dmLALAZSPdEYarHlB/`
+Snapshot ID: `AAAAAIL7/bxmaKy2UEKAPKi4hwxrH/H/`

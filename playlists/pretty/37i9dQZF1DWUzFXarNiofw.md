@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 
 > The newest r&b drops, every week\. Cover: Tone Stith
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,120,916 likes - 249 songs - 13 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,120,902 likes - 249 songs - 13 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -258,4 +258,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 | 248 | [Star \- Remix](https://open.spotify.com/track/0HNzOFkUksahKE5MBQplDG) | [Children of Zeus](https://open.spotify.com/artist/2UZjIISzcezFJLo0ngik2Z) | [Star \(Remix\)](https://open.spotify.com/album/2QTxYcicU7Sk3QOC2jZSAk) | 3:23 |
 | 249 | [Risky Text](https://open.spotify.com/track/5qEr0J4BYD18H2HZue5ckC) | [ASTN](https://open.spotify.com/artist/7zkwepHPyac6tCYl0fL0co) | [Risky Text](https://open.spotify.com/album/7qua5D2PBqKRraedbbS8Xc) | 3:11 |
 
-Snapshot ID: `AAAAAAw2kS0CPdw1fdmIANVju/woM0Eb`
+Snapshot ID: `AAAAAC9R2KemjgVn4CExNsaeDBSgJKa9`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,366 likes - 235 songs - 12 hr 32 min
+[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,366 likes - 248 songs - 13 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -243,5 +243,18 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 | 233 | [Make Orwell Fiction Again](https://open.spotify.com/track/0in9L9DBCWzNF1Nj8WAeiA) | [Barium 141](https://open.spotify.com/artist/6x27WIqTzh6wQD9vS0EkBp) | [Make Orwell Fiction Again](https://open.spotify.com/album/6gclWB0DmeDRTGs7JuGC7l) | 2:52 |
 | 234 | [On My Way](https://open.spotify.com/track/5qwdX2bbgoJUoS3VbMe8JB) | [Barium 141](https://open.spotify.com/artist/6x27WIqTzh6wQD9vS0EkBp) | [On My Way](https://open.spotify.com/album/6bFlemOofIFzPMC7ystW9n) | 3:06 |
 | 235 | [The Flesh Opens the Sky](https://open.spotify.com/track/3tSTLHq62Fs5WPDN6rTGu6) | [Raphaël Novarina](https://open.spotify.com/artist/2a1ku6axhh00M3y40JK2as) | [The Flesh Opens the Sky](https://open.spotify.com/album/5WQ2lAUPs0uE4WkdKad8n0) | 2:41 |
+| 236 | [Finally, Christmas](https://open.spotify.com/track/2RiNyWnoS6M99Vv1AIqrQz) | [Vincent](https://open.spotify.com/artist/1ZLuCkgSsjPQThSpHV5Clc) | [Finally, Christmas](https://open.spotify.com/album/7MvBWuEW0AZ7QLU3FPnr9H) | 3:13 |
+| 237 | [I Ask ChatGPT](https://open.spotify.com/track/6RWpR8d7zRVayseqKk9kGS) | [theTwentyFour](https://open.spotify.com/artist/4zKDULffU87blBEA2sEFgJ) | [I Ask ChatGPT](https://open.spotify.com/album/5eePl1CVyZ64T5z9v2bKHP) | 2:19 |
+| 238 | [That's What Christmas Is For](https://open.spotify.com/track/4Hp0mjhFPPN7PnXl0hutTj) | [MADIRO](https://open.spotify.com/artist/6B704mpWeDQ3EZ6YvQz2sN) | [That's What Christmas Is For](https://open.spotify.com/album/0tlw9V9HuGhs65ufxnVegK) | 3:11 |
+| 239 | [Novizna](https://open.spotify.com/track/1kpin1eZOyTKsOOzLqEyQi) | [Yuri Zlatov](https://open.spotify.com/artist/5ExL7hy10ONKaBmyJXcJ35) | [Novizna](https://open.spotify.com/album/5zK5zXmCnVCQGfxv2msyxs) | 3:22 |
+| 240 | [Can't Get Enough](https://open.spotify.com/track/6sDwFc5pF0Ia6jwVL2qV2B) | [Kornkob95](https://open.spotify.com/artist/2ihSekmx6A91ve9ZF4wLrK) | [Can't Get Enough](https://open.spotify.com/album/3NT1aiz1CXlCna4Pip7QD4) | 3:12 |
+| 241 | [FALLING STARS](https://open.spotify.com/track/6Avxn8r7PxDIlNQXxNo8JT) | [NØEM\-X](https://open.spotify.com/artist/3T7ISl8BPQvO0MhhUnUvo0) | [FALLING STARS](https://open.spotify.com/album/5ONr2W2MYqzDndA88lNJAd) | 2:21 |
+| 242 | [Tú + Yo = </3](https://open.spotify.com/track/09hMaBGiYqHB5CdbS12R51) | [CEZZARE](https://open.spotify.com/artist/5SsvVsSCJx85bcD0gseRux), [Jody Dei](https://open.spotify.com/artist/2apBLHZkIFGpSdn6iXD830) | [Tú + Yo = </3](https://open.spotify.com/album/7uFJp0qnQ83tDFuTnuQRvr) | 3:31 |
+| 243 | [The Empress](https://open.spotify.com/track/0INcE4M514gERJJdIfnmtY) | [Mighty Bear](https://open.spotify.com/artist/1TUOL2jShvm4a1V06HWc2h) | [Angurværð](https://open.spotify.com/album/2Ni7Prp13t6W6LkgX451SI) | 3:47 |
+| 244 | [Musical Theatre Tears](https://open.spotify.com/track/7qnSoBjb4p5pPk26lbU6Iy) | [Delilah Isabella](https://open.spotify.com/artist/2QRKuMGGkfuMyhE2pQjmLh) | [Musical Theatre Tears](https://open.spotify.com/album/64mfIGMfXwrpmognDRXMdf) | 3:48 |
+| 245 | [Party \- Tall Tunes Remix](https://open.spotify.com/track/4lu9HnigKQmgwYZvaoBsjQ) | [Mery Bobak](https://open.spotify.com/artist/1Ks58WmPA20PQ5nlONLIft), [Tall Tunes](https://open.spotify.com/artist/0ACvCAfi3ACs2mXnPHwZQb) | [Party \(Tall Tunes Remix\)](https://open.spotify.com/album/5ycdzGfKnDzSQbLuMLKEkz) | 4:37 |
+| 246 | [Christmas Jumper](https://open.spotify.com/track/24DzraIvM4fvexXkZ4bP3b) | [CeeJay](https://open.spotify.com/artist/0VYIwnbBmBEvKqyHJNEi8z) | [Christmas Jumper](https://open.spotify.com/album/3EIKwiPAFFl8ASwW3qmmHU) | 3:20 |
+| 247 | [Back to Life](https://open.spotify.com/track/2x92rmlIayDyxGTMBYzt4T) | [Amara Mooloo](https://open.spotify.com/artist/5Elbaa1gdrYTLMarJVHppv) | [Resurrection](https://open.spotify.com/album/6lNDsiqyJ6vKVUubiYGcdC) | 4:10 |
+| 248 | [Glitches](https://open.spotify.com/track/4DY85N8B9JLtpKr3e7hMcD) | [Jorshta](https://open.spotify.com/artist/2HZHItgJQz6T5ZErngZGHh) | [Glitches](https://open.spotify.com/album/76BY2CK0wfeN38YukB2D8K) | 2:34 |
 
-Snapshot ID: `AAA+6eCKgdvYdRd2BczUFT06pm4dKciS`
+Snapshot ID: `AAA+9teima8lc61avr/4N6cpc6LKZYEB`

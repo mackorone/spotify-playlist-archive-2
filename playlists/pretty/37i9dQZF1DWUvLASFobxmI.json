@@ -1,12 +1,12 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as. Los Rojos en portada.",
-  "num_followers": 533092,
+  "num_followers": 533094,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADs+y2eiL0FBzY9VqgG7N7ofaKDm",
+  "snapshot_id": "AAAAAIbtmPvbtQMRvJzeewv32TLYHigX",
   "tracks": [
     {
       "added_at": "2026-12-12 00:38:51",
@@ -539,22 +539,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Wall Street",
-        "url": "https://open.spotify.com/album/3FvLAl9WsHBnWqhKPS3kQD"
-      },
-      "artists": [
-        {
-          "name": "C\u00f3digo FN",
-          "url": "https://open.spotify.com/artist/4A4qYy2jK9DDN1OHV0nLkH"
-        }
-      ],
-      "duration_ms": 155629,
-      "name": "Wall Street",
-      "url": "https://open.spotify.com/track/0jcMfmjkoFqxWAB4Xx8mr0"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Disco Duro",
         "url": "https://open.spotify.com/album/5mcdCvSBMJEYFqAfMqTpkg"
       },
@@ -567,6 +551,22 @@
       "duration_ms": 244960,
       "name": "Ya No Me Llames Amor",
       "url": "https://open.spotify.com/track/6284xcGBkAZIvqUjYACp5x"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "Wall Street",
+        "url": "https://open.spotify.com/album/3FvLAl9WsHBnWqhKPS3kQD"
+      },
+      "artists": [
+        {
+          "name": "C\u00f3digo FN",
+          "url": "https://open.spotify.com/artist/4A4qYy2jK9DDN1OHV0nLkH"
+        }
+      ],
+      "duration_ms": 155629,
+      "name": "Wall Street",
+      "url": "https://open.spotify.com/track/0jcMfmjkoFqxWAB4Xx8mr0"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -659,26 +659,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Todo A Su Tiempo",
-        "url": "https://open.spotify.com/album/0paxAZv2h2ap8Kv61MCJrL"
-      },
-      "artists": [
-        {
-          "name": "Juan Freer",
-          "url": "https://open.spotify.com/artist/0a9vSkyCTnB36E2iZbRVtl"
-        },
-        {
-          "name": "Diferente Nivel",
-          "url": "https://open.spotify.com/artist/5dHdCFMXwl9JofjKjS1MW0"
-        }
-      ],
-      "duration_ms": 189440,
-      "name": "Todo A Su Tiempo",
-      "url": "https://open.spotify.com/track/0g94TT5XsEYmvgw1Eb7dvf"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "C\u00f3mo Le Digo a Mi Am\u00e1",
         "url": "https://open.spotify.com/album/4hcBCjMGHl38BJGHcqOmJo"
       },
@@ -699,18 +679,22 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Me Dicen El Doble R",
-        "url": "https://open.spotify.com/album/0EMqsYYDJqiGlEgzzirzJH"
+        "name": "Todo A Su Tiempo",
+        "url": "https://open.spotify.com/album/0paxAZv2h2ap8Kv61MCJrL"
       },
       "artists": [
         {
-          "name": "Los Alegres Del Barranco",
-          "url": "https://open.spotify.com/artist/2TSslwx9J30KElgEr68sdv"
+          "name": "Juan Freer",
+          "url": "https://open.spotify.com/artist/0a9vSkyCTnB36E2iZbRVtl"
+        },
+        {
+          "name": "Diferente Nivel",
+          "url": "https://open.spotify.com/artist/5dHdCFMXwl9JofjKjS1MW0"
         }
       ],
-      "duration_ms": 215350,
-      "name": "Me Dicen El Doble R",
-      "url": "https://open.spotify.com/track/1OzU0xDMGgOrSPtWS2Q2Sv"
+      "duration_ms": 189440,
+      "name": "Todo A Su Tiempo",
+      "url": "https://open.spotify.com/track/0g94TT5XsEYmvgw1Eb7dvf"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -727,6 +711,38 @@
       "duration_ms": 198466,
       "name": "Cuando Se Haga De Noche",
       "url": "https://open.spotify.com/track/2gBbXhcJKwji4r3aWTEksV"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "Me Dicen El Doble R",
+        "url": "https://open.spotify.com/album/0EMqsYYDJqiGlEgzzirzJH"
+      },
+      "artists": [
+        {
+          "name": "Los Alegres Del Barranco",
+          "url": "https://open.spotify.com/artist/2TSslwx9J30KElgEr68sdv"
+        }
+      ],
+      "duration_ms": 215350,
+      "name": "Me Dicen El Doble R",
+      "url": "https://open.spotify.com/track/1OzU0xDMGgOrSPtWS2Q2Sv"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "Dulce Amargo",
+        "url": "https://open.spotify.com/album/0xw1ObVPQtZLK3NLNVDlGZ"
+      },
+      "artists": [
+        {
+          "name": "Los Primos del Este",
+          "url": "https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo"
+        }
+      ],
+      "duration_ms": 129802,
+      "name": "TREMENDA",
+      "url": "https://open.spotify.com/track/3yaA1F3bvFbZyx5db6fm5M"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -767,22 +783,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Dulce Amargo",
-        "url": "https://open.spotify.com/album/0xw1ObVPQtZLK3NLNVDlGZ"
-      },
-      "artists": [
-        {
-          "name": "Los Primos del Este",
-          "url": "https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo"
-        }
-      ],
-      "duration_ms": 129802,
-      "name": "TREMENDA",
-      "url": "https://open.spotify.com/track/3yaA1F3bvFbZyx5db6fm5M"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "TE XHINGASTE",
         "url": "https://open.spotify.com/album/3vI6LH7OsXUxS2HeDV2MeO"
       },
@@ -815,22 +815,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "The Gemeliza",
-        "url": "https://open.spotify.com/album/2UTATs0QPurLuoLmbqOFlM"
-      },
-      "artists": [
-        {
-          "name": "Los Gemelos De Sinaloa",
-          "url": "https://open.spotify.com/artist/1Zkxm1dM3HI3QkTmxUEVQA"
-        }
-      ],
-      "duration_ms": 145595,
-      "name": "Chamba Chamba",
-      "url": "https://open.spotify.com/track/1rZjkFYjU8FnPaki0aJ4vf"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Disco Duro",
         "url": "https://open.spotify.com/album/5mcdCvSBMJEYFqAfMqTpkg"
       },
@@ -843,6 +827,22 @@
       "duration_ms": 234026,
       "name": "El Noble",
       "url": "https://open.spotify.com/track/74xJZcGkLDPSXcX9KHlWsv"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "The Gemeliza",
+        "url": "https://open.spotify.com/album/2UTATs0QPurLuoLmbqOFlM"
+      },
+      "artists": [
+        {
+          "name": "Los Gemelos De Sinaloa",
+          "url": "https://open.spotify.com/artist/1Zkxm1dM3HI3QkTmxUEVQA"
+        }
+      ],
+      "duration_ms": 145595,
+      "name": "Chamba Chamba",
+      "url": "https://open.spotify.com/track/1rZjkFYjU8FnPaki0aJ4vf"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -883,22 +883,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Para Ya Saben Quien",
-        "url": "https://open.spotify.com/album/0BLNc8tUgZJgZqw5GDrYBv"
-      },
-      "artists": [
-        {
-          "name": "Gerardo Coronel",
-          "url": "https://open.spotify.com/artist/6JoYL9QYbdgPb6EuE5J2pC"
-        }
-      ],
-      "duration_ms": 201774,
-      "name": "Para Ya Saben Quien",
-      "url": "https://open.spotify.com/track/6qbN6LWApfySSYuOx6Emr0"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Bien Positivo",
         "url": "https://open.spotify.com/album/22n1PzVQeJfjouj4bkU9YG"
       },
@@ -915,6 +899,22 @@
       "duration_ms": 153586,
       "name": "Bien Positivo",
       "url": "https://open.spotify.com/track/3fT487dNhFYz3kzgfW5n1Z"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "Para Ya Saben Quien",
+        "url": "https://open.spotify.com/album/0BLNc8tUgZJgZqw5GDrYBv"
+      },
+      "artists": [
+        {
+          "name": "Gerardo Coronel",
+          "url": "https://open.spotify.com/artist/6JoYL9QYbdgPb6EuE5J2pC"
+        }
+      ],
+      "duration_ms": 201774,
+      "name": "Para Ya Saben Quien",
+      "url": "https://open.spotify.com/track/6qbN6LWApfySSYuOx6Emr0"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -983,6 +983,22 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
+        "name": "Tras del Dolor",
+        "url": "https://open.spotify.com/album/3lITpzSz4nIoLvn5oK0wLQ"
+      },
+      "artists": [
+        {
+          "name": "Los Hnos Rodriguez",
+          "url": "https://open.spotify.com/artist/4pLBsWSdyApz2k5JtPnmGU"
+        }
+      ],
+      "duration_ms": 254717,
+      "name": "Tras del Dolor",
+      "url": "https://open.spotify.com/track/5MhzgiRcnmK2ihDfJUx7IK"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
         "name": "Como Te Extra\u00f1o Mi Amor",
         "url": "https://open.spotify.com/album/4UIkqjWTrgOx2XMupXypX3"
       },
@@ -999,18 +1015,18 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Tras del Dolor",
-        "url": "https://open.spotify.com/album/3lITpzSz4nIoLvn5oK0wLQ"
+        "name": "Clean Hats",
+        "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
       },
       "artists": [
         {
-          "name": "Los Hnos Rodriguez",
-          "url": "https://open.spotify.com/artist/4pLBsWSdyApz2k5JtPnmGU"
+          "name": "Grupo Exclusivo",
+          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
         }
       ],
-      "duration_ms": 254717,
-      "name": "Tras del Dolor",
-      "url": "https://open.spotify.com/track/5MhzgiRcnmK2ihDfJUx7IK"
+      "duration_ms": 257927,
+      "name": "Clean Hats",
+      "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -1047,22 +1063,6 @@
       "duration_ms": 163909,
       "name": "DR. STRANGE",
       "url": "https://open.spotify.com/track/5SINT50A0nx7NiFbMDcvW8"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
-        "name": "Clean Hats",
-        "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
-      },
-      "artists": [
-        {
-          "name": "Grupo Exclusivo",
-          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
-        }
-      ],
-      "duration_ms": 257927,
-      "name": "Clean Hats",
-      "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -1115,6 +1115,26 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
+        "name": "Loco",
+        "url": "https://open.spotify.com/album/7cZl0ieENO2dn1Bquq0Lej"
+      },
+      "artists": [
+        {
+          "name": "La F\u00f3rmula",
+          "url": "https://open.spotify.com/artist/3Cdm0n7u3cH5vVioNaByZ0"
+        },
+        {
+          "name": "Nueva Marca",
+          "url": "https://open.spotify.com/artist/347cjywtc77d0NSfzullDJ"
+        }
+      ],
+      "duration_ms": 154779,
+      "name": "Loco",
+      "url": "https://open.spotify.com/track/6v0cQe76Ucoga3iHFkEnMU"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
         "name": "Amigazo",
         "url": "https://open.spotify.com/album/3FyNmXbA6lwv7fYqVX9y30"
       },
@@ -1151,26 +1171,6 @@
       "duration_ms": 185427,
       "name": "Deli",
       "url": "https://open.spotify.com/track/16WSMvxhuxH9mYA5E5YXl8"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
-        "name": "Loco",
-        "url": "https://open.spotify.com/album/7cZl0ieENO2dn1Bquq0Lej"
-      },
-      "artists": [
-        {
-          "name": "La F\u00f3rmula",
-          "url": "https://open.spotify.com/artist/3Cdm0n7u3cH5vVioNaByZ0"
-        },
-        {
-          "name": "Nueva Marca",
-          "url": "https://open.spotify.com/artist/347cjywtc77d0NSfzullDJ"
-        }
-      ],
-      "duration_ms": 154779,
-      "name": "Loco",
-      "url": "https://open.spotify.com/track/6v0cQe76Ucoga3iHFkEnMU"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -1243,26 +1243,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "La Loteria",
-        "url": "https://open.spotify.com/album/66SMUDjiObL6694DcDwxDe"
-      },
-      "artists": [
-        {
-          "name": "Grupo Aktitud",
-          "url": "https://open.spotify.com/artist/66mY8ZqJGTJfcdqC6jeOEX"
-        },
-        {
-          "name": "Jes\u00fas Ojeda y Sus Parientes",
-          "url": "https://open.spotify.com/artist/3DVNivnmWy2nzzIneVr4Yk"
-        }
-      ],
-      "duration_ms": 229103,
-      "name": "La Loteria",
-      "url": "https://open.spotify.com/track/19O9uQaDRYRfdHO8tyv7CF"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Qui\u00e9n Ser\u00e1",
         "url": "https://open.spotify.com/album/2wbUWdOCXxdxycsqRZId6f"
       },
@@ -1291,6 +1271,26 @@
       "duration_ms": 173139,
       "name": "Morena",
       "url": "https://open.spotify.com/track/2xod9rBzAKPNUlrg0qivru"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "La Loteria",
+        "url": "https://open.spotify.com/album/66SMUDjiObL6694DcDwxDe"
+      },
+      "artists": [
+        {
+          "name": "Grupo Aktitud",
+          "url": "https://open.spotify.com/artist/66mY8ZqJGTJfcdqC6jeOEX"
+        },
+        {
+          "name": "Jes\u00fas Ojeda y Sus Parientes",
+          "url": "https://open.spotify.com/artist/3DVNivnmWy2nzzIneVr4Yk"
+        }
+      ],
+      "duration_ms": 229103,
+      "name": "La Loteria",
+      "url": "https://open.spotify.com/track/19O9uQaDRYRfdHO8tyv7CF"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -1343,22 +1343,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "FLOW ROCKSTAR",
-        "url": "https://open.spotify.com/album/5yhV4kzTrPhJV4qV2UbOzr"
-      },
-      "artists": [
-        {
-          "name": "Grupo Privado",
-          "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
-        }
-      ],
-      "duration_ms": 176610,
-      "name": "FLOW ROCKSTAR",
-      "url": "https://open.spotify.com/track/03iYAVW5ACzBlLp7TcuIdi"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Arreando La Mula",
         "url": "https://open.spotify.com/album/2x26HGEeH9nmBf7LBKxYJb"
       },
@@ -1371,6 +1355,22 @@
       "duration_ms": 142805,
       "name": "Arreando La Mula",
       "url": "https://open.spotify.com/track/2BN0gS4aqT6yFywU0kezjj"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "FLOW ROCKSTAR",
+        "url": "https://open.spotify.com/album/5yhV4kzTrPhJV4qV2UbOzr"
+      },
+      "artists": [
+        {
+          "name": "Grupo Privado",
+          "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
+        }
+      ],
+      "duration_ms": 176610,
+      "name": "FLOW ROCKSTAR",
+      "url": "https://open.spotify.com/track/03iYAVW5ACzBlLp7TcuIdi"
     },
     {
       "added_at": "2026-12-12 00:38:51",

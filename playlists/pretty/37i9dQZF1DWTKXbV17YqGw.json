@@ -1,12 +1,12 @@
 {
   "description": "2026 Detty December anthems selected by Spotify editors. \nCover: TxC",
-  "num_followers": 37935,
+  "num_followers": 37943,
   "original_name": "Songs of Detty December 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADd4j3RQbj6wORFIGO3OsL6eX792",
+  "snapshot_id": "AAAAANaSAsCPGaFqCvXVB4F1IIRaWbry",
   "tracks": [
     {
       "added_at": "2026-12-14 00:01:30",
@@ -103,6 +103,22 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
+        "name": "Kakalika",
+        "url": "https://open.spotify.com/album/2cb3UP2H7uVkZv1a2sLasK"
+      },
+      "artists": [
+        {
+          "name": "DopeNation",
+          "url": "https://open.spotify.com/artist/25vbw2Uw68Ny6ae7tekmky"
+        }
+      ],
+      "duration_ms": 181581,
+      "name": "Kakalika",
+      "url": "https://open.spotify.com/track/1p5F0slR5AF49EDX5o125x"
+    },
+    {
+      "added_at": "2026-12-14 00:01:30",
+      "album": {
         "name": "Oriad\u00e9",
         "url": "https://open.spotify.com/album/43hCvloofcUeEmpK6RFldz"
       },
@@ -123,22 +139,6 @@
       "duration_ms": 166150,
       "name": "B4 B4 (with Mayorkun & FOLA)",
       "url": "https://open.spotify.com/track/37BTNKEaW6aUvsKH3O2UUt"
-    },
-    {
-      "added_at": "2026-12-14 00:01:30",
-      "album": {
-        "name": "Kakalika",
-        "url": "https://open.spotify.com/album/2cb3UP2H7uVkZv1a2sLasK"
-      },
-      "artists": [
-        {
-          "name": "DopeNation",
-          "url": "https://open.spotify.com/artist/25vbw2Uw68Ny6ae7tekmky"
-        }
-      ],
-      "duration_ms": 181581,
-      "name": "Kakalika",
-      "url": "https://open.spotify.com/track/1p5F0slR5AF49EDX5o125x"
     },
     {
       "added_at": "2026-12-14 00:01:30",
@@ -227,6 +227,22 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
+        "name": "Me Gan Gan",
+        "url": "https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0"
+      },
+      "artists": [
+        {
+          "name": "EF Moon",
+          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
+        }
+      ],
+      "duration_ms": 141762,
+      "name": "Me Gan Gan",
+      "url": "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ"
+    },
+    {
+      "added_at": "2026-12-14 00:01:30",
+      "album": {
         "name": "Big Bum Bum",
         "url": "https://open.spotify.com/album/3sb9wp0YtrNwfHajHmWF8S"
       },
@@ -267,22 +283,6 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
-        "name": "Work Of Art",
-        "url": "https://open.spotify.com/album/2O9VJaLSnwjZ2HPpMaVoPU"
-      },
-      "artists": [
-        {
-          "name": "Asake",
-          "url": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
-        }
-      ],
-      "duration_ms": 182142,
-      "name": "Remember",
-      "url": "https://open.spotify.com/track/0Q1bMs3xLQiDEeaneehdxv"
-    },
-    {
-      "added_at": "2026-12-14 00:01:30",
-      "album": {
         "name": "Elumelu",
         "url": "https://open.spotify.com/album/3cR2qRqYSeOiLIPPEokaXg"
       },
@@ -299,18 +299,18 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
-        "name": "Me Gan Gan",
-        "url": "https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0"
+        "name": "Work Of Art",
+        "url": "https://open.spotify.com/album/2O9VJaLSnwjZ2HPpMaVoPU"
       },
       "artists": [
         {
-          "name": "EF Moon",
-          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
+          "name": "Asake",
+          "url": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
         }
       ],
-      "duration_ms": 141762,
-      "name": "Me Gan Gan",
-      "url": "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ"
+      "duration_ms": 182142,
+      "name": "Remember",
+      "url": "https://open.spotify.com/track/0Q1bMs3xLQiDEeaneehdxv"
     },
     {
       "added_at": "2026-12-14 00:01:30",
@@ -783,22 +783,6 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
-        "name": "Chai ya saa kumi",
-        "url": "https://open.spotify.com/album/1LYhRRdY35uJ9eRkb4A7lb"
-      },
-      "artists": [
-        {
-          "name": "Ywaya Tajiri",
-          "url": "https://open.spotify.com/artist/6wf9RfrBquBd6Galoe5oQE"
-        }
-      ],
-      "duration_ms": 239957,
-      "name": "Chai ya saa kumi",
-      "url": "https://open.spotify.com/track/0I8KGnBRFK4bNGJzS4dcPG"
-    },
-    {
-      "added_at": "2026-12-14 00:01:30",
-      "album": {
         "name": "Who I Am",
         "url": "https://open.spotify.com/album/0aCFxXlFzAm9dLtx5IFuYE"
       },
@@ -823,6 +807,22 @@
       "duration_ms": 379057,
       "name": "Shela",
       "url": "https://open.spotify.com/track/3UpOAGqJltveyi8DQYr0WI"
+    },
+    {
+      "added_at": "2026-12-14 00:01:30",
+      "album": {
+        "name": "Chai ya saa kumi",
+        "url": "https://open.spotify.com/album/1LYhRRdY35uJ9eRkb4A7lb"
+      },
+      "artists": [
+        {
+          "name": "Ywaya Tajiri",
+          "url": "https://open.spotify.com/artist/6wf9RfrBquBd6Galoe5oQE"
+        }
+      ],
+      "duration_ms": 239957,
+      "name": "Chai ya saa kumi",
+      "url": "https://open.spotify.com/track/0I8KGnBRFK4bNGJzS4dcPG"
     },
     {
       "added_at": "2026-12-14 00:01:30",
@@ -859,22 +859,6 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
-        "name": "Puul",
-        "url": "https://open.spotify.com/album/7KKdwqiI0wG0pzpaDN7cTj"
-      },
-      "artists": [
-        {
-          "name": "Lasmid",
-          "url": "https://open.spotify.com/artist/3WDXKsCKcxJhvrvpdg5IGI"
-        }
-      ],
-      "duration_ms": 172486,
-      "name": "Puul",
-      "url": "https://open.spotify.com/track/5JGGx9Lv5VqXSGsuiOtIfZ"
-    },
-    {
-      "added_at": "2026-12-14 00:01:30",
-      "album": {
         "name": "OGBA II",
         "url": "https://open.spotify.com/album/0GKenA5TKaHCHHfZmIAyoG"
       },
@@ -891,6 +875,22 @@
       "duration_ms": 229830,
       "name": "OGBA II",
       "url": "https://open.spotify.com/track/0eQO09wwx0e5r46luN813H"
+    },
+    {
+      "added_at": "2026-12-14 00:01:30",
+      "album": {
+        "name": "Puul",
+        "url": "https://open.spotify.com/album/7KKdwqiI0wG0pzpaDN7cTj"
+      },
+      "artists": [
+        {
+          "name": "Lasmid",
+          "url": "https://open.spotify.com/artist/3WDXKsCKcxJhvrvpdg5IGI"
+        }
+      ],
+      "duration_ms": 172486,
+      "name": "Puul",
+      "url": "https://open.spotify.com/track/5JGGx9Lv5VqXSGsuiOtIfZ"
     },
     {
       "added_at": "2026-12-14 00:01:30",

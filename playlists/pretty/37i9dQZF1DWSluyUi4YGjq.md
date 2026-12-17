@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSluyUi4YGjq.md) - [plain]
 
 > Gazing at pedals, soaring celestially high\. Cover: deary
 
-[Spotify](https://open.spotify.com/user/spotify) - 230,357 likes - 125 songs - 7 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 230,381 likes - 125 songs - 7 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSluyUi4YGjq.md) - [plain]
 | 2 | [toothless coal](https://open.spotify.com/track/4P1mMgITKDwL54lRxebGul) | [Nothing](https://open.spotify.com/artist/60mqEPQp1eNjuwt1Z4yL4J) | [toothless coal](https://open.spotify.com/album/4mJBkjyYz5842bI63RPXAv) | 3:47 |
 | 3 | [Blue Fairy](https://open.spotify.com/track/0tTfzkTDrCO9iX5hiBHjl7) | [Clarion](https://open.spotify.com/artist/7KJSk2ytUFik1LGqFGHOLW) | [Blue Fairy](https://open.spotify.com/album/2TtrqrgTpOPInXcj9FmcCl) | 2:39 |
 | 4 | [mettle](https://open.spotify.com/track/09kKoIXQgBJMY3nGQN4IMB) | [she's green](https://open.spotify.com/artist/42IX4MHpnREqy3N7HugkLY) | [mettle](https://open.spotify.com/album/0QZNEGmnZrFhePN6CH6muw) | 2:56 |
-| 5 | [Spider Song](https://open.spotify.com/track/3cJDWr9VZFAcF9YAfVTyev) | [flyingfish](https://open.spotify.com/artist/4aCzIdK4ystmbXSZVyVrSG) | [Second Attempt](https://open.spotify.com/album/2HdpaWmRrdkzueHVzeFsSw) | 4:08 |
+| 5 | [spider song](https://open.spotify.com/track/3cJDWr9VZFAcF9YAfVTyev) | [flyingfish](https://open.spotify.com/artist/4aCzIdK4ystmbXSZVyVrSG) | [second attempt](https://open.spotify.com/album/2HdpaWmRrdkzueHVzeFsSw) | 4:08 |
 | 6 | [I remember how your hands felt on mine](https://open.spotify.com/track/4rWWNbsiorGPfSb7B4c8sy) | [Wisp](https://open.spotify.com/artist/3TJZG17pjOKXwx1ELKJPfm) | [I remember how your hands felt on mine](https://open.spotify.com/album/51SGbfwir9zzbgr2N0BxfO) | 3:15 |
 | 7 | [Bardo](https://open.spotify.com/track/05eBPrTZPj0i0p9xsIlNPI) | [trauma ray](https://open.spotify.com/artist/7mhFqGccO5U4pn90mix9S1) | [Bardo](https://open.spotify.com/album/73El7RE5y19k6cZpJfOcBn) | 3:24 |
 | 8 | [Mourning Haze](https://open.spotify.com/track/6siemd7q5UtGQHMoFDz9l0) | [Glare](https://open.spotify.com/artist/2dXj6aC3DsxoTDyhk3u4gl) | [Mourning Haze](https://open.spotify.com/album/2S3Wt1x9GTq9POIuyMJTQR) | 3:27 |
@@ -134,4 +134,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSluyUi4YGjq.md) - [plain]
 | 124 | [Catcher](https://open.spotify.com/track/2traL005j0eZH2ruQqpPSa) | [High.](https://open.spotify.com/artist/59LpxUqe2EStKGfpogJqxi) | [Catcher](https://open.spotify.com/album/5s4PtDiumQ7P1R6msZMjpw) | 4:05 |
 | 125 | [Ribbons](https://open.spotify.com/track/3V27RRDIZ9LokW2aN9yG3i) | [My Transparent Eye](https://open.spotify.com/artist/6D9BQI3d6y8lOkC6EB7lkU) | [Ribbons](https://open.spotify.com/album/2ghx4eCfzYwbWZGj8gvsIw) | 3:55 |
 
-Snapshot ID: `AAAAAOAJ3I/OVLTBu6sXMm+GWYLIP3QZ`
+Snapshot ID: `AAAAABQ8moN/hCaa0TkFxtxR3MMtUQYw`

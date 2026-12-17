@@ -4,7 +4,7 @@
 
 > These are some independent rock bands you need to hear.
 
-746 songs - 1 day 21 hr 53 min
+747 songs - 1 day 21 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -518,6 +518,7 @@
 | [Rocking Gnossienne'25](https://open.spotify.com/track/1uj9DhkyZSGnYDljWAjWnS) | [Ladat](https://open.spotify.com/artist/2nX96XjXTUZvCoNWTNNun3), [Gary Hayward](https://open.spotify.com/artist/71W5r0ihrkAoHc19RcmPNW) | [Rocking Gnossienne'25](https://open.spotify.com/album/2uLL5xhvVZXdYaNEJemWl6) | 3:05 | 2025-12-01 | 2025-12-28 |
 | [Rose Tinted Eyes](https://open.spotify.com/track/76fmIfIURZyrGgdq2qGmm8) | [Half Open Tales](https://open.spotify.com/artist/4K53wLhKH9D0BOiwDDW7bO) | [Rose Tinted Eyes](https://open.spotify.com/album/6Vfc9B57eWm1cfzCijhMhI) | 2:47 | 2025-12-13 | 2026-01-05 |
 | [Runnin](https://open.spotify.com/track/4OLphiU0dKvFTkIPSdOS5j) | [TV Screams](https://open.spotify.com/artist/00mAGDlNPbLOc8Bugv6iz4) | [TRUCKIN' EP](https://open.spotify.com/album/6WXiAv8LsKlQHT26HAin7f) | 2:12 | 2026-04-03 | 2026-05-08 |
+| [Running Away](https://open.spotify.com/track/3IdgfJzNlctF8JVMjcreDB) | [Elysium](https://open.spotify.com/artist/2NC1GXUAZDH9D8uu809kXg) | [Running Away](https://open.spotify.com/album/7o947LoPV98tTy5DjgUBZG) | 4:42 | 2026-12-17 |  |
 | [Saffron Desert](https://open.spotify.com/track/6KYCDti7qANpsQuyUpR5h5) | [LYSERIUS](https://open.spotify.com/artist/6TSYnE6dlIHSSJ1aOxHcpp) | [Saffron Desert](https://open.spotify.com/album/1JOu4mZyOanf5dpfaIGMm7) | 5:54 | 2026-01-07 | 2026-02-02 |
 | [Sail Close To The Wind](https://open.spotify.com/track/3O9iTUaTjCJYQeCXK0DYj0) | [KXENIA](https://open.spotify.com/artist/4xGnce5EXkdJNeOxaZeYTL) | [Breaking Crests](https://open.spotify.com/album/2dLSlsENTZgScQ0gyNwmcN) | 4:06 | 2026-07-26 | 2026-08-25 |
 | [Sally Feels Bad](https://open.spotify.com/track/1TENNU3Fu2aRkdenYTS4ty) | [Kevin ISM](https://open.spotify.com/artist/0j9p7CyqOBHWKiIFFIqfO9) | [Sally Feels Bad](https://open.spotify.com/album/0peasiPlPgIQzH5gHBJsRa) | 3:01 | 2025-11-21 | 2025-12-12 |

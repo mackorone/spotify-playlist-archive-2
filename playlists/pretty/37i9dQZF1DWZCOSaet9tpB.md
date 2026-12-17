@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZCOSaet9tpB.md) - [plain]
 
 > Nigeria's hottest tracks\.  Cover: Abefe
 
-[Spotify](https://open.spotify.com/user/spotify) - 375,946 likes - 49 songs - 2 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 376,084 likes - 49 songs - 2 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZCOSaet9tpB.md) - [plain]
 | 48 | [Online](https://open.spotify.com/track/5ljTDsyyDKI2xbJOqwOdVU) | [BNXN](https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x) | [Online](https://open.spotify.com/album/2z7LOtUcH07Th8zzVi3765) | 2:52 |
 | 49 | [SUGA](https://open.spotify.com/track/3XC9zpwHs7osQe7kJjpFps) | [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS) | [E\-Mortal Boy](https://open.spotify.com/album/4r6kHpL8Ql8O6FvfvdjVwg) | 2:51 |
 
-Snapshot ID: `AAAAADsLd65ur73MrzWSICcbo0gaPiyx`
+Snapshot ID: `AAAAAJTCIFvt3KvsAFdwoR59KJ9sLM5x`

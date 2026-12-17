@@ -1,12 +1,12 @@
 {
   "description": "copos pro alto, cada um com o seu. Foto: Oklin",
-  "num_followers": 137886,
+  "num_followers": 137876,
   "original_name": "Cop\u00e3o na M\u00e3o",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMTDLSj/m4cF5kJmcW3iBE768kjN",
+  "snapshot_id": "AAAAAM+g8ntaPb/JnbpUsjhTxUvZhaBB",
   "tracks": [
     {
       "added_at": "2026-12-11 13:28:47",
@@ -539,34 +539,6 @@
     {
       "added_at": "2026-12-11 13:28:47",
       "album": {
-        "name": "Aruanda",
-        "url": "https://open.spotify.com/album/3yAkAVR4BaXNxtSuzzXtHU"
-      },
-      "artists": [
-        {
-          "name": "Senndy",
-          "url": "https://open.spotify.com/artist/6dfVDfsJOmrY9Xr0Y936m3"
-        },
-        {
-          "name": "Yuri Redicopa",
-          "url": "https://open.spotify.com/artist/0pVJXCGsBydS7rq0R4w4hm"
-        },
-        {
-          "name": "DJ Yago",
-          "url": "https://open.spotify.com/artist/4tdmp3YXtKZU6mk91K9yJb"
-        },
-        {
-          "name": "Salve Crazy",
-          "url": "https://open.spotify.com/artist/3eegqYNOBDWAuQME8S5W1q"
-        }
-      ],
-      "duration_ms": 153600,
-      "name": "Modelo Brasileiro",
-      "url": "https://open.spotify.com/track/1eUroITcNroW3plXlvt6ZV"
-    },
-    {
-      "added_at": "2026-12-11 13:28:47",
-      "album": {
         "name": "DOIS Quebrada Inteligente Pro Max",
         "url": "https://open.spotify.com/album/34MMvlqKZuvbCzJcv1FMwz"
       },
@@ -591,6 +563,34 @@
       "duration_ms": 237456,
       "name": "PRINCESA MANDRAKA.",
       "url": "https://open.spotify.com/track/20BRVZEog9m5rZGSv2UIGf"
+    },
+    {
+      "added_at": "2026-12-11 13:28:47",
+      "album": {
+        "name": "Aruanda",
+        "url": "https://open.spotify.com/album/3yAkAVR4BaXNxtSuzzXtHU"
+      },
+      "artists": [
+        {
+          "name": "Senndy",
+          "url": "https://open.spotify.com/artist/6dfVDfsJOmrY9Xr0Y936m3"
+        },
+        {
+          "name": "Yuri Redicopa",
+          "url": "https://open.spotify.com/artist/0pVJXCGsBydS7rq0R4w4hm"
+        },
+        {
+          "name": "DJ Yago",
+          "url": "https://open.spotify.com/artist/4tdmp3YXtKZU6mk91K9yJb"
+        },
+        {
+          "name": "Salve Crazy",
+          "url": "https://open.spotify.com/artist/3eegqYNOBDWAuQME8S5W1q"
+        }
+      ],
+      "duration_ms": 153600,
+      "name": "Modelo Brasileiro",
+      "url": "https://open.spotify.com/track/1eUroITcNroW3plXlvt6ZV"
     },
     {
       "added_at": "2026-12-11 13:28:47",
@@ -1047,6 +1047,30 @@
     {
       "added_at": "2026-12-11 13:28:47",
       "album": {
+        "name": "Permita-se",
+        "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
+      },
+      "artists": [
+        {
+          "name": "Yan Cloud",
+          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
+        },
+        {
+          "name": "JnrBeats",
+          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
+        },
+        {
+          "name": "Aisla",
+          "url": "https://open.spotify.com/artist/4lhIuVhxYmbjTjw41KGGlF"
+        }
+      ],
+      "duration_ms": 149538,
+      "name": "Papo de Signo",
+      "url": "https://open.spotify.com/track/6zcrlroHEsdgNRx4hR68v6"
+    },
+    {
+      "added_at": "2026-12-11 13:28:47",
+      "album": {
         "name": "AMAPIANO / FAZ-ME RIR (STUDIO#5)",
         "url": "https://open.spotify.com/album/4x6mkukbghzHj652zlp8UY"
       },
@@ -1087,30 +1111,6 @@
       "duration_ms": 133997,
       "name": "Amor \u00c9 F*da 2",
       "url": "https://open.spotify.com/track/6sQMYNNkWaZ7pvZyzXq6tw"
-    },
-    {
-      "added_at": "2026-12-11 13:28:47",
-      "album": {
-        "name": "Permita-se",
-        "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
-      },
-      "artists": [
-        {
-          "name": "Yan Cloud",
-          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
-        },
-        {
-          "name": "JnrBeats",
-          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
-        },
-        {
-          "name": "Aisla",
-          "url": "https://open.spotify.com/artist/4lhIuVhxYmbjTjw41KGGlF"
-        }
-      ],
-      "duration_ms": 149538,
-      "name": "Papo de Signo",
-      "url": "https://open.spotify.com/track/6zcrlroHEsdgNRx4hR68v6"
     },
     {
       "added_at": "2026-12-11 13:28:47",

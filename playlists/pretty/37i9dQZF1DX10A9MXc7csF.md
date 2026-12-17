@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX10A9MXc7csF.md) - [plain]
 
 > The new school of Música Mexicana\. Janeth Valenzuela 📸
 
-[Spotify](https://open.spotify.com/user/spotify) - 200,215 likes - 70 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 200,226 likes - 70 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX10A9MXc7csF.md) - [plain]
 | 69 | [Perderte](https://open.spotify.com/track/38NzNYXJblGKRWlytlSgXQ) | [RIA](https://open.spotify.com/artist/21suutlchqrS2j8b2tjEWt), [Jasiel Nuñez](https://open.spotify.com/artist/0T8Ix53aIN4F7aEKj4EnKy) | [Perderte](https://open.spotify.com/album/3xVRT1vm3BOvaQp6JNMLiL) | 3:39 |
 | 70 | [Oscuro Lo Que Sentías](https://open.spotify.com/track/5Lz4M01FHW2NCxBUybszpp) | [ElArturo](https://open.spotify.com/artist/2i64HL05WcatPAtIFUOZrL), [Ms\. Ambar](https://open.spotify.com/artist/0jgJv4J29BJiJu1luw2SdA) | [PPYPQ](https://open.spotify.com/album/0JjvlPTGieLo797CUjEzex) | 3:36 |
 
-Snapshot ID: `AAAAAJCVB6Efp1rY84zXPoWxUHD/m97g`
+Snapshot ID: `AAAAAKNbyQScozPl9RqCteFhuYI63+vI`

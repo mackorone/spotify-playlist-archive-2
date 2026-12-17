@@ -1,12 +1,12 @@
 {
   "description": "\u00a1A gastar la suela con lo mejor de la ranchera chilena! Foto: La Descendencia Chilena",
-  "num_followers": 87127,
+  "num_followers": 87152,
   "original_name": "Ranchera Chilena",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACKCcQLoR9ikXwXq3Wa9briHs8Xe",
+  "snapshot_id": "AAAAAM299mJmEA1649XVtCL7TSrxs8hD",
   "tracks": [
     {
       "added_at": "2026-11-20 03:00:50",
@@ -275,18 +275,18 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "El Primer Paso",
-        "url": "https://open.spotify.com/album/3SbUOk7NQTSnCCGCyxKzsq"
+        "name": "De Padre Desconocido",
+        "url": "https://open.spotify.com/album/6hsBJneAqhFImnsdNDL6ZW"
       },
       "artists": [
         {
-          "name": "Grupo Disparo",
-          "url": "https://open.spotify.com/artist/2ebfwnFBy7LnU8m14ZfHvU"
+          "name": "Los Llaneros De La Frontera",
+          "url": "https://open.spotify.com/artist/0lU35vHpvzadavslHv2pVV"
         }
       ],
-      "duration_ms": 227379,
-      "name": "Directo al Coraz\u00f3n",
-      "url": "https://open.spotify.com/track/3OPwXK8RsSylbkQQgA5IRV"
+      "duration_ms": 154266,
+      "name": "Ni Por Mil Pu\u00f1ados De Oro",
+      "url": "https://open.spotify.com/track/1Xo6UbLWD2INjx1vMT7FUh"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -323,18 +323,18 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "De Padre Desconocido",
-        "url": "https://open.spotify.com/album/6hsBJneAqhFImnsdNDL6ZW"
+        "name": "El Primer Paso",
+        "url": "https://open.spotify.com/album/3SbUOk7NQTSnCCGCyxKzsq"
       },
       "artists": [
         {
-          "name": "Los Llaneros De La Frontera",
-          "url": "https://open.spotify.com/artist/0lU35vHpvzadavslHv2pVV"
+          "name": "Grupo Disparo",
+          "url": "https://open.spotify.com/artist/2ebfwnFBy7LnU8m14ZfHvU"
         }
       ],
-      "duration_ms": 154266,
-      "name": "Ni Por Mil Pu\u00f1ados De Oro",
-      "url": "https://open.spotify.com/track/1Xo6UbLWD2INjx1vMT7FUh"
+      "duration_ms": 227379,
+      "name": "Directo al Coraz\u00f3n",
+      "url": "https://open.spotify.com/track/3OPwXK8RsSylbkQQgA5IRV"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -459,6 +459,22 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
+        "name": "Se Olvid\u00f3",
+        "url": "https://open.spotify.com/album/75PFbJlFjdsTvNddapPTZD"
+      },
+      "artists": [
+        {
+          "name": "Los Tigres de Parral",
+          "url": "https://open.spotify.com/artist/4HZb1I1ON6nfxpMmMPql6B"
+        }
+      ],
+      "duration_ms": 203666,
+      "name": "Se Olvid\u00f3",
+      "url": "https://open.spotify.com/track/6OPiaQPgi2Sj5gNibn5fY9"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
         "name": "AMORES DE CAMPO 2",
         "url": "https://open.spotify.com/album/5xxTZuXauHpsomQvneYw9n"
       },
@@ -475,22 +491,6 @@
       "duration_ms": 218409,
       "name": "YO TE CUIDAR\u00c9",
       "url": "https://open.spotify.com/track/1pfWuXWCfa8r6BQwBN4iit"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
-        "name": "Se Olvid\u00f3",
-        "url": "https://open.spotify.com/album/75PFbJlFjdsTvNddapPTZD"
-      },
-      "artists": [
-        {
-          "name": "Los Tigres de Parral",
-          "url": "https://open.spotify.com/artist/4HZb1I1ON6nfxpMmMPql6B"
-        }
-      ],
-      "duration_ms": 203666,
-      "name": "Se Olvid\u00f3",
-      "url": "https://open.spotify.com/track/6OPiaQPgi2Sj5gNibn5fY9"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -619,22 +619,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Una D\u00e9cada de \u00c9xitos",
-        "url": "https://open.spotify.com/album/0JnWNO7tFztY1PMVHtnFZl"
-      },
-      "artists": [
-        {
-          "name": "Los Prisioneros del Sur",
-          "url": "https://open.spotify.com/artist/5zKSDRkzPs96LCwHIlLaLw"
-        }
-      ],
-      "duration_ms": 264672,
-      "name": "Como Te Va Mi Amor",
-      "url": "https://open.spotify.com/track/3wUzYtWsQCFhsMAyVFOhrY"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Bye Bye Bye",
         "url": "https://open.spotify.com/album/3HybQiBARxXq9r98LJgr4u"
       },
@@ -647,6 +631,22 @@
       "duration_ms": 178000,
       "name": "Bye Bye Bye",
       "url": "https://open.spotify.com/track/1OsDVNWHqW6cCCPPFAYMLD"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Una D\u00e9cada de \u00c9xitos",
+        "url": "https://open.spotify.com/album/0JnWNO7tFztY1PMVHtnFZl"
+      },
+      "artists": [
+        {
+          "name": "Los Prisioneros del Sur",
+          "url": "https://open.spotify.com/artist/5zKSDRkzPs96LCwHIlLaLw"
+        }
+      ],
+      "duration_ms": 264672,
+      "name": "Como Te Va Mi Amor",
+      "url": "https://open.spotify.com/track/3wUzYtWsQCFhsMAyVFOhrY"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -851,22 +851,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "La Bella y la Bestia",
-        "url": "https://open.spotify.com/album/3uzaS6D2FiktrOOz8q8Uwe"
-      },
-      "artists": [
-        {
-          "name": "Los Rancheros de Quilleco",
-          "url": "https://open.spotify.com/artist/1rRjhEozUEpIHwGveSLhqx"
-        }
-      ],
-      "duration_ms": 229084,
-      "name": "La Bella y la Bestia",
-      "url": "https://open.spotify.com/track/3K1eKkz623cGkxHDr3IAo1"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Siempre en Tu Coraz\u00f3n",
         "url": "https://open.spotify.com/album/59vA22sZsQ0exXTI07xc3R"
       },
@@ -879,6 +863,22 @@
       "duration_ms": 311016,
       "name": "No Te Creas Tan Importante",
       "url": "https://open.spotify.com/track/1xew4s5581HZOaES46OSTN"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "La Bella y la Bestia",
+        "url": "https://open.spotify.com/album/3uzaS6D2FiktrOOz8q8Uwe"
+      },
+      "artists": [
+        {
+          "name": "Los Rancheros de Quilleco",
+          "url": "https://open.spotify.com/artist/1rRjhEozUEpIHwGveSLhqx"
+        }
+      ],
+      "duration_ms": 229084,
+      "name": "La Bella y la Bestia",
+      "url": "https://open.spotify.com/track/3K1eKkz623cGkxHDr3IAo1"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -951,22 +951,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "La Carta N\u00b0 3",
-        "url": "https://open.spotify.com/album/4qxiaha02ksLXnX6Gbomm3"
-      },
-      "artists": [
-        {
-          "name": "Los Hermanos Bustos",
-          "url": "https://open.spotify.com/artist/6tHL3QK7MT2Tm05x3D3MfQ"
-        }
-      ],
-      "duration_ms": 181026,
-      "name": "La Carta N\u00b03 - 1986 Digital Remaster",
-      "url": "https://open.spotify.com/track/4pBSj32cmoESOE2np5lKmQ"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Qu\u00e9date con el",
         "url": "https://open.spotify.com/album/14YwCCN4AgfFiN4hodKPiy"
       },
@@ -999,6 +983,22 @@
       "duration_ms": 235600,
       "name": "Golpes y Besos",
       "url": "https://open.spotify.com/track/0RnzGw4vP6XEZbEIHOPFNT"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "La Carta N\u00b0 3",
+        "url": "https://open.spotify.com/album/4qxiaha02ksLXnX6Gbomm3"
+      },
+      "artists": [
+        {
+          "name": "Los Hermanos Bustos",
+          "url": "https://open.spotify.com/artist/6tHL3QK7MT2Tm05x3D3MfQ"
+        }
+      ],
+      "duration_ms": 181026,
+      "name": "La Carta N\u00b03 - 1986 Digital Remaster",
+      "url": "https://open.spotify.com/track/4pBSj32cmoESOE2np5lKmQ"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1103,26 +1103,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Volver\u00e9",
-        "url": "https://open.spotify.com/album/1cRSqJ1LSMCCOf4NIBc0WU"
-      },
-      "artists": [
-        {
-          "name": "El Llanero del Lago Villarrica",
-          "url": "https://open.spotify.com/artist/1ETTzSKxOD9LBXp1hyYzzf"
-        },
-        {
-          "name": "Zona Ranchera",
-          "url": "https://open.spotify.com/artist/7Cl7eiETaiSr1HrZ4PhmaZ"
-        }
-      ],
-      "duration_ms": 256874,
-      "name": "Volver\u00e9",
-      "url": "https://open.spotify.com/track/10JXQH7W7OzK5kqeLTnpmV"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Para Mi Gente Campesina",
         "url": "https://open.spotify.com/album/0WR66V5mPl5xkTLBo4LYAE"
       },
@@ -1139,6 +1119,26 @@
       "duration_ms": 192776,
       "name": "Vivo la Vida",
       "url": "https://open.spotify.com/track/5dSElsITPbdki1S7PuWtjV"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Volver\u00e9",
+        "url": "https://open.spotify.com/album/1cRSqJ1LSMCCOf4NIBc0WU"
+      },
+      "artists": [
+        {
+          "name": "El Llanero del Lago Villarrica",
+          "url": "https://open.spotify.com/artist/1ETTzSKxOD9LBXp1hyYzzf"
+        },
+        {
+          "name": "Zona Ranchera",
+          "url": "https://open.spotify.com/artist/7Cl7eiETaiSr1HrZ4PhmaZ"
+        }
+      ],
+      "duration_ms": 256874,
+      "name": "Volver\u00e9",
+      "url": "https://open.spotify.com/track/10JXQH7W7OzK5kqeLTnpmV"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1255,22 +1255,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Entre el Amor y el Odio",
-        "url": "https://open.spotify.com/album/5gjgNFQSFUxRa0Bi5DuKCo"
-      },
-      "artists": [
-        {
-          "name": "Lupita Aguilar",
-          "url": "https://open.spotify.com/artist/3Hn4kMDi1EFK7690fnMMyb"
-        }
-      ],
-      "duration_ms": 188577,
-      "name": "Mi Complice",
-      "url": "https://open.spotify.com/track/2ZpdaHko5m2cehTqfLFMIs"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Somos Infieles",
         "url": "https://open.spotify.com/album/4vNNb74WGZJl9cCWQjmrpC"
       },
@@ -1287,18 +1271,18 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Tornado Ranchero",
-        "url": "https://open.spotify.com/album/4FUL8GkSqNo8dt1v9em0ON"
+        "name": "Entre el Amor y el Odio",
+        "url": "https://open.spotify.com/album/5gjgNFQSFUxRa0Bi5DuKCo"
       },
       "artists": [
         {
-          "name": "Tornado Ranchero",
-          "url": "https://open.spotify.com/artist/4FDAXy690wtsQDhh6nlZWl"
+          "name": "Lupita Aguilar",
+          "url": "https://open.spotify.com/artist/3Hn4kMDi1EFK7690fnMMyb"
         }
       ],
-      "duration_ms": 267859,
-      "name": "Como T\u00fa",
-      "url": "https://open.spotify.com/track/1TQKYm6U2FnKVCH9E6gJWu"
+      "duration_ms": 188577,
+      "name": "Mi Complice",
+      "url": "https://open.spotify.com/track/2ZpdaHko5m2cehTqfLFMIs"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1319,6 +1303,22 @@
       "duration_ms": 201627,
       "name": "All\u00e1 Va la Liebre",
       "url": "https://open.spotify.com/track/3512Mh1spOR8MLMlz57VtE"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Tornado Ranchero",
+        "url": "https://open.spotify.com/album/4FUL8GkSqNo8dt1v9em0ON"
+      },
+      "artists": [
+        {
+          "name": "Tornado Ranchero",
+          "url": "https://open.spotify.com/artist/4FDAXy690wtsQDhh6nlZWl"
+        }
+      ],
+      "duration_ms": 267859,
+      "name": "Como T\u00fa",
+      "url": "https://open.spotify.com/track/1TQKYm6U2FnKVCH9E6gJWu"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1379,22 +1379,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "12 A\u00f1os de Historia",
-        "url": "https://open.spotify.com/album/26Mb8YUJfW0yhdUmu3YWjn"
-      },
-      "artists": [
-        {
-          "name": "Los Cumbieros",
-          "url": "https://open.spotify.com/artist/1oxiRPCo3i3tVs9nbcIYdF"
-        }
-      ],
-      "duration_ms": 178586,
-      "name": "La Rumbera",
-      "url": "https://open.spotify.com/track/7FM9C1MThKu9AlMltdBZDL"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Todos a la Pista",
         "url": "https://open.spotify.com/album/4BVbDeIBlFIHn59PGam34e"
       },
@@ -1411,18 +1395,18 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Por Andar de Patas Negras",
-        "url": "https://open.spotify.com/album/58WLAwlsDcs6vKSNBkIzP7"
+        "name": "12 A\u00f1os de Historia",
+        "url": "https://open.spotify.com/album/26Mb8YUJfW0yhdUmu3YWjn"
       },
       "artists": [
         {
-          "name": "Los tremendos laureles",
-          "url": "https://open.spotify.com/artist/6kj1gcKlqrvaKAMbBNgp2U"
+          "name": "Los Cumbieros",
+          "url": "https://open.spotify.com/artist/1oxiRPCo3i3tVs9nbcIYdF"
         }
       ],
-      "duration_ms": 234466,
-      "name": "Por Andar de Patas Negras",
-      "url": "https://open.spotify.com/track/6Bm88gtarbeSbIcILdoe7K"
+      "duration_ms": 178586,
+      "name": "La Rumbera",
+      "url": "https://open.spotify.com/track/7FM9C1MThKu9AlMltdBZDL"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1443,18 +1427,18 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Me Opongo",
-        "url": "https://open.spotify.com/album/68sJRe35z5Zc6tTJpabi4d"
+        "name": "Por Andar de Patas Negras",
+        "url": "https://open.spotify.com/album/58WLAwlsDcs6vKSNBkIzP7"
       },
       "artists": [
         {
-          "name": "J Matt",
-          "url": "https://open.spotify.com/artist/7yx74uBZexx52wjBFKoe96"
+          "name": "Los tremendos laureles",
+          "url": "https://open.spotify.com/artist/6kj1gcKlqrvaKAMbBNgp2U"
         }
       ],
-      "duration_ms": 177711,
-      "name": "Me Opongo",
-      "url": "https://open.spotify.com/track/2zpxH79G1hf1XcbT5v4Jd7"
+      "duration_ms": 234466,
+      "name": "Por Andar de Patas Negras",
+      "url": "https://open.spotify.com/track/6Bm88gtarbeSbIcILdoe7K"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1471,6 +1455,22 @@
       "duration_ms": 160000,
       "name": "El \u00daltimo Trago",
       "url": "https://open.spotify.com/track/3jQOI7vNZXMWy3ETXHVCGR"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Me Opongo",
+        "url": "https://open.spotify.com/album/68sJRe35z5Zc6tTJpabi4d"
+      },
+      "artists": [
+        {
+          "name": "J Matt",
+          "url": "https://open.spotify.com/artist/7yx74uBZexx52wjBFKoe96"
+        }
+      ],
+      "duration_ms": 177711,
+      "name": "Me Opongo",
+      "url": "https://open.spotify.com/track/2zpxH79G1hf1XcbT5v4Jd7"
     },
     {
       "added_at": "2026-11-20 03:00:50",

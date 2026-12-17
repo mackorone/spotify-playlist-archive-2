@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6tPTxr8qwRe.md) - [plain]
 
 > sweet\. sharp\. unbothered \- Ella Red on the cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 522,357 likes - 50 songs - 2 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 522,340 likes - 50 songs - 2 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6tPTxr8qwRe.md) - [plain]
 | 49 | [expectations](https://open.spotify.com/track/25nbeJzxF3dwvtTq57QKZi) | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG) | [you seem pretty sad for a girl so in love](https://open.spotify.com/album/3WZZF72ihlKPZBS4zSsNHl) | 3:41 |
 | 50 | [Bender](https://open.spotify.com/track/3lc0I6QEKB8BAp8342J8N6) | [UPSAHL](https://open.spotify.com/artist/1294QqYm1VuxxjRiL9M0h9) | [Bender](https://open.spotify.com/album/0s4rVGY7s4aqu4kNLKCAEJ) | 2:10 |
 
-Snapshot ID: `AAAAAFoxD5V4/AE6dwzDrnAyg/1xIyya`
+Snapshot ID: `AAAAAGBsaocCMXbIvfwA1JfvoktG3Gem`

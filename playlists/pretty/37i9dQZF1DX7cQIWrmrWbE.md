@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7cQIWrmrWbE.md) - [plain]
 
 > Sólo éxitos colombianos aquí 🇨🇴 Foto: Yeison Jimenez
 
-[Spotify](https://open.spotify.com/user/spotify) - 405 likes - 50 songs - 3 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 468 likes - 50 songs - 3 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7cQIWrmrWbE.md) - [plain]
 | 49 | [Ni Tengo Ni Necesito](https://open.spotify.com/track/6829KtrgNt2ZwrsE19nTEd) | [Yeison Jimenez](https://open.spotify.com/artist/3SEztK9fNxg81qZ8qETGNT) | [Quinto Elemento \(Deluxe\)](https://open.spotify.com/album/2202BXQpm7R0eKyyZk5BlX) | 3:21 |
 | 50 | [Mal Amor](https://open.spotify.com/track/1j4XwpoLvqdkWllikDu7Rm) | [Luis Alberto Posada](https://open.spotify.com/artist/70OAdYggwWl6EApsgp1jNX) | [Mal Amor](https://open.spotify.com/album/6ImNw6NsqZ93Wxj2fGoNhV) | 2:41 |
 
-Snapshot ID: `AAAAAIGGD8BaAkXw55qqGaDap4bBrlgA`
+Snapshot ID: `AAAAACBhG/Xu81dpMKsH0A7CvDVkj7F8`

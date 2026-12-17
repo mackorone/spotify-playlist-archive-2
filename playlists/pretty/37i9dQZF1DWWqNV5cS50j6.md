@@ -4,26 +4,26 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqNV5cS50j6.md) - [plain]
 
 > Alternative indie music etc\. Cover: Ethel Cain
 
-[Spotify](https://open.spotify.com/user/spotify) - 733,240 likes - 101 songs - 5 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 733,228 likes - 101 songs - 5 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [KRAZY AUDIO](https://open.spotify.com/track/6SNVWeOAQzgxdKR35bpLuG) | [Dyltwosix](https://open.spotify.com/artist/00J6Tan9XAjt4RDwcWUqmj) | [KRAZY AUDIO](https://open.spotify.com/album/1GZ77sNvSytJg39nRCad17) | 2:47 |
-| 2 | [Punish II](https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42) | [Ethel Cain](https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2) | [Punish II](https://open.spotify.com/album/1WgtwZ7ImVXSVa5F7fo8es) | 8:35 |
-| 3 | [his student](https://open.spotify.com/track/743ayWLb6x7DfW8Oirb3fh) | [serpentwithfeet](https://open.spotify.com/artist/1O9iHQjrVuiAYOJFCBeFSl) | [sentinel](https://open.spotify.com/album/0OuGrDXwswecpwiIIZjlfg) | 2:23 |
-| 4 | [But I Do](https://open.spotify.com/track/4pcWpybtfsl6aHjpQdLW4N) | [Balu Brigada](https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2) | [Portal \(The Otherside\)](https://open.spotify.com/album/0ZFDP9AMruebDwTTP3Qxzc) | 2:08 |
-| 5 | [Click](https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD) | [yeule](https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X) | [a+e](https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT) | 3:05 |
-| 6 | [SHOW LUV](https://open.spotify.com/track/5QnN8xPK2VUxnejqNSaDyW) | [cleopatrick](https://open.spotify.com/artist/6VTvaLJ9arNmKi8e1ekOwW) | [SHOW LUV](https://open.spotify.com/album/66ozKvqVBY3KyLZx6HKdrk) | 2:24 |
-| 7 | [Escape From Steeltown](https://open.spotify.com/track/06Neqz0bl0tKqYrTL7xUSr) | [Death From Above 1979](https://open.spotify.com/artist/18H0sAptzdwid08XGg1Lcj) | [Escape From Steeltown](https://open.spotify.com/album/0JdW4roTABNbLnVvlnuXec) | 3:37 |
-| 8 | [4 it burns you](https://open.spotify.com/track/11C2bUgViCi7rOYZlraAUI) | [nowhere else to be](https://open.spotify.com/artist/5NfvuQIqXTZotSdszPEpHw) | [4 it burns you](https://open.spotify.com/album/4oMo5BmTVnPYytZWe9eQ6c) | 3:35 |
-| 9 | [ur over reactin](https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 2:46 |
-| 10 | [falling](https://open.spotify.com/track/76JzyzpoeFSH8oTr907AjL) | [Jausont](https://open.spotify.com/artist/2nlBdWDmJlDxt4ZLBUw5j2) | [falling](https://open.spotify.com/album/3aBU8KeGdPIwlgvQCOGDSf) | 1:56 |
-| 11 | [Plastic Poppies](https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [Plastic Poppies](https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG) | 3:01 |
-| 12 | [Jeffrey's Son](https://open.spotify.com/track/0uWDR6hzMrPWhgBiT6J9Zs) | [Louis Ottley](https://open.spotify.com/artist/6lq9zv8FElQShSuFYolkp5) | [Jeffrey's Son](https://open.spotify.com/album/7mrAbnESZTPGefHcHbLETf) | 3:17 |
-| 13 | [Queen Cong](https://open.spotify.com/track/27l4R5mKqUiLvmgIaupN2l) | [DVTR](https://open.spotify.com/artist/2qLPU8fMazHXW2IzNklrZF) | [Queen Cong](https://open.spotify.com/album/7kOcnFHtNzfTFJT9Ywr2V7) | 2:41 |
-| 14 | [SPOOO0OOOOF](https://open.spotify.com/track/4t8uO5Qi5QfW7w89ahJLjc) | [Saya Gray](https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl) | [QWERTY III](https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY) | 4:08 |
-| 15 | [KILLING GOD WITH COMPUTERS](https://open.spotify.com/track/45wasIhGDIplDfMXXAaiEJ) | [Grimes](https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab) | [爱](https://open.spotify.com/album/2Y8q8UKpgrmPGV8mFchvIj) | 3:17 |
-| 16 | [sometimes memory fails me sometimes](https://open.spotify.com/track/1jyRl8bzrzFVJMintuOrv2) | [if i was a pony](https://open.spotify.com/artist/3t3zwTenPUimx09zxB0hRA) | [sometimes memory fails me sometimes](https://open.spotify.com/album/6PhYPDKJaoSqLXXAABbg1K) | 3:16 |
+| 1 | [Punish II](https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42) | [Ethel Cain](https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2) | [Punish II](https://open.spotify.com/album/1WgtwZ7ImVXSVa5F7fo8es) | 8:35 |
+| 2 | [his student](https://open.spotify.com/track/743ayWLb6x7DfW8Oirb3fh) | [serpentwithfeet](https://open.spotify.com/artist/1O9iHQjrVuiAYOJFCBeFSl) | [sentinel](https://open.spotify.com/album/0OuGrDXwswecpwiIIZjlfg) | 2:23 |
+| 3 | [But I Do](https://open.spotify.com/track/4pcWpybtfsl6aHjpQdLW4N) | [Balu Brigada](https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2) | [Portal \(The Otherside\)](https://open.spotify.com/album/0ZFDP9AMruebDwTTP3Qxzc) | 2:08 |
+| 4 | [Click](https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD) | [yeule](https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X) | [a+e](https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT) | 3:05 |
+| 5 | [SHOW LUV](https://open.spotify.com/track/5QnN8xPK2VUxnejqNSaDyW) | [cleopatrick](https://open.spotify.com/artist/6VTvaLJ9arNmKi8e1ekOwW) | [SHOW LUV](https://open.spotify.com/album/66ozKvqVBY3KyLZx6HKdrk) | 2:24 |
+| 6 | [Escape From Steeltown](https://open.spotify.com/track/06Neqz0bl0tKqYrTL7xUSr) | [Death From Above 1979](https://open.spotify.com/artist/18H0sAptzdwid08XGg1Lcj) | [Escape From Steeltown](https://open.spotify.com/album/0JdW4roTABNbLnVvlnuXec) | 3:37 |
+| 7 | [4 it burns you](https://open.spotify.com/track/11C2bUgViCi7rOYZlraAUI) | [nowhere else to be](https://open.spotify.com/artist/5NfvuQIqXTZotSdszPEpHw) | [4 it burns you](https://open.spotify.com/album/4oMo5BmTVnPYytZWe9eQ6c) | 3:35 |
+| 8 | [ur over reactin](https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 2:46 |
+| 9 | [falling](https://open.spotify.com/track/76JzyzpoeFSH8oTr907AjL) | [Jausont](https://open.spotify.com/artist/2nlBdWDmJlDxt4ZLBUw5j2) | [falling](https://open.spotify.com/album/3aBU8KeGdPIwlgvQCOGDSf) | 1:56 |
+| 10 | [Plastic Poppies](https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [Plastic Poppies](https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG) | 3:01 |
+| 11 | [Jeffrey's Son](https://open.spotify.com/track/0uWDR6hzMrPWhgBiT6J9Zs) | [Louis Ottley](https://open.spotify.com/artist/6lq9zv8FElQShSuFYolkp5) | [Jeffrey's Son](https://open.spotify.com/album/7mrAbnESZTPGefHcHbLETf) | 3:17 |
+| 12 | [Queen Cong](https://open.spotify.com/track/27l4R5mKqUiLvmgIaupN2l) | [DVTR](https://open.spotify.com/artist/2qLPU8fMazHXW2IzNklrZF) | [Queen Cong](https://open.spotify.com/album/7kOcnFHtNzfTFJT9Ywr2V7) | 2:41 |
+| 13 | [SPOOO0OOOOF](https://open.spotify.com/track/4t8uO5Qi5QfW7w89ahJLjc) | [Saya Gray](https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl) | [QWERTY III](https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY) | 4:08 |
+| 14 | [KILLING GOD WITH COMPUTERS](https://open.spotify.com/track/45wasIhGDIplDfMXXAaiEJ) | [Grimes](https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab) | [爱](https://open.spotify.com/album/2Y8q8UKpgrmPGV8mFchvIj) | 3:17 |
+| 15 | [sometimes memory fails me sometimes](https://open.spotify.com/track/1jyRl8bzrzFVJMintuOrv2) | [if i was a pony](https://open.spotify.com/artist/3t3zwTenPUimx09zxB0hRA) | [sometimes memory fails me sometimes](https://open.spotify.com/album/6PhYPDKJaoSqLXXAABbg1K) | 3:16 |
+| 16 | [KRAZY AUDIO](https://open.spotify.com/track/6SNVWeOAQzgxdKR35bpLuG) | [Dyltwosix](https://open.spotify.com/artist/00J6Tan9XAjt4RDwcWUqmj) | [KRAZY AUDIO](https://open.spotify.com/album/1GZ77sNvSytJg39nRCad17) | 2:47 |
 | 17 | [Again & again & again](https://open.spotify.com/track/2GOjLejkasSISpi2YKpbVy) | [Deadin Dogyears](https://open.spotify.com/artist/1zB26j1lx6VfX3DW48Gc4N) | [Fun ways to get to heaven](https://open.spotify.com/album/5hxnVQA8krtRxIPjzuYxPA) | 2:16 |
 | 18 | [dressing gown](https://open.spotify.com/track/519GxthZryPOXvAdL28iyr) | [earfzilla](https://open.spotify.com/artist/65SDZetBIC5qK27DoJUx0f), [Rejjie Snow](https://open.spotify.com/artist/3lLHpTOJ11tWiUNGYN14gt) | [the after glow](https://open.spotify.com/album/2OYqbmOlEATNjnA9OVC18F) | 2:41 |
 | 19 | [Sky Pie](https://open.spotify.com/track/3uGpgNim59nmmjVueA2V8v) | [646yf4t](https://open.spotify.com/artist/4obW4V3i8LGRVJbWClPclF) | [Sky Pie](https://open.spotify.com/album/1P5ZdU3PSZCorhye1F74Go) | 3:00 |
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqNV5cS50j6.md) - [plain]
 | 100 | [playing field](https://open.spotify.com/track/3ZiLgOMfnct7PvKOE8LBbZ) | [Souly Had](https://open.spotify.com/artist/20WmX0l9JgOpehDOAXY6iO) | [playing field](https://open.spotify.com/album/4YRi7JwpwmtRVw0VvgWfUB) | 2:32 |
 | 101 | [Head Up \(feat\. EKKSTACY\)](https://open.spotify.com/track/0olie3vMDEjcdfi5rxxCQ8) | [Passion Mango](https://open.spotify.com/artist/1duhcJbPuZ66kIsntXd9zn), [EKKSTACY](https://open.spotify.com/artist/0ynzbXwyCzxicMKHBoOkSH) | [Head Up \(feat\. EKKSTACY\)](https://open.spotify.com/album/6jRIQx7QxpBm5cvWqfGDlU) | 1:56 |
 
-Snapshot ID: `AAAAAKk9Eyiimw9IVZL1V3cU7PExF6nI`
+Snapshot ID: `AAAAAE4J/n2X2EiCaxVtYNTPKflNLS/b`

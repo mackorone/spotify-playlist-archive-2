@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3oRZ26ZzwxF.md) - [plain]
 
 > Le meilleur du rap africain francophone\. Photo : Fior 2 Bior
 
-[Spotify](https://open.spotify.com/user/spotify) - 82,011 likes - 50 songs - 2 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 82,039 likes - 50 songs - 2 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3oRZ26ZzwxF.md) - [plain]
 | 49 | [Kpata](https://open.spotify.com/track/3Nd7IvJxKDe9qt9DuQiwBG) | [Absalome](https://open.spotify.com/artist/4gRqfCC58O5xKxB4Bmelys) | [New swagger](https://open.spotify.com/album/6arwBXKIJR5b6XkBCLZJZd) | 2:12 |
 | 50 | [Laissez tomber](https://open.spotify.com/track/3ieWQzxtsAoLcSpAsM0EeE) | [Phenomeno](https://open.spotify.com/artist/2xANA66yJAkNhm6GBytFEh), [SNOVA](https://open.spotify.com/artist/0xuWh7v3WZAjhTdxVdVlL3), [ADB](https://open.spotify.com/artist/3rNdf6wK0vycXyi6Di7VOL) | [Laissez tomber](https://open.spotify.com/album/0ombc45C5IESKMRhnDoC7O) | 3:29 |
 
-Snapshot ID: `AAAAAFu7JaEZx6CMRFYQOhKg2h7AGwZU`
+Snapshot ID: `AAAAAHCqFSp73hZ4HCduJYcmvYpoPqFG`

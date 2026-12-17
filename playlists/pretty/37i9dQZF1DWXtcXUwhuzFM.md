@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 
 > Uutta musaa tarjoilevat Dw, helmi marleena, finnjävel..\. ja moni muu  🎶
 
-[Spotify](https://open.spotify.com/user/spotify) - 109,281 likes - 50 songs - 2 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 109,274 likes - 50 songs - 2 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 | 49 | [Sweet Liberation](https://open.spotify.com/track/1qE7cbKvs6LxNN3lqGov8n) | [metakomplex](https://open.spotify.com/artist/40E6NxTAYZqaloYL76otLg) | [Sweet Liberation](https://open.spotify.com/album/7ujkGQpBVmnWHfoGHRU32r) | 3:19 |
 | 50 | [Gone for Good](https://open.spotify.com/track/6E6ItgxBq0hvTHKEslsj8n) | [WOLFRAM](https://open.spotify.com/artist/5xC0HI5b5LG3eEq3UKvJl6) | [Gone For Good](https://open.spotify.com/album/6I7XzyAjRdZgjriKm7JHyy) | 3:38 |
 
-Snapshot ID: `AAAAAKmvY7H2PI7hFd9DHk/lp1peCjvn`
+Snapshot ID: `AAAAACqGGfikolW4mMSgJkbk1tbWbbXr`

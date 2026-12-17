@@ -1,12 +1,12 @@
 {
   "description": "A collection of tracks produced with the legendary TB-303 rhythm composer. Cover: Richie Hawtin",
-  "num_followers": 155285,
+  "num_followers": 155312,
   "original_name": "303 Classics",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHq0McTdouJNW1xe6MNC2BXpHDxy",
+  "snapshot_id": "AAAAAMRkz+YGG1tGtyvOD+xwXpXOZ8Wy",
   "tracks": [
     {
       "added_at": "2024-07-10 08:16:23",
@@ -187,22 +187,6 @@
     {
       "added_at": "2024-07-10 08:16:23",
       "album": {
-        "name": "Do I Do",
-        "url": "https://open.spotify.com/album/1HVxSZYaIqn7ckoaIUhy5C"
-      },
-      "artists": [
-        {
-          "name": "Maurice McGee",
-          "url": "https://open.spotify.com/artist/5LjPmruRksinKkKw8s81H2"
-        }
-      ],
-      "duration_ms": 434999,
-      "name": "Do I Do - Extended Mix",
-      "url": "https://open.spotify.com/track/26qBSwDTiiydtbXibx6fuq"
-    },
-    {
-      "added_at": "2024-07-10 08:16:23",
-      "album": {
         "name": "Alientronic",
         "url": "https://open.spotify.com/album/72KCHzc8HIXxkpkErPbnPy"
       },
@@ -215,6 +199,22 @@
       "duration_ms": 382531,
       "name": "Bowie in Harmony",
       "url": "https://open.spotify.com/track/0h3h7Mcu8m3Iw6MUQAWbsK"
+    },
+    {
+      "added_at": "2024-07-10 08:16:23",
+      "album": {
+        "name": "Do I Do",
+        "url": "https://open.spotify.com/album/1HVxSZYaIqn7ckoaIUhy5C"
+      },
+      "artists": [
+        {
+          "name": "Maurice McGee",
+          "url": "https://open.spotify.com/artist/5LjPmruRksinKkKw8s81H2"
+        }
+      ],
+      "duration_ms": 434999,
+      "name": "Do I Do - Extended Mix",
+      "url": "https://open.spotify.com/track/26qBSwDTiiydtbXibx6fuq"
     },
     {
       "added_at": "2024-07-10 08:16:23",
@@ -427,22 +427,6 @@
     {
       "added_at": "2024-07-10 08:16:23",
       "album": {
-        "name": "Rip It Up",
-        "url": "https://open.spotify.com/album/2O1rwWqABLUHmFnmQxOt6F"
-      },
-      "artists": [
-        {
-          "name": "Orange Juice",
-          "url": "https://open.spotify.com/artist/2u7xZP39dtED9EuRX9MUwu"
-        }
-      ],
-      "duration_ms": 320413,
-      "name": "Rip It Up",
-      "url": "https://open.spotify.com/track/1eamsmwcYYhJwTgMFdQ6YN"
-    },
-    {
-      "added_at": "2024-07-10 08:16:23",
-      "album": {
         "name": "Higher State Of Consciousness",
         "url": "https://open.spotify.com/album/4htflXo3O3hAac1OzNiz0S"
       },
@@ -455,6 +439,22 @@
       "duration_ms": 377960,
       "name": "Higher State of Consciousness - Tweekin Acid Funk",
       "url": "https://open.spotify.com/track/3j8MepYimsCw55JuRz7ZuD"
+    },
+    {
+      "added_at": "2024-07-10 08:16:23",
+      "album": {
+        "name": "Rip It Up",
+        "url": "https://open.spotify.com/album/2O1rwWqABLUHmFnmQxOt6F"
+      },
+      "artists": [
+        {
+          "name": "Orange Juice",
+          "url": "https://open.spotify.com/artist/2u7xZP39dtED9EuRX9MUwu"
+        }
+      ],
+      "duration_ms": 320413,
+      "name": "Rip It Up",
+      "url": "https://open.spotify.com/track/1eamsmwcYYhJwTgMFdQ6YN"
     },
     {
       "added_at": "2024-07-10 08:16:23",

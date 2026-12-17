@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBKF9yWSvWR.md) - [plain]
 
 > Wekelijkse update met de beste Indie releases\. Cover: Ão
 
-[Spotify](https://open.spotify.com/user/spotify) - 103,790 likes - 100 songs - 5 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 103,785 likes - 100 songs - 5 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBKF9yWSvWR.md) - [plain]
 | 99 | [Halloween](https://open.spotify.com/track/0FFk4hXxZMHSdnngEg0COM) | [sarsan](https://open.spotify.com/artist/7sUazUvYcDpt2rb46jDPk0) | [Halloween](https://open.spotify.com/album/4YKfdLJqmtqPdZyhOTxGoc) | 3:25 |
 | 100 | [milk song](https://open.spotify.com/track/41NkKY7XckknHuM9MznKlL) | [FEMI](https://open.spotify.com/artist/0d4PHPVdZaJylLDOJUd2Yw) | [milk song](https://open.spotify.com/album/031A1YrvCP52bjYgQR5oJD) | 3:30 |
 
-Snapshot ID: `AAAAACwQziXFdXb1yDUvRrxDy+f3VSAX`
+Snapshot ID: `AAAAAKfOHEKEHmq1Ni0tKjUpd2TtTH4a`

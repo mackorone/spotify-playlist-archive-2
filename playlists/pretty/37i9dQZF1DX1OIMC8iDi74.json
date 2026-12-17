@@ -1,12 +1,12 @@
 {
   "description": "The best of electronic trap \ud83e\ude77 with ISOxo",
-  "num_followers": 867582,
+  "num_followers": 867517,
   "original_name": "Trap Mojito",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJIvAEzW2JIVO4wRQme+nLobnRkj",
+  "snapshot_id": "AAAAADHKnnPGpKCiMLa6yTEud5rehgOE",
   "tracks": [
     {
       "added_at": "2026-12-11 19:27:45",
@@ -1351,38 +1351,6 @@
     {
       "added_at": "2026-12-11 19:27:45",
       "album": {
-        "name": "NASTY",
-        "url": "https://open.spotify.com/album/7n9AqmiAkhwFbWNFaS9BZP"
-      },
-      "artists": [
-        {
-          "name": "HerShe",
-          "url": "https://open.spotify.com/artist/572W2DIMj2JYViwkIpae6J"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "NASTY",
-      "url": "https://open.spotify.com/track/5bLtHN2kDNecQc1J4bVwgK"
-    },
-    {
-      "added_at": "2026-12-11 19:27:45",
-      "album": {
-        "name": "DOPAMINE++",
-        "url": "https://open.spotify.com/album/6eMsuTTLUDP2IyUpniYuqF"
-      },
-      "artists": [
-        {
-          "name": "Juelz",
-          "url": "https://open.spotify.com/artist/04p1jV00pBnrmh2rKl0jnT"
-        }
-      ],
-      "duration_ms": 202285,
-      "name": "DOPAMINE++",
-      "url": "https://open.spotify.com/track/22ruxNj3CULTE2dAM1r9aw"
-    },
-    {
-      "added_at": "2026-12-11 19:27:45",
-      "album": {
         "name": "Like This",
         "url": "https://open.spotify.com/album/4Y59xcMEyR5gPt6CNIXsHe"
       },
@@ -1403,6 +1371,22 @@
     {
       "added_at": "2026-12-11 19:27:45",
       "album": {
+        "name": "DOPAMINE++",
+        "url": "https://open.spotify.com/album/6eMsuTTLUDP2IyUpniYuqF"
+      },
+      "artists": [
+        {
+          "name": "Juelz",
+          "url": "https://open.spotify.com/artist/04p1jV00pBnrmh2rKl0jnT"
+        }
+      ],
+      "duration_ms": 202285,
+      "name": "DOPAMINE++",
+      "url": "https://open.spotify.com/track/22ruxNj3CULTE2dAM1r9aw"
+    },
+    {
+      "added_at": "2026-12-11 19:27:45",
+      "album": {
         "name": "Again? Fuck.",
         "url": "https://open.spotify.com/album/1K54uyGq1b2vDilMxXfSsU"
       },
@@ -1415,6 +1399,22 @@
       "duration_ms": 172901,
       "name": "Again? Fuck.",
       "url": "https://open.spotify.com/track/2iHtOWx257QVfwWcp8ZF7X"
+    },
+    {
+      "added_at": "2026-12-11 19:27:45",
+      "album": {
+        "name": "NASTY",
+        "url": "https://open.spotify.com/album/7n9AqmiAkhwFbWNFaS9BZP"
+      },
+      "artists": [
+        {
+          "name": "HerShe",
+          "url": "https://open.spotify.com/artist/572W2DIMj2JYViwkIpae6J"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "NASTY",
+      "url": "https://open.spotify.com/track/5bLtHN2kDNecQc1J4bVwgK"
     },
     {
       "added_at": "2026-12-11 19:27:45",
@@ -1435,30 +1435,6 @@
       "duration_ms": 186400,
       "name": "Teeth",
       "url": "https://open.spotify.com/track/7GtlY90JxaXqp7OvIR2b75"
-    },
-    {
-      "added_at": "2026-12-11 19:27:45",
-      "album": {
-        "name": "STFU",
-        "url": "https://open.spotify.com/album/78Ah2H8nFHI8xoUkm4JuVQ"
-      },
-      "artists": [
-        {
-          "name": "HerShe",
-          "url": "https://open.spotify.com/artist/572W2DIMj2JYViwkIpae6J"
-        },
-        {
-          "name": "Bass Ventura",
-          "url": "https://open.spotify.com/artist/3IrnsrWAiZZpf4yAJhpIjj"
-        },
-        {
-          "name": "Feel Suite",
-          "url": "https://open.spotify.com/artist/3ZntMOLv6WfoECBtffzGvV"
-        }
-      ],
-      "duration_ms": 219428,
-      "name": "STFU",
-      "url": "https://open.spotify.com/track/0ORl1LSkjtc89HsATWnQhe"
     },
     {
       "added_at": "2026-12-11 19:27:45",
@@ -1515,6 +1491,30 @@
     {
       "added_at": "2026-12-11 19:27:45",
       "album": {
+        "name": "STFU",
+        "url": "https://open.spotify.com/album/78Ah2H8nFHI8xoUkm4JuVQ"
+      },
+      "artists": [
+        {
+          "name": "HerShe",
+          "url": "https://open.spotify.com/artist/572W2DIMj2JYViwkIpae6J"
+        },
+        {
+          "name": "Bass Ventura",
+          "url": "https://open.spotify.com/artist/3IrnsrWAiZZpf4yAJhpIjj"
+        },
+        {
+          "name": "Feel Suite",
+          "url": "https://open.spotify.com/artist/3ZntMOLv6WfoECBtffzGvV"
+        }
+      ],
+      "duration_ms": 219428,
+      "name": "STFU",
+      "url": "https://open.spotify.com/track/0ORl1LSkjtc89HsATWnQhe"
+    },
+    {
+      "added_at": "2026-12-11 19:27:45",
+      "album": {
         "name": "YA BODY",
         "url": "https://open.spotify.com/album/4wpE3IlFOM1T571dAN94xU"
       },
@@ -1527,6 +1527,22 @@
       "duration_ms": 183165,
       "name": "YA BODY",
       "url": "https://open.spotify.com/track/07jKK0hViPo33S5Y35QyvB"
+    },
+    {
+      "added_at": "2026-12-11 19:27:45",
+      "album": {
+        "name": "BITE (MY STYLE)",
+        "url": "https://open.spotify.com/album/2WGNVmijdmBF4Qox8aQZWO"
+      },
+      "artists": [
+        {
+          "name": "Tisoki",
+          "url": "https://open.spotify.com/artist/0XW7mqhbaQnRtHmwfAVg64"
+        }
+      ],
+      "duration_ms": 148514,
+      "name": "BITE (MY STYLE)",
+      "url": "https://open.spotify.com/track/0prQSBXEepgAXAxFRbiHET"
     },
     {
       "added_at": "2026-12-11 19:27:45",
@@ -1547,22 +1563,6 @@
       "duration_ms": 171000,
       "name": "Disaster",
       "url": "https://open.spotify.com/track/65Ga5ZT9oE2zZVC1nCHxW7"
-    },
-    {
-      "added_at": "2026-12-11 19:27:45",
-      "album": {
-        "name": "BITE (MY STYLE)",
-        "url": "https://open.spotify.com/album/2WGNVmijdmBF4Qox8aQZWO"
-      },
-      "artists": [
-        {
-          "name": "Tisoki",
-          "url": "https://open.spotify.com/artist/0XW7mqhbaQnRtHmwfAVg64"
-        }
-      ],
-      "duration_ms": 148514,
-      "name": "BITE (MY STYLE)",
-      "url": "https://open.spotify.com/track/0prQSBXEepgAXAxFRbiHET"
     },
     {
       "added_at": "2026-12-11 19:27:45",
@@ -1743,6 +1743,22 @@
     {
       "added_at": "2026-12-11 19:27:45",
       "album": {
+        "name": "Lost With You",
+        "url": "https://open.spotify.com/album/3YXPXr6pTSr5G8orBamN9c"
+      },
+      "artists": [
+        {
+          "name": "RemK",
+          "url": "https://open.spotify.com/artist/4IVi10Tw5s4iwiPUvh6DcF"
+        }
+      ],
+      "duration_ms": 190344,
+      "name": "Lost With You",
+      "url": "https://open.spotify.com/track/6WpyVqYpxKmZtKyUvHJIK3"
+    },
+    {
+      "added_at": "2026-12-11 19:27:45",
+      "album": {
         "name": "FADE AWAY",
         "url": "https://open.spotify.com/album/6rzxWi6JhrrGJ0KIsPKmm6"
       },
@@ -1763,18 +1779,18 @@
     {
       "added_at": "2026-12-11 19:27:45",
       "album": {
-        "name": "Lost With You",
-        "url": "https://open.spotify.com/album/3YXPXr6pTSr5G8orBamN9c"
+        "name": "CHARIOT",
+        "url": "https://open.spotify.com/album/6rxJtynr8rSzkzwecAtUYA"
       },
       "artists": [
         {
-          "name": "RemK",
-          "url": "https://open.spotify.com/artist/4IVi10Tw5s4iwiPUvh6DcF"
+          "name": "ROSSY",
+          "url": "https://open.spotify.com/artist/4wJ7gER76tRe6yTO87KySS"
         }
       ],
-      "duration_ms": 190344,
-      "name": "Lost With You",
-      "url": "https://open.spotify.com/track/6WpyVqYpxKmZtKyUvHJIK3"
+      "duration_ms": 144000,
+      "name": "move! (that body)",
+      "url": "https://open.spotify.com/track/3X4OWjiycrvZ4VLwFvZnwn"
     },
     {
       "added_at": "2026-12-11 19:27:45",
@@ -1795,22 +1811,6 @@
     {
       "added_at": "2026-12-11 19:27:45",
       "album": {
-        "name": "CHARIOT",
-        "url": "https://open.spotify.com/album/6rxJtynr8rSzkzwecAtUYA"
-      },
-      "artists": [
-        {
-          "name": "ROSSY",
-          "url": "https://open.spotify.com/artist/4wJ7gER76tRe6yTO87KySS"
-        }
-      ],
-      "duration_ms": 144000,
-      "name": "move! (that body)",
-      "url": "https://open.spotify.com/track/3X4OWjiycrvZ4VLwFvZnwn"
-    },
-    {
-      "added_at": "2026-12-11 19:27:45",
-      "album": {
         "name": "Dead To Me",
         "url": "https://open.spotify.com/album/34OpgsgQ6B578xOcX2IYg5"
       },
@@ -1823,22 +1823,6 @@
       "duration_ms": 179142,
       "name": "Dead To Me",
       "url": "https://open.spotify.com/track/2Q4N4dG8jJegNGNgyToYaq"
-    },
-    {
-      "added_at": "2026-12-11 19:27:45",
-      "album": {
-        "name": "OK",
-        "url": "https://open.spotify.com/album/1vgT9EDIH0c1yJRf3uY8X7"
-      },
-      "artists": [
-        {
-          "name": "d\u00eatre",
-          "url": "https://open.spotify.com/artist/22H63n9LhxdWcljuWiNNGT"
-        }
-      ],
-      "duration_ms": 186857,
-      "name": "OK",
-      "url": "https://open.spotify.com/track/3YdNUZRZC1sMFovoSLouc6"
     },
     {
       "added_at": "2026-12-11 19:27:45",
@@ -1859,6 +1843,22 @@
       "duration_ms": 153600,
       "name": "Work",
       "url": "https://open.spotify.com/track/2jrLfQLB3WUpaM9mDqGHp7"
+    },
+    {
+      "added_at": "2026-12-11 19:27:45",
+      "album": {
+        "name": "OK",
+        "url": "https://open.spotify.com/album/1vgT9EDIH0c1yJRf3uY8X7"
+      },
+      "artists": [
+        {
+          "name": "d\u00eatre",
+          "url": "https://open.spotify.com/artist/22H63n9LhxdWcljuWiNNGT"
+        }
+      ],
+      "duration_ms": 186857,
+      "name": "OK",
+      "url": "https://open.spotify.com/track/3YdNUZRZC1sMFovoSLouc6"
     },
     {
       "added_at": "2026-12-11 19:27:45",

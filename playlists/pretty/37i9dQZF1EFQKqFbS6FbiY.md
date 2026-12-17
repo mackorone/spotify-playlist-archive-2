@@ -88,8 +88,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQKqFbS6FbiY.md) - [plain]
 | 78 | [Olhinho](https://open.spotify.com/track/7bZLQKEla9Gqujzr9hkiwr) | [Henrique & Diego](https://open.spotify.com/artist/1D6vAeVUcgMbSx80IA3Zun) | [Lado A Lado B](https://open.spotify.com/album/08E0qayBJSRJYaltlqJTEB) | 2:19 |
 | 79 | [Língua Queimada](https://open.spotify.com/track/45sOab1v3J6GRvFfWHrnH1) | [Luiz Henrique e Leo](https://open.spotify.com/artist/33B3KPKVeM767cWl2qSatO) | [Língua Queimada](https://open.spotify.com/album/08goghx28fAEVJFlo5YrZM) | 3:04 |
 | 80 | [O Cara da Biz](https://open.spotify.com/track/2N1hTzacIUrtw0N0PsOS4e) | [Rainha Musical](https://open.spotify.com/artist/6YcDJECD5zRgzJEg00ugSO) | [O Cara da Biz](https://open.spotify.com/album/56uoFdch4ZpgibhaedBhki) | 2:01 |
-| 81 | [Tá Ruim Mas Tá Bom](https://open.spotify.com/track/0HMHpMWeiLXSrQZlIulq4p) | [Israel Novaes](https://open.spotify.com/artist/3hWuWrOOgSCDkP5iqEHxMy) | [Tá Ruim Mas Tá Bom](https://open.spotify.com/album/3EYEtudFP3vsiItVwgUe6v) | 2:43 |
-| 82 | [Chave De Perna \- Ao Vivo](https://open.spotify.com/track/0FxIrjvRminwd9sRz1pkP1) | [Felipe e Rodrigo](https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F) | [No Sentimento, Vol\. 1 \(Ao Vivo\)](https://open.spotify.com/album/3ZK0m5xCu8No3nRXsTKJBX) | 2:12 |
+| 81 | [Chave De Perna \- Ao Vivo](https://open.spotify.com/track/0FxIrjvRminwd9sRz1pkP1) | [Felipe e Rodrigo](https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F) | [No Sentimento, Vol\. 1 \(Ao Vivo\)](https://open.spotify.com/album/3ZK0m5xCu8No3nRXsTKJBX) | 2:12 |
+| 82 | [Tá Ruim Mas Tá Bom](https://open.spotify.com/track/0HMHpMWeiLXSrQZlIulq4p) | [Israel Novaes](https://open.spotify.com/artist/3hWuWrOOgSCDkP5iqEHxMy) | [Tá Ruim Mas Tá Bom](https://open.spotify.com/album/3EYEtudFP3vsiItVwgUe6v) | 2:43 |
 | 83 | [Chorona \- Ao Vivo](https://open.spotify.com/track/73oJXal67Wa6DcssUVWjhC) | [JJSV Julian e Juliano](https://open.spotify.com/artist/2qZrYcEfoDil8nmZzqaTio), [Jonathan Pacheco](https://open.spotify.com/artist/2Zyq3ZucGUHbwdg7kgkp18) | [\#20anosJJSV \(Ao Vivo\)](https://open.spotify.com/album/2hSp7VnJxXnzaRtDzzdwWc) | 2:49 |
 | 84 | [Sangue de Gelo](https://open.spotify.com/track/5KwqORf297BLF7x8q7qwGT) | [Leonardo](https://open.spotify.com/artist/2YWOP324cKGfkTo2PydgJR) | [Homem Safado](https://open.spotify.com/album/6qkZJFCo9V8l3VapKKeIRo) | 3:10 |
 | 85 | [Um Cara Entre A Gente \- Ao Vivo](https://open.spotify.com/track/21qeBvYkoGNNzZXJUX44ir) | [Ícaro e Gilmar](https://open.spotify.com/artist/6Wlvsn3IPHiZwAv02lB5eC) | [Ao Vivo Em Barretos](https://open.spotify.com/album/4eF3qrnNZeuMY26lr4v84I) | 3:23 |
@@ -494,4 +494,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQKqFbS6FbiY.md) - [plain]
 | 484 | [Atriz](https://open.spotify.com/track/1MQpRk7UufrJcbGaZz0bAO) | [Raffaow](https://open.spotify.com/artist/0sKN6JacROezQegp6odXKB), [DJ mussa](https://open.spotify.com/artist/2pCvidAw5BIyIdpaYJose1) | [Atriz](https://open.spotify.com/album/2nhQW4WrGNgKN9XIhbLEY4) | 2:16 |
 | 485 | [Empatado](https://open.spotify.com/track/2R2VmRrz86KaWp8bfXFXVQ) | [João Barreto Oficial](https://open.spotify.com/artist/7bTjPVV03uXGSwNaumEmtY) | [Arrochando no São João](https://open.spotify.com/album/21yJnJ6IuFwiDLSD10CiAX) | 2:27 |
 
-Snapshot ID: `AckbnAAAAAAhsboyGnJM0pmwwOLhbMn5`
+Snapshot ID: `Ackf1AAAAABYBH0IRQWtAUN6xnDJC5QQ`

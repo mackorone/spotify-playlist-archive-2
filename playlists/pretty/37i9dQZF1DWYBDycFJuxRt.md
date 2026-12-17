@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 
 > 今週も話題の新曲を最速で。 Cover: Bialystocks \*👉 <a href="https://spice.eplus.jp/articles/351254">連動記事</a>をSPICEでチェック!
 
-[Spotify](https://open.spotify.com/user/spotify) - 256,912 likes - 80 songs - 5 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 256,902 likes - 80 songs - 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 | 79 | [足跡](https://open.spotify.com/track/6BBITeQPsiEs5SenOmxSsi) | [閃光少女](https://open.spotify.com/artist/0BJYZJVFbGIGK6JSK8Z5lY) | [足跡](https://open.spotify.com/album/39RoQm7GVECCjyN2XBJxjh) | 3:30 |
 | 80 | [暮れなずむ](https://open.spotify.com/track/3iRdLAiIDs6Uk9U8uDyFch) | [Brown Basket](https://open.spotify.com/artist/2mJfqewA84cfTX6sUPIyna) | [暮れなずむ](https://open.spotify.com/album/7oZRHEMdt3JvaEk4LMFZXs) | 1:46 |
 
-Snapshot ID: `AAAAANEljRMNg3/GY7as+o4xngAfRK6Y`
+Snapshot ID: `AAAAAOs8mC24p6apsPbBlCUhXNdtD6Sn`

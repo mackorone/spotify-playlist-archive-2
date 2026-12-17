@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqC43bGTcPc.md) - [plain]
 
 > 最新最 HITO 的華語流行歌曲就在這立即收聽！Cover: 徐佳瑩
 
-[Spotify](https://open.spotify.com/user/spotify) - 513,538 likes - 50 songs - 3 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 513,518 likes - 50 songs - 3 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqC43bGTcPc.md) - [plain]
 | 49 | [過了](https://open.spotify.com/track/549PXEwNb1n9lVgF2A20ve) | [Yisa Yu](https://open.spotify.com/artist/75CM5fojYdKYD0xYSFh22Z) | [平原](https://open.spotify.com/album/7neaG3H7pBR5suFQQqiqkV) | 4:49 |
 | 50 | [求放過](https://open.spotify.com/track/3t8xBJWtT4rsY5UXCdG5xB) | [Nine Chen](https://open.spotify.com/artist/4MMQmzYiUiuD8VwjrJu3v6) | [求放過](https://open.spotify.com/album/5CGYvdVrZSsgEXnVePjcxY) | 1:41 |
 
-Snapshot ID: `AAAAAMjAlFU2OHYqkGFCDLxkZSVpfDNt`
+Snapshot ID: `AAAAAN2vGG3DsXqWlzSSRk6fmDiH8tx0`

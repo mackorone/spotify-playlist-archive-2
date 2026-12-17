@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXz9uZQKizRS.md) - [plain]
 
 > Najlepsza świeża polska alternatywa\. Cover: Wojciech Baranowski
 
-[Spotify](https://open.spotify.com/user/spotify) - 131,593 likes - 100 songs - 5 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 131,588 likes - 100 songs - 5 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXz9uZQKizRS.md) - [plain]
 | 99 | [Pech](https://open.spotify.com/track/76SidE9PbrH5B7daxXkOdI) | [Ola Poskrop](https://open.spotify.com/artist/2CJ1ODOHx6DhVpaDJaq6dy) | [Pech](https://open.spotify.com/album/578jT0V2xtB9a5N4U8mozE) | 2:55 |
 | 100 | [365 widoków na przyszłość](https://open.spotify.com/track/03ZOrxyNE9Bo9CVGCpNwDc) | [metro](https://open.spotify.com/artist/5TuV5KauTXLFX1ODD7mEb0) | [365 widoków na przyszłość](https://open.spotify.com/album/5Dxrh7sIALavUQhIyGHLjq) | 3:35 |
 
-Snapshot ID: `AAAAAAWq/3xYn+pCl1eOW+TJ6XaRogHk`
+Snapshot ID: `AAAAANfyGY+pKHxAmQC3ejR92TENPIFb`

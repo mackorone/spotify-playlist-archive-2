@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWPOHP5iEUqt.md) - [plain]
 
 > 
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,767 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 1,768 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAANyM0Mh/K0I0CH3tHR+KFsdJdHY0`
+Snapshot ID: `AAAAAEZEyVkAG66c7Upwngyx3cBTLEYA`

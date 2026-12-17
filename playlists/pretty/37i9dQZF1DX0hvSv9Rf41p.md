@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0hvSv9Rf41p.md) - [plain]
 
 > All things <a href="spotify:genre:0JQ5DAqbMKFCuT8GwyTHgN">bass</a> 🚀🚀 featuring St\. Mary
 
-[Spotify](https://open.spotify.com/user/spotify) - 995,974 likes - 100 songs - 5 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 995,975 likes - 100 songs - 5 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0hvSv9Rf41p.md) - [plain]
 | 45 | [STFU](https://open.spotify.com/track/0ORl1LSkjtc89HsATWnQhe) | [HerShe](https://open.spotify.com/artist/572W2DIMj2JYViwkIpae6J), [Bass Ventura](https://open.spotify.com/artist/3IrnsrWAiZZpf4yAJhpIjj), [Feel Suite](https://open.spotify.com/artist/3ZntMOLv6WfoECBtffzGvV) | [STFU](https://open.spotify.com/album/78Ah2H8nFHI8xoUkm4JuVQ) | 3:39 |
 | 46 | [robert](https://open.spotify.com/track/0S12ej0VG51svKWuDLaufO) | [TYNAN](https://open.spotify.com/artist/5oiSxivTCIoOk5UlMSwzWM), [Samplifire](https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa) | [robert](https://open.spotify.com/album/0s6J0SINRDqwtfEZXWZvV9) | 3:44 |
 | 47 | [Yup](https://open.spotify.com/track/6KeV88IDmSMzyNMt1j3Hyn) | [Dirt Monkey](https://open.spotify.com/artist/5dNqUwGTZcQQ09ecTKkCGH), [Shank Aaron](https://open.spotify.com/artist/21yw8sbZyhtBAemlhNzOuK) | [SKWISH](https://open.spotify.com/album/2d6fyaO2iZGnZdL2DFMetQ) | 3:10 |
-| 48 | [Slipping Away](https://open.spotify.com/track/2nbye27S8Nv1JSrmxl1Ycf) | [Levity](https://open.spotify.com/artist/1PbO7aQiVeKbGp8GYWDL9C), [K.Flay](https://open.spotify.com/artist/0pCNk4D3E2xtszsm6hMsWr) | [Slipping Away](https://open.spotify.com/album/7EXVGfPuGsVuqkEjVIdZak) | 4:19 |
+| 48 | [Slipping Away \(feat\. K.Flay\)](https://open.spotify.com/track/2nbye27S8Nv1JSrmxl1Ycf) | [Levity](https://open.spotify.com/artist/1PbO7aQiVeKbGp8GYWDL9C), [K.Flay](https://open.spotify.com/artist/0pCNk4D3E2xtszsm6hMsWr) | [Slipping Away \(feat\. K.Flay\)](https://open.spotify.com/album/7EXVGfPuGsVuqkEjVIdZak) | 4:19 |
 | 49 | [Within Me](https://open.spotify.com/track/1cBuPq9R59fwfgXkLGvCQE) | [Rival](https://open.spotify.com/artist/4u1nYxjl132D6rcMeYQ6Zz), [Linney](https://open.spotify.com/artist/0vomb9Zaob10lPzxBcIiNb) | [Within Me](https://open.spotify.com/album/36ddS7jyxOHP8C3x5cUI29) | 4:09 |
 | 50 | [Righteous Valkyrie](https://open.spotify.com/track/70jHr7J04Phv1wmf4dajCr) | [Flux Pavilion](https://open.spotify.com/artist/7muzHifhMdnfN1xncRLOqk), [Franky Nuts](https://open.spotify.com/artist/3YZPramylP3cGeVkbykhVZ) | [Fluxiverse Vol.3](https://open.spotify.com/album/5ItWWaavtMgb08YacFWpAM) | 3:49 |
 | 51 | [Hear The Horns \(Persian March\)](https://open.spotify.com/track/2xxPqizW7f19XOk9QooPBE) | [Camo & Krooked](https://open.spotify.com/artist/2N8IPNZTiNo3nj4mreOlHU), [Black Prez](https://open.spotify.com/artist/3kGJGwSmyImKKigpSkKnTz) | [Hear The Horns \(Persian March\)](https://open.spotify.com/album/633Df0iQW3zVKTbsy4jhN3) | 4:00 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0hvSv9Rf41p.md) - [plain]
 | 99 | [All The Things She Said \(Culture Shock Version\)](https://open.spotify.com/track/4hp4cs1fKConq0Cmr4luW9) | [Culture Shock](https://open.spotify.com/artist/6lp2VnIRXXpC9Wz7hSX6RE), [Sarah de Warren](https://open.spotify.com/artist/2V431yZGG08uroH2CZAgur) | [All The Things She Said \(Culture Shock Version\)](https://open.spotify.com/album/4iHVL611SiXiIYtgEJbmRS) | 2:38 |
 | 100 | [Section](https://open.spotify.com/track/13IFfr6kVUSLb19xnQjMk6) | [LYNY](https://open.spotify.com/artist/7xqIp1044Z2vd9v9ZphjLa) | [Section](https://open.spotify.com/album/6jeJlGyVdlYlckrkCou7dT) | 2:54 |
 
-Snapshot ID: `AAAAALd6VSqPQ5n0Mb/PetT73QAgtZYM`
+Snapshot ID: `AAAAAIO7W3hfi1vk/MNCmGXpysNk2WNa`

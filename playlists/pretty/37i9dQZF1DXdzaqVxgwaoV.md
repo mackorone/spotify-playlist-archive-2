@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzaqVxgwaoV.md) - [plain]
 
 > Presentando a: Los Tres Reyes Magos y el que se perdió 👑 👑 👑 Con Fruko, Joe Arroyo y Rodolfo Aicardi en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 144,574 likes - 80 songs - 5 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 144,586 likes - 80 songs - 5 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -55,8 +55,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzaqVxgwaoV.md) - [plain]
 | 45 | [Tabaco y ron](https://open.spotify.com/track/4Wo82fEZenBEqL4dpn6Bqt) | [Rodolfo y su Típica RA7](https://open.spotify.com/artist/2cHxxmqUJnm5Rc4FqqU1Hy) | [The Afrosound Of Colombia Volume 1](https://open.spotify.com/album/7GuPa60Lh3Wlls5rMGpOJf) | 4:05 |
 | 46 | [Mosaico de Cumbias \- La Pollera Colorá / Se Vá el Caimán / Santander de Batunga / Quiero Amanecer / 777 Días / Si Tuviera Plata Iría a Mar de Plata / La Múcura / Santa Marta / La Casa Está Sola / Adios, Adios Corazón](https://open.spotify.com/track/54eQG8ZLvbbgAZ8NSUqlUA) | [Cuarteto Imperial](https://open.spotify.com/artist/4oBHTIwTL6w4QsqBDK0F87) | [Para Bailar y Bailar con El Cuarteto Imperial](https://open.spotify.com/album/6Fc5kI4aGrWAEH067iJQmd) | 7:15 |
 | 47 | [El Raro](https://open.spotify.com/track/0Q5Li0h4YERukj6L9bGMtg) | [El Andariego](https://open.spotify.com/artist/7umWQMinvyqkJIWOdo02OW) | [La Guaro Parranda Con El Andariego](https://open.spotify.com/album/1d8S1uCf9xyoS37aMRyjzn) | 2:32 |
-| 48 | [El Negro Picante](https://open.spotify.com/track/5iIE3Qxd7IawB6AbXILRNm) | [Jose A\. Bedoya y Su Conjunto](https://open.spotify.com/artist/6OHqNNrJaoz5qQb5PNGdNh) | [Que Gran Relajo](https://open.spotify.com/album/2RVseF0K75urCaJDlE5QV1) | 2:53 |
-| 49 | [Muchacha de 15](https://open.spotify.com/track/3kHLuCDIx0OV1pawSLgarA) | [Nelson Henriquez](https://open.spotify.com/artist/4de5H6yG1hXqYXsL4YHRon) | [A Pulir la Hebilla](https://open.spotify.com/album/2wuO5HVLoQzltbgc5sWF3q) | 3:02 |
+| 48 | [Muchacha de 15](https://open.spotify.com/track/3kHLuCDIx0OV1pawSLgarA) | [Nelson Henriquez](https://open.spotify.com/artist/4de5H6yG1hXqYXsL4YHRon) | [A Pulir la Hebilla](https://open.spotify.com/album/2wuO5HVLoQzltbgc5sWF3q) | 3:02 |
+| 49 | [El Negro Picante](https://open.spotify.com/track/5iIE3Qxd7IawB6AbXILRNm) | [Jose A\. Bedoya y Su Conjunto](https://open.spotify.com/artist/6OHqNNrJaoz5qQb5PNGdNh) | [Que Gran Relajo](https://open.spotify.com/album/2RVseF0K75urCaJDlE5QV1) | 2:53 |
 | 50 | [La Casa De Yagua](https://open.spotify.com/track/1tbePUzdnmWfcq1glFVPlc) | [Celina Y Reutilio](https://open.spotify.com/artist/5vah85L323LvoowZhyAMhD) | [Que Bueno Baila Celina](https://open.spotify.com/album/3WkRkz7KIkA3VY0sezqF5m) | 3:04 |
 | 51 | [Palmira Señorial](https://open.spotify.com/track/31l9NOTqNrLZ7ymU5QtnOj) | [Billo's Caracas Boys](https://open.spotify.com/artist/38zyliF0xdJKS7k1BIEuL6) | [Grandes Exitos](https://open.spotify.com/album/2RCsP96Pr5QBxBBRBvuobb) | 2:50 |
 | 52 | [Navidad Negra](https://open.spotify.com/track/0iNxOYzs1DzUL2SUnWD4wr) | [José Barros](https://open.spotify.com/artist/1t23U1IZzKrHHUrHpyUOIL) | [Homenaje a Los Grandes Compositores de la Música Tropical Colombiana Volume 2](https://open.spotify.com/album/7e2UmdoDrz2wZghz9qdjKF) | 3:29 |
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzaqVxgwaoV.md) - [plain]
 | 79 | [Tierra Mala](https://open.spotify.com/track/5BX4ez5Wz62RdJANkifj3k) | [Los Chiches Vallenatos](https://open.spotify.com/artist/34zJjO7ns1qmMYJxJPF1wP), [Amin Martinez](https://open.spotify.com/artist/607isqlxhVW67C1guzVjCi) | [Historia Musical de los Chiches Vallenatos: Éxitos Originales](https://open.spotify.com/album/2qh8LusIx7ql4E5FGY8DAt) | 4:48 |
 | 80 | [Micaela](https://open.spotify.com/track/1S76g6wBx7YGlO6XEFTG8L) | [Sonora Carruseles](https://open.spotify.com/artist/34qU0b0yRjEzRJtknerEDS), [Harold](https://open.spotify.com/artist/4R5fxip31MUAZnwwSgdlmI) | [Salsa Pa Bacanes](https://open.spotify.com/album/7K6HRnSQFKGbFTtct2wFFu) | 4:53 |
 
-Snapshot ID: `AAAAAKtWTKYJ498MnCZqERDdlXzvJ91f`
+Snapshot ID: `AAAAAFsghNCawPSryBPuI993fJVGSO97`

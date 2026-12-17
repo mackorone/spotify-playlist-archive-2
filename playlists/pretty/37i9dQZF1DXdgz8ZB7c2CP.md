@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdgz8ZB7c2CP.md) - [plain]
 
 > A sprinkle of bass, warm vocal drizzle, and dreamy <a href="spotify:genre:edm\_dance">dance music</a> 💜 feat\. Dillon Francis
 
-[Spotify](https://open.spotify.com/user/spotify) - 842,412 likes - 100 songs - 4 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 842,391 likes - 100 songs - 4 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdgz8ZB7c2CP.md) - [plain]
 | 99 | [Heart](https://open.spotify.com/track/2woJDJD5c1smpFdkWa4kpu) | [Kenta204](https://open.spotify.com/artist/5O1nHiByecjAQqqsafaalC), [Ninajirachi](https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR) | [Heart](https://open.spotify.com/album/3btgZUct7DeyXYAXeFYipy) | 3:59 |
 | 100 | [tell you straight](https://open.spotify.com/track/1Cheunopig5ZrxuGe94MtX) | [jigitz](https://open.spotify.com/artist/7sfn5Z6ItzDkOF9cYzxWPZ) | [tell you straight](https://open.spotify.com/album/7r9czA9MzTXbIRv27OtxGq) | 2:04 |
 
-Snapshot ID: `AAAAAIQ1AScMpOSX25J7kfKKAc+uG8zu`
+Snapshot ID: `AAAAADAYo4+x98SUOXGTd7D3sWb3aYWS`

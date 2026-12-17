@@ -2092,7 +2092,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 133913,
       "name": "Ai Beb\u00ea",
       "url": "https://open.spotify.com/track/1tBccUSs900N2FRmoYXchz"
@@ -12184,7 +12184,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 161508,
       "name": "Dois Lados",
       "url": "https://open.spotify.com/track/2ljKrvT1QAagYrPChI87YB"
@@ -14236,7 +14236,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 170658,
       "name": "Eu Duvido - Ao Vivo",
       "url": "https://open.spotify.com/track/3YppiISUkHejCcxEF75Tql"
@@ -31706,7 +31706,7 @@
       ],
       "date_added": "2026-09-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 174183,
       "name": "Plano C - Ao Vivo",
       "url": "https://open.spotify.com/track/6xQwzsTwW0GFeYfADodNsc"
@@ -36140,6 +36140,28 @@
     {
       "album": {
         "name": "Saudade Eterna",
+        "url": "https://open.spotify.com/album/0PDcCFqHUUmU4XE9FUq1J4"
+      },
+      "artists": [
+        {
+          "name": "Ana Liz",
+          "url": "https://open.spotify.com/artist/3IGD9W9i4JwkWkGSRH6tND"
+        },
+        {
+          "name": "Ana Castela",
+          "url": "https://open.spotify.com/artist/2CKOmarVWvWqkNWUatHCex"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172140,
+      "name": "Saudade Eterna",
+      "url": "https://open.spotify.com/track/0yKiSRF7Kaw2uDrcRMhWVZ"
+    },
+    {
+      "album": {
+        "name": "Saudade Eterna",
         "url": "https://open.spotify.com/album/4Gi43tAAg8ox8tS61JlJZt"
       },
       "artists": [
@@ -36154,7 +36176,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 172140,
       "name": "Saudade Eterna",
       "url": "https://open.spotify.com/track/6kZZFWQjIVjFQ1y3ENmOZ7"

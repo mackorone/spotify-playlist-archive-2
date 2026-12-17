@@ -1,12 +1,12 @@
 {
   "description": "En samling av de b\u00e4sta svenska l\u00e5tarna just nu. ",
-  "num_followers": 194057,
+  "num_followers": 194049,
   "original_name": "Made in Sweden",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFojpqfK8b186tnA+HjNrpPo7LZb",
+  "snapshot_id": "AAAAAMEl2m600SGlDwprhJGXZMp80v6h",
   "tracks": [
     {
       "added_at": "2026-12-10 23:00:51",
@@ -443,6 +443,22 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
+        "name": "Big Believer",
+        "url": "https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq"
+      },
+      "artists": [
+        {
+          "name": "Emelie Trahan",
+          "url": "https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq"
+        }
+      ],
+      "duration_ms": 199862,
+      "name": "Remote Control",
+      "url": "https://open.spotify.com/track/5MAa4suys2YASzXidVgImO"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
         "name": "Kom \u00f6ver",
         "url": "https://open.spotify.com/album/6uEswJlWqXAsdwdXmpNJLW"
       },
@@ -475,22 +491,6 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "mommy\u2019s boy",
-        "url": "https://open.spotify.com/album/7aW7QtqXNkC2su5JJLSavm"
-      },
-      "artists": [
-        {
-          "name": "Benjamin Ingrosso",
-          "url": "https://open.spotify.com/artist/7jEEE187pVG6InOxn03oA5"
-        }
-      ],
-      "duration_ms": 172373,
-      "name": "mommy\u2019s boy",
-      "url": "https://open.spotify.com/track/0FfwykHXznjHI9MT5AGAch"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
         "name": "Veteraner",
         "url": "https://open.spotify.com/album/30p7eIg2ZUEsa02NqX7yZm"
       },
@@ -507,18 +507,18 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Big Believer",
-        "url": "https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq"
+        "name": "mommy\u2019s boy",
+        "url": "https://open.spotify.com/album/7aW7QtqXNkC2su5JJLSavm"
       },
       "artists": [
         {
-          "name": "Emelie Trahan",
-          "url": "https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq"
+          "name": "Benjamin Ingrosso",
+          "url": "https://open.spotify.com/artist/7jEEE187pVG6InOxn03oA5"
         }
       ],
-      "duration_ms": 199862,
-      "name": "Remote Control",
-      "url": "https://open.spotify.com/track/5MAa4suys2YASzXidVgImO"
+      "duration_ms": 172373,
+      "name": "mommy\u2019s boy",
+      "url": "https://open.spotify.com/track/0FfwykHXznjHI9MT5AGAch"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -595,18 +595,18 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "funny feeling",
-        "url": "https://open.spotify.com/album/0jDeDHlr4rJduEYTa2zKsI"
+        "name": "For Your Eyes Only",
+        "url": "https://open.spotify.com/album/56Z4S9aA0fSNtcz3TIEMhX"
       },
       "artists": [
         {
-          "name": "Benjamin Ingrosso",
-          "url": "https://open.spotify.com/artist/7jEEE187pVG6InOxn03oA5"
+          "name": "Astral Weeks",
+          "url": "https://open.spotify.com/artist/1hivL4fCqxeDzyReGyrIB3"
         }
       ],
-      "duration_ms": 194306,
-      "name": "funny feeling",
-      "url": "https://open.spotify.com/track/4qvR1iPYj6XZKtJnpcSELd"
+      "duration_ms": 177464,
+      "name": "For Your Eyes Only",
+      "url": "https://open.spotify.com/track/7uYLYKdG6hY688nDXDUnlq"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -627,6 +627,22 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
+        "name": "funny feeling",
+        "url": "https://open.spotify.com/album/0jDeDHlr4rJduEYTa2zKsI"
+      },
+      "artists": [
+        {
+          "name": "Benjamin Ingrosso",
+          "url": "https://open.spotify.com/artist/7jEEE187pVG6InOxn03oA5"
+        }
+      ],
+      "duration_ms": 194306,
+      "name": "funny feeling",
+      "url": "https://open.spotify.com/track/4qvR1iPYj6XZKtJnpcSELd"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
         "name": "Stockholm",
         "url": "https://open.spotify.com/album/3NNlYaqNHWxBhdKUJaPpcj"
       },
@@ -639,22 +655,6 @@
       "duration_ms": 201342,
       "name": "Stockholm",
       "url": "https://open.spotify.com/track/6ey4WncmCwNDailvLTUZCm"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
-        "name": "For Your Eyes Only",
-        "url": "https://open.spotify.com/album/56Z4S9aA0fSNtcz3TIEMhX"
-      },
-      "artists": [
-        {
-          "name": "Astral Weeks",
-          "url": "https://open.spotify.com/artist/1hivL4fCqxeDzyReGyrIB3"
-        }
-      ],
-      "duration_ms": 177464,
-      "name": "For Your Eyes Only",
-      "url": "https://open.spotify.com/track/7uYLYKdG6hY688nDXDUnlq"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -711,6 +711,22 @@
       "duration_ms": 199345,
       "name": "N\u00e4r vi gr\u00e4ver guld i USA - Spotify Singles",
       "url": "https://open.spotify.com/track/3vKjA3z6VhX5A6kppUOkHV"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
+        "name": "Tell Me Why It Hurts",
+        "url": "https://open.spotify.com/album/0aokLgd2mZIWPyksPOXcx6"
+      },
+      "artists": [
+        {
+          "name": "Bligh Walter",
+          "url": "https://open.spotify.com/artist/4cIaJQvkwbHH3apPJAsUBW"
+        }
+      ],
+      "duration_ms": 161522,
+      "name": "Tell Me Why It Hurts",
+      "url": "https://open.spotify.com/track/7yfKBz2asiOcTkDQfG7Jp4"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -803,22 +819,6 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Lonely by Another Name",
-        "url": "https://open.spotify.com/album/7zGuV7WxIznZ5dxithXlvN"
-      },
-      "artists": [
-        {
-          "name": "Albin Lee Meldau",
-          "url": "https://open.spotify.com/artist/1AdKbbV5v6ifuJertEjNeK"
-        }
-      ],
-      "duration_ms": 184436,
-      "name": "Lonely by Another Name",
-      "url": "https://open.spotify.com/track/2QXjZJP4MBo3EnM8HK8lOP"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
         "name": "Stammis",
         "url": "https://open.spotify.com/album/7q3CHJeVyYcbGc2bGu7Ygc"
       },
@@ -839,18 +839,34 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Tell Me Why It Hurts",
-        "url": "https://open.spotify.com/album/0aokLgd2mZIWPyksPOXcx6"
+        "name": "Lonely by Another Name",
+        "url": "https://open.spotify.com/album/7zGuV7WxIznZ5dxithXlvN"
       },
       "artists": [
         {
-          "name": "Bligh Walter",
-          "url": "https://open.spotify.com/artist/4cIaJQvkwbHH3apPJAsUBW"
+          "name": "Albin Lee Meldau",
+          "url": "https://open.spotify.com/artist/1AdKbbV5v6ifuJertEjNeK"
         }
       ],
-      "duration_ms": 161522,
-      "name": "Tell Me Why It Hurts",
-      "url": "https://open.spotify.com/track/7yfKBz2asiOcTkDQfG7Jp4"
+      "duration_ms": 184436,
+      "name": "Lonely by Another Name",
+      "url": "https://open.spotify.com/track/2QXjZJP4MBo3EnM8HK8lOP"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
+        "name": "Ett hj\u00e4rta utan adress",
+        "url": "https://open.spotify.com/album/3IJ5PO3fEF6zNActgpsMYO"
+      },
+      "artists": [
+        {
+          "name": "Adrian Mac\u00e9us",
+          "url": "https://open.spotify.com/artist/1znCudkO8pApRUyRijRN2g"
+        }
+      ],
+      "duration_ms": 196901,
+      "name": "H\u00e4lsa satan",
+      "url": "https://open.spotify.com/track/5ZooL3IGyiI12IPHI4JQyS"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -871,22 +887,6 @@
       "duration_ms": 233417,
       "name": "Gul & Bl\u00e5",
       "url": "https://open.spotify.com/track/7LvWt2SYsaj6p3e1ebSZzV"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
-        "name": "Ett hj\u00e4rta utan adress",
-        "url": "https://open.spotify.com/album/3IJ5PO3fEF6zNActgpsMYO"
-      },
-      "artists": [
-        {
-          "name": "Adrian Mac\u00e9us",
-          "url": "https://open.spotify.com/artist/1znCudkO8pApRUyRijRN2g"
-        }
-      ],
-      "duration_ms": 196901,
-      "name": "H\u00e4lsa satan",
-      "url": "https://open.spotify.com/track/5ZooL3IGyiI12IPHI4JQyS"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -987,26 +987,18 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Me Without U - Spotify Singles",
-        "url": "https://open.spotify.com/album/6JeC64NyEwq3Q25BNgO9iV"
+        "name": "Miracle",
+        "url": "https://open.spotify.com/album/5WFkoeD18MlAtIPCPWULZa"
       },
       "artists": [
         {
-          "name": "FELICIA",
-          "url": "https://open.spotify.com/artist/5KR7k79pkoPeGdMcv4DLOa"
-        },
-        {
-          "name": "Edward Maya",
-          "url": "https://open.spotify.com/artist/6XwwFnewNgWp81MYMK8zLq"
-        },
-        {
-          "name": "Vika Jigulina",
-          "url": "https://open.spotify.com/artist/34dZRjYum6vVBGslgYaBtB"
+          "name": "Smash Into Pieces",
+          "url": "https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq"
         }
       ],
-      "duration_ms": 137431,
-      "name": "Me Without U - Spotify Singles",
-      "url": "https://open.spotify.com/track/2qcOgRGOYqYfPqJukUcWZr"
+      "duration_ms": 185787,
+      "name": "Miracle",
+      "url": "https://open.spotify.com/track/6wTYe0HC4MIpNpjuxX9R5E"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1027,18 +1019,26 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Miracle",
-        "url": "https://open.spotify.com/album/5WFkoeD18MlAtIPCPWULZa"
+        "name": "Me Without U - Spotify Singles",
+        "url": "https://open.spotify.com/album/6JeC64NyEwq3Q25BNgO9iV"
       },
       "artists": [
         {
-          "name": "Smash Into Pieces",
-          "url": "https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq"
+          "name": "FELICIA",
+          "url": "https://open.spotify.com/artist/5KR7k79pkoPeGdMcv4DLOa"
+        },
+        {
+          "name": "Edward Maya",
+          "url": "https://open.spotify.com/artist/6XwwFnewNgWp81MYMK8zLq"
+        },
+        {
+          "name": "Vika Jigulina",
+          "url": "https://open.spotify.com/artist/34dZRjYum6vVBGslgYaBtB"
         }
       ],
-      "duration_ms": 185787,
-      "name": "Miracle",
-      "url": "https://open.spotify.com/track/6wTYe0HC4MIpNpjuxX9R5E"
+      "duration_ms": 137431,
+      "name": "Me Without U - Spotify Singles",
+      "url": "https://open.spotify.com/track/2qcOgRGOYqYfPqJukUcWZr"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1075,22 +1075,6 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Inte m\u00e5nga visste om, men jag visste",
-        "url": "https://open.spotify.com/album/5oLlNJbpqimbymC8VneAOv"
-      },
-      "artists": [
-        {
-          "name": "Lia Lindst\u00e9n",
-          "url": "https://open.spotify.com/artist/4GnwFUXajKqpZ9cOnIIUnM"
-        }
-      ],
-      "duration_ms": 153640,
-      "name": "Inte m\u00e5nga visste om, men jag visste",
-      "url": "https://open.spotify.com/track/4qe29o023n6XRQSzifn79Z"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
         "name": "Jag fick andas den tunna luften",
         "url": "https://open.spotify.com/album/2i8RBUG1MJ7TP02SKWDAoC"
       },
@@ -1107,6 +1091,22 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
+        "name": "Inte m\u00e5nga visste om, men jag visste",
+        "url": "https://open.spotify.com/album/5oLlNJbpqimbymC8VneAOv"
+      },
+      "artists": [
+        {
+          "name": "Lia Lindst\u00e9n",
+          "url": "https://open.spotify.com/artist/4GnwFUXajKqpZ9cOnIIUnM"
+        }
+      ],
+      "duration_ms": 153640,
+      "name": "Inte m\u00e5nga visste om, men jag visste",
+      "url": "https://open.spotify.com/track/4qe29o023n6XRQSzifn79Z"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
         "name": "DNH",
         "url": "https://open.spotify.com/album/3tUeyucSQP4QdGyf02wKDN"
       },
@@ -1119,6 +1119,22 @@
       "duration_ms": 147600,
       "name": "DNH",
       "url": "https://open.spotify.com/track/1PGde5PALlkGdlPizKNDLo"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
+        "name": "Hiraeth",
+        "url": "https://open.spotify.com/album/57T4Exy2NOyyYBXJdNpUzA"
+      },
+      "artists": [
+        {
+          "name": "Joakim Berg",
+          "url": "https://open.spotify.com/artist/5Z3qZD6rDNxloqapoa1QUC"
+        }
+      ],
+      "duration_ms": 269986,
+      "name": "N\u00e4r hon ler",
+      "url": "https://open.spotify.com/track/3ECtZbuJi5KKgF0tzkGelb"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1171,22 +1187,6 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Framtiden som aldrig blev av",
-        "url": "https://open.spotify.com/album/2ydJbEdyPq7pPoJhBUcHC0"
-      },
-      "artists": [
-        {
-          "name": "Joakim Berg",
-          "url": "https://open.spotify.com/artist/5Z3qZD6rDNxloqapoa1QUC"
-        }
-      ],
-      "duration_ms": 226466,
-      "name": "Land",
-      "url": "https://open.spotify.com/track/2qf4HEGKdkQzrUK0jAgxnV"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
         "name": "Regndroppar p\u00e5 din kind",
         "url": "https://open.spotify.com/album/5VCnpTVF1pP8nNBScWHnCJ"
       },
@@ -1203,18 +1203,18 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Bakom oss bara dimma",
-        "url": "https://open.spotify.com/album/4lGirLEjaDsZzYjpIItB9Y"
+        "name": "Framtiden som aldrig blev av",
+        "url": "https://open.spotify.com/album/2ydJbEdyPq7pPoJhBUcHC0"
       },
       "artists": [
         {
-          "name": "H\u00e5kan Hellstr\u00f6m",
-          "url": "https://open.spotify.com/artist/3H7Ez7cwaYw4L3ELy4v3Lc"
+          "name": "Joakim Berg",
+          "url": "https://open.spotify.com/artist/5Z3qZD6rDNxloqapoa1QUC"
         }
       ],
-      "duration_ms": 253013,
-      "name": "Bakom oss bara dimma",
-      "url": "https://open.spotify.com/track/2d4EgG32xHf0cPvBS0J6Ow"
+      "duration_ms": 226466,
+      "name": "Land",
+      "url": "https://open.spotify.com/track/2qf4HEGKdkQzrUK0jAgxnV"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1243,18 +1243,50 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Leva f\u00f6r alltid (Sveriges officiella VM-l\u00e5t 2026)",
-        "url": "https://open.spotify.com/album/4eBwT9tto4VD3x0wvI4hCg"
+        "name": "Bakom oss bara dimma",
+        "url": "https://open.spotify.com/album/4lGirLEjaDsZzYjpIItB9Y"
       },
       "artists": [
         {
-          "name": "Thomas Stenstr\u00f6m",
-          "url": "https://open.spotify.com/artist/2DWNa2o3BbsIHeBq7Iu6E7"
+          "name": "H\u00e5kan Hellstr\u00f6m",
+          "url": "https://open.spotify.com/artist/3H7Ez7cwaYw4L3ELy4v3Lc"
         }
       ],
-      "duration_ms": 202640,
-      "name": "Leva f\u00f6r alltid - Sveriges officiella VM-l\u00e5t 2026",
-      "url": "https://open.spotify.com/track/29LodsetZFyeTG00AJUoJz"
+      "duration_ms": 253013,
+      "name": "Bakom oss bara dimma",
+      "url": "https://open.spotify.com/track/2d4EgG32xHf0cPvBS0J6Ow"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
+        "name": "Som ingen annan kan",
+        "url": "https://open.spotify.com/album/28rKqI5IIwC40zeIqBppSe"
+      },
+      "artists": [
+        {
+          "name": "SAAGA",
+          "url": "https://open.spotify.com/artist/70aXUBTaoJTK5U6eFgmG2J"
+        }
+      ],
+      "duration_ms": 163826,
+      "name": "Som ingen annan kan",
+      "url": "https://open.spotify.com/track/7t6tAw3LMtNyCjetSGfjWl"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
+        "name": "FSU",
+        "url": "https://open.spotify.com/album/2UCXLu1MVY5xKrqrhZQsVb"
+      },
+      "artists": [
+        {
+          "name": "Grommet",
+          "url": "https://open.spotify.com/artist/0fXjvXTc3xf5JC6a6peB20"
+        }
+      ],
+      "duration_ms": 151734,
+      "name": "FSU",
+      "url": "https://open.spotify.com/track/7cUrY0Y5RmPezuFvCotNSQ"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1275,6 +1307,22 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
+        "name": "Leva f\u00f6r alltid (Sveriges officiella VM-l\u00e5t 2026)",
+        "url": "https://open.spotify.com/album/4eBwT9tto4VD3x0wvI4hCg"
+      },
+      "artists": [
+        {
+          "name": "Thomas Stenstr\u00f6m",
+          "url": "https://open.spotify.com/artist/2DWNa2o3BbsIHeBq7Iu6E7"
+        }
+      ],
+      "duration_ms": 202640,
+      "name": "Leva f\u00f6r alltid - Sveriges officiella VM-l\u00e5t 2026",
+      "url": "https://open.spotify.com/track/29LodsetZFyeTG00AJUoJz"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
         "name": "Sunshine",
         "url": "https://open.spotify.com/album/4ORrqgtFzQ9N0prCldc3Dv"
       },
@@ -1287,22 +1335,6 @@
       "duration_ms": 175146,
       "name": "Sunshine",
       "url": "https://open.spotify.com/track/0Q5jvNzF9F8yP2UOTn4aYM"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
-        "name": "FSU",
-        "url": "https://open.spotify.com/album/2UCXLu1MVY5xKrqrhZQsVb"
-      },
-      "artists": [
-        {
-          "name": "Grommet",
-          "url": "https://open.spotify.com/artist/0fXjvXTc3xf5JC6a6peB20"
-        }
-      ],
-      "duration_ms": 151734,
-      "name": "FSU",
-      "url": "https://open.spotify.com/track/7cUrY0Y5RmPezuFvCotNSQ"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1339,22 +1371,6 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Hiraeth",
-        "url": "https://open.spotify.com/album/57T4Exy2NOyyYBXJdNpUzA"
-      },
-      "artists": [
-        {
-          "name": "Joakim Berg",
-          "url": "https://open.spotify.com/artist/5Z3qZD6rDNxloqapoa1QUC"
-        }
-      ],
-      "duration_ms": 269986,
-      "name": "N\u00e4r hon ler",
-      "url": "https://open.spotify.com/track/3ECtZbuJi5KKgF0tzkGelb"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
         "name": "Farsans Lilla Anneli",
         "url": "https://open.spotify.com/album/5PLPDDZeVUpa2jSmcIE72B"
       },
@@ -1387,6 +1403,22 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
+        "name": "C'mon be yourself",
+        "url": "https://open.spotify.com/album/6ecp2YHACPwPDjeP56kLl3"
+      },
+      "artists": [
+        {
+          "name": "Darya Turial",
+          "url": "https://open.spotify.com/artist/0Br41kb4mBG1vNpDGfBVdh"
+        }
+      ],
+      "duration_ms": 191720,
+      "name": "C'mon be yourself",
+      "url": "https://open.spotify.com/track/1MBoADj1QdVkvPelctx9b7"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
         "name": "Bar N\u00eemes - Primi",
         "url": "https://open.spotify.com/album/06AGXEqbJ1UENdFc72MHwt"
       },
@@ -1399,22 +1431,6 @@
       "duration_ms": 152564,
       "name": "En sida kvar",
       "url": "https://open.spotify.com/track/7owM8j72H8DL82iaeKWzfQ"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
-        "name": "Som ingen annan kan",
-        "url": "https://open.spotify.com/album/28rKqI5IIwC40zeIqBppSe"
-      },
-      "artists": [
-        {
-          "name": "SAAGA",
-          "url": "https://open.spotify.com/artist/70aXUBTaoJTK5U6eFgmG2J"
-        }
-      ],
-      "duration_ms": 163826,
-      "name": "Som ingen annan kan",
-      "url": "https://open.spotify.com/track/7t6tAw3LMtNyCjetSGfjWl"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1435,22 +1451,6 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Ritual",
-        "url": "https://open.spotify.com/album/48kNSC9VNag007n2cdI374"
-      },
-      "artists": [
-        {
-          "name": "Icona Pop",
-          "url": "https://open.spotify.com/artist/1VBflYyxBhnDc9uVib98rw"
-        }
-      ],
-      "duration_ms": 204483,
-      "name": "Hurt",
-      "url": "https://open.spotify.com/track/4We6KzS94ZJk0a4zSH4b9o"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
         "name": "Hoppas att du ser mig nu",
         "url": "https://open.spotify.com/album/3AV8l9TqRbibv3D6sBecJt"
       },
@@ -1467,18 +1467,18 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Fantiserar",
-        "url": "https://open.spotify.com/album/1I5rl1epHuk0wEahddMPfL"
+        "name": "Ritual",
+        "url": "https://open.spotify.com/album/48kNSC9VNag007n2cdI374"
       },
       "artists": [
         {
-          "name": "Eah J\u00e9",
-          "url": "https://open.spotify.com/artist/01FFlOpQoTLXIBTp0p9MEc"
+          "name": "Icona Pop",
+          "url": "https://open.spotify.com/artist/1VBflYyxBhnDc9uVib98rw"
         }
       ],
-      "duration_ms": 156724,
-      "name": "Fantiserar",
-      "url": "https://open.spotify.com/track/6Iacj2942oCDNmDrcr51nu"
+      "duration_ms": 204483,
+      "name": "Hurt",
+      "url": "https://open.spotify.com/track/4We6KzS94ZJk0a4zSH4b9o"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1499,18 +1499,50 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "C'mon be yourself",
-        "url": "https://open.spotify.com/album/6ecp2YHACPwPDjeP56kLl3"
+        "name": "Fantiserar",
+        "url": "https://open.spotify.com/album/1I5rl1epHuk0wEahddMPfL"
       },
       "artists": [
         {
-          "name": "Darya Turial",
-          "url": "https://open.spotify.com/artist/0Br41kb4mBG1vNpDGfBVdh"
+          "name": "Eah J\u00e9",
+          "url": "https://open.spotify.com/artist/01FFlOpQoTLXIBTp0p9MEc"
         }
       ],
-      "duration_ms": 191720,
-      "name": "C'mon be yourself",
-      "url": "https://open.spotify.com/track/1MBoADj1QdVkvPelctx9b7"
+      "duration_ms": 156724,
+      "name": "Fantiserar",
+      "url": "https://open.spotify.com/track/6Iacj2942oCDNmDrcr51nu"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
+        "name": "Ett knapptryck ifr\u00e5n",
+        "url": "https://open.spotify.com/album/5qCEK3MPEB6xc3otauAuW7"
+      },
+      "artists": [
+        {
+          "name": "Tuva R\u00e5wall",
+          "url": "https://open.spotify.com/artist/1Oadq2wgT9FXUCDrHsscYR"
+        }
+      ],
+      "duration_ms": 189600,
+      "name": "Ett knapptryck ifr\u00e5n",
+      "url": "https://open.spotify.com/track/2haNwOWjbb9G3CvwmZJy3w"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
+        "name": "Gelateria",
+        "url": "https://open.spotify.com/album/31PDbVme9KzuIZ4mXJnbAq"
+      },
+      "artists": [
+        {
+          "name": "KAJ",
+          "url": "https://open.spotify.com/artist/4blbIMKwfzTxHGvN0Est1t"
+        }
+      ],
+      "duration_ms": 188571,
+      "name": "Gelateria",
+      "url": "https://open.spotify.com/track/2RnKbPVJTJrDRebaACQoZi"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1531,18 +1563,50 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Gelateria",
-        "url": "https://open.spotify.com/album/31PDbVme9KzuIZ4mXJnbAq"
+        "name": "Tryna make it in LA (Deluxe)",
+        "url": "https://open.spotify.com/album/6ELnL9vR5ufPGdqZIy67Zh"
       },
       "artists": [
         {
-          "name": "KAJ",
-          "url": "https://open.spotify.com/artist/4blbIMKwfzTxHGvN0Est1t"
+          "name": "Kerstin Ljungstr\u00f6m",
+          "url": "https://open.spotify.com/artist/5OoHiZhOXBrB73x6TixINe"
         }
       ],
-      "duration_ms": 188571,
-      "name": "Gelateria",
-      "url": "https://open.spotify.com/track/2RnKbPVJTJrDRebaACQoZi"
+      "duration_ms": 217266,
+      "name": "Ett \u00e5r - Bonus Track",
+      "url": "https://open.spotify.com/track/4OJOZJLUnGun7f2qeIc7h7"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
+        "name": "Te Dua",
+        "url": "https://open.spotify.com/album/3xMa4qt4EZrhR8H2y55Kke"
+      },
+      "artists": [
+        {
+          "name": "Henric Edstr\u00f6m",
+          "url": "https://open.spotify.com/artist/0yn7SRwZcgP2uYeRTAbfhA"
+        }
+      ],
+      "duration_ms": 169297,
+      "name": "Te Dua",
+      "url": "https://open.spotify.com/track/0ZP0ORBePjiADojgQS0s4p"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
+        "name": "V\u00e4lkommen hem",
+        "url": "https://open.spotify.com/album/5xa9ItPBGEmhciNBLU9Vyp"
+      },
+      "artists": [
+        {
+          "name": "Seinabo Sey",
+          "url": "https://open.spotify.com/artist/4X0v8sFoDZ6rIfkeOeVm2i"
+        }
+      ],
+      "duration_ms": 198796,
+      "name": "Sagolik",
+      "url": "https://open.spotify.com/track/24oAjahzc5cQkZV6k22qvZ"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1587,38 +1651,6 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Tryna make it in LA (Deluxe)",
-        "url": "https://open.spotify.com/album/6ELnL9vR5ufPGdqZIy67Zh"
-      },
-      "artists": [
-        {
-          "name": "Kerstin Ljungstr\u00f6m",
-          "url": "https://open.spotify.com/artist/5OoHiZhOXBrB73x6TixINe"
-        }
-      ],
-      "duration_ms": 217266,
-      "name": "Ett \u00e5r - Bonus Track",
-      "url": "https://open.spotify.com/track/4OJOZJLUnGun7f2qeIc7h7"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
-        "name": "V\u00e4lkommen hem",
-        "url": "https://open.spotify.com/album/5xa9ItPBGEmhciNBLU9Vyp"
-      },
-      "artists": [
-        {
-          "name": "Seinabo Sey",
-          "url": "https://open.spotify.com/artist/4X0v8sFoDZ6rIfkeOeVm2i"
-        }
-      ],
-      "duration_ms": 198796,
-      "name": "Sagolik",
-      "url": "https://open.spotify.com/track/24oAjahzc5cQkZV6k22qvZ"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
         "name": "Tiden i min hand (Om 100 \u00e5r)",
         "url": "https://open.spotify.com/album/0JoXr5oqVqlQuSbwErn0Kj"
       },
@@ -1631,38 +1663,6 @@
       "duration_ms": 181240,
       "name": "Tiden i min hand (Om 100 \u00e5r)",
       "url": "https://open.spotify.com/track/3wYzLu8teMxrY6GG2DE5Nj"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
-        "name": "Ett knapptryck ifr\u00e5n",
-        "url": "https://open.spotify.com/album/5qCEK3MPEB6xc3otauAuW7"
-      },
-      "artists": [
-        {
-          "name": "Tuva R\u00e5wall",
-          "url": "https://open.spotify.com/artist/1Oadq2wgT9FXUCDrHsscYR"
-        }
-      ],
-      "duration_ms": 189600,
-      "name": "Ett knapptryck ifr\u00e5n",
-      "url": "https://open.spotify.com/track/2haNwOWjbb9G3CvwmZJy3w"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
-        "name": "Te Dua",
-        "url": "https://open.spotify.com/album/3xMa4qt4EZrhR8H2y55Kke"
-      },
-      "artists": [
-        {
-          "name": "Henric Edstr\u00f6m",
-          "url": "https://open.spotify.com/artist/0yn7SRwZcgP2uYeRTAbfhA"
-        }
-      ],
-      "duration_ms": 169297,
-      "name": "Te Dua",
-      "url": "https://open.spotify.com/track/0ZP0ORBePjiADojgQS0s4p"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1703,22 +1703,6 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "S\u00e5 l\u00e4tt",
-        "url": "https://open.spotify.com/album/69xPHVyPT1C0V6kvB00K9g"
-      },
-      "artists": [
-        {
-          "name": "Genom Natten",
-          "url": "https://open.spotify.com/artist/5UkGksYXrb5tn3IEjgVFb9"
-        }
-      ],
-      "duration_ms": 188448,
-      "name": "S\u00e5 l\u00e4tt",
-      "url": "https://open.spotify.com/track/0FTLZJk8x9qJrI7Dgwotr9"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
         "name": "Kontrollen & f\u00f6rlusten av den",
         "url": "https://open.spotify.com/album/7JPUfsQrBO9S6Z6vY9PcI7"
       },
@@ -1735,18 +1719,34 @@
     {
       "added_at": "2026-12-10 23:00:51",
       "album": {
-        "name": "Supernatural",
-        "url": "https://open.spotify.com/album/5TAP6BzFiAUsXosKJsc2Wt"
+        "name": "S\u00e5 l\u00e4tt",
+        "url": "https://open.spotify.com/album/69xPHVyPT1C0V6kvB00K9g"
       },
       "artists": [
         {
-          "name": "Jub\u00ebl",
-          "url": "https://open.spotify.com/artist/4FcZfItjVIsfO9TynErl7X"
+          "name": "Genom Natten",
+          "url": "https://open.spotify.com/artist/5UkGksYXrb5tn3IEjgVFb9"
         }
       ],
-      "duration_ms": 168624,
-      "name": "Supernatural",
-      "url": "https://open.spotify.com/track/7dFYLouQB4sAe6hWqNQuRQ"
+      "duration_ms": 188448,
+      "name": "S\u00e5 l\u00e4tt",
+      "url": "https://open.spotify.com/track/0FTLZJk8x9qJrI7Dgwotr9"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
+        "name": "Notre-Dame",
+        "url": "https://open.spotify.com/album/4GqngEMwkyUETDkxUzolNW"
+      },
+      "artists": [
+        {
+          "name": "Klara Almstr\u00f6m",
+          "url": "https://open.spotify.com/artist/2xUZsZaMqJSqpxIoTJl9D3"
+        }
+      ],
+      "duration_ms": 170526,
+      "name": "Notre-Dame",
+      "url": "https://open.spotify.com/track/782aJc4ozyCjQmmH5szD2z"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1763,6 +1763,22 @@
       "duration_ms": 179517,
       "name": "Rakt i kaklet",
       "url": "https://open.spotify.com/track/3CJ6cEV4Z3YaNarSa4pOpp"
+    },
+    {
+      "added_at": "2026-12-10 23:00:51",
+      "album": {
+        "name": "Supernatural",
+        "url": "https://open.spotify.com/album/5TAP6BzFiAUsXosKJsc2Wt"
+      },
+      "artists": [
+        {
+          "name": "Jub\u00ebl",
+          "url": "https://open.spotify.com/artist/4FcZfItjVIsfO9TynErl7X"
+        }
+      ],
+      "duration_ms": 168624,
+      "name": "Supernatural",
+      "url": "https://open.spotify.com/track/7dFYLouQB4sAe6hWqNQuRQ"
     },
     {
       "added_at": "2026-12-10 23:00:51",
@@ -1795,22 +1811,6 @@
       "duration_ms": 262644,
       "name": "Himlen \u00e4r oskyldigt bl\u00e5",
       "url": "https://open.spotify.com/track/1hYwe6tTSED5oiZoUaH0b6"
-    },
-    {
-      "added_at": "2026-12-10 23:00:51",
-      "album": {
-        "name": "Notre-Dame",
-        "url": "https://open.spotify.com/album/4GqngEMwkyUETDkxUzolNW"
-      },
-      "artists": [
-        {
-          "name": "Klara Almstr\u00f6m",
-          "url": "https://open.spotify.com/artist/2xUZsZaMqJSqpxIoTJl9D3"
-        }
-      ],
-      "duration_ms": 170526,
-      "name": "Notre-Dame",
-      "url": "https://open.spotify.com/track/782aJc4ozyCjQmmH5szD2z"
     },
     {
       "added_at": "2026-12-10 23:00:51",

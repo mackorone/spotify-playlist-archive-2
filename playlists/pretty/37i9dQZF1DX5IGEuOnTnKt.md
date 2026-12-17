@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5IGEuOnTnKt.md) - [plain]
 
 > Killer reads, coming to a screen near you.
 
-[Spotify](https://open.spotify.com/user/spotify) - 259 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 258 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAADpG4EWdW1wMk5IwSh0sa99f0jaJ`
+Snapshot ID: `AAAAAOk+QHRwdSNMThM64+SyGcnNsDjY`

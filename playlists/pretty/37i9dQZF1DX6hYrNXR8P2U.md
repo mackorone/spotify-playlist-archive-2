@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6hYrNXR8P2U.md) - [plain]
 
 > Sunlid en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 346,028 likes - 100 songs - 5 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 345,971 likes - 100 songs - 5 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6hYrNXR8P2U.md) - [plain]
 | 99 | [Fush](https://open.spotify.com/track/2ZL2XMbbGRUDRDd4mxda0Z) | [tap](https://open.spotify.com/artist/6LkwKAWamywo0LoglvtREb), [Guido Messina](https://open.spotify.com/artist/6njJVzue1msfKWBWX5bLio) | [Fush](https://open.spotify.com/album/1FM9Ryw6VaafYNkO4X1rpd) | 3:02 |
 | 100 | [Damocles](https://open.spotify.com/track/2K9oR2oCeawcGgOksTCU3C) | [Las Sombras](https://open.spotify.com/artist/5el5cbPZc64RtoKhnL2Bzw) | [Damocles](https://open.spotify.com/album/76KYLBEzz9ZkQ2FgW5IqWj) | 3:46 |
 
-Snapshot ID: `AAAAAEsnaeMgPJbPjPI+fV1okDEa0wEX`
+Snapshot ID: `AAAAAJWHEHK8zimd7iAWB67kiAmRbhr5`

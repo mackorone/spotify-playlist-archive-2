@@ -4,7 +4,7 @@
 
 > Música tranquila para evadirse.
 
-605 songs - 1 day 10 hr 9 min
+606 songs - 1 day 10 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -215,7 +215,7 @@
 | [Gara](https://open.spotify.com/track/0KXmw8ZMt0eQntsjNrMq6p) | [Ant Cosmos](https://open.spotify.com/artist/5j1AZkYzQt0e8cwA2Q1UgQ) | [Gara](https://open.spotify.com/album/7HDR2yQrKhyCXViL6Dzqn2) | 1:50 | 2025-03-06 | 2025-08-20 |
 | [gaviotas de cristal](https://open.spotify.com/track/73Qs48OY5Won2FWwUeh6wh) | [Rels B](https://open.spotify.com/artist/2IMZYfNi21MGqxopj9fWx8) | [fill de la mar \(2026\)](https://open.spotify.com/album/6nwZerT6S5mNbj2MLdJgVt) | 1:57 | 2026-09-28 |  |
 | [gin and wine \(ginuwine\)](https://open.spotify.com/track/33u4lROskD2GSckbtsjCVI) | [tg.blk](https://open.spotify.com/artist/24ygMLBnr7isvmgvAx2Phm) | [gin and wine \(ginuwine\)](https://open.spotify.com/album/3JwhKO0Pw10XKRlgFC9PL0) | 2:09 | 2024-03-04 | 2024-08-03 |
-| [girlhood](https://open.spotify.com/track/38PXyRblkgEYvJRAwX6XGD) | [NEW LORE](https://open.spotify.com/artist/6qJpZtfyp8a3D2bXq1eQ5E) | [girlhood](https://open.spotify.com/album/3bfl3J5n57QdWtbaelu5RH) | 3:51 | 2026-05-14 |  |
+| [girlhood](https://open.spotify.com/track/38PXyRblkgEYvJRAwX6XGD) | [NEW LORE](https://open.spotify.com/artist/6qJpZtfyp8a3D2bXq1eQ5E) | [girlhood](https://open.spotify.com/album/3bfl3J5n57QdWtbaelu5RH) | 3:51 | 2026-05-14 | 2026-12-17 |
 | [Gothic Babe Tendencies \(feat\. blackbear\)](https://open.spotify.com/track/3l207IhDzpcRe5MlgNM7ZX) | [Julia Wolf](https://open.spotify.com/artist/5yvGiZLSWJTPBlZpVbPnEZ), [blackbear](https://open.spotify.com/artist/2cFrymmkijnjDg9SS92EPM) | [Gothic Babe Tendencies \(feat\. blackbear\)](https://open.spotify.com/album/28jYKoBBu4hjMUPBU5cL6n) | 5:03 | 2023-01-05 | 2023-02-18 |
 | [Gymnopedie N\. 1](https://open.spotify.com/track/3ciSwoLfrJMGJbwCCEGfHs) | [Zurito](https://open.spotify.com/artist/3zyjOpipjSnFWFRKQvO57T) | [Tamesis](https://open.spotify.com/album/1TJGpB0M8m8PAycC8vCDo9) | 7:55 | 2026-09-28 |  |
 | [Hace Mucho Tiempo](https://open.spotify.com/track/790myZFzSomT1B5MkFhuNT) | [Los Aptos](https://open.spotify.com/artist/4tenlYn9MG8Fda3OyDtPRO) | [Descifrar](https://open.spotify.com/album/0iS5WqBx0TeI4duoxqk57F) | 4:16 | 2023-07-06 | 2023-08-19 |
@@ -369,6 +369,7 @@
 | [nada nada](https://open.spotify.com/track/3x2En8Qx8fcOT9eVEyBnqr) | [Kris Tena](https://open.spotify.com/artist/3qt8O8Di6tMLmWcTSwGuad), [Rita Payés](https://open.spotify.com/artist/1XSmez9xyCCPpOZp0uImwM) | [mai adeu](https://open.spotify.com/album/584S9p8PaecDYYRpbP6uZY) | 1:43 | 2025-11-21 |  |
 | [nada que hacer](https://open.spotify.com/track/19NWJQ7pBUTeJ61IwHrSi0) | [TURIAN BOY](https://open.spotify.com/artist/1eSwgui2FpnjUczhPdCuvb), [Casero](https://open.spotify.com/artist/6RXmHX7FgxZz6ycoC6IgPy) | [nada que hacer](https://open.spotify.com/album/1roLXbhc1r9dHh2rmM4Jtd) | 3:45 | 2025-10-24 | 2025-11-06 |
 | [Naranja Paraíso](https://open.spotify.com/track/2IMlhZ6Sxse3z7ghzRO7qc) | [Blackpanda](https://open.spotify.com/artist/7LrXIUbc5YUI3SjEaAh3ma) | [Naranja Paraíso](https://open.spotify.com/album/60pnmUd6TxVl3cABofrNFI) | 4:18 | 2023-06-09 | 2025-08-01 |
+| [Naranja y mandarina](https://open.spotify.com/track/4sg2OmueTZy1al63MR6i4u) | [alberto.vela](https://open.spotify.com/artist/56BJ9TARPYDpPBpxwDdNok) | [Gestionando movidas](https://open.spotify.com/album/06DXGd1HqhB6UW6WvHzq9u) | 3:26 | 2026-12-03 |  |
 | [Need The Sun To Break](https://open.spotify.com/track/1OwHOfTeJkdRhdqq93y2XV) | [James Bay](https://open.spotify.com/artist/4EzkuveR9pLvDVFNx6foYD) | [Chaos And The Calm](https://open.spotify.com/album/5BxvswQSGWrBbVCdx6mFGO) | 3:44 | 2022-11-11 |  |
 | [neo roneo](https://open.spotify.com/track/7zoVtzzASRtacCvgQKLFaS) | [rusowsky](https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH), [LATIN MAFIA](https://open.spotify.com/artist/6XTGKOV9jceQ6f67lnhpbF) | [neo roneo](https://open.spotify.com/album/23ieEAZkDq0jew4MZmb9zT) | 2:46 | 2024-08-23 | 2024-09-25 |
 | [New Balance](https://open.spotify.com/track/6Phf1PBngMsWNVgdWR1Ob7) | [Salomón Beda](https://open.spotify.com/artist/76oqoGaknr9WGOegYTjxdh), [Carlos Sadness](https://open.spotify.com/artist/2LCcy9CZWwZ7Vvykt8IVVq) | [New Balance](https://open.spotify.com/album/3BwYNBWG40dC3p3W8EFB8E) | 2:31 | 2025-03-06 | 2025-06-03 |

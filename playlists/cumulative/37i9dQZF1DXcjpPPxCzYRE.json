@@ -4054,7 +4054,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 231910,
       "name": "girlhood",
       "url": "https://open.spotify.com/track/38PXyRblkgEYvJRAwX6XGD"
@@ -6980,6 +6980,24 @@
       "duration_ms": 258285,
       "name": "Naranja Para\u00edso",
       "url": "https://open.spotify.com/track/2IMlhZ6Sxse3z7ghzRO7qc"
+    },
+    {
+      "album": {
+        "name": "Gestionando movidas",
+        "url": "https://open.spotify.com/album/06DXGd1HqhB6UW6WvHzq9u"
+      },
+      "artists": [
+        {
+          "name": "alberto.vela",
+          "url": "https://open.spotify.com/artist/56BJ9TARPYDpPBpxwDdNok"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206378,
+      "name": "Naranja y mandarina",
+      "url": "https://open.spotify.com/track/4sg2OmueTZy1al63MR6i4u"
     },
     {
       "album": {

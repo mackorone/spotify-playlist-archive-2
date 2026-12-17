@@ -1,12 +1,12 @@
 {
   "description": "Your favorite Punjabi Ghazals and Qawwalis. Cover: Satinder Sartaaj",
-  "num_followers": 48704,
+  "num_followers": 48732,
   "original_name": "Punjabi Ghazals & Qawwalis",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACWE8WigbmPyz6T56Um8hIFdRYL/",
+  "snapshot_id": "AAAAALqblurjcFOVMGrBaFx9mBU94UIM",
   "tracks": [
     {
       "added_at": "2026-10-01 13:03:08",
@@ -483,6 +483,22 @@
     {
       "added_at": "2026-10-01 13:03:08",
       "album": {
+        "name": "Greatest Hits Of Manmohan Waris",
+        "url": "https://open.spotify.com/album/5rUd2OXvFaQeyirU1iWJQ9"
+      },
+      "artists": [
+        {
+          "name": "Manmohan Waris",
+          "url": "https://open.spotify.com/artist/5p94H6vd1uZ4WiiFPelfQ5"
+        }
+      ],
+      "duration_ms": 417213,
+      "name": "Kalli Beh Ke Sochni",
+      "url": "https://open.spotify.com/track/4sQrADh96OYpGc0rqPJZ64"
+    },
+    {
+      "added_at": "2026-10-01 13:03:08",
+      "album": {
         "name": "Allah Toh Mangda",
         "url": "https://open.spotify.com/album/5rrLavvhnCmWTczcelNJra"
       },
@@ -503,22 +519,6 @@
       "duration_ms": 214363,
       "name": "Allah Toh Mangda",
       "url": "https://open.spotify.com/track/4S1GXp6bFvymtQc2f9Sgxg"
-    },
-    {
-      "added_at": "2026-10-01 13:03:08",
-      "album": {
-        "name": "Greatest Hits Of Manmohan Waris",
-        "url": "https://open.spotify.com/album/5rUd2OXvFaQeyirU1iWJQ9"
-      },
-      "artists": [
-        {
-          "name": "Manmohan Waris",
-          "url": "https://open.spotify.com/artist/5p94H6vd1uZ4WiiFPelfQ5"
-        }
-      ],
-      "duration_ms": 417213,
-      "name": "Kalli Beh Ke Sochni",
-      "url": "https://open.spotify.com/track/4sQrADh96OYpGc0rqPJZ64"
     },
     {
       "added_at": "2026-10-01 13:03:08",

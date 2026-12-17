@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6036iaZ2MYP.md) - [plain]
 
 > Tracks popping off in the Afro scene\. Cover: Blaqbonez
 
-[Spotify](https://open.spotify.com/user/spotify) - 202,465 likes - 50 songs - 2 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 202,530 likes - 50 songs - 2 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6036iaZ2MYP.md) - [plain]
 | 49 | [0pay](https://open.spotify.com/track/3jiDWRbHgavViEFVHTBF9A) | [Minz](https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT), [Blaqbonez](https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W) | [LO$](https://open.spotify.com/album/5RwrsID65LZpVuIhYv6lsm) | 2:38 |
 | 50 | [LesVitesses](https://open.spotify.com/track/35qzueFnsuCcfELdEcQIMY) | [sleepypierre](https://open.spotify.com/artist/0TAxLQ3NNRtFzkg5ZDOmpN) | [LesVitesses](https://open.spotify.com/album/5Idl1HULCyTsoQSQPiluFx) | 2:06 |
 
-Snapshot ID: `AAAAAMYL4anEjpRFNPw14nkD3Aj0toKZ`
+Snapshot ID: `AAAAAD3KfkLuC+/V42dF/pz2urbwJSrx`

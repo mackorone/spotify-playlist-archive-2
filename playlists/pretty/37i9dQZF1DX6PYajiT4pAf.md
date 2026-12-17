@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6PYajiT4pAf.md) - [plain]
 
 > Mvrk con Quevedo, Natos y Waor con Recycled J, Feid, Rvfv y más novedades de la semana.
 
-[Spotify](https://open.spotify.com/user/spotify) - 420,630 likes - 80 songs - 4 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 420,624 likes - 80 songs - 4 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6PYajiT4pAf.md) - [plain]
 | 79 | [Báilame](https://open.spotify.com/track/1ZGEQjCHo4MnxWMQ4yR5CN) | [Atyat](https://open.spotify.com/artist/233BqqYpP8h5wKpYR8t2Ct) | [Báilame](https://open.spotify.com/album/6m0zNgIe30inaz5WUbecGc) | 2:26 |
 | 80 | [Vals De Despedida](https://open.spotify.com/track/3nNXmNLSR2GG5FOl8xPJzu) | [Ismael González](https://open.spotify.com/artist/2tEOUnPFWpbjRiqx8qOrUp), [Juan Araque](https://open.spotify.com/artist/3NUpYgRmnUxhYS5B5lbaED) | [Vals De Despedida](https://open.spotify.com/album/4qiIUHnnFLsoKyNpGykg0K) | 3:28 |
 
-Snapshot ID: `AAAAADP9nANMcwpQ7aZxTLB2P6sUXtrb`
+Snapshot ID: `AAAAAIjck/3dbaPP979j22Nhjox1nS6K`

@@ -1,12 +1,12 @@
 {
   "description": "a experimental mix of rock, punk, alt & indie. Cover: YHWH Nailgun",
-  "num_followers": 294817,
+  "num_followers": 294815,
   "original_name": "Noisy",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADP9ZkCpCOC1nZfwwSn0dTjgDK0c",
+  "snapshot_id": "AAAAAODcoxoC6nYn/YTHY4tmhd1zXoLe",
   "tracks": [
     {
       "added_at": "2026-07-17 17:28:38",
@@ -539,22 +539,6 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Crystalpunk",
-        "url": "https://open.spotify.com/album/7r3eIQLhtzJmQObC4GuUac"
-      },
-      "artists": [
-        {
-          "name": "Chalk",
-          "url": "https://open.spotify.com/artist/3qa9pv6B0dmiBVETLQOCpi"
-        }
-      ],
-      "duration_ms": 148072,
-      "name": "Tongue",
-      "url": "https://open.spotify.com/track/6s3L8c2gax4hCWZx5a7IqD"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
         "name": "It's a Beautiful Place",
         "url": "https://open.spotify.com/album/3qbvg9xDwbPYF16L4SAN4d"
       },
@@ -567,6 +551,22 @@
       "duration_ms": 272165,
       "name": "Life Signs",
       "url": "https://open.spotify.com/track/63JK811l2UcpiyDvYFCQX5"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
+        "name": "Crystalpunk",
+        "url": "https://open.spotify.com/album/7r3eIQLhtzJmQObC4GuUac"
+      },
+      "artists": [
+        {
+          "name": "Chalk",
+          "url": "https://open.spotify.com/artist/3qa9pv6B0dmiBVETLQOCpi"
+        }
+      ],
+      "duration_ms": 148072,
+      "name": "Tongue",
+      "url": "https://open.spotify.com/track/6s3L8c2gax4hCWZx5a7IqD"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -699,22 +699,6 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "EELS",
-        "url": "https://open.spotify.com/album/2gQOY7nW9BsZjdztVloaFT"
-      },
-      "artists": [
-        {
-          "name": "Being Dead",
-          "url": "https://open.spotify.com/artist/3EFae6NKxawpxdiZDQPqp8"
-        }
-      ],
-      "duration_ms": 213904,
-      "name": "Van Goes",
-      "url": "https://open.spotify.com/track/7ko2jLqvIxDaKWySopq4cP"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
         "name": "Florida Water Blues",
         "url": "https://open.spotify.com/album/2Gyxm1N8hGyBgVdApmpm4I"
       },
@@ -727,6 +711,22 @@
       "duration_ms": 233197,
       "name": "Riding",
       "url": "https://open.spotify.com/track/2kfrzSpyxTuipgYPqtvwda"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
+        "name": "EELS",
+        "url": "https://open.spotify.com/album/2gQOY7nW9BsZjdztVloaFT"
+      },
+      "artists": [
+        {
+          "name": "Being Dead",
+          "url": "https://open.spotify.com/artist/3EFae6NKxawpxdiZDQPqp8"
+        }
+      ],
+      "duration_ms": 213904,
+      "name": "Van Goes",
+      "url": "https://open.spotify.com/track/7ko2jLqvIxDaKWySopq4cP"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -747,22 +747,6 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Sidestep",
-        "url": "https://open.spotify.com/album/3CYDOCmr3EZ89osXV0St45"
-      },
-      "artists": [
-        {
-          "name": "World News",
-          "url": "https://open.spotify.com/artist/3VQXCMRCSzdKek71OkAL3Q"
-        }
-      ],
-      "duration_ms": 356146,
-      "name": "Sidestep",
-      "url": "https://open.spotify.com/track/2DKlZoozJDcMUMhZd6wB2J"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
         "name": "Hymns From The Hills",
         "url": "https://open.spotify.com/album/4dZNUFOxYuI95VGMIMZ90Q"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 214186,
       "name": "Lily Of The Valley",
       "url": "https://open.spotify.com/track/569PU1VDhtz4dngaUwvUaC"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
+        "name": "Sidestep",
+        "url": "https://open.spotify.com/album/3CYDOCmr3EZ89osXV0St45"
+      },
+      "artists": [
+        {
+          "name": "World News",
+          "url": "https://open.spotify.com/artist/3VQXCMRCSzdKek71OkAL3Q"
+        }
+      ],
+      "duration_ms": 356146,
+      "name": "Sidestep",
+      "url": "https://open.spotify.com/track/2DKlZoozJDcMUMhZd6wB2J"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -859,6 +859,22 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
+        "name": "Sharon Van Etten & The Attachment Theory",
+        "url": "https://open.spotify.com/album/5aGKc7OL3d1aJodCG2747F"
+      },
+      "artists": [
+        {
+          "name": "Sharon Van Etten",
+          "url": "https://open.spotify.com/artist/2wJ4vsxWd7df7dRU4KcoDe"
+        }
+      ],
+      "duration_ms": 186792,
+      "name": "I Can\u2019t Imagine (Why You Feel This Way)",
+      "url": "https://open.spotify.com/track/7vReZ7BfPWdIvZjHlFdJw5"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
         "name": "POSTINDUSTRIAL HOMETOWN BLUES",
         "url": "https://open.spotify.com/album/7xzVWfraTTIu3HrdGrSOPN"
       },
@@ -875,18 +891,18 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Sharon Van Etten & The Attachment Theory",
-        "url": "https://open.spotify.com/album/5aGKc7OL3d1aJodCG2747F"
+        "name": "Shaking Hand",
+        "url": "https://open.spotify.com/album/0e8Wa6LD98MLMUHmH8b7mq"
       },
       "artists": [
         {
-          "name": "Sharon Van Etten",
-          "url": "https://open.spotify.com/artist/2wJ4vsxWd7df7dRU4KcoDe"
+          "name": "Shaking Hand",
+          "url": "https://open.spotify.com/artist/3HPGoeMdjOGfyi1GGl0G0J"
         }
       ],
-      "duration_ms": 186792,
-      "name": "I Can\u2019t Imagine (Why You Feel This Way)",
-      "url": "https://open.spotify.com/track/7vReZ7BfPWdIvZjHlFdJw5"
+      "duration_ms": 283160,
+      "name": "In For a\u2026 Pound!",
+      "url": "https://open.spotify.com/track/61eB7URzZDMWNywmlda4HX"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -919,22 +935,6 @@
       "duration_ms": 201236,
       "name": "GUTS",
       "url": "https://open.spotify.com/track/4RjDr8lV9QTdsYTeBKc9Pq"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
-        "name": "Shaking Hand",
-        "url": "https://open.spotify.com/album/0e8Wa6LD98MLMUHmH8b7mq"
-      },
-      "artists": [
-        {
-          "name": "Shaking Hand",
-          "url": "https://open.spotify.com/artist/3HPGoeMdjOGfyi1GGl0G0J"
-        }
-      ],
-      "duration_ms": 283160,
-      "name": "In For a\u2026 Pound!",
-      "url": "https://open.spotify.com/track/61eB7URzZDMWNywmlda4HX"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1003,22 +1003,6 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Skint",
-        "url": "https://open.spotify.com/album/1Z2THAqBZWpdytE1YncuYc"
-      },
-      "artists": [
-        {
-          "name": "The Dead Bolts",
-          "url": "https://open.spotify.com/artist/3dV5tGTAVKea7D3ifjjy5K"
-        }
-      ],
-      "duration_ms": 222196,
-      "name": "Skint",
-      "url": "https://open.spotify.com/track/6zJd1NMRlhYQjqp3wioiiW"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
         "name": "Sunshine and Balance Beams",
         "url": "https://open.spotify.com/album/0mlgaAp88EcwGbKfiq7xo4"
       },
@@ -1031,6 +1015,22 @@
       "duration_ms": 253208,
       "name": "Deep Clay",
       "url": "https://open.spotify.com/track/0BsFIzlsXRmseeQ44iHATK"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
+        "name": "Skint",
+        "url": "https://open.spotify.com/album/1Z2THAqBZWpdytE1YncuYc"
+      },
+      "artists": [
+        {
+          "name": "The Dead Bolts",
+          "url": "https://open.spotify.com/artist/3dV5tGTAVKea7D3ifjjy5K"
+        }
+      ],
+      "duration_ms": 222196,
+      "name": "Skint",
+      "url": "https://open.spotify.com/track/6zJd1NMRlhYQjqp3wioiiW"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1051,22 +1051,6 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Party Lines",
-        "url": "https://open.spotify.com/album/3QaE8o1uk2xnqm3iSSYtno"
-      },
-      "artists": [
-        {
-          "name": "Gurriers",
-          "url": "https://open.spotify.com/artist/0bPAi2zCrxUrPBREWdetZ5"
-        }
-      ],
-      "duration_ms": 179110,
-      "name": "Party Lines",
-      "url": "https://open.spotify.com/track/2JbBTCHydjRliSvqMrZkhp"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
         "name": "This Could Be Texas",
         "url": "https://open.spotify.com/album/4gd3XcQ7dR37m8GimBfiYT"
       },
@@ -1079,6 +1063,22 @@
       "duration_ms": 208935,
       "name": "The Best Tears of Your Life",
       "url": "https://open.spotify.com/track/0HELrIzuk3GhtxoGkYrZfa"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
+        "name": "Party Lines",
+        "url": "https://open.spotify.com/album/3QaE8o1uk2xnqm3iSSYtno"
+      },
+      "artists": [
+        {
+          "name": "Gurriers",
+          "url": "https://open.spotify.com/artist/0bPAi2zCrxUrPBREWdetZ5"
+        }
+      ],
+      "duration_ms": 179110,
+      "name": "Party Lines",
+      "url": "https://open.spotify.com/track/2JbBTCHydjRliSvqMrZkhp"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1147,6 +1147,22 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
+        "name": "Surprise Wish",
+        "url": "https://open.spotify.com/album/5Y8yGUphldKEGP4SDoygJu"
+      },
+      "artists": [
+        {
+          "name": "Dari Bay",
+          "url": "https://open.spotify.com/artist/7iLbpRChR7nWCntgpuz7dC"
+        }
+      ],
+      "duration_ms": 210968,
+      "name": "Chevy",
+      "url": "https://open.spotify.com/track/5JPlMByDvtriNCFh1JfXax"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
         "name": "Everything I Wanted",
         "url": "https://open.spotify.com/album/0CuBAVMISMqiGvaApkyhL2"
       },
@@ -1179,18 +1195,18 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Surprise Wish",
-        "url": "https://open.spotify.com/album/5Y8yGUphldKEGP4SDoygJu"
+        "name": "PLAY ME",
+        "url": "https://open.spotify.com/album/04tCM2W8CvOXQBy4bBHlXk"
       },
       "artists": [
         {
-          "name": "Dari Bay",
-          "url": "https://open.spotify.com/artist/7iLbpRChR7nWCntgpuz7dC"
+          "name": "Kim Gordon",
+          "url": "https://open.spotify.com/artist/3n8qeKQViV1waeCzZmS4Tx"
         }
       ],
-      "duration_ms": 210968,
-      "name": "Chevy",
-      "url": "https://open.spotify.com/track/5JPlMByDvtriNCFh1JfXax"
+      "duration_ms": 146817,
+      "name": "POST EMPIRE",
+      "url": "https://open.spotify.com/track/505e1WJcfyORbth99IeXY8"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1227,18 +1243,18 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "PLAY ME",
-        "url": "https://open.spotify.com/album/04tCM2W8CvOXQBy4bBHlXk"
+        "name": "Feu de garde",
+        "url": "https://open.spotify.com/album/4mylCMxsXSVvUbnbK6N8Fn"
       },
       "artists": [
         {
-          "name": "Kim Gordon",
-          "url": "https://open.spotify.com/artist/3n8qeKQViV1waeCzZmS4Tx"
+          "name": "Bibi Club",
+          "url": "https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD"
         }
       ],
-      "duration_ms": 146817,
-      "name": "POST EMPIRE",
-      "url": "https://open.spotify.com/track/505e1WJcfyORbth99IeXY8"
+      "duration_ms": 230679,
+      "name": "Le feu",
+      "url": "https://open.spotify.com/track/2pVgoxeZhnCLyLDac0wc3Q"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1259,38 +1275,6 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Cherry Picker",
-        "url": "https://open.spotify.com/album/3Rf4fvEkIrthJoknt3RjFF"
-      },
-      "artists": [
-        {
-          "name": "Girl Tones",
-          "url": "https://open.spotify.com/artist/1Tq0nryXkwLARcHDMIZbY6"
-        }
-      ],
-      "duration_ms": 180469,
-      "name": "Cherry Picker",
-      "url": "https://open.spotify.com/track/1as1UY6mD5pM7W6dAGADNe"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
-        "name": "Feu de garde",
-        "url": "https://open.spotify.com/album/4mylCMxsXSVvUbnbK6N8Fn"
-      },
-      "artists": [
-        {
-          "name": "Bibi Club",
-          "url": "https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD"
-        }
-      ],
-      "duration_ms": 230679,
-      "name": "Le feu",
-      "url": "https://open.spotify.com/track/2pVgoxeZhnCLyLDac0wc3Q"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
         "name": "Mind's a Lie",
         "url": "https://open.spotify.com/album/2j3RJGifmBs9gRfkMWbVmn"
       },
@@ -1307,18 +1291,18 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Brown Paper Bag",
-        "url": "https://open.spotify.com/album/6ST5FAXR1PGdcke9lHZYyY"
+        "name": "Cherry Picker",
+        "url": "https://open.spotify.com/album/3Rf4fvEkIrthJoknt3RjFF"
       },
       "artists": [
         {
-          "name": "DIIV",
-          "url": "https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd"
+          "name": "Girl Tones",
+          "url": "https://open.spotify.com/artist/1Tq0nryXkwLARcHDMIZbY6"
         }
       ],
-      "duration_ms": 265000,
-      "name": "Brown Paper Bag",
-      "url": "https://open.spotify.com/track/1305CPBxxAlpxmTciVehNu"
+      "duration_ms": 180469,
+      "name": "Cherry Picker",
+      "url": "https://open.spotify.com/track/1as1UY6mD5pM7W6dAGADNe"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1335,6 +1319,22 @@
       "duration_ms": 178006,
       "name": "O, My Love",
       "url": "https://open.spotify.com/track/24V9Sex1uEv1pB76hk7rgb"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
+        "name": "Brown Paper Bag",
+        "url": "https://open.spotify.com/album/6ST5FAXR1PGdcke9lHZYyY"
+      },
+      "artists": [
+        {
+          "name": "DIIV",
+          "url": "https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd"
+        }
+      ],
+      "duration_ms": 265000,
+      "name": "Brown Paper Bag",
+      "url": "https://open.spotify.com/track/1305CPBxxAlpxmTciVehNu"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1403,22 +1403,6 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Who's Gonna Love You Now?",
-        "url": "https://open.spotify.com/album/4BRjgaVv4DlEWOZrMHbMWW"
-      },
-      "artists": [
-        {
-          "name": "The Tubs",
-          "url": "https://open.spotify.com/artist/6kdAf6E0EouXKBpBZN1Sx9"
-        }
-      ],
-      "duration_ms": 175050,
-      "name": "Who's Gonna Love You Now?",
-      "url": "https://open.spotify.com/track/0XIgD3e9WPUaB05vAnVLGr"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
         "name": "EXPO",
         "url": "https://open.spotify.com/album/6LLi2GeMAcPyUvwWxS2Gy7"
       },
@@ -1435,18 +1419,18 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Sleep In It",
-        "url": "https://open.spotify.com/album/3fnZ1zAEH8WxcdeTMHMp6v"
+        "name": "Who's Gonna Love You Now?",
+        "url": "https://open.spotify.com/album/4BRjgaVv4DlEWOZrMHbMWW"
       },
       "artists": [
         {
-          "name": "C.O.F.F.I.N",
-          "url": "https://open.spotify.com/artist/0YSaA3PB82JjyHSPq30lO3"
+          "name": "The Tubs",
+          "url": "https://open.spotify.com/artist/6kdAf6E0EouXKBpBZN1Sx9"
         }
       ],
-      "duration_ms": 179133,
-      "name": "Sleep In It",
-      "url": "https://open.spotify.com/track/4LrsCVVKPgJrGbEukJl8EF"
+      "duration_ms": 175050,
+      "name": "Who's Gonna Love You Now?",
+      "url": "https://open.spotify.com/track/0XIgD3e9WPUaB05vAnVLGr"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1463,6 +1447,22 @@
       "duration_ms": 286771,
       "name": "Hedgesitting",
       "url": "https://open.spotify.com/track/6qSL9W78L6viJxBA2eetYY"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
+        "name": "Sleep In It",
+        "url": "https://open.spotify.com/album/3fnZ1zAEH8WxcdeTMHMp6v"
+      },
+      "artists": [
+        {
+          "name": "C.O.F.F.I.N",
+          "url": "https://open.spotify.com/artist/0YSaA3PB82JjyHSPq30lO3"
+        }
+      ],
+      "duration_ms": 179133,
+      "name": "Sleep In It",
+      "url": "https://open.spotify.com/track/4LrsCVVKPgJrGbEukJl8EF"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1531,22 +1531,6 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "I'm The Outside",
-        "url": "https://open.spotify.com/album/65eZKE0ZK7RKBkPwwAQ5nS"
-      },
-      "artists": [
-        {
-          "name": "Angel Du$t",
-          "url": "https://open.spotify.com/artist/2ynylCO9SRPTKjgNEH0Y2a"
-        }
-      ],
-      "duration_ms": 111666,
-      "name": "I'm The Outside",
-      "url": "https://open.spotify.com/track/1XxA7zS7wcoVzp8yFUjicO"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
         "name": "Worst Kept Secret",
         "url": "https://open.spotify.com/album/0vooFeuwJvhHSWVGAJHnrj"
       },
@@ -1559,6 +1543,22 @@
       "duration_ms": 258200,
       "name": "Worst Kept Secret",
       "url": "https://open.spotify.com/track/6R5QSwgDHQ3PymVA8EQitD"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
+        "name": "I'm The Outside",
+        "url": "https://open.spotify.com/album/65eZKE0ZK7RKBkPwwAQ5nS"
+      },
+      "artists": [
+        {
+          "name": "Angel Du$t",
+          "url": "https://open.spotify.com/artist/2ynylCO9SRPTKjgNEH0Y2a"
+        }
+      ],
+      "duration_ms": 111666,
+      "name": "I'm The Outside",
+      "url": "https://open.spotify.com/track/1XxA7zS7wcoVzp8yFUjicO"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1595,18 +1595,18 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Don\u2019t Let Them Tell You (It\u2019s Fair)",
-        "url": "https://open.spotify.com/album/5gznrt3F3a9huMKqdzxPPN"
+        "name": "It's All Feast Or Famine",
+        "url": "https://open.spotify.com/album/3DjQPilg3Hxgx88B6bWmfd"
       },
       "artists": [
         {
-          "name": "The Belair Lip Bombs",
-          "url": "https://open.spotify.com/artist/6viWvP8YChO4DcOi1BpNvT"
+          "name": "Touchdown Jesus",
+          "url": "https://open.spotify.com/artist/4m2cmezyP3GrxPbHdNSgjM"
         }
       ],
-      "duration_ms": 237645,
-      "name": "Don\u2019t Let Them Tell You (It\u2019s Fair)",
-      "url": "https://open.spotify.com/track/1ij91ZruNl7xGgWE0ZRcBb"
+      "duration_ms": 224625,
+      "name": "I Love My Wife",
+      "url": "https://open.spotify.com/track/2ZjGheF3bEDNwHktj7WQXu"
     }
   ],
   "unique_name": "Noisy",

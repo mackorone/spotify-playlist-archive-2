@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6J5NfMJS675.md) - [plain]
 
 > Welcome to the dark side of the club.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,705,463 likes - 100 songs - 7 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,705,587 likes - 100 songs - 7 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6J5NfMJS675.md) - [plain]
 | 99 | [Black Rift](https://open.spotify.com/track/46DYiWAu5w6vJhMK6OIjkd) | [Alex Micca](https://open.spotify.com/artist/1ukZbEmjUXJnDhILc3nDDm), [Norvis](https://open.spotify.com/artist/6zWA9HPFoNMQL8U5yWYuND) | [Black Rift](https://open.spotify.com/album/6lf3ofj76DACmOB9rEAWpw) | 6:14 |
 | 100 | [Like That](https://open.spotify.com/track/65C6n0hHXphRfKq0LIonih) | [YOZÉ](https://open.spotify.com/artist/5XBh3fpITlhkBrId3sCiN6) | [Like That EP](https://open.spotify.com/album/5CPX8zQoPsklbIK3A3uqO4) | 2:38 |
 
-Snapshot ID: `AAAAAJkWSvZoE4A0b41B/Fzzd8HMOACr`
+Snapshot ID: `AAAAAJ2/gX+Nv6g3UMWwZ729MNZa8FR9`

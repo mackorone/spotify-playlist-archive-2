@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vwRmUsEIMT.md) - [plain]
 
 > All the new music you need to hear right now\. Cover: JADE, Lara Raj of KATSEYE
 
-[Spotify](https://open.spotify.com/user/spotify) - 613,897 likes - 79 songs - 4 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 613,870 likes - 79 songs - 4 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -88,4 +88,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vwRmUsEIMT.md) - [plain]
 | 78 | [Dangerous](https://open.spotify.com/track/15tGq1xOOer8QZ268uBNxG) | [CHRIS STASSY](https://open.spotify.com/artist/3BxjasMelf9pKaE4f7Y0So), [Interplanetary Criminal](https://open.spotify.com/artist/6uJ51uV5rYzu1MJkC4CceI) | [Dangerous](https://open.spotify.com/album/4xM6LyAQYiLa73XcJuD0kU) | 4:46 |
 | 79 | [Nobody Can Know Me Like You Do](https://open.spotify.com/track/0drT8Zlv5uzrQMAKNzDq2u) | [Mura Masa](https://open.spotify.com/artist/5Q81rlcTFh3k6DQJXPdsot) | [Nobody Can Know Me Like You Do](https://open.spotify.com/album/2yEwVF5gabrSZFZ473Syr6) | 3:00 |
 
-Snapshot ID: `AAAAAHuc94h4fyDpck1Go/njLqcS/I1U`
+Snapshot ID: `AAAAAF66QfaUQn0IYoHQY+uHMmLVrPSQ`

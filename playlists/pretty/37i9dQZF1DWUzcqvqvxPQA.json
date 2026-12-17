@@ -1,12 +1,12 @@
 {
   "description": "The weather is cooler out! It's time to slow down and get cozy as you listen to these songs of faith and encouragement!",
-  "num_followers": 34679,
+  "num_followers": 34685,
   "original_name": "Winter Spirit",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFG4U0aFS72ZthStn5Ds2sTmxMlG",
+  "snapshot_id": "AAAAANx3FjAkJfoolI33kkZUIEX8qvlC",
   "tracks": [
     {
       "added_at": "2026-12-07 12:00:22",
@@ -99,22 +99,6 @@
     {
       "added_at": "2026-12-07 12:00:22",
       "album": {
-        "name": "Everything_",
-        "url": "https://open.spotify.com/album/7kWN8T1wKhybkmiPan2ky1"
-      },
-      "artists": [
-        {
-          "name": "Jon",
-          "url": "https://open.spotify.com/artist/7jn0JOlixG25zuQWLov22q"
-        }
-      ],
-      "duration_ms": 231151,
-      "name": "Everything_",
-      "url": "https://open.spotify.com/track/7sHDETwhnQzR7GSdyBGUbq"
-    },
-    {
-      "added_at": "2026-12-07 12:00:22",
-      "album": {
         "name": "What A Beautiful Life",
         "url": "https://open.spotify.com/album/7rwZYklWUW8SfgTwFXzSTI"
       },
@@ -131,6 +115,22 @@
       "duration_ms": 230574,
       "name": "What A Beautiful Life",
       "url": "https://open.spotify.com/track/0mSkbjKXphk7YYGDXapLRf"
+    },
+    {
+      "added_at": "2026-12-07 12:00:22",
+      "album": {
+        "name": "Everything_",
+        "url": "https://open.spotify.com/album/7kWN8T1wKhybkmiPan2ky1"
+      },
+      "artists": [
+        {
+          "name": "Jon",
+          "url": "https://open.spotify.com/artist/7jn0JOlixG25zuQWLov22q"
+        }
+      ],
+      "duration_ms": 231151,
+      "name": "Everything_",
+      "url": "https://open.spotify.com/track/7sHDETwhnQzR7GSdyBGUbq"
     },
     {
       "added_at": "2026-12-07 12:00:22",
@@ -467,6 +467,22 @@
     {
       "added_at": "2026-12-07 12:00:22",
       "album": {
+        "name": "peacefully",
+        "url": "https://open.spotify.com/album/5RMyEOB40hzPZqRSXi5aZI"
+      },
+      "artists": [
+        {
+          "name": "Ryce",
+          "url": "https://open.spotify.com/artist/0gKR8NI5vgeG9kCyt8q06v"
+        }
+      ],
+      "duration_ms": 121363,
+      "name": "peacefully",
+      "url": "https://open.spotify.com/track/0ElI3XRqlLozGrHzMhTkAM"
+    },
+    {
+      "added_at": "2026-12-07 12:00:22",
+      "album": {
         "name": "The Friend & True King",
         "url": "https://open.spotify.com/album/0hqrxcUdCzjZH6vu9iOd3a"
       },
@@ -483,22 +499,6 @@
       "duration_ms": 122000,
       "name": "Glory of God",
       "url": "https://open.spotify.com/track/2k8LYHKEL005WIyXsH1UUY"
-    },
-    {
-      "added_at": "2026-12-07 12:00:22",
-      "album": {
-        "name": "peacefully",
-        "url": "https://open.spotify.com/album/5RMyEOB40hzPZqRSXi5aZI"
-      },
-      "artists": [
-        {
-          "name": "Ryce",
-          "url": "https://open.spotify.com/artist/0gKR8NI5vgeG9kCyt8q06v"
-        }
-      ],
-      "duration_ms": 121363,
-      "name": "peacefully",
-      "url": "https://open.spotify.com/track/0ElI3XRqlLozGrHzMhTkAM"
     },
     {
       "added_at": "2026-12-07 12:00:22",
@@ -735,6 +735,22 @@
     {
       "added_at": "2026-12-07 12:00:22",
       "album": {
+        "name": "Softly",
+        "url": "https://open.spotify.com/album/0FQHtuBu64K3EW1kc2oiKx"
+      },
+      "artists": [
+        {
+          "name": "Sondae",
+          "url": "https://open.spotify.com/artist/2PCl4hx9Qds8sjcnoWUdqp"
+        }
+      ],
+      "duration_ms": 216000,
+      "name": "Softly",
+      "url": "https://open.spotify.com/track/0QST4dTRitZquNmLodBdON"
+    },
+    {
+      "added_at": "2026-12-07 12:00:22",
+      "album": {
         "name": "Walk With Me",
         "url": "https://open.spotify.com/album/7N3eZlO1SG6n8PzXTLrNcQ"
       },
@@ -755,22 +771,6 @@
       "duration_ms": 162500,
       "name": "Walk With Me",
       "url": "https://open.spotify.com/track/6rZJYuFcQ33R9TbFa9ld3u"
-    },
-    {
-      "added_at": "2026-12-07 12:00:22",
-      "album": {
-        "name": "Softly",
-        "url": "https://open.spotify.com/album/0FQHtuBu64K3EW1kc2oiKx"
-      },
-      "artists": [
-        {
-          "name": "Sondae",
-          "url": "https://open.spotify.com/artist/2PCl4hx9Qds8sjcnoWUdqp"
-        }
-      ],
-      "duration_ms": 216000,
-      "name": "Softly",
-      "url": "https://open.spotify.com/track/0QST4dTRitZquNmLodBdON"
     },
     {
       "added_at": "2026-12-07 12:00:22",

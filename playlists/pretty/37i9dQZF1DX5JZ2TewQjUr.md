@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5JZ2TewQjUr.md) - [plain]
 
 > 香港獨立樂隊及音樂人新浪潮集合晒喺度！記得聽真啲！Cover:  Locksmiths 開鎖佬
 
-[Spotify](https://open.spotify.com/user/spotify) - 14,908 likes - 100 songs - 5 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 14,907 likes - 100 songs - 5 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5JZ2TewQjUr.md) - [plain]
 | 99 | [無人駕駛](https://open.spotify.com/track/6kLR7ccSLODqsOIdTUhNmE) | [Arches](https://open.spotify.com/artist/5ngnmnu2W3UT2C1SEMkIqR) | [4](https://open.spotify.com/album/1tZS4OOoBZbwcJ6WU0fUex) | 3:26 |
 | 100 | [MR\. SMILE](https://open.spotify.com/track/3ez7xQy4UKDqnCPz0q6cxc) | [The Hertz](https://open.spotify.com/artist/7fzX9P6uA9rnaPvp4QRD1b) | [MR\. SMILE](https://open.spotify.com/album/66P2RDdsOcRXDrDLVW5rhR) | 3:48 |
 
-Snapshot ID: `AAAAAKKEOYX7jv+RCXzOFNMTSCf5sYQV`
+Snapshot ID: `AAAAABRfJ0aqliFSoBjXELArNqm+ueqB`

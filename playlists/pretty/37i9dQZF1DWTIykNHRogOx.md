@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTIykNHRogOx.md) - [plain]
 
 > Les  meilleures nouveautés de la chanson française avec Grand Corps Malade.
 
-[Spotify](https://open.spotify.com/user/spotify) - 444,534 likes - 50 songs - 2 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 444,514 likes - 50 songs - 2 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTIykNHRogOx.md) - [plain]
 | 49 | [Comment se dire au revoir ?](https://open.spotify.com/track/4nRamxYeVAhKjvdDEIiidl) | [Mathilda](https://open.spotify.com/artist/3G3kiaWiTm0mUdzujLRuji) | [déséquilibres](https://open.spotify.com/album/4okVRJyOQDd3WbbffKPp5L) | 2:28 |
 | 50 | [Néon rose](https://open.spotify.com/track/4H7QMFGU8eUhkgnMxnCrZo) | [Pauline Croze](https://open.spotify.com/artist/0jaaOnUYwYBQeUTH0sZVe1) | [Néon rose](https://open.spotify.com/album/1cGrv6NMzHJaqSVsTXp78N) | 3:25 |
 
-Snapshot ID: `AAAAAALGCalZxQFkQ6ZQlhz5OXmeX2Cc`
+Snapshot ID: `AAAAANgIdYTkB7ayTqHr9um7UKr1E24y`

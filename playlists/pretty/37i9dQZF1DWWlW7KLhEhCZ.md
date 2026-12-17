@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWlW7KLhEhCZ.md) - [plain]
 
 > Lançamentos e novos nomes do trap nacional\. Foto: Cashley
 
-[Spotify](https://open.spotify.com/user/spotify) - 166,131 likes - 75 songs - 3 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 166,125 likes - 75 songs - 3 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWlW7KLhEhCZ.md) - [plain]
 | 74 | [AR15](https://open.spotify.com/track/5rTj2uFr0PAuuFPXjtIcx1) | [RJay](https://open.spotify.com/artist/7skIG4pGxnn6zJAkoxLMRy), [Raffa Moreira](https://open.spotify.com/artist/4xUawweuqhjMvoScRGbveR), [Zuchini](https://open.spotify.com/artist/7Kydl65dvmuhcxPgG3WTKZ) | [AR15](https://open.spotify.com/album/4NM7V5PU319aRcHITkZQXT) | 2:49 |
 | 75 | [I'm Ready](https://open.spotify.com/track/3qmflsVCgeVtP33hwasrNg) | [Cryzin](https://open.spotify.com/artist/6EU3PugukCcYs0n3JuXjrH), [HIKENobeat](https://open.spotify.com/artist/1FCS7hzZ3fzUZEuEIxD8By), [DouglasBeatz](https://open.spotify.com/artist/5CAvvU6WWW5UAdUE2vSUH6) | [I'm Ready](https://open.spotify.com/album/0DDUUbgSfYpZuo0Ywch9Vg) | 2:41 |
 
-Snapshot ID: `AAAAAK8/uAPxgcZ5JVRLO2GYr9lhQXI/`
+Snapshot ID: `AAAAALqkN0zkouOl8uB0ZCEf2ZOL5bRr`

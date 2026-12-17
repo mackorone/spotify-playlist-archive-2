@@ -4,7 +4,7 @@
 
 > The ultimate instrumental soundtrack for a long\-haul journey, to the bustling metropolis in Japan that never sleeps\. 日本のプロデューサーによるインスト楽曲を特集。
 
-853 songs - 1 day 14 hr 37 min
+854 songs - 1 day 14 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -113,7 +113,7 @@
 | [Calm of Jazz](https://open.spotify.com/track/6z4ge4bEuNUuZ1jur3I0QG) | [DJ ZEEK](https://open.spotify.com/artist/6jX9IZnwPeKQyuAMkJE8OK) | [Calm of Jazz](https://open.spotify.com/album/5yVN2JaIvmCThUoVH1tke6) | 2:58 | 2021-12-23 | 2022-06-18 |
 | [Calvin](https://open.spotify.com/track/5VCLQ7di8TKUgO0wn0eg7W) | [sophisticated silence](https://open.spotify.com/artist/3DiUEs5iNZXUZSD28bMaKH) | [Calvin](https://open.spotify.com/album/2Ltqpc2vyTmJ0i2qtEiNK6) | 1:46 | 2023-06-29 | 2023-08-02 |
 | [caravan](https://open.spotify.com/track/66j0QbHI6VRrDyIBKpj8cx) | [Hetalia](https://open.spotify.com/artist/5eQGoVSiVVTrKejjwVU9hu), [Drunk Urameshi](https://open.spotify.com/artist/4dbYp5hselpGxIwYtKrLpa) | [caravan](https://open.spotify.com/album/7J8kEw1gStQfSksAACR8qq) | 2:47 | 2022-01-13 | 2022-07-25 |
-| [Carol](https://open.spotify.com/track/2xj95O03WOqX9oWnT6jGXO) | [ord minami](https://open.spotify.com/artist/7DkSVWqbEDgCB0EHWUe7FV) | [Carol](https://open.spotify.com/album/0NDKlTrri7SPRt6BXxZfuP) | 2:38 | 2022-12-16 |  |
+| [Carol](https://open.spotify.com/track/2xj95O03WOqX9oWnT6jGXO) | [ord minami](https://open.spotify.com/artist/7DkSVWqbEDgCB0EHWUe7FV) | [Carol](https://open.spotify.com/album/0NDKlTrri7SPRt6BXxZfuP) | 2:38 | 2022-12-16 | 2026-12-17 |
 | [Cat Alley](https://open.spotify.com/track/4y9mOkYt3R1VN4kIDbJyz0) | [Alecs DeLarge](https://open.spotify.com/artist/6748zpPL23DmNFwloBW90u) | [Cat Alley](https://open.spotify.com/album/5cAV9PNJYbpYFAst4vVUsy) | 1:29 | 2021-12-23 | 2022-07-21 |
 | [Cat's Paw Pads](https://open.spotify.com/track/6ppr4vFW4sAD5HnxfVHoTf) | [呼煙魔](https://open.spotify.com/artist/6DCqyAIjEYMWaUbJExBBA5) | [Thinning](https://open.spotify.com/album/1SRZNXH5IuuQlz95D5pa7h) | 1:52 | 2023-09-19 | 2024-01-15 |
 | [CDEFGAB](https://open.spotify.com/track/2ufuWLWpdo8C0zZlETgvxR) | [Jr.TEA](https://open.spotify.com/artist/6LzvdyO4rk5hMzyRhlrt4e) | [CDEFGAB](https://open.spotify.com/album/16Jd8mOc6Fn2JxXqyOCrD3) | 2:36 | 2023-03-23 | 2024-04-19 |
@@ -149,7 +149,7 @@
 | [Cold Concrete](https://open.spotify.com/track/4BoN3OsPTcoSYxM0WHVJks) | [DJ FRIP a.k.a\. BeatLab](https://open.spotify.com/artist/5nkZFBzkGZpfRxnWFZGtk7) | [Cold Concrete](https://open.spotify.com/album/6v2LK3CCHzFmZKQea6UYPV) | 3:11 | 2022-03-03 | 2025-10-07 |
 | [Cold Lot](https://open.spotify.com/track/2CzYZfWwm2YF42vlHKCnOU) | [Burgundy Groove](https://open.spotify.com/artist/5KV5ps8Us33zxiMIED2dtt) | [Cold Lot](https://open.spotify.com/album/5zSkglZonnik5z9Bsr97xQ) | 1:40 | 2021-12-23 | 2022-01-01 |
 | [Colibri](https://open.spotify.com/track/1QxAi7Vgm10DBiLij4dGnZ) | [NOA NOA](https://open.spotify.com/artist/1PXxhTpoWDxbQKCpEgUev0), [Iori Kimura](https://open.spotify.com/artist/3uaby7kqnBFvf4mXlPjrvO) | [Colibri](https://open.spotify.com/album/1PiE5MBRBD0fSuXETvn81S) | 3:32 | 2025-01-13 |  |
-| [Come Check](https://open.spotify.com/track/36Dswj5u2J8eNiwTI3JILf) | [DJ FRIP a.k.a\. BeatLab](https://open.spotify.com/artist/5nkZFBzkGZpfRxnWFZGtk7) | [Come Check](https://open.spotify.com/album/1gV3dWkfZ5Zz5ZLP4g3DrJ) | 2:26 | 2024-07-26 | 2026-09-11 |
+| [Come Check](https://open.spotify.com/track/36Dswj5u2J8eNiwTI3JILf) | [DJ FRIP a.k.a\. BeatLab](https://open.spotify.com/artist/5nkZFBzkGZpfRxnWFZGtk7) | [Come Check](https://open.spotify.com/album/1gV3dWkfZ5Zz5ZLP4g3DrJ) | 2:26 | 2024-07-26 |  |
 | [Conflicted](https://open.spotify.com/track/1JZqTki6yClAdFr7tVq4YY) | [STUTS](https://open.spotify.com/artist/0qC4CNzOUtgdmdVzRqCa1d) | [Contrast](https://open.spotify.com/album/1UCeyBq2MJ7jjh7JG5IKMb) | 3:39 | 2022-07-28 | 2023-12-08 |
 | [Conflicted](https://open.spotify.com/track/4Rex03OZQCSqIgqWbmebTs) | [STUTS](https://open.spotify.com/artist/0qC4CNzOUtgdmdVzRqCa1d) | [Conflicted](https://open.spotify.com/album/0B4Zt2LmDh1aowk0YA5etb) | 3:39 | 2021-12-23 | 2022-07-25 |
 | [Consciousness \- Instrumental](https://open.spotify.com/track/3DTrG2Jw4UhKUwGNH5mfZn) | [Nathan Kawanishi](https://open.spotify.com/artist/2Jo4Zz3YTkRH5hq65BFMqe) | [Consciousness \(Instrumental\)](https://open.spotify.com/album/2iCaKInX41qUE9dvpNDhzE) | 1:43 | 2021-12-23 | 2022-06-14 |
@@ -473,7 +473,7 @@
 | [Moon](https://open.spotify.com/track/2XilllM3LNVQPvCrOX749W) | [Toshiki Soejima](https://open.spotify.com/artist/6IqHDslsV3usaxCdciL3XO), [Nahokimama](https://open.spotify.com/artist/17sOYtMShLw4BdQf5YUns3) | [Scene](https://open.spotify.com/album/6YcPnmN692PwIMCe7RcCor) | 3:12 | 2025-03-06 |  |
 | [Moon Gazing](https://open.spotify.com/track/3trUWQLZYKSxZPwqhozd4d) | [Super Natural](https://open.spotify.com/artist/01bfsddtGYcZOQLOB4ZVlU), [Hanae Sakuyama](https://open.spotify.com/artist/0rg9I9507vQXmmfZquZ7oG) | [Moon Gazing](https://open.spotify.com/album/2zrgZOi7EUgwmmC8G2ee5G) | 4:14 | 2021-12-23 | 2022-01-28 |
 | [Moon Prairie](https://open.spotify.com/track/4kMctvfN5UZ3Krn8MZWIx0) | [Shimo](https://open.spotify.com/artist/54yxEyTmJQaDLfTcICtvum) | [Moon Prairie](https://open.spotify.com/album/11eDwqkFL0KgMM3GMvc46a) | 1:31 | 2022-02-17 | 2024-08-18 |
-| [Moon Walk](https://open.spotify.com/track/3YwotDcCJreaemW9Zb2PP8) | [TOSHIKI HAYASHI\(%C\)](https://open.spotify.com/artist/2BSv9udyrO0Mm0ckZAkQSI) | [Moon Walk](https://open.spotify.com/album/5KUtHuA4wzJlbgBSdS81TB) | 2:54 | 2024-02-27 |  |
+| [Moon Walk](https://open.spotify.com/track/3YwotDcCJreaemW9Zb2PP8) | [TOSHIKI HAYASHI\(%C\)](https://open.spotify.com/artist/2BSv9udyrO0Mm0ckZAkQSI) | [Moon Walk](https://open.spotify.com/album/5KUtHuA4wzJlbgBSdS81TB) | 2:54 | 2024-02-27 | 2026-12-17 |
 | [Moon Walk](https://open.spotify.com/track/79R8D7F0PEmy4nuaD7kqwd) | [TOSHIKI HAYASHI\(%C\)](https://open.spotify.com/artist/2BSv9udyrO0Mm0ckZAkQSI) | [Moon Walk](https://open.spotify.com/album/4SDIMh7yv7kXXkN4cbTENh) | 2:54 | 2024-02-27 | 2024-04-19 |
 | [MOON WAVE](https://open.spotify.com/track/3frTPQMP9mhtUcYhxYPOGO) | [TOMMY HONDA](https://open.spotify.com/artist/2sHNt94yiTqGXeQEKUDX5n) | [MOON WAVE](https://open.spotify.com/album/4lKMUnLY2dTRV4IzKEpI4B) | 2:57 | 2021-12-23 | 2022-07-20 |
 | [Moonlight](https://open.spotify.com/track/2KybWCmGojaGl10fYmwjFK) | [Dakchi](https://open.spotify.com/artist/1YJAWgwqcfWl06Nyn3Eawa) | [Moonlight](https://open.spotify.com/album/6JTB3gIEKRnXVPv9V5dpl8) | 1:26 | 2022-01-13 | 2022-07-24 |
@@ -617,6 +617,7 @@
 | [Ria](https://open.spotify.com/track/5ySEjcNGL8my5N9rYr52J2) | [haruka nakamura](https://open.spotify.com/artist/52R2tXlJMDDDYcpBSnn3k4), [Linn Mori](https://open.spotify.com/artist/2XJEj3lY4tkVx0IH5Ue69E) | [Ria](https://open.spotify.com/album/6lNB21mNIhFWjo0RMDGi9s) | 2:03 | 2022-07-28 | 2023-07-22 |
 | [ribbon](https://open.spotify.com/track/5EfoIMA6T3S5Hbj1k1yRIf) | [hario island](https://open.spotify.com/artist/4SSYmqlXA8awmX7PHheCJN) | [ribbon](https://open.spotify.com/album/1OCsOGkd7Gxju8adsnqVC9) | 2:05 | 2025-10-10 |  |
 | [Ripples](https://open.spotify.com/track/3zOoTfA801wwUrYiOWOv2u) | [Kazuki Isogai](https://open.spotify.com/artist/0SIrNPNAXLUyzyvZqWZw4K), [GORO KUMAI](https://open.spotify.com/artist/41lxUXDzSD0mjAnHOgbXDR) | [Ripples](https://open.spotify.com/album/5ztlKFULn1KS4rGKd2YJWo) | 2:34 | 2026-08-30 |  |
+| [Riser](https://open.spotify.com/track/5RDSaP9g5N0i4wMp0Twpap) | [Linn Mori](https://open.spotify.com/artist/2XJEj3lY4tkVx0IH5Ue69E), [Lonely Girl](https://open.spotify.com/artist/0oNkYl0JGIr9hFJHQlakdw) | [Riser](https://open.spotify.com/album/2JoarVj85Jv5ljHptbjPYS) | 1:57 | 2026-11-15 |  |
 | [Rivers and Stars](https://open.spotify.com/track/45LcTxCzjRMK6gNXHPwmoV) | [Kowrites](https://open.spotify.com/artist/6R9uA7YU7YjaqNotNJPyCb), [Nathan Kawanishi](https://open.spotify.com/artist/2Jo4Zz3YTkRH5hq65BFMqe) | [Rivers and Stars](https://open.spotify.com/album/5ZOl50imMFSKntmmUyrpYQ) | 2:35 | 2021-12-23 | 2022-07-07 |
 | [Rock](https://open.spotify.com/track/0YexmBFxPG2pLlSTBmiTvW) | [DisHand](https://open.spotify.com/artist/0fWugqSess3tlDdzjPu1gy), [tillDawn](https://open.spotify.com/artist/0LqQ7Y65LM0zomhoexwyzV) | [Rock](https://open.spotify.com/album/4ErwjOzz1tTmm8vVNBCMaO) | 2:03 | 2023-04-20 |  |
 | [Roses](https://open.spotify.com/track/4forOnJFDg4OZt8b7exjET) | [Komorebi](https://open.spotify.com/artist/7odF0qJzDWWCaejDebtCIb), [Idyllic](https://open.spotify.com/artist/5mdmC9YgXSrp4YrEYL4S5K), [Shou](https://open.spotify.com/artist/58bxvGanzCO4oGzoGlI8B9) | [Roses](https://open.spotify.com/album/2B1rGInAAoirvnJ8Bou7zt) | 2:01 | 2021-12-23 | 2022-10-17 |

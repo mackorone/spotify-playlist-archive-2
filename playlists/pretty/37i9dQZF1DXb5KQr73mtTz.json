@@ -1,12 +1,12 @@
 {
   "description": "\uc774\ubcc4, \uc2ac\ud514, \uacf5\ud5c8\ud568. \ub098\uc758 \uc6b0\uc6b8\uc5d0 \uacf5\uac10\ud574\ubcf4\uc138\uc694",
-  "num_followers": 22700,
+  "num_followers": 22703,
   "original_name": "\ub098\uc758 \uc6b0\uc6b8\uc740, (K-Pop Sad Songs)",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPJZ+fCFpBs622SF+5Vc1emuLwdk",
+  "snapshot_id": "AAAAALesk3DWghyirWH3VNdU/3LjoVHQ",
   "tracks": [
     {
       "added_at": "2026-09-22 14:14:58",
@@ -179,22 +179,6 @@
     {
       "added_at": "2026-09-22 14:14:58",
       "album": {
-        "name": "Crushed",
-        "url": "https://open.spotify.com/album/0sXjgH2vb0I2ifgstdSztt"
-      },
-      "artists": [
-        {
-          "name": "10CM",
-          "url": "https://open.spotify.com/artist/6zn0ihyAApAYV51zpXxdEp"
-        }
-      ],
-      "duration_ms": 242000,
-      "name": "Crushed",
-      "url": "https://open.spotify.com/track/7qWMlEMiKxnrl1bFTOcVPT"
-    },
-    {
-      "added_at": "2026-09-22 14:14:58",
-      "album": {
         "name": "Homecoming",
         "url": "https://open.spotify.com/album/4hpVodQbGrI7WMlR9P6H4d"
       },
@@ -211,18 +195,18 @@
     {
       "added_at": "2026-09-22 14:14:58",
       "album": {
-        "name": "Black Glasses",
-        "url": "https://open.spotify.com/album/29fIiMKUx3NnAMPWHgSEPI"
+        "name": "Crushed",
+        "url": "https://open.spotify.com/album/0sXjgH2vb0I2ifgstdSztt"
       },
       "artists": [
         {
-          "name": "Tophyun",
-          "url": "https://open.spotify.com/artist/4g7R2X5sUsylJwYxnfwCJR"
+          "name": "10CM",
+          "url": "https://open.spotify.com/artist/6zn0ihyAApAYV51zpXxdEp"
         }
       ],
-      "duration_ms": 234000,
-      "name": "Black Glasses",
-      "url": "https://open.spotify.com/track/7eOcaoeDk9lZBVndn2NQOG"
+      "duration_ms": 242000,
+      "name": "Crushed",
+      "url": "https://open.spotify.com/track/7qWMlEMiKxnrl1bFTOcVPT"
     },
     {
       "added_at": "2026-09-22 14:14:58",
@@ -239,6 +223,22 @@
       "duration_ms": 177000,
       "name": "A Day",
       "url": "https://open.spotify.com/track/2D5oPboweT5vaFJ4JYUJ6W"
+    },
+    {
+      "added_at": "2026-09-22 14:14:58",
+      "album": {
+        "name": "Black Glasses",
+        "url": "https://open.spotify.com/album/29fIiMKUx3NnAMPWHgSEPI"
+      },
+      "artists": [
+        {
+          "name": "Tophyun",
+          "url": "https://open.spotify.com/artist/4g7R2X5sUsylJwYxnfwCJR"
+        }
+      ],
+      "duration_ms": 234000,
+      "name": "Black Glasses",
+      "url": "https://open.spotify.com/track/7eOcaoeDk9lZBVndn2NQOG"
     },
     {
       "added_at": "2026-09-22 14:14:58",
@@ -487,6 +487,22 @@
     {
       "added_at": "2026-09-22 14:14:58",
       "album": {
+        "name": "Please Forget Me",
+        "url": "https://open.spotify.com/album/4U5CaXlqvjccAJlP5vP5uT"
+      },
+      "artists": [
+        {
+          "name": "MAKTUB",
+          "url": "https://open.spotify.com/artist/0frNU3rG4ltOP4GNBA1g4j"
+        }
+      ],
+      "duration_ms": 271213,
+      "name": "Please Forget Me",
+      "url": "https://open.spotify.com/track/6wsPqzuErrbr6ZmnQiT8cG"
+    },
+    {
+      "added_at": "2026-09-22 14:14:58",
+      "album": {
         "name": "Narcissus",
         "url": "https://open.spotify.com/album/3fJW2iurWA0QBCMc3qrFwh"
       },
@@ -519,22 +535,6 @@
       "duration_ms": 227360,
       "name": "Clockwork",
       "url": "https://open.spotify.com/track/09SIbdUVr34sBd7Uwwt63J"
-    },
-    {
-      "added_at": "2026-09-22 14:14:58",
-      "album": {
-        "name": "Please Forget Me",
-        "url": "https://open.spotify.com/album/4U5CaXlqvjccAJlP5vP5uT"
-      },
-      "artists": [
-        {
-          "name": "MAKTUB",
-          "url": "https://open.spotify.com/artist/0frNU3rG4ltOP4GNBA1g4j"
-        }
-      ],
-      "duration_ms": 271213,
-      "name": "Please Forget Me",
-      "url": "https://open.spotify.com/track/6wsPqzuErrbr6ZmnQiT8cG"
     },
     {
       "added_at": "2026-09-22 14:14:58",
@@ -663,26 +663,22 @@
     {
       "added_at": "2026-09-22 14:14:58",
       "album": {
-        "name": "Can I Not ?",
-        "url": "https://open.spotify.com/album/2oS4HX7sFBamp0sTlR9S2R"
+        "name": "Unreachable",
+        "url": "https://open.spotify.com/album/5Stxf7cgE1761svCkuFFRm"
       },
       "artists": [
-        {
-          "name": "Cosmic Boy",
-          "url": "https://open.spotify.com/artist/305pg6Bs6Mz9Tm2zK66psY"
-        },
         {
           "name": "Kim Seungmin",
           "url": "https://open.spotify.com/artist/31VffPWiL2AAwNIMODB9qZ"
         },
         {
-          "name": "Chan",
-          "url": "https://open.spotify.com/artist/5Jte273iLRGrRRMA5yJy3F"
+          "name": "Milena",
+          "url": "https://open.spotify.com/artist/2ODok2cPMF1Z1gZetfaL6n"
         }
       ],
-      "duration_ms": 207666,
-      "name": "Dumb (Feat. Kim Seungmin, Chan)",
-      "url": "https://open.spotify.com/track/7ikmONRRDAN8Qi6C0B2qSp"
+      "duration_ms": 186114,
+      "name": "Unreachable (Feat. Milena)",
+      "url": "https://open.spotify.com/track/3L0ipvNeREfCAJWCPaweUu"
     },
     {
       "added_at": "2026-09-22 14:14:58",
@@ -703,22 +699,26 @@
     {
       "added_at": "2026-09-22 14:14:58",
       "album": {
-        "name": "Unreachable",
-        "url": "https://open.spotify.com/album/5Stxf7cgE1761svCkuFFRm"
+        "name": "Can I Not ?",
+        "url": "https://open.spotify.com/album/2oS4HX7sFBamp0sTlR9S2R"
       },
       "artists": [
+        {
+          "name": "Cosmic Boy",
+          "url": "https://open.spotify.com/artist/305pg6Bs6Mz9Tm2zK66psY"
+        },
         {
           "name": "Kim Seungmin",
           "url": "https://open.spotify.com/artist/31VffPWiL2AAwNIMODB9qZ"
         },
         {
-          "name": "Milena",
-          "url": "https://open.spotify.com/artist/2ODok2cPMF1Z1gZetfaL6n"
+          "name": "Chan",
+          "url": "https://open.spotify.com/artist/5Jte273iLRGrRRMA5yJy3F"
         }
       ],
-      "duration_ms": 186114,
-      "name": "Unreachable (Feat. Milena)",
-      "url": "https://open.spotify.com/track/3L0ipvNeREfCAJWCPaweUu"
+      "duration_ms": 207666,
+      "name": "Dumb (Feat. Kim Seungmin, Chan)",
+      "url": "https://open.spotify.com/track/7ikmONRRDAN8Qi6C0B2qSp"
     },
     {
       "added_at": "2026-09-22 14:14:58",
@@ -759,22 +759,6 @@
     {
       "added_at": "2026-09-22 14:14:58",
       "album": {
-        "name": "\uc2ac\ud514\uc774 \ucc3e\uc544\uc640\uc11c \uadf8\ub798 (Sorrow at my door)",
-        "url": "https://open.spotify.com/album/52NwC1WFnlSJpOtZ21CnRe"
-      },
-      "artists": [
-        {
-          "name": "Nam Gyu ri",
-          "url": "https://open.spotify.com/artist/3Fp5JoccjllfLmNNnUuDkU"
-        }
-      ],
-      "duration_ms": 202142,
-      "name": "Sorrow at my door(Prod. ROCOBERRY)",
-      "url": "https://open.spotify.com/track/28Hik8LLOdidQEfww8zGAN"
-    },
-    {
-      "added_at": "2026-09-22 14:14:58",
-      "album": {
         "name": "Once again OST Part 1",
         "url": "https://open.spotify.com/album/23T8IExqplmEeLrmNhXpQR"
       },
@@ -787,6 +771,22 @@
       "duration_ms": 216830,
       "name": "Let`s never meet again",
       "url": "https://open.spotify.com/track/1ds0NS97ocY31n1PSE1DUT"
+    },
+    {
+      "added_at": "2026-09-22 14:14:58",
+      "album": {
+        "name": "\uc2ac\ud514\uc774 \ucc3e\uc544\uc640\uc11c \uadf8\ub798 (Sorrow at my door)",
+        "url": "https://open.spotify.com/album/52NwC1WFnlSJpOtZ21CnRe"
+      },
+      "artists": [
+        {
+          "name": "Nam Gyu ri",
+          "url": "https://open.spotify.com/artist/3Fp5JoccjllfLmNNnUuDkU"
+        }
+      ],
+      "duration_ms": 202142,
+      "name": "Sorrow at my door(Prod. ROCOBERRY)",
+      "url": "https://open.spotify.com/track/28Hik8LLOdidQEfww8zGAN"
     },
     {
       "added_at": "2026-09-22 14:14:58",

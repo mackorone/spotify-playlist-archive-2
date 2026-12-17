@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTBz12MDeCuX.md) - [plain]
 
 > Die Playlist, die dich fühlt\. Cover: ZAH1DE
 
-[Spotify](https://open.spotify.com/user/spotify) - 472,805 likes - 100 songs - 4 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 472,798 likes - 100 songs - 4 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTBz12MDeCuX.md) - [plain]
 | 99 | [Problèmes](https://open.spotify.com/track/3FyxfvambVphmvdwMnGOej) | [Jaq](https://open.spotify.com/artist/3TCdAIcdvtyQVN5nI7VwLV) | [Problèmes](https://open.spotify.com/album/4KZhPyO2tCNVQL6px7MpPC) | 3:04 |
 | 100 | [Hund ohne Namen](https://open.spotify.com/track/5S5LBQKkUL97BxiTqslL4Y) | [Berq](https://open.spotify.com/artist/0eVixEZVW2PB1UogwTWXc1), [KITSCHKRIEG](https://open.spotify.com/artist/5tHiL8SKSaZGMBUPIiSmX4) | [Hund ohne Namen](https://open.spotify.com/album/2VBvvvfhxT9iDWqb7Hd0eV) | 3:02 |
 
-Snapshot ID: `AAAAAI0I7+Mowa/Blg0GLZT3jQBc1eJU`
+Snapshot ID: `AAAAAFpz+XEDWKMZfUXeOc7bq2DSZzwm`

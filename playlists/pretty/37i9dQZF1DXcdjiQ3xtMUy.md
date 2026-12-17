@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcdjiQ3xtMUy.md) - [plain]
 
 > Τα καλύτερα της ελληνικής ποπ σκηνής αυτή τη στιγμή\. Εξώφυλλο: Elli Kokkinou
 
-[Spotify](https://open.spotify.com/user/spotify) - 53,545 likes - 50 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 53,544 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcdjiQ3xtMUy.md) - [plain]
 | 49 | [Allou Me Paei](https://open.spotify.com/track/1sjrV8fAsFQZmBxTS8l82n) | [Danae](https://open.spotify.com/artist/4j3tjX98PWp21sE1XWIBt8) | [Meltemia](https://open.spotify.com/album/1pZ1AiGAAK5ryTpF7e0GPj) | 2:27 |
 | 50 | [Boys These Days](https://open.spotify.com/track/2emgfJ83PeCBhvt03OZAav) | [Evangelia](https://open.spotify.com/artist/3J7SI1JrZt43ZBlH24IqCK), [Misha Miller](https://open.spotify.com/artist/3RyCLaPoUBr14rFufZ7Gnp) | [Boys These Days](https://open.spotify.com/album/0ngLZnTdJDpSumKrwjayXe) | 2:10 |
 
-Snapshot ID: `AAAAANfPpxi/suVCwDp01vXPwrGFovkk`
+Snapshot ID: `AAAAAOdqT2NDudp272eEq09iUKu9NP+M`

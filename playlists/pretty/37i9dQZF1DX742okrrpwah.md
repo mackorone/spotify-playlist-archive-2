@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 
 > Justice x Djo, SCH, Bebe Rexha et Vacra x GIMS au top des nouveautés de la semaine !
 
-[Spotify](https://open.spotify.com/user/spotify) - 419,537 likes - 83 songs - 4 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 419,510 likes - 83 songs - 4 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -92,4 +92,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 | 82 | [BFF](https://open.spotify.com/track/0UExyRFXDUrskDl4Q5FWqC) | [Thomas de Pourquery](https://open.spotify.com/artist/1tMIosPVEqpXGdD8JW1tIe) | [BFF](https://open.spotify.com/album/5JTv4pZmt4utgnZpPgfDIu) | 3:02 |
 | 83 | [Saudade](https://open.spotify.com/track/2Ku4xczsYcevKPu5VvmH6f) | [Naumaur](https://open.spotify.com/artist/37p0K11WckJ4GBwSX0lDis) | [Saudade](https://open.spotify.com/album/4K5RTRUwb09cXKn00Q0pss) | 2:27 |
 
-Snapshot ID: `AAAAACX+iN4qR78VzsbE80C+ACvj2A7E`
+Snapshot ID: `AAAAAKg4awBCsyV2Pw3hxR0PS/Y5NISJ`

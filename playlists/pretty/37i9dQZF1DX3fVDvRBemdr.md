@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 
 > De nieuwste Hollands & Volkspop\. Cover: Rene Froger & Tino Martin
 
-[Spotify](https://open.spotify.com/user/spotify) - 156,621 likes - 99 songs - 4 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 156,609 likes - 99 songs - 4 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 | 98 | [Doe Niet Zo Stom 2.0](https://open.spotify.com/track/0sgAW7do5nbPmssmIkxhPi) | [Robert Leroy](https://open.spotify.com/artist/0WZ8giQmGRC1E1qFVz4c2a) | [Doe Niet Zo Stom 2.0](https://open.spotify.com/album/49qzrjQBnMnzoX1BJi4RJo) | 2:52 |
 | 99 | [Ik Slaap Wel Op De Bank](https://open.spotify.com/track/71I0SqzE5WUm1oIvqE0Ab0) | [Jeffrey Leunenberg](https://open.spotify.com/artist/3ovpmWdzEO3rkAWdEanDht) | [Ik Slaap Wel Op De Bank](https://open.spotify.com/album/5hxi08D70MDgLgcOUnH0cJ) | 2:30 |
 
-Snapshot ID: `AAAAALvRgmxA9KOhzRF0FoQXtJFjJ75v`
+Snapshot ID: `AAAAAO7HBmdTI2cZmUI/q118FMtDhM6Z`

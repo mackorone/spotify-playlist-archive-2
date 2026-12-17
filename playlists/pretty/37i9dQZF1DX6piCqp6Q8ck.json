@@ -1,12 +1,12 @@
 {
   "description": "Uplifting and happy jazz christmas classics.",
-  "num_followers": 210815,
+  "num_followers": 211303,
   "original_name": "Feel Good Christmas",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFIIizScfOzlKlzaaXDVHcIeksJu",
+  "snapshot_id": "AAAAAKOr0bJX75nPAssfRk3243Wl9EGk",
   "tracks": [
     {
       "added_at": "2026-12-11 09:41:38",
@@ -247,18 +247,18 @@
     {
       "added_at": "2026-12-11 09:41:38",
       "album": {
-        "name": "Bing Crosby - Christmas Classics",
-        "url": "https://open.spotify.com/album/3My4DXwRjAS5HXontsJx1A"
+        "name": "Greatest Christmas Songs",
+        "url": "https://open.spotify.com/album/4lculT3R9mxFqdmXOCLuY7"
       },
       "artists": [
         {
-          "name": "Bing Crosby",
-          "url": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
+          "name": "Perry Como",
+          "url": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu"
         }
       ],
-      "duration_ms": 135760,
-      "name": "Rudolph The Red-Nosed Reindeer",
-      "url": "https://open.spotify.com/track/0XUARKkBvikXDEjSzdkWFP"
+      "duration_ms": 145693,
+      "name": "I Saw Mommy Kissing Santa Claus",
+      "url": "https://open.spotify.com/track/01FPQJHDGVAVpcaTwMIoS2"
     },
     {
       "added_at": "2026-12-11 09:41:38",
@@ -279,18 +279,18 @@
     {
       "added_at": "2026-12-11 09:41:38",
       "album": {
-        "name": "Greatest Christmas Songs",
-        "url": "https://open.spotify.com/album/4lculT3R9mxFqdmXOCLuY7"
+        "name": "Bing Crosby - Christmas Classics",
+        "url": "https://open.spotify.com/album/3My4DXwRjAS5HXontsJx1A"
       },
       "artists": [
         {
-          "name": "Perry Como",
-          "url": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu"
+          "name": "Bing Crosby",
+          "url": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
         }
       ],
-      "duration_ms": 145693,
-      "name": "I Saw Mommy Kissing Santa Claus",
-      "url": "https://open.spotify.com/track/01FPQJHDGVAVpcaTwMIoS2"
+      "duration_ms": 135760,
+      "name": "Rudolph The Red-Nosed Reindeer",
+      "url": "https://open.spotify.com/track/0XUARKkBvikXDEjSzdkWFP"
     },
     {
       "added_at": "2026-12-11 09:41:38",
@@ -559,22 +559,6 @@
     {
       "added_at": "2026-12-11 09:41:38",
       "album": {
-        "name": "Christmas Is\u2026",
-        "url": "https://open.spotify.com/album/4lDNpF4lVOsq1hyrKJN59L"
-      },
-      "artists": [
-        {
-          "name": "Bria Skonberg",
-          "url": "https://open.spotify.com/artist/0ahtSggrsy1v2oJuKfmzGm"
-        }
-      ],
-      "duration_ms": 239546,
-      "name": "Christmas Is",
-      "url": "https://open.spotify.com/track/7w2N65YAK9aEQ8WbWtKunT"
-    },
-    {
-      "added_at": "2026-12-11 09:41:38",
-      "album": {
         "name": "Christmas Wish (Deluxe)",
         "url": "https://open.spotify.com/album/0Rh3n2TXaN8ncw9fvQx4NA"
       },
@@ -587,6 +571,22 @@
       "duration_ms": 236751,
       "name": "Christmas Will Really Be Christmas",
       "url": "https://open.spotify.com/track/3qxV7ocCfNBZbtwfRNN8dL"
+    },
+    {
+      "added_at": "2026-12-11 09:41:38",
+      "album": {
+        "name": "Christmas Is\u2026",
+        "url": "https://open.spotify.com/album/4lDNpF4lVOsq1hyrKJN59L"
+      },
+      "artists": [
+        {
+          "name": "Bria Skonberg",
+          "url": "https://open.spotify.com/artist/0ahtSggrsy1v2oJuKfmzGm"
+        }
+      ],
+      "duration_ms": 239546,
+      "name": "Christmas Is",
+      "url": "https://open.spotify.com/track/7w2N65YAK9aEQ8WbWtKunT"
     },
     {
       "added_at": "2026-12-11 09:41:38",
@@ -607,22 +607,6 @@
     {
       "added_at": "2026-12-11 09:41:38",
       "album": {
-        "name": "A Very Swingin\u2019 Basie Christmas!",
-        "url": "https://open.spotify.com/album/2YeKSxPeuQYiml0g6pzn7S"
-      },
-      "artists": [
-        {
-          "name": "Count Basie Orchestra",
-          "url": "https://open.spotify.com/artist/2Hn9fch2OLB5jZuEAVjTCe"
-        }
-      ],
-      "duration_ms": 290826,
-      "name": "Little Drummer Boy",
-      "url": "https://open.spotify.com/track/5lyN0bsNMnEp7NuAuHs9xY"
-    },
-    {
-      "added_at": "2026-12-11 09:41:38",
-      "album": {
         "name": "What Christmas Means To Me",
         "url": "https://open.spotify.com/album/0h7xGj1CtlKbN64QjfarKw"
       },
@@ -639,6 +623,22 @@
       "duration_ms": 198129,
       "name": "What Christmas Means To Me",
       "url": "https://open.spotify.com/track/4gkuk5E9O1b3JcV37eRjpM"
+    },
+    {
+      "added_at": "2026-12-11 09:41:38",
+      "album": {
+        "name": "A Very Swingin\u2019 Basie Christmas!",
+        "url": "https://open.spotify.com/album/2YeKSxPeuQYiml0g6pzn7S"
+      },
+      "artists": [
+        {
+          "name": "Count Basie Orchestra",
+          "url": "https://open.spotify.com/artist/2Hn9fch2OLB5jZuEAVjTCe"
+        }
+      ],
+      "duration_ms": 290826,
+      "name": "Little Drummer Boy",
+      "url": "https://open.spotify.com/track/5lyN0bsNMnEp7NuAuHs9xY"
     },
     {
       "added_at": "2026-12-11 09:41:38",
@@ -807,22 +807,6 @@
     {
       "added_at": "2026-12-11 09:41:38",
       "album": {
-        "name": "My Christmas EP",
-        "url": "https://open.spotify.com/album/5oSA0yugGBamU1qrOlcjcZ"
-      },
-      "artists": [
-        {
-          "name": "Flora Mart\u00ednez",
-          "url": "https://open.spotify.com/artist/7gjr06Lie1BDJuefW3v9YQ"
-        }
-      ],
-      "duration_ms": 184958,
-      "name": "Santa Baby",
-      "url": "https://open.spotify.com/track/4gXIYwCSmUK6xN1vxlLCR2"
-    },
-    {
-      "added_at": "2026-12-11 09:41:38",
-      "album": {
         "name": "Holiday For Swing!",
         "url": "https://open.spotify.com/album/1oPkmzcGvZT9Q32eLLjIS4"
       },
@@ -835,6 +819,22 @@
       "duration_ms": 153533,
       "name": "Mele Kalikimaka",
       "url": "https://open.spotify.com/track/0UqkDwuC21kH8aBghYK5gd"
+    },
+    {
+      "added_at": "2026-12-11 09:41:38",
+      "album": {
+        "name": "My Christmas EP",
+        "url": "https://open.spotify.com/album/5oSA0yugGBamU1qrOlcjcZ"
+      },
+      "artists": [
+        {
+          "name": "Flora Mart\u00ednez",
+          "url": "https://open.spotify.com/artist/7gjr06Lie1BDJuefW3v9YQ"
+        }
+      ],
+      "duration_ms": 184958,
+      "name": "Santa Baby",
+      "url": "https://open.spotify.com/track/4gXIYwCSmUK6xN1vxlLCR2"
     },
     {
       "added_at": "2026-12-11 09:41:38",
@@ -871,22 +871,6 @@
     {
       "added_at": "2026-12-11 09:41:38",
       "album": {
-        "name": "Crescent City Christmas Card",
-        "url": "https://open.spotify.com/album/2NByhuKF7RIqf9OQhs6rJ6"
-      },
-      "artists": [
-        {
-          "name": "Wynton Marsalis",
-          "url": "https://open.spotify.com/artist/375zxMmh2cSgUzFFnva0O7"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "Hark! The Herald Angels Sing",
-      "url": "https://open.spotify.com/track/0xKTdKwBalLkjGh5wKfGaD"
-    },
-    {
-      "added_at": "2026-12-11 09:41:38",
-      "album": {
         "name": "Yule Be Miserable",
         "url": "https://open.spotify.com/album/072uKkYkhEsK8Dv6BIDCGY"
       },
@@ -899,6 +883,22 @@
       "duration_ms": 251026,
       "name": "Christmas Blues",
       "url": "https://open.spotify.com/track/55EWToZszoZA6QDRPSNjqq"
+    },
+    {
+      "added_at": "2026-12-11 09:41:38",
+      "album": {
+        "name": "Crescent City Christmas Card",
+        "url": "https://open.spotify.com/album/2NByhuKF7RIqf9OQhs6rJ6"
+      },
+      "artists": [
+        {
+          "name": "Wynton Marsalis",
+          "url": "https://open.spotify.com/artist/375zxMmh2cSgUzFFnva0O7"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "Hark! The Herald Angels Sing",
+      "url": "https://open.spotify.com/track/0xKTdKwBalLkjGh5wKfGaD"
     },
     {
       "added_at": "2026-12-11 09:41:38",

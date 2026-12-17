@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANU3em2J5b+6AAGt+rMluWgw2LbJ",
+  "snapshot_id": "AAAAAKYOjDOFZ/ER+TtXk9mzhJtrBaAL",
   "tracks": [
     {
       "added_at": "2025-01-06 13:00:51",
@@ -383,22 +383,6 @@
     {
       "added_at": "2025-01-06 13:00:51",
       "album": {
-        "name": "Anthems - A Celebration of Australia",
-        "url": "https://open.spotify.com/album/2P5hfHC2zNLTYhpPTIfMGy"
-      },
-      "artists": [
-        {
-          "name": "John Williamson",
-          "url": "https://open.spotify.com/artist/5kPsbSWuadXAb2wheoVRkf"
-        }
-      ],
-      "duration_ms": 230360,
-      "name": "Waltzing Matilda 2000",
-      "url": "https://open.spotify.com/track/3xHpEd9vn7tPjbWpS79VeU"
-    },
-    {
-      "added_at": "2025-01-06 13:00:51",
-      "album": {
         "name": "If You Don't Fight You Lose",
         "url": "https://open.spotify.com/album/1Yrh3gRy435sieNCUzsADr"
       },
@@ -411,6 +395,22 @@
       "duration_ms": 166959,
       "name": "Poor Ned",
       "url": "https://open.spotify.com/track/4aSk8MQdAmmKxIUB2V5fMP"
+    },
+    {
+      "added_at": "2025-01-06 13:00:51",
+      "album": {
+        "name": "Anthems - A Celebration of Australia",
+        "url": "https://open.spotify.com/album/2P5hfHC2zNLTYhpPTIfMGy"
+      },
+      "artists": [
+        {
+          "name": "John Williamson",
+          "url": "https://open.spotify.com/artist/5kPsbSWuadXAb2wheoVRkf"
+        }
+      ],
+      "duration_ms": 230360,
+      "name": "Waltzing Matilda 2000",
+      "url": "https://open.spotify.com/track/3xHpEd9vn7tPjbWpS79VeU"
     },
     {
       "added_at": "2025-01-06 13:00:51",
@@ -463,22 +463,6 @@
     {
       "added_at": "2025-01-06 13:00:51",
       "album": {
-        "name": "Between Last Night and Us",
-        "url": "https://open.spotify.com/album/27a7rVTky0Aj3ilG04MJbp"
-      },
-      "artists": [
-        {
-          "name": "The Audreys",
-          "url": "https://open.spotify.com/artist/4YhCaFhYdUaPihkxTqEtkZ"
-        }
-      ],
-      "duration_ms": 223693,
-      "name": "You and Steve McQueen",
-      "url": "https://open.spotify.com/track/77IWthliWVeobzB1TzUgHQ"
-    },
-    {
-      "added_at": "2025-01-06 13:00:51",
-      "album": {
         "name": "This Crazy Life",
         "url": "https://open.spotify.com/album/2meixszn22Xa14OnXFonKf"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 201102,
       "name": "Throw 'Em Back",
       "url": "https://open.spotify.com/track/69luMy6Ka1N6Nh4f6nsBQB"
+    },
+    {
+      "added_at": "2025-01-06 13:00:51",
+      "album": {
+        "name": "Between Last Night and Us",
+        "url": "https://open.spotify.com/album/27a7rVTky0Aj3ilG04MJbp"
+      },
+      "artists": [
+        {
+          "name": "The Audreys",
+          "url": "https://open.spotify.com/artist/4YhCaFhYdUaPihkxTqEtkZ"
+        }
+      ],
+      "duration_ms": 223693,
+      "name": "You and Steve McQueen",
+      "url": "https://open.spotify.com/track/77IWthliWVeobzB1TzUgHQ"
     },
     {
       "added_at": "2025-01-06 13:00:51",
@@ -511,6 +511,38 @@
       "duration_ms": 232746,
       "name": "Where Country Is",
       "url": "https://open.spotify.com/track/0OUJQOvbcQx82CQk27Koly"
+    },
+    {
+      "added_at": "2025-01-06 13:00:51",
+      "album": {
+        "name": "Caught Up In The Dreaming",
+        "url": "https://open.spotify.com/album/2bfSXa7gggpmK1LHzAFW3R"
+      },
+      "artists": [
+        {
+          "name": "Luke O'Shea",
+          "url": "https://open.spotify.com/artist/0dbEViC4sUSUz7GKiTs1oq"
+        }
+      ],
+      "duration_ms": 244280,
+      "name": "The Old Man's Shed",
+      "url": "https://open.spotify.com/track/4AO6CLJLKnnwRvboYbml8d"
+    },
+    {
+      "added_at": "2025-01-06 13:00:51",
+      "album": {
+        "name": "Rush",
+        "url": "https://open.spotify.com/album/7JNZxNWJbAykmTrpvNzkgc"
+      },
+      "artists": [
+        {
+          "name": "Travis Sinclair",
+          "url": "https://open.spotify.com/artist/6KCfu2k3Nrrq9xiXt902pQ"
+        }
+      ],
+      "duration_ms": 212920,
+      "name": "Midnight Run",
+      "url": "https://open.spotify.com/track/1ilLZiQpyxa5jcG8Uk2n9n"
     },
     {
       "added_at": "2025-01-06 13:00:51",
@@ -551,38 +583,6 @@
     {
       "added_at": "2025-01-06 13:00:51",
       "album": {
-        "name": "Caught Up In The Dreaming",
-        "url": "https://open.spotify.com/album/2bfSXa7gggpmK1LHzAFW3R"
-      },
-      "artists": [
-        {
-          "name": "Luke O'Shea",
-          "url": "https://open.spotify.com/artist/0dbEViC4sUSUz7GKiTs1oq"
-        }
-      ],
-      "duration_ms": 244280,
-      "name": "The Old Man's Shed",
-      "url": "https://open.spotify.com/track/4AO6CLJLKnnwRvboYbml8d"
-    },
-    {
-      "added_at": "2025-01-06 13:00:51",
-      "album": {
-        "name": "Rush",
-        "url": "https://open.spotify.com/album/7JNZxNWJbAykmTrpvNzkgc"
-      },
-      "artists": [
-        {
-          "name": "Travis Sinclair",
-          "url": "https://open.spotify.com/artist/6KCfu2k3Nrrq9xiXt902pQ"
-        }
-      ],
-      "duration_ms": 212920,
-      "name": "Midnight Run",
-      "url": "https://open.spotify.com/track/1ilLZiQpyxa5jcG8Uk2n9n"
-    },
-    {
-      "added_at": "2025-01-06 13:00:51",
-      "album": {
         "name": "Wrapped Up Good",
         "url": "https://open.spotify.com/album/2Uhka3g6kN8PghYYnxBjWt"
       },
@@ -619,26 +619,6 @@
     {
       "added_at": "2025-01-06 13:00:51",
       "album": {
-        "name": "The Great Country Songbook",
-        "url": "https://open.spotify.com/album/4pGp5C1NMtCKCDsuVFpoan"
-      },
-      "artists": [
-        {
-          "name": "Troy Cassar-Daley",
-          "url": "https://open.spotify.com/artist/3RIsSUoG3tw0S19WabHxiM"
-        },
-        {
-          "name": "Adam Harvey",
-          "url": "https://open.spotify.com/artist/3uKiMJO25JbcnE72DrmUMf"
-        }
-      ],
-      "duration_ms": 192192,
-      "name": "Lights on the Hill",
-      "url": "https://open.spotify.com/track/6bxrMOOJyjIAkbBcp5IPQh"
-    },
-    {
-      "added_at": "2025-01-06 13:00:51",
-      "album": {
         "name": "Here We Go",
         "url": "https://open.spotify.com/album/5Zwpz8j2OBECUD2oYRHM3M"
       },
@@ -667,6 +647,26 @@
       "duration_ms": 173413,
       "name": "Summer's Little Angel",
       "url": "https://open.spotify.com/track/674ehjvBVjg874WczRx5fl"
+    },
+    {
+      "added_at": "2025-01-06 13:00:51",
+      "album": {
+        "name": "The Great Country Songbook",
+        "url": "https://open.spotify.com/album/4pGp5C1NMtCKCDsuVFpoan"
+      },
+      "artists": [
+        {
+          "name": "Troy Cassar-Daley",
+          "url": "https://open.spotify.com/artist/3RIsSUoG3tw0S19WabHxiM"
+        },
+        {
+          "name": "Adam Harvey",
+          "url": "https://open.spotify.com/artist/3uKiMJO25JbcnE72DrmUMf"
+        }
+      ],
+      "duration_ms": 192192,
+      "name": "Lights on the Hill",
+      "url": "https://open.spotify.com/track/6bxrMOOJyjIAkbBcp5IPQh"
     },
     {
       "added_at": "2025-01-06 13:00:51",
@@ -703,26 +703,6 @@
     {
       "added_at": "2025-01-06 13:00:51",
       "album": {
-        "name": "Borrowed & Blue",
-        "url": "https://open.spotify.com/album/2Cs7Ak4mFH1JXIw9Nd3hIn"
-      },
-      "artists": [
-        {
-          "name": "Troy Cassar-Daley",
-          "url": "https://open.spotify.com/artist/3RIsSUoG3tw0S19WabHxiM"
-        },
-        {
-          "name": "Shane Howard",
-          "url": "https://open.spotify.com/artist/5tsrQhSZ8itdWGtjNWW6f3"
-        }
-      ],
-      "duration_ms": 171106,
-      "name": "River Boy",
-      "url": "https://open.spotify.com/track/3YeWaNZYh3SMEmRaGC0Ou9"
-    },
-    {
-      "added_at": "2025-01-06 13:00:51",
-      "album": {
         "name": "The Road Less Travelled",
         "url": "https://open.spotify.com/album/4s8OGMdvCiy5ujy6oeGMsB"
       },
@@ -755,18 +735,22 @@
     {
       "added_at": "2025-01-06 13:00:51",
       "album": {
-        "name": "Walk A Country Mile",
-        "url": "https://open.spotify.com/album/3sc1AiknncWpdSsemqjhXi"
+        "name": "Borrowed & Blue",
+        "url": "https://open.spotify.com/album/2Cs7Ak4mFH1JXIw9Nd3hIn"
       },
       "artists": [
         {
-          "name": "Slim Dusty",
-          "url": "https://open.spotify.com/artist/0M4w6wFmaVFmP4lIndnEU5"
+          "name": "Troy Cassar-Daley",
+          "url": "https://open.spotify.com/artist/3RIsSUoG3tw0S19WabHxiM"
+        },
+        {
+          "name": "Shane Howard",
+          "url": "https://open.spotify.com/artist/5tsrQhSZ8itdWGtjNWW6f3"
         }
       ],
-      "duration_ms": 172493,
-      "name": "Walk A Country Mile",
-      "url": "https://open.spotify.com/track/3KhUgTw3hzDZPwgbpxgIEE"
+      "duration_ms": 171106,
+      "name": "River Boy",
+      "url": "https://open.spotify.com/track/3YeWaNZYh3SMEmRaGC0Ou9"
     },
     {
       "added_at": "2025-01-06 13:00:51",
@@ -787,18 +771,18 @@
     {
       "added_at": "2025-01-06 13:00:51",
       "album": {
-        "name": "Long Way Home",
-        "url": "https://open.spotify.com/album/64yV9WmwQecMCo9ojKgrSx"
+        "name": "Walk A Country Mile",
+        "url": "https://open.spotify.com/album/3sc1AiknncWpdSsemqjhXi"
       },
       "artists": [
         {
-          "name": "Troy Cassar-Daley",
-          "url": "https://open.spotify.com/artist/3RIsSUoG3tw0S19WabHxiM"
+          "name": "Slim Dusty",
+          "url": "https://open.spotify.com/artist/0M4w6wFmaVFmP4lIndnEU5"
         }
       ],
-      "duration_ms": 267466,
-      "name": "Born to Survive",
-      "url": "https://open.spotify.com/track/1qJztvv77KYdBm4tce1D1K"
+      "duration_ms": 172493,
+      "name": "Walk A Country Mile",
+      "url": "https://open.spotify.com/track/3KhUgTw3hzDZPwgbpxgIEE"
     },
     {
       "added_at": "2025-01-06 13:00:51",
@@ -831,6 +815,22 @@
       "duration_ms": 177502,
       "name": "Roll On",
       "url": "https://open.spotify.com/track/3i1isbSpcLUVejr3rT9bNT"
+    },
+    {
+      "added_at": "2025-01-06 13:00:51",
+      "album": {
+        "name": "Long Way Home",
+        "url": "https://open.spotify.com/album/64yV9WmwQecMCo9ojKgrSx"
+      },
+      "artists": [
+        {
+          "name": "Troy Cassar-Daley",
+          "url": "https://open.spotify.com/artist/3RIsSUoG3tw0S19WabHxiM"
+        }
+      ],
+      "duration_ms": 267466,
+      "name": "Born to Survive",
+      "url": "https://open.spotify.com/track/1qJztvv77KYdBm4tce1D1K"
     },
     {
       "added_at": "2025-01-06 13:00:51",
@@ -871,22 +871,6 @@
     {
       "added_at": "2025-01-06 13:00:51",
       "album": {
-        "name": "Under the Covers",
-        "url": "https://open.spotify.com/album/4QmYBlpB9dPCcoqgqtyhGY"
-      },
-      "artists": [
-        {
-          "name": "Natalie Pearson",
-          "url": "https://open.spotify.com/artist/5kDX9AsxeSUnU71dLYNesa"
-        }
-      ],
-      "duration_ms": 156047,
-      "name": "Jolene",
-      "url": "https://open.spotify.com/track/647ys5EZXczaZvlBxhlx7M"
-    },
-    {
-      "added_at": "2025-01-06 13:00:51",
-      "album": {
         "name": "The Best... 'Til Now (Limited Edition)",
         "url": "https://open.spotify.com/album/2DLR5EGBku28shSTYrwOHM"
       },
@@ -899,6 +883,22 @@
       "duration_ms": 218226,
       "name": "A Little Further North",
       "url": "https://open.spotify.com/track/77lErsyeAfTywgOud05g8E"
+    },
+    {
+      "added_at": "2025-01-06 13:00:51",
+      "album": {
+        "name": "Under the Covers",
+        "url": "https://open.spotify.com/album/4QmYBlpB9dPCcoqgqtyhGY"
+      },
+      "artists": [
+        {
+          "name": "Natalie Pearson",
+          "url": "https://open.spotify.com/artist/5kDX9AsxeSUnU71dLYNesa"
+        }
+      ],
+      "duration_ms": 156047,
+      "name": "Jolene",
+      "url": "https://open.spotify.com/track/647ys5EZXczaZvlBxhlx7M"
     },
     {
       "added_at": "2025-01-06 13:00:51",

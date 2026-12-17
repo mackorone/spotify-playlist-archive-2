@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFuKv6dX/3x5Ur047kki+G0EsN2f",
+  "snapshot_id": "AAAAAADOh5ijy4UtHBYeZT0aIAHaalzS",
   "tracks": [
     {
       "added_at": "2026-12-11 16:56:07",
@@ -247,18 +247,26 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
-        "name": "new trick",
-        "url": "https://open.spotify.com/album/1KDCZPL93TEvA8yMMRFKcw"
+        "name": "Grand Theft Auto VI: Original Score",
+        "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF"
       },
       "artists": [
         {
-          "name": "ROS\u00c9",
-          "url": "https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9"
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "The Weeknd",
+          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
         }
       ],
-      "duration_ms": 182582,
-      "name": "new trick",
-      "url": "https://open.spotify.com/track/5GKBPdWbW4RQtx9VkQ6xKO"
+      "duration_ms": 299887,
+      "name": "My Only Vice (feat. The Weeknd)",
+      "url": "https://open.spotify.com/track/2YzJU1k9F9TSXbN9wGzOTl"
     },
     {
       "added_at": "2026-12-11 16:56:07",
@@ -283,6 +291,22 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
+        "name": "new trick",
+        "url": "https://open.spotify.com/album/1KDCZPL93TEvA8yMMRFKcw"
+      },
+      "artists": [
+        {
+          "name": "ROS\u00c9",
+          "url": "https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9"
+        }
+      ],
+      "duration_ms": 182582,
+      "name": "new trick",
+      "url": "https://open.spotify.com/track/5GKBPdWbW4RQtx9VkQ6xKO"
+    },
+    {
+      "added_at": "2026-12-11 16:56:07",
+      "album": {
         "name": "WASTED",
         "url": "https://open.spotify.com/album/1lJXvO37JnfzLfZ0ZeiBeK"
       },
@@ -299,30 +323,6 @@
       "duration_ms": 161367,
       "name": "WASTED",
       "url": "https://open.spotify.com/track/7ASaOgydeaBSrcSQbeXeBB"
-    },
-    {
-      "added_at": "2026-12-11 16:56:07",
-      "album": {
-        "name": "Grand Theft Auto VI: Original Score",
-        "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF"
-      },
-      "artists": [
-        {
-          "name": "Justice",
-          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-        },
-        {
-          "name": "The Weeknd",
-          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        }
-      ],
-      "duration_ms": 299887,
-      "name": "My Only Vice (feat. The Weeknd)",
-      "url": "https://open.spotify.com/track/2YzJU1k9F9TSXbN9wGzOTl"
     },
     {
       "added_at": "2026-12-11 16:56:07",
@@ -751,6 +751,26 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
+        "name": "Impuls",
+        "url": "https://open.spotify.com/album/0372ps2gXsgCeJEtswrgNa"
+      },
+      "artists": [
+        {
+          "name": "Nita",
+          "url": "https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi"
+        },
+        {
+          "name": "Ania D\u0105browska",
+          "url": "https://open.spotify.com/artist/7008bv4QLo6eziuxszbjqO"
+        }
+      ],
+      "duration_ms": 146099,
+      "name": "Nie zmieniaj mnie",
+      "url": "https://open.spotify.com/track/0OLK4xCLW6LMOtf6Cy3IkG"
+    },
+    {
+      "added_at": "2026-12-11 16:56:07",
+      "album": {
         "name": "Chcia\u0142bym urodzi\u0107 si\u0119 \u017ceby lata\u0142em",
         "url": "https://open.spotify.com/album/1XvO6cGRXpNZWyk6bTHN0a"
       },
@@ -787,22 +807,18 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
-        "name": "Impuls",
-        "url": "https://open.spotify.com/album/0372ps2gXsgCeJEtswrgNa"
+        "name": "CHODZI MI TYLKO O CIEBIE",
+        "url": "https://open.spotify.com/album/2kS2LS2LwiWToXKmWl2TBp"
       },
       "artists": [
         {
-          "name": "Nita",
-          "url": "https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi"
-        },
-        {
-          "name": "Ania D\u0105browska",
-          "url": "https://open.spotify.com/artist/7008bv4QLo6eziuxszbjqO"
+          "name": "Sara James",
+          "url": "https://open.spotify.com/artist/6flsK6BZEkCqoz4t3M4oeV"
         }
       ],
-      "duration_ms": 146099,
-      "name": "Nie zmieniaj mnie",
-      "url": "https://open.spotify.com/track/0OLK4xCLW6LMOtf6Cy3IkG"
+      "duration_ms": 192000,
+      "name": "CHODZI MI TYLKO O CIEBIE",
+      "url": "https://open.spotify.com/track/6f89ZxMH2GG7Z4vDPLWFUL"
     },
     {
       "added_at": "2026-12-11 16:56:07",
@@ -819,22 +835,6 @@
       "duration_ms": 212621,
       "name": "Mo\u017cna oddycha\u0107 pod wod\u0105",
       "url": "https://open.spotify.com/track/4sSZcoPhyj4nN7108NM7UN"
-    },
-    {
-      "added_at": "2026-12-11 16:56:07",
-      "album": {
-        "name": "CHODZI MI TYLKO O CIEBIE",
-        "url": "https://open.spotify.com/album/2kS2LS2LwiWToXKmWl2TBp"
-      },
-      "artists": [
-        {
-          "name": "Sara James",
-          "url": "https://open.spotify.com/artist/6flsK6BZEkCqoz4t3M4oeV"
-        }
-      ],
-      "duration_ms": 192000,
-      "name": "CHODZI MI TYLKO O CIEBIE",
-      "url": "https://open.spotify.com/track/6f89ZxMH2GG7Z4vDPLWFUL"
     },
     {
       "added_at": "2026-12-11 16:56:07",
@@ -1059,18 +1059,18 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
-        "name": "Serce",
-        "url": "https://open.spotify.com/album/1SAGltZWmoSsN3qyS4RL1r"
+        "name": "Nie wszystko z\u0142oto, co si\u0119 \u015bwieci",
+        "url": "https://open.spotify.com/album/4O8TGeIiouXQHRCGAuaZ0G"
       },
       "artists": [
         {
-          "name": "Daria Marx",
-          "url": "https://open.spotify.com/artist/1o3ck5WMNcRSP9Khfy5o7u"
+          "name": "Wojtek Szuma\u0144ski",
+          "url": "https://open.spotify.com/artist/6CoX6j5AX2rK7bRawkDqEI"
         }
       ],
-      "duration_ms": 168240,
-      "name": "Serce",
-      "url": "https://open.spotify.com/track/7CLoNAwsM3ObHdNCo6XNwn"
+      "duration_ms": 181770,
+      "name": "Nie wszystko z\u0142oto, co si\u0119 \u015bwieci",
+      "url": "https://open.spotify.com/track/5LZocXXj5vhNcHzZLGp3VB"
     }
   ],
   "unique_name": "... ale najpierw kawa",

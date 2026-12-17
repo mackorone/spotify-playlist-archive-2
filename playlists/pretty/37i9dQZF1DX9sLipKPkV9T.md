@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9sLipKPkV9T.md) - [plain]
 
 > כל הפופ היפה והמרגש של ישראל\. קאבר: ליהי טולדנו
 
-[Spotify](https://open.spotify.com/user/spotify) - 61,628 likes - 50 songs - 2 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 61,635 likes - 50 songs - 2 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9sLipKPkV9T.md) - [plain]
 | 49 | [זה טוב](https://open.spotify.com/track/4ZnGXbSxE2XukkzNZ9St9m) | [Netta](https://open.spotify.com/artist/4Z4afeDmHFxPmJorIwupbZ) | [זה טוב](https://open.spotify.com/album/1LwaSe4u1CeayHWwwL9lmC) | 3:04 |
 | 50 | [רובה](https://open.spotify.com/track/5XuULtSXKCsZlPWm0COCl2) | [Sheer Zuares](https://open.spotify.com/artist/6A7zj7m35jN7X2u49Sy52r) | [רובה](https://open.spotify.com/album/0k6LrAdj3R6j4ODYorl84N) | 2:43 |
 
-Snapshot ID: `AAAAABUCPW6HClPIma16YGT+9vEuvcQC`
+Snapshot ID: `AAAAAP+OrjkPCGGxNYS4NRMxD5RYMSYM`

@@ -747,6 +747,24 @@
     },
     {
       "album": {
+        "name": "blue",
+        "url": "https://open.spotify.com/album/3kxuW16FADFPyKmeke0wlR"
+      },
+      "artists": [
+        {
+          "name": "girl in red",
+          "url": "https://open.spotify.com/artist/3uwAm6vQy7kWPS2bciKWx9"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250049,
+      "name": "blue",
+      "url": "https://open.spotify.com/track/0RJB6ldc79QC6jW5OR2Pv1"
+    },
+    {
+      "album": {
         "name": "Blue",
         "url": "https://open.spotify.com/album/3LyaOh01KBQsQ0dSBJhIYz"
       },
@@ -1318,6 +1336,24 @@
       "duration_ms": 213624,
       "name": "Comin' Home",
       "url": "https://open.spotify.com/track/7HfyhSzpexmBnBbmQ27fz2"
+    },
+    {
+      "album": {
+        "name": "Kiss All The Time. Disco, Occasionally.",
+        "url": "https://open.spotify.com/album/69BqE1V8Bzb9GCyeP1fFeR"
+      },
+      "artists": [
+        {
+          "name": "Harry Styles",
+          "url": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248866,
+      "name": "Coming Up Roses",
+      "url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ"
     },
     {
       "album": {
@@ -2298,7 +2334,7 @@
       ],
       "date_added": "2025-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 210466,
       "name": "First Kiss",
       "url": "https://open.spotify.com/track/2dxRD8ImmQ1k6Q7MJ54FeF"
@@ -3226,7 +3262,7 @@
       ],
       "date_added": "2025-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 195022,
       "name": "I Got a Feeling - bennygsingz version",
       "url": "https://open.spotify.com/track/2H66q7oukkdbFXTuOhuy0c"
@@ -3623,6 +3659,28 @@
     },
     {
       "album": {
+        "name": "Jaded (feat. Ella Langley)",
+        "url": "https://open.spotify.com/album/7t1WO4ZSi2mDzvYWFPBfka"
+      },
+      "artists": [
+        {
+          "name": "Koe Wetzel",
+          "url": "https://open.spotify.com/artist/1Tie3AZgLQZqYEp8Fv4zOZ"
+        },
+        {
+          "name": "Ella Langley",
+          "url": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185169,
+      "name": "Jaded (feat. Ella Langley)",
+      "url": "https://open.spotify.com/track/0VV38e61NaGvYAko5HoHm0"
+    },
+    {
+      "album": {
         "name": "Jukebox",
         "url": "https://open.spotify.com/album/1azoCmZ8SMes8V8XceTVx9"
       },
@@ -3638,6 +3696,24 @@
       "duration_ms": 204000,
       "name": "Jukebox",
       "url": "https://open.spotify.com/track/2l2AC4yCiOWzQlPGOVLbQG"
+    },
+    {
+      "album": {
+        "name": "juliette",
+        "url": "https://open.spotify.com/album/4Zar7XNZpeXnTaOyXaFM01"
+      },
+      "artists": [
+        {
+          "name": "Hailey Picardi",
+          "url": "https://open.spotify.com/artist/1DmaV9kf0Na68JAi0NylBI"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148028,
+      "name": "juliette",
+      "url": "https://open.spotify.com/track/0ppTIIhXF4ey9TenCgTo5O"
     },
     {
       "album": {
@@ -4760,7 +4836,7 @@
       ],
       "date_added": "2026-02-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 272639,
       "name": "Modes I&II (Live Performance)",
       "url": "https://open.spotify.com/track/3RQa3EzSwjLIJazss7DNtw"
@@ -5474,7 +5550,7 @@
       ],
       "date_added": "2026-03-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 147013,
       "name": "Paint By Numbers",
       "url": "https://open.spotify.com/track/56k68P3bFQvnKw89hizJFZ"
@@ -6944,7 +7020,7 @@
       ],
       "date_added": "2026-01-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 195311,
       "name": "The Hunt in Edson",
       "url": "https://open.spotify.com/track/5kpmjSY32TECteTGWKehDM"
@@ -7002,6 +7078,24 @@
       "duration_ms": 170925,
       "name": "The Same",
       "url": "https://open.spotify.com/track/42aN26zSK9ZNZcJQrYUURv"
+    },
+    {
+      "album": {
+        "name": "there's no easy way to put this...",
+        "url": "https://open.spotify.com/album/6rlGBIOV37DbGtL3Ijvx5J"
+      },
+      "artists": [
+        {
+          "name": "Tyler Shaw",
+          "url": "https://open.spotify.com/artist/3jERgGiTwNAPxNmDasAb31"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226624,
+      "name": "there's no easy way to put this...",
+      "url": "https://open.spotify.com/track/6OCCNtYX4xH5CHe3ey2jsB"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV0gynK7G6pD.md) - [plain]
 
 > Updated every Friday with the very best classical new releases\. Cover:  Eldbjørg Hemsing
 
-[Spotify](https://open.spotify.com/user/spotify) - 760,932 likes - 59 songs - 3 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 760,945 likes - 59 songs - 3 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -68,4 +68,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV0gynK7G6pD.md) - [plain]
 | 58 | [In Nomine Domini \(Gloria tibi Trinitas\)](https://open.spotify.com/track/2Xh7bZAYfLdfd4V963ZjY2) | [Thomas Tomkins](https://open.spotify.com/artist/406LG2d0ZT26U7HIM6fWfp), [Jan Willem Jansen](https://open.spotify.com/artist/5THvIVXV9Rc06i5tOpEDmT) | [Tomkins: In Nomine Domini \(Gloria tibi Trinitas\)](https://open.spotify.com/album/52HdN6cvEVWhhFdE2On0uD) | 4:33 |
 | 59 | [Magnificat Primi Toni VI](https://open.spotify.com/track/0ITIOOvxfhnMjiMyPzxOLx) | [Johann Pachelbel](https://open.spotify.com/artist/62TD7509VQIxUe4WpwO0s3), [Leonardo Antonio Di Chiara Leonardo Di Chiara](https://open.spotify.com/artist/4EIEoMnBYD84VWVG32IX3w), [Leonardo Antonio Di Chiara](https://open.spotify.com/artist/5b4NOp6WwVdICvpuJWhmmO) | [Johann Pachelbel MAGNIFICAT PRIMI TONI](https://open.spotify.com/album/2tP0t4cCRSaqZwqArqfWUq) | 1:42 |
 
-Snapshot ID: `AAAAAHPInPKXp2tpY29og/3DWj2QLahC`
+Snapshot ID: `AAAAAElzXMxo9Ha0dfnAST36tTnHlkcx`

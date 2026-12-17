@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82GYcclJ3Ug.md) - [plain]
 
 > No rules\. No boundaries\. The best new alternative tracks\. Cover: The Flaming Lips
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,243,017 likes - 176 songs - 10 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,242,988 likes - 176 songs - 10 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -185,4 +185,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82GYcclJ3Ug.md) - [plain]
 | 175 | [Fine Line](https://open.spotify.com/track/76dbuW1OcyOQiuqAyMPBWh) | [Star's Revenge](https://open.spotify.com/artist/12lX7OtfVkJ0HiFdkOM7IX) | [Star's Revenge II](https://open.spotify.com/album/5bKzQ05WOEEpPKx7f58NMx) | 2:08 |
 | 176 | [Fantasy](https://open.spotify.com/track/4c8XvOCEfmjUXPrVcNvWHP) | [Black Belt Eagle Scout](https://open.spotify.com/artist/1CUUXdvZE6UzwQyBUm5YVD) | [Fantasy](https://open.spotify.com/album/23hR6RRR3KhCG6NvqntniN) | 3:33 |
 
-Snapshot ID: `AAAAAP+ANtNPdi/2i81C5IT7k7groH4K`
+Snapshot ID: `AAAAANwDG6m2COF8ddlGKl8fh4eiN5N9`

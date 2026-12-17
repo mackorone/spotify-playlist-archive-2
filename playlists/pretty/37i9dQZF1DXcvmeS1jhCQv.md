@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcvmeS1jhCQv.md) - [plain]
 
 > The best new Irish music in one place\. Cover: Aaron Rowe
 
-[Spotify](https://open.spotify.com/user/spotify) - 122,179 likes - 80 songs - 4 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 122,183 likes - 80 songs - 4 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcvmeS1jhCQv.md) - [plain]
 | 79 | [Ego](https://open.spotify.com/track/3TzKr1CNP3yWXFcyiwr9G5) | [Kayleigh Noble](https://open.spotify.com/artist/5t5cteO6lFQ506pSuFXARH), [dj maxik](https://open.spotify.com/artist/6XSkT23XTOxWDWS7jlsRxW) | [Ego](https://open.spotify.com/album/4qeP7fjiSuSgNncl7hSBxJ) | 4:08 |
 | 80 | [Mind Control](https://open.spotify.com/track/5FmOlqVnQmVEmbT35R4kf8) | [CamrinWatsin](https://open.spotify.com/artist/20rKUmFZsfv9GBXiv6R9d6) | [Mind Control](https://open.spotify.com/album/0Lzihig2NEtvysDdFQtCap) | 3:12 |
 
-Snapshot ID: `AAAAALoETs5futVbb7DadaecAfIkI99N`
+Snapshot ID: `AAAAANv+zwHSXVyytSjSZek7+LT1z6Rk`

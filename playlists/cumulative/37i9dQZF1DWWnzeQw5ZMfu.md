@@ -2,9 +2,9 @@
 
 ### [Pop Live](https://open.spotify.com/playlist/37i9dQZF1DWWnzeQw5ZMfu)
 
-> Some of the biggest artists, recorded live\. It’s \(almost\) like you were there\.  Cover: ADÉLA
+> Some of the biggest artists, recorded live\. It’s \(almost\) like you were there\.  Cover: Ariana Grande
 
-278 songs - 20 hr 57 min
+281 songs - 21 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@
 | [Budapest \- Live from Spotify Stockholm](https://open.spotify.com/track/4HqU80xAozomP0XtgxAu6w) | [George Ezra](https://open.spotify.com/artist/2ysnwxxNtSgbb9t1m2Ur4j) | [Cassy O' \(EP\)](https://open.spotify.com/album/7maZrVJGD2VVevE5YJX68x) | 3:29 | 2022-04-14 | 2025-11-22 |
 | [Candle In The Wind \- Live](https://open.spotify.com/track/6uaIVqaravhhG0rFBnexTE) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [One Night Only](https://open.spotify.com/album/1kurxs9vQ6MCevaoVeI0HY) | 3:45 | 2022-04-14 | 2023-08-19 |
 | [Chasing Pavements \(Live at Hotel Cafe\)](https://open.spotify.com/track/5gcj6l37gMBeSAjFnSKeWh) | [Adele](https://open.spotify.com/artist/4dpARuHxo51G3z768sgnrY) | [19](https://open.spotify.com/album/2YO1F9DHVEzXPriA1JHoOQ) | 3:52 | 2022-04-14 | 2022-07-02 |
+| [cigarette smoke \- live from The Unraveled Tour](https://open.spotify.com/track/3RPBatqD2NTigfv00jJ308) | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG) | [cigarette smoke \(live from The Unraveled Tour\)](https://open.spotify.com/album/4Eaos5gWjHqi2OlQv13OJ0) | 6:36 | 2026-12-16 |  |
 | [Crazy \- Live](https://open.spotify.com/track/0amwBCPSbKOMq1C5EC687X) | [Seal](https://open.spotify.com/artist/5GtMEZEeFFsuHY8ad4kOxv) | [Soul Live](https://open.spotify.com/album/6bXqJuzljqzZo4MMhoECiT) | 7:21 | 2022-04-14 | 2025-01-18 |
 | [Crazy In Love \- Homecoming Live](https://open.spotify.com/track/10OaEuICuFoKLq48NoMblA) | [Beyoncé](https://open.spotify.com/artist/6vWDO969PvNqNYHIOW5v0m) | [HOMECOMING: THE LIVE ALBUM](https://open.spotify.com/album/35S1JCj5paIfElT2GODl6x) | 2:47 | 2022-04-29 |  |
 | [Cruel Summer \- Live from TS \| The Eras Tour](https://open.spotify.com/track/6ClYMObS7f3Nn4AiZHYQt3) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | [The Cruelest Summer](https://open.spotify.com/album/1nqF9ybDGwuGl1rVERp5Q4) | 3:49 | 2023-10-20 |  |
@@ -89,7 +90,7 @@
 | [Gimme! Gimme! Gimme! \(A Man After Midnight\) \- Live](https://open.spotify.com/track/3hEy5GbQv7yC1X6yhoPz2y) | [ABBA](https://open.spotify.com/artist/0LcJLqbBmaGUft1e9Mm8HV) | [Live At Wembley Arena](https://open.spotify.com/album/1mc8M9eR9ZIBxqWA2CA4Wo) | 5:34 | 2022-04-14 | 2025-01-18 |
 | [GLORY BOX \- Live](https://open.spotify.com/track/41khonWEvTmQxeoQOolP3U) | [Nessa Barrett](https://open.spotify.com/artist/7pwufEBGfggjoI8twqlsmQ) | [AFTERCARE TOUR \(LIVE IN LOS ANGELES\)](https://open.spotify.com/album/2NeXIwj1hEH80NYMyI9wB9) | 1:52 | 2025-08-15 |  |
 | [Go West \- Live at Live 8, Red Square, Moscow, 2nd July 2005](https://open.spotify.com/track/2lCnjCnm8j3zV342OCBqOI) | [Pet Shop Boys](https://open.spotify.com/artist/2ycnb8Er79LoH2AsR5ldjh) | [Live 8 \(Live, July 2005\)](https://open.spotify.com/album/15t7NAV9KXOtPo7HefS39H) | 7:21 | 2022-04-14 | 2022-07-29 |
-| [god is a woman \- live](https://open.spotify.com/track/67kQ3UW7saqCFqB54BVKKI) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [k bye for now \(swt live\)](https://open.spotify.com/album/5UACk85y1hNRSUtY0ss8pb) | 3:33 | 2022-04-29 |  |
+| [god is a woman \- live](https://open.spotify.com/track/67kQ3UW7saqCFqB54BVKKI) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [k bye for now \(swt live\)](https://open.spotify.com/album/5UACk85y1hNRSUtY0ss8pb) | 3:33 | 2022-04-29 | 2026-12-17 |
 | [Good Girl / Gone Girl \- Live from California](https://open.spotify.com/track/0GHMAVRr5oDkL2lmKK54bc) | [FLETCHER](https://open.spotify.com/artist/5qa31A9HySw3T7MKWI9bGg) | [Would I Still Love Me If I Really Knew Me? \(Live from California\)](https://open.spotify.com/album/0PEdTMcybaJbUFJoTY7VBb) | 3:45 | 2025-09-26 |  |
 | [Goodbye My Lover \- Live in Ireland](https://open.spotify.com/track/2QNYws5syWtS1WWq2ueza9) | [James Blunt](https://open.spotify.com/artist/7KMqksf0UMdyA0UCf4R3ux) | [Chasing Time: The Bedlam Sessions](https://open.spotify.com/album/3SEIokf07y44wrE5LdZueF) | 4:48 | 2022-04-14 | 2025-01-18 |
 | [Goodbye Yellow Brick Road \- Live](https://open.spotify.com/track/16rY0iVeZej75AUQZlx2sx) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [One Night Only](https://open.spotify.com/album/1kurxs9vQ6MCevaoVeI0HY) | 3:18 | 2022-04-14 | 2025-01-18 |
@@ -184,6 +185,7 @@
 | [No One \- Live at Metropolis Studios, New York, NY \- May 2013](https://open.spotify.com/track/0BleHROB2SxV7jv9dOQr7J) | [Alicia Keys](https://open.spotify.com/artist/3DiDSECUqqY1AuBP8qtaIa) | [Alicia Keys \- VH1 Storytellers](https://open.spotify.com/album/2JimBGRjtQcmMriFKlNaf9) | 6:09 | 2022-04-14 | 2022-07-29 |
 | [no tears left to cry \- live](https://open.spotify.com/track/32VSdGCv8wkAjUkVha9YBf) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [k bye for now \(swt live\)](https://open.spotify.com/album/5UACk85y1hNRSUtY0ss8pb) | 3:53 | 2022-04-14 | 2023-08-19 |
 | [Nothing Breaks Like a Heart \- Live](https://open.spotify.com/track/3qbPpK2s3PSw0jPPdZTTTW) | [Miley Cyrus](https://open.spotify.com/artist/5YGY8feqx7naU7z4HrwZM6) | [ATTENTION: MILEY LIVE](https://open.spotify.com/album/5G5s00CN4Kmxz340ED2WL2) | 3:54 | 2022-04-29 | 2025-01-18 |
+| [Orbiter \- Live From New York](https://open.spotify.com/track/6gzpizzGrpAbtJh2ShPpbH) | [Noah Kahan](https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B) | [Orbiter \(Live From New York\)](https://open.spotify.com/album/081pJ4Vo3DFfypvNjLqD46) | 5:33 | 2026-12-16 |  |
 | [Parting Glass \- Live at Wembley Stadium](https://open.spotify.com/track/74sKqdbIzz8Q5k1uFGQIW7) | [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V) | [x \(Wembley Edition\)](https://open.spotify.com/album/6NoBzYmh5gUusGPCfg0pct) | 3:15 | 2022-04-14 | 2023-08-19 |
 | [Party In The USA \- Live](https://open.spotify.com/track/5awub9b8qfJEAhJXhkiWez) | [Miley Cyrus](https://open.spotify.com/artist/5YGY8feqx7naU7z4HrwZM6) | [ATTENTION: MILEY LIVE](https://open.spotify.com/album/534enKHcsPhMQOc0TM2yhw) | 7:00 | 2022-04-14 | 2024-09-25 |
 | [Party In The USA \- Live](https://open.spotify.com/track/7t5YIq57DS5djsaZJm1iyM) | [Miley Cyrus](https://open.spotify.com/artist/5YGY8feqx7naU7z4HrwZM6) | [ATTENTION: MILEY LIVE](https://open.spotify.com/album/5G5s00CN4Kmxz340ED2WL2) | 7:00 | 2022-08-09 | 2024-04-19 |
@@ -273,6 +275,7 @@
 | [Wrecking Ball X Nothing Compares 2 U \- Live](https://open.spotify.com/track/5ZhDyMdMJrcbkpHcOaGsmn) | [Miley Cyrus](https://open.spotify.com/artist/5YGY8feqx7naU7z4HrwZM6) | [ATTENTION: MILEY LIVE](https://open.spotify.com/album/534enKHcsPhMQOc0TM2yhw) | 5:13 | 2022-04-14 |  |
 | [Xanadu \- Live](https://open.spotify.com/track/3j32B9KLYeELoCvvyhVunF) | [Olivia Newton\-John](https://open.spotify.com/artist/4BoRxUdrcgbbq1rxJvvhg9) | [Olivia's Live Hits](https://open.spotify.com/album/4pMYAWXWTDY73KIRTpNsON) | 3:30 | 2022-08-09 | 2022-09-17 |
 | [Yellow \- Live](https://open.spotify.com/track/58MrV6J9oS46ViY1N6gTJX) | [Coldplay](https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU) | [Live 2012](https://open.spotify.com/album/2OkEsqGTfu8PWRrNHzfr0m) | 6:51 | 2022-04-29 | 2023-08-19 |
+| [yes, and? \- live from the eternal sunshine tour](https://open.spotify.com/track/6lSYrT2y2MFTVfPtc03N0s) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [the eternal sunshine tour live](https://open.spotify.com/album/7rev9A5zf1NARRNtIG7Eh7) | 3:36 | 2026-12-16 |  |
 | [You \- Live](https://open.spotify.com/track/2E5avcbynGtL6rVHQihEdR) | [Miley Cyrus](https://open.spotify.com/artist/5YGY8feqx7naU7z4HrwZM6) | [ATTENTION: MILEY LIVE](https://open.spotify.com/album/5G5s00CN4Kmxz340ED2WL2) | 3:01 | 2022-08-09 | 2024-04-19 |
 | [You \- Live](https://open.spotify.com/track/66MhEsUuahsQOxNR4RJv9Z) | [Miley Cyrus](https://open.spotify.com/artist/5YGY8feqx7naU7z4HrwZM6) | [ATTENTION: MILEY LIVE](https://open.spotify.com/album/534enKHcsPhMQOc0TM2yhw) | 3:01 | 2022-04-14 | 2024-10-11 |
 | [You Could Start A Cult \- Live from Spotify Studios](https://open.spotify.com/track/2fWqTX6zcIHCfhJjLA5pxR) | [Niall Horan](https://open.spotify.com/artist/1Hsdzj7Dlq2I7tHP7501T4) | [Live from Spotify Studios](https://open.spotify.com/album/2jTuIdO2IX2TlMyt1dyZxh) | 2:56 | 2024-02-13 | 2025-01-18 |

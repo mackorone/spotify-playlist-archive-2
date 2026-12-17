@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 
 > Lo nuevo de toda Iberoamérica\. Foto: Maluma, Grupo Niche.
 
-[Spotify](https://open.spotify.com/user/spotify) - 822,844 likes - 49 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 822,709 likes - 49 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 21 | [A SOLAS](https://open.spotify.com/track/703KFzWB2WKUIazSNFZVHC) | [Fumaratto](https://open.spotify.com/artist/3iuDJzaIhy7gDPgmUW2ujw), [Santiago Berrio](https://open.spotify.com/artist/3poRvxocbLlXT9rER89tAs), [ANIMAL SAX](https://open.spotify.com/artist/4dxG4LHGwgFKhSHUZDEaty), [Abii Music](https://open.spotify.com/artist/5NT0Kqz5E72UMttiu5qdAm) | [Enfasis](https://open.spotify.com/album/3MttdI8q2VE4IFn621N1X8) | 3:18 |
 | 22 | [Mi señora](https://open.spotify.com/track/6RvOK429wdhal9gnyZuOkV) | [NOREH](https://open.spotify.com/artist/1JHgX0v8Dx86wpfQkZuJFg) | [Mi señora](https://open.spotify.com/album/2baghBvcWU9vUrjsBDyACf) | 2:49 |
 | 23 | [casi \. \-](https://open.spotify.com/track/2h8NCBJVOJLtR8I1Z4SJHU) | [Alex Ponce](https://open.spotify.com/artist/2rtnKY7iQJHIEBnOd66DCO) | [casi \. \-](https://open.spotify.com/album/6FtC8WhAumbCA5U4zEmL7N) | 2:50 |
-| 24 | [La Pipa de La Paz](https://open.spotify.com/track/4n2pV5pw6EsmJ1wU28t3j5) | [Aterciopelados](https://open.spotify.com/artist/3MqjsWDLhq8SyY6N3PE8yW), [La Muchacha](https://open.spotify.com/artist/74IAICxWfYBsjabuEbKQXV) | [La Pipa de La Paz](https://open.spotify.com/album/1iEIOzC2B42gBM95rZxkI4) | 4:57 |
+| 24 | [La Pipa de La Paz](https://open.spotify.com/track/4n2pV5pw6EsmJ1wU28t3j5) | [Aterciopelados](https://open.spotify.com/artist/3MqjsWDLhq8SyY6N3PE8yW), [La Muchacha](https://open.spotify.com/artist/74IAICxWfYBsjabuEbKQXV), [ClaraLuna](https://open.spotify.com/artist/4rivVQoxYegkPQjH3yuyr4) | [La Pipa de La Paz](https://open.spotify.com/album/1iEIOzC2B42gBM95rZxkI4) | 4:57 |
 | 25 | [Lily](https://open.spotify.com/track/0lXlzEcn29QmEMxlVgNwA7) | [Zaider](https://open.spotify.com/artist/5Wuz885csKSCJoBNsOSCxz), [DJ Maff](https://open.spotify.com/artist/5CKb0P2vvpC9JD7wjB80gu) | [Este es Zaider](https://open.spotify.com/album/2YSnx0trq7Fcb6EnJIaWEw) | 2:13 |
 | 26 | [Dando Vueltas](https://open.spotify.com/track/0kqiE1BwXxLhWYBqNfptaA) | [Jota Rosa](https://open.spotify.com/artist/7gK06FGYa8dtJogKJXAG80), [paopao](https://open.spotify.com/artist/5AS4y4rlmbUYDCdg35qmI9), [Kris Floyd](https://open.spotify.com/artist/7aG8YUI5alfF2pi0n5Cg5H) | [Dando Vueltas](https://open.spotify.com/album/3TRt46pAdqfQZLZGuy8js4) | 2:55 |
 | 27 | [Ma Dau'](https://open.spotify.com/track/1eHEg7gi3OmJnXsifOEUaK) | [Apache](https://open.spotify.com/artist/2pvyE8W9RWESQxkyAWZqgY), [Faker](https://open.spotify.com/artist/1MmrJd6XHOisSPsWttJcaL) | [Ma Dau'](https://open.spotify.com/album/5eYc5zx6MAGh4RuY7tWj0H) | 2:48 |
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 48 | [Bajo el Muérdago](https://open.spotify.com/track/7z1O5UQb8AGcjmkMRyjwym) | [Valentina Rico](https://open.spotify.com/artist/1VqjlTkCPuK6amNOlkM18d) | [Luces, Regalos y Todas Esas Cosas](https://open.spotify.com/album/4Zj8w3DmT3a9XvBqXZG5ZM) | 3:14 |
 | 49 | [Estamos los que Estamos](https://open.spotify.com/track/1q6qBfmmabpKhNHtaG362u) | [IREGUI](https://open.spotify.com/artist/2aBqrQgnQGT9Puu0IiSoaW) | [Estamos los que Estamos](https://open.spotify.com/album/2cXAXDwFZ3ySN2RRnQ2SRt) | 2:47 |
 
-Snapshot ID: `AAAAAMwdoXHLoO+sAz5tgrwFJn+RKakR`
+Snapshot ID: `AAAAAPmb1PFdtHDCTPpFF9M6xUxLae5i`

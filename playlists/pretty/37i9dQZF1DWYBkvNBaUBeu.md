@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBkvNBaUBeu.md) - [plain]
 
 > Future hits in the Philippines! Cover: JADE, Lara Raj of KATSEYE
 
-[Spotify](https://open.spotify.com/user/spotify) - 202,853 likes - 80 songs - 4 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 202,841 likes - 80 songs - 4 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBkvNBaUBeu.md) - [plain]
 | 79 | [Thin Ice](https://open.spotify.com/track/30kdhH71QYFC1WBBz89chu) | [Megan Thee Stallion](https://open.spotify.com/artist/181bsRPaVXVlUKXrxwZfHK) | [Tina Tuesday Freestyles](https://open.spotify.com/album/7us0zl46Z7mkATIjbMuZop) | 2:26 |
 | 80 | [My Guy \(with Jacob Lusk\)](https://open.spotify.com/track/7foNDytOErUly5pbxUgN88) | [Sam Smith](https://open.spotify.com/artist/2wY79sveU1sp5g7SokKOiI), [Jacob Lusk](https://open.spotify.com/artist/6dm2qCTCfqv1fqrow7UOcj) | [My Guy \(with Jacob Lusk\)](https://open.spotify.com/album/6DqkILIFo3b3ysqBWoYLZt) | 4:00 |
 
-Snapshot ID: `AAAAAB4uhuMTqzCO7sN0DgH+so2zQfqz`
+Snapshot ID: `AAAAAGWCBqmDu26NanDAueOh5H8xPmgf`

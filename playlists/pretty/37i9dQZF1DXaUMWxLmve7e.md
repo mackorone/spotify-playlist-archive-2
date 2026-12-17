@@ -106,4 +106,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaUMWxLmve7e.md) - [plain]
 | 96 | [Caves Of Paradise](https://open.spotify.com/track/3xnuFffPh91bk1zX7f6alM) | [Actress](https://open.spotify.com/artist/3bg5rmICvmA8dmYVAdKGYH) | [R.I.P.](https://open.spotify.com/album/1iw1gr9TPYhIwmgoLPcRRG) | 4:15 |
 | 97 | [DIP TEK](https://open.spotify.com/track/3oOOfFJGEkxaErbBFHQJyp) | [INVT](https://open.spotify.com/artist/7iS41tYQBUyJsZYcxCse0D) | [8 AM Swim](https://open.spotify.com/album/4qo2WiFufk5W75f3H8jIK9) | 3:44 |
 
-Snapshot ID: `AAAAABBdQIApUySpNhZawYUMNWSGhfWc`
+Snapshot ID: `AAAAAH7mun5ujqbpkvhv0rPdGLMZeQhv`

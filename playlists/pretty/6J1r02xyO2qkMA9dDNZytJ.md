@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6J1r02xyO2qkMA9dDNZytJ.md) - [plain]
 
 > All the biggest House &amp; Tech House anthems of right now! Follow us on <a href="https://www.instagram.com/toolroomrecords/">Instagram</a>
 
-[Toolroom Records](https://open.spotify.com/user/1135439236) - 63,529 likes - 101 songs - 5 hr 12 min
+[Toolroom Records](https://open.spotify.com/user/1135439236) - 63,526 likes - 102 songs - 5 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -101,13 +101,14 @@ pretty - [cumulative](/playlists/cumulative/6J1r02xyO2qkMA9dDNZytJ.md) - [plain]
 | 91 | [Discolo](https://open.spotify.com/track/6iJXGliSsbbKTecLKZcAfG) | [Angel Heredia](https://open.spotify.com/artist/6CQEcdCb4eIWDQPxCFfFRN) | [Discolo](https://open.spotify.com/album/3HUZU2vbHaFsGCFI2iLcQA) | 3:28 |
 | 92 | [For The Nation](https://open.spotify.com/track/1Jz4loY6q6juRzcfTEapww) | [George Privatti](https://open.spotify.com/artist/2sasskQYJB0zDfvUUtw0L6), [Tony Romera](https://open.spotify.com/artist/7GQsOji7pfixzkLt63awo5) | [No Time To Waste EP](https://open.spotify.com/album/782yk6UaeI5t9kLj1wj3PA) | 2:45 |
 | 93 | [Can't Stop](https://open.spotify.com/track/5VFPMFyk4NBCdHdgXcHbPN) | [Archie Hamilton](https://open.spotify.com/artist/0DfYCARYRJ4vlSWlief3jv), [Us Two](https://open.spotify.com/artist/4zTMBc60g05ykRN18LqIlN) | [Can't Stop](https://open.spotify.com/album/1YCJ4J50v93jdLOveqqPNV) | 2:16 |
-| 94 | [I Get Lifted](https://open.spotify.com/track/4mKair9ELAl1JWqI8odk5P) | [Michael Gray](https://open.spotify.com/artist/2aM5jpQ0WTcQDeHsil8Ihz), [Barbara Tucker](https://open.spotify.com/artist/6txh5tFMJyxSwT0iE7wX2w) | [I Get Lifted](https://open.spotify.com/album/4uY1d1AMUCyRn8ksJt8pms) | 2:54 |
-| 95 | [Sweat](https://open.spotify.com/track/5rVIjomTZ8KdqC6o5F4qsF) | [Tita Lau](https://open.spotify.com/artist/5g93IJMEpfC68NUaeVjr4h), [James Hurr](https://open.spotify.com/artist/2g9i2kA0jUr6sfAT28l2vL) | [Sweat](https://open.spotify.com/album/1LcasmjXAYOpNbQZDI5CMJ) | 2:55 |
-| 96 | [Overdrive](https://open.spotify.com/track/2DhLh8MFQLFXiH9rm1Y5Ix) | [Bruno Furlan](https://open.spotify.com/artist/6gssIbF04dCX3COZvyr0JF) | [Overdrive](https://open.spotify.com/album/0a9NVhsLXeEXZlK20zHhzB) | 3:01 |
-| 97 | [Freak Like You](https://open.spotify.com/track/4g3hwBUn3Q0OfLtQ48CeLp) | [ESSNCE](https://open.spotify.com/artist/69VhscT7ZUKA4VcD5gjz7S) | [Freak Like You](https://open.spotify.com/album/6kBQGy0AC718gTnM7YZBWX) | 2:33 |
-| 98 | [High In Ibiza](https://open.spotify.com/track/1hiKvffSphbFpWEr2VJYJP) | [HoneyLuv](https://open.spotify.com/artist/1sl3gVNz3Nxd4poA8f76sl), [Marshall Jefferson](https://open.spotify.com/artist/2Di8r9df6xjyj6CVOqbGVz), [rhys from the sticks](https://open.spotify.com/artist/4tmqN5uP0Aj50ylHgfwvVa) | [High In Ibiza](https://open.spotify.com/album/6H0z59p0oklDvTPkrVwCIH) | 2:22 |
-| 99 | [No Pares Sigue](https://open.spotify.com/track/4NLxZv2BWJ9T8vFOzFzB9N) | [Dario Nunez](https://open.spotify.com/artist/2xjAjRLHCAgqazA88wwDLh), [Danny Rhys](https://open.spotify.com/artist/2M6Re1FK8R8PfaKrlpF19S) | [No Pares Sigue](https://open.spotify.com/album/22iju7e4JQZ69ibyQnSoC7) | 2:30 |
-| 100 | [Wanna Rock It](https://open.spotify.com/track/5J1lGSHZ4NYSnUbVAywapI) | [Kapuzen](https://open.spotify.com/artist/33t6iueXWtstQC1Q0RdojN), [NIUBII](https://open.spotify.com/artist/5GP9ioGCIqhsoMvl9vGdgn) | [Wanna Rock It](https://open.spotify.com/album/4anj800wf4rTxzwUFSCdyE) | 3:00 |
-| 101 | [Right Here](https://open.spotify.com/track/5kYqVDT652SAo1jYhsYSu3) | [Illyus Barrientos](https://open.spotify.com/artist/6n5ccknvteaKfN4WA2qf3C), [MALU](https://open.spotify.com/artist/5TJUKt4SuQ9QONkLH6BeQx) | [Right Here](https://open.spotify.com/album/4UoL4onc23Fw6tAUOymPpW) | 3:08 |
+| 94 | [Baby \- Tony Romera Remix](https://open.spotify.com/track/1ArFwgEU2iQMq9dU43sGZ9) | [Four Tet](https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh), [Tony Romera](https://open.spotify.com/artist/7GQsOji7pfixzkLt63awo5) | [Baby Love Cry](https://open.spotify.com/album/2zhHhFgcRNEJxjsshGNj4k) | 6:41 |
+| 95 | [I Get Lifted](https://open.spotify.com/track/4mKair9ELAl1JWqI8odk5P) | [Michael Gray](https://open.spotify.com/artist/2aM5jpQ0WTcQDeHsil8Ihz), [Barbara Tucker](https://open.spotify.com/artist/6txh5tFMJyxSwT0iE7wX2w) | [I Get Lifted](https://open.spotify.com/album/4uY1d1AMUCyRn8ksJt8pms) | 2:54 |
+| 96 | [Sweat](https://open.spotify.com/track/5rVIjomTZ8KdqC6o5F4qsF) | [Tita Lau](https://open.spotify.com/artist/5g93IJMEpfC68NUaeVjr4h), [James Hurr](https://open.spotify.com/artist/2g9i2kA0jUr6sfAT28l2vL) | [Sweat](https://open.spotify.com/album/1LcasmjXAYOpNbQZDI5CMJ) | 2:55 |
+| 97 | [Overdrive](https://open.spotify.com/track/2DhLh8MFQLFXiH9rm1Y5Ix) | [Bruno Furlan](https://open.spotify.com/artist/6gssIbF04dCX3COZvyr0JF) | [Overdrive](https://open.spotify.com/album/0a9NVhsLXeEXZlK20zHhzB) | 3:01 |
+| 98 | [Freak Like You](https://open.spotify.com/track/4g3hwBUn3Q0OfLtQ48CeLp) | [ESSNCE](https://open.spotify.com/artist/69VhscT7ZUKA4VcD5gjz7S) | [Freak Like You](https://open.spotify.com/album/6kBQGy0AC718gTnM7YZBWX) | 2:33 |
+| 99 | [High In Ibiza](https://open.spotify.com/track/1hiKvffSphbFpWEr2VJYJP) | [HoneyLuv](https://open.spotify.com/artist/1sl3gVNz3Nxd4poA8f76sl), [Marshall Jefferson](https://open.spotify.com/artist/2Di8r9df6xjyj6CVOqbGVz), [rhys from the sticks](https://open.spotify.com/artist/4tmqN5uP0Aj50ylHgfwvVa) | [High In Ibiza](https://open.spotify.com/album/6H0z59p0oklDvTPkrVwCIH) | 2:22 |
+| 100 | [No Pares Sigue](https://open.spotify.com/track/4NLxZv2BWJ9T8vFOzFzB9N) | [Dario Nunez](https://open.spotify.com/artist/2xjAjRLHCAgqazA88wwDLh), [Danny Rhys](https://open.spotify.com/artist/2M6Re1FK8R8PfaKrlpF19S) | [No Pares Sigue](https://open.spotify.com/album/22iju7e4JQZ69ibyQnSoC7) | 2:30 |
+| 101 | [Wanna Rock It](https://open.spotify.com/track/5J1lGSHZ4NYSnUbVAywapI) | [Kapuzen](https://open.spotify.com/artist/33t6iueXWtstQC1Q0RdojN), [NIUBII](https://open.spotify.com/artist/5GP9ioGCIqhsoMvl9vGdgn) | [Wanna Rock It](https://open.spotify.com/album/4anj800wf4rTxzwUFSCdyE) | 3:00 |
+| 102 | [Right Here](https://open.spotify.com/track/5kYqVDT652SAo1jYhsYSu3) | [Illyus Barrientos](https://open.spotify.com/artist/6n5ccknvteaKfN4WA2qf3C), [MALU](https://open.spotify.com/artist/5TJUKt4SuQ9QONkLH6BeQx) | [Right Here](https://open.spotify.com/album/4UoL4onc23Fw6tAUOymPpW) | 3:08 |
 
-Snapshot ID: `AAAr4Vmd6aTUwnUw6g1s1FHGEaCI3Q+2`
+Snapshot ID: `AAAr45IrJYZ1o9FuqVOS8q7CGy7NxiBR`

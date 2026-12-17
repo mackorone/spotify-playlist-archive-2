@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 
 > New music by Yorghaki & LOS MENOR3S, Carin Leon, Feid & Silvestre Dangond, Dei V and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 646,475 likes - 39 songs - 1 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 646,449 likes - 39 songs - 1 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 | 4 | [En Ley](https://open.spotify.com/track/0siu4TQnSCbEvzrKAc6YC7) | [Dei V](https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP) | [AfterTaste](https://open.spotify.com/album/0oE8B3gXausiohnGVUP7Tz) | 2:42 |
 | 5 | [Loco x Volver \- Versión Salsa](https://open.spotify.com/track/0mgL9pctMdfsBfaGyRJjqJ) | [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau), [Grupo Niche](https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8) | [Loco x Volver \(Versión Salsa\)](https://open.spotify.com/album/32tISTcmNxTT3iMHlnZls2) | 3:33 |
 | 6 | [LOS ANORMALES \- Remix](https://open.spotify.com/track/5E4HAOl4xhu1tfJLGnMaQ5) | [Farruko](https://open.spotify.com/artist/329e4yvIujISKGKz1BZZbO), [Wisin](https://open.spotify.com/artist/3E6xrwgnVfYCrCs0ePERDz), [Hanzel La H](https://open.spotify.com/artist/5VKY4vo0U20tbsQi6OdH9o), [Yomo](https://open.spotify.com/artist/4myAXQmMuS1lZe8T6Y7eBg) | [LOS ANORMALES \(Remix\)](https://open.spotify.com/album/0iVKqILnsBvzS78geHKa6B) | 4:34 |
-| 7 | [Top Gyal Remix \(feat\. Konshens\)](https://open.spotify.com/track/3N2K5ngR6nfkVl2UfN07Dr) | [Kybba](https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA), [Sech](https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht), [Hamilton](https://open.spotify.com/artist/2Gke7HMz6MgNWSX71pBMyX), [EL RM](https://open.spotify.com/artist/3iTAQxRGntO3VhpGLt2C3P), [Konshens](https://open.spotify.com/artist/3nwYsifpwrKmCIpw4i0HDW) | [Top Gyal Remix \(feat\. Konshens\)](https://open.spotify.com/album/5sGxddoIkqrs3ro9aEXD9k) | 2:54 |
+| 7 | [Top Gyal Remix \(feat\. Sech\)](https://open.spotify.com/track/3N2K5ngR6nfkVl2UfN07Dr) | [Kybba](https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA), [Konshens](https://open.spotify.com/artist/3nwYsifpwrKmCIpw4i0HDW), [Hamilton](https://open.spotify.com/artist/2Gke7HMz6MgNWSX71pBMyX), [EL RM](https://open.spotify.com/artist/3iTAQxRGntO3VhpGLt2C3P), [Sech](https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht) | [Top Gyal Remix \(feat\. Sech\)](https://open.spotify.com/album/5sGxddoIkqrs3ro9aEXD9k) | 2:54 |
 | 8 | [El Titi](https://open.spotify.com/track/5xu8DoWgDb3OL4HoRK9gKC) | [Ryan Castro](https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz), [SOG](https://open.spotify.com/artist/18dspUI6gqabm5XCC2RcUD) | [El Titi](https://open.spotify.com/album/7iDT6lS1OaZfFuJRTd2FL1) | 3:01 |
 | 9 | [Lulú](https://open.spotify.com/track/2iamuL2M7tlq2TK9qt6rcb) | [Nes](https://open.spotify.com/artist/3dC19P4w1BbDuwCailjybv), [El Bogueto](https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP) | [Lulú](https://open.spotify.com/album/1f8nWoqJrZGJbxxNmOtUuw) | 2:31 |
 | 10 | [Fuiste Mala](https://open.spotify.com/track/7tLTolF26Enx6PVdhvnUZm) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV) | [Edén Vol\. III](https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x) | 3:34 |
@@ -48,4 +48,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 | 38 | [Tanto Amor](https://open.spotify.com/track/3nY4dl2zRWE7DYXHzze30f) | [Lucianeka](https://open.spotify.com/artist/6qlZ5BlB9CTm12NtjpWosx), [FABIAN](https://open.spotify.com/artist/5OHLIL5eTIYJ4WXNvKkeyG) | [Tanto Amor](https://open.spotify.com/album/1RjCA67wsJam96K3LAyIki) | 2:59 |
 | 39 | [Volé Volé](https://open.spotify.com/track/5lF6Ebd3TN5v2iPKw4bPFL) | [Cocora](https://open.spotify.com/artist/0fILcrOL82wx6DvkCWFbwJ) | [Mariposa Ave](https://open.spotify.com/album/0fKxCZe7urq6jcgfczSSqN) | 2:58 |
 
-Snapshot ID: `AAAAAHk392g0V4Hg1N1euHqM46iWfDvS`
+Snapshot ID: `AAAAACa8nbzhYCvl0l1ZVX3+6loypjF8`

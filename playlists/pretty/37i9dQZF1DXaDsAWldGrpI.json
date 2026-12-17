@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGN/srFeJE1xAP0GNVOvErgZcqZw",
+  "snapshot_id": "AAAAAH59O9He6gNlti4+qw+4sFZvlWpn",
   "tracks": [
     {
       "added_at": "2026-12-04 05:01:10",
@@ -443,26 +443,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Beautiful Crazy (feat. Leon Bridges) [Live]",
-        "url": "https://open.spotify.com/album/6reqV1RJWoivSKTkJNjhQO"
-      },
-      "artists": [
-        {
-          "name": "Luke Combs",
-          "url": "https://open.spotify.com/artist/718COspgdWOnwOFpJHRZHS"
-        },
-        {
-          "name": "Leon Bridges",
-          "url": "https://open.spotify.com/artist/3qnGvpP8Yth1AqSBMqON5x"
-        }
-      ],
-      "duration_ms": 186419,
-      "name": "Beautiful Crazy (feat. Leon Bridges) - Live",
-      "url": "https://open.spotify.com/track/4uI6wu9V3heWDqweerxJYF"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "Live in No Shoes Nation",
         "url": "https://open.spotify.com/album/2njb3cHa1yhUMdu8PT2VhY"
       },
@@ -479,6 +459,26 @@
       "duration_ms": 307600,
       "name": "Big Star (with Taylor Swift) - Live",
       "url": "https://open.spotify.com/track/7JKwboSAWRHJI5U1XGTqS3"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "Beautiful Crazy (feat. Leon Bridges) [Live]",
+        "url": "https://open.spotify.com/album/6reqV1RJWoivSKTkJNjhQO"
+      },
+      "artists": [
+        {
+          "name": "Luke Combs",
+          "url": "https://open.spotify.com/artist/718COspgdWOnwOFpJHRZHS"
+        },
+        {
+          "name": "Leon Bridges",
+          "url": "https://open.spotify.com/artist/3qnGvpP8Yth1AqSBMqON5x"
+        }
+      ],
+      "duration_ms": 186419,
+      "name": "Beautiful Crazy (feat. Leon Bridges) - Live",
+      "url": "https://open.spotify.com/track/4uI6wu9V3heWDqweerxJYF"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -511,6 +511,26 @@
       "duration_ms": 213552,
       "name": "Oklahoma Smokeshow - Live",
       "url": "https://open.spotify.com/track/38L9BdfJKkWGwot9GWIXMz"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "The Last Show: One More for the Road - The Finale (Live From Nashville)",
+        "url": "https://open.spotify.com/album/6411Cf5ebrIlU1qrcbBNgm"
+      },
+      "artists": [
+        {
+          "name": "Alan Jackson",
+          "url": "https://open.spotify.com/artist/4mxWe1mtYIYfP040G38yvS"
+        },
+        {
+          "name": "George Strait",
+          "url": "https://open.spotify.com/artist/5vngPClqofybhPERIqQMYd"
+        }
+      ],
+      "duration_ms": 316761,
+      "name": "Designated Drinker (with George Strait) - Live",
+      "url": "https://open.spotify.com/track/2KTf97nRAIsvRkquxqrNqR"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -567,26 +587,6 @@
       "duration_ms": 317168,
       "name": "Somethin' 'Bout A Woman - Live From Fenway Park",
       "url": "https://open.spotify.com/track/6pCBIdt549KZRupgHVLG02"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "The Last Show: One More for the Road - The Finale (Live From Nashville)",
-        "url": "https://open.spotify.com/album/6411Cf5ebrIlU1qrcbBNgm"
-      },
-      "artists": [
-        {
-          "name": "Alan Jackson",
-          "url": "https://open.spotify.com/artist/4mxWe1mtYIYfP040G38yvS"
-        },
-        {
-          "name": "George Strait",
-          "url": "https://open.spotify.com/artist/5vngPClqofybhPERIqQMYd"
-        }
-      ],
-      "duration_ms": 316761,
-      "name": "Designated Drinker (with George Strait) - Live",
-      "url": "https://open.spotify.com/track/2KTf97nRAIsvRkquxqrNqR"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -663,22 +663,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "An Evening With John Denver",
-        "url": "https://open.spotify.com/album/0KQsJk1cmfLUwNmuVZoqT4"
-      },
-      "artists": [
-        {
-          "name": "John Denver",
-          "url": "https://open.spotify.com/artist/7EK1bQADBoqbYXnT4Cqv9w"
-        }
-      ],
-      "duration_ms": 220626,
-      "name": "Thank God I'm a Country Boy - Live at the Universal Amphitheatre, Los Angeles, CA - August/September 1974",
-      "url": "https://open.spotify.com/track/7sVfJHBjH9cr4XsTYAwNYI"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "Speak Now World Tour Live",
         "url": "https://open.spotify.com/album/6fyR4wBPwLHKcRtxgd4sGh"
       },
@@ -691,6 +675,22 @@
       "duration_ms": 259279,
       "name": "Mine - Live/2011",
       "url": "https://open.spotify.com/track/7yndkPYP6YQQLBpPsizDfh"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "An Evening With John Denver",
+        "url": "https://open.spotify.com/album/0KQsJk1cmfLUwNmuVZoqT4"
+      },
+      "artists": [
+        {
+          "name": "John Denver",
+          "url": "https://open.spotify.com/artist/7EK1bQADBoqbYXnT4Cqv9w"
+        }
+      ],
+      "duration_ms": 220626,
+      "name": "Thank God I'm a Country Boy - Live at the Universal Amphitheatre, Los Angeles, CA - August/September 1974",
+      "url": "https://open.spotify.com/track/7sVfJHBjH9cr4XsTYAwNYI"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -923,34 +923,18 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Arkansas Diamond/Copperhead Road (Live from Cain's Ballroom)",
-        "url": "https://open.spotify.com/album/5jnUVBr7vgLnuz1DssPxcx"
+        "name": "Hell Of A Year (Live on NYE at Dickie\u2019s Arena)",
+        "url": "https://open.spotify.com/album/2Xvak7Itiz0k6TscKPvtc3"
       },
       "artists": [
         {
-          "name": "Waylon Wyatt",
-          "url": "https://open.spotify.com/artist/6Ff2omMMZOd8FWNqb980Ol"
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
         }
       ],
-      "duration_ms": 271658,
-      "name": "Copperhead Road - Live from Cain's Ballroom",
-      "url": "https://open.spotify.com/track/3pPM3VpY50EnlNn7Ktm5Kd"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "Sounds Like The Radio (Live)",
-        "url": "https://open.spotify.com/album/25nHEVlMBs3eRknLJw6laD"
-      },
-      "artists": [
-        {
-          "name": "Zach Top",
-          "url": "https://open.spotify.com/artist/4FGPzWzgjURDNT7JQ8pYgH"
-        }
-      ],
-      "duration_ms": 214561,
-      "name": "Sounds Like the Radio - Live",
-      "url": "https://open.spotify.com/track/11XAdc6wTAZLetxTkG6FKO"
+      "duration_ms": 293076,
+      "name": "Hell of a Year - Live on NYE at Dickie\u2019s Arena",
+      "url": "https://open.spotify.com/track/1YFVngXPyBAaKcj2T3IrPG"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -967,6 +951,22 @@
       "duration_ms": 237488,
       "name": "Am I Okay? (Spotify OUTSIDE Version) - Live from Nashville, TN",
       "url": "https://open.spotify.com/track/5jwsxxor4b1s0KRRUMIZxU"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "Sounds Like The Radio (Live)",
+        "url": "https://open.spotify.com/album/25nHEVlMBs3eRknLJw6laD"
+      },
+      "artists": [
+        {
+          "name": "Zach Top",
+          "url": "https://open.spotify.com/artist/4FGPzWzgjURDNT7JQ8pYgH"
+        }
+      ],
+      "duration_ms": 214561,
+      "name": "Sounds Like the Radio - Live",
+      "url": "https://open.spotify.com/track/11XAdc6wTAZLetxTkG6FKO"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1035,18 +1035,18 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Hell Of A Year (Live on NYE at Dickie\u2019s Arena)",
-        "url": "https://open.spotify.com/album/2Xvak7Itiz0k6TscKPvtc3"
+        "name": "Arkansas Diamond/Copperhead Road (Live from Cain's Ballroom)",
+        "url": "https://open.spotify.com/album/5jnUVBr7vgLnuz1DssPxcx"
       },
       "artists": [
         {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+          "name": "Waylon Wyatt",
+          "url": "https://open.spotify.com/artist/6Ff2omMMZOd8FWNqb980Ol"
         }
       ],
-      "duration_ms": 293076,
-      "name": "Hell of a Year - Live on NYE at Dickie\u2019s Arena",
-      "url": "https://open.spotify.com/track/1YFVngXPyBAaKcj2T3IrPG"
+      "duration_ms": 271658,
+      "name": "Copperhead Road - Live from Cain's Ballroom",
+      "url": "https://open.spotify.com/track/3pPM3VpY50EnlNn7Ktm5Kd"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1135,22 +1135,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "We Out Here: Live",
-        "url": "https://open.spotify.com/album/5cxqlKuwtwuJOxFmAL2SSB"
-      },
-      "artists": [
-        {
-          "name": "Riley Green",
-          "url": "https://open.spotify.com/artist/2QMsj4XJ7ne2hojxt6v5eb"
-        }
-      ],
-      "duration_ms": 216656,
-      "name": "Different \u2018Round Here - Live",
-      "url": "https://open.spotify.com/track/3ENzGRDiKCLnbWXuY8vibZ"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "Next Thing You Know (Live From The O2 London)",
         "url": "https://open.spotify.com/album/7eSlozbGidbOROgKxcNkOU"
       },
@@ -1183,18 +1167,18 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Country Music - A Film by Ken Burns (The Soundtrack) [Deluxe]",
-        "url": "https://open.spotify.com/album/3ZAFnRYQRAiBplISQFj7nC"
+        "name": "We Out Here: Live",
+        "url": "https://open.spotify.com/album/5cxqlKuwtwuJOxFmAL2SSB"
       },
       "artists": [
         {
-          "name": "Johnny Cash",
-          "url": "https://open.spotify.com/artist/6kACVPfCOnqzgfEF5ryl0x"
+          "name": "Riley Green",
+          "url": "https://open.spotify.com/artist/2QMsj4XJ7ne2hojxt6v5eb"
         }
       ],
-      "duration_ms": 163040,
-      "name": "Folsom Prison Blues - Live at Folsom State Prison, Folsom, CA - January 1968",
-      "url": "https://open.spotify.com/track/55vr0rSNotM3KY1OB7H4zf"
+      "duration_ms": 216656,
+      "name": "Different \u2018Round Here - Live",
+      "url": "https://open.spotify.com/track/3ENzGRDiKCLnbWXuY8vibZ"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1211,6 +1195,22 @@
       "duration_ms": 184733,
       "name": "Dancing in the Sky - Live",
       "url": "https://open.spotify.com/track/2J9gJOybt7LblzP7DOYtpL"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "Country Music - A Film by Ken Burns (The Soundtrack) [Deluxe]",
+        "url": "https://open.spotify.com/album/3ZAFnRYQRAiBplISQFj7nC"
+      },
+      "artists": [
+        {
+          "name": "Johnny Cash",
+          "url": "https://open.spotify.com/artist/6kACVPfCOnqzgfEF5ryl0x"
+        }
+      ],
+      "duration_ms": 163040,
+      "name": "Folsom Prison Blues - Live at Folsom State Prison, Folsom, CA - January 1968",
+      "url": "https://open.spotify.com/track/55vr0rSNotM3KY1OB7H4zf"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1331,6 +1331,22 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
+        "name": "Live Anthology",
+        "url": "https://open.spotify.com/album/0E8GZQAximOCOgCgfIM1Lx"
+      },
+      "artists": [
+        {
+          "name": "Glen Campbell",
+          "url": "https://open.spotify.com/artist/59hLmB5DrdihCYtNeFeW1U"
+        }
+      ],
+      "duration_ms": 207973,
+      "name": "Rhinestone Cowboy",
+      "url": "https://open.spotify.com/track/6AmEL7VekAzzEqfaSFlhXT"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
         "name": "Arkansas Diamond/Copperhead Road (Live from Cain's Ballroom)",
         "url": "https://open.spotify.com/album/5jnUVBr7vgLnuz1DssPxcx"
       },
@@ -1359,22 +1375,6 @@
       "duration_ms": 166466,
       "name": "She's Got You - Live",
       "url": "https://open.spotify.com/track/6Gp7e0mLOFSI0AmV30E8fw"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "Live Anthology",
-        "url": "https://open.spotify.com/album/0E8GZQAximOCOgCgfIM1Lx"
-      },
-      "artists": [
-        {
-          "name": "Glen Campbell",
-          "url": "https://open.spotify.com/artist/59hLmB5DrdihCYtNeFeW1U"
-        }
-      ],
-      "duration_ms": 207973,
-      "name": "Rhinestone Cowboy",
-      "url": "https://open.spotify.com/track/6AmEL7VekAzzEqfaSFlhXT"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1435,22 +1435,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "From The Road, Vol. 1: Covers",
-        "url": "https://open.spotify.com/album/21IWSt2SQY3fWoV4P1sbi0"
-      },
-      "artists": [
-        {
-          "name": "Zac Brown Band",
-          "url": "https://open.spotify.com/artist/6yJCxee7QumYr820xdIsjo"
-        }
-      ],
-      "duration_ms": 264892,
-      "name": "Margaritaville - Live at Coastal Credit Union Music Park at Walnut Creek, Raleigh, NC, 10.05.2023",
-      "url": "https://open.spotify.com/track/70OjE1ads6dRCLzMMYn6jU"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "Let Her Cry (Live at the Horseshoe, University of South Carolina, Columbia, SC, 4/19/1996)",
         "url": "https://open.spotify.com/album/2U08jVY5Rbd50VO1jvtyF4"
       },
@@ -1463,6 +1447,22 @@
       "duration_ms": 323421,
       "name": "Let Her Cry - Live at the Horseshoe, University of South Carolina, Columbia, SC, 4/19/1996",
       "url": "https://open.spotify.com/track/50hNcAvdqytGjew7mjM6A1"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "From The Road, Vol. 1: Covers",
+        "url": "https://open.spotify.com/album/21IWSt2SQY3fWoV4P1sbi0"
+      },
+      "artists": [
+        {
+          "name": "Zac Brown Band",
+          "url": "https://open.spotify.com/artist/6yJCxee7QumYr820xdIsjo"
+        }
+      ],
+      "duration_ms": 264892,
+      "name": "Margaritaville - Live at Coastal Credit Union Music Park at Walnut Creek, Raleigh, NC, 10.05.2023",
+      "url": "https://open.spotify.com/track/70OjE1ads6dRCLzMMYn6jU"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1539,6 +1539,22 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
+        "name": "Drinkin' Problem (Live From Red Rocks)",
+        "url": "https://open.spotify.com/album/0jEWne1bCq6uPwlAE8YeAl"
+      },
+      "artists": [
+        {
+          "name": "Midland",
+          "url": "https://open.spotify.com/artist/1DTZRmlVZBxx2wRQBtx6yi"
+        }
+      ],
+      "duration_ms": 277493,
+      "name": "Drinkin' Problem - Live From Red Rocks",
+      "url": "https://open.spotify.com/track/4naDfPPsElr2GuaX4nxcuG"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
         "name": "Live At Texas Stadium",
         "url": "https://open.spotify.com/album/1MhN4KKinx1vNTGmjlobfK"
       },
@@ -1559,22 +1575,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "For The Last Time",
-        "url": "https://open.spotify.com/album/5fTdNsMGe7catekOvaDgZB"
-      },
-      "artists": [
-        {
-          "name": "George Strait",
-          "url": "https://open.spotify.com/artist/5vngPClqofybhPERIqQMYd"
-        }
-      ],
-      "duration_ms": 211706,
-      "name": "Write This Down - Live",
-      "url": "https://open.spotify.com/track/5AP4NeswU941cNkFxeloME"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "Human (Live)",
         "url": "https://open.spotify.com/album/75AJY5pPe1yDhROx4UL9cg"
       },
@@ -1591,6 +1591,22 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
+        "name": "For The Last Time",
+        "url": "https://open.spotify.com/album/5fTdNsMGe7catekOvaDgZB"
+      },
+      "artists": [
+        {
+          "name": "George Strait",
+          "url": "https://open.spotify.com/artist/5vngPClqofybhPERIqQMYd"
+        }
+      ],
+      "duration_ms": 211706,
+      "name": "Write This Down - Live",
+      "url": "https://open.spotify.com/track/5AP4NeswU941cNkFxeloME"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
         "name": "61 Days In Church Volume 1",
         "url": "https://open.spotify.com/album/2dZjAdGqTcHgYS0tuW4KVR"
       },
@@ -1603,22 +1619,6 @@
       "duration_ms": 259758,
       "name": "Talladega - Live At Legacy Arena At The BJCC, Birmingham, AL / February 17, 2017",
       "url": "https://open.spotify.com/track/6q50UDwq3vgqH7Itt2CME7"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "Drinkin' Problem (Live From Red Rocks)",
-        "url": "https://open.spotify.com/album/0jEWne1bCq6uPwlAE8YeAl"
-      },
-      "artists": [
-        {
-          "name": "Midland",
-          "url": "https://open.spotify.com/artist/1DTZRmlVZBxx2wRQBtx6yi"
-        }
-      ],
-      "duration_ms": 277493,
-      "name": "Drinkin' Problem - Live From Red Rocks",
-      "url": "https://open.spotify.com/track/4naDfPPsElr2GuaX4nxcuG"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1655,22 +1655,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Live at Billy Bob's Texas",
-        "url": "https://open.spotify.com/album/1PkurrIW7Sc98yl29ySlEm"
-      },
-      "artists": [
-        {
-          "name": "Johnny Lee",
-          "url": "https://open.spotify.com/artist/45rAZqRt5nUUMatQzk8qJu"
-        }
-      ],
-      "duration_ms": 242369,
-      "name": "Lookin' For Love",
-      "url": "https://open.spotify.com/track/1dWA2xldshVfzaVFBU1mq5"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "Body Like A Back Road (15 In A 30 Tour Live)",
         "url": "https://open.spotify.com/album/2aO5dy6212d4dg93KXYF82"
       },
@@ -1683,6 +1667,22 @@
       "duration_ms": 288106,
       "name": "Body Like A Back Road - 15 In A 30 Tour Live",
       "url": "https://open.spotify.com/track/2zqSCyJ3aeJRGqPrHuHClk"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "Live at Billy Bob's Texas",
+        "url": "https://open.spotify.com/album/1PkurrIW7Sc98yl29ySlEm"
+      },
+      "artists": [
+        {
+          "name": "Johnny Lee",
+          "url": "https://open.spotify.com/artist/45rAZqRt5nUUMatQzk8qJu"
+        }
+      ],
+      "duration_ms": 242369,
+      "name": "Lookin' For Love",
+      "url": "https://open.spotify.com/track/1dWA2xldshVfzaVFBU1mq5"
     },
     {
       "added_at": "2026-12-04 05:01:10",

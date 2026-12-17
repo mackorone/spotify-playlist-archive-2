@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVTKDs2aOkxu.md) - [plain]
 
 > The best indie music of the moment\. Cover: Mei Semones
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,918,331 likes - 80 songs - 4 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,918,211 likes - 80 songs - 4 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVTKDs2aOkxu.md) - [plain]
 | 79 | [I Am God](https://open.spotify.com/track/1I0bdA0ZAyDYDriO2aLZ34) | [Petra](https://open.spotify.com/artist/2TY5w00pKl0LDL4VGdzaHd) | [I Am God](https://open.spotify.com/album/7qUhXBrMILFJCFziNaJPOP) | 3:03 |
 | 80 | [Last song i sing](https://open.spotify.com/track/6GKrqFUnbzWhk20QTqMAUN) | [Pollyfromthedirt](https://open.spotify.com/artist/3mNIIIyyVyJvCeO3ZpqlpM) | [Last song i sing](https://open.spotify.com/album/2EaMewgRhSXHb4cEHdugvL) | 3:39 |
 
-Snapshot ID: `AAAAAEojLunDunNuy6G6deyxANYi5T2d`
+Snapshot ID: `AAAAALWoMz0N4wEh+mTXQ/QRcvd5xPeA`

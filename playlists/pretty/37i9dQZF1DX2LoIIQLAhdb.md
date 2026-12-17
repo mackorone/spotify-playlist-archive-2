@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2LoIIQLAhdb.md) - [plain]
 
 > Le R&B français, nouvelle ère\. Photo : JEUDI x Warren Saada
 
-[Spotify](https://open.spotify.com/user/spotify) - 203,892 likes - 39 songs - 1 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 203,890 likes - 39 songs - 1 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -48,4 +48,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2LoIIQLAhdb.md) - [plain]
 | 38 | [Sous ta peau](https://open.spotify.com/track/10nq1ICgCxWFHyxQXkGBND) | [Ruthee](https://open.spotify.com/artist/43Lkhar9oQ9sIpFXzwhe0T) | [Juste avant l'étincelle...](https://open.spotify.com/album/4FOedktShEibkYhYC8mcc0) | 2:26 |
 | 39 | [Oublie moi](https://open.spotify.com/track/7DyiDYRk0UasuC71ukfUs7) | [Kurtys](https://open.spotify.com/artist/732YXWHf1cGFf2CufOIHsU) | [Oublie moi](https://open.spotify.com/album/3Ca1XR9fSPwJTeXNWGUd5p) | 2:29 |
 
-Snapshot ID: `AAAAADRIECm+PaSwuoOdDpD4XO82zpZv`
+Snapshot ID: `AAAAAFbqK/uEyJlSq2Da5BN0bfQfe9ok`

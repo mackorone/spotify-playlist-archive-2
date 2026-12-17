@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0Eftsfm2dbT.md) - [plain]
 
 > ヒップホップの最新トレンドをここでチェック！ Cover: Awich, Kohjiya, T\-Pablow / 水曜更新。マイライブラリに保存して毎週チェックしよう
 
-[Spotify](https://open.spotify.com/user/spotify) - 157,179 likes - 121 songs - 5 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 157,183 likes - 121 songs - 5 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -130,4 +130,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0Eftsfm2dbT.md) - [plain]
 | 120 | [UNSEEN \-RAPSTAR 2026\-](https://open.spotify.com/track/4p5HXsiL5vZj8HjLL3wC1s) | [BabyNyca](https://open.spotify.com/artist/5W803C69kmkFBpVLXkWRap) | [RAPSTAR 2026 ROOTS STAGE](https://open.spotify.com/album/1JOLcQO0V5ivgSTMCbtAp1) | 1:54 |
 | 121 | [Reason to Live \-RAPSTAR 2026\-](https://open.spotify.com/track/3uW6FPOcKm3nsaLeKdkq6B) | [Kee Rooz](https://open.spotify.com/artist/6aelVE9DrlIT69rDWD29lh) | [RAPSTAR 2026 ROOTS STAGE](https://open.spotify.com/album/1JOLcQO0V5ivgSTMCbtAp1) | 1:51 |
 
-Snapshot ID: `AAAAAPakFJUXiDg4hSdCNiZt72NrR/NY`
+Snapshot ID: `AAAAABauxxQocNgIb9aNnlBqDXZksuFL`

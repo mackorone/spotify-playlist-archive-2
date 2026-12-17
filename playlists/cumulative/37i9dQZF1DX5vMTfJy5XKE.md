@@ -4,7 +4,7 @@
 
 > 'Tis the season! All new holiday releases\. Cover: LISA
 
-1,283 songs - 2 day 20 hr 40 min
+1,285 songs - 2 day 20 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -160,6 +160,7 @@
 | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/54H84HFq1hUDEOcYxbTjrL) | [Caylee Hammack](https://open.spotify.com/artist/1ok6sI97SuTRNc7Hjj7Uj9) | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/album/0pZykWJQyWBjOY8c2RSRv2) | 2:42 | 2022-11-04 | 2023-10-28 |
 | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/7MSEwf5TB0y8szLTIvIl1A) | [Dave Koz](https://open.spotify.com/artist/0ZcJXldoq09BRIMl0Qh1Vm), [Haley Reinhart](https://open.spotify.com/artist/5cKlE8f6b26h61Ml7m052Q) | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/album/07QQWjR9R8P7nhIlLGsTpY) | 2:59 | 2026-10-14 |  |
 | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/4R7Yq6FlVGLZ3dhMGUDYBJ) | [Elle Coves](https://open.spotify.com/artist/3Hey7RF0bxnjPP8IEXmPRa) | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/album/1DfF94hNR8pkOgNvez5LI9) | 2:38 | 2026-11-20 |  |
+| [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/6eBeZf2Ev2xihDFeUS4OrC) | [Joy Denalane](https://open.spotify.com/artist/5vP3nmsaGrondXXS5BvrSH) | [A Joyful Christmas](https://open.spotify.com/album/5xNlh7jrBgNiM0U9aueO0Y) | 2:38 | 2026-12-16 |  |
 | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/0v0dIbR2koou6d1kO9u9SK) | [Tebey](https://open.spotify.com/artist/2S0WpGRnEPyS5OuMp3KOEo) | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/album/0h1q1bGA00rmnYVjqIGWvd) | 2:45 | 2021-12-24 | 2022-11-12 |
 | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/6oziGeTRE66xhvwUBNxWy5) | [Tyler Shaw](https://open.spotify.com/artist/3jERgGiTwNAPxNmDasAb31) | [A Tyler Shaw Christmas](https://open.spotify.com/album/3FZoAjWQNUMJy3DmbV9xX8) | 2:45 | 2025-10-24 | 2026-10-15 |
 | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/3dRtz8VeOzvL7nyPCfYD4W) | [Walk off the Earth](https://open.spotify.com/artist/6jEiUoyyJNPHzSR0Nib6HX) | [Christmas Actually](https://open.spotify.com/album/4LKyzKuSyr9EY2o8y6Onwh) | 2:27 | 2026-12-04 |  |
@@ -296,6 +297,7 @@
 | [Christmas Without You](https://open.spotify.com/track/3QQEZ1YnKxV0u8ScMUoGrr) | [Samantha Jade](https://open.spotify.com/artist/5i84V8Zk7YqCN6xxb7SWgw) | [Christmas Without You](https://open.spotify.com/album/566C2WtOsd0FCsSaQZrpI9) | 2:32 | 2026-11-27 |  |
 | [Christmas Without You](https://open.spotify.com/track/1cKKOUekhGu2JblwwUiOJS) | [Sheppard](https://open.spotify.com/artist/6VxCmtR7S3yz4vnzsJqhSV) | [Christmas Without You](https://open.spotify.com/album/57RnITpQre0GUw21xqlfiI) | 3:57 | 2021-12-24 | 2022-09-28 |
 | [Christmas Wonderland](https://open.spotify.com/track/0SwJIaB6TBJj5QxfTkBDU6) | [Ava Max](https://open.spotify.com/artist/4npEfmQ6YuiwW1GpUmaq3F) | [Christmas Wonderland](https://open.spotify.com/album/4gJX2z7gsmcs0mGXhl5ehe) | 3:44 | 2026-11-06 |  |
+| [Christmas Wouldn't Be The Same Without You](https://open.spotify.com/track/2hDM51kUzQJJtju0M2h033) | [Rea Garvey](https://open.spotify.com/artist/0bmxU94V20pNJ2Vie9kFYv) | [Christmas Calling](https://open.spotify.com/album/1spdqLmSmZvXSDUzppPwIr) | 3:34 | 2026-12-16 |  |
 | [Christmas!](https://open.spotify.com/track/0hOKpximjcLkc0C6r8gh1G) | [David Shaw](https://open.spotify.com/artist/6CzswKAZkHvgH3qu6wqkHe), [The Gifters](https://open.spotify.com/artist/5JqDGSNIftZuwTL3mOwpfw) | [Christmas!](https://open.spotify.com/album/1asEFFs5JGApdnLwjIpESy) | 3:51 | 2024-11-29 | 2025-09-27 |
 | [Christmas'n With Me](https://open.spotify.com/track/13oGzUftY5owUkes5sW1b8) | [Andi](https://open.spotify.com/artist/7fEXIS5LgSLbCdzTePqe0V) | [Santa Don't Let Him](https://open.spotify.com/album/6NcDxpf3TSrcSkTSldvgTD) | 3:01 | 2024-12-06 | 2025-09-27 |
 | [Christmastime Is Finally Here](https://open.spotify.com/track/2kRBUCUida9agDIMOgRRyW) | [Pentatonix](https://open.spotify.com/artist/26AHtbjWKiwYzsoGoUZq53), [A Great Big World](https://open.spotify.com/artist/5xKp3UyavIBUsGy3DQdXeF) | [Christmastime Is Finally Here](https://open.spotify.com/album/3jCJq21fBnhPscuMcEr9No) | 3:55 | 2024-12-06 | 2025-10-09 |

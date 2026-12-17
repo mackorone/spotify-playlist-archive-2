@@ -1590,7 +1590,7 @@
       ],
       "date_added": "2026-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 143157,
       "name": "Anything For You",
       "url": "https://open.spotify.com/track/1lFJKYiWq9AQnAcvIS5uha"
@@ -20480,7 +20480,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 164934,
       "name": "Moon Tide",
       "url": "https://open.spotify.com/track/6eZIezTewt9CPyu2pb7cZ5"
@@ -24525,6 +24525,24 @@
     },
     {
       "album": {
+        "name": "Renegade",
+        "url": "https://open.spotify.com/album/6zWXJj7VUO1jm0j0Pj9VQs"
+      },
+      "artists": [
+        {
+          "name": "TWOPILOTS",
+          "url": "https://open.spotify.com/artist/6tV2P2SciHytsSDufKr57B"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140390,
+      "name": "Renegade",
+      "url": "https://open.spotify.com/track/0oylEkz6tOeuR4lv8JDH2P"
+    },
+    {
+      "album": {
         "name": "Renegades",
         "url": "https://open.spotify.com/album/2rjBcku9lqc73aafGGe4kM"
       },
@@ -26068,6 +26086,32 @@
       "duration_ms": 108600,
       "name": "Secrets",
       "url": "https://open.spotify.com/track/5cRuVdygzAlK3CAbSPHSEr"
+    },
+    {
+      "album": {
+        "name": "Sell My Soul",
+        "url": "https://open.spotify.com/album/6AS6QwLsdFFlwl5nyTfpxq"
+      },
+      "artists": [
+        {
+          "name": "One Trick Pony",
+          "url": "https://open.spotify.com/artist/4xxlgFFZpjIrQr9FiFttBG"
+        },
+        {
+          "name": "Toby Rose",
+          "url": "https://open.spotify.com/artist/0j6SFwrb6jmolrDLHRugcJ"
+        },
+        {
+          "name": "Colone",
+          "url": "https://open.spotify.com/artist/0pQGruzS2qDKZKC2brjxA9"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172584,
+      "name": "Sell My Soul",
+      "url": "https://open.spotify.com/track/7iNHUr56vRXi1JJT0Jfx68"
     },
     {
       "album": {
@@ -31092,7 +31136,7 @@
       ],
       "date_added": "2026-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 215500,
       "name": "Tide Between Our Hands",
       "url": "https://open.spotify.com/track/3MExvjnJ5kIwMtyQYDxv8B"
@@ -32068,6 +32112,24 @@
       "duration_ms": 127304,
       "name": "Vertigo",
       "url": "https://open.spotify.com/track/7Beh2TUnja03EuKnHatkJ8"
+    },
+    {
+      "album": {
+        "name": "Video Killed The Radio Star",
+        "url": "https://open.spotify.com/album/2FciirdeiKkvkQc0z1rgUe"
+      },
+      "artists": [
+        {
+          "name": "Maria Fernanda",
+          "url": "https://open.spotify.com/artist/6TnEfcqZWrMXizX8bism42"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149999,
+      "name": "Video Killed The Radio Star",
+      "url": "https://open.spotify.com/track/0UKdjE4LVYgWZYw4XjpUim"
     },
     {
       "album": {

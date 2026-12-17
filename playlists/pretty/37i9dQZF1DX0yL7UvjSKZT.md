@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0yL7UvjSKZT.md) - [plain]
 
 > Fresh takes on that high lonesome sound\. Cover: Mountain Grass Unit
 
-[Spotify](https://open.spotify.com/user/spotify) - 258,588 likes - 100 songs - 5 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 258,584 likes - 100 songs - 5 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0yL7UvjSKZT.md) - [plain]
 | 99 | [Blue Sky](https://open.spotify.com/track/030xRmQe8IOwWqf25TVHly) | [Leon Majcen](https://open.spotify.com/artist/7xTTolHL4UnrQLz0PNUyWE) | [Blue Sky](https://open.spotify.com/album/7eGiHsarofeJYs4V51ahQf) | 2:47 |
 | 100 | [Twilight Anesthesia](https://open.spotify.com/track/2AvqmzWt3qEkmrOs9vcG7V) | [Don Julin](https://open.spotify.com/artist/7fqbIY3YTlJvcXw1jmWb14) | [Twilight Anesthesia](https://open.spotify.com/album/7FblpfNbUrOSsNuNL5NUbA) | 4:03 |
 
-Snapshot ID: `AAAAAETwJB20FDAiv/DJ66SSqRiQ+WNJ`
+Snapshot ID: `AAAAAMFP20ixKv9nwscirSyi73PtLfe9`

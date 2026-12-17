@@ -2,9 +2,9 @@
 
 ### [De nye](https://open.spotify.com/playlist/37i9dQZF1DWZDMxPJhrYOE)
 
-> De stærkeste nye sange fra de seneste par måneder\. Så er du opdateret! Tobias Rahim på forsiden
+> De stærkeste nye sange fra de seneste par måneder\. Så er du opdateret! CARLLO YABOY på forsiden
 
-1,383 songs - 3 day 0 hr 2 min
+1,384 songs - 3 day 0 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -710,6 +710,7 @@
 | [Koldblodet Killer](https://open.spotify.com/track/1kOMrUv9xczMmR6hCmPMzR) | [Berg](https://open.spotify.com/artist/4DZ5VR6bUEFtiXoi6IsfcD) | [Koldblodet Killer](https://open.spotify.com/album/4dWDbcViP22VJEBNn4RC57) | 2:11 | 2025-02-10 | 2025-03-14 |
 | [KOMMER DU HJEM](https://open.spotify.com/track/00WiCCPX6cuonSNqNuu71y) | [MARQ](https://open.spotify.com/artist/4Cm5pvR59CgfEcAG5wen6x), [JOSVA](https://open.spotify.com/artist/40k85G0FYRLzZnHmfUc2mr) | [KOMMER DU HJEM](https://open.spotify.com/album/5ohkGUAIM1Lwdx0MviysnB) | 3:19 | 2026-07-09 | 2026-08-07 |
 | [Kongen Af Danmark](https://open.spotify.com/track/5uIy18j51mPvUhDcrGuj1p) | [Malte Ebert](https://open.spotify.com/artist/3UaEtP4pJGDhyEzy47AMzl), [Herrelandsholdet](https://open.spotify.com/artist/5RnvIeoBOnfUN95vVzR2UX) | [Kongen Af Danmark](https://open.spotify.com/album/6D5w04x7LcIocDSvBcSrPi) | 3:57 | 2024-07-31 | 2024-08-18 |
+| [Kun For Mig \(fra DRs "De Næste"\)](https://open.spotify.com/track/0P1eHek3pGiNzwCIBzy3MZ) | [CARLLO YABOY](https://open.spotify.com/artist/2bNu4X7w2lipOdnbvYCVie), [De Næste](https://open.spotify.com/artist/3MV8IRGHykvPSECmpfxQ9f) | [Kun For Mig \(fra DRs "De Næste"\)](https://open.spotify.com/album/5cxrD6hOZLTmvMWedk9jZ9) | 3:24 | 2026-12-16 |  |
 | [Kun Os](https://open.spotify.com/track/43iOu7xPRhZdnKXDgCwyz9) | [Lamin](https://open.spotify.com/artist/4ZwOlDVAGXQo66ykbLQ8dP) | [Kun Os](https://open.spotify.com/album/63DY4bmIG6gBTwK4zELvBj) | 2:53 | 2025-04-03 | 2025-06-27 |
 | [Kælling](https://open.spotify.com/track/0BvXa80fZjHGPJWyTOy3wc) | [Berg](https://open.spotify.com/artist/4DZ5VR6bUEFtiXoi6IsfcD) | [Kælling](https://open.spotify.com/album/1yfWyz4CBxDEziMhp5RoON) | 2:16 | 2025-04-10 | 2025-05-02 |
 | [Kærlighed](https://open.spotify.com/track/3MIwXofeyDvXoYn7GQACCS) | [Medina](https://open.spotify.com/artist/7c7ZeiPKWHf2E1rsf1P4VF) | [Kærlighed](https://open.spotify.com/album/2U17zdpU7xUfWYDhfKzD2e) | 3:28 | 2024-11-07 | 2025-02-09 |
@@ -717,7 +718,7 @@
 | [L.O.V.E.U \(feat\. hannah bahng\)](https://open.spotify.com/track/1fdJovNYzsGgh7jv4qBckQ) | [d4vd](https://open.spotify.com/artist/5y8tKLUfMvliMe8IKamR32), [hannah bahng](https://open.spotify.com/artist/2oTW5kYNj4eIgp68Z5W4D9) | [L.O.V.E.U \(feat\. hannah bahng\)](https://open.spotify.com/album/4WuCB1YiE2K9K7FCnPigg7) | 3:19 | 2025-07-31 | 2025-09-30 |
 | [L.U.C.K.Y](https://open.spotify.com/track/3cd7iKlNj6OqRkEuMqVnYs) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO) | [L.U.C.K.Y](https://open.spotify.com/album/1nTVtPPqCANg8FG0RvQta0) | 2:18 | 2026-01-15 | 2026-04-16 |
 | [La Perla](https://open.spotify.com/track/4oVO4fGNRRvEn0CRuFO4qv) | [ROSALÍA](https://open.spotify.com/artist/7ltDVBr6mKbRvohxheJ9h1), [Yahritza Y Su Esencia](https://open.spotify.com/artist/51ZSh80McCt7vbqHouzW0A) | [LUX](https://open.spotify.com/album/3SUEJULSGgBDG1j4GQhfYY) | 3:15 | 2025-11-06 | 2026-03-13 |
-| [Lad Det Brænde](https://open.spotify.com/track/4tCRLYfh6l9ZO8uW0LWwy8) | [MAS](https://open.spotify.com/artist/3Tg0bQKDqc4ONwmKywDq72) | [Lad Det Brænde](https://open.spotify.com/album/2uLAGT444QyqYy2TNsiYvE) | 2:30 | 2026-11-12 |  |
+| [Lad Det Brænde](https://open.spotify.com/track/4tCRLYfh6l9ZO8uW0LWwy8) | [MAS](https://open.spotify.com/artist/3Tg0bQKDqc4ONwmKywDq72) | [Lad Det Brænde](https://open.spotify.com/album/2uLAGT444QyqYy2TNsiYvE) | 2:30 | 2026-11-12 | 2026-12-17 |
 | [Lady Lady](https://open.spotify.com/track/1XwbJNPOcLuSRTQNR9zz4r) | [Olivia Dean](https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW) | [Lady Lady](https://open.spotify.com/album/0PuPRPQjPQWu542pZIlN39) | 3:29 | 2025-07-10 | 2025-10-10 |
 | [Lanternen](https://open.spotify.com/track/4ZOzFJWBa6h1f8ngfCgWp3) | [Kind mod Kind](https://open.spotify.com/artist/0cc3y7owJCbx8MuYJZI6As) | [Lanternen](https://open.spotify.com/album/2GhhRjgNysZf1tJKzXTwfn) | 3:55 | 2025-11-27 | 2025-12-05 |
 | [lao wai](https://open.spotify.com/track/1Kz4kdsoG9XqZReNL3RWZ4) | [Helena Gao](https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h), [Shushu](https://open.spotify.com/artist/1UNqLt4phNW6lI5mPSL52P) | [lao wai](https://open.spotify.com/album/4gaBhPu0VextnFP4Y86xsC) | 2:31 | 2026-08-28 | 2026-09-01 |

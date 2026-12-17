@@ -1,12 +1,12 @@
 {
   "description": "From the very deep spirit of the almighty North. ",
-  "num_followers": 604523,
+  "num_followers": 604572,
   "original_name": "Northern Spirits",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHAQr7FYz5+xFVW2GSzJWaRe2ZXx",
+  "snapshot_id": "AAAAAMeoFetj6FN7oCfwqGgPCEay1J/L",
   "tracks": [
     {
       "added_at": "2026-10-19 15:51:47",
@@ -539,22 +539,6 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Cyning",
-        "url": "https://open.spotify.com/album/7rovqzFc7Vtb0XQBJiEgbo"
-      },
-      "artists": [
-        {
-          "name": "Geald\u00fdr",
-          "url": "https://open.spotify.com/artist/0T3UezATgzQo2sJkjzEsmM"
-        }
-      ],
-      "duration_ms": 121600,
-      "name": "Avalon",
-      "url": "https://open.spotify.com/track/3tjdZcAXVu6tqmKBtshy4G"
-    },
-    {
-      "added_at": "2026-10-19 15:51:47",
-      "album": {
         "name": "S\u00e5rbare",
         "url": "https://open.spotify.com/album/5Cbr7HWU5I2llZxd6oFA1H"
       },
@@ -567,6 +551,22 @@
       "duration_ms": 313879,
       "name": "I Riden S\u00e5",
       "url": "https://open.spotify.com/track/4Dsk2Fi9YdHzbtCpHUu4aV"
+    },
+    {
+      "added_at": "2026-10-19 15:51:47",
+      "album": {
+        "name": "Cyning",
+        "url": "https://open.spotify.com/album/7rovqzFc7Vtb0XQBJiEgbo"
+      },
+      "artists": [
+        {
+          "name": "Geald\u00fdr",
+          "url": "https://open.spotify.com/artist/0T3UezATgzQo2sJkjzEsmM"
+        }
+      ],
+      "duration_ms": 121600,
+      "name": "Avalon",
+      "url": "https://open.spotify.com/track/3tjdZcAXVu6tqmKBtshy4G"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -719,22 +719,6 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Ylfa Spere",
-        "url": "https://open.spotify.com/album/74Waqk73z57ISc8IGhzsB3"
-      },
-      "artists": [
-        {
-          "name": "Faun",
-          "url": "https://open.spotify.com/artist/2wPOgnQ6eW3X73uIJZ4YFE"
-        }
-      ],
-      "duration_ms": 215893,
-      "name": "Ylfa Spere",
-      "url": "https://open.spotify.com/track/1qA1LY2FHhsCWDai6Byfsb"
-    },
-    {
-      "added_at": "2026-10-19 15:51:47",
-      "album": {
         "name": "Feast Of Silence",
         "url": "https://open.spotify.com/album/1QTNlTne1hb0WHJe0sF6K4"
       },
@@ -747,6 +731,22 @@
       "duration_ms": 383160,
       "name": "Mandara",
       "url": "https://open.spotify.com/track/5U0awMJOLy123ikEFUIfHt"
+    },
+    {
+      "added_at": "2026-10-19 15:51:47",
+      "album": {
+        "name": "Ylfa Spere",
+        "url": "https://open.spotify.com/album/74Waqk73z57ISc8IGhzsB3"
+      },
+      "artists": [
+        {
+          "name": "Faun",
+          "url": "https://open.spotify.com/artist/2wPOgnQ6eW3X73uIJZ4YFE"
+        }
+      ],
+      "duration_ms": 215893,
+      "name": "Ylfa Spere",
+      "url": "https://open.spotify.com/track/1qA1LY2FHhsCWDai6Byfsb"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -783,22 +783,6 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Nor\u00f0rlj\u00f3s",
-        "url": "https://open.spotify.com/album/4UC8HNvhmz0b0ZspOcbmCa"
-      },
-      "artists": [
-        {
-          "name": "SK\u00c1LD",
-          "url": "https://open.spotify.com/artist/3uliAYf4KyTkBpVf3BiWVv"
-        }
-      ],
-      "duration_ms": 200786,
-      "name": "Nor\u00f0rlj\u00f3s",
-      "url": "https://open.spotify.com/track/0Sjps7HTP1MUPUXqBMXTt0"
-    },
-    {
-      "added_at": "2026-10-19 15:51:47",
-      "album": {
         "name": "Heimferd",
         "url": "https://open.spotify.com/album/5dAyptaUEbbguT3AdoJ0nK"
       },
@@ -811,6 +795,22 @@
       "duration_ms": 251513,
       "name": "Heimferd",
       "url": "https://open.spotify.com/track/3oXOQV8tTV9kxhRu1iQQOQ"
+    },
+    {
+      "added_at": "2026-10-19 15:51:47",
+      "album": {
+        "name": "Nor\u00f0rlj\u00f3s",
+        "url": "https://open.spotify.com/album/4UC8HNvhmz0b0ZspOcbmCa"
+      },
+      "artists": [
+        {
+          "name": "SK\u00c1LD",
+          "url": "https://open.spotify.com/artist/3uliAYf4KyTkBpVf3BiWVv"
+        }
+      ],
+      "duration_ms": 200786,
+      "name": "Nor\u00f0rlj\u00f3s",
+      "url": "https://open.spotify.com/track/0Sjps7HTP1MUPUXqBMXTt0"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -1151,22 +1151,6 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Sun and the Morning Star",
-        "url": "https://open.spotify.com/album/5Lg1rhYDzoYgL6XFEnHnKA"
-      },
-      "artists": [
-        {
-          "name": "Romuvos",
-          "url": "https://open.spotify.com/artist/0GlwrXB5cmvWo091lMFeud"
-        }
-      ],
-      "duration_ms": 323028,
-      "name": "Sun and the Morning Star",
-      "url": "https://open.spotify.com/track/5UcGAYuUcxiGt7Wc2SwWBu"
-    },
-    {
-      "added_at": "2026-10-19 15:51:47",
-      "album": {
         "name": "Set the Sails",
         "url": "https://open.spotify.com/album/32yJV9RCY9rHW8Hc2isL1c"
       },
@@ -1195,6 +1179,22 @@
       "duration_ms": 249370,
       "name": "Les",
       "url": "https://open.spotify.com/track/4zrkDm3R7bM53Tvknv5dks"
+    },
+    {
+      "added_at": "2026-10-19 15:51:47",
+      "album": {
+        "name": "Sun and the Morning Star",
+        "url": "https://open.spotify.com/album/5Lg1rhYDzoYgL6XFEnHnKA"
+      },
+      "artists": [
+        {
+          "name": "Romuvos",
+          "url": "https://open.spotify.com/artist/0GlwrXB5cmvWo091lMFeud"
+        }
+      ],
+      "duration_ms": 323028,
+      "name": "Sun and the Morning Star",
+      "url": "https://open.spotify.com/track/5UcGAYuUcxiGt7Wc2SwWBu"
     },
     {
       "added_at": "2026-10-19 15:51:47",

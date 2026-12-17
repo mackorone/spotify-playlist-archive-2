@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKGrOUA30KN.md) - [plain]
 
 > Deutschpop, der jetzt passiert\. Cover: Bekkaa
 
-[Spotify](https://open.spotify.com/user/spotify) - 639,326 likes - 90 songs - 4 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 639,276 likes - 90 songs - 4 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKGrOUA30KN.md) - [plain]
 | 89 | [Fast Life](https://open.spotify.com/track/6fCoV6jinoGyeDWtiG7R4C) | [Culcha Candela](https://open.spotify.com/artist/3gemH8D6fpu12DmTmUZYAL) | [Fast Life](https://open.spotify.com/album/7rILxC07gUD77jNSQiYjub) | 2:23 |
 | 90 | [You Don't Burn Me](https://open.spotify.com/track/43uZodcCf9PfmS7hgkSXBa) | [Söhne Mannheims](https://open.spotify.com/artist/7xCzwxwDwXTTCtjcWBoNow) | [Unkaputt](https://open.spotify.com/album/141Rv6KOkn6S9KCWQdY0ty) | 2:58 |
 
-Snapshot ID: `AAAAANVxegTH7iUdIiJKV5sJrwHAD31N`
+Snapshot ID: `AAAAAJLFGvpNZQ/kFgJ9GnzSH87Vj4H6`

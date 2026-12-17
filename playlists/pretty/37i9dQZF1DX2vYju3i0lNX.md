@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2vYju3i0lNX.md) - [plain]
 
 > Mellow jazz for focus or unwinding.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,076,836 likes - 205 songs - 11 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,076,851 likes - 205 songs - 11 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -214,4 +214,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2vYju3i0lNX.md) - [plain]
 | 204 | [The Mist and the Light](https://open.spotify.com/track/2HczJOuBQ7m7ilKMfN5TFy) | [Clifford Randall](https://open.spotify.com/artist/0IgcC8a3zHkwen1UvM0DkG) | [The Mist and the Light](https://open.spotify.com/album/5K4UOERfQX1ILNX8X9Z4kT) | 3:24 |
 | 205 | [Time Passes Quickly](https://open.spotify.com/track/2NsN8ak00vcXTEzymRT0RZ) | [Benjamin Davies](https://open.spotify.com/artist/1FQTVgIX9eb3eS8qK3vSiQ) | [Time Passes Quickly](https://open.spotify.com/album/3QC3utZMD4qR2aeSX6OOwX) | 3:31 |
 
-Snapshot ID: `AAAAABOaW9BfQ2KNXgDHrhdE8o/MncaL`
+Snapshot ID: `AAAAADxRZka5rK7OK52TKa3iVPousZwr`

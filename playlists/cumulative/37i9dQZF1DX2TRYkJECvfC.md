@@ -4,7 +4,7 @@
 
 > Forget it and disappear with deep & melodic <a href="spotify:genre:edm\_dance">house</a>.
 
-727 songs - 2 day 11 hr 22 min
+728 songs - 2 day 11 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -36,6 +36,7 @@
 | [All Inclusive](https://open.spotify.com/track/4lT5XiuLmM8oeRsjsyuAXy) | [Pool Boy](https://open.spotify.com/artist/0JA5uqKcjlx67kfQ5atued), [Cyril Hahn](https://open.spotify.com/artist/4EFMHRFpgrpfp0AVEBp4m2) | [All Inclusive](https://open.spotify.com/album/3Ds49Xs732sr7FXcH6OrLJ) | 6:27 | 2021-12-08 | 2022-01-15 |
 | [All my secrets](https://open.spotify.com/track/73gFw7VPxLVczMDUBVZ4NT) | [Asha Lin](https://open.spotify.com/artist/3n5KctQ0kr7y2FQs57lE2H) | [All my secrets](https://open.spotify.com/album/5jq96lwsjAZtU6mVyWEMLq) | 2:54 | 2024-10-04 | 2025-09-27 |
 | [All Night Long](https://open.spotify.com/track/5YQQ9zU5mxgQcKDC3YSHnd) | [Marsh](https://open.spotify.com/artist/1eucLGnPT27tdEh6MU29wp) | [All Night Long](https://open.spotify.com/album/6dhfq40XcSorQ05h7RC7Ts) | 3:58 | 2023-02-03 |  |
+| [All Over U](https://open.spotify.com/track/4lkrVLjtRF0jB7OmsLOaCO) | [D Stone](https://open.spotify.com/artist/54G5Bq4yKz8mwGYFsffne9) | [All Over U](https://open.spotify.com/album/1xxu5dvygqyZjGZ1LkuVvY) | 3:58 | 2026-12-11 |  |
 | [All The Love](https://open.spotify.com/track/3hAfmM8O1VgtFmSfbm5FSc) | [Everything Is Art](https://open.spotify.com/artist/4CNfRyL59In8QRz94NE63M), [WhoMadeWho](https://open.spotify.com/artist/50Lr1puweM1hFsF1LpIZLM) | [All The Love](https://open.spotify.com/album/0AfvonhHpPRUz6fpPy7RHu) | 3:36 | 2025-03-07 |  |
 | [All we ever wanted](https://open.spotify.com/track/33SyBnfjyUS9c8lvz6YOp8) | [MVCA](https://open.spotify.com/artist/73C7eV9oN6yGgLSu8vIO4R), [SCHWARZ](https://open.spotify.com/artist/6EgeOrWkBT2qyIjkPdqGAc) | [All we ever wanted](https://open.spotify.com/album/5v1b45XBRct5szZaw9mFX2) | 3:38 | 2024-08-16 |  |
 | [Alleghanys](https://open.spotify.com/track/3awOKjYfWhKg9MqHZoN831) | [Mitch Oliver](https://open.spotify.com/artist/1ckj2vv3RFouOkfBd8PxiJ) | [Alleghanys](https://open.spotify.com/album/40X8cf3IfXsqsARey9SPie) | 6:41 | 2021-12-08 | 2023-08-20 |
@@ -85,7 +86,7 @@
 | [Blossom](https://open.spotify.com/track/5kAv0wk38BRqdMPbaGbKQe) | [VisionV](https://open.spotify.com/artist/5mOO1KIfKb5HY8ieKjG9Qf) | [Colorize 2023 Spring Sampler](https://open.spotify.com/album/2RQiB9SPWqSLQETVpLVacO) | 4:00 | 2023-04-07 | 2026-05-16 |
 | [Blue](https://open.spotify.com/track/1klWyUOiPXV7p5UFjBxPmf) | [Chris Malinchak](https://open.spotify.com/artist/5UVzX8pQe6bb5ueNdfViih) | [Blue EP](https://open.spotify.com/album/2m2QhcRmT9REjQt5QoFOk1) | 4:46 | 2024-03-01 | 2024-04-13 |
 | [Blue](https://open.spotify.com/track/2C8c1RN9BDuwR7DiIXqYNY) | [Chris Malinchak](https://open.spotify.com/artist/5UVzX8pQe6bb5ueNdfViih) | [Blue](https://open.spotify.com/album/0WatRmyFsbWvxsn62abO9k) | 4:46 | 2021-12-08 | 2024-03-02 |
-| [Blue](https://open.spotify.com/track/3z53lSFTTK6nlB73YkBYHh) | [Datskie](https://open.spotify.com/artist/3CFACRLG0nYcMfGB7wSvTB) | [Blue](https://open.spotify.com/album/470WdnoBjuKycyssip4jtU) | 3:45 | 2024-11-15 |  |
+| [Blue](https://open.spotify.com/track/3z53lSFTTK6nlB73YkBYHh) | [Datskie](https://open.spotify.com/artist/3CFACRLG0nYcMfGB7wSvTB) | [Blue](https://open.spotify.com/album/470WdnoBjuKycyssip4jtU) | 3:45 | 2024-11-15 | 2026-12-17 |
 | [Blue](https://open.spotify.com/track/72bs66ZAxaeg7GUAVUQzZy) | [Jasper Tygner](https://open.spotify.com/artist/2D7akgJBXcsp8Y2FKdPJCh) | [Blue](https://open.spotify.com/album/7qSI8zRVFIOUKdENPi03E5) | 3:37 | 2025-05-23 | 2026-03-11 |
 | [Blue Hour](https://open.spotify.com/track/7M7AO6KlzarYu87jnER2XP) | [RAINE](https://open.spotify.com/artist/0HvKiXMTAGxvun7iDxCtmL), [w.ill](https://open.spotify.com/artist/1lCkLrO2ZvHTkm1zGZkdCN) | [Blue Hour / Looks To The Moon](https://open.spotify.com/album/2rVIiPjTVf1TFObesZ48Wl) | 3:02 | 2026-02-06 | 2026-12-11 |
 | [Bo & Wing](https://open.spotify.com/track/2RO1rp7VqgHDFvQ0WeRrVF) | [Maya Jane Coles](https://open.spotify.com/artist/6TshTCYwh9ySzOO6Jy4Ux2) | [Take Flight](https://open.spotify.com/album/3rXWQmHvNCyvpRm48CsYwP) | 4:47 | 2023-11-10 | 2024-04-13 |

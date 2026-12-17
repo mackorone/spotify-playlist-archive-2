@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 
 > Äntligen fredag och ny musik från Joakim Berg, Korslagda och Terra med flera\. Happy New Music Friday!
 
-[Spotify](https://open.spotify.com/user/spotify) - 237,129 likes - 50 songs - 2 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 237,117 likes - 50 songs - 2 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 | 49 | [Sugar Daddy](https://open.spotify.com/track/6vikwtSo8Jz8yBfMVjXr69) | [Mr Eazi](https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW) | [Sugar Daddy](https://open.spotify.com/album/0wmGGX3bl3NzwGWbYs9rkl) | 2:21 |
 | 50 | [Mad](https://open.spotify.com/track/7irtcnKWMvgH4ANkZnG59k) | [Fat Brain](https://open.spotify.com/artist/7c7YWkpHLUQgtq7Vtc4Std) | [Dessert Punk](https://open.spotify.com/album/3sBC5SgjXAfrx7uqzZj5tg) | 2:15 |
 
-Snapshot ID: `AAAAAHFbuhd6LIHJBhG2KQEMpktcCFHo`
+Snapshot ID: `AAAAADzg1/E+mRzSRxTa/qMuUAmu1VXz`

@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-1,046 songs - 2 day 17 hr 10 min
+1,049 songs - 2 day 17 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -61,6 +61,7 @@
 | [And so It Goes](https://open.spotify.com/track/63Se5wwHJtZyr4aEb3WZn2) | [Erik Knear](https://open.spotify.com/artist/4cqX5xi0OBk2rvpwhq8gLV) | [Melodia: Ch.5\-6](https://open.spotify.com/album/2hQrBV27jVEfYnFkAaGLiO) | 3:38 | 2025-12-31 | 2026-03-18 |
 | [Andando Sin Prisa](https://open.spotify.com/track/7F14FNeb1lWPxNHXTkJvjk) | [El Sueño de Vákner](https://open.spotify.com/artist/7fWvpRmhgfH4IJpeXain5l) | [Andando Sin Prisa](https://open.spotify.com/album/5RCbfhmxo8NhkWQJZsIApe) | 4:28 | 2026-04-05 | 2026-04-21 |
 | [Angel Can You Hear Me](https://open.spotify.com/track/7zC97ICTUUdzfDRvlbtu6Y) | [Sam Wilson](https://open.spotify.com/artist/2HLoEJMRPOYaumUCslXOIW) | [Optimist](https://open.spotify.com/album/5A5PiRlBXDmIr7XhXoEBln) | 3:32 | 2025-09-03 | 2026-07-12 |
+| [Angel o Demonio](https://open.spotify.com/track/2WB7oIzoI9eM9O9wSc32Gy) | [El Bardo](https://open.spotify.com/artist/6eljOiTOJ80xq0cTLxWHWO) | [Angel o Demonio](https://open.spotify.com/album/6f7jcF88aFAtdRsW5JbXND) | 3:52 | 2026-12-16 |  |
 | [Anlatıyorum, Dinleyin..](https://open.spotify.com/track/69Eh5oLvbyFd16q9bTz1yY) | [Duygu Teker](https://open.spotify.com/artist/0wmdJHxnoAfP796heG1bQR) | [Anlatıyorum, Dinleyin..](https://open.spotify.com/album/4cLUqcgoSGmwrothMZkPuM) | 4:56 | 2026-12-14 |  |
 | [Aquella mirada](https://open.spotify.com/track/3KnPS50cVLvfJhaN8CGQUo) | [Exilio a Plutón](https://open.spotify.com/artist/0RDcwUWOCSUSxJe3mMNhqh) | [Aquella Mirada](https://open.spotify.com/album/61EmKeW5ZlfiO1Q5PI7Yw7) | 4:01 | 2025-10-06 | 2025-11-28 |
 | [Arcoiris de Cartón](https://open.spotify.com/track/1LzVsFQfCqPtspGD7Zkg0x) | [Alcoholicos no Anónimos](https://open.spotify.com/artist/3p1dlkeMR0KmUKLnpQ1QgO) | [Arcoiris de Cartón](https://open.spotify.com/album/3lBtgA3Oeu8GBtwZXXkSpA) | 4:03 | 2026-12-14 |  |
@@ -182,6 +183,7 @@
 | [Crave Me](https://open.spotify.com/track/57RNSA7UvxIV13b5HvqVER) | [Emily Wolfe](https://open.spotify.com/artist/0WUpndpcjYMzyPwZ996Sha), [Judge & Jury](https://open.spotify.com/artist/2p1FiOhFr2sED9OxKVNRbB) | [Crave Me](https://open.spotify.com/album/0KocF2JEya9AGF7RD9VAJK) | 2:31 | 2026-05-19 | 2026-06-25 |
 | [Crawling 2](https://open.spotify.com/track/6fkANsO1anBRJVaLClwXSj) | [D.B.D](https://open.spotify.com/artist/3B2KnMVzqhwEy7lxa5BxVD) | [Crawling 2](https://open.spotify.com/album/3mPxmJNZA74C5Ukkp1nGXW) | 3:20 | 2026-12-01 |  |
 | [Crazy Daisy](https://open.spotify.com/track/133PlUjwPZmQAh2kaj2UKB) | [Echo Boulevard](https://open.spotify.com/artist/1gALePO988dZS6ODOta7q4) | [Crazy Daisy](https://open.spotify.com/album/3ICfnKzG5KfMtFynfFzo2r) | 3:20 | 2026-06-10 | 2026-12-02 |
+| [Crazy Ways](https://open.spotify.com/track/6tYtj02WIBtCOiBZzPnBxK) | [Martin Bennett](https://open.spotify.com/artist/1VmiZoekRuEgjav7sfxNgU) | [Crazy Ways](https://open.spotify.com/album/4XpMqrhjCqcPjtlNanOAlq) | 3:33 | 2026-12-16 |  |
 | [Creep \(Pa\)](https://open.spotify.com/track/1TZokqKAesOybmAlJPKXqQ) | [Storm](https://open.spotify.com/artist/54xkUQxKSduHJ1BBJuoMdv) | [Creep \(Pa\)](https://open.spotify.com/album/66ZWQAzYEdpiBogAohdpFg) | 4:02 | 2026-11-04 | 2026-12-02 |
 | [Crimini e violenza](https://open.spotify.com/track/3mVOjo2V6Q9MepH5niV1JP) | [Gli Intrusi](https://open.spotify.com/artist/6GlgcfcuxlQVKi1OYnISWG) | [Crimini e violenza](https://open.spotify.com/album/7LCpxBa1j7WiBrC9DIaDMQ) | 4:13 | 2026-04-27 | 2026-05-26 |
 | [Cruisin' The Pike](https://open.spotify.com/track/1giSRFi2qO3IO87tvmPyya) | [Drew Barrett](https://open.spotify.com/artist/30zxZ045HNbHxWXE77djbX) | [Cruisin' The Pike](https://open.spotify.com/album/3yTyYRxHm5cFfJYqUhxK36) | 4:39 | 2025-09-28 | 2025-12-17 |
@@ -910,6 +912,7 @@
 | [The Mountain's Euphoria](https://open.spotify.com/track/4O7MvPq4SsRDVzk8kjefmu) | [Ecosfera](https://open.spotify.com/artist/4rn24veaI5lFObRPm6fNdi) | [The Mountain's Euphoria](https://open.spotify.com/album/7hBqBzfcFXdOoKCsvNGhyQ) | 3:47 | 2026-12-08 |  |
 | [The New Witches](https://open.spotify.com/track/3ddQs4JGrpklvhtuESe1hK) | [9th Evolution](https://open.spotify.com/artist/3AUUqI27GNAiKHLG7wr2jS) | [The New Witches](https://open.spotify.com/album/0keI8Aseeb9IJjCGVMLu9w) | 3:00 | 2026-10-10 | 2026-12-02 |
 | [The Path of Life](https://open.spotify.com/track/11U2REWAJDmch5GwYOb1T7) | [Shadows Of Earth](https://open.spotify.com/artist/1lkixm50bb6mtDPZspK90Z), [Khaino](https://open.spotify.com/artist/3Cu7fUV3xvZHRJrDlYBmdA) | [The Path of Life](https://open.spotify.com/album/2mLhmToLFY0AHU68IRErSK) | 3:37 | 2025-09-28 | 2025-12-17 |
+| [The Power of Love](https://open.spotify.com/track/5wEKd1SU8tgkVK7IzSqiI1) | [Carl Speaks](https://open.spotify.com/artist/4kYWW4xqLmYW5ocMbp2xwY) | [Back to the Love](https://open.spotify.com/album/0cRpXv6h8Jm8rsa3jb4J2m) | 4:09 | 2026-12-16 |  |
 | [The Power of My Story \- Blues Rock Mix](https://open.spotify.com/track/3gQgx3NawULgk7MN09P7b8) | [In The Shadow](https://open.spotify.com/artist/6x6mfS5opin69p2aEGbJmT) | [A Devotional Worship Project V.1](https://open.spotify.com/album/1pebEPS01Uovvx5xVlKJ3E) | 3:32 | 2026-04-29 | 2026-05-26 |
 | [THE ROAR](https://open.spotify.com/track/6Xv112AXvwY5Mo5dzvVSLS) | [OTA3D3](https://open.spotify.com/artist/7zTt9AcgJTtOgkIjs45qnp) | [THE ROAR](https://open.spotify.com/album/1dR1Jr4m8CYfA6G4XFwj2t) | 3:23 | 2026-08-22 | 2026-09-20 |
 | [The Silent Streaks](https://open.spotify.com/track/6Oo9FMtmoOeoNsfGkHreDM) | [Alexander Campos](https://open.spotify.com/artist/3VrExr8mX2V9MgL01hbmvs) | [Whispers of a Violent Moon](https://open.spotify.com/album/3k9XEH9nw5nau63BXPKMpW) | 3:27 | 2025-10-07 | 2025-11-28 |

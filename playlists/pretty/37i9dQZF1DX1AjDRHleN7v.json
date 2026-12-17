@@ -1,12 +1,12 @@
 {
   "description": "Um pouco de reggae pra acompanhar a brisa do mar.",
-  "num_followers": 421521,
+  "num_followers": 421548,
   "original_name": "Praiana",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHisLcFi5zchdVs+yvBKu5NEo6cQ",
+  "snapshot_id": "AAAAAK7qsMgk91naluysn8QEyLIc7MZS",
   "tracks": [
     {
       "added_at": "2026-11-20 03:02:02",
@@ -211,22 +211,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "Matchola - Spotify Sessions",
-        "url": "https://open.spotify.com/album/4hafpkCGRkySUlu1GuBpqL"
-      },
-      "artists": [
-        {
-          "name": "Matchola",
-          "url": "https://open.spotify.com/artist/5FK5T4mGxkfedPwBdFnw1X"
-        }
-      ],
-      "duration_ms": 172779,
-      "name": "BARRIL DOBRADO - Spotify Sessions",
-      "url": "https://open.spotify.com/track/5gUDjykqXzVEXX3VSlXjCy"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "Desejo Paz",
         "url": "https://open.spotify.com/album/0xqIXUwcFXolufH3ynFAKa"
       },
@@ -239,6 +223,22 @@
       "duration_ms": 213250,
       "name": "Desejo Paz",
       "url": "https://open.spotify.com/track/1YonaHaWEs6yIP4WErsdHg"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
+        "name": "Matchola - Spotify Sessions",
+        "url": "https://open.spotify.com/album/4hafpkCGRkySUlu1GuBpqL"
+      },
+      "artists": [
+        {
+          "name": "Matchola",
+          "url": "https://open.spotify.com/artist/5FK5T4mGxkfedPwBdFnw1X"
+        }
+      ],
+      "duration_ms": 172779,
+      "name": "BARRIL DOBRADO - Spotify Sessions",
+      "url": "https://open.spotify.com/track/5gUDjykqXzVEXX3VSlXjCy"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -507,6 +507,26 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
+        "name": "Ao Vivo Em S\u00e3o Paulo",
+        "url": "https://open.spotify.com/album/2pKxo9wod5y9eKezCaCK3Q"
+      },
+      "artists": [
+        {
+          "name": "Big Up",
+          "url": "https://open.spotify.com/artist/246xfnz80PngiO9sZubyy0"
+        },
+        {
+          "name": "Melim",
+          "url": "https://open.spotify.com/artist/6uYrXgVHctAJtIdSODcyLJ"
+        }
+      ],
+      "duration_ms": 174858,
+      "name": "pequena - Ao Vivo",
+      "url": "https://open.spotify.com/track/5EqU0CRq0k4ZRg95lRoxRp"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
         "name": "Entre Borboletas e Avi\u00f5es",
         "url": "https://open.spotify.com/album/6YnU3FIZ2JZ5dNkU0TkpIC"
       },
@@ -539,26 +559,6 @@
       "duration_ms": 183867,
       "name": "Eita",
       "url": "https://open.spotify.com/track/2jpk5ZjsJ2sF26TR4fv2CU"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
-        "name": "Ao Vivo Em S\u00e3o Paulo",
-        "url": "https://open.spotify.com/album/2pKxo9wod5y9eKezCaCK3Q"
-      },
-      "artists": [
-        {
-          "name": "Big Up",
-          "url": "https://open.spotify.com/artist/246xfnz80PngiO9sZubyy0"
-        },
-        {
-          "name": "Melim",
-          "url": "https://open.spotify.com/artist/6uYrXgVHctAJtIdSODcyLJ"
-        }
-      ],
-      "duration_ms": 174858,
-      "name": "pequena - Ao Vivo",
-      "url": "https://open.spotify.com/track/5EqU0CRq0k4ZRg95lRoxRp"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -603,6 +603,30 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
+        "name": "Tudo Passar\u00e1",
+        "url": "https://open.spotify.com/album/4ACgtyuRCkuwUV49eunX1y"
+      },
+      "artists": [
+        {
+          "name": "Adonai",
+          "url": "https://open.spotify.com/artist/1PcD8HGOQMEGvnCCHnPcZN"
+        },
+        {
+          "name": "Cynthia Luz",
+          "url": "https://open.spotify.com/artist/0QHGCPmM4UgeNvrNPntSlu"
+        },
+        {
+          "name": "Gustah",
+          "url": "https://open.spotify.com/artist/0nzfP49X2nrzmmkwZf180L"
+        }
+      ],
+      "duration_ms": 150000,
+      "name": "Tudo Passar\u00e1",
+      "url": "https://open.spotify.com/track/3Sdd3cb8DyjzMSHO9tz9aX"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
         "name": "Brisa e Mar",
         "url": "https://open.spotify.com/album/2ZjUzoMYq0dv7EjTETGNQN"
       },
@@ -639,30 +663,6 @@
       "duration_ms": 171692,
       "name": "Emaranhei",
       "url": "https://open.spotify.com/track/4cN88WMuH5CAVg6YhnBCIP"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
-        "name": "Tudo Passar\u00e1",
-        "url": "https://open.spotify.com/album/4ACgtyuRCkuwUV49eunX1y"
-      },
-      "artists": [
-        {
-          "name": "Adonai",
-          "url": "https://open.spotify.com/artist/1PcD8HGOQMEGvnCCHnPcZN"
-        },
-        {
-          "name": "Cynthia Luz",
-          "url": "https://open.spotify.com/artist/0QHGCPmM4UgeNvrNPntSlu"
-        },
-        {
-          "name": "Gustah",
-          "url": "https://open.spotify.com/artist/0nzfP49X2nrzmmkwZf180L"
-        }
-      ],
-      "duration_ms": 150000,
-      "name": "Tudo Passar\u00e1",
-      "url": "https://open.spotify.com/track/3Sdd3cb8DyjzMSHO9tz9aX"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -735,22 +735,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "Pura Ingratid\u00e3o (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3h5MMdQJZOo5N2Kt4WMVrf"
-      },
-      "artists": [
-        {
-          "name": "Papas Da L\u00edngua",
-          "url": "https://open.spotify.com/artist/5q4N33QzlyTfRRNq4T1gH9"
-        }
-      ],
-      "duration_ms": 258260,
-      "name": "Pura Ingratid\u00e3o - Ao Vivo",
-      "url": "https://open.spotify.com/track/4jsPYyPv2R3z1waJd0EADf"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "Deusa Do Amor (Reggae Version)",
         "url": "https://open.spotify.com/album/1oxZt4tOzbHFerdyA7LNBY"
       },
@@ -771,6 +755,22 @@
       "duration_ms": 312490,
       "name": "Deusa Do Amor - Reggae Version",
       "url": "https://open.spotify.com/track/0ZxYosj0mowV4YcZlwhhia"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
+        "name": "Pura Ingratid\u00e3o (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3h5MMdQJZOo5N2Kt4WMVrf"
+      },
+      "artists": [
+        {
+          "name": "Papas Da L\u00edngua",
+          "url": "https://open.spotify.com/artist/5q4N33QzlyTfRRNq4T1gH9"
+        }
+      ],
+      "duration_ms": 258260,
+      "name": "Pura Ingratid\u00e3o - Ao Vivo",
+      "url": "https://open.spotify.com/track/4jsPYyPv2R3z1waJd0EADf"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -827,8 +827,8 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "TUDO VAI SER COMO DEVE SER",
-        "url": "https://open.spotify.com/album/3tP91jB9qEgUbZD5CxSTvD"
+        "name": "TUDO VAI SER COMO DEVE SER (Deluxe)",
+        "url": "https://open.spotify.com/album/33uSEqj6YybfciJaKJlHsb"
       },
       "artists": [
         {
@@ -836,9 +836,9 @@
           "url": "https://open.spotify.com/artist/2NV1SEgX1h3DIADJjzRrQy"
         }
       ],
-      "duration_ms": 190026,
-      "name": "Ficar de Leve",
-      "url": "https://open.spotify.com/track/2glwTrVC4Y2DSY3Z9iMOlH"
+      "duration_ms": 202285,
+      "name": "Seu Her\u00f3i",
+      "url": "https://open.spotify.com/track/4fjX60Go7EkJNuUPz2Snqq"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -915,8 +915,8 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "TUDO VAI SER COMO DEVE SER (Deluxe)",
-        "url": "https://open.spotify.com/album/33uSEqj6YybfciJaKJlHsb"
+        "name": "TUDO VAI SER COMO DEVE SER",
+        "url": "https://open.spotify.com/album/3tP91jB9qEgUbZD5CxSTvD"
       },
       "artists": [
         {
@@ -924,9 +924,9 @@
           "url": "https://open.spotify.com/artist/2NV1SEgX1h3DIADJjzRrQy"
         }
       ],
-      "duration_ms": 202285,
-      "name": "Seu Her\u00f3i",
-      "url": "https://open.spotify.com/track/4fjX60Go7EkJNuUPz2Snqq"
+      "duration_ms": 190026,
+      "name": "Ficar de Leve",
+      "url": "https://open.spotify.com/track/2glwTrVC4Y2DSY3Z9iMOlH"
     },
     {
       "added_at": "2026-11-20 03:02:02",

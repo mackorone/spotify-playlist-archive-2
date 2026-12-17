@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 
 > Η ελληνική ραπ σκηνή στα καλύτερά της\. Εξώφυλλο: Dani Gambino
 
-[Spotify](https://open.spotify.com/user/spotify) - 73,693 likes - 59 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 73,686 likes - 59 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -68,4 +68,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 | 58 | [RIDE OR DIE](https://open.spotify.com/track/7gfUHGfZif96Z5gIvp7NLQ) | [YungKapa](https://open.spotify.com/artist/23iVXbj5uK4e3MtRQLNPdG), [Corteo](https://open.spotify.com/artist/7vHwSdqnwKnxJiMHFr0Edd) | [ME VS ALL](https://open.spotify.com/album/3OpiJ2ASmjeb9tlfFpYU6r) | 2:32 |
 | 59 | [ELA KOUNISOU](https://open.spotify.com/track/5aXTRqcrIJSWTSG3otdTGL) | [Mc Daddy](https://open.spotify.com/artist/3wuLkQuhEoK7byB0cfCCWT), [SAD](https://open.spotify.com/artist/7DJB5te59md0kjAwUTzXWY) | [ELA KOUNISOU](https://open.spotify.com/album/2SGxlhq8BKN7sx11dDTVLy) | 2:20 |
 
-Snapshot ID: `AAAAADGzZakMbzuBKYo/GOk+7y4T/BLy`
+Snapshot ID: `AAAAAKeOg5VHtwtUyioiMEJbVk1TemQ/`

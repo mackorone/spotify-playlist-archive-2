@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 
 > New music from Hael Husaini, Justice, Djo, Marsha Milan, JIHYO, and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,439 likes - 81 songs - 4 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 76,435 likes - 81 songs - 4 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -90,4 +90,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 | 80 | [Can't Stop](https://open.spotify.com/track/4cdEsOGZmJEeXPHMbMbux5) | [Malachiii](https://open.spotify.com/artist/37lTKHi901VnwngQ7C8noT) | [Can't Stop](https://open.spotify.com/album/4VfOW8DL66Kzsl0dAnHl1h) | 3:05 |
 | 81 | [Luv in the Dark](https://open.spotify.com/track/4HuKzAkGSxWurtbN9abgkp) | [CHYL](https://open.spotify.com/artist/15HOfHbNWedCAcJ3Cm1mbc), [KAYA!](https://open.spotify.com/artist/4HuCkhcxK4l0G1xwQMAyNY) | [Luv in the Dark](https://open.spotify.com/album/58OpuVCbnbxPTRMBlNxPSc) | 3:13 |
 
-Snapshot ID: `AAAAAOq8RJpqYoQzqMZ3FqksdkjTxm3z`
+Snapshot ID: `AAAAACNov3Kg4Y8MuNlaWgczzFl1bhzO`

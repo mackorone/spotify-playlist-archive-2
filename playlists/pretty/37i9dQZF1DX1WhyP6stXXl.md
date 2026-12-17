@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1WhyP6stXXl.md) - [plain]
 
 > Neues aus der Welt des Pop\. Cover: Leony
 
-[Spotify](https://open.spotify.com/user/spotify) - 509,903 likes - 92 songs - 4 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 509,883 likes - 92 songs - 4 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -101,4 +101,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1WhyP6stXXl.md) - [plain]
 | 91 | [Prayer Song](https://open.spotify.com/track/3u55gckgeQmGKjWnQCXq8G) | [Cosma Joy](https://open.spotify.com/artist/2AqDA65BH1X8DI4LsFqiEJ) | [Prayer Song](https://open.spotify.com/album/6XbUpYa8HANaMD2kVIjaUH) | 4:46 |
 | 92 | [Wanna Be](https://open.spotify.com/track/0QXW5R5o9IVsR91HvJVYHu) | [Kita Alexander](https://open.spotify.com/artist/3CGuwWgoCYSO5Z72H5G2Ec) | [Wanna Be](https://open.spotify.com/album/6KETPhgINM2c4mItQnl9Do) | 3:19 |
 
-Snapshot ID: `AAAAAInTxorWE2rN3nQ0nKPQcFN8wjTu`
+Snapshot ID: `AAAAAJay4UTkjtJYNle6CiUxuWXYNdME`

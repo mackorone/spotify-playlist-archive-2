@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ec78YGWIGS.md) - [plain]
 
 > Lo nuevo y lo más escuchado del pop\. Foto: Ian Lucas
 
-[Spotify](https://open.spotify.com/user/spotify) - 576,658 likes - 100 songs - 4 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 576,643 likes - 100 songs - 4 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ec78YGWIGS.md) - [plain]
 | 99 | [Pienso En Volver](https://open.spotify.com/track/48jRFjGtdhSWB2lQF2IdL0) | [Rea](https://open.spotify.com/artist/4wqtcstGUhcvKrPewu30K5) | [Pienso En Volver](https://open.spotify.com/album/3XUq0nYuAJ7DycmsEhBF2c) | 4:18 |
 | 100 | [ombligoO](https://open.spotify.com/track/3QNz70P7ZDov7fwvsSKQxy) | [BALTA](https://open.spotify.com/artist/0fK15xltvfnzQHY9dde4qZ) | [liviano](https://open.spotify.com/album/06Bt1DKpBIQhi04U3YN2Qz) | 2:38 |
 
-Snapshot ID: `AAAAABmQldXwuVb12hCtavXosDXTz794`
+Snapshot ID: `AAAAAOdyofYsicfAKvwhWtg3wFcNJSQJ`

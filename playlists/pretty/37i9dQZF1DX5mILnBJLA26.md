@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5mILnBJLA26.md) - [plain]
 
 > The biggest Amapiano singles making waves right now\.  Cover: Mas Musiq, Scotts Maphuma
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,309,269 likes - 64 songs - 6 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,309,639 likes - 64 songs - 6 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -73,4 +73,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5mILnBJLA26.md) - [plain]
 | 63 | [Shela](https://open.spotify.com/track/3UpOAGqJltveyi8DQYr0WI) | [Sam Deep](https://open.spotify.com/artist/46R9PUVbIOMjSUtMsQZbQq), [Nia Pearl](https://open.spotify.com/artist/7kIugQ8wJXbh4k72hgMuyK), [Boohle](https://open.spotify.com/artist/6fHE8xZBCxzwer9DIbOmv4), [Mano](https://open.spotify.com/artist/3NzhVoa20crNtp1p4zE8um) | [Who I Am](https://open.spotify.com/album/0aCFxXlFzAm9dLtx5IFuYE) | 6:19 |
 | 64 | [Bang'bonile \(feat\. Djy Vino, Mbuzi & Seun1401\)](https://open.spotify.com/track/5M1kWifN6OsUf26l41jx35) | [Xduppy](https://open.spotify.com/artist/5QsdUm4JfKqNnFEplkhV1i), [Mphoet](https://open.spotify.com/artist/3B5JI7zbJHROUCXrwjhcXo), [Thatohatsi](https://open.spotify.com/artist/1g6DVpTS6w8meqwY8QGy1L), [DJ Maphorisa](https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi), [Djy Vino](https://open.spotify.com/artist/7nZl3bYXhqwAHY8WWMMEZ8), [Mbuzi](https://open.spotify.com/artist/4aQ6nptJSxRGD7fEeKEH6s), [Seun1401](https://open.spotify.com/artist/0CPfPl6Fy7ueqMoxjZjmYb) | [Bang'bonile \(feat\. Djy Vino, Mbuzi & Seun1401\)](https://open.spotify.com/album/1jonCAw26DqFT1Kj8cnBSw) | 7:08 |
 
-Snapshot ID: `AAAAAN95XCStwUXzxJCck0sRzrIOtsbi`
+Snapshot ID: `AAAAABQMlTqiKB5tX3TF90RiPT3uRGvx`

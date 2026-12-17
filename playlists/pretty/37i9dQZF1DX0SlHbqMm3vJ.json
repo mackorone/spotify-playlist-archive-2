@@ -1,12 +1,12 @@
 {
   "description": "Sweet afro melodies. Cover: Boj",
-  "num_followers": 268973,
+  "num_followers": 268980,
   "original_name": "Ginja",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAM+fxOkbasDVn3C0CC5Exj/X7dp3",
+  "snapshot_id": "AAAAAB9+jfNoQcR7yfBCNUmB50GELMnT",
   "tracks": [
     {
       "added_at": "2026-12-11 00:01:39",
@@ -479,26 +479,6 @@
     {
       "added_at": "2026-12-11 00:01:39",
       "album": {
-        "name": "Juice & Liquor",
-        "url": "https://open.spotify.com/album/5MlDvYvYASREJcq5nJN0OZ"
-      },
-      "artists": [
-        {
-          "name": "Magixx",
-          "url": "https://open.spotify.com/artist/0rskhjcLm5BxjwZDRs4142"
-        },
-        {
-          "name": "FOLA",
-          "url": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
-        }
-      ],
-      "duration_ms": 177087,
-      "name": "Juice & Liquor",
-      "url": "https://open.spotify.com/track/4isHpjM4xVhRI74vGjUm4R"
-    },
-    {
-      "added_at": "2026-12-11 00:01:39",
-      "album": {
         "name": "Whiskey",
         "url": "https://open.spotify.com/album/2BnIG9ZtR8aB4kbPZAITOk"
       },
@@ -515,6 +495,26 @@
       "duration_ms": 173155,
       "name": "Whiskey",
       "url": "https://open.spotify.com/track/02738G92Zhe8W7iCVxyVgY"
+    },
+    {
+      "added_at": "2026-12-11 00:01:39",
+      "album": {
+        "name": "Juice & Liquor",
+        "url": "https://open.spotify.com/album/5MlDvYvYASREJcq5nJN0OZ"
+      },
+      "artists": [
+        {
+          "name": "Magixx",
+          "url": "https://open.spotify.com/artist/0rskhjcLm5BxjwZDRs4142"
+        },
+        {
+          "name": "FOLA",
+          "url": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
+        }
+      ],
+      "duration_ms": 177087,
+      "name": "Juice & Liquor",
+      "url": "https://open.spotify.com/track/4isHpjM4xVhRI74vGjUm4R"
     },
     {
       "added_at": "2026-12-11 00:01:39",
@@ -707,26 +707,6 @@
     {
       "added_at": "2026-12-11 00:01:39",
       "album": {
-        "name": "Ferawa",
-        "url": "https://open.spotify.com/album/1a53BwC3qZc8pVO2eb67tr"
-      },
-      "artists": [
-        {
-          "name": "Magixx",
-          "url": "https://open.spotify.com/artist/0rskhjcLm5BxjwZDRs4142"
-        },
-        {
-          "name": "Shoday",
-          "url": "https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW"
-        }
-      ],
-      "duration_ms": 149245,
-      "name": "Ferawa",
-      "url": "https://open.spotify.com/track/0N1DsTvTxWE6fjN1kjIOgh"
-    },
-    {
-      "added_at": "2026-12-11 00:01:39",
-      "album": {
         "name": "Lavida Boy",
         "url": "https://open.spotify.com/album/0dNVbO6bgRlqs1d6jDZ7wy"
       },
@@ -743,6 +723,26 @@
       "duration_ms": 155999,
       "name": "Santorini",
       "url": "https://open.spotify.com/track/4ppNFofJCDaq7rpRDmyAiW"
+    },
+    {
+      "added_at": "2026-12-11 00:01:39",
+      "album": {
+        "name": "Ferawa",
+        "url": "https://open.spotify.com/album/1a53BwC3qZc8pVO2eb67tr"
+      },
+      "artists": [
+        {
+          "name": "Magixx",
+          "url": "https://open.spotify.com/artist/0rskhjcLm5BxjwZDRs4142"
+        },
+        {
+          "name": "Shoday",
+          "url": "https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW"
+        }
+      ],
+      "duration_ms": 149245,
+      "name": "Ferawa",
+      "url": "https://open.spotify.com/track/0N1DsTvTxWE6fjN1kjIOgh"
     },
     {
       "added_at": "2026-12-11 00:01:39",
@@ -1039,6 +1039,22 @@
     {
       "added_at": "2026-12-11 00:01:39",
       "album": {
+        "name": "Love is a Verb",
+        "url": "https://open.spotify.com/album/0cxwmw5x7po2wWrluZO6jn"
+      },
+      "artists": [
+        {
+          "name": "Dai Verse",
+          "url": "https://open.spotify.com/artist/2G0yYOdnPrffB2Mre1XCMv"
+        }
+      ],
+      "duration_ms": 158400,
+      "name": "Are You Okay",
+      "url": "https://open.spotify.com/track/6mAAOe2kEzYeSGJXYxhEXF"
+    },
+    {
+      "added_at": "2026-12-11 00:01:39",
+      "album": {
         "name": "ZUKO!",
         "url": "https://open.spotify.com/album/7ALh95O2ioQV7a3sW4L2CG"
       },
@@ -1083,22 +1099,6 @@
       "duration_ms": 146592,
       "name": "Never",
       "url": "https://open.spotify.com/track/1EsdgUoBXIp72WvMSd3F9g"
-    },
-    {
-      "added_at": "2026-12-11 00:01:39",
-      "album": {
-        "name": "Love is a Verb",
-        "url": "https://open.spotify.com/album/0cxwmw5x7po2wWrluZO6jn"
-      },
-      "artists": [
-        {
-          "name": "Dai Verse",
-          "url": "https://open.spotify.com/artist/2G0yYOdnPrffB2Mre1XCMv"
-        }
-      ],
-      "duration_ms": 158400,
-      "name": "Are You Okay",
-      "url": "https://open.spotify.com/track/6mAAOe2kEzYeSGJXYxhEXF"
     },
     {
       "added_at": "2026-12-11 00:01:39",
@@ -1215,22 +1215,6 @@
     {
       "added_at": "2026-12-11 00:01:39",
       "album": {
-        "name": "Solace",
-        "url": "https://open.spotify.com/album/7Lcd2dZBnj167BUMKRSmqA"
-      },
-      "artists": [
-        {
-          "name": "Kunmie",
-          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
-        }
-      ],
-      "duration_ms": 196202,
-      "name": "Solace",
-      "url": "https://open.spotify.com/track/0hWicbDqfQpuw9ncKV8OWx"
-    },
-    {
-      "added_at": "2026-12-11 00:01:39",
-      "album": {
         "name": "LOTHARIO",
         "url": "https://open.spotify.com/album/12uwo37wj6jfulOyeEBoC1"
       },
@@ -1243,6 +1227,22 @@
       "duration_ms": 156666,
       "name": "Too Many",
       "url": "https://open.spotify.com/track/4K2gYCSzMVgGxr34K224V9"
+    },
+    {
+      "added_at": "2026-12-11 00:01:39",
+      "album": {
+        "name": "Solace",
+        "url": "https://open.spotify.com/album/7Lcd2dZBnj167BUMKRSmqA"
+      },
+      "artists": [
+        {
+          "name": "Kunmie",
+          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
+        }
+      ],
+      "duration_ms": 196202,
+      "name": "Solace",
+      "url": "https://open.spotify.com/track/0hWicbDqfQpuw9ncKV8OWx"
     },
     {
       "added_at": "2026-12-11 00:01:39",
@@ -1303,26 +1303,6 @@
     {
       "added_at": "2026-12-11 00:01:39",
       "album": {
-        "name": "Solace II",
-        "url": "https://open.spotify.com/album/0csdTMdBLQseo4FFt1nRXa"
-      },
-      "artists": [
-        {
-          "name": "Kunmie",
-          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
-        },
-        {
-          "name": "Joeboy",
-          "url": "https://open.spotify.com/artist/1XavfPKBpNjkOfxHINlMHF"
-        }
-      ],
-      "duration_ms": 154105,
-      "name": "Solace II",
-      "url": "https://open.spotify.com/track/6qLshHZOHqWyAVRmSj4qip"
-    },
-    {
-      "added_at": "2026-12-11 00:01:39",
-      "album": {
         "name": "Mental",
         "url": "https://open.spotify.com/album/6YegIK1W0lqgbkOqHE9utS"
       },
@@ -1339,6 +1319,26 @@
       "duration_ms": 166779,
       "name": "Mental",
       "url": "https://open.spotify.com/track/5sIWq3JhwTXFEmggYLnbHH"
+    },
+    {
+      "added_at": "2026-12-11 00:01:39",
+      "album": {
+        "name": "Solace II",
+        "url": "https://open.spotify.com/album/0csdTMdBLQseo4FFt1nRXa"
+      },
+      "artists": [
+        {
+          "name": "Kunmie",
+          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
+        },
+        {
+          "name": "Joeboy",
+          "url": "https://open.spotify.com/artist/1XavfPKBpNjkOfxHINlMHF"
+        }
+      ],
+      "duration_ms": 154105,
+      "name": "Solace II",
+      "url": "https://open.spotify.com/track/6qLshHZOHqWyAVRmSj4qip"
     },
     {
       "added_at": "2026-12-11 00:01:39",

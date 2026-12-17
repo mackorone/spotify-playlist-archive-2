@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnyndhASBe.md) - [plain]
 
 > Największe rapowe kawałki w tej chwili\. Cover: Young Multi
 
-[Spotify](https://open.spotify.com/user/spotify) - 572,296 likes - 50 songs - 2 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 572,263 likes - 50 songs - 2 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnyndhASBe.md) - [plain]
 | 49 | [Z Pazurem](https://open.spotify.com/track/6vvbnQmllp5HvOwi6rAFs1) | [Oliwka Brazil](https://open.spotify.com/artist/7HhC70MoKQYjd2lnF5Znhs), [Lolisia](https://open.spotify.com/artist/3btR1txqF8bSJzAPcSISpO), [CUZCO$](https://open.spotify.com/artist/5YX5w3ApI8if9LJHhh8tei) | [Słodka Patuska](https://open.spotify.com/album/5hzPzdqlkAbYI2nhwntmji) | 2:15 |
 | 50 | [Dom](https://open.spotify.com/track/3Lxr86TMVB6os3baoF8cmL) | [wane](https://open.spotify.com/artist/3KL9m4NwBRDjBEcybcgfyh) | [BLUEPRINT](https://open.spotify.com/album/3yicFMcjxT9VPawzGoDKhG) | 2:26 |
 
-Snapshot ID: `AAAAAOmLQWl3LzSw6IwRnyw5QryBqqex`
+Snapshot ID: `AAAAAPzkwIItnIS7T+2rUN9DXv+cZAyO`

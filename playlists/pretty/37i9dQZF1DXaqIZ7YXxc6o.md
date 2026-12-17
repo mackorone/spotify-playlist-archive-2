@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaqIZ7YXxc6o.md) - [plain]
 
 > Your weekly dose of new dance\. Cover: X CLUB., KETTAMA
 
-[Spotify](https://open.spotify.com/user/spotify) - 148,825 likes - 100 songs - 5 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 148,822 likes - 100 songs - 5 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaqIZ7YXxc6o.md) - [plain]
 | 99 | [House Music](https://open.spotify.com/track/0pWg08rBtNbmc9CSoChvZW) | [Airwolf Paradise](https://open.spotify.com/artist/0c3I7EPZUCCG7khbUwQDjl) | [House Music](https://open.spotify.com/album/0VSLNpCN8iX5myRJ200Fh0) | 3:07 |
 | 100 | [Tell Your Friends You Love Them](https://open.spotify.com/track/4yYjB1TE1zkGZQnHqp49aQ) | [Soul Wun](https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp) | [Kaleidoscope](https://open.spotify.com/album/2a4KB3BrGlfUXNmOQbHPpM) | 2:13 |
 
-Snapshot ID: `AAAAAEKAe8BNpJPdne1USW5V71RL/gkc`
+Snapshot ID: `AAAAAO+P4wnTdEGn6tonUg4cEY6yw6g/`

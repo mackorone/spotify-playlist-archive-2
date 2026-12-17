@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa9bqOzK42BZ.md) - [plain]
 
 > The best of Swahili gospel music\. Cover: Moses Luka
 
-[Spotify](https://open.spotify.com/user/spotify) - 68,016 likes - 104 songs - 11 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 68,054 likes - 104 songs - 11 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -113,4 +113,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa9bqOzK42BZ.md) - [plain]
 | 103 | [Hatatuacha](https://open.spotify.com/track/2qnxh0XE78UG0Ai5uBFOQ0) | [Ambwene Mwasongwe](https://open.spotify.com/artist/3VWdz8uTAUxMqnGDeKWqYH) | [Hatatuacha](https://open.spotify.com/album/3y6PLi1J0mxU51alR8DkLj) | 9:15 |
 | 104 | [Jionyeshe](https://open.spotify.com/track/3m9wyUG1ck3CeUbO1cLK4N) | [Eve Nyasha Ngoloma](https://open.spotify.com/artist/3SQ5WVOVJxLhEWztbS3Ba5) | [Jionyeshe](https://open.spotify.com/album/0ZxXIUqgm7A5CSyE6vhygQ) | 9:56 |
 
-Snapshot ID: `AAAAAOT9j/VU9nYvBch6xaa/1W4Jp09C`
+Snapshot ID: `AAAAAF2AomxJch19QPAWjzEsxrEF8wJe`

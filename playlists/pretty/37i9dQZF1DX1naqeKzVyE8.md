@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1naqeKzVyE8.md) - [plain]
 
 > Slow burns, big feelings, and irresistible tension.
 
-[Spotify](https://open.spotify.com/user/spotify) - 381 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 380 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAAB8zjrRv79duVMbGnYisZ8RJMvRs`
+Snapshot ID: `AAAAAMwcKir5WDh0NY0eREpKj04sWceT`

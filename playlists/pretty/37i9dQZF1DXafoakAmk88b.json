@@ -1,12 +1,12 @@
 {
   "description": "New indie from black artists driving the current. Cover: Love Spells",
-  "num_followers": 58388,
+  "num_followers": 58389,
   "original_name": "Indie Frequency",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHUYMg0whm1LtZe989khGiW4MAre",
+  "snapshot_id": "AAAAAJ7r6xam8pzfrRfbkzuWoOnzFq23",
   "tracks": [
     {
       "added_at": "2026-11-23 22:34:53",
@@ -283,6 +283,22 @@
     {
       "added_at": "2026-11-23 22:34:53",
       "album": {
+        "name": "Lifetime",
+        "url": "https://open.spotify.com/album/5FheaW3Id8fdXnezRcgQ6Z"
+      },
+      "artists": [
+        {
+          "name": "Erika de Casier",
+          "url": "https://open.spotify.com/artist/1nIJEqPyIj5qutlgWNmQB0"
+        }
+      ],
+      "duration_ms": 147413,
+      "name": "Delusional",
+      "url": "https://open.spotify.com/track/6M5Y8sn5cXePK58bH1WKon"
+    },
+    {
+      "added_at": "2026-11-23 22:34:53",
+      "album": {
         "name": "Honey Is My New Favorite",
         "url": "https://open.spotify.com/album/5mApXQQlSq9naYH7mpfPWl"
       },
@@ -299,22 +315,6 @@
       "duration_ms": 143551,
       "name": "Honey Is My New Favorite",
       "url": "https://open.spotify.com/track/1BVMfHWOgYZHRdlVptsa2i"
-    },
-    {
-      "added_at": "2026-11-23 22:34:53",
-      "album": {
-        "name": "Lifetime",
-        "url": "https://open.spotify.com/album/5FheaW3Id8fdXnezRcgQ6Z"
-      },
-      "artists": [
-        {
-          "name": "Erika de Casier",
-          "url": "https://open.spotify.com/artist/1nIJEqPyIj5qutlgWNmQB0"
-        }
-      ],
-      "duration_ms": 147413,
-      "name": "Delusional",
-      "url": "https://open.spotify.com/track/6M5Y8sn5cXePK58bH1WKon"
     },
     {
       "added_at": "2026-11-23 22:34:53",
@@ -545,22 +545,6 @@
       "url": "https://open.spotify.com/track/02UI5paChJe2PHsi0nikly"
     },
     {
-      "added_at": "2026-11-23 22:34:53",
-      "album": {
-        "name": "wotless",
-        "url": "https://open.spotify.com/album/4IDXbFID1H7ol56BdzbUqI"
-      },
-      "artists": [
-        {
-          "name": "Dean Blunt",
-          "url": "https://open.spotify.com/artist/5CFSYjc0PAiQvndFjafabk"
-        }
-      ],
-      "duration_ms": 88046,
-      "name": "wotless",
-      "url": "https://open.spotify.com/track/49wa3CofaXUTuhaNGkoYQf"
-    },
-    {
       "added_at": "2026-11-25 03:30:42",
       "album": {
         "name": "Way Out",
@@ -575,6 +559,22 @@
       "duration_ms": 200827,
       "name": "Way Out",
       "url": "https://open.spotify.com/track/58m8vkNvKucm1ec0l5EJyc"
+    },
+    {
+      "added_at": "2026-11-23 22:34:53",
+      "album": {
+        "name": "wotless",
+        "url": "https://open.spotify.com/album/4IDXbFID1H7ol56BdzbUqI"
+      },
+      "artists": [
+        {
+          "name": "Dean Blunt",
+          "url": "https://open.spotify.com/artist/5CFSYjc0PAiQvndFjafabk"
+        }
+      ],
+      "duration_ms": 88046,
+      "name": "wotless",
+      "url": "https://open.spotify.com/track/49wa3CofaXUTuhaNGkoYQf"
     },
     {
       "added_at": "2026-11-23 22:34:53",
@@ -703,22 +703,6 @@
     {
       "added_at": "2026-11-23 22:34:53",
       "album": {
-        "name": "Fantasy",
-        "url": "https://open.spotify.com/album/1KofBMfkgQDP3GNfE7E6H8"
-      },
-      "artists": [
-        {
-          "name": "dexter in the newsagent",
-          "url": "https://open.spotify.com/artist/3bAdh9KH0kxlwrfz7Uh5Aa"
-        }
-      ],
-      "duration_ms": 122916,
-      "name": "Fantasy",
-      "url": "https://open.spotify.com/track/2HhoZOgFf80u5wqErSXBil"
-    },
-    {
-      "added_at": "2026-11-23 22:34:53",
-      "album": {
         "name": "Sweetie",
         "url": "https://open.spotify.com/album/0vDhIEFfkP8uURlzIdBi36"
       },
@@ -731,6 +715,22 @@
       "duration_ms": 244049,
       "name": "Sweetie",
       "url": "https://open.spotify.com/track/5rffvBl5fCAGCW6hdTZ3q9"
+    },
+    {
+      "added_at": "2026-11-23 22:34:53",
+      "album": {
+        "name": "Fantasy",
+        "url": "https://open.spotify.com/album/1KofBMfkgQDP3GNfE7E6H8"
+      },
+      "artists": [
+        {
+          "name": "dexter in the newsagent",
+          "url": "https://open.spotify.com/artist/3bAdh9KH0kxlwrfz7Uh5Aa"
+        }
+      ],
+      "duration_ms": 122916,
+      "name": "Fantasy",
+      "url": "https://open.spotify.com/track/2HhoZOgFf80u5wqErSXBil"
     },
     {
       "added_at": "2026-11-23 22:34:53",
@@ -751,22 +751,18 @@
     {
       "added_at": "2026-11-23 22:34:53",
       "album": {
-        "name": "January Sweetheart",
-        "url": "https://open.spotify.com/album/2DmxoaPuKOTZwQJvZWTYKP"
+        "name": "Real Romantic",
+        "url": "https://open.spotify.com/album/4b0HlCAovUS1y9xqZlI1wm"
       },
       "artists": [
         {
-          "name": "Samba Jean-Baptiste",
-          "url": "https://open.spotify.com/artist/7nfBxjb99prCqaT3wk87u5"
-        },
-        {
-          "name": "Rockie Rode",
-          "url": "https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE"
+          "name": "Zsela",
+          "url": "https://open.spotify.com/artist/7IYuY1VszmoEUu4o3tNgC6"
         }
       ],
-      "duration_ms": 117567,
-      "name": "January Sweetheart",
-      "url": "https://open.spotify.com/track/0CJ1MCIRQQ4j23VX6fp4KB"
+      "duration_ms": 205351,
+      "name": "Real Romantic",
+      "url": "https://open.spotify.com/track/1AGPMjKvvfkCl7Ins9088G"
     },
     {
       "added_at": "2026-11-23 22:34:53",
@@ -791,18 +787,22 @@
     {
       "added_at": "2026-11-23 22:34:53",
       "album": {
-        "name": "Real Romantic",
-        "url": "https://open.spotify.com/album/4b0HlCAovUS1y9xqZlI1wm"
+        "name": "January Sweetheart",
+        "url": "https://open.spotify.com/album/2DmxoaPuKOTZwQJvZWTYKP"
       },
       "artists": [
         {
-          "name": "Zsela",
-          "url": "https://open.spotify.com/artist/7IYuY1VszmoEUu4o3tNgC6"
+          "name": "Samba Jean-Baptiste",
+          "url": "https://open.spotify.com/artist/7nfBxjb99prCqaT3wk87u5"
+        },
+        {
+          "name": "Rockie Rode",
+          "url": "https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE"
         }
       ],
-      "duration_ms": 205351,
-      "name": "Real Romantic",
-      "url": "https://open.spotify.com/track/1AGPMjKvvfkCl7Ins9088G"
+      "duration_ms": 117567,
+      "name": "January Sweetheart",
+      "url": "https://open.spotify.com/track/0CJ1MCIRQQ4j23VX6fp4KB"
     },
     {
       "added_at": "2026-11-23 22:34:53",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 
 > Endelig fredag og ny musikk fra bl.a\. Post Malone, Djo og mange flere 🔎
 
-[Spotify](https://open.spotify.com/user/spotify) - 204,714 likes - 54 songs - 2 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 204,705 likes - 54 songs - 2 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -63,4 +63,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 | 53 | [Surreal](https://open.spotify.com/track/15BFwNsXfRmJyLMdzMiZlu) | [Jasper Tygner](https://open.spotify.com/artist/2D7akgJBXcsp8Y2FKdPJCh), [Megra](https://open.spotify.com/artist/75JMPNQ1B2A6WZydvs06Ok) | [Surreal](https://open.spotify.com/album/7xvpFo5XEShjQQsZGdav2o) | 3:34 |
 | 54 | [prettiest girl in the morgue](https://open.spotify.com/track/0Fgqd8hJAOnoz1QDEAFGjZ) | [Ariana Celaeno](https://open.spotify.com/artist/3Igpr26HgdrjS1nf4ePyPX) | [prettiest girl in the morgue](https://open.spotify.com/album/6THTs33ubXsKUlRdNKMaAH) | 3:05 |
 
-Snapshot ID: `AAAAAEgJFY2gd6Gp0sbSIAqG2QKyLTp0`
+Snapshot ID: `AAAAAKoT+aQtv/BQnL3MhXhNjClADgtm`

@@ -1,12 +1,12 @@
 {
   "description": "This is Singeli. High energy dance music echoing throughout the streets of Tanzania. Cover: Dayoo",
-  "num_followers": 13538,
+  "num_followers": 13548,
   "original_name": "Singeli Sounds",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA/Xsyag1R4aYI2/VQKmzepkEEyR",
+  "snapshot_id": "AAAAAJJOsCN9cSwDzgaIqGwRlTaChFE/",
   "tracks": [
     {
       "added_at": "2026-12-11 14:44:12",
@@ -503,26 +503,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Nakuja (Remix)",
-        "url": "https://open.spotify.com/album/1nmpGHgVggvQHiDt0Ub338"
-      },
-      "artists": [
-        {
-          "name": "Balaa MC",
-          "url": "https://open.spotify.com/artist/4LKJiY9cqptOjiMqwc5gnR"
-        },
-        {
-          "name": "Marioo",
-          "url": "https://open.spotify.com/artist/4ZTqTkO2kj1doQrbqQ5KEe"
-        }
-      ],
-      "duration_ms": 245202,
-      "name": "Nakuja - Remix",
-      "url": "https://open.spotify.com/track/6F6GGekktwwJbjDZwkncCX"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "Staki Mazoea",
         "url": "https://open.spotify.com/album/2CaJyxnM3Ar6i0lMiu8eV7"
       },
@@ -547,6 +527,26 @@
       "duration_ms": 276642,
       "name": "Staki Mazoea",
       "url": "https://open.spotify.com/track/51nUxYujKieQPIfSWmIQR7"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Nakuja (Remix)",
+        "url": "https://open.spotify.com/album/1nmpGHgVggvQHiDt0Ub338"
+      },
+      "artists": [
+        {
+          "name": "Balaa MC",
+          "url": "https://open.spotify.com/artist/4LKJiY9cqptOjiMqwc5gnR"
+        },
+        {
+          "name": "Marioo",
+          "url": "https://open.spotify.com/artist/4ZTqTkO2kj1doQrbqQ5KEe"
+        }
+      ],
+      "duration_ms": 245202,
+      "name": "Nakuja - Remix",
+      "url": "https://open.spotify.com/track/6F6GGekktwwJbjDZwkncCX"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -579,26 +579,6 @@
       "duration_ms": 333975,
       "name": "Ujaulamba",
       "url": "https://open.spotify.com/track/3f5aCVf3w5c6jV0zf6yQnd"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Wewe Hapo",
-        "url": "https://open.spotify.com/album/5DUQwTD3jaPFr02UKR2Ejl"
-      },
-      "artists": [
-        {
-          "name": "Msomali",
-          "url": "https://open.spotify.com/artist/7xEje04IIu5vqqhKLVufFc"
-        },
-        {
-          "name": "Mr Blue",
-          "url": "https://open.spotify.com/artist/68II63kR4auffzAj6s4Mrf"
-        }
-      ],
-      "duration_ms": 148036,
-      "name": "Wewe Hapo",
-      "url": "https://open.spotify.com/track/4lYawUXlGMUMRB75BiuXGf"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -651,6 +631,26 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
+        "name": "Wewe Hapo",
+        "url": "https://open.spotify.com/album/5DUQwTD3jaPFr02UKR2Ejl"
+      },
+      "artists": [
+        {
+          "name": "Msomali",
+          "url": "https://open.spotify.com/artist/7xEje04IIu5vqqhKLVufFc"
+        },
+        {
+          "name": "Mr Blue",
+          "url": "https://open.spotify.com/artist/68II63kR4auffzAj6s4Mrf"
+        }
+      ],
+      "duration_ms": 148036,
+      "name": "Wewe Hapo",
+      "url": "https://open.spotify.com/track/4lYawUXlGMUMRB75BiuXGf"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
         "name": "Toilet",
         "url": "https://open.spotify.com/album/1bMBU9RVQysL6RTFhJCtTD"
       },
@@ -699,22 +699,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Coming Home",
-        "url": "https://open.spotify.com/album/7KtzhZ7FpvKvRFKsGvdMqd"
-      },
-      "artists": [
-        {
-          "name": "Harmonize",
-          "url": "https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL"
-        }
-      ],
-      "duration_ms": 200921,
-      "name": "Coming Home",
-      "url": "https://open.spotify.com/track/4GxTG4Wsks4RWend6X1MJ4"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "Tisheti Yangu",
         "url": "https://open.spotify.com/album/6sZB5jceGSqVR78JEoRiBy"
       },
@@ -727,6 +711,22 @@
       "duration_ms": 220807,
       "name": "Tisheti Yangu",
       "url": "https://open.spotify.com/track/1WaC2LufvvoGNDCZ75Ozej"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Coming Home",
+        "url": "https://open.spotify.com/album/7KtzhZ7FpvKvRFKsGvdMqd"
+      },
+      "artists": [
+        {
+          "name": "Harmonize",
+          "url": "https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL"
+        }
+      ],
+      "duration_ms": 200921,
+      "name": "Coming Home",
+      "url": "https://open.spotify.com/track/4GxTG4Wsks4RWend6X1MJ4"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -767,22 +767,6 @@
       "duration_ms": 227662,
       "name": "Jina",
       "url": "https://open.spotify.com/track/1J4zRKJxkMEa0iiPFX4ujG"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Hainaga Ushemeji",
-        "url": "https://open.spotify.com/album/6StWMcZ0mnlVtrNiHAf4X6"
-      },
-      "artists": [
-        {
-          "name": "Man Fongo",
-          "url": "https://open.spotify.com/artist/38ropMxF0HdRPvyMDxyJr4"
-        }
-      ],
-      "duration_ms": 296507,
-      "name": "Hainaga Ushemeji",
-      "url": "https://open.spotify.com/track/2OoeAMK3VrCOGEgXYGRhCv"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -835,6 +819,22 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
+        "name": "Hainaga Ushemeji",
+        "url": "https://open.spotify.com/album/6StWMcZ0mnlVtrNiHAf4X6"
+      },
+      "artists": [
+        {
+          "name": "Man Fongo",
+          "url": "https://open.spotify.com/artist/38ropMxF0HdRPvyMDxyJr4"
+        }
+      ],
+      "duration_ms": 296507,
+      "name": "Hainaga Ushemeji",
+      "url": "https://open.spotify.com/track/2OoeAMK3VrCOGEgXYGRhCv"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
         "name": "Alisema Ananipenda",
         "url": "https://open.spotify.com/album/6ZOhQ5ArzHgpHAmWNnp3NQ"
       },
@@ -875,26 +875,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Bado Sijasikia",
-        "url": "https://open.spotify.com/album/4cFvZCi3FmUhX82PuG6Ewy"
-      },
-      "artists": [
-        {
-          "name": "Misso Misondo",
-          "url": "https://open.spotify.com/artist/70Cfd1sDH9DJuiRSpRDT5p"
-        },
-        {
-          "name": "Phina",
-          "url": "https://open.spotify.com/artist/1gFTuZHiQgl5NAgqNEK2Rl"
-        }
-      ],
-      "duration_ms": 217969,
-      "name": "Bado Sijasikia",
-      "url": "https://open.spotify.com/track/0uNqRKYpZHyP6Fr86GUxnI"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "Shemeji Yako",
         "url": "https://open.spotify.com/album/6Sxcp9nwJnY6qvC2lJJSNs"
       },
@@ -915,18 +895,22 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Dua",
-        "url": "https://open.spotify.com/album/3zr0XmzcH06k2mejKtW2A7"
+        "name": "Bado Sijasikia",
+        "url": "https://open.spotify.com/album/4cFvZCi3FmUhX82PuG6Ewy"
       },
       "artists": [
         {
-          "name": "Dulla Makabila",
-          "url": "https://open.spotify.com/artist/1rVjPBFl9JlzgEO5P0RL8u"
+          "name": "Misso Misondo",
+          "url": "https://open.spotify.com/artist/70Cfd1sDH9DJuiRSpRDT5p"
+        },
+        {
+          "name": "Phina",
+          "url": "https://open.spotify.com/artist/1gFTuZHiQgl5NAgqNEK2Rl"
         }
       ],
-      "duration_ms": 282984,
-      "name": "Dua",
-      "url": "https://open.spotify.com/track/5CZXDKVNmd2NGJtrtuhnT1"
+      "duration_ms": 217969,
+      "name": "Bado Sijasikia",
+      "url": "https://open.spotify.com/track/0uNqRKYpZHyP6Fr86GUxnI"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -947,6 +931,22 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
+        "name": "Dua",
+        "url": "https://open.spotify.com/album/3zr0XmzcH06k2mejKtW2A7"
+      },
+      "artists": [
+        {
+          "name": "Dulla Makabila",
+          "url": "https://open.spotify.com/artist/1rVjPBFl9JlzgEO5P0RL8u"
+        }
+      ],
+      "duration_ms": 282984,
+      "name": "Dua",
+      "url": "https://open.spotify.com/track/5CZXDKVNmd2NGJtrtuhnT1"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
         "name": "HASSANI",
         "url": "https://open.spotify.com/album/0gJNgqvpEbrfybrkpQyBhW"
       },
@@ -959,22 +959,6 @@
       "duration_ms": 153740,
       "name": "HASSANI",
       "url": "https://open.spotify.com/track/6CQlALBnuYZ91sv1qgefak"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Makombolelo singeli version",
-        "url": "https://open.spotify.com/album/09SURbkZtHwTdhzZ2akoQb"
-      },
-      "artists": [
-        {
-          "name": "Mazegele Boy",
-          "url": "https://open.spotify.com/artist/3w8cMeLYZiZ0k2N7wqhGZJ"
-        }
-      ],
-      "duration_ms": 133746,
-      "name": "Makombolelo singeli version",
-      "url": "https://open.spotify.com/track/7mA3HuBQGoPo2CQNg3MRqs"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -995,6 +979,22 @@
       "duration_ms": 199847,
       "name": "Nampakia Mkongo",
       "url": "https://open.spotify.com/track/4JMUGR4012eENHnulffTeN"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Makombolelo singeli version",
+        "url": "https://open.spotify.com/album/09SURbkZtHwTdhzZ2akoQb"
+      },
+      "artists": [
+        {
+          "name": "Mazegele Boy",
+          "url": "https://open.spotify.com/artist/3w8cMeLYZiZ0k2N7wqhGZJ"
+        }
+      ],
+      "duration_ms": 133746,
+      "name": "Makombolelo singeli version",
+      "url": "https://open.spotify.com/track/7mA3HuBQGoPo2CQNg3MRqs"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1055,22 +1055,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Stress",
-        "url": "https://open.spotify.com/album/3ABUxuGydsu6SaXKSH21CD"
-      },
-      "artists": [
-        {
-          "name": "Balaa MC",
-          "url": "https://open.spotify.com/artist/099c0S0PPscGtwAOW5mwZL"
-        }
-      ],
-      "duration_ms": 252043,
-      "name": "Stress",
-      "url": "https://open.spotify.com/track/11ogL4EDviRvREmLPLZtIg"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "Twende",
         "url": "https://open.spotify.com/album/24H1AVBF6gLoAljBGn3LgU"
       },
@@ -1087,22 +1071,18 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "After All",
-        "url": "https://open.spotify.com/album/6skxQDk7Zs9qVRkQKPDNdf"
+        "name": "Stress",
+        "url": "https://open.spotify.com/album/3ABUxuGydsu6SaXKSH21CD"
       },
       "artists": [
         {
-          "name": "Yammi",
-          "url": "https://open.spotify.com/artist/6yV5HfoLnS2Yn7qKtS2fIK"
-        },
-        {
-          "name": "Mdogo sajent",
-          "url": "https://open.spotify.com/artist/4jQmhz8hvgsFNcX05dBooC"
+          "name": "Balaa MC",
+          "url": "https://open.spotify.com/artist/099c0S0PPscGtwAOW5mwZL"
         }
       ],
-      "duration_ms": 152112,
-      "name": "Sijafunzwa (feat. Mdogo Sajent)",
-      "url": "https://open.spotify.com/track/1mg5kAPAUafuzE44s9ejx5"
+      "duration_ms": 252043,
+      "name": "Stress",
+      "url": "https://open.spotify.com/track/11ogL4EDviRvREmLPLZtIg"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1123,6 +1103,26 @@
       "duration_ms": 308654,
       "name": "Kamaliza (feat. Sholo Mwamba)",
       "url": "https://open.spotify.com/track/34qqd0XRPpY9BcNbtocCRp"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "After All",
+        "url": "https://open.spotify.com/album/6skxQDk7Zs9qVRkQKPDNdf"
+      },
+      "artists": [
+        {
+          "name": "Yammi",
+          "url": "https://open.spotify.com/artist/6yV5HfoLnS2Yn7qKtS2fIK"
+        },
+        {
+          "name": "Mdogo sajent",
+          "url": "https://open.spotify.com/artist/4jQmhz8hvgsFNcX05dBooC"
+        }
+      ],
+      "duration_ms": 152112,
+      "name": "Sijafunzwa (feat. Mdogo Sajent)",
+      "url": "https://open.spotify.com/track/1mg5kAPAUafuzE44s9ejx5"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1183,26 +1183,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Kama Ujui Utajua",
-        "url": "https://open.spotify.com/album/6T0zppzQN9AM5zfAIYlkZs"
-      },
-      "artists": [
-        {
-          "name": "Platform",
-          "url": "https://open.spotify.com/artist/6b4FmhYEMo14E648KMF8Md"
-        },
-        {
-          "name": "Balaa MC",
-          "url": "https://open.spotify.com/artist/4LKJiY9cqptOjiMqwc5gnR"
-        }
-      ],
-      "duration_ms": 239046,
-      "name": "Kama Ujui Utajua",
-      "url": "https://open.spotify.com/track/6iKP8zbTqb5YqL3dp38qXY"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "Sina",
         "url": "https://open.spotify.com/album/4Mbf8XSzcpQCck4Qzu2Awu"
       },
@@ -1219,6 +1199,26 @@
       "duration_ms": 298358,
       "name": "Sina",
       "url": "https://open.spotify.com/track/3nuVeMmA0MqApgbpDDz58n"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Kama Ujui Utajua",
+        "url": "https://open.spotify.com/album/6T0zppzQN9AM5zfAIYlkZs"
+      },
+      "artists": [
+        {
+          "name": "Platform",
+          "url": "https://open.spotify.com/artist/6b4FmhYEMo14E648KMF8Md"
+        },
+        {
+          "name": "Balaa MC",
+          "url": "https://open.spotify.com/artist/4LKJiY9cqptOjiMqwc5gnR"
+        }
+      ],
+      "duration_ms": 239046,
+      "name": "Kama Ujui Utajua",
+      "url": "https://open.spotify.com/track/6iKP8zbTqb5YqL3dp38qXY"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1299,6 +1299,22 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
+        "name": "Kidebe",
+        "url": "https://open.spotify.com/album/00BTUj6BAwItvzUw2kkdlh"
+      },
+      "artists": [
+        {
+          "name": "Dogo Janja",
+          "url": "https://open.spotify.com/artist/4Pd6QUnR8VFVlv6adtfQNS"
+        }
+      ],
+      "duration_ms": 219408,
+      "name": "Kidebe",
+      "url": "https://open.spotify.com/track/1CdAMU6k42a5ZpcsnK46a7"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
         "name": "Natafuta Hela",
         "url": "https://open.spotify.com/album/1R7nqRuAyCeoox1AAo7zAp"
       },
@@ -1319,22 +1335,6 @@
       "duration_ms": 224545,
       "name": "Natafuta Hela",
       "url": "https://open.spotify.com/track/3kKrn6c9edbzPVXnReWadK"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Kidebe",
-        "url": "https://open.spotify.com/album/00BTUj6BAwItvzUw2kkdlh"
-      },
-      "artists": [
-        {
-          "name": "Dogo Janja",
-          "url": "https://open.spotify.com/artist/4Pd6QUnR8VFVlv6adtfQNS"
-        }
-      ],
-      "duration_ms": 219408,
-      "name": "Kidebe",
-      "url": "https://open.spotify.com/track/1CdAMU6k42a5ZpcsnK46a7"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1367,34 +1367,6 @@
       "duration_ms": 101009,
       "name": "BELIEVE",
       "url": "https://open.spotify.com/track/1uUsDhq9xqnpH97Hb6BmAi"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Rudi Tena",
-        "url": "https://open.spotify.com/album/5H4d2QdcvEgYhNHtLgb5Pa"
-      },
-      "artists": [
-        {
-          "name": "Ten Ballz",
-          "url": "https://open.spotify.com/artist/67iMSibGgkEzemZCjlUHOz"
-        },
-        {
-          "name": "Dogo Elisha",
-          "url": "https://open.spotify.com/artist/5CG6UhfNKkswvBkUwQ5P13"
-        },
-        {
-          "name": "Dj pacheko midundo",
-          "url": "https://open.spotify.com/artist/26SAE5mEh0Cs7DJgSQk2SU"
-        },
-        {
-          "name": "Banx",
-          "url": "https://open.spotify.com/artist/6xRbmn98Nt81lt1BmVpxTN"
-        }
-      ],
-      "duration_ms": 226208,
-      "name": "Rudi Tena",
-      "url": "https://open.spotify.com/track/1DPac0fiYlY493E9QCdwY1"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1435,22 +1407,30 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Cheusi Cheupe (feat. Meja Kunta)",
-        "url": "https://open.spotify.com/album/7AVAEgdwX6CcoqzWksPPeR"
+        "name": "Rudi Tena",
+        "url": "https://open.spotify.com/album/5H4d2QdcvEgYhNHtLgb5Pa"
       },
       "artists": [
         {
-          "name": "Ommy Dimpoz",
-          "url": "https://open.spotify.com/artist/3xf0XXmoiUgVVyZBYYjpt6"
+          "name": "Ten Ballz",
+          "url": "https://open.spotify.com/artist/67iMSibGgkEzemZCjlUHOz"
         },
         {
-          "name": "Meja Kunta",
-          "url": "https://open.spotify.com/artist/3yvoOWoxvT5Pq5OHc2Mjku"
+          "name": "Dogo Elisha",
+          "url": "https://open.spotify.com/artist/5CG6UhfNKkswvBkUwQ5P13"
+        },
+        {
+          "name": "Dj pacheko midundo",
+          "url": "https://open.spotify.com/artist/26SAE5mEh0Cs7DJgSQk2SU"
+        },
+        {
+          "name": "Banx",
+          "url": "https://open.spotify.com/artist/6xRbmn98Nt81lt1BmVpxTN"
         }
       ],
-      "duration_ms": 279000,
-      "name": "Cheusi Cheupe (feat. Meja Kunta)",
-      "url": "https://open.spotify.com/track/6tyNhUeTa66PcE5Mn7HjTu"
+      "duration_ms": 226208,
+      "name": "Rudi Tena",
+      "url": "https://open.spotify.com/track/1DPac0fiYlY493E9QCdwY1"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1467,6 +1447,26 @@
       "duration_ms": 198035,
       "name": "Dakika Mbili",
       "url": "https://open.spotify.com/track/6iO8u0nErVcarnZrPHoYji"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Cheusi Cheupe (feat. Meja Kunta)",
+        "url": "https://open.spotify.com/album/7AVAEgdwX6CcoqzWksPPeR"
+      },
+      "artists": [
+        {
+          "name": "Ommy Dimpoz",
+          "url": "https://open.spotify.com/artist/3xf0XXmoiUgVVyZBYYjpt6"
+        },
+        {
+          "name": "Meja Kunta",
+          "url": "https://open.spotify.com/artist/3yvoOWoxvT5Pq5OHc2Mjku"
+        }
+      ],
+      "duration_ms": 279000,
+      "name": "Cheusi Cheupe (feat. Meja Kunta)",
+      "url": "https://open.spotify.com/track/6tyNhUeTa66PcE5Mn7HjTu"
     }
   ],
   "unique_name": "Singeli Sounds",

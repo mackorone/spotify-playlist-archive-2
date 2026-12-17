@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVxStm5ni6tl.md) - [plain]
 
 > The best new music by independent artists and labels in Canada\. We'll be back in 2027\. Cover: nowhere else to be, Artwork: Isu Kim
 
-[Spotify](https://open.spotify.com/user/spotify) - 28,691 likes - 50 songs - 2 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 28,711 likes - 50 songs - 2 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVxStm5ni6tl.md) - [plain]
 | 49 | [FOR PEACE](https://open.spotify.com/track/1W4xvvG5AUk0HpWQorOkM1) | [$anteria](https://open.spotify.com/artist/30KpA4NugE4H0PLXjC8AU7) | [PENUMBRA](https://open.spotify.com/album/7GNXp0uaNzLmvKe3qI4OW3) | 2:07 |
 | 50 | [If You Were Mine \(Again\)](https://open.spotify.com/track/0Rf7gCqyhAvgCDpHz0Y0oE) | [SICKOFTHEINTERNET](https://open.spotify.com/artist/3bFHx7H43rnf5GzOWnqwdf) | [If You Were Mine \(Again\) \- 2 Pack](https://open.spotify.com/album/0NV4ULZ3vvkCGJ5ioQSUIT) | 2:42 |
 
-Snapshot ID: `AAAAAMyTMQTXP39+utwGa0tGDS1BUU2+`
+Snapshot ID: `AAAAABSfilVPfWEaiWq+iq+45Oc2X1eh`

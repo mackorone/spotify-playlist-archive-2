@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBH5YfEiy7g.md) - [plain]
 
 > Praise and Worship your way with the best South African Gospel music\.  Cover: Benjamin Dube
 
-[Spotify](https://open.spotify.com/user/spotify) - 81,576 likes - 100 songs - 11 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 81,602 likes - 100 songs - 11 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBH5YfEiy7g.md) - [plain]
 | 99 | [Umkhokheli](https://open.spotify.com/track/7xQLANRgLVasueYMsiXIQk) | [Ayanda Shange](https://open.spotify.com/artist/5hWWGQ8MLMy4yG0PeitZyJ) | [Ayanda Shange \(Live At Jaspa Studio\)](https://open.spotify.com/album/1oYjueEXQeFU3eH8oCgfYC) | 7:50 |
 | 100 | [Uzube Nami Moyongcwele](https://open.spotify.com/track/0K6QYs5rY29RORQwX2Boye) | [Inqola Yevangeli Gospel Choir](https://open.spotify.com/artist/0vgDCac0p7wWnXsgIzDBON) | [Uzube Nami Moyongcwele](https://open.spotify.com/album/3D5ZTJi5aSulC1crs3YVOp) | 5:00 |
 
-Snapshot ID: `AAAAALfhVSLVtdnXhFQBVsSdaJKnI6WT`
+Snapshot ID: `AAAAAL1YZN5rrPKkS0VLplAOg3lVBLtK`

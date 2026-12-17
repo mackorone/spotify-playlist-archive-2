@@ -1,12 +1,12 @@
 {
   "description": "Women at full volume! Cover: badm\u00f3mzjay",
-  "num_followers": 51831,
+  "num_followers": 51881,
   "original_name": "Best of EQUAL GSA 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJcVZCw59Puf4dbuG2819J+etxji",
+  "snapshot_id": "AAAAAL2cJPwsG3l5oaLX4ybb6fRSL5yD",
   "tracks": [
     {
       "added_at": "2026-12-02 12:17:21",
@@ -215,6 +215,22 @@
     {
       "added_at": "2026-12-02 12:17:21",
       "album": {
+        "name": "IM NACHGANG",
+        "url": "https://open.spotify.com/album/6KzrOM7IJgP5h6LkuGEtAw"
+      },
+      "artists": [
+        {
+          "name": "CARLI",
+          "url": "https://open.spotify.com/artist/669JFUZgZaJ9uuBT7cGpU6"
+        }
+      ],
+      "duration_ms": 153000,
+      "name": "IM NACHGANG",
+      "url": "https://open.spotify.com/track/2U565GQic8yI7a964Y2SD0"
+    },
+    {
+      "added_at": "2026-12-02 12:17:21",
+      "album": {
         "name": "harte mackerinnen ep",
         "url": "https://open.spotify.com/album/4VodSIlJvAw3EcrKg8PgVC"
       },
@@ -235,22 +251,6 @@
       "duration_ms": 152448,
       "name": "heulsusenfreestyle (mit cousine engels)",
       "url": "https://open.spotify.com/track/1MJIYNoTqw51UpQmIBczuq"
-    },
-    {
-      "added_at": "2026-12-02 12:17:21",
-      "album": {
-        "name": "IM NACHGANG",
-        "url": "https://open.spotify.com/album/6KzrOM7IJgP5h6LkuGEtAw"
-      },
-      "artists": [
-        {
-          "name": "CARLI",
-          "url": "https://open.spotify.com/artist/669JFUZgZaJ9uuBT7cGpU6"
-        }
-      ],
-      "duration_ms": 153000,
-      "name": "IM NACHGANG",
-      "url": "https://open.spotify.com/track/2U565GQic8yI7a964Y2SD0"
     },
     {
       "added_at": "2026-12-02 12:17:21",
@@ -303,6 +303,22 @@
     {
       "added_at": "2026-12-02 12:17:21",
       "album": {
+        "name": "Kein Streit den man nicht l\u00f6sen kann",
+        "url": "https://open.spotify.com/album/61jMt8HC8MpJ2at4ebO1K8"
+      },
+      "artists": [
+        {
+          "name": "SOFFIE",
+          "url": "https://open.spotify.com/artist/4zdZ6gGi9gBJZmCNun0Jhj"
+        }
+      ],
+      "duration_ms": 126136,
+      "name": "Fous!",
+      "url": "https://open.spotify.com/track/7B6lytF5O7vCURyfczbAfo"
+    },
+    {
+      "added_at": "2026-12-02 12:17:21",
+      "album": {
         "name": "Armor",
         "url": "https://open.spotify.com/album/6PV9UuqMA3mB9acdDj06DX"
       },
@@ -323,38 +339,6 @@
     {
       "added_at": "2026-12-02 12:17:21",
       "album": {
-        "name": "Bottle Service VIG",
-        "url": "https://open.spotify.com/album/70IKjzaI9Kdvd0LOPtLy2S"
-      },
-      "artists": [
-        {
-          "name": "DJ Gigola",
-          "url": "https://open.spotify.com/artist/7feJmqQ32fTIPKBmPXwHXf"
-        }
-      ],
-      "duration_ms": 201731,
-      "name": "Bottle Service VIG",
-      "url": "https://open.spotify.com/track/6kPXvN6u28Ku8xcHtpL0yV"
-    },
-    {
-      "added_at": "2026-12-02 12:17:21",
-      "album": {
-        "name": "Kein Streit den man nicht l\u00f6sen kann",
-        "url": "https://open.spotify.com/album/61jMt8HC8MpJ2at4ebO1K8"
-      },
-      "artists": [
-        {
-          "name": "SOFFIE",
-          "url": "https://open.spotify.com/artist/4zdZ6gGi9gBJZmCNun0Jhj"
-        }
-      ],
-      "duration_ms": 126136,
-      "name": "Fous!",
-      "url": "https://open.spotify.com/track/7B6lytF5O7vCURyfczbAfo"
-    },
-    {
-      "added_at": "2026-12-02 12:17:21",
-      "album": {
         "name": "Wieso",
         "url": "https://open.spotify.com/album/6K1nYULYod3v6ffOKwp5ei"
       },
@@ -367,6 +351,22 @@
       "duration_ms": 225201,
       "name": "Wieso",
       "url": "https://open.spotify.com/track/5EVTMTPMNTyKQg55hVOhqF"
+    },
+    {
+      "added_at": "2026-12-02 12:17:21",
+      "album": {
+        "name": "Bottle Service VIG",
+        "url": "https://open.spotify.com/album/70IKjzaI9Kdvd0LOPtLy2S"
+      },
+      "artists": [
+        {
+          "name": "DJ Gigola",
+          "url": "https://open.spotify.com/artist/7feJmqQ32fTIPKBmPXwHXf"
+        }
+      ],
+      "duration_ms": 201731,
+      "name": "Bottle Service VIG",
+      "url": "https://open.spotify.com/track/6kPXvN6u28Ku8xcHtpL0yV"
     },
     {
       "added_at": "2026-12-02 12:17:21",
@@ -567,22 +567,6 @@
     {
       "added_at": "2026-12-02 12:17:21",
       "album": {
-        "name": "DON'T STOP",
-        "url": "https://open.spotify.com/album/75d1zgNLvFKDRx6uwNBwZ2"
-      },
-      "artists": [
-        {
-          "name": "Josi",
-          "url": "https://open.spotify.com/artist/5vQXzZjy86ijQhMjMb1ke4"
-        }
-      ],
-      "duration_ms": 126125,
-      "name": "DON'T STOP",
-      "url": "https://open.spotify.com/track/2A4TPMbJQxxppjPEui035c"
-    },
-    {
-      "added_at": "2026-12-02 12:17:21",
-      "album": {
         "name": "Goodwife",
         "url": "https://open.spotify.com/album/35e4s1PKAh8iwiRWmqg978"
       },
@@ -595,6 +579,22 @@
       "duration_ms": 250360,
       "name": "Goodwife",
       "url": "https://open.spotify.com/track/7eWj1RD9as5EZjjevoxSXg"
+    },
+    {
+      "added_at": "2026-12-02 12:17:21",
+      "album": {
+        "name": "DON'T STOP",
+        "url": "https://open.spotify.com/album/75d1zgNLvFKDRx6uwNBwZ2"
+      },
+      "artists": [
+        {
+          "name": "Josi",
+          "url": "https://open.spotify.com/artist/5vQXzZjy86ijQhMjMb1ke4"
+        }
+      ],
+      "duration_ms": 126125,
+      "name": "DON'T STOP",
+      "url": "https://open.spotify.com/track/2A4TPMbJQxxppjPEui035c"
     },
     {
       "added_at": "2026-12-02 12:17:21",
@@ -711,22 +711,6 @@
     {
       "added_at": "2026-12-02 12:17:21",
       "album": {
-        "name": "I Feel Like Shit And It's All Your Fault",
-        "url": "https://open.spotify.com/album/0xRwUTIex3TLyNLzKkfYHn"
-      },
-      "artists": [
-        {
-          "name": "Lina-Mariah",
-          "url": "https://open.spotify.com/artist/3oCoTG5YGC6Z8cqH942oav"
-        }
-      ],
-      "duration_ms": 168552,
-      "name": "Whatever",
-      "url": "https://open.spotify.com/track/77or6m4vxYAhLTaQQh3DkR"
-    },
-    {
-      "added_at": "2026-12-02 12:17:21",
-      "album": {
         "name": "Hinter Meiner Zunge",
         "url": "https://open.spotify.com/album/6kaF0hoHAMefyi7izKy6TH"
       },
@@ -755,6 +739,22 @@
       "duration_ms": 178624,
       "name": "Front Row",
       "url": "https://open.spotify.com/track/3WjtW5sWM9kuGbehvrJlbW"
+    },
+    {
+      "added_at": "2026-12-02 12:17:21",
+      "album": {
+        "name": "I Feel Like Shit And It's All Your Fault",
+        "url": "https://open.spotify.com/album/0xRwUTIex3TLyNLzKkfYHn"
+      },
+      "artists": [
+        {
+          "name": "Lina-Mariah",
+          "url": "https://open.spotify.com/artist/3oCoTG5YGC6Z8cqH942oav"
+        }
+      ],
+      "duration_ms": 168552,
+      "name": "Whatever",
+      "url": "https://open.spotify.com/track/77or6m4vxYAhLTaQQh3DkR"
     },
     {
       "added_at": "2026-12-02 12:17:21",

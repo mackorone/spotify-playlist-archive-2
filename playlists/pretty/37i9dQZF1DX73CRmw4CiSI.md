@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX73CRmw4CiSI.md) - [plain]
 
 > Celebra las fiestas en compañía de la selección musical de Vero y Bárbara 🎄🎅🏻
 
-[Spotify](https://open.spotify.com/user/spotify) - 116,807 likes - 51 songs - 3 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 116,795 likes - 51 songs - 3 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -60,4 +60,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX73CRmw4CiSI.md) - [plain]
 | 50 | [Navidad Negra](https://open.spotify.com/track/4CsB1yGwl7eu4mPJt34otA) | [Fito Paez](https://open.spotify.com/artist/1bZNv4q3OxYq7mmnLha7Tu) | [La Ciudad Liberada](https://open.spotify.com/album/7H2OIQCPLo1Qc1aBt00DIH) | 3:50 |
 | 51 | [No Time \(For Christmas\)](https://open.spotify.com/track/1ylayol0d2m0UWdZXb2u6d) | [Declan McKenna](https://open.spotify.com/artist/2D4FOOOtWycb3Aw9nY5n3c) | [No Time \(For Christmas\)](https://open.spotify.com/album/36v2ond9wCTCk4OPmorQcg) | 3:57 |
 
-Snapshot ID: `AAAAAPhu/o7AuopjkYEw1ff5N+N6roX7`
+Snapshot ID: `AAAAACJR//komEx4R3xd4VVpq5XrNkjO`

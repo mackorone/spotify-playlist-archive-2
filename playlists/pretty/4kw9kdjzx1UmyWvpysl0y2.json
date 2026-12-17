@@ -1,13 +1,29 @@
 {
   "description": "Brand new music from Monstercat, all in one place.",
-  "num_followers": 121696,
+  "num_followers": 121685,
   "original_name": "New Music Weekly | Monstercat",
   "owner": {
     "name": "Monstercat",
     "url": "https://open.spotify.com/user/monstercatmedia"
   },
-  "snapshot_id": "AAAV/uJy67OjG2V3vLtwfXN3Uw27xGL9",
+  "snapshot_id": "AAAV/2rRIJGIVTiH3b5pORNO/Z2272so",
   "tracks": [
+    {
+      "added_at": "2026-12-16 16:11:35",
+      "album": {
+        "name": "Christmas Tune",
+        "url": "https://open.spotify.com/album/6RIXaW2MSt5OglE0Kr8dDZ"
+      },
+      "artists": [
+        {
+          "name": "Explorers of the Internet",
+          "url": "https://open.spotify.com/artist/3DiAzykvjcMWUCjVJ8ofhW"
+        }
+      ],
+      "duration_ms": 296538,
+      "name": "Christmas Tune",
+      "url": "https://open.spotify.com/track/11YFJgJuTZA9TyW4BkdPC6"
+    },
     {
       "added_at": "2026-12-15 17:13:58",
       "album": {

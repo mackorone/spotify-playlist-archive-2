@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4FcAKI5Nhzq.md) - [plain]
 
 > Future K\-Pop hits! \(Cover: tripleS\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 881,149 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 881,131 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4FcAKI5Nhzq.md) - [plain]
 | 49 | [Don’t Wake Me Up!](https://open.spotify.com/track/68ql8vGJN8bYP3Rl7s0l9P) | [WONHO](https://open.spotify.com/artist/6pC3vnUgNVITdYMMXefi6D) | [CORE](https://open.spotify.com/album/6XZd7IKsChPf2rKHg2IYS5) | 2:37 |
 | 50 | [Fruits \(Feat\. Gemini\)](https://open.spotify.com/track/4XNkq4wCao7xQSpU84oVTZ) | [kwacamolee](https://open.spotify.com/artist/0rTxTUZTuPGp4faAnCgcxM), [Gemini](https://open.spotify.com/artist/67IWlRdLy3UcfY3q968euj) | [The Axis](https://open.spotify.com/album/7riPD8f4L7HRJEv212Ildn) | 3:15 |
 
-Snapshot ID: `AAAAAGGqLH5k2YhrqCYmXi9RdMNf8TRU`
+Snapshot ID: `AAAAAJ7FmFMAaG4W3pDiJEEuScAC73U2`

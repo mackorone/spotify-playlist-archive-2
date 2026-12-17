@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWXvitqypcRR.md) - [plain]
 
 > <a href="spotify:artist:18JlbX3l0yzlwdnQVJrLsp">Tripolism</a>'s favorite tracks\. Updated regularly\. Curated by Tripolism\. Discover more track IDs playlists <a href="spotify:genre:track\_id">here</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,688 likes - 47 songs - 3 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,700 likes - 47 songs - 3 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,4 +56,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWXvitqypcRR.md) - [plain]
 | 46 | [Lola's Theme \- Tripolism Remix](https://open.spotify.com/track/4tDDGi78yN261vDDaOQlGD) | [The Shapeshifters](https://open.spotify.com/artist/60FV7KyxIH9FH1uq7u8inP), [Tripolism](https://open.spotify.com/artist/18JlbX3l0yzlwdnQVJrLsp) | [Lola's Theme \(Tripolism Remix\)](https://open.spotify.com/album/75NCYiWBnt9eptrKPv13NX) | 3:39 |
 | 47 | [Wichita Falls](https://open.spotify.com/track/3enwn6GGSbR08sluViaBKI) | [Laurence Guy](https://open.spotify.com/artist/1PTEiCpkzNkLNgMi1LL8JR) | [Saw You for the First Time](https://open.spotify.com/album/54sEvuYyQiek8ZxZlrTAxT) | 6:30 |
 
-Snapshot ID: `AAAAAFCBv9tvqm5NVIdOBen8RhK/yQxD`
+Snapshot ID: `AAAAAH/B4APFtANKaJzn+eUaBCer7g3q`

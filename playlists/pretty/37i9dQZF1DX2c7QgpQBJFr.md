@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2c7QgpQBJFr.md) - [plain]
 
 > la nuova scena pop 🇮🇹 Sissi in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 15,863 likes - 99 songs - 4 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 15,864 likes - 99 songs - 4 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2c7QgpQBJFr.md) - [plain]
 | 98 | [Ci terrà uniti il mare](https://open.spotify.com/track/4X7RDVOSw7qhEmyanVt708) | [Rossana De Pace](https://open.spotify.com/artist/5gkWD5byGyu98HtrFUOTz2) | [Diatomee](https://open.spotify.com/album/0yiACrzCfRen3oZcT1r7VV) | 3:46 |
 | 99 | [SIAMO IN TANTI](https://open.spotify.com/track/364ibCiSbnQT8qUfUf1zI4) | [Emma Nolde](https://open.spotify.com/artist/5Ti3nqsUZsSrsk3qcOADjK) | [SIAMO IN TANTI](https://open.spotify.com/album/3CJKiitPJKBKnqTUVGAt1M) | 3:14 |
 
-Snapshot ID: `AAAAADdFIA+VFZ9xOaZMDBETRhQxZPHM`
+Snapshot ID: `AAAAAPEkUPmqx6+0mzk5jvP50WIEPG3Y`

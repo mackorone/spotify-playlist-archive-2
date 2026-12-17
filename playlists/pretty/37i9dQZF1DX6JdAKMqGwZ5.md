@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6JdAKMqGwZ5.md) - [plain]
 
 > Las mejores novedades emergentes del mundo indie, cada viernes\. Foto: Maria Arnal.
 
-[Spotify](https://open.spotify.com/user/spotify) - 199,723 likes - 119 songs - 6 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 199,714 likes - 119 songs - 6 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -128,4 +128,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6JdAKMqGwZ5.md) - [plain]
 | 118 | [Ciégame](https://open.spotify.com/track/5Sv2IWMxHryKNGcEg7Oclt) | [Johnny Garso](https://open.spotify.com/artist/6zvsUJE9zNUpP3mV3tQsCg), [Luis Fercán](https://open.spotify.com/artist/5zEzsy3xqiIuOBBzHyNeCS) | [Ciégame](https://open.spotify.com/album/0W1MZ6KJWyK0DB1TuQBK11) | 3:40 |
 | 119 | [Berotu](https://open.spotify.com/track/4fnQiRTk4JSh1JCiiO1BFJ) | [EZEZEZ](https://open.spotify.com/artist/2C8yeU7Y8UkgUHr2maUwBF), [BRAVA](https://open.spotify.com/artist/3O2c7Rx1wcqMVkq9pZn4WZ) | [Burubero](https://open.spotify.com/album/64sgbnvETEAWkGgdVBRRji) | 2:54 |
 
-Snapshot ID: `AAAAAE3SrR8WBX4OyE5YsuWMyq3qZ8L1`
+Snapshot ID: `AAAAAAzSk2Z0y1x0lMkla4xqZrRyB9Lj`

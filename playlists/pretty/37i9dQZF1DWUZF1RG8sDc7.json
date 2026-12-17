@@ -1,12 +1,12 @@
 {
   "description": "Porque el coraz\u00f3n habla vallenato. \u00a1Ay ombe!",
-  "num_followers": 170124,
+  "num_followers": 170149,
   "original_name": "Vallenato Rom\u00e1ntico",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALwU0UwIoqIzdnANd72X7wMgT1X+",
+  "snapshot_id": "AAAAAATjHP4lP4i+T6surGx3HOEA77Iy",
   "tracks": [
     {
       "added_at": "2024-03-28 01:45:52",
@@ -331,18 +331,18 @@
     {
       "added_at": "2024-03-28 01:45:52",
       "album": {
-        "name": "Sin L\u00edmites",
-        "url": "https://open.spotify.com/album/6aLCUh6URBoxafrNAIx9nK"
+        "name": "Cinco Estrellas",
+        "url": "https://open.spotify.com/album/2cpbqSDc0kPoLvyCDjoRvn"
       },
       "artists": [
         {
-          "name": "El Gran Mart\u00edn El\u00edas",
-          "url": "https://open.spotify.com/artist/15g2N69hNuvVjSUqa9Entz"
+          "name": "Grupo Kvrass",
+          "url": "https://open.spotify.com/artist/0xHOGt5gf3A1XJP79Zth9k"
         }
       ],
-      "duration_ms": 232320,
-      "name": "Al Fin Llegaste T\u00fa",
-      "url": "https://open.spotify.com/track/7jZJm3yRLCKxmJ3kxUtp6f"
+      "duration_ms": 277106,
+      "name": "Cuando lleguen los millones",
+      "url": "https://open.spotify.com/track/6RbTILaocvHxdrgLUYS8Mi"
     },
     {
       "added_at": "2024-03-28 01:45:52",
@@ -367,18 +367,18 @@
     {
       "added_at": "2024-03-28 01:45:52",
       "album": {
-        "name": "Cinco Estrellas",
-        "url": "https://open.spotify.com/album/2cpbqSDc0kPoLvyCDjoRvn"
+        "name": "Sin L\u00edmites",
+        "url": "https://open.spotify.com/album/6aLCUh6URBoxafrNAIx9nK"
       },
       "artists": [
         {
-          "name": "Grupo Kvrass",
-          "url": "https://open.spotify.com/artist/0xHOGt5gf3A1XJP79Zth9k"
+          "name": "El Gran Mart\u00edn El\u00edas",
+          "url": "https://open.spotify.com/artist/15g2N69hNuvVjSUqa9Entz"
         }
       ],
-      "duration_ms": 277106,
-      "name": "Cuando lleguen los millones",
-      "url": "https://open.spotify.com/track/6RbTILaocvHxdrgLUYS8Mi"
+      "duration_ms": 232320,
+      "name": "Al Fin Llegaste T\u00fa",
+      "url": "https://open.spotify.com/track/7jZJm3yRLCKxmJ3kxUtp6f"
     },
     {
       "added_at": "2024-03-28 01:45:52",
@@ -779,22 +779,6 @@
     {
       "added_at": "2024-03-28 01:45:52",
       "album": {
-        "name": "\u2026Que viva el vallenato!",
-        "url": "https://open.spotify.com/album/0d2xaYm4ahP90Bdbm2Ea28"
-      },
-      "artists": [
-        {
-          "name": "Binomio de Oro de Am\u00e9rica",
-          "url": "https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ"
-        }
-      ],
-      "duration_ms": 294640,
-      "name": "Si Tu Amor No Vuelve",
-      "url": "https://open.spotify.com/track/4frx1sI3l2Chq71SLHjiSx"
-    },
-    {
-      "added_at": "2024-03-28 01:45:52",
-      "album": {
         "name": "30 Mejores",
         "url": "https://open.spotify.com/album/2CGzpCTcMQij6NpZJW83s7"
       },
@@ -811,18 +795,34 @@
     {
       "added_at": "2024-03-28 01:45:52",
       "album": {
-        "name": "Eternamente",
-        "url": "https://open.spotify.com/album/4yKNXDW1ZOpkFIapNpfyHR"
+        "name": "\u2026Que viva el vallenato!",
+        "url": "https://open.spotify.com/album/0d2xaYm4ahP90Bdbm2Ea28"
       },
       "artists": [
         {
-          "name": "Los inquietos del vallenato",
-          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
+          "name": "Binomio de Oro de Am\u00e9rica",
+          "url": "https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ"
         }
       ],
-      "duration_ms": 292800,
-      "name": "Perd\u00f3name la Vida",
-      "url": "https://open.spotify.com/track/2Z4mhXRWi1ef8eqW8i4hjH"
+      "duration_ms": 294640,
+      "name": "Si Tu Amor No Vuelve",
+      "url": "https://open.spotify.com/track/4frx1sI3l2Chq71SLHjiSx"
+    },
+    {
+      "added_at": "2024-03-28 01:45:52",
+      "album": {
+        "name": "Pisando Fuerte",
+        "url": "https://open.spotify.com/album/56hoX6VhwzxM2fknWj9JGB"
+      },
+      "artists": [
+        {
+          "name": "Los Gigantes Del Vallenato",
+          "url": "https://open.spotify.com/artist/0P8EpsSMekkWtsX331Iebt"
+        }
+      ],
+      "duration_ms": 268042,
+      "name": "Acu\u00e9rdate",
+      "url": "https://open.spotify.com/track/7sjRnSohHSVBK6Ii3hrvd7"
     },
     {
       "added_at": "2024-03-28 01:45:52",
@@ -839,6 +839,22 @@
       "duration_ms": 319367,
       "name": "Dime pajarito",
       "url": "https://open.spotify.com/track/2k3691QJP2dunDmktCzg3j"
+    },
+    {
+      "added_at": "2024-03-28 01:45:52",
+      "album": {
+        "name": "Eternamente",
+        "url": "https://open.spotify.com/album/4yKNXDW1ZOpkFIapNpfyHR"
+      },
+      "artists": [
+        {
+          "name": "Los inquietos del vallenato",
+          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
+        }
+      ],
+      "duration_ms": 292800,
+      "name": "Perd\u00f3name la Vida",
+      "url": "https://open.spotify.com/track/2Z4mhXRWi1ef8eqW8i4hjH"
     },
     {
       "added_at": "2024-03-28 01:45:52",
@@ -879,38 +895,6 @@
     {
       "added_at": "2024-03-28 01:45:52",
       "album": {
-        "name": "Pisando Fuerte",
-        "url": "https://open.spotify.com/album/56hoX6VhwzxM2fknWj9JGB"
-      },
-      "artists": [
-        {
-          "name": "Los Gigantes Del Vallenato",
-          "url": "https://open.spotify.com/artist/0P8EpsSMekkWtsX331Iebt"
-        }
-      ],
-      "duration_ms": 268042,
-      "name": "Acu\u00e9rdate",
-      "url": "https://open.spotify.com/track/7sjRnSohHSVBK6Ii3hrvd7"
-    },
-    {
-      "added_at": "2024-03-28 01:45:52",
-      "album": {
-        "name": "Por Siempre",
-        "url": "https://open.spotify.com/album/5lzjNaRHLgxs4Q5IgLlH3B"
-      },
-      "artists": [
-        {
-          "name": "Los inquietos del vallenato",
-          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
-        }
-      ],
-      "duration_ms": 305826,
-      "name": "Buscar\u00e9 Otro Amor",
-      "url": "https://open.spotify.com/track/4Kwo97uDhkBOo949pLPmPw"
-    },
-    {
-      "added_at": "2024-03-28 01:45:52",
-      "album": {
         "name": "Los 50 vallenatos m\u00e1s recordados, dedicados, vendidos y sonados",
         "url": "https://open.spotify.com/album/4cVUjJKyfpB5JH7mf34YRA"
       },
@@ -943,22 +927,18 @@
     {
       "added_at": "2024-03-28 01:45:52",
       "album": {
-        "name": "Alto Voltaje",
-        "url": "https://open.spotify.com/album/3XrDzVJBrwbiwJ0uBZQIEB"
+        "name": "Por Siempre",
+        "url": "https://open.spotify.com/album/5lzjNaRHLgxs4Q5IgLlH3B"
       },
       "artists": [
         {
-          "name": "Daniel Calder\u00f3n",
-          "url": "https://open.spotify.com/artist/2O76CmUXGThMPPImBOnbUA"
-        },
-        {
-          "name": "Los Gigantes",
-          "url": "https://open.spotify.com/artist/34tB6r0jRHdedlIlVrECP1"
+          "name": "Los inquietos del vallenato",
+          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
         }
       ],
-      "duration_ms": 246726,
-      "name": "Infiel",
-      "url": "https://open.spotify.com/track/2DKXcgSqDp14reKcA0sURL"
+      "duration_ms": 305826,
+      "name": "Buscar\u00e9 Otro Amor",
+      "url": "https://open.spotify.com/track/4Kwo97uDhkBOo949pLPmPw"
     },
     {
       "added_at": "2024-03-28 01:45:52",
@@ -975,6 +955,26 @@
       "duration_ms": 307304,
       "name": "Se Me Salen las Lagrimas",
       "url": "https://open.spotify.com/track/7b55Rm9igzfmSO68M7msjG"
+    },
+    {
+      "added_at": "2024-03-28 01:45:52",
+      "album": {
+        "name": "Alto Voltaje",
+        "url": "https://open.spotify.com/album/3XrDzVJBrwbiwJ0uBZQIEB"
+      },
+      "artists": [
+        {
+          "name": "Daniel Calder\u00f3n",
+          "url": "https://open.spotify.com/artist/2O76CmUXGThMPPImBOnbUA"
+        },
+        {
+          "name": "Los Gigantes",
+          "url": "https://open.spotify.com/artist/34tB6r0jRHdedlIlVrECP1"
+        }
+      ],
+      "duration_ms": 246726,
+      "name": "Infiel",
+      "url": "https://open.spotify.com/track/2DKXcgSqDp14reKcA0sURL"
     },
     {
       "added_at": "2024-03-28 01:45:52",

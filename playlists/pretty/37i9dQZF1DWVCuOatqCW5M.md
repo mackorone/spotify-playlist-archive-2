@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVCuOatqCW5M.md) - [plain]
 
 > Latest music from Payal Dev, Paradox, Akhil Sachdeva, Javed Ali and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 103,854 likes - 50 songs - 2 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 103,866 likes - 50 songs - 2 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVCuOatqCW5M.md) - [plain]
 | 49 | [Naal Naal Ve](https://open.spotify.com/track/2TFbVOp5TlWXjYYordWhC6) | [Darshan Raval](https://open.spotify.com/artist/2GoeZ0qOTt6kjsWW4eA6LS), [Suvarna Tiwari](https://open.spotify.com/artist/1Uy4rDTdXHBBSAjDTOKoRC) | [Naal Naal Ve](https://open.spotify.com/album/6hS0LHNH8te8zHRD67IWSe) | 3:07 |
 | 50 | [I Met Her Again](https://open.spotify.com/track/0iAV4HUaAXBZ4U1EBNVM94) | [Maan Panu](https://open.spotify.com/artist/3lRhKw5gfTNnpnPFFE7TfQ), [tav](https://open.spotify.com/artist/0vBZXvMTqOaXp3oKnrpvoy) | [I Met Her Again](https://open.spotify.com/album/4Vkrye5i3q1Hd5Tb7dfDBy) | 3:36 |
 
-Snapshot ID: `AAAAACDBfSlMhgsK2qj5n6tHtnf3VtBn`
+Snapshot ID: `AAAAAGHC8cjfpal2CU97Gs5a37wM53Sj`

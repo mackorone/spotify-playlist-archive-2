@@ -1,12 +1,12 @@
 {
   "description": "El Tango est\u00e1 m\u00e1s vivo que nunca \ud83d\udcf8 Santiago Motorizado & FLORIAN",
-  "num_followers": 87511,
+  "num_followers": 87508,
   "original_name": "Neo Tango",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJcjLUkrUje4zwQoHTSo1//etXx0",
+  "snapshot_id": "AAAAAPseqzgWVSwhX1Qnzqo1nq829BlC",
   "tracks": [
     {
       "added_at": "2026-10-13 18:39:08",
@@ -375,22 +375,6 @@
     {
       "added_at": "2026-10-13 18:39:08",
       "album": {
-        "name": "Vivo en Otros Aires",
-        "url": "https://open.spotify.com/album/17Ww9QMOZszSmfguKkUKWZ"
-      },
-      "artists": [
-        {
-          "name": "Otros Aires",
-          "url": "https://open.spotify.com/artist/4V8yy6XGCvl6cy2UihbH2h"
-        }
-      ],
-      "duration_ms": 233306,
-      "name": "Milonga Sentimental",
-      "url": "https://open.spotify.com/track/0VwavJHr7O1yHBwQ7VtJVr"
-    },
-    {
-      "added_at": "2026-10-13 18:39:08",
-      "album": {
         "name": "Milonguero",
         "url": "https://open.spotify.com/album/3k4njpRBXJDfFvZljMXK7g"
       },
@@ -403,6 +387,22 @@
       "duration_ms": 170385,
       "name": "Bahia Blanca",
       "url": "https://open.spotify.com/track/7djvoHOtL85rHJtwOgmCAW"
+    },
+    {
+      "added_at": "2026-10-13 18:39:08",
+      "album": {
+        "name": "Vivo en Otros Aires",
+        "url": "https://open.spotify.com/album/17Ww9QMOZszSmfguKkUKWZ"
+      },
+      "artists": [
+        {
+          "name": "Otros Aires",
+          "url": "https://open.spotify.com/artist/4V8yy6XGCvl6cy2UihbH2h"
+        }
+      ],
+      "duration_ms": 233306,
+      "name": "Milonga Sentimental",
+      "url": "https://open.spotify.com/track/0VwavJHr7O1yHBwQ7VtJVr"
     },
     {
       "added_at": "2026-10-13 18:39:08",
@@ -455,6 +455,22 @@
     {
       "added_at": "2026-10-13 18:39:08",
       "album": {
+        "name": "Mas Alla Del Sur",
+        "url": "https://open.spotify.com/album/73bcUROeKMvqzGHAiwO73F"
+      },
+      "artists": [
+        {
+          "name": "Tanghetto",
+          "url": "https://open.spotify.com/artist/2NCZVzchxvVxlKDd05bcHC"
+        }
+      ],
+      "duration_ms": 208625,
+      "name": "La Milonga",
+      "url": "https://open.spotify.com/track/5ObJaXEtpdxxkU4K6FrcTg"
+    },
+    {
+      "added_at": "2026-10-13 18:39:08",
+      "album": {
         "name": "Tango 3.0",
         "url": "https://open.spotify.com/album/3rII5jVhcZdgz4itaYn7vX"
       },
@@ -471,22 +487,6 @@
       "duration_ms": 227552,
       "name": "La Gloria",
       "url": "https://open.spotify.com/track/450mTC6yBia1bnYIvkOlxG"
-    },
-    {
-      "added_at": "2026-10-13 18:39:08",
-      "album": {
-        "name": "Mas Alla Del Sur",
-        "url": "https://open.spotify.com/album/73bcUROeKMvqzGHAiwO73F"
-      },
-      "artists": [
-        {
-          "name": "Tanghetto",
-          "url": "https://open.spotify.com/artist/2NCZVzchxvVxlKDd05bcHC"
-        }
-      ],
-      "duration_ms": 208625,
-      "name": "La Milonga",
-      "url": "https://open.spotify.com/track/5ObJaXEtpdxxkU4K6FrcTg"
     },
     {
       "added_at": "2026-10-13 18:39:08",
@@ -763,26 +763,6 @@
     {
       "added_at": "2026-10-13 18:39:08",
       "album": {
-        "name": "Electro Dub Tango",
-        "url": "https://open.spotify.com/album/7hQ3XsiHgR5NFNF3MHHvBQ"
-      },
-      "artists": [
-        {
-          "name": "Electro Dub Tango",
-          "url": "https://open.spotify.com/artist/5Lgxp1cY9aLySrsmoWtQ3x"
-        },
-        {
-          "name": "Jimena Fama",
-          "url": "https://open.spotify.com/artist/5A125onkVex82exLsvKSfc"
-        }
-      ],
-      "duration_ms": 217493,
-      "name": "La Del Subte",
-      "url": "https://open.spotify.com/track/2jH02gTgXEd8Uac7gMu22d"
-    },
-    {
-      "added_at": "2026-10-13 18:39:08",
-      "album": {
         "name": "El Vino Triste (feat. Ra\u00fal Lavi\u00e9)",
         "url": "https://open.spotify.com/album/07G5T8FaZTFYRNtawKaPHQ"
       },
@@ -819,6 +799,26 @@
     {
       "added_at": "2026-10-13 18:39:08",
       "album": {
+        "name": "Electro Dub Tango",
+        "url": "https://open.spotify.com/album/7hQ3XsiHgR5NFNF3MHHvBQ"
+      },
+      "artists": [
+        {
+          "name": "Electro Dub Tango",
+          "url": "https://open.spotify.com/artist/5Lgxp1cY9aLySrsmoWtQ3x"
+        },
+        {
+          "name": "Jimena Fama",
+          "url": "https://open.spotify.com/artist/5A125onkVex82exLsvKSfc"
+        }
+      ],
+      "duration_ms": 217493,
+      "name": "La Del Subte",
+      "url": "https://open.spotify.com/track/2jH02gTgXEd8Uac7gMu22d"
+    },
+    {
+      "added_at": "2026-10-13 18:39:08",
+      "album": {
         "name": "Fueye Mood",
         "url": "https://open.spotify.com/album/7vrPwQQk9tgwirJXpa8uia"
       },
@@ -835,22 +835,6 @@
     {
       "added_at": "2026-10-13 18:39:08",
       "album": {
-        "name": "Mlnga Club",
-        "url": "https://open.spotify.com/album/1WuCYVq8MBofBOluFpLK73"
-      },
-      "artists": [
-        {
-          "name": "MLNGA CLUB",
-          "url": "https://open.spotify.com/artist/7ANcrZTJw6ufk0i6GS0yvh"
-        }
-      ],
-      "duration_ms": 244076,
-      "name": "Sube Y Baja",
-      "url": "https://open.spotify.com/track/4W6EyV83P9GxKHGiQ2uoUQ"
-    },
-    {
-      "added_at": "2026-10-13 18:39:08",
-      "album": {
         "name": "Incidental Tango",
         "url": "https://open.spotify.com/album/6HL9PB5KmthDOLH8q00Gdg"
       },
@@ -863,6 +847,22 @@
       "duration_ms": 252818,
       "name": "Yumbera",
       "url": "https://open.spotify.com/track/1hCjsKGQkWdi551Vgxgjn1"
+    },
+    {
+      "added_at": "2026-10-13 18:39:08",
+      "album": {
+        "name": "Mlnga Club",
+        "url": "https://open.spotify.com/album/1WuCYVq8MBofBOluFpLK73"
+      },
+      "artists": [
+        {
+          "name": "MLNGA CLUB",
+          "url": "https://open.spotify.com/artist/7ANcrZTJw6ufk0i6GS0yvh"
+        }
+      ],
+      "duration_ms": 244076,
+      "name": "Sube Y Baja",
+      "url": "https://open.spotify.com/track/4W6EyV83P9GxKHGiQ2uoUQ"
     },
     {
       "added_at": "2026-10-13 18:39:08",
@@ -1027,6 +1027,22 @@
     {
       "added_at": "2026-10-13 18:39:08",
       "album": {
+        "name": "Bajofondo Tango Club Presenta A Supervielle",
+        "url": "https://open.spotify.com/album/7tFEuEPPlS8rNpI4iWcJTU"
+      },
+      "artists": [
+        {
+          "name": "Luciano Supervielle",
+          "url": "https://open.spotify.com/artist/0cVBzbJ1qk2pergJG8jbSC"
+        }
+      ],
+      "duration_ms": 150893,
+      "name": "Leonel, El Feo",
+      "url": "https://open.spotify.com/track/2pOtwVqvY9DvXi0nbVcbRN"
+    },
+    {
+      "added_at": "2026-10-13 18:39:08",
+      "album": {
         "name": "Preludio para el A\u00f1o 3001 (Sgoliat vs KoolTURE Remix)",
         "url": "https://open.spotify.com/album/6ryjto0IP1T2u03yYQ5UF8"
       },
@@ -1047,18 +1063,22 @@
     {
       "added_at": "2026-10-13 18:39:08",
       "album": {
-        "name": "Bajofondo Tango Club Presenta A Supervielle",
-        "url": "https://open.spotify.com/album/7tFEuEPPlS8rNpI4iWcJTU"
+        "name": "Veinte Veinte",
+        "url": "https://open.spotify.com/album/6ky4237OIoampV0wzjCYyG"
       },
       "artists": [
         {
-          "name": "Luciano Supervielle",
-          "url": "https://open.spotify.com/artist/0cVBzbJ1qk2pergJG8jbSC"
+          "name": "BIFE",
+          "url": "https://open.spotify.com/artist/1UmyLRbgkEd90qEvMECEzk"
+        },
+        {
+          "name": "Noelia Sinkunas",
+          "url": "https://open.spotify.com/artist/4HUdSdEPd2TFlEBO334EuF"
         }
       ],
-      "duration_ms": 150893,
-      "name": "Leonel, El Feo",
-      "url": "https://open.spotify.com/track/2pOtwVqvY9DvXi0nbVcbRN"
+      "duration_ms": 168813,
+      "name": "Veinte Veinte",
+      "url": "https://open.spotify.com/track/7ubSJ86N9Lzzt3qYL58ZNV"
     },
     {
       "added_at": "2026-10-13 18:39:08",
@@ -1083,26 +1103,6 @@
       "duration_ms": 269981,
       "name": "Ghost Town",
       "url": "https://open.spotify.com/track/3vEZd9EiNj1fiwY6oFclTu"
-    },
-    {
-      "added_at": "2026-10-13 18:39:08",
-      "album": {
-        "name": "Veinte Veinte",
-        "url": "https://open.spotify.com/album/6ky4237OIoampV0wzjCYyG"
-      },
-      "artists": [
-        {
-          "name": "BIFE",
-          "url": "https://open.spotify.com/artist/1UmyLRbgkEd90qEvMECEzk"
-        },
-        {
-          "name": "Noelia Sinkunas",
-          "url": "https://open.spotify.com/artist/4HUdSdEPd2TFlEBO334EuF"
-        }
-      ],
-      "duration_ms": 168813,
-      "name": "Veinte Veinte",
-      "url": "https://open.spotify.com/track/7ubSJ86N9Lzzt3qYL58ZNV"
     },
     {
       "added_at": "2026-10-13 18:39:08",
@@ -1263,18 +1263,22 @@
     {
       "added_at": "2026-10-13 18:39:08",
       "album": {
-        "name": "De F\u00e1brica (Versi\u00f3n Extendida)",
-        "url": "https://open.spotify.com/album/6yMqUQBs26gICL5P3Bqv2K"
+        "name": "Patotero Sentimental",
+        "url": "https://open.spotify.com/album/3reLc7DI5WhetVDHhGqLCM"
       },
       "artists": [
         {
-          "name": "FLORIAN",
-          "url": "https://open.spotify.com/artist/6C3bLjpIfVoapHjMfpYAy2"
+          "name": "Ruben Rada",
+          "url": "https://open.spotify.com/artist/5AfGpwSbYKelc5nJjUVRmb"
+        },
+        {
+          "name": "Adriana Varela",
+          "url": "https://open.spotify.com/artist/5diAzb0BD6mSdU1xOhM7dc"
         }
       ],
-      "duration_ms": 203550,
-      "name": "Curarme (TANGO)",
-      "url": "https://open.spotify.com/track/3ORq0D5qOwljp6UKq9Xdic"
+      "duration_ms": 179050,
+      "name": "Patotero Sentimental",
+      "url": "https://open.spotify.com/track/6Lp2X06YCNEtLk2h4BVV54"
     }
   ],
   "unique_name": "Neo Tango",

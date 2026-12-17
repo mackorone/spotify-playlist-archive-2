@@ -1,12 +1,12 @@
 {
   "description": "For your workouts!\nCover : Ram Charan",
-  "num_followers": 116883,
+  "num_followers": 116888,
   "original_name": "Telugu Workout",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEdOazg6jBqy+HJNoQPnABlaLCjh",
+  "snapshot_id": "AAAAAErmT1oezEwXZh4mDyCMvtMmPbBk",
   "tracks": [
     {
       "added_at": "2026-02-24 14:38:25",
@@ -367,26 +367,6 @@
     {
       "added_at": "2025-12-02 10:01:43",
       "album": {
-        "name": "Valmiki (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0ezsoNG85fJtdsyobZNu68"
-      },
-      "artists": [
-        {
-          "name": "Mickey J. Meyer",
-          "url": "https://open.spotify.com/artist/0WiZi3Q419nMpAQEqfBCbk"
-        },
-        {
-          "name": "Anurag Kulkarni",
-          "url": "https://open.spotify.com/artist/6LWyVEIBnx7MoRBhQxu9om"
-        }
-      ],
-      "duration_ms": 207488,
-      "name": "Waka Waka - Telugu",
-      "url": "https://open.spotify.com/track/12QqgQPqe6xMJf0EFgxcCP"
-    },
-    {
-      "added_at": "2025-12-02 10:01:43",
-      "album": {
         "name": "Savyasachi",
         "url": "https://open.spotify.com/album/4WnpWGva1S7TbAdaCHW9r3"
       },
@@ -431,6 +411,26 @@
       "duration_ms": 189707,
       "name": "Savyasachi",
       "url": "https://open.spotify.com/track/3qj06yYj5GfdK3O5aoteru"
+    },
+    {
+      "added_at": "2025-12-02 10:01:43",
+      "album": {
+        "name": "Valmiki (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/0ezsoNG85fJtdsyobZNu68"
+      },
+      "artists": [
+        {
+          "name": "Mickey J. Meyer",
+          "url": "https://open.spotify.com/artist/0WiZi3Q419nMpAQEqfBCbk"
+        },
+        {
+          "name": "Anurag Kulkarni",
+          "url": "https://open.spotify.com/artist/6LWyVEIBnx7MoRBhQxu9om"
+        }
+      ],
+      "duration_ms": 207488,
+      "name": "Waka Waka - Telugu",
+      "url": "https://open.spotify.com/track/12QqgQPqe6xMJf0EFgxcCP"
     },
     {
       "added_at": "2026-10-14 16:25:02",
@@ -711,6 +711,26 @@
     {
       "added_at": "2022-01-05 09:39:29",
       "album": {
+        "name": "Racha",
+        "url": "https://open.spotify.com/album/1lmmK6PXt9LD4EQ6EzVHUV"
+      },
+      "artists": [
+        {
+          "name": "Tippu",
+          "url": "https://open.spotify.com/artist/0PykiHCcDsMPRV7s67qZ1B"
+        },
+        {
+          "name": "Geetha Madhuri",
+          "url": "https://open.spotify.com/artist/5qhGpFQDS0CHw4cKeCzaai"
+        }
+      ],
+      "duration_ms": 275173,
+      "name": "Dillaku Dillaku",
+      "url": "https://open.spotify.com/track/7D4yGSGgtlMECMbm4djH2C"
+    },
+    {
+      "added_at": "2022-01-05 09:39:29",
+      "album": {
         "name": "Naayak",
         "url": "https://open.spotify.com/album/4BpfaiS3qe8u8Wn5ADj2Mv"
       },
@@ -909,26 +929,6 @@
       "url": "https://open.spotify.com/track/3RyfIFxOrHLJV3reR37Xwr"
     },
     {
-      "added_at": "2022-01-05 09:39:29",
-      "album": {
-        "name": "Racha",
-        "url": "https://open.spotify.com/album/1lmmK6PXt9LD4EQ6EzVHUV"
-      },
-      "artists": [
-        {
-          "name": "Tippu",
-          "url": "https://open.spotify.com/artist/0PykiHCcDsMPRV7s67qZ1B"
-        },
-        {
-          "name": "Geetha Madhuri",
-          "url": "https://open.spotify.com/artist/5qhGpFQDS0CHw4cKeCzaai"
-        }
-      ],
-      "duration_ms": 275173,
-      "name": "Dillaku Dillaku",
-      "url": "https://open.spotify.com/track/7D4yGSGgtlMECMbm4djH2C"
-    },
-    {
       "added_at": "2025-12-02 10:01:43",
       "album": {
         "name": "Badrenath",
@@ -951,26 +951,6 @@
     {
       "added_at": "2025-12-02 10:01:43",
       "album": {
-        "name": "Ramayya Vasthavayya",
-        "url": "https://open.spotify.com/album/7w8tu9PbmjDrBP8wAe2JRK"
-      },
-      "artists": [
-        {
-          "name": "Shankar Mahadevan",
-          "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a"
-        },
-        {
-          "name": "Shreya Ghoshal",
-          "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
-        }
-      ],
-      "duration_ms": 228318,
-      "name": "Neneppudaina",
-      "url": "https://open.spotify.com/track/2NOTi5LCnVtftncWP9nXiG"
-    },
-    {
-      "added_at": "2025-12-02 10:01:43",
-      "album": {
         "name": "Janatha Garage",
         "url": "https://open.spotify.com/album/4WSLvIQ3Q6vhYQIxXi7mn8"
       },
@@ -987,6 +967,26 @@
       "duration_ms": 258161,
       "name": "Jayaho Janatha",
       "url": "https://open.spotify.com/track/4fo2Q4iPc9DDI1eS7sIHIh"
+    },
+    {
+      "added_at": "2025-12-02 10:01:43",
+      "album": {
+        "name": "Ramayya Vasthavayya",
+        "url": "https://open.spotify.com/album/7w8tu9PbmjDrBP8wAe2JRK"
+      },
+      "artists": [
+        {
+          "name": "Shankar Mahadevan",
+          "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a"
+        },
+        {
+          "name": "Shreya Ghoshal",
+          "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+        }
+      ],
+      "duration_ms": 228318,
+      "name": "Neneppudaina",
+      "url": "https://open.spotify.com/track/2NOTi5LCnVtftncWP9nXiG"
     },
     {
       "added_at": "2022-01-05 09:39:29",

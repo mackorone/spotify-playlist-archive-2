@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0TrWIhtmeqJ.md) - [plain]
 
 > For the new generation of trendsetters coming through, we move\. Cover: @WAR
 
-[Spotify](https://open.spotify.com/user/spotify) - 99,693 likes - 60 songs - 2 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 99,691 likes - 60 songs - 2 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0TrWIhtmeqJ.md) - [plain]
 | 59 | [Optical Illusion](https://open.spotify.com/track/00FwCADLSTN9YjORWPjaTL) | [Snupe](https://open.spotify.com/artist/7dwjcnTfYCc91Q94giIK2h) | [Optical Illusion](https://open.spotify.com/album/3wlFtj7eSwWKu5ddjF575x) | 2:24 |
 | 60 | [Chérie](https://open.spotify.com/track/38eDj6t09QQLWfyPWyNK2x) | [Nosa](https://open.spotify.com/artist/1kzEYCZOAVa2h07NEcCezO) | [Chérie](https://open.spotify.com/album/4nstEL30geoz128jRW5OxL) | 2:24 |
 
-Snapshot ID: `AAAAACzaJ2N2T5c5d/LnWj53Vk5fKJu1`
+Snapshot ID: `AAAAAJXpguMH9oJ4rT+Dw1QTpVBc6R+t`

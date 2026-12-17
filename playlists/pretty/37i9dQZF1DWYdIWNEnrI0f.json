@@ -1,12 +1,12 @@
 {
   "description": "Let Japanese beats guide you into a calm and blissful evening. / \u5fc3\u5730\u3088\u3044\u591c\u3092\u904e\u3054\u3059\u305f\u3081\u306e\u65e5\u672c\u88fd\u30d3\u30fc\u30c8\u30b5\u30a6\u30f3\u30c9",
-  "num_followers": 35985,
+  "num_followers": 36007,
   "original_name": "Fujiyama Beats",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPGwIKQONJWrCwOji2cgFzScqAqi",
+  "snapshot_id": "AAAAAB1/ha7oZZHNd50jbyf+13XPiFnd",
   "tracks": [
     {
       "added_at": "2026-11-15 14:02:32",
@@ -439,26 +439,22 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "Resonance",
-        "url": "https://open.spotify.com/album/247WIvYS7i53FjiPEdCw6H"
+        "name": "Sasanqua",
+        "url": "https://open.spotify.com/album/0BMJ7h0QsY0wNSjsteLRSd"
       },
       "artists": [
         {
-          "name": "Toshiki Soejima",
-          "url": "https://open.spotify.com/artist/6IqHDslsV3usaxCdciL3XO"
+          "name": "physis",
+          "url": "https://open.spotify.com/artist/3NPEPBUgyPFCn4qNjKdhMx"
         },
         {
-          "name": "Takuya Kuroda",
-          "url": "https://open.spotify.com/artist/4DbVGBurfbrdLW2ZwfwdmP"
-        },
-        {
-          "name": "edbl",
-          "url": "https://open.spotify.com/artist/7ncd26zzbpqgZRroBKmReO"
+          "name": "re:plus",
+          "url": "https://open.spotify.com/artist/6ftHlqrtNdAq0bWL7zkaTG"
         }
       ],
-      "duration_ms": 208000,
-      "name": "Resonance",
-      "url": "https://open.spotify.com/track/2LxGGThhhbFhyHkaZySaty"
+      "duration_ms": 134959,
+      "name": "Sasanqua",
+      "url": "https://open.spotify.com/track/08POPoMeYXmzyOnrxLQRlU"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -483,6 +479,30 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
+        "name": "Resonance",
+        "url": "https://open.spotify.com/album/247WIvYS7i53FjiPEdCw6H"
+      },
+      "artists": [
+        {
+          "name": "Toshiki Soejima",
+          "url": "https://open.spotify.com/artist/6IqHDslsV3usaxCdciL3XO"
+        },
+        {
+          "name": "Takuya Kuroda",
+          "url": "https://open.spotify.com/artist/4DbVGBurfbrdLW2ZwfwdmP"
+        },
+        {
+          "name": "edbl",
+          "url": "https://open.spotify.com/artist/7ncd26zzbpqgZRroBKmReO"
+        }
+      ],
+      "duration_ms": 208000,
+      "name": "Resonance",
+      "url": "https://open.spotify.com/track/2LxGGThhhbFhyHkaZySaty"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
         "name": "tender",
         "url": "https://open.spotify.com/album/6xSM45V8BDQAkDudFVCCHA"
       },
@@ -495,26 +515,6 @@
       "duration_ms": 154883,
       "name": "North Wing",
       "url": "https://open.spotify.com/track/05kA0tTx15o8wx0vYqm251"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
-        "name": "Sasanqua",
-        "url": "https://open.spotify.com/album/0BMJ7h0QsY0wNSjsteLRSd"
-      },
-      "artists": [
-        {
-          "name": "physis",
-          "url": "https://open.spotify.com/artist/3NPEPBUgyPFCn4qNjKdhMx"
-        },
-        {
-          "name": "re:plus",
-          "url": "https://open.spotify.com/artist/6ftHlqrtNdAq0bWL7zkaTG"
-        }
-      ],
-      "duration_ms": 134959,
-      "name": "Sasanqua",
-      "url": "https://open.spotify.com/track/08POPoMeYXmzyOnrxLQRlU"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -583,6 +583,22 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
+        "name": "Stem.\u200bt\u03b4pe",
+        "url": "https://open.spotify.com/album/66hQk83LlSVTXX19sJw49S"
+      },
+      "artists": [
+        {
+          "name": "Green Assassin Dollar",
+          "url": "https://open.spotify.com/artist/64FwB76hSP9VtYtPSBbEY7"
+        }
+      ],
+      "duration_ms": 90000,
+      "name": "Elnino",
+      "url": "https://open.spotify.com/track/6Vfiq90OM9CgbTVmJAa2Mp"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
         "name": "Raincoat (Paul Grant Remix)",
         "url": "https://open.spotify.com/album/6UxnjFQfPhF7OqkgDZUUVi"
       },
@@ -599,22 +615,6 @@
       "duration_ms": 193125,
       "name": "Raincoat (Paul Grant Remix)",
       "url": "https://open.spotify.com/track/7qTS3XAGwebfMgFWgQcB1i"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
-        "name": "Stem.\u200bt\u03b4pe",
-        "url": "https://open.spotify.com/album/66hQk83LlSVTXX19sJw49S"
-      },
-      "artists": [
-        {
-          "name": "Green Assassin Dollar",
-          "url": "https://open.spotify.com/artist/64FwB76hSP9VtYtPSBbEY7"
-        }
-      ],
-      "duration_ms": 90000,
-      "name": "Elnino",
-      "url": "https://open.spotify.com/track/6Vfiq90OM9CgbTVmJAa2Mp"
     },
     {
       "added_at": "2026-11-15 14:02:32",

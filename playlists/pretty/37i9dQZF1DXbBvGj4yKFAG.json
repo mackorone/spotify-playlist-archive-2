@@ -1,13 +1,29 @@
 {
   "description": "may include sad indie rock songs. ",
-  "num_followers": 114550,
+  "num_followers": 114555,
   "original_name": "side effects",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJ+Cf1F7aYqqDRQ7J0ims1B1vjTQ",
+  "snapshot_id": "AAAAACn/+CY1qgk8qALSWXDFE/1ouru8",
   "tracks": [
+    {
+      "added_at": "2026-12-16 22:07:49",
+      "album": {
+        "name": "Half Life",
+        "url": "https://open.spotify.com/album/2KB09NSeTKLOZSK8GKYTcT"
+      },
+      "artists": [
+        {
+          "name": "Allison Lorenzen",
+          "url": "https://open.spotify.com/artist/7dxUhk4hThNRAyXJXdGK9T"
+        }
+      ],
+      "duration_ms": 276984,
+      "name": "Half Life",
+      "url": "https://open.spotify.com/track/3hLqXovZIiSNQG03g9SuVv"
+    },
     {
       "added_at": "2026-12-04 05:02:43",
       "album": {

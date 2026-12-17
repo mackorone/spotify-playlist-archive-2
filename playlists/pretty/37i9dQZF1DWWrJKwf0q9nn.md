@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWrJKwf0q9nn.md) - [plain]
 
 > Wekelijkse update! Cover: Bebe Rexha
 
-[Spotify](https://open.spotify.com/user/spotify) - 156,254 likes - 99 songs - 5 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 156,249 likes - 99 songs - 5 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWrJKwf0q9nn.md) - [plain]
 | 98 | [Rinse & Repeat \(Again\)](https://open.spotify.com/track/1LIpl58FE75TGjyTz7AKTY) | [Kolter](https://open.spotify.com/artist/2Invsp3HSrAeJy4u7Retry), [Riton](https://open.spotify.com/artist/7i9j813KFoSBMldGqlh2Z1), [Kah\-Lo](https://open.spotify.com/artist/59iOp415oyqGlBHyAhu4z3) | [Rinse & Repeat \(Again\)](https://open.spotify.com/album/6Be8HD5xgudGGLvAdZsLfP) | 2:40 |
 | 99 | [Staring At The Sun](https://open.spotify.com/track/7J0kkgb99OIb3a7IJb6SDT) | [FISHER](https://open.spotify.com/artist/1VJ0briNOlXRtJUAzoUJdt), [LAUREL](https://open.spotify.com/artist/6y6iXD929Jqq0xc6lgwhl1) | [Staring At The Sun](https://open.spotify.com/album/4uUYfu9Qtnt5RiTZnPDceK) | 3:21 |
 
-Snapshot ID: `AAAAADaEp224pFP8ELoHTNOPzgQMrB9f`
+Snapshot ID: `AAAAAKDV0Bsm5yZOsrGWK98Fyy426G8D`

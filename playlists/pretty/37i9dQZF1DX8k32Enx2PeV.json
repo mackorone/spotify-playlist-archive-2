@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Tr\u00f3pico y vanguardia! Deja que la brisa impulse tu esp\u00edritu.",
-  "num_followers": 18015,
+  "num_followers": 18024,
   "original_name": "Palmera",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAF6pnJkklkn5fLwsdjYm4jKhslqT",
+  "snapshot_id": "AAAAAKQl0gB2izx7Qc0Yu9JBIc/hTEiB",
   "tracks": [
     {
       "added_at": "2026-12-11 05:02:34",
@@ -659,22 +659,6 @@
     {
       "added_at": "2026-12-11 05:02:34",
       "album": {
-        "name": "PorquE Si Te QuedAs",
-        "url": "https://open.spotify.com/album/54zZai5zPTfVxRxpi8i4R8"
-      },
-      "artists": [
-        {
-          "name": "Juliana",
-          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
-        }
-      ],
-      "duration_ms": 179166,
-      "name": "PorquE Si Te QuedAs",
-      "url": "https://open.spotify.com/track/32fkaxjxY0MXP5WyovCWC8"
-    },
-    {
-      "added_at": "2026-12-11 05:02:34",
-      "album": {
         "name": "Me Enamor\u00f3",
         "url": "https://open.spotify.com/album/4ZZcvqDxBYczui7RbD9Vaf"
       },
@@ -687,6 +671,22 @@
       "duration_ms": 154411,
       "name": "Me Enamor\u00f3",
       "url": "https://open.spotify.com/track/3eQBHY5d4ZmKgyPhPWSWn8"
+    },
+    {
+      "added_at": "2026-12-11 05:02:34",
+      "album": {
+        "name": "PorquE Si Te QuedAs",
+        "url": "https://open.spotify.com/album/54zZai5zPTfVxRxpi8i4R8"
+      },
+      "artists": [
+        {
+          "name": "Juliana",
+          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
+        }
+      ],
+      "duration_ms": 179166,
+      "name": "PorquE Si Te QuedAs",
+      "url": "https://open.spotify.com/track/32fkaxjxY0MXP5WyovCWC8"
     },
     {
       "added_at": "2026-12-11 05:02:34",
@@ -1355,26 +1355,6 @@
     {
       "added_at": "2026-12-11 05:02:34",
       "album": {
-        "name": "RAYAO",
-        "url": "https://open.spotify.com/album/4gu2saLiu6ONiVDdUqh05y"
-      },
-      "artists": [
-        {
-          "name": "Dawer X Damper",
-          "url": "https://open.spotify.com/artist/4OGeO4jU4OMK0kWh69UhtY"
-        },
-        {
-          "name": "Mr. Saik",
-          "url": "https://open.spotify.com/artist/7fzjOp0zWBmu7M5R7kZW60"
-        }
-      ],
-      "duration_ms": 195272,
-      "name": "RAYAO",
-      "url": "https://open.spotify.com/track/7yLbPwEb8X7QC63MiJ8ojq"
-    },
-    {
-      "added_at": "2026-12-11 05:02:34",
-      "album": {
         "name": "Cosas del Destino",
         "url": "https://open.spotify.com/album/3ZmmsX6h0h1RYZFqlAcWy3"
       },
@@ -1391,6 +1371,26 @@
       "duration_ms": 214129,
       "name": "Cosas del Destino",
       "url": "https://open.spotify.com/track/4scXnDwua2yWqwDzTb3MEE"
+    },
+    {
+      "added_at": "2026-12-11 05:02:34",
+      "album": {
+        "name": "RAYAO",
+        "url": "https://open.spotify.com/album/4gu2saLiu6ONiVDdUqh05y"
+      },
+      "artists": [
+        {
+          "name": "Dawer X Damper",
+          "url": "https://open.spotify.com/artist/4OGeO4jU4OMK0kWh69UhtY"
+        },
+        {
+          "name": "Mr. Saik",
+          "url": "https://open.spotify.com/artist/7fzjOp0zWBmu7M5R7kZW60"
+        }
+      ],
+      "duration_ms": 195272,
+      "name": "RAYAO",
+      "url": "https://open.spotify.com/track/7yLbPwEb8X7QC63MiJ8ojq"
     },
     {
       "added_at": "2026-12-11 05:02:34",

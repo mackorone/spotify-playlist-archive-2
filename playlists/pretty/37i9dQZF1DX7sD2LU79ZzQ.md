@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7sD2LU79ZzQ.md) - [plain]
 
 > Lagu\-lagu terkini yang sedang beranjak menjadi hit\. Cover: Rio Lashkart
 
-[Spotify](https://open.spotify.com/user/spotify) - 153,836 likes - 100 songs - 6 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 153,844 likes - 100 songs - 6 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7sD2LU79ZzQ.md) - [plain]
 | 99 | [Versi Terbaik](https://open.spotify.com/track/7eoIAp85ttwVf7ZZLxBpD7) | [Alisha Dira](https://open.spotify.com/artist/7HGA1yaatBdtc7N7S7gPFi) | [Versi Terbaik](https://open.spotify.com/album/4Ubw0cWnPyCpFGhGHT0aK8) | 2:42 |
 | 100 | [Somebody New](https://open.spotify.com/track/1SjddSnUL8WYpT6LcdQDGV) | [Amanda Caesa](https://open.spotify.com/artist/6Vcmx2wpCJzynUTes1ZGP1) | [Cute Talks](https://open.spotify.com/album/7qH5Vh3I86TKjttbUBW0Fg) | 2:53 |
 
-Snapshot ID: `AAAAAPDsfZBveg0RMZXTk5yFAjr5Ij+0`
+Snapshot ID: `AAAAACOIL92u4+wKd3aMTT6G84o3CQFo`

@@ -1,12 +1,12 @@
 {
   "description": "Allerbeste songs uit de 60's. Cover: Shocking Blue",
-  "num_followers": 56238,
+  "num_followers": 56240,
   "original_name": "60's Allerbeste",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIk9wxcLHVgSfKJV//IA1Nzd/IUc",
+  "snapshot_id": "AAAAAIDVAjPoJq/01xdyCiX/wUOAYisd",
   "tracks": [
     {
       "added_at": "2020-04-20 05:39:13",
@@ -191,22 +191,6 @@
     {
       "added_at": "2020-04-20 05:39:13",
       "album": {
-        "name": "If You Can Believe Your Eyes & Ears",
-        "url": "https://open.spotify.com/album/76oMr4Y2pOtcrvZLc2ZikF"
-      },
-      "artists": [
-        {
-          "name": "The Mamas & The Papas",
-          "url": "https://open.spotify.com/artist/1bs7HoMkSyQwcobCpE9KpN"
-        }
-      ],
-      "duration_ms": 162373,
-      "name": "California Dreamin' - Single Version",
-      "url": "https://open.spotify.com/track/4s6LhHAV5SEsOV0lC2tjvJ"
-    },
-    {
-      "added_at": "2020-04-20 05:39:13",
-      "album": {
         "name": "The Beatles 1967 - 1970 (Remastered 2009)",
         "url": "https://open.spotify.com/album/1cTeNkeINtXiaMLlashAKs"
       },
@@ -219,6 +203,22 @@
       "duration_ms": 431333,
       "name": "Hey Jude - Remastered 2009",
       "url": "https://open.spotify.com/track/3m7V717IKZqZLW5qUIOxdD"
+    },
+    {
+      "added_at": "2020-04-20 05:39:13",
+      "album": {
+        "name": "If You Can Believe Your Eyes & Ears",
+        "url": "https://open.spotify.com/album/76oMr4Y2pOtcrvZLc2ZikF"
+      },
+      "artists": [
+        {
+          "name": "The Mamas & The Papas",
+          "url": "https://open.spotify.com/artist/1bs7HoMkSyQwcobCpE9KpN"
+        }
+      ],
+      "duration_ms": 162373,
+      "name": "California Dreamin' - Single Version",
+      "url": "https://open.spotify.com/track/4s6LhHAV5SEsOV0lC2tjvJ"
     },
     {
       "added_at": "2020-04-20 05:39:13",
@@ -719,22 +719,6 @@
     {
       "added_at": "2020-04-20 05:39:13",
       "album": {
-        "name": "Soul Men",
-        "url": "https://open.spotify.com/album/1DThdjKvkvxYaqlDUnQGzK"
-      },
-      "artists": [
-        {
-          "name": "Sam & Dave",
-          "url": "https://open.spotify.com/artist/2BVYdY4PyfCF9z4NrkhEB2"
-        }
-      ],
-      "duration_ms": 159000,
-      "name": "Soul Man",
-      "url": "https://open.spotify.com/track/4eGHlplaq1ME8oetnTuFFf"
-    },
-    {
-      "added_at": "2020-04-20 05:39:13",
-      "album": {
         "name": "Beatles For Sale (Remastered 2009)",
         "url": "https://open.spotify.com/album/1vANZV20H5B4Fk6yf7Ot9a"
       },
@@ -763,6 +747,22 @@
       "duration_ms": 194044,
       "name": "Scarborough Fair / Canticle",
       "url": "https://open.spotify.com/track/3g2fYZW5v2od8KIF7VktT0"
+    },
+    {
+      "added_at": "2020-04-20 05:39:13",
+      "album": {
+        "name": "Soul Men",
+        "url": "https://open.spotify.com/album/1DThdjKvkvxYaqlDUnQGzK"
+      },
+      "artists": [
+        {
+          "name": "Sam & Dave",
+          "url": "https://open.spotify.com/artist/2BVYdY4PyfCF9z4NrkhEB2"
+        }
+      ],
+      "duration_ms": 159000,
+      "name": "Soul Man",
+      "url": "https://open.spotify.com/track/4eGHlplaq1ME8oetnTuFFf"
     },
     {
       "added_at": "2020-04-20 05:39:13",
@@ -1431,22 +1431,6 @@
     {
       "added_at": "2020-04-20 05:39:13",
       "album": {
-        "name": "Golden Years Of Dutch Pop Music - The Seventies Part 1",
-        "url": "https://open.spotify.com/album/42oyZSne2OweDvqc6FbbXA"
-      },
-      "artists": [
-        {
-          "name": "Amsterdam",
-          "url": "https://open.spotify.com/artist/6TTSJIGLyzAX89uosF0Y6C"
-        }
-      ],
-      "duration_ms": 182640,
-      "name": "Lucy Lucy",
-      "url": "https://open.spotify.com/track/1GxuFdqy4sypkNXMisSt6A"
-    },
-    {
-      "added_at": "2020-04-20 05:39:13",
-      "album": {
         "name": "Golden Years Of Dutch Pop Music",
         "url": "https://open.spotify.com/album/0yU3RDsvuuY2rtfmKUxDR8"
       },
@@ -1475,6 +1459,22 @@
       "duration_ms": 208760,
       "name": "World Of Birds",
       "url": "https://open.spotify.com/track/79BmVIS5V8haqoLTZhufXO"
+    },
+    {
+      "added_at": "2020-04-20 05:39:13",
+      "album": {
+        "name": "Golden Years Of Dutch Pop Music - The Seventies Part 1",
+        "url": "https://open.spotify.com/album/42oyZSne2OweDvqc6FbbXA"
+      },
+      "artists": [
+        {
+          "name": "Amsterdam",
+          "url": "https://open.spotify.com/artist/6TTSJIGLyzAX89uosF0Y6C"
+        }
+      ],
+      "duration_ms": 182640,
+      "name": "Lucy Lucy",
+      "url": "https://open.spotify.com/track/1GxuFdqy4sypkNXMisSt6A"
     },
     {
       "added_at": "2020-04-20 05:39:13",
@@ -1512,22 +1512,6 @@
       "added_at": "2020-04-20 05:39:13",
       "album": {
         "name": "Golden Years Of Dutch Pop Music",
-        "url": "https://open.spotify.com/album/55BmSET4xNWy6V60sQ3Y4Y"
-      },
-      "artists": [
-        {
-          "name": "Golden Earring",
-          "url": "https://open.spotify.com/artist/1iTlOqIrZy8DlvCPJY2sjS"
-        }
-      ],
-      "duration_ms": 135173,
-      "name": "If You Leave Me",
-      "url": "https://open.spotify.com/track/7ctxraleUGNB0HdFCWoK5d"
-    },
-    {
-      "added_at": "2020-04-20 05:39:13",
-      "album": {
-        "name": "Golden Years Of Dutch Pop Music",
         "url": "https://open.spotify.com/album/0yU3RDsvuuY2rtfmKUxDR8"
       },
       "artists": [
@@ -1539,6 +1523,22 @@
       "duration_ms": 198080,
       "name": "I've Been Loving You So Long",
       "url": "https://open.spotify.com/track/2N18lIjY5OMHEJoW0f7PBO"
+    },
+    {
+      "added_at": "2020-04-20 05:39:13",
+      "album": {
+        "name": "Golden Years Of Dutch Pop Music",
+        "url": "https://open.spotify.com/album/55BmSET4xNWy6V60sQ3Y4Y"
+      },
+      "artists": [
+        {
+          "name": "Golden Earring",
+          "url": "https://open.spotify.com/artist/1iTlOqIrZy8DlvCPJY2sjS"
+        }
+      ],
+      "duration_ms": 135173,
+      "name": "If You Leave Me",
+      "url": "https://open.spotify.com/track/7ctxraleUGNB0HdFCWoK5d"
     },
     {
       "added_at": "2020-04-20 05:39:13",
@@ -1607,18 +1607,22 @@
     {
       "added_at": "2020-04-20 05:39:13",
       "album": {
-        "name": "What A Wonderful World",
-        "url": "https://open.spotify.com/album/19UoBHanqMth4tk0rFw5RJ"
+        "name": "The Essential Van Morrison",
+        "url": "https://open.spotify.com/album/0RXzDyBEGd2EGQTmv8cxQa"
       },
       "artists": [
         {
-          "name": "Louis Armstrong",
-          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+          "name": "Them",
+          "url": "https://open.spotify.com/artist/5BaHqGtf6UAZnHfqdPaTDA"
+        },
+        {
+          "name": "Van Morrison",
+          "url": "https://open.spotify.com/artist/44NX2ffIYHr6D4n7RaZF7A"
         }
       ],
-      "duration_ms": 137520,
-      "name": "What A Wonderful World",
-      "url": "https://open.spotify.com/track/1qCQTy0fTXerET4x8VHyr9"
+      "duration_ms": 156800,
+      "name": "Gloria (feat. Van Morrison) - Stereo Version",
+      "url": "https://open.spotify.com/track/1DKyFVzIh1oa1fFnEmTkIl"
     }
   ],
   "unique_name": "60's Allerbeste",

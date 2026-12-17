@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4DZAVUAwHMT.md) - [plain]
 
 > The UK's biggest rock playlist\. Cover: loveshy
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,449,552 likes - 79 songs - 4 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,449,475 likes - 79 songs - 4 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -88,4 +88,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4DZAVUAwHMT.md) - [plain]
 | 78 | [Attitude](https://open.spotify.com/track/3CFth9g2SUk7IpLYIazXTz) | [Villanelle](https://open.spotify.com/artist/3J9QwmRJDdn9Oq1fB6mfcF) | [Attitude](https://open.spotify.com/album/7g4PN2FFQHUcUmoNhLG3Z4) | 2:44 |
 | 79 | [Half A Chance](https://open.spotify.com/track/79slSa7CAgd5wAf276dKnx) | [WSTR](https://open.spotify.com/artist/0ofhRkasSdhp6LUs7tFcF7) | [Half A Chance](https://open.spotify.com/album/0xKas4RdTmNrrNPQDRRBdF) | 2:54 |
 
-Snapshot ID: `AAAAAJmPeu4BsBgEQbSNUYxIYdS13Cpb`
+Snapshot ID: `AAAAAKnm9rHx31gn6fhNwayHcXX9aF6b`

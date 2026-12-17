@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1PgTwYgvl4t.md) - [plain]
 
 > Get served with the best Nigerian worship songs\. Cover: Kaestrings
 
-[Spotify](https://open.spotify.com/user/spotify) - 138,453 likes - 100 songs - 15 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 138,527 likes - 100 songs - 15 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1PgTwYgvl4t.md) - [plain]
 | 99 | [Call Me One Hundred \(Spontaneous Worship\)](https://open.spotify.com/track/1mdSVLXx0KjDlVrJ5DP3QJ) | [Tomi Favored](https://open.spotify.com/artist/3ioczYyxauJe6sFCd300bZ), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [Call Me One Hundred \(Spontaneous Worship\)](https://open.spotify.com/album/3Q2FGSIvPi8PMdqgNMfsTP) | 3:08 |
 | 100 | [In Alignment](https://open.spotify.com/track/36dTH9M4YGFmRNStZCSUsY) | [Juwon Efanga](https://open.spotify.com/artist/6V4LrQ6h3RYv8nE76BXOQ6) | [In Alignment](https://open.spotify.com/album/1XdrE7pclRd04A4m7XNd0K) | 7:07 |
 
-Snapshot ID: `AAAAAGZLjCEpY8K09CLeQg8ysEwoSRaW`
+Snapshot ID: `AAAAAKBFdueLaYZa/lB1/ClGrnjdSr5v`

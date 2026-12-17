@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAD6mrTLGULibZ8JD6y/hEwe7nH7I",
+  "snapshot_id": "AAAAAMMqz+YnL7jvY6jUoAVhqfgYypf5",
   "tracks": [
     {
       "added_at": "2026-10-15 14:15:17",
@@ -267,22 +267,6 @@
     {
       "added_at": "2026-10-15 14:15:17",
       "album": {
-        "name": "EROS",
-        "url": "https://open.spotify.com/album/4ay1EPfn8KVGqO2CpV5Ws8"
-      },
-      "artists": [
-        {
-          "name": "LEE CHANHYUK",
-          "url": "https://open.spotify.com/artist/4RkTSLr5Qf79FfUkeaDKbl"
-        }
-      ],
-      "duration_ms": 240081,
-      "name": "Vivid LaLa Love",
-      "url": "https://open.spotify.com/track/6jl91VgNuRjpwO0MJQw29F"
-    },
-    {
-      "added_at": "2026-10-15 14:15:17",
-      "album": {
         "name": "HANA",
         "url": "https://open.spotify.com/album/7hX2fO4JjrObIF3u33pKM6"
       },
@@ -299,6 +283,22 @@
       "duration_ms": 216360,
       "name": "Thinkin' bout you",
       "url": "https://open.spotify.com/track/21DduanRJyq1KNV4h1DyWH"
+    },
+    {
+      "added_at": "2026-10-15 14:15:17",
+      "album": {
+        "name": "EROS",
+        "url": "https://open.spotify.com/album/4ay1EPfn8KVGqO2CpV5Ws8"
+      },
+      "artists": [
+        {
+          "name": "LEE CHANHYUK",
+          "url": "https://open.spotify.com/artist/4RkTSLr5Qf79FfUkeaDKbl"
+        }
+      ],
+      "duration_ms": 240081,
+      "name": "Vivid LaLa Love",
+      "url": "https://open.spotify.com/track/6jl91VgNuRjpwO0MJQw29F"
     },
     {
       "added_at": "2026-10-15 14:15:17",
@@ -479,22 +479,6 @@
     {
       "added_at": "2026-10-15 14:15:17",
       "album": {
-        "name": "love you more,",
-        "url": "https://open.spotify.com/album/3g2OiEeQKfggUe6ViYeLSC"
-      },
-      "artists": [
-        {
-          "name": "YOUHA",
-          "url": "https://open.spotify.com/artist/2lZFlNiQMLa2fuX3pkXcan"
-        }
-      ],
-      "duration_ms": 221373,
-      "name": "We",
-      "url": "https://open.spotify.com/track/0vuM2H3oow8eATaF2lXNMN"
-    },
-    {
-      "added_at": "2026-10-15 14:15:17",
-      "album": {
         "name": "City Lights",
         "url": "https://open.spotify.com/album/1ERqcew3rdwwhaLQUPpOfp"
       },
@@ -511,6 +495,22 @@
       "duration_ms": 229173,
       "name": "City Lights (Feat. Hash Swan)",
       "url": "https://open.spotify.com/track/02X3xsCCCtW0jwAXgvu5Mk"
+    },
+    {
+      "added_at": "2026-10-15 14:15:17",
+      "album": {
+        "name": "love you more,",
+        "url": "https://open.spotify.com/album/3g2OiEeQKfggUe6ViYeLSC"
+      },
+      "artists": [
+        {
+          "name": "YOUHA",
+          "url": "https://open.spotify.com/artist/2lZFlNiQMLa2fuX3pkXcan"
+        }
+      ],
+      "duration_ms": 221373,
+      "name": "We",
+      "url": "https://open.spotify.com/track/0vuM2H3oow8eATaF2lXNMN"
     },
     {
       "added_at": "2026-10-15 14:15:17",
@@ -535,8 +535,8 @@
     {
       "added_at": "2026-10-15 14:15:17",
       "album": {
-        "name": "SOUL LADY",
-        "url": "https://open.spotify.com/album/5rsgGy09HIAwtIy5oF5MhF"
+        "name": "timeabout,",
+        "url": "https://open.spotify.com/album/1cBAfX0otvkoIOI6HtOrAc"
       },
       "artists": [
         {
@@ -544,9 +544,9 @@
           "url": "https://open.spotify.com/artist/4RfI1z9u2xIc5Qnqac4JbO"
         }
       ],
-      "duration_ms": 215693,
-      "name": "SOUL LADY",
-      "url": "https://open.spotify.com/track/6at6MpTibyLqAYnBee95Ev"
+      "duration_ms": 207125,
+      "name": "Insomnia",
+      "url": "https://open.spotify.com/track/0AAEFC3RGirgzRFhi44Y79"
     },
     {
       "added_at": "2026-10-15 14:15:17",
@@ -615,8 +615,8 @@
     {
       "added_at": "2026-10-15 14:15:17",
       "album": {
-        "name": "timeabout,",
-        "url": "https://open.spotify.com/album/1cBAfX0otvkoIOI6HtOrAc"
+        "name": "SOUL LADY",
+        "url": "https://open.spotify.com/album/5rsgGy09HIAwtIy5oF5MhF"
       },
       "artists": [
         {
@@ -624,9 +624,9 @@
           "url": "https://open.spotify.com/artist/4RfI1z9u2xIc5Qnqac4JbO"
         }
       ],
-      "duration_ms": 207125,
-      "name": "Insomnia",
-      "url": "https://open.spotify.com/track/0AAEFC3RGirgzRFhi44Y79"
+      "duration_ms": 215693,
+      "name": "SOUL LADY",
+      "url": "https://open.spotify.com/track/6at6MpTibyLqAYnBee95Ev"
     },
     {
       "added_at": "2026-10-15 14:15:17",
@@ -951,22 +951,6 @@
     {
       "added_at": "2026-10-15 14:15:17",
       "album": {
-        "name": "Dancing in the dark",
-        "url": "https://open.spotify.com/album/1demoaTSF4LmwjuzgbMvzF"
-      },
-      "artists": [
-        {
-          "name": "YEOJIN(L\u221ena)",
-          "url": "https://open.spotify.com/artist/6T1L8TS6LeXIDHYnDAMHFe"
-        }
-      ],
-      "duration_ms": 168026,
-      "name": "Dancing in the dark",
-      "url": "https://open.spotify.com/track/4thTe1la1ryfo1aDqpg1xy"
-    },
-    {
-      "added_at": "2026-10-15 14:15:17",
-      "album": {
         "name": "HAPPEN",
         "url": "https://open.spotify.com/album/4xOOB79WcZuOoVwK06No1s"
       },
@@ -983,6 +967,22 @@
     {
       "added_at": "2026-10-15 14:15:17",
       "album": {
+        "name": "Dancing in the dark",
+        "url": "https://open.spotify.com/album/1demoaTSF4LmwjuzgbMvzF"
+      },
+      "artists": [
+        {
+          "name": "YEOJIN(L\u221ena)",
+          "url": "https://open.spotify.com/artist/6T1L8TS6LeXIDHYnDAMHFe"
+        }
+      ],
+      "duration_ms": 168026,
+      "name": "Dancing in the dark",
+      "url": "https://open.spotify.com/track/4thTe1la1ryfo1aDqpg1xy"
+    },
+    {
+      "added_at": "2026-10-15 14:15:17",
+      "album": {
         "name": "Lonely Night",
         "url": "https://open.spotify.com/album/7J61Jk6KpPRirh3rVPhuBg"
       },
@@ -995,6 +995,22 @@
       "duration_ms": 194373,
       "name": "Lonely Night",
       "url": "https://open.spotify.com/track/2zfXhLXmq96fp8eq1N4vm1"
+    },
+    {
+      "added_at": "2026-10-15 14:15:17",
+      "album": {
+        "name": "Blue City",
+        "url": "https://open.spotify.com/album/5h4sEVv5QR6It8d8Z5ff9E"
+      },
+      "artists": [
+        {
+          "name": "Nahee",
+          "url": "https://open.spotify.com/artist/5uTRxWUE0w5hHOui1lbQjD"
+        }
+      ],
+      "duration_ms": 231409,
+      "name": "Blue City",
+      "url": "https://open.spotify.com/track/2dKh3hfbIMlzORqhxtE3dk"
     },
     {
       "added_at": "2026-10-15 14:15:17",
@@ -1019,22 +1035,6 @@
     {
       "added_at": "2026-10-15 14:15:17",
       "album": {
-        "name": "Blue City",
-        "url": "https://open.spotify.com/album/5h4sEVv5QR6It8d8Z5ff9E"
-      },
-      "artists": [
-        {
-          "name": "Nahee",
-          "url": "https://open.spotify.com/artist/5uTRxWUE0w5hHOui1lbQjD"
-        }
-      ],
-      "duration_ms": 231409,
-      "name": "Blue City",
-      "url": "https://open.spotify.com/track/2dKh3hfbIMlzORqhxtE3dk"
-    },
-    {
-      "added_at": "2026-10-15 14:15:17",
-      "album": {
         "name": "Color of Night",
         "url": "https://open.spotify.com/album/36u4F4DHUfQc4Zli7TgHQN"
       },
@@ -1055,22 +1055,6 @@
     {
       "added_at": "2026-10-15 14:15:17",
       "album": {
-        "name": "I Just Wanna Dance - The 1st Mini Album",
-        "url": "https://open.spotify.com/album/5Zf2IZLgKbo9RcktqIQxpU"
-      },
-      "artists": [
-        {
-          "name": "Tiffany Young",
-          "url": "https://open.spotify.com/artist/2lkCfFklQDBPlQzS4tR3VP"
-        }
-      ],
-      "duration_ms": 214490,
-      "name": "TALK",
-      "url": "https://open.spotify.com/track/6O3XduvZiAgLpjeDnZ5sJ4"
-    },
-    {
-      "added_at": "2026-10-15 14:15:17",
-      "album": {
         "name": "Love visible",
         "url": "https://open.spotify.com/album/3dmMH1i3mcYmt4BJTIr3Dg"
       },
@@ -1083,6 +1067,22 @@
       "duration_ms": 185217,
       "name": "Love visible",
       "url": "https://open.spotify.com/track/0Oc6ktffxcdpFKfKYqLfxk"
+    },
+    {
+      "added_at": "2026-10-15 14:15:17",
+      "album": {
+        "name": "I Just Wanna Dance - The 1st Mini Album",
+        "url": "https://open.spotify.com/album/5Zf2IZLgKbo9RcktqIQxpU"
+      },
+      "artists": [
+        {
+          "name": "Tiffany Young",
+          "url": "https://open.spotify.com/artist/2lkCfFklQDBPlQzS4tR3VP"
+        }
+      ],
+      "duration_ms": 214490,
+      "name": "TALK",
+      "url": "https://open.spotify.com/track/6O3XduvZiAgLpjeDnZ5sJ4"
     },
     {
       "added_at": "2026-10-15 14:15:17",
@@ -1171,18 +1171,18 @@
     {
       "added_at": "2026-10-15 14:15:17",
       "album": {
-        "name": "Rainbow note",
-        "url": "https://open.spotify.com/album/2pOvHZiXW7mYbeQaDRrZgp"
+        "name": "WJ STAY?",
+        "url": "https://open.spotify.com/album/0ty0TBeM5B8HU6hzOdjz4f"
       },
       "artists": [
         {
-          "name": "Rainbow note",
-          "url": "https://open.spotify.com/artist/5qgNxAqFqHpGVqZQHvrm17"
+          "name": "WJSN",
+          "url": "https://open.spotify.com/artist/6hhqsQZhtp9hfaZhSd0VSD"
         }
       ],
-      "duration_ms": 212137,
-      "name": "Venus",
-      "url": "https://open.spotify.com/track/1o3zYtXOalCmiSl6CIij0p"
+      "duration_ms": 214847,
+      "name": "You Got",
+      "url": "https://open.spotify.com/track/4RCstQ4YjgYnjGEu0X2BxP"
     },
     {
       "added_at": "2026-10-15 14:15:17",
@@ -1203,34 +1203,18 @@
     {
       "added_at": "2026-10-15 14:15:17",
       "album": {
-        "name": "WJ STAY?",
-        "url": "https://open.spotify.com/album/0ty0TBeM5B8HU6hzOdjz4f"
+        "name": "Rainbow note",
+        "url": "https://open.spotify.com/album/2pOvHZiXW7mYbeQaDRrZgp"
       },
       "artists": [
         {
-          "name": "WJSN",
-          "url": "https://open.spotify.com/artist/6hhqsQZhtp9hfaZhSd0VSD"
+          "name": "Rainbow note",
+          "url": "https://open.spotify.com/artist/5qgNxAqFqHpGVqZQHvrm17"
         }
       ],
-      "duration_ms": 214847,
-      "name": "You Got",
-      "url": "https://open.spotify.com/track/4RCstQ4YjgYnjGEu0X2BxP"
-    },
-    {
-      "added_at": "2026-10-15 14:15:17",
-      "album": {
-        "name": "Typhoon Family, Pt. 4 (Original Soundtrack)",
-        "url": "https://open.spotify.com/album/3t10HzKUKgOls7N5MRKgv0"
-      },
-      "artists": [
-        {
-          "name": "Lee WonSeok",
-          "url": "https://open.spotify.com/artist/6hczBkysKbmnU1K1aO5S8Z"
-        }
-      ],
-      "duration_ms": 214000,
-      "name": "Once again, With you",
-      "url": "https://open.spotify.com/track/31zBA8IjlBAcO261hgEtcV"
+      "duration_ms": 212137,
+      "name": "Venus",
+      "url": "https://open.spotify.com/track/1o3zYtXOalCmiSl6CIij0p"
     },
     {
       "added_at": "2026-10-15 14:15:17",
@@ -1247,6 +1231,22 @@
       "duration_ms": 294308,
       "name": "You always - Digging Club Seoul Ver.",
       "url": "https://open.spotify.com/track/0FezNsbNxAez1YvGkSd1Bu"
+    },
+    {
+      "added_at": "2026-10-15 14:15:17",
+      "album": {
+        "name": "Typhoon Family, Pt. 4 (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/3t10HzKUKgOls7N5MRKgv0"
+      },
+      "artists": [
+        {
+          "name": "Lee WonSeok",
+          "url": "https://open.spotify.com/artist/6hczBkysKbmnU1K1aO5S8Z"
+        }
+      ],
+      "duration_ms": 214000,
+      "name": "Once again, With you",
+      "url": "https://open.spotify.com/track/31zBA8IjlBAcO261hgEtcV"
     },
     {
       "added_at": "2026-10-15 14:15:17",
@@ -1539,22 +1539,6 @@
     {
       "added_at": "2026-10-15 14:15:17",
       "album": {
-        "name": "The Line",
-        "url": "https://open.spotify.com/album/2Tx44eXDJWizJFcVXceY29"
-      },
-      "artists": [
-        {
-          "name": "Kim Hyun Chul",
-          "url": "https://open.spotify.com/artist/39Jf69SNjTiIQfCQyLh4Gb"
-        }
-      ],
-      "duration_ms": 203573,
-      "name": "It`s Been A While (Maxim City Summer Life c.f)",
-      "url": "https://open.spotify.com/track/6bsLkQX7R4JZdROpG9EmVl"
-    },
-    {
-      "added_at": "2026-10-15 14:15:17",
-      "album": {
         "name": "Dance with me",
         "url": "https://open.spotify.com/album/5Sc06S5Xx70hzYNyOlUT68"
       },
@@ -1567,6 +1551,22 @@
       "duration_ms": 210789,
       "name": "Dance with me",
       "url": "https://open.spotify.com/track/5FjWYxObr9sutnoyn0zFg2"
+    },
+    {
+      "added_at": "2026-10-15 14:15:17",
+      "album": {
+        "name": "The Line",
+        "url": "https://open.spotify.com/album/2Tx44eXDJWizJFcVXceY29"
+      },
+      "artists": [
+        {
+          "name": "Kim Hyun Chul",
+          "url": "https://open.spotify.com/artist/39Jf69SNjTiIQfCQyLh4Gb"
+        }
+      ],
+      "duration_ms": 203573,
+      "name": "It`s Been A While (Maxim City Summer Life c.f)",
+      "url": "https://open.spotify.com/track/6bsLkQX7R4JZdROpG9EmVl"
     },
     {
       "added_at": "2026-10-15 14:15:17",

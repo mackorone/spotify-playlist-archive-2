@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 
 > Brand new music from L.A.B., Justice, Djo,  X CLUB, KETTAMA, Te Wehi + more
 
-[Spotify](https://open.spotify.com/user/spotify) - 464,004 likes - 70 songs - 3 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 463,990 likes - 70 songs - 3 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 | 69 | [Ecstasy \(on me\)](https://open.spotify.com/track/7cyxcXGcXRbSBQzHbW8ClH) | [Jawnino](https://open.spotify.com/artist/0nnECIkl6LBEbZdov3nTEj), [jackzebra](https://open.spotify.com/artist/5zIE5XrsBLymJoVVYznZlL) | [Ecstasy \(on me\)](https://open.spotify.com/album/6Vwo1kOXJq7KDG7psWU77n) | 3:05 |
 | 70 | [Sleepless](https://open.spotify.com/track/7kz5IQJq64yEYnQZIEAA6E) | [PINES](https://open.spotify.com/artist/3SL3PIAghJvyjrCZkZQXhZ) | [Sleepless](https://open.spotify.com/album/2O6qz97WPF0S4nCi9Gex4Z) | 2:37 |
 
-Snapshot ID: `AAAAAHLbRjox2NgwUpTkxyz2zsR2tRGa`
+Snapshot ID: `AAAAAFBVIC2wRjlXbFlkayq8EtWQEf62`

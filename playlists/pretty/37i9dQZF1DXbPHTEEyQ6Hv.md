@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbPHTEEyQ6Hv.md) - [plain]
 
 > A calm and relaxing Christmas piano soundtrack for the Holidays
 
-[Spotify](https://open.spotify.com/user/spotify) - 760,311 likes - 107 songs - 4 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 760,896 likes - 107 songs - 4 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -116,4 +116,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbPHTEEyQ6Hv.md) - [plain]
 | 106 | [Mary, Did You Know?](https://open.spotify.com/track/36oJLgj5hsn1aFhm9zNwJV) | [Joseph McGrahl](https://open.spotify.com/artist/6PlWx5ZUw2UWUIltBfrNrH) | [Mary, Did You Know?](https://open.spotify.com/album/7rgdBOf7jFMiqGXDjxoa7T) | 3:30 |
 | 107 | [I'll Send You a Letter](https://open.spotify.com/track/5kRFyS1djRYnDQfIf9gZBY) | [Johannes Bornlöf](https://open.spotify.com/artist/1yLIaxyVkZnLMXhfRSYEjV) | [I'll Send You a Letter](https://open.spotify.com/album/7M5nfPmJ94z1NlhlNRond9) | 2:15 |
 
-Snapshot ID: `AAAAAJk9TQT5m76iuOWUHEMHBwLmhyEZ`
+Snapshot ID: `AAAAAHZkqVIHBK62ednNZSWQ52tERi1i`

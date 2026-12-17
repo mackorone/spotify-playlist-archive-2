@@ -142,4 +142,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTEvftu9yFoF.md) - [plain]
 | 132 | [The Asset](https://open.spotify.com/track/3j6PyvJXxISbQjyLCQohtb) | [Ludwig Göransson](https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL) | [The Mandalorian: Chapter 1 \(Original Score\)](https://open.spotify.com/album/4xFmHg5dYvaqmn9ZNQpjWL) | 1:35 |
 | 133 | [Hey Mando!](https://open.spotify.com/track/5VYWqoXSXY26NYW68hMWwa) | [Ludwig Göransson](https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL) | [The Mandalorian: Chapter 1 \(Original Score\)](https://open.spotify.com/album/4xFmHg5dYvaqmn9ZNQpjWL) | 2:13 |
 
-Snapshot ID: `AAAAAI5w+sUnRNh4pn14le+zuxfRlAc5`
+Snapshot ID: `AAAAAD+jb83jXX2w6gk9ZZYnl+XrVB8e`

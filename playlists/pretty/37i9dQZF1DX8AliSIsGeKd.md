@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 
 > The best new electronic music\. Cover: KAUFMANN
 
-[Spotify](https://open.spotify.com/user/spotify) - 762,669 likes - 90 songs - 6 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 762,707 likes - 90 songs - 6 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 | 89 | [RAS](https://open.spotify.com/track/6FIRh2e8angcvtYg41X2Lw) | [Function](https://open.spotify.com/artist/6eu3TBnYM3SrkUU59SFhgp), [Tommy Four Seven](https://open.spotify.com/artist/3AxgXLivpM1GoOVMjMgsId) | [Stratum III](https://open.spotify.com/album/033ft89Y3OEq0OYkvhomrL) | 8:09 |
 | 90 | [Baby](https://open.spotify.com/track/1N0CkZErfglx4ASEkHEAKL) | [Partiboi69](https://open.spotify.com/artist/0CutULGVZ24wOr1HHYoEOL) | [Life Extension](https://open.spotify.com/album/0XeZMgWdBJ3BxSQn7to4JF) | 4:00 |
 
-Snapshot ID: `AAAAAEj6fxuxgdzmTdQUW8fCftjmEBIn`
+Snapshot ID: `AAAAAEfEvY23hvhy3yvam52CJMgjI52t`

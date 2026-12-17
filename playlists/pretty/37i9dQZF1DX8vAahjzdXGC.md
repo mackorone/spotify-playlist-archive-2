@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 
 > Rilisan baru pekan ini dari Budi Doremi, Warren Hue, NIKI, Justice, Djo, Post Malone, Leon Thomas dan masih banyak lagi dari dalam dan mancanegara.
 
-[Spotify](https://open.spotify.com/user/spotify) - 254,841 likes - 85 songs - 5 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 254,811 likes - 85 songs - 5 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 | 84 | [ELEVATION](https://open.spotify.com/track/4YIOA9WcC2wjir3cZmv57e) | [Samuel A\. Budiono](https://open.spotify.com/artist/5CRtsRFTWyMOrTHSVmynQB) | [ELEVATION](https://open.spotify.com/album/16a8XZyvAQGu4wy6r4579A) | 4:05 |
 | 85 | [seeya!](https://open.spotify.com/track/05eyzI6PQWN41e1PuUIJcP) | [FatierKzr](https://open.spotify.com/artist/6ty5DmTDCU289Ceyd2Oa8R), [aara](https://open.spotify.com/artist/3uaRKtQWfKwUVk4enOpPuz) | [seeya!](https://open.spotify.com/album/2Ad2VlEJzQJJgIzucumPFb) | 2:28 |
 
-Snapshot ID: `AAAAAFfbuEZ3A0+qRWlXAs87FQDd3nWV`
+Snapshot ID: `AAAAAJ4u15lNRNbWijtIzPDF+zWzBFFT`

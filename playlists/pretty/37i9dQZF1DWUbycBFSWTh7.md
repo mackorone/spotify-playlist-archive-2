@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUbycBFSWTh7.md) - [plain]
 
 > get into the groove with a selection of new underground deep house
 
-[Spotify](https://open.spotify.com/user/spotify) - 235,773 likes - 150 songs - 13 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 235,769 likes - 150 songs - 13 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUbycBFSWTh7.md) - [plain]
 | 149 | [No Use \- Crackazat Remix](https://open.spotify.com/track/6O76IXn59hsVlZnp9aXcuW) | [Jazzanova](https://open.spotify.com/artist/0nTErwSOllrcUWt3knOG2T), [Clara Hill](https://open.spotify.com/artist/4RHulYLsymySn2JlGzyXfc), [Crackazat](https://open.spotify.com/artist/2PagBkTVHoKFjuxtCJp3As) | [No Use \(Crackazat Remix\)](https://open.spotify.com/album/25OIfxIuQ9vVedMvh4P8ID) | 5:48 |
 | 150 | [Loss \- Mr\. G's Raw Dub](https://open.spotify.com/track/6yVOkK6DWRZ8GEqdMKT1gH) | [Scuba](https://open.spotify.com/artist/48hZklIMPklae2Mssfp8Cx), [SCB](https://open.spotify.com/artist/7wXzAJOG2A0jtJXh5VucxT), [Mr\. G](https://open.spotify.com/artist/1xietQVw6iUIK01sfhmWSN) | [Loss \(Mr\. G's Raw Dub\)](https://open.spotify.com/album/3KIyMbsvumiVKXUNCMQvQ3) | 5:46 |
 
-Snapshot ID: `AAAAAMVf6wWG2PWjCeCR1b+f/QDtiAEU`
+Snapshot ID: `AAAAAHcdvRLbBGElIAUFd4YuT21jur0Z`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV1aMSQY91oR.md) - [plain]
 
 > The latest in hip\-hop, refreshed weekly\. Cover: Wale
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,597 likes - 49 songs - 2 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,610 likes - 49 songs - 2 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV1aMSQY91oR.md) - [plain]
 | 48 | [TF? \(from GTAVI: The Album\)](https://open.spotify.com/track/5W73OtEOh5QPw3GpUwZ4mI) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [TF? \(from GTAVI: The Album\)](https://open.spotify.com/album/2W6l92kY78JzbaUnreRMEp) | 2:42 |
 | 49 | [AKs](https://open.spotify.com/track/5RWzL5dYMN9lmO9MQ4jnIG) | [Tee Grizzley](https://open.spotify.com/artist/6AUl0ykLLpvTktob97x9hO) | [AKs](https://open.spotify.com/album/10EhcATpZADXl20HPlGANV) | 4:04 |
 
-Snapshot ID: `AAAAAGdg9d6NzGMgjqZadXJ1Liq+dxIZ`
+Snapshot ID: `AAAAAAhwvI80ie1acblMZcWj/hgPedcB`

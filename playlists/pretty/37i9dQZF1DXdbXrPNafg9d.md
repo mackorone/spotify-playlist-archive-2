@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 
 > The BEST new music every Friday, by INDIE EDITORS Cover: Racing Mount Pleasant
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,285,354 likes - 200 songs - 11 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,285,300 likes - 200 songs - 11 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 | 199 | [INNER CHILD](https://open.spotify.com/track/0cINKG9O5F3Tx1hKPcYZlr) | [LAUNDRY DAY](https://open.spotify.com/artist/0SwK6bwzmGkViNoxSbJ5Mk) | [4x4](https://open.spotify.com/album/5D8FVVVotEixYMIxoSl3cH) | 3:21 |
 | 200 | [Gay Witchcraft](https://open.spotify.com/track/5iAUMO1NyTPEorQ3f3vSJX) | [Claud](https://open.spotify.com/artist/5MaQlvNGOaTj39apHsXVq1) | [Me and the Music](https://open.spotify.com/album/4z815sIdN6BdCRbF5kWTKW) | 3:41 |
 
-Snapshot ID: `AAAAANryTViWdS1KVJDFi1y2R84wqkVV`
+Snapshot ID: `AAAAAI1/WEAR02XNZDQR634fD6T8H340`

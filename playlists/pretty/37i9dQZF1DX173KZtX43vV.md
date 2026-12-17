@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX173KZtX43vV.md) - [plain]
 
 > The newest arrivals\. Cover: Mr Eazi
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,672 likes - 44 songs - 2 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,674 likes - 44 songs - 2 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,4 +53,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX173KZtX43vV.md) - [plain]
 | 43 | [Make Believe](https://open.spotify.com/track/0N4JxtdETqSd3PtBN8cKQQ) | [Curtisy](https://open.spotify.com/artist/5VMnilBpX9s4C1HBnTCX35) | [Make Believe](https://open.spotify.com/album/6vp5vLGlxliWYTfqV7Oh8O) | 2:01 |
 | 44 | [Apple Watch](https://open.spotify.com/track/1RamWACNhtiKu6dSe8TfAy) | [Carns Hill](https://open.spotify.com/artist/0BKkDZjC4e9k36ZvLM3DAm), [K\-Trap](https://open.spotify.com/artist/39XT9gMoNmMCOlvTTR273m) | [Apple Watch](https://open.spotify.com/album/4KKagAKIWR7VP0E3MFjcHD) | 2:13 |
 
-Snapshot ID: `AAAAANVdDHmD1P+zwkVN9OQ/1qppdInw`
+Snapshot ID: `AAAAAAHx9copFlr+R6tpO76ekv3Bogw9`

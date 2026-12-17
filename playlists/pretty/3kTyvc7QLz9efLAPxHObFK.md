@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 
 > 
 
-[Jesseka](https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6) - 18 likes - 3,307 songs - 7 day 1 hr 40 min
+[Jesseka](https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6) - 18 likes - 3,309 songs - 7 day 1 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3315,5 +3315,7 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 | 3305 | [BASS GOES DOWN](https://open.spotify.com/track/22w8jMC3DPTYOVfqOfbUdT) | [Coldax](https://open.spotify.com/artist/3tvxgwBiEJppR8l3pGgAeZ) | [BASS GOES DOWN](https://open.spotify.com/album/3GzQSru2CAYg772EZ0xZYS) | 2:15 |
 | 3306 | [Keep Playing](https://open.spotify.com/track/3cnk2F8WBcfizsB6j6xYDF) | [Detailed](https://open.spotify.com/artist/4iqEVZEav7vIiv1HStr6Gx) | [Bring It In EP](https://open.spotify.com/album/3Ob3BrysfCRNj5x22DuigL) | 2:45 |
 | 3307 | [HYPNOTIZED](https://open.spotify.com/track/4gKYnWlGiZVbgwhsNDT69V) | [Andy the Core](https://open.spotify.com/artist/3GEDzLFDpKR3tsq72ZRTP7), [NOXKALL](https://open.spotify.com/artist/6go339Ce57ugxlrOxR4LZJ) | [HYPNOTIZED](https://open.spotify.com/album/2GromSVYb8B9h9kLbXD1Oc) | 2:35 |
+| 3308 | [Milano](https://open.spotify.com/track/5zXJ0W534E969nKPaiKOhW) | [Devin Wild](https://open.spotify.com/artist/4ksdbwHbqSmv7sWP3W6L21), [The Purge](https://open.spotify.com/artist/4CyjDlfEi7Sb4NLgWP0x3w) | [Milano](https://open.spotify.com/album/5QOZniDI91kfekZUZDxbAi) | 3:42 |
+| 3309 | [EXECUTED](https://open.spotify.com/track/6i9kA1HXkWOsBikkyDUM9J) | [Revelation](https://open.spotify.com/artist/4xSp6WltH5N47OrAu4pjKw), [Damaxy](https://open.spotify.com/artist/7iH754eigCrs80sQ08MFAx), [Detailed](https://open.spotify.com/artist/4iqEVZEav7vIiv1HStr6Gx) | [THE LAST LIVE EP](https://open.spotify.com/album/6UX13WwlGcFUik4Qmk844m) | 3:07 |
 
-Snapshot ID: `AAANZMFhWlBX8CS9pPsvYIAKGqh41x+K`
+Snapshot ID: `AAANZv0mOI3/4ZEq/mkQY3dJH67DBwgx`

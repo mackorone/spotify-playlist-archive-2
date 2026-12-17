@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTQZRn97DpO8.md) - [plain]
 
 > 🍯🍯🍯<br/>Photo : Ruthee x Myra
 
-[Spotify](https://open.spotify.com/user/spotify) - 472,006 likes - 50 songs - 2 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 471,972 likes - 50 songs - 2 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTQZRn97DpO8.md) - [plain]
 | 49 | [Bye bye](https://open.spotify.com/track/1EhUuGDH7E94oyvaqd14Vo) | [Chloëmoi](https://open.spotify.com/artist/57E3qUdM1qRS3UGyxb8TSC) | [Bye bye](https://open.spotify.com/album/2tlfvmVjgLpKCsiRDuh4ia) | 2:53 |
 | 50 | [Vitrine](https://open.spotify.com/track/5ijqAdvweAVZmztiidkfZ1) | [Mi Yoo](https://open.spotify.com/artist/5nrI4zcbwtB0NLi9O3fBlu) | [Vitrine](https://open.spotify.com/album/7qpvUqMwawrDJYllq51MtR) | 3:00 |
 
-Snapshot ID: `AAAAABYNx79v4eIDtUbxPgAF46lR6wVC`
+Snapshot ID: `AAAAANaibyw2vHpxWGMqalsEofb61QsB`

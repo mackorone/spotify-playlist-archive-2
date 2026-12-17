@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3XDx4ZH82386rU1QKqWV2Q.md) - [plain]
 
 > Approved my Marlon and Clavicular \- most popular tiktok phonk \- best phonk 2026 \-  viral phonk \- viral sigma \- best sigma male \- sigma workout \- sad sigma songs
 
-[CRD](https://open.spotify.com/user/315do5izbo6glskxkgjxl2s6ed6u) - 980,241 likes - 127 songs - 5 hr 59 min
+[CRD](https://open.spotify.com/user/315do5izbo6glskxkgjxl2s6ed6u) - 980,164 likes - 127 songs - 5 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ pretty - [cumulative](/playlists/cumulative/3XDx4ZH82386rU1QKqWV2Q.md) - [plain]
 | 28 | [2000](https://open.spotify.com/track/3vUMN9hezWjBac9UE8xkVd) | [vowl.](https://open.spotify.com/artist/5Q0sv5SeMZln6szEW49dHL), [Sace](https://open.spotify.com/artist/7reSsIosg88LaPnn8KKlJA) | [2000](https://open.spotify.com/album/5qd5jaq5RmAtYWKdD6IXF8) | 1:39 |
 | 29 | [MIND](https://open.spotify.com/track/0EM15Fy3RLWZQfZvbCfTjt) | [Nothing But Silence](https://open.spotify.com/artist/4nvGHiQk3OPBuDFdCa8Xm6) | [MIND](https://open.spotify.com/album/5vxiJKFDvAC4th4awL7IWQ) | 2:02 |
 | 30 | [SALTO!](https://open.spotify.com/track/4ATDhWZs0WSVzjD2k1DKHN) | [2KE](https://open.spotify.com/artist/2vPnS0IpayC2RVFuQA08R4) | [SALTO!](https://open.spotify.com/album/1Z7Jp7gBw7PvjbbBndeHe0) | 1:16 |
-| 31 | [Demons Come](https://open.spotify.com/track/1fcUsTOoFZNFbtT8RlWFWL) | [SxR LÜCÏFËR](https://open.spotify.com/artist/12tdmDKLMZ3UFP4MSRDGdL), [SxR DEMONS69](https://open.spotify.com/artist/0xOteakSYeYRMhSnVQmLRK) | [Demons Come](https://open.spotify.com/album/1H1Uzy0ycRMjGabcPI3Knm) | 3:16 |
+| 31 | [Demons Cum](https://open.spotify.com/track/1fcUsTOoFZNFbtT8RlWFWL) | [SxR LÜCÏFËR](https://open.spotify.com/artist/12tdmDKLMZ3UFP4MSRDGdL), [SxR DEMONS69](https://open.spotify.com/artist/0xOteakSYeYRMhSnVQmLRK) | [Demons Cum](https://open.spotify.com/album/1H1Uzy0ycRMjGabcPI3Knm) | 3:16 |
 | 32 | [Never Be Mine](https://open.spotify.com/track/7ETHm07ifsdoAn1qO9Bnv2) | [Orent](https://open.spotify.com/artist/5Pz0iHTm6DbGKGTa2F8hQK) | [Never Be Mine](https://open.spotify.com/album/3pXTNFXuuNb5mpXcLxuIKI) | 1:48 |
 | 33 | [RAVE](https://open.spotify.com/track/01kfSdF9zfcDLri5sSWEoL) | [Dxrk ダーク](https://open.spotify.com/artist/5TvFfw1MgSntdU9A7yncyA) | [RAVE](https://open.spotify.com/album/0doOTVLn5DctSLGftsar6T) | 2:49 |
 | 34 | [Ur on Fire](https://open.spotify.com/track/7jzlhM6PcaYnQheBJU6U0s) | [VENDETTA](https://open.spotify.com/artist/2uqhiBaRM51XTEy3beCHJj) | [Ur on Fire](https://open.spotify.com/album/6myuiamM1r87AY1SyHUnMf) | 2:30 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYCIYGXn56uz.md) - [plain]
 
 > solo le tracce con l'aura migliore 👾 RIRI2K in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 454,866 likes - 101 songs - 4 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 454,820 likes - 101 songs - 4 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYCIYGXn56uz.md) - [plain]
 | 100 | [SENZ'ALLEGRIA](https://open.spotify.com/track/2hbrk0CNaGmQNZWlFhkTZg) | [Gaia](https://open.spotify.com/artist/3AVx3OBPIk4pJQllAXoVs1) | [SENZ'ALLEGRIA](https://open.spotify.com/album/77oDrvHHBmNUZFW9xvwSM2) | 3:30 |
 | 101 | [LENTIGGINI](https://open.spotify.com/track/1YXR6Fvqz6rRnZYStqVHNJ) | [SETTEMBRE](https://open.spotify.com/artist/3NYjsnTwQg5ukSulmf8JY2) | [LENTIGGINI](https://open.spotify.com/album/6aeOCggQb28q7vHm6hp0Ug) | 2:59 |
 
-Snapshot ID: `AAAAAHl0sxLg+IWdH0Fvviu9viMzziPh`
+Snapshot ID: `AAAAACoMrBdy13eblsFPyNfb52dC61b2`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZi7MSnECo7D.md) - [plain]
 
 > Música brasileira fora da curva\. Foto: Jovem Dionísio
 
-[Spotify](https://open.spotify.com/user/spotify) - 735,905 likes - 75 songs - 4 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 735,737 likes - 75 songs - 4 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZi7MSnECo7D.md) - [plain]
 | 74 | [Memorável](https://open.spotify.com/track/52L4iJdJcqRtmpk9K1KPe1) | [Morro Fuji](https://open.spotify.com/artist/1pWhGcoXS2qPnzp69pd9Q5) | [Memorável / Nuvens Espirais \(Larara\)](https://open.spotify.com/album/0HB0IUE7Fiey3kZwvwz1Mm) | 3:10 |
 | 75 | [Inês](https://open.spotify.com/track/2E7kMm2RIUzeFxuVVM11FV) | [Pedro Constantino](https://open.spotify.com/artist/68ZfCMezY7LSGo9HfkhasW) | [SETOR](https://open.spotify.com/album/0VSmput9OOKMRScDdAd96N) | 5:03 |
 
-Snapshot ID: `AAAAAIdcyttPwsus0j3o5UaWYgLP4SA2`
+Snapshot ID: `AAAAAKBtcPyOhWImIT7FlxU7YUdVCkzE`

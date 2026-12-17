@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2jS7NwYPVI.md) - [plain]
 
 > your cheat sheet for all that's on the rise in alt/rock\. Cover: GIFT
 
-[Spotify](https://open.spotify.com/user/spotify) - 475,769 likes - 200 songs - 11 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 475,761 likes - 200 songs - 11 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2jS7NwYPVI.md) - [plain]
 | 199 | [destroy you](https://open.spotify.com/track/03FTCzsqV9DoX3x5FVLvAa) | [wilt](https://open.spotify.com/artist/2VnYxiqJFYjBlP3RWRr9Fy) | [when no one's watching](https://open.spotify.com/album/7I0tO7HY82oFjUMpeIpPQE) | 3:33 |
 | 200 | [Counting Down The Minutes](https://open.spotify.com/track/2Yg9ed0Twe4rHVWZpul1th) | [Modern Cult](https://open.spotify.com/artist/50pL5o4gSp21B1hbAmwyRY) | [Counting Down The Minutes](https://open.spotify.com/album/4aWBRllV6n4G5akEcva38A) | 2:54 |
 
-Snapshot ID: `AAAAAAHGVRLUXAVDYgJdVkifcKJSx5eK`
+Snapshot ID: `AAAAACbGMi04Vu1xvvgzTabKQqFf9n+I`

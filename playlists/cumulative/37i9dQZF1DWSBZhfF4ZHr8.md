@@ -2,7 +2,7 @@
 
 ### [Fresh Variété](https://open.spotify.com/playlist/37i9dQZF1DWSBZhfF4ZHr8)
 
-> Les meilleures nouveautés de la variété française avec Carbonne.
+> Les meilleures nouveautés de la variété française avec Adèle Castillon.
 
 641 songs - 1 day 7 hr 34 min
 
@@ -128,7 +128,7 @@
 | [Dans tes yeux](https://open.spotify.com/track/7edwJhO0eZpCMtfj3wcXuv) | [Camille Lellouche](https://open.spotify.com/artist/6os4KQUfJoyJwjZ7y7Ec6Q) | [II](https://open.spotify.com/album/4bur9otz02TklVA57a7bYO) | 2:54 | 2024-12-05 | 2025-01-10 |
 | [Dans ton téléphone](https://open.spotify.com/track/2yFt80jvLcPcG6irkBNpgy) | [Linh](https://open.spotify.com/artist/15h1AB4jpLCdXLZNT7glWj) | [Boîte à musique](https://open.spotify.com/album/7kMC5ESC9RaLcdyPELApb3) | 2:37 | 2026-04-30 | 2026-08-28 |
 | [Dans un autre monde](https://open.spotify.com/track/2FImV41l1nKv3gLzhT1BCs) | [Lisa Pariente](https://open.spotify.com/artist/2D15WFlWJuCeEGC1LGss6X) | [Dans un autre monde](https://open.spotify.com/album/5scTVjfrAmCWhFznxEAIRM) | 3:22 | 2025-07-24 | 2025-10-10 |
-| [De justesse](https://open.spotify.com/track/4LFswwlA7EKowHdMIX4tFz) | [Joyce Jonathan](https://open.spotify.com/artist/25eQCECJH4VTpBYV9jhpyE) | [De Justesse](https://open.spotify.com/album/7GhFyYaYECGGrxvTK9LIim) | 3:04 | 2026-11-05 |  |
+| [De justesse](https://open.spotify.com/track/4LFswwlA7EKowHdMIX4tFz) | [Joyce Jonathan](https://open.spotify.com/artist/25eQCECJH4VTpBYV9jhpyE) | [De Justesse](https://open.spotify.com/album/7GhFyYaYECGGrxvTK9LIim) | 3:04 | 2026-11-05 | 2026-12-17 |
 | [De l'or sur tes doigts](https://open.spotify.com/track/2G6aZJ8ucftHam37rA16ln) | [RIDSA](https://open.spotify.com/artist/4TGltjqP0MQxdGeSIrM4es) | [De l'or sur tes doigts](https://open.spotify.com/album/2xndNSOprEsjyGoemVgo6D) | 3:42 | 2025-04-24 | 2025-07-11 |
 | [Demain](https://open.spotify.com/track/5fhU1hRABiGlPsX84Ufw4w) | [Alien](https://open.spotify.com/artist/5Y80Kn16d4undgMzx4SaYS) | [L'orage](https://open.spotify.com/album/3O6SXe2rtSvjVDWIx0EFHs) | 2:27 | 2025-01-16 | 2025-04-11 |
 | [Demain](https://open.spotify.com/track/2OgXhAccxfMBDlZUmepXBV) | [Joseph Kamel](https://open.spotify.com/artist/5SQFDZOMgKao4hMpULEaoI) | [Demain](https://open.spotify.com/album/0DAgBhxgTgnPeNg6unKQtc) | 2:56 | 2026-11-12 |  |
@@ -272,7 +272,7 @@
 | [L'envers du décor](https://open.spotify.com/track/6W8K0UBfWXzWgw8B36XOqS) | [21 Juin Le Duo](https://open.spotify.com/artist/0UUuBtaLyglYTbgfjTw1vT) | [L'envers du décor](https://open.spotify.com/album/5CilMfmCelHEETCjYGUWFf) | 2:44 | 2025-02-06 | 2025-04-18 |
 | [L'horizon](https://open.spotify.com/track/7CdgI4KOU4WnrBHv91Vpm6) | [Pierre Garnier](https://open.spotify.com/artist/07UyhXWf7aDbvCZKhTKCpr) | [Chaque seconde](https://open.spotify.com/album/0c57PH26xtTFt4LPN7ZLWm) | 2:42 | 2025-09-11 | 2025-10-10 |
 | [L'idylle](https://open.spotify.com/track/4HTlF3wt5o9o4ltWczJXdD) | [Trois Cafés Gourmands](https://open.spotify.com/artist/4wngxtsP87ozrQh05D90dO) | [Des ondes et des reflets \(Réédition\)](https://open.spotify.com/album/3iJmOyrpxp8kXp5m2ChnwW) | 2:55 | 2025-11-13 | 2026-01-23 |
-| [L'inverse](https://open.spotify.com/track/2JwZXKjFrzpqmf1COwiP2s) | [Philippine Lavrey](https://open.spotify.com/artist/2o7TjwrbU1Q3BpUbUnQ9CY) | [L'inverse](https://open.spotify.com/album/4kTvCUtkGhMJ4R4q1VPEri) | 3:15 | 2026-11-26 |  |
+| [L'inverse](https://open.spotify.com/track/2JwZXKjFrzpqmf1COwiP2s) | [Philippine Lavrey](https://open.spotify.com/artist/2o7TjwrbU1Q3BpUbUnQ9CY) | [L'inverse](https://open.spotify.com/album/4kTvCUtkGhMJ4R4q1VPEri) | 3:15 | 2026-11-26 | 2026-12-17 |
 | [la boss](https://open.spotify.com/track/6xrDSwUTjEbFDmEaAjUQab) | [marguerite](https://open.spotify.com/artist/4jF2P66DtNEficnixuIhKQ) | [la boss](https://open.spotify.com/album/7u74BHRRxw58frd6WU1995) | 2:46 | 2026-02-19 | 2026-05-22 |
 | [La Camisa Negra](https://open.spotify.com/track/6YXzUdghHSq7ZboxgIUoPN) | [Elliott](https://open.spotify.com/artist/5wDLFAbBdYDPPwAVA9UONC) | [La Camisa Negra](https://open.spotify.com/album/2LhMTdlwGApT9EJZI6nygE) | 2:39 | 2025-12-11 | 2026-03-06 |
 | [La chanson](https://open.spotify.com/track/1rs2i4zAgHUKhUVnTWggRr) | [Slimane](https://open.spotify.com/artist/4OV6uYSnHxSYkjDYuBVBUz), [Lara Fabian](https://open.spotify.com/artist/7ocwZINHqO9DZJgFtc1B20) | [La chanson](https://open.spotify.com/album/7G21XOJ3nkj7Ln7Tiphwzl) | 3:13 | 2026-10-22 |  |
@@ -446,7 +446,7 @@
 | [Pasçalavie](https://open.spotify.com/track/0YHlP9nMm9DPrqZ0iwra3U) | [Wallace Cleaver](https://open.spotify.com/artist/49qUD3ZuoOWEXwLgDwa3Eg) | [Pasçalavie](https://open.spotify.com/album/1YRVAX6zy7GBbQRQiRY6et) | 3:24 | 2026-01-29 | 2026-04-17 |
 | [Perdu En Mer](https://open.spotify.com/track/0SsduTUrCZaq6Kt99XS6fS) | [Alex Roussiaux](https://open.spotify.com/artist/2gLTBD2g3G1CgXjB3sFwcV) | [Perdu En Mer](https://open.spotify.com/album/3aycKZounQ4iuQVzUY1y55) | 3:02 | 2025-11-13 | 2026-02-20 |
 | [Personne](https://open.spotify.com/track/6TicdJL8hN3GTXMoZ0TR7h) | [Louis Montémont](https://open.spotify.com/artist/0Do9qMtssKqAfKiVJqmTcf) | [Ekleipsis](https://open.spotify.com/album/0oWYQlyX08uOTLyuBqZUiK) | 3:37 | 2026-08-13 | 2026-08-28 |
-| [Peter Pan](https://open.spotify.com/track/30JdCYz6qw1he2DtxwFZP7) | [Yanns](https://open.spotify.com/artist/3mirzmIKVfvqcW0M5OKAzR) | [Peter Pan](https://open.spotify.com/album/2N5HvSJsmokg6M18s7EHVX) | 2:47 | 2026-10-15 |  |
+| [Peter Pan](https://open.spotify.com/track/30JdCYz6qw1he2DtxwFZP7) | [Yanns](https://open.spotify.com/artist/3mirzmIKVfvqcW0M5OKAzR) | [Peter Pan](https://open.spotify.com/album/2N5HvSJsmokg6M18s7EHVX) | 2:47 | 2026-10-15 | 2026-12-17 |
 | [Petit](https://open.spotify.com/track/39I0BFHXeltCjKjVXLYw6P) | [Julien Andriana](https://open.spotify.com/artist/1IpfgEWQa7m6ERlU9NCCPX) | [Petit](https://open.spotify.com/album/2Ic3DxDRFDte2DjHsEMidH) | 3:04 | 2025-04-21 | 2025-07-04 |
 | [Petit Frère](https://open.spotify.com/track/0iQ5nlzoc9DlHPoIpnznZG) | [Joseph Kamel](https://open.spotify.com/artist/5SQFDZOMgKao4hMpULEaoI) | [Miroirs \(Edition deluxe\)](https://open.spotify.com/album/04A7mKLEyi4mTTDPM9obKL) | 2:41 | 2025-01-16 | 2025-03-14 |
 | [Petite gueule](https://open.spotify.com/track/1KceWs92cxNJjxiBi8VR7m) | [Saule](https://open.spotify.com/artist/2n2CmLay2NP2Iolah62W34), [Lovelace](https://open.spotify.com/artist/2enPsIhjzgL3ANKtBhXgtK) | [Petite gueule](https://open.spotify.com/album/6Nna3FXAnXi3yl12aIxWjI) | 2:45 | 2024-06-27 | 2024-07-05 |
@@ -539,7 +539,7 @@
 | [Si loin](https://open.spotify.com/track/60dkenskdn3vriPM9JNtz8) | [Achile](https://open.spotify.com/artist/21KPPMcnfzFYt3yseua9Nl) | [Vivement les vacances \(Deluxe\)](https://open.spotify.com/album/4i1J4AyGI3W887L2pBymSZ) | 2:29 | 2026-11-05 | 2026-12-03 |
 | [Si seulement...](https://open.spotify.com/track/26h53EWKImRbyo9vO6FB59) | [Kendji Girac](https://open.spotify.com/artist/4IS4EyXNmiI2w5SRCjMtEF) | [Si seulement...](https://open.spotify.com/album/2HCm7GfuJdM5wrhpkosFV2) | 2:57 | 2024-08-29 | 2024-11-22 |
 | [Si t'étais là](https://open.spotify.com/track/1naTcpdwdFbEd8wBLRewBm) | [47ter](https://open.spotify.com/artist/0aXaZj4wB5jLF2E2d8WEVi) | [Si t'étais là](https://open.spotify.com/album/7hFbG8ZH5saqgBYBhXHnQk) | 3:46 | 2026-02-26 | 2026-04-03 |
-| [SI TU M'ABANDONNES](https://open.spotify.com/track/1ciFuxRGHSKvHsNJ0a3Ru2) | [Danyl](https://open.spotify.com/artist/5Hq9W3lm1N9KRCf35RBMab), [Solann](https://open.spotify.com/artist/17u6mMCLx4RTzjIKRaTRIv) | [ZMIG EXPANSION](https://open.spotify.com/album/1OABNen912ksJNgNqEPpVP) | 2:46 | 2026-10-15 |  |
+| [SI TU M'ABANDONNES](https://open.spotify.com/track/1ciFuxRGHSKvHsNJ0a3Ru2) | [Danyl](https://open.spotify.com/artist/5Hq9W3lm1N9KRCf35RBMab), [Solann](https://open.spotify.com/artist/17u6mMCLx4RTzjIKRaTRIv) | [ZMIG EXPANSION](https://open.spotify.com/album/1OABNen912ksJNgNqEPpVP) | 2:46 | 2026-10-15 | 2026-12-17 |
 | [Sicile](https://open.spotify.com/track/5dQJIdDIbdb92aNlqSgoxV) | [Boostee](https://open.spotify.com/artist/2PNcNJDYJyoeJqUjgHz9Xa) | [Sicile](https://open.spotify.com/album/0cwuZthC2IBx4d2aiSy6PS) | 3:17 | 2025-06-05 | 2025-09-13 |
 | [Sincère](https://open.spotify.com/track/6gQ4esi2AgqryoiLh8vmfU) | [Cobalt](https://open.spotify.com/artist/6WgLIuTWmYjBTFN64iv7ZB) | [Sincère](https://open.spotify.com/album/0RSQXx0gSLmVgNeFL4Ow5T) | 2:49 | 2024-11-07 | 2025-02-07 |
 | [Soif d'amour](https://open.spotify.com/track/4DKzSPzfpw6pnmD8ej7I9I) | [Esmée](https://open.spotify.com/artist/4ltaLmNRwdD98CtEsot497) | [Soif d'amour](https://open.spotify.com/album/2oml5W6hOHp3EFGJIDaqn6) | 3:17 | 2024-08-22 | 2024-11-08 |

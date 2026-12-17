@@ -4,7 +4,7 @@
 
 > 
 
-3,316 songs - 7 day 2 hr 12 min
+3,318 songs - 7 day 2 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -913,6 +913,7 @@
 | [Execute](https://open.spotify.com/track/3ibmBtsJoIDbiNY0ibsS4O) | [Element](https://open.spotify.com/artist/7hb1BiulwZ6lAflLQeQVJU), [Adjuzt](https://open.spotify.com/artist/0UDN8FPWVrZoMQ7mQB3bS8) | [Execute](https://open.spotify.com/album/2jioYBhDvVDq6m9uKwUDbI) | 2:26 | 2023-05-20 |  |
 | [Execute](https://open.spotify.com/track/5uoJhrEu7s7ILjhFDNdoB7) | [Revelation](https://open.spotify.com/artist/4xSp6WltH5N47OrAu4pjKw), [Damaxy](https://open.spotify.com/artist/7iH754eigCrs80sQ08MFAx), [Detailed](https://open.spotify.com/artist/4iqEVZEav7vIiv1HStr6Gx) | [Execute](https://open.spotify.com/album/53R9LSPJceqyFumJJ56MqL) | 3:15 | 2025-11-02 |  |
 | [Execute \- INVADE Remix](https://open.spotify.com/track/4L2fzotymdHZ2QadB8bge4) | [Neophyte](https://open.spotify.com/artist/2AfGElfjqXuSyUny7dsj9p), [INVADE](https://open.spotify.com/artist/4e8kbnPF9d7axpC8u8QJbX) | [Execute \(INVADE Remix\)](https://open.spotify.com/album/6gwA2eaGVUBwguLb7i4m60) | 4:20 | 2023-06-02 |  |
+| [EXECUTED](https://open.spotify.com/track/6i9kA1HXkWOsBikkyDUM9J) | [Revelation](https://open.spotify.com/artist/4xSp6WltH5N47OrAu4pjKw), [Damaxy](https://open.spotify.com/artist/7iH754eigCrs80sQ08MFAx), [Detailed](https://open.spotify.com/artist/4iqEVZEav7vIiv1HStr6Gx) | [THE LAST LIVE EP](https://open.spotify.com/album/6UX13WwlGcFUik4Qmk844m) | 3:07 | 2026-12-17 |  |
 | [EXPONENTIAL](https://open.spotify.com/track/1D95mK70oXYzswOfSDWaKJ) | [333CXT](https://open.spotify.com/artist/4waJTWGCY8IdHNTaslCI2U), [Koffeintablette](https://open.spotify.com/artist/7sbfu5ysHYk6ed643dSucI) | [EXPONENTIAL](https://open.spotify.com/album/2mxNRZd1E0xsrYF3VmjTfc) | 5:38 | 2025-10-09 |  |
 | [Exterminate](https://open.spotify.com/track/7GjjrJCrrRi4BvFJHJyPjv) | [Vasto](https://open.spotify.com/artist/35l9BKzdhvLy5HOC50NECa) | [Exterminate](https://open.spotify.com/album/4kP56B2bGKRgsOUbiix5NA) | 2:09 | 2024-10-11 |  |
 | [Extraterrestrial Uprising](https://open.spotify.com/track/1m1uC3BUTQQQbXsXnVj4sl) | [Revelation](https://open.spotify.com/artist/4xSp6WltH5N47OrAu4pjKw), [Equalizer](https://open.spotify.com/artist/71oj8z57qtiH3A0s9xl82h) | [You Broke Me & Extraterrestrial Uprising](https://open.spotify.com/album/0thvX5NHkuBFeIQdkU198X) | 1:40 | 2025-12-13 |  |
@@ -1909,6 +1910,7 @@
 | [Midnight Mirage](https://open.spotify.com/track/34EhAMIhei0oMStHel672o) | [REDALiCE](https://open.spotify.com/artist/3m63JSv6jhLEKNXcEd5EUK) | [Midnight Mirage](https://open.spotify.com/album/5447ERVrwN5B1cjDLA0Cyw) | 2:30 | 2025-04-23 |  |
 | [Midnight Riders](https://open.spotify.com/track/4FM2OslrQK0fFdSN4dso3z) | [M\-Project](https://open.spotify.com/artist/5XQLMFJlYMppzVqRUpFP5x), [MC Stone](https://open.spotify.com/artist/6siXrNWWCNuUZg26NJnrLt) | [Dawn Chorus](https://open.spotify.com/album/2TUNvqqd6qT81Bs0GvdUf7) | 3:16 | 2022-08-11 |  |
 | [Midnight Sky](https://open.spotify.com/track/5U6kvusHy09r39OR3DIaoF) | [D\-Fence](https://open.spotify.com/artist/5WUnGF4pM7DerBF0GSivNv), [Restrained](https://open.spotify.com/artist/2ym6Gwn7qNzgiAm6VA3nsV) | [Midnight Sky](https://open.spotify.com/album/5SLwuW70hT4vDj3WdUDknl) | 3:06 | 2025-10-17 |  |
+| [Milano](https://open.spotify.com/track/5zXJ0W534E969nKPaiKOhW) | [Devin Wild](https://open.spotify.com/artist/4ksdbwHbqSmv7sWP3W6L21), [The Purge](https://open.spotify.com/artist/4CyjDlfEi7Sb4NLgWP0x3w) | [Milano](https://open.spotify.com/album/5QOZniDI91kfekZUZDxbAi) | 3:42 | 2026-12-17 |  |
 | [Million Miles \- Da Tweekaz Extended Remix](https://open.spotify.com/track/2hFK9zQT9QnuALurTqpYQB) | [HALIENE](https://open.spotify.com/artist/1sKIizVYeHkGy7Tjmn9QRj), [Da Tweekaz](https://open.spotify.com/artist/6UOk7DmvqlzWmo6gjhZvn6) | [Million Miles \(Da Tweekaz Remix\)](https://open.spotify.com/album/6nu1jhSY2ti1dOYCFgsjLc) | 4:03 | 2023-06-16 |  |
 | [Mind Control](https://open.spotify.com/track/2dQ2AU5neEFf087FkYpytm) | [Inpulsa](https://open.spotify.com/artist/3I15MHvYprvenj5oR3WHWM) | [Mind Control](https://open.spotify.com/album/2EXoDDu3nclWWNUYxDufeJ) | 2:42 | 2024-08-28 |  |
 | [Mind Control \- Dacryø Remix](https://open.spotify.com/track/7mErwBqet7FTjRw5pMbSz6) | [Midori](https://open.spotify.com/artist/0V0jE7vDLq7Qqo8dIBrkOj), [Dacryø](https://open.spotify.com/artist/5lvgqq56KerD2aM5haSjiv) | [Masters of Underground Vol 1](https://open.spotify.com/album/1EmG8UCnmRVrhknt0xOfGd) | 3:34 | 2026-03-26 |  |

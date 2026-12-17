@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXEZONYtiyqo.md) - [plain]
 
 > Cele mai noi hituri pop românești\. Cover: Erika Isac
 
-[Spotify](https://open.spotify.com/user/spotify) - 66,514 likes - 50 songs - 2 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 66,513 likes - 50 songs - 2 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXEZONYtiyqo.md) - [plain]
 | 49 | [Prin ploi](https://open.spotify.com/track/5WwRJeqMAxHjahReLGbVCj) | [Florian Rus](https://open.spotify.com/artist/0UPJKLFhLR0GuiBZBLNAsd) | [Prin ploi](https://open.spotify.com/album/5eMRNfgyxYgi4e4RkaDTVS) | 2:55 |
 | 50 | [Nu se va mai repeta](https://open.spotify.com/track/0zIvHxLp2tmLqIX9cMNdfP) | [Amna](https://open.spotify.com/artist/4yjYHvJbZFQ7sESuV9t3uQ) | [Nu se va mai repeta](https://open.spotify.com/album/7Bltzdl6RsiHdcXt96e7DY) | 2:36 |
 
-Snapshot ID: `AAAAAJ/e7Qy5q46lHx9H3XWSDOeBL0rb`
+Snapshot ID: `AAAAABDiyxtvy/7i4lYCdVkeev+v9lEm`

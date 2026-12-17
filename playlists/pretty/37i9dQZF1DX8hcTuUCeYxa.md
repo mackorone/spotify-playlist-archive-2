@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hcTuUCeYxa.md) - [plain]
 
 > Die besten Neuheiten von Alt\-Pop bis Indie\-Rock\. Cover: Noga Erez
 
-[Spotify](https://open.spotify.com/user/spotify) - 177,972 likes - 89 songs - 5 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 177,963 likes - 89 songs - 5 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -98,4 +98,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hcTuUCeYxa.md) - [plain]
 | 88 | [No Punctuation](https://open.spotify.com/track/6eZdZWIjhIGU7OR0FhmvqJ) | [beabadoobee](https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB) | [No Punctuation](https://open.spotify.com/album/6uQ5idHs3nbfHwh6U1sims) | 3:17 |
 | 89 | [Spring with You](https://open.spotify.com/track/1iipmfbVPhoEmiNRX0vgbQ) | [King Pigeon](https://open.spotify.com/artist/4hP2RPQSRdJe3GBQGexJBj) | [Endlessly Boiling Water](https://open.spotify.com/album/5NXuzDu0IY9Ce35bYo8s3s) | 2:46 |
 
-Snapshot ID: `AAAAAH99BI/8i8zWxgT+3WXN+3WAtA5j`
+Snapshot ID: `AAAAAATXBO/7p17jsrnhxZlQGFpq526r`

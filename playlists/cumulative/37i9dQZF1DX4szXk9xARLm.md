@@ -4,7 +4,7 @@
 
 > أحلى أغاني المسلسلات المصرية 📺✨
 
-220 songs - 12 hr 24 min
+221 songs - 12 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -64,7 +64,7 @@
 | [Houwa](https://open.spotify.com/track/0yRZBgfcq7lAMl34Kn9WlY) | [RYM](https://open.spotify.com/artist/2vC9iXUwT0wCCbsz4jBiOc) | [Houwa](https://open.spotify.com/album/7BpNyAXToxtSKfkO8sRshM) | 3:31 | 2024-03-10 | 2024-04-19 |
 | [Intro Layaly El Helmeya \- From "Layaly El Helmeya"](https://open.spotify.com/track/7Ig6qSrNAlQL3HuAqijfcr) | [Mohamed El Helw](https://open.spotify.com/artist/7GRxTvPFgLKMGGCBVYvNHx) | [Arabic Drama Soundtracks](https://open.spotify.com/album/2JfsL3QNhiFdHUfi3P8Xii) | 4:43 | 2026-02-10 | 2026-02-21 |
 | [Iskandarani Ana](https://open.spotify.com/track/1gr3Q6HOICwxnVpLDIA4mC) | [Hoda Bondok](https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH), [حوده شيبه](https://open.spotify.com/artist/3RIARtfixfhhZMVhEyRa7N) | [Iskandarani Ana](https://open.spotify.com/album/3q6z4iUR0irLdCIuoWu67m) | 2:42 | 2025-02-27 | 2025-03-11 |
-| [Jarh 9Dim](https://open.spotify.com/track/2D90uQttl2UcZRgYDKDIMD) | [OUENZA](https://open.spotify.com/artist/7x2hBF3bNPwW9PnKxg9Zf8) | [Jarh 9dim](https://open.spotify.com/album/7K2R7t8bkj3N8T58r48tVw) | 2:57 | 2025-03-06 |  |
+| [Jarh 9Dim](https://open.spotify.com/track/2D90uQttl2UcZRgYDKDIMD) | [OUENZA](https://open.spotify.com/artist/7x2hBF3bNPwW9PnKxg9Zf8) | [Jarh 9dim](https://open.spotify.com/album/7K2R7t8bkj3N8T58r48tVw) | 2:57 | 2025-03-06 | 2026-12-17 |
 | [Kan Tri9i Bayn](https://open.spotify.com/track/4MbMh3PtcqOcwqoC0Yhh2i) | [Mehdi Mozayine](https://open.spotify.com/artist/6oq0gQN2p7AYmdP1Rc1lDk) | [Kan Tri9i Bayn](https://open.spotify.com/album/4T15gRes7qBvuEjIptdoCH) | 3:17 | 2024-03-10 | 2025-03-04 |
 | [Kelma](https://open.spotify.com/track/0GqXFN7jjKYWjiNyPtozdX) | [Ramy Sabry](https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc) | [Ghammadt Einy](https://open.spotify.com/album/4gg2CJrmvibTRGgHbzfj2H) | 4:09 | 2026-12-15 |  |
 | [Kelma \( Intro Of El Harsha El Sabaa Series\)](https://open.spotify.com/track/571hMdqSYlYZNa4i4Y0IpS) | [Massar Egbari](https://open.spotify.com/artist/1RJ4fUIqNW9jyKFMtRZOD4), [Boustan Magdy](https://open.spotify.com/artist/2hY97UqOlQK2wyIAXkx2Ep) | [Kelma \( Intro Of El Harsha El Sabaa Series\)](https://open.spotify.com/album/5wnmqhy2eKLnqEYqAHZ7O4) | 3:14 | 2024-03-10 | 2026-12-15 |
@@ -79,6 +79,7 @@
 | [LW](https://open.spotify.com/track/0lfrT9HNAKihongwIDvNKX) | [Samar Tarik](https://open.spotify.com/artist/4WGpAuX9toAVyVL38o5wA0), [El Waili](https://open.spotify.com/artist/0OUma98suuyyJqFHtjX5oU) | [LW](https://open.spotify.com/album/2hdAO3uXLqhPqeyeNybMvu) | 3:21 | 2026-02-13 | 2026-12-15 |
 | [Lw](https://open.spotify.com/track/21pRBYqcpAHzzyrSrX2HCb) | [Samar Tarik](https://open.spotify.com/artist/4WGpAuX9toAVyVL38o5wA0), [El Waili](https://open.spotify.com/artist/0OUma98suuyyJqFHtjX5oU) | [Lw](https://open.spotify.com/album/1zHi1zlyhdrFkM00DoDNVL) | 3:21 | 2024-03-10 | 2025-02-28 |
 | [Ma Houwa Jari](https://open.spotify.com/track/5Veho0QUWxN6rKnTK4DuxQ) | [Salma Rachid](https://open.spotify.com/artist/4pHZS56EczdBUlgPuUypUa) | [Ma Houwa Jari](https://open.spotify.com/album/6hY9L40UJ5E7hfY4f0nUlA) | 2:14 | 2024-03-10 | 2025-03-03 |
+| [Mabahabesh Had Ela Enta](https://open.spotify.com/track/2fODfIKjWgBRwDmlqXAe7x) | [Assala](https://open.spotify.com/artist/6MQnUjIjnIOfHDFzqBJOAl) | [Wala Tesadaa](https://open.spotify.com/album/0CCqD2YmTPc1um6bgGJ3e7) | 6:35 | 2026-12-15 |  |
 | [Mabrouk](https://open.spotify.com/track/7f5j6xiIAFtuPrzxdGaoGz) | [Hatim Ammor](https://open.spotify.com/artist/32CwjdHMHSpEkC3UAyIwPp) | [Mabrouk](https://open.spotify.com/album/4mkwlYIgQ4zHk5Xkz6Ih96) | 2:37 | 2025-03-03 |  |
 | [Mafish Haga Sa'ba \- Music From El Prince TV Series](https://open.spotify.com/track/3FBd67OrCib3IShiFipILU) | [Ahmed Saad](https://open.spotify.com/artist/5D2ui1KD49TfyCDb35zf5V) | [Mafish Haga Sa'ba \(Music From El Prince TV Series\)](https://open.spotify.com/album/0wWUuBkNWI9FEAvOPyrHaj) | 5:01 | 2026-02-10 | 2026-07-11 |
 | [Mahbetek Gonoun](https://open.spotify.com/track/47gxBnXhmcEnxm82fldU36) | [Medhat Saleh](https://open.spotify.com/artist/7z2djNV3tKrdEsotTv8KH0) | [Kawkab Tany](https://open.spotify.com/album/358QJCvgdYupmFh3nnEeyt) | 4:14 | 2026-12-15 |  |

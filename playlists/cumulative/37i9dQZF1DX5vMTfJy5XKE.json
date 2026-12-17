@@ -2909,6 +2909,24 @@
     },
     {
       "album": {
+        "name": "A Joyful Christmas",
+        "url": "https://open.spotify.com/album/5xNlh7jrBgNiM0U9aueO0Y"
+      },
+      "artists": [
+        {
+          "name": "Joy Denalane",
+          "url": "https://open.spotify.com/artist/5vP3nmsaGrondXXS5BvrSH"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158856,
+      "name": "Christmas (Baby Please Come Home)",
+      "url": "https://open.spotify.com/track/6eBeZf2Ev2xihDFeUS4OrC"
+    },
+    {
+      "album": {
         "name": "Christmas (Baby Please Come Home)",
         "url": "https://open.spotify.com/album/0h1q1bGA00rmnYVjqIGWvd"
       },
@@ -5442,6 +5460,24 @@
       "duration_ms": 224023,
       "name": "Christmas Wonderland",
       "url": "https://open.spotify.com/track/0SwJIaB6TBJj5QxfTkBDU6"
+    },
+    {
+      "album": {
+        "name": "Christmas Calling",
+        "url": "https://open.spotify.com/album/1spdqLmSmZvXSDUzppPwIr"
+      },
+      "artists": [
+        {
+          "name": "Rea Garvey",
+          "url": "https://open.spotify.com/artist/0bmxU94V20pNJ2Vie9kFYv"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214024,
+      "name": "Christmas Wouldn't Be The Same Without You",
+      "url": "https://open.spotify.com/track/2hDM51kUzQJJtju0M2h033"
     },
     {
       "album": {

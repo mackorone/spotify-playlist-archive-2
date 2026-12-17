@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4LIb2PKCU2q36oMfA4eNHl.md) - [plain]
 
 > The best tracks in downtempo &amp; chill, curated by Anjuna\. Perfect for studying, meditating &amp; relaxing.
 
-[Anjunadeep](https://open.spotify.com/user/anjunadeep) - 46,832 likes - 100 songs - 6 hr 32 min
+[Anjunadeep](https://open.spotify.com/user/anjunadeep) - 46,830 likes - 100 songs - 6 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/4LIb2PKCU2q36oMfA4eNHl.md) - [plain]
 | 99 | [Home \- Tor Remix](https://open.spotify.com/track/74FajRibgktzO015HGH69M) | [Noé Solange](https://open.spotify.com/artist/1mn0xkOCIsGf36mamUq7M6), [Tor](https://open.spotify.com/artist/4dktzc5hWsQPqmovObGZIG) | [Home \(Tor Remix\)](https://open.spotify.com/album/75NhZLjgPNrPUJMnKCAGwt) | 4:09 |
 | 100 | [Alone in Kyoto](https://open.spotify.com/track/40UlFC0dIxv7lAEJaPZLnm) | [Air](https://open.spotify.com/artist/1P6U1dCeHxPui5pIrGmndZ) | [Talkie Walkie](https://open.spotify.com/album/0hQOqvZv1nQvPiBjzyn363) | 4:51 |
 
-Snapshot ID: `AAALqbZc7DVBMMpQVvJLqf7vxeipAGTt`
+Snapshot ID: `AAALq1yI4c0eFQNvQcMqxeDzcBynMglw`

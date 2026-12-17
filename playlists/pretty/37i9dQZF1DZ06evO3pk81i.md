@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3pk81i.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 11,032 likes - 50 songs - 2 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 11,037 likes - 50 songs - 2 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Cómo Le Digo a Mi Amá](https://open.spotify.com/track/3uLbuKcBSaw5ecbvYMSyar) | [Eley Romero](https://open.spotify.com/artist/59LngyBMq7f3sseWJKSLdl), [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Cómo Le Digo a Mi Amá](https://open.spotify.com/album/4hcBCjMGHl38BJGHcqOmJo) | 1:54 |
-| 2 | [Niña de Mi Corazón \- En Vivo](https://open.spotify.com/track/6GZqQUDyXpj2OOo2MGiN39) | [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Las Que Nunca Fallan \(En Vivo\)](https://open.spotify.com/album/7bwficV3IKj6jstVWCDYaj) | 3:20 |
-| 3 | [Muñequita](https://open.spotify.com/track/4udQRTCT3vuWMcmaj4d0kp) | [Clemente y su Elexion Privada](https://open.spotify.com/artist/0SjOPw3wYrdgkBYivPTdV7), [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Muñequita](https://open.spotify.com/album/2A9fNiRubhkZAHbbcXMXnz) | 3:02 |
-| 4 | [No Es Mentira](https://open.spotify.com/track/5uVcNLmBx5S6qdjY4Dwtdi) | [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Amor De Lejos](https://open.spotify.com/album/6yTpeJC36PW6nAflA8Njb7) | 3:18 |
+| 1 | [Niña de Mi Corazón \- En Vivo](https://open.spotify.com/track/6GZqQUDyXpj2OOo2MGiN39) | [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Las Que Nunca Fallan \(En Vivo\)](https://open.spotify.com/album/7bwficV3IKj6jstVWCDYaj) | 3:20 |
+| 2 | [Muñequita](https://open.spotify.com/track/4udQRTCT3vuWMcmaj4d0kp) | [Clemente y su Elexion Privada](https://open.spotify.com/artist/0SjOPw3wYrdgkBYivPTdV7), [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Muñequita](https://open.spotify.com/album/2A9fNiRubhkZAHbbcXMXnz) | 3:02 |
+| 3 | [No Es Mentira](https://open.spotify.com/track/5uVcNLmBx5S6qdjY4Dwtdi) | [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Amor De Lejos](https://open.spotify.com/album/6yTpeJC36PW6nAflA8Njb7) | 3:18 |
+| 4 | [Cómo Le Digo a Mi Amá](https://open.spotify.com/track/3uLbuKcBSaw5ecbvYMSyar) | [Eley Romero](https://open.spotify.com/artist/59LngyBMq7f3sseWJKSLdl), [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Cómo Le Digo a Mi Amá](https://open.spotify.com/album/4hcBCjMGHl38BJGHcqOmJo) | 1:54 |
 | 5 | [TREMENDA](https://open.spotify.com/track/3yaA1F3bvFbZyx5db6fm5M) | [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Dulce Amargo](https://open.spotify.com/album/0xw1ObVPQtZLK3NLNVDlGZ) | 2:09 |
 | 6 | [Poema](https://open.spotify.com/track/2UmIxJCmMOWSqua4YXG1o7) | [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Poesías](https://open.spotify.com/album/67HdvBGwER7WCcFb1keYYg) | 2:53 |
 | 7 | [CUANDO PIENSO EN TI](https://open.spotify.com/track/5o5Mu6L1oTCAhyt1jeXjX7) | [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [AMOR DE SUBIDA](https://open.spotify.com/album/7qNfws1fbFNw2zkWrjC4BF) | 2:22 |

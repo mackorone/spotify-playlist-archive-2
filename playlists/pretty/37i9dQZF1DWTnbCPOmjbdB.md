@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTnbCPOmjbdB.md) - [plain]
 
 > Najlepsze polskie piosenki na czasie\. Cover: Dawid Podsiadło
 
-[Spotify](https://open.spotify.com/user/spotify) - 269,567 likes - 70 songs - 3 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 269,566 likes - 70 songs - 3 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTnbCPOmjbdB.md) - [plain]
 | 69 | [RESTAURACJA Z GWIAZDKĄ](https://open.spotify.com/track/4eKtX9cTqWPqk6j2WB2LaM) | [Julia Rocka](https://open.spotify.com/artist/3KK1cO0sCWl01U14rS7wwN) | [RESTAURACJA Z GWIAZDKĄ](https://open.spotify.com/album/6xiAiX87h7dRYxQLN4Feod) | 2:20 |
 | 70 | [Możemy to przespać](https://open.spotify.com/track/4K2cge69YD9mkpqqqn0Z5W) | [Martyna Baranowska](https://open.spotify.com/artist/5qMLMV4Czbb9puv6O8Rd9b) | [Możemy to przespać](https://open.spotify.com/album/1PgDkYUVvg8nMZMhPxRMo2) | 2:32 |
 
-Snapshot ID: `AAAAAEEyT+1aH7wTO/Gea/p/EUQxYTsN`
+Snapshot ID: `AAAAAH7HaJ4nUQTpwptidSYn0VtZ87Ql`

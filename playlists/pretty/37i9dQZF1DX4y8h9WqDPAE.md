@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4y8h9WqDPAE.md) - [plain]
 
 > R&B, Hip\-Hop, Pop and everything in between!  Cover: Jhené Aiko
 
-[Spotify](https://open.spotify.com/user/spotify) - 6,452 likes - 85 songs - 4 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 6,461 likes - 85 songs - 4 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4y8h9WqDPAE.md) - [plain]
 | 84 | [Before We Get In Here!](https://open.spotify.com/track/2fF0gafyalVC79QziHA3f2) | [PHABO](https://open.spotify.com/artist/5FdZDr2bMbEcnsEKRgO3rn) | [Ratchet & Blues](https://open.spotify.com/album/7dYcz9wetA8fYJn7CmGVRd) | 3:14 |
 | 85 | [Wassup](https://open.spotify.com/track/6v2lyOmuIapLkMpEQU1qEN) | [2BYG](https://open.spotify.com/artist/4G6aMODE9CTOZyZ9S39DUE) | [The Yearbook](https://open.spotify.com/album/38dWJqN6jGg7tjRoRjJxbL) | 2:30 |
 
-Snapshot ID: `AAAAAOr14K0mlC1FVKvy/Q7y1YcCJZN+`
+Snapshot ID: `AAAAALUiWwEVWX2eAPWCTGp7uGMEhYlt`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7qRTMD2EbNu.md) - [plain]
 
 > Hottest bars coming live from the 233\.  Cover: Yaw Tog
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,336 likes - 72 songs - 3 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 38,364 likes - 72 songs - 3 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -81,4 +81,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7qRTMD2EbNu.md) - [plain]
 | 71 | [Big Bricks II](https://open.spotify.com/track/6HFMRiaZhoAnOolrwYp9Yu) | [Essumann](https://open.spotify.com/artist/5bIgrR7520MmcNA4gMGPc1), [Medikal](https://open.spotify.com/artist/0pPz4oYqGp2Co2Sx7ORiYL), [Lalid](https://open.spotify.com/artist/18eUnEkhFO7mnMNDURU1UV) | [Big Bricks II](https://open.spotify.com/album/0Tn7DNclYEKxEduQipZBsz) | 3:27 |
 | 72 | [I'm The Man](https://open.spotify.com/track/0wwmHxjX9bNaN7eU3IHASs) | [Medikal](https://open.spotify.com/artist/0pPz4oYqGp2Co2Sx7ORiYL), [Dreynoxx](https://open.spotify.com/artist/5vcxRPQPwGeG9JCxqZskzt) | [I'm The Man](https://open.spotify.com/album/452aSDxidQe1QzJ881Hc0g) | 2:08 |
 
-Snapshot ID: `AAAAAFyQA3A1XH4qF4miEIkcP8nrgZCi`
+Snapshot ID: `AAAAAP8C2xe2BYG2Tx9AVu9/X8mjE68r`

@@ -4,7 +4,7 @@
 
 > Yeni favori sanatçını keşfet ⚡ Kapak: CİVAN
 
-536 songs - 1 day 3 hr 35 min
+537 songs - 1 day 3 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -276,7 +276,7 @@
 | [Kapımda Yatarsın](https://open.spotify.com/track/6uoKm2UHan5xmy9PUr7MfV) | [Hasan Kutan](https://open.spotify.com/artist/4JANYRn1io9jc8aPjjVpX8) | [Kapımda Yatarsın](https://open.spotify.com/album/0tKylipf3Z5JJTJzqZYtfN) | 2:54 | 2026-11-03 | 2026-11-25 |
 | [Kara Orman](https://open.spotify.com/track/18zEyS2y8nnOVgwYMzXU4t) | [Beril Raperin](https://open.spotify.com/artist/7LjdSdCRrPRUEUSy5ChO6G) | [Kara Orman](https://open.spotify.com/album/4kcVYOlmDuK2eHMRMx0Igl) | 3:07 | 2025-01-16 | 2025-01-31 |
 | [Karagözler](https://open.spotify.com/track/72ABqzsSx86xLNo1qi2QSs) | [İzelle](https://open.spotify.com/artist/6WrduelskQhS1vhzcHSnNY) | [Karagözler](https://open.spotify.com/album/6xoVw29QIyslJ1vsaXemT9) | 3:01 | 2024-12-19 | 2025-01-15 |
-| [KARAVAN](https://open.spotify.com/track/2yMaHE0gESEFM09ku95Hc7) | [Defa](https://open.spotify.com/artist/3kRcmNakORbez29Ms2x40w) | [KARAVAN](https://open.spotify.com/album/7zv4XKyCxA84YO98vzGYiy) | 2:02 | 2026-12-01 |  |
+| [KARAVAN](https://open.spotify.com/track/2yMaHE0gESEFM09ku95Hc7) | [Defa](https://open.spotify.com/artist/3kRcmNakORbez29Ms2x40w) | [KARAVAN](https://open.spotify.com/album/7zv4XKyCxA84YO98vzGYiy) | 2:02 | 2026-12-01 | 2026-12-17 |
 | [Karşılıksız Sevda](https://open.spotify.com/track/6p36y8IIj6eqR5YXGjYsUQ) | [Ufukta Delilik Var](https://open.spotify.com/artist/3JkzOdrZ8IHEBlPL1eZJmr) | [Karşılıksız Sevda](https://open.spotify.com/album/4pneY3q9GET92iLr7n6Ns3) | 3:24 | 2025-09-25 | 2026-01-31 |
 | [Katharsis](https://open.spotify.com/track/6ZnNA7fsFrUf5jRjTX0Orh) | [Renk](https://open.spotify.com/artist/6YZaLDbJe7y0qfFp4CnH4K) | [Yalın Dünya](https://open.spotify.com/album/0kShoOSNqA0qOqijtZsKBA) | 9:10 | 2026-12-01 |  |
 | [Kaybettim](https://open.spotify.com/track/7swFgWrhyajIDHOyreLnW7) | [Mert Nadir](https://open.spotify.com/artist/30iUiyRwy0msR9kSZ3rmRU) | [Kaybettim](https://open.spotify.com/album/0wXV0CIajXpHMjV5l46mrD) | 3:18 | 2025-11-06 | 2026-02-04 |
@@ -356,6 +356,7 @@
 | [Sana Saygımdan](https://open.spotify.com/track/7zruRpV7lwBpNOznSB0ajp) | [Çağrı Kaymak](https://open.spotify.com/artist/48lJuxfvMSWwx2R5885xtb) | [Sana Saygımdan](https://open.spotify.com/album/5UIN7Fdlqsv2ph8ZcNKLfl) | 2:37 | 2025-09-25 | 2025-12-13 |
 | [SANA YOK](https://open.spotify.com/track/6guSXEILlodbBe1uLen7Jf) | [Öykü](https://open.spotify.com/artist/4RhGRpWkUswnIi6vHMa0Jr) | [SANA YOK](https://open.spotify.com/album/3zblBLTGuW38AaBv1jbkCw) | 2:10 | 2026-01-08 | 2026-04-11 |
 | [Satırlara Bak](https://open.spotify.com/track/2cwXgJGi6pfZ5bim1eWU60) | [Sürüngenler Kulübü](https://open.spotify.com/artist/6x2SauF8BUmk9RVbQvgnvn) | [Satırlara Bak](https://open.spotify.com/album/1R6fso7ois2f8S9rFP2S7w) | 3:22 | 2026-09-22 | 2026-11-14 |
+| [SAVRULURUZ](https://open.spotify.com/track/40xDK5CODlbvu7akOBNCP8) | [SALİ](https://open.spotify.com/artist/6ppkNaM5kypGlnXcDhgU5n), [Miray Aydeniz](https://open.spotify.com/artist/5UC7nJ05FNTqJ475xECecW) | [SAVRULURUZ](https://open.spotify.com/album/65cFkjcg21FM3mW5UOH4tx) | 2:08 | 2026-12-15 |  |
 | [Say](https://open.spotify.com/track/4no0XGOaz8wTxZhOfW9yZy) | [İkbal Özkan](https://open.spotify.com/artist/4jpJ7QKQCkp7Y8B0xbuC41) | [Say](https://open.spotify.com/album/1IihZjrYbFHHOhlf02HQRq) | 2:48 | 2025-09-04 | 2025-11-07 |
 | [Sebebi Çok](https://open.spotify.com/track/46azk2efSFMG3obdYuIkxO) | [Deli Dünya](https://open.spotify.com/artist/2qEQduFpnIytlnQzkPozTA) | [Sebebi Çok / Umutsuz Bahar](https://open.spotify.com/album/0L1jpIjY1drXYFxRcj1soR) | 4:07 | 2025-01-31 | 2026-02-10 |
 | [Sen Artık Sıradan Biri](https://open.spotify.com/track/0sRt7yIvUGlesGwPjQmGs7) | [Evden Uzak](https://open.spotify.com/artist/0vRq3n88TpLFrreBF9GmIh) | [Sen Artık Sıradan Biri](https://open.spotify.com/album/0knB4RKmuWqmD4ue8HCp9g) | 3:25 | 2024-08-01 | 2024-10-07 |

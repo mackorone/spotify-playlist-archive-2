@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX50KNyX4Fc9O.md) - [plain]
 
 > Keep your finger on the pulse of pop\. Cover: Jack River
 
-[Spotify](https://open.spotify.com/user/spotify) - 129,435 likes - 100 songs - 5 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 129,410 likes - 100 songs - 5 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX50KNyX4Fc9O.md) - [plain]
 | 99 | [Lasso The Moon](https://open.spotify.com/track/0ibJ83Ei65gTmiV0aHZg47) | [Ashe](https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM) | [The Girl Of Your Dreams](https://open.spotify.com/album/03HD0ohJOvejRoesXWKZFl) | 3:42 |
 | 100 | [Another You \(feat\. Sadie Jean\)](https://open.spotify.com/track/5hEzvY2BRF7JpS71d0vQMV) | [Ruel](https://open.spotify.com/artist/5xkAtLTf309LAGZTbvULBn), [Sadie Jean](https://open.spotify.com/artist/0sMAHzxguan2KpnKFZPW2d) | [Another You \(feat\. Sadie Jean\)](https://open.spotify.com/album/4MvrqtfKsfFf9NkvdyYZ4r) | 2:46 |
 
-Snapshot ID: `AAAAAEaDd5KFMeSVLqaknCYjIl+jDMbS`
+Snapshot ID: `AAAAAMhyik/CCXCq8hb8NxrWaTHRXJwJ`

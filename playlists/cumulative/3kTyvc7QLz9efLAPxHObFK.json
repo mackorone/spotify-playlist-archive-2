@@ -18667,6 +18667,32 @@
     },
     {
       "album": {
+        "name": "THE LAST LIVE EP",
+        "url": "https://open.spotify.com/album/6UX13WwlGcFUik4Qmk844m"
+      },
+      "artists": [
+        {
+          "name": "Revelation",
+          "url": "https://open.spotify.com/artist/4xSp6WltH5N47OrAu4pjKw"
+        },
+        {
+          "name": "Damaxy",
+          "url": "https://open.spotify.com/artist/7iH754eigCrs80sQ08MFAx"
+        },
+        {
+          "name": "Detailed",
+          "url": "https://open.spotify.com/artist/4iqEVZEav7vIiv1HStr6Gx"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187500,
+      "name": "EXECUTED",
+      "url": "https://open.spotify.com/track/6i9kA1HXkWOsBikkyDUM9J"
+    },
+    {
+      "album": {
         "name": "EXPONENTIAL",
         "url": "https://open.spotify.com/album/2mxNRZd1E0xsrYF3VmjTfc"
       },
@@ -39428,6 +39454,28 @@
       "duration_ms": 186000,
       "name": "Midnight Sky",
       "url": "https://open.spotify.com/track/5U6kvusHy09r39OR3DIaoF"
+    },
+    {
+      "album": {
+        "name": "Milano",
+        "url": "https://open.spotify.com/album/5QOZniDI91kfekZUZDxbAi"
+      },
+      "artists": [
+        {
+          "name": "Devin Wild",
+          "url": "https://open.spotify.com/artist/4ksdbwHbqSmv7sWP3W6L21"
+        },
+        {
+          "name": "The Purge",
+          "url": "https://open.spotify.com/artist/4CyjDlfEi7Sb4NLgWP0x3w"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222937,
+      "name": "Milano",
+      "url": "https://open.spotify.com/track/5zXJ0W534E969nKPaiKOhW"
     },
     {
       "album": {

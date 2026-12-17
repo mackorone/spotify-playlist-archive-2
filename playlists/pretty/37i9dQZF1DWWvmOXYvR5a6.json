@@ -1,12 +1,12 @@
 {
   "description": "Trendy x Chill K-Hip Hop.  (Cover: RAKUNELAMA) (\ud2b8\ub80c\ub514 x \uce60! \uc138\ub828\ub418\uace0 \ub4e3\uae30 \ud3b8\ud55c \ud799\ud569\uc74c\uc545\ub4e4\uc744 \uc990\uaca8\ubcf4\uc138\uc694.) ",
-  "num_followers": 220969,
+  "num_followers": 220956,
   "original_name": "TrenChill K-Hip Hop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPJEXseOmThjjnE+rDyraDQFjigA",
+  "snapshot_id": "AAAAALBQLbdxQWLQe7gMyHfN0jMqvyHn",
   "tracks": [
     {
       "added_at": "2026-12-10 13:07:09",
@@ -735,22 +735,6 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "THE ONE YOU WANTED",
-        "url": "https://open.spotify.com/album/0hwGsLDlg8Y2Xx9gxRAukv"
-      },
-      "artists": [
-        {
-          "name": "Jay Park",
-          "url": "https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI"
-        }
-      ],
-      "duration_ms": 205393,
-      "name": "Mayday (Feat. Ty Dolla $ign)",
-      "url": "https://open.spotify.com/track/15h2NRc292HUp1XgTEnOtJ"
-    },
-    {
-      "added_at": "2026-12-10 13:07:09",
-      "album": {
         "name": "HANDS",
         "url": "https://open.spotify.com/album/7b9QwpzU17mMaI2xQPsTDU"
       },
@@ -767,6 +751,22 @@
       "duration_ms": 190773,
       "name": "Life Is A Movie (Feat. Jung Zi So)",
       "url": "https://open.spotify.com/track/7BOY8ltVPRVYnUNARDfobY"
+    },
+    {
+      "added_at": "2026-12-10 13:07:09",
+      "album": {
+        "name": "THE ONE YOU WANTED",
+        "url": "https://open.spotify.com/album/0hwGsLDlg8Y2Xx9gxRAukv"
+      },
+      "artists": [
+        {
+          "name": "Jay Park",
+          "url": "https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI"
+        }
+      ],
+      "duration_ms": 205393,
+      "name": "Mayday (Feat. Ty Dolla $ign)",
+      "url": "https://open.spotify.com/track/15h2NRc292HUp1XgTEnOtJ"
     },
     {
       "added_at": "2026-12-10 13:07:09",
@@ -827,22 +827,6 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "Yesterday",
-        "url": "https://open.spotify.com/album/2SrVGg8uLdBqztuflHxiiT"
-      },
-      "artists": [
-        {
-          "name": "Jay Park",
-          "url": "https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI"
-        }
-      ],
-      "duration_ms": 191220,
-      "name": "Yesterday",
-      "url": "https://open.spotify.com/track/4mPOgPXaXFBQ9dCg6OGEFv"
-    },
-    {
-      "added_at": "2026-12-10 13:07:09",
-      "album": {
         "name": "LIVE FAST DIE SKRT",
         "url": "https://open.spotify.com/album/1MjbVCreOaE7j2f9gQG1dR"
       },
@@ -863,22 +847,18 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "Drunk",
-        "url": "https://open.spotify.com/album/02515ihgwi9Tew7FwsZ2au"
+        "name": "Yesterday",
+        "url": "https://open.spotify.com/album/2SrVGg8uLdBqztuflHxiiT"
       },
       "artists": [
         {
-          "name": "BE'O",
-          "url": "https://open.spotify.com/artist/5NUVwRESNqYBUTRbiATjy7"
-        },
-        {
-          "name": "Coogie",
-          "url": "https://open.spotify.com/artist/0IznZPMUyaPGdqfP4oqBja"
+          "name": "Jay Park",
+          "url": "https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI"
         }
       ],
-      "duration_ms": 149000,
-      "name": "Drunk (Feat. Coogie)",
-      "url": "https://open.spotify.com/track/3E8Pb7hz2lImrs9YHf3E5t"
+      "duration_ms": 191220,
+      "name": "Yesterday",
+      "url": "https://open.spotify.com/track/4mPOgPXaXFBQ9dCg6OGEFv"
     },
     {
       "added_at": "2026-12-10 13:07:09",
@@ -899,6 +879,26 @@
       "duration_ms": 124615,
       "name": "Wifey",
       "url": "https://open.spotify.com/track/0dXGAtiyMmunKB69wpxJdq"
+    },
+    {
+      "added_at": "2026-12-10 13:07:09",
+      "album": {
+        "name": "Drunk",
+        "url": "https://open.spotify.com/album/02515ihgwi9Tew7FwsZ2au"
+      },
+      "artists": [
+        {
+          "name": "BE'O",
+          "url": "https://open.spotify.com/artist/5NUVwRESNqYBUTRbiATjy7"
+        },
+        {
+          "name": "Coogie",
+          "url": "https://open.spotify.com/artist/0IznZPMUyaPGdqfP4oqBja"
+        }
+      ],
+      "duration_ms": 149000,
+      "name": "Drunk (Feat. Coogie)",
+      "url": "https://open.spotify.com/track/3E8Pb7hz2lImrs9YHf3E5t"
     },
     {
       "added_at": "2026-12-10 13:07:09",
@@ -935,6 +935,30 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
+        "name": "Burning slow (feat. Sik-K, GGM LIL DRAGON) [Remix]",
+        "url": "https://open.spotify.com/album/7s2DOIB1K1zx8Lf0AF9Ivh"
+      },
+      "artists": [
+        {
+          "name": "Molly Yam",
+          "url": "https://open.spotify.com/artist/52Rh1eNJIw4i8E3qZGTSHP"
+        },
+        {
+          "name": "Sik-K",
+          "url": "https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn"
+        },
+        {
+          "name": "GGM LIL DRAGON",
+          "url": "https://open.spotify.com/artist/41mlkzYR9tlZ8ZByH6yhCS"
+        }
+      ],
+      "duration_ms": 170013,
+      "name": "Burning slow (feat. Sik-K, GGM LIL DRAGON) - Remix",
+      "url": "https://open.spotify.com/track/5q7uQrUfdGIrTnspd8tYu6"
+    },
+    {
+      "added_at": "2026-12-10 13:07:09",
+      "album": {
         "name": "TOYSTORY3",
         "url": "https://open.spotify.com/album/2g9x0qCPJGKzfxqrVcgrVy"
       },
@@ -959,26 +983,6 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "UNSTEADY",
-        "url": "https://open.spotify.com/album/70NDJqzjQTEWAvk0cdPWKz"
-      },
-      "artists": [
-        {
-          "name": "TRADE L",
-          "url": "https://open.spotify.com/artist/6b29EYSqnLhUyxC3yyNbyr"
-        },
-        {
-          "name": "SOLE",
-          "url": "https://open.spotify.com/artist/6naXFodImN2DwRmKCQHAUt"
-        }
-      ],
-      "duration_ms": 184840,
-      "name": "I BE LIKE (Feat. SOLE)",
-      "url": "https://open.spotify.com/track/284kuuW8ZHD7SmfAlpurZQ"
-    },
-    {
-      "added_at": "2026-12-10 13:07:09",
-      "album": {
         "name": "SAKOPAK: Birth Mother OST",
         "url": "https://open.spotify.com/album/1SXGzIIVzpvW4qf2XGKCWb"
       },
@@ -995,26 +999,22 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "Burning slow (feat. Sik-K, GGM LIL DRAGON) [Remix]",
-        "url": "https://open.spotify.com/album/7s2DOIB1K1zx8Lf0AF9Ivh"
+        "name": "UNSTEADY",
+        "url": "https://open.spotify.com/album/70NDJqzjQTEWAvk0cdPWKz"
       },
       "artists": [
         {
-          "name": "Molly Yam",
-          "url": "https://open.spotify.com/artist/52Rh1eNJIw4i8E3qZGTSHP"
+          "name": "TRADE L",
+          "url": "https://open.spotify.com/artist/6b29EYSqnLhUyxC3yyNbyr"
         },
         {
-          "name": "Sik-K",
-          "url": "https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn"
-        },
-        {
-          "name": "GGM LIL DRAGON",
-          "url": "https://open.spotify.com/artist/41mlkzYR9tlZ8ZByH6yhCS"
+          "name": "SOLE",
+          "url": "https://open.spotify.com/artist/6naXFodImN2DwRmKCQHAUt"
         }
       ],
-      "duration_ms": 170013,
-      "name": "Burning slow (feat. Sik-K, GGM LIL DRAGON) - Remix",
-      "url": "https://open.spotify.com/track/5q7uQrUfdGIrTnspd8tYu6"
+      "duration_ms": 184840,
+      "name": "I BE LIKE (Feat. SOLE)",
+      "url": "https://open.spotify.com/track/284kuuW8ZHD7SmfAlpurZQ"
     },
     {
       "added_at": "2026-12-10 13:07:09",
@@ -1111,6 +1111,26 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
+        "name": "FOREVER KIDS",
+        "url": "https://open.spotify.com/album/3EhMtYhrnZ1XDJ7FyzmRLq"
+      },
+      "artists": [
+        {
+          "name": "JMIN",
+          "url": "https://open.spotify.com/artist/6iXlk59DNP0FJWQPpUP4zo"
+        },
+        {
+          "name": "Sik-K",
+          "url": "https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn"
+        }
+      ],
+      "duration_ms": 219823,
+      "name": "AMAZING (feat. Sik-K)",
+      "url": "https://open.spotify.com/track/0h97ZHSA2ZSw7Gfz1NKTDY"
+    },
+    {
+      "added_at": "2026-12-10 13:07:09",
+      "album": {
         "name": "Beginning",
         "url": "https://open.spotify.com/album/7D1eIygExQO5kvrCWF9mf0"
       },
@@ -1135,22 +1155,22 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "FOREVER KIDS",
-        "url": "https://open.spotify.com/album/3EhMtYhrnZ1XDJ7FyzmRLq"
+        "name": "HBK",
+        "url": "https://open.spotify.com/album/54I8EMKaexbDnKWnf0wKnr"
       },
       "artists": [
         {
-          "name": "JMIN",
-          "url": "https://open.spotify.com/artist/6iXlk59DNP0FJWQPpUP4zo"
+          "name": "Coogie",
+          "url": "https://open.spotify.com/artist/0IznZPMUyaPGdqfP4oqBja"
         },
         {
-          "name": "Sik-K",
-          "url": "https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn"
+          "name": "CODE KUNST",
+          "url": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ"
         }
       ],
-      "duration_ms": 219823,
-      "name": "AMAZING (feat. Sik-K)",
-      "url": "https://open.spotify.com/track/0h97ZHSA2ZSw7Gfz1NKTDY"
+      "duration_ms": 121000,
+      "name": "Heartfall",
+      "url": "https://open.spotify.com/track/4WiQs8PBO76tHBaGMQ5jms"
     },
     {
       "added_at": "2026-12-10 13:07:09",
@@ -1175,26 +1195,6 @@
       "duration_ms": 137546,
       "name": "Bad Idea (Feat. BANG YEDAM, pH-1)",
       "url": "https://open.spotify.com/track/5YkYwKTub2bBqnoUsK89Su"
-    },
-    {
-      "added_at": "2026-12-10 13:07:09",
-      "album": {
-        "name": "HBK",
-        "url": "https://open.spotify.com/album/54I8EMKaexbDnKWnf0wKnr"
-      },
-      "artists": [
-        {
-          "name": "Coogie",
-          "url": "https://open.spotify.com/artist/0IznZPMUyaPGdqfP4oqBja"
-        },
-        {
-          "name": "CODE KUNST",
-          "url": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ"
-        }
-      ],
-      "duration_ms": 121000,
-      "name": "Heartfall",
-      "url": "https://open.spotify.com/track/4WiQs8PBO76tHBaGMQ5jms"
     },
     {
       "added_at": "2026-12-10 13:07:09",
@@ -1315,22 +1315,6 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "MBT",
-        "url": "https://open.spotify.com/album/2XP5oAZ4KePlCQrdUKddn4"
-      },
-      "artists": [
-        {
-          "name": "rosy",
-          "url": "https://open.spotify.com/artist/30AghIfoMJrMo1YqoUkEMM"
-        }
-      ],
-      "duration_ms": 142280,
-      "name": "MBT",
-      "url": "https://open.spotify.com/track/17wvYb3NN58riCL6wQJjFl"
-    },
-    {
-      "added_at": "2026-12-10 13:07:09",
-      "album": {
         "name": "Organic2",
         "url": "https://open.spotify.com/album/4do2LvREDAeSafUqlFjNOn"
       },
@@ -1347,6 +1331,22 @@
       "duration_ms": 205106,
       "name": "AURORA (feat. Crush)",
       "url": "https://open.spotify.com/track/40tciWf8SD8zLL8lRsHNjx"
+    },
+    {
+      "added_at": "2026-12-10 13:07:09",
+      "album": {
+        "name": "MBT",
+        "url": "https://open.spotify.com/album/2XP5oAZ4KePlCQrdUKddn4"
+      },
+      "artists": [
+        {
+          "name": "rosy",
+          "url": "https://open.spotify.com/artist/30AghIfoMJrMo1YqoUkEMM"
+        }
+      ],
+      "duration_ms": 142280,
+      "name": "MBT",
+      "url": "https://open.spotify.com/track/17wvYb3NN58riCL6wQJjFl"
     },
     {
       "added_at": "2026-12-10 13:07:09",
@@ -1371,26 +1371,6 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "Hongdae Rapper",
-        "url": "https://open.spotify.com/album/2y2PrD6PJlefeQNkLQMI3j"
-      },
-      "artists": [
-        {
-          "name": "Hukky Shibaseki",
-          "url": "https://open.spotify.com/artist/6QcVY6zyMPqZO23XcxNZng"
-        },
-        {
-          "name": "Leellamarz",
-          "url": "https://open.spotify.com/artist/79g2STpP2iV1xfgHuhrhX0"
-        }
-      ],
-      "duration_ms": 185888,
-      "name": "Hongdae Rapper",
-      "url": "https://open.spotify.com/track/7oIRLKjbsUY1BOt1sN6KlS"
-    },
-    {
-      "added_at": "2026-12-10 13:07:09",
-      "album": {
         "name": "WAVY BABY",
         "url": "https://open.spotify.com/album/2IEr9fbAhlQ96asZF6WT2F"
       },
@@ -1411,6 +1391,26 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
+        "name": "Hongdae Rapper",
+        "url": "https://open.spotify.com/album/2y2PrD6PJlefeQNkLQMI3j"
+      },
+      "artists": [
+        {
+          "name": "Hukky Shibaseki",
+          "url": "https://open.spotify.com/artist/6QcVY6zyMPqZO23XcxNZng"
+        },
+        {
+          "name": "Leellamarz",
+          "url": "https://open.spotify.com/artist/79g2STpP2iV1xfgHuhrhX0"
+        }
+      ],
+      "duration_ms": 185888,
+      "name": "Hongdae Rapper",
+      "url": "https://open.spotify.com/track/7oIRLKjbsUY1BOt1sN6KlS"
+    },
+    {
+      "added_at": "2026-12-10 13:07:09",
+      "album": {
         "name": "m@x",
         "url": "https://open.spotify.com/album/6rpbFaV2e1LFeeKkscARsv"
       },
@@ -1423,26 +1423,6 @@
       "duration_ms": 131506,
       "name": "L@st Night Girl",
       "url": "https://open.spotify.com/track/7uTLSZFbxn1Z8l3JZRiQ9S"
-    },
-    {
-      "added_at": "2026-12-10 13:07:09",
-      "album": {
-        "name": "WHAT HAVE WE DONE",
-        "url": "https://open.spotify.com/album/4zZWJyAbApju1SeHQrCLnT"
-      },
-      "artists": [
-        {
-          "name": "pH-1",
-          "url": "https://open.spotify.com/artist/2u7CP5T30c8ctenzXgEV1W"
-        },
-        {
-          "name": "THAMA",
-          "url": "https://open.spotify.com/artist/1Ktiv08TbBy195pQUH8Qld"
-        }
-      ],
-      "duration_ms": 234000,
-      "name": "EASY (Feat. THAMA)",
-      "url": "https://open.spotify.com/track/2N4XsISPAYbi37LlxhfIT7"
     },
     {
       "added_at": "2026-12-10 13:07:09",
@@ -1467,6 +1447,26 @@
       "duration_ms": 227560,
       "name": "NG (Feat. pH-1, Jay Park)",
       "url": "https://open.spotify.com/track/1Oda9YbX3UIA8De6GhQN8M"
+    },
+    {
+      "added_at": "2026-12-10 13:07:09",
+      "album": {
+        "name": "WHAT HAVE WE DONE",
+        "url": "https://open.spotify.com/album/4zZWJyAbApju1SeHQrCLnT"
+      },
+      "artists": [
+        {
+          "name": "pH-1",
+          "url": "https://open.spotify.com/artist/2u7CP5T30c8ctenzXgEV1W"
+        },
+        {
+          "name": "THAMA",
+          "url": "https://open.spotify.com/artist/1Ktiv08TbBy195pQUH8Qld"
+        }
+      ],
+      "duration_ms": 234000,
+      "name": "EASY (Feat. THAMA)",
+      "url": "https://open.spotify.com/track/2N4XsISPAYbi37LlxhfIT7"
     },
     {
       "added_at": "2026-12-10 13:07:09",
@@ -1555,6 +1555,22 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
+        "name": "empty",
+        "url": "https://open.spotify.com/album/5GVGYvxH32r4o5joFOFBW8"
+      },
+      "artists": [
+        {
+          "name": "nafla",
+          "url": "https://open.spotify.com/artist/3Zn6C68VCosoQrxu4D2Btr"
+        }
+      ],
+      "duration_ms": 211000,
+      "name": "empty",
+      "url": "https://open.spotify.com/track/5lb3dtX5ewbyEvDaBr7bLX"
+    },
+    {
+      "added_at": "2026-12-10 13:07:09",
+      "album": {
         "name": "chukchuk (demo)",
         "url": "https://open.spotify.com/album/0CKAGyVSfkjqQ7cHDIZpO1"
       },
@@ -1607,22 +1623,6 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "empty",
-        "url": "https://open.spotify.com/album/5GVGYvxH32r4o5joFOFBW8"
-      },
-      "artists": [
-        {
-          "name": "nafla",
-          "url": "https://open.spotify.com/artist/3Zn6C68VCosoQrxu4D2Btr"
-        }
-      ],
-      "duration_ms": 211000,
-      "name": "empty",
-      "url": "https://open.spotify.com/track/5lb3dtX5ewbyEvDaBr7bLX"
-    },
-    {
-      "added_at": "2026-12-10 13:07:09",
-      "album": {
         "name": "Show Must Go On",
         "url": "https://open.spotify.com/album/7ltbcQigXrafN9CNgi3AdC"
       },
@@ -1663,26 +1663,6 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "Focused On Getting Rich",
-        "url": "https://open.spotify.com/album/19nQ5tfbjcexQxVXWToO1u"
-      },
-      "artists": [
-        {
-          "name": "KHAN",
-          "url": "https://open.spotify.com/artist/13jYpBHek9LD68d1ZwWmu5"
-        },
-        {
-          "name": "OXYNOVA",
-          "url": "https://open.spotify.com/artist/72b3VgmhJa2YqlypqHdrXa"
-        }
-      ],
-      "duration_ms": 138280,
-      "name": "Over You",
-      "url": "https://open.spotify.com/track/53Ck0tEqxMbgP9GpBSN1cl"
-    },
-    {
-      "added_at": "2026-12-10 13:07:09",
-      "album": {
         "name": "Hit Me Up (feat. MINGI of ATEEZ)",
         "url": "https://open.spotify.com/album/7cUKFAqF0tiOU9Tu0RD460"
       },
@@ -1699,6 +1679,26 @@
       "duration_ms": 138293,
       "name": "Hit Me Up (feat. MINGI of ATEEZ)",
       "url": "https://open.spotify.com/track/5ODRxiap0pEztir1hOEklY"
+    },
+    {
+      "added_at": "2026-12-10 13:07:09",
+      "album": {
+        "name": "Focused On Getting Rich",
+        "url": "https://open.spotify.com/album/19nQ5tfbjcexQxVXWToO1u"
+      },
+      "artists": [
+        {
+          "name": "KHAN",
+          "url": "https://open.spotify.com/artist/13jYpBHek9LD68d1ZwWmu5"
+        },
+        {
+          "name": "OXYNOVA",
+          "url": "https://open.spotify.com/artist/72b3VgmhJa2YqlypqHdrXa"
+        }
+      ],
+      "duration_ms": 138280,
+      "name": "Over You",
+      "url": "https://open.spotify.com/track/53Ck0tEqxMbgP9GpBSN1cl"
     },
     {
       "added_at": "2026-12-10 13:07:09",
@@ -1803,6 +1803,22 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
+        "name": "H.",
+        "url": "https://open.spotify.com/album/2GD6ONtkOQI3yb2qdwR1I1"
+      },
+      "artists": [
+        {
+          "name": "HYOI",
+          "url": "https://open.spotify.com/artist/4sbejcT4ZvYQmTVfMGbGYG"
+        }
+      ],
+      "duration_ms": 147735,
+      "name": "NEW GIRL",
+      "url": "https://open.spotify.com/track/4t9EjpqGnvACIsbLjnQRCl"
+    },
+    {
+      "added_at": "2026-12-10 13:07:09",
+      "album": {
         "name": "Wait A Minute !",
         "url": "https://open.spotify.com/album/59Vc3Ij1sz6fQmgfv5ANtD"
       },
@@ -1863,18 +1879,26 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "H.",
-        "url": "https://open.spotify.com/album/2GD6ONtkOQI3yb2qdwR1I1"
+        "name": "VISTA",
+        "url": "https://open.spotify.com/album/6jghSUiZlBVm7isqJfYqtG"
       },
       "artists": [
         {
-          "name": "HYOI",
-          "url": "https://open.spotify.com/artist/4sbejcT4ZvYQmTVfMGbGYG"
+          "name": "John Park",
+          "url": "https://open.spotify.com/artist/4mbvd7ZJ2goftjy1L33LiB"
+        },
+        {
+          "name": "Gaeko",
+          "url": "https://open.spotify.com/artist/0tkHE1pQ5ZCgQb8WZ0ba79"
+        },
+        {
+          "name": "THAMA",
+          "url": "https://open.spotify.com/artist/1Ktiv08TbBy195pQUH8Qld"
         }
       ],
-      "duration_ms": 147735,
-      "name": "NEW GIRL",
-      "url": "https://open.spotify.com/track/4t9EjpqGnvACIsbLjnQRCl"
+      "duration_ms": 239259,
+      "name": "VISTA (feat. gaeko, THAMA)",
+      "url": "https://open.spotify.com/track/7dBgD0N3hnFq8euHEryShz"
     },
     {
       "added_at": "2026-12-10 13:07:09",
@@ -1923,30 +1947,6 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "VISTA",
-        "url": "https://open.spotify.com/album/6jghSUiZlBVm7isqJfYqtG"
-      },
-      "artists": [
-        {
-          "name": "John Park",
-          "url": "https://open.spotify.com/artist/4mbvd7ZJ2goftjy1L33LiB"
-        },
-        {
-          "name": "Gaeko",
-          "url": "https://open.spotify.com/artist/0tkHE1pQ5ZCgQb8WZ0ba79"
-        },
-        {
-          "name": "THAMA",
-          "url": "https://open.spotify.com/artist/1Ktiv08TbBy195pQUH8Qld"
-        }
-      ],
-      "duration_ms": 239259,
-      "name": "VISTA (feat. gaeko, THAMA)",
-      "url": "https://open.spotify.com/track/7dBgD0N3hnFq8euHEryShz"
-    },
-    {
-      "added_at": "2026-12-10 13:07:09",
-      "album": {
         "name": "All Day (Better Days X Kim Seungmin, Layone)",
         "url": "https://open.spotify.com/album/3WjMueXXGPIu7VmSQlFzjV"
       },
@@ -1983,18 +1983,22 @@
     {
       "added_at": "2026-12-10 13:07:09",
       "album": {
-        "name": "bloom",
-        "url": "https://open.spotify.com/album/0KbszuWv3OmcHaresqffdy"
+        "name": "BABY CACTUS",
+        "url": "https://open.spotify.com/album/3ShL6AibXcXnVm1b3goR1a"
       },
       "artists": [
         {
-          "name": "rosy",
-          "url": "https://open.spotify.com/artist/30AghIfoMJrMo1YqoUkEMM"
+          "name": "TRADE L",
+          "url": "https://open.spotify.com/artist/6b29EYSqnLhUyxC3yyNbyr"
+        },
+        {
+          "name": "Crush",
+          "url": "https://open.spotify.com/artist/6aLdhHUqgdKE86xbtNmY8g"
         }
       ],
-      "duration_ms": 169183,
-      "name": "bloom",
-      "url": "https://open.spotify.com/track/7K0Fs00qKCr9TxvoiwQ0Ei"
+      "duration_ms": 181384,
+      "name": "BUCKET LIST (feat. Crush)",
+      "url": "https://open.spotify.com/track/3dwKfii5Tr7aaiZ8QpJFwk"
     }
   ],
   "unique_name": "TrenChill K-Hip Hop",

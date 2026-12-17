@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaUDcU6KDCj4.md) - [plain]
 
 > Hear what's new in folk, roots & indie singer\-songwriter\. Cover: Amble
 
-[Spotify](https://open.spotify.com/user/spotify) - 886,583 likes - 198 songs - 12 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 886,567 likes - 198 songs - 12 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -207,4 +207,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaUDcU6KDCj4.md) - [plain]
 | 197 | [Comedy Show](https://open.spotify.com/track/48LltIDW6feAer3te5Wp7v) | [Lennon Stella](https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot) | [Comedy Show](https://open.spotify.com/album/1fSqtjQVfqPTgxHHwWLEQl) | 3:00 |
 | 198 | [New Slack](https://open.spotify.com/track/1baFNFi82Bj5vwv39ugtJn) | [Michael Nau](https://open.spotify.com/artist/1VfgWum48nwYJcCfdPwWgs) | [New Slack](https://open.spotify.com/album/4c7xiN0CIGQFbdqO7KwMKj) | 3:36 |
 
-Snapshot ID: `AAAAADDAd31eI3zawtSPHfm9AeOnXQYA`
+Snapshot ID: `AAAAAKmnxminVieOh6kRPGE+5cDo7YAT`

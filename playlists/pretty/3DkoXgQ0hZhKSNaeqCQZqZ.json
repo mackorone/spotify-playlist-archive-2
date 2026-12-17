@@ -1,12 +1,12 @@
 {
   "description": "FurryRadio.com, furry music for furs, by furs.",
-  "num_followers": 1358,
+  "num_followers": 1362,
   "original_name": "FURRY RADIO",
   "owner": {
     "name": "Zunkz",
     "url": "https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya"
   },
-  "snapshot_id": "AAAGbTwgdDyjdpg91kI1X1lqhQQ2xcZb",
+  "snapshot_id": "AAAGgDrIH7kR531r2/iyXuwMst7PXBpC",
   "tracks": [
     {
       "added_at": "2026-12-16 05:32:44",
@@ -25,46 +25,6 @@
       "url": "https://open.spotify.com/track/3rOUry9wvlrVbs8DrktT2t"
     },
     {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "HOLD IT DOWN",
-        "url": "https://open.spotify.com/album/4DdJyHl6IY5Tb41pkaMzIB"
-      },
-      "artists": [
-        {
-          "name": "f0xtr0t",
-          "url": "https://open.spotify.com/artist/671ydWFXmxU9Y7p8I8NaeN"
-        }
-      ],
-      "duration_ms": 185002,
-      "name": "HOLD IT DOWN",
-      "url": "https://open.spotify.com/track/6wFsExchVj17dTRNzMyoLO"
-    },
-    {
-      "added_at": "2026-12-13 17:36:23",
-      "album": {
-        "name": "bizarro comforts",
-        "url": "https://open.spotify.com/album/3TBQ3AnilPD9QMUgIo4ZUq"
-      },
-      "artists": [
-        {
-          "name": "Shifala",
-          "url": "https://open.spotify.com/artist/7LmVlBgvl4gb0wjJnos4TF"
-        },
-        {
-          "name": "ODAE",
-          "url": "https://open.spotify.com/artist/7AQzzGZ3Fg9Zf17jcgMCfd"
-        },
-        {
-          "name": "Pent Up Pup",
-          "url": "https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy"
-        }
-      ],
-      "duration_ms": 173316,
-      "name": "same thing",
-      "url": "https://open.spotify.com/track/1L0wqY9L0cCsP1cOTbCi0E"
-    },
-    {
       "added_at": "2026-12-11 14:05:52",
       "album": {
         "name": "the rack",
@@ -79,22 +39,6 @@
       "duration_ms": 130741,
       "name": "the rack",
       "url": "https://open.spotify.com/track/1xV0AHjOpF7IvrX09FsOyF"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "outside time",
-        "url": "https://open.spotify.com/album/7IMIrH52yvx2lQmcrKQtSu"
-      },
-      "artists": [
-        {
-          "name": "flower.puppy",
-          "url": "https://open.spotify.com/artist/0jjZSbhJWA1exGhWKwQ2hM"
-        }
-      ],
-      "duration_ms": 206363,
-      "name": "let's touch grass together",
-      "url": "https://open.spotify.com/track/3XBWgopNs7PPK5e7MG8hxv"
     },
     {
       "added_at": "2026-12-11 05:24:02",
@@ -125,6 +69,22 @@
       "url": "https://open.spotify.com/track/2nttEafE6enCe92fHAzB4l"
     },
     {
+      "added_at": "2026-11-22 02:46:38",
+      "album": {
+        "name": "abaddon",
+        "url": "https://open.spotify.com/album/3cdzx5kK1c6Sbi4q5Nu5JC"
+      },
+      "artists": [
+        {
+          "name": "lillybug",
+          "url": "https://open.spotify.com/artist/4E2TcTjE4vNGZ8eNtMzQ7U"
+        }
+      ],
+      "duration_ms": 251076,
+      "name": "abaddon",
+      "url": "https://open.spotify.com/track/6J84RJG0wHi2QVfX2fVYLf"
+    },
+    {
       "added_at": "2026-12-08 23:06:32",
       "album": {
         "name": "MYSELF",
@@ -139,6 +99,54 @@
       "duration_ms": 85970,
       "name": "MYSELF",
       "url": "https://open.spotify.com/track/7FX8bMBVQiVlcmA5cFNm8x"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "outside time",
+        "url": "https://open.spotify.com/album/7IMIrH52yvx2lQmcrKQtSu"
+      },
+      "artists": [
+        {
+          "name": "flower.puppy",
+          "url": "https://open.spotify.com/artist/0jjZSbhJWA1exGhWKwQ2hM"
+        }
+      ],
+      "duration_ms": 206363,
+      "name": "let's touch grass together",
+      "url": "https://open.spotify.com/track/3XBWgopNs7PPK5e7MG8hxv"
+    },
+    {
+      "added_at": "2026-11-22 05:47:14",
+      "album": {
+        "name": "Lilac Shitty / Eat San Diego",
+        "url": "https://open.spotify.com/album/3IwJCN5KR4NLjteGIfQxUt"
+      },
+      "artists": [
+        {
+          "name": "Deathbed Parthenon",
+          "url": "https://open.spotify.com/artist/3VLmRE795i59vG0mjDXN3I"
+        }
+      ],
+      "duration_ms": 204171,
+      "name": "Eat San Diego",
+      "url": "https://open.spotify.com/track/3pOA5EAQyDjn38bAIAxg6U"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "HOLD IT DOWN",
+        "url": "https://open.spotify.com/album/4DdJyHl6IY5Tb41pkaMzIB"
+      },
+      "artists": [
+        {
+          "name": "f0xtr0t",
+          "url": "https://open.spotify.com/artist/671ydWFXmxU9Y7p8I8NaeN"
+        }
+      ],
+      "duration_ms": 185002,
+      "name": "HOLD IT DOWN",
+      "url": "https://open.spotify.com/track/6wFsExchVj17dTRNzMyoLO"
     },
     {
       "added_at": "2026-12-07 12:15:28",
@@ -177,6 +185,46 @@
       "url": "https://open.spotify.com/track/13iiAgKF6nW3IGH0HlhCE2"
     },
     {
+      "added_at": "2026-12-13 17:36:23",
+      "album": {
+        "name": "bizarro comforts",
+        "url": "https://open.spotify.com/album/3TBQ3AnilPD9QMUgIo4ZUq"
+      },
+      "artists": [
+        {
+          "name": "Shifala",
+          "url": "https://open.spotify.com/artist/7LmVlBgvl4gb0wjJnos4TF"
+        },
+        {
+          "name": "ODAE",
+          "url": "https://open.spotify.com/artist/7AQzzGZ3Fg9Zf17jcgMCfd"
+        },
+        {
+          "name": "Pent Up Pup",
+          "url": "https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy"
+        }
+      ],
+      "duration_ms": 173316,
+      "name": "same thing",
+      "url": "https://open.spotify.com/track/1L0wqY9L0cCsP1cOTbCi0E"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "OFF",
+        "url": "https://open.spotify.com/album/5M0sT2VvXSZ3PdDDPHfrV0"
+      },
+      "artists": [
+        {
+          "name": "alottadogs",
+          "url": "https://open.spotify.com/artist/1vuMbz8SdGeSE8UaOQiXuN"
+        }
+      ],
+      "duration_ms": 181888,
+      "name": "OFF",
+      "url": "https://open.spotify.com/track/29NH9mu53OawWsVxFNbPKP"
+    },
+    {
       "added_at": "2026-12-07 08:42:32",
       "album": {
         "name": "Furry Yuri Pirates From Outer Space",
@@ -203,22 +251,6 @@
     {
       "added_at": "2026-03-05 04:42:47",
       "album": {
-        "name": "OFF",
-        "url": "https://open.spotify.com/album/5M0sT2VvXSZ3PdDDPHfrV0"
-      },
-      "artists": [
-        {
-          "name": "alottadogs",
-          "url": "https://open.spotify.com/artist/1vuMbz8SdGeSE8UaOQiXuN"
-        }
-      ],
-      "duration_ms": 181888,
-      "name": "OFF",
-      "url": "https://open.spotify.com/track/29NH9mu53OawWsVxFNbPKP"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
         "name": "RUDOLPH REINDEER BOY",
         "url": "https://open.spotify.com/album/17U7c7NQ4sQNYYCevBywkI"
       },
@@ -237,20 +269,36 @@
       "url": "https://open.spotify.com/track/77UiDteFZF5JDw5ZdSMiMZ"
     },
     {
-      "added_at": "2026-12-05 08:41:43",
+      "added_at": "2026-11-26 01:30:17",
       "album": {
-        "name": "PUPPY BRAINED X3",
-        "url": "https://open.spotify.com/album/4niRP7Toog3UhGzx47uLXj"
+        "name": "Thousand Knives",
+        "url": "https://open.spotify.com/album/4EBXOsHhpItBXEX6mHGgP4"
       },
       "artists": [
         {
-          "name": "$leazy EZ",
-          "url": "https://open.spotify.com/artist/1xZf497QbAPpJG32O4csnT"
+          "name": "Mere Notilde",
+          "url": "https://open.spotify.com/artist/2d3wstlwe427Q7CamLXlpO"
         }
       ],
-      "duration_ms": 217600,
-      "name": "PUPPY BRAINED",
-      "url": "https://open.spotify.com/track/1QcvnLPa9rqQjsj9anTrzp"
+      "duration_ms": 155897,
+      "name": "Frequency",
+      "url": "https://open.spotify.com/track/0SHOCzd91grkQuEFZzLWmd"
+    },
+    {
+      "added_at": "2026-11-22 02:44:45",
+      "album": {
+        "name": "Mom, my speaker broke",
+        "url": "https://open.spotify.com/album/0RCoRuA3v2spoOshWnsb7k"
+      },
+      "artists": [
+        {
+          "name": "Muffin Fox",
+          "url": "https://open.spotify.com/artist/3pheL5K8VpifPbrDlCwG6Q"
+        }
+      ],
+      "duration_ms": 174695,
+      "name": "Mom, my speaker broke",
+      "url": "https://open.spotify.com/track/2K8bIRskdsV1NIhSUDoBFB"
     },
     {
       "added_at": "2026-12-04 09:13:43",
@@ -269,38 +317,6 @@
       "url": "https://open.spotify.com/track/55TXO58el98epYoNBXcydl"
     },
     {
-      "added_at": "2026-11-25 06:21:44",
-      "album": {
-        "name": "sighthound",
-        "url": "https://open.spotify.com/album/5D80bD4DHnF3x1lK5LaNCO"
-      },
-      "artists": [
-        {
-          "name": "snazzyvaka",
-          "url": "https://open.spotify.com/artist/3hHniqLXSqhRZeR3xUvlr2"
-        }
-      ],
-      "duration_ms": 114495,
-      "name": "#puppycore",
-      "url": "https://open.spotify.com/track/6B3Y9HIoDRAjetGqU5e0IO"
-    },
-    {
-      "added_at": "2026-11-25 06:21:44",
-      "album": {
-        "name": "sighthound",
-        "url": "https://open.spotify.com/album/5D80bD4DHnF3x1lK5LaNCO"
-      },
-      "artists": [
-        {
-          "name": "snazzyvaka",
-          "url": "https://open.spotify.com/artist/3hHniqLXSqhRZeR3xUvlr2"
-        }
-      ],
-      "duration_ms": 163732,
-      "name": "how much i really care",
-      "url": "https://open.spotify.com/track/30mLAouFYtE0hAH8lXApAg"
-    },
-    {
       "added_at": "2026-11-14 02:30:12",
       "album": {
         "name": "sighthound",
@@ -315,38 +331,6 @@
       "duration_ms": 123870,
       "name": "tell u sum",
       "url": "https://open.spotify.com/track/2krkj5Wali172QzLcM8x1z"
-    },
-    {
-      "added_at": "2026-11-26 01:30:17",
-      "album": {
-        "name": "Thousand Knives",
-        "url": "https://open.spotify.com/album/4EBXOsHhpItBXEX6mHGgP4"
-      },
-      "artists": [
-        {
-          "name": "Mere Notilde",
-          "url": "https://open.spotify.com/artist/2d3wstlwe427Q7CamLXlpO"
-        }
-      ],
-      "duration_ms": 155897,
-      "name": "Frequency",
-      "url": "https://open.spotify.com/track/0SHOCzd91grkQuEFZzLWmd"
-    },
-    {
-      "added_at": "2026-11-22 05:47:14",
-      "album": {
-        "name": "Lilac Shitty / Eat San Diego",
-        "url": "https://open.spotify.com/album/3IwJCN5KR4NLjteGIfQxUt"
-      },
-      "artists": [
-        {
-          "name": "Deathbed Parthenon",
-          "url": "https://open.spotify.com/artist/3VLmRE795i59vG0mjDXN3I"
-        }
-      ],
-      "duration_ms": 204171,
-      "name": "Eat San Diego",
-      "url": "https://open.spotify.com/track/3pOA5EAQyDjn38bAIAxg6U"
     },
     {
       "added_at": "2026-11-22 05:56:48",
@@ -365,20 +349,20 @@
       "url": "https://open.spotify.com/track/5yfcSmeUqKwDbEoCdQI4tU"
     },
     {
-      "added_at": "2026-11-22 02:46:38",
+      "added_at": "2026-12-05 08:41:43",
       "album": {
-        "name": "abaddon",
-        "url": "https://open.spotify.com/album/3cdzx5kK1c6Sbi4q5Nu5JC"
+        "name": "PUPPY BRAINED X3",
+        "url": "https://open.spotify.com/album/4niRP7Toog3UhGzx47uLXj"
       },
       "artists": [
         {
-          "name": "lillybug",
-          "url": "https://open.spotify.com/artist/4E2TcTjE4vNGZ8eNtMzQ7U"
+          "name": "$leazy EZ",
+          "url": "https://open.spotify.com/artist/1xZf497QbAPpJG32O4csnT"
         }
       ],
-      "duration_ms": 251076,
-      "name": "abaddon",
-      "url": "https://open.spotify.com/track/6J84RJG0wHi2QVfX2fVYLf"
+      "duration_ms": 217600,
+      "name": "PUPPY BRAINED",
+      "url": "https://open.spotify.com/track/1QcvnLPa9rqQjsj9anTrzp"
     },
     {
       "added_at": "2026-11-22 02:45:07",
@@ -417,20 +401,36 @@
       "url": "https://open.spotify.com/track/4lJOh4n5tGlfEr2sxxNpU8"
     },
     {
-      "added_at": "2026-11-22 02:44:45",
+      "added_at": "2026-11-11 21:44:54",
       "album": {
-        "name": "Mom, my speaker broke",
-        "url": "https://open.spotify.com/album/0RCoRuA3v2spoOshWnsb7k"
+        "name": "PARTY LIKE THIS",
+        "url": "https://open.spotify.com/album/0feRHXSSAqBn2l0skYrmRM"
       },
       "artists": [
         {
-          "name": "Muffin Fox",
-          "url": "https://open.spotify.com/artist/3pheL5K8VpifPbrDlCwG6Q"
+          "name": "fearozzles",
+          "url": "https://open.spotify.com/artist/4XgmepqLvHMHSFgHbTKWns"
+        },
+        {
+          "name": "Johnny Staxx",
+          "url": "https://open.spotify.com/artist/1f2SRb6igf9FXPgPKEKuOt"
+        },
+        {
+          "name": "silverluv",
+          "url": "https://open.spotify.com/artist/6uLoUTi9Gj0xZ4Ozgdwxm6"
+        },
+        {
+          "name": "bobowakeup",
+          "url": "https://open.spotify.com/artist/1SCLtqNhNEFvbuRjVMfIVl"
+        },
+        {
+          "name": "Bryn",
+          "url": "https://open.spotify.com/artist/74r4YBm6qWOBKKF6MhVXVq"
         }
       ],
-      "duration_ms": 174695,
-      "name": "Mom, my speaker broke",
-      "url": "https://open.spotify.com/track/2K8bIRskdsV1NIhSUDoBFB"
+      "duration_ms": 194685,
+      "name": "PARTY LIKE THIS",
+      "url": "https://open.spotify.com/track/75KAY9fMflyNCxgMgknChO"
     },
     {
       "added_at": "2026-11-22 05:52:44",
@@ -479,38 +479,6 @@
       "duration_ms": 219201,
       "name": "Una vez",
       "url": "https://open.spotify.com/track/55loc7yppHwbF3LXl2eHm0"
-    },
-    {
-      "added_at": "2026-11-11 21:44:54",
-      "album": {
-        "name": "PARTY LIKE THIS",
-        "url": "https://open.spotify.com/album/0feRHXSSAqBn2l0skYrmRM"
-      },
-      "artists": [
-        {
-          "name": "fearozzles",
-          "url": "https://open.spotify.com/artist/4XgmepqLvHMHSFgHbTKWns"
-        },
-        {
-          "name": "Johnny Staxx",
-          "url": "https://open.spotify.com/artist/1f2SRb6igf9FXPgPKEKuOt"
-        },
-        {
-          "name": "silverluv",
-          "url": "https://open.spotify.com/artist/6uLoUTi9Gj0xZ4Ozgdwxm6"
-        },
-        {
-          "name": "bobowakeup",
-          "url": "https://open.spotify.com/artist/1SCLtqNhNEFvbuRjVMfIVl"
-        },
-        {
-          "name": "Bryn",
-          "url": "https://open.spotify.com/artist/74r4YBm6qWOBKKF6MhVXVq"
-        }
-      ],
-      "duration_ms": 194685,
-      "name": "PARTY LIKE THIS",
-      "url": "https://open.spotify.com/track/75KAY9fMflyNCxgMgknChO"
     },
     {
       "added_at": "2026-11-22 05:53:43",

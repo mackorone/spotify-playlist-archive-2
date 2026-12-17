@@ -2,9 +2,9 @@
 
 ### [Lorem](https://open.spotify.com/playlist/37i9dQZF1DXdwmD5Q7Gxah)
 
-> eilish constance 🤝 new york <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack ft Heathers & Sammie Pearson here\~</a>
+> sometimes i can be evil without even trying..\. sometimes i'm tryin\. cover: eilish constance <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack here\~</a>
 
-4,117 songs - 9 day 10 hr 4 min
+4,121 songs - 9 day 10 hr 15 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2235,6 +2235,7 @@
 | [lust](https://open.spotify.com/track/3QRwycTXCQrrDaFvQn235B) | [Glixen](https://open.spotify.com/artist/3eimPofmo9TuKJTgpM9Bcj) | [lust](https://open.spotify.com/album/0Lm2tTEWpEYyZKhS5tXzku) | 3:48 | 2024-04-19 | 2024-07-06 |
 | [lust & found <3](https://open.spotify.com/track/1NCkZxAuym6v0YCn9zEl2A) | [Max Volante](https://open.spotify.com/artist/4bVHt4QRWHMTRbb27flRon) | [lust & found <3](https://open.spotify.com/album/74S3SQHWz5YWqLVkkS1xNU) | 3:48 | 2023-02-17 | 2023-03-18 |
 | [LUV U A LIL BIT](https://open.spotify.com/track/4rEc2f0jkObR0F45hmmgVM) | [DACEY](https://open.spotify.com/artist/76y8Or7IQGZcKZZ4B8ypw0) | [LUV U A LIL BIT](https://open.spotify.com/album/1UcugzrGj09mNMxFurq7fc) | 2:25 | 2021-09-11 | 2021-12-02 |
+| [lying](https://open.spotify.com/track/6cpFZMtkNZRFSlUyEhOdbI) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [lost demos](https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0) | 2:01 | 2026-12-16 |  |
 | [MachineGirl](https://open.spotify.com/track/6ao9HoZWocOyi2KvWW7g8L) | [ADÉLA](https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP) | [The Provocateur](https://open.spotify.com/album/5uVHeY5k8qtwPITXFenQAk) | 2:36 | 2025-10-31 | 2026-04-04 |
 | [Mac’s Omelette](https://open.spotify.com/track/4puNPIWV9CQLdWKy5gtkiP) | [Panchiko](https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O) | [Mac's Omelette](https://open.spotify.com/album/3CLqLECm5JopTVkD3tMikU) | 3:58 | 2025-03-14 | 2025-04-05 |
 | [Mad At Me](https://open.spotify.com/track/3wbXyVBbFXczjXcLL46GH4) | [Samia](https://open.spotify.com/artist/1Uk1GyijF6fSfX4mWq5bfR), [papa mbye](https://open.spotify.com/artist/5JVtTuCBPvUOTZ2YjrAPTp) | [Mad At Me](https://open.spotify.com/album/3jo28hZqatoB93dyt9nMQt) | 3:38 | 2022-11-04 | 2023-02-15 |
@@ -2356,6 +2357,7 @@
 | [Missing Out](https://open.spotify.com/track/2kAYu8GaEILjHWtqYg83TD) | [Maya Hawke](https://open.spotify.com/artist/4e9vQfyvvDlcQAkjSdFE4x) | [Missing Out](https://open.spotify.com/album/0QKpvLKm47m5FNPmGUwzMH) | 3:37 | 2024-02-14 | 2024-11-16 |
 | [Missing Out](https://open.spotify.com/track/5vvn5HATa05iKVql6oYULV) | [Syd](https://open.spotify.com/artist/3jk39CGeaaSO3FPKNx1RUx) | [Missing Out](https://open.spotify.com/album/1WteYNWIkmmgTfquwV0Mc4) | 3:59 | 2021-02-12 | 2021-03-06 |
 | [mistake](https://open.spotify.com/track/6wjznpOUm54iCCCT6Rgt6R) | [lots of hands](https://open.spotify.com/artist/6sNcyjEVdNlZ0dpgr7EcT9) | [mistake](https://open.spotify.com/album/6xgMu5oVnuyL4zIemZIX6f) | 2:45 | 2025-05-22 | 2025-08-16 |
+| [Mistletoe](https://open.spotify.com/track/6mAf3toIlu1NuU0k3SUzUq) | [Sophia Stel](https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex) | [Mistletoe](https://open.spotify.com/album/4lAlyO3cnE80UWX9EYqtJ0) | 3:39 | 2026-12-16 |  |
 | [mitcham mint](https://open.spotify.com/track/7jxyK4BC5pP4d8oYUpBdJD) | [BEASTIE](https://open.spotify.com/artist/0kxRqPeVVubS6KBRsTG0p1) | [maria](https://open.spotify.com/album/2EG73KOEhUnJlY7FqBKaF5) | 3:40 | 2026-09-25 |  |
 | [Mixer](https://open.spotify.com/track/58pJZsMEPXmYX8gvXWyt3V) | [Amber Mark](https://open.spotify.com/artist/0tbeZu9lv8YEKSQ9tZSslu) | [Mixer](https://open.spotify.com/album/6xPqva9kzYP8usdKOUiHdn) | 3:12 | 2019-07-30\* | 2019-10-03 |
 | [Model Student](https://open.spotify.com/track/0io3G1JEQNfmjZnsu6h3nw) | [Grady](https://open.spotify.com/artist/6FmiNnTXQJTmOMAx4kB38R) | [Model Student](https://open.spotify.com/album/3A6RPevX8tKIQKjT53vQiL) | 2:44 | 2020-05-14 | 2020-07-01 |
@@ -3182,6 +3184,7 @@
 | [So Cold](https://open.spotify.com/track/29HrrHM34pVEPe1WXgT5Bs) | [Tkay Maidza](https://open.spotify.com/artist/1kMPdZQVdUhMDKDWOJM5iK) | [Last Year Was Weird, Vol\. 3](https://open.spotify.com/album/5dtpyo5nsi19czgSeL9MHH) | 2:51 | 2021-07-10 | 2021-12-02 |
 | [So Good](https://open.spotify.com/track/0ZpHuEhi1CvOJgrqOSy8mv) | [Weston Estate](https://open.spotify.com/artist/18CPEToK1OfjJ5B5vDBDKa) | [So Good](https://open.spotify.com/album/1n5grA7m8IYGwHp6rUDMR2) | 2:26 | 2022-06-28 | 2022-10-13 |
 | [So Hot You're Hurting My Feelings](https://open.spotify.com/track/5B6Kjha6RRIMWGN7zGsAaT) | [Caroline Polachek](https://open.spotify.com/artist/4Ge8xMJNwt6EEXOzVXju9a) | [Pang](https://open.spotify.com/album/4ClyeVlAKJJViIyfVW0yQD) | 3:03 | 2022-01-04 | 2022-04-16 |
+| [So If Someone Sends You Flowers Babe](https://open.spotify.com/track/61ZLeEXlm0fZ4CIDEYAvia) | [The Kynds](https://open.spotify.com/artist/0qWn7Qrs3qP4CuMFaGFfd2) | [So If Someone Sends You Flowers Babe b/w Find Me Gone](https://open.spotify.com/album/4WWCR15sbZjUkKwXItkbmm) | 2:30 | 2026-12-16 |  |
 | [So Long](https://open.spotify.com/track/60hF90c4Fgdxf1b8mWyQzN) | [Bien et Toi](https://open.spotify.com/artist/4suQx12DObcRABlwiuA96a), [Paris Texas](https://open.spotify.com/artist/1SCrMreNPJYSRZIlRe9SUq) | [So Long](https://open.spotify.com/album/4tf5l0vmtSgkJEKAjOwP0Y) | 3:31 | 2024-03-29 | 2024-07-06 |
 | [So Low](https://open.spotify.com/track/0oC0HRFeASEgbeoXLH8O6B) | [Synthia](https://open.spotify.com/artist/55GAehISTHTHMesi0iILAF) | [So Low](https://open.spotify.com/album/1mjeCiGzT1UGoZHqKMr1Wc) | 2:44 | 2023-04-18 | 2023-07-12 |
 | [So My Darling \- Acoustic](https://open.spotify.com/track/5NtmfJwkA0AXsp2WWHviPn) | [Rachel Chinouriri](https://open.spotify.com/artist/4wrzxtBZw20ufDstKyTnnP) | [So My Darling \(Acoustic\)](https://open.spotify.com/album/2FceNexUuKIatc3YFEq08L) | 3:48 | 2022-01-14 | 2024-05-11 |
@@ -3579,6 +3582,7 @@
 | [The Girls Before Me](https://open.spotify.com/track/7IecWBldlrmQNoqZH0FH5u) | [Lav](https://open.spotify.com/artist/4yql3diaCYkv88Xrh7rwVl) | [The Girls Before Me](https://open.spotify.com/album/13RMTU3mRKfjemE1ouEjIZ) | 3:35 | 2020-07-03 | 2020-08-20 |
 | [The Giver](https://open.spotify.com/track/7A3uhvZBmoLzCCFQT14lGU) | [Sarah Kinsley](https://open.spotify.com/artist/34A8vV1MCxGpA14KspqQuC) | [The Giver](https://open.spotify.com/album/49aUKXpJ9U0llET9mhgOqI) | 3:47 | 2022-10-21 | 2023-01-06 |
 | [The Good Side](https://open.spotify.com/track/4qAHuJq5T4Q97EQZG47H0P) | [Troye Sivan](https://open.spotify.com/artist/3WGpXCj9YhhfX11TToZcXP) | [Bloom](https://open.spotify.com/album/3MYJYd73u0SatCnRVvRJ3M) | 4:28 | 2019-07-30\* | 2021-12-02 |
+| [the governor’s waltz](https://open.spotify.com/track/2eWD0PuREc4jtTEiIiAv8K) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [lost demos](https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0) | 3:12 | 2026-12-16 |  |
 | [THE GREATEST](https://open.spotify.com/track/6TGd66r0nlPaYm3KIoI7ET) | [Billie Eilish](https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH) | [HIT ME HARD AND SOFT](https://open.spotify.com/album/7aJuG4TFXa2hmE4z1yxc3n) | 4:53 | 2024-05-17 | 2024-06-01 |
 | [The greatest](https://open.spotify.com/track/6ERZ30cRjVWGtVLhczX9aL) | [Lana Del Rey](https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa) | [Norman Fucking Rockwell!](https://open.spotify.com/album/5XpEKORZ4y6OrCZSKsi46A) | 5:00 | 2022-04-08 | 2022-04-23 |
 | [The Internet](https://open.spotify.com/track/0vHHGEdUWa1zgKfsOvMAu1) | [Alexander 23](https://open.spotify.com/artist/6sFHvCyqklnJpXC9Nh1aag) | [I'm Sorry I Love You \- EP](https://open.spotify.com/album/5DplyhOUuIy3xuAdS7rfqL) | 2:30 | 2019-10-25 | 2019-11-14 |

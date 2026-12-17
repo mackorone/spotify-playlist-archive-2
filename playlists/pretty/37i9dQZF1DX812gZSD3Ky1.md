@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX812gZSD3Ky1.md) - [plain]
 
 > เพลงไวรัลและเพลงในกระแสตอนนี้\. ศิลปิน: PROXIE
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,533 likes - 75 songs - 4 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,538 likes - 75 songs - 4 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX812gZSD3Ky1.md) - [plain]
 | 74 | [1\-100](https://open.spotify.com/track/5IZqeGVtJIdESgYhvixsMN) | [Tattoo Colour](https://open.spotify.com/artist/5pxvW2nJ0a77b9oX24Unwi) | [Fitness Pop](https://open.spotify.com/album/7FGG9gmUa9M9VHCYeX78dl) | 4:08 |
 | 75 | [hate that i made you love me](https://open.spotify.com/track/20jbSiX29FDX4oQxBXyUEi) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [hate that i made you love me](https://open.spotify.com/album/1x159B5VzbDWAGBik5cr1z) | 3:17 |
 
-Snapshot ID: `AAAAAHoNpynpcBmdTPcNBfhUtnH9ZWUc`
+Snapshot ID: `AAAAABsI5CopKuIiICl22G7ATRrDyWQH`

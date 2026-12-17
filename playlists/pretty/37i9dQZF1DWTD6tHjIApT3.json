@@ -1,12 +1,12 @@
 {
   "description": "\u65e5\u672c\u306e\u5973\u6027\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u306e\u6b4c\u3092\u7279\u96c6\u3002A Collection of Songs by Japanese Women Vocalists.  cover: AI",
-  "num_followers": 140018,
+  "num_followers": 140016,
   "original_name": "Women's Voice",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOPxLwja8Y/rsVISNgZZGppg9knM",
+  "snapshot_id": "AAAAAJRXMKOcdUmWvtM1qdv7nFxuo/FV",
   "tracks": [
     {
       "added_at": "2026-12-15 15:00:20",
@@ -443,18 +443,18 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "\u3055\u306a\u304c\u3089\u30ed\u30f3\u30ea\u30fc",
-        "url": "https://open.spotify.com/album/250LpstRy6HPHxPaABRjUm"
+        "name": "\u4e8c\u4eba\u79f0",
+        "url": "https://open.spotify.com/album/0eYZtVRBgZDpEibSKVri8P"
       },
       "artists": [
         {
-          "name": "Aimyon",
-          "url": "https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6"
+          "name": "\u30e8\u30eb\u30b7\u30ab",
+          "url": "https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik"
         }
       ],
-      "duration_ms": 188820,
-      "name": "\u3055\u306a\u304c\u3089\u30ed\u30f3\u30ea\u30fc",
-      "url": "https://open.spotify.com/track/4fksLHcbww26MwMJ2FdLqr"
+      "duration_ms": 252115,
+      "name": "\u5343\u9ce5",
+      "url": "https://open.spotify.com/track/61uep4aDBpNnnFGfm6yzUF"
     },
     {
       "added_at": "2026-12-15 15:00:20",
@@ -475,18 +475,18 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "\u4e8c\u4eba\u79f0",
-        "url": "https://open.spotify.com/album/0eYZtVRBgZDpEibSKVri8P"
+        "name": "\u3055\u306a\u304c\u3089\u30ed\u30f3\u30ea\u30fc",
+        "url": "https://open.spotify.com/album/250LpstRy6HPHxPaABRjUm"
       },
       "artists": [
         {
-          "name": "\u30e8\u30eb\u30b7\u30ab",
-          "url": "https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik"
+          "name": "Aimyon",
+          "url": "https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6"
         }
       ],
-      "duration_ms": 252115,
-      "name": "\u5343\u9ce5",
-      "url": "https://open.spotify.com/track/61uep4aDBpNnnFGfm6yzUF"
+      "duration_ms": 188820,
+      "name": "\u3055\u306a\u304c\u3089\u30ed\u30f3\u30ea\u30fc",
+      "url": "https://open.spotify.com/track/4fksLHcbww26MwMJ2FdLqr"
     },
     {
       "added_at": "2026-12-15 15:00:20",
@@ -619,22 +619,6 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "\u82b1\u54b2\u304f\u9053",
-        "url": "https://open.spotify.com/album/7aKEem9xZIhIzHhMeR77Op"
-      },
-      "artists": [
-        {
-          "name": "ME:I",
-          "url": "https://open.spotify.com/artist/0wsE3L0l083t6bxC8jJefC"
-        }
-      ],
-      "duration_ms": 188000,
-      "name": "\u82b1\u54b2\u304f\u9053",
-      "url": "https://open.spotify.com/track/7hsXgNruHoMTXrapRR1oNP"
-    },
-    {
-      "added_at": "2026-12-15 15:00:20",
-      "album": {
         "name": "The Story of Us",
         "url": "https://open.spotify.com/album/2MTlaXlJD4aTeh1XaAeqzV"
       },
@@ -647,6 +631,22 @@
       "duration_ms": 267133,
       "name": "The Story of Us",
       "url": "https://open.spotify.com/track/3cchjsY4n2pxyv0qYqMTGq"
+    },
+    {
+      "added_at": "2026-12-15 15:00:20",
+      "album": {
+        "name": "\u82b1\u54b2\u304f\u9053",
+        "url": "https://open.spotify.com/album/7aKEem9xZIhIzHhMeR77Op"
+      },
+      "artists": [
+        {
+          "name": "ME:I",
+          "url": "https://open.spotify.com/artist/0wsE3L0l083t6bxC8jJefC"
+        }
+      ],
+      "duration_ms": 188000,
+      "name": "\u82b1\u54b2\u304f\u9053",
+      "url": "https://open.spotify.com/track/7hsXgNruHoMTXrapRR1oNP"
     },
     {
       "added_at": "2026-12-15 15:00:20",
@@ -779,22 +779,6 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "Sugar",
-        "url": "https://open.spotify.com/album/4IusailOZxQhm1g8GXj6kc"
-      },
-      "artists": [
-        {
-          "name": "Hitsujibungaku",
-          "url": "https://open.spotify.com/artist/6S8w5rLsEwjN21jQeRES0n"
-        }
-      ],
-      "duration_ms": 221583,
-      "name": "Sugar",
-      "url": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf"
-    },
-    {
-      "added_at": "2026-12-15 15:00:20",
-      "album": {
         "name": "\u732b\u3058\u3083\u3089\u3057",
         "url": "https://open.spotify.com/album/2uYPJOuresrTw80IwTTuwr"
       },
@@ -811,18 +795,18 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "\u30ab\u30d5\u30a7\u30fb\u30aa\u30fb\u30ec",
-        "url": "https://open.spotify.com/album/6JUcODo2BM7uZ8urJc1JQ9"
+        "name": "Sugar",
+        "url": "https://open.spotify.com/album/4IusailOZxQhm1g8GXj6kc"
       },
       "artists": [
         {
-          "name": "\u68ee\u4e03\u83dc",
-          "url": "https://open.spotify.com/artist/1IDjyCsCk5Xjy7RA7AQ8vy"
+          "name": "Hitsujibungaku",
+          "url": "https://open.spotify.com/artist/6S8w5rLsEwjN21jQeRES0n"
         }
       ],
-      "duration_ms": 343415,
-      "name": "\u30ab\u30d5\u30a7\u30fb\u30aa\u30fb\u30ec",
-      "url": "https://open.spotify.com/track/0LlXnb0S8p3Ol6OhQ6mq0W"
+      "duration_ms": 221583,
+      "name": "Sugar",
+      "url": "https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf"
     },
     {
       "added_at": "2026-12-15 15:00:20",
@@ -843,6 +827,22 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
+        "name": "\u30ab\u30d5\u30a7\u30fb\u30aa\u30fb\u30ec",
+        "url": "https://open.spotify.com/album/6JUcODo2BM7uZ8urJc1JQ9"
+      },
+      "artists": [
+        {
+          "name": "\u68ee\u4e03\u83dc",
+          "url": "https://open.spotify.com/artist/1IDjyCsCk5Xjy7RA7AQ8vy"
+        }
+      ],
+      "duration_ms": 343415,
+      "name": "\u30ab\u30d5\u30a7\u30fb\u30aa\u30fb\u30ec",
+      "url": "https://open.spotify.com/track/0LlXnb0S8p3Ol6OhQ6mq0W"
+    },
+    {
+      "added_at": "2026-12-15 15:00:20",
+      "album": {
         "name": "STARS",
         "url": "https://open.spotify.com/album/0hckWSl7jBQEx5OS074Ffc"
       },
@@ -855,6 +855,22 @@
       "duration_ms": 217227,
       "name": "STARS",
       "url": "https://open.spotify.com/track/5wXtP1G0e6qlpjkEGB9655"
+    },
+    {
+      "added_at": "2026-12-15 15:00:20",
+      "album": {
+        "name": "\u304b\u308f\u3044\u304f\u306a\u3044",
+        "url": "https://open.spotify.com/album/2ZE9YvGYP2IelN3TKEb5e9"
+      },
+      "artists": [
+        {
+          "name": "\u300e\u30e6\u30a4\u30ab\u300f",
+          "url": "https://open.spotify.com/artist/2EqaSEa0WkE59Aca9iXSYj"
+        }
+      ],
+      "duration_ms": 217528,
+      "name": "\u304b\u308f\u3044\u304f\u306a\u3044",
+      "url": "https://open.spotify.com/track/6zYZuhJGcWzeQYWuWneYFd"
     },
     {
       "added_at": "2026-12-15 15:00:20",
@@ -879,34 +895,34 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "\u304b\u308f\u3044\u304f\u306a\u3044",
-        "url": "https://open.spotify.com/album/2ZE9YvGYP2IelN3TKEb5e9"
+        "name": "\u30d8\u30a4\u30bb\u30a4\u30ec\u30c8\u30ed",
+        "url": "https://open.spotify.com/album/1KRUIQTo353JqdbP554Va1"
       },
       "artists": [
         {
-          "name": "\u300e\u30e6\u30a4\u30ab\u300f",
-          "url": "https://open.spotify.com/artist/2EqaSEa0WkE59Aca9iXSYj"
+          "name": "tuki.",
+          "url": "https://open.spotify.com/artist/1Y5vJqABeI6QI6R95EDV6o"
         }
       ],
-      "duration_ms": 217528,
-      "name": "\u304b\u308f\u3044\u304f\u306a\u3044",
-      "url": "https://open.spotify.com/track/6zYZuhJGcWzeQYWuWneYFd"
+      "duration_ms": 233480,
+      "name": "\u30d8\u30a4\u30bb\u30a4\u30ec\u30c8\u30ed",
+      "url": "https://open.spotify.com/track/34hV0rTfmcz8dA7q42HxK3"
     },
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "My Voice, My Life",
-        "url": "https://open.spotify.com/album/4NiJVPtaGpQkIfOYfI1VaB"
+        "name": "LOST",
+        "url": "https://open.spotify.com/album/0MzeVNFK9IxQkBsI6Pwmgz"
       },
       "artists": [
         {
-          "name": "milet",
-          "url": "https://open.spotify.com/artist/45ft4DyTCEJfQwTBHXpdhM"
+          "name": "Maya",
+          "url": "https://open.spotify.com/artist/3hYoE1ytUckiWOUW0HHgm4"
         }
       ],
-      "duration_ms": 238229,
-      "name": "My Voice, My Life",
-      "url": "https://open.spotify.com/track/3l6K3CclAllSl4mR5DreUx"
+      "duration_ms": 221930,
+      "name": "LOST",
+      "url": "https://open.spotify.com/track/3i73Krs2ss4MpLkiuo3jiw"
     },
     {
       "added_at": "2026-12-15 15:00:20",
@@ -963,34 +979,18 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "LOST",
-        "url": "https://open.spotify.com/album/0MzeVNFK9IxQkBsI6Pwmgz"
+        "name": "My Voice, My Life",
+        "url": "https://open.spotify.com/album/4NiJVPtaGpQkIfOYfI1VaB"
       },
       "artists": [
         {
-          "name": "Maya",
-          "url": "https://open.spotify.com/artist/3hYoE1ytUckiWOUW0HHgm4"
+          "name": "milet",
+          "url": "https://open.spotify.com/artist/45ft4DyTCEJfQwTBHXpdhM"
         }
       ],
-      "duration_ms": 221930,
-      "name": "LOST",
-      "url": "https://open.spotify.com/track/3i73Krs2ss4MpLkiuo3jiw"
-    },
-    {
-      "added_at": "2026-12-15 15:00:20",
-      "album": {
-        "name": "History",
-        "url": "https://open.spotify.com/album/2C4mxUBErpWFrWFJ4002ej"
-      },
-      "artists": [
-        {
-          "name": "CHANMINA",
-          "url": "https://open.spotify.com/artist/2vjeuQwzSP5ErC1S41gONX"
-        }
-      ],
-      "duration_ms": 176253,
-      "name": "History",
-      "url": "https://open.spotify.com/track/5biTOsZ5MV2frCieqnkZUT"
+      "duration_ms": 238229,
+      "name": "My Voice, My Life",
+      "url": "https://open.spotify.com/track/3l6K3CclAllSl4mR5DreUx"
     },
     {
       "added_at": "2026-12-15 15:00:20",
@@ -1007,6 +1007,22 @@
       "duration_ms": 180905,
       "name": "Truth in the dark",
       "url": "https://open.spotify.com/track/10sGZWOddZT9TSYM2iz8pq"
+    },
+    {
+      "added_at": "2026-12-15 15:00:20",
+      "album": {
+        "name": "History",
+        "url": "https://open.spotify.com/album/2C4mxUBErpWFrWFJ4002ej"
+      },
+      "artists": [
+        {
+          "name": "CHANMINA",
+          "url": "https://open.spotify.com/artist/2vjeuQwzSP5ErC1S41gONX"
+        }
+      ],
+      "duration_ms": 176253,
+      "name": "History",
+      "url": "https://open.spotify.com/track/5biTOsZ5MV2frCieqnkZUT"
     },
     {
       "added_at": "2026-12-15 15:00:20",
@@ -1059,22 +1075,6 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "LEGEND",
-        "url": "https://open.spotify.com/album/1r5ImJYEt3SwLrXZjQ7sZU"
-      },
-      "artists": [
-        {
-          "name": "CHANMINA",
-          "url": "https://open.spotify.com/artist/2vjeuQwzSP5ErC1S41gONX"
-        }
-      ],
-      "duration_ms": 218837,
-      "name": "LEGEND",
-      "url": "https://open.spotify.com/track/0o4IPlZSolVuJnJF7cKSgT"
-    },
-    {
-      "added_at": "2026-12-15 15:00:20",
-      "album": {
         "name": "\u7ffc\u306e\u6298\u308c\u305f\u30a8\u30f3\u30b8\u30a7\u30eb",
         "url": "https://open.spotify.com/album/4bjpKHTLJ2FtOlzrdXDL1d"
       },
@@ -1091,18 +1091,18 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "\u30d8\u30a4\u30bb\u30a4\u30ec\u30c8\u30ed",
-        "url": "https://open.spotify.com/album/1KRUIQTo353JqdbP554Va1"
+        "name": "LEGEND",
+        "url": "https://open.spotify.com/album/1r5ImJYEt3SwLrXZjQ7sZU"
       },
       "artists": [
         {
-          "name": "tuki.",
-          "url": "https://open.spotify.com/artist/1Y5vJqABeI6QI6R95EDV6o"
+          "name": "CHANMINA",
+          "url": "https://open.spotify.com/artist/2vjeuQwzSP5ErC1S41gONX"
         }
       ],
-      "duration_ms": 233480,
-      "name": "\u30d8\u30a4\u30bb\u30a4\u30ec\u30c8\u30ed",
-      "url": "https://open.spotify.com/track/34hV0rTfmcz8dA7q42HxK3"
+      "duration_ms": 218837,
+      "name": "LEGEND",
+      "url": "https://open.spotify.com/track/0o4IPlZSolVuJnJF7cKSgT"
     },
     {
       "added_at": "2026-12-15 15:00:20",
@@ -1123,6 +1123,22 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
+        "name": "The Lost Seasons",
+        "url": "https://open.spotify.com/album/5VJ3gfu9YBS9oTIA8BPj3v"
+      },
+      "artists": [
+        {
+          "name": "\u7f8e\u6ce2",
+          "url": "https://open.spotify.com/artist/1KXJUpTiNeMv93LrJbbm7G"
+        }
+      ],
+      "duration_ms": 331903,
+      "name": "The Lost Seasons",
+      "url": "https://open.spotify.com/track/3FSnHHCXibkI6OMTWPzeZo"
+    },
+    {
+      "added_at": "2026-12-15 15:00:20",
+      "album": {
         "name": "Confetti",
         "url": "https://open.spotify.com/album/5PbF9PSkjUKeACBW4E8Csc"
       },
@@ -1139,38 +1155,6 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "Blue Shining Star",
-        "url": "https://open.spotify.com/album/2SeMoqmSR2QsKeDWCnMSvE"
-      },
-      "artists": [
-        {
-          "name": "AiNA THE END",
-          "url": "https://open.spotify.com/artist/5k7KS34gxQbzdQaXWSOVKC"
-        }
-      ],
-      "duration_ms": 221029,
-      "name": "Blue Shining Star",
-      "url": "https://open.spotify.com/track/3vFaVH1ux9FIYNsrLAVG9N"
-    },
-    {
-      "added_at": "2026-12-15 15:00:20",
-      "album": {
-        "name": "\u30bd\u30d5\u30a3\u30ea\u30a2",
-        "url": "https://open.spotify.com/album/5W2VLS6CY3w8DWYQ7scpe3"
-      },
-      "artists": [
-        {
-          "name": "LiSA",
-          "url": "https://open.spotify.com/artist/0blbVefuxOGltDBa00dspv"
-        }
-      ],
-      "duration_ms": 284040,
-      "name": "\u30bd\u30d5\u30a3\u30ea\u30a2",
-      "url": "https://open.spotify.com/track/5m9zC72yYWnW3Yhy7cBTtJ"
-    },
-    {
-      "added_at": "2026-12-15 15:00:20",
-      "album": {
         "name": "\u7b2c\u4e09\u60d1\u661f - The Third Planet",
         "url": "https://open.spotify.com/album/0AKItcNg4t6CC2nOu8yv98"
       },
@@ -1183,6 +1167,22 @@
       "duration_ms": 187253,
       "name": "\u7b2c\u4e09\u60d1\u661f - The Third Planet",
       "url": "https://open.spotify.com/track/75B3tVCZozY6YRkC9N6ThQ"
+    },
+    {
+      "added_at": "2026-12-15 15:00:20",
+      "album": {
+        "name": "Blue Shining Star",
+        "url": "https://open.spotify.com/album/2SeMoqmSR2QsKeDWCnMSvE"
+      },
+      "artists": [
+        {
+          "name": "AiNA THE END",
+          "url": "https://open.spotify.com/artist/5k7KS34gxQbzdQaXWSOVKC"
+        }
+      ],
+      "duration_ms": 221029,
+      "name": "Blue Shining Star",
+      "url": "https://open.spotify.com/track/3vFaVH1ux9FIYNsrLAVG9N"
     },
     {
       "added_at": "2026-12-15 15:00:20",
@@ -1219,18 +1219,18 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "The Lost Seasons",
-        "url": "https://open.spotify.com/album/5VJ3gfu9YBS9oTIA8BPj3v"
+        "name": "\u30bd\u30d5\u30a3\u30ea\u30a2",
+        "url": "https://open.spotify.com/album/5W2VLS6CY3w8DWYQ7scpe3"
       },
       "artists": [
         {
-          "name": "\u7f8e\u6ce2",
-          "url": "https://open.spotify.com/artist/1KXJUpTiNeMv93LrJbbm7G"
+          "name": "LiSA",
+          "url": "https://open.spotify.com/artist/0blbVefuxOGltDBa00dspv"
         }
       ],
-      "duration_ms": 331903,
-      "name": "The Lost Seasons",
-      "url": "https://open.spotify.com/track/3FSnHHCXibkI6OMTWPzeZo"
+      "duration_ms": 284040,
+      "name": "\u30bd\u30d5\u30a3\u30ea\u30a2",
+      "url": "https://open.spotify.com/track/5m9zC72yYWnW3Yhy7cBTtJ"
     },
     {
       "added_at": "2026-12-15 15:00:20",
@@ -1479,6 +1479,22 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
+        "name": "bestie (Spotify BLUE? It's Okay Ver.)",
+        "url": "https://open.spotify.com/album/15QUwtZB0Z9CFBqebkGhfX"
+      },
+      "artists": [
+        {
+          "name": "muque",
+          "url": "https://open.spotify.com/artist/3SfOqz3ae0KRhTQzeR4m3t"
+        }
+      ],
+      "duration_ms": 232166,
+      "name": "bestie - Spotify BLUE? It's Okay Ver.",
+      "url": "https://open.spotify.com/track/0w1z0b7poorHv4JTpFhNfA"
+    },
+    {
+      "added_at": "2026-12-15 15:00:20",
+      "album": {
         "name": "Butter",
         "url": "https://open.spotify.com/album/5VW7VeqLHjtz6lH9mMlD2l"
       },
@@ -1523,22 +1539,6 @@
       "duration_ms": 101532,
       "name": "Start of Something New - Lilas Version",
       "url": "https://open.spotify.com/track/7bFLr8QfQuSG1wVIt0QHVO"
-    },
-    {
-      "added_at": "2026-12-15 15:00:20",
-      "album": {
-        "name": "bestie (Spotify BLUE? It's Okay Ver.)",
-        "url": "https://open.spotify.com/album/15QUwtZB0Z9CFBqebkGhfX"
-      },
-      "artists": [
-        {
-          "name": "muque",
-          "url": "https://open.spotify.com/artist/3SfOqz3ae0KRhTQzeR4m3t"
-        }
-      ],
-      "duration_ms": 232166,
-      "name": "bestie - Spotify BLUE? It's Okay Ver.",
-      "url": "https://open.spotify.com/track/0w1z0b7poorHv4JTpFhNfA"
     },
     {
       "added_at": "2026-12-15 15:00:20",
@@ -1623,18 +1623,18 @@
     {
       "added_at": "2026-12-15 15:00:20",
       "album": {
-        "name": "\u305d\u3057\u3066\u50d5\u306f\u9014\u65b9\u306b\u66ae\u308c\u308b (Spotify BLUE? It's Okay Ver.)",
-        "url": "https://open.spotify.com/album/1mWiuwhV5RBXLPCAHyq3LA"
+        "name": "\u4eca\u65e5\u3068\u3044\u3046\u65e5\u3092",
+        "url": "https://open.spotify.com/album/4BAoQY8BW3PTfjVUeH1Pfw"
       },
       "artists": [
         {
-          "name": "\u306b\u3057\u306a",
-          "url": "https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70"
+          "name": "Uru",
+          "url": "https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k"
         }
       ],
-      "duration_ms": 328000,
-      "name": "\u305d\u3057\u3066\u50d5\u306f\u9014\u65b9\u306b\u66ae\u308c\u308b - Spotify BLUE? It's Okay Ver.",
-      "url": "https://open.spotify.com/track/21F8twSEPo58JWpRqUZH9v"
+      "duration_ms": 277800,
+      "name": "\u4eca\u65e5\u3068\u3044\u3046\u65e5\u3092",
+      "url": "https://open.spotify.com/track/2iZFyqTZpXgh6mZFxvHtgS"
     }
   ],
   "unique_name": "Women's Voice",

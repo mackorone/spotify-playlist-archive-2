@@ -1,12 +1,12 @@
 {
   "description": "Alaba al Se\u0144or con estas canciones cl\u00e1sicas! Foto: Marcos Witt",
-  "num_followers": 528384,
+  "num_followers": 528426,
   "original_name": "Cl\u00e1sicos Cristianos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACRljxmF7mX0+qflbMjRycNwmi+9",
+  "snapshot_id": "AAAAAFfvVBtUuS5msWR4twVOavwqrm1G",
   "tracks": [
     {
       "added_at": "2026-12-07 12:00:23",
@@ -447,6 +447,42 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
+        "name": "Promesas",
+        "url": "https://open.spotify.com/album/6AhZUgRb9ONblfzevQACl8"
+      },
+      "artists": [
+        {
+          "name": "Funky",
+          "url": "https://open.spotify.com/artist/4B4YYJ0BAYBK86yxqQV7mu"
+        },
+        {
+          "name": "Indiomar",
+          "url": "https://open.spotify.com/artist/4fdudhIT1GNNvtvM309dyM"
+        }
+      ],
+      "duration_ms": 241072,
+      "name": "Promesas",
+      "url": "https://open.spotify.com/track/4fCR5COPBAKXUJAhuUl5W7"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Pa' Que Viva Feliz",
+        "url": "https://open.spotify.com/album/3wnUpvSigI8iyFGebeLJjz"
+      },
+      "artists": [
+        {
+          "name": "Alex Zurdo",
+          "url": "https://open.spotify.com/artist/0WI8OfWCRvK4nGHmKfFQmd"
+        }
+      ],
+      "duration_ms": 189278,
+      "name": "Pa' Que Viva Feliz",
+      "url": "https://open.spotify.com/track/55FyD4opL5CO7Nb80Z7Mx7"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
         "name": "Homenaje a Jes\u00fas (En Vivo)",
         "url": "https://open.spotify.com/album/0tZHLKTmqIiWnNjOEszm7J"
       },
@@ -471,42 +507,6 @@
       "duration_ms": 321619,
       "name": "Somos el pueblo de Dios",
       "url": "https://open.spotify.com/track/3MF7cqKTCqQ6Xm8Pe2igJh"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Pa' Que Viva Feliz",
-        "url": "https://open.spotify.com/album/3wnUpvSigI8iyFGebeLJjz"
-      },
-      "artists": [
-        {
-          "name": "Alex Zurdo",
-          "url": "https://open.spotify.com/artist/0WI8OfWCRvK4nGHmKfFQmd"
-        }
-      ],
-      "duration_ms": 189278,
-      "name": "Pa' Que Viva Feliz",
-      "url": "https://open.spotify.com/track/55FyD4opL5CO7Nb80Z7Mx7"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Promesas",
-        "url": "https://open.spotify.com/album/6AhZUgRb9ONblfzevQACl8"
-      },
-      "artists": [
-        {
-          "name": "Funky",
-          "url": "https://open.spotify.com/artist/4B4YYJ0BAYBK86yxqQV7mu"
-        },
-        {
-          "name": "Indiomar",
-          "url": "https://open.spotify.com/artist/4fdudhIT1GNNvtvM309dyM"
-        }
-      ],
-      "duration_ms": 241072,
-      "name": "Promesas",
-      "url": "https://open.spotify.com/track/4fCR5COPBAKXUJAhuUl5W7"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -935,26 +935,6 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "4t",
-        "url": "https://open.spotify.com/album/0LjBIJORulBSIeciUhwykB"
-      },
-      "artists": [
-        {
-          "name": "4 Trinity",
-          "url": "https://open.spotify.com/artist/31nSv3P3QAEUk8dtkOJRWT"
-        },
-        {
-          "name": "Redimi2",
-          "url": "https://open.spotify.com/artist/0WZOmdnCln6FK6GM9e2tGm"
-        }
-      ],
-      "duration_ms": 255879,
-      "name": "Quien Soy Yo (feat. Redimi2)",
-      "url": "https://open.spotify.com/track/1W7X4EAT2DcqaISXA4X2q9"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
         "name": "Vives en M\u00ed",
         "url": "https://open.spotify.com/album/7fEfG5MeVROYWby5dnAlI4"
       },
@@ -979,6 +959,26 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
+        "name": "4t",
+        "url": "https://open.spotify.com/album/0LjBIJORulBSIeciUhwykB"
+      },
+      "artists": [
+        {
+          "name": "4 Trinity",
+          "url": "https://open.spotify.com/artist/31nSv3P3QAEUk8dtkOJRWT"
+        },
+        {
+          "name": "Redimi2",
+          "url": "https://open.spotify.com/artist/0WZOmdnCln6FK6GM9e2tGm"
+        }
+      ],
+      "duration_ms": 255879,
+      "name": "Quien Soy Yo (feat. Redimi2)",
+      "url": "https://open.spotify.com/track/1W7X4EAT2DcqaISXA4X2q9"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
         "name": "Dios de Lo Imposible",
         "url": "https://open.spotify.com/album/56F3pXYyl8HDFvgfazVAFo"
       },
@@ -995,22 +995,6 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Raised to Deliver (Live)",
-        "url": "https://open.spotify.com/album/6waoOAWwzaxb5IYWRnb34j"
-      },
-      "artists": [
-        {
-          "name": "HungryGen Worship",
-          "url": "https://open.spotify.com/artist/4XFBmphGA0K39ZcuzqMLs9"
-        }
-      ],
-      "duration_ms": 119958,
-      "name": "Eres Todopoderoso (Live)",
-      "url": "https://open.spotify.com/track/1lt8qEybEeJuZRuDCULGvt"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
         "name": "Agnus Dei",
         "url": "https://open.spotify.com/album/5P3RnPvWsPZemalJKpbVRx"
       },
@@ -1023,6 +1007,22 @@
       "duration_ms": 229176,
       "name": "Agnus Dei",
       "url": "https://open.spotify.com/track/6qcqrsTclFz9XJJoezAHOL"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Raised to Deliver (Live)",
+        "url": "https://open.spotify.com/album/6waoOAWwzaxb5IYWRnb34j"
+      },
+      "artists": [
+        {
+          "name": "HungryGen Worship",
+          "url": "https://open.spotify.com/artist/4XFBmphGA0K39ZcuzqMLs9"
+        }
+      ],
+      "duration_ms": 119958,
+      "name": "Eres Todopoderoso (Live)",
+      "url": "https://open.spotify.com/track/1lt8qEybEeJuZRuDCULGvt"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1487,22 +1487,6 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Si Tu Presencia Conmigo No Va",
-        "url": "https://open.spotify.com/album/46KmpiuPAvHcuXGQrmFPbq"
-      },
-      "artists": [
-        {
-          "name": "Oasis Ministry",
-          "url": "https://open.spotify.com/artist/71Q7jmvxx7g06qlWNEU45p"
-        }
-      ],
-      "duration_ms": 288183,
-      "name": "Si Tu Presencia Conmigo No Va",
-      "url": "https://open.spotify.com/track/4GSSysU56FdBKhnv9HlTnT"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
         "name": "Despierta Mi Coraz\u00f3n",
         "url": "https://open.spotify.com/album/1wMM1rm4hFDy7LopjY4610"
       },
@@ -1515,6 +1499,22 @@
       "duration_ms": 645440,
       "name": "Dios Incomparable (Invitado: Marco Barrientos)",
       "url": "https://open.spotify.com/track/4Tl5LPLA3afirBFPu5HksX"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Si Tu Presencia Conmigo No Va",
+        "url": "https://open.spotify.com/album/46KmpiuPAvHcuXGQrmFPbq"
+      },
+      "artists": [
+        {
+          "name": "Oasis Ministry",
+          "url": "https://open.spotify.com/artist/71Q7jmvxx7g06qlWNEU45p"
+        }
+      ],
+      "duration_ms": 288183,
+      "name": "Si Tu Presencia Conmigo No Va",
+      "url": "https://open.spotify.com/track/4GSSysU56FdBKhnv9HlTnT"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1567,6 +1567,26 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
+        "name": "La Sunamita",
+        "url": "https://open.spotify.com/album/1atwSXYD9Dpmf40HhCOC9N"
+      },
+      "artists": [
+        {
+          "name": "Montesanto",
+          "url": "https://open.spotify.com/artist/71UQaXNOhfg5hlYglhzVCJ"
+        },
+        {
+          "name": "Alex Marquez Oficial",
+          "url": "https://open.spotify.com/artist/0mWEEdgUmHziltREUUbcAt"
+        }
+      ],
+      "duration_ms": 773909,
+      "name": "La Sunamita",
+      "url": "https://open.spotify.com/track/5nmRDCoUya4XwQXCuQjzjm"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
         "name": "Glorioso Rey",
         "url": "https://open.spotify.com/album/5NJAoZR1QUNbZSxUHinoAa"
       },
@@ -1579,6 +1599,22 @@
       "duration_ms": 310231,
       "name": "Perfume a Tus Pies",
       "url": "https://open.spotify.com/track/2g5O5gEmjfgTDdupx7VMcp"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Creo en Ti",
+        "url": "https://open.spotify.com/album/0TrCmb35euEi2wkZvBgjWy"
+      },
+      "artists": [
+        {
+          "name": "Julio Melgar",
+          "url": "https://open.spotify.com/artist/5O46r5EwzdUL8RR1aM6yU2"
+        }
+      ],
+      "duration_ms": 423173,
+      "name": "Creo En Ti",
+      "url": "https://open.spotify.com/track/0vaqXI37M1v9RfiP1BI0t7"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1615,38 +1651,18 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Creo en Ti",
-        "url": "https://open.spotify.com/album/0TrCmb35euEi2wkZvBgjWy"
+        "name": "25 Concierto Conmemorativo",
+        "url": "https://open.spotify.com/album/05f8DnleuhszCNSDe2YGCW"
       },
       "artists": [
         {
-          "name": "Julio Melgar",
-          "url": "https://open.spotify.com/artist/5O46r5EwzdUL8RR1aM6yU2"
+          "name": "Marcos Witt",
+          "url": "https://open.spotify.com/artist/4x7kxyIgzgtrHYDQ8SCzo2"
         }
       ],
-      "duration_ms": 423173,
-      "name": "Creo En Ti",
-      "url": "https://open.spotify.com/track/0vaqXI37M1v9RfiP1BI0t7"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "La Sunamita",
-        "url": "https://open.spotify.com/album/1atwSXYD9Dpmf40HhCOC9N"
-      },
-      "artists": [
-        {
-          "name": "Montesanto",
-          "url": "https://open.spotify.com/artist/71UQaXNOhfg5hlYglhzVCJ"
-        },
-        {
-          "name": "Alex Marquez Oficial",
-          "url": "https://open.spotify.com/artist/0mWEEdgUmHziltREUUbcAt"
-        }
-      ],
-      "duration_ms": 773909,
-      "name": "La Sunamita",
-      "url": "https://open.spotify.com/track/5nmRDCoUya4XwQXCuQjzjm"
+      "duration_ms": 222466,
+      "name": "Yo te busco",
+      "url": "https://open.spotify.com/track/7imETws52ZomXq75WfgUdY"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1671,18 +1687,18 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "25 Concierto Conmemorativo",
-        "url": "https://open.spotify.com/album/05f8DnleuhszCNSDe2YGCW"
+        "name": "Santo es el que Vive",
+        "url": "https://open.spotify.com/album/1nAqjj54iiVCesUX9jA47V"
       },
       "artists": [
         {
-          "name": "Marcos Witt",
-          "url": "https://open.spotify.com/artist/4x7kxyIgzgtrHYDQ8SCzo2"
+          "name": "Montesanto",
+          "url": "https://open.spotify.com/artist/71UQaXNOhfg5hlYglhzVCJ"
         }
       ],
-      "duration_ms": 222466,
-      "name": "Yo te busco",
-      "url": "https://open.spotify.com/track/7imETws52ZomXq75WfgUdY"
+      "duration_ms": 634551,
+      "name": "Santo es el que Vive",
+      "url": "https://open.spotify.com/track/2zEIWex7Tqy4zOgD68VAen"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1719,22 +1735,6 @@
       "duration_ms": 305573,
       "name": "M\u00e1s All\u00e1 De Tu Ventana",
       "url": "https://open.spotify.com/track/2XZ1LwR4j9qlQxavgUGEyu"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Santo es el que Vive",
-        "url": "https://open.spotify.com/album/1nAqjj54iiVCesUX9jA47V"
-      },
-      "artists": [
-        {
-          "name": "Montesanto",
-          "url": "https://open.spotify.com/artist/71UQaXNOhfg5hlYglhzVCJ"
-        }
-      ],
-      "duration_ms": 634551,
-      "name": "Santo es el que Vive",
-      "url": "https://open.spotify.com/track/2zEIWex7Tqy4zOgD68VAen"
     },
     {
       "added_at": "2026-12-07 12:00:23",

@@ -1,12 +1,12 @@
 {
   "description": "Obscure, dreamy and nostalgic synth sounds from all over the world. ",
-  "num_followers": 493170,
+  "num_followers": 493222,
   "original_name": "Darkwave",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAETbVs67+EDuVkyaG1suqxOsYeXP",
+  "snapshot_id": "AAAAAOOucLgF0Z6uNCnYFYqxfL4JyOoI",
   "tracks": [
     {
       "added_at": "2026-12-04 06:00:32",
@@ -335,18 +335,18 @@
     {
       "added_at": "2026-12-04 06:00:32",
       "album": {
-        "name": "Ceremony",
-        "url": "https://open.spotify.com/album/1PXN2w8N4kg4rd8i2ri711"
+        "name": "21 N\u00e4chte wach",
+        "url": "https://open.spotify.com/album/6caZhxBvEwyK4Am6qdSZXx"
       },
       "artists": [
         {
-          "name": "Twin Tribes",
-          "url": "https://open.spotify.com/artist/7wxXs62y8Gjf6c6pxrnWIl"
+          "name": "Edwin Rosen",
+          "url": "https://open.spotify.com/artist/1r93D0anfnfL4M7tYTce0J"
         }
       ],
-      "duration_ms": 190525,
-      "name": "Fantasmas",
-      "url": "https://open.spotify.com/track/07LRjvNrvSE311BWlwRptq"
+      "duration_ms": 162962,
+      "name": "21 N\u00e4chte wach",
+      "url": "https://open.spotify.com/track/77clSTvlbXYs0ZTvPzmJF3"
     },
     {
       "added_at": "2026-12-04 06:00:32",
@@ -367,18 +367,18 @@
     {
       "added_at": "2026-12-04 06:00:32",
       "album": {
-        "name": "21 N\u00e4chte wach",
-        "url": "https://open.spotify.com/album/6caZhxBvEwyK4Am6qdSZXx"
+        "name": "Ceremony",
+        "url": "https://open.spotify.com/album/1PXN2w8N4kg4rd8i2ri711"
       },
       "artists": [
         {
-          "name": "Edwin Rosen",
-          "url": "https://open.spotify.com/artist/1r93D0anfnfL4M7tYTce0J"
+          "name": "Twin Tribes",
+          "url": "https://open.spotify.com/artist/7wxXs62y8Gjf6c6pxrnWIl"
         }
       ],
-      "duration_ms": 162962,
-      "name": "21 N\u00e4chte wach",
-      "url": "https://open.spotify.com/track/77clSTvlbXYs0ZTvPzmJF3"
+      "duration_ms": 190525,
+      "name": "Fantasmas",
+      "url": "https://open.spotify.com/track/07LRjvNrvSE311BWlwRptq"
     },
     {
       "added_at": "2026-12-04 06:00:32",
@@ -447,22 +447,6 @@
     {
       "added_at": "2026-12-04 06:00:32",
       "album": {
-        "name": "Shadows",
-        "url": "https://open.spotify.com/album/3Y1BV0s32ZRfaMF4tikTgV"
-      },
-      "artists": [
-        {
-          "name": "Twin Tribes",
-          "url": "https://open.spotify.com/artist/7wxXs62y8Gjf6c6pxrnWIl"
-        }
-      ],
-      "duration_ms": 187517,
-      "name": "Shadows",
-      "url": "https://open.spotify.com/track/2Le4R47s0PyT0oWcD7qifb"
-    },
-    {
-      "added_at": "2026-12-04 06:00:32",
-      "album": {
         "name": "Apasionada / Over It",
         "url": "https://open.spotify.com/album/1p6XSjHnvwwbsQNUv2oCvq"
       },
@@ -475,6 +459,22 @@
       "duration_ms": 169750,
       "name": "Over It",
       "url": "https://open.spotify.com/track/3Vkl2lLObnQ9LDohDopxHH"
+    },
+    {
+      "added_at": "2026-12-04 06:00:32",
+      "album": {
+        "name": "Shadows",
+        "url": "https://open.spotify.com/album/3Y1BV0s32ZRfaMF4tikTgV"
+      },
+      "artists": [
+        {
+          "name": "Twin Tribes",
+          "url": "https://open.spotify.com/artist/7wxXs62y8Gjf6c6pxrnWIl"
+        }
+      ],
+      "duration_ms": 187517,
+      "name": "Shadows",
+      "url": "https://open.spotify.com/track/2Le4R47s0PyT0oWcD7qifb"
     },
     {
       "added_at": "2026-12-04 06:00:32",
@@ -495,22 +495,6 @@
     {
       "added_at": "2026-12-04 06:00:32",
       "album": {
-        "name": "Left Aside",
-        "url": "https://open.spotify.com/album/7IulPqCome1TeeGIVachNJ"
-      },
-      "artists": [
-        {
-          "name": "Lllyric?",
-          "url": "https://open.spotify.com/artist/5ONOFdZCotEuYiZskOnEnj"
-        }
-      ],
-      "duration_ms": 143480,
-      "name": "Left Aside",
-      "url": "https://open.spotify.com/track/6705zRtqTtOB1GRlsxaSUy"
-    },
-    {
-      "added_at": "2026-12-04 06:00:32",
-      "album": {
         "name": "99",
         "url": "https://open.spotify.com/album/1dhq356MIu4BQeUvpOpZm6"
       },
@@ -523,6 +507,22 @@
       "duration_ms": 125309,
       "name": "99",
       "url": "https://open.spotify.com/track/1136nfwNfK1P1f7YkcqWHU"
+    },
+    {
+      "added_at": "2026-12-04 06:00:32",
+      "album": {
+        "name": "Left Aside",
+        "url": "https://open.spotify.com/album/7IulPqCome1TeeGIVachNJ"
+      },
+      "artists": [
+        {
+          "name": "Lllyric?",
+          "url": "https://open.spotify.com/artist/5ONOFdZCotEuYiZskOnEnj"
+        }
+      ],
+      "duration_ms": 143480,
+      "name": "Left Aside",
+      "url": "https://open.spotify.com/track/6705zRtqTtOB1GRlsxaSUy"
     },
     {
       "added_at": "2026-12-04 06:00:32",
@@ -811,18 +811,18 @@
     {
       "added_at": "2026-12-04 06:00:32",
       "album": {
-        "name": "Disko Anksiyete",
-        "url": "https://open.spotify.com/album/2ErVLQ217KC5srxpS3tQz9"
+        "name": "POSSESSOR",
+        "url": "https://open.spotify.com/album/27XN923cYSZUo1Rsqu6La5"
       },
       "artists": [
         {
-          "name": "She Past Away",
-          "url": "https://open.spotify.com/artist/6paE8ghTau4qwwNzVRSgjR"
+          "name": "TRAITRS",
+          "url": "https://open.spotify.com/artist/3r7VhSKMedZrOa3zCD3e7X"
         }
       ],
-      "duration_ms": 289694,
-      "name": "Durdu Dunya",
-      "url": "https://open.spotify.com/track/2OzRao3wILud6BTrsT2cnI"
+      "duration_ms": 265836,
+      "name": "Seven Fictions",
+      "url": "https://open.spotify.com/track/6GJgGuAdln6Uvhra8cHUUG"
     }
   ],
   "unique_name": "Darkwave",

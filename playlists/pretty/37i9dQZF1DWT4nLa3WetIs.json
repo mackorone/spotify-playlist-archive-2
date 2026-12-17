@@ -1,12 +1,12 @@
 {
   "description": "Celebrating Tems' debut \" For Broken Ears\"",
-  "num_followers": 276392,
+  "num_followers": 276453,
   "original_name": "Timeless Afro ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOUzr915KT3kS1g4sW9E34vOnyKJ",
+  "snapshot_id": "AAAAAAI0hmtG735AdMgmU2cuKD1z9PXE",
   "tracks": [
     {
       "added_at": "2026-09-08 10:54:33",
@@ -371,6 +371,22 @@
     {
       "added_at": "2026-09-08 10:54:33",
       "album": {
+        "name": "APOLLO",
+        "url": "https://open.spotify.com/album/6HdrMYu33mRMYPEDB8MbPq"
+      },
+      "artists": [
+        {
+          "name": "Fireboy DML",
+          "url": "https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY"
+        }
+      ],
+      "duration_ms": 177600,
+      "name": "Airplane Mode",
+      "url": "https://open.spotify.com/track/3wrlAsyyrqVoC9fuDWyziG"
+    },
+    {
+      "added_at": "2026-09-08 10:54:33",
+      "album": {
         "name": "Summers",
         "url": "https://open.spotify.com/album/42PYBhtsi4gxaHHKKXk4WB"
       },
@@ -387,22 +403,6 @@
       "duration_ms": 209605,
       "name": "4 Nothin'",
       "url": "https://open.spotify.com/track/6oqdO9TLmLOv7dt7GIq0R4"
-    },
-    {
-      "added_at": "2026-09-08 10:54:33",
-      "album": {
-        "name": "APOLLO",
-        "url": "https://open.spotify.com/album/6HdrMYu33mRMYPEDB8MbPq"
-      },
-      "artists": [
-        {
-          "name": "Fireboy DML",
-          "url": "https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY"
-        }
-      ],
-      "duration_ms": 177600,
-      "name": "Airplane Mode",
-      "url": "https://open.spotify.com/track/3wrlAsyyrqVoC9fuDWyziG"
     },
     {
       "added_at": "2026-09-08 10:54:33",
@@ -455,6 +455,22 @@
     {
       "added_at": "2026-09-08 10:54:33",
       "album": {
+        "name": "Pana",
+        "url": "https://open.spotify.com/album/62sUZK9tqrSH3AMg4gOSmz"
+      },
+      "artists": [
+        {
+          "name": "Tekno",
+          "url": "https://open.spotify.com/artist/6IhG3Yxm3UW98jhyBvrIut"
+        }
+      ],
+      "duration_ms": 242893,
+      "name": "Pana",
+      "url": "https://open.spotify.com/track/3ddd0nUY2jZtPYzg0r0wTb"
+    },
+    {
+      "added_at": "2026-09-08 10:54:33",
+      "album": {
         "name": "Summers",
         "url": "https://open.spotify.com/album/42PYBhtsi4gxaHHKKXk4WB"
       },
@@ -471,22 +487,6 @@
       "duration_ms": 248366,
       "name": "Come Over",
       "url": "https://open.spotify.com/track/7b3NF9xMKOd5p1HH3Y760e"
-    },
-    {
-      "added_at": "2026-09-08 10:54:33",
-      "album": {
-        "name": "Pana",
-        "url": "https://open.spotify.com/album/62sUZK9tqrSH3AMg4gOSmz"
-      },
-      "artists": [
-        {
-          "name": "Tekno",
-          "url": "https://open.spotify.com/artist/6IhG3Yxm3UW98jhyBvrIut"
-        }
-      ],
-      "duration_ms": 242893,
-      "name": "Pana",
-      "url": "https://open.spotify.com/track/3ddd0nUY2jZtPYzg0r0wTb"
     },
     {
       "added_at": "2026-09-08 10:54:33",

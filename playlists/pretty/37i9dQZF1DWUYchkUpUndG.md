@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 
 > Discover new christian and gospel music\. Cover: Jimmy D Psalmist
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,399 likes - 97 songs - 8 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,418 likes - 97 songs - 8 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -106,4 +106,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 | 96 | [EBO OPE \(Sacrifice of Praise\)](https://open.spotify.com/track/6NmoKXKGaQLqT6ctnC63EG) | [Olayinka Atobatele](https://open.spotify.com/artist/4w5FdOeUMpuTLmUrruT4kA) | [EBO OPE \(Sacrifice of Praise\)](https://open.spotify.com/album/69RwFvHc8Lph8bpTtJN5Sr) | 7:24 |
 | 97 | [GLORY TO YOUR NAME](https://open.spotify.com/track/5UIxVglkL0jBCp4B5fdyZg) | [Philip Adzale](https://open.spotify.com/artist/1BOhh63lCnqKTuAJI0zezl), [Rev\. PJ Markwei](https://open.spotify.com/artist/3bEZKA0rTS6SNtDhdHWTC4), [Seth Acquah](https://open.spotify.com/artist/1VcVGqlMhsm50lEbN9ukgS), [Nana Amoah](https://open.spotify.com/artist/3EQe9YDfiBp4ZERkmjp6Fu) | [GLORY TO YOUR NAME](https://open.spotify.com/album/4mSyp5HoQcGLlq2LO92pd7) | 12:03 |
 
-Snapshot ID: `AAAAACM4Y2x+Fij3j0LbngtbfsyDnHVH`
+Snapshot ID: `AAAAAJF8ITJ3udNl4CsSJgxWrhgrwsCE`

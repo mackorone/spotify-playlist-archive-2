@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZjVBCh3y4ph.md) - [plain]
 
 > Les hits zouk & kompa du moment\. Photo : Fanny J
 
-[Spotify](https://open.spotify.com/user/spotify) - 98,169 likes - 40 songs - 2 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 98,183 likes - 40 songs - 2 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZjVBCh3y4ph.md) - [plain]
 | 39 | [Insomnie](https://open.spotify.com/track/4OaGGacDXdHGYciTZCBg0X) | [Kent1](https://open.spotify.com/artist/3j1OW2DW29UNsdM44viM9f), [Dj M'sy](https://open.spotify.com/artist/0Xmy1akydp75Cv7zYLeB8c) | [Insomnie](https://open.spotify.com/album/414r7IfRYcasw24Ebro8kV) | 2:22 |
 | 40 | [Pa Ni Lajan](https://open.spotify.com/track/6BEL8Yhsr8MJANOsB827X0) | [Loïc Emboulé](https://open.spotify.com/artist/7BLv95GIAewL8GOsIM8qN4) | [Pa Ni Lajan](https://open.spotify.com/album/1G59mGYoqvDV9xYHnWsrOn) | 3:01 |
 
-Snapshot ID: `AAAAAHHruNYb3ICKbKh9vEo8kx+cvkMf`
+Snapshot ID: `AAAAABSGiyTi8JKZvaCJ4qXQBgBtapFV`

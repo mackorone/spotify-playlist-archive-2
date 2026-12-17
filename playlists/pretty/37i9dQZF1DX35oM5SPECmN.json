@@ -1,12 +1,12 @@
 {
   "description": "Uplifting and uptempo indie folk and roots rock, guaranteed to open your stride.",
-  "num_followers": 2053016,
+  "num_followers": 2052722,
   "original_name": "Run Wild",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJErth/TGi1WaZnGkCluPWXEZ3bk",
+  "snapshot_id": "AAAAAFtmyPpWuoEMqA61sfhSybHVW1Du",
   "tracks": [
     {
       "added_at": "2024-07-05 20:00:34",
@@ -531,22 +531,6 @@
     {
       "added_at": "2024-07-05 20:00:34",
       "album": {
-        "name": "Sad Hunk",
-        "url": "https://open.spotify.com/album/0vWNWn7PcEotOycEtBC7br"
-      },
-      "artists": [
-        {
-          "name": "Bahamas",
-          "url": "https://open.spotify.com/artist/4C50EbCS11M0VbGyH3OfLt"
-        }
-      ],
-      "duration_ms": 195706,
-      "name": "Own Alone",
-      "url": "https://open.spotify.com/track/2wSJmOCCeO3Nvq1eRqJuTD"
-    },
-    {
-      "added_at": "2024-07-05 20:00:34",
-      "album": {
         "name": "Lay It on Me",
         "url": "https://open.spotify.com/album/47NwFzyKpP2MlT7lRMt0kY"
       },
@@ -563,18 +547,34 @@
     {
       "added_at": "2024-07-05 20:00:34",
       "album": {
-        "name": "Dream Within a Dream",
-        "url": "https://open.spotify.com/album/5NnQzQNyUQMwiHTzNrrGdx"
+        "name": "Sad Hunk",
+        "url": "https://open.spotify.com/album/0vWNWn7PcEotOycEtBC7br"
       },
       "artists": [
         {
-          "name": "Tristen",
-          "url": "https://open.spotify.com/artist/136eH4t69aKT2UuS36z3Qo"
+          "name": "Bahamas",
+          "url": "https://open.spotify.com/artist/4C50EbCS11M0VbGyH3OfLt"
         }
       ],
-      "duration_ms": 168080,
-      "name": "Dream Within a Dream",
-      "url": "https://open.spotify.com/track/7wuHX0sgGELdVbZMSfKTgw"
+      "duration_ms": 195706,
+      "name": "Own Alone",
+      "url": "https://open.spotify.com/track/2wSJmOCCeO3Nvq1eRqJuTD"
+    },
+    {
+      "added_at": "2024-07-05 20:00:34",
+      "album": {
+        "name": "Covers One",
+        "url": "https://open.spotify.com/album/34WkSeCkKh4wMsz7AFtU0F"
+      },
+      "artists": [
+        {
+          "name": "The Wind and The Wave",
+          "url": "https://open.spotify.com/artist/5GMZzcgmUwopsHBB7TyCsy"
+        }
+      ],
+      "duration_ms": 327853,
+      "name": "Edge of Seventeen",
+      "url": "https://open.spotify.com/track/42HGl10TZF0LLfLgMWNtfw"
     },
     {
       "added_at": "2024-07-05 20:00:34",
@@ -595,18 +595,18 @@
     {
       "added_at": "2024-07-05 20:00:34",
       "album": {
-        "name": "Covers One",
-        "url": "https://open.spotify.com/album/34WkSeCkKh4wMsz7AFtU0F"
+        "name": "Dream Within a Dream",
+        "url": "https://open.spotify.com/album/5NnQzQNyUQMwiHTzNrrGdx"
       },
       "artists": [
         {
-          "name": "The Wind and The Wave",
-          "url": "https://open.spotify.com/artist/5GMZzcgmUwopsHBB7TyCsy"
+          "name": "Tristen",
+          "url": "https://open.spotify.com/artist/136eH4t69aKT2UuS36z3Qo"
         }
       ],
-      "duration_ms": 327853,
-      "name": "Edge of Seventeen",
-      "url": "https://open.spotify.com/track/42HGl10TZF0LLfLgMWNtfw"
+      "duration_ms": 168080,
+      "name": "Dream Within a Dream",
+      "url": "https://open.spotify.com/track/7wuHX0sgGELdVbZMSfKTgw"
     },
     {
       "added_at": "2024-07-05 20:00:34",
@@ -643,6 +643,22 @@
     {
       "added_at": "2024-07-05 20:00:34",
       "album": {
+        "name": "Covers One",
+        "url": "https://open.spotify.com/album/34WkSeCkKh4wMsz7AFtU0F"
+      },
+      "artists": [
+        {
+          "name": "The Wind and The Wave",
+          "url": "https://open.spotify.com/artist/5GMZzcgmUwopsHBB7TyCsy"
+        }
+      ],
+      "duration_ms": 249586,
+      "name": "Don't You (Forget About Me)",
+      "url": "https://open.spotify.com/track/5hOaRdlUqUSZ5nv8kQx1DF"
+    },
+    {
+      "added_at": "2024-07-05 20:00:34",
+      "album": {
         "name": "No Earthly Sound",
         "url": "https://open.spotify.com/album/5eVVVY0zVykT1hePDZFVMI"
       },
@@ -671,22 +687,6 @@
       "duration_ms": 210346,
       "name": "Smile",
       "url": "https://open.spotify.com/track/5MOHiX0uAj555wbYJyBnDy"
-    },
-    {
-      "added_at": "2024-07-05 20:00:34",
-      "album": {
-        "name": "Covers One",
-        "url": "https://open.spotify.com/album/34WkSeCkKh4wMsz7AFtU0F"
-      },
-      "artists": [
-        {
-          "name": "The Wind and The Wave",
-          "url": "https://open.spotify.com/artist/5GMZzcgmUwopsHBB7TyCsy"
-        }
-      ],
-      "duration_ms": 249586,
-      "name": "Don't You (Forget About Me)",
-      "url": "https://open.spotify.com/track/5hOaRdlUqUSZ5nv8kQx1DF"
     },
     {
       "added_at": "2024-07-05 20:00:34",

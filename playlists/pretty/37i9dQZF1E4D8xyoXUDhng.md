@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1E4D8xyoXUDhng.md) - [plain]
 | 49 | [I Stood On the Banks of Jordan](https://open.spotify.com/track/1EYtqSIOi1GgKrc2uyIjI6) | [Rance Allen](https://open.spotify.com/artist/6kSjbNXcS3bNyP3WSli67X) | [Sunday Morning Church Music! Vol\. 2](https://open.spotify.com/album/2ljH3OscoGZ2Q0hQGIGZUO) | 5:46 |
 | 50 | [If You Believe](https://open.spotify.com/track/3Lx9Nv7Qjs7LQayovd2lkq) | [Vickie Winans](https://open.spotify.com/artist/3lRcuKNnP49qqc0AHfTTAR) | [Live In Detroit](https://open.spotify.com/album/1FCXqPlUmOV1fH90nMNYDo) | 5:37 |
 
-Snapshot ID: `AAAAAHfwSDxD5953i1wftsMEvtIDQn/P`
+Snapshot ID: `AAAAAB8iqOSJ1f425WNYQaUA/NzdNZzR`

@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX27ZvvzzPXrZ.md) - [plain]
 
 > Ancient evils\. Modern chills.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,257 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 2,256 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAADC270io4dpSi+4xL+qD3yeM3kbn`
+Snapshot ID: `AAAAALZeiEEcvjKs+ykVzcWotWYYjELz`

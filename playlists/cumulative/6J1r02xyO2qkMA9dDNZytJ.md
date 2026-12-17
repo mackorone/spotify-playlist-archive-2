@@ -4,7 +4,7 @@
 
 > All the biggest House &amp; Tech House anthems of right now! Follow us on <a href="https://www.instagram.com/toolroomrecords/">Instagram</a>
 
-418 songs - 21 hr 27 min
+419 songs - 21 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -31,6 +31,7 @@
 | [Anything And Everything](https://open.spotify.com/track/09JkAvzVfn83tQoxTLxvTp) | [CASSIMM](https://open.spotify.com/artist/1dA7pt23MNLlDsLpABATtG) | [Anything And Everything](https://open.spotify.com/album/6wm1VaPhMibyCYQAcReao3) | 2:11 | 2026-04-10 | 2026-09-19 |
 | [Asking 4](https://open.spotify.com/track/4qOY0IbeP5l2GaL7r2a4g1) | [M\-22](https://open.spotify.com/artist/4WFtYn5RyU8VGPpPyW9Pxw) | [Asking 4](https://open.spotify.com/album/4UWOCBtyqvmsZ6NIa49tCM) | 3:28 | 2026-03-20 | 2026-08-22 |
 | [Baby](https://open.spotify.com/track/4N1DZkklrXZmS9imiqijMn) | [LUCATI](https://open.spotify.com/artist/6l6CFc2kr864voPxTDcYZn) | [Baby](https://open.spotify.com/album/6P4jPtw38LJm4j0jHWrZVm) | 2:53 | 2025-10-10 | 2026-02-21 |
+| [Baby \- Tony Romera Remix](https://open.spotify.com/track/1ArFwgEU2iQMq9dU43sGZ9) | [Four Tet](https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh), [Tony Romera](https://open.spotify.com/artist/7GQsOji7pfixzkLt63awo5) | [Baby Love Cry](https://open.spotify.com/album/2zhHhFgcRNEJxjsshGNj4k) | 6:41 | 2026-12-16 |  |
 | [Baby Please](https://open.spotify.com/track/5zfeTBFRDJPcNn6vpep3UD) | [Lexlay](https://open.spotify.com/artist/1DMe8CPYvAS6WM8MlpezTc) | [Baby Please](https://open.spotify.com/album/3vftDLcpEzbanRr6WP9kCZ) | 3:04 | 2026-03-20 | 2026-08-08 |
 | [Back To The Flow](https://open.spotify.com/track/5ZhCiIZ9mjVj8nF2IBfm8p) | [Easttown](https://open.spotify.com/artist/60BcxlrIyqHOIjd9dBvld3) | [Back To The Flow EP](https://open.spotify.com/album/3oH0SicksUbx1A02tP9ALD) | 3:32 | 2026-09-18 |  |
 | [Bad](https://open.spotify.com/track/3KyoqNgmHE4uSp8PKXqhlL) | [Kapuzen](https://open.spotify.com/artist/33t6iueXWtstQC1Q0RdojN) | [Bad](https://open.spotify.com/album/7tpL70OEQCNTunTga3l8a7) | 3:05 | 2026-03-31 | 2026-08-22 |

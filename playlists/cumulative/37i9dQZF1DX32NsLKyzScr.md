@@ -4,7 +4,7 @@
 
 > Tap it back or go for a spin with these uptempo tracks!
 
-1,514 songs - 3 day 10 hr 33 min
+1,515 songs - 3 day 10 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -829,7 +829,7 @@
 | [Monster](https://open.spotify.com/track/0oWN1xuaWUrx8QGiYqxAs9) | [Don Diablo](https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1), [Felix Jaehn](https://open.spotify.com/artist/4bL2B6hmLlMWnUEZnorEtG) | [Monster](https://open.spotify.com/album/4XQN9sq92HwyTj476FMzYz) | 2:24 | 2024-04-19 | 2025-11-04 |
 | [More Than We Compare](https://open.spotify.com/track/6LrkCIYjot7qmekaMQB067) | [Will Sparks](https://open.spotify.com/artist/1u7OVFmWah4wQhOPIbUb8U), [MorganJ](https://open.spotify.com/artist/5irwemCIBdwWYTZrcxX2UW) | [More Than We Compare](https://open.spotify.com/album/7hgdzsxFnBgHDEo6FPewpd) | 3:01 | 2020-09-21\* | 2021-01-23 |
 | [Morenita](https://open.spotify.com/track/0pIiCv0GdhtsOjCJ5Y7zHj) | [HUGEL](https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By), [Cumbiafrica](https://open.spotify.com/artist/72zmP13MQQhZHt4Kl0FOTs) | [Morenita](https://open.spotify.com/album/4zMIwkKxRg5oo8ekxOKqHW) | 2:56 | 2021-08-21 | 2022-03-12 |
-| [Motel](https://open.spotify.com/track/2xLA3OXFudJwPgdpdEkIiS) | [Lisa Korver](https://open.spotify.com/artist/3erkoMXFF8JTY5PvwolFUH) | [Motel](https://open.spotify.com/album/28YOATj8fmRniN5K6W3pok) | 3:45 | 2026-10-09 |  |
+| [Motel](https://open.spotify.com/track/2xLA3OXFudJwPgdpdEkIiS) | [Lisa Korver](https://open.spotify.com/artist/3erkoMXFF8JTY5PvwolFUH) | [Motel](https://open.spotify.com/album/28YOATj8fmRniN5K6W3pok) | 3:45 | 2026-10-09 | 2026-12-17 |
 | [Moth To A Flame \(with The Weeknd, Chris Lake\) \- Chris Lake Remix](https://open.spotify.com/track/7u6f174xl25TOBHA2HpFHO) | [Swedish House Mafia](https://open.spotify.com/artist/1h6Cn3P4NGzXbaXidqURXs), [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ), [Chris Lake](https://open.spotify.com/artist/5Igpc9iLZ3YGtKeYfSrrOE) | [Moth To A Flame](https://open.spotify.com/album/5aO3Oi0nwsfKuiJPi3Mu6G) | 4:38 | 2022-03-11 | 2022-05-21 |
 | [Move](https://open.spotify.com/track/7dSQzNuXUFq9uZ4Xujv83C) | [Richard Durand](https://open.spotify.com/artist/7wne8sUhTAJdIsnuO4GjnR), [Brittany Egbert](https://open.spotify.com/artist/1mQw28X8O2WndUUfZuZKgv) | [Move](https://open.spotify.com/album/41OXi4lfWFAYr7TOsgxPCb) | 3:04 | 2026-07-17 |  |
 | [Move for Me](https://open.spotify.com/track/7v91ouqdF3f99LVPpvgKFE) | [Kaskade](https://open.spotify.com/artist/6TQj5BFPooTa08A7pk8AQ1), [deadmau5](https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx) | [I Remember](https://open.spotify.com/album/35HmhbuEA2Q2m6kKP8SuR2) | 3:55 | 2020-09-21\* | 2020-10-10 |
@@ -937,6 +937,7 @@
 | [Only Love \(feat\. Caroline Byrne\)](https://open.spotify.com/track/2m8zrTkmOLN9kyxH1SD6Yx) | [Gorgon City](https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx), [Caroline Byrne](https://open.spotify.com/artist/2tVd9Bpt5Li9UsmKwhJ1nG) | [Only Love \(feat\. Caroline Byrne\)](https://open.spotify.com/album/0EfUldJhWzfDbpKIsiRK6l) | 3:26 | 2026-10-09 |  |
 | [Only One](https://open.spotify.com/track/6ipiRXjKsTcqLAigNmnbmv) | [Felix Cartal](https://open.spotify.com/artist/6roDXEmZ6AARdOUv6x5U2v), [Karen Harding](https://open.spotify.com/artist/1QOHbhVRpDoNtRkz79si6b) | [Only One](https://open.spotify.com/album/7CGYzuw78v8gVvaMyVedPd) | 3:11 | 2021-05-15 | 2021-09-04 |
 | [Only You](https://open.spotify.com/track/7mXNYEVh9FW72c12qBaO3p) | [Alesso](https://open.spotify.com/artist/4AVFqumd2ogHFlRbKIjp1t), [Sentinel](https://open.spotify.com/artist/2GPNLOJ6KU8G9VyrLsz1Sw) | [Only You](https://open.spotify.com/album/7HYcGsdfiY8AEOgGesSknZ) | 2:25 | 2022-04-08 | 2023-01-06 |
+| [Open Up](https://open.spotify.com/track/1AvTBZBEpgAmfUGw4iDGzT) | [Victor Ruiz](https://open.spotify.com/artist/0xgdNNa5mIbnJKp8AG8S4z), [Kos:mo](https://open.spotify.com/artist/0DlU4o8v7xq5AnJTFb6onr), [Jabul](https://open.spotify.com/artist/2cHjzwS2x8PxOhEW5kJ29T) | [Open Up](https://open.spotify.com/album/192Pzuh4HmahIX9GQiLqaH) | 4:00 | 2026-12-11 |  |
 | [Original Sin \- Felix Jaehn Remix](https://open.spotify.com/track/0bczsNCHpJzjUnI45UShrx) | [Sofi Tukker](https://open.spotify.com/artist/586uxXMyD5ObPuzjtrzO1Q), [Felix Jaehn](https://open.spotify.com/artist/4bL2B6hmLlMWnUEZnorEtG) | [Original Sin \(Felix Jaehn Remix\)](https://open.spotify.com/album/77FbpXGyS9pbEaiHymovlP) | 3:07 | 2022-05-13 | 2022-07-29 |
 | [Other Dimension](https://open.spotify.com/track/5IQCfDD1PwrArvdEFDLUZ2) | [Anyma](https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN), [Volkoder](https://open.spotify.com/artist/5SwGFGfUlV6Dan4ygjF5CU) | [Other Dimension](https://open.spotify.com/album/3jLVDlQGAhXz7OZSyS8C1W) | 3:24 | 2026-08-14 |  |
 | [Our Symphony](https://open.spotify.com/track/7h3mtMxkX30gojRtihWcWw) | [Manse](https://open.spotify.com/artist/2jGvmFH6YE352p9LKmuB0y), [WildVibes](https://open.spotify.com/artist/6BEqzY6INFaHKQ2mqWWuNs), [Vories](https://open.spotify.com/artist/78V5g3Sr9L4GSRJfHvDuMR) | [Our Symphony](https://open.spotify.com/album/2kBLwBJhs6AeMPF7CC2ynX) | 3:15 | 2020-09-21\* | 2021-01-23 |

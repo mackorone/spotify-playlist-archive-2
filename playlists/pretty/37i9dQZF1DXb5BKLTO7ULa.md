@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 
 > Nieuw: KI/KI, CHO, Justice en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 302,919 likes - 70 songs - 3 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 302,906 likes - 70 songs - 3 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 | 69 | [Da Vinci](https://open.spotify.com/track/3eGbnl4AkxWSueoR1CUNr9) | [Nobu](https://open.spotify.com/artist/5yuxqGyvuCkRY8X53yVy5u) | [Highs & Lows \(Deluxe\)](https://open.spotify.com/album/3h2usG7IZIgdXSZPHVJHlH) | 2:40 |
 | 70 | [BAZM / بەزم](https://open.spotify.com/track/0TVpeWioI9gvrv1rM3am0c) | [CHAMOS](https://open.spotify.com/artist/2HEwUTzrG0SLQLLSQQGBWi) | [BAZM / بەزم](https://open.spotify.com/album/0BEFklcXe6VvH3dnLKyvcM) | 3:04 |
 
-Snapshot ID: `AAAAAMvI/h3kjv84KLZ4U83QUzJgNcmN`
+Snapshot ID: `AAAAAE8zLbLt07eI+kItRrskXHK/Eud/`

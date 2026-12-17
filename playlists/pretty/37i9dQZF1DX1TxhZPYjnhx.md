@@ -101,4 +101,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1TxhZPYjnhx.md) - [plain]
 | 91 | [love or something like it \(feat\. Lucky Daye\)](https://open.spotify.com/track/1lqrvlMepeMVZ9PAbwiT8f) | [Halle](https://open.spotify.com/artist/3HsVtnnjOUToyJThxaoBfx), [Lucky Daye](https://open.spotify.com/artist/5Vuvs6Py2JRU7WiFDVsI7J) | [love?..\. or something like it \(Deluxe\)](https://open.spotify.com/album/0VI7CsEX0FZvHu1D7q9xFI) | 2:58 |
 | 92 | [I Love You](https://open.spotify.com/track/0yXMe310dgpquMTa7OmHKk) | [Snoh Aalegra](https://open.spotify.com/artist/1A9o3Ljt67pFZ89YtPPL5X) | [I Love You](https://open.spotify.com/album/31wXDPNODAAp5v0F9Kq6zZ) | 3:17 |
 
-Snapshot ID: `AAAAAE/D5t4gT4rPpjpS//bkToJmRfn5`
+Snapshot ID: `AAAAABig23KdZdpC785i+QNex7YsTcar`

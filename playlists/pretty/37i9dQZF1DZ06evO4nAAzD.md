@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4nAAzD.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,471 likes - 50 songs - 3 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,470 likes - 50 songs - 3 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4nAAzD.md) - [plain]
 | 49 | [Tipo Trem Bala](https://open.spotify.com/track/0GqJtjzK3DldYq8PQ0ubSl) | [Hyperanhas](https://open.spotify.com/artist/7oNGVWHSEpvIGJpNDtgudz), [Caio Passos](https://open.spotify.com/artist/6zGPa2tLMJ5HQYUddZI8di) | [Tipo Trem Bala](https://open.spotify.com/album/05Dcxnk5vJMRCciw18U0Qc) | 3:01 |
 | 50 | [Desfecho](https://open.spotify.com/track/0tyR7y2Zz9J7BMZ2PqpmN5) | [Hyperanhas](https://open.spotify.com/artist/7oNGVWHSEpvIGJpNDtgudz), [JP Diazz](https://open.spotify.com/artist/344mmrwz81JfFfW9PLqZsd), [Medellin](https://open.spotify.com/artist/06zC1Z0YDLeWPBLIEAkswh) | [Desfecho](https://open.spotify.com/album/6V2bSKag8gME9P1cT2f021) | 2:22 |
 
-Snapshot ID: `ax8xgAAAAAChcV+Glef6dfeSXplC+Zcp`
+Snapshot ID: `ax8xgAAAAACz9VV4cIbAeN8RJdulnWPY`

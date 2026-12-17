@@ -1,12 +1,12 @@
 {
   "description": "Relaxe com hinos ac\u00fasticos. Foto: Fernandinho",
-  "num_followers": 391217,
+  "num_followers": 391275,
   "original_name": "Gospel Ac\u00fastico",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAK6kTpD4zz/s36KU51fcbw4GBzoW",
+  "snapshot_id": "AAAAACG5Jwors28RHgA4YqPiYFwOvfes",
   "tracks": [
     {
       "added_at": "2026-11-20 13:09:55",
@@ -707,6 +707,42 @@
     {
       "added_at": "2026-11-20 13:09:55",
       "album": {
+        "name": "O Lugar (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3b5JIWeAc983PvpFjscVjb"
+      },
+      "artists": [
+        {
+          "name": "Gabi Oliveira",
+          "url": "https://open.spotify.com/artist/3zEDRm9Asx2fUq0ukH97GD"
+        },
+        {
+          "name": "Paulo Neto",
+          "url": "https://open.spotify.com/artist/24lc8iaQY0UHitOufmSGko"
+        }
+      ],
+      "duration_ms": 211999,
+      "name": "O Lugar (Ao Vivo)",
+      "url": "https://open.spotify.com/track/21KjObq0eAFQD3Dahk5O2m"
+    },
+    {
+      "added_at": "2026-11-20 13:09:55",
+      "album": {
+        "name": "Som das \u00c1guas (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/332OkIGSvCq0dVFyiWwrbB"
+      },
+      "artists": [
+        {
+          "name": "Julia Vit\u00f3ria",
+          "url": "https://open.spotify.com/artist/6tLHGlt7L7raSf6vr96hWi"
+        }
+      ],
+      "duration_ms": 225840,
+      "name": "Som das \u00c1guas - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/6H6M4j6KRN22amTC0p9ZyJ"
+    },
+    {
+      "added_at": "2026-11-20 13:09:55",
+      "album": {
         "name": "Fernanda Brum Reunion no Sintonize - EP 2 (Ao Vivo)",
         "url": "https://open.spotify.com/album/2MK3OXeRFirpxo6lTxVHtN"
       },
@@ -735,42 +771,6 @@
     {
       "added_at": "2026-11-20 13:09:55",
       "album": {
-        "name": "Som das \u00c1guas (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/332OkIGSvCq0dVFyiWwrbB"
-      },
-      "artists": [
-        {
-          "name": "Julia Vit\u00f3ria",
-          "url": "https://open.spotify.com/artist/6tLHGlt7L7raSf6vr96hWi"
-        }
-      ],
-      "duration_ms": 225840,
-      "name": "Som das \u00c1guas - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/6H6M4j6KRN22amTC0p9ZyJ"
-    },
-    {
-      "added_at": "2026-11-20 13:09:55",
-      "album": {
-        "name": "O Lugar (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3b5JIWeAc983PvpFjscVjb"
-      },
-      "artists": [
-        {
-          "name": "Gabi Oliveira",
-          "url": "https://open.spotify.com/artist/3zEDRm9Asx2fUq0ukH97GD"
-        },
-        {
-          "name": "Paulo Neto",
-          "url": "https://open.spotify.com/artist/24lc8iaQY0UHitOufmSGko"
-        }
-      ],
-      "duration_ms": 211999,
-      "name": "O Lugar (Ao Vivo)",
-      "url": "https://open.spotify.com/track/21KjObq0eAFQD3Dahk5O2m"
-    },
-    {
-      "added_at": "2026-11-20 13:09:55",
-      "album": {
         "name": "Uma Voz, Uma Lembran\u00e7a e Uma Can\u00e7\u00e3o (Ac\u00fastico)",
         "url": "https://open.spotify.com/album/63SgNZhriYWjvXiCIH9fui"
       },
@@ -791,18 +791,18 @@
     {
       "added_at": "2026-11-20 13:09:55",
       "album": {
-        "name": "Lukas Agustinho (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/5APvOGecNpXVX7A147Nj2b"
+        "name": "Intimidade - Vol. 03",
+        "url": "https://open.spotify.com/album/1b0fR8h1vgZnWyXKZtRx8C"
       },
       "artists": [
         {
-          "name": "Lukas Agustinho",
-          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
+          "name": "2metro",
+          "url": "https://open.spotify.com/artist/2X9dC91SeQxCJwWk2LyjEV"
         }
       ],
-      "duration_ms": 139880,
-      "name": "Ele \u00e9 Exaltado - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/5Z1bAuX0pHETilmLlmUoFa"
+      "duration_ms": 227441,
+      "name": "Vendavais",
+      "url": "https://open.spotify.com/track/2KQtvdqhFtNnkz3613nW0t"
     },
     {
       "added_at": "2026-11-20 13:09:55",
@@ -819,22 +819,6 @@
       "duration_ms": 228388,
       "name": "Falar Com Deus - Faixa B\u00f4nus",
       "url": "https://open.spotify.com/track/0hWrNzTck3XeSk05UGmd7b"
-    },
-    {
-      "added_at": "2026-11-20 13:09:55",
-      "album": {
-        "name": "Intimidade - Vol. 03",
-        "url": "https://open.spotify.com/album/1b0fR8h1vgZnWyXKZtRx8C"
-      },
-      "artists": [
-        {
-          "name": "2metro",
-          "url": "https://open.spotify.com/artist/2X9dC91SeQxCJwWk2LyjEV"
-        }
-      ],
-      "duration_ms": 227441,
-      "name": "Vendavais",
-      "url": "https://open.spotify.com/track/2KQtvdqhFtNnkz3613nW0t"
     },
     {
       "added_at": "2026-11-20 13:09:55",
@@ -871,8 +855,8 @@
     {
       "added_at": "2026-11-20 13:09:55",
       "album": {
-        "name": "Algo Novo (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/5mT4Ohgb4ZJe2AN22B62mG"
+        "name": "Lukas Agustinho (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/5APvOGecNpXVX7A147Nj2b"
       },
       "artists": [
         {
@@ -880,33 +864,9 @@
           "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
         }
       ],
-      "duration_ms": 217826,
-      "name": "Algo Novo - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/7xIoYG2DgfZ92SkIzHZzXm"
-    },
-    {
-      "added_at": "2026-11-20 13:09:55",
-      "album": {
-        "name": "Esque\u00e7o At\u00e9 o Tempo",
-        "url": "https://open.spotify.com/album/6PeOq6vvMPDB1TixVs3AjU"
-      },
-      "artists": [
-        {
-          "name": "Os Meireles",
-          "url": "https://open.spotify.com/artist/4GvZo4MFJZPodaS1VXVEe1"
-        },
-        {
-          "name": "Feliz7Play",
-          "url": "https://open.spotify.com/artist/6LD4cDaG4K0B2oguawXfIG"
-        },
-        {
-          "name": "Benjamim Silva",
-          "url": "https://open.spotify.com/artist/7kHaI4UMrNTMHBJrvtNOuX"
-        }
-      ],
-      "duration_ms": 159825,
-      "name": "Esque\u00e7o At\u00e9 o Tempo (Ac\u00fastico)",
-      "url": "https://open.spotify.com/track/73v7T2BnMUZBgvazzWS8eZ"
+      "duration_ms": 139880,
+      "name": "Ele \u00e9 Exaltado - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/5Z1bAuX0pHETilmLlmUoFa"
     },
     {
       "added_at": "2026-11-20 13:09:55",
@@ -931,6 +891,30 @@
       "duration_ms": 269354,
       "name": "Descansa",
       "url": "https://open.spotify.com/track/0gtBAv3MGzlEWGLKPZNiF7"
+    },
+    {
+      "added_at": "2026-11-20 13:09:55",
+      "album": {
+        "name": "Esque\u00e7o At\u00e9 o Tempo",
+        "url": "https://open.spotify.com/album/6PeOq6vvMPDB1TixVs3AjU"
+      },
+      "artists": [
+        {
+          "name": "Os Meireles",
+          "url": "https://open.spotify.com/artist/4GvZo4MFJZPodaS1VXVEe1"
+        },
+        {
+          "name": "Feliz7Play",
+          "url": "https://open.spotify.com/artist/6LD4cDaG4K0B2oguawXfIG"
+        },
+        {
+          "name": "Benjamim Silva",
+          "url": "https://open.spotify.com/artist/7kHaI4UMrNTMHBJrvtNOuX"
+        }
+      ],
+      "duration_ms": 159825,
+      "name": "Esque\u00e7o At\u00e9 o Tempo (Ac\u00fastico)",
+      "url": "https://open.spotify.com/track/73v7T2BnMUZBgvazzWS8eZ"
     },
     {
       "added_at": "2026-11-20 13:09:55",
@@ -971,22 +955,18 @@
     {
       "added_at": "2026-11-20 13:09:55",
       "album": {
-        "name": "Grande \u00c9 o Senhor",
-        "url": "https://open.spotify.com/album/3w8C9IwPG42g22aOFflszr"
+        "name": "Algo Novo (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/5mT4Ohgb4ZJe2AN22B62mG"
       },
       "artists": [
         {
-          "name": "Bereia Music",
-          "url": "https://open.spotify.com/artist/2uylz2eDUc2XW6eFWoR3N4"
-        },
-        {
-          "name": "Lucas Goes",
-          "url": "https://open.spotify.com/artist/6FS6gCbdyM0guva0tNopay"
+          "name": "Lukas Agustinho",
+          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
         }
       ],
-      "duration_ms": 253000,
-      "name": "Grande \u00c9 o Senhor",
-      "url": "https://open.spotify.com/track/5kRbuUv8904cbMwhGmQsE3"
+      "duration_ms": 217826,
+      "name": "Algo Novo - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/7xIoYG2DgfZ92SkIzHZzXm"
     },
     {
       "added_at": "2026-11-20 13:09:55",
@@ -1003,6 +983,26 @@
       "duration_ms": 302750,
       "name": "O Que Se Faz Aqui pra Ser Feliz - Ac\u00fastico",
       "url": "https://open.spotify.com/track/3LH84g4ns7kiJtOvZkyoea"
+    },
+    {
+      "added_at": "2026-11-20 13:09:55",
+      "album": {
+        "name": "Grande \u00c9 o Senhor",
+        "url": "https://open.spotify.com/album/3w8C9IwPG42g22aOFflszr"
+      },
+      "artists": [
+        {
+          "name": "Bereia Music",
+          "url": "https://open.spotify.com/artist/2uylz2eDUc2XW6eFWoR3N4"
+        },
+        {
+          "name": "Lucas Goes",
+          "url": "https://open.spotify.com/artist/6FS6gCbdyM0guva0tNopay"
+        }
+      ],
+      "duration_ms": 253000,
+      "name": "Grande \u00c9 o Senhor",
+      "url": "https://open.spotify.com/track/5kRbuUv8904cbMwhGmQsE3"
     },
     {
       "added_at": "2026-11-20 13:09:55",

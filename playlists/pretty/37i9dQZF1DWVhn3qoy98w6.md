@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVhn3qoy98w6.md) - [plain]
 
 > Todos los miércoles, lo nuevo de la escena independiente española\. Foto: sacai✞
 
-[Spotify](https://open.spotify.com/user/spotify) - 18,121 likes - 50 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 18,127 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVhn3qoy98w6.md) - [plain]
 | 49 | [dientes](https://open.spotify.com/track/2WFdRm2KHNwvVOJHzPBawF) | [gazza](https://open.spotify.com/artist/3TkBIHe8ZsDQLtuAOH5Xee), [eduSet](https://open.spotify.com/artist/6HWBGCuWTszZc11mhKPUkQ) | [dientes](https://open.spotify.com/album/2BH0nUFeroNVUwz7uhMAwu) | 2:10 |
 | 50 | [Corre](https://open.spotify.com/track/4ehvDCalSKym3Eixd3GKRy) | [Construimos Escaleras](https://open.spotify.com/artist/1teEbRoMKGuh9tFt1Thp8z) | [Construimos Escaleras](https://open.spotify.com/album/2OBE9BgcV1w8plEgVKzFjN) | 2:43 |
 
-Snapshot ID: `AAAAALsiTb13tR3qw9d9eE7JwpIRxWcX`
+Snapshot ID: `AAAAAMnXiEy6ivfelr/2FFTj1nikApkf`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 
 > Brand new music from Pa Salieu, JADE ft\. Lara Raj, Justice ft\. Djo, Bring Me The Horizon and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,040,089 likes - 77 songs - 4 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,040,005 likes - 77 songs - 4 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -86,4 +86,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 76 | [Let Me Down](https://open.spotify.com/track/4JRq9tpPGOeVwWVlJZ8IRl) | [Binta](https://open.spotify.com/artist/3b7sumHiRjBxU4R71H3KfI) | [Let Me Down](https://open.spotify.com/album/1VPbqqyiT5xskiKO8DRhdD) | 2:44 |
 | 77 | [Desert Chant \- from "Dune: Part Three"](https://open.spotify.com/track/4JeHJOO9oKEIXfGVHn5FeQ) | [Timothée Chalamet](https://open.spotify.com/artist/6XowGYJnrtyso0fKDfK7xb), [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Dune: Part Three \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7jNmgdUlhSbJd9GywXBWiq) | 2:33 |
 
-Snapshot ID: `AAAAAJXtkFCEAE8cFsVvK+gZ74IqyERA`
+Snapshot ID: `AAAAAAlkyMHbAnPToIcEcN4eu1roxGye`

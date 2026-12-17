@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7VfcxcuiL8Z.md) - [plain]
 
 > The best in new rock\. Cover: Kings of Leon
 
-[Spotify](https://open.spotify.com/user/spotify) - 97,160 likes - 80 songs - 4 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 97,158 likes - 80 songs - 4 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7VfcxcuiL8Z.md) - [plain]
 | 79 | [What I Need](https://open.spotify.com/track/7KhRUljgpU7zKMWSCiqCHT) | [lahgo](https://open.spotify.com/artist/0a54VvQLtAxcXeFh5nMlyB) | [What I Need](https://open.spotify.com/album/3Ze7N7q2EaXdHT49plOMkU) | 3:01 |
 | 80 | [State of Mind](https://open.spotify.com/track/1E3S4PrkKgzqQgJUzsUq2e) | [Future Static](https://open.spotify.com/artist/00IwRuoCtg1U25AGQxDleF) | [Ornaments & Memories](https://open.spotify.com/album/2HtLJVhk17UBW7QcHz58um) | 3:54 |
 
-Snapshot ID: `AAAAAHAZEPjDox8Bn2M/rtKSFfNqZGRy`
+Snapshot ID: `AAAAAJC2PNEBj/Upw1LDxKiOkCgswu1V`

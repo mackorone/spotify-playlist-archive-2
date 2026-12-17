@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9c7yCloFHHL.md) - [plain]
 
 > The newest in Ambient music and the sounds it explores beyond\. <br/>On the cover: Christopher Willits
 
-[Spotify](https://open.spotify.com/user/spotify) - 288,468 likes - 100 songs - 7 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 288,487 likes - 100 songs - 7 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9c7yCloFHHL.md) - [plain]
 | 99 | [今日が限りなく青いなら](https://open.spotify.com/track/3vcNFtEkNwRrHMbgxAUaiB) | [Exportion](https://open.spotify.com/artist/0brCtEXtI0eniWvODW8s2q) | [今日が限りなく青いなら](https://open.spotify.com/album/0WrzqqgyZgCq2GfOwyhjww) | 6:40 |
 | 100 | [enter the void](https://open.spotify.com/track/3o3HR4UNWU6VzABKzfu0HL) | [Barney Ross\-Smith](https://open.spotify.com/artist/6vSiBs3kxTg2TdmrEIXOHp), [Domdat](https://open.spotify.com/artist/5ctt6RMJwTGZvbyD0L6GiY) | [enter the void / the earth is blue](https://open.spotify.com/album/6GlVAWXeFyq6q0sqoaMDMl) | 4:57 |
 
-Snapshot ID: `AAAAAEBvACqw32ku9xvn8UiBy4w3MQvv`
+Snapshot ID: `AAAAAEO1mcdXQqKd7u/3QK578k8DoDNH`

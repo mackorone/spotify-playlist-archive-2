@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8ENQ5d8ERww.md) - [plain]
 
 > Die Klassiker des Schweizer Hip\-Hop.
 
-[Spotify](https://open.spotify.com/user/spotify) - 13,843 likes - 50 songs - 3 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 13,842 likes - 50 songs - 3 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Musigg i dä Schwiiz](https://open.spotify.com/track/3rrXQC7hEBynPo3qmHWNDA) | [Bligg](https://open.spotify.com/artist/1q4LHoD7IzquqGQR4YZRQr) | [0816 \(Deluxe Edition\)](https://open.spotify.com/album/5xY03mntZ8UYzw9JyhVovX) | 3:22 |
-| 2 | [Stärne](https://open.spotify.com/track/38yEl7W2oSadApIpDIwSKX) | [Manillio](https://open.spotify.com/artist/7uxtLjuqkJ3cnjQQuW6Cul) | [Jede Tag Superstar](https://open.spotify.com/album/2CMJp148PeeikwZvkCu1q5) | 4:02 |
-| 3 | [I han](https://open.spotify.com/track/4WNltXQt68fQVJnCuzfsz1) | [Sektion Kuchikäschtli](https://open.spotify.com/artist/4KURgfv2oCG5QwwyWENs2C) | [Nur So Am Rand \(Remastered\)](https://open.spotify.com/album/4rCvshzK56R0wQTK39Nrd8) | 3:28 |
+| 2 | [I han](https://open.spotify.com/track/4WNltXQt68fQVJnCuzfsz1) | [Sektion Kuchikäschtli](https://open.spotify.com/artist/4KURgfv2oCG5QwwyWENs2C) | [Nur So Am Rand \(Remastered\)](https://open.spotify.com/album/4rCvshzK56R0wQTK39Nrd8) | 3:28 |
+| 3 | [Stärne](https://open.spotify.com/track/38yEl7W2oSadApIpDIwSKX) | [Manillio](https://open.spotify.com/artist/7uxtLjuqkJ3cnjQQuW6Cul) | [Jede Tag Superstar](https://open.spotify.com/album/2CMJp148PeeikwZvkCu1q5) | 4:02 |
 | 4 | [Noochbrand](https://open.spotify.com/track/2WKldSa835nWGsXe0QMAKd) | [Brandhärd](https://open.spotify.com/artist/3H4Lewhv1ThuWvqzOcnJQ4) | [Noochbrand](https://open.spotify.com/album/3594OhXuEQ7jFNCvRjKr25) | 4:09 |
 | 5 | [Siemis](https://open.spotify.com/track/2kqXy5VfY8683DXZo7WZ77) | [Liricas Analas](https://open.spotify.com/artist/5jkz9EwYPqPfknFOnhRnTH), [Jo\-Hannes](https://open.spotify.com/artist/3C7ID2KBOmWTE3vMKmvCUc), [Renzo Hendry](https://open.spotify.com/artist/2wGweckqVrFthNYfUHWlIs), [Johannes Just](https://open.spotify.com/artist/5CDZXmwFVn3T371G1Nny3I), [Roman](https://open.spotify.com/artist/0x6C8pK08G6plMlOkdTapy), [Roman Flepp](https://open.spotify.com/artist/4kmbfbb2WqDTCFOhsWL4Tk) | [Analfabad](https://open.spotify.com/album/1lOFtEufGCFM9Mwy3DgqLb) | 3:41 |
 | 6 | [So andersch](https://open.spotify.com/track/27anAv26kc5Wea1JUO8USD) | [Möchtegang](https://open.spotify.com/artist/6r6G2kcHgJ3kvjQgMElhfI), [Bandit](https://open.spotify.com/artist/0JjVRX0d2SnWZc3I1sEfvS), [C.mEE](https://open.spotify.com/artist/5SDHtF6OPiBSXYZLRF6MFr), [Fratelli\-B](https://open.spotify.com/artist/1N4ibK49V5vDhlErN0Akj0), [Phumaso & Smack](https://open.spotify.com/artist/2uOvks2pSGWPKKw30tq9kS) | [Mittwuch Nami](https://open.spotify.com/album/4No2YOxPtetkFsu1kLsAKO) | 4:25 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8ENQ5d8ERww.md) - [plain]
 | 49 | [Extra](https://open.spotify.com/track/3JEV20qAKdhQ9opRo2eP1m) | [Manillio](https://open.spotify.com/artist/7uxtLjuqkJ3cnjQQuW6Cul), [Nativ](https://open.spotify.com/artist/3D9JUF3jSyhMh88bYb4wJX) | [Link Up \(Remix\) / Extra](https://open.spotify.com/album/4azTTTDQOh91aouGjgbRnm) | 3:13 |
 | 50 | [Alles scho mal ghört](https://open.spotify.com/track/16gkGhNGF3ovqylGoKDqdY) | [Bligg](https://open.spotify.com/artist/1q4LHoD7IzquqGQR4YZRQr), [Emel](https://open.spotify.com/artist/7DtDbNT3ZUqIY8BCbcLVz1) | [Normal \(Deluxe Edition\)](https://open.spotify.com/album/4roW7Xpb9oeKUyqnwpQDMj) | 4:14 |
 
-Snapshot ID: `AAAAAMMcz1osm8TqELZ+eE9SAgd1IVKv`
+Snapshot ID: `AAAAAOKyOhE/6VTLn0DpcVsT9BIuShs9`

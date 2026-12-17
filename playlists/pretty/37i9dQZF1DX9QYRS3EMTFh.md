@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9QYRS3EMTFh.md) - [plain]
 
 > Les hits dancehall, shatta, bouyon & dembow du moment\. Photo : N'Ken x cecinelle
 
-[Spotify](https://open.spotify.com/user/spotify) - 258,652 likes - 49 songs - 2 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 258,649 likes - 49 songs - 2 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9QYRS3EMTFh.md) - [plain]
 | 48 | [kouf kouf](https://open.spotify.com/track/0rKSDmbzCJXXmWGDQXTIBR) | [Danthology](https://open.spotify.com/artist/6Rii9NJk3gtAOB1qnbTYPM), [Foxii](https://open.spotify.com/artist/5nU3O7mV2w9OiOxQFzlHEv), [Mikado](https://open.spotify.com/artist/41Csk4RHbXp1jnMN4NWwOE), [ZKM STUDIO](https://open.spotify.com/artist/4G3bV5F6pi1HbG32l2Prwr) | [kouf kouf](https://open.spotify.com/album/1FOATNCZe0DPLfXN4uy3lh) | 2:14 |
 | 49 | [Ou vé Dot'](https://open.spotify.com/track/4JtCyT7EROouQEAnnL0ni5) | [Saa'Turn](https://open.spotify.com/artist/79oiLTBpm8FkKnqWHmtr1Z) | [Ou vé Dot'](https://open.spotify.com/album/1xQsABbJxotnMolkRMXV23) | 2:19 |
 
-Snapshot ID: `AAAAAMqlkraGPk7v1LjfNg8HvW2WRgPv`
+Snapshot ID: `AAAAAMzYxDpP2BlhdPEMMyZZhrY39FbI`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZRdj6RqDDMm.md) - [plain]
 
 > Just wanna Praise the Lord and chill\. Here is a perfect one! Cover: Sal Ly
 
-[Spotify](https://open.spotify.com/user/spotify) - 63,041 likes - 100 songs - 7 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 63,059 likes - 100 songs - 7 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZRdj6RqDDMm.md) - [plain]
 | 99 | [I will wait](https://open.spotify.com/track/1tEA5NKOwlYGz49iHLCiV9) | [Wura Mercé](https://open.spotify.com/artist/0cgOd3FsFScsYB7dN5jRfN), [S.O.N Music](https://open.spotify.com/artist/4nEEmsqor0MO2UiIjw1P8T) | [I will wait](https://open.spotify.com/album/2Acki6CgdQMoPK04hc0s8e) | 3:16 |
 | 100 | [Kingdom Come](https://open.spotify.com/track/4oacaORBXYl2wecW0fFYsn) | [Malcolm Rue](https://open.spotify.com/artist/22eqNziE8ta7JfDrEkUx8H), [A Tribe Apart](https://open.spotify.com/artist/340V5J1uTrpMO40hEHmN21), [Angie Rose](https://open.spotify.com/artist/2vOqb0eO8aBj2dLpxlmscX) | [Kingdom Come \(Soul Peace\)](https://open.spotify.com/album/3xQOPalIDmEs4lI2YWr6al) | 2:03 |
 
-Snapshot ID: `AAAAAEEqDo1Z8pBY4cpO9F2rWYbIps4V`
+Snapshot ID: `AAAAAA4VqlbiFKLR3R9Ab5VRLa9Kgkd3`

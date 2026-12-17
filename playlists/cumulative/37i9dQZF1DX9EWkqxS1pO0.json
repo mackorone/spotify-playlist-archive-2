@@ -4900,7 +4900,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 122842,
       "name": "KARAVAN",
       "url": "https://open.spotify.com/track/2yMaHE0gESEFM09ku95Hc7"
@@ -6362,6 +6362,28 @@
       "duration_ms": 202560,
       "name": "Sat\u0131rlara Bak",
       "url": "https://open.spotify.com/track/2cwXgJGi6pfZ5bim1eWU60"
+    },
+    {
+      "album": {
+        "name": "SAVRULURUZ",
+        "url": "https://open.spotify.com/album/65cFkjcg21FM3mW5UOH4tx"
+      },
+      "artists": [
+        {
+          "name": "SAL\u0130",
+          "url": "https://open.spotify.com/artist/6ppkNaM5kypGlnXcDhgU5n"
+        },
+        {
+          "name": "Miray Aydeniz",
+          "url": "https://open.spotify.com/artist/5UC7nJ05FNTqJ475xECecW"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128571,
+      "name": "SAVRULURUZ",
+      "url": "https://open.spotify.com/track/40xDK5CODlbvu7akOBNCP8"
     },
     {
       "album": {

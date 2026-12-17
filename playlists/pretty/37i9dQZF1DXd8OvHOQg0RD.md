@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8OvHOQg0RD.md) - [plain]
 
 > El futuro de la música suena en vivo\. Revive RADAR Fest Bogotá\. Foto: Nanpa Básico.
 
-[Spotify](https://open.spotify.com/user/spotify) - 46,109 likes - 30 songs - 1 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 46,106 likes - 30 songs - 1 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,4 +39,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8OvHOQg0RD.md) - [plain]
 | 29 | [Gozo](https://open.spotify.com/track/1oB3MZMdrEohSLhefLqrml) | [Pablo Fortaleza](https://open.spotify.com/artist/7jgM23vUu9pm4Fn5tw4yR1), [Hector Nazza](https://open.spotify.com/artist/1WGxt0iUo8qfQlzwIAlxQB) | [Gozo](https://open.spotify.com/album/5nwew6RLRIyHkkhvTLDF0p) | 3:10 |
 | 30 | [Por Dios la Vida y la Suerte](https://open.spotify.com/track/2tq94ff3S4qGmCUP1DJCPy) | [Milena Benites](https://open.spotify.com/artist/0LQrMeU9OVkYoSdImco04N) | [El Joropo es Mujer](https://open.spotify.com/album/6SEhTplJ1zEDhi1UjsmRju) | 3:32 |
 
-Snapshot ID: `AAAAAGMVQWy5kpKsdknsUrO5bzMLQxvo`
+Snapshot ID: `AAAAAC1QsrG6VSCbEaWiMyo5bDcJPL+v`

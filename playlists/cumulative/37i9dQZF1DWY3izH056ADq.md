@@ -4,7 +4,7 @@
 
 > Enjoy music From "Paradox Live"! ©Paradox Live2023
 
-167 songs - 23 hr 8 min
+168 songs - 23 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@
 | [edN](https://open.spotify.com/track/4oGINy3fZWYNoUZSPaGoJR) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live \-Road to Legend\- Round1 “FATE"](https://open.spotify.com/album/3InCCQOBaZ2Xe70LeaLyOf) | 3:56 | 2022-07-26 |  |
 | [EGOlution](https://open.spotify.com/track/4sCjnIyFZ9EOSnRUlzmrE2) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live 3rd album "ANTHEM"](https://open.spotify.com/album/73Hnzxkzqk4xyiWlzI58RD) | 3:22 | 2026-09-15 |  |
 | [EmBlem!!!](https://open.spotify.com/track/5Dd8nsOEsEMWvD1CWdIC0P) | [Bae](https://open.spotify.com/artist/4ZBu9jBrNpCCuyiPUXWmZH) | [Paradox Live Stage Battle "PRIDE"](https://open.spotify.com/album/33w2rf2DVw9eZhBlswP4q2) | 3:30 | 2022-03-29 | 2026-09-16 |
-| [EMPEROR \- WE ON FIRE!! \- \- feat\. 倖田來未](https://open.spotify.com/track/6Ih3BC1tbYyNqrebW6z8GN) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC), [Kumi Koda](https://open.spotify.com/artist/2mGYHril2LuZodRtTX06BC) | [Paradox Live Exhibition Show \-悪漢奴等\-](https://open.spotify.com/album/4SUPnE9AhmKqt7ws8j5jLH) | 3:54 | 2022-03-29 |  |
+| [EMPEROR \- WE ON FIRE!! \- \- feat\. 倖田來未](https://open.spotify.com/track/6Ih3BC1tbYyNqrebW6z8GN) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC), [Kumi Koda](https://open.spotify.com/artist/2mGYHril2LuZodRtTX06BC) | [Paradox Live Exhibition Show \-悪漢奴等\-](https://open.spotify.com/album/4SUPnE9AhmKqt7ws8j5jLH) | 3:54 | 2022-03-29 | 2026-12-17 |
 | [Endless Dream](https://open.spotify.com/track/0nd2vulAlXnULt6RLfpImm) | [VISTY](https://open.spotify.com/artist/1owUp8KymexV2zFYxUZ2oF) | [Paradox Live \- Road to Legend \- Consolation Match"SHOWDOWN"](https://open.spotify.com/album/3h3UOObSClYPHL4vVkuLPx) | 3:48 | 2023-01-31 |  |
 | [Every Day Every Night](https://open.spotify.com/track/11uZKZOVRvptbrOY62zIVr) | [武雷管](https://open.spotify.com/artist/28Y1K6WVGuV4SqbjRxcOTC) | [Paradox Live THE ANIMATION Ending Track「Every Day Every Night」](https://open.spotify.com/album/1DsTcWJf1mpTVtzUjMgYEE) | 3:16 | 2026-09-15 |  |
 | [Faith](https://open.spotify.com/track/6lqEiNZgdHxWlNm0Rs6v21) | [The Cat's Whiskers](https://open.spotify.com/artist/2E4FGvqaZ65gGPYyFg5aUS) | [Paradox Live Stage Battle "JUSTICE"](https://open.spotify.com/album/3i54Y4LgI4XGwheoY6lejl) | 3:46 | 2022-03-29 | 2026-09-16 |
@@ -50,7 +50,7 @@
 | [F△Bulous](https://open.spotify.com/track/3piRNhTT2avDb6LIMkjhmF) | [Bae](https://open.spotify.com/artist/4ZBu9jBrNpCCuyiPUXWmZH) | [Paradox Live Stage Battle “VIBES"](https://open.spotify.com/album/5zwNzFPeOEHHAbl4fguBIa) | 3:46 | 2022-03-29 | 2026-09-16 |
 | [Get it](https://open.spotify.com/track/0ehowoQbxrforbcVf2a7Q7) | [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn) | [Paradox Live Stage Battle "DESIRE"](https://open.spotify.com/album/1flWzBBYS2auFKxG9R3Qxw) | 3:05 | 2022-03-29 | 2026-09-16 |
 | [Good Time \- feat\. SKY\-HI](https://open.spotify.com/track/6M116cTbFxwbv7tJcMiv5G) | [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn), [SKY\-HI](https://open.spotify.com/artist/4Kbxm7oCQujaslLxf9q7k2) | [Paradox Live Exhibition Show \-cozmez\-](https://open.spotify.com/album/6JQzd5Ef2iKrF1KC758s30) | 2:48 | 2022-03-29 |  |
-| [Grace И Guilt](https://open.spotify.com/track/1eW3q29gURRKBqA9a2WTAw) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live \-Battle of Unity\- Round3 “FUTURE”](https://open.spotify.com/album/1MxL6gUA0dG5XbJuz4h4QR) | 3:24 | 2026-09-15 | 2026-10-14 |
+| [Grace И Guilt](https://open.spotify.com/track/1eW3q29gURRKBqA9a2WTAw) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live \-Battle of Unity\- Round3 “FUTURE”](https://open.spotify.com/album/1MxL6gUA0dG5XbJuz4h4QR) | 3:24 | 2026-09-15 |  |
 | [G△L△XY∞](https://open.spotify.com/track/2Pj7rQnLezTLpEaSprP5KP) | [Bae](https://open.spotify.com/artist/4ZBu9jBrNpCCuyiPUXWmZH) | [Paradox Live \-Road to Legend\- \(Round2 “WILL"\)](https://open.spotify.com/album/0eeHzEubbMtSUAQPx2Yv2T) | 3:38 | 2023-04-25 | 2026-09-16 |
 | [Halloween](https://open.spotify.com/track/4xoOTv2ksKmwWh7TttWtQy) | [team Autumn](https://open.spotify.com/artist/1qZuBsvj2WNcQOWEgwQFVL) | [Paradox Live Seasonal Show](https://open.spotify.com/album/5aFRKQGeWqOhz9DHxW0926) | 3:34 | 2025-05-27 |  |
 | [Hit em up](https://open.spotify.com/track/3hIlHC3TNC3rB5Bb1duN2q) | [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn) | [Paradox Live \-Road to Legend\- Round1 “RAGE"](https://open.spotify.com/album/1Wgf5u72mNvYRsPuYacFBp) | 2:47 | 2022-08-30 | 2026-11-07 |
@@ -172,7 +172,8 @@
 | [ファンファーレ \-CLIP.CLIP CLOP!!\-](https://open.spotify.com/track/5asaH19Jw3Z2PgziRGnnJp) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live \-Battle of Unity\-](https://open.spotify.com/album/6bITKXIZeYm6C9UKgd7giw) | 3:23 | 2026-09-15 | 2026-09-23 |
 | [喝采 \-Leave It To Me\-](https://open.spotify.com/track/1aLgndk57WjannutLYCFT1) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live \-Road to Legend\- \(Round2 "TRUST"\)](https://open.spotify.com/album/6injsNO9iZ5sLOOwsFIi8f) | 3:44 | 2026-09-15 |  |
 | [大火傷 \- License To Kill \-](https://open.spotify.com/track/1rIyhhyKKKxVJ59x6LqIjx) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live \-Road to Legend\- Round1 “RAGE"](https://open.spotify.com/album/1Wgf5u72mNvYRsPuYacFBp) | 3:48 | 2022-08-30 |  |
-| [琥珀色の街、上海蟹の朝](https://open.spotify.com/track/7xpR0jW3oBCi3sqvFc36DJ) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live covers “PROPS”](https://open.spotify.com/album/1nFRd1TMMe5g4eUSb4ScI2) | 3:29 | 2026-09-15 |  |
+| [悪漢太鼓 \-This Is How We Roll\-](https://open.spotify.com/track/4EoVgchmHkKQ6lYOdQ6KO8) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live 3rd album "ANTHEM"](https://open.spotify.com/album/73Hnzxkzqk4xyiWlzI58RD) | 3:55 | 2026-09-15 |  |
+| [琥珀色の街、上海蟹の朝](https://open.spotify.com/track/7xpR0jW3oBCi3sqvFc36DJ) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live covers “PROPS”](https://open.spotify.com/album/1nFRd1TMMe5g4eUSb4ScI2) | 3:29 | 2026-09-15 | 2026-12-17 |
 | [祭馬鹿 \-DAWN!! DAWN!!\-](https://open.spotify.com/track/2qn1AYR4TeHsaMXMOhgwA0) | [悪漢奴等](https://open.spotify.com/artist/72Ozt64MM4zCH8IFFoFsyC) | [Paradox Live \-Battle of Unity\- Round4 “CHANCE”](https://open.spotify.com/album/2v9zrYOzVFXgZlUwfUir9Q) | 3:18 | 2026-09-15 |  |
 | [音色](https://open.spotify.com/track/2VnKoiyRr4V00MpX9UjMhI) | [AMPRULE](https://open.spotify.com/artist/1cO53m1IwwUVEJu68wlPj0) | [Paradox Live covers “PROPS”](https://open.spotify.com/album/1nFRd1TMMe5g4eUSb4ScI2) | 3:04 | 2026-09-15 | 2026-11-20 |
 

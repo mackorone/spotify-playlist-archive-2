@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUwDCgX0o26D.md) - [plain]
 
 > 全台最紅西洋歌單！熱門盡在此！Cover:  Justice, Djo
 
-[Spotify](https://open.spotify.com/user/spotify) - 80,014 likes - 50 songs - 2 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 80,010 likes - 50 songs - 2 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUwDCgX0o26D.md) - [plain]
 | 49 | [He's Not Me](https://open.spotify.com/track/5uNQin7lRGJmqiIYA2YTT4) | [Anson Seabra](https://open.spotify.com/artist/2jHp7gQArCQrlMvdrIVFCg) | [He's Not Me](https://open.spotify.com/album/16vD8UhksZLKL2yRX5y9vV) | 3:06 |
 | 50 | [Love Depressed](https://open.spotify.com/track/7dob6HYh8OhMqUXdklI9l5) | [Carly Rae Jepsen](https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju) | [Day and Night \(Continued\)](https://open.spotify.com/album/4mu0jAPhEFU1f8KYltS3g0) | 3:00 |
 
-Snapshot ID: `AAAAAOBemoMUGwWJfDmmmePCac3WKgG2`
+Snapshot ID: `AAAAACYTkwLLnrpnBIjJVk9yDZPLFZ89`

@@ -3590,7 +3590,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 176842,
       "name": "Bad Weather",
       "url": "https://open.spotify.com/track/71Z9aEj0eUXELf5j9E3d9x"
@@ -7021,7 +7021,7 @@
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 151111,
+      "duration_ms": 150611,
       "name": "Bubbly Creek",
       "url": "https://open.spotify.com/track/7MmAOukz5kaCtC79wUjG96"
     },
@@ -9038,7 +9038,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 198186,
       "name": "CITIZEN",
       "url": "https://open.spotify.com/track/0VOhwaEEk4ZAUn1HIDmOpe"
@@ -9507,6 +9507,28 @@
     },
     {
       "album": {
+        "name": "collateral",
+        "url": "https://open.spotify.com/album/6e9FPLIzgd9eFCaETPPjMX"
+      },
+      "artists": [
+        {
+          "name": "charleyhorse",
+          "url": "https://open.spotify.com/artist/0PtDOKI7rMvpdClgh9IVTS"
+        },
+        {
+          "name": "Matt McKay of Dead Wrong",
+          "url": "https://open.spotify.com/artist/08w87DcL3LbmYTriw6D3k5"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 265359,
+      "name": "collateral",
+      "url": "https://open.spotify.com/track/0k774MzdtFBBJIa6JQjCAx"
+    },
+    {
+      "album": {
         "name": "Collide",
         "url": "https://open.spotify.com/album/0G37LHf8OjNchxP3Cw5sDv"
       },
@@ -9598,7 +9620,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 160700,
       "name": "Come Together For Christmas",
       "url": "https://open.spotify.com/track/4WdsUq169qFLtnTJ7BM2pS"
@@ -10482,7 +10504,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 146101,
       "name": "CROWN OF GOLD",
       "url": "https://open.spotify.com/track/3fRiYGG9uEMpPMFlSdh5T6"
@@ -16586,7 +16608,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 208444,
       "name": "fever trying to blow - Moth\u00e9 remix",
       "url": "https://open.spotify.com/track/421K0plJlQH8DpxQ8uDcJf"
@@ -22004,7 +22026,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 251314,
       "name": "Home",
       "url": "https://open.spotify.com/track/1JkcvnOZr3odXeELodVYGn"
@@ -22303,6 +22325,24 @@
     },
     {
       "album": {
+        "name": "Hubris",
+        "url": "https://open.spotify.com/album/4iS195GfyfZKshfAgS99Jz"
+      },
+      "artists": [
+        {
+          "name": "Psychotic Break",
+          "url": "https://open.spotify.com/artist/6U0gMBlQbWCRwK0CHUgRA3"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226105,
+      "name": "Hubris",
+      "url": "https://open.spotify.com/track/4CphrB3Dn9rLB2tihTeHzB"
+    },
+    {
+      "album": {
         "name": "Constellations Strange",
         "url": "https://open.spotify.com/album/0a2UBHFYjEhuto8u1FwyHI"
       },
@@ -22548,7 +22588,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 206357,
       "name": "I CAN'T STAND THIS PLACE",
       "url": "https://open.spotify.com/track/7cz3oP4nDnmuvisc44xYOt"
@@ -22894,7 +22934,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 128244,
       "name": "I Like Animals That Bite",
       "url": "https://open.spotify.com/track/64UcZFxhtVxBlTXKUFemee"
@@ -26558,7 +26598,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 216513,
       "name": "L'anestesia",
       "url": "https://open.spotify.com/track/5R4fUuT4Y7HNGDybckDrhF"
@@ -30803,6 +30843,24 @@
     },
     {
       "album": {
+        "name": "Lazy People Will Destroy You",
+        "url": "https://open.spotify.com/album/3l4slJlWk4OofQLNYdLCHs"
+      },
+      "artists": [
+        {
+          "name": "Raskolnikov",
+          "url": "https://open.spotify.com/artist/7c8lt17o9e3LMcemP9ZvJa"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217449,
+      "name": "Montauk Point Lighthouse",
+      "url": "https://open.spotify.com/track/2CWEsgC2dONLTzNMB9LkNg"
+    },
+    {
+      "album": {
         "name": "METROMIRAGE",
         "url": "https://open.spotify.com/album/55epVmNSnbh3IvHyhX4Vql"
       },
@@ -32598,7 +32656,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 129989,
       "name": "Nine To Five",
       "url": "https://open.spotify.com/track/5FvbG6rmLiKU1mghJ8VqSd"
@@ -32652,7 +32710,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 124280,
       "name": "No Choice! No Voice!",
       "url": "https://open.spotify.com/track/3kF1lpXrXg3KXvXK3Xb1Ko"
@@ -33676,6 +33734,24 @@
       "duration_ms": 171874,
       "name": "Now I Know (U Know) I Know Ya",
       "url": "https://open.spotify.com/track/7t8SSETJ3Wcc9U19WL0dVM"
+    },
+    {
+      "album": {
+        "name": "Nowhere",
+        "url": "https://open.spotify.com/album/2vNBbKhnBDxewPutWK4XLA"
+      },
+      "artists": [
+        {
+          "name": "Boxx",
+          "url": "https://open.spotify.com/artist/1RGseTRSAdyb3Pa8RPO2LV"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161337,
+      "name": "Nowhere",
+      "url": "https://open.spotify.com/track/636c7OvIPTIkj8kPrgOxlS"
     },
     {
       "album": {
@@ -36654,7 +36730,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 185766,
       "name": "Pocketbook",
       "url": "https://open.spotify.com/track/4qtljfPgw9xJgTF5M1uI9I"
@@ -37570,7 +37646,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 159000,
       "name": "purple",
       "url": "https://open.spotify.com/track/1WHKMkX0QtYOIwj1eCbbju"
@@ -39208,6 +39284,24 @@
       "duration_ms": 239639,
       "name": "Ringo & Toe Fur's Grace",
       "url": "https://open.spotify.com/track/73qFkl5ZNoDtlyWcY9FLxq"
+    },
+    {
+      "album": {
+        "name": "Rip N Dip",
+        "url": "https://open.spotify.com/album/1OAuvdH2uIiVDn4TbkSvfP"
+      },
+      "artists": [
+        {
+          "name": "Spin Class",
+          "url": "https://open.spotify.com/artist/6UJzkAHFg7u3slrRqNom2H"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157377,
+      "name": "Rip N Dip",
+      "url": "https://open.spotify.com/track/24Me6KR2gETuAFtbLs8PAh"
     },
     {
       "album": {
@@ -43268,7 +43362,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 194000,
       "name": "Sonic Moonrise",
       "url": "https://open.spotify.com/track/667wAgIrDqxcRh1hI7zcT4"
@@ -48106,7 +48200,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 192375,
       "name": "The Millie Bobby Cleveland Browns",
       "url": "https://open.spotify.com/track/2otQAusjnFw0zhplQqfmkC"
@@ -51475,6 +51569,24 @@
     },
     {
       "album": {
+        "name": "VENDETTA",
+        "url": "https://open.spotify.com/album/2D1N9cZohudWZTEcbMzCZn"
+      },
+      "artists": [
+        {
+          "name": "JENUEL",
+          "url": "https://open.spotify.com/artist/5q9YFmfOVrfOqyIKj1MyvL"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223384,
+      "name": "VENDETTA",
+      "url": "https://open.spotify.com/track/3JVB0wIzl7bfJ2soGJyid5"
+    },
+    {
+      "album": {
         "name": "Veneer of Happiness",
         "url": "https://open.spotify.com/album/2UsupNlVls5rnuxjAxdVoe"
       },
@@ -53769,6 +53881,24 @@
     },
     {
       "album": {
+        "name": "White Jeans, Humble Bragger",
+        "url": "https://open.spotify.com/album/3b1EWCayo2PMLPH7fltJmV"
+      },
+      "artists": [
+        {
+          "name": "Dead Elvis",
+          "url": "https://open.spotify.com/artist/3cERqTNZjezq52AIgCDS4n"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234576,
+      "name": "White Jeans, Humble Bragger",
+      "url": "https://open.spotify.com/track/2ZGtU79TzO0UlQ8LoXuNfb"
+    },
+    {
+      "album": {
         "name": "White Line Fever",
         "url": "https://open.spotify.com/album/0zJ1C6qVgAHpTkHMNWbCRA"
       },
@@ -53958,7 +54088,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-17",
       "duration_ms": 187005,
       "name": "Why Do You Think?",
       "url": "https://open.spotify.com/track/0xl1rinMMTklKv9GOwRYT2"

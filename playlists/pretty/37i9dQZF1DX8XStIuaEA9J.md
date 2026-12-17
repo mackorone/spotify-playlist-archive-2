@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8XStIuaEA9J.md) - [plain]
 
 > 今、日本のティーンエイジャーに聴かれている話題曲をひとつのプレイリストに。Cover: あいみょん
 
-[Spotify](https://open.spotify.com/user/spotify) - 206,283 likes - 75 songs - 4 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 206,284 likes - 75 songs - 4 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8XStIuaEA9J.md) - [plain]
 | 74 | [DND](https://open.spotify.com/track/38Ly5TWg9E7B7inRwrcAbs) | [Litty](https://open.spotify.com/artist/7bpKgZBJlORKsMKNMoGwc0) | [DND](https://open.spotify.com/album/21z1fNY6xXjnVRc9H35nDb) | 2:26 |
 | 75 | [未来](https://open.spotify.com/track/2z4vPsXH6pnqQo8VHqbKgG) | [八木勇征](https://open.spotify.com/artist/4biRiGQt7y2IUY49qdyvXn) | [Puzzle](https://open.spotify.com/album/3JHOExVG32RnuAdL8KVxiB) | 4:12 |
 
-Snapshot ID: `AAAAAN2CuWKGchMLuGwoYFYVIfxNBoNZ`
+Snapshot ID: `AAAAACmNuqkf2XD9ERbpDYmKkSXDAT6o`

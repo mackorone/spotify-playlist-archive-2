@@ -1,12 +1,12 @@
 {
   "description": "Le plus chauds d'Afrique Francophone. Cover: LinLin",
-  "num_followers": 20979,
+  "num_followers": 20994,
   "original_name": "Francophone.wav",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEg5+BTPeoMkuM3+wCqXqs52Unws",
+  "snapshot_id": "AAAAAIh4vP8qnlRO3xLPTadHZR5ePQUF",
   "tracks": [
     {
       "added_at": "2026-12-04 00:01:41",
@@ -471,6 +471,26 @@
     {
       "added_at": "2026-12-04 00:01:41",
       "album": {
+        "name": "Pyramide",
+        "url": "https://open.spotify.com/album/2vlx06Uuwpy5gOIkgcdu6Y"
+      },
+      "artists": [
+        {
+          "name": "Werenoi",
+          "url": "https://open.spotify.com/artist/3YBJLs7RqR0aPGBgU27nDh"
+        },
+        {
+          "name": "Damso",
+          "url": "https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie"
+        }
+      ],
+      "duration_ms": 208405,
+      "name": "Pyramide",
+      "url": "https://open.spotify.com/track/4PWc65kJf7tKzgINh7rQmK"
+    },
+    {
+      "added_at": "2026-12-04 00:01:41",
+      "album": {
         "name": "I love you",
         "url": "https://open.spotify.com/album/58fJZLZiBzdbcEEIxi3FC6"
       },
@@ -507,26 +527,6 @@
       "duration_ms": 207403,
       "name": "Baddies",
       "url": "https://open.spotify.com/track/7arCRGABaKdEFvGa3gCM9d"
-    },
-    {
-      "added_at": "2026-12-04 00:01:41",
-      "album": {
-        "name": "Pyramide",
-        "url": "https://open.spotify.com/album/2vlx06Uuwpy5gOIkgcdu6Y"
-      },
-      "artists": [
-        {
-          "name": "Werenoi",
-          "url": "https://open.spotify.com/artist/3YBJLs7RqR0aPGBgU27nDh"
-        },
-        {
-          "name": "Damso",
-          "url": "https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie"
-        }
-      ],
-      "duration_ms": 208405,
-      "name": "Pyramide",
-      "url": "https://open.spotify.com/track/4PWc65kJf7tKzgINh7rQmK"
     },
     {
       "added_at": "2026-12-04 00:01:41",
@@ -787,22 +787,6 @@
     {
       "added_at": "2026-12-04 00:01:41",
       "album": {
-        "name": "2026 Golden Run",
-        "url": "https://open.spotify.com/album/5vUhGARSLeXAnVkauLN6Vg"
-      },
-      "artists": [
-        {
-          "name": "TRK.",
-          "url": "https://open.spotify.com/artist/1n8sswL2m5gBFjC6JQF1b7"
-        }
-      ],
-      "duration_ms": 173471,
-      "name": "Numero Uno",
-      "url": "https://open.spotify.com/track/6vKcCo9wDTcjBiETLlVgul"
-    },
-    {
-      "added_at": "2026-12-04 00:01:41",
-      "album": {
         "name": "H\u00c9RITAGE",
         "url": "https://open.spotify.com/album/1iu85lxdKFTb98yP1Vxnfn"
       },
@@ -819,6 +803,22 @@
       "duration_ms": 260133,
       "name": "\u00c9pouse-moi",
       "url": "https://open.spotify.com/track/3PwfOXkcFmBhs7iXGymF5O"
+    },
+    {
+      "added_at": "2026-12-04 00:01:41",
+      "album": {
+        "name": "2026 Golden Run",
+        "url": "https://open.spotify.com/album/5vUhGARSLeXAnVkauLN6Vg"
+      },
+      "artists": [
+        {
+          "name": "TRK.",
+          "url": "https://open.spotify.com/artist/1n8sswL2m5gBFjC6JQF1b7"
+        }
+      ],
+      "duration_ms": 173471,
+      "name": "Numero Uno",
+      "url": "https://open.spotify.com/track/6vKcCo9wDTcjBiETLlVgul"
     },
     {
       "added_at": "2026-12-04 00:01:41",
@@ -863,6 +863,22 @@
     {
       "added_at": "2026-12-04 00:01:41",
       "album": {
+        "name": "SORRY I'M BAD",
+        "url": "https://open.spotify.com/album/1rnnJHQWjzOCPOE6w9xYoI"
+      },
+      "artists": [
+        {
+          "name": "Himra",
+          "url": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+        }
+      ],
+      "duration_ms": 157781,
+      "name": "MA HAINE",
+      "url": "https://open.spotify.com/track/0aMPw8CS1MFTJZRMl4BPNI"
+    },
+    {
+      "added_at": "2026-12-04 00:01:41",
+      "album": {
         "name": "JURU",
         "url": "https://open.spotify.com/album/3W720O23MZOYE6UCI45HGE"
       },
@@ -879,22 +895,6 @@
       "duration_ms": 188574,
       "name": "JURU",
       "url": "https://open.spotify.com/track/1DlhldwsjrMJozbJsjk6cK"
-    },
-    {
-      "added_at": "2026-12-04 00:01:41",
-      "album": {
-        "name": "SORRY I'M BAD",
-        "url": "https://open.spotify.com/album/1rnnJHQWjzOCPOE6w9xYoI"
-      },
-      "artists": [
-        {
-          "name": "Himra",
-          "url": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
-        }
-      ],
-      "duration_ms": 157781,
-      "name": "MA HAINE",
-      "url": "https://open.spotify.com/track/0aMPw8CS1MFTJZRMl4BPNI"
     },
     {
       "added_at": "2026-12-04 00:01:41",
@@ -947,6 +947,22 @@
     {
       "added_at": "2026-12-04 00:01:41",
       "album": {
+        "name": "JEUNE & RICHE (DELUXE)",
+        "url": "https://open.spotify.com/album/3yNYy5fvug5JKo755SZaEE"
+      },
+      "artists": [
+        {
+          "name": "Himra",
+          "url": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+        }
+      ],
+      "duration_ms": 169510,
+      "name": "YOROBO DRILL ACTE 3",
+      "url": "https://open.spotify.com/track/1OD1skHTgSSLF8lmWTqbB6"
+    },
+    {
+      "added_at": "2026-12-04 00:01:41",
+      "album": {
         "name": "BRUT4L",
         "url": "https://open.spotify.com/album/7FOTaCV4JRGvOazWA0dcfC"
       },
@@ -963,22 +979,6 @@
       "duration_ms": 160307,
       "name": "BALLE DANS LE COEUR",
       "url": "https://open.spotify.com/track/42koItqq5r5ZoXj8TTt36D"
-    },
-    {
-      "added_at": "2026-12-04 00:01:41",
-      "album": {
-        "name": "JEUNE & RICHE (DELUXE)",
-        "url": "https://open.spotify.com/album/3yNYy5fvug5JKo755SZaEE"
-      },
-      "artists": [
-        {
-          "name": "Himra",
-          "url": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
-        }
-      ],
-      "duration_ms": 169510,
-      "name": "YOROBO DRILL ACTE 3",
-      "url": "https://open.spotify.com/track/1OD1skHTgSSLF8lmWTqbB6"
     },
     {
       "added_at": "2026-12-04 00:01:41",
@@ -1043,22 +1043,6 @@
     {
       "added_at": "2026-12-04 00:01:41",
       "album": {
-        "name": "Formule 7",
-        "url": "https://open.spotify.com/album/3QioaSF8lar1qnvwhMKDM6"
-      },
-      "artists": [
-        {
-          "name": "Fally Ipupa",
-          "url": "https://open.spotify.com/artist/6IflU2YrY5Cyw7YoBICosV"
-        }
-      ],
-      "duration_ms": 198200,
-      "name": "Bloqu\u00e9",
-      "url": "https://open.spotify.com/track/0K6Olb7aNjYMJEO9yFO0m7"
-    },
-    {
-      "added_at": "2026-12-04 00:01:41",
-      "album": {
         "name": "DACHIBA KOUMGBA TCHAIBA",
         "url": "https://open.spotify.com/album/3cRm4UhrSxRKTS1f3T0QQo"
       },
@@ -1079,18 +1063,34 @@
     {
       "added_at": "2026-12-04 00:01:41",
       "album": {
-        "name": "D\u00e9sarmer",
-        "url": "https://open.spotify.com/album/6OZlA4Xv52ah7v17rY3Kus"
+        "name": "Formule 7",
+        "url": "https://open.spotify.com/album/3QioaSF8lar1qnvwhMKDM6"
       },
       "artists": [
         {
-          "name": "Aya Nakamura",
-          "url": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
+          "name": "Fally Ipupa",
+          "url": "https://open.spotify.com/artist/6IflU2YrY5Cyw7YoBICosV"
         }
       ],
-      "duration_ms": 158263,
-      "name": "D\u00e9sarmer",
-      "url": "https://open.spotify.com/track/3Sk2eNbuIke4QGkP8bjAVC"
+      "duration_ms": 198200,
+      "name": "Bloqu\u00e9",
+      "url": "https://open.spotify.com/track/0K6Olb7aNjYMJEO9yFO0m7"
+    },
+    {
+      "added_at": "2026-12-04 00:01:41",
+      "album": {
+        "name": "Carry Me",
+        "url": "https://open.spotify.com/album/2hEk1tP9rtBhcwNTNSMkDs"
+      },
+      "artists": [
+        {
+          "name": "Tayc",
+          "url": "https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60"
+        }
+      ],
+      "duration_ms": 223073,
+      "name": "Carry Me",
+      "url": "https://open.spotify.com/track/3vxS3k5siCY0mFfGGTx4pk"
     },
     {
       "added_at": "2026-12-04 00:01:41",
@@ -1111,18 +1111,18 @@
     {
       "added_at": "2026-12-04 00:01:41",
       "album": {
-        "name": "Carry Me",
-        "url": "https://open.spotify.com/album/2hEk1tP9rtBhcwNTNSMkDs"
+        "name": "D\u00e9sarmer",
+        "url": "https://open.spotify.com/album/6OZlA4Xv52ah7v17rY3Kus"
       },
       "artists": [
         {
-          "name": "Tayc",
-          "url": "https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60"
+          "name": "Aya Nakamura",
+          "url": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
         }
       ],
-      "duration_ms": 223073,
-      "name": "Carry Me",
-      "url": "https://open.spotify.com/track/3vxS3k5siCY0mFfGGTx4pk"
+      "duration_ms": 158263,
+      "name": "D\u00e9sarmer",
+      "url": "https://open.spotify.com/track/3Sk2eNbuIke4QGkP8bjAVC"
     },
     {
       "added_at": "2026-12-04 00:01:41",
@@ -1303,6 +1303,22 @@
     {
       "added_at": "2026-12-04 00:01:41",
       "album": {
+        "name": "Mpiaka",
+        "url": "https://open.spotify.com/album/2BUr0YXhxjIq3GGElU6izf"
+      },
+      "artists": [
+        {
+          "name": "Innoss'B",
+          "url": "https://open.spotify.com/artist/1nLQWXXs7ZauI4SC6rUFPV"
+        }
+      ],
+      "duration_ms": 216428,
+      "name": "Mpiaka",
+      "url": "https://open.spotify.com/track/6zb0KDfPWZPvL1SZPEoVDJ"
+    },
+    {
+      "added_at": "2026-12-04 00:01:41",
+      "album": {
         "name": "Emma'a",
         "url": "https://open.spotify.com/album/492YAgwbV47RfRlhs2GA9w"
       },
@@ -1323,6 +1339,22 @@
     {
       "added_at": "2026-12-04 00:01:41",
       "album": {
+        "name": "Posa Na Bina",
+        "url": "https://open.spotify.com/album/1IP4dFk8PTKhyC2QUYBnw8"
+      },
+      "artists": [
+        {
+          "name": "Hulk",
+          "url": "https://open.spotify.com/artist/2D2Wm1oAJrDRzXVzxkyBOE"
+        }
+      ],
+      "duration_ms": 156500,
+      "name": "Posa Na Bina",
+      "url": "https://open.spotify.com/track/08mU4zr52hOJR7ZyqS6Jmr"
+    },
+    {
+      "added_at": "2026-12-04 00:01:41",
+      "album": {
         "name": "Forgiveness",
         "url": "https://open.spotify.com/album/3YrpMaoOnkF0d4H7vJW7c4"
       },
@@ -1339,38 +1371,6 @@
       "duration_ms": 179417,
       "name": "Dady",
       "url": "https://open.spotify.com/track/7DYytjdsJPAtnIfjK3P2Nh"
-    },
-    {
-      "added_at": "2026-12-04 00:01:41",
-      "album": {
-        "name": "Mpiaka",
-        "url": "https://open.spotify.com/album/2BUr0YXhxjIq3GGElU6izf"
-      },
-      "artists": [
-        {
-          "name": "Innoss'B",
-          "url": "https://open.spotify.com/artist/1nLQWXXs7ZauI4SC6rUFPV"
-        }
-      ],
-      "duration_ms": 216428,
-      "name": "Mpiaka",
-      "url": "https://open.spotify.com/track/6zb0KDfPWZPvL1SZPEoVDJ"
-    },
-    {
-      "added_at": "2026-12-04 00:01:41",
-      "album": {
-        "name": "Posa Na Bina",
-        "url": "https://open.spotify.com/album/1IP4dFk8PTKhyC2QUYBnw8"
-      },
-      "artists": [
-        {
-          "name": "Hulk",
-          "url": "https://open.spotify.com/artist/2D2Wm1oAJrDRzXVzxkyBOE"
-        }
-      ],
-      "duration_ms": 156500,
-      "name": "Posa Na Bina",
-      "url": "https://open.spotify.com/track/08mU4zr52hOJR7ZyqS6Jmr"
     },
     {
       "added_at": "2026-12-04 00:01:41",

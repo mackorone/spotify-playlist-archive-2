@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0e5BFIQWSDG.md) - [plain]
 
 > Οι μεγαλύτερες επιτυχίες του σήμερα και του αύριο, επιλεγμένες από την ομάδα μας\. Εξώφυλλο: Trannos
 
-[Spotify](https://open.spotify.com/user/spotify) - 286,107 likes - 50 songs - 2 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 286,087 likes - 50 songs - 2 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0e5BFIQWSDG.md) - [plain]
 | 49 | [Ores Mikres](https://open.spotify.com/track/4URIs3gEDgakPiGq8bhe1G) | [Giorgos Mazonakis](https://open.spotify.com/artist/1gyBRbQACz4JJX2HRROigK) | [Agapo Simeni](https://open.spotify.com/album/0pFh70IQ3015QiJ83vU49E) | 4:29 |
 | 50 | [Paris](https://open.spotify.com/track/6ZRoikFxCekpUFknCO0HFB) | [Merko](https://open.spotify.com/artist/3NBuryo6MsorZpU4VRpHOJ), [Spize](https://open.spotify.com/artist/35k7GJlhaFK7qHpOJ1JWbm) | [Paris](https://open.spotify.com/album/0YQNRWc1QiFrDZLdOLozjE) | 2:46 |
 
-Snapshot ID: `AAAAABa+SLJyku1ueGHYzvAVUM69r5yr`
+Snapshot ID: `AAAAAMlmw0wNyEwXm3KJqkbiuKyHv2Hw`

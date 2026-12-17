@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALWMJmL5m4VUvGgfGrEo3WPlhrTo",
+  "snapshot_id": "AAAAAGN2j/XwE0UxEFyasdtdvRU1vvth",
   "tracks": [
     {
       "added_at": "2026-12-09 04:32:18",
@@ -763,6 +763,22 @@
     {
       "added_at": "2026-12-09 04:32:18",
       "album": {
+        "name": "Queendom - The 6th Mini Album",
+        "url": "https://open.spotify.com/album/6Pe5LGQgU3mmvuRjFMsACV"
+      },
+      "artists": [
+        {
+          "name": "Red Velvet",
+          "url": "https://open.spotify.com/artist/1z4g3DjTBBZKhvAroFlhOM"
+        }
+      ],
+      "duration_ms": 200680,
+      "name": "Pose",
+      "url": "https://open.spotify.com/track/6RTF5urAOB5C52nLxeRK5h"
+    },
+    {
+      "added_at": "2026-12-09 04:32:18",
+      "album": {
         "name": "Mar\u00eda",
         "url": "https://open.spotify.com/album/5YYY7QCkq3pSw4Hoc1m0D3"
       },
@@ -779,22 +795,6 @@
       "duration_ms": 132746,
       "name": "I\u2019m bad too (Feat. DPR LIVE)",
       "url": "https://open.spotify.com/track/4JcfDrtQWE45N1X4MkcbiV"
-    },
-    {
-      "added_at": "2026-12-09 04:32:18",
-      "album": {
-        "name": "Queendom - The 6th Mini Album",
-        "url": "https://open.spotify.com/album/6Pe5LGQgU3mmvuRjFMsACV"
-      },
-      "artists": [
-        {
-          "name": "Red Velvet",
-          "url": "https://open.spotify.com/artist/1z4g3DjTBBZKhvAroFlhOM"
-        }
-      ],
-      "duration_ms": 200680,
-      "name": "Pose",
-      "url": "https://open.spotify.com/track/6RTF5urAOB5C52nLxeRK5h"
     },
     {
       "added_at": "2026-12-09 04:32:18",

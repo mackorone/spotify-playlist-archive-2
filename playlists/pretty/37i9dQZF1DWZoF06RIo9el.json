@@ -1,12 +1,12 @@
 {
   "description": "Las favoritas de diciembre 2026. Cover: Hamilton & Sech",
-  "num_followers": 1533297,
+  "num_followers": 1533085,
   "original_name": "Lo mejor del mes",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPKUFqgr+kUuyye7BhVUoCGJENX0",
+  "snapshot_id": "AAAAANPT7T5ZDesLwfNb0tORpeA7X9Qp",
   "tracks": [
     {
       "added_at": "2026-12-11 05:01:28",
@@ -31,6 +31,26 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
+        "name": "Real Hasta La Muerte II",
+        "url": "https://open.spotify.com/album/4Gqg391dMB9BA7pPW331Ag"
+      },
+      "artists": [
+        {
+          "name": "Anuel AA",
+          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+        },
+        {
+          "name": "Ovy On The Drums",
+          "url": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
+        }
+      ],
+      "duration_ms": 217731,
+      "name": "Neblina",
+      "url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
         "name": "Peli De Terror",
         "url": "https://open.spotify.com/album/0DV9Wp58g7OCCzpD8jbQoK"
       },
@@ -51,26 +71,6 @@
       "duration_ms": 162857,
       "name": "Peli De Terror",
       "url": "https://open.spotify.com/track/23XDZWXMOiRrm0qoKXCPbf"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
-        "name": "Real Hasta La Muerte II",
-        "url": "https://open.spotify.com/album/4Gqg391dMB9BA7pPW331Ag"
-      },
-      "artists": [
-        {
-          "name": "Anuel AA",
-          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-        },
-        {
-          "name": "Ovy On The Drums",
-          "url": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
-        }
-      ],
-      "duration_ms": 217731,
-      "name": "Neblina",
-      "url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -151,6 +151,22 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
+        "name": "LNMLDM",
+        "url": "https://open.spotify.com/album/1nEcDPHutEtjsWpvjHuPhR"
+      },
+      "artists": [
+        {
+          "name": "Hades66",
+          "url": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
+        }
+      ],
+      "duration_ms": 164642,
+      "name": "LNMLDM",
+      "url": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
         "name": "Amor De Antes",
         "url": "https://open.spotify.com/album/6QvRIL67RYsbP5ZOsED6rD"
       },
@@ -167,22 +183,6 @@
       "duration_ms": 182240,
       "name": "Amor De Antes",
       "url": "https://open.spotify.com/track/2YyYPBsc4aBgtTTWZka90i"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
-        "name": "LNMLDM",
-        "url": "https://open.spotify.com/album/1nEcDPHutEtjsWpvjHuPhR"
-      },
-      "artists": [
-        {
-          "name": "Hades66",
-          "url": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
-        }
-      ],
-      "duration_ms": 164642,
-      "name": "LNMLDM",
-      "url": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -331,26 +331,6 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
-        "name": "Milko Freestyle",
-        "url": "https://open.spotify.com/album/07EUOM05hnrPJhP2WtNNv6"
-      },
-      "artists": [
-        {
-          "name": "C. Tangana",
-          "url": "https://open.spotify.com/artist/5TYxZTjIPqKM8K8NuP9woO"
-        },
-        {
-          "name": "Agorazein",
-          "url": "https://open.spotify.com/artist/7s6ca8qq2BOyKb5FRkKupP"
-        }
-      ],
-      "duration_ms": 127326,
-      "name": "Milko Freestyle",
-      "url": "https://open.spotify.com/track/6qP0OSXyS6vMS7Ib4waLHt"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
         "name": "CUANDO SEA GRANDE",
         "url": "https://open.spotify.com/album/6bE9tPrOzoWDfLt6A9JLtK"
       },
@@ -387,6 +367,26 @@
       "duration_ms": 341854,
       "name": "CU\u00cdDATE MIJO",
       "url": "https://open.spotify.com/track/70PpZcWYl120zIZBu8dwq3"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
+        "name": "Milko Freestyle",
+        "url": "https://open.spotify.com/album/07EUOM05hnrPJhP2WtNNv6"
+      },
+      "artists": [
+        {
+          "name": "C. Tangana",
+          "url": "https://open.spotify.com/artist/5TYxZTjIPqKM8K8NuP9woO"
+        },
+        {
+          "name": "Agorazein",
+          "url": "https://open.spotify.com/artist/7s6ca8qq2BOyKb5FRkKupP"
+        }
+      ],
+      "duration_ms": 127326,
+      "name": "Milko Freestyle",
+      "url": "https://open.spotify.com/track/6qP0OSXyS6vMS7Ib4waLHt"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -439,6 +439,26 @@
       "duration_ms": 278005,
       "name": "Ghost In The Shell",
       "url": "https://open.spotify.com/track/5lBvNgYIUMxlfLPaUXELMx"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
+        "name": "Loco x Volver (Versi\u00f3n Salsa)",
+        "url": "https://open.spotify.com/album/32tISTcmNxTT3iMHlnZls2"
+      },
+      "artists": [
+        {
+          "name": "Maluma",
+          "url": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
+        },
+        {
+          "name": "Grupo Niche",
+          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
+        }
+      ],
+      "duration_ms": 213825,
+      "name": "Loco x Volver - Versi\u00f3n Salsa",
+      "url": "https://open.spotify.com/track/0mgL9pctMdfsBfaGyRJjqJ"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -503,22 +523,18 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
-        "name": "Loco x Volver (Versi\u00f3n Salsa)",
-        "url": "https://open.spotify.com/album/32tISTcmNxTT3iMHlnZls2"
+        "name": "Sobredosis de Amor",
+        "url": "https://open.spotify.com/album/1Z3myZsKrsxeqOBxAYLbEP"
       },
       "artists": [
         {
-          "name": "Maluma",
-          "url": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
-        },
-        {
-          "name": "Grupo Niche",
-          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
+          "name": "Jasiel Nu\u00f1ez",
+          "url": "https://open.spotify.com/artist/0T8Ix53aIN4F7aEKj4EnKy"
         }
       ],
-      "duration_ms": 213825,
-      "name": "Loco x Volver - Versi\u00f3n Salsa",
-      "url": "https://open.spotify.com/track/0mgL9pctMdfsBfaGyRJjqJ"
+      "duration_ms": 185529,
+      "name": "Sobredosis de Amor",
+      "url": "https://open.spotify.com/track/4CRJSwY9BuzjxMHT2x9CzH"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -539,22 +555,6 @@
       "duration_ms": 148235,
       "name": "Ola <3",
       "url": "https://open.spotify.com/track/3dz8m6YV4kyQGsMpZOZwJF"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
-        "name": "Sobredosis de Amor",
-        "url": "https://open.spotify.com/album/1Z3myZsKrsxeqOBxAYLbEP"
-      },
-      "artists": [
-        {
-          "name": "Jasiel Nu\u00f1ez",
-          "url": "https://open.spotify.com/artist/0T8Ix53aIN4F7aEKj4EnKy"
-        }
-      ],
-      "duration_ms": 185529,
-      "name": "Sobredosis de Amor",
-      "url": "https://open.spotify.com/track/4CRJSwY9BuzjxMHT2x9CzH"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -643,22 +643,6 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
-        "name": "Con Esos Celos",
-        "url": "https://open.spotify.com/album/6d1eXu99bHIaP9NgVz4Y6H"
-      },
-      "artists": [
-        {
-          "name": "Sech",
-          "url": "https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht"
-        }
-      ],
-      "duration_ms": 133142,
-      "name": "Con Esos Celos",
-      "url": "https://open.spotify.com/track/63LvRvvdM73126Ye2Sbsdt"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
         "name": "ME GUSTAS",
         "url": "https://open.spotify.com/album/5jIg0e9fNST7OiNBs51F4F"
       },
@@ -679,6 +663,22 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
+        "name": "Con Esos Celos",
+        "url": "https://open.spotify.com/album/6d1eXu99bHIaP9NgVz4Y6H"
+      },
+      "artists": [
+        {
+          "name": "Sech",
+          "url": "https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht"
+        }
+      ],
+      "duration_ms": 133142,
+      "name": "Con Esos Celos",
+      "url": "https://open.spotify.com/track/63LvRvvdM73126Ye2Sbsdt"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
         "name": "Pr\u00edncipe",
         "url": "https://open.spotify.com/album/7pgIrWQsslCCYVKvXSxcb9"
       },
@@ -691,6 +691,22 @@
       "duration_ms": 181344,
       "name": "Pr\u00edncipe",
       "url": "https://open.spotify.com/track/2b39GNmHpEx0RRbKNJEdlf"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
+        "name": "62 GANG",
+        "url": "https://open.spotify.com/album/3lq6BbV7iqzrC50JTzs9Pu"
+      },
+      "artists": [
+        {
+          "name": "Huan62",
+          "url": "https://open.spotify.com/artist/08yYd8o1CrOjIpGHP2I6zU"
+        }
+      ],
+      "duration_ms": 87058,
+      "name": "Barbie",
+      "url": "https://open.spotify.com/track/5ZJPlwaqxs7yX7Aqe0TTgJ"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -711,22 +727,6 @@
       "duration_ms": 163909,
       "name": "DR. STRANGE",
       "url": "https://open.spotify.com/track/5SINT50A0nx7NiFbMDcvW8"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
-        "name": "62 GANG",
-        "url": "https://open.spotify.com/album/3lq6BbV7iqzrC50JTzs9Pu"
-      },
-      "artists": [
-        {
-          "name": "Huan62",
-          "url": "https://open.spotify.com/artist/08yYd8o1CrOjIpGHP2I6zU"
-        }
-      ],
-      "duration_ms": 87058,
-      "name": "Barbie",
-      "url": "https://open.spotify.com/track/5ZJPlwaqxs7yX7Aqe0TTgJ"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -883,6 +883,22 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
+        "name": "El M\u00e1s Feliz de los Tristes",
+        "url": "https://open.spotify.com/album/3xCb1oxClCtTvz0TdQj8I0"
+      },
+      "artists": [
+        {
+          "name": "ZUCO OMG",
+          "url": "https://open.spotify.com/artist/6hA5ALJWFb44ixgQMMvng7"
+        }
+      ],
+      "duration_ms": 180400,
+      "name": "Mercedes Rosa",
+      "url": "https://open.spotify.com/track/0w9KWawjDKyw9p8Otdouq9"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
         "name": "LOS CISNES",
         "url": "https://open.spotify.com/album/557XWOuNRadtqs2rByxVuk"
       },
@@ -899,18 +915,18 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
-        "name": "El M\u00e1s Feliz de los Tristes",
-        "url": "https://open.spotify.com/album/3xCb1oxClCtTvz0TdQj8I0"
+        "name": "Best Thing About You",
+        "url": "https://open.spotify.com/album/5FH6cnwcActIdCYprc6s7B"
       },
       "artists": [
         {
-          "name": "ZUCO OMG",
-          "url": "https://open.spotify.com/artist/6hA5ALJWFb44ixgQMMvng7"
+          "name": "Miluhska",
+          "url": "https://open.spotify.com/artist/7N3So4jUBd3uUbbx40TjpY"
         }
       ],
-      "duration_ms": 180400,
-      "name": "Mercedes Rosa",
-      "url": "https://open.spotify.com/track/0w9KWawjDKyw9p8Otdouq9"
+      "duration_ms": 189677,
+      "name": "Best Thing About You",
+      "url": "https://open.spotify.com/track/3W5BiJJrv3dSDInp29NYbg"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -943,22 +959,6 @@
       "duration_ms": 252000,
       "name": "Bashiata",
       "url": "https://open.spotify.com/track/1sxTOfJebwCInle9Wc0YGt"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
-        "name": "Best Thing About You",
-        "url": "https://open.spotify.com/album/5FH6cnwcActIdCYprc6s7B"
-      },
-      "artists": [
-        {
-          "name": "Miluhska",
-          "url": "https://open.spotify.com/artist/7N3So4jUBd3uUbbx40TjpY"
-        }
-      ],
-      "duration_ms": 189677,
-      "name": "Best Thing About You",
-      "url": "https://open.spotify.com/track/3W5BiJJrv3dSDInp29NYbg"
     },
     {
       "added_at": "2026-12-11 05:01:28",

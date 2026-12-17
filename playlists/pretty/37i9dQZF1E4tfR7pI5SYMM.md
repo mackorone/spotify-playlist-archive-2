@@ -2,7 +2,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1E4tfR7pI5SYMM.md) - [plain]
 
 ### [Bipolar Superstar Radio](https://open.spotify.com/playlist/37i9dQZF1E4tfR7pI5SYMM)
 
-> With Autoimmune, Bad Scullianz, Sanguine and more
+> With Autoimmune, Raga Rockers, Spidergawd and more
 
 [Spotify](https://open.spotify.com/user/spotify) - 0 likes - 50 songs - 2 hr 54 min
 
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1E4tfR7pI5SYMM.md) - [plain]
 | 49 | [Stranden](https://open.spotify.com/track/7v05GxuaQtCW32RuhPThPa) | [Johan Piribauer](https://open.spotify.com/artist/7snANhwq2QpnYEmIVnRfEi) | [En sista sång från Tjappsåive](https://open.spotify.com/album/6M0kN0riMm5IcczfPUlr3x) | 5:31 |
 | 50 | [Lunta brenner \- Unreleased Live Track](https://open.spotify.com/track/47PaNKSG9FUXYiWCfiVW6z) | [Dumdum Boys](https://open.spotify.com/artist/4Eqk6wvSaia7pwOzPaqEQv) | [Rødøye \(Live at Rockefeller\)](https://open.spotify.com/album/3ZzGCKA53Vbxkm7s3rfwK1) | 3:54 |
 
-Snapshot ID: `AAAAAKQTvFCB2WMoaCQbeLLgfb/w9+wR`
+Snapshot ID: `AAAAAFMKUUx8ZQhwNHcGP9wLBJI2bSDN`

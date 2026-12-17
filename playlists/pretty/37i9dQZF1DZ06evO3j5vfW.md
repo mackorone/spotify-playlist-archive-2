@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3j5vfW.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 71,826 likes - 50 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 71,825 likes - 50 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3j5vfW.md) - [plain]
 | 49 | [Heartbeat \- Nicky Romero Edit](https://open.spotify.com/track/0GXKy2HpHfI1HSozcUhMXn) | [Magnificence](https://open.spotify.com/artist/5zfDGV6C2Xwns1g773GF3N), [Alec Maire](https://open.spotify.com/artist/5m0rLjqjyAcgK5ebdKpM4u), [Nicky Romero](https://open.spotify.com/artist/5ChF3i92IPZHduM7jN3dpg), [Brooke Forman](https://open.spotify.com/artist/0aNGHh77hSJEY13rbKo8ue) | [Heartbeat \(Nicky Romero Edit\)](https://open.spotify.com/album/30pFiLiQ7DRzSOWAR1QDUv) | 5:02 |
 | 50 | [Destiny](https://open.spotify.com/track/4mAFdxKaADfs3t2K0QCOXv) | [Nicky Romero](https://open.spotify.com/artist/5ChF3i92IPZHduM7jN3dpg), [Deniz Koyu](https://open.spotify.com/artist/39PhMWg1aAuuZcph0OXGu6), [Alexander Tidebrink](https://open.spotify.com/artist/6kI0ZZ0yjJ3Bf5JjEgUJLC) | [Destiny](https://open.spotify.com/album/0iYk7ujef4AMfDJJYoCfnq) | 4:13 |
 
-Snapshot ID: `ax8xgAAAAABx0+IBQyZjG5ZNcC5xtfpT`
+Snapshot ID: `ax8xgAAAAAAFjmOxj72ZdHcoRTCEe3vP`

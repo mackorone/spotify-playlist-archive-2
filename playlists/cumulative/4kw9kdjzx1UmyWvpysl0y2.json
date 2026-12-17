@@ -4665,6 +4665,24 @@
     },
     {
       "album": {
+        "name": "Christmas Tune",
+        "url": "https://open.spotify.com/album/6RIXaW2MSt5OglE0Kr8dDZ"
+      },
+      "artists": [
+        {
+          "name": "Explorers of the Internet",
+          "url": "https://open.spotify.com/artist/3DiAzykvjcMWUCjVJ8ofhW"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 296538,
+      "name": "Christmas Tune",
+      "url": "https://open.spotify.com/track/11YFJgJuTZA9TyW4BkdPC6"
+    },
+    {
+      "album": {
         "name": "Chroma",
         "url": "https://open.spotify.com/album/36V5r5FbxC2I0U1rCZn2Li"
       },
