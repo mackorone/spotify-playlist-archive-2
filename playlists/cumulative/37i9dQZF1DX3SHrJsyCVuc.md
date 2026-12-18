@@ -2,9 +2,9 @@
 
 ### [Wire](https://open.spotify.com/playlist/37i9dQZF1DX3SHrJsyCVuc)
 
-> A new world of alternative noise\. Cover: Marcus Index
+> A new world of alternative noise\. Cover: Awning
 
-326 songs - 18 hr 4 min
+329 songs - 18 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@
 | [AIN'T DYING FOR THE COUNTRY](https://open.spotify.com/track/7xaL8AqkHrwxVljVZXML6a) | [h3nce](https://open.spotify.com/artist/2NII5V3cxjPuP5cg6UK7Ob) | [AIN'T DYING FOR THE COUNTRY](https://open.spotify.com/album/25Sf4dG49tYXgp1sicDoL4) | 1:50 | 2026-05-21 | 2026-07-17 |
 | [Alarm Bell](https://open.spotify.com/track/6l7UWZ3Gt3bDl1KGAXFiyW) | [Shock Corridor](https://open.spotify.com/artist/0JT08KMWRxr4z0J8sUp7Em) | [Shock Corridor](https://open.spotify.com/album/17gMcCILR3WdtxduhoSn98) | 5:30 | 2026-08-13 | 2026-12-03 |
 | [All My Friends \(Are Making Love\)](https://open.spotify.com/track/3bqomlTrrQSWJ8C8V4zVsO) | [Special Guest](https://open.spotify.com/artist/4WPcB3czUtzQ2QT1MAikKu) | [All My Friends \(Are Making Love\)](https://open.spotify.com/album/5AFC0orAeXSH2FdKwNecJs) | 2:54 | 2026-11-05 |  |
-| [Alogia](https://open.spotify.com/track/6MM1dTKvqvaaUfoMIFqJ1J) | [Gilla Band](https://open.spotify.com/artist/7IdPmzvB3PugXieZE9vS4S) | [Alogia](https://open.spotify.com/album/58TF0bXpganBLiPrTz8Xl8) | 3:24 | 2026-09-10 |  |
+| [Alogia](https://open.spotify.com/track/6MM1dTKvqvaaUfoMIFqJ1J) | [Gilla Band](https://open.spotify.com/artist/7IdPmzvB3PugXieZE9vS4S) | [Alogia](https://open.spotify.com/album/58TF0bXpganBLiPrTz8Xl8) | 3:24 | 2026-09-10 | 2026-12-18 |
 | [Ambulance!](https://open.spotify.com/track/3RCuSsrITvgcEFx35Dkx4j) | [Shock Corridor](https://open.spotify.com/artist/0JT08KMWRxr4z0J8sUp7Em) | [Ambulance!](https://open.spotify.com/album/6pO6ipcfEtTFGMRd8ibsJt) | 3:39 | 2026-07-16 | 2026-08-14 |
 | [angel](https://open.spotify.com/track/5WEWcdP7aG0CTeWvHLpoGC) | [Nextime](https://open.spotify.com/artist/6Kwqn9ZUZvG9lz4InvATNj), [We Are Not Friends](https://open.spotify.com/artist/2nR28y0ZVWt8oBxXi79szg) | [angel](https://open.spotify.com/album/7i2mWUPwGpZOZOiLDRP9nk) | 2:33 | 2026-11-26 |  |
 | [Anodyne](https://open.spotify.com/track/5JdLdXEzqQaHupskdS7a6Z) | [Dead Finks](https://open.spotify.com/artist/00tkcgJcr35Rwj3XBmQAgQ) | [New Plastik Abyss](https://open.spotify.com/album/1P0ItuKDoa4kT9hpOZFwjF) | 3:55 | 2026-04-09 | 2026-07-03 |
@@ -99,6 +99,7 @@
 | [FARK OFF](https://open.spotify.com/track/5CECj9Jd8SC9Rr5MScgy14) | [takytheartist](https://open.spotify.com/artist/43Wy4rxJRXDA9ybTkBz2Lf) | [FARK OFF](https://open.spotify.com/album/7pWmNttatMq8nCWrOkF0MP) | 2:44 | 2026-09-10 | 2026-11-20 |
 | [FENIAN](https://open.spotify.com/track/6vN9o849XOpOKbygIid6ck) | [KNEECAP](https://open.spotify.com/artist/1ZVACPeq7ccGCoUXwtafUU), [Casiokids](https://open.spotify.com/artist/7MEBuOs4NysWceqYZ9J8gy) | [FENIAN](https://open.spotify.com/album/0IAAsMXyI0xm8FkmsOJRh3) | 3:14 | 2026-04-02 | 2026-07-03 |
 | [FIG TREE](https://open.spotify.com/track/5Gc96BrAvQwVPHSTNAuM9o) | [sleepazoid](https://open.spotify.com/artist/6IYHXeYElVd2F2ovDrYFel) | [FIG TREE](https://open.spotify.com/album/4xgAG3Mzt6qHU1lqo7ZoJN) | 2:52 | 2025-11-13 | 2026-02-06 |
+| [Florida Water Blues](https://open.spotify.com/track/34XDCzYqrLMa9AcVsGkHzI) | [Twisted Teens](https://open.spotify.com/artist/40Hgbyjt4LQmrZYecbXebv) | [Florida Water Blues](https://open.spotify.com/album/2Gyxm1N8hGyBgVdApmpm4I) | 3:44 | 2026-12-17 |  |
 | [Flotando](https://open.spotify.com/track/0sil8cOyRbfgEacLt771GW) | [Cherry Chola](https://open.spotify.com/artist/6NXpBkPBwe9xbTHSwOuquz), [Chico Sonido](https://open.spotify.com/artist/6ERvvCWVTxrN4VRhnBktTS) | [Flotando](https://open.spotify.com/album/36kRGiJXMvdfUeHTqWgB5S) | 3:57 | 2026-10-08 |  |
 | [Flowers To A Knife Fight](https://open.spotify.com/track/0zI2Qbpc4dgBKrGFTnLAYJ) | [Blood Command](https://open.spotify.com/artist/4WfUbvICLrqPW9rzuNGS1f) | [Flowers To A Knife Fight](https://open.spotify.com/album/7nGo6NF2aI9XfD1QiAs149) | 3:30 | 2026-05-29 | 2026-07-24 |
 | [FME](https://open.spotify.com/track/46mmlCxxF6c4mzobMVK94b) | [MUDRAT](https://open.spotify.com/artist/5BXgJD35uOzh79FlVO8DQ2), [BVT](https://open.spotify.com/artist/686bTsDGJ3bTbLZMUxouUi) | [FME](https://open.spotify.com/album/2EVaRxUjrnJY0eSRdEdeZi) | 2:15 | 2025-10-23 | 2026-04-17 |
@@ -210,7 +211,7 @@
 | [Opus](https://open.spotify.com/track/0cqxkz1xIf0cR6tdh61MdU) | [The Halves](https://open.spotify.com/artist/3OVtCMauEp32l6NeruMYLF) | [Opus](https://open.spotify.com/album/0mjXAzLW9csfwy1E8ojXjJ) | 2:51 | 2026-09-10 |  |
 | [Orange Exposure](https://open.spotify.com/track/1dUVMqNhsLfdiSBb3JCFmU) | [Snõõper](https://open.spotify.com/artist/197lTCdMFPariBJ2Xd1xNb) | [Orange Exposure](https://open.spotify.com/album/0kHDvo4NLVPEAe9ucXsQvh) | 1:56 | 2026-11-26 |  |
 | [Out in the Cold](https://open.spotify.com/track/2C6F59QTIWhaSseXYh98HT) | [Bennetts Grove](https://open.spotify.com/artist/4LLUP13hqBwDZJqDse7UbA) | [Out in the Cold](https://open.spotify.com/album/0yw2HPjvofIC090IOFx28b) | 4:36 | 2026-04-09 | 2026-07-17 |
-| [Outside](https://open.spotify.com/track/2Jlb8RDEDuObHS224aQOIo) | [Mac The Knife](https://open.spotify.com/artist/3EH6Un3g3K7KwvfOVygIMb) | [Outside](https://open.spotify.com/album/3jjnX7SGyab9IkMFonKuDk) | 2:59 | 2026-09-03 |  |
+| [Outside](https://open.spotify.com/track/2Jlb8RDEDuObHS224aQOIo) | [Mac The Knife](https://open.spotify.com/artist/3EH6Un3g3K7KwvfOVygIMb) | [Outside](https://open.spotify.com/album/3jjnX7SGyab9IkMFonKuDk) | 2:59 | 2026-09-03 | 2026-12-18 |
 | [Parasite](https://open.spotify.com/track/6JIh5QYBFfoaRQkYvpnkvH) | [Big Modern](https://open.spotify.com/artist/6YqLPGpAOXTBVndsTaQXxp) | [Parasite](https://open.spotify.com/album/50MUt4o2af60ChoEniSgfB) | 2:27 | 2025-10-23 | 2026-03-27 |
 | [Pelicans](https://open.spotify.com/track/6Hej8F0N1mwjD91mqH0cUt) | [Special Features](https://open.spotify.com/artist/0GYif3C9g5VGcpv2PHnWWT), [Charlotte Meade](https://open.spotify.com/artist/34YDoBYDwPJFGQ0KM7ix6B) | [Pelicans](https://open.spotify.com/album/3PKUrWrSwQCcV4pBBBG1e0) | 3:51 | 2026-12-03 |  |
 | [Penny Drop](https://open.spotify.com/track/32GjuqtqII6OOUIzPYbrfs) | [studio20](https://open.spotify.com/artist/2RLTzU6T70BdbKDd7Fcata) | [Penny Drop](https://open.spotify.com/album/6GlTwfD72bVGcDYyG4Jyv9) | 2:12 | 2026-10-08 |  |
@@ -220,6 +221,7 @@
 | [Pigeon](https://open.spotify.com/track/20xPTgR9luxSduaKnv3hok) | [Ebop](https://open.spotify.com/artist/2Efy3ySYJ83uBkokvfdwxn) | [Pigeon](https://open.spotify.com/album/1OEcnuGKiWFB4BaASFzTSk) | 3:21 | 2026-01-22 | 2026-03-27 |
 | [PIRATE RADIO](https://open.spotify.com/track/6HQFxxX9d7HailblPX0Nxy) | [Genesis Owusu](https://open.spotify.com/artist/1HvH97rzvCH6lfnLlgyfke) | [PIRATE RADIO](https://open.spotify.com/album/1bxj95VYRQYbEzaEHD3fp3) | 2:54 | 2025-10-23 | 2026-04-24 |
 | [PLAINTIVE NATIVE](https://open.spotify.com/track/752jJf80yhDnt7K7dTfTnO) | [BIG SPECIAL](https://open.spotify.com/artist/3hmNB1OCsGQVf8ttZy01e2) | [PLAINTIVE NATIVE](https://open.spotify.com/album/3o7SM2cImToqXzVwWrfloL) | 3:18 | 2025-10-23 | 2026-03-27 |
+| [Play Dumb](https://open.spotify.com/track/71IY4yKmzZtsaKQAEnwoFe) | [Awning](https://open.spotify.com/artist/0ySs34NhoHIwOa0LZymJDK) | [Play Dumb](https://open.spotify.com/album/2ADXq5lIT6oNgdAnlGPptX) | 4:40 | 2026-12-17 |  |
 | [Poles](https://open.spotify.com/track/0RUVO780hvunl7IZBgbc01) | [Special Features](https://open.spotify.com/artist/0GYif3C9g5VGcpv2PHnWWT) | [Poles](https://open.spotify.com/album/2zjRFFrvL698MI1tk2NKow) | 3:38 | 2026-08-06 | 2026-10-30 |
 | [Pom Pom](https://open.spotify.com/track/50XEaacXqkRUm4a2fQpoCS) | [Snõõper](https://open.spotify.com/artist/197lTCdMFPariBJ2Xd1xNb) | [Pom Pom](https://open.spotify.com/album/4IzgMbugCWmPVnIp9T8aQX) | 2:08 | 2025-10-23 | 2025-11-07 |
 | [Ponzi](https://open.spotify.com/track/54oTZtcIgSCA7grkVTxk1L) | [Delivery](https://open.spotify.com/artist/44qDh9SR4FYA9V1yb7Amig) | [Ponzi](https://open.spotify.com/album/0MKPkkwSioCaAOo5qaNfRw) | 4:15 | 2026-11-19 |  |
@@ -285,7 +287,7 @@
 | [Streetlights](https://open.spotify.com/track/1IsY2z3JN7QTunKn1pSdZ9) | [lil ket](https://open.spotify.com/artist/4eRIX5JhG8gg3Hk5T9EqJ7), [David Grey](https://open.spotify.com/artist/06W41FIA9jGjGvEXonnrfC) | [Streetlights](https://open.spotify.com/album/3W6IgepbcJE1WdvIFfQyjt) | 2:45 | 2026-08-20 |  |
 | [Sucking on a Surly Pout](https://open.spotify.com/track/6Hs8BuojSpPQkF2wmU6RUh) | [Ringlets](https://open.spotify.com/artist/5CgTsJzu2AaHviFIlpoLwa) | [The Lord Is My German Shepherd \(Time for Walkies\)](https://open.spotify.com/album/4y9KRNv8lpiQHJjUMh8923) | 3:31 | 2025-10-23 | 2025-11-28 |
 | [Swamped](https://open.spotify.com/track/18m8UwkEJvXk7EQEv4q4sD) | [dust](https://open.spotify.com/artist/1QcbaOVrpo91k6rHnzhMeA) | [Sky Is Falling](https://open.spotify.com/album/28uUvZtG0MaZILpUToigcn) | 3:17 | 2025-10-23 | 2025-11-21 |
-| [Swerve](https://open.spotify.com/track/5xE056TAoi781BlxrmIQiU) | [trentemøller](https://open.spotify.com/artist/4O71i7ke5iIBX6RNSFoZbS), [Sakura](https://open.spotify.com/artist/3lZQq9C8VzgwrQDnw7GZWT) | [Swerve](https://open.spotify.com/album/2i5MX44aOjVCRivYtb74xV) | 3:11 | 2026-09-24 |  |
+| [Swerve](https://open.spotify.com/track/5xE056TAoi781BlxrmIQiU) | [trentemøller](https://open.spotify.com/artist/4O71i7ke5iIBX6RNSFoZbS), [Sakura](https://open.spotify.com/artist/3lZQq9C8VzgwrQDnw7GZWT) | [Swerve](https://open.spotify.com/album/2i5MX44aOjVCRivYtb74xV) | 3:11 | 2026-09-24 | 2026-12-18 |
 | [Take Me Apart](https://open.spotify.com/track/60X2aBTjALI2TZvRe3dHTJ) | [LORY](https://open.spotify.com/artist/1MnhXelXuGXhjgCyWrc4DF) | [Three\-Three\-Three](https://open.spotify.com/album/48JSARqYTYJa1DmZl1NOLJ) | 2:19 | 2025-11-06 | 2026-01-30 |
 | [Take Me to the Meeting](https://open.spotify.com/track/6awY3r3qQHoyCRIVR0Pq2b) | [Mac The Knife](https://open.spotify.com/artist/3EH6Un3g3K7KwvfOVygIMb) | [Take Me to the Meeting](https://open.spotify.com/album/2t0u5r7EU6Exkj0kdOMEKg) | 3:21 | 2026-06-25 | 2026-09-11 |
 | [Tender Blades](https://open.spotify.com/track/3yl61cFag5kZhb9tCX6lU6) | [Iceage](https://open.spotify.com/artist/03hlOXqRyyXO3ectp3eEbU) | [For Love of Grace & the Hereafter](https://open.spotify.com/album/1oU9h86D6qcuHNDoGvzpwV) | 4:03 | 2026-05-29 | 2026-08-28 |
@@ -323,6 +325,7 @@
 | [want someone](https://open.spotify.com/track/6z3OIvA4hWhL9tAqh4pG5N) | [The Empty Threats](https://open.spotify.com/artist/3yFZgbeIbg9UmgkOojGuGt) | [want someone](https://open.spotify.com/album/6sHptB5hwfGcHfTk2x9I4d) | 2:40 | 2025-10-23 | 2026-01-15 |
 | [Waterboy](https://open.spotify.com/track/2Nyztwz6fs4sXGCqIhAwIO) | [Viagra Boys](https://open.spotify.com/artist/2nAKP6etu8wXNnezKXgqgg) | [viagr aboys](https://open.spotify.com/album/0ibbISvq4loJXVtZquKrQB) | 2:58 | 2025-10-23 | 2026-02-27 |
 | [We Operate on Each Other](https://open.spotify.com/track/02qoqz5V9TtNxOP2pZwQR0) | [Years Of Denial](https://open.spotify.com/artist/1ANXhE0bNSbSutcZx3BNSM) | [We Operate on Each Other](https://open.spotify.com/album/7re7nOTCyhYNPK81STC1ed) | 4:33 | 2026-07-09 | 2026-10-23 |
+| [When I Was 3](https://open.spotify.com/track/3IsqyLg3wvk9mjtDdShLWP) | [A\. Swayze & The Ghosts](https://open.spotify.com/artist/6rbA09kzdZICoLg7sWbkGd) | [When I Was 3](https://open.spotify.com/album/2X9TYZFc5ki9PpcQ1F2NCx) | 3:34 | 2026-12-17 |  |
 | [When We First Met](https://open.spotify.com/track/5IkNi8sYuM2B4sD7G7v24t) | [Twisted Teens](https://open.spotify.com/artist/40Hgbyjt4LQmrZYecbXebv) | [When We First Met](https://open.spotify.com/album/6VCUINTbuW3a9DFpljReRd) | 1:52 | 2026-09-10 | 2026-11-27 |
 | [Where's My Dini? \- Spotify Singles](https://open.spotify.com/track/3yANmEBnFRfWwScZ5VHf0s) | [Mannequin Pussy](https://open.spotify.com/artist/33yje3hgpNfdXpqdJQcrt9) | [Where's My Dini? \(Spotify Singles\)](https://open.spotify.com/album/3m9zl3efQRswdVyYBfvcOm) | 4:43 | 2026-06-25 | 2026-10-16 |
 | [WHITE NOISE](https://open.spotify.com/track/74XCDJHLBDWNyKCVkoRktY) | [Kerala Dust](https://open.spotify.com/artist/6lK8O3kyFThiTmgowQZGOH) | [WHITE NOISE](https://open.spotify.com/album/4Ujzbe9tXwfIZabmtPFAEC) | 4:24 | 2026-02-26 | 2026-09-25 |

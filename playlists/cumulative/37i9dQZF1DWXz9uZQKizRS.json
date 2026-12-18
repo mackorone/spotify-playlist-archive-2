@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Najlepsza \u015bwie\u017ca polska alternatywa. Cover: Wojciech Baranowski",
+  "description": "Najlepsza \u015bwie\u017ca polska alternatywa. Cover: Ola Poskrop",
   "name": "Alternatywna Polska",
   "tracks": [
     {
@@ -6690,7 +6690,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 347155,
       "name": "Deszcz",
       "url": "https://open.spotify.com/track/0Im2xt9Uvu8UKG5ydfvGqr"
@@ -11624,7 +11624,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 255189,
       "name": "Instrukcje",
       "url": "https://open.spotify.com/track/1B6tET7ReVAAd3ltD74wwX"
@@ -13374,7 +13374,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 310566,
       "name": "Kiedy powiem sobie do\u015b\u0107",
       "url": "https://open.spotify.com/track/5oTO3gmplSFU4OcQvlyg1P"
@@ -16058,6 +16058,24 @@
       "duration_ms": 211624,
       "name": "Lolo",
       "url": "https://open.spotify.com/track/2SQqEVJiflo6ivN57h8Yz6"
+    },
+    {
+      "album": {
+        "name": "Lost In Blue",
+        "url": "https://open.spotify.com/album/2HxkCaTHpIzF3WAL0x3UkA"
+      },
+      "artists": [
+        {
+          "name": "BELA",
+          "url": "https://open.spotify.com/artist/5IFLOBk9uRlmlQ4shdsLjz"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173242,
+      "name": "Lost In Blue",
+      "url": "https://open.spotify.com/track/5wV7FCI2X3UuzXhvYZ21MX"
     },
     {
       "album": {
@@ -29924,7 +29942,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 229055,
       "name": "SKYLIGHT",
       "url": "https://open.spotify.com/track/1aYU771uCWhAs9mYI6TIj6"
@@ -31652,6 +31670,28 @@
       "duration_ms": 276697,
       "name": "SZUBIENICAPESTYCYDYBRO\u0143",
       "url": "https://open.spotify.com/track/3phaYOIBQFYr4cwAxSYNKW"
+    },
+    {
+      "album": {
+        "name": "Szuka\u0142em ciep\u0142a na si\u0142\u0119",
+        "url": "https://open.spotify.com/album/77z6qiv1BNuIuxUNWUjeBx"
+      },
+      "artists": [
+        {
+          "name": "Szymon Norkowski",
+          "url": "https://open.spotify.com/artist/3QNaRulfMHtPrj5QDAGGoS"
+        },
+        {
+          "name": "Oliwier Czajkowski",
+          "url": "https://open.spotify.com/artist/1arW6wWqyEv8uAmso6Zasx"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155294,
+      "name": "Szuka\u0142em ciep\u0142a na si\u0142\u0119",
+      "url": "https://open.spotify.com/track/3g6Wr02nUPkOX240zfzN11"
     },
     {
       "album": {
@@ -38155,6 +38195,24 @@
     },
     {
       "album": {
+        "name": "Zabierz mnie do domu",
+        "url": "https://open.spotify.com/album/1JAGrexQSeibx9Nqj0s5kA"
+      },
+      "artists": [
+        {
+          "name": "Ola Poskrop",
+          "url": "https://open.spotify.com/artist/2CJ1ODOHx6DhVpaDJaq6dy"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186534,
+      "name": "Zabierz mnie do domu",
+      "url": "https://open.spotify.com/track/16AmXZabAgRipdqcC8nKmb"
+    },
+    {
+      "album": {
         "name": "zabierz mnie nad morze",
         "url": "https://open.spotify.com/album/59UiYzMBzRGieC5egH19Ck"
       },
@@ -39580,6 +39638,36 @@
       "duration_ms": 187078,
       "name": "zmora",
       "url": "https://open.spotify.com/track/6JGEOrXxO9dJ3ZovDugUiT"
+    },
+    {
+      "album": {
+        "name": "Le\u015bmian Suite",
+        "url": "https://open.spotify.com/album/3fneJ1WKfcDOWQkQo6EErS"
+      },
+      "artists": [
+        {
+          "name": "Kuba Banaszek",
+          "url": "https://open.spotify.com/artist/0YsXdysLLESzOIhbOzibeu"
+        },
+        {
+          "name": "Sandra Mika",
+          "url": "https://open.spotify.com/artist/1dMHer5zjPgHylBGcYVkB0"
+        },
+        {
+          "name": "Tymon Tr\u0105bczy\u0144ski",
+          "url": "https://open.spotify.com/artist/5SUAKq0giu3xuvtGDmbcZt"
+        },
+        {
+          "name": "Szymon Madej",
+          "url": "https://open.spotify.com/artist/4dFU61w6KLIzXOFu2KlHTy"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 414000,
+      "name": "Zmory Wiosenne",
+      "url": "https://open.spotify.com/track/5zOpH3zhT0E1QH0GCGzwu7"
     },
     {
       "album": {

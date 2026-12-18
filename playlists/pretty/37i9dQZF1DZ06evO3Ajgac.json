@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 19307,
+  "num_followers": 19341,
   "original_name": "This Is Elmo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAAB0JfupGk30/zbiNlsjJGve",
+  "snapshot_id": "ayCDAAAAAADDwOizJvOEVlf163s7T+jq",
   "tracks": [
     {
       "added_at": null,
@@ -819,38 +819,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Blippi's Party with Sesame Street",
-        "url": "https://open.spotify.com/album/29hYb113tR5KCAVjSdyw8D"
-      },
-      "artists": [
-        {
-          "name": "Blippi",
-          "url": "https://open.spotify.com/artist/30niqFGUKKUg1horQSgwBn"
-        },
-        {
-          "name": "Meekah",
-          "url": "https://open.spotify.com/artist/7vXebg7HlyNsHfRPJnelJ3"
-        },
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "Big Bird",
-          "url": "https://open.spotify.com/artist/0iDC0DDdk9WL7W8OdBSmtE"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 102234,
-      "name": "Dino Dance - Sesame Street Version",
-      "url": "https://open.spotify.com/track/5Wm3Z3Gf5PxK7GLVmfAbSM"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Sesame Street: Kids' Favorite Songs 2",
         "url": "https://open.spotify.com/album/16aAKJ6cx1nA0S15UTyEJm"
       },
@@ -883,26 +851,62 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sesame Street: Platinum All-Time Favorites",
-        "url": "https://open.spotify.com/album/6o4ggCb797BhBa54pSqJzI"
+        "name": "Blippi's Party with Sesame Street",
+        "url": "https://open.spotify.com/album/29hYb113tR5KCAVjSdyw8D"
       },
       "artists": [
+        {
+          "name": "Blippi",
+          "url": "https://open.spotify.com/artist/30niqFGUKKUg1horQSgwBn"
+        },
+        {
+          "name": "Meekah",
+          "url": "https://open.spotify.com/artist/7vXebg7HlyNsHfRPJnelJ3"
+        },
         {
           "name": "Elmo",
           "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
         },
         {
-          "name": "Ernie",
-          "url": "https://open.spotify.com/artist/1qkEx9YPevCOQhazUZK1bJ"
+          "name": "Big Bird",
+          "url": "https://open.spotify.com/artist/0iDC0DDdk9WL7W8OdBSmtE"
         },
         {
           "name": "Sesame Street",
           "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
         }
       ],
-      "duration_ms": 130013,
-      "name": "One Fine Face",
-      "url": "https://open.spotify.com/track/509rJzcGntIBpR9RhrvRDX"
+      "duration_ms": 102234,
+      "name": "Dino Dance - Sesame Street Version",
+      "url": "https://open.spotify.com/track/5Wm3Z3Gf5PxK7GLVmfAbSM"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Dance Party (From Elmo's World: Dance Party!)",
+        "url": "https://open.spotify.com/album/6E0JYtPgQJ9u7NtcqBdTGn"
+      },
+      "artists": [
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        },
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "Cookie Monster",
+          "url": "https://open.spotify.com/artist/0KUfoAHP20vQHuDhiEAa8r"
+        },
+        {
+          "name": "Abby Cadabby",
+          "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
+        }
+      ],
+      "duration_ms": 84360,
+      "name": "Dance Party (From Elmo's World: Dance Party!)",
+      "url": "https://open.spotify.com/track/3s7S90hKK1bdKPHycWIaHd"
     },
     {
       "added_at": null,
@@ -935,6 +939,30 @@
     {
       "added_at": null,
       "album": {
+        "name": "Sesame Street: Platinum All-Time Favorites",
+        "url": "https://open.spotify.com/album/6o4ggCb797BhBa54pSqJzI"
+      },
+      "artists": [
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "Ernie",
+          "url": "https://open.spotify.com/artist/1qkEx9YPevCOQhazUZK1bJ"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        }
+      ],
+      "duration_ms": 130013,
+      "name": "One Fine Face",
+      "url": "https://open.spotify.com/track/509rJzcGntIBpR9RhrvRDX"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Welcome to the Farm",
         "url": "https://open.spotify.com/album/26iJ7mMZmwUPLO6Q6afYOt"
       },
@@ -959,30 +987,30 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dance Party (From Elmo's World: Dance Party!)",
-        "url": "https://open.spotify.com/album/6E0JYtPgQJ9u7NtcqBdTGn"
+        "name": "ABC 123",
+        "url": "https://open.spotify.com/album/0QXCIagcYSnzr59Gp0C4fr"
       },
       "artists": [
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        },
         {
           "name": "Elmo",
           "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
         },
         {
-          "name": "Cookie Monster",
-          "url": "https://open.spotify.com/artist/0KUfoAHP20vQHuDhiEAa8r"
-        },
-        {
           "name": "Abby Cadabby",
           "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
+        },
+        {
+          "name": "The Sesame Street Martians",
+          "url": "https://open.spotify.com/artist/5iOxhWgdZLwwRvWAwylWuE"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
         }
       ],
-      "duration_ms": 84360,
-      "name": "Dance Party (From Elmo's World: Dance Party!)",
-      "url": "https://open.spotify.com/track/3s7S90hKK1bdKPHycWIaHd"
+      "duration_ms": 93726,
+      "name": "The Number of the Day \"20\"",
+      "url": "https://open.spotify.com/track/1oQNN1E7qbjuWXcza2fUSN"
     },
     {
       "added_at": null,
@@ -1063,34 +1091,6 @@
       "duration_ms": 253128,
       "name": "Elmo's Song",
       "url": "https://open.spotify.com/track/0xgC4HBKk7RPP4VkGYvGFp"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "ABC 123",
-        "url": "https://open.spotify.com/album/0QXCIagcYSnzr59Gp0C4fr"
-      },
-      "artists": [
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "Abby Cadabby",
-          "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
-        },
-        {
-          "name": "The Sesame Street Martians",
-          "url": "https://open.spotify.com/artist/5iOxhWgdZLwwRvWAwylWuE"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 93726,
-      "name": "The Number of the Day \"20\"",
-      "url": "https://open.spotify.com/track/1oQNN1E7qbjuWXcza2fUSN"
     },
     {
       "added_at": null,

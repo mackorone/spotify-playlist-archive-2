@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-12-10",
-  "description": "Today's biggest dance hits! Cover: CYRIL\n",
+  "description": "Today's biggest dance hits! Cover: X CLUB., KETTAMA\n",
   "name": "Dance Generation",
   "tracks": [
     {
@@ -2064,7 +2064,7 @@
       ],
       "date_added": "2026-06-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 155624,
       "name": "BAD BEHAVIOUR",
       "url": "https://open.spotify.com/track/0dTmdNvehhnQKXtafbGmbm"
@@ -2278,7 +2278,7 @@
       ],
       "date_added": "2026-07-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 160949,
       "name": "Barthelona",
       "url": "https://open.spotify.com/track/0SYOYm0e54czc1wHToxLBh"
@@ -8398,7 +8398,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 218668,
       "name": "Gas",
       "url": "https://open.spotify.com/track/77IxuZjB3pkdCAlyH1dQiU"
@@ -10430,7 +10430,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 97693,
       "name": "I Give Everything I Have 2 U (feat. Loaded Honey)",
       "url": "https://open.spotify.com/track/08DdQe8ybw5ya8ZMeYXkIu"
@@ -10544,6 +10544,28 @@
       "duration_ms": 195918,
       "name": "I Like",
       "url": "https://open.spotify.com/track/2EqvkJYnk3pCqlsaN89THt"
+    },
+    {
+      "album": {
+        "name": "I Need A Breather",
+        "url": "https://open.spotify.com/album/4qrXI89q42Ulk1bV6L17CN"
+      },
+      "artists": [
+        {
+          "name": "Hannah Laing",
+          "url": "https://open.spotify.com/artist/1QEd635szhierW6gzRiS1o"
+        },
+        {
+          "name": "rhys from the sticks",
+          "url": "https://open.spotify.com/artist/4tmqN5uP0Aj50ylHgfwvVa"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180106,
+      "name": "I Need A Breather",
+      "url": "https://open.spotify.com/track/0hbrfNfj6RkVOktOzBGRwb"
     },
     {
       "album": {
@@ -12285,6 +12307,32 @@
     },
     {
       "album": {
+        "name": "Lights Burn (Sidhu tour version)",
+        "url": "https://open.spotify.com/album/3oZhG6iJieK9bOxHuxU4va"
+      },
+      "artists": [
+        {
+          "name": "Fred again..",
+          "url": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
+        },
+        {
+          "name": "Sidhu Moose Wala",
+          "url": "https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ"
+        },
+        {
+          "name": "Steel Banglez",
+          "url": "https://open.spotify.com/artist/6k970rXaWAWVfWMjqWtFNI"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181132,
+      "name": "Lights Burn (Sidhu tour version)",
+      "url": "https://open.spotify.com/track/2C3HCPAXbuPo7j6c1GgKBu"
+    },
+    {
+      "album": {
         "name": "LIGHTS GO OUT",
         "url": "https://open.spotify.com/album/2Ha5IAL4jtiVibo7sv86Fj"
       },
@@ -13528,7 +13576,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 284420,
       "name": "Memories",
       "url": "https://open.spotify.com/track/1wyzwFsSpEh65mQqApmd7o"
@@ -14933,6 +14981,24 @@
     },
     {
       "album": {
+        "name": "Nicole Kidman",
+        "url": "https://open.spotify.com/album/2IRmDPuHCSXKAzDIEiSDRs"
+      },
+      "artists": [
+        {
+          "name": "WILL K",
+          "url": "https://open.spotify.com/artist/7m3cYjDlffT2RvkaRrJksn"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172025,
+      "name": "Nicole Kidman",
+      "url": "https://open.spotify.com/track/0a48542wdfBi2aiI4RuEQh"
+    },
+    {
+      "album": {
         "name": "Nightcall",
         "url": "https://open.spotify.com/album/07nBld9enf1PyRysZAVSqJ"
       },
@@ -15766,7 +15832,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 217309,
       "name": "Oracle",
       "url": "https://open.spotify.com/track/7eJTwJk7LUWlojnOGebl7U"
@@ -17617,6 +17683,28 @@
     },
     {
       "album": {
+        "name": "Active Scenes Vol Two",
+        "url": "https://open.spotify.com/album/5OakN4e6V3QhyWeQM37zd9"
+      },
+      "artists": [
+        {
+          "name": "Confidence Man",
+          "url": "https://open.spotify.com/artist/0RwXnFrEoI8tltFvYpJgP6"
+        },
+        {
+          "name": "Ewan McVicar",
+          "url": "https://open.spotify.com/artist/4d2NUjh9ZrzG1ZZdhpSDKH"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201793,
+      "name": "Rhythm is Dope",
+      "url": "https://open.spotify.com/track/6JOHiWwki5KUij99CCcqZ4"
+    },
+    {
+      "album": {
         "name": "Right Here",
         "url": "https://open.spotify.com/album/2xPEnym1OM5cJjW5xZeqTU"
       },
@@ -18612,6 +18700,28 @@
       "duration_ms": 210000,
       "name": "Scars",
       "url": "https://open.spotify.com/track/5nhgzZknavigy00j26edAY"
+    },
+    {
+      "album": {
+        "name": "School (KAYTRANADA Remix)",
+        "url": "https://open.spotify.com/album/6fdGsUXZtKpos64c5C5Oiq"
+      },
+      "artists": [
+        {
+          "name": "Madonna",
+          "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW"
+        },
+        {
+          "name": "KAYTRANADA",
+          "url": "https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288736,
+      "name": "School - KAYTRANADA Remix",
+      "url": "https://open.spotify.com/track/1C8dypNzFXxxX6sCNRn3ex"
     },
     {
       "album": {
@@ -19638,6 +19748,28 @@
       "duration_ms": 153518,
       "name": "Somebody (2024)",
       "url": "https://open.spotify.com/track/0agQ9vIV7NP4dntGKLcCXO"
+    },
+    {
+      "album": {
+        "name": "Somebody Told Me (Solomun Remix)",
+        "url": "https://open.spotify.com/album/6rjpmpU3SWEp4zSn17JWcv"
+      },
+      "artists": [
+        {
+          "name": "The Killers",
+          "url": "https://open.spotify.com/artist/0C0XlULifJtAgn6ZNCW2eu"
+        },
+        {
+          "name": "Solomun",
+          "url": "https://open.spotify.com/artist/5wJK4kQAkVGjqM9x46KQOC"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221262,
+      "name": "Somebody Told Me - Solomun Remix",
+      "url": "https://open.spotify.com/track/6cNbh4S4L2sq0ki1y5U5lJ"
     },
     {
       "album": {
@@ -21084,7 +21216,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 203786,
       "name": "Telephone Busy - CLUBSOS VOL. 1",
       "url": "https://open.spotify.com/track/1qTdwWHL8lCUqaUfHYNknm"
@@ -21420,6 +21552,28 @@
       "duration_ms": 186818,
       "name": "TESLA",
       "url": "https://open.spotify.com/track/6qJhrI2BMuA8qHcmycD3fL"
+    },
+    {
+      "album": {
+        "name": "Test Us",
+        "url": "https://open.spotify.com/album/3wtHhtb6JvifR0bQSfemot"
+      },
+      "artists": [
+        {
+          "name": "Silva Bumpa",
+          "url": "https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf"
+        },
+        {
+          "name": "Kepler.",
+          "url": "https://open.spotify.com/artist/4yGWhPE8bcrYShFXg6iCxV"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177500,
+      "name": "Test Us",
+      "url": "https://open.spotify.com/track/6evT7rbqpZvhT9mCOdEfl7"
     },
     {
       "album": {
@@ -22038,7 +22192,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 165451,
       "name": "tie me d^wn",
       "url": "https://open.spotify.com/track/5H2sF8TtiDMYKQyWz7uu4l"
@@ -23232,6 +23386,28 @@
       "duration_ms": 119314,
       "name": "Way Back",
       "url": "https://open.spotify.com/track/2mobDDzkskezluhIzhM7Sg"
+    },
+    {
+      "album": {
+        "name": "Way To Go (Reimagined)",
+        "url": "https://open.spotify.com/album/5aEqEd8mEFxrnmjJp69uG1"
+      },
+      "artists": [
+        {
+          "name": "Empire Of The Sun",
+          "url": "https://open.spotify.com/artist/67hb7towEyKvt5Z8Bx306c"
+        },
+        {
+          "name": "Alan Walker",
+          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227181,
+      "name": "Way To Go - Alan Walker Remix",
+      "url": "https://open.spotify.com/track/3DIZwJZCWSYEM8JjL8miii"
     },
     {
       "album": {

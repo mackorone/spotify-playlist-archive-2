@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u0397 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae \u03c1\u03b1\u03c0 \u03c3\u03ba\u03b7\u03bd\u03ae \u03c3\u03c4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03ac \u03c4\u03b7\u03c2. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Dani Gambino",
+  "description": "\u0397 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae \u03c1\u03b1\u03c0 \u03c3\u03ba\u03b7\u03bd\u03ae \u03c3\u03c4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03ac \u03c4\u03b7\u03c2. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Ivan Greko",
   "name": "Hot Greek Rap",
   "tracks": [
     {
@@ -2383,6 +2383,24 @@
     },
     {
       "album": {
+        "name": "Babygirl",
+        "url": "https://open.spotify.com/album/3URKXUv18WfIVZIIPLPnut"
+      },
+      "artists": [
+        {
+          "name": "Thug Slime",
+          "url": "https://open.spotify.com/artist/2CeSpJpSDU42CUgPdGfyo0"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175833,
+      "name": "Babygirl",
+      "url": "https://open.spotify.com/track/0Q8ZvN0AXtpYarDhs2XBS8"
+    },
+    {
+      "album": {
         "name": "COUP DE GRACE",
         "url": "https://open.spotify.com/album/6HA9Yo62lAQv2r52IbFzGX"
       },
@@ -4566,7 +4584,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 199384,
       "name": "Dagestan",
       "url": "https://open.spotify.com/track/52gG1ahhflE2zjxc5R8yCa"
@@ -5333,6 +5351,32 @@
     },
     {
       "album": {
+        "name": "IKONIK DELUXE",
+        "url": "https://open.spotify.com/album/3uz3BpqikHHkC08UrgMgBM"
+      },
+      "artists": [
+        {
+          "name": "Lil Koni",
+          "url": "https://open.spotify.com/artist/4md2OwykkDpAVx2keVXBBV"
+        },
+        {
+          "name": "Echo",
+          "url": "https://open.spotify.com/artist/0JfrxGQOdnHYZWBAtzPezD"
+        },
+        {
+          "name": "Yama",
+          "url": "https://open.spotify.com/artist/5PmSkZlPqZxUzN0pdSnL5J"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132857,
+      "name": "Do The Dance",
+      "url": "https://open.spotify.com/track/44bdfnAH054AdyKkiR6dmX"
+    },
+    {
+      "album": {
         "name": "Homesick",
         "url": "https://open.spotify.com/album/4WosJwHEcsbDlTj7a2fk5R"
       },
@@ -5862,7 +5906,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 140542,
       "name": "ELA KOUNISOU",
       "url": "https://open.spotify.com/track/5aXTRqcrIJSWTSG3otdTGL"
@@ -6281,6 +6325,24 @@
     },
     {
       "album": {
+        "name": "GANGSTA DISEASE",
+        "url": "https://open.spotify.com/album/4cpZqrJjFSGFDOO645siZZ"
+      },
+      "artists": [
+        {
+          "name": "Ivan Greko",
+          "url": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207407,
+      "name": "EUROBANK",
+      "url": "https://open.spotify.com/track/1mA56xPrh1JqMFDYb1K2Ja"
+    },
+    {
+      "album": {
         "name": "Euroblock",
         "url": "https://open.spotify.com/album/0e2OoFR49ooxJ6l63PN7D6"
       },
@@ -6492,7 +6554,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 172500,
       "name": "FAVORI",
       "url": "https://open.spotify.com/track/3aLkrvFvyXgzL3qkNGDwvA"
@@ -6763,6 +6825,28 @@
     },
     {
       "album": {
+        "name": "FINALE",
+        "url": "https://open.spotify.com/album/3hFFduXaIqwVj0GJlNcmEi"
+      },
+      "artists": [
+        {
+          "name": "RACK",
+          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
+        },
+        {
+          "name": "MENJU",
+          "url": "https://open.spotify.com/artist/0LEXmZvtgBqS9MZgqpLU6f"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147754,
+      "name": "FINALE",
+      "url": "https://open.spotify.com/track/2VmmISbeNDuqVYBk7eApTO"
+    },
+    {
+      "album": {
         "name": "Firma",
         "url": "https://open.spotify.com/album/6I6pNnepxmXZwQy72BnYnt"
       },
@@ -6830,6 +6914,32 @@
       "duration_ms": 130285,
       "name": "FMB",
       "url": "https://open.spotify.com/track/69ElqU5PknHHN5BxXzADaA"
+    },
+    {
+      "album": {
+        "name": "FORTUNA",
+        "url": "https://open.spotify.com/album/2gnNoOvFM5d0VswoNtVjBv"
+      },
+      "artists": [
+        {
+          "name": "RACK",
+          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
+        },
+        {
+          "name": "MENJU",
+          "url": "https://open.spotify.com/artist/0LEXmZvtgBqS9MZgqpLU6f"
+        },
+        {
+          "name": "Oge",
+          "url": "https://open.spotify.com/artist/5NFeyNwaFGFHFycOg6zvs9"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158714,
+      "name": "FORTUNA",
+      "url": "https://open.spotify.com/track/4peOZFAZWUqPYngUA3rk4S"
     },
     {
       "album": {
@@ -11434,7 +11544,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 126000,
       "name": "MARANZA",
       "url": "https://open.spotify.com/track/2D1n0e1f3Ihoxi38UliLnw"
@@ -11768,6 +11878,24 @@
       "duration_ms": 182564,
       "name": "ME PARAKALAS",
       "url": "https://open.spotify.com/track/7jeuaWHvbog84yqahyAObX"
+    },
+    {
+      "album": {
+        "name": "O ENAS",
+        "url": "https://open.spotify.com/album/6ix1kEPFykT7m5HiK8TheL"
+      },
+      "artists": [
+        {
+          "name": "Yolte",
+          "url": "https://open.spotify.com/artist/41Pv6UAIHbAoaWNKRTdENm"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139654,
+      "name": "ME THELEIS",
+      "url": "https://open.spotify.com/track/4ix53i2aa11Oh5rbHuKjBq"
     },
     {
       "album": {
@@ -18166,7 +18294,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 160373,
       "name": "Summertime Sadness",
       "url": "https://open.spotify.com/track/7uYg8TyEDnxh0LhLjhVt52"
@@ -19909,6 +20037,28 @@
     },
     {
       "album": {
+        "name": "Eighteen Plus",
+        "url": "https://open.spotify.com/album/4rkmQQtncb25hLHl22EgBV"
+      },
+      "artists": [
+        {
+          "name": "RICTA",
+          "url": "https://open.spotify.com/artist/4YiKEuOS5GwMujJMkIPGFN"
+        },
+        {
+          "name": "SHELBY",
+          "url": "https://open.spotify.com/artist/1OjxrcmVObCGmw0xz3u9Nf"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221217,
+      "name": "VERYDALA",
+      "url": "https://open.spotify.com/track/4AQY86tCjIwcD6drKMOw4M"
+    },
+    {
+      "album": {
         "name": "VGAINO RIXNO",
         "url": "https://open.spotify.com/album/22BmVOKqRtGWC7jOpF2wKs"
       },
@@ -20290,7 +20440,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 129233,
       "name": "WINNIE",
       "url": "https://open.spotify.com/track/2L2CLPZLYoaZQKYIcqgf2C"

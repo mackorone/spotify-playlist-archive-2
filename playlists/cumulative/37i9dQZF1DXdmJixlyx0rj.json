@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-04-06",
-  "description": "New & best K-Electronic music is here. (Cover: Effie, Eurohead)",
+  "description": "New & best K-Electronic music is here. (Cover: YOUNA)",
   "name": "Electronii[K]",
   "tracks": [
     {
@@ -3257,6 +3257,24 @@
     },
     {
       "album": {
+        "name": "idontevenloveyou",
+        "url": "https://open.spotify.com/album/3BYD2cC7QWmb0YcxtXTP3N"
+      },
+      "artists": [
+        {
+          "name": "YOUNA",
+          "url": "https://open.spotify.com/artist/4Y7OfWwgt2hCgZfyPMFUzC"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215935,
+      "name": "idontevenloveyou",
+      "url": "https://open.spotify.com/track/2JM2bTQsT1ZXkniRrOt3cM"
+    },
+    {
+      "album": {
         "name": "If I Go Back",
         "url": "https://open.spotify.com/album/6fpHnYUVPY2xgrjuQIL5Wr"
       },
@@ -3268,7 +3286,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 257464,
       "name": "If I Go Back",
       "url": "https://open.spotify.com/track/3jqa76x2R4K1KcWBoHGv29"

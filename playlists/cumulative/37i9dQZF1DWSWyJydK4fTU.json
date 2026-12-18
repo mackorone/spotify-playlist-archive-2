@@ -3915,6 +3915,24 @@
     },
     {
       "album": {
+        "name": "juliette",
+        "url": "https://open.spotify.com/album/4Zar7XNZpeXnTaOyXaFM01"
+      },
+      "artists": [
+        {
+          "name": "Hailey Picardi",
+          "url": "https://open.spotify.com/artist/1DmaV9kf0Na68JAi0NylBI"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148028,
+      "name": "juliette",
+      "url": "https://open.spotify.com/track/0ppTIIhXF4ey9TenCgTo5O"
+    },
+    {
+      "album": {
         "name": "June",
         "url": "https://open.spotify.com/album/1ZJ25L8SzfSSBrQzMrX0vL"
       },
@@ -4110,7 +4128,7 @@
       ],
       "date_added": "2025-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 141453,
       "name": "leicht",
       "url": "https://open.spotify.com/track/11reqIzoHjabDRgj1oMXTB"

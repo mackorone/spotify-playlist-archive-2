@@ -1283,6 +1283,28 @@
     },
     {
       "album": {
+        "name": "Hanju",
+        "url": "https://open.spotify.com/album/5Urmdqxm8fshFFKLUccJ18"
+      },
+      "artists": [
+        {
+          "name": "HAVI",
+          "url": "https://open.spotify.com/artist/3P8ZD2X9kQJfeVcjr3GLP4"
+        },
+        {
+          "name": "Samar Jafri",
+          "url": "https://open.spotify.com/artist/4UjFSd24FZluVytp1sk7qq"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179469,
+      "name": "Hanju",
+      "url": "https://open.spotify.com/track/6NJgL4YaunYD4A5Y71saIG"
+    },
+    {
+      "album": {
         "name": "Heer",
         "url": "https://open.spotify.com/album/3YiqeB6tWyEr8vHveTita7"
       },
@@ -1540,6 +1562,28 @@
       "duration_ms": 190386,
       "name": "JADU",
       "url": "https://open.spotify.com/track/5BFDwitXIlpGKPcLCZVcpA"
+    },
+    {
+      "album": {
+        "name": "JEENA NAHI",
+        "url": "https://open.spotify.com/album/4PboakZYyJgcm3kke1dds7"
+      },
+      "artists": [
+        {
+          "name": "Maanu",
+          "url": "https://open.spotify.com/artist/3scNK8e4mqnP6Rb8a3lwZY"
+        },
+        {
+          "name": "Taha G",
+          "url": "https://open.spotify.com/artist/4sqyi6AnMdNtF5H0UD1Nv5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191067,
+      "name": "JEENA NAHI",
+      "url": "https://open.spotify.com/track/2MBjZ5KrVR9amvuMUrLVJi"
     },
     {
       "album": {
@@ -2794,7 +2838,7 @@
       ],
       "date_added": "2025-07-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 174000,
       "name": "Out Of Your Mind",
       "url": "https://open.spotify.com/track/3158tIsGVTvferWVA1O6iE"
@@ -3964,7 +4008,7 @@
       ],
       "date_added": "2023-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 256969,
       "name": "Wife You",
       "url": "https://open.spotify.com/track/5A7uVk7orEzrR9NA8ppFus"

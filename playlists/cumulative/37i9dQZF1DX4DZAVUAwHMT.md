@@ -2,9 +2,9 @@
 
 ### [The Rock List](https://open.spotify.com/playlist/37i9dQZF1DX4DZAVUAwHMT)
 
-> The UK's biggest rock playlist\. Cover: loveshy
+> The UK's biggest rock playlist\. Cover: Carrie Okay
 
-1,651 songs - 3 day 21 hr 27 min
+1,655 songs - 3 day 21 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -94,6 +94,7 @@
 | [ALL WE HAVE IS US](https://open.spotify.com/track/6KZujDsgkXLe0qfdCZMtrQ) | [Crawlers](https://open.spotify.com/artist/2xtmoxSauQs0TQFUoHmbfy) | [TURN OFF THE TV](https://open.spotify.com/album/7tUiEjuHXAgVB7R0yzd9hD) | 3:56 | 2026-08-13 | 2026-09-18 |
 | [All Your Friends](https://open.spotify.com/track/20tHqQkAVG1e3ambaAtEFd) | [Mayday Parade](https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy) | [All Your Friends](https://open.spotify.com/album/0ADqAf6vTOAROsRt56nn5a) | 2:33 | 2026-11-27 | 2026-12-03 |
 | [All Yours](https://open.spotify.com/track/2ep1Ni8QYPcZZ3ggr1vGoc) | [Balancing Act](https://open.spotify.com/artist/6ZHfuZhV3q15jxpOY8S1m6) | [Who've You Come As?, Pt\. 2](https://open.spotify.com/album/3AVhzOJ1jUZB5uSB4reg6i) | 3:20 | 2026-03-27 | 2026-06-19 |
+| [Allergic To Myself](https://open.spotify.com/track/2ODwgq8eRwYbmzHHCoZgZo) | [Palaye Royale](https://open.spotify.com/artist/0hAd6zwEgt9ILuMDY1prcI) | [Allergic To Myself](https://open.spotify.com/album/1sBbQlR531VeQ926QszLnG) | 2:43 | 2026-12-18 |  |
 | [Alone](https://open.spotify.com/track/7zHhP0CHO4cONkImJ0Oau6) | [The Cure](https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s) | [Alone](https://open.spotify.com/album/5Fe0AaIdua2BPx5cTXMM4M) | 6:48 | 2024-09-26 | 2024-10-11 |
 | [Already Over](https://open.spotify.com/track/4Akq61SpQYUE8IuE7hHNH8) | [Mike Shinoda](https://open.spotify.com/artist/6xBZgSMsnKVmaAxzWEwMSD) | [Already Over](https://open.spotify.com/album/3c2fbU1EH35iSMWlTRqLih) | 2:40 | 2023-10-06 | 2023-12-15 |
 | [alright \(feat\. The Kid LAROI\)](https://open.spotify.com/track/1uQ5oCjZvQsMZaBFAdkSuF) | [EKKSTACY](https://open.spotify.com/artist/0ynzbXwyCzxicMKHBoOkSH), [The Kid LAROI](https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J) | [EKKSTACY](https://open.spotify.com/album/5kBHoINYa2WwRaOK3vA7LC) | 2:09 | 2024-01-19 | 2024-02-23 |
@@ -128,7 +129,7 @@
 | [ASSIGNMENT](https://open.spotify.com/track/039v69B31n5qbJ0mkCCqZM) | [Power Snatch](https://open.spotify.com/artist/3NEo0bJDvJ9xpRWwBRvLZ6) | [ASSIGNMENT](https://open.spotify.com/album/0HpGVaTMQvOwJk9mjPaQ4c) | 2:23 | 2026-02-06 | 2026-04-24 |
 | [At My Funeral](https://open.spotify.com/track/6nAxsEyZ0vqBD20pxekiM6) | [Spiritual Cramp](https://open.spotify.com/artist/6cpzd2aRLmkE06P4lFFMlj) | [At My Funeral](https://open.spotify.com/album/6a2HlswbGa0B04bHH8plK0) | 2:32 | 2025-07-17 | 2025-09-12 |
 | [Atomic City](https://open.spotify.com/track/0Zp4PR3jLHfxcXdBdRLh7M) | [U2](https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ) | [Atomic City](https://open.spotify.com/album/5ghPJVqhDvidfznC4O7tW3) | 3:30 | 2023-09-29 | 2023-11-24 |
-| [Attitude](https://open.spotify.com/track/3CFth9g2SUk7IpLYIazXTz) | [Villanelle](https://open.spotify.com/artist/3J9QwmRJDdn9Oq1fB6mfcF) | [Attitude](https://open.spotify.com/album/7g4PN2FFQHUcUmoNhLG3Z4) | 2:44 | 2026-11-20 |  |
+| [Attitude](https://open.spotify.com/track/3CFth9g2SUk7IpLYIazXTz) | [Villanelle](https://open.spotify.com/artist/3J9QwmRJDdn9Oq1fB6mfcF) | [Attitude](https://open.spotify.com/album/7g4PN2FFQHUcUmoNhLG3Z4) | 2:44 | 2026-11-20 | 2026-12-18 |
 | [ATTN.](https://open.spotify.com/track/7lIeZcWnUovgdPUoZfhEdh) | [Beartooth](https://open.spotify.com/artist/6vwjIs0tbIiseJMR3pqwiL) | [The Surface \(Deluxe Edition\)](https://open.spotify.com/album/6bY1m6dKRJhO3AHSGSMbAM) | 3:23 | 2024-09-20 | 2025-01-17 |
 | [Aunque duela](https://open.spotify.com/track/5KNncw0fdPmtQm8BaM13xB) | [shego](https://open.spotify.com/artist/1DiDa1DfTjldKJQeonyP33) | [Aunque duela](https://open.spotify.com/album/2FP6O9rK0nfVaHUBl7OLRl) | 3:06 | 2024-11-22 | 2025-03-07 |
 | [Authority Problem](https://open.spotify.com/track/2XuL4t7E924ECEFi62cxau) | [Pinkshift](https://open.spotify.com/artist/3bfSaJqEYosPcdoCN06G3P) | [Authority Problem](https://open.spotify.com/album/5ieOe9EmdqhocZtZDiED4d) | 2:21 | 2025-10-09 | 2025-11-08 |
@@ -391,6 +392,7 @@
 | [Do What's Right \(Happy\)](https://open.spotify.com/track/0uRZ0XwepbMqdPXohjdYj4) | [Show Me the Body](https://open.spotify.com/artist/5jh7sgXW2njALiIh0aPXjB) | [Alone Together](https://open.spotify.com/album/2itfvUrApVCygurzgNzXJg) | 3:11 | 2026-07-10 | 2026-10-02 |
 | [Do You Remember?](https://open.spotify.com/track/6cfzPo3FiRjAVx6n4OVOHS) | [AS IT IS](https://open.spotify.com/artist/3IXtskFMls8KXRipcIJT9y) | [Do You Remember?](https://open.spotify.com/album/4dw74gFXRLubjjaOOohMgK) | 3:33 | 2026-05-07 | 2026-07-14 |
 | [DOG](https://open.spotify.com/track/68kryXwh6KZSyjjmQfbelN) | [Grandmas House](https://open.spotify.com/artist/6BFppN7DZ1DR7zFyNTj7Nv) | [DOG](https://open.spotify.com/album/0M2PbuPHtWmCE99gy5BUwD) | 3:34 | 2026-04-09 | 2026-06-26 |
+| [Dogfight](https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl) | [Carrie Okay](https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT), [salem ilese](https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT), [Alna](https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f), [LØLØ](https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0) | [Dogfight](https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej) | 2:29 | 2026-12-18 |  |
 | [Dollar Bill](https://open.spotify.com/track/2sLeS5vOP2tl2TbF37FaLD) | [Jack White](https://open.spotify.com/artist/4FZ3j1oH43e7cukCALsCwf) | [Dollar Bill](https://open.spotify.com/album/6TvyUhhJLXq6ye3Gkc5TNi) | 2:42 | 2026-06-11 | 2026-07-17 |
 | [Don't Fight](https://open.spotify.com/track/77uOIGBiWfd5dr88Y6QcIn) | [Pinkshift](https://open.spotify.com/artist/3bfSaJqEYosPcdoCN06G3P) | [Reflection / Don't Fight](https://open.spotify.com/album/6dP4GsPzcJW0LaNnHp2An1) | 2:42 | 2025-09-11 | 2025-10-10 |
 | [Don't Quit It](https://open.spotify.com/track/36GbhhClyQWVzlcdON7KlQ) | [Twin Atlantic](https://open.spotify.com/artist/4A9xtvezlouTD7H0kyUje9) | [Don't Quit It](https://open.spotify.com/album/44Pic6IYn7RxHwugvse3OQ) | 3:28 | 2026-05-28 | 2026-07-24 |
@@ -407,6 +409,7 @@
 | [Dress](https://open.spotify.com/track/2ptbBxMTCbFBefVMXwrdSC) | [Charlotte Sands](https://open.spotify.com/artist/2cAXhrWAztXGwk6r15ibW2) | [Love and Other Lies](https://open.spotify.com/album/5l7whBWhClQiC0pFLpPcRi) | 2:23 | 2023-03-08 | 2023-03-09 |
 | [Drones](https://open.spotify.com/track/5QNWATWEQiM9S7rsFUu0Ns) | [grandson](https://open.spotify.com/artist/4ZgQDCtRqZlhLswVS6MHN4) | [Drones](https://open.spotify.com/album/2ZfElZEiFCJhbXZa1iVEGb) | 2:30 | 2023-03-24 | 2023-06-09 |
 | [Drop Me Out](https://open.spotify.com/track/64C9Mimhyd333spyj1P8c0) | [High Vis](https://open.spotify.com/artist/4Gmrt82h2vjGjnp67SG5Nw) | [Drop Me Out](https://open.spotify.com/album/1WqBdPB6qkcWD8HbNWdMTo) | 3:57 | 2024-09-20 | 2024-11-15 |
+| [Drugs](https://open.spotify.com/track/3JwiE62qxMRZo5nov3bRke) | [the burbank police department](https://open.spotify.com/artist/7IwFDbhYJr7vUAGg14ApdU) | [The American Clock](https://open.spotify.com/album/4xFSOMAYt6jvtpPWR6NDJL) | 4:58 | 2026-12-18 |  |
 | [Drum Show](https://open.spotify.com/track/4rPl7ezxtoqshKnI1kk3dX) | [Twenty One Pilots](https://open.spotify.com/artist/3YQKmKGau1PzlVlkL1iodx) | [Drum Show](https://open.spotify.com/album/2ua0DTF9uqI0AugOvNrumo) | 3:23 | 2025-08-21 | 2025-09-12 |
 | [Drummer](https://open.spotify.com/track/2vYAKa9MpnFSpEPyPSfaNh) | [Storm Orchestra](https://open.spotify.com/artist/5Zl04O5XJOu7kGrAosCPfR) | [Drummer](https://open.spotify.com/album/1zPtKycZi8zpHwurCQoDxp) | 3:32 | 2024-09-05 | 2024-12-13 |
 | [Dying In Reverse](https://open.spotify.com/track/4iej0znQnZAym0PgU7PICD) | [Cage The Elephant](https://open.spotify.com/artist/26T3LtbuGT1Fu9m0eRq5X3) | [Dying In Reverse](https://open.spotify.com/album/3QPekCydM2vbzf47Fuzbfx) | 3:54 | 2026-09-11 | 2026-11-17 |
@@ -442,7 +445,7 @@
 | [Even If It Kills Me](https://open.spotify.com/track/06dBzUBULISVMFBeNKbbRA) | [Papa Roach](https://open.spotify.com/artist/4RddZ3iHvSpGV4dvATac9X) | [Even If It Kills Me](https://open.spotify.com/album/5xkM5c1gLbEp8UgIx4WV0x) | 3:32 | 2025-01-24 | 2025-04-28 |
 | [Evergreen](https://open.spotify.com/track/3fLX6yRLD2IkWQUxDJEQ0S) | [Young the Giant](https://open.spotify.com/artist/4j56EQDQu5XnL7R3E9iFJT) | [Victory Garden](https://open.spotify.com/album/70ch2R18v3Zho0SlcN4CAN) | 3:41 | 2026-04-30 | 2026-05-22 |
 | [Every Day of Every Year](https://open.spotify.com/track/3I5vikOEk8loIkj0gspCfk) | [Crows](https://open.spotify.com/artist/5LFuHlM7fW3xnIyBsDrGfn) | [Reason Enough](https://open.spotify.com/album/6Vi8CuvS7CHWxrqdmXkMmk) | 2:57 | 2024-09-26 | 2025-01-17 |
-| [Every Part Of Me](https://open.spotify.com/track/4tF9X4u2vkjXE4Hx5EQwDi) | [THE HARA](https://open.spotify.com/artist/2MizZlEPFQHeR3MndOyYoQ) | [Every Part Of Me](https://open.spotify.com/album/38YPQtVWqxozySQ0lIN0ll) | 3:53 | 2026-11-27 |  |
+| [Every Part Of Me](https://open.spotify.com/track/4tF9X4u2vkjXE4Hx5EQwDi) | [THE HARA](https://open.spotify.com/artist/2MizZlEPFQHeR3MndOyYoQ) | [Every Part Of Me](https://open.spotify.com/album/38YPQtVWqxozySQ0lIN0ll) | 3:53 | 2026-11-27 | 2026-12-18 |
 | [everybody hates me](https://open.spotify.com/track/4vSgdsddL3qTemKDkscyjd) | [GAYLE](https://open.spotify.com/artist/2VSHKHBTiXWplO8lxcnUC9) | [everybody hates me](https://open.spotify.com/album/4IkWZIcTHndXokjUNG3B6q) | 2:00 | 2023-03-10 | 2024-03-09 |
 | [Everybody Scream](https://open.spotify.com/track/5I7zhiRLOa8VqBwyuVtfJW) | [Florence + The Machine](https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG) | [Everybody Scream](https://open.spotify.com/album/5u1NqZCwMNykkWMrCaR4bu) | 4:04 | 2025-08-21 | 2025-09-26 |
 | [Everyday](https://open.spotify.com/track/49kxit58Qqk55p9gq0WBt7) | [Mouth Culture](https://open.spotify.com/artist/4Fc4GqcYwYnTePiW3nggrd) | [Everyday](https://open.spotify.com/album/5KEUzJG5MKoO9jUutCiB2s) | 4:19 | 2024-09-12 | 2024-12-20 |
@@ -954,7 +957,7 @@
 | [Mourning](https://open.spotify.com/track/5zwngdtBYzTqYJT9gXxAdF) | [Spiritbox](https://open.spotify.com/artist/4MzJMcHQBl9SIYSjwWn8QW) | [Mourning](https://open.spotify.com/album/1zdTP19mzuyL0N8GdBuU6o) | 4:16 | 2026-09-11 | 2026-11-27 |
 | [Mr Charm](https://open.spotify.com/track/7FNkY47xx3oKTjr5tk5m8k) | [The Rolling Stones](https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe) | [Foreign Tongues](https://open.spotify.com/album/6jfU2DEetUUo8nmxrzwkhc) | 4:34 | 2026-07-10 | 2026-09-18 |
 | [mr\. mole](https://open.spotify.com/track/4cM821CD4u0mHo0mWTWiYQ) | [EKKSTACY](https://open.spotify.com/artist/0ynzbXwyCzxicMKHBoOkSH) | [mr\. mole](https://open.spotify.com/album/2vq7eSrcugqlRKxiiRcwG5) | 2:12 | 2024-09-26 | 2024-11-15 |
-| [Much Love](https://open.spotify.com/track/4NQt1ZiyEhZtVV2MWXi7BL) | [Editors](https://open.spotify.com/artist/6e9wIFWhBPHLE9bXK8gtBI) | [Surface, Echo & Sound](https://open.spotify.com/album/1kFTis4C1qmlRNK9jph1qC) | 4:18 | 2026-10-30 |  |
+| [Much Love](https://open.spotify.com/track/4NQt1ZiyEhZtVV2MWXi7BL) | [Editors](https://open.spotify.com/artist/6e9wIFWhBPHLE9bXK8gtBI) | [Surface, Echo & Sound](https://open.spotify.com/album/1kFTis4C1qmlRNK9jph1qC) | 4:18 | 2026-10-30 | 2026-12-18 |
 | [Mustang](https://open.spotify.com/track/5y1kheWw8d3DHl8bv5aEE8) | [Kings of Leon](https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx) | [Mustang](https://open.spotify.com/album/00aKd415VlHgSv5uzQotNW) | 3:14 | 2024-02-23 | 2024-04-26 |
 | [My Baby's Place](https://open.spotify.com/track/5noMqCfgrkV3zOcCvpC6We) | [DMA'S](https://open.spotify.com/artist/1iUTUix5kea176M0uJTsh4) | [My Baby's Place](https://open.spotify.com/album/2SStqgA0tGcHofhYKgvyig) | 3:55 | 2026-03-20 | 2026-05-01 |
 | [My Condition](https://open.spotify.com/track/3dwG0z9bOORf9W1NWj2eFQ) | [Dead Poet Society](https://open.spotify.com/artist/31M8EXHYtEqOqVb1X7JRVe) | [My Condition](https://open.spotify.com/album/6HCfBgib3AXge1a1gDwcLH) | 3:27 | 2024-01-12 | 2024-04-19 |
@@ -1318,6 +1321,7 @@
 | [Specter](https://open.spotify.com/track/5krhWYmWIKJhI96deUujm8) | [Bad Omens](https://open.spotify.com/artist/3Ri4H12KFyu98LMjSoij5V) | [Specter](https://open.spotify.com/album/3fYDQx9Lr6QC9uikAPx6H4) | 4:34 | 2025-08-14 | 2025-09-12 |
 | [Spectral Eyes](https://open.spotify.com/track/2Cm1DpUSghzhyF2CgeX3En) | [Blondie](https://open.spotify.com/artist/4tpUmLEVLCGFr93o8hFFIB) | [High Noon](https://open.spotify.com/album/0i1oRaV8TclThtEcQLpluN) | 4:09 | 2026-10-15 | 2026-11-17 |
 | [Spilt Milk](https://open.spotify.com/track/6pTyPM8SarPdIgzhz8TdCp) | [Kate Nash](https://open.spotify.com/artist/5vBKu1igxFo6g1sHADkIdg) | [Spilt Milk](https://open.spotify.com/album/7D7MAvyT9YAMjs8cKcNgA7) | 4:24 | 2026-09-17 |  |
+| [Spin The Wheel](https://open.spotify.com/track/6AiyfCRA9tgrpARqqhIIpD) | [Meet Me @ The Altar](https://open.spotify.com/artist/4bzfsZhaLW6VWHLh1sqcrK) | [Spin The Wheel](https://open.spotify.com/album/462PKQLDF0IGzP0orGx2d2) | 3:10 | 2026-12-18 |  |
 | [Spiral](https://open.spotify.com/track/1IutoMzbuf3hVtP4KS9W37) | [ThxSoMch](https://open.spotify.com/artist/4MvZhE1iuzttcoyepkpfdF) | [Spiral](https://open.spotify.com/album/1VkpBOu4KIcL8u9tAkocie) | 2:48 | 2023-08-31 | 2023-09-15 |
 | [Spiral Again \- Single Edit](https://open.spotify.com/track/3dAs0a9mfbfqePzC0ChGeS) | [Whirr](https://open.spotify.com/artist/1tnjjbgszXYa8BbyTzwM0w) | [Spiral Again / Forever](https://open.spotify.com/album/3eggvC1TSW1vOB2ZYyo5eG) | 3:56 | 2026-07-10 | 2026-07-31 |
 | [Spiralling Out](https://open.spotify.com/track/48wvfkGuiM5x1S7ZPSOIGd) | [Softcult](https://open.spotify.com/artist/13pYXGtaLO9d06VrXX4Aw0) | [Spiralling Out](https://open.spotify.com/album/6W4WFSvi7g6Sa9VkDIROle) | 3:44 | 2024-03-22 | 2024-04-26 |

@@ -1668,7 +1668,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 190004,
       "name": "Amanece",
       "url": "https://open.spotify.com/track/3fV4G0Ane0m5VEBu75OrOK"
@@ -1848,7 +1848,7 @@
       ],
       "date_added": "2025-10-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 199877,
       "name": "Amor",
       "url": "https://open.spotify.com/track/6r6IPuFvUX72kQGc9b46rk"
@@ -7258,7 +7258,7 @@
       ],
       "date_added": "2025-12-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 245500,
       "name": "El Beneficio De La Duda",
       "url": "https://open.spotify.com/track/5yXt80BNZGbmHFd0NHZHNn"
@@ -8890,7 +8890,7 @@
       ],
       "date_added": "2025-06-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 190560,
       "name": "Es un Secreto",
       "url": "https://open.spotify.com/track/3Btqti3QpzZZr6uz5mlNzz"
@@ -8944,7 +8944,7 @@
       ],
       "date_added": "2022-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 192120,
       "name": "Es un Secreto",
       "url": "https://open.spotify.com/track/3KZCP2StVGdWkOKyRZNWA4"
@@ -9872,7 +9872,7 @@
       ],
       "date_added": "2026-08-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 175910,
       "name": "Gastando Verdes",
       "url": "https://open.spotify.com/track/5n9qm4KvU4dKWVFpCAwSGt"
@@ -13669,6 +13669,24 @@
     },
     {
       "album": {
+        "name": "LNMLDM",
+        "url": "https://open.spotify.com/album/1nEcDPHutEtjsWpvjHuPhR"
+      },
+      "artists": [
+        {
+          "name": "Hades66",
+          "url": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164642,
+      "name": "LNMLDM",
+      "url": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq"
+    },
+    {
+      "album": {
         "name": "Yo No Canto Pero Lo Intentamos",
         "url": "https://open.spotify.com/album/4IBO8BpS6FnMrud4jtMRnL"
       },
@@ -13680,7 +13698,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 197173,
       "name": "Lo Intentamos",
       "url": "https://open.spotify.com/track/2vj3BAmA5hHlqLwofWN0aV"
@@ -14910,7 +14928,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 121267,
       "name": "MA\u00d1A",
       "url": "https://open.spotify.com/track/1Cu21QoqwsiM1l8Z8cvFVA"
@@ -18750,7 +18768,7 @@
       ],
       "date_added": "2024-09-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 242390,
       "name": "Perd\u00f3name",
       "url": "https://open.spotify.com/track/6yLqoieklk9gwabLaUDJ4s"
@@ -20418,7 +20436,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 176992,
       "name": "Que No Quede Huella",
       "url": "https://open.spotify.com/track/4LSE0ilZ5cy5CANuWreLLz"
@@ -22262,7 +22280,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 168266,
       "name": "Sentimental",
       "url": "https://open.spotify.com/track/5ThQdwRtGtOGbWwI8r9ojq"
@@ -24304,7 +24322,7 @@
       ],
       "date_added": "2025-02-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 238240,
       "name": "Todo a Su Tiempo",
       "url": "https://open.spotify.com/track/4JLZyyWuvvse6xKiZqRdau"
@@ -26332,7 +26350,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 231160,
       "name": "Volvere A Amar",
       "url": "https://open.spotify.com/track/5QFuPzUEkWsTszwYyswsbB"

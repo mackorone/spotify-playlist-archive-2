@@ -6,7 +6,7 @@
     "name": "Spinnin\u2019 Records",
     "url": "https://open.spotify.com/user/spinninrecordsofficial"
   },
-  "snapshot_id": "AAASRTXsPkVnpelMJ86uBhnQ6TLn1WAC",
+  "snapshot_id": "AAASRimVRdpLoV2S8EYO05RH38IlFgqP",
   "tracks": [
     {
       "added_at": "2026-12-10 23:25:50",
@@ -43,6 +43,26 @@
       "duration_ms": 189230,
       "name": "Freaky",
       "url": "https://open.spotify.com/track/4UsAKoXtZA0T5UkzdhYI1k"
+    },
+    {
+      "added_at": "2026-12-17 23:00:29",
+      "album": {
+        "name": "Coming Home (VIP Mix)",
+        "url": "https://open.spotify.com/album/09K9NE9Cp0WBpEcixFXDAt"
+      },
+      "artists": [
+        {
+          "name": "KSHMR",
+          "url": "https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe"
+        },
+        {
+          "name": "RYOS",
+          "url": "https://open.spotify.com/artist/7us9kFadl2fztbHSvlNk6M"
+        }
+      ],
+      "duration_ms": 150000,
+      "name": "Coming Home - VIP Mix",
+      "url": "https://open.spotify.com/track/2rW2IGgbxwdxR9AxmYZdT5"
     },
     {
       "added_at": "2026-11-26 23:01:03",

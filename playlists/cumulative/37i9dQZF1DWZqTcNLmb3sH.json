@@ -8833,6 +8833,36 @@
     },
     {
       "album": {
+        "name": "Chanda Nee (From \"Samudra Manthana\")",
+        "url": "https://open.spotify.com/album/2wtm8Wzeij9n1Yrt7QCVUv"
+      },
+      "artists": [
+        {
+          "name": "Nishanth Madhugiri",
+          "url": "https://open.spotify.com/artist/0ieoLKB903WchqG1yOpqVb"
+        },
+        {
+          "name": "Trilok Trivikrama",
+          "url": "https://open.spotify.com/artist/6MTe5fJI1DmWQXzfh9KHhw"
+        },
+        {
+          "name": "Manoj Chandrakanth",
+          "url": "https://open.spotify.com/artist/6gFsY0t3KNzjlNeGk4nbaJ"
+        },
+        {
+          "name": "Siddhartha Belmannu",
+          "url": "https://open.spotify.com/artist/0M0qOys6eONaDvSRKNwKWc"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199800,
+      "name": "Chanda Nee (From \"Samudra Manthana\")",
+      "url": "https://open.spotify.com/track/158rzrSnTZMjDwvGHDS8IP"
+    },
+    {
+      "album": {
         "name": "Champion",
         "url": "https://open.spotify.com/album/1DriOdUZmhi4w9Eg8CeIOq"
       },
@@ -26032,7 +26062,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 151500,
       "name": "Kottana Jaratari Seere (From \"Hulibeera\")",
       "url": "https://open.spotify.com/track/5VMHayQfxKBgDOIRXpDvn7"
@@ -36302,6 +36332,36 @@
       "duration_ms": 181894,
       "name": "Neene Dhoretha Mele (From \"Love Birds\")",
       "url": "https://open.spotify.com/track/1icYJZFEymIhFiVRkQiirP"
+    },
+    {
+      "album": {
+        "name": "Neene Modalu (From \"Partner\")",
+        "url": "https://open.spotify.com/album/6WxRMoGWXm57fgzYB3ZGxD"
+      },
+      "artists": [
+        {
+          "name": "Nakul Abhyankar",
+          "url": "https://open.spotify.com/artist/45dUPHFa2AoC4lqFTcPmiD"
+        },
+        {
+          "name": "Pramod Maravanthe",
+          "url": "https://open.spotify.com/artist/2Rb3KxyRqgU3Wa8hGQaIIr"
+        },
+        {
+          "name": "Sonu Nigam",
+          "url": "https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2"
+        },
+        {
+          "name": "Prithwi Bhat",
+          "url": "https://open.spotify.com/artist/3oHfvwbDQywYV2Kh2Cvr21"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237229,
+      "name": "Neene Modalu (From \"Partner\")",
+      "url": "https://open.spotify.com/track/6n4vUp7dLp14cyR8h5cJDx"
     },
     {
       "album": {
@@ -46968,7 +47028,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 181714,
       "name": "Shivanna Anthem (From \"Bail\")",
       "url": "https://open.spotify.com/track/2WEGZF77EAl5UaifButQXh"

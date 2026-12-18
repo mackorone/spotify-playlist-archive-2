@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 5675,
+  "num_followers": 5674,
   "original_name": "This Is Ola Gjeilo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAABGiBky0Hxb2PSZxtod0tYL",
+  "snapshot_id": "ayHUgAAAAAC15hYpmQqzu0qZxWEzWlOd",
   "tracks": [
     {
       "added_at": null,
@@ -415,22 +415,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "ordinary moments",
-        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 134080,
-      "name": "the eternal sky",
-      "url": "https://open.spotify.com/track/19jckEwX7daDz1LfBSGWhw"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Spheres (Ambient Mix)",
         "url": "https://open.spotify.com/album/1IzQgElbT1QJRjMI8KrMrV"
       },
@@ -451,6 +435,22 @@
       "duration_ms": 198400,
       "name": "The Spheres - Ambient Mix",
       "url": "https://open.spotify.com/track/7hvW3ZVzAP47Lb1doqYRtD"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "ordinary moments",
+        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 134080,
+      "name": "the eternal sky",
+      "url": "https://open.spotify.com/track/19jckEwX7daDz1LfBSGWhw"
     },
     {
       "added_at": null,
@@ -511,22 +511,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "DAWN",
-        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 154040,
-      "name": "Sun Prelude",
-      "url": "https://open.spotify.com/track/5VJix7aMu82yXUNNXIu6Ov"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Stone Rose",
         "url": "https://open.spotify.com/album/4kqRhDdYurE1FlcTvgHl0j"
       },
@@ -543,6 +527,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "DAWN",
+        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 154040,
+      "name": "Sun Prelude",
+      "url": "https://open.spotify.com/track/5VJix7aMu82yXUNNXIu6Ov"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Ola Gjeilo",
         "url": "https://open.spotify.com/album/4IOXEu8EgItKI8J9JDaEr4"
       },
@@ -550,10 +550,6 @@
         {
           "name": "Ola Gjeilo",
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "Tenebrae",
-          "url": "https://open.spotify.com/artist/0vUnn6Eje2O5yxEj35touD"
         },
         {
           "name": "Thomas Gould",
@@ -572,9 +568,9 @@
           "url": "https://open.spotify.com/artist/0IivBy8bFH9oN4N5wWmGz7"
         }
       ],
-      "duration_ms": 215773,
-      "name": "Tundra",
-      "url": "https://open.spotify.com/track/6nHCkJV0B7JxF2KquO0vSd"
+      "duration_ms": 113746,
+      "name": "Reflections",
+      "url": "https://open.spotify.com/track/1I8lmInbu9IhrySAwVpdJu"
     },
     {
       "added_at": null,
@@ -603,22 +599,6 @@
       "duration_ms": 354880,
       "name": "Evening Prayer",
       "url": "https://open.spotify.com/track/2d0ris3JbOVszQuAJuGzb0"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "ordinary moments",
-        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 151440,
-      "name": "red letter days",
-      "url": "https://open.spotify.com/track/1bDUyv2JZTe9mgLfLEZ9nL"
     },
     {
       "added_at": null,
@@ -659,6 +639,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "ordinary moments",
+        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 151440,
+      "name": "red letter days",
+      "url": "https://open.spotify.com/track/1bDUyv2JZTe9mgLfLEZ9nL"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Ola Gjeilo",
         "url": "https://open.spotify.com/album/4IOXEu8EgItKI8J9JDaEr4"
       },
@@ -666,6 +662,10 @@
         {
           "name": "Ola Gjeilo",
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "Tenebrae",
+          "url": "https://open.spotify.com/artist/0vUnn6Eje2O5yxEj35touD"
         },
         {
           "name": "Thomas Gould",
@@ -684,9 +684,9 @@
           "url": "https://open.spotify.com/artist/0IivBy8bFH9oN4N5wWmGz7"
         }
       ],
-      "duration_ms": 113746,
-      "name": "Reflections",
-      "url": "https://open.spotify.com/track/1I8lmInbu9IhrySAwVpdJu"
+      "duration_ms": 215773,
+      "name": "Tundra",
+      "url": "https://open.spotify.com/track/6nHCkJV0B7JxF2KquO0vSd"
     },
     {
       "added_at": null,
@@ -847,18 +847,30 @@
     {
       "added_at": null,
       "album": {
-        "name": "DAWN",
-        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
+        "name": "Dreamweaver",
+        "url": "https://open.spotify.com/album/0Rl8k1ma1GgJEQHZIskHGX"
       },
       "artists": [
         {
           "name": "Ola Gjeilo",
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "The Choir of Royal Holloway",
+          "url": "https://open.spotify.com/artist/1vasMRKeTuE5wtYduxAETj"
+        },
+        {
+          "name": "Royal Philharmonic Orchestra",
+          "url": "https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1"
+        },
+        {
+          "name": "Rupert Gough",
+          "url": "https://open.spotify.com/artist/5hzVruo6hza65D4Xz1iJsG"
         }
       ],
-      "duration_ms": 135106,
-      "name": "Orange Sound",
-      "url": "https://open.spotify.com/track/34R6h5YK15c0VS2eJaq6NC"
+      "duration_ms": 207026,
+      "name": "Dreamweaver: 6. Dominion",
+      "url": "https://open.spotify.com/track/0l0AW7Qs1uS3EmPui4G579"
     },
     {
       "added_at": null,
@@ -872,9 +884,25 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 161306,
-      "name": "City Lights",
-      "url": "https://open.spotify.com/track/2MV0DMOCXZYWBVOsFcfPJq"
+      "duration_ms": 163866,
+      "name": "Night Rain",
+      "url": "https://open.spotify.com/track/6azyH08pCz9jfvg3EMCBzI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "DAWN",
+        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 135106,
+      "name": "Orange Sound",
+      "url": "https://open.spotify.com/track/34R6h5YK15c0VS2eJaq6NC"
     },
     {
       "added_at": null,
@@ -919,22 +947,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "DAWN",
-        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 105066,
-      "name": "Eternity",
-      "url": "https://open.spotify.com/track/4pKubmh1HlmJByL5OeBmz1"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Night",
         "url": "https://open.spotify.com/album/4SnP1l5d6u0i6NoSxi8PPy"
       },
@@ -944,9 +956,25 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 163866,
-      "name": "Night Rain",
-      "url": "https://open.spotify.com/track/6azyH08pCz9jfvg3EMCBzI"
+      "duration_ms": 161306,
+      "name": "City Lights",
+      "url": "https://open.spotify.com/track/2MV0DMOCXZYWBVOsFcfPJq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Planets",
+        "url": "https://open.spotify.com/album/21fsIOn2K4lv0uQ8bGuAOS"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 108640,
+      "name": "Saturn",
+      "url": "https://open.spotify.com/track/5UBRkVZkM6bTtRPGWB3mEk"
     },
     {
       "added_at": null,
@@ -988,45 +1016,9 @@
           "url": "https://open.spotify.com/artist/5hzVruo6hza65D4Xz1iJsG"
         }
       ],
-      "duration_ms": 207026,
-      "name": "Dreamweaver: 6. Dominion",
-      "url": "https://open.spotify.com/track/0l0AW7Qs1uS3EmPui4G579"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Dark & Luminous Night",
-        "url": "https://open.spotify.com/album/3P5ZlVHTAqWcQITq0SA7Y5"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "Tenebrae",
-          "url": "https://open.spotify.com/artist/0vUnn6Eje2O5yxEj35touD"
-        },
-        {
-          "name": "Thomas Gould",
-          "url": "https://open.spotify.com/artist/1Oc8xcaNIQngZs5Daw0zFk"
-        },
-        {
-          "name": "Ciaran McCabe",
-          "url": "https://open.spotify.com/artist/21c1PU3FDMEteSVpYnuOYD"
-        },
-        {
-          "name": "Jon Thorne",
-          "url": "https://open.spotify.com/artist/5zO7OYFWteJtQyg0iBKhyH"
-        },
-        {
-          "name": "Matthew Sharp",
-          "url": "https://open.spotify.com/artist/0IivBy8bFH9oN4N5wWmGz7"
-        }
-      ],
-      "duration_ms": 136200,
-      "name": "Luminous Night",
-      "url": "https://open.spotify.com/track/5Bc06izKiUTRgf92dxezwd"
+      "duration_ms": 172720,
+      "name": "The Road: 3. Hardangervidda I",
+      "url": "https://open.spotify.com/track/09YtXZdqXFJ2yRpiVA4c1a"
     },
     {
       "added_at": null,
@@ -1047,8 +1039,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Planets",
-        "url": "https://open.spotify.com/album/21fsIOn2K4lv0uQ8bGuAOS"
+        "name": "DAWN",
+        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
       },
       "artists": [
         {
@@ -1056,9 +1048,9 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 108640,
-      "name": "Saturn",
-      "url": "https://open.spotify.com/track/5UBRkVZkM6bTtRPGWB3mEk"
+      "duration_ms": 105066,
+      "name": "Eternity",
+      "url": "https://open.spotify.com/track/4pKubmh1HlmJByL5OeBmz1"
     }
   ],
   "unique_name": "This Is Ola Gjeilo",

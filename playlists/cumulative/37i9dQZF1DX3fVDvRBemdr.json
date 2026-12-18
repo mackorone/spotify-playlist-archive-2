@@ -2384,7 +2384,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 145356,
       "name": "Creditcard Van Staal",
       "url": "https://open.spotify.com/track/7CLhThzR5NjWT4ItP60ub4"
@@ -6693,6 +6693,24 @@
     },
     {
       "album": {
+        "name": "Iemand Om Me Heen",
+        "url": "https://open.spotify.com/album/1hZvtYbHEeC8sHikgmrX5W"
+      },
+      "artists": [
+        {
+          "name": "Brace",
+          "url": "https://open.spotify.com/artist/2eHZ1Vns5972fZNdhnjopG"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166480,
+      "name": "Iemand Om Me Heen",
+      "url": "https://open.spotify.com/track/6wVJJqgF9ffhoBUzfUpvs7"
+    },
+    {
+      "album": {
         "name": "Ik Bel Je Zomaar Even Op",
         "url": "https://open.spotify.com/album/7iHFa8QIyIDTGuP7Xaw6VM"
       },
@@ -7476,6 +7494,24 @@
       "duration_ms": 158991,
       "name": "Ik Pluk Een Ster",
       "url": "https://open.spotify.com/track/6IL9WqozMq9AZnj0v8jEAY"
+    },
+    {
+      "album": {
+        "name": "Ik Raak Die Raki Nooit Meer Aan",
+        "url": "https://open.spotify.com/album/2QMkv94BprgUpioFl03fhE"
+      },
+      "artists": [
+        {
+          "name": "Andy Van der Leek",
+          "url": "https://open.spotify.com/artist/7nCWWJ31tKrrzCfDbzKvqu"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164075,
+      "name": "Ik Raak Die Raki Nooit Meer Aan",
+      "url": "https://open.spotify.com/track/3f4molQmyWSFm0Es45q8ld"
     },
     {
       "album": {

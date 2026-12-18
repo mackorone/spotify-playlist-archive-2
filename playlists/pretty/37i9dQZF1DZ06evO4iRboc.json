@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 396819,
+  "num_followers": 396924,
   "original_name": "This Is Laufey",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAACdf2m3UC+6U1BgHQwPXOK4",
+  "snapshot_id": "ayCDAAAAAACms8eWuqq2kuFH7lvFfI5r",
   "tracks": [
     {
       "added_at": null,
@@ -435,8 +435,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Street by Street",
-        "url": "https://open.spotify.com/album/16JUiUeNlBM9cdIyyuN6nw"
+        "name": "Someone New",
+        "url": "https://open.spotify.com/album/1OdANZQlB2kBHw4dFjIiii"
       },
       "artists": [
         {
@@ -444,9 +444,9 @@
           "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
         }
       ],
-      "duration_ms": 224098,
-      "name": "Street by Street",
-      "url": "https://open.spotify.com/track/0OuOPYd05eORfLw94apb8j"
+      "duration_ms": 198000,
+      "name": "Someone New",
+      "url": "https://open.spotify.com/track/1trLEhC9nDvvj36MfnlwcJ"
     },
     {
       "added_at": null,
@@ -467,8 +467,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Someone New",
-        "url": "https://open.spotify.com/album/1OdANZQlB2kBHw4dFjIiii"
+        "name": "Street by Street",
+        "url": "https://open.spotify.com/album/16JUiUeNlBM9cdIyyuN6nw"
       },
       "artists": [
         {
@@ -476,9 +476,9 @@
           "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
         }
       ],
-      "duration_ms": 198000,
-      "name": "Someone New",
-      "url": "https://open.spotify.com/track/1trLEhC9nDvvj36MfnlwcJ"
+      "duration_ms": 224098,
+      "name": "Street by Street",
+      "url": "https://open.spotify.com/track/0OuOPYd05eORfLw94apb8j"
     },
     {
       "added_at": null,
@@ -635,6 +635,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "A Big Bold Beautiful Journey (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/47kkQLC0hzwsp0uFdhikZP"
+      },
+      "artists": [
+        {
+          "name": "Laufey",
+          "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
+        }
+      ],
+      "duration_ms": 238000,
+      "name": "The Risk",
+      "url": "https://open.spotify.com/track/724VTAYwzZowMcN1jC9HF5"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "The Longest Goodbye (feat. Laufey)",
         "url": "https://open.spotify.com/album/1uRAile5YBcA689mkIGMnN"
       },
@@ -651,22 +667,6 @@
       "duration_ms": 170213,
       "name": "The Longest Goodbye (feat. Laufey)",
       "url": "https://open.spotify.com/track/4QlcY3H7hRb74XacY3tJJQ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "A Big Bold Beautiful Journey (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/47kkQLC0hzwsp0uFdhikZP"
-      },
-      "artists": [
-        {
-          "name": "Laufey",
-          "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
-        }
-      ],
-      "duration_ms": 238000,
-      "name": "The Risk",
-      "url": "https://open.spotify.com/track/724VTAYwzZowMcN1jC9HF5"
     },
     {
       "added_at": null,

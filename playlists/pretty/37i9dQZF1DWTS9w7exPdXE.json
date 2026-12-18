@@ -1,12 +1,12 @@
 {
   "description": "Nederpop en Volkspop meezingers.",
-  "num_followers": 177156,
+  "num_followers": 177199,
   "original_name": "Hollandse Meezingers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAG1qVEyNl9XIs8rX3hstd90/5EOU",
+  "snapshot_id": "AAAAAGaJEaAE/EXx9YcbTudAOXQD8fQ/",
   "tracks": [
     {
       "added_at": "2026-09-24 22:08:52",
@@ -811,22 +811,6 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
-        "name": "Bailando",
-        "url": "https://open.spotify.com/album/6vVNkqg0uf9HTt966hqReK"
-      },
-      "artists": [
-        {
-          "name": "Jeffrey Heesen",
-          "url": "https://open.spotify.com/artist/1kIanYuEXT2fojrZmrLLNp"
-        }
-      ],
-      "duration_ms": 163125,
-      "name": "Bailando",
-      "url": "https://open.spotify.com/track/1pegjs65Iwuk2IrGGieOYx"
-    },
-    {
-      "added_at": "2026-09-24 22:08:52",
-      "album": {
         "name": "De Jonge Jaren van Toontje Lager - 50 Jaar Nederpop",
         "url": "https://open.spotify.com/album/2aTTEiGgwrBkwXbJmlZYTr"
       },
@@ -839,6 +823,22 @@
       "duration_ms": 214975,
       "name": "Stiekem Gedanst",
       "url": "https://open.spotify.com/track/1tU5J8aMqCQe7WtqTkFLQL"
+    },
+    {
+      "added_at": "2026-09-24 22:08:52",
+      "album": {
+        "name": "Bailando",
+        "url": "https://open.spotify.com/album/6vVNkqg0uf9HTt966hqReK"
+      },
+      "artists": [
+        {
+          "name": "Jeffrey Heesen",
+          "url": "https://open.spotify.com/artist/1kIanYuEXT2fojrZmrLLNp"
+        }
+      ],
+      "duration_ms": 163125,
+      "name": "Bailando",
+      "url": "https://open.spotify.com/track/1pegjs65Iwuk2IrGGieOYx"
     },
     {
       "added_at": "2026-09-24 22:08:52",
@@ -1599,22 +1599,18 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
-        "name": "Alleen Met Jou",
-        "url": "https://open.spotify.com/album/7HgRghVOzefgyXloz5HUmq"
+        "name": "Zin In Jou",
+        "url": "https://open.spotify.com/album/7aXYp8I5tUYGUSKzLKFJ37"
       },
       "artists": [
         {
           "name": "Yves Berendse",
           "url": "https://open.spotify.com/artist/7wGBPJk6sHwRCozFfhU09F"
-        },
-        {
-          "name": "Emma Heesters",
-          "url": "https://open.spotify.com/artist/3898xesz6JuQkpz7Kiu4uM"
         }
       ],
-      "duration_ms": 193694,
-      "name": "Alleen Met Jou",
-      "url": "https://open.spotify.com/track/2K7HqkHEUfz7c4BzEO33Qd"
+      "duration_ms": 238167,
+      "name": "Zin In Jou",
+      "url": "https://open.spotify.com/track/0wUmqryk6MdL2k5yDVGnk8"
     },
     {
       "added_at": "2026-09-24 22:08:52",
@@ -1687,18 +1683,22 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
-        "name": "Zin In Jou",
-        "url": "https://open.spotify.com/album/7aXYp8I5tUYGUSKzLKFJ37"
+        "name": "Alleen Met Jou",
+        "url": "https://open.spotify.com/album/7HgRghVOzefgyXloz5HUmq"
       },
       "artists": [
         {
           "name": "Yves Berendse",
           "url": "https://open.spotify.com/artist/7wGBPJk6sHwRCozFfhU09F"
+        },
+        {
+          "name": "Emma Heesters",
+          "url": "https://open.spotify.com/artist/3898xesz6JuQkpz7Kiu4uM"
         }
       ],
-      "duration_ms": 238167,
-      "name": "Zin In Jou",
-      "url": "https://open.spotify.com/track/0wUmqryk6MdL2k5yDVGnk8"
+      "duration_ms": 193694,
+      "name": "Alleen Met Jou",
+      "url": "https://open.spotify.com/track/2K7HqkHEUfz7c4BzEO33Qd"
     },
     {
       "added_at": "2026-09-24 22:08:52",

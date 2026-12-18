@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 96600,
+  "num_followers": 96598,
   "original_name": "This Is BL\u00d8F",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAAC/2r49qZhnOsYmhKjoUGG/",
+  "snapshot_id": "ayCDAAAAAABEce1pkA3ksLvgJsPumEZ9",
   "tracks": [
     {
       "added_at": null,
@@ -135,22 +135,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Naakt Onder De Hemel",
-        "url": "https://open.spotify.com/album/01QYbTcPYUIw0kNkFRcWiq"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 223000,
-      "name": "Aan De Kust",
-      "url": "https://open.spotify.com/track/7yVyTfEMnR4p1LcAbo2uiF"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Hier - Het Beste Van 20 Jaar BL\u00d8F",
         "url": "https://open.spotify.com/album/5JhhV6NYORFNFjJ7Xy270v"
       },
@@ -167,6 +151,22 @@
       "duration_ms": 232666,
       "name": "Holiday In Spain",
       "url": "https://open.spotify.com/track/5OaQpcK7S28EitZlVQbWBQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Naakt Onder De Hemel",
+        "url": "https://open.spotify.com/album/01QYbTcPYUIw0kNkFRcWiq"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 223000,
+      "name": "Aan De Kust",
+      "url": "https://open.spotify.com/track/7yVyTfEMnR4p1LcAbo2uiF"
     },
     {
       "added_at": null,
@@ -291,22 +291,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Boven",
-        "url": "https://open.spotify.com/album/198mMFxiYJihAoJzn7cRO6"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 284706,
-      "name": "Zaterdag",
-      "url": "https://open.spotify.com/track/141mW0BgAlJLZugUvKQuyM"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Blauwe Ruis",
         "url": "https://open.spotify.com/album/1fkpvvE4Y5nZh6TAM9SOmK"
       },
@@ -319,6 +303,22 @@
       "duration_ms": 261133,
       "name": "Dichterbij Dan Ooit",
       "url": "https://open.spotify.com/track/7GUINjT9Hi5zxqL4MgVtwY"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Boven",
+        "url": "https://open.spotify.com/album/198mMFxiYJihAoJzn7cRO6"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 284706,
+      "name": "Zaterdag",
+      "url": "https://open.spotify.com/track/141mW0BgAlJLZugUvKQuyM"
     },
     {
       "added_at": null,
@@ -443,22 +443,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Watermakers",
-        "url": "https://open.spotify.com/album/0IjY6dBOwaD1OAIb8BxdCW"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 225266,
-      "name": "Ze Is Er Niet",
-      "url": "https://open.spotify.com/track/6V6Q7mwxQ5j1MryBuoJ8FJ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "In Het Midden Van Alles",
         "url": "https://open.spotify.com/album/0x77neZ9jpTsX2RAhdCNB6"
       },
@@ -471,6 +455,22 @@
       "duration_ms": 278813,
       "name": "Open Je Ogen",
       "url": "https://open.spotify.com/track/0TT4Qc6UEJAa9JNq4g714R"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Watermakers",
+        "url": "https://open.spotify.com/album/0IjY6dBOwaD1OAIb8BxdCW"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 225266,
+      "name": "Ze Is Er Niet",
+      "url": "https://open.spotify.com/track/6V6Q7mwxQ5j1MryBuoJ8FJ"
     },
     {
       "added_at": null,
@@ -688,9 +688,9 @@
           "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
         }
       ],
-      "duration_ms": 221933,
-      "name": "Hemingway",
-      "url": "https://open.spotify.com/track/783dXZcVk8s888KgelZpWi"
+      "duration_ms": 236493,
+      "name": "Mens",
+      "url": "https://open.spotify.com/track/1cEQ3t7L77oUXsdSIBN0V0"
     },
     {
       "added_at": null,
@@ -752,9 +752,9 @@
           "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
         }
       ],
-      "duration_ms": 236493,
-      "name": "Mens",
-      "url": "https://open.spotify.com/track/1cEQ3t7L77oUXsdSIBN0V0"
+      "duration_ms": 221933,
+      "name": "Hemingway",
+      "url": "https://open.spotify.com/track/783dXZcVk8s888KgelZpWi"
     },
     {
       "added_at": null,

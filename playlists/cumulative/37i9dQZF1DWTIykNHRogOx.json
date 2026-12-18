@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Les  meilleures nouveaut\u00e9s de la chanson fran\u00e7aise avec Grand Corps Malade.",
+  "description": "Les  meilleures nouveaut\u00e9s de la chanson fran\u00e7aise avec Noor.",
   "name": "Exception Fran\u00e7aise",
   "tracks": [
     {
@@ -2704,7 +2704,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 246853,
       "name": "Juste une femme - Rendez-vous Sylvestre - Saison 2",
       "url": "https://open.spotify.com/track/4DIXbnG6kIGmkwwPRzBOHH"
@@ -3896,7 +3896,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 196660,
       "name": "Le prochain r\u00eave (feat. Styleto)",
       "url": "https://open.spotify.com/track/477sMUpyAj8Am3a5VLfy8p"
@@ -6238,7 +6238,7 @@
       ],
       "date_added": "2026-04-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-25",
+      "date_removed": null,
       "duration_ms": 217338,
       "name": "Que reste-t-il de moi ?",
       "url": "https://open.spotify.com/track/3a0qWLvCFukamkr8vNAu7w"
@@ -7622,6 +7622,24 @@
       "duration_ms": 174866,
       "name": "Une minute encore",
       "url": "https://open.spotify.com/track/1LpfdLXt8RjQKbjigw4mcx"
+    },
+    {
+      "album": {
+        "name": "Utopia",
+        "url": "https://open.spotify.com/album/4SAMTDLXx4e4kzCIQaX11Y"
+      },
+      "artists": [
+        {
+          "name": "Clara Ys\u00e9",
+          "url": "https://open.spotify.com/artist/5resnspF60fUdkKmQHn8em"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118516,
+      "name": "Utopia",
+      "url": "https://open.spotify.com/track/5YG55gPOs7frnVNySOP6xa"
     },
     {
       "album": {

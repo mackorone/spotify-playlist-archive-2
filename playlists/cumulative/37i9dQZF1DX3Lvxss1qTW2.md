@@ -4,7 +4,7 @@
 
 > The future hits of today\. Up Next: Scottyolorin
 
-993 songs - 1 day 21 hr 24 min
+995 songs - 1 day 21 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -118,6 +118,7 @@
 | [BALENCIAGA II](https://open.spotify.com/track/1NPH6x3Pb3ByklHyaA5MGV) | [O'Kenneth](https://open.spotify.com/artist/3EyOT8FSuINDoWYHfm8TIM), [Medikal](https://open.spotify.com/artist/0pPz4oYqGp2Co2Sx7ORiYL), [Joey B](https://open.spotify.com/artist/7ACLUXo71FsLZaKMOPDnEJ), [SAMA'](https://open.spotify.com/artist/56lnidsuyzPjHuymxZCwPM), [Oseikrom Sikanii](https://open.spotify.com/artist/5nGJTouhuCNLqWzhrw7wQN) | [BALENCIAGA II](https://open.spotify.com/album/4ZDzI9tLDiRfd2zL5XmQug) | 5:01 | 2025-12-05 | 2026-01-15 |
 | [Ballon d'Or](https://open.spotify.com/track/4Aux9GuuSwAsR8IJfug8Y1) | [LaCabra](https://open.spotify.com/artist/1Ccf9QPY9mcDSSwnlvofIT) | [Ballon d'Or](https://open.spotify.com/album/2diZVIzn65rUxIaEEt4c7b) | 2:33 | 2026-01-28 | 2026-02-13 |
 | [Bam Bam](https://open.spotify.com/track/0bTbT8qD155mXVj8p7HZDl) | [Tavo DJ](https://open.spotify.com/artist/3KfHJDhPpaDijE7svYGMzB), [FirstKlaz](https://open.spotify.com/artist/6VPpDxzOXTPNsdxfJ5cAR5) | [Bam Bam](https://open.spotify.com/album/0cMy1oQXPtmqHb3OiwshNF) | 2:24 | 2024-11-22 | 2024-11-29 |
+| [Banuso](https://open.spotify.com/track/0eAFmgPalrVuo7F2hDAX6E) | [Tolibian](https://open.spotify.com/artist/44eqhSM6GJCasxu26ruT3j) | [Banuso / Enjoyment](https://open.spotify.com/album/5N3qCuCYZOkTYU0YxPq0HS) | 2:19 | 2026-12-18 |  |
 | [BB Lifestyle](https://open.spotify.com/track/2U6SxKaCtqPV3ppj2EBb2T) | [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9), [SSSoundGawd](https://open.spotify.com/artist/3rCVow8RScBBIyrdceDOiw) | [BB Lifestyle](https://open.spotify.com/album/5aItozVOGdDVUIYXpyvZxE) | 3:08 | 2026-07-17 |  |
 | [BE](https://open.spotify.com/track/2RMChoPeNN7CaPUD4QfsED) | [Amaeya](https://open.spotify.com/artist/7LBhTlMPyB6xjAr8muuR56) | [BE](https://open.spotify.com/album/6A8NgDp8BJR3tZEi268RiP) | 2:34 | 2026-07-03 | 2026-07-17 |
 | [Be There](https://open.spotify.com/track/1myC5VRVJokN0kD2tzCh0g) | [EMO Grae](https://open.spotify.com/artist/706g3hauVcGV8Ops9uNzMv) | [Be There](https://open.spotify.com/album/0loewuIMEtSl5gKPzQmfpM) | 2:35 | 2024-11-08 | 2025-01-18 |
@@ -190,6 +191,7 @@
 | [change your life](https://open.spotify.com/track/7bUXvMBQ5K1FHa3FHh4mEL) | [Fireboy DML](https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY) | [adedamola](https://open.spotify.com/album/0mxle2p72zngkE9p4KAE0A) | 3:17 | 2024-10-07 | 2024-11-29 |
 | [CHASE](https://open.spotify.com/track/7zA485o80rElK5sOGJXHKv) | [Igwe Aka](https://open.spotify.com/artist/00dT0myy0kbq152QWIzRPI), [ARTSALGHUL](https://open.spotify.com/artist/3hXlGRJuBMCg9xJ41BSWkf) | [CHASE](https://open.spotify.com/album/1cg0O9A1WBH5AtojamA5r0) | 2:19 | 2026-07-24 | 2026-09-11 |
 | [Chaser](https://open.spotify.com/track/47OEfIUDijuWI5mnV4U20H) | [Kashcoming](https://open.spotify.com/artist/5yJLqKU6LRfzliSQIVnJMI) | [Chaser](https://open.spotify.com/album/39nOK6AHQW2nv0WE76xUWx) | 2:28 | 2026-08-28 | 2026-11-21 |
+| [Chaser](https://open.spotify.com/track/4KrnjBBFRAZIipW7qQy19X) | [Kashcoming](https://open.spotify.com/artist/5yJLqKU6LRfzliSQIVnJMI) | [PARTÉ](https://open.spotify.com/album/4ZHvTHOv2waOXbS9zdkAyy) | 2:28 | 2026-12-18 |  |
 | [CHE](https://open.spotify.com/track/6sPehU8iJcnrSndiAoFONQ) | [Shoday](https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW), [Magixx](https://open.spotify.com/artist/0rskhjcLm5BxjwZDRs4142) | [CHE](https://open.spotify.com/album/6U7Rlp4IUTdgtaOHiycx3x) | 2:24 | 2026-09-25 |  |
 | [Check Your Available](https://open.spotify.com/track/6dKuFjxbfBApa6oQULvovC) | [The Seun Rave](https://open.spotify.com/artist/2iN38KqplrAl0HHECw7jzd), [Thimzy](https://open.spotify.com/artist/4J1Wmwz2ZoTOemIbucMoOt), [C\-Mart](https://open.spotify.com/artist/5Gp2z5HyXJ8ezC5if2DlXk) | [Check Your Available](https://open.spotify.com/album/7GMC4r2NSt9pNcH8Ifq8Ub) | 2:17 | 2025-03-28 | 2025-05-30 |
 | [CHELLA CHANT](https://open.spotify.com/track/4Fhs0L0XHoA10GZ1rir1hc) | [Chella](https://open.spotify.com/artist/3Idn4rRQLKL7cDHbaWx3GI) | [CHELLA CHANT](https://open.spotify.com/album/4YkjACbUDJI9ILLW5tvPnO) | 2:32 | 2025-11-14 | 2025-11-28 |

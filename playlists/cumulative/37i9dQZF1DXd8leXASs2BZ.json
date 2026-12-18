@@ -35811,6 +35811,24 @@
     },
     {
       "album": {
+        "name": "SWAGWAN",
+        "url": "https://open.spotify.com/album/6NMcyCpWrvZrj9pflzliUF"
+      },
+      "artists": [
+        {
+          "name": "Slay4",
+          "url": "https://open.spotify.com/artist/5nB5QcOVvlHCTvoAuMpivc"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 119172,
+      "name": "SWAGWAN",
+      "url": "https://open.spotify.com/track/0vOAsMSmRoRhbUGA6th6ZR"
+    },
+    {
+      "album": {
         "name": "SwAy",
         "url": "https://open.spotify.com/album/1IrY3CUzM04eha3XPmpVyS"
       },

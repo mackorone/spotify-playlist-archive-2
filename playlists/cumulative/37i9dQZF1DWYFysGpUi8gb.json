@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "unearthing music that makes life feel interesting, featuring studio20",
+  "description": "unearthing music that makes life feel interesting, featuring evelyn gray",
   "name": "melomania",
   "tracks": [
     {
@@ -2829,6 +2829,24 @@
     },
     {
       "album": {
+        "name": "Daughter",
+        "url": "https://open.spotify.com/album/1aZxo9i35p4RWW1AmjezJD"
+      },
+      "artists": [
+        {
+          "name": "Nine Perfect Lives",
+          "url": "https://open.spotify.com/artist/4wx3JoePTmyq3xvAQastJi"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 276973,
+      "name": "Daughter",
+      "url": "https://open.spotify.com/track/6Us1nmDq8eSZ3Rx0BA6suF"
+    },
+    {
+      "album": {
         "name": "DEATH IN THE FAMILY",
         "url": "https://open.spotify.com/album/6GlQiQEkl2HanoAEqqdKTB"
       },
@@ -2952,7 +2970,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 230653,
       "name": "Diamonds Coming Down",
       "url": "https://open.spotify.com/track/2sHpkvvB1MEfmo3cFYdwzT"
@@ -3684,7 +3702,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 241391,
       "name": "Euro Stomper",
       "url": "https://open.spotify.com/track/1eRaBvZFR2FPFkCR7fn3Tm"
@@ -4109,6 +4127,24 @@
     },
     {
       "album": {
+        "name": "Flowers in Reno",
+        "url": "https://open.spotify.com/album/2zptUNRYSBBo8UiQ2i0aEn"
+      },
+      "artists": [
+        {
+          "name": "Joanie",
+          "url": "https://open.spotify.com/artist/6FyvQjYsEKvPupMsGcab2P"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253000,
+      "name": "Flowers in Reno",
+      "url": "https://open.spotify.com/track/0wlb2UQufuhmptrIBW2Okx"
+    },
+    {
+      "album": {
         "name": "Flowers in the Rain",
         "url": "https://open.spotify.com/album/3ch7NaK5OfME3gyySmo7Dt"
       },
@@ -4412,6 +4448,24 @@
       "duration_ms": 290506,
       "name": "Gallic Shrug",
       "url": "https://open.spotify.com/track/0o8PMOQVCS4QTGHXlgF2zu"
+    },
+    {
+      "album": {
+        "name": "Cloch 's Cla\u00ed",
+        "url": "https://open.spotify.com/album/4jc3keHhQiFE4hlTgZYMQA"
+      },
+      "artists": [
+        {
+          "name": "Tr\u00e1 Ph\u00e1id\u00edn",
+          "url": "https://open.spotify.com/artist/7mDp671lD3JSf1g4IRBVQz"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 377799,
+      "name": "Garbh\u00f3g",
+      "url": "https://open.spotify.com/track/6aZljNpoRHVY5SqqjD9sld"
     },
     {
       "album": {
@@ -4902,6 +4956,24 @@
       "duration_ms": 121960,
       "name": "haha",
       "url": "https://open.spotify.com/track/3vKAnMOGw7ys5fKxxSMBu3"
+    },
+    {
+      "album": {
+        "name": "Hang in there, baby!",
+        "url": "https://open.spotify.com/album/30CXytWttA1q8s9rauSufY"
+      },
+      "artists": [
+        {
+          "name": "Evelyn Gray",
+          "url": "https://open.spotify.com/artist/3ROjDWkV3PwlHpHKrSv1T8"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262146,
+      "name": "Hang in there, baby!",
+      "url": "https://open.spotify.com/track/11obReeKUngbfGckgWPrH1"
     },
     {
       "album": {
@@ -5435,6 +5507,24 @@
     },
     {
       "album": {
+        "name": "I Can't Stay",
+        "url": "https://open.spotify.com/album/49Ax7eAJS73e8ixHi9Fjzt"
+      },
+      "artists": [
+        {
+          "name": "Pearl2",
+          "url": "https://open.spotify.com/artist/6oAiXaEJiLGQvqsB925C1D"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 373227,
+      "name": "I Can't Stay",
+      "url": "https://open.spotify.com/track/6ijBsWe9q6ebFo0aIhfSgz"
+    },
+    {
+      "album": {
         "name": "I Don't Wanna",
         "url": "https://open.spotify.com/album/4yD8wtm8g2bo78ZVpBIBAp"
       },
@@ -5842,7 +5932,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 193500,
       "name": "Instructions!",
       "url": "https://open.spotify.com/track/52N1E3GN87ln4rkRwKpCz2"
@@ -6825,6 +6915,24 @@
     },
     {
       "album": {
+        "name": "Lola Moon",
+        "url": "https://open.spotify.com/album/2JchODaoV88Le7ZKnZDuQM"
+      },
+      "artists": [
+        {
+          "name": "SMILE",
+          "url": "https://open.spotify.com/artist/6OY6Dxy4fEtfwYJxPdoQC8"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 400571,
+      "name": "Lola Moon",
+      "url": "https://open.spotify.com/track/26Xn89bO3iKPES9vvw41oQ"
+    },
+    {
+      "album": {
         "name": "Getting Killed",
         "url": "https://open.spotify.com/album/0eeXb23yMW6EaIgm63xxPC"
       },
@@ -6944,7 +7052,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 445199,
       "name": "Lost (And Found)",
       "url": "https://open.spotify.com/track/6XIxbShDdoFvYVSZllLdvJ"
@@ -7308,7 +7416,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 189112,
       "name": "May Queen",
       "url": "https://open.spotify.com/track/1X3W1Bsy4XAX7YURh5oR9T"
@@ -7794,7 +7902,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 200826,
       "name": "My Body Knows When To Run",
       "url": "https://open.spotify.com/track/3Ndw56lhojrid7zKHzbSYf"
@@ -11331,6 +11439,24 @@
     },
     {
       "album": {
+        "name": "The Figure",
+        "url": "https://open.spotify.com/album/0bryEdgQa15RsxxsGzzlqd"
+      },
+      "artists": [
+        {
+          "name": "Mouth Ulcers",
+          "url": "https://open.spotify.com/artist/7ohGcioscyT39FJjvkivt5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228984,
+      "name": "The Figure",
+      "url": "https://open.spotify.com/track/1Gtt1FnqabdsoVBLXfTFM0"
+    },
+    {
+      "album": {
         "name": "The Fork",
         "url": "https://open.spotify.com/album/5t7bzjEslFvywuwqsRlPgU"
       },
@@ -11414,7 +11540,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 206698,
       "name": "The Leash",
       "url": "https://open.spotify.com/track/3bnrw2nOJW6PTdoUJTB2l8"
@@ -11612,7 +11738,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 311997,
       "name": "The Tether / Modulo 5",
       "url": "https://open.spotify.com/track/445wDA3uuIKCxr5Ji9BXl0"
@@ -11630,7 +11756,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 223219,
       "name": "The Thing",
       "url": "https://open.spotify.com/track/4SGm4VetizYYLjD3g1g4kI"
@@ -11706,6 +11832,24 @@
       "duration_ms": 283014,
       "name": "The Well",
       "url": "https://open.spotify.com/track/08qJtrazqaGVnGfNxjAY2e"
+    },
+    {
+      "album": {
+        "name": "The Wheel 2!",
+        "url": "https://open.spotify.com/album/6iZH15ezhRyit724hnTPCF"
+      },
+      "artists": [
+        {
+          "name": "The Wheel 2!",
+          "url": "https://open.spotify.com/artist/1DJjNY4LGLbHDXfwSm2YLe"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 777000,
+      "name": "The Wheel 2!",
+      "url": "https://open.spotify.com/track/48wat8lbPWrnl0kKLy5fVj"
     },
     {
       "album": {
@@ -12178,6 +12322,24 @@
       "duration_ms": 156440,
       "name": "TOURNIQUET",
       "url": "https://open.spotify.com/track/5KZnditY0Ik8OakFR8W5bz"
+    },
+    {
+      "album": {
+        "name": "glitchfolk",
+        "url": "https://open.spotify.com/album/3MJxA6SIdv8jy2UGAD5eX2"
+      },
+      "artists": [
+        {
+          "name": "nazire",
+          "url": "https://open.spotify.com/artist/5yq1O1yuIoimW9QFYk4Pop"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150560,
+      "name": "toybeat",
+      "url": "https://open.spotify.com/track/62B0FUH32f3007UOBDR1g6"
     },
     {
       "album": {

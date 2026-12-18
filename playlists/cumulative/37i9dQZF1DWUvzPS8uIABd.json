@@ -1757,6 +1757,28 @@
     },
     {
       "album": {
+        "name": "BRATZIT",
+        "url": "https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC"
+      },
+      "artists": [
+        {
+          "name": "Victor Nordis",
+          "url": "https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp"
+        },
+        {
+          "name": "S4RA",
+          "url": "https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141101,
+      "name": "BRATZIT",
+      "url": "https://open.spotify.com/track/5vDouridCzcpAacDJWOabI"
+    },
+    {
+      "album": {
         "name": "b\u00e4ndipaita",
         "url": "https://open.spotify.com/album/59qcRtqY5mkcUdlPqqGBAC"
       },
@@ -7422,7 +7444,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 186370,
       "name": "Ket\u00e4 hittoo m\u00e4 rakastinkaan",
       "url": "https://open.spotify.com/track/7tNlTMgJc38CwncCTlK48L"
@@ -8996,7 +9018,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 136086,
       "name": "Lapsuuden sankarille (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
       "url": "https://open.spotify.com/track/5aJV7YztPPyKCbJHNyVflf"
@@ -9994,6 +10016,24 @@
       "duration_ms": 139171,
       "name": "Maa ilman vett\u00e4",
       "url": "https://open.spotify.com/track/5gFVdvBQ0wVIZPYqrMSM8m"
+    },
+    {
+      "album": {
+        "name": "Maa ja Taivas",
+        "url": "https://open.spotify.com/album/47ErPwDrGVVUQspsHMrfOi"
+      },
+      "artists": [
+        {
+          "name": "Hussa",
+          "url": "https://open.spotify.com/artist/2qBuynC2GNPJW9s4tNBQoG"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173063,
+      "name": "Maa ja Taivas",
+      "url": "https://open.spotify.com/track/6HKXoIX1PDGzq6f8XyF40P"
     },
     {
       "album": {
@@ -11922,6 +11962,24 @@
       "duration_ms": 185605,
       "name": "MVP (feat. ibe & Elastinen)",
       "url": "https://open.spotify.com/track/7AEPMkRjqF9wPoOBAPpRp5"
+    },
+    {
+      "album": {
+        "name": "Paperlane",
+        "url": "https://open.spotify.com/album/0PA7REOl5uwezSj73zZBQk"
+      },
+      "artists": [
+        {
+          "name": "Mjay",
+          "url": "https://open.spotify.com/artist/4LyW2oFLhrNAMsNo7QzHE1"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126078,
+      "name": "My Slime",
+      "url": "https://open.spotify.com/track/2W6JTI6GhLry47jXJmZwyL"
     },
     {
       "album": {
@@ -13928,6 +13986,24 @@
       "duration_ms": 183493,
       "name": "Pari Bissee",
       "url": "https://open.spotify.com/track/4mkLbGplCmhXG0Jv6GRSOn"
+    },
+    {
+      "album": {
+        "name": "party",
+        "url": "https://open.spotify.com/album/10HFWIPLFTJ52k53MZsm06"
+      },
+      "artists": [
+        {
+          "name": "\u00c4mb\u00d6",
+          "url": "https://open.spotify.com/artist/4G0t9tFkB3aF6Bzx9hSnL9"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195940,
+      "name": "party",
+      "url": "https://open.spotify.com/track/4XgIYdXryog5a1FiwWR1QF"
     },
     {
       "album": {
@@ -18302,7 +18378,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 212917,
       "name": "S\u00e4il\u00f6ttyj\u00e4 kyynelii (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
       "url": "https://open.spotify.com/track/28mNCzizbyHexvDuO3Stww"
@@ -22378,7 +22454,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 226703,
       "name": "\u00c4l\u00e4 kato mua noin",
       "url": "https://open.spotify.com/track/1ns9qMM2dFvNG0zfxk0oqv"

@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Rock para cantar en todos lados! Sabino en portada.",
-  "num_followers": 40546,
+  "num_followers": 40563,
   "original_name": "Pop Rock Latino",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAxWS/DJpbuWLy73jn2WgbbGvv/H",
+  "snapshot_id": "AAAAADQ7TNYM6mqZZkluvHKFHgWuz7Xs",
   "tracks": [
     {
       "added_at": "2026-12-04 06:00:17",
@@ -619,22 +619,18 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Amo Que Te Odio (Odio Que Te Amo)",
-        "url": "https://open.spotify.com/album/49kX3ebLciMGNCmrVsMt63"
+        "name": "Si No Te Hubieras Ido",
+        "url": "https://open.spotify.com/album/0KI5SDNsuS65xTN6sEqlkT"
       },
       "artists": [
         {
-          "name": "Ana Sofi W.",
-          "url": "https://open.spotify.com/artist/2lyO70w7by5Ekhac2H6zS0"
-        },
-        {
-          "name": "Blnko",
-          "url": "https://open.spotify.com/artist/1nHfLPLJrZ7mF3vyerDg4d"
+          "name": "Motel",
+          "url": "https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU"
         }
       ],
-      "duration_ms": 172660,
-      "name": "Amo Que Te Odio (Odio Que Te Amo)",
-      "url": "https://open.spotify.com/track/5unQQTNmDVa7Scr3FMl3Bf"
+      "duration_ms": 257842,
+      "name": "Si No Te Hubieras Ido",
+      "url": "https://open.spotify.com/track/7HpXxwDKjKAE05yilW2j4t"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -655,18 +651,22 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Si No Te Hubieras Ido",
-        "url": "https://open.spotify.com/album/0KI5SDNsuS65xTN6sEqlkT"
+        "name": "Amo Que Te Odio (Odio Que Te Amo)",
+        "url": "https://open.spotify.com/album/49kX3ebLciMGNCmrVsMt63"
       },
       "artists": [
         {
-          "name": "Motel",
-          "url": "https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU"
+          "name": "Ana Sofi W.",
+          "url": "https://open.spotify.com/artist/2lyO70w7by5Ekhac2H6zS0"
+        },
+        {
+          "name": "Blnko",
+          "url": "https://open.spotify.com/artist/1nHfLPLJrZ7mF3vyerDg4d"
         }
       ],
-      "duration_ms": 257842,
-      "name": "Si No Te Hubieras Ido",
-      "url": "https://open.spotify.com/track/7HpXxwDKjKAE05yilW2j4t"
+      "duration_ms": 172660,
+      "name": "Amo Que Te Odio (Odio Que Te Amo)",
+      "url": "https://open.spotify.com/track/5unQQTNmDVa7Scr3FMl3Bf"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -687,18 +687,18 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Pel\u00edculas De Acci\u00f3n",
-        "url": "https://open.spotify.com/album/0jXVUEzaxq6gCoBaqZZpZk"
+        "name": "Los Paraca\u00eddas",
+        "url": "https://open.spotify.com/album/0qmMtLIVz5a9l1PGAba0XF"
       },
       "artists": [
         {
-          "name": "Conociendo Rusia",
-          "url": "https://open.spotify.com/artist/79R7PUc6T6j09G8mJzNml2"
+          "name": "Samura\u00ef",
+          "url": "https://open.spotify.com/artist/0BovidHLtM9n55WXWkApK9"
         }
       ],
-      "duration_ms": 213306,
-      "name": "Pel\u00edculas De Acci\u00f3n",
-      "url": "https://open.spotify.com/track/5ReNrZRqNxwL7mQzPu1mKh"
+      "duration_ms": 189429,
+      "name": "Los Paraca\u00eddas",
+      "url": "https://open.spotify.com/track/6UVEZ6gXAXkcUK5eKpLrHl"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -723,18 +723,18 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Los Paraca\u00eddas",
-        "url": "https://open.spotify.com/album/0qmMtLIVz5a9l1PGAba0XF"
+        "name": "Pel\u00edculas De Acci\u00f3n",
+        "url": "https://open.spotify.com/album/0jXVUEzaxq6gCoBaqZZpZk"
       },
       "artists": [
         {
-          "name": "Samura\u00ef",
-          "url": "https://open.spotify.com/artist/0BovidHLtM9n55WXWkApK9"
+          "name": "Conociendo Rusia",
+          "url": "https://open.spotify.com/artist/79R7PUc6T6j09G8mJzNml2"
         }
       ],
-      "duration_ms": 189429,
-      "name": "Los Paraca\u00eddas",
-      "url": "https://open.spotify.com/track/6UVEZ6gXAXkcUK5eKpLrHl"
+      "duration_ms": 213306,
+      "name": "Pel\u00edculas De Acci\u00f3n",
+      "url": "https://open.spotify.com/track/5ReNrZRqNxwL7mQzPu1mKh"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -879,6 +879,22 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
+        "name": "Sabor a Chocolate",
+        "url": "https://open.spotify.com/album/1DdGH31QzyzvClzx9U4Wtq"
+      },
+      "artists": [
+        {
+          "name": "Elefante",
+          "url": "https://open.spotify.com/artist/5oYHL2SijkMY52gKIhYJNb"
+        }
+      ],
+      "duration_ms": 231027,
+      "name": "Sabor a Chocolate",
+      "url": "https://open.spotify.com/track/1SMVUXsly4CTjjOen5uTpq"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
         "name": "Condiciones de vuelo",
         "url": "https://open.spotify.com/album/0V4SBzfbEbf7gkySUA8n42"
       },
@@ -895,18 +911,18 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Sabor a Chocolate",
-        "url": "https://open.spotify.com/album/1DdGH31QzyzvClzx9U4Wtq"
+        "name": "D\u00edscolo",
+        "url": "https://open.spotify.com/album/22MYjYwCITSV9lJQfkPiJw"
       },
       "artists": [
         {
-          "name": "Elefante",
-          "url": "https://open.spotify.com/artist/5oYHL2SijkMY52gKIhYJNb"
+          "name": "El Kuelgue",
+          "url": "https://open.spotify.com/artist/6jRUKVZllu1wtgXHbqvUmT"
         }
       ],
-      "duration_ms": 231027,
-      "name": "Sabor a Chocolate",
-      "url": "https://open.spotify.com/track/1SMVUXsly4CTjjOen5uTpq"
+      "duration_ms": 183506,
+      "name": "Haditas",
+      "url": "https://open.spotify.com/track/6Rqc7r9cZ7IG8c8xvPyQvK"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -927,22 +943,6 @@
       "duration_ms": 217135,
       "name": "Miel",
       "url": "https://open.spotify.com/track/6QUXKT69EsdxOKVzz3z8E9"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
-        "name": "D\u00edscolo",
-        "url": "https://open.spotify.com/album/22MYjYwCITSV9lJQfkPiJw"
-      },
-      "artists": [
-        {
-          "name": "El Kuelgue",
-          "url": "https://open.spotify.com/artist/6jRUKVZllu1wtgXHbqvUmT"
-        }
-      ],
-      "duration_ms": 183506,
-      "name": "Haditas",
-      "url": "https://open.spotify.com/track/6Rqc7r9cZ7IG8c8xvPyQvK"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -1131,22 +1131,6 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "\u00bfY Todo Para Qu\u00e9?",
-        "url": "https://open.spotify.com/album/6qPRhJkzOQQhbro2qb43ML"
-      },
-      "artists": [
-        {
-          "name": "Motel",
-          "url": "https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU"
-        }
-      ],
-      "duration_ms": 198333,
-      "name": "\u00bfY Todo Para Qu\u00e9?",
-      "url": "https://open.spotify.com/track/2Md4AfbYI9viZmB6pXvFiT"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
         "name": "La vida de Nadie",
         "url": "https://open.spotify.com/album/3zzUdNCdGCDobDktA3v6yi"
       },
@@ -1159,6 +1143,22 @@
       "duration_ms": 167943,
       "name": "Nadie",
       "url": "https://open.spotify.com/track/2Dsf9be24UFTl9dcdKeBb5"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
+        "name": "\u00bfY Todo Para Qu\u00e9?",
+        "url": "https://open.spotify.com/album/6qPRhJkzOQQhbro2qb43ML"
+      },
+      "artists": [
+        {
+          "name": "Motel",
+          "url": "https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU"
+        }
+      ],
+      "duration_ms": 198333,
+      "name": "\u00bfY Todo Para Qu\u00e9?",
+      "url": "https://open.spotify.com/track/2Md4AfbYI9viZmB6pXvFiT"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -1267,6 +1267,22 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
+        "name": "Quito",
+        "url": "https://open.spotify.com/album/3R4TPnl5iUd2lXL8zMO4pY"
+      },
+      "artists": [
+        {
+          "name": "Alex Ponce",
+          "url": "https://open.spotify.com/artist/2rtnKY7iQJHIEBnOd66DCO"
+        }
+      ],
+      "duration_ms": 179527,
+      "name": "Quito",
+      "url": "https://open.spotify.com/track/5I7HzntcnFHekSHJNrngcn"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
         "name": "Contradicci\u00f3n",
         "url": "https://open.spotify.com/album/6rtsrC8IQb9s0kbuL7lr7y"
       },
@@ -1287,34 +1303,22 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Quito",
-        "url": "https://open.spotify.com/album/3R4TPnl5iUd2lXL8zMO4pY"
+        "name": "Quiero saber si es amor (feat. Joy)",
+        "url": "https://open.spotify.com/album/33hSdcOl6uiBMEtmRvAVGx"
       },
       "artists": [
         {
-          "name": "Alex Ponce",
-          "url": "https://open.spotify.com/artist/2rtnKY7iQJHIEBnOd66DCO"
-        }
-      ],
-      "duration_ms": 179527,
-      "name": "Quito",
-      "url": "https://open.spotify.com/track/5I7HzntcnFHekSHJNrngcn"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
-        "name": "Los mejores a\u00f1os de nuestra vida",
-        "url": "https://open.spotify.com/album/0vgA7E6cinrPHGrBF9Qbzo"
-      },
-      "artists": [
+          "name": "Foreigner",
+          "url": "https://open.spotify.com/artist/6IRouO5mvvfcyxtPDKMYFN"
+        },
         {
-          "name": "Hombres G",
-          "url": "https://open.spotify.com/artist/60uh2KYYSCqAgJNxcU4DA0"
+          "name": "Joy",
+          "url": "https://open.spotify.com/artist/6iH6aIbOCOdO3Ja6JeyOm1"
         }
       ],
-      "duration_ms": 257488,
-      "name": "Los mejores a\u00f1os de nuestra vida",
-      "url": "https://open.spotify.com/track/2gefFE6cOjYJ9n4QHUOzan"
+      "duration_ms": 267238,
+      "name": "Quiero saber si es amor (feat. Joy)",
+      "url": "https://open.spotify.com/track/7eCEgiZZkQXtLtfZWaOBOv"
     }
   ],
   "unique_name": "Pop Rock Latino",

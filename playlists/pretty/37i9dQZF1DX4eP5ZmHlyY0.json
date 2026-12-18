@@ -1,12 +1,12 @@
 {
   "description": "Boys groups/solo artists shining beyond borders.  \u30b0\u30ed\u30fc\u30d0\u30eb\u306b\u6d3b\u8e8d\u3059\u308b\u30dc\u30fc\u30a4\u30ba\u30b0\u30eb\u30fc\u30d7/\u30bd\u30ed\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u3092\u4e00\u3064\u306e\u30d7\u30ec\u30a4\u30ea\u30b9\u30c8\u306b\u3002Cover: Ryosuke Yamada & JEONGHAN",
-  "num_followers": 84248,
+  "num_followers": 84321,
   "original_name": "Boy in the Moon",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEtCAmOXzkPQKOMHu+X1VE/6t9+T",
+  "snapshot_id": "AAAAAIN6QZHU9d+ketv7RfYvLrPKJhqn",
   "tracks": [
     {
       "added_at": "2026-12-15 15:00:23",
@@ -29,6 +29,22 @@
       "url": "https://open.spotify.com/track/78GpE0KvSLNpGGQT6j0PrF"
     },
     {
+      "added_at": "2026-12-17 10:02:03",
+      "album": {
+        "name": "SKZ-REPLAY 2026 Pt.2",
+        "url": "https://open.spotify.com/album/2z2qs3cNX55IywX2fQM0KX"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "duration_ms": 187000,
+      "name": "Irreplaceable",
+      "url": "https://open.spotify.com/track/5arykuZsgy9QLSjK8TQ9B2"
+    },
+    {
       "added_at": "2026-12-15 15:00:23",
       "album": {
         "name": "THE SIN : PARALLEL WORLD",
@@ -43,6 +59,22 @@
       "duration_ms": 210000,
       "name": "I Want You",
       "url": "https://open.spotify.com/track/2C9poZVeujCvZsZ7RmI0gZ"
+    },
+    {
+      "added_at": "2026-12-15 15:00:23",
+      "album": {
+        "name": "GiiiRIP",
+        "url": "https://open.spotify.com/album/4569jF2yYaWMvXuj3dDvFD"
+      },
+      "artists": [
+        {
+          "name": "BIGBANG",
+          "url": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
+        }
+      ],
+      "duration_ms": 164145,
+      "name": "GiiiRIP",
+      "url": "https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq"
     },
     {
       "added_at": "2026-12-15 15:00:23",
@@ -67,38 +99,6 @@
     {
       "added_at": "2026-12-15 15:00:23",
       "album": {
-        "name": "GiiiRIP",
-        "url": "https://open.spotify.com/album/4569jF2yYaWMvXuj3dDvFD"
-      },
-      "artists": [
-        {
-          "name": "BIGBANG",
-          "url": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
-        }
-      ],
-      "duration_ms": 164145,
-      "name": "GiiiRIP",
-      "url": "https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq"
-    },
-    {
-      "added_at": "2026-12-15 15:00:23",
-      "album": {
-        "name": "SUIATSU",
-        "url": "https://open.spotify.com/album/6Sbe6k0GV26EDheUyoVGZ3"
-      },
-      "artists": [
-        {
-          "name": "Stray Kids",
-          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
-        }
-      ],
-      "duration_ms": 169360,
-      "name": "SUIATSU",
-      "url": "https://open.spotify.com/track/4c4nLX4HDPiEuLJV52AsyI"
-    },
-    {
-      "added_at": "2026-12-15 15:00:23",
-      "album": {
         "name": "Prankstar",
         "url": "https://open.spotify.com/album/2I2DbkSLXDCCo097uevmah"
       },
@@ -115,6 +115,22 @@
       "duration_ms": 198000,
       "name": "Love is Blind (Feat. Jung Kook of BTS)",
       "url": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7"
+    },
+    {
+      "added_at": "2026-12-15 15:00:23",
+      "album": {
+        "name": "SUIATSU",
+        "url": "https://open.spotify.com/album/6Sbe6k0GV26EDheUyoVGZ3"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "duration_ms": 169360,
+      "name": "SUIATSU",
+      "url": "https://open.spotify.com/track/4c4nLX4HDPiEuLJV52AsyI"
     },
     {
       "added_at": "2026-12-15 15:00:23",
@@ -263,22 +279,6 @@
     {
       "added_at": "2026-12-15 15:00:23",
       "album": {
-        "name": "Aurora",
-        "url": "https://open.spotify.com/album/77i2hnrLLEg4T5GOFCXakR"
-      },
-      "artists": [
-        {
-          "name": "STARGLOW",
-          "url": "https://open.spotify.com/artist/1iw2iFU0Tpq7xvkX4VZyfZ"
-        }
-      ],
-      "duration_ms": 221033,
-      "name": "Aurora",
-      "url": "https://open.spotify.com/track/5ht69Xbfj12h1n6Nd12qaW"
-    },
-    {
-      "added_at": "2026-12-15 15:00:23",
-      "album": {
         "name": "SHOCK",
         "url": "https://open.spotify.com/album/4u13jebmonPQm8jCSo0NcH"
       },
@@ -295,6 +295,38 @@
     {
       "added_at": "2026-12-15 15:00:23",
       "album": {
+        "name": "Aurora",
+        "url": "https://open.spotify.com/album/77i2hnrLLEg4T5GOFCXakR"
+      },
+      "artists": [
+        {
+          "name": "STARGLOW",
+          "url": "https://open.spotify.com/artist/1iw2iFU0Tpq7xvkX4VZyfZ"
+        }
+      ],
+      "duration_ms": 221033,
+      "name": "Aurora",
+      "url": "https://open.spotify.com/track/5ht69Xbfj12h1n6Nd12qaW"
+    },
+    {
+      "added_at": "2026-12-15 15:00:23",
+      "album": {
+        "name": "Mark on Me",
+        "url": "https://open.spotify.com/album/6QtmQ4jeXLLLZnLitg5gUj"
+      },
+      "artists": [
+        {
+          "name": "&TEAM",
+          "url": "https://open.spotify.com/artist/2xfxRiKxoHl5tI0MKyvqV7"
+        }
+      ],
+      "duration_ms": 171000,
+      "name": "Mark on Me",
+      "url": "https://open.spotify.com/track/5rLa4taWmqZsZBDh5iKNIH"
+    },
+    {
+      "added_at": "2026-12-15 15:00:23",
+      "album": {
         "name": "THIS & THAT",
         "url": "https://open.spotify.com/album/0VDVnZhY399q6sIrdyjZWj"
       },
@@ -307,22 +339,6 @@
       "duration_ms": 185000,
       "name": "This & That",
       "url": "https://open.spotify.com/track/2KUgQWhPsYgB829i9n6IhP"
-    },
-    {
-      "added_at": "2026-12-15 15:00:23",
-      "album": {
-        "name": "Insomnia",
-        "url": "https://open.spotify.com/album/1p2UyLZ2vf0jfwpAGishl1"
-      },
-      "artists": [
-        {
-          "name": "RIIZE",
-          "url": "https://open.spotify.com/artist/2jOm3cYujQx6o1dxuiuqaX"
-        }
-      ],
-      "duration_ms": 194533,
-      "name": "Insomnia",
-      "url": "https://open.spotify.com/track/0jZY6beWiqEvcPCGuLaEaW"
     },
     {
       "added_at": "2026-12-15 15:00:23",
@@ -363,6 +379,22 @@
     {
       "added_at": "2026-12-15 15:00:23",
       "album": {
+        "name": "Insomnia",
+        "url": "https://open.spotify.com/album/1p2UyLZ2vf0jfwpAGishl1"
+      },
+      "artists": [
+        {
+          "name": "RIIZE",
+          "url": "https://open.spotify.com/artist/2jOm3cYujQx6o1dxuiuqaX"
+        }
+      ],
+      "duration_ms": 194533,
+      "name": "Insomnia",
+      "url": "https://open.spotify.com/track/0jZY6beWiqEvcPCGuLaEaW"
+    },
+    {
+      "added_at": "2026-12-15 15:00:23",
+      "album": {
         "name": "White Love",
         "url": "https://open.spotify.com/album/7Gr7krN2DoBOXdr9X6Fier"
       },
@@ -375,22 +407,6 @@
       "duration_ms": 181000,
       "name": "White Love",
       "url": "https://open.spotify.com/track/5nY5VoSGJ59m1zOelJjwBt"
-    },
-    {
-      "added_at": "2026-12-15 15:00:23",
-      "album": {
-        "name": "Mark on Me",
-        "url": "https://open.spotify.com/album/6QtmQ4jeXLLLZnLitg5gUj"
-      },
-      "artists": [
-        {
-          "name": "&TEAM",
-          "url": "https://open.spotify.com/artist/2xfxRiKxoHl5tI0MKyvqV7"
-        }
-      ],
-      "duration_ms": 171000,
-      "name": "Mark on Me",
-      "url": "https://open.spotify.com/track/5rLa4taWmqZsZBDh5iKNIH"
     },
     {
       "added_at": "2026-12-15 15:00:23",
@@ -1091,22 +1107,6 @@
       "duration_ms": 195540,
       "name": "Obsessed with Youth",
       "url": "https://open.spotify.com/track/3UZ9LgHanJWsSQU1uQvrG6"
-    },
-    {
-      "added_at": "2026-12-15 15:00:23",
-      "album": {
-        "name": "KNT (\u541b\u306e\u7279\u5225) Kimi no Tokubetsu",
-        "url": "https://open.spotify.com/album/6cxImWngCP8I4cm5ghTXNc"
-      },
-      "artists": [
-        {
-          "name": "VXON",
-          "url": "https://open.spotify.com/artist/03jMNKZ7bfBuHdZUqeJyv7"
-        }
-      ],
-      "duration_ms": 218367,
-      "name": "KNT (\u541b\u306e\u7279\u5225) Kimi no Tokubetsu",
-      "url": "https://open.spotify.com/track/5LbG1XXFyuCUmnmTL1jOwH"
     },
     {
       "added_at": "2026-12-15 15:00:23",

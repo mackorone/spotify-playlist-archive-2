@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8womvTyUjrN.md) - [plain]
 
 > The new wave of Latin pop 🌊 Cover: Ela Taubert & Zhamira
 
-[Spotify](https://open.spotify.com/user/spotify) - 293,094 likes - 50 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 293,071 likes - 50 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8womvTyUjrN.md) - [plain]
 | 49 | [TA TE TI](https://open.spotify.com/track/4QHSNccFDmGBseFy2mFeDw) | [Ramma](https://open.spotify.com/artist/7b0pdDyPV9f9hyDXAhk4Sg) | [TA TE TI](https://open.spotify.com/album/4TFCAMAtiNAFdynRGvl9v8) | 2:24 |
 | 50 | [KINKY](https://open.spotify.com/track/5nzJwpQA2DiUfvNeWLp91b) | [PEDRO SAMPAIO](https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1), [Kenia Os](https://open.spotify.com/artist/31VFEohvhOUKrtAONEBhMG) | [KINKY](https://open.spotify.com/album/2P3o7T3rBrFKd5i8wkIssO) | 2:03 |
 
-Snapshot ID: `AAAAAA/S0B5WT2LzgqLVzyC7HRMPkj0p`
+Snapshot ID: `AAAAAHp8ahPc6bV/sSf+hKYt0bUqSg65`

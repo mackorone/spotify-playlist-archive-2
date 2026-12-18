@@ -4,7 +4,7 @@
 
 > Spotifyが注目する、J\-Hip Hopの「その先」を担うフレッシュなアーティスト。Cover: Joe Cupertino
 
-2,230 songs - 4 day 4 hr 46 min
+2,231 songs - 4 day 4 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1735,6 +1735,7 @@
 | [Swag](https://open.spotify.com/track/3lc4wRpHe4BsM8kSkrfoyv) | [Miyauchi](https://open.spotify.com/artist/3aj6QgNq3sqlvW2PvB3bCB) | [”The Mixtape”](https://open.spotify.com/album/2pvB77LnWsX2BCzG9vN3Wy) | 2:41 | 2024-04-24 | 2024-10-27 |
 | [SWAGG](https://open.spotify.com/track/1rR63rIp7CnV6sFRGoSgn1) | [XENO](https://open.spotify.com/artist/7BTcTywq9yvwNUWzNOLasA) | [SWAGG](https://open.spotify.com/album/64uO6hrKrc5lfOxs5igfAL) | 2:47 | 2024-11-06 | 2024-11-20 |
 | [Swagg1n shit](https://open.spotify.com/track/7FdTdQ1ihRRk6duMxMKiHI) | [MADEINBEN10](https://open.spotify.com/artist/0k1GMH23HmiT7ffgRs8kkX), [DJ JAM](https://open.spotify.com/artist/3bWx6JK8wvNjxMLZ9WUkUc) | [Swagg1n shit](https://open.spotify.com/album/1K6pwpN76G4Qiyktjxkwdp) | 2:37 | 2026-11-03 |  |
+| [SWAGWAN](https://open.spotify.com/track/0vOAsMSmRoRhbUGA6th6ZR) | [Slay4](https://open.spotify.com/artist/5nB5QcOVvlHCTvoAuMpivc) | [SWAGWAN](https://open.spotify.com/album/6NMcyCpWrvZrj9pflzliUF) | 1:59 | 2026-12-15 |  |
 | [SwAy](https://open.spotify.com/track/7feL3g06uJEhS5myP9YYTi) | [$till.J.Cark](https://open.spotify.com/artist/7Ib2pqwSqhPdgsRV28N9gt) | [SwAy](https://open.spotify.com/album/1IrY3CUzM04eha3XPmpVyS) | 3:05 | 2024-11-27 | 2025-01-29 |
 | [Swaying my way home](https://open.spotify.com/track/1aEWaotEiIE8EWcWe8A5k2) | [Vibrations](https://open.spotify.com/artist/6LXK6HzApRGTtwR18p7ktK), [Kingo](https://open.spotify.com/artist/0EQsho43hajeaj7OxSVVZP) | [Swaying my way home](https://open.spotify.com/album/4mivy6gebre4UFMggqAxoY) | 4:36 | 2024-11-06 | 2024-12-11 |
 | [Sweetest Day Of June](https://open.spotify.com/track/5GGWCsK5mC6XfklbVqPoxA) | [TOKYO世界](https://open.spotify.com/artist/5awYSpPNWD5u40s35biaKf), [Carpainter](https://open.spotify.com/artist/5ac1qjsr4dSDWsfYY6YvBa) | [Sweetest Day Of June](https://open.spotify.com/album/4UrTXqcnqi0adtcHOCV9TL) | 3:33 | 2024-08-07 | 2024-08-21 |

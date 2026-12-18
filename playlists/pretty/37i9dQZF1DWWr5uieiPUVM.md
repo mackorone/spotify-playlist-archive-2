@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWr5uieiPUVM.md) - [plain]
 
 > 1M x 0 🔫,  comprar a casa da mãe
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,551,114 likes - 50 songs - 2 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,551,112 likes - 50 songs - 2 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWr5uieiPUVM.md) - [plain]
 | 49 | [CAPONGA](https://open.spotify.com/track/5jX9LeuRLIjJylebp6eTHN) | [Brandão85](https://open.spotify.com/artist/2KwQkyJzT9r6Hh56jtfuse) | [ISSO É TRAP VOL.2](https://open.spotify.com/album/2lM5cfVbjqlLY6nwtZM4BQ) | 2:12 |
 | 50 | [Não importa o carro](https://open.spotify.com/track/6xzlwM9Zc4aMqWOlcYeEbL) | [Soh Lopez](https://open.spotify.com/artist/3VXguqIIKhWn5pX4i7X12t), [Borges](https://open.spotify.com/artist/6jBww4kwlSrjaNYP7AQPtX), [VTnoBeat](https://open.spotify.com/artist/6FruCl8GUxsP07s6LpsNKs) | [Não importa o carro](https://open.spotify.com/album/1VhVMWlajqYNqwmZkV4Oln) | 1:44 |
 
-Snapshot ID: `AAAAANMpyvJuT1FHkEjhz08zzuvNaIh2`
+Snapshot ID: `AAAAAKRDIDG2qiCodFvhn6b+sVMnAUN8`

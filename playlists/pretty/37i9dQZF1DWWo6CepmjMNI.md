@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWo6CepmjMNI.md) - [plain]
 
 > เพลงอินดี้ใหม่และดีที่อยากแนะนำ\. ศิลปิน: whimp
 
-[Spotify](https://open.spotify.com/user/spotify) - 21,261 likes - 50 songs - 3 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 21,262 likes - 50 songs - 3 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWo6CepmjMNI.md) - [plain]
 | 49 | [ผ่านไปอีกปี \(Countdown\)](https://open.spotify.com/track/4mc4kWVaNuvTKhlfddw8vg) | [Plantpot](https://open.spotify.com/artist/5wdw7vic45pUX1PtuZ4x7R), [LAILIN](https://open.spotify.com/artist/28MWIedKniSIpOAit8n8kh) | [ผ่านไปอีกปี \(Countdown\)](https://open.spotify.com/album/68KPLlgh8Pj0MGrIVkG5O5) | 4:02 |
 | 50 | [ต่างยอมรับ \(Silent Pact\)](https://open.spotify.com/track/7G3SOkMDRIYn1hXi1qqm1d) | [pOd](https://open.spotify.com/artist/3ZEGtVa1KqQuV0KfZJYnyQ) | [ต่างยอมรับ \(Silent Pact\)](https://open.spotify.com/album/6m0uEmAH9DJf0EBnAdAX66) | 6:36 |
 
-Snapshot ID: `AAAAAKoGShymqZRKJ/o8ttCX4h/ES1l/`
+Snapshot ID: `AAAAADus+fNmlkyfFzktUum/Q62FhwWB`

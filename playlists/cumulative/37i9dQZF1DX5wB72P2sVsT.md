@@ -2,7 +2,7 @@
 
 ### [BANGER](https://open.spotify.com/playlist/37i9dQZF1DX5wB72P2sVsT)
 
-> David Guetta x Hypaton au top des bangers dance/electro du moment !
+> Ofenbach x Norma Jean Martine au top des bangers dance/electro du moment !
 
 405 songs - 18 hr 51 min
 

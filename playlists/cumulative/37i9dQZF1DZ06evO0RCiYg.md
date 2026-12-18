@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-94 songs - 6 hr 18 min
+95 songs - 6 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -73,7 +73,7 @@
 | [Pump It \- Travis Barker Remix Version](https://open.spotify.com/track/4ozSTxfmp1qTZ8DzaZtY97) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS), [Travis Barker](https://open.spotify.com/artist/4exLIFE8sISLr28sqG1qNX) | [Pump It](https://open.spotify.com/album/1NkUiJ3j8F1BogXijapysS) | 3:36 | 2023-07-28 | 2026-07-02 |
 | [Pump It Louder](https://open.spotify.com/track/2yEHX6MqAXPyD7bm47A2Br) | [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z), [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS) | [Pump It Louder](https://open.spotify.com/album/4rrqWCXjipT6TF6F8bzEbk) | 2:38 | 2023-07-28 | 2026-05-16 |
 | [Pump It Louder](https://open.spotify.com/track/4PNKy9P3xrzqMwVzRjxBKt) | [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z), [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS) | [DRIVE](https://open.spotify.com/album/1Pl9ZGXwayXPg5qRVpYo74) | 2:38 | 2024-05-17 |  |
-| [Ring\-A\-Ling](https://open.spotify.com/track/6343cMWD2EB2lOLrwu4DmL) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS) | [THE E.N.D\. \(THE ENERGY NEVER DIES\)](https://open.spotify.com/album/3lng6RAtdksQ2q02Fk5jaB) | 4:32 | 2024-07-07 |  |
+| [Ring\-A\-Ling](https://open.spotify.com/track/6343cMWD2EB2lOLrwu4DmL) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS) | [THE E.N.D\. \(THE ENERGY NEVER DIES\)](https://open.spotify.com/album/3lng6RAtdksQ2q02Fk5jaB) | 4:32 | 2024-07-07 | 2026-12-18 |
 | [RITMO \(Bad Boys For Life\)](https://open.spotify.com/track/5NyS3oxTlos3Agl2YtZwrC) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS), [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5) | [TRANSLATION](https://open.spotify.com/album/0uxvuY8Ek2ojzHrWTg2PDc) | 3:34 | 2025-06-21 |  |
 | [RITMO \(Bad Boys For Life\)](https://open.spotify.com/track/6cy3ki60hLwimwIje7tALf) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS), [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5) | [RITMO \(Bad Boys For Life\)](https://open.spotify.com/album/6EobpC5SDFy5DF50dWNVGF) | 3:41 | 2023-07-28 | 2025-06-21 |
 | [RITMO \(Bad Boys For Life\) \(Remix\) \*](https://open.spotify.com/track/070hrICPvpyzXkbqkRC7Ao) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS), [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5), [Jaden](https://open.spotify.com/artist/0xOeVMOz2fVg5BJY3N6akT) | [Bad Boys For Life Soundtrack](https://open.spotify.com/album/1WbcLdDqpfZza3TlvzFJJj) | 3:48 | 2026-05-22 |  |
@@ -88,6 +88,7 @@
 | [Sumthin For That Ass](https://open.spotify.com/track/25NiLDDslQYmSc3tnlycEa) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS) | [Elephunk \(Expanded Edition\)](https://open.spotify.com/album/78CmZBgMOz93zoQwqxqZSy) | 3:51 | 2023-12-23 | 2024-05-24 |
 | [The Apl Song](https://open.spotify.com/track/3RJscU6S1fLgCmH67OLIui) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS) | [Elephunk](https://open.spotify.com/album/3eqkfT9f1XyM8GME1gVDrD) | 2:54 | 2023-07-28 |  |
 | [The Boogie That Be](https://open.spotify.com/track/12bZwKgVax8ibhwfiPgkQT) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS) | [Elephunk](https://open.spotify.com/album/3eqkfT9f1XyM8GME1gVDrD) | 5:12 | 2023-10-01 | 2024-07-24 |
+| [The Situation \- Bonus Track](https://open.spotify.com/track/1IJIvtSIunqF4XTUOSyXhb) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS) | [The Beginning & The Best Of The E.N.D.](https://open.spotify.com/album/5qf9TEgsN87fxwEKsJP2vu) | 3:46 | 2026-12-18 |  |
 | [The Situation \- Bonus Track](https://open.spotify.com/track/6FbJYgzvzHrYbP55fVVJCF) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS) | [The Beginning \(Deluxe\)](https://open.spotify.com/album/0BkpKcHw606at6Y2cp8kdE) | 3:46 | 2025-12-07 | 2026-03-12 |
 | [The Time \(Dirty Bit\)](https://open.spotify.com/track/7vWFaMq63AwkFDhS2OAg5u) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS) | [The Beginning \(Deluxe\)](https://open.spotify.com/album/0BkpKcHw606at6Y2cp8kdE) | 5:07 | 2023-07-28 |  |
 | [They Don't Want Music](https://open.spotify.com/track/4d1bLoK77pR9N6giV6spVB) | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS), [James Brown](https://open.spotify.com/artist/7GaxyUddsPok8BuhxN6OUW) | [Monkey Business](https://open.spotify.com/album/6VsJamdhvYKcnpwHAKULI0) | 6:46 | 2023-08-08 | 2024-07-24 |

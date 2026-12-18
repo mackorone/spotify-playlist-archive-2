@@ -4,7 +4,7 @@
 
 > Wekelijkse update met de beste Indie releases\. Cover: Ão
 
-1,094 songs - 2 day 16 hr 0 min
+1,097 songs - 2 day 16 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -110,6 +110,7 @@
 | [bell jar](https://open.spotify.com/track/6wRrsvclCs5MZahgt7qRFc) | [Kids With Buns](https://open.spotify.com/artist/1HF3WeoXOBYHlVkLn20lXz) | [bell jar](https://open.spotify.com/album/32gMJGPuIhnJKaqPJDME26) | 3:56 | 2026-10-19 |  |
 | [Beluga In The Seine](https://open.spotify.com/track/37ccTgeR7XHUbEX8aKTSfU) | [Thomas Azier](https://open.spotify.com/artist/6AE7CSJUwDMnTXV4yKVLLv) | [Beluga In The Seine](https://open.spotify.com/album/6oyynCuZeZvBhrZWyQ4dpO) | 3:46 | 2026-10-29 |  |
 | [Benjamin](https://open.spotify.com/track/4v7NvcYqZrlfmWmH8ZYUsz) | [Willie J Healey](https://open.spotify.com/artist/4T4JE09FOmRgv2Wzb6JaOR) | [Benjamin](https://open.spotify.com/album/5YoD2IL272Cl7rWY64sOjq) | 2:24 | 2026-10-29 |  |
+| [Berlin](https://open.spotify.com/track/6s3ap4N3lGR9FHn5CHlVeX) | [Dressed Like Boys](https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp) | [Berlin](https://open.spotify.com/album/72i9x7OtwEFNWCdDkIvYnF) | 3:49 | 2026-12-17 |  |
 | [best friend](https://open.spotify.com/track/1BFTlJ91YfLazekBNidC9m) | [Kids With Buns](https://open.spotify.com/artist/1HF3WeoXOBYHlVkLn20lXz) | [best friend](https://open.spotify.com/album/5wWKRuXHiLjR3OFCLFEv3m) | 3:15 | 2026-08-24 | 2026-11-10 |
 | [Best Guess](https://open.spotify.com/track/4zZ1V5x9lvKz2KGpAOP8SV) | [Lucy Dacus](https://open.spotify.com/artist/07D1Bjaof0NFlU32KXiqUP) | [Best Guess](https://open.spotify.com/album/7mer2hSbDhEeC6lJvhoSfa) | 4:00 | 2025-02-17 | 2025-04-18 |
 | [Best of Our Possible Lives](https://open.spotify.com/track/1KVdGIfXjx0AfFqyVIMXAX) | [Boy Golden](https://open.spotify.com/artist/4oNZapwLKDfR92AX7LbRk1) | [Best of Our Possible Lives](https://open.spotify.com/album/7sMzhU19W3Kmjj8SAm3lVC) | 3:08 | 2026-02-13 | 2026-05-09 |
@@ -311,6 +312,7 @@
 | [Fable](https://open.spotify.com/track/1e0vsza0hIVYv9Mkz542qn) | [Gigi Perez](https://open.spotify.com/artist/1iCnM8foFssWlPRLfAbIwo) | [Fable](https://open.spotify.com/album/74JuKBkLUssHnghX4WusJw) | 4:21 | 2024-11-06 | 2025-01-24 |
 | [Fade Into You](https://open.spotify.com/track/1e1eEwrEB10AS63wLn5GQ9) | [Leah Rye](https://open.spotify.com/artist/2rmiadqAd2xyJUVLbCnWvn) | [Fade Into You](https://open.spotify.com/album/3c9SQJHK76DoMQ7xSdwBIj) | 3:16 | 2025-08-29 | 2025-11-04 |
 | [Fancy Cars](https://open.spotify.com/track/4y67qOcBnfLNzySY6b1nhW) | [The Grey Pants](https://open.spotify.com/artist/6gQ7lK3KKdRqyxQyk4kcS9) | [Fancy Cars](https://open.spotify.com/album/3LaWLv7rT8pkakI7Cnlg7E) | 2:32 | 2025-02-17 | 2025-05-07 |
+| [Faust](https://open.spotify.com/track/5x4XiwBzu9OYevctf2fKrv) | [Eosine](https://open.spotify.com/artist/0Md3VgBtmaO6hemIn4gIIP) | [Faust](https://open.spotify.com/album/4jAH3x1GpC3cWRG6vgvkqu) | 4:16 | 2026-12-17 |  |
 | [Favorite Person](https://open.spotify.com/track/173fPfGcG00V2L3zAem3fQ) | [FUZZY TEETH](https://open.spotify.com/artist/1xcEmLnArCFePsauK1EYuE) | [Favorite Person](https://open.spotify.com/album/3cev3QelnLo10qUfprhhic) | 3:09 | 2025-04-25 | 2025-07-05 |
 | [FEARLESS](https://open.spotify.com/track/7gfmAb2FDkPQICIU0i7w25) | [Banji](https://open.spotify.com/artist/1Wzrxc6IyOzgMhxtaUeLZc) | [FEARLESS](https://open.spotify.com/album/1WAXqgo32TqPTy5gqzJQU8) | 4:03 | 2026-11-30 |  |
 | [Feels Right](https://open.spotify.com/track/0DBoPzmkOR9XdAUy3RgvtH) | [Zimmer90](https://open.spotify.com/artist/7cViIoKAQrjHURdxb9ACCX) | [Feels Right](https://open.spotify.com/album/7Dgjb7GxypoHyoiXZPUDAj) | 3:09 | 2026-09-28 | 2026-12-15 |
@@ -515,6 +517,7 @@
 | [Kaleidoscope](https://open.spotify.com/track/2AmmNNrgRTKxLCliZaTGUH) | [CHARLOT](https://open.spotify.com/artist/4jwyHfEELByxcUm6JEP5yC) | [Kaleidoscope](https://open.spotify.com/album/6ZgcinB5KSfxxiTbMBO59U) | 3:22 | 2024-06-24 | 2024-09-20 |
 | [Kaleidoscope Eyes](https://open.spotify.com/track/3RKrbJIppvkKbfqltaSOgo) | [Kiki Annette](https://open.spotify.com/artist/2M1xxVsfnDhcmP8wGmjFB8) | [Kaleidoscope Eyes](https://open.spotify.com/album/7MqL14X34ldt6xyXNj7637) | 3:58 | 2025-12-16 | 2026-03-17 |
 | [Keep On Calling](https://open.spotify.com/track/1QrxdJdAnMERuHL4pE5WDj) | [Donkey Kid](https://open.spotify.com/artist/2FJBOBjXqWC5s3kDfs9nY4) | [Heavyweight Champion](https://open.spotify.com/album/4lwGU1857xh1ukKDey2zJl) | 2:23 | 2024-10-23 | 2025-01-10 |
+| [Keeping It Light](https://open.spotify.com/track/2B1Z66rZMgzAZLdo8Rklvb) | [Sarah Julia](https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ) | [Keeping It Light](https://open.spotify.com/album/1dJSr69DIlgS6trwAvGRQ0) | 2:46 | 2026-12-17 |  |
 | [Ken Ness](https://open.spotify.com/track/4dHD9elSqv5DW4VbIcVzey) | [Roufaida](https://open.spotify.com/artist/6Pvn7lx3CHZLtiYcxqateL) | [Ken Ness](https://open.spotify.com/album/4Tf8ZEL2esrZ7JclvS6FWi) | 2:45 | 2025-05-16 | 2025-08-05 |
 | [Kevin Bacon](https://open.spotify.com/track/4IfYKfLnlTFuNQKUBIRnnV) | [Earldridge](https://open.spotify.com/artist/1071DpFPZNIXO0xPakaNJ6) | [Kevin Bacon](https://open.spotify.com/album/3pfxyDIm0KYeFpoRIqWLyY) | 2:30 | 2026-08-24 | 2026-11-10 |
 | [Killing Time](https://open.spotify.com/track/5faNmEw9yCofUMkLSkdB9t) | [Judy Blank](https://open.spotify.com/artist/2Kqa4BYcpEq4KXX9fYmRpH) | [Killing Time](https://open.spotify.com/album/3gck5lYZG61SN078f9d67Z) | 2:49 | 2025-04-25 | 2025-07-05 |
@@ -608,7 +611,7 @@
 | [Messy](https://open.spotify.com/track/6v6O07aMwdAkBtEuviGe33) | [Lola Young](https://open.spotify.com/artist/67FB4n52MgexGQIG8s0yUH) | [Messy](https://open.spotify.com/album/2ZA9At0a1IsXTyL8nInUBS) | 4:44 | 2024-11-27 | 2025-01-24 |
 | [Messy](https://open.spotify.com/track/3RvSjbvhpFo9ErxDiwhNtv) | [Áslaug](https://open.spotify.com/artist/1y11BpoSKV2cOGKk8TFVOz) | [Messy](https://open.spotify.com/album/6FvhY4QWJsLIHI6cVtg25v) | 2:41 | 2024-12-18 | 2025-02-28 |
 | [Metal](https://open.spotify.com/track/6KF6TkyYpEWKg6BZ3OYJz7) | [The Beths](https://open.spotify.com/artist/7DjwIxbe8kpw4pqnzAMoin) | [Metal](https://open.spotify.com/album/4xjNfpHmPjhl2coRgNWvOz) | 4:43 | 2025-05-01 | 2025-07-11 |
-| [Mid Air](https://open.spotify.com/track/1OmqyR7qRqz0GLO8dqWRaG) | [Roufaida](https://open.spotify.com/artist/6Pvn7lx3CHZLtiYcxqateL) | [Coming Up For Air \(Extended\)](https://open.spotify.com/album/3GMVNgjwgup635OW6J5BvV) | 2:42 | 2026-10-09 |  |
+| [Mid Air](https://open.spotify.com/track/1OmqyR7qRqz0GLO8dqWRaG) | [Roufaida](https://open.spotify.com/artist/6Pvn7lx3CHZLtiYcxqateL) | [Coming Up For Air \(Extended\)](https://open.spotify.com/album/3GMVNgjwgup635OW6J5BvV) | 2:42 | 2026-10-09 | 2026-12-18 |
 | [Midnight](https://open.spotify.com/track/0K69bmjZwfIXmlnFN43SgS) | [James Blake](https://open.spotify.com/artist/53KwLdlmrlCelAZMaLVZqU), [Lil Yachty](https://open.spotify.com/artist/6icQOAFXDZKsumw3YXyusw) | [Bad Cameo](https://open.spotify.com/album/5zncNknK8hrQyTTVWpUyAf) | 4:58 | 2024-07-09 | 2024-10-24 |
 | [Midnight Blue](https://open.spotify.com/track/2Zfh0bnkS97vV49COMVgMB) | [Paper Planes](https://open.spotify.com/artist/432wkHSzPV1QWA9A9Ioz6h) | [Midnight Blue](https://open.spotify.com/album/1OjUL0y8s2IhPryAFjT0gf) | 2:00 | 2026-07-30 | 2026-10-20 |
 | [Midnight Shining](https://open.spotify.com/track/3mYsAOZUuqeqVwQw0BAdgv) | [Lykke Li](https://open.spotify.com/artist/6oBm8HB0yfrIc9IHbxs6in) | [Midnight Shining](https://open.spotify.com/album/3fCh7BiO2OHPrZvjhVGvNP) | 3:32 | 2024-09-05 | 2024-11-07 |
@@ -881,7 +884,7 @@
 | [Still In Love](https://open.spotify.com/track/1B3YSc9Pgkf3S1ly3ks7kO) | [Chezile](https://open.spotify.com/artist/1EmdfupUQDpXOcb4Nj2mBH) | [Still In Love](https://open.spotify.com/album/43semGRPVsd8ctl3R19FGS) | 2:41 | 2024-12-18 | 2025-02-28 |
 | [Stolen Valor](https://open.spotify.com/track/0BTAdEtKSG7qtaeXqBBJTQ) | [Hudson Freeman](https://open.spotify.com/artist/6k3W2iGuRZrhUnfVZOMQo8), [The Bedroomer](https://open.spotify.com/artist/40nN0AtXvLlPJMnUX7B7SB) | [Stolen Valor / Leash](https://open.spotify.com/album/0bZNmJamdgaE43DEou6ms0) | 2:33 | 2026-03-20 | 2026-04-17 |
 | [Stonewall Riots Forever](https://open.spotify.com/track/3Ozml8RxFfvpqPrGKzU87x) | [Dressed Like Boys](https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp) | [Stonewall Riots Forever](https://open.spotify.com/album/5a7UNqcVVkbZybijRntt5P) | 3:58 | 2025-06-20 | 2025-08-30 |
-| [Stop Met Praten](https://open.spotify.com/track/6sbCSfOQgr2yZoZSNdO5tM) | [Wende](https://open.spotify.com/artist/3SCB3V2d5Loauz5tfo6Y5G) | [Stop Met Praten](https://open.spotify.com/album/6ypLwgh46iVPREwiTsrgBV) | 3:24 | 2026-10-09 |  |
+| [Stop Met Praten](https://open.spotify.com/track/6sbCSfOQgr2yZoZSNdO5tM) | [Wende](https://open.spotify.com/artist/3SCB3V2d5Loauz5tfo6Y5G) | [Stop Met Praten](https://open.spotify.com/album/6ypLwgh46iVPREwiTsrgBV) | 3:24 | 2026-10-09 | 2026-12-18 |
 | [Stop The Party](https://open.spotify.com/track/0YGrYTiDlwMtHsZZSq1mYX) | [Zo Lief](https://open.spotify.com/artist/655lv153aeepabVfhjnGwq) | [Stop The Party](https://open.spotify.com/album/2SdMopCSHVwbtAevQgt90X) | 3:12 | 2025-02-07 | 2025-04-12 |
 | [Strange Rooms](https://open.spotify.com/track/2I5r34P8jfleAwAGOLaHbY) | [Bianca Steck](https://open.spotify.com/artist/1Ej7cHu5IXgMuHaz6mLesJ) | [The Joy of Coincidences](https://open.spotify.com/album/4c2E4n34cBqGr2kVzSmDD6) | 3:20 | 2025-03-13 | 2025-05-17 |
 | [Strongest Girl](https://open.spotify.com/track/4kjgZBKYqcawEEPrKVMleZ) | [Few Bits](https://open.spotify.com/artist/6z5v5w5cm1HaNkQbO6V2Pc) | [Strongest Girl](https://open.spotify.com/album/6V6ikokpSTTqRoa0ZySpTu) | 3:27 | 2025-04-11 | 2025-06-27 |
@@ -997,7 +1000,7 @@
 | [Tomorrow was nice](https://open.spotify.com/track/4dXI5R9kWAd0LRjJbjr6NT) | [Syot](https://open.spotify.com/artist/6V6o5XTZuofACOywfTHsim) | [Tomorrow was nice](https://open.spotify.com/album/2nj52gz406Xg1XEGc1DFfQ) | 3:12 | 2026-12-07 |  |
 | [Too Good To Go](https://open.spotify.com/track/2rccADxloadlIfECZPCWcP) | [Pitou](https://open.spotify.com/artist/27aUOc2h4pz72oZen497Va) | [Too Good To Go](https://open.spotify.com/album/2jmehVwp4WWmsV3l2um1tp) | 3:16 | 2025-09-19 | 2025-11-04 |
 | [too late](https://open.spotify.com/track/05mx8Fh7aWVMmYIxT9eoBu) | [Juney Boy](https://open.spotify.com/artist/4OwdeZBCSGtdhopP20sGaq) | [too late](https://open.spotify.com/album/6peOnkd4LW2ut1b2xgnAUJ) | 3:10 | 2026-09-18 | 2026-11-24 |
-| [Touchdown](https://open.spotify.com/track/3rEVddu309s1q60xAEB7AE) | [Sarah Julia](https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ) | [The Fear That This Is Real](https://open.spotify.com/album/59eUZ7LL95OYdNB2nxbsE4) | 3:52 | 2026-10-09 |  |
+| [Touchdown](https://open.spotify.com/track/3rEVddu309s1q60xAEB7AE) | [Sarah Julia](https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ) | [The Fear That This Is Real](https://open.spotify.com/album/59eUZ7LL95OYdNB2nxbsE4) | 3:52 | 2026-10-09 | 2026-12-18 |
 | [Townies](https://open.spotify.com/track/2deA4WXDrTa7jAZuaIAeqo) | [Wednesday](https://open.spotify.com/artist/4j7DrazfBZLLD0OrVoAtEe) | [Bleeds](https://open.spotify.com/album/29HKbQ2pgXgElTnH66mFXK) | 3:15 | 2025-09-19 | 2026-01-20 |
 | [Toy Heart](https://open.spotify.com/track/0y9CKIUQGBPdeTU3Mjo389) | [Judy Blank](https://open.spotify.com/artist/2Kqa4BYcpEq4KXX9fYmRpH) | [Toy Heart](https://open.spotify.com/album/0af3f7ejJ7Y3nsLhVnvc9I) | 3:17 | 2025-06-05 | 2025-08-30 |
 | [transmitter park](https://open.spotify.com/track/576K97eUCsvI11BrVeke6L) | [SOAK](https://open.spotify.com/artist/4PLsMEk2DCRVlVL2a9aZAv) | [transmitter park](https://open.spotify.com/album/31ZC0ogwjW2blrxiYc2C5s) | 4:19 | 2026-11-23 |  |

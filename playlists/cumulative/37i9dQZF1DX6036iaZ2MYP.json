@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-07-19",
-  "description": "Tracks popping off in the Afro scene. Cover: Blaqbonez",
+  "description": "Tracks popping off in the Afro scene. Cover: Seyi Vibez",
   "name": "Afro Station",
   "tracks": [
     {
@@ -7234,7 +7234,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 218426,
       "name": "C\u00e9libataire RMX",
       "url": "https://open.spotify.com/track/6h0sXZD5KqYzOEwFDrx6Yh"
@@ -7274,7 +7274,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 180462,
       "name": "D GA",
       "url": "https://open.spotify.com/track/2TxXO0GXIOCHkwRR35q4vP"
@@ -10074,7 +10074,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 202800,
       "name": "FAIS-LE",
       "url": "https://open.spotify.com/track/6H3gdu9QKhz1MA1VCiPZZa"
@@ -15395,6 +15395,28 @@
     },
     {
       "album": {
+        "name": "SWAGUU (DELUXE)",
+        "url": "https://open.spotify.com/album/7hJoEolpazuYeutOKmYwa0"
+      },
+      "artists": [
+        {
+          "name": "Seyi Vibez",
+          "url": "https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx"
+        },
+        {
+          "name": "Burna Boy",
+          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146916,
+      "name": "Korin (feat. Burna Boy)",
+      "url": "https://open.spotify.com/track/3DeUqiIXw3wKmSdBnkHcBT"
+    },
+    {
+      "album": {
         "name": "KOTAZO",
         "url": "https://open.spotify.com/album/4ANPCTkNHDplYtmYrXtvBz"
       },
@@ -15406,7 +15428,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 143665,
       "name": "KOTAZO",
       "url": "https://open.spotify.com/track/1GmSubrnhKGhnXzUbXrAY5"
@@ -15892,7 +15914,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 194666,
       "name": "Let Go",
       "url": "https://open.spotify.com/track/622XrlWoVI292A0lCYDOSQ"
@@ -18298,6 +18320,24 @@
       "duration_ms": 146333,
       "name": "Miel (feat. Lisandro Cuxi)",
       "url": "https://open.spotify.com/track/5s0A1dh578tudMzR8mNnfU"
+    },
+    {
+      "album": {
+        "name": "Milano",
+        "url": "https://open.spotify.com/album/0mm5maHoIuA2V1ba9kdEeG"
+      },
+      "artists": [
+        {
+          "name": "H Magnum",
+          "url": "https://open.spotify.com/artist/63hFhXYW3r2q8uW2Rf3LUw"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142862,
+      "name": "Milano",
+      "url": "https://open.spotify.com/track/70wERKjk09I7vaasW8W6OE"
     },
     {
       "album": {
@@ -21902,7 +21942,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 173793,
       "name": "Paloma",
       "url": "https://open.spotify.com/track/7de8ycOzZhRiIzDWAV3XKV"
@@ -22624,6 +22664,24 @@
       "duration_ms": 132857,
       "name": "Petit jeu",
       "url": "https://open.spotify.com/track/3jTEyLRWyCyPiJLDeGZvS0"
+    },
+    {
+      "album": {
+        "name": "Petite chemise",
+        "url": "https://open.spotify.com/album/7rgsOIrziSWiUL2iy7DeQr"
+      },
+      "artists": [
+        {
+          "name": "Dertay",
+          "url": "https://open.spotify.com/artist/5xSXFYJ9xBDUBxF5VUKDZR"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161053,
+      "name": "Petite chemise",
+      "url": "https://open.spotify.com/track/1hiu7TilQYFkYBRtkfp1qn"
     },
     {
       "album": {
@@ -24489,6 +24547,24 @@
     },
     {
       "album": {
+        "name": "Saint-James",
+        "url": "https://open.spotify.com/album/2VPTCNvukWErz35AixI7v2"
+      },
+      "artists": [
+        {
+          "name": "Kokosvoice",
+          "url": "https://open.spotify.com/artist/2z7DJIoCCkzCqCjBhKXzHB"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153003,
+      "name": "Saint-James",
+      "url": "https://open.spotify.com/track/1LMWz1rzW127SgSFJsMkWW"
+    },
+    {
+      "album": {
         "name": "Sama Love",
         "url": "https://open.spotify.com/album/5DI8jHVJnmdoxQptUC5PR1"
       },
@@ -24836,7 +24912,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 174915,
       "name": "Sebele",
       "url": "https://open.spotify.com/track/6onJHCNAZoY9aOrPF3dyrK"
@@ -25044,6 +25120,46 @@
       "duration_ms": 249533,
       "name": "SETE (feat. Young Stunna & Blxckie)",
       "url": "https://open.spotify.com/track/5mXZz0tXIToxu3HRohrdSK"
+    },
+    {
+      "album": {
+        "name": "Ils vont comprendre partie II",
+        "url": "https://open.spotify.com/album/6hJjEDVteqRmpCOsHSUeyI"
+      },
+      "artists": [
+        {
+          "name": "Hulk",
+          "url": "https://open.spotify.com/artist/2D2Wm1oAJrDRzXVzxkyBOE"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141000,
+      "name": "Sexy Dance",
+      "url": "https://open.spotify.com/track/7ba8vqFV6rx9azVl9kXyh8"
+    },
+    {
+      "album": {
+        "name": "Odyss\u00e9e",
+        "url": "https://open.spotify.com/album/44Px0PDTlB8sZixfvinebP"
+      },
+      "artists": [
+        {
+          "name": "Diesel Gucci",
+          "url": "https://open.spotify.com/artist/3ZTd2WDHj0fn67xpiQ9DEi"
+        },
+        {
+          "name": "Rebo",
+          "url": "https://open.spotify.com/artist/5hfWGpLBqAOqZxb59eiXBb"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209142,
+      "name": "Sexy Lady Boss",
+      "url": "https://open.spotify.com/track/0ivHn8CL8kZ2LvWdPU5YN2"
     },
     {
       "album": {
@@ -30124,6 +30240,28 @@
       "duration_ms": 133846,
       "name": "Zombie",
       "url": "https://open.spotify.com/track/45deBBy7lInAwEixnK3gwX"
+    },
+    {
+      "album": {
+        "name": "ZONGA",
+        "url": "https://open.spotify.com/album/3sMJBpMOl4b0yyIyQz8eJ6"
+      },
+      "artists": [
+        {
+          "name": "Danilo",
+          "url": "https://open.spotify.com/artist/0nztDFQzc7SwCIGZnvDIJ7"
+        },
+        {
+          "name": "Sins",
+          "url": "https://open.spotify.com/artist/4pgGpt1oWR7yDcKWJqtVSa"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123025,
+      "name": "ZONGA",
+      "url": "https://open.spotify.com/track/1fxWjSSdGwREDbt4VLgwI0"
     },
     {
       "album": {

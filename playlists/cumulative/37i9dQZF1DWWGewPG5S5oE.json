@@ -2651,6 +2651,28 @@
     },
     {
       "album": {
+        "name": "Eiderdown",
+        "url": "https://open.spotify.com/album/1D0knm5K5h4eEAYO9Obrq6"
+      },
+      "artists": [
+        {
+          "name": "Gary Burton",
+          "url": "https://open.spotify.com/artist/4iovNkf44dsELmo3E7XSKX"
+        },
+        {
+          "name": "Makoto Ozone",
+          "url": "https://open.spotify.com/artist/7Gv9weyLTeDrDjABqHnged"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 394000,
+      "name": "Eiderdown",
+      "url": "https://open.spotify.com/track/4PE4bBUTYLDizatOzAO3qa"
+    },
+    {
+      "album": {
         "name": "Elephant Ride",
         "url": "https://open.spotify.com/album/2g1S2HLTWJneH3bwd9LJcS"
       },

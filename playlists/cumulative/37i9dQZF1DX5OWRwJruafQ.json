@@ -2886,7 +2886,7 @@
       ],
       "date_added": "2025-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 168776,
       "name": "California",
       "url": "https://open.spotify.com/track/1SlT79Pmk6vTiyO8l7bEdB"
@@ -5938,7 +5938,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 135600,
       "name": "Gallan",
       "url": "https://open.spotify.com/track/0f5y8mwWhQqhGdHVdQBqvL"
@@ -10017,6 +10017,32 @@
     },
     {
       "album": {
+        "name": "Protocol",
+        "url": "https://open.spotify.com/album/4BaK71iGJEthJ5EQEfRryX"
+      },
+      "artists": [
+        {
+          "name": "Pardeep Sran",
+          "url": "https://open.spotify.com/artist/4LUGmBDuNtbBZp5naOMEnC"
+        },
+        {
+          "name": "Chairmxn",
+          "url": "https://open.spotify.com/artist/6WFzHTKjGgljtpw1VeI7uq"
+        },
+        {
+          "name": "Gaiphy",
+          "url": "https://open.spotify.com/artist/0skC3fyzwvZzjtrJ4iUP7B"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164347,
+      "name": "Leeli Feeli",
+      "url": "https://open.spotify.com/track/7sLFWUX1dGel8vRovcwxLB"
+    },
+    {
+      "album": {
         "name": "FREQUENCY",
         "url": "https://open.spotify.com/album/2B8ILNOLWIPtbIe5S1TC36"
       },
@@ -11850,6 +11876,32 @@
       "duration_ms": 164926,
       "name": "No Break",
       "url": "https://open.spotify.com/track/2SZITw2QApFPMHNoETt9sN"
+    },
+    {
+      "album": {
+        "name": "RICH and RUTHLESS",
+        "url": "https://open.spotify.com/album/7mQvtea2NoeVxcnjRQzlxy"
+      },
+      "artists": [
+        {
+          "name": "BIG KAY SMG",
+          "url": "https://open.spotify.com/artist/0z4Mzficie9vUzDmz4Hy9G"
+        },
+        {
+          "name": "Baggh-e SMG",
+          "url": "https://open.spotify.com/artist/4eu7AyzvnafwOygTQlfAMu"
+        },
+        {
+          "name": "Farmaan SMG",
+          "url": "https://open.spotify.com/artist/3yXzSYXBOTZ0m1QAfjlzKK"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253333,
+      "name": "NO BROKE ENERGY",
+      "url": "https://open.spotify.com/track/0u3H2jcxlds6dIuStlTGmg"
     },
     {
       "album": {

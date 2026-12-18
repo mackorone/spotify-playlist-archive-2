@@ -4,7 +4,7 @@
 
 > Pop classics and show tunes, sung by legendary classical voices\. Cover: Andrea Bocelli
 
-110 songs - 7 hr 13 min
+111 songs - 7 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -33,6 +33,7 @@
 | [Crazy](https://open.spotify.com/track/3tqtR1LaMZBjGn1cpnEU31) | [Kevin Olusola](https://open.spotify.com/artist/4RPUSziPHrjcBUEfIUcb2I) | [I Feel Misunderstood / Crazy](https://open.spotify.com/album/3oMSMNkUr4RDZMpvuVvERd) | 3:27 | 2025-04-24 |  |
 | [Da Stanotte in Poi \(From This Moment On\)](https://open.spotify.com/track/0Vx5TgS1ezxuCOI968BtdD) | [Andrea Bocelli](https://open.spotify.com/artist/3EA9hVIzKfFiQI0Kikz2wo), [Shania Twain](https://open.spotify.com/artist/5e4Dhzv426EvQe3aDb64jL) | [Da Stanotte in Poi \(From This Moment On\)](https://open.spotify.com/album/4gQwBDAQJ1xY3CDhdQuND4) | 3:57 | 2024-08-22 |  |
 | [Da Stanotte in Poi \(From This Moment On\) \- Christmas version](https://open.spotify.com/track/5evg7Ca0uMSwgL3FcKl60O) | [Andrea Bocelli](https://open.spotify.com/artist/3EA9hVIzKfFiQI0Kikz2wo), [Shania Twain](https://open.spotify.com/artist/5e4Dhzv426EvQe3aDb64jL) | [Duets \(30th Anniversary / Deluxe\)](https://open.spotify.com/album/3UEzA6DDImhecCAzqNyQ01) | 3:55 | 2024-11-29 | 2026-11-06 |
+| [Die tote Stadt, Op\. 12, Act 2: Korngold: Die tote Stadt, Op\. 12, Act 2 “Mein Sehnen, Mein Wähnen” \(Fritz\)](https://open.spotify.com/track/4xoVW1mmyA7XDFIZ6xZtD0) | [Erich Wolfgang Korngold](https://open.spotify.com/artist/3UaJz1tq0BBPzJBPgkBarb), [Vasil Garvanliev](https://open.spotify.com/artist/0n0WJa2PTpZyrjXRcu4wxZ), [Steven Mercurio](https://open.spotify.com/artist/1tVeyHElHwol59M1EPwQHD), [Czech National Symphony Orchestra](https://open.spotify.com/artist/4QwB1zntRnSrgqcqqnDwAX) | [Korngold: Die tote Stadt, Op\. 12, Act 2 “Mein Sehnen, Mein Wähnen” \(Fritz\)](https://open.spotify.com/album/535eU6hKf6sOCS1L6qRWqM) | 5:04 | 2026-12-18 |  |
 | [Dream of U](https://open.spotify.com/track/6wHhTuGTQwqPTeRLWA7GvH) | [Sumi Jo](https://open.spotify.com/artist/2QJJHCdkMmlbff1beZnAz6), [Danny Koo](https://open.spotify.com/artist/4M76P0tK97Ia9zTOz8wWOn) | [Dream of U](https://open.spotify.com/album/74n6VZllwlAOnxzgNEtpET) | 3:40 | 2024-11-29 |  |
 | [Emmanuele](https://open.spotify.com/track/53H03MbGUchFex0NCgvDfV) | [Abel Selaocoe](https://open.spotify.com/artist/44LUiqh2zLIWA4UPdPmvWU), [Manchester Collective](https://open.spotify.com/artist/3lKEPxsPZ93hB82heiqzvQ), [Fred Thomas](https://open.spotify.com/artist/2cMHrbqpNV9o2nWfi2uypr), [Alan Keary](https://open.spotify.com/artist/6KuGCMBdiLwGRWZE9xAmVe), [Sidiki Dembele](https://open.spotify.com/artist/7wrsYyNdxtOj6XOUv4bx2H), [Dudù Kouate](https://open.spotify.com/artist/0Xo3oN2nAmlPHaMBePP96w) | [Emmanuele](https://open.spotify.com/album/51ioIkdx1PrT6qxBrntonT) | 4:49 | 2024-11-08 |  |
 | [En Aranjuez Con Tu Amor](https://open.spotify.com/track/1YO3Bwr2S9kTfdkCu56qUx) | [Il Divo](https://open.spotify.com/artist/3KNZ9AOjBajjmr6ZR2VGfl) | [Ancora](https://open.spotify.com/album/79iT83MLmTgVXfW5ZqJZNI) | 3:50 | 2021-09-24 |  |

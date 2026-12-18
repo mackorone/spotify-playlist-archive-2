@@ -1,12 +1,12 @@
 {
   "description": "Train insane with these Bollywood tracks.",
-  "num_followers": 366261,
+  "num_followers": 366393,
   "original_name": "Bollywood Workout",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIrArwUXoeHACh/kFo2aqV0dGZjy",
+  "snapshot_id": "AAAAAEKY3AWyr1zWc+EhDUuORTOm3YGU",
   "tracks": [
     {
       "added_at": "2026-12-07 09:44:33",
@@ -235,18 +235,22 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
-        "name": "Roddy Theme (From \"Jailer 2\")",
-        "url": "https://open.spotify.com/album/5jT7IJGZZP7sTvkOjgkGBa"
+        "name": "Malang (Title Track) [From \"Malang - Unleash The Madness\"]",
+        "url": "https://open.spotify.com/album/6mMs3cpaMLQP3cOLG4wYRy"
       },
       "artists": [
         {
-          "name": "Anirudh Ravichander",
-          "url": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
+          "name": "Ved Sharma",
+          "url": "https://open.spotify.com/artist/7uX1emIGgmfAgtHNRAK50Z"
+        },
+        {
+          "name": "Kunaal Vermaa",
+          "url": "https://open.spotify.com/artist/52XgeWw24o4klNdfwvB0Vx"
         }
       ],
-      "duration_ms": 111130,
-      "name": "Roddy Theme (From \"Jailer 2\")",
-      "url": "https://open.spotify.com/track/1qVgZG8xB1nctGT3Hc6M3Y"
+      "duration_ms": 287374,
+      "name": "Malang (Title Track) [From \"Malang - Unleash The Madness\"]",
+      "url": "https://open.spotify.com/track/25MPTnqXQB1H6OkwSYUXWx"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -279,22 +283,18 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
-        "name": "Malang (Title Track) [From \"Malang - Unleash The Madness\"]",
-        "url": "https://open.spotify.com/album/6mMs3cpaMLQP3cOLG4wYRy"
+        "name": "Roddy Theme (From \"Jailer 2\")",
+        "url": "https://open.spotify.com/album/5jT7IJGZZP7sTvkOjgkGBa"
       },
       "artists": [
         {
-          "name": "Ved Sharma",
-          "url": "https://open.spotify.com/artist/7uX1emIGgmfAgtHNRAK50Z"
-        },
-        {
-          "name": "Kunaal Vermaa",
-          "url": "https://open.spotify.com/artist/52XgeWw24o4klNdfwvB0Vx"
+          "name": "Anirudh Ravichander",
+          "url": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
         }
       ],
-      "duration_ms": 287374,
-      "name": "Malang (Title Track) [From \"Malang - Unleash The Madness\"]",
-      "url": "https://open.spotify.com/track/25MPTnqXQB1H6OkwSYUXWx"
+      "duration_ms": 111130,
+      "name": "Roddy Theme (From \"Jailer 2\")",
+      "url": "https://open.spotify.com/track/1qVgZG8xB1nctGT3Hc6M3Y"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -1271,30 +1271,6 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
-        "name": "Muqabla (From \"Street Dancer 3D\")",
-        "url": "https://open.spotify.com/album/3cK9AtRTNgQNfb2WzyhyYW"
-      },
-      "artists": [
-        {
-          "name": "Yash Narvekar",
-          "url": "https://open.spotify.com/artist/4RlnRVxKm3jnUzOP4czbIK"
-        },
-        {
-          "name": "Parampara Tandon",
-          "url": "https://open.spotify.com/artist/1E6arsXf5Fgsnv9YpSzjpE"
-        },
-        {
-          "name": "Tanishk Bagchi",
-          "url": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt"
-        }
-      ],
-      "duration_ms": 176125,
-      "name": "Muqabla (From \"Street Dancer 3D\")",
-      "url": "https://open.spotify.com/track/28veUNu4veN0LOBVa0nFw8"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
         "name": "Hauli Hauli (From \"De De Pyaar De\")",
         "url": "https://open.spotify.com/album/7BaHZuSZetmYHSt6anOMQg"
       },
@@ -1319,6 +1295,30 @@
       "duration_ms": 209393,
       "name": "Hauli Hauli (From \"De De Pyaar De\")",
       "url": "https://open.spotify.com/track/60XrRbNjDMAGUZ2xLkU9W3"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
+        "name": "Muqabla (From \"Street Dancer 3D\")",
+        "url": "https://open.spotify.com/album/3cK9AtRTNgQNfb2WzyhyYW"
+      },
+      "artists": [
+        {
+          "name": "Yash Narvekar",
+          "url": "https://open.spotify.com/artist/4RlnRVxKm3jnUzOP4czbIK"
+        },
+        {
+          "name": "Parampara Tandon",
+          "url": "https://open.spotify.com/artist/1E6arsXf5Fgsnv9YpSzjpE"
+        },
+        {
+          "name": "Tanishk Bagchi",
+          "url": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt"
+        }
+      ],
+      "duration_ms": 176125,
+      "name": "Muqabla (From \"Street Dancer 3D\")",
+      "url": "https://open.spotify.com/track/28veUNu4veN0LOBVa0nFw8"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -1363,34 +1363,6 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
-        "name": "Ginny Weds Sunny (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0uV4f6bZkuwb6BW1dZ3EPC"
-      },
-      "artists": [
-        {
-          "name": "Mika Singh",
-          "url": "https://open.spotify.com/artist/5T2I75UlGBcWd5nVyfmL13"
-        },
-        {
-          "name": "Payal Dev",
-          "url": "https://open.spotify.com/artist/6FtZhorjCMfkaVJ7kKdmq7"
-        },
-        {
-          "name": "Neha Kakkar",
-          "url": "https://open.spotify.com/artist/5f4QpKfy7ptCHwTqspnSJI"
-        },
-        {
-          "name": "Badshah",
-          "url": "https://open.spotify.com/artist/0y59o4v8uw5crbN9M3JiL1"
-        }
-      ],
-      "duration_ms": 226615,
-      "name": "Sawan Mein Lag Gayi Aag",
-      "url": "https://open.spotify.com/track/6oloWgrErtc8dG2WiV55gn"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
         "name": "Heer Aasmani (From \"Fighter\")",
         "url": "https://open.spotify.com/album/7uVdci5Ztnlr9jIZU6p0cn"
       },
@@ -1415,6 +1387,34 @@
       "duration_ms": 204110,
       "name": "Heer Aasmani (From \"Fighter\")",
       "url": "https://open.spotify.com/track/68hDecrVQCvVtzcYcvFMJX"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
+        "name": "Ginny Weds Sunny (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/0uV4f6bZkuwb6BW1dZ3EPC"
+      },
+      "artists": [
+        {
+          "name": "Mika Singh",
+          "url": "https://open.spotify.com/artist/5T2I75UlGBcWd5nVyfmL13"
+        },
+        {
+          "name": "Payal Dev",
+          "url": "https://open.spotify.com/artist/6FtZhorjCMfkaVJ7kKdmq7"
+        },
+        {
+          "name": "Neha Kakkar",
+          "url": "https://open.spotify.com/artist/5f4QpKfy7ptCHwTqspnSJI"
+        },
+        {
+          "name": "Badshah",
+          "url": "https://open.spotify.com/artist/0y59o4v8uw5crbN9M3JiL1"
+        }
+      ],
+      "duration_ms": 226615,
+      "name": "Sawan Mein Lag Gayi Aag",
+      "url": "https://open.spotify.com/track/6oloWgrErtc8dG2WiV55gn"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -1535,8 +1535,8 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
-        "name": "One Name (From \"Rajini The Jailer 2\")",
-        "url": "https://open.spotify.com/album/4ozLDcJr1VbnHuNgUPa8AE"
+        "name": "They Call Him KING - King Theme (From \"King\")",
+        "url": "https://open.spotify.com/album/2KZaoN2wG6Vm0hSrptLXSJ"
       },
       "artists": [
         {
@@ -1544,25 +1544,13 @@
           "url": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
         },
         {
-          "name": "Saatvik G Rao",
-          "url": "https://open.spotify.com/artist/5Fgnpse5iLW3pcocaxZThz"
-        },
-        {
-          "name": "Raqueeb Alam",
-          "url": "https://open.spotify.com/artist/5DJ9Jdt2tfopA7eKuHCO4h"
-        },
-        {
-          "name": "J.V. Sudhanshu",
-          "url": "https://open.spotify.com/artist/1c8TcsYzbZiEJ0TcEP3NWq"
-        },
-        {
-          "name": "Lakshmi Meghana",
-          "url": "https://open.spotify.com/artist/50bnXBdKRT1GbiWGKS0YhN"
+          "name": "Heisenberg",
+          "url": "https://open.spotify.com/artist/3bsrlEbnX8sWwXlTe80RSr"
         }
       ],
-      "duration_ms": 204130,
-      "name": "One Name (From \"Rajini The Jailer 2\")",
-      "url": "https://open.spotify.com/track/7oiSJDOwRvdkYb18oDo436"
+      "duration_ms": 75093,
+      "name": "They Call Him KING - King Theme (From \"King\")",
+      "url": "https://open.spotify.com/track/7KKXCjrcxlLf69F3p9theL"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -1667,8 +1655,8 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
-        "name": "They Call Him KING - King Theme (From \"King\")",
-        "url": "https://open.spotify.com/album/2KZaoN2wG6Vm0hSrptLXSJ"
+        "name": "One Name (From \"Rajini The Jailer 2\")",
+        "url": "https://open.spotify.com/album/4ozLDcJr1VbnHuNgUPa8AE"
       },
       "artists": [
         {
@@ -1676,13 +1664,25 @@
           "url": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
         },
         {
-          "name": "Heisenberg",
-          "url": "https://open.spotify.com/artist/3bsrlEbnX8sWwXlTe80RSr"
+          "name": "Saatvik G Rao",
+          "url": "https://open.spotify.com/artist/5Fgnpse5iLW3pcocaxZThz"
+        },
+        {
+          "name": "Raqueeb Alam",
+          "url": "https://open.spotify.com/artist/5DJ9Jdt2tfopA7eKuHCO4h"
+        },
+        {
+          "name": "J.V. Sudhanshu",
+          "url": "https://open.spotify.com/artist/1c8TcsYzbZiEJ0TcEP3NWq"
+        },
+        {
+          "name": "Lakshmi Meghana",
+          "url": "https://open.spotify.com/artist/50bnXBdKRT1GbiWGKS0YhN"
         }
       ],
-      "duration_ms": 75093,
-      "name": "They Call Him KING - King Theme (From \"King\")",
-      "url": "https://open.spotify.com/track/7KKXCjrcxlLf69F3p9theL"
+      "duration_ms": 204130,
+      "name": "One Name (From \"Rajini The Jailer 2\")",
+      "url": "https://open.spotify.com/track/7oiSJDOwRvdkYb18oDo436"
     },
     {
       "added_at": "2026-12-07 09:44:33",

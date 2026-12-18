@@ -42,7 +42,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 270426,
       "name": "6 Trill",
       "url": "https://open.spotify.com/track/54i2UaE8PtXbOqa1yux100"
@@ -364,7 +364,7 @@
       ],
       "date_added": "2026-10-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 251688,
       "name": "Below the Clouds (Roselle Remix) - Instrumental",
       "url": "https://open.spotify.com/track/2g7aTWNPieRleZTmcid6We"
@@ -2443,6 +2443,36 @@
     },
     {
       "album": {
+        "name": "Richmond Hill",
+        "url": "https://open.spotify.com/album/05lHqOdXJpB4WcFORuEUU8"
+      },
+      "artists": [
+        {
+          "name": "Masta Ace & Marco Polo",
+          "url": "https://open.spotify.com/artist/1qSvRXIiuE4WuRUhZtsFXA"
+        },
+        {
+          "name": "Masta Ace",
+          "url": "https://open.spotify.com/artist/1wo9h8DP7M0M1orKuGZgWv"
+        },
+        {
+          "name": "Marco Polo",
+          "url": "https://open.spotify.com/artist/3FQVWA8Owd6lje2nMg1qcl"
+        },
+        {
+          "name": "Inspectah Deck",
+          "url": "https://open.spotify.com/artist/4OBbOrkD4geIjOLrICN3wO"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168364,
+      "name": "Hero",
+      "url": "https://open.spotify.com/track/2GADoqcW6DUCqKOw0hFIJM"
+    },
+    {
+      "album": {
         "name": "Richmond Hill (Deluxe)",
         "url": "https://open.spotify.com/album/7JtfLXwpLU5iJjUl9hnGih"
       },
@@ -2492,7 +2522,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 167321,
       "name": "Hero - Instrumental",
       "url": "https://open.spotify.com/track/4UAxfyZ9u0NIHLUqBvqqY0"
@@ -3102,6 +3132,40 @@
     {
       "album": {
         "name": "Richmond Hill",
+        "url": "https://open.spotify.com/album/05lHqOdXJpB4WcFORuEUU8"
+      },
+      "artists": [
+        {
+          "name": "Masta Ace & Marco Polo",
+          "url": "https://open.spotify.com/artist/1qSvRXIiuE4WuRUhZtsFXA"
+        },
+        {
+          "name": "Masta Ace",
+          "url": "https://open.spotify.com/artist/1wo9h8DP7M0M1orKuGZgWv"
+        },
+        {
+          "name": "Marco Polo",
+          "url": "https://open.spotify.com/artist/3FQVWA8Owd6lje2nMg1qcl"
+        },
+        {
+          "name": "Stricklin",
+          "url": "https://open.spotify.com/artist/0JCPpCYxezQzwzncFeuw9p"
+        },
+        {
+          "name": "Speech",
+          "url": "https://open.spotify.com/artist/0ATg66209dS5nFsvobJlRt"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184178,
+      "name": "Life Music",
+      "url": "https://open.spotify.com/track/3dZ4H5sKcblZ3aebEDJvBT"
+    },
+    {
+      "album": {
+        "name": "Richmond Hill",
         "url": "https://open.spotify.com/album/4LBpILPiB0gp6GTdTVeF3V"
       },
       "artists": [
@@ -3188,7 +3252,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 185249,
       "name": "Life Music - Instrumental",
       "url": "https://open.spotify.com/track/7l4jxQOFSW6q9dHtxgz5y7"
@@ -3344,7 +3408,7 @@
       ],
       "date_added": "2023-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 239887,
       "name": "Low Budget Allstars",
       "url": "https://open.spotify.com/track/7BoOgKHYSccK4riG6Dg7hp"
@@ -3966,7 +4030,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 221626,
       "name": "Nonstante Tutto",
       "url": "https://open.spotify.com/track/5SB9INtcGjzZIkUCDv04Fm"

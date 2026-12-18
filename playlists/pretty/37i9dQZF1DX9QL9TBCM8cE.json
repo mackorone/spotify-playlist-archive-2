@@ -1,12 +1,12 @@
 {
   "description": "Music from \"THE IDOLM@STER SHINY COLORS\". THE IDOLM@STER\u2122& \u00a9Bandai Namco Entertainment Inc.\n\n",
-  "num_followers": 30662,
+  "num_followers": 30663,
   "original_name": "THE IDOLM@STER SHINY COLORS",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAN+pdCcYzP1a30mJsmW3ImWgh5Rw",
+  "snapshot_id": "AAAAACDCB4d71wxRHQxCFFg8kWQ8GeL6",
   "tracks": [
     {
       "added_at": "2026-09-15 16:17:03",
@@ -324,13 +324,13 @@
       },
       "artists": [
         {
-          "name": "\u5e02\u5ddd\u96db\u83dc (CV.\u5ca1\u54b2\u7f8e\u4fdd)",
-          "url": "https://open.spotify.com/artist/6tmX0pNtuRyYat4zyxRTes"
+          "name": "\u6851\u5c71\u5343\u96ea (CV.\u829d\u5d0e\u5178\u5b50)",
+          "url": "https://open.spotify.com/artist/6R8tCdnZadSp7NbPv2VQSd"
         }
       ],
-      "duration_ms": 223766,
-      "name": "\u30cf\u30fc\u30c8\u30d5\u30eb\u30c7\u30a4 \u30cf\u30fc\u30c8\u30d5\u30eb\u30df\u30fc",
-      "url": "https://open.spotify.com/track/0d3QLFlNXW2HbyYzxD4wFP"
+      "duration_ms": 265766,
+      "name": "Sweet Boozy",
+      "url": "https://open.spotify.com/track/3EkdRcBEU0vV2qicOYCg9v"
     },
     {
       "added_at": "2026-09-15 16:17:03",
@@ -340,13 +340,13 @@
       },
       "artists": [
         {
-          "name": "\u6851\u5c71\u5343\u96ea (CV.\u829d\u5d0e\u5178\u5b50)",
-          "url": "https://open.spotify.com/artist/6R8tCdnZadSp7NbPv2VQSd"
+          "name": "\u5e02\u5ddd\u96db\u83dc (CV.\u5ca1\u54b2\u7f8e\u4fdd)",
+          "url": "https://open.spotify.com/artist/6tmX0pNtuRyYat4zyxRTes"
         }
       ],
-      "duration_ms": 265766,
-      "name": "Sweet Boozy",
-      "url": "https://open.spotify.com/track/3EkdRcBEU0vV2qicOYCg9v"
+      "duration_ms": 223766,
+      "name": "\u30cf\u30fc\u30c8\u30d5\u30eb\u30c7\u30a4 \u30cf\u30fc\u30c8\u30d5\u30eb\u30df\u30fc",
+      "url": "https://open.spotify.com/track/0d3QLFlNXW2HbyYzxD4wFP"
     },
     {
       "added_at": "2026-09-15 16:17:03",
@@ -495,22 +495,6 @@
     {
       "added_at": "2026-09-15 16:17:03",
       "album": {
-        "name": "THE IDOLM@STER SHINY COLORS FR@GMENT WING 06",
-        "url": "https://open.spotify.com/album/3AIhLQH8VCwfWRNY8CrwnL"
-      },
-      "artists": [
-        {
-          "name": "\u30b9\u30c8\u30ec\u30a4\u30e9\u30a4\u30c8",
-          "url": "https://open.spotify.com/artist/493MBQPclwtXx4zWgCalzd"
-        }
-      ],
-      "duration_ms": 251453,
-      "name": "Transcending The World",
-      "url": "https://open.spotify.com/track/7ki8aelo1r9mLmJx5ClQlT"
-    },
-    {
-      "added_at": "2026-09-15 16:17:03",
-      "album": {
         "name": "THE IDOLM@STER SHINY COLORS COLORFUL FE@THERS -Stella-",
         "url": "https://open.spotify.com/album/4LNCaJ2SQh27tRtaZGzmT9"
       },
@@ -527,18 +511,34 @@
     {
       "added_at": "2026-09-15 16:17:03",
       "album": {
-        "name": "THE IDOLM@STER SHINY COLORS \"CANVAS\" 06",
-        "url": "https://open.spotify.com/album/3EarCSn4p3bjZfE5dEvXFd"
+        "name": "THE IDOLM@STER SHINY COLORS FR@GMENT WING 06",
+        "url": "https://open.spotify.com/album/3AIhLQH8VCwfWRNY8CrwnL"
       },
       "artists": [
         {
-          "name": "\u30ce\u30af\u30c1\u30eb",
-          "url": "https://open.spotify.com/artist/2mEuo2oqjiInFkBJUOfsSc"
+          "name": "\u30b9\u30c8\u30ec\u30a4\u30e9\u30a4\u30c8",
+          "url": "https://open.spotify.com/artist/493MBQPclwtXx4zWgCalzd"
         }
       ],
-      "duration_ms": 201080,
-      "name": "\u5922\u304c\u5922\u3058\u3083\u306a\u304f\u306a\u308b\u305d\u306e\u65e5\u307e\u3067",
-      "url": "https://open.spotify.com/track/1tFHnPunvgQHFVXWcjLf99"
+      "duration_ms": 251453,
+      "name": "Transcending The World",
+      "url": "https://open.spotify.com/track/7ki8aelo1r9mLmJx5ClQlT"
+    },
+    {
+      "added_at": "2026-09-15 16:17:03",
+      "album": {
+        "name": "THE IDOLM@STER SHINY COLORS \"CANVAS\" 01",
+        "url": "https://open.spotify.com/album/6sAK3pEDDuGfgUmQR1op0w"
+      },
+      "artists": [
+        {
+          "name": "\u30a4\u30eb\u30df\u30cd\u30fc\u30b7\u30e7\u30f3\u30b9\u30bf\u30fc\u30ba",
+          "url": "https://open.spotify.com/artist/3yKaJ0XB0Wikqntdst6vld"
+        }
+      ],
+      "duration_ms": 319213,
+      "name": "Forward March!!!",
+      "url": "https://open.spotify.com/track/6aA13qFJgbuL1vG006gEvl"
     },
     {
       "added_at": "2026-09-15 16:17:03",
@@ -555,6 +555,122 @@
       "duration_ms": 229253,
       "name": "Happier",
       "url": "https://open.spotify.com/track/1UmHTmrLrkCVCWL7Zd9qYH"
+    },
+    {
+      "added_at": "2026-09-15 16:17:03",
+      "album": {
+        "name": "THE IDOLM@STER SHINY COLORS L@YERED WING 03 (2023 Version)",
+        "url": "https://open.spotify.com/album/6H0pUpoITkHIMVePzUGiUF"
+      },
+      "artists": [
+        {
+          "name": "\u30a2\u30f3\u30c6\u30a3\u30fc\u30ab",
+          "url": "https://open.spotify.com/artist/6NpkNdWFWIvQpS1GLvdQrY"
+        }
+      ],
+      "duration_ms": 249880,
+      "name": "abyss of conflict - 2023 Version",
+      "url": "https://open.spotify.com/track/6b7GQPqweKWFErkjF3iCL4"
+    },
+    {
+      "added_at": "2026-09-15 16:17:03",
+      "album": {
+        "name": "THE IDOLM@STER SHINY COLORS \"CANVAS\" 08",
+        "url": "https://open.spotify.com/album/1yHDHmI9GOKVa15ye4sYk8"
+      },
+      "artists": [
+        {
+          "name": "\u30b3\u30e1\u30c6\u30a3\u30c3\u30af",
+          "url": "https://open.spotify.com/artist/48UrAAuut2mSFi2k9KmV1c"
+        }
+      ],
+      "duration_ms": 215840,
+      "name": "\u5e73\u884c\u7dda\u306e\u7f8e\u5b66",
+      "url": "https://open.spotify.com/track/7JMVCpnVVjNsxGHgQKco4j"
+    },
+    {
+      "added_at": "2026-09-15 16:17:03",
+      "album": {
+        "name": "THE IDOLM@STER SHINY COLORS L@YERED WING 06",
+        "url": "https://open.spotify.com/album/0zgAxjnwrYfek0bxi2aISp"
+      },
+      "artists": [
+        {
+          "name": "\u30b9\u30c8\u30ec\u30a4\u30e9\u30a4\u30c8",
+          "url": "https://open.spotify.com/artist/493MBQPclwtXx4zWgCalzd"
+        }
+      ],
+      "duration_ms": 212533,
+      "name": "Timeless Shooting Star",
+      "url": "https://open.spotify.com/track/33svvagvZcmKa0GRyo3a4O"
+    },
+    {
+      "added_at": "2026-09-15 16:17:03",
+      "album": {
+        "name": "THE IDOLM@STER SHINY COLORS Synthe-Side 02",
+        "url": "https://open.spotify.com/album/7rg9RfJGUbH8aLeqHLGBst"
+      },
+      "artists": [
+        {
+          "name": "HO-KA-GO CLIMAX GIRLS",
+          "url": "https://open.spotify.com/artist/274c1FFqS8HAIeL7XgK0Hz"
+        },
+        {
+          "name": "\u30ce\u30af\u30c1\u30eb",
+          "url": "https://open.spotify.com/artist/2mEuo2oqjiInFkBJUOfsSc"
+        }
+      ],
+      "duration_ms": 265173,
+      "name": "\u76f8\u5408\u5b66\u820e",
+      "url": "https://open.spotify.com/track/5HvlTedUOfCe0vW7gk1SjL"
+    },
+    {
+      "added_at": "2026-09-15 16:17:03",
+      "album": {
+        "name": "THE IDOLM@STER SHINY COLORS PANOR@MA WING 08",
+        "url": "https://open.spotify.com/album/4fifEAU2mSmSaEXKccsjRF"
+      },
+      "artists": [
+        {
+          "name": "\u30b7\u30fc\u30ba",
+          "url": "https://open.spotify.com/artist/7HgWJK409CdFnu3OaK0NWZ"
+        }
+      ],
+      "duration_ms": 193913,
+      "name": "Bouncy Girl",
+      "url": "https://open.spotify.com/track/01q3ySvKVH3reucZ9Fgzp9"
+    },
+    {
+      "added_at": "2026-09-15 16:17:03",
+      "album": {
+        "name": "THE IDOLM@STER SHINY COLORS FR@GMENT WING 03 (2023 Version)",
+        "url": "https://open.spotify.com/album/3U2w2LF7VOu4U0JwDwwDoN"
+      },
+      "artists": [
+        {
+          "name": "\u30a2\u30f3\u30c6\u30a3\u30fc\u30ab",
+          "url": "https://open.spotify.com/artist/6NpkNdWFWIvQpS1GLvdQrY"
+        }
+      ],
+      "duration_ms": 350533,
+      "name": "NEO THEORY FANTASY - 2023 Ver.",
+      "url": "https://open.spotify.com/track/5zbDmtQxbl4uF06a3dk6RO"
+    },
+    {
+      "added_at": "2026-09-15 16:17:03",
+      "album": {
+        "name": "THE IDOLM@STER SHINY COLORS \"CANVAS\" 06",
+        "url": "https://open.spotify.com/album/3EarCSn4p3bjZfE5dEvXFd"
+      },
+      "artists": [
+        {
+          "name": "\u30ce\u30af\u30c1\u30eb",
+          "url": "https://open.spotify.com/artist/2mEuo2oqjiInFkBJUOfsSc"
+        }
+      ],
+      "duration_ms": 201080,
+      "name": "\u5922\u304c\u5922\u3058\u3083\u306a\u304f\u306a\u308b\u305d\u306e\u65e5\u307e\u3067",
+      "url": "https://open.spotify.com/track/1tFHnPunvgQHFVXWcjLf99"
     },
     {
       "added_at": "2026-09-15 16:17:03",
@@ -607,22 +723,6 @@
     {
       "added_at": "2026-09-15 16:17:03",
       "album": {
-        "name": "THE IDOLM@STER SHINY COLORS \"CANVAS\" 06",
-        "url": "https://open.spotify.com/album/3EarCSn4p3bjZfE5dEvXFd"
-      },
-      "artists": [
-        {
-          "name": "\u30ce\u30af\u30c1\u30eb",
-          "url": "https://open.spotify.com/artist/2mEuo2oqjiInFkBJUOfsSc"
-        }
-      ],
-      "duration_ms": 194320,
-      "name": "Reflection",
-      "url": "https://open.spotify.com/track/78Ba4Q0sj9SMjeVKP5upNP"
-    },
-    {
-      "added_at": "2026-09-15 16:17:03",
-      "album": {
         "name": "THE IDOLM@STER SHINY COLORS BRILLI@NT WING 05 \u30a2\u30eb\u30b9\u30c8\u30ed\u30e1\u30ea\u30a2",
         "url": "https://open.spotify.com/album/0zRTx2t73zMaA7LuGevhdJ"
       },
@@ -639,18 +739,18 @@
     {
       "added_at": "2026-09-15 16:17:03",
       "album": {
-        "name": "THE IDOLM@STER SHINY COLORS L@YERED WING 06",
-        "url": "https://open.spotify.com/album/0zgAxjnwrYfek0bxi2aISp"
+        "name": "THE IDOLM@STER SHINY COLORS \"CANVAS\" 06",
+        "url": "https://open.spotify.com/album/3EarCSn4p3bjZfE5dEvXFd"
       },
       "artists": [
         {
-          "name": "\u30b9\u30c8\u30ec\u30a4\u30e9\u30a4\u30c8",
-          "url": "https://open.spotify.com/artist/493MBQPclwtXx4zWgCalzd"
+          "name": "\u30ce\u30af\u30c1\u30eb",
+          "url": "https://open.spotify.com/artist/2mEuo2oqjiInFkBJUOfsSc"
         }
       ],
-      "duration_ms": 212533,
-      "name": "Timeless Shooting Star",
-      "url": "https://open.spotify.com/track/33svvagvZcmKa0GRyo3a4O"
+      "duration_ms": 194320,
+      "name": "Reflection",
+      "url": "https://open.spotify.com/track/78Ba4Q0sj9SMjeVKP5upNP"
     },
     {
       "added_at": "2026-09-15 16:17:03",
@@ -671,54 +771,6 @@
     {
       "added_at": "2026-09-15 16:17:03",
       "album": {
-        "name": "THE IDOLM@STER SHINY COLORS BRILLI@NT WING 03 \u30d0\u30d9\u30eb\u30b7\u30c6\u30a3\u30fb\u30b0\u30ec\u30a4\u30b9 (2023 Version)",
-        "url": "https://open.spotify.com/album/2eB8FxEqOAXh2Sl8gwmLBa"
-      },
-      "artists": [
-        {
-          "name": "\u30a2\u30f3\u30c6\u30a3\u30fc\u30ab",
-          "url": "https://open.spotify.com/artist/6NpkNdWFWIvQpS1GLvdQrY"
-        }
-      ],
-      "duration_ms": 255653,
-      "name": "\u30d0\u30d9\u30eb\u30b7\u30c6\u30a3\u30fb\u30b0\u30ec\u30a4\u30b9 - 2023 Version",
-      "url": "https://open.spotify.com/track/62lybkotsQ6EcgDn5Q7VWr"
-    },
-    {
-      "added_at": "2026-09-15 16:17:03",
-      "album": {
-        "name": "THE IDOLM@STER SHINY COLORS \"CANVAS\" 06",
-        "url": "https://open.spotify.com/album/3EarCSn4p3bjZfE5dEvXFd"
-      },
-      "artists": [
-        {
-          "name": "\u30ce\u30af\u30c1\u30eb",
-          "url": "https://open.spotify.com/artist/2mEuo2oqjiInFkBJUOfsSc"
-        }
-      ],
-      "duration_ms": 251546,
-      "name": "\u9752\u3068\u30aa\u30ec\u30f3\u30b8",
-      "url": "https://open.spotify.com/track/1Cpk6loUsHtZmSrzu25ips"
-    },
-    {
-      "added_at": "2026-09-15 16:17:03",
-      "album": {
-        "name": "THE IDOLM@STER SHINY COLORS \"CANVAS\" 01",
-        "url": "https://open.spotify.com/album/6sAK3pEDDuGfgUmQR1op0w"
-      },
-      "artists": [
-        {
-          "name": "\u30a4\u30eb\u30df\u30cd\u30fc\u30b7\u30e7\u30f3\u30b9\u30bf\u30fc\u30ba",
-          "url": "https://open.spotify.com/artist/3yKaJ0XB0Wikqntdst6vld"
-        }
-      ],
-      "duration_ms": 319213,
-      "name": "Forward March!!!",
-      "url": "https://open.spotify.com/track/6aA13qFJgbuL1vG006gEvl"
-    },
-    {
-      "added_at": "2026-09-15 16:17:03",
-      "album": {
         "name": "THE IDOLM@STER SHINY COLORS GR@DATE WING 06",
         "url": "https://open.spotify.com/album/6pgeXOy8vv6LZ4ten6TKKE"
       },
@@ -735,18 +787,18 @@
     {
       "added_at": "2026-09-15 16:17:03",
       "album": {
-        "name": "THE IDOLM@STER SHINY COLORS FR@GMENT WING 04",
-        "url": "https://open.spotify.com/album/5mmghdMKxtWt5QaAMLqGWQ"
+        "name": "THE IDOLM@STER SHINY COLORS BRILLI@NT WING 03 \u30d0\u30d9\u30eb\u30b7\u30c6\u30a3\u30fb\u30b0\u30ec\u30a4\u30b9 (2023 Version)",
+        "url": "https://open.spotify.com/album/2eB8FxEqOAXh2Sl8gwmLBa"
       },
       "artists": [
         {
-          "name": "HO-KA-GO CLIMAX GIRLS",
-          "url": "https://open.spotify.com/artist/274c1FFqS8HAIeL7XgK0Hz"
+          "name": "\u30a2\u30f3\u30c6\u30a3\u30fc\u30ab",
+          "url": "https://open.spotify.com/artist/6NpkNdWFWIvQpS1GLvdQrY"
         }
       ],
-      "duration_ms": 235040,
-      "name": "\u30d3\u30fc\u30c1\u30d6\u30ec\u30a4\u30d0\u30fc",
-      "url": "https://open.spotify.com/track/6rHnoHywkJbqXPZvyU3xeM"
+      "duration_ms": 255653,
+      "name": "\u30d0\u30d9\u30eb\u30b7\u30c6\u30a3\u30fb\u30b0\u30ec\u30a4\u30b9 - 2023 Version",
+      "url": "https://open.spotify.com/track/62lybkotsQ6EcgDn5Q7VWr"
     },
     {
       "added_at": "2026-09-15 16:17:03",
@@ -767,8 +819,8 @@
     {
       "added_at": "2026-09-15 16:17:03",
       "album": {
-        "name": "THE IDOLM@STER SHINY COLORS GR@DATE WING 07",
-        "url": "https://open.spotify.com/album/4PBmuHKNjEUcBU3WyIJbYh"
+        "name": "THE IDOLM@STER SHINY COLORS \"CANVAS\" 06",
+        "url": "https://open.spotify.com/album/3EarCSn4p3bjZfE5dEvXFd"
       },
       "artists": [
         {
@@ -776,47 +828,15 @@
           "url": "https://open.spotify.com/artist/2mEuo2oqjiInFkBJUOfsSc"
         }
       ],
-      "duration_ms": 247600,
-      "name": "\u3042\u306e\u82b1\u306e\u3088\u3046\u306b",
-      "url": "https://open.spotify.com/track/24r7FW9pYDC8c8mJlVB7lT"
+      "duration_ms": 251546,
+      "name": "\u9752\u3068\u30aa\u30ec\u30f3\u30b8",
+      "url": "https://open.spotify.com/track/1Cpk6loUsHtZmSrzu25ips"
     },
     {
       "added_at": "2026-09-15 16:17:03",
       "album": {
-        "name": "THE IDOLM@STER SHINY COLORS L@YERED WING 08",
-        "url": "https://open.spotify.com/album/1Wd36SK5i0M9tCAwHQJBTv"
-      },
-      "artists": [
-        {
-          "name": "\u30b7\u30fc\u30ba",
-          "url": "https://open.spotify.com/artist/0kBiJtv0WCJ5ZT2cR8IyNM"
-        }
-      ],
-      "duration_ms": 224473,
-      "name": "OH MY GOD",
-      "url": "https://open.spotify.com/track/0EkPfuuMAy0zdR7oYvvCfJ"
-    },
-    {
-      "added_at": "2026-09-15 16:17:03",
-      "album": {
-        "name": "THE IDOLM@STER SHINY COLORS \"CANVAS\" 04",
-        "url": "https://open.spotify.com/album/3VGtdqoBVfUQxjJb4vO6dd"
-      },
-      "artists": [
-        {
-          "name": "\u30a2\u30eb\u30b9\u30c8\u30ed\u30e1\u30ea\u30a2",
-          "url": "https://open.spotify.com/artist/7cZwrPvoqWFiquYx5bfH2Q"
-        }
-      ],
-      "duration_ms": 222733,
-      "name": "\u30e1\u30c3\u30bb\u30fc\u30b8",
-      "url": "https://open.spotify.com/track/0UlUxO9IJ5GrnA1MeNK2nE"
-    },
-    {
-      "added_at": "2026-09-15 16:17:03",
-      "album": {
-        "name": "THE IDOLM@STER SHINY COLORS BRILLI@NT WING 04 \u5922\u54b2\u304dAfter school",
-        "url": "https://open.spotify.com/album/7nbtHmpCxyd61CvO3DstSu"
+        "name": "THE IDOLM@STER SHINY COLORS FR@GMENT WING 04",
+        "url": "https://open.spotify.com/album/5mmghdMKxtWt5QaAMLqGWQ"
       },
       "artists": [
         {
@@ -824,25 +844,9 @@
           "url": "https://open.spotify.com/artist/274c1FFqS8HAIeL7XgK0Hz"
         }
       ],
-      "duration_ms": 232226,
-      "name": "\u5922\u54b2\u304dAfter school",
-      "url": "https://open.spotify.com/track/1FZNbQaBpxoOXRpqVWvxtC"
-    },
-    {
-      "added_at": "2026-09-15 16:17:03",
-      "album": {
-        "name": "THE IDOLM@STER SHINY COLORS FR@GMENT WING 01 (2023 Version)",
-        "url": "https://open.spotify.com/album/2IxyJP4X09Ixe5idwVqQky"
-      },
-      "artists": [
-        {
-          "name": "\u30b7\u30e3\u30a4\u30cb\u30fc\u30ab\u30e9\u30fc\u30ba",
-          "url": "https://open.spotify.com/artist/7ApxPPvOHclelY9xkLZwBR"
-        }
-      ],
-      "duration_ms": 314360,
-      "name": "\u3044\u3064\u304b Shiny Days - 2023 Version",
-      "url": "https://open.spotify.com/track/1oAw8Wewcm0SOpHnkVtd8H"
+      "duration_ms": 235040,
+      "name": "\u30d3\u30fc\u30c1\u30d6\u30ec\u30a4\u30d0\u30fc",
+      "url": "https://open.spotify.com/track/6rHnoHywkJbqXPZvyU3xeM"
     }
   ],
   "unique_name": "THE IDOLM@STER SHINY COLORS",

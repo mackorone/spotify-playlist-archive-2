@@ -4,12 +4,13 @@
 
 > The essential tracks, all in one playlist.
 
-68 songs - 4 hr 45 min
+70 songs - 4 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [Always Here for You](https://open.spotify.com/track/6t0eFPq6PnlSiELUKaBYYt) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/0wMNgEjMMy1M1ppAfqUiPo) | [Always Here for You](https://open.spotify.com/album/1mPj1VmKQzWyCZ0yyJ1bYM) | 2:54 | 2026-11-01 | 2026-11-02 |
-| [Cagayake!GIRLS\(ライブイベント ～レッツゴー！～Ver.\)](https://open.spotify.com/track/0Pgn8dkm4HdQz71MaklXW3) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん！ ライブイベント ～レッツゴー！～』LIVE！\(通常盤\)](https://open.spotify.com/album/0bVKgzWqiDlGUAmFNpZMkH) | 4:12 | 2025-05-30 |  |
+| [Cagayake!GIRLS \- ライブイベント ～レッツゴー!～Ver.](https://open.spotify.com/track/4oPR1gqBKNcuYLzZBDJvq3) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん! ライブイベント ～レッツゴー!～』LIVE CD! \(通常盤\)](https://open.spotify.com/album/3FXCJbzebkCQu6BLYHoZyH) | 4:12 | 2026-12-18 |  |
+| [Cagayake!GIRLS\(ライブイベント ～レッツゴー！～Ver.\)](https://open.spotify.com/track/0Pgn8dkm4HdQz71MaklXW3) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん！ ライブイベント ～レッツゴー！～』LIVE！\(通常盤\)](https://open.spotify.com/album/0bVKgzWqiDlGUAmFNpZMkH) | 4:12 | 2025-05-30 | 2026-12-18 |
 | [Don't say "lazy" \- ライブイベント ～Come with Me!!～Ver.](https://open.spotify.com/track/2MVeZDzLZlGiPr0Pjb473w) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん!! ライブイベント ～Come with Me!!～』LIVE CD! \(通常盤\)](https://open.spotify.com/album/1eVIJS2Q3MOmFAf4UMRHQi) | 4:49 | 2026-12-15 |  |
 | [Don't say “lazy”\(ライブイベント \~Come with Me!!\~Ver.\)](https://open.spotify.com/track/0hhYHcUykRa24dcn9CAEKI) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん!! ライブイベント \~Come with Me!!\~』LIVE!\(通常盤\)](https://open.spotify.com/album/2CqVt9ORWGhzmC8YMna8h9) | 4:49 | 2025-05-30 | 2026-12-15 |
 | [Fude Pen \- Ball Pen \- \- Ep\. 23 "Ho\-Kago!" Mix](https://open.spotify.com/track/7dvTrftVGUgKlQyhxgdtW9) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 4:25 | 2025-05-30 |  |
@@ -71,7 +72,8 @@
 | [わたしの恋はホッチキス\(ライブイベント ～レッツゴー！～Ver.\)](https://open.spotify.com/track/5b0Z1v11BuoLfDq6OFgbuX) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん！ ライブイベント ～レッツゴー！～』LIVE！\(通常盤\)](https://open.spotify.com/album/0bVKgzWqiDlGUAmFNpZMkH) | 6:16 | 2026-12-04 | 2026-12-06 |
 | [カレーのちライス](https://open.spotify.com/track/4soZ6pi2ZtLNHnXeXJRwh1) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム](https://open.spotify.com/album/2sCj12vSaLgszgQqOAOpz7) | 3:16 | 2025-05-30 |  |
 | [カレーのちライス\(ライブイベント ～レッツゴー！～Ver.\)](https://open.spotify.com/track/5hag6PSsNXn1WRj8jcBPcR) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん！ ライブイベント ～レッツゴー！～』LIVE！\(通常盤\)](https://open.spotify.com/album/0bVKgzWqiDlGUAmFNpZMkH) | 4:21 | 2026-12-04 | 2026-12-06 |
-| [五月雨20ラブ\(映画「けいおん!」Mix\)](https://open.spotify.com/track/1fXj8tNK06PRelTDhABigF) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/695pi7Np9dqibVEKaM9HOM) | 4:04 | 2025-05-30 |  |
+| [五月雨20ラブ \- 映画「けいおん!」Mix](https://open.spotify.com/track/6x6kCtn66lNhc0jSZ5cBy6) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/2qnSDrKiyLozqddkjXlYgC) | 4:04 | 2026-12-18 |  |
+| [五月雨20ラブ\(映画「けいおん!」Mix\)](https://open.spotify.com/track/1fXj8tNK06PRelTDhABigF) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/695pi7Np9dqibVEKaM9HOM) | 4:04 | 2025-05-30 | 2026-12-18 |
 | [天使にふれたよ! \- 映画「けいおん!」Mix](https://open.spotify.com/track/4oeTPD6iaTVsbTZ7DTfaxM) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/2qnSDrKiyLozqddkjXlYgC) | 4:39 | 2026-12-14 |  |
 | [天使にふれたよ!\(ライブイベント \~Come with Me!!\~Ver.\)](https://open.spotify.com/track/0c4f9BrgVF3XLSA61tP8SX) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん!! ライブイベント \~Come with Me!!\~』LIVE!\(通常盤\)](https://open.spotify.com/album/2CqVt9ORWGhzmC8YMna8h9) | 8:30 | 2026-12-04 | 2026-12-06 |
 | [天使にふれたよ!\(映画「けいおん!」Mix\)](https://open.spotify.com/track/5CPv0D79Fp8xLQ4CVyU0mM) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/695pi7Np9dqibVEKaM9HOM) | 4:39 | 2025-05-30 | 2026-12-03 |

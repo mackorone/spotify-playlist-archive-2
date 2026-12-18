@@ -7942,7 +7942,7 @@
       ],
       "date_added": "2026-05-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 242557,
       "name": "LOVE UNDANATHE",
       "url": "https://open.spotify.com/track/26U8VKvAYhaA8xUeaZLsXd"
@@ -16122,7 +16122,7 @@
       ],
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 276000,
       "name": "Thendralil (From \"Loopd\")",
       "url": "https://open.spotify.com/track/3pOTheMxTE43pjFS41Ks0r"
@@ -17057,6 +17057,24 @@
     },
     {
       "album": {
+        "name": "Vaa",
+        "url": "https://open.spotify.com/album/0hggNnDPlpYIA4Y4yPfMlS"
+      },
+      "artists": [
+        {
+          "name": "Priya Mali",
+          "url": "https://open.spotify.com/artist/5PMrnGmlpH0l7Uc9DnnatM"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206079,
+      "name": "Vaa",
+      "url": "https://open.spotify.com/track/5Bw7uClHDrHDMuytyxddMg"
+    },
+    {
+      "album": {
         "name": "Vaa En Uyire",
         "url": "https://open.spotify.com/album/3Z4nPTwNxdOMi5XRd2b9jI"
       },
@@ -17342,6 +17360,36 @@
       "duration_ms": 210845,
       "name": "Vaanam Ellaye",
       "url": "https://open.spotify.com/track/5jNV9LJs8MeaN8d5sO4Fes"
+    },
+    {
+      "album": {
+        "name": "Vaanam Nooraga",
+        "url": "https://open.spotify.com/album/6JHqJPH0oRx42GMbRCwTKa"
+      },
+      "artists": [
+        {
+          "name": "Manoj Sharrma",
+          "url": "https://open.spotify.com/artist/5PEOa6i3b6cqZ6ymakq4kp"
+        },
+        {
+          "name": "Abhay Jodhpurkar",
+          "url": "https://open.spotify.com/artist/27rK4pP0VMqWiRe7pamKe5"
+        },
+        {
+          "name": "Aanandi Joshi",
+          "url": "https://open.spotify.com/artist/7qj8b5tuzeSkb4ff01h5rJ"
+        },
+        {
+          "name": "Muthamil",
+          "url": "https://open.spotify.com/artist/00qjMsqhac19yBB1Um8BU2"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234000,
+      "name": "Vaanam Nooraga",
+      "url": "https://open.spotify.com/track/2e3pGwa418tx1tmgXRsNFz"
     },
     {
       "album": {

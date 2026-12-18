@@ -1,12 +1,12 @@
 {
   "description": "The songs soundtracking the best years ",
-  "num_followers": 89424,
+  "num_followers": 89471,
   "original_name": "Rewind: Naija Hits",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGkNd8t+swvCI/SpTycLIpa7Ba9M",
+  "snapshot_id": "AAAAADMugBD4AbAaQavIYu9aF8WMggtx",
   "tracks": [
     {
       "added_at": "2026-09-22 19:05:19",
@@ -495,6 +495,26 @@
     {
       "added_at": "2026-09-22 19:05:19",
       "album": {
+        "name": "TEN",
+        "url": "https://open.spotify.com/album/4FiD8U5S4AEIUS1fev5cKT"
+      },
+      "artists": [
+        {
+          "name": "SPINALL",
+          "url": "https://open.spotify.com/artist/2NtQA3PY9chI8l65ejZLTP"
+        },
+        {
+          "name": "Mr Eazi",
+          "url": "https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW"
+        }
+      ],
+      "duration_ms": 206982,
+      "name": "Ohema (feat. Mr Eazi)",
+      "url": "https://open.spotify.com/track/2x09oCozS8uk8PHZwPInNH"
+    },
+    {
+      "added_at": "2026-09-22 19:05:19",
+      "album": {
         "name": "Touch My Blood",
         "url": "https://open.spotify.com/album/1cCpD6ImDJDP1nrsZVhV7O"
       },
@@ -507,26 +527,6 @@
       "duration_ms": 328085,
       "name": "Fela In Versace",
       "url": "https://open.spotify.com/track/4VmIqdbPsBUMAxCf2nnLD3"
-    },
-    {
-      "added_at": "2026-09-22 19:05:19",
-      "album": {
-        "name": "Chemistry",
-        "url": "https://open.spotify.com/album/7fIrtqz9L6ilRL6vXuKR0D"
-      },
-      "artists": [
-        {
-          "name": "Falz",
-          "url": "https://open.spotify.com/artist/2s187JqHC9kipPLBLWXubl"
-        },
-        {
-          "name": "Simi",
-          "url": "https://open.spotify.com/artist/4Ns55iOSe1Im2WU2e1Eym0"
-        }
-      ],
-      "duration_ms": 228414,
-      "name": "Chemistry",
-      "url": "https://open.spotify.com/track/2oMerdOdPAEpv67uVjtTUJ"
     },
     {
       "added_at": "2026-09-22 19:05:19",
@@ -563,22 +563,22 @@
     {
       "added_at": "2026-09-22 19:05:19",
       "album": {
-        "name": "TEN",
-        "url": "https://open.spotify.com/album/4FiD8U5S4AEIUS1fev5cKT"
+        "name": "Chemistry",
+        "url": "https://open.spotify.com/album/7fIrtqz9L6ilRL6vXuKR0D"
       },
       "artists": [
         {
-          "name": "SPINALL",
-          "url": "https://open.spotify.com/artist/2NtQA3PY9chI8l65ejZLTP"
+          "name": "Falz",
+          "url": "https://open.spotify.com/artist/2s187JqHC9kipPLBLWXubl"
         },
         {
-          "name": "Mr Eazi",
-          "url": "https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW"
+          "name": "Simi",
+          "url": "https://open.spotify.com/artist/4Ns55iOSe1Im2WU2e1Eym0"
         }
       ],
-      "duration_ms": 206982,
-      "name": "Ohema (feat. Mr Eazi)",
-      "url": "https://open.spotify.com/track/2x09oCozS8uk8PHZwPInNH"
+      "duration_ms": 228414,
+      "name": "Chemistry",
+      "url": "https://open.spotify.com/track/2oMerdOdPAEpv67uVjtTUJ"
     },
     {
       "added_at": "2026-09-22 19:05:19",
@@ -883,6 +883,22 @@
     {
       "added_at": "2026-09-22 19:05:19",
       "album": {
+        "name": "Stories That Touch",
+        "url": "https://open.spotify.com/album/5V4Mel3NQSGXJkBtAUzZUe"
+      },
+      "artists": [
+        {
+          "name": "Falz",
+          "url": "https://open.spotify.com/artist/2s187JqHC9kipPLBLWXubl"
+        }
+      ],
+      "duration_ms": 205506,
+      "name": "Soft Work",
+      "url": "https://open.spotify.com/track/4V4iOjpWebbWHS5eycyeTn"
+    },
+    {
+      "added_at": "2026-09-22 19:05:19",
+      "album": {
         "name": "Issa Goal",
         "url": "https://open.spotify.com/album/5KBQm2cd0OVCCkOc23wQ4E"
       },
@@ -903,22 +919,6 @@
       "duration_ms": 216774,
       "name": "Issa Goal",
       "url": "https://open.spotify.com/track/6PeDYFqR0COrg3IeHajh4F"
-    },
-    {
-      "added_at": "2026-09-22 19:05:19",
-      "album": {
-        "name": "Shele Gan Gan",
-        "url": "https://open.spotify.com/album/59vlF8oPYgqngDXwuHKfTp"
-      },
-      "artists": [
-        {
-          "name": "Lil Kesh",
-          "url": "https://open.spotify.com/artist/38XiDu0kK3Z5jdHUDqBzNT"
-        }
-      ],
-      "duration_ms": 220493,
-      "name": "Shele Gan Gan",
-      "url": "https://open.spotify.com/track/4umLGm81374u2zCfa4ugjQ"
     }
   ],
   "unique_name": "Rewind: Naija Hits",

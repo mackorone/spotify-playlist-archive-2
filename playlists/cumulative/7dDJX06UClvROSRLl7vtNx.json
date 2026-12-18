@@ -7723,6 +7723,24 @@
     },
     {
       "album": {
+        "name": "Eagle Eyes",
+        "url": "https://open.spotify.com/album/1XTEH2RFMJ3cf7YdpXqKK1"
+      },
+      "artists": [
+        {
+          "name": "Nico Sol",
+          "url": "https://open.spotify.com/artist/2YCUMKtJeXKE4mseMN8tVJ"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133919,
+      "name": "Eagle Eyes",
+      "url": "https://open.spotify.com/track/6rRQJzAYO1ywyH0TpDiQUF"
+    },
+    {
+      "album": {
         "name": "Easier",
         "url": "https://open.spotify.com/album/0TH7ZDydq8Uzylk8yC1SCF"
       },

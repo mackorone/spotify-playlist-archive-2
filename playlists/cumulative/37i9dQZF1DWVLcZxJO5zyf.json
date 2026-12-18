@@ -131,6 +131,28 @@
     },
     {
       "album": {
+        "name": "Original",
+        "url": "https://open.spotify.com/album/3Jd5oRQdbbuJlM6aK5MRAo"
+      },
+      "artists": [
+        {
+          "name": "Teto",
+          "url": "https://open.spotify.com/artist/68YeXpLt3jB7JHQS5ZjMGo"
+        },
+        {
+          "name": "Anitta",
+          "url": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192647,
+      "name": "40\u00ba",
+      "url": "https://open.spotify.com/track/6fKvos7aXtPdxhRcm0J6Zi"
+    },
+    {
+      "album": {
         "name": "4AM",
         "url": "https://open.spotify.com/album/23Suwv1qRqeO75u1QUVIGX"
       },
@@ -1848,12 +1870,12 @@
           "url": "https://open.spotify.com/artist/1XqfMFbATKSRu5nDy2AZO9"
         },
         {
-          "name": "Pabllo Vittar",
-          "url": "https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV"
-        },
-        {
           "name": "PS",
           "url": "https://open.spotify.com/artist/5iktjCeO7xYp63JGwmxP68"
+        },
+        {
+          "name": "Pabllo Vittar",
+          "url": "https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV"
         }
       ],
       "date_added": "2026-12-11",
@@ -6556,7 +6578,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 195805,
       "name": "Na Calada da Tarde",
       "url": "https://open.spotify.com/track/7zqfsyPXgVQmaVkErptcP5"
@@ -9567,6 +9589,24 @@
     },
     {
       "album": {
+        "name": "Mosaico (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4BvNJR3ecV3gWM3egsHZyX"
+      },
+      "artists": [
+        {
+          "name": "Vit\u00e3o",
+          "url": "https://open.spotify.com/artist/06lnOkY99sXVW44Y0M4BDP"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193194,
+      "name": "Se Voc\u00ea Tiver Eu T\u00f4 - Ao Vivo",
+      "url": "https://open.spotify.com/track/4d2d04GTjRUO6ZHuM93YHf"
+    },
+    {
+      "album": {
         "name": "Jo\u00e3o Lucas",
         "url": "https://open.spotify.com/album/65mRe0DZyd45k71zqfVV55"
       },
@@ -10960,7 +11000,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 112276,
       "name": "Tropical Paradise",
       "url": "https://open.spotify.com/track/1aOo5rg36qqtvFllrGbOT5"
@@ -11146,7 +11186,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 170073,
       "name": "VAMPIRA",
       "url": "https://open.spotify.com/track/53sU5FYujB8QaiH61RyQ5l"
@@ -11414,6 +11454,24 @@
       "duration_ms": 211351,
       "name": "Voc\u00ea nasceu para mudar",
       "url": "https://open.spotify.com/track/4lf9x9CfTPSE8MQprQCav9"
+    },
+    {
+      "album": {
+        "name": "VOLTA LOGO",
+        "url": "https://open.spotify.com/album/7BEihdgbM2qHzxSdKcbHu3"
+      },
+      "artists": [
+        {
+          "name": "Pabllo Vittar",
+          "url": "https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172987,
+      "name": "VOLTA LOGO",
+      "url": "https://open.spotify.com/track/6HbPNv8IK3PrljJWRzkc9H"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7NhGf24haor.md) - [plain]
 
 > Weekly new Hardstyle releases! Cover: Project One
 
-[Spotify](https://open.spotify.com/user/spotify) - 310,355 likes - 100 songs - 5 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 310,455 likes - 100 songs - 5 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7NhGf24haor.md) - [plain]
 | 99 | [PARADISE DENIED](https://open.spotify.com/track/1kojNRCJH9Ox2FuZiNvZCK) | [Bloodlust](https://open.spotify.com/artist/1vDMUXdbIJHTSC8ZAf2Zqp), [Omnya](https://open.spotify.com/artist/1YvxDrTQpgqX8uSK4gjtPL) | [PARADISE DENIED](https://open.spotify.com/album/1B8TZYjob9W7WlC4kYV4k6) | 3:34 |
 | 100 | [On The Beat](https://open.spotify.com/track/4ELUHkDJpJPXfoXqYxkpTz) | [Zatox](https://open.spotify.com/artist/27Z5l2Kfy1IaYZMg5INWqO), [Regain](https://open.spotify.com/artist/0Fp1lykJGk1eInmWFbSwoK) | [On The Beat](https://open.spotify.com/album/2D5Io7Mt92vEXi3DkOdq86) | 2:37 |
 
-Snapshot ID: `AAAAAJA0yNjPUmRl5zKVmenRuWwGQWOO`
+Snapshot ID: `AAAAAJr65u+yszWYp7FDpwxlsinyuDtQ`

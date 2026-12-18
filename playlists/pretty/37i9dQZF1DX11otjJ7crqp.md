@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11otjJ7crqp.md) - [plain]
 
 > All this week's best new pop releases\. Cover: Hailey Picardi
 
-[Spotify](https://open.spotify.com/user/spotify) - 362,595 likes - 149 songs - 7 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 362,767 likes - 149 songs - 7 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -158,4 +158,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11otjJ7crqp.md) - [plain]
 | 148 | [Blood In Your Eyes \(from GTAVI: The Album\)](https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj) | [Tove Lo](https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Blood In Your Eyes \(from GTAVI: The Album\)](https://open.spotify.com/album/2J5ttiLhgBPxcLyHlhQVKO) | 2:41 |
 | 149 | [Middle Of The Night](https://open.spotify.com/track/2CTiUfh0kMF5znU84IdjtP) | [Jessie Ware](https://open.spotify.com/artist/5Mq7iqCWBzofK39FBqblNc) | [Superbloom \(Deluxe Edition\)](https://open.spotify.com/album/2EJYUIinC3NXtlsFbJtCXX) | 4:18 |
 
-Snapshot ID: `AAAAAFbn5l119Xg+CzmmQsHkMPToQ9NM`
+Snapshot ID: `AAAAAOWpulvEHbweVyqJpA3g+gYtnq9p`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX7nMmBhSzhN.md) - [plain]
 
 > Soothe your broken heart with these timeless Bollywood tunes.
 
-[Spotify](https://open.spotify.com/user/spotify) - 630,970 likes - 50 songs - 4 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 631,369 likes - 50 songs - 4 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX7nMmBhSzhN.md) - [plain]
 | 5 | [Jeeta Tha Jiske Liye](https://open.spotify.com/track/66DKTbjw8hpSnRiKEgml3Q) | [Kumar Sanu](https://open.spotify.com/artist/4K6blSRoklNdpw4mzLxwfn), [Alka Yagnik](https://open.spotify.com/artist/3gBKY0y3dFFVRqicLnVZYz), [Ajay Devgan](https://open.spotify.com/artist/1H7XdAotpijnnZPOlpDJfv) | [Dilwale \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1PDILz2Sxow9ZRNlTKfBKD) | 7:38 |
 | 6 | [Are Re Are \(Part\-2\)](https://open.spotify.com/track/39DfslxGf8Hh0ljKN8h0Ng) | [Uttam Singh](https://open.spotify.com/artist/0AWYFpUfZxzxKUgN5k0GrQ), [Lata Mangeshkar](https://open.spotify.com/artist/61JrslREXq98hurYL2hYoc), [Udit Narayan](https://open.spotify.com/artist/70B80Lwx2sxti0M1Ng9e8K), [Anand Bakshi](https://open.spotify.com/artist/3Bku4b0uiR8KJSXu7U8Iyy) | [Dil To Pagal Hai](https://open.spotify.com/album/6Pik6dQDEWGTdoEjn8psG8) | 2:05 |
 | 7 | [Chhupana Bhi Nahin Aata](https://open.spotify.com/track/2rEKnx0JgrhwiWanoYdw5a) | [Vinod Rathod](https://open.spotify.com/artist/1gHVDWrG6hVra3ZxV7mQWd) | [Baazigar \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5idbEvMrr6c2XiAZNBtkKm) | 6:59 |
-| 8 | [Tu Pyar Hai Kisi Aur Ka](https://open.spotify.com/track/5jib3JBR209gQizgISFbrH) | [Anuradha Paudwal](https://open.spotify.com/artist/4hkB2bR5ek6lJChj6aunCn), [Kumar Sanu](https://open.spotify.com/artist/4K6blSRoklNdpw4mzLxwfn) | [Dil Hai Ke Manta Nahin](https://open.spotify.com/album/2azyipdkosVEQFLWDaHGi3) | 6:52 |
+| 8 | [Tu Pyar Hai Kisi Aur Ka](https://open.spotify.com/track/5jib3JBR209gQizgISFbrH) | [Anuradha Paudwal](https://open.spotify.com/artist/4hkB2bR5ek6lJChj6aunCn), [Kumar Sanu](https://open.spotify.com/artist/4K6blSRoklNdpw4mzLxwfn), [Super Cassettes Industries Private Limited](https://open.spotify.com/artist/7op82a4Hg19bs5i63swfII), [Sameer Anjaan](https://open.spotify.com/artist/5sifufajls8Q6k04Y4F8mH) | [Dil Hai Ke Manta Nahin](https://open.spotify.com/album/2azyipdkosVEQFLWDaHGi3) | 6:52 |
 | 9 | [Nahin Yeh Ho Nahin Sakta](https://open.spotify.com/track/1N2Ne905d96lZv7navjo8C) | [Kumar Sanu](https://open.spotify.com/artist/4K6blSRoklNdpw4mzLxwfn), [Sadhana Sargam](https://open.spotify.com/artist/1HGMG8RHvcu1mfdM9MeTek) | [Barsaat \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/02idAQbxu0Q6teaTiong8e) | 6:04 |
 | 10 | [Mujhse Juda Hokar](https://open.spotify.com/track/3fmCLyN16M1o3OqxMwHEAO) | [Lata Mangeshkar](https://open.spotify.com/artist/61JrslREXq98hurYL2hYoc), [S\. P\. Balasubrahmanyam](https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8) | [Hum Aapke Hain Koun](https://open.spotify.com/album/12fGgOW7c90CEDYvr1Vpsa) | 6:02 |
 | 11 | [Tu Na Jaa Mere Baadshah](https://open.spotify.com/track/68IoPplcSgQ2xO4WSsUAaI) | [Alka Yagnik](https://open.spotify.com/artist/3gBKY0y3dFFVRqicLnVZYz), [Mohammed Aziz](https://open.spotify.com/artist/3vXBH4XwXSLM1YIrRBt98k) | [Khuda Gawah \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1NwSU4uh3PqSnTXWuTbqkv) | 5:06 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX7nMmBhSzhN.md) - [plain]
 | 49 | [Nahin Saamne Tu](https://open.spotify.com/track/2VbJADm28rn89sdn2QwzuZ) | [Hariharan](https://open.spotify.com/artist/2NoJ7NuNs9nyj8Thoh1kbu), [Sukhwinder Singh](https://open.spotify.com/artist/19MVxKZZdPj2X0F8pi0OCT) | [Taal \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3bqIzWWbArrjJ963HKeZcd) | 6:03 |
 | 50 | [Tune Zamane Ye Kya Kar Diya](https://open.spotify.com/track/1bU6jdC9p3vf3ufR7sCZNv) | [Anuradha Paudwal](https://open.spotify.com/artist/4hkB2bR5ek6lJChj6aunCn), [Vipin Sachdeva](https://open.spotify.com/artist/3izgcexQY0nJQiSMchE0dJ), [Dilip Sen\- Sameer Sen](https://open.spotify.com/artist/3oEJM6BrpycUL5L8J5YXL5), [Indeevar](https://open.spotify.com/artist/72JrtarVilyjpFdwa3qgpF) | [Jeena Marna Tere Sang](https://open.spotify.com/album/2yz7UrxzL3jModmo9NNuEG) | 5:17 |
 
-Snapshot ID: `AAAAAJ4XqpAPP39NVAEYxDDx+3vPgYq0`
+Snapshot ID: `AAAAAI+XyqJGt2fZ6auP1iK0WTJhidYW`

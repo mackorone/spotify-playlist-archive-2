@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-02-25",
-  "description": "De nieuwste pop songs. Cover: Freya Skye",
+  "description": "De nieuwste pop songs. Cover: Josua Peter",
   "name": "Fresh Pop",
   "tracks": [
     {
@@ -1862,7 +1862,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 170400,
       "name": "bad taste",
       "url": "https://open.spotify.com/track/3TDVbddsKv0TrYdnLdrZZs"
@@ -2278,6 +2278,24 @@
       "duration_ms": 172000,
       "name": "Benny",
       "url": "https://open.spotify.com/track/09JUir78ynEmNxcLfsMu1G"
+    },
+    {
+      "album": {
+        "name": "Berlin",
+        "url": "https://open.spotify.com/album/72i9x7OtwEFNWCdDkIvYnF"
+      },
+      "artists": [
+        {
+          "name": "Dressed Like Boys",
+          "url": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229852,
+      "name": "Berlin",
+      "url": "https://open.spotify.com/track/6s3ap4N3lGR9FHn5CHlVeX"
     },
     {
       "album": {
@@ -3174,7 +3192,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 155248,
       "name": "Born For You",
       "url": "https://open.spotify.com/track/6P4KOxSNS12SAa0zYExbwZ"
@@ -5786,7 +5804,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 230503,
       "name": "Danceteria Afterhours",
       "url": "https://open.spotify.com/track/3j7BhP71ROCpc9R3w9P9UE"
@@ -12141,6 +12159,24 @@
     },
     {
       "album": {
+        "name": "Home Sweet Home",
+        "url": "https://open.spotify.com/album/4sIETImKTeeke5YZ7dbdNL"
+      },
+      "artists": [
+        {
+          "name": "Josua Peter",
+          "url": "https://open.spotify.com/artist/1cOAQlxoO4hLqaCHeJEDFt"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221095,
+      "name": "Home Sweet Home",
+      "url": "https://open.spotify.com/track/6gcqwC8kmIoldDkXKq50VN"
+    },
+    {
+      "album": {
         "name": "Home To Another One",
         "url": "https://open.spotify.com/album/6T4kLqRny6Fe3CgOP6ahbt"
       },
@@ -12372,6 +12408,24 @@
       "duration_ms": 231026,
       "name": "Horizon",
       "url": "https://open.spotify.com/track/7J9DEND05zjJwWs7yCBndX"
+    },
+    {
+      "album": {
+        "name": "Hot & talking",
+        "url": "https://open.spotify.com/album/20Y6q5ZPTUhiF4h3FogpbW"
+      },
+      "artists": [
+        {
+          "name": "Say Now",
+          "url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191440,
+      "name": "Hot & talking",
+      "url": "https://open.spotify.com/track/2P9AVxACR93BZDs3l79cfl"
     },
     {
       "album": {
@@ -18847,6 +18901,24 @@
     },
     {
       "album": {
+        "name": "My mess",
+        "url": "https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj"
+      },
+      "artists": [
+        {
+          "name": "Lucy Blue",
+          "url": "https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176217,
+      "name": "My mess",
+      "url": "https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2"
+    },
+    {
+      "album": {
         "name": "My Moon My Man",
         "url": "https://open.spotify.com/album/0ad1DSuEgQce3MSSI5CU9k"
       },
@@ -20896,6 +20968,24 @@
       "duration_ms": 195450,
       "name": "Overcompensating",
       "url": "https://open.spotify.com/track/29q8cAbDbnqiX9dgs94P98"
+    },
+    {
+      "album": {
+        "name": "Overtime",
+        "url": "https://open.spotify.com/album/0CyUu0zOd0bXPRCXQ6uVyn"
+      },
+      "artists": [
+        {
+          "name": "Caleb Hearn",
+          "url": "https://open.spotify.com/artist/0EiNdCUwM4B5GkTInLAyuj"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216315,
+      "name": "Overtime",
+      "url": "https://open.spotify.com/track/5jiIxGE7qyWaBfsG1xaqaz"
     },
     {
       "album": {
@@ -28210,7 +28300,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 196509,
       "name": "Too Cute To Be Lonely",
       "url": "https://open.spotify.com/track/5iZbOxJZ2Rmo2ECMXRHU9a"

@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJ7r6xam8pzfrRfbkzuWoOnzFq23",
+  "snapshot_id": "AAAAAKTm47kS7zksTsKyZvXGLRcgIeWr",
   "tracks": [
     {
       "added_at": "2026-11-23 22:34:53",
@@ -371,22 +371,6 @@
     {
       "added_at": "2026-11-23 22:34:53",
       "album": {
-        "name": "Lovesweet",
-        "url": "https://open.spotify.com/album/6N28jc2uCBf2mswIramLRa"
-      },
-      "artists": [
-        {
-          "name": "girlsweetvoiced",
-          "url": "https://open.spotify.com/artist/5pQD8yR8sjmxwgZfLnZzmT"
-        }
-      ],
-      "duration_ms": 194149,
-      "name": "cranberry",
-      "url": "https://open.spotify.com/track/6NXm804iftHe3VKuKHSH4O"
-    },
-    {
-      "added_at": "2026-11-23 22:34:53",
-      "album": {
         "name": "Keep It To Yourself",
         "url": "https://open.spotify.com/album/3FQ8bzLV3poKkW6thJ04Tw"
       },
@@ -399,6 +383,22 @@
       "duration_ms": 257644,
       "name": "Keep It To Yourself",
       "url": "https://open.spotify.com/track/0UUnMVRHGJKFq4mlsld8GV"
+    },
+    {
+      "added_at": "2026-11-23 22:34:53",
+      "album": {
+        "name": "Lovesweet",
+        "url": "https://open.spotify.com/album/6N28jc2uCBf2mswIramLRa"
+      },
+      "artists": [
+        {
+          "name": "girlsweetvoiced",
+          "url": "https://open.spotify.com/artist/5pQD8yR8sjmxwgZfLnZzmT"
+        }
+      ],
+      "duration_ms": 194149,
+      "name": "cranberry",
+      "url": "https://open.spotify.com/track/6NXm804iftHe3VKuKHSH4O"
     },
     {
       "added_at": "2026-11-23 22:34:53",
@@ -451,22 +451,6 @@
     {
       "added_at": "2026-11-23 22:34:53",
       "album": {
-        "name": "kitchen",
-        "url": "https://open.spotify.com/album/6pLG9prpIghOVmrerREsbl"
-      },
-      "artists": [
-        {
-          "name": "camille blackman",
-          "url": "https://open.spotify.com/artist/5jswcyyCL6uoFlF9TaEtHc"
-        }
-      ],
-      "duration_ms": 190176,
-      "name": "kitchen",
-      "url": "https://open.spotify.com/track/0WF786uDPhd2bp1z0Vnhml"
-    },
-    {
-      "added_at": "2026-11-23 22:34:53",
-      "album": {
         "name": "The Love I Showed You Was Yours To Keep",
         "url": "https://open.spotify.com/album/6mk2yI6dHBQSFlkFiuZXAn"
       },
@@ -479,6 +463,22 @@
       "duration_ms": 194171,
       "name": "Bones And All",
       "url": "https://open.spotify.com/track/32NRHTXx7dWCBHaKtinsZ6"
+    },
+    {
+      "added_at": "2026-11-23 22:34:53",
+      "album": {
+        "name": "kitchen",
+        "url": "https://open.spotify.com/album/6pLG9prpIghOVmrerREsbl"
+      },
+      "artists": [
+        {
+          "name": "camille blackman",
+          "url": "https://open.spotify.com/artist/5jswcyyCL6uoFlF9TaEtHc"
+        }
+      ],
+      "duration_ms": 190176,
+      "name": "kitchen",
+      "url": "https://open.spotify.com/track/0WF786uDPhd2bp1z0Vnhml"
     },
     {
       "added_at": "2026-11-23 22:34:53",
@@ -563,22 +563,6 @@
     {
       "added_at": "2026-11-23 22:34:53",
       "album": {
-        "name": "wotless",
-        "url": "https://open.spotify.com/album/4IDXbFID1H7ol56BdzbUqI"
-      },
-      "artists": [
-        {
-          "name": "Dean Blunt",
-          "url": "https://open.spotify.com/artist/5CFSYjc0PAiQvndFjafabk"
-        }
-      ],
-      "duration_ms": 88046,
-      "name": "wotless",
-      "url": "https://open.spotify.com/track/49wa3CofaXUTuhaNGkoYQf"
-    },
-    {
-      "added_at": "2026-11-23 22:34:53",
-      "album": {
         "name": "Geezer",
         "url": "https://open.spotify.com/album/7ludJVUn2P4sfeQPzQ62eO"
       },
@@ -595,6 +579,22 @@
       "duration_ms": 169776,
       "name": "Geezer",
       "url": "https://open.spotify.com/track/3KPN41U5Im8VH2ZuFl9PHT"
+    },
+    {
+      "added_at": "2026-11-23 22:34:53",
+      "album": {
+        "name": "wotless",
+        "url": "https://open.spotify.com/album/4IDXbFID1H7ol56BdzbUqI"
+      },
+      "artists": [
+        {
+          "name": "Dean Blunt",
+          "url": "https://open.spotify.com/artist/5CFSYjc0PAiQvndFjafabk"
+        }
+      ],
+      "duration_ms": 88046,
+      "name": "wotless",
+      "url": "https://open.spotify.com/track/49wa3CofaXUTuhaNGkoYQf"
     },
     {
       "added_at": "2026-11-23 22:34:53",
@@ -735,22 +735,6 @@
     {
       "added_at": "2026-11-23 22:34:53",
       "album": {
-        "name": "Everyday",
-        "url": "https://open.spotify.com/album/7rfqIJTMI65xPzjj0QA7et"
-      },
-      "artists": [
-        {
-          "name": "Celeste",
-          "url": "https://open.spotify.com/artist/49HlOY4gkHqsYG9GCuhkcc"
-        }
-      ],
-      "duration_ms": 220183,
-      "name": "Everyday",
-      "url": "https://open.spotify.com/track/6IBD81r5jQxyUD40RPzpQF"
-    },
-    {
-      "added_at": "2026-11-23 22:34:53",
-      "album": {
         "name": "Real Romantic",
         "url": "https://open.spotify.com/album/4b0HlCAovUS1y9xqZlI1wm"
       },
@@ -763,6 +747,22 @@
       "duration_ms": 205351,
       "name": "Real Romantic",
       "url": "https://open.spotify.com/track/1AGPMjKvvfkCl7Ins9088G"
+    },
+    {
+      "added_at": "2026-11-23 22:34:53",
+      "album": {
+        "name": "Everyday",
+        "url": "https://open.spotify.com/album/7rfqIJTMI65xPzjj0QA7et"
+      },
+      "artists": [
+        {
+          "name": "Celeste",
+          "url": "https://open.spotify.com/artist/49HlOY4gkHqsYG9GCuhkcc"
+        }
+      ],
+      "duration_ms": 220183,
+      "name": "Everyday",
+      "url": "https://open.spotify.com/track/6IBD81r5jQxyUD40RPzpQF"
     },
     {
       "added_at": "2026-11-23 22:34:53",

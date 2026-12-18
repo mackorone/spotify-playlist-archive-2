@@ -4,7 +4,7 @@
 
 > Lazy slow lofi beats for laid\-back moments.
 
-2,221 songs - 3 day 13 hr 50 min
+2,222 songs - 3 day 13 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | [2 much sunscreen](https://open.spotify.com/track/2VY0jOVqbYaYaGMatQDnwQ) | [Mathis](https://open.spotify.com/artist/19MFUmiYwTLD77ECnzbVWa) | [2 much sunscreen](https://open.spotify.com/album/4gPIb5MQ53FxokEes4oY4H) | 2:18 | 2022-11-11 | 2023-04-21 |
 | [2 steps behind](https://open.spotify.com/track/3yVQ38n3SvAVzgCW00ltVc) | [R\. Kei](https://open.spotify.com/artist/4sQLc1Xp2p3ij01ApmgQdr) | [2 steps behind](https://open.spotify.com/album/1DK0bxMTDMe2N3duHCshyk) | 2:56 | 2024-05-13 | 2024-08-10 |
 | [280](https://open.spotify.com/track/7Dw01bYupNW7yKAwo4Yzx3) | [Hype Right](https://open.spotify.com/artist/5WyDwnrZMIyg4iDWrZuva4) | ['99](https://open.spotify.com/album/3WVWIjOfJ3jHyfFR8pCedL) | 3:16 | 2021-12-07 | 2022-05-20 |
+| [2am again](https://open.spotify.com/track/59DNimpq7zvMzmDY4jEAYm) | [Lily of The Valley](https://open.spotify.com/artist/5aaaOy8v47CPgiLzGZriXH) | [2am again](https://open.spotify.com/album/6itXGAmYeTh5EX3SjvEAHv) | 2:10 | 2026-12-18 |  |
 | [3 AM](https://open.spotify.com/track/1Fc0apFTrqXZGqerg8EKeZ) | [London Lighthouse](https://open.spotify.com/artist/7lwpTjhIayZY8VCuUJHZKt) | [3 AM](https://open.spotify.com/album/6fl3GBwGZcMiSvUpTgpHU5) | 2:33 | 2025-04-24 | 2025-06-14 |
 | [35mm](https://open.spotify.com/track/1194YStqBdRk65zZ35cUKN) | [spicy 2una](https://open.spotify.com/artist/6NhAapXo2kbcvPVmAyTm48) | [sentient cacti](https://open.spotify.com/album/2ChMdOdljodE0E8rqraUFg) | 2:40 | 2021-12-07 | 2022-04-08 |
 | [3pm in rio](https://open.spotify.com/track/5QjijJAuTsnBf0rN8i0qON) | [oh, the joy.](https://open.spotify.com/artist/6kqOxJqJ4r4cIlbYR4GbP4) | [atlas hour \(beats\)](https://open.spotify.com/album/7kOTYw3JrGwU5LHFWThdK0) | 2:34 | 2021-12-07 | 2022-07-01 |
@@ -1382,7 +1383,7 @@
 | [Night Time](https://open.spotify.com/track/5U8iVlXYzTqdKPSTVNYW7K) | [Zatsuma](https://open.spotify.com/artist/5JqlGSeCW5ifXQriLDHTwe) | [Night Time](https://open.spotify.com/album/3zwK2AxQFgbvz2nE94tjP1) | 2:27 | 2022-12-09 | 2025-06-07 |
 | [night walk](https://open.spotify.com/track/2W9bT5Axd73dDGvdmiRIlx) | [bearé](https://open.spotify.com/artist/0y2pOX94bmFYgbD8pFWqfK) | [night walk](https://open.spotify.com/album/59OYLQogKV9Bl6BmHUUhij) | 2:18 | 2025-10-03 |  |
 | [nightfall](https://open.spotify.com/track/6Jll9RzBBvPYWWNvQhiPyj) | [Roe Cutz](https://open.spotify.com/artist/3tv9tFr4bEFisyEYhXkyxQ) | [nightfall](https://open.spotify.com/album/7dag2jPl7v0GCjXPPMkBPd) | 2:13 | 2022-07-01 | 2023-08-22 |
-| [nightfalling](https://open.spotify.com/track/2cQWH9iQfh0epKQa4xhd7Q) | [Lily of The Valley](https://open.spotify.com/artist/5aaaOy8v47CPgiLzGZriXH) | [nightfalling](https://open.spotify.com/album/3SWGuY3dVRctObeoEB9Y2d) | 2:10 | 2026-05-22 |  |
+| [nightfalling](https://open.spotify.com/track/2cQWH9iQfh0epKQa4xhd7Q) | [Lily of The Valley](https://open.spotify.com/artist/5aaaOy8v47CPgiLzGZriXH) | [nightfalling](https://open.spotify.com/album/3SWGuY3dVRctObeoEB9Y2d) | 2:10 | 2026-05-22 | 2026-12-18 |
 | [nights go by](https://open.spotify.com/track/5TC2wrYzGhhr1wO7BSsGOA) | [mutedvibes](https://open.spotify.com/artist/0omMgzzP2N76C6AOyXup1K) | [nights go by](https://open.spotify.com/album/7bPSnIFDMDlKT2xyW87SMl) | 3:08 | 2024-01-05 | 2025-01-11 |
 | [Nightshade](https://open.spotify.com/track/3eC7K8UmwloTRJRom3huLr) | [Slowday](https://open.spotify.com/artist/4twRiTv6fnJpXOReoe8bmz) | [Nightshade](https://open.spotify.com/album/55QFmQJN6AOVCLf64G5vwQ) | 2:32 | 2024-06-26 | 2025-06-14 |
 | [nightshift](https://open.spotify.com/track/346v1PmuV03l9vpgVuXB8P) | [lilibu](https://open.spotify.com/artist/2GAEdgtVHrKsjcHqwUFjpI) | [nightshift](https://open.spotify.com/album/3OYAnAXstTbc5cdZnEHjkQ) | 2:36 | 2024-05-13 | 2025-05-24 |

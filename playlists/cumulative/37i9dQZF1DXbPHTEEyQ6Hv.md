@@ -4,7 +4,7 @@
 
 > A calm and relaxing Christmas piano soundtrack for the Holidays
 
-283 songs - 11 hr 18 min
+285 songs - 11 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -86,6 +86,7 @@
 | [Christmas Tree Farm](https://open.spotify.com/track/6vBzO8cNl4URcN9Jl4XIlA) | [Grace Olimpia](https://open.spotify.com/artist/0hekyZHacb34zACbjg2VSz) | [Christmas Tree Farm](https://open.spotify.com/album/2e9yR5aXWoVGHHdf5yifAV) | 2:46 | 2024-11-19 | 2025-09-03 |
 | [Christmas Tree Magic](https://open.spotify.com/track/2EQUr8APrYRhkFzGATChGm) | [Dan Vogel](https://open.spotify.com/artist/0c1nGTIo80Ida74ciNFwd1) | [Christmas Tree Magic](https://open.spotify.com/album/1OgNfR8F5x48QWHlk3wgAI) | 2:49 | 2021-12-14 |  |
 | [Come Thou Fount Of Every Blessing](https://open.spotify.com/track/1m7kMiFTMuH3gBAZsNXC5B) | [John Bladh](https://open.spotify.com/artist/7Lcufo2TcRg56x6KUmhlOc) | [Joy Of Christmas](https://open.spotify.com/album/0ZqKApps6FNEiOGYhZ2MKZ) | 2:46 | 2021-12-14 | 2025-09-03 |
+| [Come, Gather Round](https://open.spotify.com/track/42BMdEqwOHrA7fBoVnufvW) | [Emile Frost](https://open.spotify.com/artist/7po4TJ1QMZKbyDo7iJZ84B) | [Come, Gather Round](https://open.spotify.com/album/3DJ9F4UcEJGBuV4EsJDPAc) | 2:06 | 2026-12-18 |  |
 | [Coventry Carol](https://open.spotify.com/track/3LJkX0QFowPTYa5OK6Lg0n) | [Signe Bratlie](https://open.spotify.com/artist/61VEtQG9UwPF5V01eRmZWi) | [Coventry Carol](https://open.spotify.com/album/0V9Qes8KlZYcguhsAIWWvk) | 2:59 | 2023-11-08 |  |
 | [December Song](https://open.spotify.com/track/7JMnxlvQaSyjHapgcq5dhW) | [Jerome Louis](https://open.spotify.com/artist/0PZxdzq1JhF2EQDjtvO5uJ) | [December Song](https://open.spotify.com/album/3c1dZdLHI1n7NPqf97YIYS) | 2:04 | 2024-11-19 |  |
 | [Deck the halls](https://open.spotify.com/track/2Wo9ErDDar0mLFho1FZmQZ) | [Alana Westwood](https://open.spotify.com/artist/47zZi1jCukxxJhWcg39xVb) | [Christmas Lights](https://open.spotify.com/album/0AArO6paluj1u7vrmEBATx) | 2:45 | 2022-11-09 | 2025-09-17 |
@@ -95,6 +96,7 @@
 | [Ding Dong Merrily On High](https://open.spotify.com/track/51VCb04kTqUOziuk2kviK5) | [Michiko Mullins](https://open.spotify.com/artist/0kZcnLHQCIufaWOKpac6ZG) | [Light The Candles](https://open.spotify.com/album/1iAiCpBrkkToAoC7CU1Ed9) | 2:03 | 2021-12-14 | 2023-10-04 |
 | [Ding Dong Merrily on High](https://open.spotify.com/track/5vqMZbAU4yvKhZlZNBOGre) | [Teodor Seti](https://open.spotify.com/artist/26jqyiqSsIwsXWuz5hgctN) | [Ding Dong Merrily on High](https://open.spotify.com/album/28rlS1Z0VuczgX7HqlviJK) | 2:37 | 2023-11-21 |  |
 | [Ding Dong! Merrily on High](https://open.spotify.com/track/4YJa9BSCvs4HesVnhqdjND) | [Avery Tormichael](https://open.spotify.com/artist/6XlTCj3XJ2exhVk2rW5JbL) | [Ding Dong! Merrily on High](https://open.spotify.com/album/0AiX2e2fpeJNZuxDEmjIwf) | 2:10 | 2023-10-03 | 2023-11-22 |
+| [Do They Know it's Christmas](https://open.spotify.com/track/2yEJ29OjkaiHLpTrSvgGNi) | [Jeroen Granneman](https://open.spotify.com/artist/1R0UpoenE1gqapaTNm9d0f) | [This Time of Year](https://open.spotify.com/album/7lyZMu8YK3ac1O9Z17OYkY) | 3:00 | 2026-12-18 |  |
 | [Do They Know It's Christmas?](https://open.spotify.com/track/5tSqh7ViUPmkG7EsscBimY) | [Thomas McLaughlin](https://open.spotify.com/artist/1Qh7yyJd7zVC83RQ8DIS1u) | [Do They Know It's Christmas?](https://open.spotify.com/album/0FZrUlvj6QApZtKAUaaOk7) | 4:21 | 2025-10-08 |  |
 | [Do You Hear What I Hear](https://open.spotify.com/track/4cchwOn0AJBffk0mlB8wmU) | [Manny Heights](https://open.spotify.com/artist/3whru6xFIYhdqBRrDD12Wb) | [I Heard The Bells On Christmas Day](https://open.spotify.com/album/3GfMZyyP8eMXxsNrU9jFPA) | 3:20 | 2021-12-14 | 2025-09-03 |
 | [Do You Hear What I Hear?](https://open.spotify.com/track/5FVJf7t9gajUF0XeNjvIPj) | [our distant worlds](https://open.spotify.com/artist/4fMFhhP8Sqi3WWiaoOm5QT) | [Do You Hear What I Hear?](https://open.spotify.com/album/5WISCyWaWncSbUNa8Wb9s9) | 3:18 | 2025-10-08 |  |

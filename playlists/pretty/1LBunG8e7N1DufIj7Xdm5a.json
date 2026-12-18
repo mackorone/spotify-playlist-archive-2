@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAALVGNDDr05ecQiHhDflgvQiCvMmnUB",
+  "snapshot_id": "AAALW5h+6o2fj/K7D5pbH+E3lpkkKtk7",
   "tracks": [
     {
       "added_at": "2026-10-18 07:35:50",
@@ -10133,22 +10133,6 @@
       "url": "https://open.spotify.com/track/6gk3zot0x6e2bJ2N2zLeoF"
     },
     {
-      "added_at": "2025-05-10 06:16:24",
-      "album": {
-        "name": "Shadows In The Attic",
-        "url": "https://open.spotify.com/album/7HYq8s1I1GlpkW8qBTHyID"
-      },
-      "artists": [
-        {
-          "name": "Sol Roth",
-          "url": "https://open.spotify.com/artist/2hFn4Llkv4AkG2qF90Rgvt"
-        }
-      ],
-      "duration_ms": 120000,
-      "name": "Humans Are Great",
-      "url": "https://open.spotify.com/track/5qoOvfN3JAXVU1EQ8PD0xB"
-    },
-    {
       "added_at": "2025-05-10 14:31:33",
       "album": {
         "name": "Renegade",
@@ -13687,22 +13671,6 @@
       "duration_ms": 130054,
       "name": "Void",
       "url": "https://open.spotify.com/track/7sMgyUSWdvH9XMOh4R21lh"
-    },
-    {
-      "added_at": "2025-05-28 10:36:32",
-      "album": {
-        "name": "Burning Bright",
-        "url": "https://open.spotify.com/album/7sxukTG8RklM4CGBZ6ZL8u"
-      },
-      "artists": [
-        {
-          "name": "Sol Roth",
-          "url": "https://open.spotify.com/artist/2hFn4Llkv4AkG2qF90Rgvt"
-        }
-      ],
-      "duration_ms": 189000,
-      "name": "All I Want",
-      "url": "https://open.spotify.com/track/6UYGWLSmirEvBXrt4RLOAa"
     },
     {
       "added_at": "2025-05-28 10:38:36",
@@ -91643,6 +91611,86 @@
       "duration_ms": 191400,
       "name": "Over It",
       "url": "https://open.spotify.com/track/2kj6TZScNoIT7XkmHaNzf5"
+    },
+    {
+      "added_at": "2026-12-17 13:05:40",
+      "album": {
+        "name": "Rot Where You Stand",
+        "url": "https://open.spotify.com/album/4OIEi4GpPriJxHne1YzPtS"
+      },
+      "artists": [
+        {
+          "name": "Richie Cross",
+          "url": "https://open.spotify.com/artist/3NA8I8e0mHJSmWKQHBBEpT"
+        }
+      ],
+      "duration_ms": 254016,
+      "name": "Rot Where You Stand",
+      "url": "https://open.spotify.com/track/3ys82k40BmaoShPfJqyEN7"
+    },
+    {
+      "added_at": "2026-12-17 13:07:35",
+      "album": {
+        "name": "Before I Fall",
+        "url": "https://open.spotify.com/album/3GPhw75mJocvNGzKSjzpJT"
+      },
+      "artists": [
+        {
+          "name": "Frequency Overload",
+          "url": "https://open.spotify.com/artist/5ENQmvhqRDwkp5IdF9U3Ia"
+        }
+      ],
+      "duration_ms": 273642,
+      "name": "Before I Fall",
+      "url": "https://open.spotify.com/track/77eJs2Th6zXdvrE0uGRTtL"
+    },
+    {
+      "added_at": "2026-12-17 15:56:13",
+      "album": {
+        "name": "Ghost of Paris Square",
+        "url": "https://open.spotify.com/album/2GZQ6y16qXyF2syESWCr1C"
+      },
+      "artists": [
+        {
+          "name": "Continental Lovers",
+          "url": "https://open.spotify.com/artist/6cc52xhf2jcAUXOnAPdI6K"
+        }
+      ],
+      "duration_ms": 216025,
+      "name": "Ghost of Paris Square",
+      "url": "https://open.spotify.com/track/45LOcDxw9QwI3brWr7SgY1"
+    },
+    {
+      "added_at": "2026-12-17 15:56:14",
+      "album": {
+        "name": "What If You Leave",
+        "url": "https://open.spotify.com/album/7ugJKetBPwPJKnuG4lWds9"
+      },
+      "artists": [
+        {
+          "name": "Tilde",
+          "url": "https://open.spotify.com/artist/4Vm7RaGmSZfsTd21X0BKb1"
+        }
+      ],
+      "duration_ms": 184704,
+      "name": "What If You Leave",
+      "url": "https://open.spotify.com/track/0ZEWK6kwhPCUa9vrZGHJBo"
+    },
+    {
+      "added_at": "2026-12-17 21:24:16",
+      "album": {
+        "name": "One Step",
+        "url": "https://open.spotify.com/album/6NzTkakiHwfed45Xf5dbIv"
+      },
+      "artists": [
+        {
+          "name": "NitRo - Tunes",
+          "url": "https://open.spotify.com/artist/4jYkECQhDrMZPm8DNPafYP"
+        }
+      ],
+      "duration_ms": 257600,
+      "name": "One Step",
+      "url": "https://open.spotify.com/track/06kIqrGZboF8IYDenpWwG7"
     }
   ],
   "unique_name": "playlist spotify free",

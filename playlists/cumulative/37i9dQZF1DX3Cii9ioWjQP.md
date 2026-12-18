@@ -4,7 +4,7 @@
 
 > All about Korean Jazz hits & new \(Cover: YUJIN KIM\) \(새롭고 핫한 국내 재즈 음악들을 만나보세요.\)
 
-290 songs - 20 hr 5 min
+291 songs - 20 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -74,6 +74,7 @@
 | [Diaspora](https://open.spotify.com/track/4LxjliHXyosD6sqDp9vMjU) | [Woong San](https://open.spotify.com/artist/3FYwrGRWL93eQGcUoVkDO1) | [Diaspora](https://open.spotify.com/album/424WFw7apETzYjkgOsyOs5) | 5:03 | 2022-05-18 | 2024-04-19 |
 | [Did you just play some light jazz?](https://open.spotify.com/track/7cuApcXcpQ8xxbZAzCWJt4) | [Q the trumpet](https://open.spotify.com/artist/6s38y5NrMJQEEaA71NqYHW) | [WHITE](https://open.spotify.com/album/71gK8qbtaxgdT9ilAKFLZK) | 3:00 | 2024-12-17 | 2026-03-25 |
 | [Difference \(with Park Chan Young\)](https://open.spotify.com/track/6VuslUo78MrJiJTmlbPUhQ) | [Jinju Yi](https://open.spotify.com/artist/1wOcvOmQJOR1LUMF0cIQS5), [Park Chan Young](https://open.spotify.com/artist/4lqCOKaW6ZcRwDL6yEJJo9) | [Difference](https://open.spotify.com/album/6hroMp0MzJ4UThj5OehuZG) | 3:23 | 2022-11-11 | 2024-09-20 |
+| [Dinard](https://open.spotify.com/track/659krNq8zJ6rzsu7UhWorB) | [Siol](https://open.spotify.com/artist/2JhOuRwVQFMSOUoUIHaY6X) | [Blue and Red](https://open.spotify.com/album/2ZHwB4LMuC4MInmOjMS1s8) | 4:29 | 2026-12-17 |  |
 | [Don’t Blame Yourself](https://open.spotify.com/track/4ZucTmhwzc3vp0AhIOtY2r) | [Pudditorium](https://open.spotify.com/artist/7uhOcLi85Fj8PlOempXh6z) | [Prologue : Hope](https://open.spotify.com/album/3soUCShTrQXB69QUv0CuYj) | 4:34 | 2024-09-04 | 2025-05-10 |
 | [dudndudndudn](https://open.spotify.com/track/6l5HTEXfhpcGAGqigEpLSb) | [YUJIN KIM](https://open.spotify.com/artist/5XvMdIgNV79lvoBrUvmUPb) | [dudndudndudn](https://open.spotify.com/album/6lTeQXswOMjX1E2Le2YduD) | 3:36 | 2024-10-04 | 2025-11-21 |
 | [DUO](https://open.spotify.com/track/4qy4NFSM69Ttu5RyZTYQvp) | [HUS](https://open.spotify.com/artist/23m7tUHLULVyBAAIYHbsgT) | [DUO](https://open.spotify.com/album/4WhNgdDFTuoA3YUhKMLBhi) | 3:10 | 2024-06-07 | 2025-04-04 |
@@ -271,7 +272,7 @@
 | [What A Wonderful Blue Night \(Feat\. Yun Seokcheol\) \- Bossanova Ver.](https://open.spotify.com/track/0QoGXe1zRzvNsOwbZ3dma6) | [Park Ki Hun](https://open.spotify.com/artist/1FfO76bIOpFkTpyCIjkDCR), [Yun Seokcheol](https://open.spotify.com/artist/2CducdjCN6kUjcecP0U5we) | [Park's Mood](https://open.spotify.com/album/6WePQz4TECRBySr3pldSwe) | 3:04 | 2025-09-11 |  |
 | [When I Walk With You](https://open.spotify.com/track/5H5OTHVVhooNowDREHiW3u) | [jazzer](https://open.spotify.com/artist/6xgHk3IjlYwNlFYYiTEteb) | [When I Walk With You](https://open.spotify.com/album/3BvIjh41QjAQHF3eTmjSD5) | 3:00 | 2023-02-07 | 2024-11-07 |
 | [When it stops raining \- tape mastered](https://open.spotify.com/track/3Gah3az5SeCNRV1IxIbJEj) | [Luca minor](https://open.spotify.com/artist/3mzVPZ18FgIuMjWUtYGooK) | [When it stops raining \(tape mastered\)](https://open.spotify.com/album/7AeBRZmuqoSOiKM9tFjFtO) | 2:53 | 2026-06-24 |  |
-| [WHITE \(Feat\. Chan, jeebanoff, sannie\)](https://open.spotify.com/track/5sOlHrTu1dI5EhKfRNki9a) | [Q the trumpet](https://open.spotify.com/artist/6s38y5NrMJQEEaA71NqYHW), [Chan](https://open.spotify.com/artist/5Jte273iLRGrRRMA5yJy3F), [jeebanoff](https://open.spotify.com/artist/6FK6uP46ntwU9gaQQxTlDV), [sannie](https://open.spotify.com/artist/7DzAtAzBPwXAbnwVWoo6sb) | [WHITE](https://open.spotify.com/album/71gK8qbtaxgdT9ilAKFLZK) | 4:25 | 2024-12-17 |  |
+| [WHITE \(Feat\. Chan, jeebanoff, sannie\)](https://open.spotify.com/track/5sOlHrTu1dI5EhKfRNki9a) | [Q the trumpet](https://open.spotify.com/artist/6s38y5NrMJQEEaA71NqYHW), [Chan](https://open.spotify.com/artist/5Jte273iLRGrRRMA5yJy3F), [jeebanoff](https://open.spotify.com/artist/6FK6uP46ntwU9gaQQxTlDV), [sannie](https://open.spotify.com/artist/7DzAtAzBPwXAbnwVWoo6sb) | [WHITE](https://open.spotify.com/album/71gK8qbtaxgdT9ilAKFLZK) | 4:25 | 2024-12-17 | 2026-12-18 |
 | [White Christmas](https://open.spotify.com/track/34jFiBvQltG35fneRLMMQM) | [Kangziwon](https://open.spotify.com/artist/0QppvAbksaKrGlNk0i1zzF) | [2022 Christmas VIBE \- Kangziwon](https://open.spotify.com/album/0VAvIdy18d508PtgsUA5bG) | 4:17 | 2023-02-07 | 2024-11-07 |
 | [Wiegenlied \(Lullaby\) K.350](https://open.spotify.com/track/3urRLTzYj5NeXxjzFps0Bw) | [Shin Hyunpill & Ko Heean](https://open.spotify.com/artist/6bk0kCo13gHdJfejZ2oaZ5) | [Dear Mozart](https://open.spotify.com/album/61c5QVCrlHFLjXSRhRUk72) | 3:40 | 2024-04-18 | 2024-11-28 |
 | [Winter Moon](https://open.spotify.com/track/6JgdJz8Le10ftXoCfsjEWP) | [MIHYANG MOON](https://open.spotify.com/artist/20FFX2QgHJ19dpzkYY4wsD) | [EVERMOON](https://open.spotify.com/album/7ddssjwlAWEa0xC7C9VXbr) | 4:55 | 2025-02-18 | 2026-09-23 |

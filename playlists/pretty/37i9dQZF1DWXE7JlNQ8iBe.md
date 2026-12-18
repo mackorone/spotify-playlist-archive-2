@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXE7JlNQ8iBe.md) - [plain]
 
 > Silvana Estrada le dedica su canto a La Catrina, para mantener nuestra tradición viva.
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,623 likes - 48 songs - 3 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,637 likes - 48 songs - 3 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXE7JlNQ8iBe.md) - [plain]
 | 32 | [Malagueña, No\. 2](https://open.spotify.com/track/0JrnXDzhynOCcHqLgLztcA) | [Soledad Bravo](https://open.spotify.com/artist/6wrOOWIlmDTI9G5MSpAuh2) | [La Historia Musical y Algo Más...](https://open.spotify.com/album/1jHtwoUNpBNtKM7VggyQQJ) | 3:38 |
 | 33 | [Mujer Antigua, La Bruja](https://open.spotify.com/track/7rEBX9KE26h09AjNX75LGM) | [Son De Madera](https://open.spotify.com/artist/5IjDhtfKUReD5VeIeynKme) | [Caribe Mar Sincopado](https://open.spotify.com/album/2hCmmR9twhWkwWAm3vgGfx) | 7:28 |
 | 34 | [Un Día Cualquiera](https://open.spotify.com/track/63R9Bs9936d0w3aJdVQsLa) | [Silvana Estrada](https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7) | [Marchita](https://open.spotify.com/album/2c45X7DHudMAL9hec42DhL) | 2:23 |
-| 35 | [Déjala Llorar](https://open.spotify.com/track/5B2c3ZFcFSdWoodPxueNPI) | [Etelvina Maldonado](https://open.spotify.com/artist/7cVZ05kbloCc2HStyDWLvz) | [Etelvina Maldonado](https://open.spotify.com/album/1DmuztHQ9EUk3XrE96g5lQ) | 5:13 |
+| 35 | [Déjala Llorar](https://open.spotify.com/track/5B2c3ZFcFSdWoodPxueNPI) | [Etelvina Maldonado](https://open.spotify.com/artist/50UocHPWJZ33nv5z3p3yn2) | [Etelvina Maldonado](https://open.spotify.com/album/1DmuztHQ9EUk3XrE96g5lQ) | 5:13 |
 | 36 | [Cantos de Trabajo](https://open.spotify.com/track/2dIHG9psX1jqa2QJsXkD0P) | [Soledad Bravo](https://open.spotify.com/artist/6wrOOWIlmDTI9G5MSpAuh2) | [Arvolicos d'Almendra](https://open.spotify.com/album/3wkmKxqnDyRINksUyvDZyD) | 3:01 |
 | 37 | [Babalu](https://open.spotify.com/track/6M5yd2cfSxd3PRDLw7Pkuk) | [Toña La Negra](https://open.spotify.com/artist/2NRvtXR7xPvvJGoWov1YJ3) | [La Sensación Jarocha](https://open.spotify.com/album/4InRPZ8OjRn0tRmDVlzxIS) | 3:04 |
 | 38 | [Nave Sin Rumbo](https://open.spotify.com/track/1R3gO04bKt4lCTZZFoFz6X) | [Sylvia Rexach](https://open.spotify.com/artist/5x6f6nAwY1r9b9a5Qz6C4A), [Tuti Umpierre](https://open.spotify.com/artist/4RwZSd5QUHsYOkFFNRrTPx) | [Sylvia Rexach Canta a Sylvia Rexach](https://open.spotify.com/album/52pPwJAMpv8tnZv3zwooFJ) | 3:22 |
@@ -57,4 +57,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXE7JlNQ8iBe.md) - [plain]
 | 47 | [Mar muerto \(feat\. Soly Malamine & Mouhammad\)](https://open.spotify.com/track/1ClAfR3L8vCzfmNK6PfIZR) | [Sílvia Pérez Cruz](https://open.spotify.com/artist/7qJXYbBDibZ1Zixi89aUnw), [Soly Malamine](https://open.spotify.com/artist/6X50p2LABVp2UtcdlFBmt8), [Mouhammad](https://open.spotify.com/artist/2ed7AQyFL3tjGuaEumM7LM) | [Oral\_Abisal](https://open.spotify.com/album/7BMy6fDG6vh9ln4IjZWHqu) | 4:19 |
 | 48 | [Corrido de los cantantes](https://open.spotify.com/track/0bWAJsVd4PEMYkK6KM8s9P) | [El David Aguilar](https://open.spotify.com/artist/4exC9EVGcJb6F33htBWbkk), [Fito Aguilar y Lucy Dorantes](https://open.spotify.com/artist/0Z7uaYAQ4xQypGmpal503R) | [VIGENTE](https://open.spotify.com/album/5DAgbaRJwSxH1EiTAa0JRx) | 3:17 |
 
-Snapshot ID: `AAAAAEBjwk7V81+2q2AkgS9v/2qmcTi9`
+Snapshot ID: `AAAAAGQb8K2E0NmsxMK2/OGE1gTN3UMy`

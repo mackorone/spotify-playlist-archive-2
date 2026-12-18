@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT1y71ZcMPe5.md) - [plain]
 
 > The hottest songs you need to listen to right now\. Cover: JADE, Lara Raj
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,161,034 likes - 50 songs - 2 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,160,568 likes - 50 songs - 2 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT1y71ZcMPe5.md) - [plain]
 | 49 | [Million Miles](https://open.spotify.com/track/5Zu0MWQCPbYGsXTyNjBxlO) | [Keenan Te](https://open.spotify.com/artist/6Ge3YISmUWPCUcSVx8VGor) | [Afterthought](https://open.spotify.com/album/0QWHQhNBdbHmsvUvpqXnWl) | 3:01 |
 | 50 | [Lovesick](https://open.spotify.com/track/3yGDOEI3z0iSvm7Os2tKBh) | [CHAERYEONG](https://open.spotify.com/artist/73nPXEFs9tGCNmSOcqFHPs) | [Lovesick](https://open.spotify.com/album/1OGEZLgU1QdQ1N6e0ZIF0p) | 3:04 |
 
-Snapshot ID: `AAAAAH13aZkPIIRHq8458pKwMHmBBPkR`
+Snapshot ID: `AAAAAB08uhyaYNks1NTIsrspzwA/X1I9`

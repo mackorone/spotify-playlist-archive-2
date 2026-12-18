@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Polka",
+  "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Julia Rocka",
   "name": "up next",
   "tracks": [
     {
@@ -6088,7 +6088,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 106798,
       "name": "HAJ$ COOL MUSICAL",
       "url": "https://open.spotify.com/track/0kiKEIJ304C256LgVTayk5"
@@ -19456,6 +19456,24 @@
       "duration_ms": 156294,
       "name": "Zabawy Sercem",
       "url": "https://open.spotify.com/track/7ivio4VD40tDP5UsiGNnOJ"
+    },
+    {
+      "album": {
+        "name": "Zabierz mnie do domu",
+        "url": "https://open.spotify.com/album/1JAGrexQSeibx9Nqj0s5kA"
+      },
+      "artists": [
+        {
+          "name": "Ola Poskrop",
+          "url": "https://open.spotify.com/artist/2CJ1ODOHx6DhVpaDJaq6dy"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186534,
+      "name": "Zabierz mnie do domu",
+      "url": "https://open.spotify.com/track/16AmXZabAgRipdqcC8nKmb"
     },
     {
       "album": {

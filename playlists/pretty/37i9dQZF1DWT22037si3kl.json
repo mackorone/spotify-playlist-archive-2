@@ -1,12 +1,12 @@
 {
   "description": "pral\u00e9m de outfit. AURA. Foto: Bruno Kroz",
-  "num_followers": 151354,
+  "num_followers": 151344,
   "original_name": "O Drip",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAF+/G74l9E7CkA6PkqPJeboLHxn8",
+  "snapshot_id": "AAAAAPh/5fYzbtsMRU+/CCKbtrLIahrX",
   "tracks": [
     {
       "added_at": "2026-11-27 15:17:05",
@@ -439,6 +439,38 @@
     {
       "added_at": "2026-11-27 15:17:05",
       "album": {
+        "name": "Sexy",
+        "url": "https://open.spotify.com/album/6kINa9GXErL9yEvjDIMv6D"
+      },
+      "artists": [
+        {
+          "name": "LAI$ROSA",
+          "url": "https://open.spotify.com/artist/74sURGnGYZ0MsuL61biTCw"
+        },
+        {
+          "name": "Pluck D",
+          "url": "https://open.spotify.com/artist/514cPHde1lpv5Umk7f6rWq"
+        },
+        {
+          "name": "UM ENT",
+          "url": "https://open.spotify.com/artist/1ozY6QxjXGAwoU88CfyAWT"
+        },
+        {
+          "name": "NandaTsunami",
+          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
+        },
+        {
+          "name": "Lp067",
+          "url": "https://open.spotify.com/artist/20EHnmoCDJFL4mnot2ad3M"
+        }
+      ],
+      "duration_ms": 166354,
+      "name": "Sexy",
+      "url": "https://open.spotify.com/track/1W3CW7nSiKfTXRgF5CxSYF"
+    },
+    {
+      "added_at": "2026-11-27 15:17:05",
+      "album": {
         "name": "Endrick",
         "url": "https://open.spotify.com/album/1wVrK0oeBormPS5ZHmzavK"
       },
@@ -451,22 +483,6 @@
       "duration_ms": 140952,
       "name": "Endrick",
       "url": "https://open.spotify.com/track/0eAtkdf7FgMbBRmfvDDvwY"
-    },
-    {
-      "added_at": "2026-11-27 15:17:05",
-      "album": {
-        "name": "Um Novo Dya",
-        "url": "https://open.spotify.com/album/0leNfO1lfD9XFIsKEZAKS2"
-      },
-      "artists": [
-        {
-          "name": "Phl Notunrboy",
-          "url": "https://open.spotify.com/artist/6OR5QDOXtB0dAKK3VEmXHr"
-        }
-      ],
-      "duration_ms": 128450,
-      "name": "Respire",
-      "url": "https://open.spotify.com/track/7t5Hs59TO36wls9JGwdei7"
     },
     {
       "added_at": "2026-11-27 15:17:05",
@@ -499,34 +515,18 @@
     {
       "added_at": "2026-11-27 15:17:05",
       "album": {
-        "name": "Sexy",
-        "url": "https://open.spotify.com/album/6kINa9GXErL9yEvjDIMv6D"
+        "name": "Um Novo Dya",
+        "url": "https://open.spotify.com/album/0leNfO1lfD9XFIsKEZAKS2"
       },
       "artists": [
         {
-          "name": "LAI$ROSA",
-          "url": "https://open.spotify.com/artist/74sURGnGYZ0MsuL61biTCw"
-        },
-        {
-          "name": "Pluck D",
-          "url": "https://open.spotify.com/artist/514cPHde1lpv5Umk7f6rWq"
-        },
-        {
-          "name": "UM ENT",
-          "url": "https://open.spotify.com/artist/1ozY6QxjXGAwoU88CfyAWT"
-        },
-        {
-          "name": "NandaTsunami",
-          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
-        },
-        {
-          "name": "Lp067",
-          "url": "https://open.spotify.com/artist/20EHnmoCDJFL4mnot2ad3M"
+          "name": "Phl Notunrboy",
+          "url": "https://open.spotify.com/artist/6OR5QDOXtB0dAKK3VEmXHr"
         }
       ],
-      "duration_ms": 166354,
-      "name": "Sexy",
-      "url": "https://open.spotify.com/track/1W3CW7nSiKfTXRgF5CxSYF"
+      "duration_ms": 128450,
+      "name": "Respire",
+      "url": "https://open.spotify.com/track/7t5Hs59TO36wls9JGwdei7"
     },
     {
       "added_at": "2026-11-27 15:17:05",

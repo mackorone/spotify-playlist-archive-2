@@ -1,12 +1,12 @@
 {
   "description": "viral, trend ve y\u00fckselenler. Kapak: Ahiyan",
-  "num_followers": 588859,
+  "num_followers": 588844,
   "original_name": "trend 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPCRzWs66brZ5pLNJ1X7Xmvo6lki",
+  "snapshot_id": "AAAAANhybuSSPnpbtyLE69a6hyygADvR",
   "tracks": [
     {
       "added_at": "2026-12-16 10:00:12",
@@ -739,26 +739,6 @@
     {
       "added_at": "2026-12-16 10:00:12",
       "album": {
-        "name": "Gel",
-        "url": "https://open.spotify.com/album/6laK7g3UFya62bl36AmMrq"
-      },
-      "artists": [
-        {
-          "name": "Umur Doma",
-          "url": "https://open.spotify.com/artist/2kv6srmlOrk6584oHo4XGj"
-        },
-        {
-          "name": "Hande \u00dcnsal",
-          "url": "https://open.spotify.com/artist/6YapGsI8u59kfewJjjJ2LJ"
-        }
-      ],
-      "duration_ms": 164869,
-      "name": "Gel",
-      "url": "https://open.spotify.com/track/5zUWw3yj83bZVkkCMa11Eu"
-    },
-    {
-      "added_at": "2026-12-16 10:00:12",
-      "album": {
         "name": "SON",
         "url": "https://open.spotify.com/album/7wyy2xEHw9Wl5xZoQ6Qd80"
       },
@@ -775,22 +755,22 @@
     {
       "added_at": "2026-12-16 10:00:12",
       "album": {
-        "name": "Barabelli",
-        "url": "https://open.spotify.com/album/5d0ZCY01UgbK05fE9XqRWz"
+        "name": "Gel",
+        "url": "https://open.spotify.com/album/6laK7g3UFya62bl36AmMrq"
       },
       "artists": [
         {
-          "name": "Y\u0131ld\u0131zlardan D\u00fc\u015ft\u00fck",
-          "url": "https://open.spotify.com/artist/2Smav6DkVm6VJMuIWHsEGB"
+          "name": "Umur Doma",
+          "url": "https://open.spotify.com/artist/2kv6srmlOrk6584oHo4XGj"
         },
         {
-          "name": "Ender G\u00fcnd\u00fczl\u00fc",
-          "url": "https://open.spotify.com/artist/6if7DxtFVgUJr9xaWLUDyE"
+          "name": "Hande \u00dcnsal",
+          "url": "https://open.spotify.com/artist/6YapGsI8u59kfewJjjJ2LJ"
         }
       ],
-      "duration_ms": 230769,
-      "name": "Barabelli",
-      "url": "https://open.spotify.com/track/7GgPzdY30svYA5j6mJkTrs"
+      "duration_ms": 164869,
+      "name": "Gel",
+      "url": "https://open.spotify.com/track/5zUWw3yj83bZVkkCMa11Eu"
     },
     {
       "added_at": "2026-12-16 10:00:12",
@@ -815,6 +795,26 @@
       "duration_ms": 227428,
       "name": "G\u00fcm G\u00fcm (Serhat Karada\u011f Remix) (feat. Onurr)",
       "url": "https://open.spotify.com/track/3IgB5XnUKnrcKto3tsNcKI"
+    },
+    {
+      "added_at": "2026-12-16 10:00:12",
+      "album": {
+        "name": "Barabelli",
+        "url": "https://open.spotify.com/album/5d0ZCY01UgbK05fE9XqRWz"
+      },
+      "artists": [
+        {
+          "name": "Y\u0131ld\u0131zlardan D\u00fc\u015ft\u00fck",
+          "url": "https://open.spotify.com/artist/2Smav6DkVm6VJMuIWHsEGB"
+        },
+        {
+          "name": "Ender G\u00fcnd\u00fczl\u00fc",
+          "url": "https://open.spotify.com/artist/6if7DxtFVgUJr9xaWLUDyE"
+        }
+      ],
+      "duration_ms": 230769,
+      "name": "Barabelli",
+      "url": "https://open.spotify.com/track/7GgPzdY30svYA5j6mJkTrs"
     },
     {
       "added_at": "2026-12-16 10:00:12",

@@ -1,12 +1,12 @@
 {
   "description": "Vieja escuela y de ahora \ud83d\udcf8 Mala Fama.",
-  "num_followers": 605135,
+  "num_followers": 605244,
   "original_name": "Cumbia villera",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIddVaesv2nFDRVSNJIfYyOe1D8f",
+  "snapshot_id": "AAAAAIvEGwHOJpIhDILyJen8r8UYfVNm",
   "tracks": [
     {
       "added_at": "2026-06-23 12:55:07",
@@ -547,22 +547,6 @@
     {
       "added_at": "2026-06-23 12:55:07",
       "album": {
-        "name": "Volando Alto",
-        "url": "https://open.spotify.com/album/0aXuxTB6LV41ocKLn6Tx0k"
-      },
-      "artists": [
-        {
-          "name": "Yerba Brava",
-          "url": "https://open.spotify.com/artist/7JRxvyluWYJ3M3ssmZrVs6"
-        }
-      ],
-      "duration_ms": 250786,
-      "name": "Como te voy a olvidar",
-      "url": "https://open.spotify.com/track/0G6j6Tp5x3TF00TrUXtfkv"
-    },
-    {
-      "added_at": "2026-06-23 12:55:07",
-      "album": {
         "name": "Con La Cumbia En La Sangre",
         "url": "https://open.spotify.com/album/1UBMgErKd8zh0DDacOrLTp"
       },
@@ -575,6 +559,22 @@
       "duration_ms": 171333,
       "name": "No Me Vuelvo A Enamorar",
       "url": "https://open.spotify.com/track/0iii6zu0TV7pjvak7L5Ugg"
+    },
+    {
+      "added_at": "2026-06-23 12:55:07",
+      "album": {
+        "name": "Volando Alto",
+        "url": "https://open.spotify.com/album/0aXuxTB6LV41ocKLn6Tx0k"
+      },
+      "artists": [
+        {
+          "name": "Yerba Brava",
+          "url": "https://open.spotify.com/artist/7JRxvyluWYJ3M3ssmZrVs6"
+        }
+      ],
+      "duration_ms": 250786,
+      "name": "Como te voy a olvidar",
+      "url": "https://open.spotify.com/track/0G6j6Tp5x3TF00TrUXtfkv"
     },
     {
       "added_at": "2026-06-23 12:55:07",
@@ -711,6 +711,22 @@
     {
       "added_at": "2026-06-23 12:55:07",
       "album": {
+        "name": "Discograf\u00eda Completa Vol.1",
+        "url": "https://open.spotify.com/album/455BXTyu53QqEeFnStn2FP"
+      },
+      "artists": [
+        {
+          "name": "Los Pibes Chorros",
+          "url": "https://open.spotify.com/artist/3TINnlLcMBQA88OoalsvYR"
+        }
+      ],
+      "duration_ms": 308337,
+      "name": "Duraznito",
+      "url": "https://open.spotify.com/track/5tjqwBcn9WsaoaqS2oGJq2"
+    },
+    {
+      "added_at": "2026-06-23 12:55:07",
+      "album": {
         "name": "Auto Al Piso",
         "url": "https://open.spotify.com/album/3wCxXHDzoxH1XS6Z8u8Uuy"
       },
@@ -731,22 +747,6 @@
       "duration_ms": 174580,
       "name": "Auto Al Piso",
       "url": "https://open.spotify.com/track/2YwFbO158HeAMCSjSaouRu"
-    },
-    {
-      "added_at": "2026-06-23 12:55:07",
-      "album": {
-        "name": "Discograf\u00eda Completa Vol.1",
-        "url": "https://open.spotify.com/album/455BXTyu53QqEeFnStn2FP"
-      },
-      "artists": [
-        {
-          "name": "Los Pibes Chorros",
-          "url": "https://open.spotify.com/artist/3TINnlLcMBQA88OoalsvYR"
-        }
-      ],
-      "duration_ms": 308337,
-      "name": "Duraznito",
-      "url": "https://open.spotify.com/track/5tjqwBcn9WsaoaqS2oGJq2"
     },
     {
       "added_at": "2026-06-23 12:55:07",
@@ -783,22 +783,6 @@
     {
       "added_at": "2026-06-23 12:55:07",
       "album": {
-        "name": "Cumbia Callejera",
-        "url": "https://open.spotify.com/album/4a8IlEXVXvZCTp9q1YwZGy"
-      },
-      "artists": [
-        {
-          "name": "Pala Ancha",
-          "url": "https://open.spotify.com/artist/2DRTGjBvhQtEYN9wYM3opQ"
-        }
-      ],
-      "duration_ms": 290377,
-      "name": "El Drog\u00f3n",
-      "url": "https://open.spotify.com/track/6KQxrxnR44E7IswemXSKnE"
-    },
-    {
-      "added_at": "2026-06-23 12:55:07",
-      "album": {
         "name": "Amor De Chat (Remix)",
         "url": "https://open.spotify.com/album/5c9pBkdi15fKAfcw7D0cTe"
       },
@@ -819,6 +803,22 @@
       "duration_ms": 185142,
       "name": "Amor De Chat - Remix",
       "url": "https://open.spotify.com/track/3XfKWVuM7egYc2cMdCOyNX"
+    },
+    {
+      "added_at": "2026-06-23 12:55:07",
+      "album": {
+        "name": "Cumbia Callejera",
+        "url": "https://open.spotify.com/album/4a8IlEXVXvZCTp9q1YwZGy"
+      },
+      "artists": [
+        {
+          "name": "Pala Ancha",
+          "url": "https://open.spotify.com/artist/2DRTGjBvhQtEYN9wYM3opQ"
+        }
+      ],
+      "duration_ms": 290377,
+      "name": "El Drog\u00f3n",
+      "url": "https://open.spotify.com/track/6KQxrxnR44E7IswemXSKnE"
     },
     {
       "added_at": "2026-06-23 12:55:07",
@@ -1515,6 +1515,22 @@
     {
       "added_at": "2026-06-23 12:55:07",
       "album": {
+        "name": "Ritmo Sustancia",
+        "url": "https://open.spotify.com/album/1MozmfW6obuEiUg2EqqQA1"
+      },
+      "artists": [
+        {
+          "name": "Mala Fama",
+          "url": "https://open.spotify.com/artist/1AvkrI2S7knrbaZxydvc9B"
+        }
+      ],
+      "duration_ms": 244707,
+      "name": "Te Volviste Uto",
+      "url": "https://open.spotify.com/track/6R2qmrJmMRYSAekeD0nHdd"
+    },
+    {
+      "added_at": "2026-06-23 12:55:07",
+      "album": {
         "name": "Corte Caco (Remix)",
         "url": "https://open.spotify.com/album/3WpkI8y48aGBQ5zz9t6phN"
       },
@@ -1547,22 +1563,6 @@
       "duration_ms": 214020,
       "name": "Corte Caco - Remix",
       "url": "https://open.spotify.com/track/2ijnr0x5lJwiawhVEfoeu3"
-    },
-    {
-      "added_at": "2026-06-23 12:55:07",
-      "album": {
-        "name": "Ritmo Sustancia",
-        "url": "https://open.spotify.com/album/1MozmfW6obuEiUg2EqqQA1"
-      },
-      "artists": [
-        {
-          "name": "Mala Fama",
-          "url": "https://open.spotify.com/artist/1AvkrI2S7knrbaZxydvc9B"
-        }
-      ],
-      "duration_ms": 244707,
-      "name": "Te Volviste Uto",
-      "url": "https://open.spotify.com/track/6R2qmrJmMRYSAekeD0nHdd"
     },
     {
       "added_at": "2026-06-23 12:55:07",
@@ -1711,22 +1711,6 @@
     {
       "added_at": "2026-06-23 12:55:07",
       "album": {
-        "name": "La danza del tabl\u00f3n",
-        "url": "https://open.spotify.com/album/2UQr6PiUDNXOwcqL51Nimv"
-      },
-      "artists": [
-        {
-          "name": "Guach\u00edn",
-          "url": "https://open.spotify.com/artist/79yjQ1ZSsudCW4bfGRcoGM"
-        }
-      ],
-      "duration_ms": 256866,
-      "name": "La danza del tabl\u00f3n",
-      "url": "https://open.spotify.com/track/0fJ4Ovj14Cy6buunOqWcGL"
-    },
-    {
-      "added_at": "2026-06-23 12:55:07",
-      "album": {
         "name": "EXCUSAS",
         "url": "https://open.spotify.com/album/1eeSI54GxvlHs3AMnZhbK0"
       },
@@ -1751,6 +1735,22 @@
       "duration_ms": 221333,
       "name": "EXCUSAS",
       "url": "https://open.spotify.com/track/5CNMBlU7Ovc75rNEtenbVH"
+    },
+    {
+      "added_at": "2026-06-23 12:55:07",
+      "album": {
+        "name": "La danza del tabl\u00f3n",
+        "url": "https://open.spotify.com/album/2UQr6PiUDNXOwcqL51Nimv"
+      },
+      "artists": [
+        {
+          "name": "Guach\u00edn",
+          "url": "https://open.spotify.com/artist/79yjQ1ZSsudCW4bfGRcoGM"
+        }
+      ],
+      "duration_ms": 256866,
+      "name": "La danza del tabl\u00f3n",
+      "url": "https://open.spotify.com/track/0fJ4Ovj14Cy6buunOqWcGL"
     },
     {
       "added_at": "2026-06-23 12:55:07",
@@ -1799,22 +1799,6 @@
     {
       "added_at": "2026-06-23 12:55:07",
       "album": {
-        "name": "Conecta 2",
-        "url": "https://open.spotify.com/album/6jyhrM5X4yw1xfAh4lCr8s"
-      },
-      "artists": [
-        {
-          "name": "La Fase Buk",
-          "url": "https://open.spotify.com/artist/5b0t98sO8PmHcr3eAXcSMg"
-        }
-      ],
-      "duration_ms": 196186,
-      "name": "Se Me Va la Voz",
-      "url": "https://open.spotify.com/track/4i7j1PdXPJeftm9gj8J1DL"
-    },
-    {
-      "added_at": "2026-06-23 12:55:07",
-      "album": {
         "name": "Indiferentes a Todo",
         "url": "https://open.spotify.com/album/2Hc0CjmRUdMGwqZwJb3IlE"
       },
@@ -1827,6 +1811,22 @@
       "duration_ms": 138520,
       "name": "Baila para Mi",
       "url": "https://open.spotify.com/track/2SHZAaAHxQ5O28mguJiJPb"
+    },
+    {
+      "added_at": "2026-06-23 12:55:07",
+      "album": {
+        "name": "Conecta 2",
+        "url": "https://open.spotify.com/album/6jyhrM5X4yw1xfAh4lCr8s"
+      },
+      "artists": [
+        {
+          "name": "La Fase Buk",
+          "url": "https://open.spotify.com/artist/5b0t98sO8PmHcr3eAXcSMg"
+        }
+      ],
+      "duration_ms": 196186,
+      "name": "Se Me Va la Voz",
+      "url": "https://open.spotify.com/track/4i7j1PdXPJeftm9gj8J1DL"
     },
     {
       "added_at": "2026-06-23 12:55:07",

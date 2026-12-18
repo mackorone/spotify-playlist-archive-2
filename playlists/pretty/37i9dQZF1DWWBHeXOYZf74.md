@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWBHeXOYZf74.md) - [plain]
 
 > Genre\-less\. Quality first always\. Cover: Lancer
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,325,117 likes - 100 songs - 5 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,325,097 likes - 100 songs - 5 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWBHeXOYZf74.md) - [plain]
 | 99 | [Real Here Now](https://open.spotify.com/track/4sUUqLfVKhX3DGnT1CyFHI) | [Nick Hakim](https://open.spotify.com/artist/1Goe2NezNnym45kco2xTk6) | [Real Here Now / Water](https://open.spotify.com/album/3bFNjFl0eSYs6ne5MaM5kp) | 5:00 |
 | 100 | [Tiroteo](https://open.spotify.com/track/1KaBfgt21SXIoIdkmCVSvH) | [Daniela Lalita](https://open.spotify.com/artist/2eblCDvXEKYYapO1uchGds), [Mura Masa](https://open.spotify.com/artist/5Q81rlcTFh3k6DQJXPdsot) | [Tiroteo](https://open.spotify.com/album/0mNAQrOqBedUsrgonzxGmp) | 2:17 |
 
-Snapshot ID: `AAAAAFFb4V68L96drCAY+KyKwS3mXEvJ`
+Snapshot ID: `AAAAAIke62OmqVHMG7HVuhmneyQc6m4P`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 
 > The best new rock & alternative tracks every week\. Cover: Letdown.
 
-[Spotify](https://open.spotify.com/user/spotify) - 959,775 likes - 206 songs - 11 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 959,784 likes - 206 songs - 11 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 | 63 | [Bleak](https://open.spotify.com/track/3gaCqvDRnyYEMyUaifxLrf) | [Esmeralda Road](https://open.spotify.com/artist/6S9cVNSaKsE2rdeVqban5w) | [Bleak](https://open.spotify.com/album/7EvnQ1VZvELcRg2SRlAxiS) | 4:27 |
 | 64 | [Harboring Vengeance](https://open.spotify.com/track/7hOkpQNEFHG1TgYbpVvJss) | [The Interrupters](https://open.spotify.com/artist/25Maank76ry2Tmbi2Ql1SF) | [Harboring Vengeance](https://open.spotify.com/album/7GlnfYWSpEizJm6UJTXsGG) | 2:52 |
 | 65 | [SHOW LUV](https://open.spotify.com/track/5QnN8xPK2VUxnejqNSaDyW) | [cleopatrick](https://open.spotify.com/artist/6VTvaLJ9arNmKi8e1ekOwW) | [SHOW LUV](https://open.spotify.com/album/66ozKvqVBY3KyLZx6HKdrk) | 2:24 |
-| 66 | [Rose Water](https://open.spotify.com/track/4VhRW77WcMjw16TG5eTEUj) | [Jutes](https://open.spotify.com/artist/53fzjsJnjEKkA6TdncuIM4) | [Chin Up, Beautiful \(Deluxe\)](https://open.spotify.com/album/2E8btlbn7YdyQVXV5EM6sy) | 3:34 |
+| 66 | [Rose Water](https://open.spotify.com/track/4VhRW77WcMjw16TG5eTEUj) | [Jutes](https://open.spotify.com/artist/53fzjsJnjEKkA6TdncuIM4) | [Chin Up, Beautiful](https://open.spotify.com/album/2E8btlbn7YdyQVXV5EM6sy) | 3:34 |
 | 67 | [Bounce](https://open.spotify.com/track/3CB7llj7xCZVsYugsBNrba) | [Ando San](https://open.spotify.com/artist/77mOlU6tzevO0WDM8zywhH), [Fred Durst](https://open.spotify.com/artist/6xs3t4VrfszbO3YJg2wLPa) | [Bounce](https://open.spotify.com/album/6jBwRTwCnTOYZwae4a5Mi4) | 3:48 |
 | 68 | [Violence](https://open.spotify.com/track/4hK8AMjje2sYXFFxrxD7a6) | [WARGASM \(UK\)](https://open.spotify.com/artist/1NRudBLaT84LXxfsYdFMhB) | [Violence](https://open.spotify.com/album/0T93EZqCxsaFIIxiGl4X8B) | 3:56 |
 | 69 | [Till Midnight](https://open.spotify.com/track/1xj0fuiN7a0A2TW9bHKk20) | [Rain City Drive](https://open.spotify.com/artist/4rMxZovfLSDjEL9eI2pKo7) | [Till Midnight](https://open.spotify.com/album/0g5AaF8HTFaCNKPPs93IuM) | 3:50 |
@@ -215,4 +215,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 | 205 | [Mostly Dramatic](https://open.spotify.com/track/5BQY3ykajui3JvUcRnYEOb) | [Wavves](https://open.spotify.com/artist/6bUJpbekaIlq2fT5FMV2mQ), [Prison Affair](https://open.spotify.com/artist/7zsy26T28IR0WxwVRZ9Aai) | [Mostly Dramatic](https://open.spotify.com/album/5dLWYeU0BWvXBPly6XkIbJ) | 3:33 |
 | 206 | [Whatever You Want](https://open.spotify.com/track/5tTbRCNaDmEmi1SjMEb42k) | [White China](https://open.spotify.com/artist/5BN7KGVNvNFLWYw8mKrrNo) | [Whatever You Want](https://open.spotify.com/album/2bQUBit5DReqFgaXk4gSd0) | 5:23 |
 
-Snapshot ID: `AAAAAPEDGl52rjqV5sourxqPsDX3esTB`
+Snapshot ID: `AAAAAE4fpHkA4wm0v4TNUwSes9poa7+p`

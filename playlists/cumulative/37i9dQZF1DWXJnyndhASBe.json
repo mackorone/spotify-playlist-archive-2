@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-23",
-  "description": "Najwi\u0119ksze rapowe kawa\u0142ki w tej chwili. Cover: Young Multi",
+  "description": "Najwi\u0119ksze rapowe kawa\u0142ki w tej chwili. Cover: Pezet, Sok\u00f3\u0142",
   "name": "RAP GENERACJA",
   "tracks": [
     {
@@ -4608,7 +4608,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 166574,
       "name": "CENTRAL",
       "url": "https://open.spotify.com/track/523IzWmgCmFJnkRnZZKsNO"
@@ -5074,7 +5074,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 155031,
       "name": "CHROME BABY",
       "url": "https://open.spotify.com/track/57DiThydimPuN4x7oNRS3B"
@@ -5298,6 +5298,28 @@
       "duration_ms": 199090,
       "name": "co by si\u0119 nie dzia\u0142o",
       "url": "https://open.spotify.com/track/0WTvAeSKmSE7SE73u40OLG"
+    },
+    {
+      "album": {
+        "name": "EXTAZZA (DELUXE)",
+        "url": "https://open.spotify.com/album/2sEGOOfsYT5uX3e90UPjUz"
+      },
+      "artists": [
+        {
+          "name": "Waima",
+          "url": "https://open.spotify.com/artist/1gfxO9EsNea8tyDzrHexdp"
+        },
+        {
+          "name": "krvchy",
+          "url": "https://open.spotify.com/artist/6qcwTqb6gTXBCQ97Avu4Xt"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126477,
+      "name": "CO ICH BOLI",
+      "url": "https://open.spotify.com/track/52265vNvzghNTqMtuqoFX1"
     },
     {
       "album": {
@@ -5944,7 +5966,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 146142,
       "name": "CZARNY CHLEB",
       "url": "https://open.spotify.com/track/5rvGyuwRkqHMACyRzkHl3C"
@@ -7852,7 +7874,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 174222,
       "name": "EJ MA\u0141A",
       "url": "https://open.spotify.com/track/6i8Nk6INfA4nyBnb13oyTs"
@@ -10119,6 +10141,24 @@
     },
     {
       "album": {
+        "name": "Hania",
+        "url": "https://open.spotify.com/album/2my30oMwPHxYIDYYFylwhw"
+      },
+      "artists": [
+        {
+          "name": "Bia\u0142as",
+          "url": "https://open.spotify.com/artist/2ufQfSFDFXfMS7MEMzdGZE"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125779,
+      "name": "Hania",
+      "url": "https://open.spotify.com/track/76hVjRGBFKvWuGjFeiCJDA"
+    },
+    {
+      "album": {
         "name": "happy birthday",
         "url": "https://open.spotify.com/album/6Y2X9yTU4GqoC1oyH8s00S"
       },
@@ -11398,7 +11438,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 158400,
       "name": "Ja bym oszala\u0142 (znowu)",
       "url": "https://open.spotify.com/track/54kYn7D0jxNGhNeSwBalJX"
@@ -24071,6 +24111,46 @@
     },
     {
       "album": {
+        "name": "SEZON\u00d3WKA",
+        "url": "https://open.spotify.com/album/5hOQX5wRyMV6kg7zSXOVsH"
+      },
+      "artists": [
+        {
+          "name": "Jan-Rapowanie",
+          "url": "https://open.spotify.com/artist/43yekIowVCHkR6TGGg9gSp"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175199,
+      "name": "SEZON\u00d3WKA",
+      "url": "https://open.spotify.com/track/54tH72KzT9rtjHQNtoJj0r"
+    },
+    {
+      "album": {
+        "name": "Lost Media",
+        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
+      },
+      "artists": [
+        {
+          "name": "Young Multi",
+          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
+        },
+        {
+          "name": "OKI",
+          "url": "https://open.spotify.com/artist/1oxn6cQ37twQ7yGnlE3ETd"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131363,
+      "name": "shadow!",
+      "url": "https://open.spotify.com/track/2AAW99H3pWkq5WkPuGKiT2"
+    },
+    {
+      "album": {
         "name": "SHAWTY",
         "url": "https://open.spotify.com/album/0tKaf3uejjwVcf6E43nmSY"
       },
@@ -26581,6 +26661,32 @@
     },
     {
       "album": {
+        "name": "Trzeci dzie\u0144",
+        "url": "https://open.spotify.com/album/3nVlqcarPtZIndeESMj8eo"
+      },
+      "artists": [
+        {
+          "name": "Pezet",
+          "url": "https://open.spotify.com/artist/4z93wkjfGntA0XFqnv4wj7"
+        },
+        {
+          "name": "Sok\u00f3\u0142",
+          "url": "https://open.spotify.com/artist/5Kuxl5ZenCl9fYzmtin6ot"
+        },
+        {
+          "name": "Livka",
+          "url": "https://open.spotify.com/artist/0eWYWLizN5us1MOF1rdyh9"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173877,
+      "name": "Trzeci dzie\u0144",
+      "url": "https://open.spotify.com/track/55kig6mJ7Yjd3XXPpXPoCu"
+    },
+    {
+      "album": {
         "name": "Tr\u00f3jk\u0105t",
         "url": "https://open.spotify.com/album/5o6aV8cPtv0Hcnn7RBL3AD"
       },
@@ -27270,6 +27376,24 @@
       "duration_ms": 216923,
       "name": "Vanitas",
       "url": "https://open.spotify.com/track/2stWwxi8C6L1TESgCw9ANY"
+    },
+    {
+      "album": {
+        "name": "VVV",
+        "url": "https://open.spotify.com/album/6lbUEmqKYzM9y3dsHRx7jD"
+      },
+      "artists": [
+        {
+          "name": "javier",
+          "url": "https://open.spotify.com/artist/7cLA1cTY8dCn9Kb8r8JdKY"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158986,
+      "name": "VENI VIDI VICI",
+      "url": "https://open.spotify.com/track/1s43Ku54lJeaxBmwHUVBMb"
     },
     {
       "album": {
@@ -29566,7 +29690,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 193548,
       "name": "ZEJ\u015aCIA I POWROTY",
       "url": "https://open.spotify.com/track/4SAvDbKC5Nig0dXit2SXV8"

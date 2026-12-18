@@ -4,7 +4,7 @@
 
 > you're the main character in a romance novel.
 
-125 songs - 7 hr 7 min
+126 songs - 7 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -38,6 +38,7 @@
 | [Dawn \- From "Pride & Prejudice" Soundtrack](https://open.spotify.com/track/2k2MprlqkmDMKKOOWGREzW) | [Dario Marianelli](https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg), [Jean\-Yves Thibaudet](https://open.spotify.com/artist/1Dot4uMsJMx8n1Xi7gAdV6) | [Pride and Prejudice \- OST](https://open.spotify.com/album/5pV86WRRdbyIdK3YkS7rOI) | 2:38 | 2022-02-14 |  |
 | [Dolly Suite, Op\. 56: I\. Berceuse](https://open.spotify.com/track/3NbAsIxDL0fVgNuCLD152P) | [Gabriel Fauré](https://open.spotify.com/artist/2gClsBep1tt1rv1CN210SO), [Katia Labèque](https://open.spotify.com/artist/5Pj7u76MK9VDyzDiAyYPSL), [Marielle Labèque](https://open.spotify.com/artist/4Xo09YXm0lIRA80IVUTe09) | [Fauré: Dolly Suite; Nocturnes; Barcarolles; Impromptus](https://open.spotify.com/album/1VMXYuxv7jwh3XzPZtoELi) | 2:56 | 2022-02-14 |  |
 | [drivers license \(arr\. string quartet\) \- Inspired by ‘Bridgerton’](https://open.spotify.com/track/4vy1RotKCE0qpxw3GZyLXS) | [Music Lab Collective](https://open.spotify.com/artist/1ylcY77FWeSVQKh5et1VGp) | [drivers license \(arr\. string quartet\) \[Inspired by ‘Bridgerton’\]](https://open.spotify.com/album/6DYyz4hIsisHrB8VhKrWyF) | 4:02 | 2022-02-14 |  |
+| [Echo Goodbye](https://open.spotify.com/track/26rbhEO0SWpR7XaqC3uqSv) | [Martin Stadtfeld](https://open.spotify.com/artist/2Habwewg0ZpMr2YWSTANE9) | [Echoes](https://open.spotify.com/album/4wyT6aWuCgZbPqy2q1wMeK) | 2:18 | 2026-12-18 |  |
 | [Emma \- From "Emma"](https://open.spotify.com/track/2W602jFzodgV2MWp52nrKe) | [Rachel Portman](https://open.spotify.com/artist/1joFZGTRER78nUsWtgHCHR) | [Varese Sarabande: A 25th Anniversary Celebration \(25 Years Of Great Film Music\)](https://open.spotify.com/album/0D10oCY4gRp4ASj1kJZsyp) | 2:58 | 2022-02-14 |  |
 | [Emma And Mr\. Knightley \(A Kiss Before They Wed\)](https://open.spotify.com/track/1XJJf7MfAGe6Fg80BV9Ngn) | [Isobel Waller\-Bridge](https://open.spotify.com/artist/1Iy8JKDTXo8e9HmyTCaTOZ), [David Schweitzer](https://open.spotify.com/artist/1DUWnPlE7T4m8zBUYK6GIc) | [EMMA\. \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2QwIcZ1a1FuDUw8i0u1dGS) | 3:06 | 2024-09-06 |  |
 | [Emma Suite](https://open.spotify.com/track/6nQImNsFZlgsn9KeMbkjJT) | [Isobel Waller\-Bridge](https://open.spotify.com/artist/1Iy8JKDTXo8e9HmyTCaTOZ), [David Schweitzer](https://open.spotify.com/artist/1DUWnPlE7T4m8zBUYK6GIc) | [EMMA\. \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2QwIcZ1a1FuDUw8i0u1dGS) | 6:07 | 2022-02-14 |  |

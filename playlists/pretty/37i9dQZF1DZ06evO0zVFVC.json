@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 116288,
+  "num_followers": 116304,
   "original_name": "This Is Parkway Drive",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAABivYUiB5nzI5DjcxV3DGX5",
+  "snapshot_id": "ayCDAAAAAAB4yuTXCVm6PutRHj7hies+",
   "tracks": [
     {
       "added_at": null,
@@ -175,22 +175,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Darker Still",
-        "url": "https://open.spotify.com/album/36McCMdCRYn5j6iSMiqdG4"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 211996,
-      "name": "Soul Bleach",
-      "url": "https://open.spotify.com/track/3kRGiGpjCFS7CtEBSfHNH0"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "HOME (Live at the Sydney Opera House)",
         "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
       },
@@ -203,6 +187,22 @@
       "duration_ms": 277523,
       "name": "Home Is for the Heartless - Live at the Sydney Opera House",
       "url": "https://open.spotify.com/track/7ztAX8XvG1etZbL2j5oIwT"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Darker Still",
+        "url": "https://open.spotify.com/album/36McCMdCRYn5j6iSMiqdG4"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "duration_ms": 211996,
+      "name": "Soul Bleach",
+      "url": "https://open.spotify.com/track/3kRGiGpjCFS7CtEBSfHNH0"
     },
     {
       "added_at": null,
@@ -223,22 +223,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Darker Still",
-        "url": "https://open.spotify.com/album/36McCMdCRYn5j6iSMiqdG4"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 410773,
-      "name": "Darker Still",
-      "url": "https://open.spotify.com/track/37O5phPvMfJZBIscgXlw4a"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "HOME (Live at the Sydney Opera House)",
         "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
       },
@@ -251,6 +235,22 @@
       "duration_ms": 415687,
       "name": "Horizons - Live at the Sydney Opera House",
       "url": "https://open.spotify.com/track/4XZEZAJcsHfz9SmRzK6Ser"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Darker Still",
+        "url": "https://open.spotify.com/album/36McCMdCRYn5j6iSMiqdG4"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "duration_ms": 410773,
+      "name": "Darker Still",
+      "url": "https://open.spotify.com/track/37O5phPvMfJZBIscgXlw4a"
     },
     {
       "added_at": null,
@@ -287,6 +287,22 @@
       "duration_ms": 195746,
       "name": "Boneyards",
       "url": "https://open.spotify.com/track/0TIef4jRYHONrw4BVvDGT0"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "duration_ms": 245713,
+      "name": "The Void - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/5cmd3fsSO25rjIOFtTxbpL"
     },
     {
       "added_at": null,
@@ -348,9 +364,9 @@
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
         }
       ],
-      "duration_ms": 245713,
-      "name": "The Void - Live at the Sydney Opera House",
-      "url": "https://open.spotify.com/track/5cmd3fsSO25rjIOFtTxbpL"
+      "duration_ms": 224346,
+      "name": "Cemetery Bloom - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/0uTAUxEyU5i2Z3skSF44aC"
     },
     {
       "added_at": null,
@@ -412,9 +428,9 @@
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
         }
       ],
-      "duration_ms": 224346,
-      "name": "Cemetery Bloom - Live at the Sydney Opera House",
-      "url": "https://open.spotify.com/track/0uTAUxEyU5i2Z3skSF44aC"
+      "duration_ms": 227012,
+      "name": "The Colour of Leaving - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/3kI2Zd9qLDmkuN9Gf9vNr0"
     },
     {
       "added_at": null,
@@ -476,9 +492,9 @@
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
         }
       ],
-      "duration_ms": 227012,
-      "name": "The Colour of Leaving - Live at the Sydney Opera House",
-      "url": "https://open.spotify.com/track/3kI2Zd9qLDmkuN9Gf9vNr0"
+      "duration_ms": 134551,
+      "name": "Drums of War - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/69hjUTfuNXqXob9T8wsEmN"
     },
     {
       "added_at": null,
@@ -527,22 +543,6 @@
       "duration_ms": 245400,
       "name": "Dark Days",
       "url": "https://open.spotify.com/track/18Hju2cdvKh07eBmE4Sug5"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "HOME (Live at the Sydney Opera House)",
-        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 134551,
-      "name": "Drums of War - Live at the Sydney Opera House",
-      "url": "https://open.spotify.com/track/69hjUTfuNXqXob9T8wsEmN"
     },
     {
       "added_at": null,
@@ -624,9 +624,9 @@
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
         }
       ],
-      "duration_ms": 139473,
-      "name": "Unrest",
-      "url": "https://open.spotify.com/track/79e7Mpm2SLGmlxpGgjoWKr"
+      "duration_ms": 201034,
+      "name": "Wreckage",
+      "url": "https://open.spotify.com/track/0gMREA9nAh1RD7TZ6WmQA5"
     },
     {
       "added_at": null,
@@ -688,9 +688,9 @@
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
         }
       ],
-      "duration_ms": 201034,
-      "name": "Wreckage",
-      "url": "https://open.spotify.com/track/0gMREA9nAh1RD7TZ6WmQA5"
+      "duration_ms": 139473,
+      "name": "Unrest",
+      "url": "https://open.spotify.com/track/79e7Mpm2SLGmlxpGgjoWKr"
     },
     {
       "added_at": null,
@@ -736,9 +736,9 @@
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
         }
       ],
-      "duration_ms": 211393,
-      "name": "Anasasis (Xenophontis)",
-      "url": "https://open.spotify.com/track/7h43QeYBcQIWb2OFcspoPb"
+      "duration_ms": 220346,
+      "name": "Smoke 'Em If You Got 'Em",
+      "url": "https://open.spotify.com/track/3vbplXokNSSglwXOyZtnY5"
     },
     {
       "added_at": null,
@@ -800,9 +800,9 @@
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
         }
       ],
-      "duration_ms": 220346,
-      "name": "Smoke 'Em If You Got 'Em",
-      "url": "https://open.spotify.com/track/3vbplXokNSSglwXOyZtnY5"
+      "duration_ms": 211393,
+      "name": "Anasasis (Xenophontis)",
+      "url": "https://open.spotify.com/track/7h43QeYBcQIWb2OFcspoPb"
     },
     {
       "added_at": null,

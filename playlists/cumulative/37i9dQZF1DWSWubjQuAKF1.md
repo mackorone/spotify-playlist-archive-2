@@ -2,9 +2,9 @@
 
 ### [up next](https://open.spotify.com/playlist/37i9dQZF1DWSWubjQuAKF1)
 
-> świeże brzmienia na horyzoncie ✨ Cover: Polka
+> świeże brzmienia na horyzoncie ✨ Cover: Julia Rocka
 
-1,070 songs - 2 day 4 hr 14 min
+1,071 songs - 2 day 4 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -326,7 +326,7 @@
 | [Głupi Lovesong](https://open.spotify.com/track/5cySYs07FKA5ZKWb3uzDRx) | [Julya](https://open.spotify.com/artist/3HLw79MyKKNt74t4hn3XgT) | [Głupi Lovesong](https://open.spotify.com/album/1EIKyJiAbP56pa14RorzQM) | 3:25 | 2025-02-06 | 2025-03-09 |
 | [GŁUPIA](https://open.spotify.com/track/7L8Y0M4iJHoKqZtW0Z45gg) | [Julia Rocka](https://open.spotify.com/artist/3KK1cO0sCWl01U14rS7wwN) | [GŁUPIA](https://open.spotify.com/album/51QUkIF35JlCTSccXGt1r4) | 2:35 | 2026-05-29 | 2026-09-04 |
 | [Haj](https://open.spotify.com/track/7Bz45WFQCVlSs72wP9HpRz) | [Odet](https://open.spotify.com/artist/6NluCdkugeqhK6bjknJbLl) | [Haj](https://open.spotify.com/album/4rsF9yduhombRynfWOpOFV) | 3:30 | 2026-03-05 | 2026-05-30 |
-| [HAJ$ COOL MUSICAL](https://open.spotify.com/track/0kiKEIJ304C256LgVTayk5) | [Michał Anioł](https://open.spotify.com/artist/7jIDRyneRCnRsLQyuO91pS) | [HAJ$ COOL MUSICAL](https://open.spotify.com/album/5p2izgrz0WHB4en3ADdLw4) | 1:46 | 2026-12-11 |  |
+| [HAJ$ COOL MUSICAL](https://open.spotify.com/track/0kiKEIJ304C256LgVTayk5) | [Michał Anioł](https://open.spotify.com/artist/7jIDRyneRCnRsLQyuO91pS) | [HAJ$ COOL MUSICAL](https://open.spotify.com/album/5p2izgrz0WHB4en3ADdLw4) | 1:46 | 2026-12-11 | 2026-12-18 |
 | [Halina](https://open.spotify.com/track/0BOKmMV0RoCWurTJdDXNIb) | [Ania Szlagowska](https://open.spotify.com/artist/6b5VWyfQbsAaYfBqiZJy8D) | [Halina](https://open.spotify.com/album/2GtZYIsuWOhl4Jwxa2WkbK) | 3:50 | 2026-08-06 | 2026-11-13 |
 | [halo Houston](https://open.spotify.com/track/4kIqI8h1bxOgrI9siEkD62) | [Jasiek Piwowarczyk](https://open.spotify.com/artist/705MUvkld29STeOVijPoTe) | [halo Houston](https://open.spotify.com/album/0ASB9yWOXdBFSnjKlZmI87) | 2:23 | 2026-05-15 | 2026-09-04 |
 | [HALO?](https://open.spotify.com/track/7jOOHCWvNYb2oDJ4F2CVry) | [Paula Biskup](https://open.spotify.com/artist/719plHUneGIpNF9cAWXEf2) | [HALO?](https://open.spotify.com/album/3o1aehL37sKqxz3x99m2rj) | 2:08 | 2026-01-30 | 2026-04-24 |
@@ -1025,6 +1025,7 @@
 | [Za tę miłość](https://open.spotify.com/track/0yu7zunzQDh5MPlDM3BZCA) | [Briela](https://open.spotify.com/artist/3kk3YGzYSrzJ1foeuH0Rjf) | [Za tę miłość](https://open.spotify.com/album/2fI6XtGIkEy0AAqZJwev7o) | 2:59 | 2026-01-30 | 2026-04-18 |
 | [ZABAWA](https://open.spotify.com/track/2U6w6Pdr9DAzij24JKnLso) | [YULKA](https://open.spotify.com/artist/4reS0zac7BdO81SDRjjRVM) | [ZABAWA](https://open.spotify.com/album/7zxXmhx2abySqYT9fXK90R) | 3:15 | 2026-03-12 | 2026-03-20 |
 | [Zabawy Sercem](https://open.spotify.com/track/7ivio4VD40tDP5UsiGNnOJ) | [Maja Krzyżewska](https://open.spotify.com/artist/0Ik3lsTqLJTDmAmKQ6mxPL) | [Zabawy Sercem](https://open.spotify.com/album/2Ibp0DGPnQfUmvTmpd1hsm) | 2:36 | 2024-06-28 | 2024-08-23 |
+| [Zabierz mnie do domu](https://open.spotify.com/track/16AmXZabAgRipdqcC8nKmb) | [Ola Poskrop](https://open.spotify.com/artist/2CJ1ODOHx6DhVpaDJaq6dy) | [Zabierz mnie do domu](https://open.spotify.com/album/1JAGrexQSeibx9Nqj0s5kA) | 3:06 | 2026-12-17 |  |
 | [zabierz mnie nad morze](https://open.spotify.com/track/7F2Gq8jGLgZen4XgLCKWaP) | [Lackluster](https://open.spotify.com/artist/4pRNijkEptvEeyfVWSfOaY) | [zabierz mnie nad morze](https://open.spotify.com/album/59UiYzMBzRGieC5egH19Ck) | 2:51 | 2024-06-28 | 2024-09-20 |
 | [Zabij](https://open.spotify.com/track/0t7yAsZITr3QU2jQOh7PkN) | [Michał Anioł](https://open.spotify.com/artist/7jIDRyneRCnRsLQyuO91pS) | [Zabij](https://open.spotify.com/album/03HyBfrhvD62En7PK1kEKx) | 3:46 | 2025-09-30 | 2025-11-29 |
 | [ZABIJE JĄ](https://open.spotify.com/track/2o49vdLmbUvqWtGGsjRa8o) | [Yulia](https://open.spotify.com/artist/7qDriwH0EP469oQTiTrWpl), [Barto Katt](https://open.spotify.com/artist/6KIclEOBHyv3VbKqZ0P76W) | [ZABIJE JĄ](https://open.spotify.com/album/1bGyot2UMe8tGfRZdwlXNO) | 2:03 | 2025-12-05 | 2025-12-12 |

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u03a4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b1 \u03c4\u03b7\u03c2 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae\u03c2 \u03c0\u03bf\u03c0 \u03c3\u03ba\u03b7\u03bd\u03ae\u03c2 \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c3\u03c4\u03b9\u03b3\u03bc\u03ae. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Elli Kokkinou",
+  "description": "\u03a4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b1 \u03c4\u03b7\u03c2 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae\u03c2 \u03c0\u03bf\u03c0 \u03c3\u03ba\u03b7\u03bd\u03ae\u03c2 \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c3\u03c4\u03b9\u03b3\u03bc\u03ae. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Christos Mastoras",
   "name": "Greek Pop",
   "tracks": [
     {
@@ -458,7 +458,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 147000,
       "name": "Allou Me Paei",
       "url": "https://open.spotify.com/track/1sjrV8fAsFQZmBxTS8l82n"
@@ -560,6 +560,24 @@
       "duration_ms": 256868,
       "name": "An De Theleis Mia",
       "url": "https://open.spotify.com/track/6wKUMBZtMOkSHB92Ow2Att"
+    },
+    {
+      "album": {
+        "name": "Apla Mou Leipeis",
+        "url": "https://open.spotify.com/album/0N6DBdqvxMOu5laghZRaAU"
+      },
+      "artists": [
+        {
+          "name": "Giorgos Sabanis",
+          "url": "https://open.spotify.com/artist/6ZGwdAmu91r8mpA6SXodzd"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256868,
+      "name": "An De Theleis Mia",
+      "url": "https://open.spotify.com/track/7snujuSeumdLwRJwg4KgIF"
     },
     {
       "album": {
@@ -676,7 +694,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 180000,
       "name": "ANASA",
       "url": "https://open.spotify.com/track/5prXcfHoW8nIij8nuc52kd"
@@ -2152,7 +2170,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 145932,
       "name": "Ektos Apo Esena",
       "url": "https://open.spotify.com/track/1WupJoCa213yQMbvZtwB2m"
@@ -3641,6 +3659,32 @@
     },
     {
       "album": {
+        "name": "CKND: The Complete Trilogy",
+        "url": "https://open.spotify.com/album/0srNVwg7LIAv65cqHEkWCJ"
+      },
+      "artists": [
+        {
+          "name": "Solmeister",
+          "url": "https://open.spotify.com/artist/24Dj1piBfpK6bL3WwIFq48"
+        },
+        {
+          "name": "Marseaux",
+          "url": "https://open.spotify.com/artist/6hyFvbMnKrLVujJZnovsWz"
+        },
+        {
+          "name": "_sunset",
+          "url": "https://open.spotify.com/artist/7wW1i3pFTsdxc7yqYAH2Vu"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151000,
+      "name": "Kapou Allou",
+      "url": "https://open.spotify.com/track/5kLsL6vPESzCTPJnmgNbtO"
+    },
+    {
+      "album": {
         "name": "KARALHO",
         "url": "https://open.spotify.com/album/5V94gUViWjEaX3RGgshVHz"
       },
@@ -4170,7 +4214,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 135692,
       "name": "LOLA - GORO\u2019S FORBIDDEN REMIX",
       "url": "https://open.spotify.com/track/3d5rnV9g64pTaCw6fybM5B"
@@ -4499,6 +4543,28 @@
     },
     {
       "album": {
+        "name": "Molis Xanahorisa",
+        "url": "https://open.spotify.com/album/0WW0ML11krWM1DpDu4f8sd"
+      },
+      "artists": [
+        {
+          "name": "Eleni Foureira",
+          "url": "https://open.spotify.com/artist/39E15l8zeCDYpSZwFNX4G2"
+        },
+        {
+          "name": "Dimitris Kontopoulos",
+          "url": "https://open.spotify.com/artist/4Ojg6NMK8taJyNksHQmpbQ"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223728,
+      "name": "Molis Xanahorisa",
+      "url": "https://open.spotify.com/track/5Qd25YEO64Q0NPIPaIoE5W"
+    },
+    {
+      "album": {
         "name": "Mona Zyga",
         "url": "https://open.spotify.com/album/7f36ILToXOtfa9FroSYIHc"
       },
@@ -4558,6 +4624,24 @@
       "duration_ms": 152000,
       "name": "Monaxiki Kardia",
       "url": "https://open.spotify.com/track/46aH7ZYbc2P5qQno3G49OH"
+    },
+    {
+      "album": {
+        "name": "Mono Mia Hari",
+        "url": "https://open.spotify.com/album/01E1DzaLvcDjrdvBQWB7aj"
+      },
+      "artists": [
+        {
+          "name": "Christos Mastoras",
+          "url": "https://open.spotify.com/artist/1XlTr7C0vwBmlpnsN8OMhu"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218575,
+      "name": "Mono Mia Hari",
+      "url": "https://open.spotify.com/track/0OfELTs49Jo26ZP3WbAqaa"
     },
     {
       "album": {
@@ -4902,7 +4986,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 197333,
       "name": "OLO PIO PANO",
       "url": "https://open.spotify.com/track/3WVRyh20cE6gdv7Z9A774f"
@@ -6776,6 +6860,24 @@
       "duration_ms": 177240,
       "name": "Tour\u00edsta",
       "url": "https://open.spotify.com/track/2XTxnII8KE0wRoIqyf3nsx"
+    },
+    {
+      "album": {
+        "name": "Karma",
+        "url": "https://open.spotify.com/album/2L4r3FsbzDsZVm8DXhrORo"
+      },
+      "artists": [
+        {
+          "name": "Sakis Rouvas",
+          "url": "https://open.spotify.com/artist/0VuyN0xzSqykiDB2MxihTe"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 12",
+      "url": "https://open.spotify.com/track/2SuxH7MF90BJhU3RLrpZ8t"
     },
     {
       "album": {

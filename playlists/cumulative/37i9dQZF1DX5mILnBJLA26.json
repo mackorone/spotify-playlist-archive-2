@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-29",
-  "description": "The biggest Amapiano singles making waves right now.  Cover: Mas Musiq, Scotts Maphuma",
+  "description": "The biggest Amapiano singles making waves right now.  Cover: Mellow & Sleazy",
   "name": "AMAPIANO GROOVES",
   "tracks": [
     {
@@ -9662,7 +9662,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 318644,
       "name": "EBSUKU",
       "url": "https://open.spotify.com/track/1MyKDIXaPfYd5BoPUo5WAM"
@@ -33080,6 +33080,44 @@
       "duration_ms": 349454,
       "name": "Sgija VS Bacardi",
       "url": "https://open.spotify.com/track/6lLKm4slUAUyy7VeWx3Bnk"
+    },
+    {
+      "album": {
+        "name": "BOROKO KENG 2",
+        "url": "https://open.spotify.com/album/4UKJXvR6mmIrxAriCBhyCi"
+      },
+      "artists": [
+        {
+          "name": "Mellow & Sleazy",
+          "url": "https://open.spotify.com/artist/5MJ5f1XKD9yu7aWfG8OGjz"
+        },
+        {
+          "name": "Optimist Music ZA",
+          "url": "https://open.spotify.com/artist/69FMBSIEqfCYBg5xqWdDQV"
+        },
+        {
+          "name": "Focalistic",
+          "url": "https://open.spotify.com/artist/2GJMSZ7M3D0KyyKRhYgWju"
+        },
+        {
+          "name": "Benzoo",
+          "url": "https://open.spotify.com/artist/4v7teU7vW1QTe4GPPCSLD3"
+        },
+        {
+          "name": "Al Xapo",
+          "url": "https://open.spotify.com/artist/6dmpoGpCKPEdy7R3XSEA7y"
+        },
+        {
+          "name": "Xduppy",
+          "url": "https://open.spotify.com/artist/5QsdUm4JfKqNnFEplkhV1i"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 331327,
+      "name": "Sgijimane (feat. Al Xapo & Xduppy)",
+      "url": "https://open.spotify.com/track/4fi2O9dPHVvPAxcbBACjzw"
     },
     {
       "album": {

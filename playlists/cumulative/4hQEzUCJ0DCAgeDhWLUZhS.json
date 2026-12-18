@@ -5863,6 +5863,24 @@
     },
     {
       "album": {
+        "name": "Mr. Real Estate",
+        "url": "https://open.spotify.com/album/5pnCT1gJMAThOFuUbFCSzZ"
+      },
+      "artists": [
+        {
+          "name": "Crocodylus",
+          "url": "https://open.spotify.com/artist/4Jt36gJvihBXb3FQyOlygw"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136506,
+      "name": "Mr. Real Estate",
+      "url": "https://open.spotify.com/track/44ly2DH5bP9nPU6sI4uGqH"
+    },
+    {
+      "album": {
         "name": "my mind is a mountain",
         "url": "https://open.spotify.com/album/0cysnMmyD2V1SK3JRhCfnG"
       },

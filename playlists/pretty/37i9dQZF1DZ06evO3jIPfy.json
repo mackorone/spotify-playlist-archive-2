@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 104549,
+  "num_followers": 104551,
   "original_name": "This Is Yo-Yo Ma",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAAC1yNO21WLBq1xWQoTokwxA",
+  "snapshot_id": "ayCDAAAAAAASZY3mRB+x8+1VlI3rad7f",
   "tracks": [
     {
       "added_at": null,
@@ -355,30 +355,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Yo-Yo Ma Plays Bach",
-        "url": "https://open.spotify.com/album/2eM9vnf9lUImBz3cVWkZl1"
+        "name": "Essential Yo-Yo Ma",
+        "url": "https://open.spotify.com/album/528CHvW7EMT21kVKwZfu5N"
       },
       "artists": [
-        {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
-        },
         {
           "name": "Yo-Yo Ma",
           "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
         },
         {
-          "name": "Ton Koopman",
-          "url": "https://open.spotify.com/artist/7Fu8GId2mQkNzqDbZbcDWM"
-        },
-        {
-          "name": "Amsterdam Baroque Orchestra",
-          "url": "https://open.spotify.com/artist/2CMg8J0WjftvFR5zFbufVA"
+          "name": "Kathryn Stott",
+          "url": "https://open.spotify.com/artist/7JmDqds7Y1LRSWZVM8e0Og"
         }
       ],
-      "duration_ms": 228120,
-      "name": "Wachet auf, ruft uns die Stimme, BWV 645",
-      "url": "https://open.spotify.com/track/5X3KIjROGnuvjoFBBd7vnv"
+      "duration_ms": 346853,
+      "name": "Tha\u00efs: M\u00e9ditation (Arr. for Cello & Piano)",
+      "url": "https://open.spotify.com/track/1suv0FzP6WA1rIK7tSJ1oH"
     },
     {
       "added_at": null,
@@ -407,22 +399,30 @@
     {
       "added_at": null,
       "album": {
-        "name": "Essential Yo-Yo Ma",
-        "url": "https://open.spotify.com/album/528CHvW7EMT21kVKwZfu5N"
+        "name": "Yo-Yo Ma Plays Bach",
+        "url": "https://open.spotify.com/album/2eM9vnf9lUImBz3cVWkZl1"
       },
       "artists": [
+        {
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+        },
         {
           "name": "Yo-Yo Ma",
           "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
         },
         {
-          "name": "Kathryn Stott",
-          "url": "https://open.spotify.com/artist/7JmDqds7Y1LRSWZVM8e0Og"
+          "name": "Ton Koopman",
+          "url": "https://open.spotify.com/artist/7Fu8GId2mQkNzqDbZbcDWM"
+        },
+        {
+          "name": "Amsterdam Baroque Orchestra",
+          "url": "https://open.spotify.com/artist/2CMg8J0WjftvFR5zFbufVA"
         }
       ],
-      "duration_ms": 346853,
-      "name": "Tha\u00efs: M\u00e9ditation (Arr. for Cello & Piano)",
-      "url": "https://open.spotify.com/track/1suv0FzP6WA1rIK7tSJ1oH"
+      "duration_ms": 228120,
+      "name": "Wachet auf, ruft uns die Stimme, BWV 645",
+      "url": "https://open.spotify.com/track/5X3KIjROGnuvjoFBBd7vnv"
     },
     {
       "added_at": null,
@@ -444,9 +444,9 @@
           "url": "https://open.spotify.com/artist/4YfTc2eW16fPZ1O7Yncj9I"
         }
       ],
-      "duration_ms": 211906,
-      "name": "Sergio Leone Suite: Deborah's Theme from \"Once Upon a Time in America\"",
-      "url": "https://open.spotify.com/track/4AmXnLqtS15Mq2cjrnru96"
+      "duration_ms": 145146,
+      "name": "The Mission: The Falls",
+      "url": "https://open.spotify.com/track/7ufjlAqHC2ED4y8574RM6v"
     },
     {
       "added_at": null,
@@ -491,6 +491,58 @@
       "duration_ms": 164680,
       "name": "Salut d'Amour, Op. 12",
       "url": "https://open.spotify.com/track/0P7UwPB9vL74bD6gzYaKIu"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Haydn: Cello Concertos (Remastered)",
+        "url": "https://open.spotify.com/album/7M3Q7tG8qbEjk91laYhHIA"
+      },
+      "artists": [
+        {
+          "name": "Joseph Haydn",
+          "url": "https://open.spotify.com/artist/656RXuyw7CE0dtjdPgjJV6"
+        },
+        {
+          "name": "Yo-Yo Ma",
+          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
+        },
+        {
+          "name": "English Chamber Orchestra",
+          "url": "https://open.spotify.com/artist/2DO4p3CPDnInsJfg0jFfaF"
+        },
+        {
+          "name": "Jos\u00e9-Luis Garcia",
+          "url": "https://open.spotify.com/artist/3cQxD3FIUmh3VTeXAcAaoS"
+        }
+      ],
+      "duration_ms": 493800,
+      "name": "Cello Concerto No. 1 in C Major, Hob. VIIb:1: II. Adagio",
+      "url": "https://open.spotify.com/track/3cc1BpGtocKOEnROApTv8M"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Yo-Yo Ma Plays Ennio Morricone (Remastered)",
+        "url": "https://open.spotify.com/album/1ZReq7RYxh0d0IqLONfBHk"
+      },
+      "artists": [
+        {
+          "name": "Ennio Morricone",
+          "url": "https://open.spotify.com/artist/1nIUhcKHnK6iyumRyoV68C"
+        },
+        {
+          "name": "Yo-Yo Ma",
+          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
+        },
+        {
+          "name": "Roma Sinfonietta",
+          "url": "https://open.spotify.com/artist/4YfTc2eW16fPZ1O7Yncj9I"
+        }
+      ],
+      "duration_ms": 211906,
+      "name": "Sergio Leone Suite: Deborah's Theme from \"Once Upon a Time in America\"",
+      "url": "https://open.spotify.com/track/4AmXnLqtS15Mq2cjrnru96"
     },
     {
       "added_at": null,
@@ -555,50 +607,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Yo-Yo Ma Plays Ennio Morricone (Remastered)",
-        "url": "https://open.spotify.com/album/1ZReq7RYxh0d0IqLONfBHk"
-      },
-      "artists": [
-        {
-          "name": "Ennio Morricone",
-          "url": "https://open.spotify.com/artist/1nIUhcKHnK6iyumRyoV68C"
-        },
-        {
-          "name": "Yo-Yo Ma",
-          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
-        },
-        {
-          "name": "Roma Sinfonietta",
-          "url": "https://open.spotify.com/artist/4YfTc2eW16fPZ1O7Yncj9I"
-        }
-      ],
-      "duration_ms": 145146,
-      "name": "The Mission: The Falls",
-      "url": "https://open.spotify.com/track/7ufjlAqHC2ED4y8574RM6v"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Bach: Unaccompanied Cello Suites (Remastered)",
-        "url": "https://open.spotify.com/album/2OpnKgmVYPEN2GldgBponI"
-      },
-      "artists": [
-        {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
-        },
-        {
-          "name": "Yo-Yo Ma",
-          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
-        }
-      ],
-      "duration_ms": 107626,
-      "name": "Cello Suite No. 1 in G Major, BWV 1007: VI. Gigue",
-      "url": "https://open.spotify.com/track/7BWwT75IPTKbHbxn4P6Bwm"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Songs from the Arc of Life",
         "url": "https://open.spotify.com/album/2y85NsbsBnGTXcXgHpj3PD"
       },
@@ -623,30 +631,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Haydn: Cello Concertos (Remastered)",
-        "url": "https://open.spotify.com/album/7M3Q7tG8qbEjk91laYhHIA"
+        "name": "Bach: Unaccompanied Cello Suites (Remastered)",
+        "url": "https://open.spotify.com/album/2OpnKgmVYPEN2GldgBponI"
       },
       "artists": [
         {
-          "name": "Joseph Haydn",
-          "url": "https://open.spotify.com/artist/656RXuyw7CE0dtjdPgjJV6"
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
         },
         {
           "name": "Yo-Yo Ma",
           "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
-        },
-        {
-          "name": "English Chamber Orchestra",
-          "url": "https://open.spotify.com/artist/2DO4p3CPDnInsJfg0jFfaF"
-        },
-        {
-          "name": "Jos\u00e9-Luis Garcia",
-          "url": "https://open.spotify.com/artist/3cQxD3FIUmh3VTeXAcAaoS"
         }
       ],
-      "duration_ms": 493800,
-      "name": "Cello Concerto No. 1 in C Major, Hob. VIIb:1: II. Adagio",
-      "url": "https://open.spotify.com/track/3cc1BpGtocKOEnROApTv8M"
+      "duration_ms": 107626,
+      "name": "Cello Suite No. 1 in G Major, BWV 1007: VI. Gigue",
+      "url": "https://open.spotify.com/track/7BWwT75IPTKbHbxn4P6Bwm"
     },
     {
       "added_at": null,
@@ -675,26 +675,6 @@
       "duration_ms": 711626,
       "name": "Symphony No. 6 in F Major, Op. 68, \"Pastorale\": I. Allegro ma non troppo, \"Awakening of cheerful feelings on arriving in the countryside\"",
       "url": "https://open.spotify.com/track/6Ye4niSXscwpj4smkb5ioO"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Bach: Unaccompanied Cello Suites (Remastered)",
-        "url": "https://open.spotify.com/album/2OpnKgmVYPEN2GldgBponI"
-      },
-      "artists": [
-        {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
-        },
-        {
-          "name": "Yo-Yo Ma",
-          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
-        }
-      ],
-      "duration_ms": 146333,
-      "name": "Cello Suite No. 1 in G Major, BWV 1007: III. Courante",
-      "url": "https://open.spotify.com/track/70rlzUf9y1skkI3agyvbjg"
     },
     {
       "added_at": null,
@@ -747,6 +727,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Bach: Unaccompanied Cello Suites (Remastered)",
+        "url": "https://open.spotify.com/album/2OpnKgmVYPEN2GldgBponI"
+      },
+      "artists": [
+        {
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+        },
+        {
+          "name": "Yo-Yo Ma",
+          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
+        }
+      ],
+      "duration_ms": 146333,
+      "name": "Cello Suite No. 1 in G Major, BWV 1007: III. Courante",
+      "url": "https://open.spotify.com/track/70rlzUf9y1skkI3agyvbjg"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Guitar Heaven: The Greatest Guitar Classics Of All Time (Deluxe Version)",
         "url": "https://open.spotify.com/album/4YltsTclvvB9OJbSinueLB"
       },
@@ -771,26 +771,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Six Evolutions - Bach: Cello Suites",
-        "url": "https://open.spotify.com/album/6XaCGjrIRFiS5D5IVg66vb"
-      },
-      "artists": [
-        {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
-        },
-        {
-          "name": "Yo-Yo Ma",
-          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
-        }
-      ],
-      "duration_ms": 207800,
-      "name": "Unaccompanied Cello Suite No. 1 in G major, BWV 1007: V. Menuets I & II",
-      "url": "https://open.spotify.com/track/52ef2T9KALMGFdLt3RdeUn"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Yo-Yo Ma Plays Ennio Morricone (Remastered)",
         "url": "https://open.spotify.com/album/1ZReq7RYxh0d0IqLONfBHk"
       },
@@ -811,6 +791,26 @@
       "duration_ms": 201040,
       "name": "Sergio Leone Suite: Main Theme from \"Once Upon a Time in the West\"",
       "url": "https://open.spotify.com/track/42TkptuMdxoqrosUTwnJIe"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Six Evolutions - Bach: Cello Suites",
+        "url": "https://open.spotify.com/album/6XaCGjrIRFiS5D5IVg66vb"
+      },
+      "artists": [
+        {
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+        },
+        {
+          "name": "Yo-Yo Ma",
+          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
+        }
+      ],
+      "duration_ms": 207800,
+      "name": "Unaccompanied Cello Suite No. 1 in G major, BWV 1007: V. Menuets I & II",
+      "url": "https://open.spotify.com/track/52ef2T9KALMGFdLt3RdeUn"
     },
     {
       "added_at": null,
@@ -867,26 +867,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Six Evolutions - Bach: Cello Suites",
-        "url": "https://open.spotify.com/album/6XaCGjrIRFiS5D5IVg66vb"
-      },
-      "artists": [
-        {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
-        },
-        {
-          "name": "Yo-Yo Ma",
-          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
-        }
-      ],
-      "duration_ms": 216093,
-      "name": "Unaccompanied Cello Suite No. 3 in C Major, BWV 1009: IV. Sarabande",
-      "url": "https://open.spotify.com/track/6ZqqHKl3XdslENScCaUTbm"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Piano Trio No. 3 in C Minor, Op. 1, No. 3/II. Andante cantabile con variazioni",
         "url": "https://open.spotify.com/album/68q3yTkL4BARSPZDzaOkSa"
       },
@@ -911,6 +891,26 @@
       "duration_ms": 458586,
       "name": "Piano Trio No. 3 in C Minor, Op. 1, No. 3: II. Andante cantabile con variazioni",
       "url": "https://open.spotify.com/track/0F2Htrs5xXvQaid44GLIHq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Six Evolutions - Bach: Cello Suites",
+        "url": "https://open.spotify.com/album/6XaCGjrIRFiS5D5IVg66vb"
+      },
+      "artists": [
+        {
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+        },
+        {
+          "name": "Yo-Yo Ma",
+          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
+        }
+      ],
+      "duration_ms": 216093,
+      "name": "Unaccompanied Cello Suite No. 3 in C Major, BWV 1009: IV. Sarabande",
+      "url": "https://open.spotify.com/track/6ZqqHKl3XdslENScCaUTbm"
     },
     {
       "added_at": null,

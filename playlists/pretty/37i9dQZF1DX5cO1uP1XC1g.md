@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5cO1uP1XC1g.md) - [plain]
 
 > Your home for the hottest in Arabic pop<br/>Cover: Adam
 
-[Spotify](https://open.spotify.com/user/spotify) - 604,393 likes - 50 songs - 2 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 604,439 likes - 50 songs - 2 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,16 +23,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5cO1uP1XC1g.md) - [plain]
 | 13 | [تباعاً تباعاً](https://open.spotify.com/track/6AT7ehtlpgwBUKIbtAOcOh) | [Sherine](https://open.spotify.com/artist/2Wk167T0fY1fABsHM5qFcI) | [تباعاً تباعاً](https://open.spotify.com/album/66i3Me0IlH2RVj0QMPrChu) | 4:06 |
 | 14 | [HASESS BIK](https://open.spotify.com/track/6KqmdbNxbqcgbBdQJIkD76) | [Zaid Khaled](https://open.spotify.com/artist/5z3HM8XrdwIb4AcyMMHj4r), [Nasser](https://open.spotify.com/artist/2oVmRIBicoQpEtrwww7dJO) | [HASESS BIK](https://open.spotify.com/album/14rd2zLm3Ijw9yEieR8iEc) | 4:06 |
 | 15 | [Ensani](https://open.spotify.com/track/6D8YV0zoG5a8QLS7Lu42Uy) | [Nabil](https://open.spotify.com/artist/4Rl8onVZp4QFiYARW298WD) | [Ensani](https://open.spotify.com/album/2JbMH3DbUbgs9jO8oyJVRr) | 3:14 |
-| 16 | [Shoft Kalam](https://open.spotify.com/track/2HtFhMMHqwdobOT1DQC0Iu) | [Marwan Pablo](https://open.spotify.com/artist/56chSp36PsMhpQvUn1kdR3), [Lege\-Cy](https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9), [HatemBas](https://open.spotify.com/artist/5kapqwWcLC1LL2xjaxEwJU) | [Shoft Kalam](https://open.spotify.com/album/1swHEm5aUSHiK5tGm8ToHX) | 3:29 |
-| 17 | [Nesena](https://open.spotify.com/track/43D4HrgNzOW3DOf5Skp7wg) | [Cairokee](https://open.spotify.com/artist/2GVksDv9UpY60i4CvytrZK) | [Supernova](https://open.spotify.com/album/6bMRDWTllCiFBjlbVwiKUh) | 3:35 |
-| 18 | [Chou Meshta2li](https://open.spotify.com/track/489M9YlC0nOZeWY7ljkXfX) | [Wael Kfoury](https://open.spotify.com/artist/09A6IffSw0t8L8sfuOCVws) | [Chou Meshta2li](https://open.spotify.com/album/6hMW6x28JG2O1k3UVBmpbN) | 2:51 |
-| 19 | [MITSUBISHI / متسوبيشي](https://open.spotify.com/track/5vKPXdlcP46Jaf8Q6X4haV) | [Saint Levant](https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT), [Haifa Wehbe](https://open.spotify.com/artist/05ai8foZsZwk0cni0IOuNj) | [MITSUBISHI / متسوبيشي](https://open.spotify.com/album/04QMt1vLtMIvjuqPibU56o) | 2:34 |
-| 20 | [Baklem Nafsi \(From "Ezma"\)](https://open.spotify.com/track/3sjUMYe10I7WOSNcv0llZD) | [Bahaa Sultan](https://open.spotify.com/artist/2KJgliIl1dMyeOMyCcnYv7) | [Baklem Nafsi \(From "Ezma"\)](https://open.spotify.com/album/1d5zG7QYqdWp262xOTdTJr) | 3:31 |
-| 21 | [Wayli](https://open.spotify.com/track/4KSeLwo0wVyqZn81dQirht) | [AL SHAMI](https://open.spotify.com/artist/597R32EkdYgLMf1tQcHF8k) | [Wayli](https://open.spotify.com/album/75eviJkl1lIpWERd64sDzn) | 3:17 |
-| 22 | [Baba](https://open.spotify.com/track/1GkBG6kv0tDEDALIG7NR2K) | [Amr Diab](https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M) | [Ebtadena](https://open.spotify.com/album/5HeCKPHYZYu75JKHtzdDRI) | 3:15 |
-| 23 | [Tata Tata](https://open.spotify.com/track/2bkydajJOJ4tEpJPpbfetU) | [Cairokee](https://open.spotify.com/artist/2GVksDv9UpY60i4CvytrZK) | [Supernova](https://open.spotify.com/album/6bMRDWTllCiFBjlbVwiKUh) | 2:54 |
-| 24 | [خيبت توقعاتك](https://open.spotify.com/track/21w3QHi6wZhJE87CVCjSkj) | [Houda](https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH) | [خيبت توقعاتك](https://open.spotify.com/album/45yoQicE2qNDnLEa6JMTek) | 3:46 |
-| 25 | [Kifek 3A Fra2e](https://open.spotify.com/track/1dDMi1rMxOXGFVDFcF41Ii) | [Fadel Chaker](https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs), [Mohamed Chaker](https://open.spotify.com/artist/6v3svbntXqckH0VLMYNFi0) | [Kifek 3A Fra2e](https://open.spotify.com/album/45QIRHKcKVQxZOa1KB034T) | 3:48 |
+| 16 | [ما تنسانيش](https://open.spotify.com/track/2eKAuHwIJDboVJC8iZ8p4f) | [Bahaa Sultan](https://open.spotify.com/artist/2KJgliIl1dMyeOMyCcnYv7) | [ما تنسانيش](https://open.spotify.com/album/6rpPjWk0UtzBRpgQLlBF2n) | 4:19 |
+| 17 | [Shoft Kalam](https://open.spotify.com/track/2HtFhMMHqwdobOT1DQC0Iu) | [Marwan Pablo](https://open.spotify.com/artist/56chSp36PsMhpQvUn1kdR3), [Lege\-Cy](https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9), [HatemBas](https://open.spotify.com/artist/5kapqwWcLC1LL2xjaxEwJU) | [Shoft Kalam](https://open.spotify.com/album/1swHEm5aUSHiK5tGm8ToHX) | 3:29 |
+| 18 | [Nesena](https://open.spotify.com/track/43D4HrgNzOW3DOf5Skp7wg) | [Cairokee](https://open.spotify.com/artist/2GVksDv9UpY60i4CvytrZK) | [Supernova](https://open.spotify.com/album/6bMRDWTllCiFBjlbVwiKUh) | 3:35 |
+| 19 | [Chou Meshta2li](https://open.spotify.com/track/489M9YlC0nOZeWY7ljkXfX) | [Wael Kfoury](https://open.spotify.com/artist/09A6IffSw0t8L8sfuOCVws) | [Chou Meshta2li](https://open.spotify.com/album/6hMW6x28JG2O1k3UVBmpbN) | 2:51 |
+| 20 | [Eja El Leil](https://open.spotify.com/track/5wrqSPp8UvEQNM8lN8fKvm) | [AL SHAMI](https://open.spotify.com/artist/597R32EkdYgLMf1tQcHF8k) | [HAWIYYA](https://open.spotify.com/album/1p5uDStREifKSljcs9Waqr) | 2:52 |
+| 21 | [MITSUBISHI / متسوبيشي](https://open.spotify.com/track/5vKPXdlcP46Jaf8Q6X4haV) | [Saint Levant](https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT), [Haifa Wehbe](https://open.spotify.com/artist/05ai8foZsZwk0cni0IOuNj) | [MITSUBISHI / متسوبيشي](https://open.spotify.com/album/04QMt1vLtMIvjuqPibU56o) | 2:34 |
+| 22 | [Baklem Nafsi \(From "Ezma"\)](https://open.spotify.com/track/3sjUMYe10I7WOSNcv0llZD) | [Bahaa Sultan](https://open.spotify.com/artist/2KJgliIl1dMyeOMyCcnYv7) | [Baklem Nafsi \(From "Ezma"\)](https://open.spotify.com/album/1d5zG7QYqdWp262xOTdTJr) | 3:31 |
+| 23 | [Baba](https://open.spotify.com/track/1GkBG6kv0tDEDALIG7NR2K) | [Amr Diab](https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M) | [Ebtadena](https://open.spotify.com/album/5HeCKPHYZYu75JKHtzdDRI) | 3:15 |
+| 24 | [Tata Tata](https://open.spotify.com/track/2bkydajJOJ4tEpJPpbfetU) | [Cairokee](https://open.spotify.com/artist/2GVksDv9UpY60i4CvytrZK) | [Supernova](https://open.spotify.com/album/6bMRDWTllCiFBjlbVwiKUh) | 2:54 |
+| 25 | [خيبت توقعاتك](https://open.spotify.com/track/21w3QHi6wZhJE87CVCjSkj) | [Houda](https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH) | [خيبت توقعاتك](https://open.spotify.com/album/45yoQicE2qNDnLEa6JMTek) | 3:46 |
 | 26 | [Law Khayef](https://open.spotify.com/track/7gOtWJHThMDq7gLYTbMAOa) | [Haifa Wehbe](https://open.spotify.com/artist/05ai8foZsZwk0cni0IOuNj), [Al Nather](https://open.spotify.com/artist/5qvrUMJ8oO3BswrQO3w0hl) | [Law Khayef](https://open.spotify.com/album/5hMdszshrK5CGpYaDtMyhb) | 3:53 |
 | 27 | [TA3AL](https://open.spotify.com/track/1EACavreLWxuxCd6Xzdaxj) | [DYSTINCT](https://open.spotify.com/artist/1cKyknhftNKXCjMBd2hDrG) | [TA3AL](https://open.spotify.com/album/4NUYyvXa1Qm8S9CQfK1ERB) | 2:19 |
 | 28 | [Nano](https://open.spotify.com/track/6yrZoKcoa7EIx7e7uCCmPW) | [TUL8TE](https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf), [Saint Levant](https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT) | [Nano](https://open.spotify.com/album/3fv8OyR9optht1R8q7ReFk) | 3:36 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5cO1uP1XC1g.md) - [plain]
 | 49 | [WALA MEEN](https://open.spotify.com/track/7dlcdKBhZfmK7GrMRIQJid) | [ZIAD ZAZA](https://open.spotify.com/artist/03V846UE00DEjP9OaGvjKM), [Ismail Nosrat](https://open.spotify.com/artist/1PZvPgfsfNge3ln8NLjl87), [Lege\-Cy](https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9) | [WALA MEEN](https://open.spotify.com/album/52Jft3EkjHz3YizhXvuftP) | 3:12 |
 | 50 | [Ahla Rasma](https://open.spotify.com/track/4TOTz0WysSu9eI40QT2vZp) | [Fadel Chaker](https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs) | [Ahla Rasma](https://open.spotify.com/album/5CziKAAQ10z1hfzr8VfnBO) | 3:36 |
 
-Snapshot ID: `AAAAAAyrUJ6njkip63Akfeq5ss2ZSdUd`
+Snapshot ID: `AAAAAIRC4tWeBrRlPZMST8H4UdJasDHe`

@@ -1,12 +1,12 @@
 {
   "description": "Essential club anthems from the golden era of house music. Cover: Crystal Waters",
-  "num_followers": 623294,
+  "num_followers": 623481,
   "original_name": "90s House Classics",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAF+4+Fo4SWuadmsvbReNPUlxGH+s",
+  "snapshot_id": "AAAAACUkN9FyYjxs0MdxlhpLkHRJR4ho",
   "tracks": [
     {
       "added_at": "2026-05-04 16:53:23",
@@ -863,6 +863,22 @@
     {
       "added_at": "2026-05-04 16:53:23",
       "album": {
+        "name": "Let's Get Brutal",
+        "url": "https://open.spotify.com/album/0EvnsXix5UTUJH8lXHAgdI"
+      },
+      "artists": [
+        {
+          "name": "Nitro Deluxe",
+          "url": "https://open.spotify.com/artist/6KcNmchIyvo5TqzjfJtwYR"
+        }
+      ],
+      "duration_ms": 431760,
+      "name": "Let's Get Brutal - Brutal House",
+      "url": "https://open.spotify.com/track/5mOn7oJdEBmG43elhWGfXo"
+    },
+    {
+      "added_at": "2026-05-04 16:53:23",
+      "album": {
         "name": "Anthem (The Mafia Mix)",
         "url": "https://open.spotify.com/album/5vd2RI19tkXCq9vC2XFAlq"
       },
@@ -879,22 +895,6 @@
       "duration_ms": 289826,
       "name": "Anthem - The Mafia Mix",
       "url": "https://open.spotify.com/track/2FGRiUB2H6umLZSBHHj35y"
-    },
-    {
-      "added_at": "2026-05-04 16:53:23",
-      "album": {
-        "name": "Let's Get Brutal",
-        "url": "https://open.spotify.com/album/0EvnsXix5UTUJH8lXHAgdI"
-      },
-      "artists": [
-        {
-          "name": "Nitro Deluxe",
-          "url": "https://open.spotify.com/artist/6KcNmchIyvo5TqzjfJtwYR"
-        }
-      ],
-      "duration_ms": 431760,
-      "name": "Let's Get Brutal - Brutal House",
-      "url": "https://open.spotify.com/track/5mOn7oJdEBmG43elhWGfXo"
     },
     {
       "added_at": "2026-05-04 16:53:23",

@@ -1,130 +1,38 @@
 {
-  "description": "Ou\u00e7a os \u00faltimos lan\u00e7amentos da m\u00fasica Crist\u00e3. Foto: Julliany Souza",
-  "num_followers": 387208,
+  "description": "Ou\u00e7a os \u00faltimos lan\u00e7amentos da m\u00fasica Crist\u00e3. Foto: Aline Barros",
+  "num_followers": 387249,
   "original_name": "Novidades Religiosas",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEKQ0kdAybRDHMmxQcHPESOMl91H",
+  "snapshot_id": "AAAAAEEa4pC5ZQFk2jYbrlcngzpNZ9Y3",
   "tracks": [
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "JESUS",
-        "url": "https://open.spotify.com/album/07JAMCLc98B9CKe3VJM9j3"
+        "name": "Tem Que Haver Mais",
+        "url": "https://open.spotify.com/album/4lCsMCf35JYOVVtJZHbxXj"
       },
       "artists": [
         {
-          "name": "Julliany Souza",
-          "url": "https://open.spotify.com/artist/0d71FlLkqZzdpEQifcngQq"
+          "name": "Aline Barros",
+          "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
+        },
+        {
+          "name": "Felipe Rodrigues",
+          "url": "https://open.spotify.com/artist/2Fg24GlhFBtqn2c9FxzFrS"
         }
       ],
-      "duration_ms": 431729,
-      "name": "DEUS TANTO NOS AMOU",
-      "url": "https://open.spotify.com/track/6Gikc4waE9yxjSAY1QCks9"
+      "duration_ms": 336923,
+      "name": "Deus Poderoso",
+      "url": "https://open.spotify.com/track/7A2O5Hmk5EFnACgg9l3k5g"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Rei das Na\u00e7\u00f5es / Se Cristo Comigo Vai (feat. As Tavares) [Ao Vivo]",
-        "url": "https://open.spotify.com/album/6IM2UhaTBi4HVL6eJuRP99"
-      },
-      "artists": [
-        {
-          "name": "Carol Tauber",
-          "url": "https://open.spotify.com/artist/6rK1HFXiEMatdQGeQQA1VK"
-        },
-        {
-          "name": "Isadora Pompeo",
-          "url": "https://open.spotify.com/artist/0f59qYByNYzspwAr7huTSB"
-        },
-        {
-          "name": "Sued Silva",
-          "url": "https://open.spotify.com/artist/4EaUmdr2olpJ9n2OARYRJ2"
-        },
-        {
-          "name": "Samuel tayrone",
-          "url": "https://open.spotify.com/artist/2qYhZgZgp0Td46oX5U08WS"
-        },
-        {
-          "name": "As Tavares",
-          "url": "https://open.spotify.com/artist/3YwGNIZRTdqpiyeIV4AbDK"
-        }
-      ],
-      "duration_ms": 438000,
-      "name": "Rei das Na\u00e7\u00f5es / Se Cristo Comigo Vai (feat. As Tavares) - Ao Vivo",
-      "url": "https://open.spotify.com/track/4rmpFkvyyafMANT9GqSFp9"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "N\u00f3s",
-        "url": "https://open.spotify.com/album/0wVLjlitW7B7Nu0XNqWRR9"
-      },
-      "artists": [
-        {
-          "name": "Suellen Lima",
-          "url": "https://open.spotify.com/artist/4SqxTYV3Tdwo2JshGLlH6P"
-        },
-        {
-          "name": "Leandro Borges",
-          "url": "https://open.spotify.com/artist/1W08UTn6HSj0dHarQE7ReQ"
-        }
-      ],
-      "duration_ms": 211996,
-      "name": "N\u00f3s",
-      "url": "https://open.spotify.com/track/4R8jNjoW5Zv7QDGj84EngV"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Traz a Ess\u00eancia de Volta (Ao Vivo)",
-        "url": "https://open.spotify.com/album/47fRDpMSdanCUxDw6UhtXW"
-      },
-      "artists": [
-        {
-          "name": "Sophia Vit\u00f3ria",
-          "url": "https://open.spotify.com/artist/47neBS9tvIdGta1S3aq08v"
-        },
-        {
-          "name": "Jeyzer Maia",
-          "url": "https://open.spotify.com/artist/1ibeddC8BqcjmYnfVzjQUh"
-        }
-      ],
-      "duration_ms": 329813,
-      "name": "Traz a Ess\u00eancia de Volta (Ao Vivo)",
-      "url": "https://open.spotify.com/track/76iOGweE6swJAHlDsO6HB4"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "F\u00f3rmula",
-        "url": "https://open.spotify.com/album/5VRy9z5YvjBzTZuFnMCd9p"
-      },
-      "artists": [
-        {
-          "name": "Brunno Ramos",
-          "url": "https://open.spotify.com/artist/2BUPdjSDiE8znjJPfIjPTb"
-        },
-        {
-          "name": "Nesk Only",
-          "url": "https://open.spotify.com/artist/4cR4F4mNehTHO2ut89kN00"
-        },
-        {
-          "name": "2metro",
-          "url": "https://open.spotify.com/artist/2X9dC91SeQxCJwWk2LyjEV"
-        }
-      ],
-      "duration_ms": 234857,
-      "name": "F\u00f3rmula",
-      "url": "https://open.spotify.com/track/5VzH1EBD4I4WO6dsCM8FFw"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Olhos em Chamas (Nazareno) - Ad11",
-        "url": "https://open.spotify.com/album/2vBGZV4K2HX4lFcGTvdgrH"
+        "name": "Adora\u00e7\u00e3o na Nossa Casa \u00c9 Assim - 11",
+        "url": "https://open.spotify.com/album/3elRb4CUqayJyQXYu45IYL"
       },
       "artists": [
         {
@@ -133,294 +41,66 @@
         }
       ],
       "duration_ms": 456000,
-      "name": "Olhos em Chamas (Nazareno) - Ad11",
-      "url": "https://open.spotify.com/track/36PWsC1BNgZcTC323tJzfj"
+      "name": "Olhos em Chamas (Nazareno) - Ad11 (Ao Vivo)",
+      "url": "https://open.spotify.com/track/4nmXalVtLw1ytycx4C9fCk"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Profeticamente (Ao Vivo)",
-        "url": "https://open.spotify.com/album/7khJAZwcWhmlZ9Xgyk9RjE"
+        "name": "Aquele que faz (Ao vivo)",
+        "url": "https://open.spotify.com/album/023vQlSjsHmOUg40EzSI1M"
       },
       "artists": [
         {
-          "name": "Kailane Frauches",
-          "url": "https://open.spotify.com/artist/4Gbrv0tqC8CkFU639l5VjD"
+          "name": "Isaias Saad",
+          "url": "https://open.spotify.com/artist/1THj0JI7zld7YDsWERcSUz"
         },
         {
-          "name": "Todah Music",
-          "url": "https://open.spotify.com/artist/1A5kGvmKIVtX7NhcbtTZJY"
+          "name": "Julliany Souza",
+          "url": "https://open.spotify.com/artist/0d71FlLkqZzdpEQifcngQq"
         }
       ],
-      "duration_ms": 342089,
-      "name": "Um Milagre Novo - Ao Vivo",
-      "url": "https://open.spotify.com/track/3LaTwpxmvSQV8hmz3ufl7N"
+      "duration_ms": 484615,
+      "name": "Aquele que faz - Ao vivo",
+      "url": "https://open.spotify.com/track/10021uQQwRiEiJzHXnWfMw"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Vai",
-        "url": "https://open.spotify.com/album/1R0qaMDQBWYZMFxPaWH5jk"
+        "name": "Sempre \u00c9 Deus, Pt. 2",
+        "url": "https://open.spotify.com/album/3YvTxkPNMu5ShQOSKgtv35"
       },
       "artists": [
         {
-          "name": "Isadora Pompeo",
-          "url": "https://open.spotify.com/artist/0f59qYByNYzspwAr7huTSB"
+          "name": "Thiag\u00e3o",
+          "url": "https://open.spotify.com/artist/4fcCRuk90UtfkJmTkGxmgw"
         }
       ],
-      "duration_ms": 220062,
-      "name": "Vai",
-      "url": "https://open.spotify.com/track/6oJ93LmDdueiW6xaORoKcq"
+      "duration_ms": 0,
+      "name": "Track 2",
+      "url": "https://open.spotify.com/track/4j1REA4E7jhIXszG9VuUTf"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "1976 - Hinos",
-        "url": "https://open.spotify.com/album/1ugPR4HrXZPU9C4NYtdUZq"
+        "name": "Pra Sempre Te Adorar, Vol 2 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1mckYHXgrs6UwiHhDK3zwM"
       },
       "artists": [
         {
-          "name": "Diante do Trono",
-          "url": "https://open.spotify.com/artist/4AeWCU2yUgVFbqKmOezL75"
-        },
-        {
-          "name": "Ana Paula Valad\u00e3o",
-          "url": "https://open.spotify.com/artist/28rjo4eRvpmLW0EsCIy6FW"
+          "name": "Rodrigo Torres",
+          "url": "https://open.spotify.com/artist/7d39sb27yeZFIV3QhEjaQ9"
         }
       ],
-      "duration_ms": 322330,
-      "name": "Castelo Forte",
-      "url": "https://open.spotify.com/track/6w8YyaEjt3iFUbXL0zRlnF"
+      "duration_ms": 277285,
+      "name": "Vou Mergulhar - Ao Vivo",
+      "url": "https://open.spotify.com/track/2XFhxQP316yxXud6CL9rSK"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Tu \u00e9s Deus / Ele \u00e9 Exaltado (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0i2xmoidTeztnRTV7ulkD6"
-      },
-      "artists": [
-        {
-          "name": "Rachel Novaes",
-          "url": "https://open.spotify.com/artist/6gU3EmyD7Jzv8QZtiMwGRn"
-        },
-        {
-          "name": "Adhemar De Campos",
-          "url": "https://open.spotify.com/artist/03TpTPLRclj2iknzWXAXjP"
-        }
-      ],
-      "duration_ms": 352154,
-      "name": "Tu \u00e9s Deus / Ele \u00e9 Exaltado - Ao Vivo",
-      "url": "https://open.spotify.com/track/1dqa6pyjsiDUV5XOu5zYgo"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Encontros (Ao Vivo em Recife)",
-        "url": "https://open.spotify.com/album/51tmu8E8nKndx7Ny8AfmGv"
-      },
-      "artists": [
-        {
-          "name": "Marco Telles",
-          "url": "https://open.spotify.com/artist/1i2hM139lmyTdukYTJKHsJ"
-        },
-        {
-          "name": "Paloma Possi",
-          "url": "https://open.spotify.com/artist/322iN0WHlqAkxvgRrYpikS"
-        },
-        {
-          "name": "Coletivo Candiero",
-          "url": "https://open.spotify.com/artist/2WoLRZ8lSMvx4BWJGNblqV"
-        }
-      ],
-      "duration_ms": 356027,
-      "name": "Tudo Ou Nada",
-      "url": "https://open.spotify.com/track/2r7jU8ynh9Q5VJkQnV3d4M"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Momento Certo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6sNwIT0m0Y8MB0GDN9Hj2e"
-      },
-      "artists": [
-        {
-          "name": "Gisele Nascimento",
-          "url": "https://open.spotify.com/artist/5vXZDaOrGiU7bvoqJiDo0m"
-        }
-      ],
-      "duration_ms": 302489,
-      "name": "Momento Certo (Ao Vivo)",
-      "url": "https://open.spotify.com/track/5AeBotZ7vRPqeaqwiYVmX9"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Vai Ficar Pra Hist\u00f3ria (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5tUy9pd1MSPs9HxK4al81G"
-      },
-      "artists": [
-        {
-          "name": "Anderson Rangel",
-          "url": "https://open.spotify.com/artist/45O7BGDpxycEUa8awv5rE0"
-        },
-        {
-          "name": "Paulo Neto",
-          "url": "https://open.spotify.com/artist/24lc8iaQY0UHitOufmSGko"
-        }
-      ],
-      "duration_ms": 328290,
-      "name": "Vai Ficar Pra Hist\u00f3ria - Ao Vivo",
-      "url": "https://open.spotify.com/track/2zGhcvIUlVyVJ24WBADgyz"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Eu Vou Passar Pela Cruz (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6J8jJp18ZBI5nZ1m5FpDH8"
-      },
-      "artists": [
-        {
-          "name": "Jonata Cabral",
-          "url": "https://open.spotify.com/artist/0RwWKoLV3ZRPZP5ZuDV1Rp"
-        }
-      ],
-      "duration_ms": 268733,
-      "name": "Eu Vou Passar Pela Cruz (Ao Vivo)",
-      "url": "https://open.spotify.com/track/0T12EfYLJ9jeJz0wsnipUu"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Passando Pela Prova (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5nB2jrlgLntKDtoFfsIp1I"
-      },
-      "artists": [
-        {
-          "name": "Andr\u00e9 e Felipe",
-          "url": "https://open.spotify.com/artist/5QQUuUIP9gjrkI8amLfIlb"
-        }
-      ],
-      "duration_ms": 157624,
-      "name": "Passando Pela Prova - Ao Vivo",
-      "url": "https://open.spotify.com/track/0uuw8tggbgeJvBjLWI650q"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "A Alegria Est\u00e1 Voltando Pra Cidade (Ao Vivo)",
-        "url": "https://open.spotify.com/album/1qNElTyo2dgZuEEoCsfxX8"
-      },
-      "artists": [
-        {
-          "name": "John Dias",
-          "url": "https://open.spotify.com/artist/3einRPzp7ZMWn7M360r8zc"
-        },
-        {
-          "name": "Jadson Moreno",
-          "url": "https://open.spotify.com/artist/0al9OSYU79AxFJ1fVg8b23"
-        }
-      ],
-      "duration_ms": 384943,
-      "name": "Yaweh Te Amamos - Ao Vivo",
-      "url": "https://open.spotify.com/track/06Eaqe6gCyN7Mv2Xf2t4mp"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Todos os Dias (A Ben\u00e7\u00e3o)",
-        "url": "https://open.spotify.com/album/5K7on3WTOKagB5MMzGDd6l"
-      },
-      "artists": [
-        {
-          "name": "O Canto das Igrejas",
-          "url": "https://open.spotify.com/artist/0wtv2hFP28opRib0L3wQjB"
-        },
-        {
-          "name": "Coral OCDI",
-          "url": "https://open.spotify.com/artist/6MZfa4dTG1T5c72NgQM7Df"
-        }
-      ],
-      "duration_ms": 204960,
-      "name": "Todos os Dias - A Ben\u00e7\u00e3o",
-      "url": "https://open.spotify.com/track/7tHIDsebFXxF610qUZZSfH"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "A Revela\u00e7\u00e3o de Jesus (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5yleIzffblIl7Cy8nhUXaJ"
-      },
-      "artists": [
-        {
-          "name": "Sarah Farias",
-          "url": "https://open.spotify.com/artist/3YvHDhzmrkcYZuKN7A2KBK"
-        }
-      ],
-      "duration_ms": 453652,
-      "name": "A Revela\u00e7\u00e3o de Jesus / O Rei Est\u00e1 Voltando (Ao Vivo)",
-      "url": "https://open.spotify.com/track/32mXcx8m0uZaSKDN0Srohl"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Ac\u00fastico Cec\u00edlia Meireles, Vol. 1 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2CXbwheABwZfSfqqibhqLv"
-      },
-      "artists": [
-        {
-          "name": "Catedral",
-          "url": "https://open.spotify.com/artist/0SJRRI0eT6oeymfwyWsImX"
-        }
-      ],
-      "duration_ms": 301678,
-      "name": "O Nosso Amor - Ao Vivo",
-      "url": "https://open.spotify.com/track/3NdiQPIiszREVHXevfmZYG"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Confia e Espera",
-        "url": "https://open.spotify.com/album/244D2xkDHW6lJp1IWFyWeq"
-      },
-      "artists": [
-        {
-          "name": "Gerson Rufino",
-          "url": "https://open.spotify.com/artist/0y9kZHlHvgvMQDcFAQJziR"
-        },
-        {
-          "name": "Maximus Records",
-          "url": "https://open.spotify.com/artist/1bFepcvSYELb5Oz656krWR"
-        }
-      ],
-      "duration_ms": 230682,
-      "name": "Confia e Espera",
-      "url": "https://open.spotify.com/track/1Hks8uEvys1rWIm8WYB5eP"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Me Enxerga Deus (TEMPO - Ao Vivo)",
-        "url": "https://open.spotify.com/album/4vxDTuwJcq16Efj8D9o50d"
-      },
-      "artists": [
-        {
-          "name": "Maria Mar\u00e7al",
-          "url": "https://open.spotify.com/artist/1pZ1kGj7yoPvG1sSN74imk"
-        },
-        {
-          "name": "Luan Cruz",
-          "url": "https://open.spotify.com/artist/1cWH1qngoeeR3ZdLDStgwI"
-        }
-      ],
-      "duration_ms": 236803,
-      "name": "Me Enxerga Deus - TEMPO - Ao Vivo",
-      "url": "https://open.spotify.com/track/2DzpVOwQvl2bu9FjwMrZ8C"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "S\u00f3 H\u00e1 Um Deus (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6KTCribSbk2xfchqipYf7f"
+        "name": "United (Ao Vivo)",
+        "url": "https://open.spotify.com/album/363XZ5CApHzCMK3VfjxS0c"
       },
       "artists": [
         {
@@ -434,94 +114,82 @@
       ],
       "duration_ms": 433043,
       "name": "S\u00f3 H\u00e1 Um Deus - Ao Vivo",
-      "url": "https://open.spotify.com/track/0INpu0CUJMi5YDe4Am16Ba"
+      "url": "https://open.spotify.com/track/72S61OhKzpm8RhR6Bp0N30"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Heran\u00e7a + Promessa Maior",
-        "url": "https://open.spotify.com/album/5BWHbclZozsakcz3g1irmK"
+        "name": "Meu Salvador",
+        "url": "https://open.spotify.com/album/1HT5eFWLbOO4bR5tNO8il9"
       },
       "artists": [
         {
-          "name": "fhop music",
-          "url": "https://open.spotify.com/artist/0V208yTQ5OGOUBZuszu6Fn"
+          "name": "Eli Soares",
+          "url": "https://open.spotify.com/artist/5zblJYkCzvB51Jh29FB07V"
         },
         {
-          "name": "Thamires Garcia",
-          "url": "https://open.spotify.com/artist/00ZfdcYfOCXeygtGhbvy4w"
+          "name": "K\u00e9sia Soares",
+          "url": "https://open.spotify.com/artist/1kFQW1pOLiBkqK9Lu8Wook"
         }
       ],
-      "duration_ms": 495440,
-      "name": "Heran\u00e7a + Promessa Maior",
-      "url": "https://open.spotify.com/track/1siBAJ3RdYkylaLpQ6ga5L"
+      "duration_ms": 295288,
+      "name": "Meu Salvador",
+      "url": "https://open.spotify.com/track/3gso27gcllR9U8GyB7iaK5"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Deus Est\u00e1 Fazendo (Abra\u00e3o)",
-        "url": "https://open.spotify.com/album/4JicXQSEeD7cqy0zXyJeED"
+        "name": "Te coronamos",
+        "url": "https://open.spotify.com/album/2EODQVOEEZYTPNvT8EcJzO"
       },
       "artists": [
         {
-          "name": "Eyshila",
-          "url": "https://open.spotify.com/artist/3mbX6eftyC0S5l17m31ZSW"
+          "name": "Jorge Szczecko",
+          "url": "https://open.spotify.com/artist/2a4AN1XXaB85B9T8CZ04iZ"
+        },
+        {
+          "name": "Marcos Brunet",
+          "url": "https://open.spotify.com/artist/7cLoxFihGCVL3s1K3xHK4I"
         }
       ],
-      "duration_ms": 243573,
-      "name": "Deus Est\u00e1 Fazendo (Abra\u00e3o)",
-      "url": "https://open.spotify.com/track/533t82wjE4EVOgxRyii3DF"
+      "duration_ms": 331166,
+      "name": "Te coronamos",
+      "url": "https://open.spotify.com/track/4UmRsiVBXX3m2DIeXWOJjw"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Quem Mais \u00e9 Digno (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0JfGP7a2BDXbfTgGwHCNBC"
+        "name": "\u00c9 de Deus (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5zHoa5R2bPQEhy9DAbf5zt"
       },
       "artists": [
         {
-          "name": "Soraya Moraes",
-          "url": "https://open.spotify.com/artist/0IPQAIkLxcVSsxlTPPn3Bp"
+          "name": "Samuel Miranda",
+          "url": "https://open.spotify.com/artist/0OF4E3fXk2tsG0C6zWmsLS"
         }
       ],
-      "duration_ms": 484346,
-      "name": "Quem Mais \u00e9 Digno - Ao Vivo",
-      "url": "https://open.spotify.com/track/0DC9mW06pWheohbSoDIV9f"
+      "duration_ms": 328733,
+      "name": "\u00c9 de Deus (Ao Vivo)",
+      "url": "https://open.spotify.com/track/75QS0vsc5Qq8Ok46pZVO3n"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Que Nunca Falte Amor Nessa Casa",
-        "url": "https://open.spotify.com/album/1Fh7Z1esB7gJGSDFW4w4Qk"
+        "name": "Submerso em Teu Amor",
+        "url": "https://open.spotify.com/album/5kflarMm3iuXjoVlocQfJE"
       },
       "artists": [
         {
-          "name": "Gabriel Brito",
-          "url": "https://open.spotify.com/artist/4LXMmTqllPBxNh4msJMYCm"
+          "name": "Minist\u00e9rio Zoe",
+          "url": "https://open.spotify.com/artist/6bxqwbU9pD8GXcuSmNSSHU"
         }
       ],
-      "duration_ms": 188028,
-      "name": "Que Nunca Falte Amor Nessa Casa",
-      "url": "https://open.spotify.com/track/3xEaMYOuOIWr5e1Hj8Dp7N"
+      "duration_ms": 516230,
+      "name": "Submerso em Teu Amor - Ao Vivo",
+      "url": "https://open.spotify.com/track/2fagPUgNLeazeKQ0O0ltaq"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "O Som da Igreja, Vol. 2",
-        "url": "https://open.spotify.com/album/1JZyvWoQqQU8ZD3NFEy86G"
-      },
-      "artists": [
-        {
-          "name": "Ramon e Rafael",
-          "url": "https://open.spotify.com/artist/0ivA4QP4IYhr99InHqVOLV"
-        }
-      ],
-      "duration_ms": 224626,
-      "name": "Meu Pai",
-      "url": "https://open.spotify.com/track/2c1Hf0wIJXhKMcd0YAUkHF"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
         "name": "Pai Nosso (Ao Vivo)",
         "url": "https://open.spotify.com/album/0lKJZi6bPbNXaUMMHUDQ6O"
@@ -545,199 +213,127 @@
       "url": "https://open.spotify.com/track/5gHz4LESOOK1lY3bFMenCm"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Oxe, Deus",
-        "url": "https://open.spotify.com/album/5IFAfKOUjE4x0CNPxblIAT"
+        "name": "Em Chamas",
+        "url": "https://open.spotify.com/album/538L0Wf7PCyPgMinwTKRHF"
       },
       "artists": [
         {
-          "name": "Calmar\u00e1",
-          "url": "https://open.spotify.com/artist/2NCFdDa6TX1WWI1r1HxpYE"
-        },
-        {
-          "name": "Marco Telles",
-          "url": "https://open.spotify.com/artist/1i2hM139lmyTdukYTJKHsJ"
-        },
-        {
-          "name": "Coletivo Candiero",
-          "url": "https://open.spotify.com/artist/2WoLRZ8lSMvx4BWJGNblqV"
-        },
-        {
-          "name": "Fellipe Fernandes",
-          "url": "https://open.spotify.com/artist/2wKQKNWN20Z93kGoyZyOd8"
+          "name": "Thiago Henrique Ferreira",
+          "url": "https://open.spotify.com/artist/5a1tFptqVhzR6kMx7fKkpy"
         }
       ],
-      "duration_ms": 348298,
-      "name": "Oxe, Deus",
-      "url": "https://open.spotify.com/track/6jS02hEHkkxYvBKf9i7B4e"
+      "duration_ms": 293636,
+      "name": "Formoso \u00c9s",
+      "url": "https://open.spotify.com/track/3U4q2GF74auTHdz0FZZTWM"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Voc\u00ea Ainda Cantar\u00e1",
-        "url": "https://open.spotify.com/album/4jfbAVYdPajO24TZYwJJQP"
+        "name": "Tu \u00e9s Deus / Ele \u00e9 Exaltado (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0i2xmoidTeztnRTV7ulkD6"
       },
       "artists": [
         {
-          "name": "Fernanda Brum",
-          "url": "https://open.spotify.com/artist/0ercYDYc6IMdLiiBfMwId8"
+          "name": "Rachel Novaes",
+          "url": "https://open.spotify.com/artist/6gU3EmyD7Jzv8QZtiMwGRn"
+        },
+        {
+          "name": "Adhemar De Campos",
+          "url": "https://open.spotify.com/artist/03TpTPLRclj2iknzWXAXjP"
         }
       ],
-      "duration_ms": 285882,
-      "name": "Voc\u00ea Ainda Cantar\u00e1",
-      "url": "https://open.spotify.com/track/0LiEBQeWG2rRPWeewN9a4k"
+      "duration_ms": 352154,
+      "name": "Tu \u00e9s Deus / Ele \u00e9 Exaltado - Ao Vivo",
+      "url": "https://open.spotify.com/track/1dqa6pyjsiDUV5XOu5zYgo"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Ent\u00e3o Louve",
-        "url": "https://open.spotify.com/album/08oj69g2lim63HPrxBYR4w"
+        "name": "Sempre Foi Deus",
+        "url": "https://open.spotify.com/album/0fmziOO9xKm7N2AE3SR5LN"
+      },
+      "artists": [
+        {
+          "name": "Padre Rodrigo Natal",
+          "url": "https://open.spotify.com/artist/0GLzzNhSoCbwsXOCADMo07"
+        },
+        {
+          "name": "Canthares Music",
+          "url": "https://open.spotify.com/artist/0lCYigvugHfAXSHGJHUtdr"
+        }
+      ],
+      "duration_ms": 250000,
+      "name": "Sempre Foi Deus",
+      "url": "https://open.spotify.com/track/6CzVwgLfCwJsPLLqjGrAJP"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Momento Certo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6sNwIT0m0Y8MB0GDN9Hj2e"
+      },
+      "artists": [
+        {
+          "name": "Gisele Nascimento",
+          "url": "https://open.spotify.com/artist/5vXZDaOrGiU7bvoqJiDo0m"
+        }
+      ],
+      "duration_ms": 302489,
+      "name": "Momento Certo (Ao Vivo)",
+      "url": "https://open.spotify.com/track/5AeBotZ7vRPqeaqwiYVmX9"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Melhores Hinos da Harpa Crist\u00e3 - Vol. 1",
+        "url": "https://open.spotify.com/album/1jGMIkrynxMTiDvycQMOW0"
+      },
+      "artists": [
+        {
+          "name": "Giselli Cristina",
+          "url": "https://open.spotify.com/artist/3UZ4OGYI3ycaPT42PUS25B"
+        }
+      ],
+      "duration_ms": 291285,
+      "name": "Consagrado ao Senhor",
+      "url": "https://open.spotify.com/track/3H8BCFDnvCgDwDPT1ChC31"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Quem Mais \u00e9 Digno (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0JfGP7a2BDXbfTgGwHCNBC"
+      },
+      "artists": [
+        {
+          "name": "Soraya Moraes",
+          "url": "https://open.spotify.com/artist/0IPQAIkLxcVSsxlTPPn3Bp"
+        }
+      ],
+      "duration_ms": 484346,
+      "name": "Quem Mais \u00e9 Digno - Ao Vivo",
+      "url": "https://open.spotify.com/track/0DC9mW06pWheohbSoDIV9f"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Natal Freestyle",
+        "url": "https://open.spotify.com/album/01rQU2rFtLxjCsqgxhRXlL"
       },
       "artists": [
         {
           "name": "Nesk Only",
           "url": "https://open.spotify.com/artist/4cR4F4mNehTHO2ut89kN00"
-        },
-        {
-          "name": "Eduardo Nascimento",
-          "url": "https://open.spotify.com/artist/4waxYy55fmbH8EWpowgZRl"
         }
       ],
-      "duration_ms": 171428,
-      "name": "Ent\u00e3o Louve",
-      "url": "https://open.spotify.com/track/5X267jZCaqbsci8YgCj3n3"
+      "duration_ms": 147000,
+      "name": "Natal Freestyle",
+      "url": "https://open.spotify.com/track/7t7iyDpO2uVuwpDzPhpC8o"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Me Alegrar (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/5mV6q57MdDUSRU7G7LAmUA"
-      },
-      "artists": [
-        {
-          "name": "Gabriel Guedes de Almeida",
-          "url": "https://open.spotify.com/artist/5ETTRSAa5g5uIMNOgqnJPB"
-        },
-        {
-          "name": "Eli Soares",
-          "url": "https://open.spotify.com/artist/5zblJYkCzvB51Jh29FB07V"
-        }
-      ],
-      "duration_ms": 190786,
-      "name": "Me Alegrar - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/1APH91wfvZVnKZKLsNP2Cp"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Rebento (Ao Vivo)",
-        "url": "https://open.spotify.com/album/10OAJq40z6Fd63p53b5cYr"
-      },
-      "artists": [
-        {
-          "name": "Burn Music",
-          "url": "https://open.spotify.com/artist/61883OldEIWMHWrexEpCGH"
-        },
-        {
-          "name": "Mateus Brito",
-          "url": "https://open.spotify.com/artist/12sMRxeNux6TB0Kz1rVcLN"
-        },
-        {
-          "name": "Talita Catanzaro",
-          "url": "https://open.spotify.com/artist/1iNhXhaSf7MpG2MmVKlfeP"
-        }
-      ],
-      "duration_ms": 439255,
-      "name": "Todos os Dias - Ao Vivo",
-      "url": "https://open.spotify.com/track/1RLP8LStMGbT3qKLzL1yga"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Exaltado",
-        "url": "https://open.spotify.com/album/5njGydjqXWuBv6Hy7ZWsvW"
-      },
-      "artists": [
-        {
-          "name": "Milena",
-          "url": "https://open.spotify.com/artist/3lvf3Rr3Enw2LuFWKWMgmy"
-        }
-      ],
-      "duration_ms": 316267,
-      "name": "At\u00e9 o Fim",
-      "url": "https://open.spotify.com/track/4WSlJ1kAyGpw3aUiK1bXkh"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Cora\u00e7\u00e3o de M\u00e3e",
-        "url": "https://open.spotify.com/album/4kpT1eAF7KxQTD69FLavve"
-      },
-      "artists": [
-        {
-          "name": "Padre Reginaldo Manzotti",
-          "url": "https://open.spotify.com/artist/7luES30fTO66nDk83NZCJV"
-        },
-        {
-          "name": "Thaeme",
-          "url": "https://open.spotify.com/artist/14cCxRXG3sTMLp3rnCmNRX"
-        }
-      ],
-      "duration_ms": 225428,
-      "name": "Cora\u00e7\u00e3o de M\u00e3e",
-      "url": "https://open.spotify.com/track/2p1Rrmdj0mJwNC5QKCZY70"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "\u00c9 de Deus (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5zHoa5R2bPQEhy9DAbf5zt"
-      },
-      "artists": [
-        {
-          "name": "Samuel Miranda",
-          "url": "https://open.spotify.com/artist/0OF4E3fXk2tsG0C6zWmsLS"
-        }
-      ],
-      "duration_ms": 328733,
-      "name": "\u00c9 de Deus (Ao Vivo)",
-      "url": "https://open.spotify.com/track/75QS0vsc5Qq8Ok46pZVO3n"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "O Senhor Vai \u00e0 Frente (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6WQVikR3Yr91nqO3UQvfXR"
-      },
-      "artists": [
-        {
-          "name": "Elaine Martins",
-          "url": "https://open.spotify.com/artist/4rVAT3ktBeOdexcKic0mC8"
-        }
-      ],
-      "duration_ms": 219986,
-      "name": "O Senhor Vai \u00e0 Frente (Ao Vivo)",
-      "url": "https://open.spotify.com/track/4RowkHkyTNOhIWxDrNwZ60"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "J\u00f3 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6rRaesWlpywPZZNdTE9BFg"
-      },
-      "artists": [
-        {
-          "name": "Delino Mar\u00e7al",
-          "url": "https://open.spotify.com/artist/0MGbmpBm2Gzvy6ENd9D1qv"
-        }
-      ],
-      "duration_ms": 419706,
-      "name": "J\u00f3 (Ao Vivo)",
-      "url": "https://open.spotify.com/track/6BajZKhg73RfgJUccrKG6p"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
         "name": "Poderoso Deus",
         "url": "https://open.spotify.com/album/2SvtaRnC8lBBVudDOs5ari"
@@ -757,75 +353,163 @@
       "url": "https://open.spotify.com/track/6rtZwkivBDWYgBEH9QrAT9"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "N\u00e3o \u00e9 s\u00f3 um Vislumbre - PT. 2",
-        "url": "https://open.spotify.com/album/04s3cwSRMAd5EOUZRFQHzC"
+        "name": "Adora\u00e7\u00e3o na Nossa Casa \u00c9 Assim - 11",
+        "url": "https://open.spotify.com/album/3elRb4CUqayJyQXYu45IYL"
       },
       "artists": [
         {
-          "name": "Silas Magalh\u00e3es",
-          "url": "https://open.spotify.com/artist/4XEgyepPNaJ86gsPESPAg5"
+          "name": "Colo de Deus",
+          "url": "https://open.spotify.com/artist/1AY6YtpuVujP4Pa3ibD1M1"
         }
       ],
-      "duration_ms": 157555,
-      "name": "Proezas",
-      "url": "https://open.spotify.com/track/6VR97GUJcbmnB4PRWsaIU3"
+      "duration_ms": 801500,
+      "name": "\u00c1trios (O Senhor Viu em N\u00f3s) Ad 11 - Ao Vivo",
+      "url": "https://open.spotify.com/track/5leA8Sc3oWtD9nPnHgFxoA"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Eu J\u00e1 Entreguei Nas M\u00e3os de Deus",
-        "url": "https://open.spotify.com/album/72xRJBPMzNAnzb5djI8gZd"
+        "name": "Vivo Est\u00e1",
+        "url": "https://open.spotify.com/album/2Iiu5FgoU8zYVqpt1aEtG9"
       },
       "artists": [
         {
-          "name": "Isaque Marins",
-          "url": "https://open.spotify.com/artist/6zbfUJ0PG8dHDjwHJEqE70"
+          "name": "Heloisa Rosa",
+          "url": "https://open.spotify.com/artist/0pbjSAsHhPTgf9YQymeZdM"
         }
       ],
-      "duration_ms": 263360,
-      "name": "Eu J\u00e1 Entreguei Nas M\u00e3os de Deus",
-      "url": "https://open.spotify.com/track/4PsoV5kiylE584vqyPVsn1"
+      "duration_ms": 314761,
+      "name": "Vivo Est\u00e1",
+      "url": "https://open.spotify.com/track/1euTl5raJRHLqPsCVZVqu0"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Receba Vit\u00f3ria",
-        "url": "https://open.spotify.com/album/7huVNwt4i5PyPeMXRTQiha"
+        "name": "O Senhor Vai \u00e0 Frente (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6WQVikR3Yr91nqO3UQvfXR"
       },
       "artists": [
         {
-          "name": "Sara Evelyn",
-          "url": "https://open.spotify.com/artist/6yC6aaLyqwooTcdaAgagG0"
+          "name": "Elaine Martins",
+          "url": "https://open.spotify.com/artist/4rVAT3ktBeOdexcKic0mC8"
+        }
+      ],
+      "duration_ms": 219986,
+      "name": "O Senhor Vai \u00e0 Frente (Ao Vivo)",
+      "url": "https://open.spotify.com/track/4RowkHkyTNOhIWxDrNwZ60"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Me Atraiu (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5QxLyXda8TYizWtmRWqu2T"
+      },
+      "artists": [
+        {
+          "name": "Israel Salazar",
+          "url": "https://open.spotify.com/artist/5EkloP4VRw1NBP9NypZpDC"
         },
         {
-          "name": "Todah Brasas",
-          "url": "https://open.spotify.com/artist/5eq4jp28ufdc7Enttfa1Gc"
+          "name": "Abdiel Arsenio",
+          "url": "https://open.spotify.com/artist/1OHfsmuZJgX0cVLGvwxGZP"
+        },
+        {
+          "name": "Gl\u00f3ria Arsenio",
+          "url": "https://open.spotify.com/artist/7Cikn0MAOqZPROvi2Eu15G"
+        },
+        {
+          "name": "Jack Pontes",
+          "url": "https://open.spotify.com/artist/46zScTqCQCGZGELEhvBU1R"
         }
       ],
-      "duration_ms": 199124,
-      "name": "Receba Vit\u00f3ria",
-      "url": "https://open.spotify.com/track/2WSn9TdNiMlku9SBP4dS1r"
+      "duration_ms": 380138,
+      "name": "Me Atraiu - Ao Vivo",
+      "url": "https://open.spotify.com/track/3bpxB43npRvXYemr3bxUTo"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Sobre As \u00c1guas / Senhor \u00c9 Rei (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2mfNjmt4eY9dLnAIYvrOMp"
+        "name": "J\u00f3 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6rRaesWlpywPZZNdTE9BFg"
       },
       "artists": [
         {
-          "name": "Chega mais pra Cristo",
-          "url": "https://open.spotify.com/artist/59XtFGqpoB7ho92Dc5iikB"
+          "name": "Delino Mar\u00e7al",
+          "url": "https://open.spotify.com/artist/0MGbmpBm2Gzvy6ENd9D1qv"
         }
       ],
-      "duration_ms": 248482,
-      "name": "Sobre As \u00c1guas / Senhor \u00c9 Rei - Ao Vivo",
-      "url": "https://open.spotify.com/track/47Boq1eJ1lvo0ngqSjyiti"
+      "duration_ms": 419706,
+      "name": "J\u00f3 (Ao Vivo)",
+      "url": "https://open.spotify.com/track/6BajZKhg73RfgJUccrKG6p"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Leva-me de Volta",
+        "url": "https://open.spotify.com/album/5wUxBn5F25Q6fJfNXuhkjn"
+      },
+      "artists": [
+        {
+          "name": "Thamires Garcia",
+          "url": "https://open.spotify.com/artist/00ZfdcYfOCXeygtGhbvy4w"
+        },
+        {
+          "name": "Os Bravos",
+          "url": "https://open.spotify.com/artist/1fR2eijp4FoQX7RmBUeyEm"
+        },
+        {
+          "name": "JesusCopy Music",
+          "url": "https://open.spotify.com/artist/4CDhTrPFRLfba48VJR9L4b"
+        }
+      ],
+      "duration_ms": 308571,
+      "name": "Leva-me de Volta",
+      "url": "https://open.spotify.com/track/32FFrFqjxHhekZj0ywyZ3M"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Vai Ficar Pra Hist\u00f3ria (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5tUy9pd1MSPs9HxK4al81G"
+      },
+      "artists": [
+        {
+          "name": "Anderson Rangel",
+          "url": "https://open.spotify.com/artist/45O7BGDpxycEUa8awv5rE0"
+        },
+        {
+          "name": "Paulo Neto",
+          "url": "https://open.spotify.com/artist/24lc8iaQY0UHitOufmSGko"
+        }
+      ],
+      "duration_ms": 328290,
+      "name": "Vai Ficar Pra Hist\u00f3ria - Ao Vivo",
+      "url": "https://open.spotify.com/track/2zGhcvIUlVyVJ24WBADgyz"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Aquele que faz (Ao vivo)",
+        "url": "https://open.spotify.com/album/40qpBOzSp3bQvx5rOQxzgX"
+      },
+      "artists": [
+        {
+          "name": "Isaias Saad",
+          "url": "https://open.spotify.com/artist/1THj0JI7zld7YDsWERcSUz"
+        },
+        {
+          "name": "Julliany Souza",
+          "url": "https://open.spotify.com/artist/0d71FlLkqZzdpEQifcngQq"
+        }
+      ],
+      "duration_ms": 484615,
+      "name": "Aquele que faz - Ao vivo",
+      "url": "https://open.spotify.com/track/45AUphBThhg9fIgzxukQMa"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
       "album": {
         "name": "O Tudo de J\u00f3 (Ao Vivo)",
         "url": "https://open.spotify.com/album/2piXxuuCrZP6N9BSSvSmWo"
@@ -845,92 +529,436 @@
       "url": "https://open.spotify.com/track/65KGbD34dBaIr13l590wyW"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Banquete",
-        "url": "https://open.spotify.com/album/1DZHJned4gf5fo8zbZrzXt"
+        "name": "Nossa Senhora (Duas Vozes)",
+        "url": "https://open.spotify.com/album/4zNi8ECmD0YtIcs378fwzc"
       },
       "artists": [
         {
-          "name": "Fogo e Gl\u00f3ria",
-          "url": "https://open.spotify.com/artist/17x0xXuEpRx5TKH4IyiRp4"
+          "name": "Daniel",
+          "url": "https://open.spotify.com/artist/2wwWukJBsCikjlj7vlbQkM"
         },
         {
-          "name": "Jess\u00e9 Alcantara",
-          "url": "https://open.spotify.com/artist/5T7DnnHhIPE3aaftSLRJ0X"
+          "name": "Liah Soares",
+          "url": "https://open.spotify.com/artist/1ojneByyCAgtfQFdzOZV4X"
+        }
+      ],
+      "duration_ms": 368000,
+      "name": "Nossa Senhora - Duas Vozes",
+      "url": "https://open.spotify.com/track/6KqAvlL5faCbLWxLiOtcxI"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Voc\u00ea Ainda Cantar\u00e1",
+        "url": "https://open.spotify.com/album/4jfbAVYdPajO24TZYwJJQP"
+      },
+      "artists": [
+        {
+          "name": "Fernanda Brum",
+          "url": "https://open.spotify.com/artist/0ercYDYc6IMdLiiBfMwId8"
+        }
+      ],
+      "duration_ms": 285882,
+      "name": "Voc\u00ea Ainda Cantar\u00e1",
+      "url": "https://open.spotify.com/track/0LiEBQeWG2rRPWeewN9a4k"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Preto no Branco - Sess\u00e3o de Natal",
+        "url": "https://open.spotify.com/album/1lwAIqLN4xXtDQNcQ7gi0G"
+      },
+      "artists": [
+        {
+          "name": "Preto no Branco",
+          "url": "https://open.spotify.com/artist/0JC6R3kbXUHe5QrxqzFwom"
         },
         {
-          "name": "Todah Brasas",
-          "url": "https://open.spotify.com/artist/5eq4jp28ufdc7Enttfa1Gc"
-        }
-      ],
-      "duration_ms": 167046,
-      "name": "Banquete",
-      "url": "https://open.spotify.com/track/05DY8rrrpfnmbCTaq0QD83"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "Coisa do Meu Deus (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6ahP7ncP1UeU6GZkdcRopW"
-      },
-      "artists": [
-        {
-          "name": "Fam\u00edlia Cavalcanty",
-          "url": "https://open.spotify.com/artist/68ClCwCtcofBZISAuAB5NU"
-        }
-      ],
-      "duration_ms": 246026,
-      "name": "Coisa do Meu Deus (Ao Vivo)",
-      "url": "https://open.spotify.com/track/5TAGh9H6C0H7uHzSDwaJhD"
-    },
-    {
-      "added_at": "2026-12-11 16:23:35",
-      "album": {
-        "name": "O que ser\u00e1, ser\u00e1",
-        "url": "https://open.spotify.com/album/3EXqdlxAq7ezdtDKqPrHKn"
-      },
-      "artists": [
+          "name": "Silas Sim\u00f5es",
+          "url": "https://open.spotify.com/artist/0o1MH6PBeBMiZOcbxsNj8r"
+        },
         {
           "name": "Lorena Fadi",
           "url": "https://open.spotify.com/artist/22ar4P0skJmstiB0GPJ3TT"
+        },
+        {
+          "name": "Lu\u00e3 Freitas",
+          "url": "https://open.spotify.com/artist/4UMGppJsc6C4FcmmSle7hY"
         }
       ],
-      "duration_ms": 177253,
-      "name": "O que ser\u00e1, ser\u00e1",
-      "url": "https://open.spotify.com/track/5URn37R9Gijcl3Wdmzyexi"
+      "duration_ms": 243640,
+      "name": "Seja bem-vindo",
+      "url": "https://open.spotify.com/track/39kewwSyOV4M7gecUvqsh1"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Artista Estranha",
-        "url": "https://open.spotify.com/album/2nHRFb6CqXmSjgP2GMPo98"
+        "name": "Eu Vou Te Adorar",
+        "url": "https://open.spotify.com/album/35x3cfqsn6rl7nBQs9qMaf"
       },
       "artists": [
         {
-          "name": "AYME\u00ca",
-          "url": "https://open.spotify.com/artist/2ab8aC5t1MroJyBCYV1FWD"
+          "name": "Bekah Costa",
+          "url": "https://open.spotify.com/artist/43GhsjEls2W0kceLxCK9cb"
         }
       ],
-      "duration_ms": 309767,
-      "name": "Evangelho de Fariseus",
-      "url": "https://open.spotify.com/track/6Nqvhdv1gYfew3ty24Vuit"
+      "duration_ms": 296666,
+      "name": "Eu Vou Te Adorar",
+      "url": "https://open.spotify.com/track/1cPy6j5Ky9FZre6cmclmm5"
     },
     {
-      "added_at": "2026-12-11 16:23:35",
+      "added_at": "2026-12-18 04:07:31",
       "album": {
-        "name": "Jesus \u00e9 Demais (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6YjKvktA01WrFrAwhbjNx2"
+        "name": "Mesmo Sendo Deus (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3QxOHFCDkfctdeOp0S6S56"
       },
       "artists": [
         {
-          "name": "Fam\u00edlia Cavalcanty",
-          "url": "https://open.spotify.com/artist/68ClCwCtcofBZISAuAB5NU"
+          "name": "Anderson Freire",
+          "url": "https://open.spotify.com/artist/1HxtfSGL8pWUwAyVgpbU5B"
+        },
+        {
+          "name": "Eli Soares",
+          "url": "https://open.spotify.com/artist/5zblJYkCzvB51Jh29FB07V"
         }
       ],
-      "duration_ms": 209986,
-      "name": "Jesus \u00e9 Demais (Ao Vivo)",
-      "url": "https://open.spotify.com/track/7vbNocLRdHoWa8jIxuIrBW"
+      "duration_ms": 303240,
+      "name": "Mesmo Sendo Deus (Ao Vivo)",
+      "url": "https://open.spotify.com/track/2oM1o88i9GSxnc3CYt6B0R"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Gra\u00e7as Jesus Thank You Jesus | Studio Version",
+        "url": "https://open.spotify.com/album/5CHGYDc20ZX4CR8U67X5zP"
+      },
+      "artists": [
+        {
+          "name": "Geisson Augusto",
+          "url": "https://open.spotify.com/artist/4UBl1COiNkZVcA0blaQKle"
+        }
+      ],
+      "duration_ms": 257812,
+      "name": "Gra\u00e7as Jesus Thank You Jesus | Studio Version",
+      "url": "https://open.spotify.com/track/3LMGrizY0xfqnm6hL3GB21"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Onde a Noite",
+        "url": "https://open.spotify.com/album/3LZulccN1YFICTsVqOs5jw"
+      },
+      "artists": [
+        {
+          "name": "Mc Matheusin",
+          "url": "https://open.spotify.com/artist/3bFiY5qm0l9H1agphNeH5x"
+        },
+        {
+          "name": "TrueLife",
+          "url": "https://open.spotify.com/artist/2KlXtDGUSBJQFsaIpwCeZh"
+        }
+      ],
+      "duration_ms": 125333,
+      "name": "Onde a Noite",
+      "url": "https://open.spotify.com/track/3gLyTd0zR6QuAidzSdErfE"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Encontrei Jesus",
+        "url": "https://open.spotify.com/album/4qOG12hAD3ONfniKBCoL6Y"
+      },
+      "artists": [
+        {
+          "name": "Banda Ophir",
+          "url": "https://open.spotify.com/artist/1hD38w92c0Ky295ynwbhxm"
+        }
+      ],
+      "duration_ms": 332800,
+      "name": "Encontrei Jesus",
+      "url": "https://open.spotify.com/track/5EnlCcjS2zl76YYaZUK4Ux"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Deixa",
+        "url": "https://open.spotify.com/album/2DIbheQkfRHeZuhzdtrTRR"
+      },
+      "artists": [
+        {
+          "name": "P4ULINHO",
+          "url": "https://open.spotify.com/artist/4LcB0R1pyJnJxG3SPTTnWs"
+        },
+        {
+          "name": "HeavyBeatts",
+          "url": "https://open.spotify.com/artist/6VbLRKjgxbenFw2bb4eyTO"
+        }
+      ],
+      "duration_ms": 217959,
+      "name": "Deixa",
+      "url": "https://open.spotify.com/track/15NOxsr9dZ3ifQaLkzhqrw"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Smqvol.1",
+        "url": "https://open.spotify.com/album/09tkcGJDW0JuAjwGP7YdTp"
+      },
+      "artists": [
+        {
+          "name": "Sameque",
+          "url": "https://open.spotify.com/artist/3sAt6j7UPuLAs5LybTABX3"
+        }
+      ],
+      "duration_ms": 363085,
+      "name": "Enfim",
+      "url": "https://open.spotify.com/track/59C7gXE6NIURyUYCWpiJyt"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Decis\u00e3o de Deus",
+        "url": "https://open.spotify.com/album/1j8xeEkIGyKNSBikr882L0"
+      },
+      "artists": [
+        {
+          "name": "Carlos Meneleu",
+          "url": "https://open.spotify.com/artist/499nmhpdOTyU84OS796A7a"
+        },
+        {
+          "name": "Bless Music",
+          "url": "https://open.spotify.com/artist/63FyMy7DzK976h1Hii5ETk"
+        }
+      ],
+      "duration_ms": 235769,
+      "name": "Decis\u00e3o de Deus",
+      "url": "https://open.spotify.com/track/2yNa00mwjWRyKpVJBAaj5f"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Gra\u00e7a (Ensaio Aberto)",
+        "url": "https://open.spotify.com/album/5vHNCUa0Nud8C0Dqcn9ll1"
+      },
+      "artists": [
+        {
+          "name": "Diego Perensin",
+          "url": "https://open.spotify.com/artist/0VStsoqltLrBxyeENqpD6d"
+        },
+        {
+          "name": "Lucas Augusto",
+          "url": "https://open.spotify.com/artist/7LSUgNEsBUVmqHBXeQQ2VR"
+        }
+      ],
+      "duration_ms": 262000,
+      "name": "Gra\u00e7a - Ensaio Aberto",
+      "url": "https://open.spotify.com/track/77jciq58sPGGIppKhwdr8t"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Tu Permaneceste",
+        "url": "https://open.spotify.com/album/0q2ZLru4vokvRqWq5wkp4G"
+      },
+      "artists": [
+        {
+          "name": "Altar - O Encontro",
+          "url": "https://open.spotify.com/artist/7kYK8MSpUQsCJNbDybCvHj"
+        },
+        {
+          "name": "DW\u00cbLL MUSIC Co",
+          "url": "https://open.spotify.com/artist/5fptouDExYfsIQ4SRQJn06"
+        },
+        {
+          "name": "Hope Music",
+          "url": "https://open.spotify.com/artist/3P2GQUiCksLiNMZv0xozwu"
+        },
+        {
+          "name": "Fran Caroline",
+          "url": "https://open.spotify.com/artist/0cHlbiyFCFO3MYxmj4YsgN"
+        },
+        {
+          "name": "Cris Costa",
+          "url": "https://open.spotify.com/artist/2Y06QM8iO7gaz7uLu4jGo7"
+        },
+        {
+          "name": "Paulo Nehring",
+          "url": "https://open.spotify.com/artist/7oqrMQgUbQ37z40MbhEmsD"
+        },
+        {
+          "name": "Rafaella Vasconcelos",
+          "url": "https://open.spotify.com/artist/5E8qxzpV9H2nfFN1csL2in"
+        }
+      ],
+      "duration_ms": 300000,
+      "name": "Tu Permaneceste",
+      "url": "https://open.spotify.com/track/6k7x9fXIkRHl9uGCcMOWQF"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Cr\u00f4nicas do Fim, Vol. 1",
+        "url": "https://open.spotify.com/album/3XUUo42EgL1EDfdyxZsYce"
+      },
+      "artists": [
+        {
+          "name": "Cidade Quadrada",
+          "url": "https://open.spotify.com/artist/6ky55rdLoEP9RBymWtkFVl"
+        },
+        {
+          "name": "Neyriellen Ferreira",
+          "url": "https://open.spotify.com/artist/0FhGKwqvB6mvHxJB2n3fYl"
+        },
+        {
+          "name": "\uff36\uff49\uff4e\uff4e\uff59 \uff22\uff4c\uff41\uff43\uff4b",
+          "url": "https://open.spotify.com/artist/2yeAZp6VuZZ45i05J9dBJ9"
+        },
+        {
+          "name": "CORTI MC",
+          "url": "https://open.spotify.com/artist/0fKXJ8vXqQaPQa4johqZg9"
+        }
+      ],
+      "duration_ms": 288928,
+      "name": "SINAIS CLIM\u00c1TICOS",
+      "url": "https://open.spotify.com/track/2osWQbmgM7GlJyGRGcfiC0"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Emanuelles Ao Vivo",
+        "url": "https://open.spotify.com/album/2MwiiyqhsCe0tua7hswknE"
+      },
+      "artists": [
+        {
+          "name": "Emanuelles",
+          "url": "https://open.spotify.com/artist/4vA2shoyNOoU8Lf6ssq4Ap"
+        }
+      ],
+      "duration_ms": 208442,
+      "name": "Lamento De Israel - Ao Vivo",
+      "url": "https://open.spotify.com/track/3ZPVZqdhmM83XXVb7eQVyJ"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "O Sangue (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2GTVrLzZxFC99wQNGy6Yi1"
+      },
+      "artists": [
+        {
+          "name": "Guilherme Baptista",
+          "url": "https://open.spotify.com/artist/5x4Y87AzN2ejeUh0Z76T49"
+        },
+        {
+          "name": "Mov Worship",
+          "url": "https://open.spotify.com/artist/2ujWEHwhOkN74fyV97E6nh"
+        }
+      ],
+      "duration_ms": 308108,
+      "name": "O Sangue - Ao Vivo",
+      "url": "https://open.spotify.com/track/0jtUruCbH0sHQeBhD7FimW"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Controle",
+        "url": "https://open.spotify.com/album/3C7yafTi1K1WTrB1a7e2ep"
+      },
+      "artists": [
+        {
+          "name": "Gui Hazel",
+          "url": "https://open.spotify.com/artist/5aoZ1HQ8sRZeMPnTr1IHJP"
+        },
+        {
+          "name": "TRDD Records",
+          "url": "https://open.spotify.com/artist/4QLjATAO4xBWYJBSYxzwc9"
+        }
+      ],
+      "duration_ms": 145000,
+      "name": "Controle",
+      "url": "https://open.spotify.com/track/7ARFyMraY9voq2hBmB1jbo"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "No Esconderijo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2Xv3Jbw0Mjb68LVG2L5GGE"
+      },
+      "artists": [
+        {
+          "name": "Samuel Eleoterio",
+          "url": "https://open.spotify.com/artist/1S4E2bNyTqNi1Pi303fcLv"
+        }
+      ],
+      "duration_ms": 167044,
+      "name": "No Esconderijo - Ao Vivo",
+      "url": "https://open.spotify.com/track/7vivPy1CGJxZenJigq7oFC"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Me Ama (Live)",
+        "url": "https://open.spotify.com/album/1d9PXIFqkHbfCjh6JgdXxm"
+      },
+      "artists": [
+        {
+          "name": "Edu Bezerra",
+          "url": "https://open.spotify.com/artist/3tkNJdX9mtqYLie8bmysZw"
+        }
+      ],
+      "duration_ms": 475146,
+      "name": "Me Ama - Live",
+      "url": "https://open.spotify.com/track/7wXaUqb74SIS4x94FzCr41"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Borboleta",
+        "url": "https://open.spotify.com/album/1vDkdXEjjo2GAAR74CDLwM"
+      },
+      "artists": [
+        {
+          "name": "Dadai",
+          "url": "https://open.spotify.com/artist/3n8n1KDgP2xO1eBFnrdAhL"
+        }
+      ],
+      "duration_ms": 242000,
+      "name": "Borboleta",
+      "url": "https://open.spotify.com/track/6zMuWYyiSciNzTmP8hC9qx"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "Maranata",
+        "url": "https://open.spotify.com/album/48rlbeceVOcoolNaIGfpk9"
+      },
+      "artists": [
+        {
+          "name": "Guga Lima",
+          "url": "https://open.spotify.com/artist/1ka6wX3NsVwVGw1AaHSus5"
+        }
+      ],
+      "duration_ms": 324576,
+      "name": "Maranata",
+      "url": "https://open.spotify.com/track/0Ri0t6Wd82xlTeT4zR99ZM"
+    },
+    {
+      "added_at": "2026-12-18 04:07:31",
+      "album": {
+        "name": "S\u00f3 Espero em Deus",
+        "url": "https://open.spotify.com/album/18OaSfpX7JSLwgZFmoj3xA"
+      },
+      "artists": [
+        {
+          "name": "Denis Sant Ana",
+          "url": "https://open.spotify.com/artist/6fxcVpsJBruOpRAsNv7DAq"
+        }
+      ],
+      "duration_ms": 239350,
+      "name": "S\u00f3 Espero em Deus",
+      "url": "https://open.spotify.com/track/3lzJOJgvGycZl2nYCPvU3R"
     }
   ],
   "unique_name": "Novidades Religiosas",

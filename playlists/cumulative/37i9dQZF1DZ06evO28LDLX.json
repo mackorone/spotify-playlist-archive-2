@@ -137,6 +137,28 @@
     },
     {
       "album": {
+        "name": "A Winter Evening: Music by Bach and More",
+        "url": "https://open.spotify.com/album/6ymMZx7loeqzSd1Z9ug7FM"
+      },
+      "artists": [
+        {
+          "name": "Johannes Brahms",
+          "url": "https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq"
+        },
+        {
+          "name": "Stephen Hough",
+          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255613,
+      "name": "4 Klavierst\u00fccke, Op. 119: No. 2, Intermezzo in E Minor",
+      "url": "https://open.spotify.com/track/05SAEIbQ4h96lZca1BQ3ID"
+    },
+    {
+      "album": {
         "name": "\"An Era of Classical\": Piano and Orchestral Works",
         "url": "https://open.spotify.com/album/5CEHCB6KsbNnQbkDRrCV4D"
       },
@@ -174,7 +196,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 255613,
       "name": "4 Klavierst\u00fccke, Op. 119: No. 2, Intermezzo in E Minor",
       "url": "https://open.spotify.com/track/4uqVEDqmiTB9Uxy5O1vrjB"

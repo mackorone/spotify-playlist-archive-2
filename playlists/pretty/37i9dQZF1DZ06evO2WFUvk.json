@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAACKMOcVO5AQW5Q0mbJlBB2Q",
+  "snapshot_id": "ayHUgAAAAADwt4HAdBrdDTd5aObkXEgw",
   "tracks": [
     {
       "added_at": null,
@@ -164,9 +164,9 @@
           "url": "https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM"
         }
       ],
-      "duration_ms": 206960,
-      "name": "Las Aventuras en el Defe",
-      "url": "https://open.spotify.com/track/5xI8SnxPGQA4kSt1InLWud"
+      "duration_ms": 137573,
+      "name": "Diva Francesa",
+      "url": "https://open.spotify.com/track/7p2EqlcvushiV5rykUlIDZ"
     },
     {
       "added_at": null,
@@ -228,9 +228,9 @@
           "url": "https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM"
         }
       ],
-      "duration_ms": 208826,
-      "name": "Dicen Que La Muerte",
-      "url": "https://open.spotify.com/track/4XwZFbFwHEZlFMwXSzSpPv"
+      "duration_ms": 206960,
+      "name": "Las Aventuras en el Defe",
+      "url": "https://open.spotify.com/track/5xI8SnxPGQA4kSt1InLWud"
     },
     {
       "added_at": null,
@@ -260,9 +260,9 @@
           "url": "https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM"
         }
       ],
-      "duration_ms": 199653,
-      "name": "Amor De Telefono Esquinero",
-      "url": "https://open.spotify.com/track/1DKz8s5Ro0wVgt9f7zXsEi"
+      "duration_ms": 154893,
+      "name": "\u00bfPor Que?",
+      "url": "https://open.spotify.com/track/6tOoL5m17SSwwpilAsyfmD"
     },
     {
       "added_at": null,
@@ -292,9 +292,9 @@
           "url": "https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM"
         }
       ],
-      "duration_ms": 137573,
-      "name": "Diva Francesa",
-      "url": "https://open.spotify.com/track/7p2EqlcvushiV5rykUlIDZ"
+      "duration_ms": 208826,
+      "name": "Dicen Que La Muerte",
+      "url": "https://open.spotify.com/track/4XwZFbFwHEZlFMwXSzSpPv"
     },
     {
       "added_at": null,
@@ -324,9 +324,9 @@
           "url": "https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM"
         }
       ],
-      "duration_ms": 154893,
-      "name": "\u00bfPor Que?",
-      "url": "https://open.spotify.com/track/6tOoL5m17SSwwpilAsyfmD"
+      "duration_ms": 199653,
+      "name": "Amor De Telefono Esquinero",
+      "url": "https://open.spotify.com/track/1DKz8s5Ro0wVgt9f7zXsEi"
     },
     {
       "added_at": null,
@@ -439,22 +439,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Air",
-        "url": "https://open.spotify.com/album/4HX0yITp4L8jXLAdUdwB1V"
-      },
-      "artists": [
-        {
-          "name": "Rodrigo Gonzalez",
-          "url": "https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM"
-        }
-      ],
-      "duration_ms": 196997,
-      "name": "Air",
-      "url": "https://open.spotify.com/track/2fqIS65fjA6FKfd7Ffv7Gp"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Put Your Hands In The Air",
         "url": "https://open.spotify.com/album/6HEquqLVLvBvRqCKy9YAmV"
       },
@@ -471,8 +455,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Till The Morning Comes",
-        "url": "https://open.spotify.com/album/0xd0xjiGdOcNtKs9cklvsJ"
+        "name": "Air",
+        "url": "https://open.spotify.com/album/4HX0yITp4L8jXLAdUdwB1V"
       },
       "artists": [
         {
@@ -480,9 +464,9 @@
           "url": "https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM"
         }
       ],
-      "duration_ms": 193357,
-      "name": "Till The Morning Comes",
-      "url": "https://open.spotify.com/track/1BSipA4lrQIgMoHxKHngH3"
+      "duration_ms": 196997,
+      "name": "Air",
+      "url": "https://open.spotify.com/track/2fqIS65fjA6FKfd7Ffv7Gp"
     }
   ],
   "unique_name": "This Is Rodrigo Gonzalez",

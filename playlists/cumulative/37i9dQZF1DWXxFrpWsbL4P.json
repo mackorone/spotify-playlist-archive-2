@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2026-05-30",
-  "description": "Dans pisti haz\u0131r! Kapak: Carlita",
+  "description": "Dans pisti haz\u0131r! Kapak: Mabel Matiz",
   "name": "DANS 2026",
   "tracks": [
     {
@@ -1999,6 +1999,24 @@
     },
     {
       "album": {
+        "name": "Nightdrive",
+        "url": "https://open.spotify.com/album/48ZTql26G7g7JJBZbJbhqq"
+      },
+      "artists": [
+        {
+          "name": "Drumstone",
+          "url": "https://open.spotify.com/artist/7tCFigbe2WuE8DzGoNrMvj"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 276480,
+      "name": "Nightdrive",
+      "url": "https://open.spotify.com/track/2cRrUGJxv6x6HU4wEfNpMN"
+    },
+    {
+      "album": {
         "name": "No Division",
         "url": "https://open.spotify.com/album/6pSk6j1v5FrWh74Rygv367"
       },
@@ -2523,6 +2541,24 @@
     },
     {
       "album": {
+        "name": "Open Windows",
+        "url": "https://open.spotify.com/album/0KFufk2olo2rwQphFcVuNF"
+      },
+      "artists": [
+        {
+          "name": "L\u00e9van",
+          "url": "https://open.spotify.com/artist/0vhr2DyO5UnrIcfb0B9Fzs"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163372,
+      "name": "Still Air",
+      "url": "https://open.spotify.com/track/3IHf9q7AQ73AIjiooU7UXF"
+    },
+    {
+      "album": {
         "name": "Take Me Home",
         "url": "https://open.spotify.com/album/6j5TdGWStZteNFkRUSia5n"
       },
@@ -2622,6 +2658,24 @@
       "duration_ms": 194624,
       "name": "Sweat Drip",
       "url": "https://open.spotify.com/track/7spOWFsvDJITKHB0AuCd7Z"
+    },
+    {
+      "album": {
+        "name": "Take It Slow",
+        "url": "https://open.spotify.com/album/3tZx4eVcWGryGr6Wn756Ob"
+      },
+      "artists": [
+        {
+          "name": "Marc Gonen",
+          "url": "https://open.spotify.com/artist/7xdcLkcWfAhUVQGmQFwoRf"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156694,
+      "name": "Take It Slow",
+      "url": "https://open.spotify.com/track/25XVL765RntgERu2bJuxJl"
     },
     {
       "album": {
@@ -2830,6 +2884,28 @@
       "duration_ms": 181419,
       "name": "Tribal Flex",
       "url": "https://open.spotify.com/track/6IeAVRYmV5fdiqWySLkckg"
+    },
+    {
+      "album": {
+        "name": "Umrumd\u0131\u015f\u0131 Remix Album",
+        "url": "https://open.spotify.com/album/2NWwCGOh4WfABABVgiEOyP"
+      },
+      "artists": [
+        {
+          "name": "Mabel Matiz",
+          "url": "https://open.spotify.com/artist/1dpqJqIuNqideTvmxBsSku"
+        },
+        {
+          "name": "Slim Soledad",
+          "url": "https://open.spotify.com/artist/0PMIt2iZdVVvBzyYRpM7Db"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 296005,
+      "name": "Umrumd\u0131\u015f\u0131 - Slim Soledad Remix",
+      "url": "https://open.spotify.com/track/2IpCogLZBjH3JSHxLZD4pP"
     },
     {
       "album": {

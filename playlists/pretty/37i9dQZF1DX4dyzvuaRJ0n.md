@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4dyzvuaRJ0n.md) - [plain]
 
 > The world's biggest dance & electronic hits\. Cover: KI/KI
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,386,314 likes - 75 songs - 4 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,385,388 likes - 75 songs - 4 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4dyzvuaRJ0n.md) - [plain]
 | 74 | [Talk To You \(ft\. 54 Ultra\)](https://open.spotify.com/track/0kl6Ozan3fuUdCl6TlB15v) | [ANOTR](https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf), [54 Ultra](https://open.spotify.com/artist/6X5L6rmyvrWWu60Gx6exiZ) | [Talk To You \(ft\. 54 Ultra\)](https://open.spotify.com/album/374Z5kI6lNCztQV7HItzUJ) | 3:11 |
 | 75 | [Reason Why](https://open.spotify.com/track/2gdRuTUTwNMSuuBpam6XS3) | [Sapian](https://open.spotify.com/artist/4hWjDdwaSTU6SgOk5ZP3GT) | [Reason Why](https://open.spotify.com/album/4pYuKuFoNdNFOpMayYE8Yg) | 2:53 |
 
-Snapshot ID: `AAAAAN3homBudC3aO296QVxBh18Sn27X`
+Snapshot ID: `AAAAAI5P9f8dYo7o1SRmC7JWR3upmZhD`

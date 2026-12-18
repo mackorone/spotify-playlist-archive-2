@@ -4,7 +4,7 @@
 
 > 日本の現代ジャズシーンで活躍するアーティストをピックアップ。 cover: 小曽根真
 
-593 songs - 2 day 0 hr 15 min
+594 songs - 2 day 0 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -141,6 +141,7 @@
 | [Dynamics \(Piano Play\-Along\)](https://open.spotify.com/track/081owSLclSGfb3ehGeqGiJ) | [H ZETTRIO](https://open.spotify.com/artist/5Ga4ie7tlXW9Fc6ObLbSCY) | [Dynamics](https://open.spotify.com/album/5Rrca8XULMLFX69dhgL0eX) | 2:48 | 2024-06-11 | 2024-11-11 |
 | [Eclypso](https://open.spotify.com/track/7IB1N0jwIj4CPOflC6kgfc) | [Ryo Fukui](https://open.spotify.com/artist/4V7Ate3UISn8cy06xnAprh) | [Ryo Fukui Trio at the Slowboat 2004](https://open.spotify.com/album/3Y93b7juDmc0Amg3UKOwXw) | 12:55 | 2025-09-24 | 2026-10-07 |
 | [eden](https://open.spotify.com/track/2INM5qrVFHkFpfGWQ5FxLB) | [ひかりとだいち love SOIL&"PIMP"SESSIONS](https://open.spotify.com/artist/5kEUSsToZBCBfFr68aT7f9), [Hikari Mitsushima](https://open.spotify.com/artist/4ZX8Wr8KHHrW7radu6IwYG), [Daichi Miura](https://open.spotify.com/artist/4UTEZqrPqLDOhBfraPNciJ), [SOIL & “PIMP” SESSIONS](https://open.spotify.com/artist/5COMNbVWoe1Kb5UTFAaUwF) | [eden](https://open.spotify.com/album/317j5AzcY1fL9NgKAMZIcD) | 3:57 | 2023-02-28 | 2026-10-07 |
+| [Eiderdown](https://open.spotify.com/track/4PE4bBUTYLDizatOzAO3qa) | [Gary Burton](https://open.spotify.com/artist/4iovNkf44dsELmo3E7XSKX), [Makoto Ozone](https://open.spotify.com/artist/7Gv9weyLTeDrDjABqHnged) | [Eiderdown](https://open.spotify.com/album/1D0knm5K5h4eEAYO9Obrq6) | 6:34 | 2026-12-15 |  |
 | [Elephant Ride](https://open.spotify.com/track/5PTNddC1kWbHxNTXLR0cH7) | [melodies](https://open.spotify.com/artist/43wNMkQDh4h3lSKc0YP7S4), [市野元彦](https://open.spotify.com/artist/48TBc7P43abz7TzVyPULhr), [津上研太](https://open.spotify.com/artist/6WhvBq2pCwvpCQqbtGfaxu), [Minyen Hsieh](https://open.spotify.com/artist/6AcI6agoeBhaaVo0GbjSFp), [外山明](https://open.spotify.com/artist/5VylIfkuBTg7EYq98afofV) | [Elephant Ride](https://open.spotify.com/album/2g1S2HLTWJneH3bwd9LJcS) | 8:07 | 2025-01-07 | 2025-01-15 |
 | [embers](https://open.spotify.com/track/0lMsQ242U1HEo7OXnm2afH) | [佐瀬悠輔](https://open.spotify.com/artist/2rHvOrwt4sRZeoAgAbCs9A) | [Camping Music](https://open.spotify.com/album/5UUH3V1AePhGd2v7HMIRKr) | 2:16 | 2026-09-15 |  |
 | [Emotional](https://open.spotify.com/track/4JM7jsWkatRB6gldrDwdfi) | [Yucco Miller](https://open.spotify.com/artist/6DeqOC0YR2W0egna2AhnSO), [H ZETTRIO](https://open.spotify.com/artist/5Ga4ie7tlXW9Fc6ObLbSCY) | [LINK](https://open.spotify.com/album/52rc3MKvBNZ4QeK2fkWCFA) | 3:02 | 2024-12-10 | 2025-01-18 |

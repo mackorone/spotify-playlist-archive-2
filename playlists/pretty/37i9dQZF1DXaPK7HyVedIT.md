@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPK7HyVedIT.md) - [plain]
 
 > Eletrônico do momento para curtir onde estiver\. Foto: Vintage Culture, Nariman
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,159,261 likes - 85 songs - 4 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,159,127 likes - 85 songs - 4 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPK7HyVedIT.md) - [plain]
 | 84 | [Tinder](https://open.spotify.com/track/2aboHAiMyMJmzQqDa3f7bS) | [Cat Dealers](https://open.spotify.com/artist/3q2dSq7VZnj8TmoJUyRm40), [CERES](https://open.spotify.com/artist/32kPQzj1rk4nnGIIJpIUic) | [Tinder](https://open.spotify.com/album/3GBGbYbim3Ry4wd0Q4d5Ru) | 2:24 |
 | 85 | [LA CAPITAL](https://open.spotify.com/track/6x2xB49Oa6mjZMtdHZNhVv) | [Kastelo](https://open.spotify.com/artist/2KmU3cHtzAMUFFEQPHF8ON), [Mojjo](https://open.spotify.com/artist/6AVyGjQ7gNzSkGlBldHS1j), [Soucream](https://open.spotify.com/artist/52aOUaCckb2h6cjxsIr6LT), [Mc Talibã](https://open.spotify.com/artist/2DMQ1LeygTDGeyErwBwaeG) | [LA CAPITAL](https://open.spotify.com/album/7iWOWjHf1tuSl0iMauB8PA) | 3:01 |
 
-Snapshot ID: `AAAAAJDho/WaAdPIuQ4fqup82oT93GZI`
+Snapshot ID: `AAAAAJNSonhVBelR+ZskfPT1Z65WY/wK`

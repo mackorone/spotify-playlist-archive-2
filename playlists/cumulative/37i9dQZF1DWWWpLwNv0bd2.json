@@ -1045,6 +1045,32 @@
     },
     {
       "album": {
+        "name": "Aval Peroli (From \"Moonwalk\")",
+        "url": "https://open.spotify.com/album/7sqRl8WORANutcQaRrJm0d"
+      },
+      "artists": [
+        {
+          "name": "Adithya RK",
+          "url": "https://open.spotify.com/artist/2AQwMDyDvgpZcHLITOpgpm"
+        },
+        {
+          "name": "A.R. Rahman",
+          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
+        },
+        {
+          "name": "Mashook Rahman",
+          "url": "https://open.spotify.com/artist/72GcNDIG98BhoVp2p01UWS"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161874,
+      "name": "Aval Peroli (From \"Moonwalk\")",
+      "url": "https://open.spotify.com/track/5sugrdxrCyQ4gk0HD683Wt"
+    },
+    {
+      "album": {
         "name": "Ayyayo Ammaadi (From \"Sigma\") (Tamil)",
         "url": "https://open.spotify.com/album/2ab2RcwUfgFcQB2bBxezII"
       },

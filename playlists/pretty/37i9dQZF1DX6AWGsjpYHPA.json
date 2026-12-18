@@ -1,12 +1,12 @@
 {
   "description": "Hand-curated cuts from the vault, no record player required. ",
-  "num_followers": 196664,
+  "num_followers": 196671,
   "original_name": "Turntable",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFWKeroI02II/RtZMVC8n17RW5V6",
+  "snapshot_id": "AAAAAD9z/9nqsDg3b5OlIbxwvi5xrSYt",
   "tracks": [
     {
       "added_at": "2026-04-03 04:00:50",
@@ -311,22 +311,6 @@
     {
       "added_at": "2026-04-03 04:00:50",
       "album": {
-        "name": "New Energy",
-        "url": "https://open.spotify.com/album/74r6JJ97ipO0CREXP9PMqZ"
-      },
-      "artists": [
-        {
-          "name": "Four Tet",
-          "url": "https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh"
-        }
-      ],
-      "duration_ms": 311893,
-      "name": "Lush",
-      "url": "https://open.spotify.com/track/4KjNEsQ4jkqXwCmsn71a9p"
-    },
-    {
-      "added_at": "2026-04-03 04:00:50",
-      "album": {
         "name": "Chapter 1",
         "url": "https://open.spotify.com/album/5vhfMWKuCtnJJ3DW5FESGe"
       },
@@ -339,6 +323,22 @@
       "duration_ms": 246036,
       "name": "Good Things Will Come After the Pressure",
       "url": "https://open.spotify.com/track/1Q3UUPU4Pl4zVsmIDsQxDU"
+    },
+    {
+      "added_at": "2026-04-03 04:00:50",
+      "album": {
+        "name": "New Energy",
+        "url": "https://open.spotify.com/album/74r6JJ97ipO0CREXP9PMqZ"
+      },
+      "artists": [
+        {
+          "name": "Four Tet",
+          "url": "https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh"
+        }
+      ],
+      "duration_ms": 311893,
+      "name": "Lush",
+      "url": "https://open.spotify.com/track/4KjNEsQ4jkqXwCmsn71a9p"
     },
     {
       "added_at": "2026-04-03 04:00:50",
@@ -879,22 +879,6 @@
     {
       "added_at": "2026-04-03 04:00:50",
       "album": {
-        "name": "Try Repeat",
-        "url": "https://open.spotify.com/album/1iY0JUvqD7aDzc6x0VXEqc"
-      },
-      "artists": [
-        {
-          "name": "Lawrence Hart",
-          "url": "https://open.spotify.com/artist/2pQj31A8LgfwBTGmhHdRXa"
-        }
-      ],
-      "duration_ms": 237586,
-      "name": "Try Repeat",
-      "url": "https://open.spotify.com/track/50USlRjAUqxBrS3XyysixE"
-    },
-    {
-      "added_at": "2026-04-03 04:00:50",
-      "album": {
         "name": "Every Day the Sun Comes Up",
         "url": "https://open.spotify.com/album/3PAkSU2BpOnzNIxeVPARzt"
       },
@@ -907,6 +891,22 @@
       "duration_ms": 316194,
       "name": "Every Day the Sun Comes Up",
       "url": "https://open.spotify.com/track/6IgxlOpJ1o16NqJtNQwAUo"
+    },
+    {
+      "added_at": "2026-04-03 04:00:50",
+      "album": {
+        "name": "Try Repeat",
+        "url": "https://open.spotify.com/album/1iY0JUvqD7aDzc6x0VXEqc"
+      },
+      "artists": [
+        {
+          "name": "Lawrence Hart",
+          "url": "https://open.spotify.com/artist/2pQj31A8LgfwBTGmhHdRXa"
+        }
+      ],
+      "duration_ms": 237586,
+      "name": "Try Repeat",
+      "url": "https://open.spotify.com/track/50USlRjAUqxBrS3XyysixE"
     },
     {
       "added_at": "2026-04-03 04:00:50",

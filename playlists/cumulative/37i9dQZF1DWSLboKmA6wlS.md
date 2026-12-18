@@ -4,7 +4,7 @@
 
 > เพลงใหม่ที่ดีที่สุดจากศิลปินรุ่นใหม่ คัดสรรโดยบรรณาธิการ Spotify\. ศิลปิน: LnE\. Artwork: Isu Kim
 
-2,733 songs - 7 day 3 hr 30 min
+2,735 songs - 7 day 3 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -484,6 +484,7 @@
 | [STAY \- Berlin Roleplay](https://open.spotify.com/track/5lrpAAQmeOn8AALL2DJ8qC) | [Kanom](https://open.spotify.com/artist/4MjHLMXBgahwR2ZkK0kLgk) | [STAY \- Berlin Roleplay](https://open.spotify.com/album/1EampLuDBXv6JroHWtI22g) | 2:34 | 2023-05-19 | 2023-07-01 |
 | [Stay True](https://open.spotify.com/track/3igKvI5WDc797bZs4z3OKC) | [APICHIT](https://open.spotify.com/artist/2yzQcjbAn4776U6upR5jxU), [Jeng Phuchit](https://open.spotify.com/artist/2saV0130LBJE6YoQ1YrDbi) | [HIDDEN GEMS](https://open.spotify.com/album/2DxeldrP1ATFp1DEpuTVQK) | 3:17 | 2025-07-31 | 2025-09-27 |
 | [Still sea you](https://open.spotify.com/track/27uf8YFsBy1pWNd6ZhaXED) | [FRANK.KY](https://open.spotify.com/artist/0sA2rsxgdSRiIemXWaP7SU) | [Still sea you](https://open.spotify.com/album/5WlbEg9pmORVXS7lAByZrN) | 3:36 | 2025-10-10 | 2025-10-18 |
+| [Story Of The N \(Back to me\)](https://open.spotify.com/track/2id6olxmKQa0skhC0bCAGx) | [Jophielia](https://open.spotify.com/artist/40qwbF8NYuvpVaNJ1VxW9Y) | [Story Of The N \(Back to me\)](https://open.spotify.com/album/4uONXwWTh6KQf0ibU3brpF) | 3:21 | 2026-12-16 |  |
 | [Stuck in Time](https://open.spotify.com/track/3JQr283KNSYui2HPtkwJYO) | [THREETIME](https://open.spotify.com/artist/7v2soIsagtyu1JGioFHVcV) | [Stuck in Time](https://open.spotify.com/album/0nUJ88CDBrdmhBxBWWvIrp) | 4:23 | 2026-03-05 | 2026-05-07 |
 | [Stunning \(เพื่อนของเพื่อน\)](https://open.spotify.com/track/0rxlH3aH1KI0zS6lP0H48P) | [Chanom](https://open.spotify.com/artist/1PRysXimdri49HvpxhcRXV) | [Stunning \(เพื่อนของเพื่อน\)](https://open.spotify.com/album/5DSroMQYvTCWh3KR69yVg1) | 4:32 | 2025-08-07 | 2025-08-15 |
 | [SUCCUBUS](https://open.spotify.com/track/2sa9entL9ekSSpvb4JeqfE) | [GALCHANIE](https://open.spotify.com/artist/3ymVAMnF6CJaSM8IwAcfoa), [Saran](https://open.spotify.com/artist/3moR9d0X97NAtZRhHWOta5) | [SUCCUBUS](https://open.spotify.com/album/6PR4DC9d5rhezYs3FAimbk) | 4:16 | 2023-09-08 | 2023-10-07 |
@@ -1247,6 +1248,7 @@
 | [ที่ชอบที่ชอบ](https://open.spotify.com/track/64O5nC2bSgz0EwfYbgvoa1) | [Tippsy](https://open.spotify.com/artist/49oJblk17bkNV5DeZhd3OG) | [ที่ชอบที่ชอบ](https://open.spotify.com/album/7Mbt0NlBKWffjTKORqAiV4) | 3:36 | 2023-06-02 | 2023-06-17 |
 | [ที่นั่นที่ไหน](https://open.spotify.com/track/2m5emxYhh2kgPdotvdpkDM) | [YEAN PAPITCHAYA](https://open.spotify.com/artist/5QXHbaKP0rJFNZ217p3c69), [Nack Charlie](https://open.spotify.com/artist/5WoAGrs8zbBhljJHNNUr4I) | [ที่นั่นที่ไหน](https://open.spotify.com/album/3hsuTFsFtpCrFsKepyWknE) | 3:41 | 2022-11-18 | 2022-12-09 |
 | [ที่บ้านเลี้ยงด้วยอะไร \(Hmm?\)](https://open.spotify.com/track/3Jhq8HOFnw3flXQrEGVped) | [PUIMEKSTER](https://open.spotify.com/artist/1J4CZAHBaCdOr4hGth4K9i) | [ที่บ้านเลี้ยงด้วยอะไร \(Hmm?\)](https://open.spotify.com/album/5O4nmaB8PUEfOoPNOccUOE) | 3:12 | 2024-07-05 | 2024-08-03 |
+| [ที่ผ่านมาทำให้รู้ว่า..\. \- Memoria](https://open.spotify.com/track/6PQY2ifNuDyELHYxE9wIhZ) | [BerryMelon](https://open.spotify.com/artist/75W7wFCDC4wbJrG8VTDaXf) | [ที่ผ่านมาทำให้รู้ว่า..\. \(Memoria\)](https://open.spotify.com/album/5F7kLugPyMcZISTDxhVtlD) | 6:00 | 2026-12-16 |  |
 | [ที่ผ่านไปใช่รักหรือเปล่า](https://open.spotify.com/track/5WGUraRZOh6mvh5TmgDULX) | [DoubleDeep](https://open.spotify.com/artist/1JhQrK9sIEfZAnmlcfGfJd) | [ที่ผ่านไปใช่รักหรือเปล่า](https://open.spotify.com/album/2In2X29jylFDTjRv1UE6ho) | 3:40 | 2024-09-06 | 2024-09-21 |
 | [ที่ระบาย \(UR TRASH\)](https://open.spotify.com/track/7ediyrGBBhMRPGQoSdCbSm) | [Roger That](https://open.spotify.com/artist/2bS5RizmvA9A4hutEGOM0R) | [ที่ระบาย \(UR TRASH\)](https://open.spotify.com/album/196wnLcQpptaObjm0C3FOK) | 3:53 | 2023-06-16 | 2023-08-12 |
 | [ที่รักแค่เธอ \(Purely You\)](https://open.spotify.com/track/6cjO9eVARVfJvHq9OkWvTy) | [TERM PONGSAKORN](https://open.spotify.com/artist/0vBYQ3VMtmhjD5CtkGodJq) | [ที่รักแค่เธอ \(Purely You\)](https://open.spotify.com/album/6x9EVOlWo0Hycu7KlSALhU) | 3:26 | 2024-11-29 | 2024-12-21 |

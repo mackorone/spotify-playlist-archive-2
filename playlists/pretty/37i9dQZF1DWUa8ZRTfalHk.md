@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUa8ZRTfalHk.md) - [plain]
 
 > Who's now and next in pop\. Cover: Sienna Spiro
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,187,402 likes - 99 songs - 5 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,187,262 likes - 99 songs - 5 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUa8ZRTfalHk.md) - [plain]
 | 98 | [Petty Crimes](https://open.spotify.com/track/2fwZYbWNMaepcGjmHTA3lJ) | [Mollie Elizabeth](https://open.spotify.com/artist/7a5GcLbKGNuyqIfl6mw99Z) | [Petty Crimes](https://open.spotify.com/album/3CtkFKTeTAnmzantOSYZNx) | 3:12 |
 | 99 | [Sad Song](https://open.spotify.com/track/5MrsWtJVzVfMQ5hWCt4BzZ) | [Knox](https://open.spotify.com/artist/61S5H9Lxn1PDUvu1TV0kCX) | [My Midwest Best](https://open.spotify.com/album/7dk59UXUbGolU6WYsNz1N9) | 3:28 |
 
-Snapshot ID: `AAAAAHqMxmobZaz3pitwFik2yvASFZYd`
+Snapshot ID: `AAAAAO/d8PVAVgzxHOII3UFHhjPLosJn`

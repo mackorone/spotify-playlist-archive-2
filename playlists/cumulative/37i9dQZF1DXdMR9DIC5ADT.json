@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-03-19",
-  "description": "\u6765\u65e5\u5e0c\u671b\uff01\u30e9\u30a4\u30d6\u3067\u89b3\u305f\u3044\u6ce8\u76ee\u306e\u6d77\u5916\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u3092\u7279\u96c6\u3002cover: IV OF SPADES",
+  "description": "\u6765\u65e5\u5e0c\u671b\uff01\u30e9\u30a4\u30d6\u3067\u89b3\u305f\u3044\u6ce8\u76ee\u306e\u6d77\u5916\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u3092\u7279\u96c6\u3002cover: Finn Askew",
   "name": "The WISHLIST",
   "tracks": [
     {
@@ -10207,6 +10207,24 @@
     },
     {
       "album": {
+        "name": "Music All Over Her Body (stripped version)",
+        "url": "https://open.spotify.com/album/2VEVnM6Bs9F1u4b4W11GbZ"
+      },
+      "artists": [
+        {
+          "name": "Finn Askew",
+          "url": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153290,
+      "name": "Music All Over Her Body",
+      "url": "https://open.spotify.com/track/6irI17ciUMK2zlP6jBsoYq"
+    },
+    {
+      "album": {
         "name": "My Baby (Got Nothing At All) (Materialists Original Soundtrack)",
         "url": "https://open.spotify.com/album/5ykmfDC5Y89gnzQYE8oPIu"
       },
@@ -12518,7 +12536,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 218835,
       "name": "RTL",
       "url": "https://open.spotify.com/track/0QbdbOvzDoYp1kMaV7hy68"

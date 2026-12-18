@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-[Nuvora](https://open.spotify.com/user/11141650175) - 559 likes - 135 songs - 7 hr 41 min
+[Nuvora](https://open.spotify.com/user/11141650175) - 560 likes - 137 songs - 7 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -143,5 +143,7 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 | 133 | [Too Late](https://open.spotify.com/track/5PIlvuXYooJvQ2d2n6zLX6) | [Kahléa K](https://open.spotify.com/artist/1Y86kvcTKsc7AxN3BM8M5z) | [Too Late](https://open.spotify.com/album/48upehwvqqa3sINX7h8w6I) | 3:38 |
 | 134 | [Kalb](https://open.spotify.com/track/6yGCXTvfvfyZ6vpRgtIvg3) | [ASHR](https://open.spotify.com/artist/4hwlJWgl7nGmOW5BU73JI4) | [Kalb](https://open.spotify.com/album/3cHMqNDY9J1F0vX74anTAl) | 3:43 |
 | 135 | [Grace no dey fail](https://open.spotify.com/track/70CBI7soTEMtd8dRBKe5HF) | [Mr.k](https://open.spotify.com/artist/6lSxJQqDIfQCYrQi1T8AZy) | [No hope without you Jesus](https://open.spotify.com/album/5PL9Dt26CPep8vqEg1cfjw) | 2:44 |
+| 136 | [Rise up and Stand](https://open.spotify.com/track/7ht8UUs0YO5bhRajnf3nSV) | [remigius bwemero](https://open.spotify.com/artist/3L70GuiTHw1W15ulZL2Mb1) | [Rise up and Stand](https://open.spotify.com/album/5WJnQOsna3R7St5Zpo6QB3) | 2:41 |
+| 137 | [Friendship Betrayal](https://open.spotify.com/track/5iXpvyKPyu7WIC9eP3Yqai) | [Rap Sushi](https://open.spotify.com/artist/5vDk7N327pqe96MAH47OQd) | [Friendship Betrayal](https://open.spotify.com/album/2TlocFWeS9EUwJoF1xMerm) | 4:00 |
 
-Snapshot ID: `AAADguDCHu5SqXYUAHgZyRG1BGoBuL5X`
+Snapshot ID: `AAADhV7PX8DJJV8EwGXCXgn8E2TUWAIy`

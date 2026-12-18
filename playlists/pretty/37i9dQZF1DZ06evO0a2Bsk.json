@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 8118,
+  "num_followers": 8121,
   "original_name": "This Is Every Time I Die",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAACUdw27YFj8KTpIOOE4SqGD",
+  "snapshot_id": "ayCDAAAAAABKR6u+9DUfMwrXoxfFqWzG",
   "tracks": [
     {
       "added_at": null,
@@ -367,8 +367,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Low Teens (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/6YIQv7ZD6WRY2NM88FBucx"
+        "name": "The Big Dirty",
+        "url": "https://open.spotify.com/album/6Bl4e9l92OjIZIGYMVR4AN"
       },
       "artists": [
         {
@@ -376,9 +376,9 @@
           "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
         }
       ],
-      "duration_ms": 166626,
-      "name": "C++ (Love Will Get You Killed)",
-      "url": "https://open.spotify.com/track/2OXDvstZF7AI6XZwRfrIIg"
+      "duration_ms": 176746,
+      "name": "Cities And Years",
+      "url": "https://open.spotify.com/track/04rAZqkDPyHoPFhvq5BAKY"
     },
     {
       "added_at": null,
@@ -399,6 +399,54 @@
     {
       "added_at": null,
       "album": {
+        "name": "Low Teens (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/6YIQv7ZD6WRY2NM88FBucx"
+      },
+      "artists": [
+        {
+          "name": "Every Time I Die",
+          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
+        }
+      ],
+      "duration_ms": 166626,
+      "name": "C++ (Love Will Get You Killed)",
+      "url": "https://open.spotify.com/track/2OXDvstZF7AI6XZwRfrIIg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "New Junk Aesthetic (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/4XOjfUQ93qWPOlJr4w0ek4"
+      },
+      "artists": [
+        {
+          "name": "Every Time I Die",
+          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
+        }
+      ],
+      "duration_ms": 165253,
+      "name": "Who Invited The Russian Soldier?",
+      "url": "https://open.spotify.com/track/5bkveIBvVhbMNeqjhVmBJa"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Hot Damn!",
+        "url": "https://open.spotify.com/album/1WA1ngD22PguWqdxIT2YDo"
+      },
+      "artists": [
+        {
+          "name": "Every Time I Die",
+          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
+        }
+      ],
+      "duration_ms": 160240,
+      "name": "Romeo A Go-Go",
+      "url": "https://open.spotify.com/track/3GtRGprAx1HdtQBV8v2guA"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "The Big Dirty",
         "url": "https://open.spotify.com/album/6Bl4e9l92OjIZIGYMVR4AN"
       },
@@ -408,9 +456,25 @@
           "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
         }
       ],
-      "duration_ms": 176746,
-      "name": "Cities And Years",
-      "url": "https://open.spotify.com/track/04rAZqkDPyHoPFhvq5BAKY"
+      "duration_ms": 128333,
+      "name": "Leatherneck",
+      "url": "https://open.spotify.com/track/0Slixd3mfdLlfx5twxD1DZ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "From Parts Unknown (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2WEg8OjycdfnrQFd0tX3yr"
+      },
+      "artists": [
+        {
+          "name": "Every Time I Die",
+          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
+        }
+      ],
+      "duration_ms": 206567,
+      "name": "Moor",
+      "url": "https://open.spotify.com/track/1GhJWxdqTNlU6zrl1o1NXd"
     },
     {
       "added_at": null,
@@ -463,8 +527,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Big Dirty",
-        "url": "https://open.spotify.com/album/6Bl4e9l92OjIZIGYMVR4AN"
+        "name": "Ex Lives (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/46gRYBHX98UQPdUjwNcG3h"
       },
       "artists": [
         {
@@ -472,73 +536,9 @@
           "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
         }
       ],
-      "duration_ms": 128333,
-      "name": "Leatherneck",
-      "url": "https://open.spotify.com/track/0Slixd3mfdLlfx5twxD1DZ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "New Junk Aesthetic (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/4XOjfUQ93qWPOlJr4w0ek4"
-      },
-      "artists": [
-        {
-          "name": "Every Time I Die",
-          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
-        }
-      ],
-      "duration_ms": 165253,
-      "name": "Who Invited The Russian Soldier?",
-      "url": "https://open.spotify.com/track/5bkveIBvVhbMNeqjhVmBJa"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Hot Damn!",
-        "url": "https://open.spotify.com/album/1WA1ngD22PguWqdxIT2YDo"
-      },
-      "artists": [
-        {
-          "name": "Every Time I Die",
-          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
-        }
-      ],
-      "duration_ms": 160240,
-      "name": "Romeo A Go-Go",
-      "url": "https://open.spotify.com/track/3GtRGprAx1HdtQBV8v2guA"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "From Parts Unknown (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2WEg8OjycdfnrQFd0tX3yr"
-      },
-      "artists": [
-        {
-          "name": "Every Time I Die",
-          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
-        }
-      ],
-      "duration_ms": 206567,
-      "name": "Moor",
-      "url": "https://open.spotify.com/track/1GhJWxdqTNlU6zrl1o1NXd"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Gutter Phenomenon",
-        "url": "https://open.spotify.com/album/6bL6rFAbAPxrmvuRZx9tfz"
-      },
-      "artists": [
-        {
-          "name": "Every Time I Die",
-          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
-        }
-      ],
-      "duration_ms": 194253,
-      "name": "Kill The Music",
-      "url": "https://open.spotify.com/track/3V7sCNSTdkMW8C0SF3XEcT"
+      "duration_ms": 226075,
+      "name": "Revival Mode",
+      "url": "https://open.spotify.com/track/33Pr2Mpw6XoQ19zUEZHXfQ"
     },
     {
       "added_at": null,
@@ -575,22 +575,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ex Lives (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/46gRYBHX98UQPdUjwNcG3h"
-      },
-      "artists": [
-        {
-          "name": "Every Time I Die",
-          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
-        }
-      ],
-      "duration_ms": 226075,
-      "name": "Revival Mode",
-      "url": "https://open.spotify.com/track/33Pr2Mpw6XoQ19zUEZHXfQ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Gutter Phenomenon",
         "url": "https://open.spotify.com/album/6bL6rFAbAPxrmvuRZx9tfz"
       },
@@ -600,9 +584,25 @@
           "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
         }
       ],
-      "duration_ms": 182146,
-      "name": "Easy Tiger",
-      "url": "https://open.spotify.com/track/2MObD1EfIVb300KaYHrFyR"
+      "duration_ms": 194253,
+      "name": "Kill The Music",
+      "url": "https://open.spotify.com/track/3V7sCNSTdkMW8C0SF3XEcT"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ex Lives (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/46gRYBHX98UQPdUjwNcG3h"
+      },
+      "artists": [
+        {
+          "name": "Every Time I Die",
+          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
+        }
+      ],
+      "duration_ms": 145896,
+      "name": "Typical Miracle",
+      "url": "https://open.spotify.com/track/0GAtTt7CgIdiRoq1GnsXMt"
     },
     {
       "added_at": null,
@@ -639,22 +639,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ex Lives (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/46gRYBHX98UQPdUjwNcG3h"
-      },
-      "artists": [
-        {
-          "name": "Every Time I Die",
-          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
-        }
-      ],
-      "duration_ms": 145896,
-      "name": "Typical Miracle",
-      "url": "https://open.spotify.com/track/0GAtTt7CgIdiRoq1GnsXMt"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Gutter Phenomenon",
         "url": "https://open.spotify.com/album/6bL6rFAbAPxrmvuRZx9tfz"
       },
@@ -664,9 +648,25 @@
           "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
         }
       ],
-      "duration_ms": 138053,
-      "name": "Bored Stiff",
-      "url": "https://open.spotify.com/track/15Ui1PgTVpDqAu8W9fBvLk"
+      "duration_ms": 182146,
+      "name": "Easy Tiger",
+      "url": "https://open.spotify.com/track/2MObD1EfIVb300KaYHrFyR"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ex Lives (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/46gRYBHX98UQPdUjwNcG3h"
+      },
+      "artists": [
+        {
+          "name": "Every Time I Die",
+          "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
+        }
+      ],
+      "duration_ms": 175532,
+      "name": "I Suck (Blood)",
+      "url": "https://open.spotify.com/track/6PIltGJHvV1bfAwl4JhMk4"
     },
     {
       "added_at": null,
@@ -687,8 +687,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ex Lives (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/46gRYBHX98UQPdUjwNcG3h"
+        "name": "Gutter Phenomenon",
+        "url": "https://open.spotify.com/album/6bL6rFAbAPxrmvuRZx9tfz"
       },
       "artists": [
         {
@@ -696,9 +696,9 @@
           "url": "https://open.spotify.com/artist/0o7WWONtleH6PWLn5GIoCM"
         }
       ],
-      "duration_ms": 175532,
-      "name": "I Suck (Blood)",
-      "url": "https://open.spotify.com/track/6PIltGJHvV1bfAwl4JhMk4"
+      "duration_ms": 138053,
+      "name": "Bored Stiff",
+      "url": "https://open.spotify.com/track/15Ui1PgTVpDqAu8W9fBvLk"
     }
   ],
   "unique_name": "This Is Every Time I Die",

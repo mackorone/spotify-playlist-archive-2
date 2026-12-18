@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0CpdwmkC9SB.md) - [plain]
 
 > The biggest festival of the year is back\. The official playlist for Glastonbury 2027.
 
-[Spotify](https://open.spotify.com/user/spotify) - 248,267 likes - 66 songs - 4 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 248,296 likes - 66 songs - 4 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -43,8 +43,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0CpdwmkC9SB.md) - [plain]
 | 33 | [Islands](https://open.spotify.com/track/0Rqwa6i410IwhTiugt6vXi) | [The xx](https://open.spotify.com/artist/3iOvXCl6edW5Um0fXEBRXy) | [xx](https://open.spotify.com/album/2av2ZSHlvD7rvLSsMvtYCG) | 2:40 |
 | 34 | [If I Let You](https://open.spotify.com/track/2VR0LfCTo1wydVWvhseMSM) | [The Womack Sisters](https://open.spotify.com/artist/6BjLHAiun9TeqC55KB3L6s) | [The Womack Sisters](https://open.spotify.com/album/7DM9ZgCLCWorHqBB1GsjRh) | 3:58 |
 | 35 | [Cirrus](https://open.spotify.com/track/2lJ4d8MCT6ZlDRHKJ1br14) | [Bonobo](https://open.spotify.com/artist/0cmWgDlu9CwTgxPhf403hb) | [The North Borders](https://open.spotify.com/album/7sN6lCgPf1rbZYmA3edMKv) | 5:52 |
-| 36 | [Repeaty](https://open.spotify.com/track/4PgcKyByDFEXm5RQA07WD2) | [Sammy Virji](https://open.spotify.com/artist/1GuqTQbuixFHD6eBkFwVcb) | [Open Late](https://open.spotify.com/album/6SrOv99B12ZeggHewdjp56) | 3:56 |
-| 37 | [Feel the Pain](https://open.spotify.com/track/6xUMt58RCX98m7g0KcMwAS) | [Dinosaur Jr.](https://open.spotify.com/artist/267VY6GX5LyU5c9M85ECZQ) | [Without a Sound](https://open.spotify.com/album/07m9cMgG70Pznj6M02qvGN) | 4:18 |
+| 36 | [Feel the Pain](https://open.spotify.com/track/6xUMt58RCX98m7g0KcMwAS) | [Dinosaur Jr.](https://open.spotify.com/artist/267VY6GX5LyU5c9M85ECZQ) | [Without a Sound](https://open.spotify.com/album/07m9cMgG70Pznj6M02qvGN) | 4:18 |
+| 37 | [Repeaty](https://open.spotify.com/track/4PgcKyByDFEXm5RQA07WD2) | [Sammy Virji](https://open.spotify.com/artist/1GuqTQbuixFHD6eBkFwVcb) | [Open Late](https://open.spotify.com/album/6SrOv99B12ZeggHewdjp56) | 3:56 |
 | 38 | [CRUISING TO SELF SOOTHE](https://open.spotify.com/track/4cErKi16sjFZOfd85t9dnt) | [Ecca Vandal](https://open.spotify.com/artist/0NhKCHTPG7Sz62S3zxV1Cf) | [LOOKING FOR PEOPLE TO UNFOLLOW](https://open.spotify.com/album/6S7mwrc4FXlG4MmuBaDGAA) | 2:30 |
 | 39 | [Disgruntled \(feat\. J Hus & IRAH\)](https://open.spotify.com/track/6mUP0h69cQ7vCPhDfuvQ84) | [Chase & Status](https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq), [J Hus](https://open.spotify.com/artist/2a0uxJgbvvIRI4GX8pYfcr), [IRAH](https://open.spotify.com/artist/17fY0VRyqRgmqI3dHlE1UU) | [Generic Everything](https://open.spotify.com/album/2cu3mSocMVwnSnV9Ge69Do) | 3:12 |
 | 40 | [That's Me](https://open.spotify.com/track/1XIDsouIrqlQyNnBvK7cWY) | [Keo](https://open.spotify.com/artist/30FAFv3oKzNR9amC0XfmUA) | [Put A Smile On For Me](https://open.spotify.com/album/6lsuxUBgd9TFAfzS9lBkCH) | 2:11 |
@@ -75,4 +75,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0CpdwmkC9SB.md) - [plain]
 | 65 | [Rice](https://open.spotify.com/track/79yGgP2ruLB7SavHhjPFI3) | [Young Fathers](https://open.spotify.com/artist/5mZC7ndY6oGMxJentRwsuV) | [Heavy Heavy](https://open.spotify.com/album/6CmlLROLOUJZnZ8QeCCpqD) | 2:39 |
 | 66 | [Scrambled Eggs](https://open.spotify.com/track/3BpU2XEMvN0XicImzJxLD7) | [Moonchild Sanelly](https://open.spotify.com/artist/6aDX1jzNVAI9enlQzW0Pgw) | [Full Moon](https://open.spotify.com/album/2cf1s864nimHstLscbjV8C) | 3:46 |
 
-Snapshot ID: `AAAAAAlEInriCJq/S8vcDa+6ejkd5Szw`
+Snapshot ID: `AAAAAI6+Hg6A5qEQW6nuzYF3QvnQCeiE`

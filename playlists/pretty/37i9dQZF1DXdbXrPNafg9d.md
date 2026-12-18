@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 
 > The BEST new music every Friday, by INDIE EDITORS Cover: Racing Mount Pleasant
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,285,300 likes - 200 songs - 11 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,285,268 likes - 200 songs - 11 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 | 7 | [lilac](https://open.spotify.com/track/2PYVsk7e1l7WT4Ei1B4EB3) | [Oklou](https://open.spotify.com/artist/6fFcUOFcbjeIuEomuUthkw), [Rob](https://open.spotify.com/artist/08MbVpIfR68DibfHcDYaUe) | [In Waves \(Original Soundtrack\)](https://open.spotify.com/album/2GIrthQ8FcBeNKLrXpwayO) | 4:00 |
 | 8 | [Je Ne Blâme Personne](https://open.spotify.com/track/2ddbp6l8vNsmgS4959b3pK) | [Ben Kweller](https://open.spotify.com/artist/7bhMBjjQhgPX0q9S4Ajncn) | [Je Ne Blâme Personne](https://open.spotify.com/album/2aLAgLDQLlZ2qDd6gyk8eH) | 3:16 |
 | 9 | [Blue Light](https://open.spotify.com/track/1ce6nybXxOc4uY8uh60l37) | [Dead Man's Bones](https://open.spotify.com/artist/66uU7VPJQ8eC06LAZyqYYk) | [Blue Light](https://open.spotify.com/album/3UaE6faHCkOnMiOozGjl7P) | 5:11 |
-| 10 | [Sawfish \(Flip\)](https://open.spotify.com/track/3V7w0wuHTcTXJtMvC3Nq9e) | [Oxis](https://open.spotify.com/artist/3b3mTvNu2TQcbJSKrvsOYb), [torr](https://open.spotify.com/artist/6fq8lpmabNBMPao92rMw3m) | [Dance Fish 1 \(Deluxe\)](https://open.spotify.com/album/5PnpzrDrNdfdsv1sZ0z2j5) | 2:23 |
+| 10 | [Sawfish](https://open.spotify.com/track/3V7w0wuHTcTXJtMvC3Nq9e) | [Oxis](https://open.spotify.com/artist/3b3mTvNu2TQcbJSKrvsOYb), [torr](https://open.spotify.com/artist/6fq8lpmabNBMPao92rMw3m) | [Dance Fish 1 \(Deluxe\)](https://open.spotify.com/album/5PnpzrDrNdfdsv1sZ0z2j5) | 2:23 |
 | 11 | [Every Teardrop Cried](https://open.spotify.com/track/37CmL3YRIoYs2e6ln09wC1) | [The Flaming Lips](https://open.spotify.com/artist/16eRpMNXSQ15wuJoeqguaB) | [Every Teardrop Cried](https://open.spotify.com/album/5XmDUegwL4LKc3rM4s9ZZW) | 3:53 |
 | 12 | [Biggest Deal](https://open.spotify.com/track/1hy8zF9TgeKID4cqLP01j2) | [Ruby Plume](https://open.spotify.com/artist/1ng6C9TvJYFLHfyjBjRj84) | [Biggest Deal](https://open.spotify.com/album/0MXCfMkStRpQe74jJ4j1M5) | 3:43 |
 | 13 | [New York baby](https://open.spotify.com/track/4TcagcYHZvgTdXdvpSRU84) | [Eilish Constance](https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj) | [New York baby](https://open.spotify.com/album/7Gl5YcBu20g2ZS0Qkl1RQP) | 2:22 |
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 | 199 | [INNER CHILD](https://open.spotify.com/track/0cINKG9O5F3Tx1hKPcYZlr) | [LAUNDRY DAY](https://open.spotify.com/artist/0SwK6bwzmGkViNoxSbJ5Mk) | [4x4](https://open.spotify.com/album/5D8FVVVotEixYMIxoSl3cH) | 3:21 |
 | 200 | [Gay Witchcraft](https://open.spotify.com/track/5iAUMO1NyTPEorQ3f3vSJX) | [Claud](https://open.spotify.com/artist/5MaQlvNGOaTj39apHsXVq1) | [Me and the Music](https://open.spotify.com/album/4z815sIdN6BdCRbF5kWTKW) | 3:41 |
 
-Snapshot ID: `AAAAAI1/WEAR02XNZDQR634fD6T8H340`
+Snapshot ID: `AAAAAG1CoD1nWBHUTue0Y55At61Tz6yL`

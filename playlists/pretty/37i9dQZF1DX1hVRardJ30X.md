@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 
 > New music by Yorghaki & LOS MENOR3S, Carin Leon, Feid & Silvestre Dangond, Dei V and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 646,449 likes - 39 songs - 1 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 646,433 likes - 39 songs - 1 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -48,4 +48,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 | 38 | [Tanto Amor](https://open.spotify.com/track/3nY4dl2zRWE7DYXHzze30f) | [Lucianeka](https://open.spotify.com/artist/6qlZ5BlB9CTm12NtjpWosx), [FABIAN](https://open.spotify.com/artist/5OHLIL5eTIYJ4WXNvKkeyG) | [Tanto Amor](https://open.spotify.com/album/1RjCA67wsJam96K3LAyIki) | 2:59 |
 | 39 | [Volé Volé](https://open.spotify.com/track/5lF6Ebd3TN5v2iPKw4bPFL) | [Cocora](https://open.spotify.com/artist/0fILcrOL82wx6DvkCWFbwJ) | [Mariposa Ave](https://open.spotify.com/album/0fKxCZe7urq6jcgfczSSqN) | 2:58 |
 
-Snapshot ID: `AAAAACa8nbzhYCvl0l1ZVX3+6loypjF8`
+Snapshot ID: `AAAAABMNapeKRtmjmTX8W/+cvQ3mjOc/`

@@ -1,71 +1,15 @@
 {
-  "description": "Uma playlist de pura alma pop! Foto: Lucas Maia",
-  "num_followers": 124576,
+  "description": "Uma playlist de pura alma pop! Foto: \u00c1TOA, Aurora Pinto e Vitor Kley",
+  "num_followers": 124577,
   "original_name": "Pop PT",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPefmvrL4N0dJbagDlPyuowuTVnW",
+  "snapshot_id": "AAAAAPmAt0UwV3QgyD6agP2nqh/wljHT",
   "tracks": [
     {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Fujo Contigo (feat. Soraia Ramos)",
-        "url": "https://open.spotify.com/album/1IdwyoQPi2d9R7lFgO1JsO"
-      },
-      "artists": [
-        {
-          "name": "Nuno Ribeiro",
-          "url": "https://open.spotify.com/artist/6vgClJhn4BAJ4pmLvsT8lt"
-        },
-        {
-          "name": "Soraia Ramos",
-          "url": "https://open.spotify.com/artist/6Hdj9MS399KY29SP12gI0L"
-        }
-      ],
-      "duration_ms": 176044,
-      "name": "Fujo Contigo (feat. Soraia Ramos)",
-      "url": "https://open.spotify.com/track/0rZnAAwYlqZP0y8yixy5jQ"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Leva Tudo",
-        "url": "https://open.spotify.com/album/0c0ybHUuK8uVqzhX3kHfcN"
-      },
-      "artists": [
-        {
-          "name": "Calema",
-          "url": "https://open.spotify.com/artist/6PIIKavZx20FlVKyIvb4Um"
-        },
-        {
-          "name": "Dilsinho",
-          "url": "https://open.spotify.com/artist/4NUePmzDvCYqilXBFa91Hg"
-        }
-      ],
-      "duration_ms": 191168,
-      "name": "Leva Tudo",
-      "url": "https://open.spotify.com/track/05vX30MflAXWQnYkwXbczt"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "PEGA OU LARGA",
-        "url": "https://open.spotify.com/album/2VX6c4eIikqcEYRd7qN4GQ"
-      },
-      "artists": [
-        {
-          "name": "Chico da Tina",
-          "url": "https://open.spotify.com/artist/7xDYCf4fsGxHBp8Blo9D94"
-        }
-      ],
-      "duration_ms": 167000,
-      "name": "PEGA OU LARGA",
-      "url": "https://open.spotify.com/track/2KFdCxV6nVqHaQogMnCkio"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
         "name": "Porque o Sol...",
         "url": "https://open.spotify.com/album/1kHroA8NkVVUItzI4Z0bBp"
@@ -89,27 +33,23 @@
       "url": "https://open.spotify.com/track/0OWL0Eq3ePeblA1f6DVHm8"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "Contigo",
-        "url": "https://open.spotify.com/album/2Y3M8GGPlGUR6zT0Rm8Fkr"
+        "name": "Beijos",
+        "url": "https://open.spotify.com/album/1AElvHGR02z4o54MPbMw0b"
       },
       "artists": [
         {
-          "name": "Badoxa",
-          "url": "https://open.spotify.com/artist/5ZOMkfINXvTF4GqNwHPsfW"
-        },
-        {
-          "name": "Noninho Navarro",
-          "url": "https://open.spotify.com/artist/4Upsc5DYZ209aRDVIAgbrm"
+          "name": "Mariza",
+          "url": "https://open.spotify.com/artist/65nZq8l5VZRG4X445F5kmN"
         }
       ],
-      "duration_ms": 199396,
-      "name": "Contigo",
-      "url": "https://open.spotify.com/track/2OTVKuQcr2PnW2O1b99WJL"
+      "duration_ms": 173213,
+      "name": "Beijos",
+      "url": "https://open.spotify.com/track/03o1ahRUawH7rTQASCcmw0"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
         "name": "P\u00e1tria M\u00e3e",
         "url": "https://open.spotify.com/album/3ynjQONJI0uRuV42SN0bJH"
@@ -125,243 +65,7 @@
       "url": "https://open.spotify.com/track/44nIBydMSAgwiVAyAm0fNj"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Mariana",
-        "url": "https://open.spotify.com/album/3lLLHPZN4jJwBcgW1pHxRm"
-      },
-      "artists": [
-        {
-          "name": "April Ivy",
-          "url": "https://open.spotify.com/artist/0cRXFRbq7wk9jeMO47rVVH"
-        },
-        {
-          "name": "Diogo Pi\u00e7arra",
-          "url": "https://open.spotify.com/artist/09o6FaVN8tYreNXQ8pgE4i"
-        },
-        {
-          "name": "Jimmy P",
-          "url": "https://open.spotify.com/artist/0Odg6UKDVyJQruefzF19FU"
-        }
-      ],
-      "duration_ms": 224000,
-      "name": "Verdade ou Consequ\u00eancia (feat. Diogo Pi\u00e7arra & Jimmy P)",
-      "url": "https://open.spotify.com/track/3oXgEBovf0TJBXe9yZKcT1"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Saloia",
-        "url": "https://open.spotify.com/album/7ru2TCUhoSoHXukQIWxAHL"
-      },
-      "artists": [
-        {
-          "name": "Nuno Ribeiro",
-          "url": "https://open.spotify.com/artist/6vgClJhn4BAJ4pmLvsT8lt"
-        }
-      ],
-      "duration_ms": 211875,
-      "name": "Saloia",
-      "url": "https://open.spotify.com/track/6n0jihDYFApFTZIICTHxvO"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Oi Amor ?",
-        "url": "https://open.spotify.com/album/6QsbyYsAVvVIeTiXbsbkkD"
-      },
-      "artists": [
-        {
-          "name": "Calema",
-          "url": "https://open.spotify.com/artist/6PIIKavZx20FlVKyIvb4Um"
-        },
-        {
-          "name": "L\u00e9o Santana",
-          "url": "https://open.spotify.com/artist/7KVJCU4z5L4EUHILL8aMxR"
-        }
-      ],
-      "duration_ms": 155520,
-      "name": "Oi Amor ?",
-      "url": "https://open.spotify.com/track/3XYsJ2rdHRwnZjZVDi3qML"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Tudo Bem",
-        "url": "https://open.spotify.com/album/1l5m2gM0buogA2siHQBcom"
-      },
-      "artists": [
-        {
-          "name": "GNTK",
-          "url": "https://open.spotify.com/artist/7u624YO8mvaIZBR63Ixfx0"
-        }
-      ],
-      "duration_ms": 222192,
-      "name": "Tudo Bem",
-      "url": "https://open.spotify.com/track/4ZkYWrimiWSN5lZuIebLpd"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Chuva De Amor",
-        "url": "https://open.spotify.com/album/6pJMUzRz6QHarHAV4CRbE0"
-      },
-      "artists": [
-        {
-          "name": "Calema",
-          "url": "https://open.spotify.com/artist/6PIIKavZx20FlVKyIvb4Um"
-        }
-      ],
-      "duration_ms": 230400,
-      "name": "Chuva De Amor",
-      "url": "https://open.spotify.com/track/0NUKgPv3y7seN48Ipm6HUM"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "ent\u00e3o que o mundo acabe",
-        "url": "https://open.spotify.com/album/3CNffOUQzT4BKKfknuKc2h"
-      },
-      "artists": [
-        {
-          "name": "SYRO",
-          "url": "https://open.spotify.com/artist/55axQKUUXr8LoUcKagMp5x"
-        }
-      ],
-      "duration_ms": 185481,
-      "name": "ent\u00e3o que o mundo acabe",
-      "url": "https://open.spotify.com/track/53jAJpMsWFEgoyJ5qpKdPB"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Mulher Da Minha Terra",
-        "url": "https://open.spotify.com/album/2P6nZowtY8SLAhMkoOBxYU"
-      },
-      "artists": [
-        {
-          "name": "CRICI",
-          "url": "https://open.spotify.com/artist/6dJRAgJ3IKr5hP7lpWcu7d"
-        }
-      ],
-      "duration_ms": 162344,
-      "name": "Mulher Da Minha Terra",
-      "url": "https://open.spotify.com/track/1AMbWeLGPOpIwV2H4BfDOH"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "H\u00e1 Sempre Lugar Para Ti",
-        "url": "https://open.spotify.com/album/3Zl6Llb5t9BVJidWAsHGce"
-      },
-      "artists": [
-        {
-          "name": "Os Azeitonas",
-          "url": "https://open.spotify.com/artist/580DM82FybhvbJYUtEjkEz"
-        }
-      ],
-      "duration_ms": 188200,
-      "name": "H\u00e1 Sempre Lugar Para Ti",
-      "url": "https://open.spotify.com/track/6hFxueylukSbvrlak5jMK8"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Dona De Si",
-        "url": "https://open.spotify.com/album/7dfgDaCjkhPs49Yaj3xmCZ"
-      },
-      "artists": [
-        {
-          "name": "Os Alentons",
-          "url": "https://open.spotify.com/artist/4l0cDeXPYEksWKHCk424K2"
-        }
-      ],
-      "duration_ms": 167223,
-      "name": "Dona De Si",
-      "url": "https://open.spotify.com/track/4YNKRfYZfnviDQ6ICmL1Ra"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "\u00c0 Prova De Bala",
-        "url": "https://open.spotify.com/album/1PYQlXJ5ftfztmlTlH5ShO"
-      },
-      "artists": [
-        {
-          "name": "Calema",
-          "url": "https://open.spotify.com/artist/6PIIKavZx20FlVKyIvb4Um"
-        }
-      ],
-      "duration_ms": 255867,
-      "name": "\u00c0 Prova De Bala",
-      "url": "https://open.spotify.com/track/6aC07Cjaoq2I9FPWJtdAdf"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Como eu n\u00e3o consegui",
-        "url": "https://open.spotify.com/album/2Ol3qFEzZEL3HLdfAM01ob"
-      },
-      "artists": [
-        {
-          "name": "Joana Almeirante",
-          "url": "https://open.spotify.com/artist/4sjur6yJyz7QCyNpiG5Ynm"
-        }
-      ],
-      "duration_ms": 210670,
-      "name": "Como eu n\u00e3o consegui",
-      "url": "https://open.spotify.com/track/0mhqpiUMvgRKj0GZtMJntV"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Soy Louco",
-        "url": "https://open.spotify.com/album/5JO8EJ1LOaz6z8PYqgaggJ"
-      },
-      "artists": [
-        {
-          "name": "Nininho Vaz Maia",
-          "url": "https://open.spotify.com/artist/7bMt24fjCeUulKxEUyLdL6"
-        }
-      ],
-      "duration_ms": 193255,
-      "name": "Ti Marinho",
-      "url": "https://open.spotify.com/track/5lR7fJk4zXaPy8do9bNXgr"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Ser Feliz \u00e9 T\u00e3o Simples",
-        "url": "https://open.spotify.com/album/5tqdrs8Us3JHIS4H9gmvRN"
-      },
-      "artists": [
-        {
-          "name": "Arag\u00e3o",
-          "url": "https://open.spotify.com/artist/6uVPyqbCsr2hcfDwGTmdl4"
-        }
-      ],
-      "duration_ms": 164524,
-      "name": "Ser Feliz \u00e9 T\u00e3o Simples",
-      "url": "https://open.spotify.com/track/38LpJeDS86RSIIc1NcdWEX"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Rainha de Papel",
-        "url": "https://open.spotify.com/album/1MmV85ddHKun0Xkktt1rSM"
-      },
-      "artists": [
-        {
-          "name": "S. PEDRO",
-          "url": "https://open.spotify.com/artist/5k3R2vdBtoL88QHXGqZN56"
-        }
-      ],
-      "duration_ms": 211691,
-      "name": "Rainha de Papel",
-      "url": "https://open.spotify.com/track/5mOtD4gOJHoNgU5UHVNJAR"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
         "name": "Rosa",
         "url": "https://open.spotify.com/album/2HZk8OFg1Ua8yEQj2sj7Vx"
@@ -377,43 +81,7 @@
       "url": "https://open.spotify.com/track/6djCOY8krAnQw8JFK4fbYa"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "112",
-        "url": "https://open.spotify.com/album/2sVzmJD3aVBHz6AWrgAKAQ"
-      },
-      "artists": [
-        {
-          "name": "\u00c1TOA",
-          "url": "https://open.spotify.com/artist/2IK559MuWjlwxUj6zuikU7"
-        },
-        {
-          "name": "D.A.M.A",
-          "url": "https://open.spotify.com/artist/4h5zTnUibCdGWia43hOo5y"
-        }
-      ],
-      "duration_ms": 180526,
-      "name": "112",
-      "url": "https://open.spotify.com/track/3ZZmXNPMGV7xtCp6xVtewK"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Malh\u00e3o do Beijo",
-        "url": "https://open.spotify.com/album/2k98m8X6J3oErWlGuCboTe"
-      },
-      "artists": [
-        {
-          "name": "Sons do Minho",
-          "url": "https://open.spotify.com/artist/0VPSCvYe475S6urqKISZoI"
-        }
-      ],
-      "duration_ms": 222560,
-      "name": "Malh\u00e3o do Beijo",
-      "url": "https://open.spotify.com/track/54YRLw6U2Xn2XfX5kVXAGT"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
         "name": "Houvesse Mais Tempo",
         "url": "https://open.spotify.com/album/119jUwxTkF6iZlcBccjtfz"
@@ -433,447 +101,23 @@
       "url": "https://open.spotify.com/track/6j5yQLewppYrEiGdON4E5W"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "Onde Vamos?",
-        "url": "https://open.spotify.com/album/0h6pGfMzRSriJLS7RJfG6n"
+        "name": "PEGA OU LARGA",
+        "url": "https://open.spotify.com/album/2VX6c4eIikqcEYRd7qN4GQ"
       },
       "artists": [
         {
-          "name": "Bruno Fernandes",
-          "url": "https://open.spotify.com/artist/5WxWRIaRwDA86oYEHgXSIa"
+          "name": "Chico da Tina",
+          "url": "https://open.spotify.com/artist/7xDYCf4fsGxHBp8Blo9D94"
         }
       ],
-      "duration_ms": 225384,
-      "name": "Onde Vamos?",
-      "url": "https://open.spotify.com/track/5N7ON0cGkdr4uCOyjhDMOj"
+      "duration_ms": 167000,
+      "name": "PEGA OU LARGA",
+      "url": "https://open.spotify.com/track/2KFdCxV6nVqHaQogMnCkio"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Avisem Que Eu Cheguei",
-        "url": "https://open.spotify.com/album/1J4QrDcxhhfETVIzljTOhU"
-      },
-      "artists": [
-        {
-          "name": "Sara Correia",
-          "url": "https://open.spotify.com/artist/6CDeCfO2MlVXHhHgpK6HvA"
-        }
-      ],
-      "duration_ms": 180512,
-      "name": "Avisem Que Eu Cheguei",
-      "url": "https://open.spotify.com/track/12Cw7loqrdJdLCWCaGDSkn"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "X\u00ea Dama",
-        "url": "https://open.spotify.com/album/47Nebu1RN8AXDGywJ2QG4J"
-      },
-      "artists": [
-        {
-          "name": "Calema",
-          "url": "https://open.spotify.com/artist/6PIIKavZx20FlVKyIvb4Um"
-        },
-        {
-          "name": "Lauana Prado",
-          "url": "https://open.spotify.com/artist/6TYimByryGphZCtwYopH0y"
-        }
-      ],
-      "duration_ms": 160943,
-      "name": "X\u00ea Dama",
-      "url": "https://open.spotify.com/track/45P31dabxkY0NzFGo4Y5Us"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Ser Em V\u00e3o",
-        "url": "https://open.spotify.com/album/0OqU57ARIzSvvBj6J4lQmK"
-      },
-      "artists": [
-        {
-          "name": "Rafael Alves",
-          "url": "https://open.spotify.com/artist/0MosZGzhsnMT97jKP2ot1P"
-        }
-      ],
-      "duration_ms": 142416,
-      "name": "Ser Em V\u00e3o",
-      "url": "https://open.spotify.com/track/6MZB3t2qjb5Cf3w6njgNl6"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "A Saudade Aperta (feat. Tiago Nogueira)",
-        "url": "https://open.spotify.com/album/3r2dTsZB1z0AVA660BDajT"
-      },
-      "artists": [
-        {
-          "name": "Elisa",
-          "url": "https://open.spotify.com/artist/5dmOPgOqzAhlpOlGFUouNh"
-        },
-        {
-          "name": "Tiago Nogueira",
-          "url": "https://open.spotify.com/artist/4eGX5Ukp5TPGJGYVmC91UF"
-        }
-      ],
-      "duration_ms": 227096,
-      "name": "A Saudade Aperta (feat. Tiago Nogueira)",
-      "url": "https://open.spotify.com/track/0PEPgSOpegy4eaEhuo8wRl"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Amor Antigo",
-        "url": "https://open.spotify.com/album/3Wp15P2TDQhsgFAFxlRO9C"
-      },
-      "artists": [
-        {
-          "name": "Os Alentons",
-          "url": "https://open.spotify.com/artist/4l0cDeXPYEksWKHCk424K2"
-        }
-      ],
-      "duration_ms": 192653,
-      "name": "Amor Antigo",
-      "url": "https://open.spotify.com/track/0A7EhW7szUKXijk50SQ489"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "D\u2261Z",
-        "url": "https://open.spotify.com/album/0LMnsJ0zRyzy1uGRBj7bne"
-      },
-      "artists": [
-        {
-          "name": "Diogo Pi\u00e7arra",
-          "url": "https://open.spotify.com/artist/3tOS3iTJSHwowFPRdR4Wsf"
-        },
-        {
-          "name": "Bandidos do Cante",
-          "url": "https://open.spotify.com/artist/3Yv2ZG7hKpMhJxzUbx8DpC"
-        }
-      ],
-      "duration_ms": 203400,
-      "name": "Tu e Eu (com Bandidos do Cante)",
-      "url": "https://open.spotify.com/track/2qKvjnvUzkRnN6KMI24ror"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "TIKI TIKI TA",
-        "url": "https://open.spotify.com/album/7zhONs5GPlXUZ3oCsPnbRr"
-      },
-      "artists": [
-        {
-          "name": "Lucas Maia",
-          "url": "https://open.spotify.com/artist/38DMFcRvqwBt7yWsQmNZOr"
-        }
-      ],
-      "duration_ms": 156106,
-      "name": "TIKI TIKI TA",
-      "url": "https://open.spotify.com/track/6Ua2Yqh3hYCjLUeP589BiB"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Entre 4 Paredes",
-        "url": "https://open.spotify.com/album/5TEO2qtvIKGmLwv14vvQsR"
-      },
-      "artists": [
-        {
-          "name": "Fernando Daniel",
-          "url": "https://open.spotify.com/artist/3Cpjz5dY9HNR41QuMn3oYC"
-        }
-      ],
-      "duration_ms": 240624,
-      "name": "Entre 4 Paredes",
-      "url": "https://open.spotify.com/track/1lSajwsQw7r9HmP2y5qkiS"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "tenho saudades de casa",
-        "url": "https://open.spotify.com/album/6YUOHV3URPQPfUMFI68t3d"
-      },
-      "artists": [
-        {
-          "name": "Nena",
-          "url": "https://open.spotify.com/artist/561qBVd91ZPE9yCURXt7BB"
-        }
-      ],
-      "duration_ms": 188000,
-      "name": "tenho saudades de casa",
-      "url": "https://open.spotify.com/track/6jEiqzJHHz7TpooAPr6bFg"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Ver\u00e3o",
-        "url": "https://open.spotify.com/album/0Xhs68lKAlMj5UdTBo6GY8"
-      },
-      "artists": [
-        {
-          "name": "Afonso Dubraz",
-          "url": "https://open.spotify.com/artist/1krhmZyrplaD7bcGcYviSe"
-        },
-        {
-          "name": "Lu\u00eds Trigacheiro",
-          "url": "https://open.spotify.com/artist/3Q8P5JGiCwBz7IFDoL3HcH"
-        }
-      ],
-      "duration_ms": 194482,
-      "name": "Ver\u00e3o",
-      "url": "https://open.spotify.com/track/3Q8OsGmIiJfFxGMB1Ley0u"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Aguarela",
-        "url": "https://open.spotify.com/album/3xn6NxoK4rdQRyWndt4ylL"
-      },
-      "artists": [
-        {
-          "name": "Myles 6ix",
-          "url": "https://open.spotify.com/artist/2PGHvstK1cEjR9AX2ERq9l"
-        },
-        {
-          "name": "Teetwo",
-          "url": "https://open.spotify.com/artist/5VJa8cNehs0vBfqAEd92ar"
-        },
-        {
-          "name": "TeniTeach",
-          "url": "https://open.spotify.com/artist/79p4kSzCWg2NOxhCJtktwE"
-        }
-      ],
-      "duration_ms": 196912,
-      "name": "Aguarela",
-      "url": "https://open.spotify.com/track/7d0P02kHN2V2dD4LRFqF2S"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Entrelinhas",
-        "url": "https://open.spotify.com/album/4J9Tmc8AYAeyIMrOnoyZRk"
-      },
-      "artists": [
-        {
-          "name": "No Maka",
-          "url": "https://open.spotify.com/artist/35dFX8XteNIxKbFW6VmdW3"
-        }
-      ],
-      "duration_ms": 198387,
-      "name": "Entrelinhas",
-      "url": "https://open.spotify.com/track/60vkCRiJaMoLOmJXyfQ7iR"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Sem Fim",
-        "url": "https://open.spotify.com/album/5LmlpBb1MwTy0JtFnVPWS5"
-      },
-      "artists": [
-        {
-          "name": "Os Alentons",
-          "url": "https://open.spotify.com/artist/4l0cDeXPYEksWKHCk424K2"
-        }
-      ],
-      "duration_ms": 176386,
-      "name": "Sem Fim",
-      "url": "https://open.spotify.com/track/5NvzxLYeQU9DiJ08wR7rDL"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Carolina",
-        "url": "https://open.spotify.com/album/1KoMp6IYBijIpKndBOjwlL"
-      },
-      "artists": [
-        {
-          "name": "Descendentes",
-          "url": "https://open.spotify.com/artist/5DpVZE4NH0yveH86S2gcjh"
-        }
-      ],
-      "duration_ms": 157026,
-      "name": "Carolina",
-      "url": "https://open.spotify.com/track/3xuStpg6tiDQWLuuZN2NT2"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Lei do Retorno",
-        "url": "https://open.spotify.com/album/6oKy4TpygzC3aPOCUVX3Ru"
-      },
-      "artists": [
-        {
-          "name": "Bia Caboz",
-          "url": "https://open.spotify.com/artist/0riQxiJoPm0Wh4M9ofN50a"
-        }
-      ],
-      "duration_ms": 179411,
-      "name": "Lei do Retorno",
-      "url": "https://open.spotify.com/track/4FCoecP6PECXmIt2b2zVHr"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Vizinha do 1\u00b0 Andar",
-        "url": "https://open.spotify.com/album/5uIjoy5Fc7UxqegPXDExIt"
-      },
-      "artists": [
-        {
-          "name": "Vizinhos",
-          "url": "https://open.spotify.com/artist/3phiMOerdzoGRyTJ240Sxj"
-        }
-      ],
-      "duration_ms": 188615,
-      "name": "Vizinha do 1\u00b0 Andar",
-      "url": "https://open.spotify.com/track/0nvLKn3RVp68QVH1h5jVXx"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Cidade",
-        "url": "https://open.spotify.com/album/07PnjkwXSysiILawDAjVDY"
-      },
-      "artists": [
-        {
-          "name": "Bluay",
-          "url": "https://open.spotify.com/artist/18jB1ZnaJSWmro1ExvqZo4"
-        },
-        {
-          "name": "Buba Espinho",
-          "url": "https://open.spotify.com/artist/3B6lsop4CFEdGzlCksiL6R"
-        }
-      ],
-      "duration_ms": 170338,
-      "name": "Cidade",
-      "url": "https://open.spotify.com/track/7jCwf4u2bLCWPfU8ljz7iK"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Vagar",
-        "url": "https://open.spotify.com/album/6UwzXJ3kdJKrxxIjjbmXT5"
-      },
-      "artists": [
-        {
-          "name": "Buba Espinho",
-          "url": "https://open.spotify.com/artist/3B6lsop4CFEdGzlCksiL6R"
-        }
-      ],
-      "duration_ms": 168213,
-      "name": "Vagar",
-      "url": "https://open.spotify.com/track/1jqUT9CosMqmbxkZraZXpc"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "J\u00e1 N\u00e3o Saio",
-        "url": "https://open.spotify.com/album/4iqIaovHEWSGNWtfRmRVEd"
-      },
-      "artists": [
-        {
-          "name": "\u00c1TOA",
-          "url": "https://open.spotify.com/artist/2IK559MuWjlwxUj6zuikU7"
-        },
-        {
-          "name": "Vizinhos",
-          "url": "https://open.spotify.com/artist/3phiMOerdzoGRyTJ240Sxj"
-        }
-      ],
-      "duration_ms": 201156,
-      "name": "J\u00e1 N\u00e3o Saio",
-      "url": "https://open.spotify.com/track/082OgsZCbOvptVV5p5t6fV"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "At\u00e9 Quando",
-        "url": "https://open.spotify.com/album/2w9i9g4EzNutaoOodrzQbU"
-      },
-      "artists": [
-        {
-          "name": "GNTK",
-          "url": "https://open.spotify.com/artist/7u624YO8mvaIZBR63Ixfx0"
-        }
-      ],
-      "duration_ms": 200844,
-      "name": "At\u00e9 Quando",
-      "url": "https://open.spotify.com/track/5m4yudvbVhkdzkKV9kuExy"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "O Rom\u00e2ntico",
-        "url": "https://open.spotify.com/album/1vVKDGGlInRLp8zuQZKSS6"
-      },
-      "artists": [
-        {
-          "name": "Matias Dam\u00e1sio",
-          "url": "https://open.spotify.com/artist/0E0XPqa6BzxSkhmhvzA3k2"
-        },
-        {
-          "name": "Cuca Roseta",
-          "url": "https://open.spotify.com/artist/5JfkzRrPKWcMQenALP3UKL"
-        }
-      ],
-      "duration_ms": 223680,
-      "name": "Temporal do Amor (feat. Cuca Roseta)",
-      "url": "https://open.spotify.com/track/2agihdHHKGTy4uURAW4icX"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Mar Alto",
-        "url": "https://open.spotify.com/album/5jvAZpAc4rvttxdg5VjbQd"
-      },
-      "artists": [
-        {
-          "name": "Lu\u00eds Trigacheiro",
-          "url": "https://open.spotify.com/artist/3Q8P5JGiCwBz7IFDoL3HcH"
-        }
-      ],
-      "duration_ms": 214400,
-      "name": "Mar Alto",
-      "url": "https://open.spotify.com/track/3h6WcBskgWW23zaCVH8dlJ"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "ISSO FAZ PARTE",
-        "url": "https://open.spotify.com/album/395Oqxmvp2dEwixXuFscAo"
-      },
-      "artists": [
-        {
-          "name": "ZARKO",
-          "url": "https://open.spotify.com/artist/39THfEzb8ivv7RVBzn39Zf"
-        }
-      ],
-      "duration_ms": 196363,
-      "name": "ISSO FAZ PARTE",
-      "url": "https://open.spotify.com/track/2g7NOUmtezG9puvIzETFC7"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "S\u00f3 Meio Disco",
-        "url": "https://open.spotify.com/album/0UlcJI1JPgzrx4jdTbpwc4"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o S\u00f3",
-          "url": "https://open.spotify.com/artist/3iDVVJyqrMCzLkV5s4x1he"
-        },
-        {
-          "name": "Tiago Nogueira",
-          "url": "https://open.spotify.com/artist/4eGX5Ukp5TPGJGYVmC91UF"
-        }
-      ],
-      "duration_ms": 211024,
-      "name": "S\u00f3 Sei Desarrumar",
-      "url": "https://open.spotify.com/track/5H83yG6Ejggt6KMspkStOZ"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
         "name": "DIZER QUE TE AMO",
         "url": "https://open.spotify.com/album/5iuUYb299eXzLIJ6oUeXhx"
@@ -893,59 +137,23 @@
       "url": "https://open.spotify.com/track/02JFVYvjhf0HvEDxUHsSUT"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "Legacy (Deluxe)",
-        "url": "https://open.spotify.com/album/23IaSeBwSf0EsBHKcIAlgY"
+        "name": "Quebranto (Encore)",
+        "url": "https://open.spotify.com/album/3glnIaNuETXDqXiAFSPcNa"
       },
       "artists": [
         {
-          "name": "Nelson Freitas",
-          "url": "https://open.spotify.com/artist/6yWyIM8jA96kl3jlCXpabB"
-        },
-        {
-          "name": "Ana Moura",
-          "url": "https://open.spotify.com/artist/5HjL8Wcg8TdKTABDci2mB7"
+          "name": "IOLANDA",
+          "url": "https://open.spotify.com/artist/37VYsW0OfWchi5qpCDOv1b"
         }
       ],
-      "duration_ms": 178064,
-      "name": "Terra Doce",
-      "url": "https://open.spotify.com/track/5Tm7BKI4noCygv0f4RAFpn"
+      "duration_ms": 212421,
+      "name": "P\u00f3 e Cinza",
+      "url": "https://open.spotify.com/track/7r7DkEF7A5cBearHbEjquR"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Saia Da M\u00e3e",
-        "url": "https://open.spotify.com/album/1PIH68p3AQaRfCOP6Y9Fc8"
-      },
-      "artists": [
-        {
-          "name": "Nuno Ribeiro",
-          "url": "https://open.spotify.com/artist/6vgClJhn4BAJ4pmLvsT8lt"
-        }
-      ],
-      "duration_ms": 177586,
-      "name": "Saia Da M\u00e3e",
-      "url": "https://open.spotify.com/track/3ULBoc9ijbqodEDcaC9Tp8"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Quase",
-        "url": "https://open.spotify.com/album/35Bc7PzXeGfqGSiYXwp4Ua"
-      },
-      "artists": [
-        {
-          "name": "Archie",
-          "url": "https://open.spotify.com/artist/6BQmTsPNeH0wmWXxa1CF4P"
-        }
-      ],
-      "duration_ms": 175336,
-      "name": "Quase",
-      "url": "https://open.spotify.com/track/379xKgGDBUTsg0hq67M4pC"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
         "name": "Primavera",
         "url": "https://open.spotify.com/album/0tQ10DnJbxb5O1rLULpc15"
@@ -965,103 +173,131 @@
       "url": "https://open.spotify.com/track/7qmXxfDw3MUL0GJIkSi822"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "Meu Amor",
-        "url": "https://open.spotify.com/album/1WxAukyfRW9cXxFdp7WzyL"
+        "name": "Amor Antigo",
+        "url": "https://open.spotify.com/album/3Wp15P2TDQhsgFAFxlRO9C"
       },
       "artists": [
         {
-          "name": "No Maka",
-          "url": "https://open.spotify.com/artist/35dFX8XteNIxKbFW6VmdW3"
+          "name": "Os Alentons",
+          "url": "https://open.spotify.com/artist/4l0cDeXPYEksWKHCk424K2"
         }
       ],
-      "duration_ms": 189230,
-      "name": "Meu Amor",
-      "url": "https://open.spotify.com/track/2qf1xaNiDmNdXzqahO8MkK"
+      "duration_ms": 192653,
+      "name": "Amor Antigo",
+      "url": "https://open.spotify.com/track/0A7EhW7szUKXijk50SQ489"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "Amanh\u00e3",
-        "url": "https://open.spotify.com/album/3CBIivFqiwG0zZvfFdSkei"
+        "name": "A Saudade Aperta (feat. Tiago Nogueira)",
+        "url": "https://open.spotify.com/album/3r2dTsZB1z0AVA660BDajT"
       },
       "artists": [
         {
-          "name": "Beatriz Ros\u00e1rio",
-          "url": "https://open.spotify.com/artist/1IJF0z5AWZ3GF0If3CrWvl"
+          "name": "Elisa",
+          "url": "https://open.spotify.com/artist/5dmOPgOqzAhlpOlGFUouNh"
+        },
+        {
+          "name": "Tiago Nogueira",
+          "url": "https://open.spotify.com/artist/4eGX5Ukp5TPGJGYVmC91UF"
         }
       ],
-      "duration_ms": 146046,
-      "name": "Amanh\u00e3",
-      "url": "https://open.spotify.com/track/3ttlA0HnLLiBxWVKmGNXU5"
+      "duration_ms": 227096,
+      "name": "A Saudade Aperta (feat. Tiago Nogueira)",
+      "url": "https://open.spotify.com/track/0PEPgSOpegy4eaEhuo8wRl"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "Deixa Chover",
-        "url": "https://open.spotify.com/album/6dpmATPQH1tAdZFqtCiCfV"
+        "name": "20 Anos Ao Vivo no Coliseu do Porto",
+        "url": "https://open.spotify.com/album/58a0YOULA4tyieGJcMEejy"
       },
       "artists": [
         {
-          "name": "Joana Banza",
-          "url": "https://open.spotify.com/artist/43JJyX15QTzYIGYNPvWHtg"
+          "name": "Os Azeitonas",
+          "url": "https://open.spotify.com/artist/580DM82FybhvbJYUtEjkEz"
         }
       ],
-      "duration_ms": 172424,
-      "name": "Deixa Chover",
-      "url": "https://open.spotify.com/track/0A6lV4Li3IP13fd7dHsYId"
+      "duration_ms": 393733,
+      "name": "20 Anos - 20 Anos Ao Vivo no Coliseu Do Porto",
+      "url": "https://open.spotify.com/track/3oaFdjaQSBOqSmHanGd6N0"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "A Menos Um Amor de Ti",
-        "url": "https://open.spotify.com/album/1WMIVFZ4Uz78pQId9xi8tz"
+        "name": "Contigo",
+        "url": "https://open.spotify.com/album/2Y3M8GGPlGUR6zT0Rm8Fkr"
       },
       "artists": [
         {
-          "name": "SYRO",
-          "url": "https://open.spotify.com/artist/55axQKUUXr8LoUcKagMp5x"
+          "name": "Badoxa",
+          "url": "https://open.spotify.com/artist/5ZOMkfINXvTF4GqNwHPsfW"
+        },
+        {
+          "name": "Noninho Navarro",
+          "url": "https://open.spotify.com/artist/4Upsc5DYZ209aRDVIAgbrm"
         }
       ],
-      "duration_ms": 207413,
-      "name": "A Menos Um Amor de Ti",
-      "url": "https://open.spotify.com/track/3fPCUfoRxaUPNYhGPFdg1w"
+      "duration_ms": 199396,
+      "name": "Contigo",
+      "url": "https://open.spotify.com/track/2OTVKuQcr2PnW2O1b99WJL"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "Aus\u00eancia",
-        "url": "https://open.spotify.com/album/1nxcMoUwTDDRV03mMuVLlr"
+        "name": "Ser Feliz \u00e9 T\u00e3o Simples",
+        "url": "https://open.spotify.com/album/5tqdrs8Us3JHIS4H9gmvRN"
       },
       "artists": [
         {
-          "name": "Diogo Pi\u00e7arra",
-          "url": "https://open.spotify.com/artist/3tOS3iTJSHwowFPRdR4Wsf"
+          "name": "Arag\u00e3o",
+          "url": "https://open.spotify.com/artist/6uVPyqbCsr2hcfDwGTmdl4"
         }
       ],
-      "duration_ms": 168511,
-      "name": "Aus\u00eancia",
-      "url": "https://open.spotify.com/track/61fw9HbZEl3MXh3XhLKiEU"
+      "duration_ms": 164524,
+      "name": "Ser Feliz \u00e9 T\u00e3o Simples",
+      "url": "https://open.spotify.com/track/38LpJeDS86RSIIc1NcdWEX"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "Beijos",
-        "url": "https://open.spotify.com/album/1AElvHGR02z4o54MPbMw0b"
+        "name": "O Rom\u00e2ntico",
+        "url": "https://open.spotify.com/album/1vVKDGGlInRLp8zuQZKSS6"
       },
       "artists": [
         {
-          "name": "Mariza",
-          "url": "https://open.spotify.com/artist/65nZq8l5VZRG4X445F5kmN"
+          "name": "Matias Dam\u00e1sio",
+          "url": "https://open.spotify.com/artist/0E0XPqa6BzxSkhmhvzA3k2"
+        },
+        {
+          "name": "Cuca Roseta",
+          "url": "https://open.spotify.com/artist/5JfkzRrPKWcMQenALP3UKL"
         }
       ],
-      "duration_ms": 173213,
-      "name": "Beijos",
-      "url": "https://open.spotify.com/track/03o1ahRUawH7rTQASCcmw0"
+      "duration_ms": 223680,
+      "name": "Temporal do Amor (feat. Cuca Roseta)",
+      "url": "https://open.spotify.com/track/2agihdHHKGTy4uURAW4icX"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Falsidade a Bondade",
+        "url": "https://open.spotify.com/album/7rhTCDm7rtfcLTqRrOgs3y"
+      },
+      "artists": [
+        {
+          "name": "Beatriz Abrunhosa",
+          "url": "https://open.spotify.com/artist/3obN0kv6cKvDcwGT1TMpTF"
+        }
+      ],
+      "duration_ms": 166496,
+      "name": "Falsidade a Bondade",
+      "url": "https://open.spotify.com/track/1Y9LEoev9Y7PhjumRAlLsW"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
       "album": {
         "name": "Na Pr\u00f3xima Vida",
         "url": "https://open.spotify.com/album/6PMHfeeZTWOpDmAJNEKGbE"
@@ -1085,139 +321,179 @@
       "url": "https://open.spotify.com/track/6w1HPBt5ZEBtbvKB9wb03s"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "Cara a Cara (Live Session)",
-        "url": "https://open.spotify.com/album/2zrYAYUvYe2vr8nSpaKrBW"
+        "name": "Saia Da M\u00e3e",
+        "url": "https://open.spotify.com/album/1PIH68p3AQaRfCOP6Y9Fc8"
       },
       "artists": [
         {
-          "name": "Expensive Soul",
-          "url": "https://open.spotify.com/artist/1VNjh8n6mHSSNQZU4sUVY9"
+          "name": "Nuno Ribeiro",
+          "url": "https://open.spotify.com/artist/6vgClJhn4BAJ4pmLvsT8lt"
         }
       ],
-      "duration_ms": 271297,
-      "name": "CONTADOR DE HIST\u00d3RIAS - LIVE",
-      "url": "https://open.spotify.com/track/6OjCWOrmZCMbcJtDd3r7AN"
+      "duration_ms": 177586,
+      "name": "Saia Da M\u00e3e",
+      "url": "https://open.spotify.com/track/3ULBoc9ijbqodEDcaC9Tp8"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "potencial desperdi\u00e7ado",
-        "url": "https://open.spotify.com/album/1aehIntHmeKZ7OHc7mfCV9"
+        "name": "Leva Tudo",
+        "url": "https://open.spotify.com/album/0c0ybHUuK8uVqzhX3kHfcN"
       },
       "artists": [
         {
-          "name": "Daniela Soares",
-          "url": "https://open.spotify.com/artist/2QMZmKuBrDPtZcBnlMVW2v"
-        }
-      ],
-      "duration_ms": 195000,
-      "name": "potencial desperdi\u00e7ado",
-      "url": "https://open.spotify.com/track/1DArBi0427L8xDJiKh1eI1"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Outro Algu\u00e9m",
-        "url": "https://open.spotify.com/album/6rf2BnZutHJK04IhlyLedV"
-      },
-      "artists": [
-        {
-          "name": "Nayra Mirella",
-          "url": "https://open.spotify.com/artist/2I7XfmIcxcr0mVB2llZNb1"
-        }
-      ],
-      "duration_ms": 174315,
-      "name": "Outro Algu\u00e9m",
-      "url": "https://open.spotify.com/track/0HrhrmusAxC9Rc4Mh2PyVF"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "QUANDO CHORO \u00c9 PRA CHORAR",
-        "url": "https://open.spotify.com/album/6E4bgvp0xCqrYiJszQXFju"
-      },
-      "artists": [
-        {
-          "name": "pikika",
-          "url": "https://open.spotify.com/artist/2l9cXS6ljQtg4wOGYR94WN"
-        }
-      ],
-      "duration_ms": 206000,
-      "name": "QUANDO CHORO \u00c9 PRA CHORAR",
-      "url": "https://open.spotify.com/track/65kqhQ1MG1fnQeM2jBydHG"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Pequenina Estrela",
-        "url": "https://open.spotify.com/album/2vvSTOaS8JQDK6ZozDofUG"
-      },
-      "artists": [
-        {
-          "name": "Joana Alegre",
-          "url": "https://open.spotify.com/artist/3cNMSW7AIN2WILAlRBU2cX"
-        }
-      ],
-      "duration_ms": 181000,
-      "name": "Pequenina Estrela",
-      "url": "https://open.spotify.com/track/3lNhvURUnoUvmiXTVQpaMo"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "Vida T\u00e3o Estranha",
-        "url": "https://open.spotify.com/album/7aVeZdh1mvYS7fos2TPduo"
-      },
-      "artists": [
-        {
-          "name": "Resistencia",
-          "url": "https://open.spotify.com/artist/4irQFOvJpHzEz71jyEpJ7I"
-        }
-      ],
-      "duration_ms": 275600,
-      "name": "Vida T\u00e3o Estranha",
-      "url": "https://open.spotify.com/track/3NvZphyPKq6IV0k8uIAqaw"
-    },
-    {
-      "added_at": "2026-12-11 00:00:15",
-      "album": {
-        "name": "\u00d3 Miu Amor!",
-        "url": "https://open.spotify.com/album/5z8zFzzKaxds2ibuFVozZb"
-      },
-      "artists": [
-        {
-          "name": "Pedro Gon\u00e7alves",
-          "url": "https://open.spotify.com/artist/234hezB1llSvVZqgtLVdzf"
+          "name": "Calema",
+          "url": "https://open.spotify.com/artist/6PIIKavZx20FlVKyIvb4Um"
         },
         {
-          "name": "Pauliteiros de Miranda (Beiladores de Picuote)",
-          "url": "https://open.spotify.com/artist/6GP5MHV1AhH5SLwntr1t7e"
+          "name": "Dilsinho",
+          "url": "https://open.spotify.com/artist/4NUePmzDvCYqilXBFa91Hg"
         }
       ],
-      "duration_ms": 235133,
-      "name": "\u00d3 Miu Amor!",
-      "url": "https://open.spotify.com/track/3VRpnJwXZacoPeTCNnL5Rv"
+      "duration_ms": 191168,
+      "name": "Leva Tudo",
+      "url": "https://open.spotify.com/track/05vX30MflAXWQnYkwXbczt"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "De Onde Eu Venho",
-        "url": "https://open.spotify.com/album/5sDeQBhlB1Ygqbg4zq8Osj"
+        "name": "Saudade Mata",
+        "url": "https://open.spotify.com/album/0k62y76NeTYJw5DIErSo2N"
       },
       "artists": [
         {
-          "name": "Tony Carreira",
-          "url": "https://open.spotify.com/artist/6w7nHPNj2BIGTEbRrefVyu"
+          "name": "Camila Ribau",
+          "url": "https://open.spotify.com/artist/3rpsmju2tpZJ4Qv5eMpJPp"
         }
       ],
-      "duration_ms": 237213,
-      "name": "De Onde Eu Venho",
-      "url": "https://open.spotify.com/track/30CXUtg0NDaXp0xCvTiD28"
+      "duration_ms": 155722,
+      "name": "Saudade Mata",
+      "url": "https://open.spotify.com/track/5DFop4G4tjrsZfNsKlMU80"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Cidade",
+        "url": "https://open.spotify.com/album/07PnjkwXSysiILawDAjVDY"
+      },
+      "artists": [
+        {
+          "name": "Bluay",
+          "url": "https://open.spotify.com/artist/18jB1ZnaJSWmro1ExvqZo4"
+        },
+        {
+          "name": "Buba Espinho",
+          "url": "https://open.spotify.com/artist/3B6lsop4CFEdGzlCksiL6R"
+        }
+      ],
+      "duration_ms": 170338,
+      "name": "Cidade",
+      "url": "https://open.spotify.com/track/7jCwf4u2bLCWPfU8ljz7iK"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Entrelinhas",
+        "url": "https://open.spotify.com/album/4J9Tmc8AYAeyIMrOnoyZRk"
+      },
+      "artists": [
+        {
+          "name": "No Maka",
+          "url": "https://open.spotify.com/artist/35dFX8XteNIxKbFW6VmdW3"
+        }
+      ],
+      "duration_ms": 198387,
+      "name": "Entrelinhas",
+      "url": "https://open.spotify.com/track/60vkCRiJaMoLOmJXyfQ7iR"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Dona De Si",
+        "url": "https://open.spotify.com/album/7dfgDaCjkhPs49Yaj3xmCZ"
+      },
+      "artists": [
+        {
+          "name": "Os Alentons",
+          "url": "https://open.spotify.com/artist/4l0cDeXPYEksWKHCk424K2"
+        }
+      ],
+      "duration_ms": 167223,
+      "name": "Dona De Si",
+      "url": "https://open.spotify.com/track/4YNKRfYZfnviDQ6ICmL1Ra"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Como eu n\u00e3o consegui",
+        "url": "https://open.spotify.com/album/2Ol3qFEzZEL3HLdfAM01ob"
+      },
+      "artists": [
+        {
+          "name": "Joana Almeirante",
+          "url": "https://open.spotify.com/artist/4sjur6yJyz7QCyNpiG5Ynm"
+        }
+      ],
+      "duration_ms": 210670,
+      "name": "Como eu n\u00e3o consegui",
+      "url": "https://open.spotify.com/track/0mhqpiUMvgRKj0GZtMJntV"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Fujo Contigo (feat. Soraia Ramos)",
+        "url": "https://open.spotify.com/album/1IdwyoQPi2d9R7lFgO1JsO"
+      },
+      "artists": [
+        {
+          "name": "Nuno Ribeiro",
+          "url": "https://open.spotify.com/artist/6vgClJhn4BAJ4pmLvsT8lt"
+        },
+        {
+          "name": "Soraia Ramos",
+          "url": "https://open.spotify.com/artist/6Hdj9MS399KY29SP12gI0L"
+        }
+      ],
+      "duration_ms": 176044,
+      "name": "Fujo Contigo (feat. Soraia Ramos)",
+      "url": "https://open.spotify.com/track/0rZnAAwYlqZP0y8yixy5jQ"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Meu Amor",
+        "url": "https://open.spotify.com/album/1WxAukyfRW9cXxFdp7WzyL"
+      },
+      "artists": [
+        {
+          "name": "No Maka",
+          "url": "https://open.spotify.com/artist/35dFX8XteNIxKbFW6VmdW3"
+        }
+      ],
+      "duration_ms": 189230,
+      "name": "Meu Amor",
+      "url": "https://open.spotify.com/track/2qf1xaNiDmNdXzqahO8MkK"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Eu Vou Ser Eu",
+        "url": "https://open.spotify.com/album/6uG2dEujo3vQh7qaC7MP86"
+      },
+      "artists": [
+        {
+          "name": "Os Tua",
+          "url": "https://open.spotify.com/artist/3JkpWRYgTxpSBudohVPPi1"
+        }
+      ],
+      "duration_ms": 197980,
+      "name": "Eu Vou Ser Eu",
+      "url": "https://open.spotify.com/track/4Q2XzLFqPXt0nagPsBDmCs"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
       "album": {
         "name": "AMOR",
         "url": "https://open.spotify.com/album/5cRc546K4d8Ib5E0f4kl7K"
@@ -1237,43 +513,295 @@
       "url": "https://open.spotify.com/track/2cHlom2r6sJyXiSl8gxgc3"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "Quebranto",
-        "url": "https://open.spotify.com/album/05qf2ghTPLyKUX2p9pkylE"
+        "name": "Saloia",
+        "url": "https://open.spotify.com/album/7ru2TCUhoSoHXukQIWxAHL"
       },
       "artists": [
         {
-          "name": "IOLANDA",
-          "url": "https://open.spotify.com/artist/37VYsW0OfWchi5qpCDOv1b"
+          "name": "Nuno Ribeiro",
+          "url": "https://open.spotify.com/artist/6vgClJhn4BAJ4pmLvsT8lt"
         }
       ],
-      "duration_ms": 198670,
-      "name": "Dei-te a Minha M\u00e3o",
-      "url": "https://open.spotify.com/track/7acTRQ3bpDo2B4k2eSep9S"
+      "duration_ms": 211875,
+      "name": "Saloia",
+      "url": "https://open.spotify.com/track/6n0jihDYFApFTZIICTHxvO"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "Lusa: ato II",
-        "url": "https://open.spotify.com/album/7kDPFNG3yYCLjhIElwAWJh"
+        "name": "Oi Amor ?",
+        "url": "https://open.spotify.com/album/6QsbyYsAVvVIeTiXbsbkkD"
       },
       "artists": [
         {
-          "name": "B\u00e1rbara Bandeira",
-          "url": "https://open.spotify.com/artist/4zhMand4AowXuUz4VpGiTJ"
+          "name": "Calema",
+          "url": "https://open.spotify.com/artist/6PIIKavZx20FlVKyIvb4Um"
         },
         {
-          "name": "Am\u00e1lia Rodrigues",
-          "url": "https://open.spotify.com/artist/0DBF33ctUe4yhxKP3eTcCt"
+          "name": "L\u00e9o Santana",
+          "url": "https://open.spotify.com/artist/7KVJCU4z5L4EUHILL8aMxR"
         }
       ],
-      "duration_ms": 170983,
-      "name": "Rapariga (feat. Am\u00e1lia Rodrigues)",
-      "url": "https://open.spotify.com/track/12FmYEHJy6B13Mg1THQoAG"
+      "duration_ms": 155520,
+      "name": "Oi Amor ?",
+      "url": "https://open.spotify.com/track/3XYsJ2rdHRwnZjZVDi3qML"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "De Onde Eu Venho",
+        "url": "https://open.spotify.com/album/5sDeQBhlB1Ygqbg4zq8Osj"
+      },
+      "artists": [
+        {
+          "name": "Tony Carreira",
+          "url": "https://open.spotify.com/artist/6w7nHPNj2BIGTEbRrefVyu"
+        }
+      ],
+      "duration_ms": 237213,
+      "name": "De Onde Eu Venho",
+      "url": "https://open.spotify.com/track/30CXUtg0NDaXp0xCvTiD28"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Vizinha do 1\u00b0 Andar",
+        "url": "https://open.spotify.com/album/5uIjoy5Fc7UxqegPXDExIt"
+      },
+      "artists": [
+        {
+          "name": "Vizinhos",
+          "url": "https://open.spotify.com/artist/3phiMOerdzoGRyTJ240Sxj"
+        }
+      ],
+      "duration_ms": 188615,
+      "name": "Vizinha do 1\u00b0 Andar",
+      "url": "https://open.spotify.com/track/0nvLKn3RVp68QVH1h5jVXx"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "D\u2261Z",
+        "url": "https://open.spotify.com/album/0LMnsJ0zRyzy1uGRBj7bne"
+      },
+      "artists": [
+        {
+          "name": "Diogo Pi\u00e7arra",
+          "url": "https://open.spotify.com/artist/3tOS3iTJSHwowFPRdR4Wsf"
+        },
+        {
+          "name": "Bandidos do Cante",
+          "url": "https://open.spotify.com/artist/3Yv2ZG7hKpMhJxzUbx8DpC"
+        }
+      ],
+      "duration_ms": 203400,
+      "name": "Tu e Eu (com Bandidos do Cante)",
+      "url": "https://open.spotify.com/track/2qKvjnvUzkRnN6KMI24ror"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Chuva De Amor",
+        "url": "https://open.spotify.com/album/6pJMUzRz6QHarHAV4CRbE0"
+      },
+      "artists": [
+        {
+          "name": "Calema",
+          "url": "https://open.spotify.com/artist/6PIIKavZx20FlVKyIvb4Um"
+        }
+      ],
+      "duration_ms": 230400,
+      "name": "Chuva De Amor",
+      "url": "https://open.spotify.com/track/0NUKgPv3y7seN48Ipm6HUM"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "ent\u00e3o que o mundo acabe",
+        "url": "https://open.spotify.com/album/3CNffOUQzT4BKKfknuKc2h"
+      },
+      "artists": [
+        {
+          "name": "SYRO",
+          "url": "https://open.spotify.com/artist/55axQKUUXr8LoUcKagMp5x"
+        }
+      ],
+      "duration_ms": 185481,
+      "name": "ent\u00e3o que o mundo acabe",
+      "url": "https://open.spotify.com/track/53jAJpMsWFEgoyJ5qpKdPB"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Mariana",
+        "url": "https://open.spotify.com/album/3lLLHPZN4jJwBcgW1pHxRm"
+      },
+      "artists": [
+        {
+          "name": "April Ivy",
+          "url": "https://open.spotify.com/artist/0cRXFRbq7wk9jeMO47rVVH"
+        },
+        {
+          "name": "Diogo Pi\u00e7arra",
+          "url": "https://open.spotify.com/artist/09o6FaVN8tYreNXQ8pgE4i"
+        },
+        {
+          "name": "Jimmy P",
+          "url": "https://open.spotify.com/artist/0Odg6UKDVyJQruefzF19FU"
+        }
+      ],
+      "duration_ms": 224000,
+      "name": "Verdade ou Consequ\u00eancia (feat. Diogo Pi\u00e7arra & Jimmy P)",
+      "url": "https://open.spotify.com/track/3oXgEBovf0TJBXe9yZKcT1"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Aguarela",
+        "url": "https://open.spotify.com/album/3xn6NxoK4rdQRyWndt4ylL"
+      },
+      "artists": [
+        {
+          "name": "Myles 6ix",
+          "url": "https://open.spotify.com/artist/2PGHvstK1cEjR9AX2ERq9l"
+        },
+        {
+          "name": "Teetwo",
+          "url": "https://open.spotify.com/artist/5VJa8cNehs0vBfqAEd92ar"
+        },
+        {
+          "name": "TeniTeach",
+          "url": "https://open.spotify.com/artist/79p4kSzCWg2NOxhCJtktwE"
+        }
+      ],
+      "duration_ms": 196912,
+      "name": "Aguarela",
+      "url": "https://open.spotify.com/track/7d0P02kHN2V2dD4LRFqF2S"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "TIKI TIKI TA",
+        "url": "https://open.spotify.com/album/7zhONs5GPlXUZ3oCsPnbRr"
+      },
+      "artists": [
+        {
+          "name": "Lucas Maia",
+          "url": "https://open.spotify.com/artist/38DMFcRvqwBt7yWsQmNZOr"
+        }
+      ],
+      "duration_ms": 156106,
+      "name": "TIKI TIKI TA",
+      "url": "https://open.spotify.com/track/6Ua2Yqh3hYCjLUeP589BiB"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Aus\u00eancia",
+        "url": "https://open.spotify.com/album/1nxcMoUwTDDRV03mMuVLlr"
+      },
+      "artists": [
+        {
+          "name": "Diogo Pi\u00e7arra",
+          "url": "https://open.spotify.com/artist/3tOS3iTJSHwowFPRdR4Wsf"
+        }
+      ],
+      "duration_ms": 168511,
+      "name": "Aus\u00eancia",
+      "url": "https://open.spotify.com/track/61fw9HbZEl3MXh3XhLKiEU"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Lei do Retorno",
+        "url": "https://open.spotify.com/album/6oKy4TpygzC3aPOCUVX3Ru"
+      },
+      "artists": [
+        {
+          "name": "Bia Caboz",
+          "url": "https://open.spotify.com/artist/0riQxiJoPm0Wh4M9ofN50a"
+        }
+      ],
+      "duration_ms": 179411,
+      "name": "Lei do Retorno",
+      "url": "https://open.spotify.com/track/4FCoecP6PECXmIt2b2zVHr"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Mulher Da Minha Terra",
+        "url": "https://open.spotify.com/album/2P6nZowtY8SLAhMkoOBxYU"
+      },
+      "artists": [
+        {
+          "name": "CRICI",
+          "url": "https://open.spotify.com/artist/6dJRAgJ3IKr5hP7lpWcu7d"
+        }
+      ],
+      "duration_ms": 162344,
+      "name": "Mulher Da Minha Terra",
+      "url": "https://open.spotify.com/track/1AMbWeLGPOpIwV2H4BfDOH"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Soy Louco",
+        "url": "https://open.spotify.com/album/5JO8EJ1LOaz6z8PYqgaggJ"
+      },
+      "artists": [
+        {
+          "name": "Nininho Vaz Maia",
+          "url": "https://open.spotify.com/artist/7bMt24fjCeUulKxEUyLdL6"
+        }
+      ],
+      "duration_ms": 193255,
+      "name": "Ti Marinho",
+      "url": "https://open.spotify.com/track/5lR7fJk4zXaPy8do9bNXgr"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "X\u00ea Dama",
+        "url": "https://open.spotify.com/album/47Nebu1RN8AXDGywJ2QG4J"
+      },
+      "artists": [
+        {
+          "name": "Calema",
+          "url": "https://open.spotify.com/artist/6PIIKavZx20FlVKyIvb4Um"
+        },
+        {
+          "name": "Lauana Prado",
+          "url": "https://open.spotify.com/artist/6TYimByryGphZCtwYopH0y"
+        }
+      ],
+      "duration_ms": 160943,
+      "name": "X\u00ea Dama",
+      "url": "https://open.spotify.com/track/45P31dabxkY0NzFGo4Y5Us"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "112",
+        "url": "https://open.spotify.com/album/2sVzmJD3aVBHz6AWrgAKAQ"
+      },
+      "artists": [
+        {
+          "name": "\u00c1TOA",
+          "url": "https://open.spotify.com/artist/2IK559MuWjlwxUj6zuikU7"
+        },
+        {
+          "name": "D.A.M.A",
+          "url": "https://open.spotify.com/artist/4h5zTnUibCdGWia43hOo5y"
+        }
+      ],
+      "duration_ms": 180526,
+      "name": "112",
+      "url": "https://open.spotify.com/track/3ZZmXNPMGV7xtCp6xVtewK"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
       "album": {
         "name": "PARA FALAR DE AMOR",
         "url": "https://open.spotify.com/album/6xNHF2DxjMK2pdQP2Gtnma"
@@ -1289,7 +817,427 @@
       "url": "https://open.spotify.com/track/2ohHjp1Ss8ilyVFgTRMalX"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "\u00c0 Prova De Bala",
+        "url": "https://open.spotify.com/album/1PYQlXJ5ftfztmlTlH5ShO"
+      },
+      "artists": [
+        {
+          "name": "Calema",
+          "url": "https://open.spotify.com/artist/6PIIKavZx20FlVKyIvb4Um"
+        }
+      ],
+      "duration_ms": 255867,
+      "name": "\u00c0 Prova De Bala",
+      "url": "https://open.spotify.com/track/6aC07Cjaoq2I9FPWJtdAdf"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "ISSO FAZ PARTE",
+        "url": "https://open.spotify.com/album/395Oqxmvp2dEwixXuFscAo"
+      },
+      "artists": [
+        {
+          "name": "ZARKO",
+          "url": "https://open.spotify.com/artist/39THfEzb8ivv7RVBzn39Zf"
+        }
+      ],
+      "duration_ms": 196363,
+      "name": "ISSO FAZ PARTE",
+      "url": "https://open.spotify.com/track/2g7NOUmtezG9puvIzETFC7"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Mar Alto",
+        "url": "https://open.spotify.com/album/5jvAZpAc4rvttxdg5VjbQd"
+      },
+      "artists": [
+        {
+          "name": "Lu\u00eds Trigacheiro",
+          "url": "https://open.spotify.com/artist/3Q8P5JGiCwBz7IFDoL3HcH"
+        }
+      ],
+      "duration_ms": 214400,
+      "name": "Mar Alto",
+      "url": "https://open.spotify.com/track/3h6WcBskgWW23zaCVH8dlJ"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Avisem Que Eu Cheguei",
+        "url": "https://open.spotify.com/album/1J4QrDcxhhfETVIzljTOhU"
+      },
+      "artists": [
+        {
+          "name": "Sara Correia",
+          "url": "https://open.spotify.com/artist/6CDeCfO2MlVXHhHgpK6HvA"
+        }
+      ],
+      "duration_ms": 180512,
+      "name": "Avisem Que Eu Cheguei",
+      "url": "https://open.spotify.com/track/12Cw7loqrdJdLCWCaGDSkn"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "J\u00e1 N\u00e3o Saio",
+        "url": "https://open.spotify.com/album/4iqIaovHEWSGNWtfRmRVEd"
+      },
+      "artists": [
+        {
+          "name": "\u00c1TOA",
+          "url": "https://open.spotify.com/artist/2IK559MuWjlwxUj6zuikU7"
+        },
+        {
+          "name": "Vizinhos",
+          "url": "https://open.spotify.com/artist/3phiMOerdzoGRyTJ240Sxj"
+        }
+      ],
+      "duration_ms": 201156,
+      "name": "J\u00e1 N\u00e3o Saio",
+      "url": "https://open.spotify.com/track/082OgsZCbOvptVV5p5t6fV"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Sem Fim",
+        "url": "https://open.spotify.com/album/5LmlpBb1MwTy0JtFnVPWS5"
+      },
+      "artists": [
+        {
+          "name": "Os Alentons",
+          "url": "https://open.spotify.com/artist/4l0cDeXPYEksWKHCk424K2"
+        }
+      ],
+      "duration_ms": 176386,
+      "name": "Sem Fim",
+      "url": "https://open.spotify.com/track/5NvzxLYeQU9DiJ08wR7rDL"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "S\u00f3 Meio Disco",
+        "url": "https://open.spotify.com/album/0UlcJI1JPgzrx4jdTbpwc4"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o S\u00f3",
+          "url": "https://open.spotify.com/artist/3iDVVJyqrMCzLkV5s4x1he"
+        },
+        {
+          "name": "Tiago Nogueira",
+          "url": "https://open.spotify.com/artist/4eGX5Ukp5TPGJGYVmC91UF"
+        }
+      ],
+      "duration_ms": 211024,
+      "name": "S\u00f3 Sei Desarrumar",
+      "url": "https://open.spotify.com/track/5H83yG6Ejggt6KMspkStOZ"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Entre 4 Paredes",
+        "url": "https://open.spotify.com/album/5TEO2qtvIKGmLwv14vvQsR"
+      },
+      "artists": [
+        {
+          "name": "Fernando Daniel",
+          "url": "https://open.spotify.com/artist/3Cpjz5dY9HNR41QuMn3oYC"
+        }
+      ],
+      "duration_ms": 240624,
+      "name": "Entre 4 Paredes",
+      "url": "https://open.spotify.com/track/1lSajwsQw7r9HmP2y5qkiS"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "At\u00e9 Quando",
+        "url": "https://open.spotify.com/album/2w9i9g4EzNutaoOodrzQbU"
+      },
+      "artists": [
+        {
+          "name": "GNTK",
+          "url": "https://open.spotify.com/artist/7u624YO8mvaIZBR63Ixfx0"
+        }
+      ],
+      "duration_ms": 200844,
+      "name": "At\u00e9 Quando",
+      "url": "https://open.spotify.com/track/5m4yudvbVhkdzkKV9kuExy"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "tenho saudades de casa",
+        "url": "https://open.spotify.com/album/6YUOHV3URPQPfUMFI68t3d"
+      },
+      "artists": [
+        {
+          "name": "Nena",
+          "url": "https://open.spotify.com/artist/561qBVd91ZPE9yCURXt7BB"
+        }
+      ],
+      "duration_ms": 188000,
+      "name": "tenho saudades de casa",
+      "url": "https://open.spotify.com/track/6jEiqzJHHz7TpooAPr6bFg"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "\u00d3 Miu Amor!",
+        "url": "https://open.spotify.com/album/5z8zFzzKaxds2ibuFVozZb"
+      },
+      "artists": [
+        {
+          "name": "Pedro Gon\u00e7alves",
+          "url": "https://open.spotify.com/artist/234hezB1llSvVZqgtLVdzf"
+        },
+        {
+          "name": "Pauliteiros de Miranda (Beiladores de Picuote)",
+          "url": "https://open.spotify.com/artist/6GP5MHV1AhH5SLwntr1t7e"
+        }
+      ],
+      "duration_ms": 235133,
+      "name": "\u00d3 Miu Amor!",
+      "url": "https://open.spotify.com/track/3VRpnJwXZacoPeTCNnL5Rv"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "A Menos Um Amor de Ti",
+        "url": "https://open.spotify.com/album/1WMIVFZ4Uz78pQId9xi8tz"
+      },
+      "artists": [
+        {
+          "name": "SYRO",
+          "url": "https://open.spotify.com/artist/55axQKUUXr8LoUcKagMp5x"
+        }
+      ],
+      "duration_ms": 207413,
+      "name": "A Menos Um Amor de Ti",
+      "url": "https://open.spotify.com/track/3fPCUfoRxaUPNYhGPFdg1w"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Onde Vamos?",
+        "url": "https://open.spotify.com/album/0h6pGfMzRSriJLS7RJfG6n"
+      },
+      "artists": [
+        {
+          "name": "Bruno Fernandes",
+          "url": "https://open.spotify.com/artist/5WxWRIaRwDA86oYEHgXSIa"
+        }
+      ],
+      "duration_ms": 225384,
+      "name": "Onde Vamos?",
+      "url": "https://open.spotify.com/track/5N7ON0cGkdr4uCOyjhDMOj"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Amanh\u00e3",
+        "url": "https://open.spotify.com/album/3CBIivFqiwG0zZvfFdSkei"
+      },
+      "artists": [
+        {
+          "name": "Beatriz Ros\u00e1rio",
+          "url": "https://open.spotify.com/artist/1IJF0z5AWZ3GF0If3CrWvl"
+        }
+      ],
+      "duration_ms": 146046,
+      "name": "Amanh\u00e3",
+      "url": "https://open.spotify.com/track/3ttlA0HnLLiBxWVKmGNXU5"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Ser Em V\u00e3o",
+        "url": "https://open.spotify.com/album/0OqU57ARIzSvvBj6J4lQmK"
+      },
+      "artists": [
+        {
+          "name": "Rafael Alves",
+          "url": "https://open.spotify.com/artist/0MosZGzhsnMT97jKP2ot1P"
+        }
+      ],
+      "duration_ms": 142416,
+      "name": "Ser Em V\u00e3o",
+      "url": "https://open.spotify.com/track/6MZB3t2qjb5Cf3w6njgNl6"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "H\u00e1 Sempre Lugar Para Ti",
+        "url": "https://open.spotify.com/album/3Zl6Llb5t9BVJidWAsHGce"
+      },
+      "artists": [
+        {
+          "name": "Os Azeitonas",
+          "url": "https://open.spotify.com/artist/580DM82FybhvbJYUtEjkEz"
+        }
+      ],
+      "duration_ms": 188200,
+      "name": "H\u00e1 Sempre Lugar Para Ti",
+      "url": "https://open.spotify.com/track/6hFxueylukSbvrlak5jMK8"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Legacy (Deluxe)",
+        "url": "https://open.spotify.com/album/23IaSeBwSf0EsBHKcIAlgY"
+      },
+      "artists": [
+        {
+          "name": "Nelson Freitas",
+          "url": "https://open.spotify.com/artist/6yWyIM8jA96kl3jlCXpabB"
+        },
+        {
+          "name": "Ana Moura",
+          "url": "https://open.spotify.com/artist/5HjL8Wcg8TdKTABDci2mB7"
+        }
+      ],
+      "duration_ms": 178064,
+      "name": "Terra Doce",
+      "url": "https://open.spotify.com/track/5Tm7BKI4noCygv0f4RAFpn"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Carolina",
+        "url": "https://open.spotify.com/album/1KoMp6IYBijIpKndBOjwlL"
+      },
+      "artists": [
+        {
+          "name": "Descendentes",
+          "url": "https://open.spotify.com/artist/5DpVZE4NH0yveH86S2gcjh"
+        }
+      ],
+      "duration_ms": 157026,
+      "name": "Carolina",
+      "url": "https://open.spotify.com/track/3xuStpg6tiDQWLuuZN2NT2"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Rainha de Papel",
+        "url": "https://open.spotify.com/album/1MmV85ddHKun0Xkktt1rSM"
+      },
+      "artists": [
+        {
+          "name": "S. PEDRO",
+          "url": "https://open.spotify.com/artist/5k3R2vdBtoL88QHXGqZN56"
+        }
+      ],
+      "duration_ms": 211691,
+      "name": "Rainha de Papel",
+      "url": "https://open.spotify.com/track/5mOtD4gOJHoNgU5UHVNJAR"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Malh\u00e3o do Beijo",
+        "url": "https://open.spotify.com/album/2k98m8X6J3oErWlGuCboTe"
+      },
+      "artists": [
+        {
+          "name": "Sons do Minho",
+          "url": "https://open.spotify.com/artist/0VPSCvYe475S6urqKISZoI"
+        }
+      ],
+      "duration_ms": 222560,
+      "name": "Malh\u00e3o do Beijo",
+      "url": "https://open.spotify.com/track/54YRLw6U2Xn2XfX5kVXAGT"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Ver\u00e3o",
+        "url": "https://open.spotify.com/album/0Xhs68lKAlMj5UdTBo6GY8"
+      },
+      "artists": [
+        {
+          "name": "Afonso Dubraz",
+          "url": "https://open.spotify.com/artist/1krhmZyrplaD7bcGcYviSe"
+        },
+        {
+          "name": "Lu\u00eds Trigacheiro",
+          "url": "https://open.spotify.com/artist/3Q8P5JGiCwBz7IFDoL3HcH"
+        }
+      ],
+      "duration_ms": 194482,
+      "name": "Ver\u00e3o",
+      "url": "https://open.spotify.com/track/3Q8OsGmIiJfFxGMB1Ley0u"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Vagar",
+        "url": "https://open.spotify.com/album/6UwzXJ3kdJKrxxIjjbmXT5"
+      },
+      "artists": [
+        {
+          "name": "Buba Espinho",
+          "url": "https://open.spotify.com/artist/3B6lsop4CFEdGzlCksiL6R"
+        }
+      ],
+      "duration_ms": 168213,
+      "name": "Vagar",
+      "url": "https://open.spotify.com/track/1jqUT9CosMqmbxkZraZXpc"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Tudo Bem",
+        "url": "https://open.spotify.com/album/1l5m2gM0buogA2siHQBcom"
+      },
+      "artists": [
+        {
+          "name": "GNTK",
+          "url": "https://open.spotify.com/artist/7u624YO8mvaIZBR63Ixfx0"
+        }
+      ],
+      "duration_ms": 222192,
+      "name": "Tudo Bem",
+      "url": "https://open.spotify.com/track/4ZkYWrimiWSN5lZuIebLpd"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Vida T\u00e3o Estranha",
+        "url": "https://open.spotify.com/album/7aVeZdh1mvYS7fos2TPduo"
+      },
+      "artists": [
+        {
+          "name": "Resistencia",
+          "url": "https://open.spotify.com/artist/4irQFOvJpHzEz71jyEpJ7I"
+        }
+      ],
+      "duration_ms": 275600,
+      "name": "Vida T\u00e3o Estranha",
+      "url": "https://open.spotify.com/track/3NvZphyPKq6IV0k8uIAqaw"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Quebranto",
+        "url": "https://open.spotify.com/album/05qf2ghTPLyKUX2p9pkylE"
+      },
+      "artists": [
+        {
+          "name": "IOLANDA",
+          "url": "https://open.spotify.com/artist/37VYsW0OfWchi5qpCDOv1b"
+        }
+      ],
+      "duration_ms": 198670,
+      "name": "Dei-te a Minha M\u00e3o",
+      "url": "https://open.spotify.com/track/7acTRQ3bpDo2B4k2eSep9S"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
       "album": {
         "name": "As Coisas Mais Lindas",
         "url": "https://open.spotify.com/album/4bcESBW9Altd4nYxVIYqbW"
@@ -1305,28 +1253,68 @@
       "url": "https://open.spotify.com/track/2Q2h6whOKs095Q4G9z8I1E"
     },
     {
-      "added_at": "2026-12-11 00:00:15",
+      "added_at": "2026-12-18 00:00:38",
       "album": {
-        "name": "Deixa Doer",
-        "url": "https://open.spotify.com/album/58EHe5gxvijrBVl1CsTcTi"
+        "name": "Outro Algu\u00e9m",
+        "url": "https://open.spotify.com/album/6rf2BnZutHJK04IhlyLedV"
       },
       "artists": [
         {
-          "name": "M1ke",
-          "url": "https://open.spotify.com/artist/3tQ4msrV9tC9rzrAUK3mdv"
-        },
-        {
-          "name": "Beatriz Fel\u00edcio",
-          "url": "https://open.spotify.com/artist/6nZmaIuTbjARpkPABXWu8T"
-        },
-        {
-          "name": "LilBoy Bruce",
-          "url": "https://open.spotify.com/artist/7tXm14yok4jpYlP6RB5QMn"
+          "name": "Nayra Mirella",
+          "url": "https://open.spotify.com/artist/2I7XfmIcxcr0mVB2llZNb1"
         }
       ],
-      "duration_ms": 194662,
-      "name": "Deixa Doer",
-      "url": "https://open.spotify.com/track/4ba1ODbItagL18R4D6Ozk6"
+      "duration_ms": 174315,
+      "name": "Outro Algu\u00e9m",
+      "url": "https://open.spotify.com/track/0HrhrmusAxC9Rc4Mh2PyVF"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Deixa Chover",
+        "url": "https://open.spotify.com/album/6dpmATPQH1tAdZFqtCiCfV"
+      },
+      "artists": [
+        {
+          "name": "Joana Banza",
+          "url": "https://open.spotify.com/artist/43JJyX15QTzYIGYNPvWHtg"
+        }
+      ],
+      "duration_ms": 172424,
+      "name": "Deixa Chover",
+      "url": "https://open.spotify.com/track/0A6lV4Li3IP13fd7dHsYId"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "QUANDO CHORO \u00c9 PRA CHORAR",
+        "url": "https://open.spotify.com/album/6E4bgvp0xCqrYiJszQXFju"
+      },
+      "artists": [
+        {
+          "name": "pikika",
+          "url": "https://open.spotify.com/artist/2l9cXS6ljQtg4wOGYR94WN"
+        }
+      ],
+      "duration_ms": 206000,
+      "name": "QUANDO CHORO \u00c9 PRA CHORAR",
+      "url": "https://open.spotify.com/track/65kqhQ1MG1fnQeM2jBydHG"
+    },
+    {
+      "added_at": "2026-12-18 00:00:38",
+      "album": {
+        "name": "Pequenina Estrela",
+        "url": "https://open.spotify.com/album/2vvSTOaS8JQDK6ZozDofUG"
+      },
+      "artists": [
+        {
+          "name": "Joana Alegre",
+          "url": "https://open.spotify.com/artist/3cNMSW7AIN2WILAlRBU2cX"
+        }
+      ],
+      "duration_ms": 181000,
+      "name": "Pequenina Estrela",
+      "url": "https://open.spotify.com/track/3lNhvURUnoUvmiXTVQpaMo"
     }
   ],
   "unique_name": "Pop PT",

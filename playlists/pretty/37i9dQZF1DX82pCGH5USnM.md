@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82pCGH5USnM.md) - [plain]
 
 > Soft house music for your laidback moments.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,548,949 likes - 254 songs - 10 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,549,097 likes - 254 songs - 10 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -263,4 +263,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82pCGH5USnM.md) - [plain]
 | 253 | [In a different light](https://open.spotify.com/track/2hc7WvRjUjAesaK8Yo5x2t) | [Phoenix Rouge](https://open.spotify.com/artist/2TDqzjJabNAMFL4CCH4WiM) | [In a different light](https://open.spotify.com/album/5EnO4yqsKvpFsqZbielPTQ) | 2:27 |
 | 254 | [Talk to Me](https://open.spotify.com/track/7N2owRWLVbvf6bUbjmhqMj) | [Lynn Valley Forest Club](https://open.spotify.com/artist/7H45BHV17knhQ0wkIWf42V) | [Talk to Me](https://open.spotify.com/album/221QFiXWytGmoBWdEMTQR6) | 2:09 |
 
-Snapshot ID: `AAAAAGV/FLiQQATNh5IDlPHkYphT+g3D`
+Snapshot ID: `AAAAANEG+zWE69eQxEoJLgWSJuwpY8F1`

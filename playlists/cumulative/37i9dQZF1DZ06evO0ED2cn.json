@@ -23,6 +23,24 @@
     },
     {
       "album": {
+        "name": "\u300e\u3051\u3044\u304a\u3093! \u30e9\u30a4\u30d6\u30a4\u30d9\u30f3\u30c8 \uff5e\u30ec\u30c3\u30c4\u30b4\u30fc!\uff5e\u300fLIVE CD! (\u901a\u5e38\u76e4)",
+        "url": "https://open.spotify.com/album/3FXCJbzebkCQu6BLYHoZyH"
+      },
+      "artists": [
+        {
+          "name": "Ho - Kago Tea Time",
+          "url": "https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 252373,
+      "name": "Cagayake!GIRLS - \u30e9\u30a4\u30d6\u30a4\u30d9\u30f3\u30c8 \uff5e\u30ec\u30c3\u30c4\u30b4\u30fc!\uff5eVer.",
+      "url": "https://open.spotify.com/track/4oPR1gqBKNcuYLzZBDJvq3"
+    },
+    {
+      "album": {
         "name": "\u300e\u3051\u3044\u304a\u3093\uff01 \u30e9\u30a4\u30d6\u30a4\u30d9\u30f3\u30c8 \uff5e\u30ec\u30c3\u30c4\u30b4\u30fc\uff01\uff5e\u300fLIVE\uff01(\u901a\u5e38\u76e4)",
         "url": "https://open.spotify.com/album/0bVKgzWqiDlGUAmFNpZMkH"
       },
@@ -34,7 +52,7 @@
       ],
       "date_added": "2025-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 252373,
       "name": "Cagayake!GIRLS(\u30e9\u30a4\u30d6\u30a4\u30d9\u30f3\u30c8 \uff5e\u30ec\u30c3\u30c4\u30b4\u30fc\uff01\uff5eVer.)",
       "url": "https://open.spotify.com/track/0Pgn8dkm4HdQz71MaklXW3"
@@ -1140,6 +1158,24 @@
     {
       "album": {
         "name": "\u653e\u8ab2\u5f8c\u30c6\u30a3\u30fc\u30bf\u30a4\u30e0 in MOVIE",
+        "url": "https://open.spotify.com/album/2qnSDrKiyLozqddkjXlYgC"
+      },
+      "artists": [
+        {
+          "name": "Ho - Kago Tea Time",
+          "url": "https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244080,
+      "name": "\u4e94\u6708\u96e820\u30e9\u30d6 - \u6620\u753b\u300c\u3051\u3044\u304a\u3093!\u300dMix",
+      "url": "https://open.spotify.com/track/6x6kCtn66lNhc0jSZ5cBy6"
+    },
+    {
+      "album": {
+        "name": "\u653e\u8ab2\u5f8c\u30c6\u30a3\u30fc\u30bf\u30a4\u30e0 in MOVIE",
         "url": "https://open.spotify.com/album/695pi7Np9dqibVEKaM9HOM"
       },
       "artists": [
@@ -1150,7 +1186,7 @@
       ],
       "date_added": "2025-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 244080,
       "name": "\u4e94\u6708\u96e820\u30e9\u30d6(\u6620\u753b\u300c\u3051\u3044\u304a\u3093!\u300dMix)",
       "url": "https://open.spotify.com/track/1fXj8tNK06PRelTDhABigF"

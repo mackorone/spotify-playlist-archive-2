@@ -1,12 +1,12 @@
 {
   "description": "No tags, no labels - just free form. Cover: Alewya",
-  "num_followers": 180899,
+  "num_followers": 180894,
   "original_name": "Free Form",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANQS7RsKe2QppWIUGf92AKLnfkL5",
+  "snapshot_id": "AAAAAPOAhhlbdPLLh7iz3PMt1fToVRav",
   "tracks": [
     {
       "added_at": "2026-05-28 23:00:52",
@@ -623,26 +623,6 @@
     {
       "added_at": "2026-05-28 23:00:52",
       "album": {
-        "name": "Didn't Wanna Know",
-        "url": "https://open.spotify.com/album/0q0zgzjWc0CJG2aBEWLU3D"
-      },
-      "artists": [
-        {
-          "name": "Luke Gomm",
-          "url": "https://open.spotify.com/artist/5n1DsrQDgo9Dqav2BZUeuB"
-        },
-        {
-          "name": "LZee",
-          "url": "https://open.spotify.com/artist/3HnjTikMlwQmZt88pd5ONe"
-        }
-      ],
-      "duration_ms": 139706,
-      "name": "Didn't Wanna Know",
-      "url": "https://open.spotify.com/track/6Gv8cu0sIg0scwXW6trU5b"
-    },
-    {
-      "added_at": "2026-05-28 23:00:52",
-      "album": {
         "name": "Chameleon",
         "url": "https://open.spotify.com/album/5ME2rABxMciklKhCnrWYaY"
       },
@@ -659,6 +639,26 @@
       "duration_ms": 146719,
       "name": "Chameleon",
       "url": "https://open.spotify.com/track/1EcXdrJ3qgbgHiPR2wZyRe"
+    },
+    {
+      "added_at": "2026-05-28 23:00:52",
+      "album": {
+        "name": "Didn't Wanna Know",
+        "url": "https://open.spotify.com/album/0q0zgzjWc0CJG2aBEWLU3D"
+      },
+      "artists": [
+        {
+          "name": "Luke Gomm",
+          "url": "https://open.spotify.com/artist/5n1DsrQDgo9Dqav2BZUeuB"
+        },
+        {
+          "name": "LZee",
+          "url": "https://open.spotify.com/artist/3HnjTikMlwQmZt88pd5ONe"
+        }
+      ],
+      "duration_ms": 139706,
+      "name": "Didn't Wanna Know",
+      "url": "https://open.spotify.com/track/6Gv8cu0sIg0scwXW6trU5b"
     },
     {
       "added_at": "2026-05-28 23:00:52",
@@ -739,8 +739,8 @@
     {
       "added_at": "2026-05-28 23:00:52",
       "album": {
-        "name": "Figures On The Wall",
-        "url": "https://open.spotify.com/album/6hY9QAvmK9VgXrknFcLFqi"
+        "name": "Figure It Out",
+        "url": "https://open.spotify.com/album/6hXhIGninvkhV0kOOFZuMD"
       },
       "artists": [
         {
@@ -748,9 +748,9 @@
           "url": "https://open.spotify.com/artist/4D35LiRbeEHboAHa0bYUJb"
         }
       ],
-      "duration_ms": 182546,
-      "name": "Figures On The Wall",
-      "url": "https://open.spotify.com/track/5gtVkK1PFQ7kMDfddHxMuH"
+      "duration_ms": 191706,
+      "name": "Figure It Out",
+      "url": "https://open.spotify.com/track/1rCx6JsPW5DP31O5DoVN3C"
     },
     {
       "added_at": "2026-05-28 23:00:52",
@@ -835,8 +835,8 @@
     {
       "added_at": "2026-05-28 23:00:52",
       "album": {
-        "name": "Figure It Out",
-        "url": "https://open.spotify.com/album/6hXhIGninvkhV0kOOFZuMD"
+        "name": "Figures On The Wall",
+        "url": "https://open.spotify.com/album/6hY9QAvmK9VgXrknFcLFqi"
       },
       "artists": [
         {
@@ -844,9 +844,9 @@
           "url": "https://open.spotify.com/artist/4D35LiRbeEHboAHa0bYUJb"
         }
       ],
-      "duration_ms": 191706,
-      "name": "Figure It Out",
-      "url": "https://open.spotify.com/track/1rCx6JsPW5DP31O5DoVN3C"
+      "duration_ms": 182546,
+      "name": "Figures On The Wall",
+      "url": "https://open.spotify.com/track/5gtVkK1PFQ7kMDfddHxMuH"
     },
     {
       "added_at": "2026-05-28 23:00:52",
@@ -1067,18 +1067,18 @@
     {
       "added_at": "2026-05-28 23:00:52",
       "album": {
-        "name": "WHITE NOISE",
-        "url": "https://open.spotify.com/album/1Ed7eYD0Z6o1BZU5p5mjtd"
+        "name": "Know Yourself",
+        "url": "https://open.spotify.com/album/7nlEUHiivhC4V9mbmLcDdX"
       },
       "artists": [
         {
-          "name": "Monster Florence",
-          "url": "https://open.spotify.com/artist/2HSKYZUpx7rynGKcOI46e9"
+          "name": "Kae Tempest",
+          "url": "https://open.spotify.com/artist/1YcprGtF13BYCZQK9jYPEw"
         }
       ],
-      "duration_ms": 192982,
-      "name": "WHITE NOISE",
-      "url": "https://open.spotify.com/track/5HT8TOYAhw3sfvqZowrVMH"
+      "duration_ms": 160113,
+      "name": "Know Yourself",
+      "url": "https://open.spotify.com/track/3CZrKsC8qiP6byNgqKXEfV"
     }
   ],
   "unique_name": "Free Form",

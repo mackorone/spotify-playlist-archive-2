@@ -1,10 +1,10 @@
 pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7AqyNZFu97s.md) - [plain](/playlists/plain/37i9dQZF1DX7AqyNZFu97s) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DX7AqyNZFu97s)
 
-### [Fresh Finds UK & IE Best of 2026](https://open.spotify.com/playlist/37i9dQZF1DX7AqyNZFu97s)
+### [Fresh Finds UK & IE: Class of 2026](https://open.spotify.com/playlist/37i9dQZF1DX7AqyNZFu97s)
 
 > Presenting the biggest tracks from the class of 2026.
 
-[Spotify](https://open.spotify.com/user/spotify) - 40,124 likes - 75 songs - 4 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 40,134 likes - 75 songs - 4 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7AqyNZFu97s.md) - [plain]
 | 74 | [1999](https://open.spotify.com/track/1XPlYPulzYQJ0JEi8xmzN9) | [sahara](https://open.spotify.com/artist/1k0rALDJlsAbgWqn7jMlLY) | [4thesoul](https://open.spotify.com/album/2Xd37loPEzY9o8C9cwkpl9) | 3:11 |
 | 75 | [2026](https://open.spotify.com/track/1LZX6iUlpK8tuPs1nx2Cdy) | [Gbnga](https://open.spotify.com/artist/1ZbrCYB8p8VyeTxH5YnEqZ) | [2026](https://open.spotify.com/album/1O1WoIaT456pONc2cKWX83) | 2:01 |
 
-Snapshot ID: `AAAAAIRNjIj/7LnWek813siU5h1W6Zou`
+Snapshot ID: `AAAAAAP8iVinJxlVV3uN59DJw3HdH+6F`

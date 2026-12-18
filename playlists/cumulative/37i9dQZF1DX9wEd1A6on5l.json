@@ -10748,7 +10748,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 145131,
       "name": "Kiss",
       "url": "https://open.spotify.com/track/085AjS4jtETkwqQ6uvIIIk"
@@ -10938,6 +10938,28 @@
       "duration_ms": 193274,
       "name": "Koo Koo Fun (feat. Tiwa Savage & DJ Maphorisa)",
       "url": "https://open.spotify.com/track/3mO0E6D3BsdBLjDCImi65H"
+    },
+    {
+      "album": {
+        "name": "SWAGUU (DELUXE)",
+        "url": "https://open.spotify.com/album/7hJoEolpazuYeutOKmYwa0"
+      },
+      "artists": [
+        {
+          "name": "Seyi Vibez",
+          "url": "https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx"
+        },
+        {
+          "name": "Burna Boy",
+          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146916,
+      "name": "Korin (feat. Burna Boy)",
+      "url": "https://open.spotify.com/track/3DeUqiIXw3wKmSdBnkHcBT"
     },
     {
       "album": {
@@ -11932,6 +11954,40 @@
       "duration_ms": 160134,
       "name": "Loyal",
       "url": "https://open.spotify.com/track/01pAPjpO2BBDAWG4yGs6uA"
+    },
+    {
+      "album": {
+        "name": "MOTION I",
+        "url": "https://open.spotify.com/album/7qwUtCcTxwqEFrGv10w5PD"
+      },
+      "artists": [
+        {
+          "name": "Peruzzi",
+          "url": "https://open.spotify.com/artist/5ywjxFhmhHGQBsK3DundNf"
+        },
+        {
+          "name": "Zlatan",
+          "url": "https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep"
+        },
+        {
+          "name": "Shoday",
+          "url": "https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW"
+        },
+        {
+          "name": "Kidd Carder",
+          "url": "https://open.spotify.com/artist/3XpBO9TZxfQtfKXg8guWYI"
+        },
+        {
+          "name": "Davido",
+          "url": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184941,
+      "name": "LOYAL",
+      "url": "https://open.spotify.com/track/6kMwAwNJWywcboIgAMNrrd"
     },
     {
       "album": {
@@ -15080,7 +15136,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 133714,
       "name": "Outside",
       "url": "https://open.spotify.com/track/7hX5sPNowvaye8PiecIjJ9"
@@ -20374,7 +20430,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 152307,
       "name": "WHINE AM",
       "url": "https://open.spotify.com/track/5lwndk3Nh38L9Ake3QdyPh"

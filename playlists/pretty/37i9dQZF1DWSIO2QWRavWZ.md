@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSIO2QWRavWZ.md) - [plain]
 
 > New music from your favorite women\.  Cover: Qui
 
-[Spotify](https://open.spotify.com/user/spotify) - 234,271 likes - 200 songs - 10 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 234,274 likes - 200 songs - 10 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSIO2QWRavWZ.md) - [plain]
 | 9 | [At Last I Am Free](https://open.spotify.com/track/6AmiXOSYmfM9di5gVnRe9i) | [Lianne La Havas](https://open.spotify.com/artist/2RP4pPHTXlQpDnO9LvR7Yt) | [At Last I Am Free](https://open.spotify.com/album/3YBupoKw1SYMPt7AXggD4Z) | 4:02 |
 | 10 | [Over and Over](https://open.spotify.com/track/1nxrZb6CTpxdajFn2NhpQx) | [Ella Mai](https://open.spotify.com/artist/7HkdQ0gt53LP4zmHsL0nap) | [3two](https://open.spotify.com/album/4TvpmzHgr2UqniQChY2dxn) | 4:02 |
 | 11 | [African Love Story \(From Children of Blood and Bone\)](https://open.spotify.com/track/1hZZUYSBu8xpyTGxgsI8Wn) | [Tems](https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq), [Children of Blood and Bone \(Original Motion Picture Soundtrack\)](https://open.spotify.com/artist/3MZ6lG1KXPRbhjCuAxGr0x) | [African Love Story \(From Children of Blood and Bone\)](https://open.spotify.com/album/3gatJjBKQfFZlRKLW0TUX6) | 3:02 |
-| 12 | [HONEYMOON Remix \(with Craig David\)](https://open.spotify.com/track/5GpN4aH67xZ28HvpvmD1LI) | [Parisalexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV), [Craig David](https://open.spotify.com/artist/2JyWXPbkqI5ZJa3gwqVa0c) | [HONEYMOON Remix \(with Craig David\)](https://open.spotify.com/album/737OIezy5ApYIKSsl9zlpA) | 2:51 |
+| 12 | [HONEYMOON Remix \(with Craig David\)](https://open.spotify.com/track/5GpN4aH67xZ28HvpvmD1LI) | [Paris Alexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV), [Craig David](https://open.spotify.com/artist/2JyWXPbkqI5ZJa3gwqVa0c) | [HONEYMOON Remix \(with Craig David\)](https://open.spotify.com/album/737OIezy5ApYIKSsl9zlpA) | 2:51 |
 | 13 | [Wash \(feat\. HILLARI\)](https://open.spotify.com/track/6vQqtIxxXg8MiIHEhQaFNO) | [Tori Kelly](https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr), [HILLARI](https://open.spotify.com/artist/1bEzbwo8LkrDN0imp4dkEM) | [Wash \(feat\. HILLARI\)](https://open.spotify.com/album/3AW3TheYh6k1F1YWRUnsBb) | 3:13 |
 | 14 | [Everybody](https://open.spotify.com/track/4qEUAEtoj67vy2VoflR6CJ) | [Chrystel](https://open.spotify.com/artist/256du56ykQ0aoQBdKFCDH0) | [Soundtrack de la vie](https://open.spotify.com/album/0JyahBHXnmrEQbrGwNwm3V) | 1:26 |
 | 15 | [Yeeha](https://open.spotify.com/track/1POaAJ2xIIxPJPbrN72LyW) | [LAYA](https://open.spotify.com/artist/7JNff2HS8nrk3x0VZ5pT2X) | [Yeeha](https://open.spotify.com/album/42jVIJiwgF0PxX0mcJAFgB) | 3:59 |
@@ -70,7 +70,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSIO2QWRavWZ.md) - [plain]
 | 60 | [Why](https://open.spotify.com/track/4clrm9D9tO72yE2eNFRMDP) | [NNAVY](https://open.spotify.com/artist/3X9xtTCJtryAoqsSMKCzXu) | [I'll Wait For You](https://open.spotify.com/album/1gC8fKOA5RnJpvREjwtr9Z) | 2:50 |
 | 61 | [Caffeine](https://open.spotify.com/track/1f7wOMiAv4Pt80YCwuqXaz) | [Tia Gordon](https://open.spotify.com/artist/5rXNmuTfaGC8hw0JEQOpLc) | [Caffeine](https://open.spotify.com/album/66z1FARiSKLUnbO31Hfo5Z) | 3:02 |
 | 62 | [Crawl](https://open.spotify.com/track/76KN8Y6260PMoHVMhWhm3K) | [GAWD](https://open.spotify.com/artist/23BIYcWDJsaIqWoNSmljS6), [Duckwrth](https://open.spotify.com/artist/6I3MElirhT5t6Kf7p0hGk9) | [PHATTER](https://open.spotify.com/album/5zBPstEEPrgw80d4aTMxGK) | 3:40 |
-| 63 | [HOLD THE LIGHT](https://open.spotify.com/track/7AlJSm5GQAIe6y4xKToiU9) | [Parisalexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV) | [HOLD THE LIGHT](https://open.spotify.com/album/44KPaVDcs5MjqlpBDzXNis) | 3:02 |
+| 63 | [HOLD THE LIGHT](https://open.spotify.com/track/7AlJSm5GQAIe6y4xKToiU9) | [Paris Alexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV) | [HOLD THE LIGHT](https://open.spotify.com/album/44KPaVDcs5MjqlpBDzXNis) | 3:02 |
 | 64 | [Unforgettable](https://open.spotify.com/track/5bKQbcGv7lf1RmWMmwhwAr) | [Limage](https://open.spotify.com/artist/7uezObA5zpd0BUDsxnQ0Y6), [MALIKAA](https://open.spotify.com/artist/3TXjnAw0sg1VVdnR9fGdBs) | [Unforgettable](https://open.spotify.com/album/3U0iFsB1yhNCXJx4uh8YhK) | 2:27 |
 | 65 | [777](https://open.spotify.com/track/5Zdmo29jB3S04ysRnWDvKu) | [Jade Novah](https://open.spotify.com/artist/7HvZ0wFF6TW2kxX8AVVY3K) | [777](https://open.spotify.com/album/2PdCEAk1tEidWzz4CDkpv6) | 3:10 |
 | 66 | [Somebody Like You](https://open.spotify.com/track/2H4xJkvbZqSMzKDW5nhB3b) | [Luna Elle](https://open.spotify.com/artist/76FMyQJ8BGZA762QQc0X8Q) | [RSVP](https://open.spotify.com/album/5eOJiOL31cpDL5Aus9gTt5) | 3:10 |
@@ -119,7 +119,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSIO2QWRavWZ.md) - [plain]
 | 109 | [Pillow Fight](https://open.spotify.com/track/21Z76eAc2DWtBU4I3nYeAG) | [Tinashe](https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD) | [Pillow Fight / I’d Rather Be Alone](https://open.spotify.com/album/6X5U4xElXdT0V15Wvmn7Uv) | 2:21 |
 | 110 | [Pressure \(feat\. Leon Thomas\)](https://open.spotify.com/track/2SbaSh8uSihvojWAuhhovp) | [Ayra Starr](https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Starrgirl](https://open.spotify.com/album/2xLmXWgnyK0bUBoqq17Mma) | 2:24 |
 | 111 | [Here They Come II](https://open.spotify.com/track/6UKlx3FPcxDujf4r3MI4hT) | [Tanerélle](https://open.spotify.com/artist/1r1n66Rkx4fzNCIUQhS6OH), [MAUIMØON](https://open.spotify.com/artist/6YrLXeCHt4gjrGx6cLCd4b) | [Here They Come II](https://open.spotify.com/album/49MuMZHqKMfILrUtUOfuFs) | 3:07 |
-| 112 | [HONEYMOON](https://open.spotify.com/track/3MGuSdChxG0ejAS6Erbshd) | [Parisalexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV) | [HONEYMOON](https://open.spotify.com/album/2MB8L7pWjQ99nF9If8JTmY) | 2:51 |
+| 112 | [HONEYMOON](https://open.spotify.com/track/3MGuSdChxG0ejAS6Erbshd) | [Paris Alexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV) | [HONEYMOON](https://open.spotify.com/album/2MB8L7pWjQ99nF9If8JTmY) | 2:51 |
 | 113 | [Fly \(Someone You Love\)](https://open.spotify.com/track/46FIsUouswpvnkTOWcdvH6) | [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [SALIMATA](https://open.spotify.com/artist/7jS2ex4JC0DiFtMfh417jD) | [Fly \(Someone You Love\)](https://open.spotify.com/album/3EoQGYD5eejrP431tqxgJ8) | 3:34 |
 | 114 | [Gentlewoman](https://open.spotify.com/track/5D3bHecBBMUXUYZcgBvySo) | [Cleo Sol](https://open.spotify.com/artist/3ETLPQkcEd7z4k3IbZmXMq) | [Gentlewoman](https://open.spotify.com/album/3zjcu4Ejw43pByGix5kUSU) | 4:00 |
 | 115 | [chuuuuurch](https://open.spotify.com/track/2EcLXurcaewiQzrUXi7L0F) | [Dawn Richard](https://open.spotify.com/artist/6pSsE5y0uJMwYj83KrPyf9), [Anjelika Jelly Joseph](https://open.spotify.com/artist/2nuE9rQG1CdFcI2VtoEFJt) | [chuuuuurch](https://open.spotify.com/album/5XKNU7jguaD5jb8nzCdokL) | 3:51 |
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSIO2QWRavWZ.md) - [plain]
 | 199 | [Moonlight](https://open.spotify.com/track/2Ah2KBbhZt3PEgFX599G0l) | [Miranda Rae](https://open.spotify.com/artist/04CM97hjzZvlzAOOHzh59o), [Durand Bernarr](https://open.spotify.com/artist/2d6ggH1oVt4z2zCuY2u5DW) | [Soul Food](https://open.spotify.com/album/0zdDhhQYfqLscSgarAdGnY) | 4:03 |
 | 200 | [Don't Remind Me \(with Anderson .Paak\)](https://open.spotify.com/track/7zptU3OZqdXe6qsRcpNWiS) | [Amber Mark](https://open.spotify.com/artist/0tbeZu9lv8YEKSQ9tZSslu), [Anderson .Paak](https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa) | [Don't Remind Me \(with Anderson .Paak\)](https://open.spotify.com/album/1Z1L15G68wBQU7gG57QXl9) | 3:38 |
 
-Snapshot ID: `AAAAAEkqQ7QxI/fDYW5aE470FJAwoaT+`
+Snapshot ID: `AAAAAGU0wfVTZ5Rc5k8sMYEjOdUpMLjV`

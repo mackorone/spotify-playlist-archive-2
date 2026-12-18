@@ -4,7 +4,7 @@
 
 > De beste dance hits! Cover: Tiësto
 
-296 songs - 14 hr 54 min
+297 songs - 14 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@
 | [Do You Want It Right Now](https://open.spotify.com/track/1xAMTwEG6OCawBiYzX3Kum) | [Quintino](https://open.spotify.com/artist/1V3VTM7VspiQjcmRhC010n), [Breathe Carolina](https://open.spotify.com/artist/53M4Iv2RkzzxFFvW2B1jhC), [GIACOBBI](https://open.spotify.com/artist/0c9xS57yx2KCaaEJ3e7qzo) | [Do You Want It Right Now](https://open.spotify.com/album/2Yt0MDuQK3lkVpRccye1vV) | 2:36 | 2026-05-28 | 2026-10-16 |
 | [Doing Nothin'](https://open.spotify.com/track/6PAt6xtbwjpRwG4V3zKWaK) | [Don Diablo](https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1), [Nelly Furtado](https://open.spotify.com/artist/2jw70GZXlAI8QzWeY2bgRc) | [Doing Nothin'](https://open.spotify.com/album/5u2FuIwuJwnkLtDnlAk3gs) | 3:06 | 2025-07-17 | 2025-08-08 |
 | [Domino \- Space 92 Remix](https://open.spotify.com/track/2sksm6zC7U7fRmAGSQICiF) | [Oxia](https://open.spotify.com/artist/2zgFYHwSEYOc1KnldGsBXK), [Space 92](https://open.spotify.com/artist/6TVdVlY6irsNPkMHT2HkfD) | [Domino \(Space 92 Remix\)](https://open.spotify.com/album/3RVpReOX57xE9g6OdqaXtF) | 3:52 | 2026-07-16 |  |
-| [Don't Lose Your Head](https://open.spotify.com/track/6btPEp3yW4iSMB5ykuYJny) | [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z), [Olivia Sebastianelli](https://open.spotify.com/artist/0DCRUk25XIiRFiNtiuR8OR) | [Don't Lose Your Head](https://open.spotify.com/album/0JlIAgb2Wef3CMsq3Jf7JS) | 2:43 | 2026-06-11 |  |
+| [Don't Lose Your Head](https://open.spotify.com/track/6btPEp3yW4iSMB5ykuYJny) | [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z), [Olivia Sebastianelli](https://open.spotify.com/artist/0DCRUk25XIiRFiNtiuR8OR) | [Don't Lose Your Head](https://open.spotify.com/album/0JlIAgb2Wef3CMsq3Jf7JS) | 2:43 | 2026-06-11 | 2026-12-18 |
 | [Dream A Little Dream](https://open.spotify.com/track/3QLYpJeGjyLMIDj7roEphJ) | [Armin van Buuren](https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5), [Sam Gray](https://open.spotify.com/artist/4sW5R5XKTge9Vwv44p9p18) | [Dream A Little Dream](https://open.spotify.com/album/0zM0LsWsNxdXAkNCGpli9B) | 2:56 | 2025-07-17 | 2025-09-23 |
 | [Drop That Beat](https://open.spotify.com/track/1zdpuot7uYIIPUAqKUcMap) | [Mosimann](https://open.spotify.com/artist/7sAqpkrQBaOkddsv1Tz1XK), [Ixxel](https://open.spotify.com/artist/4FuPIvoA4iAe0sVoEfXhal) | [Drop That Beat](https://open.spotify.com/album/5HSSnZBsoHxq1Ch7LH9niU) | 3:28 | 2026-03-05 | 2026-07-17 |
 | [Du Du Dum](https://open.spotify.com/track/3n7B0F0EWZ5tHQiD5p2aLm) | [Sunnery James & Ryan Marciano](https://open.spotify.com/artist/7kABWMhjA5GIl9PBEasBPt) | [Du Du Dum](https://open.spotify.com/album/6WRRAI9MxMu6c8eTfAKSAR) | 3:38 | 2025-11-12 | 2026-03-13 |
@@ -270,6 +270,7 @@
 | [Think About Us](https://open.spotify.com/track/0lRnxwJeUOxwEvWMw4uQKj) | [Sonny Fodera](https://open.spotify.com/artist/39B7ChWwrWDs7zXlsu3MoP), [D.O.D](https://open.spotify.com/artist/0Cs47vvRsPgEfliBU9KDiB), [Poppy Baskcomb](https://open.spotify.com/artist/4STmXOXUF3UieHU46NWLVt) | [Think About Us](https://open.spotify.com/album/1jmVSpWhzD8vciWg2Qtd5V) | 2:58 | 2025-10-23 | 2026-04-10 |
 | [Think of You](https://open.spotify.com/track/0sPP9TW0xSgke7EKBW6Gui) | [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4), [Prospa](https://open.spotify.com/artist/6HabM2PUM519iIxervGWSb), [Rohan Pinnock\-Hamilton](https://open.spotify.com/artist/1erUn87vf8MpTEPymnxVSY) | [Think of You](https://open.spotify.com/album/4hcegnEOFKkp8qKlgDzirk) | 3:24 | 2026-11-26 |  |
 | [This Dream Of You](https://open.spotify.com/track/35pbQNMzooB4Qg6mRPt37b) | [Martin Garrix](https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ) | [This Dream Of You](https://open.spotify.com/album/4onXZUS2f1g3BIMNiafrPm) | 4:46 | 2026-10-08 |  |
+| [This One Is For All The Ravers](https://open.spotify.com/track/1qRHFWlvfMV3tTg0wIvF0d) | [KI/KI](https://open.spotify.com/artist/0UMs6dTf23FC2fHc40fXNS) | [This One Is For All The Ravers](https://open.spotify.com/album/4gOChFLoqZCPQDquDOVOlR) | 3:11 | 2026-12-17 |  |
 | [Time After Time](https://open.spotify.com/track/4ldTexWwh69o6yrBaho5e2) | [Cyndi Lauper](https://open.spotify.com/artist/2BTZIqw0ntH9MvilQ3ewNY), [CYRIL](https://open.spotify.com/artist/11kt6ggsdxvI8MhyeSMKom), [Tones And I](https://open.spotify.com/artist/2NjfBq1NflQcKSeiDooVjY) | [Time After Time](https://open.spotify.com/album/2d0ZL2C2YAUWejedK1dgBU) | 2:40 | 2026-11-04 | 2026-11-13 |
 | [Time To Go](https://open.spotify.com/track/073gmCXuSbUqYPAIVyIVt4) | [La Fuente](https://open.spotify.com/artist/0vhJymgsCubfAfFjEGVsoD) | [LA FAMILIA](https://open.spotify.com/album/57UjJKwE6IkBnSCFJprYLM) | 2:54 | 2026-05-07 | 2026-09-11 |
 | [Time To Move](https://open.spotify.com/track/77a1NpI0XMHdJFQU50i5EV) | [LAMMER](https://open.spotify.com/artist/5XCMynHbftLKbZ0Mp6iHdc) | [Highly Rogue](https://open.spotify.com/album/13GBaRgu5EYW0MslqoJUrd) | 3:58 | 2025-11-12 | 2026-05-08 |

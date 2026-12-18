@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAAMorzeU1NqnU7O4iCLe4O9FeyEoP2M",
+  "snapshot_id": "AAAMpq8jClg2q98vZY5fZUfw/wiR+U97",
   "tracks": [
     {
       "added_at": "2022-08-16 09:32:19",
@@ -1331,22 +1331,6 @@
       "duration_ms": 228195,
       "name": "All in Time (jam)",
       "url": "https://open.spotify.com/track/3g3bOV4uinfmmfNOfa8rmP"
-    },
-    {
-      "added_at": "2025-10-26 09:10:12",
-      "album": {
-        "name": "Subsequent",
-        "url": "https://open.spotify.com/album/4S0ChMFmLdoQZLId7Uc0Uv"
-      },
-      "artists": [
-        {
-          "name": "Rafael Vidal Lykova",
-          "url": "https://open.spotify.com/artist/7jFo2dnzVJ2XpI3e9AcDWA"
-        }
-      ],
-      "duration_ms": 145655,
-      "name": "Subsequent",
-      "url": "https://open.spotify.com/track/2K1fj5qy2QK1cNLmYZPVmI"
     },
     {
       "added_at": "2025-10-25 14:40:23",
@@ -51471,6 +51455,54 @@
       "duration_ms": 174240,
       "name": "Layover in Denver",
       "url": "https://open.spotify.com/track/3kXx1P49glHYagtXa6SwhV"
+    },
+    {
+      "added_at": "2026-12-17 07:05:24",
+      "album": {
+        "name": "Qu\u00e9date Aqu\u00ed",
+        "url": "https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v"
+      },
+      "artists": [
+        {
+          "name": "BORDONADO",
+          "url": "https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl"
+        }
+      ],
+      "duration_ms": 247338,
+      "name": "Fuego",
+      "url": "https://open.spotify.com/track/67JUtmI4tx5nSSCt9uiftp"
+    },
+    {
+      "added_at": "2026-12-17 15:58:41",
+      "album": {
+        "name": "Anonyme",
+        "url": "https://open.spotify.com/album/4WZeQCts2PmQRxkGERGsvH"
+      },
+      "artists": [
+        {
+          "name": "Foad Jafari",
+          "url": "https://open.spotify.com/artist/0bD1tTxPLVkAFvaHliwAnk"
+        }
+      ],
+      "duration_ms": 170046,
+      "name": "Anonyme",
+      "url": "https://open.spotify.com/track/3e7aoXFSusVxVkfhaUBe3q"
+    },
+    {
+      "added_at": "2026-12-17 17:15:23",
+      "album": {
+        "name": "Qu\u00e9date Aqu\u00ed",
+        "url": "https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v"
+      },
+      "artists": [
+        {
+          "name": "BORDONADO",
+          "url": "https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl"
+        }
+      ],
+      "duration_ms": 230713,
+      "name": "Con Verte Respirar",
+      "url": "https://open.spotify.com/track/0l1BjzTyjFl9iUBGhaRlKM"
     }
   ],
   "unique_name": "forever young Playlist Spotify",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6o2KmaQFzHW.md) - [plain]
 
 > Lo mejor del folklore nacional 📸  Luciano Pereyra
 
-[Spotify](https://open.spotify.com/user/spotify) - 254,690 likes - 100 songs - 5 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 254,706 likes - 100 songs - 5 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6o2KmaQFzHW.md) - [plain]
 | 99 | [Lucia](https://open.spotify.com/track/1ltkqKbynbJo8glnagaeiZ) | [Milo j](https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3), [Soledad](https://open.spotify.com/artist/0K59Fm1y7s3j498ueS4qzY) | [La Vida Era Más Corta](https://open.spotify.com/album/0sQR1p7NyAUqMPmWdZ6UBd) | 3:09 |
 | 100 | [A Don Ata](https://open.spotify.com/track/5ahNFk2wkkKqsLHBeSt6Ow) | [Horacio Guarany](https://open.spotify.com/artist/7exkSLWDTlXJYcmBhWp9cl) | [Horacio Guarany](https://open.spotify.com/album/7aD2UhWw7u2wqK23hVKpsT) | 3:13 |
 
-Snapshot ID: `AAAAAFqHGoVFKF5KnL5b/xd5wSzt7FZU`
+Snapshot ID: `AAAAAPdPcu699d8zLgaPNLZschECOmCn`

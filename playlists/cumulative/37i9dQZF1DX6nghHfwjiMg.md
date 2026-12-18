@@ -4,7 +4,7 @@
 
 > Artistas para descubrir
 
-380 songs - 19 hr 39 min
+382 songs - 19 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -115,6 +115,7 @@
 | [Emocional \(feat\. Marlku\)](https://open.spotify.com/track/21wToWcFmf43bfuLHqDRls) | [Asan](https://open.spotify.com/artist/6Nl4VXcX86fBMO4YE6oYfN), [Marlku](https://open.spotify.com/artist/4o3YJfgarCUSVyPH5HKRA5) | [Emocional](https://open.spotify.com/album/6TrcWCUDZuWU3Sf6YqHZAV) | 2:52 | 2021-11-11 | 2022-06-28 |
 | [En Algun Lugar + Ilusion](https://open.spotify.com/track/68wjnwZh4FcubkaeuaySGk) | [NAFTA](https://open.spotify.com/artist/5pg9cOudU7ezj3FnUABgu6), [Abril Olivera](https://open.spotify.com/artist/0syNXPcVZZpTvXcfoRaXLg), [An Espil](https://open.spotify.com/artist/0GEBrC42d3MZT2LpDPh2qt) | [En Algun Lugar + Ilusion](https://open.spotify.com/album/3PfDRNGrL8QlNBX1o0u6mL) | 6:19 | 2025-05-09 | 2026-04-15 |
 | [En Todas Partes](https://open.spotify.com/track/1fBiySiu1fTmiFyPc4R8DD) | [Vlntna B](https://open.spotify.com/artist/5leFwWpTacAWLAom8B2JbS) | [En Todas Partes](https://open.spotify.com/album/30oK2FaiGSLDuRO2T9foTR) | 2:42 | 2021-11-11 | 2023-06-02 |
+| [en una // Festival RADAR 2026, Buenos Aires](https://open.spotify.com/track/0vAjwdUUc7cTGLghNxUi08) | [Ramma](https://open.spotify.com/artist/7b0pdDyPV9f9hyDXAhk4Sg) | [en una // Festival RADAR 2026, Buenos Aires](https://open.spotify.com/album/64wRDhILaMZRvlKZUQcAp5) | 4:10 | 2026-12-17 |  |
 | [ENCANTO](https://open.spotify.com/track/7lXlnGWHUxSno197lsXnuz) | [trouve feraud](https://open.spotify.com/artist/5wYoljDrAYqKBnbncgw27o) | [ENCANTO](https://open.spotify.com/album/5M4QvzWkh0ElAWtoAratZy) | 3:14 | 2026-08-14 |  |
 | [Encuentro](https://open.spotify.com/track/5z3PIZ6AK1CT8md0luxRaB) | [CVMILLE](https://open.spotify.com/artist/5Lz2Klao37ArvAt73yMqNv) | [Encuentro](https://open.spotify.com/album/11qtzZlNp000UEV7nzN4lI) | 2:57 | 2026-09-04 |  |
 | [Entre Lazos](https://open.spotify.com/track/1YQ1QK6S5QpfFdbzV74KSj) | [Mariano Brocchini](https://open.spotify.com/artist/0F2RJxdzNxdnAIg43Sh7H2), [MARTIN JOTA YUBRO](https://open.spotify.com/artist/22blB9WFLiajsDgReo97BU) | [Entre Lazos](https://open.spotify.com/album/3tXjgHkdAM7uVRBHZRYgtY) | 3:05 | 2026-05-26 |  |
@@ -251,6 +252,7 @@
 | [Ni Verte](https://open.spotify.com/track/4fID9Ebm9kK8D4SGZLz0Hg) | [MATAHONEY](https://open.spotify.com/artist/24qtxSIhOdH3vlGiqO8sBt), [Luqo](https://open.spotify.com/artist/0bSeMRiKgDwHur64WIOodN) | [Ni Verte](https://open.spotify.com/album/5JJsHeFcN9wIXe34cISJOS) | 3:03 | 2021-11-11 | 2023-06-02 |
 | [Niño Eterno](https://open.spotify.com/track/5k9BQy4WkF51faNL3UD71I) | [Cardellino](https://open.spotify.com/artist/7HFja6X48hWE58m3pQnGV0) | [Niño Eterno](https://open.spotify.com/album/5DmMhffyPry4XTTZ8pqLLU) | 2:41 | 2021-11-11 | 2023-06-02 |
 | [Niña del sur](https://open.spotify.com/track/7GAi3c0MS18q9njYYIC4ON) | [Dani Rodríguez](https://open.spotify.com/artist/5Ytqx2mdkcV9h7ql5zEsVL) | [Donde respira el cielo](https://open.spotify.com/album/6FDxBNbxYxVeqOjwk5EVFi) | 1:12 | 2026-10-02 |  |
+| [NMQN / / Festival Radar 2026, Buenos Aires \- En Vivo](https://open.spotify.com/track/3O9VXsx3tvixSVeh0QBSdG) | [Broke Carrey](https://open.spotify.com/artist/6FWTqLIVK9jjMGcNJnF7xE) | [NMQN / / Festival Radar 2026, Buenos Aires \(En Vivo\)](https://open.spotify.com/album/2iY46Lo7Oqt4iUO7Ek6xdf) | 2:53 | 2026-12-17 |  |
 | [No Era una Pavada](https://open.spotify.com/track/6cTZqcfAsLMM6GAw7Qmlh0) | [Eli Almic](https://open.spotify.com/artist/5KXdJKZm2dVPkKmbitndiR), [Migue Nieto](https://open.spotify.com/artist/1FvhJ1jh2W7sEutFdqPomy) | [Días Así](https://open.spotify.com/album/442h4OS4JBOjmdi8NhtaJF) | 2:54 | 2022-09-01 | 2023-06-02 |
 | [No Era una Pavada](https://open.spotify.com/track/67hP1mGFH97G6J6vIB85zf) | [Eli Almic](https://open.spotify.com/artist/5KXdJKZm2dVPkKmbitndiR), [Migue Nieto](https://open.spotify.com/artist/1FvhJ1jh2W7sEutFdqPomy), [DJ RC](https://open.spotify.com/artist/1J7pdNpxrWQJyJlfV5gMoW) | [No Era una Pavada](https://open.spotify.com/album/4Fh6W97q8UGIeIC1b1H0hw) | 2:54 | 2021-11-11 | 2022-10-15 |
 | [NO ES AMOR](https://open.spotify.com/track/5gXU1MvOpJMgUnYnSG8Zkc) | [Ramma](https://open.spotify.com/artist/7b0pdDyPV9f9hyDXAhk4Sg) | [INMORTAL](https://open.spotify.com/album/2sbBzP8dNvlypd4YaSdIMv) | 2:31 | 2025-10-15 | 2026-04-15 |

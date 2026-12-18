@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Det senaste och b\u00e4sta fr\u00e5n v\u00e4rlden av indie. Cover: Girl Scout",
+  "description": "Det senaste och b\u00e4sta fr\u00e5n v\u00e4rlden av indie. Cover: Isak Benjamin & Johanna S\u00f6derberg",
   "name": "Indie Highlights",
   "tracks": [
     {
@@ -1068,6 +1068,24 @@
       "duration_ms": 692000,
       "name": "Amber Waves",
       "url": "https://open.spotify.com/track/2akeQPk9w9ubCgMh4MP0L9"
+    },
+    {
+      "album": {
+        "name": "Ambulance In My Head",
+        "url": "https://open.spotify.com/album/0rAFsoVOxuQ6cE9Apu2Zz5"
+      },
+      "artists": [
+        {
+          "name": "Sorry",
+          "url": "https://open.spotify.com/artist/5eUda4BaWhUQWWJiP1ml5v"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203668,
+      "name": "Ambulance In My Head",
+      "url": "https://open.spotify.com/track/7EOUPY34hTQLEdn6z0tRBb"
     },
     {
       "album": {
@@ -3278,7 +3296,7 @@
       ],
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 189964,
       "name": "BOY IN RED",
       "url": "https://open.spotify.com/track/7B2ygRXyWZulEpO4G1CHZf"
@@ -6204,7 +6222,7 @@
       ],
       "date_added": "2026-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 231533,
       "name": "Don't Ruin Love",
       "url": "https://open.spotify.com/track/6iBhukyWyHacgroTMqomuh"
@@ -7446,7 +7464,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 169495,
       "name": "Everytime You're Gone",
       "url": "https://open.spotify.com/track/1GqdaAY1CwNiicvEQwOoHN"
@@ -10297,7 +10315,7 @@
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 209146,
+      "duration_ms": 210146,
       "name": "Himmel helvete",
       "url": "https://open.spotify.com/track/2HaAG5udHa2CJdit4MDWU3"
     },
@@ -14842,7 +14860,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 185986,
       "name": "Love Is a Lonely Feeling",
       "url": "https://open.spotify.com/track/1lDpoGbcDnY3mTT5VDhRwt"
@@ -16604,7 +16622,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 188189,
       "name": "Must Be Nice",
       "url": "https://open.spotify.com/track/2CBJj1jVItTdfCF3Repsxr"
@@ -17549,6 +17567,24 @@
     },
     {
       "album": {
+        "name": "Ny s\u00e5ng",
+        "url": "https://open.spotify.com/album/1tHxXxX7HSxvpQhL5WN1tH"
+      },
+      "artists": [
+        {
+          "name": "Jonathan Johansson",
+          "url": "https://open.spotify.com/artist/3i0VvjFfLzfX8TgDhgNWfe"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196350,
+      "name": "Ny s\u00e5ng",
+      "url": "https://open.spotify.com/track/0rvCApYtGdKkf4NPSFiXv1"
+    },
+    {
+      "album": {
         "name": "N\u00e4mndeman - om medelklassens dilemma",
         "url": "https://open.spotify.com/album/1lSK4DtV2KBJqZz8R0tsXW"
       },
@@ -17564,6 +17600,24 @@
       "duration_ms": 352893,
       "name": "N\u00e4mndeman - om medelklassens dilemma",
       "url": "https://open.spotify.com/track/3wbgRz2v0P0HB5h8V5yEUY"
+    },
+    {
+      "album": {
+        "name": "Hiraeth",
+        "url": "https://open.spotify.com/album/57T4Exy2NOyyYBXJdNpUzA"
+      },
+      "artists": [
+        {
+          "name": "Joakim Berg",
+          "url": "https://open.spotify.com/artist/5Z3qZD6rDNxloqapoa1QUC"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 269986,
+      "name": "N\u00e4r hon ler",
+      "url": "https://open.spotify.com/track/3ECtZbuJi5KKgF0tzkGelb"
     },
     {
       "album": {
@@ -17726,6 +17780,24 @@
       "duration_ms": 206539,
       "name": "Oh My Heart",
       "url": "https://open.spotify.com/track/7Aas20sVLmR2tKbcRSs8Rx"
+    },
+    {
+      "album": {
+        "name": "okay",
+        "url": "https://open.spotify.com/album/3koiP6ZAFd5Fuep9EzSmUk"
+      },
+      "artists": [
+        {
+          "name": "bob junior",
+          "url": "https://open.spotify.com/artist/2fug6DU1q1uRkPG9L7r2Ne"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195000,
+      "name": "okay",
+      "url": "https://open.spotify.com/track/5PWupsICUaCz49CYJquFf7"
     },
     {
       "album": {
@@ -20482,7 +20554,7 @@
       ],
       "date_added": "2026-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 219730,
       "name": "Santa Fe",
       "url": "https://open.spotify.com/track/1p2TGUwoOr7oimoicT8O5q"
@@ -23345,6 +23417,28 @@
     },
     {
       "album": {
+        "name": "Take a Piece of Me (From Tunna Bl\u00e5 Linjen)",
+        "url": "https://open.spotify.com/album/4VoIdJTWrmUfrRurG8GcYp"
+      },
+      "artists": [
+        {
+          "name": "Isak Benjamin",
+          "url": "https://open.spotify.com/artist/7D4TM2uAKuP21SZw2G9V4C"
+        },
+        {
+          "name": "Johanna S\u00f6derberg",
+          "url": "https://open.spotify.com/artist/3vRpnwSal7tMfcveVFDqPT"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172120,
+      "name": "Take a Piece of Me (From Tunna Bl\u00e5 Linjen)",
+      "url": "https://open.spotify.com/track/7d4YgMdpHs5jDTAkR9DLgq"
+    },
+    {
+      "album": {
         "name": "Take me back",
         "url": "https://open.spotify.com/album/2lNf4UcthxACQ1Ks8BUw98"
       },
@@ -24370,6 +24464,24 @@
       "duration_ms": 285240,
       "name": "The Scythe",
       "url": "https://open.spotify.com/track/1EQZbseQ6EVX8JdhqyXHhw"
+    },
+    {
+      "album": {
+        "name": "The Shirt",
+        "url": "https://open.spotify.com/album/7mlcSvrSdmezIfhTLMIxXW"
+      },
+      "artists": [
+        {
+          "name": "Truls",
+          "url": "https://open.spotify.com/artist/5b9N3srQrmyRhKr3jtelpM"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217893,
+      "name": "The Shirt",
+      "url": "https://open.spotify.com/track/235gjVpFuNAfk3MLZfObXK"
     },
     {
       "album": {

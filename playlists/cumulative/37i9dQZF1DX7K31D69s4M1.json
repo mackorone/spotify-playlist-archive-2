@@ -10641,6 +10641,24 @@
     },
     {
       "album": {
+        "name": "Golden Morning",
+        "url": "https://open.spotify.com/album/47kPankqo8WjIVuMEgm7v3"
+      },
+      "artists": [
+        {
+          "name": "Blake Hollow",
+          "url": "https://open.spotify.com/artist/4UvYi8W3Tfi1FOeLN6rHZ7"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156840,
+      "name": "Golden Morning",
+      "url": "https://open.spotify.com/track/4SAhjzyK4rwQHNWtaKHG2S"
+    },
+    {
+      "album": {
         "name": "Golfo Degli Angeli",
         "url": "https://open.spotify.com/album/2PHPQEgauI55H8woO9ozzp"
       },

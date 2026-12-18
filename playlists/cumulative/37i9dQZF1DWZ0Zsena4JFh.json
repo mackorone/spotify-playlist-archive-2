@@ -15859,6 +15859,24 @@
     },
     {
       "album": {
+        "name": "Sure Gets Old",
+        "url": "https://open.spotify.com/album/368yGCKFGnMeKYDt3ZYIeW"
+      },
+      "artists": [
+        {
+          "name": "glaive",
+          "url": "https://open.spotify.com/artist/4cJKDGSv4Dz9QycXYmo565"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122289,
+      "name": "Sure Gets Old",
+      "url": "https://open.spotify.com/track/5Vj4GkHCDZBcBoPtBKOPdr"
+    },
+    {
+      "album": {
         "name": "Sweet Hallelujah",
         "url": "https://open.spotify.com/album/68nIcmHCJpK8DfX4YPWmb0"
       },

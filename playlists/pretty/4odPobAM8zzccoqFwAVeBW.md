@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4odPobAM8zzccoqFwAVeBW.md) - [plain]
 
 > Check out our latest Cargo digital distributed tracks! Updated weekly
 
-[Cargo Independent Distribution](https://open.spotify.com/user/cargorecords) - 643 likes - 90 songs - 7 hr 13 min
+[Cargo Independent Distribution](https://open.spotify.com/user/cargorecords) - 642 likes - 90 songs - 7 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ pretty - [cumulative](/playlists/cumulative/4odPobAM8zzccoqFwAVeBW.md) - [plain]
 | 25 | [Yellow Cake in the Night Jar](https://open.spotify.com/track/15hHWXHGxvawwUN1mSqPyg) | [DOOMLODE](https://open.spotify.com/artist/2AYgQavaWBOEKHvBvRRAN2) | [DOOMLODE 3](https://open.spotify.com/album/4HgbC6dDKdzZD2LCsgkyCl) | 2:32 |
 | 26 | [Raga Break](https://open.spotify.com/track/4vJ6pWWGnjreWB8gf9k27B) | [Badawi](https://open.spotify.com/artist/0foKk7wAe6zmt9GI6iSHyI) | [Early Ambient Dub Productions 1987\-1990](https://open.spotify.com/album/6oqt0qhEWXyizdJoDNrRxl) | 3:49 |
 | 27 | [WINWIN](https://open.spotify.com/track/21yx77HXlSsK0Tp7NBhRNV) | [Elizabeth Lucky](https://open.spotify.com/artist/2XmrzAOoNa9uQKzOZneaF1) | [WINWIN](https://open.spotify.com/album/039V1rFCCiMTH80tvJJkog) | 3:23 |
-| 28 | [Haters Gonna Hate \- live in Kyiv](https://open.spotify.com/track/1rZ7yBHnYlqFTT8HbOtLnb) | [Shooting Daggers](https://open.spotify.com/artist/6Fc3dby8KyX9W4puxDLz6J) | [Haters Gonna Hate \(live in Kyiv\)](https://open.spotify.com/album/77bTxqnWz8dIDiCPCWvjx1) | 1:17 |
+| 28 | [Haters Gonna Hate \- live in Kyiv](https://open.spotify.com/track/1rZ7yBHnYlqFTT8HbOtLnb) | [Death Pill](https://open.spotify.com/artist/3qbHwF3dxYHSbz1BC2UuX5) | [Haters Gonna Hate \(live in Kyiv\)](https://open.spotify.com/album/77bTxqnWz8dIDiCPCWvjx1) | 1:17 |
 | 29 | [Glue](https://open.spotify.com/track/2Ld7fX0YKBtG4j2Z8toVYB) | [The Bug](https://open.spotify.com/artist/213i4NKah1DX9q0FNiKsuw), [Hollie Cook](https://open.spotify.com/artist/1fwuUuFbqXJx3B17PUhFCE) | [Ladybug 4](https://open.spotify.com/album/4nFE7Nq0qBIva2l35xoRcJ) | 2:55 |
 | 30 | [We Must Stop Meeting Like This](https://open.spotify.com/track/5zIqfx6xfqTC0Tgg6ZJEUc) | [The Blue Aeroplanes](https://open.spotify.com/artist/4MTSrVgHNfGtYV9pek8vY5) | [Tales From The Silver Lounge](https://open.spotify.com/album/4f8HCjXHmvW2HsnOixs78l) | 4:09 |
 | 31 | [Exercise Self Compassion](https://open.spotify.com/track/3xGIvLqxrlsn2rWoPl6bmx) | [Danalogue](https://open.spotify.com/artist/6lhPEH73wnzXY8agYbpdPu) | [Guardians of the Crystal Mountain](https://open.spotify.com/album/5jXaTJkfxlccpdrE5rgPRq) | 3:46 |

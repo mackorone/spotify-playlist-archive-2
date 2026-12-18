@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZKpHIbfDI1i.md) - [plain]
 
 > La playlist con los más grandes éxitos de nuestrxs artistas mexicanxs\. Padrinito Toys en portada
 
-[Spotify](https://open.spotify.com/user/spotify) - 884,556 likes - 75 songs - 4 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 884,601 likes - 75 songs - 4 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -55,13 +55,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZKpHIbfDI1i.md) - [plain]
 | 45 | [Máscara](https://open.spotify.com/track/0EaRUdHtdMq2PzOFqB8dCC) | [Yandel](https://open.spotify.com/artist/0eHQ9o50hj6ZDNBt6Ys1sD), [Grupo Frontera](https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW) | [Máscara](https://open.spotify.com/album/1azhxOhp22sBy9vbyclsVN) | 3:29 |
 | 46 | [Afr1n](https://open.spotify.com/track/1dBEe0uyZ2Bszwc49xaIlg) | [Victor Mendivil](https://open.spotify.com/artist/5YqI7p8zYsOpKJtjxYdOce), [Omar Camacho](https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ), [$HUPE](https://open.spotify.com/artist/4fxkIFo9v2qqrrPCkXjNG3) | [Afr1n](https://open.spotify.com/album/2xQgu93rXVVOH83sHcAc2E) | 3:06 |
 | 47 | [Yo Era Poesía](https://open.spotify.com/track/75icZs6N7GzEAY7FNL8fZV) | [Alejandro Sanz](https://open.spotify.com/artist/5sUrlPAHlS9NEirDB8SEbF), [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV) | [Yo Era Poesía](https://open.spotify.com/album/18ssoZ7EPMn7mLqV0bW2j5) | 3:14 |
-| 48 | [Chulalai](https://open.spotify.com/track/30RQ0dBEbRWaIxb8Sfq9pa) | [Kenia Os](https://open.spotify.com/artist/31VFEohvhOUKrtAONEBhMG), [El Bogueto](https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP) | [Chulalai](https://open.spotify.com/album/1HliYPbEeC03oqZAEbLlDk) | 3:33 |
-| 49 | [Modo Difícil](https://open.spotify.com/track/36HVLbDhXrvMTBRj6KTD31) | [Grupo Firme](https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS), [Grupo Frontera](https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW) | [Modo Difícil](https://open.spotify.com/album/3kfuMuOaXbp69CayJ2kiqI) | 3:21 |
+| 48 | [Modo Difícil](https://open.spotify.com/track/36HVLbDhXrvMTBRj6KTD31) | [Grupo Firme](https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS), [Grupo Frontera](https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW) | [Modo Difícil](https://open.spotify.com/album/3kfuMuOaXbp69CayJ2kiqI) | 3:21 |
+| 49 | [Chulalai](https://open.spotify.com/track/30RQ0dBEbRWaIxb8Sfq9pa) | [Kenia Os](https://open.spotify.com/artist/31VFEohvhOUKrtAONEBhMG), [El Bogueto](https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP) | [Chulalai](https://open.spotify.com/album/1HliYPbEeC03oqZAEbLlDk) | 3:33 |
 | 50 | [Que Gacho](https://open.spotify.com/track/6W2FY18zqXsKLN14vOHBJp) | [Luis R Conriquez](https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8), [Neton Vega](https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa) | [Que Gacho](https://open.spotify.com/album/5wlbbDq6Sz0pCKWAMigv6i) | 3:13 |
 | 51 | [Nadie Te Extraña](https://open.spotify.com/track/1hoJ9H798o6HaJ9pDTov5r) | [Xavi](https://open.spotify.com/artist/3Me35AWHCGqW4sZ7bWWJt1) | [Nadie Te Extraña](https://open.spotify.com/album/1cyosajQlz2hBQv3hFajV8) | 2:31 |
 | 52 | [Eres Mi Nada](https://open.spotify.com/track/0c0NnNE5ZDrR09ss5tM13G) | [Yuridia](https://open.spotify.com/artist/5B8ApeENp4bE4EE3LI8jK2) | [Eres Mi Nada / Tu Pasado y Tú](https://open.spotify.com/album/0BZ3dO6C8OGRRyXfV9FLhE) | 2:51 |
-| 53 | [SUPERESTRELLA](https://open.spotify.com/track/06W6nXdcPEMCv4VD1g89Rt) | [La Receta](https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD) | [SUPERESTRELLA](https://open.spotify.com/album/31bTbGhBUXIHosoC1BAbyA) | 2:36 |
-| 54 | [Vuelve](https://open.spotify.com/track/5OPljbMv9PFDUpucKAcH3b) | [Grupo Firme](https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS) | [Vuelve](https://open.spotify.com/album/3g0PHy2BRa3ujyVpEMU5S5) | 2:52 |
+| 53 | [Vuelve](https://open.spotify.com/track/5OPljbMv9PFDUpucKAcH3b) | [Grupo Firme](https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS) | [Vuelve](https://open.spotify.com/album/3g0PHy2BRa3ujyVpEMU5S5) | 2:52 |
+| 54 | [SUPERESTRELLA](https://open.spotify.com/track/06W6nXdcPEMCv4VD1g89Rt) | [La Receta](https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD) | [SUPERESTRELLA](https://open.spotify.com/album/31bTbGhBUXIHosoC1BAbyA) | 2:36 |
 | 55 | [Melancolía](https://open.spotify.com/track/49CcSnr5vJ74hohdCzJaHk) | [Gabito Ballesteros](https://open.spotify.com/artist/6Sbl0NT50roqWvy746MfVf), [Tombochio](https://open.spotify.com/artist/76yamFWr2gZGn03EaAbX2r) | [Melancolía](https://open.spotify.com/album/7xjbCvnNkn3rojsgoKl02j) | 3:14 |
 | 56 | [DOLCE VITA](https://open.spotify.com/track/3PDMeYtw16N5rW5aIuZXw7) | [DANNA](https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc), [Belinda](https://open.spotify.com/artist/5LeiVcEnsZcwc133TUhJNW) | [WET DREAMS](https://open.spotify.com/album/0LChGT5a0cKlkVJhRAE2vr) | 3:10 |
 | 57 | [Chaparrita \(Remix\)](https://open.spotify.com/track/1Du2rsAGiX1LcCegMomlFH) | [Standly](https://open.spotify.com/artist/0rjms710nwQTdrQheXHJfz), [Yeri Mua](https://open.spotify.com/artist/2Atk4SWx7daQtItQBa735M), [Oscar Maydon](https://open.spotify.com/artist/3l9G1G9MxH6DaRhwLklaf5), [Cachirula](https://open.spotify.com/artist/5vcFoQxKd0ZpA178xDU12G) | [Chaparrita \(Remix\)](https://open.spotify.com/album/6PrdKGA2ZSkdjEQBqWzxeV) | 4:26 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZKpHIbfDI1i.md) - [plain]
 | 74 | [Louis](https://open.spotify.com/track/2GKO054Qaf5Sq65wv7b7Kt) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV) | [Louis](https://open.spotify.com/album/5lnZRVgLhlCTWwpk4Sjb0k) | 3:35 |
 | 75 | [Aguántame](https://open.spotify.com/track/6KtSV9qz4qtndIMEeHwb9Y) | [Banda MS de Sergio Lizárraga](https://open.spotify.com/artist/2C6i0I5RiGzDKN9IAF8reh), [Xavi](https://open.spotify.com/artist/3Me35AWHCGqW4sZ7bWWJt1) | [Aguántame](https://open.spotify.com/album/4kqVBDAIxv4CdFbSX0AXVF) | 2:08 |
 
-Snapshot ID: `AAAAADmmYjEjN7eVSigo4mnBgSB6je2g`
+Snapshot ID: `AAAAAI9vsL9NQDxIfnQRUrUwX+10elXR`

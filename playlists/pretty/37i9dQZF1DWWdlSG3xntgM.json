@@ -1,12 +1,12 @@
 {
   "description": "Nh\u1eefng ca kh\u00fac \u0111\u1ec3 \u0111\u1eddi c\u1ee7a d\u00f2ng nh\u1ea1c v\u00e0ng. \u1ea2nh b\u00eca: Nh\u01b0 Qu\u1ef3nh",
-  "num_followers": 51648,
+  "num_followers": 51657,
   "original_name": "Bolero Tuy\u1ec7t Ph\u1ea9m",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABLLUDq2e02kgR8vdf5MmL8ofD0I",
+  "snapshot_id": "AAAAAPcT8GLXkmolOvQ6fZI4uU0mOklN",
   "tracks": [
     {
       "added_at": "2026-03-01 12:41:54",
@@ -375,22 +375,6 @@
     {
       "added_at": "2026-03-01 12:41:54",
       "album": {
-        "name": "Tuy\u1ec3n T\u1eadp Bolero Tr\u1eef T\u00ecnh Hay Nh\u1ea5t",
-        "url": "https://open.spotify.com/album/3GyeIN5z4FqciMQAXyuh7i"
-      },
-      "artists": [
-        {
-          "name": "H\u1ed3 Ph\u01b0\u01a1ng Li\u00ean",
-          "url": "https://open.spotify.com/artist/1xqw6I7JGeyBPQNJIwYaXU"
-        }
-      ],
-      "duration_ms": 306300,
-      "name": "Tr\u0103ng T\u1ecf Hai Mi\u1ec1n",
-      "url": "https://open.spotify.com/track/1v9FCQ3Vs2hD58XXZR5H12"
-    },
-    {
-      "added_at": "2026-03-01 12:41:54",
-      "album": {
         "name": "Nh\u1ea1c V\u00e0ng",
         "url": "https://open.spotify.com/album/3k1SXNvYsRQ5Nb4Q4hBb7E"
       },
@@ -419,6 +403,22 @@
       "duration_ms": 401560,
       "name": "Sao Ch\u01b0a Th\u1ea5y H\u1ed3i \u00c2m",
       "url": "https://open.spotify.com/track/2bOLPLmnHoC8qAdsjSvRL8"
+    },
+    {
+      "added_at": "2026-03-01 12:41:54",
+      "album": {
+        "name": "Tuy\u1ec3n T\u1eadp Bolero Tr\u1eef T\u00ecnh Hay Nh\u1ea5t",
+        "url": "https://open.spotify.com/album/3GyeIN5z4FqciMQAXyuh7i"
+      },
+      "artists": [
+        {
+          "name": "H\u1ed3 Ph\u01b0\u01a1ng Li\u00ean",
+          "url": "https://open.spotify.com/artist/1xqw6I7JGeyBPQNJIwYaXU"
+        }
+      ],
+      "duration_ms": 306300,
+      "name": "Tr\u0103ng T\u1ecf Hai Mi\u1ec1n",
+      "url": "https://open.spotify.com/track/1v9FCQ3Vs2hD58XXZR5H12"
     },
     {
       "added_at": "2026-03-01 12:41:54",
@@ -455,6 +455,22 @@
     {
       "added_at": "2026-03-01 12:41:54",
       "album": {
+        "name": "Th\u00f4i Th\u1ebf Th\u00ec Chia Tay (Asia 243)",
+        "url": "https://open.spotify.com/album/5wsEpJOncQKqXIPdVcRnDr"
+      },
+      "artists": [
+        {
+          "name": "B\u1ea3o Y\u1ebfn",
+          "url": "https://open.spotify.com/artist/0pOtP6jMG4IXacNYJIGTAe"
+        }
+      ],
+      "duration_ms": 318080,
+      "name": "N\u1eeda \u0111\u00eam ngo\u00e0i ph\u1ed1",
+      "url": "https://open.spotify.com/track/08z4wPwjpjC5JUBUIXIxlq"
+    },
+    {
+      "added_at": "2026-03-01 12:41:54",
+      "album": {
         "name": "Kh\u00f4ng Ph\u1ea3i T\u1ea1i Ch\u00fang M\u00ecnh",
         "url": "https://open.spotify.com/album/1xUkorDdvD9EQ4qQqp0XRh"
       },
@@ -471,22 +487,6 @@
       "duration_ms": 294106,
       "name": "Kh\u00f4ng Ph\u1ea3i T\u1ea1i Ch\u00fang M\u00ecnh",
       "url": "https://open.spotify.com/track/5Hfl18W3tEIalf5Uh83BPA"
-    },
-    {
-      "added_at": "2026-03-01 12:41:54",
-      "album": {
-        "name": "Th\u00f4i Th\u1ebf Th\u00ec Chia Tay (Asia 243)",
-        "url": "https://open.spotify.com/album/5wsEpJOncQKqXIPdVcRnDr"
-      },
-      "artists": [
-        {
-          "name": "B\u1ea3o Y\u1ebfn",
-          "url": "https://open.spotify.com/artist/0pOtP6jMG4IXacNYJIGTAe"
-        }
-      ],
-      "duration_ms": 318080,
-      "name": "N\u1eeda \u0111\u00eam ngo\u00e0i ph\u1ed1",
-      "url": "https://open.spotify.com/track/08z4wPwjpjC5JUBUIXIxlq"
     },
     {
       "added_at": "2026-03-01 12:41:54",
@@ -539,6 +539,22 @@
     {
       "added_at": "2026-03-01 12:41:54",
       "album": {
+        "name": "Nh\u1ea1c V\u00e0ng",
+        "url": "https://open.spotify.com/album/3k1SXNvYsRQ5Nb4Q4hBb7E"
+      },
+      "artists": [
+        {
+          "name": "B\u1ea3o Y\u1ebfn",
+          "url": "https://open.spotify.com/artist/0pOtP6jMG4IXacNYJIGTAe"
+        }
+      ],
+      "duration_ms": 285949,
+      "name": "Hai V\u00ec Sao L\u1ea1c",
+      "url": "https://open.spotify.com/track/5PSk8BZS5OdSNZYPJIQtiT"
+    },
+    {
+      "added_at": "2026-03-01 12:41:54",
+      "album": {
         "name": "Em Hau Phuong Anh Tien Tuyen",
         "url": "https://open.spotify.com/album/5ECwUF50JZfbEEf0wsznu2"
       },
@@ -563,22 +579,6 @@
       "duration_ms": 290666,
       "name": "Ly Cafe Cuoi Cung",
       "url": "https://open.spotify.com/track/6TwpsTNZfnFCV8GrjhgBsy"
-    },
-    {
-      "added_at": "2026-03-01 12:41:54",
-      "album": {
-        "name": "Nh\u1ea1c V\u00e0ng",
-        "url": "https://open.spotify.com/album/3k1SXNvYsRQ5Nb4Q4hBb7E"
-      },
-      "artists": [
-        {
-          "name": "B\u1ea3o Y\u1ebfn",
-          "url": "https://open.spotify.com/artist/0pOtP6jMG4IXacNYJIGTAe"
-        }
-      ],
-      "duration_ms": 285949,
-      "name": "Hai V\u00ec Sao L\u1ea1c",
-      "url": "https://open.spotify.com/track/5PSk8BZS5OdSNZYPJIQtiT"
     },
     {
       "added_at": "2026-03-01 12:41:54",
@@ -615,22 +615,6 @@
     {
       "added_at": "2026-03-01 12:41:54",
       "album": {
-        "name": "R\u1eebng L\u00e1 Thay Ch\u01b0a",
-        "url": "https://open.spotify.com/album/6KJ9jm4HTPwsW3ydfDHGJ6"
-      },
-      "artists": [
-        {
-          "name": "Nh\u01b0 Qu\u1ef3nh",
-          "url": "https://open.spotify.com/artist/5TIZ9p5TSviYl96ladXXFw"
-        }
-      ],
-      "duration_ms": 235266,
-      "name": "Qua Ng\u00f5 Nh\u00e0 Anh",
-      "url": "https://open.spotify.com/track/41t4yWDcIa4vQQ5NIwL7Rk"
-    },
-    {
-      "added_at": "2026-03-01 12:41:54",
-      "album": {
         "name": "Kh\u00fac T\u00ecnh X\u01b0a 1",
         "url": "https://open.spotify.com/album/0KP7JvQacUA8pNIsX9wVFp"
       },
@@ -643,6 +627,22 @@
       "duration_ms": 430220,
       "name": "H\u00e0n M\u1eb7c T\u1eed",
       "url": "https://open.spotify.com/track/4m8gBw5Xhey2WFVGaXm8lB"
+    },
+    {
+      "added_at": "2026-03-01 12:41:54",
+      "album": {
+        "name": "R\u1eebng L\u00e1 Thay Ch\u01b0a",
+        "url": "https://open.spotify.com/album/6KJ9jm4HTPwsW3ydfDHGJ6"
+      },
+      "artists": [
+        {
+          "name": "Nh\u01b0 Qu\u1ef3nh",
+          "url": "https://open.spotify.com/artist/5TIZ9p5TSviYl96ladXXFw"
+        }
+      ],
+      "duration_ms": 235266,
+      "name": "Qua Ng\u00f5 Nh\u00e0 Anh",
+      "url": "https://open.spotify.com/track/41t4yWDcIa4vQQ5NIwL7Rk"
     },
     {
       "added_at": "2026-03-01 12:41:54",
@@ -687,26 +687,6 @@
     {
       "added_at": "2026-03-01 12:41:54",
       "album": {
-        "name": "\u00c1o M\u1edbi C\u00e0 Mau",
-        "url": "https://open.spotify.com/album/6bNu0GS83ChX75EQzbnHs9"
-      },
-      "artists": [
-        {
-          "name": "D\u01b0\u01a1ng H\u1ed3ng Loan",
-          "url": "https://open.spotify.com/artist/0HCHCbu99MF7kfRudGZceI"
-        },
-        {
-          "name": "Kh\u01b0u Huy V\u0169",
-          "url": "https://open.spotify.com/artist/4TIkbzRb0DgLNgvYFndhyP"
-        }
-      ],
-      "duration_ms": 358321,
-      "name": "Hoa M\u01b0\u1eddi Gi\u1edd",
-      "url": "https://open.spotify.com/track/5kV1lCH5ehwnA9KUH8HXc4"
-    },
-    {
-      "added_at": "2026-03-01 12:41:54",
-      "album": {
         "name": "T\u00ecnh Ch\u00e0ng \u00dd Thi\u1ebfp",
         "url": "https://open.spotify.com/album/70jAa1F8ItR0NerYSmmMpi"
       },
@@ -727,22 +707,6 @@
     {
       "added_at": "2026-03-01 12:41:54",
       "album": {
-        "name": "Chuy\u1ebfn t\u00e0u ho\u00e0ng h\u00f4n",
-        "url": "https://open.spotify.com/album/6GD5IlIf5PiaUJWevmI1I1"
-      },
-      "artists": [
-        {
-          "name": "Ch\u1ebf Linh",
-          "url": "https://open.spotify.com/artist/1tTV7NZodR1nsNtMdAz5Qi"
-        }
-      ],
-      "duration_ms": 382014,
-      "name": "Ai cho t\u00f4i t\u00ecnh y\u00eau",
-      "url": "https://open.spotify.com/track/7wyYX2ceXlAnW2ke9RbDPL"
-    },
-    {
-      "added_at": "2026-03-01 12:41:54",
-      "album": {
         "name": "T\u1ea1 T\u1eeb Trong \u0110\u00eam",
         "url": "https://open.spotify.com/album/3EU1OeCxTUL4X6o7OZyoCq"
       },
@@ -759,6 +723,42 @@
       "duration_ms": 425994,
       "name": "T\u1ea1 T\u1eeb Trong \u0110\u00eam",
       "url": "https://open.spotify.com/track/7J1Np3eRmXmLAbzVadZewG"
+    },
+    {
+      "added_at": "2026-03-01 12:41:54",
+      "album": {
+        "name": "\u00c1o M\u1edbi C\u00e0 Mau",
+        "url": "https://open.spotify.com/album/6bNu0GS83ChX75EQzbnHs9"
+      },
+      "artists": [
+        {
+          "name": "D\u01b0\u01a1ng H\u1ed3ng Loan",
+          "url": "https://open.spotify.com/artist/0HCHCbu99MF7kfRudGZceI"
+        },
+        {
+          "name": "Kh\u01b0u Huy V\u0169",
+          "url": "https://open.spotify.com/artist/4TIkbzRb0DgLNgvYFndhyP"
+        }
+      ],
+      "duration_ms": 358321,
+      "name": "Hoa M\u01b0\u1eddi Gi\u1edd",
+      "url": "https://open.spotify.com/track/5kV1lCH5ehwnA9KUH8HXc4"
+    },
+    {
+      "added_at": "2026-03-01 12:41:54",
+      "album": {
+        "name": "Chuy\u1ebfn t\u00e0u ho\u00e0ng h\u00f4n",
+        "url": "https://open.spotify.com/album/6GD5IlIf5PiaUJWevmI1I1"
+      },
+      "artists": [
+        {
+          "name": "Ch\u1ebf Linh",
+          "url": "https://open.spotify.com/artist/1tTV7NZodR1nsNtMdAz5Qi"
+        }
+      ],
+      "duration_ms": 382014,
+      "name": "Ai cho t\u00f4i t\u00ecnh y\u00eau",
+      "url": "https://open.spotify.com/track/7wyYX2ceXlAnW2ke9RbDPL"
     },
     {
       "added_at": "2026-03-01 12:41:54",
@@ -811,6 +811,22 @@
     {
       "added_at": "2026-03-01 12:41:54",
       "album": {
+        "name": "Kh\u00fac T\u00ecnh X\u01b0a 1",
+        "url": "https://open.spotify.com/album/0KP7JvQacUA8pNIsX9wVFp"
+      },
+      "artists": [
+        {
+          "name": "L\u1ec7 Quy\u00ean",
+          "url": "https://open.spotify.com/artist/4F5jaYapI8RtTpqwaYs4IF"
+        }
+      ],
+      "duration_ms": 273802,
+      "name": "Em V\u1ec1 K\u1ebbo Tr\u1eddi M\u01b0a",
+      "url": "https://open.spotify.com/track/3xxkPR9RknzjZAxhMqHSlp"
+    },
+    {
+      "added_at": "2026-03-01 12:41:54",
+      "album": {
         "name": "Chuy\u1ec7n T\u00ecnh M\u1ed9ng Th\u01b0\u1eddng",
         "url": "https://open.spotify.com/album/3ZSWvIcaxQEaZVhec2QINp"
       },
@@ -827,22 +843,6 @@
       "duration_ms": 304840,
       "name": "\u0110\u00f4i ng\u00e3 \u0111\u00f4i ta",
       "url": "https://open.spotify.com/track/2yom64hgc7Q5467uqKc0WH"
-    },
-    {
-      "added_at": "2026-03-01 12:41:54",
-      "album": {
-        "name": "Kh\u00fac T\u00ecnh X\u01b0a 1",
-        "url": "https://open.spotify.com/album/0KP7JvQacUA8pNIsX9wVFp"
-      },
-      "artists": [
-        {
-          "name": "L\u1ec7 Quy\u00ean",
-          "url": "https://open.spotify.com/artist/4F5jaYapI8RtTpqwaYs4IF"
-        }
-      ],
-      "duration_ms": 273802,
-      "name": "Em V\u1ec1 K\u1ebbo Tr\u1eddi M\u01b0a",
-      "url": "https://open.spotify.com/track/3xxkPR9RknzjZAxhMqHSlp"
     },
     {
       "added_at": "2026-03-01 12:41:54",

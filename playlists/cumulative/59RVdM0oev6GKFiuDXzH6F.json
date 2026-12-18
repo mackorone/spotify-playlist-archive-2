@@ -4235,6 +4235,28 @@
     },
     {
       "album": {
+        "name": "Coming Home (VIP Mix)",
+        "url": "https://open.spotify.com/album/09K9NE9Cp0WBpEcixFXDAt"
+      },
+      "artists": [
+        {
+          "name": "KSHMR",
+          "url": "https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe"
+        },
+        {
+          "name": "RYOS",
+          "url": "https://open.spotify.com/artist/7us9kFadl2fztbHSvlNk6M"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150000,
+      "name": "Coming Home - VIP Mix",
+      "url": "https://open.spotify.com/track/2rW2IGgbxwdxR9AxmYZdT5"
+    },
+    {
+      "album": {
         "name": "Concentrate",
         "url": "https://open.spotify.com/album/5EhPHzAp8qZMtdB1Y2EuHP"
       },

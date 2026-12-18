@@ -1,12 +1,12 @@
 {
   "description": "Aquelas pra come\u00e7ar o dia de alma leve",
-  "num_followers": 623100,
+  "num_followers": 623118,
   "original_name": "Manh\u00e3 Relax",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOh1w0b+A72pjBQFsk4GHMJHC9wT",
+  "snapshot_id": "AAAAADyZXEQQwbg4MGg/fGIqyCLyHOmx",
   "tracks": [
     {
       "added_at": "2026-12-11 03:00:28",
@@ -643,6 +643,22 @@
     {
       "added_at": "2026-12-11 03:00:28",
       "album": {
+        "name": "Ensaio Ac\u00fastico",
+        "url": "https://open.spotify.com/album/3KKpQRGb980zBe0A1bqkY1"
+      },
+      "artists": [
+        {
+          "name": "OUTROEU",
+          "url": "https://open.spotify.com/artist/3gZAVWMzKOt1tVO4tHoGwo"
+        }
+      ],
+      "duration_ms": 181276,
+      "name": "Velha Inf\u00e2ncia - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/2mGLhWWDAy7EnDz8wW3xdY"
+    },
+    {
+      "added_at": "2026-12-11 03:00:28",
+      "album": {
         "name": "Anitta",
         "url": "https://open.spotify.com/album/7IcgpWsMMBvW5NzNoKRu6z"
       },
@@ -659,18 +675,18 @@
     {
       "added_at": "2026-12-11 03:00:28",
       "album": {
-        "name": "Ensaio Ac\u00fastico",
-        "url": "https://open.spotify.com/album/3KKpQRGb980zBe0A1bqkY1"
+        "name": "COR",
+        "url": "https://open.spotify.com/album/43Q8jiKg8whuFnVCwA1xOC"
       },
       "artists": [
         {
-          "name": "OUTROEU",
-          "url": "https://open.spotify.com/artist/3gZAVWMzKOt1tVO4tHoGwo"
+          "name": "ANAVIT\u00d3RIA",
+          "url": "https://open.spotify.com/artist/1sPg5EHuQXTMElpZ4iUgXe"
         }
       ],
-      "duration_ms": 181276,
-      "name": "Velha Inf\u00e2ncia - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/2mGLhWWDAy7EnDz8wW3xdY"
+      "duration_ms": 244386,
+      "name": "Te amar \u00e9 massa demais",
+      "url": "https://open.spotify.com/track/5PLtrIrBZytL4L11AyxOHR"
     },
     {
       "added_at": "2026-12-11 03:00:28",
@@ -703,22 +719,6 @@
       "duration_ms": 208492,
       "name": "At\u00e9 Outro Dia Amor",
       "url": "https://open.spotify.com/track/3sNq3qDXEWI8gtzoWbLAWR"
-    },
-    {
-      "added_at": "2026-12-11 03:00:28",
-      "album": {
-        "name": "COR",
-        "url": "https://open.spotify.com/album/43Q8jiKg8whuFnVCwA1xOC"
-      },
-      "artists": [
-        {
-          "name": "ANAVIT\u00d3RIA",
-          "url": "https://open.spotify.com/artist/1sPg5EHuQXTMElpZ4iUgXe"
-        }
-      ],
-      "duration_ms": 244386,
-      "name": "Te amar \u00e9 massa demais",
-      "url": "https://open.spotify.com/track/5PLtrIrBZytL4L11AyxOHR"
     },
     {
       "added_at": "2026-12-11 03:00:28",
@@ -807,22 +807,6 @@
     {
       "added_at": "2026-12-11 03:00:28",
       "album": {
-        "name": "MAIS UM VER\u00c3O SEM VOC\u00ca",
-        "url": "https://open.spotify.com/album/670bjpsTWBCDbymYfvk6aN"
-      },
-      "artists": [
-        {
-          "name": "GIANA",
-          "url": "https://open.spotify.com/artist/4qB4n69ENaMdCb37AYd6wk"
-        }
-      ],
-      "duration_ms": 174188,
-      "name": "Mais Um Ver\u00e3o Sem Voc\u00ea",
-      "url": "https://open.spotify.com/track/1NytioHZ8nm6cq1rVBfWzj"
-    },
-    {
-      "added_at": "2026-12-11 03:00:28",
-      "album": {
         "name": "Balada do Amor Inabal\u00e1vel",
         "url": "https://open.spotify.com/album/10mKCtbO1jF7p3CUbIQaJE"
       },
@@ -839,18 +823,18 @@
     {
       "added_at": "2026-12-11 03:00:28",
       "album": {
-        "name": "Sim",
-        "url": "https://open.spotify.com/album/36fWvul2SzklDegMxkLRyC"
+        "name": "MAIS UM VER\u00c3O SEM VOC\u00ca",
+        "url": "https://open.spotify.com/album/670bjpsTWBCDbymYfvk6aN"
       },
       "artists": [
         {
-          "name": "Vanessa Da Mata",
-          "url": "https://open.spotify.com/artist/57pVvBwa3ZCR9LsVlkLXj7"
+          "name": "GIANA",
+          "url": "https://open.spotify.com/artist/4qB4n69ENaMdCb37AYd6wk"
         }
       ],
-      "duration_ms": 249973,
-      "name": "Amado",
-      "url": "https://open.spotify.com/track/1UehyRYWHQxfj52XJbswIv"
+      "duration_ms": 174188,
+      "name": "Mais Um Ver\u00e3o Sem Voc\u00ea",
+      "url": "https://open.spotify.com/track/1NytioHZ8nm6cq1rVBfWzj"
     },
     {
       "added_at": "2026-12-11 03:00:28",
@@ -867,6 +851,22 @@
       "duration_ms": 221624,
       "name": "Duas da Tarde",
       "url": "https://open.spotify.com/track/7chMvjylTedOhNEnRQzBYj"
+    },
+    {
+      "added_at": "2026-12-11 03:00:28",
+      "album": {
+        "name": "Sim",
+        "url": "https://open.spotify.com/album/36fWvul2SzklDegMxkLRyC"
+      },
+      "artists": [
+        {
+          "name": "Vanessa Da Mata",
+          "url": "https://open.spotify.com/artist/57pVvBwa3ZCR9LsVlkLXj7"
+        }
+      ],
+      "duration_ms": 249973,
+      "name": "Amado",
+      "url": "https://open.spotify.com/track/1UehyRYWHQxfj52XJbswIv"
     },
     {
       "added_at": "2026-12-11 03:00:28",
@@ -927,26 +927,6 @@
     {
       "added_at": "2026-12-11 03:00:28",
       "album": {
-        "name": "Ontem Sonhei Com Voc\u00ea",
-        "url": "https://open.spotify.com/album/3dRVv3CeulwBj8HHgG3lGC"
-      },
-      "artists": [
-        {
-          "name": "Os Garotin",
-          "url": "https://open.spotify.com/artist/6aMpeys8CsM9RuRR74RNMP"
-        },
-        {
-          "name": "Luiz Melodia",
-          "url": "https://open.spotify.com/artist/1zZjt7cDeeJSLWZYK34r7W"
-        }
-      ],
-      "duration_ms": 236195,
-      "name": "Ontem Sonhei Com Voc\u00ea",
-      "url": "https://open.spotify.com/track/77BLShAlboRvoKHFaDRwVl"
-    },
-    {
-      "added_at": "2026-12-11 03:00:28",
-      "album": {
         "name": "Preciso Dizer Que Te Amo",
         "url": "https://open.spotify.com/album/73TRVmgZ7pFUwLUYHzJinp"
       },
@@ -963,6 +943,26 @@
       "duration_ms": 233990,
       "name": "Preciso Dizer Que Te Amo",
       "url": "https://open.spotify.com/track/347uerQudKYIl3pOrtnDwa"
+    },
+    {
+      "added_at": "2026-12-11 03:00:28",
+      "album": {
+        "name": "Ontem Sonhei Com Voc\u00ea",
+        "url": "https://open.spotify.com/album/3dRVv3CeulwBj8HHgG3lGC"
+      },
+      "artists": [
+        {
+          "name": "Os Garotin",
+          "url": "https://open.spotify.com/artist/6aMpeys8CsM9RuRR74RNMP"
+        },
+        {
+          "name": "Luiz Melodia",
+          "url": "https://open.spotify.com/artist/1zZjt7cDeeJSLWZYK34r7W"
+        }
+      ],
+      "duration_ms": 236195,
+      "name": "Ontem Sonhei Com Voc\u00ea",
+      "url": "https://open.spotify.com/track/77BLShAlboRvoKHFaDRwVl"
     },
     {
       "added_at": "2026-12-11 03:00:28",
@@ -1059,22 +1059,6 @@
     {
       "added_at": "2026-12-11 03:00:28",
       "album": {
-        "name": "Carnaval de Sof\u00e1",
-        "url": "https://open.spotify.com/album/6ne5ijX7ThpjEdy3y3GZBk"
-      },
-      "artists": [
-        {
-          "name": "Pe Lu",
-          "url": "https://open.spotify.com/artist/4ngRN8F4JgsyWOGiaW5WvD"
-        }
-      ],
-      "duration_ms": 186375,
-      "name": "Bola de Sab\u00e3o",
-      "url": "https://open.spotify.com/track/0Wr2aRTg74el3e98NKu8Zs"
-    },
-    {
-      "added_at": "2026-12-11 03:00:28",
-      "album": {
         "name": "Estrela",
         "url": "https://open.spotify.com/album/78XKvJXixwZoHS6Gqba5UC"
       },
@@ -1091,6 +1075,22 @@
       "duration_ms": 237696,
       "name": "Estrela",
       "url": "https://open.spotify.com/track/4MLS1FW88HlkFK2PgPWAPA"
+    },
+    {
+      "added_at": "2026-12-11 03:00:28",
+      "album": {
+        "name": "Carnaval de Sof\u00e1",
+        "url": "https://open.spotify.com/album/6ne5ijX7ThpjEdy3y3GZBk"
+      },
+      "artists": [
+        {
+          "name": "Pe Lu",
+          "url": "https://open.spotify.com/artist/4ngRN8F4JgsyWOGiaW5WvD"
+        }
+      ],
+      "duration_ms": 186375,
+      "name": "Bola de Sab\u00e3o",
+      "url": "https://open.spotify.com/track/0Wr2aRTg74el3e98NKu8Zs"
     },
     {
       "added_at": "2026-12-11 03:00:28",
@@ -1319,6 +1319,22 @@
     {
       "added_at": "2026-12-11 03:00:28",
       "album": {
+        "name": "N\u00c3O ME CHAME DE AMOR",
+        "url": "https://open.spotify.com/album/0jhwkzklADeDEVGRgSruhs"
+      },
+      "artists": [
+        {
+          "name": "LAURO",
+          "url": "https://open.spotify.com/artist/0QDKEP0EJvT2EKXzLpBuNa"
+        }
+      ],
+      "duration_ms": 278033,
+      "name": "N\u00c3O ME CHAME DE AMOR",
+      "url": "https://open.spotify.com/track/3Hgcx0L0wYb0IVikGFOm4O"
+    },
+    {
+      "added_at": "2026-12-11 03:00:28",
+      "album": {
         "name": "Kavita 1",
         "url": "https://open.spotify.com/album/7hqmVqRcjVRqcEfoAQjqoO"
       },
@@ -1335,22 +1351,6 @@
       "duration_ms": 392813,
       "name": "Z\u00e9 Do Caro\u00e7o",
       "url": "https://open.spotify.com/track/1x8uLFuwVbLxcvVerQtuWq"
-    },
-    {
-      "added_at": "2026-12-11 03:00:28",
-      "album": {
-        "name": "N\u00c3O ME CHAME DE AMOR",
-        "url": "https://open.spotify.com/album/0jhwkzklADeDEVGRgSruhs"
-      },
-      "artists": [
-        {
-          "name": "LAURO",
-          "url": "https://open.spotify.com/artist/0QDKEP0EJvT2EKXzLpBuNa"
-        }
-      ],
-      "duration_ms": 278033,
-      "name": "N\u00c3O ME CHAME DE AMOR",
-      "url": "https://open.spotify.com/track/3Hgcx0L0wYb0IVikGFOm4O"
     },
     {
       "added_at": "2026-12-11 03:00:28",
@@ -1527,6 +1527,26 @@
     {
       "added_at": "2026-12-11 03:00:28",
       "album": {
+        "name": "Deixa o Sol Secar",
+        "url": "https://open.spotify.com/album/1YD1cfnJ3Bbk9olWSp3vyf"
+      },
+      "artists": [
+        {
+          "name": "O Grilo",
+          "url": "https://open.spotify.com/artist/22KEpOwThQ5q1DGochfayO"
+        },
+        {
+          "name": "Marina Reis",
+          "url": "https://open.spotify.com/artist/5GXg3pPkfYJK0jZcRT8sJB"
+        }
+      ],
+      "duration_ms": 132502,
+      "name": "Deixa o Sol Secar",
+      "url": "https://open.spotify.com/track/63l8SHwRYf2CBNZTqwUq71"
+    },
+    {
+      "added_at": "2026-12-11 03:00:28",
+      "album": {
         "name": "Sentido",
         "url": "https://open.spotify.com/album/7FQ9WvPmxXdG7gWH3H4Yn0"
       },
@@ -1579,26 +1599,6 @@
       "duration_ms": 218333,
       "name": "Cada L\u00e1grima",
       "url": "https://open.spotify.com/track/0TuWcYJZGXeujugmIJTvEm"
-    },
-    {
-      "added_at": "2026-12-11 03:00:28",
-      "album": {
-        "name": "Deixa o Sol Secar",
-        "url": "https://open.spotify.com/album/1YD1cfnJ3Bbk9olWSp3vyf"
-      },
-      "artists": [
-        {
-          "name": "O Grilo",
-          "url": "https://open.spotify.com/artist/22KEpOwThQ5q1DGochfayO"
-        },
-        {
-          "name": "Marina Reis",
-          "url": "https://open.spotify.com/artist/5GXg3pPkfYJK0jZcRT8sJB"
-        }
-      ],
-      "duration_ms": 132502,
-      "name": "Deixa o Sol Secar",
-      "url": "https://open.spotify.com/track/63l8SHwRYf2CBNZTqwUq71"
     },
     {
       "added_at": "2026-12-11 03:00:28",

@@ -4,7 +4,7 @@
 
 > 🇳🇴🤝🇸🇪
 
-1,740 songs - 3 day 0 hr 7 min
+1,741 songs - 3 day 0 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1570,6 +1570,7 @@
 | [To the Moon](https://open.spotify.com/track/68j909ukxFuw5Pwjwzx3X2) | [AXMO](https://open.spotify.com/artist/5QWt56OIzFSPRpD7VeRkbc), [Jerome](https://open.spotify.com/artist/4xcDVatLFh6qlcm41er3LV) | [To the Moon](https://open.spotify.com/album/7a33tuAXRrTQpjzIlUv57M) | 2:58 | 2022-06-16 | 2022-08-26 |
 | [TOAN PÅ CK](https://open.spotify.com/track/460151mwPLS6YCWMVNMjW5) | [FLÄDERPOJKARNA](https://open.spotify.com/artist/6kVG7vRsL7U7UuATIAyPtd), [JeppsoN](https://open.spotify.com/artist/7wQmimE5XlaosL5GLSM4Yx), [DIREKTÖREN](https://open.spotify.com/artist/1pATe4JpMAfVn2UKNNTwHY) | [TOAN PÅ CK](https://open.spotify.com/album/2NQ0N2lpJPmGug351fh1mS) | 2:14 | 2025-05-29 | 2026-02-17 |
 | [TOGETHER](https://open.spotify.com/track/0hvOu1yvUgbjNrzXfWVLYS) | [Alesso](https://open.spotify.com/artist/4AVFqumd2ogHFlRbKIjp1t) | [PROGRESSO VOL 2](https://open.spotify.com/album/0SkgI9DVsKoNpkM7JUWaGS) | 3:48 | 2021-12-16 | 2022-06-23 |
+| [TOMMA TÅRAR](https://open.spotify.com/track/38sjCcTvRdI2O5PqKNpAdI) | [KYPARN](https://open.spotify.com/artist/2p9OeruY0AAgWRu84YZMPw), [OKVH](https://open.spotify.com/artist/2KlhZOYTfG8pidklQFSSRQ) | [TOMMA TÅRAR](https://open.spotify.com/album/6gxlLNKApcH8fQiejrppjD) | 2:39 | 2026-12-17 |  |
 | [Tomorrow \(feat\. 433\)](https://open.spotify.com/track/0uH5ORp6Ai5PP0SUofxoc7) | [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z), [433](https://open.spotify.com/artist/2MT1u0GqGp2d8XLjY3F8ln) | [Tomorrow \(feat\. 433\)](https://open.spotify.com/album/6PGjlC64lf5ChodLjQGLlf) | 2:45 | 2021-12-16 | 2022-04-21 |
 | [Tomten Betalar \(Ho Ho Ho\)](https://open.spotify.com/track/3i8LLSsIbd0jN0tzusWq0J) | [Lia Larsson](https://open.spotify.com/artist/7wdEdhvMnmb3lqogWSY9xD) | [Tomten Betalar \(Ho Ho Ho\)](https://open.spotify.com/album/17NxvLxqqrUFYpxA7mqgMf) | 2:21 | 2024-11-14 | 2025-01-03 |
 | [Tomten jag vill ha en riktig jul \- MEGAFJORTISTRANCE 2000 MiX](https://open.spotify.com/track/5GurCTMNTNSVuHDRyQKBlg) | [nanobii](https://open.spotify.com/artist/7mUsBZ6g6BbAu2MBU8Nsu3), [Målbrottet](https://open.spotify.com/artist/2na3kX3dxagN7riWLfStdI) | [Tomten jag vill ha en riktig jul \(MEGAFJORTISTRANCE 2000 MiX\)](https://open.spotify.com/album/5Q1TwGWVLmuVC95YyV8F8X) | 2:50 | 2024-11-21 | 2025-01-03 |

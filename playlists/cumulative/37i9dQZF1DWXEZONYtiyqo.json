@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Cele mai noi hituri pop rom\u00e2ne\u0219ti. Cover: Erika Isac",
+  "description": "Cele mai noi hituri pop rom\u00e2ne\u0219ti. Cover: Minelli, Florian Rus",
   "name": "Hiturile de azi",
   "tracks": [
     {
@@ -3703,6 +3703,24 @@
     },
     {
       "album": {
+        "name": "Don't stop it",
+        "url": "https://open.spotify.com/album/5hu840laF2RGuF4ZwNCMxh"
+      },
+      "artists": [
+        {
+          "name": "Lazy Ed",
+          "url": "https://open.spotify.com/artist/23l5vFzRRC5iUKVCH2eb4T"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151200,
+      "name": "Don't stop it",
+      "url": "https://open.spotify.com/track/0ofViUcYPZEq0tULXSMkx9"
+    },
+    {
+      "album": {
         "name": "Dor",
         "url": "https://open.spotify.com/album/0Di16WwT0ga845P9SZKu9v"
       },
@@ -6760,7 +6778,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 148085,
       "name": "Mami",
       "url": "https://open.spotify.com/track/5bbIh0I36DIYPjqrddsJ56"
@@ -7904,6 +7922,28 @@
       "duration_ms": 241702,
       "name": "Nu ma ierta",
       "url": "https://open.spotify.com/track/6XjoykViTGWmZq85yPWOkm"
+    },
+    {
+      "album": {
+        "name": "Nu mai am",
+        "url": "https://open.spotify.com/album/5UIUog6zQUTBIhwTqc5cVP"
+      },
+      "artists": [
+        {
+          "name": "Eva Timush",
+          "url": "https://open.spotify.com/artist/4DANv10r5yJS3hjpPJ6zTk"
+        },
+        {
+          "name": "Killa Fonic",
+          "url": "https://open.spotify.com/artist/20SBqzpuFoymhieHTNHUgl"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191020,
+      "name": "Nu mai am",
+      "url": "https://open.spotify.com/track/0yFy6FO6KPXdMBfYQIYEvZ"
     },
     {
       "album": {
@@ -9380,7 +9420,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 175764,
       "name": "Prin ploi",
       "url": "https://open.spotify.com/track/5WwRJeqMAxHjahReLGbVCj"

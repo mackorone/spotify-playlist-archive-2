@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-26",
-  "description": "Este Flow tiene otro Flow. Foto: AK 4:20 & Benja Valencia",
+  "description": "Este Flow tiene otro Flow. Foto: Kreamly, YEYO & SINAKA",
   "name": "Reggaet\u00f3n Chileno",
   "tracks": [
     {
@@ -2540,7 +2540,7 @@
       ],
       "date_added": "2025-06-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 144705,
       "name": "BAILAME ASI",
       "url": "https://open.spotify.com/track/2XsNvTXYuCNCoz94bPBrPB"
@@ -3970,7 +3970,7 @@
       ],
       "date_added": "2026-02-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 193234,
       "name": "Can Am",
       "url": "https://open.spotify.com/track/2iqEFENoUWJh9q1qs84n1o"
@@ -3992,7 +3992,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 193234,
       "name": "CAN AM",
       "url": "https://open.spotify.com/track/6lRyHs3meTQsKqd7onc3oF"
@@ -6329,6 +6329,32 @@
     },
     {
       "album": {
+        "name": "DESKARAA",
+        "url": "https://open.spotify.com/album/0tMFPP9TFRLSZ1k2ZKBuQC"
+      },
+      "artists": [
+        {
+          "name": "Kreamly",
+          "url": "https://open.spotify.com/artist/3g9MKjIP9xrMTY5Pbwr6Nk"
+        },
+        {
+          "name": "Yeyo",
+          "url": "https://open.spotify.com/artist/5KWQms4jSjzMC3P9cJUP9L"
+        },
+        {
+          "name": "SINAKA",
+          "url": "https://open.spotify.com/artist/14jYF182Dap3pcHNfSxAUl"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183673,
+      "name": "DESKARAA",
+      "url": "https://open.spotify.com/track/6nyw14HaGEeFrQ0dhEJ5kC"
+    },
+    {
+      "album": {
         "name": "Desleal",
         "url": "https://open.spotify.com/album/7tIK4ES1oZaN0f9rR4zfe9"
       },
@@ -7932,7 +7958,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 194564,
       "name": "Encima de Mi",
       "url": "https://open.spotify.com/track/3qLkwvlpCDqKco486QCL0J"
@@ -11900,6 +11926,24 @@
       "duration_ms": 182533,
       "name": "LAS BABIES",
       "url": "https://open.spotify.com/track/1FLv1DI0dv8wqzSzEhg8e5"
+    },
+    {
+      "album": {
+        "name": "MOODS 2",
+        "url": "https://open.spotify.com/album/7Hwuh1yhWoPFiMsRJLc3cC"
+      },
+      "artists": [
+        {
+          "name": "Harry Nach",
+          "url": "https://open.spotify.com/artist/0NnUMWDCDi1snuMja6IdxH"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175000,
+      "name": "Las de Don Omar",
+      "url": "https://open.spotify.com/track/6nx16zcaKifwA07qFBBwGP"
     },
     {
       "album": {
@@ -16842,7 +16886,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 228785,
       "name": "no eres buena xika",
       "url": "https://open.spotify.com/track/3Ek8M2HMNx4GPO37fOfaQL"
@@ -17081,6 +17125,32 @@
     },
     {
       "album": {
+        "name": "NO ME ESCRIBAS",
+        "url": "https://open.spotify.com/album/7snX6tT1SX9KUinOZizINI"
+      },
+      "artists": [
+        {
+          "name": "Ak4:20",
+          "url": "https://open.spotify.com/artist/1SiLK8gdECx2iEm2SSj0Bl"
+        },
+        {
+          "name": "Bayriton",
+          "url": "https://open.spotify.com/artist/29fcEFHRcOhfTYXvS8POPV"
+        },
+        {
+          "name": "Lleflight",
+          "url": "https://open.spotify.com/artist/5GpRyfJV04fcnHBDzfVb8V"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208950,
+      "name": "NO ME ESCRIBAS",
+      "url": "https://open.spotify.com/track/4OCWvXjpc813HV6G8I682W"
+    },
+    {
+      "album": {
         "name": "No Me Mire As\u00ed",
         "url": "https://open.spotify.com/album/0EPvTMXdTqYOMSUzP9W0Ku"
       },
@@ -17140,7 +17210,7 @@
       ],
       "date_added": "2026-01-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 211200,
       "name": "No Pa La Tele",
       "url": "https://open.spotify.com/track/2eEkKJCR24ixf0fuzOLGtY"
@@ -18370,6 +18440,28 @@
     {
       "album": {
         "name": "Pantano",
+        "url": "https://open.spotify.com/album/4K2TjSJOvGbH6e7Csgn1aB"
+      },
+      "artists": [
+        {
+          "name": "Gino Mella",
+          "url": "https://open.spotify.com/artist/7HYJrA3HSTNDmkl5pylhaY"
+        },
+        {
+          "name": "Lleflight",
+          "url": "https://open.spotify.com/artist/5GpRyfJV04fcnHBDzfVb8V"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198012,
+      "name": "Pantano",
+      "url": "https://open.spotify.com/track/4jI31osWs0UUX7pfA5KnKl"
+    },
+    {
+      "album": {
+        "name": "Pantano",
         "url": "https://open.spotify.com/album/0L5lmyKYKfGn99wSCYS4Ad"
       },
       "artists": [
@@ -19034,7 +19126,7 @@
       ],
       "date_added": "2025-08-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 197121,
       "name": "Pensando Que (feat. Fran C)",
       "url": "https://open.spotify.com/track/5WR8CilKvYzG1sweZPqQw9"
@@ -20722,7 +20814,7 @@
       ],
       "date_added": "2025-08-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 240000,
       "name": "Que Pasar\u00eda?",
       "url": "https://open.spotify.com/track/1Qi2so8D0aguBeznAUaWGv"
@@ -21884,7 +21976,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 166374,
       "name": "Sashimi",
       "url": "https://open.spotify.com/track/6FGJxoZtc56axz96T8IB60"
@@ -24918,7 +25010,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 170210,
       "name": "Todo Pasando",
       "url": "https://open.spotify.com/track/2lEC454tNuf4XUxdIASsb6"
@@ -26034,7 +26126,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 179368,
       "name": "T\u00da Y YOoO",
       "url": "https://open.spotify.com/track/4hREs7QZ10jXMzDlhfgEb0"
@@ -27752,7 +27844,7 @@
       ],
       "date_added": "2025-07-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 180000,
       "name": "Zona",
       "url": "https://open.spotify.com/track/40ITk1Q3t8QTGgtzK8KPZE"

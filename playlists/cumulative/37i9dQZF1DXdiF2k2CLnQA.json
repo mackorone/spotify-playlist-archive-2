@@ -153,6 +153,24 @@
     },
     {
       "album": {
+        "name": "A World So Cold",
+        "url": "https://open.spotify.com/album/5FKNMvsrXL5G3YKpWbpdiY"
+      },
+      "artists": [
+        {
+          "name": "Smash Into Pieces",
+          "url": "https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211601,
+      "name": "A World So Cold",
+      "url": "https://open.spotify.com/track/6hT01vPTSs0QP1eJNo5ODu"
+    },
+    {
+      "album": {
         "name": "A.F. Day",
         "url": "https://open.spotify.com/album/6U8F7vt0Ybgc27AVUD8KpO"
       },

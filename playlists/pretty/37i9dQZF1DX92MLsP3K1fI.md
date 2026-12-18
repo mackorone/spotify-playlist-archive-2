@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX92MLsP3K1fI.md) - [plain]
 
 > ¡Sube el volumen y disfruta del pop más fresh! Nicole Horts en portada ✨
 
-[Spotify](https://open.spotify.com/user/spotify) - 96,924 likes - 70 songs - 3 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 96,925 likes - 70 songs - 3 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -62,21 +62,21 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX92MLsP3K1fI.md) - [plain]
 | 52 | [Aplauso](https://open.spotify.com/track/3CYxoFeymojAvh8TzgwmOR) | [Matisse](https://open.spotify.com/artist/77aLk6J8ofnVxa1eXK9jiU), [Oscar Ortiz](https://open.spotify.com/artist/0FvHxb8a4I0A2i8jKCsFei) | [Aplauso](https://open.spotify.com/album/41U2TU0ktIrUCImUc4xqIb) | 3:52 |
 | 53 | [Criminal](https://open.spotify.com/track/0fXICWku7upbu92G3KUURp) | [Bacilos](https://open.spotify.com/artist/1mux8L6xg2Cmrc7k0wQczl), [Jósean Log](https://open.spotify.com/artist/1LMyTeRhjaitILs98h3MaF) | [Criminal](https://open.spotify.com/album/0flBtapIUqgzI4huY8BE5J) | 3:14 |
 | 54 | [ME GUSTAS](https://open.spotify.com/track/2TGLbRnoKlVEgxVjurrKdU) | [Ela Taubert](https://open.spotify.com/artist/5xS8cfsAaFyy188dNJGDbM), [Zhamira ](https://open.spotify.com/artist/2IdDxiUkjLI0WfypRO1Rh3) | [ME GUSTAS](https://open.spotify.com/album/5jIg0e9fNST7OiNBs51F4F) | 2:29 |
-| 55 | [\(no\) te quiero perder \- BY BERSHKA MUSIC](https://open.spotify.com/track/7iOXb777qN8aqu8ulgZd6l) | [Paloma Morphy](https://open.spotify.com/artist/30Ph7pfibYhG9VcdOj7xZw) | [\(no\) te quiero perder \[BY BERSHKA MUSIC\]](https://open.spotify.com/album/3aDgxK43chuaG2UTt9HJ9E) | 2:21 |
-| 56 | [Si No Te Hubieras Ido](https://open.spotify.com/track/7HpXxwDKjKAE05yilW2j4t) | [Motel](https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU) | [Si No Te Hubieras Ido](https://open.spotify.com/album/0KI5SDNsuS65xTN6sEqlkT) | 4:17 |
+| 55 | [Si No Te Hubieras Ido](https://open.spotify.com/track/7HpXxwDKjKAE05yilW2j4t) | [Motel](https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU) | [Si No Te Hubieras Ido](https://open.spotify.com/album/0KI5SDNsuS65xTN6sEqlkT) | 4:17 |
+| 56 | [\(no\) te quiero perder \- BY BERSHKA MUSIC](https://open.spotify.com/track/7iOXb777qN8aqu8ulgZd6l) | [Paloma Morphy](https://open.spotify.com/artist/30Ph7pfibYhG9VcdOj7xZw) | [\(no\) te quiero perder \[BY BERSHKA MUSIC\]](https://open.spotify.com/album/3aDgxK43chuaG2UTt9HJ9E) | 2:21 |
 | 57 | [Juntos](https://open.spotify.com/track/6GdvsmiIeMEPnvhgrXIj7C) | [Manuel Medrano](https://open.spotify.com/artist/0i5iO6icb7kxg48thi9gBM), [Andrés Obregón](https://open.spotify.com/artist/0AQMbCYt6y84wEHGzScKve) | [SUPERIOR](https://open.spotify.com/album/7Aa5Xb8P3l5DPYvn3drCCM) | 3:11 |
 | 58 | [cuídame de mi](https://open.spotify.com/track/3rHnzhfozKEQ8p414MPW9F) | [iza tkm](https://open.spotify.com/artist/0m7MzTCPnBRGBUngaA7Jj3) | [i Music Listen](https://open.spotify.com/album/01b2y2M76Q5i4iqC9Q5NtJ) | 3:23 |
-| 59 | [QUIERO OLVIDARTE \- Respuesta \#1](https://open.spotify.com/track/6XRf6qExxVGfMgrmzSuwUT) | [Ela Taubert](https://open.spotify.com/artist/5xS8cfsAaFyy188dNJGDbM) | [QUIERO OLVIDARTE \(Respuesta \#1\)](https://open.spotify.com/album/03nmaVWuIXQDmjKgY6Q1R0) | 2:42 |
-| 60 | [ObsesionHada](https://open.spotify.com/track/5mwWrANiKqgLNf3fabdLz7) | [Yeri Mua](https://open.spotify.com/artist/2Atk4SWx7daQtItQBa735M) | [ObsesionHada](https://open.spotify.com/album/46PO600f8MWEJE6FiU0WH0) | 2:31 |
-| 61 | [Proyecto ambicioso](https://open.spotify.com/track/2YYA4h7znUiXJJmlz0QHui) | [ANASOF](https://open.spotify.com/artist/3f8A9SF4KU1QISytS4jxDm) | [Proyecto ambicioso](https://open.spotify.com/album/3HE05CxbvAJCkBO8T4kK45) | 3:41 |
+| 59 | [Proyecto ambicioso](https://open.spotify.com/track/2YYA4h7znUiXJJmlz0QHui) | [ANASOF](https://open.spotify.com/artist/3f8A9SF4KU1QISytS4jxDm) | [Proyecto ambicioso](https://open.spotify.com/album/3HE05CxbvAJCkBO8T4kK45) | 3:41 |
+| 60 | [QUIERO OLVIDARTE \- Respuesta \#1](https://open.spotify.com/track/6XRf6qExxVGfMgrmzSuwUT) | [Ela Taubert](https://open.spotify.com/artist/5xS8cfsAaFyy188dNJGDbM) | [QUIERO OLVIDARTE \(Respuesta \#1\)](https://open.spotify.com/album/03nmaVWuIXQDmjKgY6Q1R0) | 2:42 |
+| 61 | [ObsesionHada](https://open.spotify.com/track/5mwWrANiKqgLNf3fabdLz7) | [Yeri Mua](https://open.spotify.com/artist/2Atk4SWx7daQtItQBa735M) | [ObsesionHada](https://open.spotify.com/album/46PO600f8MWEJE6FiU0WH0) | 2:31 |
 | 62 | [Estas Ganas](https://open.spotify.com/track/6axFk0R5Fm7BmnAle3CJ2T) | [Greeicy](https://open.spotify.com/artist/5dbaLmK5SHLLg8Z4CcTJpX) | [Estas Ganas](https://open.spotify.com/album/1JyeUyl21sY9G60Clzk7vO) | 2:46 |
 | 63 | [AMOR](https://open.spotify.com/track/6UUzG7YB1pmDBNbSRVzYSX) | [Danny Ocean](https://open.spotify.com/artist/5H1nN1SzW0qNeUEZvuXjAj) | [AMOR](https://open.spotify.com/album/0fX4euR7RfVsuoa9wewXyj) | 3:00 |
-| 64 | [qué ves en mí?](https://open.spotify.com/track/0LNgaUgNSqZp0CsxDPRU8I) | [Paloma Morphy](https://open.spotify.com/artist/30Ph7pfibYhG9VcdOj7xZw), [EMJAY](https://open.spotify.com/artist/5TtCVmeuicGu9EIwiFQcyn) | [qué ves en mí? / interesante](https://open.spotify.com/album/4tcCh5G7uvLuG7MCC7M9pw) | 3:24 |
-| 65 | [Tulum Sin Ti](https://open.spotify.com/track/4RuYga5Aoo1veuznTsrnxW) | [LAGOS](https://open.spotify.com/artist/7uQ1D2NNHs5cUL3CLKRbia), [paopao](https://open.spotify.com/artist/5AS4y4rlmbUYDCdg35qmI9) | [Las Cosas Que Solo Se Hacen En La Noche](https://open.spotify.com/album/0bThS1beZOzlV7HrfrmL4C) | 3:01 |
+| 64 | [Tulum Sin Ti](https://open.spotify.com/track/4RuYga5Aoo1veuznTsrnxW) | [LAGOS](https://open.spotify.com/artist/7uQ1D2NNHs5cUL3CLKRbia), [paopao](https://open.spotify.com/artist/5AS4y4rlmbUYDCdg35qmI9) | [Las Cosas Que Solo Se Hacen En La Noche](https://open.spotify.com/album/0bThS1beZOzlV7HrfrmL4C) | 3:01 |
+| 65 | [qué ves en mí?](https://open.spotify.com/track/0LNgaUgNSqZp0CsxDPRU8I) | [Paloma Morphy](https://open.spotify.com/artist/30Ph7pfibYhG9VcdOj7xZw), [EMJAY](https://open.spotify.com/artist/5TtCVmeuicGu9EIwiFQcyn) | [qué ves en mí? / interesante](https://open.spotify.com/album/4tcCh5G7uvLuG7MCC7M9pw) | 3:24 |
 | 66 | [Mil Años Luz](https://open.spotify.com/track/5BkQhPFhDit08E2j3wl62Z) | [Matisse](https://open.spotify.com/artist/77aLk6J8ofnVxa1eXK9jiU) | [Mil Años Luz](https://open.spotify.com/album/6uir6VliMqpzFyufG3XAPo) | 4:12 |
 | 67 | [Mismo Equipo](https://open.spotify.com/track/6mhPIHBGJC5Np4iVpN4qfD) | [Los Claxons](https://open.spotify.com/artist/4AgfaZvOiSS97uy5ekQ7bf) | [Mismo Equipo](https://open.spotify.com/album/3DRj60LZXcFq8xhIuDI05O) | 4:40 |
 | 68 | [Ve y Diles V2 \- Remix](https://open.spotify.com/track/3NO1321RAnd9GmZoJANxlI) | [Alex Ponce](https://open.spotify.com/artist/2rtnKY7iQJHIEBnOd66DCO), [Lasso](https://open.spotify.com/artist/3SCOuAxngTC1yGjKMcIPEd), [Sebastian Llosa](https://open.spotify.com/artist/10vr6MNGdriyVivl7Ls8Xx) | [Ve y Diles V2 \(Remix\)](https://open.spotify.com/album/1JP7lfhnwCzHMStiqeL9QV) | 2:56 |
 | 69 | [Diamantes](https://open.spotify.com/track/7IwG40uAh2A39GQtqANRNW) | [Bon Calso](https://open.spotify.com/artist/7ayZ0ZHp9SC1Bp6rzDd6gu), [Rels B](https://open.spotify.com/artist/2IMZYfNi21MGqxopj9fWx8) | [Diamantes](https://open.spotify.com/album/6kn5ZIUlHA3NBsacObuBiU) | 4:10 |
 | 70 | [la del proceso](https://open.spotify.com/track/2MgYu1rPCtpBvO4NRl0XuB) | [céro](https://open.spotify.com/artist/5AiFFE0KopBkOzEZeDbSaH) | [la del proceso](https://open.spotify.com/album/5yvkLxj4WOM7PmG8p3cArY) | 2:35 |
 
-Snapshot ID: `AAAAAG+QKstBxNOzDa0oGVuKcBvyue9j`
+Snapshot ID: `AAAAAGNwuQYV5owk106CchaVLGU9vye8`

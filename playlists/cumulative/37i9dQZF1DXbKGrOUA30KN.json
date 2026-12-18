@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-10-28",
-  "description": "Deutschpop, der jetzt passiert. Cover: Bekkaa",
+  "description": "Deutschpop, der jetzt passiert. Cover: badchieff",
   "name": "POPLAND",
   "tracks": [
     {
@@ -1251,6 +1251,24 @@
     },
     {
       "album": {
+        "name": "Aschemeer",
+        "url": "https://open.spotify.com/album/75XgVYJkl3tAGcanmSUU71"
+      },
+      "artists": [
+        {
+          "name": "Anna Grey",
+          "url": "https://open.spotify.com/artist/5SFwozJTdBZNUFYYrAqH4q"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139207,
+      "name": "Aschemeer",
+      "url": "https://open.spotify.com/track/1jX9TU4MBtvBPpgDZ5bB9G"
+    },
+    {
+      "album": {
         "name": "Aschenbecher",
         "url": "https://open.spotify.com/album/51ktaA0HdiIGNPRODnBEhN"
       },
@@ -2300,7 +2318,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 168104,
       "name": "Bunter Hund",
       "url": "https://open.spotify.com/track/2J02OnWRnWP9y9EXa9HDUT"
@@ -4010,7 +4028,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 121188,
       "name": "Egoist",
       "url": "https://open.spotify.com/track/5sKaXQk5oUkwHDohQZfuNQ"
@@ -4314,7 +4332,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 199470,
       "name": "Einmal zu weit",
       "url": "https://open.spotify.com/track/6zKBxUUXcwJb6VED2eB67o"
@@ -4776,7 +4794,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 143750,
       "name": "Fast Life",
       "url": "https://open.spotify.com/track/6fCoV6jinoGyeDWtiG7R4C"
@@ -6779,6 +6797,24 @@
     },
     {
       "album": {
+        "name": "HETZAAA",
+        "url": "https://open.spotify.com/album/7gMFi8OuuHWn52lGLOIQdE"
+      },
+      "artists": [
+        {
+          "name": "badchieff",
+          "url": "https://open.spotify.com/artist/6GoNVmYCl0yUm4pEp80vn6"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217728,
+      "name": "HETZAAA",
+      "url": "https://open.spotify.com/track/1t3c79EfIA9KOZGT4ebciR"
+    },
+    {
+      "album": {
         "name": "Heute mal bei mir",
         "url": "https://open.spotify.com/album/1Gd99HRfQ1puTAqZFnWHk2"
       },
@@ -7534,7 +7570,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 146209,
       "name": "ich w\u00fcnschte ich k\u00f6nnte",
       "url": "https://open.spotify.com/track/6PEFwplB8TZ2vo6wrkSHYL"
@@ -11559,6 +11595,24 @@
     },
     {
       "album": {
+        "name": "Nie wieder sehen",
+        "url": "https://open.spotify.com/album/6BiAXc7qxPdNpXkP14eUKa"
+      },
+      "artists": [
+        {
+          "name": "Katharina Merker",
+          "url": "https://open.spotify.com/artist/4ftKWF7vLI7aCYPhUfEicy"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176356,
+      "name": "Nie wieder sehen",
+      "url": "https://open.spotify.com/track/2CAq37fXjSed6wRxsdSYlG"
+    },
+    {
+      "album": {
         "name": "nie wieder so jung",
         "url": "https://open.spotify.com/album/4yujL9P445VnK9FqQn6N8W"
       },
@@ -12290,6 +12344,24 @@
       "duration_ms": 160601,
       "name": "Perfekt",
       "url": "https://open.spotify.com/track/6rrFF2WsQkf96DpyEHhvt4"
+    },
+    {
+      "album": {
+        "name": "Perfekt F\u00fcr Dich (Female Version)",
+        "url": "https://open.spotify.com/album/4yrdeyaqqaDAgBTAnWmChb"
+      },
+      "artists": [
+        {
+          "name": "Tom Twers",
+          "url": "https://open.spotify.com/artist/6Vg9ZTblAIMeOiRCgyzJzO"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 109640,
+      "name": "Perfekt F\u00fcr Dich - Female Version",
+      "url": "https://open.spotify.com/track/52mayDjEMAhagHhOi4mwOG"
     },
     {
       "album": {
@@ -13594,6 +13666,24 @@
       "duration_ms": 139616,
       "name": "So gut",
       "url": "https://open.spotify.com/track/6XeWiaVccx7THsF34WJAYG"
+    },
+    {
+      "album": {
+        "name": "so sch\u00f6n egal",
+        "url": "https://open.spotify.com/album/36wWGcfT3YIQZsrP1WkQfb"
+      },
+      "artists": [
+        {
+          "name": "Paula Engels",
+          "url": "https://open.spotify.com/artist/1tO0z6nFsDt5mHYNrSPC0b"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183999,
+      "name": "so sch\u00f6n egal",
+      "url": "https://open.spotify.com/track/7lycO0F76kOmsOAW8PMB4T"
     },
     {
       "album": {
@@ -16395,6 +16485,28 @@
     },
     {
       "album": {
+        "name": "wer ist der gewinner?",
+        "url": "https://open.spotify.com/album/4wOTFSAozxudAzyeu6sKaH"
+      },
+      "artists": [
+        {
+          "name": "Maiva",
+          "url": "https://open.spotify.com/artist/5DluYS6gq7pRws9o6EgVd5"
+        },
+        {
+          "name": "zoku",
+          "url": "https://open.spotify.com/artist/7iP87lwTe6MVpNwv4pE9Rg"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124781,
+      "name": "wer ist der gewinner?",
+      "url": "https://open.spotify.com/track/7GvQH3szb1YNaLYszEhhMI"
+    },
+    {
+      "album": {
         "name": "WER MICH \u00c4RGERT",
         "url": "https://open.spotify.com/album/3sjFczihKgMLfA1rxOEzCD"
       },
@@ -17082,7 +17194,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 178200,
       "name": "You Don't Burn Me",
       "url": "https://open.spotify.com/track/43uZodcCf9PfmS7hgkSXBa"

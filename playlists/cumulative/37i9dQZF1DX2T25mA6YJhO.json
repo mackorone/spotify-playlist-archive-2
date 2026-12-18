@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "S\u00fabete a la nueva ola del rock espa\u00f1ol. Foto: Interferencias.",
+  "description": "S\u00fabete a la nueva ola del rock espa\u00f1ol. Foto: Tiburona.",
   "name": "Rock 2026",
   "tracks": [
     {
@@ -702,7 +702,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 125760,
       "name": "ALGO MEJOR",
       "url": "https://open.spotify.com/track/2jf8pyyHBXHTh8GdVTWJEM"
@@ -1558,7 +1558,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 159090,
       "name": "Balc\u00f3n",
       "url": "https://open.spotify.com/track/3UfDQG405b2bCu2CvFRXW9"
@@ -3081,6 +3081,24 @@
     },
     {
       "album": {
+        "name": "Cuando vas borracho",
+        "url": "https://open.spotify.com/album/4XXEfyd3DhEHElYbO06afB"
+      },
+      "artists": [
+        {
+          "name": "Cabo Ventura",
+          "url": "https://open.spotify.com/artist/5YWx6f5YHavV3E98NKzNP9"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139226,
+      "name": "Cuando vas borracho",
+      "url": "https://open.spotify.com/track/1sHFuT4PfoamN3buNNH1JJ"
+    },
+    {
+      "album": {
         "name": "Al Cielo, Devil May Cry",
         "url": "https://open.spotify.com/album/0GUrz1oEzqPc9lE8syo4Vn"
       },
@@ -3886,7 +3904,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 124977,
       "name": "Diploma de persona de oro",
       "url": "https://open.spotify.com/track/2HuQeNP11pOnG20xjJYGN5"
@@ -4612,7 +4630,7 @@
       ],
       "date_added": "2026-03-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 232255,
       "name": "El Hombre Planeta",
       "url": "https://open.spotify.com/track/6lAFH3RZ8ksjDrT2tITV4d"
@@ -4728,6 +4746,28 @@
       "duration_ms": 162849,
       "name": "El Palco",
       "url": "https://open.spotify.com/track/7qYKxM3FWiB7hWlVFWUXnM"
+    },
+    {
+      "album": {
+        "name": "EL PELO LARGO",
+        "url": "https://open.spotify.com/album/4PNVmjjG3eQPFTLu03whCg"
+      },
+      "artists": [
+        {
+          "name": "Caf\u00e9 Miranda",
+          "url": "https://open.spotify.com/artist/0KkhMYNl0R2IXI9XjkkfVK"
+        },
+        {
+          "name": "Barder",
+          "url": "https://open.spotify.com/artist/5qUVWZrViriqK73n0ZLWTY"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182448,
+      "name": "EL PELO LARGO",
+      "url": "https://open.spotify.com/track/4QmDZCLG71Q4FrRPweHOmi"
     },
     {
       "album": {
@@ -6337,6 +6377,24 @@
     },
     {
       "album": {
+        "name": "Ha llegado el d\u00eda",
+        "url": "https://open.spotify.com/album/4q7vRYTIvLMEbHxIHHykSq"
+      },
+      "artists": [
+        {
+          "name": "Tiburona",
+          "url": "https://open.spotify.com/artist/3PsuZ4oedTsZIUXGgyV1t3"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170257,
+      "name": "Ha llegado el d\u00eda",
+      "url": "https://open.spotify.com/track/7BgTonmTVGmoKdLOXX4EUX"
+    },
+    {
+      "album": {
         "name": "Ha vuelto a llover",
         "url": "https://open.spotify.com/album/2CNMioex9rzfDAlAAf5D3a"
       },
@@ -7204,6 +7262,24 @@
       "duration_ms": 220153,
       "name": "La batalla final",
       "url": "https://open.spotify.com/track/2ADGnVlRK5FHUuoS5pOGcD"
+    },
+    {
+      "album": {
+        "name": "La belleza est\u00e1 en las flores",
+        "url": "https://open.spotify.com/album/1mI3TU9DZ1WfSelN92o5ID"
+      },
+      "artists": [
+        {
+          "name": "Johnny Garso",
+          "url": "https://open.spotify.com/artist/6zvsUJE9zNUpP3mV3tQsCg"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162086,
+      "name": "La belleza est\u00e1 en las flores",
+      "url": "https://open.spotify.com/track/4lWbwpQ0aoEzQJBo6BHQtS"
     },
     {
       "album": {
@@ -8631,6 +8707,24 @@
     },
     {
       "album": {
+        "name": "L\u00e1grimas de Pena",
+        "url": "https://open.spotify.com/album/764shNz7GwoL6vAeUtTLVr"
+      },
+      "artists": [
+        {
+          "name": "Luz Futuro",
+          "url": "https://open.spotify.com/artist/3BaSeTuHgL69zvtazv2XvA"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186407,
+      "name": "L\u00e1grimas de Pena",
+      "url": "https://open.spotify.com/track/76U8pKJrXeOplcHcoCzzIw"
+    },
+    {
+      "album": {
         "name": "L\u00ednea 11",
         "url": "https://open.spotify.com/album/2JIOtv5cONNBm8ru0JhUGA"
       },
@@ -9094,6 +9188,24 @@
       "duration_ms": 248748,
       "name": "Me Acostumbr\u00e9",
       "url": "https://open.spotify.com/track/16rKe7kcB103azq4tuvPjF"
+    },
+    {
+      "album": {
+        "name": "Me alegro por ti",
+        "url": "https://open.spotify.com/album/72KFZ0vG4HQcx4c9putz9y"
+      },
+      "artists": [
+        {
+          "name": "Venus Astra",
+          "url": "https://open.spotify.com/artist/7wkOuhqG8wlv53b52zydCK"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174730,
+      "name": "Me alegro por ti",
+      "url": "https://open.spotify.com/track/6LYkwkxnyXmv03XEIL4zU3"
     },
     {
       "album": {
@@ -10086,7 +10198,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 203573,
       "name": "Ni\u00f1os Bomba",
       "url": "https://open.spotify.com/track/0TwnggGArA0zKxnQB7w7i3"
@@ -11268,7 +11380,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 164283,
       "name": "Partidazo",
       "url": "https://open.spotify.com/track/4X1FoBNbCBLMryIN4PhtCQ"
@@ -11290,6 +11402,24 @@
       "duration_ms": 227340,
       "name": "Paseo de vuelta",
       "url": "https://open.spotify.com/track/7yQVptuLX94BXU1tEvXBlK"
+    },
+    {
+      "album": {
+        "name": "Pasiflora",
+        "url": "https://open.spotify.com/album/5RO2N6yd4DNjOKouoI6POe"
+      },
+      "artists": [
+        {
+          "name": "Perdedor",
+          "url": "https://open.spotify.com/artist/4pv9vTkxcUVnaVYXEwquS3"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176117,
+      "name": "Pasiflora",
+      "url": "https://open.spotify.com/track/1O80FVh9QEJMzun7Wl8Grp"
     },
     {
       "album": {
@@ -12470,6 +12600,24 @@
       "duration_ms": 211704,
       "name": "Rave En El Bosque",
       "url": "https://open.spotify.com/track/6U7D1tAYK1UDM0PUh3oSwa"
+    },
+    {
+      "album": {
+        "name": "Rayitos",
+        "url": "https://open.spotify.com/album/6QPJpZ7eG9VvNVtuUmY13D"
+      },
+      "artists": [
+        {
+          "name": "Joaqu\u00edn F\u00e9nix",
+          "url": "https://open.spotify.com/artist/4nElXUxyGrDvNpZrbyU6Tg"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176128,
+      "name": "Rayitos",
+      "url": "https://open.spotify.com/track/5yvMkB23Ud87J2wBXDEsV6"
     },
     {
       "album": {
@@ -14730,7 +14878,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 185589,
       "name": "Triste 2",
       "url": "https://open.spotify.com/track/3QzhHZzPcGxqs8odCfJ23t"
@@ -15496,7 +15644,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 199695,
       "name": "Velocit\u00e0 per tutti",
       "url": "https://open.spotify.com/track/114lnLhSAK24qJFKftK0g9"

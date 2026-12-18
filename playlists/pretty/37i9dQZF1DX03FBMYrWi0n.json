@@ -1,12 +1,12 @@
 {
   "description": "L\u2019alternatif qu\u00e9b\u00e9cois \u00e0 plein volume. Photo: Kamilou",
-  "num_followers": 10579,
+  "num_followers": 10582,
   "original_name": "ALT_QC",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGlED0mm6+QcMfYH95Syh27P2oTe",
+  "snapshot_id": "AAAAAKcEDVHsniXIlJFGOkdxNFahfcc1",
   "tracks": [
     {
       "added_at": "2026-12-11 05:02:26",
@@ -459,38 +459,6 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "English Harbour (Slow Fawn Version)",
-        "url": "https://open.spotify.com/album/58WMvj6FDmzGaAlH4S46AT"
-      },
-      "artists": [
-        {
-          "name": "The Barr Brothers",
-          "url": "https://open.spotify.com/artist/4OyRutd80DZC22C4pl63l7"
-        }
-      ],
-      "duration_ms": 281272,
-      "name": "English Harbour - Slow Fawn Version",
-      "url": "https://open.spotify.com/track/2OAn1kEuqqZyqTfMhv4jJ1"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
-        "name": "toi",
-        "url": "https://open.spotify.com/album/5LeYwpOR3ksg5q9ptyhvcL"
-      },
-      "artists": [
-        {
-          "name": "110%",
-          "url": "https://open.spotify.com/artist/4e7fZNYDyxnVTtPq0NTP9t"
-        }
-      ],
-      "duration_ms": 216000,
-      "name": "toi",
-      "url": "https://open.spotify.com/track/2RDma14EsSGFh9E4HfGLzV"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
         "name": "Bizarre",
         "url": "https://open.spotify.com/album/7CJeCJ9Y4pMuvgqK3fifyU"
       },
@@ -511,6 +479,38 @@
       "duration_ms": 168000,
       "name": "Bizarre",
       "url": "https://open.spotify.com/track/3zCIRrV7eP0GaauWNDjOjs"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "toi",
+        "url": "https://open.spotify.com/album/5LeYwpOR3ksg5q9ptyhvcL"
+      },
+      "artists": [
+        {
+          "name": "110%",
+          "url": "https://open.spotify.com/artist/4e7fZNYDyxnVTtPq0NTP9t"
+        }
+      ],
+      "duration_ms": 216000,
+      "name": "toi",
+      "url": "https://open.spotify.com/track/2RDma14EsSGFh9E4HfGLzV"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "English Harbour (Slow Fawn Version)",
+        "url": "https://open.spotify.com/album/58WMvj6FDmzGaAlH4S46AT"
+      },
+      "artists": [
+        {
+          "name": "The Barr Brothers",
+          "url": "https://open.spotify.com/artist/4OyRutd80DZC22C4pl63l7"
+        }
+      ],
+      "duration_ms": 281272,
+      "name": "English Harbour - Slow Fawn Version",
+      "url": "https://open.spotify.com/track/2OAn1kEuqqZyqTfMhv4jJ1"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -819,22 +819,6 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "Laughing at Noise",
-        "url": "https://open.spotify.com/album/4rDcTJ7vB9gddCzxPunPbY"
-      },
-      "artists": [
-        {
-          "name": "Bodywash",
-          "url": "https://open.spotify.com/artist/7mpsiMuz8gkLsEg8WVDQq7"
-        }
-      ],
-      "duration_ms": 208353,
-      "name": "Widow\u2019s Peak",
-      "url": "https://open.spotify.com/track/56dawAVvAkynQAuEyCtxeZ"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
         "name": "Darth Vapor",
         "url": "https://open.spotify.com/album/4ITo43fKbywNwLHE6hEqBL"
       },
@@ -847,6 +831,22 @@
       "duration_ms": 255965,
       "name": "Darth Vapor",
       "url": "https://open.spotify.com/track/75u37R1IZGJ287WUWJmibo"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "Laughing at Noise",
+        "url": "https://open.spotify.com/album/4rDcTJ7vB9gddCzxPunPbY"
+      },
+      "artists": [
+        {
+          "name": "Bodywash",
+          "url": "https://open.spotify.com/artist/7mpsiMuz8gkLsEg8WVDQq7"
+        }
+      ],
+      "duration_ms": 208353,
+      "name": "Widow\u2019s Peak",
+      "url": "https://open.spotify.com/track/56dawAVvAkynQAuEyCtxeZ"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -979,22 +979,6 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "Crystal",
-        "url": "https://open.spotify.com/album/1xRLXxn2gvFyHIt1rv9C7C"
-      },
-      "artists": [
-        {
-          "name": "Fleeting Colours",
-          "url": "https://open.spotify.com/artist/2PCSx52krNo1ngn9H1tdBB"
-        }
-      ],
-      "duration_ms": 209520,
-      "name": "Autumn",
-      "url": "https://open.spotify.com/track/2ecyAWrG0b2M2rU7KOvsUz"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
         "name": "higher! higher! (for Paul)",
         "url": "https://open.spotify.com/album/7sZvaGDXY06bTVO9gK5BkQ"
       },
@@ -1007,6 +991,22 @@
       "duration_ms": 168110,
       "name": "higher! higher! (for Paul)",
       "url": "https://open.spotify.com/track/2lL1H5ZW8MxFYAylEKDHjg"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "Crystal",
+        "url": "https://open.spotify.com/album/1xRLXxn2gvFyHIt1rv9C7C"
+      },
+      "artists": [
+        {
+          "name": "Fleeting Colours",
+          "url": "https://open.spotify.com/artist/2PCSx52krNo1ngn9H1tdBB"
+        }
+      ],
+      "duration_ms": 209520,
+      "name": "Autumn",
+      "url": "https://open.spotify.com/track/2ecyAWrG0b2M2rU7KOvsUz"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1027,18 +1027,18 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "M\u00e9t\u00e9ore",
-        "url": "https://open.spotify.com/album/1ZsojG5afqwXS0Nj6ZazDC"
+        "name": "Shotgun",
+        "url": "https://open.spotify.com/album/1iZ0lfz4ICkV3iht0kcXOk"
       },
       "artists": [
         {
-          "name": "Lewis Dice",
-          "url": "https://open.spotify.com/artist/1iaZQt5adyiD1DrDwYjCea"
+          "name": "Nicholas Cangiano",
+          "url": "https://open.spotify.com/artist/7dwVih1QdpLWuZ0OeslLcg"
         }
       ],
-      "duration_ms": 137379,
-      "name": "M\u00e9t\u00e9ore",
-      "url": "https://open.spotify.com/track/6cQZr8TWFyf36sQE7yM4Ld"
+      "duration_ms": 186571,
+      "name": "Shotgun",
+      "url": "https://open.spotify.com/track/3FR6I74FRcFyT3DQqOzA6a"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1055,22 +1055,6 @@
       "duration_ms": 213269,
       "name": "Living Light",
       "url": "https://open.spotify.com/track/0nzwzVPFrPRswVFYh5nGD6"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
-        "name": "J'en sais rien",
-        "url": "https://open.spotify.com/album/0RtuI6zhAvZLUvaO1hmeXA"
-      },
-      "artists": [
-        {
-          "name": "Thierry Larose",
-          "url": "https://open.spotify.com/artist/3yg2vJlvkadhe8wLeLlzxt"
-        }
-      ],
-      "duration_ms": 214853,
-      "name": "J'en sais rien",
-      "url": "https://open.spotify.com/track/3QL5fvzPzHtSCcNbXMrYOp"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1111,18 +1095,34 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "Shotgun",
-        "url": "https://open.spotify.com/album/1iZ0lfz4ICkV3iht0kcXOk"
+        "name": "M\u00e9t\u00e9ore",
+        "url": "https://open.spotify.com/album/1ZsojG5afqwXS0Nj6ZazDC"
       },
       "artists": [
         {
-          "name": "Nicholas Cangiano",
-          "url": "https://open.spotify.com/artist/7dwVih1QdpLWuZ0OeslLcg"
+          "name": "Lewis Dice",
+          "url": "https://open.spotify.com/artist/1iaZQt5adyiD1DrDwYjCea"
         }
       ],
-      "duration_ms": 186571,
-      "name": "Shotgun",
-      "url": "https://open.spotify.com/track/3FR6I74FRcFyT3DQqOzA6a"
+      "duration_ms": 137379,
+      "name": "M\u00e9t\u00e9ore",
+      "url": "https://open.spotify.com/track/6cQZr8TWFyf36sQE7yM4Ld"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "J'en sais rien",
+        "url": "https://open.spotify.com/album/0RtuI6zhAvZLUvaO1hmeXA"
+      },
+      "artists": [
+        {
+          "name": "Thierry Larose",
+          "url": "https://open.spotify.com/artist/3yg2vJlvkadhe8wLeLlzxt"
+        }
+      ],
+      "duration_ms": 214853,
+      "name": "J'en sais rien",
+      "url": "https://open.spotify.com/track/3QL5fvzPzHtSCcNbXMrYOp"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1159,22 +1159,6 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "Dans la seconde",
-        "url": "https://open.spotify.com/album/7HnrrSMdDJHGb3rlvLEqNx"
-      },
-      "artists": [
-        {
-          "name": "Karkwa",
-          "url": "https://open.spotify.com/artist/6l8KabfQ4VAdFHzm3ZOOYZ"
-        }
-      ],
-      "duration_ms": 168853,
-      "name": "Parfaite \u00e0 l'\u00e9cran",
-      "url": "https://open.spotify.com/track/5pq3ofihmnROe8gCPrtCEA"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
         "name": "Unessential Oils",
         "url": "https://open.spotify.com/album/7wv2WyE90zTTbgEGKVWtaq"
       },
@@ -1187,6 +1171,22 @@
       "duration_ms": 334333,
       "name": "Overwhelmed and Unprepared",
       "url": "https://open.spotify.com/track/11y1l29W0zhq2c5Fv58kGs"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "Dans la seconde",
+        "url": "https://open.spotify.com/album/7HnrrSMdDJHGb3rlvLEqNx"
+      },
+      "artists": [
+        {
+          "name": "Karkwa",
+          "url": "https://open.spotify.com/artist/6l8KabfQ4VAdFHzm3ZOOYZ"
+        }
+      ],
+      "duration_ms": 168853,
+      "name": "Parfaite \u00e0 l'\u00e9cran",
+      "url": "https://open.spotify.com/track/5pq3ofihmnROe8gCPrtCEA"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1327,6 +1327,22 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
+        "name": "WORST PARTY EVER",
+        "url": "https://open.spotify.com/album/53MZyV26JLbusVBWkzTkbJ"
+      },
+      "artists": [
+        {
+          "name": "SUCKERPUNCH!",
+          "url": "https://open.spotify.com/artist/02tk2pnlF7dDfwMVhth4pp"
+        }
+      ],
+      "duration_ms": 152481,
+      "name": "RICH!",
+      "url": "https://open.spotify.com/track/034J9CitLjXmZZSqZhY1VK"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
         "name": "// S1NN1NG //",
         "url": "https://open.spotify.com/album/471bjyIl2MncTwzZlVCIRa"
       },
@@ -1347,22 +1363,6 @@
       "duration_ms": 207058,
       "name": "// S1NN1NG //",
       "url": "https://open.spotify.com/track/40BKIUb8Cxbj1w5vOwOosI"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
-        "name": "WORST PARTY EVER",
-        "url": "https://open.spotify.com/album/53MZyV26JLbusVBWkzTkbJ"
-      },
-      "artists": [
-        {
-          "name": "SUCKERPUNCH!",
-          "url": "https://open.spotify.com/artist/02tk2pnlF7dDfwMVhth4pp"
-        }
-      ],
-      "duration_ms": 152481,
-      "name": "RICH!",
-      "url": "https://open.spotify.com/track/034J9CitLjXmZZSqZhY1VK"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1399,22 +1399,6 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "half smile",
-        "url": "https://open.spotify.com/album/5G1gVUZZilR2abtg15VI6A"
-      },
-      "artists": [
-        {
-          "name": "Hockitay",
-          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
-        }
-      ],
-      "duration_ms": 228240,
-      "name": "half smile",
-      "url": "https://open.spotify.com/track/0TpdlGxaVraIe1dDXdFehk"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
         "name": "Junior",
         "url": "https://open.spotify.com/album/5kedqTpxG8Dd9FwFqZyuZr"
       },
@@ -1443,6 +1427,22 @@
       "duration_ms": 108136,
       "name": "Got It Bad",
       "url": "https://open.spotify.com/track/6g637SZdJY7UM0kqFSu94k"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "half smile",
+        "url": "https://open.spotify.com/album/5G1gVUZZilR2abtg15VI6A"
+      },
+      "artists": [
+        {
+          "name": "Hockitay",
+          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
+        }
+      ],
+      "duration_ms": 228240,
+      "name": "half smile",
+      "url": "https://open.spotify.com/track/0TpdlGxaVraIe1dDXdFehk"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1495,6 +1495,22 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
+        "name": "Amaro",
+        "url": "https://open.spotify.com/album/2bq7mOidVQrgdhNq5ZveNq"
+      },
+      "artists": [
+        {
+          "name": "Bibi Club",
+          "url": "https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD"
+        }
+      ],
+      "duration_ms": 178200,
+      "name": "Washing Machine",
+      "url": "https://open.spotify.com/track/061FmEAYZyUEY0hONIJ3OZ"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
         "name": "Les fant\u00f4mes",
         "url": "https://open.spotify.com/album/7e9tE04o6f9jOP2wjGi7Kb"
       },
@@ -1523,22 +1539,6 @@
       "duration_ms": 357013,
       "name": "Attendre - mstr 01",
       "url": "https://open.spotify.com/track/0EdGzrAXzvOaBXGB5NjI41"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
-        "name": "Amaro",
-        "url": "https://open.spotify.com/album/2bq7mOidVQrgdhNq5ZveNq"
-      },
-      "artists": [
-        {
-          "name": "Bibi Club",
-          "url": "https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD"
-        }
-      ],
-      "duration_ms": 178200,
-      "name": "Washing Machine",
-      "url": "https://open.spotify.com/track/061FmEAYZyUEY0hONIJ3OZ"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1591,22 +1591,6 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "octobre, encore",
-        "url": "https://open.spotify.com/album/5Hc0vmaR7nUTY1pmPfcLl6"
-      },
-      "artists": [
-        {
-          "name": "gabno",
-          "url": "https://open.spotify.com/artist/7ARDCeWQmzV4krCOTXSNVp"
-        }
-      ],
-      "duration_ms": 199278,
-      "name": "octobre, encore",
-      "url": "https://open.spotify.com/track/2cCeOGVRK2dnJ9G5TQvH7u"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
         "name": "Du soleil dans l\u2019oeil",
         "url": "https://open.spotify.com/album/4WaP4xIVuZcUhJM2yXCdIe"
       },
@@ -1639,6 +1623,22 @@
       "duration_ms": 169431,
       "name": "So Smart",
       "url": "https://open.spotify.com/track/5rV446j06aqas9T74HHBfE"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "Oniromancie",
+        "url": "https://open.spotify.com/album/3qlJTfFLMf536LZ8gUbhKe"
+      },
+      "artists": [
+        {
+          "name": "Laurence-Anne",
+          "url": "https://open.spotify.com/artist/0OuxZ5aNvFlurweMR8qq3B"
+        }
+      ],
+      "duration_ms": 216146,
+      "name": "Polymorphe",
+      "url": "https://open.spotify.com/track/1UfDzEfCPcfuZ5lLYKXwIm"
     }
   ],
   "unique_name": "ALT_QC",

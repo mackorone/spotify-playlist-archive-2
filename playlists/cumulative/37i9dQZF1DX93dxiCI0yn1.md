@@ -4,7 +4,7 @@
 
 > 【FINALS進出をかけた視聴者投票は12/20\(日\)から】ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を毎週更新。 マイライブラリに保存して毎週チェックしよう。
 
-504 songs - 1 day 0 hr 7 min
+507 songs - 1 day 0 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -116,6 +116,7 @@
 | [Dojo](https://open.spotify.com/track/6jTJ2td7rnayXgtQ31QrQo) | [eyden](https://open.spotify.com/artist/0WfL2PHijCihsWmlnwYjtj) | [Dojo](https://open.spotify.com/album/4MbUwhqauyjV9V6lKJ4eSq) | 2:19 | 2024-01-30 | 2024-07-04 |
 | [Don't like summer](https://open.spotify.com/track/34vHURGmJyKnRcKxnMQDSe) | [C.O.S.A.](https://open.spotify.com/artist/7kj57NIwoqvnBTSpSgrO3p), [Ralph](https://open.spotify.com/artist/62z45XSe0e3HqK8VbhfFT0) | [Don't like summer](https://open.spotify.com/album/0dzztDUyfCbkfr4CmSu3F5) | 2:33 | 2024-02-27 | 2024-07-04 |
 | [Don't like summer](https://open.spotify.com/track/7uSk16r78Ejl0f7ZxqJzdH) | [C.O.S.A.](https://open.spotify.com/artist/7kj57NIwoqvnBTSpSgrO3p), [Ralph](https://open.spotify.com/artist/62z45XSe0e3HqK8VbhfFT0) | [Don't like summer](https://open.spotify.com/album/3apAwF4afRBWwmRJtpVGYU) | 2:33 | 2023-10-24 | 2024-04-19 |
+| [DOPAMINE \(feat\. Masato Hayashi\)](https://open.spotify.com/track/6yVbldUhOETUchPJ57ZBH5) | [Pxrge Trxxxper](https://open.spotify.com/artist/4IxdeBhAksJLxEMRzvdWie), [Masato Hayashi](https://open.spotify.com/artist/5j7m1n3HAdmbJoYMizwzk2) | [DOPAMINE \(feat\. Masato Hayashi\)](https://open.spotify.com/album/6o9UIJ8vhtEHxTXZZkrnPu) | 3:06 | 2026-12-17 |  |
 | [DREAMIN’ BOI ISSUE](https://open.spotify.com/track/5PpLPAdZGMQ5eMzwwC5HoQ) | [Kohjiya](https://open.spotify.com/artist/1jn7KGhS5f79E6efpgukdK) | [KJ SEASON](https://open.spotify.com/album/28Tb83FZurUuUbiv17V0zE) | 2:46 | 2024-07-04 | 2026-10-07 |
 | [Drezilian Talk](https://open.spotify.com/track/1Wl6DSaU1ZuSumT38vahhA) | [Dress Marine](https://open.spotify.com/artist/0xJmBBrz8aZsWts5g1x1Me), [TAKEKO420](https://open.spotify.com/artist/2FtjPnppfeem0hu0wteHr0), [VEINTI4](https://open.spotify.com/artist/4o7vyB4AfcMinZMlhs5zDw) | [Drezilian Talk](https://open.spotify.com/album/2KavyUfjbXiOEWKIkqxP0Y) | 2:58 | 2026-12-08 |  |
 | [Driving](https://open.spotify.com/track/61DIupY3nvw0wSw4FExlRC) | [16](https://open.spotify.com/artist/77IeznkiGkElBYV1hfo7k4) | [Driving](https://open.spotify.com/album/7GnkbPrzAtJrb89Ecsq0mG) | 2:35 | 2026-10-06 | 2026-11-22 |
@@ -309,6 +310,7 @@
 | [Piña Colada](https://open.spotify.com/track/2LsBFSDhHgsoLLzAIipekn) | [MELLMWOR1D](https://open.spotify.com/artist/2ntpUnudJuitrCi950QadZ), [Jo junior](https://open.spotify.com/artist/5uZCJm4sE4YZZInkm2Jl9m) | [Piña Colada](https://open.spotify.com/album/4DDg1dHJFSajssMhn7jaLE) | 2:27 | 2024-02-27 | 2024-07-04 |
 | [pocket](https://open.spotify.com/track/6JTinTx3bA3Vm7MKLfwR1e) | [ksr:3](https://open.spotify.com/artist/2TvJf1zElSYseuDf5WBGBI), [Skaai](https://open.spotify.com/artist/4L05lOQs0iZSVhrnnqS66E) | [A boy and the](https://open.spotify.com/album/75g921eHatQIjix3kjbhvV) | 3:02 | 2026-12-08 |  |
 | [POP KILLERS \(feat\. ralph\)](https://open.spotify.com/track/65KzS31dr9RzGZTmNT50ds) | [C.O.S.A.](https://open.spotify.com/artist/7kj57NIwoqvnBTSpSgrO3p), [Ralph](https://open.spotify.com/artist/62z45XSe0e3HqK8VbhfFT0) | [Reason](https://open.spotify.com/album/4T6hrUurZYYUnwA0uGSVIE) | 2:39 | 2026-10-06 |  |
+| [Praying](https://open.spotify.com/track/6lOFQ5Yzj2spZ1TFjPj6Ga) | [AI jacky](https://open.spotify.com/artist/6cOuEef5ejInNSGz7d2OLU) | [Praying](https://open.spotify.com/album/5N2Srt6MR3s1L734dvGurn) | 2:17 | 2026-12-17 |  |
 | [Precious](https://open.spotify.com/track/0LCB97uxhyOxdhkfDNBDW0) | [Misaki Hinata](https://open.spotify.com/artist/1FFTz8GoGaLTkpmvQQnXkR), [Feline Teck](https://open.spotify.com/artist/4RRjSeMnIJtdbatuYsoEL4), [Fionn Mily](https://open.spotify.com/artist/6BXKaAhP6RNCAX2SgYYRcQ) | [Color](https://open.spotify.com/album/277nyPhDl5vb41YoMTZQrx) | 3:20 | 2024-07-04 | 2026-10-07 |
 | [PRO](https://open.spotify.com/track/7q3HfHj3T7ix4BQ2oieOEG) | [Skaai](https://open.spotify.com/artist/4L05lOQs0iZSVhrnnqS66E) | [WE'LL DIE THIS WAY](https://open.spotify.com/album/5lztiYUiNV9sYs2po4ou34) | 2:32 | 2023-10-24 | 2024-07-04 |
 | [PUT IT ON \(feat\. Tade Dust\)](https://open.spotify.com/track/4CcUieitEkKQN0emlLVK4m) | [ShowyVICTOR](https://open.spotify.com/artist/7wBFVrT9qEIi4FRjgqgPXA), [Tade Dust](https://open.spotify.com/artist/5IECecf5uGto7A00WNAkD9) | [PUT IT ON \(feat\. Tade Dust\)](https://open.spotify.com/album/4mmOZg3YoZi1VH05AdOjiK) | 2:44 | 2024-07-04 | 2026-10-07 |
@@ -376,6 +378,7 @@
 | [SUPERPOWER](https://open.spotify.com/track/6TsfiMlk1p8WayAM7EoZnm) | [Kee Rooz](https://open.spotify.com/artist/6aelVE9DrlIT69rDWD29lh) | [SUPERPOWER](https://open.spotify.com/album/0X3laBrh8jy9zIZp9VCxJe) | 2:03 | 2026-11-27 | 2026-12-02 |
 | [SUPERPOWER](https://open.spotify.com/track/6c0mZ8kY4REe4mpMxAyyq3) | [Kee Rooz](https://open.spotify.com/artist/6aelVE9DrlIT69rDWD29lh) | [SUPERPOWER](https://open.spotify.com/album/2ztMu3sWiZK4Cb6EagFhh9) | 2:03 | 2026-12-01 |  |
 | [Swagg1n shit](https://open.spotify.com/track/7FdTdQ1ihRRk6duMxMKiHI) | [MADEINBEN10](https://open.spotify.com/artist/0k1GMH23HmiT7ffgRs8kkX), [DJ JAM](https://open.spotify.com/artist/3bWx6JK8wvNjxMLZ9WUkUc) | [Swagg1n shit](https://open.spotify.com/album/1K6pwpN76G4Qiyktjxkwdp) | 2:37 | 2026-11-03 |  |
+| [SWAGWAN](https://open.spotify.com/track/0vOAsMSmRoRhbUGA6th6ZR) | [Slay4](https://open.spotify.com/artist/5nB5QcOVvlHCTvoAuMpivc) | [SWAGWAN](https://open.spotify.com/album/6NMcyCpWrvZrj9pflzliUF) | 1:59 | 2026-12-15 |  |
 | [Swallow](https://open.spotify.com/track/0Z7SlXr0jp6jElysc8xwUb) | [MARONI](https://open.spotify.com/artist/2k0Qus01xR72uS8ctdFDzM) | [SWALLOW KNOWS...](https://open.spotify.com/album/7axhxJaSVd7qreCuUnSh4z) | 2:42 | 2026-10-20 |  |
 | [Swervin](https://open.spotify.com/track/1qveERsaCbg1nvPfvnPsyt) | [Bonbero](https://open.spotify.com/artist/4XOzeKvdkxm12dE22GJrpM) | [Swervin](https://open.spotify.com/album/3lnRrmdoFss71XpNS5j6d9) | 2:51 | 2023-10-24 | 2023-11-29 |
 | [Switch](https://open.spotify.com/track/1H5HB6zixAwYrwsFQY6nSR) | [Jua](https://open.spotify.com/artist/4DC1obPJLR8W43ruJxQ0Rk) | [Switch](https://open.spotify.com/album/5jhvT0fkJJA7KX8NXmKHF3) | 2:39 | 2023-10-24 | 2024-04-19 |

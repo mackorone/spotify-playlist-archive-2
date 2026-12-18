@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 11782,
+  "num_followers": 11783,
   "original_name": "This Is Bear McCreary",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAAD336yV0jyZcJL0aKkPi4R8",
+  "snapshot_id": "ayCDAAAAAAC5UadpfBzTaH0hMng2Xsz8",
   "tracks": [
     {
       "added_at": null,
@@ -383,8 +383,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Lord of the Rings: The Rings of Power (Season 3: Prime Original Series Soundtrack)",
-        "url": "https://open.spotify.com/album/1NXZBkmdHTzMqTpy1EyWea"
+        "name": "God of War Ragnar\u00f6k (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/7LmeRZOi905AochW9J9FAA"
       },
       "artists": [
         {
@@ -392,13 +392,13 @@
           "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
         },
         {
-          "name": "Katrine Stenbekk",
-          "url": "https://open.spotify.com/artist/6Nxgeg0RW2lIaU35QlmJpo"
+          "name": "Eiv\u00f8r",
+          "url": "https://open.spotify.com/artist/2dB4ya2W1Gvng8gjWSPu2H"
         }
       ],
-      "duration_ms": 258353,
-      "name": "The Most Devoted (feat. Katrine Stenbekk)",
-      "url": "https://open.spotify.com/track/0H24OtQtfcckFyebnCzsiq"
+      "duration_ms": 274666,
+      "name": "God of War Ragnar\u00f6k (From \"God of War Ragnar\u00f6k\" Soundtrack) (feat. Eiv\u00f8r)",
+      "url": "https://open.spotify.com/track/4mowfIHVIYRoepbExd1cwu"
     },
     {
       "added_at": null,
@@ -419,8 +419,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "God of War Ragnar\u00f6k (Original Soundtrack)",
-        "url": "https://open.spotify.com/album/7LmeRZOi905AochW9J9FAA"
+        "name": "The Lord of the Rings: The Rings of Power (Season 3: Prime Original Series Soundtrack)",
+        "url": "https://open.spotify.com/album/1NXZBkmdHTzMqTpy1EyWea"
       },
       "artists": [
         {
@@ -428,13 +428,13 @@
           "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
         },
         {
-          "name": "Eiv\u00f8r",
-          "url": "https://open.spotify.com/artist/2dB4ya2W1Gvng8gjWSPu2H"
+          "name": "Katrine Stenbekk",
+          "url": "https://open.spotify.com/artist/6Nxgeg0RW2lIaU35QlmJpo"
         }
       ],
-      "duration_ms": 274666,
-      "name": "God of War Ragnar\u00f6k (From \"God of War Ragnar\u00f6k\" Soundtrack) (feat. Eiv\u00f8r)",
-      "url": "https://open.spotify.com/track/4mowfIHVIYRoepbExd1cwu"
+      "duration_ms": 258353,
+      "name": "The Most Devoted (feat. Katrine Stenbekk)",
+      "url": "https://open.spotify.com/track/0H24OtQtfcckFyebnCzsiq"
     },
     {
       "added_at": null,
@@ -627,8 +627,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Lord of the Rings: The Rings of Power (Season 3: Prime Original Series Soundtrack)",
-        "url": "https://open.spotify.com/album/1NXZBkmdHTzMqTpy1EyWea"
+        "name": "Outlander: Season 2 (Original Television Soundtrack)",
+        "url": "https://open.spotify.com/album/07aDYYURSMys73g1b0u6pU"
       },
       "artists": [
         {
@@ -636,9 +636,9 @@
           "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
         }
       ],
-      "duration_ms": 312072,
-      "name": "Insurrection in N\u00famenor",
-      "url": "https://open.spotify.com/track/7epy2gQm1fEyF7hHMKCKrj"
+      "duration_ms": 270440,
+      "name": "White Roses of Scotland",
+      "url": "https://open.spotify.com/track/0CFfmGkOH4qxEVTUVMNxZq"
     },
     {
       "added_at": null,
@@ -702,35 +702,11 @@
         {
           "name": "Bear McCreary",
           "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
-        },
-        {
-          "name": "Jens Kidman",
-          "url": "https://open.spotify.com/artist/0iTaLLCMTSi9pO4TE8sZTh"
-        },
-        {
-          "name": "Morgan Sorne",
-          "url": "https://open.spotify.com/artist/2OyHgTrHx5XKFb1oTRpDa3"
         }
       ],
-      "duration_ms": 218509,
-      "name": "Nazgnag\u00f4l (feat. Jens Kidman and Morgan Sorne)",
-      "url": "https://open.spotify.com/track/5tOQjPDTLC6F1Kjy3rM75t"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Outlander: Season 2 (Original Television Soundtrack)",
-        "url": "https://open.spotify.com/album/07aDYYURSMys73g1b0u6pU"
-      },
-      "artists": [
-        {
-          "name": "Bear McCreary",
-          "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
-        }
-      ],
-      "duration_ms": 270440,
-      "name": "White Roses of Scotland",
-      "url": "https://open.spotify.com/track/0CFfmGkOH4qxEVTUVMNxZq"
+      "duration_ms": 312072,
+      "name": "Insurrection in N\u00famenor",
+      "url": "https://open.spotify.com/track/7epy2gQm1fEyF7hHMKCKrj"
     },
     {
       "added_at": null,
@@ -767,6 +743,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "God of War Ragnar\u00f6k (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/7LmeRZOi905AochW9J9FAA"
+      },
+      "artists": [
+        {
+          "name": "Bear McCreary",
+          "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
+        }
+      ],
+      "duration_ms": 565666,
+      "name": "Letting Go (From \"God of War Ragnar\u00f6k\" Soundtrack)",
+      "url": "https://open.spotify.com/track/5rBXF4jd4xsenZnv5h3mfn"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "The Lord of the Rings: The Rings of Power (Season 3: Prime Original Series Soundtrack)",
         "url": "https://open.spotify.com/album/1NXZBkmdHTzMqTpy1EyWea"
       },
@@ -779,26 +771,6 @@
       "duration_ms": 246060,
       "name": "One for the Dark Lord",
       "url": "https://open.spotify.com/track/1ozOhMJOMPKpW8lNhNxgDq"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Artemis Goddess of the Hunt (From \"Percy Jackson and the Olympians: Season 3\")",
-        "url": "https://open.spotify.com/album/2zd82JLwzmD6gy1xDa3GtY"
-      },
-      "artists": [
-        {
-          "name": "Bear McCreary",
-          "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
-        },
-        {
-          "name": "Dayna Ambrosio",
-          "url": "https://open.spotify.com/artist/4nU4BMUknF88tKeK92wehY"
-        }
-      ],
-      "duration_ms": 182820,
-      "name": "Artemis Goddess of the Hunt - From \"Percy Jackson and the Olympians: Season 3\"",
-      "url": "https://open.spotify.com/track/7JVEPsBjpO8hHDfvfTj0TI"
     },
     {
       "added_at": null,
@@ -839,22 +811,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "God of War Ragnar\u00f6k (Original Soundtrack)",
-        "url": "https://open.spotify.com/album/7LmeRZOi905AochW9J9FAA"
-      },
-      "artists": [
-        {
-          "name": "Bear McCreary",
-          "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
-        }
-      ],
-      "duration_ms": 565666,
-      "name": "Letting Go (From \"God of War Ragnar\u00f6k\" Soundtrack)",
-      "url": "https://open.spotify.com/track/5rBXF4jd4xsenZnv5h3mfn"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Outlander: Season 4 (Original Television Soundtrack)",
         "url": "https://open.spotify.com/album/5txUaOE0Skafk1JBkyzc7V"
       },
@@ -867,6 +823,70 @@
       "duration_ms": 204666,
       "name": "Brianna and Roger Theme",
       "url": "https://open.spotify.com/track/7HvFEJxUMSKnfcZVJcRtur"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Lord of the Rings: The Rings of Power (Season 3: Prime Original Series Soundtrack)",
+        "url": "https://open.spotify.com/album/1NXZBkmdHTzMqTpy1EyWea"
+      },
+      "artists": [
+        {
+          "name": "Bear McCreary",
+          "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
+        },
+        {
+          "name": "Jens Kidman",
+          "url": "https://open.spotify.com/artist/0iTaLLCMTSi9pO4TE8sZTh"
+        },
+        {
+          "name": "Morgan Sorne",
+          "url": "https://open.spotify.com/artist/2OyHgTrHx5XKFb1oTRpDa3"
+        }
+      ],
+      "duration_ms": 218509,
+      "name": "Nazgnag\u00f4l (feat. Jens Kidman and Morgan Sorne)",
+      "url": "https://open.spotify.com/track/5tOQjPDTLC6F1Kjy3rM75t"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Artemis Goddess of the Hunt (From \"Percy Jackson and the Olympians: Season 3\")",
+        "url": "https://open.spotify.com/album/2zd82JLwzmD6gy1xDa3GtY"
+      },
+      "artists": [
+        {
+          "name": "Bear McCreary",
+          "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
+        },
+        {
+          "name": "Dayna Ambrosio",
+          "url": "https://open.spotify.com/artist/4nU4BMUknF88tKeK92wehY"
+        }
+      ],
+      "duration_ms": 182820,
+      "name": "Artemis Goddess of the Hunt - From \"Percy Jackson and the Olympians: Season 3\"",
+      "url": "https://open.spotify.com/track/7JVEPsBjpO8hHDfvfTj0TI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "God of War Ragnar\u00f6k (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/7LmeRZOi905AochW9J9FAA"
+      },
+      "artists": [
+        {
+          "name": "Bear McCreary",
+          "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
+        },
+        {
+          "name": "Eiv\u00f8r",
+          "url": "https://open.spotify.com/artist/2dB4ya2W1Gvng8gjWSPu2H"
+        }
+      ],
+      "duration_ms": 160640,
+      "name": "Remembering Faye (From \"God of War Ragnar\u00f6k\" Soundtrack) (feat. Eiv\u00f8r)",
+      "url": "https://open.spotify.com/track/4o4b7iMmstPFwnvkuT3Ngy"
     },
     {
       "added_at": null,
@@ -887,22 +907,6 @@
       "duration_ms": 201773,
       "name": "The Summoning (feat. Raya Yarbrough)",
       "url": "https://open.spotify.com/track/1xnNYxFwlKOkZRRrGvc9Xq"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Outlander: Season 5 (Original Television Soundtrack)",
-        "url": "https://open.spotify.com/album/3MzysgDbqZa3o1eEklNe4r"
-      },
-      "artists": [
-        {
-          "name": "Bear McCreary",
-          "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
-        }
-      ],
-      "duration_ms": 465093,
-      "name": "As Long as We Both Shall Live",
-      "url": "https://open.spotify.com/track/0NbIAlLKDucvQNtH5Jutny"
     }
   ],
   "unique_name": "This Is Bear McCreary",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX54NB08XsyEC.md) - [plain]
 
 > pov: minhas favs / Foto: FLO
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,056,061 likes - 80 songs - 4 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,056,019 likes - 80 songs - 4 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX54NB08XsyEC.md) - [plain]
 | 79 | [The Night's Coming \(feat\. Djo\)](https://open.spotify.com/track/7cIQ25VGsRz0R8mMPJlTX5) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm) | [Grand Theft Auto VI: The Album \(Deluxe Edition\)](https://open.spotify.com/album/2TvymMflJX5hNrLGnah8sj) | 4:18 |
 | 80 | [Oye Mi Amor \(feat\. Fher de Maná\) \[Live From Mexico\]](https://open.spotify.com/track/6UNEcWHoSn6RGk43mGjQnO) | [Dua Lipa](https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we), [Maná](https://open.spotify.com/artist/7okwEbXzyT2VffBmyQBWLz), [Fher de Maná](https://open.spotify.com/artist/67dkjmTVB5JjU5S0BIkCs7) | [Dua Lipa \- Live From Mexico](https://open.spotify.com/album/3rvZld1RX30IVhuaLkYKnZ) | 5:03 |
 
-Snapshot ID: `AAAAAN9p+p3qODMTcUPPGeZit0ZolIVP`
+Snapshot ID: `AAAAALkm9PC9JqspmDpBip9l+EtInaqc`

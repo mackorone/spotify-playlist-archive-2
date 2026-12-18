@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1xWMTR2Zu8L.md) - [plain]
 
 > Magical film scores and instrumental soundtracks for the festive season🎄
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,897 likes - 141 songs - 6 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,982 likes - 141 songs - 6 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -32,8 +32,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1xWMTR2Zu8L.md) - [plain]
 | 22 | [It's Romance \- from "Little Women" Soundtrack](https://open.spotify.com/track/35dPjzQtPpGtUA2TV5dPtH) | [Alexandre Desplat](https://open.spotify.com/artist/71jzN72g8qWMCMkWC5p1Z0) | [Little Women \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2y8d4zbifvkrpASJeTMDnE) | 1:23 |
 | 23 | [Dream Kitchen](https://open.spotify.com/track/0uSPdKjoeekLXlotj3pFWk) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [The Holiday \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7y1RwreSQAXU6e8MYLo6F9) | 1:35 |
 | 24 | [Pure Imagination \(Opening Titles Version\)](https://open.spotify.com/track/48Cp5S8EeXgF2lRe6AyvUz) | [Joby Talbot](https://open.spotify.com/artist/6HEynH0LkoBhVStL2cDeF5) | [Wonka \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2JVBfHtsTmDQin2kyV8FKO) | 1:05 |
-| 25 | [Christmas](https://open.spotify.com/track/01Zsl0IiSJeMwYiuau7T8K) | [Ilan Eshkeri](https://open.spotify.com/artist/147dKKwnUn9qesNx8uAs3Z), [Andy Burrows](https://open.spotify.com/artist/1gYp1OMI5TA9gdiwfdC57M) | [The Snowman & the Snowdog \(Original Soundtrack\)](https://open.spotify.com/album/1Jaie9BLWPxi97u3mtTiP8) | 1:48 |
-| 26 | [Sleigh Ride](https://open.spotify.com/track/38A7BGecHRY9HNiJ45twkC) | [Leroy Anderson](https://open.spotify.com/artist/3tnUhwU5nzXshR1HfSS8V0), [Iain Sutherland Concert Orchestra](https://open.spotify.com/artist/0T8RuYrFepdPuz5Zkpyo1a), [Iain Sutherland](https://open.spotify.com/artist/5IMrAzailmE4a1Xh84e2ss) | [Blue Tango: The Very Best of Leroy Anderson](https://open.spotify.com/album/1sisjZ1Yk6f3QJuqAThu6M) | 3:12 |
+| 25 | [Sleigh Ride](https://open.spotify.com/track/38A7BGecHRY9HNiJ45twkC) | [Leroy Anderson](https://open.spotify.com/artist/3tnUhwU5nzXshR1HfSS8V0), [Iain Sutherland Concert Orchestra](https://open.spotify.com/artist/0T8RuYrFepdPuz5Zkpyo1a), [Iain Sutherland](https://open.spotify.com/artist/5IMrAzailmE4a1Xh84e2ss) | [Blue Tango: The Very Best of Leroy Anderson](https://open.spotify.com/album/1sisjZ1Yk6f3QJuqAThu6M) | 3:12 |
+| 26 | [Christmas](https://open.spotify.com/track/01Zsl0IiSJeMwYiuau7T8K) | [Ilan Eshkeri](https://open.spotify.com/artist/147dKKwnUn9qesNx8uAs3Z), [Andy Burrows](https://open.spotify.com/artist/1gYp1OMI5TA9gdiwfdC57M) | [The Snowman & the Snowdog \(Original Soundtrack\)](https://open.spotify.com/album/1Jaie9BLWPxi97u3mtTiP8) | 1:48 |
 | 27 | [Christmas Morning](https://open.spotify.com/track/2L2PfoLfYE2a5ExqfymzLF) | [Miles Goodman](https://open.spotify.com/artist/6EO3sg6d03gDegWGl2eILt) | [The Muppet Christmas Carol \(Special Anniversary Edition\)](https://open.spotify.com/album/63DYbHrvwaBaWVjqQkNvT0) | 0:57 |
 | 28 | [Wedding](https://open.spotify.com/track/00zjBI6AIxXm5UTs2gRmhY) | [Craig Armstrong](https://open.spotify.com/artist/526q7RxT5KA1VGeQ5GMSHO) | [Bridget Jones’s Baby \(Original Motion Picture Score\)](https://open.spotify.com/album/7pI3xA0nYTiOV69T27WqCQ) | 3:07 |
 | 29 | [To Santa](https://open.spotify.com/track/4PydCZcrYDS66GuCl2Yfqc) | [Rupert Gregson\-Williams](https://open.spotify.com/artist/2vuXYcTqreOLLnlKtMV5UG) | [Dear Santa \(Music from the Paramount+ Original Movie\)](https://open.spotify.com/album/2koKM0TAKy4Skvsvy6NZg6) | 1:14 |
@@ -150,4 +150,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1xWMTR2Zu8L.md) - [plain]
 | 140 | [Snow Scene](https://open.spotify.com/track/7aX3yA8NGtHqo7TjLYFdg4) | [Alan Silvestri](https://open.spotify.com/artist/0Xk15jHKly4c3AhPr5vjoA) | [Father Of The Bride \(Music From The Motion Picture\)](https://open.spotify.com/album/3cXfo1Qhssl2vgPaSzoJxa) | 1:32 |
 | 141 | [Antarctica](https://open.spotify.com/track/77DzKSTUqfrIxc1Y776aHB) | [Harry Gregson\-Williams](https://open.spotify.com/artist/1BxqJ6pOCi8mkSjCbFYjpW) | [Penguins \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3lnDyf5b6lGAlBfAU2ak4k) | 0:49 |
 
-Snapshot ID: `AAAAAKXcOb6rrTc4YUysa/e165tF2Ft7`
+Snapshot ID: `AAAAAG9Uz/ccuUZp2e65WWuZ2Kh539vq`

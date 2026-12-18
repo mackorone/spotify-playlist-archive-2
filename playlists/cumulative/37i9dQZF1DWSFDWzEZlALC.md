@@ -2,9 +2,9 @@
 
 ### [Wilde Herzen](https://open.spotify.com/playlist/37i9dQZF1DWSFDWzEZlALC)
 
-> Indie, Pop und Rap mit deutschen Texten\. Cover: Marlo Grosshardt
+> Indie, Pop und Rap mit deutschen Texten\. Cover: Paula Engels
 
-2,112 songs - 4 day 3 hr 24 min
+2,115 songs - 4 day 3 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -316,7 +316,7 @@
 | [BULLERBÜ](https://open.spotify.com/track/6D5P3gjEDsFUZ2OH3vUEfp) | [JPD](https://open.spotify.com/artist/6GINGsiSYu415FMWN9xbBN) | [CHAT JPD](https://open.spotify.com/album/28IW2vC2vVm2krItUbQJPm) | 2:35 | 2024-10-24 | 2025-04-25 |
 | [bulletholes](https://open.spotify.com/track/14EJYJ2CMnCCE4eZ0u53vr) | [verifiziert](https://open.spotify.com/artist/1SF4jakSq8kI38MYjFdaJG) | [bulletholes](https://open.spotify.com/album/3tOztFpIobGXqNv2a8J0DV) | 2:32 | 2025-02-13 | 2025-02-15 |
 | [bulletholes](https://open.spotify.com/track/1rhBLp3LOrjVWn8nxKgbZO) | [verifiziert](https://open.spotify.com/artist/1SF4jakSq8kI38MYjFdaJG) | [bulletholes](https://open.spotify.com/album/2uVzacKODdSUOATdB7K2yB) | 2:32 | 2024-10-10 | 2024-11-15 |
-| [Bunter Hund](https://open.spotify.com/track/2J02OnWRnWP9y9EXa9HDUT) | [FINJA](https://open.spotify.com/artist/6FZKD8kAyVIHpXkdhzxUvk) | [Bunter Hund](https://open.spotify.com/album/6nJJbLFZH8APl8QmekBIVA) | 2:48 | 2026-12-03 |  |
+| [Bunter Hund](https://open.spotify.com/track/2J02OnWRnWP9y9EXa9HDUT) | [FINJA](https://open.spotify.com/artist/6FZKD8kAyVIHpXkdhzxUvk) | [Bunter Hund](https://open.spotify.com/album/6nJJbLFZH8APl8QmekBIVA) | 2:48 | 2026-12-03 | 2026-12-18 |
 | [BYE BYE](https://open.spotify.com/track/6djwT0rhezRkmFGieDw2Q6) | [frytz](https://open.spotify.com/artist/4hX2AmJ9iZiXYA2Zx1vtBO) | [BYE BYE](https://open.spotify.com/album/6jAipl6QinNFySL8dFq7CZ) | 2:42 | 2026-02-19 | 2026-05-22 |
 | [BYE X3 \(MIT JEREMIAS\)](https://open.spotify.com/track/0ULpry2sJKjbSzabrh0yL3) | [Ski Aggu](https://open.spotify.com/artist/6CP5wWvO8oIxedESJNCN4H), [JEREMIAS](https://open.spotify.com/artist/011bJBtG8SdkBqBiSpBllF) | [BYE X3 \(MIT JEREMIAS\)](https://open.spotify.com/album/5YTiunGRpgmom2Xr1PYtel) | 2:10 | 2024-08-15 | 2024-11-08 |
 | [Bürgermeister von Altona](https://open.spotify.com/track/4xkRGsnjs6q8CFWVZDI3Yy) | [diamando](https://open.spotify.com/artist/3cz29L4q7oud1GnAccNTWk), [Urbannino](https://open.spotify.com/artist/4aZt5D61w5uaDQsvWxXC8T), [DeeLou](https://open.spotify.com/artist/0PKd9ULK3JUpTTB62AhZP7) | [Bürgermeister von Altona](https://open.spotify.com/album/2IcdHPQ5wEMqtjwnkhjMg1) | 2:18 | 2025-05-01 | 2025-05-30 |
@@ -372,6 +372,7 @@
 | [darth vader](https://open.spotify.com/track/0cCNOiul92riHmV1DHPdr4) | [Katha Pauer](https://open.spotify.com/artist/2YxWusBgSh4BLJdypUbFbC) | [rückwärts auf dem heimweg](https://open.spotify.com/album/4PtW0vPRbmiOQ6LgNzBkg7) | 2:48 | 2024-09-05 | 2024-09-20 |
 | [Das Beste](https://open.spotify.com/track/5dholWRj5q0lQUxHS5hRWh) | [Emma Rose](https://open.spotify.com/artist/76ULRNlbg99ImmSMdWWtMy) | [Das Beste](https://open.spotify.com/album/5dVA4L80HLjdBTKkjVo2sm) | 2:32 | 2024-09-19 | 2025-02-15 |
 | [das beste](https://open.spotify.com/track/7GfG8fMOxpeWuH3SyPFhUH) | [TJARK](https://open.spotify.com/artist/2B4IGE6llHgdQsc4kqI5zF) | [das beste](https://open.spotify.com/album/2U7GuoDSLocsM3h7H4p9zB) | 2:55 | 2025-11-20 | 2026-02-20 |
+| [Das Ende](https://open.spotify.com/track/4mklJ0W8EOXHhrTNz4dbKr) | [Dilla](https://open.spotify.com/artist/17l4XlVVWNktDeJDigQ3HJ) | [Das Ende](https://open.spotify.com/album/1a4SixpdF5M9YS6YqkdTBO) | 3:13 | 2026-12-17 |  |
 | [Das Ende](https://open.spotify.com/track/0DDHtSayQu3J1TiT55N5ZX) | [Paula Carolina](https://open.spotify.com/artist/2j7Kbyq2wgLpC4tkfcixQZ) | [Das Ende](https://open.spotify.com/album/0d9xLjHz5iZonsNWlde4b5) | 3:44 | 2023-06-22 | 2023-07-28 |
 | [Das Ende der Welt](https://open.spotify.com/track/2AGBN8LFzvKs3LTFR7wiE9) | [KLAN](https://open.spotify.com/artist/3PWVGBibvYW9YfZX6ayYq8) | [Das Ende der Welt](https://open.spotify.com/album/2ARx5wdMe4ZFqzzajXwt0o) | 3:04 | 2023-08-24 | 2023-10-06 |
 | [Das Glück gehört Versagern](https://open.spotify.com/track/1z2GenlspZ6QIU3kl1XyLl) | [error](https://open.spotify.com/artist/3CiuMe6mZlqH8TnuzA3AYp) | [Das Glück gehört Versagern](https://open.spotify.com/album/5NiqrjXmfY2OwAhdNJ9fV5) | 3:28 | 2025-07-31 | 2025-09-13 |
@@ -516,7 +517,7 @@
 | [Eine gute Nachricht](https://open.spotify.com/track/16ECxiYYnL687XixVWebEI) | [Danger Dan](https://open.spotify.com/artist/2jXb8AWz82Sn3RRGOaia7a) | [Eine gute Nachricht](https://open.spotify.com/album/40mUOcvSIuoKBvxgKd8Nwg) | 3:20 | 2023-02-13 | 2024-02-16 |
 | [Eine kleine Nachtmusik](https://open.spotify.com/track/7h9brqwMYJ8eZcovfZp9ZP) | [Yukno](https://open.spotify.com/artist/01JZtu3hMY7lmY36RCqzIl) | [Eine kleine Nachtmusik](https://open.spotify.com/album/7ClnGIbrMBboCvZ2LSDZIH) | 3:24 | 2025-05-29 | 2025-06-20 |
 | [Eine Ode an Wien](https://open.spotify.com/track/43ufwL96oO8ICPs6kQerlq) | [BIBIZA](https://open.spotify.com/artist/4cohcn6lAkdQIAt3q5C4e2) | [Eine Ode an Wien](https://open.spotify.com/album/0LxX4gqN7Ys9Kvbz38gFvY) | 3:06 | 2023-04-13 | 2023-06-16 |
-| [Eine Wolke, die sich vor die Sonne schiebt](https://open.spotify.com/track/2hqJEsX7PNKKk9P1Z5uMj5) | [bella bazz](https://open.spotify.com/artist/6TZ4Gec7rIjvA0Gq7Ps4zi) | [Eine Wolke, die sich vor die Sonne schiebt](https://open.spotify.com/album/5VYpZwbtDV8lFazEL49DeG) | 2:27 | 2026-06-18 |  |
+| [Eine Wolke, die sich vor die Sonne schiebt](https://open.spotify.com/track/2hqJEsX7PNKKk9P1Z5uMj5) | [bella bazz](https://open.spotify.com/artist/6TZ4Gec7rIjvA0Gq7Ps4zi) | [Eine Wolke, die sich vor die Sonne schiebt](https://open.spotify.com/album/5VYpZwbtDV8lFazEL49DeG) | 2:27 | 2026-06-18 | 2026-12-18 |
 | [einer dieser geister](https://open.spotify.com/track/3P8nXlkpxMasuwE2Gh1TfA) | [JAY](https://open.spotify.com/artist/4QtAqd6KkuysCHWw96R9pe) | [einer dieser geister](https://open.spotify.com/album/1jTTgP9gf2doKUWokLtN8d) | 3:21 | 2026-10-15 | 2026-10-30 |
 | [Eines Tages](https://open.spotify.com/track/4WmLIItdA3c9WZdyJMc3ZZ) | [Carlo5](https://open.spotify.com/artist/1A8G3z6a78odCcAjUDaU6a) | [Eines Tages](https://open.spotify.com/album/5NS31GNoaqa6GSCu6uAb0l) | 2:51 | 2026-11-12 |  |
 | [Einfach sein](https://open.spotify.com/track/79ZfFZxU80HL49D6QdoaAU) | [JAS](https://open.spotify.com/artist/6z8C5UXOpIz82zLSvj1Xc9) | [Einfach sein](https://open.spotify.com/album/0309n4dzi1kqWpZwXEabae) | 2:45 | 2025-07-10 | 2025-10-03 |
@@ -1044,7 +1045,7 @@
 | [kind](https://open.spotify.com/track/0tuKgkTNhji7ygQAQ8PU4w) | [rosmarin](https://open.spotify.com/artist/1uvUgsd70vqSzaF4bl3kZK) | [kind](https://open.spotify.com/album/6k4Z0V4e6EaWLDyGY1c6Kx) | 2:32 | 2025-11-20 | 2025-12-05 |
 | [kinder der nacht](https://open.spotify.com/track/3uxG06gDBW1An1QO5tIlQ1) | [Vince](https://open.spotify.com/artist/1xMPDJvoiQdje0jZ88uqzV) | [zweitausenddreiundzwanzig](https://open.spotify.com/album/1JQsKRv7NuZ9QwepJ9sRl7) | 2:25 | 2024-02-29 | 2024-04-05 |
 | [Kinder mit Kippen](https://open.spotify.com/track/5ZLf0LqfuH2CUe5smjNrB8) | [Paula Hartmann](https://open.spotify.com/artist/3Fl31gc0mEUC2H0JWL1vic) | [Kinder mit Kippen](https://open.spotify.com/album/1PmbZEOfB0DvAqUJWnLqsQ) | 3:33 | 2026-10-15 | 2026-11-13 |
-| [Kintopp](https://open.spotify.com/track/27UdudwLWIVsVbVPTzAZ7e) | [Pavelo & Schnell](https://open.spotify.com/artist/5oVoWoqOwASa3ln6kTdnD4) | [Kintopp](https://open.spotify.com/album/0ejuzEYg4cfBREAyCDg63X) | 2:49 | 2026-11-12 |  |
+| [Kintopp](https://open.spotify.com/track/27UdudwLWIVsVbVPTzAZ7e) | [Pavelo & Schnell](https://open.spotify.com/artist/5oVoWoqOwASa3ln6kTdnD4) | [Kintopp](https://open.spotify.com/album/0ejuzEYg4cfBREAyCDg63X) | 2:49 | 2026-11-12 | 2026-12-18 |
 | [Kippe](https://open.spotify.com/track/7EEkf0j8wet1TBSclluGGH) | [Carla Ahad](https://open.spotify.com/artist/0ic9BGUoRMQidNxGoet7Ln) | [Kippe](https://open.spotify.com/album/6kbiR8fu64IB1LmGW7S32g) | 2:36 | 2023-06-15 | 2023-08-04 |
 | [Kippe](https://open.spotify.com/track/2sGo9dFNIxXsNktL1pvM7s) | [ENNIO](https://open.spotify.com/artist/6ztKrKekC3nb3nCBoy9HUt) | [Kippe](https://open.spotify.com/album/6zlZKGfrubfGewJU8pD7fk) | 2:39 | 2023-02-13 | 2023-02-15 |
 | [Kippe](https://open.spotify.com/track/7jQ8C4PKJDAUY5Ql9TjFb3) | [ENNIO](https://open.spotify.com/artist/6ztKrKekC3nb3nCBoy9HUt) | [Nirvana](https://open.spotify.com/album/6l917ziBG07nTM0CDjAxwb) | 2:39 | 2026-02-12 | 2026-02-15 |
@@ -1649,6 +1650,7 @@
 | [so lonely](https://open.spotify.com/track/5yPX2sxEKFyslaZx872OCi) | [Pablu](https://open.spotify.com/artist/3a7QAPvMYydT1dhUzapIv3), [smello](https://open.spotify.com/artist/3k7SZcYQzRvXml4x08dz8H) | [so lonely](https://open.spotify.com/album/5CTVZuW5raoKVOI8QCfH8X) | 1:48 | 2026-04-16 | 2026-06-26 |
 | [so perfekt wie's geht](https://open.spotify.com/track/0fOMvPk1n8rQRtlmIidqrd) | [katlix](https://open.spotify.com/artist/2w9SZxjM9DUKiFsMhAk5Lr) | [so perfekt wie's geht](https://open.spotify.com/album/3nW064FqYtOiLbqoehGOCu) | 1:34 | 2026-11-05 | 2026-11-20 |
 | [so schön](https://open.spotify.com/track/6y8VFRPbnCmABVPNtPwExr) | [antonius](https://open.spotify.com/artist/5w3u2cHM1H7URZVsLiCxqi) | [so schön](https://open.spotify.com/album/2GqqkLYujTpLrM0rPwgMmx) | 2:22 | 2024-08-01 | 2024-09-20 |
+| [so schön egal](https://open.spotify.com/track/7lycO0F76kOmsOAW8PMB4T) | [Paula Engels](https://open.spotify.com/artist/1tO0z6nFsDt5mHYNrSPC0b) | [so schön egal](https://open.spotify.com/album/36wWGcfT3YIQZsrP1WkQfb) | 3:03 | 2026-12-17 |  |
 | [so schön rot](https://open.spotify.com/track/79crABfcQo5b1viw1gBZi5) | [Wavy](https://open.spotify.com/artist/6fo2QiffMr02sEA2aFvUIz) | [so schön rot](https://open.spotify.com/album/6uKIvRYZoxjQ4wZyJowsyn) | 2:34 | 2024-08-08 | 2024-09-20 |
 | [So sein wie wir sind](https://open.spotify.com/track/2q1uHOYTQBe20HWYDK8S29) | [Pablu](https://open.spotify.com/artist/3a7QAPvMYydT1dhUzapIv3) | [So sein wie wir sind](https://open.spotify.com/album/0ojgr8zuq2lmpucYD78k9x) | 3:10 | 2024-05-30 | 2024-07-12 |
 | [So weit weg wie es geht](https://open.spotify.com/track/25IhvOQQe2P2oBNTIDOPyH) | [Pablu](https://open.spotify.com/artist/3a7QAPvMYydT1dhUzapIv3) | [So weit weg wie es geht](https://open.spotify.com/album/1feJ34aoU1PdXqysjmWZxN) | 2:36 | 2023-04-13 | 2023-09-15 |
@@ -2029,6 +2031,7 @@
 | [Willst du](https://open.spotify.com/track/0XeyWcuJsrJo28jZGda4IQ) | [Dilla](https://open.spotify.com/artist/17l4XlVVWNktDeJDigQ3HJ), [emi x](https://open.spotify.com/artist/5kDJnYkE7Xm5zgEsJHb23u) | [Willst du](https://open.spotify.com/album/3v6PmEA3aZhxeG1Y62nmS3) | 2:56 | 2024-03-14 | 2024-09-13 |
 | [WIMPERN](https://open.spotify.com/track/6PG7Icq1H6gv6KIIO1o8Pe) | [Yasola](https://open.spotify.com/artist/610cASM1i5jxIHEd9XEcLS) | [WIMPERN](https://open.spotify.com/album/5Qs3aFYREuukqipiDxqGlL) | 2:24 | 2026-11-19 | 2026-12-03 |
 | [Wimpern ausreißen \(uncut\)](https://open.spotify.com/track/2vnIS6DH6DRy8D3R45OIEO) | [Romy](https://open.spotify.com/artist/6MlqUZLgAmGJp0afQZI3UX) | [Wimpern ausreißen \(uncut\)](https://open.spotify.com/album/25iFwHikNkeKL3iKN7ORjd) | 2:58 | 2026-02-14 | 2026-03-13 |
+| [Winter](https://open.spotify.com/track/2OskHFZpTmHD5dgar6HACr) | [ELYAS](https://open.spotify.com/artist/2mPebAIY8nz5NmweVNGuoT) | [Renn](https://open.spotify.com/album/1Uy5iefXDNToRE8039S7Sa) | 3:18 | 2026-12-17 |  |
 | [Wir haben den Winter überlebt](https://open.spotify.com/track/07kPTchc4mhslGur0QF6lj) | [JEREMIAS](https://open.spotify.com/artist/011bJBtG8SdkBqBiSpBllF) | [Wir haben den Winter überlebt](https://open.spotify.com/album/16j5gY7gqDM1phRVqzgrbL) | 3:33 | 2023-05-04 | 2023-07-21 |
 | [wir haben's überlebt](https://open.spotify.com/track/4N2xigWIV1NWcMe6HRdalt) | [Zartmann](https://open.spotify.com/artist/0pVHBkObr9UNIWpms1e4I0) | [wir haben's überlebt](https://open.spotify.com/album/7tUlb7DaDpS3PJT7t8X5DY) | 2:20 | 2024-10-10 | 2024-12-06 |
 | [wir heben ab](https://open.spotify.com/track/0rDPHtQHu7a0s3Z6yyb6vL) | [BABYJOY](https://open.spotify.com/artist/2vYWyXs1PJbycPBdTstmHH) | [wir heben ab](https://open.spotify.com/album/11L7TEwaDg7VFA4kr6xCx0) | 2:33 | 2025-03-27 | 2025-06-27 |

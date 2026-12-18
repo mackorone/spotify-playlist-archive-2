@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW4igXXl2Qkp.md) - [plain]
 
 > The 75 best hip\-hop tracks of 2026 from independent artists & labels\. Cover: Belly Gang Kushington
 
-[Spotify](https://open.spotify.com/user/spotify) - 299,250 likes - 75 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 299,380 likes - 75 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW4igXXl2Qkp.md) - [plain]
 | 7 | [Acting Like You Kanye](https://open.spotify.com/track/0a1SVxFIghCTo0TynJn2rG) | [Raud](https://open.spotify.com/artist/0BgRotGO2vUPyxguQlXsR7) | [Acting Like You Kanye](https://open.spotify.com/album/4feZSrwcYQmTxHcQWvEeYf) | 1:35 |
 | 8 | [fun wit](https://open.spotify.com/track/69rGqcHlyQnhS9lDvc5hz9) | [saveaj](https://open.spotify.com/artist/3D0dxmpnWREvNCxjsY1Bjv) | [fun wit](https://open.spotify.com/album/7yFxmvM86bLDzGiXWLKCYx) | 2:46 |
 | 9 | [Let’s Talk About It \(feat\. Stunna 4 Vegas\)](https://open.spotify.com/track/52vrVpud8YO86ZHKg3Ywb9) | [bdifferent](https://open.spotify.com/artist/1gQjUHdAZ992ioNqJ1QMjG), [Stunna 4 Vegas](https://open.spotify.com/artist/44IvvHRk2XF243QLA2VOa8) | [Come On!!](https://open.spotify.com/album/4AvyJi6iHEmwfOBuIqllAv) | 2:45 |
-| 10 | [Not Yours](https://open.spotify.com/track/1Wlxvl98MLBcyXsVF6VDnt) | [Lady Binladen](https://open.spotify.com/artist/7uhhz6hbxdJlbHIbmqvAAT) | [Not Yours](https://open.spotify.com/album/2dmEvjeosmWip7SSpV7wro) | 2:36 |
+| 10 | [Not Yours](https://open.spotify.com/track/1Wlxvl98MLBcyXsVF6VDnt) | [Ahmya](https://open.spotify.com/artist/5W3BgWdl8Glvaf5xmVLtyh) | [Not Yours](https://open.spotify.com/album/2dmEvjeosmWip7SSpV7wro) | 2:36 |
 | 11 | [TRAPJUMP](https://open.spotify.com/track/5ldbr2N51YrgylQ8Rcurbo) | [gxthestallion](https://open.spotify.com/artist/1srfB16BTHEcl3r0SupcCx) | [gxthepavilion](https://open.spotify.com/album/5thF4Q4KI6y4c6NuE63wwh) | 2:30 |
 | 12 | [Max Payne](https://open.spotify.com/track/4wcB0hfse716EJV75lx0ja) | [Enphamus](https://open.spotify.com/artist/1YuG9W2X7E1yLwM0qDeGUb), [Young Nudy](https://open.spotify.com/artist/5yPzzu25VzEk8qrGTLIrE1) | [Max Payne](https://open.spotify.com/album/5vNus37H5UHv6JqNgSnVdc) | 2:23 |
 | 13 | [SGA](https://open.spotify.com/track/4mUzlvIfjcK6dfcPff5MmR) | [Zukenee](https://open.spotify.com/artist/3FFfAZsrsx8ot1m6H5vzQc) | [SGA](https://open.spotify.com/album/06rgiakkGQz5s7Hen9BUKr) | 1:30 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW4igXXl2Qkp.md) - [plain]
 | 74 | [The Spokesman](https://open.spotify.com/track/4gKr3DugzfrLMQRXeVnVRD) | [HeadHuncho Amir](https://open.spotify.com/artist/1DRED2ii095cFu6EY1YkNm) | [The Spokesman](https://open.spotify.com/album/2bHtxcCLXxjc7ChsbWaP7h) | 2:33 |
 | 75 | [Go Get Some Money \( GGSM \)](https://open.spotify.com/track/3Zswafjaed0TW5FZkgQvc8) | [oksurf](https://open.spotify.com/artist/5MwvbPn9LtALRZDrMKxKnM) | [Go Get Some Money \( GGSM \)](https://open.spotify.com/album/4mL2oUsid5qWnsmFYLOWpe) | 1:52 |
 
-Snapshot ID: `AAAAAIr2KRwhBdgyseXNzkUBxhmgzjLY`
+Snapshot ID: `AAAAABH5rusqHCD1rayHmnVhrDOkfENF`

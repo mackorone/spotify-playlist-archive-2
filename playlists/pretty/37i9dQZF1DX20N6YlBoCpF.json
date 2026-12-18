@@ -1,13 +1,53 @@
 {
-  "description": "Al die nuutste Afrikaanse musiek met Chris Steyn, Bernice West, Droomsindroom, Ruan Josh en meer!",
-  "num_followers": 45248,
+  "description": "Al die nuutste Afrikaanse musiek met Tasha, GSTRiNG, Henru, Hushpuppy en meer!",
+  "num_followers": 45259,
   "original_name": "Nuwe Afrikaans",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAL/PXLJViO4XvJ4mpvxnPdwHUQiO",
+  "snapshot_id": "AAAAAAE8OW6huGm+5gtuHCcw6V3k8hAH",
   "tracks": [
+    {
+      "added_at": "2026-12-17 22:00:10",
+      "album": {
+        "name": "Ruimte",
+        "url": "https://open.spotify.com/album/4JJuOyz27qfDX2OVPNX0ue"
+      },
+      "artists": [
+        {
+          "name": "Tasha",
+          "url": "https://open.spotify.com/artist/3874K00yWSgUCovxgLv8Ij"
+        }
+      ],
+      "duration_ms": 196583,
+      "name": "Ruimte",
+      "url": "https://open.spotify.com/track/0ftUMt0vDRxSbghjXERxLd"
+    },
+    {
+      "added_at": "2026-12-17 22:00:10",
+      "album": {
+        "name": "By Die See (hush puppy Remix)",
+        "url": "https://open.spotify.com/album/0Q3RRDh9s5geoSS3IlqzWp"
+      },
+      "artists": [
+        {
+          "name": "GSTRiNG",
+          "url": "https://open.spotify.com/artist/7x8i7WdBTZtFV2VbvIoDM5"
+        },
+        {
+          "name": "Henru",
+          "url": "https://open.spotify.com/artist/5DnO62BUKruSHizebx8Vhk"
+        },
+        {
+          "name": "Hushpuppy",
+          "url": "https://open.spotify.com/artist/3omtd5co8hQhC0dXG6abDc"
+        }
+      ],
+      "duration_ms": 238500,
+      "name": "By Die See - hush puppy Remix",
+      "url": "https://open.spotify.com/track/4uoZkImyVT7woIPwawEc3H"
+    },
     {
       "added_at": "2026-12-10 22:00:10",
       "album": {
@@ -25,36 +65,20 @@
       "url": "https://open.spotify.com/track/5HCkSQTIyY2JipmUJu2P1X"
     },
     {
-      "added_at": "2026-12-10 22:00:10",
+      "added_at": "2026-12-17 22:00:10",
       "album": {
-        "name": "Verdwyn",
-        "url": "https://open.spotify.com/album/58L2pcubwYN1FhcK20vXts"
+        "name": "Die Verjaarsdag Liedjie",
+        "url": "https://open.spotify.com/album/3KZ8rgB5nzchMtrTNZRiGB"
       },
       "artists": [
         {
-          "name": "Bernice West",
-          "url": "https://open.spotify.com/artist/6ZerjgcGZc6DofpCTZu3xx"
+          "name": "SANFRANDISCO",
+          "url": "https://open.spotify.com/artist/0HSdp6iuOI2XqselvVUDur"
         }
       ],
-      "duration_ms": 187241,
-      "name": "Verdwyn",
-      "url": "https://open.spotify.com/track/4CkeWeuidu2RZfFagLtXOS"
-    },
-    {
-      "added_at": "2026-12-10 22:00:10",
-      "album": {
-        "name": "Kersfees Sonder Jou",
-        "url": "https://open.spotify.com/album/4JomiMEyEm7sj4JJodDLP1"
-      },
-      "artists": [
-        {
-          "name": "Droomsindroom",
-          "url": "https://open.spotify.com/artist/36P4zQxOGCSabr44bXS8kW"
-        }
-      ],
-      "duration_ms": 174772,
-      "name": "Kersfees Sonder Jou",
-      "url": "https://open.spotify.com/track/2ReUmkhxmehnPtC0kXE5Lo"
+      "duration_ms": 61500,
+      "name": "Die Verjaarsdag Liedjie",
+      "url": "https://open.spotify.com/track/59SdTluneB1FTn7D3AEDBc"
     },
     {
       "added_at": "2026-12-10 22:00:10",
@@ -73,6 +97,22 @@
       "url": "https://open.spotify.com/track/3tbnjnlaDeRD875ctA9v6c"
     },
     {
+      "added_at": "2026-12-17 22:00:10",
+      "album": {
+        "name": "Kersfees In Die Son",
+        "url": "https://open.spotify.com/album/5O7JvXb2Hgxgte0FHmNOrk"
+      },
+      "artists": [
+        {
+          "name": "RAAF",
+          "url": "https://open.spotify.com/artist/66vg0qEPZEfpw4hZcrzsGi"
+        }
+      ],
+      "duration_ms": 202956,
+      "name": "Kersfees In Die Son",
+      "url": "https://open.spotify.com/track/5dC3npledDipmnH6ImjkM3"
+    },
+    {
       "added_at": "2026-12-04 04:21:16",
       "album": {
         "name": "Vas Te Dans",
@@ -89,36 +129,20 @@
       "url": "https://open.spotify.com/track/6imuO0KG9qpUPgo3wgK8Bn"
     },
     {
-      "added_at": "2026-12-10 22:00:10",
+      "added_at": "2026-12-17 22:00:10",
       "album": {
-        "name": "Ons Grootste Geskenk",
-        "url": "https://open.spotify.com/album/2zXQUh6hk2m4VPzO56rddr"
+        "name": "Vasdans",
+        "url": "https://open.spotify.com/album/3efgtysKX9btgihYvZ1RNj"
       },
       "artists": [
         {
-          "name": "Stephan Visagie",
-          "url": "https://open.spotify.com/artist/2h1s5akGU3fealiouNkYds"
+          "name": "Vellies",
+          "url": "https://open.spotify.com/artist/6htnCzKaOSMlNtgQ7nmXRj"
         }
       ],
-      "duration_ms": 200727,
-      "name": "Ons Grootste Geskenk",
-      "url": "https://open.spotify.com/track/65mpFWW48QyYRcruuRTyrk"
-    },
-    {
-      "added_at": "2026-12-04 04:21:16",
-      "album": {
-        "name": "Sand In My Plakkies",
-        "url": "https://open.spotify.com/album/13vDp1MJEJ5GNh9dYAXefz"
-      },
-      "artists": [
-        {
-          "name": "Wikus Botma",
-          "url": "https://open.spotify.com/artist/099AZ9nM47Fy3VJ7aLN2Io"
-        }
-      ],
-      "duration_ms": 167487,
-      "name": "Sand In My Plakkies",
-      "url": "https://open.spotify.com/track/3SyL8SxRGf071T4RX5yMrE"
+      "duration_ms": 196818,
+      "name": "Vasdans",
+      "url": "https://open.spotify.com/track/2Xg6qv4R2wR5igMOsKNhVb"
     },
     {
       "added_at": "2026-12-10 22:00:10",
@@ -141,6 +165,70 @@
       "url": "https://open.spotify.com/track/0mzuKCted0QW2dJguojl7d"
     },
     {
+      "added_at": "2026-12-17 22:00:10",
+      "album": {
+        "name": "Sonder Jou",
+        "url": "https://open.spotify.com/album/558f1oOAbc0gCDuR9mnGTC"
+      },
+      "artists": [
+        {
+          "name": "Tjokker",
+          "url": "https://open.spotify.com/artist/7icU7bNZ5IhaQOBb4rmWBS"
+        }
+      ],
+      "duration_ms": 260330,
+      "name": "Sonder Jou",
+      "url": "https://open.spotify.com/track/0raEOtmHIxlqWaGZxBBiME"
+    },
+    {
+      "added_at": "2026-12-10 22:00:10",
+      "album": {
+        "name": "Verdwyn",
+        "url": "https://open.spotify.com/album/58L2pcubwYN1FhcK20vXts"
+      },
+      "artists": [
+        {
+          "name": "Bernice West",
+          "url": "https://open.spotify.com/artist/6ZerjgcGZc6DofpCTZu3xx"
+        }
+      ],
+      "duration_ms": 187241,
+      "name": "Verdwyn",
+      "url": "https://open.spotify.com/track/4CkeWeuidu2RZfFagLtXOS"
+    },
+    {
+      "added_at": "2026-12-17 22:00:10",
+      "album": {
+        "name": "Soek",
+        "url": "https://open.spotify.com/album/7qqbuAgxmyxYGuxu64mHo7"
+      },
+      "artists": [
+        {
+          "name": "Perspektief",
+          "url": "https://open.spotify.com/artist/5OFcs9f57qE3pp12aTFKvS"
+        }
+      ],
+      "duration_ms": 203775,
+      "name": "Soek",
+      "url": "https://open.spotify.com/track/3FuqsAswAgrpjtucjRWTm7"
+    },
+    {
+      "added_at": "2026-12-04 04:21:16",
+      "album": {
+        "name": "Sand In My Plakkies",
+        "url": "https://open.spotify.com/album/13vDp1MJEJ5GNh9dYAXefz"
+      },
+      "artists": [
+        {
+          "name": "Wikus Botma",
+          "url": "https://open.spotify.com/artist/099AZ9nM47Fy3VJ7aLN2Io"
+        }
+      ],
+      "duration_ms": 167487,
+      "name": "Sand In My Plakkies",
+      "url": "https://open.spotify.com/track/3SyL8SxRGf071T4RX5yMrE"
+    },
+    {
       "added_at": "2026-12-04 04:21:16",
       "album": {
         "name": "Hemel",
@@ -155,122 +243,6 @@
       "duration_ms": 177186,
       "name": "Hemel",
       "url": "https://open.spotify.com/track/4pPfx87fUIcLIumErqyeLk"
-    },
-    {
-      "added_at": "2026-12-10 22:00:10",
-      "album": {
-        "name": "Plaaspad",
-        "url": "https://open.spotify.com/album/4QSdb3nBQx3948gd24iv35"
-      },
-      "artists": [
-        {
-          "name": "Willie Joubert",
-          "url": "https://open.spotify.com/artist/0XvPb0oAzv868CzXCOea5o"
-        }
-      ],
-      "duration_ms": 262392,
-      "name": "Plaaspad",
-      "url": "https://open.spotify.com/track/4IfLsmuPj10yIMYSJED5XJ"
-    },
-    {
-      "added_at": "2026-12-04 04:21:16",
-      "album": {
-        "name": "Somersgeel",
-        "url": "https://open.spotify.com/album/1TsrnPlIRm21lUxkJ2P5aW"
-      },
-      "artists": [
-        {
-          "name": "Karlien Van Jaarsveld",
-          "url": "https://open.spotify.com/artist/25SUuR1e32ukcdYldmAyp5"
-        }
-      ],
-      "duration_ms": 182628,
-      "name": "Somersgeel",
-      "url": "https://open.spotify.com/track/0kfMeY4OLfae4dcUQ16unJ"
-    },
-    {
-      "added_at": "2026-12-10 22:00:10",
-      "album": {
-        "name": "Die Son Se Spoor",
-        "url": "https://open.spotify.com/album/6Kav3HGV6r4WzJipchNeCQ"
-      },
-      "artists": [
-        {
-          "name": "Christiaan Baartman",
-          "url": "https://open.spotify.com/artist/5egE9ZcFwzNSANzupQrcYQ"
-        }
-      ],
-      "duration_ms": 145679,
-      "name": "Die Son Se Spoor",
-      "url": "https://open.spotify.com/track/1WaAGQ0KVSuPePSFE4M0Mg"
-    },
-    {
-      "added_at": "2026-12-04 04:21:16",
-      "album": {
-        "name": "Plaasdans",
-        "url": "https://open.spotify.com/album/4JQHVRB0YkiX71YtP9MHtA"
-      },
-      "artists": [
-        {
-          "name": "Dassie",
-          "url": "https://open.spotify.com/artist/6nxwYjU9ngwfCXXtJBGZrg"
-        }
-      ],
-      "duration_ms": 214761,
-      "name": "Plaasdans",
-      "url": "https://open.spotify.com/track/0vpGLXgRP0gvIYfBJCZjeZ"
-    },
-    {
-      "added_at": "2026-12-10 22:00:10",
-      "album": {
-        "name": "As Ek Dink Aan Jou",
-        "url": "https://open.spotify.com/album/4s5SDILFjefqjkBxy9rw0o"
-      },
-      "artists": [
-        {
-          "name": "Vreemd",
-          "url": "https://open.spotify.com/artist/7gt2Aq05d6WndIlXkMUzh9"
-        }
-      ],
-      "duration_ms": 190122,
-      "name": "As Ek Dink Aan Jou",
-      "url": "https://open.spotify.com/track/4FlJ0LRRJrtDG4Fs2ifYMc"
-    },
-    {
-      "added_at": "2026-12-04 04:21:16",
-      "album": {
-        "name": "Jys Net Lekker",
-        "url": "https://open.spotify.com/album/4di3I9ekdsL0XNLPouwPtS"
-      },
-      "artists": [
-        {
-          "name": "Loufi",
-          "url": "https://open.spotify.com/artist/389tNFyrtFfDUOStmWjwOl"
-        },
-        {
-          "name": "Early B",
-          "url": "https://open.spotify.com/artist/6CzVcrDqwjvTDr3uxyNgWG"
-        }
-      ],
-      "duration_ms": 185538,
-      "name": "Jys Net Lekker",
-      "url": "https://open.spotify.com/track/5mxVXt8xU35xmJeck6sz33"
-    },
-    {
-      "added_at": "2026-12-10 22:00:10",
-      "album": {
-        "name": "Good Girl",
-        "url": "https://open.spotify.com/album/4RCsFe2BxmHZ2BBWzXi8Lu"
-      },
-      "artists": [
-        {
-          "name": "Simeon Kriel",
-          "url": "https://open.spotify.com/artist/6gMmN8h1L9X9H6dVllgltp"
-        }
-      ],
-      "duration_ms": 208284,
-      "name": "Good Girl",
-      "url": "https://open.spotify.com/track/7ESuyxsFi0sdGMBrNZbKdL"
     },
     {
       "added_at": "2026-11-27 09:20:05",
@@ -293,20 +265,88 @@
       "url": "https://open.spotify.com/track/1MxlXft01mtPEbwt5zJViu"
     },
     {
-      "added_at": "2026-12-04 04:21:16",
+      "added_at": "2026-12-10 22:00:10",
       "album": {
-        "name": "Voel So Goed",
-        "url": "https://open.spotify.com/album/2RQF19DNapa6zugN3XoOtz"
+        "name": "Kersfees Sonder Jou",
+        "url": "https://open.spotify.com/album/4JomiMEyEm7sj4JJodDLP1"
       },
       "artists": [
         {
-          "name": "Posduif",
-          "url": "https://open.spotify.com/artist/0BIs8iCsPrho1IZMdse349"
+          "name": "Droomsindroom",
+          "url": "https://open.spotify.com/artist/36P4zQxOGCSabr44bXS8kW"
         }
       ],
-      "duration_ms": 215556,
-      "name": "Voel So Goed",
-      "url": "https://open.spotify.com/track/6p1wdF1TtOryCiAYJqg7oS"
+      "duration_ms": 174772,
+      "name": "Kersfees Sonder Jou",
+      "url": "https://open.spotify.com/track/2ReUmkhxmehnPtC0kXE5Lo"
+    },
+    {
+      "added_at": "2026-12-04 04:21:16",
+      "album": {
+        "name": "Plaasdans",
+        "url": "https://open.spotify.com/album/4JQHVRB0YkiX71YtP9MHtA"
+      },
+      "artists": [
+        {
+          "name": "Dassie",
+          "url": "https://open.spotify.com/artist/6nxwYjU9ngwfCXXtJBGZrg"
+        }
+      ],
+      "duration_ms": 214761,
+      "name": "Plaasdans",
+      "url": "https://open.spotify.com/track/0vpGLXgRP0gvIYfBJCZjeZ"
+    },
+    {
+      "added_at": "2026-12-10 22:00:10",
+      "album": {
+        "name": "Ons Grootste Geskenk",
+        "url": "https://open.spotify.com/album/2zXQUh6hk2m4VPzO56rddr"
+      },
+      "artists": [
+        {
+          "name": "Stephan Visagie",
+          "url": "https://open.spotify.com/artist/2h1s5akGU3fealiouNkYds"
+        }
+      ],
+      "duration_ms": 200727,
+      "name": "Ons Grootste Geskenk",
+      "url": "https://open.spotify.com/track/65mpFWW48QyYRcruuRTyrk"
+    },
+    {
+      "added_at": "2026-12-04 04:21:16",
+      "album": {
+        "name": "Jys Net Lekker",
+        "url": "https://open.spotify.com/album/4di3I9ekdsL0XNLPouwPtS"
+      },
+      "artists": [
+        {
+          "name": "Loufi",
+          "url": "https://open.spotify.com/artist/389tNFyrtFfDUOStmWjwOl"
+        },
+        {
+          "name": "Early B",
+          "url": "https://open.spotify.com/artist/6CzVcrDqwjvTDr3uxyNgWG"
+        }
+      ],
+      "duration_ms": 185538,
+      "name": "Jys Net Lekker",
+      "url": "https://open.spotify.com/track/5mxVXt8xU35xmJeck6sz33"
+    },
+    {
+      "added_at": "2026-12-04 04:21:16",
+      "album": {
+        "name": "Somersgeel",
+        "url": "https://open.spotify.com/album/1TsrnPlIRm21lUxkJ2P5aW"
+      },
+      "artists": [
+        {
+          "name": "Karlien Van Jaarsveld",
+          "url": "https://open.spotify.com/artist/25SUuR1e32ukcdYldmAyp5"
+        }
+      ],
+      "duration_ms": 182628,
+      "name": "Somersgeel",
+      "url": "https://open.spotify.com/track/0kfMeY4OLfae4dcUQ16unJ"
     },
     {
       "added_at": "2026-12-04 04:21:16",
@@ -323,6 +363,22 @@
       "duration_ms": 177391,
       "name": "Lisensie - Remix",
       "url": "https://open.spotify.com/track/3EPq2EtHEjZhszBxjf816O"
+    },
+    {
+      "added_at": "2026-12-04 04:21:16",
+      "album": {
+        "name": "Voel So Goed",
+        "url": "https://open.spotify.com/album/2RQF19DNapa6zugN3XoOtz"
+      },
+      "artists": [
+        {
+          "name": "Posduif",
+          "url": "https://open.spotify.com/artist/0BIs8iCsPrho1IZMdse349"
+        }
+      ],
+      "duration_ms": 215556,
+      "name": "Voel So Goed",
+      "url": "https://open.spotify.com/track/6p1wdF1TtOryCiAYJqg7oS"
     },
     {
       "added_at": "2026-11-26 22:00:27",
@@ -373,6 +429,106 @@
       "url": "https://open.spotify.com/track/4uYkwzPrTlbR6oGpHYSlnv"
     },
     {
+      "added_at": "2026-12-10 22:00:10",
+      "album": {
+        "name": "Plaaspad",
+        "url": "https://open.spotify.com/album/4QSdb3nBQx3948gd24iv35"
+      },
+      "artists": [
+        {
+          "name": "Willie Joubert",
+          "url": "https://open.spotify.com/artist/0XvPb0oAzv868CzXCOea5o"
+        }
+      ],
+      "duration_ms": 262392,
+      "name": "Plaaspad",
+      "url": "https://open.spotify.com/track/4IfLsmuPj10yIMYSJED5XJ"
+    },
+    {
+      "added_at": "2026-11-19 22:00:35",
+      "album": {
+        "name": "Negentien",
+        "url": "https://open.spotify.com/album/33nVnAcpPhKsjJhFnTzpbO"
+      },
+      "artists": [
+        {
+          "name": "Riaan Benad\u00e9",
+          "url": "https://open.spotify.com/artist/7aijVRJ1wOqmLs6NucdtB7"
+        }
+      ],
+      "duration_ms": 178550,
+      "name": "Negentien",
+      "url": "https://open.spotify.com/track/34V0dGRC9l3rxdga0OjvnY"
+    },
+    {
+      "added_at": "2026-10-15 22:02:00",
+      "album": {
+        "name": "Jy Sallie",
+        "url": "https://open.spotify.com/album/1ZxC9DLDKrrzH7JMgTd3Xf"
+      },
+      "artists": [
+        {
+          "name": "Appel",
+          "url": "https://open.spotify.com/artist/69q4xfNrz04VhJdTQHGUjd"
+        },
+        {
+          "name": "Ichnus",
+          "url": "https://open.spotify.com/artist/5Pamvs0AxFSiSB3YkeAIXT"
+        }
+      ],
+      "duration_ms": 184000,
+      "name": "Jy Sallie",
+      "url": "https://open.spotify.com/track/0wyPoe0x4gUNb8iy0J0U1N"
+    },
+    {
+      "added_at": "2026-12-10 22:00:10",
+      "album": {
+        "name": "Die Son Se Spoor",
+        "url": "https://open.spotify.com/album/6Kav3HGV6r4WzJipchNeCQ"
+      },
+      "artists": [
+        {
+          "name": "Christiaan Baartman",
+          "url": "https://open.spotify.com/artist/5egE9ZcFwzNSANzupQrcYQ"
+        }
+      ],
+      "duration_ms": 145679,
+      "name": "Die Son Se Spoor",
+      "url": "https://open.spotify.com/track/1WaAGQ0KVSuPePSFE4M0Mg"
+    },
+    {
+      "added_at": "2026-12-10 22:00:10",
+      "album": {
+        "name": "As Ek Dink Aan Jou",
+        "url": "https://open.spotify.com/album/4s5SDILFjefqjkBxy9rw0o"
+      },
+      "artists": [
+        {
+          "name": "Vreemd",
+          "url": "https://open.spotify.com/artist/7gt2Aq05d6WndIlXkMUzh9"
+        }
+      ],
+      "duration_ms": 190122,
+      "name": "As Ek Dink Aan Jou",
+      "url": "https://open.spotify.com/track/4FlJ0LRRJrtDG4Fs2ifYMc"
+    },
+    {
+      "added_at": "2026-12-10 22:00:10",
+      "album": {
+        "name": "Good Girl",
+        "url": "https://open.spotify.com/album/4RCsFe2BxmHZ2BBWzXi8Lu"
+      },
+      "artists": [
+        {
+          "name": "Simeon Kriel",
+          "url": "https://open.spotify.com/artist/6gMmN8h1L9X9H6dVllgltp"
+        }
+      ],
+      "duration_ms": 208284,
+      "name": "Good Girl",
+      "url": "https://open.spotify.com/track/7ESuyxsFi0sdGMBrNZbKdL"
+    },
+    {
       "added_at": "2026-12-04 04:21:16",
       "album": {
         "name": "Donderweer",
@@ -403,22 +559,6 @@
       "duration_ms": 198561,
       "name": "Sonskyn",
       "url": "https://open.spotify.com/track/5YAbFab4z4hBahy0Hsy1Bb"
-    },
-    {
-      "added_at": "2026-11-19 22:00:35",
-      "album": {
-        "name": "Negentien",
-        "url": "https://open.spotify.com/album/33nVnAcpPhKsjJhFnTzpbO"
-      },
-      "artists": [
-        {
-          "name": "Riaan Benad\u00e9",
-          "url": "https://open.spotify.com/artist/7aijVRJ1wOqmLs6NucdtB7"
-        }
-      ],
-      "duration_ms": 178550,
-      "name": "Negentien",
-      "url": "https://open.spotify.com/track/34V0dGRC9l3rxdga0OjvnY"
     },
     {
       "added_at": "2026-12-04 04:21:16",
@@ -525,6 +665,22 @@
       "url": "https://open.spotify.com/track/2Q9oHHoYcFNipqMSimLUkD"
     },
     {
+      "added_at": "2026-12-17 22:00:10",
+      "album": {
+        "name": "Petrol Op Die Vuur Acoustic",
+        "url": "https://open.spotify.com/album/2ytpiD9V9VcDq4kidj9Jvu"
+      },
+      "artists": [
+        {
+          "name": "Deon Human",
+          "url": "https://open.spotify.com/artist/4YqDKz5lbqNI4NR8RYkGx3"
+        }
+      ],
+      "duration_ms": 148951,
+      "name": "Petrol Op Die Vuur Acoustic",
+      "url": "https://open.spotify.com/track/4q1ZCcbyXXiLHTZ9UH2PX4"
+    },
+    {
       "added_at": "2026-11-19 22:00:35",
       "album": {
         "name": "Storm Om My",
@@ -539,6 +695,26 @@
       "duration_ms": 206869,
       "name": "Storm Om My",
       "url": "https://open.spotify.com/track/4908HtQGtbXCbvjbb5Xmcf"
+    },
+    {
+      "added_at": "2026-12-17 22:00:10",
+      "album": {
+        "name": "Oppi Loose",
+        "url": "https://open.spotify.com/album/5Sltuoq8S1F6OBav2yaVDB"
+      },
+      "artists": [
+        {
+          "name": "Epidemi",
+          "url": "https://open.spotify.com/artist/4mb93T3CWJd1pKp2XAsp9K"
+        },
+        {
+          "name": "ZhouD",
+          "url": "https://open.spotify.com/artist/1bzVnMTlEUmdoUsft6XALX"
+        }
+      ],
+      "duration_ms": 260179,
+      "name": "Oppi Loose",
+      "url": "https://open.spotify.com/track/2Jpnc2FJrQPoAnsGaOer66"
     },
     {
       "added_at": "2026-11-26 22:00:27",
@@ -557,6 +733,22 @@
       "url": "https://open.spotify.com/track/3ITz6emMO0xgn6XWxwELPT"
     },
     {
+      "added_at": "2026-12-17 22:00:10",
+      "album": {
+        "name": "In My Tjops",
+        "url": "https://open.spotify.com/album/0cALD7QjGtSZWIha52Ht2K"
+      },
+      "artists": [
+        {
+          "name": "Klaas Zaberman en die Nie-reisende Reserwes",
+          "url": "https://open.spotify.com/artist/4H6OMdEui2kMQ4FAMFM3aA"
+        }
+      ],
+      "duration_ms": 188108,
+      "name": "In My Tjops",
+      "url": "https://open.spotify.com/track/3kzl7sKUzCK3gen7BA6GAU"
+    },
+    {
       "added_at": "2026-10-29 22:00:25",
       "album": {
         "name": "Heupe",
@@ -573,6 +765,22 @@
       "url": "https://open.spotify.com/track/5UhybGE85NzDTmrXz1gcQ0"
     },
     {
+      "added_at": "2026-12-17 22:00:10",
+      "album": {
+        "name": "Darling Straat",
+        "url": "https://open.spotify.com/album/16nID9GQZkMDvcMpSP0z4B"
+      },
+      "artists": [
+        {
+          "name": "Christiaan Schlebusch",
+          "url": "https://open.spotify.com/artist/7M7MCB9X0bJIFrkbqwB2is"
+        }
+      ],
+      "duration_ms": 223000,
+      "name": "Darling Straat",
+      "url": "https://open.spotify.com/track/47GvXBIFZIloaIHOltVaEg"
+    },
+    {
       "added_at": "2026-12-10 22:00:10",
       "album": {
         "name": "Lekker Kuier",
@@ -587,6 +795,22 @@
       "duration_ms": 182079,
       "name": "Lekker Kuier",
       "url": "https://open.spotify.com/track/7I5bBYq26tojt4BIKLUxVH"
+    },
+    {
+      "added_at": "2026-12-17 22:00:10",
+      "album": {
+        "name": "Vanaf Vreemdelinge",
+        "url": "https://open.spotify.com/album/57zvrKXCJBrZw43IUwH7Bc"
+      },
+      "artists": [
+        {
+          "name": "Siklus",
+          "url": "https://open.spotify.com/artist/7bk6pvA7GKYb9g60cudGJs"
+        }
+      ],
+      "duration_ms": 238800,
+      "name": "Vanaf Vreemdelinge",
+      "url": "https://open.spotify.com/track/4MByQJ9KMcdqyWnJ2mZRpD"
     },
     {
       "added_at": "2026-11-19 22:00:35",
@@ -609,6 +833,22 @@
       "url": "https://open.spotify.com/track/65e0IZMa4RsOQBiuo4oTZQ"
     },
     {
+      "added_at": "2026-12-17 22:00:10",
+      "album": {
+        "name": "Tusen-In Kind",
+        "url": "https://open.spotify.com/album/1f17FAwvpiYRgUka469bUW"
+      },
+      "artists": [
+        {
+          "name": "Felecia Pretorius",
+          "url": "https://open.spotify.com/artist/1CIGVRZkaalHIJ4TUxfSbB"
+        }
+      ],
+      "duration_ms": 191078,
+      "name": "Tusen-In Kind",
+      "url": "https://open.spotify.com/track/5RlSUKKtDxAbOuwJN9e4Qr"
+    },
+    {
       "added_at": "2026-12-10 22:00:10",
       "album": {
         "name": "Rean\u00e9",
@@ -623,6 +863,22 @@
       "duration_ms": 188480,
       "name": "Rean\u00e9",
       "url": "https://open.spotify.com/track/7LL7M3y3COAW6Atuy6Uxxv"
+    },
+    {
+      "added_at": "2026-12-17 22:00:10",
+      "album": {
+        "name": "V\u00ear V\u00ear Weg",
+        "url": "https://open.spotify.com/album/66md4bDuY3vmGWqmvwwGgF"
+      },
+      "artists": [
+        {
+          "name": "Jammer",
+          "url": "https://open.spotify.com/artist/4fFAhBaPkNqlELaWEY9jHf"
+        }
+      ],
+      "duration_ms": 125358,
+      "name": "V\u00ear V\u00ear Weg",
+      "url": "https://open.spotify.com/track/7uJN8sQmKIVjwP86zD5VAs"
     },
     {
       "added_at": "2026-11-19 22:00:35",
@@ -641,24 +897,20 @@
       "url": "https://open.spotify.com/track/0NZpM596JZOd1LxZMEaRZS"
     },
     {
-      "added_at": "2026-12-10 22:00:10",
+      "added_at": "2026-12-17 22:00:10",
       "album": {
-        "name": "Vetrou Op U",
-        "url": "https://open.spotify.com/album/0vunfJaXfTG1RE32OD6ot4"
+        "name": "Jou Desember",
+        "url": "https://open.spotify.com/album/26osE2BIT4IdN3DpBYArWj"
       },
       "artists": [
         {
-          "name": "Shaundeon",
-          "url": "https://open.spotify.com/artist/3OWuXvNmyinfU2eHTwmHjb"
-        },
-        {
-          "name": "Hemelbesem",
-          "url": "https://open.spotify.com/artist/5Pr0flTHCss5eAWNBPwcpe"
+          "name": "Fragment 13",
+          "url": "https://open.spotify.com/artist/3UrYAJ9fO2Qexzxvf6agnI"
         }
       ],
-      "duration_ms": 207500,
-      "name": "Vetrou Op U",
-      "url": "https://open.spotify.com/track/3y0Y8DwgBGSQSz7GA6LD26"
+      "duration_ms": 148320,
+      "name": "Jou Desember",
+      "url": "https://open.spotify.com/track/6bXjo89RkBGPbTMDI4c46B"
     },
     {
       "added_at": "2026-11-12 22:00:37",
@@ -709,22 +961,6 @@
       "url": "https://open.spotify.com/track/2oFxJCqK5dpoE0p0pIeMoC"
     },
     {
-      "added_at": "2026-12-10 22:00:10",
-      "album": {
-        "name": "HANNA HANNA",
-        "url": "https://open.spotify.com/album/56C7xIPHp8wiVd4cW84BHw"
-      },
-      "artists": [
-        {
-          "name": "Tatum",
-          "url": "https://open.spotify.com/artist/3177FcyIUM43NTARj2BABz"
-        }
-      ],
-      "duration_ms": 265557,
-      "name": "HANNA HANNA",
-      "url": "https://open.spotify.com/track/6lzwT4uKSbrGQHBnpkQqPk"
-    },
-    {
       "added_at": "2026-11-05 22:00:33",
       "album": {
         "name": "Jonk en Jeukerig",
@@ -741,58 +977,6 @@
       "url": "https://open.spotify.com/track/1P2ZiEQl8xftPDINwEKbny"
     },
     {
-      "added_at": "2026-12-10 22:00:10",
-      "album": {
-        "name": "doodloop!!!",
-        "url": "https://open.spotify.com/album/5WIzQQBoa8ifb5uaWTmqAg"
-      },
-      "artists": [
-        {
-          "name": "John Conrad",
-          "url": "https://open.spotify.com/artist/5V1MTbOqYzsPMDdP5biM01"
-        }
-      ],
-      "duration_ms": 183414,
-      "name": "doodloop!!!",
-      "url": "https://open.spotify.com/track/6EtFhhQyNUMRHULp1eyDxt"
-    },
-    {
-      "added_at": "2026-10-15 22:02:00",
-      "album": {
-        "name": "Jy Sallie",
-        "url": "https://open.spotify.com/album/1ZxC9DLDKrrzH7JMgTd3Xf"
-      },
-      "artists": [
-        {
-          "name": "Appel",
-          "url": "https://open.spotify.com/artist/69q4xfNrz04VhJdTQHGUjd"
-        },
-        {
-          "name": "Ichnus",
-          "url": "https://open.spotify.com/artist/5Pamvs0AxFSiSB3YkeAIXT"
-        }
-      ],
-      "duration_ms": 184000,
-      "name": "Jy Sallie",
-      "url": "https://open.spotify.com/track/0wyPoe0x4gUNb8iy0J0U1N"
-    },
-    {
-      "added_at": "2026-12-10 22:00:10",
-      "album": {
-        "name": "Mona Lisa",
-        "url": "https://open.spotify.com/album/5NznJJbxpUgZx722QJlt9a"
-      },
-      "artists": [
-        {
-          "name": "Neil Sandilands",
-          "url": "https://open.spotify.com/artist/7eCE8m0v9oiCKytWHtzukY"
-        }
-      ],
-      "duration_ms": 215520,
-      "name": "Mona Lisa",
-      "url": "https://open.spotify.com/track/0lJW5xVeJHmdKdPfzZO6Ky"
-    },
-    {
       "added_at": "2026-11-05 22:00:33",
       "album": {
         "name": "Bliksem Dit Gaan Seer Wees",
@@ -807,82 +991,6 @@
       "duration_ms": 211850,
       "name": "Bliksem Dit Gaan Seer Wees",
       "url": "https://open.spotify.com/track/5hipayHuw2KkdQJkYKzp5E"
-    },
-    {
-      "added_at": "2026-12-10 22:00:10",
-      "album": {
-        "name": "Nog Local",
-        "url": "https://open.spotify.com/album/3vY8zWil1nFrOXMrwm64bO"
-      },
-      "artists": [
-        {
-          "name": "denzel the artist",
-          "url": "https://open.spotify.com/artist/78O1TfiQDi4gxw8luklwxR"
-        },
-        {
-          "name": "Shaney Jay",
-          "url": "https://open.spotify.com/artist/1q95EBYcea3p624dJytDFh"
-        }
-      ],
-      "duration_ms": 192000,
-      "name": "Nog Local",
-      "url": "https://open.spotify.com/track/7xE9dCQiHnCrZbIxO0pGHr"
-    },
-    {
-      "added_at": "2026-11-26 22:00:27",
-      "album": {
-        "name": "Ek Try Verander",
-        "url": "https://open.spotify.com/album/7IxkWxos7HOT3FK9jdy91t"
-      },
-      "artists": [
-        {
-          "name": "Tino",
-          "url": "https://open.spotify.com/artist/2WPBTmVoNyQTylZiz2zu36"
-        }
-      ],
-      "duration_ms": 215597,
-      "name": "Ek Try Verander",
-      "url": "https://open.spotify.com/track/326LgV4zpOyCCZsfeda1Jx"
-    },
-    {
-      "added_at": "2026-12-10 22:00:10",
-      "album": {
-        "name": "Regstreeks by Pariah Studios",
-        "url": "https://open.spotify.com/album/0owuezIfLfJqjcf9Whwt12"
-      },
-      "artists": [
-        {
-          "name": "Kaart Blaansje",
-          "url": "https://open.spotify.com/artist/7eKE04GW2tJo88RDcw7sP9"
-        }
-      ],
-      "duration_ms": 175453,
-      "name": "Wys My",
-      "url": "https://open.spotify.com/track/4bm4Fbv0G1Rqol3j6d3ZTc"
-    },
-    {
-      "added_at": "2026-11-26 22:00:27",
-      "album": {
-        "name": "Geraas",
-        "url": "https://open.spotify.com/album/1prYwehy76TTkRmgGfcLef"
-      },
-      "artists": [
-        {
-          "name": "Ampie",
-          "url": "https://open.spotify.com/artist/05OlCJb6VjFEHPiCfwTCZx"
-        },
-        {
-          "name": "Coenie Naude",
-          "url": "https://open.spotify.com/artist/6XNhIqAENeuAS9mfdNA1eF"
-        },
-        {
-          "name": "Dan Patlansky",
-          "url": "https://open.spotify.com/artist/3awgCNpBPrMUtU6dxRLVF5"
-        }
-      ],
-      "duration_ms": 179646,
-      "name": "Geraas",
-      "url": "https://open.spotify.com/track/5LD0EBj1uxohnFsXNsvQ41"
     },
     {
       "added_at": "2026-11-26 22:00:27",
@@ -919,22 +1027,6 @@
       "duration_ms": 178251,
       "name": "Net Jy",
       "url": "https://open.spotify.com/track/4jNcu2VwuhYdksXdRtXimR"
-    },
-    {
-      "added_at": "2026-11-26 22:00:27",
-      "album": {
-        "name": "Hartenbos My Nou",
-        "url": "https://open.spotify.com/album/75PRNC2NFlRKfVyY0LaAM1"
-      },
-      "artists": [
-        {
-          "name": "Fanus Pienaar",
-          "url": "https://open.spotify.com/artist/3L3YdChQhiqC36EgmDuUge"
-        }
-      ],
-      "duration_ms": 202773,
-      "name": "Hartenbos My Nou",
-      "url": "https://open.spotify.com/track/2VRHQ81GUE1pEibhB8nQFE"
     },
     {
       "added_at": "2026-11-19 22:00:35",
@@ -985,22 +1077,6 @@
       "url": "https://open.spotify.com/track/4VMmyetGxD6qI1ufaN4Q92"
     },
     {
-      "added_at": "2026-11-19 22:00:35",
-      "album": {
-        "name": "Hou Aan Droom",
-        "url": "https://open.spotify.com/album/2RKRcLQ5JmDFur5htMOTP8"
-      },
-      "artists": [
-        {
-          "name": "Hendr\u00e9 Baard",
-          "url": "https://open.spotify.com/artist/6NDra2KqYUcKw8ARhvbf9R"
-        }
-      ],
-      "duration_ms": 220000,
-      "name": "Baie Klein",
-      "url": "https://open.spotify.com/track/3ICNpLe4Rrf4TigYRuf12U"
-    },
-    {
       "added_at": "2026-11-12 22:00:37",
       "album": {
         "name": "Sorry Oom",
@@ -1015,22 +1091,6 @@
       "duration_ms": 152934,
       "name": "Sorry Oom",
       "url": "https://open.spotify.com/track/6EqZOxqlK1SKiZsPqdUM6e"
-    },
-    {
-      "added_at": "2026-12-04 04:21:16",
-      "album": {
-        "name": "Kruispad",
-        "url": "https://open.spotify.com/album/4AcQbCsXHEqxN8DdevvjbS"
-      },
-      "artists": [
-        {
-          "name": "RAAF",
-          "url": "https://open.spotify.com/artist/66vg0qEPZEfpw4hZcrzsGi"
-        }
-      ],
-      "duration_ms": 371202,
-      "name": "Kruispad",
-      "url": "https://open.spotify.com/track/16WvxcWwG3Op0hIclKRLrO"
     },
     {
       "added_at": "2026-11-05 22:00:33",
@@ -1095,26 +1155,6 @@
       "duration_ms": 178389,
       "name": "Haat My",
       "url": "https://open.spotify.com/track/1SDp4QdrXAe7WoiM33CSgW"
-    },
-    {
-      "added_at": "2026-11-05 22:00:33",
-      "album": {
-        "name": "Wie Vang My?",
-        "url": "https://open.spotify.com/album/4RMLcjHukExQ8Spu5g3LZd"
-      },
-      "artists": [
-        {
-          "name": "Posduif",
-          "url": "https://open.spotify.com/artist/0BIs8iCsPrho1IZMdse349"
-        },
-        {
-          "name": "Liezel Pieters",
-          "url": "https://open.spotify.com/artist/3Wk4aDwlH1CsErepTTZVe4"
-        }
-      ],
-      "duration_ms": 243098,
-      "name": "Wie Vang My?",
-      "url": "https://open.spotify.com/track/7dTS03v6rIBNXHmivpSzZn"
     },
     {
       "added_at": "2026-12-04 04:21:16",
@@ -1187,38 +1227,6 @@
     {
       "added_at": "2026-11-12 22:00:37",
       "album": {
-        "name": "O\u00eb Toe",
-        "url": "https://open.spotify.com/album/1Z5pSVfx1wC0vxrCzGR3Eg"
-      },
-      "artists": [
-        {
-          "name": "Dian Roux",
-          "url": "https://open.spotify.com/artist/4BEqu4XnNSCazGvgtSYbOo"
-        }
-      ],
-      "duration_ms": 250000,
-      "name": "O\u00eb Toe",
-      "url": "https://open.spotify.com/track/1Sv2FaAT6xzeHWbxR07cso"
-    },
-    {
-      "added_at": "2026-11-12 22:00:37",
-      "album": {
-        "name": "Vergeet Om Jou Te Mis",
-        "url": "https://open.spotify.com/album/4T3B0ThdLhTwDEdUZD8YkJ"
-      },
-      "artists": [
-        {
-          "name": "Anke Coetzer",
-          "url": "https://open.spotify.com/artist/3lmXQYyzwPahQXSfSo2dLt"
-        }
-      ],
-      "duration_ms": 182159,
-      "name": "Vergeet Om Jou Te Mis",
-      "url": "https://open.spotify.com/track/3yithTi7I0RwVAnVOmgKu5"
-    },
-    {
-      "added_at": "2026-11-12 22:00:37",
-      "album": {
         "name": "Roadtrip",
         "url": "https://open.spotify.com/album/3mToKB95tBSiWa4YXBotGn"
       },
@@ -1231,54 +1239,6 @@
       "duration_ms": 220567,
       "name": "Kremetart Hart",
       "url": "https://open.spotify.com/track/6tjvXNLHHTmYicEkkhAt5N"
-    },
-    {
-      "added_at": "2026-11-05 22:00:33",
-      "album": {
-        "name": "Domino's",
-        "url": "https://open.spotify.com/album/1dFrnHphjgWqKl615w54zP"
-      },
-      "artists": [
-        {
-          "name": "Irene-Louise Van Wyk",
-          "url": "https://open.spotify.com/artist/1PwYXOqnII5oWshOTTClma"
-        }
-      ],
-      "duration_ms": 188512,
-      "name": "Domino's",
-      "url": "https://open.spotify.com/track/33mudEDFxkwC64rGcfnP9D"
-    },
-    {
-      "added_at": "2026-11-05 22:00:33",
-      "album": {
-        "name": "Naweek Daar Buite",
-        "url": "https://open.spotify.com/album/0HJtAivb9bejmvsNNWs2Fi"
-      },
-      "artists": [
-        {
-          "name": "Jan Rhaap",
-          "url": "https://open.spotify.com/artist/7bP0numRTX2XfsvgxsmD4r"
-        }
-      ],
-      "duration_ms": 169053,
-      "name": "Naweek Daar Buite",
-      "url": "https://open.spotify.com/track/4fF196TtGMLC5oOroQjS9E"
-    },
-    {
-      "added_at": "2026-11-12 22:00:37",
-      "album": {
-        "name": "Mooi Maar Gevaarlik",
-        "url": "https://open.spotify.com/album/69ESjjM7npX3NKMJKbspzp"
-      },
-      "artists": [
-        {
-          "name": "Pieter Pruis",
-          "url": "https://open.spotify.com/artist/4QCYH75el0MiapfairqJEc"
-        }
-      ],
-      "duration_ms": 166956,
-      "name": "Mooi Maar Gevaarlik",
-      "url": "https://open.spotify.com/track/3IX8aX46kuNnNmB91wW2da"
     },
     {
       "added_at": "2026-11-05 22:00:33",
@@ -1297,58 +1257,6 @@
       "url": "https://open.spotify.com/track/6uiXWFsLRrCfIyFhcYSjav"
     },
     {
-      "added_at": "2026-11-05 22:00:33",
-      "album": {
-        "name": "Wegholtrein",
-        "url": "https://open.spotify.com/album/616NMaIkCVnmWB2Hs6opC7"
-      },
-      "artists": [
-        {
-          "name": "John Rock Prophet",
-          "url": "https://open.spotify.com/artist/00UBWcI4O1TYxYXKrc7Fbw"
-        }
-      ],
-      "duration_ms": 165403,
-      "name": "Wegholtrein",
-      "url": "https://open.spotify.com/track/0BMa1RVKFrq2tBi3DVMwly"
-    },
-    {
-      "added_at": "2026-10-22 22:01:30",
-      "album": {
-        "name": "Sewe Oseane",
-        "url": "https://open.spotify.com/album/7MY4ypvxF39gypPpCwbH4k"
-      },
-      "artists": [
-        {
-          "name": "Andriette",
-          "url": "https://open.spotify.com/artist/7bnm6q08SwpVAs76TGUj1P"
-        },
-        {
-          "name": "Steve Hofmeyr",
-          "url": "https://open.spotify.com/artist/3XYaWzAVTUeNetMigezvS5"
-        }
-      ],
-      "duration_ms": 213203,
-      "name": "Sewe Oseane",
-      "url": "https://open.spotify.com/track/3lwh4WrRZ9jZ6HmBgLAC6M"
-    },
-    {
-      "added_at": "2026-10-29 22:00:25",
-      "album": {
-        "name": "Vlugteling",
-        "url": "https://open.spotify.com/album/6bmbl1gbnzMfYDqSRiUNuj"
-      },
-      "artists": [
-        {
-          "name": "Die Heuwels Fantasties",
-          "url": "https://open.spotify.com/artist/0FrkoXLOCHCWfMXw10Apxb"
-        }
-      ],
-      "duration_ms": 228771,
-      "name": "Vlugteling",
-      "url": "https://open.spotify.com/track/6rhIzSp4KslsMpEUtTLgdj"
-    },
-    {
       "added_at": "2026-10-29 22:00:25",
       "album": {
         "name": "Skree Vir Jou",
@@ -1363,54 +1271,6 @@
       "duration_ms": 167911,
       "name": "Skree Vir Jou",
       "url": "https://open.spotify.com/track/4TabC9SwQxBNUmUjwCrbXb"
-    },
-    {
-      "added_at": "2026-10-29 22:00:25",
-      "album": {
-        "name": "Ek Kort Jou",
-        "url": "https://open.spotify.com/album/0zYjgRcv4TTaidvZFu0rnR"
-      },
-      "artists": [
-        {
-          "name": "Skemer",
-          "url": "https://open.spotify.com/artist/0TGRaUc5Mdji6yvcZqnkjW"
-        }
-      ],
-      "duration_ms": 224500,
-      "name": "Ek Kort Jou",
-      "url": "https://open.spotify.com/track/1fqQQznJSL6xEa9cvy3PMQ"
-    },
-    {
-      "added_at": "2026-11-05 22:00:33",
-      "album": {
-        "name": "Tot Die Einde Toe",
-        "url": "https://open.spotify.com/album/46CBFgZrBUWEXehBgBM3tg"
-      },
-      "artists": [
-        {
-          "name": "Ernie Bates",
-          "url": "https://open.spotify.com/artist/6hZNkzBJYxrd7td7zupUG3"
-        }
-      ],
-      "duration_ms": 193488,
-      "name": "Tot Die Einde Toe",
-      "url": "https://open.spotify.com/track/724NcYXlcnJnXNQBIkuuOY"
-    },
-    {
-      "added_at": "2026-10-15 22:02:00",
-      "album": {
-        "name": "Ek Val",
-        "url": "https://open.spotify.com/album/5Lu60ymWfVd0qinu2IZgiU"
-      },
-      "artists": [
-        {
-          "name": "Die Piesangskille",
-          "url": "https://open.spotify.com/artist/0ziQukaJM4x6Wgus61oFrS"
-        }
-      ],
-      "duration_ms": 178290,
-      "name": "Ek Val",
-      "url": "https://open.spotify.com/track/3TRXjj5LyijhaeJOcZ3xig"
     },
     {
       "added_at": "2026-10-15 22:02:00",
@@ -1431,90 +1291,6 @@
       "duration_ms": 225840,
       "name": "Stadig",
       "url": "https://open.spotify.com/track/0CYKkA90kXsGRV5xLrWX6L"
-    },
-    {
-      "added_at": "2026-10-15 22:02:00",
-      "album": {
-        "name": "Wela-Kapela",
-        "url": "https://open.spotify.com/album/1jZzMoza90aTm04f7L4r7t"
-      },
-      "artists": [
-        {
-          "name": "FATMAN",
-          "url": "https://open.spotify.com/artist/1eFYCrnsw8F26Wp5CTUxB3"
-        }
-      ],
-      "duration_ms": 186392,
-      "name": "Wela-Kapela",
-      "url": "https://open.spotify.com/track/0iTXVjXbEnMtllItUYYx9t"
-    },
-    {
-      "added_at": "2026-10-15 22:02:00",
-      "album": {
-        "name": "Meisie Meisie",
-        "url": "https://open.spotify.com/album/3ZMSkGMMDwL8JsKaTd8f5R"
-      },
-      "artists": [
-        {
-          "name": "Kurt Darren",
-          "url": "https://open.spotify.com/artist/3fFoaTI85WuaVkSMUxeYRd"
-        },
-        {
-          "name": "Zaan Sonnekus",
-          "url": "https://open.spotify.com/artist/1QsjWZGFjaIYKyvxaQUJuR"
-        }
-      ],
-      "duration_ms": 213688,
-      "name": "Meisie Meisie",
-      "url": "https://open.spotify.com/track/5R1old1VkxFZu468PhPGwy"
-    },
-    {
-      "added_at": "2026-10-15 22:02:00",
-      "album": {
-        "name": "Lyntjies",
-        "url": "https://open.spotify.com/album/4CfHkz7nIum5wLQiK0rn5j"
-      },
-      "artists": [
-        {
-          "name": "Bernice West",
-          "url": "https://open.spotify.com/artist/6ZerjgcGZc6DofpCTZu3xx"
-        }
-      ],
-      "duration_ms": 157200,
-      "name": "Lyntjies",
-      "url": "https://open.spotify.com/track/7j1ccXk9AmuU5xtY63aKuu"
-    },
-    {
-      "added_at": "2026-10-29 22:00:25",
-      "album": {
-        "name": "Spasies",
-        "url": "https://open.spotify.com/album/1km1JQP5ML9kvllFlpbe7t"
-      },
-      "artists": [
-        {
-          "name": "Ryk Kleinhans",
-          "url": "https://open.spotify.com/artist/7Mqa0OsJfdlr4CrKGah5NV"
-        }
-      ],
-      "duration_ms": 191688,
-      "name": "Spasies",
-      "url": "https://open.spotify.com/track/3tXKSbUcpQeev7YOAiRyge"
-    },
-    {
-      "added_at": "2026-10-29 22:00:25",
-      "album": {
-        "name": "Padvat",
-        "url": "https://open.spotify.com/album/5kV1ajcqAfpBOuHkuYDfB7"
-      },
-      "artists": [
-        {
-          "name": "Smelt",
-          "url": "https://open.spotify.com/artist/7kjwUUir00CWfPECckME7v"
-        }
-      ],
-      "duration_ms": 153033,
-      "name": "Padvat",
-      "url": "https://open.spotify.com/track/6uU3jGrOO7nLfMtAzhfMmI"
     },
     {
       "added_at": "2026-10-23 06:30:44",
@@ -1563,118 +1339,6 @@
       "duration_ms": 167089,
       "name": "Slegte Dag Om 'n Dop Te Wees",
       "url": "https://open.spotify.com/track/0vJOipQhGr4o3yyO7JKu9n"
-    },
-    {
-      "added_at": "2026-10-15 22:02:00",
-      "album": {
-        "name": "Op Ys",
-        "url": "https://open.spotify.com/album/5qnJYD0p1mAqVWjTcD8sq8"
-      },
-      "artists": [
-        {
-          "name": "Ollyvans",
-          "url": "https://open.spotify.com/artist/5mUamRbK8IVMSh1fr8OzWq"
-        }
-      ],
-      "duration_ms": 183750,
-      "name": "Op Ys",
-      "url": "https://open.spotify.com/track/6ht2MvReGvkAEqYggMK0VX"
-    },
-    {
-      "added_at": "2026-10-15 22:02:00",
-      "album": {
-        "name": "Bly",
-        "url": "https://open.spotify.com/album/1Ve6jpxrrRd72gJLvesPLo"
-      },
-      "artists": [
-        {
-          "name": "Karlien Van Jaarsveld",
-          "url": "https://open.spotify.com/artist/25SUuR1e32ukcdYldmAyp5"
-        }
-      ],
-      "duration_ms": 213203,
-      "name": "Bly",
-      "url": "https://open.spotify.com/track/3iyCUYTzeDwnqi64qzJLxB"
-    },
-    {
-      "added_at": "2026-10-15 22:02:00",
-      "album": {
-        "name": "Roer My",
-        "url": "https://open.spotify.com/album/117LCSXnzH3cs8NqtriVVX"
-      },
-      "artists": [
-        {
-          "name": "Ricus Nel",
-          "url": "https://open.spotify.com/artist/7Mhp3513Ydxqu2u1JMiQFg"
-        }
-      ],
-      "duration_ms": 187912,
-      "name": "Roer My",
-      "url": "https://open.spotify.com/track/4uGhve33c5Xone3SWD2rWM"
-    },
-    {
-      "added_at": "2026-10-15 22:02:00",
-      "album": {
-        "name": "Hou My Vas",
-        "url": "https://open.spotify.com/album/5IhQDPva7O3Y2WTPvZM2T0"
-      },
-      "artists": [
-        {
-          "name": "B+C",
-          "url": "https://open.spotify.com/artist/3K4syqj9H8aPFqQF65Nvi9"
-        }
-      ],
-      "duration_ms": 160588,
-      "name": "Hou My Vas",
-      "url": "https://open.spotify.com/track/0KrjRMWHPUbloDGOI7ljgr"
-    },
-    {
-      "added_at": "2026-10-15 22:02:00",
-      "album": {
-        "name": "Slat Hard!",
-        "url": "https://open.spotify.com/album/4LMBRoRRt71aIvrY1fLftg"
-      },
-      "artists": [
-        {
-          "name": "Franja Du Plessis",
-          "url": "https://open.spotify.com/artist/3GsEM7KApCMtRdlUrj1V41"
-        }
-      ],
-      "duration_ms": 193043,
-      "name": "Slat Hard!",
-      "url": "https://open.spotify.com/track/368Liqf6Dmt7nAlqBayViK"
-    },
-    {
-      "added_at": "2026-10-15 22:02:00",
-      "album": {
-        "name": "Zippo",
-        "url": "https://open.spotify.com/album/4s7MuhvpAEi8UjFk85YEzU"
-      },
-      "artists": [
-        {
-          "name": "ROUX",
-          "url": "https://open.spotify.com/artist/7DcOlr46gvsY4Mw9qIqzwZ"
-        }
-      ],
-      "duration_ms": 213679,
-      "name": "Zippo",
-      "url": "https://open.spotify.com/track/6wxS3pz5LQWFMByAQHJcOi"
-    },
-    {
-      "added_at": "2026-10-15 22:02:00",
-      "album": {
-        "name": "Vir Die Son",
-        "url": "https://open.spotify.com/album/1UTImZMj29h2IciSuq9Kk5"
-      },
-      "artists": [
-        {
-          "name": "Droomsindroom",
-          "url": "https://open.spotify.com/artist/36P4zQxOGCSabr44bXS8kW"
-        }
-      ],
-      "duration_ms": 204409,
-      "name": "Vir Die Son",
-      "url": "https://open.spotify.com/track/1Us7LmK5SCvFL0IKd8Yuiq"
     }
   ],
   "unique_name": "Nuwe Afrikaans",

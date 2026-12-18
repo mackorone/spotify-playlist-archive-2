@@ -1,12 +1,12 @@
 {
   "description": "Los mejores lentos del rock. Foto: Guasones",
-  "num_followers": 173571,
+  "num_followers": 173589,
   "original_name": "Baladas Rock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALrFzpHm/akG0LPaj1va8TbXY7Ir",
+  "snapshot_id": "AAAAAIodtPcmuKO6K4j6sc6ZR91CaoAf",
   "tracks": [
     {
       "added_at": "2026-12-11 03:00:50",
@@ -551,6 +551,22 @@
     {
       "added_at": "2026-12-11 03:00:50",
       "album": {
+        "name": "Otro D\u00eda en el Planeta Tierra",
+        "url": "https://open.spotify.com/album/4Q2jY2HQPZxGimNjoKFKaC"
+      },
+      "artists": [
+        {
+          "name": "Intoxicados",
+          "url": "https://open.spotify.com/artist/4VgvR7eu3k2T20mo6mXhXF"
+        }
+      ],
+      "duration_ms": 269011,
+      "name": "Fuiste lo mejor",
+      "url": "https://open.spotify.com/track/0pvHj0RHMGZ7JBOYh7Kmsk"
+    },
+    {
+      "added_at": "2026-12-11 03:00:50",
+      "album": {
         "name": "Locales Calientes",
         "url": "https://open.spotify.com/album/13d9lMGw8xFgzoWEZhIaLC"
       },
@@ -567,22 +583,6 @@
       "duration_ms": 247419,
       "name": "Tan Distintos",
       "url": "https://open.spotify.com/track/5lVxdKsJkQClhBLK7lfurE"
-    },
-    {
-      "added_at": "2026-12-11 03:00:50",
-      "album": {
-        "name": "Otro D\u00eda en el Planeta Tierra",
-        "url": "https://open.spotify.com/album/4Q2jY2HQPZxGimNjoKFKaC"
-      },
-      "artists": [
-        {
-          "name": "Intoxicados",
-          "url": "https://open.spotify.com/artist/4VgvR7eu3k2T20mo6mXhXF"
-        }
-      ],
-      "duration_ms": 269011,
-      "name": "Fuiste lo mejor",
-      "url": "https://open.spotify.com/track/0pvHj0RHMGZ7JBOYh7Kmsk"
     },
     {
       "added_at": "2026-12-11 03:00:50",
@@ -1311,22 +1311,6 @@
     {
       "added_at": "2026-12-11 03:00:50",
       "album": {
-        "name": "Pruebas de Contacto",
-        "url": "https://open.spotify.com/album/6UMI4aH8659Xm0U4Bg0us1"
-      },
-      "artists": [
-        {
-          "name": "Camionero",
-          "url": "https://open.spotify.com/artist/6mwXlhRao6ThMMjARoOTIc"
-        }
-      ],
-      "duration_ms": 154917,
-      "name": "MI ESQUELETO",
-      "url": "https://open.spotify.com/track/1rXy8BAsGR31095UBHxoSr"
-    },
-    {
-      "added_at": "2026-12-11 03:00:50",
-      "album": {
         "name": "Luz",
         "url": "https://open.spotify.com/album/4C6joZxFL6lTg6tJDE9N6o"
       },
@@ -1343,18 +1327,34 @@
     {
       "added_at": "2026-12-11 03:00:50",
       "album": {
-        "name": "Lo Mejor",
-        "url": "https://open.spotify.com/album/1eUGnfmBWoPfsNXUHQsMEL"
+        "name": "Pruebas de Contacto",
+        "url": "https://open.spotify.com/album/6UMI4aH8659Xm0U4Bg0us1"
       },
       "artists": [
         {
-          "name": "Conociendo Rusia",
-          "url": "https://open.spotify.com/artist/79R7PUc6T6j09G8mJzNml2"
+          "name": "Camionero",
+          "url": "https://open.spotify.com/artist/6mwXlhRao6ThMMjARoOTIc"
         }
       ],
-      "duration_ms": 250696,
-      "name": "Lo Mejor",
-      "url": "https://open.spotify.com/track/5VEcvQd59L5xKySsXAbJ6h"
+      "duration_ms": 154917,
+      "name": "MI ESQUELETO",
+      "url": "https://open.spotify.com/track/1rXy8BAsGR31095UBHxoSr"
+    },
+    {
+      "added_at": "2026-12-11 03:00:50",
+      "album": {
+        "name": "Ella",
+        "url": "https://open.spotify.com/album/0o29eImdlk0jJDyXGtjVhm"
+      },
+      "artists": [
+        {
+          "name": "Estelares",
+          "url": "https://open.spotify.com/artist/6Nm62oNQCdPxVoiQtFSksF"
+        }
+      ],
+      "duration_ms": 254882,
+      "name": "Ella",
+      "url": "https://open.spotify.com/track/03rP1rTGhyN1ilrkipznem"
     },
     {
       "added_at": "2026-12-11 03:00:50",
@@ -1375,18 +1375,18 @@
     {
       "added_at": "2026-12-11 03:00:50",
       "album": {
-        "name": "Ella",
-        "url": "https://open.spotify.com/album/0o29eImdlk0jJDyXGtjVhm"
+        "name": "Lo Mejor",
+        "url": "https://open.spotify.com/album/1eUGnfmBWoPfsNXUHQsMEL"
       },
       "artists": [
         {
-          "name": "Estelares",
-          "url": "https://open.spotify.com/artist/6Nm62oNQCdPxVoiQtFSksF"
+          "name": "Conociendo Rusia",
+          "url": "https://open.spotify.com/artist/79R7PUc6T6j09G8mJzNml2"
         }
       ],
-      "duration_ms": 254882,
-      "name": "Ella",
-      "url": "https://open.spotify.com/track/03rP1rTGhyN1ilrkipznem"
+      "duration_ms": 250696,
+      "name": "Lo Mejor",
+      "url": "https://open.spotify.com/track/5VEcvQd59L5xKySsXAbJ6h"
     },
     {
       "added_at": "2026-12-11 03:00:50",
@@ -1427,6 +1427,22 @@
     {
       "added_at": "2026-12-11 03:00:50",
       "album": {
+        "name": "Los Lobos",
+        "url": "https://open.spotify.com/album/6eE0K6iXOBrNTXHBahxCaP"
+      },
+      "artists": [
+        {
+          "name": "Estelares",
+          "url": "https://open.spotify.com/artist/6Nm62oNQCdPxVoiQtFSksF"
+        }
+      ],
+      "duration_ms": 217805,
+      "name": "Te Enfadas",
+      "url": "https://open.spotify.com/track/0gTNja0vnCU8Y1WNovBn2x"
+    },
+    {
+      "added_at": "2026-12-11 03:00:50",
+      "album": {
         "name": "Lo Que Perd\u00ed",
         "url": "https://open.spotify.com/album/5X8boMzLF3YUicrW48gHf6"
       },
@@ -1459,22 +1475,6 @@
     {
       "added_at": "2026-12-11 03:00:50",
       "album": {
-        "name": "Los Lobos",
-        "url": "https://open.spotify.com/album/6eE0K6iXOBrNTXHBahxCaP"
-      },
-      "artists": [
-        {
-          "name": "Estelares",
-          "url": "https://open.spotify.com/artist/6Nm62oNQCdPxVoiQtFSksF"
-        }
-      ],
-      "duration_ms": 217805,
-      "name": "Te Enfadas",
-      "url": "https://open.spotify.com/track/0gTNja0vnCU8Y1WNovBn2x"
-    },
-    {
-      "added_at": "2026-12-11 03:00:50",
-      "album": {
         "name": "Gente en la ventana",
         "url": "https://open.spotify.com/album/1n0QvQJB2suA5fO2fLkNTN"
       },
@@ -1503,6 +1503,22 @@
       "duration_ms": 214934,
       "name": "Loop Dorado",
       "url": "https://open.spotify.com/track/36s5cDUgmSNQTf4neSSDPA"
+    },
+    {
+      "added_at": "2026-12-11 03:00:50",
+      "album": {
+        "name": "Las Ara\u00f1as",
+        "url": "https://open.spotify.com/album/146l6kCOT77xMMjJQIPeTK"
+      },
+      "artists": [
+        {
+          "name": "Estelares",
+          "url": "https://open.spotify.com/artist/6Nm62oNQCdPxVoiQtFSksF"
+        }
+      ],
+      "duration_ms": 179782,
+      "name": "Las Ara\u00f1as",
+      "url": "https://open.spotify.com/track/0DC2xgdAaunixqno818mZo"
     },
     {
       "added_at": "2026-12-11 03:00:50",
@@ -1543,22 +1559,6 @@
       "duration_ms": 218499,
       "name": "Certezas de Cart\u00f3n",
       "url": "https://open.spotify.com/track/45o23zDBtuerhrwMGwUrt0"
-    },
-    {
-      "added_at": "2026-12-11 03:00:50",
-      "album": {
-        "name": "Las Ara\u00f1as",
-        "url": "https://open.spotify.com/album/146l6kCOT77xMMjJQIPeTK"
-      },
-      "artists": [
-        {
-          "name": "Estelares",
-          "url": "https://open.spotify.com/artist/6Nm62oNQCdPxVoiQtFSksF"
-        }
-      ],
-      "duration_ms": 179782,
-      "name": "Las Ara\u00f1as",
-      "url": "https://open.spotify.com/track/0DC2xgdAaunixqno818mZo"
     },
     {
       "added_at": "2026-12-11 03:00:50",

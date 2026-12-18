@@ -1882,7 +1882,7 @@
       ],
       "date_added": "2025-12-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-29",
+      "date_removed": null,
       "duration_ms": 193846,
       "name": "Ayuh Pulang",
       "url": "https://open.spotify.com/track/0zt2mq9PSKnh3zEuxg4PfK"
@@ -2824,7 +2824,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 266240,
       "name": "Bersama Aku Setia Selamanya",
       "url": "https://open.spotify.com/track/0P4ChQm9K0J4e3wwOYAidG"
@@ -4538,7 +4538,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 205930,
       "name": "Cinta Ini Sadis",
       "url": "https://open.spotify.com/track/2iBb04x1ARDuD6kIZW6NmH"
@@ -4716,7 +4716,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 254880,
       "name": "Cinta Terlarang - From \" Wali Dalam Tangisan\"",
       "url": "https://open.spotify.com/track/0lo2FgZ3tcb68oDTDJ8Ify"
@@ -11758,7 +11758,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-01",
+      "date_removed": null,
       "duration_ms": 175522,
       "name": "Makasih Tuhan",
       "url": "https://open.spotify.com/track/5LaIWHtl9M5clEMDZjvQuT"
@@ -13637,6 +13637,24 @@
     },
     {
       "album": {
+        "name": "H.E.A.L",
+        "url": "https://open.spotify.com/album/4zBpbRLItyahDMvLKx7WjU"
+      },
+      "artists": [
+        {
+          "name": "Hael Husaini",
+          "url": "https://open.spotify.com/artist/1FIUUafdGtfqLIP8pmPymL"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 263315,
+      "name": "Nafas",
+      "url": "https://open.spotify.com/track/72e5oXQZTgxLf1xPtY5now"
+    },
+    {
+      "album": {
         "name": "Nak Buat Cane?",
         "url": "https://open.spotify.com/album/49Ro1iIjClqviZCBsacGoP"
       },
@@ -14366,7 +14384,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 269563,
       "name": "Pawana Pawaka",
       "url": "https://open.spotify.com/track/7sGSPwoFk9E4tAa2aQtJqt"
@@ -14620,7 +14638,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 214000,
       "name": "Perasaanku Terhadapmu",
       "url": "https://open.spotify.com/track/6ykFk1LUvb11lb643cOOSS"
@@ -16552,6 +16570,28 @@
       "duration_ms": 227908,
       "name": "Salah Apa Aku",
       "url": "https://open.spotify.com/track/7vokkLgTYkd15cWSZ0lTp5"
+    },
+    {
+      "album": {
+        "name": "Salah Di Mata Mereka",
+        "url": "https://open.spotify.com/album/1Ic0u5IAbC6rmoE6KFugdE"
+      },
+      "artists": [
+        {
+          "name": "Bellestrelle",
+          "url": "https://open.spotify.com/artist/0PI1yTew40WSJ35CpEDGxY"
+        },
+        {
+          "name": "Aina",
+          "url": "https://open.spotify.com/artist/3M36KGUt2RuwXQuxTDQIEY"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206511,
+      "name": "Salah Di Mata Mereka",
+      "url": "https://open.spotify.com/track/1dC3aT6bWVtoKsoVjXjTw2"
     },
     {
       "album": {
@@ -19097,6 +19137,24 @@
     },
     {
       "album": {
+        "name": "Irama Budak Bermimpi",
+        "url": "https://open.spotify.com/album/5GzvS7yIhWT3Qb6DTfr5F0"
+      },
+      "artists": [
+        {
+          "name": "DUKES",
+          "url": "https://open.spotify.com/artist/1KhiHfllvx27hGdOK6kPER"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244347,
+      "name": "Surat",
+      "url": "https://open.spotify.com/track/1rMkJ0vRF06PYbm8vwAXwB"
+    },
+    {
+      "album": {
         "name": "Surat",
         "url": "https://open.spotify.com/album/0GvXoWLm3nHmhdRRGU5Va2"
       },
@@ -20422,7 +20480,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 176347,
       "name": "Terbang Tinggi - From \"School Of Stars - S.O.S.\"",
       "url": "https://open.spotify.com/track/6kriYWmp6j0nlbEcTjv8Cq"
@@ -21658,6 +21716,24 @@
       "duration_ms": 245147,
       "name": "Wanita Biasa",
       "url": "https://open.spotify.com/track/5Gk5wniF0YSpkKMPmQqaxZ"
+    },
+    {
+      "album": {
+        "name": "Wanita Punya Hati",
+        "url": "https://open.spotify.com/album/2PuxUfbv23LEAJpXLB5USU"
+      },
+      "artists": [
+        {
+          "name": "Marsha Milan",
+          "url": "https://open.spotify.com/artist/318pGzlr5IiN6UAAL8KHTD"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235000,
+      "name": "Wanita Punya Hati",
+      "url": "https://open.spotify.com/track/7Eftf3XofTCdtDNI4jlj9h"
     },
     {
       "album": {

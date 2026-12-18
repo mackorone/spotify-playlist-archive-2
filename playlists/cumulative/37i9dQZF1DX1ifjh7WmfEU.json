@@ -2747,6 +2747,24 @@
     },
     {
       "album": {
+        "name": "Introduction",
+        "url": "https://open.spotify.com/album/4TuhbU7dXob50r7P0IcDqD"
+      },
+      "artists": [
+        {
+          "name": "Lakes of Lagan",
+          "url": "https://open.spotify.com/artist/72lKRBDN7nlWA93GIjn7KW"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177648,
+      "name": "Introduction",
+      "url": "https://open.spotify.com/track/3zE8FhUW8VOQ0TRJcRlbca"
+    },
+    {
+      "album": {
         "name": "Isle of Arran",
         "url": "https://open.spotify.com/album/67HkNTwNvY9he8hu5lyg6R"
       },

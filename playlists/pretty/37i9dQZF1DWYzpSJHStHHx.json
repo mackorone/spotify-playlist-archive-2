@@ -1,12 +1,12 @@
 {
   "description": "All the sunny surf rock you need. ",
-  "num_followers": 482649,
+  "num_followers": 482631,
   "original_name": "Surf Rock Sunshine",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADVX7T+Etk1XjrkgiyjqOkppgDDK",
+  "snapshot_id": "AAAAANEG5GURC2KY/wifW5sQEceKm7Kg",
   "tracks": [
     {
       "added_at": "2026-10-22 13:00:19",
@@ -111,22 +111,6 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "The Edge",
-        "url": "https://open.spotify.com/album/5oEUCJUYJoJv4QvDG36tFj"
-      },
-      "artists": [
-        {
-          "name": "The American Dawn",
-          "url": "https://open.spotify.com/artist/3EXC0gkpntFvtLS1R0yf11"
-        }
-      ],
-      "duration_ms": 278000,
-      "name": "The Edge",
-      "url": "https://open.spotify.com/track/6NT3ynBjdIUPwfTbd9IgYI"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
         "name": "Talking In My Sleep",
         "url": "https://open.spotify.com/album/4SEbfKk3d8pmyWTvdmJWBS"
       },
@@ -139,6 +123,22 @@
       "duration_ms": 200482,
       "name": "Talking In My Sleep",
       "url": "https://open.spotify.com/track/3KCu4QHTMPAxkUFPnScNQl"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "The Edge",
+        "url": "https://open.spotify.com/album/5oEUCJUYJoJv4QvDG36tFj"
+      },
+      "artists": [
+        {
+          "name": "The American Dawn",
+          "url": "https://open.spotify.com/artist/3EXC0gkpntFvtLS1R0yf11"
+        }
+      ],
+      "duration_ms": 278000,
+      "name": "The Edge",
+      "url": "https://open.spotify.com/track/6NT3ynBjdIUPwfTbd9IgYI"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -351,6 +351,22 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
+        "name": "too late",
+        "url": "https://open.spotify.com/album/6peOnkd4LW2ut1b2xgnAUJ"
+      },
+      "artists": [
+        {
+          "name": "Juney Boy",
+          "url": "https://open.spotify.com/artist/4OwdeZBCSGtdhopP20sGaq"
+        }
+      ],
+      "duration_ms": 190157,
+      "name": "too late",
+      "url": "https://open.spotify.com/track/05mx8Fh7aWVMmYIxT9eoBu"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
         "name": "Fish on the Sand",
         "url": "https://open.spotify.com/album/4nlrPQBvNN2iygMNk46lCJ"
       },
@@ -395,22 +411,6 @@
       "duration_ms": 362601,
       "name": "Carpop",
       "url": "https://open.spotify.com/track/3ZpJQim8bB9FmqkLch1DGV"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
-        "name": "too late",
-        "url": "https://open.spotify.com/album/6peOnkd4LW2ut1b2xgnAUJ"
-      },
-      "artists": [
-        {
-          "name": "Juney Boy",
-          "url": "https://open.spotify.com/artist/4OwdeZBCSGtdhopP20sGaq"
-        }
-      ],
-      "duration_ms": 190157,
-      "name": "too late",
-      "url": "https://open.spotify.com/track/05mx8Fh7aWVMmYIxT9eoBu"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -703,22 +703,6 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Dark Horse",
-        "url": "https://open.spotify.com/album/5UFStqQaeBcbKXs5qRrZO8"
-      },
-      "artists": [
-        {
-          "name": "The Terrys",
-          "url": "https://open.spotify.com/artist/4quStFmDD9EH5uSJQz4oLS"
-        }
-      ],
-      "duration_ms": 129866,
-      "name": "Dark Horse",
-      "url": "https://open.spotify.com/track/0qUCt1uIinMkpwTm7oNYMG"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
         "name": "Bouquet",
         "url": "https://open.spotify.com/album/2fYv0avSo1PrUgyjH3DHew"
       },
@@ -731,6 +715,22 @@
       "duration_ms": 171884,
       "name": "Riding the Wind",
       "url": "https://open.spotify.com/track/1NnjM3Bm59KAmSRYjcKCgM"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "Dark Horse",
+        "url": "https://open.spotify.com/album/5UFStqQaeBcbKXs5qRrZO8"
+      },
+      "artists": [
+        {
+          "name": "The Terrys",
+          "url": "https://open.spotify.com/artist/4quStFmDD9EH5uSJQz4oLS"
+        }
+      ],
+      "duration_ms": 129866,
+      "name": "Dark Horse",
+      "url": "https://open.spotify.com/track/0qUCt1uIinMkpwTm7oNYMG"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -831,38 +831,6 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Read My Mind",
-        "url": "https://open.spotify.com/album/2zkiJVltIWQUHL5UDOzntc"
-      },
-      "artists": [
-        {
-          "name": "LAZY GHOST",
-          "url": "https://open.spotify.com/artist/46tdza9HtvQ3nCEU7LRTKz"
-        }
-      ],
-      "duration_ms": 212490,
-      "name": "Read My Mind",
-      "url": "https://open.spotify.com/track/6L0BqIVT6KY4QhgDeexcrY"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
-        "name": "Mushroom",
-        "url": "https://open.spotify.com/album/2B2c7Sr3eEaEYyM5qrwYyu"
-      },
-      "artists": [
-        {
-          "name": "Babe Rainbow",
-          "url": "https://open.spotify.com/artist/2UmG7WphL1CMN7mVWyhE7u"
-        }
-      ],
-      "duration_ms": 205974,
-      "name": "Obsession",
-      "url": "https://open.spotify.com/track/6nOyxthqenZOOl1sWNeg2v"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
         "name": "The Terrys (For The People)",
         "url": "https://open.spotify.com/album/02HPYY8R9lwfIyZobiUFI8"
       },
@@ -875,6 +843,38 @@
       "duration_ms": 195858,
       "name": "Jokes Aside",
       "url": "https://open.spotify.com/track/2XuRpPtcSZOfOy2bXQccRY"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "LONG LIVE THE WILDERNESS",
+        "url": "https://open.spotify.com/album/74G6zlK0eqHKbdleUXtafE"
+      },
+      "artists": [
+        {
+          "name": "Babe Rainbow",
+          "url": "https://open.spotify.com/artist/2UmG7WphL1CMN7mVWyhE7u"
+        }
+      ],
+      "duration_ms": 286209,
+      "name": "LONG LIVE THE WILDERNESS",
+      "url": "https://open.spotify.com/track/0F3XAOuJuMY1dUll6lR0RY"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "Read My Mind",
+        "url": "https://open.spotify.com/album/2zkiJVltIWQUHL5UDOzntc"
+      },
+      "artists": [
+        {
+          "name": "LAZY GHOST",
+          "url": "https://open.spotify.com/artist/46tdza9HtvQ3nCEU7LRTKz"
+        }
+      ],
+      "duration_ms": 212490,
+      "name": "Read My Mind",
+      "url": "https://open.spotify.com/track/6L0BqIVT6KY4QhgDeexcrY"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -927,8 +927,8 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "LONG LIVE THE WILDERNESS",
-        "url": "https://open.spotify.com/album/74G6zlK0eqHKbdleUXtafE"
+        "name": "Mushroom",
+        "url": "https://open.spotify.com/album/2B2c7Sr3eEaEYyM5qrwYyu"
       },
       "artists": [
         {
@@ -936,9 +936,9 @@
           "url": "https://open.spotify.com/artist/2UmG7WphL1CMN7mVWyhE7u"
         }
       ],
-      "duration_ms": 286209,
-      "name": "LONG LIVE THE WILDERNESS",
-      "url": "https://open.spotify.com/track/0F3XAOuJuMY1dUll6lR0RY"
+      "duration_ms": 205974,
+      "name": "Obsession",
+      "url": "https://open.spotify.com/track/6nOyxthqenZOOl1sWNeg2v"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -1071,22 +1071,6 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Officially",
-        "url": "https://open.spotify.com/album/2JLycznyORfKJDAxKa5Zbv"
-      },
-      "artists": [
-        {
-          "name": "Way Dynamic",
-          "url": "https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk"
-        }
-      ],
-      "duration_ms": 205144,
-      "name": "Officially",
-      "url": "https://open.spotify.com/track/2f2OVYYAuKikmGFZrJNHdy"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
         "name": "Sweet Tooth",
         "url": "https://open.spotify.com/album/27SFSbCBAE0bbvJEO7vQvL"
       },
@@ -1099,6 +1083,22 @@
       "duration_ms": 124636,
       "name": "Sweet Tooth",
       "url": "https://open.spotify.com/track/4AV9YngrMvCchNw5d4lGzw"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "Officially",
+        "url": "https://open.spotify.com/album/2JLycznyORfKJDAxKa5Zbv"
+      },
+      "artists": [
+        {
+          "name": "Way Dynamic",
+          "url": "https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk"
+        }
+      ],
+      "duration_ms": 205144,
+      "name": "Officially",
+      "url": "https://open.spotify.com/track/2f2OVYYAuKikmGFZrJNHdy"
     },
     {
       "added_at": "2026-10-22 13:00:19",

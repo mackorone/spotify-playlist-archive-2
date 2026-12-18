@@ -718,7 +718,7 @@
       ],
       "date_added": "2022-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 215653,
       "name": "Dive to World",
       "url": "https://open.spotify.com/track/3Yisssl9wA0HWNSpLf1BfI"
@@ -740,6 +740,24 @@
       "duration_ms": 215653,
       "name": "Dive to World",
       "url": "https://open.spotify.com/track/7wbBMQzj1i5ATT60X4OYvC"
+    },
+    {
+      "album": {
+        "name": "Style",
+        "url": "https://open.spotify.com/album/58lqvH4ZSvaj84l1XX6v3T"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195080,
+      "name": "Drawing a Wish",
+      "url": "https://open.spotify.com/track/4POrGeDbLIDolkVFYLLa2h"
     },
     {
       "album": {
@@ -1132,7 +1150,7 @@
       ],
       "date_added": "2022-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 264760,
       "name": "Fly-High-Five!",
       "url": "https://open.spotify.com/track/0jMIYKjbGzbWBWBqU34nZc"
@@ -1427,6 +1445,24 @@
     },
     {
       "album": {
+        "name": "Style",
+        "url": "https://open.spotify.com/album/58lqvH4ZSvaj84l1XX6v3T"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241160,
+      "name": "Innocent",
+      "url": "https://open.spotify.com/track/1DrFX9e5AhkiuWY3RN9W9w"
+    },
+    {
+      "album": {
         "name": "STYLE",
         "url": "https://open.spotify.com/album/2QFDuTNbTa8HGukQx4e5bL"
       },
@@ -1438,7 +1474,7 @@
       ],
       "date_added": "2022-06-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 241160,
       "name": "INNOCENT",
       "url": "https://open.spotify.com/track/3feBsvcacgOruGJDwV2Ev6"
@@ -2022,7 +2058,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 260826,
       "name": "Star Arc",
       "url": "https://open.spotify.com/track/2bA96aVETEOSQPraSicbnP"
@@ -2080,6 +2116,24 @@
       "duration_ms": 209693,
       "name": "Swinging Heart",
       "url": "https://open.spotify.com/track/0yAegrVbCDH2i3VVKzwpqu"
+    },
+    {
+      "album": {
+        "name": "Style",
+        "url": "https://open.spotify.com/album/58lqvH4ZSvaj84l1XX6v3T"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209693,
+      "name": "Swinging Heart",
+      "url": "https://open.spotify.com/track/28T5PGEqP87KsxjSrxGVCp"
     },
     {
       "album": {
@@ -2642,10 +2696,28 @@
       ],
       "date_added": "2022-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 259000,
       "name": "\u541b\u306e\u82b1\u3092\u7948\u308d\u3046",
       "url": "https://open.spotify.com/track/0ME3fGpjFjsZ1avHbZ2Lin"
+    },
+    {
+      "album": {
+        "name": "STYLE",
+        "url": "https://open.spotify.com/album/462auqVgXBRp8NdHBUse9n"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259000,
+      "name": "\u541b\u306e\u82b1\u3092\u7948\u308d\u3046",
+      "url": "https://open.spotify.com/track/53kyRMOGMctpR9swDSGolZ"
     },
     {
       "album": {

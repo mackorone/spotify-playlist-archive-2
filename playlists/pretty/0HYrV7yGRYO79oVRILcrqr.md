@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,091 likes - 201 songs - 12 hr 47 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,093 likes - 207 songs - 13 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,5 +209,11 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 199 | [Angel o Demonio](https://open.spotify.com/track/2WB7oIzoI9eM9O9wSc32Gy) | [El Bardo](https://open.spotify.com/artist/6eljOiTOJ80xq0cTLxWHWO) | [Angel o Demonio](https://open.spotify.com/album/6f7jcF88aFAtdRsW5JbXND) | 3:52 |
 | 200 | [Crazy Ways](https://open.spotify.com/track/6tYtj02WIBtCOiBZzPnBxK) | [Martin Bennett](https://open.spotify.com/artist/1VmiZoekRuEgjav7sfxNgU) | [Crazy Ways](https://open.spotify.com/album/4XpMqrhjCqcPjtlNanOAlq) | 3:33 |
 | 201 | [The Power of Love](https://open.spotify.com/track/5wEKd1SU8tgkVK7IzSqiI1) | [Carl Speaks](https://open.spotify.com/artist/4kYWW4xqLmYW5ocMbp2xwY) | [Back to the Love](https://open.spotify.com/album/0cRpXv6h8Jm8rsa3jb4J2m) | 4:09 |
+| 202 | [The Story of a Broken Heart](https://open.spotify.com/track/67DPnpAmK5ZR5Cr4agFSWF) | [Mainstreet](https://open.spotify.com/artist/2ieJa56Y6rxabwudx9GqlJ) | [Tracks of Fire, Vol\. 1](https://open.spotify.com/album/5KMkrghZXSYmRdqTjFxA41) | 5:14 |
+| 203 | [Hole in the River](https://open.spotify.com/track/16tk3oCntEWmvbDdOjcBn6) | [Russ Steele](https://open.spotify.com/artist/1h4xvziBZeyIfnc1fBG41H) | [Hole in the River](https://open.spotify.com/album/24nZbRelkLl7qIJix3CGe2) | 4:29 |
+| 204 | [Change](https://open.spotify.com/track/1nGRY3bE1QRyXVl3GgV67F) | [Lefteris Carvelas](https://open.spotify.com/artist/6oAbJshe0J1iYVslAdMEFi) | [Change](https://open.spotify.com/album/21IEZd0uKhWQl3cDhealwj) | 3:41 |
+| 205 | [My Dying Song](https://open.spotify.com/track/7aHl2P4FAOLESBxn48R42u) | [Revelations](https://open.spotify.com/artist/50dU5NIxnNpuCclTlmKR94) | [My Dying Song](https://open.spotify.com/album/5WzVWX5VK261rmZtcHtFts) | 5:11 |
+| 206 | [I got your back](https://open.spotify.com/track/0SGQAl0PO1Snwv5mOpHOcu) | [LOST DESTINY](https://open.spotify.com/artist/2UehYPbvA7GYZ9MG4pS5wc) | [I got your back](https://open.spotify.com/album/6z1Q37leTW1EqBHb9u09eV) | 3:02 |
+| 207 | [Fell The Essence Of Blues](https://open.spotify.com/track/2bSbnVD4rBq4482zR1xpai) | [Cyrax](https://open.spotify.com/artist/4O3WfGMmFAXWupm9cG2rFI) | [Reflections](https://open.spotify.com/album/1m1nhfJKYrtDx1efOzzy95) | 4:23 |
 
-Snapshot ID: `AAAN6nPrsCrOhAYh/L+p5uI6f1O5Ylx0`
+Snapshot ID: `AAAN8ON1ZuvbqTx71PSE0mFgHQLNwwN2`

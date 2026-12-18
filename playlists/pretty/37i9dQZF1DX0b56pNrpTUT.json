@@ -1,12 +1,12 @@
 {
   "description": "Sophisticated palates only. Curated by: Eve Fairley-Chickwe",
-  "num_followers": 19619,
+  "num_followers": 19621,
   "original_name": "Eve Fairley-Chickwe's Taste ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOGiYMzaXIXgh+0nwXCOK3dAppDf",
+  "snapshot_id": "AAAAACecleiTOby5kJtZeW162E3vBRBB",
   "tracks": [
     {
       "added_at": "2023-07-18 18:13:51",
@@ -263,6 +263,22 @@
     {
       "added_at": "2023-07-18 18:13:51",
       "album": {
+        "name": "Case",
+        "url": "https://open.spotify.com/album/3vhhduoyZmze3Av47M9OvM"
+      },
+      "artists": [
+        {
+          "name": "Teni",
+          "url": "https://open.spotify.com/artist/3ukrG1BmfEiuo0KDj8YTTS"
+        }
+      ],
+      "duration_ms": 202448,
+      "name": "Case",
+      "url": "https://open.spotify.com/track/5HqngsF3BE19077Ilnw7N5"
+    },
+    {
+      "added_at": "2023-07-18 18:13:51",
+      "album": {
         "name": "Fly Girl (feat. Missy Elliott)",
         "url": "https://open.spotify.com/album/0cfvGEzoMnxtDKCcugR6Tv"
       },
@@ -279,22 +295,6 @@
       "duration_ms": 205384,
       "name": "Fly Girl (feat. Missy Elliott)",
       "url": "https://open.spotify.com/track/2sITbbWIOeg2Lwp4WN2jqr"
-    },
-    {
-      "added_at": "2023-07-18 18:13:51",
-      "album": {
-        "name": "Case",
-        "url": "https://open.spotify.com/album/3vhhduoyZmze3Av47M9OvM"
-      },
-      "artists": [
-        {
-          "name": "Teni",
-          "url": "https://open.spotify.com/artist/3ukrG1BmfEiuo0KDj8YTTS"
-        }
-      ],
-      "duration_ms": 202448,
-      "name": "Case",
-      "url": "https://open.spotify.com/track/5HqngsF3BE19077Ilnw7N5"
     },
     {
       "added_at": "2023-07-18 18:13:51",

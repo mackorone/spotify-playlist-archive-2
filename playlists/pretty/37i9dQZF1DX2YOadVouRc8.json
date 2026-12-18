@@ -1,12 +1,12 @@
 {
   "description": "afrobeats: best served chill",
-  "num_followers": 51604,
+  "num_followers": 51628,
   "original_name": "Afro Chill",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEh7ThEuYX04Vg8N4OqtFTeQwwAK",
+  "snapshot_id": "AAAAAJqs98xBZOwsZ+6M9vccsAYfFYPk",
   "tracks": [
     {
       "added_at": "2026-12-11 00:01:42",
@@ -839,6 +839,22 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "Pretty Nun",
+        "url": "https://open.spotify.com/album/1veGoY6KzA20jq35UD5kdB"
+      },
+      "artists": [
+        {
+          "name": "Chella",
+          "url": "https://open.spotify.com/artist/3Idn4rRQLKL7cDHbaWx3GI"
+        }
+      ],
+      "duration_ms": 211304,
+      "name": "Pretty Nun",
+      "url": "https://open.spotify.com/track/6TX6IMV1PAlpSlrmVFurNA"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "In Tunez We Trust Vol. 1",
         "url": "https://open.spotify.com/album/7juWJSfCEy4gJ5AfQF63RO"
       },
@@ -855,22 +871,6 @@
       "duration_ms": 202758,
       "name": "Na Money",
       "url": "https://open.spotify.com/track/3t1pZTZDedrrHRbxlXeVA1"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "Pretty Nun",
-        "url": "https://open.spotify.com/album/1veGoY6KzA20jq35UD5kdB"
-      },
-      "artists": [
-        {
-          "name": "Chella",
-          "url": "https://open.spotify.com/artist/3Idn4rRQLKL7cDHbaWx3GI"
-        }
-      ],
-      "duration_ms": 211304,
-      "name": "Pretty Nun",
-      "url": "https://open.spotify.com/track/6TX6IMV1PAlpSlrmVFurNA"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -943,22 +943,18 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
-        "name": "Mama",
-        "url": "https://open.spotify.com/album/4EYZJrM7wpEM3ZjEfca86P"
+        "name": "Stay (Don't Go Far)",
+        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
       },
       "artists": [
         {
-          "name": "Dxtiny",
-          "url": "https://open.spotify.com/artist/5bAj0wNTQ1Ig6lMzndMkdZ"
-        },
-        {
-          "name": "Kunmie",
-          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
+          "name": "Lekan",
+          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
         }
       ],
-      "duration_ms": 161454,
-      "name": "Mama",
-      "url": "https://open.spotify.com/track/1m3SvaljcLh6oqzVYwmcCC"
+      "duration_ms": 189176,
+      "name": "Stay (Don't Go Far)",
+      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -983,18 +979,22 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
-        "name": "Stay (Don't Go Far)",
-        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
+        "name": "Mama",
+        "url": "https://open.spotify.com/album/4EYZJrM7wpEM3ZjEfca86P"
       },
       "artists": [
         {
-          "name": "Lekan",
-          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
+          "name": "Dxtiny",
+          "url": "https://open.spotify.com/artist/5bAj0wNTQ1Ig6lMzndMkdZ"
+        },
+        {
+          "name": "Kunmie",
+          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
         }
       ],
-      "duration_ms": 189176,
-      "name": "Stay (Don't Go Far)",
-      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
+      "duration_ms": 161454,
+      "name": "Mama",
+      "url": "https://open.spotify.com/track/1m3SvaljcLh6oqzVYwmcCC"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -1099,6 +1099,22 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "Find Our Way",
+        "url": "https://open.spotify.com/album/4DMnTXKuLVkjWYivU7XzaQ"
+      },
+      "artists": [
+        {
+          "name": "LULU.",
+          "url": "https://open.spotify.com/artist/65hPbr4xlxQ3jLfAqKv0Ch"
+        }
+      ],
+      "duration_ms": 153600,
+      "name": "Find Our Way",
+      "url": "https://open.spotify.com/track/2TxqCxyA3R7542kTBeD5wh"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "0pay",
         "url": "https://open.spotify.com/album/4IBb63cAgOlMPJ6Ga5umub"
       },
@@ -1115,22 +1131,6 @@
       "duration_ms": 158181,
       "name": "0pay",
       "url": "https://open.spotify.com/track/2VZDOoKIs7TWZB2dxSshrO"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "Find Our Way",
-        "url": "https://open.spotify.com/album/4DMnTXKuLVkjWYivU7XzaQ"
-      },
-      "artists": [
-        {
-          "name": "LULU.",
-          "url": "https://open.spotify.com/artist/65hPbr4xlxQ3jLfAqKv0Ch"
-        }
-      ],
-      "duration_ms": 153600,
-      "name": "Find Our Way",
-      "url": "https://open.spotify.com/track/2TxqCxyA3R7542kTBeD5wh"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -1307,6 +1307,22 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "Girl From The West",
+        "url": "https://open.spotify.com/album/4frT3p7rhaAyLgtRSIO2U2"
+      },
+      "artists": [
+        {
+          "name": "Solana",
+          "url": "https://open.spotify.com/artist/3l476od4bTSjScrR20hpjR"
+        }
+      ],
+      "duration_ms": 157419,
+      "name": "Don't Want",
+      "url": "https://open.spotify.com/track/1a4kuAuM9rMX49yalPL3at"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "All You Need",
         "url": "https://open.spotify.com/album/681fiILmrmzJzZDWmvVpnF"
       },
@@ -1335,42 +1351,6 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
-        "name": "Ginga Fever II",
-        "url": "https://open.spotify.com/album/2rCHV6u5CmzamcJKfwA755"
-      },
-      "artists": [
-        {
-          "name": "Gingaman",
-          "url": "https://open.spotify.com/artist/5xVp58jgk6nrQvtsdeS9s3"
-        },
-        {
-          "name": "Terry Apala",
-          "url": "https://open.spotify.com/artist/0lHE0lpGvHJWcbieicn5wM"
-        }
-      ],
-      "duration_ms": 147702,
-      "name": "Ginga Fever II",
-      "url": "https://open.spotify.com/track/2ferxsbMbEnPrpQ8EEs5m4"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "Girl From The West",
-        "url": "https://open.spotify.com/album/4frT3p7rhaAyLgtRSIO2U2"
-      },
-      "artists": [
-        {
-          "name": "Solana",
-          "url": "https://open.spotify.com/artist/3l476od4bTSjScrR20hpjR"
-        }
-      ],
-      "duration_ms": 157419,
-      "name": "Don't Want",
-      "url": "https://open.spotify.com/track/1a4kuAuM9rMX49yalPL3at"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
         "name": "Stylish",
         "url": "https://open.spotify.com/album/3LJtOTCierH7NQUhOubKvk"
       },
@@ -1387,6 +1367,26 @@
       "duration_ms": 158750,
       "name": "One Life",
       "url": "https://open.spotify.com/track/09RRj9cKEMp3Os2ED0t3pZ"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
+        "name": "Ginga Fever II",
+        "url": "https://open.spotify.com/album/2rCHV6u5CmzamcJKfwA755"
+      },
+      "artists": [
+        {
+          "name": "Gingaman",
+          "url": "https://open.spotify.com/artist/5xVp58jgk6nrQvtsdeS9s3"
+        },
+        {
+          "name": "Terry Apala",
+          "url": "https://open.spotify.com/artist/0lHE0lpGvHJWcbieicn5wM"
+        }
+      ],
+      "duration_ms": 147702,
+      "name": "Ginga Fever II",
+      "url": "https://open.spotify.com/track/2ferxsbMbEnPrpQ8EEs5m4"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -1543,22 +1543,18 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
-        "name": "5AM",
-        "url": "https://open.spotify.com/album/2BXUnadEqbiwqy5OUUUAdN"
+        "name": "ANGELINA",
+        "url": "https://open.spotify.com/album/0LWe3uTbX8Kb6oBFO6SX3P"
       },
       "artists": [
         {
-          "name": "Kunmie",
-          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
-        },
-        {
-          "name": "Phyno",
-          "url": "https://open.spotify.com/artist/6acbdy69rtlv8m9EW31MYl"
+          "name": "Mckay",
+          "url": "https://open.spotify.com/artist/25HwdWPhsQyAgTcOy4IW71"
         }
       ],
-      "duration_ms": 181304,
-      "name": "5AM",
-      "url": "https://open.spotify.com/track/3GA5aR1yTKcIylPurPCpB5"
+      "duration_ms": 154000,
+      "name": "ANGELINA",
+      "url": "https://open.spotify.com/track/63HgTd6auz95LJKKW4Hssi"
     }
   ],
   "unique_name": "Afro Chill",

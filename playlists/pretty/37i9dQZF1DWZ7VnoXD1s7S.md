@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ7VnoXD1s7S.md) - [plain]
 
 > Enter the backrooms\. Co\-curated by Kane Parsons.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,909,490 likes - 109 songs - 4 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,909,795 likes - 109 songs - 4 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,7 +89,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ7VnoXD1s7S.md) - [plain]
 | 79 | [Hide \- Slow](https://open.spotify.com/track/4CEK8L459CVr9wqc4ib2ZD) | [Dorian Concept](https://open.spotify.com/artist/2sriRQRt36DnfHtD68zZlj) | [Hide \(Slow\)](https://open.spotify.com/album/3Ap3vkIrszjbJPlgXllh02) | 2:32 |
 | 80 | [a dream about you](https://open.spotify.com/track/2yp51l9TRJuarsxsDWSriq) | [.diedlonely](https://open.spotify.com/artist/2LbjW13j6rNtFgYcPjR2ur), [Antent](https://open.spotify.com/artist/6ovctVkv7d2fBdilDRYfDW) | [a dream about you](https://open.spotify.com/album/0eXapEOkGqUTTbMxct6D79) | 2:15 |
 | 81 | [distant echoes](https://open.spotify.com/track/05DTaFBU0GVPrsf75YRvqF) | [sevenlies](https://open.spotify.com/artist/5Rk8mfDsfEfTWfh3EsY9n7) | [distant echoes](https://open.spotify.com/album/4OyCXhpxF1yTnuI0xVkQMQ) | 2:35 |
-| 82 | [Bloom](https://open.spotify.com/track/26kPTDeIh5pTcyMuD6IonN) | [j^p^n](https://open.spotify.com/artist/6s3PbveUJMvMwZHyQUAPV4) | [Offering](https://open.spotify.com/album/5e8pMyCjkoreQfGFU58lRl) | 2:17 |
+| 82 | [bloom\. \[\]](https://open.spotify.com/track/26kPTDeIh5pTcyMuD6IonN) | [j^p^n](https://open.spotify.com/artist/6s3PbveUJMvMwZHyQUAPV4) | [\[ offering \]](https://open.spotify.com/album/5e8pMyCjkoreQfGFU58lRl) | 2:17 |
 | 83 | [Temptation Stairway \(Waltz Variation\)](https://open.spotify.com/track/0mlA1Y5ei8TNk4Fd1h4CJR) | [Metaroom](https://open.spotify.com/artist/72igsHCazmE9rlVm0c4I9d) | [Temptation Stairway \(Waltz Variation\)](https://open.spotify.com/album/3jEWqAIIlHymIW7oVbRCME) | 1:46 |
 | 84 | [Nine Red Squares](https://open.spotify.com/track/7bOmiFvStoWQ1Z3cxXshq5) | [Cynthoni](https://open.spotify.com/artist/79W7uIUU51RwgRFeYeRrP6), [Sewerslvt](https://open.spotify.com/artist/30F64wQIHvLiFTGaNZ73nU) | [Sewerslvt Presents: Cynthoni, Pt\. 2](https://open.spotify.com/album/1DQf6E6KdekVzfw8D25T93) | 3:33 |
 | 85 | [magic](https://open.spotify.com/track/2fJcCZXjaPx86LQymV6Ufu) | [Medasin](https://open.spotify.com/artist/62vbsDRAq0qHdezaCOzB0T), [MAE.SUN](https://open.spotify.com/artist/7J8tWZMxGDumku9QgEy8XR), [Sara Kawai](https://open.spotify.com/artist/1umhlU8WUwF8leg9QZtRqp) | [sounds](https://open.spotify.com/album/4sbmhTssarZtkJvycmd8Dn) | 5:56 |
@@ -118,4 +118,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ7VnoXD1s7S.md) - [plain]
 | 108 | [Main Title \(The Shining\)](https://open.spotify.com/track/4WnuHIJTLrFkAQdpryLDe7) | [Wendy Carlos](https://open.spotify.com/artist/5MmXZQUGs0eXP5PV79iKrB), [Rachel Elkind](https://open.spotify.com/artist/3upw7LeLuCjuLPywNdkUHY) | [The Shining \(Selections from the Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7eA1RWzxtmV8x4DO1IKHfI) | 3:24 |
 | 109 | [I J u s t W a n t t o B e t h e O n e Y o u L o v e e e e e](https://open.spotify.com/track/3HCvs4xIilim8FJeIGyqwb) | [leydown n chill](https://open.spotify.com/artist/5EKYmdWFCxbTsg2wGfgVtl) | [I J u s t W a n t t o B e t h e O n e Y o u L o v e e e e e](https://open.spotify.com/album/4kL7UqpdcxyO3L2iKtRU3T) | 1:20 |
 
-Snapshot ID: `AAAAAKuHU8wwYB4pM5Al4WWyqhg2JeKv`
+Snapshot ID: `AAAAAJYMQbsaloHEB2ph4PBCsj7Y0bN4`

@@ -1,12 +1,12 @@
 {
   "description": "Enjoy the wonderful holiday season with K-Pop! (Cover: george)",
-  "num_followers": 155683,
+  "num_followers": 155786,
   "original_name": "Christmas K-Pop (\ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \ucf00\uc774\ud31d)",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKLy3y+jdXq1DVcx6+oPXlBLw+bh",
+  "snapshot_id": "AAAAAFv18nf7kI75S0bxYhamscQX+4Hk",
   "tracks": [
     {
       "added_at": "2026-12-16 14:25:31",
@@ -223,6 +223,22 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
+        "name": "Christmas in New York",
+        "url": "https://open.spotify.com/album/3Arw97tnQUGQ3zBkWrEORn"
+      },
+      "artists": [
+        {
+          "name": "EJAE",
+          "url": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
+        }
+      ],
+      "duration_ms": 178013,
+      "name": "Christmas in New York",
+      "url": "https://open.spotify.com/track/02AkOM9aadzbRmOuLvVh3A"
+    },
+    {
+      "added_at": "2026-12-16 14:25:31",
+      "album": {
         "name": "Winter Ahead (with PARK HYO SHIN)",
         "url": "https://open.spotify.com/album/4sfwHIxFU5kcDqSdMENQsy"
       },
@@ -239,22 +255,6 @@
       "duration_ms": 234895,
       "name": "Winter Ahead (with PARK HYO SHIN)",
       "url": "https://open.spotify.com/track/7G7mSV4BebkoHWwKTDvXu9"
-    },
-    {
-      "added_at": "2026-12-16 14:25:31",
-      "album": {
-        "name": "Christmas in New York",
-        "url": "https://open.spotify.com/album/3Arw97tnQUGQ3zBkWrEORn"
-      },
-      "artists": [
-        {
-          "name": "EJAE",
-          "url": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
-        }
-      ],
-      "duration_ms": 178013,
-      "name": "Christmas in New York",
-      "url": "https://open.spotify.com/track/02AkOM9aadzbRmOuLvVh3A"
     },
     {
       "added_at": "2026-12-16 14:25:31",
@@ -395,22 +395,6 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
-        "name": "NJWMX",
-        "url": "https://open.spotify.com/album/6XRGc3GNodkhSrPwHnx1KX"
-      },
-      "artists": [
-        {
-          "name": "NewJeans",
-          "url": "https://open.spotify.com/artist/6HvZYsbFfjnjFrWF950C9d"
-        }
-      ],
-      "duration_ms": 201866,
-      "name": "Ditto (250 Remix)",
-      "url": "https://open.spotify.com/track/6JVXVLqCPaodBSEwRFUN8w"
-    },
-    {
-      "added_at": "2026-12-16 14:25:31",
-      "album": {
         "name": "Jingle Bell Rock",
         "url": "https://open.spotify.com/album/7dSaBwUid0hjWdJ5QzIKyu"
       },
@@ -423,6 +407,22 @@
       "duration_ms": 130613,
       "name": "Jingle Bell Rock",
       "url": "https://open.spotify.com/track/0ijCESscFXtRc0dtDgu1Uv"
+    },
+    {
+      "added_at": "2026-12-16 14:25:31",
+      "album": {
+        "name": "NJWMX",
+        "url": "https://open.spotify.com/album/6XRGc3GNodkhSrPwHnx1KX"
+      },
+      "artists": [
+        {
+          "name": "NewJeans",
+          "url": "https://open.spotify.com/artist/6HvZYsbFfjnjFrWF950C9d"
+        }
+      ],
+      "duration_ms": 201866,
+      "name": "Ditto (250 Remix)",
+      "url": "https://open.spotify.com/track/6JVXVLqCPaodBSEwRFUN8w"
     },
     {
       "added_at": "2026-12-16 14:25:31",
@@ -479,22 +479,6 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
-        "name": "NJWMX",
-        "url": "https://open.spotify.com/album/6XRGc3GNodkhSrPwHnx1KX"
-      },
-      "artists": [
-        {
-          "name": "NewJeans",
-          "url": "https://open.spotify.com/artist/6HvZYsbFfjnjFrWF950C9d"
-        }
-      ],
-      "duration_ms": 210400,
-      "name": "OMG (FRNK Remix)",
-      "url": "https://open.spotify.com/track/4yjDMKCAeLovlo9ih0AgXW"
-    },
-    {
-      "added_at": "2026-12-16 14:25:31",
-      "album": {
         "name": "Beautiful Christmas",
         "url": "https://open.spotify.com/album/1oniugll0x2gZ3l7o4z9iG"
       },
@@ -515,6 +499,22 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
+        "name": "NJWMX",
+        "url": "https://open.spotify.com/album/6XRGc3GNodkhSrPwHnx1KX"
+      },
+      "artists": [
+        {
+          "name": "NewJeans",
+          "url": "https://open.spotify.com/artist/6HvZYsbFfjnjFrWF950C9d"
+        }
+      ],
+      "duration_ms": 210400,
+      "name": "OMG (FRNK Remix)",
+      "url": "https://open.spotify.com/track/4yjDMKCAeLovlo9ih0AgXW"
+    },
+    {
+      "added_at": "2026-12-16 14:25:31",
+      "album": {
         "name": "Perfect Night (Holiday Remix)",
         "url": "https://open.spotify.com/album/0YaaIvxu7OH0OxUSnM9WFH"
       },
@@ -531,22 +531,6 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
-        "name": "Amusement Park",
-        "url": "https://open.spotify.com/album/1azcqabc4kDgRNMWFA02wZ"
-      },
-      "artists": [
-        {
-          "name": "BAEKHYUN",
-          "url": "https://open.spotify.com/artist/4ufh0WuMZh6y4Dmdnklvdl"
-        }
-      ],
-      "duration_ms": 256693,
-      "name": "Amusement Park",
-      "url": "https://open.spotify.com/track/1TUkEXQrskATO9SoB4QMUN"
-    },
-    {
-      "added_at": "2026-12-16 14:25:31",
-      "album": {
         "name": "I Want You (Remix)",
         "url": "https://open.spotify.com/album/4BfFjn3XSrWCAQCphLGmzy"
       },
@@ -559,6 +543,22 @@
       "duration_ms": 186000,
       "name": "I Want You - Holiday Ver.",
       "url": "https://open.spotify.com/track/5itM9dEGtQSyR3tzm6HCqX"
+    },
+    {
+      "added_at": "2026-12-16 14:25:31",
+      "album": {
+        "name": "Amusement Park",
+        "url": "https://open.spotify.com/album/1azcqabc4kDgRNMWFA02wZ"
+      },
+      "artists": [
+        {
+          "name": "BAEKHYUN",
+          "url": "https://open.spotify.com/artist/4ufh0WuMZh6y4Dmdnklvdl"
+        }
+      ],
+      "duration_ms": 256693,
+      "name": "Amusement Park",
+      "url": "https://open.spotify.com/track/1TUkEXQrskATO9SoB4QMUN"
     },
     {
       "added_at": "2026-12-16 14:25:31",
@@ -627,22 +627,6 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
-        "name": "JOY - SM STATION",
-        "url": "https://open.spotify.com/album/5UkUr57L6X1gopnzG1dyBa"
-      },
-      "artists": [
-        {
-          "name": "NCT DREAM",
-          "url": "https://open.spotify.com/artist/1gBUSTR3TyDdTVFIaQnc02"
-        }
-      ],
-      "duration_ms": 178534,
-      "name": "JOY",
-      "url": "https://open.spotify.com/track/3I4pgDhMKp6Sww3lTxyg8X"
-    },
-    {
-      "added_at": "2026-12-16 14:25:31",
-      "album": {
         "name": "This Christmas \u2013 Winter is Coming",
         "url": "https://open.spotify.com/album/1U3KyC9Key12NSi9ETVExx"
       },
@@ -655,6 +639,22 @@
       "duration_ms": 267250,
       "name": "This Christmas",
       "url": "https://open.spotify.com/track/6eAMa0e7WCbjM7ivbAhvkq"
+    },
+    {
+      "added_at": "2026-12-16 14:25:31",
+      "album": {
+        "name": "JOY - SM STATION",
+        "url": "https://open.spotify.com/album/5UkUr57L6X1gopnzG1dyBa"
+      },
+      "artists": [
+        {
+          "name": "NCT DREAM",
+          "url": "https://open.spotify.com/artist/1gBUSTR3TyDdTVFIaQnc02"
+        }
+      ],
+      "duration_ms": 178534,
+      "name": "JOY",
+      "url": "https://open.spotify.com/track/3I4pgDhMKp6Sww3lTxyg8X"
     },
     {
       "added_at": "2026-12-16 14:25:31",
@@ -1035,22 +1035,6 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
-        "name": "Winter Glow",
-        "url": "https://open.spotify.com/album/6ZnV6RIYCZdozre4yDzIOu"
-      },
-      "artists": [
-        {
-          "name": "FIFTY FIFTY",
-          "url": "https://open.spotify.com/artist/4GJ6xDCF5jaUqD6avOuQT6"
-        }
-      ],
-      "duration_ms": 211626,
-      "name": "When You Say My Name",
-      "url": "https://open.spotify.com/track/1LFFqnGA8n1QHlNcobioF8"
-    },
-    {
-      "added_at": "2026-12-16 14:25:31",
-      "album": {
         "name": "Christmas Promises",
         "url": "https://open.spotify.com/album/17v4k2kHnaVSMDHD4Mnym1"
       },
@@ -1063,6 +1047,22 @@
       "duration_ms": 188053,
       "name": "Sleigh",
       "url": "https://open.spotify.com/track/2aQOWXdQRnmfcQaFcWyidG"
+    },
+    {
+      "added_at": "2026-12-16 14:25:31",
+      "album": {
+        "name": "Winter Glow",
+        "url": "https://open.spotify.com/album/6ZnV6RIYCZdozre4yDzIOu"
+      },
+      "artists": [
+        {
+          "name": "FIFTY FIFTY",
+          "url": "https://open.spotify.com/artist/4GJ6xDCF5jaUqD6avOuQT6"
+        }
+      ],
+      "duration_ms": 211626,
+      "name": "When You Say My Name",
+      "url": "https://open.spotify.com/track/1LFFqnGA8n1QHlNcobioF8"
     },
     {
       "added_at": "2026-12-16 14:25:31",
@@ -1151,6 +1151,22 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
+        "name": "Winter Special Single 'Snowball'",
+        "url": "https://open.spotify.com/album/7FUDqcLBA1GHLSGBFGnVHU"
+      },
+      "artists": [
+        {
+          "name": "N.Flying",
+          "url": "https://open.spotify.com/artist/2ZmXexIJAD7PgABrj0qQRb"
+        }
+      ],
+      "duration_ms": 199000,
+      "name": "Snowball",
+      "url": "https://open.spotify.com/track/5V6mifJFHI5xr9Ywi9rg0f"
+    },
+    {
+      "added_at": "2026-12-16 14:25:31",
+      "album": {
         "name": "\ud654\uc774\ud2b8 (White)",
         "url": "https://open.spotify.com/album/6XC2Ye4NSWrU3jD78gle0g"
       },
@@ -1235,22 +1251,6 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
-        "name": "1st Intermixxion Single <Funky Glitter Christmas>",
-        "url": "https://open.spotify.com/album/2ZQSSethyzGYRVqEKBwNwO"
-      },
-      "artists": [
-        {
-          "name": "NMIXX",
-          "url": "https://open.spotify.com/artist/28ot3wh4oNmoFOdVajibBl"
-        }
-      ],
-      "duration_ms": 190306,
-      "name": "Funky Glitter Christmas",
-      "url": "https://open.spotify.com/track/6hnOv3KeFpIwLER7okvLjq"
-    },
-    {
-      "added_at": "2026-12-16 14:25:31",
-      "album": {
         "name": "White",
         "url": "https://open.spotify.com/album/5VO7UyM73NqWirhaaAsP3W"
       },
@@ -1267,18 +1267,18 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
-        "name": "[Hwa Sa Show Vol.2] Grey Christmas",
-        "url": "https://open.spotify.com/album/3sGZLUL4z7U9rPjkfyldX7"
+        "name": "1st Intermixxion Single <Funky Glitter Christmas>",
+        "url": "https://open.spotify.com/album/2ZQSSethyzGYRVqEKBwNwO"
       },
       "artists": [
         {
-          "name": "HWASA",
-          "url": "https://open.spotify.com/artist/7bmYpVgQub656uNTu6qGNQ"
+          "name": "NMIXX",
+          "url": "https://open.spotify.com/artist/28ot3wh4oNmoFOdVajibBl"
         }
       ],
-      "duration_ms": 208293,
-      "name": "Grey Christmas",
-      "url": "https://open.spotify.com/track/3m71HSKTOQCXNWKxuO5LPG"
+      "duration_ms": 190306,
+      "name": "Funky Glitter Christmas",
+      "url": "https://open.spotify.com/track/6hnOv3KeFpIwLER7okvLjq"
     },
     {
       "added_at": "2026-12-16 14:25:31",
@@ -1299,34 +1299,18 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
-        "name": "Winter Special Single 'Snowball'",
-        "url": "https://open.spotify.com/album/7FUDqcLBA1GHLSGBFGnVHU"
+        "name": "[Hwa Sa Show Vol.2] Grey Christmas",
+        "url": "https://open.spotify.com/album/3sGZLUL4z7U9rPjkfyldX7"
       },
       "artists": [
         {
-          "name": "N.Flying",
-          "url": "https://open.spotify.com/artist/2ZmXexIJAD7PgABrj0qQRb"
+          "name": "HWASA",
+          "url": "https://open.spotify.com/artist/7bmYpVgQub656uNTu6qGNQ"
         }
       ],
-      "duration_ms": 199000,
-      "name": "Snowball",
-      "url": "https://open.spotify.com/track/5V6mifJFHI5xr9Ywi9rg0f"
-    },
-    {
-      "added_at": "2026-12-16 14:25:31",
-      "album": {
-        "name": "This Christmas - Single",
-        "url": "https://open.spotify.com/album/6NbYu2rBvmgYXjYe0rLCPQ"
-      },
-      "artists": [
-        {
-          "name": "Jyp Nation",
-          "url": "https://open.spotify.com/artist/422bFDqxTIZF6HrsneK0xO"
-        }
-      ],
-      "duration_ms": 227825,
-      "name": "This Christmas",
-      "url": "https://open.spotify.com/track/4OFYgzWbOmaZH2D6qblLRv"
+      "duration_ms": 208293,
+      "name": "Grey Christmas",
+      "url": "https://open.spotify.com/track/3m71HSKTOQCXNWKxuO5LPG"
     },
     {
       "added_at": "2026-12-16 14:25:31",
@@ -1347,22 +1331,18 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
-        "name": "NOI MAS",
-        "url": "https://open.spotify.com/album/2lLUXuBMZZWb8NdSd3BIwm"
+        "name": "This Christmas - Single",
+        "url": "https://open.spotify.com/album/6NbYu2rBvmgYXjYe0rLCPQ"
       },
       "artists": [
         {
-          "name": "Meenoi",
-          "url": "https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH"
-        },
-        {
-          "name": "pH-1",
-          "url": "https://open.spotify.com/artist/2u7CP5T30c8ctenzXgEV1W"
+          "name": "Jyp Nation",
+          "url": "https://open.spotify.com/artist/422bFDqxTIZF6HrsneK0xO"
         }
       ],
-      "duration_ms": 216601,
-      "name": "Never Leave Me (Feat. pH-1)",
-      "url": "https://open.spotify.com/track/3t0jz1RuFVgLHb0E5rG8TI"
+      "duration_ms": 227825,
+      "name": "This Christmas",
+      "url": "https://open.spotify.com/track/4OFYgzWbOmaZH2D6qblLRv"
     },
     {
       "added_at": "2026-12-16 14:25:31",
@@ -1379,6 +1359,26 @@
       "duration_ms": 204906,
       "name": "5 Christmas Languages",
       "url": "https://open.spotify.com/track/5wy21ZeTCwveMpA5cktc7S"
+    },
+    {
+      "added_at": "2026-12-16 14:25:31",
+      "album": {
+        "name": "NOI MAS",
+        "url": "https://open.spotify.com/album/2lLUXuBMZZWb8NdSd3BIwm"
+      },
+      "artists": [
+        {
+          "name": "Meenoi",
+          "url": "https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH"
+        },
+        {
+          "name": "pH-1",
+          "url": "https://open.spotify.com/artist/2u7CP5T30c8ctenzXgEV1W"
+        }
+      ],
+      "duration_ms": 216601,
+      "name": "Never Leave Me (Feat. pH-1)",
+      "url": "https://open.spotify.com/track/3t0jz1RuFVgLHb0E5rG8TI"
     },
     {
       "added_at": "2026-12-16 14:25:31",
@@ -1575,22 +1575,6 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
-        "name": "MUST HAVE",
-        "url": "https://open.spotify.com/album/0p1vF2SctjpmMLekoIBEcO"
-      },
-      "artists": [
-        {
-          "name": "ATBO",
-          "url": "https://open.spotify.com/artist/3bwO3gNZVmHwaBttv739g7"
-        }
-      ],
-      "duration_ms": 196920,
-      "name": "Must Have Love",
-      "url": "https://open.spotify.com/track/3fixP4VxUKRRg7i8WeViuL"
-    },
-    {
-      "added_at": "2026-12-16 14:25:31",
-      "album": {
         "name": "C9 Single Album '2022 C9 Christmas'",
         "url": "https://open.spotify.com/album/01q9YVreuTo2O0KrCgG9hr"
       },
@@ -1619,6 +1603,22 @@
       "duration_ms": 207880,
       "name": "Merry Merry Christmas",
       "url": "https://open.spotify.com/track/4PrwSC5G3C9xZsmDBHV5FE"
+    },
+    {
+      "added_at": "2026-12-16 14:25:31",
+      "album": {
+        "name": "MUST HAVE",
+        "url": "https://open.spotify.com/album/0p1vF2SctjpmMLekoIBEcO"
+      },
+      "artists": [
+        {
+          "name": "ATBO",
+          "url": "https://open.spotify.com/artist/3bwO3gNZVmHwaBttv739g7"
+        }
+      ],
+      "duration_ms": 196920,
+      "name": "Must Have Love",
+      "url": "https://open.spotify.com/track/3fixP4VxUKRRg7i8WeViuL"
     },
     {
       "added_at": "2026-12-16 14:25:31",
@@ -1707,22 +1707,6 @@
     {
       "added_at": "2026-12-16 14:25:31",
       "album": {
-        "name": "Maybe Christmas (Orchestra Version)",
-        "url": "https://open.spotify.com/album/45v0kfxliXgedtXPVCtqr2"
-      },
-      "artists": [
-        {
-          "name": "Yiruma",
-          "url": "https://open.spotify.com/artist/0fauHpmSHwodVYIjTqOGHz"
-        }
-      ],
-      "duration_ms": 303297,
-      "name": "Maybe Christmas - Orchestra Version",
-      "url": "https://open.spotify.com/track/3rFpFKkRZ62lHyRByZbNUj"
-    },
-    {
-      "added_at": "2026-12-16 14:25:31",
-      "album": {
         "name": "THE BOYZ Special Single [Candles]",
         "url": "https://open.spotify.com/album/0kIrSdkjAIqiQ8yhXyrtun"
       },
@@ -1751,6 +1735,22 @@
       "duration_ms": 280733,
       "name": "For Sentimental Reasons",
       "url": "https://open.spotify.com/track/1PnnkvCYq5EVnltifNmny7"
+    },
+    {
+      "added_at": "2026-12-16 14:25:31",
+      "album": {
+        "name": "Maybe Christmas (Orchestra Version)",
+        "url": "https://open.spotify.com/album/45v0kfxliXgedtXPVCtqr2"
+      },
+      "artists": [
+        {
+          "name": "Yiruma",
+          "url": "https://open.spotify.com/artist/0fauHpmSHwodVYIjTqOGHz"
+        }
+      ],
+      "duration_ms": 303297,
+      "name": "Maybe Christmas - Orchestra Version",
+      "url": "https://open.spotify.com/track/3rFpFKkRZ62lHyRByZbNUj"
     },
     {
       "added_at": "2026-12-16 14:25:31",

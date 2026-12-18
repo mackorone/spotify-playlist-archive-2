@@ -2,9 +2,9 @@
 
 ### [Exception Française](https://open.spotify.com/playlist/37i9dQZF1DWTIykNHRogOx)
 
-> Les  meilleures nouveautés de la chanson française avec Grand Corps Malade.
+> Les  meilleures nouveautés de la chanson française avec Noor.
 
-436 songs - 23 hr 53 min
+437 songs - 23 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -150,7 +150,7 @@
 | [JEAN](https://open.spotify.com/track/2KQaZMOnSVvUws99I5H6y2) | [Jeanne Cherhal](https://open.spotify.com/artist/782B4UZNgZiVf5uVS5P35h) | [JEAN](https://open.spotify.com/album/7qIiRSinRJopSRVuqZT9E9) | 3:27 | 2025-01-30 | 2025-02-28 |
 | [Jour de Gamberge](https://open.spotify.com/track/05IRcstYkfFrEnvlyc6Ds6) | [Feu! Chatterton](https://open.spotify.com/artist/538TfjnJpRXI80MHYWfKlo) | [Grand Labyrinthe](https://open.spotify.com/album/2vrYu2oY170V8ajSGLLuUg) | 3:27 | 2026-12-03 |  |
 | [Juste avant de tomber](https://open.spotify.com/track/1ZXwbERsrEeKMrZVdOPRMQ) | [Benjamin Biolay](https://open.spotify.com/artist/26Kq9bSJsElA93PflKEB1A) | [Juste avant de tomber](https://open.spotify.com/album/6QqYvin3hXiGiIgpwKxdBQ) | 4:02 | 2025-05-22 | 2025-10-10 |
-| [Juste une femme \- Rendez\-vous Sylvestre \- Saison 2](https://open.spotify.com/track/4DIXbnG6kIGmkwwPRzBOHH) | [Albin de la Simone](https://open.spotify.com/artist/4VuZOySa9AIegZZzNIjPLC) | [Juste une femme \(Rendez\-vous Sylvestre \- Saison 2\)](https://open.spotify.com/album/3qXijU5DRIwNx3cCXl1dfx) | 4:06 | 2026-09-10 |  |
+| [Juste une femme \- Rendez\-vous Sylvestre \- Saison 2](https://open.spotify.com/track/4DIXbnG6kIGmkwwPRzBOHH) | [Albin de la Simone](https://open.spotify.com/artist/4VuZOySa9AIegZZzNIjPLC) | [Juste une femme \(Rendez\-vous Sylvestre \- Saison 2\)](https://open.spotify.com/album/3qXijU5DRIwNx3cCXl1dfx) | 4:06 | 2026-09-10 | 2026-12-18 |
 | [J’en ai pas encore fini](https://open.spotify.com/track/0hrtAH1qXHDIkEVX4XQYRr) | [Grand Corps Malade](https://open.spotify.com/artist/3PsyPWjsftbfeXGorZv4AM) | [J'en ai pas encore fini](https://open.spotify.com/album/4Z3JZPSywHfItYA8Tzqvgv) | 3:28 | 2026-06-04 | 2026-09-18 |
 | [J’suis QLF](https://open.spotify.com/track/1SD5DVz2m8QWDVZRu3E94P) | [Benjamin Biolay](https://open.spotify.com/artist/26Kq9bSJsElA93PflKEB1A) | [J'suis QLF](https://open.spotify.com/album/4mSPYYMKQaS2T5UENy0QbU) | 4:13 | 2026-07-09 | 2026-11-13 |
 | [J’veux du cuir](https://open.spotify.com/track/40pW3lzalVawpg8oTL1uv8) | [Vanille](https://open.spotify.com/artist/2cDOL359PIxZf239UwINjI) | [J’veux du cuir](https://open.spotify.com/album/3qWWwn60K9WIFBILpDXHxb) | 2:44 | 2025-12-11 | 2026-04-10 |
@@ -214,7 +214,7 @@
 | [Le Petit Pêcheur](https://open.spotify.com/track/7LBYUp2QeFNjNmfncY4DHU) | [Manon Lisa](https://open.spotify.com/artist/2qzxrbVBGwJjYOay7mJmhf) | [Le Petit Pêcheur](https://open.spotify.com/album/1jjbImjSR9gTjqmbjTA4OB) | 2:09 | 2026-02-19 | 2026-05-29 |
 | [Le Plus Beau](https://open.spotify.com/track/1hDnVeTL6IHjuCyacA7QvV) | [TeddyBear](https://open.spotify.com/artist/2wMA0cyQGggqKOjMfUNenu) | [Le Plus Beau](https://open.spotify.com/album/4s8YhG1eTxmFmpHRiaig1P) | 2:48 | 2026-09-17 |  |
 | [Le printemps](https://open.spotify.com/track/4gfVA7TLcyZFXAZfIbOibg) | [Tim Dup](https://open.spotify.com/artist/2Ksaxtwx8hMgjUkzIoGDXE), [Laura Cahen](https://open.spotify.com/artist/7F6KYZeQpL5MqAnMFG8a4F) | [Le printemps](https://open.spotify.com/album/3ilAK0ebYgeH95fevozMPP) | 3:06 | 2025-10-02 | 2026-02-13 |
-| [Le prochain rêve \(feat\. Styleto\)](https://open.spotify.com/track/477sMUpyAj8Am3a5VLfy8p) | [Grand Corps Malade](https://open.spotify.com/artist/3PsyPWjsftbfeXGorZv4AM), [Styleto](https://open.spotify.com/artist/4vbZKiwmvbbW6onily9SJ5) | [Le prochain rêve \(feat\. Styleto\)](https://open.spotify.com/album/1wsEpdvPcsITTV5wd0LAuv) | 3:16 | 2026-06-18 |  |
+| [Le prochain rêve \(feat\. Styleto\)](https://open.spotify.com/track/477sMUpyAj8Am3a5VLfy8p) | [Grand Corps Malade](https://open.spotify.com/artist/3PsyPWjsftbfeXGorZv4AM), [Styleto](https://open.spotify.com/artist/4vbZKiwmvbbW6onily9SJ5) | [Le prochain rêve \(feat\. Styleto\)](https://open.spotify.com/album/1wsEpdvPcsITTV5wd0LAuv) | 3:16 | 2026-06-18 | 2026-12-18 |
 | [Le retour des beaux jours](https://open.spotify.com/track/7yFFmbTlVZZHW33AdcMBKP) | [Vanessa Paradis](https://open.spotify.com/artist/1FmxE030Xe2H8Bn9bdv6Pd) | [Le retour des beaux jours](https://open.spotify.com/album/45IfEOM2tJVHxpNiC9uOmG) | 3:35 | 2025-08-28 | 2025-12-12 |
 | [Le rivage](https://open.spotify.com/track/0NAAqdRd9ZJhFCk6fm4IXF) | [Raphaël](https://open.spotify.com/artist/1NPnXlXdEfr5ZxhEDsFevM), [Cesária Evora](https://open.spotify.com/artist/0Nks3cFWU2a7rooAlFQYgn) | [Le rivage](https://open.spotify.com/album/1edaYiBOVXqs0WFwTNGLO9) | 2:35 | 2025-03-13 | 2025-08-01 |
 | [Le sais\-tu ¿ \(feat\. Marguerite Thiam\)](https://open.spotify.com/track/1Hyyaf12M5APsTxHilyZ8U) | [Gaëtan Roussel](https://open.spotify.com/artist/2FDsdMev4pzIXwoJGXi9zf), [Marguerite Thiam](https://open.spotify.com/artist/0q8xRKBXrsCAzK5Ynq4U8B) | [Le sais\-tu ¿ \(feat\. Marguerite Thiam\)](https://open.spotify.com/album/0dRTUlOrE2Ak042ebFuowC) | 4:00 | 2024-06-27 | 2024-11-08 |
@@ -341,7 +341,7 @@
 | [Quand on s'engueule](https://open.spotify.com/track/2R8VKVsNT5wi8QU08n73ed) | [Carla De Coignac](https://open.spotify.com/artist/0S71ohbhoJii4mG4geSK2B), [Mathieu Canaby](https://open.spotify.com/artist/74jRXWKxm3Mlc0EhyzMsW1) | [Quand on s'engueule](https://open.spotify.com/album/7FGgYIUBiknLtFO6RO666n) | 2:52 | 2026-02-27 | 2026-06-05 |
 | [Que la vie est belle](https://open.spotify.com/track/0QDrItLjyI726Im83QR66W) | [Keren Ann](https://open.spotify.com/artist/4v1YZL83eLyemlt32wWAoA) | [Paris Amour](https://open.spotify.com/album/3dvIlg1tuKOqYaAU8eYFJ5) | 3:23 | 2025-11-06 | 2026-03-20 |
 | [Que Ma Peau](https://open.spotify.com/track/1PdWbXnOiud2UTSvvklYBa) | [Camélia Jordana](https://open.spotify.com/artist/2XkCa3HcntokIgOP5N3QO7) | [Que Ma Peau](https://open.spotify.com/album/0Uos1SYcI4YEVnnNAI5jXj) | 2:45 | 2026-02-27 | 2026-05-29 |
-| [Que reste\-t\-il de moi ?](https://open.spotify.com/track/3a0qWLvCFukamkr8vNAu7w) | [Noor](https://open.spotify.com/artist/3fguWOo99xwsT4VgVeSvJO) | [1900 jours](https://open.spotify.com/album/2XbDLC9ZtqgrZoftlf5j3q) | 3:37 | 2026-04-16 | 2026-09-25 |
+| [Que reste\-t\-il de moi ?](https://open.spotify.com/track/3a0qWLvCFukamkr8vNAu7w) | [Noor](https://open.spotify.com/artist/3fguWOo99xwsT4VgVeSvJO) | [1900 jours](https://open.spotify.com/album/2XbDLC9ZtqgrZoftlf5j3q) | 3:37 | 2026-04-16 |  |
 | [Quelques centimes](https://open.spotify.com/track/1oUatsJ6OTgHVAyfyl5In2) | [Marie\-Flore](https://open.spotify.com/artist/3bM1MZ42q6lUJqHDaDwcKr) | [Quelques centimes](https://open.spotify.com/album/3VW8z9MaYAbCxBgVJq4pSg) | 3:57 | 2024-09-19 | 2025-01-24 |
 | [Qui](https://open.spotify.com/track/4sqwuUeNZGR8NTIUf1I8AB) | [Nka](https://open.spotify.com/artist/1iuyyjgdZEj54Y1vd5SyKz) | [Qui](https://open.spotify.com/album/7lVv14cj4hKWN3KKerlL2L) | 4:07 | 2026-10-01 | 2026-11-06 |
 | [Qui je suis](https://open.spotify.com/track/4rsfYBYSSgPM7gLjLJ4TXg) | [Montemarco](https://open.spotify.com/artist/3A86WsWLl8c2VVUhIKbQHq) | [Qui je suis](https://open.spotify.com/album/4FkRIXP7dxVHUYzUsfuYTV) | 3:01 | 2026-12-03 |  |
@@ -416,6 +416,7 @@
 | [Un homme heureux](https://open.spotify.com/track/6aFYcIEHx17g7tInOQFF3t) | [Arthur Teboul](https://open.spotify.com/artist/2Nx3N8Sumn7MX5kVyDT9Y6), [Baptiste Trotignon](https://open.spotify.com/artist/13hKwJWXAVm2hYLiJbM69R) | [Piano Voix Plus](https://open.spotify.com/album/2KV6vuCpm7D0stDWSwxcCr) | 3:04 | 2024-12-05 | 2025-05-02 |
 | [un thé?](https://open.spotify.com/track/0vfazLBkcqqyQHJEcdrQDP) | [aupinard](https://open.spotify.com/artist/33U9I7yBy34UXqKYObItne) | [un thé?](https://open.spotify.com/album/5Ui4e36gPTGfjiER2wVsAI) | 2:32 | 2026-02-27 | 2026-05-29 |
 | [Une minute encore](https://open.spotify.com/track/1LpfdLXt8RjQKbjigw4mcx) | [Ronnie](https://open.spotify.com/artist/6a8uf5LXFZ22BzKMpU9YFz), [Safia Nolin](https://open.spotify.com/artist/6A2d6U7npV8B6suj2A5bVJ) | [Une minute encore](https://open.spotify.com/album/5nvDbyAcX6x095hsA1fnOO) | 2:54 | 2026-01-22 | 2026-05-01 |
+| [Utopia](https://open.spotify.com/track/5YG55gPOs7frnVNySOP6xa) | [Clara Ysé](https://open.spotify.com/artist/5resnspF60fUdkKmQHn8em) | [Utopia](https://open.spotify.com/album/4SAMTDLXx4e4kzCIQaX11Y) | 1:58 | 2026-12-17 |  |
 | [vestiaire](https://open.spotify.com/track/1l73TR0XQyd3UAPv1JritE) | [The Doug](https://open.spotify.com/artist/1AT7xbkG9hKbNlvGfZtA7S) | [vestiaire](https://open.spotify.com/album/26Slz1vGSAqtp6eW2z2Lzp) | 2:52 | 2025-05-01 | 2025-05-23 |
 | [Violette](https://open.spotify.com/track/7smDg0K71zHvU7w0qRiUOG) | [Manon Lisa](https://open.spotify.com/artist/2qzxrbVBGwJjYOay7mJmhf) | [Violette](https://open.spotify.com/album/100JcLvH3jFj7EvC3r4mNr) | 2:41 | 2024-11-28 | 2025-04-25 |
 | [Vivant](https://open.spotify.com/track/79WNuukBSoDzaem1LT4IZ4) | [Malik Djoudi](https://open.spotify.com/artist/5STTEE3TlZg9gb3xNC4RHF) | [Vivant](https://open.spotify.com/album/1Mf3XaYg2XWFDR5E0D2RCX) | 3:02 | 2024-06-27 | 2024-11-08 |

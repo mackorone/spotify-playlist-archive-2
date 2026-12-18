@@ -1,12 +1,12 @@
 {
   "description": "Cozy Christmas jazz tunes for your shopping, wrapping, cooking, studying or relaxing.",
-  "num_followers": 63239,
+  "num_followers": 63774,
   "original_name": "Jazzy Christmas Chill\ud83c\udf84\u2728",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJXMO/vtocMozYLseamib4jWWSFZ",
+  "snapshot_id": "AAAAAG2jmhBcRpzk3Uh2+8Vo1hQXt7E6",
   "tracks": [
     {
       "added_at": "2026-12-11 09:34:20",
@@ -107,22 +107,6 @@
     {
       "added_at": "2026-12-11 09:34:20",
       "album": {
-        "name": "Have Yourself A Merry Little Christmas",
-        "url": "https://open.spotify.com/album/6m7JdrIDGe2xc7l3nCOFh5"
-      },
-      "artists": [
-        {
-          "name": "Denzel Sachs",
-          "url": "https://open.spotify.com/artist/3SB6ICG4p7cvBEjSLNSBMw"
-        }
-      ],
-      "duration_ms": 251053,
-      "name": "Have Yourself A Merry Little Christmas",
-      "url": "https://open.spotify.com/track/0enMSlACfwj5R3U6cKjNeF"
-    },
-    {
-      "added_at": "2026-12-11 09:34:20",
-      "album": {
         "name": "This Time of Year",
         "url": "https://open.spotify.com/album/0UPpgjXaveyo92FO0zdIIL"
       },
@@ -135,6 +119,22 @@
       "duration_ms": 108959,
       "name": "Let it Snow",
       "url": "https://open.spotify.com/track/7fdouZD8z3H05NzuqHNKvz"
+    },
+    {
+      "added_at": "2026-12-11 09:34:20",
+      "album": {
+        "name": "Have Yourself A Merry Little Christmas",
+        "url": "https://open.spotify.com/album/6m7JdrIDGe2xc7l3nCOFh5"
+      },
+      "artists": [
+        {
+          "name": "Denzel Sachs",
+          "url": "https://open.spotify.com/artist/3SB6ICG4p7cvBEjSLNSBMw"
+        }
+      ],
+      "duration_ms": 251053,
+      "name": "Have Yourself A Merry Little Christmas",
+      "url": "https://open.spotify.com/track/0enMSlACfwj5R3U6cKjNeF"
     },
     {
       "added_at": "2026-12-11 09:34:20",
@@ -251,22 +251,6 @@
     {
       "added_at": "2026-12-11 09:34:20",
       "album": {
-        "name": "When Bells Go Quiet",
-        "url": "https://open.spotify.com/album/5JmVlutZebvFOFtZDKPX7p"
-      },
-      "artists": [
-        {
-          "name": "Willowdale",
-          "url": "https://open.spotify.com/artist/57UeAcyqrdUXJlNLqXFtIF"
-        }
-      ],
-      "duration_ms": 154428,
-      "name": "When Bells Go Quiet",
-      "url": "https://open.spotify.com/track/73WJID0iO4cQfmt1GG1vfk"
-    },
-    {
-      "added_at": "2026-12-11 09:34:20",
-      "album": {
         "name": "I'll Be Home for Christmas",
         "url": "https://open.spotify.com/album/2xxJD8McJsnlQlkNj9NILv"
       },
@@ -279,22 +263,6 @@
       "duration_ms": 154031,
       "name": "I'll Be Home for Christmas",
       "url": "https://open.spotify.com/track/3F1Fpjt9EksbXyF88kwlvc"
-    },
-    {
-      "added_at": "2026-12-11 09:34:20",
-      "album": {
-        "name": "O come all ye faithful",
-        "url": "https://open.spotify.com/album/5RYjwFs6SoHvS4XzobAAD1"
-      },
-      "artists": [
-        {
-          "name": "Jeff Laine & Co",
-          "url": "https://open.spotify.com/artist/4i2Ps9G6SHd16reEGA5xva"
-        }
-      ],
-      "duration_ms": 186590,
-      "name": "O come all ye faithful",
-      "url": "https://open.spotify.com/track/4UgEfUpPFhMAQKbH9ewEog"
     },
     {
       "added_at": "2026-12-11 09:34:20",
@@ -315,6 +283,38 @@
     {
       "added_at": "2026-12-11 09:34:20",
       "album": {
+        "name": "When Bells Go Quiet",
+        "url": "https://open.spotify.com/album/5JmVlutZebvFOFtZDKPX7p"
+      },
+      "artists": [
+        {
+          "name": "Willowdale",
+          "url": "https://open.spotify.com/artist/57UeAcyqrdUXJlNLqXFtIF"
+        }
+      ],
+      "duration_ms": 154428,
+      "name": "When Bells Go Quiet",
+      "url": "https://open.spotify.com/track/73WJID0iO4cQfmt1GG1vfk"
+    },
+    {
+      "added_at": "2026-12-11 09:34:20",
+      "album": {
+        "name": "O come all ye faithful",
+        "url": "https://open.spotify.com/album/5RYjwFs6SoHvS4XzobAAD1"
+      },
+      "artists": [
+        {
+          "name": "Jeff Laine & Co",
+          "url": "https://open.spotify.com/artist/4i2Ps9G6SHd16reEGA5xva"
+        }
+      ],
+      "duration_ms": 186590,
+      "name": "O come all ye faithful",
+      "url": "https://open.spotify.com/track/4UgEfUpPFhMAQKbH9ewEog"
+    },
+    {
+      "added_at": "2026-12-11 09:34:20",
+      "album": {
         "name": "The Christmas I Fell For You",
         "url": "https://open.spotify.com/album/6sgyWLAhf8JAUT7nC7KquK"
       },
@@ -331,22 +331,6 @@
     {
       "added_at": "2026-12-11 09:34:20",
       "album": {
-        "name": "A Christmas Feeling",
-        "url": "https://open.spotify.com/album/65h1sbXFjZCaVuTQMfkZeF"
-      },
-      "artists": [
-        {
-          "name": "Baker St.",
-          "url": "https://open.spotify.com/artist/0k4UL5tOqUHXxJpxM4Wyae"
-        }
-      ],
-      "duration_ms": 193537,
-      "name": "A Christmas Feeling",
-      "url": "https://open.spotify.com/track/02pcI6xxVuefKcYNA7prZh"
-    },
-    {
-      "added_at": "2026-12-11 09:34:20",
-      "album": {
         "name": "Yuletide",
         "url": "https://open.spotify.com/album/6C1VbYmAvx84Vvs8gzvUSj"
       },
@@ -359,6 +343,22 @@
       "duration_ms": 212769,
       "name": "Yuletide",
       "url": "https://open.spotify.com/track/3YiqX79C4jWKkF3nmGodiu"
+    },
+    {
+      "added_at": "2026-12-11 09:34:20",
+      "album": {
+        "name": "A Christmas Feeling",
+        "url": "https://open.spotify.com/album/65h1sbXFjZCaVuTQMfkZeF"
+      },
+      "artists": [
+        {
+          "name": "Baker St.",
+          "url": "https://open.spotify.com/artist/0k4UL5tOqUHXxJpxM4Wyae"
+        }
+      ],
+      "duration_ms": 193537,
+      "name": "A Christmas Feeling",
+      "url": "https://open.spotify.com/track/02pcI6xxVuefKcYNA7prZh"
     },
     {
       "added_at": "2026-12-11 09:34:20",
@@ -555,18 +555,18 @@
     {
       "added_at": "2026-12-11 09:34:20",
       "album": {
-        "name": "Sleigh Ride",
-        "url": "https://open.spotify.com/album/6hbTuHeuAM0yemXJ1mmqQO"
+        "name": "White Christmas",
+        "url": "https://open.spotify.com/album/4VQwViovYI2PTh3keI92lz"
       },
       "artists": [
         {
-          "name": "Glass Trio",
-          "url": "https://open.spotify.com/artist/2RfscHz3ooemLWvQslMeqm"
+          "name": "Sam Creese",
+          "url": "https://open.spotify.com/artist/4clo4DnnChvymuKlxBeg7q"
         }
       ],
-      "duration_ms": 379437,
-      "name": "Sleigh Ride",
-      "url": "https://open.spotify.com/track/3R52G5gjn3i2Gv91lvY4iL"
+      "duration_ms": 182681,
+      "name": "White Christmas",
+      "url": "https://open.spotify.com/track/57IolfqCz7kXFdE5bGXXQB"
     },
     {
       "added_at": "2026-12-11 09:34:20",
@@ -587,18 +587,18 @@
     {
       "added_at": "2026-12-11 09:34:20",
       "album": {
-        "name": "White Christmas",
-        "url": "https://open.spotify.com/album/4VQwViovYI2PTh3keI92lz"
+        "name": "Sleigh Ride",
+        "url": "https://open.spotify.com/album/6hbTuHeuAM0yemXJ1mmqQO"
       },
       "artists": [
         {
-          "name": "Sam Creese",
-          "url": "https://open.spotify.com/artist/4clo4DnnChvymuKlxBeg7q"
+          "name": "Glass Trio",
+          "url": "https://open.spotify.com/artist/2RfscHz3ooemLWvQslMeqm"
         }
       ],
-      "duration_ms": 182681,
-      "name": "White Christmas",
-      "url": "https://open.spotify.com/track/57IolfqCz7kXFdE5bGXXQB"
+      "duration_ms": 379437,
+      "name": "Sleigh Ride",
+      "url": "https://open.spotify.com/track/3R52G5gjn3i2Gv91lvY4iL"
     },
     {
       "added_at": "2026-12-11 09:34:20",
@@ -779,22 +779,6 @@
     {
       "added_at": "2026-12-11 09:34:20",
       "album": {
-        "name": "This year christmas is mine",
-        "url": "https://open.spotify.com/album/3Nj82ORNyD2N4JTFUXl0vU"
-      },
-      "artists": [
-        {
-          "name": "Moonlight Static",
-          "url": "https://open.spotify.com/artist/1tlwlaELqls4v44QERlHXk"
-        }
-      ],
-      "duration_ms": 202194,
-      "name": "This year christmas is mine",
-      "url": "https://open.spotify.com/track/6UGBPtTXl6CjCOAw8a3ZBZ"
-    },
-    {
-      "added_at": "2026-12-11 09:34:20",
-      "album": {
         "name": "The Christmas Waltz",
         "url": "https://open.spotify.com/album/2NUdN3lW2hk36jWM29TV3f"
       },
@@ -807,6 +791,22 @@
       "duration_ms": 153739,
       "name": "The Christmas Waltz",
       "url": "https://open.spotify.com/track/1q2XwPvKpt7ujJ9LoC1cbo"
+    },
+    {
+      "added_at": "2026-12-11 09:34:20",
+      "album": {
+        "name": "This year christmas is mine",
+        "url": "https://open.spotify.com/album/3Nj82ORNyD2N4JTFUXl0vU"
+      },
+      "artists": [
+        {
+          "name": "Moonlight Static",
+          "url": "https://open.spotify.com/artist/1tlwlaELqls4v44QERlHXk"
+        }
+      ],
+      "duration_ms": 202194,
+      "name": "This year christmas is mine",
+      "url": "https://open.spotify.com/track/6UGBPtTXl6CjCOAw8a3ZBZ"
     },
     {
       "added_at": "2026-12-11 09:34:20",
@@ -939,18 +939,18 @@
     {
       "added_at": "2026-12-11 09:34:20",
       "album": {
-        "name": "Christmas Kiss",
-        "url": "https://open.spotify.com/album/1ZGCxC05Xyfe9PW1ZQkEPc"
+        "name": "We Three Kings",
+        "url": "https://open.spotify.com/album/1Q2yEQkTcFH0O7wp5tA1bH"
       },
       "artists": [
         {
-          "name": "Vendla",
-          "url": "https://open.spotify.com/artist/4uWu7kqFidRgiqrLM5x1Vu"
+          "name": "Augustus Step",
+          "url": "https://open.spotify.com/artist/6pLbnxGxHee8tyi6X1f44M"
         }
       ],
-      "duration_ms": 151345,
-      "name": "The Winter Song",
-      "url": "https://open.spotify.com/track/0uo9UAJQ9o4O1U8wxR7Ipj"
+      "duration_ms": 179183,
+      "name": "We Three Kings",
+      "url": "https://open.spotify.com/track/220q8pjM8CL42cIGT1jSBj"
     },
     {
       "added_at": "2026-12-11 09:34:20",
@@ -967,22 +967,6 @@
       "duration_ms": 126007,
       "name": "Away in a manger",
       "url": "https://open.spotify.com/track/0E6J6VqH8KDsWoRW9uwNBY"
-    },
-    {
-      "added_at": "2026-12-11 09:34:20",
-      "album": {
-        "name": "We Three Kings",
-        "url": "https://open.spotify.com/album/1Q2yEQkTcFH0O7wp5tA1bH"
-      },
-      "artists": [
-        {
-          "name": "Augustus Step",
-          "url": "https://open.spotify.com/artist/6pLbnxGxHee8tyi6X1f44M"
-        }
-      ],
-      "duration_ms": 179183,
-      "name": "We Three Kings",
-      "url": "https://open.spotify.com/track/220q8pjM8CL42cIGT1jSBj"
     },
     {
       "added_at": "2026-12-11 09:34:20",
@@ -1031,6 +1015,22 @@
       "duration_ms": 123173,
       "name": "O Tannenbaum",
       "url": "https://open.spotify.com/track/0Qh82xyuVeCP8TU9LHZOk7"
+    },
+    {
+      "added_at": "2026-12-11 09:34:20",
+      "album": {
+        "name": "Christmas Kiss",
+        "url": "https://open.spotify.com/album/1ZGCxC05Xyfe9PW1ZQkEPc"
+      },
+      "artists": [
+        {
+          "name": "Vendla",
+          "url": "https://open.spotify.com/artist/4uWu7kqFidRgiqrLM5x1Vu"
+        }
+      ],
+      "duration_ms": 151345,
+      "name": "The Winter Song",
+      "url": "https://open.spotify.com/track/0uo9UAJQ9o4O1U8wxR7Ipj"
     },
     {
       "added_at": "2026-12-11 09:34:20",
@@ -1163,22 +1163,6 @@
     {
       "added_at": "2026-12-11 09:34:20",
       "album": {
-        "name": "A Wishful Night",
-        "url": "https://open.spotify.com/album/3YOAvLdHA3542tlY3VwUtA"
-      },
-      "artists": [
-        {
-          "name": "Martin Landstr\u00f6m",
-          "url": "https://open.spotify.com/artist/4S6bYPPOxQPs9hSnUBbGBN"
-        }
-      ],
-      "duration_ms": 147450,
-      "name": "A Wishful Night",
-      "url": "https://open.spotify.com/track/3jWmXtJ3wsEeT7irjvhSWD"
-    },
-    {
-      "added_at": "2026-12-11 09:34:20",
-      "album": {
         "name": "Go Tell It On The Mountain",
         "url": "https://open.spotify.com/album/7IbDqi94MtPmiq4eLlZf6i"
       },
@@ -1207,6 +1191,22 @@
       "duration_ms": 105235,
       "name": "Angels from the Realms of Glory",
       "url": "https://open.spotify.com/track/4AHihkbxRhNCsOnJdy8NBC"
+    },
+    {
+      "added_at": "2026-12-11 09:34:20",
+      "album": {
+        "name": "A Wishful Night",
+        "url": "https://open.spotify.com/album/3YOAvLdHA3542tlY3VwUtA"
+      },
+      "artists": [
+        {
+          "name": "Martin Landstr\u00f6m",
+          "url": "https://open.spotify.com/artist/4S6bYPPOxQPs9hSnUBbGBN"
+        }
+      ],
+      "duration_ms": 147450,
+      "name": "A Wishful Night",
+      "url": "https://open.spotify.com/track/3jWmXtJ3wsEeT7irjvhSWD"
     },
     {
       "added_at": "2026-12-11 09:34:20",
@@ -1259,22 +1259,6 @@
     {
       "added_at": "2026-12-11 09:34:20",
       "album": {
-        "name": "Christmas Time",
-        "url": "https://open.spotify.com/album/4O0xBHOwwopsTrx6Jo3MRt"
-      },
-      "artists": [
-        {
-          "name": "Dan Evans-Parker",
-          "url": "https://open.spotify.com/artist/4OSxWbYWRbUZzmkKS6PRM4"
-        }
-      ],
-      "duration_ms": 73034,
-      "name": "Up on the Housetop",
-      "url": "https://open.spotify.com/track/2vGxnEVP4CQXSij7f2Bil9"
-    },
-    {
-      "added_at": "2026-12-11 09:34:20",
-      "album": {
         "name": "Winter Serenade",
         "url": "https://open.spotify.com/album/6xvffKzCHUeklqySxTdK7V"
       },
@@ -1287,6 +1271,22 @@
       "duration_ms": 187587,
       "name": "Winter Serenade",
       "url": "https://open.spotify.com/track/0RjianjAK0XaKKeKzFKDIJ"
+    },
+    {
+      "added_at": "2026-12-11 09:34:20",
+      "album": {
+        "name": "Christmas Time",
+        "url": "https://open.spotify.com/album/4O0xBHOwwopsTrx6Jo3MRt"
+      },
+      "artists": [
+        {
+          "name": "Dan Evans-Parker",
+          "url": "https://open.spotify.com/artist/4OSxWbYWRbUZzmkKS6PRM4"
+        }
+      ],
+      "duration_ms": 73034,
+      "name": "Up on the Housetop",
+      "url": "https://open.spotify.com/track/2vGxnEVP4CQXSij7f2Bil9"
     }
   ],
   "unique_name": "Jazzy Christmas Chill\ud83c\udf84\u2728",

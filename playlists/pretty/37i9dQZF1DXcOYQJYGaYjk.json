@@ -1,12 +1,12 @@
 {
   "description": "For those that like it hard and heavy. Cover: Motionless In White",
-  "num_followers": 214657,
+  "num_followers": 214643,
   "original_name": "Heavy Gamers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAUIAbiWz8rr4Th29OurF9i2XPwF",
+  "snapshot_id": "AAAAAE6JN4w6QGoTF3MYsBZf/6aqTHb2",
   "tracks": [
     {
       "added_at": "2026-11-30 03:29:00",
@@ -483,6 +483,26 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
+        "name": "Ritual",
+        "url": "https://open.spotify.com/album/1JIIc6FIetBaCAzWkCSBjL"
+      },
+      "artists": [
+        {
+          "name": "In This Moment",
+          "url": "https://open.spotify.com/artist/6tbLPxj1uQ6vsRQZI2YFCT"
+        },
+        {
+          "name": "Rob Halford",
+          "url": "https://open.spotify.com/artist/7CTjkl9M3enzBBfm1u10Sy"
+        }
+      ],
+      "duration_ms": 247373,
+      "name": "Black Wedding (feat. Rob Halford)",
+      "url": "https://open.spotify.com/track/3zUwwYcmob803s2Bkck8GY"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
         "name": "Venom (Deluxe Edition)",
         "url": "https://open.spotify.com/album/1YjxZhd158jSm2906JqzXF"
       },
@@ -527,26 +547,6 @@
       "duration_ms": 175249,
       "name": "Forgotten",
       "url": "https://open.spotify.com/track/0ZZCltcOacjI1kY4BnVDjt"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
-        "name": "Ritual",
-        "url": "https://open.spotify.com/album/1JIIc6FIetBaCAzWkCSBjL"
-      },
-      "artists": [
-        {
-          "name": "In This Moment",
-          "url": "https://open.spotify.com/artist/6tbLPxj1uQ6vsRQZI2YFCT"
-        },
-        {
-          "name": "Rob Halford",
-          "url": "https://open.spotify.com/artist/7CTjkl9M3enzBBfm1u10Sy"
-        }
-      ],
-      "duration_ms": 247373,
-      "name": "Black Wedding (feat. Rob Halford)",
-      "url": "https://open.spotify.com/track/3zUwwYcmob803s2Bkck8GY"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -815,22 +815,18 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
-        "name": "Usurper",
-        "url": "https://open.spotify.com/album/1A4MawPGDWMpHRwJKjbb7w"
+        "name": "A Fate Worse Than Loneliness",
+        "url": "https://open.spotify.com/album/05Le7pf7KPD3PzN060P8KM"
       },
       "artists": [
         {
-          "name": "Kingdom Of Giants",
-          "url": "https://open.spotify.com/artist/77rcxvpDqP78d90dL3DNNe"
-        },
-        {
-          "name": "Enrose",
-          "url": "https://open.spotify.com/artist/7EqFDFVWkQEtzEwCVwtqcN"
+          "name": "Showing Teeth",
+          "url": "https://open.spotify.com/artist/6NmmsGOQdDqyXlNVA6uGWv"
         }
       ],
-      "duration_ms": 224357,
-      "name": "A Part Of You",
-      "url": "https://open.spotify.com/track/4xpkgrJRdSXD2cLgo6Diik"
+      "duration_ms": 209939,
+      "name": "Make It Out",
+      "url": "https://open.spotify.com/track/4AheSnVw03Gilc49ArDskT"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -851,18 +847,22 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
-        "name": "A Fate Worse Than Loneliness",
-        "url": "https://open.spotify.com/album/05Le7pf7KPD3PzN060P8KM"
+        "name": "Usurper",
+        "url": "https://open.spotify.com/album/1A4MawPGDWMpHRwJKjbb7w"
       },
       "artists": [
         {
-          "name": "Showing Teeth",
-          "url": "https://open.spotify.com/artist/6NmmsGOQdDqyXlNVA6uGWv"
+          "name": "Kingdom Of Giants",
+          "url": "https://open.spotify.com/artist/77rcxvpDqP78d90dL3DNNe"
+        },
+        {
+          "name": "Enrose",
+          "url": "https://open.spotify.com/artist/7EqFDFVWkQEtzEwCVwtqcN"
         }
       ],
-      "duration_ms": 209939,
-      "name": "Make It Out",
-      "url": "https://open.spotify.com/track/4AheSnVw03Gilc49ArDskT"
+      "duration_ms": 224357,
+      "name": "A Part Of You",
+      "url": "https://open.spotify.com/track/4xpkgrJRdSXD2cLgo6Diik"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -935,22 +935,6 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
-        "name": "Does Heaven Ever Mourn For Me",
-        "url": "https://open.spotify.com/album/3xsXZziFbYhdjgqklWcn7T"
-      },
-      "artists": [
-        {
-          "name": "Like Moths To Flames",
-          "url": "https://open.spotify.com/artist/6RRpZz1uPqY9E28kmSPAhw"
-        }
-      ],
-      "duration_ms": 193500,
-      "name": "Tie the Ivy Through My Ribcage",
-      "url": "https://open.spotify.com/track/4U7kgwMO35nNjvjae86cHR"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
         "name": "And Justice for None (Deluxe)",
         "url": "https://open.spotify.com/album/2IA9d7atwNgtiS6Tpv9WKt"
       },
@@ -963,6 +947,22 @@
       "duration_ms": 209703,
       "name": "Sham Pain",
       "url": "https://open.spotify.com/track/0nqIqABZcujg05mkixJV60"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
+        "name": "Does Heaven Ever Mourn For Me",
+        "url": "https://open.spotify.com/album/3xsXZziFbYhdjgqklWcn7T"
+      },
+      "artists": [
+        {
+          "name": "Like Moths To Flames",
+          "url": "https://open.spotify.com/artist/6RRpZz1uPqY9E28kmSPAhw"
+        }
+      ],
+      "duration_ms": 193500,
+      "name": "Tie the Ivy Through My Ribcage",
+      "url": "https://open.spotify.com/track/4U7kgwMO35nNjvjae86cHR"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -1115,22 +1115,6 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
-        "name": "She Let The World Run Rampant",
-        "url": "https://open.spotify.com/album/6GJl7skIeGqtZZqqQPglHS"
-      },
-      "artists": [
-        {
-          "name": "Rev3rent",
-          "url": "https://open.spotify.com/artist/45q5wK6iCBMgxlghmyjkUD"
-        }
-      ],
-      "duration_ms": 151200,
-      "name": "Eyes Wide Shut",
-      "url": "https://open.spotify.com/track/4EMQgiOJcduxSGqjwbDorP"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
         "name": "Violence",
         "url": "https://open.spotify.com/album/4UAlJGUNnwtvMwqtOdyRkE"
       },
@@ -1143,6 +1127,22 @@
       "duration_ms": 260251,
       "name": "Violence",
       "url": "https://open.spotify.com/track/20gEBlIblHvKx5rhtMWiPg"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
+        "name": "She Let The World Run Rampant",
+        "url": "https://open.spotify.com/album/6GJl7skIeGqtZZqqQPglHS"
+      },
+      "artists": [
+        {
+          "name": "Rev3rent",
+          "url": "https://open.spotify.com/artist/45q5wK6iCBMgxlghmyjkUD"
+        }
+      ],
+      "duration_ms": 151200,
+      "name": "Eyes Wide Shut",
+      "url": "https://open.spotify.com/track/4EMQgiOJcduxSGqjwbDorP"
     },
     {
       "added_at": "2026-11-30 03:29:00",

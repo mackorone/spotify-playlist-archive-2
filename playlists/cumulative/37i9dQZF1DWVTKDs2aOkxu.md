@@ -2,9 +2,9 @@
 
 ### [The Indie List](https://open.spotify.com/playlist/37i9dQZF1DWVTKDs2aOkxu)
 
-> The best indie music of the moment\. Cover: Mei Semones
+> The best indie music of the moment\. Cover: Jadu Heart
 
-1,318 songs - 3 day 6 hr 14 min
+1,320 songs - 3 day 6 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -129,7 +129,7 @@
 | [Before You I Just Forget](https://open.spotify.com/track/1oVAmJ2oaHv5NWFH99jCWE) | [Fontaines D.C.](https://open.spotify.com/artist/3SXwqSqAoBz9WCI9PDQzY6) | [Romance \(Deluxe Edition\)](https://open.spotify.com/album/1eKVHMQJt9UVkuOb4gE3wy) | 3:56 | 2025-04-17 | 2025-09-19 |
 | [Belinda](https://open.spotify.com/track/1rs2lOYfBKNW5OCpeTIiVf) | [Σtella](https://open.spotify.com/artist/2tBWWgGv7H5ymPtJrT1rNu) | [Belinda](https://open.spotify.com/album/62HSUHlT6fzM1WjH8hHVWG) | 2:45 | 2026-09-17 | 2026-10-02 |
 | [Benjamin](https://open.spotify.com/track/4v7NvcYqZrlfmWmH8ZYUsz) | [Willie J Healey](https://open.spotify.com/artist/4T4JE09FOmRgv2Wzb6JaOR) | [Benjamin](https://open.spotify.com/album/5YoD2IL272Cl7rWY64sOjq) | 2:24 | 2026-10-22 | 2026-11-27 |
-| [Benny's Video](https://open.spotify.com/track/5N4sQdc3npLGzNfjg8kxlY) | [Gang of Youths](https://open.spotify.com/artist/142YBUGmLWCJigFLzgguf8) | [Benny's Video](https://open.spotify.com/album/6c3Ol8A3dtGWvo3fa9jun2) | 5:18 | 2026-11-13 |  |
+| [Benny's Video](https://open.spotify.com/track/5N4sQdc3npLGzNfjg8kxlY) | [Gang of Youths](https://open.spotify.com/artist/142YBUGmLWCJigFLzgguf8) | [Benny's Video](https://open.spotify.com/album/6c3Ol8A3dtGWvo3fa9jun2) | 5:18 | 2026-11-13 | 2026-12-18 |
 | [Berlin TV Tower](https://open.spotify.com/track/3DeVp7bfY7ua7eY95xgREC) | [Blondshell](https://open.spotify.com/artist/7qrEXiLLnWkkYHhadZ1Oij) | [Another Picture](https://open.spotify.com/album/2UizRzM5APPgxDAZN6LzXp) | 3:16 | 2025-11-14 | 2025-12-20 |
 | [Best Guess](https://open.spotify.com/track/4zZ1V5x9lvKz2KGpAOP8SV) | [Lucy Dacus](https://open.spotify.com/artist/07D1Bjaof0NFlU32KXiqUP) | [Best Guess](https://open.spotify.com/album/7mer2hSbDhEeC6lJvhoSfa) | 4:00 | 2025-02-14 | 2025-03-14 |
 | [Besties](https://open.spotify.com/track/4U9ZjqhaGF9wl56899E4sW) | [Black Country, New Road](https://open.spotify.com/artist/3PP6ghmOlDl2jaKaH0avUN) | [Forever Howlong](https://open.spotify.com/album/5FjaEW3Hi8vD2aoJNWln4t) | 3:36 | 2025-08-21 | 2025-11-14 |
@@ -463,6 +463,7 @@
 | [grapevine](https://open.spotify.com/track/37x7bNCSFxzYXoyrDZXQZd) | [lots of hands](https://open.spotify.com/artist/6sNcyjEVdNlZ0dpgr7EcT9) | [grapevine](https://open.spotify.com/album/1qHcE3ty5vL6pzzAkLw1HX) | 4:27 | 2026-04-30 | 2026-06-26 |
 | [Gravity](https://open.spotify.com/track/1omNLRiHBlp4j6XqvOmMU9) | [The Big Moon](https://open.spotify.com/artist/0KU55rzxAihPhi27MAuz9O) | [Gravity](https://open.spotify.com/album/1foXDZ0htLQ1ruRGkbKASP) | 3:41 | 2026-07-02 | 2026-08-07 |
 | [Great Destroyer](https://open.spotify.com/track/37VSm7OkJYKnGszEqUQm6d) | [Racing Mount Pleasant](https://open.spotify.com/artist/5zaSiNpGxS2lOvZTIZiOQX) | [Great Destroyer](https://open.spotify.com/album/3ovb20hHInBOA8IQA6cSGr) | 4:09 | 2026-11-13 |  |
+| [Great Dreams](https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc) | [Helena Deland](https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0) | [Great Dreams](https://open.spotify.com/album/7vJPjU7BWmxEDX5NP21fXr) | 5:02 | 2026-12-18 |  |
 | [Green Velvet](https://open.spotify.com/track/5s2GQSKlbKOzUvqyRfwjiE) | [JJerome87](https://open.spotify.com/artist/2UzQILybhlgKlKSiBikOio), [alt\-J](https://open.spotify.com/artist/3XHO7cRUPCLOr6jwp8vsx5) | [Green Velvet](https://open.spotify.com/album/6Ot5LdRWIDbv3CObiFqNaL) | 3:28 | 2026-06-25 | 2026-08-28 |
 | [Grenadine](https://open.spotify.com/track/2mmRj1egR3rhLwfpUZazfv) | [Sorcha Richardson](https://open.spotify.com/artist/04Zh21lNHZb2MCCcRcN2pc) | [Grenadine](https://open.spotify.com/album/3MBqDqbQylcQWNGVkFcQvU) | 3:08 | 2026-04-30 | 2026-06-12 |
 | [Gretchen](https://open.spotify.com/track/255KD8LTcbK1sqJVqtYwpe) | [Saint Clair](https://open.spotify.com/artist/79T09chv3YznpSxUAaAiAw) | [Gretchen](https://open.spotify.com/album/0uB6srYMGEDsmgE4sMzZj0) | 2:51 | 2026-06-04 | 2026-07-17 |
@@ -857,7 +858,7 @@
 | [Peace Song](https://open.spotify.com/track/2FPcTfECQrZviBAarAHv1f) | [Fat Dog](https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe) | [Peace Song](https://open.spotify.com/album/3U4GdhvZRA0RBQVD6sxHwm) | 3:10 | 2024-11-22 | 2025-03-28 |
 | [Peach](https://open.spotify.com/track/31n7a6fXg7srP9DSmAEmp2) | [Lizzy McAlpine](https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS) | [Angel](https://open.spotify.com/album/6mQC4efviywahzfwgLvye0) | 3:16 | 2026-09-17 | 2026-10-30 |
 | [Peel](https://open.spotify.com/track/0AmeoPjCxl4SoX7YUS69NC) | [PVA](https://open.spotify.com/artist/2d2ElnqC2cMPp7zcSyv3yG) | [Peel](https://open.spotify.com/album/5CYpNO9hLr9wfuajzb8LzY) | 3:13 | 2026-01-16 | 2026-03-20 |
-| [Penny Drop](https://open.spotify.com/track/32GjuqtqII6OOUIzPYbrfs) | [studio20](https://open.spotify.com/artist/2RLTzU6T70BdbKDd7Fcata) | [Penny Drop](https://open.spotify.com/album/6GlTwfD72bVGcDYyG4Jyv9) | 2:12 | 2026-10-08 |  |
+| [Penny Drop](https://open.spotify.com/track/32GjuqtqII6OOUIzPYbrfs) | [studio20](https://open.spotify.com/artist/2RLTzU6T70BdbKDd7Fcata) | [Penny Drop](https://open.spotify.com/album/6GlTwfD72bVGcDYyG4Jyv9) | 2:12 | 2026-10-08 | 2026-12-18 |
 | [Penny Sleeps](https://open.spotify.com/track/4NEZzp4GvzVEP39OWAiGFd) | [HONEYMOAN](https://open.spotify.com/artist/5J9s2Y6roGagMAipTa5XqV) | [Penny Sleeps](https://open.spotify.com/album/7ddzeb1G5JmAqTagzbphFU) | 2:54 | 2024-06-27 | 2024-07-19 |
 | [People Watching](https://open.spotify.com/track/3ZZyUf7WkhfN1JkQZZ00fI) | [Sam Fender](https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc) | [People Watching](https://open.spotify.com/album/2Qg1mJJObwIAJiFHTQvl9E) | 5:11 | 2024-11-15 | 2025-01-24 |
 | [Perfect Me](https://open.spotify.com/track/21f1QfiYHehakoXs0Zyeuz) | [Blossoms](https://open.spotify.com/artist/22RISwgVJyZu9lpqAcv1F5) | [Perfect Me](https://open.spotify.com/album/52Mane6O5Svocc9w3FhiCL) | 3:10 | 2024-07-25 | 2024-09-21 |
@@ -1295,6 +1296,7 @@
 | [Wink Wink](https://open.spotify.com/track/6GjXR9FaxCuDNbqBrP9aYO) | [Charli xcx](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5) | [Wink Wink](https://open.spotify.com/album/1WjjAPm4lSHSjupTleJaCA) | 2:02 | 2026-06-25 | 2026-07-17 |
 | [Winner](https://open.spotify.com/track/21GMGZQQ0MhG5mTe7cvs2Y) | [Sorry](https://open.spotify.com/artist/5eUda4BaWhUQWWJiP1ml5v) | [Winner](https://open.spotify.com/album/52JHUm1Y7NIxLdKu0qGwjt) | 3:52 | 2026-11-13 | 2026-12-04 |
 | [wiser](https://open.spotify.com/track/1iz2FeDIHjO9yfJnh39FxG) | [Molly Payton](https://open.spotify.com/artist/6mbzLeDgokrXD05pj6kf0N) | [wiser](https://open.spotify.com/album/4GKrKOaYMvxBMRd5mS6qNB) | 3:24 | 2026-10-08 | 2026-11-06 |
+| [Wish I Still Knew](https://open.spotify.com/track/1SXaWMqiAKtNsnLgLjEBcD) | [studio20](https://open.spotify.com/artist/2RLTzU6T70BdbKDd7Fcata) | [Wish I Still Knew / Penny Drop](https://open.spotify.com/album/3xCLo6Yzij7AgUhm9l0PST) | 4:18 | 2026-12-18 |  |
 | [Wish Upon You](https://open.spotify.com/track/5S6Lu1hiwmipUZZV4g9n1Z) | [Florence Road](https://open.spotify.com/artist/0zzKEeF2bAVKrWeKc9CyJV) | [Wish Upon You](https://open.spotify.com/album/1jB0LeWCN64fYmjJe2cW1V) | 4:37 | 2026-10-08 |  |
 | [Wishing Bone](https://open.spotify.com/track/1Rpc4MF6q5kH63rozkvlZg) | [Freak Slug](https://open.spotify.com/artist/5wk7sY8GIg5ihSI09EbWeS) | [Wishing Bone](https://open.spotify.com/album/7xtBW8XGdQdjPwnlZ8G42P) | 3:28 | 2026-09-17 | 2026-10-23 |
 | [Wishing Stone](https://open.spotify.com/track/2vXS0Aia2hmzUvZg2iFpEz) | [Sarah Julia](https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ) | [Wishing Stone](https://open.spotify.com/album/5Rq1WgYz5l7DSHU7FYgtbE) | 3:48 | 2026-07-02 | 2026-08-21 |

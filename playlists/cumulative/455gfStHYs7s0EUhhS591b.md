@@ -4,7 +4,7 @@
 
 > Feel\-good summer throwbacks and chilled lounge mixes to bring the summer vibe all year round.
 
-296 songs - 17 hr 15 min
+297 songs - 17 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -96,6 +96,7 @@
 | [Feel Again \- Lounge Edit](https://open.spotify.com/track/0YZPP5q0xm182fbAI6uTgg) | [TELYKAST](https://open.spotify.com/artist/7vWC03wqXwUqjPON8hc1tz), [Summer Is Calling](https://open.spotify.com/artist/34q9Zt0mBwYXGMeRq9m94u), [Moa Lisa](https://open.spotify.com/artist/0oUXA3boTncBMYFD5o6G2E) | [Feel Again \(Lounge Edit\)](https://open.spotify.com/album/0zTEmHrBbr8OL9ZGFR5Uow) | 3:00 | 2025-06-19 |  |
 | [Feel The Game \- Remix](https://open.spotify.com/track/5ze8PU3lJhTxbOg5HgiFCn) | [Stereoclip](https://open.spotify.com/artist/4x2Ejyd2OGXtZrPvAQWvYL) | [Echoes](https://open.spotify.com/album/1oyF52n5Za9DFmSC2t0KMN) | 4:45 | 2025-06-19 |  |
 | [Feeling](https://open.spotify.com/track/5nF1BWaR6390hjsImioVrF) | [SAMAHA \(EG\)](https://open.spotify.com/artist/6OZynIWFMwfKw4DCtm7qjc) | [Feeling](https://open.spotify.com/album/3zUch6dwgTwAx9c1HOZcvL) | 4:51 | 2026-01-23 |  |
+| [Feels Like](https://open.spotify.com/track/2mWEzqXE4Df0NVqxSvYjPW) | [ARTO](https://open.spotify.com/artist/3T70Dxzh4RhkD3jPvkRLxn) | [Feels Like](https://open.spotify.com/album/5P2AotkwVbG89TKRVbUrRp) | 3:39 | 2026-12-18 |  |
 | [Fire \- KAAK Remix](https://open.spotify.com/track/5IjtzKf1dNEwakXiITP5b4) | [Deep Dish](https://open.spotify.com/artist/720JYpdCgHuTmDeryW0wEA), [KAAK](https://open.spotify.com/artist/5uUkDNkCBnWiPHaXEn7ZGK) | [Fire \(KAAK Remix\)](https://open.spotify.com/album/3ENkWZibB8asDsNe7ey1aV) | 3:40 | 2026-04-17 |  |
 | [Flight Flow](https://open.spotify.com/track/6pb8lwmWQ0m580npJqQq6W) | [Modd](https://open.spotify.com/artist/57aX19q7mKEOq5Y6FrHoh2) | [Armada Deep \- Ibiza Closing Party 2018](https://open.spotify.com/album/4FXKTIqMH6oPSMGCqsEO3U) | 4:33 | 2025-06-19 |  |
 | [Free](https://open.spotify.com/track/05fAoiviolM02XUiWrIAnw) | [Summer Is Calling](https://open.spotify.com/artist/34q9Zt0mBwYXGMeRq9m94u), [Daddy's Groove](https://open.spotify.com/artist/3kcQ94iDBwumLfddrCrse8), [Bottai](https://open.spotify.com/artist/2wghI3P3W8vxgsb0le3Fgk), [Mingue](https://open.spotify.com/artist/4esHHdhDN4oeg9zYkAFpUs) | [Free](https://open.spotify.com/album/2wDPR78l18Nf3fk4Pytova) | 3:33 | 2026-05-22 |  |

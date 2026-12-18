@@ -4,7 +4,7 @@
 
 > 🎧 hit play, lock in, get stuff done 📚
 
-2,558 songs - 4 day 1 hr 18 min
+2,561 songs - 4 day 1 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -793,6 +793,7 @@
 | [Flexible Funk](https://open.spotify.com/track/70hHzMEeNshCpPdLKJQZPj) | [WX//CLTV](https://open.spotify.com/artist/0m4sYqkyOznjEKxEEeLLkL) | [Flexible Funk](https://open.spotify.com/album/4WF3YNB4hocJ2aw04TeyGj) | 1:34 | 2022-12-02 | 2024-02-02 |
 | [fliff](https://open.spotify.com/track/4WuNnBS0bhE9WuXky2VBCl) | [Zonyo](https://open.spotify.com/artist/3et29OiPwxHluj9q2w4g5b) | [fliff](https://open.spotify.com/album/6Y8uumptLHbhwhDbFWcX3M) | 1:35 | 2023-11-17 | 2026-02-07 |
 | [Flight of the Mitoglider](https://open.spotify.com/track/1K5whJr9TAgFAohNbp26Qg) | [Myriad of Trees](https://open.spotify.com/artist/1jQMcRz0UCaTN63mFIPdOF) | [Sootbird](https://open.spotify.com/album/1MwYQvWmQZwT5uljVPRlV2) | 3:17 | 2022-04-15 | 2022-06-10 |
+| [flimsy](https://open.spotify.com/track/3wcV1a1QvoZkgK5Ff7MYqb) | [lilibu](https://open.spotify.com/artist/2GAEdgtVHrKsjcHqwUFjpI) | [flimsy](https://open.spotify.com/album/79zezZ7CLDbmzKh1yEWoM6) | 2:17 | 2026-12-17 |  |
 | [Flippant](https://open.spotify.com/track/3NKlu0qfwPt55dmaWBHQIq) | [Blue Noodles](https://open.spotify.com/artist/36CY2nngJsTx73EZyW6Ixq) | [Flippant](https://open.spotify.com/album/2qnYGVaRprhma6n88eF4Yp) | 2:21 | 2022-04-15 | 2022-11-12 |
 | [Float](https://open.spotify.com/track/0yvdmeWytGMCzDAABS9HQ1) | [Noflik](https://open.spotify.com/artist/4adNSdgdmFQ1vVIebJxwVt), [.multibeat](https://open.spotify.com/artist/4QQM0xwh18KQeE0CrnSqyj) | [Float](https://open.spotify.com/album/4zeOVYdKsMoH4eOFXZlpXK) | 2:48 | 2022-04-15 | 2022-10-01 |
 | [Float Freely](https://open.spotify.com/track/6LjrjPvEHSW6fD7hA6UPqr) | [Trish Lupin](https://open.spotify.com/artist/2tUWdnMothLxACGOxca5Nz) | [Float Freely](https://open.spotify.com/album/6BmmFiCDiS3ZOZBIkeVkUO) | 2:06 | 2024-10-11 | 2025-11-26 |
@@ -1034,7 +1035,7 @@
 | [Howzit?](https://open.spotify.com/track/395eVmBVCjR3TY8eUrOVl4) | [Slacker Jack's](https://open.spotify.com/artist/3IYkO05jx2ouEKrI90Fml0) | [Howzit?](https://open.spotify.com/album/4pXcxfjsiBm0ZU8t5kFF9t) | 2:36 | 2023-09-13 | 2025-11-26 |
 | [Humble Thoughts](https://open.spotify.com/track/38QAKMfUQMUVOkVsDJ1tlh) | [Somebody's Son](https://open.spotify.com/artist/3vmZybcmAnD5q3J5h6K8Ny) | [Humble Thoughts](https://open.spotify.com/album/1rWA1dux14RbyTupsbWiUa) | 1:29 | 2022-12-16 | 2025-07-11 |
 | [humify](https://open.spotify.com/track/4wkQzdybc3qK4nNaxHLzvO) | [hope mona](https://open.spotify.com/artist/4dY5OgoQjnx0jwht0P6siG) | [humify](https://open.spotify.com/album/3ETuV9sCWTjsUqUf0FVe4R) | 2:41 | 2022-04-15 | 2023-03-25 |
-| [hummingbird](https://open.spotify.com/track/2RmlNxCvN4gO3O8aerL48i) | [the tofu paradigm](https://open.spotify.com/artist/3Ux7jaAusHBJAKgdzZ1RCe) | [hummingbird](https://open.spotify.com/album/3yvz93RfZtIQFh62YL69PY) | 2:05 | 2026-10-05 |  |
+| [hummingbird](https://open.spotify.com/track/2RmlNxCvN4gO3O8aerL48i) | [the tofu paradigm](https://open.spotify.com/artist/3Ux7jaAusHBJAKgdzZ1RCe) | [hummingbird](https://open.spotify.com/album/3yvz93RfZtIQFh62YL69PY) | 2:05 | 2026-10-05 | 2026-12-18 |
 | [Hung up on you](https://open.spotify.com/track/5szp5z8bbIspQhpbH9exsQ) | [Wruce Billis](https://open.spotify.com/artist/4EhDrnqEaFfNnjJkljUmRx) | [Hung up on you](https://open.spotify.com/album/580ekfzfmZWT9Ypc6mT3cj) | 2:15 | 2024-01-12 | 2025-11-26 |
 | [hunny](https://open.spotify.com/track/2tze1Cu3zfef9tdUtjb5cv) | [bomull](https://open.spotify.com/artist/1F32IriH9KUZxZzUoxeQub) | [hunny](https://open.spotify.com/album/3oaq03RcXS3F2YHXHoKS4u) | 3:19 | 2022-11-25 | 2023-04-21 |
 | [Hush](https://open.spotify.com/track/4AAxteXXwBqVchz26932uB) | [Dip Lewis](https://open.spotify.com/artist/1WJVNwZkJiTU9YRr6vEGx0) | [Hush](https://open.spotify.com/album/4YcojIOuGGewmDv8jMKKay) | 2:24 | 2023-09-29 | 2025-11-26 |
@@ -1716,6 +1717,7 @@
 | [Pearl Dust](https://open.spotify.com/track/4HhZZZAtRufBXnJyPtf7uB) | [florentine](https://open.spotify.com/artist/7FLMLV8T9qJOkzGZArUAns) | [Pearl Dust](https://open.spotify.com/album/6CEev0dBhWl5ed27yrBEOL) | 2:28 | 2022-04-15 | 2022-09-23 |
 | [Pearls](https://open.spotify.com/track/0SglF5UdDxNogi2W6eW8EI) | [MAS](https://open.spotify.com/artist/1YHFdanyCXr7QH2yK5g1Lm), [Hoffy Beats](https://open.spotify.com/artist/2z92TjllsDfZLyBjp0SDuq) | [Pearls](https://open.spotify.com/album/1w4Tj86M2Sk3HwsT83mg2v) | 2:32 | 2022-12-16 | 2023-09-16 |
 | [Pen Pal](https://open.spotify.com/track/5Oo2QK56CJN3scvaXVdaOR) | [Siegburg West](https://open.spotify.com/artist/06QqgeWBB7omtNKDJk773W) | [Pen Pal](https://open.spotify.com/album/3IeuMsDTGxhx94xO2UdSPO) | 2:18 | 2023-03-01 | 2024-09-18 |
+| [Pencil Break](https://open.spotify.com/track/2XbRG1ip8eqINDmNoBbuTn) | [Unmade Bed](https://open.spotify.com/artist/5XYhH4Vnl4zce8VkvTqFCb) | [Pencil Break](https://open.spotify.com/album/6HQgnX1kYUbCaWhOWwfRxj) | 2:15 | 2026-12-17 |  |
 | [Pendulum](https://open.spotify.com/track/2LB3xquVei6eQEJYSofh0z) | [Vidstige](https://open.spotify.com/artist/1VT2USJnh1iwDdgyhMoWTR) | [Pendulum](https://open.spotify.com/album/7yTNsaO89jgkGBajDI3r9y) | 2:15 | 2022-08-19 | 2025-07-11 |
 | [Pepper & Salt](https://open.spotify.com/track/36IEz2n1LIpsJF40eNYsz2) | [Blac Bamboo](https://open.spotify.com/artist/4ypPDohUBzURhyETVv552h) | [L0vesick / Pepper & Salt](https://open.spotify.com/album/7aUkxRDRbuwhLi6GCTqIIR) | 4:10 | 2022-04-22 | 2023-03-25 |
 | [Perception](https://open.spotify.com/track/02KefPFoPYwQYR219MAxAT) | [Trish Lupin](https://open.spotify.com/artist/2tUWdnMothLxACGOxca5Nz) | [Perception](https://open.spotify.com/album/07OphcXB8sSOaScV4RlrFW) | 2:01 | 2024-12-13 |  |
@@ -1961,7 +1963,7 @@
 | [Shiny Cement \- Garden](https://open.spotify.com/track/4Z5iuqme7UL1ihly12mbZr) | [H I K E](https://open.spotify.com/artist/2dPdr5fuXY0sCOImew2UjM) | [Shiny Cement](https://open.spotify.com/album/5BQNNaVQL1pKqyBZtOFj4E) | 2:20 | 2022-06-17 | 2023-09-29 |
 | [Shoreditch](https://open.spotify.com/track/0CQq9NEFcGNi3FMxpMKwj4) | [Clint Is Quinn](https://open.spotify.com/artist/1utD3S9jRGZPWdNeLuoaOx) | [Shoreditch](https://open.spotify.com/album/0swV7ZNwhh78Q6bqHVKJRc) | 2:33 | 2022-04-15 | 2022-12-17 |
 | [Shoreline](https://open.spotify.com/track/4qO9yCFJO5xxVfjOO9ruov) | [Casiio](https://open.spotify.com/artist/5zUSfxfP1NETZiaWt0Ui0a), [Kainbeats](https://open.spotify.com/artist/4n9z9czt00gzw36hdoVU3G) | [Shoreline](https://open.spotify.com/album/1zH0Tc6ZCkplzpgvVOW1k6) | 1:35 | 2025-03-14 | 2025-04-26 |
-| [short walk](https://open.spotify.com/track/7mVcVwS0fnn0VudcTN38kD) | [Breezonic](https://open.spotify.com/artist/6dcAuzmzyzfUfwRyT2CIXb) | [short walk](https://open.spotify.com/album/1NrQ6xbB9B27SbKVHaOKd3) | 1:47 | 2026-01-16 |  |
+| [short walk](https://open.spotify.com/track/7mVcVwS0fnn0VudcTN38kD) | [Breezonic](https://open.spotify.com/artist/6dcAuzmzyzfUfwRyT2CIXb) | [short walk](https://open.spotify.com/album/1NrQ6xbB9B27SbKVHaOKd3) | 1:47 | 2026-01-16 | 2026-12-18 |
 | [Shorty](https://open.spotify.com/track/74mNIO5GJ2wN4gSHBMutN6) | [Mr Muddy](https://open.spotify.com/artist/2SE4xWBKS86MFe82bCqBgE) | [Shorty](https://open.spotify.com/album/25wroZFXAqdYQyP2S6fmCF) | 1:41 | 2023-06-06 | 2024-06-26 |
 | [shrimp fried rice](https://open.spotify.com/track/3x3XohQ3tsuvhAKiWKEb2b) | [lilibu](https://open.spotify.com/artist/2GAEdgtVHrKsjcHqwUFjpI) | [shrimp fried rice](https://open.spotify.com/album/0EkiQfwMrE5I2vo3eCwNdA) | 2:46 | 2024-10-11 | 2025-06-14 |
 | [Shutter Speed Living](https://open.spotify.com/track/7MnbTa4uKQ9ii7PsI9UTqi) | [GhostBPM](https://open.spotify.com/artist/1l0Q84vIiTxDfHS9dw7FjA) | [Shutter Speed Living](https://open.spotify.com/album/2u7Ivf0AZ9dGBN0fiOmLZP) | 2:17 | 2026-11-13 | 2026-11-20 |
@@ -2395,6 +2397,7 @@
 | [United We Belong](https://open.spotify.com/track/29tQwha5pdWNZIbYAAo7AA) | [Frankly, We Hold](https://open.spotify.com/artist/3iWvwND7pIhG7IUtdDsFKy) | [Open Skies](https://open.spotify.com/album/1JXMg78YhoyB4Xhx9dc7sC) | 2:02 | 2022-04-15 | 2022-09-23 |
 | [Unknown Species](https://open.spotify.com/track/7nps23pqoryfRaiA2CbYq6) | [ex\-pansive](https://open.spotify.com/artist/4BZ2WJhxazwJCRGq3nzczV) | [Unknown Species](https://open.spotify.com/album/1GiI2eCyjXxflD9gFm1yW1) | 2:33 | 2022-04-15 | 2022-10-08 |
 | [unmellow yellow](https://open.spotify.com/track/5TXDVoAdfLRzv7OM7mfhXW) | [lazer lemon](https://open.spotify.com/artist/2NSxM4R70yorSYTJMoRpzX) | [unmellow yellow](https://open.spotify.com/album/27HTunr8tmVCGb7AReXxBM) | 2:26 | 2022-04-15 | 2023-01-13 |
+| [unpacked](https://open.spotify.com/track/0X9vno6tp3pIYzpcOJHks0) | [Breezonic](https://open.spotify.com/artist/6dcAuzmzyzfUfwRyT2CIXb) | [unpacked](https://open.spotify.com/album/1b0bolEi1MFDwZTLNXAJZI) | 2:14 | 2026-12-17 |  |
 | [unstoppable](https://open.spotify.com/track/1Pb1yf71KOsf0IdMe5lK9n) | [sellar](https://open.spotify.com/artist/2eE2igevXc1oO8cBldYZDy) | [unstoppable](https://open.spotify.com/album/4Tc3EBoliSNAbcSNuCyFGf) | 2:06 | 2025-02-21 | 2025-04-12 |
 | [Until Sunday](https://open.spotify.com/track/6yz2bSwnez41AkzwdYPeVY) | [Tom Doolie](https://open.spotify.com/artist/4C7NcNb9V6lakzMGHQlm8i) | [Until Sunday](https://open.spotify.com/album/1oUNBjsY8oNLai7hV48wnA) | 1:43 | 2025-03-07 | 2025-04-12 |
 | [Until the light of dawning](https://open.spotify.com/track/4J0WIzpuSJ5IijYgPwDDLE) | [Nema](https://open.spotify.com/artist/4RY8I2ZpqdYtvXNs2GUwtR), [Chill Moon Music](https://open.spotify.com/artist/1ppFAqWZIgv5c7huT7O3Aa) | [Until the light of dawning](https://open.spotify.com/album/3YNYNlsBCBzEp6fVHrfl5H) | 0:57 | 2023-01-13 | 2023-02-14 |

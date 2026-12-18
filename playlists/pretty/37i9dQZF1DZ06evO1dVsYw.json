@@ -1,13 +1,33 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 567034,
+  "num_followers": 567025,
   "original_name": "This Is Racionais MC's",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAADq8SV+S5JE7oem1xgKGadB",
+  "snapshot_id": "ayCDAAAAAABX2fRNWwsa3t1dgOPxlLn9",
   "tracks": [
+    {
+      "added_at": null,
+      "album": {
+        "name": "terradeninguem.com",
+        "url": "https://open.spotify.com/album/0eVdC7Mb0Rx7c193oWyYmi"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        },
+        {
+          "name": "Mano Brown",
+          "url": "https://open.spotify.com/artist/0fMjaafeNhHPA6mJ5ZglAJ"
+        }
+      ],
+      "duration_ms": 110966,
+      "name": "O Chefe II (Se Eles Dizem)",
+      "url": "https://open.spotify.com/track/3eQxF3Xjtt8yc799mOQGxN"
+    },
     {
       "added_at": null,
       "album": {
@@ -59,6 +79,66 @@
     {
       "added_at": null,
       "album": {
+        "name": "Nada Como um Dia Ap\u00f3s o Outro Dia, Vol. 1 & 2",
+        "url": "https://open.spotify.com/album/4HcPzKyKVtcZCwJgesoZWn"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        }
+      ],
+      "duration_ms": 411866,
+      "name": "Negro Drama",
+      "url": "https://open.spotify.com/track/3ytXzEJFeVydFfmUhHvti8"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sobrevivendo no Inferno",
+        "url": "https://open.spotify.com/album/1UzrzuOmZfBgXyS3pgKD10"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        }
+      ],
+      "duration_ms": 451000,
+      "name": "Di\u00e1rio de um Detento",
+      "url": "https://open.spotify.com/track/7wglwZzZoWUr8sOECwpu6L"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "terradeninguem.com",
+        "url": "https://open.spotify.com/album/0eVdC7Mb0Rx7c193oWyYmi"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        },
+        {
+          "name": "Mano Brown",
+          "url": "https://open.spotify.com/artist/0fMjaafeNhHPA6mJ5ZglAJ"
+        },
+        {
+          "name": "DJ CIA",
+          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
+        },
+        {
+          "name": "Rafael Fish",
+          "url": "https://open.spotify.com/artist/2M4foATnwxUeNf8YU0nhta"
+        }
+      ],
+      "duration_ms": 132413,
+      "name": "terradeninguem.com",
+      "url": "https://open.spotify.com/track/1zPYfo73gs8QPwG4HQ0U03"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "ALFA",
         "url": "https://open.spotify.com/album/57wEbqqEigzEjG2YV1t6z9"
       },
@@ -100,74 +180,6 @@
           "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
         }
       ],
-      "duration_ms": 411866,
-      "name": "Negro Drama",
-      "url": "https://open.spotify.com/track/3ytXzEJFeVydFfmUhHvti8"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Sobrevivendo no Inferno",
-        "url": "https://open.spotify.com/album/1UzrzuOmZfBgXyS3pgKD10"
-      },
-      "artists": [
-        {
-          "name": "Racionais MC's",
-          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
-        }
-      ],
-      "duration_ms": 451000,
-      "name": "Di\u00e1rio de um Detento",
-      "url": "https://open.spotify.com/track/7wglwZzZoWUr8sOECwpu6L"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Cores & Valores",
-        "url": "https://open.spotify.com/album/1CYfSGAq6xQNF5V8CAeP7m"
-      },
-      "artists": [
-        {
-          "name": "Racionais MC's",
-          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
-        },
-        {
-          "name": "DJ CIA",
-          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
-        }
-      ],
-      "duration_ms": 123370,
-      "name": "Preto Zica",
-      "url": "https://open.spotify.com/track/1gD4sDZi8BaHunIj4zNF8B"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "1000 Trutas 1000 Tretas (Ao Vivo)",
-        "url": "https://open.spotify.com/album/4QvlTHd5GdQje8nxm9Bude"
-      },
-      "artists": [
-        {
-          "name": "Racionais MC's",
-          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
-        }
-      ],
-      "duration_ms": 680880,
-      "name": "Formula M\u00e1gica da Paz - Ao Vivo",
-      "url": "https://open.spotify.com/track/4aVBWmgp19jJJkUGN7mypV"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Nada Como um Dia Ap\u00f3s o Outro Dia, Vol. 1 & 2",
-        "url": "https://open.spotify.com/album/4HcPzKyKVtcZCwJgesoZWn"
-      },
-      "artists": [
-        {
-          "name": "Racionais MC's",
-          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
-        }
-      ],
       "duration_ms": 471253,
       "name": "Jesus Chorou",
       "url": "https://open.spotify.com/track/5wZUvwWGKaZ6NG8yckZcTM"
@@ -191,18 +203,34 @@
     {
       "added_at": null,
       "album": {
-        "name": "Raio X do Brasil",
-        "url": "https://open.spotify.com/album/2QMZRtm35gtG3ZJs0yl9EM"
+        "name": "terradeninguem.com",
+        "url": "https://open.spotify.com/album/0eVdC7Mb0Rx7c193oWyYmi"
       },
       "artists": [
         {
           "name": "Racionais MC's",
           "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        },
+        {
+          "name": "Ice Blue",
+          "url": "https://open.spotify.com/artist/51u48Kw2ZXE9iyFWNvJRmT"
+        },
+        {
+          "name": "Seu Jorge",
+          "url": "https://open.spotify.com/artist/0i1s9WcIu0PrUvHzALgofo"
+        },
+        {
+          "name": "William Magalh\u00e3es",
+          "url": "https://open.spotify.com/artist/4MJN4aIU640fw6oayplA0n"
+        },
+        {
+          "name": "DJ CIA",
+          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
         }
       ],
-      "duration_ms": 467600,
-      "name": "Fim de Semana no Parque",
-      "url": "https://open.spotify.com/track/5hkLnjLwFQtSa1I0IZ7mzZ"
+      "duration_ms": 205500,
+      "name": "Homem Livre",
+      "url": "https://open.spotify.com/track/2A6Cj6XIR8A3QhgKmuRmxD"
     },
     {
       "added_at": null,
@@ -220,9 +248,9 @@
           "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
         }
       ],
-      "duration_ms": 76087,
-      "name": "Cores & Valores",
-      "url": "https://open.spotify.com/track/6aJkwHHjSLbSe9T07ulltq"
+      "duration_ms": 123370,
+      "name": "Preto Zica",
+      "url": "https://open.spotify.com/track/1gD4sDZi8BaHunIj4zNF8B"
     },
     {
       "added_at": null,
@@ -259,24 +287,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Racionais Mc's",
-        "url": "https://open.spotify.com/album/0whm9a0ytiWcZLP7AbaDM4"
-      },
-      "artists": [
-        {
-          "name": "Racionais MC's",
-          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
-        }
-      ],
-      "duration_ms": 270188,
-      "name": "Mente do Vil\u00e3o",
-      "url": "https://open.spotify.com/track/1qx0ns6ZErHD6pZgRLw2zT"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Cores & Valores",
-        "url": "https://open.spotify.com/album/1CYfSGAq6xQNF5V8CAeP7m"
+        "name": "terradeninguem.com",
+        "url": "https://open.spotify.com/album/0eVdC7Mb0Rx7c193oWyYmi"
       },
       "artists": [
         {
@@ -284,13 +296,41 @@
           "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
         },
         {
-          "name": "DJ CIA",
-          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
+          "name": "Mano Brown",
+          "url": "https://open.spotify.com/artist/0fMjaafeNhHPA6mJ5ZglAJ"
+        },
+        {
+          "name": "Seu Jorge",
+          "url": "https://open.spotify.com/artist/0i1s9WcIu0PrUvHzALgofo"
+        },
+        {
+          "name": "Max de Castro",
+          "url": "https://open.spotify.com/artist/2R66z213mp5GWy6iF1aqZn"
+        },
+        {
+          "name": "Rafael Fish",
+          "url": "https://open.spotify.com/artist/2M4foATnwxUeNf8YU0nhta"
         }
       ],
-      "duration_ms": 54338,
-      "name": "Eu Te Disse",
-      "url": "https://open.spotify.com/track/6l7uyNOOHVO7PZuZRPIHm2"
+      "duration_ms": 180263,
+      "name": "O Chefe I",
+      "url": "https://open.spotify.com/track/1qELDHMd7wunG9YTtzRwkY"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "1000 Trutas 1000 Tretas (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4QvlTHd5GdQje8nxm9Bude"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        }
+      ],
+      "duration_ms": 680880,
+      "name": "Formula M\u00e1gica da Paz - Ao Vivo",
+      "url": "https://open.spotify.com/track/4aVBWmgp19jJJkUGN7mypV"
     },
     {
       "added_at": null,
@@ -331,24 +371,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Raio X do Brasil",
-        "url": "https://open.spotify.com/album/3RwDSMSj82TPDkKMnamGeZ"
-      },
-      "artists": [
-        {
-          "name": "Racionais MC's",
-          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
-        }
-      ],
-      "duration_ms": 36597,
-      "name": "Introdu\u00e7\u00e3o",
-      "url": "https://open.spotify.com/track/0AIGUzrv8GEO3fZfmsOPNT"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Cores & Valores",
-        "url": "https://open.spotify.com/album/1CYfSGAq6xQNF5V8CAeP7m"
+        "name": "terradeninguem.com",
+        "url": "https://open.spotify.com/album/0eVdC7Mb0Rx7c193oWyYmi"
       },
       "artists": [
         {
@@ -356,13 +380,41 @@
           "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
         },
         {
-          "name": "DJ CIA",
-          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
+          "name": "Edi Rock",
+          "url": "https://open.spotify.com/artist/2fYAyTS2erZgqEHKHYqgi2"
+        },
+        {
+          "name": "Luccas Carlos",
+          "url": "https://open.spotify.com/artist/5WFFFHVqeVk5tLuYh2KjQy"
+        },
+        {
+          "name": "Rashid",
+          "url": "https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH"
+        },
+        {
+          "name": "Paulo Niinja",
+          "url": "https://open.spotify.com/artist/4G77xn3tTzWCtPNavwCXJX"
         }
       ],
-      "duration_ms": 67429,
-      "name": "Somos o Que Somos",
-      "url": "https://open.spotify.com/track/2u9TNvu3s7bvuzluO18B0P"
+      "duration_ms": 272233,
+      "name": "Ilus\u00e3o",
+      "url": "https://open.spotify.com/track/78FEs4IAJB2Vlbiccn1SCB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Raio X do Brasil",
+        "url": "https://open.spotify.com/album/2QMZRtm35gtG3ZJs0yl9EM"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        }
+      ],
+      "duration_ms": 467600,
+      "name": "Fim de Semana no Parque",
+      "url": "https://open.spotify.com/track/5hkLnjLwFQtSa1I0IZ7mzZ"
     },
     {
       "added_at": null,
@@ -395,6 +447,58 @@
       "duration_ms": 639560,
       "name": "Formula M\u00e1gica de Paz",
       "url": "https://open.spotify.com/track/4QsfSMCOEmTbPzHCCLbhgr"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Cores & Valores",
+        "url": "https://open.spotify.com/album/1CYfSGAq6xQNF5V8CAeP7m"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        },
+        {
+          "name": "DJ CIA",
+          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
+        }
+      ],
+      "duration_ms": 76087,
+      "name": "Cores & Valores",
+      "url": "https://open.spotify.com/track/6aJkwHHjSLbSe9T07ulltq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Racionais Mc's",
+        "url": "https://open.spotify.com/album/0whm9a0ytiWcZLP7AbaDM4"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        }
+      ],
+      "duration_ms": 270188,
+      "name": "Mente do Vil\u00e3o",
+      "url": "https://open.spotify.com/track/1qx0ns6ZErHD6pZgRLw2zT"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Raio X do Brasil",
+        "url": "https://open.spotify.com/album/3RwDSMSj82TPDkKMnamGeZ"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        }
+      ],
+      "duration_ms": 36597,
+      "name": "Introdu\u00e7\u00e3o",
+      "url": "https://open.spotify.com/track/0AIGUzrv8GEO3fZfmsOPNT"
     },
     {
       "added_at": null,
@@ -434,11 +538,15 @@
         {
           "name": "Racionais MC's",
           "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        },
+        {
+          "name": "DJ CIA",
+          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
         }
       ],
-      "duration_ms": 159902,
-      "name": "Voc\u00ea Me Deve",
-      "url": "https://open.spotify.com/track/5G4rIw7lHwmxQUADg2lnWo"
+      "duration_ms": 54338,
+      "name": "Eu Te Disse",
+      "url": "https://open.spotify.com/track/6l7uyNOOHVO7PZuZRPIHm2"
     },
     {
       "added_at": null,
@@ -504,9 +612,9 @@
           "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
         }
       ],
-      "duration_ms": 172605,
-      "name": "Quanto Vale o Show",
-      "url": "https://open.spotify.com/track/57DmIl4WnkUplQrUWZqonY"
+      "duration_ms": 67429,
+      "name": "Somos o Que Somos",
+      "url": "https://open.spotify.com/track/2u9TNvu3s7bvuzluO18B0P"
     },
     {
       "added_at": null,
@@ -559,8 +667,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Escolha o Seu Caminho",
-        "url": "https://open.spotify.com/album/4wtgvCPdYPKF8yYPmRiW6a"
+        "name": "Cores & Valores",
+        "url": "https://open.spotify.com/album/1CYfSGAq6xQNF5V8CAeP7m"
       },
       "artists": [
         {
@@ -568,9 +676,9 @@
           "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
         }
       ],
-      "duration_ms": 296493,
-      "name": "Voz At\u00edva - Capela",
-      "url": "https://open.spotify.com/track/3dEzkrPAczba41hp5OUv50"
+      "duration_ms": 159902,
+      "name": "Voc\u00ea Me Deve",
+      "url": "https://open.spotify.com/track/5G4rIw7lHwmxQUADg2lnWo"
     },
     {
       "added_at": null,
@@ -607,6 +715,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Cores & Valores",
+        "url": "https://open.spotify.com/album/1CYfSGAq6xQNF5V8CAeP7m"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        },
+        {
+          "name": "DJ CIA",
+          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
+        }
+      ],
+      "duration_ms": 172605,
+      "name": "Quanto Vale o Show",
+      "url": "https://open.spotify.com/track/57DmIl4WnkUplQrUWZqonY"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Racionais 3 D\u00e9cadas",
         "url": "https://open.spotify.com/album/5gmsqaExyN56rGxJxY6yLX"
       },
@@ -623,8 +751,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Raio X do Brasil",
-        "url": "https://open.spotify.com/album/3RwDSMSj82TPDkKMnamGeZ"
+        "name": "Racionais 3 D\u00e9cadas",
+        "url": "https://open.spotify.com/album/5gmsqaExyN56rGxJxY6yLX"
       },
       "artists": [
         {
@@ -632,9 +760,9 @@
           "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
         }
       ],
-      "duration_ms": 256826,
-      "name": "Fio da Navalha",
-      "url": "https://open.spotify.com/track/0c14FM10q46bBQUPm4EGuU"
+      "duration_ms": 251566,
+      "name": "Mano na Porta do Bar - Ao Vivo",
+      "url": "https://open.spotify.com/track/5GYBM7QhacNgVzzZNUXfEr"
     },
     {
       "added_at": null,
@@ -651,22 +779,6 @@
       "duration_ms": 165366,
       "name": "Intro - People Get Up And Drive Your Funky Soul - Ao Vivo",
       "url": "https://open.spotify.com/track/0mxcW0LJMBXHVT8PXaD8H0"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Racionais 3 D\u00e9cadas",
-        "url": "https://open.spotify.com/album/5gmsqaExyN56rGxJxY6yLX"
-      },
-      "artists": [
-        {
-          "name": "Racionais MC's",
-          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
-        }
-      ],
-      "duration_ms": 251566,
-      "name": "Mano na Porta do Bar - Ao Vivo",
-      "url": "https://open.spotify.com/track/5GYBM7QhacNgVzzZNUXfEr"
     }
   ],
   "unique_name": "This Is Racionais MC's",

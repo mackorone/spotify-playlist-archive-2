@@ -1152,7 +1152,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 227000,
       "name": "Close my eyes",
       "url": "https://open.spotify.com/track/50qzeDYiR81c44KAMRAzUB"
@@ -3235,6 +3235,24 @@
     },
     {
       "album": {
+        "name": "L'Estaca (Le pieu)",
+        "url": "https://open.spotify.com/album/6VNLkVP6p39HcFrKDdGB0l"
+      },
+      "artists": [
+        {
+          "name": "Coline Rio",
+          "url": "https://open.spotify.com/artist/0avwZ2v9jOgVLB1IfimwdA"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208475,
+      "name": "L'Estaca (Le pieu)",
+      "url": "https://open.spotify.com/track/4Jv35dQGp9iJv5MBhn1rOw"
+    },
+    {
+      "album": {
         "name": "Le Plus Beau",
         "url": "https://open.spotify.com/album/0UePPL79EhjZxsylVP6CJq"
       },
@@ -3470,6 +3488,24 @@
       "duration_ms": 177359,
       "name": "Last Time",
       "url": "https://open.spotify.com/track/2Ibz7YggOBpCHDEamETUFq"
+    },
+    {
+      "album": {
+        "name": "2FIK",
+        "url": "https://open.spotify.com/album/2U54LURFdRpr9nzoa48oSt"
+      },
+      "artists": [
+        {
+          "name": "TIF",
+          "url": "https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 93864,
+      "name": "LAVELSOL",
+      "url": "https://open.spotify.com/track/7hg34IxA38bkBuWiJrB5gl"
     },
     {
       "album": {
@@ -3859,6 +3895,24 @@
     },
     {
       "album": {
+        "name": "Lonely",
+        "url": "https://open.spotify.com/album/4toamrd1Bhp3w7C8F55Gst"
+      },
+      "artists": [
+        {
+          "name": "Lous and The Yakuza",
+          "url": "https://open.spotify.com/artist/2HPiMwJktBXqakN0hnON2R"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207000,
+      "name": "Lonely",
+      "url": "https://open.spotify.com/track/37us1Hjxg0jGS7pkDIMiRP"
+    },
+    {
+      "album": {
         "name": "Los Angeles",
         "url": "https://open.spotify.com/album/5zQKqBsuShCcKgCMe6gHnW"
       },
@@ -4162,7 +4216,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 253000,
       "name": "Manteau chagrin",
       "url": "https://open.spotify.com/track/68mZo8JZRnbvSLopeLHElu"
@@ -4274,7 +4328,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 183529,
       "name": "MINUIT D'APR\u00c8S",
       "url": "https://open.spotify.com/track/0mCSbQPrsIBhArYPptUqrk"

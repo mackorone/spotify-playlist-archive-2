@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9SvXmR7wQty.md) - [plain]
 
 > Du neuf, du bon, du  <a href="https://open.spotify.com/genre/0JQ5DAqbMKFAH7OEQjCEex">franco</a> !  avec Carbonne, Manu Chao, SCH, GIMS, Vacra, Lara Fabian, Mylène Farmer, et plus!
 
-[Spotify](https://open.spotify.com/user/spotify) - 48,310 likes - 101 songs - 5 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 48,307 likes - 101 songs - 5 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9SvXmR7wQty.md) - [plain]
 | 100 | [NTM](https://open.spotify.com/track/5oxLK8tBYwvuQ97L4C04m9) | [Fallon](https://open.spotify.com/artist/4KnnkSpgIiaRMmXO8qq18I) | [NTM](https://open.spotify.com/album/79NXXuDa8wcWC6qN7GmDLB) | 2:39 |
 | 101 | [Poupée](https://open.spotify.com/track/0FPpA61u29HXUfFN7eXyrK) | [Lenaïg](https://open.spotify.com/artist/7LBRgobZF7IvkSKljcuGDb) | [Reine des Drames](https://open.spotify.com/album/40kzWrEimWb7fSXenoYHdU) | 2:41 |
 
-Snapshot ID: `AAAAABthKXhf31XFU/dVzJeQ0+FeFw6o`
+Snapshot ID: `AAAAAGY639J3XWUeaChWBhvP/gYKGsTJ`

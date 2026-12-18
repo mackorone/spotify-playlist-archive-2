@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Uma playlist de pura alma pop! Foto: Lucas Maia",
+  "description": "Uma playlist de pura alma pop! Foto: \u00c1TOA, Aurora Pinto e Vitor Kley",
   "name": "Pop PT",
   "tracks": [
     {
@@ -100,6 +100,24 @@
       "duration_ms": 228320,
       "name": "20 Anos",
       "url": "https://open.spotify.com/track/0E8UYHnvtIdElOoW9FHXms"
+    },
+    {
+      "album": {
+        "name": "20 Anos Ao Vivo no Coliseu do Porto",
+        "url": "https://open.spotify.com/album/58a0YOULA4tyieGJcMEejy"
+      },
+      "artists": [
+        {
+          "name": "Os Azeitonas",
+          "url": "https://open.spotify.com/artist/580DM82FybhvbJYUtEjkEz"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 393733,
+      "name": "20 Anos - 20 Anos Ao Vivo no Coliseu Do Porto",
+      "url": "https://open.spotify.com/track/3oaFdjaQSBOqSmHanGd6N0"
     },
     {
       "album": {
@@ -2546,7 +2564,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 271297,
       "name": "CONTADOR DE HIST\u00d3RIAS - LIVE",
       "url": "https://open.spotify.com/track/6OjCWOrmZCMbcJtDd3r7AN"
@@ -3048,7 +3066,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 194662,
       "name": "Deixa Doer",
       "url": "https://open.spotify.com/track/4ba1ODbItagL18R4D6Ozk6"
@@ -4413,6 +4431,24 @@
     },
     {
       "album": {
+        "name": "Eu Vou Ser Eu",
+        "url": "https://open.spotify.com/album/6uG2dEujo3vQh7qaC7MP86"
+      },
+      "artists": [
+        {
+          "name": "Os Tua",
+          "url": "https://open.spotify.com/artist/3JkpWRYgTxpSBudohVPPi1"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197980,
+      "name": "Eu Vou Ser Eu",
+      "url": "https://open.spotify.com/track/4Q2XzLFqPXt0nagPsBDmCs"
+    },
+    {
+      "album": {
         "name": "F*ck Up & Make Up",
         "url": "https://open.spotify.com/album/4VmxeumcBJlbpSCEvNs97a"
       },
@@ -4428,6 +4464,24 @@
       "duration_ms": 161825,
       "name": "F*ck Up & Make Up",
       "url": "https://open.spotify.com/track/1FEzeoaYDpolu8pYZAnqpg"
+    },
+    {
+      "album": {
+        "name": "Falsidade a Bondade",
+        "url": "https://open.spotify.com/album/7rhTCDm7rtfcLTqRrOgs3y"
+      },
+      "artists": [
+        {
+          "name": "Beatriz Abrunhosa",
+          "url": "https://open.spotify.com/artist/3obN0kv6cKvDcwGT1TMpTF"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166496,
+      "name": "Falsidade a Bondade",
+      "url": "https://open.spotify.com/track/1Y9LEoev9Y7PhjumRAlLsW"
     },
     {
       "album": {
@@ -9084,7 +9138,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 195000,
       "name": "potencial desperdi\u00e7ado",
       "url": "https://open.spotify.com/track/1DArBi0427L8xDJiKh1eI1"
@@ -9269,6 +9323,24 @@
     },
     {
       "album": {
+        "name": "Quebranto (Encore)",
+        "url": "https://open.spotify.com/album/3glnIaNuETXDqXiAFSPcNa"
+      },
+      "artists": [
+        {
+          "name": "IOLANDA",
+          "url": "https://open.spotify.com/artist/37VYsW0OfWchi5qpCDOv1b"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212421,
+      "name": "P\u00f3 e Cinza",
+      "url": "https://open.spotify.com/track/7r7DkEF7A5cBearHbEjquR"
+    },
+    {
+      "album": {
         "name": "P\u00f4r do Sol",
         "url": "https://open.spotify.com/album/656nGI6shKfsEFNGBZTOKA"
       },
@@ -9396,7 +9468,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 175336,
       "name": "Quase",
       "url": "https://open.spotify.com/track/379xKgGDBUTsg0hq67M4pC"
@@ -9646,7 +9718,7 @@
       ],
       "date_added": "2026-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 170983,
       "name": "Rapariga (feat. Am\u00e1lia Rodrigues)",
       "url": "https://open.spotify.com/track/12FmYEHJy6B13Mg1THQoAG"
@@ -10204,6 +10276,24 @@
       "duration_ms": 171692,
       "name": "Saudade da Felicidade",
       "url": "https://open.spotify.com/track/3T9rIvPw4FiKi0epy2P9Wr"
+    },
+    {
+      "album": {
+        "name": "Saudade Mata",
+        "url": "https://open.spotify.com/album/0k62y76NeTYJw5DIErSo2N"
+      },
+      "artists": [
+        {
+          "name": "Camila Ribau",
+          "url": "https://open.spotify.com/artist/3rpsmju2tpZJ4Qv5eMpJPp"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155722,
+      "name": "Saudade Mata",
+      "url": "https://open.spotify.com/track/5DFop4G4tjrsZfNsKlMU80"
     },
     {
       "album": {

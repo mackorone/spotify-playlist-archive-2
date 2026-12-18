@@ -20,7 +20,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 170106,
       "name": "(S)he's Like Me",
       "url": "https://open.spotify.com/track/0bDaGZGK82rT59SCa2ygES"
@@ -194,10 +194,28 @@
       ],
       "date_added": "2026-09-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 192606,
       "name": "Anything",
       "url": "https://open.spotify.com/track/2c4cvczE7sJHcVLmEfVhyo"
+    },
+    {
+      "album": {
+        "name": "Anything",
+        "url": "https://open.spotify.com/album/5eR7IGmJmCKFsVqjKPgMbU"
+      },
+      "artists": [
+        {
+          "name": "Midnight Til Morning",
+          "url": "https://open.spotify.com/artist/7hQmntLjIT4MjvY3BiujTd"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192606,
+      "name": "Anything",
+      "url": "https://open.spotify.com/track/4ggOgnS9z0n5GZCzMCfBIc"
     },
     {
       "album": {
@@ -1874,10 +1892,28 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 230593,
       "name": "Painter (Double-Edged Sword)",
       "url": "https://open.spotify.com/track/0fSKzFql99qPY9gOl7fFBa"
+    },
+    {
+      "album": {
+        "name": "What A Life",
+        "url": "https://open.spotify.com/album/2YuEdS8MwVRjnRiHvG4JNg"
+      },
+      "artists": [
+        {
+          "name": "Aaron Rowe",
+          "url": "https://open.spotify.com/artist/1wskVZXoUsbxB5mBhR9Oke"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230593,
+      "name": "Painter (Double-Edged Sword)",
+      "url": "https://open.spotify.com/track/7fHUo4OutnZk0yoyusuhtG"
     },
     {
       "album": {
@@ -2166,7 +2202,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 165692,
       "name": "She's Like Me",
       "url": "https://open.spotify.com/track/2M2jqZueXe4nyUVntL4CR1"

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "Current indie tunes from Asia and around the world. Cover: Don Toliver",
+  "description": "Current indie tunes from Asia and around the world. Cover: Phoebe Bridgers",
   "name": "Indie Shuffle",
   "tracks": [
     {
@@ -5250,7 +5250,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 232233,
       "name": "Blessed",
       "url": "https://open.spotify.com/track/20dDIAqQEqaRBFWWkEjwhI"
@@ -5900,7 +5900,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 258353,
       "name": "Bottle",
       "url": "https://open.spotify.com/track/6RE9jLqeJftjRXERFYOK9E"
@@ -6561,6 +6561,24 @@
     },
     {
       "album": {
+        "name": "bunny",
+        "url": "https://open.spotify.com/album/6uUvi7SJhEyIOj65PrLWlD"
+      },
+      "artists": [
+        {
+          "name": "irou",
+          "url": "https://open.spotify.com/artist/2gICyfKbPb2W3FehKq7Eoo"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "bunny",
+      "url": "https://open.spotify.com/track/35QTbWMFBwb7VarkmanK94"
+    },
+    {
+      "album": {
         "name": "Burgers42",
         "url": "https://open.spotify.com/album/77XylCmFSpEZ7bI0Hm0fsi"
       },
@@ -6572,7 +6590,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 222000,
       "name": "Burgers42",
       "url": "https://open.spotify.com/track/5Hy3KlVoV1CYZsLEb4C8Q1"
@@ -22224,7 +22242,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 197407,
       "name": "i think of you the most",
       "url": "https://open.spotify.com/track/2pr7yL0mr8Dnm2nlnqPMin"
@@ -22415,6 +22433,24 @@
     },
     {
       "album": {
+        "name": "I Won't Cry",
+        "url": "https://open.spotify.com/album/06mN2pGUc6dylBWpLSl4Wo"
+      },
+      "artists": [
+        {
+          "name": "Remi Wolf",
+          "url": "https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260146,
+      "name": "I Won\u2019t Cry",
+      "url": "https://open.spotify.com/track/1FP6gZVvRnvFkaFhgfGYBT"
+    },
+    {
+      "album": {
         "name": "I'd Be Lost",
         "url": "https://open.spotify.com/album/1Ara6BAU1y3rUWymQRSJij"
       },
@@ -22510,6 +22546,24 @@
       "duration_ms": 196426,
       "name": "I'll Change for You",
       "url": "https://open.spotify.com/track/1VVlFu2NkLFMRBznBITlho"
+    },
+    {
+      "album": {
+        "name": "I'm a goat",
+        "url": "https://open.spotify.com/album/0qohUJaPKzttIsRa1Soa1i"
+      },
+      "artists": [
+        {
+          "name": "Gwenji",
+          "url": "https://open.spotify.com/artist/6Plwm4XDEK2qBannPfy1LC"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150874,
+      "name": "I'm a goat",
+      "url": "https://open.spotify.com/track/6bItIS3bjtmr5KviERuUEG"
     },
     {
       "album": {
@@ -28478,7 +28532,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 225645,
       "name": "Marianne",
       "url": "https://open.spotify.com/track/69rHKcrQpYGfToPThOV1UB"
@@ -29621,6 +29675,42 @@
     },
     {
       "album": {
+        "name": "in & out of spite",
+        "url": "https://open.spotify.com/album/6HID3xQnn3Rs0l7SenK0fx"
+      },
+      "artists": [
+        {
+          "name": "MISTER TWO FIVE",
+          "url": "https://open.spotify.com/artist/3ktfXasHfUIS1KgXvjkg1o"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189222,
+      "name": "mister kawasaki",
+      "url": "https://open.spotify.com/track/72SRtu3qWReFJhSGq0EroC"
+    },
+    {
+      "album": {
+        "name": "Mistletoe",
+        "url": "https://open.spotify.com/album/4lAlyO3cnE80UWX9EYqtJ0"
+      },
+      "artists": [
+        {
+          "name": "Sophia Stel",
+          "url": "https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219200,
+      "name": "Mistletoe",
+      "url": "https://open.spotify.com/track/6mAf3toIlu1NuU0k3SUzUq"
+    },
+    {
+      "album": {
         "name": "Miyazaki",
         "url": "https://open.spotify.com/album/1UOlu9Gxe7HFYg3Ifsolp9"
       },
@@ -30042,6 +30132,24 @@
       "duration_ms": 205080,
       "name": "More Time",
       "url": "https://open.spotify.com/track/1eFYjbLIN7ifJFiyn6uGfg"
+    },
+    {
+      "album": {
+        "name": "Morning Acid Rain",
+        "url": "https://open.spotify.com/album/2QcPs93S8H9cvmWAGK2qfr"
+      },
+      "artists": [
+        {
+          "name": "HOME",
+          "url": "https://open.spotify.com/artist/05TvJ2uTExkaxykVebDcJB"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165101,
+      "name": "Morning Acid Rain",
+      "url": "https://open.spotify.com/track/2XZ9DAIxYZJjLBesJMxugt"
     },
     {
       "album": {
@@ -33612,7 +33720,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 156805,
       "name": "One Day I'll Learn (ft. Young Cocoa)",
       "url": "https://open.spotify.com/track/114M54VHxRmEj9uDprKQC0"
@@ -40359,6 +40467,24 @@
     },
     {
       "album": {
+        "name": "Six Weeks",
+        "url": "https://open.spotify.com/album/1KUmTEO76V5rU11kFoQshN"
+      },
+      "artists": [
+        {
+          "name": "The Grogans",
+          "url": "https://open.spotify.com/artist/3LiQA7CeDBEpoWI0TNBJgv"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152107,
+      "name": "Six Weeks",
+      "url": "https://open.spotify.com/track/5cQ0RaUU2aluQ8jBFt2s4t"
+    },
+    {
+      "album": {
         "name": "skin in the game",
         "url": "https://open.spotify.com/album/1EYRoDy36KEklMF2LJRnZb"
       },
@@ -41168,7 +41294,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 204966,
       "name": "Soarin'",
       "url": "https://open.spotify.com/track/75Mt8bfob6tPmP3xdvgELu"
@@ -45634,7 +45760,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 172589,
       "name": "The Girl (feat. yun\u00e8 pinku)",
       "url": "https://open.spotify.com/track/3MmP0JYcW7JtzISV8x4aay"
@@ -45674,6 +45800,24 @@
       "duration_ms": 206117,
       "name": "The good fight",
       "url": "https://open.spotify.com/track/24ysaOTrb06WSe0k1EJmcu"
+    },
+    {
+      "album": {
+        "name": "lost demos",
+        "url": "https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192492,
+      "name": "the governor\u2019s waltz",
+      "url": "https://open.spotify.com/track/2eWD0PuREc4jtTEiIiAv8K"
     },
     {
       "album": {
@@ -47467,6 +47611,24 @@
     },
     {
       "album": {
+        "name": "time and space",
+        "url": "https://open.spotify.com/album/7ajbVWBos4Fg3WYBjyR5yZ"
+      },
+      "artists": [
+        {
+          "name": "dani ip",
+          "url": "https://open.spotify.com/artist/3nqFDi5mtM44EBiHwvzKgh"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147477,
+      "name": "time and space",
+      "url": "https://open.spotify.com/track/3Vx0kAftIyGZxmlS7wFnPV"
+    },
+    {
+      "album": {
         "name": "Time Flies When You're Having Fun",
         "url": "https://open.spotify.com/album/2EyVmooUGFRDpI5mhvs2s6"
       },
@@ -48748,7 +48910,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 209258,
       "name": "Twiggy",
       "url": "https://open.spotify.com/track/2gbtCFGn2CKKguwx6PnQ2G"
@@ -48980,7 +49142,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 209924,
       "name": "Ugly things",
       "url": "https://open.spotify.com/track/0ANotAkjPrCjfbdqwqSaSK"
@@ -49384,6 +49546,24 @@
       "duration_ms": 281529,
       "name": "Unreal",
       "url": "https://open.spotify.com/track/5ekvT5IEz4IoNZUHTzEuKH"
+    },
+    {
+      "album": {
+        "name": "Unrequited Love Song",
+        "url": "https://open.spotify.com/album/6RltLCps5CMwUuGta8fAdb"
+      },
+      "artists": [
+        {
+          "name": "BANNERS",
+          "url": "https://open.spotify.com/artist/4qWnlmXWuGv2TtuxtIWlJX"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205000,
+      "name": "Unrequited Love Song",
+      "url": "https://open.spotify.com/track/7x7kWi5eNtYxyYOsmaduyC"
     },
     {
       "album": {
@@ -49930,7 +50110,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 239377,
       "name": "Vogue",
       "url": "https://open.spotify.com/track/7gLPKqoXJue0AJeNVRaDXj"
@@ -53798,6 +53978,24 @@
       "duration_ms": 215181,
       "name": "\u9999\u6e2f\u5730pt.2",
       "url": "https://open.spotify.com/track/2q24Khiek5SoCiBMyHO1Kx"
+    },
+    {
+      "album": {
+        "name": "\uff0d \uff65\uff65\uff65\uff65 \uff65 \uff65\uff0d\uff0d \uff65\uff65 \uff0d\uff65 \uff0d\uff65\uff65 \uff0d\uff0d\uff0d \uff65\uff0d\uff0d \uff0d\uff0d\uff0d \uff65\uff65\uff0d\uff65 \uff0d\uff65\uff65 \uff0d\uff0d\uff0d \uff65\uff65\uff0d \uff0d\uff65\uff65\uff65 \uff0d",
+        "url": "https://open.spotify.com/album/1gArMENO1E4QjBGQuTuo9v"
+      },
+      "artists": [
+        {
+          "name": "\uff65 \uff65\uff0d\uff65 \uff65\uff0d \uff65\uff65\uff65 \uff65 \uff0d\uff65\uff65",
+          "url": "https://open.spotify.com/artist/0EUOiLsLpv9g7H9YCzUnBS"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 297062,
+      "name": "\uff0d \uff65\uff65\uff65\uff65 \uff65 \uff65\uff0d\uff0d \uff65\uff65 \uff0d\uff65 \uff0d\uff65\uff65 \uff0d\uff0d\uff0d \uff65\uff0d\uff0d \uff0d\uff0d\uff0d \uff65\uff65\uff0d\uff65 \uff0d\uff65\uff65 \uff0d\uff0d\uff0d \uff65\uff65\uff0d \uff0d\uff65\uff65\uff65 \uff0d",
+      "url": "https://open.spotify.com/track/15v7yFWluYjovRIaQpKCil"
     }
   ],
   "url": "https://open.spotify.com/playlist/37i9dQZF1DWVbu3wLXA48X"

@@ -1,12 +1,12 @@
 {
   "description": "A collection of Industrial Metal - fresh and old tunes. Cover: Fear Factory",
-  "num_followers": 384784,
+  "num_followers": 384816,
   "original_name": "Industrial Metal",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAO0XASw2FIR3/z5zU9OfNuLeUoCe",
+  "snapshot_id": "AAAAAIjvcVIkI5iC5jQRXTS5Cl9sfmBs",
   "tracks": [
     {
       "added_at": "2025-02-10 19:48:47",
@@ -539,18 +539,22 @@
     {
       "added_at": "2025-02-10 19:48:47",
       "album": {
-        "name": "Bites",
-        "url": "https://open.spotify.com/album/48uIwIUdrqvY27C7sXF9CA"
+        "name": "DISCO4 :: PART II",
+        "url": "https://open.spotify.com/album/4pk3IXbfaU0cK7oHuEdbEJ"
       },
       "artists": [
         {
-          "name": "Skinny Puppy",
-          "url": "https://open.spotify.com/artist/5Mu0EMEsUIVE132pNMywns"
+          "name": "HEALTH",
+          "url": "https://open.spotify.com/artist/6FfjnGXMhxSsJTuGLWBDth"
+        },
+        {
+          "name": "Nine Inch Nails",
+          "url": "https://open.spotify.com/artist/0X380XXQSNBYuleKzav5UO"
         }
       ],
-      "duration_ms": 416706,
-      "name": "Assimilate",
-      "url": "https://open.spotify.com/track/512No5uXtXbhNh7OOz03pF"
+      "duration_ms": 314720,
+      "name": "ISN\u2019T EVERYONE",
+      "url": "https://open.spotify.com/track/7Kx1m2vb4QPgHKVKvpvrFv"
     },
     {
       "added_at": "2025-02-10 19:48:47",
@@ -571,22 +575,18 @@
     {
       "added_at": "2025-02-10 19:48:47",
       "album": {
-        "name": "DISCO4 :: PART II",
-        "url": "https://open.spotify.com/album/4pk3IXbfaU0cK7oHuEdbEJ"
+        "name": "Bites",
+        "url": "https://open.spotify.com/album/48uIwIUdrqvY27C7sXF9CA"
       },
       "artists": [
         {
-          "name": "HEALTH",
-          "url": "https://open.spotify.com/artist/6FfjnGXMhxSsJTuGLWBDth"
-        },
-        {
-          "name": "Nine Inch Nails",
-          "url": "https://open.spotify.com/artist/0X380XXQSNBYuleKzav5UO"
+          "name": "Skinny Puppy",
+          "url": "https://open.spotify.com/artist/5Mu0EMEsUIVE132pNMywns"
         }
       ],
-      "duration_ms": 314720,
-      "name": "ISN\u2019T EVERYONE",
-      "url": "https://open.spotify.com/track/7Kx1m2vb4QPgHKVKvpvrFv"
+      "duration_ms": 416706,
+      "name": "Assimilate",
+      "url": "https://open.spotify.com/track/512No5uXtXbhNh7OOz03pF"
     },
     {
       "added_at": "2025-02-10 19:48:47",
@@ -719,22 +719,6 @@
     {
       "added_at": "2025-02-10 19:48:47",
       "album": {
-        "name": "Confessions of a Knife",
-        "url": "https://open.spotify.com/album/07qAwgxJzZYQCPTQc157eT"
-      },
-      "artists": [
-        {
-          "name": "My Life With The Thrill Kill Kult",
-          "url": "https://open.spotify.com/artist/7FfAD7EYZbQ7aHPy9ujduD"
-        }
-      ],
-      "duration_ms": 331437,
-      "name": "A Daisy Chain 4 Satan - Acid & Flowers Mix",
-      "url": "https://open.spotify.com/track/5FwLDsdAgRVc3lZjam3euf"
-    },
-    {
-      "added_at": "2025-02-10 19:48:47",
-      "album": {
         "name": "DEGENERATE",
         "url": "https://open.spotify.com/album/4msDecysbB1ZE7hjrbrnib"
       },
@@ -747,6 +731,22 @@
       "duration_ms": 216866,
       "name": "DEGENERATE",
       "url": "https://open.spotify.com/track/4xzPvogI6M8kJ1kPr7IrkO"
+    },
+    {
+      "added_at": "2025-02-10 19:48:47",
+      "album": {
+        "name": "Confessions of a Knife",
+        "url": "https://open.spotify.com/album/07qAwgxJzZYQCPTQc157eT"
+      },
+      "artists": [
+        {
+          "name": "My Life With The Thrill Kill Kult",
+          "url": "https://open.spotify.com/artist/7FfAD7EYZbQ7aHPy9ujduD"
+        }
+      ],
+      "duration_ms": 331437,
+      "name": "A Daisy Chain 4 Satan - Acid & Flowers Mix",
+      "url": "https://open.spotify.com/track/5FwLDsdAgRVc3lZjam3euf"
     },
     {
       "added_at": "2025-02-10 19:48:47",
@@ -851,6 +851,22 @@
     {
       "added_at": "2025-02-10 19:48:47",
       "album": {
+        "name": "Darkest Days",
+        "url": "https://open.spotify.com/album/2zbX9auxAGYaWoMEvB2uAg"
+      },
+      "artists": [
+        {
+          "name": "Stabbing Westward",
+          "url": "https://open.spotify.com/artist/5daXMUbrPh8oX9Nd4CnToG"
+        }
+      ],
+      "duration_ms": 216840,
+      "name": "The Thing I Hate",
+      "url": "https://open.spotify.com/track/4ibsb2epoSHZzDCeoZEluQ"
+    },
+    {
+      "added_at": "2025-02-10 19:48:47",
+      "album": {
         "name": "Sins Of The Flesh",
         "url": "https://open.spotify.com/album/557HaDd1BQ1EsBCORYv542"
       },
@@ -867,18 +883,18 @@
     {
       "added_at": "2025-02-10 19:48:47",
       "album": {
-        "name": "Darkest Days",
-        "url": "https://open.spotify.com/album/2zbX9auxAGYaWoMEvB2uAg"
+        "name": "Supernaut",
+        "url": "https://open.spotify.com/album/59or2rVv97PQ4dS45ohNlQ"
       },
       "artists": [
         {
-          "name": "Stabbing Westward",
-          "url": "https://open.spotify.com/artist/5daXMUbrPh8oX9Nd4CnToG"
+          "name": "1000 Homo DJs",
+          "url": "https://open.spotify.com/artist/62G7ybeJSN91TgfsWsdDOb"
         }
       ],
-      "duration_ms": 216840,
-      "name": "The Thing I Hate",
-      "url": "https://open.spotify.com/track/4ibsb2epoSHZzDCeoZEluQ"
+      "duration_ms": 402706,
+      "name": "Supernaut",
+      "url": "https://open.spotify.com/track/1LkYAkYzqq7TbJTGfx3ixY"
     },
     {
       "added_at": "2025-02-10 19:48:47",
@@ -911,22 +927,6 @@
       "duration_ms": 302640,
       "name": "Headhunter V1.0",
       "url": "https://open.spotify.com/track/0Z4kAZhiliHgkMxOEtg896"
-    },
-    {
-      "added_at": "2025-02-10 19:48:47",
-      "album": {
-        "name": "Supernaut",
-        "url": "https://open.spotify.com/album/59or2rVv97PQ4dS45ohNlQ"
-      },
-      "artists": [
-        {
-          "name": "1000 Homo DJs",
-          "url": "https://open.spotify.com/artist/62G7ybeJSN91TgfsWsdDOb"
-        }
-      ],
-      "duration_ms": 402706,
-      "name": "Supernaut",
-      "url": "https://open.spotify.com/track/1LkYAkYzqq7TbJTGfx3ixY"
     },
     {
       "added_at": "2025-02-10 19:48:47",
@@ -1191,22 +1191,6 @@
     {
       "added_at": "2025-02-10 19:48:47",
       "album": {
-        "name": "Digital Gods",
-        "url": "https://open.spotify.com/album/2dhSJeHtfSCcpEwyQCikfc"
-      },
-      "artists": [
-        {
-          "name": "Oddko",
-          "url": "https://open.spotify.com/artist/1UVYxhc5UIS5VLvUXrSo81"
-        }
-      ],
-      "duration_ms": 206346,
-      "name": "D4TM",
-      "url": "https://open.spotify.com/track/6S4Q0HDqHDsdcmfFNvyc8y"
-    },
-    {
-      "added_at": "2025-02-10 19:48:47",
-      "album": {
         "name": "Re-Industrialized",
         "url": "https://open.spotify.com/album/3dbC9oQ5is3z8VR4Ninpuv"
       },
@@ -1223,18 +1207,18 @@
     {
       "added_at": "2025-02-10 19:48:47",
       "album": {
-        "name": "Industrial Machine Musick",
-        "url": "https://open.spotify.com/album/6XQU3XSwp8ZUHaFkBa4daf"
+        "name": "Digital Gods",
+        "url": "https://open.spotify.com/album/2dhSJeHtfSCcpEwyQCikfc"
       },
       "artists": [
         {
-          "name": "Die Krupps",
-          "url": "https://open.spotify.com/artist/0iDagYU2nu7gTWMdtCxzxW"
+          "name": "Oddko",
+          "url": "https://open.spotify.com/artist/1UVYxhc5UIS5VLvUXrSo81"
         }
       ],
-      "duration_ms": 280125,
-      "name": "To The Hilt - Live",
-      "url": "https://open.spotify.com/track/5H8EzvO3WV2jtoYrowmwVd"
+      "duration_ms": 206346,
+      "name": "D4TM",
+      "url": "https://open.spotify.com/track/6S4Q0HDqHDsdcmfFNvyc8y"
     },
     {
       "added_at": "2025-02-10 19:48:47",
@@ -1251,6 +1235,22 @@
       "duration_ms": 190327,
       "name": "Hengit\u00e4",
       "url": "https://open.spotify.com/track/0aRyEPEkEpzUTztEtasDVj"
+    },
+    {
+      "added_at": "2025-02-10 19:48:47",
+      "album": {
+        "name": "Industrial Machine Musick",
+        "url": "https://open.spotify.com/album/6XQU3XSwp8ZUHaFkBa4daf"
+      },
+      "artists": [
+        {
+          "name": "Die Krupps",
+          "url": "https://open.spotify.com/artist/0iDagYU2nu7gTWMdtCxzxW"
+        }
+      ],
+      "duration_ms": 280125,
+      "name": "To The Hilt - Live",
+      "url": "https://open.spotify.com/track/5H8EzvO3WV2jtoYrowmwVd"
     },
     {
       "added_at": "2025-02-10 19:48:47",
@@ -1423,22 +1423,6 @@
     {
       "added_at": "2025-02-10 19:48:47",
       "album": {
-        "name": "The Hunger",
-        "url": "https://open.spotify.com/album/6hJdzDHfOpML4CmTv86gOI"
-      },
-      "artists": [
-        {
-          "name": "The Hunger",
-          "url": "https://open.spotify.com/artist/1TzYfIDcBPrD2ICroUPv5H"
-        }
-      ],
-      "duration_ms": 272440,
-      "name": "Therapy",
-      "url": "https://open.spotify.com/track/59xf0j7TD8NOsY4gmS2UcZ"
-    },
-    {
-      "added_at": "2025-02-10 19:48:47",
-      "album": {
         "name": "Never Is Now",
         "url": "https://open.spotify.com/album/4a42neJMlka7MRKNKwYsJb"
       },
@@ -1451,6 +1435,22 @@
       "duration_ms": 296470,
       "name": "Small World",
       "url": "https://open.spotify.com/track/0cSd01K5jeFTDLSrD95dEb"
+    },
+    {
+      "added_at": "2025-02-10 19:48:47",
+      "album": {
+        "name": "The Hunger",
+        "url": "https://open.spotify.com/album/6hJdzDHfOpML4CmTv86gOI"
+      },
+      "artists": [
+        {
+          "name": "The Hunger",
+          "url": "https://open.spotify.com/artist/1TzYfIDcBPrD2ICroUPv5H"
+        }
+      ],
+      "duration_ms": 272440,
+      "name": "Therapy",
+      "url": "https://open.spotify.com/track/59xf0j7TD8NOsY4gmS2UcZ"
     },
     {
       "added_at": "2025-02-10 19:48:47",

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-29",
-  "description": "Les hits zouk & kompa du moment. Photo : Fanny J",
+  "description": "Les hits zouk & kompa du moment. Photo : DJ Kawest x Oswald",
   "name": "Zouk Station",
   "tracks": [
     {
@@ -743,6 +743,24 @@
     },
     {
       "album": {
+        "name": "Bandit l\u00e9gal",
+        "url": "https://open.spotify.com/album/6mJTosMrjczXKIjD2iMDjl"
+      },
+      "artists": [
+        {
+          "name": "Beverly Bardo",
+          "url": "https://open.spotify.com/artist/2zy9CTdiQNRBLOJiyH5Zol"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218506,
+      "name": "Bandit l\u00e9gal",
+      "url": "https://open.spotify.com/track/6A17p8l6SQfHJkElabov5F"
+    },
+    {
+      "album": {
         "name": "Banm Bagay La",
         "url": "https://open.spotify.com/album/501IQJZV5F6ZABRzUVZmRP"
       },
@@ -958,7 +976,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 164651,
       "name": "Bonbon",
       "url": "https://open.spotify.com/track/4wt7WRvo9Tu6uSBJZY8mJp"
@@ -1340,7 +1358,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 199034,
       "name": "CHACUN SA ROUTE",
       "url": "https://open.spotify.com/track/4FQdXhuBReS3s5FYBz7Yp3"
@@ -1540,6 +1558,24 @@
       "duration_ms": 134906,
       "name": "City Road",
       "url": "https://open.spotify.com/track/543ZRVYyMZD1oK6gYrH6p5"
+    },
+    {
+      "album": {
+        "name": "Coeur En Danger",
+        "url": "https://open.spotify.com/album/5HeJoocNnxZvsuDtu5RnKo"
+      },
+      "artists": [
+        {
+          "name": "Laconi",
+          "url": "https://open.spotify.com/artist/0G6NSKnh543lt7f6dJiJ67"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183781,
+      "name": "Coeur En Danger",
+      "url": "https://open.spotify.com/track/4ptZX6eBVdLZxXOgcCVSDn"
     },
     {
       "album": {
@@ -3963,6 +3999,24 @@
     },
     {
       "album": {
+        "name": "Je perds mes moyens",
+        "url": "https://open.spotify.com/album/2VJSFp2CAT6nQDXAWoWZUs"
+      },
+      "artists": [
+        {
+          "name": "Joshua Keran",
+          "url": "https://open.spotify.com/artist/4nrRMVra3RAkH6xD5JXrvv"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241387,
+      "name": "Je perds mes moyens",
+      "url": "https://open.spotify.com/track/4xnrDolgkangPXys6frhhU"
+    },
+    {
+      "album": {
         "name": "Je serai la",
         "url": "https://open.spotify.com/album/3tG4GyqFh5AOjycfCAEnl3"
       },
@@ -5866,7 +5920,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 222170,
       "name": "Mwen t\u00e9 par\u00e9",
       "url": "https://open.spotify.com/track/1CVfQzEDvxVHGrnnqPMCkq"

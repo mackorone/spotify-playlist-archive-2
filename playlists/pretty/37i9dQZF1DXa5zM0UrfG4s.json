@@ -1,12 +1,12 @@
 {
   "description": "r\u00f8lp og s\u00e5nt",
-  "num_followers": 118461,
+  "num_followers": 118456,
   "original_name": "Livet p\u00e5 B\u00f8gda!",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALfHvIbZuOILS7LnbcykljNKn9Jk",
+  "snapshot_id": "AAAAAETJBj83VfKfFff6vqxXR7mjaghq",
   "tracks": [
     {
       "added_at": "2026-11-26 23:01:38",
@@ -491,22 +491,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Banens beste p\u00e5 bar",
-        "url": "https://open.spotify.com/album/2uJchvbZlmKU8e51AUImfM"
-      },
-      "artists": [
-        {
-          "name": "Sebb Ottesen",
-          "url": "https://open.spotify.com/artist/6iDVsJ3FJROGJ9Y40GrnMQ"
-        }
-      ],
-      "duration_ms": 203254,
-      "name": "Banens beste p\u00e5 bar (Fast inventar)",
-      "url": "https://open.spotify.com/track/472VPrN6RadFuQhuYHC0zW"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "Elektrisk",
         "url": "https://open.spotify.com/album/40IR6P8ox7OUd6MK1uciEE"
       },
@@ -527,6 +511,22 @@
       "duration_ms": 143541,
       "name": "Elektrisk",
       "url": "https://open.spotify.com/track/0mQOTQHZ64Xojgf7ypkrKh"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "Banens beste p\u00e5 bar",
+        "url": "https://open.spotify.com/album/2uJchvbZlmKU8e51AUImfM"
+      },
+      "artists": [
+        {
+          "name": "Sebb Ottesen",
+          "url": "https://open.spotify.com/artist/6iDVsJ3FJROGJ9Y40GrnMQ"
+        }
+      ],
+      "duration_ms": 203254,
+      "name": "Banens beste p\u00e5 bar (Fast inventar)",
+      "url": "https://open.spotify.com/track/472VPrN6RadFuQhuYHC0zW"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -591,26 +591,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Bygdegut (her er eg)",
-        "url": "https://open.spotify.com/album/0TiVDDgfK4JpMZaBlwYlrP"
-      },
-      "artists": [
-        {
-          "name": "Kjartan Lauritzen",
-          "url": "https://open.spotify.com/artist/0TW5M8RYADmgeCP1q523hf"
-        },
-        {
-          "name": "Hver gang vi m\u00f8tes",
-          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
-        }
-      ],
-      "duration_ms": 227045,
-      "name": "Bygdegut (her er eg)",
-      "url": "https://open.spotify.com/track/5t4O0SahpSw7pavJBwGEC5"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "Naboen",
         "url": "https://open.spotify.com/album/0V83AYZQaHZLyc8Ej57Den"
       },
@@ -627,6 +607,26 @@
       "duration_ms": 142295,
       "name": "Naboen",
       "url": "https://open.spotify.com/track/43Fe7HmRD4htXBxcRfBMzS"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "Bygdegut (her er eg)",
+        "url": "https://open.spotify.com/album/0TiVDDgfK4JpMZaBlwYlrP"
+      },
+      "artists": [
+        {
+          "name": "Kjartan Lauritzen",
+          "url": "https://open.spotify.com/artist/0TW5M8RYADmgeCP1q523hf"
+        },
+        {
+          "name": "Hver gang vi m\u00f8tes",
+          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+        }
+      ],
+      "duration_ms": 227045,
+      "name": "Bygdegut (her er eg)",
+      "url": "https://open.spotify.com/track/5t4O0SahpSw7pavJBwGEC5"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -755,22 +755,18 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Drekke d\u00e6 fin",
-        "url": "https://open.spotify.com/album/3CvhPwAh3IRBT5P4JfARYc"
+        "name": "G\u00e5r det bra?",
+        "url": "https://open.spotify.com/album/77Dqvy9w0TCF3eT9RJGnYp"
       },
       "artists": [
         {
-          "name": "Carina Dahl",
-          "url": "https://open.spotify.com/artist/3nuhBdXXO0mnjugdrDxkmt"
-        },
-        {
-          "name": "Staysman",
-          "url": "https://open.spotify.com/artist/5J10DHSs5nFktP4DNYncwj"
+          "name": "Katastrofe",
+          "url": "https://open.spotify.com/artist/48XeauxB5rhLPXPtACuuUR"
         }
       ],
-      "duration_ms": 119183,
-      "name": "Drekke d\u00e6 fin",
-      "url": "https://open.spotify.com/track/4cCIFCWBt4if64SvejQ7MV"
+      "duration_ms": 143314,
+      "name": "G\u00e5r det bra?",
+      "url": "https://open.spotify.com/track/70wiewm1Q3ivY2dqTDTFzP"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -791,22 +787,22 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Dum i haue",
-        "url": "https://open.spotify.com/album/3OLp95GgOiPnnmiU0C5SFU"
+        "name": "Drekke d\u00e6 fin",
+        "url": "https://open.spotify.com/album/3CvhPwAh3IRBT5P4JfARYc"
       },
       "artists": [
         {
-          "name": "Sandra Lyng",
-          "url": "https://open.spotify.com/artist/6OS2jyNVjuVsvA63jsw3Rf"
+          "name": "Carina Dahl",
+          "url": "https://open.spotify.com/artist/3nuhBdXXO0mnjugdrDxkmt"
         },
         {
-          "name": "Hagle",
-          "url": "https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW"
+          "name": "Staysman",
+          "url": "https://open.spotify.com/artist/5J10DHSs5nFktP4DNYncwj"
         }
       ],
-      "duration_ms": 144808,
-      "name": "Dum i haue",
-      "url": "https://open.spotify.com/track/02V2PBxnk14EbrOaDmI0gU"
+      "duration_ms": 119183,
+      "name": "Drekke d\u00e6 fin",
+      "url": "https://open.spotify.com/track/4cCIFCWBt4if64SvejQ7MV"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -831,18 +827,22 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "G\u00e5r det bra?",
-        "url": "https://open.spotify.com/album/77Dqvy9w0TCF3eT9RJGnYp"
+        "name": "Dum i haue",
+        "url": "https://open.spotify.com/album/3OLp95GgOiPnnmiU0C5SFU"
       },
       "artists": [
         {
-          "name": "Katastrofe",
-          "url": "https://open.spotify.com/artist/48XeauxB5rhLPXPtACuuUR"
+          "name": "Sandra Lyng",
+          "url": "https://open.spotify.com/artist/6OS2jyNVjuVsvA63jsw3Rf"
+        },
+        {
+          "name": "Hagle",
+          "url": "https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW"
         }
       ],
-      "duration_ms": 143314,
-      "name": "G\u00e5r det bra?",
-      "url": "https://open.spotify.com/track/70wiewm1Q3ivY2dqTDTFzP"
+      "duration_ms": 144808,
+      "name": "Dum i haue",
+      "url": "https://open.spotify.com/track/02V2PBxnk14EbrOaDmI0gU"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -923,22 +923,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Dans med meg",
-        "url": "https://open.spotify.com/album/7muCKlH36eZGABYNxTy3vl"
-      },
-      "artists": [
-        {
-          "name": "Tigergutt101",
-          "url": "https://open.spotify.com/artist/1tjaYa0dBPYGvEHOVUMX5K"
-        }
-      ],
-      "duration_ms": 140787,
-      "name": "Dans med meg",
-      "url": "https://open.spotify.com/track/2g7232WSHdTpsh3br3ueXt"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "Bara vara med dig",
         "url": "https://open.spotify.com/album/19crRDKzeSR2trs3X5DBXY"
       },
@@ -951,6 +935,22 @@
       "duration_ms": 161267,
       "name": "Bara vara med dig",
       "url": "https://open.spotify.com/track/6XyttiDC9XtzILqteIADau"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "Dans med meg",
+        "url": "https://open.spotify.com/album/7muCKlH36eZGABYNxTy3vl"
+      },
+      "artists": [
+        {
+          "name": "Tigergutt101",
+          "url": "https://open.spotify.com/artist/1tjaYa0dBPYGvEHOVUMX5K"
+        }
+      ],
+      "duration_ms": 140787,
+      "name": "Dans med meg",
+      "url": "https://open.spotify.com/track/2g7232WSHdTpsh3br3ueXt"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1139,6 +1139,22 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
+        "name": "Rompa bar",
+        "url": "https://open.spotify.com/album/38qAOQVGCD6rHCP3cjm0WK"
+      },
+      "artists": [
+        {
+          "name": "Karen Moe",
+          "url": "https://open.spotify.com/artist/7HVTiq4sDE8CnO0jCHldZ0"
+        }
+      ],
+      "duration_ms": 177500,
+      "name": "Rompa bar",
+      "url": "https://open.spotify.com/track/3xzz52FlDLmHTY7bBwTEU5"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
         "name": "Rypejakt",
         "url": "https://open.spotify.com/album/2WVbRn5uvs0aGIcpoz25Sm"
       },
@@ -1155,22 +1171,6 @@
       "duration_ms": 149651,
       "name": "Rypejakt",
       "url": "https://open.spotify.com/track/6OmvqBoQlEG3rpEgIC7HIW"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
-        "name": "Rompa bar",
-        "url": "https://open.spotify.com/album/38qAOQVGCD6rHCP3cjm0WK"
-      },
-      "artists": [
-        {
-          "name": "Karen Moe",
-          "url": "https://open.spotify.com/artist/7HVTiq4sDE8CnO0jCHldZ0"
-        }
-      ],
-      "duration_ms": 177500,
-      "name": "Rompa bar",
-      "url": "https://open.spotify.com/track/3xzz52FlDLmHTY7bBwTEU5"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1227,22 +1227,22 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "CAT 374",
-        "url": "https://open.spotify.com/album/1ATJPu9U3mxwZ180vKpdWs"
+        "name": "GUT OG KAR",
+        "url": "https://open.spotify.com/album/4opWplypCUUjthOCQdGk1e"
       },
       "artists": [
         {
-          "name": "Crashville",
-          "url": "https://open.spotify.com/artist/3OzXAMfPfwenAot8z2NPpL"
+          "name": "Skei & PT",
+          "url": "https://open.spotify.com/artist/1F4NLUTwRsFlczHZ4TppzV"
         },
         {
-          "name": "JONE",
-          "url": "https://open.spotify.com/artist/6w3Rnp6LwJ0BdWgHBiMlqN"
+          "name": "BEIST",
+          "url": "https://open.spotify.com/artist/10OhWVHbW5GVS77R9qkWWC"
         }
       ],
-      "duration_ms": 176117,
-      "name": "CAT 374",
-      "url": "https://open.spotify.com/track/1x1VCdqlxuR0SVWdYYXPlC"
+      "duration_ms": 187206,
+      "name": "GUT OG KAR",
+      "url": "https://open.spotify.com/track/46fuiumV19QtKLPU6JolRF"
     }
   ],
   "unique_name": "Livet p\u00e5 B\u00f8gda!",

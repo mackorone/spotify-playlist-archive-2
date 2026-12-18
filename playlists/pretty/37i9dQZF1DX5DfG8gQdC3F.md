@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 
 > The latest from Justice & The Weeknd, Bebe Rexha, J\. Cole, Post Malone, Kid Cudi and Noah Brigden.
 
-[Spotify](https://open.spotify.com/user/spotify) - 599,333 likes - 100 songs - 5 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 599,308 likes - 100 songs - 5 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 | 99 | [The Fear](https://open.spotify.com/track/5zjzkS3RtA3G5G4LyEpe5g) | [Social Creatures](https://open.spotify.com/artist/0Adb8zoz7BJ9T37gicl8oC) | [The Fear](https://open.spotify.com/album/7BXl2vrsgmT8gb1jBjY3eW) | 3:38 |
 | 100 | [Coming of Age](https://open.spotify.com/track/2pGwWWlbaYIFKdmxjOmJ31) | [Saint](https://open.spotify.com/artist/235i2LQup4jkD2pgzjSgYj), [Ghostboyrj](https://open.spotify.com/artist/2JOM9U6c8ef5pDlJwHAbjO), [Sport Mathews](https://open.spotify.com/artist/7vn09bL90q69SGoT732HUi) | [Coming of Age](https://open.spotify.com/album/7c6WpS1Lw1bTxu2IhZWmlW) | 2:49 |
 
-Snapshot ID: `AAAAADc+ia3V/lyGhlpz+csEucqb26ME`
+Snapshot ID: `AAAAAHNvjsa6zmtGBD9flKTrAwMx7h6k`

@@ -2,9 +2,9 @@
 
 ### [Hiturile de azi](https://open.spotify.com/playlist/37i9dQZF1DWXEZONYtiyqo)
 
-> Cele mai noi hituri pop românești\. Cover: Erika Isac
+> Cele mai noi hituri pop românești\. Cover: Minelli, Florian Rus
 
-629 songs - 1 day 5 hr 46 min
+631 songs - 1 day 5 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -195,6 +195,7 @@
 | [Doare inima](https://open.spotify.com/track/2rNyrtpLI4SB3e8rd4BRXM) | [Olivia Addams](https://open.spotify.com/artist/56o9EclNeDcE7p8txENfLn) | [Doare inima](https://open.spotify.com/album/0D4vmOrAcaDvSgW4epG1iL) | 2:01 | 2024-08-01 | 2024-08-30 |
 | [Doi Eroi](https://open.spotify.com/track/3jNbjFryn449AQejgoDPRT) | [Andrei Ursu](https://open.spotify.com/artist/2ej9sGNpApicrgDhJkcPeW) | [Doi Eroi](https://open.spotify.com/album/687HFSpdsJoldHzogxa1If) | 2:57 | 2026-04-23 | 2026-08-07 |
 | [Don't Leave \- Kylie](https://open.spotify.com/track/3TcF1tFvOdhTUMIaCRBFbN) | [Akcent](https://open.spotify.com/artist/57Pw3FSi1qi2fOY4wKOKjK), [SERA](https://open.spotify.com/artist/3Anj5rCWtYTgRvV7pdq6GE), [Misha Miller](https://open.spotify.com/artist/3RyCLaPoUBr14rFufZ7Gnp) | [Don't Leave \(Kylie\)](https://open.spotify.com/album/3fr8O4xvV0CCAipaAkF8ZS) | 3:08 | 2025-07-24 | 2025-12-12 |
+| [Don't stop it](https://open.spotify.com/track/0ofViUcYPZEq0tULXSMkx9) | [Lazy Ed](https://open.spotify.com/artist/23l5vFzRRC5iUKVCH2eb4T) | [Don't stop it](https://open.spotify.com/album/5hu840laF2RGuF4ZwNCMxh) | 2:31 | 2026-12-17 |  |
 | [Dor](https://open.spotify.com/track/5995XpvFA4BNHCUVyJ6pq9) | [Delia](https://open.spotify.com/artist/6YomcUxZXNftP5OyuHoVmB) | [Dor](https://open.spotify.com/album/0Di16WwT0ga845P9SZKu9v) | 3:20 | 2025-02-27 | 2025-07-04 |
 | [Dorul Tău](https://open.spotify.com/track/1Bd1WLbZlCFA5z7hKMyE0v) | [MIRA](https://open.spotify.com/artist/2nMFC7hWK0haX8ilvRpb59) | [Dorul Tău](https://open.spotify.com/album/6C7mcbyGwGq4z98bcJrpDQ) | 2:55 | 2026-01-29 | 2026-05-29 |
 | [Două Linii](https://open.spotify.com/track/1k9WpbxMT4pdPk2GVnzDgW) | [Alexia](https://open.spotify.com/artist/4aH4e1URpzxjf5BI01BxQz) | [Două Linii](https://open.spotify.com/album/0yhkyN8ZYcRZyrR2PsY26V) | 2:38 | 2026-02-19 | 2026-06-19 |
@@ -348,7 +349,7 @@
 | [Mai e](https://open.spotify.com/track/0j7BB9BI5pRgn7xdqFwQCq) | [Carla's Dreams](https://open.spotify.com/artist/1n5LD9Ar3D6RK2X2ewGvXb) | [Mai e](https://open.spotify.com/album/4TozAUsq4oNpf57ZxnPNbb) | 3:09 | 2026-10-07 |  |
 | [Mai frumoasă](https://open.spotify.com/track/2vE8U48UhRlLKyQvNM9Kqp) | [Lidia Buble](https://open.spotify.com/artist/69JOH9w7UtJrKnbUpcW2gH) | [Mai frumoasă](https://open.spotify.com/album/1Q1NpQ3hluy4lde1v0fvwx) | 2:59 | 2024-09-19 | 2024-12-13 |
 | [Mama](https://open.spotify.com/track/3LkaUnPSf49MvnmSKj25AM) | [David Ciente](https://open.spotify.com/artist/2x33Tw2x7KbILr1FIh92O2), [Irina Rimes](https://open.spotify.com/artist/1OQa8VMULlbmbFmDcdfBZj), [Surorile Osoianu](https://open.spotify.com/artist/188AtEwri19eMLJekHmCVE) | [Mama](https://open.spotify.com/album/6SGobsq37sSVRfnoNRXarz) | 3:14 | 2025-01-16 | 2025-03-14 |
-| [Mami](https://open.spotify.com/track/5bbIh0I36DIYPjqrddsJ56) | [Lazy Ed](https://open.spotify.com/artist/23l5vFzRRC5iUKVCH2eb4T) | [Mami](https://open.spotify.com/album/69aBos4bikarjSjlERbWz8) | 2:28 | 2026-11-26 |  |
+| [Mami](https://open.spotify.com/track/5bbIh0I36DIYPjqrddsJ56) | [Lazy Ed](https://open.spotify.com/artist/23l5vFzRRC5iUKVCH2eb4T) | [Mami](https://open.spotify.com/album/69aBos4bikarjSjlERbWz8) | 2:28 | 2026-11-26 | 2026-12-18 |
 | [Manic](https://open.spotify.com/track/2AeNxclEw1gqrZJH7ED34W) | [Francis On My Mind](https://open.spotify.com/artist/6GdAYfQVlByh3CUmlMsswc) | [Ars Valendi](https://open.spotify.com/album/5LxbIjaNQZvvtWUFj2GOrh) | 2:50 | 2026-10-07 | 2026-10-23 |
 | [MANTRA 333](https://open.spotify.com/track/26q4x1NpVOW0B1BooiIAOY) | [IRAIDA](https://open.spotify.com/artist/4vlWcKDxlW0shCIXLuBuov) | [MANTRA 333](https://open.spotify.com/album/1h5G6akTAAhNPTxiuAiyMk) | 3:33 | 2025-04-04 | 2025-04-18 |
 | [Marfarul](https://open.spotify.com/track/3qlEQ8NDF9zRTyCr5YaWha) | [Daria Lupi](https://open.spotify.com/artist/3aKBCihX2b5tkHe2vzeJvw) | [Marfarul](https://open.spotify.com/album/1Rf93YL3QSTXNoPzgw8Ydg) | 3:16 | 2026-08-13 | 2026-09-25 |
@@ -407,6 +408,7 @@
 | [Nopțile](https://open.spotify.com/track/1edVyy7z6tX1Bmt0N6W8iL) | [Nicole Cherry](https://open.spotify.com/artist/6rgOaYJps51uMmUyzm5fi7) | [Nopțile](https://open.spotify.com/album/4I6h7ZrckdYbDboIf9BY0D) | 2:33 | 2024-06-27 | 2024-09-27 |
 | [Nostalgia de Crăciun](https://open.spotify.com/track/3ZHiSIJosF9IByR1BBXEuk) | [AMI](https://open.spotify.com/artist/6ZQhxROkDyYGsijIBDBrhF) | [Nostalgia de Crăciun](https://open.spotify.com/album/0zb277H0AiXjzFhSuWrNLW) | 3:16 | 2024-12-19 | 2025-01-17 |
 | [Nu ma ierta](https://open.spotify.com/track/6XjoykViTGWmZq85yPWOkm) | [Smiley](https://open.spotify.com/artist/3gvNMbcnvmnjGaG6hvJfSH), [Alex Velea](https://open.spotify.com/artist/1V4elwsLx3Lz43ma61eySA), [Connect\-R](https://open.spotify.com/artist/1omKDrKCcMD79tfK8Vb2Hr) | [Nu ma ierta](https://open.spotify.com/album/1w8AyGvm6PgelGgwbr1qZY) | 4:01 | 2025-04-10 | 2025-06-06 |
+| [Nu mai am](https://open.spotify.com/track/0yFy6FO6KPXdMBfYQIYEvZ) | [Eva Timush](https://open.spotify.com/artist/4DANv10r5yJS3hjpPJ6zTk), [Killa Fonic](https://open.spotify.com/artist/20SBqzpuFoymhieHTNHUgl) | [Nu mai am](https://open.spotify.com/album/5UIUog6zQUTBIhwTqc5cVP) | 3:11 | 2026-12-17 |  |
 | [Nu mai am nume](https://open.spotify.com/track/7Edj8L7qgwXfaKOPCNnFnn) | [Alexia](https://open.spotify.com/artist/4aH4e1URpzxjf5BI01BxQz) | [Nu mai am nume](https://open.spotify.com/album/0BqFSc46sn4b7UbKyCPijY) | 2:21 | 2026-07-23 | 2026-09-11 |
 | [Nu mai am pentru tine](https://open.spotify.com/track/5Qg44TP2YxRJNtGekdtgxd) | [Antonia](https://open.spotify.com/artist/4TLzMoEaUDkcAfIlY3Xhxn), [Oscar](https://open.spotify.com/artist/6dKPNkSEQOrRRvZz63Y47F) | [Nu mai am pentru tine](https://open.spotify.com/album/1Mr0ZbnoXRkBEKRMV7EKlX) | 2:45 | 2024-12-12 | 2025-03-28 |
 | [Nu mă grăbesc](https://open.spotify.com/track/2ZiAm5VbNwdmi3Z7uwTXne) | [Stefania](https://open.spotify.com/artist/3GyTyH3aepWj2Z2wC3FqHy) | [Nu mă grăbesc](https://open.spotify.com/album/10HIxTtBeQx1K33TrN9YHQ) | 2:34 | 2026-05-28 | 2026-08-07 |
@@ -482,7 +484,7 @@
 | [Prieteni de weekend](https://open.spotify.com/track/1PMXMEmesXIWeietN8kRgx) | [Eva Timush](https://open.spotify.com/artist/4DANv10r5yJS3hjpPJ6zTk) | [Prieteni de weekend](https://open.spotify.com/album/4OXtHW7n6okWU1IrkA0LAJ) | 2:54 | 2026-08-13 | 2026-09-25 |
 | [Prima](https://open.spotify.com/track/7EFYXFaEUy3zDdOwswRABH) | [Yuka](https://open.spotify.com/artist/7gbyIZTuQcuqIrDVAzBOb2) | [Prima](https://open.spotify.com/album/6LxdybTWDkQE9uoMdhI7GX) | 3:19 | 2024-10-17 | 2024-11-08 |
 | [Prin Bucuresti](https://open.spotify.com/track/0E1Q4Se6b7Y1xehxBtBhVl) | [Magda Ignat](https://open.spotify.com/artist/29LRdyJfm8dM5mlSkV8vUh), [Ioana Ignat](https://open.spotify.com/artist/1WsXapPbIEOveVpEKjaGHu) | [Prin Bucuresti](https://open.spotify.com/album/1ca2pxjyN7NH34esE1w4lC) | 2:59 | 2025-04-24 | 2025-07-25 |
-| [Prin ploi](https://open.spotify.com/track/5WwRJeqMAxHjahReLGbVCj) | [Florian Rus](https://open.spotify.com/artist/0UPJKLFhLR0GuiBZBLNAsd) | [Prin ploi](https://open.spotify.com/album/5eMRNfgyxYgi4e4RkaDTVS) | 2:55 | 2026-11-05 |  |
+| [Prin ploi](https://open.spotify.com/track/5WwRJeqMAxHjahReLGbVCj) | [Florian Rus](https://open.spotify.com/artist/0UPJKLFhLR0GuiBZBLNAsd) | [Prin ploi](https://open.spotify.com/album/5eMRNfgyxYgi4e4RkaDTVS) | 2:55 | 2026-11-05 | 2026-12-18 |
 | [Prințul din Belair](https://open.spotify.com/track/3UGVjCOvhsaUgxhyUW9nXZ) | [Lino Golden](https://open.spotify.com/artist/1FLxXnFMMpCQYzHTIYtYLH) | [Prințul din Belair](https://open.spotify.com/album/0EQhQplPIxWq0m9hkAQkGI) | 2:55 | 2024-11-07 | 2024-11-22 |
 | [Promit](https://open.spotify.com/track/26Fq1aXqLwms2j59ENy5Hk) | [Francis On My Mind](https://open.spotify.com/artist/6GdAYfQVlByh3CUmlMsswc) | [Promit](https://open.spotify.com/album/4VtqZXZ9G9nUEqss5iyXhF) | 3:02 | 2025-11-27 | 2026-01-30 |
 | [Puerto Rico](https://open.spotify.com/track/4SqWdHtamU1qTOuBeVj1Yi) | [Fly Project](https://open.spotify.com/artist/2Rum2rwDio2My0Md24m3Oa) | [Puerto Rico](https://open.spotify.com/album/0fUCdNSe2YMzCAbe0Faznx) | 3:04 | 2024-06-27 | 2024-11-29 |

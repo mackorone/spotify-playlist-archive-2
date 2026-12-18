@@ -59,6 +59,24 @@
     },
     {
       "album": {
+        "name": "A Piece of Peace",
+        "url": "https://open.spotify.com/album/2Xvw9xiB43T7VxT5jwmtW8"
+      },
+      "artists": [
+        {
+          "name": "\u00c5mliden",
+          "url": "https://open.spotify.com/artist/4c9woXzcZH9eO8EqiLbT9M"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131694,
+      "name": "A Piece of Peace",
+      "url": "https://open.spotify.com/track/51b5GW54MbOrCeNCcewbqZ"
+    },
+    {
+      "album": {
         "name": "A Place to Rest",
         "url": "https://open.spotify.com/album/23s4UZqvN9xKFtGuNOjas4"
       },

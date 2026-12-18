@@ -2,9 +2,9 @@
 
 ### [OPM Rising](https://open.spotify.com/playlist/37i9dQZF1DWSVQreDCvFMf)
 
-> Mga bago at lumilitaw sa mundo ng OPM\. Cover: It All Started In May
+> Mga bago at lumilitaw sa mundo ng OPM\. Cover: nicole
 
-1,183 songs - 3 day 1 hr 15 min
+1,184 songs - 3 day 1 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -155,7 +155,7 @@
 | [Bittersweet](https://open.spotify.com/track/2shSyMcN6RhgJsPxhrWE0i) | [Rees Gonzales](https://open.spotify.com/artist/7CRciD57UzAgDaHo8CfJWd), [Lois](https://open.spotify.com/artist/4MyPYzhADI4RiGagihAxYV) | [Bittersweet](https://open.spotify.com/album/5Ybza4wV7jnIfWw3zNHjnI) | 2:57 | 2024-08-21 | 2024-11-21 |
 | [Bituin](https://open.spotify.com/track/0zUJUshv7x5b9M0Lcj4G1j) | [Golf & Sunsets](https://open.spotify.com/artist/7tgD6OGJfMtOHYJIFPNhOu) | [Bituin](https://open.spotify.com/album/4U5yIwdNmzNrDnJzn34XJn) | 4:18 | 2026-08-17 | 2026-10-09 |
 | [Bituin](https://open.spotify.com/track/5hvqC3Xiz3Ll2yZtaBPnvi) | [Letters From June](https://open.spotify.com/artist/0S19WmQWKCpBiKIbDJOmeC) | [Bituin](https://open.spotify.com/album/5L9nPMD38a9DkRzyfIFOtT) | 4:47 | 2024-09-25 | 2025-03-01 |
-| [BITUIN..](https://open.spotify.com/track/40viWmsjlfTJUOiGxfbxNY) | [Cyra Gwynth](https://open.spotify.com/artist/73xasVLAvFrnbuhBdAucpp), [Jan Roberts](https://open.spotify.com/artist/0wuB9WlzVMNvwRJHope3ge) | [BITUIN..](https://open.spotify.com/album/3DprtIDtHS9s24lv8pNn0s) | 3:24 | 2026-10-23 |  |
+| [BITUIN..](https://open.spotify.com/track/40viWmsjlfTJUOiGxfbxNY) | [Cyra Gwynth](https://open.spotify.com/artist/73xasVLAvFrnbuhBdAucpp), [Jan Roberts](https://open.spotify.com/artist/0wuB9WlzVMNvwRJHope3ge) | [BITUIN..](https://open.spotify.com/album/3DprtIDtHS9s24lv8pNn0s) | 3:24 | 2026-10-23 | 2026-12-18 |
 | [BLACK N’ WHITE](https://open.spotify.com/track/463Qg3HAd8KjE1YrSHgm6X) | [Dilaw](https://open.spotify.com/artist/6Dp4LInLyMVA2qhRqQ6AGL) | [BLACK N’ WHITE](https://open.spotify.com/album/5RgURAiikPG10alZtMwltX) | 3:16 | 2025-08-08 | 2025-11-22 |
 | [Blessed](https://open.spotify.com/track/73BjkWv5pGvULE188QeC9S) | [James Reid](https://open.spotify.com/artist/24fEOzlKhgSNLIcy9NdmwH) | [Blessed](https://open.spotify.com/album/0BYZxPI8oBqUkKBIA1sfF8) | 3:55 | 2025-09-05 | 2025-11-22 |
 | [Blind](https://open.spotify.com/track/2H9pKfmWlpuoSpmcWCgThA) | [Gabo Gatdula](https://open.spotify.com/artist/6l2pwIWEFje2Z0mSi1JMU8) | [Blind](https://open.spotify.com/album/4sj9uYjwwAQUC3ZSrSYss1) | 5:20 | 2025-06-20 | 2025-10-25 |
@@ -791,6 +791,7 @@
 | [Palusapan \(palusot na usapan\)](https://open.spotify.com/track/3vVUhwSOFZnjLYmaE6EjRZ) | [Yudino](https://open.spotify.com/artist/48Nnq14bV6DdMvkYPuw7Z5) | [LOVER BOY: CHAPTER 1: Like me or not?](https://open.spotify.com/album/65X5zPwqXvioOOw9XINMyz) | 2:58 | 2026-06-19 | 2026-08-27 |
 | [Pamamaalam](https://open.spotify.com/track/6OSekJDcxZkthDnEycnRLr) | [Janine Berdin](https://open.spotify.com/artist/4qPhnQfRgdgcZEdXgENOnr) | [Pamamaalam](https://open.spotify.com/album/1EwEagKWXDpCHa7W1imleB) | 3:46 | 2024-11-20 | 2025-02-15 |
 | [Pambihira](https://open.spotify.com/track/1Q8Y8NRb5Ug9OPSxJRmW01) | [Kiyo](https://open.spotify.com/artist/6gcteR920pLEynlHzjSRYd), [Zild](https://open.spotify.com/artist/7BxbcnOfx5r4d53UQl2I1s) | [Pambihira](https://open.spotify.com/album/0GKilAe9xZorJi7OthEzWu) | 4:08 | 2025-05-02 | 2025-07-13 |
+| [Panaginip](https://open.spotify.com/track/4wdl4NSDH6Ps171mUWs0R2) | [Eliza Maturan](https://open.spotify.com/artist/3C1ER0cuXc8dLtaI8RvLI6), [Sugarcane](https://open.spotify.com/artist/61OfH8eB8aJIc9T98cecNT) | [Panaginip](https://open.spotify.com/album/00ZozRrRa924pjTLxJbEH5) | 3:52 | 2026-12-18 |  |
 | [Panaginip](https://open.spotify.com/track/6XHUlDl2PJMEecKyN6aAkO) | [nicole](https://open.spotify.com/artist/64c6qxJIkcvJP3glpCkWHp) | [Panaginip](https://open.spotify.com/album/7zA0i3A5ALkRYkLgb9cShq) | 5:17 | 2025-05-28 | 2025-10-25 |
 | [Panaginip](https://open.spotify.com/track/6wcjLOGIdmw8BUaRho4c9L) | [nicole](https://open.spotify.com/artist/64c6qxJIkcvJP3glpCkWHp) | [Panaginip](https://open.spotify.com/album/0LQNdoYar00bkYYmKZxwQI) | 5:17 | 2025-12-03 | 2026-02-28 |
 | [Panaginip Ko](https://open.spotify.com/track/1xZwIbyfN6WXouzprW4CqR) | [Mark Carpio](https://open.spotify.com/artist/2JEIN1g27pZdm3hKB9EwE5) | [Panaginip Ko](https://open.spotify.com/album/1yULhjvIedMHjzbgGpSGQD) | 3:42 | 2024-07-02 | 2024-08-03 |

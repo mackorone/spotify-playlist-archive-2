@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "De st\u00e6rkeste nye sange fra de seneste par m\u00e5neder. S\u00e5 er du opdateret! CARLLO YABOY p\u00e5 forsiden",
+  "description": "De st\u00e6rkeste nye sange fra de seneste par m\u00e5neder. S\u00e5 er du opdateret! CAFFEY p\u00e5 forsiden!",
   "name": "De nye",
   "tracks": [
     {
@@ -5089,6 +5089,28 @@
     },
     {
       "album": {
+        "name": "den l\u00f8rdag nat (feat. S\u00f8ren Torpegaard Lund)",
+        "url": "https://open.spotify.com/album/793h9Tu3JbrFH8708ouua4"
+      },
+      "artists": [
+        {
+          "name": "andreas odbjerg",
+          "url": "https://open.spotify.com/artist/6aHaYKL09sA8L260zXNlVR"
+        },
+        {
+          "name": "S\u00f8ren Torpegaard Lund",
+          "url": "https://open.spotify.com/artist/3rsoXGq0iJcc5zK4RRKg1Z"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222284,
+      "name": "den l\u00f8rdag nat (feat. S\u00f8ren Torpegaard Lund)",
+      "url": "https://open.spotify.com/track/2wz0YbGP2jo92WfA74G1Ik"
+    },
+    {
+      "album": {
         "name": "Den Sidste Dr\u00e5be",
         "url": "https://open.spotify.com/album/6epxWewaSsnJyz7MiDwyUP"
       },
@@ -6694,6 +6716,24 @@
       "duration_ms": 178490,
       "name": "Ekko",
       "url": "https://open.spotify.com/track/7wUhEjy8rarp2c8G7lXs0W"
+    },
+    {
+      "album": {
+        "name": "Elsk med dig selv",
+        "url": "https://open.spotify.com/album/6hP9RoYiKowPqsYgSWdenp"
+      },
+      "artists": [
+        {
+          "name": "dreng&piger",
+          "url": "https://open.spotify.com/artist/07JRf49TUGMnobtGeXPY73"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141651,
+      "name": "Elsk med dig selv",
+      "url": "https://open.spotify.com/track/0CeLDNKPLOnqNc8momicoO"
     },
     {
       "album": {
@@ -8576,6 +8616,24 @@
     {
       "album": {
         "name": "Fort\u00e6l Mig",
+        "url": "https://open.spotify.com/album/6h6a1VM2lr5lt2xcVyclTz"
+      },
+      "artists": [
+        {
+          "name": "CAFFEY",
+          "url": "https://open.spotify.com/artist/3w2R0r0FH4yGUEAeDt2muJ"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145238,
+      "name": "Fort\u00e6l Mig",
+      "url": "https://open.spotify.com/track/1DlR4CwYBt45Q075FEeJpi"
+    },
+    {
+      "album": {
+        "name": "Fort\u00e6l Mig",
         "url": "https://open.spotify.com/album/65mnNavCdJh9IJCBZW2waJ"
       },
       "artists": [
@@ -10116,7 +10174,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 214335,
       "name": "He Likes Boys",
       "url": "https://open.spotify.com/track/5FvbcPcVuIp7kmQV7qTpTo"
@@ -13960,7 +14018,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 204240,
       "name": "Kun For Mig (fra DRs \"De N\u00e6ste\")",
       "url": "https://open.spotify.com/track/0P1eHek3pGiNzwCIBzy3MZ"
@@ -15754,6 +15812,24 @@
       "duration_ms": 136627,
       "name": "Mantra",
       "url": "https://open.spotify.com/track/2CspwnypzT7rcWI9RfsoSb"
+    },
+    {
+      "album": {
+        "name": "Mario Kart",
+        "url": "https://open.spotify.com/album/2tcdeAUdgBwhlsOjF2dWVi"
+      },
+      "artists": [
+        {
+          "name": "Daniel Schulz",
+          "url": "https://open.spotify.com/artist/3pVuaUisHmRfVy53qWwmql"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132882,
+      "name": "Mario Kart",
+      "url": "https://open.spotify.com/track/5HBA0hnSeFo43R8UzMI4vk"
     },
     {
       "album": {
@@ -18342,7 +18418,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 201331,
       "name": "Party",
       "url": "https://open.spotify.com/track/0zbf6dj8GkCdYRRRph7ELk"
@@ -20716,7 +20792,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 261936,
       "name": "SHOWBIZ$Z - LIVE ORANGE26",
       "url": "https://open.spotify.com/track/0Rhclqc9NLn2ac6tOE87aP"

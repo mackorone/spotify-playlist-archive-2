@@ -1,12 +1,12 @@
 {
   "description": "Punjabi aa gaye oye!",
-  "num_followers": 242233,
+  "num_followers": 242296,
   "original_name": "This Is Diljit Dosanjh",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMnAoiqgYKYBaa+aODqmlv8ETyNd",
+  "snapshot_id": "AAAAAOqyhIUeT6KJY1vZRl3L/StAeMVk",
   "tracks": [
     {
       "added_at": "2026-11-13 09:04:06",
@@ -115,6 +115,46 @@
     {
       "added_at": "2026-11-13 09:04:06",
       "album": {
+        "name": "Jab Harry Met Sejal (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/4I39l0YJ7tmSBXZGZamN5E"
+      },
+      "artists": [
+        {
+          "name": "Pritam",
+          "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+        },
+        {
+          "name": "Diljit Dosanjh",
+          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
+        },
+        {
+          "name": "Neeti Mohan",
+          "url": "https://open.spotify.com/artist/3ZxZ03fj3tXBZHZWzvaLSM"
+        }
+      ],
+      "duration_ms": 256363,
+      "name": "Raula",
+      "url": "https://open.spotify.com/track/5fuXyn3OBdYnGmgncTLUiE"
+    },
+    {
+      "added_at": "2026-11-13 09:04:06",
+      "album": {
+        "name": "MoonChild Era",
+        "url": "https://open.spotify.com/album/0zV96rKdfWliVHNBpAsd2b"
+      },
+      "artists": [
+        {
+          "name": "Diljit Dosanjh",
+          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
+        }
+      ],
+      "duration_ms": 190000,
+      "name": "Lover",
+      "url": "https://open.spotify.com/track/0XwRlvv3KlOu4HWlOH34XG"
+    },
+    {
+      "added_at": "2026-11-13 09:04:06",
+      "album": {
         "name": "Jagga Jatt (From \"Only Love Gets Reply\")",
         "url": "https://open.spotify.com/album/4v5lDXsOuEQpT9pxY3J13m"
       },
@@ -139,46 +179,6 @@
       "duration_ms": 225099,
       "name": "Jagga Jatt (From \"Only Love Gets Reply\")",
       "url": "https://open.spotify.com/track/6zh80VZXzcYm72Wgh6HjWO"
-    },
-    {
-      "added_at": "2026-11-13 09:04:06",
-      "album": {
-        "name": "MoonChild Era",
-        "url": "https://open.spotify.com/album/0zV96rKdfWliVHNBpAsd2b"
-      },
-      "artists": [
-        {
-          "name": "Diljit Dosanjh",
-          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "Lover",
-      "url": "https://open.spotify.com/track/0XwRlvv3KlOu4HWlOH34XG"
-    },
-    {
-      "added_at": "2026-11-13 09:04:06",
-      "album": {
-        "name": "Jab Harry Met Sejal (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/4I39l0YJ7tmSBXZGZamN5E"
-      },
-      "artists": [
-        {
-          "name": "Pritam",
-          "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
-        },
-        {
-          "name": "Diljit Dosanjh",
-          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
-        },
-        {
-          "name": "Neeti Mohan",
-          "url": "https://open.spotify.com/artist/3ZxZ03fj3tXBZHZWzvaLSM"
-        }
-      ],
-      "duration_ms": 256363,
-      "name": "Raula",
-      "url": "https://open.spotify.com/track/5fuXyn3OBdYnGmgncTLUiE"
     },
     {
       "added_at": "2026-11-13 09:04:06",
@@ -391,26 +391,6 @@
     {
       "added_at": "2026-11-13 09:04:06",
       "album": {
-        "name": "Back to Basics",
-        "url": "https://open.spotify.com/album/2DJqmHoYQ5uS5Vhg8GVC1d"
-      },
-      "artists": [
-        {
-          "name": "Diljit Dosanjh",
-          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
-        },
-        {
-          "name": "Tru-Skool",
-          "url": "https://open.spotify.com/artist/0u7HSxKLO9fsEeD20dW4H2"
-        }
-      ],
-      "duration_ms": 244960,
-      "name": "Radio",
-      "url": "https://open.spotify.com/track/1mYjwd7fhieNlsrjiFyOr0"
-    },
-    {
-      "added_at": "2026-11-13 09:04:06",
-      "album": {
         "name": "Raat Di Gedi",
         "url": "https://open.spotify.com/album/0o0DkE6Z8UbdRF67DafGAJ"
       },
@@ -523,6 +503,26 @@
       "duration_ms": 217640,
       "name": "Kharku",
       "url": "https://open.spotify.com/track/1xzxjqnT7mZb2Sh4HaG5tc"
+    },
+    {
+      "added_at": "2026-11-13 09:04:06",
+      "album": {
+        "name": "Back to Basics",
+        "url": "https://open.spotify.com/album/2DJqmHoYQ5uS5Vhg8GVC1d"
+      },
+      "artists": [
+        {
+          "name": "Diljit Dosanjh",
+          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
+        },
+        {
+          "name": "Tru-Skool",
+          "url": "https://open.spotify.com/artist/0u7HSxKLO9fsEeD20dW4H2"
+        }
+      ],
+      "duration_ms": 244960,
+      "name": "Radio",
+      "url": "https://open.spotify.com/track/1mYjwd7fhieNlsrjiFyOr0"
     },
     {
       "added_at": "2026-11-13 09:04:06",
@@ -923,6 +923,30 @@
     {
       "added_at": "2026-11-13 09:04:06",
       "album": {
+        "name": "AURA",
+        "url": "https://open.spotify.com/album/1qP2ICZGtjDGBayZ7JuQcT"
+      },
+      "artists": [
+        {
+          "name": "Diljit Dosanjh",
+          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
+        },
+        {
+          "name": "MixSingh",
+          "url": "https://open.spotify.com/artist/05dG9pMLRWenxzvSmefE6U"
+        },
+        {
+          "name": "Raj Ranjodh",
+          "url": "https://open.spotify.com/artist/183DgO92lAqgpVVNKI7ZKF"
+        }
+      ],
+      "duration_ms": 158000,
+      "name": "Kufar",
+      "url": "https://open.spotify.com/track/7oODxqLHmajTXnGK0hWfj1"
+    },
+    {
+      "added_at": "2026-11-13 09:04:06",
+      "album": {
         "name": "Roar",
         "url": "https://open.spotify.com/album/1pcsPt7079EJi5u9OzHYqa"
       },
@@ -951,30 +975,6 @@
       "duration_ms": 158513,
       "name": "Cali",
       "url": "https://open.spotify.com/track/2OXUK0Lwgv5Y9M5m8bI9Af"
-    },
-    {
-      "added_at": "2026-11-13 09:04:06",
-      "album": {
-        "name": "AURA",
-        "url": "https://open.spotify.com/album/1qP2ICZGtjDGBayZ7JuQcT"
-      },
-      "artists": [
-        {
-          "name": "Diljit Dosanjh",
-          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
-        },
-        {
-          "name": "MixSingh",
-          "url": "https://open.spotify.com/artist/05dG9pMLRWenxzvSmefE6U"
-        },
-        {
-          "name": "Raj Ranjodh",
-          "url": "https://open.spotify.com/artist/183DgO92lAqgpVVNKI7ZKF"
-        }
-      ],
-      "duration_ms": 158000,
-      "name": "Kufar",
-      "url": "https://open.spotify.com/track/7oODxqLHmajTXnGK0hWfj1"
     },
     {
       "added_at": "2026-11-13 09:04:06",

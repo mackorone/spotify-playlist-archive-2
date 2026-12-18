@@ -203,6 +203,24 @@
     },
     {
       "album": {
+        "name": "derby",
+        "url": "https://open.spotify.com/album/10lREv7T5n56zLh1keujNP"
+      },
+      "artists": [
+        {
+          "name": "le gronk",
+          "url": "https://open.spotify.com/artist/1HHbmSXj8pZ2oTGOXa3I0y"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157087,
+      "name": "derby",
+      "url": "https://open.spotify.com/track/6lo9RZlnRcTkCRulpVcxdu"
+    },
+    {
+      "album": {
         "name": "dream garden",
         "url": "https://open.spotify.com/album/5Idv7CsthuLu48CSGnB63M"
       },
@@ -898,7 +916,7 @@
       ],
       "date_added": "2026-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 128000,
       "name": "Wassup",
       "url": "https://open.spotify.com/track/0zmgqoq5xsNkrYIgBCGR6F"

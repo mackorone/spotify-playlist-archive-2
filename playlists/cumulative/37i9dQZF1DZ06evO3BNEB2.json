@@ -255,6 +255,28 @@
     },
     {
       "album": {
+        "name": "everything is a lot (still). [Deluxe]",
+        "url": "https://open.spotify.com/album/0WSPc6pXJ6rgYMCySKHBqW"
+      },
+      "artists": [
+        {
+          "name": "Wale",
+          "url": "https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE"
+        },
+        {
+          "name": "Freddie Gibbs",
+          "url": "https://open.spotify.com/artist/0Y4inQK6OespitzD6ijMwb"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190638,
+      "name": "Blanco Pt. 2 (feat. Freddie Gibbs)",
+      "url": "https://open.spotify.com/track/5tM3LBRpnbJ7re9yocgh0t"
+    },
+    {
+      "album": {
         "name": "EZIOKWU",
         "url": "https://open.spotify.com/album/6e1McsPwHgiySHVlpZRhFx"
       },
@@ -707,6 +729,28 @@
     },
     {
       "album": {
+        "name": "Eazy Call",
+        "url": "https://open.spotify.com/album/39hTPLiFQUdyVCgmz8kYgG"
+      },
+      "artists": [
+        {
+          "name": "Eric Bellinger",
+          "url": "https://open.spotify.com/artist/7ibAWtDtmEfaVhc1FJ3Vl9"
+        },
+        {
+          "name": "Wale",
+          "url": "https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188630,
+      "name": "Goat 2.0 (feat. Wale)",
+      "url": "https://open.spotify.com/track/11IyNk8uSeu54YQnSbtY6N"
+    },
+    {
+      "album": {
         "name": "How It Feels",
         "url": "https://open.spotify.com/album/6O5y0QRemVryP7gGNZutzH"
       },
@@ -1060,7 +1104,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 176506,
       "name": "On My Mind",
       "url": "https://open.spotify.com/track/3Nb1HMWhunuQBKfQbtY5oA"
@@ -1204,7 +1248,7 @@
       ],
       "date_added": "2026-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 209104,
       "name": "Poledancer (feat. Megan Thee Stallion)",
       "url": "https://open.spotify.com/track/4ln1WvasZSvmKQFOQJBNZr"

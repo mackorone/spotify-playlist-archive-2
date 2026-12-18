@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,813 songs - 4 day 10 hr 6 min
+1,816 songs - 4 day 10 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -258,6 +258,7 @@
 | [Can't Stand NYC](https://open.spotify.com/track/7gVdfmpT4QqiChqDg7cjIl) | [Gavi](https://open.spotify.com/artist/2d0jjFNfxymeaYSoqitB85) | [Can't Stand NYC](https://open.spotify.com/album/4HT4XYDRp8TbL6GvvcLPCv) | 3:19 | 2026-09-25 | 2026-10-23 |
 | [Candida Neve \- feat\. Maria Legato](https://open.spotify.com/track/4OVmWmGPrg3c6JryuwnpOf) | [Angelo Ceriani](https://open.spotify.com/artist/528oQIO898zLSZD9ZjDw5H) | [Canzoni Contromano](https://open.spotify.com/album/3nit3Sz2i15P8Kf4BZUDII) | 4:25 | 2025-10-02 | 2025-11-29 |
 | [Candor](https://open.spotify.com/track/2BZQf1SaFOQvgcEru7euV2) | [The Marica Frequency](https://open.spotify.com/artist/0s9He55onisVMQR4FVMWm0) | [Haze](https://open.spotify.com/album/0UWOt7EEXl2rOz7YPynmmn) | 3:37 | 2025-12-16 | 2026-04-22 |
+| [CANVAS \- Piano & Strings Version](https://open.spotify.com/track/6hOR83PJN3mFTVVoxwZ314) | [Derek Brumby](https://open.spotify.com/artist/6h2OCVuZZaDlftHgLbFYP6) | [CANVAS \(Piano & Strings Version\)](https://open.spotify.com/album/0O6C7wUN5oyRPaHUaResvK) | 3:50 | 2026-12-17 |  |
 | [Canzone di A](https://open.spotify.com/track/28it4WzTeD37iacjUxiKJG) | [Claudio Bassi](https://open.spotify.com/artist/5ybJ724whrlsUYrHiJAJf7) | [Canzone di A](https://open.spotify.com/album/3a2pFbCjSspfvZmP7BPBLS) | 4:59 | 2025-12-10 | 2026-01-05 |
 | [Capim](https://open.spotify.com/track/6Nwx6TfDnrUrb8LLIoeGJO) | [Salvatore Nanè](https://open.spotify.com/artist/2OyUGRvXMkmSHMSjacXjNZ), [Andrea Maia](https://open.spotify.com/artist/0GKHbfqyqJ3ViQi45PopsQ), [Luca Segala](https://open.spotify.com/artist/6J49zCELs85KDUCsgXa3X7) | [Capim](https://open.spotify.com/album/253pommivuFv095QrEJCly) | 2:32 | 2023-04-27 | 2025-11-29 |
 | [Carolina](https://open.spotify.com/track/3tmKJm7GurhO7gYpQHj2vJ) | [zrina](https://open.spotify.com/artist/1lNyFRu90mDAuRQlH88Ex3), [jfm](https://open.spotify.com/artist/5d1jlBU5YU3hNFJwmVTKR0) | [Carolina](https://open.spotify.com/album/16MLS4M1deA7XetqvCfZ3q) | 4:36 | 2026-02-16 | 2026-03-15 |
@@ -1006,6 +1007,7 @@
 | [Moonlight](https://open.spotify.com/track/54FrWbWsjclNiCTUbWrUsU) | [Craig Cordwell](https://open.spotify.com/artist/1LGKYIglmZVkinGQyFftre) | [Changes](https://open.spotify.com/album/6WOWq0jUHVn5PNicgdQNlr) | 3:27 | 2026-01-22 | 2026-02-20 |
 | [Moonlight](https://open.spotify.com/track/0Mo5Ew2MjIgmjCKl1gzqS8) | [James Sebastian](https://open.spotify.com/artist/6IX76Xz04QnJdDtcDIfoD6) | [Moonlight](https://open.spotify.com/album/4X4zHAPSmIQKbq3jIALsD4) | 5:04 | 2025-12-22 | 2026-01-24 |
 | [Moonlight In Her Eyes](https://open.spotify.com/track/0WacSaEiYuiKtXbtJIHTQO) | [Mary Wiles](https://open.spotify.com/artist/1U4MNNHHmj3YK2weAeiUTl) | [Why Not Take A Chance](https://open.spotify.com/album/5KsoXtKHhjGc8bPgSjjQey) | 3:51 | 2026-04-23 | 2026-06-05 |
+| [More Pedals](https://open.spotify.com/track/0x9L9ZRJkiSBeTewTF6rx2) | [Sammie Riie](https://open.spotify.com/artist/4bBGyG87khe55NeztQC7ug) | [More Pedals](https://open.spotify.com/album/4ucCRtdQhGWBKIPFHRPFwk) | 2:49 | 2026-12-18 |  |
 | [More Than Shame](https://open.spotify.com/track/4h3Vdbac3OdgL1Ez8kiJdV) | [Arbor Rose](https://open.spotify.com/artist/5xArhGFY5mmdgNX4fdDCpY) | [More Than Shame](https://open.spotify.com/album/2YxQumNRkmyZBs0OMtuTGM) | 2:33 | 2026-09-19 | 2026-11-12 |
 | [Mother Superior](https://open.spotify.com/track/2KUgPxQX8Xur7Rm52YtlhQ) | [Crawl Town](https://open.spotify.com/artist/4qjmL9io1J7QYLvDhhTPDd) | [Mother Superior](https://open.spotify.com/album/3gTBEqs8VigsZgnfxAgeQ9) | 3:40 | 2026-06-02 | 2026-07-03 |
 | [Motion Sickness](https://open.spotify.com/track/25Syi9wnfn6ZGAmiOBypPq) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [Stranger in the Alps \(Deluxe Edition\)](https://open.spotify.com/album/5rcJ5xCMYYLCgGilFDKRZl) | 3:49 | 2026-09-19 |  |
@@ -1590,6 +1592,7 @@
 | [To Love And Be Loved](https://open.spotify.com/track/5KJgyTaeYJ29Jj5To4gGLJ) | [Kirsten McCormick](https://open.spotify.com/artist/5aVcXf0H7xVRjipXnldgi8) | [Loving Well and Badly](https://open.spotify.com/album/4kT4HzepPBPjrbVm7vIFDU) | 4:53 | 2026-12-01 |  |
 | [Todo va a salir bien](https://open.spotify.com/track/6VZzhC7afhXcilHde5w6BG) | [LuzAzuL](https://open.spotify.com/artist/0zQiZWTwq8iqanSdpFSi5I) | [Todo va a salir bien](https://open.spotify.com/album/2XUEtNtVxkcSZMwefZfJrz) | 3:15 | 2026-12-10 |  |
 | [Together Forever](https://open.spotify.com/track/52iZ8XgcPT09O8zs4KZz48) | [Distortion Peak](https://open.spotify.com/artist/7f6wI2Pt4JIYxcvjwyfCix) | [Together Forever](https://open.spotify.com/album/6rRWrGfD2j9MsJIIYwlRCR) | 2:45 | 2026-08-08 | 2026-09-17 |
+| [Tokyo City](https://open.spotify.com/track/7hWRBBTkJQRQEKA3sdVArg) | [The OMOMURO's](https://open.spotify.com/artist/7g4BuqT0XyynpFi1g9WyJV) | [Tokyo City](https://open.spotify.com/album/0OniCpsKsW4a41bQeDhnmY) | 3:48 | 2026-12-17 |  |
 | [Told You](https://open.spotify.com/track/6pZsGdDiSmd3LprU64nkJZ) | [Tanner Boyle](https://open.spotify.com/artist/0z56LGlbYts7mFcxurWIbt) | [Told You](https://open.spotify.com/album/3dhWJaOEj6IPGewYz7x46O) | 3:23 | 2026-04-21 | 2026-06-05 |
 | [Tomando lo que me hace bien](https://open.spotify.com/track/5liTgR5jBraxJwnBdY9uy8) | [Orlando Vitale](https://open.spotify.com/artist/2CQ4n8I7rMZiujKRFlQqZa) | [Tomando lo que me hace bien](https://open.spotify.com/album/4242ndADN3vGSm0Yw1EqHf) | 5:05 | 2026-04-24 | 2026-06-05 |
 | [Tomber dans ses bras](https://open.spotify.com/track/04MHtJWo8pVZMnwB6nxHw8) | [Noé](https://open.spotify.com/artist/40K2Tx99wkXZTOOHPbYiXH) | [A la fin on verra](https://open.spotify.com/album/6qndcwYxoPfQGAnWnt8a91) | 2:35 | 2026-09-26 | 2026-10-23 |

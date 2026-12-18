@@ -4,7 +4,7 @@
 
 > Proudly South African Christian and Gospel music\. Cover: "<a href=https://open.spotify.com/artist/5kiRFLzxYedX55EwwIDuj3?si=jG5MXQYQSyW7WpBXiv\_qew>Omega Khunou</a>"
 
-518 songs - 2 day 7 hr 53 min
+519 songs - 2 day 7 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -88,6 +88,7 @@
 | [End of the Story \(Live\)](https://open.spotify.com/track/4AJERyjEvpvi2K8ScL4XHk) | [Khaya Mthethwa](https://open.spotify.com/artist/0YJ3i0Hjw7aUuBoe4rUfPQ) | [End of the Story \(Live\)](https://open.spotify.com/album/3DgjW3Djx64mhcqG03jlL8) | 4:10 | 2022-09-22 | 2023-03-18 |
 | [ENDAWENI EBANZI](https://open.spotify.com/track/4kgRJknq7FogIzngmDlHLo) | [Londiwe Sphe Nxumalo](https://open.spotify.com/artist/0T1PttE74glDfZNF0LA8yi) | [ENDAWENI EBANZI](https://open.spotify.com/album/27mVdJfn1T75zNEFpViyWO) | 7:56 | 2026-11-20 |  |
 | [Esandleni](https://open.spotify.com/track/7LTDINonhUaOiWTyN3AxCI) | [Nontokozo Mkhize](https://open.spotify.com/artist/2xYE0LYxFRGK9CQxLlkE7H) | [Esandleni](https://open.spotify.com/album/4GG6rS5yCifLj4BpOzkmab) | 5:36 | 2024-12-20 |  |
+| [Esethu Spontaneous Worship \- Live / 2026](https://open.spotify.com/track/66oY8iTJUwMVmH6rjjGOPU) | [The Pursued](https://open.spotify.com/artist/6cFKsWnFO5y7GrI8t2nV14), [Esethu Siwe](https://open.spotify.com/artist/6pADaqMmY4SSfMhwcJGKci) | [The Outpouring Part 3 \(Spontaneous Worship Sessions\) \[Live / 2026\]](https://open.spotify.com/album/0h7Pf12zfpFysRYhuWheZl) | 4:16 | 2026-12-18 |  |
 | [Esphambanweni](https://open.spotify.com/track/77DmEnGFpPvTDq6XHV2p3E) | [Kelly Khumalo](https://open.spotify.com/artist/2MhYuOM0iHfOwQ0HeLa0no), [Hlengiwe Mhlaba](https://open.spotify.com/artist/2TO6SX9weMc5ZT6FdJdpJI) | [Esphambanweni](https://open.spotify.com/album/5Giv7dJdtqayyyhAxTtEVC) | 6:23 | 2020-10-06 |  |
 | [Ewe Jesu \(feat\. Mfana Kah Gogo & Minero\)](https://open.spotify.com/track/2iCoygjcMM7kB05DKT5QcM) | [Fezeka Dlamini](https://open.spotify.com/artist/3w6Mt5dBdn8iPH2PgdnbP7), [Mfana Kah Gogo](https://open.spotify.com/artist/0gGBj3AcYMHRa32eeikJg1), [Minero](https://open.spotify.com/artist/22cA9IPMcTMOtvo1YSYCoh) | [Ewe Jesu \(feat\. Mfana Kah Gogo & Minero\)](https://open.spotify.com/album/37P9FzOOF5A6ggWkCi8Jun) | 4:47 | 2023-03-17 | 2023-07-07 |
 | [Ewe Jesu \- Medley 1](https://open.spotify.com/track/3MRnsyexVvjPm6Kxti26wV) | [Njabulo Masinga](https://open.spotify.com/artist/3Igz2e5CEXqo4l77TfX8Z3) | [Ewe Jesu \(Medley 1\)](https://open.spotify.com/album/0BCsmUWz3Trh4alJkQbvRN) | 5:46 | 2023-08-25 |  |

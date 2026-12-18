@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Die besten Neuheiten von Alt-Pop bis Indie-Rock. Cover: Noga Erez",
+  "description": "Die besten Neuheiten von Alt-Pop bis Indie-Rock. Cover: Dressed Like Boys",
   "name": "Indie Brandneu",
   "tracks": [
     {
@@ -1935,6 +1935,24 @@
     },
     {
       "album": {
+        "name": "Mausoleum 1",
+        "url": "https://open.spotify.com/album/37kiNDxEg1zzJRuIUYf8M7"
+      },
+      "artists": [
+        {
+          "name": "John Maus",
+          "url": "https://open.spotify.com/artist/4R073T3AVJKqAsbzLmLW9u"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154500,
+      "name": "Alien",
+      "url": "https://open.spotify.com/track/2W34MDXhxMekUq7aUj0VTm"
+    },
+    {
+      "album": {
         "name": "Vicious Delicious",
         "url": "https://open.spotify.com/album/5OdepuxYMgKoZABd8lCuYi"
       },
@@ -2842,6 +2860,24 @@
       "duration_ms": 161375,
       "name": "Ambrosia",
       "url": "https://open.spotify.com/track/344KZeQWZKibpxndj98m1j"
+    },
+    {
+      "album": {
+        "name": "Ambulance In My Head",
+        "url": "https://open.spotify.com/album/0rAFsoVOxuQ6cE9Apu2Zz5"
+      },
+      "artists": [
+        {
+          "name": "Sorry",
+          "url": "https://open.spotify.com/artist/5eUda4BaWhUQWWJiP1ml5v"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203668,
+      "name": "Ambulance In My Head",
+      "url": "https://open.spotify.com/track/7EOUPY34hTQLEdn6z0tRBb"
     },
     {
       "album": {
@@ -5834,6 +5870,24 @@
     {
       "album": {
         "name": "Berlin",
+        "url": "https://open.spotify.com/album/72i9x7OtwEFNWCdDkIvYnF"
+      },
+      "artists": [
+        {
+          "name": "Dressed Like Boys",
+          "url": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229852,
+      "name": "Berlin",
+      "url": "https://open.spotify.com/track/6s3ap4N3lGR9FHn5CHlVeX"
+    },
+    {
+      "album": {
+        "name": "Berlin",
         "url": "https://open.spotify.com/album/0LcsjflfoYtr5eqAKE1ReW"
       },
       "artists": [
@@ -6384,7 +6438,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 182899,
       "name": "big freak",
       "url": "https://open.spotify.com/track/0bSFRKbr6mzWv35E6SXZMy"
@@ -6672,7 +6726,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 167227,
       "name": "Bittersweet",
       "url": "https://open.spotify.com/track/3pCriLGrMVAJ2JB3iISziX"
@@ -14360,7 +14414,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 177454,
       "name": "Die A Happy Man",
       "url": "https://open.spotify.com/track/1y1ntLYH3RdHFGeINGQQO5"
@@ -16160,7 +16214,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 151578,
       "name": "Du Erinnerst Mich An Mich",
       "url": "https://open.spotify.com/track/7ETDbfhENPrwouM6h08bHr"
@@ -18068,7 +18122,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 255933,
       "name": "Eyelashes",
       "url": "https://open.spotify.com/track/03mp9qYHub1QBPDI6sMxU1"
@@ -19032,7 +19086,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 209679,
       "name": "Feld Aus Steinen",
       "url": "https://open.spotify.com/track/2ETLwlyx7hkZQKHeWLlPZ3"
@@ -24862,7 +24916,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 202713,
       "name": "HI HOPES",
       "url": "https://open.spotify.com/track/6dNmUiCR4AJ1XYQJcgrcrT"
@@ -26008,6 +26062,24 @@
       "duration_ms": 230200,
       "name": "How Big Is The Rainbow",
       "url": "https://open.spotify.com/track/3vBSvifLEgMoLgyWJvAQla"
+    },
+    {
+      "album": {
+        "name": "How Do You Know",
+        "url": "https://open.spotify.com/album/7fxhVj4tvjEE180UppMngu"
+      },
+      "artists": [
+        {
+          "name": "IDER",
+          "url": "https://open.spotify.com/artist/2LOwKJMjuv7VsprtYaFzl0"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233640,
+      "name": "How Do You Know",
+      "url": "https://open.spotify.com/track/0g55aHuZdref5hQlXUOZEX"
     },
     {
       "album": {
@@ -27901,6 +27973,24 @@
     },
     {
       "album": {
+        "name": "I'm a goat",
+        "url": "https://open.spotify.com/album/0qohUJaPKzttIsRa1Soa1i"
+      },
+      "artists": [
+        {
+          "name": "Gwenji",
+          "url": "https://open.spotify.com/artist/6Plwm4XDEK2qBannPfy1LC"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150874,
+      "name": "I'm a goat",
+      "url": "https://open.spotify.com/track/6bItIS3bjtmr5KviERuUEG"
+    },
+    {
+      "album": {
         "name": "I'm Always On Stage",
         "url": "https://open.spotify.com/album/7cp6JGilOv7SbJxOSzc1UB"
       },
@@ -29739,6 +29829,24 @@
     },
     {
       "album": {
+        "name": "Intimacy",
+        "url": "https://open.spotify.com/album/6jRPxQZk05B7vGa58gys0t"
+      },
+      "artists": [
+        {
+          "name": "Tindersticks",
+          "url": "https://open.spotify.com/artist/3dmSPhg0tdao8ePj4pySJ5"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 323464,
+      "name": "Intimacy",
+      "url": "https://open.spotify.com/track/4tspJ8AF5TJg2hQaTqAWcz"
+    },
+    {
+      "album": {
         "name": "Into Gold",
         "url": "https://open.spotify.com/album/7yIJ7abwVOMsviS21jFkeW"
       },
@@ -31164,7 +31272,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 174799,
       "name": "Just a Spark Away",
       "url": "https://open.spotify.com/track/15dKV97tfPah9U97C307uo"
@@ -31716,6 +31824,24 @@
       "duration_ms": 225120,
       "name": "Keeper",
       "url": "https://open.spotify.com/track/0aAhF3VWaaseWphyipsgKk"
+    },
+    {
+      "album": {
+        "name": "Keeping It Light",
+        "url": "https://open.spotify.com/album/1dJSr69DIlgS6trwAvGRQ0"
+      },
+      "artists": [
+        {
+          "name": "Sarah Julia",
+          "url": "https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166293,
+      "name": "Keeping It Light",
+      "url": "https://open.spotify.com/track/2B1Z66rZMgzAZLdo8Rklvb"
     },
     {
       "album": {
@@ -32804,7 +32930,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 345000,
       "name": "Late Wish",
       "url": "https://open.spotify.com/track/6bl35lCr75lAkp7gY92EAL"
@@ -37034,7 +37160,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 222186,
       "name": "Me In Your Head",
       "url": "https://open.spotify.com/track/7vQXPJFTVl9co8Fxqeb4yq"
@@ -40975,6 +41101,24 @@
     },
     {
       "album": {
+        "name": "Not My Kind",
+        "url": "https://open.spotify.com/album/6WktjeYAXYayz5tlrZrDoH"
+      },
+      "artists": [
+        {
+          "name": "Christin Nichols",
+          "url": "https://open.spotify.com/artist/3vQtRdN3v7tuRnKaOjNzU0"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169972,
+      "name": "Not My Kind",
+      "url": "https://open.spotify.com/track/23di1c5FO1es4dhdtgZZjB"
+    },
+    {
+      "album": {
         "name": "Not My Problem",
         "url": "https://open.spotify.com/album/1mI51SzUpxpuyhH3c8NFWD"
       },
@@ -44064,7 +44208,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 233466,
       "name": "People, I hope you know the world is ending.",
       "url": "https://open.spotify.com/track/2T942a9KQxXVMJkHHURmnj"
@@ -44804,6 +44948,24 @@
       "duration_ms": 181506,
       "name": "Plastic Poppies",
       "url": "https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr"
+    },
+    {
+      "album": {
+        "name": "Play Dumb",
+        "url": "https://open.spotify.com/album/2ADXq5lIT6oNgdAnlGPptX"
+      },
+      "artists": [
+        {
+          "name": "Awning",
+          "url": "https://open.spotify.com/artist/0ySs34NhoHIwOa0LZymJDK"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 280786,
+      "name": "Play Dumb",
+      "url": "https://open.spotify.com/track/71IY4yKmzZtsaKQAEnwoFe"
     },
     {
       "album": {
@@ -47156,7 +47318,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 285240,
       "name": "Return To Sender",
       "url": "https://open.spotify.com/track/4Ji0M7YH5wcLLoXNlZML9l"
@@ -47192,7 +47354,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 198000,
       "name": "Revolver",
       "url": "https://open.spotify.com/track/18Pe5m3Tl8WYqN7ePuqX8M"
@@ -50738,6 +50900,24 @@
       "duration_ms": 166248,
       "name": "Site Unseen",
       "url": "https://open.spotify.com/track/13Xx3Q8vjOBouZuyJmwfEA"
+    },
+    {
+      "album": {
+        "name": "Six Weeks",
+        "url": "https://open.spotify.com/album/1KUmTEO76V5rU11kFoQshN"
+      },
+      "artists": [
+        {
+          "name": "The Grogans",
+          "url": "https://open.spotify.com/artist/3LiQA7CeDBEpoWI0TNBJgv"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152107,
+      "name": "Six Weeks",
+      "url": "https://open.spotify.com/track/5cQ0RaUU2aluQ8jBFt2s4t"
     },
     {
       "album": {
@@ -54897,6 +55077,24 @@
     },
     {
       "album": {
+        "name": "sun glitter",
+        "url": "https://open.spotify.com/album/0eOTtyJhPNbVcbfXIUeuZF"
+      },
+      "artists": [
+        {
+          "name": "Some Sprouts",
+          "url": "https://open.spotify.com/artist/41g2y82Z8CADYGlzujOzKp"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171597,
+      "name": "sun glitter",
+      "url": "https://open.spotify.com/track/5z0usctSvPXitRpNAhOYs0"
+    },
+    {
+      "album": {
         "name": "Sun Has Set",
         "url": "https://open.spotify.com/album/2YwRomMDFX0sttDNVqBrXR"
       },
@@ -55832,6 +56030,28 @@
       "duration_ms": 188764,
       "name": "take a minute",
       "url": "https://open.spotify.com/track/1eenXCseEdOy5uid5p8n7G"
+    },
+    {
+      "album": {
+        "name": "Take a Piece of Me (From Tunna Bl\u00e5 Linjen)",
+        "url": "https://open.spotify.com/album/4VoIdJTWrmUfrRurG8GcYp"
+      },
+      "artists": [
+        {
+          "name": "Isak Benjamin",
+          "url": "https://open.spotify.com/artist/7D4TM2uAKuP21SZw2G9V4C"
+        },
+        {
+          "name": "Johanna S\u00f6derberg",
+          "url": "https://open.spotify.com/artist/3vRpnwSal7tMfcveVFDqPT"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172120,
+      "name": "Take a Piece of Me (From Tunna Bl\u00e5 Linjen)",
+      "url": "https://open.spotify.com/track/7d4YgMdpHs5jDTAkR9DLgq"
     },
     {
       "album": {
@@ -62888,7 +63108,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 186662,
       "name": "Vinegar",
       "url": "https://open.spotify.com/track/6Mi8DfWuxbQMLECvPv9EVm"
@@ -65913,6 +66133,24 @@
     },
     {
       "album": {
+        "name": "Winter in Berlin",
+        "url": "https://open.spotify.com/album/1leRaHk1EcS6J7hW2bdYxA"
+      },
+      "artists": [
+        {
+          "name": "Die Heiterkeit",
+          "url": "https://open.spotify.com/artist/3GB8VNVCarLSDdFbbDsQnF"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184773,
+      "name": "Winter in Berlin",
+      "url": "https://open.spotify.com/track/25KgCqbQ1xagEYaXlsfsUt"
+    },
+    {
+      "album": {
         "name": "WIR WAREN HIER",
         "url": "https://open.spotify.com/album/031jJsTYCs8RRoCXwKpBpi"
       },
@@ -66408,6 +66646,24 @@
       "duration_ms": 169127,
       "name": "Working In The Garden",
       "url": "https://open.spotify.com/track/1bHzayckfk3pnjzWeZynbf"
+    },
+    {
+      "album": {
+        "name": "world in colour",
+        "url": "https://open.spotify.com/album/4lFCl7TMMa72OdcRfKRRu8"
+      },
+      "artists": [
+        {
+          "name": "Vancouver Sleep Clinic",
+          "url": "https://open.spotify.com/artist/77BznF1Dr1k5KyEZ6Nn3jB"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181375,
+      "name": "world in colour",
+      "url": "https://open.spotify.com/track/55OcBDAg6BGKvBOmLBQjD3"
     },
     {
       "album": {

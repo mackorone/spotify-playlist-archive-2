@@ -4,7 +4,7 @@
 
 > Découvrez les nouveautés des artistes RADAR France\. Photo : Supremnova
 
-393 songs - 19 hr 40 min
+396 songs - 19 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -70,7 +70,7 @@
 | [Champagne ké fraises](https://open.spotify.com/track/0VueZHw6jT3nA1X7df4fCR) | [Meryl](https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA) | [Champagne ké fraises](https://open.spotify.com/album/1EBbcU9zdWhLnziZVSyU4J) | 4:11 | 2025-06-19 | 2026-09-18 |
 | [Chouchou](https://open.spotify.com/track/38Gikio9yl13gjLKAJ5sJG) | [Yamê](https://open.spotify.com/artist/0wiCfDEHaEcPkKZOi7Nivl), [Phazz](https://open.spotify.com/artist/0kjZvGERXMvPFSs6DB5UFF) | [PARADIS 404](https://open.spotify.com/album/033thhYZsWuhn1Mml2SSTT) | 2:06 | 2026-12-11 |  |
 | [CHRONOMÈTRE](https://open.spotify.com/track/4crtyCnurrjZzyTQqd3FKC) | [Yvnnis](https://open.spotify.com/artist/2Av0IgTSSDYLJNajJrQwyb) | [CHRONOMÈTRE](https://open.spotify.com/album/10vsPoJmGYCYiOCdN6gST6) | 2:15 | 2026-11-05 |  |
-| [Close my eyes](https://open.spotify.com/track/50qzeDYiR81c44KAMRAzUB) | [Lous and The Yakuza](https://open.spotify.com/artist/2HPiMwJktBXqakN0hnON2R), [Suki Waterhouse](https://open.spotify.com/artist/5GGJosGMs08YEmKTZJe1fL) | [Close my eyes](https://open.spotify.com/album/3ykpf81agcbmBUWKrW2PRr) | 3:47 | 2026-10-22 |  |
+| [Close my eyes](https://open.spotify.com/track/50qzeDYiR81c44KAMRAzUB) | [Lous and The Yakuza](https://open.spotify.com/artist/2HPiMwJktBXqakN0hnON2R), [Suki Waterhouse](https://open.spotify.com/artist/5GGJosGMs08YEmKTZJe1fL) | [Close my eyes](https://open.spotify.com/album/3ykpf81agcbmBUWKrW2PRr) | 3:47 | 2026-10-22 | 2026-12-18 |
 | [Cochoni](https://open.spotify.com/track/6HRN90IKTOLTxf7NW2Wi9U) | [Maureen](https://open.spotify.com/artist/2r78U7GOo9XMOVbpFkXtYD) | [Queen](https://open.spotify.com/album/6dzjdYfWaGwfMZZaJXVlYJ) | 1:54 | 2025-11-12 | 2026-09-18 |
 | [come into my arms](https://open.spotify.com/track/7BsF2M59SaoOQI9HOWk8bU) | [November Ultra](https://open.spotify.com/artist/0naOCLau0NmL1kdFlbZAfr) | [bedroom walls : le salon](https://open.spotify.com/album/16yfLwmzCO9eVfLh8veI43) | 2:11 | 2024-03-11 |  |
 | [come into my arms](https://open.spotify.com/track/1WbqQUB9ldGb8x3b72RH3Z) | [November Ultra](https://open.spotify.com/artist/0naOCLau0NmL1kdFlbZAfr) | [come into my arms](https://open.spotify.com/album/3dti8UcnsGhwppSO3k4frr) | 2:12 | 2022-07-07 | 2022-11-25 |
@@ -185,6 +185,7 @@
 | [Kleenex](https://open.spotify.com/track/6sHRH7ZFzoJD7zSemf45Mc) | [Johnny Jane](https://open.spotify.com/artist/5ZtagJrNULymltW3pEbfhr) | [Attitude\(s\)](https://open.spotify.com/album/5dK5JOfILFFyqqPUzBuS58) | 3:03 | 2025-06-19 | 2026-01-15 |
 | [Kodek](https://open.spotify.com/track/1heVHvWk8pSxpyXQgj5y7M) | [15 15](https://open.spotify.com/artist/2SWMwDn0bu2QcXwBWznf5u) | [Kodek](https://open.spotify.com/album/4w48yDok6G3U1fxEI0ebKB) | 3:38 | 2023-09-08 | 2023-11-18 |
 | [L'angle mort](https://open.spotify.com/track/6iI71ISS7X0T5nHHRYyjG9) | [Ehla](https://open.spotify.com/artist/5KXt8UHaa6JBSYltw052Cp) | [L'angle mort](https://open.spotify.com/album/4CK0HSqv3dn1WfO0owPk28) | 2:22 | 2023-04-11 | 2026-09-18 |
+| [L'Estaca \(Le pieu\)](https://open.spotify.com/track/4Jv35dQGp9iJv5MBhn1rOw) | [Coline Rio](https://open.spotify.com/artist/0avwZ2v9jOgVLB1IfimwdA) | [L'Estaca \(Le pieu\)](https://open.spotify.com/album/6VNLkVP6p39HcFrKDdGB0l) | 3:28 | 2026-12-17 |  |
 | [L'Humain](https://open.spotify.com/track/0iE3YcbKElhdFznONeHpcJ) | [TeddyBear](https://open.spotify.com/artist/2wMA0cyQGggqKOjMfUNenu) | [Le Plus Beau](https://open.spotify.com/album/0UePPL79EhjZxsylVP6CJq) | 3:15 | 2026-10-15 | 2026-11-06 |
 | [L'idée de toi](https://open.spotify.com/track/6RfkKFLWWTKslcXvnOm4T9) | [satine](https://open.spotify.com/artist/7Abx1tdwQoBDWr1nD1o62B) | [L'idée de toi](https://open.spotify.com/album/55r8lz3hQkCVjOUd2u30Yf) | 2:02 | 2025-01-16 | 2026-09-18 |
 | [L'incendie](https://open.spotify.com/track/0YofBGEEMMQGidD3sQcqvp) | [Yuzmv](https://open.spotify.com/artist/1cYA2rnKwpVYe9iVH3Djjm) | [Gardien du Labyrinthe](https://open.spotify.com/album/0qCijZ9tv7v38CxL4tO7zQ) | 3:12 | 2024-04-10 | 2025-06-20 |
@@ -198,6 +199,7 @@
 | [La vie en rose](https://open.spotify.com/track/7i2G8c2N7iJ8kDoZYsGXw0) | [Alice et Moi](https://open.spotify.com/artist/1NcCVE1FRpBSlN3LcAfhn3) | [La vie en rose](https://open.spotify.com/album/5PNp46dxzHWeLqo5BoCGU9) | 3:24 | 2025-06-19 |  |
 | [LA VOISINE](https://open.spotify.com/track/14yxgrxJZ2xiGTAy9EYAPU) | [Danyl](https://open.spotify.com/artist/5Hq9W3lm1N9KRCf35RBMab) | [LA VOISINE](https://open.spotify.com/album/4E0DtIpp6WIOXvoeCNjUtC) | 2:46 | 2025-11-12 | 2026-09-18 |
 | [Last Time](https://open.spotify.com/track/2Ibz7YggOBpCHDEamETUFq) | [Ocevne](https://open.spotify.com/artist/0K4D8NX2d2sMQlvWcfLhSL), [Tayc](https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60) | [Last Time](https://open.spotify.com/album/6k0C4P2h1qRr3HORw3ziNg) | 2:57 | 2022-02-03 | 2022-05-17 |
+| [LAVELSOL](https://open.spotify.com/track/7hg34IxA38bkBuWiJrB5gl) | [TIF](https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH) | [2FIK](https://open.spotify.com/album/2U54LURFdRpr9nzoa48oSt) | 1:33 | 2026-12-17 |  |
 | [Le bandit](https://open.spotify.com/track/07sR3VWgf8rO9RLe3ZpLJO) | [TERRIER](https://open.spotify.com/artist/3GdYpfWMn7epxH2sHheonJ) | [Naissance](https://open.spotify.com/album/777TYc92TnLNyqITPySyBG) | 3:54 | 2021-12-02 | 2022-03-02 |
 | [Le Chat](https://open.spotify.com/track/1svFj5Qv4sCtzEYINSphtP) | [Léman](https://open.spotify.com/artist/2EnOL1ADehfBQB03ELa3QQ) | [Adieu Musique](https://open.spotify.com/album/0PqVqzKKlUJhcGLYWuo7rR) | 3:13 | 2026-01-08 |  |
 | [Le départ](https://open.spotify.com/track/1aPmnLaOqUckJH55npV3ZC) | [Blond](https://open.spotify.com/artist/6bAfbEF8yCMBTtXEBFLh2x) | [Te souviens\-tu ?](https://open.spotify.com/album/4LfcPStkgGYBfHrHWugvpd) | 3:07 | 2026-01-08 |  |
@@ -219,6 +221,7 @@
 | [Les étoiles](https://open.spotify.com/track/0qhFivak96RXIyePqIWIWx) | [Léman](https://open.spotify.com/artist/2EnOL1ADehfBQB03ELa3QQ) | [Les étoiles](https://open.spotify.com/album/3p3XIEqXV37o6CCdCEa0W8) | 2:43 | 2025-04-03 | 2026-01-15 |
 | [LILA](https://open.spotify.com/track/5icFlrdlmnMbnvQu5HotQ3) | [Olympe Chabert](https://open.spotify.com/artist/5vAhRi3Q9OFWN9C8pO3oTp) | [Lila](https://open.spotify.com/album/7AN65th2nIoDy1z5N1EDe7) | 3:08 | 2026-09-17 |  |
 | [LOCKED UP \(feat\. Tiakola\)](https://open.spotify.com/track/3ppZbNYEH85vpavJHgsQT9) | [Jolagreen23](https://open.spotify.com/artist/2jZ78PLlC1PuYKQ2bVwRvz), [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh) | [LOCKED UP \(feat\. Tiakola\)](https://open.spotify.com/album/0lrjEC7YUZYPP9ZN4HyrwI) | 2:55 | 2026-09-17 |  |
+| [Lonely](https://open.spotify.com/track/37us1Hjxg0jGS7pkDIMiRP) | [Lous and The Yakuza](https://open.spotify.com/artist/2HPiMwJktBXqakN0hnON2R) | [Lonely](https://open.spotify.com/album/4toamrd1Bhp3w7C8F55Gst) | 3:27 | 2026-12-17 |  |
 | [Los Angeles](https://open.spotify.com/track/6bS1rp9GfTxDLy4oAiyHle) | [Andéol](https://open.spotify.com/artist/3lWweK5IAJrNMXazhS5oV3) | [Los Angeles](https://open.spotify.com/album/5zQKqBsuShCcKgCMe6gHnW) | 2:54 | 2026-09-17 | 2026-09-25 |
 | [LOVE](https://open.spotify.com/track/0sKpD4IYSjigg2bwX9BkGm) | [Kerchak](https://open.spotify.com/artist/1nRbtbdYK51y71nVOxu332) | [LOVE](https://open.spotify.com/album/0JkfhvuPHVyIUAzUa6cxvh) | 2:52 | 2026-09-17 |  |
 | [LÉ TAL](https://open.spotify.com/track/3jL0jnNJLEC2zUHBtILCXS) | [Ino Casablanca](https://open.spotify.com/artist/5blvB6N3OACeH0gJL9BRqf) | [EXTASIAAAAA](https://open.spotify.com/album/3UgEqtgcM9rzK7wMmnwmTq) | 2:51 | 2026-10-22 |  |
@@ -235,13 +238,13 @@
 | [Maman travaille trop](https://open.spotify.com/track/0Zb5KVGsjfRkO7l9NrhEbb) | [P.R2B](https://open.spotify.com/artist/6R6tuqCxJRopO4bE8nfLGk) | [Maman travaille trop](https://open.spotify.com/album/6nDXRhzA8UopxeGIeaQePJ) | 2:52 | 2026-10-15 |  |
 | [man down](https://open.spotify.com/track/5wXIjuSQ0wxBnATunXtslu) | [63OG](https://open.spotify.com/artist/1wRx48q25O8HPDTyNOUQ2k) | [man down](https://open.spotify.com/album/5hboPejEJjKJ1Pr0mSrgrB) | 2:08 | 2026-01-08 | 2026-09-18 |
 | [Manteau chagrin](https://open.spotify.com/track/5QLlufXqdXZEcvrAmtqFvR) | [Coline Rio](https://open.spotify.com/artist/0avwZ2v9jOgVLB1IfimwdA) | [Manteau chagrin](https://open.spotify.com/album/70Gb0hozJ6iIx6gOZxxchY) | 4:13 | 2025-06-19 | 2026-09-18 |
-| [Manteau chagrin](https://open.spotify.com/track/68mZo8JZRnbvSLopeLHElu) | [Coline Rio](https://open.spotify.com/artist/0avwZ2v9jOgVLB1IfimwdA) | [MAISON](https://open.spotify.com/album/5j63ceC6p3VDR86pjCLdbL) | 4:13 | 2026-09-17 |  |
+| [Manteau chagrin](https://open.spotify.com/track/68mZo8JZRnbvSLopeLHElu) | [Coline Rio](https://open.spotify.com/artist/0avwZ2v9jOgVLB1IfimwdA) | [MAISON](https://open.spotify.com/album/5j63ceC6p3VDR86pjCLdbL) | 4:13 | 2026-09-17 | 2026-12-18 |
 | [Matcha Queen](https://open.spotify.com/track/6WRhbMJiQJo4SZv6ub8ptn) | [Yoa](https://open.spotify.com/artist/7d1ctWXfrUvAe804Zld3Gy) | [Matcha Queen](https://open.spotify.com/album/5bZX5IFxfYNKdJUMPtIMS5) | 3:10 | 2024-04-10 | 2025-06-20 |
 | [Mazel](https://open.spotify.com/track/1JQv5PYJLat5Ra2So7vTkI) | [Danyl](https://open.spotify.com/artist/5Hq9W3lm1N9KRCf35RBMab) | [KHEDMA 2](https://open.spotify.com/album/1S3jVlJByB4CzqwoVpaUAI) | 2:29 | 2024-04-10 | 2025-06-20 |
 | [Mentalité](https://open.spotify.com/track/0aWrQZEWiePgmbR0fs6PTP) | [Beendo Z](https://open.spotify.com/artist/7a35Zdc78bDXJv2vYf5hSO), [AMK](https://open.spotify.com/artist/1AFQg3CpeciNbd120XZDmi) | [Après L'Éclipse](https://open.spotify.com/album/1MNXPDvHtcoIaTZ1GFbG58) | 2:59 | 2026-10-08 |  |
 | [Metaverse](https://open.spotify.com/track/5WfMk2vk5hMD1bzByNJCC6) | [P.R2B](https://open.spotify.com/artist/6R6tuqCxJRopO4bE8nfLGk) | [Metaverse](https://open.spotify.com/album/0feXuheWM3Kk6koWrQhqwt) | 3:16 | 2022-06-10 | 2025-11-13 |
 | [Mets ta veste y va pleuvoir](https://open.spotify.com/track/1otp7EwLpgTmEmTlMwouKB) | [Nikola](https://open.spotify.com/artist/0JEBnGhyAmu2hlEgZE2Ydj) | [MNE](https://open.spotify.com/album/7ehcqR3D3rLDDKiv2LSqu5) | 2:52 | 2024-01-24 | 2025-06-20 |
-| [MINUIT D'APRÈS](https://open.spotify.com/track/0mCSbQPrsIBhArYPptUqrk) | [TIF](https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH) | [SAVASHUIA](https://open.spotify.com/album/51ZAiFItcL1kbcz5qszUqR) | 3:03 | 2026-09-17 |  |
+| [MINUIT D'APRÈS](https://open.spotify.com/track/0mCSbQPrsIBhArYPptUqrk) | [TIF](https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH) | [SAVASHUIA](https://open.spotify.com/album/51ZAiFItcL1kbcz5qszUqR) | 3:03 | 2026-09-17 | 2026-12-18 |
 | [MOLLY DOLLY](https://open.spotify.com/track/1EyW8EbDOr0YXJOaV3hpkK) | [Jeune Lion](https://open.spotify.com/artist/4tTvRdLVGAsJyk9lEEx3Xb) | [S/O DIEU](https://open.spotify.com/album/5h1HPR6Bu9tEOQEQD3mDRi) | 3:22 | 2024-04-10 | 2025-06-20 |
 | [Mon idole](https://open.spotify.com/track/7hw9fHpl79i897B0wOmor8) | [Janie](https://open.spotify.com/artist/2WSFLb1izcqFnU9KakhCnU) | [Toujours des fleurs](https://open.spotify.com/album/2bl3fqhASHS45oLpOD6Jiy) | 4:41 | 2021-12-02 | 2026-09-18 |
 | [Mon monde](https://open.spotify.com/track/5CrXlhVamNz4Xa3KcAfZ3G) | [Yamê](https://open.spotify.com/artist/0wiCfDEHaEcPkKZOi7Nivl), [Phazz](https://open.spotify.com/artist/0kjZvGERXMvPFSs6DB5UFF) | [Mon monde](https://open.spotify.com/album/1ufpZnehdaOPmtx4OLktAu) | 3:02 | 2026-11-19 | 2026-12-11 |

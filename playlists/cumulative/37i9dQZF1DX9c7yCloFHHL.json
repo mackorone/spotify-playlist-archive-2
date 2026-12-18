@@ -6843,6 +6843,28 @@
     },
     {
       "album": {
+        "name": "canicule mai",
+        "url": "https://open.spotify.com/album/50IMsUjJoLgNuz8AlYX7Eq"
+      },
+      "artists": [
+        {
+          "name": "Passa Tempo",
+          "url": "https://open.spotify.com/artist/6Qpnrt9GMCBN54ec9eTsAu"
+        },
+        {
+          "name": "Geego Boy",
+          "url": "https://open.spotify.com/artist/4lYlJVXSRFSmHOrRct5HsK"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198947,
+      "name": "canicule mai",
+      "url": "https://open.spotify.com/track/3fXzunFlVGogNqCpCQnGkK"
+    },
+    {
+      "album": {
         "name": "Canneto",
         "url": "https://open.spotify.com/album/5yPvFSDxdzszBMr3lF3t5N"
       },
@@ -9088,7 +9110,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 171052,
       "name": "Convalescence",
       "url": "https://open.spotify.com/track/5wTJluQ1qKtR4uHGG2HPiI"
@@ -9322,7 +9344,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 197250,
       "name": "Crossing - Green-House Remix",
       "url": "https://open.spotify.com/track/6quqBM4bW1xSphBGupZV26"
@@ -10880,7 +10902,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 231900,
       "name": "divagues",
       "url": "https://open.spotify.com/track/3Z1XmqCAwHEU9FsDDee38p"
@@ -12642,7 +12664,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 297978,
       "name": "enter the void",
       "url": "https://open.spotify.com/track/3o3HR4UNWU6VzABKzfu0HL"
@@ -13392,7 +13414,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 309475,
       "name": "Everything Falls Into Place",
       "url": "https://open.spotify.com/track/3OjADJ3Qh6yj2jtzH9lG30"
@@ -16880,7 +16902,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 210253,
       "name": "Grey Dawn",
       "url": "https://open.spotify.com/track/4cN4nzaZIgOoDSGw1tPT8n"
@@ -17840,6 +17862,32 @@
       "duration_ms": 253357,
       "name": "Holy Me",
       "url": "https://open.spotify.com/track/59g21npYPh7l1LQKYeiJkm"
+    },
+    {
+      "album": {
+        "name": "Home",
+        "url": "https://open.spotify.com/album/2BJr6NZUp2lSDvohvLV7mI"
+      },
+      "artists": [
+        {
+          "name": "Jason Dungan",
+          "url": "https://open.spotify.com/artist/3m0siFRqCZq1PeZ3iRmXnT"
+        },
+        {
+          "name": "Johan Car\u00f8e",
+          "url": "https://open.spotify.com/artist/3l6IHjr0ouXmcLF1eY1Kxw"
+        },
+        {
+          "name": "Blue Lake",
+          "url": "https://open.spotify.com/artist/6I1HySHVBxauGTpv00Gohc"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 398000,
+      "name": "Home",
+      "url": "https://open.spotify.com/track/5S7OBjgiL1BVTLyz0PR7DR"
     },
     {
       "album": {
@@ -21967,6 +22015,28 @@
     },
     {
       "album": {
+        "name": "Lifeflows",
+        "url": "https://open.spotify.com/album/3bbwab55vCtYshUWjZRpgl"
+      },
+      "artists": [
+        {
+          "name": "Aiko Takahashi",
+          "url": "https://open.spotify.com/artist/086LX5F8iF82fAMKn2LjgK"
+        },
+        {
+          "name": "Rhucle",
+          "url": "https://open.spotify.com/artist/0y0cl3t1UlQf0730g7Zjkl"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158505,
+      "name": "Lifeflows",
+      "url": "https://open.spotify.com/track/64nkRAwJbfqpuyuRQGVHSq"
+    },
+    {
+      "album": {
         "name": "tra",
         "url": "https://open.spotify.com/album/5NjEozBiYuMnRz49cuM66T"
       },
@@ -23822,7 +23892,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 198493,
       "name": "Mathematic Of Light - Bonus Track",
       "url": "https://open.spotify.com/track/1bVdQ99rJ01qlQucxrgPC4"
@@ -27893,6 +27963,24 @@
     },
     {
       "album": {
+        "name": "open air",
+        "url": "https://open.spotify.com/album/5ZjHUCHS2LNudKWB0HMHim"
+      },
+      "artists": [
+        {
+          "name": "Wreath",
+          "url": "https://open.spotify.com/artist/3x9rlymTBij2DrVsEst9JX"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137750,
+      "name": "open air",
+      "url": "https://open.spotify.com/track/0NZzRNi8h87viLCZj2Pcwy"
+    },
+    {
+      "album": {
         "name": "Open Close",
         "url": "https://open.spotify.com/album/17zkpygy8xdLo9ZQcxOIsy"
       },
@@ -28582,7 +28670,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 220996,
       "name": "Overnight",
       "url": "https://open.spotify.com/track/6hSRUKCDWuoh4LQxlqfwt0"
@@ -29336,7 +29424,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 922449,
       "name": "Passion",
       "url": "https://open.spotify.com/track/1uLQS8LJz51FuYyKM7Uk9I"
@@ -29992,6 +30080,24 @@
       "duration_ms": 242146,
       "name": "PianissimoPage42",
       "url": "https://open.spotify.com/track/1X2mOee89HslRZKZnZBorL"
+    },
+    {
+      "album": {
+        "name": "PianissimoPage45",
+        "url": "https://open.spotify.com/album/1tQElpZuA1VYz04aLR4WEW"
+      },
+      "artists": [
+        {
+          "name": "Shingo Mimura",
+          "url": "https://open.spotify.com/artist/0CkbeuCIE8dfPc7csjP5wT"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 252211,
+      "name": "PianissimoPage45",
+      "url": "https://open.spotify.com/track/0YwrRDfHRpJOcmQeB7t0aj"
     },
     {
       "album": {
@@ -32537,6 +32643,28 @@
     },
     {
       "album": {
+        "name": "Slice of Life",
+        "url": "https://open.spotify.com/album/0mHItX34RKZ0ArZntXfCQk"
+      },
+      "artists": [
+        {
+          "name": "David Cordero",
+          "url": "https://open.spotify.com/artist/5yE5AG06GxRrh6Hw9qSJOQ"
+        },
+        {
+          "name": "Arbee",
+          "url": "https://open.spotify.com/artist/4jO3BZbmJcXOlIrIsWPSqo"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170000,
+      "name": "Ropes",
+      "url": "https://open.spotify.com/track/3FYFpgY3f9axnlJdbkSwBH"
+    },
+    {
+      "album": {
         "name": "Rose Bay (Reworked by Leo Einaudi)",
         "url": "https://open.spotify.com/album/4rmTjpTDKhaTKl2VLhSbH2"
       },
@@ -34356,6 +34484,24 @@
       "duration_ms": 482771,
       "name": "Shiver",
       "url": "https://open.spotify.com/track/636q74X2qVCv5fBdE95woF"
+    },
+    {
+      "album": {
+        "name": "Shoutout to My Mom",
+        "url": "https://open.spotify.com/album/5tpCQW8Jac61ZBnxgj9W4H"
+      },
+      "artists": [
+        {
+          "name": "David Allred",
+          "url": "https://open.spotify.com/artist/05XWJrLfEbTiyv1oirnMSm"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256671,
+      "name": "Shoutout to My Mom",
+      "url": "https://open.spotify.com/track/2KrZKja4QHnznJpWHnFni4"
     },
     {
       "album": {
@@ -39332,7 +39478,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 239546,
       "name": "the twig",
       "url": "https://open.spotify.com/track/4M8LWy2LXOpFnXbqElXR4y"
@@ -40230,6 +40376,24 @@
       "duration_ms": 291583,
       "name": "Timeless",
       "url": "https://open.spotify.com/track/699dWMcBdQyo3xN1c9i3VJ"
+    },
+    {
+      "album": {
+        "name": "tinySketch #102",
+        "url": "https://open.spotify.com/album/63vQ4aoDCsp6uTppRLGiKT"
+      },
+      "artists": [
+        {
+          "name": "kita kouhei",
+          "url": "https://open.spotify.com/artist/3AFL0gBNnoNa2wb55tImS5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187200,
+      "name": "tinySketch #102",
+      "url": "https://open.spotify.com/track/07foCLUOe3v5IO04aDXhcZ"
     },
     {
       "album": {
@@ -44819,6 +44983,24 @@
     },
     {
       "album": {
+        "name": "ambient stuff vol. 3",
+        "url": "https://open.spotify.com/album/0UchvQ16Dv6FKRDJzSl1uC"
+      },
+      "artists": [
+        {
+          "name": "oO0o",
+          "url": "https://open.spotify.com/artist/2P1H3TJgwl476VT1g70oTE"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108227,
+      "name": "Y",
+      "url": "https://open.spotify.com/track/64w9eBGnGek2NWCXAODSWW"
+    },
+    {
+      "album": {
         "name": "Yakushima",
         "url": "https://open.spotify.com/album/450V2W2MHpf5bD0xHte40P"
       },
@@ -45636,6 +45818,24 @@
       "duration_ms": 400000,
       "name": "\u4eca\u65e5\u304c\u9650\u308a\u306a\u304f\u9752\u3044\u306a\u3089",
       "url": "https://open.spotify.com/track/3vcNFtEkNwRrHMbgxAUaiB"
+    },
+    {
+      "album": {
+        "name": "\u5149\u96c6\u3081",
+        "url": "https://open.spotify.com/album/4kMobSZv7Zx68e1XXym9K5"
+      },
+      "artists": [
+        {
+          "name": "wagataki",
+          "url": "https://open.spotify.com/artist/4hJ8ENrNlUKOj1XGnxjNdK"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207299,
+      "name": "\u5149\u96c6\u3081",
+      "url": "https://open.spotify.com/track/1NHKsOMCaDEOsWsH6xxU5K"
     },
     {
       "album": {

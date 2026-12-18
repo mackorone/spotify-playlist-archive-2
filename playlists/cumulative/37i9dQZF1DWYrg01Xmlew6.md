@@ -4,7 +4,7 @@
 
 > Solo rap da Napoli e dalla Campania\. Geolier in cover.
 
-685 songs - 1 day 6 hr 47 min
+686 songs - 1 day 6 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -279,7 +279,7 @@
 | [JACQUEMUS BLU](https://open.spotify.com/track/4gkEnpK3NVo3mTQ2cBjgE0) | [Vale Lambo](https://open.spotify.com/artist/26OG4ryQ7oFAbUNAvYCOgn), [Niko Beatz](https://open.spotify.com/artist/38KfktpTerKDEMxWtbSdCH), [giuzzybeatz](https://open.spotify.com/artist/1YIUIPS32PJNx62ymMfrDz) | [Jacquemus Blu](https://open.spotify.com/album/3c2pAKv5vVzHoQaNN5I9jK) | 2:44 | 2024-06-27 | 2024-11-15 |
 | [Jeep](https://open.spotify.com/track/2ZH8L9c8uH1nDV6ro7LKUP) | [Enzo Benz](https://open.spotify.com/artist/6JKLzRBKTJYf1Wko3cNr7P) | [Jeep](https://open.spotify.com/album/5TYYBSF7XaljaxC1dpKnhO) | 1:51 | 2023-07-13 | 2023-08-11 |
 | [JET PRIVATO \(feat\. Luchè\)](https://open.spotify.com/track/3aB5SuXdCdibhAFpjqrJ0c) | [Lele Blade](https://open.spotify.com/artist/3yGA8yyowtKVXgNIXguMfz), [Luchè](https://open.spotify.com/artist/3yiEJ9SByXZMXTwaKdVFN4), [Dele](https://open.spotify.com/artist/58bdmuoVnCLzq3gqATaLLB), [Andry The Hitmaker](https://open.spotify.com/artist/6hb3ftxbKAFsOiNCdFbyzJ) | [JET PRIVATO \(feat\. Luchè\)](https://open.spotify.com/album/3BqSfkcTRosNZQ4LrJHQ48) | 3:03 | 2024-10-17 | 2025-01-24 |
-| [John Dillinger \(feat\. Dipinto & Frezza\)](https://open.spotify.com/track/4GYgPGC8aGcnNRM1xSRGX1) | [DDM](https://open.spotify.com/artist/0G8zq8IrKIR5at4Lsq2XmV), [Dipinto](https://open.spotify.com/artist/26toJml6wSdf58ZgNG0ci9), [Frezza](https://open.spotify.com/artist/32G8poKFhw5C0um4jMXH9W) | [John Dillinger \(feat\. Dipinto & Frezza\)](https://open.spotify.com/album/7ebs1vlI6Tu6LbbgevK8BR) | 3:07 | 2026-01-22 |  |
+| [John Dillinger \(feat\. Dipinto & Frezza\)](https://open.spotify.com/track/4GYgPGC8aGcnNRM1xSRGX1) | [DDM](https://open.spotify.com/artist/0G8zq8IrKIR5at4Lsq2XmV), [Dipinto](https://open.spotify.com/artist/26toJml6wSdf58ZgNG0ci9), [Frezza](https://open.spotify.com/artist/32G8poKFhw5C0um4jMXH9W) | [John Dillinger \(feat\. Dipinto & Frezza\)](https://open.spotify.com/album/7ebs1vlI6Tu6LbbgevK8BR) | 3:07 | 2026-01-22 | 2026-12-18 |
 | [Jump \(feat\. Lazza\)](https://open.spotify.com/track/2wqYVzWlHrIkEoI8YgkyOP) | [Lele Blade](https://open.spotify.com/artist/3yGA8yyowtKVXgNIXguMfz), [Lazza](https://open.spotify.com/artist/0jdNdfi4vAuVi7a6cPDFBM) | [AMBIZIONE](https://open.spotify.com/album/4Z1gtHqJwPjN0htfLDqcuV) | 2:43 | 2022-05-26 | 2023-04-07 |
 | [JUMPIN'](https://open.spotify.com/track/4TWDmtrmkcCMxL4e8CGCoV) | [Kunta](https://open.spotify.com/artist/2yJDUGrAgtX7NyJ1RULAnX) | [JUMPIN'](https://open.spotify.com/album/3yfmPXs58bqVE1dL90uxWe) | 2:21 | 2022-12-08 | 2023-01-13 |
 | [Justin Bieber \(feat\. Side Baby\)](https://open.spotify.com/track/62Oxen6MqYesOGcIz7K5s2) | [Yung Snapp](https://open.spotify.com/artist/4y5lvMadZv6NAv8RgcCRem), [Side Baby](https://open.spotify.com/artist/6PXiPeUVFrlaC1n8511ijT) | [HOTEL MONTANA \(Deluxe\)](https://open.spotify.com/album/55BeUFIdOnQjBEPnrvFyDy) | 2:52 | 2024-07-04 | 2024-07-27 |
@@ -620,6 +620,7 @@
 | [TIK TOK](https://open.spotify.com/track/20t5iixTDSQq5jzl1DO5pQ) | [Pit](https://open.spotify.com/artist/5dO2ChPqNYjEyy3wXA5R0A) | [TIK TOK](https://open.spotify.com/album/3HzyU4PxIww2bPHiqnGblG) | 2:39 | 2022-06-02 | 2022-07-08 |
 | [Tip Tap](https://open.spotify.com/track/01HIRt67ZPMDfNNByTdw88) | [Joka Diablo](https://open.spotify.com/artist/2y7MutJk3oS7vIcOCwv3YZ), [GIA](https://open.spotify.com/artist/17k1bAQwNIsz9Zdw4AQGYq) | [Tip Tap](https://open.spotify.com/album/2ZkmQGzySkO7KEzUF6lYlL) | 2:51 | 2023-11-02 | 2023-11-16 |
 | [TO MAL](https://open.spotify.com/track/7LPbyEJhNfomKO0eB2zfji) | [Songop](https://open.spotify.com/artist/1W85h651mGAVGp2CmvCOna) | [TUTT O MAL ASTIPAT](https://open.spotify.com/album/3n6JiPiAcfBBc18ErlEo4H) | 2:38 | 2026-08-06 | 2026-09-04 |
+| [Toma](https://open.spotify.com/track/38bG0nfR5wAnRjIBPCG4vW) | [DDM](https://open.spotify.com/artist/0G8zq8IrKIR5at4Lsq2XmV), [Whizy](https://open.spotify.com/artist/5Cb508kGFzNJvPDsu9KgP2) | [Toma](https://open.spotify.com/album/0SiaJGdA1ZPtCJtrswG36Y) | 2:28 | 2026-12-17 |  |
 | [Top](https://open.spotify.com/track/3wqoCPK5S7NpUavgvqo4HL) | [Lefar](https://open.spotify.com/artist/6SNUCXTHmzFQayw62hSCcV) | [Top](https://open.spotify.com/album/6EpgmYMlgURL6CmQrVjZye) | 2:25 | 2024-05-23 | 2025-05-02 |
 | [Top 10](https://open.spotify.com/track/2Rx9zdq4KzSdAkbcnwIp4I) | [NACHELO](https://open.spotify.com/artist/46EBXauU1flzrR1huA7HId), [Cecchy](https://open.spotify.com/artist/2yLVjmzpKCw0B7SKpWeZjN), [Kepa](https://open.spotify.com/artist/0STOPxbjhPEECpskdc6Qjg) | [Top 10](https://open.spotify.com/album/5dlxY6UbDekwuH3mFGpeZ0) | 2:02 | 2025-10-23 | 2025-11-28 |
 | [TOP BOY ⨳ \(con GEOLIER\)](https://open.spotify.com/track/6sCcJIxOPP7GIKFGzDnYDu) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [Geolier](https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s) | [OBE](https://open.spotify.com/album/2oT1W5fYFSfU3fz5Q55HWj) | 2:12 | 2022-05-10 | 2023-01-06 |

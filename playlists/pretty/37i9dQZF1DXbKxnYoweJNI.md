@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKxnYoweJNI.md) - [plain]
 
 > 無論風格氣味廠牌出身，唱作表現清清楚楚！Cover: 帕崎拉PACHILA
 
-[Spotify](https://open.spotify.com/user/spotify) - 62,350 likes - 50 songs - 2 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 62,347 likes - 50 songs - 2 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKxnYoweJNI.md) - [plain]
 | 49 | [Dark Horse](https://open.spotify.com/track/2bYjHJN7rucBIkgCuhNcJ6) | [Katria Qin](https://open.spotify.com/artist/1IgKXFv4VHRyR2D2ETCZpO), [CVN源仔](https://open.spotify.com/artist/2GXPNw1lcvyqST9GmZ1iiv) | [Dark Horse](https://open.spotify.com/album/057IsTukvgUQrhka8iNKeQ) | 2:54 |
 | 50 | [但](https://open.spotify.com/track/54hpc7UxPBdpcsC7xFKEWB) | [No Party For Cao Dong](https://open.spotify.com/artist/3HXSUfI76zVZk71UMAeVfp) | [瓦合](https://open.spotify.com/album/4jG9BnjtTMttg9E3sfg1B8) | 2:22 |
 
-Snapshot ID: `AAAAAAevNnUDZbidStbe01h9Dra7Icko`
+Snapshot ID: `AAAAAMLMZqb0Y/OjLzm/c6kVAZ7+3cX5`

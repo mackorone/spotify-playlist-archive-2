@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcSC8oOed07w.md) - [plain]
 
 > Editor's picks:  The best R&B songs of 2026\.  Featuring: Kehlani, Tems, Beyoncé and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 35,563 likes - 75 songs - 4 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,591 likes - 75 songs - 4 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcSC8oOed07w.md) - [plain]
 | 65 | [Red Wine Holiday](https://open.spotify.com/track/7xRM7xmbUsTROH08OoxsEs) | [Fana Hues](https://open.spotify.com/artist/4yJHrytMK7mqtKsXVGaBNg) | [Catch n' Release](https://open.spotify.com/album/7xyEdU4cfiwBoiNu6GvIEJ) | 2:47 |
 | 66 | [THEMSELVES](https://open.spotify.com/track/3vzSGr8Anj3SLaMrp613Gm) | [Jordan Ward](https://open.spotify.com/artist/3DGlTwdM5Dim9XQipb3jMf) | [BACKWARD](https://open.spotify.com/album/0zN2naR1Vok73SgqTLS701) | 2:46 |
 | 67 | [Elements](https://open.spotify.com/track/2yyHMNZdBuLkPIYvmx1TKB) | [BOY SODA](https://open.spotify.com/artist/2gorlgsMUJH6TSfTPhaCdW) | [SOULSTAR DELUXE](https://open.spotify.com/album/0CN5V9O6Ldnu5OIDfMndUB) | 3:27 |
-| 68 | [HONEYMOON](https://open.spotify.com/track/6mRsXDGxxL6jGhyunWK6xu) | [Parisalexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV) | [HONEYMOON](https://open.spotify.com/album/4hgcrcC1DbqdM4yeJ9pMsI) | 2:51 |
+| 68 | [HONEYMOON](https://open.spotify.com/track/6mRsXDGxxL6jGhyunWK6xu) | [Paris Alexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV) | [HONEYMOON](https://open.spotify.com/album/4hgcrcC1DbqdM4yeJ9pMsI) | 2:51 |
 | 69 | [Ruin](https://open.spotify.com/track/65KLw7hjgDH8rfxkMDIOvT) | [Blxst](https://open.spotify.com/artist/4qXC0i02bSFstECuXP2ZpL), [Sasha Keable](https://open.spotify.com/artist/7MxGWmiAbqjNOGmj23wbWf) | [Labor Of Love](https://open.spotify.com/album/5QBNc7pEAyRt3jlhPB70st) | 3:19 |
 | 70 | [Death Do Us Part \(feat\. Mariah The Scientist\)](https://open.spotify.com/track/1YmvGBJFZYl99rgier27V5) | [Fridayy](https://open.spotify.com/artist/7sP4SQ0WY6jfps1I19Ot7i), [Mariah the Scientist](https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E) | [Tension](https://open.spotify.com/album/1eX8NF6QsW224pMwphpPiL) | 3:25 |
 | 71 | [HOUSTON \(feat\. TEEZO TOUCHDOWN\)](https://open.spotify.com/track/1gdWMROp3Jb8mK71KqWdYK) | [Josh Levi](https://open.spotify.com/artist/6NvsNA4Ea62yJh7ePTS8gz), [Teezo Touchdown](https://open.spotify.com/artist/0fGcIStdT1OpFFhOC7Wp36) | [HYDRAULIC: FUELED UP](https://open.spotify.com/album/4ivGfQt3Iy0ufQrehkvyzu) | 3:28 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcSC8oOed07w.md) - [plain]
 | 74 | [i wish you were here](https://open.spotify.com/track/4da08w8PKJ0bJIh7nAmgJM) | [Q Marsden](https://open.spotify.com/artist/22vqVhfPJab5kkU9txDGX3) | [i wish you were here](https://open.spotify.com/album/2KNQjlJsIHmvYKYG2EbQIv) | 3:23 |
 | 75 | [Accuse Me](https://open.spotify.com/track/0BXnPAxnP7xytdQ4doCMqq) | [Jacquees](https://open.spotify.com/artist/4tMm1dU6Gn04VAZ9ClHcIZ) | [Mood 2](https://open.spotify.com/album/2x4Hsr0LNdwJWXKo9Li0IY) | 3:36 |
 
-Snapshot ID: `AAAAALa9MxHTpTAn8C5FCuuVM/OjBmN6`
+Snapshot ID: `AAAAAHpnmoc1e+N1C1t98OngBsgPdvrP`

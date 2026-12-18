@@ -4,7 +4,7 @@
 
 > Boys groups/solo artists shining beyond borders\.  グローバルに活躍するボーイズグループ/ソロアーティストを一つのプレイリストに。Cover: Ryosuke Yamada & JEONGHAN
 
-1,196 songs - 2 day 16 hr 24 min
+1,197 songs - 2 day 16 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -489,6 +489,7 @@
 | [INVADER](https://open.spotify.com/track/50QBT1gxmuriNWuIEQLBW5) | [IMP.](https://open.spotify.com/artist/2ahbTOVqWJKyj6TUXqFcf1) | [INVADER \(Special Edition\)](https://open.spotify.com/album/3YC46HRG6lymxTtlkqKzrz) | 2:51 | 2026-04-14 | 2026-04-20 |
 | [INVINCIBLE](https://open.spotify.com/track/6ltp1Tk7Ft0TwulfxkfwI9) | [ONE OR EIGHT](https://open.spotify.com/artist/5bIttAFRf7URUmuuI9w7XA) | [YANKEE SQUAT / INVINCIBLE](https://open.spotify.com/album/2ciUD1l1F2cCRDgFiBgd3w) | 2:52 | 2026-08-19 | 2026-09-16 |
 | [INZM](https://open.spotify.com/track/55paYSUx1VJB5kUHljI8ov) | [Number\_i](https://open.spotify.com/artist/4XFkDALFTsSHVnRtJSsaMN) | [INZM](https://open.spotify.com/album/0PXVVti0BzJC5atBVVFMNh) | 3:30 | 2024-08-22 | 2024-09-25 |
+| [Irreplaceable](https://open.spotify.com/track/5arykuZsgy9QLSjK8TQ9B2) | [Stray Kids](https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE) | [SKZ\-REPLAY 2026 Pt.2](https://open.spotify.com/album/2z2qs3cNX55IywX2fQM0KX) | 3:07 | 2026-12-17 |  |
 | [It's OK](https://open.spotify.com/track/7hdokEsjFDV69eUNNqsIGj) | [SKY\-HI](https://open.spotify.com/artist/4Kbxm7oCQujaslLxf9q7k2) | [It's OK](https://open.spotify.com/album/0RBiKagh6JgwDgnPAYeywB) | 3:34 | 2025-03-09 | 2025-03-26 |
 | [Itty Bitty](https://open.spotify.com/track/5WRIf37zfCTvyiEgghTrLo) | [n.SSign](https://open.spotify.com/artist/3IHvi45S5SITyNES9VzSjI) | [n.SSign Special Album 'Itty Bitty'](https://open.spotify.com/album/0PQnD1pNMiuDYuxuNL9tht) | 2:41 | 2025-06-13 | 2025-10-01 |
 | [It’s all good](https://open.spotify.com/track/5V6ZKHUuyo9TgpmzMgxV9R) | [FANTASTICS from EXILE TRIBE](https://open.spotify.com/artist/162Ols90jU4CctXQz15NxS) | [It’s all good](https://open.spotify.com/album/2oD3JIzBpBCdWmEGVfg2F0) | 4:10 | 2023-11-23 | 2023-12-22 |
@@ -523,7 +524,7 @@
 | [Kiss Plan](https://open.spotify.com/track/51iXzcSoQmwss67XeDdyss) | [M!LK](https://open.spotify.com/artist/4jhJ8cnJ9vYKyCh289nuwQ) | [Kiss Plan](https://open.spotify.com/album/4yvtxO4ZWuSfXIqudZDqol) | 2:59 | 2024-01-24 | 2024-02-14 |
 | [Knife](https://open.spotify.com/track/0TKCUjfV3YGuY99MxCKM5w) | [ENHYPEN](https://open.spotify.com/artist/5t5FqBwTcgKTaWmfEbwQY9) | [THE SIN : VANISH](https://open.spotify.com/album/62K0QHi2SjuhMe94kfYxq3) | 2:19 | 2026-01-16 | 2026-01-21 |
 | [Knife](https://open.spotify.com/track/7mVhLZSh2bXAFynFyELZ3v) | [ENHYPEN](https://open.spotify.com/artist/5t5FqBwTcgKTaWmfEbwQY9) | [THE SIN : VANISH \(Japanese Ver.\)](https://open.spotify.com/album/6BJr4QzuA7XIwbMPXVeYrz) | 2:19 | 2026-01-21 | 2026-08-22 |
-| [KNT \(君の特別\) Kimi no Tokubetsu](https://open.spotify.com/track/5LbG1XXFyuCUmnmTL1jOwH) | [VXON](https://open.spotify.com/artist/03jMNKZ7bfBuHdZUqeJyv7) | [KNT \(君の特別\) Kimi no Tokubetsu](https://open.spotify.com/album/6cxImWngCP8I4cm5ghTXNc) | 3:38 | 2026-11-11 |  |
+| [KNT \(君の特別\) Kimi no Tokubetsu](https://open.spotify.com/track/5LbG1XXFyuCUmnmTL1jOwH) | [VXON](https://open.spotify.com/artist/03jMNKZ7bfBuHdZUqeJyv7) | [KNT \(君の特別\) Kimi no Tokubetsu](https://open.spotify.com/album/6cxImWngCP8I4cm5ghTXNc) | 3:38 | 2026-11-11 | 2026-12-18 |
 | [KO1KEYZ](https://open.spotify.com/track/0sntN2nuas8OXrvdMoWbqR) | [KO1KEYZ](https://open.spotify.com/artist/7EuQkJNmjEkhV4TdeHNFEc) | [KO1KEYZ](https://open.spotify.com/album/0E9jYbwaVVqnB2xP7U3yMQ) | 3:11 | 2026-08-17 | 2026-09-30 |
 | [Koijanai? \- Don't you love me? \-](https://open.spotify.com/track/6bT7YKm6I8yMZPasNSlAkf) | [CRAVITY](https://open.spotify.com/artist/6FkhUhUwSPl3mGB6mmE8wn) | [Koijanai? \- Don't you love me? \-](https://open.spotify.com/album/5jFgDZwTLLswYtwPzxplmP) | 3:04 | 2026-01-15 | 2026-01-30 |
 | [Kyoutou feat\. RYOKI from BE:FIRST](https://open.spotify.com/track/2IdPiAdM5pUmUMtzS1UBnJ) | [syudou](https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa), [RYOKI](https://open.spotify.com/artist/5wTRBlhKerluU2z9KGtdFm) | [Kyoutou feat\. RYOKI from BE:FIRST](https://open.spotify.com/album/5xZRKhx7mmHb6SwlY2uPwh) | 2:56 | 2024-04-02 | 2024-04-19 |

@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-118 songs - 6 hr 39 min
+119 songs - 6 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -50,6 +50,7 @@
 | [He's Alive](https://open.spotify.com/track/4sgqesYBgO8RPskutfRU9f) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [White Limozeen](https://open.spotify.com/album/10jK6LkJr9Dav78dhsXZJY) | 4:38 | 2026-04-07 | 2026-04-21 |
 | [Here You Come Again](https://open.spotify.com/track/6H7nDglS6xWpRidbhMwI2L) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Here You Come Again](https://open.spotify.com/album/64yIGFoYJVg66fRXIxIYJr) | 2:59 | 2024-03-09 |  |
 | [Home Sweet Home \- feat\. Dolly Parton](https://open.spotify.com/track/7GR0aUEo30gZ76VoE9jfeh) | [Mötley Crüe](https://open.spotify.com/artist/0cc6vw3VN8YlIcvr1v7tBL), [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Home Sweet Home \(feat\. Dolly Parton\)](https://open.spotify.com/album/5D2sUOxr3YervvarowmK5I) | 3:51 | 2025-06-22 | 2025-09-18 |
+| [I Really Got the Feeling](https://open.spotify.com/track/684YrlUmbSh6qKvBJaquVE) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Heartbreaker](https://open.spotify.com/album/4WQXuQCssnqii801uO1ENh) | 3:09 | 2026-12-18 |  |
 | [I Will Always Love You](https://open.spotify.com/track/6nRvgo4ySezQKD1D7NIqAu) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Jolene](https://open.spotify.com/album/5DyOxuvdSmTSNAmkfcsBsj) | 2:57 | 2024-03-09 |  |
 | [I Will Always Love You](https://open.spotify.com/track/3wTEtCLPMrXkw2bovFIVNO) | [Michael Bolton](https://open.spotify.com/artist/6YHEMoNPbcheiWS2haGzkn), [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Songs of Cinema](https://open.spotify.com/album/7I6nVGkWC7IUrgyaMZiHUw) | 3:36 | 2024-12-08 | 2026-08-28 |
 | [I Will Know](https://open.spotify.com/track/4C38L9FS2EMoBulFdt0Cnr) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU), [Rachel Parton George](https://open.spotify.com/artist/1Ty8mSkLkDPYD3oZYqoQTj), [Dolly Parton & Family](https://open.spotify.com/artist/3hNlAaxTCaOlBJshaY7VIR) | [I Will Know](https://open.spotify.com/album/7FgodvjlG90dx6szFtITzG) | 2:12 | 2024-09-21 | 2024-11-10 |
@@ -97,7 +98,7 @@
 | [Son of Jolene](https://open.spotify.com/track/0Yr2UODsf2rs7RHCuJqisL) | [Belles](https://open.spotify.com/artist/09v2CdpT8TVxY6nn6zLnGd), [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Son of Jolene](https://open.spotify.com/album/3VSABVCF9Ltk7mzeghLqUD) | 3:09 | 2026-04-19 |  |
 | [Southern Accents](https://open.spotify.com/track/2kTr8C8xtKJd4UCF9MhxM7) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Southern Accents](https://open.spotify.com/album/21tc4DJs0FYI8Y0mF0x4Ob) | 4:27 | 2024-04-07 | 2024-07-09 |
 | [Take Me Home Country Roads](https://open.spotify.com/track/4pVJqLoz3kSFL2Oe1UaHgt) | [Rhonda Vincent](https://open.spotify.com/artist/6tLMZjo5mp3G1FmrARUaVT), [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU), [Cody Johnson](https://open.spotify.com/artist/6zLBxLdl60ekBLpawtT63I) | [Destinations and Fun Places](https://open.spotify.com/album/3Gj5Gbm8U9ce2FwW9kdBKl) | 4:16 | 2024-08-12 | 2024-11-20 |
-| [Tell Me That You Love Me](https://open.spotify.com/track/19Z6qdxGAmRjesTtHL3uFD) | [Kenny Rogers](https://open.spotify.com/artist/4tw2Lmn9tTPUv7Gy7mVPI4), [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Life Is Like A Song \(Deluxe Edition\)](https://open.spotify.com/album/7AsEZkD4zsAJYkTDZrJgZu) | 3:13 | 2024-03-09 |  |
+| [Tell Me That You Love Me](https://open.spotify.com/track/19Z6qdxGAmRjesTtHL3uFD) | [Kenny Rogers](https://open.spotify.com/artist/4tw2Lmn9tTPUv7Gy7mVPI4), [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Life Is Like A Song \(Deluxe Edition\)](https://open.spotify.com/album/7AsEZkD4zsAJYkTDZrJgZu) | 3:13 | 2024-03-09 | 2026-12-18 |
 | [The Bargain Store](https://open.spotify.com/track/2GEuNbl2Aan68tQeHn4ADi) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [The Bargain Store](https://open.spotify.com/album/1QODRNFrssyoPjn1hQKVX3) | 2:44 | 2026-08-28 | 2026-12-06 |
 | [The Day I Fall In Love \- Featuring Dolly Parton](https://open.spotify.com/track/0bi3Yuwv936oMxD2VIK2Ci) | [James Ingram](https://open.spotify.com/artist/5bTTx0CRvZj1kRJwUsWWYo), [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Forever More \(Love Songs, Hits & Duets\)](https://open.spotify.com/album/6ZYynOoi9YEBlSCUPE5Dlg) | 4:05 | 2024-03-09 | 2026-04-20 |
 | [The House of the Rising Sun](https://open.spotify.com/track/6lyzUrhvbZIl8JU2iRKquL) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [9 To 5 And Odd Jobs](https://open.spotify.com/album/64Ky1tqKPfwxhJs6msphWd) | 4:03 | 2026-08-28 | 2026-11-17 |

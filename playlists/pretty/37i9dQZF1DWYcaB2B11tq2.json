@@ -1,12 +1,12 @@
 {
   "description": "Alaba al Se\u0144or con estas canciones cl\u00e1sicas! Foto: Marcos Witt",
-  "num_followers": 528426,
+  "num_followers": 528483,
   "original_name": "Cl\u00e1sicos Cristianos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFfvVBtUuS5msWR4twVOavwqrm1G",
+  "snapshot_id": "AAAAAIYTw/x7gvtAVr186YgZ5bM4HF0k",
   "tracks": [
     {
       "added_at": "2026-12-07 12:00:23",
@@ -183,22 +183,6 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "El Cielo Est\u00e1 Aqu\u00ed",
-        "url": "https://open.spotify.com/album/3lsNrx40kpa8vxMGK6jAik"
-      },
-      "artists": [
-        {
-          "name": "Art Aguilera",
-          "url": "https://open.spotify.com/artist/6pQ4IIxtXkJpN1wwuYZjTn"
-        }
-      ],
-      "duration_ms": 266173,
-      "name": "Hay Libertad",
-      "url": "https://open.spotify.com/track/4nxxZtSpkS3tEmuYxNMPmr"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
         "name": "KINTSUGI",
         "url": "https://open.spotify.com/album/47J2ZFBFAynjWuc7vrFBZo"
       },
@@ -219,6 +203,22 @@
       "duration_ms": 252456,
       "name": "1000 Pedazos",
       "url": "https://open.spotify.com/track/0BJbrz72CTsOG6wqwEKxTa"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "El Cielo Est\u00e1 Aqu\u00ed",
+        "url": "https://open.spotify.com/album/3lsNrx40kpa8vxMGK6jAik"
+      },
+      "artists": [
+        {
+          "name": "Art Aguilera",
+          "url": "https://open.spotify.com/artist/6pQ4IIxtXkJpN1wwuYZjTn"
+        }
+      ],
+      "duration_ms": 266173,
+      "name": "Hay Libertad",
+      "url": "https://open.spotify.com/track/4nxxZtSpkS3tEmuYxNMPmr"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -415,22 +415,6 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Mesias (Live)",
-        "url": "https://open.spotify.com/album/3kFnyNSLQn8d4U40kkgNMP"
-      },
-      "artists": [
-        {
-          "name": "Averly Morillo",
-          "url": "https://open.spotify.com/artist/40oCnQkoBkpfTohVnTf40S"
-        }
-      ],
-      "duration_ms": 743333,
-      "name": "Mesias - Live",
-      "url": "https://open.spotify.com/track/2f76xe9iPZbab7nMXaUaNR"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
         "name": "S\u00e9 Fuerte",
         "url": "https://open.spotify.com/album/49IgbjzO62GQp2vqOkm4vh"
       },
@@ -447,38 +431,18 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Promesas",
-        "url": "https://open.spotify.com/album/6AhZUgRb9ONblfzevQACl8"
+        "name": "Mesias (Live)",
+        "url": "https://open.spotify.com/album/3kFnyNSLQn8d4U40kkgNMP"
       },
       "artists": [
         {
-          "name": "Funky",
-          "url": "https://open.spotify.com/artist/4B4YYJ0BAYBK86yxqQV7mu"
-        },
-        {
-          "name": "Indiomar",
-          "url": "https://open.spotify.com/artist/4fdudhIT1GNNvtvM309dyM"
+          "name": "Averly Morillo",
+          "url": "https://open.spotify.com/artist/40oCnQkoBkpfTohVnTf40S"
         }
       ],
-      "duration_ms": 241072,
-      "name": "Promesas",
-      "url": "https://open.spotify.com/track/4fCR5COPBAKXUJAhuUl5W7"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Pa' Que Viva Feliz",
-        "url": "https://open.spotify.com/album/3wnUpvSigI8iyFGebeLJjz"
-      },
-      "artists": [
-        {
-          "name": "Alex Zurdo",
-          "url": "https://open.spotify.com/artist/0WI8OfWCRvK4nGHmKfFQmd"
-        }
-      ],
-      "duration_ms": 189278,
-      "name": "Pa' Que Viva Feliz",
-      "url": "https://open.spotify.com/track/55FyD4opL5CO7Nb80Z7Mx7"
+      "duration_ms": 743333,
+      "name": "Mesias - Live",
+      "url": "https://open.spotify.com/track/2f76xe9iPZbab7nMXaUaNR"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -511,18 +475,38 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Ante Tu Altar (Tour Edition) [Live]",
-        "url": "https://open.spotify.com/album/6laEQlL6119G9GUAjdnXIc"
+        "name": "Pa' Que Viva Feliz",
+        "url": "https://open.spotify.com/album/3wnUpvSigI8iyFGebeLJjz"
       },
       "artists": [
         {
-          "name": "Averly Morillo",
-          "url": "https://open.spotify.com/artist/40oCnQkoBkpfTohVnTf40S"
+          "name": "Alex Zurdo",
+          "url": "https://open.spotify.com/artist/0WI8OfWCRvK4nGHmKfFQmd"
         }
       ],
-      "duration_ms": 497127,
-      "name": "\u00bfQui\u00e9n Podr\u00e1? - Live",
-      "url": "https://open.spotify.com/track/6NU3tnaJXjFxY9ZB4JRmvq"
+      "duration_ms": 189278,
+      "name": "Pa' Que Viva Feliz",
+      "url": "https://open.spotify.com/track/55FyD4opL5CO7Nb80Z7Mx7"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Promesas",
+        "url": "https://open.spotify.com/album/6AhZUgRb9ONblfzevQACl8"
+      },
+      "artists": [
+        {
+          "name": "Funky",
+          "url": "https://open.spotify.com/artist/4B4YYJ0BAYBK86yxqQV7mu"
+        },
+        {
+          "name": "Indiomar",
+          "url": "https://open.spotify.com/artist/4fdudhIT1GNNvtvM309dyM"
+        }
+      ],
+      "duration_ms": 241072,
+      "name": "Promesas",
+      "url": "https://open.spotify.com/track/4fCR5COPBAKXUJAhuUl5W7"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -559,6 +543,22 @@
       "duration_ms": 488927,
       "name": "Danzando - Live",
       "url": "https://open.spotify.com/track/2XjDhJaZnBT2G2a08Gtbky"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Ante Tu Altar (Tour Edition) [Live]",
+        "url": "https://open.spotify.com/album/6laEQlL6119G9GUAjdnXIc"
+      },
+      "artists": [
+        {
+          "name": "Averly Morillo",
+          "url": "https://open.spotify.com/artist/40oCnQkoBkpfTohVnTf40S"
+        }
+      ],
+      "duration_ms": 497127,
+      "name": "\u00bfQui\u00e9n Podr\u00e1? - Live",
+      "url": "https://open.spotify.com/track/6NU3tnaJXjFxY9ZB4JRmvq"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1011,22 +1011,6 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Raised to Deliver (Live)",
-        "url": "https://open.spotify.com/album/6waoOAWwzaxb5IYWRnb34j"
-      },
-      "artists": [
-        {
-          "name": "HungryGen Worship",
-          "url": "https://open.spotify.com/artist/4XFBmphGA0K39ZcuzqMLs9"
-        }
-      ],
-      "duration_ms": 119958,
-      "name": "Eres Todopoderoso (Live)",
-      "url": "https://open.spotify.com/track/1lt8qEybEeJuZRuDCULGvt"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
         "name": "Da\u00f1ar el Jangueo",
         "url": "https://open.spotify.com/album/5Gzt5itwkQ3s2ZHICFzF0r"
       },
@@ -1043,6 +1027,22 @@
       "duration_ms": 230476,
       "name": "Da\u00f1ar el Jangueo",
       "url": "https://open.spotify.com/track/2G57GCgrChXL9CQ0yUMX7f"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Raised to Deliver (Live)",
+        "url": "https://open.spotify.com/album/6waoOAWwzaxb5IYWRnb34j"
+      },
+      "artists": [
+        {
+          "name": "HungryGen Worship",
+          "url": "https://open.spotify.com/artist/4XFBmphGA0K39ZcuzqMLs9"
+        }
+      ],
+      "duration_ms": 119958,
+      "name": "Eres Todopoderoso (Live)",
+      "url": "https://open.spotify.com/track/1lt8qEybEeJuZRuDCULGvt"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1471,22 +1471,6 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Fiesta en el desierto (la la la)",
-        "url": "https://open.spotify.com/album/7y2mzXkMb03nyEjlUjIyXJ"
-      },
-      "artists": [
-        {
-          "name": "Montesanto",
-          "url": "https://open.spotify.com/artist/71UQaXNOhfg5hlYglhzVCJ"
-        }
-      ],
-      "duration_ms": 338015,
-      "name": "Fiesta en el desierto (la la la)",
-      "url": "https://open.spotify.com/track/2yCTGbVoE1R62Q95o9PJPa"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
         "name": "Despierta Mi Coraz\u00f3n",
         "url": "https://open.spotify.com/album/1wMM1rm4hFDy7LopjY4610"
       },
@@ -1503,18 +1487,34 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Si Tu Presencia Conmigo No Va",
-        "url": "https://open.spotify.com/album/46KmpiuPAvHcuXGQrmFPbq"
+        "name": "Fiesta en el desierto (la la la)",
+        "url": "https://open.spotify.com/album/7y2mzXkMb03nyEjlUjIyXJ"
       },
       "artists": [
         {
-          "name": "Oasis Ministry",
-          "url": "https://open.spotify.com/artist/71Q7jmvxx7g06qlWNEU45p"
+          "name": "Montesanto",
+          "url": "https://open.spotify.com/artist/71UQaXNOhfg5hlYglhzVCJ"
         }
       ],
-      "duration_ms": 288183,
-      "name": "Si Tu Presencia Conmigo No Va",
-      "url": "https://open.spotify.com/track/4GSSysU56FdBKhnv9HlTnT"
+      "duration_ms": 338015,
+      "name": "Fiesta en el desierto (la la la)",
+      "url": "https://open.spotify.com/track/2yCTGbVoE1R62Q95o9PJPa"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Creo en Ti",
+        "url": "https://open.spotify.com/album/0TrCmb35euEi2wkZvBgjWy"
+      },
+      "artists": [
+        {
+          "name": "Julio Melgar",
+          "url": "https://open.spotify.com/artist/5O46r5EwzdUL8RR1aM6yU2"
+        }
+      ],
+      "duration_ms": 423173,
+      "name": "Creo En Ti",
+      "url": "https://open.spotify.com/track/0vaqXI37M1v9RfiP1BI0t7"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1547,6 +1547,22 @@
       "duration_ms": 302471,
       "name": "Creere",
       "url": "https://open.spotify.com/track/2ORT42xQNKCKIEzIIqxbEv"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Si Tu Presencia Conmigo No Va",
+        "url": "https://open.spotify.com/album/46KmpiuPAvHcuXGQrmFPbq"
+      },
+      "artists": [
+        {
+          "name": "Oasis Ministry",
+          "url": "https://open.spotify.com/artist/71Q7jmvxx7g06qlWNEU45p"
+        }
+      ],
+      "duration_ms": 288183,
+      "name": "Si Tu Presencia Conmigo No Va",
+      "url": "https://open.spotify.com/track/4GSSysU56FdBKhnv9HlTnT"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1603,22 +1619,6 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Creo en Ti",
-        "url": "https://open.spotify.com/album/0TrCmb35euEi2wkZvBgjWy"
-      },
-      "artists": [
-        {
-          "name": "Julio Melgar",
-          "url": "https://open.spotify.com/artist/5O46r5EwzdUL8RR1aM6yU2"
-        }
-      ],
-      "duration_ms": 423173,
-      "name": "Creo En Ti",
-      "url": "https://open.spotify.com/track/0vaqXI37M1v9RfiP1BI0t7"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
         "name": "Cuan Gran Amor",
         "url": "https://open.spotify.com/album/1lhXRDxeKylK9Ljidc9dCN"
       },
@@ -1663,6 +1663,26 @@
       "duration_ms": 222466,
       "name": "Yo te busco",
       "url": "https://open.spotify.com/track/7imETws52ZomXq75WfgUdY"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Operaci\u00f3n Mundial",
+        "url": "https://open.spotify.com/album/13cS6xvlMND2HFSphWWINT"
+      },
+      "artists": [
+        {
+          "name": "Redimi2",
+          "url": "https://open.spotify.com/artist/0WZOmdnCln6FK6GM9e2tGm"
+        },
+        {
+          "name": "Christine D'Clario",
+          "url": "https://open.spotify.com/artist/6JaSyvyg28SHC0Of8YE6M9"
+        }
+      ],
+      "duration_ms": 270186,
+      "name": "El Nombre De Jes\u00fas (feat. Christine D'clario)",
+      "url": "https://open.spotify.com/track/1cMTzjQOTt3wVAbFgTGPYN"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1739,6 +1759,22 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
+        "name": "Por Fin en Casa",
+        "url": "https://open.spotify.com/album/48qi6ZYqYATvWg7HtBYyQs"
+      },
+      "artists": [
+        {
+          "name": "Fuego",
+          "url": "https://open.spotify.com/artist/3F5E6wKnGN6qRjtsF2Z6vt"
+        }
+      ],
+      "duration_ms": 465335,
+      "name": "De Lo M\u00e1s Profundo",
+      "url": "https://open.spotify.com/track/4ldw8AP89yMbSrbJviQxBb"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
         "name": "Jes\u00fas en el Centro (En Vivo)",
         "url": "https://open.spotify.com/album/4vBRmMYDBILOKwtIeXm9EK"
       },
@@ -1767,42 +1803,6 @@
       "duration_ms": 252376,
       "name": "Vives t\u00fa y vivo yo",
       "url": "https://open.spotify.com/track/5BqPdEdpNYFidl7AjMyz9c"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Lo Peor de Mi",
-        "url": "https://open.spotify.com/album/5UFzpt6lNQaxCOI6tVkAsn"
-      },
-      "artists": [
-        {
-          "name": "Onell Diaz",
-          "url": "https://open.spotify.com/artist/0CY3fhkYxiPZh9XCwBeao2"
-        },
-        {
-          "name": "Jay Kalyl",
-          "url": "https://open.spotify.com/artist/0sHeKC0Zcxpz4wOHHE5oJ7"
-        }
-      ],
-      "duration_ms": 280450,
-      "name": "Lo Peor de Mi",
-      "url": "https://open.spotify.com/track/53E2uYu1w4yMbZyh1UD4Hs"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Cuan Gran Amor",
-        "url": "https://open.spotify.com/album/1lhXRDxeKylK9Ljidc9dCN"
-      },
-      "artists": [
-        {
-          "name": "Ingrid Rosario",
-          "url": "https://open.spotify.com/artist/39PYJNgoQuBHjE6LEn3ZdE"
-        }
-      ],
-      "duration_ms": 528800,
-      "name": "Digno Y Santo",
-      "url": "https://open.spotify.com/track/1vsA02g4fNXwTAy9BooYbX"
     }
   ],
   "unique_name": "Cl\u00e1sicos Cristianos",

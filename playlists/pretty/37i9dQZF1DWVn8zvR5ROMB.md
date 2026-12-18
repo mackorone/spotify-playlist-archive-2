@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVn8zvR5ROMB.md) - [plain]
 
 > Country music's latest offerings featuring Kameron Marlowe, Charles Wesley Godwin with Bebe Stockwell, Abbie Callahan with Meels and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 413,771 likes - 106 songs - 5 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 413,799 likes - 106 songs - 5 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -115,4 +115,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVn8zvR5ROMB.md) - [plain]
 | 105 | [Simplest Way](https://open.spotify.com/track/3bskwTN8otD1ghJrChowPI) | [Brendan Walter](https://open.spotify.com/artist/4iaoMQUDk7KmWj6XUFgGat) | [Simplest Way](https://open.spotify.com/album/18UH546GEAJDGBF32YN2Rg) | 3:07 |
 | 106 | [Another Life](https://open.spotify.com/track/4wALPCNaCQZ6v0XRjvcfW3) | [Luke Rob](https://open.spotify.com/artist/6xVnksnC8qln4WUd7Y3muQ) | [Another Life](https://open.spotify.com/album/1eI97OmxVmkJJqqaLc0d4S) | 3:42 |
 
-Snapshot ID: `AAAAAEeaRATt3tq8UIfaOvlXcU3ZbaKu`
+Snapshot ID: `AAAAAMRCBZoc/gz5l6LTryFLukrpnNkf`

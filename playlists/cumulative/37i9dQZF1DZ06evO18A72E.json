@@ -88,10 +88,28 @@
       ],
       "date_added": "2023-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 205752,
       "name": "But It's Better If You Do",
       "url": "https://open.spotify.com/track/2ZqTtndqAZDRAWw2vgZwQK"
+    },
+    {
+      "album": {
+        "name": "A Fever You Can't Sweat Out (20th Anniversary Deluxe)",
+        "url": "https://open.spotify.com/album/1pDZThfhTaBQRa2yDMOr1H"
+      },
+      "artists": [
+        {
+          "name": "Panic! At The Disco",
+          "url": "https://open.spotify.com/artist/20JZFwl6HVl6yg8a4H3ZqK"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205760,
+      "name": "But It's Better If You Do - 2025 Remaster",
+      "url": "https://open.spotify.com/track/7lze8fslIAH0KlH4k3Ol65"
     },
     {
       "album": {
@@ -128,7 +146,7 @@
       ],
       "date_added": "2024-06-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-10",
+      "date_removed": null,
       "duration_ms": 191866,
       "name": "Camisado",
       "url": "https://open.spotify.com/track/2hgkutEHVmJRg7drAJAFHi"

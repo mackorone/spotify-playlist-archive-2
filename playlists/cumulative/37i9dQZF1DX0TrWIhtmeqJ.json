@@ -826,7 +826,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 144089,
       "name": "Ch\u00e9rie",
       "url": "https://open.spotify.com/track/38eDj6t09QQLWfyPWyNK2x"
@@ -1520,6 +1520,24 @@
       "duration_ms": 120000,
       "name": "Facetime",
       "url": "https://open.spotify.com/track/15PJRwSIxYCtG72eS0lP0i"
+    },
+    {
+      "album": {
+        "name": "faded love",
+        "url": "https://open.spotify.com/album/0Qw0sXdNt0EWY6BSvRP4iv"
+      },
+      "artists": [
+        {
+          "name": "RHYN",
+          "url": "https://open.spotify.com/artist/2AoyO95ybHwLeEOgFfje6W"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147465,
+      "name": "faded love",
+      "url": "https://open.spotify.com/track/4N4lNnZJR9jrvx7bMBWLaJ"
     },
     {
       "album": {
@@ -2950,7 +2968,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 220800,
       "name": "mitcham mint",
       "url": "https://open.spotify.com/track/2CaXYXIyrhAVT0LFoQfftL"
@@ -3423,6 +3441,28 @@
     },
     {
       "album": {
+        "name": "One Time",
+        "url": "https://open.spotify.com/album/20KgLZ5WH8GbIqgC17W1ZY"
+      },
+      "artists": [
+        {
+          "name": "Jedz",
+          "url": "https://open.spotify.com/artist/7GrDIhO2PSEwombCXlX3vh"
+        },
+        {
+          "name": "A1 Hunna",
+          "url": "https://open.spotify.com/artist/6I8Dp0MnGILIEfBjrl9YvM"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147435,
+      "name": "One Time",
+      "url": "https://open.spotify.com/track/5LoJeQkQNLjHKXDm8N6L1z"
+    },
+    {
+      "album": {
         "name": "Only Yours For The Moment",
         "url": "https://open.spotify.com/album/2fT2MaN9lZJrtJ6KLfOtqL"
       },
@@ -3452,7 +3492,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 144545,
       "name": "Optical Illusion",
       "url": "https://open.spotify.com/track/00FwCADLSTN9YjORWPjaTL"
@@ -5175,6 +5215,28 @@
     },
     {
       "album": {
+        "name": "Trench Freestyle",
+        "url": "https://open.spotify.com/album/1161pMfQ7I6DF756q047hQ"
+      },
+      "artists": [
+        {
+          "name": "TR",
+          "url": "https://open.spotify.com/artist/4Cxi8PZg3PcYqmHOqw5KXX"
+        },
+        {
+          "name": "Mixtape Madness",
+          "url": "https://open.spotify.com/artist/4ocdD0Bi1syVqLs1GiHqQ9"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 110344,
+      "name": "Trench Freestyle",
+      "url": "https://open.spotify.com/track/2ZxwWlPtFoY6m7k8MxuEFO"
+    },
+    {
+      "album": {
         "name": "Trippin'",
         "url": "https://open.spotify.com/album/42HmHOPTR9tLzYm5pM7Uib"
       },
@@ -5636,7 +5698,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 169846,
       "name": "whine am well ft. onoola-sama",
       "url": "https://open.spotify.com/track/4ybF6GxAkdtcHaW37iKsWu"
@@ -5828,6 +5890,24 @@
       "duration_ms": 124578,
       "name": "Yes, hello?",
       "url": "https://open.spotify.com/track/54l7XfMxrFmmPOrZOmZD0Y"
+    },
+    {
+      "album": {
+        "name": "Zombie Walker",
+        "url": "https://open.spotify.com/album/024V8LJO26XayCnfsMRPWf"
+      },
+      "artists": [
+        {
+          "name": "Deema",
+          "url": "https://open.spotify.com/artist/3SBYl2unJoVzvNIUBC8ftm"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145894,
+      "name": "You beef people they don't know your name",
+      "url": "https://open.spotify.com/track/2RC6o6ADq1OLT2Pj2s0z8X"
     },
     {
       "album": {

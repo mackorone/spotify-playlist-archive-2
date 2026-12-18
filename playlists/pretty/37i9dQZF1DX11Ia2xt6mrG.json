@@ -1,12 +1,12 @@
 {
   "description": "Descubre lo m\u00e1s fresco de la electr\u00f3nica mexicana. Sussie 4 en portada.",
-  "num_followers": 75455,
+  "num_followers": 75460,
   "original_name": "electro mx ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGxW8a7DTVJqUZQhapeH+hRVuTS4",
+  "snapshot_id": "AAAAAEuVy7qXk1RDFrMJOvDcH0VAWO1d",
   "tracks": [
     {
       "added_at": "2026-12-04 06:00:28",
@@ -931,30 +931,6 @@
     {
       "added_at": "2026-12-04 06:00:28",
       "album": {
-        "name": "Derecha la Flecha",
-        "url": "https://open.spotify.com/album/0gmbTKhvRzJEXPw5DSNglp"
-      },
-      "artists": [
-        {
-          "name": "Luis R Conriquez",
-          "url": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8"
-        },
-        {
-          "name": "Tony Aguirre",
-          "url": "https://open.spotify.com/artist/6twEaJ9RPRYiCmWapjG8xh"
-        },
-        {
-          "name": "Deorro",
-          "url": "https://open.spotify.com/artist/6VD4UEUPvtsemqD3mmTqCR"
-        }
-      ],
-      "duration_ms": 200454,
-      "name": "Derecha la Flecha",
-      "url": "https://open.spotify.com/track/1cJZroCncDlIhRoXEilZKz"
-    },
-    {
-      "added_at": "2026-12-04 06:00:28",
-      "album": {
         "name": "Bella",
         "url": "https://open.spotify.com/album/6govxhovGzVddUXNOlA74I"
       },
@@ -975,6 +951,30 @@
       "duration_ms": 188368,
       "name": "Bella",
       "url": "https://open.spotify.com/track/5KA4V0ZJMkz6jpi13Zgk9w"
+    },
+    {
+      "added_at": "2026-12-04 06:00:28",
+      "album": {
+        "name": "Derecha la Flecha",
+        "url": "https://open.spotify.com/album/0gmbTKhvRzJEXPw5DSNglp"
+      },
+      "artists": [
+        {
+          "name": "Luis R Conriquez",
+          "url": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8"
+        },
+        {
+          "name": "Tony Aguirre",
+          "url": "https://open.spotify.com/artist/6twEaJ9RPRYiCmWapjG8xh"
+        },
+        {
+          "name": "Deorro",
+          "url": "https://open.spotify.com/artist/6VD4UEUPvtsemqD3mmTqCR"
+        }
+      ],
+      "duration_ms": 200454,
+      "name": "Derecha la Flecha",
+      "url": "https://open.spotify.com/track/1cJZroCncDlIhRoXEilZKz"
     },
     {
       "added_at": "2026-12-04 06:00:28",
@@ -1127,26 +1127,6 @@
     {
       "added_at": "2026-12-04 06:00:28",
       "album": {
-        "name": "SUSTANCIAS EN MI CORAZON",
-        "url": "https://open.spotify.com/album/0a1zYmCcd5TcBtcNhQS7nK"
-      },
-      "artists": [
-        {
-          "name": "STRANGEHUMAN",
-          "url": "https://open.spotify.com/artist/0MlQeZCQnaFSGv9gRiE1rD"
-        },
-        {
-          "name": "DannyLux",
-          "url": "https://open.spotify.com/artist/6ElqtIfQsAkEYypgfJIjeK"
-        }
-      ],
-      "duration_ms": 196875,
-      "name": "SUSTANCIAS EN MI CORAZON",
-      "url": "https://open.spotify.com/track/1zY3UlKOpFLZJNOYjBI6Ak"
-    },
-    {
-      "added_at": "2026-12-04 06:00:28",
-      "album": {
         "name": "El 100",
         "url": "https://open.spotify.com/album/5u7FM0fN09SgCkZRh7vNin"
       },
@@ -1163,6 +1143,26 @@
       "duration_ms": 178100,
       "name": "El 100",
       "url": "https://open.spotify.com/track/6LSMoKokOy7XfJGkDAhDw5"
+    },
+    {
+      "added_at": "2026-12-04 06:00:28",
+      "album": {
+        "name": "SUSTANCIAS EN MI CORAZON",
+        "url": "https://open.spotify.com/album/0a1zYmCcd5TcBtcNhQS7nK"
+      },
+      "artists": [
+        {
+          "name": "STRANGEHUMAN",
+          "url": "https://open.spotify.com/artist/0MlQeZCQnaFSGv9gRiE1rD"
+        },
+        {
+          "name": "DannyLux",
+          "url": "https://open.spotify.com/artist/6ElqtIfQsAkEYypgfJIjeK"
+        }
+      ],
+      "duration_ms": 196875,
+      "name": "SUSTANCIAS EN MI CORAZON",
+      "url": "https://open.spotify.com/track/1zY3UlKOpFLZJNOYjBI6Ak"
     },
     {
       "added_at": "2026-12-04 06:00:28",
@@ -1203,22 +1203,18 @@
     {
       "added_at": "2026-12-04 06:00:28",
       "album": {
-        "name": "11 y 11",
-        "url": "https://open.spotify.com/album/1iziPL3rTc7gHpndoMEizL"
+        "name": "ADICTO",
+        "url": "https://open.spotify.com/album/4AGy5HEITh2mxlmGnswNyE"
       },
       "artists": [
         {
           "name": "Mario Santander",
           "url": "https://open.spotify.com/artist/4bYye4gNgarsr9PjUuUFrS"
-        },
-        {
-          "name": "matt",
-          "url": "https://open.spotify.com/artist/6p5YTwc0ujpm6YXoy9Wgxy"
         }
       ],
-      "duration_ms": 182222,
-      "name": "11 y 11",
-      "url": "https://open.spotify.com/track/48BBBY6M7BW7rDqIUP8zwc"
+      "duration_ms": 140000,
+      "name": "ADICTO",
+      "url": "https://open.spotify.com/track/2KHyLUWCECWuTmy19158HN"
     },
     {
       "added_at": "2026-12-04 06:00:28",
@@ -1307,18 +1303,22 @@
     {
       "added_at": "2026-12-04 06:00:28",
       "album": {
-        "name": "ADICTO",
-        "url": "https://open.spotify.com/album/4AGy5HEITh2mxlmGnswNyE"
+        "name": "11 y 11",
+        "url": "https://open.spotify.com/album/1iziPL3rTc7gHpndoMEizL"
       },
       "artists": [
         {
           "name": "Mario Santander",
           "url": "https://open.spotify.com/artist/4bYye4gNgarsr9PjUuUFrS"
+        },
+        {
+          "name": "matt",
+          "url": "https://open.spotify.com/artist/6p5YTwc0ujpm6YXoy9Wgxy"
         }
       ],
-      "duration_ms": 140000,
-      "name": "ADICTO",
-      "url": "https://open.spotify.com/track/2KHyLUWCECWuTmy19158HN"
+      "duration_ms": 182222,
+      "name": "11 y 11",
+      "url": "https://open.spotify.com/track/48BBBY6M7BW7rDqIUP8zwc"
     },
     {
       "added_at": "2026-12-04 06:00:28",
@@ -1499,30 +1499,6 @@
     {
       "added_at": "2026-12-04 06:00:28",
       "album": {
-        "name": "Introspectivo",
-        "url": "https://open.spotify.com/album/4MiJHnmMAKU7PGgZNhJHv3"
-      },
-      "artists": [
-        {
-          "name": "Fito Silva",
-          "url": "https://open.spotify.com/artist/4tHa8OTperDggyxlVjnB64"
-        },
-        {
-          "name": "Malo",
-          "url": "https://open.spotify.com/artist/3voOTPDg4JXGVLVWG6wfeb"
-        },
-        {
-          "name": "Japanix",
-          "url": "https://open.spotify.com/artist/0EexJOTm3efMnsUpWXRvRi"
-        }
-      ],
-      "duration_ms": 144000,
-      "name": "Tengo",
-      "url": "https://open.spotify.com/track/4r4KUcTygCmg2fastlinpq"
-    },
-    {
-      "added_at": "2026-12-04 06:00:28",
-      "album": {
         "name": "Media Noche",
         "url": "https://open.spotify.com/album/74f9HcviH7UX3l7S1o914T"
       },
@@ -1547,6 +1523,30 @@
       "duration_ms": 180545,
       "name": "Media Noche",
       "url": "https://open.spotify.com/track/0CIh0LjgagV5JCAQSM1tT3"
+    },
+    {
+      "added_at": "2026-12-04 06:00:28",
+      "album": {
+        "name": "Introspectivo",
+        "url": "https://open.spotify.com/album/4MiJHnmMAKU7PGgZNhJHv3"
+      },
+      "artists": [
+        {
+          "name": "Fito Silva",
+          "url": "https://open.spotify.com/artist/4tHa8OTperDggyxlVjnB64"
+        },
+        {
+          "name": "Malo",
+          "url": "https://open.spotify.com/artist/3voOTPDg4JXGVLVWG6wfeb"
+        },
+        {
+          "name": "Japanix",
+          "url": "https://open.spotify.com/artist/0EexJOTm3efMnsUpWXRvRi"
+        }
+      ],
+      "duration_ms": 144000,
+      "name": "Tengo",
+      "url": "https://open.spotify.com/track/4r4KUcTygCmg2fastlinpq"
     },
     {
       "added_at": "2026-12-04 06:00:28",
@@ -1611,6 +1611,22 @@
     {
       "added_at": "2026-12-04 06:00:28",
       "album": {
+        "name": "Tiempo",
+        "url": "https://open.spotify.com/album/7JxN0bScHWwFHijs5W9ISO"
+      },
+      "artists": [
+        {
+          "name": "Jordy Medina",
+          "url": "https://open.spotify.com/artist/2x1b9kfFgo3WDrjUQFVNnX"
+        }
+      ],
+      "duration_ms": 247500,
+      "name": "Tiempo",
+      "url": "https://open.spotify.com/track/4bksJo9DYSiXhq3fCCvEWd"
+    },
+    {
+      "added_at": "2026-12-04 06:00:28",
+      "album": {
         "name": "Porque La Demora",
         "url": "https://open.spotify.com/album/6zUt368NvVDSN4UCMvGlv7"
       },
@@ -1635,18 +1651,22 @@
     {
       "added_at": "2026-12-04 06:00:28",
       "album": {
-        "name": "Tiempo",
-        "url": "https://open.spotify.com/album/7JxN0bScHWwFHijs5W9ISO"
+        "name": "Certified Freak",
+        "url": "https://open.spotify.com/album/1LNJlhcMUrA8dgsJoZOaNq"
       },
       "artists": [
         {
-          "name": "Jordy Medina",
-          "url": "https://open.spotify.com/artist/2x1b9kfFgo3WDrjUQFVNnX"
+          "name": "Antonio",
+          "url": "https://open.spotify.com/artist/4qnDsfw7MdQUo2IudOKY7H"
+        },
+        {
+          "name": "Tony Dark Eyes",
+          "url": "https://open.spotify.com/artist/3aJBHJUwHkjkGQ4zkG93HP"
         }
       ],
-      "duration_ms": 247500,
-      "name": "Tiempo",
-      "url": "https://open.spotify.com/track/4bksJo9DYSiXhq3fCCvEWd"
+      "duration_ms": 179280,
+      "name": "Certified Freak",
+      "url": "https://open.spotify.com/track/2sXYi442xhcMIBt1X1KpH8"
     },
     {
       "added_at": "2026-12-04 06:00:28",
@@ -1683,26 +1703,6 @@
       "duration_ms": 338181,
       "name": "Living on Video - The Wookies Remix",
       "url": "https://open.spotify.com/track/2JGthAWXjnTVQK8cwhvftv"
-    },
-    {
-      "added_at": "2026-12-04 06:00:28",
-      "album": {
-        "name": "Certified Freak",
-        "url": "https://open.spotify.com/album/1LNJlhcMUrA8dgsJoZOaNq"
-      },
-      "artists": [
-        {
-          "name": "Antonio",
-          "url": "https://open.spotify.com/artist/4qnDsfw7MdQUo2IudOKY7H"
-        },
-        {
-          "name": "Tony Dark Eyes",
-          "url": "https://open.spotify.com/artist/3aJBHJUwHkjkGQ4zkG93HP"
-        }
-      ],
-      "duration_ms": 179280,
-      "name": "Certified Freak",
-      "url": "https://open.spotify.com/track/2sXYi442xhcMIBt1X1KpH8"
     },
     {
       "added_at": "2026-12-04 06:00:28",
@@ -1823,6 +1823,22 @@
     {
       "added_at": "2026-12-04 06:00:28",
       "album": {
+        "name": "999 (Goer)",
+        "url": "https://open.spotify.com/album/1OVXU74d1lygEMbdTxEuBb"
+      },
+      "artists": [
+        {
+          "name": "Remp",
+          "url": "https://open.spotify.com/artist/1xOk6ncnlNdMeSnLLLoMSa"
+        }
+      ],
+      "duration_ms": 160857,
+      "name": "999 (Goer)",
+      "url": "https://open.spotify.com/track/17naw7wiDD3bL2ePAIrIVk"
+    },
+    {
+      "added_at": "2026-12-04 06:00:28",
+      "album": {
         "name": "PARA VERTE",
         "url": "https://open.spotify.com/album/1InMNFAS0rjh8W6MA5rFiz"
       },
@@ -1839,22 +1855,6 @@
       "duration_ms": 182812,
       "name": "PARA VERTE",
       "url": "https://open.spotify.com/track/16NXoBUOXnEknxaaWoyDKv"
-    },
-    {
-      "added_at": "2026-12-04 06:00:28",
-      "album": {
-        "name": "999 (Goer)",
-        "url": "https://open.spotify.com/album/1OVXU74d1lygEMbdTxEuBb"
-      },
-      "artists": [
-        {
-          "name": "Remp",
-          "url": "https://open.spotify.com/artist/1xOk6ncnlNdMeSnLLLoMSa"
-        }
-      ],
-      "duration_ms": 160857,
-      "name": "999 (Goer)",
-      "url": "https://open.spotify.com/track/17naw7wiDD3bL2ePAIrIVk"
     }
   ],
   "unique_name": "electro mx ",

@@ -461,6 +461,24 @@
     },
     {
       "album": {
+        "name": "Back To U",
+        "url": "https://open.spotify.com/album/6NULTZO2xB7eJbr2nargGo"
+      },
+      "artists": [
+        {
+          "name": "runThis",
+          "url": "https://open.spotify.com/artist/0vppaWfrkLPKrb7GJBTjWY"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202038,
+      "name": "Back To U",
+      "url": "https://open.spotify.com/track/7IcgvSCAHWBIa0UUPlxZwA"
+    },
+    {
+      "album": {
         "name": "The Ringmaster",
         "url": "https://open.spotify.com/album/30uB4Apy4yJgDSfE7xyA6n"
       },
@@ -2600,7 +2618,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 168246,
       "name": "In and Out",
       "url": "https://open.spotify.com/track/0FdsOI6PEXK2zsZVShpG24"
@@ -2780,6 +2798,24 @@
       "duration_ms": 242500,
       "name": "Karibu",
       "url": "https://open.spotify.com/track/6jTbKd7VnhCt5qxyWTdak7"
+    },
+    {
+      "album": {
+        "name": "Keep on Falling",
+        "url": "https://open.spotify.com/album/72eum9w3sgEnJTjwU1Mhtt"
+      },
+      "artists": [
+        {
+          "name": "OBS",
+          "url": "https://open.spotify.com/artist/5pT9S3KV5SqnzKHpSYf3ko"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187354,
+      "name": "Keep on Falling",
+      "url": "https://open.spotify.com/track/14fMbP1HXu5YgEbUBA8Dml"
     },
     {
       "album": {
@@ -3648,7 +3684,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 205063,
       "name": "Palm Of Your Hands",
       "url": "https://open.spotify.com/track/2tYfPquoioikwqPSIotQAf"
@@ -4519,6 +4555,24 @@
     },
     {
       "album": {
+        "name": "Sweet About Me",
+        "url": "https://open.spotify.com/album/3vQW0DCBvqdhMzkz8QEN7L"
+      },
+      "artists": [
+        {
+          "name": "BOVSKI",
+          "url": "https://open.spotify.com/artist/3MWeawb18cHiDxt4ip7GY9"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156000,
+      "name": "Sweet About Me",
+      "url": "https://open.spotify.com/track/7xu4tV2YDKy6yseGdygaKb"
+    },
+    {
+      "album": {
         "name": "Talk To You (ft. 54 Ultra)",
         "url": "https://open.spotify.com/album/374Z5kI6lNCztQV7HItzUJ"
       },
@@ -4802,7 +4856,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 139180,
       "name": "Thong Song",
       "url": "https://open.spotify.com/track/5u5cIfqWGgGUzGIErHoPPn"

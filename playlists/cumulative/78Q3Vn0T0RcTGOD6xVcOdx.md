@@ -4,7 +4,7 @@
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-526 songs - 1 day 6 hr 9 min
+528 songs - 1 day 6 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -182,6 +182,7 @@
 | [FREAK](https://open.spotify.com/track/57xFboqhIKfV73qGa0uFuL) | [Gugú](https://open.spotify.com/artist/31A1phedmHXdiJ6MnKaSHE) | [FREAK](https://open.spotify.com/album/7vo1oZdkr3gnqwAlcIPLdx) | 3:21 | 2025-08-20 | 2026-04-06 |
 | [Free](https://open.spotify.com/track/6OqjQaWodDidWdfXJSsHqO) | [Ricksta1](https://open.spotify.com/artist/6kmGSbY8x1RN8yhXGqMfUF) | [Free](https://open.spotify.com/album/5B1dxyXlquh79BqGRUmh49) | 1:37 | 2026-06-09 | 2026-10-08 |
 | [Frenemy \- Remastered](https://open.spotify.com/track/3fWUBDVnpUx1Y5HBmbDhtj) | [K.king k.o.g](https://open.spotify.com/artist/2WYVc5e1ujeNvAbr47o91E) | [Frenemy](https://open.spotify.com/album/2lmI2odd7Esh92NsGs9zis) | 2:55 | 2026-11-18 | 2026-12-10 |
+| [Friendship Betrayal](https://open.spotify.com/track/5iXpvyKPyu7WIC9eP3Yqai) | [Rap Sushi](https://open.spotify.com/artist/5vDk7N327pqe96MAH47OQd) | [Friendship Betrayal](https://open.spotify.com/album/2TlocFWeS9EUwJoF1xMerm) | 4:00 | 2026-12-17 |  |
 | [Fuck Your Love](https://open.spotify.com/track/2NXOaxLcpHKn6WWPv0PUW7) | [John J](https://open.spotify.com/artist/2xk0HMSIRmLN1K6qddinjd) | [Fuck Your Love](https://open.spotify.com/album/6K4c9MiGqYsvzckVHE46Rp) | 3:57 | 2026-12-06 |  |
 | [Fuego](https://open.spotify.com/track/1fCFjHamH9I3w9Qd32vjW3) | [Chicoselfie](https://open.spotify.com/artist/2jiH07cfJhSjf95VGyJsrR) | [Fuego](https://open.spotify.com/album/6L2AarSy8Spgw3TejARFBN) | 5:00 | 2026-02-09 | 2026-04-06 |
 | [Fuera de Control](https://open.spotify.com/track/1U07pG0CtXIqSPFxgsK2ar) | [Nico Wang](https://open.spotify.com/artist/4g89i0erqfKJe64n6wkOX8) | [Fuera de Control](https://open.spotify.com/album/0NPpGRge0wJIhrnYfHSRtb) | 3:21 | 2025-03-13 | 2026-04-06 |
@@ -394,6 +395,7 @@
 | [Reverie](https://open.spotify.com/track/2TSqs1vjEz7dqyM47NndAU) | [Ultra Funkular Sound](https://open.spotify.com/artist/0JTRg5WSk5K5E2GBRZzRVN) | [Luminate](https://open.spotify.com/album/2OHUOs8mWIoAvWLSldl4N9) | 3:48 | 2026-11-27 |  |
 | [Rhythm & Blues \(New Season\)](https://open.spotify.com/track/3AUH7mEwqFS31QGsmjpCAN) | [Majorrr](https://open.spotify.com/artist/1ASx98978V6Mfzm8CByHTq) | [Rhythm & Blues \(New Season\)](https://open.spotify.com/album/3hBuhqOk6P2lsDIpFkreXu) | 3:06 | 2026-11-26 |  |
 | [Rise](https://open.spotify.com/track/1MndG3N2bAbEBnrvqDcurV) | [Vann's Nebula](https://open.spotify.com/artist/3weSFV7MGGpEDX60DTEzlM) | [Archive](https://open.spotify.com/album/1fG3rsdIsT9i2ysubVZQAH) | 4:03 | 2025-01-26 | 2026-06-12 |
+| [Rise up and Stand](https://open.spotify.com/track/7ht8UUs0YO5bhRajnf3nSV) | [remigius bwemero](https://open.spotify.com/artist/3L70GuiTHw1W15ulZL2Mb1) | [Rise up and Stand](https://open.spotify.com/album/5WJnQOsna3R7St5Zpo6QB3) | 2:41 | 2026-12-17 |  |
 | [Rock Sanctuary](https://open.spotify.com/track/35kNF9R4vmn728iWoSC6dT) | [RoberWiz](https://open.spotify.com/artist/4s7i7GgPIAl0IIlXzHJCrJ) | [Guitar World](https://open.spotify.com/album/7H0EPY28bJjoOFi6OeES08) | 3:25 | 2026-09-15 |  |
 | [ROSALEA](https://open.spotify.com/track/34XZnD0LcAUmj6IbD8U518) | [Yaw Bruno](https://open.spotify.com/artist/5H8FFHJxmTGEQkKhQIcVvv), [Pauline](https://open.spotify.com/artist/2cpiRrUkMRJ7gNkWgp1UjY) | [ROSALEA](https://open.spotify.com/album/2V3o8x2lIaY71ugOaLVn40) | 2:47 | 2026-11-20 | 2026-12-12 |
 | [Rumors](https://open.spotify.com/track/7uCQX8i4AV3SMRRVoRdgT0) | [Therese Ulvan](https://open.spotify.com/artist/24qdEK31HZjFC6s7B9lOSn) | [I Am](https://open.spotify.com/album/7GuFnDLxZARv8CN2PnKDwJ) | 3:58 | 2025-02-01 | 2026-06-12 |

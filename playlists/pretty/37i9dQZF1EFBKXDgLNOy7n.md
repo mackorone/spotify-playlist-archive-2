@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBKXDgLNOy7n.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/1uu0bFedEiZmJYPoqdB6uH">Shane MacGowan</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 70 likes - 104 songs - 5 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 75 likes - 104 songs - 5 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -65,8 +65,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBKXDgLNOy7n.md) - [plain]
 | 55 | [Kitty](https://open.spotify.com/track/3nsiigmka0SsH45ALBiwrH) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Red Roses for Me \(Expanded Edition\)](https://open.spotify.com/album/34iDTYlDC64HeosvJQ3VhK) | 4:26 |
 | 56 | [Roddy McCorley](https://open.spotify.com/track/7mLTZ9v9ENc4Q1H5fFCtoy) | [Shane MacGowan & The Popes](https://open.spotify.com/artist/2gRhYk5tJ3cGg63VmgUemN) | [The Snake](https://open.spotify.com/album/5IUy3DAYY40WTZFSbi5j5u) | 2:20 |
 | 57 | [Sea Shanty](https://open.spotify.com/track/2U3Uw1qIWag3Abox1wRiHQ) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Red Roses for Me \(Expanded Edition\)](https://open.spotify.com/album/34iDTYlDC64HeosvJQ3VhK) | 2:24 |
-| 58 | [Donegal Express](https://open.spotify.com/track/7nBUWvlsKBGh5OZ4TmzlRG) | [Shane MacGowan & The Popes](https://open.spotify.com/artist/2gRhYk5tJ3cGg63VmgUemN) | [The Snake](https://open.spotify.com/album/5IUy3DAYY40WTZFSbi5j5u) | 3:00 |
-| 59 | [The Snake With The Eyes Of Garnet](https://open.spotify.com/track/0ErnCKfQ8MlmhPorxXgY7P) | [Shane MacGowan & The Popes](https://open.spotify.com/artist/2gRhYk5tJ3cGg63VmgUemN) | [The Snake](https://open.spotify.com/album/5IUy3DAYY40WTZFSbi5j5u) | 3:42 |
+| 58 | [The Snake With The Eyes Of Garnet](https://open.spotify.com/track/0ErnCKfQ8MlmhPorxXgY7P) | [Shane MacGowan & The Popes](https://open.spotify.com/artist/2gRhYk5tJ3cGg63VmgUemN) | [The Snake](https://open.spotify.com/album/5IUy3DAYY40WTZFSbi5j5u) | 3:42 |
+| 59 | [Donegal Express](https://open.spotify.com/track/7nBUWvlsKBGh5OZ4TmzlRG) | [Shane MacGowan & The Popes](https://open.spotify.com/artist/2gRhYk5tJ3cGg63VmgUemN) | [The Snake](https://open.spotify.com/album/5IUy3DAYY40WTZFSbi5j5u) | 3:00 |
 | 60 | [Boat Train](https://open.spotify.com/track/5Kuglr8ap52y0XdhH2te3O) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Peace and Love \(Expanded Edition\)](https://open.spotify.com/album/3tXDO01loDIUNfOWqBK4XD) | 2:41 |
 | 61 | [Aisling](https://open.spotify.com/track/6s02qZxjxg4283vVxLmggj) | [Shane MacGowan & The Popes](https://open.spotify.com/artist/2gRhYk5tJ3cGg63VmgUemN) | [The Snake](https://open.spotify.com/album/5IUy3DAYY40WTZFSbi5j5u) | 2:58 |
 | 62 | [The Rising Of The Moon](https://open.spotify.com/track/5m95UUqJ51b11dxhGvKoOj) | [Shane MacGowan & The Popes](https://open.spotify.com/artist/2gRhYk5tJ3cGg63VmgUemN) | [The Snake](https://open.spotify.com/album/5IUy3DAYY40WTZFSbi5j5u) | 2:28 |
@@ -113,4 +113,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBKXDgLNOy7n.md) - [plain]
 | 103 | [Jukebox](https://open.spotify.com/track/0NDw8k6zPWHrwnt44UiqpP) | [The Popes](https://open.spotify.com/artist/6UXBk0CSeNtXrU0Wdk02uR) | [Holloway Boulevard](https://open.spotify.com/album/2BmBfwSRZDR0lASzmmgd29) | 3:04 |
 | 104 | [The Recruiting Sergeant](https://open.spotify.com/track/7HFnL3qiZEXSPfsyAQOkiL) | [ReGael](https://open.spotify.com/artist/5ASDQpBDLlyOOVBIb7GrWe) | [Coastlines](https://open.spotify.com/album/7sOkvlVTIH003fO40bdB6z) | 2:23 |
 
-Snapshot ID: `AckfygAAAAD4vrkqZXIxfTDLnIdOLZXB`
+Snapshot ID: `AcklLgAAAABZLr17DC+Dmwn1CGpc7ma1`

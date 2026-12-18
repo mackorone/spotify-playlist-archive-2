@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6Adf5JEwIPs.md) - [plain]
 
 > Lo más nuevo de la Música Mexicana\. Cover: Tombochio 📸
 
-[Spotify](https://open.spotify.com/user/spotify) - 730,660 likes - 60 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 730,714 likes - 60 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6Adf5JEwIPs.md) - [plain]
 | 59 | [Triplico](https://open.spotify.com/track/6TXyeFGirVUB134vuYlERn) | [DobleFilo](https://open.spotify.com/artist/7GngFO995uQKPXfSdyLyPF), [Mando](https://open.spotify.com/artist/5je9bD2UleIqUBGMNnFyPc) | [Triplico](https://open.spotify.com/album/0lYTjc4nF6RhHj1frW9xA5) | 2:33 |
 | 60 | [Tu Carcel](https://open.spotify.com/track/7kj6FKJWg1AA0HOLwKOnde) | [Grupo Manda Más](https://open.spotify.com/artist/14JjO7n7MEIrWTfxI05Ky2) | [Tu Carcel](https://open.spotify.com/album/5Wj3ab9I6WUKM9MtnSxR5R) | 3:22 |
 
-Snapshot ID: `AAAAABIpLBM12n5j/A2dTEolljHR7Xen`
+Snapshot ID: `AAAAAG7E6glFxhPWaxbqKd9SFcxMekGr`

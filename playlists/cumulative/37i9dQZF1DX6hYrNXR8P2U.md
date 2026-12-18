@@ -2,9 +2,9 @@
 
 ### [ALT/AR](https://open.spotify.com/playlist/37i9dQZF1DX6hYrNXR8P2U)
 
-> Sunlid en portada.
+> Viuda Federal en portada.
 
-817 songs - 1 day 18 hr 49 min
+818 songs - 1 day 18 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -467,7 +467,7 @@
 | [MUJERÓN](https://open.spotify.com/track/6CuJ3x3YAmCgnZ1WgOJJzP) | [DAAZ](https://open.spotify.com/artist/3EmNguRllf32GJRqIKnD0C) | [MUJERÓN](https://open.spotify.com/album/04VxIltPcGNbJBEWocFoQS) | 2:54 | 2024-08-16 | 2025-04-12 |
 | [mutar la piel](https://open.spotify.com/track/3c6htQWeWgxzXYVrqg2ABk) | [Alejo y Valentin](https://open.spotify.com/artist/18e0X2rB92SDmDYGCFTGum), [Aluhé](https://open.spotify.com/artist/5reGHhq0cPEOW5nYDj1Dge) | [mutar la piel](https://open.spotify.com/album/3FpUrtVBDvGQKwzvFqOkMd) | 2:53 | 2024-01-04 | 2024-02-02 |
 | [Muévelo](https://open.spotify.com/track/2c7p5U1ci0a6sFj7C3KPGv) | [Ana Tijoux](https://open.spotify.com/artist/40JMTpVRUw90SrN4pFA6Mz), [Hordatoj](https://open.spotify.com/artist/6EQAbr4kKwE4EaGBzUpONu) | [Muévelo](https://open.spotify.com/album/72FTAp6DD98dDO9kiQDHYP) | 3:09 | 2025-02-21 | 2025-05-30 |
-| [Mystica!](https://open.spotify.com/track/5zaQp9y2PVJv8sNa9vnfll) | [Trucha](https://open.spotify.com/artist/5fsk587VCGq4VWwPyCW9rW) | [Ilusiones de Amor](https://open.spotify.com/album/1S692zlCrtcSsgeG0Yk5zz) | 2:41 | 2026-05-29 |  |
+| [Mystica!](https://open.spotify.com/track/5zaQp9y2PVJv8sNa9vnfll) | [Trucha](https://open.spotify.com/artist/5fsk587VCGq4VWwPyCW9rW) | [Ilusiones de Amor](https://open.spotify.com/album/1S692zlCrtcSsgeG0Yk5zz) | 2:41 | 2026-05-29 | 2026-12-18 |
 | [Máquinas de hacer todo al mismo tiempo](https://open.spotify.com/track/6zkasCD1K9iC4r5thyK6ti) | [Mariana Michi](https://open.spotify.com/artist/31eAzxn0H5U0iAzTokpYBR), [Ezequiel Kronenberg](https://open.spotify.com/artist/6jE1b5c4opfPzbks4xlqUx), [Nicolas Btesh](https://open.spotify.com/artist/59cMFtA14UADX5IMmEap2p) | [NUNCA DA IGUAL](https://open.spotify.com/album/2UcHsnLUckF2ldX7LKuyLu) | 3:39 | 2023-10-13 | 2023-11-11 |
 | [MÍRAME](https://open.spotify.com/track/2FbliBnHK0CfTkFYCIKl6E) | [Fiah](https://open.spotify.com/artist/6UKNGNdyAMQo1SepZHMzH5) | [MÍRAME](https://open.spotify.com/album/2lzdStYSek9wE3AJFEjiui) | 3:10 | 2026-11-06 |  |
 | [MÚSICA](https://open.spotify.com/track/5xOUeU0GpbfgJkJC13pLv4) | [planta](https://open.spotify.com/artist/5RdWxvvyhOcNMva8aeqb9E), [SIMONA](https://open.spotify.com/artist/7H7hLNfP9MzG8mt2A3s7nT), [Anyi](https://open.spotify.com/artist/4X3jL5rTrxMobkSxezJ6SD) | [MÚSICA](https://open.spotify.com/album/1lVMp9YJIYoKnZwbDnME1x) | 3:17 | 2024-03-01 | 2024-03-23 |
@@ -803,6 +803,7 @@
 | [ya está, ya fue :\(](https://open.spotify.com/track/6VyAoyV8ZTH7LGCrrlfNoA) | [Clara Cava](https://open.spotify.com/artist/5bOm9wAui94GDhPOCKgmhY) | [ya está, ya fue :\(](https://open.spotify.com/album/6fvSV5TC6POgSYhMvZAqkV) | 3:05 | 2024-05-31 | 2024-10-05 |
 | [Ya lo sabemos](https://open.spotify.com/track/2IAERyyXkVlVB2y5fCyMEC) | [Árbol](https://open.spotify.com/artist/6OO01j5rLKCyPg4i3FuzIT), [Sebastián Teysera](https://open.spotify.com/artist/4TidDyz02XtlA9d32j1ZYK) | [Ya lo sabemos](https://open.spotify.com/album/6Iinc2JYChVvpVELnjMZYl) | 2:37 | 2024-09-27 | 2024-11-23 |
 | [Ya Me Vencí](https://open.spotify.com/track/6y6WWTwj1p8ByI7xTAGGlV) | [Catalina Ammaturo](https://open.spotify.com/artist/2qDGiovKpP5yS5jD2WfH7a) | [Ya Me Vencí](https://open.spotify.com/album/73hOaQpC4uWD8iMJV6PODY) | 3:37 | 2026-09-25 |  |
+| [Ya Nadie Quiere Hablar De Amor](https://open.spotify.com/track/1kR9X7920LMozEU75CLm7c) | [Viuda Federal](https://open.spotify.com/artist/0P66TdA6UAEVqjz6P9xNZl) | [Ya Nadie Quiere Hablar De Amor](https://open.spotify.com/album/7qzN1Vh8IzkRkIk9tC5ZvZ) | 4:46 | 2026-12-18 |  |
 | [YA NO TENGO MIEDO](https://open.spotify.com/track/74ItblPOdj5dPv8Q77CR5n) | [Paula Prieto](https://open.spotify.com/artist/03ZdCrkA0RaY3tslOLbSTl) | [TEMPORAL, LP.](https://open.spotify.com/album/6ITfMwpGDKVTzl16mMXvYN) | 3:32 | 2026-04-24 | 2026-08-22 |
 | [Yanina](https://open.spotify.com/track/3ERN9saVeg8WeMe8m48Spd) | [La Valenti](https://open.spotify.com/artist/2zYHS7xFegFvlEYsOf6cYZ), [Clara Cava](https://open.spotify.com/artist/5bOm9wAui94GDhPOCKgmhY) | [Yanina](https://open.spotify.com/album/0qdCj5u3smxdwDTMVUUhGZ) | 2:58 | 2025-02-21 | 2026-10-16 |
 | [Yegua](https://open.spotify.com/track/1g5e3TeiR729trUSWY5BBa) | [Lali](https://open.spotify.com/artist/22P1OY4TRFRwhP0q29loQ8) | [Spotify Singles](https://open.spotify.com/album/3sjYvK0dmsaQSqQZR5Tn51) | 2:43 | 2023-10-13 | 2024-06-01 |

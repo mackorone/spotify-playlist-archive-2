@@ -7471,6 +7471,24 @@
     },
     {
       "album": {
+        "name": "Love Around Us",
+        "url": "https://open.spotify.com/album/7dAuMd51H3INyQvUfy3nmL"
+      },
+      "artists": [
+        {
+          "name": "Goldana",
+          "url": "https://open.spotify.com/artist/5qxFrVV26X1IFNzeaDl9Cw"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131703,
+      "name": "Love Around Us",
+      "url": "https://open.spotify.com/track/6nQtlPF9msDK2hXXIkA3lm"
+    },
+    {
+      "album": {
         "name": "Love of My Life",
         "url": "https://open.spotify.com/album/10mjFWOlFE2Vr0ZrgPNXYZ"
       },

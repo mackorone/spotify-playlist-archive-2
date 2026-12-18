@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 109331,
+  "num_followers": 109342,
   "original_name": "This Is Andre Hazes",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAABZZppiDYMMJPKCqzjlQJUy",
+  "snapshot_id": "ayHUgAAAAACmG7Q5IK1SaNJMJvdQSTf8",
   "tracks": [
     {
       "added_at": null,
@@ -367,6 +367,38 @@
     {
       "added_at": null,
       "album": {
+        "name": "N Vriend",
+        "url": "https://open.spotify.com/album/12SKNd3eWiv0LAqHGEmJwb"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "duration_ms": 297333,
+      "name": "'n Vriend",
+      "url": "https://open.spotify.com/track/08uynYGHmW0iPtuiQkrQM5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Liefde, Leven, Geven",
+        "url": "https://open.spotify.com/album/2qiU6dDOf76eL1Py7zfqvi"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "duration_ms": 251306,
+      "name": "Als Je Alles Weet",
+      "url": "https://open.spotify.com/track/5kp7N9D8kbw3ig9jvp5oe7"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Zomer In M'n Bol (feat. Andr\u00e9 Hazes)",
         "url": "https://open.spotify.com/album/0icN1DUr8DrI9W58Sc3DyH"
       },
@@ -391,38 +423,6 @@
       "duration_ms": 152285,
       "name": "Zomer In M'n Bol (feat. Andr\u00e9 Hazes)",
       "url": "https://open.spotify.com/track/4pPsZePbOzRPERqPYupISb"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Liefde, Leven, Geven",
-        "url": "https://open.spotify.com/album/2qiU6dDOf76eL1Py7zfqvi"
-      },
-      "artists": [
-        {
-          "name": "Andre Hazes",
-          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
-        }
-      ],
-      "duration_ms": 251306,
-      "name": "Als Je Alles Weet",
-      "url": "https://open.spotify.com/track/5kp7N9D8kbw3ig9jvp5oe7"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "N Vriend",
-        "url": "https://open.spotify.com/album/12SKNd3eWiv0LAqHGEmJwb"
-      },
-      "artists": [
-        {
-          "name": "Andre Hazes",
-          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
-        }
-      ],
-      "duration_ms": 297333,
-      "name": "'n Vriend",
-      "url": "https://open.spotify.com/track/08uynYGHmW0iPtuiQkrQM5"
     },
     {
       "added_at": null,
@@ -639,8 +639,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Alleen Met Jou",
-        "url": "https://open.spotify.com/album/7FHnCZ6jfC0iJ0FiZosHhL"
+        "name": "Kleine Jongen",
+        "url": "https://open.spotify.com/album/3bFmAoee6ezDnTaWMP7USl"
       },
       "artists": [
         {
@@ -648,9 +648,9 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 244106,
-      "name": "Al Jouw Woorden Zijn Teveel",
-      "url": "https://open.spotify.com/track/6AmRofHZG72v4ATIsD8Rj1"
+      "duration_ms": 195160,
+      "name": "Het Hoeft Niet Meer",
+      "url": "https://open.spotify.com/track/0c5LO2LA2m94FKEVRCje6B"
     },
     {
       "added_at": null,
@@ -671,8 +671,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Kleine Jongen",
-        "url": "https://open.spotify.com/album/3bFmAoee6ezDnTaWMP7USl"
+        "name": "Alleen Met Jou",
+        "url": "https://open.spotify.com/album/7FHnCZ6jfC0iJ0FiZosHhL"
       },
       "artists": [
         {
@@ -680,9 +680,9 @@
           "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
         }
       ],
-      "duration_ms": 195160,
-      "name": "Het Hoeft Niet Meer",
-      "url": "https://open.spotify.com/track/0c5LO2LA2m94FKEVRCje6B"
+      "duration_ms": 244106,
+      "name": "Al Jouw Woorden Zijn Teveel",
+      "url": "https://open.spotify.com/track/6AmRofHZG72v4ATIsD8Rj1"
     },
     {
       "added_at": null,

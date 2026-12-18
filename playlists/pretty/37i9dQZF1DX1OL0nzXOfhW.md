@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OL0nzXOfhW.md) - [plain]
 | 49 | [一次](https://open.spotify.com/track/30I3omvARxPEULwmr5ilw7) | [Teddy Fan](https://open.spotify.com/artist/2xcfjDx4F8seDu5jN0geQH) | [一次](https://open.spotify.com/album/7sQYwOyv8v07cOQk7NuuHG) | 3:51 |
 | 50 | [MR\. SMILE](https://open.spotify.com/track/3ez7xQy4UKDqnCPz0q6cxc) | [The Hertz](https://open.spotify.com/artist/7fzX9P6uA9rnaPvp4QRD1b) | [MR\. SMILE](https://open.spotify.com/album/66P2RDdsOcRXDrDLVW5rhR) | 3:48 |
 
-Snapshot ID: `AAAAALdKM8z6zo6Yr7POSXhl0ZdOKfRq`
+Snapshot ID: `AAAAAFLAQeoS7rJQ7lBTJdFes169Pwvo`

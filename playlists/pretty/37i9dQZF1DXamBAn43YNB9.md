@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXamBAn43YNB9.md) - [plain]
 
 > Craving that crisp country air? These low\-key Country songs will take you there.
 
-[Spotify](https://open.spotify.com/user/spotify) - 125,447 likes - 75 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 125,455 likes - 75 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXamBAn43YNB9.md) - [plain]
 | 74 | [Time and Time](https://open.spotify.com/track/3Tan5fh482vHF6xljNkjDi) | [Harry Foxton](https://open.spotify.com/artist/1uwBZt6T6d0lvEf1FCYGnf) | [Time and Time](https://open.spotify.com/album/6c5ReXoe6cXdi6ImOQnrEw) | 3:06 |
 | 75 | [A Country Heart Can](https://open.spotify.com/track/7HYok2NXE23LtYygubuvIO) | [Max Jackson](https://open.spotify.com/artist/6uxoiISyynknybWW6SQrTe) | [A Country Heart Can](https://open.spotify.com/album/18ly6QslPPTJFkE5XBwjmS) | 3:43 |
 
-Snapshot ID: `AAAAANaQ56CT4epdwihl9VUMP8lTShX/`
+Snapshot ID: `AAAAAIeQ63LfoGiwCCnXFGmJpXz5NGOG`

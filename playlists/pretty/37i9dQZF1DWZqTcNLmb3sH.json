@@ -1,12 +1,12 @@
 {
   "description": "Check out the latest hits from Sandalwood!\nCover : Anna from Mexico",
-  "num_followers": 77433,
+  "num_followers": 77448,
   "original_name": "Latest Kannada",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAC2SugI1yo6qjkVmZ6VSRADNZJl/",
+  "snapshot_id": "AAAAAOtPXs4EaUnyNnQMzAG2r/oziq5G",
   "tracks": [
     {
       "added_at": "2026-12-04 10:50:32",
@@ -177,6 +177,34 @@
       "url": "https://open.spotify.com/track/73d95qeUlzksnJt5B6n7Gb"
     },
     {
+      "added_at": "2026-12-17 08:41:05",
+      "album": {
+        "name": "Neene Modalu (From \"Partner\")",
+        "url": "https://open.spotify.com/album/6WxRMoGWXm57fgzYB3ZGxD"
+      },
+      "artists": [
+        {
+          "name": "Nakul Abhyankar",
+          "url": "https://open.spotify.com/artist/45dUPHFa2AoC4lqFTcPmiD"
+        },
+        {
+          "name": "Pramod Maravanthe",
+          "url": "https://open.spotify.com/artist/2Rb3KxyRqgU3Wa8hGQaIIr"
+        },
+        {
+          "name": "Sonu Nigam",
+          "url": "https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2"
+        },
+        {
+          "name": "Prithwi Bhat",
+          "url": "https://open.spotify.com/artist/3oHfvwbDQywYV2Kh2Cvr21"
+        }
+      ],
+      "duration_ms": 237229,
+      "name": "Neene Modalu (From \"Partner\")",
+      "url": "https://open.spotify.com/track/6n4vUp7dLp14cyR8h5cJDx"
+    },
+    {
       "added_at": "2026-12-08 06:50:36",
       "album": {
         "name": "Suryodaya (From \"My BABY\")",
@@ -311,6 +339,34 @@
       "duration_ms": 75284,
       "name": "Edeyolageye Edebidadeye (From \"Premada Oorali\")",
       "url": "https://open.spotify.com/track/7MZUWD3R59QJbWLYpcqakA"
+    },
+    {
+      "added_at": "2026-12-17 08:41:05",
+      "album": {
+        "name": "Chanda Nee (From \"Samudra Manthana\")",
+        "url": "https://open.spotify.com/album/2wtm8Wzeij9n1Yrt7QCVUv"
+      },
+      "artists": [
+        {
+          "name": "Nishanth Madhugiri",
+          "url": "https://open.spotify.com/artist/0ieoLKB903WchqG1yOpqVb"
+        },
+        {
+          "name": "Trilok Trivikrama",
+          "url": "https://open.spotify.com/artist/6MTe5fJI1DmWQXzfh9KHhw"
+        },
+        {
+          "name": "Manoj Chandrakanth",
+          "url": "https://open.spotify.com/artist/6gFsY0t3KNzjlNeGk4nbaJ"
+        },
+        {
+          "name": "Siddhartha Belmannu",
+          "url": "https://open.spotify.com/artist/0M0qOys6eONaDvSRKNwKWc"
+        }
+      ],
+      "duration_ms": 199800,
+      "name": "Chanda Nee (From \"Samudra Manthana\")",
+      "url": "https://open.spotify.com/track/158rzrSnTZMjDwvGHDS8IP"
     },
     {
       "added_at": "2026-12-04 07:27:19",
@@ -2319,54 +2375,6 @@
       "duration_ms": 186124,
       "name": "Madhurege Hodanu Madhava (From \"Bhavantara\")",
       "url": "https://open.spotify.com/track/2sL3n6ZxCDTHX2hiC0r98M"
-    },
-    {
-      "added_at": "2026-09-28 11:30:28",
-      "album": {
-        "name": "Shivanna Anthem (From \"Bail\")",
-        "url": "https://open.spotify.com/album/0Sv00veNPFe96uquhu3bHc"
-      },
-      "artists": [
-        {
-          "name": "B. Ajaneesh Loknath",
-          "url": "https://open.spotify.com/artist/3PjvC3vaZ6wh5FK6PZ4Dd5"
-        },
-        {
-          "name": "Aniruddha Sastry",
-          "url": "https://open.spotify.com/artist/4eBhDqKsVw41KLAgusBZPa"
-        },
-        {
-          "name": "Trilok Trivikrama",
-          "url": "https://open.spotify.com/artist/6MTe5fJI1DmWQXzfh9KHhw"
-        }
-      ],
-      "duration_ms": 181714,
-      "name": "Shivanna Anthem (From \"Bail\")",
-      "url": "https://open.spotify.com/track/2WEGZF77EAl5UaifButQXh"
-    },
-    {
-      "added_at": "2026-09-28 11:30:28",
-      "album": {
-        "name": "Kottana Jaratari Seere (From \"Hulibeera\")",
-        "url": "https://open.spotify.com/album/2PMEg7xjxCqjBneGAiSQ1k"
-      },
-      "artists": [
-        {
-          "name": "Sangeetha Katti",
-          "url": "https://open.spotify.com/artist/20K7c4KKuOy98zaujRNNTg"
-        },
-        {
-          "name": "Veer Samarth",
-          "url": "https://open.spotify.com/artist/4y7yOpyqmE7aXMngtperyb"
-        },
-        {
-          "name": "Madarangi Mallikarjun",
-          "url": "https://open.spotify.com/artist/2ktFFkZNsfkZhUyombzw0Y"
-        }
-      ],
-      "duration_ms": 151500,
-      "name": "Kottana Jaratari Seere (From \"Hulibeera\")",
-      "url": "https://open.spotify.com/track/5VMHayQfxKBgDOIRXpDvn7"
     }
   ],
   "unique_name": "Latest Kannada",

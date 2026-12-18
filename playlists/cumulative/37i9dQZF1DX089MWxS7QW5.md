@@ -2,9 +2,9 @@
 
 ### [K\-R&B Now](https://open.spotify.com/playlist/37i9dQZF1DX089MWxS7QW5)
 
-> 한국 R&B\. The new & fresh K\-R&B is here\. \(Cover: Bryan Chase, DIMO REX\)
+> 한국 R&B\. New & fresh K\-R&B\. \(Cover: Chan\)
 
-698 songs - 1 day 13 hr 18 min
+699 songs - 1 day 13 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -59,6 +59,7 @@
 | [Baby Cat \(Feat\. Qim Isle\)](https://open.spotify.com/track/0NCwPwdrCymcGGciPNT9jp) | [Summer Soul](https://open.spotify.com/artist/6ZDL9IVLcZPApjoBdajrao), [Qim Isle](https://open.spotify.com/artist/3pDs57Od1KfGb0RmmWhGtK) | [Baby Cat \(Feat\. Qim Isle\)](https://open.spotify.com/album/5gVo2KB5ImTregsSpUk08A) | 3:06 | 2024-08-16 | 2024-10-15 |
 | [Baby I Know](https://open.spotify.com/track/6Qrz1XYQHe0yTVZw5r3KCs) | [THAMA](https://open.spotify.com/artist/1Ktiv08TbBy195pQUH8Qld) | [WOOOF!](https://open.spotify.com/album/1y4t87ut2gkVbmGfNjaPyV) | 4:27 | 2023-11-16 | 2024-05-01 |
 | [Baby Step \(feat\. siso\)](https://open.spotify.com/track/2s32yDDsDOnDAuIQ24h1QP) | [homezone](https://open.spotify.com/artist/31hDouD40df6TsqnZZpNAK), [siso](https://open.spotify.com/artist/7gOrmPLQui1ifo6sevPIry) | [Baby Step](https://open.spotify.com/album/2mZfRTmfhY6eQXYcfIqxRq) | 3:01 | 2025-06-25 | 2025-11-26 |
+| [Baby, can’t you see?](https://open.spotify.com/track/79uN4SvOGuluYyjPIDbnWh) | [Chan](https://open.spotify.com/artist/5Jte273iLRGrRRMA5yJy3F), [george](https://open.spotify.com/artist/2pRZp2WxvnWWiSPcSSYkNV) | [Baby, can’t you see?](https://open.spotify.com/album/5bc9r3f5nmWNNMqwLosakZ) | 3:16 | 2026-12-18 |  |
 | [Baby, Honey](https://open.spotify.com/track/1UeL63z2l6pAFTDsKdcNLz) | [HOSHI](https://open.spotify.com/artist/6nWKAdMv1BDq1zHfZzkdbR) | [Baby, Honey](https://open.spotify.com/album/7jJCkk3TCopiXz3M2JF0tM) | 2:25 | 2026-03-20 | 2026-07-18 |
 | [Back and forth](https://open.spotify.com/track/7s6NmtSMMwoHDYCTgFsqD7) | [Kinn](https://open.spotify.com/artist/1xjybRUDl1NlkiSFXatruo) | [Back and forth](https://open.spotify.com/album/1asKs3DCbn3dKd7RYcKnIY) | 2:44 | 2025-03-13 | 2025-07-09 |
 | [backroom 2025](https://open.spotify.com/track/31rLxCWKdplzfFR2UQq9wn) | [SZN](https://open.spotify.com/artist/0SPzRZVsUUzgOXjibr7PEj) | [FREE MYSELF](https://open.spotify.com/album/3csmdF5kqdquJHIb6yjRkY) | 2:04 | 2025-04-02 | 2025-07-17 |
@@ -144,7 +145,7 @@
 | [compromise \(feat\. Soo\-Yeony & bluewoods\)](https://open.spotify.com/track/5Uy0nfGGfNP3NN6ElzJi5f) | [DJ Sparrow](https://open.spotify.com/artist/2D3tLAHBKITd7X6ys2Lz1N), [Soo\-Yeony](https://open.spotify.com/artist/2xHDCGwsXvDCLDeF555iki), [Bluewoods](https://open.spotify.com/artist/2zjQ03r51skqNDg0kUjAMV) | [compromise \(feat\. Soo\-Yeony & bluewoods\)](https://open.spotify.com/album/2x7ql8FguTwmA6PhesCUOS) | 2:40 | 2023-07-07 | 2023-11-03 |
 | [CONFEXXION](https://open.spotify.com/track/5s3opyN6LAoYAxs3158KuP) | [YooShin](https://open.spotify.com/artist/2EzuG4WW4xOYNjMIxVddHn) | [CONFEXXION](https://open.spotify.com/album/7Jd0Fcoc8aLSrtWqNYQ4WO) | 4:00 | 2023-02-28 | 2023-04-28 |
 | [Confidence](https://open.spotify.com/track/2RCUFR6B5EBeclhSSrIW0m) | [ONEW](https://open.spotify.com/artist/7sZ5ipSoboWdqXkdj6AXHo) | [Confidence](https://open.spotify.com/album/2xOcWwEpjMzDYg3aCePFQy) | 2:24 | 2025-06-25 | 2025-11-26 |
-| [COT \(feat\. MILLI\)](https://open.spotify.com/track/3vAte5domSgArlZsXlPFhC) | [PAAK](https://open.spotify.com/artist/03sYskre0oa1U6nuso7EEL), [MILLI](https://open.spotify.com/artist/1eVPKI2R4NlX6P5FIuMXis) | [NAMU!](https://open.spotify.com/album/4P0gl1yPbph5fkA6hu1KHd) | 2:42 | 2026-07-07 |  |
+| [COT \(feat\. MILLI\)](https://open.spotify.com/track/3vAte5domSgArlZsXlPFhC) | [PAAK](https://open.spotify.com/artist/03sYskre0oa1U6nuso7EEL), [MILLI](https://open.spotify.com/artist/1eVPKI2R4NlX6P5FIuMXis) | [NAMU!](https://open.spotify.com/album/4P0gl1yPbph5fkA6hu1KHd) | 2:42 | 2026-07-07 | 2026-12-18 |
 | [Counter Punch](https://open.spotify.com/track/4DgOE5sQzN44rVwudUoMJk) | [Shane](https://open.spotify.com/artist/3BBmWyvut6k6gHFeIzlx5v), [DORI](https://open.spotify.com/artist/5n32uEk7HdSYRqZbiSyj13), [EID®echoesindream.](https://open.spotify.com/artist/1ErmY2nlIGPPVcczrNFLdv) | [Counter Punch](https://open.spotify.com/album/0CkMUSv9oTVBl2zVR1WOQN) | 2:24 | 2025-08-05 | 2026-03-20 |
 | [Crossroad \(Prod\. TII\)](https://open.spotify.com/track/41kobftscgCdRBcMaa2DjG) | [DUT2](https://open.spotify.com/artist/4YCMBr9I1zesFyMMyoc4pX), [INJAE](https://open.spotify.com/artist/52jCsWDfCYGGZiPqIYL0WD) | [Monthly AP \- July, 2024](https://open.spotify.com/album/5BCngzkElUQIXCYhDT4qhY) | 3:21 | 2024-08-01 | 2024-09-14 |
 | [Ctrl](https://open.spotify.com/track/3BxWRi8BjQquBqW6zbpQxJ) | [DEAN](https://open.spotify.com/artist/3eCd0TZrBPm2n9cDG6yWfF), [FKJ](https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z) | [3:33](https://open.spotify.com/album/1AzP7NB0qSSJJSLX9ZQe98) | 2:22 | 2024-11-29 | 2025-03-13 |
@@ -612,7 +613,7 @@
 | [To be honest](https://open.spotify.com/track/0lxBdQxyYdd0uSDbo5RaXw) | [Kim Yuna](https://open.spotify.com/artist/74UiZwRnkEE56JLvKhNGCB) | [To be honest](https://open.spotify.com/album/5pFXN6DU3OjKKo7Jt1sb74) | 3:10 | 2023-01-20 | 2023-08-18 |
 | [To Mars](https://open.spotify.com/track/40YQG7PQix3RMgzkKLzrVP) | [Gaho](https://open.spotify.com/artist/3ybZTNrlK0QhL4rBxfLHOc) | [To Mars](https://open.spotify.com/album/0hCPD44BiJeCwHWVSl3sWR) | 2:44 | 2026-04-13 | 2026-10-02 |
 | [To you](https://open.spotify.com/track/4mYPnxp4nS9rzK4OY2mKQP) | [XAVII](https://open.spotify.com/artist/0bzd5X6kSjFkawI5uba7xh) | [To you](https://open.spotify.com/album/064cd3ECQA3xzCqjOeh8Us) | 2:52 | 2023-10-05 | 2024-01-09 |
-| [To You Who Want My Downfall](https://open.spotify.com/track/5zk55KR533Us6j3XibdzHc) | [Park Se Jung](https://open.spotify.com/artist/4NegBbNnbzZqSOWOKpRpyx) | [To You Who Want My Downfall](https://open.spotify.com/album/32C6eogH4cKjn5pcKePJ8v) | 2:22 | 2026-06-03 |  |
+| [To You Who Want My Downfall](https://open.spotify.com/track/5zk55KR533Us6j3XibdzHc) | [Park Se Jung](https://open.spotify.com/artist/4NegBbNnbzZqSOWOKpRpyx) | [To You Who Want My Downfall](https://open.spotify.com/album/32C6eogH4cKjn5pcKePJ8v) | 2:22 | 2026-06-03 | 2026-12-18 |
 | [To\. X](https://open.spotify.com/track/2gyCwrOcC6JBoaJ8JGJ7T8) | [TAEYEON](https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu) | [To\. X \- The 5th Mini Album](https://open.spotify.com/album/0VciVDVU6NoqtQ0WAIlTmD) | 2:50 | 2023-11-28 | 2024-04-19 |
 | [Today](https://open.spotify.com/track/4X45vj2AcrqfXWfvmVQQF2) | [JERO](https://open.spotify.com/artist/4ZT4Uk077lxYVzmVQhMLE9) | [Ocean like me \(Original Web Drama Soundtrack, Pt\. 3\)](https://open.spotify.com/album/0xLr70Id543bJ27W9hOmSM) | 3:39 | 2022-05-28 | 2022-08-19 |
 | [Tomato Marinade \(feat\. 윤형준\)](https://open.spotify.com/track/3XkYgZPYOwn9Y4PSDKIITK) | [Jang kiki](https://open.spotify.com/artist/2uMuJQRkgaDPQzSccUgNbd), [Yoon Hyeong Jun](https://open.spotify.com/artist/1RD1AHG2pFbjj6CRXwZbMl) | [Recipe of Summer](https://open.spotify.com/album/6KH3ojIirdLY8LaZdw7ft8) | 2:57 | 2025-08-05 | 2026-02-06 |

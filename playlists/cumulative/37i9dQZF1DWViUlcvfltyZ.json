@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-11",
-  "description": "Rock, indie e punk dall'Italia \ud83c\udfb8 ALLERTA! in cover",
+  "description": "Rock, indie e punk dall'Italia \ud83c\udfb8clauscalmo in cover",
   "name": "Rock Italia",
   "tracks": [
     {
@@ -884,7 +884,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 334066,
       "name": "A new balance",
       "url": "https://open.spotify.com/track/1tniYf4h0S1JZVPv3jlONa"
@@ -4526,6 +4526,24 @@
       "duration_ms": 145248,
       "name": "Bruised",
       "url": "https://open.spotify.com/track/7dR0EkYVsyCFrWJ28xmsJJ"
+    },
+    {
+      "album": {
+        "name": "Brutalismo Sovietico",
+        "url": "https://open.spotify.com/album/6Vuwpr0fRRgAzAiqcnDX75"
+      },
+      "artists": [
+        {
+          "name": "Tonno",
+          "url": "https://open.spotify.com/artist/2bB6iVsARQK2KQiurz1nM7"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165820,
+      "name": "Brutalismo Sovietico",
+      "url": "https://open.spotify.com/track/6zafL7GURS0e9CtqsATk14"
     },
     {
       "album": {
@@ -8630,7 +8648,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 269633,
       "name": "Dear ghost",
       "url": "https://open.spotify.com/track/5bxXaEuekDbPoAMv8MWfgW"
@@ -10195,6 +10213,24 @@
     },
     {
       "album": {
+        "name": "E tu lucidi il vetro",
+        "url": "https://open.spotify.com/album/5jctCqZUdw12seCwI2Vms7"
+      },
+      "artists": [
+        {
+          "name": "clauscalmo",
+          "url": "https://open.spotify.com/artist/0JYnmJcNn4DnQkJfHFjLnR"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238533,
+      "name": "E tu lucidi il vetro",
+      "url": "https://open.spotify.com/track/4YtaVizAjt9TUW9nrXe8qN"
+    },
+    {
+      "album": {
         "name": "E tu sei la volpe",
         "url": "https://open.spotify.com/album/2jcH6TSXSYkA0k7h7z7yAa"
       },
@@ -11732,7 +11768,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 76346,
       "name": "Feels Like Dying",
       "url": "https://open.spotify.com/track/29V3M73NeH3xM5AopZfx8y"
@@ -15439,6 +15475,24 @@
     },
     {
       "album": {
+        "name": "Huxley",
+        "url": "https://open.spotify.com/album/4rE4bLw1FfvZuBhBeJI2ho"
+      },
+      "artists": [
+        {
+          "name": "JAGWARI",
+          "url": "https://open.spotify.com/artist/7lEA9nHCMpZmdjHjKaZFns"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232609,
+      "name": "Huxley",
+      "url": "https://open.spotify.com/track/1n28euvDoFPWVowH29jpIY"
+    },
+    {
+      "album": {
         "name": "Hyperdrive",
         "url": "https://open.spotify.com/album/2SMTOccVOS1DSl7DlVdiFD"
       },
@@ -15952,6 +16006,24 @@
       "duration_ms": 171322,
       "name": "Idk",
       "url": "https://open.spotify.com/track/0PCNmy8zuWYwJFpMlFkh6t"
+    },
+    {
+      "album": {
+        "name": "IF",
+        "url": "https://open.spotify.com/album/69lj2Qanxtohv4Vbkl7WFA"
+      },
+      "artists": [
+        {
+          "name": "Earthset",
+          "url": "https://open.spotify.com/artist/27FihPbgJOaSdAyq9kgb9t"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 388346,
+      "name": "IF",
+      "url": "https://open.spotify.com/track/1PvkynrGcYM56rqyRLKYFc"
     },
     {
       "album": {
@@ -17010,7 +17082,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 207400,
       "name": "Innaya Som",
       "url": "https://open.spotify.com/track/11eSwCGbpTdb6pszB6LpHy"
@@ -17316,7 +17388,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 173979,
       "name": "Is That So",
       "url": "https://open.spotify.com/track/5SKIZ8M0a8TEaRETpKym5B"
@@ -20636,7 +20708,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 182006,
       "name": "LTTDA",
       "url": "https://open.spotify.com/track/1isP822oVEv2RfuNBZ1s1k"
@@ -20658,6 +20730,24 @@
       "duration_ms": 200487,
       "name": "LUCCIOLA",
       "url": "https://open.spotify.com/track/6LEG4PJ3kyA8Ko7VMTKZ7F"
+    },
+    {
+      "album": {
+        "name": "Lucente",
+        "url": "https://open.spotify.com/album/3cJWqPjViRcbPlbfNvasXn"
+      },
+      "artists": [
+        {
+          "name": "Lill\u00e0",
+          "url": "https://open.spotify.com/artist/6NU3vPwjlPTMi5g8SkV9WU"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258496,
+      "name": "Lucente",
+      "url": "https://open.spotify.com/track/4nn8cmHQh8HZrL9ED2hXWV"
     },
     {
       "album": {
@@ -24623,6 +24713,24 @@
     },
     {
       "album": {
+        "name": "Non Importa",
+        "url": "https://open.spotify.com/album/6DGcvOmBQ8XGcN0A7QTlO4"
+      },
+      "artists": [
+        {
+          "name": "Les Votives",
+          "url": "https://open.spotify.com/artist/2rasxNiJk2a3rNeGFss3x5"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162750,
+      "name": "Non Importa",
+      "url": "https://open.spotify.com/track/1DfOQGnUUFE48LysBeHHSx"
+    },
+    {
+      "album": {
         "name": "Ansia Capitale (Deluxe)",
         "url": "https://open.spotify.com/album/4oX0npmfoZDVSyTbvQec4h"
       },
@@ -24834,6 +24942,24 @@
       "duration_ms": 178118,
       "name": "Non Sei Sola",
       "url": "https://open.spotify.com/track/2viAvSGY7YMcDa0fNlSXwk"
+    },
+    {
+      "album": {
+        "name": "Non sei tu ma sono io (Don't You Wanna Be Loved)",
+        "url": "https://open.spotify.com/album/4ubf6iGMO0E3OC4teGdbAY"
+      },
+      "artists": [
+        {
+          "name": "Dellera",
+          "url": "https://open.spotify.com/artist/79lQage2WJocDc7KZqFYjH"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232333,
+      "name": "Non sei tu ma sono io (Don't You Wanna Be Loved)",
+      "url": "https://open.spotify.com/track/2Bv93Dhur6wCapGODPH7tA"
     },
     {
       "album": {
@@ -30603,6 +30729,24 @@
     },
     {
       "album": {
+        "name": "Ruggine",
+        "url": "https://open.spotify.com/album/22uqDP2fcGTFszeaspFWM5"
+      },
+      "artists": [
+        {
+          "name": "YAMI",
+          "url": "https://open.spotify.com/artist/2xbuMk1mfI2YFs5bSrLz1J"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185550,
+      "name": "Ruggine",
+      "url": "https://open.spotify.com/track/4XK7T9pyYHg05BOFmH2EI2"
+    },
+    {
+      "album": {
         "name": "Rumore",
         "url": "https://open.spotify.com/album/22vgasZfHYo8GXw6Mn26MJ"
       },
@@ -32575,6 +32719,24 @@
     },
     {
       "album": {
+        "name": "LEBONSKI PARK LIVE26",
+        "url": "https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1"
+      },
+      "artists": [
+        {
+          "name": "Salmo",
+          "url": "https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166000,
+      "name": "SKHATE",
+      "url": "https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe"
+    },
+    {
+      "album": {
         "name": "Skull Flower",
         "url": "https://open.spotify.com/album/2YZF9dHzZHC75eDLCIlrGy"
       },
@@ -33112,7 +33274,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 299767,
       "name": "Sottopelle",
       "url": "https://open.spotify.com/track/1FNOofleMOLHYrfzwdvG5Z"
@@ -35094,7 +35256,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 216760,
       "name": "The Dead",
       "url": "https://open.spotify.com/track/3ch9igoxlbCMnS6H6RFL0Y"
@@ -35649,6 +35811,28 @@
     },
     {
       "album": {
+        "name": "This house is on fire (feat. Aaron Gillespie)",
+        "url": "https://open.spotify.com/album/2mCL7vrfZFnfwZucw4zCs6"
+      },
+      "artists": [
+        {
+          "name": "Crosslane",
+          "url": "https://open.spotify.com/artist/34gfe82kVOOUdmSdcghnGA"
+        },
+        {
+          "name": "Aaron Gillespie",
+          "url": "https://open.spotify.com/artist/5B2GfbXgossZt9SE08Iqn6"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194700,
+      "name": "This house is on fire (feat. Aaron Gillespie)",
+      "url": "https://open.spotify.com/track/4xS6toAFCqn2FGOeeKOE0m"
+    },
+    {
+      "album": {
         "name": "Thunder",
         "url": "https://open.spotify.com/album/5agN1ThYCdAW5PKIWCK8xx"
       },
@@ -36006,7 +36190,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 341746,
       "name": "title? title",
       "url": "https://open.spotify.com/track/0LBJ84mnSuIakSkxhZ7z46"
@@ -36240,7 +36424,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 280122,
       "name": "Torno subito",
       "url": "https://open.spotify.com/track/6rpWGAM4b7PzAxYwzeX35t"
@@ -37553,6 +37737,24 @@
     },
     {
       "album": {
+        "name": "Un fiore che non muore",
+        "url": "https://open.spotify.com/album/6YJ4HUAucCcsIXvKGHsfWl"
+      },
+      "artists": [
+        {
+          "name": "Moregr\u00e8",
+          "url": "https://open.spotify.com/artist/2fw5erjUYoGPxwKhOnELAm"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 283000,
+      "name": "Un fiore che non muore",
+      "url": "https://open.spotify.com/track/0crErH11GLCHoNWJMvnFwZ"
+    },
+    {
+      "album": {
         "name": "FRANA / UN GIORNO, TRE AUTUNNI",
         "url": "https://open.spotify.com/album/6zXTEwnCqiKb8TSNsGRcGi"
       },
@@ -38242,7 +38444,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 255146,
       "name": "Valori",
       "url": "https://open.spotify.com/track/0KA0hbWkHRYEZURCCAGFa4"

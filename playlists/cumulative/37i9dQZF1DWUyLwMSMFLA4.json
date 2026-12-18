@@ -1067,6 +1067,24 @@
     },
     {
       "album": {
+        "name": "Como Olvidarla",
+        "url": "https://open.spotify.com/album/6IDAEHuhGbPr7r4seDjhk3"
+      },
+      "artists": [
+        {
+          "name": "La Nueva Luna",
+          "url": "https://open.spotify.com/artist/6pVmT18pd1QaofDegZUEKX"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229220,
+      "name": "Como Olvidarla",
+      "url": "https://open.spotify.com/track/1hJVwecirYRcWvIqXtKq7u"
+    },
+    {
+      "album": {
         "name": "Como una Loba",
         "url": "https://open.spotify.com/album/6ksaWRpw6B4GjbDDJsy8UZ"
       },
@@ -3528,7 +3546,7 @@
       ],
       "date_added": "2024-04-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 198066,
       "name": "Los Infieles",
       "url": "https://open.spotify.com/track/60N0Hb2yL4daYW4u3Ijw4I"

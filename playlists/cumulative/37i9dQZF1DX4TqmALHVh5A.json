@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-29",
-  "description": "La sc\u00e8ne fran\u00e7aise branch\u00e9e sur courant alternatif. Photo: BLOWSOM.",
+  "description": "La sc\u00e8ne fran\u00e7aise branch\u00e9e sur courant alternatif. Photo: St Graal.",
   "name": "Courant Alternatif",
   "tracks": [
     {
@@ -276,6 +276,24 @@
       "duration_ms": 200320,
       "name": "Adios",
       "url": "https://open.spotify.com/track/1hKbnXEH8nAJlVpG9mtadI"
+    },
+    {
+      "album": {
+        "name": "ANHEDONIE",
+        "url": "https://open.spotify.com/album/5IV8la76IEFKqwe4MXHPeL"
+      },
+      "artists": [
+        {
+          "name": "Mr GISCARD",
+          "url": "https://open.spotify.com/artist/4IEu5JcADp9QoG7qji7tZj"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153280,
+      "name": "Ado!",
+      "url": "https://open.spotify.com/track/7tAhmJjT4n57VWs1uc8END"
     },
     {
       "album": {
@@ -6080,7 +6098,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 176640,
       "name": "Le + beau des hasards",
       "url": "https://open.spotify.com/track/3F5j88H0YRf1oBbtp9R6Et"
@@ -6406,6 +6424,24 @@
       "duration_ms": 247496,
       "name": "Le soleil",
       "url": "https://open.spotify.com/track/2lktF3thBYKCdaaTmGbwHu"
+    },
+    {
+      "album": {
+        "name": "Le soleil brille sans nous",
+        "url": "https://open.spotify.com/album/4M6TzFEllBrF1zCl4oDpoA"
+      },
+      "artists": [
+        {
+          "name": "Errel",
+          "url": "https://open.spotify.com/artist/1EjeoMggzR3boaMpB1ZhpV"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156923,
+      "name": "Le soleil brille sans nous",
+      "url": "https://open.spotify.com/track/25KAnAUnANMpu3lTdKYtXw"
     },
     {
       "album": {
@@ -9607,6 +9643,28 @@
     },
     {
       "album": {
+        "name": "jamais comme les autres",
+        "url": "https://open.spotify.com/album/2DwavRa7cunRpesYWmyNe3"
+      },
+      "artists": [
+        {
+          "name": "Magie!",
+          "url": "https://open.spotify.com/artist/7BlcvzEYew2s6wm9QkOrc8"
+        },
+        {
+          "name": "Veridis Project",
+          "url": "https://open.spotify.com/artist/1JcJ1nR9qZhx2GCX0MM8Up"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183092,
+      "name": "revenir ici",
+      "url": "https://open.spotify.com/track/2sMCy02j5zFjdOPZdPJYWV"
+    },
+    {
+      "album": {
         "name": "reviens me voir",
         "url": "https://open.spotify.com/album/7agmXLWwV9uPwhLj1zJGOM"
       },
@@ -10020,7 +10078,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 192754,
       "name": "Sans rien dire",
       "url": "https://open.spotify.com/track/0PQRUNzQfyvJKMPGX0p220"
@@ -10056,7 +10114,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 231665,
       "name": "Say Hi",
       "url": "https://open.spotify.com/track/0XtWqGX9BQuefHIFCYVyeX"
@@ -10772,6 +10830,24 @@
       "duration_ms": 181400,
       "name": "Superstar",
       "url": "https://open.spotify.com/track/4yeQykjmOJeVxxfEoyPfiA"
+    },
+    {
+      "album": {
+        "name": "Surcharge",
+        "url": "https://open.spotify.com/album/11Amu1QXdeeIATCXBDk4Q4"
+      },
+      "artists": [
+        {
+          "name": "Colours in the Street",
+          "url": "https://open.spotify.com/artist/3zlipWQdlIaSD0UytEUeO0"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219093,
+      "name": "Surcharge",
+      "url": "https://open.spotify.com/track/0FQgvLPqadZ74lBQobRRzm"
     },
     {
       "album": {

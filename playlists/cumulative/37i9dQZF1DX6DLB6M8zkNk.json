@@ -661,6 +661,24 @@
     },
     {
       "album": {
+        "name": "Echoes",
+        "url": "https://open.spotify.com/album/4wyT6aWuCgZbPqy2q1wMeK"
+      },
+      "artists": [
+        {
+          "name": "Martin Stadtfeld",
+          "url": "https://open.spotify.com/artist/2Habwewg0ZpMr2YWSTANE9"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138958,
+      "name": "Echo Goodbye",
+      "url": "https://open.spotify.com/track/26rbhEO0SWpR7XaqC3uqSv"
+    },
+    {
+      "album": {
         "name": "Varese Sarabande: A 25th Anniversary Celebration (25 Years Of Great Film Music)",
         "url": "https://open.spotify.com/album/0D10oCY4gRp4ASj1kJZsyp"
       },

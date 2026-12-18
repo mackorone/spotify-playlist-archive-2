@@ -162,7 +162,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 184960,
       "name": "Ain't In LA",
       "url": "https://open.spotify.com/track/2N9Ph3q44rrDoGzG0fWVxL"
@@ -2564,7 +2564,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 242666,
       "name": "Fairytale of New York (feat. Kirsty MacColl)",
       "url": "https://open.spotify.com/track/47F8BybNy7lkEafPW0vMeL"
@@ -4034,7 +4034,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 125166,
       "name": "Jingle Bells",
       "url": "https://open.spotify.com/track/5hntWYz2N1PBDjO9mdKvyS"
@@ -4439,6 +4439,24 @@
     },
     {
       "album": {
+        "name": "LNMLDM",
+        "url": "https://open.spotify.com/album/2XcxueCHWsbXjmN4jlIYR0"
+      },
+      "artists": [
+        {
+          "name": "Hades66",
+          "url": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164759,
+      "name": "LNMLDM",
+      "url": "https://open.spotify.com/track/358lNRd5ysplKPxkREtsn5"
+    },
+    {
+      "album": {
         "name": "Lonely in the Future",
         "url": "https://open.spotify.com/album/59EWpdfYDgpL8ChRkB4dka"
       },
@@ -4752,7 +4770,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 201850,
       "name": "Man I Need",
       "url": "https://open.spotify.com/track/5KM54A1t75yWCZdA9iEb1U"
@@ -4926,7 +4944,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 210751,
       "name": "Merry Christmas",
       "url": "https://open.spotify.com/track/5bJ51ARfjbSp8AI7RcDdHZ"
@@ -6104,7 +6122,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 92821,
       "name": "P\u00f3s - Ao Vivo",
       "url": "https://open.spotify.com/track/7HwhXxizGIXkdZV8yzgoBH"
@@ -7494,7 +7512,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 321746,
       "name": "The Great Divide - Live from Vancouver",
       "url": "https://open.spotify.com/track/1CmzOAc0h9sUtW35C68IYo"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4JAvHpjipBk.md) - [plain]
 
 > New music from Justice, Bebe Rexha, Imagine Dragons and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,659,289 likes - 100 songs - 5 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,659,153 likes - 100 songs - 5 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4JAvHpjipBk.md) - [plain]
 | 99 | [Life’ll Find a Way](https://open.spotify.com/track/372p32JfdWgOy3sTalTSLm) | [Colin Lynch](https://open.spotify.com/artist/05SVbHynbrctQGdx22K45Z) | [Life’ll Find a Way](https://open.spotify.com/album/0kh6PjueQHub6ePgCOM7Ja) | 4:16 |
 | 100 | [The Salesman](https://open.spotify.com/track/4YqwTKLV4ugTsgC7G2c5Dh) | [Under The Rug](https://open.spotify.com/artist/4cTkErT8j7NvsTEmgPkGT2) | [The Salesman](https://open.spotify.com/album/2e56teJ212YqGvyg4vRZLv) | 4:01 |
 
-Snapshot ID: `AAAAAGvAyYx7P8czVfXZEkEsfKaVqS4Q`
+Snapshot ID: `AAAAAOHDAO22/ewpfZTxNuiLkd6pIRxk`

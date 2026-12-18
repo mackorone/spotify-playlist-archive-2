@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 13909,
+  "num_followers": 13927,
   "original_name": "This Is T.I BLAZE",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAAAXcWA8/2bWkQrnwzNeQbDb",
+  "snapshot_id": "ayHUgAAAAABC7xcpotq3CWZNmfa29FmA",
   "tracks": [
     {
       "added_at": null,
@@ -215,22 +215,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Round One (Elle Mummy)",
-        "url": "https://open.spotify.com/album/3j09wQBdGXlk0YK27mGKEX"
-      },
-      "artists": [
-        {
-          "name": "T.I BLAZE",
-          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
-        }
-      ],
-      "duration_ms": 146000,
-      "name": "Round One (Elle Mummy)",
-      "url": "https://open.spotify.com/track/3CKyzdQM4EjX6JoZw3UEmB"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Blueprint",
         "url": "https://open.spotify.com/album/1FEF9Jh7BOuISVXjQynfR4"
       },
@@ -243,6 +227,22 @@
       "duration_ms": 147692,
       "name": "23",
       "url": "https://open.spotify.com/track/6Zk5i2UKYzdf2YrjBUMWOt"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Round One (Elle Mummy)",
+        "url": "https://open.spotify.com/album/3j09wQBdGXlk0YK27mGKEX"
+      },
+      "artists": [
+        {
+          "name": "T.I BLAZE",
+          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
+        }
+      ],
+      "duration_ms": 146000,
+      "name": "Round One (Elle Mummy)",
+      "url": "https://open.spotify.com/track/3CKyzdQM4EjX6JoZw3UEmB"
     },
     {
       "added_at": null,
@@ -299,22 +299,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Shakur",
-        "url": "https://open.spotify.com/album/4dI1QNQSKTYSU6zKtmzwum"
-      },
-      "artists": [
-        {
-          "name": "T.I BLAZE",
-          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
-        }
-      ],
-      "duration_ms": 134117,
-      "name": "Mario",
-      "url": "https://open.spotify.com/track/5Ck0RUDWbZs5npuXRmjIKU"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Shakur (Deluxe)",
         "url": "https://open.spotify.com/album/3ZgFmnpdR7O8sX6USTzWDE"
       },
@@ -327,6 +311,22 @@
       "duration_ms": 173871,
       "name": "Controlla",
       "url": "https://open.spotify.com/track/24A2eZ8yd8vWwYmDocknNy"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Shakur",
+        "url": "https://open.spotify.com/album/4dI1QNQSKTYSU6zKtmzwum"
+      },
+      "artists": [
+        {
+          "name": "T.I BLAZE",
+          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
+        }
+      ],
+      "duration_ms": 134117,
+      "name": "Mario",
+      "url": "https://open.spotify.com/track/5Ck0RUDWbZs5npuXRmjIKU"
     },
     {
       "added_at": null,
@@ -363,22 +363,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Shakur",
-        "url": "https://open.spotify.com/album/4dI1QNQSKTYSU6zKtmzwum"
-      },
-      "artists": [
-        {
-          "name": "T.I BLAZE",
-          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
-        }
-      ],
-      "duration_ms": 151408,
-      "name": "Eko",
-      "url": "https://open.spotify.com/track/34THJ2Fhw8dgLBCb1fMyvG"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Good Life",
         "url": "https://open.spotify.com/album/0HxAGJYlpgABL4M0m8EqCK"
       },
@@ -395,6 +379,22 @@
       "duration_ms": 172105,
       "name": "Good Life",
       "url": "https://open.spotify.com/track/0U41OjwzjJEiyTUgAMqn9Y"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Shakur",
+        "url": "https://open.spotify.com/album/4dI1QNQSKTYSU6zKtmzwum"
+      },
+      "artists": [
+        {
+          "name": "T.I BLAZE",
+          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
+        }
+      ],
+      "duration_ms": 151408,
+      "name": "Eko",
+      "url": "https://open.spotify.com/track/34THJ2Fhw8dgLBCb1fMyvG"
     },
     {
       "added_at": null,
@@ -439,22 +439,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Shakur",
-        "url": "https://open.spotify.com/album/4dI1QNQSKTYSU6zKtmzwum"
-      },
-      "artists": [
-        {
-          "name": "T.I BLAZE",
-          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
-        }
-      ],
-      "duration_ms": 230608,
-      "name": "Wonder",
-      "url": "https://open.spotify.com/track/03gv6Nvv66Ugkee2TX1b1x"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Shakur (Deluxe)",
         "url": "https://open.spotify.com/album/3ZgFmnpdR7O8sX6USTzWDE"
       },
@@ -467,6 +451,22 @@
       "duration_ms": 177931,
       "name": "My Brother",
       "url": "https://open.spotify.com/track/7pzHI4SRRFgXBrmUoILjbi"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Shakur",
+        "url": "https://open.spotify.com/album/4dI1QNQSKTYSU6zKtmzwum"
+      },
+      "artists": [
+        {
+          "name": "T.I BLAZE",
+          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
+        }
+      ],
+      "duration_ms": 230608,
+      "name": "Wonder",
+      "url": "https://open.spotify.com/track/03gv6Nvv66Ugkee2TX1b1x"
     },
     {
       "added_at": null,

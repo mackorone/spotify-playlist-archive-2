@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-12-01",
-  "description": "Le R&B fran\u00e7ais, nouvelle \u00e8re. Photo : JEUDI x Warren Saada",
+  "description": "Le R&B fran\u00e7ais, nouvelle \u00e8re. Photo : Ronisia",
   "name": "R&Bae",
   "tracks": [
     {
@@ -374,7 +374,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 144160,
       "name": "Aller sans retour",
       "url": "https://open.spotify.com/track/1ePJ1gQbI6qVkQcfqtn0Lv"
@@ -1152,6 +1152,24 @@
       "duration_ms": 135529,
       "name": "Baila",
       "url": "https://open.spotify.com/track/1dChhYVUE95OoTKEWjl3tI"
+    },
+    {
+      "album": {
+        "name": "Bandit l\u00e9gal",
+        "url": "https://open.spotify.com/album/6mJTosMrjczXKIjD2iMDjl"
+      },
+      "artists": [
+        {
+          "name": "Beverly Bardo",
+          "url": "https://open.spotify.com/artist/2zy9CTdiQNRBLOJiyH5Zol"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218506,
+      "name": "Bandit l\u00e9gal",
+      "url": "https://open.spotify.com/track/6A17p8l6SQfHJkElabov5F"
     },
     {
       "album": {
@@ -2060,6 +2078,24 @@
       "duration_ms": 199200,
       "name": "Call Me Mommy",
       "url": "https://open.spotify.com/track/3KSfHcdJF24FCiwY9W46bo"
+    },
+    {
+      "album": {
+        "name": "Call me only",
+        "url": "https://open.spotify.com/album/6WxN8bbt1OOvG7G8kWW8sH"
+      },
+      "artists": [
+        {
+          "name": "Nassio",
+          "url": "https://open.spotify.com/artist/4N8BU7w1bUqmPtNugrzoju"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134326,
+      "name": "Call me only",
+      "url": "https://open.spotify.com/track/3oVJx1YCJzJpSQhBH4nuZO"
     },
     {
       "album": {
@@ -4078,7 +4114,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 170769,
       "name": "Don\u2018t tell me",
       "url": "https://open.spotify.com/track/0bnCNxHiSRqwwLrC5ZRBnU"
@@ -10544,7 +10580,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 149333,
       "name": "Oublie moi",
       "url": "https://open.spotify.com/track/7DyiDYRk0UasuC71ukfUs7"
@@ -12286,6 +12322,24 @@
       "duration_ms": 161119,
       "name": "Ratpee",
       "url": "https://open.spotify.com/track/5SGigZp4N2psWX9qndgjcw"
+    },
+    {
+      "album": {
+        "name": "Music Monday - Archive 001",
+        "url": "https://open.spotify.com/album/2n1U9v0BtBRoDAZTgqqxSv"
+      },
+      "artists": [
+        {
+          "name": "Ocevne",
+          "url": "https://open.spotify.com/artist/0K4D8NX2d2sMQlvWcfLhSL"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164568,
+      "name": "RDV - Bonus",
+      "url": "https://open.spotify.com/track/6dagfBGzWlTzHAjmfUdynB"
     },
     {
       "album": {
@@ -15268,6 +15322,24 @@
       "duration_ms": 162453,
       "name": "TPMP",
       "url": "https://open.spotify.com/track/5c99frMDxk1WXXhyd9jdHb"
+    },
+    {
+      "album": {
+        "name": "LI\u00c9S",
+        "url": "https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ"
+      },
+      "artists": [
+        {
+          "name": "Matieu White",
+          "url": "https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 1",
+      "url": "https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP"
     },
     {
       "album": {

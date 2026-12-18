@@ -752,7 +752,7 @@
       ],
       "date_added": "2024-04-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 149508,
       "name": "Akhan",
       "url": "https://open.spotify.com/track/4l5MyJoylIob2nr31WIzg3"
@@ -5162,7 +5162,7 @@
       ],
       "date_added": "2024-08-02",
       "date_added_asterisk": false,
-      "date_removed": "2024-10-26",
+      "date_removed": null,
       "duration_ms": 237333,
       "name": "Dil Tu Jaan Tu",
       "url": "https://open.spotify.com/track/69Qzz3yyQSsA0T95jLDoPL"
@@ -14361,6 +14361,28 @@
     },
     {
       "album": {
+        "name": "Mohabbat Si Zamaana Si",
+        "url": "https://open.spotify.com/album/1ZwRsFkVDcq5vfAIJA05sh"
+      },
+      "artists": [
+        {
+          "name": "Sandeep Aulakh",
+          "url": "https://open.spotify.com/artist/3allL5EVHCpBzNZHN2JCc5"
+        },
+        {
+          "name": "Honey Dhillon",
+          "url": "https://open.spotify.com/artist/0d4qS5KvrIwi0l5OMiftsH"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166363,
+      "name": "Mohabbat Si Zamaana Si",
+      "url": "https://open.spotify.com/track/62W9llkCtXXJmBDxN7FlR9"
+    },
+    {
+      "album": {
         "name": "Mohobbat (Love)",
         "url": "https://open.spotify.com/album/2sRIkOaNuLPTPukz0h84ZN"
       },
@@ -20332,7 +20354,7 @@
       ],
       "date_added": "2026-06-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 205380,
       "name": "Sohne Lagde",
       "url": "https://open.spotify.com/track/18VIbZaaD2kyOocDWoqjSL"

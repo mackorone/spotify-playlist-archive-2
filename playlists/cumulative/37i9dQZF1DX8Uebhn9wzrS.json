@@ -14815,6 +14815,24 @@
     },
     {
       "album": {
+        "name": "flimsy",
+        "url": "https://open.spotify.com/album/79zezZ7CLDbmzKh1yEWoM6"
+      },
+      "artists": [
+        {
+          "name": "lilibu",
+          "url": "https://open.spotify.com/artist/2GAEdgtVHrKsjcHqwUFjpI"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137812,
+      "name": "flimsy",
+      "url": "https://open.spotify.com/track/3wcV1a1QvoZkgK5Ff7MYqb"
+    },
+    {
+      "album": {
         "name": "Flippant",
         "url": "https://open.spotify.com/album/2qnYGVaRprhma6n88eF4Yp"
       },
@@ -19336,7 +19354,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 125217,
       "name": "hummingbird",
       "url": "https://open.spotify.com/track/2RmlNxCvN4gO3O8aerL48i"
@@ -32137,6 +32155,24 @@
     },
     {
       "album": {
+        "name": "Pencil Break",
+        "url": "https://open.spotify.com/album/6HQgnX1kYUbCaWhOWwfRxj"
+      },
+      "artists": [
+        {
+          "name": "Unmade Bed",
+          "url": "https://open.spotify.com/artist/5XYhH4Vnl4zce8VkvTqFCb"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135750,
+      "name": "Pencil Break",
+      "url": "https://open.spotify.com/track/2XbRG1ip8eqINDmNoBbuTn"
+    },
+    {
+      "album": {
         "name": "Pendulum",
         "url": "https://open.spotify.com/album/7yTNsaO89jgkGBajDI3r9y"
       },
@@ -36738,7 +36774,7 @@
       ],
       "date_added": "2026-01-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 107500,
       "name": "short walk",
       "url": "https://open.spotify.com/track/7mVcVwS0fnn0VudcTN38kD"
@@ -44868,6 +44904,24 @@
       "duration_ms": 146471,
       "name": "unmellow yellow",
       "url": "https://open.spotify.com/track/5TXDVoAdfLRzv7OM7mfhXW"
+    },
+    {
+      "album": {
+        "name": "unpacked",
+        "url": "https://open.spotify.com/album/1b0bolEi1MFDwZTLNXAJZI"
+      },
+      "artists": [
+        {
+          "name": "Breezonic",
+          "url": "https://open.spotify.com/artist/6dcAuzmzyzfUfwRyT2CIXb"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134000,
+      "name": "unpacked",
+      "url": "https://open.spotify.com/track/0X9vno6tp3pIYzpcOJHks0"
     },
     {
       "album": {

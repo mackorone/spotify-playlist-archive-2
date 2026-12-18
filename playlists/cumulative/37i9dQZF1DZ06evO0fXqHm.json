@@ -210,7 +210,7 @@
       ],
       "date_added": "2025-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 121846,
       "name": "Ajoelhou",
       "url": "https://open.spotify.com/track/3gmimtzSVq82cgTwwb0w6I"
@@ -1176,6 +1176,14 @@
         {
           "name": "Mac J\u00falia",
           "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
+        },
+        {
+          "name": "myha",
+          "url": "https://open.spotify.com/artist/7qTiXFFyOSbvs6KTNbcJIB"
+        },
+        {
+          "name": "Jackson Ganga",
+          "url": "https://open.spotify.com/artist/2eAUt3uGVV4YJlyM9ZW161"
         }
       ],
       "date_added": "2026-12-14",
@@ -1842,11 +1850,19 @@
         {
           "name": "Mac J\u00falia",
           "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
+        },
+        {
+          "name": "myha",
+          "url": "https://open.spotify.com/artist/7qTiXFFyOSbvs6KTNbcJIB"
+        },
+        {
+          "name": "Jackson Ganga",
+          "url": "https://open.spotify.com/artist/2eAUt3uGVV4YJlyM9ZW161"
         }
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 167219,
       "name": "Mente / Faixa Rosa / Rua do Ouro / Sof\u00e1 Breja e Netflix",
       "url": "https://open.spotify.com/track/2a93O8TTUHBDqsBqFJfO8G"
@@ -1908,6 +1924,14 @@
         {
           "name": "Mac J\u00falia",
           "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
+        },
+        {
+          "name": "myha",
+          "url": "https://open.spotify.com/artist/7qTiXFFyOSbvs6KTNbcJIB"
+        },
+        {
+          "name": "Jackson Ganga",
+          "url": "https://open.spotify.com/artist/2eAUt3uGVV4YJlyM9ZW161"
         }
       ],
       "date_added": "2026-12-13",
@@ -2238,6 +2262,14 @@
         {
           "name": "Mac J\u00falia",
           "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
+        },
+        {
+          "name": "myha",
+          "url": "https://open.spotify.com/artist/7qTiXFFyOSbvs6KTNbcJIB"
+        },
+        {
+          "name": "Jackson Ganga",
+          "url": "https://open.spotify.com/artist/2eAUt3uGVV4YJlyM9ZW161"
         }
       ],
       "date_added": "2026-12-15",
@@ -2865,6 +2897,32 @@
     },
     {
       "album": {
+        "name": "Boteco da Mac",
+        "url": "https://open.spotify.com/album/4WA2uvrLivMxnE4jkIvIdu"
+      },
+      "artists": [
+        {
+          "name": "Mac J\u00falia",
+          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
+        },
+        {
+          "name": "myha",
+          "url": "https://open.spotify.com/artist/7qTiXFFyOSbvs6KTNbcJIB"
+        },
+        {
+          "name": "Jackson Ganga",
+          "url": "https://open.spotify.com/artist/2eAUt3uGVV4YJlyM9ZW161"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171294,
+      "name": "Saudade Que D\u00f3i",
+      "url": "https://open.spotify.com/track/4DjWB4lAkdlriQE6w929Ys"
+    },
+    {
+      "album": {
         "name": "BAILE",
         "url": "https://open.spotify.com/album/0PsH3WANJaTcff9FpPDE6i"
       },
@@ -3282,6 +3340,14 @@
           "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
         },
         {
+          "name": "myha",
+          "url": "https://open.spotify.com/artist/7qTiXFFyOSbvs6KTNbcJIB"
+        },
+        {
+          "name": "Jackson Ganga",
+          "url": "https://open.spotify.com/artist/2eAUt3uGVV4YJlyM9ZW161"
+        },
+        {
           "name": "Pejota",
           "url": "https://open.spotify.com/artist/3W10YNoIzqgJymjc5ULDzu"
         }
@@ -3612,7 +3678,7 @@
       ],
       "date_added": "2025-02-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 124984,
       "name": "Unha Curtinha",
       "url": "https://open.spotify.com/track/46aU21eAWMOQN6RpP7kLkk"

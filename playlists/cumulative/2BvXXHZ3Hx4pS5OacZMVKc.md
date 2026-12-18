@@ -4,7 +4,7 @@
 
 > Level up your gaming with the best copyright\-free music from NCS \(NoCopyrightSounds\)\. Epic EDM, electronic anthems, bass and high\-energy tracks for gaming videos, YouTube, Twitch streams and more\. Updated regularly with fresh releases and fan favourites\. 🎮
 
-619 songs - 1 day 8 hr 4 min
+620 songs - 1 day 8 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -534,6 +534,7 @@
 | [Ten More Minutes](https://open.spotify.com/track/3SDTgUXz8m2C2b12L7Q5Cg) | [CHENDA](https://open.spotify.com/artist/38HqxBtUpMunEP3kKLjEby), [Shiah Maisel](https://open.spotify.com/artist/7wGFrLo9v8FKS2iWyYx75t) | [Ten More Minutes](https://open.spotify.com/album/0oRDTDNl1lQgvXamU4WlTk) | 3:42 | 2022-02-03 | 2022-09-15 |
 | [Tequila In My Cup](https://open.spotify.com/track/7pvfrf6ByPktJeVePqSxhW) | [Conni](https://open.spotify.com/artist/3V0uGOh5VeIp99phDIgWqU) | [Tequila In My Cup](https://open.spotify.com/album/7jBW3gPATnBq4DbcHKNQrF) | 2:15 | 2025-12-03 | 2026-11-23 |
 | [Testify](https://open.spotify.com/track/41aahVnQ5oRhIU5LEc9hfh) | [JOXION](https://open.spotify.com/artist/4c0rN45hGTsmOVu0qg5x6U), [EXYT](https://open.spotify.com/artist/19ykklbtr7n55Ix9klgevw) | [Testify](https://open.spotify.com/album/2shXXyUgDDl14LykrpWewi) | 3:23 | 2023-08-10 | 2026-11-23 |
+| [The Fall](https://open.spotify.com/track/65Mp6DT1mSVSJUeLFN8aIg) | [ROY KNOX](https://open.spotify.com/artist/6rADW3yvxPKpxWuNUKEed3), [Ellen Louise](https://open.spotify.com/artist/67yangDHSVlDpDS4U4UWKe) | [The Fall](https://open.spotify.com/album/7ECysLRic39bpO47dUTPSY) | 2:43 | 2026-12-17 |  |
 | [The Feeling](https://open.spotify.com/track/5O3ulpsbyoXtjyVdC7Xip4) | [Paul Flint](https://open.spotify.com/artist/7daAovtbFBvpYCDg18wSU1) | [The Feeling](https://open.spotify.com/album/31geBMaHgWPfzWmvGuykNz) | 2:28 | 2022-07-22 | 2023-08-11 |
 | [The Garden](https://open.spotify.com/track/1WrSQnq6Y8e6jITQ6gG7Jq) | [Lochlainn](https://open.spotify.com/artist/3wgU0KqfQuUNIjqe2ZjOVh) | [The Garden](https://open.spotify.com/album/4notA2r4MNd7pHSxWPdPEN) | 2:54 | 2022-02-03 | 2023-08-11 |
 | [The Light](https://open.spotify.com/track/6j0xFTxOxYlSGMZketPIGp) | [Tetrix Bass](https://open.spotify.com/artist/7wqWpJmkmXr5e8dcXdbrC6), [Veela](https://open.spotify.com/artist/3CiuuHKIxxJPoNRvF94GtR) | [The Light](https://open.spotify.com/album/784IbHRH7ccOeGUKh16Cc2) | 3:04 | 2023-08-10 | 2023-09-01 |

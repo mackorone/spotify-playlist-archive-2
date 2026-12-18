@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 215701,
+  "num_followers": 215713,
   "original_name": "This Is Jes\u00fas Adri\u00e1n Romero",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAACmQmmCtuSy2Ea8pfkicBl7",
+  "snapshot_id": "ayCDAAAAAAC88fN/VvoN0+/AAPYs6Frw",
   "tracks": [
     {
       "added_at": null,
@@ -795,22 +795,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Origen Y Esencia",
-        "url": "https://open.spotify.com/album/1M2YOSUuNw8Lf4fSXRJ8FS"
-      },
-      "artists": [
-        {
-          "name": "Jes\u00fas Adri\u00e1n Romero",
-          "url": "https://open.spotify.com/artist/29SeiO68HQHBs7pDdWOvvX"
-        }
-      ],
-      "duration_ms": 233586,
-      "name": "El Anhelo de Mi Voz",
-      "url": "https://open.spotify.com/track/60dUV3Tt4lpU5ghaIIFKA6"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Te Dar\u00e9 Lo Mejor (En Vivo)",
         "url": "https://open.spotify.com/album/2oOY5CmzdnFhSYR86CQOfc"
       },
@@ -827,6 +811,22 @@
       "duration_ms": 360666,
       "name": "Al Estar Ante Ti - En Vivo",
       "url": "https://open.spotify.com/track/6VME9YhmZh1lnqliUGnx5y"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Origen Y Esencia",
+        "url": "https://open.spotify.com/album/1M2YOSUuNw8Lf4fSXRJ8FS"
+      },
+      "artists": [
+        {
+          "name": "Jes\u00fas Adri\u00e1n Romero",
+          "url": "https://open.spotify.com/artist/29SeiO68HQHBs7pDdWOvvX"
+        }
+      ],
+      "duration_ms": 233586,
+      "name": "El Anhelo de Mi Voz",
+      "url": "https://open.spotify.com/track/60dUV3Tt4lpU5ghaIIFKA6"
     },
     {
       "added_at": null,

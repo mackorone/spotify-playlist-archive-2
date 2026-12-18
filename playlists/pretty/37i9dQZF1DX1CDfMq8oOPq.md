@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1CDfMq8oOPq.md) - [plain]
 
 > casaco de pele ✅ cabelo sempre na estica ✅ // Afrodite Bxd
 
-[Spotify](https://open.spotify.com/user/spotify) - 104,635 likes - 50 songs - 2 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 104,642 likes - 50 songs - 2 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,9 +44,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1CDfMq8oOPq.md) - [plain]
 | 34 | [Vinho e Sushi](https://open.spotify.com/track/5m6jyw6GLzw9Bpdhgv24PT) | [Afrodite Bxd](https://open.spotify.com/artist/6yofdBnMvY2T1pjLwlN6i5), [DJ 2F](https://open.spotify.com/artist/3tkq9ZnBaejLPLRpg8kGET) | [O Começo de Algo Novo](https://open.spotify.com/album/0v78d5gyOHWhxexMv0QEwf) | 2:06 |
 | 35 | [O OURO](https://open.spotify.com/track/0XiCLdW2aLwm6LcyHvirWq) | [Mylena Drague](https://open.spotify.com/artist/1ODMXHrfQ2k5trZl4HqM4d), [Luzk](https://open.spotify.com/artist/330Q01SQBu9PZkCwmsELsy), [Damarcus](https://open.spotify.com/artist/1wv6AJd7XarhSVOIxRhWnc) | [O OURO](https://open.spotify.com/album/6Z2zqrGvbVqHhQEKdUbUOs) | 2:32 |
 | 36 | [DISStrato](https://open.spotify.com/track/28iLSNeOLHxGdrTQ9GNeuG) | [Soh Lopez](https://open.spotify.com/artist/3VXguqIIKhWn5pX4i7X12t), [Modern](https://open.spotify.com/artist/383WIzhrVix9aQlLnLtSEk) | [DISStrato](https://open.spotify.com/album/3CFXQYLTMqCng1dfLH2L9c) | 2:31 |
-| 37 | [QUEBREI SUA CASA](https://open.spotify.com/track/4QMvXgG3Ae5aycBwhKm2q8) | [BUDAH](https://open.spotify.com/artist/08zSkHjCY3ypH4gdBVHWgO) | [QUEBREI SUA CASA](https://open.spotify.com/album/3jeFsTtEnFb1LZpwZbnfHD) | 2:28 |
-| 38 | [As Meninas da Minha Gangue](https://open.spotify.com/track/0RmEe88e9Ex2yYSYJ0QytA) | [Yuli](https://open.spotify.com/artist/0Qopxz7nRcHrKQF0on2HNR), [LYONS PROD.](https://open.spotify.com/artist/1uYUCETagKA8ukZ1VFmXzr), [Greezy](https://open.spotify.com/artist/3exY81LSlWqpL03GFPTEgB) | [As Meninas da Minha Gangue](https://open.spotify.com/album/15teUUGEK5MQXba3hhOm4S) | 2:17 |
-| 39 | [FATOS](https://open.spotify.com/track/3OBFt4K54SALQwVstPled0) | [Avila Beatz](https://open.spotify.com/artist/7xUdVOv7jgGkwdfMlvxaRf), [Laura Sette](https://open.spotify.com/artist/0MAXbFqd77wekpgo1nNUYc), [Mylena Drague](https://open.spotify.com/artist/1ODMXHrfQ2k5trZl4HqM4d), [Alta Rec](https://open.spotify.com/artist/4S88NckzXHTMwvXw7kY0Ii) | [Eunice](https://open.spotify.com/album/4ZwsuuI6g01ilMAdzJDhEy) | 2:44 |
+| 37 | [As Meninas da Minha Gangue](https://open.spotify.com/track/0RmEe88e9Ex2yYSYJ0QytA) | [Yuli](https://open.spotify.com/artist/0Qopxz7nRcHrKQF0on2HNR), [LYONS PROD.](https://open.spotify.com/artist/1uYUCETagKA8ukZ1VFmXzr), [Greezy](https://open.spotify.com/artist/3exY81LSlWqpL03GFPTEgB) | [As Meninas da Minha Gangue](https://open.spotify.com/album/15teUUGEK5MQXba3hhOm4S) | 2:17 |
+| 38 | [FATOS](https://open.spotify.com/track/3OBFt4K54SALQwVstPled0) | [Avila Beatz](https://open.spotify.com/artist/7xUdVOv7jgGkwdfMlvxaRf), [Laura Sette](https://open.spotify.com/artist/0MAXbFqd77wekpgo1nNUYc), [Mylena Drague](https://open.spotify.com/artist/1ODMXHrfQ2k5trZl4HqM4d), [Alta Rec](https://open.spotify.com/artist/4S88NckzXHTMwvXw7kY0Ii) | [Eunice](https://open.spotify.com/album/4ZwsuuI6g01ilMAdzJDhEy) | 2:44 |
+| 39 | [QUEBREI SUA CASA](https://open.spotify.com/track/4QMvXgG3Ae5aycBwhKm2q8) | [BUDAH](https://open.spotify.com/artist/08zSkHjCY3ypH4gdBVHWgO) | [QUEBREI SUA CASA](https://open.spotify.com/album/3jeFsTtEnFb1LZpwZbnfHD) | 2:28 |
 | 40 | [SÍNDROME DE REF](https://open.spotify.com/track/4UzNmje7TGyeU5Mv1QzzVd) | [GEXIS](https://open.spotify.com/artist/0v6hypyGUeuKpNnNeL8APU), [LAI$ROSA](https://open.spotify.com/artist/74sURGnGYZ0MsuL61biTCw), [Agostinhx](https://open.spotify.com/artist/42KlXyEj8tt6vVyxQjpLaL), [Vitonez](https://open.spotify.com/artist/3NAgETVTsxnmj2KDoRWiiL) | [SÍNDROME DE REF](https://open.spotify.com/album/0jpSx2igDLja6sFsIEmBJ0) | 2:56 |
 | 41 | [Como que não fica milionária?](https://open.spotify.com/track/1L9xVHgIT2Ac8u90Rh6QlW) | [Soh Lopez](https://open.spotify.com/artist/3VXguqIIKhWn5pX4i7X12t), [Miranda On The Trk!](https://open.spotify.com/artist/49F1YPFCspHWmoA8tPqHLc), [Frost](https://open.spotify.com/artist/1Pwn5xh6yzHjkDdDOk5xqD) | [Como que não fica milionária?](https://open.spotify.com/album/57XV7XkmjrQkwWQRRfBCGD) | 2:23 |
 | 42 | [EU SOU A FONTE](https://open.spotify.com/track/7DvBUHXM86WjVQiDLASMyy) | [RIRI](https://open.spotify.com/artist/3rxmvehXBhivLmpy0wBUgS), [SlimeCunha](https://open.spotify.com/artist/6aFo1ie5TeHMbcuffLkw7a), [Cashley](https://open.spotify.com/artist/2Qwqi6HFAxi1QZSS0fQrPC), [NXRTHFACE14X](https://open.spotify.com/artist/1tFeb1mSWakaz6SPK5fwF2) | [NÓS CONTRA O MUNDO](https://open.spotify.com/album/2Cs5AiZ8KTYGWPA5vqIMni) | 2:47 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1CDfMq8oOPq.md) - [plain]
 | 49 | [PESTE \- TropikalSession \#09](https://open.spotify.com/track/2OKNNEI45g2cGkFFUo9WxI) | [BIONE](https://open.spotify.com/artist/2rezeeC5zV7kCkdjqT1nGz), [Tropikal081](https://open.spotify.com/artist/12fnsAKGl0HK8gWMl60QQG) | [PESTE \- TropikalSession \#09](https://open.spotify.com/album/3rUv1MpRHYONIQoMO69Egg) | 2:11 |
 | 50 | [Amina](https://open.spotify.com/track/3g4j9Q0F4WX1Fdqo5nE2Tl) | [Tasha & Tracie](https://open.spotify.com/artist/5Gv1C1LY8pWiYcfcdjSNMT) | [Amina](https://open.spotify.com/album/4YaElPtMIzHGiDsnlqh29O) | 3:05 |
 
-Snapshot ID: `AAAAAMRRzYSFnop6cEzqCcs00HIJ8s3W`
+Snapshot ID: `AAAAABnfif6uRHEfF03v4h/AeQFi/Nj8`

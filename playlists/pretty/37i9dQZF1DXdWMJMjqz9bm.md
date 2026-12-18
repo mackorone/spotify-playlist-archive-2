@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdWMJMjqz9bm.md) - [plain]
 
 > a little rap, a little pop, a little country..\. sometimes\. earfzilla on the cover.
 
-[Spotify](https://open.spotify.com/user/spotify) - 227,022 likes - 44 songs - 1 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 227,037 likes - 44 songs - 1 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,4 +53,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdWMJMjqz9bm.md) - [plain]
 | 43 | [CARTIER](https://open.spotify.com/track/07YmDPKRvWOk9Ohoh3CzcZ) | [44phantom](https://open.spotify.com/artist/1vwwjIPFeYoRfAUCqqO6cZ) | [IN RETROSPECT](https://open.spotify.com/album/2AKdxe2LpdgXWR7Gc5dq2K) | 2:22 |
 | 44 | [Back Home](https://open.spotify.com/track/40oYjPdjvFBCZH1Smsk46H) | [Yeat](https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx), [Joji](https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq) | [ADL](https://open.spotify.com/album/6sKe2lWmQxRYhhUnN7dln3) | 3:13 |
 
-Snapshot ID: `AAAAAHQpr/XwLSUFVj0dLbtILBCpwAF4`
+Snapshot ID: `AAAAADlsLgG3OJYoZRL6b14s++ZEXA+y`

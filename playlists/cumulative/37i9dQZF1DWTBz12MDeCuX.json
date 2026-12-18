@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-06-10",
-  "description": "Die Playlist, die dich f\u00fchlt. Cover: ZAH1DE",
+  "description": "Die Playlist, die dich f\u00fchlt. Cover: FINNEAS",
   "name": "me right now",
   "tracks": [
     {
@@ -4750,6 +4750,24 @@
       "duration_ms": 214169,
       "name": "Angst",
       "url": "https://open.spotify.com/track/5M5kGo3XKHte94y3Jf7qxi"
+    },
+    {
+      "album": {
+        "name": "Angst zu fragen",
+        "url": "https://open.spotify.com/album/5YLE4leQ46RVlqdozIJrWU"
+      },
+      "artists": [
+        {
+          "name": "Lutz",
+          "url": "https://open.spotify.com/artist/37aXqf1kn2ry1Lgtax4AJn"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147451,
+      "name": "Angst zu fragen",
+      "url": "https://open.spotify.com/track/2UJcyTKZjC3vxrjTHqPBjX"
     },
     {
       "album": {
@@ -17304,7 +17322,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 132396,
       "name": "Du rufst nicht mehr an",
       "url": "https://open.spotify.com/track/3bjdEMjw0fOOYNeUlUKB4O"
@@ -17666,7 +17684,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 117500,
       "name": "dynamite",
       "url": "https://open.spotify.com/track/3nVrNnbOLSdREwlGDhSmQQ"
@@ -20252,7 +20270,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 223935,
       "name": "expectations (feat. Chappell Roan)",
       "url": "https://open.spotify.com/track/3XmwAZpIMNpTJy8faw3ajD"
@@ -29209,6 +29227,24 @@
     },
     {
       "album": {
+        "name": "HETZAAA",
+        "url": "https://open.spotify.com/album/7gMFi8OuuHWn52lGLOIQdE"
+      },
+      "artists": [
+        {
+          "name": "badchieff",
+          "url": "https://open.spotify.com/artist/6GoNVmYCl0yUm4pEp80vn6"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217728,
+      "name": "HETZAAA",
+      "url": "https://open.spotify.com/track/1t3c79EfIA9KOZGT4ebciR"
+    },
+    {
+      "album": {
         "name": "Heute geht's um gar nichts",
         "url": "https://open.spotify.com/album/26c6TQszBgu8gsFAjlOHtC"
       },
@@ -30486,7 +30522,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 182733,
       "name": "Hund ohne Namen",
       "url": "https://open.spotify.com/track/5S5LBQKkUL97BxiTqslL4Y"
@@ -44125,6 +44161,24 @@
     },
     {
       "album": {
+        "name": "Mit Dir",
+        "url": "https://open.spotify.com/album/1z9Pm3LdXeXa4HKdBojRgN"
+      },
+      "artists": [
+        {
+          "name": "Vintash",
+          "url": "https://open.spotify.com/artist/7HT6Eq3zMZQhU7as3K8XgT"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139379,
+      "name": "Mit Dir",
+      "url": "https://open.spotify.com/track/1J7qQaYxXGfu5i06R2bzwK"
+    },
+    {
+      "album": {
         "name": "pass auf mein herz auf",
         "url": "https://open.spotify.com/album/1Cyp8PDZmddPo100wHR09j"
       },
@@ -49683,6 +49737,24 @@
     },
     {
       "album": {
+        "name": "Ohne Licht",
+        "url": "https://open.spotify.com/album/48vgkjuSgU6UMW8ymIUty3"
+      },
+      "artists": [
+        {
+          "name": "Kane",
+          "url": "https://open.spotify.com/artist/7g8mQetiw4nzFyy0i9RTvf"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207373,
+      "name": "Ohne Licht",
+      "url": "https://open.spotify.com/track/7FebpHlZvsdLKQDxInLvax"
+    },
+    {
+      "album": {
         "name": "Ohne mich",
         "url": "https://open.spotify.com/album/7vPgZlS2nPHi5bGVc7VQdF"
       },
@@ -53656,7 +53728,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 184828,
       "name": "Probl\u00e8mes",
       "url": "https://open.spotify.com/track/3FyxfvambVphmvdwMnGOej"
@@ -55180,7 +55252,7 @@
       ],
       "date_added": "2026-08-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 174222,
       "name": "RMB (Ring My Bell)",
       "url": "https://open.spotify.com/track/3z1qPPLWf0ytO4NyHS8pqS"
@@ -56246,6 +56318,28 @@
       "duration_ms": 186191,
       "name": "Saturn",
       "url": "https://open.spotify.com/track/1bjeWoagtHmUKputLVyDxQ"
+    },
+    {
+      "album": {
+        "name": "PREY",
+        "url": "https://open.spotify.com/album/10wA29w6eN9dJCZJHD34AC"
+      },
+      "artists": [
+        {
+          "name": "absent",
+          "url": "https://open.spotify.com/artist/5jdx9iK9rdclHYrd80tPna"
+        },
+        {
+          "name": "consent2k",
+          "url": "https://open.spotify.com/artist/1GkwFLMHH6Ir6yczxnd4Ts"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122560,
+      "name": "savage",
+      "url": "https://open.spotify.com/track/547MCj1dEyschEiiwJtSqa"
     },
     {
       "album": {
@@ -64378,6 +64472,28 @@
       "duration_ms": 163636,
       "name": "Taylor Swift",
       "url": "https://open.spotify.com/track/23rcM50tzMgQxa9n9nkThM"
+    },
+    {
+      "album": {
+        "name": "TAYLOR SWIFT FREESTYLE",
+        "url": "https://open.spotify.com/album/6GdWqJrNOJqsY2XUchjtTh"
+      },
+      "artists": [
+        {
+          "name": "Gianni Suave",
+          "url": "https://open.spotify.com/artist/1krJvMu9OkhIxX5cMoZGLb"
+        },
+        {
+          "name": "Souly",
+          "url": "https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122292,
+      "name": "TAYLOR SWIFT FREESTYLE",
+      "url": "https://open.spotify.com/track/0uaAZBCNrlOZMFyEoqpRh1"
     },
     {
       "album": {

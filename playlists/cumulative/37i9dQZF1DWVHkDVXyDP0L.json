@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "New and local indie noise. Cover: Mac The Knife",
+  "description": "New and local indie noise. Cover: Wild Honey",
   "name": "Local Noise",
   "tracks": [
     {
@@ -1785,6 +1785,24 @@
     },
     {
       "album": {
+        "name": "Bella",
+        "url": "https://open.spotify.com/album/5lTGYXKfacb8xGNX44Zhlk"
+      },
+      "artists": [
+        {
+          "name": "Heaven Sent",
+          "url": "https://open.spotify.com/artist/2qJoEuEmzPXQOZ6pef9D97"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235789,
+      "name": "Bella",
+      "url": "https://open.spotify.com/track/4KVibPgv7I8K3bW98KQ3SG"
+    },
+    {
+      "album": {
         "name": "Benny's Video",
         "url": "https://open.spotify.com/album/6c3Ol8A3dtGWvo3fa9jun2"
       },
@@ -2862,7 +2880,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 157633,
       "name": "broken",
       "url": "https://open.spotify.com/track/5CwEWNiPVZDTTIw6lMds9m"
@@ -4753,6 +4771,28 @@
     },
     {
       "album": {
+        "name": "Days Away",
+        "url": "https://open.spotify.com/album/2Pdc50by0A5IhswsWnL8Wr"
+      },
+      "artists": [
+        {
+          "name": "Les Krills",
+          "url": "https://open.spotify.com/artist/77ZnexWz72U911ubBQcwpt"
+        },
+        {
+          "name": "Donny Shades",
+          "url": "https://open.spotify.com/artist/0kH3CcvNs20UzYnX0NYVyR"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219000,
+      "name": "Days Away",
+      "url": "https://open.spotify.com/track/1LQ8moNSPttScH93Arc8bt"
+    },
+    {
+      "album": {
         "name": "fainter",
         "url": "https://open.spotify.com/album/05qFLnsjeBAwHtBHM6a8yc"
       },
@@ -5384,7 +5424,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 286411,
       "name": "Don't Make It Dumb",
       "url": "https://open.spotify.com/track/0VjkZBCzjcSFHO2xnkTTfq"
@@ -6735,6 +6775,24 @@
     },
     {
       "album": {
+        "name": "Find Me In Her Smile",
+        "url": "https://open.spotify.com/album/6Ge6oyjKAEmwQMMOLS1dxQ"
+      },
+      "artists": [
+        {
+          "name": "Slowly Slowly",
+          "url": "https://open.spotify.com/artist/2NNeERUBxmB2UrLFfL1Q8e"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 318450,
+      "name": "Find Me In Her Smile",
+      "url": "https://open.spotify.com/track/4oqI6EtDH1jPPqOaaCUBSO"
+    },
+    {
+      "album": {
         "name": "Fine Wine",
         "url": "https://open.spotify.com/album/6nZ8wkDHKbwfiACE47ZBMX"
       },
@@ -6984,7 +7042,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 237623,
       "name": "Flotando",
       "url": "https://open.spotify.com/track/0sil8cOyRbfgEacLt771GW"
@@ -7380,7 +7438,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 190379,
       "name": "Full Powers",
       "url": "https://open.spotify.com/track/3Inb9cDM4YpT0bVUG4D4QX"
@@ -8642,6 +8700,24 @@
       "duration_ms": 144883,
       "name": "Hell",
       "url": "https://open.spotify.com/track/5DbvjTHBLeDCtUyUXhBqsQ"
+    },
+    {
+      "album": {
+        "name": "HERE FOR THE LOVE",
+        "url": "https://open.spotify.com/album/4vDCHHWypVwHiM2yEb2LsL"
+      },
+      "artists": [
+        {
+          "name": "daezy",
+          "url": "https://open.spotify.com/artist/6APtNtrOVubtaC4CcU93fg"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207657,
+      "name": "HERE FOR THE LOVE",
+      "url": "https://open.spotify.com/track/6VzGT7azO0v0WNNjF1Psvl"
     },
     {
       "album": {
@@ -11414,7 +11490,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 221266,
       "name": "Little Green Book",
       "url": "https://open.spotify.com/track/6Qv9ShMC8XZOSNbUqMwGeq"
@@ -12959,6 +13035,24 @@
     },
     {
       "album": {
+        "name": "Mr. Real Estate",
+        "url": "https://open.spotify.com/album/5pnCT1gJMAThOFuUbFCSzZ"
+      },
+      "artists": [
+        {
+          "name": "Crocodylus",
+          "url": "https://open.spotify.com/artist/4Jt36gJvihBXb3FQyOlygw"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136506,
+      "name": "Mr. Real Estate",
+      "url": "https://open.spotify.com/track/44ly2DH5bP9nPU6sI4uGqH"
+    },
+    {
+      "album": {
         "name": "Mulberry",
         "url": "https://open.spotify.com/album/1s4YXwcN2lgfpRrga3ei4x"
       },
@@ -14108,7 +14202,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 178488,
       "name": "One of One",
       "url": "https://open.spotify.com/track/0m7n4F48Uiopiz28nLYiXw"
@@ -14943,6 +15037,24 @@
     },
     {
       "album": {
+        "name": "Play Dumb",
+        "url": "https://open.spotify.com/album/2ADXq5lIT6oNgdAnlGPptX"
+      },
+      "artists": [
+        {
+          "name": "Awning",
+          "url": "https://open.spotify.com/artist/0ySs34NhoHIwOa0LZymJDK"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 280786,
+      "name": "Play Dumb",
+      "url": "https://open.spotify.com/track/71IY4yKmzZtsaKQAEnwoFe"
+    },
+    {
+      "album": {
         "name": "Playing Pool and Drinking all Night",
         "url": "https://open.spotify.com/album/0GdciH8n64a8zQISnJF3C2"
       },
@@ -15726,6 +15838,24 @@
       "duration_ms": 148424,
       "name": "Red Lights",
       "url": "https://open.spotify.com/track/7egbENInwPWegyktIf4rVh"
+    },
+    {
+      "album": {
+        "name": "Red Lights",
+        "url": "https://open.spotify.com/album/59pF8VNeNtJKs42adkadYF"
+      },
+      "artists": [
+        {
+          "name": "Mid Drift",
+          "url": "https://open.spotify.com/artist/6D1ONv6dkTpWhFK4Sfsf8F"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196280,
+      "name": "Red Lights",
+      "url": "https://open.spotify.com/track/6A7nVcu4uGT7s5KFW5ILcg"
     },
     {
       "album": {
@@ -16652,6 +16782,24 @@
       "duration_ms": 189333,
       "name": "Serpent Skin",
       "url": "https://open.spotify.com/track/1gXxraV26TuwUvtV5S1XBF"
+    },
+    {
+      "album": {
+        "name": "Set Me Free",
+        "url": "https://open.spotify.com/album/7JPFJGh3UXHqZMM75Q2XZk"
+      },
+      "artists": [
+        {
+          "name": "Wild Honey",
+          "url": "https://open.spotify.com/artist/0JJ9BiRGbE8y5ohHGZ9PXi"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 277000,
+      "name": "Set Me Free",
+      "url": "https://open.spotify.com/track/407y7CSySDO7unkBZXXR2v"
     },
     {
       "album": {
@@ -18316,7 +18464,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 235357,
       "name": "State Of Things",
       "url": "https://open.spotify.com/track/75cxH1EOqK8BINNC6UZ8eB"
@@ -18406,7 +18554,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 220715,
       "name": "Stay Up to Date On Politics",
       "url": "https://open.spotify.com/track/2zlODSgArTyLCLjqZDdZLT"
@@ -18660,6 +18808,24 @@
       "duration_ms": 115338,
       "name": "Strategic Living",
       "url": "https://open.spotify.com/track/0unLpqclIM6yjzIWI5msEI"
+    },
+    {
+      "album": {
+        "name": "STRAWBERRY CREAM",
+        "url": "https://open.spotify.com/album/3hIZvRYc7PrSRf6REsC8qg"
+      },
+      "artists": [
+        {
+          "name": "Vlads",
+          "url": "https://open.spotify.com/artist/25yl7NIlTYP3f3p2R6mG0R"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117949,
+      "name": "STRAWBERRY CREAM",
+      "url": "https://open.spotify.com/track/25KIgG7IvovDkiOEG1eYkU"
     },
     {
       "album": {
@@ -21734,7 +21900,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 191526,
       "name": "Weekends",
       "url": "https://open.spotify.com/track/2h17Ej0W9xht6Mjh0YI3hu"
@@ -21954,6 +22120,24 @@
       "duration_ms": 158085,
       "name": "What's Next",
       "url": "https://open.spotify.com/track/204AwF6xWxX2OakSgEyICI"
+    },
+    {
+      "album": {
+        "name": "When I Was 3",
+        "url": "https://open.spotify.com/album/2X9TYZFc5ki9PpcQ1F2NCx"
+      },
+      "artists": [
+        {
+          "name": "A. Swayze & The Ghosts",
+          "url": "https://open.spotify.com/artist/6rbA09kzdZICoLg7sWbkGd"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214746,
+      "name": "When I Was 3",
+      "url": "https://open.spotify.com/track/3IsqyLg3wvk9mjtDdShLWP"
     },
     {
       "album": {
@@ -22278,7 +22462,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 209653,
       "name": "Won't Wish You The Best",
       "url": "https://open.spotify.com/track/7unYvfjBwgqyew6C0A1Zf0"

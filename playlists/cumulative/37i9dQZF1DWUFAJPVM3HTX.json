@@ -31548,6 +31548,24 @@
     {
       "album": {
         "name": "HONEYMOON",
+        "url": "https://open.spotify.com/album/4hgcrcC1DbqdM4yeJ9pMsI"
+      },
+      "artists": [
+        {
+          "name": "Paris Alexa",
+          "url": "https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171333,
+      "name": "HONEYMOON",
+      "url": "https://open.spotify.com/track/6mRsXDGxxL6jGhyunWK6xu"
+    },
+    {
+      "album": {
+        "name": "HONEYMOON",
         "url": "https://open.spotify.com/album/2MB8L7pWjQ99nF9If8JTmY"
       },
       "artists": [
@@ -31562,24 +31580,6 @@
       "duration_ms": 171333,
       "name": "HONEYMOON",
       "url": "https://open.spotify.com/track/3MGuSdChxG0ejAS6Erbshd"
-    },
-    {
-      "album": {
-        "name": "HONEYMOON",
-        "url": "https://open.spotify.com/album/4hgcrcC1DbqdM4yeJ9pMsI"
-      },
-      "artists": [
-        {
-          "name": "Parisalexa",
-          "url": "https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV"
-        }
-      ],
-      "date_added": "2026-12-02",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 171333,
-      "name": "HONEYMOON",
-      "url": "https://open.spotify.com/track/6mRsXDGxxL6jGhyunWK6xu"
     },
     {
       "album": {

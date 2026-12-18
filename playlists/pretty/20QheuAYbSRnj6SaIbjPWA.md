@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/20QheuAYbSRnj6SaIbjPWA.md) - [plain]
 
 > 
 
-[Evan](https://open.spotify.com/user/sn313e4ludhgj8lelf5kmxk1l) - 4 likes - 188 songs - 13 hr 5 min
+[Evan](https://open.spotify.com/user/sn313e4ludhgj8lelf5kmxk1l) - 4 likes - 190 songs - 13 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -196,5 +196,7 @@ pretty - [cumulative](/playlists/cumulative/20QheuAYbSRnj6SaIbjPWA.md) - [plain]
 | 186 | [Blame Game](https://open.spotify.com/track/4EndPA8b6FDWYp1RgsnLEB) | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x), [John Legend](https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t) | [My Beautiful Dark Twisted Fantasy](https://open.spotify.com/album/20r762YmB5HeofjMCiPMLv) | 7:49 |
 | 187 | [Sundress](https://open.spotify.com/track/2aPTvyE09vUCRwVvj0I8WK) | [A$AP Rocky](https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca) | [Sundress](https://open.spotify.com/album/3AlyvIIMZyT5LjWFeK5LSl) | 2:38 |
 | 188 | [Climbing Up the Walls](https://open.spotify.com/track/2PDQReEXBViVwkrbQ34vd7) | [Radiohead](https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb) | [OK Computer](https://open.spotify.com/album/6dVIqQ8qmQ5GBnJ9shOYGE) | 4:45 |
+| 189 | [That's Life](https://open.spotify.com/track/1RlQcYsgqSGqkK93oCbw8o) | [Jadu Heart](https://open.spotify.com/artist/7vjRpVXoecwKTEsrb9iscj) | [That's Life](https://open.spotify.com/album/1pvVs7sTy07vO5LfYDGU55) | 3:51 |
+| 190 | [There's So Much Love](https://open.spotify.com/track/4HFn24kY1wwK9b0l0Hvufz) | [French](https://open.spotify.com/artist/7prhENjpr3SdorBtOsq5kI) | [There's So Much Love](https://open.spotify.com/album/4JKVkihc4VOr9NpEY99iSe) | 4:47 |
 
-Snapshot ID: `AAABP9XLM4I31IQOVs88APDVIsgYuJ7o`
+Snapshot ID: `AAABQeVSoyC91A3nSY3mOAws3vGR1Ych`

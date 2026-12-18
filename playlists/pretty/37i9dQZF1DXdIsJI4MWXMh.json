@@ -1,12 +1,12 @@
 {
   "description": "\u00a1A gastar la suela con lo mejor de la ranchera chilena! Foto: La Descendencia Chilena",
-  "num_followers": 87152,
+  "num_followers": 87179,
   "original_name": "Ranchera Chilena",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAM299mJmEA1649XVtCL7TSrxs8hD",
+  "snapshot_id": "AAAAAJZsrh/lRWGhm8+7UmE2hbxvoNnA",
   "tracks": [
     {
       "added_at": "2026-11-20 03:00:50",
@@ -619,22 +619,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Bye Bye Bye",
-        "url": "https://open.spotify.com/album/3HybQiBARxXq9r98LJgr4u"
-      },
-      "artists": [
-        {
-          "name": "Grupo Z\u00fambale Primo",
-          "url": "https://open.spotify.com/artist/7hwlbJCUBQksiqlloB6x9K"
-        }
-      ],
-      "duration_ms": 178000,
-      "name": "Bye Bye Bye",
-      "url": "https://open.spotify.com/track/1OsDVNWHqW6cCCPPFAYMLD"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Una D\u00e9cada de \u00c9xitos",
         "url": "https://open.spotify.com/album/0JnWNO7tFztY1PMVHtnFZl"
       },
@@ -647,6 +631,22 @@
       "duration_ms": 264672,
       "name": "Como Te Va Mi Amor",
       "url": "https://open.spotify.com/track/3wUzYtWsQCFhsMAyVFOhrY"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Bye Bye Bye",
+        "url": "https://open.spotify.com/album/3HybQiBARxXq9r98LJgr4u"
+      },
+      "artists": [
+        {
+          "name": "Grupo Z\u00fambale Primo",
+          "url": "https://open.spotify.com/artist/7hwlbJCUBQksiqlloB6x9K"
+        }
+      ],
+      "duration_ms": 178000,
+      "name": "Bye Bye Bye",
+      "url": "https://open.spotify.com/track/1OsDVNWHqW6cCCPPFAYMLD"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -707,26 +707,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Nacieron para Triunfar, Vol. 1",
-        "url": "https://open.spotify.com/album/37wrVwHHXeP8fHf8E8dPw0"
-      },
-      "artists": [
-        {
-          "name": "Los Chacales del Maule",
-          "url": "https://open.spotify.com/artist/3JwCj883t6VDr4EXsn0UYN"
-        },
-        {
-          "name": "Zona Ranchera",
-          "url": "https://open.spotify.com/artist/7Cl7eiETaiSr1HrZ4PhmaZ"
-        }
-      ],
-      "duration_ms": 279840,
-      "name": "Por Debajo del Agua",
-      "url": "https://open.spotify.com/track/3QPfTAedVVyalXRfplJIKY"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Cuento de Hadas",
         "url": "https://open.spotify.com/album/3j2guUqN0UrPppKJA0qid9"
       },
@@ -743,18 +723,22 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Tequila y Ron",
-        "url": "https://open.spotify.com/album/2C6JZAGFsgvtd0FDqHrZNX"
+        "name": "Nacieron para Triunfar, Vol. 1",
+        "url": "https://open.spotify.com/album/37wrVwHHXeP8fHf8E8dPw0"
       },
       "artists": [
         {
-          "name": "Maria Jose Quintanilla",
-          "url": "https://open.spotify.com/artist/13N9NShchIr3m8hgyVqrRg"
+          "name": "Los Chacales del Maule",
+          "url": "https://open.spotify.com/artist/3JwCj883t6VDr4EXsn0UYN"
+        },
+        {
+          "name": "Zona Ranchera",
+          "url": "https://open.spotify.com/artist/7Cl7eiETaiSr1HrZ4PhmaZ"
         }
       ],
-      "duration_ms": 160512,
-      "name": "Tequila y Ron",
-      "url": "https://open.spotify.com/track/6lcF2tjoK1kLwlxYdGRIkw"
+      "duration_ms": 279840,
+      "name": "Por Debajo del Agua",
+      "url": "https://open.spotify.com/track/3QPfTAedVVyalXRfplJIKY"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -779,6 +763,22 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
+        "name": "Tequila y Ron",
+        "url": "https://open.spotify.com/album/2C6JZAGFsgvtd0FDqHrZNX"
+      },
+      "artists": [
+        {
+          "name": "Maria Jose Quintanilla",
+          "url": "https://open.spotify.com/artist/13N9NShchIr3m8hgyVqrRg"
+        }
+      ],
+      "duration_ms": 160512,
+      "name": "Tequila y Ron",
+      "url": "https://open.spotify.com/track/6lcF2tjoK1kLwlxYdGRIkw"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
         "name": "Ella, La Que No Quiso",
         "url": "https://open.spotify.com/album/1aGRZjZVmiEktlVsCx5lJj"
       },
@@ -791,26 +791,6 @@
       "duration_ms": 275676,
       "name": "Ya Sup\u00e9rame",
       "url": "https://open.spotify.com/track/4iDTrmoyem5De8YZkTGIag"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
-        "name": "Nacieron para Triunfar, Vol. 1",
-        "url": "https://open.spotify.com/album/37wrVwHHXeP8fHf8E8dPw0"
-      },
-      "artists": [
-        {
-          "name": "Los Chacales del Maule",
-          "url": "https://open.spotify.com/artist/3JwCj883t6VDr4EXsn0UYN"
-        },
-        {
-          "name": "Zona Ranchera",
-          "url": "https://open.spotify.com/artist/7Cl7eiETaiSr1HrZ4PhmaZ"
-        }
-      ],
-      "duration_ms": 169466,
-      "name": "Sombrero Vaquero",
-      "url": "https://open.spotify.com/track/3dNAZRp5BnwVuKa7NDjGfE"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -831,6 +811,26 @@
       "duration_ms": 186513,
       "name": "Ni Que Fueras la Mas Buena",
       "url": "https://open.spotify.com/track/69CiCaacgCf6S6GBMIgpm0"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Nacieron para Triunfar, Vol. 1",
+        "url": "https://open.spotify.com/album/37wrVwHHXeP8fHf8E8dPw0"
+      },
+      "artists": [
+        {
+          "name": "Los Chacales del Maule",
+          "url": "https://open.spotify.com/artist/3JwCj883t6VDr4EXsn0UYN"
+        },
+        {
+          "name": "Zona Ranchera",
+          "url": "https://open.spotify.com/artist/7Cl7eiETaiSr1HrZ4PhmaZ"
+        }
+      ],
+      "duration_ms": 169466,
+      "name": "Sombrero Vaquero",
+      "url": "https://open.spotify.com/track/3dNAZRp5BnwVuKa7NDjGfE"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -883,6 +883,22 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
+        "name": "EN HONOR A NUESTRO HERMANO",
+        "url": "https://open.spotify.com/album/7puJ6lr1r0uSTF606zE0ZY"
+      },
+      "artists": [
+        {
+          "name": "Los Flores de Rucalhue",
+          "url": "https://open.spotify.com/artist/6IcXD8DoXOqLkvwpOFTFbf"
+        }
+      ],
+      "duration_ms": 238057,
+      "name": "Asosegando Cachorras",
+      "url": "https://open.spotify.com/track/0NVLkYmGkUKKRJXWIVHzRD"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
         "name": "La Noche Perfecta",
         "url": "https://open.spotify.com/album/5BcggGB8QbXUArz5JXHl5K"
       },
@@ -899,22 +915,6 @@
       "duration_ms": 265789,
       "name": "La Noche Perfecta",
       "url": "https://open.spotify.com/track/3FZnUqmNQNYUH4wvrcCfZT"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
-        "name": "EN HONOR A NUESTRO HERMANO",
-        "url": "https://open.spotify.com/album/7puJ6lr1r0uSTF606zE0ZY"
-      },
-      "artists": [
-        {
-          "name": "Los Flores de Rucalhue",
-          "url": "https://open.spotify.com/artist/6IcXD8DoXOqLkvwpOFTFbf"
-        }
-      ],
-      "duration_ms": 238057,
-      "name": "Asosegando Cachorras",
-      "url": "https://open.spotify.com/track/0NVLkYmGkUKKRJXWIVHzRD"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1035,22 +1035,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Por una Yegua No Se para la Trilla",
-        "url": "https://open.spotify.com/album/1ImwrMRcka92sIKex1lbmm"
-      },
-      "artists": [
-        {
-          "name": "Grupo el duelo",
-          "url": "https://open.spotify.com/artist/00q1iEmkH6dNeT4Os4mAOv"
-        }
-      ],
-      "duration_ms": 193125,
-      "name": "La Mesa 20",
-      "url": "https://open.spotify.com/track/0hDEKg9kg4d46bXmtZzYJO"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Camino al \u00c9xito",
         "url": "https://open.spotify.com/album/2W6UrYOGmHDAgk2boYZaGR"
       },
@@ -1063,6 +1047,22 @@
       "duration_ms": 211813,
       "name": "Los Vampiros",
       "url": "https://open.spotify.com/track/3zE0IrQnWKR2kQt7Bzv2Dh"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Por una Yegua No Se para la Trilla",
+        "url": "https://open.spotify.com/album/1ImwrMRcka92sIKex1lbmm"
+      },
+      "artists": [
+        {
+          "name": "Grupo el duelo",
+          "url": "https://open.spotify.com/artist/00q1iEmkH6dNeT4Os4mAOv"
+        }
+      ],
+      "duration_ms": 193125,
+      "name": "La Mesa 20",
+      "url": "https://open.spotify.com/track/0hDEKg9kg4d46bXmtZzYJO"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1087,22 +1087,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Tengo Que Olvidar",
-        "url": "https://open.spotify.com/album/16xfSSoDDHPQccvkyP3BF1"
-      },
-      "artists": [
-        {
-          "name": "Los Rancheros De Rio Maule",
-          "url": "https://open.spotify.com/artist/6r90tCIVqGvSHLouiTUhQW"
-        }
-      ],
-      "duration_ms": 303902,
-      "name": "Tengo Que Olvidar",
-      "url": "https://open.spotify.com/track/1bulmqK7DEFoD39t3Oh7Wv"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Para Mi Gente Campesina",
         "url": "https://open.spotify.com/album/0WR66V5mPl5xkTLBo4LYAE"
       },
@@ -1119,6 +1103,22 @@
       "duration_ms": 192776,
       "name": "Vivo la Vida",
       "url": "https://open.spotify.com/track/5dSElsITPbdki1S7PuWtjV"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Tengo Que Olvidar",
+        "url": "https://open.spotify.com/album/16xfSSoDDHPQccvkyP3BF1"
+      },
+      "artists": [
+        {
+          "name": "Los Rancheros De Rio Maule",
+          "url": "https://open.spotify.com/artist/6r90tCIVqGvSHLouiTUhQW"
+        }
+      ],
+      "duration_ms": 303902,
+      "name": "Tengo Que Olvidar",
+      "url": "https://open.spotify.com/track/1bulmqK7DEFoD39t3Oh7Wv"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1307,22 +1307,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Tornado Ranchero",
-        "url": "https://open.spotify.com/album/4FUL8GkSqNo8dt1v9em0ON"
-      },
-      "artists": [
-        {
-          "name": "Tornado Ranchero",
-          "url": "https://open.spotify.com/artist/4FDAXy690wtsQDhh6nlZWl"
-        }
-      ],
-      "duration_ms": 267859,
-      "name": "Como T\u00fa",
-      "url": "https://open.spotify.com/track/1TQKYm6U2FnKVCH9E6gJWu"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Cumbias",
         "url": "https://open.spotify.com/album/3mPPWnzitqTU3DnKj6njLY"
       },
@@ -1339,6 +1323,22 @@
       "duration_ms": 235994,
       "name": "El Chorito de Violeta",
       "url": "https://open.spotify.com/track/3vNVMRiqxnmrUobBOMpzaW"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Tornado Ranchero",
+        "url": "https://open.spotify.com/album/4FUL8GkSqNo8dt1v9em0ON"
+      },
+      "artists": [
+        {
+          "name": "Tornado Ranchero",
+          "url": "https://open.spotify.com/artist/4FDAXy690wtsQDhh6nlZWl"
+        }
+      ],
+      "duration_ms": 267859,
+      "name": "Como T\u00fa",
+      "url": "https://open.spotify.com/track/1TQKYm6U2FnKVCH9E6gJWu"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1379,22 +1379,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Todos a la Pista",
-        "url": "https://open.spotify.com/album/4BVbDeIBlFIHn59PGam34e"
-      },
-      "artists": [
-        {
-          "name": "Los Hermanos Sandoval De Calbuco",
-          "url": "https://open.spotify.com/artist/3pSbDa9T4z7Rz51MKXXaLm"
-        }
-      ],
-      "duration_ms": 270883,
-      "name": "Como Quisiera Poder",
-      "url": "https://open.spotify.com/track/7qWb5LYBem5C41FDqql1ae"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "12 A\u00f1os de Historia",
         "url": "https://open.spotify.com/album/26Mb8YUJfW0yhdUmu3YWjn"
       },
@@ -1407,6 +1391,22 @@
       "duration_ms": 178586,
       "name": "La Rumbera",
       "url": "https://open.spotify.com/track/7FM9C1MThKu9AlMltdBZDL"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Todos a la Pista",
+        "url": "https://open.spotify.com/album/4BVbDeIBlFIHn59PGam34e"
+      },
+      "artists": [
+        {
+          "name": "Los Hermanos Sandoval De Calbuco",
+          "url": "https://open.spotify.com/artist/3pSbDa9T4z7Rz51MKXXaLm"
+        }
+      ],
+      "duration_ms": 270883,
+      "name": "Como Quisiera Poder",
+      "url": "https://open.spotify.com/track/7qWb5LYBem5C41FDqql1ae"
     },
     {
       "added_at": "2026-11-20 03:00:50",

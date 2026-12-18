@@ -4,7 +4,7 @@
 
 > Proudly Kenyan gems made for the entire family\. Cover: Ywaya Tajiri
 
-386 songs - 22 hr 15 min
+388 songs - 22 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -152,6 +152,7 @@
 | [Just for You](https://open.spotify.com/track/6nC60raDUJJwfrIGVURfmg) | [Wendy Kimani](https://open.spotify.com/artist/0Ep2fNEERde3ns2luc8clT) | [Just for You](https://open.spotify.com/album/46fEoFxwJ8iG9x6NpiaDlb) | 3:13 | 2025-12-04 | 2026-02-06 |
 | [Kamata Mtu](https://open.spotify.com/track/563oYQZdx8MSThLPgWjsGd) | [Breeder LW](https://open.spotify.com/artist/627ZPdDfhsaXctdPneB5Sy) | [Kamata Mtu](https://open.spotify.com/album/0KktEFRiSmpnB8vsNfxPbJ) | 3:17 | 2026-10-23 |  |
 | [Kamweretho \- Soul Reprise](https://open.spotify.com/track/5Lan8Xs7hoZZd0GOB6IDdJ) | [Tina Ardor](https://open.spotify.com/artist/6PfUzWVHGENDyfBVEYNIZD), [Atmos Blaq](https://open.spotify.com/artist/1cwvUNi7IRMN3zisgyKTzM), [Hendrick Sam](https://open.spotify.com/artist/3JCq2a0rntSwS9gtnhfNO9) | [Kamweretho](https://open.spotify.com/album/1yV5WlSsJQGBnFynhpNG4i) | 5:45 | 2026-07-19 | 2026-07-25 |
+| [KANAIRO](https://open.spotify.com/track/6HtmJJTLBprPhsWrEpCKUD) | [Matata](https://open.spotify.com/artist/7imj8fIllhgGJqvKUVrdgV) | [KANAIRO](https://open.spotify.com/album/0UdjzA4rd8IURJGqo1gMJU) | 3:48 | 2026-12-18 |  |
 | [Karibia](https://open.spotify.com/track/6U8NvVm0jEgvpWjyyxEhxT) | [Curly Imani](https://open.spotify.com/artist/2Y1WQgriHyXVMqSE06BY9p), [Brandon Israel](https://open.spotify.com/artist/7yQqChBjqvpz63ypLxdHvY) | [AFTER US](https://open.spotify.com/album/5libLAftwibIxr6LYOewmn) | 3:20 | 2026-07-25 | 2026-07-31 |
 | [Kautamu Flani](https://open.spotify.com/track/7w5pR36kqvcUgqkdEajIOk) | [Bensoul](https://open.spotify.com/artist/09vo12hHajgG2cZzq0rGmE), [V\-Be](https://open.spotify.com/artist/4J1fmBdd2R01ls06DjuccW) | [Kautamu Flani](https://open.spotify.com/album/6s29SD51M3n6A6nBoEPNgd) | 4:18 | 2025-10-23 | 2026-03-27 |
 | [Kesi](https://open.spotify.com/track/6b88irsnQDkjDIuDon4cT6) | [Fena Gitu](https://open.spotify.com/artist/5uWJrA5m2FRzq2FnZAmL1W) | [Kesi](https://open.spotify.com/album/6ApURyqGTLmG6pVyDbX60Z) | 2:56 | 2026-11-13 |  |
@@ -223,6 +224,7 @@
 | [Mwanga](https://open.spotify.com/track/4pdLvkSE1bgUWPJEEtEvQn) | [SERRO](https://open.spotify.com/artist/4r3svQfFw0Ae5GMplY92u9) | [Dusk to Dawn](https://open.spotify.com/album/0BotPpY6sS0Mi7qusHSv8A) | 3:45 | 2026-07-25 | 2026-07-31 |
 | [Mwecheche](https://open.spotify.com/track/54Xa5HImqHMUh1Bm46CkMx) | [Willy Paul](https://open.spotify.com/artist/3CCHaNvCKYNWWrAYo5C8TL) | [Mwecheche](https://open.spotify.com/album/1xyBwnIrSWsoXZOHYIewV9) | 2:49 | 2026-09-04 | 2026-11-27 |
 | [MWOMBOKO](https://open.spotify.com/track/33al7Pqsv2FrvwegZ4S1ul) | [MURINGI](https://open.spotify.com/artist/7f2ru63Hc00D1hDwa4bBns), [Mwalimu Waruks](https://open.spotify.com/artist/5lQ5aW345uTBZJfEMOJI6J) | [Back to Basics](https://open.spotify.com/album/1sW9oTe3aSeWC4pOkGNBgR) | 3:12 | 2026-07-25 | 2026-07-31 |
+| [My Dia](https://open.spotify.com/track/662TVjAeOTeVBuPUlvZE7T) | [Hornsphere](https://open.spotify.com/artist/27PRI6n81ZU9wJUSbIiLUN), [Ayrosh](https://open.spotify.com/artist/3eUpzhdVQkVaAKWn09Ka8l), [MURINGI](https://open.spotify.com/artist/7f2ru63Hc00D1hDwa4bBns) | [Horns for Hire](https://open.spotify.com/album/4GhtJRxLayY7bslj8G1vg0) | 3:34 | 2026-12-18 |  |
 | [My Lady](https://open.spotify.com/track/43vAHBJD2MimEVUVhixbBp) | [Willy Paul](https://open.spotify.com/artist/3CCHaNvCKYNWWrAYo5C8TL) | [My Lady](https://open.spotify.com/album/7FVOFeOpO8F36zxl62IkRF) | 3:12 | 2025-10-23 | 2025-12-12 |
 | [NaEnjoy](https://open.spotify.com/track/5HYDoscfBYwQhLxkMY2dXs) | [Bensoul](https://open.spotify.com/artist/09vo12hHajgG2cZzq0rGmE), [Watendawili](https://open.spotify.com/artist/0q5lwUUiJEjoNVtHQv1jdn) | [NaEnjoy](https://open.spotify.com/album/3X0ByBetVJ3YDL5tSTgjRt) | 3:30 | 2026-04-23 | 2026-10-10 |
 | [Nairobi](https://open.spotify.com/track/6gTXOmQNRrtyPvlmHxrI3Y) | [Liboi](https://open.spotify.com/artist/6HOD1hSjJf0TNjnWmt4nAp) | [Nairobi](https://open.spotify.com/album/2GWnVEqnlS4HZV6X05zeHd) | 5:17 | 2026-07-25 | 2026-07-31 |
@@ -302,7 +304,7 @@
 | [Sema](https://open.spotify.com/track/2CQiXfEnXCnBh6UJ7C1zbW) | [Feddy Njuki](https://open.spotify.com/artist/2GL69DSAxhHqWQu1Y5PXoJ), [Davy Waweru](https://open.spotify.com/artist/19Y9KysWDrkmZyMy8VRpOp), [Shad Mziki](https://open.spotify.com/artist/6PeImNdckdZZXtOo2VrhUO) | [Sema](https://open.spotify.com/album/3upNBRjHjnJwkdWdSggeko) | 3:25 | 2025-12-18 | 2026-04-03 |
 | [Sema](https://open.spotify.com/track/4QMUiXAvY2zteWtKUCIUhq) | [FEMI ONE](https://open.spotify.com/artist/1Kg4nxeTD9wP3082jp1nkH), [Njerae](https://open.spotify.com/artist/74HCIpcjuBFnsd7PoYSglQ), [Brandy Maina](https://open.spotify.com/artist/7miUm4PxOWQDIPIcqKDfT4) | [Sema](https://open.spotify.com/album/0L3QjJwMGS3Gtl72tHvNAR) | 2:58 | 2026-07-25 | 2026-07-31 |
 | [Server](https://open.spotify.com/track/3hG3x8Msj5c4X86oJAuRms) | [Fathermoh](https://open.spotify.com/artist/7nzWhKIO0MuVrFR69jQxTA), [Bensoul](https://open.spotify.com/artist/09vo12hHajgG2cZzq0rGmE), [NDOVU KUU](https://open.spotify.com/artist/6QwcM8l3VfDjl3SZD7QAGP) | [Server](https://open.spotify.com/album/3sQWGx5e4dRVztWo72Qahl) | 4:05 | 2025-11-27 | 2026-03-20 |
-| [Settle Down](https://open.spotify.com/track/3yfYsCr4V9Ox6C6erZ8yrE) | [Ayrosh](https://open.spotify.com/artist/3eUpzhdVQkVaAKWn09Ka8l) | [Mahiga](https://open.spotify.com/album/4wDKpWJfovZ3IbDAvdx1SB) | 2:33 | 2026-10-30 |  |
+| [Settle Down](https://open.spotify.com/track/3yfYsCr4V9Ox6C6erZ8yrE) | [Ayrosh](https://open.spotify.com/artist/3eUpzhdVQkVaAKWn09Ka8l) | [Mahiga](https://open.spotify.com/album/4wDKpWJfovZ3IbDAvdx1SB) | 2:33 | 2026-10-30 | 2026-12-18 |
 | [Shake Yo Bam Bam](https://open.spotify.com/track/4uMV6Gsxibm7DglXz1vMn5) | [Sauti Sol](https://open.spotify.com/artist/4Rj9lQm9oSiMlirgpsM6eo) | [Live and Die in Afrika](https://open.spotify.com/album/0VHxZXfjGP0KuIBFxsWTTZ) | 3:19 | 2025-11-21 | 2025-11-28 |
 | [Sherehe](https://open.spotify.com/track/0LIGKZ120eaCvnAk3kdgyU) | [Shanariha Evans](https://open.spotify.com/artist/1tiS9gycVIZc7IaRSzckRn) | [Sherehe](https://open.spotify.com/album/38GijG8A1qndX1QWurxPyG) | 2:41 | 2026-10-30 |  |
 | [Shika Shika](https://open.spotify.com/track/51rVXtE39Uz0vXFnJsaQwc) | [Savinnah](https://open.spotify.com/artist/3cd1tAs8P9mpjE4e4kBbQb) | [Shika Shika](https://open.spotify.com/album/07BqesCEIbC6SN4fAIt9aJ) | 2:24 | 2026-05-22 | 2026-08-21 |
@@ -391,7 +393,7 @@
 | [WORK IT OUT](https://open.spotify.com/track/5s0bXHOz5rbMrQvmBtqh1q) | [Llumi](https://open.spotify.com/artist/2lyFzeIMo0XjLX5Av39DgJ) | [WORK IT OUT](https://open.spotify.com/album/2rle90HflR5WcfzPuevbXB) | 2:45 | 2026-08-20 | 2026-11-06 |
 | [Woyoyo](https://open.spotify.com/track/7b79oZSff9FUfR2eaiHYld) | [Victoria Kimani](https://open.spotify.com/artist/6HbeytIa6j2WCdPQzCrXpf) | [Woyoyo](https://open.spotify.com/album/0PiO7anaZarpbXYntuawsR) | 2:18 | 2026-11-13 |  |
 | [Yeyo](https://open.spotify.com/track/6Hzjb6KpJLJmIS86PdYDLi) | [Ochiko](https://open.spotify.com/artist/33hRHDCTA20GjDaJaCIEXi), [Coster Ojwang](https://open.spotify.com/artist/5Enu81gcqNqHxFEYOOae1J) | [The Footprint](https://open.spotify.com/album/04ZdDUDZ05hdtUawvudVL4) | 3:48 | 2026-07-15 | 2026-07-21 |
-| [Yumba](https://open.spotify.com/track/3fTDjGxNXkbFb4vV4azZC2) | [Nadia Mukami](https://open.spotify.com/artist/5nnVpORg4Aha9aWRTZA5No), [Arrow Bwoy](https://open.spotify.com/artist/7jHbsm6yjbct2wbuvzBEKr) | [Yumba](https://open.spotify.com/album/17xhtsM9UXKj9LQTGurliF) | 3:00 | 2026-09-25 |  |
+| [Yumba](https://open.spotify.com/track/3fTDjGxNXkbFb4vV4azZC2) | [Nadia Mukami](https://open.spotify.com/artist/5nnVpORg4Aha9aWRTZA5No), [Arrow Bwoy](https://open.spotify.com/artist/7jHbsm6yjbct2wbuvzBEKr) | [Yumba](https://open.spotify.com/album/17xhtsM9UXKj9LQTGurliF) | 3:00 | 2026-09-25 | 2026-12-18 |
 | [Za Mabuda](https://open.spotify.com/track/6OPKqbBsS6C0zyaotWUJzg) | [V\-Be](https://open.spotify.com/artist/4J1fmBdd2R01ls06DjuccW), [Scar Mkadinali](https://open.spotify.com/artist/61npyqrvQo2AGnjNqIV6E7) | [Za Mabuda](https://open.spotify.com/album/4yEKWHb7dKVNlxsDMcEvOE) | 3:45 | 2025-12-11 | 2026-04-24 |
 | [Zuzu \(Kompa Edit\)](https://open.spotify.com/track/7bBozqP0QRlNyVADxLaelB) | [Shad Mziki](https://open.spotify.com/artist/6PeImNdckdZZXtOo2VrhUO) | [Zuzu \(Kompa Edit\)](https://open.spotify.com/album/61Je6BNoJ8GjiRktsw1zuC) | 4:32 | 2026-05-22 | 2026-09-04 |
 

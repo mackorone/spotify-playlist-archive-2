@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-111 songs - 5 hr 47 min
+112 songs - 5 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -77,7 +77,8 @@
 | [Nightales](https://open.spotify.com/track/4r0zC8FXAyB7ElkqrnMzF3) | [Redfield](https://open.spotify.com/artist/2cW1LUTqGx2JMe0oAGx9OV), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Nightales](https://open.spotify.com/album/5kPhV5VRedNjMpsJx9XkvI) | 3:15 | 2024-05-14 | 2025-02-25 |
 | [No More Chances \(If You Really Love Somebody\)](https://open.spotify.com/track/2cIdK8ARSHQzVHB1y8AaSB) | [Wilson](https://open.spotify.com/artist/5jHgwbuuTlQe69rYvxCXw1), [ManyFew](https://open.spotify.com/artist/7oZdp9UWjuC68LeJSYeKZL), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [No More Chances \(If You Really Love Somebody\)](https://open.spotify.com/album/52abydu94tscxlsziY2dX5) | 3:09 | 2024-05-14 |  |
 | [Ocean \(feat\. Kelli\-Leigh\)](https://open.spotify.com/track/1QdBC10lbePtRz9dsAmWww) | [Josh Hunter](https://open.spotify.com/artist/3DWpDqNBdUvlSfzRk27N4z), [Salena Mastroianni](https://open.spotify.com/artist/0X9HZbVBzUgugjKVgrYk6W), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Ocean \(feat\. Kelli\-Leigh\)](https://open.spotify.com/album/0pWRQ46YOE7lVnrNMfJBAl) | 2:48 | 2026-01-25 |  |
-| [Oh No You Didn't \(Clear Six Remix\)](https://open.spotify.com/track/7LHpkmMCScjJAwVFTRKy0X) | [Hix](https://open.spotify.com/artist/5aPDZDLHc63XbN7YbLdTIO), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff), [Clear Six](https://open.spotify.com/artist/7v4uoBQXCgUEbtHuvDfNce) | [Oh No You Didn't \(Clear Six Remix\)](https://open.spotify.com/album/2Y9Fdmwh08DX07uquHbuH5) | 2:38 | 2024-05-14 |  |
+| [Oh No You Didn't](https://open.spotify.com/track/6mx1EV7gL2xMUngYeUWYkO) | [Hix](https://open.spotify.com/artist/5aPDZDLHc63XbN7YbLdTIO), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Oh No You Didn't](https://open.spotify.com/album/2nTdPLztEQ8yWd80IhpWsL) | 2:56 | 2026-12-18 |  |
+| [Oh No You Didn't \(Clear Six Remix\)](https://open.spotify.com/track/7LHpkmMCScjJAwVFTRKy0X) | [Hix](https://open.spotify.com/artist/5aPDZDLHc63XbN7YbLdTIO), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff), [Clear Six](https://open.spotify.com/artist/7v4uoBQXCgUEbtHuvDfNce) | [Oh No You Didn't \(Clear Six Remix\)](https://open.spotify.com/album/2Y9Fdmwh08DX07uquHbuH5) | 2:38 | 2024-05-14 | 2026-12-18 |
 | [On Repeat](https://open.spotify.com/track/560XM9FI9xl5H6RK8S1LqH) | [Mike Mago](https://open.spotify.com/artist/5lwT6gFdwV3Wcol07KUiJx), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [On Repeat](https://open.spotify.com/album/0ezmC8VHRQijLPVBPIri2S) | 3:03 | 2024-05-14 |  |
 | [On Top Of Mine \(feat\. Kelli\-Leigh\)](https://open.spotify.com/track/4YwOxXdhqzvgglya1LBExq) | [Firebeatz](https://open.spotify.com/artist/53YSn9tHwGJ6bq5P0gGoYo), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [On Top Of Mine \(feat\. Kelli\-Leigh\)](https://open.spotify.com/album/2mNHYkd1vO5w9sbAvHRDWE) | 2:23 | 2024-05-14 |  |
 | [Pulse](https://open.spotify.com/track/7yw3aTLXNcxC2gdkeV8hWE) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [LEGACY](https://open.spotify.com/album/1qG5yVar9ZAHFuFqvtJ6QP) | 2:55 | 2025-09-25 | 2026-05-19 |

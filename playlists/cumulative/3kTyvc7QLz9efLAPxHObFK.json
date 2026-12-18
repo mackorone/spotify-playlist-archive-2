@@ -5735,6 +5735,24 @@
     },
     {
       "album": {
+        "name": "Believe",
+        "url": "https://open.spotify.com/album/6n1namopqxohyaAycbtuta"
+      },
+      "artists": [
+        {
+          "name": "Dual Damage",
+          "url": "https://open.spotify.com/artist/05bETZtzSdUI5fconFIKRX"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108804,
+      "name": "Believe",
+      "url": "https://open.spotify.com/track/6aLZ59hkLHLJSlzG0ISzO5"
+    },
+    {
+      "album": {
         "name": "Below Zero",
         "url": "https://open.spotify.com/album/3nxgaJIxf1Fr953KGuOyw9"
       },

@@ -1,29 +1,13 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 66219,
+  "num_followers": 66234,
   "original_name": "This Is Alcolirykoz",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAACSS63PAjAggG8LjhACIDKG",
+  "snapshot_id": "ayCDAAAAAACfwKCrqWdQ/RYPOgs/avYO",
   "tracks": [
-    {
-      "added_at": null,
-      "album": {
-        "name": "Todo en su Lugar",
-        "url": "https://open.spotify.com/album/5uuT8gFg6dnyXyxPqbBUAM"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        }
-      ],
-      "duration_ms": 172584,
-      "name": "Todo en su Lugar",
-      "url": "https://open.spotify.com/track/0aYmvDevxsjX82mUitCa4F"
-    },
     {
       "added_at": null,
       "album": {
@@ -303,6 +287,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Todo en su Lugar",
+        "url": "https://open.spotify.com/album/5uuT8gFg6dnyXyxPqbBUAM"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        }
+      ],
+      "duration_ms": 172584,
+      "name": "Todo en su Lugar",
+      "url": "https://open.spotify.com/track/0aYmvDevxsjX82mUitCa4F"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Aranjuez",
         "url": "https://open.spotify.com/album/3VXuNp5vOx2aX2tfe6AaYm"
       },
@@ -359,6 +359,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Servicios Ambulatorioz",
+        "url": "https://open.spotify.com/album/13AZK07VZhsbPB5KhlRaw2"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        }
+      ],
+      "duration_ms": 244120,
+      "name": "Chang\u00f3",
+      "url": "https://open.spotify.com/track/3QhblCgkjpbYIkB6kfMsyE"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Efectos Secundarios",
         "url": "https://open.spotify.com/album/72fxZydAOtlLc4XiAWeFzq"
       },
@@ -379,22 +395,6 @@
       "duration_ms": 280200,
       "name": "La Noche",
       "url": "https://open.spotify.com/track/5Vkk7yLVjeTQfX3MFfK56L"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Servicios Ambulatorioz",
-        "url": "https://open.spotify.com/album/13AZK07VZhsbPB5KhlRaw2"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        }
-      ],
-      "duration_ms": 244120,
-      "name": "Chang\u00f3",
-      "url": "https://open.spotify.com/track/3QhblCgkjpbYIkB6kfMsyE"
     },
     {
       "added_at": null,

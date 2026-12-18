@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWOGXILUAh53.md) - [plain]
 
 > The hottest new pop with all the drops\. Cover: Bebe Rexha
 
-[Spotify](https://open.spotify.com/user/spotify) - 468,519 likes - 99 songs - 5 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 468,738 likes - 99 songs - 5 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWOGXILUAh53.md) - [plain]
 | 78 | [TRALALA](https://open.spotify.com/track/6hPPwiXH4Y4kmc121v9Fdg) | [manifest](https://open.spotify.com/artist/2WjzL05RyqIk5n53sZc9nf) | [TRALALA](https://open.spotify.com/album/4pfxDNLAqfyDk5xVjddGIr) | 3:15 |
 | 79 | [Need That Love](https://open.spotify.com/track/5naE2RTuFzv12BDWROZCSL) | [Sam Feldt](https://open.spotify.com/artist/20gsENnposVs2I4rQ5kvrf), [ÁSDÍS](https://open.spotify.com/artist/28y5ZcfpdZAfeEE5ftCfUg) | [Need That Love](https://open.spotify.com/album/61s6hSUjCklbKFsw1Pmmx1) | 2:36 |
 | 80 | [Think About Us](https://open.spotify.com/track/2uC70BVK4qURmcuAe9WGYr) | [Louis The Child](https://open.spotify.com/artist/7wg1qvie3KqDNQbAkTdbX0), [Saint Monet](https://open.spotify.com/artist/4e2ZNjwJe4tq6QEkvie7hR), [Darby](https://open.spotify.com/artist/6rErJmMCoNHUX0Z99uBB8m) | [Think About Us](https://open.spotify.com/album/2rzOhYUd419EtuV6f54Utt) | 2:54 |
-| 81 | [Bye Bye Inhibitions](https://open.spotify.com/track/0uI8zAUhinOJDIfWYam8lX) | [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W), [NAYEON](https://open.spotify.com/artist/1VwDG9aBflQupaFNjUru9A), [TWICE](https://open.spotify.com/artist/7n2Ycct7Beij7Dj7meI4X0) | [Bye Bye Inhibitions](https://open.spotify.com/album/39DwtUa6MsygEQAFlyExSq) | 2:26 |
+| 81 | [Bye Bye Inhibitions](https://open.spotify.com/track/0uI8zAUhinOJDIfWYam8lX) | [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W), [NAYEON](https://open.spotify.com/artist/1VwDG9aBflQupaFNjUru9A) | [Bye Bye Inhibitions](https://open.spotify.com/album/39DwtUa6MsygEQAFlyExSq) | 2:26 |
 | 82 | [Madonna](https://open.spotify.com/track/3Xbfw6oJBNh4t2M8pNWglg) | [Maisi and the Disco](https://open.spotify.com/artist/7aldgASM0QRSQNHTdfBV7W) | [Madonna](https://open.spotify.com/album/2LXqQyS3IfDQ08lgsspmP4) | 2:45 |
 | 83 | [Stay For Love](https://open.spotify.com/track/4jVuZjOuBL2yj4R3fgeBAf) | [Kaskade](https://open.spotify.com/artist/6TQj5BFPooTa08A7pk8AQ1), [Brieanna Grace](https://open.spotify.com/artist/5tpQ8DM8YGZRtBI0zyxTwg) | [ORIGIN //](https://open.spotify.com/album/5WefrvxluoqwDRSHC0UUav) | 4:34 |
 | 84 | [DIP](https://open.spotify.com/track/0cLQo9kMwh075LzY4vWit0) | [Sean Paul](https://open.spotify.com/artist/3Isy6kedDrgPYoTS1dazA9), [Sommer Ray](https://open.spotify.com/artist/7EdXiDSXhpAzHmb2PWd2Kp) | [DIP](https://open.spotify.com/album/7hogRmRSMRuGz63RqgqqBU) | 3:27 |
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWOGXILUAh53.md) - [plain]
 | 98 | [Company](https://open.spotify.com/track/1VixD42StOF93a1naJMGnb) | [Clean Bandit](https://open.spotify.com/artist/6MDME20pz9RveH9rEXvrOM), [Chlöe](https://open.spotify.com/artist/1FtBEIWAwvw5ymBen5GICR), [OMAH LAY](https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO) | [Company](https://open.spotify.com/album/1tHG3rISWudn1FJoDjV56d) | 2:52 |
 | 99 | [Hollow](https://open.spotify.com/track/5MSPozbZ7TQSNIBsd4qjlt) | [Marshmello](https://open.spotify.com/artist/64KEffDW9EtZ1y2vBYgq8T), [Cameron Whitcomb](https://open.spotify.com/artist/6dhXvR5MsnlwYguRuqoapR) | [Hollow](https://open.spotify.com/album/4lZQjjnhdmMoaEW6A9SJBJ) | 3:15 |
 
-Snapshot ID: `AAAAAFXB6kUHwxSBXm6YCbpYRg5OrBba`
+Snapshot ID: `AAAAAOLcP/KpGqpVO7RxYFDPTn1fLYb0`

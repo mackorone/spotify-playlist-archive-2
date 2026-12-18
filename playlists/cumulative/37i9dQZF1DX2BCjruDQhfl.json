@@ -811,6 +811,24 @@
     },
     {
       "album": {
+        "name": "B.B.B",
+        "url": "https://open.spotify.com/album/6ui578IEoOHFE5gKG0Epet"
+      },
+      "artists": [
+        {
+          "name": "JNR",
+          "url": "https://open.spotify.com/artist/4JM0piKYNa0jsTsFTPDWC1"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141008,
+      "name": "B.B.B",
+      "url": "https://open.spotify.com/track/4nlsXFpnccGvT3zN7DesQ3"
+    },
+    {
+      "album": {
         "name": "Baby (Is it a Crime)",
         "url": "https://open.spotify.com/album/6UyYWiOrIJMlccE1DmNRHK"
       },
@@ -1424,6 +1442,28 @@
       "duration_ms": 152013,
       "name": "Blijf Bij Mij",
       "url": "https://open.spotify.com/track/3eXXBkkrs33qvJXwUHhWxS"
+    },
+    {
+      "album": {
+        "name": "Blijf In Beweging",
+        "url": "https://open.spotify.com/album/6Nz5wUeswcvQs44Jp4ihdi"
+      },
+      "artists": [
+        {
+          "name": "Udi Mars",
+          "url": "https://open.spotify.com/artist/2EqLmeAXEqGuGQIdqXAcgi"
+        },
+        {
+          "name": "Timo",
+          "url": "https://open.spotify.com/artist/0tRAunfxaBj1qbYTvC35Oj"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149106,
+      "name": "Blijf In Beweging",
+      "url": "https://open.spotify.com/track/6G5H53kcuUDEQIYiyP2yZt"
     },
     {
       "album": {
@@ -4741,6 +4781,28 @@
     },
     {
       "album": {
+        "name": "Kiyamasa",
+        "url": "https://open.spotify.com/album/6hmyB7UyKRMQhIOjAF72UB"
+      },
+      "artists": [
+        {
+          "name": "Afro Bros",
+          "url": "https://open.spotify.com/artist/3wtMPMvPtiFylbnNXF6CAj"
+        },
+        {
+          "name": "Idahams",
+          "url": "https://open.spotify.com/artist/6jPVueiSr0OHgVetuTuv5O"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165969,
+      "name": "Kiyamasa",
+      "url": "https://open.spotify.com/track/7KKuEFu2Mw8mW2yM2FBszr"
+    },
+    {
+      "album": {
         "name": "De Ene Hand Wast De Ander (Deluxe)",
         "url": "https://open.spotify.com/album/4kiNumKo95FBrtwmIC6uF5"
       },
@@ -4756,6 +4818,28 @@
       "duration_ms": 160340,
       "name": "Kom Je Halen",
       "url": "https://open.spotify.com/track/1jP8mOe5joQg5isHUTukcg"
+    },
+    {
+      "album": {
+        "name": "SWAGUU (DELUXE)",
+        "url": "https://open.spotify.com/album/7hJoEolpazuYeutOKmYwa0"
+      },
+      "artists": [
+        {
+          "name": "Seyi Vibez",
+          "url": "https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx"
+        },
+        {
+          "name": "Burna Boy",
+          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146916,
+      "name": "Korin (feat. Burna Boy)",
+      "url": "https://open.spotify.com/track/3DeUqiIXw3wKmSdBnkHcBT"
     },
     {
       "album": {
@@ -4952,7 +5036,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 195103,
       "name": "laat zien.",
       "url": "https://open.spotify.com/track/2AAKrgzHsjP7vYQSPazY3f"
@@ -5646,6 +5730,24 @@
       "duration_ms": 115369,
       "name": "Makkie",
       "url": "https://open.spotify.com/track/5Tj2SjmEqtqw2SzWlfDiWO"
+    },
+    {
+      "album": {
+        "name": "Yu Tranga",
+        "url": "https://open.spotify.com/album/7At9WIoidPQ6fhMkWUHZsh"
+      },
+      "artists": [
+        {
+          "name": "Jairzinho",
+          "url": "https://open.spotify.com/artist/4owt1GWUqAh4gsXT13roop"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176385,
+      "name": "Mami Van Pa",
+      "url": "https://open.spotify.com/track/0bjyySbNykJcMGtwWb7SrC"
     },
     {
       "album": {
@@ -6762,7 +6864,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 236548,
       "name": "On Me",
       "url": "https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86"
@@ -8328,7 +8430,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 148172,
       "name": "So Amazing",
       "url": "https://open.spotify.com/track/2K4g1jqXcHov6GBfSaBd25"
@@ -10604,7 +10706,7 @@
       ],
       "date_added": "2026-08-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 117987,
       "name": "Zomerblousje",
       "url": "https://open.spotify.com/track/29nZWbihJC0l6ijK7sJFkb"

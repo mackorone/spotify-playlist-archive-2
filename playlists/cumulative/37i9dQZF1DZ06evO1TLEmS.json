@@ -1536,10 +1536,28 @@
       ],
       "date_added": "2025-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 199520,
       "name": "My Full Name",
       "url": "https://open.spotify.com/track/54BTdSX1jqE366VPHeGfWh"
+    },
+    {
+      "album": {
+        "name": "My Full Name (Live at Big Ears)",
+        "url": "https://open.spotify.com/album/0utMZ6SMRdhyeJjUo2HkEy"
+      },
+      "artists": [
+        {
+          "name": "Madison Cunningham",
+          "url": "https://open.spotify.com/artist/3h9TfIgwhovQELlP2jj4xL"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266493,
+      "name": "My Full Name - Live at Big Ears",
+      "url": "https://open.spotify.com/track/3FHeSHN1qGFvFYKo4A5Uh5"
     },
     {
       "album": {

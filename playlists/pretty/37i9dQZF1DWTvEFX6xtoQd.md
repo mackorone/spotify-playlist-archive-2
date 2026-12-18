@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTvEFX6xtoQd.md) - [plain]
 
 > 528 Hz solfeggio frequencies used by many to activate positive energy
 
-[Spotify](https://open.spotify.com/user/spotify) - 402,367 likes - 210 songs - 9 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 402,719 likes - 210 songs - 9 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -219,4 +219,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTvEFX6xtoQd.md) - [plain]
 | 209 | [528 Hz Lunar Aura](https://open.spotify.com/track/4ZHFWlPsfSb3WuQlkulgd3) | [Zephyrical](https://open.spotify.com/artist/35kdbaWQLDJudwBytHuiyW) | [528 Hz Lunar Aura](https://open.spotify.com/album/6EkZMhJ0ANiXHPkDmuZVaX) | 2:41 |
 | 210 | [unwinding mind 528 Hz](https://open.spotify.com/track/4ygQzLDawyji6Q0VxhQDfV) | [nite sky](https://open.spotify.com/artist/6zoOpIO7PCBlRaOP10TdJc) | [solfeggio frequencies: clearing the mind](https://open.spotify.com/album/7taDIIEzVvJjZfwpoRndRx) | 3:12 |
 
-Snapshot ID: `AAAAAGnST+45kH7koxvpy7eYl/VeHpmt`
+Snapshot ID: `AAAAAC+/Edb0FUt9Zg7aT7nSY3F52jgW`

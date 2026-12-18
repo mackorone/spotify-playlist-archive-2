@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSHg3zCMrBDf.md) - [plain]
 
 > The hottest tracks in Ghana\. Cover: Kofi Mole
 
-[Spotify](https://open.spotify.com/user/spotify) - 96,033 likes - 50 songs - 2 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 96,090 likes - 50 songs - 2 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSHg3zCMrBDf.md) - [plain]
 | 49 | [IKEBE 3000](https://open.spotify.com/track/6AtTuFf3UXFFaCVglNwCGw) | [Blaqbonez](https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W), [Asake](https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg) | [NOMADINHO: 4TH PRIME](https://open.spotify.com/album/4S0TXxId60knMPsHNHgUt3) | 3:17 |
 | 50 | [Home](https://open.spotify.com/track/4ycJf1T2Kd8pR4kGrQgsjb) | [Kwesi Arthur](https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY) | [Home](https://open.spotify.com/album/7kjmgRdtAhdW0kdB3JP1t6) | 3:45 |
 
-Snapshot ID: `AAAAAJzQ7D78TGxEmOm+yGOhJIv4Ytn8`
+Snapshot ID: `AAAAAKHAhHCQ8NWc+/y46ruc2oUquCg2`

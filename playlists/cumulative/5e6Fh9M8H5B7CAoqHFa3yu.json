@@ -2887,6 +2887,24 @@
     },
     {
       "album": {
+        "name": "Anonyme",
+        "url": "https://open.spotify.com/album/4WZeQCts2PmQRxkGERGsvH"
+      },
+      "artists": [
+        {
+          "name": "Foad Jafari",
+          "url": "https://open.spotify.com/artist/0bD1tTxPLVkAFvaHliwAnk"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170046,
+      "name": "Anonyme",
+      "url": "https://open.spotify.com/track/3e7aoXFSusVxVkfhaUBe3q"
+    },
+    {
+      "album": {
         "name": "Guetto Roots Of Dub",
         "url": "https://open.spotify.com/album/03lGqOUTOHHID1tGCWRiVO"
       },
@@ -9392,6 +9410,24 @@
       "duration_ms": 135038,
       "name": "Con una canci\u00f3n",
       "url": "https://open.spotify.com/track/4Mae7fvEGHqnXpDL3LVOAr"
+    },
+    {
+      "album": {
+        "name": "Qu\u00e9date Aqu\u00ed",
+        "url": "https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v"
+      },
+      "artists": [
+        {
+          "name": "BORDONADO",
+          "url": "https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230713,
+      "name": "Con Verte Respirar",
+      "url": "https://open.spotify.com/track/0l1BjzTyjFl9iUBGhaRlKM"
     },
     {
       "album": {
@@ -17442,6 +17478,24 @@
       "duration_ms": 163775,
       "name": "Fr\u00edo",
       "url": "https://open.spotify.com/track/4rbPUfo46Aa90VDk293dlu"
+    },
+    {
+      "album": {
+        "name": "Qu\u00e9date Aqu\u00ed",
+        "url": "https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v"
+      },
+      "artists": [
+        {
+          "name": "BORDONADO",
+          "url": "https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247338,
+      "name": "Fuego",
+      "url": "https://open.spotify.com/track/67JUtmI4tx5nSSCt9uiftp"
     },
     {
       "album": {
@@ -45448,7 +45502,7 @@
       ],
       "date_added": "2025-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 145655,
       "name": "Subsequent",
       "url": "https://open.spotify.com/track/2K1fj5qy2QK1cNLmYZPVmI"

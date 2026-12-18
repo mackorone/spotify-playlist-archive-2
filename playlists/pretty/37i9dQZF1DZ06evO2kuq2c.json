@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 93592,
+  "num_followers": 93608,
   "original_name": "This Is Architects",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAAD6LJXauCh8wKLlsibD4kr9",
+  "snapshot_id": "ayHUgAAAAACzZe3f+fYniOcPYcRt7ceo",
   "tracks": [
     {
       "added_at": null,
@@ -143,8 +143,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "All Our Gods Have Abandoned Us",
-        "url": "https://open.spotify.com/album/2NJMu78M8xVy2NAxicD1so"
+        "name": "the classic symptoms of a broken spirit",
+        "url": "https://open.spotify.com/album/50H17CcYxdWF0jwNYrVPvl"
       },
       "artists": [
         {
@@ -152,9 +152,9 @@
           "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
         }
       ],
-      "duration_ms": 225800,
-      "name": "Gone with the Wind",
-      "url": "https://open.spotify.com/track/6w9PFIfsLZvzo09nfmqjxQ"
+      "duration_ms": 259143,
+      "name": "burn down my house",
+      "url": "https://open.spotify.com/track/28JmHQGrdLAkfIisdMsD1g"
     },
     {
       "added_at": null,
@@ -207,8 +207,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "the classic symptoms of a broken spirit",
-        "url": "https://open.spotify.com/album/50H17CcYxdWF0jwNYrVPvl"
+        "name": "All Our Gods Have Abandoned Us",
+        "url": "https://open.spotify.com/album/2NJMu78M8xVy2NAxicD1so"
       },
       "artists": [
         {
@@ -216,9 +216,9 @@
           "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
         }
       ],
-      "duration_ms": 259143,
-      "name": "burn down my house",
-      "url": "https://open.spotify.com/track/28JmHQGrdLAkfIisdMsD1g"
+      "duration_ms": 225800,
+      "name": "Gone with the Wind",
+      "url": "https://open.spotify.com/track/6w9PFIfsLZvzo09nfmqjxQ"
     },
     {
       "added_at": null,
@@ -255,22 +255,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "All Our Gods Have Abandoned Us",
-        "url": "https://open.spotify.com/album/2NJMu78M8xVy2NAxicD1so"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 171162,
-      "name": "Nihilist",
-      "url": "https://open.spotify.com/track/0LnNkDzIGaYKCvGbe5N9Wo"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "the classic symptoms of a broken spirit",
         "url": "https://open.spotify.com/album/50H17CcYxdWF0jwNYrVPvl"
       },
@@ -283,6 +267,22 @@
       "duration_ms": 213871,
       "name": "deep fake",
       "url": "https://open.spotify.com/track/17QELIcMX95mIiCiZHGhJ1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "All Our Gods Have Abandoned Us",
+        "url": "https://open.spotify.com/album/2NJMu78M8xVy2NAxicD1so"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 171162,
+      "name": "Nihilist",
+      "url": "https://open.spotify.com/track/0LnNkDzIGaYKCvGbe5N9Wo"
     },
     {
       "added_at": null,
@@ -415,22 +415,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "All Our Gods Have Abandoned Us",
-        "url": "https://open.spotify.com/album/2NJMu78M8xVy2NAxicD1so"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 198097,
-      "name": "Gravity",
-      "url": "https://open.spotify.com/track/2oawNCxcTGKXlCtO6qSbdg"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "the classic symptoms of a broken spirit",
         "url": "https://open.spotify.com/album/50H17CcYxdWF0jwNYrVPvl"
       },
@@ -443,6 +427,22 @@
       "duration_ms": 261568,
       "name": "doomscrolling",
       "url": "https://open.spotify.com/track/7rlzstow91FQCA9EQX0d61"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "All Our Gods Have Abandoned Us",
+        "url": "https://open.spotify.com/album/2NJMu78M8xVy2NAxicD1so"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 198097,
+      "name": "Gravity",
+      "url": "https://open.spotify.com/track/2oawNCxcTGKXlCtO6qSbdg"
     },
     {
       "added_at": null,
@@ -479,22 +479,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "All Our Gods Have Abandoned Us",
-        "url": "https://open.spotify.com/album/2NJMu78M8xVy2NAxicD1so"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 232614,
-      "name": "Deathwish",
-      "url": "https://open.spotify.com/track/0yu9zBW2iUBUodH8Rad5Tz"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "the classic symptoms of a broken spirit",
         "url": "https://open.spotify.com/album/50H17CcYxdWF0jwNYrVPvl"
       },
@@ -507,6 +491,22 @@
       "duration_ms": 257903,
       "name": "tear gas",
       "url": "https://open.spotify.com/track/2HmF04zfCoAQEGmhEhMhf2"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "All Our Gods Have Abandoned Us",
+        "url": "https://open.spotify.com/album/2NJMu78M8xVy2NAxicD1so"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 232614,
+      "name": "Deathwish",
+      "url": "https://open.spotify.com/track/0yu9zBW2iUBUodH8Rad5Tz"
     },
     {
       "added_at": null,
@@ -543,22 +543,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "All Our Gods Have Abandoned Us",
-        "url": "https://open.spotify.com/album/2NJMu78M8xVy2NAxicD1so"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 244614,
-      "name": "Downfall",
-      "url": "https://open.spotify.com/track/00qcVGqRxXM74x98mB6VXy"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "the classic symptoms of a broken spirit",
         "url": "https://open.spotify.com/album/50H17CcYxdWF0jwNYrVPvl"
       },
@@ -571,6 +555,22 @@
       "duration_ms": 211848,
       "name": "a new moral low ground",
       "url": "https://open.spotify.com/track/12wfWxVOLJSDBOSYecB7Fh"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "All Our Gods Have Abandoned Us",
+        "url": "https://open.spotify.com/album/2NJMu78M8xVy2NAxicD1so"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 244614,
+      "name": "Downfall",
+      "url": "https://open.spotify.com/track/00qcVGqRxXM74x98mB6VXy"
     },
     {
       "added_at": null,

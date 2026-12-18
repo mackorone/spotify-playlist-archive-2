@@ -736,7 +736,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 120000,
       "name": "40eu",
       "url": "https://open.spotify.com/track/1l78eS3FiekEv8MIUxhqYo"
@@ -1256,7 +1256,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 415298,
       "name": "Abby Story 3",
       "url": "https://open.spotify.com/track/53yCSyMDaE1M6oh7YFDizR"
@@ -7734,7 +7734,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 178993,
       "name": "DISOBBEDIRE! (feat. 18K)",
       "url": "https://open.spotify.com/track/7gOPPSiPMAzVV395MZMicg"
@@ -13798,7 +13798,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 165230,
       "name": "Lourdes",
       "url": "https://open.spotify.com/track/6uzID2IyQknPRNzd6OH4X8"
@@ -13850,6 +13850,32 @@
       "duration_ms": 189805,
       "name": "Lucky Luciano (feat. Emis Killa, Kid Yugi)",
       "url": "https://open.spotify.com/track/2RZR9XRof0ivCXsMXhNV43"
+    },
+    {
+      "album": {
+        "name": "L\u2019Amante & il Bpolare",
+        "url": "https://open.spotify.com/album/6ypBtNjdscOUNrlLHzHBmX"
+      },
+      "artists": [
+        {
+          "name": "G.Mineiro",
+          "url": "https://open.spotify.com/artist/1dlyjeDlgXalzt5oqbgWDs"
+        },
+        {
+          "name": "Flatpearl",
+          "url": "https://open.spotify.com/artist/2ifTEcQqKSPwijIEcPHQ1R"
+        },
+        {
+          "name": "Succo",
+          "url": "https://open.spotify.com/artist/1l1A1U8VJM15W7zonFqKhg"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191505,
+      "name": "L\u2019Amante & il Bpolare",
+      "url": "https://open.spotify.com/track/2E0rjpic3dPMYCdk8bL0Fk"
     },
     {
       "album": {
@@ -21719,6 +21745,24 @@
     },
     {
       "album": {
+        "name": "SERIE A",
+        "url": "https://open.spotify.com/album/1ep7cEz2cGNUdOkrWFUqrL"
+      },
+      "artists": [
+        {
+          "name": "N\u00e9za",
+          "url": "https://open.spotify.com/artist/6cE2WyjXwngsJynb3uk1WO"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189803,
+      "name": "SERIE A",
+      "url": "https://open.spotify.com/track/4WdJMZQjwv77BFvOx4cfSa"
+    },
+    {
+      "album": {
         "name": "NO REGULAR MUSIC 2",
         "url": "https://open.spotify.com/album/1P6Pfl8VSFeu4hJjhp0xB1"
       },
@@ -24439,6 +24483,28 @@
     },
     {
       "album": {
+        "name": "Top Del Top",
+        "url": "https://open.spotify.com/album/2vagqVukJTaK7TP9HtYf28"
+      },
+      "artists": [
+        {
+          "name": "DECE",
+          "url": "https://open.spotify.com/artist/2HKtgBTmN62XHz06cIZiOZ"
+        },
+        {
+          "name": "Baby Gang",
+          "url": "https://open.spotify.com/artist/3LvwPiJQJ0da0GurKMToV0"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166250,
+      "name": "Top Del Top",
+      "url": "https://open.spotify.com/track/0qHODwJTQimFY0CPNlneBA"
+    },
+    {
+      "album": {
         "name": "ASPETTANDO LA BELLA VITA",
         "url": "https://open.spotify.com/album/7kPBwGRrSCDXGUuxcD6AWb"
       },
@@ -25818,6 +25884,24 @@
       "duration_ms": 169714,
       "name": "Vodka (feat. ANNA)",
       "url": "https://open.spotify.com/track/5PenP8v9fJ3ccElGKOKT9s"
+    },
+    {
+      "album": {
+        "name": "VOLERE \u00c8 POTERE",
+        "url": "https://open.spotify.com/album/7civjiWPEVVNLQzz0EfoBx"
+      },
+      "artists": [
+        {
+          "name": "IvanBi",
+          "url": "https://open.spotify.com/artist/0bmPz6WAJMsuDLY5QtSYtg"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188401,
+      "name": "VOLERE \u00c8 POTERE",
+      "url": "https://open.spotify.com/track/3hTiDRvOHqD94Gq8BteLzG"
     },
     {
       "album": {

@@ -4,7 +4,7 @@
 
 > Everything Everything en portada.
 
-1,033 songs - 2 day 13 hr 27 min
+1,034 songs - 2 day 13 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -847,6 +847,7 @@
 | [Super Trouper](https://open.spotify.com/track/6NDRkX3h4iiyKcJOngaVZ8) | [The Japanese House](https://open.spotify.com/artist/3IunaFjvNKj98JW89JYv9u) | [ITEIAD Sessions](https://open.spotify.com/album/49FYWXZPpRXP2wewK6PRhu) | 2:59 | 2023-11-24 | 2023-12-23 |
 | [SUPERPOWERS](https://open.spotify.com/track/0GJ9W1TSQzbxAgCCX2xc6d) | [Kasabian](https://open.spotify.com/artist/11wRdbnoYqRddKBrpHt4Ue) | [SUPERPOWERS](https://open.spotify.com/album/2alYlwvRKwIy0w7nEpDnWY) | 2:53 | 2026-06-26 | 2026-07-11 |
 | [Supersad](https://open.spotify.com/track/1RsfrWBRyXb36JUhSulKlF) | [Suki Waterhouse](https://open.spotify.com/artist/5GGJosGMs08YEmKTZJe1fL) | [Supersad](https://open.spotify.com/album/1zirJ7lGSbrflcoVdTnEPA) | 2:50 | 2024-09-13 | 2024-09-30 |
+| [Sure Gets Old](https://open.spotify.com/track/5Vj4GkHCDZBcBoPtBKOPdr) | [glaive](https://open.spotify.com/artist/4cJKDGSv4Dz9QycXYmo565) | [Sure Gets Old](https://open.spotify.com/album/368yGCKFGnMeKYDt3ZYIeW) | 2:02 | 2026-12-11 |  |
 | [Sweet Hallelujah](https://open.spotify.com/track/6EoD3qpTgNtwXNqamzLCn5) | [Royel Otis](https://open.spotify.com/artist/5b5bt4mZQpJMoCRbiQ7diH) | [Sweet Hallelujah](https://open.spotify.com/album/68nIcmHCJpK8DfX4YPWmb0) | 3:02 | 2026-04-10 | 2026-08-08 |
 | [swim](https://open.spotify.com/track/3TRP1MEDDkUw0YDsi8iQ3F) | [Night Tapes](https://open.spotify.com/artist/5APEQlUaQ5K70LgPqAdTuU) | [swim](https://open.spotify.com/album/4h4L56LbVAXREBss215iRB) | 6:11 | 2026-06-19 | 2026-06-27 |
 | [Swimmers](https://open.spotify.com/track/02eFONg4nRjHnYf0VnfcBc) | [Racing Mount Pleasant](https://open.spotify.com/artist/5zaSiNpGxS2lOvZTIZiOQX) | [Swimmers](https://open.spotify.com/album/423RMjvE3tNyTGovBIfcvv) | 4:38 | 2026-12-11 |  |

@@ -2366,7 +2366,7 @@
       ],
       "date_added": "2025-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 169365,
       "name": "\u6200\u611bBB\u73ed",
       "url": "https://open.spotify.com/track/1vV0CAFs85GStDGwSL08MC"
@@ -2922,7 +2922,7 @@
       ],
       "date_added": "2025-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 241446,
       "name": "\u6ce5\u83e9\u85a9",
       "url": "https://open.spotify.com/track/2tuBX7EOqjzvWlbk9xqZul"
@@ -3423,6 +3423,24 @@
     },
     {
       "album": {
+        "name": "E=MCz",
+        "url": "https://open.spotify.com/album/619h3B55m4hP5upVIQfVjs"
+      },
+      "artists": [
+        {
+          "name": "MC \u5f35\u5929\u8ce6",
+          "url": "https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215154,
+      "name": "\u81f3\u5c11\u76f8\u64c1\u6c92\u932f",
+      "url": "https://open.spotify.com/track/0QHmpbOb7TXssD4No49CSP"
+    },
+    {
+      "album": {
         "name": "\u820a\u9152\u65b0\u74f6",
         "url": "https://open.spotify.com/album/4Q3sV28wzPxtXpqB7ecG96"
       },
@@ -3734,6 +3752,24 @@
       "duration_ms": 217474,
       "name": "\u901a\u5f80\u53e6\u4e00\u500b\u4e16\u754c\u7684\u51fa\u53e3",
       "url": "https://open.spotify.com/track/73KsHw8MedtSpcURdmsjKw"
+    },
+    {
+      "album": {
+        "name": "\u9084\u5728",
+        "url": "https://open.spotify.com/album/4ELzAPEeff6GdAb9wqiFk6"
+      },
+      "artists": [
+        {
+          "name": "Yoyo Sham",
+          "url": "https://open.spotify.com/artist/2OrCYFzQYE1TmevdYARnU1"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 297000,
+      "name": "\u9084\u5728",
+      "url": "https://open.spotify.com/track/40i3s71QCnIWgr4oQuCGrj"
     },
     {
       "album": {

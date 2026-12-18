@@ -3721,6 +3721,28 @@
     },
     {
       "album": {
+        "name": "Jaare Jaare",
+        "url": "https://open.spotify.com/album/3qNphmKCA5aKKlBggoO4yw"
+      },
+      "artists": [
+        {
+          "name": "V Vilasam",
+          "url": "https://open.spotify.com/artist/52UpRvpS9GeeEn6a3YFVlZ"
+        },
+        {
+          "name": "Anjana Sowmya",
+          "url": "https://open.spotify.com/artist/1MRWm9vbsdOdqD1GYQEihD"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228888,
+      "name": "Jaare Jaare",
+      "url": "https://open.spotify.com/track/4gsJLf9w4TFUV2Ogtv8Fs5"
+    },
+    {
+      "album": {
         "name": "Jabilamma",
         "url": "https://open.spotify.com/album/6KFwKXtiOMtiz6GNR0qFj7"
       },
@@ -5706,7 +5728,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 196768,
       "name": "Marichaaney",
       "url": "https://open.spotify.com/track/2aMgUQuRWPbJhpkhlZMeDG"

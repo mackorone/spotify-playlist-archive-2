@@ -2,9 +2,9 @@
 
 ### [Fresh Country](https://open.spotify.com/playlist/37i9dQZF1DWXepGEFFmQXJ)
 
-> The cream of today's country crop\. Cover: Kameron Marlowe
+> The cream of today's country crop\. Cover: Hudson Westbrook
 
-1,358 songs - 3 day 2 hr 42 min
+1,361 songs - 3 day 2 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@
 | [5 Foot 9](https://open.spotify.com/track/6AqwH2Y9FJwhUE2dCSkw1u) | [Tyler Hubbard](https://open.spotify.com/artist/3BEV5FcxOtkQJ7lLRKMh3V) | [5 Foot 9](https://open.spotify.com/album/5CTNA7y4WYhLcCd8ijsnRr) | 3:09 | 2022-05-26 | 2022-10-28 |
 | [5 Leaf Clover](https://open.spotify.com/track/2RbIoEQeXBoJzWt09eitEI) | [Luke Combs](https://open.spotify.com/artist/718COspgdWOnwOFpJHRZHS) | [5 Leaf Clover](https://open.spotify.com/album/6Aa81tDuPFATzb61ZQNTmM) | 3:31 | 2023-03-16 | 2023-08-10 |
 | [6 Months Later](https://open.spotify.com/track/4Km9FSF9iaQiTLnFPdbPom) | [Megan Moroney](https://open.spotify.com/artist/5Ppie0uPnbnvGBYRwYmlt0) | [6 Months Later](https://open.spotify.com/album/0JGIg3ny1crTowB0Qi1Zx1) | 3:02 | 2025-06-19 | 2025-10-17 |
-| [82 Chevy](https://open.spotify.com/track/0GBIruvIhleCfVPB1RhIg4) | [Dasha](https://open.spotify.com/artist/7Ez6lTtSMjMf2YSYpukP1I) | [82 Chevy](https://open.spotify.com/album/7lpvYU3X8W9Ts0i1eVU4U1) | 2:51 | 2026-09-25 |  |
+| [82 Chevy](https://open.spotify.com/track/0GBIruvIhleCfVPB1RhIg4) | [Dasha](https://open.spotify.com/artist/7Ez6lTtSMjMf2YSYpukP1I) | [82 Chevy](https://open.spotify.com/album/7lpvYU3X8W9Ts0i1eVU4U1) | 2:51 | 2026-09-25 | 2026-12-18 |
 | [A Bar Song \(Tipsy\)](https://open.spotify.com/track/2FQrifJ1N335Ljm3TjTVVf) | [Shaboozey](https://open.spotify.com/artist/3y2cIKLjiOlp1Np37WiUdH) | [A Bar Song \(Tipsy\)](https://open.spotify.com/album/6egBeCLeGITzGSo5VyRjwZ) | 2:51 | 2024-04-22 | 2024-09-20 |
 | [A Boy That's Into Trucks](https://open.spotify.com/track/4EG8V97vcIWo6PbNcPTdHb) | [Sara Berki](https://open.spotify.com/artist/21L6MUgqitOTfF9t1PcNXd) | [A Boy That's Into Trucks](https://open.spotify.com/album/28wWwYIM2g1A407gF1iRar) | 3:25 | 2023-06-08 | 2023-08-18 |
 | [A Heart Don't Break Like That](https://open.spotify.com/track/2V7KxZ0HTzRVqKkQFOawNO) | [Kaylee Bell](https://open.spotify.com/artist/4J3TXBvAMckFbTxqxNYpDj), [Bastian Baker](https://open.spotify.com/artist/1mwbzhowyG1SDxFSWyLeKC) | [A Heart Don't Break Like That](https://open.spotify.com/album/0DCDKUtWSJc3KgIG0JjcwT) | 2:59 | 2022-03-17 | 2022-08-12 |
@@ -377,6 +377,7 @@
 | [Everything I've Got](https://open.spotify.com/track/0kQ0uNi0EsT3o3D20hCk5S) | [Brad Cox](https://open.spotify.com/artist/3qmULKoT46nNsyXHZk6fbM) | [Everything I've Got](https://open.spotify.com/album/2vqXP7Z50UqEbN8F6JOePd) | 4:41 | 2024-09-26 | 2025-01-31 |
 | [Everything She Does](https://open.spotify.com/track/0WXwVx2Ni5yimjV9gunwpV) | [Bayker Blankenship](https://open.spotify.com/artist/1iP8yKbscxGv4Yzysz7XLr) | [Everything She Does](https://open.spotify.com/album/5LYZjezeOhI4MVMASc3ZZn) | 3:16 | 2025-09-11 | 2025-11-14 |
 | [Exclusive](https://open.spotify.com/track/1XbqVDFdW6hj6JcBpZSDRs) | [Hudson Westbrook](https://open.spotify.com/artist/0C4gtx1iHMfuaQ73GKWvtZ) | [Exclusive](https://open.spotify.com/album/5oZYFsqM43tL6ZCrkpbvux) | 3:20 | 2026-01-22 | 2026-03-20 |
+| [Eye To Eye](https://open.spotify.com/track/24evwPKiMsjUP2YKluo2bW) | [Lewis Love](https://open.spotify.com/artist/3JcEn85fRAXUyBsIpSWCiC) | [Eye To Eye](https://open.spotify.com/album/5mFCrJXuAhRDgPuZyhrehm) | 3:49 | 2026-12-17 |  |
 | [Eye to eye](https://open.spotify.com/track/304fXSDwjqmBp9i7XDfYsO) | [Mason & Julez](https://open.spotify.com/artist/7ixzwZCFEILN04Sc8SgHkB) | [Eye to eye](https://open.spotify.com/album/389ddGV4tjSkyukGCV8oqk) | 3:11 | 2023-05-11 | 2023-06-16 |
 | [Face In The Crowd](https://open.spotify.com/track/4rdl2BHBQ58Q9X4iopHTnx) | [Walker Hayes](https://open.spotify.com/artist/7sKxqpSqbIzphAKAhrqvlf) | [Face In The Crowd](https://open.spotify.com/album/6IRQx9Mm5W4BJdKBG6m7Nh) | 2:41 | 2022-11-10 | 2023-04-28 |
 | [Faded Polaroids](https://open.spotify.com/track/6QReiqzyZkC0sgjiqTV5xk) | [Lanie Gardner](https://open.spotify.com/artist/5lhCycgJCjQIMpWNk4DycY) | [Songs From Faded Polaroids](https://open.spotify.com/album/6O0f2paua2FCyIBb7Yejci) | 2:55 | 2025-08-07 | 2025-09-12 |
@@ -410,6 +411,7 @@
 | [Flower Shops \(feat\. Morgan Wallen\)](https://open.spotify.com/track/2ccuOtUjIyx3tPcsnpeBzJ) | [ERNEST](https://open.spotify.com/artist/4GGfAshSkqoxpZdoaHm7ky), [Morgan Wallen](https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM) | [Flower Shops \(feat\. Morgan Wallen\)](https://open.spotify.com/album/5gdgH8d7W2KwkK03Ea0vpi) | 3:34 | 2021-12-30 | 2022-04-01 |
 | [Footlights](https://open.spotify.com/track/0jsJQqnaP21iMesmDucSjW) | [Cody Johnson](https://open.spotify.com/artist/6zLBxLdl60ekBLpawtT63I) | [Footlights](https://open.spotify.com/album/1nTo7j2BBoHrr60jz56mVp) | 4:24 | 2026-04-09 | 2026-05-01 |
 | [Footsteps](https://open.spotify.com/track/5amIs6bmhvDwmviSJg5ySd) | [Mason & Julez](https://open.spotify.com/artist/7ixzwZCFEILN04Sc8SgHkB) | [Footsteps](https://open.spotify.com/album/2MTbZGbI0AJkD6OdPfkxii) | 2:58 | 2023-03-23 | 2023-05-26 |
+| [For All I Know](https://open.spotify.com/track/5ENYIsSklTr75whUfbZ7DR) | [Evan Burrison](https://open.spotify.com/artist/429Zw6geVC0AUPv1sq0bf4) | [For All I Know](https://open.spotify.com/album/3a3WFqPSuxmRHOGpHZJL9R) | 3:03 | 2026-12-17 |  |
 | [For What It’s Worth](https://open.spotify.com/track/1r2dzf8CUPxJWhmJQKbC8p) | [BRELAND](https://open.spotify.com/artist/0C86lmpnwiyLDUiyo4d0P1) | [Cross Country](https://open.spotify.com/album/3I72c7nfxXdDDSPF04opm0) | 2:55 | 2022-09-08 | 2023-02-10 |
 | [For You](https://open.spotify.com/track/612Ys0YTvXm1I1FYqeVkFb) | [Emmagen Rain](https://open.spotify.com/artist/49eeshhMCwAN2P4HubqQQg) | [For You](https://open.spotify.com/album/55LxFPmn7AbimJXSmetluH) | 3:03 | 2021-12-30 | 2022-01-22 |
 | [Forever Ain't Long Enough](https://open.spotify.com/track/5bKXRRnFPZfKWP1iIzq0FV) | [Max McNown](https://open.spotify.com/artist/340PS4ZcZ4UCBgyrXzEjcp) | [Night Diving \(The Cost of Growing Up\)](https://open.spotify.com/album/0iK9uLukiE9sSqJ7P58C4c) | 3:13 | 2025-07-17 | 2025-08-22 |
@@ -758,7 +760,7 @@
 | [Man Made A Bar \(feat\. Eric Church\)](https://open.spotify.com/track/73zawW1ttszLRgT9By826D) | [Morgan Wallen](https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM), [Eric Church](https://open.spotify.com/artist/2IvkS5MXK0vPGnwyJsrEyV) | [One Thing At A Time](https://open.spotify.com/album/6i7mF7whyRJuLJ4ogbH2wh) | 3:11 | 2023-12-19 | 2024-07-05 |
 | [Man Of His Word](https://open.spotify.com/track/7Ea6jWtb0dC4rWySB39iqM) | [Kashus Culpepper](https://open.spotify.com/artist/2MPe4h9blynt1CfCkMku6j) | [Man Of His Word](https://open.spotify.com/album/3siwquvKbr45XEkLwMhuEi) | 4:02 | 2025-05-08 | 2025-08-01 |
 | [Man of the Year](https://open.spotify.com/track/2xlsLf7aPOZlk1p3dvwpeH) | [Sam Barber](https://open.spotify.com/artist/08GfvCW09pv2QP4y9sle2a) | [Man of the Year](https://open.spotify.com/album/58iFqnIfxNpuXu1Por7USP) | 3:48 | 2025-04-17 | 2025-07-04 |
-| [Man On The Moon](https://open.spotify.com/track/1B4zZQIEqRlmP4Ps2oRrE0) | [Lewis Love](https://open.spotify.com/artist/3JcEn85fRAXUyBsIpSWCiC) | [Man On The Moon](https://open.spotify.com/album/3Egk8lWJrbHZw7XvMSJsMx) | 3:23 | 2026-10-22 |  |
+| [Man On The Moon](https://open.spotify.com/track/1B4zZQIEqRlmP4Ps2oRrE0) | [Lewis Love](https://open.spotify.com/artist/3JcEn85fRAXUyBsIpSWCiC) | [Man On The Moon](https://open.spotify.com/album/3Egk8lWJrbHZw7XvMSJsMx) | 3:23 | 2026-10-22 | 2026-12-18 |
 | [Man on the Moon](https://open.spotify.com/track/22UE7ARZNnAJHq1TObXLcc) | [Megan Moroney](https://open.spotify.com/artist/5Ppie0uPnbnvGBYRwYmlt0) | [Man on the Moon](https://open.spotify.com/album/42uGNihY12UIvkV5gEJLaI) | 3:07 | 2024-06-06 | 2024-08-02 |
 | [Married](https://open.spotify.com/track/52PKHwouqcZxnPcUE0en29) | [The Wet Whistles](https://open.spotify.com/artist/6Fvgm07RssXriVhFg3HTIj) | [KICKONS](https://open.spotify.com/album/6jTtXvHk7B1W4Pqs3jBPK5) | 3:31 | 2024-08-22 | 2024-10-04 |
 | [Marry You Again](https://open.spotify.com/track/7GW3ySPXF49BKJ6HQQ1FiJ) | [Dan + Shay](https://open.spotify.com/artist/7z5WFjZAIYejWy0NI5lv4T) | [Marry You Again](https://open.spotify.com/album/0d8GtPFvul3BhoSAvT98ID) | 3:06 | 2026-06-25 | 2026-08-21 |
@@ -1031,7 +1033,7 @@
 | [Single Life](https://open.spotify.com/track/6vIqfL3W4YUjR1WSuvCQ3D) | [Brad Cox](https://open.spotify.com/artist/3qmULKoT46nNsyXHZk6fbM) | [Single Life](https://open.spotify.com/album/2H10WiAVS7BZf5chdbvJOn) | 3:42 | 2022-09-01 | 2023-03-18 |
 | [Sip](https://open.spotify.com/track/1CMQQtOD2tAwCp0vtuOxIX) | [Jessie Murph](https://open.spotify.com/artist/2yLzlEFtIS0Q9UkyBZdQA7) | [Sip](https://open.spotify.com/album/3rdm30kSOOJm3SDxcoVAs0) | 2:52 | 2024-10-31 | 2025-02-07 |
 | [Siren](https://open.spotify.com/track/0qNtQH5ocN5Md4DoqVU0JS) | [Andy Golledge](https://open.spotify.com/artist/74S6Bn5KTUQMqlVOVlTVxh) | [Young, Dumb & Wild](https://open.spotify.com/album/2EoVN0G04GgBVH1s1bXsPR) | 5:16 | 2024-04-18 | 2024-06-01 |
-| [Sitting Around](https://open.spotify.com/track/3xF3akBcgGqcLIjsNnVRnG) | [Sons Of Atticus](https://open.spotify.com/artist/1XWJCGMAlVXkarYONgIw7g) | [On The Way](https://open.spotify.com/album/36TTGxdyqzNcre4OWQsmfD) | 3:52 | 2026-10-16 |  |
+| [Sitting Around](https://open.spotify.com/track/3xF3akBcgGqcLIjsNnVRnG) | [Sons Of Atticus](https://open.spotify.com/artist/1XWJCGMAlVXkarYONgIw7g) | [On The Way](https://open.spotify.com/album/36TTGxdyqzNcre4OWQsmfD) | 3:52 | 2026-10-16 | 2026-12-18 |
 | [Six Months](https://open.spotify.com/track/05paQ7mU0payekqGzuAaPh) | [Bud Rokesky](https://open.spotify.com/artist/1UJ1coJeMJWb3tEgAXKv67) | [Six Months](https://open.spotify.com/album/6uySkfpD546vhjX7Eo9Y28) | 2:58 | 2024-02-29 | 2024-03-29 |
 | [Sleep On It](https://open.spotify.com/track/4WIfHW4NCpHuypEQYZ4PGi) | [Zac & George](https://open.spotify.com/artist/7iRcNlPUgLcb7ypcVzSOCh) | [Sleep On It](https://open.spotify.com/album/6qz0hjuJHpeaiQNzk37vuk) | 3:11 | 2023-04-13 | 2023-08-04 |
 | [Slow Dancin'](https://open.spotify.com/track/647YdG7a4EkucGiyDkfBRY) | [STELLA LEFTY](https://open.spotify.com/artist/6hp2uD84OrQ3u3ukmTjLz2) | [Slow Dancin'](https://open.spotify.com/album/53sKCJTcX1AnTBqU9XUCD8) | 2:04 | 2026-01-29 | 2026-03-20 |
@@ -1156,6 +1158,7 @@
 | [The Darkness](https://open.spotify.com/track/2e4FrUm8CiGmNvIgSOu4CF) | [Kip Moore](https://open.spotify.com/artist/2hJPr4lk7Q8SSvCVBl9fWM) | [Reason To Believe](https://open.spotify.com/album/4XdLdI1tIzVWuLX5JjLvGu) | 3:39 | 2026-05-28 | 2026-07-24 |
 | [The Day I Hang It Up](https://open.spotify.com/track/05LCkBsBCDEcQv9nqZab41) | [Gavin Adcock](https://open.spotify.com/artist/5jG6uRqinuI83luutMpW6y) | [The Day I Hang It Up](https://open.spotify.com/album/5yWMqaHPPBwpS5sOhGU9u5) | 2:41 | 2026-07-16 | 2026-08-14 |
 | [The Dress](https://open.spotify.com/track/4pbQxmny6x7hYojKtu77SW) | [Waylon Wyatt](https://open.spotify.com/artist/6Ff2omMMZOd8FWNqb980Ol) | [Dustpiles](https://open.spotify.com/album/7wLlEZobDhLqAYs7slQGBo) | 4:03 | 2026-07-16 | 2026-08-28 |
+| [The Drive](https://open.spotify.com/track/1ryFuGx8fPUsVffNF4S3LQ) | [Bella Mackenzie](https://open.spotify.com/artist/19RYEYplXisan3jUoqtBZL) | [GIRL](https://open.spotify.com/album/3O68zu6oN5FAYU653jJV1M) | 3:17 | 2026-12-17 |  |
 | [The Easy Part](https://open.spotify.com/track/4jXhn6VdZJ9Em2oQoBCRdL) | [Gabby Barrett](https://open.spotify.com/artist/6Iz3eq2aQGFf7TbGT2iahL) | [The Easy Part](https://open.spotify.com/album/6igHTjBIaZOADFFNEsRMh3) | 3:36 | 2025-07-31 | 2025-10-10 |
 | [The Girl I Knew](https://open.spotify.com/track/5fC1YgBLFdSv3Uslvw6EoM) | [Mason & Julez](https://open.spotify.com/artist/7ixzwZCFEILN04Sc8SgHkB) | [The Girl I Knew](https://open.spotify.com/album/3ti4yhlrktsAPHwQ7gRs4P) | 2:51 | 2023-10-05 | 2023-12-20 |
 | [The Good I'll Do](https://open.spotify.com/track/53zCCom4uEoIBaOAEJtjUL) | [Zach Bryan](https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2) | [American Heartbreak](https://open.spotify.com/album/7IouDrXPdAZwT1NzVV3vef) | 3:31 | 2022-12-04 | 2023-05-19 |

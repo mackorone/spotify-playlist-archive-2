@@ -7326,7 +7326,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 217666,
       "name": "Burning",
       "url": "https://open.spotify.com/track/4th1W5cfP8x92i8Q7bxrSQ"
@@ -12840,7 +12840,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 321096,
       "name": "Dissolved",
       "url": "https://open.spotify.com/track/4o5EFFmw9H16bO8p3sM97C"
@@ -14599,6 +14599,24 @@
     },
     {
       "album": {
+        "name": "Eleventh",
+        "url": "https://open.spotify.com/album/1VUvVTRE90U7c52I4V9iKJ"
+      },
+      "artists": [
+        {
+          "name": "Pale Circus",
+          "url": "https://open.spotify.com/artist/2VZn4Fr7of0vc3rLkJKgTB"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216624,
+      "name": "Eleventh",
+      "url": "https://open.spotify.com/track/51QHcN8w8zGkgGf7rb8zLU"
+    },
+    {
+      "album": {
         "name": "Eliza",
         "url": "https://open.spotify.com/album/68ugvXdCdjAe2xRtMT5k1u"
       },
@@ -16174,7 +16192,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 210843,
       "name": "Father Christmas",
       "url": "https://open.spotify.com/track/7lT3X77xEO0vatvi4X2Z5K"
@@ -21210,7 +21228,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 194580,
       "name": "HELLPARTY",
       "url": "https://open.spotify.com/track/46xbbY6h7CdA7oGnD4lkLr"
@@ -21322,6 +21340,24 @@
       "duration_ms": 196124,
       "name": "Heroin",
       "url": "https://open.spotify.com/track/7I4YKnh2WR4PrTAdEaXUkG"
+    },
+    {
+      "album": {
+        "name": "Hesitation",
+        "url": "https://open.spotify.com/album/7DMDLd3uERi38m7tai1IFg"
+      },
+      "artists": [
+        {
+          "name": "W\u00e1ndor",
+          "url": "https://open.spotify.com/artist/3aEMFTn1Xw4IxKCb1vcM5D"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230000,
+      "name": "Hesitation",
+      "url": "https://open.spotify.com/track/2RngW5n1WFvMsoc0THbWrV"
     },
     {
       "album": {
@@ -22134,7 +22170,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 299234,
       "name": "Horror",
       "url": "https://open.spotify.com/track/3j7XoXIvkK0Ski2dBHuShP"
@@ -26094,7 +26130,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 225706,
       "name": "Kaleidoskop",
       "url": "https://open.spotify.com/track/3VY9AUsgGzJdSx27NHPcwd"
@@ -37350,7 +37386,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 141258,
       "name": "Proprio Collei",
       "url": "https://open.spotify.com/track/3zkp60W5pNEfcqp1ROW4aY"
@@ -37740,7 +37776,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 233854,
       "name": "QT",
       "url": "https://open.spotify.com/track/2lPZRXZxV8JoTE2VXHNrbL"
@@ -37996,7 +38032,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 211936,
       "name": "Rainbows",
       "url": "https://open.spotify.com/track/7o1ldv5p86xMKl6JMF9wVb"

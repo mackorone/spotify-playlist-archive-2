@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWNlI0CRgWup.md) - [plain]
 
 > Découvrez les nouveautés des artistes RADAR France\. Photo : Supremnova
 
-[Spotify](https://open.spotify.com/user/spotify) - 105,532 likes - 77 songs - 3 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 105,529 likes - 77 songs - 3 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWNlI0CRgWup.md) - [plain]
 | 36 | [LOCKED UP \(feat\. Tiakola\)](https://open.spotify.com/track/3ppZbNYEH85vpavJHgsQT9) | [Jolagreen23](https://open.spotify.com/artist/2jZ78PLlC1PuYKQ2bVwRvz), [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh) | [LOCKED UP \(feat\. Tiakola\)](https://open.spotify.com/album/0lrjEC7YUZYPP9ZN4HyrwI) | 2:55 |
 | 37 | [Chouchou](https://open.spotify.com/track/38Gikio9yl13gjLKAJ5sJG) | [Yamê](https://open.spotify.com/artist/0wiCfDEHaEcPkKZOi7Nivl), [Phazz](https://open.spotify.com/artist/0kjZvGERXMvPFSs6DB5UFF) | [PARADIS 404](https://open.spotify.com/album/033thhYZsWuhn1Mml2SSTT) | 2:06 |
 | 38 | [tu me manques](https://open.spotify.com/track/05kQsZQjZ20wu3Ku791ie9) | [ANAÏS MVA](https://open.spotify.com/artist/2MBvn4Y3ugNmUlWp1W65QL) | [tu me manques](https://open.spotify.com/album/1PqeiuxMzUiRN5RRQlvkKs) | 2:36 |
-| 39 | [MINUIT D'APRÈS](https://open.spotify.com/track/0mCSbQPrsIBhArYPptUqrk) | [TIF](https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH) | [SAVASHUIA](https://open.spotify.com/album/51ZAiFItcL1kbcz5qszUqR) | 3:03 |
+| 39 | [LAVELSOL](https://open.spotify.com/track/7hg34IxA38bkBuWiJrB5gl) | [TIF](https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH) | [2FIK](https://open.spotify.com/album/2U54LURFdRpr9nzoa48oSt) | 1:33 |
 | 40 | [Maman travaille trop](https://open.spotify.com/track/0Zb5KVGsjfRkO7l9NrhEbb) | [P.R2B](https://open.spotify.com/artist/6R6tuqCxJRopO4bE8nfLGk) | [Maman travaille trop](https://open.spotify.com/album/6nDXRhzA8UopxeGIeaQePJ) | 2:52 |
 | 41 | [Rods and Cones](https://open.spotify.com/track/3d06jCJ7qFDQzP8UX0n5ur) | [Astral Bakers](https://open.spotify.com/artist/6VUpGE6ErMWwqZGepBWc0D), [This Is The Kit](https://open.spotify.com/artist/0ZUyFEafMwocvApBjTXvdo) | [Rods and Cones](https://open.spotify.com/album/7MYy8Y34WimjOqLwZbfsjo) | 3:26 |
 | 42 | [Magazine](https://open.spotify.com/track/73uh2ljClIx1ALJL5ALqts) | [Johnny Jane](https://open.spotify.com/artist/5ZtagJrNULymltW3pEbfhr) | [L'Heure Bleue](https://open.spotify.com/album/0wEqOXWzjdKgo7JLGLKf5B) | 3:04 |
@@ -62,7 +62,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWNlI0CRgWup.md) - [plain]
 | 52 | [LOVE](https://open.spotify.com/track/0sKpD4IYSjigg2bwX9BkGm) | [Kerchak](https://open.spotify.com/artist/1nRbtbdYK51y71nVOxu332) | [LOVE](https://open.spotify.com/album/0JkfhvuPHVyIUAzUa6cxvh) | 2:52 |
 | 53 | [LILA](https://open.spotify.com/track/5icFlrdlmnMbnvQu5HotQ3) | [Olympe Chabert](https://open.spotify.com/artist/5vAhRi3Q9OFWN9C8pO3oTp) | [Lila](https://open.spotify.com/album/7AN65th2nIoDy1z5N1EDe7) | 3:08 |
 | 54 | [Demain](https://open.spotify.com/track/2OgXhAccxfMBDlZUmepXBV) | [Joseph Kamel](https://open.spotify.com/artist/5SQFDZOMgKao4hMpULEaoI) | [Demain](https://open.spotify.com/album/0DAgBhxgTgnPeNg6unKQtc) | 2:56 |
-| 55 | [Manteau chagrin](https://open.spotify.com/track/68mZo8JZRnbvSLopeLHElu) | [Coline Rio](https://open.spotify.com/artist/0avwZ2v9jOgVLB1IfimwdA) | [MAISON](https://open.spotify.com/album/5j63ceC6p3VDR86pjCLdbL) | 4:13 |
+| 55 | [L'Estaca \(Le pieu\)](https://open.spotify.com/track/4Jv35dQGp9iJv5MBhn1rOw) | [Coline Rio](https://open.spotify.com/artist/0avwZ2v9jOgVLB1IfimwdA) | [L'Estaca \(Le pieu\)](https://open.spotify.com/album/6VNLkVP6p39HcFrKDdGB0l) | 3:28 |
 | 56 | [Mentalité](https://open.spotify.com/track/0aWrQZEWiePgmbR0fs6PTP) | [Beendo Z](https://open.spotify.com/artist/7a35Zdc78bDXJv2vYf5hSO), [AMK](https://open.spotify.com/artist/1AFQg3CpeciNbd120XZDmi) | [Après L'Éclipse](https://open.spotify.com/album/1MNXPDvHtcoIaTZ1GFbG58) | 2:59 |
 | 57 | [ANTI](https://open.spotify.com/track/7lrtKjLq5Pc3D8NiuIUcxq) | [Benjamin Epps](https://open.spotify.com/artist/2quhaEEtVvUNS0HwL1EJNn) | [L'Enfant Sacré De Belle Vue, Pt 2](https://open.spotify.com/album/13q22EbATaZB1KFVCPYEh7) | 3:58 |
 | 58 | [C'est la vie](https://open.spotify.com/track/6d8fbLWXDp0ET2KyJGVjUz) | [Ocevne](https://open.spotify.com/artist/0K4D8NX2d2sMQlvWcfLhSL) | [C'est la vie](https://open.spotify.com/album/5MQWBz12ZbRpDyqSYncy93) | 2:36 |
@@ -81,9 +81,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWNlI0CRgWup.md) - [plain]
 | 71 | [Nous on a vraiment bossé beaucoup](https://open.spotify.com/track/6vxx7W2zwPCqW1OyROxev5) | [Meryl](https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA) | [Nous on a vraiment bossé beaucoup](https://open.spotify.com/album/0NIwMQ0x4AawbwMhba3DLZ) | 2:33 |
 | 72 | [La vie en rose](https://open.spotify.com/track/7i2G8c2N7iJ8kDoZYsGXw0) | [Alice et Moi](https://open.spotify.com/artist/1NcCVE1FRpBSlN3LcAfhn3) | [La vie en rose](https://open.spotify.com/album/5PNp46dxzHWeLqo5BoCGU9) | 3:24 |
 | 73 | [Y'a un monde](https://open.spotify.com/track/4Z5VLeJ3GGcpNKt7jBxE7y) | [Noé Preszow](https://open.spotify.com/artist/6CZhbpXpR3VJNQWFkwd2Ic) | [Y'a un monde](https://open.spotify.com/album/5LZOhA2ItAo67jrYJ5dPmV) | 4:28 |
-| 74 | [Close my eyes](https://open.spotify.com/track/50qzeDYiR81c44KAMRAzUB) | [Lous and The Yakuza](https://open.spotify.com/artist/2HPiMwJktBXqakN0hnON2R), [Suki Waterhouse](https://open.spotify.com/artist/5GGJosGMs08YEmKTZJe1fL) | [Close my eyes](https://open.spotify.com/album/3ykpf81agcbmBUWKrW2PRr) | 3:47 |
+| 74 | [Lonely](https://open.spotify.com/track/37us1Hjxg0jGS7pkDIMiRP) | [Lous and The Yakuza](https://open.spotify.com/artist/2HPiMwJktBXqakN0hnON2R) | [Lonely](https://open.spotify.com/album/4toamrd1Bhp3w7C8F55Gst) | 3:27 |
 | 75 | [Sémaphore](https://open.spotify.com/track/0DJsJJ34nrznOTyI6Qvmko) | [Hervé](https://open.spotify.com/artist/3mNXGOPYzxYiGxttEvJ9hx) | [Sémaphore](https://open.spotify.com/album/3qjdU74qTtATmlXFV0B9PY) | 2:44 |
 | 76 | [Animal](https://open.spotify.com/track/37bZGx53B90Kv0ftpFDbDZ) | [Philippine](https://open.spotify.com/artist/0jm6JzrAGaSgKY02PI2k4E) | [Animal](https://open.spotify.com/album/6w4q80Ee7fek6jc4FmOh7t) | 4:12 |
 | 77 | [Zone à risque](https://open.spotify.com/track/3Nd1BWcbtnXkL0knv1bBic) | [Yuzmv](https://open.spotify.com/artist/1cYA2rnKwpVYe9iVH3Djjm) | [Avant Brouillon 4](https://open.spotify.com/album/3dYmGWiIKajsdsTLBVCsgf) | 3:13 |
 
-Snapshot ID: `AAAAAHRyvsIEEBA10o14wY7wuMCzKmHK`
+Snapshot ID: `AAAAAPYwqTNgo4CKSRIGwGg3WpyfuBZ2`

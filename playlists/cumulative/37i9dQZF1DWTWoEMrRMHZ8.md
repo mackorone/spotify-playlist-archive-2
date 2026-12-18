@@ -2,9 +2,9 @@
 
 ### [Divina MPB](https://open.spotify.com/playlist/37i9dQZF1DWTWoEMrRMHZ8)
 
-> As belas novidades da MPB\. Foto: Luedji Luna
+> As belas novidades da MPB\. Foto: Julia Mestre
 
-1,337 songs - 3 day 5 hr 33 min
+1,338 songs - 3 day 5 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -393,6 +393,7 @@
 | [Dá Pra Ser Feliz](https://open.spotify.com/track/4jU74AgC3F0M63YcCJKZGh) | [Gina Garcia](https://open.spotify.com/artist/0fAZVlEXJBxtUOx84fw7gj), [Péricles](https://open.spotify.com/artist/6gEzJZrbm0F4ihvE9iXR9z) | [Dá Pra Ser Feliz](https://open.spotify.com/album/590OSdBmlpEOe8rVsLYVJs) | 3:22 | 2024-07-26 | 2024-08-31 |
 | [E Agora?](https://open.spotify.com/track/42X048PWjtFjDyxllA7IFk) | [Mayana Neiva](https://open.spotify.com/artist/0MeEhWG8kXBAETvF1DZPcc) | [E Agora?](https://open.spotify.com/album/7bXq3HARoC2UXDsSPfBbbw) | 3:40 | 2022-06-17 | 2022-07-02 |
 | [E Agora? \(Acústico\)](https://open.spotify.com/track/2wOPAT4iotmZ1aM0AmKJj9) | [Mayana Neiva](https://open.spotify.com/artist/0MeEhWG8kXBAETvF1DZPcc) | [E Agora? \(Acústico\)](https://open.spotify.com/album/5opB5hUKPNbEPJxr05uQkN) | 3:39 | 2022-09-02 | 2022-09-24 |
+| [e com doçura \- ao vivo](https://open.spotify.com/track/5if6X0OcGrGnNSn60nNZDf) | [Julia Mestre](https://open.spotify.com/artist/1FnGKreDca8xq3juSi5hAE) | [ao vivo 824 studio](https://open.spotify.com/album/337Ad9qrv2WCYlvDSKt7jw) | 2:19 | 2026-12-18 |  |
 | [Eclipse](https://open.spotify.com/track/0Aqtdx2KAgRCRQYYbJnKsh) | [Stefano](https://open.spotify.com/artist/2Bao7Lz3ywa0lvgpwRmAVT) | [Eclipse](https://open.spotify.com/album/2FJ0GVWlaNzsTmc1YnFFyc) | 3:06 | 2024-06-14 | 2025-04-12 |
 | [ECLIPSE REVERSO](https://open.spotify.com/track/7E22Fmyid9KC9hZ4t6ngpf) | [LAURO](https://open.spotify.com/artist/0QDKEP0EJvT2EKXzLpBuNa), [CANETARIA](https://open.spotify.com/artist/6P6uQzjvmHHsygCrGiEmBS) | [ECLIPSE REVERSO](https://open.spotify.com/album/5k9MB9pi6fc7w4PRo47EOP) | 2:57 | 2025-12-12 | 2026-01-17 |
 | [Efeito Moral](https://open.spotify.com/track/5V5k3Ml3unt4bH4sIw9Gi4) | [Mericia](https://open.spotify.com/artist/2rbsGwF4WD9SlCqjo0Q2LS) | [Efeito Moral](https://open.spotify.com/album/5bWoFCqvQwN8Q93tbhNHCq) | 2:09 | 2023-11-24 | 2024-03-23 |
@@ -1120,7 +1121,7 @@
 | [Sim](https://open.spotify.com/track/1CDItzs1Ud0u9PDKdJgrio) | [Nando Reis](https://open.spotify.com/artist/7n1XMwvxPf10t4OX6h6Ufy), [Jão](https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2) | [Sim](https://open.spotify.com/album/04t4WLCMz8nzevU7Frcn1g) | 3:49 | 2022-04-01 | 2022-09-03 |
 | [sinais](https://open.spotify.com/track/6AwT3gyouzIk988tFFnhG5) | [Maria Luiza Jobim](https://open.spotify.com/artist/0UBAjVKUJGkde9EeaoEyTM) | [ROSA NO CÉU](https://open.spotify.com/album/4os24JPEmv9ZSjZHaElGAc) | 3:27 | 2026-06-12 | 2026-10-10 |
 | [Sino de Ouro](https://open.spotify.com/track/0Q2Vh0yXy6u2GpbUFOzFGf) | [Alceu Valença](https://open.spotify.com/artist/559vxOLTzlAv0zB77JMcdG), [Orquestra Ouro Preto](https://open.spotify.com/artist/2GXvjD5DHFtLk1vOMZ3JMt) | [Sino de Ouro](https://open.spotify.com/album/2EXGkbdGxjFmI3zYTvzKV0) | 3:24 | 2026-12-04 |  |
-| [Sinto](https://open.spotify.com/track/2og3ppm4mGvlbK5abmpoTj) | [IVYSON](https://open.spotify.com/artist/4oZ941RuRcTCaWxV8YptJu), [Tuyo](https://open.spotify.com/artist/3Ujv6sa60JRiaxS8RVuNOj) | [ContraTempo](https://open.spotify.com/album/0iUFckwT5vRbdMHzUe4ktq) | 3:12 | 2026-08-21 |  |
+| [Sinto](https://open.spotify.com/track/2og3ppm4mGvlbK5abmpoTj) | [IVYSON](https://open.spotify.com/artist/4oZ941RuRcTCaWxV8YptJu), [Tuyo](https://open.spotify.com/artist/3Ujv6sa60JRiaxS8RVuNOj) | [ContraTempo](https://open.spotify.com/album/0iUFckwT5vRbdMHzUe4ktq) | 3:12 | 2026-08-21 | 2026-12-18 |
 | [Sobre Nós](https://open.spotify.com/track/7ohl7yuUZovJaz7e4U8KNY) | [LOFRAN](https://open.spotify.com/artist/13ec82LFkO4vxAOtkahO78) | [Sobre Nós](https://open.spotify.com/album/4ISIv55VN8nA9IlnGdeUEW) | 3:04 | 2023-06-02 | 2023-07-15 |
 | [SobreHumano](https://open.spotify.com/track/1NvxtekkTSINREzraxen7q) | [Chico César](https://open.spotify.com/artist/3vlUveVfzPXzhiPGjHHxOH), [Salif Keita](https://open.spotify.com/artist/0VVnWF3KNaa5O7ESohKhAx) | [Vestido de Amor](https://open.spotify.com/album/7CJ7Ndr2nG8nDQ9VZ1D5mZ) | 3:40 | 2022-09-23 | 2023-01-14 |
 | [Sol](https://open.spotify.com/track/00NkWIcqGqBjcOcgl6IhZ4) | [Julia Mestre](https://open.spotify.com/artist/1FnGKreDca8xq3juSi5hAE), [Luiz Melodia](https://open.spotify.com/artist/1zZjt7cDeeJSLWZYK34r7W) | [Melodia, Letra E Música](https://open.spotify.com/album/5yXsdyCtLz7hrrH89kiAO9) | 3:01 | 2026-11-13 |  |

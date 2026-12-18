@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-06-02",
-  "description": "Le meilleur du rap africain francophone. Photo : Fior 2 Bior",
+  "description": "Le meilleur du rap africain francophone. Photo : Ameka Zrai",
   "name": "Afro Rap",
   "tracks": [
     {
@@ -20,6 +20,24 @@
       "duration_ms": 141250,
       "name": "$ign",
       "url": "https://open.spotify.com/track/39sT4m32Z3aowyOZ6EtMXp"
+    },
+    {
+      "album": {
+        "name": "00H00",
+        "url": "https://open.spotify.com/album/6Sm1G7NfIjMMrwVeNWZhiC"
+      },
+      "artists": [
+        {
+          "name": "DEMENTOS",
+          "url": "https://open.spotify.com/artist/55EHiUBT43mSyM6uHpjA3D"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158400,
+      "name": "00H00",
+      "url": "https://open.spotify.com/track/53KbVlnofb6Jo8R3dXOj9d"
     },
     {
       "album": {
@@ -518,7 +536,7 @@
       ],
       "date_added": "2026-04-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 194448,
       "name": "AMADAN",
       "url": "https://open.spotify.com/track/59SNPmcXGLAMAmnUqQw2ZH"
@@ -632,7 +650,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 160000,
       "name": "Armageddon",
       "url": "https://open.spotify.com/track/2gBVUZqu3B0RvQImki9Z3j"
@@ -1036,7 +1054,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 177313,
       "name": "BELIEVE",
       "url": "https://open.spotify.com/track/5df2nzX7vVQckQIhiLjWTj"
@@ -1721,6 +1739,36 @@
     },
     {
       "album": {
+        "name": "C'est G\u00e2t\u00e9",
+        "url": "https://open.spotify.com/album/24XhFhHrNLWPCsBLQYYJza"
+      },
+      "artists": [
+        {
+          "name": "Philipayne",
+          "url": "https://open.spotify.com/artist/4yqT8sbLpKfUkQX64ujh8D"
+        },
+        {
+          "name": "DJ MARCO",
+          "url": "https://open.spotify.com/artist/0KnXliDqGJab8tDspXvW4b"
+        },
+        {
+          "name": "Tchaikabo",
+          "url": "https://open.spotify.com/artist/0eoxmEcWThjtuMeK7sVSw3"
+        },
+        {
+          "name": "1X KAMIKAZ",
+          "url": "https://open.spotify.com/artist/0rvtntuqIywdBLf58HD6QU"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168175,
+      "name": "C'est G\u00e2t\u00e9",
+      "url": "https://open.spotify.com/track/0yQ7ks76TRdwOBjE8zuTzS"
+    },
+    {
+      "album": {
         "name": "C'est mon mood",
         "url": "https://open.spotify.com/album/6sl3o6k3Tw0657Um2qUZJn"
       },
@@ -1963,6 +2011,28 @@
     },
     {
       "album": {
+        "name": "Casamigos",
+        "url": "https://open.spotify.com/album/44PXCxi421PRX6Ebo38Lno"
+      },
+      "artists": [
+        {
+          "name": "Magasco",
+          "url": "https://open.spotify.com/artist/19MUAFeICSgiIHN7C452LD"
+        },
+        {
+          "name": "Mink's",
+          "url": "https://open.spotify.com/artist/3R5HSF8rhNgBBgeOo0slI9"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183000,
+      "name": "Casamigos",
+      "url": "https://open.spotify.com/track/4M89LFdR5CMAZgndTHve4i"
+    },
+    {
+      "album": {
         "name": "Catimini",
         "url": "https://open.spotify.com/album/1CV376kiafI3z4tHv5UFWm"
       },
@@ -2076,7 +2146,7 @@
       ],
       "date_added": "2026-04-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 140384,
       "name": "Chang\u00e9 Num\u00e9ro",
       "url": "https://open.spotify.com/track/3Wg22N6Gqn6gggoOMnnEGj"
@@ -2410,7 +2480,7 @@
       ],
       "date_added": "2026-02-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 162648,
       "name": "Comment",
       "url": "https://open.spotify.com/track/20QJGEOvJ8UHY9v3Ner3r7"
@@ -2566,7 +2636,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 107500,
       "name": "CQQFC?",
       "url": "https://open.spotify.com/track/6fzkrSgprhhXFcAgXPKVuc"
@@ -2876,7 +2946,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 164571,
       "name": "DEUX MONDES",
       "url": "https://open.spotify.com/track/1OASDRE3jG5eZT81HIkcVQ"
@@ -2920,6 +2990,24 @@
       "duration_ms": 194663,
       "name": "Dictature 1",
       "url": "https://open.spotify.com/track/7jEG3kk0udMzBSFBpc1GF5"
+    },
+    {
+      "album": {
+        "name": "VIE AVANT LA C\u00c9L\u00c9BRIT\u00c9",
+        "url": "https://open.spotify.com/album/5QMporTMb83mYOa5leMVlG"
+      },
+      "artists": [
+        {
+          "name": "Lamine l\u00f8ssa",
+          "url": "https://open.spotify.com/artist/2YkHQOwaaDFLiOar0oXqy6"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150074,
+      "name": "DIEU DONN\u00c9",
+      "url": "https://open.spotify.com/track/50zIKECK71eHM37v5WOX9l"
     },
     {
       "album": {
@@ -4136,7 +4224,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 212124,
       "name": "FULL",
       "url": "https://open.spotify.com/track/5Sogt2sSGbTXtjCyOkg0W8"
@@ -4162,6 +4250,24 @@
       "duration_ms": 146322,
       "name": "GAMME 2 BOSS",
       "url": "https://open.spotify.com/track/0fltveHa24SP15AsxbUdOh"
+    },
+    {
+      "album": {
+        "name": "GANG GANG (TELL THEM)",
+        "url": "https://open.spotify.com/album/3e5ZYnx1wSy2qsJyF9Ao3f"
+      },
+      "artists": [
+        {
+          "name": "Paki Chenzu",
+          "url": "https://open.spotify.com/artist/7CaZ0PyALKhFyvSLhnkpvB"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173714,
+      "name": "GANG GANG (TELL THEM)",
+      "url": "https://open.spotify.com/track/7HSNWfs7UIZaeuLfeRYvIp"
     },
     {
       "album": {
@@ -4752,7 +4858,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 166231,
       "name": "INGU\u00c9RISSABLE",
       "url": "https://open.spotify.com/track/24m2Obg80M1GjazM572TU7"
@@ -5296,7 +5402,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 132413,
       "name": "Kpata",
       "url": "https://open.spotify.com/track/3Nd7IvJxKDe9qt9DuQiwBG"
@@ -5456,7 +5562,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 209145,
       "name": "Laissez tomber",
       "url": "https://open.spotify.com/track/3ieWQzxtsAoLcSpAsM0EeE"
@@ -5932,6 +6038,32 @@
       "duration_ms": 141897,
       "name": "Malo Woussou",
       "url": "https://open.spotify.com/track/3T4PmiMDQSpSdkhHvjsfaI"
+    },
+    {
+      "album": {
+        "name": "Man No Worry",
+        "url": "https://open.spotify.com/album/5f2LM5uxe0986cokLeJJoO"
+      },
+      "artists": [
+        {
+          "name": "Joe Kingston",
+          "url": "https://open.spotify.com/artist/0XgZLJ4UKRBh6KdFQgnMmc"
+        },
+        {
+          "name": "Ralami",
+          "url": "https://open.spotify.com/artist/6QVcNRVqNkIBWL6OAatf7J"
+        },
+        {
+          "name": "Takoumi",
+          "url": "https://open.spotify.com/artist/71xHcbMNakEwukuChuN9Lj"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201081,
+      "name": "Man No Worry",
+      "url": "https://open.spotify.com/track/3dLhkSWqnlMOocuw08CUS8"
     },
     {
       "album": {
@@ -7628,7 +7760,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 138177,
       "name": "Pepper Soup",
       "url": "https://open.spotify.com/track/0GYHcoB0tr2MqPPn3Z9nvs"
@@ -7676,6 +7808,24 @@
       "duration_ms": 176000,
       "name": "PETIT NGA",
       "url": "https://open.spotify.com/track/7rrvgbzE9rYi69V2pJEJqc"
+    },
+    {
+      "album": {
+        "name": "Piccolo",
+        "url": "https://open.spotify.com/album/0IcS1SHCaJsbUmANMDBHVY"
+      },
+      "artists": [
+        {
+          "name": "Sindika",
+          "url": "https://open.spotify.com/artist/4ybznNtkCXSGMPkAfykkrV"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132328,
+      "name": "Piccolo",
+      "url": "https://open.spotify.com/track/1PBq0vo2l4KhsY16DjsApg"
     },
     {
       "album": {
@@ -8629,6 +8779,40 @@
     },
     {
       "album": {
+        "name": "SKELELU",
+        "url": "https://open.spotify.com/album/5IraZghcyT16r6k0tc3sLU"
+      },
+      "artists": [
+        {
+          "name": "Ameka Zrai",
+          "url": "https://open.spotify.com/artist/2PG1Fj7Mp49NqxNtjZdMsv"
+        },
+        {
+          "name": "Didi B",
+          "url": "https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4"
+        },
+        {
+          "name": "TRK.",
+          "url": "https://open.spotify.com/artist/1n8sswL2m5gBFjC6JQF1b7"
+        },
+        {
+          "name": "Sindika",
+          "url": "https://open.spotify.com/artist/4ybznNtkCXSGMPkAfykkrV"
+        },
+        {
+          "name": "Team Paiya",
+          "url": "https://open.spotify.com/artist/5UGLLBEL0U3j4OzxxgVTmk"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155187,
+      "name": "SKELELU",
+      "url": "https://open.spotify.com/track/5trx8jtR2OkV1QwBEfgOlM"
+    },
+    {
+      "album": {
         "name": "Skillibeng",
         "url": "https://open.spotify.com/album/4g7kjwUgiS4HcCiGdgDlLx"
       },
@@ -8688,6 +8872,24 @@
       "duration_ms": 177885,
       "name": "SOLDAT",
       "url": "https://open.spotify.com/track/47Zi1azLkIGvZZXkVIOgnH"
+    },
+    {
+      "album": {
+        "name": "SOLO",
+        "url": "https://open.spotify.com/album/3dbiIn0WEYP5WzELpCI8GU"
+      },
+      "artists": [
+        {
+          "name": "AKIM PAPICHULO",
+          "url": "https://open.spotify.com/artist/4YoNTFyTQlpPs0y603bBS6"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 111864,
+      "name": "SOLO",
+      "url": "https://open.spotify.com/track/5vZJHTAlDlfm2HyVJc26Va"
     },
     {
       "album": {
@@ -9217,6 +9419,28 @@
     },
     {
       "album": {
+        "name": "TOP SHOTTA (REMIX) (feat. TH)",
+        "url": "https://open.spotify.com/album/0fF26aTPNWlSXZu9OMiRuA"
+      },
+      "artists": [
+        {
+          "name": "Cash Crime",
+          "url": "https://open.spotify.com/artist/7ycoKUNT2nsxYHaJMJBOyn"
+        },
+        {
+          "name": "TH",
+          "url": "https://open.spotify.com/artist/4k0UwfZq3WOpZiZosq3vQC"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172307,
+      "name": "TOP SHOTTA (REMIX) (feat. TH)",
+      "url": "https://open.spotify.com/track/37PWaz09FT8VD4SBnve9gH"
+    },
+    {
+      "album": {
         "name": "BABI TAPE Vol.1",
         "url": "https://open.spotify.com/album/2U7lnGy6lvqtL4v5prqaPZ"
       },
@@ -9726,6 +9950,24 @@
       "duration_ms": 150625,
       "name": "Un C\u00f4t\u00e9",
       "url": "https://open.spotify.com/track/3cDgYs9FSmmpIGVwsfzh3J"
+    },
+    {
+      "album": {
+        "name": "UN PEU D\u2019AMOUR",
+        "url": "https://open.spotify.com/album/465uJsce7jcwzegLY6rYi8"
+      },
+      "artists": [
+        {
+          "name": "LA B7",
+          "url": "https://open.spotify.com/artist/2DDfQfbUPLpF75S7bIDuod"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176528,
+      "name": "UN PEU D\u2019AMOUR",
+      "url": "https://open.spotify.com/track/27lh0eVbu18phIzhkuOQ41"
     },
     {
       "album": {

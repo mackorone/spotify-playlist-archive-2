@@ -4,7 +4,7 @@
 
 > Relax to these chilled instrumental Christmas tunes.
 
-135 songs - 7 hr 12 min
+136 songs - 7 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -71,7 +71,8 @@
 | [In the Bleak Midwinter \(Arr\. Forshaw\)](https://open.spotify.com/track/5t5dNzUSKtNuIZyWXOSHTN) | [Christian Forshaw](https://open.spotify.com/artist/3hb2rYbbTMlvmd42CCH3kJ), [Grace Davidson](https://open.spotify.com/artist/1J87mxfzE58rZLrRIOx5I5) | [In the Bleak Midwinter \(Arr\. Forshaw\)](https://open.spotify.com/album/1DecBi14MoM9qzTErKiSIx) | 3:54 | 2026-11-20 |  |
 | [In the Bleak Midwinter, H\. 73, No\. 1](https://open.spotify.com/track/1wrHwFpnwV4snllIwRMa1y) | [Gustav Holst](https://open.spotify.com/artist/5B7uXBeLc2TkR5Jk23qKIZ), [London Chamber Orchestra](https://open.spotify.com/artist/1ucDa7qmi9SfqfSqES9iXZ), [Christopher Warren\-Green](https://open.spotify.com/artist/6exISmHxzPKtfKOWwkVHwK) | [Midwinter's Eve \- Music for Christmas](https://open.spotify.com/album/7DOdHPkADua4PT6yyP60GE) | 3:17 | 2021-12-16 | 2025-11-29 |
 | [It Came Upon A Midnight Clear](https://open.spotify.com/track/6MAC5m83LjGzldqDBvKJ5q) | [John Metcalfe](https://open.spotify.com/artist/6s8AUvcmf2fp0Kh7PctPnd), [Cliff Masterson](https://open.spotify.com/artist/0cUh2BRVeZhzTX9dfQBx3e) | [Carols Without Words](https://open.spotify.com/album/2vsG13X4JWVDyx7kXua8HJ) | 4:11 | 2022-11-11 |  |
-| [Jingle Bells](https://open.spotify.com/track/39iHvNIr3IToSb2wjsU8Ss) | [Jeroen Granneman](https://open.spotify.com/artist/1R0UpoenE1gqapaTNm9d0f) | [A Touch Of December](https://open.spotify.com/album/3fclWgItqyFKFTuBfxjivJ) | 2:35 | 2025-11-28 |  |
+| [Jingle Bells](https://open.spotify.com/track/2dEhck0HzDEJvntQIHrnFm) | [Anthony Jacobus](https://open.spotify.com/artist/6qxdmY3SMyvfVadKXWTZQi) | [Jingle Bells](https://open.spotify.com/album/0wbUwM5tQWbXlqqpnBgNDk) | 2:54 | 2026-12-18 |  |
+| [Jingle Bells](https://open.spotify.com/track/39iHvNIr3IToSb2wjsU8Ss) | [Jeroen Granneman](https://open.spotify.com/artist/1R0UpoenE1gqapaTNm9d0f) | [A Touch Of December](https://open.spotify.com/album/3fclWgItqyFKFTuBfxjivJ) | 2:35 | 2025-11-28 | 2026-12-18 |
 | [Jingle Bells Reimagined](https://open.spotify.com/track/5HY2b7hBXZhOv3VNqoq22U) | [RIOPY](https://open.spotify.com/artist/4ytDz3A9nHcVMjEbdNSKzA) | [Jingle Bells Reimagined](https://open.spotify.com/album/1ZhlvU4jWfrMGMaxcNDi80) | 2:35 | 2024-11-15 | 2025-11-29 |
 | [JOY \- Chapter III \(A Winter Meditation\)](https://open.spotify.com/track/07Ch6hInPOwVTLurYuwpcj) | [Ralph Blane](https://open.spotify.com/artist/1iIajqbWEB7WRQUjzrz4qL), [Rosey Chan](https://open.spotify.com/artist/1u8TRAmMBFoaqor9uJyyXR), [The Sonic Orchestra](https://open.spotify.com/artist/0aISNBByRLFmedVLCnnapu) | [JOY \- Chapter III \(A Winter Meditation\)](https://open.spotify.com/album/3KV9lW1rSuPo63fHGnugi3) | 17:24 | 2025-11-28 |  |
 | [Jólakötturinn \(Arr\. for Guitar by Rosie Bennet\)](https://open.spotify.com/track/4UKEIGPhNwxnl8mz3sy6ew) | [Ingibjörg Þorbergs](https://open.spotify.com/artist/5nmRZPkDnQKJntEvEIHBkC), [Rosie Bennet](https://open.spotify.com/artist/0kiQ1OKhXM3wmO6IGpJM7E) | [Jólakötturinn \(Arr\. for Guitar by Rosie Bennet\)](https://open.spotify.com/album/1TKp0opK4KnDCBM46mEs80) | 2:34 | 2026-11-20 |  |

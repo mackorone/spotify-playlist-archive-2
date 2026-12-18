@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/1pTbqkP3uq7DV5ytFGYR8N">Richard Rodgers \(of Rodgers & Hammerstein\)</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-530 songs - 1 day 8 hr 15 min
+531 songs - 1 day 8 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -109,7 +109,8 @@
 | [Drag City](https://open.spotify.com/track/4KxQMqhEkj175vH2wk7yMv) | [The Rip Chords](https://open.spotify.com/artist/0WnxcAN2X6IKcdaZpi5X1K) | [The Very Best of the Rip Chords](https://open.spotify.com/album/6TPACMyZMyBqYikQPGtGA7) | 4:53 | 2026-02-19 | 2026-08-07 |
 | [Dream](https://open.spotify.com/track/4aNZEdW6OAHMChI1dTXFwL) | [Dizzee Rascal](https://open.spotify.com/artist/0gusqTJKxtU1UTmNRMHZcv) | [Showtime](https://open.spotify.com/album/3vIieAlnUmoEeMC0js9p0m) | 3:18 | 2024-07-26 |  |
 | [Eager Beaver](https://open.spotify.com/track/74LBURWiLvzUzVxmIqEvdu) | [BBC Band](https://open.spotify.com/artist/3DFVflk6Wr5RrU8ZAUvNer) | [Plays Glenn Miller](https://open.spotify.com/album/3gBoYX10sYxFtCliVZJNbK) | 3:22 | 2026-02-19 | 2026-08-07 |
-| [Eager Beaver](https://open.spotify.com/track/4waCfqopGKKwQz6tEcgL1W) | [Billy May](https://open.spotify.com/artist/45Z2ShPqr2p9ZgfkYhZUgq) | [The Sweetest Swingin' Sounds Of No Strings](https://open.spotify.com/album/0EcIjwyUAwRP8Hvyc15bUN) | 2:23 | 2024-07-26 |  |
+| [Eager Beaver](https://open.spotify.com/track/4FbmnnpWu83OZXkLtbxbHW) | [BBC Band](https://open.spotify.com/artist/3DFVflk6Wr5RrU8ZAUvNer), [Thierry Fisher](https://open.spotify.com/artist/4IKlrW2YvGmbNtlxIT8Oct) | [BBC Band \- The Age Of Swing 2](https://open.spotify.com/album/4PvNsEnMzzQecQ6aJevvwD) | 3:26 | 2026-12-17 |  |
+| [Eager Beaver](https://open.spotify.com/track/4waCfqopGKKwQz6tEcgL1W) | [Billy May](https://open.spotify.com/artist/45Z2ShPqr2p9ZgfkYhZUgq) | [The Sweetest Swingin' Sounds Of No Strings](https://open.spotify.com/album/0EcIjwyUAwRP8Hvyc15bUN) | 2:23 | 2024-07-26 | 2026-12-18 |
 | [Eager Beaver](https://open.spotify.com/track/7xmtq49duxRAK9WCsIxqDU) | [Stan Kenton](https://open.spotify.com/artist/27hSR8e34ZM5vj5fUFixyb) | [Kenton In Hi\-Fi](https://open.spotify.com/album/5rX287e1tFCBOkjObugghB) | 3:22 | 2026-08-06 |  |
 | [Edelweiss](https://open.spotify.com/track/6IepN5nR2WGxVCVNFxIgbu) | [Bill Lee](https://open.spotify.com/artist/3UcnwnNwP6egaBs7DAgRdJ), [Charmian Carr](https://open.spotify.com/artist/0mvTBNG2hAuAEzUVgTYpQ2) | [The Sound Of Music \(50th Anniversary Edition\)](https://open.spotify.com/album/6p9jUvfQvXHAzStDArgYj5) | 2:18 | 2024-07-26 |  |
 | [Ev'ry Sunday Afternoon](https://open.spotify.com/track/7HxHA3dEo7mVVCEojxwRNP) | [Richard Rodgers](https://open.spotify.com/artist/4IbAZwt75dpehMOgcC3GnP), [Rodgers and Hart](https://open.spotify.com/artist/0nQUbpmd7XAM7ep5Z6H4ww), [Dawn Upshaw](https://open.spotify.com/artist/1EgV7b93j6hvI1Suiegi74) | [Dawn Upshaw Sings Rodgers & Hart](https://open.spotify.com/album/5WfKuSoHpAZ66yTVphN9JX) | 3:37 | 2024-07-26 |  |

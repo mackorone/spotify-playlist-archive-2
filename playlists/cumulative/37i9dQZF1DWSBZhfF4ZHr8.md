@@ -4,7 +4,7 @@
 
 > Les meilleures nouveautés de la variété française avec Adèle Castillon.
 
-641 songs - 1 day 7 hr 34 min
+645 songs - 1 day 7 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -66,6 +66,7 @@
 | [Bye \(feat\. Vitaa\)](https://open.spotify.com/track/7yPLuv0JNnSJrKRJjaDon5) | [Hatik](https://open.spotify.com/artist/05hirnMeVIzCrcUxbrysZU), [Vitaa](https://open.spotify.com/artist/0Ntl0oWMPWfBOoi9Qcr9ht) | [+1](https://open.spotify.com/album/1eoAQ3NzpoBJwFsI79LYqO) | 2:49 | 2024-11-21 | 2025-02-07 |
 | [Bye Bye](https://open.spotify.com/track/7zSFYYKM7ygYInwcbs1Aj2) | [Eloïz](https://open.spotify.com/artist/1J7b2Snol73xTmYILnCk1t) | [Bye Bye](https://open.spotify.com/album/6EC2GZOfGX9KbIGBjZy1PP) | 2:45 | 2025-09-25 | 2026-01-02 |
 | [C'est dur d'aimer](https://open.spotify.com/track/1a2dh2wtCzMZedHpUjplzv) | [Jul](https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy) | [Oubliez\-moi](https://open.spotify.com/album/75ymIEBQv8zZhnKtabtB9C) | 3:10 | 2026-05-14 | 2026-07-03 |
+| [C'est pas grave](https://open.spotify.com/track/1zHECSw2KB976uBCqGySQO) | [Philippine Lavrey](https://open.spotify.com/artist/2o7TjwrbU1Q3BpUbUnQ9CY) | [EXPIRE](https://open.spotify.com/album/6b1CQyNYPgUyb5KPqOM6yq) | 3:08 | 2026-12-17 |  |
 | [C'est toi](https://open.spotify.com/track/7vzLRsfNytlCFJzZhM1AXK) | [Satine](https://open.spotify.com/artist/7Abx1tdwQoBDWr1nD1o62B) | [C'est toi](https://open.spotify.com/album/6vUy11UYLwzE3V89PbpELy) | 1:58 | 2026-01-15 | 2026-02-20 |
 | [C'est tout moi](https://open.spotify.com/track/1gY9cOzRGtNwRmvDGGfEun) | [Adèle Castillon](https://open.spotify.com/artist/4ueh4hmRvt62k4BgP8dIS0) | [C'est tout moi](https://open.spotify.com/album/6TyqfBdyhZ2Te9fcdcvfsN) | 2:29 | 2026-10-08 | 2026-12-11 |
 | [C'EST VRAI OU PAS](https://open.spotify.com/track/7E15SgpsnmFGl8rCJhSriL) | [Allan](https://open.spotify.com/artist/7tJ1ZtOt4EOPyQnT8LE6rH) | [C'EST VRAI OU PAS](https://open.spotify.com/album/7fTIIvEY1iZRor9IJumqpB) | 2:59 | 2024-06-27 | 2024-09-20 |
@@ -99,6 +100,7 @@
 | [Comme ci comme ça](https://open.spotify.com/track/2cA88JC0M4d2ExS6kUDTmu) | [Titouan Hervo](https://open.spotify.com/artist/0AeksgbnADq50qtuuXsQik) | [Comme ci comme ça](https://open.spotify.com/album/0N36VbtJsVTqNLFLXoYTqr) | 2:54 | 2024-11-21 | 2025-01-10 |
 | [Comme d'hab](https://open.spotify.com/track/0JNuEwifGhPx35KMH01pQF) | [Joyce Jonathan](https://open.spotify.com/artist/25eQCECJH4VTpBYV9jhpyE) | [Comme d'hab](https://open.spotify.com/album/4WuBPAutwQI35BYVhIfz2K) | 3:08 | 2025-11-27 | 2026-03-13 |
 | [COMME D'HABITUDE](https://open.spotify.com/track/6pN4HLeP58hfmSrp5Utjo2) | [Pitt](https://open.spotify.com/artist/49ofPLQXico2N1N13l0h8m) | [COMME D'HABITUDE](https://open.spotify.com/album/3uBzYZC7VEKEIJanySxiA5) | 2:20 | 2026-07-09 | 2026-09-11 |
+| [Comme elle](https://open.spotify.com/track/6Z39kSKGWTEMRyKJul6ksI) | [DAYSY](https://open.spotify.com/artist/6vorHF3qW6vODkQP51kGlk) | [Comme elle](https://open.spotify.com/album/3tnYcaft5krFnutxkdkHrx) | 2:50 | 2026-12-17 |  |
 | [Comme je veux](https://open.spotify.com/track/213dBdW61DigIbZYE9Lj9u) | [Amel Bent](https://open.spotify.com/artist/15jZ8OLtnGATWHlQkltG7f) | [MINUIT UNE](https://open.spotify.com/album/3VPbTdf159bD51i91Sw6Aj) | 2:52 | 2025-05-15 | 2025-06-06 |
 | [Comme les Autres](https://open.spotify.com/track/4jsoRGCNeiSsdxuNi8wIlc) | [Mauvais Œil](https://open.spotify.com/artist/3Y9K5UfReurp9VFJmOcrjj) | [Première Escale](https://open.spotify.com/album/3YzPMlRk7zWnkCz1lWGQFW) | 4:02 | 2024-06-27 | 2024-10-11 |
 | [Comme toi](https://open.spotify.com/track/6oqXIzTo6OTVe7iDmCWUNr) | [DAYSY](https://open.spotify.com/artist/6vorHF3qW6vODkQP51kGlk) | [Comme toi](https://open.spotify.com/album/5NeMbVff6WjBQHRBigvGLX) | 2:37 | 2026-09-03 | 2026-11-07 |
@@ -425,6 +427,7 @@
 | [Oser](https://open.spotify.com/track/2OwSd94EtSFh5dzrp4SFWY) | [Maheva](https://open.spotify.com/artist/7lh9dYePSSj2fkenGXAmuz) | [Oser](https://open.spotify.com/album/2fl3JX1Iq19Ar3ByUKlZoQ) | 2:34 | 2025-01-09 | 2025-02-21 |
 | [Oublier](https://open.spotify.com/track/08ERabruhqMIkZOlIPKIDb) | [Kendji Girac](https://open.spotify.com/artist/4IS4EyXNmiI2w5SRCjMtEF) | [Oublier](https://open.spotify.com/album/5Ezw4AdjahQsjz7U3iXIec) | 2:48 | 2025-09-11 | 2025-10-10 |
 | [OUTSIDER](https://open.spotify.com/track/3v54oq1rGWMrijBrnlNvRy) | [lowey](https://open.spotify.com/artist/0bHn6CXor3W20fGzNqUe8P) | [TOUT EST ORANGE](https://open.spotify.com/album/7HoemZY2tGpDGfAAF5hIVA) | 2:01 | 2026-06-25 | 2026-09-25 |
+| [où aller ?](https://open.spotify.com/track/1FIa2uEaKH4noqzFyp1poD) | [Loïc Nottet](https://open.spotify.com/artist/5nAiCPenjjdpUJAmElxmuu) | [où aller ?](https://open.spotify.com/album/6f84SEStJm8tWpWfq9wRCp) | 3:12 | 2026-12-17 |  |
 | [Pa](https://open.spotify.com/track/0eQjNtRungUNMAieeZOqGs) | [Piche](https://open.spotify.com/artist/0c32N2qsP2BxRGcUUxyHZn) | [Pa](https://open.spotify.com/album/5oC5RK98jimkmbolBJC5WF) | 3:25 | 2026-09-10 | 2026-10-16 |
 | [page blanche](https://open.spotify.com/track/4Etuqcijo0qS68x7soXNof) | [Moyà](https://open.spotify.com/artist/1Xvap7Au9MqLcUJUCPcJp1) | [page blanche](https://open.spotify.com/album/1pKpHIgiVxXMSRzcxyYXo9) | 2:42 | 2025-06-12 | 2025-07-11 |
 | [Pain au Lait](https://open.spotify.com/track/7iQWvqXbYehMTVSRLg2fTI) | [Zaoui](https://open.spotify.com/artist/5nrmuhl0AXvSLeoZgB3Tmr) | [Pain au Lait](https://open.spotify.com/album/4VyHdSw3DrrOcbPyOOqvjo) | 2:45 | 2026-07-02 | 2026-10-09 |
@@ -648,6 +651,7 @@
 | [Ça va \(quand même\) \(feat\. Soprano\)](https://open.spotify.com/track/28pSl3TSdBUHY1vIrjVD4T) | [Julien Lieb](https://open.spotify.com/artist/0rQDrh9l7FTDm7cywWpW8i), [Soprano](https://open.spotify.com/artist/2RJBv9wXbW6m539q9NOfW1) | [Naufragé](https://open.spotify.com/album/6Tl529HhyHytN5UG1iBCMf) | 2:48 | 2025-09-25 | 2026-01-16 |
 | [Éclipse](https://open.spotify.com/track/5gU2ECk7MScaV90WACzux7) | [M\. Pokora](https://open.spotify.com/artist/6euPnGzBlDysAC5ecVguNZ) | [Éclipse](https://open.spotify.com/album/2tryf1NNnBazdfajfCu8CW) | 2:29 | 2025-01-16 | 2025-02-21 |
 | [Égaré](https://open.spotify.com/track/0cfxcc6fEDeafzlO5yNUV4) | [M\. Pokora](https://open.spotify.com/artist/6euPnGzBlDysAC5ecVguNZ) | [ADRÉNALINE, LA RÉÉDITION](https://open.spotify.com/album/1eOxvVovDuEtlCBDjdte9W) | 2:47 | 2025-11-27 | 2026-11-06 |
+| [Étoile Filante](https://open.spotify.com/track/035uC7pFh0HRHjuIBaNXFk) | [Adela Jens](https://open.spotify.com/artist/3n2VXz6FfVZJp30KywlrRL) | [Étoile Filante](https://open.spotify.com/album/02o6yQRHzcr6hQaFPpwydn) | 3:04 | 2026-12-17 |  |
 | [Être moi \(déguisé·e en fleur\)](https://open.spotify.com/track/2ctJxIV3dpToTzoJvgPiNW) | [MPL](https://open.spotify.com/artist/7pcG7za39JaUHalwqiuCt9) | [Être moi \(déguisé·e en fleur\)](https://open.spotify.com/album/3M9PFUZ8HhWoZeR0YGO02s) | 3:09 | 2026-11-12 | 2026-12-11 |
 
 \*This playlist was first scraped on 2024-07-02. Prior content cannot be recovered.

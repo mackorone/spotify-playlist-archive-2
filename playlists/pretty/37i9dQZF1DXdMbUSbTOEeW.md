@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdMbUSbTOEeW.md) - [plain]
 
 > India’s biggest dance anthems, filling every dance floor right now\. Cover: Dhurandhar
 
-[Spotify](https://open.spotify.com/user/spotify) - 84,033 likes - 50 songs - 2 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 84,041 likes - 50 songs - 2 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdMbUSbTOEeW.md) - [plain]
 | 49 | [Mere Naseeb Mein](https://open.spotify.com/track/40fF8sFCRAu2l3fvqfpDJm) | [Lil Vibe](https://open.spotify.com/artist/0KSYyIm5tclU4jXoZ7A1Pu) | [Mere Naseeb Mein](https://open.spotify.com/album/0dncpSDACDdB9cF0PKHzZv) | 6:25 |
 | 50 | [Patli Kamariya](https://open.spotify.com/track/4HxuBt9xEXOZ99k6bP35ZB) | [Tanishk Bagchi](https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt), [Sukh\-E Muzical Doctorz](https://open.spotify.com/artist/0yniDkE5y7ci4X9OtLBXaQ), [Parampara Tandon](https://open.spotify.com/artist/1E6arsXf5Fgsnv9YpSzjpE) | [Patli Kamariya](https://open.spotify.com/album/5YFbbtFHeUCnOqMfRyFe0y) | 3:26 |
 
-Snapshot ID: `AAAAAFuMRX8s0pMaxHtybOuG3Skgwuq0`
+Snapshot ID: `AAAAAPHlqnDO0pHY08cXInqIU+xao3sG`

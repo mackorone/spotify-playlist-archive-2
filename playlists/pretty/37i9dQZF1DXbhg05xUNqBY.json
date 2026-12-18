@@ -1,12 +1,12 @@
 {
   "description": "Let go and let God.",
-  "num_followers": 344691,
+  "num_followers": 344679,
   "original_name": "Be Still",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACVLxMWL6lpfjB4DDm3VZyb03GI2",
+  "snapshot_id": "AAAAAARcY33XfkE5zIimADsa3fGsKNKG",
   "tracks": [
     {
       "added_at": "2026-12-07 12:00:19",
@@ -519,8 +519,8 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Psalm 43",
-        "url": "https://open.spotify.com/album/4DDud46cZi73evn1oHAiP6"
+        "name": "Praise Be",
+        "url": "https://open.spotify.com/album/6Bh9t9Kvj3hXRKTxp3uLhV"
       },
       "artists": [
         {
@@ -528,13 +528,13 @@
           "url": "https://open.spotify.com/artist/5UucvApgxhrt1ZXON01nkM"
         },
         {
-          "name": "Katy Weirich",
-          "url": "https://open.spotify.com/artist/3QubzJpthCbzrOI1bisB0d"
+          "name": "Mark & Sarah Tillman",
+          "url": "https://open.spotify.com/artist/4GdeUL15baI90obDfYOvqX"
         }
       ],
-      "duration_ms": 268421,
-      "name": "O God my God",
-      "url": "https://open.spotify.com/track/10zxoAPBl9U10713hGEWJu"
+      "duration_ms": 251298,
+      "name": "Praise Be",
+      "url": "https://open.spotify.com/track/2klPK27AzVuTb9qRIetfOq"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -603,8 +603,8 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "I Will Praise",
-        "url": "https://open.spotify.com/album/2klbYmOWP4rT7bZbODqXha"
+        "name": "Psalm 43",
+        "url": "https://open.spotify.com/album/4DDud46cZi73evn1oHAiP6"
       },
       "artists": [
         {
@@ -612,13 +612,13 @@
           "url": "https://open.spotify.com/artist/5UucvApgxhrt1ZXON01nkM"
         },
         {
-          "name": "Caroline Levinson",
-          "url": "https://open.spotify.com/artist/2iE2yvcHhaUHH3NrEhY40E"
+          "name": "Katy Weirich",
+          "url": "https://open.spotify.com/artist/3QubzJpthCbzrOI1bisB0d"
         }
       ],
-      "duration_ms": 280000,
-      "name": "I Will Praise",
-      "url": "https://open.spotify.com/track/2U2YYBAwlnNZiwNeu3Q0m9"
+      "duration_ms": 268421,
+      "name": "O God my God",
+      "url": "https://open.spotify.com/track/10zxoAPBl9U10713hGEWJu"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -795,6 +795,22 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
+        "name": "my love",
+        "url": "https://open.spotify.com/album/2ZMgGsefNIyIktAkNDCzZS"
+      },
+      "artists": [
+        {
+          "name": "Cade Biers",
+          "url": "https://open.spotify.com/artist/4s8x6Fq67IQGuLVQUYUuPj"
+        }
+      ],
+      "duration_ms": 196621,
+      "name": "my love",
+      "url": "https://open.spotify.com/track/19aX2kum5XVr26sv4lGrPm"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
         "name": "Seasons",
         "url": "https://open.spotify.com/album/0kx2b0TYDAj9oA9JVi8jdN"
       },
@@ -843,22 +859,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "my love",
-        "url": "https://open.spotify.com/album/2ZMgGsefNIyIktAkNDCzZS"
-      },
-      "artists": [
-        {
-          "name": "Cade Biers",
-          "url": "https://open.spotify.com/artist/4s8x6Fq67IQGuLVQUYUuPj"
-        }
-      ],
-      "duration_ms": 196621,
-      "name": "my love",
-      "url": "https://open.spotify.com/track/19aX2kum5XVr26sv4lGrPm"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Goodbye Yesterday",
         "url": "https://open.spotify.com/album/3wrSWEbC9DSO09KnV9bDoI"
       },
@@ -887,6 +887,22 @@
       "duration_ms": 196878,
       "name": "Goodbye Yesterday",
       "url": "https://open.spotify.com/track/7taSVgFjoRGzAgjWGRYx9q"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "wake up",
+        "url": "https://open.spotify.com/album/1Pnu2EthKCf1TTFkecWL4c"
+      },
+      "artists": [
+        {
+          "name": "Cade Biers",
+          "url": "https://open.spotify.com/artist/4s8x6Fq67IQGuLVQUYUuPj"
+        }
+      ],
+      "duration_ms": 186558,
+      "name": "wake up",
+      "url": "https://open.spotify.com/track/1qzWO4HCAMVwGEHaoqhnLb"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -947,22 +963,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "wake up",
-        "url": "https://open.spotify.com/album/1Pnu2EthKCf1TTFkecWL4c"
-      },
-      "artists": [
-        {
-          "name": "Cade Biers",
-          "url": "https://open.spotify.com/artist/4s8x6Fq67IQGuLVQUYUuPj"
-        }
-      ],
-      "duration_ms": 186558,
-      "name": "wake up",
-      "url": "https://open.spotify.com/track/1qzWO4HCAMVwGEHaoqhnLb"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Orange Streetlights (Acoustic Version)",
         "url": "https://open.spotify.com/album/3nD2x0NB49c0XY5EXC3tWW"
       },
@@ -975,6 +975,22 @@
       "duration_ms": 215000,
       "name": "Orange Streetlights - Acoustic Version",
       "url": "https://open.spotify.com/track/7ARJORinm3hArKdebAj4AT"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "taking my time",
+        "url": "https://open.spotify.com/album/7pO51aCa2ipEwMlCSxyIAl"
+      },
+      "artists": [
+        {
+          "name": "Cade Biers",
+          "url": "https://open.spotify.com/artist/4s8x6Fq67IQGuLVQUYUuPj"
+        }
+      ],
+      "duration_ms": 244109,
+      "name": "taking my time",
+      "url": "https://open.spotify.com/track/72e5glwqOjwtCoqQqnHzlu"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1011,38 +1027,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "not alone",
-        "url": "https://open.spotify.com/album/3k0JfPDoQf2NQxVNakBo2o"
-      },
-      "artists": [
-        {
-          "name": "Meyta",
-          "url": "https://open.spotify.com/artist/60cyMKkZ9lTL1KwfvzK7Mc"
-        }
-      ],
-      "duration_ms": 137250,
-      "name": "not alone",
-      "url": "https://open.spotify.com/track/3PKCtiaRoDhrtnRuNBelaq"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
-        "name": "taking my time",
-        "url": "https://open.spotify.com/album/7pO51aCa2ipEwMlCSxyIAl"
-      },
-      "artists": [
-        {
-          "name": "Cade Biers",
-          "url": "https://open.spotify.com/artist/4s8x6Fq67IQGuLVQUYUuPj"
-        }
-      ],
-      "duration_ms": 244109,
-      "name": "taking my time",
-      "url": "https://open.spotify.com/track/72e5glwqOjwtCoqQqnHzlu"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Jesus, You\u2019re Enough",
         "url": "https://open.spotify.com/album/0mLZ66xcqSZribygKwuehO"
       },
@@ -1055,6 +1039,22 @@
       "duration_ms": 224000,
       "name": "Jesus, You\u2019re Enough",
       "url": "https://open.spotify.com/track/3mAMyzElL4P5QQ2UTU1xAK"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "not alone",
+        "url": "https://open.spotify.com/album/3k0JfPDoQf2NQxVNakBo2o"
+      },
+      "artists": [
+        {
+          "name": "Meyta",
+          "url": "https://open.spotify.com/artist/60cyMKkZ9lTL1KwfvzK7Mc"
+        }
+      ],
+      "duration_ms": 137250,
+      "name": "not alone",
+      "url": "https://open.spotify.com/track/3PKCtiaRoDhrtnRuNBelaq"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1087,6 +1087,26 @@
       "duration_ms": 174869,
       "name": "Metamorphosis",
       "url": "https://open.spotify.com/track/0iIqqIXc7yuVbpLkpCxiLG"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "This Is The Day (Morning Song)",
+        "url": "https://open.spotify.com/album/3i3HIVrIIYPjRPS8QN053B"
+      },
+      "artists": [
+        {
+          "name": "Callan Brown",
+          "url": "https://open.spotify.com/artist/1KQTt65tDsEgrbihGs4ruu"
+        },
+        {
+          "name": "Yaz Williams",
+          "url": "https://open.spotify.com/artist/1Vr3BdiaDRuVLTMdrCjuTy"
+        }
+      ],
+      "duration_ms": 118518,
+      "name": "This Is The Day (Morning Song)",
+      "url": "https://open.spotify.com/track/0sv1feQALqnoSoEwbTSQ6C"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1131,26 +1151,6 @@
       "duration_ms": 210857,
       "name": "All I Truly Know",
       "url": "https://open.spotify.com/track/6h0AC9XW1XI89240ONvx7D"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
-        "name": "This Is The Day (Morning Song)",
-        "url": "https://open.spotify.com/album/3i3HIVrIIYPjRPS8QN053B"
-      },
-      "artists": [
-        {
-          "name": "Callan Brown",
-          "url": "https://open.spotify.com/artist/1KQTt65tDsEgrbihGs4ruu"
-        },
-        {
-          "name": "Yaz Williams",
-          "url": "https://open.spotify.com/artist/1Vr3BdiaDRuVLTMdrCjuTy"
-        }
-      ],
-      "duration_ms": 118518,
-      "name": "This Is The Day (Morning Song)",
-      "url": "https://open.spotify.com/track/0sv1feQALqnoSoEwbTSQ6C"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1299,26 +1299,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "The One",
-        "url": "https://open.spotify.com/album/4kMsE5VU9kluT1t8LjnjXi"
-      },
-      "artists": [
-        {
-          "name": "Jonny Henninger",
-          "url": "https://open.spotify.com/artist/1L9zhXcitRv35NwUZmwBZ4"
-        },
-        {
-          "name": "Naomi Mae",
-          "url": "https://open.spotify.com/artist/7vNoVbs242w1vl2kaeOfdK"
-        }
-      ],
-      "duration_ms": 162142,
-      "name": "The One",
-      "url": "https://open.spotify.com/track/3ZJy2ZkZE0yAmTI6XlekFl"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Old & Grey",
         "url": "https://open.spotify.com/album/1pDZ8YEQvFT6TLSB94S2tq"
       },
@@ -1339,22 +1319,22 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "In The Meantime",
-        "url": "https://open.spotify.com/album/6LN3NNAUTMT2s0fIzcGuu0"
+        "name": "The One",
+        "url": "https://open.spotify.com/album/4kMsE5VU9kluT1t8LjnjXi"
       },
       "artists": [
         {
-          "name": "Olivia Stern",
-          "url": "https://open.spotify.com/artist/5GeifitYBWf3gKATcWeJlu"
+          "name": "Jonny Henninger",
+          "url": "https://open.spotify.com/artist/1L9zhXcitRv35NwUZmwBZ4"
         },
         {
-          "name": "Circuit Rider Music",
-          "url": "https://open.spotify.com/artist/3Et8YPXNSHCS54UK1Z0v6D"
+          "name": "Naomi Mae",
+          "url": "https://open.spotify.com/artist/7vNoVbs242w1vl2kaeOfdK"
         }
       ],
-      "duration_ms": 293475,
-      "name": "Out Of My Head",
-      "url": "https://open.spotify.com/track/3eRawQl6CXLQY13nq98Pzb"
+      "duration_ms": 162142,
+      "name": "The One",
+      "url": "https://open.spotify.com/track/3ZJy2ZkZE0yAmTI6XlekFl"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1371,6 +1351,26 @@
       "duration_ms": 220130,
       "name": "Be Thou My Vision",
       "url": "https://open.spotify.com/track/5N0QwpHVdxSPFZUKwgJDDm"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "In The Meantime",
+        "url": "https://open.spotify.com/album/6LN3NNAUTMT2s0fIzcGuu0"
+      },
+      "artists": [
+        {
+          "name": "Olivia Stern",
+          "url": "https://open.spotify.com/artist/5GeifitYBWf3gKATcWeJlu"
+        },
+        {
+          "name": "Circuit Rider Music",
+          "url": "https://open.spotify.com/artist/3Et8YPXNSHCS54UK1Z0v6D"
+        }
+      ],
+      "duration_ms": 293475,
+      "name": "Out Of My Head",
+      "url": "https://open.spotify.com/track/3eRawQl6CXLQY13nq98Pzb"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1667,6 +1667,22 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
+        "name": "for the home",
+        "url": "https://open.spotify.com/album/4d3MKmCcXevRfQAi5oXP4p"
+      },
+      "artists": [
+        {
+          "name": "Bella Taylor Smith",
+          "url": "https://open.spotify.com/artist/5KZN09Gq54DniaMMM7rKCQ"
+        }
+      ],
+      "duration_ms": 198040,
+      "name": "hallelujah",
+      "url": "https://open.spotify.com/track/3vsYgby2Yc0JgFA2y8zx4N"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
         "name": "My Beloved",
         "url": "https://open.spotify.com/album/6KbHwLNJqlADrdgXbyUuC9"
       },
@@ -1687,22 +1703,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "for the home",
-        "url": "https://open.spotify.com/album/4d3MKmCcXevRfQAi5oXP4p"
-      },
-      "artists": [
-        {
-          "name": "Bella Taylor Smith",
-          "url": "https://open.spotify.com/artist/5KZN09Gq54DniaMMM7rKCQ"
-        }
-      ],
-      "duration_ms": 198040,
-      "name": "hallelujah",
-      "url": "https://open.spotify.com/track/3vsYgby2Yc0JgFA2y8zx4N"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Heavenly Places",
         "url": "https://open.spotify.com/album/7IMLyMMCKYXfQvlkJfvB5n"
       },
@@ -1715,22 +1715,6 @@
       "duration_ms": 194332,
       "name": "Heavenly Places",
       "url": "https://open.spotify.com/track/008RdIQfWtoSKt1xs4VwrC"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
-        "name": "Beautiful",
-        "url": "https://open.spotify.com/album/30fP7ylLbRJJVKIkVIBgqo"
-      },
-      "artists": [
-        {
-          "name": "NONAH",
-          "url": "https://open.spotify.com/artist/76SJxLztAMHPMieGTNZPeI"
-        }
-      ],
-      "duration_ms": 207999,
-      "name": "Beautiful",
-      "url": "https://open.spotify.com/track/7wQaAiowCmh3TaTMwv2i46"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1751,18 +1735,18 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Dust",
-        "url": "https://open.spotify.com/album/1k3GoQXFpiy78Zgo4ADtk0"
+        "name": "Beautiful",
+        "url": "https://open.spotify.com/album/30fP7ylLbRJJVKIkVIBgqo"
       },
       "artists": [
         {
-          "name": "Seth Carpenter",
-          "url": "https://open.spotify.com/artist/2jveyjr93fq4ZFgIjG4vFt"
+          "name": "NONAH",
+          "url": "https://open.spotify.com/artist/76SJxLztAMHPMieGTNZPeI"
         }
       ],
-      "duration_ms": 290526,
-      "name": "Dust",
-      "url": "https://open.spotify.com/track/37k1i0VC94PXvH8O3oOeEr"
+      "duration_ms": 207999,
+      "name": "Beautiful",
+      "url": "https://open.spotify.com/track/7wQaAiowCmh3TaTMwv2i46"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1783,6 +1767,22 @@
       "duration_ms": 196208,
       "name": "Can You Tell",
       "url": "https://open.spotify.com/track/3RUd4bwwIF0hZFFwC6O0su"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "Dust",
+        "url": "https://open.spotify.com/album/1k3GoQXFpiy78Zgo4ADtk0"
+      },
+      "artists": [
+        {
+          "name": "Seth Carpenter",
+          "url": "https://open.spotify.com/artist/2jveyjr93fq4ZFgIjG4vFt"
+        }
+      ],
+      "duration_ms": 290526,
+      "name": "Dust",
+      "url": "https://open.spotify.com/track/37k1i0VC94PXvH8O3oOeEr"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1951,22 +1951,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "El Roi",
-        "url": "https://open.spotify.com/album/6m0G3Yny9o3iNgv1xwdgtj"
-      },
-      "artists": [
-        {
-          "name": "Heather Suzanne",
-          "url": "https://open.spotify.com/artist/0KGGZqBsiH7iJ5DdGLV8KO"
-        }
-      ],
-      "duration_ms": 179573,
-      "name": "El Roi",
-      "url": "https://open.spotify.com/track/3dBKAPLPzLQqEbIpkD4ekL"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Come Thou Fount",
         "url": "https://open.spotify.com/album/4k0MBOOQG8C58m8YHi2cEU"
       },
@@ -1979,6 +1963,22 @@
       "duration_ms": 284545,
       "name": "Come Thou Fount",
       "url": "https://open.spotify.com/track/5Ye14RD5Bk93iQLf2nvSk4"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "El Roi",
+        "url": "https://open.spotify.com/album/6m0G3Yny9o3iNgv1xwdgtj"
+      },
+      "artists": [
+        {
+          "name": "Heather Suzanne",
+          "url": "https://open.spotify.com/artist/0KGGZqBsiH7iJ5DdGLV8KO"
+        }
+      ],
+      "duration_ms": 179573,
+      "name": "El Roi",
+      "url": "https://open.spotify.com/track/3dBKAPLPzLQqEbIpkD4ekL"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2195,18 +2195,18 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "How Deep The Father's Love",
-        "url": "https://open.spotify.com/album/5XdXwVSUQh0wYX02GLEPN6"
+        "name": "In Returning and Rest",
+        "url": "https://open.spotify.com/album/749ia6qL8OJmKlQ2YgP7pl"
       },
       "artists": [
         {
-          "name": "Emilie Weiss",
-          "url": "https://open.spotify.com/artist/58aCPqTdL2wim0FOUm2txg"
+          "name": "Doyina",
+          "url": "https://open.spotify.com/artist/73qNTHegO6mcJzMrkaZN91"
         }
       ],
-      "duration_ms": 277743,
-      "name": "How Deep The Fathers Love",
-      "url": "https://open.spotify.com/track/77EYXh0Xrc9KXYjW8i6vsq"
+      "duration_ms": 176386,
+      "name": "In Returning and Rest",
+      "url": "https://open.spotify.com/track/2Xn3rQuKYB24vE05FmVrBT"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2227,18 +2227,18 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "In Returning and Rest",
-        "url": "https://open.spotify.com/album/749ia6qL8OJmKlQ2YgP7pl"
+        "name": "How Deep The Father's Love",
+        "url": "https://open.spotify.com/album/5XdXwVSUQh0wYX02GLEPN6"
       },
       "artists": [
         {
-          "name": "Doyina",
-          "url": "https://open.spotify.com/artist/73qNTHegO6mcJzMrkaZN91"
+          "name": "Emilie Weiss",
+          "url": "https://open.spotify.com/artist/58aCPqTdL2wim0FOUm2txg"
         }
       ],
-      "duration_ms": 176386,
-      "name": "In Returning and Rest",
-      "url": "https://open.spotify.com/track/2Xn3rQuKYB24vE05FmVrBT"
+      "duration_ms": 277743,
+      "name": "How Deep The Fathers Love",
+      "url": "https://open.spotify.com/track/77EYXh0Xrc9KXYjW8i6vsq"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2279,22 +2279,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Come Thou Fount",
-        "url": "https://open.spotify.com/album/5J65uMoIxeivCC9bQG6oLu"
-      },
-      "artists": [
-        {
-          "name": "Love & The Outcome",
-          "url": "https://open.spotify.com/artist/1xU1V8I8pFrMOjtuSmjPBs"
-        }
-      ],
-      "duration_ms": 223600,
-      "name": "Come Thou Fount",
-      "url": "https://open.spotify.com/track/2USk0mSPJMZjdPQFCtU0o5"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Where the Warfare Ends",
         "url": "https://open.spotify.com/album/53Bpez88XLt8D0ifczO654"
       },
@@ -2307,6 +2291,22 @@
       "duration_ms": 291590,
       "name": "Where the Warfare Ends",
       "url": "https://open.spotify.com/track/76uuVO1zARyQedDmhJJfdw"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "Come Thou Fount",
+        "url": "https://open.spotify.com/album/5J65uMoIxeivCC9bQG6oLu"
+      },
+      "artists": [
+        {
+          "name": "Love & The Outcome",
+          "url": "https://open.spotify.com/artist/1xU1V8I8pFrMOjtuSmjPBs"
+        }
+      ],
+      "duration_ms": 223600,
+      "name": "Come Thou Fount",
+      "url": "https://open.spotify.com/track/2USk0mSPJMZjdPQFCtU0o5"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2527,22 +2527,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Peace",
-        "url": "https://open.spotify.com/album/3tE9TpTQossZEL136kY0lM"
-      },
-      "artists": [
-        {
-          "name": "Constanza Herrero",
-          "url": "https://open.spotify.com/artist/2PEux3R8bR42v3WJWOI4yL"
-        }
-      ],
-      "duration_ms": 92759,
-      "name": "Peace",
-      "url": "https://open.spotify.com/track/5OlA8wCfwEyKh3ZZdCUjxf"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Cutting Through",
         "url": "https://open.spotify.com/album/05k0qlSJHk8Puqyppo78ru"
       },
@@ -2555,6 +2539,42 @@
       "duration_ms": 266815,
       "name": "Cutting Through",
       "url": "https://open.spotify.com/track/3VLyEMI7b12KZFbaMa36YK"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "You Put My Mind at Ease",
+        "url": "https://open.spotify.com/album/0ZcUYUHN4M9zbvSgNIdh4i"
+      },
+      "artists": [
+        {
+          "name": "Brandon Pak",
+          "url": "https://open.spotify.com/artist/1Q8jZl7si5wjHdPxNIG6Zi"
+        },
+        {
+          "name": "Ashley Hess",
+          "url": "https://open.spotify.com/artist/4s2GYqPWIthqzV5805rY6N"
+        }
+      ],
+      "duration_ms": 216155,
+      "name": "You Put My Mind at Ease",
+      "url": "https://open.spotify.com/track/5EjFqeH8AtSN2HGMXNXcTR"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "Peace",
+        "url": "https://open.spotify.com/album/3tE9TpTQossZEL136kY0lM"
+      },
+      "artists": [
+        {
+          "name": "Constanza Herrero",
+          "url": "https://open.spotify.com/artist/2PEux3R8bR42v3WJWOI4yL"
+        }
+      ],
+      "duration_ms": 92759,
+      "name": "Peace",
+      "url": "https://open.spotify.com/track/5OlA8wCfwEyKh3ZZdCUjxf"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2599,26 +2619,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "You Put My Mind at Ease",
-        "url": "https://open.spotify.com/album/0ZcUYUHN4M9zbvSgNIdh4i"
-      },
-      "artists": [
-        {
-          "name": "Brandon Pak",
-          "url": "https://open.spotify.com/artist/1Q8jZl7si5wjHdPxNIG6Zi"
-        },
-        {
-          "name": "Ashley Hess",
-          "url": "https://open.spotify.com/artist/4s2GYqPWIthqzV5805rY6N"
-        }
-      ],
-      "duration_ms": 216155,
-      "name": "You Put My Mind at Ease",
-      "url": "https://open.spotify.com/track/5EjFqeH8AtSN2HGMXNXcTR"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "for ordinary life",
         "url": "https://open.spotify.com/album/3ANgbrOsS13CsrEyqVU4VZ"
       },
@@ -2635,22 +2635,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "God I'm Just Grateful",
-        "url": "https://open.spotify.com/album/3Ku3hlCOpPp4pUzvb7ZKx0"
-      },
-      "artists": [
-        {
-          "name": "Lullapop",
-          "url": "https://open.spotify.com/artist/1sJhbiQRSIKZeTYEZfzBSV"
-        }
-      ],
-      "duration_ms": 154213,
-      "name": "God I'm Just Grateful",
-      "url": "https://open.spotify.com/track/4UzaGrTkBWWbcyv41YMeCi"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Easily",
         "url": "https://open.spotify.com/album/58mtJv5vFcgS0NAoPAzAsj"
       },
@@ -2663,6 +2647,22 @@
       "duration_ms": 227499,
       "name": "Easily",
       "url": "https://open.spotify.com/track/3LVrJBgiKuB7g8g65rg7ny"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "God I'm Just Grateful",
+        "url": "https://open.spotify.com/album/3Ku3hlCOpPp4pUzvb7ZKx0"
+      },
+      "artists": [
+        {
+          "name": "Lullapop",
+          "url": "https://open.spotify.com/artist/1sJhbiQRSIKZeTYEZfzBSV"
+        }
+      ],
+      "duration_ms": 154213,
+      "name": "God I'm Just Grateful",
+      "url": "https://open.spotify.com/track/4UzaGrTkBWWbcyv41YMeCi"
     },
     {
       "added_at": "2026-12-07 12:00:19",

@@ -177,6 +177,36 @@
     },
     {
       "album": {
+        "name": "A Princesa",
+        "url": "https://open.spotify.com/album/29QJ1EsaqBhaSN61MIrG3h"
+      },
+      "artists": [
+        {
+          "name": "Dj Duuhk",
+          "url": "https://open.spotify.com/artist/1815pPDqAyhacZG7AslzmJ"
+        },
+        {
+          "name": "Boladin 211",
+          "url": "https://open.spotify.com/artist/2xOLGU5UNLV3KQSFteF8ZW"
+        },
+        {
+          "name": "MC Dricka",
+          "url": "https://open.spotify.com/artist/4d175LvxCzxt5vHbJyv49q"
+        },
+        {
+          "name": "DJ Kaio Mix",
+          "url": "https://open.spotify.com/artist/74gBEMW9nABFurusi73PkB"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173557,
+      "name": "A Princesa",
+      "url": "https://open.spotify.com/track/5PqqXYCNS6fQrgAXCVt57o"
+    },
+    {
+      "album": {
         "name": "Aqui Ningu\u00e9m T\u00e1 Puro",
         "url": "https://open.spotify.com/album/27tAWJ4Yh4CS6FxjIt3E1W"
       },
@@ -766,7 +796,7 @@
       ],
       "date_added": "2023-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 155145,
       "name": "De 38 Carregado",
       "url": "https://open.spotify.com/track/6BfoE1BkJKPEVYFGYm6g95"
@@ -1234,7 +1264,7 @@
       ],
       "date_added": "2026-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 190038,
       "name": "Fala Mal de Mim",
       "url": "https://open.spotify.com/track/5Gcx3VInqp6tm3dMeS2Unm"
@@ -1388,7 +1418,7 @@
       ],
       "date_added": "2025-01-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-17",
+      "date_removed": null,
       "duration_ms": 123316,
       "name": "Festa na Marina",
       "url": "https://open.spotify.com/track/1eXwKl0la1JN01oMjFEOmb"
@@ -1961,7 +1991,7 @@
     },
     {
       "album": {
-        "name": "Me Chamou Pra Da Uma Volta",
+        "name": "Me Chamou Pra Da Uma Volta - Parece Que Nem Fala",
         "url": "https://open.spotify.com/album/6hkwI1y78gSi9bP1Xq783B"
       },
       "artists": [
@@ -1982,7 +2012,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 81191,
-      "name": "Me Chamou Pra Da Uma Volta",
+      "name": "Me Chamou Pra Da Uma Volta - Parece Que Nem Fala",
       "url": "https://open.spotify.com/track/24GimLnqIHTuJe0mxVpG2c"
     },
     {

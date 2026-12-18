@@ -4,7 +4,7 @@
 
 > in your lush & lazy era 🪷 cozy beats, comfy self\-care vibes
 
-1,355 songs - 2 day 3 hr 51 min
+1,356 songs - 2 day 3 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -892,6 +892,7 @@
 | [Opalescent](https://open.spotify.com/track/6RbylT15dSJnlCnSHAd1e6) | [stream\_error](https://open.spotify.com/artist/3AHKvfq0OPpGwaZTh8ouuH), [Lenny Loops](https://open.spotify.com/artist/6MvnyPinXRQbUCMsPoymhR), [Sleepermane](https://open.spotify.com/artist/4gGsx7blPpBj7gKGmDBEfI) | [Opalescent](https://open.spotify.com/album/4yVUDBVZRu3qetxbnuSKpQ) | 2:24 | 2024-06-05 | 2024-10-12 |
 | [Open Sea](https://open.spotify.com/track/2U6agF4eXkclFkvVH6vipD) | [iasilma](https://open.spotify.com/artist/3pDdMkuOaBgEfSrzpFmWcu) | [Blocks EP](https://open.spotify.com/album/191XhtmTNCKVKH9qEgbhgx) | 2:33 | 2023-09-29 |  |
 | [Opportunities](https://open.spotify.com/track/19jQGguVuGIFbMwltSUXee) | [Neo Era](https://open.spotify.com/artist/1Lczbyf24WccxMnd8Hj3qv) | [Opportunities](https://open.spotify.com/album/2N1dSFAThl6KmhoeZb9FAm) | 1:49 | 2023-05-19 | 2025-01-11 |
+| [Ordinary Days](https://open.spotify.com/track/7zl5XvRAlqNUA86mhdWIHK) | [Cloudroom](https://open.spotify.com/artist/6x4p39bu2ObskR6pMFFh6Z) | [Ordinary Days](https://open.spotify.com/album/32b2pTFvnjpEoj7FmJ5pkm) | 2:10 | 2026-12-18 |  |
 | [Orient Silence](https://open.spotify.com/track/0V8gliTnW5GCFHF8wj2pnG) | [Mellow Melt](https://open.spotify.com/artist/6Ur5qbkaIdwqygJFTTjyHJ) | [Orient Silence](https://open.spotify.com/album/1iilQYtP4gjELnCX4lMSa4) | 2:29 | 2025-11-14 |  |
 | [Orpheus](https://open.spotify.com/track/1T4FNr8eF3p4iVaHrjBGho) | [Whilst](https://open.spotify.com/artist/1TuQVlt2pf14yyNcXunZYt), [Chill Moon Music](https://open.spotify.com/artist/1ppFAqWZIgv5c7huT7O3Aa) | [Orpheus](https://open.spotify.com/album/5xW5OxzMG4n9efdkKgoxrT) | 2:48 | 2022-04-08 | 2022-12-10 |
 | [Osaka Station](https://open.spotify.com/track/3TS4AvOHtcfmQTDGmfKrVW) | [Naguro](https://open.spotify.com/artist/2sb7MQ0rQV3QZvrj6Ur4wf) | [Osaka Station](https://open.spotify.com/album/2F2Sr7x7Obf1PRZZeZ2RqA) | 1:49 | 2023-02-07 | 2025-07-16 |
@@ -1297,7 +1298,7 @@
 | [Warm Breeze](https://open.spotify.com/track/1weQYfRCaDf2qdjw93N3RV) | [Worldtraveller](https://open.spotify.com/artist/5bD3IY6lj5iEqasOqqnllb), [Akīn](https://open.spotify.com/artist/1KIGjwZj1Iojrjpf9FPrfS), [Tibeauthetraveler](https://open.spotify.com/artist/1csp9v9FfSxU0LcBtfWFCb) | [Warm Breeze](https://open.spotify.com/album/2tCTpJojdYxzwjcN5IDnnO) | 1:55 | 2022-10-01 | 2023-10-06 |
 | [Warm Mug](https://open.spotify.com/track/0wU1dFdc0yZkJUMxwZoWuv) | [Lawrence Dor](https://open.spotify.com/artist/4jDRoLRaGCgYu9XplUNEMC) | [Warm Mug](https://open.spotify.com/album/4KFuIhOeomePZyJW2wmyBX) | 3:14 | 2025-07-15 |  |
 | [warm nights](https://open.spotify.com/track/5m8EKrdHcavp3BqVkXsEkb) | [leen one](https://open.spotify.com/artist/5lSzpJCuIliYUiRNRcV9PS) | [warm nights](https://open.spotify.com/album/1zAwXsbHYB5v7R1032Dl2V) | 2:13 | 2022-10-15 | 2023-10-06 |
-| [warmth](https://open.spotify.com/track/3T7iKM1esOI6jjjKAMcJIw) | [Peppermint Tea](https://open.spotify.com/artist/4CLhJRSn847LtAzwxBemmp) | [warmth](https://open.spotify.com/album/0Y83fTZ9oPB9lmO2gEHTCx) | 2:18 | 2026-12-11 |  |
+| [warmth](https://open.spotify.com/track/3T7iKM1esOI6jjjKAMcJIw) | [Peppermint Tea](https://open.spotify.com/artist/4CLhJRSn847LtAzwxBemmp) | [warmth](https://open.spotify.com/album/0Y83fTZ9oPB9lmO2gEHTCx) | 2:18 | 2026-12-11 | 2026-12-18 |
 | [Warpath](https://open.spotify.com/track/0rnvcnWt3NNFktYBUXM8CN) | [Kuttrey](https://open.spotify.com/artist/29odQFU45sbl448kuIgMa5) | [Warpath](https://open.spotify.com/album/5VY3RaD5Yq2w6sroUrmNgh) | 2:01 | 2023-09-29 | 2025-07-16 |
 | [Watashi](https://open.spotify.com/track/1SHbHqlxbOZGXgABxkzykz) | [Oui Lele](https://open.spotify.com/artist/3tbv8PcwIqfWdsgdGcWgdY), [Ondi Vil](https://open.spotify.com/artist/4ZguwlmrdElUZaO36dRTbn) | [Watashi](https://open.spotify.com/album/3WBtKvQ9PHTxaQueo8s53K) | 2:24 | 2022-04-08 | 2022-12-10 |
 | [water lilies](https://open.spotify.com/track/5TFof48dUyUk0BqpxWO6uw) | [soro](https://open.spotify.com/artist/27MmzjJ78u6DBhVIW3ZNpV) | [water lilies](https://open.spotify.com/album/41XOp27eS7fKll2GmovmwO) | 2:17 | 2025-11-20 |  |

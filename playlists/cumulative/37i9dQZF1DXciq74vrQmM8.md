@@ -2,9 +2,9 @@
 
 ### [misfits 2.0](https://open.spotify.com/playlist/37i9dQZF1DXciq74vrQmM8)
 
-> welcome to our universe ft\. yeule
+> welcome to our universe ft\. cassyette
 
-1,385 songs - 2 day 20 hr 41 min
+1,386 songs - 2 day 20 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -355,7 +355,7 @@
 | [Doomsday Blue](https://open.spotify.com/track/7qiEoVlFjb3KaytT2zgK1g) | [Bambie Thug](https://open.spotify.com/artist/6g3orasGcMPn0gwcE3JMAC) | [Cathexis](https://open.spotify.com/album/70IfQDr5WnlqwK2Cb0tvco) | 3:03 | 2024-01-12 | 2024-09-06 |
 | [Doritos & Fritos](https://open.spotify.com/track/2WzWwYoxWIqyjzIaazsqYV) | [100 gecs](https://open.spotify.com/artist/6PfSUFtkMVoDkx4MQkzOi3) | [Doritos & Fritos](https://open.spotify.com/album/1LWmE7Dy299uuwFo8wcOPC) | 3:16 | 2022-04-14 | 2022-04-20 |
 | [Drag Me To Hell](https://open.spotify.com/track/5LLomiXtpid7vpIfZ39o5F) | [lozeak](https://open.spotify.com/artist/0neQuv6AF4kuA82CZcPoAc) | [Gut Feeling](https://open.spotify.com/album/2sCytRQujXambd95PcJ2Cj) | 2:57 | 2023-03-30 | 2023-10-06 |
-| [Drag Path](https://open.spotify.com/track/0TlcczkVTGpinpkGJpT81L) | [Twenty One Pilots](https://open.spotify.com/artist/3YQKmKGau1PzlVlkL1iodx) | [Drag Path](https://open.spotify.com/album/27KwvdCscr3IQtSbnyAZpo) | 3:44 | 2026-02-20 |  |
+| [Drag Path](https://open.spotify.com/track/0TlcczkVTGpinpkGJpT81L) | [Twenty One Pilots](https://open.spotify.com/artist/3YQKmKGau1PzlVlkL1iodx) | [Drag Path](https://open.spotify.com/album/27KwvdCscr3IQtSbnyAZpo) | 3:44 | 2026-02-20 | 2026-12-18 |
 | [Dream Caused By The Flight Of A Bee](https://open.spotify.com/track/1cAKuJhjZCKI0j0sVTF5zQ) | [Berry Galazka](https://open.spotify.com/artist/7mFqFwW9MO8lR3c28qLUFI) | [Dream Caused By The Flight Of A Bee](https://open.spotify.com/album/5bN3xklJz98zVp1cxnYpSO) | 2:46 | 2022-05-12 | 2022-06-24 |
 | [Dreams](https://open.spotify.com/track/2c6DUvTVi7UkUXmnGmUxuf) | [joe unknown](https://open.spotify.com/artist/4worwwIR65GOR5LpY0YtcJ) | [Dreams](https://open.spotify.com/album/3k2NdOf9Kud0fTpCn1RBZe) | 3:50 | 2023-11-10 | 2023-12-09 |
 | [DRIFT ON](https://open.spotify.com/track/7e4PQr0twFDRfOpSedfA1L) | [GAIKA](https://open.spotify.com/artist/543QE1sqcqcNAL8JSK4Jzd) | [Drift](https://open.spotify.com/album/6bbYGbBQJm5XKn85vvt34t) | 3:27 | 2023-09-07 | 2023-10-13 |
@@ -1224,6 +1224,7 @@
 | [there she goes](https://open.spotify.com/track/3DVVQMU478kCIB9FC3mct5) | [Ezekiel](https://open.spotify.com/artist/4qUoZ6ErhTYFhAI0W1iI9q) | [there she goes](https://open.spotify.com/album/0oApyH6CKZ2O6tCVLzGcdL) | 2:42 | 2023-07-06 | 2023-12-16 |
 | [These Days R Mine](https://open.spotify.com/track/42WeNaMfqmoMW5BZR43v1z) | [Johnny Goth](https://open.spotify.com/artist/1ejkQAcOu9cl7kEbZ3Nb8b) | [These Days R Mine](https://open.spotify.com/album/2vkVLUruMBiiwHNv9bATTB) | 3:28 | 2022-10-13 | 2023-01-27 |
 | [THEY ALL DIE IN THE END](https://open.spotify.com/track/3EMjyCdzpAVapByDEhict6) | [safesp8ce](https://open.spotify.com/artist/4ag9JIDeFbLg9vwAz6QqxO) | [THEY ALL DIE IN THE END](https://open.spotify.com/album/7BF7vzi4vGitNCfTm9VYro) | 2:45 | 2023-11-10 | 2024-05-29 |
+| [They Only Like You \(When You're Skinny\)](https://open.spotify.com/track/1rvqJZtoO97ohjb9565kOX) | [Kim Dracula](https://open.spotify.com/artist/526TMJFuJibm9j2p9td9Yp) | [They Only Like You \(When You're Skinny\)](https://open.spotify.com/album/3PvA1xkIkApOsYSut1Ibyg) | 3:48 | 2026-12-17 |  |
 | [they’re all around us](https://open.spotify.com/track/27g7prKPpfUtaPOBjO1hQ1) | [Poppy](https://open.spotify.com/artist/5mlbvTfWUOfDrUIK6dkNzv) | [they’re all around us](https://open.spotify.com/album/6gMiln92by2lYuGM8lggNj) | 3:24 | 2024-09-20 | 2025-05-02 |
 | [THINGS YOU DO](https://open.spotify.com/track/4UaPP5MWujLmfqRJmjcroK) | [Jordan Adetunji](https://open.spotify.com/artist/0jPHHnU8GUWEF7rwPE9osY) | [THINGS YOU DO](https://open.spotify.com/album/1ICuuWv0oVR9aTzHoL0Qg5) | 2:33 | 2023-07-27 | 2023-09-22 |
 | [Third Class Citizen \- Bobby Wolfgang Remix](https://open.spotify.com/track/36DExajZ1VSGso5eMGO5Cg) | [Calva Louise](https://open.spotify.com/artist/02nZLQtQ4vL5iHyp6atBrh), [Bobby Wolfgang](https://open.spotify.com/artist/7HJGdWKxnA9ef6HtaQfXJP) | [Third Class Citizen \(Bobby Wolfgang Remix\)](https://open.spotify.com/album/2CtqGhCfMwftWVzdWMWvxj) | 3:26 | 2023-06-29 | 2023-07-28 |

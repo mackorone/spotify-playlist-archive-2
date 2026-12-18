@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8S0uQvJ4gaa.md) - [plain]
 
 > Join Spotify and St\. Jude in the fight against childhood cancer at MusicGives.org ❤️ Cover: Avery Anna
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,348,403 likes - 100 songs - 5 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,348,341 likes - 100 songs - 5 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8S0uQvJ4gaa.md) - [plain]
 | 99 | [Best Shot](https://open.spotify.com/track/4VZy3QrPZmrxcaZLDxv1ks) | [Warren Zeiders](https://open.spotify.com/artist/7kplJl06UmldxLKseURAYi), [Big Mo](https://open.spotify.com/artist/6p0IWgx77UVIe3OBcaSgdA) | [No Brakes \(Deluxe\)](https://open.spotify.com/album/0vWaE1Trw73LYPBm6yef8V) | 3:19 |
 | 100 | [Cry Baby](https://open.spotify.com/track/33lxj47LkkTn3hVHN0wgwZ) | [John Morgan](https://open.spotify.com/artist/7FetIwKD9uIJFiUwdHfq6g) | [Cry Baby](https://open.spotify.com/album/1faiHpRU4FKgWT3nFSc25D) | 3:23 |
 
-Snapshot ID: `AAAAACaiM/4nEdztSP5zqF20Py+aUS2d`
+Snapshot ID: `AAAAAI7jtI/wlUdkLVQMpQvzAyYiGM5i`

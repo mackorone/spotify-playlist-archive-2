@@ -63,4 +63,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdiUbJTV2anj.md) - [plain]
 | 53 | [Row Zero](https://open.spotify.com/track/4TgJdKhrwTpRPNpUHMIfMm) | [Rabbit Cult](https://open.spotify.com/artist/3nv8z7TDLduEcN9mhGURA1) | [Row Zero](https://open.spotify.com/album/44MfCXXTJEEh6Bh7ZGbGN1) | 3:44 |
 | 54 | [To the Spoils of Faith](https://open.spotify.com/track/6iblhpFZohZYLTOmzAG5Xy) | [Tribal Gaze](https://open.spotify.com/artist/0pm9kmowFxxE4hWYM04MxH) | [To the Spoils of Faith](https://open.spotify.com/album/4FsISzhUmQLLdakTy5So6J) | 3:02 |
 
-Snapshot ID: `AAAAAHToz58PTKIdN4UuQQSOCfAw3T5p`
+Snapshot ID: `AAAAAM8/jtg6Gf6xhSdw2BJ+EdnHXCY0`

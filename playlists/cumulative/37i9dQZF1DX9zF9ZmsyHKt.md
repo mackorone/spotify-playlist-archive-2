@@ -2,9 +2,9 @@
 
 ### [Melodys Marcantes](https://open.spotify.com/playlist/37i9dQZF1DX9zF9ZmsyHKt)
 
-> O melhor do Tecnobrega, Melody e Brega do norte! Foto: Viviane Batidão
+> O melhor do Tecnobrega, Melody e Brega do norte! Foto: Zaynara
 
-328 songs - 18 hr 56 min
+329 songs - 18 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -154,13 +154,14 @@
 | [Imensidão](https://open.spotify.com/track/09XINzfJveJRHvcbVGL01r) | [Alt Niss](https://open.spotify.com/artist/4UKDR0VnScWEJFCmtdEjC6), [Budah](https://open.spotify.com/artist/08zSkHjCY3ypH4gdBVHWgO), [Jovelli](https://open.spotify.com/artist/5XPjn5yMhe2SrLgxypq2Rd) | [Imensidão](https://open.spotify.com/album/4JzUllIYevrQdmzXl1UgPr) | 4:12 | 2021-10-15 | 2022-06-26 |
 | [Incompatilidade De Gênios](https://open.spotify.com/track/4m8AtjRFy5M50TGJ8SdTYn) | [Clementina De Jesus](https://open.spotify.com/artist/0tWtrXx0eO52k40JMojM0j) | [Clementina De Jesus: Convidado Especial Carlos Cachaca](https://open.spotify.com/album/1FiPPV8rmQWXij2zORY6Q2) | 2:37 | 2021-10-15 | 2024-10-23 |
 | [Infiel \- Ao Vivo](https://open.spotify.com/track/38MpAndIjGAyVdcC6npX95) | [Marília Mendonça](https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8) | [Marília Mendonça \- Ao Vivo](https://open.spotify.com/album/0qy6yZjgoZ2cGGk9joy8E4) | 3:21 | 2021-10-15 | 2024-10-23 |
+| [INVISÍVEL SÓ PRA TI](https://open.spotify.com/track/3xe877Suvng4fM9T25Z1br) | [Zaynara](https://open.spotify.com/artist/3g5sxvKldw7Kss4e5FPSXb) | [INVISÍVEL SÓ PRA TI](https://open.spotify.com/album/0VDZGkvXGUBqA8CaftXBgk) | 2:54 | 2026-12-18 |  |
 | [Itamaraty](https://open.spotify.com/track/0jondRRyM7rj9nxjkMxORN) | [Aretuza Lovi](https://open.spotify.com/artist/3cKD8x85OnB9pu8T8k5GYe), [Fruto Sensual](https://open.spotify.com/artist/6syywN4FcSZEBwaEV7EsNq), [Valéria Paiva](https://open.spotify.com/artist/2j2TgiOSC2bsZlRiN5MFaS) | [Itamaraty](https://open.spotify.com/album/4tb6TVJ41Q80C7Zjat7uFP) | 2:43 | 2024-12-09 |  |
 | [JBL](https://open.spotify.com/track/6THoM5F4gvHguHHyLfxGjU) | [Solange Almeida](https://open.spotify.com/artist/3Hew3AuvrbKxCbehT4Rorq), [Márcia Fellipe](https://open.spotify.com/artist/3OxZ4asD88P1lJJmLcXz4K) | [Sol e Mar, Vol\. 2](https://open.spotify.com/album/6IufTTOJqfnjPv9JURerlY) | 3:13 | 2021-10-15 | 2024-10-23 |
 | [Juntando Os Cacos](https://open.spotify.com/track/2j9Ii2xPwOvyKko1RX31Fn) | [Andressa Hayalla](https://open.spotify.com/artist/0RqGSqWkrRo4l1mrqi78ml) | [Eu Também Sei Fazer](https://open.spotify.com/album/63DpknxYsCnfJY6iMFLbhe) | 3:38 | 2021-10-15 | 2022-07-28 |
 | [Jurema](https://open.spotify.com/track/5AH4URhuNZDXLYDW0ijh6L) | [Renata Rosa](https://open.spotify.com/artist/30qZQIUjlWSlqBK3F0xP2v) | [Encantações](https://open.spotify.com/album/5FYBBY4heFkCPii0s3oIXI) | 3:51 | 2021-10-15 | 2022-07-27 |
 | [Jurerê \(Volta pro Teu Dengo\)](https://open.spotify.com/track/3g3Ae1LiAPOjGDhh8oAd0o) | [Manu](https://open.spotify.com/artist/0CdnnCbbKD4oIzBmxi2o7r) | [Cachaça e Paredão, Vol\. 1](https://open.spotify.com/album/6mB4QDkNr8JBKVMnFdElsT) | 2:31 | 2026-10-23 |  |
 | [Já Foi](https://open.spotify.com/track/4Ue3lmWQbJRl32Dj2H9ZwW) | [Janine Mathias](https://open.spotify.com/artist/0IVFb2BEbIsxxhtKw3Yyus) | [Dendê](https://open.spotify.com/album/2uj1zY8Y4pNcmeZZCGLIvr) | 3:03 | 2021-10-15 | 2022-07-29 |
-| [Já Me Vu](https://open.spotify.com/track/4AKclaAjh7jRK4zweDLwRm) | [AQNO](https://open.spotify.com/artist/5vHBIzRYLWzS2LnOjhV5yk) | [Latino Brega Love](https://open.spotify.com/album/07qxdlIfEezcNmVmHQMVPX) | 4:50 | 2025-04-18 |  |
+| [Já Me Vu](https://open.spotify.com/track/4AKclaAjh7jRK4zweDLwRm) | [AQNO](https://open.spotify.com/artist/5vHBIzRYLWzS2LnOjhV5yk) | [Latino Brega Love](https://open.spotify.com/album/07qxdlIfEezcNmVmHQMVPX) | 4:50 | 2025-04-18 | 2026-12-18 |
 | [Linda e Preta](https://open.spotify.com/track/1FHJ6I6TMbc2d2Nxn0LYUS) | [Nara Couto](https://open.spotify.com/artist/0E8Tq0Ix04PzANZuqMcho5) | [Linda e Preta](https://open.spotify.com/album/2TgSMrMYT0hVoHngxPTJs0) | 2:58 | 2021-10-15 | 2022-07-29 |
 | [Lisboa](https://open.spotify.com/track/49eJct0XAKWtl0Cicj64Xg) | [Agnes Nunes](https://open.spotify.com/artist/0OVOH98bZTn0lsdL7MclGw), [Neo Beats](https://open.spotify.com/artist/6PERJZF7wohA034PAxDK0b) | [Lisboa](https://open.spotify.com/album/5ZXXSnMtfw98MZDlpZfzzz) | 3:01 | 2021-10-15 | 2024-10-23 |
 | [Louca](https://open.spotify.com/track/40taoSSjzKnymwcc5NJVOj) | [Alice Caymmi](https://open.spotify.com/artist/3ExGkIKgqWpIr2hr0nepRp) | [Louca](https://open.spotify.com/album/5nistd67S4SRwZ84CD8BwH) | 2:39 | 2021-10-15 | 2024-10-23 |

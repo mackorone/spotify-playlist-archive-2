@@ -118,7 +118,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 211025,
       "name": "Adiorthotos",
       "url": "https://open.spotify.com/track/7KOsX2H19jckLiiJSsQxoh"
@@ -2860,7 +2860,7 @@
       ],
       "date_added": "2025-02-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 180571,
       "name": "Kataramena Feggaria - Live",
       "url": "https://open.spotify.com/track/4SpgcAcF735Sr3AjQIVQjc"
@@ -2914,7 +2914,7 @@
       ],
       "date_added": "2025-03-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 164181,
       "name": "Kati Xereis",
       "url": "https://open.spotify.com/track/6sdfSqn9Jz0hr2CYtOicQX"
@@ -3283,6 +3283,24 @@
     },
     {
       "album": {
+        "name": "M' Exei Peiraksei",
+        "url": "https://open.spotify.com/album/2VvyLjkmaBrvH7IHOJIReG"
+      },
+      "artists": [
+        {
+          "name": "Nikiforos Vithoulkas",
+          "url": "https://open.spotify.com/artist/3uNZcGFziYYu8twdT7pCs9"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201978,
+      "name": "M' Exei Peiraksei",
+      "url": "https://open.spotify.com/track/2Pvo6RjXL8qR7tAcxKpQk2"
+    },
+    {
+      "album": {
         "name": "Magnitis",
         "url": "https://open.spotify.com/album/0dzQdpImmpz4KXZ1iLBdrS"
       },
@@ -3552,7 +3570,7 @@
       ],
       "date_added": "2026-04-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 179573,
       "name": "Me Xodepses",
       "url": "https://open.spotify.com/track/2XDgYSMOmSSjNGpDoJCPDJ"
@@ -3690,7 +3708,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 165777,
       "name": "Milaei Olo to Xorio",
       "url": "https://open.spotify.com/track/0D2TRoxEGk3b3X2467oBql"
@@ -3806,6 +3824,24 @@
       "duration_ms": 219681,
       "name": "Mono Logia",
       "url": "https://open.spotify.com/track/5nLZH9sUmzExy4kOewevc9"
+    },
+    {
+      "album": {
+        "name": "Mono Mia Hari",
+        "url": "https://open.spotify.com/album/01E1DzaLvcDjrdvBQWB7aj"
+      },
+      "artists": [
+        {
+          "name": "Christos Mastoras",
+          "url": "https://open.spotify.com/artist/1XlTr7C0vwBmlpnsN8OMhu"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218575,
+      "name": "Mono Mia Hari",
+      "url": "https://open.spotify.com/track/0OfELTs49Jo26ZP3WbAqaa"
     },
     {
       "album": {
@@ -3928,7 +3964,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 213889,
       "name": "Na M' Agapas",
       "url": "https://open.spotify.com/track/31EmvBAijjgE5Z6JaXVdje"
@@ -4788,7 +4824,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 217153,
       "name": "Pino Monaxia",
       "url": "https://open.spotify.com/track/2hEQBkiEZ4XOZfaa23ec7W"
@@ -4970,7 +5006,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-16",
+      "date_removed": null,
       "duration_ms": 211578,
       "name": "Prostimo",
       "url": "https://open.spotify.com/track/3B6AnuDFKz4s8hEKjVIqH1"
@@ -5224,6 +5260,28 @@
       "duration_ms": 234344,
       "name": "Savvato",
       "url": "https://open.spotify.com/track/6ULW8Q20DVR3MvwSK6yzMq"
+    },
+    {
+      "album": {
+        "name": "Savvato Vgeno (Live By Tokyo Theater)",
+        "url": "https://open.spotify.com/album/4PT8yLSnOa4769kKVQj5BR"
+      },
+      "artists": [
+        {
+          "name": "Ioulia Kallimani",
+          "url": "https://open.spotify.com/artist/6HsM9NbNIunWMEFLOk4d9p"
+        },
+        {
+          "name": "Michael Touratzidis",
+          "url": "https://open.spotify.com/artist/5dwadtCk3MY582FXpBAHwz"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142112,
+      "name": "Savvato Vgeno - Live By Tokyo Theater",
+      "url": "https://open.spotify.com/track/15z2DumS5nGU35CMAbGuZG"
     },
     {
       "album": {
@@ -7178,7 +7236,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 204615,
       "name": "Ypoferoume",
       "url": "https://open.spotify.com/track/58z9cn38Ek23GVmj1OThJL"

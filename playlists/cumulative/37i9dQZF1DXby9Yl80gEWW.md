@@ -4,7 +4,7 @@
 
 > No words, just chops\. Cover: Bryan Sutton
 
-344 songs - 21 hr 1 min
+345 songs - 21 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@
 | [A Reef Where Two Seas Met](https://open.spotify.com/track/6UQH7491LWV1y6G5lu05ai) | [The Riverside](https://open.spotify.com/artist/3mftSIJRvH13hEBXdiV06X) | [A Reef Where Two Seas Met](https://open.spotify.com/album/2du5EhBR8GshjVrI7ZOkzY) | 2:19 | 2026-07-17 |  |
 | [Aesop Mountain](https://open.spotify.com/track/46rDdtMN5rzMDp6UiIpg4Q) | [Andy Thorn](https://open.spotify.com/artist/5iWv1fphzUp9NGSNBDK713) | [Aesop Mountain](https://open.spotify.com/album/7DJIYczo0iFkxAuMmsBVDd) | 3:28 | 2022-07-29 | 2022-11-19 |
 | [Aesop Mountain](https://open.spotify.com/track/710oc7jGMREe9vWsYraOck) | [Andy Thorn](https://open.spotify.com/artist/5iWv1fphzUp9NGSNBDK713) | [Songs of the Sunrise Fox](https://open.spotify.com/album/2qSn76iUNZIrQQYpeeW54n) | 3:28 | 2022-09-30 | 2024-06-01 |
-| [Airish](https://open.spotify.com/track/5EKdXtNDjqg03nXf8H5IUr) | [Alison Brown](https://open.spotify.com/artist/01ts5a7R3WkeE2oKIouXEK) | [The Song of the Banjo](https://open.spotify.com/album/0DZIOJ6PXVnNQANiA7VJaJ) | 4:17 | 2021-12-03 |  |
+| [Airish](https://open.spotify.com/track/5EKdXtNDjqg03nXf8H5IUr) | [Alison Brown](https://open.spotify.com/artist/01ts5a7R3WkeE2oKIouXEK) | [The Song of the Banjo](https://open.spotify.com/album/0DZIOJ6PXVnNQANiA7VJaJ) | 4:17 | 2021-12-03 | 2026-12-18 |
 | [Along Came Sonny](https://open.spotify.com/track/2eIOinqL0Rup57qmoRiwKs) | [Bill Evans](https://open.spotify.com/artist/0kM18IEgG0cwxgfJRj7xFF) | [Things Are Simple](https://open.spotify.com/album/2ob3K0w9zdg2YPET5xn49c) | 4:48 | 2023-01-27 | 2026-06-07 |
 | [And Then, And Then, And Then](https://open.spotify.com/track/4EmclhN9TTg1r2dRNCpGtk) | [Ethan Sherman](https://open.spotify.com/artist/4A9CvXWfWvRnIoLhOMRxse), [Thomas Cassell](https://open.spotify.com/artist/7g2xzGFWspvuNWyd7Raepa), [Matthew Davis](https://open.spotify.com/artist/1GM51GqX3LgTP0uHq6Od26), [Avery Merritt](https://open.spotify.com/artist/4VQPvJjZ1eeFtIXSDNb4Ku), [Tim McNalley](https://open.spotify.com/artist/4Ia7vccNwNdMBDyBNAajLD) | [Indoor Vistas](https://open.spotify.com/album/5fOYNNqYU23pUMlPMfuJU6) | 3:57 | 2023-11-24 | 2026-06-26 |
 | [Annabelle June](https://open.spotify.com/track/1VkiuB68cIE1rseBH55Fq9) | [Abigail Washburn](https://open.spotify.com/artist/40CfCtMnEXvvCKk8J1DniP), [Béla Fleck](https://open.spotify.com/artist/2ka8z2lwkcp13fG8Wyv3xU) | [Appalachian Picking Society](https://open.spotify.com/album/0zFO5P5ULTkqknwYWSTkZg) | 3:33 | 2021-12-03 |  |
@@ -209,6 +209,7 @@
 | [Mr\. Mannys](https://open.spotify.com/track/2DBxSvS6cTI5d54tEi2qQn) | [Chris Pandolfi](https://open.spotify.com/artist/4E2ihSyxntkEapwROYzDfI) | [Looking Glass](https://open.spotify.com/album/0nd3gtvbvmPtuvxrdZRTvV) | 3:46 | 2021-12-03 | 2022-05-28 |
 | [Muscle Car](https://open.spotify.com/track/6mfeARNWhTrYAt0nDc3l9f) | [Andy Hall](https://open.spotify.com/artist/0x6z63BgzxTjdYdTxytI0y), [Billy Strings](https://open.spotify.com/artist/1ZN1c1qWEGZNX1pGeKCPpf) | [Muscle Car](https://open.spotify.com/album/4BfxrawQAJaRWmhQkYBOSY) | 5:28 | 2023-05-26 |  |
 | [Nancy Blevins](https://open.spotify.com/track/7DyDMa2OCEWpCNWf6Qt9E5) | [Allison de Groot & Tatiana Hargreaves](https://open.spotify.com/artist/1VEQZsxHsrlZDP7DFsevbe) | [Hurricane Clarice](https://open.spotify.com/album/5XreExffe2MWIUZKfnOm76) | 3:09 | 2022-03-25 | 2025-01-11 |
+| [Nantuckets Pass](https://open.spotify.com/track/2EO0693xgAjd66I1Il1Khb) | [Tray Wellington](https://open.spotify.com/artist/5aqFCmHlaXKczjY9MT2QUh), [Brittany Haas](https://open.spotify.com/artist/35HI5ILDlg2vduaII47ItP) | [Nantuckets Pass](https://open.spotify.com/album/5ZgwnPNxQgkA9uMacECEus) | 2:43 | 2026-12-11 |  |
 | [Neighbor Mike](https://open.spotify.com/track/4KtXTRp1LjJxyno1sAK49G) | [George Jackson](https://open.spotify.com/artist/22k9oyPcLzjnKokhSHoFV7), [Brad Kolodner](https://open.spotify.com/artist/1rsfRrzcfeju6lX030WEOB) | [Hair & Hide](https://open.spotify.com/album/1hWSmIeJs2sgkpoJd7VcYo) | 3:34 | 2021-12-03 | 2022-07-22 |
 | [New Horse and Buggy](https://open.spotify.com/track/3RvZrR6xrKxejArqUPke4o) | [Section House](https://open.spotify.com/artist/0xa4Lsbu38MiMoIQYk9Quv) | [New Horse and Buggy](https://open.spotify.com/album/3RUN8CLFsX4DqiLDj2KQwe) | 4:06 | 2026-08-28 |  |
 | [New South Africa](https://open.spotify.com/track/4iLDm89exSxhdjEtzQ4Ctq) | [Béla Fleck](https://open.spotify.com/artist/2ka8z2lwkcp13fG8Wyv3xU), [Abigail Washburn](https://open.spotify.com/artist/40CfCtMnEXvvCKk8J1DniP) | [Béla Fleck & Abigail Washburn](https://open.spotify.com/album/18Kf1ocHyxnqJ2VCuS6Utm) | 4:33 | 2021-12-03 | 2024-11-23 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 
 > Your personalized GTA Vice City radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 11,248 likes - 102 songs - 7 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 11,467 likes - 102 songs - 7 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,8 +15,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 5 | [Your Love](https://open.spotify.com/track/5dRQUolXAVX3BbCiIxmSsf) | [The Outfield](https://open.spotify.com/artist/1zxDewzd2j1ZdSBGaYcr0y) | [Super Hits](https://open.spotify.com/album/5FfkiNcXAvagExRCLd8nn4) | 3:41 |
 | 6 | [Wanna Be Startin' Somethin'](https://open.spotify.com/track/1hu2s7qkm5bo03eODpRQO3) | [Michael Jackson](https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm) | [Thriller](https://open.spotify.com/album/2ANVost0y2y52ema1E9xAZ) | 6:03 |
 | 7 | [I Ran \(So Far Away\)](https://open.spotify.com/track/6vKVuBeExHlEh9cZ8Ppk8t) | [A Flock Of Seagulls](https://open.spotify.com/artist/0uAjBatvB4ubpd4kCfjmNt) | [A Flock of Seagulls](https://open.spotify.com/album/2k90goIwuujO5w5vcc2Y47) | 5:04 |
-| 8 | [Never Too Much](https://open.spotify.com/track/3nFJbZCHP4d9vduKjJLdBL) | [Luther Vandross](https://open.spotify.com/artist/19y5MFBH7gohEdGwKM7QsP) | [Never Too Much](https://open.spotify.com/album/1B4oPgG5ljWTRxsKcTHAYn) | 3:50 |
-| 9 | [Out of Touch](https://open.spotify.com/track/7o67roCVsFiCt7Cf0ZLOJq) | [Daryl Hall & John Oates](https://open.spotify.com/artist/77tT1kLj6mCWtFNqiOmP9H) | [The Very Best of Daryl Hall / John Oates](https://open.spotify.com/album/4tUyNf5dGXwY4TaMaxwhqF) | 4:09 |
+| 8 | [Out of Touch](https://open.spotify.com/track/7o67roCVsFiCt7Cf0ZLOJq) | [Daryl Hall & John Oates](https://open.spotify.com/artist/77tT1kLj6mCWtFNqiOmP9H) | [The Very Best of Daryl Hall / John Oates](https://open.spotify.com/album/4tUyNf5dGXwY4TaMaxwhqF) | 4:09 |
+| 9 | [Never Too Much](https://open.spotify.com/track/3nFJbZCHP4d9vduKjJLdBL) | [Luther Vandross](https://open.spotify.com/artist/19y5MFBH7gohEdGwKM7QsP) | [Never Too Much](https://open.spotify.com/album/1B4oPgG5ljWTRxsKcTHAYn) | 3:50 |
 | 10 | [Waiting for a Girl like You](https://open.spotify.com/track/2OgVsp77En2nju8pnCieVU) | [Foreigner](https://open.spotify.com/artist/6IRouO5mvvfcyxtPDKMYFN) | [4 \(Expanded\)](https://open.spotify.com/album/2Pw51hAGvWpTA3AYl2WVuu) | 4:52 |
 | 11 | [Missing You](https://open.spotify.com/track/1Qrdlkgg9I4J7r3P4kZNwr) | [John Waite](https://open.spotify.com/artist/2TPyCsRoh2tjeZLTQ2ojlj) | [No Brakes](https://open.spotify.com/album/65Uo74eW8L3zXUxSOlSm6H) | 4:29 |
 | 12 | [Broken Wings](https://open.spotify.com/track/78FHUZRbFDCG6VkRAQdFLm) | [Mr\. Mister](https://open.spotify.com/artist/7Bah8E0kCETqEpAHI6CPzQ) | [Welcome To The Real World](https://open.spotify.com/album/682sQ449vmcJXS2AGIMrsl) | 5:43 |
@@ -49,8 +49,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 39 | [Love My Way](https://open.spotify.com/track/5rSekme9Kdoj2XZebQVl4C) | [The Psychedelic Furs](https://open.spotify.com/artist/0O0lrN34wrcuBenkqlEDZe) | [The Psychedelic Furs Superhits](https://open.spotify.com/album/4sdhLZRcO9DQmrs889H0tl) | 3:34 |
 | 40 | [Kiss the Dirt \(Falling Down the Mountain\)](https://open.spotify.com/track/6FRugAcwKEgQ3r2MkWC5Mm) | [INXS](https://open.spotify.com/artist/1eClJfHLoDI4rZe5HxzBFv) | [Listen Like Thieves](https://open.spotify.com/album/1U6tgUieq2uuKip6DVxM31) | 3:56 |
 | 41 | [Wow \- 2018 Remaster](https://open.spotify.com/track/4XkeyeYnDu2ouLF4DjtCxI) | [Kate Bush](https://open.spotify.com/artist/1aSxMhuvixZ8h9dK9jIDwL) | [Lionheart \(2018 Remaster\)](https://open.spotify.com/album/2CRirDu87zmvr01X8MkcQ8) | 4:01 |
-| 42 | [God Blessed Video](https://open.spotify.com/track/2nsrALjWaiP5WqyzIkJlHe) | [Alcatrazz](https://open.spotify.com/artist/1LLiPRA3oThhxVf7W7gXQZ) | [Disturbing The Peace](https://open.spotify.com/album/2Pp2OcSsTyvX7rupBovZap) | 3:30 |
-| 43 | [Life's What You Make It](https://open.spotify.com/track/4TdVAFwHmNmpkTo7VVzBfG) | [Talk Talk](https://open.spotify.com/artist/7Fo8TAyGJr4VmhE68QamMf) | [The Very Best Of](https://open.spotify.com/album/2sVePugUVnYAPEyIlGP6Hx) | 4:29 |
+| 42 | [Life's What You Make It](https://open.spotify.com/track/4TdVAFwHmNmpkTo7VVzBfG) | [Talk Talk](https://open.spotify.com/artist/7Fo8TAyGJr4VmhE68QamMf) | [The Very Best Of](https://open.spotify.com/album/2sVePugUVnYAPEyIlGP6Hx) | 4:29 |
+| 43 | [God Blessed Video](https://open.spotify.com/track/2nsrALjWaiP5WqyzIkJlHe) | [Alcatrazz](https://open.spotify.com/artist/1LLiPRA3oThhxVf7W7gXQZ) | [Disturbing The Peace](https://open.spotify.com/album/2Pp2OcSsTyvX7rupBovZap) | 3:30 |
 | 44 | [Fist Fury](https://open.spotify.com/track/6YgMie4ICcxCOjpcJE9xiM) | [Love Fist](https://open.spotify.com/artist/749kiwEvfncbSQ5Gy93vTK) | [Love Fist](https://open.spotify.com/album/1CSO0koBbvSs2zUGdBbM51) | 3:12 |
 | 45 | [\(Keep Feeling\) Fascination \- Remastered](https://open.spotify.com/track/5gHZapv1Sb4AV3JHYyM3a0) | [The Human League](https://open.spotify.com/artist/1aX2dmV8XoHYCOQRxjPESG) | [Countdown To The New Year](https://open.spotify.com/album/5FXKTAsu4P2YjPKyuHr9Sl) | 3:42 |
 | 46 | [La Vida Es Una Lenteja](https://open.spotify.com/track/0tHEB2Z31WtsSBSCxIUD5g) | [Unaesta](https://open.spotify.com/artist/6rgaSnuCwsp9sIAnmb6JMH) | [Grand Theft Auto: Vice City \- Music from Radio Espantoso \(Original Video Game Soundtrack\)](https://open.spotify.com/album/4t2lsdCpSPZ8rZtRUI2zrH) | 4:25 |
@@ -71,17 +71,17 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 61 | [The Smurf](https://open.spotify.com/track/6SfkKjkuHqxdDcOhDfIr2T) | [Tyrone Brunson](https://open.spotify.com/artist/2iOW6LuBHr1Qzb9gtu6ZMn) | [Sticky Situation \(Expanded\)](https://open.spotify.com/album/3xkIqTjIIytRAA3IZYM4ts) | 6:14 |
 | 62 | [Jamay](https://open.spotify.com/track/7gqK69zw4A9js4dFV29zsL) | [Xavier Cugat & His Orchestra](https://open.spotify.com/artist/21ITs4QPuaOJIBhzvyLbnA) | [The Original Latin Dance King](https://open.spotify.com/album/2zOYdN342vuW94LBZ4EvzE) | 2:39 |
 | 63 | [The Bull Is Wrong](https://open.spotify.com/track/6qdFjueko3oLIld1AlmP8O) | [Alpha Banditos](https://open.spotify.com/artist/4bWqRCss4czS9HEcUBc5Nm) | [Grand Theft Auto: Vice City \- Music from Radio Espantoso \(Original Video Game Soundtrack\)](https://open.spotify.com/album/4t2lsdCpSPZ8rZtRUI2zrH) | 3:42 |
-| 64 | [Mambo Mucho Mambo](https://open.spotify.com/track/7gbkIYdeIDh4hu4gdJzbbT) | [Machito & His Afro Cubans](https://open.spotify.com/artist/48uvJVs3amPDYGr4EZoRg9) | [The Very Best Of](https://open.spotify.com/album/48YilQcCYkxqCT7r6qTNVK) | 3:03 |
-| 65 | [Cumin' Atcha Live](https://open.spotify.com/track/0k9YLvPLt8l6RGxuQAW9YP) | [Tesla](https://open.spotify.com/artist/0dgnITyIAN4NrmUVisvxHU) | [Gold](https://open.spotify.com/album/7AQOyPpyggqttJKTDWIZqK) | 4:27 |
+| 64 | [Cumin' Atcha Live](https://open.spotify.com/track/0k9YLvPLt8l6RGxuQAW9YP) | [Tesla](https://open.spotify.com/artist/0dgnITyIAN4NrmUVisvxHU) | [Gold](https://open.spotify.com/album/7AQOyPpyggqttJKTDWIZqK) | 4:27 |
+| 65 | [Mambo Mucho Mambo](https://open.spotify.com/track/7gbkIYdeIDh4hu4gdJzbbT) | [Machito & His Afro Cubans](https://open.spotify.com/artist/48uvJVs3amPDYGr4EZoRg9) | [The Very Best Of](https://open.spotify.com/album/48YilQcCYkxqCT7r6qTNVK) | 3:03 |
 | 66 | [Magic's Wand](https://open.spotify.com/track/36NJUiNewXaHmAEln2KG0Z) | [Whodini](https://open.spotify.com/artist/4dBOV77d0Fy9KcTZkieXcu) | [Funky Beat: The Best Of Whodini](https://open.spotify.com/album/4ZBTpx9ju9NzpId9WZMBph) | 5:37 |
 | 67 | [Poison Arrow](https://open.spotify.com/track/3PzT8HdsF1kqkiF8eqXhmB) | [ABC](https://open.spotify.com/artist/2s79xe5F6eUQkjwjww27Fh) | [20th Century Masters: The Millennium Collection: Best Of ABC](https://open.spotify.com/album/25wSOjnexSXVdtSmUyELkk) | 3:26 |
 | 68 | [Añunga Ñunga](https://open.spotify.com/track/19bUrSZcpOUQ0qKbECjUhL) | [Irakere](https://open.spotify.com/artist/2xbLfmO8N89nCiA55XsSeI) | [THE BEST OF IRAKERE](https://open.spotify.com/album/3AGqXHRrA1xhUM2TRHhKmV) | 6:01 |
-| 69 | [99 Luftballons](https://open.spotify.com/track/6HA97v4wEGQ5TUClRM0XLc) | [Nena](https://open.spotify.com/artist/6Tz0QRoe083BcOo2YbG9lV) | [99 Luftballons](https://open.spotify.com/album/0V8ETNFjMiaCoG45ZPWsUs) | 3:53 |
-| 70 | [Kids In America](https://open.spotify.com/track/0q4xWbV08szzUpGPhVsrcD) | [Kim Wilde](https://open.spotify.com/artist/73a6pNH4YtLNgDbPQwXveo) | [The Very Best Of Kim Wilde](https://open.spotify.com/album/0W8AprzSATgTr5urju5yYz) | 3:24 |
+| 69 | [Kids In America](https://open.spotify.com/track/0q4xWbV08szzUpGPhVsrcD) | [Kim Wilde](https://open.spotify.com/artist/73a6pNH4YtLNgDbPQwXveo) | [The Very Best Of Kim Wilde](https://open.spotify.com/album/0W8AprzSATgTr5urju5yYz) | 3:24 |
+| 70 | [99 Luftballons](https://open.spotify.com/track/6HA97v4wEGQ5TUClRM0XLc) | [Nena](https://open.spotify.com/artist/6Tz0QRoe083BcOo2YbG9lV) | [99 Luftballons](https://open.spotify.com/album/0V8ETNFjMiaCoG45ZPWsUs) | 3:53 |
 | 71 | [Raining Blood](https://open.spotify.com/track/01Mpj13vURSO3cCLprPt5T) | [Slayer](https://open.spotify.com/artist/1IQ2e1buppatiN1bxUVkrk) | [Reign In Blood](https://open.spotify.com/album/2DumvqHl78bNXuvU9kQfPN) | 4:14 |
 | 72 | [She Sells Sanctuary](https://open.spotify.com/track/66glXjjFvlS5r1gDUK4ugq) | [The Cult](https://open.spotify.com/artist/49DW3KvkyjHO35mK1JnSyS) | [Pure Cult](https://open.spotify.com/album/34rzRePuHmHNXxYEAge4E9) | 4:12 |
-| 73 | [I Wanna Rock \(Remastered Album Version\)](https://open.spotify.com/track/7zLC4HAY11GvvKsZHNrkAp) | [Twisted Sister](https://open.spotify.com/artist/7b85ve82Sh36a3UAx74wut) | [Stay Hungry \[Deluxe 25th Anniversary Edition\]](https://open.spotify.com/album/2BNYEcFVte2IUpzuPOTnoS) | 3:03 |
-| 74 | [Working for the Weekend](https://open.spotify.com/track/2HdQsJeDUPfMHjZNaKmSkO) | [Loverboy](https://open.spotify.com/artist/2CLVPk9FcywjClBcTvWPkT) | [Get Lucky](https://open.spotify.com/album/1njQSbWn2T8aagWSBmXilD) | 3:41 |
+| 73 | [Working for the Weekend](https://open.spotify.com/track/2HdQsJeDUPfMHjZNaKmSkO) | [Loverboy](https://open.spotify.com/artist/2CLVPk9FcywjClBcTvWPkT) | [Get Lucky](https://open.spotify.com/album/1njQSbWn2T8aagWSBmXilD) | 3:41 |
+| 74 | [I Wanna Rock \(Remastered Album Version\)](https://open.spotify.com/track/7zLC4HAY11GvvKsZHNrkAp) | [Twisted Sister](https://open.spotify.com/artist/7b85ve82Sh36a3UAx74wut) | [Stay Hungry \[Deluxe 25th Anniversary Edition\]](https://open.spotify.com/album/2BNYEcFVte2IUpzuPOTnoS) | 3:03 |
 | 75 | [Dance Hall Days](https://open.spotify.com/track/3OM0cHwmJv6ZpsCgrEzXPh) | [Wang Chung](https://open.spotify.com/artist/6Zh3xrWlA0SA9Fsfj9AVwm) | [Points On The Curve](https://open.spotify.com/album/6wQeGifpm00UoeHmI8uSB1) | 4:00 |
 | 76 | [Call Me](https://open.spotify.com/track/6BFGGMB7hkqCtFBLIYjEHJ) | [Go West](https://open.spotify.com/artist/7bKupnlF7XOfR1En3K8oAL) | [Go West](https://open.spotify.com/album/6IPJyrp8KxuuhMNCynoE1y) | 4:12 |
 | 77 | [Love Missile F1\-11](https://open.spotify.com/track/4MUNIBQHE5y6DuR6qJmmoR) | [Sigue Sigue Sputnik](https://open.spotify.com/artist/6GKVXdXGEOPzpilArcqBun) | [21st Century Boys \- The Best Of](https://open.spotify.com/album/2NNBmrcif63TBTxLkbWP30) | 3:44 |
@@ -111,4 +111,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 101 | [Act Like You Know](https://open.spotify.com/track/057OXepOd9iu0BcPsA3ufX) | [Fat Larry's Band](https://open.spotify.com/artist/0DapOnrmvQGwToOmgk6Fz8) | [Breakin Out](https://open.spotify.com/album/6hqL5anxKEoaXiPSZkezut) | 0:48 |
 | 102 | [A Gozar Con Mi Combo](https://open.spotify.com/track/1Jrz51wVnENgdwmJw9qWv2) | [Cachao](https://open.spotify.com/artist/1Qa5p9ajnRIvq7bfsdtzqQ) | [Master Sessions Volume I](https://open.spotify.com/album/0YOruYXLt4ZpouDf9aOFHf) | 6:18 |
 
-Snapshot ID: `AAAAAJGna5eiUe48CB396fK5PRNftHbF`
+Snapshot ID: `AAAAANc173xn3yoG5SUX0f97vxdSkqCi`

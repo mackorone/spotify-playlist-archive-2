@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-24",
-  "description": "La casa del trap chileno al mando de AK4:20",
+  "description": "La casa del trap chileno al mando de Standly",
   "name": "Trapperz Chile",
   "tracks": [
     {
@@ -872,6 +872,24 @@
       "duration_ms": 223750,
       "name": "Brokeboi",
       "url": "https://open.spotify.com/track/6go2VEJUSmwls8c3a8aggf"
+    },
+    {
+      "album": {
+        "name": "Flayte en Par\u00eds",
+        "url": "https://open.spotify.com/album/7iYuQS6sgdHrjRxM8dYUmJ"
+      },
+      "artists": [
+        {
+          "name": "Standly",
+          "url": "https://open.spotify.com/artist/0rjms710nwQTdrQheXHJfz"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138000,
+      "name": "Buena Vida",
+      "url": "https://open.spotify.com/track/6wzS1ESl3s3TyKPydZuY3R"
     },
     {
       "album": {

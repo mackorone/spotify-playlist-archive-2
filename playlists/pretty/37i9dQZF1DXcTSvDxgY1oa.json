@@ -1,12 +1,12 @@
 {
   "description": "Popronde is een jaarlijks reizend festival in NL met de grootste talenten. Cover: Wilson A.",
-  "num_followers": 2203,
+  "num_followers": 2204,
   "original_name": "Popronde 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAD1HvAWo/QWSDOZir7tj62zut6/c",
+  "snapshot_id": "AAAAAGgTgXYMPTSsh+svDBCCT8xopPeo",
   "tracks": [
     {
       "added_at": "2026-10-20 11:45:56",
@@ -327,22 +327,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Overdosis",
-        "url": "https://open.spotify.com/album/4sD9uN4l8XvN8NKP56KQn7"
-      },
-      "artists": [
-        {
-          "name": "Marieke Schenk",
-          "url": "https://open.spotify.com/artist/0SYFuJ8cP1yG4Xp88SjEcb"
-        }
-      ],
-      "duration_ms": 160440,
-      "name": "Overdosis",
-      "url": "https://open.spotify.com/track/2mJYFELDxg8soMNjagghDC"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Healing",
         "url": "https://open.spotify.com/album/2avYOcdmUpfxXIQcdcJUs4"
       },
@@ -359,6 +343,22 @@
       "duration_ms": 163960,
       "name": "Healing",
       "url": "https://open.spotify.com/track/4GVbsI3QSEfA3zFukkGJu8"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Overdosis",
+        "url": "https://open.spotify.com/album/4sD9uN4l8XvN8NKP56KQn7"
+      },
+      "artists": [
+        {
+          "name": "Marieke Schenk",
+          "url": "https://open.spotify.com/artist/0SYFuJ8cP1yG4Xp88SjEcb"
+        }
+      ],
+      "duration_ms": 160440,
+      "name": "Overdosis",
+      "url": "https://open.spotify.com/track/2mJYFELDxg8soMNjagghDC"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -691,22 +691,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Hoofd In De Wolken",
-        "url": "https://open.spotify.com/album/3KXk59vPwSpuXEXd1kXMu0"
-      },
-      "artists": [
-        {
-          "name": "Mees",
-          "url": "https://open.spotify.com/artist/69JBEM02xkpzdC6nuafOiI"
-        }
-      ],
-      "duration_ms": 135374,
-      "name": "Hoofd In De Wolken",
-      "url": "https://open.spotify.com/track/2g8RVR3sdW8tLPI9xJpVdD"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Kleine Liefde",
         "url": "https://open.spotify.com/album/6sFDVWQB3cmpkCSlTuDJ5t"
       },
@@ -723,6 +707,22 @@
       "duration_ms": 131338,
       "name": "Kleine Liefde",
       "url": "https://open.spotify.com/track/3run92YHEJHsOa8EIttJru"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Hoofd In De Wolken",
+        "url": "https://open.spotify.com/album/3KXk59vPwSpuXEXd1kXMu0"
+      },
+      "artists": [
+        {
+          "name": "Mees",
+          "url": "https://open.spotify.com/artist/69JBEM02xkpzdC6nuafOiI"
+        }
+      ],
+      "duration_ms": 135374,
+      "name": "Hoofd In De Wolken",
+      "url": "https://open.spotify.com/track/2g8RVR3sdW8tLPI9xJpVdD"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -807,6 +807,22 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
+        "name": "Heart on the line",
+        "url": "https://open.spotify.com/album/5IvnZ499ApL1dYRQLkc76W"
+      },
+      "artists": [
+        {
+          "name": "LAHAYE",
+          "url": "https://open.spotify.com/artist/2JsVoXX032R5atSaQo23rH"
+        }
+      ],
+      "duration_ms": 215485,
+      "name": "Heart on the line",
+      "url": "https://open.spotify.com/track/0ZnPblbkeUfMFNFx2Juh2E"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
         "name": "GYL",
         "url": "https://open.spotify.com/album/6DtUI3NTKbVfwtIE8qkiE5"
       },
@@ -839,22 +855,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Heart on the line",
-        "url": "https://open.spotify.com/album/5IvnZ499ApL1dYRQLkc76W"
-      },
-      "artists": [
-        {
-          "name": "LAHAYE",
-          "url": "https://open.spotify.com/artist/2JsVoXX032R5atSaQo23rH"
-        }
-      ],
-      "duration_ms": 215485,
-      "name": "Heart on the line",
-      "url": "https://open.spotify.com/track/0ZnPblbkeUfMFNFx2Juh2E"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Elusive",
         "url": "https://open.spotify.com/album/3UgScVytbOnforkl8HT2x5"
       },
@@ -871,22 +871,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Loyalty",
-        "url": "https://open.spotify.com/album/7mdwr2Z15JcrnW29fdbqFM"
-      },
-      "artists": [
-        {
-          "name": "Amani",
-          "url": "https://open.spotify.com/artist/1vPf9jEoO5z0WeqfgVB8F3"
-        }
-      ],
-      "duration_ms": 140970,
-      "name": "Loyalty",
-      "url": "https://open.spotify.com/track/0G8yVV48qL5TDgfUE2zvFR"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Odesa Twilight Session (live)",
         "url": "https://open.spotify.com/album/5xmu7myL5LTNLiSXew1QG2"
       },
@@ -899,6 +883,22 @@
       "duration_ms": 190083,
       "name": "In My Arms - live",
       "url": "https://open.spotify.com/track/23Vi9AluCdFYjACTJE4aF5"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Loyalty",
+        "url": "https://open.spotify.com/album/7mdwr2Z15JcrnW29fdbqFM"
+      },
+      "artists": [
+        {
+          "name": "Amani",
+          "url": "https://open.spotify.com/artist/1vPf9jEoO5z0WeqfgVB8F3"
+        }
+      ],
+      "duration_ms": 140970,
+      "name": "Loyalty",
+      "url": "https://open.spotify.com/track/0G8yVV48qL5TDgfUE2zvFR"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -951,22 +951,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Kan Ik Zoveel? / Dingen Mis Met De Auto",
-        "url": "https://open.spotify.com/album/5KqpYFAhXnE7EjX9C3yjDC"
-      },
-      "artists": [
-        {
-          "name": "Igor",
-          "url": "https://open.spotify.com/artist/3bhBM7OA3aCdsNVzRzkBPq"
-        }
-      ],
-      "duration_ms": 234633,
-      "name": "Kan Ik Zoveel?",
-      "url": "https://open.spotify.com/track/2OETcNMac8rz2i8DTk6MV2"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Something to Lose",
         "url": "https://open.spotify.com/album/5XQIG5emze3Wqs82FVzSBC"
       },
@@ -987,18 +971,18 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Please you",
-        "url": "https://open.spotify.com/album/6BWRoWNORPpY8CcSpgfv18"
+        "name": "Kan Ik Zoveel? / Dingen Mis Met De Auto",
+        "url": "https://open.spotify.com/album/5KqpYFAhXnE7EjX9C3yjDC"
       },
       "artists": [
         {
-          "name": "Angelo Benson",
-          "url": "https://open.spotify.com/artist/39ezwXVf2OepH5ZvJUzUvs"
+          "name": "Igor",
+          "url": "https://open.spotify.com/artist/3bhBM7OA3aCdsNVzRzkBPq"
         }
       ],
-      "duration_ms": 242474,
-      "name": "Please you",
-      "url": "https://open.spotify.com/track/1peAGEGBN18t9MvSy5IfEf"
+      "duration_ms": 234633,
+      "name": "Kan Ik Zoveel?",
+      "url": "https://open.spotify.com/track/2OETcNMac8rz2i8DTk6MV2"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1015,6 +999,22 @@
       "duration_ms": 213152,
       "name": "Machine (Radio Edit)",
       "url": "https://open.spotify.com/track/6NdWQV4xKE0BdOnkbfnnb4"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Please you",
+        "url": "https://open.spotify.com/album/6BWRoWNORPpY8CcSpgfv18"
+      },
+      "artists": [
+        {
+          "name": "Angelo Benson",
+          "url": "https://open.spotify.com/artist/39ezwXVf2OepH5ZvJUzUvs"
+        }
+      ],
+      "duration_ms": 242474,
+      "name": "Please you",
+      "url": "https://open.spotify.com/track/1peAGEGBN18t9MvSy5IfEf"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1083,22 +1083,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "BAD CHI",
-        "url": "https://open.spotify.com/album/2JbAEBojUAxaRpWdbZNytW"
-      },
-      "artists": [
-        {
-          "name": "Kidd Nebula",
-          "url": "https://open.spotify.com/artist/3ub4ZKV3rL12fXn8LzIhk4"
-        }
-      ],
-      "duration_ms": 223974,
-      "name": "BAD CHI - Single Version",
-      "url": "https://open.spotify.com/track/3c8n1eNgqVgzTdBFrhhPEK"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Life",
         "url": "https://open.spotify.com/album/3OtdgROQDSxVNJOPeTLX2y"
       },
@@ -1111,6 +1095,22 @@
       "duration_ms": 129333,
       "name": "Life",
       "url": "https://open.spotify.com/track/0oYLbiAgKfmqB4PWUMumg1"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "BAD CHI",
+        "url": "https://open.spotify.com/album/2JbAEBojUAxaRpWdbZNytW"
+      },
+      "artists": [
+        {
+          "name": "Kidd Nebula",
+          "url": "https://open.spotify.com/artist/3ub4ZKV3rL12fXn8LzIhk4"
+        }
+      ],
+      "duration_ms": 223974,
+      "name": "BAD CHI - Single Version",
+      "url": "https://open.spotify.com/track/3c8n1eNgqVgzTdBFrhhPEK"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1211,6 +1211,22 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
+        "name": "Way You Care (Studio RE:VIVE Session)",
+        "url": "https://open.spotify.com/album/2kN1fblA61FjBvqT6LPnbY"
+      },
+      "artists": [
+        {
+          "name": "Brian Murphy",
+          "url": "https://open.spotify.com/artist/3NAh0eiBO8uR6RIz4fGErF"
+        }
+      ],
+      "duration_ms": 236400,
+      "name": "Way You Care - (Studio RE:VIVE Session)",
+      "url": "https://open.spotify.com/track/0XqryCcUnYRikqxF329RQs"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
         "name": "Fashion Week",
         "url": "https://open.spotify.com/album/2kSJHERGTck6gWQYaAKFBF"
       },
@@ -1227,18 +1243,18 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Way You Care (Studio RE:VIVE Session)",
-        "url": "https://open.spotify.com/album/2kN1fblA61FjBvqT6LPnbY"
+        "name": "Love Thief",
+        "url": "https://open.spotify.com/album/3xMZ7wz3PhInVNCC1eMw0T"
       },
       "artists": [
         {
-          "name": "Brian Murphy",
-          "url": "https://open.spotify.com/artist/3NAh0eiBO8uR6RIz4fGErF"
+          "name": "Nyarko",
+          "url": "https://open.spotify.com/artist/72s7X3AeRHBhWdziRzAZFM"
         }
       ],
-      "duration_ms": 236400,
-      "name": "Way You Care - (Studio RE:VIVE Session)",
-      "url": "https://open.spotify.com/track/0XqryCcUnYRikqxF329RQs"
+      "duration_ms": 135884,
+      "name": "Love Thief",
+      "url": "https://open.spotify.com/track/76qQ0F6b54MnL4FszPMeXk"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1275,22 +1291,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Love Thief",
-        "url": "https://open.spotify.com/album/3xMZ7wz3PhInVNCC1eMw0T"
-      },
-      "artists": [
-        {
-          "name": "Nyarko",
-          "url": "https://open.spotify.com/artist/72s7X3AeRHBhWdziRzAZFM"
-        }
-      ],
-      "duration_ms": 135884,
-      "name": "Love Thief",
-      "url": "https://open.spotify.com/track/76qQ0F6b54MnL4FszPMeXk"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Monster",
         "url": "https://open.spotify.com/album/6OzNNmjK69aZyvguGlrgNn"
       },
@@ -1303,6 +1303,22 @@
       "duration_ms": 288000,
       "name": "Out Of Place",
       "url": "https://open.spotify.com/track/6trGTlW2J9tEr0c71FupAJ"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "\u0130kimiz Bir Fidan\u0131z",
+        "url": "https://open.spotify.com/album/6u2vTsJZKwSqvtc1QPJBk5"
+      },
+      "artists": [
+        {
+          "name": "Duygu Alkan",
+          "url": "https://open.spotify.com/artist/2s3KgqITgw54THeZStF6MP"
+        }
+      ],
+      "duration_ms": 194925,
+      "name": "\u0130kimiz Bir Fidan\u0131z",
+      "url": "https://open.spotify.com/track/1GbgUy28jOenqqC5oFOgXb"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1355,22 +1371,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "\u0130kimiz Bir Fidan\u0131z",
-        "url": "https://open.spotify.com/album/6u2vTsJZKwSqvtc1QPJBk5"
-      },
-      "artists": [
-        {
-          "name": "Duygu Alkan",
-          "url": "https://open.spotify.com/artist/2s3KgqITgw54THeZStF6MP"
-        }
-      ],
-      "duration_ms": 194925,
-      "name": "\u0130kimiz Bir Fidan\u0131z",
-      "url": "https://open.spotify.com/track/1GbgUy28jOenqqC5oFOgXb"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "On Top Of The World",
         "url": "https://open.spotify.com/album/1jqfyWLvx0KxmKqj9gsw43"
       },
@@ -1383,22 +1383,6 @@
       "duration_ms": 164897,
       "name": "Moment",
       "url": "https://open.spotify.com/track/0ZBODLiUzv1lYDCxpxCtHH"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
-        "name": "dislocated .",
-        "url": "https://open.spotify.com/album/1DMOdYyyqKmSOXgGCnzivT"
-      },
-      "artists": [
-        {
-          "name": "MOR\u00c8L",
-          "url": "https://open.spotify.com/artist/1zDUKnc1MRGN96zvLsHyqq"
-        }
-      ],
-      "duration_ms": 255120,
-      "name": "ozempic tears",
-      "url": "https://open.spotify.com/track/1M7ZH1ENMYja2I40xKDisY"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1419,6 +1403,22 @@
       "duration_ms": 298693,
       "name": "Snakes and Heartbreak(er)s",
       "url": "https://open.spotify.com/track/3D7n0y3XWg2GKlGrR4Gxw0"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "dislocated .",
+        "url": "https://open.spotify.com/album/1DMOdYyyqKmSOXgGCnzivT"
+      },
+      "artists": [
+        {
+          "name": "MOR\u00c8L",
+          "url": "https://open.spotify.com/artist/1zDUKnc1MRGN96zvLsHyqq"
+        }
+      ],
+      "duration_ms": 255120,
+      "name": "ozempic tears",
+      "url": "https://open.spotify.com/track/1M7ZH1ENMYja2I40xKDisY"
     },
     {
       "added_at": "2026-10-20 11:45:56",

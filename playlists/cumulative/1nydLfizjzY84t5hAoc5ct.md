@@ -4,7 +4,7 @@
 
 > OffAxisTours.com \| Indie \| Folk \| Electro \| Rock \| Pop \| Metal \| Punk etc  NO autotune, AI or instrumental
 
-507 songs - 1 day 6 hr 31 min
+508 songs - 1 day 6 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -177,6 +177,7 @@
 | [Farbenmeer \(Piano Ballata\)](https://open.spotify.com/track/7zVt93LxewhjclzxUQhB6t) | [Berqfeld](https://open.spotify.com/artist/4RJcbX84C4EGrlQPn43YIr) | [Farbenmeer \(Piano Ballata\)](https://open.spotify.com/album/73QwEqiOAYrtMMtsb7auXy) | 2:55 | 2026-08-13 | 2026-08-22 |
 | [Fear](https://open.spotify.com/track/5JDoCALAWk9tryxgXaNHtN) | [Revolana](https://open.spotify.com/artist/10GMiQxPVYdUZ5OceNBtNC) | [Fear](https://open.spotify.com/album/5PcV3AxCIWaXY4t2f26cbb) | 2:31 | 2026-09-03 | 2026-09-28 |
 | [Fear \- Demo](https://open.spotify.com/track/1xGQKuz3lqVEjEdGaa2U7J) | [Dear Heather](https://open.spotify.com/artist/1mWoFKl5CsBCynbbLVh7kB) | [Fear \(Demo\)](https://open.spotify.com/album/3Lq5YwfzGpgUfNhflySB4o) | 6:08 | 2026-02-27 | 2026-03-07 |
+| [Fear of My Own](https://open.spotify.com/track/7IqFPJEyGaznEQIFu69Yj4) | [Mark Hegan](https://open.spotify.com/artist/7crr46eJh3TVrvWKovT5mr) | [Fear of My Own](https://open.spotify.com/album/6chEzr9vDgeXEpRUWQc97l) | 2:31 | 2026-12-17 |  |
 | [Feet on the ground](https://open.spotify.com/track/58343pX3daGgogNc9ONZr6) | [Ant Thomaz](https://open.spotify.com/artist/2feSaRrLlSdjoDPVyibesT) | [Feet on the ground](https://open.spotify.com/album/4enfg1hvO7ul2Wo42lA74k) | 2:56 | 2025-11-16 | 2025-11-24 |
 | [Fever](https://open.spotify.com/track/2CaeoDenCPTMU1ilc4f19z) | [CRASHKID!](https://open.spotify.com/artist/79gH2g5UhKfGvukkk3Mria) | [Fever](https://open.spotify.com/album/37Hg5Pzk6T83nxMSBy4ivP) | 3:15 | 2025-11-16 | 2026-05-18 |
 | [Finish Line](https://open.spotify.com/track/35NVwaQkusDkkirhsDun9z) | [The Curious](https://open.spotify.com/artist/5MyslklFLWjL8eumu3VLUx) | [BEGIN](https://open.spotify.com/album/4Ojimm3vaetG1P4bt8TqPh) | 4:17 | 2026-11-16 | 2026-11-28 |

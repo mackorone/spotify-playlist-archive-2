@@ -2,7 +2,7 @@
 
 ### [ฉันฟังเพลงไทย](https://open.spotify.com/playlist/37i9dQZF1DXdzw50tzi795)
 
-> เพลงไทยฮิตล่าสุด ฟังได้ที่นี่เลย! ศิลปิน: YOUNGOHM, KT KRATAE
+> เพลงไทยฮิตล่าสุด ฟังได้ที่นี่เลย! ศิลปิน: fellow fellow, Kakagoesbackhome
 
 293 songs - 18 hr 53 min
 

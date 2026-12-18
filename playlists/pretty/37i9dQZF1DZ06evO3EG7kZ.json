@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 53093,
+  "num_followers": 53099,
   "original_name": "This Is Bluey",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAADcHwhC4He7lSGaldud2Gyr",
+  "snapshot_id": "ayCDAAAAAABRYqtFEbNqfYxiezEnaK4F",
   "tracks": [
     {
       "added_at": null,
@@ -500,9 +500,9 @@
           "url": "https://open.spotify.com/artist/6aNjg7pL4fUyvEgdGczOAV"
         }
       ],
-      "duration_ms": 98566,
-      "name": "Rug Island, Pt. 3",
-      "url": "https://open.spotify.com/track/2kmZBAGzmvnw6vaizoZONh"
+      "duration_ms": 188499,
+      "name": "Obstacle Course",
+      "url": "https://open.spotify.com/track/7JAcNnIEsy3I7UnkYBwzsc"
     },
     {
       "added_at": null,
@@ -562,11 +562,15 @@
         {
           "name": "Joff Bush",
           "url": "https://open.spotify.com/artist/6aNjg7pL4fUyvEgdGczOAV"
+        },
+        {
+          "name": "Daniel O\u2019Brien",
+          "url": "https://open.spotify.com/artist/0uSEEB8TwdhevZ2hv80BoL"
         }
       ],
-      "duration_ms": 218653,
-      "name": "Flat Pack",
-      "url": "https://open.spotify.com/track/7q18RAxFkjWQZs5HhdlafS"
+      "duration_ms": 144125,
+      "name": "Alongside",
+      "url": "https://open.spotify.com/track/190HNzzsBBgH7BmCtbzv6f"
     },
     {
       "added_at": null,
@@ -584,9 +588,9 @@
           "url": "https://open.spotify.com/artist/6aNjg7pL4fUyvEgdGczOAV"
         }
       ],
-      "duration_ms": 188499,
-      "name": "Obstacle Course",
-      "url": "https://open.spotify.com/track/7JAcNnIEsy3I7UnkYBwzsc"
+      "duration_ms": 98566,
+      "name": "Rug Island, Pt. 3",
+      "url": "https://open.spotify.com/track/2kmZBAGzmvnw6vaizoZONh"
     },
     {
       "added_at": null,
@@ -607,6 +611,34 @@
       "duration_ms": 64311,
       "name": "Le g\u00e9n\u00e9rique de Bluey (French Version)",
       "url": "https://open.spotify.com/track/3P3vNQ95AdWgnr5YGmYdhk"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Verandah Santa",
+        "url": "https://open.spotify.com/album/1VtjNoLr9baoamWZSnmYyJ"
+      },
+      "artists": [
+        {
+          "name": "Bluey",
+          "url": "https://open.spotify.com/artist/6ca3AFdIIgaP4ZIW8J6zXu"
+        },
+        {
+          "name": "Joff Bush",
+          "url": "https://open.spotify.com/artist/6aNjg7pL4fUyvEgdGczOAV"
+        },
+        {
+          "name": "Emma Dean",
+          "url": "https://open.spotify.com/artist/3t9nKqJklsqZ6nywERYvaD"
+        },
+        {
+          "name": "Joseph Twist",
+          "url": "https://open.spotify.com/artist/4vqRn6DNiHVKFn8CEdNpW9"
+        }
+      ],
+      "duration_ms": 109145,
+      "name": "Verandah Santa",
+      "url": "https://open.spotify.com/track/07XZT6TrQTwt3QqY1wD8nh"
     }
   ],
   "unique_name": "This Is Bluey",

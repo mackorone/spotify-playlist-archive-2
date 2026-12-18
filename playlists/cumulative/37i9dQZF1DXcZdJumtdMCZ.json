@@ -4145,6 +4145,24 @@
     },
     {
       "album": {
+        "name": "Kuthura Kuthula",
+        "url": "https://open.spotify.com/album/7hGBPZM09FZR61zBIyzK6j"
+      },
+      "artists": [
+        {
+          "name": "8c tony",
+          "url": "https://open.spotify.com/artist/4dgvjJXnVc0LsMcPxJ1G2l"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185892,
+      "name": "Kuthura Kuthula",
+      "url": "https://open.spotify.com/track/3h7zURL1IvxTfO7EiMiiK8"
+    },
+    {
+      "album": {
         "name": "Lady Superstar (from the Netflix Documentary \u201cNayanthara: Beyond the Fairy Tale\")",
         "url": "https://open.spotify.com/album/0CMOsym2DDKqYOvnOqR5dC"
       },

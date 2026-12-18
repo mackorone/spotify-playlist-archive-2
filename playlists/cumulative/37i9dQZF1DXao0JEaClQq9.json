@@ -6916,7 +6916,7 @@
       ],
       "date_added": "2021-06-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 414466,
       "name": "I'm Not In Love",
       "url": "https://open.spotify.com/track/7InHgiDyJ0GtvnIVslWNPK"
@@ -11620,6 +11620,24 @@
       "duration_ms": 316597,
       "name": "skyline, be mine",
       "url": "https://open.spotify.com/track/326pgL0eAAlmlIKYdw6unb"
+    },
+    {
+      "album": {
+        "name": "Giving Up",
+        "url": "https://open.spotify.com/album/1xCDrwC7QTl0ZTXcj22Cq3"
+      },
+      "artists": [
+        {
+          "name": "Lancer",
+          "url": "https://open.spotify.com/artist/5vRmD7KJ6YTo3tMKaywbbb"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218666,
+      "name": "Slowjam",
+      "url": "https://open.spotify.com/track/7oqU3BFtDj4fHDzoxRKeYY"
     },
     {
       "album": {

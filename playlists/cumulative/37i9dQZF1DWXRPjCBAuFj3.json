@@ -1,8 +1,30 @@
 {
   "date_first_scraped": "2022-05-12",
-  "description": "RIRI2K in cover \ud83c\udf80\ud83c\udf6d",
+  "description": "Enny P in cover \u261d\ud83c\udffb\ud83e\udde8",
   "name": "Tendenze Rap 2026",
   "tracks": [
+    {
+      "album": {
+        "name": "c@ra++ere s?ec!@le",
+        "url": "https://open.spotify.com/album/0aNU7OgnwicBxJrhvv4Bah"
+      },
+      "artists": [
+        {
+          "name": "tha Supreme",
+          "url": "https://open.spotify.com/artist/19i93sA0D7yS9dYoVNBqAA"
+        },
+        {
+          "name": "Coez",
+          "url": "https://open.spotify.com/artist/5dXlc7MnpaTeUIsHLVe3n4"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206494,
+      "name": "!ly (feat. Coez)",
+      "url": "https://open.spotify.com/track/60r5kXIqq9d89Y6SsNQC6o"
+    },
     {
       "album": {
         "name": "euroshit",
@@ -742,7 +764,7 @@
       ],
       "date_added": "2025-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 151488,
       "name": "a me piace #249 (feat. LILCR)",
       "url": "https://open.spotify.com/track/78Wk5K5YOrpyaRxgWmh7qN"
@@ -3314,7 +3336,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 169411,
       "name": "BOP BOP",
       "url": "https://open.spotify.com/track/7lnA7L04Q3ELVmMoMVeFrw"
@@ -11366,7 +11388,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 109983,
       "name": "KILO",
       "url": "https://open.spotify.com/track/4lpvM7xAdn9FndyhdbMzfC"
@@ -13526,7 +13548,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 172628,
       "name": "MEDAGLIA D'ORO",
       "url": "https://open.spotify.com/track/2lYq9MIssiRqOXaVaTStU7"
@@ -14914,6 +14936,28 @@
       "duration_ms": 235689,
       "name": "Needle (feat. Drake)",
       "url": "https://open.spotify.com/track/4I4G0LD277PWvfblYtSf91"
+    },
+    {
+      "album": {
+        "name": "La Citt\u00e0 Che Non Dorme",
+        "url": "https://open.spotify.com/album/6J8AM3yEW1MOK8LQYzG2Sd"
+      },
+      "artists": [
+        {
+          "name": "MV Killa",
+          "url": "https://open.spotify.com/artist/0QqmgpgI0C1DyyDk49vnxY"
+        },
+        {
+          "name": "Paky",
+          "url": "https://open.spotify.com/artist/1KQJOTeIMbixtnSWY4sYs2"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174642,
+      "name": "Nemic P Semp (feat. Paky)",
+      "url": "https://open.spotify.com/track/5mHvrO0zBSEMYr8rVAGkLf"
     },
     {
       "album": {
@@ -18151,6 +18195,28 @@
     },
     {
       "album": {
+        "name": "IT'S ENNY P",
+        "url": "https://open.spotify.com/album/1SZrdYIsQmzUzLYn1carhd"
+      },
+      "artists": [
+        {
+          "name": "Enny P",
+          "url": "https://open.spotify.com/artist/6BiW9C6z0jgaJee9d0btwj"
+        },
+        {
+          "name": "Artie 5ive",
+          "url": "https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158400,
+      "name": "Ratchet O'Clock (feat. Artie 5ive)",
+      "url": "https://open.spotify.com/track/1AIcBmq48VdyRlt4xi3Q9y"
+    },
+    {
+      "album": {
         "name": "MUSIC",
         "url": "https://open.spotify.com/album/0fSfkmx0tdPqFYkJuNX74a"
       },
@@ -19464,6 +19530,28 @@
       "duration_ms": 137012,
       "name": "SETEADORA",
       "url": "https://open.spotify.com/track/33YJrpYKyng8yWSdsrRF7L"
+    },
+    {
+      "album": {
+        "name": "Real Hasta La Muerte II",
+        "url": "https://open.spotify.com/album/4Gqg391dMB9BA7pPW331Ag"
+      },
+      "artists": [
+        {
+          "name": "Anuel AA",
+          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+        },
+        {
+          "name": "De La Rose",
+          "url": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 299428,
+      "name": "Sexo Nama",
+      "url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in"
     },
     {
       "album": {

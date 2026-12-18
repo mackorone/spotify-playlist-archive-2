@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 242202,
+  "num_followers": 242224,
   "original_name": "This Is El Komander",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAAAMQdg7tTgkjBAGj2nxzX3Q",
+  "snapshot_id": "ayCDAAAAAAC8A9k64OqGdAaCGU/dfVFC",
   "tracks": [
     {
       "added_at": null,
@@ -747,6 +747,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Detras Del Miedo",
+        "url": "https://open.spotify.com/album/6AIaxMBkR2dK1NzgZEgIc9"
+      },
+      "artists": [
+        {
+          "name": "El Komander",
+          "url": "https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr"
+        }
+      ],
+      "duration_ms": 182212,
+      "name": "Fuga Pa Maza",
+      "url": "https://open.spotify.com/track/5ySCwdva5U06Lqf3Z7sz8e"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Esquina 22",
         "url": "https://open.spotify.com/album/1eghflM8a7rxXrHyMtigOO"
       },
@@ -767,22 +783,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Detras Del Miedo",
-        "url": "https://open.spotify.com/album/6AIaxMBkR2dK1NzgZEgIc9"
-      },
-      "artists": [
-        {
-          "name": "El Komander",
-          "url": "https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr"
-        }
-      ],
-      "duration_ms": 182212,
-      "name": "Fuga Pa Maza",
-      "url": "https://open.spotify.com/track/5ySCwdva5U06Lqf3Z7sz8e"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Archivo Privado",
         "url": "https://open.spotify.com/album/7uHF1rtc9LSIMa6gjrMqVG"
       },
@@ -799,22 +799,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Duetos Memorables",
-        "url": "https://open.spotify.com/album/2xDVDrFQDuIh3kCwsthTCG"
+        "name": "Hoy Toca",
+        "url": "https://open.spotify.com/album/1AKUa9jXUyDqq2K4jksEOc"
       },
       "artists": [
-        {
-          "name": "Valent\u00edn Elizalde",
-          "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
-        },
         {
           "name": "El Komander",
           "url": "https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr"
         }
       ],
-      "duration_ms": 168986,
-      "name": "Tengo Ganas",
-      "url": "https://open.spotify.com/track/0z6nU1AGlBNNn2cD6Bzon0"
+      "duration_ms": 171595,
+      "name": "Hoy Toca",
+      "url": "https://open.spotify.com/track/5Vc36bBV3qqMAWDR0zUOhV"
     },
     {
       "added_at": null,
@@ -831,22 +827,6 @@
       "duration_ms": 195813,
       "name": "El Regreso Del Chapo - En Vivo",
       "url": "https://open.spotify.com/track/6xZAySvBgmVOzyh5Owf79F"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Hoy Toca",
-        "url": "https://open.spotify.com/album/1AKUa9jXUyDqq2K4jksEOc"
-      },
-      "artists": [
-        {
-          "name": "El Komander",
-          "url": "https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr"
-        }
-      ],
-      "duration_ms": 171595,
-      "name": "Hoy Toca",
-      "url": "https://open.spotify.com/track/5Vc36bBV3qqMAWDR0zUOhV"
     },
     {
       "added_at": null,
@@ -871,18 +851,42 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mordidas en el Cuello",
-        "url": "https://open.spotify.com/album/1e21HOzLFpAhelrtQSY6bB"
+        "name": "Duetos Memorables",
+        "url": "https://open.spotify.com/album/2xDVDrFQDuIh3kCwsthTCG"
       },
       "artists": [
+        {
+          "name": "Valent\u00edn Elizalde",
+          "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
+        },
         {
           "name": "El Komander",
           "url": "https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr"
         }
       ],
-      "duration_ms": 179052,
-      "name": "Mordidas en el Cuello",
-      "url": "https://open.spotify.com/track/6yJLay1ECrfAoywpjtB8EO"
+      "duration_ms": 168986,
+      "name": "Tengo Ganas",
+      "url": "https://open.spotify.com/track/0z6nU1AGlBNNn2cD6Bzon0"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Archivo Privado",
+        "url": "https://open.spotify.com/album/7uHF1rtc9LSIMa6gjrMqVG"
+      },
+      "artists": [
+        {
+          "name": "El Komander",
+          "url": "https://open.spotify.com/artist/2wC90WSKQd0BvdxJZ0mObr"
+        },
+        {
+          "name": "El Movimiento Alterado",
+          "url": "https://open.spotify.com/artist/30fa9LT7XVys8DcigD1k9x"
+        }
+      ],
+      "duration_ms": 229013,
+      "name": "Carteles Unidos",
+      "url": "https://open.spotify.com/track/5s1jaW59HgyU9RSv1z3UNY"
     }
   ],
   "unique_name": "This Is El Komander",

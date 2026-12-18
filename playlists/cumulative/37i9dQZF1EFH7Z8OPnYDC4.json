@@ -2275,6 +2275,28 @@
     },
     {
       "album": {
+        "name": "BBC Band - The Age Of Swing 2",
+        "url": "https://open.spotify.com/album/4PvNsEnMzzQecQ6aJevvwD"
+      },
+      "artists": [
+        {
+          "name": "BBC Band",
+          "url": "https://open.spotify.com/artist/3DFVflk6Wr5RrU8ZAUvNer"
+        },
+        {
+          "name": "Thierry Fisher",
+          "url": "https://open.spotify.com/artist/4IKlrW2YvGmbNtlxIT8Oct"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206720,
+      "name": "Eager Beaver",
+      "url": "https://open.spotify.com/track/4FbmnnpWu83OZXkLtbxbHW"
+    },
+    {
+      "album": {
         "name": "The Sweetest Swingin' Sounds Of No Strings",
         "url": "https://open.spotify.com/album/0EcIjwyUAwRP8Hvyc15bUN"
       },
@@ -2286,7 +2308,7 @@
       ],
       "date_added": "2024-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 143600,
       "name": "Eager Beaver",
       "url": "https://open.spotify.com/track/4waCfqopGKKwQz6tEcgL1W"

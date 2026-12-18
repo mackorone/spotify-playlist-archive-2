@@ -1,12 +1,12 @@
 {
   "description": "Let Japanese beats guide you into a calm and blissful evening. / \u5fc3\u5730\u3088\u3044\u591c\u3092\u904e\u3054\u3059\u305f\u3081\u306e\u65e5\u672c\u88fd\u30d3\u30fc\u30c8\u30b5\u30a6\u30f3\u30c9",
-  "num_followers": 36007,
+  "num_followers": 36040,
   "original_name": "Fujiyama Beats",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAB1/ha7oZZHNd50jbyf+13XPiFnd",
+  "snapshot_id": "AAAAANOSa61r8nnNhR7OjvooFsOSyM0n",
   "tracks": [
     {
       "added_at": "2026-11-15 14:02:32",
@@ -215,22 +215,18 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "Charkha",
-        "url": "https://open.spotify.com/album/31ouM4szIlnqPacpyqLpmM"
+        "name": "Contrast",
+        "url": "https://open.spotify.com/album/1UCeyBq2MJ7jjh7JG5IKMb"
       },
       "artists": [
         {
-          "name": "EVISBEATS",
-          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
-        },
-        {
-          "name": "Nagipan",
-          "url": "https://open.spotify.com/artist/6judDBSYKSSJENpZ83zoVS"
+          "name": "STUTS",
+          "url": "https://open.spotify.com/artist/0qC4CNzOUtgdmdVzRqCa1d"
         }
       ],
-      "duration_ms": 179318,
-      "name": "Charkha",
-      "url": "https://open.spotify.com/track/3liZ06vph05WBRvfHOBbeL"
+      "duration_ms": 219207,
+      "name": "Conflicted",
+      "url": "https://open.spotify.com/track/1JZqTki6yClAdFr7tVq4YY"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -255,18 +251,22 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "Contrast",
-        "url": "https://open.spotify.com/album/1UCeyBq2MJ7jjh7JG5IKMb"
+        "name": "Charkha",
+        "url": "https://open.spotify.com/album/31ouM4szIlnqPacpyqLpmM"
       },
       "artists": [
         {
-          "name": "STUTS",
-          "url": "https://open.spotify.com/artist/0qC4CNzOUtgdmdVzRqCa1d"
+          "name": "EVISBEATS",
+          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
+        },
+        {
+          "name": "Nagipan",
+          "url": "https://open.spotify.com/artist/6judDBSYKSSJENpZ83zoVS"
         }
       ],
-      "duration_ms": 219207,
-      "name": "Conflicted",
-      "url": "https://open.spotify.com/track/1JZqTki6yClAdFr7tVq4YY"
+      "duration_ms": 179318,
+      "name": "Charkha",
+      "url": "https://open.spotify.com/track/3liZ06vph05WBRvfHOBbeL"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -343,46 +343,6 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "Eyes Closed",
-        "url": "https://open.spotify.com/album/0thdFPy1sf2iLHQCcvcRui"
-      },
-      "artists": [
-        {
-          "name": "Leo Motta",
-          "url": "https://open.spotify.com/artist/6ugB87XnwqEwHL5s6ovPAP"
-        },
-        {
-          "name": "Toti Cisneros",
-          "url": "https://open.spotify.com/artist/2RzBTtaoFmXDvt5vP8lPYf"
-        }
-      ],
-      "duration_ms": 130533,
-      "name": "Eyes Closed",
-      "url": "https://open.spotify.com/track/0e7Zh5sczPvNV40Y9f5ujU"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
-        "name": "Beauty",
-        "url": "https://open.spotify.com/album/2xcLsKxQjmoGzRs0JVEWC0"
-      },
-      "artists": [
-        {
-          "name": "EVISBEATS",
-          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
-        },
-        {
-          "name": "Nagipan",
-          "url": "https://open.spotify.com/artist/6judDBSYKSSJENpZ83zoVS"
-        }
-      ],
-      "duration_ms": 155471,
-      "name": "Kurokami",
-      "url": "https://open.spotify.com/track/1sQP8aR3mzSVOhVdIQEhaB"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
         "name": "Stack Wave (feat. STUTS)",
         "url": "https://open.spotify.com/album/00n7OlFDIC3zpWOXmV2bAV"
       },
@@ -439,6 +399,46 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
+        "name": "Beauty",
+        "url": "https://open.spotify.com/album/2xcLsKxQjmoGzRs0JVEWC0"
+      },
+      "artists": [
+        {
+          "name": "EVISBEATS",
+          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
+        },
+        {
+          "name": "Nagipan",
+          "url": "https://open.spotify.com/artist/6judDBSYKSSJENpZ83zoVS"
+        }
+      ],
+      "duration_ms": 155471,
+      "name": "Kurokami",
+      "url": "https://open.spotify.com/track/1sQP8aR3mzSVOhVdIQEhaB"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
+        "name": "Eyes Closed",
+        "url": "https://open.spotify.com/album/0thdFPy1sf2iLHQCcvcRui"
+      },
+      "artists": [
+        {
+          "name": "Leo Motta",
+          "url": "https://open.spotify.com/artist/6ugB87XnwqEwHL5s6ovPAP"
+        },
+        {
+          "name": "Toti Cisneros",
+          "url": "https://open.spotify.com/artist/2RzBTtaoFmXDvt5vP8lPYf"
+        }
+      ],
+      "duration_ms": 130533,
+      "name": "Eyes Closed",
+      "url": "https://open.spotify.com/track/0e7Zh5sczPvNV40Y9f5ujU"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
         "name": "Sasanqua",
         "url": "https://open.spotify.com/album/0BMJ7h0QsY0wNSjsteLRSd"
       },
@@ -455,26 +455,6 @@
       "duration_ms": 134959,
       "name": "Sasanqua",
       "url": "https://open.spotify.com/track/08POPoMeYXmzyOnrxLQRlU"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
-        "name": "Smrti",
-        "url": "https://open.spotify.com/album/2caE10cf8sk85D86ROCnwZ"
-      },
-      "artists": [
-        {
-          "name": "EVISBEATS",
-          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
-        },
-        {
-          "name": "Kazuhiko Maeda",
-          "url": "https://open.spotify.com/artist/1bBgJ0Q6qVnnx23ZtpCSMZ"
-        }
-      ],
-      "duration_ms": 200109,
-      "name": "Smrti",
-      "url": "https://open.spotify.com/track/3sKJPbWulZzffOZXyfbPxd"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -515,6 +495,26 @@
       "duration_ms": 154883,
       "name": "North Wing",
       "url": "https://open.spotify.com/track/05kA0tTx15o8wx0vYqm251"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
+        "name": "Smrti",
+        "url": "https://open.spotify.com/album/2caE10cf8sk85D86ROCnwZ"
+      },
+      "artists": [
+        {
+          "name": "EVISBEATS",
+          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
+        },
+        {
+          "name": "Kazuhiko Maeda",
+          "url": "https://open.spotify.com/artist/1bBgJ0Q6qVnnx23ZtpCSMZ"
+        }
+      ],
+      "duration_ms": 200109,
+      "name": "Smrti",
+      "url": "https://open.spotify.com/track/3sKJPbWulZzffOZXyfbPxd"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -563,26 +563,6 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "Syn Fonia I",
-        "url": "https://open.spotify.com/album/0LprKxhCl7cBBkQHzBbWRU"
-      },
-      "artists": [
-        {
-          "name": "EVISBEATS",
-          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
-        },
-        {
-          "name": "Kazuhiko Maeda",
-          "url": "https://open.spotify.com/artist/1bBgJ0Q6qVnnx23ZtpCSMZ"
-        }
-      ],
-      "duration_ms": 228750,
-      "name": "Space Orgazm",
-      "url": "https://open.spotify.com/track/5BxPmRFKVf9bMGr2q9ZmEA"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
         "name": "Stem.\u200bt\u03b4pe",
         "url": "https://open.spotify.com/album/66hQk83LlSVTXX19sJw49S"
       },
@@ -619,18 +599,22 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "samurai champloo music record impression",
-        "url": "https://open.spotify.com/album/0OHuppyLVS3j98Joo5HMBS"
+        "name": "Syn Fonia I",
+        "url": "https://open.spotify.com/album/0LprKxhCl7cBBkQHzBbWRU"
       },
       "artists": [
         {
-          "name": "Force Of Nature",
-          "url": "https://open.spotify.com/artist/3y6EaAABBjwx6DGg2bEFrj"
+          "name": "EVISBEATS",
+          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
+        },
+        {
+          "name": "Kazuhiko Maeda",
+          "url": "https://open.spotify.com/artist/1bBgJ0Q6qVnnx23ZtpCSMZ"
         }
       ],
-      "duration_ms": 235900,
-      "name": "just forget",
-      "url": "https://open.spotify.com/track/39eGbf7GzXnepZKRJr8uoA"
+      "duration_ms": 228750,
+      "name": "Space Orgazm",
+      "url": "https://open.spotify.com/track/5BxPmRFKVf9bMGr2q9ZmEA"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -651,22 +635,18 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "\u6ce2\u7d0b",
-        "url": "https://open.spotify.com/album/2ehOsRK8RmkbK47XllQ8L8"
+        "name": "samurai champloo music record impression",
+        "url": "https://open.spotify.com/album/0OHuppyLVS3j98Joo5HMBS"
       },
       "artists": [
         {
-          "name": "EVISBEATS",
-          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
-        },
-        {
-          "name": "Nagipan",
-          "url": "https://open.spotify.com/artist/6judDBSYKSSJENpZ83zoVS"
+          "name": "Force Of Nature",
+          "url": "https://open.spotify.com/artist/3y6EaAABBjwx6DGg2bEFrj"
         }
       ],
-      "duration_ms": 189878,
-      "name": "\u6ce2\u7d0b",
-      "url": "https://open.spotify.com/track/4t3ll0AOpVc4wAUakoDEtT"
+      "duration_ms": 235900,
+      "name": "just forget",
+      "url": "https://open.spotify.com/track/39eGbf7GzXnepZKRJr8uoA"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -715,6 +695,26 @@
       "duration_ms": 154320,
       "name": "Ripples",
       "url": "https://open.spotify.com/track/3zOoTfA801wwUrYiOWOv2u"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
+        "name": "\u6ce2\u7d0b",
+        "url": "https://open.spotify.com/album/2ehOsRK8RmkbK47XllQ8L8"
+      },
+      "artists": [
+        {
+          "name": "EVISBEATS",
+          "url": "https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc"
+        },
+        {
+          "name": "Nagipan",
+          "url": "https://open.spotify.com/artist/6judDBSYKSSJENpZ83zoVS"
+        }
+      ],
+      "duration_ms": 189878,
+      "name": "\u6ce2\u7d0b",
+      "url": "https://open.spotify.com/track/4t3ll0AOpVc4wAUakoDEtT"
     },
     {
       "added_at": "2026-11-15 14:02:32",

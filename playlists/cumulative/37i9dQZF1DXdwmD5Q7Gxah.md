@@ -2,9 +2,9 @@
 
 ### [Lorem](https://open.spotify.com/playlist/37i9dQZF1DXdwmD5Q7Gxah)
 
-> sometimes i can be evil without even trying..\. sometimes i'm tryin\. cover: eilish constance <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack here\~</a>
+> sometimes i can be evil without even trying..\. sometimes i'm tryin\. cover: Faye wong <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack here\~</a>
 
-4,121 songs - 9 day 10 hr 15 min
+4,125 songs - 9 day 10 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1231,6 +1231,7 @@
 | [feel like home](https://open.spotify.com/track/5suIFrXr4gXhpEzFNjej85) | [Fousheé](https://open.spotify.com/artist/6trIghKwHRUyxwvm66HLHH) | [feel like home](https://open.spotify.com/album/0BHk06yY5omfqv47S1vF4O) | 2:40 | 2024-09-12 | 2025-01-18 |
 | [feel something](https://open.spotify.com/track/7JDWhC422Gtk1Bq0mL3OTC) | [Bea Miller](https://open.spotify.com/artist/1o2NpYGqHiCq7FoiYdyd1x) | [feel something](https://open.spotify.com/album/6qLQLAHnS54MLHY8wxXDX5) | 3:00 | 2019-07-30\* | 2020-07-31 |
 | [Feel The Real](https://open.spotify.com/track/3FDChZZUOTKZIZsGPYUnFK) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO) | [Ö](https://open.spotify.com/album/4RrsgnUbZIFTw42Apa8lXO) | 3:00 | 2026-03-27 | 2026-04-04 |
+| [Feel The Real](https://open.spotify.com/track/7GmGfqqQl9PlZ7IXxwG1qt) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO), [Rogê](https://open.spotify.com/artist/2qLU3VUpp3uV2Oyf786FC3), [Beck](https://open.spotify.com/artist/3vbKDsSS70ZX9D2OcvbZmS) | [Ö.2](https://open.spotify.com/album/5IiKbGIQXNpyGyODDwUb0l) | 4:03 | 2026-12-18 |  |
 | [feel your love <3](https://open.spotify.com/track/6f4zOGeP0rbjxpP3aeLCRB) | [DJ Suzy](https://open.spotify.com/artist/5RyMh1IvhH3f3mKNItWdMc) | [Digital girl](https://open.spotify.com/album/1WaLWK5ZcxZVSPYy7GAdtY) | 3:44 | 2024-08-09 | 2024-09-07 |
 | [Feeling Good Today](https://open.spotify.com/track/5AmBayKvA8e1HdhintEELx) | [Faye Webster](https://open.spotify.com/artist/5szilpXHcwOqnyKLqGco5j) | [Feeling Good Today](https://open.spotify.com/album/0iQLhH3cu8txsiJOTt3bzR) | 1:26 | 2024-02-09 | 2024-03-16 |
 | [Feeling Lonely](https://open.spotify.com/track/5uIRujGRZv5t4fGKkUTv4n) | [boy pablo](https://open.spotify.com/artist/7wbkl3zgDZEoZer357mVIw) | [Soy Pablo](https://open.spotify.com/album/1lESM5Y1VAvrCLEgLmyfOw) | 3:17 | 2020-05-12 | 2020-05-29 |
@@ -2674,7 +2675,7 @@
 | [Paper Cup](https://open.spotify.com/track/4lBztfjw0N2wc9dnVpXZ4S) | [dexter](https://open.spotify.com/artist/3bAdh9KH0kxlwrfz7Uh5Aa) | [Paper Cup](https://open.spotify.com/album/5LZTxhttQ5VoCwlSd5wpwQ) | 2:37 | 2021-10-26 | 2021-11-13 |
 | [paper doll](https://open.spotify.com/track/6bNg1NJzBC8HErlyiCJCYV) | [quinnie](https://open.spotify.com/artist/4aEuFytRb43SAgjchJDk5e) | [paper doll](https://open.spotify.com/album/10F8JH1StBCcOea8iSJwhS) | 3:15 | 2025-06-02 | 2025-07-19 |
 | [Paperbag Princess](https://open.spotify.com/track/4RIj2OJw9NR78glrn8J6x7) | [Yxngxr1](https://open.spotify.com/artist/2jwRHcdgkRhelYEMqndDKe) | [Paperbag Princess](https://open.spotify.com/album/54pTwmPD4RVPZipnxCk2VT) | 2:16 | 2021-12-10 | 2022-01-08 |
-| [Pardon My French](https://open.spotify.com/track/2MCb6Q5SJMt5eeIlwjOZd1) | [glaive](https://open.spotify.com/artist/4cJKDGSv4Dz9QycXYmo565) | [Pardon My French](https://open.spotify.com/album/0GrLPSKR93bDtQcU1dgeJV) | 3:11 | 2026-11-20 |  |
+| [Pardon My French](https://open.spotify.com/track/2MCb6Q5SJMt5eeIlwjOZd1) | [glaive](https://open.spotify.com/artist/4cJKDGSv4Dz9QycXYmo565) | [Pardon My French](https://open.spotify.com/album/0GrLPSKR93bDtQcU1dgeJV) | 3:11 | 2026-11-20 | 2026-12-18 |
 | [Part of Me](https://open.spotify.com/track/2yRlcQn3yUqseUYHw2XzNZ) | [Healy](https://open.spotify.com/artist/2Yhge9MsE7qKcV0eWsuuHM) | [Tungsten](https://open.spotify.com/album/0iE10xMwLrtzB0fS5Pq5Ic) | 3:21 | 2021-01-13 | 2022-03-11 |
 | [Part Of The Band](https://open.spotify.com/track/79vEv8zqy9tLYsTxxkXHXq) | [The 1975](https://open.spotify.com/artist/3mIj9lX2MWuHmhNCA7LSCW) | [Part Of The Band](https://open.spotify.com/album/4B8N7qve3H2cNQux3vqywM) | 4:20 | 2022-07-07 | 2022-08-20 |
 | [particule](https://open.spotify.com/track/6HWAQ1RfNaP1fpKw4l4AoS) | [miki](https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6) | [particule](https://open.spotify.com/album/2KMjA471yV4sjCUzIZYPYM) | 2:59 | 2025-07-11 | 2026-02-07 |
@@ -3266,6 +3267,7 @@
 | [spearmint](https://open.spotify.com/track/7JKv0qkYYjv50LaQ9fMUlz) | [girlsweetvoiced](https://open.spotify.com/artist/5pQD8yR8sjmxwgZfLnZzmT) | [spearmint / slowbird](https://open.spotify.com/album/4tftppkkQemA0l7tGLFXk3) | 2:31 | 2025-11-14 | 2026-04-11 |
 | [Special](https://open.spotify.com/track/0wM1iycAaTB0BTWQa06POl) | [Chloe Lilac](https://open.spotify.com/artist/2CUeVZl8E9ouggdBhyclFx) | [Special](https://open.spotify.com/album/7r7bjZFZfU4owXBYBBlZJD) | 3:41 | 2019-10-11 | 2019-11-14 |
 | [Special](https://open.spotify.com/track/7HWDQfrQvnAXp5Xk29xqh7) | [dexter in the newsagent](https://open.spotify.com/artist/3bAdh9KH0kxlwrfz7Uh5Aa) | [Special](https://open.spotify.com/album/0XFMxuZD5kbRlBSP5UZI8h) | 3:14 | 2025-06-21 | 2025-11-07 |
+| [special](https://open.spotify.com/track/4R64RFmQTmzbxIvPeApeQ3) | [Ella Woolsey](https://open.spotify.com/artist/6ZA874uHCLTNsLGKVUdbB9) | [special](https://open.spotify.com/album/1BMBKtNzFZVRAcFv65Qsuo) | 2:43 | 2026-12-18 |  |
 | [special](https://open.spotify.com/track/06pGjykKy9y55C5o9Unk0p) | [strongboi](https://open.spotify.com/artist/2ygluM9w0lmulZrMJ1pI0i) | [special](https://open.spotify.com/album/18xLIvrq9zSmW3UljQgxKj) | 2:18 | 2025-05-30 | 2026-02-07 |
 | [SPEED DEMON](https://open.spotify.com/track/1QfO3h4g6GZvvg6HTQlXiu) | [Lucy Bedroque](https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O) | [SPEED DEMON / WHITEHORSEMANNEQUIN](https://open.spotify.com/album/60lw1wW9N8IBzi9nebdiCW) | 2:25 | 2026-08-21 | 2026-12-04 |
 | [Speed Drive \(From Barbie The Album\)](https://open.spotify.com/track/5VxmI3IdgAxWVvUnJoLuY2) | [Charli XCX](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5) | [Speed Drive \(From Barbie The Album\)](https://open.spotify.com/album/6MLx7SZjcmMHNUJc1Tcir0) | 1:57 | 2023-06-30 | 2023-10-03 |
@@ -3446,6 +3448,7 @@
 | [Superstar](https://open.spotify.com/track/1i5x7b2IgzcD5yzlCYFqeC) | [Richard Orofino](https://open.spotify.com/artist/3xXUZ2bPGudLudm2eBE7I0) | [Superstar](https://open.spotify.com/album/0VhzPZfo4r4m1typH5Y2v9) | 2:21 | 2022-07-27 | 2022-08-18 |
 | [Supplier!](https://open.spotify.com/track/7hsUgZdfC4j8sqskVr4DUH) | [Crisaunt](https://open.spotify.com/artist/0cuIIYEWDS7V1iBl65NtL6) | [Supplier!](https://open.spotify.com/album/33ElCjoNIgH95UPjR3yw2c) | 2:07 | 2020-05-08 | 2020-08-21 |
 | [Sure](https://open.spotify.com/track/6gE07whLj5Zis7MnL2Q4nm) | [Hatchie](https://open.spotify.com/artist/3d7MqowTZa2bC5iy1JXLLt) | [Sure](https://open.spotify.com/album/4YDaXqdjZQMJQ0RIBEGlcg) | 4:09 | 2019-07-30\* | 2019-09-06 |
+| [Sure Gets Old](https://open.spotify.com/track/5Vj4GkHCDZBcBoPtBKOPdr) | [glaive](https://open.spotify.com/artist/4cJKDGSv4Dz9QycXYmo565) | [Sure Gets Old](https://open.spotify.com/album/368yGCKFGnMeKYDt3ZYIeW) | 2:02 | 2026-12-18 |  |
 | [Surf](https://open.spotify.com/track/1kwnxJNVl7cwcU98RvMBaR) | [Mac Miller](https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U) | [Circles](https://open.spotify.com/album/5sY6UIQ32GqwMLAfSNEaXb) | 5:30 | 2021-03-26 | 2021-08-14 |
 | [Surface Tension](https://open.spotify.com/track/2jWo9fuy8in7gRapXIrGPs) | [Genevieve Stokes](https://open.spotify.com/artist/2uaMjmR0IE0K3oKTQrNZVQ) | [Surface Tension](https://open.spotify.com/album/2tWEANCJck77nNSU5XPmuo) | 3:26 | 2020-05-01 | 2021-03-06 |
 | [Surfer Girl \- Remastered 2001](https://open.spotify.com/track/1AJ5F0FMTC3yFU3ocjy1gE) | [The Beach Boys](https://open.spotify.com/artist/3oDbviiivRWhXwIE8hxkVV) | [Surfer Girl \(Remastered\)](https://open.spotify.com/album/1AhsZr98dNCfhO1XC4Ht7C) | 2:28 | 2022-08-17 | 2022-08-25 |
@@ -4128,6 +4131,7 @@
 | [‎twenty20](https://open.spotify.com/track/0h2WvTmqrTkptGRUEYJxGr) | [maxime.](https://open.spotify.com/artist/4jd8Wp3Os5tXFV0NYm1570) | [‎twenty20](https://open.spotify.com/album/5cPLoiHXHsbm7BRrCqebB3) | 3:08 | 2020-07-18 | 2020-07-31 |
 | [⁠The Ghost of Her Smile](https://open.spotify.com/track/56Q8UTxYRhMu1YaF3wW9GG) | [Daniel Avery](https://open.spotify.com/artist/1EULJuDFWpZ9xg4YwtUGGt), [Julie Dawson](https://open.spotify.com/artist/1TzJp2tHjwJG5CZKPWGBIL) | [The Ghost of Her Smile](https://open.spotify.com/album/1eqB2GZ3j5ElZdXHUctKOB) | 3:40 | 2025-10-17 | 2025-11-01 |
 | [⁠Wildfire](https://open.spotify.com/track/3V7Hl03AvjE96bo66GRwK8) | [Wasia Project](https://open.spotify.com/artist/7poQNrOwZoUcoqihg4Xex0) | [Nocturne](https://open.spotify.com/album/3BhBjyJdYkJXBiAJeBV8bC) | 4:56 | 2026-09-18 |  |
+| [不無非](https://open.spotify.com/track/1GpPvnWbKUWAGxrNaJ3kDs) | [Faye Wong](https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp) | [是名王菲](https://open.spotify.com/album/6Kn6EW0c75Og1hkaN86Mxy) | 4:01 | 2026-12-18 |  |
 | [声](https://open.spotify.com/track/2NNFiHgLUutYTLVAvX4JKv) | [Hitsujibungaku](https://open.spotify.com/artist/6S8w5rLsEwjN21jQeRES0n) | [声](https://open.spotify.com/album/77TillEqpsV1N8P2dRBRCc) | 4:23 | 2025-01-23 | 2025-04-05 |
 
 \*This playlist was first scraped on 2019-07-30. Prior content cannot be recovered.

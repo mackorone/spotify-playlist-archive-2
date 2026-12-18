@@ -4,7 +4,7 @@
 
 > Frisse Nederlandse pop\. Cover: Brace
 
-1,574 songs - 3 day 3 hr 19 min
+1,575 songs - 3 day 3 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -961,7 +961,7 @@
 | [Naarden\-Bussum](https://open.spotify.com/track/6qDIQSFrdPIdXJG8EhTt6m) | [LOE.](https://open.spotify.com/artist/1eDoSNvWLwNIhkw3oIml2R) | [eenwieler](https://open.spotify.com/album/31W1rmurzXZ9TxDHPD6tn6) | 2:53 | 2026-10-28 |  |
 | [Nachtregen](https://open.spotify.com/track/18P9LX6bCq6wLLH9bqKx10) | [Metejoor](https://open.spotify.com/artist/7hdCH3dJ27WvUbo00gAMwE) | [Nachtregen](https://open.spotify.com/album/2ziSzJWGO57AZXW05zkOJi) | 3:20 | 2025-09-11 | 2025-10-03 |
 | [Nachtzuster](https://open.spotify.com/track/5MeVW2Ao6F9wepl10Sy86g) | [JASHA](https://open.spotify.com/artist/4viTemJKI4Rl9OzQJ8iGVL) | [Nachtzuster](https://open.spotify.com/album/6Uq4DMxPlVWisf9dBXu99c) | 2:17 | 2026-03-19 | 2026-05-15 |
-| [nari](https://open.spotify.com/track/4t8pC46YO3f9mP8PMhHsJw) | [KATNUF](https://open.spotify.com/artist/4xDh11zptvPADSQxvbiClo) | [49](https://open.spotify.com/album/7k7sdwAHlpqWW9fmxmn6w6) | 2:19 | 2026-09-03 |  |
+| [nari](https://open.spotify.com/track/4t8pC46YO3f9mP8PMhHsJw) | [KATNUF](https://open.spotify.com/artist/4xDh11zptvPADSQxvbiClo) | [49](https://open.spotify.com/album/7k7sdwAHlpqWW9fmxmn6w6) | 2:19 | 2026-09-03 | 2026-12-18 |
 | [Natte Sokken](https://open.spotify.com/track/0r7OKtASHgUrcN729hlyGG) | [Mick Spek](https://open.spotify.com/artist/23mbvDIZJjSK4y4KhwlnHi) | [Natte Sokken](https://open.spotify.com/album/63SdwuBDCszhla1DrW7pVh) | 2:43 | 2024-02-29 | 2024-03-22 |
 | [Naïef](https://open.spotify.com/track/5p78CX7uVPoy6FOQpRbcyp) | [Ceder](https://open.spotify.com/artist/4m9BUPqIW7bFZqYVh9rcDd) | [Naïef](https://open.spotify.com/album/0LrADygADgUIYkEKaDbCon) | 2:18 | 2026-02-12 | 2026-04-24 |
 | [Neem Het Dan Terug](https://open.spotify.com/track/4wUlyyKkDIFiqWnAMt9nob) | [jet van der steen](https://open.spotify.com/artist/60bPC311AlvVdIzqQZyeHo) | [Neem Het Dan Terug](https://open.spotify.com/album/2IDr4joV1YC6rivjvCACtg) | 2:50 | 2025-04-17 | 2025-05-23 |
@@ -1106,6 +1106,7 @@
 | [Perfect](https://open.spotify.com/track/5II9sxBAPumEcpYQ3azCcT) | [Quessswho](https://open.spotify.com/artist/4Q23rm8jYyd2ft6Cm1MhwJ) | [Perfect](https://open.spotify.com/album/1PyesUCvtqfk5Jq4jSoq6D) | 3:02 | 2023-02-23 | 2023-03-18 |
 | [Perfect Voor Mij](https://open.spotify.com/track/5pkPQQaYEoHbSnVQoVbXs6) | [Danique](https://open.spotify.com/artist/6ihYEkLlAWkafYVAvEkMd0) | [Perfect Voor Mij](https://open.spotify.com/album/0jUWx66cMwXl4l7gDDgZIS) | 3:00 | 2024-12-12 | 2025-03-14 |
 | [Pijnstiller](https://open.spotify.com/track/11wW1i3hmPCBO49XNgxcHx) | [Suzan & Freek](https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh) | [Pijnstiller](https://open.spotify.com/album/4o6Q9UNplVun5nsP2FRRvt) | 2:51 | 2026-10-01 |  |
+| [Pixels](https://open.spotify.com/track/49R4NFzCA6D10nx4fqdv68) | [Lien](https://open.spotify.com/artist/6KkwDJQvbq31soCAxaOOuW) | [Pixels](https://open.spotify.com/album/4zNayCFqsADZZnZ23un8AO) | 2:58 | 2026-12-17 |  |
 | [Plaatje](https://open.spotify.com/track/1RCxak1HohZMPlZMFaeg63) | [Maks](https://open.spotify.com/artist/0s350tLzNbk3Vj7rwZHXSI) | [Plaatje](https://open.spotify.com/album/68NmDfErCwLSWNbsIkHo5Q) | 2:32 | 2023-06-29 | 2023-09-22 |
 | [Plaats Delict](https://open.spotify.com/track/6fyr7vZ3O3GKeUpuoLfnbg) | [Snelle](https://open.spotify.com/artist/3E31HqA00iCX9nRhesw6LD) | [Binnenspiegel](https://open.spotify.com/album/2ANcQk5JnfSECKKOt8hdtR) | 2:20 | 2026-08-06 | 2026-10-16 |
 | [Plan B](https://open.spotify.com/track/6cZNZFoP6zlMdqpOjyt15N) | [Van Den Hil](https://open.spotify.com/artist/5P5E6jVSNpreJUSWRJNjcl) | [Plan B](https://open.spotify.com/album/198gEH3NTgiHknrfHvSENC) | 2:30 | 2025-01-06 | 2025-03-14 |

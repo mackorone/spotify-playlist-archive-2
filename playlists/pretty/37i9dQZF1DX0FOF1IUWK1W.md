@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0FOF1IUWK1W.md) - [plain]
 
 > PEDRO SAMPAIO, Mc Iguinho Ct, Gordinho Bolado, MC Marsha e os maiores hits do país\. O que tá bombando tá aqui.
 
-[Spotify](https://open.spotify.com/user/spotify) - 8,705,485 likes - 50 songs - 3 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 8,705,372 likes - 50 songs - 3 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0FOF1IUWK1W.md) - [plain]
 | 49 | [Famoso Ímã \| O poderoso chatão](https://open.spotify.com/track/22bl3LPkCHQSBhCAdw8Jwk) | [Mc Lele JP](https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY), [Mc Poze do Rodo](https://open.spotify.com/artist/28ie4NNTa2VW2QV4Zray8M), [MC Leozinho ZS](https://open.spotify.com/artist/6VyttZwyEMGBl90oGdKCB8), [DJ GORDINHO DA VF](https://open.spotify.com/artist/2isWi9fP3idxCaGPPEelEQ) | [Famoso Ímã \| O poderoso chatão](https://open.spotify.com/album/1nJFHpaSmVAKbLMrzWOdwz) | 3:37 |
 | 50 | [Menos Foco Mais Ansiedade \(Ce Ta Nervosa\)](https://open.spotify.com/track/5ooFbBHL6xleehCpWACc9M) | [dj andreoli](https://open.spotify.com/artist/6Y7e2jet1yvaymbzwOn4Fa), [Mc Jacaré](https://open.spotify.com/artist/6qrqAYlS6lUj2BVXax7SZW), [MC Ryan SP](https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY), [ZANOLINI](https://open.spotify.com/artist/1wMfs3UxnvluH33Wfgieuc), [Mc Lele JP](https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY), [MC LUUKY](https://open.spotify.com/artist/70jpkgy5oGT4YjaGFpCpk7) | [Menos Foco Mais Ansiedade \(Ce Ta Nervosa\)](https://open.spotify.com/album/0w8Phtwh4NyFUApTSAQQDL) | 3:54 |
 
-Snapshot ID: `AAAAANHCqIi+pgKaP2GEMc9aQVf/JNmM`
+Snapshot ID: `AAAAAHwR7Ml32Z6hpycJ6/LJXZXZMb2c`

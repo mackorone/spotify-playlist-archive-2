@@ -2,9 +2,9 @@
 
 ### [Best Life](https://open.spotify.com/playlist/37i9dQZF1DWYVURwQHUqnN)
 
-> Photo : Vacra x GIMS
+> Photo : Le Crime x GIMS
 
-692 songs - 1 day 7 hr 41 min
+693 songs - 1 day 7 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -288,7 +288,7 @@
 | [Jamais trop](https://open.spotify.com/track/1TS2H4EgnFuNENRWcckuIP) | [1D1R](https://open.spotify.com/artist/4xTTjdhKC6SxsxKwPXMuKN) | [TALAL](https://open.spotify.com/album/4CwmOmzQRDheNeehHE24CI) | 2:42 | 2026-07-30 | 2026-11-13 |
 | [Je pète les plombs](https://open.spotify.com/track/3cO1eQbsIOXT6w9x0vXLNZ) | [Jul](https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy) | [Rien à prouver](https://open.spotify.com/album/1vr3ksphBtGJqiYQW1B9D9) | 3:26 | 2026-12-03 |  |
 | [Je remplace mes exs](https://open.spotify.com/track/3QSTzAm336llccLmSrdqzI) | [TK](https://open.spotify.com/artist/5vnUF9uAL0ly7qw25ERLuC), [Zaho](https://open.spotify.com/artist/0vN920jukdAbErvjo2OJ2o) | [Je remplace mes exs](https://open.spotify.com/album/1JCfwbRtYqlTF6sQChqcuM) | 2:53 | 2023-09-28 | 2023-10-13 |
-| [Je reste seul](https://open.spotify.com/track/3oCciZWVkoP9y5xkzyeoi9) | [Nada](https://open.spotify.com/artist/3ITEeeUF199eEtg4xg3mzB) | [Je reste seul](https://open.spotify.com/album/1P4fMDWMaJrXGUPeoG3exx) | 2:58 | 2026-11-05 |  |
+| [Je reste seul](https://open.spotify.com/track/3oCciZWVkoP9y5xkzyeoi9) | [Nada](https://open.spotify.com/artist/3ITEeeUF199eEtg4xg3mzB) | [Je reste seul](https://open.spotify.com/album/1P4fMDWMaJrXGUPeoG3exx) | 2:58 | 2026-11-05 | 2026-12-18 |
 | [Je suis fait pour...](https://open.spotify.com/track/1kjLlReX2NFewL9gwgdFot) | [Jul](https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy) | [Inarrêtable](https://open.spotify.com/album/3txmBSGHr4m3ybYbwV0BPM) | 3:18 | 2024-12-05 | 2025-04-11 |
 | [Je suis love](https://open.spotify.com/track/2PrfuPBFj26EHrnN4ZIzzM) | [Jul](https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy), [Naza](https://open.spotify.com/artist/7xNYY1Zkb1vks5m9ATlJok), [SALIMA CHICA](https://open.spotify.com/artist/0K27AaIekeMBOznvvoVstw) | [TP sur TP](https://open.spotify.com/album/0QVdVUGfsa967bG0cU6Xfo) | 3:42 | 2025-12-04 | 2026-05-15 |
 | [Jetlag](https://open.spotify.com/track/5biBEW7ojAc0dghcgNQZ8G) | [Many Santana](https://open.spotify.com/artist/3rCZ4fFIVhGxQHg3UwizcJ) | [PHÉNOMÈNE](https://open.spotify.com/album/5VWPTxVIl629QUZpleVqcy) | 2:43 | 2024-12-05 | 2025-01-10 |
@@ -532,6 +532,7 @@
 | [Qué Miras Bobo](https://open.spotify.com/track/69V8EffxZePjssPL4h7x87) | [Soolking](https://open.spotify.com/artist/0GgY7hjMoGDsX8ZDe2mwds) | [Qué Miras Bobo](https://open.spotify.com/album/5StZFX7RwMBri67KR13OF6) | 2:30 | 2025-02-06 | 2025-04-25 |
 | [RAP CONSCIENT](https://open.spotify.com/track/2Hj3OjF1QTf8uqHb5C7ArK) | [HOUDI](https://open.spotify.com/artist/0E9vzecg75Thz2ekrGIaF6) | [RAP CONSCIENT](https://open.spotify.com/album/3AIpkvssKn09gqJpEPXdDG) | 2:16 | 2024-06-27 | 2024-07-19 |
 | [RATATA](https://open.spotify.com/track/4tGZCW0Ik3wASPyZXVjZQo) | [Genezio](https://open.spotify.com/artist/0PcU18DNfkn3pmbjy5yMFz), [GIMS](https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK) | [RATATA](https://open.spotify.com/album/22dlDdmFV7p4UaFso2PhHo) | 3:04 | 2025-11-13 | 2026-02-06 |
+| [Red Flag](https://open.spotify.com/track/1IUMgQ2DGaVr2xk0EWTpn7) | [Le Crime](https://open.spotify.com/artist/00edlcHg3ILdHtrYL54bxX), [GIMS](https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK) | [Red Flag](https://open.spotify.com/album/3VgbowH3vjtKuJzDNlTrDa) | 2:21 | 2026-12-17 |  |
 | [Red flag](https://open.spotify.com/track/5nscdqclMch8bJcofelBXl) | [Missan](https://open.spotify.com/artist/5bpoMhoeJ19sJSuELfgWMk), [TK](https://open.spotify.com/artist/5vnUF9uAL0ly7qw25ERLuC) | [Red flag](https://open.spotify.com/album/1DSxsF4IyMBelq0IXloBas) | 2:40 | 2026-01-08 | 2026-04-03 |
 | [Rek](https://open.spotify.com/track/4QCBVk0hoDdy9Hukn7r6fF) | [Saaro](https://open.spotify.com/artist/7EhNT3E3h56XbuohaGE0Z1) | [Rek](https://open.spotify.com/album/1332zGUkyb6h12VzbhPdS4) | 2:43 | 2026-09-10 | 2026-10-16 |
 | [Remontada \(feat\. Leto\)](https://open.spotify.com/track/1uLESz9GPo9f3kKyf9Us8M) | [Mister You](https://open.spotify.com/artist/74YbW6s8CZdaYLxJU9HeS7), [Art de rue](https://open.spotify.com/artist/1b27lFoOmpecfaxZGgprtA), [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Remontada \(feat\. Leto\)](https://open.spotify.com/album/3G83RKl9LzD6JEfzBhzCU2) | 2:43 | 2024-06-20 | 2024-07-27 |

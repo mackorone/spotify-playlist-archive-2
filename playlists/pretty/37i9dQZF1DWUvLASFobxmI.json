@@ -1,12 +1,12 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as. Los Rojos en portada.",
-  "num_followers": 533094,
+  "num_followers": 533092,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIbtmPvbtQMRvJzeewv32TLYHigX",
+  "snapshot_id": "AAAAAHRQcuem76YhIecYtMmOrZFbAOly",
   "tracks": [
     {
       "added_at": "2026-12-12 00:38:51",
@@ -715,22 +715,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Me Dicen El Doble R",
-        "url": "https://open.spotify.com/album/0EMqsYYDJqiGlEgzzirzJH"
-      },
-      "artists": [
-        {
-          "name": "Los Alegres Del Barranco",
-          "url": "https://open.spotify.com/artist/2TSslwx9J30KElgEr68sdv"
-        }
-      ],
-      "duration_ms": 215350,
-      "name": "Me Dicen El Doble R",
-      "url": "https://open.spotify.com/track/1OzU0xDMGgOrSPtWS2Q2Sv"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Dulce Amargo",
         "url": "https://open.spotify.com/album/0xw1ObVPQtZLK3NLNVDlGZ"
       },
@@ -743,6 +727,22 @@
       "duration_ms": 129802,
       "name": "TREMENDA",
       "url": "https://open.spotify.com/track/3yaA1F3bvFbZyx5db6fm5M"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "Me Dicen El Doble R",
+        "url": "https://open.spotify.com/album/0EMqsYYDJqiGlEgzzirzJH"
+      },
+      "artists": [
+        {
+          "name": "Los Alegres Del Barranco",
+          "url": "https://open.spotify.com/artist/2TSslwx9J30KElgEr68sdv"
+        }
+      ],
+      "duration_ms": 215350,
+      "name": "Me Dicen El Doble R",
+      "url": "https://open.spotify.com/track/1OzU0xDMGgOrSPtWS2Q2Sv"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -799,22 +799,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Siempre Para Arriba",
-        "url": "https://open.spotify.com/album/2AYsMgvFIUXHULXjTOFfuz"
-      },
-      "artists": [
-        {
-          "name": "Los Tigres Del Norte",
-          "url": "https://open.spotify.com/artist/3hYtANQYrE6pd2PbtEyTIy"
-        }
-      ],
-      "duration_ms": 194306,
-      "name": "Siempre Para Arriba",
-      "url": "https://open.spotify.com/track/6aOxAL1cgF3ar7Z7ZBFcl5"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Disco Duro",
         "url": "https://open.spotify.com/album/5mcdCvSBMJEYFqAfMqTpkg"
       },
@@ -831,6 +815,22 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
+        "name": "Siempre Para Arriba",
+        "url": "https://open.spotify.com/album/2AYsMgvFIUXHULXjTOFfuz"
+      },
+      "artists": [
+        {
+          "name": "Los Tigres Del Norte",
+          "url": "https://open.spotify.com/artist/3hYtANQYrE6pd2PbtEyTIy"
+        }
+      ],
+      "duration_ms": 194306,
+      "name": "Siempre Para Arriba",
+      "url": "https://open.spotify.com/track/6aOxAL1cgF3ar7Z7ZBFcl5"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
         "name": "The Gemeliza",
         "url": "https://open.spotify.com/album/2UTATs0QPurLuoLmbqOFlM"
       },
@@ -843,6 +843,26 @@
       "duration_ms": 145595,
       "name": "Chamba Chamba",
       "url": "https://open.spotify.com/track/1rZjkFYjU8FnPaki0aJ4vf"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "Bien Positivo",
+        "url": "https://open.spotify.com/album/22n1PzVQeJfjouj4bkU9YG"
+      },
+      "artists": [
+        {
+          "name": "Grupo Primer Grado",
+          "url": "https://open.spotify.com/artist/3eRCLeO8w7xvvg1o39acC7"
+        },
+        {
+          "name": "Linea M",
+          "url": "https://open.spotify.com/artist/0HwIz0sUkYsV0nFuKfC2V3"
+        }
+      ],
+      "duration_ms": 153586,
+      "name": "Bien Positivo",
+      "url": "https://open.spotify.com/track/3fT487dNhFYz3kzgfW5n1Z"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -879,26 +899,6 @@
       "duration_ms": 180052,
       "name": "Caf\u00e9 de Talega",
       "url": "https://open.spotify.com/track/4Z0AdTuipXmOGr3fTHeyOW"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
-        "name": "Bien Positivo",
-        "url": "https://open.spotify.com/album/22n1PzVQeJfjouj4bkU9YG"
-      },
-      "artists": [
-        {
-          "name": "Grupo Primer Grado",
-          "url": "https://open.spotify.com/artist/3eRCLeO8w7xvvg1o39acC7"
-        },
-        {
-          "name": "Linea M",
-          "url": "https://open.spotify.com/artist/0HwIz0sUkYsV0nFuKfC2V3"
-        }
-      ],
-      "duration_ms": 153586,
-      "name": "Bien Positivo",
-      "url": "https://open.spotify.com/track/3fT487dNhFYz3kzgfW5n1Z"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -967,18 +967,18 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Desde El Ensayo Vol.1",
-        "url": "https://open.spotify.com/album/020HUblc2diWXTsCKgPrBn"
+        "name": "Clean Hats",
+        "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
       },
       "artists": [
         {
-          "name": "Grupo Recluta",
-          "url": "https://open.spotify.com/artist/2Dlvgi70UoJJicfKgoW5Vo"
+          "name": "Grupo Exclusivo",
+          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
         }
       ],
-      "duration_ms": 182917,
-      "name": "Desv\u00e9late conmigo",
-      "url": "https://open.spotify.com/track/0OjdgenD6rcxEt7quScAyc"
+      "duration_ms": 257927,
+      "name": "Clean Hats",
+      "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -999,6 +999,22 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
+        "name": "Desde El Ensayo Vol.1",
+        "url": "https://open.spotify.com/album/020HUblc2diWXTsCKgPrBn"
+      },
+      "artists": [
+        {
+          "name": "Grupo Recluta",
+          "url": "https://open.spotify.com/artist/2Dlvgi70UoJJicfKgoW5Vo"
+        }
+      ],
+      "duration_ms": 182917,
+      "name": "Desv\u00e9late conmigo",
+      "url": "https://open.spotify.com/track/0OjdgenD6rcxEt7quScAyc"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
         "name": "Como Te Extra\u00f1o Mi Amor",
         "url": "https://open.spotify.com/album/4UIkqjWTrgOx2XMupXypX3"
       },
@@ -1011,22 +1027,6 @@
       "duration_ms": 186333,
       "name": "Como Te Extra\u00f1o Mi Amor",
       "url": "https://open.spotify.com/track/7Kd9k8nYPq0RXT5rHu1JpY"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
-        "name": "Clean Hats",
-        "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
-      },
-      "artists": [
-        {
-          "name": "Grupo Exclusivo",
-          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
-        }
-      ],
-      "duration_ms": 257927,
-      "name": "Clean Hats",
-      "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -1175,22 +1175,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Reconectarme",
-        "url": "https://open.spotify.com/album/1ujXy9iFbpDEF34zKYbSVW"
-      },
-      "artists": [
-        {
-          "name": "Equipo HC",
-          "url": "https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ"
-        }
-      ],
-      "duration_ms": 136915,
-      "name": "Vida de Rockstar",
-      "url": "https://open.spotify.com/track/3fWXbatRWjTInoLpPu8bNS"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "PELIBLACK",
         "url": "https://open.spotify.com/album/0Ytf6G19OsC3e8PQWtkRwN"
       },
@@ -1203,6 +1187,22 @@
       "duration_ms": 113824,
       "name": "PELIBLACK",
       "url": "https://open.spotify.com/track/3Sm7LzlMDOR19M9IH6zibS"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "Reconectarme",
+        "url": "https://open.spotify.com/album/1ujXy9iFbpDEF34zKYbSVW"
+      },
+      "artists": [
+        {
+          "name": "Equipo HC",
+          "url": "https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ"
+        }
+      ],
+      "duration_ms": 136915,
+      "name": "Vida de Rockstar",
+      "url": "https://open.spotify.com/track/3fWXbatRWjTInoLpPu8bNS"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -1311,22 +1311,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Corridos Finos",
-        "url": "https://open.spotify.com/album/1QeHQEgRN7m6BAiN2Psbjn"
-      },
-      "artists": [
-        {
-          "name": "Pantera De Culiacan Sinaloa",
-          "url": "https://open.spotify.com/artist/0mRXQOJkMRuEgfF345LOZ0"
-        }
-      ],
-      "duration_ms": 201588,
-      "name": "Hombre Fino",
-      "url": "https://open.spotify.com/track/1CuiV3l0UfTTRRViPwAm3r"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Todo Que Ver",
         "url": "https://open.spotify.com/album/1KpxgjaggPGNYyqVhDJ58e"
       },
@@ -1343,6 +1327,22 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
+        "name": "Corridos Finos",
+        "url": "https://open.spotify.com/album/1QeHQEgRN7m6BAiN2Psbjn"
+      },
+      "artists": [
+        {
+          "name": "Pantera De Culiacan Sinaloa",
+          "url": "https://open.spotify.com/artist/0mRXQOJkMRuEgfF345LOZ0"
+        }
+      ],
+      "duration_ms": 201588,
+      "name": "Hombre Fino",
+      "url": "https://open.spotify.com/track/1CuiV3l0UfTTRRViPwAm3r"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
         "name": "Arreando La Mula",
         "url": "https://open.spotify.com/album/2x26HGEeH9nmBf7LBKxYJb"
       },
@@ -1355,22 +1355,6 @@
       "duration_ms": 142805,
       "name": "Arreando La Mula",
       "url": "https://open.spotify.com/track/2BN0gS4aqT6yFywU0kezjj"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
-        "name": "FLOW ROCKSTAR",
-        "url": "https://open.spotify.com/album/5yhV4kzTrPhJV4qV2UbOzr"
-      },
-      "artists": [
-        {
-          "name": "Grupo Privado",
-          "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
-        }
-      ],
-      "duration_ms": 176610,
-      "name": "FLOW ROCKSTAR",
-      "url": "https://open.spotify.com/track/03iYAVW5ACzBlLp7TcuIdi"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -1403,6 +1387,22 @@
       "duration_ms": 185781,
       "name": "Millonario",
       "url": "https://open.spotify.com/track/0qZcNjtKS4bAJ7NllfVN4n"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "FLOW ROCKSTAR",
+        "url": "https://open.spotify.com/album/5yhV4kzTrPhJV4qV2UbOzr"
+      },
+      "artists": [
+        {
+          "name": "Grupo Privado",
+          "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
+        }
+      ],
+      "duration_ms": 176610,
+      "name": "FLOW ROCKSTAR",
+      "url": "https://open.spotify.com/track/03iYAVW5ACzBlLp7TcuIdi"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -1511,22 +1511,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Vida De Vago / Amor Sin Medida / El Rancho Donde Nac\u00ed (En Vivo)",
-        "url": "https://open.spotify.com/album/1cpnxdLagawUFnz6C3HE2l"
-      },
-      "artists": [
-        {
-          "name": "Geru y Su Legion 7",
-          "url": "https://open.spotify.com/artist/4BNrYSNWfcX7x10nmCpkch"
-        }
-      ],
-      "duration_ms": 420385,
-      "name": "Vida De Vago / Amor Sin Medida / El Rancho Donde Nac\u00ed - En Vivo",
-      "url": "https://open.spotify.com/track/2qnqXhsozhZVHj8FA7nNOy"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Desde El Patio Western Club Sesi\u00f3n 3",
         "url": "https://open.spotify.com/album/1wUTw7zZx4sNQ12NfH7Dux"
       },
@@ -1539,6 +1523,22 @@
       "duration_ms": 170769,
       "name": "Arrullo De Estrellas",
       "url": "https://open.spotify.com/track/6Q7eJAf0kiOv1rVY7R5eI8"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "Vida De Vago / Amor Sin Medida / El Rancho Donde Nac\u00ed (En Vivo)",
+        "url": "https://open.spotify.com/album/1cpnxdLagawUFnz6C3HE2l"
+      },
+      "artists": [
+        {
+          "name": "Geru y Su Legion 7",
+          "url": "https://open.spotify.com/artist/4BNrYSNWfcX7x10nmCpkch"
+        }
+      ],
+      "duration_ms": 420385,
+      "name": "Vida De Vago / Amor Sin Medida / El Rancho Donde Nac\u00ed - En Vivo",
+      "url": "https://open.spotify.com/track/2qnqXhsozhZVHj8FA7nNOy"
     },
     {
       "added_at": "2026-12-12 00:38:51",

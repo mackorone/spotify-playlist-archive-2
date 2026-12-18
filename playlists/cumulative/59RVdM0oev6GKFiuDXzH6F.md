@@ -4,7 +4,7 @@
 
 > Club tracks and dancefloor essentials\. The best floor fillers\. Change your living room to a nightclub with these tracks!
 
-1,251 songs - 2 day 16 hr 26 min
+1,252 songs - 2 day 16 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -209,6 +209,7 @@
 | [Colors Turn To Gray](https://open.spotify.com/track/3e8gIv71jSgr6sjS2SB3Hx) | [Robby East](https://open.spotify.com/artist/4PVHdWG0LtOCDDXo3Vh2yW), [Vanessa Arnolds](https://open.spotify.com/artist/2UPcqx6TGEp7GiSEF1ipxd) | [Colors Turn To Gray](https://open.spotify.com/album/7eeQglTd7txhtQgheYNdip) | 4:15 | 2024-12-05 |  |
 | [Come To Me](https://open.spotify.com/track/4898Zp4NxcjKZ5903PnFaw) | [Michael Phillip](https://open.spotify.com/artist/3xwa2Lz7e0R0wU0cNJUqji) | [Come To Me](https://open.spotify.com/album/4qPAV6hYNb9spEbAIvsWPq) | 3:54 | 2026-12-04 |  |
 | [Comin' Back](https://open.spotify.com/track/3u672pLueDfjhsLBvERzKh) | [Titus1](https://open.spotify.com/artist/4dCWLsP4fsgMjs3zcNq3TU) | [Comin' Back](https://open.spotify.com/album/3HtrSJhzonB7WNfy22Dkbf) | 3:25 | 2023-04-14 | 2023-04-28 |
+| [Coming Home \- VIP Mix](https://open.spotify.com/track/2rW2IGgbxwdxR9AxmYZdT5) | [KSHMR](https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe), [RYOS](https://open.spotify.com/artist/7us9kFadl2fztbHSvlNk6M) | [Coming Home \(VIP Mix\)](https://open.spotify.com/album/09K9NE9Cp0WBpEcixFXDAt) | 2:30 | 2026-12-17 |  |
 | [Concentrate](https://open.spotify.com/track/5r95IdimXwAdL3jN33BjVB) | [Paul Oakenfold](https://open.spotify.com/artist/5MO2kbaGGA2a8kL4c9qqHq), [Carl Cox](https://open.spotify.com/artist/19SmlbABtI4bXz864MLqOS) | [Concentrate](https://open.spotify.com/album/5EhPHzAp8qZMtdB1Y2EuHP) | 2:43 | 2024-04-12 | 2024-04-26 |
 | [Concrete Jungle](https://open.spotify.com/track/71cjuvx4ylaoLZJHSyHew2) | [Cave Studio](https://open.spotify.com/artist/0kSX3QNjUAn4USb074y9GE) | [Concrete Jungle](https://open.spotify.com/album/3amdSKG2ydGodVwnWUx9OZ) | 2:36 | 2023-05-01 | 2023-05-24 |
 | [Contento](https://open.spotify.com/track/2lc9qi12Ruq1HEtOpDVz6x) | [Yurie](https://open.spotify.com/artist/7wDogImylcF6JsvvvXaCZ5) | [Contento](https://open.spotify.com/album/7uAjKjLrJxb2lvmYDR4m9R) | 2:54 | 2026-06-05 |  |

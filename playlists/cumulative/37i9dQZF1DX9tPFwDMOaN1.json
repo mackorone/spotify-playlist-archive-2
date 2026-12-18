@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "The new & hottest K-Pop is here! (Cover: CODE KUNST)",
+  "description": "The new & hottest K-Pop is here! (Cover: Stray Kids)",
   "name": "K-Pop ON! (\uc628)",
   "tracks": [
     {
@@ -7234,7 +7234,7 @@
       ],
       "date_added": "2026-06-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 168375,
       "name": "Hit 'Em",
       "url": "https://open.spotify.com/track/0oFpuvfX2uwcuIGTMJr2kt"
@@ -8430,6 +8430,24 @@
       "duration_ms": 204973,
       "name": "INVU",
       "url": "https://open.spotify.com/track/7rXcCpIAoOUCydkVDMcoPV"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY 2026 Pt.2",
+        "url": "https://open.spotify.com/album/6giH2uT8PWHYknvrcKBGlr"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187000,
+      "name": "Irreplaceable",
+      "url": "https://open.spotify.com/track/73bWuajZqSAhrEng5sJcfO"
     },
     {
       "album": {

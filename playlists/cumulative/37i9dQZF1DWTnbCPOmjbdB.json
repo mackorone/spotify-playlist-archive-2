@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Najlepsze polskie piosenki na czasie. Cover: Dawid Podsiad\u0142o",
+  "description": "Najlepsze polskie piosenki na czasie. Cover: Polka",
   "name": "Polskie hity",
   "tracks": [
     {
@@ -2076,7 +2076,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 148351,
       "name": "B\u0119dzie By\u0142o",
       "url": "https://open.spotify.com/track/1F0SMCHyLQHep0GkCBdLVK"
@@ -4340,7 +4340,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 149760,
       "name": "dobry ch\u0142opak",
       "url": "https://open.spotify.com/track/27izWZ4NAjc8GxRrABc7QG"
@@ -5794,7 +5794,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 162034,
       "name": "Gdy dotkn\u0119 dna",
       "url": "https://open.spotify.com/track/50lnX7OKiWqpVhLepRf02P"
@@ -9253,6 +9253,24 @@
     },
     {
       "album": {
+        "name": "Lost In Blue",
+        "url": "https://open.spotify.com/album/2HxkCaTHpIzF3WAL0x3UkA"
+      },
+      "artists": [
+        {
+          "name": "BELA",
+          "url": "https://open.spotify.com/artist/5IFLOBk9uRlmlQ4shdsLjz"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173242,
+      "name": "Lost In Blue",
+      "url": "https://open.spotify.com/track/5wV7FCI2X3UuzXhvYZ21MX"
+    },
+    {
+      "album": {
         "name": "LOT",
         "url": "https://open.spotify.com/album/6MiCXhjKttU1iurCMYMc7S"
       },
@@ -10730,7 +10748,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 152210,
       "name": "Mo\u017cemy to przespa\u0107",
       "url": "https://open.spotify.com/track/4K2cge69YD9mkpqqqn0Z5W"
@@ -11646,6 +11664,28 @@
       "duration_ms": 173061,
       "name": "Najlepszy miesi\u0105c w roku",
       "url": "https://open.spotify.com/track/7iF5gvEJZVHArxumAc7rUy"
+    },
+    {
+      "album": {
+        "name": "NAJPI\u0118KNIEJSZY PREZENT",
+        "url": "https://open.spotify.com/album/7JPs8xnllsWiwMhtos8WER"
+      },
+      "artists": [
+        {
+          "name": "Cleo",
+          "url": "https://open.spotify.com/artist/0ZXDvZqBzwZLsHRXhuTbpR"
+        },
+        {
+          "name": "Donatan",
+          "url": "https://open.spotify.com/artist/1jWDblyJH2DelrPyt87yZV"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150535,
+      "name": "NAJPI\u0118KNIEJSZY PREZENT",
+      "url": "https://open.spotify.com/track/2WYe43Dd0hlZRQfXsXEmOi"
     },
     {
       "album": {
@@ -12697,6 +12737,24 @@
     },
     {
       "album": {
+        "name": "nieidealna",
+        "url": "https://open.spotify.com/album/01TkzTsgUTDxKOslhhDf8a"
+      },
+      "artists": [
+        {
+          "name": "Kazadi",
+          "url": "https://open.spotify.com/artist/07mRerlNt1Z84BeWgOJRib"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166153,
+      "name": "nieidealna",
+      "url": "https://open.spotify.com/track/66EglWCCgAyRXqJ9A49TFA"
+    },
+    {
+      "album": {
         "name": "NIEKO\u0143CZ\u0104CY Z\u0141Y SEN",
         "url": "https://open.spotify.com/album/3ZoVsaCCDboUj0HUQlHRjd"
       },
@@ -13070,6 +13128,24 @@
       "duration_ms": 131189,
       "name": "Noc w \u015brodku dnia",
       "url": "https://open.spotify.com/track/56yl0CCkjI4j0M2TX0GzYY"
+    },
+    {
+      "album": {
+        "name": "Noelka",
+        "url": "https://open.spotify.com/album/0hIz0SM6HnMaX5qlokYEmz"
+      },
+      "artists": [
+        {
+          "name": "MaRina",
+          "url": "https://open.spotify.com/artist/5RYLofQHxZcrEl9Bl23MCS"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236732,
+      "name": "Noelka",
+      "url": "https://open.spotify.com/track/3q46xFFfLSnfEz4vYTck1O"
     },
     {
       "album": {
@@ -14396,6 +14472,32 @@
       "duration_ms": 158369,
       "name": "Piasek i wiatr",
       "url": "https://open.spotify.com/track/3gupafxSYSKnZFPX1VxK1S"
+    },
+    {
+      "album": {
+        "name": "PIERWSZA DZIEWCZYNA",
+        "url": "https://open.spotify.com/album/7Cx7Cma9kyvztDoTC0z5Jn"
+      },
+      "artists": [
+        {
+          "name": "Per D\u017cinn",
+          "url": "https://open.spotify.com/artist/1YBCQ1OTBgrHOX7wCTWvmM"
+        },
+        {
+          "name": "Oliwia W\u0142odarska",
+          "url": "https://open.spotify.com/artist/5QjO6G3EfnvOs057nGCCcX"
+        },
+        {
+          "name": "GirlZ",
+          "url": "https://open.spotify.com/artist/43wtvko5zeW4a9FIu7T6Ms"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144048,
+      "name": "PIERWSZA DZIEWCZYNA",
+      "url": "https://open.spotify.com/track/5cg1MBjAfP0UIta3uHxKRt"
     },
     {
       "album": {
@@ -20708,7 +20810,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 200744,
       "name": "Wstyd",
       "url": "https://open.spotify.com/track/73CcaTt22wXawN59Zr9Kcy"

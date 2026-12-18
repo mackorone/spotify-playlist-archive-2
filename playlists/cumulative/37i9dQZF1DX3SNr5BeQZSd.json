@@ -2132,7 +2132,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 141176,
       "name": "Auburn",
       "url": "https://open.spotify.com/track/0WCvhfP7tMdwoHRjMt2H8v"
@@ -4562,7 +4562,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 123870,
       "name": "cabin dreams",
       "url": "https://open.spotify.com/track/7upcb2pTEdtqIDKhGQPE5T"
@@ -10339,6 +10339,28 @@
     },
     {
       "album": {
+        "name": "Floral",
+        "url": "https://open.spotify.com/album/5B6UXLP1N4IgEOhSiFBpiK"
+      },
+      "artists": [
+        {
+          "name": "so.tired",
+          "url": "https://open.spotify.com/artist/4ordIijwezMyR8fJkOaVNy"
+        },
+        {
+          "name": "itsok.",
+          "url": "https://open.spotify.com/artist/65yWvhLaoLlmIhLJLzZRCn"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136842,
+      "name": "Floral",
+      "url": "https://open.spotify.com/track/00hwZm7enGozmk6P6xOMNY"
+    },
+    {
+      "album": {
         "name": "florence",
         "url": "https://open.spotify.com/album/40rWe26SJ3FjkLmPfc0SKY"
       },
@@ -11924,7 +11946,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 133333,
       "name": "halation",
       "url": "https://open.spotify.com/track/1Js9cTByK8nBEcAoJpnugM"
@@ -12620,6 +12642,28 @@
       "duration_ms": 164418,
       "name": "hjemve",
       "url": "https://open.spotify.com/track/14FInzr4N7QOrsPg9zjcW8"
+    },
+    {
+      "album": {
+        "name": "hoarfrost",
+        "url": "https://open.spotify.com/album/01Hd8N4K7OmqCdf55Dk904"
+      },
+      "artists": [
+        {
+          "name": "Thaehan",
+          "url": "https://open.spotify.com/artist/2n0sjgdrfHYJT6B39cdvWW"
+        },
+        {
+          "name": "HoK\u00f8",
+          "url": "https://open.spotify.com/artist/7pRU1CndlfPZTkcMG5ZkBD"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 127157,
+      "name": "hoarfrost",
+      "url": "https://open.spotify.com/track/18HyQuFJZJ1VUnInSalpwJ"
     },
     {
       "album": {
@@ -16430,7 +16474,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 125000,
       "name": "Letters",
       "url": "https://open.spotify.com/track/3H9YvWRYNPmAq4K8a9fZAD"
@@ -16676,7 +16720,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 137410,
       "name": "Lilac",
       "url": "https://open.spotify.com/track/5wZ9NWrX5w8nHTso9C5Sor"
@@ -21508,6 +21552,24 @@
       "duration_ms": 152920,
       "name": "Oblivion",
       "url": "https://open.spotify.com/track/2zhPy8zbBf53XgTtkEbnbO"
+    },
+    {
+      "album": {
+        "name": "Ocean View",
+        "url": "https://open.spotify.com/album/0Z0SvGhafQVCIkAW0CFH6T"
+      },
+      "artists": [
+        {
+          "name": "Two Scents",
+          "url": "https://open.spotify.com/artist/7sRau6OFIdLc2jMdzZRt81"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134794,
+      "name": "Ocean View",
+      "url": "https://open.spotify.com/track/689b4voB5AZ6nhBAAnrkaz"
     },
     {
       "album": {
@@ -34390,6 +34452,28 @@
       "duration_ms": 132857,
       "name": "walk with you",
       "url": "https://open.spotify.com/track/21aDIXEhWaK4f0gi9BtL6m"
+    },
+    {
+      "album": {
+        "name": "walking to somewhere",
+        "url": "https://open.spotify.com/album/4G6lV9X44TjxmRkGTs5OsO"
+      },
+      "artists": [
+        {
+          "name": "AC",
+          "url": "https://open.spotify.com/artist/57wYqpfSos9R8uxfvfkMAG"
+        },
+        {
+          "name": "Krynoze",
+          "url": "https://open.spotify.com/artist/3iGthn6RykA9JUHnilAIr0"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128000,
+      "name": "walking to somewhere",
+      "url": "https://open.spotify.com/track/3mYwzyRRWU3puqJDpwGYTO"
     },
     {
       "album": {

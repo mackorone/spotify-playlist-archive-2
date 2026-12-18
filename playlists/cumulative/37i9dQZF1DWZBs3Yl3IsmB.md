@@ -4,7 +4,7 @@
 
 > \(no lyrics\) ✨ soft and chill instrumentals to relax, focus, or anything in between
 
-52 songs - 2 hr 1 min
+53 songs - 2 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -19,6 +19,7 @@
 | [Cozy Nights](https://open.spotify.com/track/2XWoaHilDGezt1YlLn7VVB) | [Soulflu](https://open.spotify.com/artist/6dBaFTE0JSiCN4JL9K03tM) | [Cozy Nights](https://open.spotify.com/album/2z7oCQmLzZ3JFVGKSfkZVk) | 2:15 | 2026-05-27 |  |
 | [days spent](https://open.spotify.com/track/2GquJbENhdzM0oz7RC4f6z) | [slowburn](https://open.spotify.com/artist/4wSDv48fN9mItDjtMpSEDo) | [days spent](https://open.spotify.com/album/1LUbMxU9pgwgJmA3dXbf62) | 2:12 | 2026-05-27 |  |
 | [decades](https://open.spotify.com/track/5XJF6cn1cOM04wxfXpt1fn) | [Ben Jammin' Beats](https://open.spotify.com/artist/58flJQprTkM8cMJwnQ6aIi) | [decades](https://open.spotify.com/album/3BNg6ghgE9NFT6TpgoJWRw) | 2:09 | 2026-05-27 |  |
+| [derby](https://open.spotify.com/track/6lo9RZlnRcTkCRulpVcxdu) | [le gronk](https://open.spotify.com/artist/1HHbmSXj8pZ2oTGOXa3I0y) | [derby](https://open.spotify.com/album/10lREv7T5n56zLh1keujNP) | 2:37 | 2026-12-18 |  |
 | [dream garden](https://open.spotify.com/track/08FjONQVdAlGYOPKGWCzGs) | [softflow](https://open.spotify.com/artist/7bpXsZz8CK2r8QWptlceTP) | [dream garden](https://open.spotify.com/album/5Idv7CsthuLu48CSGnB63M) | 1:58 | 2026-05-27 |  |
 | [Fields Of Blue](https://open.spotify.com/track/4CeQU71JXOt8Jk4HRqGsk3) | [Milo Gabriel](https://open.spotify.com/artist/6BSMI1xQvknMq0fzmUKF5o) | [Fields Of Blue](https://open.spotify.com/album/6a5Yzc2P6pV3k3KAxfpEIC) | 2:19 | 2026-05-27 |  |
 | [Fizzdrop](https://open.spotify.com/track/14l5zv6ljXUgG3bfYmCljP) | [Fracta Aurea](https://open.spotify.com/artist/6IfjthXfdys0smRoO7rBGL) | [Fizzdrop](https://open.spotify.com/album/03mzD1HsaCjfPvZQcu2awn) | 2:17 | 2026-05-27 |  |
@@ -57,7 +58,7 @@
 | [Untroubled](https://open.spotify.com/track/7i7dXeK27u1lw4P1CzC5YQ) | [Dominique Marais](https://open.spotify.com/artist/76o2X35TzOHMAwIBz49n7K) | [Untroubled](https://open.spotify.com/album/4mSAEMTGwy31VYaaExYGcX) | 2:20 | 2026-05-27 |  |
 | [Veranda](https://open.spotify.com/track/4XoxeBjlebxva3UpSBULCl) | [Silvenna](https://open.spotify.com/artist/0EpNnTSU5DHuYwSdMMRyfw) | [Veranda](https://open.spotify.com/album/3GZqBOHrpOyPFQu1ux6n2F) | 2:21 | 2026-05-27 |  |
 | [Waltz for Her](https://open.spotify.com/track/3nlRdytCfgu9QwLdDqlrx5) | [Quentin Noire](https://open.spotify.com/artist/1FXZ3lnXGrC1N5WGYOzmRm) | [Waltz for Her](https://open.spotify.com/album/4kVyEweRyl9RcheljAi55J) | 2:40 | 2026-05-27 |  |
-| [Wassup](https://open.spotify.com/track/0zmgqoq5xsNkrYIgBCGR6F) | [Berhanio](https://open.spotify.com/artist/3ZkP4NjIpKfyaTf2hTAmkW) | [Wassup](https://open.spotify.com/album/35n2gEskJlOROatuhjjtBX) | 2:08 | 2026-05-27 |  |
+| [Wassup](https://open.spotify.com/track/0zmgqoq5xsNkrYIgBCGR6F) | [Berhanio](https://open.spotify.com/artist/3ZkP4NjIpKfyaTf2hTAmkW) | [Wassup](https://open.spotify.com/album/35n2gEskJlOROatuhjjtBX) | 2:08 | 2026-05-27 | 2026-12-18 |
 | [Where Stillness Stays](https://open.spotify.com/track/146Jv4EPYO8xPyxmusxL13) | [Davignon](https://open.spotify.com/artist/6X9fOKgbMi7PCa7ZuB7ktE) | [Where Stillness Stays](https://open.spotify.com/album/35tqdkXJPlA76H38VazOTu) | 2:24 | 2026-05-27 |  |
 | [You Are My Stillness](https://open.spotify.com/track/0JRc9eCSQodC7Pq0Tjc5j5) | [Nilo Arden](https://open.spotify.com/artist/0xiYjInACyyeQFz5MMYYXI) | [You Are My Stillness](https://open.spotify.com/album/7B1L6FeA2UdWLJQFTyD2qb) | 2:28 | 2026-05-27 |  |
 

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-02-01",
-  "description": "\u6d0b\u697d\u3092\u4e2d\u5fc3\u306b\u4eca\u9031\u306e\u65b0\u66f2\u3092\u30c1\u30a7\u30c3\u30af\u3002Justice, Post Malone, The Chainsmokers, Bebe Rexha and more!",
+  "description": "\u6d0b\u697d\u3092\u4e2d\u5fc3\u306b\u4eca\u9031\u306e\u65b0\u66f2\u3092\u30c1\u30a7\u30c3\u30af\u3002Stray Kids, The Chainsmokers, Mega Shinnosuke and more!",
   "name": "New Music Friday Japan",
   "tracks": [
     {
@@ -2642,6 +2642,28 @@
     {
       "album": {
         "name": "25",
+        "url": "https://open.spotify.com/album/27akyddguvqu9E7jmLNBN1"
+      },
+      "artists": [
+        {
+          "name": "7",
+          "url": "https://open.spotify.com/artist/2ZC0XLLz6C3oWZUTUdRIwn"
+        },
+        {
+          "name": "VLOT",
+          "url": "https://open.spotify.com/artist/5I9DSyEXlMP12Qw59gshyk"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151409,
+      "name": "25",
+      "url": "https://open.spotify.com/track/4mbpqmADHF2aa3C9VgRvF9"
+    },
+    {
+      "album": {
+        "name": "25",
         "url": "https://open.spotify.com/album/4bvAdsBXSPHSsjImOUWcvV"
       },
       "artists": [
@@ -3956,6 +3978,24 @@
       "duration_ms": 335357,
       "name": "4U",
       "url": "https://open.spotify.com/track/1HuvcnsbUpEezwa20wr5zB"
+    },
+    {
+      "album": {
+        "name": "4U",
+        "url": "https://open.spotify.com/album/3twSN8iXF06aQI9EDu5q9r"
+      },
+      "artists": [
+        {
+          "name": "AZU",
+          "url": "https://open.spotify.com/artist/1hWfPkBroOMDyXvyEoXoML"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179007,
+      "name": "4U",
+      "url": "https://open.spotify.com/track/1tYxTU8Lsy8o3Ny0bNj1R9"
     },
     {
       "album": {
@@ -5731,6 +5771,28 @@
     },
     {
       "album": {
+        "name": "A Little More (feat. Max B)",
+        "url": "https://open.spotify.com/album/1biX23y3HPSwgqo1wt0zlv"
+      },
+      "artists": [
+        {
+          "name": "MIKE",
+          "url": "https://open.spotify.com/artist/1wlzPS1hSNrkriIIwLFTmU"
+        },
+        {
+          "name": "Max B",
+          "url": "https://open.spotify.com/artist/7f35VZGDpomj11PXdNn5D9"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217776,
+      "name": "A Little More - feat. Max B",
+      "url": "https://open.spotify.com/track/3JL4yGJMlOqRoTa1O3Bhph"
+    },
+    {
+      "album": {
         "name": "a little more time",
         "url": "https://open.spotify.com/album/7GRsfBAEdhJTdcwoqTXedi"
       },
@@ -6610,6 +6672,24 @@
       "duration_ms": 173306,
       "name": "A Wish Worth Making",
       "url": "https://open.spotify.com/track/0uan47LDD0HMob7n3UMkZd"
+    },
+    {
+      "album": {
+        "name": "A World So Cold",
+        "url": "https://open.spotify.com/album/5FKNMvsrXL5G3YKpWbpdiY"
+      },
+      "artists": [
+        {
+          "name": "Smash Into Pieces",
+          "url": "https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211601,
+      "name": "A World So Cold",
+      "url": "https://open.spotify.com/track/6hT01vPTSs0QP1eJNo5ODu"
     },
     {
       "album": {
@@ -10867,6 +10947,40 @@
     },
     {
       "album": {
+        "name": "All Mine (Vigro Deep Remix)",
+        "url": "https://open.spotify.com/album/2GLoAuwtD7low8P7ifPYT4"
+      },
+      "artists": [
+        {
+          "name": "BEYOND BORDERs",
+          "url": "https://open.spotify.com/artist/6jmTGwxX5Hn6RvxxzT4MBr"
+        },
+        {
+          "name": "jon-YAKITORY",
+          "url": "https://open.spotify.com/artist/0XDvcwWavm2VcdiXwDKgvB"
+        },
+        {
+          "name": "MOLIY",
+          "url": "https://open.spotify.com/artist/2hVWBpjLW4Q7fboYz2pVYK"
+        },
+        {
+          "name": "Vigro Deep",
+          "url": "https://open.spotify.com/artist/2mF7ygWz9oyJ3L6ZPWlZVH"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 275779,
+      "name": "All Mine - Vigro Deep Remix - Radio Edit",
+      "url": "https://open.spotify.com/track/1X6xFIC93d29InmSPA8OK6"
+    },
+    {
+      "album": {
         "name": "All My Broken Pieces",
         "url": "https://open.spotify.com/album/4sbMRC8gsLRdloSLdNlwif"
       },
@@ -12310,6 +12424,24 @@
       "duration_ms": 160954,
       "name": "Allergic",
       "url": "https://open.spotify.com/track/1Mt3K6cm5RUqkyupdGTf5P"
+    },
+    {
+      "album": {
+        "name": "Allergic To Myself",
+        "url": "https://open.spotify.com/album/1sBbQlR531VeQ926QszLnG"
+      },
+      "artists": [
+        {
+          "name": "Palaye Royale",
+          "url": "https://open.spotify.com/artist/0hAd6zwEgt9ILuMDY1prcI"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163824,
+      "name": "Allergic To Myself",
+      "url": "https://open.spotify.com/track/2ODwgq8eRwYbmzHHCoZgZo"
     },
     {
       "album": {
@@ -13957,6 +14089,24 @@
     },
     {
       "album": {
+        "name": "Ambulance In My Head",
+        "url": "https://open.spotify.com/album/0rAFsoVOxuQ6cE9Apu2Zz5"
+      },
+      "artists": [
+        {
+          "name": "Sorry",
+          "url": "https://open.spotify.com/artist/5eUda4BaWhUQWWJiP1ml5v"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203668,
+      "name": "Ambulance In My Head",
+      "url": "https://open.spotify.com/track/7EOUPY34hTQLEdn6z0tRBb"
+    },
+    {
+      "album": {
         "name": "Ambush",
         "url": "https://open.spotify.com/album/2a3pwFODN6qOwxOb4zpPkQ"
       },
@@ -14708,7 +14858,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 213000,
       "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
       "url": "https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg"
@@ -18860,7 +19010,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 254000,
       "name": "Aura <Dream Drip>",
       "url": "https://open.spotify.com/track/4nxGL9UoYfGerY8lFnDRQo"
@@ -20694,7 +20844,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 166360,
       "name": "BACK IN BLUE (DEMO)",
       "url": "https://open.spotify.com/track/4G99ldX70vwfWlgYax9F5G"
@@ -29094,6 +29244,32 @@
       "duration_ms": 161367,
       "name": "Bigger Person",
       "url": "https://open.spotify.com/track/2Kqw2ECnErSCU9bxPSVgGx"
+    },
+    {
+      "album": {
+        "name": "Bigger Than Big",
+        "url": "https://open.spotify.com/album/492wzGpdeiflu4IFgjBMWR"
+      },
+      "artists": [
+        {
+          "name": "Awich",
+          "url": "https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5"
+        },
+        {
+          "name": "Kohjiya",
+          "url": "https://open.spotify.com/artist/1jn7KGhS5f79E6efpgukdK"
+        },
+        {
+          "name": "T-Pablow",
+          "url": "https://open.spotify.com/artist/0wygiZev26irRopIBGuoTR"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170644,
+      "name": "Bigger Than Big",
+      "url": "https://open.spotify.com/track/6C33IuIYWA4cFalYyUcjpp"
     },
     {
       "album": {
@@ -39015,6 +39191,24 @@
     },
     {
       "album": {
+        "name": "Budz songs ~ Outro",
+        "url": "https://open.spotify.com/album/51WOPKDTrLNdOr7tostsbf"
+      },
+      "artists": [
+        {
+          "name": "G PLANTS",
+          "url": "https://open.spotify.com/artist/4iCVfqA83pTcu5Dngc2v6u"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228276,
+      "name": "Budz songs ~ Outro",
+      "url": "https://open.spotify.com/track/5cIaXId24odRvWeOClJAQQ"
+    },
+    {
+      "album": {
         "name": "Buenos T\u00e9rminos",
         "url": "https://open.spotify.com/album/5GOVje4CqyYLQIFrE7yVYX"
       },
@@ -39436,6 +39630,24 @@
       "duration_ms": 176000,
       "name": "Bundle By Bundle",
       "url": "https://open.spotify.com/track/2gtg4jTNUqC4akFqWZZXcV"
+    },
+    {
+      "album": {
+        "name": "bunny",
+        "url": "https://open.spotify.com/album/6uUvi7SJhEyIOj65PrLWlD"
+      },
+      "artists": [
+        {
+          "name": "irou",
+          "url": "https://open.spotify.com/artist/2gICyfKbPb2W3FehKq7Eoo"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "bunny",
+      "url": "https://open.spotify.com/track/35QTbWMFBwb7VarkmanK94"
     },
     {
       "album": {
@@ -42162,7 +42374,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 147666,
       "name": "Call Your Mommy",
       "url": "https://open.spotify.com/track/6LHLXY1r1wXffyPzFv14BG"
@@ -45962,7 +46174,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 149373,
       "name": "Chair",
       "url": "https://open.spotify.com/track/4cZmqx53yxuKUeCO6QADtD"
@@ -47832,7 +48044,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 338537,
       "name": "Chewsday",
       "url": "https://open.spotify.com/track/1gUOcBHgm1Jodc1lBLwgqp"
@@ -57440,6 +57652,24 @@
       "duration_ms": 228385,
       "name": "Da Du Dah",
       "url": "https://open.spotify.com/track/0VcvKN17fqyvbznfwypjDB"
+    },
+    {
+      "album": {
+        "name": "dad bod therapy",
+        "url": "https://open.spotify.com/album/5l6uGxCzrWFifBcwxemdPh"
+      },
+      "artists": [
+        {
+          "name": "anne",
+          "url": "https://open.spotify.com/artist/2vtsTGXiVqtEDcYTdo3KN0"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231111,
+      "name": "dad bod therapy",
+      "url": "https://open.spotify.com/track/2MA6dyS0W6Djpmoxps7uHl"
     },
     {
       "album": {
@@ -67573,6 +67803,36 @@
     },
     {
       "album": {
+        "name": "Dogfight",
+        "url": "https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej"
+      },
+      "artists": [
+        {
+          "name": "Carrie Okay",
+          "url": "https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT"
+        },
+        {
+          "name": "salem ilese",
+          "url": "https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT"
+        },
+        {
+          "name": "Alna",
+          "url": "https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f"
+        },
+        {
+          "name": "L\u00d8L\u00d8",
+          "url": "https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149634,
+      "name": "Dogfight",
+      "url": "https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl"
+    },
+    {
+      "album": {
         "name": "Mika's Laundry",
         "url": "https://open.spotify.com/album/66VRqzJ2YSL0eqcz385eZq"
       },
@@ -68238,7 +68498,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 194395,
       "name": "Don't Forget Where You Came From (feat. Lil Baby)",
       "url": "https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO"
@@ -68464,7 +68724,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 87272,
       "name": "Don't Latch",
       "url": "https://open.spotify.com/track/5XfnwGkjonWkFyIIokY4Sp"
@@ -70178,6 +70438,28 @@
       "duration_ms": 186831,
       "name": "Dopamine",
       "url": "https://open.spotify.com/track/6iox0DMrowvaE2BwqJ0mnd"
+    },
+    {
+      "album": {
+        "name": "DOPAMINE (feat. Masato Hayashi)",
+        "url": "https://open.spotify.com/album/6o9UIJ8vhtEHxTXZZkrnPu"
+      },
+      "artists": [
+        {
+          "name": "Pxrge Trxxxper",
+          "url": "https://open.spotify.com/artist/4IxdeBhAksJLxEMRzvdWie"
+        },
+        {
+          "name": "Masato Hayashi",
+          "url": "https://open.spotify.com/artist/5j7m1n3HAdmbJoYMizwzk2"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186590,
+      "name": "DOPAMINE (feat. Masato Hayashi)",
+      "url": "https://open.spotify.com/track/6yVbldUhOETUchPJ57ZBH5"
     },
     {
       "album": {
@@ -73859,6 +74141,28 @@
     },
     {
       "album": {
+        "name": "Eat (feat. valknee)",
+        "url": "https://open.spotify.com/album/5XqYOieHuil5uSSBS2XOgl"
+      },
+      "artists": [
+        {
+          "name": "CHAMELEON LIME WHOOPIEPIE",
+          "url": "https://open.spotify.com/artist/1uP5mPkWII7Tcxp7xtqPmj"
+        },
+        {
+          "name": "valknee",
+          "url": "https://open.spotify.com/artist/5XOjyFVFORvz5wwievXJNn"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 278176,
+      "name": "Eat (feat. valknee)",
+      "url": "https://open.spotify.com/track/5BNkwtGOGR6NCLPvVZ7Mp9"
+    },
+    {
+      "album": {
         "name": "Eat Pray Love",
         "url": "https://open.spotify.com/album/7xGpSyTEDKjhC6VDTsrn3a"
       },
@@ -74720,6 +75024,28 @@
       "duration_ms": 211680,
       "name": "Egyptian Musk",
       "url": "https://open.spotify.com/track/6pWBJcgaNcW5xEVL9RbCgd"
+    },
+    {
+      "album": {
+        "name": "Eiderdown",
+        "url": "https://open.spotify.com/album/1D0knm5K5h4eEAYO9Obrq6"
+      },
+      "artists": [
+        {
+          "name": "Gary Burton",
+          "url": "https://open.spotify.com/artist/4iovNkf44dsELmo3E7XSKX"
+        },
+        {
+          "name": "Makoto Ozone",
+          "url": "https://open.spotify.com/artist/7Gv9weyLTeDrDjABqHnged"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 394000,
+      "name": "Eiderdown",
+      "url": "https://open.spotify.com/track/4PE4bBUTYLDizatOzAO3qa"
     },
     {
       "album": {
@@ -78556,7 +78882,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 233900,
       "name": "Ever Since You Left",
       "url": "https://open.spotify.com/track/725iWHRSbIZHQhQAH1CmQN"
@@ -80562,6 +80888,36 @@
       "duration_ms": 152331,
       "name": "Eyes Wide Shut",
       "url": "https://open.spotify.com/track/556awMv4WQP0h1VXMU8rSU"
+    },
+    {
+      "album": {
+        "name": "EZ(MNY)",
+        "url": "https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0"
+      },
+      "artists": [
+        {
+          "name": "EZMNY",
+          "url": "https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM"
+        },
+        {
+          "name": "Ty Dolla $ign",
+          "url": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
+        },
+        {
+          "name": "Joyce Wrice",
+          "url": "https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum"
+        },
+        {
+          "name": "Keith Turner",
+          "url": "https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151384,
+      "name": "EZ(MNY)",
+      "url": "https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L"
     },
     {
       "album": {
@@ -87087,6 +87443,24 @@
     },
     {
       "album": {
+        "name": "Savanna",
+        "url": "https://open.spotify.com/album/57kwIExzxgge0hdGfiVrmF"
+      },
+      "artists": [
+        {
+          "name": "Bialystocks",
+          "url": "https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254519,
+      "name": "Flashback",
+      "url": "https://open.spotify.com/track/4ufeL31Koayj58xzIFYzOc"
+    },
+    {
+      "album": {
         "name": "Flashback feat. Daichi Yamamoto",
         "url": "https://open.spotify.com/album/7HB6ldr8TZZjUoPp9QQoq7"
       },
@@ -88248,7 +88622,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 223861,
       "name": "Fly Away Pt. 2 (feat. Summer Walker)",
       "url": "https://open.spotify.com/track/7BYpEYzHwKHIrQgzZYhMB6"
@@ -91010,7 +91384,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 185125,
       "name": "Free - 10 Year Anniversary",
       "url": "https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO"
@@ -92612,7 +92986,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 172989,
       "name": "Fuck Up",
       "url": "https://open.spotify.com/track/2fYbPbWNHFQSFNlTgKzj4Q"
@@ -94032,7 +94406,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 216510,
       "name": "Gangster Bxtch (feat. Sexyy Red & DaBaby)",
       "url": "https://open.spotify.com/track/76LNmuTJYLvGzOprNlCanJ"
@@ -94162,7 +94536,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 119871,
       "name": "GAR\u00c7ON",
       "url": "https://open.spotify.com/track/0i6kHZqInl7BcpcY1y8FW4"
@@ -95624,7 +95998,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 262103,
       "name": "Get Ready",
       "url": "https://open.spotify.com/track/64aSNVyt0La1Z527pLPvu9"
@@ -98391,6 +98765,32 @@
     },
     {
       "album": {
+        "name": "Gloria (feat. Sonyae)",
+        "url": "https://open.spotify.com/album/1AIeCVibtMqo2d1nWnGlTX"
+      },
+      "artists": [
+        {
+          "name": "Chance the Rapper",
+          "url": "https://open.spotify.com/artist/1anyVhU62p31KFi8MEzkbf"
+        },
+        {
+          "name": "Jeremih",
+          "url": "https://open.spotify.com/artist/3KV3p5EY4AvKxOlhGHORLg"
+        },
+        {
+          "name": "Sonyae",
+          "url": "https://open.spotify.com/artist/57SI9O6izEzHGTpvJ6auv8"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177300,
+      "name": "Gloria (feat. Sonyae)",
+      "url": "https://open.spotify.com/track/1bcFYYtnlPV4QMPp03rAtw"
+    },
+    {
+      "album": {
         "name": "GLORIOUS 70",
         "url": "https://open.spotify.com/album/583osM5zs1Hlqn7IzXYQKt"
       },
@@ -98500,6 +98900,24 @@
       "duration_ms": 165230,
       "name": "Glory",
       "url": "https://open.spotify.com/track/3Ku8Zc9cnCkKwvXs7qErVQ"
+    },
+    {
+      "album": {
+        "name": "glory (new life)",
+        "url": "https://open.spotify.com/album/5uhwkriswtlqf1QGcDq6mO"
+      },
+      "artists": [
+        {
+          "name": "BLOND:ISH",
+          "url": "https://open.spotify.com/artist/6zsJjoCtL1WByG0VsuFWzR"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174908,
+      "name": "glory (new life)",
+      "url": "https://open.spotify.com/track/7MOAum6pbmcXmpRLKhOAOU"
     },
     {
       "album": {
@@ -102300,7 +102718,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 203933,
       "name": "Got Me Singing",
       "url": "https://open.spotify.com/track/2yknGupcGWT8OCEiF1j7Di"
@@ -109120,7 +109538,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 238782,
       "name": "Heaven Knows",
       "url": "https://open.spotify.com/track/1UZVJ5rRvLkFJgUaL9V5zz"
@@ -110812,7 +111230,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 75096,
       "name": "HERO IN EURO",
       "url": "https://open.spotify.com/track/6fqNRb8GTosb7pEDGIZ9qI"
@@ -114183,6 +114601,24 @@
     },
     {
       "album": {
+        "name": "holo",
+        "url": "https://open.spotify.com/album/3ONNZZ5NMMOAqWjOysEpy1"
+      },
+      "artists": [
+        {
+          "name": "LAUSBUB",
+          "url": "https://open.spotify.com/artist/1nK2FcujOkjFDDAr1EMo2M"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205637,
+      "name": "holo",
+      "url": "https://open.spotify.com/track/4PGHG5d9YICg8PKYXj5xvH"
+    },
+    {
+      "album": {
         "name": "Holoban",
         "url": "https://open.spotify.com/album/3ePY1PKYkLYZqTZ6mwXRU4"
       },
@@ -117217,6 +117653,24 @@
     },
     {
       "album": {
+        "name": "How Did You Save Me (from Maxton Hall)",
+        "url": "https://open.spotify.com/album/0TbcUlnAXKlHQaUv9NJpQT"
+      },
+      "artists": [
+        {
+          "name": "SYML",
+          "url": "https://open.spotify.com/artist/6AyATGg7mDgBlZ4N5uNog0"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215186,
+      "name": "How Did You Save Me - from Maxton Hall",
+      "url": "https://open.spotify.com/track/7moeXg3AnDh87iX6iWZaWx"
+    },
+    {
+      "album": {
         "name": "How Do I Say Goodbye (Ti\u00ebsto Remix)",
         "url": "https://open.spotify.com/album/6XjTK78pOsk3RcetfMXNUe"
       },
@@ -117272,6 +117726,24 @@
       "duration_ms": 201766,
       "name": "how do you dance?",
       "url": "https://open.spotify.com/track/3TFCPkwhrH1E47OoJuN4hP"
+    },
+    {
+      "album": {
+        "name": "How Do You Know",
+        "url": "https://open.spotify.com/album/7fxhVj4tvjEE180UppMngu"
+      },
+      "artists": [
+        {
+          "name": "IDER",
+          "url": "https://open.spotify.com/artist/2LOwKJMjuv7VsprtYaFzl0"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233640,
+      "name": "How Do You Know",
+      "url": "https://open.spotify.com/track/0g55aHuZdref5hQlXUOZEX"
     },
     {
       "album": {
@@ -117866,7 +118338,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 193403,
       "name": "HOWLING",
       "url": "https://open.spotify.com/track/6rrdOMv88YWcRCfI1xGDqC"
@@ -124606,7 +125078,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 214021,
       "name": "I Will Wait For You",
       "url": "https://open.spotify.com/track/1Ok9fT7UlX5bdQjdYBpu3b"
@@ -125140,7 +125612,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 199591,
       "name": "I'll Be Okay (Pt. 2)",
       "url": "https://open.spotify.com/track/22x1uAWt0amTjRIgCEl4hy"
@@ -132711,6 +133183,24 @@
     },
     {
       "album": {
+        "name": "SKZ-REPLAY 2026 Pt.2",
+        "url": "https://open.spotify.com/album/2ay9eYq6jeYv76mGoyw7gA"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187000,
+      "name": "Irreplaceable",
+      "url": "https://open.spotify.com/track/1Ln7VgLhVT1Tze8N3MwHxy"
+    },
+    {
+      "album": {
         "name": "experience",
         "url": "https://open.spotify.com/album/4w28j9WZGuMo8W3CMADNl8"
       },
@@ -138849,6 +139339,28 @@
     },
     {
       "album": {
+        "name": "Kawaii or Die (feat. 7)",
+        "url": "https://open.spotify.com/album/0NUlyoHG6S1NtXB6q7sGF6"
+      },
+      "artists": [
+        {
+          "name": "IFE",
+          "url": "https://open.spotify.com/artist/5kOyuyCpavgMRLO2XIDSS5"
+        },
+        {
+          "name": "7",
+          "url": "https://open.spotify.com/artist/2ZC0XLLz6C3oWZUTUdRIwn"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182032,
+      "name": "Kawaii or Die (feat. 7)",
+      "url": "https://open.spotify.com/track/2SkwLxcOcLZpIy6FvzDW64"
+    },
+    {
+      "album": {
         "name": "Kawaii! Cuteness Overload!",
         "url": "https://open.spotify.com/album/5IXeaD2tTEEr6XfJ3tLDN7"
       },
@@ -142000,7 +142512,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 128678,
       "name": "Know U Don't",
       "url": "https://open.spotify.com/track/7eYv04falch1B5YXYpMBQV"
@@ -146441,6 +146953,28 @@
     },
     {
       "album": {
+        "name": "Let Me Back (feat. Kaleena Zanders)",
+        "url": "https://open.spotify.com/album/375TzMeSS0X67WL3QjOHFq"
+      },
+      "artists": [
+        {
+          "name": "Collect 200",
+          "url": "https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE"
+        },
+        {
+          "name": "Kaleena Zanders",
+          "url": "https://open.spotify.com/artist/0Sz2jslaxjcw2VM5zYh2jK"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200313,
+      "name": "Let Me Back (feat. Kaleena Zanders)",
+      "url": "https://open.spotify.com/track/2azf0AFEbpNxZmyV7wR0rG"
+    },
+    {
+      "album": {
         "name": "Let me battle",
         "url": "https://open.spotify.com/album/29UcJWKi5DuqL4bxBfhpCz"
       },
@@ -146592,6 +147126,24 @@
       "duration_ms": 152727,
       "name": "Let Me Down Slow",
       "url": "https://open.spotify.com/track/01Posy6lTFjJShK8UffWi9"
+    },
+    {
+      "album": {
+        "name": "Let Me Get My One",
+        "url": "https://open.spotify.com/album/0pYRPbf2IWYfauwdnmA4mR"
+      },
+      "artists": [
+        {
+          "name": "Teezo Touchdown",
+          "url": "https://open.spotify.com/artist/0fGcIStdT1OpFFhOC7Wp36"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186782,
+      "name": "Let Me Get My One",
+      "url": "https://open.spotify.com/track/3SGrRuriJGGFYVSsUvwuAz"
     },
     {
       "album": {
@@ -147532,7 +148084,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 224879,
       "name": "Liberi liberi",
       "url": "https://open.spotify.com/track/1bhYYzBfj0rRQhRM8dNks1"
@@ -148850,7 +149402,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 184942,
       "name": "Light Up - Edit",
       "url": "https://open.spotify.com/track/2RUHqCbOYgFjTsImIRClDJ"
@@ -149950,7 +150502,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 240546,
       "name": "lilac",
       "url": "https://open.spotify.com/track/2PYVsk7e1l7WT4Ei1B4EB3"
@@ -168102,7 +168654,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 290947,
       "name": "moderator",
       "url": "https://open.spotify.com/track/4sluia4dKaijGilfrFR4gT"
@@ -170632,7 +171184,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 124574,
       "name": "Motion (with Jack Harlow)",
       "url": "https://open.spotify.com/track/2TEC4FaIKRVy0xVTnQqWM6"
@@ -171842,7 +172394,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 163384,
       "name": "Mt. Misery",
       "url": "https://open.spotify.com/track/5PD7rPMM7ngdIu30eB4Mss"
@@ -178390,6 +178942,24 @@
       "duration_ms": 129391,
       "name": "Newsy Neighbor",
       "url": "https://open.spotify.com/track/0KRb21lI3Edy4GL47EFyx8"
+    },
+    {
+      "album": {
+        "name": "NEXT",
+        "url": "https://open.spotify.com/album/622UW0SjARYfmPdOMffJ2r"
+      },
+      "artists": [
+        {
+          "name": "MA55IVE THE RAMPAGE",
+          "url": "https://open.spotify.com/artist/4WrhFhuiPWwEkbsRzAjMBk"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173966,
+      "name": "NEXT",
+      "url": "https://open.spotify.com/track/0Nmnw2mFzcws9Db0roL733"
     },
     {
       "album": {
@@ -185831,6 +186401,24 @@
     },
     {
       "album": {
+        "name": "Oh My Friend",
+        "url": "https://open.spotify.com/album/1xf3CGnCg49SOs3eB66LVh"
+      },
+      "artists": [
+        {
+          "name": "Mega Shinnosuke",
+          "url": "https://open.spotify.com/artist/72owWXEwmyfKq3ajrajPAN"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224553,
+      "name": "Oh My Friend",
+      "url": "https://open.spotify.com/track/1YyaBPuHZdNHDM457Ktthh"
+    },
+    {
+      "album": {
         "name": "Hump Back",
         "url": "https://open.spotify.com/album/3NqqrUA6nVcBFLAakLUeE0"
       },
@@ -186608,7 +187196,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 183080,
       "name": "Okami",
       "url": "https://open.spotify.com/track/6wKsfiUB7fNnDkcseQPMET"
@@ -187636,7 +188224,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 236548,
       "name": "On Me",
       "url": "https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86"
@@ -187808,7 +188396,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 195461,
       "name": "on my way",
       "url": "https://open.spotify.com/track/6jsipUvXOUhgmj8QxJH0nn"
@@ -190570,7 +191158,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 189635,
       "name": "Only Us - from the VALORANT Short Film OPERATION NIGHTFALL",
       "url": "https://open.spotify.com/track/5wKphm4WthOzVmT3lyqFOn"
@@ -193544,6 +194132,24 @@
       "duration_ms": 162894,
       "name": "Overthinker",
       "url": "https://open.spotify.com/track/6GvqXAIvCgdkMzGiMMI140"
+    },
+    {
+      "album": {
+        "name": "Overtime",
+        "url": "https://open.spotify.com/album/0CyUu0zOd0bXPRCXQ6uVyn"
+      },
+      "artists": [
+        {
+          "name": "Caleb Hearn",
+          "url": "https://open.spotify.com/artist/0EiNdCUwM4B5GkTInLAyuj"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216315,
+      "name": "Overtime",
+      "url": "https://open.spotify.com/track/5jiIxGE7qyWaBfsG1xaqaz"
     },
     {
       "album": {
@@ -202803,6 +203409,24 @@
     },
     {
       "album": {
+        "name": "Praying",
+        "url": "https://open.spotify.com/album/5N2Srt6MR3s1L734dvGurn"
+      },
+      "artists": [
+        {
+          "name": "AI jacky",
+          "url": "https://open.spotify.com/artist/6cOuEef5ejInNSGz7d2OLU"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137815,
+      "name": "Praying",
+      "url": "https://open.spotify.com/track/6lOFQ5Yzj2spZ1TFjPj6Ga"
+    },
+    {
+      "album": {
         "name": "Pre-Raphaelite",
         "url": "https://open.spotify.com/album/4ecmqq3oqOh1y1qS7sn8px"
       },
@@ -204488,7 +205112,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 228888,
       "name": "PROTOTYPE",
       "url": "https://open.spotify.com/track/3jvl1QxW1wgdoq1uBW5Nfz"
@@ -206492,7 +207116,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 184060,
       "name": "R.A.M.E.N.",
       "url": "https://open.spotify.com/track/5liBmBZtI78VyafYQtpY1Q"
@@ -214674,7 +215298,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 218835,
       "name": "RTL",
       "url": "https://open.spotify.com/track/0QbdbOvzDoYp1kMaV7hy68"
@@ -220163,6 +220787,28 @@
     },
     {
       "album": {
+        "name": "School (KAYTRANADA Remix)",
+        "url": "https://open.spotify.com/album/6fdGsUXZtKpos64c5C5Oiq"
+      },
+      "artists": [
+        {
+          "name": "Madonna",
+          "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW"
+        },
+        {
+          "name": "KAYTRANADA",
+          "url": "https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288736,
+      "name": "School - KAYTRANADA Remix",
+      "url": "https://open.spotify.com/track/1C8dypNzFXxxX6sCNRn3ex"
+    },
+    {
+      "album": {
         "name": "Schubert: Sonata in C Minor, D. 958, 4 Impromptus, D. 935 & Rondo, D. 951",
         "url": "https://open.spotify.com/album/718UoE4gEcpxkPeuKoEav0"
       },
@@ -221842,7 +222488,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 187376,
       "name": "SENAYAN (feat. NIKI)",
       "url": "https://open.spotify.com/track/1ri3rloVlxSbyp9cEnd5NJ"
@@ -221962,7 +222608,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 308933,
       "name": "Senro",
       "url": "https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1"
@@ -225277,6 +225923,24 @@
     },
     {
       "album": {
+        "name": "Showstoppa",
+        "url": "https://open.spotify.com/album/6gYE7QZVYNUNCvEUcouWrB"
+      },
+      "artists": [
+        {
+          "name": "Peach Tree Rascals",
+          "url": "https://open.spotify.com/artist/0imE3buPhAowREqCrr4CYe"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154586,
+      "name": "Showstoppa",
+      "url": "https://open.spotify.com/track/7ucXMGK1diTOEZgxTLA7s5"
+    },
+    {
+      "album": {
         "name": "SHOZEN",
         "url": "https://open.spotify.com/album/6FEJoTviFUPHucUfGgbJT9"
       },
@@ -227440,6 +228104,24 @@
       "duration_ms": 198461,
       "name": "SIX SHOTS",
       "url": "https://open.spotify.com/track/0TSirSkApt04ojP0DpHqYU"
+    },
+    {
+      "album": {
+        "name": "Six Weeks",
+        "url": "https://open.spotify.com/album/1KUmTEO76V5rU11kFoQshN"
+      },
+      "artists": [
+        {
+          "name": "The Grogans",
+          "url": "https://open.spotify.com/artist/3LiQA7CeDBEpoWI0TNBJgv"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152107,
+      "name": "Six Weeks",
+      "url": "https://open.spotify.com/track/5cQ0RaUU2aluQ8jBFt2s4t"
     },
     {
       "album": {
@@ -229608,7 +230290,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 174508,
       "name": "Smiling",
       "url": "https://open.spotify.com/track/24P5wPdaklcWAUOIlEjl7u"
@@ -232048,7 +232730,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 134977,
       "name": "Somebody Waits",
       "url": "https://open.spotify.com/track/2AMAkJDNTnjnybeURXShEo"
@@ -232524,6 +233206,32 @@
       "duration_ms": 275352,
       "name": "Something Changed - Water From Your Eyes Interpolation",
       "url": "https://open.spotify.com/track/2rf3akXQqFEu41Ca3bJyNV"
+    },
+    {
+      "album": {
+        "name": "Something Good",
+        "url": "https://open.spotify.com/album/5zCmbgr18xJ0S4bVGgAHRw"
+      },
+      "artists": [
+        {
+          "name": "Obongjayar",
+          "url": "https://open.spotify.com/artist/6l7R1jntPahGxwJt7Tky8h"
+        },
+        {
+          "name": "Ayra Starr",
+          "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+        },
+        {
+          "name": "Children of Blood and Bone (Original Motion Picture Soundtrack)",
+          "url": "https://open.spotify.com/artist/3MZ6lG1KXPRbhjCuAxGr0x"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236000,
+      "name": "Something Good",
+      "url": "https://open.spotify.com/track/0Y0ORZkcNj3bCdC7VPk9IP"
     },
     {
       "album": {
@@ -239432,6 +240140,24 @@
     {
       "album": {
         "name": "STOP ME",
+        "url": "https://open.spotify.com/album/3KavCKUi81wjiw0wGhirtN"
+      },
+      "artists": [
+        {
+          "name": "redraw",
+          "url": "https://open.spotify.com/artist/2NPhmpi8aQM6XNV4napNdj"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211234,
+      "name": "STOP ME",
+      "url": "https://open.spotify.com/track/0ySO8vrxLMIXiIkNqMUAh9"
+    },
+    {
+      "album": {
+        "name": "STOP ME",
         "url": "https://open.spotify.com/album/4QlpnJIFXZvAhkizFg0Oiu"
       },
       "artists": [
@@ -239660,6 +240386,36 @@
       "duration_ms": 166560,
       "name": "STRANGER",
       "url": "https://open.spotify.com/track/3SifPlW12FRs8OQP2VkXSi"
+    },
+    {
+      "album": {
+        "name": "STRANGER THAN HEAVEN",
+        "url": "https://open.spotify.com/album/5UDCUG3ADIithNd84M96sn"
+      },
+      "artists": [
+        {
+          "name": "Snoop Dogg",
+          "url": "https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG"
+        },
+        {
+          "name": "Tori Kelly",
+          "url": "https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr"
+        },
+        {
+          "name": "Satoshi Fujihara",
+          "url": "https://open.spotify.com/artist/7hAm1vHUQJI1ymDy8bNkCM"
+        },
+        {
+          "name": "Ado",
+          "url": "https://open.spotify.com/artist/6mEQK9m2krja6X1cfsAjfl"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231000,
+      "name": "STRANGER THAN HEAVEN",
+      "url": "https://open.spotify.com/track/0qNIgz7eXvu5kKBDxjBqFw"
     },
     {
       "album": {
@@ -242146,7 +242902,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 197752,
       "name": "Summer Is A State of Mind",
       "url": "https://open.spotify.com/track/6RUoZKdOqUib3POoMx3H9I"
@@ -252504,7 +253260,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 201649,
       "name": "The Corner (feat. lj & 27AM) - Remix",
       "url": "https://open.spotify.com/track/346oJGBWpl9cjLZVcK6P5K"
@@ -254967,6 +255723,28 @@
     },
     {
       "album": {
+        "name": "Light Year",
+        "url": "https://open.spotify.com/album/3PtsVImJvWzoEeaCZJA0r4"
+      },
+      "artists": [
+        {
+          "name": "The Chainsmokers",
+          "url": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+        },
+        {
+          "name": "Crankdat",
+          "url": "https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186556,
+      "name": "The Middle",
+      "url": "https://open.spotify.com/track/19ENwEDaZUKwYYvpSGwo19"
+    },
+    {
+      "album": {
         "name": "The Moment",
         "url": "https://open.spotify.com/album/706hpyftFGBJO4EONLTjrI"
       },
@@ -255264,7 +256042,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 412669,
       "name": "The New World",
       "url": "https://open.spotify.com/track/3eEDPsTapj1klKLhuqnu0x"
@@ -255326,7 +256104,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 258000,
       "name": "The Night's Coming (feat. Djo)",
       "url": "https://open.spotify.com/track/02JPiLgY2Qs2BsbJP0BVj4"
@@ -260930,7 +261708,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 283756,
       "name": "Time of Ur Life",
       "url": "https://open.spotify.com/track/3gpLICtyUGrhMNQM9B47LA"
@@ -265375,6 +266153,24 @@
     },
     {
       "album": {
+        "name": "Incomplete",
+        "url": "https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl"
+      },
+      "artists": [
+        {
+          "name": "X Ambassadors",
+          "url": "https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 3",
+      "url": "https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp"
+    },
+    {
+      "album": {
         "name": "Debugging",
         "url": "https://open.spotify.com/album/1mKifxJ2tQAlcGj4Kfwugz"
       },
@@ -268164,7 +268960,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 176840,
       "name": "TURN UP",
       "url": "https://open.spotify.com/track/3UxuWsHQ9QNDezkLHw1oHN"
@@ -269302,6 +270098,24 @@
       "duration_ms": 194760,
       "name": "Tyrants",
       "url": "https://open.spotify.com/track/7oTvcGyX0llNf9X3pFy8sd"
+    },
+    {
+      "album": {
+        "name": "U & I",
+        "url": "https://open.spotify.com/album/25pqVBr2l9TX991CVYhgIz"
+      },
+      "artists": [
+        {
+          "name": "DJ Seinfeld",
+          "url": "https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237969,
+      "name": "U & I",
+      "url": "https://open.spotify.com/track/7eo41j7dIQhLHIn3NNEgZP"
     },
     {
       "album": {
@@ -272096,7 +272910,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 247272,
       "name": "Up and Down",
       "url": "https://open.spotify.com/track/6mNduKijEnh50ZlPR9oJP1"
@@ -280027,6 +280841,24 @@
     },
     {
       "album": {
+        "name": "Welcome 2 The Real World",
+        "url": "https://open.spotify.com/album/7ncyUGWEIQHIZV5exWzsb7"
+      },
+      "artists": [
+        {
+          "name": "South Arcade",
+          "url": "https://open.spotify.com/artist/3vEL65ycUboLH76pgdtqlF"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186611,
+      "name": "Welcome 2 The Real World",
+      "url": "https://open.spotify.com/track/0wokFKVYEyIuZDgbAnhuse"
+    },
+    {
+      "album": {
         "name": "Welcome to Heaven",
         "url": "https://open.spotify.com/album/41VWV8nhKhj0vD9Lt3pyxB"
       },
@@ -285133,6 +285965,24 @@
     },
     {
       "album": {
+        "name": "Who Knows Where the Time Goes",
+        "url": "https://open.spotify.com/album/1VEake7aR7CMeri3iIXkhQ"
+      },
+      "artists": [
+        {
+          "name": "Kelsey Lu",
+          "url": "https://open.spotify.com/artist/0fEfMW5bypHZ0A8eLnhwj5"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288318,
+      "name": "Who Knows Where the Time Goes",
+      "url": "https://open.spotify.com/track/06ENbnSIt8P3vBOuS2wBgU"
+    },
+    {
+      "album": {
         "name": "Who Laughs Last",
         "url": "https://open.spotify.com/album/0OifCOsQ8dJGiAEkXuIddD"
       },
@@ -288890,7 +289740,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 183511,
       "name": "world apart",
       "url": "https://open.spotify.com/track/5yvdLLukxLxZNQMlTq5yPV"
@@ -290142,6 +290992,32 @@
       "duration_ms": 188332,
       "name": "XO (Only If You Say Yes)",
       "url": "https://open.spotify.com/track/3RkSwrsIadAvqVtMp5yhaB"
+    },
+    {
+      "album": {
+        "name": "2:22",
+        "url": "https://open.spotify.com/album/2EwmSywCxM6yrxRXkdqrOX"
+      },
+      "artists": [
+        {
+          "name": "DEAN",
+          "url": "https://open.spotify.com/artist/3eCd0TZrBPm2n9cDG6yWfF"
+        },
+        {
+          "name": "Tabber",
+          "url": "https://open.spotify.com/artist/4CYjITN8Au3K5CWFeex7fU"
+        },
+        {
+          "name": "Rad Museum",
+          "url": "https://open.spotify.com/artist/6UdKtISMXYKSR8jcgtFePo"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244413,
+      "name": "XOXO",
+      "url": "https://open.spotify.com/track/3wPCnAgIyrks8PgsSPCSnS"
     },
     {
       "album": {
@@ -296454,7 +297330,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 254040,
       "name": "\u3042\u306e\u9803\u6b7b\u3093\u3067\u3057\u307e\u308f\u306a\u304f\u3066\u3088\u304b\u3063\u305f",
       "url": "https://open.spotify.com/track/2L4zA7lGIdYKieirCAD1PK"
@@ -296556,6 +297432,24 @@
       "duration_ms": 247040,
       "name": "\u3042\u308b\u672a\u6765\u3088\u308a\u611b\u3092\u8fbc\u3081\u3066",
       "url": "https://open.spotify.com/track/60dKF6s6HZfSvFrEG3r3UG"
+    },
+    {
+      "album": {
+        "name": "\u3042\u30b6\u3063\u3059",
+        "url": "https://open.spotify.com/album/1LTItYD9Mo3q8YG79hrKMR"
+      },
+      "artists": [
+        {
+          "name": "\u8d85\u2606\u30e4\u30f3\u30ad\u30fc\u30b9",
+          "url": "https://open.spotify.com/artist/07SqidGFhXaFyGh4ZuPC3P"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128769,
+      "name": "\u3042\u30b6\u3063\u3059",
+      "url": "https://open.spotify.com/track/0bcYQnAFRftn76BgXQgHG5"
     },
     {
       "album": {
@@ -297152,6 +298046,28 @@
       "duration_ms": 211044,
       "name": "\u304b\u306a\u308a\u30e9\u30d6\u3044",
       "url": "https://open.spotify.com/track/6EE6aMbT8qWHo5fsNHDL60"
+    },
+    {
+      "album": {
+        "name": "\u304b\u306a\u308a\u30e9\u30d6\u3044 (VEZEL Remix)",
+        "url": "https://open.spotify.com/album/6YX9r3wqWVgB4Zv8Gv5UZb"
+      },
+      "artists": [
+        {
+          "name": "oops cool",
+          "url": "https://open.spotify.com/artist/5epXDj2q72gFFwYCejPVPE"
+        },
+        {
+          "name": "Taro Ishida",
+          "url": "https://open.spotify.com/artist/1nvWvHHNSq13HJqwgsrnUZ"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202105,
+      "name": "\u304b\u306a\u308a\u30e9\u30d6\u3044 - VEZEL Remix",
+      "url": "https://open.spotify.com/track/6T6msuwKIbClE77VGGNJTP"
     },
     {
       "album": {
@@ -298672,7 +299588,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 266576,
       "name": "\u306a\u3093\u3066\u306d",
       "url": "https://open.spotify.com/track/7zPNqoaHUQ4Xd6WaBOoYP1"
@@ -301109,6 +302025,24 @@
     },
     {
       "album": {
+        "name": "\u30aa\u30ec\u30f3\u30b8\u30b8\u30e5\u30fc\u30b9",
+        "url": "https://open.spotify.com/album/2eB4lkc8seLXqUAYaqy6DH"
+      },
+      "artists": [
+        {
+          "name": "Aimyon",
+          "url": "https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208901,
+      "name": "\u30aa\u30ec\u30f3\u30b8\u30b8\u30e5\u30fc\u30b9",
+      "url": "https://open.spotify.com/track/1RVXtdz4sxa4C3s6L7kw8d"
+    },
+    {
+      "album": {
         "name": "\u30aa\u30ef\u30e9\u30ca\u30a4",
         "url": "https://open.spotify.com/album/0cdAV4bwFBQ03TchF7qFgI"
       },
@@ -301568,6 +302502,24 @@
       "duration_ms": 230013,
       "name": "\u30ad\u30f3\u30b0\u30b9\u30cd\u30fc\u30af\u306e\u6182\u9b31",
       "url": "https://open.spotify.com/track/05C9CerCZPIjF1TFrgex95"
+    },
+    {
+      "album": {
+        "name": "\u30ae\u30b6\u30ae\u30b6\u306e\u5fc3",
+        "url": "https://open.spotify.com/album/7H87nUO4ptCTR1CXL6ycux"
+      },
+      "artists": [
+        {
+          "name": "\u30c6\u30ec\u30d3\u5927\u9678\u97f3\u982d",
+          "url": "https://open.spotify.com/artist/2kaZBRLaNSBdNuFKJCfqjt"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186000,
+      "name": "\u30ae\u30b6\u30ae\u30b6\u306e\u5fc3",
+      "url": "https://open.spotify.com/track/7fDep8zrbZmVlamBxsEXeh"
     },
     {
       "album": {
@@ -302242,6 +303194,24 @@
       "duration_ms": 217966,
       "name": "\u30b7\u30a2\u30ef\u30bb\u30c9\u30ec\u30b9",
       "url": "https://open.spotify.com/track/502fRuOeusYXsW9FaLY0ux"
+    },
+    {
+      "album": {
+        "name": "\u30b7\u30a7\u30eb\u30bf\u30fc",
+        "url": "https://open.spotify.com/album/2G2xZ48VuL3VqkjL0HDNBy"
+      },
+      "artists": [
+        {
+          "name": "\u7d2b \u4eca",
+          "url": "https://open.spotify.com/artist/0iWST9kIo1KHBRQ5mYAqmY"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246623,
+      "name": "\u30b7\u30a7\u30eb\u30bf\u30fc",
+      "url": "https://open.spotify.com/track/455yL189LH1PkgzBUfOBKd"
     },
     {
       "album": {
@@ -303943,6 +304913,24 @@
     },
     {
       "album": {
+        "name": "\u30cb\u30b3\u30cb\u30b3\u30cb\u30b3\u30a4\u30c1",
+        "url": "https://open.spotify.com/album/1xQKNs4Iq05f6PCKkwE4GO"
+      },
+      "artists": [
+        {
+          "name": "ICEx",
+          "url": "https://open.spotify.com/artist/36eLruAH70vIII9ppzQ5QP"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193037,
+      "name": "\u30cb\u30b3\u30cb\u30b3\u30cb\u30b3\u30a4\u30c1",
+      "url": "https://open.spotify.com/track/4a3RVxuCZdnMYlcQQDKhdE"
+    },
+    {
+      "album": {
         "name": "\u30cd\u30ac\u30c6\u30a3\u30d6\u30d5\u30e9\u30a4",
         "url": "https://open.spotify.com/album/2rUCfc1noH2UNKV3R2fV6U"
       },
@@ -304462,7 +305450,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 191746,
       "name": "\u30d0\u30c7\u30a3\u30fc\u30ba",
       "url": "https://open.spotify.com/track/4UtXKlLiT9lJfdVa6UVFnZ"
@@ -304992,6 +305980,28 @@
       "duration_ms": 169295,
       "name": "\u30d5\u30a1\u30f3\u30c7\u30fc\u30b7\u30e7\u30f3\u306e\u524d\u306b",
       "url": "https://open.spotify.com/track/490KCtGnjNDhOJw3Tmn8Sy"
+    },
+    {
+      "album": {
+        "name": "\u5927\u96ea",
+        "url": "https://open.spotify.com/album/1EblRHiFWn9VUO3AXmCOxs"
+      },
+      "artists": [
+        {
+          "name": "Filix\u738b",
+          "url": "https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC"
+        },
+        {
+          "name": "Reichi",
+          "url": "https://open.spotify.com/artist/5BQWK2wChHTnJKqmgR9D3D"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138562,
+      "name": "\u30d5\u30a1\u30fc (feat. Reichi)",
+      "url": "https://open.spotify.com/track/0yOM1qI214yI23wlKQMn0o"
     },
     {
       "album": {
@@ -305574,6 +306584,28 @@
       "duration_ms": 163366,
       "name": "\u30dd\u30c3\u30d7\u30b3\u30fc\u30f3!!",
       "url": "https://open.spotify.com/track/4ZHsFzpBYqtnwtKIQcHKHs"
+    },
+    {
+      "album": {
+        "name": "\u30dd\u30d4\u30ab (feat. Siero)",
+        "url": "https://open.spotify.com/album/12hCQIQG2BlV7aRLy2b094"
+      },
+      "artists": [
+        {
+          "name": "rirugiliyangugili",
+          "url": "https://open.spotify.com/artist/2ojo5MBGfvdfO3Iql07wu9"
+        },
+        {
+          "name": "Siero",
+          "url": "https://open.spotify.com/artist/6mKmlCpX0G439EH9lvFD6r"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136533,
+      "name": "\u30dd\u30d4\u30ab (feat. Siero)",
+      "url": "https://open.spotify.com/track/1TAjbZ9kbKBwxBT0qLyRbr"
     },
     {
       "album": {
@@ -306669,6 +307701,24 @@
     },
     {
       "album": {
+        "name": "\u7ca7\u3057\u8fbc\u3093\u3060\u65e5\u306b\u304b\u304e\u3063\u3066 / \u30eb\u30df\u30ca\u30b9 - Luminous <Spotify BLUE? It's Okay Ver.>",
+        "url": "https://open.spotify.com/album/0xJOPuRzGNA8v0V0Xgz88H"
+      },
+      "artists": [
+        {
+          "name": "AiNA THE END",
+          "url": "https://open.spotify.com/artist/5k7KS34gxQbzdQaXWSOVKC"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 268506,
+      "name": "\u30eb\u30df\u30ca\u30b9 - Luminous <Spotify BLUE? It's Okay Ver.>",
+      "url": "https://open.spotify.com/track/0CBWBhvhSPCcAzDAaFVfUU"
+    },
+    {
+      "album": {
         "name": "\u30eb\u30eb",
         "url": "https://open.spotify.com/album/10iuG3s2Fry5JiUh0i0c75"
       },
@@ -307221,6 +308271,24 @@
     },
     {
       "album": {
+        "name": "\u662f\u540d\u738b\u83f2",
+        "url": "https://open.spotify.com/album/6Kn6EW0c75Og1hkaN86Mxy"
+      },
+      "artists": [
+        {
+          "name": "Faye Wong",
+          "url": "https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241563,
+      "name": "\u4e0d\u7121\u975e",
+      "url": "https://open.spotify.com/track/1GpPvnWbKUWAGxrNaJ3kDs"
+    },
+    {
+      "album": {
         "name": "\u4e16\u754c",
         "url": "https://open.spotify.com/album/09EAPlkRPeRdxJSBEE4PPl"
       },
@@ -307662,7 +308730,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 212233,
       "name": "\u4f1a\u793e\u3001\u8f9e\u3081\u307e\u3059\u3002 - Japanese ver.",
       "url": "https://open.spotify.com/track/0OVGAVLW9sZ8Vp82lOwCn5"
@@ -308984,7 +310052,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 165677,
       "name": "\u540c\u3058 (feat. Nyture)",
       "url": "https://open.spotify.com/track/1AuqfnA4qJulcCnrCQUtQK"
@@ -309236,7 +310304,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 279874,
       "name": "\u541b\u306e\u9752\u306b\u6210\u308b",
       "url": "https://open.spotify.com/track/2NUJAy7P1qy0t0BDCBvIyq"
@@ -312403,6 +313471,24 @@
     },
     {
       "album": {
+        "name": "\u62bc\u5fcd \u2013 Os \u2013",
+        "url": "https://open.spotify.com/album/6ZNhRrbI4AeKapvFcYOVGW"
+      },
+      "artists": [
+        {
+          "name": "Seikima-II",
+          "url": "https://open.spotify.com/artist/3xl8koA4X7WDnRYSmjYeDa"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244923,
+      "name": "\u62bc\u5fcd \u2013 Os \u2013",
+      "url": "https://open.spotify.com/track/7JPqHJmu5gTMV30CSycKHL"
+    },
+    {
+      "album": {
         "name": "\u62dd\u5553\u751f\u304d\u3068\u3057\u611b\u304a\u3057\u304d\u3042\u306a\u305f",
         "url": "https://open.spotify.com/album/5mGXQXpwzEmRor7HouC1zF"
       },
@@ -312895,6 +313981,24 @@
     },
     {
       "album": {
+        "name": "\u6625\u304c\u706f\u308a - When Spring Glows",
+        "url": "https://open.spotify.com/album/5UfGCgXzoPFzDMMTmPwDMs"
+      },
+      "artists": [
+        {
+          "name": "Kenshi Yonezu",
+          "url": "https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204776,
+      "name": "\u6625\u304c\u706f\u308a - When Spring Glows",
+      "url": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7"
+    },
+    {
+      "album": {
         "name": "\u6625\u306b\u3057\u3066\u541b\u3092\u60f3\u3046 (2023 Remaster)",
         "url": "https://open.spotify.com/album/6Dvay3MPtCgstPLnpSJk6B"
       },
@@ -312968,6 +314072,24 @@
       "duration_ms": 217741,
       "name": "\u6625\u53cb",
       "url": "https://open.spotify.com/track/1ZAVhh8I0lwqsvoIeyGzCW"
+    },
+    {
+      "album": {
+        "name": "\u6642\u8a08",
+        "url": "https://open.spotify.com/album/1946WVz9njT6IXfb92CbbD"
+      },
+      "artists": [
+        {
+          "name": "OSHIKIKEIGO",
+          "url": "https://open.spotify.com/artist/1Ez9f0zAhT2srrAYEXDMSw"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 274329,
+      "name": "\u6642\u8a08",
+      "url": "https://open.spotify.com/track/5MxkAV47TBqa2ApgLkS4Wr"
     },
     {
       "album": {
@@ -314274,7 +315396,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 280043,
       "name": "\u6d5c\u98a8",
       "url": "https://open.spotify.com/track/1Qz6jsCNiI4GkOwciGkaGk"
@@ -314842,6 +315964,24 @@
       "duration_ms": 379793,
       "name": "\u7206\u305c\u308b\u3082\u306e (feat. HITOMITOI)",
       "url": "https://open.spotify.com/track/68725MxxBON5D9EprWFGoS"
+    },
+    {
+      "album": {
+        "name": "\u7206\u88c2\u30d5\u30a1\u30f3\u30af\u8857\u9053",
+        "url": "https://open.spotify.com/album/0tXOGDiGVk18r3u4ZtFobX"
+      },
+      "artists": [
+        {
+          "name": "Spectrum",
+          "url": "https://open.spotify.com/artist/4iKc9dfbcUzxOL6S31zjXF"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259968,
+      "name": "\u7206\u88c2\u30d5\u30a1\u30f3\u30af\u8857\u9053",
+      "url": "https://open.spotify.com/track/5MszOFS03e1NW2haZQR6BM"
     },
     {
       "album": {
@@ -319242,6 +320382,24 @@
       "duration_ms": 128000,
       "name": "\ud6c4 (puff)",
       "url": "https://open.spotify.com/track/0MmlAwSg3Zx8590JMei6G9"
+    },
+    {
+      "album": {
+        "name": "\uff040",
+        "url": "https://open.spotify.com/album/601G4xwnDItDjfJwNxoS0N"
+      },
+      "artists": [
+        {
+          "name": "\u540d\u8a89\u4f1d\u8aac",
+          "url": "https://open.spotify.com/artist/2tQe3JU05yYIs9350ppVPD"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154175,
+      "name": "\uff040",
+      "url": "https://open.spotify.com/track/0o0TVHxsIiOsxy4N4kQylT"
     },
     {
       "album": {

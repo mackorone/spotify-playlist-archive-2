@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAN4Y6vQDdZr10hhUYkVk8uNe+7zR",
+  "snapshot_id": "AAAAADASAQWMoofHBvVt/ckZ58sEX//q",
   "tracks": [
     {
       "added_at": "2026-12-07 08:38:36",
@@ -175,22 +175,6 @@
     {
       "added_at": "2026-12-07 08:38:36",
       "album": {
-        "name": "In other words it\u2019s all made by Kyeongsuk",
-        "url": "https://open.spotify.com/album/4tzcujfn2vABcEZHyekAxs"
-      },
-      "artists": [
-        {
-          "name": "Lee Kang Seung \uc774\uac15\uc2b9",
-          "url": "https://open.spotify.com/artist/6l3XS49h2cvD2rcU4TaBTz"
-        }
-      ],
-      "duration_ms": 228000,
-      "name": "Koko",
-      "url": "https://open.spotify.com/track/66PFcWSVV5PUvwYNZfbd08"
-    },
-    {
-      "added_at": "2026-12-07 08:38:36",
-      "album": {
         "name": "To the other side of greed",
         "url": "https://open.spotify.com/album/3BIiz6Akrive4laESm0Eip"
       },
@@ -203,6 +187,22 @@
       "duration_ms": 227560,
       "name": "To the other side of greed",
       "url": "https://open.spotify.com/track/0DnSCHrXkoJgjvmZMtJiSz"
+    },
+    {
+      "added_at": "2026-12-07 08:38:36",
+      "album": {
+        "name": "In other words it\u2019s all made by Kyeongsuk",
+        "url": "https://open.spotify.com/album/4tzcujfn2vABcEZHyekAxs"
+      },
+      "artists": [
+        {
+          "name": "Lee Kang Seung \uc774\uac15\uc2b9",
+          "url": "https://open.spotify.com/artist/6l3XS49h2cvD2rcU4TaBTz"
+        }
+      ],
+      "duration_ms": 228000,
+      "name": "Koko",
+      "url": "https://open.spotify.com/track/66PFcWSVV5PUvwYNZfbd08"
     },
     {
       "added_at": "2026-12-07 08:38:36",
@@ -255,6 +255,22 @@
     {
       "added_at": "2026-12-07 08:38:36",
       "album": {
+        "name": "sleepless nights (My Sweden Laundry #1)",
+        "url": "https://open.spotify.com/album/4U33ucPMfJMmaMo0SA6kqd"
+      },
+      "artists": [
+        {
+          "name": "Choi Yu Ree",
+          "url": "https://open.spotify.com/artist/6qvVoPGEqNCyYSjYCgfV1v"
+        }
+      ],
+      "duration_ms": 220413,
+      "name": "sleepless nights (My Sweden Laundry #1)",
+      "url": "https://open.spotify.com/track/4gOx9XctmKHQ42ytfKNbiC"
+    },
+    {
+      "added_at": "2026-12-07 08:38:36",
+      "album": {
         "name": "NOI MAS",
         "url": "https://open.spotify.com/album/2lLUXuBMZZWb8NdSd3BIwm"
       },
@@ -271,22 +287,6 @@
       "duration_ms": 216601,
       "name": "Never Leave Me (Feat. pH-1)",
       "url": "https://open.spotify.com/track/3t0jz1RuFVgLHb0E5rG8TI"
-    },
-    {
-      "added_at": "2026-12-07 08:38:36",
-      "album": {
-        "name": "sleepless nights (My Sweden Laundry #1)",
-        "url": "https://open.spotify.com/album/4U33ucPMfJMmaMo0SA6kqd"
-      },
-      "artists": [
-        {
-          "name": "Choi Yu Ree",
-          "url": "https://open.spotify.com/artist/6qvVoPGEqNCyYSjYCgfV1v"
-        }
-      ],
-      "duration_ms": 220413,
-      "name": "sleepless nights (My Sweden Laundry #1)",
-      "url": "https://open.spotify.com/track/4gOx9XctmKHQ42ytfKNbiC"
     },
     {
       "added_at": "2026-12-07 08:38:36",
@@ -567,22 +567,6 @@
     {
       "added_at": "2026-12-07 08:38:36",
       "album": {
-        "name": "summer youth",
-        "url": "https://open.spotify.com/album/59cIkqrNBXirVmxoH4u5iB"
-      },
-      "artists": [
-        {
-          "name": "Baek A",
-          "url": "https://open.spotify.com/artist/5rHUhS9Ya0S63WI9LFmCSx"
-        }
-      ],
-      "duration_ms": 217026,
-      "name": "summer youth",
-      "url": "https://open.spotify.com/track/3weLeZpoo5XQnoxkc3wbSa"
-    },
-    {
-      "added_at": "2026-12-07 08:38:36",
-      "album": {
         "name": "mysterious boy",
         "url": "https://open.spotify.com/album/2kshIBoq7rqEy144qc8K7n"
       },
@@ -595,6 +579,22 @@
       "duration_ms": 118800,
       "name": "mysterious boy",
       "url": "https://open.spotify.com/track/6OoMftoSelyxeLD5kxnDMT"
+    },
+    {
+      "added_at": "2026-12-07 08:38:36",
+      "album": {
+        "name": "summer youth",
+        "url": "https://open.spotify.com/album/59cIkqrNBXirVmxoH4u5iB"
+      },
+      "artists": [
+        {
+          "name": "Baek A",
+          "url": "https://open.spotify.com/artist/5rHUhS9Ya0S63WI9LFmCSx"
+        }
+      ],
+      "duration_ms": 217026,
+      "name": "summer youth",
+      "url": "https://open.spotify.com/track/3weLeZpoo5XQnoxkc3wbSa"
     },
     {
       "added_at": "2026-12-07 08:38:36",
@@ -735,22 +735,6 @@
     {
       "added_at": "2026-12-07 08:38:36",
       "album": {
-        "name": "Mariposa",
-        "url": "https://open.spotify.com/album/2QB19HyUC6dU3uoaA7TMzT"
-      },
-      "artists": [
-        {
-          "name": "soye",
-          "url": "https://open.spotify.com/artist/5jG6m64ShKn6a3A8IzIAcx"
-        }
-      ],
-      "duration_ms": 170000,
-      "name": "Mariposa",
-      "url": "https://open.spotify.com/track/0ssJ1aWcx4cfe7PVbQ29fz"
-    },
-    {
-      "added_at": "2026-12-07 08:38:36",
-      "album": {
         "name": "\uc138\ub808\ub098\ub370 Serenade",
         "url": "https://open.spotify.com/album/0HDFUM2tbky2lkTiLfT298"
       },
@@ -763,6 +747,22 @@
       "duration_ms": 218000,
       "name": "\uc138\ub808\ub098\ub370 Serenade",
       "url": "https://open.spotify.com/track/3Hhe3S1wl9E5sTGjqqKBoV"
+    },
+    {
+      "added_at": "2026-12-07 08:38:36",
+      "album": {
+        "name": "Mariposa",
+        "url": "https://open.spotify.com/album/2QB19HyUC6dU3uoaA7TMzT"
+      },
+      "artists": [
+        {
+          "name": "soye",
+          "url": "https://open.spotify.com/artist/5jG6m64ShKn6a3A8IzIAcx"
+        }
+      ],
+      "duration_ms": 170000,
+      "name": "Mariposa",
+      "url": "https://open.spotify.com/track/0ssJ1aWcx4cfe7PVbQ29fz"
     },
     {
       "added_at": "2026-12-07 08:38:36",

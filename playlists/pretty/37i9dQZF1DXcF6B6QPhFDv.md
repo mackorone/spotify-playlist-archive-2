@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcF6B6QPhFDv.md) - [plain]
 
 > Rock never dies\. It's alive with Cassyette.
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,120,224 likes - 85 songs - 4 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,119,827 likes - 85 songs - 4 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcF6B6QPhFDv.md) - [plain]
 | 84 | [Sundial](https://open.spotify.com/track/78ueIcsp0xxMpPHP1d9pQH) | [wakelee](https://open.spotify.com/artist/3AWGvay19E8Q9CIqy7zii6) | [Under Construction Forever](https://open.spotify.com/album/2njmow8kVfBytRC2cUAAkv) | 1:59 |
 | 85 | [Ember](https://open.spotify.com/track/1OKEovgANHx7PdQqiwMznj) | [Iceage](https://open.spotify.com/artist/03hlOXqRyyXO3ectp3eEbU) | [For Love of Grace & the Hereafter](https://open.spotify.com/album/1oU9h86D6qcuHNDoGvzpwV) | 3:25 |
 
-Snapshot ID: `AAAAAHUnfseWLUECDdK3/4Vgga9BSB45`
+Snapshot ID: `AAAAAM434XEplEfqExBIYg9x92X+8aTK`

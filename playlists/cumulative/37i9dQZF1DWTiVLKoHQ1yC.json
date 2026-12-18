@@ -2493,6 +2493,32 @@
     },
     {
       "album": {
+        "name": "Float On",
+        "url": "https://open.spotify.com/album/0eBn0mUTdREK3JuTl95XVu"
+      },
+      "artists": [
+        {
+          "name": "Lipless",
+          "url": "https://open.spotify.com/artist/0XmmX4fE4SiRMu3ICsP5sA"
+        },
+        {
+          "name": "Finley Br\u00fcckner",
+          "url": "https://open.spotify.com/artist/5uKGAkqfrnsEV2sgPYvlb0"
+        },
+        {
+          "name": "CALILA",
+          "url": "https://open.spotify.com/artist/0HI25tIgWCKKvmQxO8yKal"
+        }
+      ],
+      "date_added": "2026-11-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230322,
+      "name": "Float On",
+      "url": "https://open.spotify.com/track/2v46aiL9ot6R6PjjSw6Rp7"
+    },
+    {
+      "album": {
         "name": "Floral Decor",
         "url": "https://open.spotify.com/album/1BBSHiWKFxZaUlIBCWBSVX"
       },
@@ -6064,7 +6090,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 242910,
       "name": "Overcome",
       "url": "https://open.spotify.com/track/53rv8ttWYMMP6jRNv7QXmJ"

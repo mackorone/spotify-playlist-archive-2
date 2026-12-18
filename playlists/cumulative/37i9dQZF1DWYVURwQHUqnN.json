@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-29",
-  "description": "Photo : Vacra x GIMS",
+  "description": "Photo : Le Crime x GIMS",
   "name": "Best Life",
   "tracks": [
     {
@@ -5840,7 +5840,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 178050,
       "name": "Je reste seul",
       "url": "https://open.spotify.com/track/3oCciZWVkoP9y5xkzyeoi9"
@@ -10750,6 +10750,28 @@
       "duration_ms": 184960,
       "name": "RATATA",
       "url": "https://open.spotify.com/track/4tGZCW0Ik3wASPyZXVjZQo"
+    },
+    {
+      "album": {
+        "name": "Red Flag",
+        "url": "https://open.spotify.com/album/3VgbowH3vjtKuJzDNlTrDa"
+      },
+      "artists": [
+        {
+          "name": "Le Crime",
+          "url": "https://open.spotify.com/artist/00edlcHg3ILdHtrYL54bxX"
+        },
+        {
+          "name": "GIMS",
+          "url": "https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141120,
+      "name": "Red Flag",
+      "url": "https://open.spotify.com/track/1IUMgQ2DGaVr2xk0EWTpn7"
     },
     {
       "album": {

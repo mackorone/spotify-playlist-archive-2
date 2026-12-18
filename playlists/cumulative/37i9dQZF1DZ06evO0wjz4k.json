@@ -1030,7 +1030,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-15",
+      "date_removed": null,
       "duration_ms": 382440,
       "name": "My Worst Enemy",
       "url": "https://open.spotify.com/track/3gOgwr98Q77o37zmf6H43i"
@@ -1066,7 +1066,7 @@
       ],
       "date_added": "2026-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 183106,
       "name": "One Less Mouth - Acoustic",
       "url": "https://open.spotify.com/track/40ZITrxVJNQASpJBh62j7Y"
@@ -1309,6 +1309,24 @@
     },
     {
       "album": {
+        "name": "Parker McCollum (The Deluxe Edition)",
+        "url": "https://open.spotify.com/album/4WISa1TyvE8My12P4ie0Ql"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208946,
+      "name": "Solid Country Gold",
+      "url": "https://open.spotify.com/track/1joz2oC6LKDRUMJf76IG6b"
+    },
+    {
+      "album": {
         "name": "Parker McCollum",
         "url": "https://open.spotify.com/album/0yqDWZNB69J3FYyQPgF4xA"
       },
@@ -1320,7 +1338,7 @@
       ],
       "date_added": "2025-06-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 208946,
       "name": "Solid Country Gold",
       "url": "https://open.spotify.com/track/7f0FidagqvvapT7TeaWfuP"

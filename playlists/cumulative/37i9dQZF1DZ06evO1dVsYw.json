@@ -374,7 +374,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 256826,
       "name": "Fio da Navalha",
       "url": "https://open.spotify.com/track/0c14FM10q46bBQUPm4EGuU"
@@ -453,6 +453,40 @@
     },
     {
       "album": {
+        "name": "terradeninguem.com",
+        "url": "https://open.spotify.com/album/0eVdC7Mb0Rx7c193oWyYmi"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        },
+        {
+          "name": "Ice Blue",
+          "url": "https://open.spotify.com/artist/51u48Kw2ZXE9iyFWNvJRmT"
+        },
+        {
+          "name": "Seu Jorge",
+          "url": "https://open.spotify.com/artist/0i1s9WcIu0PrUvHzALgofo"
+        },
+        {
+          "name": "William Magalh\u00e3es",
+          "url": "https://open.spotify.com/artist/4MJN4aIU640fw6oayplA0n"
+        },
+        {
+          "name": "DJ CIA",
+          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205500,
+      "name": "Homem Livre",
+      "url": "https://open.spotify.com/track/2A6Cj6XIR8A3QhgKmuRmxD"
+    },
+    {
+      "album": {
         "name": "Raio X do Brasil",
         "url": "https://open.spotify.com/album/2QMZRtm35gtG3ZJs0yl9EM"
       },
@@ -468,6 +502,40 @@
       "duration_ms": 521826,
       "name": "Homem na Estrada",
       "url": "https://open.spotify.com/track/10CaXTAohMFQeFWZGfnGyC"
+    },
+    {
+      "album": {
+        "name": "terradeninguem.com",
+        "url": "https://open.spotify.com/album/0eVdC7Mb0Rx7c193oWyYmi"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        },
+        {
+          "name": "Edi Rock",
+          "url": "https://open.spotify.com/artist/2fYAyTS2erZgqEHKHYqgi2"
+        },
+        {
+          "name": "Luccas Carlos",
+          "url": "https://open.spotify.com/artist/5WFFFHVqeVk5tLuYh2KjQy"
+        },
+        {
+          "name": "Rashid",
+          "url": "https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH"
+        },
+        {
+          "name": "Paulo Niinja",
+          "url": "https://open.spotify.com/artist/4G77xn3tTzWCtPNavwCXJX"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 272233,
+      "name": "Ilus\u00e3o",
+      "url": "https://open.spotify.com/track/78FEs4IAJB2Vlbiccn1SCB"
     },
     {
       "album": {
@@ -706,6 +774,62 @@
       "duration_ms": 321626,
       "name": "Negro Drama - Ao Vivo",
       "url": "https://open.spotify.com/track/5oSIB0TeXUQsmYifDfKIFx"
+    },
+    {
+      "album": {
+        "name": "terradeninguem.com",
+        "url": "https://open.spotify.com/album/0eVdC7Mb0Rx7c193oWyYmi"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        },
+        {
+          "name": "Mano Brown",
+          "url": "https://open.spotify.com/artist/0fMjaafeNhHPA6mJ5ZglAJ"
+        },
+        {
+          "name": "Seu Jorge",
+          "url": "https://open.spotify.com/artist/0i1s9WcIu0PrUvHzALgofo"
+        },
+        {
+          "name": "Max de Castro",
+          "url": "https://open.spotify.com/artist/2R66z213mp5GWy6iF1aqZn"
+        },
+        {
+          "name": "Rafael Fish",
+          "url": "https://open.spotify.com/artist/2M4foATnwxUeNf8YU0nhta"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180263,
+      "name": "O Chefe I",
+      "url": "https://open.spotify.com/track/1qELDHMd7wunG9YTtzRwkY"
+    },
+    {
+      "album": {
+        "name": "terradeninguem.com",
+        "url": "https://open.spotify.com/album/0eVdC7Mb0Rx7c193oWyYmi"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        },
+        {
+          "name": "Mano Brown",
+          "url": "https://open.spotify.com/artist/0fMjaafeNhHPA6mJ5ZglAJ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 110966,
+      "name": "O Chefe II (Se Eles Dizem)",
+      "url": "https://open.spotify.com/track/3eQxF3Xjtt8yc799mOQGxN"
     },
     {
       "album": {
@@ -985,6 +1109,36 @@
     },
     {
       "album": {
+        "name": "terradeninguem.com",
+        "url": "https://open.spotify.com/album/0eVdC7Mb0Rx7c193oWyYmi"
+      },
+      "artists": [
+        {
+          "name": "Racionais MC's",
+          "url": "https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr"
+        },
+        {
+          "name": "Mano Brown",
+          "url": "https://open.spotify.com/artist/0fMjaafeNhHPA6mJ5ZglAJ"
+        },
+        {
+          "name": "DJ CIA",
+          "url": "https://open.spotify.com/artist/4ADw50fLamm1eoQBm65lHL"
+        },
+        {
+          "name": "Rafael Fish",
+          "url": "https://open.spotify.com/artist/2M4foATnwxUeNf8YU0nhta"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132413,
+      "name": "terradeninguem.com",
+      "url": "https://open.spotify.com/track/1zPYfo73gs8QPwG4HQ0U03"
+    },
+    {
+      "album": {
         "name": "Sobrevivendo no Inferno",
         "url": "https://open.spotify.com/album/1UzrzuOmZfBgXyS3pgKD10"
       },
@@ -1104,7 +1258,7 @@
       ],
       "date_added": "2026-04-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 296493,
       "name": "Voz At\u00edva - Capela",
       "url": "https://open.spotify.com/track/3dEzkrPAczba41hp5OUv50"

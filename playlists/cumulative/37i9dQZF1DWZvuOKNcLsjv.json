@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-02-01",
-  "description": "\u6ce8\u76ee\u306e\u56fd\u5185\u5916\u30cd\u30af\u30b9\u30c8\u30fb\u30d2\u30c3\u30c8\u3092\u3044\u3061\u65e9\u304f\u304a\u5c4a\u3051\u3002 cover: Slayyyter",
+  "description": "\u6ce8\u76ee\u306e\u56fd\u5185\u5916\u30cd\u30af\u30b9\u30c8\u30fb\u30d2\u30c3\u30c8\u3092\u3044\u3061\u65e9\u304f\u304a\u5c4a\u3051\u3002 cover: The Chainsmokers",
   "name": "Next Up",
   "tracks": [
     {
@@ -882,6 +882,24 @@
       "duration_ms": 195272,
       "name": "2018",
       "url": "https://open.spotify.com/track/14ngMMVSdMqz8A3Eo52ZnI"
+    },
+    {
+      "album": {
+        "name": "24/7",
+        "url": "https://open.spotify.com/album/7vo4GuZzwVuUOUF4CINZOE"
+      },
+      "artists": [
+        {
+          "name": "Leina",
+          "url": "https://open.spotify.com/artist/0ufoLkr55gheQNunOgkTae"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216020,
+      "name": "24/7",
+      "url": "https://open.spotify.com/track/40fy1jNLpRK5cvrlxM4KV2"
     },
     {
       "album": {
@@ -4447,6 +4465,28 @@
     },
     {
       "album": {
+        "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+        "url": "https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1"
+      },
+      "artists": [
+        {
+          "name": "JADE",
+          "url": "https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3"
+        },
+        {
+          "name": "Lara Raj",
+          "url": "https://open.spotify.com/artist/6s4Dce8eaUfrEDjwPkLfzG"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213000,
+      "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+      "url": "https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg"
+    },
+    {
+      "album": {
         "name": "FAST X (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/4jgT0TBoRBPW2bSNXbjN0s"
       },
@@ -6598,6 +6638,24 @@
       "duration_ms": 158060,
       "name": "back from the dead (with mxmtoon)",
       "url": "https://open.spotify.com/track/7H4G1mhD1qCCeYDPgZ5mgh"
+    },
+    {
+      "album": {
+        "name": "BACK IN BLUE (DEMO)",
+        "url": "https://open.spotify.com/album/74opAAwtCzhqgM3h2W6fZ7"
+      },
+      "artists": [
+        {
+          "name": "IO",
+          "url": "https://open.spotify.com/artist/7wJbfRQ42OuzAQfXMVidTd"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166360,
+      "name": "BACK IN BLUE (DEMO)",
+      "url": "https://open.spotify.com/track/4G99ldX70vwfWlgYax9F5G"
     },
     {
       "album": {
@@ -26272,7 +26330,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 189101,
       "name": "Fly Again",
       "url": "https://open.spotify.com/track/5id7emNLRhCrhgoiulNp1D"
@@ -34807,6 +34865,24 @@
     },
     {
       "album": {
+        "name": "HOWLING",
+        "url": "https://open.spotify.com/album/6P2BY4gN0gpYSot1IOVL0o"
+      },
+      "artists": [
+        {
+          "name": "WOLF HOWL HARMONY from EXILE TRIBE",
+          "url": "https://open.spotify.com/artist/0SiKVvyHQlgxrfkCH45DVn"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193403,
+      "name": "HOWLING",
+      "url": "https://open.spotify.com/track/6rrdOMv88YWcRCfI1xGDqC"
+    },
+    {
+      "album": {
         "name": "AWE",
         "url": "https://open.spotify.com/album/1eS784kXLyL0YpDz5E7AuV"
       },
@@ -36844,6 +36920,24 @@
       "duration_ms": 278866,
       "name": "I will fall",
       "url": "https://open.spotify.com/track/7BTtFGSWdfpj4bMPWBlQzH"
+    },
+    {
+      "album": {
+        "name": "I Will Wait For You",
+        "url": "https://open.spotify.com/album/4o7H2YxsDqUqY8T4egTNex"
+      },
+      "artists": [
+        {
+          "name": "The Chainsmokers",
+          "url": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214021,
+      "name": "I Will Wait For You",
+      "url": "https://open.spotify.com/track/1Ok9fT7UlX5bdQjdYBpu3b"
     },
     {
       "album": {
@@ -51791,6 +51885,24 @@
     },
     {
       "album": {
+        "name": "Music All Over Her Body (stripped version)",
+        "url": "https://open.spotify.com/album/2VEVnM6Bs9F1u4b4W11GbZ"
+      },
+      "artists": [
+        {
+          "name": "Finn Askew",
+          "url": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153290,
+      "name": "Music All Over Her Body",
+      "url": "https://open.spotify.com/track/6irI17ciUMK2zlP6jBsoYq"
+    },
+    {
+      "album": {
         "name": "Must Be Love",
         "url": "https://open.spotify.com/album/3zjf043R7hfhOWybjg3btf"
       },
@@ -53070,7 +53182,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 207515,
       "name": "Neighborhood (feat. Campanella)",
       "url": "https://open.spotify.com/track/7jc5Btv3NuxGB1EAIf2cF5"
@@ -66420,7 +66532,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 184600,
       "name": "Say Yes",
       "url": "https://open.spotify.com/track/1bopIBCYnfkvWuMXVaaugp"
@@ -77765,6 +77877,24 @@
     },
     {
       "album": {
+        "name": "The New World",
+        "url": "https://open.spotify.com/album/3CXHZsneoKDo86fnQ9BZ66"
+      },
+      "artists": [
+        {
+          "name": "Lilas",
+          "url": "https://open.spotify.com/artist/1qM11R4ylJyQiPJ0DffE9z"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 412669,
+      "name": "The New World",
+      "url": "https://open.spotify.com/track/3eEDPsTapj1klKLhuqnu0x"
+    },
+    {
+      "album": {
         "name": "the NOISE (Contains a Samples of \u591c\u306b\u99c6\u3051\u308b)",
         "url": "https://open.spotify.com/album/3wdMXdIudpmTWVRyhJYlUD"
       },
@@ -80940,6 +81070,24 @@
       "duration_ms": 273805,
       "name": "Trying Times",
       "url": "https://open.spotify.com/track/52T8TTMESX21406wvTdQDY"
+    },
+    {
+      "album": {
+        "name": "tryna/\u5730\u4e0b\u9244",
+        "url": "https://open.spotify.com/album/63DMOb8phDVPFhuOrScrwT"
+      },
+      "artists": [
+        {
+          "name": "Laura day romance",
+          "url": "https://open.spotify.com/artist/19RZk1SGPSL1DChYdDQYl1"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264000,
+      "name": "tryna",
+      "url": "https://open.spotify.com/track/2NiM0Zoxu0knDbJOARicU1"
     },
     {
       "album": {
@@ -90650,7 +90798,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 241013,
       "name": "\u304a\u304b\u3048\u308a",
       "url": "https://open.spotify.com/track/0GuBOCqUMUj3McwN3buStC"
@@ -91754,6 +91902,24 @@
       "duration_ms": 389360,
       "name": "\u305f\u3060 \u3044\u307e",
       "url": "https://open.spotify.com/track/2vfYo7BN2GvsJh83NpprIx"
+    },
+    {
+      "album": {
+        "name": "\u305f\u3060\u3044\u307e\u305d\u304b\u308a",
+        "url": "https://open.spotify.com/album/7H7mwQRxcKhpO5SqsiovNF"
+      },
+      "artists": [
+        {
+          "name": "\u306b\u3057\u306a",
+          "url": "https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 298954,
+      "name": "\u305f\u3060\u3044\u307e\u305d\u304b\u308a",
+      "url": "https://open.spotify.com/track/1CtZI8hbKdouZBYz2R0OUC"
     },
     {
       "album": {
@@ -96166,7 +96332,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 185622,
       "name": "\u30bb\u30fc\u30d6\u30dd\u30a4\u30f3\u30c8",
       "url": "https://open.spotify.com/track/3lo82h2LgE7MvJbbVJmTBK"
@@ -98758,6 +98924,24 @@
       "duration_ms": 269200,
       "name": "\u30d7\u30ed\u30df\u30b9\u30b6\u30b9\u30bf\u30fc \u201923",
       "url": "https://open.spotify.com/track/7KqTlO3F2ADdDbKZvbl3Yc"
+    },
+    {
+      "album": {
+        "name": "\u30d8\u30a4\u30bb\u30a4\u30ec\u30c8\u30ed",
+        "url": "https://open.spotify.com/album/1KRUIQTo353JqdbP554Va1"
+      },
+      "artists": [
+        {
+          "name": "tuki.",
+          "url": "https://open.spotify.com/artist/1Y5vJqABeI6QI6R95EDV6o"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233480,
+      "name": "\u30d8\u30a4\u30bb\u30a4\u30ec\u30c8\u30ed",
+      "url": "https://open.spotify.com/track/34hV0rTfmcz8dA7q42HxK3"
     },
     {
       "album": {
@@ -101814,7 +101998,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 317102,
       "name": "\u50d5\u3089\u306e\u4e8b\u306b\u3055\u305b\u3066 (Prod. Vaundy)",
       "url": "https://open.spotify.com/track/73PjaJWkRvlTqGekbZ3rjZ"
@@ -106560,7 +106744,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 247499,
       "name": "\u6642\u304c\u6b62\u307e\u3063\u305f\u65e5",
       "url": "https://open.spotify.com/track/4oOkLIEPoBYlCWk9P1T4uI"
@@ -107743,6 +107927,24 @@
     },
     {
       "album": {
+        "name": "\u6d5c\u98a8",
+        "url": "https://open.spotify.com/album/57kTeNZcpvA2DegoSWo50U"
+      },
+      "artists": [
+        {
+          "name": "Nariaki",
+          "url": "https://open.spotify.com/artist/6VhZSXucPwAlDJD1j2Zayk"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 280043,
+      "name": "\u6d5c\u98a8",
+      "url": "https://open.spotify.com/track/1Qz6jsCNiI4GkOwciGkaGk"
+    },
+    {
+      "album": {
         "name": "\u30b1\u30c4\u30ce\u30dd\u30ea\u30b913",
         "url": "https://open.spotify.com/album/5IpiTPcN9x0lGWZtuFNSTP"
       },
@@ -108166,6 +108368,24 @@
       "duration_ms": 247613,
       "name": "\u7070\u8272",
       "url": "https://open.spotify.com/track/6PYfA9CD3St7NslD3BYIBT"
+    },
+    {
+      "album": {
+        "name": "\u70b9\u7dda",
+        "url": "https://open.spotify.com/album/1mTXHKZl7NekeeRXREWx4C"
+      },
+      "artists": [
+        {
+          "name": "Rokudenashi",
+          "url": "https://open.spotify.com/artist/4kpQdAU7yPjqtiJsFcBTBb"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238466,
+      "name": "\u70b9\u7dda",
+      "url": "https://open.spotify.com/track/6bOTm3Wz1TdQY6xkTjNIcX"
     },
     {
       "album": {
@@ -109328,7 +109548,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 241678,
       "name": "\u7dcf\u5929\u7136\u8272",
       "url": "https://open.spotify.com/track/3I9EZZx3YiJ33BSWkEWVqJ"
@@ -112546,6 +112766,24 @@
       "duration_ms": 175998,
       "name": "\u9b3c\u30ce\u5bb4",
       "url": "https://open.spotify.com/track/096KHkONhQm4MQNH35mU22"
+    },
+    {
+      "album": {
+        "name": "Savanna",
+        "url": "https://open.spotify.com/album/4GUCeqWjy7QLi0H5JmR2MC"
+      },
+      "artists": [
+        {
+          "name": "Bialystocks",
+          "url": "https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 263440,
+      "name": "\u9b3c\u30f6\u5cf6",
+      "url": "https://open.spotify.com/track/43EeCJAnw8N3iDOlWdqAa3"
     },
     {
       "album": {

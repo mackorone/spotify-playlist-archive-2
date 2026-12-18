@@ -1,12 +1,12 @@
 {
   "description": "Turn up the volume for some filthy bassline! ",
-  "num_followers": 289360,
+  "num_followers": 289388,
   "original_name": "Bassline Bangers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJ828CtIqqHANLV2lcZVO9iNLbN8",
+  "snapshot_id": "AAAAAM8bgxVJKNdotnVNXZSXrqLwXHj3",
   "tracks": [
     {
       "added_at": "2026-11-05 13:22:27",
@@ -855,6 +855,26 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
+        "name": "Lovesick",
+        "url": "https://open.spotify.com/album/6714860pGAmNimPSUT0GWN"
+      },
+      "artists": [
+        {
+          "name": "H \"two\" O",
+          "url": "https://open.spotify.com/artist/2ev9Efr1n87BI5ZqZJ8SlW"
+        },
+        {
+          "name": "Rocco LDN",
+          "url": "https://open.spotify.com/artist/012wRb4Wr9RU3zaxSxPTFX"
+        }
+      ],
+      "duration_ms": 275962,
+      "name": "Lovesick",
+      "url": "https://open.spotify.com/track/2f0bZbD4u8HX3Kn7PjKi6C"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
         "name": "Pull Up",
         "url": "https://open.spotify.com/album/0cRikIMmmZbGnJiEHmWMmW"
       },
@@ -875,26 +895,6 @@
       "duration_ms": 193361,
       "name": "Pull Up",
       "url": "https://open.spotify.com/track/3mlWa4kG7dOeO509aLJUfY"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
-        "name": "Lovesick",
-        "url": "https://open.spotify.com/album/6714860pGAmNimPSUT0GWN"
-      },
-      "artists": [
-        {
-          "name": "H \"two\" O",
-          "url": "https://open.spotify.com/artist/2ev9Efr1n87BI5ZqZJ8SlW"
-        },
-        {
-          "name": "Rocco LDN",
-          "url": "https://open.spotify.com/artist/012wRb4Wr9RU3zaxSxPTFX"
-        }
-      ],
-      "duration_ms": 275962,
-      "name": "Lovesick",
-      "url": "https://open.spotify.com/track/2f0bZbD4u8HX3Kn7PjKi6C"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -987,26 +987,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "the_1",
-        "url": "https://open.spotify.com/album/2dBiSTOvZ6Q0r3owadT63F"
-      },
-      "artists": [
-        {
-          "name": "Nori",
-          "url": "https://open.spotify.com/artist/7slFzVc5aRrBk0U69aQiXJ"
-        },
-        {
-          "name": "TS7",
-          "url": "https://open.spotify.com/artist/4EV6hgVc6KD0SFOIJJLFki"
-        }
-      ],
-      "duration_ms": 141437,
-      "name": "the_1",
-      "url": "https://open.spotify.com/track/2kdUxRznNPG1G0PdyvA8aE"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "Club Orthodontics",
         "url": "https://open.spotify.com/album/2H9QqWVpc5FwkrIZzCPWG3"
       },
@@ -1051,22 +1031,22 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "Rewind Crew",
-        "url": "https://open.spotify.com/album/2gfHvl5pbe42rnIlWvIkJk"
+        "name": "the_1",
+        "url": "https://open.spotify.com/album/2dBiSTOvZ6Q0r3owadT63F"
       },
       "artists": [
         {
-          "name": "REESE",
-          "url": "https://open.spotify.com/artist/2MRXCqZSMkdI9K46WDWCUX"
+          "name": "Nori",
+          "url": "https://open.spotify.com/artist/7slFzVc5aRrBk0U69aQiXJ"
         },
         {
-          "name": "Diffrent",
-          "url": "https://open.spotify.com/artist/7mycnkT3eOskxxGbN9skkV"
+          "name": "TS7",
+          "url": "https://open.spotify.com/artist/4EV6hgVc6KD0SFOIJJLFki"
         }
       ],
-      "duration_ms": 165666,
-      "name": "Rewind Crew",
-      "url": "https://open.spotify.com/track/02rITP8XxNNuy9fVenZnnm"
+      "duration_ms": 141437,
+      "name": "the_1",
+      "url": "https://open.spotify.com/track/2kdUxRznNPG1G0PdyvA8aE"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -1083,6 +1063,26 @@
       "duration_ms": 160000,
       "name": "See Thru",
       "url": "https://open.spotify.com/track/5bt6nQxl5CP7gfz4JSqGR5"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "Rewind Crew",
+        "url": "https://open.spotify.com/album/2gfHvl5pbe42rnIlWvIkJk"
+      },
+      "artists": [
+        {
+          "name": "REESE",
+          "url": "https://open.spotify.com/artist/2MRXCqZSMkdI9K46WDWCUX"
+        },
+        {
+          "name": "Diffrent",
+          "url": "https://open.spotify.com/artist/7mycnkT3eOskxxGbN9skkV"
+        }
+      ],
+      "duration_ms": 165666,
+      "name": "Rewind Crew",
+      "url": "https://open.spotify.com/track/02rITP8XxNNuy9fVenZnnm"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -1199,6 +1199,26 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
+        "name": "Play Me",
+        "url": "https://open.spotify.com/album/3WoFyZovPkmh9TZaQ3AKjY"
+      },
+      "artists": [
+        {
+          "name": "Shaun Dean",
+          "url": "https://open.spotify.com/artist/1vmJBUoJ6Z4JqU4mlw1bPC"
+        },
+        {
+          "name": "Wardy",
+          "url": "https://open.spotify.com/artist/4e0tXKf00nkEY0X7VzJyzp"
+        }
+      ],
+      "duration_ms": 245106,
+      "name": "Play Me",
+      "url": "https://open.spotify.com/track/1o2G7zTRhV74vhx3QWB9Dl"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
         "name": "Shot to My Heart",
         "url": "https://open.spotify.com/album/454Lye1qTnnMlsEqIyvjs9"
       },
@@ -1227,22 +1247,22 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "Play Me",
-        "url": "https://open.spotify.com/album/3WoFyZovPkmh9TZaQ3AKjY"
+        "name": "Excuses / Dem Ones",
+        "url": "https://open.spotify.com/album/0zxktwa5kjbYbfI0PZFf4K"
       },
       "artists": [
         {
-          "name": "Shaun Dean",
-          "url": "https://open.spotify.com/artist/1vmJBUoJ6Z4JqU4mlw1bPC"
+          "name": "DJ Pantha",
+          "url": "https://open.spotify.com/artist/4E0sJWY67kmUAJHtu4ZcEL"
         },
         {
-          "name": "Wardy",
-          "url": "https://open.spotify.com/artist/4e0tXKf00nkEY0X7VzJyzp"
+          "name": "AMEENAH",
+          "url": "https://open.spotify.com/artist/7ocz03yDMOh5NOWuoSgg6r"
         }
       ],
-      "duration_ms": 245106,
-      "name": "Play Me",
-      "url": "https://open.spotify.com/track/1o2G7zTRhV74vhx3QWB9Dl"
+      "duration_ms": 277787,
+      "name": "Excuses",
+      "url": "https://open.spotify.com/track/4cNwGH7jW3oXpu4ZLxyF2X"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -1263,26 +1283,6 @@
       "duration_ms": 154285,
       "name": "Lose Control",
       "url": "https://open.spotify.com/track/5EkR9ususo4utxW0hdYjv0"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
-        "name": "Excuses / Dem Ones",
-        "url": "https://open.spotify.com/album/0zxktwa5kjbYbfI0PZFf4K"
-      },
-      "artists": [
-        {
-          "name": "DJ Pantha",
-          "url": "https://open.spotify.com/artist/4E0sJWY67kmUAJHtu4ZcEL"
-        },
-        {
-          "name": "AMEENAH",
-          "url": "https://open.spotify.com/artist/7ocz03yDMOh5NOWuoSgg6r"
-        }
-      ],
-      "duration_ms": 277787,
-      "name": "Excuses",
-      "url": "https://open.spotify.com/track/4cNwGH7jW3oXpu4ZLxyF2X"
     },
     {
       "added_at": "2026-11-05 13:22:27",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7t977T5F4kQ.md) - [plain]
 
 > The hottest and recent Ghana party starters\. Cover:   Kuami Eugene
 
-[Spotify](https://open.spotify.com/user/spotify) - 44,736 likes - 80 songs - 3 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 44,788 likes - 80 songs - 3 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7t977T5F4kQ.md) - [plain]
 | 79 | [Price Tag](https://open.spotify.com/track/1ngjcaJ7h8dU7HeS5iZOVL) | [Kwabena Kwabena](https://open.spotify.com/artist/6zKu61RG80pBKOMUbBKNMr), [Medikal](https://open.spotify.com/artist/0pPz4oYqGp2Co2Sx7ORiYL) | [Price Tag](https://open.spotify.com/album/3GvKtlRIiWMal2FGaHK2V2) | 3:29 |
 | 80 | [Aba Jane](https://open.spotify.com/track/6Av0AzALj5GnUJvWqIlIWu) | [MANAMEPEE](https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk) | [TRAPEEZIUM](https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD) | 2:11 |
 
-Snapshot ID: `AAAAAJWx/+V2fmNPivj305WycWs7ByCd`
+Snapshot ID: `AAAAADcrSK8vmeebSUNJ+ZsZ1IQbGE6U`

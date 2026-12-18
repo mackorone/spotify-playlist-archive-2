@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYoL6ZoD9KnI.md) - [plain]
 
 > The essential tracks from Kenshi Yonezu/ hachi\. 米津玄師/ ハチの代表曲を1つのプレイリストで。
 
-[Spotify](https://open.spotify.com/user/spotify) - 366,984 likes - 91 songs - 5 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 367,075 likes - 91 songs - 5 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -100,4 +100,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYoL6ZoD9KnI.md) - [plain]
 | 90 | [おはよう](https://open.spotify.com/track/0b4QgIYuZwSscpccH2Mo5I) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [LOST CORNER](https://open.spotify.com/album/2HfY1kPSmmYfR13OSKYH5T) | 2:20 |
 | 91 | [Mrs.Pumpkinの滑稽な夢 \- ORIGINAL](https://open.spotify.com/track/6AM4kwGUFoCQZyV1mwfo2A) | [hachi](https://open.spotify.com/artist/6ptdMFoqgQZRoccAYK9Opd) | [花束と水葬](https://open.spotify.com/album/28uForAlijhQ8ISFZOZfFw) | 4:18 |
 
-Snapshot ID: `AAAAABpVSrELR71tDl13U6g0ysK/S6nf`
+Snapshot ID: `AAAAAJ6Jvz1eWmBMC9Ivw3ytFNv8vMPF`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd2F3qj8iYeN.md) - [plain]
 
 > Listen to the music that inspired Dune, curated by Hans Zimmer, plus tracks from all three films\. Dune: Part Three, in theatres soon.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,879 likes - 54 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,703 likes - 54 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -63,4 +63,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd2F3qj8iYeN.md) - [plain]
 | 53 | [Only I Will Remain](https://open.spotify.com/track/6yLQmfQLDGtUYHG34W0FcH) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Dune: Part Two \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1PeYjDmxcRNvxLd5mGHuCC) | 6:44 |
 | 54 | [Visions of Chani](https://open.spotify.com/track/3rQPjH9jzcQ8vXRfJELpar) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Dune \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/56k8ay5oE5apR61WIeE4wQ) | 4:27 |
 
-Snapshot ID: `AAAAADvz4XmoAiczY8VsxKR8PqkHEqO5`
+Snapshot ID: `AAAAAN8R80D0AVvmIjFMvPu0DEmozwjc`

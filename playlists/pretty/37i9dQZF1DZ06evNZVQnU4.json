@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 745009,
+  "num_followers": 746257,
   "original_name": "This Is Olivia Dean",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAADAECc+GXFQuH/o2z+W+h7s",
+  "snapshot_id": "ayCDAAAAAAA3UWxudTRKCB20CEj1UDki",
   "tracks": [
     {
       "added_at": null,
@@ -595,8 +595,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dy-Na-Mi-Tee",
-        "url": "https://open.spotify.com/album/42T7gveXlppO28BANQalhd"
+        "name": "Slowly",
+        "url": "https://open.spotify.com/album/1MmWUjcJzazvFlXZmAAGm9"
       },
       "artists": [
         {
@@ -604,9 +604,9 @@
           "url": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
         }
       ],
-      "duration_ms": 182413,
-      "name": "Dy-Na-Mi-Tee",
-      "url": "https://open.spotify.com/track/7aMwi1F7qqHAebvmWnKoBi"
+      "duration_ms": 229155,
+      "name": "Slowly",
+      "url": "https://open.spotify.com/track/4Q3sVNzOHPZRijeORiAxia"
     },
     {
       "added_at": null,
@@ -631,8 +631,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Slowly",
-        "url": "https://open.spotify.com/album/1MmWUjcJzazvFlXZmAAGm9"
+        "name": "Dy-Na-Mi-Tee",
+        "url": "https://open.spotify.com/album/42T7gveXlppO28BANQalhd"
       },
       "artists": [
         {
@@ -640,9 +640,9 @@
           "url": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
         }
       ],
-      "duration_ms": 229155,
-      "name": "Slowly",
-      "url": "https://open.spotify.com/track/4Q3sVNzOHPZRijeORiAxia"
+      "duration_ms": 182413,
+      "name": "Dy-Na-Mi-Tee",
+      "url": "https://open.spotify.com/track/7aMwi1F7qqHAebvmWnKoBi"
     },
     {
       "added_at": null,

@@ -4,7 +4,7 @@
 
 > Play these festive songs upon a winter's night, and have yourself a folksy little Christmas now\. Cover: She & Him
 
-299 songs - 17 hr 25 min
+300 songs - 17 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -27,6 +27,7 @@
 | [Andalucia](https://open.spotify.com/track/4TUOVMzSSHZFUO33KDx6EB) | [Andrew Bird](https://open.spotify.com/artist/4uSftVc3FPWe6RJuMZNEe9) | [HARK!](https://open.spotify.com/album/41h4pqwFRxXDXWsd61hHad) | 3:32 | 2021-12-24 |  |
 | [Angel in the Snow \(from "Oh\. What\. Fun."\)](https://open.spotify.com/track/4PCW2aCVCGcyYPVI0JLp05) | [Fleet Foxes](https://open.spotify.com/artist/4EVpmkEwrLYEg6jIsiPMIb), [Oh\. What\. Fun.](https://open.spotify.com/artist/5VYSkRVd4ZrQo12YhB3t7S) | [Angel in the Snow \(from "Oh\. What\. Fun."\)](https://open.spotify.com/album/7MPeLiCCYvdWWDaMlQBMwJ) | 2:44 | 2025-12-08 |  |
 | [Angels We Have Heard on High](https://open.spotify.com/track/41acBwmsazBajcgBiJZtJP) | [Beta Radio](https://open.spotify.com/artist/0syIRg9MPSpJIC0QCPUaHB) | [The Songs the Season Brings, Vols\. 1\-4](https://open.spotify.com/album/6GLUn1i6c7EeyGemSgddOm) | 2:14 | 2021-12-24 |  |
+| [Anything](https://open.spotify.com/track/3htz0sRGLYHbbAS9QeEqpy) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [Anything](https://open.spotify.com/album/0ULXa77Rw81AiaU4xymLiW) | 3:35 | 2026-12-17 |  |
 | [Arthur McBride](https://open.spotify.com/track/3zkhQWdW4O2t0cnZIdoj3u) | [Mipso](https://open.spotify.com/artist/5Bcrb5qQMVTEbJ43fdIS4A) | [Arthur McBride](https://open.spotify.com/album/4OmYrFiPBU5DoxdMjwQJDH) | 7:10 | 2021-12-24 | 2023-12-16 |
 | [As Soon as Winter Comes](https://open.spotify.com/track/6MlJrVMeHKRPiudD4CUmmS) | [The Bird and the Bear](https://open.spotify.com/artist/3hUMzQQLZ4wFTgV39MxWKC) | [As Soon as Winter Comes](https://open.spotify.com/album/7qSqc1E3tBLouzIim1lNKt) | 4:04 | 2021-12-24 | 2023-12-16 |
 | [Auld Lang Syne](https://open.spotify.com/track/6Q90kBnnL27pCMjIhP4k2Y) | [Sufjan Stevens](https://open.spotify.com/artist/4MXUO7sVCaFgFjoTI5ox5c) | [Silver & Gold](https://open.spotify.com/album/0AVvBrOZ4Hy3yCW8SguJLy) | 1:34 | 2021-12-24 |  |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXckSQXNNdGD6.md) - [plain]
 
 > La banda sonora de tu orgullo\. Foto: LUSILLON.
 
-[Spotify](https://open.spotify.com/user/spotify) - 23,061 likes - 50 songs - 2 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 23,070 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,8 +15,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXckSQXNNdGD6.md) - [plain]
 | 5 | [Vámonos de aquí](https://open.spotify.com/track/7DcOJdgDYMRDKpRY4OHWiB) | [Pablo Alborán](https://open.spotify.com/artist/5M9Bb4adKAgrOFOhc05Y50), [Indiara Sfair](https://open.spotify.com/artist/5WfHQfrrbcQ3AYCcdUvPFh) | [Vámonos de aquí](https://open.spotify.com/album/7cB57OAYP688kLE9Hor4lt) | 2:32 |
 | 6 | [Dramas y comedias](https://open.spotify.com/track/0XxJX5RIwUkX37UIdGZu9C) | [Fangoria](https://open.spotify.com/artist/7CJiKj8TrQSms0WSCKbHm4) | [Cuatricromía](https://open.spotify.com/album/18UM58huO9mAZwvKDPhOvw) | 4:03 |
 | 7 | [LA ÚLTIMA FOTO \(feat\. Yung Beef\)](https://open.spotify.com/track/2MbtNkoq6bHf9gaBDbZ8UO) | [LA GG](https://open.spotify.com/artist/4fRds1OyVsJicr3XCMM6uM), [A7MANI](https://open.spotify.com/artist/2i0hgxOj4jDz6bPN9Ks1cP), [Yung Beef](https://open.spotify.com/artist/1rTUwYS38LkQTlT2fhikch) | [LA ÚLTIMA FOTO \(feat\. Yung Beef\)](https://open.spotify.com/album/4pJIFvJYs3phMbkTIfVmkE) | 2:59 |
-| 8 | [Calypso](https://open.spotify.com/track/0xDX2eQsx9F4xHVMNPvVge) | [Guitarricadelafuente](https://open.spotify.com/artist/0oBiYchunKTMDesVICwrvL) | [Calypso](https://open.spotify.com/album/7rfrQpTh58BeQfjmA4n2Yi) | 2:31 |
-| 9 | [CONEJITA PLAYBOY](https://open.spotify.com/track/42U40DG6b3VVCBfgeBSxGH) | [Metrika](https://open.spotify.com/artist/51WwqSqhXeyz3q9Q105Kjy), [Came Beats](https://open.spotify.com/artist/6Q3ske8DX705YojfAgidez) | [CONEJITA PLAYBOY](https://open.spotify.com/album/206r467aoLTOWH9u436PKi) | 2:18 |
+| 8 | [CONEJITA PLAYBOY](https://open.spotify.com/track/42U40DG6b3VVCBfgeBSxGH) | [Metrika](https://open.spotify.com/artist/51WwqSqhXeyz3q9Q105Kjy), [Came Beats](https://open.spotify.com/artist/6Q3ske8DX705YojfAgidez) | [CONEJITA PLAYBOY](https://open.spotify.com/album/206r467aoLTOWH9u436PKi) | 2:18 |
+| 9 | [Calypso](https://open.spotify.com/track/0xDX2eQsx9F4xHVMNPvVge) | [Guitarricadelafuente](https://open.spotify.com/artist/0oBiYchunKTMDesVICwrvL) | [Calypso](https://open.spotify.com/album/7rfrQpTh58BeQfjmA4n2Yi) | 2:31 |
 | 10 | [Tiempos bonitos](https://open.spotify.com/track/258hs8zltfhkeItvntuQQp) | [Pablo Alborán](https://open.spotify.com/artist/5M9Bb4adKAgrOFOhc05Y50) | [Tiempos bonitos](https://open.spotify.com/album/7CJaAVgm66Bv93zDWgsVpk) | 2:34 |
 | 11 | [Inventas](https://open.spotify.com/track/173lmkd2LSjnWOh9jWif87) | [Vanesa Martín](https://open.spotify.com/artist/5kSJMVPcTITrSZxTrHllVN) | [Grandes Éxitos](https://open.spotify.com/album/5J7L9JLWJtA6oFGVZgnBCs) | 3:36 |
 | 12 | [Pendiente De Mí](https://open.spotify.com/track/1GiP9p80DQOgYs6CJre3Ok) | [LUSILLON](https://open.spotify.com/artist/3boSqy30OQ3ES9e3UJb6Up) | [Pendiente De Mí](https://open.spotify.com/album/7FtFzQYSse2kL2b5cZ4hJK) | 4:02 |
@@ -39,16 +39,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXckSQXNNdGD6.md) - [plain]
 | 29 | [te estoy amando locamente](https://open.spotify.com/track/2IltAdomr7NTupuii8E26h) | [Tatiana Delalvz](https://open.spotify.com/artist/4rFr57FRQgkd7FSwvQxBNP) | [te estoy amando locamente](https://open.spotify.com/album/0EK4VE2KPToSyUAyHVTuwy) | 2:48 |
 | 30 | [Culpa del DJ](https://open.spotify.com/track/3GU0y3THGKlB52gvo2yLGj) | [David Rees](https://open.spotify.com/artist/2CQHyfluB4mliyv193Qn2L) | [Culpa del DJ](https://open.spotify.com/album/0Y6ClleAwGn3ye7FOmT6eF) | 3:31 |
 | 31 | [Primavera](https://open.spotify.com/track/4idzZPbOKWkdaCK5yljYXP) | [Joanna Crass](https://open.spotify.com/artist/5NH7AZYpUjd9UL1vR3KMzD) | [Primavera](https://open.spotify.com/album/15sj9DWaanj1WbtHnvcYbn) | 2:36 |
-| 32 | [No sé si podré](https://open.spotify.com/track/5YShtRhkvYZd32bdrvPHwZ) | [Lucia De la Puerta](https://open.spotify.com/artist/0LELId4nuwKoBlDUkRsuFa) | [No sé si podré](https://open.spotify.com/album/7sHLvCnH9HDhnk0kCcwJxB) | 2:42 |
-| 33 | [Golpeo](https://open.spotify.com/track/3pyEWCK9U4zgwMI08MdRBy) | [Kercho](https://open.spotify.com/artist/2Dg9RuLl8nw2gkoirqZQkR), [Benzie](https://open.spotify.com/artist/3eohCag0W34l6pN5g3woRS) | [DANDO CLASE](https://open.spotify.com/album/0jaKpATjABClztaJtfH12s) | 3:15 |
-| 34 | [Cuando el sol bese a la luna](https://open.spotify.com/track/4ozZG3Cgiyf17pVda3p02S) | [Martin](https://open.spotify.com/artist/7axPkSaeZBpVJRyOj5vKPC) | [Cuando el sol bese a la luna](https://open.spotify.com/album/69dTwJHcOc4xcmpzpGKKgf) | 2:23 |
-| 35 | [Mocatriz](https://open.spotify.com/track/4FpRhJ7lOtetHL1zwZSYuP) | [Ojete Calor](https://open.spotify.com/artist/39OG2j99BjXdZbgj9mgF9x) | [Mocatriz](https://open.spotify.com/album/5yxi46mo07ZvsIYSHpcYHe) | 3:57 |
+| 32 | [Golpeo](https://open.spotify.com/track/3pyEWCK9U4zgwMI08MdRBy) | [Kercho](https://open.spotify.com/artist/2Dg9RuLl8nw2gkoirqZQkR), [Benzie](https://open.spotify.com/artist/3eohCag0W34l6pN5g3woRS) | [DANDO CLASE](https://open.spotify.com/album/0jaKpATjABClztaJtfH12s) | 3:15 |
+| 33 | [Cuando el sol bese a la luna](https://open.spotify.com/track/4ozZG3Cgiyf17pVda3p02S) | [Martin](https://open.spotify.com/artist/7axPkSaeZBpVJRyOj5vKPC) | [Cuando el sol bese a la luna](https://open.spotify.com/album/69dTwJHcOc4xcmpzpGKKgf) | 2:23 |
+| 34 | [Mocatriz](https://open.spotify.com/track/4FpRhJ7lOtetHL1zwZSYuP) | [Ojete Calor](https://open.spotify.com/artist/39OG2j99BjXdZbgj9mgF9x) | [Mocatriz](https://open.spotify.com/album/5yxi46mo07ZvsIYSHpcYHe) | 3:57 |
+| 35 | [No sé si podré](https://open.spotify.com/track/5YShtRhkvYZd32bdrvPHwZ) | [Lucia De la Puerta](https://open.spotify.com/artist/0LELId4nuwKoBlDUkRsuFa) | [No sé si podré](https://open.spotify.com/album/7sHLvCnH9HDhnk0kCcwJxB) | 2:42 |
 | 36 | [Mejor mañana](https://open.spotify.com/track/4t3ygqKQUD3iZvTl9wgkZN) | [Alba Reche](https://open.spotify.com/artist/4mkCQKEe89EI0kn0Q7tMyK) | [Mejor mañana](https://open.spotify.com/album/4Z8kBNb9uF82tZ8lyB3Zne) | 3:23 |
 | 37 | [Da Me](https://open.spotify.com/track/25wuRe51bNX1zQXWKxWm9Y) | [Alice Wonder](https://open.spotify.com/artist/0SquRSkIJbzPqCUxG2EZMi) | [Da Me](https://open.spotify.com/album/6bY3R8Ne0tYamDMo16D27k) | 1:56 |
 | 38 | [apostarlo todo](https://open.spotify.com/track/2KXpFHLlvratyU6iLYn1hx) | [RUSLANA](https://open.spotify.com/artist/0Hx5M9oJbPM1sGqQ6iNgkB) | [ANOMIA](https://open.spotify.com/album/61FFm8do96pccd8VTcShLU) | 2:36 |
 | 39 | [Objetos Perdidos](https://open.spotify.com/track/5yaKeKUta80OzEByYcf3FG) | [Vanesa Martín](https://open.spotify.com/artist/5kSJMVPcTITrSZxTrHllVN) | [Objetos Perdidos](https://open.spotify.com/album/6peIb3lWOnZHYr58jFcSRZ) | 3:27 |
-| 40 | [Imagino](https://open.spotify.com/track/26Jvuu9ac1YtM8dG5VaRuF) | [Cariño](https://open.spotify.com/artist/7fWD0BSDlixbj6YNQyHTLh) | [Pop! Magic! Tragedy!](https://open.spotify.com/album/4LAnWZ32gRPhn2PZFle8D4) | 3:11 |
-| 41 | [JHONNY](https://open.spotify.com/track/1gSfI5vGpoPI8lwcBfzLmW) | [BAJOCERO X](https://open.spotify.com/artist/0zry48rNmbs7Qd3gM4YkEq), [Kercho](https://open.spotify.com/artist/2Dg9RuLl8nw2gkoirqZQkR) | [JHONNY](https://open.spotify.com/album/4J2lVjLVledSnr0eM5uHUA) | 2:38 |
+| 40 | [JHONNY](https://open.spotify.com/track/1gSfI5vGpoPI8lwcBfzLmW) | [BAJOCERO X](https://open.spotify.com/artist/0zry48rNmbs7Qd3gM4YkEq), [Kercho](https://open.spotify.com/artist/2Dg9RuLl8nw2gkoirqZQkR) | [JHONNY](https://open.spotify.com/album/4J2lVjLVledSnr0eM5uHUA) | 2:38 |
+| 41 | [Imagino](https://open.spotify.com/track/26Jvuu9ac1YtM8dG5VaRuF) | [Cariño](https://open.spotify.com/artist/7fWD0BSDlixbj6YNQyHTLh) | [Pop! Magic! Tragedy!](https://open.spotify.com/album/4LAnWZ32gRPhn2PZFle8D4) | 3:11 |
 | 42 | [ALLÁ ARRIBITA](https://open.spotify.com/track/1C5K3rwkMi81uq2maBIAfm) | [Rodrigo Cuevas](https://open.spotify.com/artist/1d3CepUS2V6F3cP9YWNfUO) | [Manual de Romería](https://open.spotify.com/album/74g36yb3N2FdsGIoUf4CH0) | 3:21 |
 | 43 | [INEVITABLE](https://open.spotify.com/track/2I3gBMILZCJAfjSsRQ7GpL) | [Blas Cantó](https://open.spotify.com/artist/3IJtdFn9IKbFvNvZqOJA46) | [AQUILES, Vol.1](https://open.spotify.com/album/4oWBIZGmL0mAQI5NAKwNVb) | 2:53 |
 | 44 | [El Destello](https://open.spotify.com/track/3RejEb5bp6ixsZxUa9yEWA) | [Juanjo Bona](https://open.spotify.com/artist/471C5Rq1AJAT1Y1Epd56XF), [Martin](https://open.spotify.com/artist/7axPkSaeZBpVJRyOj5vKPC) | [El Destello](https://open.spotify.com/album/0gwNvd96sZlBHuI2af1TRD) | 2:40 |
@@ -57,6 +57,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXckSQXNNdGD6.md) - [plain]
 | 47 | [Un Mundo Feliz](https://open.spotify.com/track/2DYuMgoUq4Dyiz7k2UfCJf) | [Rodrigo Cuevas](https://open.spotify.com/artist/1d3CepUS2V6F3cP9YWNfUO), [Massiel](https://open.spotify.com/artist/7gAcNqHWOMnqnsTBjq7v0T) | [Manual de Belleza](https://open.spotify.com/album/2CgN7GeZdAbOeqsrra7x4b) | 4:31 |
 | 48 | [Déjalo Ir](https://open.spotify.com/track/3dwNV44galFE5WawZyK9Z7) | [Martin](https://open.spotify.com/artist/7axPkSaeZBpVJRyOj5vKPC) | [La Insolación](https://open.spotify.com/album/2MXZYf9orI7MEZhgSs0j5j) | 3:07 |
 | 49 | [Mujerón](https://open.spotify.com/track/5vL9Gs5JfUAB0fcwhRJosC) | [Ptazeta](https://open.spotify.com/artist/5UN0rzL594mWY2RbOtZqIN), [Villano Antillano](https://open.spotify.com/artist/1pi7nGhOM7PTHR5YEgXVGq) | [GORGONA](https://open.spotify.com/album/7Ae5Sye34ZPoRJiogQv7LD) | 2:50 |
-| 50 | [Asociación aleatoria](https://open.spotify.com/track/1djn2o3kn0L4KEDNjZrhfn) | [Yoly Saa](https://open.spotify.com/artist/599d8L6EF6XYR133olSRTW) | [Ojo de pez](https://open.spotify.com/album/6HgEnQIZFz2tLLJeJ8UZ7H) | 3:25 |
+| 50 | [AÉREO](https://open.spotify.com/track/6ZxC73SVxO8BmDMqYwuESq) | [Jimena Amarillo](https://open.spotify.com/artist/29cPgYFoxExwmptUrlnYmm), [Richard Houghten](https://open.spotify.com/artist/1CsZ0ihKPWBDUERlQt8ekr) | [AÉREO](https://open.spotify.com/album/6PEgDdQksRav7vosjgAxtl) | 2:41 |
 
-Snapshot ID: `AAAAAIEcWnnUPQStwlKWqwFwJEkatIqD`
+Snapshot ID: `AAAAADd/ohqPq1NbYYCUBbDnOoxZdNZC`

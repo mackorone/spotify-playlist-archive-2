@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2P3E6UOxZyt.md) - [plain]
 
 > 2026 突圍的新聲音。Cover: KAXA
 
-[Spotify](https://open.spotify.com/user/spotify) - 31,522 likes - 42 songs - 2 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 31,523 likes - 42 songs - 2 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -51,4 +51,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2P3E6UOxZyt.md) - [plain]
 | 41 | [Invincible \(Netflix影集《回魂計》插曲\)](https://open.spotify.com/track/3ESaFhPZh7MvuJTJmNmerc) | [KAXA](https://open.spotify.com/artist/5Hq9W4AHt4ykIEJp6ObqOG) | [Invincible \(Netflix影集《回魂計》插曲\)](https://open.spotify.com/album/7McbXC1sD4dgXKWDgtJczg) | 3:21 |
 | 42 | [TAIGER](https://open.spotify.com/track/5hcDHXQaHWMWccdv9Ee03j) | [Quanzo](https://open.spotify.com/artist/2xZ5jDLM2DzHd0UoeIquZn) | [TAIGER](https://open.spotify.com/album/7o8u0s4XMhv7rvExCBSnyk) | 1:02 |
 
-Snapshot ID: `AAAAACWqYnM/vs/DaHnVdDqT7XOBI/eW`
+Snapshot ID: `AAAAAA0rUiK7A6wq3HgMa4CivlNFPr9h`

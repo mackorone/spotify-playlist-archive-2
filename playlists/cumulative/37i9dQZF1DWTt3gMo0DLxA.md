@@ -2,7 +2,7 @@
 
 ### [Trending Now Telugu](https://open.spotify.com/playlist/37i9dQZF1DWTt3gMo0DLxA)
 
-> Trending songs from Tollywood! <br/>Cover: Aaya Sher
+> Trending songs from Tollywood! <br/>Cover: Kaaka
 
 478 songs - 1 day 8 hr 3 min
 

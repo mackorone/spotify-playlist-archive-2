@@ -1135,6 +1135,28 @@
     },
     {
       "album": {
+        "name": "Andere Frequentie",
+        "url": "https://open.spotify.com/album/3mJguQFuZMGO5xu5jICQ61"
+      },
+      "artists": [
+        {
+          "name": "Saaff",
+          "url": "https://open.spotify.com/artist/5N0oMOcqrh2ycDSKCo3raQ"
+        },
+        {
+          "name": "Omachh",
+          "url": "https://open.spotify.com/artist/3aOOX1imR5rxI4Gx7BiPbK"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167852,
+      "name": "Lifestyle",
+      "url": "https://open.spotify.com/track/1oEqPY4aaU3mLqne8O70D2"
+    },
+    {
+      "album": {
         "name": "Madagaskar",
         "url": "https://open.spotify.com/album/2x1a73X0WfaZWFfcrm3SUD"
       },
@@ -1212,6 +1234,24 @@
       "duration_ms": 172320,
       "name": "METEN & WEGEN",
       "url": "https://open.spotify.com/track/28bjLDVYB7Eu7S1zDYEBTY"
+    },
+    {
+      "album": {
+        "name": "Mindstate",
+        "url": "https://open.spotify.com/album/12HwaZ3fJXfdOUS23IWxnY"
+      },
+      "artists": [
+        {
+          "name": "OYSTER",
+          "url": "https://open.spotify.com/artist/5vxYgsUqkYuqL5nLzwnKsk"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145104,
+      "name": "Mindstate",
+      "url": "https://open.spotify.com/track/78HCSQ2KlsdqCndWif7ruc"
     },
     {
       "album": {
@@ -1896,7 +1936,7 @@
       ],
       "date_added": "2025-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 132328,
       "name": "SUPREME",
       "url": "https://open.spotify.com/track/5quw3QXbs7SPmC1bUkHzp7"
@@ -1972,7 +2012,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 125281,
       "name": "Wat Gaat",
       "url": "https://open.spotify.com/track/3zVYfCzJ7PPvshOl1Lt0vi"

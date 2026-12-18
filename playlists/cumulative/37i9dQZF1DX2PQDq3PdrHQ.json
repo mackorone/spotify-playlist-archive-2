@@ -904,7 +904,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 156025,
       "name": "an evening together",
       "url": "https://open.spotify.com/track/5YuoXYjRhm3aZYr6MevV7l"
@@ -3733,6 +3733,24 @@
     },
     {
       "album": {
+        "name": "Dewake",
+        "url": "https://open.spotify.com/album/5F8alwqvfmwFwOy8tW7CRA"
+      },
+      "artists": [
+        {
+          "name": "henry loops",
+          "url": "https://open.spotify.com/artist/15pHVeLU2nmaUkhMoremIO"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133003,
+      "name": "Dewake",
+      "url": "https://open.spotify.com/track/69c1ALdnfrOdVM336yv5L8"
+    },
+    {
+      "album": {
         "name": "Disconnect",
         "url": "https://open.spotify.com/album/3rhmOQwuwvh2YOevVyAcFQ"
       },
@@ -4632,7 +4650,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 137743,
       "name": "Easy Now",
       "url": "https://open.spotify.com/track/1Tc8vKLDCYFnW7ewNclL7g"
@@ -17620,6 +17638,28 @@
       "duration_ms": 154567,
       "name": "Walking On Ice",
       "url": "https://open.spotify.com/track/4PZQsBL3KVJIvSX4uLQAqI"
+    },
+    {
+      "album": {
+        "name": "walking to somewhere",
+        "url": "https://open.spotify.com/album/4G6lV9X44TjxmRkGTs5OsO"
+      },
+      "artists": [
+        {
+          "name": "AC",
+          "url": "https://open.spotify.com/artist/57wYqpfSos9R8uxfvfkMAG"
+        },
+        {
+          "name": "Krynoze",
+          "url": "https://open.spotify.com/artist/3iGthn6RykA9JUHnilAIr0"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128000,
+      "name": "walking to somewhere",
+      "url": "https://open.spotify.com/track/3mYwzyRRWU3puqJDpwGYTO"
     },
     {
       "album": {

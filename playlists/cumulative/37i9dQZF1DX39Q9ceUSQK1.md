@@ -4,11 +4,11 @@
 
 > Nieuwe alternative & rock releases\. Cover: Honey I'm Home
 
-1,100 songs - 2 day 16 hr 10 min
+1,101 songs - 2 day 16 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
-| [\#5](https://open.spotify.com/track/4RPgsLbTlrpoLwXqEpkhQD) | [Nothing But Thieves](https://open.spotify.com/artist/1kDGbuxWknIKx4FlgWxiSp) | [Stray Dogs](https://open.spotify.com/album/4N31AIbwVZbbfDe48xbGnY) | 4:06 | 2026-09-28 |  |
+| [\#5](https://open.spotify.com/track/4RPgsLbTlrpoLwXqEpkhQD) | [Nothing But Thieves](https://open.spotify.com/artist/1kDGbuxWknIKx4FlgWxiSp) | [Stray Dogs](https://open.spotify.com/album/4N31AIbwVZbbfDe48xbGnY) | 4:06 | 2026-09-28 | 2026-12-18 |
 | [12 to 12](https://open.spotify.com/track/6MrLkXsMmHaYt680fhJUAq) | [sombr](https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S) | [12 to 12](https://open.spotify.com/album/2TrTb21wiXbwQohvN1UfFV) | 4:02 | 2025-08-08 | 2025-10-22 |
 | [2016 Souvenir](https://open.spotify.com/track/5NU4wuMNc1cmmU1Hz7bAS6) | [Melle](https://open.spotify.com/artist/0tNutPAfpYEeY6YEzwIXQp) | [2016 Souvenir](https://open.spotify.com/album/39vTbO74E9x89LBkZqh6xp) | 2:53 | 2025-05-01 | 2025-07-11 |
 | [2017](https://open.spotify.com/track/5DGeJrmkia0RZS2m1qzOlt) | [Zakmes](https://open.spotify.com/artist/2BwsNDoJpoq6wk8ZK6UZgt) | [2017](https://open.spotify.com/album/0CVtpDDCVCvB4dWoBngolU) | 2:53 | 2026-08-31 | 2026-10-30 |
@@ -55,6 +55,7 @@
 | [All The Names](https://open.spotify.com/track/25VSaYS6vsaBBfw6XsbrnJ) | [a fungus](https://open.spotify.com/artist/067eX6DglgkJ7Ey7Gkl9OU) | [Field Relief](https://open.spotify.com/album/5kTU3vt2DzIXyNteROC3Hw) | 3:46 | 2025-08-29 | 2025-11-20 |
 | [All The Time](https://open.spotify.com/track/1chSIMG2RYnBeTlp2OS7Bx) | [Mood Bored](https://open.spotify.com/artist/3MrcMcqcIqymHOmn3hhpIu) | [All The Time](https://open.spotify.com/album/2LCHdPqBVEyUZCdgDSM6H4) | 3:09 | 2024-11-22 | 2025-02-04 |
 | [All Threes](https://open.spotify.com/track/35sd4MUuPOsHGZfUPLqf5z) | [Bright Eyes](https://open.spotify.com/artist/5o206eFLx38glA2bb4zqIU), [Cat Power](https://open.spotify.com/artist/6G7OerKc3eBO9sVkRNopFC) | [Five Dice, All Threes](https://open.spotify.com/album/7fA59NGyyUumdoTH3HmWav) | 5:24 | 2024-09-24 | 2024-11-08 |
+| [Allergic To Myself](https://open.spotify.com/track/2ODwgq8eRwYbmzHHCoZgZo) | [Palaye Royale](https://open.spotify.com/artist/0hAd6zwEgt9ILuMDY1prcI) | [Allergic To Myself](https://open.spotify.com/album/1sBbQlR531VeQ926QszLnG) | 2:43 | 2026-12-17 |  |
 | [Alone](https://open.spotify.com/track/7zHhP0CHO4cONkImJ0Oau6) | [The Cure](https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s) | [Alone](https://open.spotify.com/album/5Fe0AaIdua2BPx5cTXMM4M) | 6:48 | 2024-10-04 | 2024-11-23 |
 | [Amateur Psychology](https://open.spotify.com/track/01hSTHQWjozJ9pWWwYM1RZ) | [Kiki Annette](https://open.spotify.com/artist/2M1xxVsfnDhcmP8wGmjFB8) | [And Scene!](https://open.spotify.com/album/7rHdsOR9UCWCVutcQXRGHY) | 3:24 | 2026-04-16 | 2026-07-18 |
 | [American Dream](https://open.spotify.com/track/14rjxUlB3cztgcCXWOYg4j) | [Circa Waves](https://open.spotify.com/artist/6hl5k4gLl1p3sjhHcb57t2) | [American Dream](https://open.spotify.com/album/0pq5HLaL15cX8fEh7DTTvw) | 2:25 | 2024-11-07 | 2025-01-24 |

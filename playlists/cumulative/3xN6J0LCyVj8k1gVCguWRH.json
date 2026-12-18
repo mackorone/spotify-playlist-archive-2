@@ -53770,7 +53770,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-23",
+      "date_removed": null,
       "duration_ms": 283500,
       "name": "I Was Falling in Love With You",
       "url": "https://open.spotify.com/track/3ycsbxz2afSY6eOHdTsWKc"
@@ -60226,6 +60226,24 @@
       "duration_ms": 171354,
       "name": "Killer",
       "url": "https://open.spotify.com/track/4cHauKMFvvo4USypSc6uWi"
+    },
+    {
+      "album": {
+        "name": "Marauder (That Was Once Joy)",
+        "url": "https://open.spotify.com/album/22isHQgGpJqOBGMRptHCds"
+      },
+      "artists": [
+        {
+          "name": "Brian Halloran",
+          "url": "https://open.spotify.com/artist/6ZIhPdCw6sfJOO0llriyVS"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238500,
+      "name": "Kind",
+      "url": "https://open.spotify.com/track/6BDzmTTipNEHd6or0i6iR9"
     },
     {
       "album": {
@@ -102940,7 +102958,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 171130,
       "name": "Start of the End",
       "url": "https://open.spotify.com/track/2lHV8vwLWZxbKHEAopRLAQ"
@@ -123186,7 +123204,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 227986,
       "name": "What You Say",
       "url": "https://open.spotify.com/track/1j5ujGZL4GcH5Yva5y3lUR"

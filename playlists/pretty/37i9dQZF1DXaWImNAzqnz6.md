@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaWImNAzqnz6.md) - [plain]
 
 > The home of the vulture is hosted by The Buck \(Lindsey Buckingham\)\. Let him transport you with classic rock hits\. The buck starts here on V\-Rock.
 
-[Spotify](https://open.spotify.com/user/spotify) - 41,100 likes - 65 songs - 4 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,173 likes - 65 songs - 4 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaWImNAzqnz6.md) - [plain]
 | 64 | [Better Be Good to Me](https://open.spotify.com/track/47FgeOsQyPhbwd7ZAyiBJo) | [Tina Turner](https://open.spotify.com/artist/1zuJe6b1roixEKMOtyrEak) | [Simply the Best](https://open.spotify.com/album/1ZFC0iOKUp4M16eHXVaeG4) | 3:42 |
 | 65 | [Black Cars](https://open.spotify.com/track/6RL5nRfZ2ubP8wIiPOjOSr) | [Gino Vannelli](https://open.spotify.com/artist/6ltcwvni6HdZAJaWhmIvNR) | [Black Cars \(Bonus Track Version\)](https://open.spotify.com/album/4GLC09dfJJEG2aTxUeA2UO) | 3:08 |
 
-Snapshot ID: `AAAAAJPhHEne7vvbTiC1ilof1Ap0NDPi`
+Snapshot ID: `AAAAAJFeW5Rzx/abnC/qiASZ633N5E5C`

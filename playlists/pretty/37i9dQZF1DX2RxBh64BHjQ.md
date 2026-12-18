@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2RxBh64BHjQ.md) - [plain]
 
 > The official voice of the next generation\. Cover: <a href="spotify:artist:1zEHBw7xQf0drXZagRkciU">Molly Santana</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,680,164 likes - 100 songs - 4 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,679,851 likes - 100 songs - 4 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2RxBh64BHjQ.md) - [plain]
 | 65 | [Sey Mami](https://open.spotify.com/track/0cZmwo85fwCqA1xTF4PPFA) | [Cinco Suave](https://open.spotify.com/artist/1WeKYh21pkgNuU1IfHGZVd) | [Sey Mami](https://open.spotify.com/album/0ksGtmJysm4zKtB0k6Auwr) | 1:48 |
 | 66 | [The Reason](https://open.spotify.com/track/516uidCNlk9W6eVpYnyohj) | [Lil Boss](https://open.spotify.com/artist/6cKExR8TKTAZr7pOChcCtG) | [The Reason](https://open.spotify.com/album/6cpwZkfEGcWChIxSWcwRNS) | 1:50 |
 | 67 | [Thick One \(with Skilla Baby & Kash Doll\) \- Remix](https://open.spotify.com/track/5KBmIlmWz3qU5JnICetxcq) | [42 Dugg](https://open.spotify.com/artist/45gHcnDnMC15sgx3VL7ROG), [Skilla Baby](https://open.spotify.com/artist/1GVenmuuAtusi17LY6FvgI), [Kash Doll](https://open.spotify.com/artist/3u579Gdap91lMptBSdXTpf) | [Thick One \(with Skilla Baby & Kash Doll\) \[Remix\]](https://open.spotify.com/album/300TtHqLZ25gqKHvg0KPIE) | 2:39 |
-| 68 | [Not Yours](https://open.spotify.com/track/1Wlxvl98MLBcyXsVF6VDnt) | [Lady Binladen](https://open.spotify.com/artist/7uhhz6hbxdJlbHIbmqvAAT) | [Not Yours](https://open.spotify.com/album/2dmEvjeosmWip7SSpV7wro) | 2:36 |
+| 68 | [Not Yours](https://open.spotify.com/track/1Wlxvl98MLBcyXsVF6VDnt) | [Ahmya](https://open.spotify.com/artist/5W3BgWdl8Glvaf5xmVLtyh) | [Not Yours](https://open.spotify.com/album/2dmEvjeosmWip7SSpV7wro) | 2:36 |
 | 69 | [Spoil Myself](https://open.spotify.com/track/1Xrt390iOwVF78hcAKo8ix) | [KenTheMan](https://open.spotify.com/artist/6o4O5GX5kOWAGXtZUedxo3) | [I Love 304s](https://open.spotify.com/album/17525Qh1kJxVYWVSBYJB1h) | 2:32 |
 | 70 | [What you Know](https://open.spotify.com/track/2tbxEdJWzM7vT2OR8zLDFs) | [PLUTO](https://open.spotify.com/artist/4uqHgaeBynLBQgfhMEIm1G) | [Diary Of A Young Lit B\*tch](https://open.spotify.com/album/5fmJLK908UzunIOHhZE5Au) | 1:42 |
 | 71 | [Earn Ya Rank \- Remix](https://open.spotify.com/track/4zTnfYNLBdrazWNiPNzaLH) | [Spazz Vet](https://open.spotify.com/artist/2Zdj2daLM2RL7VJtg9tBsf), [VonOff1700](https://open.spotify.com/artist/47UhY4DqayBiq2gp43WOcZ), [Surf7](https://open.spotify.com/artist/1GqOAHeo3iMrmaisKTANNj) | [Earn Ya Rank \(Remix\)](https://open.spotify.com/album/3Z40sPGGWxZNj5pNOqDkTn) | 3:03 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2RxBh64BHjQ.md) - [plain]
 | 99 | [Griddlë](https://open.spotify.com/track/1VvXLOfkv1zxa3LZ0zBXt2) | [Yeat](https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx), [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [ADL](https://open.spotify.com/album/6sKe2lWmQxRYhhUnN7dln3) | 2:37 |
 | 100 | [idk idk](https://open.spotify.com/track/3CZ0ba4RIVdv40FbjHpOEA) | [Jim Legxacy](https://open.spotify.com/artist/7IrBqZo6diq3hV3GpUhrs2) | [idk idk](https://open.spotify.com/album/1ovpuKaHI7hSKSUTQtLfJ1) | 2:26 |
 
-Snapshot ID: `AAAAAJgP/7m6sISBtR7xg5J3Wp0BrLr5`
+Snapshot ID: `AAAAANzxD2b0H+/V2tN1d8DG/+eyQ4bm`

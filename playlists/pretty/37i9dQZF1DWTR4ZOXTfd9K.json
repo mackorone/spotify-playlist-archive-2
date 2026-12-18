@@ -1,15 +1,31 @@
 {
   "description": "The best music from one of the greatest jazz labels.",
-  "num_followers": 550489,
+  "num_followers": 550528,
   "original_name": "Jazz Classics Blue Note Edition",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMxHu1zqodPSpt4gUYmFyyMQGuWr",
+  "snapshot_id": "AAAAAAVTAf/C2FQyCWYitDgJqf4QZ2He",
   "tracks": [
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
+      "album": {
+        "name": "Introducing Johnny Griffin (Rudy Van Gelder Edition / Remastered)",
+        "url": "https://open.spotify.com/album/2gxZYG5TEl9kZyyxIQqIAd"
+      },
+      "artists": [
+        {
+          "name": "Johnny Griffin",
+          "url": "https://open.spotify.com/artist/52cM6vrM4MJ8g4H7Ibo5fZ"
+        }
+      ],
+      "duration_ms": 259040,
+      "name": "Nice And Easy - Remastered 2006/Rudy Van Gelder Edition",
+      "url": "https://open.spotify.com/track/3E7QzgM8Je4hyf0kK8tGmD"
+    },
+    {
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "The Big Beat (The Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/3xTvTulNR8Ba1uk0oDaQbs"
@@ -25,7 +41,7 @@
       "url": "https://open.spotify.com/track/0fYXEHGIJqfimplx8Y4683"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "True Blue",
         "url": "https://open.spotify.com/album/2E4Zyg78Slt7IyJhIbYbtW"
@@ -41,7 +57,7 @@
       "url": "https://open.spotify.com/track/1s1UN3QMJGyhXQAuMqNcbK"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Takin' Off (Expanded Edition)",
         "url": "https://open.spotify.com/album/61bXefFZqGbVkmb7qzIIOl"
@@ -57,7 +73,7 @@
       "url": "https://open.spotify.com/track/38xcUjiTP1ivfb7ObwjyGA"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "The Gigolo",
         "url": "https://open.spotify.com/album/56V2eJVmkq6mR8Hq1BNX7O"
@@ -73,7 +89,7 @@
       "url": "https://open.spotify.com/track/5rwGCOUvBnU085gHXc14Sl"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Breaking Point",
         "url": "https://open.spotify.com/album/0FeZbhuzIoD7E5ru2eDpIH"
@@ -89,7 +105,7 @@
       "url": "https://open.spotify.com/track/5xgeO0wpUxkWntIc609J87"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "It's Time",
         "url": "https://open.spotify.com/album/2DEbRTEPlHdqclwzhto4Aa"
@@ -105,10 +121,10 @@
       "url": "https://open.spotify.com/track/3Jo5ZN5h9i6OiGiZhLYPxm"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
-        "name": "Grand Street",
-        "url": "https://open.spotify.com/album/6TIjvKJlXCo4mJUYJRUdJV"
+        "name": "If Ever You Would Leave Us (we play for Rollins)",
+        "url": "https://open.spotify.com/album/5PmMSDVFehJgsXszJBnwes"
       },
       "artists": [
         {
@@ -130,10 +146,10 @@
       ],
       "duration_ms": 224868,
       "name": "Grand Street",
-      "url": "https://open.spotify.com/track/2NxHjUNJbp9udozC5zCUxy"
+      "url": "https://open.spotify.com/track/0qQAunHXl7dAY5lHZydhEV"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Soul Station",
         "url": "https://open.spotify.com/album/731OW49heGHCMrMOREHYlY"
@@ -149,7 +165,7 @@
       "url": "https://open.spotify.com/track/10kVwPSRjUYja0EtdqmXHe"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Cool Struttin' (Remastered / Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/38ERGmBgDAsCTb4KNeopsX"
@@ -165,7 +181,7 @@
       "url": "https://open.spotify.com/track/7CnOzCWGrTINcDExG6u99y"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Blue Train: The Complete Masters",
         "url": "https://open.spotify.com/album/4bdyaPEbYeZtlCLfWzDpTI"
@@ -181,7 +197,7 @@
       "url": "https://open.spotify.com/track/3CABfEMOTXoF4HoBm4HsWH"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Song For My Father",
         "url": "https://open.spotify.com/album/4LEnATSqKeANOJ0mLUAuCE"
@@ -197,7 +213,7 @@
       "url": "https://open.spotify.com/track/1CDBaGlisZlOJzvx88lL8A"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "ARTEMIS",
         "url": "https://open.spotify.com/album/2NHS9RKnUaFqVU13hHgDAP"
@@ -213,7 +229,7 @@
       "url": "https://open.spotify.com/track/3DeSfcOZOa7DUhLB4LVrpd"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Parks Lope",
         "url": "https://open.spotify.com/album/2nhIT2pL2ksz0enUCRYudn"
@@ -229,7 +245,7 @@
       "url": "https://open.spotify.com/track/0SPP6x0Ss25Ulwfsj4cFrg"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Speak No Evil (The Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/27Rl7A8jXEQOkIfUKOa6ZU"
@@ -245,7 +261,7 @@
       "url": "https://open.spotify.com/track/0qxiaagtTvTeNvzxHHc441"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Page One",
         "url": "https://open.spotify.com/album/7mQGTuvmdp56DNz0AmMwWi"
@@ -261,7 +277,7 @@
       "url": "https://open.spotify.com/track/6qqK0oeBRapZn8f9hJJENw"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Dedicated To You",
         "url": "https://open.spotify.com/album/6F2N7JA2Dnbkg9zjVVGqd1"
@@ -281,7 +297,7 @@
       "url": "https://open.spotify.com/track/1ZUTW4oNoaaJMGwUtCKsuE"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Figure In Blue",
         "url": "https://open.spotify.com/album/1qMMVXxfxe0rPsHunQzFe0"
@@ -297,7 +313,7 @@
       "url": "https://open.spotify.com/track/3ivpMHUv87YqLNcbqzIJda"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Midnight Blue (The Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/0hMuKAciHKinu4L3R4Ojjl"
@@ -313,7 +329,7 @@
       "url": "https://open.spotify.com/track/18A1V1vsy5YgHFqb4galTw"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Sunday Mornin'",
         "url": "https://open.spotify.com/album/13kjTNpNB9CkwNIys1M1bG"
@@ -329,7 +345,7 @@
       "url": "https://open.spotify.com/track/5SwlamKyZwNdIhuSTxVwsG"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Good Move",
         "url": "https://open.spotify.com/album/5Z0wod4JuOLmsprgbhlzmt"
@@ -345,7 +361,7 @@
       "url": "https://open.spotify.com/track/1POz8QAq49DFcathFYplyp"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Let 'Em Roll",
         "url": "https://open.spotify.com/album/6GikhGod1ea9wJLMdX7Fk7"
@@ -361,7 +377,7 @@
       "url": "https://open.spotify.com/track/1f2hIPiAT870zgTAr7o1Jp"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Scenes From Above",
         "url": "https://open.spotify.com/album/3ttcqbXYZLuyCDPQIGDacR"
@@ -389,7 +405,7 @@
       "url": "https://open.spotify.com/track/4WMrkgRmUY6XtBherim20v"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "End Of The World Party (Just In Case)",
         "url": "https://open.spotify.com/album/1hCxbfoen4fGGbbrE3pfZX"
@@ -405,7 +421,7 @@
       "url": "https://open.spotify.com/track/69xdPh6CEOpwcP4ZpReWmH"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Elegant Soul (Reissue)",
         "url": "https://open.spotify.com/album/2HWvhHLaJg5WIcT7lWwdtX"
@@ -421,7 +437,7 @@
       "url": "https://open.spotify.com/track/4qRyiKJFPLlaEma8BDaVML"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Shades Of Blue: Madlib Invades Blue Note",
         "url": "https://open.spotify.com/album/6jRvDpOc9oi3sjQuoPK7if"
@@ -437,7 +453,7 @@
       "url": "https://open.spotify.com/track/74iAhjBEJ9PqlXxMSV73Ry"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Black Radio",
         "url": "https://open.spotify.com/album/1yqUCdbw73DpnHBVDwNa3X"
@@ -457,7 +473,7 @@
       "url": "https://open.spotify.com/track/7e0j6jReCfN5KJkDNLHyHQ"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Deciphering The Message",
         "url": "https://open.spotify.com/album/3yrDdyKK5WdYFAHUNmradZ"
@@ -473,7 +489,7 @@
       "url": "https://open.spotify.com/track/2G6rigRT2zK9yV2Xkbopnn"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Montara",
         "url": "https://open.spotify.com/album/01GsxvwlAXZineSgxQXWR1"
@@ -489,7 +505,7 @@
       "url": "https://open.spotify.com/track/46qrqcOlSXd70Sa0tuSYtv"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Two Headed Freap",
         "url": "https://open.spotify.com/album/2raiYCmtaHV9E2RFtovGfE"
@@ -505,7 +521,7 @@
       "url": "https://open.spotify.com/track/40XIh4aEp1Ts5F4XEQM2lj"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Adam's Apple (Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/4sxvTow8IffB0lisGJWb6Z"
@@ -521,7 +537,7 @@
       "url": "https://open.spotify.com/track/0QRcIGOrLvLNhIB9SLXW9F"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Down With It! (Remastered 2005/Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/4CFxKByN51JAogIYt94jMF"
@@ -537,7 +553,7 @@
       "url": "https://open.spotify.com/track/0ofvMRAUIFzkrHthNTbxRB"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "You\u2019re Exaggerating!",
         "url": "https://open.spotify.com/album/17poWlH7a2OcIv1bTwq0xU"
@@ -557,7 +573,7 @@
       "url": "https://open.spotify.com/track/61Iql0ceRGvgkV82ejHjO6"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Maiden Voyage (Remastered 1999/Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/7huPJTTsWVt854oZkr88mf"
@@ -573,7 +589,7 @@
       "url": "https://open.spotify.com/track/0T1EaGm6b9eM7xBf4F1hlc"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "The 7th Hand",
         "url": "https://open.spotify.com/album/3OROcJURkOtf5sOitgchGD"
@@ -589,7 +605,7 @@
       "url": "https://open.spotify.com/track/31ZHADyvTbyRgQVw1u2SSW"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "The Myth We Choose",
         "url": "https://open.spotify.com/album/0MLGCKPzliFC2fEkqhihYw"
@@ -605,7 +621,7 @@
       "url": "https://open.spotify.com/track/2Gj9sGYWf2hzZYGNbR4q0V"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Somethin' Else (Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/3Wu0chxAm4GxSeRnIIf2Om"
@@ -621,23 +637,7 @@
       "url": "https://open.spotify.com/track/4f0D7T8yswXUJ62AKLoMtS"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
-      "album": {
-        "name": "Introducing Johnny Griffin (Rudy Van Gelder Edition / Remastered)",
-        "url": "https://open.spotify.com/album/2gxZYG5TEl9kZyyxIQqIAd"
-      },
-      "artists": [
-        {
-          "name": "Johnny Griffin",
-          "url": "https://open.spotify.com/artist/52cM6vrM4MJ8g4H7Ibo5fZ"
-        }
-      ],
-      "duration_ms": 259040,
-      "name": "Nice And Easy - Remastered 2006/Rudy Van Gelder Edition",
-      "url": "https://open.spotify.com/track/3E7QzgM8Je4hyf0kK8tGmD"
-    },
-    {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Look Out! (Remastered)",
         "url": "https://open.spotify.com/album/21YbbJrVCRQIxB5W2EKIbr"
@@ -653,7 +653,7 @@
       "url": "https://open.spotify.com/track/3Hz6lojzMHSLzwaHap8teT"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Sonny's Crib",
         "url": "https://open.spotify.com/album/469Y1IVCrttWSp2qQYzioA"
@@ -673,7 +673,7 @@
       "url": "https://open.spotify.com/track/48maZW59yoavD1b4gbSGro"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Cliff Craft",
         "url": "https://open.spotify.com/album/4F2H4MjAaM0QQ1G8iBs63a"
@@ -689,7 +689,7 @@
       "url": "https://open.spotify.com/track/1WGNVSc8ac52NOumYQhOtu"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Volume 2",
         "url": "https://open.spotify.com/album/01EFyT5MpC3LYaOzws2Yjv"
@@ -705,7 +705,7 @@
       "url": "https://open.spotify.com/track/47zglRNpxJfxadAe3C6xQe"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Genius Of Modern Music (Vol.1, Expanded Edition)",
         "url": "https://open.spotify.com/album/6DRjwkPa8kT9vifu7tH3PL"
@@ -721,7 +721,7 @@
       "url": "https://open.spotify.com/track/1wl5b2lw3YagQtZiYZbQWP"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "nublues",
         "url": "https://open.spotify.com/album/25Dgs9rR8ETpGCwD0wUv0q"
@@ -737,7 +737,7 @@
       "url": "https://open.spotify.com/track/5jPy6437F28samqS2tJu7n"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Milt Jackson And The Thelonious Monk Quintet (Expanded Edition)",
         "url": "https://open.spotify.com/album/3rEExGtWJZ5uRXNKaCgKDl"
@@ -753,7 +753,7 @@
       "url": "https://open.spotify.com/track/1ewQUavRnFAEwPqqwKQ0nF"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Time Waits: The Amazing Bud Powell, Vol. 4",
         "url": "https://open.spotify.com/album/4GxQznOnt2L9ZgyBJXaqGH"
@@ -769,7 +769,7 @@
       "url": "https://open.spotify.com/track/2Q9JCcBc3HFIwXouooW1Y4"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Blues Walk",
         "url": "https://open.spotify.com/album/05dECqC2jTJKERNKAOykqk"
@@ -785,7 +785,7 @@
       "url": "https://open.spotify.com/track/7dMWiyYYkxNC0mz90Ni9L3"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Bossa Nova Soul Samba (Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/4ntjTCmyhwHIsK12RScxRP"
@@ -801,7 +801,7 @@
       "url": "https://open.spotify.com/track/6VB4NISQyautyrBN1SGzgJ"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Dexter Calling (Remastered / Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/2y9RZzp36aXMJ5b3mv9X5P"
@@ -817,7 +817,7 @@
       "url": "https://open.spotify.com/track/5haDMziNpWpocusp2aLR82"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Moanin' (Expanded Edition)",
         "url": "https://open.spotify.com/album/5PzlTnVafjgt5RtjTdIKoC"
@@ -833,7 +833,7 @@
       "url": "https://open.spotify.com/track/4Vkk3iD1VrENHJEACNddvt"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "The Right Touch",
         "url": "https://open.spotify.com/album/7EKS9Uqb0JT3ETU2snZNs9"
@@ -849,7 +849,7 @@
       "url": "https://open.spotify.com/track/0LyNNcmxLFFHLRk3gBOCa2"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Midnight Special (Remastered)",
         "url": "https://open.spotify.com/album/06gaOfTDym5Jf8FZNxwCnZ"
@@ -865,7 +865,7 @@
       "url": "https://open.spotify.com/track/0okh476MArSQObZ4jAr0Ji"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Blowin' The Blues Away",
         "url": "https://open.spotify.com/album/2yjs1MxTiDffQ1VGY9ilJc"
@@ -881,7 +881,7 @@
       "url": "https://open.spotify.com/track/3R5K5Alv1Db3WRRAE3lr42"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Speakin' My Piece",
         "url": "https://open.spotify.com/album/5gwzr2XR4G2poz1uNQFlzr"
@@ -897,7 +897,7 @@
       "url": "https://open.spotify.com/track/2687Dgajyh03l62gkUox0l"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Memorial Album (Remastered / Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/5ZhKPGumfjqX8mz0lql2QZ"
@@ -913,7 +913,7 @@
       "url": "https://open.spotify.com/track/6WWkfAJdWLvJcUs9wq33Ou"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "The Prophetic Herbie Nichols Vol. 2 (Audio)",
         "url": "https://open.spotify.com/album/4vsMs5tqTBTeJxqLhRVtyV"
@@ -929,7 +929,31 @@
       "url": "https://open.spotify.com/track/6Lr4HpvJVOHDAVHEEbjFgL"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
+      "album": {
+        "name": "Household Gods",
+        "url": "https://open.spotify.com/album/3gUre6lwl7zsUNUMbfiMeV"
+      },
+      "artists": [
+        {
+          "name": "Ethan Iverson",
+          "url": "https://open.spotify.com/artist/1S4iuO3CO7qD8l4wTetMQH"
+        },
+        {
+          "name": "Buster Williams",
+          "url": "https://open.spotify.com/artist/0pSoLnWrkv4lvm0CBl526G"
+        },
+        {
+          "name": "Billy Hart",
+          "url": "https://open.spotify.com/artist/5DFipPOMNcZT3XMGx59s5I"
+        }
+      ],
+      "duration_ms": 334160,
+      "name": "Household Gods",
+      "url": "https://open.spotify.com/track/0kXlIqNY6fNuLlZwNEckQi"
+    },
+    {
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Ten",
         "url": "https://open.spotify.com/album/18Z4yumEaGfFohmhJGjdo9"
@@ -945,7 +969,7 @@
       "url": "https://open.spotify.com/track/68SovZFzrvO7JqSxCpNfEU"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Fuchsia Swing Song",
         "url": "https://open.spotify.com/album/0tsowrhCb9ezNEbhG7Xy0W"
@@ -961,7 +985,7 @@
       "url": "https://open.spotify.com/track/3s5v1r9kSE0mbLUu3mAagm"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "A Night At The Village Vanguard (The Complete Masters)",
         "url": "https://open.spotify.com/album/4ZsJnvskaNpZ03ynI0mqlH"
@@ -977,7 +1001,7 @@
       "url": "https://open.spotify.com/track/563DRE35ni2ptksbwhmu62"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "The Magnificent Thad Jones (Remastered)",
         "url": "https://open.spotify.com/album/5ZaHEBnWWXSD3zvfiY6pju"
@@ -993,7 +1017,7 @@
       "url": "https://open.spotify.com/track/3QuSHJUfvuOyeKMS32Wckj"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Street Of Dreams",
         "url": "https://open.spotify.com/album/61y1rgjqARtBJxEn4WEPPr"
@@ -1009,7 +1033,7 @@
       "url": "https://open.spotify.com/track/6RQBoUXjtB1YmUjtPb9WbA"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "I'm All For You (Ballad Songbook)",
         "url": "https://open.spotify.com/album/4jdRWzxentnlaBY3ZCQsdL"
@@ -1025,7 +1049,7 @@
       "url": "https://open.spotify.com/track/7fLpfSVEJiYmPT7gx0UCAX"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Day Breaks",
         "url": "https://open.spotify.com/album/7ampUMuhfCx0briKjYNKRQ"
@@ -1041,7 +1065,7 @@
       "url": "https://open.spotify.com/track/3yPmDN2p5QxPOn1UVwISLv"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "A New Perspective (Remastered / Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/3LG1c3DYgaEtCxea2z7ZSa"
@@ -1057,7 +1081,7 @@
       "url": "https://open.spotify.com/track/0Xfq6BeOHdzf16gk9y8a1P"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Take Me To The Alley",
         "url": "https://open.spotify.com/album/4www5vBDvAP3VXKgDoLZLZ"
@@ -1073,7 +1097,7 @@
       "url": "https://open.spotify.com/track/2ZloT7eCvBWrfqCCPQlgnh"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Civilization",
         "url": "https://open.spotify.com/album/77pQEd70AJ5WKOcbSIRl15"
@@ -1089,23 +1113,7 @@
       "url": "https://open.spotify.com/track/2yj1dE8qFszO6OTdCN19wW"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
-      "album": {
-        "name": "Street Of Dreams (Remastered)",
-        "url": "https://open.spotify.com/album/43UCKQPN2pDxnqmrI8XxGR"
-      },
-      "artists": [
-        {
-          "name": "Grant Green",
-          "url": "https://open.spotify.com/artist/6dAtGAnHCQ1ujMUZ9Ep82k"
-        }
-      ],
-      "duration_ms": 526253,
-      "name": "I Wish You Love - Rudy Van Gelder Edition / Remastered 2009",
-      "url": "https://open.spotify.com/track/5qtYAfPqVUX67HUFIQ9BTA"
-    },
-    {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Components",
         "url": "https://open.spotify.com/album/3I384qOJvXmO8z1s3PqImP"
@@ -1121,7 +1129,7 @@
       "url": "https://open.spotify.com/track/1H6HqwUyRWW55IzH3k1ewz"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "In My Element",
         "url": "https://open.spotify.com/album/7M4DuL9Z6JqcNapcOUTPNS"
@@ -1137,7 +1145,7 @@
       "url": "https://open.spotify.com/track/55hyRqaAASnPhQEHK8ts9a"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "The Real McCoy (Remastered / Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/22HoIP0ai6Wikh4R8yM0AX"
@@ -1153,7 +1161,7 @@
       "url": "https://open.spotify.com/track/4qRJ7ZJyfzchEd2fjle7Bz"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Traveling Miles",
         "url": "https://open.spotify.com/album/1Jx892mwNh5eRD5YnbCEoD"
@@ -1169,7 +1177,7 @@
       "url": "https://open.spotify.com/track/3t1BmFyLuSIbbRrpnmd2Yc"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Valentine",
         "url": "https://open.spotify.com/album/379ITOn61QlGYoHwkdTVQ2"
@@ -1185,7 +1193,7 @@
       "url": "https://open.spotify.com/track/6uJoMrYURJ8TYEiuGO2R2w"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Diavola",
         "url": "https://open.spotify.com/album/4lQriMCxFMyor9TIJlvOxU"
@@ -1205,7 +1213,7 @@
       "url": "https://open.spotify.com/track/2wf3Pnl5dzZVEwazL9MmHR"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "three of us are from Houston and Reuben is not",
         "url": "https://open.spotify.com/album/3B3IjUn7IOaJgc3A9NTnLr"
@@ -1221,7 +1229,7 @@
       "url": "https://open.spotify.com/track/43tFlVF8B9S04520bgAjtJ"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Passage",
         "url": "https://open.spotify.com/album/6pBPOLd5zU0AbHzGkUZm4z"
@@ -1237,7 +1245,7 @@
       "url": "https://open.spotify.com/track/0GC0DyCot6CjE0ZfgLPkd4"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "NOT TiGHT",
         "url": "https://open.spotify.com/album/6cXQ0dxd2pWCTFhZ8RIg2j"
@@ -1257,7 +1265,7 @@
       "url": "https://open.spotify.com/track/10UmWJn4BXev5y6uj1VwMl"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Memory Bomb",
         "url": "https://open.spotify.com/album/4LyevrLzvyquVTex1GSjuB"
@@ -1285,7 +1293,7 @@
       "url": "https://open.spotify.com/track/5TC6UlT7pOAQmVpTJ9gmvQ"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Blacks And Blues",
         "url": "https://open.spotify.com/album/1zCeavwN7ZhPIGR5phKxJv"
@@ -1301,7 +1309,7 @@
       "url": "https://open.spotify.com/track/6aP8aMehThSiaLJozzGeUh"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Places And Spaces",
         "url": "https://open.spotify.com/album/6btV6MDYhXZ2F6ZKKUfvdh"
@@ -1317,7 +1325,7 @@
       "url": "https://open.spotify.com/track/4okz1TH0GeLw3J51pNRDGd"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Moon Rappin'",
         "url": "https://open.spotify.com/album/25sQE6mJ38XKqKm4VKgWp8"
@@ -1333,7 +1341,7 @@
       "url": "https://open.spotify.com/track/5H9ndwyE50LFwZFuZnVe2o"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Blue Mode",
         "url": "https://open.spotify.com/album/0e0wYhumzrbDwoAhhZihs8"
@@ -1349,7 +1357,7 @@
       "url": "https://open.spotify.com/track/1rgBIkLubecld0M92q5ulV"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Drives",
         "url": "https://open.spotify.com/album/2teLy7sTvctRCe2CXCcYyn"
@@ -1365,7 +1373,7 @@
       "url": "https://open.spotify.com/track/6jBlCAZroSB2ZSKXE08LXL"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Empyrean Isles (Expanded Edition)",
         "url": "https://open.spotify.com/album/5HCi1WVOT9SGks2deeceFu"
@@ -1381,7 +1389,7 @@
       "url": "https://open.spotify.com/track/0sCeNwt8xRCMR4NhKpMyBe"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Mr. Shing-A-Ling",
         "url": "https://open.spotify.com/album/6pgoa8TNwd3I5hMzRwJ9X7"
@@ -1397,7 +1405,7 @@
       "url": "https://open.spotify.com/track/0XnA3HeKzwNgVzeIxZlt8o"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Hand Jive",
         "url": "https://open.spotify.com/album/01MeOXVO3prEBCy8Pa5KJd"
@@ -1413,7 +1421,7 @@
       "url": "https://open.spotify.com/track/0QyvQaZam7ZmVM50Y5Y6QC"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Bing! Bing! Bing!",
         "url": "https://open.spotify.com/album/60SBajnbT4gWbD2q8SWKbT"
@@ -1429,7 +1437,7 @@
       "url": "https://open.spotify.com/track/46YM2qxONdtigVtu80Xb2l"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Green Is Beautiful",
         "url": "https://open.spotify.com/album/6ZeCLbP7BArydb5ueOPysy"
@@ -1445,7 +1453,7 @@
       "url": "https://open.spotify.com/track/2YqY5cZyFA4G1F8Ni1PL1Q"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Una Mas",
         "url": "https://open.spotify.com/album/478lLfwrnUMDKIgaLCPTIy"
@@ -1461,7 +1469,7 @@
       "url": "https://open.spotify.com/track/0uzPDHGV0ZAjk8wLlryt7C"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "The Sidewinder (The Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/1n1trPeeY9Q5H4eLbbHHRg"
@@ -1477,7 +1485,7 @@
       "url": "https://open.spotify.com/track/1dZHIbmuBDAwXfQOM4dyM3"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "The Turnaround",
         "url": "https://open.spotify.com/album/2FR2NZXhXDbCTCeUUdHEJr"
@@ -1493,7 +1501,7 @@
       "url": "https://open.spotify.com/track/6wGRY9NeXqQjY3ujaZiROc"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Point Of Departure (The Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/647o8vl4OD1sjvvhql3jFS"
@@ -1509,7 +1517,7 @@
       "url": "https://open.spotify.com/track/5K6jQyCr2sxKMvcBLI6Zfv"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Out To Lunch (The Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/3PIVqZzL1PnrxFZDzuT1aX"
@@ -1525,7 +1533,7 @@
       "url": "https://open.spotify.com/track/2VzRmb0GCPDBv6FddHGu7s"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "New York Is Now!",
         "url": "https://open.spotify.com/album/5YExsVX6QRDHsLJLLm4ogy"
@@ -1541,7 +1549,7 @@
       "url": "https://open.spotify.com/track/3ASbn4OVbcg1tnSjmdyREe"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Evolution (Remastered)",
         "url": "https://open.spotify.com/album/4lybhjIqqPtLb5xV8sXg3x"
@@ -1557,7 +1565,7 @@
       "url": "https://open.spotify.com/track/4PBqAOYTedJXNdDwtUvbTx"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Unity (Remastered / Rudy Van Gelder Edition)",
         "url": "https://open.spotify.com/album/5a8cjdV55tR5l2noku0vVv"
@@ -1573,7 +1581,7 @@
       "url": "https://open.spotify.com/track/4ZAcQgIlpV5z7k7evEF0MJ"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "For The Love Of It All",
         "url": "https://open.spotify.com/album/6Ug4LyNXrVc7W1B4qZlKG4"
@@ -1589,7 +1597,7 @@
       "url": "https://open.spotify.com/track/3hx6insLLZ8cU7gIs4xp5F"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Flow",
         "url": "https://open.spotify.com/album/7bCpCdVjSmZ9OGlRkFbHSm"
@@ -1605,7 +1613,7 @@
       "url": "https://open.spotify.com/track/3BM48UPM2NbMQC75y2hBZr"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Mr. Jones",
         "url": "https://open.spotify.com/album/226bVJEQsu9W1nUvSefYJc"
@@ -1621,7 +1629,7 @@
       "url": "https://open.spotify.com/track/4cirs0aWDKwYw1ehlRy30v"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Ready For Freddie (Rudy Van Gelder Remaster Edition)",
         "url": "https://open.spotify.com/album/1WW55eOxlZCvPWJDYmhZXD"
@@ -1637,7 +1645,7 @@
       "url": "https://open.spotify.com/track/4N6JkrGD78eLooaTDmwo9s"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Filin",
         "url": "https://open.spotify.com/album/6VfLUVPWfuVl3pJFUsZfzt"
@@ -1653,7 +1661,7 @@
       "url": "https://open.spotify.com/track/7I1Pi3gacytBIYGWCIi1Yl"
     },
     {
-      "added_at": "2026-09-28 12:04:45",
+      "added_at": "2026-12-17 10:03:21",
       "album": {
         "name": "Come Away With Me (Super Deluxe Edition)",
         "url": "https://open.spotify.com/album/3ArSFkv4OQOosOvYTrZNIl"

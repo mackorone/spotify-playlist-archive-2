@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUFAJPVM3HTX.md) - [plain]
 
 > The best r&b songs from new, independent artists in 2026, as chosen by our editors\. Featuring LAYA, REMI, rjtheweirdo and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 298,381 likes - 79 songs - 4 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 298,523 likes - 79 songs - 4 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUFAJPVM3HTX.md) - [plain]
 | 2 | [Yeeha](https://open.spotify.com/track/1POaAJ2xIIxPJPbrN72LyW) | [LAYA](https://open.spotify.com/artist/7JNff2HS8nrk3x0VZ5pT2X) | [Yeeha](https://open.spotify.com/album/42jVIJiwgF0PxX0mcJAFgB) | 3:59 |
 | 3 | [Your Loss](https://open.spotify.com/track/1Gb8nGgw7wMqEbEhfFV6zX) | [REMI](https://open.spotify.com/artist/3PUx0uCbZYqKpipQ7CqGq2) | [Left on RED](https://open.spotify.com/album/3e4ZHXewogp5IiRj75dobT) | 3:13 |
 | 4 | [Tricks Are For Kids](https://open.spotify.com/track/6ggChS1qPtrjHYcN7s4Uol) | [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW) | [At Least She's Beautiful](https://open.spotify.com/album/3kTzp0zFyAUnm2YP2YxHpL) | 2:20 |
-| 5 | [HONEYMOON](https://open.spotify.com/track/6mRsXDGxxL6jGhyunWK6xu) | [Parisalexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV) | [HONEYMOON](https://open.spotify.com/album/4hgcrcC1DbqdM4yeJ9pMsI) | 2:51 |
+| 5 | [HONEYMOON](https://open.spotify.com/track/6mRsXDGxxL6jGhyunWK6xu) | [Paris Alexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV) | [HONEYMOON](https://open.spotify.com/album/4hgcrcC1DbqdM4yeJ9pMsI) | 2:51 |
 | 6 | [Red Wine Holiday](https://open.spotify.com/track/7xRM7xmbUsTROH08OoxsEs) | [Fana Hues](https://open.spotify.com/artist/4yJHrytMK7mqtKsXVGaBNg) | [Catch n' Release](https://open.spotify.com/album/7xyEdU4cfiwBoiNu6GvIEJ) | 2:47 |
 | 7 | [Circles](https://open.spotify.com/track/4YL9FdpRzBMTxzjKK9YILf) | [sunandmoon](https://open.spotify.com/artist/3ikGms7GwFvw8noOZqgo0e), [Ogi](https://open.spotify.com/artist/60nDKjd690Luygtd3Fm0Cu), [Anoop](https://open.spotify.com/artist/3996HCdpgDyZ3UewAm5IZy) | ["Tug Of War"](https://open.spotify.com/album/5t63hXToE85NG6aUQMjY32) | 3:40 |
 | 8 | [MY FEET](https://open.spotify.com/track/1iCTYabvQOh2ez2p1xSjX3) | [Khal!l](https://open.spotify.com/artist/4tlDGVrh821Y1AXIWarzNe) | [Oh, The Doubt Among Us](https://open.spotify.com/album/55MbGdyMAKIEJJQTzZQIUK) | 4:51 |
@@ -88,4 +88,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUFAJPVM3HTX.md) - [plain]
 | 78 | [Air Balloon](https://open.spotify.com/track/1Pnsx7KsoO1w4sEykLtvDT) | [JNR WILLIAMS](https://open.spotify.com/artist/7GZfE8P3kSPhhzq854OMxk) | [Air Balloon](https://open.spotify.com/album/0fdhCVaDlJUSdzOxNu69xq) | 3:23 |
 | 79 | [Dali \(Reach Out\)](https://open.spotify.com/track/5QZ0brQWYd1pLejf3mPRlu) | [Chiderah](https://open.spotify.com/artist/51lUXxQwHhDVh60qJGeidd) | [Dali \(Reach Out\)](https://open.spotify.com/album/5kbD2HnWaU9kzHYiMuaQin) | 3:11 |
 
-Snapshot ID: `AAAAAGgJbKZPJvZe+NdDS/nHPgXiInfR`
+Snapshot ID: `AAAAAGW0vm8PEZ7ZtbExR5EZux0Wpncy`

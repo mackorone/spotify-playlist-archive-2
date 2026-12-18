@@ -1866,7 +1866,7 @@
       ],
       "date_added": "2026-05-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 166129,
       "name": "Ayoko Maging Kaibigan",
       "url": "https://open.spotify.com/track/6AIACiACh45NhUyAWKwqql"
@@ -3475,6 +3475,28 @@
     },
     {
       "album": {
+        "name": "BUMPIN",
+        "url": "https://open.spotify.com/album/3ZomjWl5M3B1qikpueeIbK"
+      },
+      "artists": [
+        {
+          "name": "SuaveRenzo",
+          "url": "https://open.spotify.com/artist/0BHHon6p3muONiLzGb1TM3"
+        },
+        {
+          "name": "Muddy2Oppy",
+          "url": "https://open.spotify.com/artist/3wma1Huu5b3eEobl36JcO7"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155691,
+      "name": "BUMPIN",
+      "url": "https://open.spotify.com/track/1PtGKCvUrnU74F5vLwRWnt"
+    },
+    {
+      "album": {
         "name": "Burgis",
         "url": "https://open.spotify.com/album/3rucLazJL4NKIiF6DBp5Fa"
       },
@@ -4202,6 +4224,32 @@
       "duration_ms": 147350,
       "name": "Cloud 9",
       "url": "https://open.spotify.com/track/6vFsBXYczYsP0H3lgunZOm"
+    },
+    {
+      "album": {
+        "name": "Flight School Era",
+        "url": "https://open.spotify.com/album/0DL6JoUUC5rYlexcZFACeN"
+      },
+      "artists": [
+        {
+          "name": "Just Hush",
+          "url": "https://open.spotify.com/artist/3KovZIDNYgQY8chiNZo2ZF"
+        },
+        {
+          "name": "JOLO",
+          "url": "https://open.spotify.com/artist/1r5cXPqjg3R4Q1FpKG1UJs"
+        },
+        {
+          "name": "Rjay Ty",
+          "url": "https://open.spotify.com/artist/6LCHWj94a1aMMGf3L3CVhx"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250000,
+      "name": "Co-Pilot",
+      "url": "https://open.spotify.com/track/3q2Sp5xZP5nvBbmIQTxvYA"
     },
     {
       "album": {
@@ -7248,7 +7296,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 137206,
       "name": "ganitongrapbalikongcap / 3 Sticks",
       "url": "https://open.spotify.com/track/05fLfQ6SCLLXYWiOv8LWqV"
@@ -11900,7 +11948,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 278413,
       "name": "Lifetime (Reimagined)",
       "url": "https://open.spotify.com/track/6vdy4GJNemrTHWhXojtM8k"
@@ -13396,7 +13444,7 @@
       ],
       "date_added": "2026-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 283795,
       "name": "MATIKAS",
       "url": "https://open.spotify.com/track/3rhLse4xpSYpuXuvYOrOo6"
@@ -19698,7 +19746,7 @@
       ],
       "date_added": "2026-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 183803,
       "name": "Stuck",
       "url": "https://open.spotify.com/track/0GfWxo8gFJKgQ96tBrq3qo"
@@ -20306,7 +20354,7 @@
       ],
       "date_added": "2023-01-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-23",
+      "date_removed": null,
       "duration_ms": 222446,
       "name": "Tadhana",
       "url": "https://open.spotify.com/track/6FIEuf1JIzmCtach0gXpeG"
@@ -22566,7 +22614,7 @@
       ],
       "date_added": "2024-04-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-13",
+      "date_removed": null,
       "duration_ms": 283825,
       "name": "Unti-Unti",
       "url": "https://open.spotify.com/track/0DdC92EziGIEN6j7kTCKQX"
@@ -23440,7 +23488,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 160000,
       "name": "What If I Call",
       "url": "https://open.spotify.com/track/3zBdVzYsuqVPyMk1YFiPcg"

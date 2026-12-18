@@ -1,12 +1,12 @@
 {
   "description": "Brighten your day with a mix of folksy mood boosters.",
-  "num_followers": 1858788,
+  "num_followers": 1858709,
   "original_name": "Happy Folk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAO6NIkFVABmVMV4fL2aBcB/Hz0P+",
+  "snapshot_id": "AAAAAJfRPkmxd7LaFRGr5Pm21NcF8dGF",
   "tracks": [
     {
       "added_at": "2026-10-09 04:02:12",
@@ -227,22 +227,6 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "Good Things Happen",
-        "url": "https://open.spotify.com/album/2O3NBUzy7RTLuxMAOwI7VE"
-      },
-      "artists": [
-        {
-          "name": "Layup",
-          "url": "https://open.spotify.com/artist/3fGhNTTL2CbmVAkGWpcJAA"
-        }
-      ],
-      "duration_ms": 163381,
-      "name": "Good Things Happen",
-      "url": "https://open.spotify.com/track/3mvz61tOzslkOYL0Z0HyqM"
-    },
-    {
-      "added_at": "2026-10-09 04:02:12",
-      "album": {
         "name": "Dream Your Life Away",
         "url": "https://open.spotify.com/album/6rIbiUMmZJfqJRnXhVxFvg"
       },
@@ -255,6 +239,22 @@
       "duration_ms": 223640,
       "name": "Mess Is Mine",
       "url": "https://open.spotify.com/track/7BVwi9cIzSc6tpyxsp47vJ"
+    },
+    {
+      "added_at": "2026-10-09 04:02:12",
+      "album": {
+        "name": "Good Things Happen",
+        "url": "https://open.spotify.com/album/2O3NBUzy7RTLuxMAOwI7VE"
+      },
+      "artists": [
+        {
+          "name": "Layup",
+          "url": "https://open.spotify.com/artist/3fGhNTTL2CbmVAkGWpcJAA"
+        }
+      ],
+      "duration_ms": 163381,
+      "name": "Good Things Happen",
+      "url": "https://open.spotify.com/track/3mvz61tOzslkOYL0Z0HyqM"
     },
     {
       "added_at": "2026-10-09 04:02:12",
@@ -487,22 +487,6 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "Free Wheeling",
-        "url": "https://open.spotify.com/album/2mRgxy62xHxJDtNMGB7mx3"
-      },
-      "artists": [
-        {
-          "name": "Le Ren",
-          "url": "https://open.spotify.com/artist/338ANSuWEHPphBye1qDGvF"
-        }
-      ],
-      "duration_ms": 229592,
-      "name": "Free Wheeling",
-      "url": "https://open.spotify.com/track/43DKVQnMysID1lXOaHqG9n"
-    },
-    {
-      "added_at": "2026-10-09 04:02:12",
-      "album": {
         "name": "Earthstar Mountain",
         "url": "https://open.spotify.com/album/2aS0NR1iVCRE2DEr197fe2"
       },
@@ -515,6 +499,22 @@
       "duration_ms": 243455,
       "name": "Earthstar",
       "url": "https://open.spotify.com/track/0SC0WzJk80snenOopsPzvM"
+    },
+    {
+      "added_at": "2026-10-09 04:02:12",
+      "album": {
+        "name": "Free Wheeling",
+        "url": "https://open.spotify.com/album/2mRgxy62xHxJDtNMGB7mx3"
+      },
+      "artists": [
+        {
+          "name": "Le Ren",
+          "url": "https://open.spotify.com/artist/338ANSuWEHPphBye1qDGvF"
+        }
+      ],
+      "duration_ms": 229592,
+      "name": "Free Wheeling",
+      "url": "https://open.spotify.com/track/43DKVQnMysID1lXOaHqG9n"
     },
     {
       "added_at": "2026-10-09 04:02:12",
@@ -663,22 +663,6 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "Hurricane",
-        "url": "https://open.spotify.com/album/7yfqBn0ZgxszrccYD7eXpW"
-      },
-      "artists": [
-        {
-          "name": "James Vincent McMorrow",
-          "url": "https://open.spotify.com/artist/7FDlvgcodNfC0IBdWevl4u"
-        }
-      ],
-      "duration_ms": 266706,
-      "name": "Hurricane",
-      "url": "https://open.spotify.com/track/430AdcQfEGaKOZepLczGTo"
-    },
-    {
-      "added_at": "2026-10-09 04:02:12",
-      "album": {
         "name": "Letting Go",
         "url": "https://open.spotify.com/album/17bBeC2mAYnF4K9KL5ZvrI"
       },
@@ -691,6 +675,22 @@
       "duration_ms": 210381,
       "name": "Letting Go",
       "url": "https://open.spotify.com/track/2XHznZZIWLkh7xO3WQAjpp"
+    },
+    {
+      "added_at": "2026-10-09 04:02:12",
+      "album": {
+        "name": "Hurricane",
+        "url": "https://open.spotify.com/album/7yfqBn0ZgxszrccYD7eXpW"
+      },
+      "artists": [
+        {
+          "name": "James Vincent McMorrow",
+          "url": "https://open.spotify.com/artist/7FDlvgcodNfC0IBdWevl4u"
+        }
+      ],
+      "duration_ms": 266706,
+      "name": "Hurricane",
+      "url": "https://open.spotify.com/track/430AdcQfEGaKOZepLczGTo"
     },
     {
       "added_at": "2026-10-09 04:02:12",
@@ -1143,18 +1143,18 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "Where Love Goes",
-        "url": "https://open.spotify.com/album/0opuNXDys3y4G5Dw0pLk9c"
+        "name": "Down In The Dirt",
+        "url": "https://open.spotify.com/album/0q7qdiuMBPLB19eAJSDM25"
       },
       "artists": [
         {
-          "name": "Kai Mata",
-          "url": "https://open.spotify.com/artist/0RlMEX4BhqLPcZFg1SHRny"
+          "name": "The Revivalists",
+          "url": "https://open.spotify.com/artist/5kuJibJcwOC53s3OkoGMRA"
         }
       ],
-      "duration_ms": 253000,
-      "name": "Where Love Goes",
-      "url": "https://open.spotify.com/track/6e0TEaeQcwhS8ktu5q0AYX"
+      "duration_ms": 215173,
+      "name": "Down In The Dirt",
+      "url": "https://open.spotify.com/track/7tOqak4EI2F6D1x6Qa1FnL"
     },
     {
       "added_at": "2026-10-09 04:02:12",
@@ -1175,18 +1175,18 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "Down In The Dirt",
-        "url": "https://open.spotify.com/album/0q7qdiuMBPLB19eAJSDM25"
+        "name": "Where Love Goes",
+        "url": "https://open.spotify.com/album/0opuNXDys3y4G5Dw0pLk9c"
       },
       "artists": [
         {
-          "name": "The Revivalists",
-          "url": "https://open.spotify.com/artist/5kuJibJcwOC53s3OkoGMRA"
+          "name": "Kai Mata",
+          "url": "https://open.spotify.com/artist/0RlMEX4BhqLPcZFg1SHRny"
         }
       ],
-      "duration_ms": 215173,
-      "name": "Down In The Dirt",
-      "url": "https://open.spotify.com/track/7tOqak4EI2F6D1x6Qa1FnL"
+      "duration_ms": 253000,
+      "name": "Where Love Goes",
+      "url": "https://open.spotify.com/track/6e0TEaeQcwhS8ktu5q0AYX"
     },
     {
       "added_at": "2026-10-09 04:02:12",

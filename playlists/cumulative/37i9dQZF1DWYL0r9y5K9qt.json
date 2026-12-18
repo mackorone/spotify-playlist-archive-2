@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2026-03-19",
-  "description": "time to strike a couple of poses. cover: TAEYEON",
+  "description": "time to strike a couple of poses. cover: rhyu",
   "name": "poses",
   "tracks": [
     {
@@ -441,6 +441,24 @@
     },
     {
       "album": {
+        "name": "bunny",
+        "url": "https://open.spotify.com/album/6uUvi7SJhEyIOj65PrLWlD"
+      },
+      "artists": [
+        {
+          "name": "irou",
+          "url": "https://open.spotify.com/artist/2gICyfKbPb2W3FehKq7Eoo"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "bunny",
+      "url": "https://open.spotify.com/track/35QTbWMFBwb7VarkmanK94"
+    },
+    {
+      "album": {
         "name": "BURNING UP",
         "url": "https://open.spotify.com/album/7fXV48Cb6oovOhREBeQgaV"
       },
@@ -596,7 +614,7 @@
       ],
       "date_added": "2026-03-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 181758,
       "name": "Dark Arts",
       "url": "https://open.spotify.com/track/2wRXvIGUTRWod4yp1k3bGN"
@@ -876,7 +894,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 238180,
       "name": "Haru Ni Mau",
       "url": "https://open.spotify.com/track/5jJQMbBIXk43XQiIwTtV8q"
@@ -1038,7 +1056,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 180705,
       "name": "Human Condition",
       "url": "https://open.spotify.com/track/3NGya47rj76aPQh98YDhXW"
@@ -1132,6 +1150,24 @@
       "duration_ms": 210500,
       "name": "I Ruin, I Love",
       "url": "https://open.spotify.com/track/79Jw5owZrm5dJq8zyvDDjn"
+    },
+    {
+      "album": {
+        "name": "I'm a goat",
+        "url": "https://open.spotify.com/album/0qohUJaPKzttIsRa1Soa1i"
+      },
+      "artists": [
+        {
+          "name": "Gwenji",
+          "url": "https://open.spotify.com/artist/6Plwm4XDEK2qBannPfy1LC"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150874,
+      "name": "I'm a goat",
+      "url": "https://open.spotify.com/track/6bItIS3bjtmr5KviERuUEG"
     },
     {
       "album": {
@@ -1306,6 +1342,24 @@
       "duration_ms": 132477,
       "name": "Kiss Ei Chuu",
       "url": "https://open.spotify.com/track/0WJdYloHoBlwUgVsZGG5FS"
+    },
+    {
+      "album": {
+        "name": "Lean In",
+        "url": "https://open.spotify.com/album/7Ea0umEBR8gbCnyGtaMHw3"
+      },
+      "artists": [
+        {
+          "name": "rhyu",
+          "url": "https://open.spotify.com/artist/01861Hi28PdrPUOZwFaMcJ"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235200,
+      "name": "Lean In",
+      "url": "https://open.spotify.com/track/6ihR21EK074Wd5XnYTLzD9"
     },
     {
       "album": {
@@ -1854,7 +1908,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 161777,
       "name": "N\u01b0\u1edbc \u0110\u1ebfn Ch\u00e2n M\u1edbi Nh\u1ea3y",
       "url": "https://open.spotify.com/track/5Q6bDkZmPvUVjLeRDx9rLl"
@@ -1915,6 +1969,24 @@
     },
     {
       "album": {
+        "name": "Orange juice",
+        "url": "https://open.spotify.com/album/725MFMy0W11qDP84UWPtge"
+      },
+      "artists": [
+        {
+          "name": "Aimyon",
+          "url": "https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208901,
+      "name": "Orange juice",
+      "url": "https://open.spotify.com/track/2NtAgWZ1GEgVNPoctnmORn"
+    },
+    {
+      "album": {
         "name": "Ordinary Love",
         "url": "https://open.spotify.com/album/4ydxXE12hd1YFCD7FL5BcQ"
       },
@@ -1962,7 +2034,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 160528,
       "name": "OVERTIME",
       "url": "https://open.spotify.com/track/6kxjFsNlJeRRPTBMZpN4Tc"
@@ -2164,7 +2236,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 213578,
       "name": "rong ch\u01a1i",
       "url": "https://open.spotify.com/track/647dF5bapjt2nVZVlrcHzU"
@@ -2414,6 +2486,24 @@
       "duration_ms": 188000,
       "name": "stepbystep",
       "url": "https://open.spotify.com/track/4csnapkNSfjVvUSdfunHbM"
+    },
+    {
+      "album": {
+        "name": "Story Of The N (Back to me)",
+        "url": "https://open.spotify.com/album/4uONXwWTh6KQf0ibU3brpF"
+      },
+      "artists": [
+        {
+          "name": "Jophielia",
+          "url": "https://open.spotify.com/artist/40qwbF8NYuvpVaNJ1VxW9Y"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201235,
+      "name": "Story Of The N (Back to me)",
+      "url": "https://open.spotify.com/track/2id6olxmKQa0skhC0bCAGx"
     },
     {
       "album": {
@@ -2696,10 +2786,28 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 173714,
       "name": "tell me what u came here for",
       "url": "https://open.spotify.com/track/7HUTlR9mMvMzsUaC6DGpSH"
+    },
+    {
+      "album": {
+        "name": "Things to Do",
+        "url": "https://open.spotify.com/album/7nG6QTJJNt0to1FP7vXEUL"
+      },
+      "artists": [
+        {
+          "name": "Reggie the Leaf",
+          "url": "https://open.spotify.com/artist/5FPAJUBwQYFvxfEoDlLXTP"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222092,
+      "name": "Things to Do",
+      "url": "https://open.spotify.com/track/5xiZQGsS4D6mYbKHQeaKOc"
     },
     {
       "album": {
@@ -2718,6 +2826,24 @@
       "duration_ms": 131097,
       "name": "THIS IS FOR",
       "url": "https://open.spotify.com/track/18AMT576rBlQFMzUTS7WBa"
+    },
+    {
+      "album": {
+        "name": "time and space",
+        "url": "https://open.spotify.com/album/7ajbVWBos4Fg3WYBjyR5yZ"
+      },
+      "artists": [
+        {
+          "name": "dani ip",
+          "url": "https://open.spotify.com/artist/3nqFDi5mtM44EBiHwvzKgh"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147477,
+      "name": "time and space",
+      "url": "https://open.spotify.com/track/3Vx0kAftIyGZxmlS7wFnPV"
     },
     {
       "album": {
@@ -3155,6 +3281,24 @@
     },
     {
       "album": {
+        "name": "\u662f\u540d\u738b\u83f2",
+        "url": "https://open.spotify.com/album/6Kn6EW0c75Og1hkaN86Mxy"
+      },
+      "artists": [
+        {
+          "name": "Faye Wong",
+          "url": "https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241563,
+      "name": "\u4e0d\u7121\u975e",
+      "url": "https://open.spotify.com/track/1GpPvnWbKUWAGxrNaJ3kDs"
+    },
+    {
+      "album": {
         "name": "Hey",
         "url": "https://open.spotify.com/album/6OI9upSXMBk0pHg3jAzIEt"
       },
@@ -3166,7 +3310,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 188936,
       "name": "\u4eca\u3060\u3051",
       "url": "https://open.spotify.com/track/6AC8rsMeA0vDEJon4einCs"

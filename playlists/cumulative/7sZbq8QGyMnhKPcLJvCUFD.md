@@ -4,7 +4,7 @@
 
 > The best NCS songs that are copyright free and safe music for gaming, live streaming, studying\. Official playlist from NoCopyrightSounds\. Cover: Don Diablo
 
-2,498 songs - 5 day 12 hr 23 min
+2,499 songs - 5 day 12 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2133,6 +2133,7 @@
 | [The Apocalypse](https://open.spotify.com/track/48DOCrasFLms9TSbFW6gLu) | [NIVIRO](https://open.spotify.com/artist/2nsCjA4fEasmnlOK0wXU7T) | [The Apocalypse](https://open.spotify.com/album/6TT0McS09gPHYgFWaHrkvx) | 3:15 | 2026-11-22 |  |
 | [The Edge](https://open.spotify.com/track/0E8Je8fvJxG3XMhSWLFdfZ) | [Electro\-Light](https://open.spotify.com/artist/1rpHb27OjM9LHmYm2zjnk5), [Kathryn MacLean](https://open.spotify.com/artist/505sZMgWSsILxTxokyLKIA) | [The Edge](https://open.spotify.com/album/2WvffLJFCN3Pvr1Cwn6oCQ) | 3:24 | 2026-11-22 |  |
 | [The Edge](https://open.spotify.com/track/5yHoXKsEFCmmRYQO23YVhF) | [NIVIRO](https://open.spotify.com/artist/2nsCjA4fEasmnlOK0wXU7T), [Harley Bird](https://open.spotify.com/artist/7kXDaUD3imvM6el5qK6tAu) | [The Edge](https://open.spotify.com/album/1FuId6vuQBPdX3xtfyoo2N) | 3:22 | 2026-11-22 |  |
+| [The Fall](https://open.spotify.com/track/65Mp6DT1mSVSJUeLFN8aIg) | [ROY KNOX](https://open.spotify.com/artist/6rADW3yvxPKpxWuNUKEed3), [Ellen Louise](https://open.spotify.com/artist/67yangDHSVlDpDS4U4UWKe) | [The Fall](https://open.spotify.com/album/7ECysLRic39bpO47dUTPSY) | 2:43 | 2026-12-17 |  |
 | [The Feeling](https://open.spotify.com/track/1ow7Eio28TChsSukZfzW6a) | [Paul Flint](https://open.spotify.com/artist/7daAovtbFBvpYCDg18wSU1) | [The Feeling](https://open.spotify.com/album/2MktouS9fMuz2qUOLKT6Es) | 2:28 | 2026-11-22 |  |
 | [The Feeling](https://open.spotify.com/track/5O3ulpsbyoXtjyVdC7Xip4) | [Paul Flint](https://open.spotify.com/artist/7daAovtbFBvpYCDg18wSU1) | [The Feeling](https://open.spotify.com/album/31geBMaHgWPfzWmvGuykNz) | 2:28 | 2022-07-22 | 2023-04-28 |
 | [The Floor Is Lava](https://open.spotify.com/track/1fLWNUi5QgPZEsxPuGfDeW) | [NIVIRO](https://open.spotify.com/artist/2nsCjA4fEasmnlOK0wXU7T) | [The Floor Is Lava](https://open.spotify.com/album/5caxuTD9hv5ZXFaQozwwPu) | 3:16 | 2026-11-22 |  |

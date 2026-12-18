@@ -3472,7 +3472,7 @@
       ],
       "date_added": "2026-07-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 194838,
       "name": "Baby Lover",
       "url": "https://open.spotify.com/track/3kWMm2iFysQf0j1857c1vk"
@@ -9352,7 +9352,7 @@
       ],
       "date_added": "2025-12-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 243070,
       "name": "Dardos",
       "url": "https://open.spotify.com/track/5SudOD9R1Of6CsJVWZy6CQ"
@@ -18000,7 +18000,7 @@
       ],
       "date_added": "2026-02-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 195146,
       "name": "KOKO",
       "url": "https://open.spotify.com/track/1tz7RZirwiuaJw2p0jbdHb"
@@ -22261,7 +22261,7 @@
     },
     {
       "album": {
-        "name": "Malas Ideas (feat. De La Rose)",
+        "name": "Malas Ideas",
         "url": "https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v"
       },
       "artists": [
@@ -22276,9 +22276,9 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 217374,
-      "name": "Malas Ideas (feat. De La Rose)",
+      "name": "Malas Ideas",
       "url": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv"
     },
     {
@@ -27290,6 +27290,24 @@
       "duration_ms": 147662,
       "name": "Oye BB",
       "url": "https://open.spotify.com/track/2QftZPguVY5lKNwyXPDywB"
+    },
+    {
+      "album": {
+        "name": "Pa Mi",
+        "url": "https://open.spotify.com/album/1FCStH5yvcqppCa8pxjIB3"
+      },
+      "artists": [
+        {
+          "name": "Morad",
+          "url": "https://open.spotify.com/artist/4az97MtWmBQ5Db3GfDh9j9"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142121,
+      "name": "Pa Mi",
+      "url": "https://open.spotify.com/track/7rFE9rzLN7vwn76c0fLFsb"
     },
     {
       "album": {
@@ -33998,7 +34016,7 @@
       ],
       "date_added": "2025-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 516666,
       "name": "Si te vas...",
       "url": "https://open.spotify.com/track/2x59pa3xDf8hHZ4N3f5fGQ"
@@ -37387,28 +37405,6 @@
     },
     {
       "album": {
-        "name": "TRAMBOLIKEO",
-        "url": "https://open.spotify.com/album/5vyzN4YUmTL7Mco9qrXeJO"
-      },
-      "artists": [
-        {
-          "name": "SHARAPOVA",
-          "url": "https://open.spotify.com/artist/40rmPaz7KHZKzTVjOqiV62"
-        },
-        {
-          "name": "Danny Mads",
-          "url": "https://open.spotify.com/artist/62WySLOsYr3NZKIi8SwOFX"
-        }
-      ],
-      "date_added": "2026-12-11",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 162684,
-      "name": "TRAMBOLIKEO",
-      "url": "https://open.spotify.com/track/30omZUTD5sPxn8JN1izOsj"
-    },
-    {
-      "album": {
         "name": "COCOTEO FM",
         "url": "https://open.spotify.com/album/3aCr3jZe3ijCdkPBrs4YoT"
       },
@@ -37428,6 +37424,28 @@
       "duration_ms": 162684,
       "name": "TRAMBOLIKEO",
       "url": "https://open.spotify.com/track/63mExxqZcE5yYiWw0L1dbh"
+    },
+    {
+      "album": {
+        "name": "TRAMBOLIKEO",
+        "url": "https://open.spotify.com/album/5vyzN4YUmTL7Mco9qrXeJO"
+      },
+      "artists": [
+        {
+          "name": "SHARAPOVA",
+          "url": "https://open.spotify.com/artist/40rmPaz7KHZKzTVjOqiV62"
+        },
+        {
+          "name": "ENYGMA",
+          "url": "https://open.spotify.com/artist/0vEdDnCHvTLHs67T2Y0BXP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162684,
+      "name": "TRAMBOLIKEO",
+      "url": "https://open.spotify.com/track/30omZUTD5sPxn8JN1izOsj"
     },
     {
       "album": {

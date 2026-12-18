@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "tutto l'indie che ci fa battere il \ud83d\udc98 MACE in cover ",
+  "description": "tutto l'indie che ci fa battere il \ud83d\udc98 Gazzelle in cover ",
   "name": "Indie Italia",
   "tracks": [
     {
@@ -60,6 +60,24 @@
       "duration_ms": 190080,
       "name": "+G",
       "url": "https://open.spotify.com/track/3vJj2OQR5tfipyOboYt2VN"
+    },
+    {
+      "album": {
+        "name": "1 altro Luned\u00ec",
+        "url": "https://open.spotify.com/album/2vaJ4qQ2Gj2ycmHHXh92UU"
+      },
+      "artists": [
+        {
+          "name": "@gabriele",
+          "url": "https://open.spotify.com/artist/6RyYnt3Q1ebcbLxYOtE9bb"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154951,
+      "name": "1 altro Luned\u00ec",
+      "url": "https://open.spotify.com/track/5fBiSX5Nqxxi79Wt3AgCsZ"
     },
     {
       "album": {
@@ -1374,6 +1392,24 @@
       "duration_ms": 206851,
       "name": "Brother & Sister",
       "url": "https://open.spotify.com/track/6nj4wh9cZNfhF3mTETeo8w"
+    },
+    {
+      "album": {
+        "name": "Brutalismo Sovietico",
+        "url": "https://open.spotify.com/album/6Vuwpr0fRRgAzAiqcnDX75"
+      },
+      "artists": [
+        {
+          "name": "Tonno",
+          "url": "https://open.spotify.com/artist/2bB6iVsARQK2KQiurz1nM7"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165820,
+      "name": "Brutalismo Sovietico",
+      "url": "https://open.spotify.com/track/6zafL7GURS0e9CtqsATk14"
     },
     {
       "album": {
@@ -3066,7 +3102,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 182746,
       "name": "E morte non avr\u00e0 dominio",
       "url": "https://open.spotify.com/track/0FESCJJ4IyA8X8KrnITc6e"
@@ -5942,7 +5978,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 255053,
       "name": "Lacrimogeni",
       "url": "https://open.spotify.com/track/1KuAIOiwvEPYjXMYKBXb6P"
@@ -7788,6 +7824,32 @@
       "duration_ms": 201782,
       "name": "Nightmares",
       "url": "https://open.spotify.com/track/6SiJ1o6148rcmF2BydC1LW"
+    },
+    {
+      "album": {
+        "name": "Nissan Micra",
+        "url": "https://open.spotify.com/album/0Eofsl9QydN7Z1cR2rY6sy"
+      },
+      "artists": [
+        {
+          "name": "dj set",
+          "url": "https://open.spotify.com/artist/6ub9KlIQZ09m82nM7xVfkA"
+        },
+        {
+          "name": "Zoe",
+          "url": "https://open.spotify.com/artist/17QBHdgLxgft4GXWLznQv4"
+        },
+        {
+          "name": "Umarell",
+          "url": "https://open.spotify.com/artist/3x99VxtGkA6KaeWlu6zeOQ"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197209,
+      "name": "Nissan Micra",
+      "url": "https://open.spotify.com/track/51myKejKRFHKZIYb1id1Cn"
     },
     {
       "album": {
@@ -11270,7 +11332,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 154554,
       "name": "Stella del mattino",
       "url": "https://open.spotify.com/track/1CgkDfEv3a2NbT00G0ABpa"

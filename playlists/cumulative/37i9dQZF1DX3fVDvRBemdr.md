@@ -4,7 +4,7 @@
 
 > De nieuwste Hollands & Volkspop\. Cover: Rene Froger & Tino Martin
 
-913 songs - 1 day 19 hr 35 min
+915 songs - 1 day 19 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -134,7 +134,7 @@
 | [Circustent](https://open.spotify.com/track/7BV0HlKqsOdUBWSswpqQXe) | [Likke Pêhp](https://open.spotify.com/artist/4aO9wZpEijSfCiaXZjR2ma) | [Circustent](https://open.spotify.com/album/4z3rk73vWmKRTK5EUbxgmi) | 2:34 | 2026-06-29 | 2026-10-09 |
 | [Code Rood](https://open.spotify.com/track/0luT3jn3g1gahcH8jXR0ig) | [Edwin Van Der Toolen](https://open.spotify.com/artist/30V9SaUhU48JzEtGT7x8eI) | [Code Rood](https://open.spotify.com/album/3hfFcSON4sK9aZnFngIQVQ) | 2:27 | 2026-04-16 | 2026-06-12 |
 | [Corry Konings](https://open.spotify.com/track/79ykiAUGpJsiHY8b5A8RMg) | [Sven Versteeg](https://open.spotify.com/artist/0NJI3CV8t7MIgRhC3Ov2vV), [Corry Konings](https://open.spotify.com/artist/3pqfZ3xfayx6qJWcsVcXnS) | [Corry Konings](https://open.spotify.com/album/11SGzQT6L3M1fsZ7aT1xF4) | 2:38 | 2025-06-26 | 2025-10-24 |
-| [Creditcard Van Staal](https://open.spotify.com/track/7CLhThzR5NjWT4ItP60ub4) | [Gerard Joling](https://open.spotify.com/artist/5V2zReaoPvB7EsZ4160uLG) | [Creditcard Van Staal](https://open.spotify.com/album/10AxeFRyuXridn3Y7nsApL) | 2:25 | 2026-09-24 |  |
+| [Creditcard Van Staal](https://open.spotify.com/track/7CLhThzR5NjWT4ItP60ub4) | [Gerard Joling](https://open.spotify.com/artist/5V2zReaoPvB7EsZ4160uLG) | [Creditcard Van Staal](https://open.spotify.com/album/10AxeFRyuXridn3Y7nsApL) | 2:25 | 2026-09-24 | 2026-12-18 |
 | [Cubaanse Café](https://open.spotify.com/track/7oBclifQe1xdsW96UzDfpS) | [Gerrit Schneider](https://open.spotify.com/artist/1fXCIvVgz0o3gymfRpSz6u) | [Cubaanse Café](https://open.spotify.com/album/0K7LIzZQOHu8ZNqHjDyUps) | 3:15 | 2026-05-28 | 2026-09-11 |
 | [Daar Ga Ik Weer](https://open.spotify.com/track/4fXbWLmRnOGh0xSteNh1vC) | [Pascal Redeker](https://open.spotify.com/artist/2pPlC5pHDMwx9vCtEszoub) | [Daar Ga Ik Weer](https://open.spotify.com/album/3HZwT3fHHAY3DiWCrNhJWu) | 3:45 | 2025-03-07 | 2025-06-20 |
 | [Dankzij Jou](https://open.spotify.com/track/1MJVP1ClKwF4to4ZOylRdG) | [Ammar](https://open.spotify.com/artist/4EqldbhBZVOhfGdAFG0zRb) | [Turk Uit De Kroeg \(Deluxe\)](https://open.spotify.com/album/1G0zJu4RzdnH5ZD8QkAc7M) | 2:55 | 2025-02-27 | 2025-04-18 |
@@ -366,6 +366,7 @@
 | [Ideale Schoonzoon](https://open.spotify.com/track/5wRcs5uMy4M2bxNJib8DNH) | [Bram Bongers](https://open.spotify.com/artist/1vsZqaXmk54eViu1kA8FHi) | [Ideale Schoonzoon](https://open.spotify.com/album/7M9hXXISKB2fFkfGwlY35N) | 3:07 | 2026-03-26 | 2026-06-19 |
 | [Iedere Traan](https://open.spotify.com/track/7JA43P5JrAf0H9VBvcXrEb) | [Derymie Ypey](https://open.spotify.com/artist/4dgAFOMbEdeVh9Ls5I4k3J) | [Iedere Traan](https://open.spotify.com/album/6uG2SOTyfYl9b1tAmXshyu) | 2:50 | 2026-04-16 | 2026-06-12 |
 | [Iedereen Weet](https://open.spotify.com/track/72zIkM1LsXaIgKWPaYDiqd) | [Jan Biggel](https://open.spotify.com/artist/0fJJXAAxGeDwdS7HCUVkbs) | [Iedereen Weet](https://open.spotify.com/album/3DfEP5in6S0vpcWdzsNnTR) | 3:01 | 2026-04-16 | 2026-07-03 |
+| [Iemand Om Me Heen](https://open.spotify.com/track/6wVJJqgF9ffhoBUzfUpvs7) | [Brace](https://open.spotify.com/artist/2eHZ1Vns5972fZNdhnjopG) | [Iemand Om Me Heen](https://open.spotify.com/album/1hZvtYbHEeC8sHikgmrX5W) | 2:46 | 2026-12-17 |  |
 | [Ik Bel Je Zomaar Even Op](https://open.spotify.com/track/7KMdT2qjJaJH7P27jb5Kcc) | [Jesse Prins](https://open.spotify.com/artist/7cTPmBuInxNTQsNGlDIyrm) | [Ik Bel Je Zomaar Even Op](https://open.spotify.com/album/7iHFa8QIyIDTGuP7Xaw6VM) | 2:44 | 2025-09-11 | 2026-01-15 |
 | [Ik Ben Een Dromer](https://open.spotify.com/track/2kBWWPFDTJ1lmFBYVfdjht) | [Manuel](https://open.spotify.com/artist/55exyuiyKcFgjaTEsxz8Vy) | [Ik Ben Een Dromer](https://open.spotify.com/album/3E2OfsIaDT7EP05Lboql9A) | 2:54 | 2024-11-28 | 2025-03-28 |
 | [Ik Ben Een Stap Te Ver Gegaan](https://open.spotify.com/track/3pg9B5UsUEtQTNUcKbX52N) | [Arjon Oostrom](https://open.spotify.com/artist/2sdP2pb74y3kf44RxZwaCb) | [Ik Ben Een Stap Te Ver Gegaan](https://open.spotify.com/album/3UeDyDiuoL8GFHtTWqwMBo) | 2:34 | 2026-03-05 | 2026-05-22 |
@@ -409,6 +410,7 @@
 | [Ik Mis Je](https://open.spotify.com/track/2Q6HUBRiD7hQoAz4EuMU9F) | [Patrick Dano](https://open.spotify.com/artist/2ei5DwyFArbRyis2L5MY4Z) | [Ik Mis Je](https://open.spotify.com/album/5HpNi57j4T6yJhrF2t4GRM) | 3:26 | 2025-12-04 | 2026-03-20 |
 | [Ik moet naar huis toe gaan](https://open.spotify.com/track/2A44kZofGRTvc9dcX7W1vv) | [Helemaal Hollands](https://open.spotify.com/artist/0VTDgLvqZBSYXBE5d8ouhE) | [Ik moet naar huis toe gaan](https://open.spotify.com/album/7xqovgg1V8CqM4Jcrx8Uk2) | 2:45 | 2024-07-25 | 2024-12-13 |
 | [Ik Pluk Een Ster](https://open.spotify.com/track/6IL9WqozMq9AZnj0v8jEAY) | [Mike Kanders](https://open.spotify.com/artist/0bLOBOM8xoHml0QBurC1ci) | [Ik Pluk Een Ster](https://open.spotify.com/album/0PbztfMQhKRjRwW4AHWxf8) | 2:38 | 2024-06-13 | 2024-09-06 |
+| [Ik Raak Die Raki Nooit Meer Aan](https://open.spotify.com/track/3f4molQmyWSFm0Es45q8ld) | [Andy Van der Leek](https://open.spotify.com/artist/7nCWWJ31tKrrzCfDbzKvqu) | [Ik Raak Die Raki Nooit Meer Aan](https://open.spotify.com/album/2QMkv94BprgUpioFl03fhE) | 2:44 | 2026-12-17 |  |
 | [Ik Red Me Wel!](https://open.spotify.com/track/0pC5LjrwyFE54NWd6tSnx2) | [Charelle](https://open.spotify.com/artist/4Jipfp3lXzbLWtJrzVPJqG) | [Ik Red Me Wel!](https://open.spotify.com/album/3atu19R7DPog7y5meKTjnr) | 2:30 | 2026-07-16 | 2026-11-13 |
 | [Ik Rot Op Naar Spanje](https://open.spotify.com/track/68ApfWwxzGgqBDKjOwjLuE) | [Jeffrey Kuipers](https://open.spotify.com/artist/3VW8sZ0BxGjRtexeVDGQXH) | [Ik Rot Op Naar Spanje](https://open.spotify.com/album/5o7lXonw9bmDbOKFiRSEdg) | 2:47 | 2026-09-10 | 2026-11-20 |
 | [Ik Slaap In De Kroeg](https://open.spotify.com/track/5RYECSo6TvaqRBJNFhaP9z) | [Maxim Froger](https://open.spotify.com/artist/1DBS9sxZ31hPIcJmdH16te), [Billy Dans](https://open.spotify.com/artist/1eCYPvT9MAbK5htIBYQ4dW) | [Ik Slaap In De Kroeg](https://open.spotify.com/album/6IxtRIGc7QskgH0O6o2EoT) | 2:31 | 2024-06-13 | 2024-10-25 |

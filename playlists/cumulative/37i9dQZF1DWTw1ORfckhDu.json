@@ -49,6 +49,24 @@
     },
     {
       "album": {
+        "name": "10",
+        "url": "https://open.spotify.com/album/4GX2ml6ZrOHrDUTII40MQH"
+      },
+      "artists": [
+        {
+          "name": "Olli August",
+          "url": "https://open.spotify.com/artist/5rNbjiCW5GOrb9nuSX91Xw"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160660,
+      "name": "10",
+      "url": "https://open.spotify.com/track/0FDh0H0eaijY2ILWeGhYNy"
+    },
+    {
+      "album": {
         "name": "PIIKA",
         "url": "https://open.spotify.com/album/7uQXB9fAq0FLImsAIjjuKH"
       },
@@ -104,7 +122,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 160462,
       "name": "100%",
       "url": "https://open.spotify.com/track/0LjEFEnX1kzfrjUPqK50nd"
@@ -242,6 +260,24 @@
       "duration_ms": 192550,
       "name": "1987",
       "url": "https://open.spotify.com/track/3tRXMGfCoxiC0BNecVprR3"
+    },
+    {
+      "album": {
+        "name": "1huone",
+        "url": "https://open.spotify.com/album/5LeSDqGCpsERfCRK1vIozh"
+      },
+      "artists": [
+        {
+          "name": "Bhaly",
+          "url": "https://open.spotify.com/artist/1gYtfdcFJj1BBGlWSJHCkM"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121237,
+      "name": "1huone",
+      "url": "https://open.spotify.com/track/6yVdkodHeu0aswwT8uLbnr"
     },
     {
       "album": {
@@ -2253,6 +2289,24 @@
     },
     {
       "album": {
+        "name": "BET, OKEI",
+        "url": "https://open.spotify.com/album/30iVHQAre73Q5ZalnaSEnw"
+      },
+      "artists": [
+        {
+          "name": "Hena!",
+          "url": "https://open.spotify.com/artist/3zmbahVdW7eWRceHCwXqvZ"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145398,
+      "name": "BET, OKEI",
+      "url": "https://open.spotify.com/track/1GJh76G0iYgITOXkn4NzlK"
+    },
+    {
+      "album": {
         "name": "Kortepohjakosketus",
         "url": "https://open.spotify.com/album/3RiYGDzpRpPbNkKzxvYZJT"
       },
@@ -3335,6 +3389,24 @@
     },
     {
       "album": {
+        "name": "DANGEROUS",
+        "url": "https://open.spotify.com/album/73wTlRS7uA23coYtqiIxl6"
+      },
+      "artists": [
+        {
+          "name": "Bemzyy",
+          "url": "https://open.spotify.com/artist/4o9UNdih7qG1wl4GzXCZnC"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125217,
+      "name": "DANGEROUS",
+      "url": "https://open.spotify.com/track/3lDYcdg93rFRniKnlQN3Cc"
+    },
+    {
+      "album": {
         "name": "Dansa",
         "url": "https://open.spotify.com/album/7MWtlBEpanvceoC9hvwd2A"
       },
@@ -3372,7 +3444,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 200139,
       "name": "DANTE",
       "url": "https://open.spotify.com/track/2bUseeFwVu57CODQGPQML7"
@@ -4032,7 +4104,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 158585,
       "name": "Ehk\u00e4 Joskus",
       "url": "https://open.spotify.com/track/22w9MQkkSuE7iQphGYTfWx"
@@ -4970,7 +5042,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 158142,
       "name": "ENEMM\u00c4",
       "url": "https://open.spotify.com/track/4Scfek8VyWiZaME1vaLcXl"
@@ -8038,7 +8110,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 182027,
       "name": "Ik\u00e4v\u00e4 kotiin (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
       "url": "https://open.spotify.com/track/0jYXNvVKH28ihkkFk5Fly5"
@@ -14071,6 +14143,24 @@
     },
     {
       "album": {
+        "name": "Maa ja Taivas",
+        "url": "https://open.spotify.com/album/47ErPwDrGVVUQspsHMrfOi"
+      },
+      "artists": [
+        {
+          "name": "Hussa",
+          "url": "https://open.spotify.com/artist/2qBuynC2GNPJW9s4tNBQoG"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173063,
+      "name": "Maa ja Taivas",
+      "url": "https://open.spotify.com/track/6HKXoIX1PDGzq6f8XyF40P"
+    },
+    {
+      "album": {
         "name": "Maailman Huipulla",
         "url": "https://open.spotify.com/album/1zwH2Ac1JCcbMxZbIUSh6r"
       },
@@ -14158,7 +14248,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 167445,
       "name": "MAD MAX",
       "url": "https://open.spotify.com/track/6bzL0YxrUB7jYCS7HzubdP"
@@ -15266,7 +15356,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 168376,
       "name": "Miks menit unohtaa",
       "url": "https://open.spotify.com/track/7hA3nyf76gmBJOE4x6oWMK"
@@ -15654,6 +15744,28 @@
       "duration_ms": 162750,
       "name": "Mis On Kaikki B\u00e4mskit?",
       "url": "https://open.spotify.com/track/0nFBsbdqTdox7RFiOnZgxG"
+    },
+    {
+      "album": {
+        "name": "Mis on mun rahat",
+        "url": "https://open.spotify.com/album/1W5mg9wjEjp81ZkPZh4IkL"
+      },
+      "artists": [
+        {
+          "name": "Roope",
+          "url": "https://open.spotify.com/artist/5hjnFiCqvWkXIFS2BgjW5P"
+        },
+        {
+          "name": "F\u00e4rmy",
+          "url": "https://open.spotify.com/artist/1VgwrLDy2Nte8B5g5nhcqi"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195059,
+      "name": "Mis on mun rahat",
+      "url": "https://open.spotify.com/track/7C0cudpkMORxYQMe6chUt9"
     },
     {
       "album": {
@@ -16944,6 +17056,24 @@
       "duration_ms": 208071,
       "name": "My Lady",
       "url": "https://open.spotify.com/track/3eMpQCpiwBsEhPBEjtnXNh"
+    },
+    {
+      "album": {
+        "name": "Paperlane",
+        "url": "https://open.spotify.com/album/0PA7REOl5uwezSj73zZBQk"
+      },
+      "artists": [
+        {
+          "name": "Mjay",
+          "url": "https://open.spotify.com/artist/4LyW2oFLhrNAMsNo7QzHE1"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126078,
+      "name": "My Slime",
+      "url": "https://open.spotify.com/track/2W6JTI6GhLry47jXJmZwyL"
     },
     {
       "album": {
@@ -20546,7 +20676,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 168888,
       "name": "PUNANEN LANKA",
       "url": "https://open.spotify.com/track/3sK7Y26fK0KtJdxphICuAu"
@@ -21624,7 +21754,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 145108,
       "name": "RLG",
       "url": "https://open.spotify.com/track/4f27Nr8WSTHJzsfDO5oxZ0"
@@ -23729,6 +23859,24 @@
     },
     {
       "album": {
+        "name": "Sul On Joku Uus",
+        "url": "https://open.spotify.com/album/6RmCedwYfG3k2IFiMwkfPH"
+      },
+      "artists": [
+        {
+          "name": "Caprio",
+          "url": "https://open.spotify.com/artist/0QCVn8t043wQ9PCYjc0m7q"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170602,
+      "name": "Sul On Joku Uus",
+      "url": "https://open.spotify.com/track/1QDOvvggaYqLOeBsm4iH7c"
+    },
+    {
+      "album": {
         "name": "Sumplin",
         "url": "https://open.spotify.com/album/4o1UIGQFXBGMepduybfewa"
       },
@@ -24845,6 +24993,24 @@
     },
     {
       "album": {
+        "name": "TANSSIN VALSSII",
+        "url": "https://open.spotify.com/album/6KianfJpGwegbDEVUiZ1kp"
+      },
+      "artists": [
+        {
+          "name": "BLANKS",
+          "url": "https://open.spotify.com/artist/2IpgPfo9HrBdYvaBQjG3aU"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144457,
+      "name": "TANSSIN VALSSII",
+      "url": "https://open.spotify.com/track/3KV7IrHWK3iHCqzNstzKAK"
+    },
+    {
+      "album": {
         "name": "Taskut t\u00e4yn",
         "url": "https://open.spotify.com/album/6zoNewBjXxXxOq4YNjpz6K"
       },
@@ -25709,6 +25875,24 @@
     },
     {
       "album": {
+        "name": "NOCTUA",
+        "url": "https://open.spotify.com/album/3Xy5dRzGlVs3w9I70f6KJq"
+      },
+      "artists": [
+        {
+          "name": "Trebla",
+          "url": "https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 11",
+      "url": "https://open.spotify.com/track/2due7QjxZQgnzSuRSFKDuO"
+    },
+    {
+      "album": {
         "name": "MINNESOTA",
         "url": "https://open.spotify.com/album/749Cb2vryMtdSlD4Zk1jfW"
       },
@@ -26520,7 +26704,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 198115,
       "name": "T\u00c4N\u00c4\u00c4",
       "url": "https://open.spotify.com/track/4g9YOdkSfnxAevpVkworIy"

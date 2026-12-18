@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVEcPtggpQMu.md) - [plain]
 
 > Only the hottest South African rap\. <br/>Cover: Sastii
 
-[Spotify](https://open.spotify.com/user/spotify) - 122,039 likes - 100 songs - 5 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 122,047 likes - 100 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVEcPtggpQMu.md) - [plain]
 | 44 | [Net So](https://open.spotify.com/track/02yrpw146s2npjmcgDsInJ) | [MOËTT](https://open.spotify.com/artist/0iyiD7Z1iDyjQs4oVRz3b4), [Taura Montana](https://open.spotify.com/artist/3nHAIiYB7ixCIPUIpXbvHu) | [Net So](https://open.spotify.com/album/2ZA6mx3tVgF3EyX5nnxgLM) | 1:28 |
 | 45 | [Bhampa](https://open.spotify.com/track/14K3or9oXp1fIaNpuvMwBA) | [Anele Zondo](https://open.spotify.com/artist/54dxiSwTdGBguZSS6FPI30), [Blue Pappi](https://open.spotify.com/artist/3s08T4PFTVRjVPwgkhNq6D) | [Bhampa](https://open.spotify.com/album/1yLhDb9LOLrNH9QDZFdRJn) | 3:05 |
 | 46 | [Mzala \(feat\. MfanaTouchline\)](https://open.spotify.com/track/4zhfTqx3eY0AZXeRHzUx1Z) | [LaCabra](https://open.spotify.com/artist/1Ccf9QPY9mcDSSwnlvofIT), [MfanaTouchLine](https://open.spotify.com/artist/2RV0TompTWunZpF57DdQzJ) | [Mzala \(feat\. MfanaTouchline\)](https://open.spotify.com/album/6Mc1za3bhexnphQDGMhUyS) | 3:10 |
-| 47 | [Enkomeni](https://open.spotify.com/track/3m2Is2wamxqvBIGTKPdrxn) | [Gaffi](https://open.spotify.com/artist/5dcU0b3sF53Jwsp1b6EJrB), [K.Keed](https://open.spotify.com/artist/6vQfwusCjTLgxy5uW20T3e), [Lowfeye](https://open.spotify.com/artist/6D6WUGWRD3tNnmGmtrr1Xn) | [Big Purrr II: Khoyeke](https://open.spotify.com/album/1yfuHKSjskQUhszP3vusvY) | 2:58 |
+| 47 | [Enkomeni](https://open.spotify.com/track/3m2Is2wamxqvBIGTKPdrxn) | [Gaffi](https://open.spotify.com/artist/5dcU0b3sF53Jwsp1b6EJrB), [K.Keed](https://open.spotify.com/artist/6vQfwusCjTLgxy5uW20T3e), [Lowfeye](https://open.spotify.com/artist/6D6WUGWRD3tNnmGmtrr1Xn) | [Big Purrr II: Khoyeke](https://open.spotify.com/album/1yfuHKSjskQUhszP3vusvY) | 2:41 |
 | 48 | [ROLLIN WITH KKM](https://open.spotify.com/track/4ma1SzOrdTuRKFvf6nxxqW) | [Espiquet](https://open.spotify.com/artist/7JnVA6sPhYeTpLoWd5DvTz), [Hopemasta](https://open.spotify.com/artist/4wLFRcNByEpb1Gv9wGMpAR), [Mondo Dusk](https://open.spotify.com/artist/4FjBDxb0p9Qol1Kkrxx01e), [SuperCye](https://open.spotify.com/artist/2CpDiyZe7RLNgxRWkHVQYt) | [Good Friday](https://open.spotify.com/album/1GvNC8UJqGzZ83TZf2YXDz) | 2:57 |
 | 49 | [highway , dimas](https://open.spotify.com/track/5okF3lhSkbShCxHrCPTn3j) | [THE NORTHMOB.](https://open.spotify.com/artist/0iZ4kkTa0bDsMz9Qgrr0zx), [Trophy](https://open.spotify.com/artist/65vyqjRCxzXjN1TQ3wxoH2), [Orieblxckmaestro](https://open.spotify.com/artist/1fBoGGZkTvoMMUD90ZV5kj), [MajorIcey](https://open.spotify.com/artist/3D1v2h1bVnBVHAx1iSocJq), [Carlow Picasso](https://open.spotify.com/artist/4VoY4qXMbV8nRrMYagmJWs) | [highway , dimas](https://open.spotify.com/album/0HTixkmlawLjYQj8WwmaOu) | 3:07 |
 | 50 | [Wr4U](https://open.spotify.com/track/0Utx2OnXEelfPI6OybZsBX) | [Solo Sae](https://open.spotify.com/artist/2snaKOrM6S9L9Rj6UaedHU), [LaCabra](https://open.spotify.com/artist/1Ccf9QPY9mcDSSwnlvofIT) | [Wr4U](https://open.spotify.com/album/24s6PxyWRzinpM9G19iPm2) | 3:12 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVEcPtggpQMu.md) - [plain]
 | 99 | [Stay Alive](https://open.spotify.com/track/5Qgo6qipLaDDy1FnRCEJDy) | [XXC Legacy](https://open.spotify.com/artist/2NTfvgbSma5efyg5iyLG43), [Emtee](https://open.spotify.com/artist/6U3gCOvxVWKBxXItqp3mdr) | [Stay Alive](https://open.spotify.com/album/2Hmkq0LKbh7LT4y9SsWpgv) | 3:15 |
 | 100 | [ASKIES, ASKIES](https://open.spotify.com/track/44nCEL0ISsDqvGV8cLb4uo) | [Herc Cut The Lights](https://open.spotify.com/artist/0VhIHga32pr5ME5Eb8WXcP), [Priddy Ugly](https://open.spotify.com/artist/04bckYvJEXGoKmBWW9leSz) | [ASKIES, ASKIES](https://open.spotify.com/album/2EoTA6josoEKcUhXjVC1VF) | 2:33 |
 
-Snapshot ID: `AAAAAJCwpyud1UikI8jBkhVDZ6mGRBWP`
+Snapshot ID: `AAAAAL3g6OJIRtjmiSP5gGDgCbzBt7Cb`

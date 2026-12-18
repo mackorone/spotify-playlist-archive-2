@@ -15094,7 +15094,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 208235,
       "name": "\u05d0\u05ea \u05e2\u05dc \u05d4\u05dc\u05d1 \u05e9\u05dc\u05d9",
       "url": "https://open.spotify.com/track/42tjyCC2rvOGBsapCYIDap"
@@ -15916,7 +15916,7 @@
       ],
       "date_added": "2026-02-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 210138,
       "name": "\u05d1\u05df 32",
       "url": "https://open.spotify.com/track/3CdPL5qF03DtSPZMhECaqu"
@@ -18002,6 +18002,24 @@
       "duration_ms": 172024,
       "name": "\u05d4\u05e9\u05de\u05dc\u05d4 \u05d4\u05d7\u05d3\u05e9\u05d4 \u05e9\u05dc\u05d9",
       "url": "https://open.spotify.com/track/0Cq5UOSrvfzJN5pUWx8Prb"
+    },
+    {
+      "album": {
+        "name": "22",
+        "url": "https://open.spotify.com/album/6qksIvKRkilcpniBiIQmRv"
+      },
+      "artists": [
+        {
+          "name": "Agam Buhbut",
+          "url": "https://open.spotify.com/artist/3JPKPnzWJGjccn8SnjwA5i"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176336,
+      "name": "\u05d4\u05e9\u05de\u05e4\u05e0\u05d9\u05d5\u05ea \u05d5\u05d4\u05de\u05d0\u05e0\u05d9\u05d5\u05ea",
+      "url": "https://open.spotify.com/track/5wo4LAkXVINGz3tIlm2iKh"
     },
     {
       "album": {
@@ -20784,7 +20802,7 @@
       ],
       "date_added": "2026-08-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 213088,
       "name": "\u05dc\u05d0 \u05e9\u05d1\u05ea \u05d5\u05dc\u05d0 \u05e9\u05dc\u05d5\u05dd",
       "url": "https://open.spotify.com/track/5W8FripY28nqThH37zmSHn"
@@ -23308,7 +23326,7 @@
       ],
       "date_added": "2025-06-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 183031,
       "name": "\u05de\u05dc\u05db\u05ea \u05d4\u05d3\u05d5\u05e8",
       "url": "https://open.spotify.com/track/3U1voPJN8NBSR96Ry0WJiF"
@@ -25106,7 +25124,7 @@
       ],
       "date_added": "2026-11-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 206915,
       "name": "\u05e1\u05ea\u05dd",
       "url": "https://open.spotify.com/track/2l134v4jfDoipHvCfEbhlh"

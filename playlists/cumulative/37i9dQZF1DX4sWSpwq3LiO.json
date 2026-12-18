@@ -424,7 +424,7 @@
       ],
       "date_added": "2025-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 134114,
       "name": "A Moment of Peace",
       "url": "https://open.spotify.com/track/3rVwDrLrVPL5igVD1jdInR"
@@ -1530,7 +1530,7 @@
       ],
       "date_added": "2025-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 180000,
       "name": "afterthought",
       "url": "https://open.spotify.com/track/4Rr3fUE84z8AjJshTRiCWt"
@@ -4868,7 +4868,7 @@
       ],
       "date_added": "2023-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 149629,
       "name": "Cataverdis",
       "url": "https://open.spotify.com/track/6Qqto6duuFLcAUvTEsacwS"
@@ -6636,7 +6636,7 @@
       ],
       "date_added": "2025-09-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 141863,
       "name": "Daydream",
       "url": "https://open.spotify.com/track/5LAptbUhdbsbUUhoV3Q1Oy"
@@ -9722,7 +9722,7 @@
       ],
       "date_added": "2024-09-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 193228,
       "name": "For Asher",
       "url": "https://open.spotify.com/track/3HJImjLAcnltzIkexQIsJR"
@@ -10990,7 +10990,7 @@
       ],
       "date_added": "2024-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 135122,
       "name": "Gravity",
       "url": "https://open.spotify.com/track/5rWsceGlMA0FD647lhEVEX"
@@ -13014,7 +13014,7 @@
       ],
       "date_added": "2024-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 156308,
       "name": "In the Stars",
       "url": "https://open.spotify.com/track/7riO7i4L4lBTjqrkuu4sTv"
@@ -15874,7 +15874,7 @@
       ],
       "date_added": "2023-05-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 161913,
       "name": "Lofoten",
       "url": "https://open.spotify.com/track/3cn7PHrN7FdhOrH2wqPeKe"
@@ -23142,7 +23142,7 @@
       ],
       "date_added": "2023-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 137642,
       "name": "Release from silence",
       "url": "https://open.spotify.com/track/2t9Fi5LCyFyha1EfaPqVD9"
@@ -23790,7 +23790,7 @@
       ],
       "date_added": "2026-01-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 163721,
       "name": "Roots And Rain",
       "url": "https://open.spotify.com/track/5vh2NNTsI6A5pvc9GaYbj7"
@@ -24828,7 +24828,7 @@
       ],
       "date_added": "2025-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 127313,
       "name": "Serenade of Silence",
       "url": "https://open.spotify.com/track/3wmNRYEkBD8NRsnmrtIbeI"
@@ -29277,6 +29277,24 @@
     },
     {
       "album": {
+        "name": "The Rain Comes",
+        "url": "https://open.spotify.com/album/3qLRl19QP6bwOvwhT849td"
+      },
+      "artists": [
+        {
+          "name": "Terracciano",
+          "url": "https://open.spotify.com/artist/0Kk92lO49EF9Bk39qRycLl"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175484,
+      "name": "The Rain Comes",
+      "url": "https://open.spotify.com/track/7ssNeiUcAO5XIHLX4YOvwR"
+    },
+    {
+      "album": {
         "name": "The Road to Mandalay",
         "url": "https://open.spotify.com/album/5nWiW92m7vn3zDvPhy0FvM"
       },
@@ -30260,7 +30278,7 @@
       ],
       "date_added": "2024-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 142853,
       "name": "Torrero",
       "url": "https://open.spotify.com/track/6nLMLEetvwwmZxnENQrQWn"
@@ -31686,7 +31704,7 @@
       ],
       "date_added": "2025-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 146718,
       "name": "Veloura",
       "url": "https://open.spotify.com/track/3LkQZrx4ozjCE1RxHON6Bc"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWQRKXabpuS2.md) - [plain]
 
 > تدوّر أجدد الأغاني الخليجية؟ وصلت خير
 
-[Spotify](https://open.spotify.com/user/spotify) - 48,904 likes - 51 songs - 3 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 48,914 likes - 51 songs - 3 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -60,4 +60,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWQRKXabpuS2.md) - [plain]
 | 50 | [سبع سعادات](https://open.spotify.com/track/56SrW6um9oCiv1VGbLeWS0) | [Rahma Riad](https://open.spotify.com/artist/1JrJQz0AlGYbLxBnOEWfLx) | [Sabeh Saadat](https://open.spotify.com/album/2dzJleLreTP2QDxVp9otvJ) | 3:28 |
 | 51 | [Sayedati Al Arab](https://open.spotify.com/track/7aEEyWk4tPuz78mC6Dx27v) | [Hussain Aljassmi](https://open.spotify.com/artist/1TcEy92Hugt8o9STqUDz2D) | [Sayedati Al Arab](https://open.spotify.com/album/6KojUAPJYWbkto1qSbnGfi) | 5:21 |
 
-Snapshot ID: `AAAAAGibqiUuuvvs6kePtNmoXMvIh9FV`
+Snapshot ID: `AAAAALJ3H2cl2YeEHgq8jOf8sB0VLwvV`

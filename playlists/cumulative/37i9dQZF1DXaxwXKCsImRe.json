@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-02",
-  "description": "De toekomst van de Benelux volgens onze muziekredactie. Cover: <a href=\"spotify:artist:2avtvk1ZeiEf3wZ8dE8JfE\">Zo\u00eb Livay</a>",
+  "description": "De toekomst van de Benelux volgens onze muziekredactie. Cover: <a href=\"spotify:artist:5vxYgsUqkYuqL5nLzwnKsk\">OYSTER</a>",
   "name": "RADAR BNLX",
   "tracks": [
     {
@@ -493,6 +493,24 @@
     },
     {
       "album": {
+        "name": "Berlin",
+        "url": "https://open.spotify.com/album/72i9x7OtwEFNWCdDkIvYnF"
+      },
+      "artists": [
+        {
+          "name": "Dressed Like Boys",
+          "url": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229852,
+      "name": "Berlin",
+      "url": "https://open.spotify.com/track/6s3ap4N3lGR9FHn5CHlVeX"
+    },
+    {
+      "album": {
         "name": "Beter Zo",
         "url": "https://open.spotify.com/album/1XVHFlBZXGz6dBzH1PnlLI"
       },
@@ -684,7 +702,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 152500,
       "name": "Bottega",
       "url": "https://open.spotify.com/track/0AIJ7AyADNauAKNBKEKhGv"
@@ -720,7 +738,7 @@
       ],
       "date_added": "2026-06-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 143157,
       "name": "Brassen",
       "url": "https://open.spotify.com/track/72yHK7rmosQlWOcrhJ27w9"
@@ -1014,6 +1032,24 @@
       "duration_ms": 186438,
       "name": "Conversation",
       "url": "https://open.spotify.com/track/7xNTBpjd4aU98Roi43Gzzo"
+    },
+    {
+      "album": {
+        "name": "Meisje Van Het Noorden",
+        "url": "https://open.spotify.com/album/59Htiw60K0NE276cUSguCw"
+      },
+      "artists": [
+        {
+          "name": "Isab\u00e8l Usher",
+          "url": "https://open.spotify.com/artist/66Q9dkZ7EXdwU2h6tEkUdC"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184029,
+      "name": "Crisis",
+      "url": "https://open.spotify.com/track/2JaEl1FbEBi47wMtqyOpHd"
     },
     {
       "album": {
@@ -2416,7 +2452,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 134437,
       "name": "Ik Haat Je",
       "url": "https://open.spotify.com/track/6585feosjoM8XJYrKDMHAi"
@@ -2576,6 +2612,24 @@
       "duration_ms": 115800,
       "name": "Just for me",
       "url": "https://open.spotify.com/track/6OTKVgVpVaVjhRLYizPJKA"
+    },
+    {
+      "album": {
+        "name": "Keeping It Light",
+        "url": "https://open.spotify.com/album/1dJSr69DIlgS6trwAvGRQ0"
+      },
+      "artists": [
+        {
+          "name": "Sarah Julia",
+          "url": "https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166293,
+      "name": "Keeping It Light",
+      "url": "https://open.spotify.com/track/2B1Z66rZMgzAZLdo8Rklvb"
     },
     {
       "album": {
@@ -3018,6 +3072,24 @@
       "duration_ms": 210413,
       "name": "mind games",
       "url": "https://open.spotify.com/track/4UpvfveHlxiH4QQuf8V7Wj"
+    },
+    {
+      "album": {
+        "name": "Mindstate",
+        "url": "https://open.spotify.com/album/12HwaZ3fJXfdOUS23IWxnY"
+      },
+      "artists": [
+        {
+          "name": "OYSTER",
+          "url": "https://open.spotify.com/artist/5vxYgsUqkYuqL5nLzwnKsk"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145104,
+      "name": "Mindstate",
+      "url": "https://open.spotify.com/track/78HCSQ2KlsdqCndWif7ruc"
     },
     {
       "album": {
@@ -3777,6 +3849,24 @@
     },
     {
       "album": {
+        "name": "Ratten & Snakes",
+        "url": "https://open.spotify.com/album/6tjfipXYTqXIO5QGNBNRYi"
+      },
+      "artists": [
+        {
+          "name": "Langa",
+          "url": "https://open.spotify.com/artist/0BFood0cmj86LkpdOArhNs"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177500,
+      "name": "Ratten & Snakes",
+      "url": "https://open.spotify.com/track/2kRL1Ox061Qg4kGqbYsSr6"
+    },
+    {
+      "album": {
         "name": "REAL W\u00a3T",
         "url": "https://open.spotify.com/album/35dD6e2QnVR4JEZXvdZeQs"
       },
@@ -4428,7 +4518,7 @@
       ],
       "date_added": "2026-10-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 238372,
       "name": "Stonewall Riots Forever",
       "url": "https://open.spotify.com/track/7crOLVTdtuCxsPVnrZJxSZ"
@@ -5232,7 +5322,7 @@
       ],
       "date_added": "2026-07-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 228395,
       "name": "Wishing Stone",
       "url": "https://open.spotify.com/track/2vXS0Aia2hmzUvZg2iFpEz"

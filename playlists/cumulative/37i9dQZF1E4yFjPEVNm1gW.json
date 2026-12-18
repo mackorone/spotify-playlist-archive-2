@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-29",
-  "description": "With Yeat, Cuo Zay, Autumn! and more",
+  "description": "With Yeat, Ken Carson, Cuo Zay and more",
   "name": "Taewitdak Radio",
   "tracks": [
     {
@@ -569,6 +569,32 @@
     },
     {
       "album": {
+        "name": "Balenci",
+        "url": "https://open.spotify.com/album/1a41A2R34Vf7YIvNR5ZeAl"
+      },
+      "artists": [
+        {
+          "name": "igbtwin",
+          "url": "https://open.spotify.com/artist/3n7lHCWvfZOFxaC9Z7PAIk"
+        },
+        {
+          "name": "Pradabagshawty",
+          "url": "https://open.spotify.com/artist/5IyinZYJjqYfHlgtdyUYnm"
+        },
+        {
+          "name": "imsomarcus",
+          "url": "https://open.spotify.com/artist/5JJZKE7FYov3QDDafdToop"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161834,
+      "name": "Balenci",
+      "url": "https://open.spotify.com/track/0EZJfAE9jlZDf7GV1fy9vO"
+    },
+    {
+      "album": {
         "name": "balenci (Marc)",
         "url": "https://open.spotify.com/album/3KQJsh0DZIOHXeYffTpRNm"
       },
@@ -598,7 +624,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 126024,
       "name": "Ball Hog",
       "url": "https://open.spotify.com/track/6u7JXmQ2WEM9nrJedKqzEi"
@@ -2018,7 +2044,7 @@
       ],
       "date_added": "2026-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 133500,
       "name": "F.E.A.R. - feat. Niontay",
       "url": "https://open.spotify.com/track/2gNXxgXqZTZuSLBiSV6HKS"
@@ -2398,10 +2424,28 @@
       ],
       "date_added": "2025-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 190856,
       "name": "Full Of Them Drugs",
       "url": "https://open.spotify.com/track/1gGuQsf0rPBJEk05Rjhnn7"
+    },
+    {
+      "album": {
+        "name": "Fully Chop Flow",
+        "url": "https://open.spotify.com/album/3NKVipbhmCL4PqISm2uuTQ"
+      },
+      "artists": [
+        {
+          "name": "Zayysoebk",
+          "url": "https://open.spotify.com/artist/40dLECUhCISzRRm8G9h6TQ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150209,
+      "name": "Fully Chop Flow",
+      "url": "https://open.spotify.com/track/5jqzuB8YGIgUwh0nKVeYn0"
     },
     {
       "album": {
@@ -3686,7 +3730,7 @@
       ],
       "date_added": "2025-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 189231,
       "name": "king of the pumpkin patch",
       "url": "https://open.spotify.com/track/7yXA3nKDn6fZSj8IWpukUv"
@@ -4582,7 +4626,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 160000,
       "name": "No Blickout",
       "url": "https://open.spotify.com/track/0iEdMRUq1zm6NbBC12mNY0"
@@ -4844,6 +4888,46 @@
       "duration_ms": 114549,
       "name": "Off tha Lot - Remix",
       "url": "https://open.spotify.com/track/0YD65NZU1x10Qjzz9JW1PV"
+    },
+    {
+      "album": {
+        "name": "reject every kind of evil",
+        "url": "https://open.spotify.com/album/5W1gLGmFF0g6qyQBvbSvek"
+      },
+      "artists": [
+        {
+          "name": "CBL",
+          "url": "https://open.spotify.com/artist/2xMVyuYZIbi3hfAp7J5OwC"
+        },
+        {
+          "name": "Epho",
+          "url": "https://open.spotify.com/artist/6E1k9FStKYBjQfzrANVUpe"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162026,
+      "name": "off that block",
+      "url": "https://open.spotify.com/track/7H6XXir404KlFXyhvNWkSV"
+    },
+    {
+      "album": {
+        "name": "hate the player",
+        "url": "https://open.spotify.com/album/46tfRlyWCbhHtiWv19KR9h"
+      },
+      "artists": [
+        {
+          "name": "Favo",
+          "url": "https://open.spotify.com/artist/63zCqqFI6ZhxO5MHP00cAe"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 97880,
+      "name": "okok!",
+      "url": "https://open.spotify.com/track/0AcXFEkLvkOSIME75FTlya"
     },
     {
       "album": {
@@ -7336,7 +7420,7 @@
       ],
       "date_added": "2025-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 143112,
       "name": "Which 1 / Klueless",
       "url": "https://open.spotify.com/track/2jpXew4tUnqHiH7Uaj4Ioq"

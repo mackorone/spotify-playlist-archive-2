@@ -1,12 +1,12 @@
 {
   "description": "\ube57\ubc29\uc6b8\ub300\uc2e0 \uac10\uc131\uc744 \ub9de\ub294 \uc2dc\uac04. (Listen to K-Pop rainy day songs.)",
-  "num_followers": 17055,
+  "num_followers": 17053,
   "original_name": "\uc6b0\uc0b0 \uc544\ub798 (Under the Umbrella)",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPl00bvJlZpUu0WjhS5HDjsZ93pR",
+  "snapshot_id": "AAAAAAA1zkPlzLhaE6h+1zJTvyEkkF3l",
   "tracks": [
     {
       "added_at": "2026-07-03 07:30:31",
@@ -723,6 +723,22 @@
     {
       "added_at": "2026-07-03 07:30:31",
       "album": {
+        "name": "Spring Again",
+        "url": "https://open.spotify.com/album/1lyirN2uEAOt9M6CvkY9Rk"
+      },
+      "artists": [
+        {
+          "name": "Jung Seung Hwan",
+          "url": "https://open.spotify.com/artist/7l8rOFwZFQ3G0sgZ7gjGng"
+        }
+      ],
+      "duration_ms": 213123,
+      "name": "It's Raining",
+      "url": "https://open.spotify.com/track/0x3tMyh5OmG7wG4aEq6Xgt"
+    },
+    {
+      "added_at": "2026-07-03 07:30:31",
+      "album": {
         "name": "Burn the Memory",
         "url": "https://open.spotify.com/album/4NFH1QhM6z05Fprr997SDW"
       },
@@ -759,22 +775,6 @@
     {
       "added_at": "2026-07-03 07:30:31",
       "album": {
-        "name": "Spring Again",
-        "url": "https://open.spotify.com/album/1lyirN2uEAOt9M6CvkY9Rk"
-      },
-      "artists": [
-        {
-          "name": "Jung Seung Hwan",
-          "url": "https://open.spotify.com/artist/7l8rOFwZFQ3G0sgZ7gjGng"
-        }
-      ],
-      "duration_ms": 213123,
-      "name": "It's Raining",
-      "url": "https://open.spotify.com/track/0x3tMyh5OmG7wG4aEq6Xgt"
-    },
-    {
-      "added_at": "2026-07-03 07:30:31",
-      "album": {
         "name": "long to be the garden",
         "url": "https://open.spotify.com/album/1hpg1QLQr7mmyW7XsrxJfq"
       },
@@ -807,6 +807,22 @@
     {
       "added_at": "2026-07-03 07:30:31",
       "album": {
+        "name": "Hierarchy (Soundtrack from the Netflix Series)",
+        "url": "https://open.spotify.com/album/0FZw7AB2o6PKKMDXyntdIJ"
+      },
+      "artists": [
+        {
+          "name": "youra",
+          "url": "https://open.spotify.com/artist/5q9adPv91NFr8q2ZcKmX0V"
+        }
+      ],
+      "duration_ms": 214334,
+      "name": "RAINY DAYS",
+      "url": "https://open.spotify.com/track/5fmDzAwCLpKYx1AEe9W3ny"
+    },
+    {
+      "added_at": "2026-07-03 07:30:31",
+      "album": {
         "name": "Dingo X KIXO - \uc774\uac74\ub0b4\uac00\ucc98\uc74c\uc4f0\ub294\uc0ac\ub791\ub178\ub798 (feat. BIG Naughty)",
         "url": "https://open.spotify.com/album/2AkpFHwleXFawELoeu7kpa"
       },
@@ -823,22 +839,6 @@
       "duration_ms": 209240,
       "name": "Dingo X KIXO - \uc774\uac74\ub0b4\uac00\ucc98\uc74c\uc4f0\ub294\uc0ac\ub791\ub178\ub798 (feat. BIG Naughty)",
       "url": "https://open.spotify.com/track/1OPaYSgfVbdg4rCwNQMS2D"
-    },
-    {
-      "added_at": "2026-07-03 07:30:31",
-      "album": {
-        "name": "Hierarchy (Soundtrack from the Netflix Series)",
-        "url": "https://open.spotify.com/album/0FZw7AB2o6PKKMDXyntdIJ"
-      },
-      "artists": [
-        {
-          "name": "youra",
-          "url": "https://open.spotify.com/artist/5q9adPv91NFr8q2ZcKmX0V"
-        }
-      ],
-      "duration_ms": 214334,
-      "name": "RAINY DAYS",
-      "url": "https://open.spotify.com/track/5fmDzAwCLpKYx1AEe9W3ny"
     },
     {
       "added_at": "2026-07-03 07:30:31",

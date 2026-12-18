@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYV2Gh2QglGo.md) - [plain]
 
 > The home of Canadian country music\. Cover: Noah Brigden
 
-[Spotify](https://open.spotify.com/user/spotify) - 84,567 likes - 200 songs - 10 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 84,569 likes - 200 songs - 10 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYV2Gh2QglGo.md) - [plain]
 | 199 | [Good In Goodbye](https://open.spotify.com/track/0IysXUMpcDEIJ3HHWCLjmI) | [Amanda & James](https://open.spotify.com/artist/3a1oFji5KaCbVZ8oOU05ol) | [Good In Goodbye](https://open.spotify.com/album/4WLO7AJgY2k9EChkpBMvB2) | 3:22 |
 | 200 | [Change](https://open.spotify.com/track/1VExL9vUxqkfytmPpnmS8K) | [William Prince](https://open.spotify.com/artist/5GJWwpX2tnOruZviItXvM6), [Nathaniel Rateliff](https://open.spotify.com/artist/4qKpLkR911SUlnd4HAtF79) | [Change](https://open.spotify.com/album/0OHcWj5QdMxe7CNXK9La86) | 3:52 |
 
-Snapshot ID: `AAAAAOEjxO4vnOfPsFRJiOn6y3Bh5DXX`
+Snapshot ID: `AAAAAGlpuJSmerhTzxeqnVbq8upTOzZm`

@@ -2,9 +2,9 @@
 
 ### [Electronii\[K\]](https://open.spotify.com/playlist/37i9dQZF1DXdmJixlyx0rj)
 
-> New & best K\-Electronic music is here\. \(Cover: Effie, Eurohead\)
+> New & best K\-Electronic music is here\. \(Cover: YOUNA\)
 
-351 songs - 19 hr 54 min
+352 songs - 19 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -164,7 +164,8 @@
 | [I/o](https://open.spotify.com/track/2yfQCLqpdxVlVjCuLlF0f9) | [Neidi](https://open.spotify.com/artist/2fZsYdm8ebfWm2KefdSjAc) | [I/o](https://open.spotify.com/album/4chKaVPGVHpUTQnhEOTw9y) | 2:28 | 2026-02-11 | 2026-02-24 |
 | [Iab](https://open.spotify.com/track/3uTfD1qpztCCQ55ifHJ982) | [Advanced](https://open.spotify.com/artist/3PQZ01Mrp3HaVVUJ976fMY), [jeonghyeon](https://open.spotify.com/artist/6sxcddx1xFwv0MblwbXNVq) | [Iab](https://open.spotify.com/album/2fUQFQJIQwo14l0dUbH6Qr) | 3:10 | 2025-10-23 | 2026-07-09 |
 | [Icarus \(Artronic Waves Remix\)](https://open.spotify.com/track/6hR8Qr0JATi43cPQ9zhqJy) | [ARTMS](https://open.spotify.com/artist/213zHiFZwtDVEqyxeCbk07) | [<Club Icarus Remix>](https://open.spotify.com/album/1X7qXXLGo8pyjdWQYONAXs) | 4:10 | 2025-08-14 | 2025-09-23 |
-| [If I Go Back](https://open.spotify.com/track/3jqa76x2R4K1KcWBoHGv29) | [P3PPER](https://open.spotify.com/artist/0iq9s28aS7Tzobq9Yznwnj) | [If I Go Back](https://open.spotify.com/album/6fpHnYUVPY2xgrjuQIL5Wr) | 4:17 | 2026-11-19 |  |
+| [idontevenloveyou](https://open.spotify.com/track/2JM2bTQsT1ZXkniRrOt3cM) | [YOUNA](https://open.spotify.com/artist/4Y7OfWwgt2hCgZfyPMFUzC) | [idontevenloveyou](https://open.spotify.com/album/3BYD2cC7QWmb0YcxtXTP3N) | 3:35 | 2026-12-18 |  |
+| [If I Go Back](https://open.spotify.com/track/3jqa76x2R4K1KcWBoHGv29) | [P3PPER](https://open.spotify.com/artist/0iq9s28aS7Tzobq9Yznwnj) | [If I Go Back](https://open.spotify.com/album/6fpHnYUVPY2xgrjuQIL5Wr) | 4:17 | 2026-11-19 | 2026-12-18 |
 | [IFall](https://open.spotify.com/track/6PxIy5w30O0noEkOs4BrxG) | [Silly Silky](https://open.spotify.com/artist/4IHSCHg3UPSy0rBSHi3c5s) | [silkysmooth 03](https://open.spotify.com/album/1itk8bs4vByhAvS5PSTpqA) | 3:15 | 2025-10-14 | 2025-12-25 |
 | [Impossible \- Darius Remix](https://open.spotify.com/track/4NgEf8xlckRMfbi2RlQiaG) | [RIIZE](https://open.spotify.com/artist/2jOm3cYujQx6o1dxuiuqaX), [Darius](https://open.spotify.com/artist/5vfEaoOBcK0Lzr07WN8KaK) | [iScreaM Vol.32 : Impossible Remix](https://open.spotify.com/album/7gkCgpkWn1jOOG4ndcwUjq) | 3:31 | 2024-06-05 |  |
 | [Indigo Garden](https://open.spotify.com/track/4Io8HhorQhJULj23RSYsTM) | [Moon Kyoo](https://open.spotify.com/artist/1AhVoVOXXDOP5pkhUvoSjH), [cypress](https://open.spotify.com/artist/79zVLUQbkjvJkseM6ftkaH) | [Indigo Garden / Calendula](https://open.spotify.com/album/4aXUSgYCdRpX5e1nQuvSNl) | 3:44 | 2026-10-23 |  |

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-29",
-  "description": "\ud83c\udf6f\ud83c\udf6f\ud83c\udf6f\nPhoto : Ruthee x Myra",
+  "description": "\ud83c\udf6f\ud83c\udf6f\ud83c\udf6f\nPhoto : Jah\u00efem Solo",
   "name": "le miel",
   "tracks": [
     {
@@ -1266,7 +1266,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 164954,
       "name": "Boom",
       "url": "https://open.spotify.com/track/4bXEC4bKdmoVJMkZH3ShK3"
@@ -4959,6 +4959,24 @@
     },
     {
       "album": {
+        "name": "i love you, still",
+        "url": "https://open.spotify.com/album/4nffIdE7Rs6XyzjtM9ocqi"
+      },
+      "artists": [
+        {
+          "name": "M\u00c9LIA",
+          "url": "https://open.spotify.com/artist/3kouFWWAqYYaXWUX4gjIwA"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230670,
+      "name": "i love you, still",
+      "url": "https://open.spotify.com/track/1O9MUra6j5AkN7rptqDkMo"
+    },
+    {
+      "album": {
         "name": "IDIU SU SUMA",
         "url": "https://open.spotify.com/album/3BeIgcxQb3MLmZwCpKOSDj"
       },
@@ -7607,6 +7625,24 @@
     },
     {
       "album": {
+        "name": "MERCEDES",
+        "url": "https://open.spotify.com/album/5BQ7XJK6JUn30FwNRK1piC"
+      },
+      "artists": [
+        {
+          "name": "Jadana\u00eb",
+          "url": "https://open.spotify.com/artist/7qWpcLPHqE4eMj41jlOjvs"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161973,
+      "name": "MERCEDES",
+      "url": "https://open.spotify.com/track/0IS5mVQwPnJj6qJIlQdzUM"
+    },
+    {
+      "album": {
         "name": "MERCI",
         "url": "https://open.spotify.com/album/05qGA2iRX4Bo406SSvoGmO"
       },
@@ -9392,6 +9428,24 @@
       "duration_ms": 174626,
       "name": "Plus besoin de faire semblant.",
       "url": "https://open.spotify.com/track/26yZ6r1bN4IKtqiqBPaYBX"
+    },
+    {
+      "album": {
+        "name": "Plus jamais",
+        "url": "https://open.spotify.com/album/5uGrme0QYX4REIrpoEPzUV"
+      },
+      "artists": [
+        {
+          "name": "Dorysse",
+          "url": "https://open.spotify.com/artist/4uC2fePQOK7z2qeu0j6Wjk"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181171,
+      "name": "Plus jamais",
+      "url": "https://open.spotify.com/track/74o5p4YUEGmZtI1WrhCgt2"
     },
     {
       "album": {
@@ -12922,7 +12976,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 180000,
       "name": "Vitrine",
       "url": "https://open.spotify.com/track/5ijqAdvweAVZmztiidkfZ1"
@@ -13182,7 +13236,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 228158,
       "name": "\u00c0 travers toi",
       "url": "https://open.spotify.com/track/08TfN3HfhOMsPTHtnMcaPM"

@@ -2209,6 +2209,24 @@
     },
     {
       "album": {
+        "name": "Turma do Pagode Ao Vivo em Barretos - Vol. 1",
+        "url": "https://open.spotify.com/album/1O113zhkjxwQD6ix54mcQA"
+      },
+      "artists": [
+        {
+          "name": "Turma do Pagode",
+          "url": "https://open.spotify.com/artist/5JG9GISYjRLQUJMH2C6iJ5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202350,
+      "name": "Eu Ligo Pra Voc\u00ea - Ao Vivo",
+      "url": "https://open.spotify.com/track/38FMQIAHiNMzomRZO6TsWr"
+    },
+    {
+      "album": {
         "name": "Eu Nunca Amei Assim / Meu Amor (Ao Vivo)",
         "url": "https://open.spotify.com/album/1xiALGFDoSujwJ100EHeFu"
       },
@@ -2778,7 +2796,7 @@
       ],
       "date_added": "2024-11-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 232390,
       "name": "Gamei / Ponto Final - Ao Vivo",
       "url": "https://open.spotify.com/track/4QenQI5EgJUFInEil9acwD"
@@ -3592,6 +3610,24 @@
       "duration_ms": 281162,
       "name": "Marra de Dur\u00e3o / N\u00e3o Quero Despedida / Mande Um Sinal - Ao Vivo",
       "url": "https://open.spotify.com/track/1UNvh6Y8RQMv6vCpYPcfxq"
+    },
+    {
+      "album": {
+        "name": "Aleatoriamente",
+        "url": "https://open.spotify.com/album/1DAcnSSdv8WqnxCgoAn5YL"
+      },
+      "artists": [
+        {
+          "name": "Milthinho",
+          "url": "https://open.spotify.com/artist/44MnHK78EcZw23nzqY1vFp"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108093,
+      "name": "Marra de Dur\u00e3o / N\u00e3o Tava nos Planos",
+      "url": "https://open.spotify.com/track/36BIa5bqlrUsBXMtz71xOW"
     },
     {
       "album": {
@@ -5304,7 +5340,7 @@
       ],
       "date_added": "2023-12-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 320199,
       "name": "Problema Emocional / Volta de Vez Pra Mim / Pra Ser Minha Musa",
       "url": "https://open.spotify.com/track/5RQyJnbaAbwFZuTOCqK80z"

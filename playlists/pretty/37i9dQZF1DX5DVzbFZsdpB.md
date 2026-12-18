@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DVzbFZsdpB.md) - [plain]
 
 > Podcasts to get on your RADAR.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,482 likes - 15 songs - 14 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,484 likes - 15 songs - 14 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,4 +24,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DVzbFZsdpB.md) - [plain]
 | 14 | [Director Phoebe Wolfe on Female Friendships and Ambition](https://open.spotify.com/episode/1VI3YHVKLextXYyUnOI4TD) | [I Want Your Job](https://open.spotify.com/show/1vtu7Z7duC9qPdjRKNWWmO) | [I Want Your Job](https://open.spotify.com/album/1vtu7Z7duC9qPdjRKNWWmO) | 36:23 |
 | 15 | [How can you not be romantic about FINALS FOOTY\* \| AFL WEEK 1 FINALS \| TYPECast EP 30](https://open.spotify.com/episode/5MKWJZ3btKKuwO8Ibryz7o) | [The TYPECast: AFL](https://open.spotify.com/show/0DxPgkauoWHnpFPzwh3cCW) | [The TYPECast: AFL](https://open.spotify.com/album/0DxPgkauoWHnpFPzwh3cCW) | 1:24:33 |
 
-Snapshot ID: `AAAAANOT8bB7TO25c6ZBFwbh1WJyI778`
+Snapshot ID: `AAAAAFrLHd+WrtxKRdVvVVnh6rGUdrJ2`

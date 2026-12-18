@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-23",
-  "description": "The best of Pinoy hip-hop. KALYE Natin 'To. Cover: Al James",
+  "description": "The best of Pinoy hip-hop. KALYE Natin 'To. Cover: Grizzy Bub",
   "name": "KALYE",
   "tracks": [
     {
@@ -942,6 +942,24 @@
       "duration_ms": 208357,
       "name": "Anghel",
       "url": "https://open.spotify.com/track/4yh1QmiVQXuKtyAKLwZNRq"
+    },
+    {
+      "album": {
+        "name": "ano ba yan baby",
+        "url": "https://open.spotify.com/album/6og7jPDD1YVVngHqjLvfQR"
+      },
+      "artists": [
+        {
+          "name": "Illest Morena",
+          "url": "https://open.spotify.com/artist/2zRoFfKfqM5jaUysSG9EUI"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166000,
+      "name": "ano ba yan baby",
+      "url": "https://open.spotify.com/track/3dyXtUAt06ForMp7tAdhnw"
     },
     {
       "album": {
@@ -1928,6 +1946,28 @@
       "duration_ms": 230141,
       "name": "BUMAWI KA NA LANG",
       "url": "https://open.spotify.com/track/4suI2iYYfsYKYH3aaUsF7H"
+    },
+    {
+      "album": {
+        "name": "BUMPIN",
+        "url": "https://open.spotify.com/album/3ZomjWl5M3B1qikpueeIbK"
+      },
+      "artists": [
+        {
+          "name": "SuaveRenzo",
+          "url": "https://open.spotify.com/artist/0BHHon6p3muONiLzGb1TM3"
+        },
+        {
+          "name": "Muddy2Oppy",
+          "url": "https://open.spotify.com/artist/3wma1Huu5b3eEobl36JcO7"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155691,
+      "name": "BUMPIN",
+      "url": "https://open.spotify.com/track/1PtGKCvUrnU74F5vLwRWnt"
     },
     {
       "album": {
@@ -9332,7 +9372,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 229250,
       "name": "TALK YO SHIT",
       "url": "https://open.spotify.com/track/0BnbnB14N8EY7axiE6QwtI"
@@ -9672,7 +9712,7 @@
       ],
       "date_added": "2026-04-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 161624,
       "name": "The Helly What",
       "url": "https://open.spotify.com/track/1a4wNQKai7Z9zpybqmpcU8"
@@ -10068,7 +10108,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 191608,
       "name": "Type G",
       "url": "https://open.spotify.com/track/2VhL5aPzVoGvniMFKgLmrq"
@@ -10138,6 +10178,24 @@
       "duration_ms": 81003,
       "name": "ULE",
       "url": "https://open.spotify.com/track/4wM6llqPg29vBCDbHOqAL7"
+    },
+    {
+      "album": {
+        "name": "ULTI AGAD",
+        "url": "https://open.spotify.com/album/4msbv0bSAlCG6xFPLn1IXI"
+      },
+      "artists": [
+        {
+          "name": "Grizzy Bub",
+          "url": "https://open.spotify.com/artist/3njMQgBGgW0pl1QEOnnuvw"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137033,
+      "name": "ULTI AGAD",
+      "url": "https://open.spotify.com/track/2XIKcmOQ5Q2QEIVK73tA3b"
     },
     {
       "album": {

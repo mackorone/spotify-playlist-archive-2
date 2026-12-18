@@ -1,12 +1,12 @@
 {
   "description": "Women at full volume! Cover: badm\u00f3mzjay",
-  "num_followers": 51881,
+  "num_followers": 51874,
   "original_name": "Best of EQUAL GSA 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAL2cJPwsG3l5oaLX4ybb6fRSL5yD",
+  "snapshot_id": "AAAAAGxulvTzqPWm9xlBH9KBLo8G3olI",
   "tracks": [
     {
       "added_at": "2026-12-02 12:17:21",
@@ -319,6 +319,22 @@
     {
       "added_at": "2026-12-02 12:17:21",
       "album": {
+        "name": "Wieso",
+        "url": "https://open.spotify.com/album/6K1nYULYod3v6ffOKwp5ei"
+      },
+      "artists": [
+        {
+          "name": "Magda",
+          "url": "https://open.spotify.com/artist/5yjjgmQfOQTB2s8XQxQwup"
+        }
+      ],
+      "duration_ms": 225201,
+      "name": "Wieso",
+      "url": "https://open.spotify.com/track/5EVTMTPMNTyKQg55hVOhqF"
+    },
+    {
+      "added_at": "2026-12-02 12:17:21",
+      "album": {
         "name": "Armor",
         "url": "https://open.spotify.com/album/6PV9UuqMA3mB9acdDj06DX"
       },
@@ -335,22 +351,6 @@
       "duration_ms": 165078,
       "name": "Liar Liar",
       "url": "https://open.spotify.com/track/0WzxYGZi9lr3UQLMjbVUdI"
-    },
-    {
-      "added_at": "2026-12-02 12:17:21",
-      "album": {
-        "name": "Wieso",
-        "url": "https://open.spotify.com/album/6K1nYULYod3v6ffOKwp5ei"
-      },
-      "artists": [
-        {
-          "name": "Magda",
-          "url": "https://open.spotify.com/artist/5yjjgmQfOQTB2s8XQxQwup"
-        }
-      ],
-      "duration_ms": 225201,
-      "name": "Wieso",
-      "url": "https://open.spotify.com/track/5EVTMTPMNTyKQg55hVOhqF"
     },
     {
       "added_at": "2026-12-02 12:17:21",
@@ -711,22 +711,6 @@
     {
       "added_at": "2026-12-02 12:17:21",
       "album": {
-        "name": "Hinter Meiner Zunge",
-        "url": "https://open.spotify.com/album/6kaF0hoHAMefyi7izKy6TH"
-      },
-      "artists": [
-        {
-          "name": "ma\u00efa",
-          "url": "https://open.spotify.com/artist/3bcCrzlcDxhgXEsk5sqgmR"
-        }
-      ],
-      "duration_ms": 184918,
-      "name": "Deinetwegen",
-      "url": "https://open.spotify.com/track/7CEL6UDVvwJfUSWc4cdFPi"
-    },
-    {
-      "added_at": "2026-12-02 12:17:21",
-      "album": {
         "name": "Easy Peeler",
         "url": "https://open.spotify.com/album/1I6NzZT45mQt6LSfNjavwR"
       },
@@ -759,18 +743,18 @@
     {
       "added_at": "2026-12-02 12:17:21",
       "album": {
-        "name": "Girl Land",
-        "url": "https://open.spotify.com/album/0mc3Z3NKHNdbEKrO6sePLp"
+        "name": "Hinter Meiner Zunge",
+        "url": "https://open.spotify.com/album/6kaF0hoHAMefyi7izKy6TH"
       },
       "artists": [
         {
-          "name": "Mira Taylor",
-          "url": "https://open.spotify.com/artist/4gjxiBSKlUuAJwltoX1v2r"
+          "name": "ma\u00efa",
+          "url": "https://open.spotify.com/artist/3bcCrzlcDxhgXEsk5sqgmR"
         }
       ],
-      "duration_ms": 192591,
-      "name": "Little Me",
-      "url": "https://open.spotify.com/track/4vfL9fmMHR3KI9TsMfN4MB"
+      "duration_ms": 184918,
+      "name": "Deinetwegen",
+      "url": "https://open.spotify.com/track/7CEL6UDVvwJfUSWc4cdFPi"
     },
     {
       "added_at": "2026-12-02 12:17:21",
@@ -787,6 +771,22 @@
       "duration_ms": 194117,
       "name": "Fake it",
       "url": "https://open.spotify.com/track/4XOTyU4anjNzCeXSwL1cjV"
+    },
+    {
+      "added_at": "2026-12-02 12:17:21",
+      "album": {
+        "name": "Girl Land",
+        "url": "https://open.spotify.com/album/0mc3Z3NKHNdbEKrO6sePLp"
+      },
+      "artists": [
+        {
+          "name": "Mira Taylor",
+          "url": "https://open.spotify.com/artist/4gjxiBSKlUuAJwltoX1v2r"
+        }
+      ],
+      "duration_ms": 192591,
+      "name": "Little Me",
+      "url": "https://open.spotify.com/track/4vfL9fmMHR3KI9TsMfN4MB"
     },
     {
       "added_at": "2026-12-02 12:17:21",

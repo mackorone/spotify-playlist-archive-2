@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2xhOTSp6PjQ.md) - [plain]
 
 > Khuphuka lapho… seku\-late! Cover: IZINGANE ZOMA
 
-[Spotify](https://open.spotify.com/user/spotify) - 272,040 likes - 100 songs - 7 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 272,099 likes - 100 songs - 7 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2xhOTSp6PjQ.md) - [plain]
 | 30 | [IVALENTINE](https://open.spotify.com/track/12Qat89DHA65Q16UbtuIw5) | [Skhanga](https://open.spotify.com/artist/6lFcggGAwriultjU0Ziyny), [Shenge Wasehlalankosi](https://open.spotify.com/artist/6OtlecLaA62XUdzRZDSeBz) | [IVALENTINE](https://open.spotify.com/album/43JZh9JBi8M5D8rxFGN042) | 4:00 |
 | 31 | [STOP and GO](https://open.spotify.com/track/5xqgBnOpJHAqN0IbGEodh9) | [UMnotho](https://open.spotify.com/artist/2h2oLC9oYSV4kYoAnHQHhd), [JIKIJIKI](https://open.spotify.com/artist/6v42HsaFE0J5bQqudWC7KL) | [STOP and GO](https://open.spotify.com/album/2gY0JQkS1nANoMqC2qciBZ) | 3:35 |
 | 32 | [Inomnikazi \(feat\. Thembani\)](https://open.spotify.com/track/7AihPCGkjTBJWsbPxYv0Ga) | [Phangandawo](https://open.spotify.com/artist/3irECGtZGGBOARaZElSiLb), [Thembani](https://open.spotify.com/artist/2vbA1nT8iVxOzv6zio0Krs) | [Inomnikazi \(feat\. Thembani\)](https://open.spotify.com/album/1L3oasnGEviwOWqkdmC47e) | 3:38 |
-| 33 | [Sulani Igama Lami](https://open.spotify.com/track/3UW749nyBzpq0nyQQn8W0Z) | [uMhlakazi](https://open.spotify.com/artist/4JzRcJk4va1UZ4FWGru1dE), [Shenge Wasehlalankosi](https://open.spotify.com/artist/6OtlecLaA62XUdzRZDSeBz) | [Sulani Igama Lami EP](https://open.spotify.com/album/2gEJ6jTGHdUUlysMBjXXJa) | 4:32 |
+| 33 | [Sulani Igama Lami](https://open.spotify.com/track/3UW749nyBzpq0nyQQn8W0Z) | [uMhlakazi](https://open.spotify.com/artist/4JzRcJk4va1UZ4FWGru1dE), [Shenge Wasehlalankosi](https://open.spotify.com/artist/6OtlecLaA62XUdzRZDSeBz) | [Sulani Igama Lami](https://open.spotify.com/album/2gEJ6jTGHdUUlysMBjXXJa) | 4:32 |
 | 34 | [Ngixolele Mtanami](https://open.spotify.com/track/1FUVQbcP23lIgLSTY2r8SV) | [Nkeshemba](https://open.spotify.com/artist/5mcQQWaTilvZ99xmDg9LCU) | [Ngixolele Mtanami](https://open.spotify.com/album/0bwC0CgvUytpJqQfiaGnRw) | 4:24 |
 | 35 | [Kwelemcabango](https://open.spotify.com/track/6AzZJCKaFwF0HziGm8iDr9) | [Umlabalaba](https://open.spotify.com/artist/4QpzTPW2meB4yr1ObtlQVY), [Mzukulu](https://open.spotify.com/artist/2cvAWNKeSNVAfSZqAQIIS3) | [Izethembiso](https://open.spotify.com/album/2I7wr8XqNpmfMFPRzLL5eT) | 4:55 |
 | 36 | [Ngilimele Kakhulu](https://open.spotify.com/track/6HxcilFI5SZnZYbXWVnMSE) | [Umlabalaba](https://open.spotify.com/artist/4QpzTPW2meB4yr1ObtlQVY), [Mashimane](https://open.spotify.com/artist/2bTZRgvnTjx6rjwcHSctuu) | [Izethembiso](https://open.spotify.com/album/2I7wr8XqNpmfMFPRzLL5eT) | 4:13 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2xhOTSp6PjQ.md) - [plain]
 | 99 | [Ngeke Ungiphathe](https://open.spotify.com/track/2g1yV6PlYp2qYOdP6K2ui4) | [Menzi](https://open.spotify.com/artist/0PIYUjDZszDZSZGLhYvmyZ) | [Ngeke Ungiphathe](https://open.spotify.com/album/0G0VUPHu7fDuvVrCWlGJTM) | 4:40 |
 | 100 | [Fusegi Ngempela Manje!](https://open.spotify.com/track/5uCxT0vTqqJSgjUgZCBSmJ) | [LIMIT NALA](https://open.spotify.com/artist/0ysbLY7TUvj3AKV2W7ZCFY) | [NO CHANCE](https://open.spotify.com/album/6te22nhwMSwD2mlRwqLXhL) | 10:19 |
 
-Snapshot ID: `AAAAAA1V1FJIIBm+pL9umjqjlvRkhw9n`
+Snapshot ID: `AAAAABh6aNR/N3uorlRBe0cONIV6g00w`

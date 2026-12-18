@@ -1,13 +1,289 @@
 {
-  "description": "Latest Pakistani pop releases. Like this? Listen to the Pop hits in <a href=\"https://open.spotify.com/playlist/37i9dQZF1DWZj47aylvVUN?si=3569b01a867d4b2b\"> Pakistani Pop</a>. Cover - Ali Zafar",
-  "num_followers": 23152,
+  "description": "Latest Pakistani pop releases. Like this? Listen to the Pop hits in <a href=\"https://open.spotify.com/playlist/37i9dQZF1DWZj47aylvVUN?si=3569b01a867d4b2b\"> Pakistani Pop</a>. Cover - Hania Aamir",
+  "num_followers": 23162,
   "original_name": "New Pakistani Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAET1wS6K3u4438N6SD/Tv7BR4Gkp",
+  "snapshot_id": "AAAAAA8HEClQ96OPs13+248NwKBNgVr1",
   "tracks": [
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "Smallest Prince",
+        "url": "https://open.spotify.com/album/3QRzLAAP7aBpYvbIgfRdxe"
+      },
+      "artists": [
+        {
+          "name": "Hania Aamir",
+          "url": "https://open.spotify.com/artist/0Mqyon2f1de1y9AcGbb1Jf"
+        }
+      ],
+      "duration_ms": 140160,
+      "name": "Smallest Prince",
+      "url": "https://open.spotify.com/track/5N0GRn0D3ZjZd7mQv9btFx"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "Baddie Bahu",
+        "url": "https://open.spotify.com/album/50E3h3LjXJi1aQFcubr8QW"
+      },
+      "artists": [
+        {
+          "name": "Nehaal Naseem",
+          "url": "https://open.spotify.com/artist/6YSVUxXGsQQD2cWSJhN8re"
+        },
+        {
+          "name": "Fahad Hussayn",
+          "url": "https://open.spotify.com/artist/0p3VEKw41HS3eN9Ox8UbyE"
+        },
+        {
+          "name": "Abdullah Siddiqui",
+          "url": "https://open.spotify.com/artist/3PbkSdpJnYRF18jau74b7R"
+        }
+      ],
+      "duration_ms": 150857,
+      "name": "Baddie Bahu",
+      "url": "https://open.spotify.com/track/4lhqGHTrbQMO3FDiqga8pk"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "JEENA NAHI",
+        "url": "https://open.spotify.com/album/4PboakZYyJgcm3kke1dds7"
+      },
+      "artists": [
+        {
+          "name": "Maanu",
+          "url": "https://open.spotify.com/artist/3scNK8e4mqnP6Rb8a3lwZY"
+        },
+        {
+          "name": "Taha G",
+          "url": "https://open.spotify.com/artist/4sqyi6AnMdNtF5H0UD1Nv5"
+        }
+      ],
+      "duration_ms": 191067,
+      "name": "JEENA NAHI",
+      "url": "https://open.spotify.com/track/2MBjZ5KrVR9amvuMUrLVJi"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "DREAM GIRL",
+        "url": "https://open.spotify.com/album/4LKbfxqSnU9UyzG7HPexsA"
+      },
+      "artists": [
+        {
+          "name": "CGF",
+          "url": "https://open.spotify.com/artist/09b4lIrEt7y51tHKvpKtFK"
+        },
+        {
+          "name": "Mustafa Ansary",
+          "url": "https://open.spotify.com/artist/5vDKZEJxntFg7beb1Dul8z"
+        },
+        {
+          "name": "Alex Shahbaz",
+          "url": "https://open.spotify.com/artist/2ozQBz0oMeKqW2xSomWVwp"
+        }
+      ],
+      "duration_ms": 189230,
+      "name": "DREAM GIRL",
+      "url": "https://open.spotify.com/track/0Ut4HYswRZLyvEDpJ6rlml"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "Reflection",
+        "url": "https://open.spotify.com/album/2BUvY7Diz4vx746F6o2ldO"
+      },
+      "artists": [
+        {
+          "name": "aleemrk",
+          "url": "https://open.spotify.com/artist/384pA1WJO9B09gUcuIL2XP"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "Subah",
+      "url": "https://open.spotify.com/track/6xXDRHeZpZmp2ZOm79DaPx"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "Wow",
+        "url": "https://open.spotify.com/album/3peNQ2aIR3mP6A26TS7E81"
+      },
+      "artists": [
+        {
+          "name": "ms Jaani",
+          "url": "https://open.spotify.com/artist/1qbyOLDZuPCn8wzgg3NdZy"
+        }
+      ],
+      "duration_ms": 147428,
+      "name": "Wow",
+      "url": "https://open.spotify.com/track/1J8VapvRtmwZgKywwjaz4N"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "Trauma",
+        "url": "https://open.spotify.com/album/32Kpvy3PeFDyZ6ljsBshUW"
+      },
+      "artists": [
+        {
+          "name": "Honey King",
+          "url": "https://open.spotify.com/artist/4kuRrEPXGnBAZKAE4EYllz"
+        },
+        {
+          "name": "MinhasBeats",
+          "url": "https://open.spotify.com/artist/0qMnphxPLbfseoR35qjobc"
+        }
+      ],
+      "duration_ms": 202666,
+      "name": "Trauma",
+      "url": "https://open.spotify.com/track/2zLXJA1wy6cfgVKyQh8nM6"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "Jheel Kinare",
+        "url": "https://open.spotify.com/album/6WBllYiOUlBc1QHcLkpEvm"
+      },
+      "artists": [
+        {
+          "name": "Ali Sheikh",
+          "url": "https://open.spotify.com/artist/0bqSsjDw6CNJDpERpp9vIU"
+        },
+        {
+          "name": "ms Jaani",
+          "url": "https://open.spotify.com/artist/1qbyOLDZuPCn8wzgg3NdZy"
+        }
+      ],
+      "duration_ms": 158400,
+      "name": "Jheel Kinare",
+      "url": "https://open.spotify.com/track/0sDjUyK6xRMC9Xn1U0ST3D"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "Rog",
+        "url": "https://open.spotify.com/album/1jrZM1mAX8qq2YibIT6O1b"
+      },
+      "artists": [
+        {
+          "name": "Ali Zafar",
+          "url": "https://open.spotify.com/artist/3cKNppGLfcxdt9CtoHEZmQ"
+        }
+      ],
+      "duration_ms": 244800,
+      "name": "Deedar",
+      "url": "https://open.spotify.com/track/1USvbLaA6kPoMJWJQQobmK"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "Main Wahin Milunga",
+        "url": "https://open.spotify.com/album/4lYzWFwkIpRvLmFdAA9GEI"
+      },
+      "artists": [
+        {
+          "name": "Zeeshan Haider",
+          "url": "https://open.spotify.com/artist/0c8E2S7cYBXqoo51XkVX3L"
+        }
+      ],
+      "duration_ms": 172734,
+      "name": "Main Wahin Milunga",
+      "url": "https://open.spotify.com/track/1FJqHhLFT0iXNRumhLil9R"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "MY FAULT",
+        "url": "https://open.spotify.com/album/69bLaWw7q8Eu3zq2FF1WQE"
+      },
+      "artists": [
+        {
+          "name": "Hamzay",
+          "url": "https://open.spotify.com/artist/3jZgv3hijK101spub7clyS"
+        }
+      ],
+      "duration_ms": 144000,
+      "name": "MY FAULT",
+      "url": "https://open.spotify.com/track/6dqJ6gHL5wUGE4sTvdiBFA"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "Jaani",
+        "url": "https://open.spotify.com/album/1ESM1DNqPyOzIyETpumPKQ"
+      },
+      "artists": [
+        {
+          "name": "Rizwan Anwar",
+          "url": "https://open.spotify.com/artist/06ACrU1xT9S6tPcT2junyQ"
+        }
+      ],
+      "duration_ms": 142142,
+      "name": "Jaani",
+      "url": "https://open.spotify.com/track/134v22yuiT2LiqbiRqEBdx"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "Drawn To You",
+        "url": "https://open.spotify.com/album/2CXY1Wf1pJ1ayuPub721vp"
+      },
+      "artists": [
+        {
+          "name": "Aaryan",
+          "url": "https://open.spotify.com/artist/4kO5SXUyM3oGBa5QDhrQd1"
+        },
+        {
+          "name": "Shehryar Khan",
+          "url": "https://open.spotify.com/artist/4QBidSQvLomFezTJ0aLQtp"
+        }
+      ],
+      "duration_ms": 166153,
+      "name": "Drawn To You",
+      "url": "https://open.spotify.com/track/43QGKIuvvY6hbdI0YSuc7S"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "IK Tadap",
+        "url": "https://open.spotify.com/album/3Q4nLeqVSaa1zEsU7gdeMf"
+      },
+      "artists": [
+        {
+          "name": "Sajjad Fateh Ali",
+          "url": "https://open.spotify.com/artist/41c63XcWx2wcVFP3YnfRqm"
+        }
+      ],
+      "duration_ms": 224000,
+      "name": "IK Tadap",
+      "url": "https://open.spotify.com/track/4xdCyCYg73UXdpXtoKtiFo"
+    },
+    {
+      "added_at": "2026-12-18 02:00:35",
+      "album": {
+        "name": "Har Pal",
+        "url": "https://open.spotify.com/album/3X2uJ2QjCquZqUSXnH9qWX"
+      },
+      "artists": [
+        {
+          "name": "Shaheer Ayub",
+          "url": "https://open.spotify.com/artist/53GTzpVgDfZxSGVfyYW4Un"
+        },
+        {
+          "name": "Jokhay",
+          "url": "https://open.spotify.com/artist/0Nl4kTPLk2ucrARvaf55zQ"
+        }
+      ],
+      "duration_ms": 187200,
+      "name": "Har Pal",
+      "url": "https://open.spotify.com/track/14EQgEmkdWGI2kkzKbkwY2"
+    },
     {
       "added_at": "2026-12-11 02:00:09",
       "album": {

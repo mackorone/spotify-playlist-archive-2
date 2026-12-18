@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 30439,
+  "num_followers": 30440,
   "original_name": "This Is Lang Lang",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAADnlzxHeAo1zwqcOepSBHK+",
+  "snapshot_id": "ayCDAAAAAAAhMfnkzKOpwcoita0EQVFD",
   "tracks": [
     {
       "added_at": null,
@@ -511,26 +511,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Chopin: Waltz in A Minor \u201cFound in New York\u201d (2024 World Premiere Recording)",
-        "url": "https://open.spotify.com/album/6oHqI3Nn30wSBHb9eQksq0"
-      },
-      "artists": [
-        {
-          "name": "Fr\u00e9d\u00e9ric Chopin",
-          "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
-        },
-        {
-          "name": "Lang Lang",
-          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
-        }
-      ],
-      "duration_ms": 81080,
-      "name": "Waltz in A Minor \u201cFound in New York\u201d - 2024 World Premiere Recording",
-      "url": "https://open.spotify.com/track/3Pmd3LaITgStVLitSsRAer"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Kung Fu Panda 3 (Music from the Motion Picture)",
         "url": "https://open.spotify.com/album/35vf79jnOBG3WZHQTzIl6a"
       },
@@ -559,22 +539,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Piano Book (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/1XORY4rQNhqkZxTze6Px90"
+        "name": "Chopin: Waltz in A Minor \u201cFound in New York\u201d (2024 World Premiere Recording)",
+        "url": "https://open.spotify.com/album/6oHqI3Nn30wSBHb9eQksq0"
       },
       "artists": [
         {
-          "name": "Christian Petzold",
-          "url": "https://open.spotify.com/artist/0ulKqNZLNE7dg6eqG60Lzj"
+          "name": "Fr\u00e9d\u00e9ric Chopin",
+          "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
         },
         {
           "name": "Lang Lang",
           "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
         }
       ],
-      "duration_ms": 104874,
-      "name": "Minuet in G Major (Prev. Attrib. J.S. Bach as BWV Anh. 114)",
-      "url": "https://open.spotify.com/track/31OT71sADyqUXlW7ZKLn8R"
+      "duration_ms": 81080,
+      "name": "Waltz in A Minor \u201cFound in New York\u201d - 2024 World Premiere Recording",
+      "url": "https://open.spotify.com/track/3Pmd3LaITgStVLitSsRAer"
     },
     {
       "added_at": null,
@@ -595,6 +575,26 @@
       "duration_ms": 194666,
       "name": "Carnival of the Animals, R. 125: XIII. The Swan (Arr. Naoumoff for Piano 4 Hands)",
       "url": "https://open.spotify.com/track/0iM0od4FRl4FhDSSEIWjms"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Piano Book (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/1XORY4rQNhqkZxTze6Px90"
+      },
+      "artists": [
+        {
+          "name": "Christian Petzold",
+          "url": "https://open.spotify.com/artist/0ulKqNZLNE7dg6eqG60Lzj"
+        },
+        {
+          "name": "Lang Lang",
+          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
+        }
+      ],
+      "duration_ms": 104874,
+      "name": "Minuet in G Major (Prev. Attrib. J.S. Bach as BWV Anh. 114)",
+      "url": "https://open.spotify.com/track/31OT71sADyqUXlW7ZKLn8R"
     },
     {
       "added_at": null,
@@ -635,22 +635,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Piano Book 2",
-        "url": "https://open.spotify.com/album/0FOJ6DuCnJJFrchU8xT8Vx"
-      },
-      "artists": [
-        {
-          "name": "Lang Lang",
-          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
-        }
-      ],
-      "duration_ms": 195733,
-      "name": "Mia & Sebastian's Theme (From \"La La Land\") [Arr. Kerber for Solo Piano]",
-      "url": "https://open.spotify.com/track/639ClXUegVz2aAPb8Mf35Y"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Saint-Sa\u00ebns",
         "url": "https://open.spotify.com/album/3923ndf9zKgvppYaawmuIO"
       },
@@ -671,6 +655,42 @@
     {
       "added_at": null,
       "album": {
+        "name": "Piano Book 2",
+        "url": "https://open.spotify.com/album/0FOJ6DuCnJJFrchU8xT8Vx"
+      },
+      "artists": [
+        {
+          "name": "Lang Lang",
+          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
+        }
+      ],
+      "duration_ms": 195733,
+      "name": "Mia & Sebastian's Theme (From \"La La Land\") [Arr. Kerber for Solo Piano]",
+      "url": "https://open.spotify.com/track/639ClXUegVz2aAPb8Mf35Y"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Clementi: Sonatina No. 1 in C Major, Op. 36",
+        "url": "https://open.spotify.com/album/5kgoUIpuqAhaLQvQYjvySr"
+      },
+      "artists": [
+        {
+          "name": "Muzio Clementi",
+          "url": "https://open.spotify.com/artist/47e2jUYcqSQ8RL2DVmxmzn"
+        },
+        {
+          "name": "Lang Lang",
+          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
+        }
+      ],
+      "duration_ms": 89280,
+      "name": "Piano Sonatina in C Major, Op. 36 No. 1: II. Andante",
+      "url": "https://open.spotify.com/track/22h3ELV6U6g0gRcLTB6VY3"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Le plus grand calme",
         "url": "https://open.spotify.com/album/0Wyjs6AG9HB8tZkWMd2xyZ"
       },
@@ -687,26 +707,6 @@
       "duration_ms": 282520,
       "name": "Nocturne No. 2 in E-Flat Major, Op. 9 No. 2",
       "url": "https://open.spotify.com/track/0o4ncaKuydE83K2atMlYzn"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Lang Lang at Royal Albert Hall",
-        "url": "https://open.spotify.com/album/1SATY0ddfZt1ybNSeYBLp9"
-      },
-      "artists": [
-        {
-          "name": "Manuel Ponce",
-          "url": "https://open.spotify.com/artist/3sam97auWZppQpYU1HWNxK"
-        },
-        {
-          "name": "Lang Lang",
-          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
-        }
-      ],
-      "duration_ms": 174013,
-      "name": "Intermezzo No. 1 in E Minor",
-      "url": "https://open.spotify.com/track/150Bw3QbPjlFcjmfJojLLf"
     },
     {
       "added_at": null,
@@ -735,22 +735,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Clementi: Sonatina No. 1 in C Major, Op. 36",
-        "url": "https://open.spotify.com/album/5kgoUIpuqAhaLQvQYjvySr"
+        "name": "Lang Lang at Royal Albert Hall",
+        "url": "https://open.spotify.com/album/1SATY0ddfZt1ybNSeYBLp9"
       },
       "artists": [
         {
-          "name": "Muzio Clementi",
-          "url": "https://open.spotify.com/artist/47e2jUYcqSQ8RL2DVmxmzn"
+          "name": "Manuel Ponce",
+          "url": "https://open.spotify.com/artist/3sam97auWZppQpYU1HWNxK"
         },
         {
           "name": "Lang Lang",
           "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
         }
       ],
-      "duration_ms": 89280,
-      "name": "Piano Sonatina in C Major, Op. 36 No. 1: II. Andante",
-      "url": "https://open.spotify.com/track/22h3ELV6U6g0gRcLTB6VY3"
+      "duration_ms": 174013,
+      "name": "Intermezzo No. 1 in E Minor",
+      "url": "https://open.spotify.com/track/150Bw3QbPjlFcjmfJojLLf"
     },
     {
       "added_at": null,
@@ -815,22 +815,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Piano Book 2",
-        "url": "https://open.spotify.com/album/0FOJ6DuCnJJFrchU8xT8Vx"
-      },
-      "artists": [
-        {
-          "name": "Lang Lang",
-          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
-        }
-      ],
-      "duration_ms": 170733,
-      "name": "To Zanarkand (From \"Final Fantasy X\")",
-      "url": "https://open.spotify.com/track/1k1zai8aT3y6BSlxAxQMTF"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Liszt - My Piano Hero",
         "url": "https://open.spotify.com/album/39Hh5k01di42nUCLn8Wxqu"
       },
@@ -847,6 +831,22 @@
       "duration_ms": 185493,
       "name": "Romance \"O pourquoi donc\" in E Minor, S. 169",
       "url": "https://open.spotify.com/track/4wKGetA5crT9tZhjqTLTka"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Piano Book 2",
+        "url": "https://open.spotify.com/album/0FOJ6DuCnJJFrchU8xT8Vx"
+      },
+      "artists": [
+        {
+          "name": "Lang Lang",
+          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
+        }
+      ],
+      "duration_ms": 170733,
+      "name": "To Zanarkand (From \"Final Fantasy X\")",
+      "url": "https://open.spotify.com/track/1k1zai8aT3y6BSlxAxQMTF"
     },
     {
       "added_at": null,
@@ -1011,30 +1011,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Mozart Album",
-        "url": "https://open.spotify.com/album/0frnbBKctMDOscUIz5dAt4"
+        "name": "Part of Your World (Arr. Hamilton for Piano & Flute) [From \"The Little Mermaid\" (Feat. Cocomi)]",
+        "url": "https://open.spotify.com/album/6NOC4ZGRz0xRs7NSSTMxVF"
       },
       "artists": [
-        {
-          "name": "Wolfgang Amadeus Mozart",
-          "url": "https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS"
-        },
         {
           "name": "Lang Lang",
           "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
         },
         {
-          "name": "Wiener Philharmoniker",
-          "url": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ"
-        },
-        {
-          "name": "Nikolaus Harnoncourt",
-          "url": "https://open.spotify.com/artist/0AeOzXbHJu8q2xqILEOLEO"
+          "name": "Cocomi",
+          "url": "https://open.spotify.com/artist/76LVGyW3On02K0by9U8YwV"
         }
       ],
-      "duration_ms": 592266,
-      "name": "Piano Concerto No. 24 in C Minor, K. 491: III. Allegretto",
-      "url": "https://open.spotify.com/track/7ymm83FDIZE8zVXffT9qa2"
+      "duration_ms": 344466,
+      "name": "Part of Your World (Arr. Hamilton for Piano & Flute) - From \"The Little Mermaid\" (Feat. Cocomi)",
+      "url": "https://open.spotify.com/track/1EjWb7pZLbBGOXNRcNOcip"
     }
   ],
   "unique_name": "This Is Lang Lang",

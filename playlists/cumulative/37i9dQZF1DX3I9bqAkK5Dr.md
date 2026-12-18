@@ -4,7 +4,7 @@
 
 > Check out the emerging independent tracks from these Telugu Artists!<br/>Cover : Prudhvi Chandra
 
-621 songs - 1 day 12 hr 49 min
+622 songs - 1 day 12 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -182,6 +182,7 @@
 | [Inthena Inthena](https://open.spotify.com/track/4YbQwnwgbTg7eIq10oB9No) | [Maruthi Kodimoju](https://open.spotify.com/artist/6NB8Z3w2Ti8Rwf2DYhS6Ag) | [Inthena Inthena](https://open.spotify.com/album/2p3b6wCV1MNfG6nXSmbbiq) | 3:50 | 2023-03-07 | 2023-06-05 |
 | [Ishq Edo Maayale \(Rewind\)](https://open.spotify.com/track/7qOIRBJ80YxMjtS38n1Bgx) | [Avishek Majumder](https://open.spotify.com/artist/2zw5aIyhFyxnCoU5rVpbeO), [Arpita Mukherjee](https://open.spotify.com/artist/5ncTuEg7Nr4mL0SqlXLy8P) | [Ishq Edo Maayale \(Rewind\)](https://open.spotify.com/album/3gjWW6yZNom1Neq1J9H3JO) | 3:19 | 2026-07-03 |  |
 | [Ishtam](https://open.spotify.com/track/5Kt4Ynpxw1dYXjyhxRlcna) | [Sireesha Bhagavatula](https://open.spotify.com/artist/3ZiBHBeZ3OAKJEkDWzQFHS), [Sterlin Nithya](https://open.spotify.com/artist/5wAHgitCqGE2CIxPWWd9To), [Viswadeep](https://open.spotify.com/artist/20eHdBJvNYtoZut3dAnK35) | [Ishtam](https://open.spotify.com/album/1raEru2yGC5jhJA4YODNTj) | 2:40 | 2025-08-28 | 2026-03-07 |
+| [Jaare Jaare](https://open.spotify.com/track/4gsJLf9w4TFUV2Ogtv8Fs5) | [V Vilasam](https://open.spotify.com/artist/52UpRvpS9GeeEn6a3YFVlZ), [Anjana Sowmya](https://open.spotify.com/artist/1MRWm9vbsdOdqD1GYQEihD) | [Jaare Jaare](https://open.spotify.com/album/3qNphmKCA5aKKlBggoO4yw) | 3:48 | 2026-12-17 |  |
 | [Jabilamma](https://open.spotify.com/track/0kFJWqJ07QeiKr9trZ4fri) | [Venkata Chaitanya](https://open.spotify.com/artist/39N69padIY95ql4Q4kQgKD), [Harsha Prawin](https://open.spotify.com/artist/5S7CryoJO91PcKhXVcxQV1) | [Jabilamma](https://open.spotify.com/album/6KFwKXtiOMtiz6GNR0qFj7) | 3:38 | 2025-11-19 | 2026-06-11 |
 | [Jabili Nene \(Rewind\)](https://open.spotify.com/track/5cIp2aZ1Jb89FwAdPv3NcV) | [Arpita Mukherjee](https://open.spotify.com/artist/5ncTuEg7Nr4mL0SqlXLy8P), [Avishek Majumder](https://open.spotify.com/artist/2zw5aIyhFyxnCoU5rVpbeO) | [Jabili Nene \(Rewind\)](https://open.spotify.com/album/64WVeE4sircWPTBo0NCM11) | 4:22 | 2026-01-16 | 2026-07-18 |
 | [Janaki](https://open.spotify.com/track/3ZAQJr4l7GxjTZ1LxR5imO) | [Syel](https://open.spotify.com/artist/35HkhHMeEarempEwDAPQgT), [Maansi Gautam](https://open.spotify.com/artist/7rbzhIalhUWFHq9yLggbFP) | [Janaki](https://open.spotify.com/album/232yFf1RjYugU574aoGdp6) | 4:00 | 2024-09-12 | 2024-12-14 |
@@ -275,7 +276,7 @@
 | [Maninchave](https://open.spotify.com/track/1lgX55AUpFnyvr46FQ4gBL) | [Sweekar Agasthi](https://open.spotify.com/artist/7w4ACCsPEsD4KTxUNPXftc), [Harsha Prawin](https://open.spotify.com/artist/5S7CryoJO91PcKhXVcxQV1) | [Maninchave](https://open.spotify.com/album/38YnBMJMBy9kfTLeHKyrzc) | 3:24 | 2023-03-23 | 2024-02-13 |
 | [Maninchave](https://open.spotify.com/track/5RNlt35rdp8wekW9WZ4tWs) | [Sweekar Agasthi](https://open.spotify.com/artist/7w4ACCsPEsD4KTxUNPXftc), [Harsha Prawin](https://open.spotify.com/artist/5S7CryoJO91PcKhXVcxQV1) | [Maninchave](https://open.spotify.com/album/0PhIQ7H4evxAOA5RFmWCrm) | 3:24 | 2023-03-23 | 2024-02-15 |
 | [Mari Mari](https://open.spotify.com/track/1vZd4cPtqc2LardRrTTBKV) | [Sanah Moidutty](https://open.spotify.com/artist/5PRw7B1MlnXte2taK1ePlC), [Prasanna Suresh](https://open.spotify.com/artist/4ajkARXXTfsW5M0SDlMamn) | [Mari Mari](https://open.spotify.com/album/28G3UYAddCdtHWS5XakL8K) | 3:15 | 2023-03-24 | 2023-05-28 |
-| [Marichaaney](https://open.spotify.com/track/2aMgUQuRWPbJhpkhlZMeDG) | [ARKA](https://open.spotify.com/artist/3jcPhfHFIpbx1W1MhvtM1L) | [Marichaaney](https://open.spotify.com/album/0ZpjzUp3bApCFbySZMrlLE) | 3:16 | 2026-05-01 |  |
+| [Marichaaney](https://open.spotify.com/track/2aMgUQuRWPbJhpkhlZMeDG) | [ARKA](https://open.spotify.com/artist/3jcPhfHFIpbx1W1MhvtM1L) | [Marichaaney](https://open.spotify.com/album/0ZpjzUp3bApCFbySZMrlLE) | 3:16 | 2026-05-01 | 2026-12-18 |
 | [Masaka Masaka \(Sun Goes Down\)](https://open.spotify.com/track/6as2O4WrXlWmrzHwpy98PX) | [Vamsi Kalakuntla](https://open.spotify.com/artist/2cp7HPGk7Nd28mDkwJQgkk), [Jonathan Camacho](https://open.spotify.com/artist/592d19wnT1zSGE4j0d0rEz) | [Masaka Masaka \(Sun Goes Down\)](https://open.spotify.com/album/7fA3EAeYgMU7gA0jDUb7Uy) | 3:04 | 2024-12-20 | 2025-01-07 |
 | [Masthundi Life](https://open.spotify.com/track/73zcpA5ud9paSyllDNeOZ0) | [Asura](https://open.spotify.com/artist/3nCR5IOuKcua8VQJToRuT6) | [Masthundi Life](https://open.spotify.com/album/6N8wCbgo2FLQpHDxCZxPvg) | 3:10 | 2022-07-18 | 2023-05-26 |
 | [Mathulo nenu unnana](https://open.spotify.com/track/6nPBbCWu09AYNO68W5AOg3) | [Karthee](https://open.spotify.com/artist/507KNiKhoAb1jDDFFXtU5i) | [Mathulo nenu unnana](https://open.spotify.com/album/6ZDJAcQ3tx5emMeHRr1Rq5) | 3:46 | 2025-08-01 | 2025-09-23 |

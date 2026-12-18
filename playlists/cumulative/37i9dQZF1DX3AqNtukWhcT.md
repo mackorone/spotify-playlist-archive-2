@@ -4,7 +4,7 @@
 
 > Soft and soothing beats for all your yoga practices.
 
-316 songs - 15 hr 11 min
+318 songs - 15 hr 15 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -68,6 +68,7 @@
 | [Darma Karma](https://open.spotify.com/track/6ztM1Tfblptt8WPceaYzX7) | [Darma Waters](https://open.spotify.com/artist/4nN4oxcvDaWafW2VAmvf7Y) | [Darma Karma](https://open.spotify.com/album/3MSb27LzvO7txXUL0qu9Xk) | 2:56 | 2024-07-23 | 2025-11-26 |
 | [Deep](https://open.spotify.com/track/1AIRo8fm2HRBijyK2R9tTv) | [Spring Bingo](https://open.spotify.com/artist/6nKx4Rzt8UvlMs3zEiwMif) | [Deep](https://open.spotify.com/album/0QOeIULtoZKuYNhb6ZtdpI) | 2:40 | 2025-11-25 | 2026-05-16 |
 | [Deep Wellness](https://open.spotify.com/track/3n4QsPRpbkzgXwP8PprorS) | [Nagawa Meditation](https://open.spotify.com/artist/5YkvkEVx0z1r9HQ3mMTCQQ) | [Fountain of Life](https://open.spotify.com/album/1ipenLBGBc2xcdSKd4BF08) | 3:27 | 2022-09-02 | 2022-11-26 |
+| [Dewake](https://open.spotify.com/track/69c1ALdnfrOdVM336yv5L8) | [henry loops](https://open.spotify.com/artist/15pHVeLU2nmaUkhMoremIO) | [Dewake](https://open.spotify.com/album/5F8alwqvfmwFwOy8tW7CRA) | 2:13 | 2026-12-18 |  |
 | [Divya](https://open.spotify.com/track/7sB73Z8yPxPWslAETo2L9d) | [The Still Grove](https://open.spotify.com/artist/2RGAaERtAwx8nfiQlTTzSK) | [Divya](https://open.spotify.com/album/0Vmffb5uWJhXs6zi8U9mI3) | 3:16 | 2025-09-30 | 2025-11-26 |
 | [Dream of Me](https://open.spotify.com/track/27VP3YGEkmebz3sFLCGVDO) | [Luke Vibewalker](https://open.spotify.com/artist/7lYH6Zw1XntyUNvJe3ccsb) | [We Can't Find the Rain](https://open.spotify.com/album/6jZUMaNzrsCB7KsMz21ki8) | 2:30 | 2025-11-25 | 2026-02-07 |
 | [Dreamcatcher](https://open.spotify.com/track/5t6fUO17x9Y9hbY0SPTHkE) | [Sacred Orb](https://open.spotify.com/artist/3wo048mZLUY53Pp4KNXIQH) | [Dreamcatcher](https://open.spotify.com/album/0EIWPtJH5BOFGnhYESjCDi) | 2:36 | 2025-09-30 | 2025-11-26 |
@@ -317,6 +318,7 @@
 | [Wonders](https://open.spotify.com/track/640SE3hpcUgwdx8uyu2BRe) | [Moon Spirit](https://open.spotify.com/artist/5KQrXENL8zznzYw3r6zTlx) | [Wonders](https://open.spotify.com/album/46DTH0Yk7hMnVs0LKPaVAW) | 2:43 | 2025-11-25 |  |
 | [Woodworkings](https://open.spotify.com/track/762tPXLug1WSdhiTZiIcSm) | [Bengretzi Beat](https://open.spotify.com/artist/61vzuFv6SWUHKMlFpyhVzI) | [Woodworkings](https://open.spotify.com/album/2480lNUq7sdZZpUeriN50w) | 2:32 | 2022-09-02 | 2025-11-26 |
 | [Wunderkind](https://open.spotify.com/track/2JiKSNdbGmiRSeHgglHkTq) | [Harvest Emotions](https://open.spotify.com/artist/53JNLKdwnvLY8F2tA6T22K) | [Wunderkind](https://open.spotify.com/album/3ngXpICokhkA4wmJXAdqZ7) | 2:33 | 2025-11-25 | 2026-05-16 |
+| [Yesterdays](https://open.spotify.com/track/5p5phl5C63wfmCUUjFYPkZ) | [Paler Blue](https://open.spotify.com/artist/6MUuwk8degW5jb94Aa2ziL) | [Yesterdays](https://open.spotify.com/album/0CwGeYNY0XjAnP9YssL5lW) | 1:50 | 2026-12-18 |  |
 | [Yin Rhythmatism](https://open.spotify.com/track/5nhIw5ibl4jJ1Uu9Z4zg8q) | [Ahamkara](https://open.spotify.com/artist/0KriRLi8cRLqZU8SJQUgOf) | [Yin Rhythmatism](https://open.spotify.com/album/2L9IuGburCtgwiwxfCWlcT) | 4:06 | 2023-01-20 | 2025-11-26 |
 | [Yoga Dedication](https://open.spotify.com/track/26WbeejSj0noAKz9vdn9lr) | [Corrid](https://open.spotify.com/artist/14g5wTyk0UJsn5aB0zT8Gy) | [Yoga Dedication](https://open.spotify.com/album/7FvPfS5ebwgdEfj5SqACpU) | 2:33 | 2022-09-02 | 2025-11-26 |
 | [Ypnos](https://open.spotify.com/track/00CjHWJNBYJGrJ6anYPl9Y) | [Monaxia](https://open.spotify.com/artist/5oSOrrskSneqhw8bwpkb1v) | [Forlorn](https://open.spotify.com/album/5xfbKRqv0J4jYMCoHy4X9T) | 2:51 | 2022-09-02 | 2025-02-14 |

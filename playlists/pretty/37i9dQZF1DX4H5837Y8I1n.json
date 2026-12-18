@@ -1,12 +1,12 @@
 {
   "description": "For your workouts!\nCover : Ram Charan",
-  "num_followers": 116888,
+  "num_followers": 116894,
   "original_name": "Telugu Workout",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAErmT1oezEwXZh4mDyCMvtMmPbBk",
+  "snapshot_id": "AAAAAH8F0Hf827M9TGX91AZcKe0E9JMB",
   "tracks": [
     {
       "added_at": "2026-02-24 14:38:25",
@@ -153,28 +153,24 @@
       "url": "https://open.spotify.com/track/2JnZ5Q6YjESfLil5hg7WUT"
     },
     {
-      "added_at": "2026-04-24 07:10:26",
+      "added_at": "2022-01-05 09:39:29",
       "album": {
-        "name": "Rara Dheevara (From \"Swayambhu\") (Telugu)",
-        "url": "https://open.spotify.com/album/0nCNfNoL5uidzdzKVft3RB"
+        "name": "DJ",
+        "url": "https://open.spotify.com/album/1kGnuSqFejTLaDJefAU7yw"
       },
       "artists": [
         {
-          "name": "Santhosh Venky",
-          "url": "https://open.spotify.com/artist/1gpRRYfNURm0XJCyxUuH8Q"
+          "name": "Jaspreet Jasz",
+          "url": "https://open.spotify.com/artist/65jsdEMz2d1jbIECHqAhFr"
         },
         {
-          "name": "Ravi Basrur",
-          "url": "https://open.spotify.com/artist/2q1LRGJHpFxovU8Tz6OgRn"
-        },
-        {
-          "name": "Ramajogayya Sastry",
-          "url": "https://open.spotify.com/artist/4GISoVSxo2LkF5EyorXs9W"
+          "name": "Rita Thyagarajan",
+          "url": "https://open.spotify.com/artist/27bGntdBHtYYP0QPkKzqzF"
         }
       ],
-      "duration_ms": 227332,
-      "name": "Rara Dheevara (From \"Swayambhu\") (Telugu)",
-      "url": "https://open.spotify.com/track/1Q8ScqfqhoYC5atHMcCxwE"
+      "duration_ms": 250680,
+      "name": "Seeti Maar",
+      "url": "https://open.spotify.com/track/5VayHAvzwBx4i87c1twFjS"
     },
     {
       "added_at": "2026-03-03 06:27:58",
@@ -197,24 +193,28 @@
       "url": "https://open.spotify.com/track/29HAoc3GDDbb7mW9isgs9K"
     },
     {
-      "added_at": "2022-01-05 09:39:29",
+      "added_at": "2026-04-24 07:10:26",
       "album": {
-        "name": "DJ",
-        "url": "https://open.spotify.com/album/1kGnuSqFejTLaDJefAU7yw"
+        "name": "Rara Dheevara (From \"Swayambhu\") (Telugu)",
+        "url": "https://open.spotify.com/album/0nCNfNoL5uidzdzKVft3RB"
       },
       "artists": [
         {
-          "name": "Jaspreet Jasz",
-          "url": "https://open.spotify.com/artist/65jsdEMz2d1jbIECHqAhFr"
+          "name": "Santhosh Venky",
+          "url": "https://open.spotify.com/artist/1gpRRYfNURm0XJCyxUuH8Q"
         },
         {
-          "name": "Rita Thyagarajan",
-          "url": "https://open.spotify.com/artist/27bGntdBHtYYP0QPkKzqzF"
+          "name": "Ravi Basrur",
+          "url": "https://open.spotify.com/artist/2q1LRGJHpFxovU8Tz6OgRn"
+        },
+        {
+          "name": "Ramajogayya Sastry",
+          "url": "https://open.spotify.com/artist/4GISoVSxo2LkF5EyorXs9W"
         }
       ],
-      "duration_ms": 250680,
-      "name": "Seeti Maar",
-      "url": "https://open.spotify.com/track/5VayHAvzwBx4i87c1twFjS"
+      "duration_ms": 227332,
+      "name": "Rara Dheevara (From \"Swayambhu\") (Telugu)",
+      "url": "https://open.spotify.com/track/1Q8ScqfqhoYC5atHMcCxwE"
     },
     {
       "added_at": "2022-01-05 09:39:29",

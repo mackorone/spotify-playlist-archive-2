@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXpuQNEd48No.md) - [plain]
 
 > Best of Haryanvi Hip\-Hop! Cover: DG IMMORTALS
 
-[Spotify](https://open.spotify.com/user/spotify) - 65,352 likes - 75 songs - 3 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 65,366 likes - 75 songs - 3 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXpuQNEd48No.md) - [plain]
 | 74 | [Deadly Zone](https://open.spotify.com/track/68LtGqZ3Ulvy1nMcdhEEht) | [Dhanda Nyoliwala](https://open.spotify.com/artist/2rN8LHqK4TBI7y3d9POvJb) | [Deadly Zone](https://open.spotify.com/album/0yUSrznzLt3VwYAb98zSAW) | 2:48 |
 | 75 | [Well Known](https://open.spotify.com/track/79liPjaGTdznv8Iy9y1hRF) | [Vin WRLD](https://open.spotify.com/artist/37D897y6HIsPZva78utb0q), [Harshit Rao](https://open.spotify.com/artist/4hG9gLSrqA4I4ZHTlh1KB4) | [Well Known](https://open.spotify.com/album/7C9oj0GCDJVra2FcFFolvz) | 2:22 |
 
-Snapshot ID: `AAAAAMxsQ1HNqo1ccmLI1ZtM8Rta9mjo`
+Snapshot ID: `AAAAAKYuNo0INDf9FB8NHLSIujp6MyMm`

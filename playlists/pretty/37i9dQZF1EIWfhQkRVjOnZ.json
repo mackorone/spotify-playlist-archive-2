@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFerZ+nHYwVbtD+HBs4pfqKl4mo2",
+  "snapshot_id": "AAAAADfyfcqn1bBYVthTk3RManGC1ADy",
   "tracks": [
     {
       "added_at": null,
@@ -148,9 +148,9 @@
           "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
         }
       ],
-      "duration_ms": 269386,
-      "name": "Columbia",
-      "url": "https://open.spotify.com/track/4GWGWr9Uh895hvHJKaoiXd"
+      "duration_ms": 239546,
+      "name": "Saints",
+      "url": "https://open.spotify.com/track/1YtHb3yDgwwZDMczpYr20n"
     },
     {
       "added_at": null,
@@ -212,9 +212,73 @@
           "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
         }
       ],
-      "duration_ms": 239546,
-      "name": "Saints",
-      "url": "https://open.spotify.com/track/1YtHb3yDgwwZDMczpYr20n"
+      "duration_ms": 269386,
+      "name": "Columbia",
+      "url": "https://open.spotify.com/track/4GWGWr9Uh895hvHJKaoiXd"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Lost Boy",
+        "url": "https://open.spotify.com/album/4c8aeX6RDtYhPSB3PJTzxp"
+      },
+      "artists": [
+        {
+          "name": "MYCHILDREN MYBRIDE",
+          "url": "https://open.spotify.com/artist/4Uc6biA3i00oRAWvIfjhlk"
+        }
+      ],
+      "duration_ms": 213346,
+      "name": "King Of The Hopeless",
+      "url": "https://open.spotify.com/track/0ASLnVcjeJRrw7DoP6yBLH"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "I, Lucifer",
+        "url": "https://open.spotify.com/album/3AYu393Qrn5AEcEJCXO3L5"
+      },
+      "artists": [
+        {
+          "name": "Destroy The Runner",
+          "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
+        }
+      ],
+      "duration_ms": 222720,
+      "name": "I, Lucifer",
+      "url": "https://open.spotify.com/track/0E9FpLirv1SfDcwcSKgzZA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Blessed Be Our Ever After",
+        "url": "https://open.spotify.com/album/4J0RyJMOJ9MEjtCXf6WxQJ"
+      },
+      "artists": [
+        {
+          "name": "Burden Of A Day",
+          "url": "https://open.spotify.com/artist/5y0bqaYa1bjJBLeYvFjHwD"
+        }
+      ],
+      "duration_ms": 280653,
+      "name": "Battle For Hoth",
+      "url": "https://open.spotify.com/track/6Ig5YhprNWHfdaDuJA2Aa2"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Saints",
+        "url": "https://open.spotify.com/album/413EKD48QvCCtxxqHJDrTj"
+      },
+      "artists": [
+        {
+          "name": "Destroy The Runner",
+          "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
+        }
+      ],
+      "duration_ms": 155280,
+      "name": "Thoughts In Reverse",
+      "url": "https://open.spotify.com/track/1rMrqofTog2FCn0PoUHdcN"
     },
     {
       "added_at": null,
@@ -244,70 +308,6 @@
           "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
         }
       ],
-      "duration_ms": 222720,
-      "name": "I, Lucifer",
-      "url": "https://open.spotify.com/track/0E9FpLirv1SfDcwcSKgzZA"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Lost Boy",
-        "url": "https://open.spotify.com/album/4c8aeX6RDtYhPSB3PJTzxp"
-      },
-      "artists": [
-        {
-          "name": "MYCHILDREN MYBRIDE",
-          "url": "https://open.spotify.com/artist/4Uc6biA3i00oRAWvIfjhlk"
-        }
-      ],
-      "duration_ms": 213346,
-      "name": "King Of The Hopeless",
-      "url": "https://open.spotify.com/track/0ASLnVcjeJRrw7DoP6yBLH"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Saints",
-        "url": "https://open.spotify.com/album/413EKD48QvCCtxxqHJDrTj"
-      },
-      "artists": [
-        {
-          "name": "Destroy The Runner",
-          "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
-        }
-      ],
-      "duration_ms": 155280,
-      "name": "Thoughts In Reverse",
-      "url": "https://open.spotify.com/track/1rMrqofTog2FCn0PoUHdcN"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Chapters",
-        "url": "https://open.spotify.com/album/05xnIap1ybaLVqUE0oWcTA"
-      },
-      "artists": [
-        {
-          "name": "Adestria",
-          "url": "https://open.spotify.com/artist/4hbawOk8hcny3O9jtoNPq8"
-        }
-      ],
-      "duration_ms": 217000,
-      "name": "Compromised",
-      "url": "https://open.spotify.com/track/62bn0wrhmzWQzsBLQNGlwp"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "I, Lucifer",
-        "url": "https://open.spotify.com/album/3AYu393Qrn5AEcEJCXO3L5"
-      },
-      "artists": [
-        {
-          "name": "Destroy The Runner",
-          "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
-        }
-      ],
       "duration_ms": 239453,
       "name": "A Pathetic Psalm",
       "url": "https://open.spotify.com/track/2tkXYoeNoONdzfrnpAwvHS"
@@ -315,18 +315,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "An Ocean Between Us",
-        "url": "https://open.spotify.com/album/2hghqPOGmfBdEfWeMsQWdN"
+        "name": "Thegodmachine",
+        "url": "https://open.spotify.com/album/2K2ivQUZCo1LWlA2ZN62gp"
       },
       "artists": [
         {
-          "name": "As I Lay Dying",
-          "url": "https://open.spotify.com/artist/2vd2HnNh4pdYa9gDVHFjEu"
+          "name": "Phinehas",
+          "url": "https://open.spotify.com/artist/1GHGBOI7I9FJfvhJe7e3A0"
         }
       ],
-      "duration_ms": 318026,
-      "name": "Forsaken",
-      "url": "https://open.spotify.com/track/4mJLIuwbDZ31r6ptHOXmMm"
+      "duration_ms": 242906,
+      "name": "Crowns",
+      "url": "https://open.spotify.com/track/4prky9H55Mo5jy63BJY2Ao"
     },
     {
       "added_at": null,
@@ -347,18 +347,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Life & Death Of A Plea For Purging",
-        "url": "https://open.spotify.com/album/1YVkow0ErNExi51J1fL6N8"
+        "name": "The Great I Am",
+        "url": "https://open.spotify.com/album/3QONsWXpEVJfaBNvpfFZ6g"
       },
       "artists": [
         {
-          "name": "A Plea for Purging",
-          "url": "https://open.spotify.com/artist/2KMe9muhC1eg1kQq6veejU"
+          "name": "Agraceful",
+          "url": "https://open.spotify.com/artist/13s1X8jBhNaN0r3hmTVLUm"
         }
       ],
-      "duration_ms": 277933,
-      "name": "the life",
-      "url": "https://open.spotify.com/track/4pNqa5A4HbRnhWnRm0QvIJ"
+      "duration_ms": 240573,
+      "name": "A Prophecy: In Reverie",
+      "url": "https://open.spotify.com/track/4JV3XcAXfn3TmFRkOMit9m"
     },
     {
       "added_at": null,
@@ -379,18 +379,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Indicator",
-        "url": "https://open.spotify.com/album/5dDfUdEodW1g0o0DVvuTI7"
+        "name": "Chapters",
+        "url": "https://open.spotify.com/album/05xnIap1ybaLVqUE0oWcTA"
       },
       "artists": [
         {
-          "name": "Onward To Olympas",
-          "url": "https://open.spotify.com/artist/6L8qlm6sN9urvDB5ol7t5A"
+          "name": "Adestria",
+          "url": "https://open.spotify.com/artist/4hbawOk8hcny3O9jtoNPq8"
         }
       ],
-      "duration_ms": 189146,
-      "name": "Wolf's Jaw",
-      "url": "https://open.spotify.com/track/6Hv3BomCozhJmgBo9TUOCQ"
+      "duration_ms": 217000,
+      "name": "Compromised",
+      "url": "https://open.spotify.com/track/62bn0wrhmzWQzsBLQNGlwp"
     },
     {
       "added_at": null,
@@ -468,9 +468,9 @@
           "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
         }
       ],
-      "duration_ms": 215693,
-      "name": "There Can Be No Hesitation",
-      "url": "https://open.spotify.com/track/35A0XPN0zoaQQHPvTOcemg"
+      "duration_ms": 191657,
+      "name": "Separate",
+      "url": "https://open.spotify.com/track/48OcLHYfQUCCbSSvFjg7nx"
     },
     {
       "added_at": null,
@@ -484,9 +484,9 @@
           "url": "https://open.spotify.com/artist/3HMsQNXUa0je3yG5REHkQ7"
         }
       ],
-      "duration_ms": 185200,
-      "name": "The Finisher",
-      "url": "https://open.spotify.com/track/2IrBOsPFanKlio8U55XUxc"
+      "duration_ms": 205426,
+      "name": "Son Of The Morning",
+      "url": "https://open.spotify.com/track/5ZsMbyYP6xOX3tmG10GlT7"
     },
     {
       "added_at": null,
@@ -532,9 +532,9 @@
           "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
         }
       ],
-      "duration_ms": 191657,
-      "name": "Separate",
-      "url": "https://open.spotify.com/track/48OcLHYfQUCCbSSvFjg7nx"
+      "duration_ms": 215693,
+      "name": "There Can Be No Hesitation",
+      "url": "https://open.spotify.com/track/35A0XPN0zoaQQHPvTOcemg"
     },
     {
       "added_at": null,
@@ -548,25 +548,25 @@
           "url": "https://open.spotify.com/artist/1VIF9LpXxJCjFUVoc9LMPB"
         }
       ],
-      "duration_ms": 262001,
-      "name": "The Awakening",
-      "url": "https://open.spotify.com/track/5u8kYO44UpooGgnraWOSBq"
+      "duration_ms": 204053,
+      "name": "Artifice",
+      "url": "https://open.spotify.com/track/4dQEv9oai9L6yZQzDcs6G6"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Blessed Be Our Ever After",
-        "url": "https://open.spotify.com/album/4J0RyJMOJ9MEjtCXf6WxQJ"
+        "name": "The Life & Death Of A Plea For Purging",
+        "url": "https://open.spotify.com/album/1YVkow0ErNExi51J1fL6N8"
       },
       "artists": [
         {
-          "name": "Burden Of A Day",
-          "url": "https://open.spotify.com/artist/5y0bqaYa1bjJBLeYvFjHwD"
+          "name": "A Plea for Purging",
+          "url": "https://open.spotify.com/artist/2KMe9muhC1eg1kQq6veejU"
         }
       ],
-      "duration_ms": 281813,
-      "name": "Sorry Seacrest It's Casey's Countdown",
-      "url": "https://open.spotify.com/track/0QyuVvyW2NMBQcSKZT62Ob"
+      "duration_ms": 277933,
+      "name": "the life",
+      "url": "https://open.spotify.com/track/4pNqa5A4HbRnhWnRm0QvIJ"
     },
     {
       "added_at": null,
@@ -619,18 +619,82 @@
     {
       "added_at": null,
       "album": {
-        "name": "Great Faith In Fools",
-        "url": "https://open.spotify.com/album/0M4FpSgm8ZkkGMJcSPTuQR"
+        "name": "Indicator",
+        "url": "https://open.spotify.com/album/5dDfUdEodW1g0o0DVvuTI7"
       },
       "artists": [
         {
-          "name": "The Air I Breathe",
-          "url": "https://open.spotify.com/artist/2esri1FQ20U2rQjfC7RA9C"
+          "name": "Onward To Olympas",
+          "url": "https://open.spotify.com/artist/6L8qlm6sN9urvDB5ol7t5A"
         }
       ],
-      "duration_ms": 227293,
-      "name": "Deliverance",
-      "url": "https://open.spotify.com/track/0iGbZvEQaiwMhvANv5lztz"
+      "duration_ms": 189146,
+      "name": "Wolf's Jaw",
+      "url": "https://open.spotify.com/track/6Hv3BomCozhJmgBo9TUOCQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Unbreakable",
+        "url": "https://open.spotify.com/album/3k4aYVzOplQp6MTye2KlQ0"
+      },
+      "artists": [
+        {
+          "name": "MYCHILDREN MYBRIDE",
+          "url": "https://open.spotify.com/artist/4Uc6biA3i00oRAWvIfjhlk"
+        }
+      ],
+      "duration_ms": 266653,
+      "name": "Circle The Sky",
+      "url": "https://open.spotify.com/track/5OW3hWZIfWIGa41N26sL6I"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Saints",
+        "url": "https://open.spotify.com/album/413EKD48QvCCtxxqHJDrTj"
+      },
+      "artists": [
+        {
+          "name": "Destroy The Runner",
+          "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
+        }
+      ],
+      "duration_ms": 204773,
+      "name": "Sound Of Reason",
+      "url": "https://open.spotify.com/track/3ZSuICKIvTVftPjPRYJWI0"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Blessed Be Our Ever After",
+        "url": "https://open.spotify.com/album/4J0RyJMOJ9MEjtCXf6WxQJ"
+      },
+      "artists": [
+        {
+          "name": "Burden Of A Day",
+          "url": "https://open.spotify.com/artist/5y0bqaYa1bjJBLeYvFjHwD"
+        }
+      ],
+      "duration_ms": 281813,
+      "name": "Sorry Seacrest It's Casey's Countdown",
+      "url": "https://open.spotify.com/track/0QyuVvyW2NMBQcSKZT62Ob"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Atonement",
+        "url": "https://open.spotify.com/album/2Cj5eQlQfkCVfZBdoSj6lR"
+      },
+      "artists": [
+        {
+          "name": "Your Memorial",
+          "url": "https://open.spotify.com/artist/58Dja9fVx1ptmjkgQlDXwf"
+        }
+      ],
+      "duration_ms": 318760,
+      "name": "Not Fallen",
+      "url": "https://open.spotify.com/track/12DRrEp8ilq6E1MqeteGo7"
     },
     {
       "added_at": null,
@@ -660,70 +724,6 @@
           "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
         }
       ],
-      "duration_ms": 204773,
-      "name": "Sound Of Reason",
-      "url": "https://open.spotify.com/track/3ZSuICKIvTVftPjPRYJWI0"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Unbreakable",
-        "url": "https://open.spotify.com/album/3k4aYVzOplQp6MTye2KlQ0"
-      },
-      "artists": [
-        {
-          "name": "MYCHILDREN MYBRIDE",
-          "url": "https://open.spotify.com/artist/4Uc6biA3i00oRAWvIfjhlk"
-        }
-      ],
-      "duration_ms": 266653,
-      "name": "Circle The Sky",
-      "url": "https://open.spotify.com/track/5OW3hWZIfWIGa41N26sL6I"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Great I Am",
-        "url": "https://open.spotify.com/album/3QONsWXpEVJfaBNvpfFZ6g"
-      },
-      "artists": [
-        {
-          "name": "Agraceful",
-          "url": "https://open.spotify.com/artist/13s1X8jBhNaN0r3hmTVLUm"
-        }
-      ],
-      "duration_ms": 240573,
-      "name": "A Prophecy: In Reverie",
-      "url": "https://open.spotify.com/track/4JV3XcAXfn3TmFRkOMit9m"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Chapters",
-        "url": "https://open.spotify.com/album/05xnIap1ybaLVqUE0oWcTA"
-      },
-      "artists": [
-        {
-          "name": "Adestria",
-          "url": "https://open.spotify.com/artist/4hbawOk8hcny3O9jtoNPq8"
-        }
-      ],
-      "duration_ms": 261013,
-      "name": "This Ship, A Coffin",
-      "url": "https://open.spotify.com/track/1UabJxjcG7QquUxbFNZDqM"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Saints",
-        "url": "https://open.spotify.com/album/413EKD48QvCCtxxqHJDrTj"
-      },
-      "artists": [
-        {
-          "name": "Destroy The Runner",
-          "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
-        }
-      ],
       "duration_ms": 85853,
       "name": "Resolution",
       "url": "https://open.spotify.com/track/1RcdFNgUuKdFnuvt2ppD03"
@@ -731,66 +731,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Shadows Are Security",
-        "url": "https://open.spotify.com/album/3D8V1PlxgpX05jyHLv6e4P"
+        "name": "Your World On Fire",
+        "url": "https://open.spotify.com/album/2OBKVPnGRmfflZvCpApyLV"
       },
       "artists": [
         {
-          "name": "As I Lay Dying",
-          "url": "https://open.spotify.com/artist/2vd2HnNh4pdYa9gDVHFjEu"
+          "name": "In Fear And Faith",
+          "url": "https://open.spotify.com/artist/19HgKsSbdKYlYmitK3Y8uP"
         }
       ],
-      "duration_ms": 192626,
-      "name": "Meaning in Tragedy",
-      "url": "https://open.spotify.com/track/1oe7vtdnSYSh2po2YGkXQ3"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Recover",
-        "url": "https://open.spotify.com/album/1OEtc5TTFOqF0Kzw0THmdm"
-      },
-      "artists": [
-        {
-          "name": "Confide",
-          "url": "https://open.spotify.com/artist/5AaqnHhrLz7lC1QBqG8i8p"
-        }
-      ],
-      "duration_ms": 167472,
-      "name": "People Are Crazy",
-      "url": "https://open.spotify.com/track/18nrWX9s4WiA7yEnWF8XmY"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Marriage Of Heaven And Hell",
-        "url": "https://open.spotify.com/album/2KXWlPgj7uMvB0JPXWN5aa"
-      },
-      "artists": [
-        {
-          "name": "A Plea for Purging",
-          "url": "https://open.spotify.com/artist/2KMe9muhC1eg1kQq6veejU"
-        }
-      ],
-      "duration_ms": 225386,
-      "name": "The Fall",
-      "url": "https://open.spotify.com/track/5gcqdcjYGAqDMGWL9pRO1b"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Saints",
-        "url": "https://open.spotify.com/album/413EKD48QvCCtxxqHJDrTj"
-      },
-      "artists": [
-        {
-          "name": "Destroy The Runner",
-          "url": "https://open.spotify.com/artist/3W4VB8SJOmpZkWedAnvDn6"
-        }
-      ],
-      "duration_ms": 77973,
-      "name": "Dialogue",
-      "url": "https://open.spotify.com/track/6cPCoJDvn9OwyKT5s9uXXy"
+      "duration_ms": 290360,
+      "name": "Live Love Die",
+      "url": "https://open.spotify.com/track/6r9GDen0w849Cobr7Ljgqe"
     },
     {
       "added_at": null,
@@ -807,6 +759,54 @@
       "duration_ms": 251320,
       "name": "When Everything Falls",
       "url": "https://open.spotify.com/track/5z9amXA7pdaWIuHLmcOoaV"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Great I Am",
+        "url": "https://open.spotify.com/album/3QONsWXpEVJfaBNvpfFZ6g"
+      },
+      "artists": [
+        {
+          "name": "Agraceful",
+          "url": "https://open.spotify.com/artist/13s1X8jBhNaN0r3hmTVLUm"
+        }
+      ],
+      "duration_ms": 217346,
+      "name": "In Oceans",
+      "url": "https://open.spotify.com/track/1pJ1IdFlmAQp0h6Ny4Ztp0"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Define The Great Line",
+        "url": "https://open.spotify.com/album/6YQu7tXYfN1r2NLx8tfEI6"
+      },
+      "artists": [
+        {
+          "name": "Underoath",
+          "url": "https://open.spotify.com/artist/3GzWhE2xadJiW8MqRKIVSK"
+        }
+      ],
+      "duration_ms": 204213,
+      "name": "In Regards To Myself",
+      "url": "https://open.spotify.com/track/3VC4KHC7cRhuG6nYx4f1qj"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Chapters",
+        "url": "https://open.spotify.com/album/05xnIap1ybaLVqUE0oWcTA"
+      },
+      "artists": [
+        {
+          "name": "Adestria",
+          "url": "https://open.spotify.com/artist/4hbawOk8hcny3O9jtoNPq8"
+        }
+      ],
+      "duration_ms": 240906,
+      "name": "Whiskey For The Soul",
+      "url": "https://open.spotify.com/track/4xaYcuZHCaB4RRhEQ9J0p6"
     }
   ],
   "unique_name": "Destroy The Runner Mix",

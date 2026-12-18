@@ -3097,6 +3097,24 @@
     },
     {
       "album": {
+        "name": "That's Life",
+        "url": "https://open.spotify.com/album/1pvVs7sTy07vO5LfYDGU55"
+      },
+      "artists": [
+        {
+          "name": "Jadu Heart",
+          "url": "https://open.spotify.com/artist/7vjRpVXoecwKTEsrb9iscj"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231525,
+      "name": "That's Life",
+      "url": "https://open.spotify.com/track/1RlQcYsgqSGqkK93oCbw8o"
+    },
+    {
+      "album": {
         "name": "+",
         "url": "https://open.spotify.com/album/02pi98kE0nra0yBqCStzbC"
       },
@@ -3166,6 +3184,24 @@
       "duration_ms": 315026,
       "name": "The Suburbs",
       "url": "https://open.spotify.com/track/5iItYl3Q6wCnKVfpK1uNVf"
+    },
+    {
+      "album": {
+        "name": "There's So Much Love",
+        "url": "https://open.spotify.com/album/4JKVkihc4VOr9NpEY99iSe"
+      },
+      "artists": [
+        {
+          "name": "French",
+          "url": "https://open.spotify.com/artist/7prhENjpr3SdorBtOsq5kI"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 287654,
+      "name": "There's So Much Love",
+      "url": "https://open.spotify.com/track/4HFn24kY1wwK9b0l0Hvufz"
     },
     {
       "album": {

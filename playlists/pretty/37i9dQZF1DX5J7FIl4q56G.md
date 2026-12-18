@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 
 > The best new tracks in metal, hard rock, and all things heavy\. Cover: Silent Planet
 
-[Spotify](https://open.spotify.com/user/spotify) - 812,921 likes - 178 songs - 11 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 812,984 likes - 178 songs - 11 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -187,4 +187,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 | 177 | [RATHER BE DEAD](https://open.spotify.com/track/4epb1HOEG1C7VL7Xq5ABuz) | [I C RED](https://open.spotify.com/artist/4F0Z3r3at52vlEiUZCVrpl) | [THERMAL \(DELUXE\)](https://open.spotify.com/album/73aLgM2lzEgtYGmGphE5AI) | 3:07 |
 | 178 | [Stone Code](https://open.spotify.com/track/5GfXoQShrbutZstEgxBaku) | [Peasant](https://open.spotify.com/artist/01YDzkrxK32m3V88JKDxDL) | [Total Command](https://open.spotify.com/album/7gQB8oaufRg5c5vTGShB1s) | 1:48 |
 
-Snapshot ID: `AAAAAHtcMKt7AG7WbGAspY+VAG1JT0wC`
+Snapshot ID: `AAAAAJ/UL6UBeLiBbzwtHLOZa6OUlnId`

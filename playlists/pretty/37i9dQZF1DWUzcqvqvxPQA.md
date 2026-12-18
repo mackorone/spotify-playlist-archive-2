@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 
 > The weather is cooler out! It's time to slow down and get cozy as you listen to these songs of faith and encouragement!
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,685 likes - 50 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,683 likes - 50 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,8 +13,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 | 3 | [Again and Again](https://open.spotify.com/track/0df5bx05JhvCO3GkgLh2RX) | [Ellie Holcomb](https://open.spotify.com/artist/5hNiAUVPCTgcpy8vljCxzs), [Chris Renzema](https://open.spotify.com/artist/2hIvOHaLTl9XCyCbNPwYzT) | [Again And Again](https://open.spotify.com/album/2j5HBlVJjWa4QprASlV3sK) | 4:54 |
 | 4 | [Be With You](https://open.spotify.com/track/2GNV0qwulPbZTDZUb1XR2b) | [Antoine Bradford](https://open.spotify.com/artist/1FYE37rOHOrxO1lHAQUkCl) | [Like Flowers In The Sun](https://open.spotify.com/album/4nbH1p3U2Dy1qYITuu3rff) | 3:58 |
 | 5 | [Dead of Winter](https://open.spotify.com/track/2AmyiYMxIRUMeayl63jSAx) | [Jimmy Clifton](https://open.spotify.com/artist/2G0M287MWFHQB1dE4RwW7t) | [Dead of Winter](https://open.spotify.com/album/6KJLsuuF099A0N4LAA0c2H) | 3:27 |
-| 6 | [What A Beautiful Life](https://open.spotify.com/track/0mSkbjKXphk7YYGDXapLRf) | [7 Hills Worship](https://open.spotify.com/artist/0SLXOHoqcGPOsH9RZETtp1), [Anna Childs](https://open.spotify.com/artist/3uLkyG01b7EWl1e1RM3Jck) | [What A Beautiful Life](https://open.spotify.com/album/7rwZYklWUW8SfgTwFXzSTI) | 3:50 |
-| 7 | [Everything\_](https://open.spotify.com/track/7sHDETwhnQzR7GSdyBGUbq) | [Jon](https://open.spotify.com/artist/7jn0JOlixG25zuQWLov22q) | [Everything\_](https://open.spotify.com/album/7kWN8T1wKhybkmiPan2ky1) | 3:51 |
+| 6 | [Everything\_](https://open.spotify.com/track/7sHDETwhnQzR7GSdyBGUbq) | [Jon](https://open.spotify.com/artist/7jn0JOlixG25zuQWLov22q) | [Everything\_](https://open.spotify.com/album/7kWN8T1wKhybkmiPan2ky1) | 3:51 |
+| 7 | [What A Beautiful Life](https://open.spotify.com/track/0mSkbjKXphk7YYGDXapLRf) | [7 Hills Worship](https://open.spotify.com/artist/0SLXOHoqcGPOsH9RZETtp1), [Anna Childs](https://open.spotify.com/artist/3uLkyG01b7EWl1e1RM3Jck) | [What A Beautiful Life](https://open.spotify.com/album/7rwZYklWUW8SfgTwFXzSTI) | 3:50 |
 | 8 | [Still you](https://open.spotify.com/track/66ZMJnz3HB0RrnKR2bYdDz) | [Benjamin William Hastings](https://open.spotify.com/artist/6CK4CBL0n07VdVZmfh40nm) | [Sold out, sincerely](https://open.spotify.com/album/2nOpREPxn4ERudGTHa3hdA) | 5:14 |
 | 9 | [Gratitude](https://open.spotify.com/track/3FvpX0zfooH9UbIhwvLNnk) | [Megan Tibbits](https://open.spotify.com/artist/3J84729yu2ddpUVNcbqeWQ) | [Harp Worship: Volume 1](https://open.spotify.com/album/06mtH83NDvDfuSQvGOZKhM) | 5:18 |
 | 10 | [Yesterday, Today, & Tomorrow](https://open.spotify.com/track/1LJsJnjyc4TvEhNNzfS5Vb) | [Aodhán King](https://open.spotify.com/artist/2EpEo5cgrVpjbLIVlwyyQf), [Griff](https://open.spotify.com/artist/5RJFJWYgtgWktosLrUDzff) | [Yesterday, Today, & Tomorrow](https://open.spotify.com/album/7sWR7CaR6enqGNpvjYBzbP) | 3:22 |
@@ -46,8 +46,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 | 36 | [I Love You Lord \(Because you Loved me\)](https://open.spotify.com/track/1N5cNSKcWKwhLnMytJvjZy) | [Nick Herbert](https://open.spotify.com/artist/2d1xKAOMjV142Pf9cEmYeS) | [The Writing Room](https://open.spotify.com/album/7gRUJE7gHgwdWYaAMlh1Ng) | 3:22 |
 | 37 | [Take Care](https://open.spotify.com/track/4WYduAQZo11fd28KLhiRCc) | [Emilie Weiss](https://open.spotify.com/artist/58aCPqTdL2wim0FOUm2txg) | [Resonance](https://open.spotify.com/album/2QFb7a2l0xoa0guWTeki0n) | 5:56 |
 | 38 | [This Little Light](https://open.spotify.com/track/4QPw5vMjdmmTbyLGxUOOI4) | [Carsen Gray](https://open.spotify.com/artist/2Rghdsv4GA0dvKqLAnAWZs) | [This Little Light](https://open.spotify.com/album/0uwNyqu5fmJNpWc9oq1T9L) | 3:57 |
-| 39 | [Great Is Thy Faithfulness](https://open.spotify.com/track/7EuppaeW5v6xwUAq3icHFs) | [Chad Graham](https://open.spotify.com/artist/4Pxdl89t4lmaURMT1Yakep), [Fallon Graham](https://open.spotify.com/artist/5j3s0l1jY44TmPB6jwKvOg) | [Great Is Thy Faithfulness](https://open.spotify.com/album/5vIRIwiKd64x47y8PoLU9G) | 2:50 |
-| 40 | [All The Time \(He's There\)](https://open.spotify.com/track/1vqZ0t9lzE0RhoIi0R8Eao) | [Poetics](https://open.spotify.com/artist/6sdgbah9YMIS5jSYdyzpBP) | [All The Time \(He's There\)](https://open.spotify.com/album/6DWRWR594BTB9KUWAdR1mS) | 1:36 |
+| 39 | [All The Time \(He's There\)](https://open.spotify.com/track/1vqZ0t9lzE0RhoIi0R8Eao) | [Poetics](https://open.spotify.com/artist/6sdgbah9YMIS5jSYdyzpBP) | [All The Time \(He's There\)](https://open.spotify.com/album/6DWRWR594BTB9KUWAdR1mS) | 1:36 |
+| 40 | [Great Is Thy Faithfulness](https://open.spotify.com/track/7EuppaeW5v6xwUAq3icHFs) | [Chad Graham](https://open.spotify.com/artist/4Pxdl89t4lmaURMT1Yakep), [Fallon Graham](https://open.spotify.com/artist/5j3s0l1jY44TmPB6jwKvOg) | [Great Is Thy Faithfulness](https://open.spotify.com/album/5vIRIwiKd64x47y8PoLU9G) | 2:50 |
 | 41 | [Holyyy](https://open.spotify.com/track/6BIqxltXDYT6O9txkfrGHe) | [Grace Marr](https://open.spotify.com/artist/1P3CFDHqo5bzitX1Y3fOZd) | [Saving Grace \(to be set apart for...\)](https://open.spotify.com/album/0XAxRkBa24vrCFw3kylJs5) | 3:14 |
 | 42 | [Softly](https://open.spotify.com/track/0QST4dTRitZquNmLodBdON) | [Sondae](https://open.spotify.com/artist/2PCl4hx9Qds8sjcnoWUdqp) | [Softly](https://open.spotify.com/album/0FQHtuBu64K3EW1kc2oiKx) | 3:36 |
 | 43 | [Walk With Me](https://open.spotify.com/track/6rZJYuFcQ33R9TbFa9ld3u) | [The Porter's Gate](https://open.spotify.com/artist/3lFjLxwdFzhGr9fhWzE0SW), [Tinayeshe](https://open.spotify.com/artist/6xRJNS1IbS0nKZp81T05F6), [Sandra McCracken](https://open.spotify.com/artist/435UmkDo0uchwmDeHdKWGN) | [Walk With Me](https://open.spotify.com/album/7N3eZlO1SG6n8PzXTLrNcQ) | 2:42 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 | 49 | [Make My Life a Letter](https://open.spotify.com/track/169Lpda7bRxVDEx9Q8TXQo) | [Joshua's Giants](https://open.spotify.com/artist/6ULNzmxY00PU4YfT3ZZp7T), [Haydon](https://open.spotify.com/artist/5EBqNSGqpUzEF4CTH1T4EW) | [Make My Life a Letter](https://open.spotify.com/album/4joZUbtWuCNEvwvXN6RdaX) | 3:01 |
 | 50 | [What Does It Look Like](https://open.spotify.com/track/4yTwZMQRCNSJGnHA1E0YYU) | [Christian Singleton](https://open.spotify.com/artist/5KGTTFuyg5XfMMep5hTokE) | [Sometimes](https://open.spotify.com/album/0OP6EXNM6ffaHVVPw8TEok) | 3:53 |
 
-Snapshot ID: `AAAAANx3FjAkJfoolI33kkZUIEX8qvlC`
+Snapshot ID: `AAAAAE9+sLoqDiCMxAQJIbi7FKud5jGA`

@@ -2,7 +2,7 @@
 
 ### [Top of the Rock](https://open.spotify.com/playlist/37i9dQZF1DWWSuZL7uNdVA)
 
-> Fontaines D.C\. au top des meilleurs morceaux rock du moment.
+> Muse au top des meilleurs morceaux rock du moment.
 
 534 songs - 1 day 6 hr 47 min
 

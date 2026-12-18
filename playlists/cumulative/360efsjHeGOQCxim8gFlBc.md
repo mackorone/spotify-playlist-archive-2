@@ -4,7 +4,7 @@
 
 > Close your eyes and relax to calm, peaceful piano melodies.
 
-968 songs - 1 day 16 hr 10 min
+969 songs - 1 day 16 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -128,6 +128,7 @@
 | [Calm Mornings](https://open.spotify.com/track/1wmjQs4A1UBilFtoDi5iQj) | [Re:Imagine](https://open.spotify.com/artist/4VwpVXEXhfbmpwJKIBFrFi) | [Peaceful Piano Music \- Study & Relax](https://open.spotify.com/album/75BZY5pKNnJyZBAquY5MDv) | 2:02 | 2024-09-06 | 2025-07-01 |
 | [Calm Mornings](https://open.spotify.com/track/6WWGXN7r7Hy4SZrsLhlfv2) | [Re:Imagine](https://open.spotify.com/artist/4VwpVXEXhfbmpwJKIBFrFi) | [This is Peaceful Piano](https://open.spotify.com/album/6h88J1mzeP9ov0JJcXuZWC) | 2:02 | 2024-12-06 | 2026-04-30 |
 | [Calm Waves](https://open.spotify.com/track/3Fv3zp03KEWsxs0xZK9uD4) | [Rachel Redding](https://open.spotify.com/artist/3FV6qPtSsoOoBQWAvYcp4r) | [Calm Waves](https://open.spotify.com/album/729FV3mSReSS8Tdffl5CTC) | 2:42 | 2025-03-17 |  |
+| [Camelia](https://open.spotify.com/track/5jXQDNHlBUZQqonKZllvkG) | [Rouge](https://open.spotify.com/artist/2dCkVHoQCbfyIflMK0YO2x) | [Camelia](https://open.spotify.com/album/1jslmFHUL7vKOYpvSmAP9F) | 2:51 | 2026-12-17 |  |
 | [Camille's Waltz](https://open.spotify.com/track/4Eftb5OHGISJnTQLfhRCzF) | [Helder Boutens](https://open.spotify.com/artist/66kU70xhLdbz9P5PUKljUE) | [Camille's Waltz](https://open.spotify.com/album/4kO0yC7QgrLczqzsFMP1KP) | 2:56 | 2023-12-17 | 2025-02-15 |
 | [Can you remember](https://open.spotify.com/track/7xmb2Iwm9Ti7lvtob4jqlp) | [Mariuga](https://open.spotify.com/artist/4IIFgXxuv62qZgOzQvDBoN) | [Can you remember](https://open.spotify.com/album/5mx6yVBHjMmsWWO3V4pvq4) | 2:33 | 2026-03-25 |  |
 | [Candlelight](https://open.spotify.com/track/1lQDZMVWEDfvbBAteQufjy) | [Housman](https://open.spotify.com/artist/6ZtaiZjSFgNoixlvp3zQ56) | [Candlelight](https://open.spotify.com/album/02coDNTWUVa5BiJbeTNR1k) | 2:16 | 2026-03-25 |  |
@@ -628,7 +629,7 @@
 | [Passing Fields](https://open.spotify.com/track/7pBiyyJEVhfS5YygERv0bg) | [Dermott Reilly](https://open.spotify.com/artist/4m2y4IV1lkTrGLztYQH452) | [Passing Fields](https://open.spotify.com/album/5WRsnr7zaQJUL8IQGztJ0f) | 2:36 | 2024-10-23 | 2026-05-28 |
 | [Passing Trains](https://open.spotify.com/track/10OC1HW0zH4Bca8MCq6SeN) | [A Solemn Song](https://open.spotify.com/artist/2pw7VxQVfVHytGXPpbAQq2) | [Heritage](https://open.spotify.com/album/1JfgHNlZMOZOJl6Q6gfdPS) | 2:24 | 2025-09-08 |  |
 | [past august](https://open.spotify.com/track/4JDHLGxgjdiZdzaNCZlAtw) | [cinar](https://open.spotify.com/artist/4BuDScLx2f14Rv0C2ARnL6), [vibe](https://open.spotify.com/artist/6RH4mUZKpakXMv1x8yFzpr) | [past august](https://open.spotify.com/album/6CdlQZMrqSWlxiPtmenY7u) | 1:35 | 2025-06-16 | 2025-12-09 |
-| [Pastels and hues](https://open.spotify.com/track/2WL38o4ab7ZzIm1QXlQTCM) | [Thayer](https://open.spotify.com/artist/1GAHD2clwrr7wsSgUqHw5b) | [Pastels and hues](https://open.spotify.com/album/2KuNCIlttTIA9wmjCSx6cj) | 3:05 | 2024-12-06 |  |
+| [Pastels and hues](https://open.spotify.com/track/2WL38o4ab7ZzIm1QXlQTCM) | [Thayer](https://open.spotify.com/artist/1GAHD2clwrr7wsSgUqHw5b) | [Pastels and hues](https://open.spotify.com/album/2KuNCIlttTIA9wmjCSx6cj) | 3:05 | 2024-12-06 | 2026-12-18 |
 | [peaceful sunset](https://open.spotify.com/track/0BUpsRYC2ssKx4kj0LvzCM) | [boy with piano](https://open.spotify.com/artist/0ozUqgvSW55CfPryMGidHK) | [peaceful sunset](https://open.spotify.com/album/0tgMphuS7kJOb8ehLmSuPC) | 1:57 | 2023-10-29 | 2023-12-18 |
 | [Periods of Happiness](https://open.spotify.com/track/0lMGJuCfhC5JMB0lTKKHoG) | [Playing To Pitch In](https://open.spotify.com/artist/6TRj5grL3SgjzITEJyMOx5) | [Periods of Happiness](https://open.spotify.com/album/1R0raGVweqmCeezLhifk3R) | 2:12 | 2023-10-29 | 2024-06-20 |
 | [Personnelle](https://open.spotify.com/track/7xzdkTF3TmSzC3DilPwHmE) | [23zach](https://open.spotify.com/artist/1bwNjmpwuHAG7CPowyJ4Ns), [Diamond Tone](https://open.spotify.com/artist/7lUtixqnrtz1PDu2Y7TyZw) | [Personnelle](https://open.spotify.com/album/64uDlp0xwJHpbgeXHx1ReK) | 3:42 | 2026-05-27 |  |

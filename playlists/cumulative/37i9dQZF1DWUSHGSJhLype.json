@@ -391,6 +391,24 @@
     },
     {
       "album": {
+        "name": "A Rosa e o Beija Flor",
+        "url": "https://open.spotify.com/album/4e2abhA7NG4sLE0H6Rmm0B"
+      },
+      "artists": [
+        {
+          "name": "Heitor Santos",
+          "url": "https://open.spotify.com/artist/2FQg4JX9rAIDnakUJb8hgj"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174393,
+      "name": "A Rosa e o Beija Flor",
+      "url": "https://open.spotify.com/track/5o6ZwwE4vHX5dC9eG4vGu3"
+    },
+    {
+      "album": {
         "name": "ABC DA PUTARIA",
         "url": "https://open.spotify.com/album/7ESkxpbRefkzEJRw2kri8t"
       },
@@ -1396,7 +1414,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 188409,
       "name": "At\u00e9 Quando - Ao Vivo",
       "url": "https://open.spotify.com/track/1XVbPUw5TejRT1IZHd7bOh"
@@ -1432,7 +1450,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 154165,
       "name": "Baby Cad\u00ea Voc\u00ea",
       "url": "https://open.spotify.com/track/7pJE5wSLgS6b1RwaMRuUTW"
@@ -1760,6 +1778,36 @@
       "duration_ms": 150399,
       "name": "Barulho do Prazer",
       "url": "https://open.spotify.com/track/1RGluLu2l8NMZHyOg0rxiu"
+    },
+    {
+      "album": {
+        "name": "BATE COXA",
+        "url": "https://open.spotify.com/album/5aahVQcv2kxJweYk4dFaho"
+      },
+      "artists": [
+        {
+          "name": "PEDRO SAMPAIO",
+          "url": "https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1"
+        },
+        {
+          "name": "Mc Iguinho Ct",
+          "url": "https://open.spotify.com/artist/3oAVbOfRvgOoCAEKnpohSo"
+        },
+        {
+          "name": "Gordinho Bolado",
+          "url": "https://open.spotify.com/artist/6yiZkjeldEjFFhIaXj3w77"
+        },
+        {
+          "name": "MC Marsha",
+          "url": "https://open.spotify.com/artist/6jlX5Md4XM8Qpz86CRnwxP"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 127764,
+      "name": "BATE COXA",
+      "url": "https://open.spotify.com/track/3gnZz7pYaSiZIrsQGvNh8P"
     },
     {
       "album": {
@@ -2194,6 +2242,24 @@
       "duration_ms": 176556,
       "name": "Cabelo de Sol",
       "url": "https://open.spotify.com/track/5K71WiSDgJv48q07H7NklJ"
+    },
+    {
+      "album": {
+        "name": "TRILHA - Parte 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6L2BNUDkYEw44GBJachu0h"
+      },
+      "artists": [
+        {
+          "name": "Grupo Menos \u00c9 Mais",
+          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176666,
+      "name": "Cad\u00ea a Localiza\u00e7\u00e3o - Ao Vivo",
+      "url": "https://open.spotify.com/track/1a3BlcRLMVQdjlrVQh8ZHB"
     },
     {
       "album": {
@@ -2948,6 +3014,28 @@
       "duration_ms": 106784,
       "name": "Cria do Rio",
       "url": "https://open.spotify.com/track/444MfEcLpvrEQ4rMgAlUPV"
+    },
+    {
+      "album": {
+        "name": "C\u00ea T\u00e1 Por Um Oi (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2AXiAJPpihXmXnjkIv2Adv"
+      },
+      "artists": [
+        {
+          "name": "Mariana Fagundes",
+          "url": "https://open.spotify.com/artist/63yBOaK3N1kG2g1M5ZxBox"
+        },
+        {
+          "name": "Netto Brito",
+          "url": "https://open.spotify.com/artist/1slHyPE5gIYlHAKLiLv9PU"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177928,
+      "name": "C\u00ea T\u00e1 Por Um Oi - Ao Vivo",
+      "url": "https://open.spotify.com/track/4JFrSykboOlFyeEo70pCdh"
     },
     {
       "album": {
@@ -4121,6 +4209,24 @@
     },
     {
       "album": {
+        "name": "ROL\u00ca DO PISEIRO",
+        "url": "https://open.spotify.com/album/1jrCkvJz3loYSVxSxs4vqH"
+      },
+      "artists": [
+        {
+          "name": "Filho do Piseiro",
+          "url": "https://open.spotify.com/artist/4vZcLTSiYdIBUFYtaps1uW"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157346,
+      "name": "ELAS GOSTAM DE GASOLINA",
+      "url": "https://open.spotify.com/track/5X8npgtWATXDg7unMVkCDC"
+    },
+    {
+      "album": {
         "name": "Ele Ou Eu",
         "url": "https://open.spotify.com/album/5rsqVICpteZxgoXUSarVp5"
       },
@@ -4670,7 +4776,7 @@
       ],
       "date_added": "2025-09-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 179039,
       "name": "Eu Vou na Sua Casa",
       "url": "https://open.spotify.com/track/2GylVVMD21R4SqgAt8gGC5"
@@ -8095,6 +8201,32 @@
     },
     {
       "album": {
+        "name": "Vybbe De Ver\u00e3o",
+        "url": "https://open.spotify.com/album/2UoHX1biayMNnyUJTLCk5k"
+      },
+      "artists": [
+        {
+          "name": "Acertei",
+          "url": "https://open.spotify.com/artist/1zzQeAzbxN9ctihMrpTo3H"
+        },
+        {
+          "name": "NATTAN",
+          "url": "https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT"
+        },
+        {
+          "name": "Felipe Amorim",
+          "url": "https://open.spotify.com/artist/3CIIaeZuFYrAD6PRVyuO4U"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153230,
+      "name": "Molhada De Sal",
+      "url": "https://open.spotify.com/track/2UMsNaH98hk28Ul3b4mKpT"
+    },
+    {
+      "album": {
         "name": "MF em Sampa (Ao Vivo)",
         "url": "https://open.spotify.com/album/3yn0IYkmXvCQRT3KhLv7FM"
       },
@@ -8690,7 +8822,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 142286,
       "name": "Nem Pagando",
       "url": "https://open.spotify.com/track/1haTu99Drbh0fs7d09UNPu"
@@ -9000,7 +9132,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 146428,
       "name": "N\u00e3o Era Eu no Bol\u00e3o",
       "url": "https://open.spotify.com/track/1pCCxV7HyOl9Ef9TmCYmlc"
@@ -9482,6 +9614,36 @@
       "duration_ms": 131008,
       "name": "OS CARA MEXE",
       "url": "https://open.spotify.com/track/7zDs8FbSIEdpy1rv13P6EP"
+    },
+    {
+      "album": {
+        "name": "Ver\u00e3o com R10",
+        "url": "https://open.spotify.com/album/5zFAjygtZpsNZQdgDMdhW9"
+      },
+      "artists": [
+        {
+          "name": "Jap\u00e3ozin",
+          "url": "https://open.spotify.com/artist/7bDY7ck0pXuKESZtEt1X5d"
+        },
+        {
+          "name": "Ramon no Beat",
+          "url": "https://open.spotify.com/artist/6QgjsRpJsdeFhDV5SG42Vu"
+        },
+        {
+          "name": "Ronaldinho Ga\u00facho",
+          "url": "https://open.spotify.com/artist/5AJWGh9NGtTwzTCVq7zFbe"
+        },
+        {
+          "name": "Tu Musica",
+          "url": "https://open.spotify.com/artist/32d1598Me1o3dH5vJriexa"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153214,
+      "name": "Ousadia",
+      "url": "https://open.spotify.com/track/1UNezHIcQAseXvNm4oj7F1"
     },
     {
       "album": {
@@ -11334,7 +11496,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 135666,
       "name": "Radar de Rapariga",
       "url": "https://open.spotify.com/track/268Q0othQ2ZJBSFUrIfBXb"
@@ -12170,7 +12332,7 @@
       ],
       "date_added": "2025-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 170777,
       "name": "Saudade do Carai",
       "url": "https://open.spotify.com/track/0HixceBFegrCY3GFBB7SlQ"
@@ -14142,7 +14304,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 127161,
       "name": "Um Pe\u00e3o Desse",
       "url": "https://open.spotify.com/track/1p2YiVHqQQB1ECpKiv9ZeN"
@@ -14792,6 +14954,24 @@
       "duration_ms": 147826,
       "name": "Volta",
       "url": "https://open.spotify.com/track/7oK2RJCk2cr3lBASlOg3eK"
+    },
+    {
+      "album": {
+        "name": "VOLTA LOGO",
+        "url": "https://open.spotify.com/album/7BEihdgbM2qHzxSdKcbHu3"
+      },
+      "artists": [
+        {
+          "name": "Pabllo Vittar",
+          "url": "https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172987,
+      "name": "VOLTA LOGO",
+      "url": "https://open.spotify.com/track/6HbPNv8IK3PrljJWRzkc9H"
     },
     {
       "album": {

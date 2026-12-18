@@ -1,12 +1,12 @@
 {
   "description": "Classic tunes that shaped and defined the 90s rave scene - a unique era for dance music.",
-  "num_followers": 375322,
+  "num_followers": 375367,
   "original_name": "Rave Classics",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADCFlEAVvPGbEy5LqlQ4IaJhR7K0",
+  "snapshot_id": "AAAAAL/GqMdHIUaTM9rs9uZPGiL/ruaq",
   "tracks": [
     {
       "added_at": "2024-03-22 16:20:43",
@@ -735,8 +735,8 @@
     {
       "added_at": "2024-03-22 16:20:43",
       "album": {
-        "name": "More Music for the Jilted Generation",
-        "url": "https://open.spotify.com/album/6wZgpIgQWZzq8qKJrU7ELd"
+        "name": "Experience: Expanded (Remastered)",
+        "url": "https://open.spotify.com/album/7xLQ4dDNZ7jDc67YxZwJJy"
       },
       "artists": [
         {
@@ -744,9 +744,9 @@
           "url": "https://open.spotify.com/artist/4k1ELeJKT1ISyDv8JivPpB"
         }
       ],
-      "duration_ms": 377826,
-      "name": "No Good (Start the Dance) [Remastered]",
-      "url": "https://open.spotify.com/track/1qHKYuAeVf0XISmgwaacHf"
+      "duration_ms": 298533,
+      "name": "Out Of Space (Remastered)",
+      "url": "https://open.spotify.com/track/6gd0CyUDtpqZpTz2Yh2etS"
     },
     {
       "added_at": "2024-03-22 16:20:43",
@@ -783,22 +783,6 @@
     {
       "added_at": "2024-03-22 16:20:43",
       "album": {
-        "name": "Blueprint (The Best of)",
-        "url": "https://open.spotify.com/album/2WuGvmbLkF1HFHkVq33TuY"
-      },
-      "artists": [
-        {
-          "name": "808 State",
-          "url": "https://open.spotify.com/artist/7hFdUW64G4iU1tz46ITRfN"
-        }
-      ],
-      "duration_ms": 350560,
-      "name": "Pacific State",
-      "url": "https://open.spotify.com/track/3t9dq1I2VKPmEcatwRkJ9P"
-    },
-    {
-      "added_at": "2024-03-22 16:20:43",
-      "album": {
         "name": "The Stone Of The 5th Sun",
         "url": "https://open.spotify.com/album/4iA3qCKxfySUWnOed7zUGz"
       },
@@ -815,8 +799,24 @@
     {
       "added_at": "2024-03-22 16:20:43",
       "album": {
-        "name": "Experience: Expanded (Remastered)",
-        "url": "https://open.spotify.com/album/7xLQ4dDNZ7jDc67YxZwJJy"
+        "name": "Blueprint (The Best of)",
+        "url": "https://open.spotify.com/album/2WuGvmbLkF1HFHkVq33TuY"
+      },
+      "artists": [
+        {
+          "name": "808 State",
+          "url": "https://open.spotify.com/artist/7hFdUW64G4iU1tz46ITRfN"
+        }
+      ],
+      "duration_ms": 350560,
+      "name": "Pacific State",
+      "url": "https://open.spotify.com/track/3t9dq1I2VKPmEcatwRkJ9P"
+    },
+    {
+      "added_at": "2024-03-22 16:20:43",
+      "album": {
+        "name": "More Music for the Jilted Generation",
+        "url": "https://open.spotify.com/album/6wZgpIgQWZzq8qKJrU7ELd"
       },
       "artists": [
         {
@@ -824,9 +824,9 @@
           "url": "https://open.spotify.com/artist/4k1ELeJKT1ISyDv8JivPpB"
         }
       ],
-      "duration_ms": 298533,
-      "name": "Out Of Space (Remastered)",
-      "url": "https://open.spotify.com/track/6gd0CyUDtpqZpTz2Yh2etS"
+      "duration_ms": 377826,
+      "name": "No Good (Start the Dance) [Remastered]",
+      "url": "https://open.spotify.com/track/1qHKYuAeVf0XISmgwaacHf"
     }
   ],
   "unique_name": "Rave Classics",

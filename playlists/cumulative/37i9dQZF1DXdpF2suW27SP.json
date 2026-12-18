@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-07-17",
-  "description": "Piruka entra na zona. ",
+  "description": "Slow J e Papillon entram na zona. ",
   "name": "Na Zona",
   "tracks": [
     {
@@ -1118,6 +1118,24 @@
       "duration_ms": 143111,
       "name": "ACESSO",
       "url": "https://open.spotify.com/track/2YKBixZOIzcSPA4rCDrsVl"
+    },
+    {
+      "album": {
+        "name": "ACORDA",
+        "url": "https://open.spotify.com/album/6vcLJv4pP4HCdXM9ngtn1D"
+      },
+      "artists": [
+        {
+          "name": "EMMVR",
+          "url": "https://open.spotify.com/artist/4NRTBluAEQVhhSOA5yinWI"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151714,
+      "name": "ACORDA",
+      "url": "https://open.spotify.com/track/2kc6SQKtIJlvKCy216Hrvm"
     },
     {
       "album": {
@@ -8492,7 +8510,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 135094,
       "name": "FOCA TE EM MIM",
       "url": "https://open.spotify.com/track/19GHv3o1K3ZBwXWCdcDsT0"
@@ -8799,6 +8817,28 @@
     },
     {
       "album": {
+        "name": "fui pra longe",
+        "url": "https://open.spotify.com/album/7HQMeeTdQ2nv6iFtCiqFIz"
+      },
+      "artists": [
+        {
+          "name": "bapcat",
+          "url": "https://open.spotify.com/artist/02Qg3L9GCPXeVQFxZ1b4ou"
+        },
+        {
+          "name": "fr444n*",
+          "url": "https://open.spotify.com/artist/3v3yyjejJIOTmYOtIJuPDP"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172173,
+      "name": "fui pra longe",
+      "url": "https://open.spotify.com/track/6vtfzAMg0o6BUM9MMG9t46"
+    },
+    {
+      "album": {
         "name": "Full Energy",
         "url": "https://open.spotify.com/album/6F7ekEU8gKdmlMulngcTfV"
       },
@@ -8868,6 +8908,24 @@
       "duration_ms": 212872,
       "name": "FYNTA",
       "url": "https://open.spotify.com/track/0X6SKCzx98CRhbNtMSGWRR"
+    },
+    {
+      "album": {
+        "name": "F\u00e1cil (Ao vivo no Coliseu)",
+        "url": "https://open.spotify.com/album/7IsVmUT6FwIoRVAjoZdd1X"
+      },
+      "artists": [
+        {
+          "name": "Holly Hood",
+          "url": "https://open.spotify.com/artist/3DOJU0CqEqSdfFIMGiykRv"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230000,
+      "name": "F\u00e1cil - Ao vivo no Coliseu",
+      "url": "https://open.spotify.com/track/3ue4w0urNLF7CJY9URoCKB"
     },
     {
       "album": {
@@ -9934,7 +9992,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 168000,
       "name": "Icey",
       "url": "https://open.spotify.com/track/3Sn6Wib3xaSfPejHjgXVe7"
@@ -10691,6 +10749,28 @@
     },
     {
       "album": {
+        "name": "Ka Xatian",
+        "url": "https://open.spotify.com/album/7KQEKpDkOwxfIUiueI0CgC"
+      },
+      "artists": [
+        {
+          "name": "DJ Deekay",
+          "url": "https://open.spotify.com/artist/74qBM24iaS5pVUCIfEvUPo"
+        },
+        {
+          "name": "Julinho Ksd",
+          "url": "https://open.spotify.com/artist/7kR1Yw4RqYhhDD3a8QRyG6"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181463,
+      "name": "Ka Xatian",
+      "url": "https://open.spotify.com/track/1774WQuRoKs5iy6GyxKjJd"
+    },
+    {
+      "album": {
         "name": "Kala Boka (Freestyle)",
         "url": "https://open.spotify.com/album/4FqGp6VMERncBlCWHovVUB"
       },
@@ -11266,7 +11346,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 207390,
       "name": "LITTLE big boys",
       "url": "https://open.spotify.com/track/1qpg1CSk0L3dpnzxWtsgdS"
@@ -12062,7 +12142,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 251301,
       "name": "Mais Vida",
       "url": "https://open.spotify.com/track/6zJ84RziYdMNw6jC7VJmAG"
@@ -14802,6 +14882,36 @@
       "duration_ms": 174166,
       "name": "Nu Ta Txiga La",
       "url": "https://open.spotify.com/track/3oi9YkcoEbb0B0LpvT1xPM"
+    },
+    {
+      "album": {
+        "name": "Numanave",
+        "url": "https://open.spotify.com/album/4kwWotHrgVPc3VChHhoIng"
+      },
+      "artists": [
+        {
+          "name": "Jimmy P",
+          "url": "https://open.spotify.com/artist/0Odg6UKDVyJQruefzF19FU"
+        },
+        {
+          "name": "Dj Perez",
+          "url": "https://open.spotify.com/artist/6VQP9aktRX327UiQ95miAC"
+        },
+        {
+          "name": "Zara G",
+          "url": "https://open.spotify.com/artist/7gem2HsdUnIMlGuhZT22Sb"
+        },
+        {
+          "name": "BUH BUH",
+          "url": "https://open.spotify.com/artist/2heTC0O1xw4oamnO7APYBU"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194443,
+      "name": "Numanave",
+      "url": "https://open.spotify.com/track/0ElpsQd0kGKCqg7F4lEtVP"
     },
     {
       "album": {
@@ -18952,7 +19062,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 162000,
       "name": "SANZALA (feat. YANKEMA)",
       "url": "https://open.spotify.com/track/7LVK44A0VcGvmBLFBx6HqC"
@@ -19773,6 +19883,28 @@
     },
     {
       "album": {
+        "name": "Sintra Gorrilaz",
+        "url": "https://open.spotify.com/album/128SUnPgec6BTEDfHt3C74"
+      },
+      "artists": [
+        {
+          "name": "Real GUNS",
+          "url": "https://open.spotify.com/artist/3DNrmBolKZNsx5UHwJCLnT"
+        },
+        {
+          "name": "gringuo",
+          "url": "https://open.spotify.com/artist/1CAAF2mJ895uLinWeg1uK3"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120092,
+      "name": "Sintra Gorillaz",
+      "url": "https://open.spotify.com/track/7gwY2hfbNOTWfvYXDYgUD4"
+    },
+    {
+      "album": {
         "name": "Sin\u00f3nimos",
         "url": "https://open.spotify.com/album/6t4kHt2Rt94ZGJ2ipmK13i"
       },
@@ -20428,7 +20560,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 178736,
       "name": "Submundo AZ",
       "url": "https://open.spotify.com/track/1enku3YNufCceeHLY3MrGy"

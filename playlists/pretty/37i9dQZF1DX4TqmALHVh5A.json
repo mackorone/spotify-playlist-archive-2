@@ -1,15 +1,47 @@
 {
-  "description": "La sc\u00e8ne fran\u00e7aise branch\u00e9e sur courant alternatif. Photo: BLOWSOM.",
-  "num_followers": 119880,
+  "description": "La sc\u00e8ne fran\u00e7aise branch\u00e9e sur courant alternatif. Photo: St Graal.",
+  "num_followers": 119870,
   "original_name": "Courant Alternatif",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJCSJIjCfbqyLBImpB3IxkG6jOQV",
+  "snapshot_id": "AAAAAOVNe4WyZmCfQC5jRM+pl4HCFRZo",
   "tracks": [
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "Asocial",
+        "url": "https://open.spotify.com/album/5dNcJOYahdmbC39lPwkGif"
+      },
+      "artists": [
+        {
+          "name": "St Graal",
+          "url": "https://open.spotify.com/artist/7Kgv8CorcAKsG4of90vA5I"
+        }
+      ],
+      "duration_ms": 154653,
+      "name": "Asocial",
+      "url": "https://open.spotify.com/track/7DOQH8owgIbTjdznLsekGD"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "hyper seule",
+        "url": "https://open.spotify.com/album/66JjdN1UVoBoX7NqH1atxS"
+      },
+      "artists": [
+        {
+          "name": "ar\u00f8ne",
+          "url": "https://open.spotify.com/artist/4azuvIO6w5uQmthX95jfL8"
+        }
+      ],
+      "duration_ms": 127392,
+      "name": "hyper seule",
+      "url": "https://open.spotify.com/track/7DMkmR5WHIMtGaWrtJx6tU"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "GAR\u00c7ON",
         "url": "https://open.spotify.com/album/6lAKLY0WEtBviqLq8j77rV"
@@ -25,7 +57,7 @@
       "url": "https://open.spotify.com/track/0i6kHZqInl7BcpcY1y8FW4"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "industry plant",
         "url": "https://open.spotify.com/album/15Qu3q9yaElkp9GkmrdZyY"
@@ -45,39 +77,7 @@
       "url": "https://open.spotify.com/track/0aZo8TuwB16RgW698iyGsx"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "Asocial",
-        "url": "https://open.spotify.com/album/5dNcJOYahdmbC39lPwkGif"
-      },
-      "artists": [
-        {
-          "name": "St Graal",
-          "url": "https://open.spotify.com/artist/7Kgv8CorcAKsG4of90vA5I"
-        }
-      ],
-      "duration_ms": 154653,
-      "name": "Asocial",
-      "url": "https://open.spotify.com/track/7DOQH8owgIbTjdznLsekGD"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "hyper seule",
-        "url": "https://open.spotify.com/album/66JjdN1UVoBoX7NqH1atxS"
-      },
-      "artists": [
-        {
-          "name": "ar\u00f8ne",
-          "url": "https://open.spotify.com/artist/4azuvIO6w5uQmthX95jfL8"
-        }
-      ],
-      "duration_ms": 127392,
-      "name": "hyper seule",
-      "url": "https://open.spotify.com/track/7DMkmR5WHIMtGaWrtJx6tU"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "Bus Palladium",
         "url": "https://open.spotify.com/album/34qRz406qqDd036GoppCyA"
@@ -93,23 +93,7 @@
       "url": "https://open.spotify.com/track/2wIMDzCVlyFJIhDVsKSuhM"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "Horse",
-        "url": "https://open.spotify.com/album/7z1Tn4DBju4z9xnNZOQnrG"
-      },
-      "artists": [
-        {
-          "name": "Dal\u00ed",
-          "url": "https://open.spotify.com/artist/02gko1zWBeKdi4oXeV8qfo"
-        }
-      ],
-      "duration_ms": 163893,
-      "name": "J'allume",
-      "url": "https://open.spotify.com/track/0BdLSfelCwD4y6c4iQqmUx"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "Indisponible \u00e9motionnellement",
         "url": "https://open.spotify.com/album/51BukkdWfMAsEnulviVZQp"
@@ -125,7 +109,55 @@
       "url": "https://open.spotify.com/track/29hU4tozxjD6K7hekQzwCI"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "Horse",
+        "url": "https://open.spotify.com/album/7z1Tn4DBju4z9xnNZOQnrG"
+      },
+      "artists": [
+        {
+          "name": "Dal\u00ed",
+          "url": "https://open.spotify.com/artist/02gko1zWBeKdi4oXeV8qfo"
+        }
+      ],
+      "duration_ms": 163893,
+      "name": "J'allume",
+      "url": "https://open.spotify.com/track/0BdLSfelCwD4y6c4iQqmUx"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "K-DO",
+        "url": "https://open.spotify.com/album/3uJjasPcXcnUhpa96dIGUO"
+      },
+      "artists": [
+        {
+          "name": "Persephone",
+          "url": "https://open.spotify.com/artist/1pAi5uMxhnL0M1BiktUcOl"
+        }
+      ],
+      "duration_ms": 150417,
+      "name": "K-DO",
+      "url": "https://open.spotify.com/track/2zV1YjfCcggSh7y7zf87ma"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "ANHEDONIE",
+        "url": "https://open.spotify.com/album/5IV8la76IEFKqwe4MXHPeL"
+      },
+      "artists": [
+        {
+          "name": "Mr GISCARD",
+          "url": "https://open.spotify.com/artist/4IEu5JcADp9QoG7qji7tZj"
+        }
+      ],
+      "duration_ms": 153280,
+      "name": "Ado!",
+      "url": "https://open.spotify.com/track/7tAhmJjT4n57VWs1uc8END"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "Intense",
         "url": "https://open.spotify.com/album/642aznE6EwcuwiQM7Ja1gk"
@@ -145,43 +177,7 @@
       "url": "https://open.spotify.com/track/6RylbNLcJxC2mwdbV984Tt"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "disque dur",
-        "url": "https://open.spotify.com/album/6vhC77UmydGZU2BJM7Rg5r"
-      },
-      "artists": [
-        {
-          "name": "emma bergmann",
-          "url": "https://open.spotify.com/artist/3gVhN8wuf94KtCRlmmkK2F"
-        }
-      ],
-      "duration_ms": 190576,
-      "name": "SAGE",
-      "url": "https://open.spotify.com/track/2Y2AM1c3d3S6XzLeUG2Grh"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "Sans rien dire",
-        "url": "https://open.spotify.com/album/0oUF6Tn8W01brWDMgWDxSr"
-      },
-      "artists": [
-        {
-          "name": "ASPHALT",
-          "url": "https://open.spotify.com/artist/0HejIKqzSycSFSqO501hhh"
-        },
-        {
-          "name": "Sofie Royer",
-          "url": "https://open.spotify.com/artist/2P2BXSc0Wxpf10Fpno38rl"
-        }
-      ],
-      "duration_ms": 192754,
-      "name": "Sans rien dire",
-      "url": "https://open.spotify.com/track/0PQRUNzQfyvJKMPGX0p220"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "BORDERLINE CLUB",
         "url": "https://open.spotify.com/album/1Acwebrao6NJJYSz5we61T"
@@ -197,39 +193,7 @@
       "url": "https://open.spotify.com/track/59cZEUlfDCz4Dn5yARrnFM"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "K-DO",
-        "url": "https://open.spotify.com/album/3uJjasPcXcnUhpa96dIGUO"
-      },
-      "artists": [
-        {
-          "name": "Persephone",
-          "url": "https://open.spotify.com/artist/1pAi5uMxhnL0M1BiktUcOl"
-        }
-      ],
-      "duration_ms": 150417,
-      "name": "K-DO",
-      "url": "https://open.spotify.com/track/2zV1YjfCcggSh7y7zf87ma"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "Mec Normal",
-        "url": "https://open.spotify.com/album/4DrSzyacBLr10kPXyu5RSz"
-      },
-      "artists": [
-        {
-          "name": "Ariane Bonzini",
-          "url": "https://open.spotify.com/artist/2usVLqamY2IRU9OWILJZWz"
-        }
-      ],
-      "duration_ms": 213746,
-      "name": "Loin De Moi",
-      "url": "https://open.spotify.com/track/4nwrzpcTlORPRJ0ZllSQRn"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "Tapis de course",
         "url": "https://open.spotify.com/album/4pP8miFNFdl6vAtU5IEoTB"
@@ -249,155 +213,43 @@
       "url": "https://open.spotify.com/track/4QIpe91NInAuUEEAddIk9M"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
-        "name": "Le printemps prochain",
-        "url": "https://open.spotify.com/album/2HvpuS2RUzy8phOdRAyI7v"
+        "name": "Mec Normal",
+        "url": "https://open.spotify.com/album/4DrSzyacBLr10kPXyu5RSz"
       },
       "artists": [
         {
-          "name": "Leila Lachterman",
-          "url": "https://open.spotify.com/artist/0BGUI2bNrW2XeDvxQBPqGT"
+          "name": "Ariane Bonzini",
+          "url": "https://open.spotify.com/artist/2usVLqamY2IRU9OWILJZWz"
         }
       ],
-      "duration_ms": 244746,
-      "name": "Le printemps prochain",
-      "url": "https://open.spotify.com/track/6VNuvCZ5XzSwHvPorXQyyG"
+      "duration_ms": 213746,
+      "name": "Loin De Moi",
+      "url": "https://open.spotify.com/track/4nwrzpcTlORPRJ0ZllSQRn"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
-        "name": "Haut les coeurs",
-        "url": "https://open.spotify.com/album/5aRffcAZHnv4CPWraXx5df"
+        "name": "jamais comme les autres",
+        "url": "https://open.spotify.com/album/2DwavRa7cunRpesYWmyNe3"
       },
       "artists": [
         {
-          "name": "Odezenne",
-          "url": "https://open.spotify.com/artist/1FiWBzw15KbR9amOb1Xnxp"
-        }
-      ],
-      "duration_ms": 164671,
-      "name": "Haut les coeurs",
-      "url": "https://open.spotify.com/track/0RrmsXizeEIflVVPpjvJRe"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "paranoid/caravage",
-        "url": "https://open.spotify.com/album/1lUN8O9ZxMLxzqRhINS6rB"
-      },
-      "artists": [
-        {
-          "name": "beau d\u00e9cor",
-          "url": "https://open.spotify.com/artist/3quniBq1MWtPBHzTWQ4TyH"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "paranoid",
-      "url": "https://open.spotify.com/track/4kzhE9KeajGkFUTRSWuGo3"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "Mesdames, Messieurs !!",
-        "url": "https://open.spotify.com/album/4ggyDTNZsJ4Xb6y8R1kPjv"
-      },
-      "artists": [
-        {
-          "name": "Sam Sauvage",
-          "url": "https://open.spotify.com/artist/1tlWl5ltF7CudnGGjF96KL"
-        }
-      ],
-      "duration_ms": 199242,
-      "name": "Garder Le Sourire",
-      "url": "https://open.spotify.com/track/3AEzJ4yLoVJy7j605Qggwz"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "adieux",
-        "url": "https://open.spotify.com/album/4LsxfNvGLLSgzyYKRCL8F3"
-      },
-      "artists": [
-        {
-          "name": "Louve",
-          "url": "https://open.spotify.com/artist/3x5sBirhNbWXVt1DwivDOI"
-        }
-      ],
-      "duration_ms": 224026,
-      "name": "laplusbelle",
-      "url": "https://open.spotify.com/track/3ug44QAFhK4BA1OpPjg6Rb"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "en boucle",
-        "url": "https://open.spotify.com/album/3ILVwygB9g5ep0R6Q55S43"
-      },
-      "artists": [
-        {
-          "name": "sutus",
-          "url": "https://open.spotify.com/artist/2zhKldgogbxkvmfN5HbNaO"
-        }
-      ],
-      "duration_ms": 175886,
-      "name": "en boucle",
-      "url": "https://open.spotify.com/track/1yRXXXP6YtzTkl8wYm55xc"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "Say Hi",
-        "url": "https://open.spotify.com/album/0MRQbz0CqCOeC7soHfy8Ai"
-      },
-      "artists": [
-        {
-          "name": "Jeanne Added",
-          "url": "https://open.spotify.com/artist/5TEGxYftTkeKmLXkZjHNUE"
-        }
-      ],
-      "duration_ms": 231665,
-      "name": "Say Hi",
-      "url": "https://open.spotify.com/track/0XtWqGX9BQuefHIFCYVyeX"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "DES PRESSIONS DE STAR #0",
-        "url": "https://open.spotify.com/album/0KTbruDImtgZ2pjGxERABb"
-      },
-      "artists": [
-        {
-          "name": "AYMCE",
-          "url": "https://open.spotify.com/artist/1ovoVBIGwzatbn4eJuyJcv"
+          "name": "Magie!",
+          "url": "https://open.spotify.com/artist/7BlcvzEYew2s6wm9QkOrc8"
         },
         {
-          "name": "PINKY",
-          "url": "https://open.spotify.com/artist/6TF8edpxRiFN2W8ohVzN3U"
+          "name": "Veridis Project",
+          "url": "https://open.spotify.com/artist/1JcJ1nR9qZhx2GCX0MM8Up"
         }
       ],
-      "duration_ms": 209804,
-      "name": "TOMB\u00c9",
-      "url": "https://open.spotify.com/track/0b1nPA8ukVrE1SecPpaCu3"
+      "duration_ms": 183092,
+      "name": "revenir ici",
+      "url": "https://open.spotify.com/track/2sMCy02j5zFjdOPZdPJYWV"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "pire que \u00e7a",
-        "url": "https://open.spotify.com/album/7zSOqEekmYszbgumDjBk8G"
-      },
-      "artists": [
-        {
-          "name": "Epal",
-          "url": "https://open.spotify.com/artist/1yAAfCWSrvLmtqH2MlnQE8"
-        }
-      ],
-      "duration_ms": 185907,
-      "name": "pire que \u00e7a",
-      "url": "https://open.spotify.com/track/64Ambv9fsz9RRYH4Q5hd4e"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
         "url": "https://open.spotify.com/album/5FsnPofMkq7TD7HisPhyfc"
@@ -417,23 +269,171 @@
       "url": "https://open.spotify.com/track/34OUEUW1n3eF0lYXpRA3Hv"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
-        "name": "Le + beau des hasards",
-        "url": "https://open.spotify.com/album/3Gr56HY8VFrnJ1g3hJh4X7"
+        "name": "Haut les coeurs",
+        "url": "https://open.spotify.com/album/5aRffcAZHnv4CPWraXx5df"
       },
       "artists": [
         {
-          "name": "Samson",
-          "url": "https://open.spotify.com/artist/77iNi69gKE9UE8S8XobyOO"
+          "name": "Odezenne",
+          "url": "https://open.spotify.com/artist/1FiWBzw15KbR9amOb1Xnxp"
         }
       ],
-      "duration_ms": 176640,
-      "name": "Le + beau des hasards",
-      "url": "https://open.spotify.com/track/3F5j88H0YRf1oBbtp9R6Et"
+      "duration_ms": 164671,
+      "name": "Haut les coeurs",
+      "url": "https://open.spotify.com/track/0RrmsXizeEIflVVPpjvJRe"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "Mesdames, Messieurs !!",
+        "url": "https://open.spotify.com/album/4ggyDTNZsJ4Xb6y8R1kPjv"
+      },
+      "artists": [
+        {
+          "name": "Sam Sauvage",
+          "url": "https://open.spotify.com/artist/1tlWl5ltF7CudnGGjF96KL"
+        }
+      ],
+      "duration_ms": 199242,
+      "name": "Garder Le Sourire",
+      "url": "https://open.spotify.com/track/3AEzJ4yLoVJy7j605Qggwz"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "paranoid/caravage",
+        "url": "https://open.spotify.com/album/1lUN8O9ZxMLxzqRhINS6rB"
+      },
+      "artists": [
+        {
+          "name": "beau d\u00e9cor",
+          "url": "https://open.spotify.com/artist/3quniBq1MWtPBHzTWQ4TyH"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "paranoid",
+      "url": "https://open.spotify.com/track/4kzhE9KeajGkFUTRSWuGo3"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "disque dur",
+        "url": "https://open.spotify.com/album/6vhC77UmydGZU2BJM7Rg5r"
+      },
+      "artists": [
+        {
+          "name": "emma bergmann",
+          "url": "https://open.spotify.com/artist/3gVhN8wuf94KtCRlmmkK2F"
+        }
+      ],
+      "duration_ms": 190576,
+      "name": "SAGE",
+      "url": "https://open.spotify.com/track/2Y2AM1c3d3S6XzLeUG2Grh"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "Le printemps prochain",
+        "url": "https://open.spotify.com/album/2HvpuS2RUzy8phOdRAyI7v"
+      },
+      "artists": [
+        {
+          "name": "Leila Lachterman",
+          "url": "https://open.spotify.com/artist/0BGUI2bNrW2XeDvxQBPqGT"
+        }
+      ],
+      "duration_ms": 244746,
+      "name": "Le printemps prochain",
+      "url": "https://open.spotify.com/track/6VNuvCZ5XzSwHvPorXQyyG"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "Le soleil brille sans nous",
+        "url": "https://open.spotify.com/album/4M6TzFEllBrF1zCl4oDpoA"
+      },
+      "artists": [
+        {
+          "name": "Errel",
+          "url": "https://open.spotify.com/artist/1EjeoMggzR3boaMpB1ZhpV"
+        }
+      ],
+      "duration_ms": 156923,
+      "name": "Le soleil brille sans nous",
+      "url": "https://open.spotify.com/track/25KAnAUnANMpu3lTdKYtXw"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "adieux",
+        "url": "https://open.spotify.com/album/4LsxfNvGLLSgzyYKRCL8F3"
+      },
+      "artists": [
+        {
+          "name": "Louve",
+          "url": "https://open.spotify.com/artist/3x5sBirhNbWXVt1DwivDOI"
+        }
+      ],
+      "duration_ms": 224026,
+      "name": "laplusbelle",
+      "url": "https://open.spotify.com/track/3ug44QAFhK4BA1OpPjg6Rb"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "en boucle",
+        "url": "https://open.spotify.com/album/3ILVwygB9g5ep0R6Q55S43"
+      },
+      "artists": [
+        {
+          "name": "sutus",
+          "url": "https://open.spotify.com/artist/2zhKldgogbxkvmfN5HbNaO"
+        }
+      ],
+      "duration_ms": 175886,
+      "name": "en boucle",
+      "url": "https://open.spotify.com/track/1yRXXXP6YtzTkl8wYm55xc"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "DES PRESSIONS DE STAR #0",
+        "url": "https://open.spotify.com/album/0KTbruDImtgZ2pjGxERABb"
+      },
+      "artists": [
+        {
+          "name": "AYMCE",
+          "url": "https://open.spotify.com/artist/1ovoVBIGwzatbn4eJuyJcv"
+        },
+        {
+          "name": "PINKY",
+          "url": "https://open.spotify.com/artist/6TF8edpxRiFN2W8ohVzN3U"
+        }
+      ],
+      "duration_ms": 209804,
+      "name": "TOMB\u00c9",
+      "url": "https://open.spotify.com/track/0b1nPA8ukVrE1SecPpaCu3"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "pire que \u00e7a",
+        "url": "https://open.spotify.com/album/7zSOqEekmYszbgumDjBk8G"
+      },
+      "artists": [
+        {
+          "name": "Epal",
+          "url": "https://open.spotify.com/artist/1yAAfCWSrvLmtqH2MlnQE8"
+        }
+      ],
+      "duration_ms": 185907,
+      "name": "pire que \u00e7a",
+      "url": "https://open.spotify.com/track/64Ambv9fsz9RRYH4Q5hd4e"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "Cayenne",
         "url": "https://open.spotify.com/album/6geuAb0FDJInjjwPcIDI1r"
@@ -449,7 +449,7 @@
       "url": "https://open.spotify.com/track/0DO7v4CyK57TKT4y4ll5OQ"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "RATER SA VIE!",
         "url": "https://open.spotify.com/album/1Kg5lxxXk7J5XlzKcKS0SD"
@@ -465,23 +465,7 @@
       "url": "https://open.spotify.com/track/7Jda0fml04dtBGnm3w4Zqd"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "Paolo",
-        "url": "https://open.spotify.com/album/7nl8l63P2fqRVtvJb0UM2G"
-      },
-      "artists": [
-        {
-          "name": "Hotel Blue",
-          "url": "https://open.spotify.com/artist/21hEqhG1BY1ZNg9chrijgp"
-        }
-      ],
-      "duration_ms": 139746,
-      "name": "Tout donner",
-      "url": "https://open.spotify.com/track/0dVDB7he251aHjIp2OeCdG"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "les veines du gueush",
         "url": "https://open.spotify.com/album/0snthMRbNrEZoKbGpksX10"
@@ -497,7 +481,7 @@
       "url": "https://open.spotify.com/track/2QPbEUIuHBiWVMsaQbaWtz"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "cry_baby",
         "url": "https://open.spotify.com/album/6rnxZLBYUNEsyCMsoWXehp"
@@ -517,7 +501,23 @@
       "url": "https://open.spotify.com/track/6ay0TPimoYbapVuEz04uBS"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "Surcharge",
+        "url": "https://open.spotify.com/album/11Amu1QXdeeIATCXBDk4Q4"
+      },
+      "artists": [
+        {
+          "name": "Colours in the Street",
+          "url": "https://open.spotify.com/artist/3zlipWQdlIaSD0UytEUeO0"
+        }
+      ],
+      "duration_ms": 219093,
+      "name": "Surcharge",
+      "url": "https://open.spotify.com/track/0FQgvLPqadZ74lBQobRRzm"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "COL\u00c8RE B\u00c9TON",
         "url": "https://open.spotify.com/album/4gbPXvWyiKHcwUpXqvdsbC"
@@ -537,7 +537,23 @@
       "url": "https://open.spotify.com/track/6y4BWKRQkHYBDYHmMFzjyK"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "Paolo",
+        "url": "https://open.spotify.com/album/7nl8l63P2fqRVtvJb0UM2G"
+      },
+      "artists": [
+        {
+          "name": "Hotel Blue",
+          "url": "https://open.spotify.com/artist/21hEqhG1BY1ZNg9chrijgp"
+        }
+      ],
+      "duration_ms": 139746,
+      "name": "Tout donner",
+      "url": "https://open.spotify.com/track/0dVDB7he251aHjIp2OeCdG"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "Unmiracle",
         "url": "https://open.spotify.com/album/1jyf2NrGIafTZcQADpKjsH"
@@ -553,7 +569,7 @@
       "url": "https://open.spotify.com/track/6ycCUfP3So8qkTKalt5prH"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "it was not just a kiss",
         "url": "https://open.spotify.com/album/4hInY0UVMsMNJsAxj53lBe"
@@ -569,7 +585,7 @@
       "url": "https://open.spotify.com/track/1F2wxCBOZEKN7Ft5oy5Z9x"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "Le plus beau jour de ma vie",
         "url": "https://open.spotify.com/album/3CRHAeHEtjNlX2lvCa1y5Z"
@@ -585,7 +601,7 @@
       "url": "https://open.spotify.com/track/6MpbColoQk3i90UokioKUn"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "Tout ralentir",
         "url": "https://open.spotify.com/album/1YczmLutWmjdNjdC8BdwkU"
@@ -601,7 +617,7 @@
       "url": "https://open.spotify.com/track/1l0c1grHYPscwosdnYcJN6"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "La vie d'apr\u00e8s",
         "url": "https://open.spotify.com/album/2vMcD3Au2syoHlfiMq3Izn"
@@ -617,7 +633,7 @@
       "url": "https://open.spotify.com/track/6PdhTgyjpI8aMpYmQSxJfG"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "Bonsoir Stanislas",
         "url": "https://open.spotify.com/album/5ZVYJHqZAfUgJnYP7WytWp"
@@ -633,7 +649,23 @@
       "url": "https://open.spotify.com/track/6md5uckie7JrAhfDl4tunU"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "POPSTAR SPEEDRUN",
+        "url": "https://open.spotify.com/album/1EwKqpFKt6xXSWLKSGVgFB"
+      },
+      "artists": [
+        {
+          "name": "TH\u00c9A",
+          "url": "https://open.spotify.com/artist/6GGkEuZHoNpJsKYNZml2gL"
+        }
+      ],
+      "duration_ms": 175600,
+      "name": "Tout s'en va",
+      "url": "https://open.spotify.com/track/6mpBA9CQfJs7g16DjTya0A"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "Chewing-gum",
         "url": "https://open.spotify.com/album/2q3U20QVGOrkmusa1Ixjm3"
@@ -649,7 +681,7 @@
       "url": "https://open.spotify.com/track/58s8BFKyaRCVyFQWDG2zDU"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "KIDDO",
         "url": "https://open.spotify.com/album/0pQnU9BxBs3qJmFY6jwmjF"
@@ -665,7 +697,7 @@
       "url": "https://open.spotify.com/track/2WIPxlExvwDspZNcFqic6Q"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "Enfant de star",
         "url": "https://open.spotify.com/album/2UaHiSdoYz8VYk7LMHs4Xr"
@@ -681,7 +713,7 @@
       "url": "https://open.spotify.com/track/3297XenMYECnJdBQFIp5LS"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "For\u00eat sous-marine",
         "url": "https://open.spotify.com/album/3q7ErANCZqgPnDiFWVY0On"
@@ -705,7 +737,7 @@
       "url": "https://open.spotify.com/track/2jyCff8V3wi6ULvPLVP8kQ"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "GALAXIE",
         "url": "https://open.spotify.com/album/7xjCbT9paM6SSptoyVC3Gq"
@@ -725,39 +757,7 @@
       "url": "https://open.spotify.com/track/6xWmyRfrROFY0RvS8F2BOm"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "les avis",
-        "url": "https://open.spotify.com/album/5cYDpMZoijhv5qiknimyvi"
-      },
-      "artists": [
-        {
-          "name": "Spider ZED",
-          "url": "https://open.spotify.com/artist/4kAzmAcboZ0F6bCCb4jj8I"
-        }
-      ],
-      "duration_ms": 118629,
-      "name": "les avis",
-      "url": "https://open.spotify.com/track/5onrNrMHrx84uZOFQzjzun"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
-      "album": {
-        "name": "POPSTAR SPEEDRUN",
-        "url": "https://open.spotify.com/album/1EwKqpFKt6xXSWLKSGVgFB"
-      },
-      "artists": [
-        {
-          "name": "TH\u00c9A",
-          "url": "https://open.spotify.com/artist/6GGkEuZHoNpJsKYNZml2gL"
-        }
-      ],
-      "duration_ms": 175600,
-      "name": "Tout s'en va",
-      "url": "https://open.spotify.com/track/6mpBA9CQfJs7g16DjTya0A"
-    },
-    {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "brise mes cha\u00eenes",
         "url": "https://open.spotify.com/album/2p4qjzmqaqOC3PGNKgsK2o"
@@ -773,7 +773,23 @@
       "url": "https://open.spotify.com/track/5fDTQFB483DFojtZI0odTD"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
+      "album": {
+        "name": "L'inconscience de la mer",
+        "url": "https://open.spotify.com/album/6j7cjZrdf3d3Pdx6LHcNKZ"
+      },
+      "artists": [
+        {
+          "name": "La Foudre",
+          "url": "https://open.spotify.com/artist/6BaPvVeHpgRiJPxj0OfFbg"
+        }
+      ],
+      "duration_ms": 208000,
+      "name": "L'inconscience de la mer",
+      "url": "https://open.spotify.com/track/3OKveSrqgOY2FBz9Jff24n"
+    },
+    {
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "CRUSH",
         "url": "https://open.spotify.com/album/7fG1tEw3OQO72MlpXYGg0N"
@@ -789,7 +805,7 @@
       "url": "https://open.spotify.com/track/0dVoqYFf3UPnA0LL1Mrqeq"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "Footlocker",
         "url": "https://open.spotify.com/album/4yTCp7DJtIcO2ZF1htgunZ"
@@ -805,7 +821,7 @@
       "url": "https://open.spotify.com/track/4gwH0MMjZN2k2HdjMYM522"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
         "name": "qui es-tu (pour de vrai) ?",
         "url": "https://open.spotify.com/album/5Rd8KY6vAN3iVuf2yvJJPN"
@@ -821,20 +837,20 @@
       "url": "https://open.spotify.com/track/50a2na7jfYRMMaTk27H00T"
     },
     {
-      "added_at": "2026-12-10 23:01:01",
+      "added_at": "2026-12-17 23:01:48",
       "album": {
-        "name": "L'inconscience de la mer",
-        "url": "https://open.spotify.com/album/6j7cjZrdf3d3Pdx6LHcNKZ"
+        "name": "les avis",
+        "url": "https://open.spotify.com/album/5cYDpMZoijhv5qiknimyvi"
       },
       "artists": [
         {
-          "name": "La Foudre",
-          "url": "https://open.spotify.com/artist/6BaPvVeHpgRiJPxj0OfFbg"
+          "name": "Spider ZED",
+          "url": "https://open.spotify.com/artist/4kAzmAcboZ0F6bCCb4jj8I"
         }
       ],
-      "duration_ms": 208000,
-      "name": "L'inconscience de la mer",
-      "url": "https://open.spotify.com/track/3OKveSrqgOY2FBz9Jff24n"
+      "duration_ms": 118629,
+      "name": "les avis",
+      "url": "https://open.spotify.com/track/5onrNrMHrx84uZOFQzjzun"
     }
   ],
   "unique_name": "Courant Alternatif",

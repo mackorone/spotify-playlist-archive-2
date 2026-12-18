@@ -106,7 +106,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 158377,
       "name": "A time for reflection",
       "url": "https://open.spotify.com/track/3cXEpiu23aVhc38L78Rlii"
@@ -358,7 +358,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 135000,
       "name": "Almost There",
       "url": "https://open.spotify.com/track/2F0YWBc1F5Os1gyHkunW0Q"
@@ -1690,7 +1690,7 @@
       ],
       "date_added": "2025-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 157250,
       "name": "consolation",
       "url": "https://open.spotify.com/track/4wjEcvWf8ynGLJDxFTG7sZ"
@@ -2237,6 +2237,24 @@
     },
     {
       "album": {
+        "name": "Endless Becoming",
+        "url": "https://open.spotify.com/album/0w2D5AyRSV5ewVwrQPNt3V"
+      },
+      "artists": [
+        {
+          "name": "Oscar Latreux",
+          "url": "https://open.spotify.com/artist/3sdfC805aK4OSRQ5YdlDLK"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144500,
+      "name": "Endless Becoming",
+      "url": "https://open.spotify.com/track/5zVixh702Me6aLbw3cabYS"
+    },
+    {
+      "album": {
         "name": "Endless Sky",
         "url": "https://open.spotify.com/album/6dSr4FlZ4WECgPfS3KKtoo"
       },
@@ -2482,7 +2500,7 @@
       ],
       "date_added": "2023-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 131106,
       "name": "Faith",
       "url": "https://open.spotify.com/track/5FR4qwfIZJu9sUBjR77l99"
@@ -2518,7 +2536,7 @@
       ],
       "date_added": "2025-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 153307,
       "name": "fall",
       "url": "https://open.spotify.com/track/5AIzxuiHKnMgvodH57KZoZ"
@@ -2680,7 +2698,7 @@
       ],
       "date_added": "2023-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 142795,
       "name": "flowers in the dark 432 Hz - Piano",
       "url": "https://open.spotify.com/track/0bSx5lXmQ7SK49tUbCmF3W"
@@ -3922,7 +3940,7 @@
       ],
       "date_added": "2025-03-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 148000,
       "name": "Layer by layer",
       "url": "https://open.spotify.com/track/02oxF7V7v7PpAvxvOEyUZ8"
@@ -4186,7 +4204,7 @@
       ],
       "date_added": "2025-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 124666,
       "name": "Lost",
       "url": "https://open.spotify.com/track/3DXpfTvTezTECh3a3qjjiD"
@@ -4258,7 +4276,7 @@
       ],
       "date_added": "2024-04-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 156926,
       "name": "Lugnet",
       "url": "https://open.spotify.com/track/46OXgRHwhmmMt9aqxTEFIn"
@@ -4546,7 +4564,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 171550,
       "name": "Mirage",
       "url": "https://open.spotify.com/track/7H7htG1WiHeKfwjfDMZQEW"
@@ -4816,7 +4834,7 @@
       ],
       "date_added": "2025-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 142750,
       "name": "Morning Air",
       "url": "https://open.spotify.com/track/3OBY3W6mswHynJt9tx3vjM"
@@ -5144,7 +5162,7 @@
       ],
       "date_added": "2023-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 149600,
       "name": "Noir et Blanc",
       "url": "https://open.spotify.com/track/043N3wUhBlPT5otTLE0kIz"
@@ -5832,7 +5850,7 @@
       ],
       "date_added": "2025-04-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 144779,
       "name": "Poetic mellow",
       "url": "https://open.spotify.com/track/0evsZyYMlyqbw3mwSCmF2S"
@@ -6538,7 +6556,7 @@
       ],
       "date_added": "2024-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 144000,
       "name": "Serenety Walz",
       "url": "https://open.spotify.com/track/4Iq7gulJD0YiUUyZAbeZ0w"
@@ -7168,7 +7186,7 @@
       ],
       "date_added": "2025-04-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 168000,
       "name": "Stele Cazatoare",
       "url": "https://open.spotify.com/track/5LFakQ9K0IdZMRrBUYNBgz"
@@ -8174,7 +8192,7 @@
       ],
       "date_added": "2023-06-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 153124,
       "name": "Two birds",
       "url": "https://open.spotify.com/track/66s4fv5w7UUF3mF78bsxTX"

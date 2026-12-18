@@ -1,33 +1,13 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 6324,
+  "num_followers": 6325,
   "original_name": "This Is Juliana",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax8xgAAAAACkkJsnm97I2CtPlxeFDpww",
+  "snapshot_id": "ayCDAAAAAAAVWlAUyQXYYngo12WmczMA",
   "tracks": [
-    {
-      "added_at": null,
-      "album": {
-        "name": "El AchanTAdo (Remix)",
-        "url": "https://open.spotify.com/album/2vs4QJKYrE8ZxHUDpxPY5i"
-      },
-      "artists": [
-        {
-          "name": "Juliana",
-          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
-        },
-        {
-          "name": "Maisak",
-          "url": "https://open.spotify.com/artist/6B1hSmaLdOvChinK2Z7gfi"
-        }
-      ],
-      "duration_ms": 228750,
-      "name": "El AchanTAdo - Remix",
-      "url": "https://open.spotify.com/track/5YKsiTtkYljrMq72j12vad"
-    },
     {
       "added_at": null,
       "album": {
@@ -47,6 +27,26 @@
       "duration_ms": 153087,
       "name": "Bendito",
       "url": "https://open.spotify.com/track/1MvzjfVnm4GkLZ8rZWNnfU"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "El AchanTAdo (Remix)",
+        "url": "https://open.spotify.com/album/2vs4QJKYrE8ZxHUDpxPY5i"
+      },
+      "artists": [
+        {
+          "name": "Juliana",
+          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
+        },
+        {
+          "name": "Maisak",
+          "url": "https://open.spotify.com/artist/6B1hSmaLdOvChinK2Z7gfi"
+        }
+      ],
+      "duration_ms": 228750,
+      "name": "El AchanTAdo - Remix",
+      "url": "https://open.spotify.com/track/5YKsiTtkYljrMq72j12vad"
     },
     {
       "added_at": null,
@@ -559,6 +559,34 @@
     {
       "added_at": null,
       "album": {
+        "name": "as\u00f3mate (ISA) [feat. Juliana]",
+        "url": "https://open.spotify.com/album/14UCzrcW0a0TZYezzYGh72"
+      },
+      "artists": [
+        {
+          "name": "Criss & Ronny",
+          "url": "https://open.spotify.com/artist/04byNS8WxNRTr1Fy2oQPrq"
+        },
+        {
+          "name": "Yera",
+          "url": "https://open.spotify.com/artist/1vrahybrKylgwkjhbmOz94"
+        },
+        {
+          "name": "Komadre Bullerengue",
+          "url": "https://open.spotify.com/artist/7jbaxd7Tws7sew21pe7aqs"
+        },
+        {
+          "name": "Juliana",
+          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
+        }
+      ],
+      "duration_ms": 149217,
+      "name": "as\u00f3mate (ISA) [feat. Juliana]",
+      "url": "https://open.spotify.com/track/3cwSHqCw3B6AgeboiDjews"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Cometa Feat. Daniela Calle (En Vivo)",
         "url": "https://open.spotify.com/album/0hR2l1PUKrem5AbwJc9EJY"
       },
@@ -579,22 +607,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Narices Fr\u00edas",
-        "url": "https://open.spotify.com/album/6y3zWGWXhoSPtMWC7b3C7Q"
-      },
-      "artists": [
-        {
-          "name": "Juliana",
-          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
-        }
-      ],
-      "duration_ms": 303088,
-      "name": "Narices Fr\u00edas",
-      "url": "https://open.spotify.com/track/5SqOzL7GvRCJWTBmY7Kvvz"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Mar Adentro",
         "url": "https://open.spotify.com/album/0Tpibq09sH4zxMhEykvXlo"
       },
@@ -607,6 +619,22 @@
       "duration_ms": 171000,
       "name": "Submarino",
       "url": "https://open.spotify.com/track/458HEdjsqtvw5x7QXmFNL6"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Narices Fr\u00edas",
+        "url": "https://open.spotify.com/album/6y3zWGWXhoSPtMWC7b3C7Q"
+      },
+      "artists": [
+        {
+          "name": "Juliana",
+          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
+        }
+      ],
+      "duration_ms": 303088,
+      "name": "Narices Fr\u00edas",
+      "url": "https://open.spotify.com/track/5SqOzL7GvRCJWTBmY7Kvvz"
     },
     {
       "added_at": null,
@@ -647,34 +675,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "as\u00f3mate (ISA) [feat. Juliana]",
-        "url": "https://open.spotify.com/album/14UCzrcW0a0TZYezzYGh72"
-      },
-      "artists": [
-        {
-          "name": "Criss & Ronny",
-          "url": "https://open.spotify.com/artist/04byNS8WxNRTr1Fy2oQPrq"
-        },
-        {
-          "name": "Yera",
-          "url": "https://open.spotify.com/artist/1vrahybrKylgwkjhbmOz94"
-        },
-        {
-          "name": "Komadre Bullerengue",
-          "url": "https://open.spotify.com/artist/7jbaxd7Tws7sew21pe7aqs"
-        },
-        {
-          "name": "Juliana",
-          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
-        }
-      ],
-      "duration_ms": 149217,
-      "name": "as\u00f3mate (ISA) [feat. Juliana]",
-      "url": "https://open.spotify.com/track/3cwSHqCw3B6AgeboiDjews"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "A Mala Hora",
         "url": "https://open.spotify.com/album/34TloCPADxqF8R3otAHRA6"
       },
@@ -695,22 +695,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "DOS DOS DOS",
-        "url": "https://open.spotify.com/album/0mND2TIOaPmbkchdyu59TP"
-      },
-      "artists": [
-        {
-          "name": "Juliana",
-          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
-        }
-      ],
-      "duration_ms": 197620,
-      "name": "Mujer Desastre",
-      "url": "https://open.spotify.com/track/2abH8STrNnJuYjQBZN0Ggb"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Si Dios Perdona",
         "url": "https://open.spotify.com/album/70fClqkoidHfZivofJHZmc"
       },
@@ -727,6 +711,22 @@
       "duration_ms": 180748,
       "name": "Si Dios Perdona",
       "url": "https://open.spotify.com/track/1RtvzGGRmDnATLCd3HrTFT"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "DOS DOS DOS",
+        "url": "https://open.spotify.com/album/0mND2TIOaPmbkchdyu59TP"
+      },
+      "artists": [
+        {
+          "name": "Juliana",
+          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
+        }
+      ],
+      "duration_ms": 197620,
+      "name": "Mujer Desastre",
+      "url": "https://open.spotify.com/track/2abH8STrNnJuYjQBZN0Ggb"
     },
     {
       "added_at": null,

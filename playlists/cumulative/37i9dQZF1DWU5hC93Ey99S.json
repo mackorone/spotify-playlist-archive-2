@@ -4068,7 +4068,7 @@
       ],
       "date_added": "2025-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 229411,
       "name": "Dear Friend",
       "url": "https://open.spotify.com/track/2s2l6JSOu3UveEzIEQdOx4"
@@ -5884,6 +5884,32 @@
       "duration_ms": 193562,
       "name": "Feel You In Love",
       "url": "https://open.spotify.com/track/1HSlSne8NSLQIqZMIs97AI"
+    },
+    {
+      "album": {
+        "name": "Feelin You (Remixes)",
+        "url": "https://open.spotify.com/album/0fK1Fz1BATi4rpxF5oUMP8"
+      },
+      "artists": [
+        {
+          "name": "Cosmo's Midnight",
+          "url": "https://open.spotify.com/artist/4VivsO1n4n2Mi2Btyb5gfL"
+        },
+        {
+          "name": "Sofia D'Angelo",
+          "url": "https://open.spotify.com/artist/4dZ7XqXL0hD6rSIkUs11b5"
+        },
+        {
+          "name": "Soul Wun",
+          "url": "https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204546,
+      "name": "Feelin You - Soul Wun Remix",
+      "url": "https://open.spotify.com/track/0XGVvjxgWQqB8fIR7Dopfr"
     },
     {
       "album": {
@@ -13452,7 +13478,7 @@
       ],
       "date_added": "2025-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 180956,
       "name": "Naive",
       "url": "https://open.spotify.com/track/0XYjFOhn4vchGIuDkQdk4D"
@@ -19035,6 +19061,24 @@
     },
     {
       "album": {
+        "name": "Sunrise",
+        "url": "https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY"
+      },
+      "artists": [
+        {
+          "name": "Swimming Paul",
+          "url": "https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215086,
+      "name": "Sunrise",
+      "url": "https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs"
+    },
+    {
+      "album": {
         "name": "Sunshine",
         "url": "https://open.spotify.com/album/08K52DkbBPpPB1YZqEt8yi"
       },
@@ -19184,6 +19228,24 @@
       "duration_ms": 265611,
       "name": "Swelter",
       "url": "https://open.spotify.com/track/6it7E8OADgdkcacQHOYqN7"
+    },
+    {
+      "album": {
+        "name": "Take A Chance",
+        "url": "https://open.spotify.com/album/6wZuPaEuRqs83aZzWAtrLw"
+      },
+      "artists": [
+        {
+          "name": "Mattilo",
+          "url": "https://open.spotify.com/artist/7gAYkHRXnXtaZk4QMJ5kJC"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208597,
+      "name": "Take A Chance",
+      "url": "https://open.spotify.com/track/7FYtM25FxXEsTk9rMQzw23"
     },
     {
       "album": {
@@ -21352,7 +21414,7 @@
       ],
       "date_added": "2025-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 217605,
       "name": "Veil - Edit",
       "url": "https://open.spotify.com/track/1R0ufKhSTgKWhsEAVFoJMJ"

@@ -4,7 +4,7 @@
 
 > Intersection of R&B and afrobeats\. Cover: Bien and Muni Long
 
-679 songs - 1 day 11 hr 24 min
+680 songs - 1 day 11 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -555,6 +555,7 @@
 | [Somebody Like You](https://open.spotify.com/track/0dEnWro42n8g51OVojqFSX) | [Lojay](https://open.spotify.com/artist/3ONGmday8YN8AkbsRk01iL) | [Somebody Like You](https://open.spotify.com/album/4SOJzMweqeghqe8UzKl4Om) | 2:53 | 2025-02-21 | 2026-03-20 |
 | [Somebody's Daughter](https://open.spotify.com/track/2Wx7nu8Bz9Aw5IvoRGXAuX) | [Ywaya Tajiri](https://open.spotify.com/artist/6wf9RfrBquBd6Galoe5oQE) | [Somebody's Daughter](https://open.spotify.com/album/4j7sVVrEg5X31to9IxWDIC) | 2:30 | 2026-10-16 |  |
 | [Somebody’s Son \(Ft Brandy\)](https://open.spotify.com/track/3Z9B9GQ2fFx4IRCG8bbWys) | [Tiwa Savage](https://open.spotify.com/artist/1hNaHKp2Za5YdOAG0WnRbc), [Brandy](https://open.spotify.com/artist/05oH07COxkXKIMt6mIPRee) | [Water & Garri](https://open.spotify.com/album/4kaFvICfRtvFJawQ6p7VSW) | 3:38 | 2021-08-20 | 2023-04-28 |
+| [Something Good](https://open.spotify.com/track/0Y0ORZkcNj3bCdC7VPk9IP) | [Obongjayar](https://open.spotify.com/artist/6l7R1jntPahGxwJt7Tky8h), [Ayra Starr](https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq), [Children of Blood and Bone \(Original Motion Picture Soundtrack\)](https://open.spotify.com/artist/3MZ6lG1KXPRbhjCuAxGr0x) | [Something Good](https://open.spotify.com/album/5zCmbgr18xJ0S4bVGgAHRw) | 3:56 | 2026-12-18 |  |
 | [Something In Between](https://open.spotify.com/track/1qDz5NiUD1smerTp0bg6hA) | [Xenia Manasseh](https://open.spotify.com/artist/2J4IvVbi2h1wB2A0p5kd86), [Maali](https://open.spotify.com/artist/0Bw2d3PrLLqnor0Y9tt9vk), [Hendrick Sam](https://open.spotify.com/artist/3JCq2a0rntSwS9gtnhfNO9) | [NBO ‘X’ PRESS](https://open.spotify.com/album/6czwEju8FIEBB8PMMuzpl8) | 3:48 | 2026-11-13 |  |
 | [Something In Your Love](https://open.spotify.com/track/2ZJbSKRHurdJztjNLM57bS) | [Samzii](https://open.spotify.com/artist/2rIRdcRrB9NuzFNWZtIdLb) | [Something In Your Love](https://open.spotify.com/album/2cceY9LoDKnZBaely8PW7D) | 3:05 | 2026-08-14 | 2026-08-18 |
 | [Speak Up](https://open.spotify.com/track/45974CiXdsg3UK6cvgmbOv) | [Johnny Drille](https://open.spotify.com/artist/4f8vvLN5Rt3WszqOqVR9e9), [Lojay](https://open.spotify.com/artist/3ONGmday8YN8AkbsRk01iL) | [Before The Morning Light](https://open.spotify.com/album/2ReT5MpfcBcllICauo5NNr) | 3:13 | 2026-05-15 | 2026-11-20 |

@@ -1,13 +1,73 @@
 {
   "description": "New dance music from Deep House to Future Rave. Refreshed Friday by Spinnin' Records. Check <a href=\"https://open.spotify.com/playlist/4173ENNA5eMzHrz9pipvxI?si=73c055caebc04ae5\">Spinnin' Records Brand New</a> for the latest Spinnin' releases.  Cover:  Alok",
-  "num_followers": 31247,
+  "num_followers": 31248,
   "original_name": "New Dance Music Friday",
   "owner": {
     "name": "Spinnin\u2019 Records",
     "url": "https://open.spotify.com/user/spinninrecordsofficial"
   },
-  "snapshot_id": "AAAxkI0CqjOwV3Q6gnJRkU4p27rqnvAa",
+  "snapshot_id": "AAAxlsazpQ7IP9PAPbSFxVmvp09KnAFn",
   "tracks": [
+    {
+      "added_at": "2026-12-17 23:00:10",
+      "album": {
+        "name": "Into The Rhythm",
+        "url": "https://open.spotify.com/album/7tDEoNQeb0rqG8ImvPHKlR"
+      },
+      "artists": [
+        {
+          "name": "Pablo Aristimu\u00f1o",
+          "url": "https://open.spotify.com/artist/5ZJcLDAlidHV1DvhdenGSI"
+        },
+        {
+          "name": "Jocelyn Enriquez",
+          "url": "https://open.spotify.com/artist/5hgxMFtaWAhh6LDHdVBZLB"
+        }
+      ],
+      "duration_ms": 221842,
+      "name": "Into The Rhythm",
+      "url": "https://open.spotify.com/track/5DU72zbTeun2LBUA30vSdp"
+    },
+    {
+      "added_at": "2026-12-17 23:00:11",
+      "album": {
+        "name": "Shawty (Low Low Low)",
+        "url": "https://open.spotify.com/album/5lWyDlirGE61IGNLlcFZpB"
+      },
+      "artists": [
+        {
+          "name": "Alok",
+          "url": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W"
+        },
+        {
+          "name": "Cat Dealers",
+          "url": "https://open.spotify.com/artist/3q2dSq7VZnj8TmoJUyRm40"
+        }
+      ],
+      "duration_ms": 162461,
+      "name": "Shawty (Low Low Low)",
+      "url": "https://open.spotify.com/track/2ibJ6flKUxJ8AoioPsCCAB"
+    },
+    {
+      "added_at": "2026-12-17 23:00:12",
+      "album": {
+        "name": "Gimme That Shit Hard",
+        "url": "https://open.spotify.com/album/5tT6Kizc91isLspJ4qH5Ql"
+      },
+      "artists": [
+        {
+          "name": "David Guetta",
+          "url": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
+        },
+        {
+          "name": "Seth Hills",
+          "url": "https://open.spotify.com/artist/5nFt7a5Du2MkdAr1KniXh7"
+        }
+      ],
+      "duration_ms": 159692,
+      "name": "Gimme That Shit Hard",
+      "url": "https://open.spotify.com/track/2Ohskq0R4SmM7PgF3o2BwO"
+    },
     {
       "added_at": "2026-12-10 23:25:15",
       "album": {
@@ -63,6 +123,58 @@
       "duration_ms": 246075,
       "name": "Rauch",
       "url": "https://open.spotify.com/track/5Eqq5cZHkHQN8vcDJ83oRa"
+    },
+    {
+      "added_at": "2026-12-17 23:00:27",
+      "album": {
+        "name": "Love Takes Me Higher",
+        "url": "https://open.spotify.com/album/1uADgYg57nsOeILg6NkwZX"
+      },
+      "artists": [
+        {
+          "name": "EMMRSN",
+          "url": "https://open.spotify.com/artist/2GIN1o2hq5XvP7ym42SXlE"
+        }
+      ],
+      "duration_ms": 172394,
+      "name": "Love Takes Me Higher",
+      "url": "https://open.spotify.com/track/5oZA6Bi4wASFc48RM1drFb"
+    },
+    {
+      "added_at": "2026-12-17 23:00:27",
+      "album": {
+        "name": "Vanity",
+        "url": "https://open.spotify.com/album/5ZyKyAwGnuZfjVXGlQPv5S"
+      },
+      "artists": [
+        {
+          "name": "Blasterjaxx",
+          "url": "https://open.spotify.com/artist/37awA8DFCAnCCL7aqYbDnD"
+        }
+      ],
+      "duration_ms": 152000,
+      "name": "Vanity",
+      "url": "https://open.spotify.com/track/0ZdwJhFC85xgVFLNXQR5NR"
+    },
+    {
+      "added_at": "2026-12-17 23:00:28",
+      "album": {
+        "name": "Coming Home (VIP Mix)",
+        "url": "https://open.spotify.com/album/09K9NE9Cp0WBpEcixFXDAt"
+      },
+      "artists": [
+        {
+          "name": "KSHMR",
+          "url": "https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe"
+        },
+        {
+          "name": "RYOS",
+          "url": "https://open.spotify.com/artist/7us9kFadl2fztbHSvlNk6M"
+        }
+      ],
+      "duration_ms": 150000,
+      "name": "Coming Home - VIP Mix",
+      "url": "https://open.spotify.com/track/2rW2IGgbxwdxR9AxmYZdT5"
     },
     {
       "added_at": "2026-12-04 09:21:57",

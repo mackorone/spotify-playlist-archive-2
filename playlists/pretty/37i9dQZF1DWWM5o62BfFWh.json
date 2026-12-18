@@ -1,12 +1,12 @@
 {
   "description": "De Cuba pa'l mundo \ud83c\udde8\ud83c\uddfa Reparto, cubat\u00f3n y m\u00e1s. Cover: Dany Ome & Kevincito El 13",
-  "num_followers": 169522,
+  "num_followers": 169545,
   "original_name": "Hecho en Cuba",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJcWMj3H7qnobNhqNGiGhG2kwtLo",
+  "snapshot_id": "AAAAALiW5dkT5gVI1mhgACdu23BYKI8e",
   "tracks": [
     {
       "added_at": "2026-12-16 23:58:15",
@@ -775,54 +775,6 @@
     {
       "added_at": "2026-12-16 23:58:15",
       "album": {
-        "name": "Vacaciones",
-        "url": "https://open.spotify.com/album/4Uh1g3dBW75BpJLey8PV8j"
-      },
-      "artists": [
-        {
-          "name": "Erick Brian",
-          "url": "https://open.spotify.com/artist/4tSDK2ySq41vxwERzxVRZH"
-        },
-        {
-          "name": "Rey Tony",
-          "url": "https://open.spotify.com/artist/7o5F7ecSmTFTIt9lrDtB0l"
-        },
-        {
-          "name": "Helabusador",
-          "url": "https://open.spotify.com/artist/43FkTZ35A6B7miP8a5AlPX"
-        },
-        {
-          "name": "Ernesto Losa",
-          "url": "https://open.spotify.com/artist/74nlOfeYl09FVGJdX396zS"
-        }
-      ],
-      "duration_ms": 157631,
-      "name": "Vacaciones",
-      "url": "https://open.spotify.com/track/3PmJF3vLUXOjJ9c3l3nXgd"
-    },
-    {
-      "added_at": "2026-12-16 23:58:15",
-      "album": {
-        "name": "Tamoarriba",
-        "url": "https://open.spotify.com/album/5VBE3hC5gZeDzlsf1r3I9V"
-      },
-      "artists": [
-        {
-          "name": "Jacob Forever",
-          "url": "https://open.spotify.com/artist/4fCRFHEQgjqakvFgQCliMp"
-        },
-        {
-          "name": "El Chacal",
-          "url": "https://open.spotify.com/artist/1xFn1xod58AGaSZjrxdiXA"
-        }
-      ],
-      "duration_ms": 210228,
-      "name": "Otro Trago",
-      "url": "https://open.spotify.com/track/3LxJkenFqGh29Jvg1MIAAV"
-    },
-    {
-      "added_at": "2026-12-16 23:58:15",
-      "album": {
         "name": "E-Charla",
         "url": "https://open.spotify.com/album/2mDJ4ckYrPXq8leJmFqDHp"
       },
@@ -851,22 +803,22 @@
     {
       "added_at": "2026-12-16 23:58:15",
       "album": {
-        "name": "Todos Los D\u00edas Son Iguales",
-        "url": "https://open.spotify.com/album/1pcciV0T9o0fxVGXiD8Wo9"
+        "name": "Tamoarriba",
+        "url": "https://open.spotify.com/album/5VBE3hC5gZeDzlsf1r3I9V"
       },
       "artists": [
         {
-          "name": "Charly & Johayron",
-          "url": "https://open.spotify.com/artist/2QFzaQjpqjQBtvwZLVMdMG"
+          "name": "Jacob Forever",
+          "url": "https://open.spotify.com/artist/4fCRFHEQgjqakvFgQCliMp"
         },
         {
-          "name": "El Bandolero",
-          "url": "https://open.spotify.com/artist/5bSI7DmMQFvDRkV8RMe2wB"
+          "name": "El Chacal",
+          "url": "https://open.spotify.com/artist/1xFn1xod58AGaSZjrxdiXA"
         }
       ],
-      "duration_ms": 151086,
-      "name": "Sellito y Foto - Prod. by El Bandolero",
-      "url": "https://open.spotify.com/track/2rUc0kMhOMWxCdH1PaTVVr"
+      "duration_ms": 210228,
+      "name": "Otro Trago",
+      "url": "https://open.spotify.com/track/3LxJkenFqGh29Jvg1MIAAV"
     },
     {
       "added_at": "2026-12-16 23:58:15",
@@ -895,6 +847,54 @@
       "duration_ms": 197894,
       "name": "Uff - Prod. by Dj Honda",
       "url": "https://open.spotify.com/track/7tqyxyev63WRu0k3hxbc7p"
+    },
+    {
+      "added_at": "2026-12-16 23:58:15",
+      "album": {
+        "name": "Todos Los D\u00edas Son Iguales",
+        "url": "https://open.spotify.com/album/1pcciV0T9o0fxVGXiD8Wo9"
+      },
+      "artists": [
+        {
+          "name": "Charly & Johayron",
+          "url": "https://open.spotify.com/artist/2QFzaQjpqjQBtvwZLVMdMG"
+        },
+        {
+          "name": "El Bandolero",
+          "url": "https://open.spotify.com/artist/5bSI7DmMQFvDRkV8RMe2wB"
+        }
+      ],
+      "duration_ms": 151086,
+      "name": "Sellito y Foto - Prod. by El Bandolero",
+      "url": "https://open.spotify.com/track/2rUc0kMhOMWxCdH1PaTVVr"
+    },
+    {
+      "added_at": "2026-12-16 23:58:15",
+      "album": {
+        "name": "Vacaciones",
+        "url": "https://open.spotify.com/album/4Uh1g3dBW75BpJLey8PV8j"
+      },
+      "artists": [
+        {
+          "name": "Erick Brian",
+          "url": "https://open.spotify.com/artist/4tSDK2ySq41vxwERzxVRZH"
+        },
+        {
+          "name": "Rey Tony",
+          "url": "https://open.spotify.com/artist/7o5F7ecSmTFTIt9lrDtB0l"
+        },
+        {
+          "name": "Helabusador",
+          "url": "https://open.spotify.com/artist/43FkTZ35A6B7miP8a5AlPX"
+        },
+        {
+          "name": "Ernesto Losa",
+          "url": "https://open.spotify.com/artist/74nlOfeYl09FVGJdX396zS"
+        }
+      ],
+      "duration_ms": 157631,
+      "name": "Vacaciones",
+      "url": "https://open.spotify.com/track/3PmJF3vLUXOjJ9c3l3nXgd"
     },
     {
       "added_at": "2026-12-16 23:58:15",

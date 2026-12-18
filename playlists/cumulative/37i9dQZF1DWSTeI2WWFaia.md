@@ -4,7 +4,7 @@
 
 > Lyrical, lo\-fi, and lowlife raps\. Cover: Westside Gunn
 
-1,017 songs - 2 day 6 hr 39 min
+1,018 songs - 2 day 6 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -591,6 +591,7 @@
 | [Mr\. DeVille](https://open.spotify.com/track/1mI5ZoQrU2ivVK1vsG3kJx) | [Boldy James](https://open.spotify.com/artist/4fpwOzxFRMVGfd197dKIdY) | [Bentayga Genesis](https://open.spotify.com/album/57MGQ6sEJOqvkAXCQjrst0) | 3:07 | 2026-11-14 | 2026-12-11 |
 | [mr\. mellow](https://open.spotify.com/track/3waGvCLsGSHUxCOLIfArZ1) | [Kota the Friend](https://open.spotify.com/artist/2AfU5LYBVCiCtuCCfM7uVX), [Statik Selektah](https://open.spotify.com/artist/5v0XTlB9FqNvfBfnw8n5b0) | [Once In A Blue Moon](https://open.spotify.com/album/3SXOskfMS4s97wcmyirHmF) | 2:47 | 2024-12-13 | 2025-02-08 |
 | [Mr\. Miyagi](https://open.spotify.com/track/3kzsjnSBIQgWHrmdXpUQe2) | [Jayy Grams](https://open.spotify.com/artist/6q8DZBLBYqEUdKZl54sqGd), [Smoke DZA](https://open.spotify.com/artist/3kf0gOpxWtkyeMNJVDQPtd) | [Mr\. Miyagi](https://open.spotify.com/album/6rErVqrK0NASHQsrQXgz0t) | 3:05 | 2021-09-03 | 2022-01-09 |
+| [Mt\. Misery](https://open.spotify.com/track/3hgfBShEtmJN4oqX9cuzRy) | [MIKE](https://open.spotify.com/artist/1wlzPS1hSNrkriIIwLFTmU) | [A Little More \(feat\. Max B\)](https://open.spotify.com/album/1biX23y3HPSwgqo1wt0zlv) | 2:43 | 2026-12-11 |  |
 | [Mtv Traps](https://open.spotify.com/track/2pGq43GlL6XqHIAck7uXh7) | [Doley Bernays](https://open.spotify.com/artist/16WMnfMmfhqT4XWD9bkPch) | [Mtv Traps](https://open.spotify.com/album/5HyV8cBawSYLoKIr4wKKjy) | 3:21 | 2022-06-10 | 2022-06-18 |
 | [Muggsy Bogues](https://open.spotify.com/track/17VsGeETmPijC3sjZq1lwu) | [Marlon Craft](https://open.spotify.com/artist/7MigDh04CCntQbsBvugEmb), [Method Man](https://open.spotify.com/artist/4VmEWwd8y9MCLwexFMdpwt) | [Muggsy Bogues](https://open.spotify.com/album/476DYeSACCOnbGwVThJ82W) | 3:20 | 2024-02-23 | 2024-11-02 |
 | [Munyon Canyon](https://open.spotify.com/track/65F3PDyVWG6sYeiMJJEBly) | [Larry June](https://open.spotify.com/artist/1grN0519h2zYqpRtYbDZAl), [2 Chainz](https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp), [The Alchemist](https://open.spotify.com/artist/0eVyjRhzZKke2KFYTcDkeu) | [Life Is Beautiful](https://open.spotify.com/album/7KldyyeQxbaR4oXtMprIJD) | 3:42 | 2025-02-07 |  |

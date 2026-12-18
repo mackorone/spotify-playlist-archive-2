@@ -1,12 +1,12 @@
 {
   "description": "deixa elaaa, deixa ela dan\u00e7ar \ud83c\udde7\ud83c\uddf7 \ud83c\uddef\ud83c\uddf2",
-  "num_followers": 1421286,
+  "num_followers": 1421172,
   "original_name": "creme",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA8Dh1fIe9ghr99J/TyeqeYdcx+u",
+  "snapshot_id": "AAAAANX8DeS5SfzScuz4lt7Li8ZEvRTM",
   "tracks": [
     {
       "added_at": "2026-12-11 03:01:49",
@@ -183,6 +183,30 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
+        "name": "Juro que tentei entregar um \u00e1lbum esse ano mas rolou umas paradas enfim perdas e ganhos em breve.mp3",
+        "url": "https://open.spotify.com/album/4QIu4D887LsFEISkkBAijE"
+      },
+      "artists": [
+        {
+          "name": "Vulgo FK",
+          "url": "https://open.spotify.com/artist/27azwwkxutWL1BWMkgNIh0"
+        },
+        {
+          "name": "Pedro Lotto",
+          "url": "https://open.spotify.com/artist/23ot0eI6ByBW6LrlBfr2bm"
+        },
+        {
+          "name": "Mc Lele JP",
+          "url": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
+        }
+      ],
+      "duration_ms": 203318,
+      "name": "3 gramas de flor",
+      "url": "https://open.spotify.com/track/7uloRA3eQ4EGwd37Qvjwjq"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
         "name": "Para Todas do Job, Vol. 2",
         "url": "https://open.spotify.com/album/37s69bZo0PJKx5nIl1fa7i"
       },
@@ -215,30 +239,6 @@
       "duration_ms": 143283,
       "name": "Makoto",
       "url": "https://open.spotify.com/track/4puZqkTrVMOw0F1e6hEqAB"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "Juro que tentei entregar um \u00e1lbum esse ano mas rolou umas paradas enfim perdas e ganhos em breve.mp3",
-        "url": "https://open.spotify.com/album/4QIu4D887LsFEISkkBAijE"
-      },
-      "artists": [
-        {
-          "name": "Vulgo FK",
-          "url": "https://open.spotify.com/artist/27azwwkxutWL1BWMkgNIh0"
-        },
-        {
-          "name": "Pedro Lotto",
-          "url": "https://open.spotify.com/artist/23ot0eI6ByBW6LrlBfr2bm"
-        },
-        {
-          "name": "Mc Lele JP",
-          "url": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
-        }
-      ],
-      "duration_ms": 203318,
-      "name": "3 gramas de flor",
-      "url": "https://open.spotify.com/track/7uloRA3eQ4EGwd37Qvjwjq"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -423,6 +423,38 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
+        "name": "Pro Daily Delas Mixtape",
+        "url": "https://open.spotify.com/album/67Eu5L7ugupLetrZmjq0Il"
+      },
+      "artists": [
+        {
+          "name": "KayBlack",
+          "url": "https://open.spotify.com/artist/2h5Ha0ZiMFmOQD3iYcSXsy"
+        },
+        {
+          "name": "MC Jvila",
+          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+        },
+        {
+          "name": "Mc Rodrigo do CN",
+          "url": "https://open.spotify.com/artist/5J6leIEsKLPi0W9FQgJUop"
+        },
+        {
+          "name": "Wall Hein",
+          "url": "https://open.spotify.com/artist/5wEgjH2s4SAiffRmzkBqHB"
+        },
+        {
+          "name": "tal do dias",
+          "url": "https://open.spotify.com/artist/1IJdAJc6XD4NdOLBJnCIBD"
+        }
+      ],
+      "duration_ms": 247384,
+      "name": "Daily",
+      "url": "https://open.spotify.com/track/6Xww77jgp8kZejIkbkoZv8"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
         "name": "Cartas Sobre a Mesa",
         "url": "https://open.spotify.com/album/4zhkOGD25y5jkRcZG3kLD7"
       },
@@ -455,38 +487,6 @@
       "duration_ms": 314146,
       "name": "Cartas Sobre a Mesa",
       "url": "https://open.spotify.com/track/7IF3waZCSl2q2ao7Jyu1Ze"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "Pro Daily Delas Mixtape",
-        "url": "https://open.spotify.com/album/67Eu5L7ugupLetrZmjq0Il"
-      },
-      "artists": [
-        {
-          "name": "KayBlack",
-          "url": "https://open.spotify.com/artist/2h5Ha0ZiMFmOQD3iYcSXsy"
-        },
-        {
-          "name": "MC Jvila",
-          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
-        },
-        {
-          "name": "Mc Rodrigo do CN",
-          "url": "https://open.spotify.com/artist/54bV1pHNm5h5EcEgMis1RC"
-        },
-        {
-          "name": "Wall Hein",
-          "url": "https://open.spotify.com/artist/5wEgjH2s4SAiffRmzkBqHB"
-        },
-        {
-          "name": "tal do dias",
-          "url": "https://open.spotify.com/artist/1IJdAJc6XD4NdOLBJnCIBD"
-        }
-      ],
-      "duration_ms": 247384,
-      "name": "Daily",
-      "url": "https://open.spotify.com/track/6Xww77jgp8kZejIkbkoZv8"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -651,34 +651,6 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
-        "name": "Quanto \u00c9?",
-        "url": "https://open.spotify.com/album/4LcLPqeejBFDvQ5fVSaLB8"
-      },
-      "artists": [
-        {
-          "name": "MC Hariel",
-          "url": "https://open.spotify.com/artist/0pcoadNMmvrUyab1RxWBoV"
-        },
-        {
-          "name": "Deejhay Luh",
-          "url": "https://open.spotify.com/artist/6XgaXQZo0CgLrcXSeqDDWb"
-        },
-        {
-          "name": "Fejuca",
-          "url": "https://open.spotify.com/artist/6ZTlDR8IfFjPGqQmcOj2vj"
-        },
-        {
-          "name": "prodPdrin",
-          "url": "https://open.spotify.com/artist/13Nx98HKg4gpZYvZShzgmt"
-        }
-      ],
-      "duration_ms": 118109,
-      "name": "Quanto \u00c9?",
-      "url": "https://open.spotify.com/track/3YHftpifPXU3x3gIaEU2XU"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
         "name": "Hipnose",
         "url": "https://open.spotify.com/album/56ETq6wjY4O7TUVmgDZppT"
       },
@@ -731,6 +703,34 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
+        "name": "Quanto \u00c9?",
+        "url": "https://open.spotify.com/album/4LcLPqeejBFDvQ5fVSaLB8"
+      },
+      "artists": [
+        {
+          "name": "MC Hariel",
+          "url": "https://open.spotify.com/artist/0pcoadNMmvrUyab1RxWBoV"
+        },
+        {
+          "name": "Deejhay Luh",
+          "url": "https://open.spotify.com/artist/6XgaXQZo0CgLrcXSeqDDWb"
+        },
+        {
+          "name": "Fejuca",
+          "url": "https://open.spotify.com/artist/6ZTlDR8IfFjPGqQmcOj2vj"
+        },
+        {
+          "name": "prodPdrin",
+          "url": "https://open.spotify.com/artist/13Nx98HKg4gpZYvZShzgmt"
+        }
+      ],
+      "duration_ms": 118109,
+      "name": "Quanto \u00c9?",
+      "url": "https://open.spotify.com/track/3YHftpifPXU3x3gIaEU2XU"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
         "name": "Bad Lion",
         "url": "https://open.spotify.com/album/2UogjCEGDKX6Hi2ZQezwMk"
       },
@@ -743,70 +743,6 @@
       "duration_ms": 177931,
       "name": "Rihanna Rio",
       "url": "https://open.spotify.com/track/3lwzOyVCUBhOB1Y0fIz0i7"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "PAGANDO O PRE\u00c7O",
-        "url": "https://open.spotify.com/album/1AeMj46ygsaR5svcSy6P34"
-      },
-      "artists": [
-        {
-          "name": "Ghard",
-          "url": "https://open.spotify.com/artist/32U24zpBrDLj0KMppA1bKf"
-        },
-        {
-          "name": "Mc Paiva ZS",
-          "url": "https://open.spotify.com/artist/0gHj4MPwwcZ8Zl9CY0hqT5"
-        },
-        {
-          "name": "Supernova Ent",
-          "url": "https://open.spotify.com/artist/3prRKGJz16RRMRSIM97nHw"
-        }
-      ],
-      "duration_ms": 155000,
-      "name": "Nois Dois",
-      "url": "https://open.spotify.com/track/6czFTaJt3z4dQTUj9krR6k"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "S\u00cdNCOPE",
-        "url": "https://open.spotify.com/album/6Gq0emyZbUx9QGJgEokl0d"
-      },
-      "artists": [
-        {
-          "name": "Jean Tassy",
-          "url": "https://open.spotify.com/artist/6XQrv3AiNUS61JFK1VITTU"
-        },
-        {
-          "name": "Riff",
-          "url": "https://open.spotify.com/artist/3hVaXZ6pyvforJCQD78BmH"
-        },
-        {
-          "name": "Teo Guedx",
-          "url": "https://open.spotify.com/artist/5kKjWmIo4xMLjoMUcogE7M"
-        }
-      ],
-      "duration_ms": 162113,
-      "name": "FLOW",
-      "url": "https://open.spotify.com/track/2fpZGEohu6WjY23OtvsYue"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "Fuso (Live Video)",
-        "url": "https://open.spotify.com/album/2nz1nxfjdNj9glQo2x7Ee1"
-      },
-      "artists": [
-        {
-          "name": "Duquesa",
-          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
-        }
-      ],
-      "duration_ms": 184340,
-      "name": "Fuso - Live Video",
-      "url": "https://open.spotify.com/track/1n82XCje65LKbtER78qF0Y"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -839,6 +775,70 @@
       "duration_ms": 157714,
       "name": "Toler\u00e2ncia Zero",
       "url": "https://open.spotify.com/track/6v9jiehG4u1D07TiFFsjjR"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
+        "name": "S\u00cdNCOPE",
+        "url": "https://open.spotify.com/album/6Gq0emyZbUx9QGJgEokl0d"
+      },
+      "artists": [
+        {
+          "name": "Jean Tassy",
+          "url": "https://open.spotify.com/artist/6XQrv3AiNUS61JFK1VITTU"
+        },
+        {
+          "name": "Riff",
+          "url": "https://open.spotify.com/artist/3hVaXZ6pyvforJCQD78BmH"
+        },
+        {
+          "name": "Teo Guedx",
+          "url": "https://open.spotify.com/artist/5kKjWmIo4xMLjoMUcogE7M"
+        }
+      ],
+      "duration_ms": 162113,
+      "name": "FLOW",
+      "url": "https://open.spotify.com/track/2fpZGEohu6WjY23OtvsYue"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
+        "name": "PAGANDO O PRE\u00c7O",
+        "url": "https://open.spotify.com/album/1AeMj46ygsaR5svcSy6P34"
+      },
+      "artists": [
+        {
+          "name": "Ghard",
+          "url": "https://open.spotify.com/artist/32U24zpBrDLj0KMppA1bKf"
+        },
+        {
+          "name": "Mc Paiva ZS",
+          "url": "https://open.spotify.com/artist/0gHj4MPwwcZ8Zl9CY0hqT5"
+        },
+        {
+          "name": "Supernova Ent",
+          "url": "https://open.spotify.com/artist/3prRKGJz16RRMRSIM97nHw"
+        }
+      ],
+      "duration_ms": 155000,
+      "name": "Nois Dois",
+      "url": "https://open.spotify.com/track/6czFTaJt3z4dQTUj9krR6k"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
+        "name": "Fuso (Live Video)",
+        "url": "https://open.spotify.com/album/2nz1nxfjdNj9glQo2x7Ee1"
+      },
+      "artists": [
+        {
+          "name": "Duquesa",
+          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
+        }
+      ],
+      "duration_ms": 184340,
+      "name": "Fuso - Live Video",
+      "url": "https://open.spotify.com/track/1n82XCje65LKbtER78qF0Y"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -987,26 +987,6 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
-        "name": "Kyan Ao Vivo no SALA",
-        "url": "https://open.spotify.com/album/6yUcI0K6YY37m1Tgs6Nuq6"
-      },
-      "artists": [
-        {
-          "name": "Podpah Records",
-          "url": "https://open.spotify.com/artist/2T7D6AqqCy0OIZyx3m8829"
-        },
-        {
-          "name": "Kyan",
-          "url": "https://open.spotify.com/artist/05qCf6M7E7AxizHVmrcPqh"
-        }
-      ],
-      "duration_ms": 155500,
-      "name": "Neguin 171 - Ao Vivo no SALA",
-      "url": "https://open.spotify.com/track/1ViLU4wvRhfB497pHAqZxV"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
         "name": "Frequ\u00eancia Noturna",
         "url": "https://open.spotify.com/album/1IwdedKR6KUaR2cpIAxoa8"
       },
@@ -1031,6 +1011,26 @@
       "duration_ms": 221538,
       "name": "FREQU\u00caNCIA",
       "url": "https://open.spotify.com/track/3yEMsxcXJrKGJMcYxvKQUE"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
+        "name": "Kyan Ao Vivo no SALA",
+        "url": "https://open.spotify.com/album/6yUcI0K6YY37m1Tgs6Nuq6"
+      },
+      "artists": [
+        {
+          "name": "Podpah Records",
+          "url": "https://open.spotify.com/artist/2T7D6AqqCy0OIZyx3m8829"
+        },
+        {
+          "name": "Kyan",
+          "url": "https://open.spotify.com/artist/05qCf6M7E7AxizHVmrcPqh"
+        }
+      ],
+      "duration_ms": 155500,
+      "name": "Neguin 171 - Ao Vivo no SALA",
+      "url": "https://open.spotify.com/track/1ViLU4wvRhfB497pHAqZxV"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -1095,30 +1095,6 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
-        "name": "Set da Zyzy (gosta de brincar cmg)",
-        "url": "https://open.spotify.com/album/3eTJiQw8fJl9HyUlq1XH5r"
-      },
-      "artists": [
-        {
-          "name": "Azzy",
-          "url": "https://open.spotify.com/artist/1uf8uSErmKc3JVtmjVBZ83"
-        },
-        {
-          "name": "DU'L",
-          "url": "https://open.spotify.com/artist/4bJqqUCbQmRxziUoxUz5mS"
-        },
-        {
-          "name": "Aaron Modesto",
-          "url": "https://open.spotify.com/artist/48yaM25WLHmQZXx5NN3DYH"
-        }
-      ],
-      "duration_ms": 234666,
-      "name": "Set da Zyzy (gosta de brincar cmg)",
-      "url": "https://open.spotify.com/track/2hlFT18leCLSIx0GpYKwpk"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
         "name": "COMO Q OFUSCA O BRILHO? (STUDIO#9)",
         "url": "https://open.spotify.com/album/4TVYzJGGuEIEGFfN9sfoA6"
       },
@@ -1139,6 +1115,30 @@
       "duration_ms": 136170,
       "name": "COMO Q OFUSCA O BRILHO?",
       "url": "https://open.spotify.com/track/3rjEHukg1FWFoTVj9PT5pf"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
+        "name": "Set da Zyzy (gosta de brincar cmg)",
+        "url": "https://open.spotify.com/album/3eTJiQw8fJl9HyUlq1XH5r"
+      },
+      "artists": [
+        {
+          "name": "Azzy",
+          "url": "https://open.spotify.com/artist/1uf8uSErmKc3JVtmjVBZ83"
+        },
+        {
+          "name": "DU'L",
+          "url": "https://open.spotify.com/artist/4bJqqUCbQmRxziUoxUz5mS"
+        },
+        {
+          "name": "Aaron Modesto",
+          "url": "https://open.spotify.com/artist/48yaM25WLHmQZXx5NN3DYH"
+        }
+      ],
+      "duration_ms": 234666,
+      "name": "Set da Zyzy (gosta de brincar cmg)",
+      "url": "https://open.spotify.com/track/2hlFT18leCLSIx0GpYKwpk"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -1195,26 +1195,26 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
-        "name": "Amor ou Solid\u00e3o?",
-        "url": "https://open.spotify.com/album/7lp3LXZKAhvSYBFs3KD0RY"
+        "name": "Tons de Marrom - HIDE Remix",
+        "url": "https://open.spotify.com/album/1fvKCkKQX6TQ54Wx6sjnjb"
       },
       "artists": [
         {
-          "name": "LUKA",
-          "url": "https://open.spotify.com/artist/1qYaM9h5VHYbHxIlr4UIa0"
+          "name": "Ryan Fidelis",
+          "url": "https://open.spotify.com/artist/4rkTUIMEwnwtVEXFZDqFjm"
         },
         {
-          "name": "Borges",
-          "url": "https://open.spotify.com/artist/6jBww4kwlSrjaNYP7AQPtX"
+          "name": "Lucchini",
+          "url": "https://open.spotify.com/artist/2w2YbWSulMlPaCCSjNmMBR"
         },
         {
-          "name": "MC Kevin o Chris",
-          "url": "https://open.spotify.com/artist/2UMj7NCbuqy1yUZmiSYGjJ"
+          "name": "JOK3R",
+          "url": "https://open.spotify.com/artist/2YvHMMn0rYDvE3rs6dqzhq"
         }
       ],
-      "duration_ms": 145923,
-      "name": "Amor ou Solid\u00e3o?",
-      "url": "https://open.spotify.com/track/2FOLnTJ8VBkcCMCTrvR34i"
+      "duration_ms": 133006,
+      "name": "Sintomas De Amor - HIDE Remix",
+      "url": "https://open.spotify.com/track/4L3YEroMgnrYL7TwOcUuoT"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -1243,26 +1243,26 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
-        "name": "Tons de Marrom - HIDE Remix",
-        "url": "https://open.spotify.com/album/1fvKCkKQX6TQ54Wx6sjnjb"
+        "name": "Amor ou Solid\u00e3o?",
+        "url": "https://open.spotify.com/album/7lp3LXZKAhvSYBFs3KD0RY"
       },
       "artists": [
         {
-          "name": "Ryan Fidelis",
-          "url": "https://open.spotify.com/artist/4rkTUIMEwnwtVEXFZDqFjm"
+          "name": "LUKA",
+          "url": "https://open.spotify.com/artist/1qYaM9h5VHYbHxIlr4UIa0"
         },
         {
-          "name": "Lucchini",
-          "url": "https://open.spotify.com/artist/2w2YbWSulMlPaCCSjNmMBR"
+          "name": "Borges",
+          "url": "https://open.spotify.com/artist/6jBww4kwlSrjaNYP7AQPtX"
         },
         {
-          "name": "JOK3R",
-          "url": "https://open.spotify.com/artist/2YvHMMn0rYDvE3rs6dqzhq"
+          "name": "MC Kevin o Chris",
+          "url": "https://open.spotify.com/artist/2UMj7NCbuqy1yUZmiSYGjJ"
         }
       ],
-      "duration_ms": 133006,
-      "name": "Sintomas De Amor - HIDE Remix",
-      "url": "https://open.spotify.com/track/4L3YEroMgnrYL7TwOcUuoT"
+      "duration_ms": 145923,
+      "name": "Amor ou Solid\u00e3o?",
+      "url": "https://open.spotify.com/track/2FOLnTJ8VBkcCMCTrvR34i"
     },
     {
       "added_at": "2026-12-11 03:01:49",

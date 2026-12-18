@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3d2wagqzwmM.md) - [plain]
 
 > Big rooms and big sounds\. Cover: AFROJACK
 
-[Spotify](https://open.spotify.com/user/spotify) - 661,667 likes - 80 songs - 3 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 661,752 likes - 80 songs - 3 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,8 +25,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3d2wagqzwmM.md) - [plain]
 | 15 | [Acid Nation](https://open.spotify.com/track/6LZXZdkvpJ1f2tDXc5jzIF) | [Marie Vaunt](https://open.spotify.com/artist/50KydUSYhBFGorhAgUcrL5), [Bassjackers](https://open.spotify.com/artist/6xQvQwZQQuq9R3TdPNbcR8) | [Acid Nation](https://open.spotify.com/album/7Efv1g56HWe1xuTk9x2qi0) | 3:03 |
 | 16 | [To The Front](https://open.spotify.com/track/7fF7p3s2PcYRuGpUPZweTm) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [bradeazy](https://open.spotify.com/artist/1dESZUZevzhd5dzq9ZsMLI) | [To The Front](https://open.spotify.com/album/0Soq75XwHqXGTgReaqVCtr) | 2:18 |
 | 17 | [Désenchantée 3000](https://open.spotify.com/track/7kKk5e4iAABsp1LM02SBBc) | [Blasterjaxx](https://open.spotify.com/artist/37awA8DFCAnCCL7aqYbDnD), [Kate Ryan](https://open.spotify.com/artist/47BNWfpngeFHYvBlPPyraM) | [Désenchantée 3000](https://open.spotify.com/album/4Av5NxZsaLYPkFTqdJJ4TZ) | 3:04 |
-| 18 | [LIGHTS GO OUT](https://open.spotify.com/track/2iyMHe42Q6bY0mKp29KaHw) | [John Summit](https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205) | [LIGHTS GO OUT](https://open.spotify.com/album/2Ha5IAL4jtiVibo7sv86Fj) | 2:38 |
-| 19 | [Cream](https://open.spotify.com/track/0DQiMuw802BljfUAbU8uxd) | [DJ Kuba](https://open.spotify.com/artist/1dhLLX9IY5DD8uElJwjZFX), [Neitan](https://open.spotify.com/artist/0zKD9ej0a7KR2evA0Hu0KG) | [Cream](https://open.spotify.com/album/7ltPrMbeM3QEMziwOCtBys) | 2:41 |
+| 18 | [Cream](https://open.spotify.com/track/0DQiMuw802BljfUAbU8uxd) | [DJ Kuba](https://open.spotify.com/artist/1dhLLX9IY5DD8uElJwjZFX), [Neitan](https://open.spotify.com/artist/0zKD9ej0a7KR2evA0Hu0KG) | [Cream](https://open.spotify.com/album/7ltPrMbeM3QEMziwOCtBys) | 2:41 |
+| 19 | [LIGHTS GO OUT](https://open.spotify.com/track/2iyMHe42Q6bY0mKp29KaHw) | [John Summit](https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205) | [LIGHTS GO OUT](https://open.spotify.com/album/2Ha5IAL4jtiVibo7sv86Fj) | 2:38 |
 | 20 | [Live Again](https://open.spotify.com/track/6pnYBrWkRnrlxPw55BDKC1) | [HALŌ](https://open.spotify.com/artist/2CHhgdnkUPWHyFseMue70n), [Third Party](https://open.spotify.com/artist/2J80qXI4NHKpq5RT3xUF7V), [DubVision](https://open.spotify.com/artist/3XINWZaloea97SIRiyTJxX), [Matisse & Sadko](https://open.spotify.com/artist/2QMCcKIPHnjQaPPgoEst88) | [Live Again](https://open.spotify.com/album/7irXcUZhy8nyX0YKQbagpv) | 3:34 |
 | 21 | [Hooked on the Bassline](https://open.spotify.com/track/1XsCQKhLGFP714xLKHeLvZ) | [Gabry Ponte](https://open.spotify.com/artist/5ENS85nZShljwNgg4wFD7D), [Marie Vaunt](https://open.spotify.com/artist/50KydUSYhBFGorhAgUcrL5) | [Hooked on the Bassline](https://open.spotify.com/album/1hZM8Y4iNpgyjGICUkuTrv) | 3:17 |
 | 22 | [Unfaithful](https://open.spotify.com/track/342is2Mbd5vqTD5HADpRz8) | [Blasterjaxx](https://open.spotify.com/artist/37awA8DFCAnCCL7aqYbDnD) | [Unfaithful](https://open.spotify.com/album/2orEzHWfrAyY4u2SthixnV) | 3:51 |
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3d2wagqzwmM.md) - [plain]
 | 79 | [Acid Fighter](https://open.spotify.com/track/5eXWFSa2WCYWZu2bCWFMME) | [Marnik](https://open.spotify.com/artist/6S3KljEiIOWoLMUyZrkQUc), [Charlie Sparks \(UK\)](https://open.spotify.com/artist/1lsjQdGrRe2D1nmvCVB7JZ), [Eloise Keeble](https://open.spotify.com/artist/7mOEFI30ETW9l7SFMpXoH9) | [Acid Fighter](https://open.spotify.com/album/64fMISjy0I8ZzdusV8hAIf) | 2:29 |
 | 80 | [Tonight The Devil Is a DJ](https://open.spotify.com/track/0t8Qtcn4EcCVy4SG0f8Fba) | [D\-Devils](https://open.spotify.com/artist/00Q38FFuCE7XCDMhuYYTao) | [Tonight The Devil Is a DJ](https://open.spotify.com/album/6uxTGgpBzvv4upJUM1gU1u) | 2:51 |
 
-Snapshot ID: `AAAAAF9pq75vbZoGIc+uNYjwjKnH8dJC`
+Snapshot ID: `AAAAAILh2t2xk397UedbeVm/EeNApQJw`

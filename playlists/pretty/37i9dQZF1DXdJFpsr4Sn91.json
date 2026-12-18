@@ -1,35 +1,31 @@
 {
   "description": "Nousussa olevat hitit. \ud83c\udf2a\ufe0f ",
-  "num_followers": 59017,
+  "num_followers": 59008,
   "original_name": "Nousussa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJxy4f115zDVK8BhEERQ9tpcAacw",
+  "snapshot_id": "AAAAAAXv3Nx1VrpJN5DOugyQALUF7RqI",
   "tracks": [
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "Tuntemattomii (feat. Reeta)",
-        "url": "https://open.spotify.com/album/2kUAFSIoqdLMBlZOmGDeIR"
+        "name": "party",
+        "url": "https://open.spotify.com/album/10HFWIPLFTJ52k53MZsm06"
       },
       "artists": [
         {
-          "name": "Aleksanteri Hakaniemi",
-          "url": "https://open.spotify.com/artist/2KGbvHE2WfRazq4yE3pcWi"
-        },
-        {
-          "name": "Reeta",
-          "url": "https://open.spotify.com/artist/4s3n16RrSWEgueWYwdgRFH"
+          "name": "\u00c4mb\u00d6",
+          "url": "https://open.spotify.com/artist/4G0t9tFkB3aF6Bzx9hSnL9"
         }
       ],
-      "duration_ms": 174789,
-      "name": "Tuntemattomii (feat. Reeta)",
-      "url": "https://open.spotify.com/track/3QSEE4HXcB7rJeGDnZQwgK"
+      "duration_ms": 195940,
+      "name": "party",
+      "url": "https://open.spotify.com/track/4XgIYdXryog5a1FiwWR1QF"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Rakas & rangaistus (feat. Evelina)",
         "url": "https://open.spotify.com/album/3NqPELFGYiqIvsNsjPCJGX"
@@ -49,79 +45,75 @@
       "url": "https://open.spotify.com/track/7tGNnO9kOm4vzI0WGYFRSn"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "En kadehdi sua (feat. Ella Herold)",
-        "url": "https://open.spotify.com/album/61TRte1P0XmqSPZDjwapkp"
+        "name": "Maa ja Taivas",
+        "url": "https://open.spotify.com/album/47ErPwDrGVVUQspsHMrfOi"
       },
       "artists": [
         {
-          "name": "Mikael Laurent",
-          "url": "https://open.spotify.com/artist/5tflzG5jjh0ka3SrnOgewO"
+          "name": "Hussa",
+          "url": "https://open.spotify.com/artist/2qBuynC2GNPJW9s4tNBQoG"
+        }
+      ],
+      "duration_ms": 173063,
+      "name": "Maa ja Taivas",
+      "url": "https://open.spotify.com/track/6HKXoIX1PDGzq6f8XyF40P"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "Anything & Everything",
+        "url": "https://open.spotify.com/album/1HfWmSjwMdoNbR4xteR3dE"
+      },
+      "artists": [
+        {
+          "name": "Glayden",
+          "url": "https://open.spotify.com/artist/5GsNEQd9Q8J3Yi721r1Tsj"
+        }
+      ],
+      "duration_ms": 193636,
+      "name": "Anything & Everything",
+      "url": "https://open.spotify.com/track/62ag4BoRG77PrOoC2ySliH"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "Tuntemattomii (feat. Reeta)",
+        "url": "https://open.spotify.com/album/2kUAFSIoqdLMBlZOmGDeIR"
+      },
+      "artists": [
+        {
+          "name": "Aleksanteri Hakaniemi",
+          "url": "https://open.spotify.com/artist/2KGbvHE2WfRazq4yE3pcWi"
         },
         {
-          "name": "Ella Herold",
-          "url": "https://open.spotify.com/artist/7sokmrbjchlLzeqcOrX9aM"
+          "name": "Reeta",
+          "url": "https://open.spotify.com/artist/4s3n16RrSWEgueWYwdgRFH"
         }
       ],
-      "duration_ms": 162631,
-      "name": "En kadehdi sua (feat. Ella Herold)",
-      "url": "https://open.spotify.com/track/6ontucZ3QjIvc7BLCYwZaS"
+      "duration_ms": 174789,
+      "name": "Tuntemattomii (feat. Reeta)",
+      "url": "https://open.spotify.com/track/3QSEE4HXcB7rJeGDnZQwgK"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "Milloinkohan s\u00e4 huomaat?",
-        "url": "https://open.spotify.com/album/5snClVSz7lFhQSJkNGlXwE"
+        "name": "Tytt\u00f6 kuvissa",
+        "url": "https://open.spotify.com/album/0RVE9QYcYLvBTTB2LbJObZ"
       },
       "artists": [
         {
-          "name": "AK",
-          "url": "https://open.spotify.com/artist/38b5eLE9GRCgiFTHullqv7"
+          "name": "Peppina",
+          "url": "https://open.spotify.com/artist/1ZpRM4ZOiFfsVHUBCiv270"
         }
       ],
-      "duration_ms": 203850,
-      "name": "Milloinkohan s\u00e4 huomaat?",
-      "url": "https://open.spotify.com/track/6bMHDlRaFEDZfNjSBiVGkn"
+      "duration_ms": 197544,
+      "name": "Tytt\u00f6 kuvissa",
+      "url": "https://open.spotify.com/track/4sk5PsMCnjTrPrCaJ2IuGy"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "T\u00e4htisilm\u00e4",
-        "url": "https://open.spotify.com/album/58OzpAaGLpBGvyHNaZOogK"
-      },
-      "artists": [
-        {
-          "name": "ELLIMEI",
-          "url": "https://open.spotify.com/artist/6rPI72mU3VRYb9YCKGi3ra"
-        },
-        {
-          "name": "Aali",
-          "url": "https://open.spotify.com/artist/64o4iINH5TMOoQEsZsMSLf"
-        }
-      ],
-      "duration_ms": 183592,
-      "name": "T\u00e4htisilm\u00e4",
-      "url": "https://open.spotify.com/track/0MwgWoQUWx96OBvaS6LRKX"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "Lohik\u00e4\u00e4rmeit & legendoi",
-        "url": "https://open.spotify.com/album/36QVsMHnpQWW6fF63ZYYOL"
-      },
-      "artists": [
-        {
-          "name": "costee",
-          "url": "https://open.spotify.com/artist/3I4GcOB25cSJHa9d7Bsgji"
-        }
-      ],
-      "duration_ms": 167241,
-      "name": "Lohik\u00e4\u00e4rmeit & legendoi",
-      "url": "https://open.spotify.com/track/0mxyQrhwmeyKtaJ3t7tVBT"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Valentine's Day",
         "url": "https://open.spotify.com/album/3PO2imO4pk4iCVQykRKXPt"
@@ -137,7 +129,7 @@
       "url": "https://open.spotify.com/track/1SNGSQBhfLPCpYluxIzyhr"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "C8 (feat. Yrj\u00e4n\u00e4)",
         "url": "https://open.spotify.com/album/6FU3XYnj2fYVPGEP5lMWl4"
@@ -157,39 +149,43 @@
       "url": "https://open.spotify.com/track/2UaSGi69ElpFBWE9FV3QQV"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "Spotlight",
-        "url": "https://open.spotify.com/album/6VwTeoRtfBmQttXOKaSEUq"
+        "name": "En kadehdi sua (feat. Ella Herold)",
+        "url": "https://open.spotify.com/album/61TRte1P0XmqSPZDjwapkp"
       },
       "artists": [
         {
-          "name": "Lage",
-          "url": "https://open.spotify.com/artist/7zakYXqhliziu6I44dJa9c"
+          "name": "Mikael Laurent",
+          "url": "https://open.spotify.com/artist/5tflzG5jjh0ka3SrnOgewO"
+        },
+        {
+          "name": "Ella Herold",
+          "url": "https://open.spotify.com/artist/7sokmrbjchlLzeqcOrX9aM"
         }
       ],
-      "duration_ms": 158833,
-      "name": "Spotlight",
-      "url": "https://open.spotify.com/track/3ZJD0WtycqCumq58Lrpdiu"
+      "duration_ms": 162631,
+      "name": "En kadehdi sua (feat. Ella Herold)",
+      "url": "https://open.spotify.com/track/6ontucZ3QjIvc7BLCYwZaS"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "Demons",
-        "url": "https://open.spotify.com/album/0POvw93A7J1AjvEazi57Df"
+        "name": "Milloinkohan s\u00e4 huomaat?",
+        "url": "https://open.spotify.com/album/5snClVSz7lFhQSJkNGlXwE"
       },
       "artists": [
         {
-          "name": "Sansa",
-          "url": "https://open.spotify.com/artist/5ghRItoYhcGjBtH8xSGCC9"
+          "name": "AK",
+          "url": "https://open.spotify.com/artist/38b5eLE9GRCgiFTHullqv7"
         }
       ],
-      "duration_ms": 215213,
-      "name": "Demons",
-      "url": "https://open.spotify.com/track/5pLqESyPauRTVeW9PJ4mYu"
+      "duration_ms": 203850,
+      "name": "Milloinkohan s\u00e4 huomaat?",
+      "url": "https://open.spotify.com/track/6bMHDlRaFEDZfNjSBiVGkn"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "V\u00e4litilassa",
         "url": "https://open.spotify.com/album/32jNnE8IcJA0wQYDCtf0KS"
@@ -205,23 +201,23 @@
       "url": "https://open.spotify.com/track/2enbM1SJeiPy14rPEBkVbw"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "Ep\u00e4luotettava kertoja",
-        "url": "https://open.spotify.com/album/1tp3f07KieBQX2xPnn9ztW"
+        "name": "Paperlane",
+        "url": "https://open.spotify.com/album/0PA7REOl5uwezSj73zZBQk"
       },
       "artists": [
         {
-          "name": "Lilja Lund\u00e9n",
-          "url": "https://open.spotify.com/artist/0wNcJZGfhunx6ws14pNya1"
+          "name": "Mjay",
+          "url": "https://open.spotify.com/artist/4LyW2oFLhrNAMsNo7QzHE1"
         }
       ],
-      "duration_ms": 178200,
-      "name": "Syd\u00e4nsuruvirasto",
-      "url": "https://open.spotify.com/track/2PPRIvkiBPdaTnVesastZW"
+      "duration_ms": 126078,
+      "name": "My Slime",
+      "url": "https://open.spotify.com/track/2W6JTI6GhLry47jXJmZwyL"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "entist\u00e4 ikuista",
         "url": "https://open.spotify.com/album/6PvCRGX5PvpUdGTa2MPsJ2"
@@ -237,111 +233,27 @@
       "url": "https://open.spotify.com/track/2LJD9ypnZKNmVPVCQy3HWV"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "Suomalaista k\u00e4sity\u00f6t\u00e4 (feat. costee)",
-        "url": "https://open.spotify.com/album/6fC4lXhQhc5YUtDuRKpAvy"
+        "name": "musta peili (feat. nonexx)",
+        "url": "https://open.spotify.com/album/1YETajESjSyt1EAs9CFucg"
       },
       "artists": [
         {
-          "name": "Tupe.",
-          "url": "https://open.spotify.com/artist/4yJlK8mRoESpFoPq3sOAi5"
+          "name": "2 kuuta",
+          "url": "https://open.spotify.com/artist/09TCGEinUzmkSyQ6jrBMSc"
         },
         {
-          "name": "costee",
-          "url": "https://open.spotify.com/artist/3I4GcOB25cSJHa9d7Bsgji"
+          "name": "nonexx",
+          "url": "https://open.spotify.com/artist/1pY5dDb3CsTuPC9QwfpRbO"
         }
       ],
-      "duration_ms": 169519,
-      "name": "Suomalaista k\u00e4sity\u00f6t\u00e4 (feat. costee)",
-      "url": "https://open.spotify.com/track/4O5OVOlovqTX7oCjfAqufd"
+      "duration_ms": 175546,
+      "name": "musta peili",
+      "url": "https://open.spotify.com/track/4gZuZZ6ULXuoRFbkDFnDJc"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "Keih\u00e4s",
-        "url": "https://open.spotify.com/album/2nVjeMmakspBsZHMa1ROSD"
-      },
-      "artists": [
-        {
-          "name": "Efka Crush",
-          "url": "https://open.spotify.com/artist/7F5rSmDXew3j6VX4e60dJF"
-        }
-      ],
-      "duration_ms": 196800,
-      "name": "Keih\u00e4s",
-      "url": "https://open.spotify.com/track/18tv4FM3PPHR4LHEZnMq4d"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "Olet puolisoni nyt",
-        "url": "https://open.spotify.com/album/1DQAOiXgOkC1vRZRFF1GxP"
-      },
-      "artists": [
-        {
-          "name": "luke",
-          "url": "https://open.spotify.com/artist/6trWS3LhQbIXgDZaubTvTB"
-        }
-      ],
-      "duration_ms": 183530,
-      "name": "Olet puolisoni nyt",
-      "url": "https://open.spotify.com/track/1IHbMVhAbs6hq6BLroIBRc"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "BDSM",
-        "url": "https://open.spotify.com/album/2YziBTlu4tmrWje1G8Ja3i"
-      },
-      "artists": [
-        {
-          "name": "Rony Rex",
-          "url": "https://open.spotify.com/artist/61AudJPWNuYbLelVjkocZ4"
-        },
-        {
-          "name": "Alien",
-          "url": "https://open.spotify.com/artist/2NPJuEmN4HqJ89SHO99x1w"
-        }
-      ],
-      "duration_ms": 184473,
-      "name": "BDSM",
-      "url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "marras",
-        "url": "https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst"
-      },
-      "artists": [
-        {
-          "name": "finnj\u00e4vel",
-          "url": "https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT"
-        }
-      ],
-      "duration_ms": 207718,
-      "name": "summer's over",
-      "url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "Siel se menee taas",
-        "url": "https://open.spotify.com/album/7KJSXoww4s7fmuiRFj6VW6"
-      },
-      "artists": [
-        {
-          "name": "Nathanael",
-          "url": "https://open.spotify.com/artist/0ZXI1MlPy3f6Q4SqRL9cl9"
-        }
-      ],
-      "duration_ms": 131202,
-      "name": "Siel se menee taas",
-      "url": "https://open.spotify.com/track/4CBNoOo1gj06pCZbh1tBNx"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "PALOKUNTA",
         "url": "https://open.spotify.com/album/4wOzqHtHcCoqSKMh3Bx4y8"
@@ -357,7 +269,39 @@
       "url": "https://open.spotify.com/track/0xdOpyvLhP9uTgHFosrSN7"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "Olet puolisoni nyt",
+        "url": "https://open.spotify.com/album/1DQAOiXgOkC1vRZRFF1GxP"
+      },
+      "artists": [
+        {
+          "name": "luke",
+          "url": "https://open.spotify.com/artist/6trWS3LhQbIXgDZaubTvTB"
+        }
+      ],
+      "duration_ms": 183530,
+      "name": "Olet puolisoni nyt",
+      "url": "https://open.spotify.com/track/1IHbMVhAbs6hq6BLroIBRc"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "STRIPPED (stripped)",
+        "url": "https://open.spotify.com/album/6mrxKuawFkq3Bo9EaYWTrJ"
+      },
+      "artists": [
+        {
+          "name": "martta",
+          "url": "https://open.spotify.com/artist/0MiaKVPx1j2fJr4A37YhLW"
+        }
+      ],
+      "duration_ms": 185250,
+      "name": "Tytt\u00f6 vaihtopenkill\u00e4 - stripped",
+      "url": "https://open.spotify.com/track/4KC1nLGjiuBBT7KLmmPRzt"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "starseed",
         "url": "https://open.spotify.com/album/0VUd4XVqLzcLlp6rez60Eb"
@@ -377,7 +321,59 @@
       "url": "https://open.spotify.com/track/5PafEFpYfVg7SUNc8T8Bdq"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "Siel se menee taas",
+        "url": "https://open.spotify.com/album/7KJSXoww4s7fmuiRFj6VW6"
+      },
+      "artists": [
+        {
+          "name": "Nathanael",
+          "url": "https://open.spotify.com/artist/0ZXI1MlPy3f6Q4SqRL9cl9"
+        }
+      ],
+      "duration_ms": 131202,
+      "name": "Siel se menee taas",
+      "url": "https://open.spotify.com/track/4CBNoOo1gj06pCZbh1tBNx"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "Mets\u00e4",
+        "url": "https://open.spotify.com/album/5ZR85z4nr9UV9Ta90NOANh"
+      },
+      "artists": [
+        {
+          "name": "Vanna",
+          "url": "https://open.spotify.com/artist/5kLqwu1nHkVed1l5GAbt5B"
+        }
+      ],
+      "duration_ms": 201680,
+      "name": "Mets\u00e4",
+      "url": "https://open.spotify.com/track/7tn18hKbyleRFEReUknHTC"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "Suomalaista k\u00e4sity\u00f6t\u00e4 (feat. costee)",
+        "url": "https://open.spotify.com/album/6fC4lXhQhc5YUtDuRKpAvy"
+      },
+      "artists": [
+        {
+          "name": "Tupe.",
+          "url": "https://open.spotify.com/artist/4yJlK8mRoESpFoPq3sOAi5"
+        },
+        {
+          "name": "costee",
+          "url": "https://open.spotify.com/artist/3I4GcOB25cSJHa9d7Bsgji"
+        }
+      ],
+      "duration_ms": 169519,
+      "name": "Suomalaista k\u00e4sity\u00f6t\u00e4 (feat. costee)",
+      "url": "https://open.spotify.com/track/4O5OVOlovqTX7oCjfAqufd"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "PIIKA",
         "url": "https://open.spotify.com/album/7uQXB9fAq0FLImsAIjjuKH"
@@ -397,59 +393,23 @@
       "url": "https://open.spotify.com/track/5wGpuoijb2FQHzk4AQeBw0"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "Voidaaks rikkoo hiljaisuus",
-        "url": "https://open.spotify.com/album/37AvpNQzvi0OuJcdEWpb4E"
+        "name": "Lohik\u00e4\u00e4rmeit & legendoi",
+        "url": "https://open.spotify.com/album/36QVsMHnpQWW6fF63ZYYOL"
       },
       "artists": [
         {
-          "name": "ELLIMEI",
-          "url": "https://open.spotify.com/artist/6rPI72mU3VRYb9YCKGi3ra"
-        },
-        {
-          "name": "KAUKUA",
-          "url": "https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ"
+          "name": "costee",
+          "url": "https://open.spotify.com/artist/3I4GcOB25cSJHa9d7Bsgji"
         }
       ],
-      "duration_ms": 164717,
-      "name": "Voidaaks rikkoo hiljaisuus",
-      "url": "https://open.spotify.com/track/2g1bCHeYTpcL9mEUJ2Nm5v"
+      "duration_ms": 167241,
+      "name": "Lohik\u00e4\u00e4rmeit & legendoi",
+      "url": "https://open.spotify.com/track/0mxyQrhwmeyKtaJ3t7tVBT"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "Helahoito",
-        "url": "https://open.spotify.com/album/34zM5zslQ2AsWwAhP9rhqV"
-      },
-      "artists": [
-        {
-          "name": "Benjamin",
-          "url": "https://open.spotify.com/artist/5FgAhHocNrSCn7Ox87uyef"
-        }
-      ],
-      "duration_ms": 191097,
-      "name": "Helahoito",
-      "url": "https://open.spotify.com/track/6uSuEu5nMDNlEZuZOcGxCQ"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "#YOLO (DELUXE)",
-        "url": "https://open.spotify.com/album/5qGkMcngv1e35X1leRj0Ht"
-      },
-      "artists": [
-        {
-          "name": "OLGA",
-          "url": "https://open.spotify.com/artist/5lrrAnWHek9LEQgB3MCfub"
-        }
-      ],
-      "duration_ms": 187900,
-      "name": "TOP TIER",
-      "url": "https://open.spotify.com/track/6sEMr6wCHGQcXdEuy2O8yQ"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "kev\u00e4t tulee kun s\u00e4 palaat",
         "url": "https://open.spotify.com/album/248ZLnQmHtO0hIGS65UH5t"
@@ -465,7 +425,59 @@
       "url": "https://open.spotify.com/track/66TVSQDoXHHW1P68EwTWcn"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "T\u00e4htisilm\u00e4",
+        "url": "https://open.spotify.com/album/58OzpAaGLpBGvyHNaZOogK"
+      },
+      "artists": [
+        {
+          "name": "ELLIMEI",
+          "url": "https://open.spotify.com/artist/6rPI72mU3VRYb9YCKGi3ra"
+        },
+        {
+          "name": "Aali",
+          "url": "https://open.spotify.com/artist/64o4iINH5TMOoQEsZsMSLf"
+        }
+      ],
+      "duration_ms": 183592,
+      "name": "T\u00e4htisilm\u00e4",
+      "url": "https://open.spotify.com/track/0MwgWoQUWx96OBvaS6LRKX"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "Helahoito",
+        "url": "https://open.spotify.com/album/34zM5zslQ2AsWwAhP9rhqV"
+      },
+      "artists": [
+        {
+          "name": "Benjamin",
+          "url": "https://open.spotify.com/artist/5FgAhHocNrSCn7Ox87uyef"
+        }
+      ],
+      "duration_ms": 191097,
+      "name": "Helahoito",
+      "url": "https://open.spotify.com/track/6uSuEu5nMDNlEZuZOcGxCQ"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "#YOLO (DELUXE)",
+        "url": "https://open.spotify.com/album/5qGkMcngv1e35X1leRj0Ht"
+      },
+      "artists": [
+        {
+          "name": "OLGA",
+          "url": "https://open.spotify.com/artist/5lrrAnWHek9LEQgB3MCfub"
+        }
+      ],
+      "duration_ms": 187900,
+      "name": "TOP TIER",
+      "url": "https://open.spotify.com/track/6sEMr6wCHGQcXdEuy2O8yQ"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Is It Time?",
         "url": "https://open.spotify.com/album/7tQZYNAQfx2FE1vuVtsymB"
@@ -485,7 +497,7 @@
       "url": "https://open.spotify.com/track/3C0PGpoJoWbSu7RRmcTBWi"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Ne varotti sust",
         "url": "https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK"
@@ -501,7 +513,27 @@
       "url": "https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "Voidaaks rikkoo hiljaisuus",
+        "url": "https://open.spotify.com/album/37AvpNQzvi0OuJcdEWpb4E"
+      },
+      "artists": [
+        {
+          "name": "ELLIMEI",
+          "url": "https://open.spotify.com/artist/6rPI72mU3VRYb9YCKGi3ra"
+        },
+        {
+          "name": "KAUKUA",
+          "url": "https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ"
+        }
+      ],
+      "duration_ms": 164717,
+      "name": "Voidaaks rikkoo hiljaisuus",
+      "url": "https://open.spotify.com/track/2g1bCHeYTpcL9mEUJ2Nm5v"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "M\u00e4 nautin",
         "url": "https://open.spotify.com/album/6NdaH9R08mFvjSMscSJA0C"
@@ -517,7 +549,23 @@
       "url": "https://open.spotify.com/track/2aDIZo4JlcfE4xzrEUhEzw"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "Spotlight",
+        "url": "https://open.spotify.com/album/6VwTeoRtfBmQttXOKaSEUq"
+      },
+      "artists": [
+        {
+          "name": "Lage",
+          "url": "https://open.spotify.com/artist/7zakYXqhliziu6I44dJa9c"
+        }
+      ],
+      "duration_ms": 158833,
+      "name": "Spotlight",
+      "url": "https://open.spotify.com/track/3ZJD0WtycqCumq58Lrpdiu"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "En ole terapeutti, mutta voin kuunnella (feat. Ida Paul)",
         "url": "https://open.spotify.com/album/7thuRe8swBOBt3UEgV6gbZ"
@@ -537,7 +585,7 @@
       "url": "https://open.spotify.com/track/5VAsyawAir1oMpDVXhkoAg"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "W",
         "url": "https://open.spotify.com/album/2kfSV0m5oSJe7N7FKlZIgs"
@@ -553,7 +601,23 @@
       "url": "https://open.spotify.com/track/2vrAiDBNyQA040lLd9cs6z"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "marras",
+        "url": "https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst"
+      },
+      "artists": [
+        {
+          "name": "finnj\u00e4vel",
+          "url": "https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT"
+        }
+      ],
+      "duration_ms": 207718,
+      "name": "summer's over",
+      "url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Lapsuudensankari",
         "url": "https://open.spotify.com/album/3cLY8rCIQiFvmHnOqEZIGn"
@@ -569,7 +633,7 @@
       "url": "https://open.spotify.com/track/16KLqW6EqlPiGliBO1IdfY"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "BRATZIT",
         "url": "https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC"
@@ -589,7 +653,7 @@
       "url": "https://open.spotify.com/track/5vDouridCzcpAacDJWOabI"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Ei rakastuta ikin\u00e4",
         "url": "https://open.spotify.com/album/4PPaurLOAgdSJY08vbRQgn"
@@ -609,7 +673,7 @@
       "url": "https://open.spotify.com/track/2dTtoCWrVhb8qDXcbavZ7J"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "DJ sai mut rakastumaan",
         "url": "https://open.spotify.com/album/68tBwtHbYvRQXMGHydJRtL"
@@ -629,7 +693,7 @@
       "url": "https://open.spotify.com/track/244CFRXiL4LZQinQkq8d83"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Titanic",
         "url": "https://open.spotify.com/album/3AjDKPnkWPHIlhquwRUfTW"
@@ -645,7 +709,7 @@
       "url": "https://open.spotify.com/track/1FZloK8NDphVeFWLEJ7VAp"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Gelateria",
         "url": "https://open.spotify.com/album/31PDbVme9KzuIZ4mXJnbAq"
@@ -661,7 +725,7 @@
       "url": "https://open.spotify.com/track/2RnKbPVJTJrDRebaACQoZi"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "en tunne",
         "url": "https://open.spotify.com/album/6cDfwvDCGoGFCPRb5A4FHb"
@@ -677,7 +741,7 @@
       "url": "https://open.spotify.com/track/6d3Wi6MvD5bxaPJajXBiZt"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Mielikuvitusta",
         "url": "https://open.spotify.com/album/0VMhBfd8rNpddav5BRBY4F"
@@ -693,7 +757,7 @@
       "url": "https://open.spotify.com/track/5FhFbwrMFYU7WkWdkenPvR"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Edestakaisin",
         "url": "https://open.spotify.com/album/2DVilstn40JgfJzJmHgXpK"
@@ -709,7 +773,23 @@
       "url": "https://open.spotify.com/track/6fONXxK5VYRSv4cFETHyBy"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "Dancing Alone",
+        "url": "https://open.spotify.com/album/4iTpD1smBxizFvBs13HTzI"
+      },
+      "artists": [
+        {
+          "name": "Kiara Nelson",
+          "url": "https://open.spotify.com/artist/1OtLLpkbo3xLGlPUQV4YHa"
+        }
+      ],
+      "duration_ms": 136000,
+      "name": "Dancing Alone",
+      "url": "https://open.spotify.com/track/7lcOwbhhqpVRqudzulstWt"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Miss Helsinki (with meik & AB)",
         "url": "https://open.spotify.com/album/10DCv3bWx2eYHuV8c5feC6"
@@ -733,7 +813,7 @@
       "url": "https://open.spotify.com/track/4zHJILWfqn5mukqZUUa4bi"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Herkkisten liiga",
         "url": "https://open.spotify.com/album/5xKaloO6TrGWYP4x8fPeE8"
@@ -749,23 +829,7 @@
       "url": "https://open.spotify.com/track/7vVfrEznUhDS3o4CND3QNb"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "Dancing Alone",
-        "url": "https://open.spotify.com/album/4iTpD1smBxizFvBs13HTzI"
-      },
-      "artists": [
-        {
-          "name": "Kiara Nelson",
-          "url": "https://open.spotify.com/artist/1OtLLpkbo3xLGlPUQV4YHa"
-        }
-      ],
-      "duration_ms": 136000,
-      "name": "Dancing Alone",
-      "url": "https://open.spotify.com/track/7lcOwbhhqpVRqudzulstWt"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "Isosisko",
         "url": "https://open.spotify.com/album/3zl7QoxDNRm3BAnqrWwhyO"
@@ -781,7 +845,7 @@
       "url": "https://open.spotify.com/track/1vRDoHBJzlpd9Vxviyb1Le"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "M\u00e4 en oo sun \u00e4iti",
         "url": "https://open.spotify.com/album/6iwcrOKv774e5wmuK9YCpz"
@@ -797,7 +861,7 @@
       "url": "https://open.spotify.com/track/6HARhsjs6YGymmboAl9q6C"
     },
     {
-      "added_at": "2026-12-10 22:00:24",
+      "added_at": "2026-12-17 22:00:05",
       "album": {
         "name": "HULIGAANI (feat. Trebla)",
         "url": "https://open.spotify.com/album/6RhZBIyjMVOKzBpdHHId1Z"
@@ -815,74 +879,6 @@
       "duration_ms": 182128,
       "name": "HULIGAANI (feat. Trebla)",
       "url": "https://open.spotify.com/track/5rofcEhyrWzr3TOAjMLhGN"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "Joki",
-        "url": "https://open.spotify.com/album/5RhuVQHcGxvdBpsmeYwdtB"
-      },
-      "artists": [
-        {
-          "name": "Coevisto",
-          "url": "https://open.spotify.com/artist/6ntNjeOd8U1y1cFSdp6isr"
-        },
-        {
-          "name": "Ella Salo",
-          "url": "https://open.spotify.com/artist/2vUt7sDnHhUm8TMouc3o0I"
-        }
-      ],
-      "duration_ms": 198320,
-      "name": "Joki",
-      "url": "https://open.spotify.com/track/1UIQksFc0StKMDjaTiuNOi"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "Monumentti",
-        "url": "https://open.spotify.com/album/3FGHPCX492BVAK7SKN2LSF"
-      },
-      "artists": [
-        {
-          "name": "Lyyti",
-          "url": "https://open.spotify.com/artist/1thzcI6KSWuEdFD35WJTtE"
-        }
-      ],
-      "duration_ms": 237906,
-      "name": "Monumentti",
-      "url": "https://open.spotify.com/track/0WCLWNGw1uABf2TbHbMjWF"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "Holtiton",
-        "url": "https://open.spotify.com/album/0fVcDc4SNUKdwP6mKz0PUl"
-      },
-      "artists": [
-        {
-          "name": "Nenerchy",
-          "url": "https://open.spotify.com/artist/1qQ61UfUcWzv32i0XfTfZy"
-        }
-      ],
-      "duration_ms": 187607,
-      "name": "Holtiton",
-      "url": "https://open.spotify.com/track/3kcU4sBCrp7h5uk79TyNiH"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "S\u00e4 et tee hyv\u00e4\u00e4",
-        "url": "https://open.spotify.com/album/6Uys83AmKdHAoxxy6F0sUj"
-      },
-      "artists": [
-        {
-          "name": "JAMIE",
-          "url": "https://open.spotify.com/artist/3dnCKPxNARblPEoOW0Qn6a"
-        }
-      ],
-      "duration_ms": 180573,
-      "name": "S\u00e4 et tee hyv\u00e4\u00e4",
-      "url": "https://open.spotify.com/track/0vdMyN4EXP6MrisuNQSDNK"
     }
   ],
   "unique_name": "Nousussa",

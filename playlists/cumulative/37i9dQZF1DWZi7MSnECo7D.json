@@ -536,7 +536,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 220666,
       "name": "A \u00daltima Polka",
       "url": "https://open.spotify.com/track/2WjfSuQJnJBgZ47zbgeVde"
@@ -1560,7 +1560,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 194020,
       "name": "Ar em Roma",
       "url": "https://open.spotify.com/track/0UWDrDvjdZRee5lSRicMBC"
@@ -3015,6 +3015,28 @@
     },
     {
       "album": {
+        "name": "Tr\u00e9inquinump\u00e1ra 10: Campo Grande",
+        "url": "https://open.spotify.com/album/27zLGl3fnpaVB8Jb16Ctid"
+      },
+      "artists": [
+        {
+          "name": "Vitor Brauer",
+          "url": "https://open.spotify.com/artist/0LgGTp6dIjvLJ8Lx750VY8"
+        },
+        {
+          "name": "Jo\u00e3o Paulo Abdo",
+          "url": "https://open.spotify.com/artist/6amXzPNDt3wPPsRDmx5MZX"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173800,
+      "name": "Campo Grande Sucupira",
+      "url": "https://open.spotify.com/track/2ujtNL4lqZKiyc1bAh8uPq"
+    },
+    {
+      "album": {
         "name": "Can I Call You?",
         "url": "https://open.spotify.com/album/0njUjg620qif2q9nNW72RU"
       },
@@ -3786,7 +3808,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 243873,
       "name": "Coisado",
       "url": "https://open.spotify.com/track/2zDhk1TVLzqSpEsCuuMafP"
@@ -8508,7 +8530,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 220426,
       "name": "Infinito V\u00e3o",
       "url": "https://open.spotify.com/track/1R8Yv6VpNW9hTsStzqyjVD"
@@ -11347,6 +11369,24 @@
     },
     {
       "album": {
+        "name": "CORCEL",
+        "url": "https://open.spotify.com/album/70OWuDCbQynuYE6EwsYnS0"
+      },
+      "artists": [
+        {
+          "name": "Carmino",
+          "url": "https://open.spotify.com/artist/2q4wKrkDhx0s9zhcZxlIX2"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247231,
+      "name": "Neblina",
+      "url": "https://open.spotify.com/track/6hLDPZFw1YaH8P1DE0Zt9f"
+    },
+    {
+      "album": {
         "name": "nem sempre foi assim",
         "url": "https://open.spotify.com/album/6qJ4djzuo97V866oqDnkUn"
       },
@@ -11962,7 +12002,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 208260,
       "name": "N\u00e3o Havia Paz para o Alquimista",
       "url": "https://open.spotify.com/track/4VkvIhXRE8q6YTYmdKrwo3"
@@ -12960,7 +13000,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 184000,
       "name": "Ondas de choque e calor - Ao Vivo",
       "url": "https://open.spotify.com/track/37ERnN0mgHNHWLyHOzzlYu"
@@ -14346,7 +14386,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 249398,
       "name": "P\u00e9gaso",
       "url": "https://open.spotify.com/track/6Tz4qXP09rIOhYFhht69xy"
@@ -15622,6 +15662,24 @@
       "duration_ms": 175326,
       "name": "Se Voc\u00ea Quiser",
       "url": "https://open.spotify.com/track/6GinDJJ5NGdbrkSUrivGkz"
+    },
+    {
+      "album": {
+        "name": "Horizonte",
+        "url": "https://open.spotify.com/album/46X3ZRxtfXKWfTmGxVqsqL"
+      },
+      "artists": [
+        {
+          "name": "Ang\u00fastia Adolescente",
+          "url": "https://open.spotify.com/artist/6TcZ8Q33Ebmu35wpZghlc9"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178461,
+      "name": "Se Voc\u00ea Quiser (Me Ter)",
+      "url": "https://open.spotify.com/track/6TMzuU6cz3mFfSjE1dAiJF"
     },
     {
       "album": {
@@ -18593,6 +18651,24 @@
     },
     {
       "album": {
+        "name": "Vai Demorar",
+        "url": "https://open.spotify.com/album/0eAjUXRPEAnTY1EeMBxows"
+      },
+      "artists": [
+        {
+          "name": "capote",
+          "url": "https://open.spotify.com/artist/42o0MSN39FoXyQCNqXG1QG"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222000,
+      "name": "Vai Demorar",
+      "url": "https://open.spotify.com/track/539oyycxH91Y6SuYuFQqAr"
+    },
+    {
+      "album": {
         "name": "Amor Delirio",
         "url": "https://open.spotify.com/album/2JsFn6O8KPEX5UL2KSFugn"
       },
@@ -19270,7 +19346,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 279700,
       "name": "Voc\u00ea Se Passa",
       "url": "https://open.spotify.com/track/1lT6VwrOBbR4Qak8QcNfg4"
@@ -19648,7 +19724,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 87210,
       "name": "V\u00ed-Cio",
       "url": "https://open.spotify.com/track/4atCR1uhGE07qfYvsAJy3B"

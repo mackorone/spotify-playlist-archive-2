@@ -1077,6 +1077,24 @@
     },
     {
       "album": {
+        "name": "EXPIRE",
+        "url": "https://open.spotify.com/album/6b1CQyNYPgUyb5KPqOM6yq"
+      },
+      "artists": [
+        {
+          "name": "Philippine Lavrey",
+          "url": "https://open.spotify.com/artist/2o7TjwrbU1Q3BpUbUnQ9CY"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188684,
+      "name": "C'est pas grave",
+      "url": "https://open.spotify.com/track/1zHECSw2KB976uBCqGySQO"
+    },
+    {
+      "album": {
         "name": "C'est toi",
         "url": "https://open.spotify.com/album/6vUy11UYLwzE3V89PbpELy"
       },
@@ -1688,6 +1706,24 @@
       "duration_ms": 140139,
       "name": "COMME D'HABITUDE",
       "url": "https://open.spotify.com/track/6pN4HLeP58hfmSrp5Utjo2"
+    },
+    {
+      "album": {
+        "name": "Comme elle",
+        "url": "https://open.spotify.com/album/3tnYcaft5krFnutxkdkHrx"
+      },
+      "artists": [
+        {
+          "name": "DAYSY",
+          "url": "https://open.spotify.com/artist/6vorHF3qW6vODkQP51kGlk"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170969,
+      "name": "Comme elle",
+      "url": "https://open.spotify.com/track/6Z39kSKGWTEMRyKJul6ksI"
     },
     {
       "album": {
@@ -7927,6 +7963,24 @@
     },
     {
       "album": {
+        "name": "o\u00f9 aller ?",
+        "url": "https://open.spotify.com/album/6f84SEStJm8tWpWfq9wRCp"
+      },
+      "artists": [
+        {
+          "name": "Lo\u00efc Nottet",
+          "url": "https://open.spotify.com/artist/5nAiCPenjjdpUJAmElxmuu"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192373,
+      "name": "o\u00f9 aller ?",
+      "url": "https://open.spotify.com/track/1FIa2uEaKH4noqzFyp1poD"
+    },
+    {
+      "album": {
         "name": "Pa",
         "url": "https://open.spotify.com/album/5oC5RK98jimkmbolBJC5WF"
       },
@@ -12090,6 +12144,24 @@
       "duration_ms": 167128,
       "name": "\u00c9gar\u00e9",
       "url": "https://open.spotify.com/track/0cfxcc6fEDeafzlO5yNUV4"
+    },
+    {
+      "album": {
+        "name": "\u00c9toile Filante",
+        "url": "https://open.spotify.com/album/02o6yQRHzcr6hQaFPpwydn"
+      },
+      "artists": [
+        {
+          "name": "Adela Jens",
+          "url": "https://open.spotify.com/artist/3n2VXz6FfVZJp30KywlrRL"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184189,
+      "name": "\u00c9toile Filante",
+      "url": "https://open.spotify.com/track/035uC7pFh0HRHjuIBaNXFk"
     },
     {
       "album": {

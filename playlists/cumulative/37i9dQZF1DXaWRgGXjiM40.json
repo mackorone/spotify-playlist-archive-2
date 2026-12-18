@@ -125,6 +125,24 @@
     },
     {
       "album": {
+        "name": "Ao Vivo no Morumbis, Vol. 1",
+        "url": "https://open.spotify.com/album/6IjN7LU7HJY48gtd9tMPK3"
+      },
+      "artists": [
+        {
+          "name": "Victor & Leo",
+          "url": "https://open.spotify.com/artist/2HtEBtekn0bXogyogD3PTr"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264439,
+      "name": "Alucina\u00e7\u00f5es - Ao Vivo",
+      "url": "https://open.spotify.com/track/41KViQ2VmHBbbPTj7XvRwc"
+    },
+    {
+      "album": {
         "name": "Victor & Leo Ao Vivo Em Uberl\u00e2ndia",
         "url": "https://open.spotify.com/album/1po4TPOuh3zVj5fMqePCdC"
       },
@@ -1122,6 +1140,24 @@
       "duration_ms": 192410,
       "name": "Exclusividade - Ao Vivo",
       "url": "https://open.spotify.com/track/2s5tpyIbG70M0E8QuLTffS"
+    },
+    {
+      "album": {
+        "name": "Ativando o Modo Jads (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3CFwSIz6mpfhxz3eNPYW0G"
+      },
+      "artists": [
+        {
+          "name": "Jads & Jadson",
+          "url": "https://open.spotify.com/artist/3HxTMZ6kZ9OuvFfwcYJwov"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180890,
+      "name": "Expl\u00edcita - Ao Vivo",
+      "url": "https://open.spotify.com/track/1pPenzy033VVOd7LlPc86B"
     },
     {
       "album": {
@@ -2518,7 +2554,7 @@
       ],
       "date_added": "2023-04-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 156371,
       "name": "Serenata - Ao Vivo",
       "url": "https://open.spotify.com/track/5fY9bVl1Wj4PIM3wnduWop"
@@ -2594,7 +2630,7 @@
       ],
       "date_added": "2025-08-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 192799,
       "name": "Tail\u00e2ndia - Ao Vivo",
       "url": "https://open.spotify.com/track/3e5sfAnEtKRn0Uhi5uHbVv"

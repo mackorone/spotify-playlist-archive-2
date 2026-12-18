@@ -1,12 +1,12 @@
 {
   "description": "Big bands and tuxedos. The playlist for the wedding or just an elegant evening.",
-  "num_followers": 1217430,
+  "num_followers": 1217505,
   "original_name": "An Elegant Affair",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANugv3h6lD0mjQ8K4R5j3QOdF+n7",
+  "snapshot_id": "AAAAAO0f/BDSZ1ltpSo/jyDGzRiODUn6",
   "tracks": [
     {
       "added_at": "2026-10-09 08:32:48",
@@ -83,22 +83,6 @@
     {
       "added_at": "2026-10-09 08:32:48",
       "album": {
-        "name": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
-        "url": "https://open.spotify.com/album/7pBwUBRsdgtIyX7tGOmaoy"
-      },
-      "artists": [
-        {
-          "name": "Billie Holiday",
-          "url": "https://open.spotify.com/artist/1YzCsTRb22dQkh9lghPIrp"
-        }
-      ],
-      "duration_ms": 181440,
-      "name": "All of Me",
-      "url": "https://open.spotify.com/track/1LGqJ3nvxpVXDWpEzq4DJD"
-    },
-    {
-      "added_at": "2026-10-09 08:32:48",
-      "album": {
         "name": "The Legendary Bobby Darin",
         "url": "https://open.spotify.com/album/1j4n3aUX5f8LTf7ijPnzi7"
       },
@@ -111,6 +95,22 @@
       "duration_ms": 145933,
       "name": "More - Remastered 2004",
       "url": "https://open.spotify.com/track/7gxW8hMXEUkc1G3m7z9vei"
+    },
+    {
+      "added_at": "2026-10-09 08:32:48",
+      "album": {
+        "name": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "url": "https://open.spotify.com/album/7pBwUBRsdgtIyX7tGOmaoy"
+      },
+      "artists": [
+        {
+          "name": "Billie Holiday",
+          "url": "https://open.spotify.com/artist/1YzCsTRb22dQkh9lghPIrp"
+        }
+      ],
+      "duration_ms": 181440,
+      "name": "All of Me",
+      "url": "https://open.spotify.com/track/1LGqJ3nvxpVXDWpEzq4DJD"
     },
     {
       "added_at": "2026-10-09 08:32:48",
@@ -663,22 +663,6 @@
     {
       "added_at": "2026-10-09 08:32:48",
       "album": {
-        "name": "We Are In Love",
-        "url": "https://open.spotify.com/album/6Q2COpAGHfW1BeZrMIIY82"
-      },
-      "artists": [
-        {
-          "name": "Harry Connick, Jr.",
-          "url": "https://open.spotify.com/artist/6u17YlWtW4oqFF5Hn9UU79"
-        }
-      ],
-      "duration_ms": 154906,
-      "name": "Recipe For Love",
-      "url": "https://open.spotify.com/track/1xe4IvNW94G8R4KCHrLUt6"
-    },
-    {
-      "added_at": "2026-10-09 08:32:48",
-      "album": {
         "name": "This Guy's In Love",
         "url": "https://open.spotify.com/album/6CvJ1nkaBFnqfK1JSJ60Jy"
       },
@@ -691,6 +675,22 @@
       "duration_ms": 223066,
       "name": "This Guy's In Love With You",
       "url": "https://open.spotify.com/track/3l91QxfQ9vyxq5AJU4D1FC"
+    },
+    {
+      "added_at": "2026-10-09 08:32:48",
+      "album": {
+        "name": "We Are In Love",
+        "url": "https://open.spotify.com/album/6Q2COpAGHfW1BeZrMIIY82"
+      },
+      "artists": [
+        {
+          "name": "Harry Connick, Jr.",
+          "url": "https://open.spotify.com/artist/6u17YlWtW4oqFF5Hn9UU79"
+        }
+      ],
+      "duration_ms": 154906,
+      "name": "Recipe For Love",
+      "url": "https://open.spotify.com/track/1xe4IvNW94G8R4KCHrLUt6"
     },
     {
       "added_at": "2026-10-09 08:32:48",
@@ -935,22 +935,6 @@
     {
       "added_at": "2026-10-09 08:32:48",
       "album": {
-        "name": "Swingtime Again",
-        "url": "https://open.spotify.com/album/26aZe5wY5BaADUQ2ndQeQK"
-      },
-      "artists": [
-        {
-          "name": "Alice Babs",
-          "url": "https://open.spotify.com/artist/3omPckNeXtMpCdOXVfcOST"
-        }
-      ],
-      "duration_ms": 165800,
-      "name": "I Let a Song Go out of My Heart",
-      "url": "https://open.spotify.com/track/1DgQyMa4f1myDWa21BwgVq"
-    },
-    {
-      "added_at": "2026-10-09 08:32:48",
-      "album": {
         "name": "Wild Woman Tells All",
         "url": "https://open.spotify.com/album/2fvQLg0izPKs5QeweZskcT"
       },
@@ -963,6 +947,22 @@
       "duration_ms": 344800,
       "name": "You Are There (Orchestral Version)",
       "url": "https://open.spotify.com/track/4pwPTfmcuwKetSybXcQl9i"
+    },
+    {
+      "added_at": "2026-10-09 08:32:48",
+      "album": {
+        "name": "Swingtime Again",
+        "url": "https://open.spotify.com/album/26aZe5wY5BaADUQ2ndQeQK"
+      },
+      "artists": [
+        {
+          "name": "Alice Babs",
+          "url": "https://open.spotify.com/artist/3omPckNeXtMpCdOXVfcOST"
+        }
+      ],
+      "duration_ms": 165800,
+      "name": "I Let a Song Go out of My Heart",
+      "url": "https://open.spotify.com/track/1DgQyMa4f1myDWa21BwgVq"
     },
     {
       "added_at": "2026-10-09 08:32:48",

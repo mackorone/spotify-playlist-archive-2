@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdOAw8BT7AHt.md) - [plain]
 
 > The best of every corner of modern punk rock\. Cover: One Step Closer
 
-[Spotify](https://open.spotify.com/user/spotify) - 474,913 likes - 126 songs - 6 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 474,921 likes - 126 songs - 6 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -135,4 +135,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdOAw8BT7AHt.md) - [plain]
 | 125 | [Dying For Attention](https://open.spotify.com/track/2w4yXElAAyzp5ohtN6uGuN) | [nothing,nowhere.](https://open.spotify.com/artist/7FngGIEGgN3Iwauw1MvO4P) | [Dying For Attention](https://open.spotify.com/album/4c6mBdDThQUSmWLcmijh9K) | 3:25 |
 | 126 | [Starting Over Again](https://open.spotify.com/track/34VjbHxkXXjl7iv7df3rDt) | [Saosin](https://open.spotify.com/artist/1NUOfvAhA9AvsF1ISMkgHX) | [Starting Over Again](https://open.spotify.com/album/6KsGdacJiG8uv9F6o2bmfL) | 3:56 |
 
-Snapshot ID: `AAAAALkz6J286B1YvbzQ1OdpTb0PrQPq`
+Snapshot ID: `AAAAAIBfHpGJgBK9at59J6PbPRbHiaNL`

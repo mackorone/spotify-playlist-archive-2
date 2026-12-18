@@ -4,7 +4,7 @@
 
 > From the trenches\. Through the streets.<br/>Cover: Blaqbonez
 
-573 songs - 1 day 2 hr 4 min
+574 songs - 1 day 2 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -315,6 +315,7 @@
 | [Kilogram](https://open.spotify.com/track/0viaQlHq5KHyywH6rQyNjB) | [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9), [Famous Pluto](https://open.spotify.com/artist/2hg21aqtw66FhKSo3Uzbne) | [Kilometer II](https://open.spotify.com/album/2FJH9gV7isBuUno0lqGYBQ) | 2:03 | 2025-09-26 | 2026-08-28 |
 | [Ko Possible](https://open.spotify.com/track/6LZrYVJpaTUGmnxUiWSqcd) | [Candy Bleakz](https://open.spotify.com/artist/2QPpxx2U3qEeZZsF3uaXn0), [Hotkeed](https://open.spotify.com/artist/4hiQ7nJUqck7tqruunTKol) | [Ko Possible](https://open.spotify.com/album/2AQgwujElBT9oTirF9o8ch) | 1:58 | 2024-06-28 | 2024-07-19 |
 | [Koni Baje](https://open.spotify.com/track/4kOKUxm84unlT2VxwEp1pB) | [Lyta](https://open.spotify.com/artist/5Vok15YfAjyyCbUg5YBRGE), [Seyi Vibez](https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx) | [Stranger](https://open.spotify.com/album/5XgZB2QHhjbyFduvvHkh0A) | 2:13 | 2023-02-14 | 2023-02-17 |
+| [Korin \(feat\. Burna Boy\)](https://open.spotify.com/track/3DeUqiIXw3wKmSdBnkHcBT) | [Seyi Vibez](https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx), [Burna Boy](https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa) | [SWAGUU \(DELUXE\)](https://open.spotify.com/album/7hJoEolpazuYeutOKmYwa0) | 2:26 | 2026-12-18 |  |
 | [Kosalabaro](https://open.spotify.com/track/6M5uAfQ1rfLpgPAtl5ArCl) | [Portable](https://open.spotify.com/artist/5Sq9h4GMnTD99EyfZmYgqe) | [Ika of Africa](https://open.spotify.com/album/7a1ykEG6P58L8iJ4mnDSva) | 3:09 | 2022-11-25 | 2022-12-02 |
 | [Kowope](https://open.spotify.com/track/427Ghtd3sYoYAy1xVBVatt) | [Naira Marley](https://open.spotify.com/artist/5DfaMudUwkoz6TAPYifqkJ), [Zinoleesky](https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g), [Vusic](https://open.spotify.com/artist/1X8fnK2p6VSf01QOkUd97T) | [Kowope](https://open.spotify.com/album/00WHLYmEj2ENLQoFgYKdqh) | 3:31 | 2024-10-18 | 2026-10-19 |
 | [Kpe Paso](https://open.spotify.com/track/4Mlgf7GD6bbx09N4uxqU3S) | [Wande Coal](https://open.spotify.com/artist/1fYVmAFB7sC7eDoF3mJXla), [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr) | [Kpe Paso](https://open.spotify.com/album/4UwYrizY5gCAUZJugVF9DR) | 2:57 | 2023-02-03 | 2024-05-21 |
@@ -556,7 +557,7 @@
 | [We Worldwide](https://open.spotify.com/track/4SctYj8sqFHdgp2IllLaVB) | [NGwide](https://open.spotify.com/artist/6m4v2YRSRuGyGUhcHOitD3), [Smoothkiss](https://open.spotify.com/artist/2KU2wQXbSGz8p9oG02cZPr), [Lord Of Ajasa](https://open.spotify.com/artist/3wcv7UNQT5cqu5wGVFGqRJ), [Jamopyper](https://open.spotify.com/artist/7InYF1yp4vtlnMr1U4D3KZ) | [We Worldwide](https://open.spotify.com/album/7dF2oIDn5XwvFeHYxTtbST) | 3:43 | 2026-06-19 | 2026-06-26 |
 | [Wellsfargo \(2.0\)](https://open.spotify.com/track/0Bt4PgoeN5FRQ70Q1zczjN) | [Marleykiddo](https://open.spotify.com/artist/09gRSQOoMvuN6nxM5B7LlK), [Jo Blaq](https://open.spotify.com/artist/0wnWrcq0G3t1AEjDikGQnY) | [Malik](https://open.spotify.com/album/1Hd6zc4O0a2XJcSu3qpxmG) | 2:40 | 2025-08-15 | 2025-09-05 |
 | [What Can We Do](https://open.spotify.com/track/3m9hiplTCoIonDZfO2NIPB) | [Fitzy West](https://open.spotify.com/artist/77nPExxF79dZnp7LDXsZEr), [DMNVZ](https://open.spotify.com/artist/5M93rRgh3HIMte2fBVCZBR), [Carl Nunes](https://open.spotify.com/artist/4BkTFXaUWivBQa2UBqygbK) | [What Can We Do](https://open.spotify.com/album/4X5CXmE3lpi3VutY4DZKPL) | 4:04 | 2025-08-01 | 2025-08-15 |
-| [WhatsApp](https://open.spotify.com/track/2DRHfIWD9Mg70QgTxAKn4m) | [Seyi Vibez](https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx), [Bloody Civilian](https://open.spotify.com/artist/59gzAeE63TMTxOdjU3Ew0K) | [WhatsApp](https://open.spotify.com/album/1XzyxAC4BrXyqVmGNxM7vU) | 2:14 | 2024-05-10 |  |
+| [WhatsApp](https://open.spotify.com/track/2DRHfIWD9Mg70QgTxAKn4m) | [Seyi Vibez](https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx), [Bloody Civilian](https://open.spotify.com/artist/59gzAeE63TMTxOdjU3Ew0K) | [WhatsApp](https://open.spotify.com/album/1XzyxAC4BrXyqVmGNxM7vU) | 2:14 | 2024-05-10 | 2026-12-18 |
 | [Where I’m from](https://open.spotify.com/track/1oFabnkoJ01ksmSmyjELDl) | [Tml Vibez](https://open.spotify.com/artist/4x4ggvlhCaj5oNqKRRwOAL), [Seyi Vibez](https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx) | [Timileyin 2.0](https://open.spotify.com/album/6VNmpnogjMbZKJyzuj6c2a) | 2:39 | 2024-08-29 |  |
 | [WHITE LAMBO](https://open.spotify.com/track/1tTWlIdLDCWepo55CRkU0w) | [Shoday](https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW) | [WHITE LAMBO](https://open.spotify.com/album/3FaUK0uSyAxqfdfW26VuZv) | 2:42 | 2026-11-19 |  |
 | [Who dey come \(cruise beat\)](https://open.spotify.com/track/4aoNaVLRCGnKZYQv8EQz3Q) | [Son of Ika](https://open.spotify.com/artist/5XEgoROh3Nat8vH8PSb0Xi), [Ijoba yagi](https://open.spotify.com/artist/78BWqC86D3Q5UWnj3ohCQg) | [Who dey come \(cruise beat\)](https://open.spotify.com/album/6vPtQ8jZtQLWtT3LZqI3kZ) | 1:47 | 2022-06-29 | 2023-04-15 |

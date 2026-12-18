@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-03-22",
-  "description": "The best new AUS & NZ Rap. Cover: DIBZ",
+  "description": "The best new AUS & NZ Rap. Cover: Youngn Lipz",
   "name": "Local Hype",
   "tracks": [
     {
@@ -308,6 +308,28 @@
       "duration_ms": 135534,
       "name": "2EAZY",
       "url": "https://open.spotify.com/track/109kqw1njTghISsOY8c1YF"
+    },
+    {
+      "album": {
+        "name": "surfcloud",
+        "url": "https://open.spotify.com/album/3615t4I8MTTP37TrLmJ3zy"
+      },
+      "artists": [
+        {
+          "name": "Cult Sh\u03c6tta",
+          "url": "https://open.spotify.com/artist/3kjbXyjmFY15U6cCclZL3P"
+        },
+        {
+          "name": "DON!",
+          "url": "https://open.spotify.com/artist/6o6tpGl2HzLCQ0hGdRndQ5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 104358,
+      "name": "2k",
+      "url": "https://open.spotify.com/track/5DGcF98AHDb2NkaIkdj1y9"
     },
     {
       "album": {
@@ -4908,7 +4930,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 150857,
       "name": "buss out",
       "url": "https://open.spotify.com/track/58GGyuw63QOWRrtkMlCsaa"
@@ -6514,7 +6536,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 163229,
       "name": "Corners",
       "url": "https://open.spotify.com/track/5z1zXPPIULsMBirZzLXIqL"
@@ -6682,6 +6704,28 @@
       "duration_ms": 163373,
       "name": "CREW",
       "url": "https://open.spotify.com/track/50rG7ggLMQYl2JmcAR599P"
+    },
+    {
+      "album": {
+        "name": "CRIMINAL MINDS",
+        "url": "https://open.spotify.com/album/7DcDYXdPac6cPTZb25MRj4"
+      },
+      "artists": [
+        {
+          "name": "SXMPRA",
+          "url": "https://open.spotify.com/artist/14uo609t1MvRGZcskySt9R"
+        },
+        {
+          "name": "Pouya",
+          "url": "https://open.spotify.com/artist/4nXOZlYoAD67hF9aUEncMY"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129399,
+      "name": "CRIMINAL MINDS",
+      "url": "https://open.spotify.com/track/7fEwKu2ykPIWBteFVRRvDL"
     },
     {
       "album": {
@@ -11673,6 +11717,32 @@
     },
     {
       "album": {
+        "name": "GET DOWN!",
+        "url": "https://open.spotify.com/album/4GMcb8vMA5iV62HeiAih6y"
+      },
+      "artists": [
+        {
+          "name": "Hyan",
+          "url": "https://open.spotify.com/artist/6vuDNxdLvvXkOoAL9rZJBU"
+        },
+        {
+          "name": "Letoa",
+          "url": "https://open.spotify.com/artist/6x3qkVWtPGzHKCED9ATXrV"
+        },
+        {
+          "name": "BLEM",
+          "url": "https://open.spotify.com/artist/7zhnQbvIYT9v8Qwu3UN2Ko"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118208,
+      "name": "GET DOWN!",
+      "url": "https://open.spotify.com/track/5b13SsoaznonK7Eer0gB79"
+    },
+    {
+      "album": {
         "name": "Get Even",
         "url": "https://open.spotify.com/album/6UOiZTsn2LglCQa0ZaiEUZ"
       },
@@ -12212,6 +12282,28 @@
       "duration_ms": 249090,
       "name": "Goat",
       "url": "https://open.spotify.com/track/2jOqLrfpMZBOHMsdFQ39rm"
+    },
+    {
+      "album": {
+        "name": "GOBSMACKED",
+        "url": "https://open.spotify.com/album/6HWKUiSTnPBLP6dwdXEmCr"
+      },
+      "artists": [
+        {
+          "name": "Horrorshow",
+          "url": "https://open.spotify.com/artist/4sL6dLwItg7ppqj4NwEQr6"
+        },
+        {
+          "name": "Grieves",
+          "url": "https://open.spotify.com/artist/2ActkR0xU2ZiDhWYhijydE"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196098,
+      "name": "GOBSMACKED",
+      "url": "https://open.spotify.com/track/6RMjFU9FW5rlIwERCcxSsh"
     },
     {
       "album": {
@@ -14954,7 +15046,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 153428,
       "name": "IDFK",
       "url": "https://open.spotify.com/track/0YQE5ifusjCPWgwYXc45St"
@@ -15622,6 +15714,24 @@
       "duration_ms": 142500,
       "name": "jaws of the beast (freestyle)",
       "url": "https://open.spotify.com/track/3clvznjtiBZY4x2FA1KuMc"
+    },
+    {
+      "album": {
+        "name": "JBHIFI",
+        "url": "https://open.spotify.com/album/6yLvRAKPfp5q64vN7YVopt"
+      },
+      "artists": [
+        {
+          "name": "Domengo",
+          "url": "https://open.spotify.com/artist/6j7O4oifltP0qJSgKex4zs"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165974,
+      "name": "JBHIFI",
+      "url": "https://open.spotify.com/track/43cVCCCCtgbHkS1HwCcx6O"
     },
     {
       "album": {
@@ -21086,7 +21196,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 230000,
       "name": "No Deals",
       "url": "https://open.spotify.com/track/18MfM9lMmkwH2bnMDUKY2l"
@@ -27338,7 +27448,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 222802,
       "name": "SHIPS (feat. Flewnt & JJ Vacant)",
       "url": "https://open.spotify.com/track/1O5tPX9rFdpHhlb2Ht94wu"
@@ -33636,6 +33746,28 @@
       "duration_ms": 118591,
       "name": "Weather Balloons",
       "url": "https://open.spotify.com/track/1vEQKiq97O295UrKmVpppA"
+    },
+    {
+      "album": {
+        "name": "surfcloud",
+        "url": "https://open.spotify.com/album/3615t4I8MTTP37TrLmJ3zy"
+      },
+      "artists": [
+        {
+          "name": "Cult Sh\u03c6tta",
+          "url": "https://open.spotify.com/artist/3kjbXyjmFY15U6cCclZL3P"
+        },
+        {
+          "name": "DON!",
+          "url": "https://open.spotify.com/artist/6o6tpGl2HzLCQ0hGdRndQ5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 109649,
+      "name": "wedlock",
+      "url": "https://open.spotify.com/track/3TqqKUoNVI3aytLsWqchiV"
     },
     {
       "album": {

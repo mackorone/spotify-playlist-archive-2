@@ -2,9 +2,9 @@
 
 ### [R&Bae](https://open.spotify.com/playlist/37i9dQZF1DX2LoIIQLAhdb)
 
-> Le R&B français, nouvelle ère\. Photo : JEUDI x Warren Saada
+> Le R&B français, nouvelle ère\. Photo : Ronisia
 
-849 songs - 1 day 15 hr 46 min
+853 songs - 1 day 15 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@
 | [Aime\-moi, même..](https://open.spotify.com/track/6fyPNAUQ6Hb78xEKwzdZ5b) | [Asma](https://open.spotify.com/artist/0GAbpRBkxeFvT9d5yjOMrB) | [Aime\-moi, même..](https://open.spotify.com/album/2Si3nMgXlcPmDeKlOb4v3d) | 2:38 | 2026-02-12 | 2026-03-06 |
 | [All Time](https://open.spotify.com/track/3I1fU0PlmQmZ9UG50Uti1Q) | [Mkz03](https://open.spotify.com/artist/74v95iW9MSTppigeI0g5Fi) | [All Time](https://open.spotify.com/album/5tiR2iZvf89n33gT3GhFUR) | 2:37 | 2025-11-06 | 2025-11-28 |
 | [Aller retour](https://open.spotify.com/track/4wduvsRDvehncCMardqsQ6) | [Aöme](https://open.spotify.com/artist/2ylIlV0oukLVNOjsqv6HI8) | [528 HZ](https://open.spotify.com/album/3Sgzvftq9J9oLH66IVnoyd) | 3:18 | 2023-12-08 | 2023-12-22 |
-| [Aller sans retour](https://open.spotify.com/track/1ePJ1gQbI6qVkQcfqtn0Lv) | [Ocevne](https://open.spotify.com/artist/0K4D8NX2d2sMQlvWcfLhSL) | [Aller sans retour \- Music Monday](https://open.spotify.com/album/5g2gva6enwPlPvvIQojcj6) | 2:24 | 2026-11-05 |  |
+| [Aller sans retour](https://open.spotify.com/track/1ePJ1gQbI6qVkQcfqtn0Lv) | [Ocevne](https://open.spotify.com/artist/0K4D8NX2d2sMQlvWcfLhSL) | [Aller sans retour \- Music Monday](https://open.spotify.com/album/5g2gva6enwPlPvvIQojcj6) | 2:24 | 2026-11-05 | 2026-12-18 |
 | [Alliées](https://open.spotify.com/track/1tOGpuxggC1Zt08X1X7R9U) | [Mibsy](https://open.spotify.com/artist/4m3boOebrQnZ6ITM0B7vbB) | [Alliées](https://open.spotify.com/album/2nw6TpQGN46cfC9IecyfV2) | 2:26 | 2024-10-24 | 2024-11-15 |
 | [Alliés](https://open.spotify.com/track/2qyLMmwoNMu5UbUVkKZDJo) | [KRN](https://open.spotify.com/artist/3qbqyAhAkU804siT3gPzK5), [Bilton](https://open.spotify.com/artist/5OeY6e62St2Nubj9hbfuIb) | [Alliés](https://open.spotify.com/album/3GPJ5CsnhSFp6quFRzNtFL) | 2:57 | 2023-03-23 | 2023-05-26 |
 | [Allo](https://open.spotify.com/track/3aeCyLTeN6ypImKPtdjYjZ) | [Moha K](https://open.spotify.com/artist/6o5sl0TGublDPXyMHdMq1E), [Lyna Mahyem](https://open.spotify.com/artist/0Yj3N31EWXHc6e3eDyJPLP) | [Allo](https://open.spotify.com/album/1JcEpcqvv3IMdtcupUh0yD) | 3:15 | 2023-10-12 | 2024-01-26 |
@@ -67,6 +67,7 @@
 | [BAD MAN](https://open.spotify.com/track/3soVBi0EVGXd3CLNDkdozg) | [Yardenn](https://open.spotify.com/artist/28Ne64DUH2VrQ6WrvPuzpv) | [BAD MAN](https://open.spotify.com/album/0UMLUuo3wql64St8hQsJLD) | 3:22 | 2026-06-18 | 2026-07-10 |
 | [Bahinileek](https://open.spotify.com/track/5QkDN5bbfoi2RXMpFO1Lj9) | [Nej](https://open.spotify.com/artist/3BQ9mWlgFRfMr5EdNfc10a) | [Bahinileek](https://open.spotify.com/album/1qMsq1oqugqTR3nQQGcF3S) | 3:17 | 2024-07-18 | 2025-01-10 |
 | [Baila](https://open.spotify.com/track/1dChhYVUE95OoTKEWjl3tI) | [Sirine LV](https://open.spotify.com/artist/2KEL18awtDFoxvOHQiuRw5) | [Baila](https://open.spotify.com/album/37Zp477hRHFvD1JYvMhOX4) | 2:15 | 2024-08-15 | 2024-09-20 |
+| [Bandit légal](https://open.spotify.com/track/6A17p8l6SQfHJkElabov5F) | [Beverly Bardo](https://open.spotify.com/artist/2zy9CTdiQNRBLOJiyH5Zol) | [Bandit légal](https://open.spotify.com/album/6mJTosMrjczXKIjD2iMDjl) | 3:38 | 2026-12-17 |  |
 | [BB](https://open.spotify.com/track/1LuYLVEVdXwHpgnEM7BNeq) | [Dessplora](https://open.spotify.com/artist/3VZU5ip7b3Bwywo1ST9xif) | [BB](https://open.spotify.com/album/1aJnsqQzrqxCvcTxXxM50M) | 2:05 | 2023-04-27 | 2023-06-23 |
 | [BBL.00](https://open.spotify.com/track/5bNNfbBd4IWXxiuCa9Ahjs) | [Arma Jackson](https://open.spotify.com/artist/22I8wvU1Zw6EMiOt4W98BN), [Guy2Bezbar](https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh) | [BBL.00](https://open.spotify.com/album/3cVUQkTMX95geb9vV6KXZ1) | 2:39 | 2024-11-21 | 2025-04-11 |
 | [BBM](https://open.spotify.com/track/7dMVHcxpbKHHLESDNvHtlf) | [Fresh](https://open.spotify.com/artist/3W9AQyaIGdR8htZXVGwl1X), [Naza](https://open.spotify.com/artist/7xNYY1Zkb1vks5m9ATlJok) | [BBM](https://open.spotify.com/album/5KUSAHvsFggDzuRk4uzvyZ) | 2:59 | 2023-05-18 | 2023-09-15 |
@@ -115,6 +116,7 @@
 | [Cadenas](https://open.spotify.com/track/4DxibDt2Gu4EUyjIFx7uDu) | [Tayron Kwidan's](https://open.spotify.com/artist/1wlqglR1kdPF2T0Rxee11v) | [Cadenas](https://open.spotify.com/album/3HWegbJMauwzBEurhLQKDk) | 3:08 | 2025-11-06 | 2025-12-12 |
 | [CADILLAC](https://open.spotify.com/track/4eQ2L4muTCOHID7hQ7Tm7N) | [Ocevne](https://open.spotify.com/artist/0K4D8NX2d2sMQlvWcfLhSL) | [CADILLAC](https://open.spotify.com/album/3ylfUBBmPiRXupFpmSfawO) | 1:36 | 2024-11-07 | 2024-11-29 |
 | [Call Me Mommy](https://open.spotify.com/track/3KSfHcdJF24FCiwY9W46bo) | [7iaa](https://open.spotify.com/artist/753CpLj7OaZZbx5qLWHFpl) | [Call Me Mommy](https://open.spotify.com/album/2sBG76tbuxuhGgyb5dJqsu) | 3:19 | 2026-04-30 | 2026-06-19 |
+| [Call me only](https://open.spotify.com/track/3oVJx1YCJzJpSQhBH4nuZO) | [Nassio](https://open.spotify.com/artist/4N8BU7w1bUqmPtNugrzoju) | [Call me only](https://open.spotify.com/album/6WxN8bbt1OOvG7G8kWW8sH) | 2:14 | 2026-12-17 |  |
 | [Call Of](https://open.spotify.com/track/1MbnWmMVrMZZdXtJu5Aepb) | [Ronisia](https://open.spotify.com/artist/4krMq8pXkLVTGplpYgHlnV) | [Call Of](https://open.spotify.com/album/0VBseUK2RCzUV9fv9aVSlH) | 2:39 | 2025-01-23 | 2025-03-14 |
 | [Canada Goose](https://open.spotify.com/track/47YYZxJqZsXptKLkrSETBN) | [BOLEMVN](https://open.spotify.com/artist/0gGcw3tA1fZoF23qa8KFb7), [Joé Dwèt Filé](https://open.spotify.com/artist/26zgIfFyTCImkHAp5gwKW8) | [Canada Goose](https://open.spotify.com/album/562Ms3NgGRawf5rRcxrwAv) | 3:12 | 2024-05-02 | 2024-06-07 |
 | [Candy](https://open.spotify.com/track/0U8PAXrNktnPR0aQEmfV5P) | [Low Jay](https://open.spotify.com/artist/33hTLTCjEmYAKaLspM8M2N) | [Candy](https://open.spotify.com/album/75Q2UhYj53Mjqc7DXeGEY3) | 2:32 | 2024-02-08 | 2024-05-10 |
@@ -219,7 +221,7 @@
 | [Don Junio](https://open.spotify.com/track/7mR7mFAXJRQeR1M1pWVgsy) | [ \(D\)Juno](https://open.spotify.com/artist/47NPZW7ZtxGEY1P8Pa4AzY) | [Don Junio](https://open.spotify.com/album/1WogymgPlxAnUleQFmEJyV) | 3:06 | 2026-09-17 | 2026-12-11 |
 | [DONNE MOI](https://open.spotify.com/track/6zGlIUIqXOKApFfwCSLzzJ) | [Low Jay](https://open.spotify.com/artist/33hTLTCjEmYAKaLspM8M2N) | [DONNE MOI](https://open.spotify.com/album/4hGGe3pyyfwZ0D0wx370hg) | 3:26 | 2025-05-22 | 2025-09-12 |
 | [DONNE\-MOI TOUT](https://open.spotify.com/track/79cegZJZ5KhXeDMlhnvLoM) | [Cadie Nelva](https://open.spotify.com/artist/5bc40hS4uxthRoyQeyAbqG) | [DONNE MOI TOUT](https://open.spotify.com/album/3lWXAEb4dAMNqPl2CFUw53) | 3:13 | 2025-10-02 | 2025-11-07 |
-| [Don‘t tell me](https://open.spotify.com/track/0bnCNxHiSRqwwLrC5ZRBnU) | [7iaa](https://open.spotify.com/artist/753CpLj7OaZZbx5qLWHFpl) | [Don‘t tell me](https://open.spotify.com/album/5bmlgb60OzvS8NMGsZfmkn) | 2:50 | 2026-11-05 |  |
+| [Don‘t tell me](https://open.spotify.com/track/0bnCNxHiSRqwwLrC5ZRBnU) | [7iaa](https://open.spotify.com/artist/753CpLj7OaZZbx5qLWHFpl) | [Don‘t tell me](https://open.spotify.com/album/5bmlgb60OzvS8NMGsZfmkn) | 2:50 | 2026-11-05 | 2026-12-18 |
 | [Dopamine](https://open.spotify.com/track/36ntyJsQjDBDSAnjxz96MD) | [0zaru](https://open.spotify.com/artist/5LMCpz8qYwAGcVSyNX0gvH) | [Dopamine](https://open.spotify.com/album/1TihwEVRCTG3DusEz0Rlr4) | 2:31 | 2026-08-06 | 2026-11-13 |
 | [Dose](https://open.spotify.com/track/5UgJpQ5ZAGE2mYSxsW637J) | [Kiara Prince](https://open.spotify.com/artist/69v2Fln5aOlWgbGQuOidIB) | [1m65](https://open.spotify.com/album/7yrDGWcX1r3AFHgZMoW5SY) | 3:08 | 2025-10-23 | 2025-11-14 |
 | [Double Jeu](https://open.spotify.com/track/5CkrxFlXXBSLqs3cslTnpF) | [Awa Imani](https://open.spotify.com/artist/25b5cIThNFVHmLF2DQ814i), [Lyna Mahyem](https://open.spotify.com/artist/0Yj3N31EWXHc6e3eDyJPLP) | [Double Jeu](https://open.spotify.com/album/7siHw2KsKpvxF3QWIaFAz2) | 2:44 | 2023-11-16 | 2023-12-30 |
@@ -556,7 +558,7 @@
 | [One Shot](https://open.spotify.com/track/0xg5ABhF24UFZ20SUntmMu) | [Ocevne](https://open.spotify.com/artist/0K4D8NX2d2sMQlvWcfLhSL), [JEY BROWNIE](https://open.spotify.com/artist/7kaoO6sl3TKJ6p31PxqubZ), [Marjinal](https://open.spotify.com/artist/2kw3kVYH86s8K0O4Pebofm) | [One Shot](https://open.spotify.com/album/3ckCqfuPbJrufOimBv51mh) | 1:45 | 2023-11-23 | 2024-02-16 |
 | [Ororo](https://open.spotify.com/track/2cBTFT4Q0C1rHqIFMP01Gt) | [Aïshé](https://open.spotify.com/artist/0d332SkvomPxlORvEKIrBo), [Booba](https://open.spotify.com/artist/58wXmynHaAWI5hwlPZP3qL) | [Ororo](https://open.spotify.com/album/2z0e1ByVQreh6PEAVAU2bg) | 2:35 | 2025-09-11 | 2025-11-07 |
 | [OU](https://open.spotify.com/track/2aRQ3urYDd2FhUE8nZrmGN) | [Yardenn](https://open.spotify.com/artist/28Ne64DUH2VrQ6WrvPuzpv) | [MOOD](https://open.spotify.com/album/3RQvhYJRoRl9nX7eL6uBWi) | 2:20 | 2025-05-08 | 2025-05-30 |
-| [Oublie moi](https://open.spotify.com/track/7DyiDYRk0UasuC71ukfUs7) | [Kurtys](https://open.spotify.com/artist/732YXWHf1cGFf2CufOIHsU) | [Oublie moi](https://open.spotify.com/album/3Ca1XR9fSPwJTeXNWGUd5p) | 2:29 | 2026-11-12 |  |
+| [Oublie moi](https://open.spotify.com/track/7DyiDYRk0UasuC71ukfUs7) | [Kurtys](https://open.spotify.com/artist/732YXWHf1cGFf2CufOIHsU) | [Oublie moi](https://open.spotify.com/album/3Ca1XR9fSPwJTeXNWGUd5p) | 2:29 | 2026-11-12 | 2026-12-18 |
 | [Oublie moi](https://open.spotify.com/track/48WvqemfqbA3dvefYPul7b) | [Nalaa](https://open.spotify.com/artist/5f6QSFbborpKJmzbQFDAMx) | [Oublie moi](https://open.spotify.com/album/2mtjMDpwcyem8ZoIUNtYok) | 2:52 | 2022-11-24 | 2023-01-20 |
 | [Oublie ton ex](https://open.spotify.com/track/1yphWz5bG21tINheF4Ud9R) | [Wilson](https://open.spotify.com/artist/7ndfTr3ku2KUcZY73ZIX6j) | [Oublie ton ex](https://open.spotify.com/album/2u7GuKbKtA2Nf11DcCi7jl) | 2:32 | 2023-09-14 | 2023-12-15 |
 | [Oublier](https://open.spotify.com/track/4Oz5nbenyDDb9AaeNDzZMw) | [Rsko](https://open.spotify.com/artist/3L774tiJRvPmAS90pOLB44) | [En chemin II](https://open.spotify.com/album/3guI5LNHiG7JE59DuAlyiQ) | 3:06 | 2024-10-24 | 2025-07-11 |
@@ -648,6 +650,7 @@
 | [Rappel](https://open.spotify.com/track/7CjR90qslGmLW5dsnaKZay) | [Maud Elka](https://open.spotify.com/artist/2U3zSgyMqytkWn9ZmX94ZR) | [Rappel](https://open.spotify.com/album/5lo9NrxVfWLQLcQ9D8WAaX) | 2:27 | 2024-11-07 | 2025-04-11 |
 | [Rassure\-toi](https://open.spotify.com/track/5Y4ryOk5BqUVPOXLmiHKF0) | [Cadie Nelva](https://open.spotify.com/artist/5bc40hS4uxthRoyQeyAbqG) | [Rassure\-toi](https://open.spotify.com/album/08kXWDkoGFhwlg5NPatEXo) | 2:54 | 2023-08-24 | 2023-10-13 |
 | [Ratpee](https://open.spotify.com/track/5SGigZp4N2psWX9qndgjcw) | [Erwann](https://open.spotify.com/artist/7JwYIB7nmV29E6Etk6crc1) | [Ratpee](https://open.spotify.com/album/4sZ9dczMkdTEz5jI3X1uxR) | 2:41 | 2026-03-05 | 2026-04-03 |
+| [RDV \- Bonus](https://open.spotify.com/track/6dagfBGzWlTzHAjmfUdynB) | [Ocevne](https://open.spotify.com/artist/0K4D8NX2d2sMQlvWcfLhSL) | [Music Monday \- Archive 001](https://open.spotify.com/album/2n1U9v0BtBRoDAZTgqqxSv) | 2:44 | 2026-12-17 |  |
 | [Ready pour toi](https://open.spotify.com/track/60tv6rj8FjizLupCy3d51G) | [Jäde](https://open.spotify.com/artist/52CEzAtIDEJInO8yL0blFB) | [Ready pour toi](https://open.spotify.com/album/2qLdyWpYhnQYhvQiRhdyfH) | 2:12 | 2025-10-09 | 2025-11-07 |
 | [Recommencer](https://open.spotify.com/track/6EF6zlUNisqtLfHEvpTsIF) | [AMK](https://open.spotify.com/artist/1AFQg3CpeciNbd120XZDmi) | [La Vie de Roni](https://open.spotify.com/album/778m8T5Wd138JDqikOE8Ef) | 2:43 | 2023-07-27 | 2023-09-08 |
 | [Recommencer Pt.2](https://open.spotify.com/track/7qekyyp9UZWV3ZgAbGXanv) | [AMK](https://open.spotify.com/artist/1AFQg3CpeciNbd120XZDmi), [Yorssy](https://open.spotify.com/artist/4v3iE7RK6SOyplsSQxZsjc) | [15 Vol.2 : La polyvalence est un don](https://open.spotify.com/album/0X943C64oj0FwgOnZDaTm9) | 2:50 | 2024-10-10 | 2025-02-21 |
@@ -801,6 +804,7 @@
 | [Tout se sait](https://open.spotify.com/track/3AwtCxUXJfQqy2mwWVRzTl) | [Lyna Mahyem](https://open.spotify.com/artist/0Yj3N31EWXHc6e3eDyJPLP), [Imen Es](https://open.spotify.com/artist/7CW7QdOgRStOg7JktRuZ3E) | [Tout se sait](https://open.spotify.com/album/4HopVoWJplseTouNu1qJnU) | 3:32 | 2026-01-15 | 2026-02-27 |
 | [Toxic](https://open.spotify.com/track/69YKkqBo1RGZzW6z3cBfiQ) | [Djeneva](https://open.spotify.com/artist/74Bk9HuRAbkzv775XaTS2E) | [Djene's Room](https://open.spotify.com/album/2Cw6MkVoG0jxOfywMc9zyE) | 2:48 | 2024-12-05 | 2025-01-17 |
 | [TPMP](https://open.spotify.com/track/5c99frMDxk1WXXhyd9jdHb) | [Lyna Mahyem](https://open.spotify.com/artist/0Yj3N31EWXHc6e3eDyJPLP) | [TPMP](https://open.spotify.com/album/4Z2k0UlODEiPW49gbqL7AT) | 2:42 | 2024-01-11 | 2024-05-17 |
+| [Track 1](https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP) | [Matieu White](https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9) | [LIÉS](https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ) | 0:00 | 2026-12-17 |  |
 | [Trahison](https://open.spotify.com/track/4KlcmzQslGv5RDpGLEykG9) | [Maïssa](https://open.spotify.com/artist/2E1HBeu5oSprLnGtpuEv1Y) | [Pièce Maîtresse](https://open.spotify.com/album/3ZAiBEiCKVYwdeiWHEYIU3) | 2:56 | 2023-10-26 | 2023-12-08 |
 | [TRAHISON](https://open.spotify.com/track/269DbrTGcrViFXKbNw7per) | [SenSey'](https://open.spotify.com/artist/23u2dvae3e0f3caJSqdlN5) | [De retour à Konoha](https://open.spotify.com/album/06EMw6WnmOqIuiFufY7eYg) | 3:03 | 2026-12-03 | 2026-12-15 |
 | [TRASH](https://open.spotify.com/track/1hxmWeKn0vU5Re70KXEUhy) | [Sassy](https://open.spotify.com/artist/7xctvxd7HiY2nLko37YEx2), [Mkz03](https://open.spotify.com/artist/74v95iW9MSTppigeI0g5Fi) | [TRASH](https://open.spotify.com/album/4ZDOGNZRO5uWmSXiFLwTn8) | 3:30 | 2023-12-21 | 2024-03-01 |

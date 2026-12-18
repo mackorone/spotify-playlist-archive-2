@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVxoleDT3ILq.md) - [plain]
 
 > Hesse Kassel en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 113,099 likes - 70 songs - 4 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 113,112 likes - 70 songs - 4 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVxoleDT3ILq.md) - [plain]
 | 69 | [CARAMELO SALADO](https://open.spotify.com/track/2nUPu4oONnkYWxbd2ykR9C) | [pau](https://open.spotify.com/artist/3K8xLmnOqUqGGaLzL0DvL3), [Bronko Yotte](https://open.spotify.com/artist/6l78ydrIl7eG2kPTwGXaz7) | [RIQUÍSIMO](https://open.spotify.com/album/16Lz1ETvXoXUE0VtAUkWwV) | 3:30 |
 | 70 | [Tu y Yo en la Nube](https://open.spotify.com/track/2Svldl4pB0S7F3JBaRTYMz) | [La Hipocresía Mató al Gato](https://open.spotify.com/artist/2JawDgk6R97R9UMZJ07IBe) | [Tu y Yo en la Nube](https://open.spotify.com/album/6s2M3TddAm5MxYZvOcybnH) | 2:56 |
 
-Snapshot ID: `AAAAAObiWwb5w0u9xC5liITgMddDQcl+`
+Snapshot ID: `AAAAANParKtyc3Owq2DEl6PQ0Wcb5aj2`

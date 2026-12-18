@@ -4,7 +4,7 @@
 
 > Dead dove, don&\#x27;t eat
 
-72 songs - 4 hr 14 min
+73 songs - 4 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@
 | [My Axe](https://open.spotify.com/track/21DhGvrfC9W2FBjW5EJmWE) | [Insane Clown Posse](https://open.spotify.com/artist/4xtWjIlVuZwTCeqVAsgEXy) | [Jugganauts \- The Best Of ICP](https://open.spotify.com/album/1SjluyIg7rIF87i76JxlhH) | 3:53 | 2024-11-15 |  |
 | [No Irish Need Apply](https://open.spotify.com/track/29QLU0cH9Ibwv12WRQMB9r) | [Joe Glazer](https://open.spotify.com/artist/0mbpwhdmzWPMzw0881Ylzt) | [We've Only Just Begun: A Century of Labor Song](https://open.spotify.com/album/67h5o3Y9jnOGMk9kfaJnoG) | 2:10 | 2024-09-16 |  |
 | [Normalization Blues](https://open.spotify.com/track/73UkvR1L7OGsslFutaBvjp) | [AJJ](https://open.spotify.com/artist/4IDpDJIDfK96HMLD4Tphyl) | [Good Luck Everybody](https://open.spotify.com/album/2SvkUGRbWkrnsytUsINzf6) | 2:39 | 2024-11-28 |  |
+| [ON THE ROB](https://open.spotify.com/track/1Heyj28mNxmNAOxenncG0z) | [Cheap Dirty Horse](https://open.spotify.com/artist/29GJwI7K5PGd2JelFIiQ9m) | [ON THE ROB](https://open.spotify.com/album/23LyzprEmZJmcauZuOw9EN) | 4:17 | 2026-12-17 |  |
 | [One Big Gay Disco](https://open.spotify.com/track/5oO1Jhord8LXAuTLLRuZJJ) | [Louis La Roche](https://open.spotify.com/artist/0a03X57i18eG1yBzpmhZAs) | [We're Not So Different](https://open.spotify.com/album/7HzNAPDOT70DUBT2nL2n9K) | 4:36 | 2024-10-17 |  |
 | [Only a Pawn in Their Game](https://open.spotify.com/track/6lib77q4koq52srysevRfT) | [Bob Dylan](https://open.spotify.com/artist/74ASZWbe4lXaubB36ztrGX) | [The Times They Are A\-Changin'](https://open.spotify.com/album/7DZeLXvr9eTVpyI1OlqtcS) | 3:32 | 2023-05-22 |  |
 | [Pink Rover](https://open.spotify.com/track/6xeMsEEUC7lhZc9xLty606) | [Scene Queen](https://open.spotify.com/artist/6WandyxeDxlcOTwxtnTKP4) | [Bimbocore](https://open.spotify.com/album/40yJpavMZdcV1lhGNwWJZ0) | 1:58 | 2024-12-12 |  |

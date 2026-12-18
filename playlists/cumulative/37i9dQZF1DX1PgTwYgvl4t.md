@@ -4,7 +4,7 @@
 
 > Get served with the best Nigerian worship songs\. Cover: Kaestrings
 
-492 songs - 2 day 14 hr 48 min
+493 songs - 2 day 14 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@
 | [Amioluwa](https://open.spotify.com/track/2taXjxwpS0Mrl3PqdwWHPu) | [Sunmisola Agbebi](https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU), [Yinka Okeleye](https://open.spotify.com/artist/0QD66eLbMvlwcjQVUtKpo9) | [Amioluwa](https://open.spotify.com/album/7syagUQVNcJnnRg9ZIHQfd) | 10:07 | 2026-01-09 |  |
 | [Ancient Of Days](https://open.spotify.com/track/3ctUHoWUVro9rg6O2NJL4b) | [Blessing Oghie](https://open.spotify.com/artist/3cjdK2MpW3OJD8ywQD67Tn) | [Ancient Of Days](https://open.spotify.com/album/1z3ORQmy11HXglZnVXLLqv) | 2:20 | 2025-01-31 | 2025-05-16 |
 | [Anointed](https://open.spotify.com/track/7gsRLkrlnZHlqsUQKwAlIK) | [Pastor Emmanuel Iren](https://open.spotify.com/artist/1Ge81wiDXhRxTHVE1pdHyw) | [Refresh](https://open.spotify.com/album/7gfD5hDy9XdqLXHyZVpcPK) | 7:07 | 2026-12-11 |  |
-| [Anointed](https://open.spotify.com/track/0DOc9cCC5j07CXIAC02onH) | [Pastor Emmanuel Iren](https://open.spotify.com/artist/1Ge81wiDXhRxTHVE1pdHyw), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [Anointed](https://open.spotify.com/album/3Zk2GrpqEBsraDxXPp9aKH) | 7:06 | 2025-10-10 |  |
+| [Anointed](https://open.spotify.com/track/0DOc9cCC5j07CXIAC02onH) | [Pastor Emmanuel Iren](https://open.spotify.com/artist/1Ge81wiDXhRxTHVE1pdHyw), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [Anointed](https://open.spotify.com/album/3Zk2GrpqEBsraDxXPp9aKH) | 7:06 | 2025-10-10 | 2026-12-18 |
 | [Anu Wamiri \(Mercy Found Me\)](https://open.spotify.com/track/0oMMY2OWcNhMCswB7LIWC4) | [Victoria Orenze](https://open.spotify.com/artist/4NS4onS3tvVfCJk2sJ7vso), [Dunsin Oyekan](https://open.spotify.com/artist/49BZ6sJNhvubVBsomYuLFM) | [Gratitude \(Reflections\)](https://open.spotify.com/album/0rJTywMRNMrOmpXx4oxGqD) | 11:09 | 2026-04-01 | 2026-04-07 |
 | [Anyi N'Aja Gi Mma](https://open.spotify.com/track/35aI26xlAZtoO9Eajcnu5k) | [Prosper King](https://open.spotify.com/artist/60JSlzTzBBsoRxuDrI9x3A) | [Anyi N'Aja Gi Mma](https://open.spotify.com/album/1oeU1Hvzr40kM1SQbdpfwf) | 2:10 | 2024-12-20 | 2025-02-21 |
 | [Anytime Anyday](https://open.spotify.com/track/1anvi7u6XDv03ZoPQc8e4r) | [Moses Bliss](https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM) | [Anytime Anyday](https://open.spotify.com/album/7HDwkbzwTBQUiQog0OjUGC) | 3:26 | 2024-06-07 | 2025-06-06 |
@@ -162,6 +162,7 @@
 | [God of Vengeance](https://open.spotify.com/track/49uKEYQfVMvvXdrKVskMhd) | [Minister GUC](https://open.spotify.com/artist/5F9NFQsix9CwLRFKUbyCEL) | [The Message](https://open.spotify.com/album/4Ms9jXii2uQWm8mjxvnqLd) | 9:17 | 2024-05-09 |  |
 | [God Turned It Around](https://open.spotify.com/track/4lhSUVejTiMCyE7CbytBx2) | [Tim Godfrey](https://open.spotify.com/artist/509E47UmbRPKWPXOMaieh2), [Nathaniel Bassey](https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn), [Tim Bowman Jr.](https://open.spotify.com/artist/5A8ZfGPAh4EUTmOJ0Fck3l), [Tim Bowman](https://open.spotify.com/artist/0lVHG6dLy7suf4FaubTzF5) | [Greater](https://open.spotify.com/album/1NvyHmtKdJtXNPeYvjIoui) | 10:19 | 2024-05-09 |  |
 | [Good God](https://open.spotify.com/track/3sj94nxEe8RNwUtew2FvFq) | [Minister GUC](https://open.spotify.com/artist/5F9NFQsix9CwLRFKUbyCEL), [Sunmisola Agbebi](https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU) | [Good God](https://open.spotify.com/album/7deIkmtEUfNPRRHUNmXTI4) | 14:49 | 2025-12-12 |  |
+| [Grace and Mercy \- Live](https://open.spotify.com/track/5boQXutXOdGczAweWBlILE) | [Evans Ogboi](https://open.spotify.com/artist/2atv3xZ8TKAZoDUWES3ho0) | [Grace and Mercy \(Live\)](https://open.spotify.com/album/4DbWA9i18HxjPiIAY5HitI) | 7:49 | 2026-12-18 |  |
 | [GRACE BROUGHT ME](https://open.spotify.com/track/0O50xj1xKcpegzwD3Ikqn7) | [TheWorshipper EPG](https://open.spotify.com/artist/43XHvBQtirLrlrFaIsSwli) | [GRACE BROUGHT ME](https://open.spotify.com/album/4FcRs4OaoI32rvzOAjEPIE) | 5:48 | 2026-10-30 |  |
 | [Grateful Heart](https://open.spotify.com/track/21yiBzduCsvNj8T1IfAxqW) | [Mike Aremu](https://open.spotify.com/artist/714vqy5IsHxOtHRvGIkIYX), [Gabriel Eziashi](https://open.spotify.com/artist/6sx0dcFppnpZl1HSX6cCqx) | [Grateful Heart](https://open.spotify.com/album/4HO18DE8AnweK0SU2vUG3v) | 3:21 | 2025-09-05 | 2025-11-14 |
 | [Great and Mighty](https://open.spotify.com/track/0Xpb7quWmjbEUtMolZKuBr) | [David Forlu](https://open.spotify.com/artist/3GZOiQIDEfPmITy20a8Wto) | [Great and Mighty](https://open.spotify.com/album/2NM3BD949dyy9SA5b5rN4s) | 6:35 | 2025-08-29 | 2025-10-17 |

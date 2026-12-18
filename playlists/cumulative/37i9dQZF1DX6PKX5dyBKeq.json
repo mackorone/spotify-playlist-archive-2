@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2020-05-22",
-  "description": "The Best of Hip-Hop, Rap, Grime and Drill from the UK. Cover: Pa Salieu",
+  "description": "The Best of Hip-Hop, Rap, Grime and Drill from the UK. Cover: Tkandz",
   "name": "Rap UK",
   "tracks": [
     {
@@ -1214,7 +1214,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 120000,
       "name": "40eu",
       "url": "https://open.spotify.com/track/1l78eS3FiekEv8MIUxhqYo"
@@ -10919,6 +10919,24 @@
     },
     {
       "album": {
+        "name": "CR4 FREESTYLE",
+        "url": "https://open.spotify.com/album/51vjqslWEfKxl4SXS9isSU"
+      },
+      "artists": [
+        {
+          "name": "Skirmish",
+          "url": "https://open.spotify.com/artist/5K2GSK8mGJrO5pkfL5neXc"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 95492,
+      "name": "CR4 FREESTYLE",
+      "url": "https://open.spotify.com/track/6r9xwDQx6cK517z2wkiRO5"
+    },
+    {
+      "album": {
         "name": "Cramp Dat",
         "url": "https://open.spotify.com/album/6pQFDTXPbjyzniIMQo0AsA"
       },
@@ -19718,7 +19736,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 85334,
       "name": "hackney_wick",
       "url": "https://open.spotify.com/track/668eTlw1gXdgd4yIPftSc6"
@@ -31286,7 +31304,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 136000,
       "name": "NO GOOD",
       "url": "https://open.spotify.com/track/4GkE15Y2zlM05q2NbutbWb"
@@ -50379,6 +50397,24 @@
     },
     {
       "album": {
+        "name": "Zombie Walker",
+        "url": "https://open.spotify.com/album/024V8LJO26XayCnfsMRPWf"
+      },
+      "artists": [
+        {
+          "name": "Deema",
+          "url": "https://open.spotify.com/artist/3SBYl2unJoVzvNIUBC8ftm"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145894,
+      "name": "You beef people they don't know your name",
+      "url": "https://open.spotify.com/track/2RC6o6ADq1OLT2Pj2s0z8X"
+    },
+    {
+      "album": {
         "name": "You Don't Know",
         "url": "https://open.spotify.com/album/31foIA3PxhWanSVOvKqrWC"
       },
@@ -50576,6 +50612,24 @@
       "duration_ms": 189800,
       "name": "Zodiac (feat. Rv & Kenny Beats)",
       "url": "https://open.spotify.com/track/2nUncMJyv0qmCGlqrNhtJW"
+    },
+    {
+      "album": {
+        "name": "Zombie Apocalypse",
+        "url": "https://open.spotify.com/album/4NTfs9vB0X6exGU0z4FFLO"
+      },
+      "artists": [
+        {
+          "name": "Snupe",
+          "url": "https://open.spotify.com/artist/7dwjcnTfYCc91Q94giIK2h"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "Zombie Apocalypse",
+      "url": "https://open.spotify.com/track/73G2kZikOBaIxfPz9k6aCZ"
     },
     {
       "album": {

@@ -4,7 +4,7 @@
 
 > 
 
-3,318 songs - 7 day 2 hr 18 min
+3,319 songs - 7 day 2 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -289,6 +289,7 @@
 | [Before We Die \(Ducal Remix\)](https://open.spotify.com/track/3gobodxi6SUGgeBQ8rpMZf) | [Ducal](https://open.spotify.com/artist/72AN41qIOuqnxpv2WED2oR), [RAYZEN](https://open.spotify.com/artist/2x7wHChcawAYikCTKfhjId) | [Before We Die \(Ducal Remix\)](https://open.spotify.com/album/6xA7RrVGQWmNTyOKob76As) | 3:02 | 2026-03-06 |  |
 | [Behind Enemy Lines](https://open.spotify.com/track/0r3hUPdNI7fhxCyFpJbsYX) | [Ran\-D](https://open.spotify.com/artist/7IeovKzVkfcG9mIJGNzTcT), [D\-Block & S\-te\-Fan](https://open.spotify.com/artist/6L7a6wPGpvLtTwOsMLnF1z) | [Behind Enemy Lines](https://open.spotify.com/album/3nYoZaPC9rUpuagx0JqSXz) | 3:42 | 2024-10-31 |  |
 | [Believe](https://open.spotify.com/track/7pEqOiDb5lpdxAL6WY4tBk) | [Andy Whitby](https://open.spotify.com/artist/0Dl6oKsS2ibxaqWsyJBmXd) | [Believe](https://open.spotify.com/album/6QJF2w7KyaVXyhadmKKnaN) | 3:17 | 2024-10-11 |  |
+| [Believe](https://open.spotify.com/track/6aLZ59hkLHLJSlzG0ISzO5) | [Dual Damage](https://open.spotify.com/artist/05bETZtzSdUI5fconFIKRX) | [Believe](https://open.spotify.com/album/6n1namopqxohyaAycbtuta) | 1:48 | 2026-12-17 |  |
 | [Below Zero](https://open.spotify.com/track/4grqoiUviJpSwf3BefZE5m) | [Jiyagi](https://open.spotify.com/artist/1W62M2K9f0mwHdXhtywK4l) | [Below Zero](https://open.spotify.com/album/3nxgaJIxf1Fr953KGuOyw9) | 3:23 | 2023-10-27 |  |
 | [Best You Ever Had](https://open.spotify.com/track/08acxMzslJdUBNv9HsD8iE) | [Irradiate](https://open.spotify.com/artist/3iVpZjQNb6mpiV5KY2xY9I), [The Dope Doctor](https://open.spotify.com/artist/5aoT8gj20bt8UN42nzbAHh) | [Best You Ever Had](https://open.spotify.com/album/58QJwgExmaPdCinbO38CWc) | 2:26 | 2025-05-08 |  |
 | [Better Now](https://open.spotify.com/track/4w5TAMlbpxNThD7vnCSnFA) | [Avi8](https://open.spotify.com/artist/1GNl1iTql0c4P9brn1Fj6m) | [Better Now](https://open.spotify.com/album/4rdfgZUZzS2N1BcYo4jQtN) | 3:39 | 2024-06-24 |  |

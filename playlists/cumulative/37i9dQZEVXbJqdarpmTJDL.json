@@ -4063,6 +4063,24 @@
     },
     {
       "album": {
+        "name": "Tak tak",
+        "url": "https://open.spotify.com/album/0qylAthTDqdGs5oJmPtJ7b"
+      },
+      "artists": [
+        {
+          "name": "Sotis Volanis",
+          "url": "https://open.spotify.com/artist/0N5uB0jyCJU5WBW8cQILrb"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212173,
+      "name": "Alli taktiki",
+      "url": "https://open.spotify.com/track/28Ona6eEz2FcT9Qu6nSi11"
+    },
+    {
+      "album": {
         "name": "Alliws",
         "url": "https://open.spotify.com/album/1zlYDnm0D8pWnuUhCDKQX9"
       },
@@ -38047,6 +38065,24 @@
     },
     {
       "album": {
+        "name": "Matia Klista",
+        "url": "https://open.spotify.com/album/3CILCSMmjfnXFtvbVuxqWy"
+      },
+      "artists": [
+        {
+          "name": "Lived",
+          "url": "https://open.spotify.com/artist/3IoxYnpv5Bkzms6liQrCLz"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161290,
+      "name": "Matia Klista",
+      "url": "https://open.spotify.com/track/3F3UuUW6VN23MhUps3lMf7"
+    },
+    {
+      "album": {
         "name": "1%",
         "url": "https://open.spotify.com/album/3VV0IJpxgIPSxesoopN6s0"
       },
@@ -41946,7 +41982,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 285217,
       "name": "MPETON",
       "url": "https://open.spotify.com/track/3ESu7QW9cOXuoB0F0NC8pz"
@@ -47664,7 +47700,7 @@
       ],
       "date_added": "2026-08-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 163422,
       "name": "PARAPANO",
       "url": "https://open.spotify.com/track/5pq1eF1UTIXzUHjDVbv32f"
@@ -67142,7 +67178,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-14",
+      "date_removed": null,
       "duration_ms": 224640,
       "name": "Xano Esena",
       "url": "https://open.spotify.com/track/46eWx2ceoxFHefJYbKHLxM"
@@ -67762,7 +67798,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 157166,
       "name": "XIMEROMA",
       "url": "https://open.spotify.com/track/3VafqbZuWdp6W7UribBHyb"
@@ -68878,7 +68914,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 200233,
       "name": "ZORO",
       "url": "https://open.spotify.com/track/3dXIOrX6ixec2EcZsGcsjw"
@@ -69190,7 +69226,7 @@
       ],
       "date_added": "2026-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 174153,
       "name": "\u20ac\u20ac\u20ac",
       "url": "https://open.spotify.com/track/70sZnMz3WKjRW1KiiLElqG"

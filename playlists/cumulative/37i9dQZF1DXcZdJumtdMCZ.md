@@ -4,7 +4,7 @@
 
 > Best of Tamil Hip\-Hop!<br/>Cover : Hiphop Tamizha
 
-426 songs - 21 hr 59 min
+427 songs - 22 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -184,6 +184,7 @@
 | [Ko Ko Ko Parra Parra](https://open.spotify.com/track/3Le4Qgt5qoFPFe3MIW0la7) | [Martin Jazz](https://open.spotify.com/artist/2tJOTx0kM4NyC4IY8xO9Cu), [Vangal Pulla Vicky](https://open.spotify.com/artist/5eJHTflIBLyKN3EvU1rDAu) | [Ko Ko Ko Parra Parra](https://open.spotify.com/album/7nRydU5biCtgcPnTIKACXu) | 2:35 | 2025-11-14 | 2026-09-03 |
 | [Kosty](https://open.spotify.com/track/1GT7xRwjq1rnWJSX1AVgk7) | [Ratty Adhiththan](https://open.spotify.com/artist/06qlB4GYIEJsYDEh6yhTuF), [King Mohan](https://open.spotify.com/artist/3kFxhNte8FZFPTRegrk2Tg), [Anjali Kanthan](https://open.spotify.com/artist/1L9EtsOddN8qSLf8suY3rE) | [Kosty](https://open.spotify.com/album/2FkNKoWdSniSBSOBLJwoHd) | 4:38 | 2025-10-23 | 2026-01-30 |
 | [Kudikaran Pechi](https://open.spotify.com/track/2ulkg8TKWtJXgaCFRFHL60) | [Charles Bosco](https://open.spotify.com/artist/2aZMJZvvSb072ZPDKRmep1), [ADK](https://open.spotify.com/artist/5Ljk2MIIax91pypZ9Wcgaj) | [Kudikaran Pechi](https://open.spotify.com/album/2RtIQrxomTxkNGWkaybPZh) | 2:00 | 2025-01-10 | 2026-01-17 |
+| [Kuthura Kuthula](https://open.spotify.com/track/3h7zURL1IvxTfO7EiMiiK8) | [8c tony](https://open.spotify.com/artist/4dgvjJXnVc0LsMcPxJ1G2l) | [Kuthura Kuthula](https://open.spotify.com/album/7hGBPZM09FZR61zBIyzK6j) | 3:05 | 2026-12-17 |  |
 | [Lady Superstar \(from the Netflix Documentary “Nayanthara: Beyond the Fairy Tale"\)](https://open.spotify.com/track/4KDNHea3R68RjE6AiF8P6P) | [Prashanth Techno](https://open.spotify.com/artist/4JFVZaGeqeKsZTec9xdUwc), [Navz\-47](https://open.spotify.com/artist/1COjjFgtQEz2oxPHF6XIuu) | [Lady Superstar \(from the Netflix Documentary “Nayanthara: Beyond the Fairy Tale"\)](https://open.spotify.com/album/0CMOsym2DDKqYOvnOqR5dC) | 2:01 | 2024-12-29 | 2025-01-28 |
 | [Langai Ooru Ponnu \- From "Thee Kural \- Episode 1"](https://open.spotify.com/track/6NQkQIYRBzRkSNXaeReA62) | [Veena AE](https://open.spotify.com/artist/7F5HmVLlQsLMdPq7Iz0CsK), [Ashlay JC](https://open.spotify.com/artist/3zLbhGMrdDFUyU0lUerfxt) | [Thee Kural \- Episode 1](https://open.spotify.com/album/5h4Mw6UnG5V8QGXCDsbbxJ) | 3:06 | 2026-11-06 |  |
 | [Let's Play](https://open.spotify.com/track/329hLnLm3VVSPr0kNCsjLn) | [A.R\. Rahman](https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG), [Thoughtsfornow](https://open.spotify.com/artist/6UZh26X3rn1LVK5lLn4FoG) | [Thug Life \(Tamil\)](https://open.spotify.com/album/31TRIxu0k1xA4rn4JCwlMb) | 2:39 | 2025-05-24 | 2026-03-27 |

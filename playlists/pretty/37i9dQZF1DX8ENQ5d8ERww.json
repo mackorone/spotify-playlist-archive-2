@@ -1,12 +1,12 @@
 {
   "description": "Die Klassiker des Schweizer Hip-Hop.",
-  "num_followers": 13842,
+  "num_followers": 13841,
   "original_name": "Alte Schule",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOKyOhE/6VTLn0DpcVsT9BIuShs9",
+  "snapshot_id": "AAAAANc8BiQlYlnqJjLYmO2nYsGq3RoZ",
   "tracks": [
     {
       "added_at": "2026-11-30 12:49:57",
@@ -343,30 +343,6 @@
     {
       "added_at": "2026-11-30 12:49:57",
       "album": {
-        "name": "Chill",
-        "url": "https://open.spotify.com/album/2f5D1RmL2eg6iWFZPjPBxF"
-      },
-      "artists": [
-        {
-          "name": "AOH Family",
-          "url": "https://open.spotify.com/artist/6J8clSIX1gKyknptGxlAct"
-        },
-        {
-          "name": "Black Tiger",
-          "url": "https://open.spotify.com/artist/4okygcKGLIMASoQNIldJWZ"
-        },
-        {
-          "name": "Skelt!",
-          "url": "https://open.spotify.com/artist/72mwhpTF4TBBZo0erVXELM"
-        }
-      ],
-      "duration_ms": 248000,
-      "name": "Hip Hop Kultur (feat. Black Tiger & Skelt!)",
-      "url": "https://open.spotify.com/track/1FuozMI3cN9K7eZUoaYl5a"
-    },
-    {
-      "added_at": "2026-11-30 12:49:57",
-      "album": {
         "name": "The Show Must Go On",
         "url": "https://open.spotify.com/album/5cLUhcAm3X2MR9P9yiCn0H"
       },
@@ -391,22 +367,26 @@
     {
       "added_at": "2026-11-30 12:49:57",
       "album": {
-        "name": "L\u00e4benslauf",
-        "url": "https://open.spotify.com/album/3hGDhRc16xd2dhfjLQsHZh"
+        "name": "Chill",
+        "url": "https://open.spotify.com/album/2f5D1RmL2eg6iWFZPjPBxF"
       },
       "artists": [
         {
-          "name": "Wrecked Mob",
-          "url": "https://open.spotify.com/artist/0QIYFbo3qmvlapTnwPM6i3"
+          "name": "AOH Family",
+          "url": "https://open.spotify.com/artist/6J8clSIX1gKyknptGxlAct"
         },
         {
-          "name": "Dj Thomilla",
-          "url": "https://open.spotify.com/artist/2WLE4ikok9I4HuBm9637rx"
+          "name": "Black Tiger",
+          "url": "https://open.spotify.com/artist/4okygcKGLIMASoQNIldJWZ"
+        },
+        {
+          "name": "Skelt!",
+          "url": "https://open.spotify.com/artist/72mwhpTF4TBBZo0erVXELM"
         }
       ],
-      "duration_ms": 242293,
-      "name": "L\u00e4benslauf",
-      "url": "https://open.spotify.com/track/3DdMYzqyIg7mXI47UTcNmN"
+      "duration_ms": 248000,
+      "name": "Hip Hop Kultur (feat. Black Tiger & Skelt!)",
+      "url": "https://open.spotify.com/track/1FuozMI3cN9K7eZUoaYl5a"
     },
     {
       "added_at": "2026-11-30 12:49:57",
@@ -439,6 +419,26 @@
       "duration_ms": 262319,
       "name": "Alte Sagg Style Feat. Zitral, Poet & Gimma",
       "url": "https://open.spotify.com/track/52FSWnsdjdIpnCV9SU44nO"
+    },
+    {
+      "added_at": "2026-11-30 12:49:57",
+      "album": {
+        "name": "L\u00e4benslauf",
+        "url": "https://open.spotify.com/album/3hGDhRc16xd2dhfjLQsHZh"
+      },
+      "artists": [
+        {
+          "name": "Wrecked Mob",
+          "url": "https://open.spotify.com/artist/0QIYFbo3qmvlapTnwPM6i3"
+        },
+        {
+          "name": "Dj Thomilla",
+          "url": "https://open.spotify.com/artist/2WLE4ikok9I4HuBm9637rx"
+        }
+      ],
+      "duration_ms": 242293,
+      "name": "L\u00e4benslauf",
+      "url": "https://open.spotify.com/track/3DdMYzqyIg7mXI47UTcNmN"
     },
     {
       "added_at": "2026-11-30 12:49:57",

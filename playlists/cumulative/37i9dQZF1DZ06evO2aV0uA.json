@@ -738,6 +738,24 @@
     {
       "album": {
         "name": "Resolution",
+        "url": "https://open.spotify.com/album/0LevJ8hxk1OjQnQw78ppbi"
+      },
+      "artists": [
+        {
+          "name": "Lamb of God",
+          "url": "https://open.spotify.com/artist/3JFsVIxOn7STeilPICkkB2"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234306,
+      "name": "Desolation",
+      "url": "https://open.spotify.com/track/12Qjvl0y8zDR8Kgt58h1B7"
+    },
+    {
+      "album": {
+        "name": "Resolution",
         "url": "https://open.spotify.com/album/5rMKS2tqK818wfwr4zWQzX"
       },
       "artists": [
@@ -748,7 +766,7 @@
       ],
       "date_added": "2022-07-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 234306,
       "name": "Desolation",
       "url": "https://open.spotify.com/track/7siSMBw1wFPPBNoBtXNzMb"

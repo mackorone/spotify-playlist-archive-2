@@ -2,9 +2,9 @@
 
 ### [Courant Alternatif](https://open.spotify.com/playlist/37i9dQZF1DX4TqmALHVh5A)
 
-> La scène française branchée sur courant alternatif\. Photo: BLOWSOM.
+> La scène française branchée sur courant alternatif\. Photo: St Graal.
 
-668 songs - 1 day 9 hr 55 min
+672 songs - 1 day 10 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@
 | [A priori](https://open.spotify.com/track/1ox8o1j0gYJL98H9fG3cP6) | [Neniu](https://open.spotify.com/artist/27JvDfZUHLn7JVt8pOJs1I) | [A priori](https://open.spotify.com/album/72i912k2lzdq3Mluq6SYR2) | 3:05 | 2025-11-20 | 2026-02-20 |
 | [ABSENT](https://open.spotify.com/track/1l9i7t6NVvq99nVjzpd4wh) | [Venus VNR](https://open.spotify.com/artist/1VNVb5UAADT5TLDjQ1oGZW) | [ABSENT](https://open.spotify.com/album/5dD02Ii745F2d6Fsa71Irb) | 1:51 | 2025-03-13 | 2025-09-06 |
 | [Adios](https://open.spotify.com/track/1hKbnXEH8nAJlVpG9mtadI) | [Stuck in the Sound](https://open.spotify.com/artist/5sTzirFL1wjNa3GuSiUHsy), [Mathilda](https://open.spotify.com/artist/3G3kiaWiTm0mUdzujLRuji) | [Adios](https://open.spotify.com/album/68HnsbMad7vqV3qg7a9NPY) | 3:20 | 2024-01-11 | 2024-02-02 |
+| [Ado!](https://open.spotify.com/track/7tAhmJjT4n57VWs1uc8END) | [Mr GISCARD](https://open.spotify.com/artist/4IEu5JcADp9QoG7qji7tZj) | [ANHEDONIE](https://open.spotify.com/album/5IV8la76IEFKqwe4MXHPeL) | 2:33 | 2026-12-17 |  |
 | [ALED](https://open.spotify.com/track/41hl3QWKVaFZMZTNZhrARK) | [Luther](https://open.spotify.com/artist/712cOCN3mpraX2UOgUvdHW) | [EXIT](https://open.spotify.com/album/5k2kGcJwHBWckBy9aeKkGy) | 3:21 | 2024-03-21 | 2024-11-08 |
 | [All eyes](https://open.spotify.com/track/2KxJwTGpHRiUdmAOgHuq4R) | [Le Peuple de L'Herbe](https://open.spotify.com/artist/3TQ7yQyNz2JvOXqiO5Tpz2) | [All eyes](https://open.spotify.com/album/0r21wMAiDWP95fROuOsBH5) | 3:01 | 2024-02-29 | 2024-03-22 |
 | [Allo docteur](https://open.spotify.com/track/1VPvT71I6DUFlONOvPsOHn) | [MDNS](https://open.spotify.com/artist/0IQF3RvCO0IkvmGj0RvOcA) | [Allo docteur](https://open.spotify.com/album/3vGD4O0bt9YgtLZQ1R6JBk) | 2:44 | 2023-11-02 | 2024-04-05 |
@@ -336,7 +337,7 @@
 | [laisse partir](https://open.spotify.com/track/7xjOOiOfUU5EoMLnTAF69N) | [L'enfant](https://open.spotify.com/artist/5imgjumuHUmnzZF3vOEmso) | [laisse partir](https://open.spotify.com/album/7fO2DuOSwHQDevVaaLIPx4) | 2:34 | 2026-06-25 | 2026-08-28 |
 | [LAISSE\-MOI T'AIDER](https://open.spotify.com/track/68Isw7yVpfgVSSjKHbrRJR) | [Lonepsi](https://open.spotify.com/artist/5iu7PzNW2d8xKOE8IsXgef) | [LAISSE\-MOI T'AIDER](https://open.spotify.com/album/6vJSoIr2S10bWW1FDQJFlC) | 3:49 | 2026-03-19 | 2026-06-19 |
 | [laplusbelle](https://open.spotify.com/track/3ug44QAFhK4BA1OpPjg6Rb) | [Louve](https://open.spotify.com/artist/3x5sBirhNbWXVt1DwivDOI) | [adieux](https://open.spotify.com/album/4LsxfNvGLLSgzyYKRCL8F3) | 3:44 | 2026-11-19 |  |
-| [Le + beau des hasards](https://open.spotify.com/track/3F5j88H0YRf1oBbtp9R6Et) | [Samson](https://open.spotify.com/artist/77iNi69gKE9UE8S8XobyOO) | [Le + beau des hasards](https://open.spotify.com/album/3Gr56HY8VFrnJ1g3hJh4X7) | 2:56 | 2026-11-05 |  |
+| [Le + beau des hasards](https://open.spotify.com/track/3F5j88H0YRf1oBbtp9R6Et) | [Samson](https://open.spotify.com/artist/77iNi69gKE9UE8S8XobyOO) | [Le + beau des hasards](https://open.spotify.com/album/3Gr56HY8VFrnJ1g3hJh4X7) | 2:56 | 2026-11-05 | 2026-12-18 |
 | [LE BAR](https://open.spotify.com/track/0yeBYOM0O0IOoC2fajIKjZ) | [JOËN](https://open.spotify.com/artist/5FQRFB6WYZLVKAALf2Vqqx) | [LE BAR](https://open.spotify.com/album/10cvRHol744gMED4YKcIpX) | 2:28 | 2026-08-27 | 2026-09-25 |
 | [LE COMMUN DES MORTELS](https://open.spotify.com/track/6RylbNLcJxC2mwdbV984Tt) | [Laylow](https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S), [snuggle](https://open.spotify.com/artist/3hD5jCWM1Kzj6BqhnwICTa) | [Intense](https://open.spotify.com/album/642aznE6EwcuwiQM7Ja1gk) | 3:23 | 2026-12-03 |  |
 | [le danger \(feat\. unisature\)](https://open.spotify.com/track/6IgsTzTGhUXl3PwtWZPfEY) | [kissed](https://open.spotify.com/artist/6tkcFCnXVayNKi5OWeVpoi), [unisature](https://open.spotify.com/artist/5Q1QmxKNSY4UHazJ0wFQXn) | [Party crashing](https://open.spotify.com/album/2pxAb9FGrlisCT66eLQwqZ) | 3:01 | 2026-01-23 | 2026-04-24 |
@@ -354,6 +355,7 @@
 | [Le saut du tigre](https://open.spotify.com/track/2HWc8pXCVL3D3INJshlyYp) | [Aquaserge](https://open.spotify.com/artist/1XOKresOiQtBmduOEskf4s) | [Le saut du tigre](https://open.spotify.com/album/66OhazmOAiQAUw4kJ3R7GN) | 3:10 | 2024-03-28 | 2024-04-26 |
 | [Le silence](https://open.spotify.com/track/2HxU432YufOpu8qaJIed2P) | [Juniore](https://open.spotify.com/artist/1vxsourLLLfobrxyWAcuQH) | [Le silence](https://open.spotify.com/album/3t6o8bS45YQGnLC5xH3DNU) | 3:25 | 2024-04-04 | 2025-01-10 |
 | [Le soleil](https://open.spotify.com/track/2lktF3thBYKCdaaTmGbwHu) | [Stuck in the Sound](https://open.spotify.com/artist/5sTzirFL1wjNa3GuSiUHsy) | [Le soleil](https://open.spotify.com/album/6YLBbcCJyHaH8XhQOYr3R8) | 4:07 | 2023-09-28 | 2023-12-01 |
+| [Le soleil brille sans nous](https://open.spotify.com/track/25KAnAUnANMpu3lTdKYtXw) | [Errel](https://open.spotify.com/artist/1EjeoMggzR3boaMpB1ZhpV) | [Le soleil brille sans nous](https://open.spotify.com/album/4M6TzFEllBrF1zCl4oDpoA) | 2:36 | 2026-12-17 |  |
 | [Le syndrome de Peter Pan](https://open.spotify.com/track/0h1Eh9xzNefZFj7lpbdxt7) | [Lulu Gainsbourg](https://open.spotify.com/artist/5W38lYXVLIEfyTFBQKTfmX) | [Le syndrome de Peter Pan](https://open.spotify.com/album/4L3x0WjVx8d6WDdLRRkpU7) | 2:37 | 2025-04-24 | 2025-06-06 |
 | [Le téléphone](https://open.spotify.com/track/3NAx8hW6fdM9Tyt8RqplNM) | [Jim Bauer](https://open.spotify.com/artist/77kjYcXMhJX87ZjtrlxbLo) | [Le téléphone](https://open.spotify.com/album/7xlJo76BopfAUd4rwiwDPv) | 2:42 | 2023-11-23 | 2023-12-01 |
 | [les adieux](https://open.spotify.com/track/5InmwOdtudXZMys1G2Uo09) | [billie](https://open.spotify.com/artist/5OlAhdgR13gu6r0MZU8eKj) | [les adieux](https://open.spotify.com/album/3kN893vmbtMas2NEwHiR1y) | 3:16 | 2026-04-30 | 2026-06-19 |
@@ -527,6 +529,7 @@
 | [Requin](https://open.spotify.com/track/3ucY4VVFz8fmM1RyfxOlD1) | [Akira & le Sabbat](https://open.spotify.com/artist/1beqcw5P0wds8IzLuuAxZp) | [Requin](https://open.spotify.com/album/6vDrJh1nHKv9iLPUFVVvgs) | 2:38 | 2024-03-07 | 2024-04-19 |
 | [REST IN PEACE](https://open.spotify.com/track/1NOfNX66HxL1gfnxsZ2ZQ8) | [Simia](https://open.spotify.com/artist/57dGH4c5aKHr46UJqCDEev) | [REST IN PEACE](https://open.spotify.com/album/34Rkbf3hbXACbxOgn4mYwk) | 3:39 | 2025-09-11 | 2025-12-05 |
 | [Resto Basket](https://open.spotify.com/track/3SdMH600ZTeaeSFcQuAxE6) | [St Graal](https://open.spotify.com/artist/7Kgv8CorcAKsG4of90vA5I) | [Resto Basket](https://open.spotify.com/album/6Tg1oD0Qo1hmVytzqvd96i) | 2:58 | 2023-11-23 | 2024-06-14 |
+| [revenir ici](https://open.spotify.com/track/2sMCy02j5zFjdOPZdPJYWV) | [Magie!](https://open.spotify.com/artist/7BlcvzEYew2s6wm9QkOrc8), [Veridis Project](https://open.spotify.com/artist/1JcJ1nR9qZhx2GCX0MM8Up) | [jamais comme les autres](https://open.spotify.com/album/2DwavRa7cunRpesYWmyNe3) | 3:03 | 2026-12-17 |  |
 | [reviens me voir](https://open.spotify.com/track/5gTZonkwbJM2Ls5bjqUpaj) | [kissed](https://open.spotify.com/artist/6tkcFCnXVayNKi5OWeVpoi) | [reviens me voir](https://open.spotify.com/album/7agmXLWwV9uPwhLj1zJGOM) | 2:51 | 2026-06-11 | 2026-09-11 |
 | [Revoir le monde](https://open.spotify.com/track/2EOIAHCr3irNh5NEhv0qzN) | [Michelle & Les Garçons](https://open.spotify.com/artist/4pkiINtgqRjnKwflzhlH2z) | [Revoir le monde](https://open.spotify.com/album/5CR4XEKyc3ipMnKjevgkfk) | 2:48 | 2024-03-28 | 2024-10-18 |
 | [Rien ne m'attend](https://open.spotify.com/track/7e2FWChR7ThlwRYvSgC0fw) | [Thx4Crying](https://open.spotify.com/artist/0J0Cjv3dejTUnksQtxpZP9) | [Rien ne m'attend](https://open.spotify.com/album/2Jgo7OfMRo64c0LQPmfiBn) | 3:20 | 2024-05-30 | 2025-01-24 |
@@ -548,9 +551,9 @@
 | [Sang sur le jean](https://open.spotify.com/track/58viLn4Q1Zvg86M7SxgMCa) | [JusteNiels](https://open.spotify.com/artist/5Dw4UeEYTZDnYxqMA7cxJ5) | [Sang sur le jean](https://open.spotify.com/album/1X29XAdw8as8iD4eWytKQf) | 3:10 | 2026-09-17 | 2026-11-06 |
 | [Sans Cesse](https://open.spotify.com/track/2DLzUlHC6TY0JIri9c3Nd0) | [ELOI](https://open.spotify.com/artist/5J65ukR6WWDkuRrqYa4Knl) | [Sans Cesse](https://open.spotify.com/album/5k9uPMU5VmYPDP3Zh5Iu1e) | 2:47 | 2023-09-28 | 2023-10-13 |
 | [SANS MOI](https://open.spotify.com/track/15Bl9bwkJvgUnz1yqHfxfh) | [VISCERAL](https://open.spotify.com/artist/5AwoTd09zcU8oUJ12Qt4Om) | [SANS MOI](https://open.spotify.com/album/5hkrqI7xXyTepwcJjh1cL3) | 2:22 | 2024-05-02 | 2024-07-05 |
-| [Sans rien dire](https://open.spotify.com/track/0PQRUNzQfyvJKMPGX0p220) | [ASPHALT](https://open.spotify.com/artist/0HejIKqzSycSFSqO501hhh), [Sofie Royer](https://open.spotify.com/artist/2P2BXSc0Wxpf10Fpno38rl) | [Sans rien dire](https://open.spotify.com/album/0oUF6Tn8W01brWDMgWDxSr) | 3:12 | 2026-11-05 |  |
+| [Sans rien dire](https://open.spotify.com/track/0PQRUNzQfyvJKMPGX0p220) | [ASPHALT](https://open.spotify.com/artist/0HejIKqzSycSFSqO501hhh), [Sofie Royer](https://open.spotify.com/artist/2P2BXSc0Wxpf10Fpno38rl) | [Sans rien dire](https://open.spotify.com/album/0oUF6Tn8W01brWDMgWDxSr) | 3:12 | 2026-11-05 | 2026-12-18 |
 | [Sans toi](https://open.spotify.com/track/1FNZ9bDeAOBDjgtAwoR2Nr) | [Ravage Club](https://open.spotify.com/artist/74RDJyFxXw9okuAnO6zXWm) | [Sans toi](https://open.spotify.com/album/71mDIX5mOHi5xoeJPvX255) | 2:46 | 2023-11-16 | 2024-03-01 |
-| [Say Hi](https://open.spotify.com/track/0XtWqGX9BQuefHIFCYVyeX) | [Jeanne Added](https://open.spotify.com/artist/5TEGxYftTkeKmLXkZjHNUE) | [Say Hi](https://open.spotify.com/album/0MRQbz0CqCOeC7soHfy8Ai) | 3:51 | 2026-11-05 |  |
+| [Say Hi](https://open.spotify.com/track/0XtWqGX9BQuefHIFCYVyeX) | [Jeanne Added](https://open.spotify.com/artist/5TEGxYftTkeKmLXkZjHNUE) | [Say Hi](https://open.spotify.com/album/0MRQbz0CqCOeC7soHfy8Ai) | 3:51 | 2026-11-05 | 2026-12-18 |
 | [scorpion ascendant scorpion](https://open.spotify.com/track/1UnPDzVRkrTBflEQ9MJUhX) | [Miki](https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6) | [graou](https://open.spotify.com/album/2BMT7xu97SvpVB20ciDNFW) | 2:11 | 2025-07-03 | 2025-07-18 |
 | [Serie A](https://open.spotify.com/track/0D3MTS7Ea2EgXy6O9Horqc) | [Th Da Freak](https://open.spotify.com/artist/21bdasKU3vHrH6tjuhBIjd) | [Serie A](https://open.spotify.com/album/6AQIcVtbI9gxFbRIKyr1i6) | 2:41 | 2023-09-28 | 2023-11-03 |
 | [Serpent Mental](https://open.spotify.com/track/7Mmfq4pv4eaQRqXPjOl3WJ) | [Walter Astral](https://open.spotify.com/artist/70OFPH4Nv3kFhCgUU9oGqC) | [Serpent Mental](https://open.spotify.com/album/4japQNj9fIt6eZo9673y1h) | 3:55 | 2023-10-26 | 2024-04-20 |
@@ -589,6 +592,7 @@
 | [SUPERFICIEL](https://open.spotify.com/track/0eBluLH6sBcNldfd0Lbh8Q) | [BLOWSOM](https://open.spotify.com/artist/7GG8nWQhwrbobKgJKTaUjI) | [SUPERFICIEL](https://open.spotify.com/album/4p7LQ8ouVtIYvsBfaJd8ny) | 2:59 | 2026-07-23 | 2026-10-23 |
 | [SUPERMAN](https://open.spotify.com/track/1Vto5Pgn6hOTpplSPcifJK) | [Cēzange](https://open.spotify.com/artist/0ln6gczhiAB8jyixTK6oJZ) | [SUPERMAN](https://open.spotify.com/album/0sevJ4k3OW7EW1MDffikAW) | 2:17 | 2026-11-05 | 2026-12-03 |
 | [Superstar](https://open.spotify.com/track/4yeQykjmOJeVxxfEoyPfiA) | [Johnny Jane](https://open.spotify.com/artist/5ZtagJrNULymltW3pEbfhr) | [DÉSORDRES](https://open.spotify.com/album/6TGZoFUFnus52OtEXSmDEd) | 3:01 | 2023-09-28 | 2023-11-03 |
+| [Surcharge](https://open.spotify.com/track/0FQgvLPqadZ74lBQobRRzm) | [Colours in the Street](https://open.spotify.com/artist/3zlipWQdlIaSD0UytEUeO0) | [Surcharge](https://open.spotify.com/album/11Amu1QXdeeIATCXBDk4Q4) | 3:39 | 2026-12-17 |  |
 | [SVP faites du bruit](https://open.spotify.com/track/1H73rbNesXp1PkkX5DoQzO) | [Neniu](https://open.spotify.com/artist/27JvDfZUHLn7JVt8pOJs1I) | [SVP faites du bruit](https://open.spotify.com/album/3qIYqEKukvK7pCQLr7UdTz) | 3:10 | 2026-03-05 | 2026-06-05 |
 | [sympa](https://open.spotify.com/track/2cjBJ5UEWmzN4uy7VuuxWw) | [Dab Rozer](https://open.spotify.com/artist/33Mlo4xMrJsseOIv75xdfl) | [sympa](https://open.spotify.com/album/1CBmtnrlHIOqhMU7YQfiNd) | 3:20 | 2026-01-23 | 2026-05-01 |
 | [t qu'un gros FDC](https://open.spotify.com/track/4URpzCq5Q2e3yjZtWC81RI) | [Citron Sucré](https://open.spotify.com/artist/4jdwrt4GxKV6buiNuwHSDp) | [t qu'un gros FDC](https://open.spotify.com/album/64pVg1o7OOdIgwX1a9Ilzt) | 5:17 | 2025-02-13 | 2025-05-16 |

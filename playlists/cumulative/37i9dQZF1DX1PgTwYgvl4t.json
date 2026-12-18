@@ -556,7 +556,7 @@
       ],
       "date_added": "2025-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 426655,
       "name": "Anointed",
       "url": "https://open.spotify.com/track/0DOc9cCC5j07CXIAC02onH"
@@ -3034,6 +3034,24 @@
       "duration_ms": 889180,
       "name": "Good God",
       "url": "https://open.spotify.com/track/3sj94nxEe8RNwUtew2FvFq"
+    },
+    {
+      "album": {
+        "name": "Grace and Mercy (Live)",
+        "url": "https://open.spotify.com/album/4DbWA9i18HxjPiIAY5HitI"
+      },
+      "artists": [
+        {
+          "name": "Evans Ogboi",
+          "url": "https://open.spotify.com/artist/2atv3xZ8TKAZoDUWES3ho0"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 469985,
+      "name": "Grace and Mercy - Live",
+      "url": "https://open.spotify.com/track/5boQXutXOdGczAweWBlILE"
     },
     {
       "album": {

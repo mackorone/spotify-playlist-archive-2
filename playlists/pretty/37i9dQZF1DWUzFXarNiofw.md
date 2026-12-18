@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 
 > The newest r&b drops, every week\. Cover: Tone Stith
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,120,902 likes - 249 songs - 13 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,120,939 likes - 249 songs - 13 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -117,7 +117,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 | 107 | [Lo Life](https://open.spotify.com/track/7sCpLpIQ11hhAPwEXgyAwM) | [Venna](https://open.spotify.com/artist/7qKJMpPZfyGHHwPgsjgFCP), [Odeal](https://open.spotify.com/artist/2BPwxhCvvcb8xDl8GWIjbh) | [Lo Life](https://open.spotify.com/album/5f6nHSXSMH6LpDY6om6zdH) | 3:54 |
 | 108 | [The Way You Move \(with BossMan Dlow\)](https://open.spotify.com/track/3fOsyoXuLdTBVbN8jcuMPx) | [JayDon](https://open.spotify.com/artist/2wrxoZjEVKfJZhxCiqK0ju), [BossMan Dlow](https://open.spotify.com/artist/23xFbA9rYgRX8mreqysWPc) | [The Way You Move \(with BossMan Dlow\)](https://open.spotify.com/album/3XpQqTLw3wZboF8VLJAwEN) | 3:16 |
 | 109 | [Fly \(feat\. Muni Long\)](https://open.spotify.com/track/6LelmrJwN9peV60f3KNI6N) | [Tone Stith](https://open.spotify.com/artist/756t7CBmWLNYsshVtS6P44), [Muni Long](https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6) | [Fly \(feat\. Muni Long\)](https://open.spotify.com/album/28VfI5mxbTg8T1VQcjpIwJ) | 3:34 |
-| 110 | [HONEYMOON Remix \(with Craig David\)](https://open.spotify.com/track/5GpN4aH67xZ28HvpvmD1LI) | [Parisalexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV), [Craig David](https://open.spotify.com/artist/2JyWXPbkqI5ZJa3gwqVa0c) | [HONEYMOON Remix \(with Craig David\)](https://open.spotify.com/album/737OIezy5ApYIKSsl9zlpA) | 2:51 |
+| 110 | [HONEYMOON Remix \(with Craig David\)](https://open.spotify.com/track/5GpN4aH67xZ28HvpvmD1LI) | [Paris Alexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV), [Craig David](https://open.spotify.com/artist/2JyWXPbkqI5ZJa3gwqVa0c) | [HONEYMOON Remix \(with Craig David\)](https://open.spotify.com/album/737OIezy5ApYIKSsl9zlpA) | 2:51 |
 | 111 | [Simple Things](https://open.spotify.com/track/3E7NkEAoKr2wbvB1gi4Zn6) | [DJ Tunez](https://open.spotify.com/artist/64oW4P0vsDhlorOxZKQi6a), [Tay Iwar](https://open.spotify.com/artist/0iqznAW9pzZ7KOjx8aCMWo), [Mannywellz](https://open.spotify.com/artist/3fP3g1UvspOUHoeT4QUoLL), [Kemuel](https://open.spotify.com/artist/0ixmjHuzMTxPyps7w28tnH) | [Simple Things](https://open.spotify.com/album/3R2nfobAgdLBHURt1ARtgz) | 4:15 |
 | 112 | [Colours](https://open.spotify.com/track/79sMJBqe2kRAJddQAaIDse) | [Naomi Sharon](https://open.spotify.com/artist/27WVFBOddxovimxMmBN4fb) | [No Sleep In Paradise: Still Awake\*](https://open.spotify.com/album/1AHQF2QLVpI7u0gGJ47vPt) | 3:34 |
 | 113 | [Maggie](https://open.spotify.com/track/2b6o3jzIhpH5sWFxrsa0x5) | [Isaia Huron](https://open.spotify.com/artist/1hJx89kEIcAmlZzUWat9w6) | [Maggie](https://open.spotify.com/album/21E7pXh1vBqkTOIJIsbKoR) | 3:22 |
@@ -258,4 +258,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 | 248 | [Star \- Remix](https://open.spotify.com/track/0HNzOFkUksahKE5MBQplDG) | [Children of Zeus](https://open.spotify.com/artist/2UZjIISzcezFJLo0ngik2Z) | [Star \(Remix\)](https://open.spotify.com/album/2QTxYcicU7Sk3QOC2jZSAk) | 3:23 |
 | 249 | [Risky Text](https://open.spotify.com/track/5qEr0J4BYD18H2HZue5ckC) | [ASTN](https://open.spotify.com/artist/7zkwepHPyac6tCYl0fL0co) | [Risky Text](https://open.spotify.com/album/7qua5D2PBqKRraedbbS8Xc) | 3:11 |
 
-Snapshot ID: `AAAAAC9R2KemjgVn4CExNsaeDBSgJKa9`
+Snapshot ID: `AAAAAP8JHKZGZ2x1ADZ8vmVl1oezdQJ2`

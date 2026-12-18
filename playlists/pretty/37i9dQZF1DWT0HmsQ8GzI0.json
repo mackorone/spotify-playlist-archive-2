@@ -1,12 +1,12 @@
 {
   "description": "Zen\u00e9k, amik f\u00e9lreugranak a m\u0171faji hat\u00e1rok el\u0151l. Cover: girlhood, Indigo, laurie.",
-  "num_followers": 17259,
+  "num_followers": 17266,
   "original_name": "Nemazapop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAO280cbQMbkb2MQIXAnR3tERTxDM",
+  "snapshot_id": "AAAAAOUuzdlhdgbgz88lCWn4TFubbdNy",
   "tracks": [
     {
       "added_at": "2026-12-03 23:02:06",
@@ -815,6 +815,22 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
+        "name": "kurvanagy ???",
+        "url": "https://open.spotify.com/album/5rtV49XeYdexhaF7uk0N5W"
+      },
+      "artists": [
+        {
+          "name": "girlhood",
+          "url": "https://open.spotify.com/artist/3fNcMexoD7MGbJ2rzqpk6U"
+        }
+      ],
+      "duration_ms": 151500,
+      "name": "kurvanagy ???",
+      "url": "https://open.spotify.com/track/5BwHgUkJOPriDnrH5RNEwc"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
         "name": "Az a szerelem",
         "url": "https://open.spotify.com/album/4Cm8J5Zn1umsJcHpUvYwnh"
       },
@@ -827,26 +843,6 @@
       "duration_ms": 293888,
       "name": "Az a szerelem",
       "url": "https://open.spotify.com/track/1NjWjcJmIL9QMXes0R1nWz"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
-        "name": "\u00c9rted b\u00e1rmit",
-        "url": "https://open.spotify.com/album/1ooWMpU32rLXp8aLBVxOyy"
-      },
-      "artists": [
-        {
-          "name": "4ma",
-          "url": "https://open.spotify.com/artist/61NzhhZc18XgC6318Da9dX"
-        },
-        {
-          "name": "szolnoki",
-          "url": "https://open.spotify.com/artist/7xTpU206maLjUZtvl5xx4X"
-        }
-      ],
-      "duration_ms": 136605,
-      "name": "\u00c9rted b\u00e1rmit",
-      "url": "https://open.spotify.com/track/1bb9zeLZCFS20A5r36MQqg"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -871,18 +867,22 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "kurvanagy ???",
-        "url": "https://open.spotify.com/album/5rtV49XeYdexhaF7uk0N5W"
+        "name": "\u00c9rted b\u00e1rmit",
+        "url": "https://open.spotify.com/album/1ooWMpU32rLXp8aLBVxOyy"
       },
       "artists": [
         {
-          "name": "girlhood",
-          "url": "https://open.spotify.com/artist/3fNcMexoD7MGbJ2rzqpk6U"
+          "name": "4ma",
+          "url": "https://open.spotify.com/artist/61NzhhZc18XgC6318Da9dX"
+        },
+        {
+          "name": "szolnoki",
+          "url": "https://open.spotify.com/artist/7xTpU206maLjUZtvl5xx4X"
         }
       ],
-      "duration_ms": 151500,
-      "name": "kurvanagy ???",
-      "url": "https://open.spotify.com/track/5BwHgUkJOPriDnrH5RNEwc"
+      "duration_ms": 136605,
+      "name": "\u00c9rted b\u00e1rmit",
+      "url": "https://open.spotify.com/track/1bb9zeLZCFS20A5r36MQqg"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1075,6 +1075,22 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
+        "name": "z\u00fagj sz\u00e9l",
+        "url": "https://open.spotify.com/album/053TgtTiFDCDCL9v3S3cDS"
+      },
+      "artists": [
+        {
+          "name": "30Y",
+          "url": "https://open.spotify.com/artist/3uLh2gv7vN8sZ5rAPdCBE9"
+        }
+      ],
+      "duration_ms": 201000,
+      "name": "z\u00fagj sz\u00e9l",
+      "url": "https://open.spotify.com/track/0R1J9WiI9xyMppsuLJKRYU"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
         "name": "Portug\u00edzer",
         "url": "https://open.spotify.com/album/05V71VFk9C52HFiLSLt1Mx"
       },
@@ -1111,22 +1127,6 @@
       "duration_ms": 179045,
       "name": "Groteszk",
       "url": "https://open.spotify.com/track/7DEz8GHB8LxhYNgamY9zXa"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
-        "name": "z\u00fagj sz\u00e9l",
-        "url": "https://open.spotify.com/album/053TgtTiFDCDCL9v3S3cDS"
-      },
-      "artists": [
-        {
-          "name": "30Y",
-          "url": "https://open.spotify.com/artist/3uLh2gv7vN8sZ5rAPdCBE9"
-        }
-      ],
-      "duration_ms": 201000,
-      "name": "z\u00fagj sz\u00e9l",
-      "url": "https://open.spotify.com/track/0R1J9WiI9xyMppsuLJKRYU"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1171,22 +1171,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Utcasarki f\u00e9ny",
-        "url": "https://open.spotify.com/album/1V3e1jy9kToUikxhzK7Ges"
-      },
-      "artists": [
-        {
-          "name": "Art\u016br Rambo",
-          "url": "https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe"
-        }
-      ],
-      "duration_ms": 190724,
-      "name": "Utcasarki f\u00e9ny",
-      "url": "https://open.spotify.com/track/4hXUyPaRvIleZ0kyxfFw8R"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "MR. CITYWIDE",
         "url": "https://open.spotify.com/album/68sblQXoXXUG7KHyXw6RGz"
       },
@@ -1207,6 +1191,22 @@
       "duration_ms": 187849,
       "name": "MARIO",
       "url": "https://open.spotify.com/track/08m9oJ1bpBWLl1k66Uk7LS"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Utcasarki f\u00e9ny",
+        "url": "https://open.spotify.com/album/1V3e1jy9kToUikxhzK7Ges"
+      },
+      "artists": [
+        {
+          "name": "Art\u016br Rambo",
+          "url": "https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe"
+        }
+      ],
+      "duration_ms": 190724,
+      "name": "Utcasarki f\u00e9ny",
+      "url": "https://open.spotify.com/track/4hXUyPaRvIleZ0kyxfFw8R"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1263,22 +1263,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "leszarom",
-        "url": "https://open.spotify.com/album/5b0DXRW0KKSoHdLeZlDwmT"
-      },
-      "artists": [
-        {
-          "name": "Art\u016br Rambo",
-          "url": "https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe"
-        }
-      ],
-      "duration_ms": 161000,
-      "name": "leszarom",
-      "url": "https://open.spotify.com/track/06o0WCrrk7cejkfVVIzvLw"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "AK\u00c1RKIFIA",
         "url": "https://open.spotify.com/album/0TvpE8pe9RGmp5hP6S9Nk7"
       },
@@ -1291,6 +1275,22 @@
       "duration_ms": 197511,
       "name": "Ak\u00e1rkifia",
       "url": "https://open.spotify.com/track/3S1PfBDw6xuePLFD7fH0WD"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "leszarom",
+        "url": "https://open.spotify.com/album/5b0DXRW0KKSoHdLeZlDwmT"
+      },
+      "artists": [
+        {
+          "name": "Art\u016br Rambo",
+          "url": "https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe"
+        }
+      ],
+      "duration_ms": 161000,
+      "name": "leszarom",
+      "url": "https://open.spotify.com/track/06o0WCrrk7cejkfVVIzvLw"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1347,22 +1347,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "H\u00e9ra",
-        "url": "https://open.spotify.com/album/1IEtuvTgixEj2jmiGxOuFc"
-      },
-      "artists": [
-        {
-          "name": "H\u00e9ra Barnab\u00e1s",
-          "url": "https://open.spotify.com/artist/42xKpR9Qeev4I5IFby0WUR"
-        }
-      ],
-      "duration_ms": 206829,
-      "name": "4 akkordos sz\u00e1mok",
-      "url": "https://open.spotify.com/track/6Phs4DJE9Vb7mMCZnHIH9m"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "Hulljanak r\u00e1m az \u00e9vek",
         "url": "https://open.spotify.com/album/4M6yJbeE626gvo8PcKg77C"
       },
@@ -1379,18 +1363,18 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Fejedbe sz\u00e1llhatn\u00e9k",
-        "url": "https://open.spotify.com/album/1RGRIuB2zfLYXz0FRFye86"
+        "name": "H\u00e9ra",
+        "url": "https://open.spotify.com/album/1IEtuvTgixEj2jmiGxOuFc"
       },
       "artists": [
         {
-          "name": "Art\u016br Rambo",
-          "url": "https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe"
+          "name": "H\u00e9ra Barnab\u00e1s",
+          "url": "https://open.spotify.com/artist/42xKpR9Qeev4I5IFby0WUR"
         }
       ],
-      "duration_ms": 200375,
-      "name": "Fejedbe sz\u00e1llhatn\u00e9k",
-      "url": "https://open.spotify.com/track/3fcyGUXA3UfovVsi9JYzzj"
+      "duration_ms": 206829,
+      "name": "4 akkordos sz\u00e1mok",
+      "url": "https://open.spotify.com/track/6Phs4DJE9Vb7mMCZnHIH9m"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1411,6 +1395,22 @@
       "duration_ms": 175488,
       "name": "Tiszta",
       "url": "https://open.spotify.com/track/4f0RLuiRxRbXPQ2R24NZ4O"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Fejedbe sz\u00e1llhatn\u00e9k",
+        "url": "https://open.spotify.com/album/1RGRIuB2zfLYXz0FRFye86"
+      },
+      "artists": [
+        {
+          "name": "Art\u016br Rambo",
+          "url": "https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe"
+        }
+      ],
+      "duration_ms": 200375,
+      "name": "Fejedbe sz\u00e1llhatn\u00e9k",
+      "url": "https://open.spotify.com/track/3fcyGUXA3UfovVsi9JYzzj"
     },
     {
       "added_at": "2026-12-03 23:02:06",

@@ -1,12 +1,12 @@
 {
   "description": "All the Intelligent Dance Music you'll need (not necessarily to dance to). Aphex Twin on cover.",
-  "num_followers": 205630,
+  "num_followers": 205683,
   "original_name": "IDM Essentials",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAG7Tkvt+B/9MpRg7NpeGnjIrCJi0",
+  "snapshot_id": "AAAAAB9Rvjkviy+W5/VhtLhOgHwSp8Re",
   "tracks": [
     {
       "added_at": "2022-04-13 13:57:28",
@@ -813,6 +813,22 @@
       "url": "https://open.spotify.com/track/7M7UsilKcShcDMcuuU4ylD"
     },
     {
+      "added_at": "2022-04-13 23:57:14",
+      "album": {
+        "name": "Atol Scrap (2021 Remaster)",
+        "url": "https://open.spotify.com/album/68YzQMfr2LA79zpNS3k3s1"
+      },
+      "artists": [
+        {
+          "name": "Arovane",
+          "url": "https://open.spotify.com/artist/6wNOfYFlLoZxi37nmPIB0c"
+        }
+      ],
+      "duration_ms": 449320,
+      "name": "thaem nue - 2021 Remaster",
+      "url": "https://open.spotify.com/track/3r6QaDjVQEc3nr8atyKgEX"
+    },
+    {
       "added_at": "2022-09-15 12:30:47",
       "album": {
         "name": "caso de estudio",
@@ -843,22 +859,6 @@
       "duration_ms": 312773,
       "name": "Lost Bliss",
       "url": "https://open.spotify.com/track/3IbdUptU7pxWEeeKh5QPfM"
-    },
-    {
-      "added_at": "2022-04-13 23:57:14",
-      "album": {
-        "name": "Atol Scrap (2021 Remaster)",
-        "url": "https://open.spotify.com/album/68YzQMfr2LA79zpNS3k3s1"
-      },
-      "artists": [
-        {
-          "name": "Arovane",
-          "url": "https://open.spotify.com/artist/6wNOfYFlLoZxi37nmPIB0c"
-        }
-      ],
-      "duration_ms": 449320,
-      "name": "thaem nue - 2021 Remaster",
-      "url": "https://open.spotify.com/track/3r6QaDjVQEc3nr8atyKgEX"
     },
     {
       "added_at": "2022-04-13 13:57:28",
@@ -989,6 +989,22 @@
       "url": "https://open.spotify.com/track/2lPva8JFtcImSKwb8gi2ip"
     },
     {
+      "added_at": "2022-04-13 13:57:28",
+      "album": {
+        "name": "Cascade",
+        "url": "https://open.spotify.com/album/4sD9BmSsLOLTchPVwgLhhE"
+      },
+      "artists": [
+        {
+          "name": "The Future Sound Of London",
+          "url": "https://open.spotify.com/artist/2qhmNI4ZHPpeDutdg473Z3"
+        }
+      ],
+      "duration_ms": 258427,
+      "name": "Cascade (Shortform)",
+      "url": "https://open.spotify.com/track/2dHLntbPVU8AjfakQVyE9w"
+    },
+    {
       "added_at": "2022-04-13 23:57:14",
       "album": {
         "name": "From Death To Passwords",
@@ -1007,18 +1023,18 @@
     {
       "added_at": "2022-04-13 13:57:28",
       "album": {
-        "name": "Cascade",
-        "url": "https://open.spotify.com/album/4sD9BmSsLOLTchPVwgLhhE"
+        "name": "Journey of the Deep Sea Dweller IV",
+        "url": "https://open.spotify.com/album/1a7c5a6rqlcq3KQZkrxPgI"
       },
       "artists": [
         {
-          "name": "The Future Sound Of London",
-          "url": "https://open.spotify.com/artist/2qhmNI4ZHPpeDutdg473Z3"
+          "name": "Drexciya",
+          "url": "https://open.spotify.com/artist/3KcV1kKG7Y0Gq7xPAGVjkZ"
         }
       ],
-      "duration_ms": 258427,
-      "name": "Cascade (Shortform)",
-      "url": "https://open.spotify.com/track/2dHLntbPVU8AjfakQVyE9w"
+      "duration_ms": 127409,
+      "name": "Sighting in the Abyss",
+      "url": "https://open.spotify.com/track/6onTu7GF3SssaAbRAnIP4L"
     },
     {
       "added_at": "2022-04-13 13:57:28",
@@ -1035,22 +1051,6 @@
       "duration_ms": 184733,
       "name": "Rewind! - Vocal",
       "url": "https://open.spotify.com/track/1ChgIIBX7k99Op7E2kR4wM"
-    },
-    {
-      "added_at": "2022-04-13 13:57:28",
-      "album": {
-        "name": "Journey of the Deep Sea Dweller IV",
-        "url": "https://open.spotify.com/album/1a7c5a6rqlcq3KQZkrxPgI"
-      },
-      "artists": [
-        {
-          "name": "Drexciya",
-          "url": "https://open.spotify.com/artist/3KcV1kKG7Y0Gq7xPAGVjkZ"
-        }
-      ],
-      "duration_ms": 127409,
-      "name": "Sighting in the Abyss",
-      "url": "https://open.spotify.com/track/6onTu7GF3SssaAbRAnIP4L"
     },
     {
       "added_at": "2022-04-13 13:57:28",
@@ -1245,6 +1245,38 @@
       "url": "https://open.spotify.com/track/1skSNwcAgE7R2cLWAHhuSH"
     },
     {
+      "added_at": "2022-04-13 23:57:14",
+      "album": {
+        "name": "Weathered Well",
+        "url": "https://open.spotify.com/album/0hEej2KGxKpMeRZfJa7vUv"
+      },
+      "artists": [
+        {
+          "name": "Locust",
+          "url": "https://open.spotify.com/artist/5kytvmQqoeunOLa2LtIt1N"
+        }
+      ],
+      "duration_ms": 450099,
+      "name": "Weathered Gate",
+      "url": "https://open.spotify.com/track/6yQXDnC7BzrvcFej4hc27l"
+    },
+    {
+      "added_at": "2022-04-13 13:57:28",
+      "album": {
+        "name": "Chigliak",
+        "url": "https://open.spotify.com/album/3qKpwSHUazGWmxLm0WWdGS"
+      },
+      "artists": [
+        {
+          "name": "Adam Johnson",
+          "url": "https://open.spotify.com/artist/1mpZvM3DHU6o5DC1lJmw5Y"
+        }
+      ],
+      "duration_ms": 343106,
+      "name": "Anex",
+      "url": "https://open.spotify.com/track/2gBIPZBOGbOOBiaqxjGyYN"
+    },
+    {
       "added_at": "2022-04-13 13:57:28",
       "album": {
         "name": "The Sound / How To Play Our Music",
@@ -1267,38 +1299,6 @@
       "duration_ms": 408404,
       "name": "The Sound - Extended Mix",
       "url": "https://open.spotify.com/track/64RmTfytQUOT73BeNrVlvx"
-    },
-    {
-      "added_at": "2022-04-13 13:57:28",
-      "album": {
-        "name": "Chigliak",
-        "url": "https://open.spotify.com/album/3qKpwSHUazGWmxLm0WWdGS"
-      },
-      "artists": [
-        {
-          "name": "Adam Johnson",
-          "url": "https://open.spotify.com/artist/1mpZvM3DHU6o5DC1lJmw5Y"
-        }
-      ],
-      "duration_ms": 343106,
-      "name": "Anex",
-      "url": "https://open.spotify.com/track/2gBIPZBOGbOOBiaqxjGyYN"
-    },
-    {
-      "added_at": "2022-04-13 23:57:14",
-      "album": {
-        "name": "Weathered Well",
-        "url": "https://open.spotify.com/album/0hEej2KGxKpMeRZfJa7vUv"
-      },
-      "artists": [
-        {
-          "name": "Locust",
-          "url": "https://open.spotify.com/artist/5kytvmQqoeunOLa2LtIt1N"
-        }
-      ],
-      "duration_ms": 450099,
-      "name": "Weathered Gate",
-      "url": "https://open.spotify.com/track/6yQXDnC7BzrvcFej4hc27l"
     },
     {
       "added_at": "2022-04-13 13:57:28",
@@ -1397,22 +1397,6 @@
       "url": "https://open.spotify.com/track/6u0Xf1BYSEttaXjr8eUapN"
     },
     {
-      "added_at": "2022-04-13 13:57:28",
-      "album": {
-        "name": "Hydro Electric",
-        "url": "https://open.spotify.com/album/1pVSeZjL46FibWZuOSM2XC"
-      },
-      "artists": [
-        {
-          "name": "Phonem",
-          "url": "https://open.spotify.com/artist/7pjUq7YNrqJ4uZxHxsC3kR"
-        }
-      ],
-      "duration_ms": 408253,
-      "name": "Currents (220v Offshore)",
-      "url": "https://open.spotify.com/track/6zLlgYu7XKtDuOpVHRCyUp"
-    },
-    {
       "added_at": "2022-04-13 23:57:14",
       "album": {
         "name": "GQ On The EQ",
@@ -1431,18 +1415,18 @@
     {
       "added_at": "2022-04-13 13:57:28",
       "album": {
-        "name": "The Final Corporation Colonization of the Unconscious",
-        "url": "https://open.spotify.com/album/1D2pR4Wi1ME1cRqoZLPi5f"
+        "name": "Hydro Electric",
+        "url": "https://open.spotify.com/album/1pVSeZjL46FibWZuOSM2XC"
       },
       "artists": [
         {
-          "name": "Drome",
-          "url": "https://open.spotify.com/artist/1krNYy7a1DZ0k7bvyT4kc7"
+          "name": "Phonem",
+          "url": "https://open.spotify.com/artist/7pjUq7YNrqJ4uZxHxsC3kR"
         }
       ],
-      "duration_ms": 323960,
-      "name": "Hoax! What Did You Got ?",
-      "url": "https://open.spotify.com/track/1hwMFFtowvY5jYcPXcHXVF"
+      "duration_ms": 408253,
+      "name": "Currents (220v Offshore)",
+      "url": "https://open.spotify.com/track/6zLlgYu7XKtDuOpVHRCyUp"
     },
     {
       "added_at": "2022-04-13 13:57:28",
@@ -1459,6 +1443,22 @@
       "duration_ms": 411999,
       "name": "17 Acetonia [au pied de cochon_aescoba]",
       "url": "https://open.spotify.com/track/1YIhHPPh3WQGb0ukIIlyPY"
+    },
+    {
+      "added_at": "2022-04-13 13:57:28",
+      "album": {
+        "name": "The Final Corporation Colonization of the Unconscious",
+        "url": "https://open.spotify.com/album/1D2pR4Wi1ME1cRqoZLPi5f"
+      },
+      "artists": [
+        {
+          "name": "Drome",
+          "url": "https://open.spotify.com/artist/1krNYy7a1DZ0k7bvyT4kc7"
+        }
+      ],
+      "duration_ms": 323960,
+      "name": "Hoax! What Did You Got ?",
+      "url": "https://open.spotify.com/track/1hwMFFtowvY5jYcPXcHXVF"
     },
     {
       "added_at": "2022-04-13 13:57:28",
@@ -1511,22 +1511,6 @@
     {
       "added_at": "2022-04-13 13:57:28",
       "album": {
-        "name": "Richard Coleman Devine EP",
-        "url": "https://open.spotify.com/album/5964or0Bf3moPpXJPzIsSY"
-      },
-      "artists": [
-        {
-          "name": "Richard Devine",
-          "url": "https://open.spotify.com/artist/4GELr4GU5inBcvzDntZhvv"
-        }
-      ],
-      "duration_ms": 306000,
-      "name": "Untitled 3",
-      "url": "https://open.spotify.com/track/6ANjGaPMsJMk6ZksJ2SZME"
-    },
-    {
-      "added_at": "2022-04-13 13:57:28",
-      "album": {
         "name": "Transalpin",
         "url": "https://open.spotify.com/album/70HEIoCxykfb8Q9p76AMDp"
       },
@@ -1539,6 +1523,22 @@
       "duration_ms": 414533,
       "name": "Transalpin",
       "url": "https://open.spotify.com/track/59KPifzZyuiCA61ePMILDR"
+    },
+    {
+      "added_at": "2022-04-13 13:57:28",
+      "album": {
+        "name": "Richard Coleman Devine EP",
+        "url": "https://open.spotify.com/album/5964or0Bf3moPpXJPzIsSY"
+      },
+      "artists": [
+        {
+          "name": "Richard Devine",
+          "url": "https://open.spotify.com/artist/4GELr4GU5inBcvzDntZhvv"
+        }
+      ],
+      "duration_ms": 306000,
+      "name": "Untitled 3",
+      "url": "https://open.spotify.com/track/6ANjGaPMsJMk6ZksJ2SZME"
     },
     {
       "added_at": "2022-04-13 13:57:28",
@@ -1609,22 +1609,6 @@
       "url": "https://open.spotify.com/track/0Eo8jiujfOBvAES1coR2DY"
     },
     {
-      "added_at": "2022-04-13 23:36:29",
-      "album": {
-        "name": "Brothomstates EP",
-        "url": "https://open.spotify.com/album/1xIPlgbK5HoN41M8gMToSQ"
-      },
-      "artists": [
-        {
-          "name": "Brothomstates",
-          "url": "https://open.spotify.com/artist/7dJoiDu6p9jcAESCcRYU0z"
-        }
-      ],
-      "duration_ms": 302040,
-      "name": "Yoaoshk",
-      "url": "https://open.spotify.com/track/17d4Aqj6ZTY7B383vklGxc"
-    },
-    {
       "added_at": "2022-04-13 23:57:14",
       "album": {
         "name": "For Frosty Mornings And Summer Nights",
@@ -1639,6 +1623,22 @@
       "duration_ms": 303546,
       "name": "Afraid Of Monsters",
       "url": "https://open.spotify.com/track/4PbMuyuUAJPhBdsW3vf2Fs"
+    },
+    {
+      "added_at": "2022-04-13 23:36:29",
+      "album": {
+        "name": "Brothomstates EP",
+        "url": "https://open.spotify.com/album/1xIPlgbK5HoN41M8gMToSQ"
+      },
+      "artists": [
+        {
+          "name": "Brothomstates",
+          "url": "https://open.spotify.com/artist/7dJoiDu6p9jcAESCcRYU0z"
+        }
+      ],
+      "duration_ms": 302040,
+      "name": "Yoaoshk",
+      "url": "https://open.spotify.com/track/17d4Aqj6ZTY7B383vklGxc"
     },
     {
       "added_at": "2022-04-13 23:57:14",
@@ -1825,20 +1825,20 @@
       "url": "https://open.spotify.com/track/6s7FfdgxJHflFAu4RYBrNA"
     },
     {
-      "added_at": "2022-04-13 23:57:14",
+      "added_at": "2022-04-13 13:57:28",
       "album": {
-        "name": "Series Two",
-        "url": "https://open.spotify.com/album/7zNo8iYIbr2Gil46FGV14w"
+        "name": "Now Is Good",
+        "url": "https://open.spotify.com/album/1gBesXhMy03YFul1ALFnDc"
       },
       "artists": [
         {
-          "name": "CiM",
-          "url": "https://open.spotify.com/artist/60xFVf2oS4VWKoKY9gogWU"
+          "name": "Banco De Gaia",
+          "url": "https://open.spotify.com/artist/5Z8mapYkacgBN46TkH9L3M"
         }
       ],
-      "duration_ms": 479826,
-      "name": "Bias",
-      "url": "https://open.spotify.com/track/4J0rHEBwhXEz7WGflQx32I"
+      "duration_ms": 503906,
+      "name": "Soufie",
+      "url": "https://open.spotify.com/track/4Lt4sGCDSiY7s6t3tKUg1V"
     },
     {
       "added_at": "2022-04-13 23:57:14",
@@ -1857,36 +1857,20 @@
       "url": "https://open.spotify.com/track/6Qo2frYWkRURuR04RVHiFx"
     },
     {
-      "added_at": "2022-04-13 13:57:28",
+      "added_at": "2022-04-13 23:57:14",
       "album": {
-        "name": "Now Is Good",
-        "url": "https://open.spotify.com/album/1gBesXhMy03YFul1ALFnDc"
+        "name": "Series Two",
+        "url": "https://open.spotify.com/album/7zNo8iYIbr2Gil46FGV14w"
       },
       "artists": [
         {
-          "name": "Banco De Gaia",
-          "url": "https://open.spotify.com/artist/5Z8mapYkacgBN46TkH9L3M"
+          "name": "CiM",
+          "url": "https://open.spotify.com/artist/60xFVf2oS4VWKoKY9gogWU"
         }
       ],
-      "duration_ms": 503906,
-      "name": "Soufie",
-      "url": "https://open.spotify.com/track/4Lt4sGCDSiY7s6t3tKUg1V"
-    },
-    {
-      "added_at": "2022-04-13 13:57:28",
-      "album": {
-        "name": "Do You Ever Regret Pantomime?",
-        "url": "https://open.spotify.com/album/2qA5yOiERUs21jrwRJXKFp"
-      },
-      "artists": [
-        {
-          "name": "Pub",
-          "url": "https://open.spotify.com/artist/4nQPf3rgiGFYAtwdA0f0a6"
-        }
-      ],
-      "duration_ms": 673230,
-      "name": "Overcome",
-      "url": "https://open.spotify.com/track/5ILNucjBUVj0CkJAP6SIDL"
+      "duration_ms": 479826,
+      "name": "Bias",
+      "url": "https://open.spotify.com/track/4J0rHEBwhXEz7WGflQx32I"
     },
     {
       "added_at": "2022-04-13 23:57:14",
@@ -1903,6 +1887,22 @@
       "duration_ms": 297813,
       "name": "Ausland",
       "url": "https://open.spotify.com/track/5kvTLh8mq7wvJagpebHWpv"
+    },
+    {
+      "added_at": "2022-04-13 13:57:28",
+      "album": {
+        "name": "Do You Ever Regret Pantomime?",
+        "url": "https://open.spotify.com/album/2qA5yOiERUs21jrwRJXKFp"
+      },
+      "artists": [
+        {
+          "name": "Pub",
+          "url": "https://open.spotify.com/artist/4nQPf3rgiGFYAtwdA0f0a6"
+        }
+      ],
+      "duration_ms": 673230,
+      "name": "Overcome",
+      "url": "https://open.spotify.com/track/5ILNucjBUVj0CkJAP6SIDL"
     },
     {
       "added_at": "2022-04-13 23:57:14",
@@ -2147,22 +2147,6 @@
     {
       "added_at": "2022-04-13 13:57:28",
       "album": {
-        "name": "A Day in a Life",
-        "url": "https://open.spotify.com/album/2DmmmmMty8UL0R17HN4Iye"
-      },
-      "artists": [
-        {
-          "name": "Push Button Objects",
-          "url": "https://open.spotify.com/artist/3KMR2Qv1uE6eNA0koPhvBz"
-        }
-      ],
-      "duration_ms": 335186,
-      "name": "A Day in a Life",
-      "url": "https://open.spotify.com/track/1FTHcqxQ3B3FdTl9id6XlG"
-    },
-    {
-      "added_at": "2022-04-13 13:57:28",
-      "album": {
         "name": "Freefloater",
         "url": "https://open.spotify.com/album/7bcE4tey05L4qB1wrDnTzr"
       },
@@ -2175,6 +2159,22 @@
       "duration_ms": 469240,
       "name": "Pinkgreen",
       "url": "https://open.spotify.com/track/5XbzgsK10K48ac4UZCsVNn"
+    },
+    {
+      "added_at": "2022-04-13 13:57:28",
+      "album": {
+        "name": "A Day in a Life",
+        "url": "https://open.spotify.com/album/2DmmmmMty8UL0R17HN4Iye"
+      },
+      "artists": [
+        {
+          "name": "Push Button Objects",
+          "url": "https://open.spotify.com/artist/3KMR2Qv1uE6eNA0koPhvBz"
+        }
+      ],
+      "duration_ms": 335186,
+      "name": "A Day in a Life",
+      "url": "https://open.spotify.com/track/1FTHcqxQ3B3FdTl9id6XlG"
     },
     {
       "added_at": "2022-04-13 23:57:14",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdqrBLlPKz6L.md) - [plain]
 
 > Solo trap colombiano\. Lo demás, pico y chao 💋\. Foto: Kris R.
 
-[Spotify](https://open.spotify.com/user/spotify) - 47,854 likes - 29 songs - 1 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 47,890 likes - 29 songs - 1 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -38,4 +38,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdqrBLlPKz6L.md) - [plain]
 | 28 | [OCTAVIO MESA](https://open.spotify.com/track/6Ugm7MDV9OcHP9DSXVYdg7) | [GeezyDee](https://open.spotify.com/artist/6LGGOg5XbaaB5cBo7HR61a), [Blessd](https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX), [Prodmonja](https://open.spotify.com/artist/1jO63kMnVlY5VxryDFQsTO), [JACO](https://open.spotify.com/artist/4rFCvCfbsr2UndLFsVX2If) | [OCTAVIO MESA](https://open.spotify.com/album/27NPRYPHvVOiBcpNvcV5ci) | 3:46 |
 | 29 | [MÁS DE AHÍ \- Remix](https://open.spotify.com/track/6Ri3Vy6nsxSZxjc3U54Uup) | [Topboy TGR](https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei), [Eladio Carrion](https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e), [Sech](https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht) | [MÁS DE AHÍ](https://open.spotify.com/album/3cZ9NSLuz9afTaqarad8xJ) | 4:05 |
 
-Snapshot ID: `AAAAAKTTu+BHTnrPHWBx3qr2Uxa9Gw5S`
+Snapshot ID: `AAAAAGyTHYPa0L1eHztl/7d/RauTjtZ1`

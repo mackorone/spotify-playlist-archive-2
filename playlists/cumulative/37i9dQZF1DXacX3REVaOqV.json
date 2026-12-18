@@ -1891,6 +1891,24 @@
     },
     {
       "album": {
+        "name": "Get Low EP",
+        "url": "https://open.spotify.com/album/2qOyRztFJdcExfrKrwG46m"
+      },
+      "artists": [
+        {
+          "name": "ESCE",
+          "url": "https://open.spotify.com/artist/3xVvJGFXPlg9vcRkNB6BGk"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205714,
+      "name": "Break the backyard",
+      "url": "https://open.spotify.com/track/6YfGn8AwCaKfcyaVJdgsFk"
+    },
+    {
+      "album": {
         "name": "Brighter Days",
         "url": "https://open.spotify.com/album/5FRhHIfVMry7aAFYUCLtMN"
       },
@@ -2638,7 +2656,7 @@
       ],
       "date_added": "2026-02-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 190460,
       "name": "CHARDONNAY (Night & Day)",
       "url": "https://open.spotify.com/track/5L2PC0h8oi4H6BlldbhOQn"
@@ -2682,6 +2700,28 @@
       "duration_ms": 185625,
       "name": "Chimba",
       "url": "https://open.spotify.com/track/2dKvLdpxFhLzPeRLSZ6tZF"
+    },
+    {
+      "album": {
+        "name": "Close Your Eyes",
+        "url": "https://open.spotify.com/album/3wCbep3BOzRMLgK5AfV7TW"
+      },
+      "artists": [
+        {
+          "name": "Michel De Hey",
+          "url": "https://open.spotify.com/artist/4BY4HaWussT44zj9RiCGzh"
+        },
+        {
+          "name": "Luis Ripa",
+          "url": "https://open.spotify.com/artist/6BIjMYb3IfDde6kqfXzRfs"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185254,
+      "name": "Close Your Eyes (Luis Ripa Remix)",
+      "url": "https://open.spotify.com/track/3eEogjFFR2MR0xaUBeD0bc"
     },
     {
       "album": {
@@ -7710,7 +7750,7 @@
       ],
       "date_added": "2026-04-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 196535,
       "name": "I Got A Love Feeling",
       "url": "https://open.spotify.com/track/7n52wRgdwscjTt7sxbxP2G"
@@ -9304,6 +9344,28 @@
       "duration_ms": 165714,
       "name": "Let It Move Ya",
       "url": "https://open.spotify.com/track/3SUJ87xyqkJDTHAcYAJyrn"
+    },
+    {
+      "album": {
+        "name": "Let Me Back (feat. Kaleena Zanders)",
+        "url": "https://open.spotify.com/album/375TzMeSS0X67WL3QjOHFq"
+      },
+      "artists": [
+        {
+          "name": "Collect 200",
+          "url": "https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE"
+        },
+        {
+          "name": "Kaleena Zanders",
+          "url": "https://open.spotify.com/artist/0Sz2jslaxjcw2VM5zYh2jK"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200313,
+      "name": "Let Me Back (feat. Kaleena Zanders)",
+      "url": "https://open.spotify.com/track/2azf0AFEbpNxZmyV7wR0rG"
     },
     {
       "album": {
@@ -15644,7 +15706,7 @@
       ],
       "date_added": "2026-01-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 325000,
       "name": "Swing My Way",
       "url": "https://open.spotify.com/track/2vAzu2lfBHmKhOSmhSG4re"
@@ -16952,7 +17014,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 166330,
       "name": "Trapped",
       "url": "https://open.spotify.com/track/45ZxvfWHVANLPq6n9WsJ7c"
@@ -18064,6 +18126,28 @@
       "duration_ms": 203688,
       "name": "What You Say?",
       "url": "https://open.spotify.com/track/22quZFeltYbo325rn3ktTe"
+    },
+    {
+      "album": {
+        "name": "What's That Sound",
+        "url": "https://open.spotify.com/album/5xckoqohuvvKrKtv54cr6N"
+      },
+      "artists": [
+        {
+          "name": "Ajna",
+          "url": "https://open.spotify.com/artist/6TILJrqby5UzMV1EemkxtN"
+        },
+        {
+          "name": "abrahamblue",
+          "url": "https://open.spotify.com/artist/2TzrsJxlKAgMqEY2dSPJ9g"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188923,
+      "name": "What's That Sound",
+      "url": "https://open.spotify.com/track/4mE0A2SiFtfmUk6c3Xswgs"
     },
     {
       "album": {

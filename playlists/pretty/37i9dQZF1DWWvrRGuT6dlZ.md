@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWvrRGuT6dlZ.md) - [plain]
 
 > Editor's picks from Fresh Finds Singapore & Malaysia in 2026\. Cover: Glen Wee\. Artwork: Isu Kim.
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,471 likes - 55 songs - 3 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,476 likes - 55 songs - 3 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -64,4 +64,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWvrRGuT6dlZ.md) - [plain]
 | 54 | [Ghost of You](https://open.spotify.com/track/35up11wO0KUoOTJL6aqLOq) | [Whitten Ooi](https://open.spotify.com/artist/7aRwq1gafZoh3BDVCgfYEd) | [Ghost of You](https://open.spotify.com/album/4TaLcDr2AsycQ73dC2CXsG) | 3:40 |
 | 55 | [Keliru](https://open.spotify.com/track/0KMbK8eSS7xjw1Ud4WbQ1d) | [YANA](https://open.spotify.com/artist/0BE1XQiKdWBBR01zAemf19) | [Keliru](https://open.spotify.com/album/0SOowqVDNO01Z3cVLo0RvX) | 5:02 |
 
-Snapshot ID: `AAAAACjh9eEjPn7UMgwaub0mjAph5e7/`
+Snapshot ID: `AAAAAJZDUr6/aXqHSXtmugfom7udffy6`

@@ -1642,7 +1642,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-18",
       "duration_ms": 327951,
       "name": "Come To Me (My Love)",
       "url": "https://open.spotify.com/track/1ZCRAO91HC9X8d4WloR59a"
@@ -4718,6 +4718,28 @@
       "duration_ms": 374470,
       "name": "Kilimanjaro",
       "url": "https://open.spotify.com/track/4n8dPpH3y7d7J7alhB4u3i"
+    },
+    {
+      "album": {
+        "name": "Kimbia (Radio Edit)",
+        "url": "https://open.spotify.com/album/1YMPknW3Dz3jXp5nF9unXU"
+      },
+      "artists": [
+        {
+          "name": "Xinka",
+          "url": "https://open.spotify.com/artist/0htEzggwzHYq69fOrjLlYW"
+        },
+        {
+          "name": "Nes Mburu",
+          "url": "https://open.spotify.com/artist/4eSWV55CmWTtNPVsNEp9dd"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202622,
+      "name": "Kimbia - Radio Edit",
+      "url": "https://open.spotify.com/track/37eZ1E9f2knxvUjeGlQ6bA"
     },
     {
       "album": {

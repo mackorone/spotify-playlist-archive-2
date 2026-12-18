@@ -3135,6 +3135,24 @@
     },
     {
       "album": {
+        "name": "Fear of My Own",
+        "url": "https://open.spotify.com/album/6chEzr9vDgeXEpRUWQc97l"
+      },
+      "artists": [
+        {
+          "name": "Mark Hegan",
+          "url": "https://open.spotify.com/artist/7crr46eJh3TVrvWKovT5mr"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151384,
+      "name": "Fear of My Own",
+      "url": "https://open.spotify.com/track/7IqFPJEyGaznEQIFu69Yj4"
+    },
+    {
+      "album": {
         "name": "Feet on the ground",
         "url": "https://open.spotify.com/album/4enfg1hvO7ul2Wo42lA74k"
       },

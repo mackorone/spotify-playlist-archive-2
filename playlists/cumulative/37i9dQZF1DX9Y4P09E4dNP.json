@@ -7463,6 +7463,24 @@
     },
     {
       "album": {
+        "name": "Girl from Ghana",
+        "url": "https://open.spotify.com/album/2iID6SYwJmkymfl54TT0tr"
+      },
+      "artists": [
+        {
+          "name": "Wendy Shay",
+          "url": "https://open.spotify.com/artist/5yrRN6GxtTSHbcw7qxPg4S"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 2",
+      "url": "https://open.spotify.com/track/4QrL59oGdBsoc1G5kHYYmh"
+    },
+    {
+      "album": {
         "name": "4PLAY",
         "url": "https://open.spotify.com/album/565GXl4uD52IKCtX4Vo4nU"
       },
