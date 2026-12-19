@@ -8417,6 +8417,36 @@
     },
     {
       "album": {
+        "name": "EZ(MNY)",
+        "url": "https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0"
+      },
+      "artists": [
+        {
+          "name": "EZMNY",
+          "url": "https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM"
+        },
+        {
+          "name": "Ty Dolla $ign",
+          "url": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
+        },
+        {
+          "name": "Joyce Wrice",
+          "url": "https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum"
+        },
+        {
+          "name": "Keith Turner",
+          "url": "https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151384,
+      "name": "EZ(MNY)",
+      "url": "https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L"
+    },
+    {
+      "album": {
         "name": "PARTYNEXTDOOR 4 (P4)",
         "url": "https://open.spotify.com/album/1CTk9dG2nyaUovNIQfBzqb"
       },
@@ -31712,7 +31742,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 190377,
       "name": "Wushua",
       "url": "https://open.spotify.com/track/7oeD5jfi5PA7Aqh1xN4Nu4"

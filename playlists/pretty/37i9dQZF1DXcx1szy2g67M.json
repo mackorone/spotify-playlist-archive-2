@@ -1,12 +1,12 @@
 {
   "description": "Klaar voor de winter!",
-  "num_followers": 684830,
+  "num_followers": 684817,
   "original_name": "Winter 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANeFevjalfEpbZKf9AKu6G+fuHrL",
+  "snapshot_id": "AAAAAJIi2yLkrI5Ki0f/x0rQU1SLPAni",
   "tracks": [
     {
       "added_at": "2026-12-15 12:09:21",
@@ -143,6 +143,38 @@
       "duration_ms": 156393,
       "name": "Jamaican (Bam Bam)",
       "url": "https://open.spotify.com/track/1ExjoMeJQxAYtHFke6eW31"
+    },
+    {
+      "added_at": "2026-12-15 12:09:21",
+      "album": {
+        "name": "Perfect Man",
+        "url": "https://open.spotify.com/album/1Oa19Clqi3niOnlDvz0v2F"
+      },
+      "artists": [
+        {
+          "name": "Teddy Swims",
+          "url": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
+        }
+      ],
+      "duration_ms": 213690,
+      "name": "Perfect Man",
+      "url": "https://open.spotify.com/track/6Gf8utzDFG6eImqetkF0Px"
+    },
+    {
+      "added_at": "2026-12-15 12:09:21",
+      "album": {
+        "name": "Dance With Me",
+        "url": "https://open.spotify.com/album/1AmI2JkYhtQj1ZrswQBMcw"
+      },
+      "artists": [
+        {
+          "name": "Bruno Mars",
+          "url": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+        }
+      ],
+      "duration_ms": 219287,
+      "name": "Dance With Me",
+      "url": "https://open.spotify.com/track/2HVMFav9t9zZDCFg8jbOMJ"
     },
     {
       "added_at": "2026-12-15 12:09:21",
@@ -307,22 +339,6 @@
     {
       "added_at": "2026-12-15 12:09:21",
       "album": {
-        "name": "Perfect Man",
-        "url": "https://open.spotify.com/album/1Oa19Clqi3niOnlDvz0v2F"
-      },
-      "artists": [
-        {
-          "name": "Teddy Swims",
-          "url": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
-        }
-      ],
-      "duration_ms": 213690,
-      "name": "Perfect Man",
-      "url": "https://open.spotify.com/track/6Gf8utzDFG6eImqetkF0Px"
-    },
-    {
-      "added_at": "2026-12-15 12:09:21",
-      "album": {
         "name": "Soleil",
         "url": "https://open.spotify.com/album/5IwocCJFXNPDoBVSY88Bcw"
       },
@@ -395,22 +411,6 @@
       "duration_ms": 124251,
       "name": "Hoe Ik Je Loev (CRUSH)",
       "url": "https://open.spotify.com/track/2qoa8BDGy8kiW2GsPiQcLU"
-    },
-    {
-      "added_at": "2026-12-15 12:09:21",
-      "album": {
-        "name": "Dance With Me",
-        "url": "https://open.spotify.com/album/1AmI2JkYhtQj1ZrswQBMcw"
-      },
-      "artists": [
-        {
-          "name": "Bruno Mars",
-          "url": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
-        }
-      ],
-      "duration_ms": 219287,
-      "name": "Dance With Me",
-      "url": "https://open.spotify.com/track/2HVMFav9t9zZDCFg8jbOMJ"
     },
     {
       "added_at": "2026-12-15 12:09:21",

@@ -6,7 +6,7 @@
     "name": "BLK OUT",
     "url": "https://open.spotify.com/user/e97cbvfmxaxk9vaals1a70zla"
   },
-  "snapshot_id": "AAAAa5+wwnuiy9p8rS0yGWjTLa5kZC3J",
+  "snapshot_id": "AAAAbP1fmBQ+IQjleDb4laJ59iSsYtu4",
   "tracks": [
     {
       "added_at": "2023-12-14 18:50:16",
@@ -1275,6 +1275,26 @@
       "duration_ms": 216022,
       "name": "Naked Girls",
       "url": "https://open.spotify.com/track/0RO2DSeovbBIyju4b6svZp"
+    },
+    {
+      "added_at": "2026-12-18 23:46:55",
+      "album": {
+        "name": "Eat It Up",
+        "url": "https://open.spotify.com/album/3svHGnUxye7Cwdt1JxmmhE"
+      },
+      "artists": [
+        {
+          "name": "DAVID BLK",
+          "url": "https://open.spotify.com/artist/6zaro589bh7a2k8V8XtknF"
+        },
+        {
+          "name": "Djorgiou",
+          "url": "https://open.spotify.com/artist/2v7l7XxC1Msytys0SFpPA3"
+        }
+      ],
+      "duration_ms": 219847,
+      "name": "Eat It Up",
+      "url": "https://open.spotify.com/track/3oFq62zX7pGWnxrzb2qWLO"
     }
   ],
   "unique_name": "Work From House",

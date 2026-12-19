@@ -795,6 +795,24 @@
     },
     {
       "album": {
+        "name": "AMPHETAMINE",
+        "url": "https://open.spotify.com/album/6t6xo0DSJETxsliyfFvBhI"
+      },
+      "artists": [
+        {
+          "name": "IDHEM",
+          "url": "https://open.spotify.com/artist/0ev3YqTtoPa2dtCEG2HNDa"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144905,
+      "name": "AMPHETAMINE",
+      "url": "https://open.spotify.com/track/367GMDTnoqdyZjuDSioFOA"
+    },
+    {
+      "album": {
         "name": "O\u00f9 nos corps s'en vont mourir",
         "url": "https://open.spotify.com/album/5wTzdT6lhcpv8PBqQkxXoA"
       },
@@ -1196,7 +1214,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 229355,
       "name": "AVALANCHE",
       "url": "https://open.spotify.com/track/29XWfrcAx8kuaQ8EiTOkad"
@@ -1342,6 +1360,24 @@
       "duration_ms": 166153,
       "name": "Balance",
       "url": "https://open.spotify.com/track/1xAJOrNV8ets4b64VROl8K"
+    },
+    {
+      "album": {
+        "name": "Ballon Poing (Sweetness)",
+        "url": "https://open.spotify.com/album/6iKOvhUjDSqapoqy1YVPKC"
+      },
+      "artists": [
+        {
+          "name": "Rouge Pompier",
+          "url": "https://open.spotify.com/artist/6juqd2DiJxLYeldyOvjzql"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242682,
+      "name": "Ballon Poing (Sweetness)",
+      "url": "https://open.spotify.com/track/7KjudKCIchuYoQse806omI"
     },
     {
       "album": {
@@ -5240,7 +5276,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 257359,
       "name": "Hook IV",
       "url": "https://open.spotify.com/track/1eiiIwFz5JyRzlCaUnbHLP"
@@ -6157,6 +6193,24 @@
     },
     {
       "album": {
+        "name": "J\u014dhatsu",
+        "url": "https://open.spotify.com/album/0RKyoJeOyaQgxzUZd2QTmp"
+      },
+      "artists": [
+        {
+          "name": "The City Gates",
+          "url": "https://open.spotify.com/artist/0vDqFxCtYOhrPdkcstFBRf"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204733,
+      "name": "J\u014dhatsu",
+      "url": "https://open.spotify.com/track/5kyAfKXFVGO4eF7iyB5AGg"
+    },
+    {
+      "album": {
         "name": "J\u2019arrive \u00e0 la ville",
         "url": "https://open.spotify.com/album/2lIpDsxuhuze0KH1a0Sech"
       },
@@ -6638,6 +6692,24 @@
       "duration_ms": 205161,
       "name": "La fin du monde",
       "url": "https://open.spotify.com/track/6mWaPThaMStSYeh9Yp9RmR"
+    },
+    {
+      "album": {
+        "name": "La f\u00eate",
+        "url": "https://open.spotify.com/album/3yjAKC3zyZAugVKQdggpZX"
+      },
+      "artists": [
+        {
+          "name": "Louis-Charles",
+          "url": "https://open.spotify.com/artist/4xSFFtQxCSgv0POlI4WwVU"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161074,
+      "name": "La f\u00eate",
+      "url": "https://open.spotify.com/track/0R4bqjFqb74L4oJqfv0f6y"
     },
     {
       "album": {
@@ -7128,6 +7200,24 @@
       "duration_ms": 222375,
       "name": "Le Roi de la montagne",
       "url": "https://open.spotify.com/track/3Tj4NZCOKQXzG8FgZJ81fQ"
+    },
+    {
+      "album": {
+        "name": "Le stade (de parents mill\u00e9niaux)",
+        "url": "https://open.spotify.com/album/4kX2xBiB05Uv165DEqeBtn"
+      },
+      "artists": [
+        {
+          "name": "Kamakazi",
+          "url": "https://open.spotify.com/artist/1W2uHVFphPSyLk7zuL5Y8J"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124828,
+      "name": "Le stade (de parents mill\u00e9niaux)",
+      "url": "https://open.spotify.com/track/6mlD9iqL4sCXbIV9BNzWl0"
     },
     {
       "album": {
@@ -9874,7 +9964,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 216146,
       "name": "Polymorphe",
       "url": "https://open.spotify.com/track/1UfDzEfCPcfuZ5lLYKXwIm"
@@ -11476,7 +11566,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 169431,
       "name": "So Smart",
       "url": "https://open.spotify.com/track/5rV446j06aqas9T74HHBfE"
@@ -11988,7 +12078,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 179961,
       "name": "sweet winter",
       "url": "https://open.spotify.com/track/3JqPVyOdI6oX3dxPmlM6al"

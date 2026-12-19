@@ -5337,6 +5337,28 @@
     },
     {
       "album": {
+        "name": "Chegou o Ver\u00e3o",
+        "url": "https://open.spotify.com/album/5rnqd30RrT8Td1eLFJRvLG"
+      },
+      "artists": [
+        {
+          "name": "Voraz",
+          "url": "https://open.spotify.com/artist/54emVun9PakI9opV4aT5Jb"
+        },
+        {
+          "name": "Tx\u00e9llo",
+          "url": "https://open.spotify.com/artist/4VS0ojdhDJZt9DDTyjZDKU"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161216,
+      "name": "Chegou o Ver\u00e3o",
+      "url": "https://open.spotify.com/track/1p0TdLdru1xTm2XsQBRxzh"
+    },
+    {
+      "album": {
         "name": "CHOVE (calor em sp)",
         "url": "https://open.spotify.com/album/69BgJJZqwM497GrqP4LqtS"
       },
@@ -16342,7 +16364,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 204664,
       "name": "N\u00e3o D\u00e1",
       "url": "https://open.spotify.com/track/6IY63g89h1eLEyZd4Kpo69"
@@ -23636,6 +23658,24 @@
       "duration_ms": 256000,
       "name": "Suma\u00fama",
       "url": "https://open.spotify.com/track/5UGW4lRaR6jfx1be4WxOn8"
+    },
+    {
+      "album": {
+        "name": "AURA RARA",
+        "url": "https://open.spotify.com/album/5zN64zKYuq6e9edl7hB5em"
+      },
+      "artists": [
+        {
+          "name": "B\u00e1rbara Grando",
+          "url": "https://open.spotify.com/artist/3Q7SOEZnnLV4lzp4I09k9F"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224360,
+      "name": "SUPERSTAR",
+      "url": "https://open.spotify.com/track/3Ypv9wSfuHwUXZxvHYvi8q"
     },
     {
       "album": {

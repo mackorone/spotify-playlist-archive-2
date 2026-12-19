@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "The best new music from the wide world of punk. Cover: The Distillers",
+  "description": "The best new music from the wide world of punk. Cover: the burbank police department",
   "name": "All New Punk",
   "tracks": [
     {
@@ -954,7 +954,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 209972,
       "name": "45",
       "url": "https://open.spotify.com/track/13fZdEPd81y0hZN2NOWL3F"
@@ -2914,7 +2914,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 153253,
       "name": "All Your Friends",
       "url": "https://open.spotify.com/track/20tHqQkAVG1e3ambaAtEFd"
@@ -10374,7 +10374,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 240561,
       "name": "Cannula",
       "url": "https://open.spotify.com/track/48VFCobJfuWrCs8ArLSSvS"
@@ -10608,7 +10608,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 191595,
       "name": "Carry Me",
       "url": "https://open.spotify.com/track/0f3vRPwKrh1eFzV71e6mTI"
@@ -12778,7 +12778,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 193750,
       "name": "Comedown",
       "url": "https://open.spotify.com/track/5kICOjCbiEUP5AUYYaPZxw"
@@ -13600,7 +13600,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 143696,
       "name": "Cowboy On A Cross",
       "url": "https://open.spotify.com/track/5JyxvmFww4s6xOwXJjI4K9"
@@ -19806,7 +19806,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 123540,
       "name": "Error of My Ways",
       "url": "https://open.spotify.com/track/2AGkmPG6Duuww77NuvbdEk"
@@ -22076,6 +22076,24 @@
       "duration_ms": 242408,
       "name": "Finally Fearless",
       "url": "https://open.spotify.com/track/2KxhiFVJyjNhHYGuljS3go"
+    },
+    {
+      "album": {
+        "name": "Find Me In Her Smile",
+        "url": "https://open.spotify.com/album/6Ge6oyjKAEmwQMMOLS1dxQ"
+      },
+      "artists": [
+        {
+          "name": "Slowly Slowly",
+          "url": "https://open.spotify.com/artist/2NNeERUBxmB2UrLFfL1Q8e"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 318450,
+      "name": "Find Me In Her Smile",
+      "url": "https://open.spotify.com/track/4oqI6EtDH1jPPqOaaCUBSO"
     },
     {
       "album": {
@@ -26411,6 +26429,24 @@
     },
     {
       "album": {
+        "name": "the gift of desperation",
+        "url": "https://open.spotify.com/album/6ldGKkeNnB3Ml6TljZ3v6g"
+      },
+      "artists": [
+        {
+          "name": "rosecoloredworld",
+          "url": "https://open.spotify.com/artist/463Zbm3YPy7aKLqX1LBycF"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170660,
+      "name": "half alive",
+      "url": "https://open.spotify.com/track/3e6Z8SuxXHuWoiw8saluKb"
+    },
+    {
+      "album": {
         "name": "Animal Hospital",
         "url": "https://open.spotify.com/album/2PuvBLMJmFLZsgmH7OviQm"
       },
@@ -27382,7 +27418,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 216643,
       "name": "Heart on a Shelf",
       "url": "https://open.spotify.com/track/7jKOS9v5eDAD7BXxkGhQnq"
@@ -27956,6 +27992,24 @@
       "duration_ms": 144053,
       "name": "Herberts On Holiday",
       "url": "https://open.spotify.com/track/2SLS4rCsxzCVPLG6cS0wYe"
+    },
+    {
+      "album": {
+        "name": "12",
+        "url": "https://open.spotify.com/album/6UNOvry9XqY7llIhJRrt54"
+      },
+      "artists": [
+        {
+          "name": "eleventwelfth",
+          "url": "https://open.spotify.com/artist/2obLLc4blv37GYbFwqyE3t"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219428,
+      "name": "here i am yours - ACT I : The Exposition",
+      "url": "https://open.spotify.com/track/7ztqf2wCrGQQj3lFB5dc9B"
     },
     {
       "album": {
@@ -31094,7 +31148,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 160435,
       "name": "i wanted to be a singer",
       "url": "https://open.spotify.com/track/39yGQhkMG9tQ4kd6wueLQK"
@@ -31228,6 +31282,24 @@
       "duration_ms": 159506,
       "name": "I'LL BE OKAY",
       "url": "https://open.spotify.com/track/6XFNd3f9wVt4N0LTeRNrwL"
+    },
+    {
+      "album": {
+        "name": "Future You",
+        "url": "https://open.spotify.com/album/272o46gLK9gMjCW86M5cQ7"
+      },
+      "artists": [
+        {
+          "name": "Exit 109",
+          "url": "https://open.spotify.com/artist/4jyKnxWX8QXMemTAurB0rG"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228107,
+      "name": "I'll Let You Go",
+      "url": "https://open.spotify.com/track/3Blzssx0v7SlfnUL2kmdt6"
     },
     {
       "album": {
@@ -32284,7 +32356,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 152226,
       "name": "In Tongues",
       "url": "https://open.spotify.com/track/10lkxxRum7Ji36wS8rdy8Y"
@@ -33506,6 +33578,24 @@
       "duration_ms": 150986,
       "name": "Its Just My Feelings Grow",
       "url": "https://open.spotify.com/track/39jrbzu35HzXROr08AtZH0"
+    },
+    {
+      "album": {
+        "name": "It\u2019s Not Me, It\u2019s You",
+        "url": "https://open.spotify.com/album/5FikK8h28MSDvGewngrzpw"
+      },
+      "artists": [
+        {
+          "name": "Public Works",
+          "url": "https://open.spotify.com/artist/1GVAM7sR0zlAqrrZvgTWXm"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180745,
+      "name": "It\u2019s Not Me, It\u2019s You",
+      "url": "https://open.spotify.com/track/7wY85q0qRGzC0WK80xdBi2"
     },
     {
       "album": {
@@ -38716,7 +38806,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 177746,
       "name": "Luca Wanted a Cash Cow but All He Got Was This Song (We Both Deserved Better)",
       "url": "https://open.spotify.com/track/1ZlgnlatnJnpm0o4cICwmk"
@@ -43021,6 +43111,24 @@
     },
     {
       "album": {
+        "name": "New Skin",
+        "url": "https://open.spotify.com/album/7aJcAuJecWRsCCKyRLiDkI"
+      },
+      "artists": [
+        {
+          "name": "Scary Kids Scaring Kids",
+          "url": "https://open.spotify.com/artist/3cdos5vq3wSUR8mEvMiqq9"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192033,
+      "name": "New Skin",
+      "url": "https://open.spotify.com/track/0avgBKxVvpl38TneKTNjLv"
+    },
+    {
+      "album": {
         "name": "SURVIVING THE DREAM (DELUXE)",
         "url": "https://open.spotify.com/album/3CDP7RZkWMjtjvmXTHWcQm"
       },
@@ -44882,7 +44990,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 224671,
       "name": "Nubes",
       "url": "https://open.spotify.com/track/4flzOCZlSWnFOxki9b9C92"
@@ -45186,7 +45294,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 139374,
       "name": "Off It",
       "url": "https://open.spotify.com/track/4Yb8otlM6n89NRvKpj3OTd"
@@ -51598,7 +51706,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 125162,
       "name": "Ride at Nite",
       "url": "https://open.spotify.com/track/2nfniZgriWnsGwg96dakJz"
@@ -52408,7 +52516,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 208045,
       "name": "Rudy",
       "url": "https://open.spotify.com/track/5Hnn3CYhHKK5fNJoski2Wt"
@@ -53138,6 +53246,24 @@
       "duration_ms": 164152,
       "name": "Say What You Mean",
       "url": "https://open.spotify.com/track/4Ej0rpTunxfbEar8yQfXUJ"
+    },
+    {
+      "album": {
+        "name": "The American Clock",
+        "url": "https://open.spotify.com/album/4xFSOMAYt6jvtpPWR6NDJL"
+      },
+      "artists": [
+        {
+          "name": "the burbank police department",
+          "url": "https://open.spotify.com/artist/7IwFDbhYJr7vUAGg14ApdU"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 301520,
+      "name": "Sayonara",
+      "url": "https://open.spotify.com/track/16Tkd9i7TadTAWIEweCFA8"
     },
     {
       "album": {
@@ -57483,6 +57609,24 @@
     },
     {
       "album": {
+        "name": "Spin The Wheel",
+        "url": "https://open.spotify.com/album/462PKQLDF0IGzP0orGx2d2"
+      },
+      "artists": [
+        {
+          "name": "Meet Me @ The Altar",
+          "url": "https://open.spotify.com/artist/4bzfsZhaLW6VWHLh1sqcrK"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190938,
+      "name": "Spin The Wheel",
+      "url": "https://open.spotify.com/track/6AiyfCRA9tgrpARqqhIIpD"
+    },
+    {
+      "album": {
         "name": "Keep Planting Flowers",
         "url": "https://open.spotify.com/album/4zZ2m5o6f0HqhDUGFEqGWR"
       },
@@ -57602,7 +57746,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 192352,
       "name": "SplitScreen",
       "url": "https://open.spotify.com/track/0DI4136goYFWu3ZQ2f7kNP"
@@ -62534,7 +62678,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 180717,
       "name": "The Hydra!",
       "url": "https://open.spotify.com/track/4s56fGsQTkljDigxpTndZh"
@@ -62946,7 +63090,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 157610,
       "name": "The Opposite of Luck",
       "url": "https://open.spotify.com/track/2u9VRFzZi3OHjhW2rWegS2"
@@ -64061,6 +64205,46 @@
     },
     {
       "album": {
+        "name": "This house is on fire (feat. Aaron Gillespie)",
+        "url": "https://open.spotify.com/album/2mCL7vrfZFnfwZucw4zCs6"
+      },
+      "artists": [
+        {
+          "name": "Crosslane",
+          "url": "https://open.spotify.com/artist/34gfe82kVOOUdmSdcghnGA"
+        },
+        {
+          "name": "Aaron Gillespie",
+          "url": "https://open.spotify.com/artist/5B2GfbXgossZt9SE08Iqn6"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194700,
+      "name": "This house is on fire (feat. Aaron Gillespie)",
+      "url": "https://open.spotify.com/track/4xS6toAFCqn2FGOeeKOE0m"
+    },
+    {
+      "album": {
+        "name": "This Is A... Song",
+        "url": "https://open.spotify.com/album/1Leewq3ZX7Zyq5U3Srrabt"
+      },
+      "artists": [
+        {
+          "name": "Games We Play",
+          "url": "https://open.spotify.com/artist/4yP4eYthbuCNIcoQtqwj40"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129910,
+      "name": "This Is A... Song",
+      "url": "https://open.spotify.com/track/3uGBhplaqLeCul7cruFKhl"
+    },
+    {
+      "album": {
         "name": "This is Great Britain",
         "url": "https://open.spotify.com/album/3X4Y7y1vVDCB9vaTLIFngU"
       },
@@ -64912,7 +65096,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 228276,
       "name": "Too Good To Be True",
       "url": "https://open.spotify.com/track/5aXq3NezyyWUeuc6EKXnZp"
@@ -67376,7 +67560,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 209160,
       "name": "Virtual Lover",
       "url": "https://open.spotify.com/track/2PpCKWp67hO4NKvQr10Q8o"
@@ -67430,7 +67614,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 214682,
       "name": "VOID",
       "url": "https://open.spotify.com/track/6QddY6kBcZW7Kg6a8Y5uAe"
@@ -68824,6 +69008,24 @@
       "duration_ms": 155526,
       "name": "WEIRDO",
       "url": "https://open.spotify.com/track/46WTvn5j8rx0JRB8BMF2YQ"
+    },
+    {
+      "album": {
+        "name": "Welcome 2 The Real World",
+        "url": "https://open.spotify.com/album/7ncyUGWEIQHIZV5exWzsb7"
+      },
+      "artists": [
+        {
+          "name": "South Arcade",
+          "url": "https://open.spotify.com/artist/3vEL65ycUboLH76pgdtqlF"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186611,
+      "name": "Welcome 2 The Real World",
+      "url": "https://open.spotify.com/track/0wokFKVYEyIuZDgbAnhuse"
     },
     {
       "album": {

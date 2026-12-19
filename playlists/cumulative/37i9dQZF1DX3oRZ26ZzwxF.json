@@ -2113,6 +2113,28 @@
     },
     {
       "album": {
+        "name": "Chanel",
+        "url": "https://open.spotify.com/album/67mAdmCBzr0w4RX569zmZk"
+      },
+      "artists": [
+        {
+          "name": "belito",
+          "url": "https://open.spotify.com/artist/7u6XY4sPltSmClwCxDJDWG"
+        },
+        {
+          "name": "dramco",
+          "url": "https://open.spotify.com/artist/1mC01bV3arAznVbQNzVYOR"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159057,
+      "name": "Chanel",
+      "url": "https://open.spotify.com/track/4dG9QGkZ2RVarmxmootdGP"
+    },
+    {
+      "album": {
         "name": "Chang\u00e9",
         "url": "https://open.spotify.com/album/6nVQZxPT1UgvT6DrpkfkPa"
       },

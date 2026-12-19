@@ -1227,6 +1227,24 @@
     },
     {
       "album": {
+        "name": "Legado 7 En Vivo Desde OK Corral",
+        "url": "https://open.spotify.com/album/0ySRIEAyGjgdFkyYTtCDeM"
+      },
+      "artists": [
+        {
+          "name": "LEGADO 7",
+          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181800,
+      "name": "El Solecito (En Vivo)",
+      "url": "https://open.spotify.com/track/67DsuDrlWvUSNkdU7parZ3"
+    },
+    {
+      "album": {
         "name": "En El Calor\u00f3n",
         "url": "https://open.spotify.com/album/7gPpeOQQNtZn90O5YvA7Ai"
       },
@@ -2788,7 +2806,7 @@
       ],
       "date_added": "2024-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 181800,
       "name": "Vida Peligrosa El Solecito",
       "url": "https://open.spotify.com/track/3dTeCvgPkIvQPP9U4RqrMd"

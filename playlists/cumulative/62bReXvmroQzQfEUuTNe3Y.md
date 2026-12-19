@@ -4,7 +4,7 @@
 
 > Chill tracks to vibe or relax to in 2027\. Updated weekly!
 
-617 songs - 1 day 9 hr 34 min
+618 songs - 1 day 9 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -90,6 +90,7 @@
 | [cloud chaser](https://open.spotify.com/track/4KXVEMVQngyfj6I3MlVOGJ) | [kalm](https://open.spotify.com/artist/0caSrZsazREwoaF8jFj1XM) | [cloud chaser](https://open.spotify.com/album/342X45kLqqM3sz0VeFnBgr) | 3:33 | 2026-01-16 |  |
 | [Clouds](https://open.spotify.com/track/5985LToyqbVWWNczsD9g5N) | [BUNT.](https://open.spotify.com/artist/2CpLIMBoE2ZzyY3ZBCRZ7j), [Nate Traveller](https://open.spotify.com/artist/34qyuX5yO72yzL8Z4JclBc) | [Clouds](https://open.spotify.com/album/5ll0DBe2cSrSWiCSZ8IYXR) | 2:38 | 2023-03-31 | 2024-07-27 |
 | [Cocaine Model](https://open.spotify.com/track/6A5oBZXRtUmGqLrOhdUTHr) | [ZHU](https://open.spotify.com/artist/28j8lBWDdDSHSSt5oPlsX2) | [THE NIGHTDAY](https://open.spotify.com/album/51X6B9TCvmpxueMQFpUr7s) | 4:15 | 2021-03-06 | 2022-07-02 |
+| [Cold Blooded](https://open.spotify.com/track/7hgHeem4Br6DrWVQB0lJ4c) | [April Girl](https://open.spotify.com/artist/6F6kiCnzdyGJlHGCeGukPs) | [Cold Blooded](https://open.spotify.com/album/0IjwuUnGCvHftvkTne83H8) | 2:53 | 2026-12-18 |  |
 | [Cold Heart \- PNAU Remix](https://open.spotify.com/track/6zSpb8dQRaw0M1dK8PBwQz) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b), [Dua Lipa](https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we), [PNAU](https://open.spotify.com/artist/6n28c9qs9hNGriNa72b26u) | [Cold Heart \(PNAU Remix\)](https://open.spotify.com/album/5D8Rdb09BkmHscEGSWAlA6) | 3:22 | 2021-09-18 | 2021-11-11 |
 | [Cold Light](https://open.spotify.com/track/6jRwkbiqOfkNGty2fGTXzd) | [KC Lights](https://open.spotify.com/artist/0bUZrFj7rstq07E4iAJHgZ), [Leo Stannard](https://open.spotify.com/artist/37fzXndf2fxVrk7qarhyo0) | [Cold Light](https://open.spotify.com/album/73mEzcDcvZImZ0nAn52VSB) | 2:59 | 2021-05-25 | 2021-08-07 |
 | [COLORS](https://open.spotify.com/track/45dmhJngghAsnQxYSW0YaU) | [AVAION](https://open.spotify.com/artist/5oJvmyeWzyeahRtjup3Oys) | [COLORS](https://open.spotify.com/album/5hyRuLuzA6cP4Ltzb7CjEH) | 3:46 | 2026-01-05 | 2026-04-25 |

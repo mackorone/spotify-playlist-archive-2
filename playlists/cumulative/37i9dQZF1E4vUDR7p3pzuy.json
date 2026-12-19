@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Vampire Moon, The Poor Toms, Hendrix and more",
+  "description": "With The Poor Toms, Vampire Moon, Hendrix and more",
   "name": "DePitcha Radio",
   "tracks": [
     {
@@ -948,7 +948,7 @@
       ],
       "date_added": "2026-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 206654,
       "name": "All Eternity - MaXi-P Remake",
       "url": "https://open.spotify.com/track/15JTmvNOgnKTydL3ewdDte"
@@ -1848,7 +1848,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 222911,
       "name": "Ati Your Funeral",
       "url": "https://open.spotify.com/track/4yTkDKlVjNHZOYi9uLhcsT"
@@ -2360,7 +2360,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 320306,
       "name": "Beating Still",
       "url": "https://open.spotify.com/track/2oHA87PZ4nRb60nynlfvYc"
@@ -2592,7 +2592,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 192269,
       "name": "Better Days",
       "url": "https://open.spotify.com/track/5i8CS0PDiM4F1TLwvMA6Ki"
@@ -2852,6 +2852,24 @@
       "duration_ms": 138000,
       "name": "bitter farewell",
       "url": "https://open.spotify.com/track/5TVfdngL5Ch8LNbCedvQ0E"
+    },
+    {
+      "album": {
+        "name": "*further*",
+        "url": "https://open.spotify.com/album/2ApXgaRRUXRDLwmQq42GNN"
+      },
+      "artists": [
+        {
+          "name": "Whispergun",
+          "url": "https://open.spotify.com/artist/6zyLIWkzPVFYl5VNubkOs6"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 268000,
+      "name": "black and blue",
+      "url": "https://open.spotify.com/track/7Fu0dZvxIR1kfaJsvnfkmn"
     },
     {
       "album": {
@@ -8502,7 +8520,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 251525,
       "name": "Everything",
       "url": "https://open.spotify.com/track/17OlmTmLbvdalIlf5REJ4s"
@@ -9004,7 +9022,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-22",
+      "date_removed": null,
       "duration_ms": 284071,
       "name": "Fallout Shelter Resort",
       "url": "https://open.spotify.com/track/4kV1j7nNUxHURKbmDll7zK"
@@ -9946,7 +9964,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 282382,
       "name": "Freelove",
       "url": "https://open.spotify.com/track/0iYkRgZUOwvafSLaBwv1KE"
@@ -10493,6 +10511,24 @@
     },
     {
       "album": {
+        "name": "*further*",
+        "url": "https://open.spotify.com/album/2ApXgaRRUXRDLwmQq42GNN"
+      },
+      "artists": [
+        {
+          "name": "Whispergun",
+          "url": "https://open.spotify.com/artist/6zyLIWkzPVFYl5VNubkOs6"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213000,
+      "name": "go the distance",
+      "url": "https://open.spotify.com/track/27OB2NsVFDBSnUNHZ8IQ4I"
+    },
+    {
+      "album": {
         "name": "Live Me Down",
         "url": "https://open.spotify.com/album/373PswKsi92tmmYWQ7Dxu4"
       },
@@ -10710,6 +10746,24 @@
       "duration_ms": 224398,
       "name": "Grass is Greener",
       "url": "https://open.spotify.com/track/4FlwETxW5MrGqbJU1xSFeQ"
+    },
+    {
+      "album": {
+        "name": "First Moon",
+        "url": "https://open.spotify.com/album/1jqI9HRYhfXsYHW52hoF0U"
+      },
+      "artists": [
+        {
+          "name": "Vampire Moon",
+          "url": "https://open.spotify.com/artist/4L8wU400M5EY6HX4p2UQmn"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 328000,
+      "name": "Graveyard Silence",
+      "url": "https://open.spotify.com/track/0ezKb4n29hhx3kATrbMdEd"
     },
     {
       "album": {
@@ -12700,7 +12754,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 298710,
       "name": "Imaginary Boy",
       "url": "https://open.spotify.com/track/3NpFGWjFey0BAvOqGm7nr3"
@@ -12898,7 +12952,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 282000,
       "name": "In The Rose Garden",
       "url": "https://open.spotify.com/track/5TFKIzXIiQEqzUdQrNY7AN"
@@ -13176,7 +13230,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 216363,
       "name": "INSOMNIAC",
       "url": "https://open.spotify.com/track/46DTrluYNoeegU1kKJa2Td"
@@ -15038,7 +15092,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 283784,
       "name": "Light the Match & Burn the World (And Burn It All Again)",
       "url": "https://open.spotify.com/track/5XoaADjwx8EBqQGRCPkcQh"
@@ -15074,7 +15128,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 320038,
       "name": "Lights",
       "url": "https://open.spotify.com/track/0jBlKMuzrZJAytUd2IHRiE"
@@ -15752,7 +15806,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 345230,
       "name": "Luvurgurl",
       "url": "https://open.spotify.com/track/05EXjL88NiXSOedFEWhBka"
@@ -16132,7 +16186,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 150598,
       "name": "Melancholy",
       "url": "https://open.spotify.com/track/3fAppbQJ8UzEh3Thy4tSMx"
@@ -17624,7 +17678,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 171500,
       "name": "Night/Day",
       "url": "https://open.spotify.com/track/0zLfDNmSw2hCe7V5nsiC7Z"
@@ -17905,6 +17959,28 @@
     },
     {
       "album": {
+        "name": "Warframe: Tau (Official Soundtrack)",
+        "url": "https://open.spotify.com/album/5jlZnCHGYzCOsq3BCU27Ra"
+      },
+      "artists": [
+        {
+          "name": "Warframe",
+          "url": "https://open.spotify.com/artist/6PsrYZxfiI7AkmEgRVDKtU"
+        },
+        {
+          "name": "Matthew Chalmers",
+          "url": "https://open.spotify.com/artist/1J2o6jzPivBLb9QmtJ1DZH"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 309022,
+      "name": "Nobody",
+      "url": "https://open.spotify.com/track/65tGuSFX6R3xhLPZpGEvN7"
+    },
+    {
+      "album": {
         "name": "Blinded by a Dark Star",
         "url": "https://open.spotify.com/album/13uRegUuEoYecI02YijZD8"
       },
@@ -18054,6 +18130,24 @@
       "duration_ms": 230545,
       "name": "Not Your Mother",
       "url": "https://open.spotify.com/track/3QP0viAkqGKE3uxodgbEo8"
+    },
+    {
+      "album": {
+        "name": "No Music for the Masses",
+        "url": "https://open.spotify.com/album/4ZljwnnmEhokWroGBnBXMO"
+      },
+      "artists": [
+        {
+          "name": "photophor",
+          "url": "https://open.spotify.com/artist/5uVqMT31K9S7WpFLC5LZsh"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 365344,
+      "name": "Nothing",
+      "url": "https://open.spotify.com/track/60Mwx7tdmzF7Kw88oeZT2E"
     },
     {
       "album": {
@@ -18996,7 +19090,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 237551,
       "name": "PARADOX - Deak Ferance Remix",
       "url": "https://open.spotify.com/track/2HaY9keHdPdnmkGG5edM8A"
@@ -19788,7 +19882,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 262000,
       "name": "Purge",
       "url": "https://open.spotify.com/track/1j3kTBYf5bp6YiaBL5xkXj"
@@ -23721,6 +23815,24 @@
     },
     {
       "album": {
+        "name": "*further*",
+        "url": "https://open.spotify.com/album/2ApXgaRRUXRDLwmQq42GNN"
+      },
+      "artists": [
+        {
+          "name": "Whispergun",
+          "url": "https://open.spotify.com/artist/6zyLIWkzPVFYl5VNubkOs6"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148000,
+      "name": "stranger",
+      "url": "https://open.spotify.com/track/5pklPtnGZTr8jHDykpV534"
+    },
+    {
+      "album": {
         "name": "STRANGERS",
         "url": "https://open.spotify.com/album/0AkWZD7vbVYmO8urogqgH7"
       },
@@ -24220,7 +24332,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 294000,
       "name": "SWALLOW",
       "url": "https://open.spotify.com/track/6oTdMvFe4Umc7dfIjyR2XJ"
@@ -24278,7 +24390,7 @@
       ],
       "date_added": "2026-03-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-22",
+      "date_removed": null,
       "duration_ms": 240744,
       "name": "Sweet Nightmare",
       "url": "https://open.spotify.com/track/3FCyLMarwPGkjLi9TWbgcO"
@@ -25090,6 +25202,24 @@
       "duration_ms": 464842,
       "name": "The Crypt Of Misery",
       "url": "https://open.spotify.com/track/7pKgnTEzbreTiEWGbWwjWZ"
+    },
+    {
+      "album": {
+        "name": "the cure (Slowed + Reverb)",
+        "url": "https://open.spotify.com/album/64A5pVJUUfGEzGHv7XAKdO"
+      },
+      "artists": [
+        {
+          "name": "3slow2",
+          "url": "https://open.spotify.com/artist/7vsctSPvi5o86w2Ae7Jsnl"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 284444,
+      "name": "the cure - Slowed + Reverb",
+      "url": "https://open.spotify.com/track/0DhovHPjOowMkrSwCevznX"
     },
     {
       "album": {
@@ -26925,6 +27055,24 @@
     },
     {
       "album": {
+        "name": "*further*",
+        "url": "https://open.spotify.com/album/2ApXgaRRUXRDLwmQq42GNN"
+      },
+      "artists": [
+        {
+          "name": "Whispergun",
+          "url": "https://open.spotify.com/artist/6zyLIWkzPVFYl5VNubkOs6"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188000,
+      "name": "tired song",
+      "url": "https://open.spotify.com/track/5lulWMYeRcj1hRIry7rTb9"
+    },
+    {
+      "album": {
         "name": "TMT",
         "url": "https://open.spotify.com/album/4IcVQ3N0Tw7BGg4p9FCRKq"
       },
@@ -28550,7 +28698,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 150201,
       "name": "Walking Our Way",
       "url": "https://open.spotify.com/track/6FuDdm73z15phiFTwMcTaR"
@@ -28748,7 +28896,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 172597,
       "name": "Warrior",
       "url": "https://open.spotify.com/track/7epTOf0CEuVtCmlLsnZOSa"
@@ -28918,6 +29066,24 @@
       "duration_ms": 228838,
       "name": "We Found Passion",
       "url": "https://open.spotify.com/track/50QJ1bZOhhGmpc1citS3ab"
+    },
+    {
+      "album": {
+        "name": "We Know Nothing",
+        "url": "https://open.spotify.com/album/4wxuQPQMlJWBLdBe5GJi6z"
+      },
+      "artists": [
+        {
+          "name": "SacriStuff",
+          "url": "https://open.spotify.com/artist/0gnj4rOYvBTXss3lb1gKyk"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255150,
+      "name": "We Know Nothing",
+      "url": "https://open.spotify.com/track/0LJgJCaMTp7EzGfcrJLyWF"
     },
     {
       "album": {
@@ -29352,7 +29518,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 171000,
       "name": "When You're Down",
       "url": "https://open.spotify.com/track/35eCarWbCxKpJD3im0JO65"
@@ -30308,7 +30474,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 158274,
       "name": "You\u2019ll Mistake the Dawn for Me",
       "url": "https://open.spotify.com/track/7CwJ7L29xlBS8ZuRHveGCc"

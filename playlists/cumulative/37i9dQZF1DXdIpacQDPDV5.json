@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-01",
-  "description": "Canada's best dance hits, featuring TDJ",
+  "description": "Canada's best dance hits featuring TDJ",
   "name": "mint Canada",
   "tracks": [
     {
@@ -15227,6 +15227,24 @@
     },
     {
       "album": {
+        "name": "glory (new life)",
+        "url": "https://open.spotify.com/album/5uhwkriswtlqf1QGcDq6mO"
+      },
+      "artists": [
+        {
+          "name": "BLOND:ISH",
+          "url": "https://open.spotify.com/artist/6zsJjoCtL1WByG0VsuFWzR"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174908,
+      "name": "glory (new life)",
+      "url": "https://open.spotify.com/track/7MOAum6pbmcXmpRLKhOAOU"
+    },
+    {
+      "album": {
         "name": "Glossy",
         "url": "https://open.spotify.com/album/0iblZ7GxUP6WRWsKqVro2G"
       },
@@ -23072,7 +23090,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 156015,
       "name": "Level Up",
       "url": "https://open.spotify.com/track/4H0Hf5KBC7pWDEvArrGqiU"
@@ -30112,7 +30130,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 158848,
       "name": "On 2nite",
       "url": "https://open.spotify.com/track/2BoSbGSp2OaDBOx5NFHkrr"
@@ -31988,6 +32006,32 @@
       "duration_ms": 182082,
       "name": "Plans",
       "url": "https://open.spotify.com/track/2t7FZW08Xrs7Y5FXDQtOt9"
+    },
+    {
+      "album": {
+        "name": "Play The Villain",
+        "url": "https://open.spotify.com/album/5zbF6LOytwDM3rvCVq61VN"
+      },
+      "artists": [
+        {
+          "name": "Apashe",
+          "url": "https://open.spotify.com/artist/1fd3fmwlhrDl2U5wbbPQYN"
+        },
+        {
+          "name": "Todiefor",
+          "url": "https://open.spotify.com/artist/55SWeOUhlJHrkcuih5J2pQ"
+        },
+        {
+          "name": "Warlord Colossus",
+          "url": "https://open.spotify.com/artist/5gYimn2wODaiKOTFJlzVnn"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135000,
+      "name": "Play The Villain",
+      "url": "https://open.spotify.com/track/6UASze6KGnPfCLVZlUza8F"
     },
     {
       "album": {
@@ -35711,6 +35755,28 @@
     },
     {
       "album": {
+        "name": "School (KAYTRANADA Remix)",
+        "url": "https://open.spotify.com/album/6fdGsUXZtKpos64c5C5Oiq"
+      },
+      "artists": [
+        {
+          "name": "Madonna",
+          "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW"
+        },
+        {
+          "name": "KAYTRANADA",
+          "url": "https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288736,
+      "name": "School - KAYTRANADA Remix",
+      "url": "https://open.spotify.com/track/1C8dypNzFXxxX6sCNRn3ex"
+    },
+    {
+      "album": {
         "name": "Science (feat. Stevie Appleton)",
         "url": "https://open.spotify.com/album/0JExrixTBrKhdEzTrvRIUO"
       },
@@ -35936,7 +36002,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 158906,
       "name": "seeing stars",
       "url": "https://open.spotify.com/track/4sVsOR2Gsi42ClWuzB1i9x"
@@ -36304,7 +36370,7 @@
       ],
       "date_added": "2026-04-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 203076,
       "name": "SHADES OF BLUE",
       "url": "https://open.spotify.com/track/6Pr51Pbeeu9PXskLUBfaBf"
@@ -38514,7 +38580,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 274090,
       "name": "Stay For Love",
       "url": "https://open.spotify.com/track/4jVuZjOuBL2yj4R3fgeBAf"
@@ -41065,6 +41131,28 @@
     },
     {
       "album": {
+        "name": "P \u2605 K I",
+        "url": "https://open.spotify.com/album/2y1prRtwVuujlCVYcbcwEg"
+      },
+      "artists": [
+        {
+          "name": "Ahadadream",
+          "url": "https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW"
+        },
+        {
+          "name": "Nusrat Fateh Ali Khan",
+          "url": "https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207692,
+      "name": "Tere Bin",
+      "url": "https://open.spotify.com/track/087MDv8WDe3nNLYd9h6V07"
+    },
+    {
+      "album": {
         "name": "Terminal Feeling",
         "url": "https://open.spotify.com/album/61YxD2B52GdfwLUVulUwIR"
       },
@@ -41098,6 +41186,28 @@
       "duration_ms": 186818,
       "name": "TESLA",
       "url": "https://open.spotify.com/track/6qJhrI2BMuA8qHcmycD3fL"
+    },
+    {
+      "album": {
+        "name": "Test Us",
+        "url": "https://open.spotify.com/album/3wtHhtb6JvifR0bQSfemot"
+      },
+      "artists": [
+        {
+          "name": "Silva Bumpa",
+          "url": "https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf"
+        },
+        {
+          "name": "Kepler.",
+          "url": "https://open.spotify.com/artist/4yGWhPE8bcrYShFXg6iCxV"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177500,
+      "name": "Test Us",
+      "url": "https://open.spotify.com/track/6evT7rbqpZvhT9mCOdEfl7"
     },
     {
       "album": {
@@ -41690,6 +41800,28 @@
       "duration_ms": 202666,
       "name": "The Machines",
       "url": "https://open.spotify.com/track/3SH8GHdwJGXnoEmnCbPpJQ"
+    },
+    {
+      "album": {
+        "name": "Light Year",
+        "url": "https://open.spotify.com/album/3PtsVImJvWzoEeaCZJA0r4"
+      },
+      "artists": [
+        {
+          "name": "The Chainsmokers",
+          "url": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+        },
+        {
+          "name": "Crankdat",
+          "url": "https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186556,
+      "name": "The Middle",
+      "url": "https://open.spotify.com/track/19ENwEDaZUKwYYvpSGwo19"
     },
     {
       "album": {
@@ -44893,6 +45025,24 @@
     },
     {
       "album": {
+        "name": "Wanting You",
+        "url": "https://open.spotify.com/album/1MmfQ2C6N3Kn8Qb2ZJoQNo"
+      },
+      "artists": [
+        {
+          "name": "Franky Rizardo",
+          "url": "https://open.spotify.com/artist/2UgphhGSlC9QWgaZWUOCkl"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155076,
+      "name": "Wanting You",
+      "url": "https://open.spotify.com/track/2qI5CQUcDP4xulByOQ3vBK"
+    },
+    {
+      "album": {
         "name": "Warmth (feat. Jono Dorr)",
         "url": "https://open.spotify.com/album/5x66mF9DXl6adqFN3wbZhr"
       },
@@ -46510,7 +46660,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 185332,
       "name": "Why Why",
       "url": "https://open.spotify.com/track/7JuZuYCMq9RK4LgnJ3xnJS"
@@ -47184,7 +47334,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 187686,
       "name": "World Away",
       "url": "https://open.spotify.com/track/3GfBcRN3VaIa52Q6MsavH0"

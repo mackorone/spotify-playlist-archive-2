@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-84 songs - 6 hr 39 min
+85 songs - 6 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -49,6 +49,7 @@
 | [Holiday](https://open.spotify.com/track/3u8ykV0rczcfG93y0Evcl7) | [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj), [Terri Wells](https://open.spotify.com/artist/6YBiK4t0ZuN8ACjIfByjqJ) | [Virgin Ubiquity II](https://open.spotify.com/album/4Lbywk6u8hq5gFgJq7KBS6) | 7:07 | 2025-12-25 |  |
 | [Hummin' In The Sun](https://open.spotify.com/track/2kL5xYzPEBw45eW9oBwlX7) | [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [Ubiquity](https://open.spotify.com/album/5yzOqiGbl3VgoJQF2jk198) | 3:44 | 2025-03-11 |  |
 | [I Am Your Mind \(Part 2\)](https://open.spotify.com/track/5BeYu3uJAMVZ5oyReLFupf) | [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [Virgin Ubiquity II](https://open.spotify.com/album/4Lbywk6u8hq5gFgJq7KBS6) | 8:35 | 2025-03-11 |  |
+| [I Did It in Seattle \- Delfonic Rework \- Edit](https://open.spotify.com/track/5aKqHYrfmayPTrzPLILHFP) | [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj), [Delfonic](https://open.spotify.com/artist/58TCXxlvoKiZrNowJsfGKP) | [Delfonic Reworked \#2 \(Edits\)](https://open.spotify.com/album/2Oj4KXCDqUE4lMuoEpK5w8) | 4:06 | 2026-12-19 |  |
 | [In the Mood \(feat\. Kanye West & Roy Ayers\)](https://open.spotify.com/track/4v3AYUgQvwdbO9FY8tJBCo) | [Talib Kweli](https://open.spotify.com/artist/0lEssBAxQl2In4RpaB1C2Y), [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x), [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [Eardrum](https://open.spotify.com/album/4gjttixmMAKMzzfrfGmDGr) | 3:55 | 2025-03-11 |  |
 | [In Time](https://open.spotify.com/track/6MXfEaPHJQEig5Saz4ew8I) | [Richard Earnshaw](https://open.spotify.com/artist/7g1UCyeUY5EDPlLLIu16ra), [Erik Dillard](https://open.spotify.com/artist/1Zepv2yyM4iZMjIKoMmvnH), [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [In Time](https://open.spotify.com/album/5nnpSTWi4Uo92Tz1S1YJ9E) | 8:43 | 2025-03-11 |  |
 | [Last XT](https://open.spotify.com/track/7iM5aTN9DtZnIv0DzGjVgC) | [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [Trippin’ On Rhythms](https://open.spotify.com/album/77GifKeFC0jXSle4Qa4sbC) | 3:53 | 2026-10-03 | 2026-10-30 |
@@ -67,7 +68,7 @@
 | [Poo Poo La La](https://open.spotify.com/track/2oadlkk3BsJyYhqcTU2NCz) | [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [In The Dark \(Expanded Edition\)](https://open.spotify.com/album/7374P9KcnkgNpxAmNEu5VF) | 6:30 | 2025-03-11 | 2026-12-18 |
 | [Precious Lord](https://open.spotify.com/track/04TVdicTm3xQ1y9Jol1sXy) | [David "Fathead" Newman](https://open.spotify.com/artist/5OPNYwuIto3q4ac46rIIZC), [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [Religious Soul](https://open.spotify.com/album/4qHtCBVkkVHx2AWq5Jbjlv) | 5:25 | 2026-01-22 | 2026-05-01 |
 | [Proceed II](https://open.spotify.com/track/4h8tPJddGifuAKtgCnqRDj) | [The Roots](https://open.spotify.com/artist/78xUyw6FkVZrRAtziFdtdu), [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [Do You Want More?!!!??! \(Deluxe Version\)](https://open.spotify.com/album/4CUBkEbEXZnhuOjFfaWcg9) | 5:47 | 2025-07-15 | 2025-07-16 |
-| [Reaching The Highest Pleasure](https://open.spotify.com/track/3xDMXaYlOuINdVaV9IZ4ny) | [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [Reaching the Highest Pleasure](https://open.spotify.com/album/0ahzE19os09AF736oHR0ap) | 5:44 | 2026-01-06 |  |
+| [Reaching The Highest Pleasure](https://open.spotify.com/track/3xDMXaYlOuINdVaV9IZ4ny) | [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [Reaching the Highest Pleasure](https://open.spotify.com/album/0ahzE19os09AF736oHR0ap) | 5:44 | 2026-01-06 | 2026-12-19 |
 | [Red, Black & Green](https://open.spotify.com/track/5EnsDu3iwxCIGhCFkDUlkY) | [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [Red, Black & Green](https://open.spotify.com/album/0OXHKJ6A4ZemuooqJjegPQ) | 4:40 | 2025-03-11 |  |
 | [Rise](https://open.spotify.com/track/0MaQuFkyOav01SbKFARhQF) | [Richard Earnshaw](https://open.spotify.com/artist/7g1UCyeUY5EDPlLLIu16ra), [Ursula Rucker](https://open.spotify.com/artist/3HVMTISidSkv0TNur6fmkj), [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [In Time](https://open.spotify.com/album/5nnpSTWi4Uo92Tz1S1YJ9E) | 6:16 | 2025-03-11 |  |
 | [Running Away](https://open.spotify.com/track/3KLYkhq8QGEuKRkKj6E694) | [Roy Ayers](https://open.spotify.com/artist/6R9Mv0bgGE4Tqxna1q5Mrj) | [The Best Of Roy Ayers](https://open.spotify.com/album/2FtG21lowfa5dnswLCmryp) | 4:00 | 2025-03-11 |  |

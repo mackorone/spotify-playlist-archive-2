@@ -4,7 +4,7 @@
 
 > laoshi\_\[remix\]\_hyper\_sleaze.electro\_glitch \_\[FINAL\]\_\[REAL\]\_\_coverartist.helenagao
 
-1,546 songs - 2 day 17 hr 9 min
+1,547 songs - 2 day 17 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -347,6 +347,7 @@
 | [Dean Kissick](https://open.spotify.com/track/2ZAERMWil2FtIDHgnpek5Z) | [Blaketheman1000](https://open.spotify.com/artist/0QrLOWMTGOF7Vwb3SAhf3I) | [Dean Kissick](https://open.spotify.com/album/6pgtop8AG6E2I6oVm6X4H3) | 1:48 | 2022-07-29 | 2022-08-12 |
 | [Dear God \(feat\. Kevin Gates\)](https://open.spotify.com/track/1oPdIqXhjswpTnA5PPQs0K) | [FL Dusa](https://open.spotify.com/artist/1l39BupEDqsioWGVDXluVG), [Kevin Gates](https://open.spotify.com/artist/1gPhS1zisyXr5dHTYZyiMe) | [Dear God \(feat\. Kevin Gates\)](https://open.spotify.com/album/3AocIGXpIRlNgd2BSoETUH) | 3:01 | 2021-12-07 | 2022-02-05 |
 | [death vs dying](https://open.spotify.com/track/7B0GseEcFXDTZhma6bMwEa) | [saoirse dream](https://open.spotify.com/artist/2xNs2zfnh52ORUTI4Qfvxf) | [death vs dying](https://open.spotify.com/album/1cFkz4sv6GljAGJnqKTHyW) | 2:47 | 2026-07-31 | 2026-09-19 |
+| [ded2u](https://open.spotify.com/track/75IoQZmlzK5MO7Xy3cnyUO) | [Blu!](https://open.spotify.com/artist/1h1ibSD4qKUTkVcI7eoOPu) | [2u](https://open.spotify.com/album/3vL6tNnTUz6JoPTOr2N6UD) | 2:15 | 2026-12-18 |  |
 | [Delirious](https://open.spotify.com/track/0WIhX6JpwXfspSsagxrDE9) | [Fameless](https://open.spotify.com/artist/1Q51PXsen9MsGnDpnlOXwg) | [Delirious](https://open.spotify.com/album/5FDoDgTYABj2JlscUuojsP) | 3:11 | 2026-02-07 | 2026-03-21 |
 | [Delirious](https://open.spotify.com/track/0nH3kN1WXrbxZSptazFX1r) | [Vistoso Bosses](https://open.spotify.com/artist/1PwQodDnDYjun9ySkaucyi), [Soulja Boy](https://open.spotify.com/artist/6GMYJwaziB4ekv1Y6wCDWS) | [Delirious](https://open.spotify.com/album/0ktt8nyiccUBWvqKsmJdHQ) | 4:02 | 2022-08-21 | 2023-01-26 |
 | [DELIRIOUS!](https://open.spotify.com/track/6KemhLE5U7fd5SBUJr2sRl) | [Championxiii](https://open.spotify.com/artist/0mYBT2Ek76Szd4MqbCgT5R), [KyleYouMadeThat](https://open.spotify.com/artist/7qlye19Yivz8Iog1ueVGzw) | [DELIRIOUS!](https://open.spotify.com/album/7LiafuGVnC731meL4S6cmi) | 1:32 | 2021-10-08 | 2022-04-03 |

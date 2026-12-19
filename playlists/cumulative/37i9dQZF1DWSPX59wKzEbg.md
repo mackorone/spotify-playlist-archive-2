@@ -4,7 +4,7 @@
 
 > A festive mix of Christmas carols and classical crossover favorites, perfect for spending time with family this holiday season\. Cover: The Bocellis
 
-67 songs - 3 hr 52 min
+68 songs - 3 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -75,5 +75,6 @@
 | [White Christmas \(feat\. Sofia Carson\)](https://open.spotify.com/track/7BsPghb8l6oQq0tXzFfTNV) | [Andrea Bocelli](https://open.spotify.com/artist/3EA9hVIzKfFiQI0Kikz2wo), [Sofia Carson](https://open.spotify.com/artist/7bp2lSdh12wcA8LyB1srfJ) | [White Christmas \(feat\. Sofia Carson\)](https://open.spotify.com/album/2bZ93x1Mm5INldKT3aLPk8) | 3:58 | 2024-12-10 |  |
 | [Winter Morning](https://open.spotify.com/track/79kVlOJRnLShwIYbmwX2rm) | [Sissel](https://open.spotify.com/artist/2jaOpr7Go1avixlg1lfJOb), [Ernst Ravnaas](https://open.spotify.com/artist/1TeDTqiKm1eHAcVx7EwOiQ), [The Tabernacle Choir at Temple Square](https://open.spotify.com/artist/1GRl6sRyLg9ToOohIE2wW5), [Mack J Wilberg](https://open.spotify.com/artist/11PuDJ6g7ft35AXQcXX144), [The Tabernacle Orchestra at Temple Square](https://open.spotify.com/artist/1167VG9MloptyRsjuGh9Ie) | [Winter Morning](https://open.spotify.com/album/28ihDyYZ8yD7hDeGF7aPlX) | 3:59 | 2023-12-08 |  |
 | [Winter Wonderland](https://open.spotify.com/track/0Gn78ptOlon3LodbtfUGKY) | [Felix Bernard](https://open.spotify.com/artist/4us59Bx720z6eLFe7FeoEA), [Jonas Kaufmann](https://open.spotify.com/artist/2OHnFY58Dg8c2SC2PtootB), [Cologne Studio Big Band](https://open.spotify.com/artist/0q8Q59M2tTlesHd6xsWAh7), [Wieland Reissmann](https://open.spotify.com/artist/3pWegp2nsK9laZBRNujnAJ) | [It's Christmas!](https://open.spotify.com/album/5c811s084DjncLFm7LBv2q) | 2:18 | 2023-12-08 |  |
+| [XMAS \- Choir Version](https://open.spotify.com/track/5r30qcANGA9tNRmshBfFuW) | [Kylie Minogue](https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA) | [XMAS \(Choir Version\)](https://open.spotify.com/album/5GJbRBiu3kJjrTdd8oYnrq) | 3:16 | 2026-12-18 |  |
 
 \*This playlist was first scraped on 2023-12-15. Prior content cannot be recovered.

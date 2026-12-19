@@ -1397,6 +1397,24 @@
     },
     {
       "album": {
+        "name": "A Toast",
+        "url": "https://open.spotify.com/album/4xLRu7Ozrmm5xw5DIgvxi7"
+      },
+      "artists": [
+        {
+          "name": "Elijah Scott",
+          "url": "https://open.spotify.com/artist/1KpQ1cGIyjXvRWmxb5MXnE"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180026,
+      "name": "A Toast",
+      "url": "https://open.spotify.com/track/4mkexfodEcTXNdGMObM2pk"
+    },
+    {
+      "album": {
         "name": "Drought Flower",
         "url": "https://open.spotify.com/album/6J4n3kDHvxsNrCNh333h7O"
       },
@@ -3982,6 +4000,24 @@
       "duration_ms": 203690,
       "name": "Andy's Song",
       "url": "https://open.spotify.com/track/0pyre3u71jFvwCqyzGXlqg"
+    },
+    {
+      "album": {
+        "name": "ANGEL ON SUNDAY",
+        "url": "https://open.spotify.com/album/0A0Y7HqMn8u7KZEyBxjzoN"
+      },
+      "artists": [
+        {
+          "name": "David J",
+          "url": "https://open.spotify.com/artist/3PO1jRVb0lsv2140VTXOQo"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174005,
+      "name": "ANGEL ON SUNDAY",
+      "url": "https://open.spotify.com/track/5mFN2f58ukaBJH6t37G8LV"
     },
     {
       "album": {
@@ -38634,6 +38670,24 @@
       "duration_ms": 174383,
       "name": "Insanity",
       "url": "https://open.spotify.com/track/3I1ElhvfUD6bdSPhTYjxby"
+    },
+    {
+      "album": {
+        "name": "Intergalactic Space Cowboy",
+        "url": "https://open.spotify.com/album/6f8PQENblLzuAKwaUfcO8K"
+      },
+      "artists": [
+        {
+          "name": "Twin Fin",
+          "url": "https://open.spotify.com/artist/3m3H5WsWpUQ0pp2csvmcE8"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230070,
+      "name": "Intergalactic Space Cowboy",
+      "url": "https://open.spotify.com/track/0SbrTSJVYbZifIBLABdzZp"
     },
     {
       "album": {
@@ -80846,6 +80900,28 @@
       "duration_ms": 224602,
       "name": "Whiskey and Water",
       "url": "https://open.spotify.com/track/4tDj7Nlfn1OfOFfXpvrm6g"
+    },
+    {
+      "album": {
+        "name": "Whiskey and Wildflowers",
+        "url": "https://open.spotify.com/album/4WsRYdhcvSjxxfuFSt0FZI"
+      },
+      "artists": [
+        {
+          "name": "Jay Webb",
+          "url": "https://open.spotify.com/artist/74a1KhMBkw4iweAtpbjuHk"
+        },
+        {
+          "name": "Clo\u0113 Hubbard",
+          "url": "https://open.spotify.com/artist/0SS4X3G4qpXh0hyIcZFFWS"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140981,
+      "name": "Whiskey and Wildflowers",
+      "url": "https://open.spotify.com/track/3sfVsQMo10uauexb2NjM1p"
     },
     {
       "album": {

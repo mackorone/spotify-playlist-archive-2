@@ -1,6 +1,6 @@
 {
   "description": "Get your kids singing along with this fun playlist! They're sure to know these kid-friendly classics.",
-  "num_followers": 413240,
+  "num_followers": 413249,
   "original_name": "Sing Along",
   "owner": {
     "name": "Spotify",
@@ -847,22 +847,6 @@
     {
       "added_at": "2022-07-25 13:31:43",
       "album": {
-        "name": "Wheels on the Bus & Other Nursery Rhymes with Little Baby Bum",
-        "url": "https://open.spotify.com/album/3WM68FwyD2PzaRrHUToEqZ"
-      },
-      "artists": [
-        {
-          "name": "Little Baby Bum Nursery Rhyme Friends",
-          "url": "https://open.spotify.com/artist/0lFDQOEK5OwsyPXb1aWJzY"
-        }
-      ],
-      "duration_ms": 119808,
-      "name": "Old MacDonald",
-      "url": "https://open.spotify.com/track/5vaqWdV3UsR0tgmf82wRkW"
-    },
-    {
-      "added_at": "2022-07-25 13:31:43",
-      "album": {
         "name": "Blippi Tunes, Vol. 1",
         "url": "https://open.spotify.com/album/2Q6P6UWGxdZxsUZZgzikmJ"
       },
@@ -899,6 +883,22 @@
     {
       "added_at": "2022-07-25 13:31:43",
       "album": {
+        "name": "Laurie Berkner's Favorite Classic Kids' Songs",
+        "url": "https://open.spotify.com/album/6q0jz3n3Hk7XAir2AaqaaC"
+      },
+      "artists": [
+        {
+          "name": "The Laurie Berkner Band",
+          "url": "https://open.spotify.com/artist/6T2pk5T8c4Wi61x1v84sUa"
+        }
+      ],
+      "duration_ms": 178183,
+      "name": "Shoo-Fly",
+      "url": "https://open.spotify.com/track/69u6Wps4uQfwd2Jl4Jd3Ij"
+    },
+    {
+      "added_at": "2022-07-25 13:31:43",
+      "album": {
         "name": "We're All Fruit Salad!: The Wiggles' Greatest Hits",
         "url": "https://open.spotify.com/album/6tUysAmatHIVl8dOSnfBoO"
       },
@@ -915,18 +915,18 @@
     {
       "added_at": "2022-07-25 13:31:43",
       "album": {
-        "name": "Laurie Berkner's Favorite Classic Kids' Songs",
-        "url": "https://open.spotify.com/album/6q0jz3n3Hk7XAir2AaqaaC"
+        "name": "Wheels on the Bus & Other Nursery Rhymes with Little Baby Bum",
+        "url": "https://open.spotify.com/album/3WM68FwyD2PzaRrHUToEqZ"
       },
       "artists": [
         {
-          "name": "The Laurie Berkner Band",
-          "url": "https://open.spotify.com/artist/6T2pk5T8c4Wi61x1v84sUa"
+          "name": "Little Baby Bum Nursery Rhyme Friends",
+          "url": "https://open.spotify.com/artist/0lFDQOEK5OwsyPXb1aWJzY"
         }
       ],
-      "duration_ms": 178183,
-      "name": "Shoo-Fly",
-      "url": "https://open.spotify.com/track/69u6Wps4uQfwd2Jl4Jd3Ij"
+      "duration_ms": 119808,
+      "name": "Old MacDonald",
+      "url": "https://open.spotify.com/track/5vaqWdV3UsR0tgmf82wRkW"
     }
   ],
   "unique_name": "Sing Along",

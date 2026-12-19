@@ -275,6 +275,24 @@
     },
     {
       "album": {
+        "name": "Christmas Canon / What Child Is This? (Fireside)",
+        "url": "https://open.spotify.com/album/5UPEGN87gjjrtHXBbNQIhI"
+      },
+      "artists": [
+        {
+          "name": "Anders Roy",
+          "url": "https://open.spotify.com/artist/0GLWOkUqKDMF6foWDMzOy0"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154658,
+      "name": "Christmas Canon - Fireside",
+      "url": "https://open.spotify.com/track/0gshsr2jbMAlZxM8unbCjd"
+    },
+    {
+      "album": {
         "name": "Christmas Time Is Here",
         "url": "https://open.spotify.com/album/250FL8QVK07VqCoHJquukf"
       },
@@ -556,7 +574,7 @@
       ],
       "date_added": "2024-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 185069,
       "name": "Feliz Navidad",
       "url": "https://open.spotify.com/track/2gCZKqKEAtRZjTJGzHIf01"
@@ -938,6 +956,24 @@
       "duration_ms": 170443,
       "name": "I Heard the Bells on Christmas Day",
       "url": "https://open.spotify.com/track/4BT4Wk0PWYFSoJdiBzZPqU"
+    },
+    {
+      "album": {
+        "name": "I Heard The Bells On Christmas Day (Fireside)",
+        "url": "https://open.spotify.com/album/4lDisBV2Kw96RPZz8xKips"
+      },
+      "artists": [
+        {
+          "name": "Merry Pines",
+          "url": "https://open.spotify.com/artist/5R2MLk0AVIoRCxZ6JvamzW"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138000,
+      "name": "I Heard The Bells On Christmas Day (Fireside)",
+      "url": "https://open.spotify.com/track/4dlPKnoDja1BuvLgvx3bi9"
     },
     {
       "album": {

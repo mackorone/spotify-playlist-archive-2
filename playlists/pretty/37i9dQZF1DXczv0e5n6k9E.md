@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 
 > Η ελληνική ραπ σκηνή στα καλύτερά της\. Εξώφυλλο: Ivan Greko
 
-[Spotify](https://open.spotify.com/user/spotify) - 73,683 likes - 60 songs - 2 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 73,692 likes - 60 songs - 2 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [EUROBANK](https://open.spotify.com/track/1mA56xPrh1JqMFDYb1K2Ja) | [Ivan Greko](https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV) | [GANGSTA DISEASE](https://open.spotify.com/album/4cpZqrJjFSGFDOO645siZZ) | 3:27 |
+| 1 | [EUROBANK](https://open.spotify.com/track/1mA56xPrh1JqMFDYb1K2Ja) | [Ivan Greko](https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV), [BLVD](https://open.spotify.com/artist/3XVSWUdVDon1RGgHdPuqzR) | [GANGSTA DISEASE](https://open.spotify.com/album/4cpZqrJjFSGFDOO645siZZ) | 3:27 |
 | 2 | [MASSARI](https://open.spotify.com/track/201UQwOad7OehawHN6wRr8) | [TOQUEL](https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG), [FLY LO](https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu), [Beyond](https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP) | [ILEGAL II](https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv) | 2:51 |
 | 3 | [FORTUNA](https://open.spotify.com/track/4peOZFAZWUqPYngUA3rk4S) | [RACK](https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe), [MENJU](https://open.spotify.com/artist/0LEXmZvtgBqS9MZgqpLU6f), [Oge](https://open.spotify.com/artist/5NFeyNwaFGFHFycOg6zvs9) | [FORTUNA](https://open.spotify.com/album/2gnNoOvFM5d0VswoNtVjBv) | 2:38 |
 | 4 | [BINGO](https://open.spotify.com/track/4tMqA4GMOmJOeP7i1LdyKl) | [Dani Gambino](https://open.spotify.com/artist/0JDrljGBQpzIKFIcZ4R1H4) | [TERATA KAI ASPIRINES](https://open.spotify.com/album/3QiUQmUGJ3OibhJgyDVfIO) | 4:00 |

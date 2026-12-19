@@ -6,8 +6,96 @@
     "name": "dreamscape",
     "url": "https://open.spotify.com/user/9rn7brfa1vc5yomz3r115w8kf"
   },
-  "snapshot_id": "AAACw/YU6OLGapw5vC/UFBUTMcCeAnxz",
+  "snapshot_id": "AAACxNcu5QsZ/tQxQ1+4wdpH2sVsYl/d",
   "tracks": [
+    {
+      "added_at": "2026-12-18 18:13:29",
+      "album": {
+        "name": "the first snow with you",
+        "url": "https://open.spotify.com/album/3nKzCnEBWu4r3dKNMBBZQ0"
+      },
+      "artists": [
+        {
+          "name": "mzzz",
+          "url": "https://open.spotify.com/artist/6MP8apwI0LmBEG5tmh8hyI"
+        },
+        {
+          "name": ".nobackup",
+          "url": "https://open.spotify.com/artist/4bme4uyaMe7Net55YCUgCV"
+        }
+      ],
+      "duration_ms": 87015,
+      "name": "the first snow with you",
+      "url": "https://open.spotify.com/track/4Ku64qT40i7IdSdrb2VHfS"
+    },
+    {
+      "added_at": "2026-12-18 18:13:29",
+      "album": {
+        "name": "fade into light (Passa Tempo remix)",
+        "url": "https://open.spotify.com/album/45DZGx6OvXWJRFiguYua4q"
+      },
+      "artists": [
+        {
+          "name": "\u00e9nouement",
+          "url": "https://open.spotify.com/artist/4Si65uDCzmOuXSLocLHiaU"
+        },
+        {
+          "name": "Passa Tempo",
+          "url": "https://open.spotify.com/artist/6Qpnrt9GMCBN54ec9eTsAu"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "fade into light (Passa Tempo remix)",
+      "url": "https://open.spotify.com/track/5ICB7wym9wvEW0GtlvQ3uM"
+    },
+    {
+      "added_at": "2026-12-18 18:13:29",
+      "album": {
+        "name": "dear yesterday",
+        "url": "https://open.spotify.com/album/0bTvKBnJnJ0C9oW3EgfzbX"
+      },
+      "artists": [
+        {
+          "name": "hir\u00e6th",
+          "url": "https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf"
+        }
+      ],
+      "duration_ms": 160499,
+      "name": "dear yesterday",
+      "url": "https://open.spotify.com/track/3jWFl1b8pF7ziFGJzyRmDJ"
+    },
+    {
+      "added_at": "2026-12-18 18:13:29",
+      "album": {
+        "name": "voices from the stars",
+        "url": "https://open.spotify.com/album/2qEYXhoJtha96rlirqeHpA"
+      },
+      "artists": [
+        {
+          "name": "sevenlies",
+          "url": "https://open.spotify.com/artist/5Rk8mfDsfEfTWfh3EsY9n7"
+        }
+      ],
+      "duration_ms": 132765,
+      "name": "voices from the stars",
+      "url": "https://open.spotify.com/track/1wbNNrKZgCiD0Tk0A7n7vF"
+    },
+    {
+      "added_at": "2026-12-18 18:13:29",
+      "album": {
+        "name": "i wish i could go",
+        "url": "https://open.spotify.com/album/29Ld5BIHaGuKYrsKltuRVE"
+      },
+      "artists": [
+        {
+          "name": "remind me",
+          "url": "https://open.spotify.com/artist/60xAlF5GiiiIY7uvQL9NxI"
+        }
+      ],
+      "duration_ms": 128709,
+      "name": "i wish i could go",
+      "url": "https://open.spotify.com/track/1t81u6HRGXXUPNHbR9kmtk"
+    },
     {
       "added_at": "2026-12-13 16:47:48",
       "album": {

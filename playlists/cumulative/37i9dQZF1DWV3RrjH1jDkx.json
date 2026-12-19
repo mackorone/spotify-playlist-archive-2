@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-04-27",
-  "description": "Endelig fredag og ny musikk fra bl.a. Smash Into Pieces,  Jimi Somewhere og mange flere \ud83d\udd0e",
+  "description": "Endelig fredag og ny musikk fra bl.a. Ruben, Jimi Somewhere og mange flere \ud83d\udd0e",
   "name": "New Music Friday Norway",
   "tracks": [
     {
@@ -136525,6 +136525,28 @@
     },
     {
       "album": {
+        "name": "Lenge leve livet",
+        "url": "https://open.spotify.com/album/30X92KBbO8tjnnrqrJmHgi"
+      },
+      "artists": [
+        {
+          "name": "Ruben",
+          "url": "https://open.spotify.com/artist/0x3PXj1WnuW7YsBxQK57xM"
+        },
+        {
+          "name": "Hver gang vi m\u00f8tes",
+          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170635,
+      "name": "Lenge leve livet",
+      "url": "https://open.spotify.com/track/1tWFH5Gz2TQHQVGpIgp6Cn"
+    },
+    {
+      "album": {
         "name": "ISABELLE",
         "url": "https://open.spotify.com/album/14KZdLgO5plAreRAHdneae"
       },
@@ -151478,7 +151500,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 99857,
-      "name": "massoverv\u00e5kning",
+      "name": "masseoverv\u00e5kning",
       "url": "https://open.spotify.com/track/2lsdR2jVeQ7OHvoiYJVLQE"
     },
     {

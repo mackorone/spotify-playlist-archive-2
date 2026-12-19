@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 
 > The best new songs of the month, handpicked by Spotify editors\. Cover: Julien Baker
 
-[Spotify](https://open.spotify.com/user/spotify) - 125,727 likes - 51 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 126,298 likes - 51 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -47,8 +47,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 | 37 | [Perfect](https://open.spotify.com/track/3aLDkLDk8ef2va9Lpg23hD) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Perfect](https://open.spotify.com/album/1VB2M1pSePzXNR1qXPnLAs) | 3:49 |
 | 38 | [Amen](https://open.spotify.com/track/4BbYT91rlp5nfVJsFhaTe5) | [Kitty Ca$h](https://open.spotify.com/artist/1WcZXhILKBJktTKnqfjWMT) | [Amen](https://open.spotify.com/album/2JYPeLjZU8OSckGI3bmIlJ) | 4:40 |
 | 39 | [All These Dreams](https://open.spotify.com/track/1g0Rrc2FjsyhEDGQIKO0Va) | [Emma Ogier](https://open.spotify.com/artist/7lVBH2nQlHcpcU4RiY7izm) | [Fly 1111](https://open.spotify.com/album/6tq0sS8PvlJMBWEXGn70fM) | 4:07 |
-| 40 | [how to make your love \(stay\)](https://open.spotify.com/track/0k66KVUV7hzKPsemb6Wmf5) | [untitled \(halo\)](https://open.spotify.com/artist/3r9Q5Yy2TA8QG4CtJlvhIn) | [untitled \(halo\)](https://open.spotify.com/album/4TKFP2DLk1z8zn1ZGuVbsh) | 2:24 |
-| 41 | [Grace](https://open.spotify.com/track/76ZIobdl3bsAhyaf5bgOge) | [Ranger Trucco](https://open.spotify.com/artist/36N80lh8tNu7XedcW55NC3) | [Grace EP](https://open.spotify.com/album/2Vv3FpZ3eufYqLXgrc9H0T) | 3:17 |
+| 40 | [Grace](https://open.spotify.com/track/76ZIobdl3bsAhyaf5bgOge) | [Ranger Trucco](https://open.spotify.com/artist/36N80lh8tNu7XedcW55NC3) | [Grace EP](https://open.spotify.com/album/2Vv3FpZ3eufYqLXgrc9H0T) | 3:17 |
+| 41 | [how to make your love \(stay\)](https://open.spotify.com/track/0k66KVUV7hzKPsemb6Wmf5) | [untitled \(halo\)](https://open.spotify.com/artist/3r9Q5Yy2TA8QG4CtJlvhIn) | [untitled \(halo\)](https://open.spotify.com/album/4TKFP2DLk1z8zn1ZGuVbsh) | 2:24 |
 | 42 | [Circles](https://open.spotify.com/track/2OReovfjKHti68EZWPX9uf) | [sunandmoon](https://open.spotify.com/artist/3ikGms7GwFvw8noOZqgo0e), [Ogi](https://open.spotify.com/artist/60nDKjd690Luygtd3Fm0Cu), [Anoop](https://open.spotify.com/artist/3996HCdpgDyZ3UewAm5IZy) | [Circles](https://open.spotify.com/album/0cYnmsIOUzTu8ooIHdjQwg) | 3:40 |
 | 43 | [i havent heard from u in days](https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy) | [ktmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [afraid to feel](https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC) | 2:11 |
 | 44 | [Believing](https://open.spotify.com/track/6blBGEgOegGgvJh2UFg8uz) | [Emma Ogier](https://open.spotify.com/artist/7lVBH2nQlHcpcU4RiY7izm) | [Fly 1111](https://open.spotify.com/album/6tq0sS8PvlJMBWEXGn70fM) | 4:00 |

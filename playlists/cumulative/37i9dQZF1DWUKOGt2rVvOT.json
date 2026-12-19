@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-01-21",
-  "description": "\u65b0\u6b4c\u4e0d\u53ea\u7528\u807d\u7684\uff0c\u9084\u8981\u7528\u770b\u7684\uff01\u6700\u65b0\u83ef\u8a9e MV \u4e00\u6b21\u6536\u597d\uff0c\u73fe\u5728\u5c31\u770b\u8d77\u4f86\uff01Cover: \u9811\u7ae5Mj116",
+  "description": "\u6700\u65b0\u83ef\u8a9e MV \u4e00\u6b21\u6536\u597d\uff0c\u73fe\u5728\u5c31\u770b\u8d77\u4f86\uff01Cover: \u6211\u662f\u6a5f\u8eca\u5c11\u5973 I'mdifficult",
   "name": "\u9ad8\u4eba\u6c23MV",
   "tracks": [
     {
@@ -936,7 +936,7 @@
       ],
       "date_added": "2026-09-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 298322,
       "name": "\u4e00\u500b\u4eba",
       "url": "https://open.spotify.com/track/5Vxi8yyujUP3tw8hfR6abp"
@@ -4062,7 +4062,7 @@
       ],
       "date_added": "2026-09-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 279923,
       "name": "\u5e78\u798f\u5728\u6b4c\u5531 - \u96fb\u5f71\u300a\u967d\u5149\u5973\u5b50\u5408\u5531\u5718\u300b\u5e78\u798f\u7248\u4e3b\u984c\u66f2",
       "url": "https://open.spotify.com/track/3VHi5bCUek6XdiDmqqrirs"
@@ -6055,6 +6055,24 @@
     },
     {
       "album": {
+        "name": "LOVE WEI BACK Vol.3",
+        "url": "https://open.spotify.com/album/6OJHGseoVjZNtSWyxJ9omH"
+      },
+      "artists": [
+        {
+          "name": "WeiBird",
+          "url": "https://open.spotify.com/artist/7y3HnWCFEvWj4KM9GFSkiX"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234460,
+      "name": "\u6beb\u7121\u4ee3\u50f9\u5531\u6211\u81ea\u5df1\u7684\u6b4c",
+      "url": "https://open.spotify.com/track/1t6jCMUW0qHwc63UFTB89I"
+    },
+    {
+      "album": {
         "name": "Almost \u5e7e\u4e4e\u662f\u611b\u60c5",
         "url": "https://open.spotify.com/album/579BRjoSe2Xj9dB5gP0D8O"
       },
@@ -6250,7 +6268,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 238361,
       "name": "\u6e58\u5973\u591a\u60c5",
       "url": "https://open.spotify.com/track/5YUQbuyl3jrunVHO2yMyMj"
@@ -7080,7 +7098,7 @@
       ],
       "date_added": "2026-09-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 276253,
       "name": "\u7e5e\u8def",
       "url": "https://open.spotify.com/track/38RcCZ3geLYeYMzxTF1tpg"
@@ -7699,6 +7717,24 @@
     },
     {
       "album": {
+        "name": "Fighter",
+        "url": "https://open.spotify.com/album/0rOPRAZVuKBlpDEBU10KV2"
+      },
+      "artists": [
+        {
+          "name": "\u6211\u662f\u6a5f\u8eca\u5c11\u5973",
+          "url": "https://open.spotify.com/artist/00RNgtcAow7k32rk5KiUcl"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235242,
+      "name": "\u8ca1\u5bcc",
+      "url": "https://open.spotify.com/track/1xBPrM50OhOasqKHyotaOV"
+    },
+    {
+      "album": {
         "name": "\u8cb4\u5f97\u53ef\u4ee5",
         "url": "https://open.spotify.com/album/2a4xzj43vWwzekM1VcHeY8"
       },
@@ -7844,6 +7880,24 @@
       "duration_ms": 245915,
       "name": "\u8def\u904e\u4eba\u9593 (\u96fb\u8996\u5287\u300a\u6211\u5011\u8207\u60e1\u7684\u8ddd\u96e2\u300b\u63d2\u66f2)",
       "url": "https://open.spotify.com/track/7AD1bYfx0VfFCFZgEbsya4"
+    },
+    {
+      "album": {
+        "name": "\u4f60\u60f3\u8981\u7684",
+        "url": "https://open.spotify.com/album/1eR4HsOfs4EPbROg7JuICu"
+      },
+      "artists": [
+        {
+          "name": "\u963f\u862d AC",
+          "url": "https://open.spotify.com/artist/4rmyrkHJMMD1i00eFs5jem"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193431,
+      "name": "\u8f15\u60b2\u5287",
+      "url": "https://open.spotify.com/track/7ljTVxPBAA9vxQhYqsuPdG"
     },
     {
       "album": {
@@ -8232,7 +8286,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 180155,
       "name": "\u91cd\u555f - \u539f\u5275\u5f71\u96c6\u300a\u91cd\u751f\u5bc6\u78bc\u300b\u4e3b\u984c\u66f2",
       "url": "https://open.spotify.com/track/22hBu3qXJq6uEUrQFsH6rs"
@@ -8308,6 +8362,28 @@
       "duration_ms": 285000,
       "name": "\u9589\u4e0a\u773c\u775b\u6703\u60f3\u8d77\u7684\u4eba (\u96fb\u5f71\u300a\u4e00\u676f\u71b1\u5976\u8336\u7684\u7b49\u5f85\u300b\u4e3b\u984c\u66f2)",
       "url": "https://open.spotify.com/track/3YznHBhAqELVwdRFxBD7MI"
+    },
+    {
+      "album": {
+        "name": "\u958b\u8eca\u97f3\u6a02",
+        "url": "https://open.spotify.com/album/4gnfbDqI6ma8UVz8smOG0O"
+      },
+      "artists": [
+        {
+          "name": "\u8607\u88d4\u975e",
+          "url": "https://open.spotify.com/artist/6CRSvuMviai5Vchp57cMg5"
+        },
+        {
+          "name": "Yosebe",
+          "url": "https://open.spotify.com/artist/4UaaMRWrMZQoxALdzgy8kP"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135937,
+      "name": "\u958b\u8eca\u97f3\u6a02",
+      "url": "https://open.spotify.com/track/2WnOLP5b6PHU4APnC9RBAZ"
     },
     {
       "album": {
@@ -8452,6 +8528,28 @@
       "duration_ms": 232245,
       "name": "\u96f6\u8ddd\u96e2",
       "url": "https://open.spotify.com/track/6h1RP9yK4p8xAw1Mdjyj4I"
+    },
+    {
+      "album": {
+        "name": "\u96fb\u68af\u97f3\u6a02",
+        "url": "https://open.spotify.com/album/6YnFfAfJxzeMZhlXOG6x44"
+      },
+      "artists": [
+        {
+          "name": "\u8607\u88d4\u975e",
+          "url": "https://open.spotify.com/artist/6CRSvuMviai5Vchp57cMg5"
+        },
+        {
+          "name": "Soby",
+          "url": "https://open.spotify.com/artist/1XAvoXmSaZ203RbTiGzfmI"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140487,
+      "name": "\u96fb\u68af\u97f3\u6a02",
+      "url": "https://open.spotify.com/track/5VN7R4DxEfLGDIdvl67Skz"
     },
     {
       "album": {

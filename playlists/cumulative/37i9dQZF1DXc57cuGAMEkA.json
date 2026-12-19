@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-02-01",
-  "description": "\u6d0b\u697d\u3092\u4e2d\u5fc3\u306b\u4eca\u9031\u306e\u65b0\u66f2\u3092\u30c1\u30a7\u30c3\u30af\u3002Stray Kids, The Chainsmokers, Mega Shinnosuke and more!",
+  "description": "\u6d0b\u697d\u3092\u4e2d\u5fc3\u306b\u4eca\u9031\u306e\u65b0\u66f2\u3092\u30c1\u30a7\u30c3\u30af\u3002Stray Kids, The Chainsmokers,  Mega Shinnosuke and more!",
   "name": "New Music Friday Japan",
   "tracks": [
     {
@@ -31349,6 +31349,24 @@
     },
     {
       "album": {
+        "name": "Blinded By Yellow",
+        "url": "https://open.spotify.com/album/4ysTgWvw6rLxZzhtS7gkoQ"
+      },
+      "artists": [
+        {
+          "name": "WONHO",
+          "url": "https://open.spotify.com/artist/6pC3vnUgNVITdYMMXefi6D"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173805,
+      "name": "Blinded By Yellow",
+      "url": "https://open.spotify.com/track/0ohwDadM2JJ7AmAtFUv89W"
+    },
+    {
+      "album": {
         "name": "BLiNDEYES feat. hanabie",
         "url": "https://open.spotify.com/album/3CarnqeuK6s3rwPqE1hTHN"
       },
@@ -45702,6 +45720,24 @@
       "duration_ms": 164586,
       "name": "ceilings - Spotify Singles",
       "url": "https://open.spotify.com/track/3SQxzzu41bjlCGGDCb83JY"
+    },
+    {
+      "album": {
+        "name": "Celeb life",
+        "url": "https://open.spotify.com/album/2LYbHnNZHYyhXICgF30E9T"
+      },
+      "artists": [
+        {
+          "name": "Omega Sapien",
+          "url": "https://open.spotify.com/artist/46KQM3HJyONaKRTbcfNPlU"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203146,
+      "name": "Celeb life",
+      "url": "https://open.spotify.com/track/0WqL5NCSvgU29xUu1qogot"
     },
     {
       "album": {
@@ -60672,6 +60708,24 @@
       "duration_ms": 181306,
       "name": "Day&Night",
       "url": "https://open.spotify.com/track/64WyCQCftslO0X3V7GBngv"
+    },
+    {
+      "album": {
+        "name": "DAYBREAK",
+        "url": "https://open.spotify.com/album/5WktL7jR1bJmwMQDoQT9CX"
+      },
+      "artists": [
+        {
+          "name": "Baby DONT Cry",
+          "url": "https://open.spotify.com/artist/0dXoF2Q2WnVrhRT26SJNvs"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 127000,
+      "name": "DAYBREAK",
+      "url": "https://open.spotify.com/track/62nN5Zw6mUl12I0t4ZKcWG"
     },
     {
       "album": {
@@ -142871,6 +142925,28 @@
     },
     {
       "album": {
+        "name": "SWAGUU (DELUXE)",
+        "url": "https://open.spotify.com/album/7hJoEolpazuYeutOKmYwa0"
+      },
+      "artists": [
+        {
+          "name": "Seyi Vibez",
+          "url": "https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx"
+        },
+        {
+          "name": "Burna Boy",
+          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146916,
+      "name": "Korin (feat. Burna Boy)",
+      "url": "https://open.spotify.com/track/3DeUqiIXw3wKmSdBnkHcBT"
+    },
+    {
+      "album": {
         "name": "KOROMOGAE",
         "url": "https://open.spotify.com/album/3epYdmE57dq9Qa2VjBzN7Q"
       },
@@ -176271,6 +176347,24 @@
     },
     {
       "album": {
+        "name": "Incomplete",
+        "url": "https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl"
+      },
+      "artists": [
+        {
+          "name": "X Ambassadors",
+          "url": "https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181000,
+      "name": "Natty Wine",
+      "url": "https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp"
+    },
+    {
+      "album": {
         "name": "Lost In Translation",
         "url": "https://open.spotify.com/album/1MC8OGjVd1Wjs7ng4oiKXO"
       },
@@ -202202,6 +202296,24 @@
       "duration_ms": 140769,
       "name": "POP (feat. BIBI)",
       "url": "https://open.spotify.com/track/5Nj7MttRXIb3zui4jfhhnc"
+    },
+    {
+      "album": {
+        "name": "Pop (Holiday Ver.)",
+        "url": "https://open.spotify.com/album/05BNuc4A3prhYgZYraj3xZ"
+      },
+      "artists": [
+        {
+          "name": "ILLIT",
+          "url": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134436,
+      "name": "Pop - Holiday Ver.",
+      "url": "https://open.spotify.com/track/6Yc60XEdR0NLjPKQ8oAkaw"
     },
     {
       "album": {
@@ -266153,24 +266265,6 @@
     },
     {
       "album": {
-        "name": "Incomplete",
-        "url": "https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl"
-      },
-      "artists": [
-        {
-          "name": "X Ambassadors",
-          "url": "https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB"
-        }
-      ],
-      "date_added": "2026-12-17",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 3",
-      "url": "https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp"
-    },
-    {
-      "album": {
         "name": "Debugging",
         "url": "https://open.spotify.com/album/1mKifxJ2tQAlcGj4Kfwugz"
       },
@@ -274646,6 +274740,24 @@
       "duration_ms": 333671,
       "name": "Vertino",
       "url": "https://open.spotify.com/track/5RL5b8Pj1Fp7BehQH6YzSo"
+    },
+    {
+      "album": {
+        "name": "ARCH//PE 365",
+        "url": "https://open.spotify.com/album/6tfo9bkr0qVDVY28EKs8bK"
+      },
+      "artists": [
+        {
+          "name": "H//PE Princess",
+          "url": "https://open.spotify.com/artist/7LCBBRTytlwiWnA2Ugr3s1"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199000,
+      "name": "Very Good",
+      "url": "https://open.spotify.com/track/5aa1ZxHpopT0oP0I6kRoz2"
     },
     {
       "album": {

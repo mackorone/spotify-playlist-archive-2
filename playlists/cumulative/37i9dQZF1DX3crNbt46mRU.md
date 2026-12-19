@@ -4,7 +4,7 @@
 
 > This week's top new releases, including SYML, LACAZETTE, Juju, Lous and The Yakuza, Haftbefehl & many more!
 
-25,474 songs - 52 day 14 hr 57 min
+25,474 songs - 52 day 15 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -15416,6 +15416,7 @@
 | [Natalie](https://open.spotify.com/track/3axvKVVUSPSZ45ccjEF7MD) | [Mckenna Grace](https://open.spotify.com/artist/1ZjXhESKpjsv31L7ykuJBE) | [Natalie](https://open.spotify.com/album/4TuCf4bW5jxNuk47vkXESC) | 3:49 | 2024-01-04 | 2024-01-12 |
 | [Nati Bastardi \(feat\. Tony Effe\)](https://open.spotify.com/track/3KjhBp5a2tFcmN9YSPR5r3) | [Capo Plaza](https://open.spotify.com/artist/5SulO4l40qDuV9zUGLZx7n), [Tony Effe](https://open.spotify.com/artist/6CKch2otN4SPznHf9ms5JF), [Sick Luke](https://open.spotify.com/artist/0hk4xVujcyOr6USD95wcWb) | [FERITE \(Deluxe Edition\)](https://open.spotify.com/album/7g7002AcxLMerhLQEA8naR) | 2:31 | 2024-11-14 | 2024-11-22 |
 | [Nato Per Questo](https://open.spotify.com/track/2YQx1HsasbXKv8nVvXKidO) | [Capo Plaza](https://open.spotify.com/artist/5SulO4l40qDuV9zUGLZx7n) | [Nato Per Questo](https://open.spotify.com/album/3nrUsKXZlLAEKE5HUeoc0v) | 2:47 | 2023-10-12 | 2023-10-20 |
+| [Natty Wine](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 3:01 | 2026-12-17 |  |
 | [Natural Blues](https://open.spotify.com/track/0YMP9iIN0kPO3kp7pnxZpB) | [Moby](https://open.spotify.com/artist/3OsRAKCvk37zwYcnzRf5XF), [BLOND:ISH](https://open.spotify.com/artist/6zsJjoCtL1WByG0VsuFWzR), [Kiko Franco](https://open.spotify.com/artist/3SNKZ8uTQoSyMsUNqNBOD2) | [Natural Blues](https://open.spotify.com/album/1Il6vUKaKu9dwdxWSvtoSC) | 2:35 | 2025-05-29 | 2025-06-06 |
 | [Natural Disaster](https://open.spotify.com/track/1GzENjFiUZL7O6jreawkQE) | [Lauren Spencer Smith](https://open.spotify.com/artist/79AyR6ATpj2LTPxfb6FX50) | [Natural Disaster](https://open.spotify.com/album/1SqQrfSJRJZKRFi2gSoYDK) | 3:02 | 2026-01-29 | 2026-02-06 |
 | [natural disaster](https://open.spotify.com/track/3Hr1xXijRLlKRUJl94QNxQ) | [Lili\-Ann De Francesco](https://open.spotify.com/artist/5oWPqJjzXP3A0RCsASbEbA) | [natural disaster](https://open.spotify.com/album/7hpW9IBCs3sYzD6L6AhOr4) | 3:27 | 2022-12-22 | 2023-01-06 |
@@ -19904,7 +19905,7 @@
 | [Skeletons](https://open.spotify.com/track/3hj8W5q7BI1Uam1rn47a9Q) | [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V) | [Play \(Deluxe\)](https://open.spotify.com/album/2ajCD41iDxflpYBZmSO9S7) | 2:41 | 2025-11-27 | 2025-12-05 |
 | [Skeletons \(Lexi Needed a Break\)](https://open.spotify.com/track/2E8PpcxzMRAv2YdqRxg0jR) | [Labrinth](https://open.spotify.com/artist/2feDdbD5araYcm6JhFHHw7) | [EUPHORIA SEASON 2 OFFICIAL SCORE \(FROM THE HBO ORIGINAL SERIES\)](https://open.spotify.com/album/43tSLc6ZxW8TTRLrBO0SU1) | 2:22 | 2022-04-21 | 2022-04-29 |
 | [SKELLY](https://open.spotify.com/track/3PJV152pMXWdlQgUrBoe91) | [reezy](https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q) | [SKELLY](https://open.spotify.com/album/1ymHEMZY8GHjwlqfw3srQx) | 1:50 | 2025-02-13 | 2025-02-21 |
-| [SKHATE](https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe) | [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW) | [LEBONSKI PARK LIVE26](https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1) | 2:46 | 2026-12-17 |  |
+| [SKHATE \(feat\. LE CARIE\)](https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe) | [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW), [LE CARIE](https://open.spotify.com/artist/2A8udj5MEQyHsfVJjXmukj) | [LEBONSKI PARK LIVE26](https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1) | 2:46 | 2026-12-17 |  |
 | [Skido \(with Olamide\)](https://open.spotify.com/track/6Qd4tLoc62yDQCQHBrCmDy) | [Victony](https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG), [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr) | [Skido \(with Olamide\)](https://open.spotify.com/album/280b951vtW2SPhfRNXOFW6) | 2:46 | 2025-09-25 | 2025-10-03 |
 | [Skill Of Love](https://open.spotify.com/track/28YQJfxcZyuvdsNrDLDbik) | [Alex Wann](https://open.spotify.com/artist/6PTNNcLg90Kkl89JcEwKhT), [Shimza](https://open.spotify.com/artist/0WHbjg8hVel1R9kq5794HX) | [Skill Of Love](https://open.spotify.com/album/3ftzMiu27n3wyDLAuFQZiR) | 3:58 | 2025-04-17 | 2025-04-25 |
 | [Skims](https://open.spotify.com/track/31yg6sxD3CKn5KfJxw9SUW) | [D\-Block Europe](https://open.spotify.com/artist/5VadK1havLhK1OpKYsXv9y) | [Skims](https://open.spotify.com/album/7cbLBr6UAXKQ6QQmOQ4wVm) | 3:02 | 2024-01-05 | 2024-01-12 |
@@ -22494,7 +22495,6 @@
 | [Trace the Cracks](https://open.spotify.com/track/5sFNjrHeyB4vjECaJxjUov) | [ANGER MGMT.](https://open.spotify.com/artist/2ivOTVGR8YstFMPLpyhxO4) | [Anger Is Eternal](https://open.spotify.com/album/3FrlbZe07ngEmRupjMHIWi) | 2:41 | 2026-04-23 | 2026-05-01 |
 | [Traces](https://open.spotify.com/track/02K9rGknqp9ZPLVCHLs2X4) | [Michael Patrick Kelly](https://open.spotify.com/artist/4OGiMt96TFUKkKWf7Imlno) | [Traces](https://open.spotify.com/album/0BY5Jbqjlr2cobJaTIScsM) | 3:20 | 2025-10-30 | 2025-11-07 |
 | [Traces \(feat\. SDM\)](https://open.spotify.com/track/5vAzHFS0RL5lVEeuPD1om9) | [Grand Corps Malade](https://open.spotify.com/artist/3PsyPWjsftbfeXGorZv4AM), [SDM](https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB) | [Traces \(feat\. SDM\)](https://open.spotify.com/album/4k0zDBe3eVPcN1ZQM368OP) | 3:14 | 2026-08-27 | 2026-09-04 |
-| [Track 3](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 0:00 | 2026-12-17 |  |
 | [Track Team](https://open.spotify.com/track/4DXaHQVSIEn6TzCvTOKJP8) | [Sydney Rose](https://open.spotify.com/artist/5vx4pDmiFDyKMhuOIgpiRv) | [Track Team](https://open.spotify.com/album/5OjS6NVhELa2DEJPenjsVL) | 3:25 | 2026-07-09 | 2026-07-17 |
 | [TRACKIES](https://open.spotify.com/track/7H3DGTl4bKZAwxyhE5AflC) | [6PM RECORDS](https://open.spotify.com/artist/3PeXrPTDFpmBfdfBR8nDAj), [reezy](https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q), [Stickle](https://open.spotify.com/artist/5K8xEsO2oPspkkkdpTBQWo) | [TRACKIES](https://open.spotify.com/album/1CtEOyob5EJTJN4HjLNFne) | 2:00 | 2023-08-24 | 2023-09-01 |
 | [Trackpants](https://open.spotify.com/track/42jivjDp82Ryxvz2OHWbaa) | [Endzone](https://open.spotify.com/artist/7uK2QScoOUkqq8tvtvBIL7), [TM](https://open.spotify.com/artist/2yh2yg3b2viRskto7M1cx7) | [Welcome to the Endzone](https://open.spotify.com/album/4tnzrbEQ1eNNA401dlmCAh) | 2:20 | 2024-04-25 | 2024-05-03 |

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-03-22",
-  "description": "The new wave of Latin pop \ud83c\udf0a Cover: Ela Taubert & Zhamira",
+  "description": "The new wave of Latin pop \ud83c\udf0a Cover: GALE",
   "name": "el nuevo pop",
   "tracks": [
     {
@@ -11498,7 +11498,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 123750,
       "name": "KINKY",
       "url": "https://open.spotify.com/track/5nzJwpQA2DiUfvNeWLp91b"
@@ -16708,6 +16708,24 @@
       "duration_ms": 200767,
       "name": "no me importa",
       "url": "https://open.spotify.com/track/6O4QnV6zuewfbBhVW4YghD"
+    },
+    {
+      "album": {
+        "name": "No Me Pares",
+        "url": "https://open.spotify.com/album/3lmVnNAlN8vxT6GQiVES22"
+      },
+      "artists": [
+        {
+          "name": "GALE",
+          "url": "https://open.spotify.com/artist/04pH6pkJugHJ7g3DTCQBVM"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170203,
+      "name": "No Me Pares",
+      "url": "https://open.spotify.com/track/1vvHafTttPEaaUCaX1Ae4G"
     },
     {
       "album": {

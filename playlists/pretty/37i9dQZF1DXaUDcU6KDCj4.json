@@ -1,13 +1,257 @@
 {
-  "description": "Hear what's new in folk, roots & indie singer-songwriter. Cover: Amble",
-  "num_followers": 886562,
+  "description": "Hear what's new in folk, roots & indie singer-songwriter. Cover: Helena Deland",
+  "num_followers": 886734,
   "original_name": "Fresh Folk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHjNpt6m0iSXpeNMOv7gwIeKfSUy",
+  "snapshot_id": "AAAAAHhcJKHVK2Yfs/cObThSOO3caqxO",
   "tracks": [
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "Great Dreams",
+        "url": "https://open.spotify.com/album/7vJPjU7BWmxEDX5NP21fXr"
+      },
+      "artists": [
+        {
+          "name": "Helena Deland",
+          "url": "https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0"
+        }
+      ],
+      "duration_ms": 302887,
+      "name": "Great Dreams",
+      "url": "https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "My mess",
+        "url": "https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj"
+      },
+      "artists": [
+        {
+          "name": "Lucy Blue",
+          "url": "https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo"
+        }
+      ],
+      "duration_ms": 176217,
+      "name": "My mess",
+      "url": "https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "world in colour",
+        "url": "https://open.spotify.com/album/4lFCl7TMMa72OdcRfKRRu8"
+      },
+      "artists": [
+        {
+          "name": "Vancouver Sleep Clinic",
+          "url": "https://open.spotify.com/artist/77BznF1Dr1k5KyEZ6Nn3jB"
+        }
+      ],
+      "duration_ms": 181375,
+      "name": "world in colour",
+      "url": "https://open.spotify.com/track/55OcBDAg6BGKvBOmLBQjD3"
+    },
+    {
+      "added_at": "2026-12-18 17:08:26",
+      "album": {
+        "name": "When the Angel Hits the Pavement",
+        "url": "https://open.spotify.com/album/26zKUa0tCz8oOkCznlaux5"
+      },
+      "artists": [
+        {
+          "name": "Sedona",
+          "url": "https://open.spotify.com/artist/4ai3OpxVFijS26mHVzevoi"
+        }
+      ],
+      "duration_ms": 174144,
+      "name": "When the Angel Hits the Pavement",
+      "url": "https://open.spotify.com/track/2ByOCn4CtoJkI5h30vR1et"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "Light In The Aisle",
+        "url": "https://open.spotify.com/album/6fYwPPXoS82LDTbOapo9Tp"
+      },
+      "artists": [
+        {
+          "name": "Theo Bleak",
+          "url": "https://open.spotify.com/artist/1P7Y9mc5VzxlEeo15JpNAk"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "Light In The Aisle",
+      "url": "https://open.spotify.com/track/2g3OShrRhqjGYaVVlaXGCy"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "Not Fair",
+        "url": "https://open.spotify.com/album/5l8vsF76iVYpnSCy5sifLC"
+      },
+      "artists": [
+        {
+          "name": "Verzache",
+          "url": "https://open.spotify.com/artist/59KX7XUUgAOOo5IyDjca0T"
+        }
+      ],
+      "duration_ms": 226194,
+      "name": "Not Fair",
+      "url": "https://open.spotify.com/track/2L3wHVFWsOTOIEF7mwTiHr"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "Don\u2019t Forget to Call",
+        "url": "https://open.spotify.com/album/2EwbNX0yKWLqxVqWpdM66U"
+      },
+      "artists": [
+        {
+          "name": "yeemz",
+          "url": "https://open.spotify.com/artist/3esOPpGsiTP1Rc5lS1Jr6a"
+        }
+      ],
+      "duration_ms": 264474,
+      "name": "Don\u2019t Forget to Call",
+      "url": "https://open.spotify.com/track/0V9JQUhHrvnBgRd26iaEYr"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "How Did You Save Me (from Maxton Hall)",
+        "url": "https://open.spotify.com/album/0TbcUlnAXKlHQaUv9NJpQT"
+      },
+      "artists": [
+        {
+          "name": "SYML",
+          "url": "https://open.spotify.com/artist/6AyATGg7mDgBlZ4N5uNog0"
+        }
+      ],
+      "duration_ms": 215186,
+      "name": "How Did You Save Me - from Maxton Hall",
+      "url": "https://open.spotify.com/track/7moeXg3AnDh87iX6iWZaWx"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "Keeping It Light",
+        "url": "https://open.spotify.com/album/1dJSr69DIlgS6trwAvGRQ0"
+      },
+      "artists": [
+        {
+          "name": "Sarah Julia",
+          "url": "https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ"
+        }
+      ],
+      "duration_ms": 166293,
+      "name": "Keeping It Light",
+      "url": "https://open.spotify.com/track/2B1Z66rZMgzAZLdo8Rklvb"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "Evensong: Lo, How A Rose E'er Blooming",
+        "url": "https://open.spotify.com/album/3Cy2gl0MP5k75tauw1E7rB"
+      },
+      "artists": [
+        {
+          "name": "Malingo",
+          "url": "https://open.spotify.com/artist/3GPiR3rPEC514i5QxcfwFk"
+        },
+        {
+          "name": "A Bright Abyss",
+          "url": "https://open.spotify.com/artist/3DMRBULufalTt1DNAKefu8"
+        }
+      ],
+      "duration_ms": 326159,
+      "name": "Lo, How A Rose E'er Blooming",
+      "url": "https://open.spotify.com/track/5mwee2F8XtlWB1c1AxOTM6"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "Hallelujah Anyhow",
+        "url": "https://open.spotify.com/album/5xMDH8ljxZVMHjtMSShD2M"
+      },
+      "artists": [
+        {
+          "name": "Joshua Hyslop",
+          "url": "https://open.spotify.com/artist/1I7oHjCjMrMUz66v67yJJu"
+        }
+      ],
+      "duration_ms": 211130,
+      "name": "Hallelujah Anyhow",
+      "url": "https://open.spotify.com/track/6cabHwo9KVLbjQvDAhUkWx"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "All That Is Broken (Swan Song)",
+        "url": "https://open.spotify.com/album/0qrmaBZU6h3bOqvJfQPz4S"
+      },
+      "artists": [
+        {
+          "name": "Tommy Ashby",
+          "url": "https://open.spotify.com/artist/7y1RS42LqlRYnpONXTjN3t"
+        }
+      ],
+      "duration_ms": 189602,
+      "name": "All That Is Broken (Swan Song)",
+      "url": "https://open.spotify.com/track/4q0qJY2pTR25HaBQRn4Jis"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "Overtime",
+        "url": "https://open.spotify.com/album/0CyUu0zOd0bXPRCXQ6uVyn"
+      },
+      "artists": [
+        {
+          "name": "Caleb Hearn",
+          "url": "https://open.spotify.com/artist/0EiNdCUwM4B5GkTInLAyuj"
+        }
+      ],
+      "duration_ms": 216315,
+      "name": "Overtime",
+      "url": "https://open.spotify.com/track/5jiIxGE7qyWaBfsG1xaqaz"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "Anachronistic Love (Never Mind)",
+        "url": "https://open.spotify.com/album/2XUfYdkFym5ftecT3JQvQU"
+      },
+      "artists": [
+        {
+          "name": "Ian Elliott",
+          "url": "https://open.spotify.com/artist/2JgNh1CalUUnBExShZ7nQe"
+        }
+      ],
+      "duration_ms": 257045,
+      "name": "Anachronistic Love (Never Mind)",
+      "url": "https://open.spotify.com/track/3cDHSW8UcNvkuu6rPI2z9o"
+    },
+    {
+      "added_at": "2026-12-18 05:01:25",
+      "album": {
+        "name": "Half True",
+        "url": "https://open.spotify.com/album/5xsTD1ZBCYzTp09TE3vcR6"
+      },
+      "artists": [
+        {
+          "name": "Isaak Presley",
+          "url": "https://open.spotify.com/artist/1ExfUqPmrVlI2FOEIfjaYc"
+        }
+      ],
+      "duration_ms": 223153,
+      "name": "Half True",
+      "url": "https://open.spotify.com/track/5SoOtrINGmbpsgZeRO8P9S"
+    },
     {
       "added_at": "2026-12-11 05:00:54",
       "album": {
@@ -3075,214 +3319,6 @@
       "duration_ms": 186573,
       "name": "Bindlestiff",
       "url": "https://open.spotify.com/track/5ISZ5PHuaHMbRTLdwden0M"
-    },
-    {
-      "added_at": "2026-10-02 04:02:35",
-      "album": {
-        "name": "Shop Girl",
-        "url": "https://open.spotify.com/album/79oYM0Wy9Z1TZfdW9IVFwF"
-      },
-      "artists": [
-        {
-          "name": "Kate Bollinger",
-          "url": "https://open.spotify.com/artist/4eArh1v6UwBbKkjdgHCned"
-        }
-      ],
-      "duration_ms": 244860,
-      "name": "I Never Wanna Say Goodbye",
-      "url": "https://open.spotify.com/track/2JrmOPCCnek1NSEf0iwPkC"
-    },
-    {
-      "added_at": "2026-10-02 04:02:35",
-      "album": {
-        "name": "Free Again",
-        "url": "https://open.spotify.com/album/7DEAG8vu1hH69Uumg8qsAs"
-      },
-      "artists": [
-        {
-          "name": "Sam Burton",
-          "url": "https://open.spotify.com/artist/38uF92nRI3YmOAeocf4D6J"
-        }
-      ],
-      "duration_ms": 232104,
-      "name": "Free Again",
-      "url": "https://open.spotify.com/track/0baB7MojwdkkJE69tF5Kjw"
-    },
-    {
-      "added_at": "2026-10-02 04:02:35",
-      "album": {
-        "name": "Trade My Troubles",
-        "url": "https://open.spotify.com/album/0utWtQgDl1RPgQdljaw8c2"
-      },
-      "artists": [
-        {
-          "name": "Rising Appalachia",
-          "url": "https://open.spotify.com/artist/3I6e2ZqqoxQhXc9z7Tp5ci"
-        }
-      ],
-      "duration_ms": 297133,
-      "name": "Come Undone",
-      "url": "https://open.spotify.com/track/7AOub16inMnQ3mFlVOnFe3"
-    },
-    {
-      "added_at": "2026-10-02 04:02:35",
-      "album": {
-        "name": "away he goes",
-        "url": "https://open.spotify.com/album/6qhIlbYDKRMYIWmguNBGGk"
-      },
-      "artists": [
-        {
-          "name": "Eric Kane",
-          "url": "https://open.spotify.com/artist/1c0It57ov3NYgwdU1trh2Y"
-        }
-      ],
-      "duration_ms": 231232,
-      "name": "away he goes",
-      "url": "https://open.spotify.com/track/1guXNY98YDXbeScBWryx17"
-    },
-    {
-      "added_at": "2026-10-02 04:02:35",
-      "album": {
-        "name": "decembers",
-        "url": "https://open.spotify.com/album/0jnUhRL2wuWzc59MaZ3D8h"
-      },
-      "artists": [
-        {
-          "name": "SOAK",
-          "url": "https://open.spotify.com/artist/4PLsMEk2DCRVlVL2a9aZAv"
-        }
-      ],
-      "duration_ms": 275973,
-      "name": "decembers",
-      "url": "https://open.spotify.com/track/5E4lH1YcqN4LIGcE5TRmV1"
-    },
-    {
-      "added_at": "2026-10-02 04:02:35",
-      "album": {
-        "name": "Queens",
-        "url": "https://open.spotify.com/album/58mb074KdbNxpLKrkvDZej"
-      },
-      "artists": [
-        {
-          "name": "Grumpy",
-          "url": "https://open.spotify.com/artist/480FcWBc0dlEZc52noh462"
-        }
-      ],
-      "duration_ms": 387646,
-      "name": "Queens",
-      "url": "https://open.spotify.com/track/38BxonKtYegINzHKASHfty"
-    },
-    {
-      "added_at": "2026-10-02 04:02:35",
-      "album": {
-        "name": "Liar",
-        "url": "https://open.spotify.com/album/3EZilmuhvUXeIV5ArFZiM9"
-      },
-      "artists": [
-        {
-          "name": "Lucy Clearwater",
-          "url": "https://open.spotify.com/artist/6UmyuelV4DRx79BFPMWNPj"
-        }
-      ],
-      "duration_ms": 274989,
-      "name": "Liar",
-      "url": "https://open.spotify.com/track/0zfkMhuaeRI2592YUYXN9n"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "love, make me a believer",
-        "url": "https://open.spotify.com/album/0nsv9YMNJ67EDNCdLllioz"
-      },
-      "artists": [
-        {
-          "name": "Jessie Mazin",
-          "url": "https://open.spotify.com/artist/61Yb6Hi8nlwDwR3GJ7VAnx"
-        }
-      ],
-      "duration_ms": 166276,
-      "name": "love, make me a believer",
-      "url": "https://open.spotify.com/track/0zU5b6zRZZk4l8FVimCtcu"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "Los Ojos Del C\u00f3ndor",
-        "url": "https://open.spotify.com/album/2C8ZUoLNFrEO7KzPg03329"
-      },
-      "artists": [
-        {
-          "name": "Hermanos Guti\u00e9rrez",
-          "url": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
-        }
-      ],
-      "duration_ms": 194961,
-      "name": "Alma Mia",
-      "url": "https://open.spotify.com/track/0UbHQ7wLwqGetrn2dOVBVc"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "If I Had The Hand Of God",
-        "url": "https://open.spotify.com/album/035OfrrI7lrwbLCSR9lT6b"
-      },
-      "artists": [
-        {
-          "name": "Julia Jacklin",
-          "url": "https://open.spotify.com/artist/12fRkVfO2fUsz1QHgDAG3g"
-        }
-      ],
-      "duration_ms": 161816,
-      "name": "If I Had The Hand Of God",
-      "url": "https://open.spotify.com/track/0XWmRFOE1No3BrWa4f5EgO"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "Martha Sways (Spotify Singles)",
-        "url": "https://open.spotify.com/album/3Gb20a0lgpweeO3k98i2vg"
-      },
-      "artists": [
-        {
-          "name": "Hudson Freeman",
-          "url": "https://open.spotify.com/artist/6k3W2iGuRZrhUnfVZOMQo8"
-        }
-      ],
-      "duration_ms": 296192,
-      "name": "Martha Sways - Spotify Singles",
-      "url": "https://open.spotify.com/track/0o96BRVCx7wR4NtUHsvbCN"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "Comedy Show",
-        "url": "https://open.spotify.com/album/1fSqtjQVfqPTgxHHwWLEQl"
-      },
-      "artists": [
-        {
-          "name": "Lennon Stella",
-          "url": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot"
-        }
-      ],
-      "duration_ms": 180021,
-      "name": "Comedy Show",
-      "url": "https://open.spotify.com/track/48LltIDW6feAer3te5Wp7v"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "New Slack",
-        "url": "https://open.spotify.com/album/4c7xiN0CIGQFbdqO7KwMKj"
-      },
-      "artists": [
-        {
-          "name": "Michael Nau",
-          "url": "https://open.spotify.com/artist/1VfgWum48nwYJcCfdPwWgs"
-        }
-      ],
-      "duration_ms": 216577,
-      "name": "New Slack",
-      "url": "https://open.spotify.com/track/1baFNFi82Bj5vwv39ugtJn"
     }
   ],
   "unique_name": "Fresh Folk",

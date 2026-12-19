@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTw1ORfckhDu.md) - [plain]
 
 > 💯 Suomi.
 
-[Spotify](https://open.spotify.com/user/spotify) - 118,535 likes - 99 songs - 4 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 118,523 likes - 99 songs - 4 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTw1ORfckhDu.md) - [plain]
 | 28 | [e r v o](https://open.spotify.com/track/2s1sRZq5VfxytUi8yPukbK) | [ibe](https://open.spotify.com/artist/2Pn8JMNrnRnSpNRPPgtiWA) | [e r v o](https://open.spotify.com/album/1qu1mEUaRkrMDUvBVKOyB6) | 3:17 |
 | 29 | [21](https://open.spotify.com/track/7JE4ZVO8kEyWmoKlc6Z0e3) | [Leyla](https://open.spotify.com/artist/6bge4X4r0wfWIDsAM1vcra) | [21](https://open.spotify.com/album/5FlrwOlZr06zkJMxgiX6zY) | 2:21 |
 | 30 | [Tyttökulta](https://open.spotify.com/track/7ujt3o5We9HzBZ2znu3Vbk) | [Diogi](https://open.spotify.com/artist/7irUub9i4hf8MO0hwUaxUM) | [Tyttökulta](https://open.spotify.com/album/2ae1zfitXS3NoGFRKkD8VF) | 2:42 |
-| 31 | [Track 11](https://open.spotify.com/track/2due7QjxZQgnzSuRSFKDuO) | [Trebla](https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE) | [NOCTUA](https://open.spotify.com/album/3Xy5dRzGlVs3w9I70f6KJq) | 0:00 |
+| 31 | [KOIRII LIIKKEEL](https://open.spotify.com/track/2due7QjxZQgnzSuRSFKDuO) | [Trebla](https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE), [Kofi One](https://open.spotify.com/artist/0romDdfPbj5EmQb8bzay8t) | [NOCTUA](https://open.spotify.com/album/3Xy5dRzGlVs3w9I70f6KJq) | 2:07 |
 | 32 | [Jos haluut elää](https://open.spotify.com/track/7u2vSwGtqMg20zVcHBBLeX) | [Juuna Chill](https://open.spotify.com/artist/5ndSb0dw2ilXbSlUZ7Gm78) | [Jos haluut elää](https://open.spotify.com/album/5ILQpyvS1WHV73W1WR8VIp) | 2:57 |
 | 33 | [Voitin maailman \(Vain elämää kausi 17\)](https://open.spotify.com/track/58pP6nPCciYCrJiSodLxva) | [Ares](https://open.spotify.com/artist/1iRlPYW9AnnyLTPfy53Mj9) | [Voitin maailman \(Vain elämää kausi 17\)](https://open.spotify.com/album/4NTuE0G9HbecAxBNWnzP8U) | 2:20 |
 | 34 | [Jackpot \(feat\. uu$er\)](https://open.spotify.com/track/1rWGNKmdnjRqygIFMAl16K) | [Costi](https://open.spotify.com/artist/5BTRN678gL6XT4kv3TBopQ), [uu$er](https://open.spotify.com/artist/6gjoxzAPNFDOiBp7UcJTNS) | [Jackpot \(feat\. uu$er\)](https://open.spotify.com/album/5i9SeaXgSoQLJnPH9fZjv4) | 2:34 |

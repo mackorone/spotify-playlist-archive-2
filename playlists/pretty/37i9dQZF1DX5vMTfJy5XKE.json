@@ -1,12 +1,12 @@
 {
   "description": "'Tis the season! All new holiday releases. Cover: LISA",
-  "num_followers": 287453,
+  "num_followers": 287946,
   "original_name": "New Music Holiday",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGVlDEVPadLtjm197j4pfIaxfdjh",
+  "snapshot_id": "AAAAABgtWCXctdcn0YNbmCCV2RaGJufs",
   "tracks": [
     {
       "added_at": "2026-12-04 05:01:38",
@@ -41,20 +41,20 @@
       "url": "https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO"
     },
     {
-      "added_at": "2026-12-15 21:45:03",
+      "added_at": "2026-11-06 19:01:16",
       "album": {
-        "name": "Merry Christmas Baby",
-        "url": "https://open.spotify.com/album/0jbTULxjplLO5HKXJzyncX"
+        "name": "2000 Miles - Spotify Singles Holiday",
+        "url": "https://open.spotify.com/album/4dEwGrcucC4SyfXviDQSlf"
       },
       "artists": [
         {
-          "name": "Corey Kent",
-          "url": "https://open.spotify.com/artist/3sUpZrkehiGBaMzs2h9Mmc"
+          "name": "Freya Skye",
+          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
         }
       ],
-      "duration_ms": 222117,
-      "name": "Merry Christmas Baby",
-      "url": "https://open.spotify.com/track/0N9ogpfJroqYJ2Sxnw4yWT"
+      "duration_ms": 208880,
+      "name": "2000 Miles - Spotify Singles Holiday",
+      "url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg"
     },
     {
       "added_at": "2026-11-13 05:41:06",
@@ -75,6 +75,22 @@
       "duration_ms": 194733,
       "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
       "url": "https://open.spotify.com/track/06tOzNfqvoD38Fo5lfg459"
+    },
+    {
+      "added_at": "2026-12-15 21:45:03",
+      "album": {
+        "name": "Merry Christmas Baby",
+        "url": "https://open.spotify.com/album/0jbTULxjplLO5HKXJzyncX"
+      },
+      "artists": [
+        {
+          "name": "Corey Kent",
+          "url": "https://open.spotify.com/artist/3sUpZrkehiGBaMzs2h9Mmc"
+        }
+      ],
+      "duration_ms": 222117,
+      "name": "Merry Christmas Baby",
+      "url": "https://open.spotify.com/track/0N9ogpfJroqYJ2Sxnw4yWT"
     },
     {
       "added_at": "2026-11-06 19:01:16",
@@ -115,6 +131,38 @@
       "duration_ms": 294609,
       "name": "Fairytale of New York",
       "url": "https://open.spotify.com/track/7lePfle9Ylyr5wYgxfQ1wV"
+    },
+    {
+      "added_at": "2026-11-06 19:01:16",
+      "album": {
+        "name": "Merry Christmas Darling - Spotify Singles Holiday",
+        "url": "https://open.spotify.com/album/4fFQ7GjtFMfBs31YZbowFU"
+      },
+      "artists": [
+        {
+          "name": "NIKI",
+          "url": "https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh"
+        }
+      ],
+      "duration_ms": 157927,
+      "name": "Merry Christmas Darling - Spotify Singles Holiday",
+      "url": "https://open.spotify.com/track/4ukTFyAEnLtqAYC1uw57aD"
+    },
+    {
+      "added_at": "2026-12-18 17:52:34",
+      "album": {
+        "name": "Mistletoe",
+        "url": "https://open.spotify.com/album/4lAlyO3cnE80UWX9EYqtJ0"
+      },
+      "artists": [
+        {
+          "name": "Sophia Stel",
+          "url": "https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex"
+        }
+      ],
+      "duration_ms": 219200,
+      "name": "Mistletoe",
+      "url": "https://open.spotify.com/track/6mAf3toIlu1NuU0k3SUzUq"
     },
     {
       "added_at": "2026-12-11 05:00:52",
@@ -165,20 +213,20 @@
       "url": "https://open.spotify.com/track/02AkOM9aadzbRmOuLvVh3A"
     },
     {
-      "added_at": "2026-11-06 19:01:16",
+      "added_at": "2026-12-11 05:00:52",
       "album": {
-        "name": "2000 Miles - Spotify Singles Holiday",
-        "url": "https://open.spotify.com/album/4dEwGrcucC4SyfXviDQSlf"
+        "name": "Last Christmas",
+        "url": "https://open.spotify.com/album/5OJMJVlt1ZSxUuNl9PIRSK"
       },
       "artists": [
         {
-          "name": "Freya Skye",
-          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
+          "name": "Cherry Bomb",
+          "url": "https://open.spotify.com/artist/2MpXbvJeuKYA2qyxdB0eCM"
         }
       ],
-      "duration_ms": 208880,
-      "name": "2000 Miles - Spotify Singles Holiday",
-      "url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg"
+      "duration_ms": 231982,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/750YJQJnNsdo4XXPSKjmlT"
     },
     {
       "added_at": "2026-12-04 05:01:38",
@@ -227,22 +275,6 @@
       "duration_ms": 158856,
       "name": "Christmas (Baby Please Come Home)",
       "url": "https://open.spotify.com/track/6eBeZf2Ev2xihDFeUS4OrC"
-    },
-    {
-      "added_at": "2026-12-11 05:00:52",
-      "album": {
-        "name": "Last Christmas",
-        "url": "https://open.spotify.com/album/5OJMJVlt1ZSxUuNl9PIRSK"
-      },
-      "artists": [
-        {
-          "name": "Cherry Bomb",
-          "url": "https://open.spotify.com/artist/2MpXbvJeuKYA2qyxdB0eCM"
-        }
-      ],
-      "duration_ms": 231982,
-      "name": "Last Christmas",
-      "url": "https://open.spotify.com/track/750YJQJnNsdo4XXPSKjmlT"
     },
     {
       "added_at": "2026-12-04 05:01:38",
@@ -375,6 +407,30 @@
       "duration_ms": 169968,
       "name": "Cool Yule",
       "url": "https://open.spotify.com/track/1KSSphLCYcEXow0CtgSlmL"
+    },
+    {
+      "added_at": "2026-12-18 17:52:34",
+      "album": {
+        "name": "Gloria (feat. Sonyae)",
+        "url": "https://open.spotify.com/album/1AIeCVibtMqo2d1nWnGlTX"
+      },
+      "artists": [
+        {
+          "name": "Chance the Rapper",
+          "url": "https://open.spotify.com/artist/1anyVhU62p31KFi8MEzkbf"
+        },
+        {
+          "name": "Jeremih",
+          "url": "https://open.spotify.com/artist/3KV3p5EY4AvKxOlhGHORLg"
+        },
+        {
+          "name": "Sonyae",
+          "url": "https://open.spotify.com/artist/57SI9O6izEzHGTpvJ6auv8"
+        }
+      ],
+      "duration_ms": 177300,
+      "name": "Gloria (feat. Sonyae)",
+      "url": "https://open.spotify.com/track/1bcFYYtnlPV4QMPp03rAtw"
     },
     {
       "added_at": "2026-12-04 05:01:38",
@@ -525,6 +581,22 @@
       "url": "https://open.spotify.com/track/0ERg5xaThxXPbdurWF1x2o"
     },
     {
+      "added_at": "2026-12-18 17:52:34",
+      "album": {
+        "name": "All Wrapped Up",
+        "url": "https://open.spotify.com/album/0VZ8BT8BzVUfPLFLExaX4r"
+      },
+      "artists": [
+        {
+          "name": "Maggie Szabo",
+          "url": "https://open.spotify.com/artist/1V5IVmwHG2veT0CUw3kb48"
+        }
+      ],
+      "duration_ms": 208235,
+      "name": "All Wrapped Up",
+      "url": "https://open.spotify.com/track/5SzAdZDHITGKgjVQ2BEMg5"
+    },
+    {
       "added_at": "2026-11-27 05:01:19",
       "album": {
         "name": "Driving Home For Christmas",
@@ -591,6 +663,22 @@
       "duration_ms": 140400,
       "name": "Have Yourself A Merry Little Christmas",
       "url": "https://open.spotify.com/track/0qCiLaUtHyFJJVl2PJoVdt"
+    },
+    {
+      "added_at": "2026-12-18 17:52:34",
+      "album": {
+        "name": "Oh Christmas Trees",
+        "url": "https://open.spotify.com/album/0WehLDwwTbr13mUcQuBZNr"
+      },
+      "artists": [
+        {
+          "name": "October London",
+          "url": "https://open.spotify.com/artist/1eNO1DUCOtZgCzlwtjtb1t"
+        }
+      ],
+      "duration_ms": 198435,
+      "name": "No More Mistletoe",
+      "url": "https://open.spotify.com/track/2Ukf2sSsb8754RcD1fsbvM"
     },
     {
       "added_at": "2026-12-04 05:01:38",
@@ -699,6 +787,26 @@
     {
       "added_at": "2026-12-04 05:01:38",
       "album": {
+        "name": "mistletoe",
+        "url": "https://open.spotify.com/album/2atSzEkwOPJD0YIuMxfdg0"
+      },
+      "artists": [
+        {
+          "name": "Ni/Co",
+          "url": "https://open.spotify.com/artist/2IR0GSCHsTo7gSw8HHLBnr"
+        },
+        {
+          "name": "Ni/Co's Covers",
+          "url": "https://open.spotify.com/artist/14nRu7BBWmBVENgfwi1YjY"
+        }
+      ],
+      "duration_ms": 186666,
+      "name": "mistletoe",
+      "url": "https://open.spotify.com/track/2xFZDPGvBeeM9DMiM5CA3u"
+    },
+    {
+      "added_at": "2026-12-04 05:01:38",
+      "album": {
         "name": "Peace On Earth (I Heard The Bells On Christmas Day)",
         "url": "https://open.spotify.com/album/5GmpNlOYLn0vrZSNojzaUw"
       },
@@ -781,6 +889,26 @@
       "url": "https://open.spotify.com/track/07kfCEQHBp1edleK43MQ5r"
     },
     {
+      "added_at": "2026-12-04 05:01:38",
+      "album": {
+        "name": "A Very Pickin' On Christmas",
+        "url": "https://open.spotify.com/album/2uCkVonebe3pAE6cHHVhrB"
+      },
+      "artists": [
+        {
+          "name": "Pickin' On Series",
+          "url": "https://open.spotify.com/artist/6AEIKVwB27miPI3uJxM4Dw"
+        },
+        {
+          "name": "JD Casper",
+          "url": "https://open.spotify.com/artist/5Q0G3Qz3SZiB9OvGwaPMRL"
+        }
+      ],
+      "duration_ms": 322866,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/7HiLcI6PwzNAWVcqzDN0Jm"
+    },
+    {
       "added_at": "2026-11-27 05:01:19",
       "album": {
         "name": "All I Want For Christmas Is You",
@@ -815,26 +943,6 @@
       "duration_ms": 194262,
       "name": "Mary, Did You Know?",
       "url": "https://open.spotify.com/track/51g3B7QraMeZoSQnOxBZZt"
-    },
-    {
-      "added_at": "2026-12-04 05:01:38",
-      "album": {
-        "name": "mistletoe",
-        "url": "https://open.spotify.com/album/2atSzEkwOPJD0YIuMxfdg0"
-      },
-      "artists": [
-        {
-          "name": "Ni/Co",
-          "url": "https://open.spotify.com/artist/2IR0GSCHsTo7gSw8HHLBnr"
-        },
-        {
-          "name": "Ni/Co's Covers",
-          "url": "https://open.spotify.com/artist/14nRu7BBWmBVENgfwi1YjY"
-        }
-      ],
-      "duration_ms": 186666,
-      "name": "mistletoe",
-      "url": "https://open.spotify.com/track/2xFZDPGvBeeM9DMiM5CA3u"
     },
     {
       "added_at": "2026-11-27 05:01:19",
@@ -971,26 +1079,6 @@
       "duration_ms": 276415,
       "name": "Because It's Christmas",
       "url": "https://open.spotify.com/track/4AlRASyUMQpHCQBBiM106y"
-    },
-    {
-      "added_at": "2026-12-04 05:01:38",
-      "album": {
-        "name": "A Very Pickin' On Christmas",
-        "url": "https://open.spotify.com/album/2uCkVonebe3pAE6cHHVhrB"
-      },
-      "artists": [
-        {
-          "name": "Pickin' On Series",
-          "url": "https://open.spotify.com/artist/6AEIKVwB27miPI3uJxM4Dw"
-        },
-        {
-          "name": "JD Casper",
-          "url": "https://open.spotify.com/artist/5Q0G3Qz3SZiB9OvGwaPMRL"
-        }
-      ],
-      "duration_ms": 322866,
-      "name": "Last Christmas",
-      "url": "https://open.spotify.com/track/7HiLcI6PwzNAWVcqzDN0Jm"
     },
     {
       "added_at": "2026-11-27 05:01:19",
@@ -1743,22 +1831,6 @@
       "duration_ms": 169000,
       "name": "Merry Christmas To You",
       "url": "https://open.spotify.com/track/0yJApfcqJck3tHooVNXZz4"
-    },
-    {
-      "added_at": "2026-11-06 19:01:16",
-      "album": {
-        "name": "Merry Christmas Darling - Spotify Singles Holiday",
-        "url": "https://open.spotify.com/album/4fFQ7GjtFMfBs31YZbowFU"
-      },
-      "artists": [
-        {
-          "name": "NIKI",
-          "url": "https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh"
-        }
-      ],
-      "duration_ms": 157927,
-      "name": "Merry Christmas Darling - Spotify Singles Holiday",
-      "url": "https://open.spotify.com/track/4ukTFyAEnLtqAYC1uw57aD"
     },
     {
       "added_at": "2026-11-13 05:41:06",

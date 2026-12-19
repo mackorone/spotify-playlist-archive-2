@@ -509,6 +509,28 @@
     },
     {
       "album": {
+        "name": "Eat It Up",
+        "url": "https://open.spotify.com/album/3svHGnUxye7Cwdt1JxmmhE"
+      },
+      "artists": [
+        {
+          "name": "DAVID BLK",
+          "url": "https://open.spotify.com/artist/6zaro589bh7a2k8V8XtknF"
+        },
+        {
+          "name": "Djorgiou",
+          "url": "https://open.spotify.com/artist/2v7l7XxC1Msytys0SFpPA3"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219847,
+      "name": "Eat It Up",
+      "url": "https://open.spotify.com/track/3oFq62zX7pGWnxrzb2qWLO"
+    },
+    {
+      "album": {
         "name": "Electrify",
         "url": "https://open.spotify.com/album/5IP47RsJU4dEmmJojrhF7K"
       },

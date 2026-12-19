@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2NoR0KhNZ8oZnC3HoNt2FV.md) - [plain]
 
 > 
 
-[PlayStation®️](https://open.spotify.com/user/playstation_music) - 224,574 likes - 573 songs - 1 day 5 hr 43 min
+[PlayStation®️](https://open.spotify.com/user/playstation_music) - 224,583 likes - 573 songs - 1 day 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

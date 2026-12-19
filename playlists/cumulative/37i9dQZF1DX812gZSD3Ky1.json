@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u0e40\u0e1e\u0e25\u0e07\u0e44\u0e27\u0e23\u0e31\u0e25\u0e41\u0e25\u0e30\u0e40\u0e1e\u0e25\u0e07\u0e43\u0e19\u0e01\u0e23\u0e30\u0e41\u0e2a\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49. \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: PROXIE",
+  "description": "\u0e40\u0e1e\u0e25\u0e07\u0e44\u0e27\u0e23\u0e31\u0e25\u0e41\u0e25\u0e30\u0e40\u0e1e\u0e25\u0e07\u0e43\u0e19\u0e01\u0e23\u0e30\u0e41\u0e2a\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49. \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: 1ST",
   "name": "Viral Hits Thailand",
   "tracks": [
     {
@@ -5579,6 +5579,24 @@
     },
     {
       "album": {
+        "name": "GOLDEN ERA",
+        "url": "https://open.spotify.com/album/4v3oj8RzhjuN5xRbpZLrEf"
+      },
+      "artists": [
+        {
+          "name": "Season Five",
+          "url": "https://open.spotify.com/artist/2DWxd6CkiJVMnTqSbtd56H"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200000,
+      "name": "Event",
+      "url": "https://open.spotify.com/track/69R76jmCfq3wz7A7N3E5Js"
+    },
+    {
+      "album": {
         "name": "Everybody",
         "url": "https://open.spotify.com/album/2QRzc3cbXi3DjaVk30t5Vj"
       },
@@ -8230,7 +8248,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 242253,
       "name": "Homesick",
       "url": "https://open.spotify.com/track/1HWtvBRL5bJj1HETqfAbwZ"
@@ -10340,7 +10358,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 184788,
       "name": "Leave With Me",
       "url": "https://open.spotify.com/track/6SDT6lj8sVzFK0o8UI2Y2G"
@@ -12722,7 +12740,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 202217,
       "name": "My Moon My Man",
       "url": "https://open.spotify.com/track/3VYSKGBdjbGC4owpHULCPe"
@@ -14589,6 +14607,36 @@
     },
     {
       "album": {
+        "name": "134340",
+        "url": "https://open.spotify.com/album/6RxTICBZmQgSSA2FHFboaq"
+      },
+      "artists": [
+        {
+          "name": "Highhot",
+          "url": "https://open.spotify.com/artist/7clhNqbmk9enpeaBH9ACiZ"
+        },
+        {
+          "name": "SAMBLACK",
+          "url": "https://open.spotify.com/artist/39iFHReRQ9ZJnzbe3yhl4C"
+        },
+        {
+          "name": "LAZYLOXY",
+          "url": "https://open.spotify.com/artist/5w5u1DluuMvsS9o02rqWO5"
+        },
+        {
+          "name": "OG-ANIC",
+          "url": "https://open.spotify.com/artist/1OXHqAK6r5mF0FV94nc0pD"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260377,
+      "name": "Pluto(134340)",
+      "url": "https://open.spotify.com/track/2m6p4oCeVwiLuy7grEx8Xl"
+    },
+    {
+      "album": {
         "name": "PNG",
         "url": "https://open.spotify.com/album/0RSronSXqkNWXiCgyhsIaK"
       },
@@ -15814,7 +15862,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 251327,
       "name": "Run Away With Me",
       "url": "https://open.spotify.com/track/6uIKIVwiGB6duZ0rVGYDee"
@@ -15956,6 +16004,28 @@
       "duration_ms": 177886,
       "name": "Safe (feat. Kehlani)",
       "url": "https://open.spotify.com/track/5q9I5RmmrLC4U2mW2BnF3K"
+    },
+    {
+      "album": {
+        "name": "Safe Space",
+        "url": "https://open.spotify.com/album/3MUzutPUR2FasmNfti55Rw"
+      },
+      "artists": [
+        {
+          "name": "Boyd Kosiyabong",
+          "url": "https://open.spotify.com/artist/7LiltnpnD4Q60750gWXrgB"
+        },
+        {
+          "name": "MEYOU",
+          "url": "https://open.spotify.com/artist/4G5OlxtrOm9ADmu3VZgFbG"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228480,
+      "name": "Safe Space",
+      "url": "https://open.spotify.com/track/0PP4GbZOaiSQ715VJoDU3v"
     },
     {
       "album": {
@@ -23107,6 +23177,24 @@
     },
     {
       "album": {
+        "name": "\u0e02\u0e49\u0e32\u0e21\u0e27\u0e31\u0e19\u0e02\u0e49\u0e32\u0e21\u0e1b\u0e35 ( With You)",
+        "url": "https://open.spotify.com/album/1jMgNB0wltfsLCube2e4XI"
+      },
+      "artists": [
+        {
+          "name": "GOODMOOD",
+          "url": "https://open.spotify.com/artist/2obSYixUts1MEx2lJfNTCJ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240456,
+      "name": "\u0e02\u0e49\u0e32\u0e21\u0e27\u0e31\u0e19\u0e02\u0e49\u0e32\u0e21\u0e1b\u0e35 ( With You)",
+      "url": "https://open.spotify.com/track/2ymuzp5pdIu0ETV2EIdUQ0"
+    },
+    {
+      "album": {
         "name": "\u0e04\u0e19\u0e02\u0e35\u0e49\u0e19\u0e49\u0e2d\u0e22\u0e43\u0e08 (My Fault)",
         "url": "https://open.spotify.com/album/38wk9eBZQTsIF456u4iYdQ"
       },
@@ -24440,6 +24528,24 @@
       "duration_ms": 215714,
       "name": "\u0e22\u0e31\u0e07\u0e44\u0e07\u0e01\u0e47\u0e40\u0e18\u0e2d",
       "url": "https://open.spotify.com/track/1zP5IYbYe1Gi1BaiGJEK64"
+    },
+    {
+      "album": {
+        "name": "\u0e22\u0e31\u0e07\u0e44\u0e07\u0e01\u0e47\u0e44\u0e21\u0e48\u0e40\u0e25\u0e34\u0e01\u0e01\u0e31\u0e19",
+        "url": "https://open.spotify.com/album/0xoE54XebuDEMmOjp4wKKv"
+      },
+      "artists": [
+        {
+          "name": "Three Man Down",
+          "url": "https://open.spotify.com/artist/1qAOsY7jv9GFTv4HoVof5P"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220698,
+      "name": "\u0e22\u0e31\u0e07\u0e44\u0e07\u0e01\u0e47\u0e44\u0e21\u0e48\u0e40\u0e25\u0e34\u0e01\u0e01\u0e31\u0e19",
+      "url": "https://open.spotify.com/track/264RwFChAutlQ0b944WzG5"
     },
     {
       "album": {
@@ -25888,7 +25994,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 151500,
       "name": "\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19\u0e1c\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e2b\u0e21\u0e2d (he a doc)",
       "url": "https://open.spotify.com/track/1ac51tyHOtAyuat6CELUhK"
@@ -26494,7 +26600,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 215500,
       "name": "\u0e44\u0e21\u0e48\u0e21\u0e32\u0e22\u0e14\u0e4c (..Not Mine)",
       "url": "https://open.spotify.com/track/2XHnoYjY1hygPUN9xyoyOd"
@@ -26664,6 +26770,24 @@
       "duration_ms": 266000,
       "name": "\u0e44\u0e21\u0e48\u0e41\u0e1a\u0e48\u0e07\u0e43\u0e04\u0e23 (Mine)",
       "url": "https://open.spotify.com/track/3tyMR3PR22Zl4arWBydCf2"
+    },
+    {
+      "album": {
+        "name": "BLOOD",
+        "url": "https://open.spotify.com/album/7x6jExjFfw4f6OLt261eXk"
+      },
+      "artists": [
+        {
+          "name": "BLVCKHEART",
+          "url": "https://open.spotify.com/artist/3Ld1g6LjfR2ILDB6SD8aJV"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236069,
+      "name": "\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e31\u0e49\u0e07\u0e15\u0e31\u0e27 (Without Goodbye)",
+      "url": "https://open.spotify.com/track/5RRRpR2ZiUMGxXOkDiYkzJ"
     },
     {
       "album": {

@@ -4,7 +4,7 @@
 
 > 2026 突圍的新聲音。Cover: KAXA
 
-850 songs - 2 day 0 hr 43 min
+851 songs - 2 day 0 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -237,6 +237,7 @@
 | [Seh Ah Seh](https://open.spotify.com/track/57sjJwJK8yltKdfR6HwlMu) | [壞特 ?te](https://open.spotify.com/artist/7DZtdN4x13Amjw87cjdffb) | [A Bedroom of One's Own](https://open.spotify.com/album/106w7wcRpHY8hqHhajG3nb) | 3:25 | 2024-02-29 | 2024-03-29 |
 | [Self Love](https://open.spotify.com/track/6txQK5I4ufgpnNbbqRSFvp) | [壞特 ?te](https://open.spotify.com/artist/7DZtdN4x13Amjw87cjdffb) | [Self Love](https://open.spotify.com/album/0M4mszH8MfUGHxi90o3ui4) | 3:30 | 2022-09-01 | 2022-11-11 |
 | [sharp knife](https://open.spotify.com/track/05G4r4bpW4tdZMPdhlujmZ) | [brb.](https://open.spotify.com/artist/2XBiI8PjCnjJ3XKWtiKcvc), [KIRE](https://open.spotify.com/artist/2KZp9cq9DQ9unz17ohWTlL) | [sharp knife](https://open.spotify.com/album/7LPMEgNE8JgxuESYT53wVI) | 2:50 | 2023-06-08 | 2024-01-05 |
+| [SiGN](https://open.spotify.com/track/6OGtAigBgxWlVmmwHoalOg) | [KAXA](https://open.spotify.com/artist/5Hq9W4AHt4ykIEJp6ObqOG) | [SiGNAL](https://open.spotify.com/album/4bKaime0XLPsTDHYDQw7Fc) | 3:18 | 2026-12-18 |  |
 | [Six Degrees](https://open.spotify.com/track/1SMC4asXLbJMhckDg1PKAq) | [Patrick Brasca](https://open.spotify.com/artist/1xCrrnnj9xif5G0y3ie5dM), [Jay Chou](https://open.spotify.com/artist/2elBjNSdBE2Y3f0j1mjrql) | [Six Degrees](https://open.spotify.com/album/1GiYC9prlXmNGgYAbQ5Jiu) | 3:14 | 2025-01-16 | 2025-10-07 |
 | [Sky](https://open.spotify.com/track/7gviLGYxPwuAQqkvQKFOmX) | [KIRE](https://open.spotify.com/artist/2KZp9cq9DQ9unz17ohWTlL) | [Sky](https://open.spotify.com/album/3b2Q5PiQpzTaRpIfJFiGBd) | 3:01 | 2022-11-24 | 2022-12-24 |
 | [So Fucking Love You](https://open.spotify.com/track/0Ad0eqBRmUcIOqE1cOztfO) | [阿蘭 AC](https://open.spotify.com/artist/4rmyrkHJMMD1i00eFs5jem) | [Green House](https://open.spotify.com/album/6ZcbNxgDA9Bve4Q2Dla4dX) | 3:21 | 2025-11-20 | 2025-11-28 |

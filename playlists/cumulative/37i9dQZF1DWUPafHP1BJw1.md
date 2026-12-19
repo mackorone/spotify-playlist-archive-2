@@ -4,7 +4,7 @@
 
 > Your favorite pop songs, classically reimagined.
 
-321 songs - 18 hr 23 min
+322 songs - 18 hr 27 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -182,6 +182,7 @@
 | [Lost](https://open.spotify.com/track/2AKfJzg0eQh3XAiEulpxAs) | [Vitamin String Quartet](https://open.spotify.com/artist/6MERXsiRbur2oJZFgYRDKz) | [Lost](https://open.spotify.com/album/5fWMEpDVKqHi1vWCczF9p6) | 3:19 | 2025-04-25 |  |
 | [Love Me Like I Am](https://open.spotify.com/track/43izAMB4XyHkEghLzaxnKi) | [The Piano Guys](https://open.spotify.com/artist/0jW6R8CVyVohuUJVcuweDI) | [Love Me Like I Am](https://open.spotify.com/album/7v728oCxcPTk0T41T23V1D) | 4:34 | 2023-04-14 |  |
 | [Love Me Like You Do](https://open.spotify.com/track/7CNO19a6MzNLmBd3m2iCbU) | [Brooklyn Duo](https://open.spotify.com/artist/6wBOZ9D65AcqUlfKUqsQ7R) | [Brooklyn Sessions II](https://open.spotify.com/album/5d671ezfZZBL7X8gHxFHYe) | 3:15 | 2021-11-19 |  |
+| [Love of my Life](https://open.spotify.com/track/6ikrFUQw6XoJe6lochbLZX) | [Jan Vogler](https://open.spotify.com/artist/3LcP8zEKaPiCG1s5MlMWJA), [Moritzburg Ensemble](https://open.spotify.com/artist/0cfPipoXojPaJ5deRb7oGa), [Julien Quentin](https://open.spotify.com/artist/374U7fciZF54RvuwwZY3bR) | [Love of my Life](https://open.spotify.com/album/6ElHzqVMKW8TenoPSYz7oS) | 3:35 | 2026-12-18 |  |
 | [Love Story \- Instrumental](https://open.spotify.com/track/2J9w2niEdBNS8fQyoPUqj1) | [Marco Velocci](https://open.spotify.com/artist/0fey1vDYFmbGGRWCo1iwWe) | [Love Story \(Instrumental\)](https://open.spotify.com/album/6Q9kKG8ZkVb8mq9FptA793) | 4:08 | 2024-09-13 |  |
 | [Lovely](https://open.spotify.com/track/48nOUySVcMYFt4mQT1i4Tg) | [TwoPlusFour](https://open.spotify.com/artist/5E7YtMkMtwhfqEetlwiXQT) | [Lovely](https://open.spotify.com/album/7xnlemZnanmESpkrPmWfuC) | 3:04 | 2021-11-19 |  |
 | [Lush Life](https://open.spotify.com/track/0jjiIO03ReQHF1Nb5t2iBG) | [Duomo](https://open.spotify.com/artist/5dhbc8LcvYmiI2CQhByaBR), [Sebastian Pecznik](https://open.spotify.com/artist/1DPRfHEFBz3JbL0foxRAfx), [Tomàs Peire Serrate](https://open.spotify.com/artist/5Ej2nkofJ86vrXgu1bTmgr) | [Lush Life](https://open.spotify.com/album/1QxIv5Xb2CXieMJ9Fr7oPW) | 2:49 | 2025-11-28 |  |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2sbvTa.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,645 likes - 50 songs - 3 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,646 likes - 50 songs - 3 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2sbvTa.md) - [plain]
 | 49 | [Middle Of The Hood](https://open.spotify.com/track/66KafkpdRjbRevYn2V1B77) | [Young Scooter](https://open.spotify.com/artist/4cmA2QDPdzh8W2ytpyUGes), [Young Nudy](https://open.spotify.com/artist/5yPzzu25VzEk8qrGTLIrE1) | [Streetz Krazy](https://open.spotify.com/album/0C7TkavM9yq1OZlwqnRPD9) | 2:52 |
 | 50 | [No More Going Broke](https://open.spotify.com/track/3kjG3xAkwSWzOv5XyAwfRK) | [Young Scooter](https://open.spotify.com/artist/4cmA2QDPdzh8W2ytpyUGes) | [Trap's Last Hope](https://open.spotify.com/album/20UGfoQBYKeVrcph3ti0OI) | 4:26 |
 
-Snapshot ID: `ayCDAAAAAABN82f2wFF0UgKln6NyN0dh`
+Snapshot ID: `ayHUgAAAAABmwG3SURVKawldb9ZgRdoS`

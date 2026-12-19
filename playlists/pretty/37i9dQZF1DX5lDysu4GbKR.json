@@ -1,13 +1,29 @@
 {
-  "description": "Stripped back vibes. Cover:  EJ Ross",
-  "num_followers": 610375,
+  "description": "Stripped back vibes. Cover: Kehlani",
+  "num_followers": 610373,
   "original_name": "Acoustic Soul",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADZaKZUOg5fbEaD+ZXoQpBZxO/kE",
+  "snapshot_id": "AAAAAPyUy03XlNl8DWKfrJc+XHV3pmdU",
   "tracks": [
+    {
+      "added_at": "2026-12-18 08:01:01",
+      "album": {
+        "name": "Kehlani, Live from Blue Note LA",
+        "url": "https://open.spotify.com/album/5ZWFw0A5o2EulZXe8wy8Kd"
+      },
+      "artists": [
+        {
+          "name": "Kehlani",
+          "url": "https://open.spotify.com/artist/0cGUm45nv7Z6M6qdXYQGTX"
+        }
+      ],
+      "duration_ms": 256995,
+      "name": "Still - Live from Blue Note LA",
+      "url": "https://open.spotify.com/track/1RcvVAzMivJh644ox2bkpi"
+    },
     {
       "added_at": "2026-11-13 18:29:09",
       "album": {

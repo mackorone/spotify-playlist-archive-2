@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYSNbqvqvhBQ.md) - [plain]
 
 > Nieuwe tijdloze muziek\. Cover: SIENNA SPIRO
 
-[Spotify](https://open.spotify.com/user/spotify) - 444,709 likes - 70 songs - 4 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 444,689 likes - 70 songs - 4 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYSNbqvqvhBQ.md) - [plain]
 | 2 | [Through Fire & Ashes](https://open.spotify.com/track/6zXOb0twqoNTKfhckpzvjj) | [Within Temptation](https://open.spotify.com/artist/3hE8S8ohRErocpkY7uJW4a), [S10](https://open.spotify.com/artist/1zT9SWCzN45r7oVhy0VYLK) | [Through Fire & Ashes](https://open.spotify.com/album/7f1msXBK4lKC77wXUaLdg0) | 4:28 |
 | 3 | [Love Don’t Come For Free](https://open.spotify.com/track/65E8WX6GeWQtJM6kT4sbgG) | [Stevie Bill](https://open.spotify.com/artist/72TRHiF9vPzDe78D4PmHWv) | [Love Don’t Come For Free](https://open.spotify.com/album/2vhtlxhGL1jnS4NVBeAUnr) | 4:01 |
 | 4 | [Dance With Me](https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK) | [Bruno Mars](https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C) | [The Romantic](https://open.spotify.com/album/7vI4iTxDmgEN63liQHPEX1) | 3:39 |
-| 5 | [Track 3](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 0:00 |
+| 5 | [Natty Wine](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 3:01 |
 | 6 | [Lies \(feat\. Lana Del Rey\)](https://open.spotify.com/track/4EVSMqqVEehvyyOBmjNTlA) | [Zach Bryan](https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2), [Lana Del Rey](https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa) | [Lies \(feat\. Lana Del Rey\)](https://open.spotify.com/album/2JGeJAaYYGEB2geK9ejaoF) | 3:40 |
 | 7 | [Younger](https://open.spotify.com/track/3uxVysH3jx2aTOlzub9IxV) | [Chef'Special](https://open.spotify.com/artist/7IiSLreTg1of8dDwxwiPw3), [Jack and the Weatherman](https://open.spotify.com/artist/3ydwrOmRBy5TtHpTDaauOQ) | [Younger](https://open.spotify.com/album/3Gd7c4ZN1H9xcbbgbfjhO7) | 2:45 |
 | 8 | [Human Life](https://open.spotify.com/track/0nhAh4Fw6PtR4YzOi2MrNO) | [Dressed Like Boys](https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp) | [Human Life](https://open.spotify.com/album/5bDW6NCVwVLFtdRb2MQAQS) | 3:21 |

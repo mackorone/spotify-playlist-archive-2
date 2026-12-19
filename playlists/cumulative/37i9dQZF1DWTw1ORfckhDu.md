@@ -4,7 +4,7 @@
 
 > 💯 Suomi.
 
-1,465 songs - 2 day 20 hr 56 min
+1,465 songs - 2 day 20 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -552,6 +552,7 @@
 | [Klubi Heiluu](https://open.spotify.com/track/7bd3jrFlBn4wEL6Ao8YCHB) | [Keki](https://open.spotify.com/artist/2JQnbpN1Tvt1ew1H9q1qOm) | [Klubi Heiluu](https://open.spotify.com/album/2m1qFUftoYI3sJl4nNMgCs) | 2:18 | 2026-11-19 |  |
 | [Kohottaa](https://open.spotify.com/track/67lRPImCch3SwKz2gk3aaa) | [Chebaleba](https://open.spotify.com/artist/7FXHLGDZv4fx2vg3LHLoGJ), [Jivefunk](https://open.spotify.com/artist/5z8wjGd1fnvewcoj9XFCox) | [Kohottaa](https://open.spotify.com/album/1ic4TQbQAsIw90qjUcjXKD) | 2:41 | 2024-07-25 | 2024-08-09 |
 | [Koira De Bruyne](https://open.spotify.com/track/0ngzab8Nyz98RBkWIPtFX9) | [koira](https://open.spotify.com/artist/4rL7vju2zGQGrzqkpzkwOo) | [Koira De Bruyne](https://open.spotify.com/album/6RCsSeKy0aOYjs4gvd3k1m) | 2:11 | 2024-03-21 | 2024-04-05 |
+| [KOIRII LIIKKEEL](https://open.spotify.com/track/2due7QjxZQgnzSuRSFKDuO) | [Trebla](https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE), [Kofi One](https://open.spotify.com/artist/0romDdfPbj5EmQb8bzay8t) | [NOCTUA](https://open.spotify.com/album/3Xy5dRzGlVs3w9I70f6KJq) | 2:07 | 2026-12-17 |  |
 | [Koko City \(feat\. TonoSlono & DJ Ibusal\)](https://open.spotify.com/track/5Ai7hFGfIvdNYLbELNJgaL) | [Juno](https://open.spotify.com/artist/5iFuIxdmHNEiGJaR49TLL9), [TonoSlono](https://open.spotify.com/artist/4vmB7mrarI55VXlMRZWMNq), [DJ Ibusal](https://open.spotify.com/artist/5qVgYJUrdxe6jJIBqG6djX) | [Koko City \(feat\. TonoSlono & DJ Ibusal\)](https://open.spotify.com/album/5OHmRYJZPqr6TxGkrxH7hZ) | 3:30 | 2025-04-05 | 2025-05-02 |
 | [Koko illan](https://open.spotify.com/track/3mNfGSypq55jVK01NubxWV) | [Are](https://open.spotify.com/artist/16X4XStfwmDUkI98lVGj4Z), [Rekami](https://open.spotify.com/artist/25SDUzCXVuk0Va1iinM5aB), [Joosu J](https://open.spotify.com/artist/2zbQ8DbFuJiXSd8Sjc33qa) | [Koko illan](https://open.spotify.com/album/1of0P2fIlHOYdKAmmhUZmr) | 3:51 | 2024-04-11 | 2024-04-26 |
 | [Koko Ilta](https://open.spotify.com/track/1GdTpbJcVCL8ZVYzeV4ca6) | [Yzzy](https://open.spotify.com/artist/6zhABQrEaXCWh7L721KVPd) | [Koko Ilta](https://open.spotify.com/album/6wCYWtrvlaqsDeZ4rrhkXE) | 2:52 | 2024-06-20 | 2024-07-02 |
@@ -1289,7 +1290,6 @@
 | [Totuus Sattuu](https://open.spotify.com/track/42AWyhI6hD9Q4J4NLcqKdP) | [MELO](https://open.spotify.com/artist/4FHSjUpacxrQeyXkOyX6hz) | [Stallion](https://open.spotify.com/album/7pi5d32VXj6J9vBiupq9Wo) | 4:32 | 2026-03-19 | 2026-06-26 |
 | [TOXIC B \(pidämustkii\)](https://open.spotify.com/track/32cwVMP4pZtxtf7weKt8E3) | [Leyla](https://open.spotify.com/artist/6bge4X4r0wfWIDsAM1vcra) | [CAKE](https://open.spotify.com/album/0jt1rOi0cB3fNZOJjhBv5h) | 2:58 | 2024-01-11 | 2024-02-23 |
 | [Toxic Mami](https://open.spotify.com/track/1TtJce46FJzvOEYQPRywyd) | [SVANI](https://open.spotify.com/artist/3DUvsq0GmOqz0qfIIrdjio) | [Toxic Mami](https://open.spotify.com/album/1pHANfdHmhxpzUZDJ3X48L) | 2:24 | 2024-05-16 | 2024-07-02 |
-| [Track 11](https://open.spotify.com/track/2due7QjxZQgnzSuRSFKDuO) | [Trebla](https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE) | [NOCTUA](https://open.spotify.com/album/3Xy5dRzGlVs3w9I70f6KJq) | 0:00 | 2026-12-17 |  |
 | [Tragedian Lyhyt Oppimäärä](https://open.spotify.com/track/6Vr8roAlaX2xFBV3juRJ5S) | [Pijall](https://open.spotify.com/artist/0CfkmCl2XN2IWxYcMzPMlq) | [MINNESOTA](https://open.spotify.com/album/749Cb2vryMtdSlD4Zk1jfW) | 3:42 | 2023-10-05 | 2023-10-20 |
 | [TRAP PRINSESSA](https://open.spotify.com/track/7ubxbH63j6aRQYZq00Of9Z) | [MOMO](https://open.spotify.com/artist/5rTVXZeHuD0wYlEfNU53Qq) | [TRAP PRINSESSA](https://open.spotify.com/album/3Drp0KbEo6fBW8fKenUuM8) | 2:50 | 2025-08-28 | 2025-09-13 |
 | [Trapetsitaiteilen \(feat\. Louhi\)](https://open.spotify.com/track/3ru8ZqaLhygUIXQ9lXtqfK) | [Leo Luthando](https://open.spotify.com/artist/5XJUyK4GPxQx9744MvnFy6), [Louhi](https://open.spotify.com/artist/4hixqE8xjQRUmqgNTRtwYk) | [Trapetsitaiteilen \(feat\. Louhi\)](https://open.spotify.com/album/3sdWeACOIdDc2meu2TiEU5) | 2:33 | 2024-04-18 | 2024-05-03 |

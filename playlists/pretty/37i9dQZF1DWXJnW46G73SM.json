@@ -1,13 +1,29 @@
 {
-  "description": "\u0634\u062c\u0651\u0639 \u0627\u0644\u0645\u0646\u062a\u064e\u062c \u0627\u0644\u0645\u062d\u0644\u064a. \u0627\u0644\u063a\u0644\u0627\u0641: \u0632\u0627\u062f",
-  "num_followers": 3167,
+  "description": "\u0634\u062c\u0651\u0639 \u0627\u0644\u0645\u0646\u062a\u064e\u062c \u0627\u0644\u0645\u062d\u0644\u064a. \u0627\u0644\u063a\u0644\u0627\u0641: \u0631\u062d\u0627\u0644",
+  "num_followers": 3174,
   "original_name": "\u0645\u0635\u0631\u064a \u062c\u062f\u064a\u062f",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAP9EymcNS+TOZcZuWRGePBC35h2h",
+  "snapshot_id": "AAAAAMbZ5iXcFhvoye6/l32CRGykduiM",
   "tracks": [
+    {
+      "added_at": "2026-12-18 06:55:57",
+      "album": {
+        "name": "Kan Lazem",
+        "url": "https://open.spotify.com/album/3YGNPzkcyjk9aMbgCypbtB"
+      },
+      "artists": [
+        {
+          "name": "Rahal",
+          "url": "https://open.spotify.com/artist/1omKn2cMrRaKnCcOOeQ4yg"
+        }
+      ],
+      "duration_ms": 187826,
+      "name": "Kan Lazem",
+      "url": "https://open.spotify.com/track/6GFNvuG7iaKmAY3Bt3RLeq"
+    },
     {
       "added_at": "2026-12-10 16:57:52",
       "album": {
@@ -41,6 +57,22 @@
       "url": "https://open.spotify.com/track/53aM4sWZDWZT7MZcuuZm1f"
     },
     {
+      "added_at": "2026-12-18 06:55:57",
+      "album": {
+        "name": "MATseeb ya habibi el RAP wel ROCK",
+        "url": "https://open.spotify.com/album/0lF4VQFyjG8WqU2a8hpQbM"
+      },
+      "artists": [
+        {
+          "name": "Lella Fadda",
+          "url": "https://open.spotify.com/artist/2yV4zQzvNPMyHncf60u9sr"
+        }
+      ],
+      "duration_ms": 167878,
+      "name": "KHALAS",
+      "url": "https://open.spotify.com/track/0X40yMYC8ULFPbn0vPvR9L"
+    },
+    {
       "added_at": "2026-12-10 16:57:52",
       "album": {
         "name": "Koinophobia",
@@ -55,6 +87,82 @@
       "duration_ms": 192000,
       "name": "El Ezwa Kbeera",
       "url": "https://open.spotify.com/track/7oMt1nc9yTsXQjnSJfQG9w"
+    },
+    {
+      "added_at": "2026-12-18 06:55:57",
+      "album": {
+        "name": "Teegy Nerga3",
+        "url": "https://open.spotify.com/album/5O794YYhkKr1oxD5Tqa7SL"
+      },
+      "artists": [
+        {
+          "name": "Youssef Gabriel",
+          "url": "https://open.spotify.com/artist/1Mzxi4aK9iGRwV32W08OvQ"
+        },
+        {
+          "name": "Ahmed Diaa",
+          "url": "https://open.spotify.com/artist/4lO4iNwFLpdjj2JRTJlFyy"
+        }
+      ],
+      "duration_ms": 160987,
+      "name": "Teegy Nerga3",
+      "url": "https://open.spotify.com/track/3M4LmTSAOPuFW42L9kXY49"
+    },
+    {
+      "added_at": "2026-12-18 06:55:57",
+      "album": {
+        "name": "\u062f\u0648\u0627\u0645\u0629",
+        "url": "https://open.spotify.com/album/7qEbH71KSWFNWTYvRGqddz"
+      },
+      "artists": [
+        {
+          "name": "Malak Sherif",
+          "url": "https://open.spotify.com/artist/0RSF2YWlNwHZE4SV3u4KpG"
+        },
+        {
+          "name": "Sharabasy",
+          "url": "https://open.spotify.com/artist/477aQsAB94mkPvcuawwG6o"
+        }
+      ],
+      "duration_ms": 198202,
+      "name": "\u062f\u0648\u0627\u0645\u0629",
+      "url": "https://open.spotify.com/track/35rCtPc24kU4B5hUJppoUT"
+    },
+    {
+      "added_at": "2026-12-18 06:55:57",
+      "album": {
+        "name": "Nefsy",
+        "url": "https://open.spotify.com/album/2i3DPtdQ1COTMqpESEMbiw"
+      },
+      "artists": [
+        {
+          "name": "Randa Shoukry",
+          "url": "https://open.spotify.com/artist/0plRDM2KLLtxIekVKFX8P8"
+        }
+      ],
+      "duration_ms": 204873,
+      "name": "Nefsy",
+      "url": "https://open.spotify.com/track/38yOajlI7az7QgUnsKPBx7"
+    },
+    {
+      "added_at": "2026-12-18 06:55:57",
+      "album": {
+        "name": "Abda2 Menen",
+        "url": "https://open.spotify.com/album/0QFl1EFo5oVfHe2of3WLel"
+      },
+      "artists": [
+        {
+          "name": "Mariam Elkholy",
+          "url": "https://open.spotify.com/artist/4a3Ek4zUYiRY0YWe5L5qlV"
+        },
+        {
+          "name": "Mahib Sleat",
+          "url": "https://open.spotify.com/artist/6MmPo4vru1QVS2uWhTQHT4"
+        }
+      ],
+      "duration_ms": 110769,
+      "name": "El Naseeb",
+      "url": "https://open.spotify.com/track/2TfLCEi3qHYTvGkoYJaHXW"
     },
     {
       "added_at": "2026-12-10 16:57:52",
@@ -183,26 +291,6 @@
       "duration_ms": 214565,
       "name": "MESH KEFAYA?",
       "url": "https://open.spotify.com/track/5SfhA96z1qjYAiKFBZOhYa"
-    },
-    {
-      "added_at": "2026-12-10 16:57:52",
-      "album": {
-        "name": "KOLLO TAMAM",
-        "url": "https://open.spotify.com/album/772uMBblqdWOXe0jhCsVQ5"
-      },
-      "artists": [
-        {
-          "name": "Wazad",
-          "url": "https://open.spotify.com/artist/1ofSWY1Dtwvgqdi7LrryUC"
-        },
-        {
-          "name": "Kumi",
-          "url": "https://open.spotify.com/artist/025D0M5EcOJ996HbGBgYD3"
-        }
-      ],
-      "duration_ms": 205090,
-      "name": "KOLLO TAMAM",
-      "url": "https://open.spotify.com/track/0E8gXlfic6BZFz5uBYYN1l"
     },
     {
       "added_at": "2026-12-10 16:57:52",
@@ -707,22 +795,6 @@
     {
       "added_at": "2026-12-10 16:57:52",
       "album": {
-        "name": "Eed Fe Eed",
-        "url": "https://open.spotify.com/album/6XmSXoQyFmJH6pJDMGHSHn"
-      },
-      "artists": [
-        {
-          "name": "Hawas",
-          "url": "https://open.spotify.com/artist/5bw79xRegkjdqG6RQT9rME"
-        }
-      ],
-      "duration_ms": 259772,
-      "name": "Eed Fe Eed",
-      "url": "https://open.spotify.com/track/0AubLhbi36WOT6jWe08rqD"
-    },
-    {
-      "added_at": "2026-12-10 16:57:52",
-      "album": {
         "name": "\u0645\u0641\u064a\u0634 \u062d\u062f \u0645\u0631\u062a\u0627\u062d",
         "url": "https://open.spotify.com/album/6XTeoL1VHs2pJ8vo5Slv2y"
       },
@@ -831,30 +903,6 @@
       "duration_ms": 176830,
       "name": "Ahlam",
       "url": "https://open.spotify.com/track/72ctypDaZtlN0e8Mm0K7tM"
-    },
-    {
-      "added_at": "2026-12-10 16:57:52",
-      "album": {
-        "name": "MB2OLSH KHALES ANA",
-        "url": "https://open.spotify.com/album/2iXZTGXhCaPpdzRgMbhmQn"
-      },
-      "artists": [
-        {
-          "name": "BO5A The Investment",
-          "url": "https://open.spotify.com/artist/1e6aRgj776jbM38Wl0CtX6"
-        },
-        {
-          "name": "Vest",
-          "url": "https://open.spotify.com/artist/7a3ylB0pQzc4E853hNdCKX"
-        },
-        {
-          "name": "El Ameer",
-          "url": "https://open.spotify.com/artist/6PMDaq9FhsP82GK9FujCYh"
-        }
-      ],
-      "duration_ms": 131105,
-      "name": "MB2OLSH KHALES ANA",
-      "url": "https://open.spotify.com/track/5Jeh16byZJy789deUgWdAy"
     },
     {
       "added_at": "2026-12-10 16:57:52",
@@ -1167,22 +1215,6 @@
     {
       "added_at": "2026-12-10 16:57:52",
       "album": {
-        "name": "ESTGHSA",
-        "url": "https://open.spotify.com/album/2cK64z1knJ5PLEnP5K1kTv"
-      },
-      "artists": [
-        {
-          "name": "MCM",
-          "url": "https://open.spotify.com/artist/6ItHDVK6LtE24sRh5Zk7GJ"
-        }
-      ],
-      "duration_ms": 165647,
-      "name": "ESTGHSA",
-      "url": "https://open.spotify.com/track/3nrvFSUOjkR8lULYxlP1ek"
-    },
-    {
-      "added_at": "2026-12-10 16:57:52",
-      "album": {
         "name": "\u0643\u0644\u0645\u0629",
         "url": "https://open.spotify.com/album/3xI6RPyzaDnKQopbcjSIAk"
       },
@@ -1331,26 +1363,6 @@
       "duration_ms": 179464,
       "name": "Law Tseeb Haseeb",
       "url": "https://open.spotify.com/track/7jFS9fKFHqgEGlrz7YUDNv"
-    },
-    {
-      "added_at": "2026-12-10 16:57:52",
-      "album": {
-        "name": "YA MAHLAKY",
-        "url": "https://open.spotify.com/album/3OPP7sq7ephAl8yTpMM4bg"
-      },
-      "artists": [
-        {
-          "name": "NASAIR",
-          "url": "https://open.spotify.com/artist/60dYmopoTDvn5R6MBBbJYm"
-        },
-        {
-          "name": "CHAIMAE",
-          "url": "https://open.spotify.com/artist/7MQOXd394PeKXUA74CxrGc"
-        }
-      ],
-      "duration_ms": 241000,
-      "name": "YA MAHLAKY",
-      "url": "https://open.spotify.com/track/7xOkqDd9rybqDsMONC5Kt7"
     },
     {
       "added_at": "2026-12-10 16:57:52",
@@ -1603,22 +1615,6 @@
       "duration_ms": 222947,
       "name": "\u0648\u0644\u0639\u062a \u0637\u0631\u0641",
       "url": "https://open.spotify.com/track/12TZnwXBSiOJiHngjZdeDh"
-    },
-    {
-      "added_at": "2026-12-10 16:57:52",
-      "album": {
-        "name": "WA2T (TANI)",
-        "url": "https://open.spotify.com/album/0968rfGq6bU4S0VXrqwEvc"
-      },
-      "artists": [
-        {
-          "name": "Hussob",
-          "url": "https://open.spotify.com/artist/01XJ5fP6pN5SFWkLuC0jHs"
-        }
-      ],
-      "duration_ms": 213892,
-      "name": "WA2T (TANI)",
-      "url": "https://open.spotify.com/track/3564TSkC1TRSRjCwxpO9va"
     },
     {
       "added_at": "2026-12-10 16:57:52",

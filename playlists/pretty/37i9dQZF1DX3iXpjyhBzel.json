@@ -1,6 +1,6 @@
 {
   "description": "A m\u00fasica certa para o seu momento de adora\u00e7\u00e3o. Foto: Isadora Pompeo",
-  "num_followers": 1224141,
+  "num_followers": 1224161,
   "original_name": "Louvor & Adora\u00e7\u00e3o",
   "owner": {
     "name": "Spotify",
@@ -139,22 +139,6 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "Santo Pra Sempre (Ao Vivo no Mineir\u00e3o)",
-        "url": "https://open.spotify.com/album/3hji0VKEnN3DUK2Zydyr0i"
-      },
-      "artists": [
-        {
-          "name": "Fernandinho",
-          "url": "https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY"
-        }
-      ],
-      "duration_ms": 409301,
-      "name": "Santo Pra Sempre - Ao Vivo no Mineir\u00e3o",
-      "url": "https://open.spotify.com/track/4fkunTJ8AogdrUHzEtzjCY"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
         "name": "Um Novo Dia (Ao Vivo)",
         "url": "https://open.spotify.com/album/2PgHfrGTk7oyN7XscjbFrE"
       },
@@ -179,6 +163,22 @@
       "duration_ms": 360143,
       "name": "Um Novo Dia - Ao Vivo",
       "url": "https://open.spotify.com/track/3kpWSH8AGR9MkGinPA4XDJ"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
+        "name": "Santo Pra Sempre (Ao Vivo no Mineir\u00e3o)",
+        "url": "https://open.spotify.com/album/3hji0VKEnN3DUK2Zydyr0i"
+      },
+      "artists": [
+        {
+          "name": "Fernandinho",
+          "url": "https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY"
+        }
+      ],
+      "duration_ms": 409301,
+      "name": "Santo Pra Sempre - Ao Vivo no Mineir\u00e3o",
+      "url": "https://open.spotify.com/track/4fkunTJ8AogdrUHzEtzjCY"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -539,22 +539,6 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "F\u00e9 Para O Imposs\u00edvel",
-        "url": "https://open.spotify.com/album/4vmCARn8Gmc9Uodx8aaJGE"
-      },
-      "artists": [
-        {
-          "name": "Eli Soares",
-          "url": "https://open.spotify.com/artist/5zblJYkCzvB51Jh29FB07V"
-        }
-      ],
-      "duration_ms": 260506,
-      "name": "F\u00e9 Para O Imposs\u00edvel",
-      "url": "https://open.spotify.com/track/0OSnHMH7SVZT9CgA2DMu4x"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
         "name": "Avenida do Arrependimento",
         "url": "https://open.spotify.com/album/2ttxcuefm67xcXkS8JZLzs"
       },
@@ -571,6 +555,22 @@
       "duration_ms": 390733,
       "name": "Avenida do Arrependimento",
       "url": "https://open.spotify.com/track/6gFSzsRAZOG9tRPcnWwkdT"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
+        "name": "F\u00e9 Para O Imposs\u00edvel",
+        "url": "https://open.spotify.com/album/4vmCARn8Gmc9Uodx8aaJGE"
+      },
+      "artists": [
+        {
+          "name": "Eli Soares",
+          "url": "https://open.spotify.com/artist/5zblJYkCzvB51Jh29FB07V"
+        }
+      ],
+      "duration_ms": 260506,
+      "name": "F\u00e9 Para O Imposs\u00edvel",
+      "url": "https://open.spotify.com/track/0OSnHMH7SVZT9CgA2DMu4x"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -1011,6 +1011,26 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
+        "name": "\u00danico (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/5iNU3aaRozD6WDEd9uQ195"
+      },
+      "artists": [
+        {
+          "name": "Fernandinho",
+          "url": "https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY"
+        },
+        {
+          "name": "Midian Lima",
+          "url": "https://open.spotify.com/artist/1UNm54Ts7vBGKcWjbjEmMw"
+        }
+      ],
+      "duration_ms": 412747,
+      "name": "Brasa Viva - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/2UYUMRoznutrBafIZTPIkF"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
         "name": "\u00c9 Ele",
         "url": "https://open.spotify.com/album/7KlZpsjIMUEPApVyY7RC1h"
       },
@@ -1043,26 +1063,6 @@
       "duration_ms": 312219,
       "name": "Santo Pra Sempre - Ao Vivo",
       "url": "https://open.spotify.com/track/69sdOLKjgnwdA2smmct2a9"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
-        "name": "\u00danico (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/5iNU3aaRozD6WDEd9uQ195"
-      },
-      "artists": [
-        {
-          "name": "Fernandinho",
-          "url": "https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY"
-        },
-        {
-          "name": "Midian Lima",
-          "url": "https://open.spotify.com/artist/1UNm54Ts7vBGKcWjbjEmMw"
-        }
-      ],
-      "duration_ms": 412747,
-      "name": "Brasa Viva - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/2UYUMRoznutrBafIZTPIkF"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -1163,26 +1163,6 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "Meia Noite (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0jRjSI7vj4r16D1HeePfIa"
-      },
-      "artists": [
-        {
-          "name": "fhop music",
-          "url": "https://open.spotify.com/artist/0V208yTQ5OGOUBZuszu6Fn"
-        },
-        {
-          "name": "Caio Freitas",
-          "url": "https://open.spotify.com/artist/7ffCL7plBaDkeHkQyLjz59"
-        }
-      ],
-      "duration_ms": 445560,
-      "name": "Sublime - Ao Vivo",
-      "url": "https://open.spotify.com/track/0PEkKjD8bgssfDbKUzKQ21"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
         "name": "O Nome (Ao Vivo)",
         "url": "https://open.spotify.com/album/2kDTQ8tUm9mVESWnyVGXgk"
       },
@@ -1203,26 +1183,22 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "Jesus te Amamos (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2LMOlA7SNUShLKkgJBrKdL"
+        "name": "Meia Noite (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0jRjSI7vj4r16D1HeePfIa"
       },
       "artists": [
         {
-          "name": "O Canto das Igrejas",
-          "url": "https://open.spotify.com/artist/0wtv2hFP28opRib0L3wQjB"
+          "name": "fhop music",
+          "url": "https://open.spotify.com/artist/0V208yTQ5OGOUBZuszu6Fn"
         },
         {
-          "name": "Marsena",
-          "url": "https://open.spotify.com/artist/3MVA7SeqC0Qh8NsGoYXwd7"
-        },
-        {
-          "name": "Somos OCDI",
-          "url": "https://open.spotify.com/artist/5O0ynKj86KJPX903gEth3b"
+          "name": "Caio Freitas",
+          "url": "https://open.spotify.com/artist/7ffCL7plBaDkeHkQyLjz59"
         }
       ],
-      "duration_ms": 415435,
-      "name": "Jesus te Amamos - Ao Vivo",
-      "url": "https://open.spotify.com/track/1lKhV7gDhuyiztoAQ6LDKv"
+      "duration_ms": 445560,
+      "name": "Sublime - Ao Vivo",
+      "url": "https://open.spotify.com/track/0PEkKjD8bgssfDbKUzKQ21"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -1247,6 +1223,30 @@
       "duration_ms": 904635,
       "name": "At\u00e9 que o Senhor venha + At\u00e9 que Ele venha + Ser achado Fiel",
       "url": "https://open.spotify.com/track/1iH4wVFCRPZjmL4VlyHiFs"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
+        "name": "Jesus te Amamos (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2LMOlA7SNUShLKkgJBrKdL"
+      },
+      "artists": [
+        {
+          "name": "O Canto das Igrejas",
+          "url": "https://open.spotify.com/artist/0wtv2hFP28opRib0L3wQjB"
+        },
+        {
+          "name": "Marsena",
+          "url": "https://open.spotify.com/artist/3MVA7SeqC0Qh8NsGoYXwd7"
+        },
+        {
+          "name": "Somos OCDI",
+          "url": "https://open.spotify.com/artist/5O0ynKj86KJPX903gEth3b"
+        }
+      ],
+      "duration_ms": 415435,
+      "name": "Jesus te Amamos - Ao Vivo",
+      "url": "https://open.spotify.com/track/1lKhV7gDhuyiztoAQ6LDKv"
     },
     {
       "added_at": "2026-11-27 03:01:43",

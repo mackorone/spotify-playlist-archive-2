@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2024-07-02",
   "description": "H\u00f8r \u00e5rets tolkninger her!",
-  "name": "Hver gang vi m\u00f8tes 2026",
+  "name": "Hver gang vi m\u00f8tes 2027",
   "tracks": [
     {
       "album": {
@@ -1718,6 +1718,28 @@
       "duration_ms": 195189,
       "name": "La den mannen vere",
       "url": "https://open.spotify.com/track/3gwOlol1hbBGAFSExWART8"
+    },
+    {
+      "album": {
+        "name": "Lenge leve livet",
+        "url": "https://open.spotify.com/album/30X92KBbO8tjnnrqrJmHgi"
+      },
+      "artists": [
+        {
+          "name": "Ruben",
+          "url": "https://open.spotify.com/artist/0x3PXj1WnuW7YsBxQK57xM"
+        },
+        {
+          "name": "Hver gang vi m\u00f8tes",
+          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170635,
+      "name": "Lenge leve livet",
+      "url": "https://open.spotify.com/track/1tWFH5Gz2TQHQVGpIgp6Cn"
     },
     {
       "album": {

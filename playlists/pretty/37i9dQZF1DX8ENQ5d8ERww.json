@@ -1,6 +1,6 @@
 {
   "description": "Die Klassiker des Schweizer Hip-Hop.",
-  "num_followers": 13841,
+  "num_followers": 13839,
   "original_name": "Alte Schule",
   "owner": {
     "name": "Spotify",
@@ -587,6 +587,38 @@
     {
       "added_at": "2026-11-30 12:49:57",
       "album": {
+        "name": "Yves Spink",
+        "url": "https://open.spotify.com/album/3RRlOwXXKu0Mc6Xhg8oQk8"
+      },
+      "artists": [
+        {
+          "name": "Bligg",
+          "url": "https://open.spotify.com/artist/1q4LHoD7IzquqGQR4YZRQr"
+        }
+      ],
+      "duration_ms": 206400,
+      "name": "Volksmusigg",
+      "url": "https://open.spotify.com/track/3S09OtRKrgj8XD3tWsQpLe"
+    },
+    {
+      "added_at": "2026-11-30 12:49:57",
+      "album": {
+        "name": "GoVoteCH 001",
+        "url": "https://open.spotify.com/album/2ttxzxtF3vrJuTnxl3JED4"
+      },
+      "artists": [
+        {
+          "name": "Baze",
+          "url": "https://open.spotify.com/artist/0EWsAmk51sjDlGl7PsvqcH"
+        }
+      ],
+      "duration_ms": 207146,
+      "name": "Heim & Hobby",
+      "url": "https://open.spotify.com/track/1g8e5Mo5RtaDH9zgKtJEaq"
+    },
+    {
+      "added_at": "2026-11-30 12:49:57",
+      "album": {
         "name": "Picasso",
         "url": "https://open.spotify.com/album/15CdVyhICOqQrPprJEh7v2"
       },
@@ -927,46 +959,6 @@
       "duration_ms": 220013,
       "name": "Die Grundregeln",
       "url": "https://open.spotify.com/track/45mo0hGu4G9aN0P9uTHpui"
-    },
-    {
-      "added_at": "2026-11-30 12:49:57",
-      "album": {
-        "name": "Link Up (Remix) / Extra",
-        "url": "https://open.spotify.com/album/4azTTTDQOh91aouGjgbRnm"
-      },
-      "artists": [
-        {
-          "name": "Manillio",
-          "url": "https://open.spotify.com/artist/7uxtLjuqkJ3cnjQQuW6Cul"
-        },
-        {
-          "name": "Nativ",
-          "url": "https://open.spotify.com/artist/3D9JUF3jSyhMh88bYb4wJX"
-        }
-      ],
-      "duration_ms": 193768,
-      "name": "Extra",
-      "url": "https://open.spotify.com/track/3JEV20qAKdhQ9opRo2eP1m"
-    },
-    {
-      "added_at": "2026-11-30 12:49:57",
-      "album": {
-        "name": "Normal (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/4roW7Xpb9oeKUyqnwpQDMj"
-      },
-      "artists": [
-        {
-          "name": "Bligg",
-          "url": "https://open.spotify.com/artist/1q4LHoD7IzquqGQR4YZRQr"
-        },
-        {
-          "name": "Emel",
-          "url": "https://open.spotify.com/artist/7DtDbNT3ZUqIY8BCbcLVz1"
-        }
-      ],
-      "duration_ms": 254986,
-      "name": "Alles scho mal gh\u00f6rt",
-      "url": "https://open.spotify.com/track/16gkGhNGF3ovqylGoKDqdY"
     }
   ],
   "unique_name": "Alte Schule",

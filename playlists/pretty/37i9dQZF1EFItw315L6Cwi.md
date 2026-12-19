@@ -85,8 +85,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFItw315L6Cwi.md) - [plain]
 | 75 | [Best Friend](https://open.spotify.com/track/5OqZnpcYO4cx5e5z8nwg3p) | [Smoothie 215](https://open.spotify.com/artist/3LdkCyOQTESOUSU9l0G90g), [SAIM x CAN](https://open.spotify.com/artist/4YUesmru7Xm84LGTBKVBSc) | [215](https://open.spotify.com/album/4H4gYJqzxPIr57kO7UrYUs) | 2:05 |
 | 76 | [Glock 17](https://open.spotify.com/track/0GtFRCbcK2PBoOMnB6jZS5) | [Gzuz](https://open.spotify.com/artist/5eioJDe26lOqkAMbuhzZYs) | [SCHERBENHAUS](https://open.spotify.com/album/6NmkkyoVSFlXVCHEoT8I7M) | 1:53 |
 | 77 | [Halleluja](https://open.spotify.com/track/4Fkx5o8Im6eS4IQ2P4scPb) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 3:17 |
-| 78 | [PREMIUM CHAYA](https://open.spotify.com/track/3JmFFDkQ91JCesqIKzYkDl) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:29 |
-| 79 | [GIRLS NIGHT](https://open.spotify.com/track/3XGyzbloYVg9rWO2anCbeE) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:37 |
+| 78 | [GIRLS NIGHT](https://open.spotify.com/track/3XGyzbloYVg9rWO2anCbeE) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:37 |
+| 79 | [PREMIUM CHAYA](https://open.spotify.com/track/3JmFFDkQ91JCesqIKzYkDl) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:29 |
 | 80 | [Candyshop](https://open.spotify.com/track/36a8dZZagp2tNmUSfeFdoc) | [Gzuz](https://open.spotify.com/artist/5eioJDe26lOqkAMbuhzZYs) | [SCHERBENHAUS](https://open.spotify.com/album/6NmkkyoVSFlXVCHEoT8I7M) | 2:50 |
 | 81 | [Bentley](https://open.spotify.com/track/6eIR9IjpFJfbEM68UZl7hV) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [traence](https://open.spotify.com/album/3Oxkc0e9D6eTJUL4e1yiEE) | 3:00 |
 | 82 | [SIR](https://open.spotify.com/track/5WeQpEPnN3OrwYbiThat0k) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [DONT TRY THIS AT HOME](https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE) | 1:59 |
@@ -127,9 +127,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFItw315L6Cwi.md) - [plain]
 | 117 | [gesagtgetan](https://open.spotify.com/track/5D2Zqr3n0uR8m17JNRwnAi) | [Lugatti & 9ine](https://open.spotify.com/artist/4eZg2h2Qez5XuD6PQAqGie) | [Gesagt Getan](https://open.spotify.com/album/0IeJq03H8GLnjmnQYX9CIB) | 1:59 |
 | 118 | [HOLY](https://open.spotify.com/track/75jIs0vO8I6O77joRVg86N) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [KULT](https://open.spotify.com/album/7CIFDR37hKi31m5jfratbz) | 3:53 |
 | 119 | [Wäre ich](https://open.spotify.com/track/5BQqQI7Zt6fmyBG4nJ99px) | [9inebro](https://open.spotify.com/artist/47YlbKJ9aZM3HVa0lUXHZ0), [Lugatti](https://open.spotify.com/artist/4P5ooDKThRs2cx6MZ7cpFg), [Lugatti & 9ine](https://open.spotify.com/artist/4eZg2h2Qez5XuD6PQAqGie) | [Kompass](https://open.spotify.com/album/7aoyG2OQE7gRPpzFhqvjbJ) | 2:44 |
-| 120 | [1 Leben lang](https://open.spotify.com/track/6eesOIdqCyLWF7j8iSUOKS) | [Mathea](https://open.spotify.com/artist/3r5Kc95Oz8lDc8BL9ChO7n) | [1 Leben lang](https://open.spotify.com/album/6EZ4IsdnEBIPCHiiE8nTxI) | 2:18 |
-| 121 | [BLU RAY](https://open.spotify.com/track/3eI25pZPGVisbHUcGc8zqq) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [KULT](https://open.spotify.com/album/7CIFDR37hKi31m5jfratbz) | 3:42 |
-| 122 | [Gleis 13](https://open.spotify.com/track/03ipGn4Rf1qAPrXLeuGuSX) | [Trettmann](https://open.spotify.com/artist/6QzzeKV0VcnT2vJMYDPuL4) | [Smile](https://open.spotify.com/album/2WhLWXBBkkFqlyhHjREHyp) | 2:18 |
+| 120 | [Gleis 13](https://open.spotify.com/track/03ipGn4Rf1qAPrXLeuGuSX) | [Trettmann](https://open.spotify.com/artist/6QzzeKV0VcnT2vJMYDPuL4) | [Smile](https://open.spotify.com/album/2WhLWXBBkkFqlyhHjREHyp) | 2:18 |
+| 121 | [1 Leben lang](https://open.spotify.com/track/6eesOIdqCyLWF7j8iSUOKS) | [Mathea](https://open.spotify.com/artist/3r5Kc95Oz8lDc8BL9ChO7n) | [1 Leben lang](https://open.spotify.com/album/6EZ4IsdnEBIPCHiiE8nTxI) | 2:18 |
+| 122 | [BLU RAY](https://open.spotify.com/track/3eI25pZPGVisbHUcGc8zqq) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [KULT](https://open.spotify.com/album/7CIFDR37hKi31m5jfratbz) | 3:42 |
 | 123 | [TAGTRAUM](https://open.spotify.com/track/5AP18jFPVYivF6m24upp8L) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [KULT](https://open.spotify.com/album/7CIFDR37hKi31m5jfratbz) | 2:35 |
 | 124 | [Hier oben](https://open.spotify.com/track/2sBcWePtEzOXMzdvJIiLYn) | [Danju](https://open.spotify.com/artist/383SVV0agxDRv1X2dKHsUb), [katlix](https://open.spotify.com/artist/2w9SZxjM9DUKiFsMhAk5Lr) | [Hier oben](https://open.spotify.com/album/6EbV9QwccvX2l1spTk9TiE) | 2:52 |
 | 125 | [HASS ODER LIEB ES](https://open.spotify.com/track/1eUhtQgwyWRZZeTSWogny5) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [DONT TRY THIS AT HOME](https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE) | 1:49 |
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFItw315L6Cwi.md) - [plain]
 | 149 | [prelude german dream](https://open.spotify.com/track/01evqoqXak7CRQfusYyKff) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 0:28 |
 | 150 | [prelude girls night](https://open.spotify.com/track/5ee8yJCvuureS0rSQDJywm) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 0:14 |
 
-Snapshot ID: `AcklTAAAAABNhpOhDizj8fyvqCY8YxQ9`
+Snapshot ID: `Ackq2AAAAAD4SqYe0tEHuwyRfCNnQrX4`

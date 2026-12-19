@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 
 > Uutta musaa tarjoilevat Hussa, ÄmbÖ, BLANKS, Glayden..\. ja moni muu  🎶
 
-[Spotify](https://open.spotify.com/user/spotify) - 109,268 likes - 48 songs - 2 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 109,296 likes - 48 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,11 +12,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 | 2 | [TANSSIN VALSSII](https://open.spotify.com/track/3KV7IrHWK3iHCqzNstzKAK) | [BLANKS](https://open.spotify.com/artist/2IpgPfo9HrBdYvaBQjG3aU) | [TANSSIN VALSSII](https://open.spotify.com/album/6KianfJpGwegbDEVUiZ1kp) | 2:24 |
 | 3 | [Anything & Everything](https://open.spotify.com/track/62ag4BoRG77PrOoC2ySliH) | [Glayden](https://open.spotify.com/artist/5GsNEQd9Q8J3Yi721r1Tsj) | [Anything & Everything](https://open.spotify.com/album/1HfWmSjwMdoNbR4xteR3dE) | 3:13 |
 | 4 | [party](https://open.spotify.com/track/4XgIYdXryog5a1FiwWR1QF) | [ÄmbÖ](https://open.spotify.com/artist/4G0t9tFkB3aF6Bzx9hSnL9) | [party](https://open.spotify.com/album/10HFWIPLFTJ52k53MZsm06) | 3:15 |
-| 5 | [My Slime](https://open.spotify.com/track/2W6JTI6GhLry47jXJmZwyL) | [Mjay](https://open.spotify.com/artist/4LyW2oFLhrNAMsNo7QzHE1) | [Paperlane](https://open.spotify.com/album/0PA7REOl5uwezSj73zZBQk) | 2:06 |
+| 5 | [Hiljanen tyttö](https://open.spotify.com/track/7I2sLu6jMwIr5Gh719Pyah) | [Mjay](https://open.spotify.com/artist/4LyW2oFLhrNAMsNo7QzHE1) | [Paperlane](https://open.spotify.com/album/0PA7REOl5uwezSj73zZBQk) | 2:43 |
 | 6 | [Tyttö vaihtopenkillä \- stripped](https://open.spotify.com/track/4KC1nLGjiuBBT7KLmmPRzt) | [martta](https://open.spotify.com/artist/0MiaKVPx1j2fJr4A37YhLW) | [STRIPPED \(stripped\)](https://open.spotify.com/album/6mrxKuawFkq3Bo9EaYWTrJ) | 3:05 |
 | 7 | [Tyttö kuvissa](https://open.spotify.com/track/4sk5PsMCnjTrPrCaJ2IuGy) | [Peppina](https://open.spotify.com/artist/1ZpRM4ZOiFfsVHUBCiv270) | [Tyttö kuvissa](https://open.spotify.com/album/0RVE9QYcYLvBTTB2LbJObZ) | 3:17 |
 | 8 | [10](https://open.spotify.com/track/0FDh0H0eaijY2ILWeGhYNy) | [Olli August](https://open.spotify.com/artist/5rNbjiCW5GOrb9nuSX91Xw) | [10](https://open.spotify.com/album/4GX2ml6ZrOHrDUTII40MQH) | 2:40 |
-| 9 | [Track 11](https://open.spotify.com/track/2due7QjxZQgnzSuRSFKDuO) | [Trebla](https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE) | [NOCTUA](https://open.spotify.com/album/3Xy5dRzGlVs3w9I70f6KJq) | 0:00 |
+| 9 | [KOIRII LIIKKEEL](https://open.spotify.com/track/2due7QjxZQgnzSuRSFKDuO) | [Trebla](https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE), [Kofi One](https://open.spotify.com/artist/0romDdfPbj5EmQb8bzay8t) | [NOCTUA](https://open.spotify.com/album/3Xy5dRzGlVs3w9I70f6KJq) | 2:07 |
 | 10 | [herään ja pelleilen](https://open.spotify.com/track/0SPaSsyd8NbYNDXnda81Cc) | [meik](https://open.spotify.com/artist/3lWLx3XSIXTsTcWH30Xs95) | [herään ja pelleilen](https://open.spotify.com/album/2c2PsIY53OpRtoovsnmnlm) | 2:25 |
 | 11 | [Metsä](https://open.spotify.com/track/7tn18hKbyleRFEReUknHTC) | [Vanna](https://open.spotify.com/artist/5kLqwu1nHkVed1l5GAbt5B) | [Metsä](https://open.spotify.com/album/5ZR85z4nr9UV9Ta90NOANh) | 3:21 |
 | 12 | [Mis on mun rahat](https://open.spotify.com/track/7C0cudpkMORxYQMe6chUt9) | [Roope](https://open.spotify.com/artist/5hjnFiCqvWkXIFS2BgjW5P), [Färmy](https://open.spotify.com/artist/1VgwrLDy2Nte8B5g5nhcqi) | [Mis on mun rahat](https://open.spotify.com/album/1W5mg9wjEjp81ZkPZh4IkL) | 3:15 |
@@ -37,12 +37,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 | 27 | [Ikirunoja \- Väinämöisen synty](https://open.spotify.com/track/7B5uUiQi5buRFgOF3gA5B2) | [Anne\-Mari Kivimäki](https://open.spotify.com/artist/15w9NOQTdZLSCZjnHtGIPl), [Pekko Käppi](https://open.spotify.com/artist/0UMDxlQeIQO1ObwZ2cHrWd), [Ville Rauhala](https://open.spotify.com/artist/3bUUYyiXEPAe0IIWhReqch) | [Ikirunoja \(Väinämöisen synty\)](https://open.spotify.com/album/5cqBYiKtryVwiFRVp8pVoo) | 4:12 |
 | 28 | [okay](https://open.spotify.com/track/5PWupsICUaCz49CYJquFf7) | [bob junior](https://open.spotify.com/artist/2fug6DU1q1uRkPG9L7r2Ne) | [okay](https://open.spotify.com/album/3koiP6ZAFd5Fuep9EzSmUk) | 3:15 |
 | 29 | [Uimareissu](https://open.spotify.com/track/0EFFFpP0F8Z3YUUzPhH10q) | [Keskipiste](https://open.spotify.com/artist/1Qe0BVD1g8fvmow6CR1Km6) | [Uimareissu](https://open.spotify.com/album/4C06wdIqw7NRNBLzghR1Mm) | 3:05 |
-| 30 | [musta peili](https://open.spotify.com/track/4gZuZZ6ULXuoRFbkDFnDJc) | [2 kuuta](https://open.spotify.com/artist/09TCGEinUzmkSyQ6jrBMSc), [nonexx](https://open.spotify.com/artist/1pY5dDb3CsTuPC9QwfpRbO) | [musta peili \(feat\. nonexx\)](https://open.spotify.com/album/1YETajESjSyt1EAs9CFucg) | 2:55 |
+| 30 | [musta peili \(feat\. nonexx\)](https://open.spotify.com/track/4gZuZZ6ULXuoRFbkDFnDJc) | [2 kuuta](https://open.spotify.com/artist/09TCGEinUzmkSyQ6jrBMSc), [nonexx](https://open.spotify.com/artist/1pY5dDb3CsTuPC9QwfpRbO) | [musta peili \(feat\. nonexx\)](https://open.spotify.com/album/1YETajESjSyt1EAs9CFucg) | 2:55 |
 | 31 | [world in colour](https://open.spotify.com/track/55OcBDAg6BGKvBOmLBQjD3) | [Vancouver Sleep Clinic](https://open.spotify.com/artist/77BznF1Dr1k5KyEZ6Nn3jB) | [world in colour](https://open.spotify.com/album/4lFCl7TMMa72OdcRfKRRu8) | 3:01 |
 | 32 | [The Middle](https://open.spotify.com/track/19ENwEDaZUKwYYvpSGwo19) | [The Chainsmokers](https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp), [Crankdat](https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb) | [Light Year](https://open.spotify.com/album/3PtsVImJvWzoEeaCZJA0r4) | 3:06 |
 | 33 | [Lähiön Lapsi](https://open.spotify.com/track/4Ug2qBfPDdZnBTsBT80UUf) | [Zaida Viveka](https://open.spotify.com/artist/76PEEfHfml45716ENtGLqa) | [Lähiön Lapsi](https://open.spotify.com/album/7CDO8YCBygxMd2mWMDYg1Q) | 2:29 |
 | 34 | [Dogfight](https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl) | [Carrie Okay](https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT), [salem ilese](https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT), [Alna](https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f), [LØLØ](https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0) | [Dogfight](https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej) | 2:29 |
-| 35 | [V.I.P.](https://open.spotify.com/track/0aXWFxDEBsFqKe9JriXxwk) | [Yläkerta](https://open.spotify.com/artist/0UwzZ8f2k52kAfePQRcmmL) | [Susiraja \(EP\)](https://open.spotify.com/album/2pDj06CvN8ibyDH2v0R7XC) | 2:50 |
+| 35 | [V.I.P.](https://open.spotify.com/track/0aXWFxDEBsFqKe9JriXxwk) | [Yläkerta](https://open.spotify.com/artist/0UwzZ8f2k52kAfePQRcmmL) | [Susiraja EP](https://open.spotify.com/album/2pDj06CvN8ibyDH2v0R7XC) | 2:50 |
 | 36 | [louisiana](https://open.spotify.com/track/7nLNNHwgaSu1fbGpkOSc7n) | [wadiwasneverhere](https://open.spotify.com/artist/0cg1dZt1fxg4ei0nXsrxNg) | [louisiana](https://open.spotify.com/album/0KhR693kaYz1sAcSPaBYhy) | 3:18 |
 | 37 | [Loose Clue](https://open.spotify.com/track/2ogowW9gsRjKJ5u6WBgrPa) | [Lonely Orbit](https://open.spotify.com/artist/3GI8DE56Gyo4ETE7bjkOD6) | [Loose Clue](https://open.spotify.com/album/5AnzECJe6fPTxm4L5G9xNQ) | 4:42 |
 | 38 | [Good Luck](https://open.spotify.com/track/598vqdNuZdPrqiUu4q7hPc) | [EMI WIDE](https://open.spotify.com/artist/1iBY2CNfLshyrAVMt6gBvK) | [Good Luck](https://open.spotify.com/album/1bzdBrY24TQ2HLmFN9xwLo) | 3:08 |
@@ -57,4 +57,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 | 47 | [My mess](https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2) | [Lucy Blue](https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo) | [My mess](https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj) | 2:56 |
 | 48 | [Two Suits](https://open.spotify.com/track/14s7DwPRn0sdmBYGDcEBHF) | [Helsinski](https://open.spotify.com/artist/6mnIr43eD1Xpw9BAy6WdcI) | [Two Suits](https://open.spotify.com/album/3eRBzT9xpvDL23X5qj22WD) | 3:09 |
 
-Snapshot ID: `AAAAAL+hOQktNOEdR5n5A0jp55OTzud/`
+Snapshot ID: `AAAAAPaqoTgDOndA8Cyn87GiHBuym9xW`

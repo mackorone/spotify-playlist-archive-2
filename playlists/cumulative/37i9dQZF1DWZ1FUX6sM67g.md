@@ -4,7 +4,7 @@
 
 > ¡En este punto tropical, se encuentra un poco de todo! Foto: Manuel Turizo y J Balvin
 
-340 songs - 19 hr 54 min
+341 songs - 19 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -158,6 +158,7 @@
 | [INSENSATA](https://open.spotify.com/track/1iZqy5GmukLwT5vJsUmKGz) | [NATHY PELUSO](https://open.spotify.com/artist/3VHAySZQPlfGlNLslzXYpN) | [MALPORTADA](https://open.spotify.com/album/2GyPbr8Mr9VRu851m1P2OG) | 3:39 | 2026-03-18 | 2026-03-27 |
 | [INSOMNIO](https://open.spotify.com/track/2LnUHC7HB5n5e5LzHxQuJi) | [Nicky Jam](https://open.spotify.com/artist/1SupJlEpv7RS2tPNRaHViT) | [INSOMNIO](https://open.spotify.com/album/5uMSlAYTRCqjqGP32e30pC) | 3:38 | 2024-08-09 | 2025-04-26 |
 | [Isabela](https://open.spotify.com/track/07eTBiKqLWi7Q2eBbSjDuS) | [Laura Maré](https://open.spotify.com/artist/0jewyEquYvSCLkwgHZM4XO) | [Isabela](https://open.spotify.com/album/1qo0xhpGBkq8VtzXbqtNzG) | 3:08 | 2023-09-01 | 2023-09-23 |
+| [kanelita kafÉ](https://open.spotify.com/track/3lEvFHncX7F3cK5I1cK79T) | [MAKKENZIE](https://open.spotify.com/artist/0IseeeAVefGRffCnAkMYPH) | [ENERGIA del SUNSET](https://open.spotify.com/album/4BI2wCkIvoA10JlnuYwezc) | 2:41 | 2026-12-18 |  |
 | [KLK](https://open.spotify.com/track/3MJsu3EPgf2EFmzn4pVZYp) | [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5), [Omega](https://open.spotify.com/artist/1UjxAZqzphB1tsMb1aWBj0) | [KLK](https://open.spotify.com/album/4imN7ZQVUp0Q5sZyV7mK23) | 3:19 | 2025-05-09 | 2025-07-12 |
 | [La Bachata](https://open.spotify.com/track/5ww2BF9slyYgNOk37BlC4u) | [Manuel Turizo](https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B) | [La Bachata](https://open.spotify.com/album/1TpGeAzOJgAGdPkcWl95r2) | 2:42 | 2022-05-26 |  |
 | [La Bicicleta](https://open.spotify.com/track/0Gx4VrHzS7pZOEAGrmXXBH) | [Carlos Vives](https://open.spotify.com/artist/4vhNDa5ycK0ST968ek7kRr), [Shakira](https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp) | [VIVES](https://open.spotify.com/album/57giaIaMyAVCS7jMIaoIgK) | 3:49 | 2023-09-25 | 2023-11-04 |
@@ -249,7 +250,7 @@
 | [Para el que me enamora](https://open.spotify.com/track/4PRDf8kbPE5oWZrfoCXtog) | [Laura Maré](https://open.spotify.com/artist/0jewyEquYvSCLkwgHZM4XO) | [Para el que me enamora](https://open.spotify.com/album/4ON39RWUZ4joq0WnyzumnV) | 3:24 | 2025-03-14 | 2025-05-17 |
 | [Para Ya](https://open.spotify.com/track/1hX02s5pfQgaQZz6HxKKrm) | [Charlie Zaa](https://open.spotify.com/artist/1KfBKoozFugeT1PBkz33xl) | [Para Ya](https://open.spotify.com/album/0RIfNwCS9W9WO3LC5NjNqL) | 3:13 | 2024-03-22 | 2024-04-27 |
 | [Patacón Pisao](https://open.spotify.com/track/7J3rDUSA4vDHaqHPblboTU) | [Johnny Ventura](https://open.spotify.com/artist/7fvEDuYk5vkKKZGpv6Knus) | [10 De Colección](https://open.spotify.com/album/4se9bp1pffpDBHyzFWD4YV) | 4:35 | 2022-05-20 | 2022-10-29 |
-| [País Portátil](https://open.spotify.com/track/0rBXRLeDu6TUcOvGCj1MHN) | [Rubén Blades](https://open.spotify.com/artist/5BwMgvRwlq61SmknvsVIQj), [Roberto Delgado & Orquesta](https://open.spotify.com/artist/5rj835Uo7VJGoT5KHkW23c) | [País Portátil](https://open.spotify.com/album/0nTh4P89pSjDm6YFoDdWS0) | 4:25 | 2026-08-21 |  |
+| [País Portátil](https://open.spotify.com/track/0rBXRLeDu6TUcOvGCj1MHN) | [Rubén Blades](https://open.spotify.com/artist/5BwMgvRwlq61SmknvsVIQj), [Roberto Delgado & Orquesta](https://open.spotify.com/artist/5rj835Uo7VJGoT5KHkW23c) | [País Portátil](https://open.spotify.com/album/0nTh4P89pSjDm6YFoDdWS0) | 4:25 | 2026-08-21 | 2026-12-19 |
 | [Pedacito de Playa](https://open.spotify.com/track/1wEkEIBnVGiVDupJofBwVL) | [Fonseca](https://open.spotify.com/artist/53KTldaJ8tHSkYU3nigfwP) | [TROPICALIA](https://open.spotify.com/album/0MwcYv6ItA0eercc8IAwHJ) | 3:28 | 2024-08-16 |  |
 | [Pegaíto](https://open.spotify.com/track/1RFWaEBbwIZV6ZcpuZzZC8) | [Jhosy](https://open.spotify.com/artist/2qMUSKJxNaBsISPyYretDo) | [Pegaíto](https://open.spotify.com/album/0HdmTSwkvLqGCXg7VQ2pPX) | 2:35 | 2022-12-02 | 2023-03-03 |
 | [Perderme Contigo \(Salsa\)](https://open.spotify.com/track/0yC19LEuEQPjxmyXcG1DL2) | [Bacilos](https://open.spotify.com/artist/1mux8L6xg2Cmrc7k0wQczl), [Gilberto Santa Rosa](https://open.spotify.com/artist/27vNK840zYq6IfDijHPsv1) | [Perderme Contigo \(Salsa\)](https://open.spotify.com/album/2GQKMuvz459uu6uyuaA6Aa) | 3:35 | 2026-04-17 | 2026-05-30 |

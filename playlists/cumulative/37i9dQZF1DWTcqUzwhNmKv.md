@@ -2,9 +2,9 @@
 
 ### [Kickass Metal](https://open.spotify.com/playlist/37i9dQZF1DWTcqUzwhNmKv)
 
-> The Word Alive are on top of today's best Metal playlist.
+> Power Trip are on top of today's best Metal playlist.
 
-1,580 songs - 4 day 6 hr 30 min
+1,581 songs - 4 day 6 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -88,7 +88,7 @@
 | [Another Ghost](https://open.spotify.com/track/0Wc4KKzPP4436ukZDHFkZH) | [Upon A Burning Body](https://open.spotify.com/artist/1bPBx2qbpWzEoLujeHC3G7) | [Another Ghost](https://open.spotify.com/album/0KM44Q9IRxO6iCndwXYlAz) | 3:54 | 2024-03-29 | 2024-09-21 |
 | [Another Miracle](https://open.spotify.com/track/5Y3hPT9upS62nApMxP2sr0) | [Of Mice & Men](https://open.spotify.com/artist/4tususHNaR68xdgLstlGBA) | [Another Miracle](https://open.spotify.com/album/4iSSSXoL42ku91qTT2dyeb) | 3:10 | 2025-05-09 | 2025-09-20 |
 | [Another Nail For Your Coffin \(Feat\. Kublai Khan TX & Malevolence\)](https://open.spotify.com/track/7uGFpRMtsb7CGdUgjEeSsk) | [Lamb of God](https://open.spotify.com/artist/3JFsVIxOn7STeilPICkkB2), [Kublai Khan TX](https://open.spotify.com/artist/5BIOo2mCAokFcLHXO2Llb4), [Malevolence](https://open.spotify.com/artist/7KFv5Cni7kseXWHJnnejXk) | [Another Nail For Your Coffin \(Feat\. Kublai Khan TX & Malevolence\)](https://open.spotify.com/album/40CyQnSxAz9rmB9ZcJIwE7) | 4:00 | 2024-06-14 | 2024-08-03 |
-| [Antarabhūt Prakṛiti](https://open.spotify.com/track/7jdDxvSGCqTBsEMSiKfIae) | [Infant Annihilator](https://open.spotify.com/artist/6eSSPyqys0J4j0kdi3hFrR) | [The Somnial Plunge into Cyclic Ebullition](https://open.spotify.com/album/2Uhma4B3JEAkmwgkQmyvK1) | 6:27 | 2026-12-11 |  |
+| [Antarabhūt Prakṛiti](https://open.spotify.com/track/7jdDxvSGCqTBsEMSiKfIae) | [Infant Annihilator](https://open.spotify.com/artist/6eSSPyqys0J4j0kdi3hFrR) | [The Somnial Plunge into Cyclic Ebullition](https://open.spotify.com/album/2Uhma4B3JEAkmwgkQmyvK1) | 6:27 | 2026-12-11 | 2026-12-19 |
 | [Antibody](https://open.spotify.com/track/2W3gG3gJdA6zzIwBmWD4bT) | [Vended](https://open.spotify.com/artist/17pZeX1Vy9hugVufmKFbCQ) | [What Is It//Kill It](https://open.spotify.com/album/2yJV9zQTy3D005yEBwqGjy) | 3:09 | 2022-10-14 | 2022-10-22 |
 | [Antimatter](https://open.spotify.com/track/4b3FN7tBCRrkLcbN5ae4v9) | [Silent Planet](https://open.spotify.com/artist/0JGTiwfinlCuANGu4Gq2XU) | [Antimatter](https://open.spotify.com/album/21WE0VYFRtAKg4hEA1ppmZ) | 3:41 | 2023-07-28 | 2024-09-21 |
 | [Antpile 2](https://open.spotify.com/track/2RUoqLciHUTzsrzPW1czjT) | [Kublai Khan TX](https://open.spotify.com/artist/5BIOo2mCAokFcLHXO2Llb4) | [Exhibition Of Prowess](https://open.spotify.com/album/3UqEHbnms5ixC6YPuPZTfi) | 0:56 | 2024-10-04 | 2024-11-09 |
@@ -1378,6 +1378,7 @@
 | [The Wretched; The Ruinous](https://open.spotify.com/track/2r7hqnJ4jVQRrT5A5oBF9B) | [Unearth](https://open.spotify.com/artist/44wJRGNtWywCUJZug8FJg3) | [The Wretched; The Ruinous](https://open.spotify.com/album/5I9RcuaXY3BwAYYNYhVlTL) | 4:20 | 2023-03-03 | 2023-03-25 |
 | [There’s Fear In Letting Go](https://open.spotify.com/track/2OYtcqflvzQwh3cMPmTHs4) | [I Prevail](https://open.spotify.com/artist/3Uobr6LgQpBbk6k4QGAb3V) | [TRUE POWER](https://open.spotify.com/album/6SjY4WK6VMFYEINGVOHzGa) | 3:54 | 2023-02-10 | 2024-01-13 |
 | [These Scars Won't Define Us](https://open.spotify.com/track/0nHMHZpK4ybhSzKeOOOqjQ) | [Machine Head](https://open.spotify.com/artist/0lVlNsuGaOr9vMHCZIAKMt), [In Flames](https://open.spotify.com/artist/57ylwQTnFnIhJh4nu4rxCs), [Lacuna Coil](https://open.spotify.com/artist/4OAddazJM576euUnFSvXSL), [Unearth](https://open.spotify.com/artist/44wJRGNtWywCUJZug8FJg3) | [These Scars Won't Define Us](https://open.spotify.com/album/3zo4Te2wDclqlGiJtTlZab) | 3:32 | 2024-11-15 | 2025-02-22 |
+| [They Only Like You \(When You're Skinny\)](https://open.spotify.com/track/1rvqJZtoO97ohjb9565kOX) | [Kim Dracula](https://open.spotify.com/artist/526TMJFuJibm9j2p9td9Yp) | [They Only Like You \(When You're Skinny\)](https://open.spotify.com/album/3PvA1xkIkApOsYSut1Ibyg) | 3:48 | 2026-12-18 |  |
 | [They Walk the Night](https://open.spotify.com/track/4uLWJY19BYEBGhJGmvUUVb) | [DOWN](https://open.spotify.com/artist/1m0B9ak05G0jqDY4ACLhQu) | [Volume V](https://open.spotify.com/album/3zORhuGv9MMKoUhNnJtnyk) | 7:06 | 2026-11-20 |  |
 | [they’re all around us](https://open.spotify.com/track/27g7prKPpfUtaPOBjO1hQ1) | [Poppy](https://open.spotify.com/artist/5mlbvTfWUOfDrUIK6dkNzv) | [they’re all around us](https://open.spotify.com/album/6gMiln92by2lYuGM8lggNj) | 3:24 | 2024-09-20 | 2024-11-16 |
 | [they’re all around us](https://open.spotify.com/track/3M6DFZjmUoRdyouqsiDQE0) | [Poppy](https://open.spotify.com/artist/5mlbvTfWUOfDrUIK6dkNzv) | [Negative Spaces](https://open.spotify.com/album/0YIOpXQvcbiDNPusSqi5Ew) | 3:24 | 2024-12-13 | 2025-05-03 |

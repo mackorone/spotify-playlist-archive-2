@@ -192499,6 +192499,24 @@
     },
     {
       "album": {
+        "name": "hate this city / goodbye to love",
+        "url": "https://open.spotify.com/album/16f4kPye4DqVOV845G8cc8"
+      },
+      "artists": [
+        {
+          "name": "Rex Orange County",
+          "url": "https://open.spotify.com/artist/7pbDxGE6nQSZVfiFdq9lOL"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206099,
+      "name": "hate this city",
+      "url": "https://open.spotify.com/track/17dAvJIP2mhOFrda7qpNxy"
+    },
+    {
+      "album": {
         "name": "hate to be lame",
         "url": "https://open.spotify.com/album/5op9qDxPxMSBpV593Nxsaj"
       },

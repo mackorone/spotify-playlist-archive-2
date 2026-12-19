@@ -1,12 +1,12 @@
 {
   "description": "a little rap, a little pop, a little country... sometimes. earfzilla on the cover.",
-  "num_followers": 227037,
+  "num_followers": 227054,
   "original_name": "Varsity Bars",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADlsLgG3OJYoZRL6b14s++ZEXA+y",
+  "snapshot_id": "AAAAABwqTYkPuj0Ki7l9dDZvfa4vyoN2",
   "tracks": [
     {
       "added_at": "2026-12-15 21:59:02",
@@ -157,6 +157,38 @@
       "url": "https://open.spotify.com/track/3aYWDcq8XDdSVIORII690l"
     },
     {
+      "added_at": "2026-12-18 05:00:37",
+      "album": {
+        "name": "THINK ABOUT US",
+        "url": "https://open.spotify.com/album/2717sRgQmscVHMmeRS8Ets"
+      },
+      "artists": [
+        {
+          "name": "whotfisarya",
+          "url": "https://open.spotify.com/artist/3iGveRFAnbTrMQ9YAmvcTI"
+        }
+      ],
+      "duration_ms": 176000,
+      "name": "THINK ABOUT US",
+      "url": "https://open.spotify.com/track/7uNsAz4juJi4dnjB69mthe"
+    },
+    {
+      "added_at": "2026-11-27 05:01:10",
+      "album": {
+        "name": "Polar Opposites",
+        "url": "https://open.spotify.com/album/43xmNoTYrBzYl9vIRVVTpI"
+      },
+      "artists": [
+        {
+          "name": "Club 97",
+          "url": "https://open.spotify.com/artist/5uNdSqYXxC3fYVMyKFfu7w"
+        }
+      ],
+      "duration_ms": 221077,
+      "name": "Polar Opposites",
+      "url": "https://open.spotify.com/track/4wCnwpFqwmDge9uAuVfJ8q"
+    },
+    {
       "added_at": "2026-12-15 18:52:48",
       "album": {
         "name": "Hero (ft. deed0t)",
@@ -175,22 +207,6 @@
       "duration_ms": 146305,
       "name": "Hero (ft. deed0t)",
       "url": "https://open.spotify.com/track/7MtruD6cb8pqb3A9Wg8Otr"
-    },
-    {
-      "added_at": "2026-11-27 05:01:10",
-      "album": {
-        "name": "Polar Opposites",
-        "url": "https://open.spotify.com/album/43xmNoTYrBzYl9vIRVVTpI"
-      },
-      "artists": [
-        {
-          "name": "Club 97",
-          "url": "https://open.spotify.com/artist/5uNdSqYXxC3fYVMyKFfu7w"
-        }
-      ],
-      "duration_ms": 221077,
-      "name": "Polar Opposites",
-      "url": "https://open.spotify.com/track/4wCnwpFqwmDge9uAuVfJ8q"
     },
     {
       "added_at": "2026-12-04 16:27:43",

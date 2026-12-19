@@ -2,7 +2,7 @@
 
 ### [Mzansi Raps](https://open.spotify.com/playlist/37i9dQZF1DWVEcPtggpQMu)
 
-> Only the hottest South African rap\. <br/>Cover: Sastii
+> Only the hottest South African rap\. <br/>Cover: K1llbrady
 
 1,191 songs - 2 day 14 hr 48 min
 

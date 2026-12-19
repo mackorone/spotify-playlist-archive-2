@@ -4,7 +4,7 @@
 
 > Hottest indie sounds from Asia\. Cover: Gwenji \(Hong Kong\)
 
-2,982 songs - 7 day 14 hr 31 min
+2,983 songs - 7 day 14 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -401,6 +401,7 @@
 | [Catwalk](https://open.spotify.com/track/3HFCBkfwYzetDGXVpwJFry) | [H 3 F](https://open.spotify.com/artist/6jIK3obS1fJqb3Vu74AYX3), [Phum Viphurit](https://open.spotify.com/artist/5mqguTgtaoCMNMZD6txCh6) | [Chalawan Sound](https://open.spotify.com/album/2QYQLTBtEJ6IPW3xVnW0Go) | 4:11 | 2023-08-24 | 2024-06-01 |
 | [Cause U](https://open.spotify.com/track/1CQjCixIGB3y8NwV4f8Zsq) | [宋柏緯](https://open.spotify.com/artist/1LWJ9mrDCPd3HB2Kp1RDXK) | [Posture and Attitude](https://open.spotify.com/album/6RLEGJSkCl5o1KVQvckHRe) | 3:24 | 2022-08-04 | 2022-09-16 |
 | [Cecilia](https://open.spotify.com/track/2s65OnZf9qEqhtixjuexX6) | [Shye](https://open.spotify.com/artist/1aqEk77J220IxgnGsgEz9T) | [Cecilia](https://open.spotify.com/album/1K5HPlcVA6LSD74GhydxR4) | 3:58 | 2025-01-23 | 2025-02-21 |
+| [Celeb life](https://open.spotify.com/track/0WqL5NCSvgU29xUu1qogot) | [Omega Sapien](https://open.spotify.com/artist/46KQM3HJyONaKRTbcfNPlU) | [Celeb life](https://open.spotify.com/album/2LYbHnNZHYyhXICgF30E9T) | 3:23 | 2026-12-18 |  |
 | [Center of the Universe](https://open.spotify.com/track/5ZibH2171yDvE6mTVAVG25) | [Easy Wanderlings](https://open.spotify.com/artist/2hfWu4We2fbIRY9kClxBHT) | [Caught in a Parade](https://open.spotify.com/album/6ogjWRRZa9qyaj6Fw62KgG) | 3:07 | 2022-10-13 | 2022-12-02 |
 | [Center Of The Universe](https://open.spotify.com/track/5d8W3FelJJYH2S5YpkP7bm) | [Easy Wanderlings](https://open.spotify.com/artist/2hfWu4We2fbIRY9kClxBHT) | [Center Of The Universe](https://open.spotify.com/album/0HrAgLrgGfqr9MC16d3HZ0) | 3:07 | 2022-10-06 | 2022-10-15 |
 | [Centre of Attention](https://open.spotify.com/track/087AOY4fMpZo1DgroSr6fv) | [Linying](https://open.spotify.com/artist/5IIP34JBy1d8kBYlAGnRaW) | [Swim, Swim](https://open.spotify.com/album/3spFKVTaFAJ9vbx76Yg71e) | 3:03 | 2025-04-03 | 2025-04-11 |

@@ -1,43 +1,79 @@
 {
   "description": "H\u00f8r \u00e5rets tolkninger her!",
-  "num_followers": 102272,
-  "original_name": "Hver gang vi m\u00f8tes 2026",
+  "num_followers": 102276,
+  "original_name": "Hver gang vi m\u00f8tes 2027",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEjtr+HVAynxzDB4KuKnLGXkzQCs",
+  "snapshot_id": "AAAAANVrM6kG1+QcnZKB2xKqJsWw2nu7",
   "tracks": [
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
-        "name": "Ett minutt",
-        "url": "https://open.spotify.com/album/0DbRtvSmo7jnZyd2j9cDiX"
+        "name": "Lenge leve livet",
+        "url": "https://open.spotify.com/album/30X92KBbO8tjnnrqrJmHgi"
       },
       "artists": [
         {
-          "name": "Musti",
-          "url": "https://open.spotify.com/artist/5bgVMXG2OsJuKvkD9VMpZ6"
-        },
-        {
-          "name": "Herborg Kr\u00e5kevik",
-          "url": "https://open.spotify.com/artist/5uvwGfXbw7uUF9JI0KqKK5"
-        },
-        {
-          "name": "Dutty Dior",
-          "url": "https://open.spotify.com/artist/5ktSHm2pKmqua1MTV1dkrg"
+          "name": "Ruben",
+          "url": "https://open.spotify.com/artist/0x3PXj1WnuW7YsBxQK57xM"
         },
         {
           "name": "Hver gang vi m\u00f8tes",
           "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
         }
       ],
-      "duration_ms": 172593,
-      "name": "Ett minutt",
-      "url": "https://open.spotify.com/track/0S9y4FKDm206CoE7k7rjND"
+      "duration_ms": 170635,
+      "name": "Lenge leve livet",
+      "url": "https://open.spotify.com/track/1tWFH5Gz2TQHQVGpIgp6Cn"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
+      "album": {
+        "name": "Bygda",
+        "url": "https://open.spotify.com/album/5mOY8DE3sFf1y1B90SlWj8"
+      },
+      "artists": [
+        {
+          "name": "Synne Vo",
+          "url": "https://open.spotify.com/artist/5WDOXIkjKNjEzlXmLgZVz9"
+        },
+        {
+          "name": "Hver gang vi m\u00f8tes",
+          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+        }
+      ],
+      "duration_ms": 193686,
+      "name": "Bygda",
+      "url": "https://open.spotify.com/track/4bM5KnzjYWui6jr20pU3ZW"
+    },
+    {
+      "added_at": "2026-12-18 07:00:23",
+      "album": {
+        "name": "Nonchalant",
+        "url": "https://open.spotify.com/album/4u3lOfOswoiWbpKqSGKJLk"
+      },
+      "artists": [
+        {
+          "name": "Marcus & Martinus",
+          "url": "https://open.spotify.com/artist/3N4FiTxpPQRsrihmTMN349"
+        },
+        {
+          "name": "Synne Vo",
+          "url": "https://open.spotify.com/artist/5WDOXIkjKNjEzlXmLgZVz9"
+        },
+        {
+          "name": "Hver gang vi m\u00f8tes",
+          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+        }
+      ],
+      "duration_ms": 155440,
+      "name": "Nonchalant",
+      "url": "https://open.spotify.com/track/0nnI5UO2EtFvSFHwVlV2xu"
+    },
+    {
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "I'll be the light",
         "url": "https://open.spotify.com/album/1k5IS1kmJi8s2gHZTyHdAE"
@@ -65,31 +101,7 @@
       "url": "https://open.spotify.com/track/1k2ac6IiUS3OoisZ92KIEX"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
-      "album": {
-        "name": "Nonchalant",
-        "url": "https://open.spotify.com/album/4u3lOfOswoiWbpKqSGKJLk"
-      },
-      "artists": [
-        {
-          "name": "Marcus & Martinus",
-          "url": "https://open.spotify.com/artist/3N4FiTxpPQRsrihmTMN349"
-        },
-        {
-          "name": "Synne Vo",
-          "url": "https://open.spotify.com/artist/5WDOXIkjKNjEzlXmLgZVz9"
-        },
-        {
-          "name": "Hver gang vi m\u00f8tes",
-          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
-        }
-      ],
-      "duration_ms": 155440,
-      "name": "Nonchalant",
-      "url": "https://open.spotify.com/track/0nnI5UO2EtFvSFHwVlV2xu"
-    },
-    {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "I natt",
         "url": "https://open.spotify.com/album/5vfB0w1bOkEqvBdGYy4usj"
@@ -113,7 +125,35 @@
       "url": "https://open.spotify.com/track/5vbCn0kZNFFCkxCmGoiTa2"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
+      "album": {
+        "name": "Ett minutt",
+        "url": "https://open.spotify.com/album/0DbRtvSmo7jnZyd2j9cDiX"
+      },
+      "artists": [
+        {
+          "name": "Musti",
+          "url": "https://open.spotify.com/artist/5bgVMXG2OsJuKvkD9VMpZ6"
+        },
+        {
+          "name": "Herborg Kr\u00e5kevik",
+          "url": "https://open.spotify.com/artist/5uvwGfXbw7uUF9JI0KqKK5"
+        },
+        {
+          "name": "Dutty Dior",
+          "url": "https://open.spotify.com/artist/5ktSHm2pKmqua1MTV1dkrg"
+        },
+        {
+          "name": "Hver gang vi m\u00f8tes",
+          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+        }
+      ],
+      "duration_ms": 172593,
+      "name": "Ett minutt",
+      "url": "https://open.spotify.com/track/0S9y4FKDm206CoE7k7rjND"
+    },
+    {
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Hver gang vi m\u00f8tes 2026",
         "url": "https://open.spotify.com/album/4JfR24AueUvkcKtMA9rj4w"
@@ -137,7 +177,7 @@
       "url": "https://open.spotify.com/track/1vZ1UdFFcqHSgweqMWHG9e"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Tar det i morgen",
         "url": "https://open.spotify.com/album/724SXFpV5iMBPJrELtzabG"
@@ -161,7 +201,7 @@
       "url": "https://open.spotify.com/track/297ywb5a5vHvB4lwZ49wsq"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "En annens problem",
         "url": "https://open.spotify.com/album/0JpEfG23qncxNpVXLKEKK6"
@@ -185,7 +225,7 @@
       "url": "https://open.spotify.com/track/1aPMGxwkJ7x6XwzlQfeQ8q"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Jente i fra by'n",
         "url": "https://open.spotify.com/album/1qto5H2JRUfbt3dLjSXaqW"
@@ -205,7 +245,7 @@
       "url": "https://open.spotify.com/track/5SJF9OUyNYVNB8Vv50BAnU"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Armen i karmen",
         "url": "https://open.spotify.com/album/1mTceC9GWVLNGXgWpaMdQy"
@@ -225,7 +265,7 @@
       "url": "https://open.spotify.com/track/4K0uwWBM58C33En9pfdt9L"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Arbeidskar",
         "url": "https://open.spotify.com/album/4t1WiXY1N59hF6guVKivwp"
@@ -245,7 +285,7 @@
       "url": "https://open.spotify.com/track/7HG80UCOKXswOE67lf3b4l"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Rolling",
         "url": "https://open.spotify.com/album/4KKqaa1rkRhbe8uDPCfhTq"
@@ -265,27 +305,7 @@
       "url": "https://open.spotify.com/track/06BWqhtEgqvCzZTFGU2fyU"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
-      "album": {
-        "name": "Bygda",
-        "url": "https://open.spotify.com/album/5mOY8DE3sFf1y1B90SlWj8"
-      },
-      "artists": [
-        {
-          "name": "Synne Vo",
-          "url": "https://open.spotify.com/artist/5WDOXIkjKNjEzlXmLgZVz9"
-        },
-        {
-          "name": "Hver gang vi m\u00f8tes",
-          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
-        }
-      ],
-      "duration_ms": 193686,
-      "name": "Bygda",
-      "url": "https://open.spotify.com/track/4bM5KnzjYWui6jr20pU3ZW"
-    },
-    {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Felleskj\u00f8pet-dress",
         "url": "https://open.spotify.com/album/7gOH1Vy6yBV7tWOyMNL9E7"
@@ -305,7 +325,7 @@
       "url": "https://open.spotify.com/track/3qnzatHm8UpBzLxOY5YjIp"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Atlas",
         "url": "https://open.spotify.com/album/1llB3Psd1xtWVVrkphCKB2"
@@ -325,7 +345,7 @@
       "url": "https://open.spotify.com/track/1IQ628IqVhDvD6D3Ee6rh1"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Kniven i hjertet",
         "url": "https://open.spotify.com/album/60vE5wnbCvdlXwj0stElPP"
@@ -349,7 +369,7 @@
       "url": "https://open.spotify.com/track/7hDJBn2vLNOgPg2X2IyHf6"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Rett inn, rett ut",
         "url": "https://open.spotify.com/album/0n3vDDgNLOPCjguPyenJoD"
@@ -369,7 +389,7 @@
       "url": "https://open.spotify.com/track/2pxMFJNOOFu1sZqdtmQJh6"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Ok rosa blomst",
         "url": "https://open.spotify.com/album/00UJqG6lmeCBv6szfkCQOH"
@@ -389,7 +409,7 @@
       "url": "https://open.spotify.com/track/6Ikx1jpMAfYLbsWQrJfsWd"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Det tek ei bygd (feat. Jonas Benyoub)",
         "url": "https://open.spotify.com/album/7ey6200fFgVCTNZgVSPZ00"
@@ -413,7 +433,7 @@
       "url": "https://open.spotify.com/track/29QQcaUaj9D8LX50Pk7rsJ"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Gro Harlem Brundtland",
         "url": "https://open.spotify.com/album/7hNyb9KXnAjTUQbnLpfOIN"
@@ -433,7 +453,7 @@
       "url": "https://open.spotify.com/track/4I1wa2UEneXOOwS25Sy5p7"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "25 \u00e5r",
         "url": "https://open.spotify.com/album/3RAU7r3uyUHaktQuaRWASd"
@@ -453,7 +473,7 @@
       "url": "https://open.spotify.com/track/2XIfnIohuthimGgJs6UKTn"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Hjemme",
         "url": "https://open.spotify.com/album/5uFNTjy4lyCAxJ7hnVOT1S"
@@ -473,7 +493,7 @@
       "url": "https://open.spotify.com/track/30gpIXZVjVWgWUf5pSpu2Y"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Her vil e v\u00e6r",
         "url": "https://open.spotify.com/album/352wPRSxAb5NP0LUOQ1mYh"
@@ -497,7 +517,7 @@
       "url": "https://open.spotify.com/track/1vrHChYEhj3ZxIT94LfOsa"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Naboen",
         "url": "https://open.spotify.com/album/0V83AYZQaHZLyc8Ej57Den"
@@ -517,7 +537,7 @@
       "url": "https://open.spotify.com/track/43Fe7HmRD4htXBxcRfBMzS"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Lykke til pappa",
         "url": "https://open.spotify.com/album/1C7ut96iQoRm9adHiyukPU"
@@ -537,7 +557,7 @@
       "url": "https://open.spotify.com/track/2i8HqCbclrZUaN1PexNjy9"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Never have I ever",
         "url": "https://open.spotify.com/album/4PjHE0kHGMXGfzqHUnevHg"
@@ -557,7 +577,7 @@
       "url": "https://open.spotify.com/track/0IcgxTESfN2LKZZC7l6Mw4"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Te de som elske han",
         "url": "https://open.spotify.com/album/1nHC4BaFk2wEFF8IQ87Rru"
@@ -577,7 +597,7 @@
       "url": "https://open.spotify.com/track/71v24NBD6unbjT9OHVytA9"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Den fyrste song",
         "url": "https://open.spotify.com/album/0RBVczdKOQDzjsACUDyFQZ"
@@ -601,7 +621,7 @@
       "url": "https://open.spotify.com/track/5xoqK8RYBrJ9EQQXY4H3Jq"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Til ungdommen",
         "url": "https://open.spotify.com/album/1J1JmjaTOxnrlVfHj7J5zO"
@@ -621,7 +641,7 @@
       "url": "https://open.spotify.com/track/3mh1oYBAQy657NrVLONKlg"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Sommernatta",
         "url": "https://open.spotify.com/album/3sCT7fDeGQbQLh1koh7TWJ"
@@ -641,7 +661,7 @@
       "url": "https://open.spotify.com/track/14cXhnFvaND0EEDvbY7Eca"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Sangen om mitt liv",
         "url": "https://open.spotify.com/album/3OKGnCF3g5dZm2pFyuNEZ4"
@@ -661,7 +681,7 @@
       "url": "https://open.spotify.com/track/69H8Kl2QCwPudogzvHLtjq"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Lommeringe (feat. Emma Steinbakken)",
         "url": "https://open.spotify.com/album/0BPKNoGYFszX7D6whMtZMO"
@@ -685,7 +705,7 @@
       "url": "https://open.spotify.com/track/3Uu2LAOqiEG3ydnTYT4Y6l"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Plystre p\u00e5 d\u00e6",
         "url": "https://open.spotify.com/album/2WxhlCr2Yh9LbDQzGGUaMe"
@@ -705,7 +725,7 @@
       "url": "https://open.spotify.com/track/2tm21APvsWvg2oR9lIsapD"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Girls",
         "url": "https://open.spotify.com/album/3Avkrb1LbfKqn8dBYeeI57"
@@ -725,7 +745,7 @@
       "url": "https://open.spotify.com/track/0yAKQvJ6z7qAEuUZCcGjyX"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Elektrisk",
         "url": "https://open.spotify.com/album/40IR6P8ox7OUd6MK1uciEE"
@@ -749,7 +769,7 @@
       "url": "https://open.spotify.com/track/0mQOTQHZ64Xojgf7ypkrKh"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "When all the lights go out",
         "url": "https://open.spotify.com/album/5TdzymnQ4Rsx3bzSyHbcca"
@@ -769,7 +789,7 @@
       "url": "https://open.spotify.com/track/6Dr15t2VHlpQDyfySJdvcx"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Uforgl\u00f8ymeleg",
         "url": "https://open.spotify.com/album/6lkofj2lqubxYCkbMjuawi"
@@ -789,7 +809,7 @@
       "url": "https://open.spotify.com/track/04oAUrZcBoWjgcHu5UU462"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Under v\u00e5re laken",
         "url": "https://open.spotify.com/album/5yODFEPfLq1PmKRuNwyAQ3"
@@ -809,7 +829,7 @@
       "url": "https://open.spotify.com/track/4sMY1lEwenHvbSuE8HkTQM"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Vi trenger ikke preke om det",
         "url": "https://open.spotify.com/album/3qQRUvBOhiJbCl5bbMYa0u"
@@ -829,7 +849,7 @@
       "url": "https://open.spotify.com/track/6iRNwzuscGYPlTlmUoeFbp"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Ta meg tilbake",
         "url": "https://open.spotify.com/album/4MEv4WVjc2R9bbnfUBOdXu"
@@ -849,7 +869,7 @@
       "url": "https://open.spotify.com/track/1GHQGB1flCcYhEHFi2rls9"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Ust\u00f8 grunn",
         "url": "https://open.spotify.com/album/2hiHbCiwFtDWIe0imwEDb0"
@@ -873,7 +893,7 @@
       "url": "https://open.spotify.com/track/1mYopdmy5HldMIsTRa9DLL"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Hun er min",
         "url": "https://open.spotify.com/album/1cfv2DweUnm6xq5upPQe6s"
@@ -893,7 +913,7 @@
       "url": "https://open.spotify.com/track/2KTDmyM03kIcL8MwGBS1FY"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Du e alt",
         "url": "https://open.spotify.com/album/1aPSvlsvzK5SS25EEGvYP0"
@@ -913,7 +933,7 @@
       "url": "https://open.spotify.com/track/7jZGOiZmOe82oivSkLcGin"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Viss ein song kan gje meg deg",
         "url": "https://open.spotify.com/album/1rxPhA1N3aEcKUj3A4rZKG"
@@ -933,7 +953,7 @@
       "url": "https://open.spotify.com/track/4Bu9bJgLS4TgR2Y9VQdbIX"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Baby, du er r\u00e5!",
         "url": "https://open.spotify.com/album/6yFNlkxfGaZSMGEttBWmD7"
@@ -957,7 +977,7 @@
       "url": "https://open.spotify.com/track/5pD6vZ2GG9ulDChjwwp8Hv"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Uerstattele",
         "url": "https://open.spotify.com/album/2ovPIfRdXrUfbCKPFL4Gty"
@@ -977,7 +997,7 @@
       "url": "https://open.spotify.com/track/7mwffCXSs61cYihxgqO04h"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Nattevandrer",
         "url": "https://open.spotify.com/album/50XbfGzYLQj1OrYO4fUJwj"
@@ -997,7 +1017,7 @@
       "url": "https://open.spotify.com/track/1QhuOdVg9DkGWndOn8A7CU"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "H\u00f8gdeskrekk",
         "url": "https://open.spotify.com/album/2GAbhvewsQdyX1Dvzx820c"
@@ -1021,7 +1041,7 @@
       "url": "https://open.spotify.com/track/5wdHTsCK5pihHOJn18dA9v"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Yum yum",
         "url": "https://open.spotify.com/album/6QLVKdya0mGoJIVtkSwy1H"
@@ -1041,7 +1061,7 @@
       "url": "https://open.spotify.com/track/5c9osogORn66Or8bMSgrDF"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "When Susannah cries",
         "url": "https://open.spotify.com/album/3dIQebw8wnJYoaxvJcxVmX"
@@ -1061,7 +1081,7 @@
       "url": "https://open.spotify.com/track/2wfBGlWqlk4gOjsQEk32Ue"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Friskis",
         "url": "https://open.spotify.com/album/34GDL15iOZdbCknRQjgpGu"
@@ -1085,7 +1105,7 @@
       "url": "https://open.spotify.com/track/7v9T6N0q35ZwpqdN7Ln2xs"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Matters",
         "url": "https://open.spotify.com/album/1ZPosSa7xr3XB2LfiSD6LM"
@@ -1109,7 +1129,7 @@
       "url": "https://open.spotify.com/track/3IfRPSK5GjUjRoo00THzAB"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "555",
         "url": "https://open.spotify.com/album/3Z1oqJEL9YE5jqXgDozPhL"
@@ -1129,7 +1149,7 @@
       "url": "https://open.spotify.com/track/4d6W8hgX7Iyu3OUogH6OxL"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Hver Gang Vi M\u00f8tes 2025",
         "url": "https://open.spotify.com/album/42v2XAaRLJFLdZVJ7ZVqFF"
@@ -1153,7 +1173,7 @@
       "url": "https://open.spotify.com/track/0R0PbOdxhPlCXCpQuvb6uE"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Amelia",
         "url": "https://open.spotify.com/album/6SC3GZOStWXbZ2eUOpr9F9"
@@ -1177,7 +1197,7 @@
       "url": "https://open.spotify.com/track/1sG0eTEPInXcVFwT4s5i15"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Hver Gang Vi M\u00f8tes 2025",
         "url": "https://open.spotify.com/album/42v2XAaRLJFLdZVJ7ZVqFF"
@@ -1205,7 +1225,7 @@
       "url": "https://open.spotify.com/track/2vwdl6l3nyXtqZAEFT5Zvx"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Null Kj\u00e6rlighet",
         "url": "https://open.spotify.com/album/2a0kPgdKYR4pFT3aWQaF0B"
@@ -1229,7 +1249,7 @@
       "url": "https://open.spotify.com/track/2QzYSpruQQXyO7lEf0bVhy"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Nanana",
         "url": "https://open.spotify.com/album/6eWJBjH4era5edw2r5XmlL"
@@ -1249,7 +1269,7 @@
       "url": "https://open.spotify.com/track/5x1Hh2KQ8qXYxxSHC6ATAG"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Danser p\u00e5 bordet",
         "url": "https://open.spotify.com/album/4MCttrnRvMsL5foWoQaJC1"
@@ -1273,7 +1293,7 @@
       "url": "https://open.spotify.com/track/1YF8Pt1PFwpfxdZN93ZU1H"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Fredag",
         "url": "https://open.spotify.com/album/079erPos4o37SKrV4UM1HV"
@@ -1297,7 +1317,7 @@
       "url": "https://open.spotify.com/track/2NWA7Klgmi0FCxuoEdkGz3"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "God Morgen",
         "url": "https://open.spotify.com/album/4kNtCWLFDsDLghPT97tndQ"
@@ -1317,7 +1337,7 @@
       "url": "https://open.spotify.com/track/5LKdZiz1TDHGarVoQa1RTX"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Spor i sn\u00f8",
         "url": "https://open.spotify.com/album/5ALVZSAv6BgrsAJNLvkfbV"
@@ -1337,7 +1357,7 @@
       "url": "https://open.spotify.com/track/00Hpn2m6O7fInTduN987Zc"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Hver Gang Vi M\u00f8tes 2025",
         "url": "https://open.spotify.com/album/6ZPSo0xF2xo2gQY5Tcz0xk"
@@ -1357,7 +1377,7 @@
       "url": "https://open.spotify.com/track/1vCGSR1n81hoPBkePWrAes"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "F\u00e5 det p\u00e5",
         "url": "https://open.spotify.com/album/3Uo9CGyJAC7gjPRRY0zJGN"
@@ -1381,7 +1401,7 @@
       "url": "https://open.spotify.com/track/7b2BJHw0HsBBHdojXWe4fA"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "TADA",
         "url": "https://open.spotify.com/album/5bcYtBBHD1JCyA0917pMyq"
@@ -1401,7 +1421,7 @@
       "url": "https://open.spotify.com/track/4UclS2WokoJhnIaT3SCfRL"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Tre sekunder",
         "url": "https://open.spotify.com/album/2g0g5FYPXxR7JyaiMLnLNd"
@@ -1421,7 +1441,7 @@
       "url": "https://open.spotify.com/track/0fTxxdkg78QdFn0jkJBt7x"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Badebussen",
         "url": "https://open.spotify.com/album/3EmJ7JUoTy85Ah0ITqQ7UX"
@@ -1441,7 +1461,7 @@
       "url": "https://open.spotify.com/track/1Ajp5nOYezdcpx3e8CfzMl"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Havanna",
         "url": "https://open.spotify.com/album/4rS0WAS2WwEHoCRVeyDxkc"
@@ -1461,7 +1481,7 @@
       "url": "https://open.spotify.com/track/3JbeuZeZh6yHtE5liAMFsj"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Let Me Be",
         "url": "https://open.spotify.com/album/59rjWQLgoihgWak7Z70eMT"
@@ -1481,7 +1501,7 @@
       "url": "https://open.spotify.com/track/0ng3CDiY5WsuEYeL6JdK4U"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Psykisk kan du vera sj\u00f8l",
         "url": "https://open.spotify.com/album/3EpKSKOsA7gTAP0hy8Bxdo"
@@ -1501,7 +1521,7 @@
       "url": "https://open.spotify.com/track/11tCPP5TnSjQWe6ndYKlN2"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Romantisk",
         "url": "https://open.spotify.com/album/04g7KW4YyGi4JWaGtTnVbB"
@@ -1521,7 +1541,7 @@
       "url": "https://open.spotify.com/track/7mhql4UsUdJ3RJCoWbw054"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Tack",
         "url": "https://open.spotify.com/album/5IvAzWhddiBe5jFyQMMJp6"
@@ -1541,7 +1561,7 @@
       "url": "https://open.spotify.com/track/6WxzNCGj1WjwLKw1RZmWDX"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Sweet Harmony (S\u00f8t Harmoni)",
         "url": "https://open.spotify.com/album/5Da6QujiR3FUBdHHbwXTar"
@@ -1561,7 +1581,7 @@
       "url": "https://open.spotify.com/track/6851aJGHb4LRXZLMjCmTWm"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "The Best Of Men",
         "url": "https://open.spotify.com/album/3jQw3KlboCj36zjqMqe38K"
@@ -1581,7 +1601,7 @@
       "url": "https://open.spotify.com/track/0PZxRuPaPAZ93Xy5iStNiA"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Trenger deg n\u00e5",
         "url": "https://open.spotify.com/album/6B4xiyhjwsecreFUGVTVPp"
@@ -1601,7 +1621,7 @@
       "url": "https://open.spotify.com/track/1Uf6LuByMK1hAooNIWGfnx"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Running Out",
         "url": "https://open.spotify.com/album/7oI2MpU23gi49Ph6EOiWqT"
@@ -1621,7 +1641,7 @@
       "url": "https://open.spotify.com/track/5v2SfybFL0ZkYcPOR5WmbC"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "It's Ok If You Forget Me",
         "url": "https://open.spotify.com/album/5gojU2qbIqKDBO7L1Q8OOG"
@@ -1645,7 +1665,7 @@
       "url": "https://open.spotify.com/track/61g5DDHobx9aPCBsKgKiqP"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "N\u00e4r flingor sm\u00e4lter (Home Is Where The Heart Is)",
         "url": "https://open.spotify.com/album/1CsVZnEF93b6paVlXaJYlu"
@@ -1665,7 +1685,7 @@
       "url": "https://open.spotify.com/track/0R8WTdlOw6nj5uOfWbUPzs"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Om det brenn",
         "url": "https://open.spotify.com/album/1bnCMiI7ItAop5zr8IsYPa"
@@ -1685,7 +1705,7 @@
       "url": "https://open.spotify.com/track/0BIHeQUSZxPAax9tW7RYOt"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Berre ein gut",
         "url": "https://open.spotify.com/album/25OA9n2LBidYGODhrDucNU"
@@ -1705,7 +1725,7 @@
       "url": "https://open.spotify.com/track/7hDjwHEudXcfgskoZXUiMO"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "F\u00f8lelser",
         "url": "https://open.spotify.com/album/4tOf1m1lthgxbc4dw3e5Hm"
@@ -1725,7 +1745,7 @@
       "url": "https://open.spotify.com/track/2k99mwxVgN8hpcVx6OWhRf"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "A Lovestory",
         "url": "https://open.spotify.com/album/42ADiGXcG2hT5peZ2R5AMT"
@@ -1749,7 +1769,7 @@
       "url": "https://open.spotify.com/track/468eI0Pa2pHWH99czCghAU"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "One Day You\u00b4ll Dance For Me, New York City",
         "url": "https://open.spotify.com/album/73cI9NfBju6sZU3JYuXODE"
@@ -1769,7 +1789,7 @@
       "url": "https://open.spotify.com/track/78Tl4mJ6HZd2dQqyS91MqG"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Zoe",
         "url": "https://open.spotify.com/album/10BtiylTakTRu7lTKhMJQ9"
@@ -1789,7 +1809,7 @@
       "url": "https://open.spotify.com/track/4ZuXd4UOTvZcnxnK7HK0dz"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "N\u00e5de",
         "url": "https://open.spotify.com/album/1SyAaDEjU3XsYGsvh3GH00"
@@ -1809,7 +1829,7 @@
       "url": "https://open.spotify.com/track/4B0evgCHWmFmtRkC0T5dmk"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "La den mannen vere",
         "url": "https://open.spotify.com/album/4fZD65Zw7QYGZwm96ALmS4"
@@ -1829,7 +1849,7 @@
       "url": "https://open.spotify.com/track/3gwOlol1hbBGAFSExWART8"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Elven (feat. Aksel Hennie & Beharie)",
         "url": "https://open.spotify.com/album/5gkjyqbKfaDBRMcPr666zo"
@@ -1857,7 +1877,7 @@
       "url": "https://open.spotify.com/track/0mPg11BKNCsRmqzGgaqJ8Q"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Det regner i Oslo",
         "url": "https://open.spotify.com/album/74qzyTE1SzN1qZ9vY1n3ao"
@@ -1877,7 +1897,7 @@
       "url": "https://open.spotify.com/track/2miHLrDMptHROYGC3sVXnV"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Fanga av ein stormvind",
         "url": "https://open.spotify.com/album/51lc3okbmpe46ai4DvDUx8"
@@ -1897,7 +1917,7 @@
       "url": "https://open.spotify.com/track/0GssNPAI7NSbi1aaThO3EX"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Stranger (Fr\u00e4mling)",
         "url": "https://open.spotify.com/album/0lDM38Qyjopsv3lOpZkEvS"
@@ -1917,7 +1937,7 @@
       "url": "https://open.spotify.com/track/243FerCOZsAHKGa7nMR0W4"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Evighet (feat. Molly Hammar)",
         "url": "https://open.spotify.com/album/4kpBAjYFH85VWZHJ3jMxk0"
@@ -1941,7 +1961,7 @@
       "url": "https://open.spotify.com/track/0dlKJgfewt5XU5ucn9VCFP"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Alt kjem til g\u00e5 bra, mamma",
         "url": "https://open.spotify.com/album/2VaPZrOkBYkJxnop4GbRws"
@@ -1961,7 +1981,7 @@
       "url": "https://open.spotify.com/track/2BUfpotqAMeEr9zzNJBx8l"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Strongest",
         "url": "https://open.spotify.com/album/62DTmx7xvlkFEMvVfVtlzT"
@@ -1981,7 +2001,7 @@
       "url": "https://open.spotify.com/track/7nW7RLKOCwcVVCbmc1LQ54"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Symfoni",
         "url": "https://open.spotify.com/album/40hzqWmvHErhUvmmwotefC"
@@ -2001,7 +2021,7 @@
       "url": "https://open.spotify.com/track/644tsD8rIbhCmxsR0pcvg4"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Min far",
         "url": "https://open.spotify.com/album/6vdmOcvEwbtCjPdNjxFgqp"
@@ -2021,7 +2041,7 @@
       "url": "https://open.spotify.com/track/7KEugV5PnAd0W25nxNgmkW"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Bygdegut (her er eg)",
         "url": "https://open.spotify.com/album/0TiVDDgfK4JpMZaBlwYlrP"
@@ -2041,7 +2061,7 @@
       "url": "https://open.spotify.com/track/5t4O0SahpSw7pavJBwGEC5"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Mamma (feat. Bendik)",
         "url": "https://open.spotify.com/album/2qO2iR5WHZIfy1aJxxaN2p"
@@ -2065,7 +2085,7 @@
       "url": "https://open.spotify.com/track/3E6oZPxi2LNEvXXOkfSJaP"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Kor langt vil du g\u00e5",
         "url": "https://open.spotify.com/album/7LmtN5zFdhpWQICfeZLmno"
@@ -2085,7 +2105,7 @@
       "url": "https://open.spotify.com/track/317Z7s4VTuuveubdV1HJEw"
     },
     {
-      "added_at": "2026-02-19 23:00:45",
+      "added_at": "2026-12-18 07:00:23",
       "album": {
         "name": "Brand New Heart",
         "url": "https://open.spotify.com/album/5Oi1AiUIVcU5iPXyyifx4n"
@@ -2105,6 +2125,6 @@
       "url": "https://open.spotify.com/track/2V1YPgANv85At2U9ZK6dpT"
     }
   ],
-  "unique_name": "Hver gang vi m\u00f8tes 2026",
+  "unique_name": "Hver gang vi m\u00f8tes 2027",
   "url": "https://open.spotify.com/playlist/37i9dQZF1DX1wN04stbxdr"
 }

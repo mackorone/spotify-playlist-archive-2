@@ -4,7 +4,7 @@
 
 > All the best in new and classic Christmas Pop! Cover: Ariana Grande
 
-318 songs - 17 hr 26 min
+320 songs - 17 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [All I Want for Christmas Is You](https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn) | [Mariah Carey](https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ) | [Merry Christmas](https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN) | 4:01 | 2021-12-24 |  |
 | [All I Want for Christmas Is You](https://open.spotify.com/track/5jfp1SOlHfDmkAhaclif6A) | [Patrick Droney](https://open.spotify.com/artist/78Rk1F0jGdipWWfrhyWwt3) | [All I Want for Christmas Is You](https://open.spotify.com/album/3lk74ZQt2hNBpF90tAR9Ss) | 3:38 | 2021-12-24 | 2022-10-26 |
 | [All I Want For Christmas Is You \(SuperFestive!\) Duet with Mariah Carey](https://open.spotify.com/track/1IUtgwxLYzDVd41EgbKUjX) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s), [Mariah Carey](https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ) | [Under The Mistletoe \(Deluxe Edition\)](https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p) | 4:00 | 2021-12-24 | 2022-10-26 |
+| [All You Want for Christmas is Me](https://open.spotify.com/track/6f3Fxckl4Nucl8xiMNYRnB) | [Hilary Duff](https://open.spotify.com/artist/2S9W9aSAd7e5mp8WqWxN2h) | [Holiday Things](https://open.spotify.com/album/7yZWl9QHkgX2jntmJAAyst) | 3:34 | 2026-12-18 |  |
 | [Also It's Christmas](https://open.spotify.com/track/4pyDAtf3qYZAX0Eu7o3aQe) | [Matt Rogers](https://open.spotify.com/artist/437cckneXTy4cj15iUWAVZ) | [Also It’s Christmas](https://open.spotify.com/album/1e8C8bsdMow7SMIRbSsnze) | 3:26 | 2023-10-27 | 2023-11-04 |
 | [Angels We Have Heard On High \- Recorded At Electric Lady Studios NYC](https://open.spotify.com/track/3mORNTAlAguOAiP7Habmo2) | [Tori Kelly](https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr) | [Angels We Have Heard On High \(Recorded At Electric Lady Studios NYC\)](https://open.spotify.com/album/0jYV35MYyEIRXCuZWKK3Mw) | 2:58 | 2021-12-24 | 2022-10-26 |
 | [Another Year](https://open.spotify.com/track/1OlYVHLE9GZ32CxmWVC0on) | [FINNEAS](https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX) | [Another Year](https://open.spotify.com/album/3quUqUaNPWnyz8Yzhmz4bn) | 4:16 | 2021-12-24 | 2025-11-08 |
@@ -169,6 +170,7 @@
 | [Kiss Me It's Christmas \(feat\. Ne\-Yo\)](https://open.spotify.com/track/1QaOGWzjEOhDHVAvgig22X) | [Leona Lewis](https://open.spotify.com/artist/5lKZWd6HiSCLfnDGrq9RAm), [Ne\-Yo](https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj) | [Kiss Me It's Christmas \(feat\. Ne\-Yo\)](https://open.spotify.com/album/3AsfhheJgqBEmYY5ar7lDQ) | 3:35 | 2021-12-24 | 2022-10-26 |
 | [Kissin' In The Cold](https://open.spotify.com/track/2nZq5WQOW4FEPxCVTdNGfB) | [JP Saxe](https://open.spotify.com/artist/66W9LaWS0DPdL7Sz8iYGYe), [Julia Michaels](https://open.spotify.com/artist/0ZED1XzwlLHW4ZaG4lOT6m) | [Kissin' In The Cold](https://open.spotify.com/album/1HsifiywuteSStUutGfkpO) | 3:44 | 2021-12-24 | 2025-09-06 |
 | [Kissing In the Cold \- Mistletoe Version](https://open.spotify.com/track/2TaQZIxvt9TVfNqXe5A1ae) | [Florrie](https://open.spotify.com/artist/2fkmfYw1KeOiDLA6MHDwU8) | [Kissing In the Cold \(Mistletoe Version\)](https://open.spotify.com/album/70bD1wKCGexlprV4huDo5M) | 4:01 | 2024-12-10 |  |
+| [Last Christmas](https://open.spotify.com/track/4uR2dgTCiFQUfL9iIM4YQa) | [Remi Wolf](https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d) | [Last Christmas / Winter Wonderland](https://open.spotify.com/album/4UvWqFOHO52TlLLEANkeqr) | 4:05 | 2026-12-18 |  |
 | [Last Christmas \- Remastered](https://open.spotify.com/track/6wn2nmFn3wDuiMldRiuRuL) | [Wham!](https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM) | [Twenty Five](https://open.spotify.com/album/5HaOXSCK1IlwzV4ve7CUKY) | 4:27 | 2021-12-24 |  |
 | [Let It Snow](https://open.spotify.com/track/67ysoHKWwlQXSaqxefj0Ey) | [Gwen Stefani](https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP) | [You Make It Feel Like Christmas](https://open.spotify.com/album/58qdMDlJaZBYleY7Bf0gNc) | 2:13 | 2021-12-24 | 2022-12-08 |
 | [Let It Snow \(with Babyface\)](https://open.spotify.com/track/3BhlC2eX8obANfmLEwo1ia) | [Tori Kelly](https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr), [Babyface](https://open.spotify.com/artist/3aVoqlJOYx31lH1gibGDt3) | [Let It Snow \(with Babyface\)](https://open.spotify.com/album/0mGgMEeDac12bcX7XwkH4M) | 1:58 | 2021-12-24 | 2025-11-08 |

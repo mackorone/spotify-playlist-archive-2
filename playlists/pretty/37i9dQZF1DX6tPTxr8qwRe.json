@@ -1,12 +1,12 @@
 {
   "description": "sweet. sharp. unbothered - Ella Red on the cover",
-  "num_followers": 522310,
+  "num_followers": 522313,
   "original_name": "SALT",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAdcr6480cqIUwiHvSB689D6GJdi",
+  "snapshot_id": "AAAAAKWlhRqzdTvlqy7Y3ndG8q06b3NK",
   "tracks": [
     {
       "added_at": "2026-12-11 05:01:37",
@@ -23,6 +23,50 @@
       "duration_ms": 188571,
       "name": "Monochrome",
       "url": "https://open.spotify.com/track/3XsSIaQMYMlTTBZKO3cO3d"
+    },
+    {
+      "added_at": "2026-12-18 07:48:57",
+      "album": {
+        "name": "Dogfight",
+        "url": "https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej"
+      },
+      "artists": [
+        {
+          "name": "Carrie Okay",
+          "url": "https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT"
+        },
+        {
+          "name": "salem ilese",
+          "url": "https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT"
+        },
+        {
+          "name": "Alna",
+          "url": "https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f"
+        },
+        {
+          "name": "L\u00d8L\u00d8",
+          "url": "https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0"
+        }
+      ],
+      "duration_ms": 149634,
+      "name": "Dogfight",
+      "url": "https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl"
+    },
+    {
+      "added_at": "2026-12-18 07:48:57",
+      "album": {
+        "name": "Cigarette Daydreams",
+        "url": "https://open.spotify.com/album/2SzuXWVRNbWxMWIOOiVMNi"
+      },
+      "artists": [
+        {
+          "name": "colby!",
+          "url": "https://open.spotify.com/artist/7hIwzGVyJCBJqYust8VyDl"
+        }
+      ],
+      "duration_ms": 209502,
+      "name": "Cigarette Daydreams",
+      "url": "https://open.spotify.com/track/6vG2jwdsDUIg3S0jxSYrG5"
     },
     {
       "added_at": "2026-11-27 05:01:03",
@@ -805,22 +849,6 @@
       "url": "https://open.spotify.com/track/4EvIeYaNzKCIGLGic8lEB3"
     },
     {
-      "added_at": "2026-09-25 04:03:24",
-      "album": {
-        "name": "I Don't Have Any Problems",
-        "url": "https://open.spotify.com/album/0U4GusNemic0pIDqPiFmuj"
-      },
-      "artists": [
-        {
-          "name": "Olga Myko",
-          "url": "https://open.spotify.com/artist/2Qs6c7sk2XP8MONg0SjaGm"
-        }
-      ],
-      "duration_ms": 123493,
-      "name": "I Don't Have Any Problems",
-      "url": "https://open.spotify.com/track/28lnAZtEMdyBW3IWYsqko5"
-    },
-    {
       "added_at": "2026-10-02 04:00:40",
       "album": {
         "name": "Fall From Grace",
@@ -851,22 +879,6 @@
       "duration_ms": 221958,
       "name": "expectations",
       "url": "https://open.spotify.com/track/25nbeJzxF3dwvtTq57QKZi"
-    },
-    {
-      "added_at": "2026-09-18 04:09:00",
-      "album": {
-        "name": "Bender",
-        "url": "https://open.spotify.com/album/0s4rVGY7s4aqu4kNLKCAEJ"
-      },
-      "artists": [
-        {
-          "name": "UPSAHL",
-          "url": "https://open.spotify.com/artist/1294QqYm1VuxxjRiL9M0h9"
-        }
-      ],
-      "duration_ms": 130654,
-      "name": "Bender",
-      "url": "https://open.spotify.com/track/3lc0I6QEKB8BAp8342J8N6"
     }
   ],
   "unique_name": "SALT",

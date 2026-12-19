@@ -357,6 +357,24 @@
     },
     {
       "album": {
+        "name": "Through The Wall",
+        "url": "https://open.spotify.com/album/1vTquD47VNHtfuc5tVLI98"
+      },
+      "artists": [
+        {
+          "name": "Rochelle Jordan",
+          "url": "https://open.spotify.com/artist/3MM3uKNdJbvefUael12dl3"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240995,
+      "name": "Get It Off",
+      "url": "https://open.spotify.com/track/5Z63MPN61k8q1P1kNOZmiy"
+    },
+    {
+      "album": {
         "name": "1021",
         "url": "https://open.spotify.com/album/478zqPLfhIqeaB91EEnHLa"
       },
@@ -426,10 +444,32 @@
       ],
       "date_added": "2026-06-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 223921,
       "name": "Ladida",
       "url": "https://open.spotify.com/track/53v5RuuAux3F8anCHDNwXI"
+    },
+    {
+      "album": {
+        "name": "Through The Wall: Remix Anthology",
+        "url": "https://open.spotify.com/album/2YKSAuPjnadaT86xLZwmc2"
+      },
+      "artists": [
+        {
+          "name": "Rochelle Jordan",
+          "url": "https://open.spotify.com/artist/3MM3uKNdJbvefUael12dl3"
+        },
+        {
+          "name": "Todd Edwards",
+          "url": "https://open.spotify.com/artist/6MFopqejpmTUUZlcRmGzgg"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185016,
+      "name": "Ladida - Todd Edwards Remix",
+      "url": "https://open.spotify.com/track/4xja31reV2ySy34xbKvn2K"
     },
     {
       "album": {
@@ -1016,6 +1056,28 @@
       "duration_ms": 267293,
       "name": "TTW - Kaytranada Remix",
       "url": "https://open.spotify.com/track/18rZ6reSIBiaJNSe8ZGOmy"
+    },
+    {
+      "album": {
+        "name": "What You Done",
+        "url": "https://open.spotify.com/album/0bWO6qiibVZOcrgCpv5jpK"
+      },
+      "artists": [
+        {
+          "name": "Rochelle Jordan",
+          "url": "https://open.spotify.com/artist/3MM3uKNdJbvefUael12dl3"
+        },
+        {
+          "name": "Keys N Krates",
+          "url": "https://open.spotify.com/artist/6c1pBXHYjFcGQQNO5MMsdd"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174048,
+      "name": "What You Done",
+      "url": "https://open.spotify.com/track/1I4gSICudgnXha76HvGORM"
     },
     {
       "album": {

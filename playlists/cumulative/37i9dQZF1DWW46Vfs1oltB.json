@@ -8655,6 +8655,24 @@
     },
     {
       "album": {
+        "name": "OMO SANZA LETTERE",
+        "url": "https://open.spotify.com/album/6vNEKRdD0A1r4HrgjvJtBA"
+      },
+      "artists": [
+        {
+          "name": "OSUN",
+          "url": "https://open.spotify.com/artist/5B0qfgiKQ1593oBKreR5Fb"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260857,
+      "name": "DARE TO DREAM",
+      "url": "https://open.spotify.com/track/3vZwBlDVQjQUhm8S2oEbxz"
+    },
+    {
+      "album": {
         "name": "TO DIE FOR",
         "url": "https://open.spotify.com/album/20eYi4s2pkBv0GGp42sCHK"
       },
@@ -20066,7 +20084,7 @@
       ],
       "date_added": "2022-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 4649,
       "name": "KrOWN - Choiza of Dynamic Duo",
       "url": "https://open.spotify.com/track/74KUxRJj4MnfEA0HYniXI0"
@@ -20084,7 +20102,7 @@
       ],
       "date_added": "2022-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 3002,
       "name": "KrOWN - Gaeko of Dynamic Duo",
       "url": "https://open.spotify.com/track/07WKwqwNf51FnsJdDNkKtV"
@@ -20210,7 +20228,7 @@
       ],
       "date_added": "2023-07-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 2500,
       "name": "KrOWN_Beenzino",
       "url": "https://open.spotify.com/track/4slPMG63XcpWAOjUx8Ip8d"
@@ -20246,7 +20264,7 @@
       ],
       "date_added": "2026-04-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 3000,
       "name": "KrOWN_Crush",
       "url": "https://open.spotify.com/track/015okEHQkNmllsmMLLbcVm"
@@ -20282,7 +20300,7 @@
       ],
       "date_added": "2026-03-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 2437,
       "name": "KrOWN_Hukky Shibaseki",
       "url": "https://open.spotify.com/track/1v9sbpG4oilGs1RHoY1Mul"
@@ -20318,7 +20336,7 @@
       ],
       "date_added": "2022-12-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 1500,
       "name": "KrOWN_Jay Park",
       "url": "https://open.spotify.com/track/4eag7riq6HCiMUNX3B8jL4"
@@ -20336,7 +20354,7 @@
       ],
       "date_added": "2026-03-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 2333,
       "name": "KrOWN_Lil Moshpit",
       "url": "https://open.spotify.com/track/0flI6zGlmam9RDZ7mRZMPj"
@@ -20408,7 +20426,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 2082,
       "name": "KrOWN_pH-1",
       "url": "https://open.spotify.com/track/2bBzD97St8k4eZnyqc3lrT"
@@ -20444,7 +20462,7 @@
       ],
       "date_added": "2022-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 1484,
       "name": "KrOWN_The Queitt",
       "url": "https://open.spotify.com/track/1kiXwsc9Cin8qkwAIoDEI3"
@@ -20498,7 +20516,7 @@
       ],
       "date_added": "2026-04-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 1458,
       "name": "KrOWN_ZICO",
       "url": "https://open.spotify.com/track/1vvFhj3WfJYm5pJ2ZaxceL"

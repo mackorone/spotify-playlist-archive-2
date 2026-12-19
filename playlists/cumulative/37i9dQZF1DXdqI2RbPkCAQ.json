@@ -677,6 +677,24 @@
     },
     {
       "album": {
+        "name": "Don't This",
+        "url": "https://open.spotify.com/album/7lKcEQSrfA82wrb7TYnDGZ"
+      },
+      "artists": [
+        {
+          "name": "Fairtone",
+          "url": "https://open.spotify.com/artist/0Bh7L2W2RK4tgULqAFGGJ2"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 399344,
+      "name": "Don't This",
+      "url": "https://open.spotify.com/track/26bMfu9JPgKIkVYJbaEZM7"
+    },
+    {
+      "album": {
         "name": "Drop Your Weapons",
         "url": "https://open.spotify.com/album/47oHKjYm17lvSYHEDDXfhe"
       },
@@ -816,7 +834,7 @@
       ],
       "date_added": "2026-01-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 151475,
       "name": "Elegibo",
       "url": "https://open.spotify.com/track/3IugKG1BvQJTnK9KviDdpV"
@@ -1594,7 +1612,7 @@
       ],
       "date_added": "2025-06-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 344000,
       "name": "Les Gout",
       "url": "https://open.spotify.com/track/0ko0sZ5hNieT3LRq2lOGl3"
@@ -1680,7 +1698,7 @@
       ],
       "date_added": "2025-06-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 193278,
       "name": "Lioness - Francis Mercier Remix",
       "url": "https://open.spotify.com/track/6TgpTpkYneftsKfovhWQiq"
@@ -2941,6 +2959,32 @@
     },
     {
       "album": {
+        "name": "Stay With Energy",
+        "url": "https://open.spotify.com/album/5k75ruVwvrcOTeDMPq5Jzs"
+      },
+      "artists": [
+        {
+          "name": "Eran Hersh",
+          "url": "https://open.spotify.com/artist/5cqctR1IEdc11lN3KEmoGW"
+        },
+        {
+          "name": "ROYO",
+          "url": "https://open.spotify.com/artist/1xCNlcQoMBzY2qtsrtWFtn"
+        },
+        {
+          "name": "Vox (IL)",
+          "url": "https://open.spotify.com/artist/2ntXbzapNg5DF4yYNx1rnT"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178560,
+      "name": "Stay With Energy",
+      "url": "https://open.spotify.com/track/5TLERcIBLj5OKZgKOXmrgu"
+    },
+    {
+      "album": {
         "name": "Stranger",
         "url": "https://open.spotify.com/album/6v3AzcwtGZjSuAfBJOMTMB"
       },
@@ -3634,6 +3678,24 @@
       "duration_ms": 208524,
       "name": "You & Me - Rivo Remix",
       "url": "https://open.spotify.com/track/0xoYZ45fgTfyQYREZPN7Sa"
+    },
+    {
+      "album": {
+        "name": "You and Me",
+        "url": "https://open.spotify.com/album/4hvzzf4TweHh5zpHjBB4Ip"
+      },
+      "artists": [
+        {
+          "name": "Ivar",
+          "url": "https://open.spotify.com/artist/5LaPbsZJpJ3cKMp93ncpfs"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237309,
+      "name": "You and Me",
+      "url": "https://open.spotify.com/track/5mpc2DlAf040MafOyZ8P7d"
     },
     {
       "album": {

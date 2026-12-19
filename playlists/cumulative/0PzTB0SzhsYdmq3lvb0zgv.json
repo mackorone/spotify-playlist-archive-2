@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-07-20",
-  "description": "Chill acoustic, mellow pop and singer-songwriter music for focus, relaxation, studying and working. Coffee house vibes and calm background music for a cozy caf\u00e9 or lounge mood || Rustige achtergrond afspeellijst voor ontspanning, studeren en werken, met ontspannen muziek voor een koffie tent sfeer.",
+  "description": "Chill acoustic, mellow pop and singer-songwriter music for focus, relaxation, studying and working. Coffee vibes and calm background music for a cozy caf\u00e9 or lounge mood || Rustige achtergrond afspeellijst voor ontspanning, studeren en werken, met ontspannen muziek voor een koffie tent sfeer. Kerst",
   "name": "Coffee house | Koffie & Chill",
   "tracks": [
     {
@@ -3999,6 +3999,24 @@
     },
     {
       "album": {
+        "name": "hate this city / goodbye to love",
+        "url": "https://open.spotify.com/album/16f4kPye4DqVOV845G8cc8"
+      },
+      "artists": [
+        {
+          "name": "Rex Orange County",
+          "url": "https://open.spotify.com/artist/7pbDxGE6nQSZVfiFdq9lOL"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206099,
+      "name": "hate this city",
+      "url": "https://open.spotify.com/track/17dAvJIP2mhOFrda7qpNxy"
+    },
+    {
+      "album": {
         "name": "He Loves Us Both (feat. H.E.R.)",
         "url": "https://open.spotify.com/album/0x1tZBPycC2BPbosebRSr5"
       },
@@ -4166,6 +4184,28 @@
       "duration_ms": 189563,
       "name": "Hello My Old Lover",
       "url": "https://open.spotify.com/track/2ZMetkVW6HlEE5T0Paei2Z"
+    },
+    {
+      "album": {
+        "name": "Forever Young",
+        "url": "https://open.spotify.com/album/3M5nckC9bQo1qV3C968bgL"
+      },
+      "artists": [
+        {
+          "name": "Ruel",
+          "url": "https://open.spotify.com/artist/5xkAtLTf309LAGZTbvULBn"
+        },
+        {
+          "name": "War Child Australia",
+          "url": "https://open.spotify.com/artist/6sUxWZARLpqGR29ZgdmYOr"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155304,
+      "name": "Helplessly Hoping",
+      "url": "https://open.spotify.com/track/67sHJMGdzCQWluBzPw4bOp"
     },
     {
       "album": {

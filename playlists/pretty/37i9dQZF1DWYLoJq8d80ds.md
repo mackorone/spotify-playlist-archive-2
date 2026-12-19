@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYLoJq8d80ds.md) - [plain]
 
 > El campo suena fuerte\. Sumate a la fiesta\. Foto: Santhyago Rios
 
-[Spotify](https://open.spotify.com/user/spotify) - 71,147 likes - 47 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 71,177 likes - 47 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,4 +56,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYLoJq8d80ds.md) - [plain]
 | 46 | [De la Banda a Santiago](https://open.spotify.com/track/4bRwYTLSLJY8d4YLpERlNB) | [Los Umbides](https://open.spotify.com/artist/0DxbVzKVz8KcgfgkcvISlx), [Roxana Carabajal](https://open.spotify.com/artist/3XliglxGifK0IJjHPxo5MP) | [De la Banda a Santiago](https://open.spotify.com/album/0Zk9sKFgSwNKXGCp9Fj6ij) | 2:22 |
 | 47 | [León Herido](https://open.spotify.com/track/1NozLbd1xBSHigq4yWbrJi) | [Grupo Ternura](https://open.spotify.com/artist/1f8KqVQNiSJ95tiWLjTevq), [Chaqueño Palavecino](https://open.spotify.com/artist/1GlOpg3dPUft550esb82K3) | [TERNURA FOLK](https://open.spotify.com/album/6JltHrY2RjHdorEy3bFwye) | 3:56 |
 
-Snapshot ID: `AAAAAPoZLJa9MBFU0axC0klSbFq8rf91`
+Snapshot ID: `AAAAAIfHA8/vmn1+yZwlKxgsltS+kH08`

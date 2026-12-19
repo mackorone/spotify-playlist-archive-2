@@ -1,13 +1,29 @@
 {
   "description": "FurryRadio.com, furry music for furs, by furs.",
-  "num_followers": 1363,
+  "num_followers": 1364,
   "original_name": "FURRY RADIO",
   "owner": {
     "name": "Zunkz",
     "url": "https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya"
   },
-  "snapshot_id": "AAAGgDrIH7kR531r2/iyXuwMst7PXBpC",
+  "snapshot_id": "AAAGggPixfkEqsOyRPm85bYAsT2AAN5b",
   "tracks": [
+    {
+      "added_at": "2026-12-18 22:05:36",
+      "album": {
+        "name": "INTRASONA",
+        "url": "https://open.spotify.com/album/0LmrLfMdlB3GMHDL0A2A61"
+      },
+      "artists": [
+        {
+          "name": "Pent Up Pup",
+          "url": "https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy"
+        }
+      ],
+      "duration_ms": 480687,
+      "name": "UNVEILED",
+      "url": "https://open.spotify.com/track/0YqGLR9MOWVTkFbzx0GJhz"
+    },
     {
       "added_at": "2026-12-16 05:32:44",
       "album": {
@@ -7159,22 +7175,6 @@
       "duration_ms": 178773,
       "name": "Free Tonight",
       "url": "https://open.spotify.com/track/6Y0rTVgEHLbyv2LaFHMbHB"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "ROYALTY",
-        "url": "https://open.spotify.com/album/7x8QpxqMPfoN2rOYP50QGx"
-      },
-      "artists": [
-        {
-          "name": "Hi I'm Case",
-          "url": "https://open.spotify.com/artist/5KpXcJfw137FINbN6Ukcvt"
-        }
-      ],
-      "duration_ms": 185886,
-      "name": "ROYALTY",
-      "url": "https://open.spotify.com/track/7km3vpKM3z7Febi2p69ij3"
     },
     {
       "added_at": "2026-03-05 04:42:47",

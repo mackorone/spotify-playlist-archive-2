@@ -4,7 +4,7 @@
 
 > The hip\-hop playlist that's a whole mood\. Art By Laci Jordan; Cover: JT
 
-908 songs - 1 day 16 hr 10 min
+909 songs - 1 day 16 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -254,7 +254,7 @@
 | [Everybody \(feat\. Lil Uzi Vert\)](https://open.spotify.com/track/5ZJGv7aGdIr9IGpxzSG18T) | [Nicki Minaj](https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh), [Lil Uzi Vert](https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz) | [Pink Friday 2](https://open.spotify.com/album/2bYCNZfxZrTUv1CHXkz2d2) | 3:00 | 2023-12-15 | 2024-11-23 |
 | [Everybody Ate](https://open.spotify.com/track/2AOPRnFQGqUdtEvGuU7fGs) | [Cleotrapa](https://open.spotify.com/artist/7sgo4MkWeGVIuR6D4cO8oc), [Lay Bankz](https://open.spotify.com/artist/4OVbrPbhvK46A1uXTU1u5F) | [Everybody Ate](https://open.spotify.com/album/6rBBpdKbdlGhbXoaXP0FNi) | 1:52 | 2024-10-11 | 2024-10-26 |
 | [Everythang Pinka](https://open.spotify.com/track/7pbAF30G6MmDPjqV3mCoUX) | [Monaleo](https://open.spotify.com/artist/2sflbTtCirog5VxD6jPAfb), [Teezo Touchdown](https://open.spotify.com/artist/0fGcIStdT1OpFFhOC7Wp36) | [Everythang Pinka](https://open.spotify.com/album/3Jh6MpCzstaq4pO6INbIqo) | 2:48 | 2026-05-29 | 2026-08-01 |
-| [EXACTLY \(feat\. Breskii\)](https://open.spotify.com/track/5S9jJXM4gMP9PjK7pNIugf) | [Lakeyah](https://open.spotify.com/artist/77gMBvQ2frbQAPyCeoYGm7), [Breskii](https://open.spotify.com/artist/2wVt4s4eHizk62Er2CLunw) | [MORE MOTION](https://open.spotify.com/album/7ayNgjApAzGWGceNTPUktR) | 2:45 | 2026-11-27 |  |
+| [EXACTLY \(feat\. Breskii\)](https://open.spotify.com/track/5S9jJXM4gMP9PjK7pNIugf) | [Lakeyah](https://open.spotify.com/artist/77gMBvQ2frbQAPyCeoYGm7), [Breskii](https://open.spotify.com/artist/2wVt4s4eHizk62Er2CLunw) | [MORE MOTION](https://open.spotify.com/album/7ayNgjApAzGWGceNTPUktR) | 2:45 | 2026-11-27 | 2026-12-19 |
 | [Excuse Me](https://open.spotify.com/track/4mQUeilbMgGW7OEMYqEZga) | [Lola Brooke](https://open.spotify.com/artist/2Ggj5XNlIb4Lnbqe307FyB) | [iight bet!](https://open.spotify.com/album/7eeKZCUXa6fxPOCGaCPqfY) | 2:25 | 2025-11-14 | 2025-12-06 |
 | [Expensive \(feat\. Flo Milli\)](https://open.spotify.com/track/6J5arrQW3qOEccgueXbKn0) | [Maiya The Don](https://open.spotify.com/artist/6S6u5pS5ywg7rv50rhpobQ), [Flo Milli](https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd) | [Expensive \(feat\. Flo Milli\)](https://open.spotify.com/album/6D0hHu4IaCaVAxmfWE5D35) | 3:01 | 2024-05-03 | 2024-05-25 |
 | [Extra](https://open.spotify.com/track/4QoR7gJ9h4TAhkgCsK8pfK) | [Erica Banks](https://open.spotify.com/artist/2SXhbucehn00OBVKhzxDyM), [Big Boogie](https://open.spotify.com/artist/372IgXgnCt4wlfumrMTIOs) | [Extra](https://open.spotify.com/album/2TALbqpMCkY81EYSlzO3xo) | 2:51 | 2024-07-12 | 2024-10-12 |
@@ -599,7 +599,7 @@
 | [OMG](https://open.spotify.com/track/42T2BaO6UXxvyT2FDPkXIt) | [Lady Binladen](https://open.spotify.com/artist/7uhhz6hbxdJlbHIbmqvAAT), [FattMack](https://open.spotify.com/artist/3L9uBgjdSGghrzkEpr4Fy7) | [OMG](https://open.spotify.com/album/62vFdMrYoMoJsxb9LpcsqM) | 2:31 | 2026-11-20 | 2026-11-27 |
 | [ON HIS FACE](https://open.spotify.com/track/0ALw8nkxqSkFlOg8e0Obea) | [Erica Banks](https://open.spotify.com/artist/2SXhbucehn00OBVKhzxDyM) | [ON HIS FACE](https://open.spotify.com/album/0xDNc4c5mPWwqsytyUbxfZ) | 2:30 | 2024-06-21 | 2024-07-13 |
 | [On My Mama](https://open.spotify.com/track/1o8Z7GD1CeOaVBEyuzu4HO) | [Victoria Monét](https://open.spotify.com/artist/63XBtGSEZINSyXylZxEUbv) | [On My Mama](https://open.spotify.com/album/3KAqJe3dwWZFukNlOS6JXS) | 3:06 | 2023-06-23 | 2024-07-27 |
-| [On The Flo](https://open.spotify.com/track/3vLMcOpjB1CrgFi7PtVcJO) | [Luh Nae](https://open.spotify.com/artist/0BdeKVmnO8H0Y1vIvRjoK1), [KARRAHBOOO](https://open.spotify.com/artist/3vXXs7JjWfPO0YHhDnj4SP) | [On The Flo](https://open.spotify.com/album/1QsZfwuQ2facIZqujHYwls) | 2:45 | 2026-12-11 |  |
+| [On The Flo](https://open.spotify.com/track/3vLMcOpjB1CrgFi7PtVcJO) | [Luh Nae](https://open.spotify.com/artist/0BdeKVmnO8H0Y1vIvRjoK1), [KARRAHBOOO](https://open.spotify.com/artist/3vXXs7JjWfPO0YHhDnj4SP) | [On The Flo](https://open.spotify.com/album/1QsZfwuQ2facIZqujHYwls) | 2:45 | 2026-12-11 | 2026-12-19 |
 | [ON THE LOW](https://open.spotify.com/track/7JJsA3K4QxzK6SU3BRnvMd) | [Rico Nasty](https://open.spotify.com/artist/2OaHYHb2XcFPvqL3VsyPzU) | [ON THE LOW](https://open.spotify.com/album/3Zu1sBpLxNrYzEDAk6mEjN) | 2:16 | 2025-03-28 | 2025-04-12 |
 | [ONE THING](https://open.spotify.com/track/3EpMgxSOLZKW6mCCfERXcb) | [BIA](https://open.spotify.com/artist/6veh5zbFpm31XsPdjBgPER) | [ONE THING](https://open.spotify.com/album/4SpGTji6llKZtSiJ5aN90V) | 3:37 | 2025-07-18 | 2025-08-16 |
 | [Onnat](https://open.spotify.com/track/2QU9ZLNwjlFHvPQbHLiwij) | [Latto](https://open.spotify.com/artist/3MdXrJWsbVzdn6fe5JYkSQ) | [Big Mama](https://open.spotify.com/album/517YiqpjVOJnbd3Znp6awe) | 2:11 | 2026-05-29 |  |
@@ -677,6 +677,7 @@
 | [Problem](https://open.spotify.com/track/7LFN9ERrNzpsVg5BYcJCqt) | [Big Boss Vette](https://open.spotify.com/artist/6fKiutMtRIcxi4zEau0BuI) | [Problem](https://open.spotify.com/album/3OTsLgRdYM4OMNa8U4TaIq) | 2:24 | 2023-03-24 | 2023-04-29 |
 | [PTDOM](https://open.spotify.com/track/5BfbwG8kBqNoHFrBJ6Ygt6) | [Tay Money](https://open.spotify.com/artist/6R6EfP43F8ZuMcilsE4zs7), [Kayla Nicole](https://open.spotify.com/artist/0jL5A3JBu46MsYrr5JMPuT), [ShantiiP](https://open.spotify.com/artist/6LDmAUGAL9bDnQpu5dxBv5) | [PTDOM](https://open.spotify.com/album/4JdgeVZeAPBeU4niC1ueKh) | 1:48 | 2022-07-01 | 2022-07-16 |
 | [PTPOM \- Shemix](https://open.spotify.com/track/5q146DLWV5OJTK0Uch3p5C) | [cupcakKe](https://open.spotify.com/artist/76SlrtEaq2oViRXulxjfuM), [ShantiiP](https://open.spotify.com/artist/6LDmAUGAL9bDnQpu5dxBv5), [Tay Money](https://open.spotify.com/artist/6R6EfP43F8ZuMcilsE4zs7) | [PTPOM \(Shemix\)](https://open.spotify.com/album/1vnwE0JjXVAvPLvtjkvuym) | 2:02 | 2022-03-11 | 2022-06-26 |
+| [Pull Over](https://open.spotify.com/track/0q8njnAmXFyGbk2QMlGiBp) | [Bankroll Ni](https://open.spotify.com/artist/6557ikOFsjiDmV7gjHYuiD) | [Pull Over](https://open.spotify.com/album/6rCr1WyBiHD1G12SpyVX7M) | 2:00 | 2026-12-18 |  |
 | [Pull Yo Skirt Up](https://open.spotify.com/track/3kfXKXtCTjeIcKE4ZKfcjt) | [PLUTO](https://open.spotify.com/artist/4uqHgaeBynLBQgfhMEIm1G) | [Pull Yo Skirt Up](https://open.spotify.com/album/0c3rY7M7jxoFaP2fVvTK9P) | 1:49 | 2025-05-16 | 2026-07-25 |
 | [PUSH 2 START](https://open.spotify.com/track/1Cbl3Yq8rHo7hhDQmLQagU) | [Tyla](https://open.spotify.com/artist/3SozjO3Lat463tQICI9LcE) | [TYLA +](https://open.spotify.com/album/5QsVRNOKVMCeVAIUoOQJ13) | 2:36 | 2024-10-11 | 2025-08-02 |
 | [PUSSY](https://open.spotify.com/track/7ycQto0UwGtuugO5ztmpdO) | [Latto](https://open.spotify.com/artist/3MdXrJWsbVzdn6fe5JYkSQ) | [PUSSY](https://open.spotify.com/album/2RJKx64TCTSA1rbwh3C3ib) | 2:21 | 2022-07-15 | 2022-07-23 |

@@ -1,6 +1,6 @@
 {
   "description": "La playlist qui sent le sapin pis la joie!",
-  "num_followers": 64405,
+  "num_followers": 64478,
   "original_name": "No\u00ebl, No\u00ebl, No\u00ebl",
   "owner": {
     "name": "Spotify",
@@ -423,6 +423,38 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
+        "name": "Parfait No\u00ebl",
+        "url": "https://open.spotify.com/album/75s3hI6IoIHTYEwY2v6P3y"
+      },
+      "artists": [
+        {
+          "name": "C\u0153ur De Pirate",
+          "url": "https://open.spotify.com/artist/2eRNMtoi82UZUuaL6naDjA"
+        }
+      ],
+      "duration_ms": 242013,
+      "name": "Parfait No\u00ebl",
+      "url": "https://open.spotify.com/track/3MLbNzADggPivatXQneiHw"
+    },
+    {
+      "added_at": "2026-12-11 05:02:25",
+      "album": {
+        "name": "No\u00ebl sans toi",
+        "url": "https://open.spotify.com/album/5Pr6879AmBmUFBGbW2atVU"
+      },
+      "artists": [
+        {
+          "name": "Julie Fournier",
+          "url": "https://open.spotify.com/artist/7GQp9YMvcIT1NwawQ9wUN3"
+        }
+      ],
+      "duration_ms": 208328,
+      "name": "No\u00ebl sans toi",
+      "url": "https://open.spotify.com/track/1Ap5tblgnOUdeny2UMBA22"
+    },
+    {
+      "added_at": "2026-12-11 05:02:25",
+      "album": {
         "name": "Classe Noisette (feat. Katrine Sansregret & Phil Rxcket)",
         "url": "https://open.spotify.com/album/30HdllT06UEIFU1lNAGd8T"
       },
@@ -455,38 +487,6 @@
       "duration_ms": 157118,
       "name": "Classe Noisette (feat. Katrine Sansregret & Phil Rxcket)",
       "url": "https://open.spotify.com/track/4O3ttabWbAPjPnQGCdaDgE"
-    },
-    {
-      "added_at": "2026-12-11 05:02:25",
-      "album": {
-        "name": "No\u00ebl sans toi",
-        "url": "https://open.spotify.com/album/5Pr6879AmBmUFBGbW2atVU"
-      },
-      "artists": [
-        {
-          "name": "Julie Fournier",
-          "url": "https://open.spotify.com/artist/7GQp9YMvcIT1NwawQ9wUN3"
-        }
-      ],
-      "duration_ms": 208328,
-      "name": "No\u00ebl sans toi",
-      "url": "https://open.spotify.com/track/1Ap5tblgnOUdeny2UMBA22"
-    },
-    {
-      "added_at": "2026-12-11 05:02:25",
-      "album": {
-        "name": "Parfait No\u00ebl",
-        "url": "https://open.spotify.com/album/75s3hI6IoIHTYEwY2v6P3y"
-      },
-      "artists": [
-        {
-          "name": "C\u0153ur De Pirate",
-          "url": "https://open.spotify.com/artist/2eRNMtoi82UZUuaL6naDjA"
-        }
-      ],
-      "duration_ms": 242013,
-      "name": "Parfait No\u00ebl",
-      "url": "https://open.spotify.com/track/3MLbNzADggPivatXQneiHw"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1219,26 +1219,6 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "Le ciel \u00e9tait blanc / Ribbons",
-        "url": "https://open.spotify.com/album/4eAw0GsaNZm3bGfgUUvzi1"
-      },
-      "artists": [
-        {
-          "name": "Mirabelle",
-          "url": "https://open.spotify.com/artist/7ccDEQF3klS28iA5TI3b6m"
-        },
-        {
-          "name": "Laurence H\u00e9lie",
-          "url": "https://open.spotify.com/artist/1TazAmJyAWviNg6dPC6JcE"
-        }
-      ],
-      "duration_ms": 266933,
-      "name": "Le ciel \u00e9tait blanc",
-      "url": "https://open.spotify.com/track/7gbD4p5u9NXeJWX919ZZOZ"
-    },
-    {
-      "added_at": "2026-12-11 05:02:25",
-      "album": {
         "name": "Six heures d'avion nous s\u00e9parent",
         "url": "https://open.spotify.com/album/5kaSmROH3Z58yHVfBjE95u"
       },
@@ -1255,6 +1235,26 @@
       "duration_ms": 168400,
       "name": "Six heures d'avion nous s\u00e9parent",
       "url": "https://open.spotify.com/track/5ZsUTZKuiU8dcZOBnUwDcp"
+    },
+    {
+      "added_at": "2026-12-11 05:02:25",
+      "album": {
+        "name": "Le ciel \u00e9tait blanc / Ribbons",
+        "url": "https://open.spotify.com/album/4eAw0GsaNZm3bGfgUUvzi1"
+      },
+      "artists": [
+        {
+          "name": "Mirabelle",
+          "url": "https://open.spotify.com/artist/7ccDEQF3klS28iA5TI3b6m"
+        },
+        {
+          "name": "Laurence H\u00e9lie",
+          "url": "https://open.spotify.com/artist/1TazAmJyAWviNg6dPC6JcE"
+        }
+      ],
+      "duration_ms": 266933,
+      "name": "Le ciel \u00e9tait blanc",
+      "url": "https://open.spotify.com/track/7gbD4p5u9NXeJWX919ZZOZ"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1311,26 +1311,6 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "Jusqu'\u00e0 No\u00ebl (feat. Gabrielle Shonk)",
-        "url": "https://open.spotify.com/album/1m0KMWTElAIQPcQVXErqn3"
-      },
-      "artists": [
-        {
-          "name": "Simon Kearney",
-          "url": "https://open.spotify.com/artist/4ASltZkMZ5TIeu90OnHi1a"
-        },
-        {
-          "name": "Gabrielle Shonk",
-          "url": "https://open.spotify.com/artist/5Vj7LABYdzz3ZBt1EhDIoQ"
-        }
-      ],
-      "duration_ms": 204138,
-      "name": "Jusqu'\u00e0 No\u00ebl (feat. Gabrielle Shonk)",
-      "url": "https://open.spotify.com/track/2gInVV124wC37PWHHh4DgQ"
-    },
-    {
-      "added_at": "2026-12-11 05:02:25",
-      "album": {
         "name": "Cette nuit sans toi",
         "url": "https://open.spotify.com/album/0iNG37aIvLBGHb0YYhPpnu"
       },
@@ -1347,6 +1327,26 @@
       "duration_ms": 184778,
       "name": "Cette nuit sans toi",
       "url": "https://open.spotify.com/track/2hIlcAVGvnLkOCmvllYVxS"
+    },
+    {
+      "added_at": "2026-12-11 05:02:25",
+      "album": {
+        "name": "Jusqu'\u00e0 No\u00ebl (feat. Gabrielle Shonk)",
+        "url": "https://open.spotify.com/album/1m0KMWTElAIQPcQVXErqn3"
+      },
+      "artists": [
+        {
+          "name": "Simon Kearney",
+          "url": "https://open.spotify.com/artist/4ASltZkMZ5TIeu90OnHi1a"
+        },
+        {
+          "name": "Gabrielle Shonk",
+          "url": "https://open.spotify.com/artist/5Vj7LABYdzz3ZBt1EhDIoQ"
+        }
+      ],
+      "duration_ms": 204138,
+      "name": "Jusqu'\u00e0 No\u00ebl (feat. Gabrielle Shonk)",
+      "url": "https://open.spotify.com/track/2gInVV124wC37PWHHh4DgQ"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1503,22 +1503,18 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "Cantil\u00e8ne (Notre-Dame est assise)",
-        "url": "https://open.spotify.com/album/1cxxbkzbwjcB8cEDT5YTm5"
+        "name": "No\u00ebl amoureux",
+        "url": "https://open.spotify.com/album/0C9sNkimLY6w0gECvdPW3B"
       },
       "artists": [
         {
-          "name": "Belle Grand Fille",
-          "url": "https://open.spotify.com/artist/3xMp2n97jzSF7mQFzqKoL2"
-        },
-        {
-          "name": "Sainte B\u00e9atrix",
-          "url": "https://open.spotify.com/artist/4CJqT5BGCRncYghaL7sDlO"
+          "name": "\u00c9tienne Drapeau",
+          "url": "https://open.spotify.com/artist/29v1NWROhbx8Zfjh2DuWW5"
         }
       ],
-      "duration_ms": 191571,
-      "name": "Cantil\u00e8ne (Notre-Dame est assise)",
-      "url": "https://open.spotify.com/track/0LorS8ndEmnYMTeEEZwD6V"
+      "duration_ms": 215440,
+      "name": "Ton chandail de No\u00ebl",
+      "url": "https://open.spotify.com/track/4QeYg9ev7grCrFrJR4k7VO"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1539,18 +1535,22 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "No\u00ebl amoureux",
-        "url": "https://open.spotify.com/album/0C9sNkimLY6w0gECvdPW3B"
+        "name": "Cantil\u00e8ne (Notre-Dame est assise)",
+        "url": "https://open.spotify.com/album/1cxxbkzbwjcB8cEDT5YTm5"
       },
       "artists": [
         {
-          "name": "\u00c9tienne Drapeau",
-          "url": "https://open.spotify.com/artist/29v1NWROhbx8Zfjh2DuWW5"
+          "name": "Belle Grand Fille",
+          "url": "https://open.spotify.com/artist/3xMp2n97jzSF7mQFzqKoL2"
+        },
+        {
+          "name": "Sainte B\u00e9atrix",
+          "url": "https://open.spotify.com/artist/4CJqT5BGCRncYghaL7sDlO"
         }
       ],
-      "duration_ms": 215440,
-      "name": "Ton chandail de No\u00ebl",
-      "url": "https://open.spotify.com/track/4QeYg9ev7grCrFrJR4k7VO"
+      "duration_ms": 191571,
+      "name": "Cantil\u00e8ne (Notre-Dame est assise)",
+      "url": "https://open.spotify.com/track/0LorS8ndEmnYMTeEEZwD6V"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1619,22 +1619,6 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "Solange de d\u00e9cembre",
-        "url": "https://open.spotify.com/album/3dB8QPaswJH7u3SdquXywJ"
-      },
-      "artists": [
-        {
-          "name": "Makenzie",
-          "url": "https://open.spotify.com/artist/13tbVKy5Kmvj8dvBIEzIdS"
-        }
-      ],
-      "duration_ms": 223841,
-      "name": "Solange de d\u00e9cembre",
-      "url": "https://open.spotify.com/track/4nKG2iToG1GesvMtD8FvnU"
-    },
-    {
-      "added_at": "2026-12-11 05:02:25",
-      "album": {
         "name": "Lumi\u00e8res d'hiver",
         "url": "https://open.spotify.com/album/4GVVHF9DXhDaXh8b74Uyjo"
       },
@@ -1647,6 +1631,22 @@
       "duration_ms": 263762,
       "name": "Chanson pour une nuit d'hiver",
       "url": "https://open.spotify.com/track/4v5igJYEez7gAKiyHuVFBo"
+    },
+    {
+      "added_at": "2026-12-11 05:02:25",
+      "album": {
+        "name": "Solange de d\u00e9cembre",
+        "url": "https://open.spotify.com/album/3dB8QPaswJH7u3SdquXywJ"
+      },
+      "artists": [
+        {
+          "name": "Makenzie",
+          "url": "https://open.spotify.com/artist/13tbVKy5Kmvj8dvBIEzIdS"
+        }
+      ],
+      "duration_ms": 223841,
+      "name": "Solange de d\u00e9cembre",
+      "url": "https://open.spotify.com/track/4nKG2iToG1GesvMtD8FvnU"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1671,38 +1671,34 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "On attendait No\u00ebl",
-        "url": "https://open.spotify.com/album/4WusiC2tPI65QpMbqUQ6GN"
+        "name": "Noel, Once Again",
+        "url": "https://open.spotify.com/album/750nLSC0fUi9Ls3wCO37B6"
       },
       "artists": [
         {
-          "name": "Isabelle Boulay",
-          "url": "https://open.spotify.com/artist/5gx3I0a3G8F4hui6GZLfQF"
+          "name": "Damien Robitaille",
+          "url": "https://open.spotify.com/artist/2fshYb8TCzSwt9m8NC4Ttu"
         }
       ],
-      "duration_ms": 226786,
-      "name": "On attendait No\u00ebl",
-      "url": "https://open.spotify.com/track/6G8UzGYZbWTFfThhOmRudY"
+      "duration_ms": 163537,
+      "name": "Noel, Once Again",
+      "url": "https://open.spotify.com/track/3DNvE8WmKcdRiCw4MQ84kR"
     },
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "Nuit de d\u00e9cembre",
-        "url": "https://open.spotify.com/album/2vgC6VqFmg9BfXW03vDzL5"
+        "name": "\u00c0 la fin d\u00e9cembre",
+        "url": "https://open.spotify.com/album/1IGsxh3BHMUVT3MkJPKbK3"
       },
       "artists": [
         {
-          "name": "Jeanick Fournier",
-          "url": "https://open.spotify.com/artist/2BDPAOnxUpnVhzI7UCX246"
-        },
-        {
-          "name": "Mario Pelchat",
-          "url": "https://open.spotify.com/artist/3zj5I53p6FGaoNqD9blYuz"
+          "name": "Lydia&Sebastien",
+          "url": "https://open.spotify.com/artist/1saGaP0yZcG7aKOJVdJCse"
         }
       ],
-      "duration_ms": 205933,
-      "name": "Nuit de d\u00e9cembre",
-      "url": "https://open.spotify.com/track/38XrA6htadkifCubZHAgQ9"
+      "duration_ms": 189916,
+      "name": "\u00c0 la fin d\u00e9cembre",
+      "url": "https://open.spotify.com/track/3N46SoPdsLRzjAc5JVaPhV"
     }
   ],
   "unique_name": "No\u00ebl, No\u00ebl, No\u00ebl",

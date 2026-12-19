@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWHpR486dzm3.md) - [plain]
 
 > Suomi\-indien tuoreimpia helmiä.
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,005 likes - 100 songs - 5 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,010 likes - 100 songs - 5 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWHpR486dzm3.md) - [plain]
 | 3 | [summer's over](https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI) | [finnjävel](https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT) | [marras](https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst) | 3:27 |
 | 4 | [Takaisin Kotiin](https://open.spotify.com/track/51RYUqV5d4hNk23KlR0vyN) | [030cem](https://open.spotify.com/artist/3Xkf9t0GWvDD30xg7hU572) | [Takaisin Kotiin](https://open.spotify.com/album/5wjO7vzFsKuBeO7jPHfUlN) | 2:19 |
 | 5 | [Tuulee](https://open.spotify.com/track/0qU9cBw4Ux85QYHLQYqZJy) | [Diya](https://open.spotify.com/artist/7aVx10WNIKLScTvZm7oNk5) | [Saan kyynelii vaa ku tuulee](https://open.spotify.com/album/2P2s5WimQ5uddiWwG2kmh7) | 3:02 |
-| 6 | [V.I.P.](https://open.spotify.com/track/0aXWFxDEBsFqKe9JriXxwk) | [Yläkerta](https://open.spotify.com/artist/0UwzZ8f2k52kAfePQRcmmL) | [Susiraja \(EP\)](https://open.spotify.com/album/2pDj06CvN8ibyDH2v0R7XC) | 2:50 |
+| 6 | [V.I.P.](https://open.spotify.com/track/0aXWFxDEBsFqKe9JriXxwk) | [Yläkerta](https://open.spotify.com/artist/0UwzZ8f2k52kAfePQRcmmL) | [Susiraja EP](https://open.spotify.com/album/2pDj06CvN8ibyDH2v0R7XC) | 2:50 |
 | 7 | [samaan aikaan](https://open.spotify.com/track/5g8ziWeZpmUIwgvmmQbbSE) | [sheira](https://open.spotify.com/artist/3ZE3zpOXqFPq8QIRGx0syQ) | [samaan aikaan](https://open.spotify.com/album/13Km798fD737suAyobGeHS) | 3:42 |
 | 8 | [avain](https://open.spotify.com/track/6c9huBMu3DDO2i7aSSz6Oj) | [Knife Girl](https://open.spotify.com/artist/0992VRpOtjqDFNoSHneK6L) | [avain](https://open.spotify.com/album/5D7q61u51uPwU0Sm4Qa7FK) | 3:28 |
 | 9 | [herään ja pelleilen](https://open.spotify.com/track/0SPaSsyd8NbYNDXnda81Cc) | [meik](https://open.spotify.com/artist/3lWLx3XSIXTsTcWH30Xs95) | [herään ja pelleilen](https://open.spotify.com/album/2c2PsIY53OpRtoovsnmnlm) | 2:25 |

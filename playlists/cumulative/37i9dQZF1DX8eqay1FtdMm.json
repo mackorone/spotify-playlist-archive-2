@@ -6439,6 +6439,24 @@
     },
     {
       "album": {
+        "name": "REVERSE",
+        "url": "https://open.spotify.com/album/3wcbJOA9OxzcdSe2Ugau84"
+      },
+      "artists": [
+        {
+          "name": "Kim Yeon Woo",
+          "url": "https://open.spotify.com/artist/4vsTrZ8Y7nKqQM0BJQ6Dvd"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155000,
+      "name": "Lovesick",
+      "url": "https://open.spotify.com/track/5wNoovYgizs7aR4DMfvIx3"
+    },
+    {
+      "album": {
         "name": "Lovesick",
         "url": "https://open.spotify.com/album/5ikmQWgrL43WQXdJygoKo4"
       },
@@ -10646,7 +10664,7 @@
       ],
       "date_added": "2023-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 222013,
       "name": "Unforgettable Love",
       "url": "https://open.spotify.com/track/6nC0meiqIoorz6Lb7Ufte8"

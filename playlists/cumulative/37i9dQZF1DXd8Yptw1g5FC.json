@@ -36263,6 +36263,24 @@
     },
     {
       "album": {
+        "name": "Birds and Flowers",
+        "url": "https://open.spotify.com/album/2FoHNuy96VW79MVXlXg4uP"
+      },
+      "artists": [
+        {
+          "name": "Cloudsurfin'",
+          "url": "https://open.spotify.com/artist/5Dsg7x6lNQTgWSgnYlIpif"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 113076,
+      "name": "Birds and Flowers",
+      "url": "https://open.spotify.com/track/5RKjJlp8ek4RIpOzc9V8UB"
+    },
+    {
+      "album": {
         "name": "Biri Beni Durdursun",
         "url": "https://open.spotify.com/album/1TID4nN7qnSLHmxARhoMgs"
       },
@@ -38478,6 +38496,24 @@
       "duration_ms": 199246,
       "name": "Black Hole",
       "url": "https://open.spotify.com/track/6UxvtR5RrvJSeEvgAj7nkD"
+    },
+    {
+      "album": {
+        "name": "Abominable",
+        "url": "https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0"
+      },
+      "artists": [
+        {
+          "name": "Jeezy",
+          "url": "https://open.spotify.com/artist/4yBK75WVCQXej1p04GWqxH"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206906,
+      "name": "Black N Blue",
+      "url": "https://open.spotify.com/track/5J5OH0Fy6RR8XTPxyhJ3If"
     },
     {
       "album": {
@@ -79983,6 +80019,28 @@
     },
     {
       "album": {
+        "name": "What Is House/Give & Take",
+        "url": "https://open.spotify.com/album/25Qb5RGZouekNZLCxgm2Im"
+      },
+      "artists": [
+        {
+          "name": "Reaktive",
+          "url": "https://open.spotify.com/artist/4HZBOaKcf8FjVoFvdTKoMG"
+        },
+        {
+          "name": "KRTK",
+          "url": "https://open.spotify.com/artist/2jmSRVZ2ScZxjy25YwnQDu"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189375,
+      "name": "Give & Take",
+      "url": "https://open.spotify.com/track/4Sj9BwO5Jinq3EZ4CVp7RD"
+    },
+    {
+      "album": {
         "name": "Give Me Something (for Arknights Endfield)",
         "url": "https://open.spotify.com/album/1jQ7sLy1RAzVvdAJ2dKovB"
       },
@@ -100128,6 +100186,24 @@
       "duration_ms": 250000,
       "name": "Iron City",
       "url": "https://open.spotify.com/track/7o9gwmscHBXh6sUEYkWQ4e"
+    },
+    {
+      "album": {
+        "name": "SKZ-REPLAY 2026 Pt.2",
+        "url": "https://open.spotify.com/album/2ay9eYq6jeYv76mGoyw7gA"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187000,
+      "name": "Irreplaceable",
+      "url": "https://open.spotify.com/track/1Ln7VgLhVT1Tze8N3MwHxy"
     },
     {
       "album": {
@@ -189136,42 +189212,6 @@
       "duration_ms": 138212,
       "name": "TOZPEMBE",
       "url": "https://open.spotify.com/track/4OgyM015xx4c2NECTQlND2"
-    },
-    {
-      "album": {
-        "name": "Birds and Flowers",
-        "url": "https://open.spotify.com/album/2FoHNuy96VW79MVXlXg4uP"
-      },
-      "artists": [
-        {
-          "name": "Cloudsurfin'",
-          "url": "https://open.spotify.com/artist/5Dsg7x6lNQTgWSgnYlIpif"
-        }
-      ],
-      "date_added": "2026-12-17",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 2",
-      "url": "https://open.spotify.com/track/5RKjJlp8ek4RIpOzc9V8UB"
-    },
-    {
-      "album": {
-        "name": "What Is House/Give & Take",
-        "url": "https://open.spotify.com/album/25Qb5RGZouekNZLCxgm2Im"
-      },
-      "artists": [
-        {
-          "name": "Reaktive",
-          "url": "https://open.spotify.com/artist/4HZBOaKcf8FjVoFvdTKoMG"
-        }
-      ],
-      "date_added": "2026-12-17",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 2",
-      "url": "https://open.spotify.com/track/4Sj9BwO5Jinq3EZ4CVp7RD"
     },
     {
       "album": {

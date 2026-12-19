@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0eLt2e.md) - [plain]
 | 49 | [Thank You for a Life](https://open.spotify.com/track/3WGn1HhbtON4FIYVin8IEU) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [This Old Road](https://open.spotify.com/album/7sLlrcE7ECO5LEHfrBrxU8) | 3:44 |
 | 50 | [Here Comes That Rainbow Again](https://open.spotify.com/track/4QQQtZpGKoPmpT158ReEoH) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [The Winning Hand](https://open.spotify.com/album/7i6YA87LTeOHJEIZNqd7IM) | 2:52 |
 
-Snapshot ID: `ayCDAAAAAAA46eDKYbnU8zVP1jW6rSEa`
+Snapshot ID: `ayHUgAAAAACwDJ/D7UcptLyYwW65bj27`

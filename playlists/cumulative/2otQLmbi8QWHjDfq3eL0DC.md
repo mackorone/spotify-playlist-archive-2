@@ -4,7 +4,7 @@
 
 > Get ready to dance with the best House Music! Pulsating beats, groovy rhythms &amp; uplifting vocals from David Guetta, Fisher, Peggy Gou, Oskar, Fred Again.\. and more\. Soulful house, soulful deep house, electronic dance, garage, minimal and sounds\. Updated weekly!
 
-821 songs - 1 day 19 hr 2 min
+822 songs - 1 day 19 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -396,7 +396,7 @@
 | [Lauren \(I Can't Stay Forever\)](https://open.spotify.com/track/33tYADyL2aZctrvR59K1bQ) | [Oden & Fatzo](https://open.spotify.com/artist/2YEnrpAWWaNRFumgde1lLH) | [Lauren \(I Can't Stay Forever\)](https://open.spotify.com/album/3L1NLn5rcrmV4uVqgaoTI7) | 3:20 | 2025-11-21 | 2025-12-06 |
 | [Lay Low](https://open.spotify.com/track/0zKbDrEXKpnExhGQRe9dxt) | [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z) | [Lay Low](https://open.spotify.com/album/0EYKSXXTsON8ZA95BuCoXn) | 2:33 | 2024-01-05 | 2024-12-07 |
 | [Lay Low](https://open.spotify.com/track/3IhM5Mber8KA0NaRNpK2px) | [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z) | [DRIVE](https://open.spotify.com/album/1Pl9ZGXwayXPg5qRVpYo74) | 2:33 | 2023-11-03 | 2023-11-11 |
-| [LAYALI](https://open.spotify.com/track/0xAUx5VzHpPXP4tU5zwIJI) | [AYA](https://open.spotify.com/artist/0HWD0Gp5nnU5zcDAc03f9q) | [LAYALI](https://open.spotify.com/album/5rEGKGiURVdAOx2Jc8ClNc) | 3:16 | 2026-11-20 |  |
+| [LAYALI](https://open.spotify.com/track/0xAUx5VzHpPXP4tU5zwIJI) | [AYA](https://open.spotify.com/artist/0HWD0Gp5nnU5zcDAc03f9q) | [LAYALI](https://open.spotify.com/album/5rEGKGiURVdAOx2Jc8ClNc) | 3:16 | 2026-11-20 | 2026-12-19 |
 | [Lean On My Love](https://open.spotify.com/track/64RBKNQIs11WMBhOQitymV) | [liquidfive](https://open.spotify.com/artist/5N8lMhIyJ5Qtasb02tmK47) | [Lean On My Love](https://open.spotify.com/album/6AlshOHvjNa2ReELDqAqlj) | 2:26 | 2024-12-06 | 2025-03-08 |
 | [Leave A Message \(feat\. Poppy Wright & Trick Shady\)](https://open.spotify.com/track/6pMfUwTWJfhnqfjW020rNH) | [Josh Baker](https://open.spotify.com/artist/4zf8Awb8y1X9qwL4oiVRd6), [Poppy Wright](https://open.spotify.com/artist/7av0AJ5afMwtx5Ay0Nv7qS), [Trick Shady](https://open.spotify.com/artist/0Bkjl4B4omnidK7jdcIsxC) | [Leave A Message \(feat\. Poppy Wright & Trick Shady\)](https://open.spotify.com/album/2wyxDi2v4RwUsJifLQx75r) | 3:07 | 2025-08-29 | 2025-11-22 |
 | [leavemealone](https://open.spotify.com/track/1MVqeIAwhD4T44AKVkIfic) | [Fred again..](https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe), [Baby Keem](https://open.spotify.com/artist/5SXuuuRpukkTvsLuUknva1) | [leavemealone](https://open.spotify.com/album/3Tsut3cVOWP7AKAR4Dtmhb) | 3:42 | 2023-12-11 | 2024-04-10 |
@@ -781,6 +781,7 @@
 | [We Are Fire](https://open.spotify.com/track/7ilYgGXYEkJ0uk0Loxr8ym) | [Amour Propre](https://open.spotify.com/artist/1QjNphqwn88rGaLekI0fQQ) | [We Are Fire](https://open.spotify.com/album/5KFG9AI8DnimvD0hJeEizE) | 2:22 | 2026-07-31 | 2026-08-15 |
 | [We Don’t Have To \(Clothes Off\) \[feat\. Grace Bridie\]](https://open.spotify.com/track/3unVvMbj1PWy064H2ZkslO) | [Symmetrik](https://open.spotify.com/artist/3tpgt8THdKcWUuTgmBMhwm), [BL3SS](https://open.spotify.com/artist/6kbR2eL4hecj3rFwGOsYsI), [GRACE BRIDIE](https://open.spotify.com/artist/3u3NAucJOMpUFLwUS8QHFJ) | [We Don’t Have To \(Clothes Off\) \[feat\. Grace Bridie\]](https://open.spotify.com/album/1khO1ssmIN8DNV3Gz259og) | 2:22 | 2025-06-20 | 2025-11-22 |
 | [We Ride \(feat\. Teddy Bee\)](https://open.spotify.com/track/5Owz0Wkb3XgaADAm6dEr2O) | [Bassjackers](https://open.spotify.com/artist/6xQvQwZQQuq9R3TdPNbcR8), [Teddy Bee](https://open.spotify.com/artist/4hb5k49l3rJuWo8YRBn5HD) | [We Ride \(feat\. Teddy Bee\)](https://open.spotify.com/album/3yKdq0HWKiF25WjWAqTUAK) | 2:28 | 2023-11-03 | 2024-02-03 |
+| [We Run](https://open.spotify.com/track/2ZGSXWF4H5HogHxtKbyckj) | [Small Town Kid](https://open.spotify.com/artist/4nC9NdTdz3haKyiZfUMxql) | [We Run](https://open.spotify.com/album/5U0ILMp243WIMY4dTX9MPO) | 2:42 | 2026-12-18 |  |
 | [We Wanna Live \- DSS Remix](https://open.spotify.com/track/0OxcwAyWvqGKKFZJfmZ5P9) | [Sandals](https://open.spotify.com/artist/306HCAOWq4c6F45Jdk8DyN) | [We Wanna Live](https://open.spotify.com/album/0nqNlA98FmzH5WvqnVG9Cf) | 12:10 | 2026-08-28 | 2026-09-12 |
 | [Weekend](https://open.spotify.com/track/4fv1qeXHQA1gGoA7TKYm3g) | [Eliza Rose](https://open.spotify.com/artist/4XC335ouK6pXyq4QiIb8bP), [The Trip](https://open.spotify.com/artist/0wy1aZ1F0C9LYA49ol6QQW) | [Weekend](https://open.spotify.com/album/4kCI75IoniUlYK3l4tm7ND) | 3:16 | 2025-11-21 |  |
 | [What Can I Do](https://open.spotify.com/track/6E8GHltjmzgcwUXNF34nzA) | [Benji](https://open.spotify.com/artist/4VmGrnGFwIKUkAGfKfeVOo), [AWEN](https://open.spotify.com/artist/5uOaNXrr4qGx9YXbo9HaUl) | [What Can I Do](https://open.spotify.com/album/6UOGqwOTBx66Pd8L2Uxmhu) | 3:22 | 2026-10-30 | 2026-11-07 |

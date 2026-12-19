@@ -34080,10 +34080,6 @@
         {
           "name": "Jeezy",
           "url": "https://open.spotify.com/artist/4yBK75WVCQXej1p04GWqxH"
-        },
-        {
-          "name": "Metro Boomin",
-          "url": "https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp"
         }
       ],
       "date_added": "2026-12-18",
@@ -149579,6 +149575,24 @@
     },
     {
       "album": {
+        "name": "EA LUMA THABA MATHOKOANE 06",
+        "url": "https://open.spotify.com/album/3sLEEUemeP5fP9NFaiWDU2"
+      },
+      "artists": [
+        {
+          "name": "Thope tse khang",
+          "url": "https://open.spotify.com/artist/3A621NCIJJVBKZrYAgVlPk"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 314302,
+      "name": "Mabetlela",
+      "url": "https://open.spotify.com/track/3qMvCjPS0nWKcx5DfK5Bok"
+    },
+    {
+      "album": {
         "name": "MabhebeZAR.",
         "url": "https://open.spotify.com/album/5WiHr8MzdRFF1eTDsbPgQv"
       },
@@ -163798,6 +163812,24 @@
       "duration_ms": 185000,
       "name": "Mofe",
       "url": "https://open.spotify.com/track/1w8lSGDuMUgRh7rygMp7VB"
+    },
+    {
+      "album": {
+        "name": "Ke Khang Hanne",
+        "url": "https://open.spotify.com/album/7uZtOneeYhmXJHlUgx8o43"
+      },
+      "artists": [
+        {
+          "name": "Mahlanya",
+          "url": "https://open.spotify.com/artist/0ynbNKqkxKrP4t9PP3zvYw"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 328651,
+      "name": "MOFUTA HA O NKHOE",
+      "url": "https://open.spotify.com/track/2CqgD6RkBvA0emzZuNkkk9"
     },
     {
       "album": {
@@ -254476,42 +254508,6 @@
       "duration_ms": 0,
       "name": "Track 1",
       "url": "https://open.spotify.com/track/0rIU6NfW2aSPdV1S5VBBYT"
-    },
-    {
-      "album": {
-        "name": "Ke Khang Hanne",
-        "url": "https://open.spotify.com/album/7uZtOneeYhmXJHlUgx8o43"
-      },
-      "artists": [
-        {
-          "name": "Mahlanya",
-          "url": "https://open.spotify.com/artist/0ynbNKqkxKrP4t9PP3zvYw"
-        }
-      ],
-      "date_added": "2026-12-18",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 1",
-      "url": "https://open.spotify.com/track/2CqgD6RkBvA0emzZuNkkk9"
-    },
-    {
-      "album": {
-        "name": "EA LUMA THABA MATHOKOANE 06",
-        "url": "https://open.spotify.com/album/3sLEEUemeP5fP9NFaiWDU2"
-      },
-      "artists": [
-        {
-          "name": "Thope tse khang",
-          "url": "https://open.spotify.com/artist/3A621NCIJJVBKZrYAgVlPk"
-        }
-      ],
-      "date_added": "2026-12-18",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 8",
-      "url": "https://open.spotify.com/track/3qMvCjPS0nWKcx5DfK5Bok"
     },
     {
       "album": {

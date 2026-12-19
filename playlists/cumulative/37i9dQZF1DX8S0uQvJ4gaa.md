@@ -2,9 +2,9 @@
 
 ### [New Boots](https://open.spotify.com/playlist/37i9dQZF1DX8S0uQvJ4gaa)
 
-> Join Spotify and St\. Jude in the fight against childhood cancer at MusicGives.org ❤️ Cover: Avery Anna
+> Break them in, wear them out\. Cover: Kane Brown
 
-3,340 songs - 7 day 13 hr 16 min
+3,341 songs - 7 day 13 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1651,7 +1651,7 @@
 | [Leave](https://open.spotify.com/track/4B2EijbqqD3r3IEgebvdzZ) | [Logan Michael](https://open.spotify.com/artist/3id1CBPBWkf8n5eeIM7q1y) | [Leave](https://open.spotify.com/album/2WOvsJtbZ5c2sIoxTYUTeX) | 3:29 | 2026-02-06 | 2026-05-16 |
 | [Leave Her Wild](https://open.spotify.com/track/5cuYa1jn3hohHZJCGC0B7d) | [Tyler Rich](https://open.spotify.com/artist/78eqps3BavCqe2q7GCU1VK) | [Leave Her Wild](https://open.spotify.com/album/0Gt8v6wbQ7YXyd0IfdrFlJ) | 3:19 | 2019-05-26\* | 2019-06-30 |
 | [Leave It Alone](https://open.spotify.com/track/6TX8mxag15va36jeDlg70s) | [Waylon Wyatt](https://open.spotify.com/artist/6Ff2omMMZOd8FWNqb980Ol) | [Leave It Alone](https://open.spotify.com/album/7a4zkThr05rr1kzn5uPl6s) | 3:19 | 2026-06-19 | 2026-07-11 |
-| [Leave Me Alone](https://open.spotify.com/track/1wroyCSejeHUoCo4QtXqs0) | [Matt Schuster](https://open.spotify.com/artist/4HNYqvVDimiWSfGfSyGJGD) | [Leave Me Alone](https://open.spotify.com/album/1wULfWbrYlOLTNf9DJQuji) | 3:33 | 2026-11-06 |  |
+| [Leave Me Alone](https://open.spotify.com/track/1wroyCSejeHUoCo4QtXqs0) | [Matt Schuster](https://open.spotify.com/artist/4HNYqvVDimiWSfGfSyGJGD) | [Leave Me Alone](https://open.spotify.com/album/1wULfWbrYlOLTNf9DJQuji) | 3:33 | 2026-11-06 | 2026-12-19 |
 | [Leave Me My Heart](https://open.spotify.com/track/4e1jZys3t7L6ocvYkKTmDH) | [Kolby Cooper](https://open.spotify.com/artist/2dz0ijxEHh6AzUzQBwBSKx) | [Good Ones Never Last](https://open.spotify.com/album/2QDR2ZYmHL11vgEqYv2fn7) | 3:17 | 2019-08-19 | 2019-09-22 |
 | [Leave Me Too](https://open.spotify.com/track/06CYe9F4IaMmSTAswOHQDD) | [Josh Ross](https://open.spotify.com/artist/1ZGTSMjK1D2HrpPTOh916U) | [Leave Me Too](https://open.spotify.com/album/6c3KEWO4IGcHfPAekbiarD) | 3:11 | 2025-02-14 | 2025-03-15 |
 | [Leave The Lights On](https://open.spotify.com/track/2XAY5tcz9NIJaIV5B9BGb8) | [Kevin Powers](https://open.spotify.com/artist/4X8TR9pBFyewFlIDYt1o2s) | [Leave The Lights On](https://open.spotify.com/album/1FLIpgvDmL8IH7Z1H4zPqj) | 3:35 | 2026-07-17 | 2026-08-28 |
@@ -2761,6 +2761,7 @@
 | [Tennessee Don't Mind](https://open.spotify.com/track/6LaW2p9BxzbSGefvoW8Y4T) | [Kameron Marlowe](https://open.spotify.com/artist/31n3CN1jSC5ALUJ9dwT8UI) | [Tennessee Don't Mind](https://open.spotify.com/album/3YQyzsRPVsbGGFig4lvcpz) | 4:02 | 2023-11-03 | 2024-01-20 |
 | [Tennessee Orange](https://open.spotify.com/track/29zZmiBDLykYYTj7RN6VhV) | [Megan Moroney](https://open.spotify.com/artist/5Ppie0uPnbnvGBYRwYmlt0) | [Tennessee Orange](https://open.spotify.com/album/24A7V0wuRxrZb2xv0QLqZ1) | 3:43 | 2022-09-09 | 2022-10-15 |
 | [Tennessee You Again](https://open.spotify.com/track/3ztxR9ie57wo0FnSVv4eYb) | [Greylan James](https://open.spotify.com/artist/0obiwW8UEpyliJ4xhXqrra) | [Tennessee You Again](https://open.spotify.com/album/3t61YzG5ruupUVAqT8HkNK) | 3:31 | 2026-10-23 | 2026-11-13 |
+| [Tequila Bottles](https://open.spotify.com/track/3U5CSJj0UpYf7OVvm1RImT) | [Matt Schuster](https://open.spotify.com/artist/4HNYqvVDimiWSfGfSyGJGD) | [Tequila Bottles](https://open.spotify.com/album/37OcpLpVJhJgvxUD3n1ffr) | 2:48 | 2026-12-18 |  |
 | [Tequila Does](https://open.spotify.com/track/2fmHMSaIadDzLPT4Im3Mze) | [Miranda Lambert](https://open.spotify.com/artist/66lH4jAE7pqPlOlzUKbwA0) | [Wildcard](https://open.spotify.com/album/5Or2XM0Gjy6Y8qlaERqsSn) | 4:01 | 2020-06-21 | 2020-07-12 |
 | [Tequila Does](https://open.spotify.com/track/3eZW5k1AbVCslNvI92Fhgz) | [Miranda Lambert](https://open.spotify.com/artist/66lH4jAE7pqPlOlzUKbwA0) | [Tequila Does](https://open.spotify.com/album/1wBvS32iNfIbks1o4vlDyZ) | 4:01 | 2019-10-12 | 2019-10-21 |
 | [Tequila Little Time](https://open.spotify.com/track/1MGBsprDexJRUpKAVgzJqv) | [Jon Pardi](https://open.spotify.com/artist/4MoAOfV4ROWofLG3a3hhBN) | [Heartache Medication \(Deluxe Version\)](https://open.spotify.com/album/79374TlgGM42y0R0z5LDxv) | 3:27 | 2021-01-09 | 2021-03-06 |

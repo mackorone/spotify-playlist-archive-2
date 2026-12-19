@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 
 > This week's top new releases, including SYML, LACAZETTE, Juju, Lous and The Yakuza, Haftbefehl & many more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,630 likes - 72 songs - 3 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,712 likes - 72 songs - 3 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 | 11 | [Your Eyes \- From “Until Dawn 2”](https://open.spotify.com/track/3j3r3T3oATnGVgHPgI0TgV) | [Ella Boh](https://open.spotify.com/artist/3UWNE3idxa2v2TMzrBRX11) | [Your Eyes \- From “Until Dawn 2”](https://open.spotify.com/album/2aZfGN9rJBQJzXkxIzjjH2) | 3:36 |
 | 12 | [Keine reichen Kinder](https://open.spotify.com/track/22KbVVqM2uVfQjWEO1WxWl) | [Capital Bra](https://open.spotify.com/artist/4WZGDpNwrC0vNQyl9QzF7d), [Samra](https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0) | [Keine reichen Kinder](https://open.spotify.com/album/1clxk8SOLddAjyvHK2Qxix) | 2:34 |
 | 13 | [Regole](https://open.spotify.com/track/6xfAG8fYNMC8s7zFpu0QvF) | [Pinguini Tattici Nucleari](https://open.spotify.com/artist/6RdcIWVKYYzNzjQRd3oyHS) | [Replay](https://open.spotify.com/album/1ZAO7iPIQLvYzG61agYaTg) | 2:14 |
-| 14 | [Track 3](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 0:00 |
+| 14 | [Natty Wine](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 3:01 |
 | 15 | [Sport](https://open.spotify.com/track/6JvJusuMLprUXe7ysC1pae) | [Mimiks](https://open.spotify.com/artist/4Bg4oUbN39ECtRSb4xRSFw), [Jule X](https://open.spotify.com/artist/1TSeKOGQXY1ERc745kFTJ0) | [Sport](https://open.spotify.com/album/07n1BQQY73d9RxMHs2tmNH) | 2:08 |
 | 16 | [no more...](https://open.spotify.com/track/1boqfNh1G9MAhRbT2Qx9NI) | [Lara Trautmann](https://open.spotify.com/artist/1nDLF3w7597CIdMzNEaxZZ), [felix jaehn](https://open.spotify.com/artist/4bL2B6hmLlMWnUEZnorEtG), [Lara Loft](https://open.spotify.com/artist/5joMJdp3RaxAj8xFbSLdmJ) | [no more...](https://open.spotify.com/album/4zUYFdmZFRae27lfl3RXlR) | 2:55 |
 | 17 | [Leerer Stuhl](https://open.spotify.com/track/1tfs8RCK3PhRyzsY2bI5VV) | [Kontra K](https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK) | [Porzellan \- THE CLASSIC](https://open.spotify.com/album/4kk1IBurutgOjNQeL37LTN) | 3:05 |
@@ -33,7 +33,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 | 23 | [Need You](https://open.spotify.com/track/33jTyqG9h7RBXHa7p0ZUuV) | [BENNETT](https://open.spotify.com/artist/1r43wW70tnGUauQYvY5w48) | [Need You](https://open.spotify.com/album/1QOc89gijgMeUt15gmAIjp) | 2:40 |
 | 24 | [Nikes](https://open.spotify.com/track/2IYswtPndjNCYVnutTd8vx) | [Elly](https://open.spotify.com/artist/5ESkKkvLe33xT9Jsr8GBDt) | [Nikes](https://open.spotify.com/album/1XnZWQedPXPEfYtBwkOc6R) | 2:29 |
 | 25 | [So So Def II](https://open.spotify.com/track/66230CQTVsamrfaKQpdC2q) | [Celo & Abdi](https://open.spotify.com/artist/48Fq6GV3S6on56TxSBu5NO), [Summer Cem](https://open.spotify.com/artist/3drqpTL4sQOckmAfF9i1wg), [Pajel](https://open.spotify.com/artist/1bpI6QDUqmfKmV0Tlhj0Jm) | [So So Def II](https://open.spotify.com/album/5EvbasjNfdJ4diAFdBePgq) | 3:04 |
-| 26 | [SKHATE](https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe) | [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW) | [LEBONSKI PARK LIVE26](https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1) | 2:46 |
+| 26 | [SKHATE \(feat\. LE CARIE\)](https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe) | [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW), [LE CARIE](https://open.spotify.com/artist/2A8udj5MEQyHsfVJjXmukj) | [LEBONSKI PARK LIVE26](https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1) | 2:46 |
 | 27 | [EZ\(MNY\)](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh) | [EZ\(MNY\)](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
 | 28 | [Don't Fall In Love With Me](https://open.spotify.com/track/3Prz3sP2IFoKGxaRNGjj2Y) | [Pegassi](https://open.spotify.com/artist/2A4uiWrfuBpVFugyvxAt4c) | [Don't Fall In Love With Me](https://open.spotify.com/album/1DRX3NEklvvth6McCL10wv) | 2:40 |
 | 29 | [SPINE](https://open.spotify.com/track/0xBwbgQHxf0kjpF49CMWJ5) | [Blackout Problems](https://open.spotify.com/artist/22P5BkhcPUCtDGC9laXpDM) | [SPINE](https://open.spotify.com/album/6KVPo4LNS3rDLo4Hb6VZzT) | 4:05 |

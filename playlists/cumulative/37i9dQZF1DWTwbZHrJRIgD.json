@@ -3524,7 +3524,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 214054,
       "name": "Jaadu",
       "url": "https://open.spotify.com/track/1naQotUFUSddNWbGsd6kRi"
@@ -5330,6 +5330,36 @@
       "duration_ms": 142052,
       "name": "Mashhoor",
       "url": "https://open.spotify.com/track/37V3SYxk7Y3dwbGPf5blsQ"
+    },
+    {
+      "album": {
+        "name": "Call Me Bae - Season 2 (Original Series Soundtrack)",
+        "url": "https://open.spotify.com/album/5tddvCBJfVjijM3DII5O3B"
+      },
+      "artists": [
+        {
+          "name": "Abhijeet Srivastava",
+          "url": "https://open.spotify.com/artist/4FJhE5ToBQGzOGf0D5Xd1C"
+        },
+        {
+          "name": "Aditya Rikhari",
+          "url": "https://open.spotify.com/artist/3ozYqVCLohfpXIhalkhM8D"
+        },
+        {
+          "name": "Prakriti Kakar",
+          "url": "https://open.spotify.com/artist/59pq5Vw16UDkR9txoPKv86"
+        },
+        {
+          "name": "Gurpreet Saini",
+          "url": "https://open.spotify.com/artist/3nLLr3ShsQC2Hdrwjl14ie"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161474,
+      "name": "Mashooka (From \"Call Me Bae - Season 2\")",
+      "url": "https://open.spotify.com/track/7mwADADP7DJV8TnZ4GHrFl"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2019-05-26",
-  "description": "Join Spotify and St. Jude in the fight against childhood cancer at MusicGives.org \u2764\ufe0f Cover: Avery Anna",
+  "description": "Break them in, wear them out. Cover: Kane Brown",
   "name": "New Boots",
   "tracks": [
     {
@@ -30582,7 +30582,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 213399,
       "name": "Leave Me Alone",
       "url": "https://open.spotify.com/track/1wroyCSejeHUoCo4QtXqs0"
@@ -51148,6 +51148,24 @@
       "duration_ms": 211204,
       "name": "Tennessee You Again",
       "url": "https://open.spotify.com/track/3ztxR9ie57wo0FnSVv4eYb"
+    },
+    {
+      "album": {
+        "name": "Tequila Bottles",
+        "url": "https://open.spotify.com/album/37OcpLpVJhJgvxUD3n1ffr"
+      },
+      "artists": [
+        {
+          "name": "Matt Schuster",
+          "url": "https://open.spotify.com/artist/4HNYqvVDimiWSfGfSyGJGD"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168351,
+      "name": "Tequila Bottles",
+      "url": "https://open.spotify.com/track/3U5CSJj0UpYf7OVvm1RImT"
     },
     {
       "album": {

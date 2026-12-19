@@ -4,7 +4,7 @@
 
 > the freshest lofi beats, handpicked for chill, focus, or study vibes.
 
-1,852 songs - 2 day 16 hr 58 min
+1,853 songs - 2 day 17 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -487,6 +487,7 @@
 | [Every Step Holds Freedom](https://open.spotify.com/track/5aG94YFOXv9ThCM9VmNuYA) | [The Notorious CPU](https://open.spotify.com/artist/0oNKkdrAeLRQROSkaFCrym), [H.1](https://open.spotify.com/artist/3azKf6nXrUCI1RLZkX4Aj6), [The Yume Collective](https://open.spotify.com/artist/7Kdl3c6JU2v41pmXkG31Q7) | [Every Step Holds Freedom](https://open.spotify.com/album/667NU4HyG2Uyj0rTHWTzsp) | 2:27 | 2025-12-26 | 2026-01-24 |
 | [Everybody Loves Ramen](https://open.spotify.com/track/6E9icBAnCEMzqJ7EWlwX33) | [Idyllic](https://open.spotify.com/artist/5mdmC9YgXSrp4YrEYL4S5K) | [Beautiful Fantasy](https://open.spotify.com/album/4GMfMQdTQm6bZul8PRitKG) | 2:18 | 2023-09-08 | 2024-02-24 |
 | [Everything](https://open.spotify.com/track/38AZnvruGbyS4IfX5M6QlB) | [Phlocalyst](https://open.spotify.com/artist/5xJ9q1lHwa8AShRof94oIt) | [Once In A While](https://open.spotify.com/album/05d4QYL51g04XRDOQImO48) | 1:40 | 2025-07-25 | 2025-09-06 |
+| [Everything](https://open.spotify.com/track/1eXkbnUF3eombWn9bylzdN) | [tatsuo](https://open.spotify.com/artist/0yW4uPjl7S5Rk0sjOzVRTb) | [Everything](https://open.spotify.com/album/5jdBSHcwUcFxpw6IqapJxJ) | 2:22 | 2026-12-18 |  |
 | [Everything is fine](https://open.spotify.com/track/3g5Fhl6T1P4QHEcXQd7z6s) | [Thymes](https://open.spotify.com/artist/0GxIjbHfr6z8hjKOg7HJzu), [Midnight Hour](https://open.spotify.com/artist/6UFBs0ELMi8M2SewSY3Zs5) | [Everything is fine](https://open.spotify.com/album/3rqui5isyEsf89zxiwqISt) | 1:40 | 2026-02-20 | 2026-06-19 |
 | [everything will be alright](https://open.spotify.com/track/6Kt3hXL704ziL0p3vq9g8o) | [Dpsht](https://open.spotify.com/artist/2VhyMRukJ2e1CgZ6k7Tux3), [tenkousei.](https://open.spotify.com/artist/2eSSdM2jPcCHpN4ple7x6N) | [everything will be alright](https://open.spotify.com/album/2pzzZldtWC8h2JBHGrE9nO) | 1:43 | 2025-04-18 | 2025-06-21 |
 | [Evidence](https://open.spotify.com/track/0uATX5NVnrODUcjpfhe7bS) | [nothing less](https://open.spotify.com/artist/4cPjCGN3oYaPeD7d55pbSF) | [Evidence](https://open.spotify.com/album/2g3gup9DQgMoGHx46usLpL) | 1:31 | 2024-02-23 | 2025-04-12 |

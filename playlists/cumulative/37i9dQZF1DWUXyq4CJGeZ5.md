@@ -4,7 +4,7 @@
 
 > Piano music for fall vibes and autumnal moods.
 
-581 songs - 1 day 1 hr 13 min
+582 songs - 1 day 1 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@
 | [Amour naturel](https://open.spotify.com/track/39bh8hsTP2ZBQWH0E308rT) | [Massimo Pavoni](https://open.spotify.com/artist/7f7ACBPPCHUj6Bi1x0gLqr) | [Amour naturel](https://open.spotify.com/album/390yjRO6OCnaiCCMz6HNu3) | 2:52 | 2023-03-10 | 2024-10-16 |
 | [Anemones](https://open.spotify.com/track/70ehsbwZet95hweCr8tSNi) | [David Sato](https://open.spotify.com/artist/0Xp27nG9qE8eLiqvx1UUj5) | [Anemones](https://open.spotify.com/album/0Xclqh5l3EVDBtugh8ze5D) | 4:00 | 2023-03-10 | 2024-10-22 |
 | [Answer With Light](https://open.spotify.com/track/51bCmUlVILY4qBFkm2t0Km) | [Warble](https://open.spotify.com/artist/6c97PAHbxfwJuLjV7gpwUb) | [Answer With Light](https://open.spotify.com/album/73ONbpwmVtKFKWFPkPq2dE) | 2:21 | 2023-03-10 | 2026-12-04 |
-| [Apart](https://open.spotify.com/track/1Eqlx3dtG65l9KI0uF3zuP) | [Arata Rin](https://open.spotify.com/artist/61cavYEyS6y1T99hc6gjYI) | [Apart](https://open.spotify.com/album/0dIFaSYu3tI7NohFzFf3sr) | 3:01 | 2023-09-26 |  |
+| [Apart](https://open.spotify.com/track/1Eqlx3dtG65l9KI0uF3zuP) | [Arata Rin](https://open.spotify.com/artist/61cavYEyS6y1T99hc6gjYI) | [Apart](https://open.spotify.com/album/0dIFaSYu3tI7NohFzFf3sr) | 3:01 | 2023-09-26 | 2026-12-19 |
 | [Aperture](https://open.spotify.com/track/3aUbGJKheqo6vHeOvNaGwd) | [Leonard Czernay](https://open.spotify.com/artist/4432QSnb7mXXq9Mo2hPLRM) | [Aperture](https://open.spotify.com/album/6BPhaPi6fgHRdNBr54AV6V) | 2:03 | 2026-08-28 |  |
 | [Aquiver](https://open.spotify.com/track/3QaYNoyQzsOFfek0pTgqWi) | [Milo Liana](https://open.spotify.com/artist/28ZZN2aHGcGWIWCPSQYwPP) | [Aquiver](https://open.spotify.com/album/3O0QTpArfcQTNdpVzUGVJy) | 1:59 | 2023-03-10 | 2023-10-11 |
 | [Armonia](https://open.spotify.com/track/7twgqnezfkPggDImVdAdfT) | [Elion Veero](https://open.spotify.com/artist/23t1xJeBxLCYomcRBWqVtO) | [Armonia](https://open.spotify.com/album/6AQymVdiw5JbFH9GU6P1oG) | 3:00 | 2025-08-19 |  |
@@ -437,6 +437,7 @@
 | [Satin Night](https://open.spotify.com/track/6FDLRVWrSK9eHkg1sMF8Hl) | [Monty Reiss](https://open.spotify.com/artist/3Tha6cubSHSaKYITdBFxwQ) | [Light Textures](https://open.spotify.com/album/7KPsPPlXsItGDbkph50uYx) | 2:20 | 2023-03-10 | 2024-04-04 |
 | [Say Goodbye](https://open.spotify.com/track/1j13HkUceNuucwQjJNIWxe) | [Sigmund Thorne](https://open.spotify.com/artist/5XZMvbqpb45vxwBRHQQ2sR) | [Say Goodbye](https://open.spotify.com/album/5aKjif3nihiPDJ119Bjlzs) | 2:51 | 2023-03-10 | 2025-11-06 |
 | [Se Réveiller](https://open.spotify.com/track/5NZHO5vtIllEHntPiTwfwd) | [Eugène Arnaud](https://open.spotify.com/artist/41MsWLfnAsYZTlfNAllHa8) | [Se Réveiller](https://open.spotify.com/album/6zGXtuaQh1J6UHyd2Su7zt) | 3:03 | 2023-03-10 | 2024-11-13 |
+| [Seasons](https://open.spotify.com/track/5NcGLteN0HgMK4M7AelnQt) | [Sorellien](https://open.spotify.com/artist/6tskJzai4ETnMp76lomMzr) | [Seasons](https://open.spotify.com/album/5VlbaUeU3CrHj86x4pyLGb) | 2:40 | 2026-12-18 |  |
 | [Segui il tuo corso, e lascia dir genti](https://open.spotify.com/track/0EvQSUVoxGDvBXXe3VvtGp) | [Fioretta Rizzo](https://open.spotify.com/artist/3aG2UYHfqXOYEJ9YzHCBqZ) | [Segui il tuo corso, e lascia dir genti](https://open.spotify.com/album/5RYCpUNxzlewpfLomekT4J) | 2:32 | 2023-03-10 | 2024-03-26 |
 | [Sendai](https://open.spotify.com/track/7tJDHTlzyUK1nsbSD2rf6f) | [Yasuo Zen](https://open.spotify.com/artist/4Gew7TmeuvKFbHl0PttGaz) | [Sendai](https://open.spotify.com/album/1XRSfj0RiYAAeX6LrdVdRu) | 2:24 | 2023-03-10 |  |
 | [Sensibilities](https://open.spotify.com/track/2Utg4Imeeq5cI6DQ8AupwV) | [Con Alma](https://open.spotify.com/artist/5PVx0aBQ2ebBVk09n1675G) | [Sensibilities](https://open.spotify.com/album/6kMSO9oS3Wf2CmiOmbYIDg) | 2:06 | 2023-03-10 | 2023-09-28 |
@@ -525,7 +526,7 @@
 | [Truss](https://open.spotify.com/track/1GuA6RiXT3Pwc7Qyuty0pe) | [Die Kaiserin](https://open.spotify.com/artist/76TYz19NwovIfQ1hS7g0LV) | [Imvula/Truss](https://open.spotify.com/album/2PgSIpWxAyvrkIw0zhg59c) | 1:56 | 2023-03-10 | 2023-10-11 |
 | [Turquoise Move](https://open.spotify.com/track/4A2wH8rE13iOi4hiDqDid6) | [Eu Nice](https://open.spotify.com/artist/75N5zJx3aWG7AwsJmb08sK) | [Turquoise Move](https://open.spotify.com/album/2jqDjTZvqtCnRpBuuK3yZZ) | 3:08 | 2023-03-10 | 2023-09-28 |
 | [Twilight](https://open.spotify.com/track/4lYecNh8R7ephdgqMlAs7t) | [Arabelle](https://open.spotify.com/artist/1CCyqsGLyugbtE3V5X6Pwx) | [Carousel](https://open.spotify.com/album/7nGhSpUUROVtBqqHDdtltQ) | 2:31 | 2023-03-10 | 2024-03-26 |
-| [Two Sides](https://open.spotify.com/track/3Anmncvo0nRfp0keODvz5b) | [J\. Alke](https://open.spotify.com/artist/2JeRW0SGODyCsx0pYAjxSC) | [Two Sides](https://open.spotify.com/album/5qL9hrO0oEMIooR5vj5FOw) | 2:07 | 2025-08-19 |  |
+| [Two Sides](https://open.spotify.com/track/3Anmncvo0nRfp0keODvz5b) | [J\. Alke](https://open.spotify.com/artist/2JeRW0SGODyCsx0pYAjxSC) | [Two Sides](https://open.spotify.com/album/5qL9hrO0oEMIooR5vj5FOw) | 2:07 | 2025-08-19 | 2026-12-19 |
 | [Tålamod](https://open.spotify.com/track/2pFheJ7wiffFLs37le8jrB) | [Carl Fredman](https://open.spotify.com/artist/5jtOQKqrJ7r0exrpWykoWU) | [Tålamod](https://open.spotify.com/album/6QFz6Bw5GxaANTxIiL67EW) | 2:39 | 2023-03-10 | 2025-08-13 |
 | [Une chambre](https://open.spotify.com/track/1yLwh6aAl8wA0e9bhiAUcu) | [Ferdinand Lapointe](https://open.spotify.com/artist/6MkcHOmde3eMbEykQff35Y) | [Une chambre](https://open.spotify.com/album/5pVmk2BMssNvJui9WpOYi7) | 2:42 | 2023-03-10 | 2025-11-06 |
 | [Une Danse](https://open.spotify.com/track/3rOhuafK8dRIjf2iDnn6yX) | [Alvaro Pascoal](https://open.spotify.com/artist/0dMvKKoVhCg8rbwpmzZtAj) | [Une Danse](https://open.spotify.com/album/2NI1xUFgeWBEjbNrjVCsbP) | 3:03 | 2023-03-10 | 2024-04-10 |
@@ -577,7 +578,7 @@
 | [Wonderland](https://open.spotify.com/track/6E5PacZi1ckJC126CCOG30) | [Carla Simmons](https://open.spotify.com/artist/5kReV2cF2cX1N5FruIhM9h) | [Distant Lovers](https://open.spotify.com/album/3GhSTFSSS851A5sykAVh0T) | 3:46 | 2023-03-10 | 2024-04-04 |
 | [Wunder](https://open.spotify.com/track/119a8rsOkvUFXPwpVCQUPW) | [Marius Notar](https://open.spotify.com/artist/2XBVOEAwFri2h8RpBa2nqT) | [Wunder](https://open.spotify.com/album/0inF6HuUMAG0pdakByW83E) | 2:56 | 2023-03-10 | 2024-04-10 |
 | [Yasashii](https://open.spotify.com/track/2Zq0snCBJhOzT61Lhroxr6) | [Asahi Haru](https://open.spotify.com/artist/2n6xoAIjeAig3mKdbHWrgM) | [Yasashii](https://open.spotify.com/album/3lpTY9zCdlgiZV1EZm4UJR) | 2:14 | 2023-03-10 | 2026-11-06 |
-| [Yasashiku Genki](https://open.spotify.com/track/3M9DFvDT781YoRODqwYCfh) | [Akane](https://open.spotify.com/artist/3cQWVFVI26yJH3HBVr25bR) | [Yasashiku Genki](https://open.spotify.com/album/7Juxx4SYSL1bLa1VrtRqCb) | 2:07 | 2023-03-10 |  |
+| [Yasashiku Genki](https://open.spotify.com/track/3M9DFvDT781YoRODqwYCfh) | [Akane](https://open.spotify.com/artist/3cQWVFVI26yJH3HBVr25bR) | [Yasashiku Genki](https://open.spotify.com/album/7Juxx4SYSL1bLa1VrtRqCb) | 2:07 | 2023-03-10 | 2026-12-19 |
 | [Yellow Entropy](https://open.spotify.com/track/4s28L8kAdHZs0GfwnsYsZw) | [Emilia Branco](https://open.spotify.com/artist/6TjvSnmtFpeJvto4Ihzozz) | [Yellow Entropy](https://open.spotify.com/album/7hJKROzZs61p529YVcxaWM) | 2:11 | 2023-03-10 | 2024-10-02 |
 | [You](https://open.spotify.com/track/0NVVI7x68BZqFXWsNkfNMv) | [Eric de Joté](https://open.spotify.com/artist/0JEX9uWA6GolbCcaqfD6rL) | [You](https://open.spotify.com/album/05ivnxOIaNNAj3zBFFNnpO) | 2:25 | 2023-09-26 | 2026-11-06 |
 | [You](https://open.spotify.com/track/1WfuDZ4OFPb1WC76ipdKCW) | [Oliver Peasley](https://open.spotify.com/artist/13EUu6e9QCae6KE3J0glgT) | [You](https://open.spotify.com/album/59xjKBZnOGokehELrAzRo1) | 2:27 | 2023-03-10 | 2025-11-06 |

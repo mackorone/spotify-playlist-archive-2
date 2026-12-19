@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 
 > Nuovi brani di Michele Bravi e Arisa, Madame, The Kolors, G\. Mineiro, Salmo e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 372,085 likes - 76 songs - 3 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 372,365 likes - 76 songs - 3 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 | 2 | [IO E TE](https://open.spotify.com/track/4G4s9x4JQBAHzHUv9iO0mc) | [Madame](https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3) | [IO E TE](https://open.spotify.com/album/1O3Kk3lnbuhr63sA11JOWi) | 2:42 |
 | 3 | [LA COSA GIUSTA \(Abbey Rd\. Session\)](https://open.spotify.com/track/3qe0owkqEFJoNWdk6HISt9) | [The Kolors](https://open.spotify.com/artist/72A0Z8q8NiochyK9gUHpCR) | [LA COSA GIUSTA \(Abbey Rd\. Session\)](https://open.spotify.com/album/2HGrgze6ina2hKq55Wf3AM) | 3:33 |
 | 4 | [L’Amante & il Bpolare](https://open.spotify.com/track/2E0rjpic3dPMYCdk8bL0Fk) | [G.Mineiro](https://open.spotify.com/artist/1dlyjeDlgXalzt5oqbgWDs), [Flatpearl](https://open.spotify.com/artist/2ifTEcQqKSPwijIEcPHQ1R), [Succo](https://open.spotify.com/artist/1l1A1U8VJM15W7zonFqKhg) | [L’Amante & il Bpolare](https://open.spotify.com/album/6ypBtNjdscOUNrlLHzHBmX) | 3:11 |
-| 5 | [SKHATE](https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe) | [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW) | [LEBONSKI PARK LIVE26](https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1) | 2:46 |
+| 5 | [SKHATE \(feat\. LE CARIE\)](https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe) | [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW), [LE CARIE](https://open.spotify.com/artist/2A8udj5MEQyHsfVJjXmukj) | [LEBONSKI PARK LIVE26](https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1) | 2:46 |
 | 6 | [Regole](https://open.spotify.com/track/6xfAG8fYNMC8s7zFpu0QvF) | [Pinguini Tattici Nucleari](https://open.spotify.com/artist/6RdcIWVKYYzNzjQRd3oyHS) | [Replay](https://open.spotify.com/album/1ZAO7iPIQLvYzG61agYaTg) | 2:14 |
 | 7 | [Sopravvivo](https://open.spotify.com/track/39Ev92o0tGcenHBAkh1zut) | [Mina](https://open.spotify.com/artist/3HL1CyOnDLFJo1Rr8YBlKy) | [Sottosopra](https://open.spotify.com/album/1Qv9gjhar79E8OcoSdWwTz) | 3:29 |
 | 8 | [Lonely](https://open.spotify.com/track/37us1Hjxg0jGS7pkDIMiRP) | [Lous and The Yakuza](https://open.spotify.com/artist/2HPiMwJktBXqakN0hnON2R) | [Lonely](https://open.spotify.com/album/4toamrd1Bhp3w7C8F55Gst) | 3:27 |
@@ -48,7 +48,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 | 38 | [Paranoia \(feat\. LILCR\)](https://open.spotify.com/track/1TyTSTjndUjCJ17IpoProd) | [Abby 6ix](https://open.spotify.com/artist/19nW3VjtThtO0ek8Ymmg9P), [LILCR](https://open.spotify.com/artist/44pyDZDAHZP2Tt0kcPHK1S) | [Corner Tales](https://open.spotify.com/album/5f155bvL0PvXjNgPGRuRyI) | 3:31 |
 | 39 | [7arbi](https://open.spotify.com/track/4YG8qU2X4zO8mz0xzrdOjH) | [Ziko La Neuf](https://open.spotify.com/artist/2X0NWGbPMUPR69NBItE8Gd) | [7arbi](https://open.spotify.com/album/0yTjoSQze2kR0aWQ573pBJ) | 2:14 |
 | 40 | [ricordi?](https://open.spotify.com/track/4W9nW0u8qt1FMcxgFQGSFk) | [Maury North](https://open.spotify.com/artist/4HxI6ooJCfn4mJmvOzgyry) | [ricordi?](https://open.spotify.com/album/6zFZoBCvIa7WheAD0yRbFU) | 2:09 |
-| 41 | [Toma](https://open.spotify.com/track/38bG0nfR5wAnRjIBPCG4vW) | [DDM](https://open.spotify.com/artist/0G8zq8IrKIR5at4Lsq2XmV), [Whizy](https://open.spotify.com/artist/5Cb508kGFzNJvPDsu9KgP2) | [Toma](https://open.spotify.com/album/0SiaJGdA1ZPtCJtrswG36Y) | 2:28 |
+| 41 | [Toma](https://open.spotify.com/track/38bG0nfR5wAnRjIBPCG4vW) | [DDM](https://open.spotify.com/artist/0G8zq8IrKIR5at4Lsq2XmV), [Whizy](https://open.spotify.com/artist/5Cb508kGFzNJvPDsu9KgP2), [Yung Snapp](https://open.spotify.com/artist/4y5lvMadZv6NAv8RgcCRem) | [Toma](https://open.spotify.com/album/0SiaJGdA1ZPtCJtrswG36Y) | 2:28 |
 | 42 | [TRA LE MANI](https://open.spotify.com/track/0TWoWVRob3N75kVAFmwaIO) | [LeeZo](https://open.spotify.com/artist/6hifLfYY0cuT5LXjnV3xkj), [Coche](https://open.spotify.com/artist/486QQMJgZEn5lRL4FRlvQy) | [TRA LE MANI](https://open.spotify.com/album/1rUu1ijcp1MulE0uRmZUeN) | 3:01 |
 | 43 | [IL MIO MODO DI FARE](https://open.spotify.com/track/6WMDASa71p7GEtzLCnKiZH) | [foocus](https://open.spotify.com/artist/1XYpSPrrhDCaqMWhRBOuk8) | [IL MIO MODO DI FARE](https://open.spotify.com/album/5twqljz8wjtOPYsFIZcLKS) | 2:20 |
 | 44 | [Goku](https://open.spotify.com/track/5zFrvbkfMvwctplCaCE5xk) | [Leam](https://open.spotify.com/artist/5unMeXu4SMNZXy64Ad48VO) | [Goku](https://open.spotify.com/album/0EZJGneIyiuCwJFHWZ5xKo) | 1:46 |
@@ -61,7 +61,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 | 51 | [HALO \(feat\. Emeli Sandé\)](https://open.spotify.com/track/1RNN34HHulYCnUqmt1l823) | [Angelique Kidjo](https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M), [Emeli Sandé](https://open.spotify.com/artist/7sfgqEdoeBTjd8lQsPT3Cy) | [MORE HOPE!!](https://open.spotify.com/album/2VmHHTZJGZo7ZrLzxqjZM0) | 2:35 |
 | 52 | [Immensamente](https://open.spotify.com/track/6JHTBZkQmf1CiOBIO96WgM) | [Tricarico](https://open.spotify.com/artist/7EPKocezwQQ2Ni9CKakEq2) | [Immensamente](https://open.spotify.com/album/5quBXpVtQTavVRbjPWB5XN) | 3:18 |
 | 53 | [Il Meglio Di Me](https://open.spotify.com/track/0IzQWJM1V8KbzoeXDbEy0z) | [Marco Carta](https://open.spotify.com/artist/3fNxc8lFimZHQfRZHeskfj) | [Il Meglio Di Me](https://open.spotify.com/album/3Fgplx26exRUA02Jq2uxnr) | 3:45 |
-| 54 | [Track 1](https://open.spotify.com/track/4YyonqRt0L5lGuEa6uzJLs) | [Sierra](https://open.spotify.com/artist/5LxvWvFRXBDQBVI9LwwmVp) | [INTIFADA](https://open.spotify.com/album/7IPf8Mge6gobVEvuD7emm0) | 0:00 |
+| 54 | [l’immenso](https://open.spotify.com/track/4YyonqRt0L5lGuEa6uzJLs) | [Sierra](https://open.spotify.com/artist/5LxvWvFRXBDQBVI9LwwmVp) | [INTIFADA](https://open.spotify.com/album/7IPf8Mge6gobVEvuD7emm0) | 2:52 |
 | 55 | [392](https://open.spotify.com/track/2OTvbzLe2ef6MLzitu7Ppt) | [Kres](https://open.spotify.com/artist/3Ek4gPnmrwsHtyQQWCdHsw) | [392](https://open.spotify.com/album/5FiiWC3Vscsp4WKx40VpfJ) | 2:28 |
 | 56 | [Malcolm](https://open.spotify.com/track/019n6B4U0KERNYJdppb9Jb) | [zorah](https://open.spotify.com/artist/0bQwlyGwzbEUqB0p3m2YM6) | [Malcolm](https://open.spotify.com/album/2s1nagdu4HVXb5WpGZyOcw) | 2:51 |
 | 57 | [Revenge](https://open.spotify.com/track/0qzN3e7sQKpqrhb88imQ3Y) | [Vybes](https://open.spotify.com/artist/1CCl7am3EnML5UThCzoVJE) | [Revenge](https://open.spotify.com/album/630NSnrbGy1i7KFd6fHhPE) | 3:22 |

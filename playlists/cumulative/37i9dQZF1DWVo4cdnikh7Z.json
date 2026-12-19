@@ -6762,12 +6762,12 @@
       },
       "artists": [
         {
-          "name": "Adithya RK",
-          "url": "https://open.spotify.com/artist/2AQwMDyDvgpZcHLITOpgpm"
-        },
-        {
           "name": "A.R. Rahman",
           "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
+        },
+        {
+          "name": "Adithya RK",
+          "url": "https://open.spotify.com/artist/2AQwMDyDvgpZcHLITOpgpm"
         },
         {
           "name": "Mashook Rahman",
@@ -38308,7 +38308,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 272638,
       "name": "Naalai Namathaagumey",
       "url": "https://open.spotify.com/track/5emoW3MJrboxEv4kyx35N6"
@@ -49767,6 +49767,36 @@
     },
     {
       "album": {
+        "name": "Raaja Raaja (From \"Vettuvam\")",
+        "url": "https://open.spotify.com/album/2YaVcHO6cH9t2nyvI1qvW9"
+      },
+      "artists": [
+        {
+          "name": "G. V. Prakash",
+          "url": "https://open.spotify.com/artist/5VVN3xZw1i2qihfITZlvCZ"
+        },
+        {
+          "name": "Arivu",
+          "url": "https://open.spotify.com/artist/7rVV9d6vc4FLT752uRuk71"
+        },
+        {
+          "name": "Sinduri Vishal",
+          "url": "https://open.spotify.com/artist/6KjiNHnbm1CNrIN0z7wJtO"
+        },
+        {
+          "name": "K.Muthulakshmi",
+          "url": "https://open.spotify.com/artist/2N0zYDgHeNrKG7yZQjMUGB"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 276428,
+      "name": "Raaja Raaja (From \"Vettuvam\")",
+      "url": "https://open.spotify.com/track/5D4UlEvmCZebjeG33UMvgP"
+    },
+    {
+      "album": {
         "name": "Raakkatchi (From \"Ezhumalai\") (Tamil Version)",
         "url": "https://open.spotify.com/album/6iJX3OWvkwqcgZFkgGtfWr"
       },
@@ -50418,7 +50448,7 @@
       ],
       "date_added": "2026-08-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 259852,
       "name": "Radhimaa - From \"Think Indie\"",
       "url": "https://open.spotify.com/track/6jJHYbJReFfR2ieGzRP5bq"

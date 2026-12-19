@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/30nRN1DuqfzOaiAG4taLua.md) - [plain]
 
 > 
 
-[BLK OUT](https://open.spotify.com/user/e97cbvfmxaxk9vaals1a70zla) - 19 likes - 69 songs - 3 hr 45 min
+[BLK OUT](https://open.spotify.com/user/e97cbvfmxaxk9vaals1a70zla) - 19 likes - 70 songs - 3 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,5 +77,6 @@ pretty - [cumulative](/playlists/cumulative/30nRN1DuqfzOaiAG4taLua.md) - [plain]
 | 67 | [1800](https://open.spotify.com/track/2zOk9axSPQeU5Dshj8GUO0) | [CID](https://open.spotify.com/artist/4FCzCS0KEgb0rgySWINItO), [Taylr Renee](https://open.spotify.com/artist/27feHJH3VKyk8FgOndiWU8) | [1800](https://open.spotify.com/album/15SJmlfMzobIOkBAf9djSl) | 2:33 |
 | 68 | [Control](https://open.spotify.com/track/7o3m0OoVfFgBy8j1sxJwTF) | [SIDEPIECE](https://open.spotify.com/artist/5czbzNZZfWpyFgZyfT3Mkk), [G\-POL](https://open.spotify.com/artist/3O5mszIMh6g6Dt7YlhCIPM) | [Control](https://open.spotify.com/album/1zw9EoCOn4YslsqD6rumyJ) | 2:46 |
 | 69 | [Naked Girls](https://open.spotify.com/track/0RO2DSeovbBIyju4b6svZp) | [Wax Motif](https://open.spotify.com/artist/7zm3aSdmGiOkTt0aZFSO8R), [Spin Off](https://open.spotify.com/artist/04z6nGdieOEA89MgeY6ngD) | [Naked Girls](https://open.spotify.com/album/3ZNSr8jCAX77alKC30TDFW) | 3:36 |
+| 70 | [Eat It Up](https://open.spotify.com/track/3oFq62zX7pGWnxrzb2qWLO) | [DAVID BLK](https://open.spotify.com/artist/6zaro589bh7a2k8V8XtknF), [Djorgiou](https://open.spotify.com/artist/2v7l7XxC1Msytys0SFpPA3) | [Eat It Up](https://open.spotify.com/album/3svHGnUxye7Cwdt1JxmmhE) | 3:39 |
 
-Snapshot ID: `AAAAa5+wwnuiy9p8rS0yGWjTLa5kZC3J`
+Snapshot ID: `AAAAbP1fmBQ+IQjleDb4laJ59iSsYtu4`

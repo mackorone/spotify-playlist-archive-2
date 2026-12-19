@@ -1,12 +1,12 @@
 {
   "description": "\u30d2\u30c3\u30d7\u30db\u30c3\u30d7\u306e\u6700\u65b0\u30c8\u30ec\u30f3\u30c9\u3092\u3053\u3053\u3067\u30c1\u30a7\u30c3\u30af\uff01 Cover: Awich, Kohjiya, T-Pablow / \u6c34\u66dc\u66f4\u65b0\u3002\u30de\u30a4\u30e9\u30a4\u30d6\u30e9\u30ea\u306b\u4fdd\u5b58\u3057\u3066\u6bce\u9031\u30c1\u30a7\u30c3\u30af\u3057\u3088\u3046",
-  "num_followers": 157193,
+  "num_followers": 157207,
   "original_name": "+81 Connect: J-HipHop \u6700\u65b0\u6ce8\u76ee\u66f2",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGp1iQEognDEPMOeYe17xsMkgDhM",
+  "snapshot_id": "AAAAAFNLGAu1cJG5qtzv7yequ6dE0rRw",
   "tracks": [
     {
       "added_at": "2026-12-15 15:00:17",
@@ -33,6 +33,26 @@
       "url": "https://open.spotify.com/track/6C33IuIYWA4cFalYyUcjpp"
     },
     {
+      "added_at": "2026-12-18 05:44:00",
+      "album": {
+        "name": "DOPAMINE (feat. Masato Hayashi)",
+        "url": "https://open.spotify.com/album/6o9UIJ8vhtEHxTXZZkrnPu"
+      },
+      "artists": [
+        {
+          "name": "Pxrge Trxxxper",
+          "url": "https://open.spotify.com/artist/4IxdeBhAksJLxEMRzvdWie"
+        },
+        {
+          "name": "Masato Hayashi",
+          "url": "https://open.spotify.com/artist/5j7m1n3HAdmbJoYMizwzk2"
+        }
+      ],
+      "duration_ms": 186590,
+      "name": "DOPAMINE (feat. Masato Hayashi)",
+      "url": "https://open.spotify.com/track/6yVbldUhOETUchPJ57ZBH5"
+    },
+    {
       "added_at": "2026-12-02 07:09:18",
       "album": {
         "name": "0\u304b\u30891",
@@ -47,6 +67,86 @@
       "duration_ms": 157450,
       "name": "0\u304b\u30891",
       "url": "https://open.spotify.com/track/5pkTqhgTfGZ7pKJrdZQdbR"
+    },
+    {
+      "added_at": "2026-12-18 05:44:00",
+      "album": {
+        "name": "Praying",
+        "url": "https://open.spotify.com/album/5N2Srt6MR3s1L734dvGurn"
+      },
+      "artists": [
+        {
+          "name": "AI jacky",
+          "url": "https://open.spotify.com/artist/6cOuEef5ejInNSGz7d2OLU"
+        }
+      ],
+      "duration_ms": 137815,
+      "name": "Praying",
+      "url": "https://open.spotify.com/track/6lOFQ5Yzj2spZ1TFjPj6Ga"
+    },
+    {
+      "added_at": "2026-12-15 15:00:17",
+      "album": {
+        "name": "I NEED U",
+        "url": "https://open.spotify.com/album/5XROSxp9flMGuNQVyWwMcs"
+      },
+      "artists": [
+        {
+          "name": "DJ KANJI",
+          "url": "https://open.spotify.com/artist/2pNpSANblSC6W1FgxkAAzN"
+        },
+        {
+          "name": "sh1t",
+          "url": "https://open.spotify.com/artist/3IchFX2kpT6ARyP7hURWyo"
+        },
+        {
+          "name": "Bene Baby",
+          "url": "https://open.spotify.com/artist/4qd1YiKsGPymzmgZLBYY8g"
+        }
+      ],
+      "duration_ms": 209480,
+      "name": "I NEED U",
+      "url": "https://open.spotify.com/track/6mpGTnvpYUvh47cmRQsKCg"
+    },
+    {
+      "added_at": "2026-12-16 04:09:26",
+      "album": {
+        "name": "\u5927\u96ea",
+        "url": "https://open.spotify.com/album/1EblRHiFWn9VUO3AXmCOxs"
+      },
+      "artists": [
+        {
+          "name": "Filix\u738b",
+          "url": "https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC"
+        },
+        {
+          "name": "Yog*",
+          "url": "https://open.spotify.com/artist/4Yu1jfEQO3TLm9sT1JapUw"
+        }
+      ],
+      "duration_ms": 170434,
+      "name": "\u3057\u3083\u30fc\u306d\u30fc\u308f (feat. Yog*)",
+      "url": "https://open.spotify.com/track/0cdx4Gr1GPb0sPLB4yHxZa"
+    },
+    {
+      "added_at": "2026-12-18 05:44:00",
+      "album": {
+        "name": "Kawaii or Die (feat. 7)",
+        "url": "https://open.spotify.com/album/0NUlyoHG6S1NtXB6q7sGF6"
+      },
+      "artists": [
+        {
+          "name": "IFE",
+          "url": "https://open.spotify.com/artist/5kOyuyCpavgMRLO2XIDSS5"
+        },
+        {
+          "name": "7",
+          "url": "https://open.spotify.com/artist/2ZC0XLLz6C3oWZUTUdRIwn"
+        }
+      ],
+      "duration_ms": 182032,
+      "name": "Kawaii or Die (feat. 7)",
+      "url": "https://open.spotify.com/track/2SkwLxcOcLZpIy6FvzDW64"
     },
     {
       "added_at": "2026-12-08 15:00:19",
@@ -93,24 +193,20 @@
       "url": "https://open.spotify.com/track/2Jf1031ewMGtH3j7zoX9Ao"
     },
     {
-      "added_at": "2026-12-16 04:09:26",
+      "added_at": "2026-12-18 05:44:00",
       "album": {
-        "name": "\u5927\u96ea",
-        "url": "https://open.spotify.com/album/1EblRHiFWn9VUO3AXmCOxs"
+        "name": "Budz songs ~ Outro",
+        "url": "https://open.spotify.com/album/51WOPKDTrLNdOr7tostsbf"
       },
       "artists": [
         {
-          "name": "Filix\u738b",
-          "url": "https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC"
-        },
-        {
-          "name": "Yog*",
-          "url": "https://open.spotify.com/artist/4Yu1jfEQO3TLm9sT1JapUw"
+          "name": "G PLANTS",
+          "url": "https://open.spotify.com/artist/4iCVfqA83pTcu5Dngc2v6u"
         }
       ],
-      "duration_ms": 170434,
-      "name": "\u3057\u3083\u30fc\u306d\u30fc\u308f (feat. Yog*)",
-      "url": "https://open.spotify.com/track/0cdx4Gr1GPb0sPLB4yHxZa"
+      "duration_ms": 228276,
+      "name": "Budz songs ~ Outro",
+      "url": "https://open.spotify.com/track/5cIaXId24odRvWeOClJAQQ"
     },
     {
       "added_at": "2026-12-15 15:00:17",
@@ -163,30 +259,6 @@
       "duration_ms": 213169,
       "name": "Switch (feat. Daichi Yamamoto)",
       "url": "https://open.spotify.com/track/3Z7bDdcaUtxYW440JUnsG3"
-    },
-    {
-      "added_at": "2026-12-15 15:00:17",
-      "album": {
-        "name": "I NEED U",
-        "url": "https://open.spotify.com/album/5XROSxp9flMGuNQVyWwMcs"
-      },
-      "artists": [
-        {
-          "name": "DJ KANJI",
-          "url": "https://open.spotify.com/artist/2pNpSANblSC6W1FgxkAAzN"
-        },
-        {
-          "name": "sh1t",
-          "url": "https://open.spotify.com/artist/3IchFX2kpT6ARyP7hURWyo"
-        },
-        {
-          "name": "Bene Baby",
-          "url": "https://open.spotify.com/artist/4qd1YiKsGPymzmgZLBYY8g"
-        }
-      ],
-      "duration_ms": 209480,
-      "name": "I NEED U",
-      "url": "https://open.spotify.com/track/6mpGTnvpYUvh47cmRQsKCg"
     },
     {
       "added_at": "2026-11-26 15:00:16",
@@ -271,6 +343,26 @@
       "duration_ms": 170322,
       "name": "I Should (feat. Lisa lil vinci)",
       "url": "https://open.spotify.com/track/2VZe6yj1mEqUq8sOnyNZB3"
+    },
+    {
+      "added_at": "2026-12-18 05:44:00",
+      "album": {
+        "name": "25",
+        "url": "https://open.spotify.com/album/27akyddguvqu9E7jmLNBN1"
+      },
+      "artists": [
+        {
+          "name": "7",
+          "url": "https://open.spotify.com/artist/2ZC0XLLz6C3oWZUTUdRIwn"
+        },
+        {
+          "name": "VLOT",
+          "url": "https://open.spotify.com/artist/5I9DSyEXlMP12Qw59gshyk"
+        }
+      ],
+      "duration_ms": 151409,
+      "name": "25",
+      "url": "https://open.spotify.com/track/4mbpqmADHF2aa3C9VgRvF9"
     },
     {
       "added_at": "2026-12-08 15:00:19",

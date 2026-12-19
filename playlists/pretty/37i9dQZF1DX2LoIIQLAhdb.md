@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2LoIIQLAhdb.md) - [plain]
 
 > Le R&B français, nouvelle ère\. Photo : Ronisia
 
-[Spotify](https://open.spotify.com/user/spotify) - 203,900 likes - 40 songs - 1 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 203,962 likes - 40 songs - 1 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2LoIIQLAhdb.md) - [plain]
 | 9 | [Replay](https://open.spotify.com/track/38bfxRHZXxdIgikV4xFYuP) | [Ronisia](https://open.spotify.com/artist/4krMq8pXkLVTGplpYgHlnV) | [Sensation](https://open.spotify.com/album/7ssHO3Sljdx8vlZQGT4TRM) | 2:33 |
 | 10 | [Nostalgie](https://open.spotify.com/track/4OL4yypv1wOkTeYwAXG2Jg) | [Arma Jackson](https://open.spotify.com/artist/22I8wvU1Zw6EMiOt4W98BN), [Tayron Kwidan's](https://open.spotify.com/artist/1wlqglR1kdPF2T0Rxee11v) | [Nostalgie](https://open.spotify.com/album/2E6tb0Q74o8290l8E6vjX4) | 2:59 |
 | 11 | [Faux pas](https://open.spotify.com/track/5Tr0QsVcH8V7xPpxSJLwU0) | [RnBoi](https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc) | [Après Minuit](https://open.spotify.com/album/1VgZg4mE4Uq1YqrIkQgQDv) | 2:24 |
-| 12 | [Track 1](https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP) | [Matieu White](https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9) | [LIÉS](https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ) | 0:00 |
+| 12 | [IDKW](https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP) | [Matieu White](https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9), [Maurane Voyer](https://open.spotify.com/artist/6Lm6gwG8tJd3cvUL9he351) | [LIÉS](https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ) | 3:04 |
 | 13 | [Speciale](https://open.spotify.com/track/1x8K4XHZvfvvEUD0IObuIL) | [Gol.d](https://open.spotify.com/artist/1iq9ebpFaCHQ4FbAQWnTtV) | [Speciale](https://open.spotify.com/album/5uEK9OPQwQOwsRUm1d8Qgd) | 2:50 |
 | 14 | [Bandit légal](https://open.spotify.com/track/6A17p8l6SQfHJkElabov5F) | [Beverly Bardo](https://open.spotify.com/artist/2zy9CTdiQNRBLOJiyH5Zol) | [Bandit légal](https://open.spotify.com/album/6mJTosMrjczXKIjD2iMDjl) | 3:38 |
 | 15 | [On M'appelle](https://open.spotify.com/track/2D5fOZIFcCDHJURmvA59wL) | [Free\-B](https://open.spotify.com/artist/59smr0LT44HccJ5cgqGaGZ), [Merveille](https://open.spotify.com/artist/6a4YQ8ebVHffAYNkHn9nc8) | [On M'appelle](https://open.spotify.com/album/0T3PBy3cMtadWT2in0liWV) | 2:52 |

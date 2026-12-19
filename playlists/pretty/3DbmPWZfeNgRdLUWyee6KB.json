@@ -6,7 +6,7 @@
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAaf+e3DRVH+MwNpEQQxSrVyCfXmc8a",
+  "snapshot_id": "AAAahNGZM6RyXWpRnd5z6ACbNw5tFq3W",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -2619,6 +2619,86 @@
       "duration_ms": 230000,
       "name": "CANVAS - Piano & Strings Version",
       "url": "https://open.spotify.com/track/6hOR83PJN3mFTVVoxwZ314"
+    },
+    {
+      "added_at": "2026-12-18 08:43:26",
+      "album": {
+        "name": "Mighty God",
+        "url": "https://open.spotify.com/album/6lNzJd1Wsmw6O4KpMjVAtw"
+      },
+      "artists": [
+        {
+          "name": "Sotom Beals",
+          "url": "https://open.spotify.com/artist/6QVhJaJhSInMO4s4Fj9H9F"
+        }
+      ],
+      "duration_ms": 327567,
+      "name": "Mighty God",
+      "url": "https://open.spotify.com/track/4dV7incYzwxjkF0bNZwwof"
+    },
+    {
+      "added_at": "2026-12-18 08:43:34",
+      "album": {
+        "name": "Rime Sperse",
+        "url": "https://open.spotify.com/album/4PsWnF51AEQgiaFSQMFwhL"
+      },
+      "artists": [
+        {
+          "name": "Antonio Panice",
+          "url": "https://open.spotify.com/artist/51CMOjtOwsg5kADL09GHQU"
+        }
+      ],
+      "duration_ms": 198949,
+      "name": "Itaca",
+      "url": "https://open.spotify.com/track/55VcEhuBJSsvLMkoSUSsSM"
+    },
+    {
+      "added_at": "2026-12-18 08:43:36",
+      "album": {
+        "name": "Around The Corner",
+        "url": "https://open.spotify.com/album/6QdDZbnY03ttz40oaSrZk0"
+      },
+      "artists": [
+        {
+          "name": "M+P+G=1",
+          "url": "https://open.spotify.com/artist/2JGOZ5vT5RbnpaktBV4wQH"
+        }
+      ],
+      "duration_ms": 205095,
+      "name": "To What Is Gone",
+      "url": "https://open.spotify.com/track/0Rud6OSBuc1jOPL9UPf9Pl"
+    },
+    {
+      "added_at": "2026-12-18 08:43:37",
+      "album": {
+        "name": "The Things You Don't Say",
+        "url": "https://open.spotify.com/album/1toh8XZjOXgBuMVbMlkHQw"
+      },
+      "artists": [
+        {
+          "name": "McKayla Michelle",
+          "url": "https://open.spotify.com/artist/14RIpvHLel1ghkovrPsu6h"
+        }
+      ],
+      "duration_ms": 218035,
+      "name": "The Things You Don't Say",
+      "url": "https://open.spotify.com/track/5jgM7xqUxgqkw1vTLyAFwn"
+    },
+    {
+      "added_at": "2026-12-18 08:43:37",
+      "album": {
+        "name": "Slim Loris",
+        "url": "https://open.spotify.com/album/2T8J5nYDNsaLIdIZdZ6KMf"
+      },
+      "artists": [
+        {
+          "name": "Slim Loris",
+          "url": "https://open.spotify.com/artist/4i1M26n7NN5vINKv3VfuHu"
+        }
+      ],
+      "duration_ms": 228797,
+      "name": "Wasted Opportunity",
+      "url": "https://open.spotify.com/track/3oKChyT4jveN3nCmqP1F2a"
     }
   ],
   "unique_name": "New Indie Music",

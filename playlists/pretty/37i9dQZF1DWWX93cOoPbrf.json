@@ -1,15 +1,135 @@
 {
   "description": "Lo m\u00e1s fresco de los corridones. Tito Torbellino Jr en portada.",
-  "num_followers": 996031,
+  "num_followers": 996394,
   "original_name": "Corridos 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJlEgoeep+yWlc4MLMCetH3OmeT3",
+  "snapshot_id": "AAAAANMkbNBgvOB4GqNGZmeA3bCVb6ZP",
   "tracks": [
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
+      "album": {
+        "name": "Le Dije Carnal",
+        "url": "https://open.spotify.com/album/7bdfz6CVux7Kow0VbjXlyh"
+      },
+      "artists": [
+        {
+          "name": "Eley Romero",
+          "url": "https://open.spotify.com/artist/59LngyBMq7f3sseWJKSLdl"
+        }
+      ],
+      "duration_ms": 117093,
+      "name": "Le Dije Carnal",
+      "url": "https://open.spotify.com/track/0x0rnemZxGCcxcwZmyDtv2"
+    },
+    {
+      "added_at": "2026-12-18 10:24:23",
+      "album": {
+        "name": "Una Vez Mas",
+        "url": "https://open.spotify.com/album/269w5rS4viMFaaWEkL7SeP"
+      },
+      "artists": [
+        {
+          "name": "Herencia De Grandes",
+          "url": "https://open.spotify.com/artist/0ocHleb3SllGNQQcDH35Xz"
+        }
+      ],
+      "duration_ms": 150250,
+      "name": "El Barbas 2",
+      "url": "https://open.spotify.com/track/7kVpGDQ3Qwxv4G9ikyRvoo"
+    },
+    {
+      "added_at": "2026-12-18 10:24:23",
+      "album": {
+        "name": "Al Estilo 602",
+        "url": "https://open.spotify.com/album/4Ja6WNfYc47vvMX7OdsDpn"
+      },
+      "artists": [
+        {
+          "name": "Edgardo Nu\u00f1ez",
+          "url": "https://open.spotify.com/artist/0mA4dkNGiN4fqTBi2SLlAv"
+        }
+      ],
+      "duration_ms": 170115,
+      "name": "El Necio",
+      "url": "https://open.spotify.com/track/0X8m67lGuvhccjPPa7ItMS"
+    },
+    {
+      "added_at": "2026-12-18 10:24:23",
+      "album": {
+        "name": "El Noble",
+        "url": "https://open.spotify.com/album/1FiRl9L3jSym6tCYVtEeIG"
+      },
+      "artists": [
+        {
+          "name": "Equipo HC",
+          "url": "https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ"
+        }
+      ],
+      "duration_ms": 173802,
+      "name": "El Noble",
+      "url": "https://open.spotify.com/track/2SShVRoLgbBqwGbicRHSjH"
+    },
+    {
+      "added_at": "2026-12-18 10:24:23",
+      "album": {
+        "name": "AL MILL\u00d3N",
+        "url": "https://open.spotify.com/album/7CZC32CZ7vMcOEA74jMBMg"
+      },
+      "artists": [
+        {
+          "name": "C\u00f3digo FN",
+          "url": "https://open.spotify.com/artist/4A4qYy2jK9DDN1OHV0nLkH"
+        },
+        {
+          "name": "El Rabbanito",
+          "url": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
+        }
+      ],
+      "duration_ms": 175566,
+      "name": "AL MILL\u00d3N",
+      "url": "https://open.spotify.com/track/11u45gUyvDAYmIdrnpwack"
+    },
+    {
+      "added_at": "2026-12-18 10:24:23",
+      "album": {
+        "name": "Full Black",
+        "url": "https://open.spotify.com/album/15Ss0THnkliClL90VKrmoc"
+      },
+      "artists": [
+        {
+          "name": "Los Juniors de La Monta\u00f1a",
+          "url": "https://open.spotify.com/artist/304T5qiPITdwBthiURWORg"
+        }
+      ],
+      "duration_ms": 142762,
+      "name": "Full Black",
+      "url": "https://open.spotify.com/track/1fbvRAgQ29skcEHnLo1xHJ"
+    },
+    {
+      "added_at": "2026-12-18 10:24:23",
+      "album": {
+        "name": "No Es Novedad",
+        "url": "https://open.spotify.com/album/0oNPf29Xt4AOSH1c9qb9nI"
+      },
+      "artists": [
+        {
+          "name": "Beto Vega",
+          "url": "https://open.spotify.com/artist/4sB1zr9B9t2OgQtdejswak"
+        },
+        {
+          "name": "Ra\u00fal Beltran",
+          "url": "https://open.spotify.com/artist/1XrNDYzPQVM08PdMRn1mvP"
+        }
+      ],
+      "duration_ms": 131945,
+      "name": "No Es Novedad",
+      "url": "https://open.spotify.com/track/0znZXxbPyJ1wOakxGVes1t"
+    },
+    {
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Zero Miedo",
         "url": "https://open.spotify.com/album/7HrfYnhghrbulpPqnedFu1"
@@ -25,7 +145,7 @@
       "url": "https://open.spotify.com/track/4U0Rfjm3l4lw7yio3NSIUf"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Gallo Jugado",
         "url": "https://open.spotify.com/album/0b7jKVSXwY4gE2k4q5qixG"
@@ -41,7 +161,7 @@
       "url": "https://open.spotify.com/track/0ivItBrrbmwCsZJW4MBmxS"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Disco Duro",
         "url": "https://open.spotify.com/album/5mcdCvSBMJEYFqAfMqTpkg"
@@ -57,7 +177,7 @@
       "url": "https://open.spotify.com/track/74xJZcGkLDPSXcX9KHlWsv"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Oveja Negra",
         "url": "https://open.spotify.com/album/1v4zFBshC4YmJv1snxbxWC"
@@ -77,7 +197,7 @@
       "url": "https://open.spotify.com/track/7LcDqOSX8tVQSAbDAdFUuk"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "El Cholo",
         "url": "https://open.spotify.com/album/3hF8Kl76rjyHZArTD34FxJ"
@@ -93,7 +213,7 @@
       "url": "https://open.spotify.com/track/5MO1WZJ7dLUqMwxeF42OF6"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Besos De Judas (En Vivo)",
         "url": "https://open.spotify.com/album/0UHUOIN8GyN5GftSuiG4Ha"
@@ -109,7 +229,7 @@
       "url": "https://open.spotify.com/track/3PtZZAosXGTTdRJNcSZiNI"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Alfonso Peralta - con tuba y Tololoche",
         "url": "https://open.spotify.com/album/6Tmkb6VLnUsNjXg8MFcoZJ"
@@ -133,7 +253,7 @@
       "url": "https://open.spotify.com/track/7ECwcmQV8AovNzVDQ5as7p"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Camaron con Pulpo",
         "url": "https://open.spotify.com/album/6hJcfgrzpYGSRM4yAxzPj4"
@@ -153,7 +273,7 @@
       "url": "https://open.spotify.com/track/5RLYmkKVbc40Sckd9G0w2i"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Asi Es Mi Cartel",
         "url": "https://open.spotify.com/album/3FbI0p9Ayg8ViGg3PpgMl9"
@@ -177,7 +297,7 @@
       "url": "https://open.spotify.com/track/73nI8NK2OA3J2c0NmwXlwP"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "James Bond",
         "url": "https://open.spotify.com/album/3XxslGTQgQ2QSJ4ZS4ExrP"
@@ -197,7 +317,7 @@
       "url": "https://open.spotify.com/track/0SW1ITS7oRxBv46PTNSwws"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Disco Duro",
         "url": "https://open.spotify.com/album/5mcdCvSBMJEYFqAfMqTpkg"
@@ -213,7 +333,7 @@
       "url": "https://open.spotify.com/track/3yN3wGyjSY7elI8Yyip8YY"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "No Andamos Jugando",
         "url": "https://open.spotify.com/album/5DIOB0rZap90e7bI4htnaL"
@@ -229,7 +349,7 @@
       "url": "https://open.spotify.com/track/1L50rpnuy488ZKIPeo7RhE"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "King",
         "url": "https://open.spotify.com/album/26i4SSbMqwNxoEstvOS4Rk"
@@ -245,7 +365,7 @@
       "url": "https://open.spotify.com/track/4pg4DPOXXURWJOcNVOZrq6"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Taco El Gordo",
         "url": "https://open.spotify.com/album/0kJrfglEj48HLBkd56dAEU"
@@ -265,7 +385,7 @@
       "url": "https://open.spotify.com/track/1zfhyz8U2fphLwwmU8Xa5Q"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Watermelon",
         "url": "https://open.spotify.com/album/1e4ObhFSaYNZlFn6gQ9HOm"
@@ -281,7 +401,7 @@
       "url": "https://open.spotify.com/track/624ov1T0dI7HdER8ZYiMri"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "STAR (Deluxe Version)",
         "url": "https://open.spotify.com/album/3ulpgz1vE0A0Mw8wrUbdnn"
@@ -297,7 +417,7 @@
       "url": "https://open.spotify.com/track/492ZTkksqj8NhWSUmtl989"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "La M\u00e1s Chula (Deluxe)",
         "url": "https://open.spotify.com/album/6POpUaHCq5vKUcZkqeFlUy"
@@ -313,7 +433,7 @@
       "url": "https://open.spotify.com/track/2kApra6zGbuL0bGasJfqCK"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Wall Street",
         "url": "https://open.spotify.com/album/3FvLAl9WsHBnWqhKPS3kQD"
@@ -329,7 +449,7 @@
       "url": "https://open.spotify.com/track/0jcMfmjkoFqxWAB4Xx8mr0"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Cuando Yo Me Muera",
         "url": "https://open.spotify.com/album/5YEDDnQxM5ebCTsRotIcoy"
@@ -349,7 +469,7 @@
       "url": "https://open.spotify.com/track/75MQzeH9gyqCtuOAORQCBe"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "POBREZA",
         "url": "https://open.spotify.com/album/5nDph105yHGAkpxzPcECmn"
@@ -365,7 +485,7 @@
       "url": "https://open.spotify.com/track/4AATId93B1TCWF6gXplaQr"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "2:22",
         "url": "https://open.spotify.com/album/3Mkno5rFGmhbENUCv0WTrl"
@@ -381,7 +501,7 @@
       "url": "https://open.spotify.com/track/7v6nGyWd2XDMDJo8naooPW"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "LOS FINOS VAN CON LOS FINOS",
         "url": "https://open.spotify.com/album/3OW0XilmUmash7ew36ruAb"
@@ -397,7 +517,7 @@
       "url": "https://open.spotify.com/track/76ZJrlSFSru6WkDqd2TsA1"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Las Filtradas",
         "url": "https://open.spotify.com/album/5ranG1MkGTB5mHdFLXBIez"
@@ -413,7 +533,7 @@
       "url": "https://open.spotify.com/track/3BlTS0Qs6N2jfyAGFBdWai"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "La Bolsita De Coricos",
         "url": "https://open.spotify.com/album/5vs9EuuNd0DmSMDOQtmBc1"
@@ -429,7 +549,7 @@
       "url": "https://open.spotify.com/track/53AcY6UVewlf9igOwj0sLA"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "EL ZORRO 2.0",
         "url": "https://open.spotify.com/album/327O2sYA5olsYaKuTSa88A"
@@ -445,7 +565,7 @@
       "url": "https://open.spotify.com/track/3eBpEmHxqcKjy7gq8XtPpb"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "El Villano",
         "url": "https://open.spotify.com/album/12zQJk7PyAhopCJcyggiw1"
@@ -465,7 +585,7 @@
       "url": "https://open.spotify.com/track/4cvehqPs3hSur5GA3UczAj"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "La Cheyenne",
         "url": "https://open.spotify.com/album/2U2pDYoojZFMLuFSFnh06X"
@@ -485,7 +605,7 @@
       "url": "https://open.spotify.com/track/2D8tr8zp1QUuQAPUT8Uzer"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Verano Azul",
         "url": "https://open.spotify.com/album/7EX2L9cizARBzpZJXHbFuU"
@@ -505,7 +625,7 @@
       "url": "https://open.spotify.com/track/19lZQdbtrlbOWJFz9MAJjj"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Por La 15",
         "url": "https://open.spotify.com/album/3RyCLiMBVNNBkYsrq3nlBA"
@@ -525,7 +645,7 @@
       "url": "https://open.spotify.com/track/2ViDepyob7vFkGkf6z8l7C"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Un Viaje Diferente, Vol. II",
         "url": "https://open.spotify.com/album/5X0ZLw1Sigk4NnGB5GuLSH"
@@ -545,7 +665,7 @@
       "url": "https://open.spotify.com/track/1hUB0yXjrGNXc8gkshTf86"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Botonas 91",
         "url": "https://open.spotify.com/album/7q6AICpfNWNQ2sSEnApcxm"
@@ -565,7 +685,7 @@
       "url": "https://open.spotify.com/track/5L3reSQ6eQYGEvc5V1Mc2Z"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "10 Segundos",
         "url": "https://open.spotify.com/album/1MNZoiJp19YWtQGgGDGXQ3"
@@ -585,7 +705,7 @@
       "url": "https://open.spotify.com/track/5eI0KBRgX22ISNZsDDlEVL"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "PARA LA GUERRA LOS GUERREROS",
         "url": "https://open.spotify.com/album/6rMN1lpFYuYNPfg9watZZ7"
@@ -601,7 +721,7 @@
       "url": "https://open.spotify.com/track/2fTbb6GnwNH2lUym0oARLS"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Sin Censura",
         "url": "https://open.spotify.com/album/3jToshSl2cgirplVLcmNfO"
@@ -621,7 +741,7 @@
       "url": "https://open.spotify.com/track/6vqOxjmB8Cf2Uu4GMw09vV"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "ME DICEN SARGENTO",
         "url": "https://open.spotify.com/album/1a9Mg3YIJNLUtzfXohYRhA"
@@ -649,7 +769,7 @@
       "url": "https://open.spotify.com/track/60BLafFis43R6DlGWo2MWR"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "MA\u00d1A",
         "url": "https://open.spotify.com/album/5wo0yYSspyQB1rmtgJczuM"
@@ -665,7 +785,7 @@
       "url": "https://open.spotify.com/track/1Cu21QoqwsiM1l8Z8cvFVA"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "ATRAVESAO",
         "url": "https://open.spotify.com/album/0N2N0fNmfFL9PGIL67ziRw"
@@ -685,7 +805,7 @@
       "url": "https://open.spotify.com/track/4ihun1sKkNn0VWl8aUIbQ1"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Los Sue\u00f1os Se Trabajan (Remix)",
         "url": "https://open.spotify.com/album/17in8yiKQqFs5Sxfm5YFQM"
@@ -696,16 +816,16 @@
           "url": "https://open.spotify.com/artist/0a9vSkyCTnB36E2iZbRVtl"
         },
         {
-          "name": "Legion RG",
-          "url": "https://open.spotify.com/artist/0V10XqRWsn8EGBwzCVAE7V"
-        },
-        {
           "name": "El Rabbanito",
           "url": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
         },
         {
           "name": "Los Chavalitos",
           "url": "https://open.spotify.com/artist/49EltEYUgnAeLArhavWfT0"
+        },
+        {
+          "name": "Legion RG",
+          "url": "https://open.spotify.com/artist/0V10XqRWsn8EGBwzCVAE7V"
         }
       ],
       "duration_ms": 221946,
@@ -713,7 +833,7 @@
       "url": "https://open.spotify.com/track/6IFlg2Il0MLmxjo2LGlskD"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "EL GALLO MAS GRANDE",
         "url": "https://open.spotify.com/album/2gqdybmLvtDsN3cfTYpwSG"
@@ -729,7 +849,7 @@
       "url": "https://open.spotify.com/track/6F6qynTVt7BSBvrasjQxTc"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "La Mujer del Pelotero",
         "url": "https://open.spotify.com/album/1VCfmVLNbPujy3sIHwW6L0"
@@ -745,7 +865,7 @@
       "url": "https://open.spotify.com/track/09gN3SUfphV6q8abdleRWX"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Bien Positivo",
         "url": "https://open.spotify.com/album/22n1PzVQeJfjouj4bkU9YG"
@@ -765,7 +885,7 @@
       "url": "https://open.spotify.com/track/3fT487dNhFYz3kzgfW5n1Z"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Los Billetes",
         "url": "https://open.spotify.com/album/6166mye5jEBuhkC3SKYYe9"
@@ -781,7 +901,7 @@
       "url": "https://open.spotify.com/track/0ZWWmCuwFAQ4RxCwGbQMB0"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "No Fue Suerte",
         "url": "https://open.spotify.com/album/2Xz564ZzP6YLcPBwQT6UPV"
@@ -797,7 +917,7 @@
       "url": "https://open.spotify.com/track/0BejUNH4ngpniDIkwZTAzi"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Todo A Su Tiempo",
         "url": "https://open.spotify.com/album/0paxAZv2h2ap8Kv61MCJrL"
@@ -817,7 +937,7 @@
       "url": "https://open.spotify.com/track/0g94TT5XsEYmvgw1Eb7dvf"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "YAKUZA",
         "url": "https://open.spotify.com/album/750ro0mlyNiHoCYKdYygZC"
@@ -833,7 +953,7 @@
       "url": "https://open.spotify.com/track/2xNLHMfWrRhFkKtzwX1IWX"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "The Gemeliza",
         "url": "https://open.spotify.com/album/2UTATs0QPurLuoLmbqOFlM"
@@ -853,7 +973,7 @@
       "url": "https://open.spotify.com/track/2FlYT9gGYsfeRp3x6R1sdn"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "El Inicio De Un Legado",
         "url": "https://open.spotify.com/album/2VzhoaRitfpfRDJCXMEgxC"
@@ -869,7 +989,7 @@
       "url": "https://open.spotify.com/track/3SgkDOWnDMmyylBGvpy6AK"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Beretta (De Los Cerros La Escuela) [Remix]",
         "url": "https://open.spotify.com/album/75lZ4NLo7qi9U3z2hEEXaI"
@@ -889,7 +1009,7 @@
       "url": "https://open.spotify.com/track/3q2T7y63m6TAFKvIuJUfbL"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Voy Tendido",
         "url": "https://open.spotify.com/album/5JCpMVgXoHPVKahOFcphLJ"
@@ -905,7 +1025,7 @@
       "url": "https://open.spotify.com/track/6fT8ZPMd2oaZP3ibFYirkP"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Se Que Les Arde",
         "url": "https://open.spotify.com/album/1uDyvi7fARuZtKzRB7nPQG"
@@ -921,7 +1041,7 @@
       "url": "https://open.spotify.com/track/5fg9eVqwda8b57kmM3gW0q"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "7 Pecados",
         "url": "https://open.spotify.com/album/1eOKjir4b6iSQZAzEL25Jh"
@@ -941,7 +1061,7 @@
       "url": "https://open.spotify.com/track/2vdXE5jP68cO85oX1rVohm"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "ROCKY",
         "url": "https://open.spotify.com/album/2iXTPKz63a3xd5OmRpOl57"
@@ -957,7 +1077,7 @@
       "url": "https://open.spotify.com/track/6K3K7TtFdKK08lV69K3tUy"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "La Sonrisa No Se Borra",
         "url": "https://open.spotify.com/album/1yOquZ4pGf5ZgYJZtNdQML"
@@ -973,7 +1093,7 @@
       "url": "https://open.spotify.com/track/3S8tpQirmBXYhd7HS5Df15"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "La Chichi Mas Gorda",
         "url": "https://open.spotify.com/album/4FlZB7QrtbrhctZ4RngF6S"
@@ -993,7 +1113,7 @@
       "url": "https://open.spotify.com/track/5EnWaTDvZwJIIdEkLjJOvh"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Aguas",
         "url": "https://open.spotify.com/album/3M2ysOq0MWdkpDydIVZ07K"
@@ -1017,7 +1137,7 @@
       "url": "https://open.spotify.com/track/2KgzC2HaBfy67hMkSUDOys"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "LINAJE",
         "url": "https://open.spotify.com/album/1IUyPkacFHORWwLM9SBbOy"
@@ -1033,7 +1153,7 @@
       "url": "https://open.spotify.com/track/7FcV9ysZVFnmAOYwipRSGp"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "El Buenas Tardes",
         "url": "https://open.spotify.com/album/32JOOGL0H1g27caRVFuuIE"
@@ -1057,7 +1177,7 @@
       "url": "https://open.spotify.com/track/1gb3SXBZ05dqxy7KD616m6"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "holanda (Remix)",
         "url": "https://open.spotify.com/album/1WJ07xKsqJgU9TDkKSBkMQ"
@@ -1077,7 +1197,7 @@
       "url": "https://open.spotify.com/track/5ZZT0sywNVtrYhpbVER8lO"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "La Formula",
         "url": "https://open.spotify.com/album/6Tu1tbDt5FXknsuXpAuyFF"
@@ -1093,7 +1213,7 @@
       "url": "https://open.spotify.com/track/1eD8kj787e0mwwJ7bukv2g"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "MALAVENTURADO",
         "url": "https://open.spotify.com/album/5yu7khiP6gGSo1oOESIKxz"
@@ -1109,7 +1229,7 @@
       "url": "https://open.spotify.com/track/5D7RSyiNLzaXomCorqUiVJ"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Dandy Hats",
         "url": "https://open.spotify.com/album/2PaQhEbysv44gT3PRJ5XRs"
@@ -1125,7 +1245,7 @@
       "url": "https://open.spotify.com/track/0e3T2reBHLVK9ENgEg0WmH"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Algobierno",
         "url": "https://open.spotify.com/album/64nRIBsaqpvORMq4MWwMMx"
@@ -1145,7 +1265,7 @@
       "url": "https://open.spotify.com/track/0sgSnxmU3knTyciXomcyjG"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "NUMBER ONE",
         "url": "https://open.spotify.com/album/4iK80CPuM4qXIMaoNASIhd"
@@ -1161,7 +1281,7 @@
       "url": "https://open.spotify.com/track/5ycPjGNxz5iuIKcXfBcEGs"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Mi papel de loco",
         "url": "https://open.spotify.com/album/1K9ELJQGy7GcUGtzduE8UC"
@@ -1181,7 +1301,7 @@
       "url": "https://open.spotify.com/track/3ryLQzToCnyEKZ2UahY3OX"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Quejas Y Sugerencias",
         "url": "https://open.spotify.com/album/2J11LEYWSKdNK8OlaUfa9t"
@@ -1201,7 +1321,7 @@
       "url": "https://open.spotify.com/track/2NgtJKQk8goCQpbpb01a77"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Michoacano",
         "url": "https://open.spotify.com/album/6CfT5QpS2qvUUYa42jCrMX"
@@ -1217,7 +1337,7 @@
       "url": "https://open.spotify.com/track/26Gnnmja2qarlVdxFnhYIS"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Guadalajara",
         "url": "https://open.spotify.com/album/5NmvMEGyeOi20I1mQqIMYS"
@@ -1233,7 +1353,7 @@
       "url": "https://open.spotify.com/track/0naz79r8pNmgrLRDSq6osy"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "El Zorrillo",
         "url": "https://open.spotify.com/album/6GfDt18SS3AEteQzxayscR"
@@ -1249,7 +1369,7 @@
       "url": "https://open.spotify.com/track/3RuFHq3HtvHtwZ1u4Qxi9b"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Tic Tic Tak",
         "url": "https://open.spotify.com/album/3J1yk6JSDrngBtigQE45Po"
@@ -1269,7 +1389,7 @@
       "url": "https://open.spotify.com/track/5F1hLOdiH5p7G01b7dYHFG"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Clean Hats",
         "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
@@ -1285,7 +1405,7 @@
       "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "VIGENTE",
         "url": "https://open.spotify.com/album/2eXX1x2PfB6TFu6MaOQP6s"
@@ -1301,7 +1421,7 @@
       "url": "https://open.spotify.com/track/6UPkAgmLVFOpPK266sKQlx"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "El Pochio",
         "url": "https://open.spotify.com/album/56eFaG6k9x3sfdOq0PByTG"
@@ -1321,7 +1441,7 @@
       "url": "https://open.spotify.com/track/5fNnf9hEvhF8a8eUgF8Mnc"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "GIVENCHY",
         "url": "https://open.spotify.com/album/2HdHZu2iTKume9VHwC9Pd8"
@@ -1337,7 +1457,7 @@
       "url": "https://open.spotify.com/track/02JYTPbXuQ18Wc8ZTsYMJD"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "FERRARI",
         "url": "https://open.spotify.com/album/2gwCniqY1EvKAjcZYwhAto"
@@ -1361,7 +1481,7 @@
       "url": "https://open.spotify.com/track/6LPA5jARmoB8MYsZoHFjIW"
     },
     {
-      "added_at": "2026-11-27 06:00:28",
+      "added_at": "2026-12-18 10:24:23",
       "album": {
         "name": "Queridos Amigos",
         "url": "https://open.spotify.com/album/2UTqapZ5jcnjT5s2NR5UWX"

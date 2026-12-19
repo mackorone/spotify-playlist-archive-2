@@ -16,7 +16,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 0,
       "name": "",
       "url": "https://open.spotify.com/track/5nDfoma25h7ejDE3AotzWG"
@@ -3516,7 +3516,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 204374,
       "name": "Aura",
       "url": "https://open.spotify.com/track/5bmvlvoNmoM2XMtbZMFehN"
@@ -9416,7 +9416,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 181920,
       "name": "Christmas with You",
       "url": "https://open.spotify.com/track/31DAxBe8mCEzBjwiOZiAbv"
@@ -10582,7 +10582,7 @@
       ],
       "date_added": "2025-10-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 225321,
       "name": "Confidence",
       "url": "https://open.spotify.com/track/1ar3gYsWn4lgL6OLGm37HU"
@@ -12827,6 +12827,24 @@
     },
     {
       "album": {
+        "name": "Diamonds and Dreams",
+        "url": "https://open.spotify.com/album/6w3Uw2A1d0vsu6A2O5l45A"
+      },
+      "artists": [
+        {
+          "name": "Lucia Luciano",
+          "url": "https://open.spotify.com/artist/684UAabvv36oAbWm69sgVU"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126023,
+      "name": "Diamonds and Dreams",
+      "url": "https://open.spotify.com/track/3SK6IPkWX50MnbvCv6Zq3k"
+    },
+    {
+      "album": {
         "name": "Did I Do Something Wrong?",
         "url": "https://open.spotify.com/album/6FT0JtRDR4re7KJe8NsOCz"
       },
@@ -14082,7 +14100,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 196849,
       "name": "Door",
       "url": "https://open.spotify.com/track/60oMq7rH2JOCRBtrOAmbjO"
@@ -15184,6 +15202,24 @@
       "duration_ms": 179679,
       "name": "Eight years",
       "url": "https://open.spotify.com/track/4KvCkIoZ1C8YzdqE6n3u3S"
+    },
+    {
+      "album": {
+        "name": "Eight Years (Remix)",
+        "url": "https://open.spotify.com/album/3zqQdnpyaqypb73exWa1Ur"
+      },
+      "artists": [
+        {
+          "name": "Iamhalfhuman",
+          "url": "https://open.spotify.com/artist/4BCuZz4ChxkwBLuJtyGOzJ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218680,
+      "name": "Eight Years - Remix",
+      "url": "https://open.spotify.com/track/2kDsqbOWbxWgfCrI32j0mC"
     },
     {
       "album": {
@@ -17212,7 +17248,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 175238,
       "name": "Fallen",
       "url": "https://open.spotify.com/track/18BeGWuQ2FcBw8V995CDIg"
@@ -17486,7 +17522,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 203960,
       "name": "Family (live)",
       "url": "https://open.spotify.com/track/62xeAdUHvraVFHGGr9mw9Q"
@@ -18104,7 +18140,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 216648,
       "name": "Fields Of Light",
       "url": "https://open.spotify.com/track/3IgT4UqN2XILeW3gM9V3U4"
@@ -19232,6 +19268,24 @@
       "duration_ms": 174279,
       "name": "Forever Moon",
       "url": "https://open.spotify.com/track/1VUqf3K677aXzmKNCySwuh"
+    },
+    {
+      "album": {
+        "name": "Forever My Love",
+        "url": "https://open.spotify.com/album/2ZRE6tfIps6iL4PCz5nKWd"
+      },
+      "artists": [
+        {
+          "name": "Mick Overmere",
+          "url": "https://open.spotify.com/artist/6XqFmDwHlTAPK2cn5Z69Jk"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140166,
+      "name": "Forever My Love",
+      "url": "https://open.spotify.com/track/6HGXvo1Rx4rOrY186Ku3TP"
     },
     {
       "album": {
@@ -20490,7 +20544,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 172235,
       "name": "Get up on Your Feet",
       "url": "https://open.spotify.com/track/4VLGjzt1wVmO9EUGzEODcC"
@@ -23342,7 +23396,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 206783,
       "name": "Hibiscus",
       "url": "https://open.spotify.com/track/5yFadrkfDXM17m4CJEHf7O"
@@ -24122,7 +24176,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 197288,
       "name": "HOME",
       "url": "https://open.spotify.com/track/74Y2v89upUXQ1AKmTxaSXv"
@@ -25294,7 +25348,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 156279,
       "name": "I feel like pulse 1",
       "url": "https://open.spotify.com/track/2C1BzBxzN3rhz6E6l3FZ9f"
@@ -25984,7 +26038,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 174117,
       "name": "I Shouldn't Want It",
       "url": "https://open.spotify.com/track/7LvFVh1FFyOlDmaTgGeEq8"
@@ -26662,7 +26716,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 117333,
       "name": "I'll Help You Through (I'm Here For You, Pt. 5)",
       "url": "https://open.spotify.com/track/0CWfu2AZLfWBZPHwZZBdV9"
@@ -28592,7 +28646,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 314611,
       "name": "J.E.Z.",
       "url": "https://open.spotify.com/track/4Kb1IqA9hfJ2KgwEjPMpgC"
@@ -29740,6 +29794,24 @@
       "duration_ms": 171428,
       "name": "KYOTO",
       "url": "https://open.spotify.com/track/5XmW3DmnpliXVSNF3WyWnG"
+    },
+    {
+      "album": {
+        "name": "L'amaro in bocca",
+        "url": "https://open.spotify.com/album/4bIOtgJ0DUB5xtz8j2hlex"
+      },
+      "artists": [
+        {
+          "name": "mondocane!",
+          "url": "https://open.spotify.com/artist/0IP4aR7idjnvpWEyzQlp7q"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211200,
+      "name": "L'amaro in bocca",
+      "url": "https://open.spotify.com/track/0LkFzvuP4db9f7N8YfVY6q"
     },
     {
       "album": {
@@ -31022,7 +31094,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 200348,
       "name": "LIE",
       "url": "https://open.spotify.com/track/5fCZfObYj9cluuDxNIpf12"
@@ -32096,7 +32168,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 198602,
       "name": "Lonely Chapters",
       "url": "https://open.spotify.com/track/48yfiyAgvZ9dZ8uvop9Sw5"
@@ -34303,6 +34375,24 @@
     },
     {
       "album": {
+        "name": "Perspective Shadows EP",
+        "url": "https://open.spotify.com/album/1A3TNCbvhNYfqGYg5KlIgX"
+      },
+      "artists": [
+        {
+          "name": "solid0",
+          "url": "https://open.spotify.com/artist/3TetlkS4sSw1fn1JnCH40V"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 322560,
+      "name": "Mat",
+      "url": "https://open.spotify.com/track/6X23xlfhBlpwtKMJpTDUf6"
+    },
+    {
+      "album": {
         "name": "MATCHBOX BRIDGE",
         "url": "https://open.spotify.com/album/1g95XKBS5WXRuf3g4gJTpY"
       },
@@ -34496,7 +34586,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 271306,
       "name": "Maybe I Don't Have To Run",
       "url": "https://open.spotify.com/track/3VmkOLRKvzfgGsidVGvJeZ"
@@ -34702,7 +34792,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 140884,
       "name": "Meats",
       "url": "https://open.spotify.com/track/4ZA3rq723AjVOdszRCig6U"
@@ -37358,7 +37448,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 173273,
       "name": "neurodivergent",
       "url": "https://open.spotify.com/track/2AB7innb8UKlifDkS10nPX"
@@ -40262,7 +40352,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 263500,
       "name": "Only love can heal",
       "url": "https://open.spotify.com/track/0Jid6ziyvvsq1Fputb5e3U"
@@ -41430,6 +41520,24 @@
       "duration_ms": 174602,
       "name": "PARKING LOT",
       "url": "https://open.spotify.com/track/7G2mPellqtAb6OIjqDPx3B"
+    },
+    {
+      "album": {
+        "name": "Part Of Me",
+        "url": "https://open.spotify.com/album/7uwDLMPKiq5IRUNXyKmfQP"
+      },
+      "artists": [
+        {
+          "name": "Velour",
+          "url": "https://open.spotify.com/artist/2gnFFtzPgBpwBepDNSPZO7"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155250,
+      "name": "Part Of Me",
+      "url": "https://open.spotify.com/track/5ouQcRCLDsXVLSXCRxYnrr"
     },
     {
       "album": {
@@ -42720,7 +42828,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 186500,
       "name": "Ponder",
       "url": "https://open.spotify.com/track/5Ejd60QMaBCFdB3spz8Wpw"
@@ -42926,7 +43034,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 95600,
       "name": "Posters on the Ceiling",
       "url": "https://open.spotify.com/track/3znPWbeRDJchK1i6hCrkzQ"
@@ -43024,6 +43132,24 @@
       "duration_ms": 245257,
       "name": "Pray To Me",
       "url": "https://open.spotify.com/track/4n0LK7QYYrmII2QRK21BZi"
+    },
+    {
+      "album": {
+        "name": "Pray to Me (Party on Earth Version)",
+        "url": "https://open.spotify.com/album/34DNVvz4sVkMSnJuC0jOX4"
+      },
+      "artists": [
+        {
+          "name": "Fishburn",
+          "url": "https://open.spotify.com/artist/2hZ0ipXOnImt0uNT9VbAhP"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202499,
+      "name": "Pray To Me (Party on Earth Version)",
+      "url": "https://open.spotify.com/track/5jjG5qfNYwBqTgaifGHUxr"
     },
     {
       "album": {
@@ -46432,7 +46558,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 152400,
       "name": "Saturday Morning Cartoons",
       "url": "https://open.spotify.com/track/6deV8dNwiuCVM8BrlBqHe2"
@@ -51924,7 +52050,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 184257,
       "name": "Sweet Nothings",
       "url": "https://open.spotify.com/track/3fJA0I5nA8n0u63Qd2FFiy"
@@ -54058,7 +54184,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 164906,
       "name": "the hill",
       "url": "https://open.spotify.com/track/6HXqnXBkl3YAodUFnMrHue"
@@ -54840,7 +54966,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 259482,
       "name": "The rain message",
       "url": "https://open.spotify.com/track/0Q2kKpcG66DUQfX0kk4slv"
@@ -55150,7 +55276,7 @@
       ],
       "date_added": "2025-10-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 243234,
       "name": "The Twerking Song",
       "url": "https://open.spotify.com/track/2rcpN2VorTLV76EZwtgjKc"
@@ -56621,6 +56747,24 @@
     },
     {
       "album": {
+        "name": "TO M3",
+        "url": "https://open.spotify.com/album/7lEjXakuPhuOxsPxRevMrG"
+      },
+      "artists": [
+        {
+          "name": "Wonga",
+          "url": "https://open.spotify.com/artist/4gMKA8DX3nSdshTa5vujlD"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199245,
+      "name": "TO M3",
+      "url": "https://open.spotify.com/track/73JSAzYu3dMCiXai4b4RcP"
+    },
+    {
+      "album": {
         "name": "Together",
         "url": "https://open.spotify.com/album/71x8fdgLl0jTYcfkZvcOvI"
       },
@@ -58007,6 +58151,24 @@
     },
     {
       "album": {
+        "name": "Under the snowlight",
+        "url": "https://open.spotify.com/album/4v2GCrBvqqtrGodQLbCagx"
+      },
+      "artists": [
+        {
+          "name": "Monayah",
+          "url": "https://open.spotify.com/artist/2ylKf4zuhgK74tSz5CEI36"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202910,
+      "name": "Under the snowlight",
+      "url": "https://open.spotify.com/track/1MIZ3UyNjeiziysFyuzlGq"
+    },
+    {
+      "album": {
         "name": "Under the Tree",
         "url": "https://open.spotify.com/album/3oFcEhVvIu7yylnaSAIwh3"
       },
@@ -58788,7 +58950,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 128546,
       "name": "Vennus",
       "url": "https://open.spotify.com/track/72Ce3ogkPzCzbFLxLvtwQO"
@@ -60198,7 +60360,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 164913,
       "name": "Weather To Fly",
       "url": "https://open.spotify.com/track/4rBhncGAqOOoBHOMtqIxN7"
@@ -63322,7 +63484,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 153080,
       "name": "You Didn't See Me",
       "url": "https://open.spotify.com/track/4uYUBFtD9LGsHq2Wgw2lP5"

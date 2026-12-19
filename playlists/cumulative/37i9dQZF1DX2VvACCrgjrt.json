@@ -26431,6 +26431,32 @@
     },
     {
       "album": {
+        "name": "Surrender (Emmy Adelle Remix)",
+        "url": "https://open.spotify.com/album/7h8ciQsDvhoc6e58C7txaW"
+      },
+      "artists": [
+        {
+          "name": "Westend",
+          "url": "https://open.spotify.com/artist/4epc3Bd0DOBA0kDywkRAsu"
+        },
+        {
+          "name": "Lizzy Land",
+          "url": "https://open.spotify.com/artist/1Cg7AdS9hOJBqmGUdbQ6Ux"
+        },
+        {
+          "name": "Emmy Adelle",
+          "url": "https://open.spotify.com/artist/6wYMMrkpIsZle8uBBR8pVv"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197538,
+      "name": "Surrender - Emmy Adelle Remix",
+      "url": "https://open.spotify.com/track/2uq3nic1wfJhMOQJsNTewo"
+    },
+    {
+      "album": {
         "name": "Swagger Feet",
         "url": "https://open.spotify.com/album/7LXd9hQxk9DkCqVYI3Yr6I"
       },
@@ -27178,7 +27204,7 @@
       ],
       "date_added": "2025-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 183500,
       "name": "Tease",
       "url": "https://open.spotify.com/track/6uyPxNh9jZSdwQkfaOF9FF"

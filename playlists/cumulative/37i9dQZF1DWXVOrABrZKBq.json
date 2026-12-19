@@ -712,7 +712,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 187000,
       "name": "4ever",
       "url": "https://open.spotify.com/track/0fvtz37CGEeZw3jEEb7U9D"
@@ -1578,7 +1578,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 136809,
       "name": "Avion de chasse",
       "url": "https://open.spotify.com/track/3dDTJbtHZhsbe426l5Msk1"
@@ -2344,6 +2344,28 @@
       "duration_ms": 226389,
       "name": "Black Card",
       "url": "https://open.spotify.com/track/5ejzQ4vFa8FQkHT6qcCBmd"
+    },
+    {
+      "album": {
+        "name": "BLAH BLAH BLAH",
+        "url": "https://open.spotify.com/album/5k70JXhBrazyqoe2H8M1Vs"
+      },
+      "artists": [
+        {
+          "name": "Milly",
+          "url": "https://open.spotify.com/artist/1CQwrBUrn9BJCcwlrtoiCc"
+        },
+        {
+          "name": "Twentyhundrd",
+          "url": "https://open.spotify.com/artist/2Zymkolye4p2ZgoYKDxoch"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121666,
+      "name": "BLAH BLAH BLAH",
+      "url": "https://open.spotify.com/track/5EaSWWh0QSESa2ZemYwW74"
     },
     {
       "album": {
@@ -4023,6 +4045,24 @@
     },
     {
       "album": {
+        "name": "MEMENTO MORI",
+        "url": "https://open.spotify.com/album/3NlZGo3Ax47ll6qWzj9CsC"
+      },
+      "artists": [
+        {
+          "name": "Josman",
+          "url": "https://open.spotify.com/artist/6dbdXbyAWk2qx8Qttw0knR"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225813,
+      "name": "Comme Toi",
+      "url": "https://open.spotify.com/track/5bnXIPpI9I38cyuL88dK8G"
+    },
+    {
+      "album": {
         "name": "COMME UNE ACTRICE (feat. So La Lune)",
         "url": "https://open.spotify.com/album/1nQKlWyWKbsi1NG6CVdyqE"
       },
@@ -4741,6 +4781,24 @@
     },
     {
       "album": {
+        "name": "Des mouchoirs et des violons",
+        "url": "https://open.spotify.com/album/1V1CkE7UyNgPaISmV9IAnQ"
+      },
+      "artists": [
+        {
+          "name": "Lost",
+          "url": "https://open.spotify.com/artist/5Pd7zqwUqC1INMJAT2Df7b"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150156,
+      "name": "Des mouchoirs et des violons",
+      "url": "https://open.spotify.com/track/3xtCqBkPYgR2f3Ig2257GI"
+    },
+    {
+      "album": {
         "name": "DEVANT LA MER",
         "url": "https://open.spotify.com/album/2Tc7RWAkIqOGbDEdLQI1bY"
       },
@@ -4778,7 +4836,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 173324,
       "name": "Devin Booker",
       "url": "https://open.spotify.com/track/6hWILMgUROGXh0rSewqiLT"
@@ -5838,7 +5896,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 129529,
       "name": "FAIS LE JOB",
       "url": "https://open.spotify.com/track/6RAZ1N7aqoAsH7qBkRrLjA"
@@ -6896,7 +6954,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 98238,
       "name": "Gucci et Jeezy",
       "url": "https://open.spotify.com/track/5u37Vxw3wIiWQBiYndDvMv"
@@ -9207,6 +9265,24 @@
     },
     {
       "album": {
+        "name": "le Vrai Oli",
+        "url": "https://open.spotify.com/album/0lzLBCiNTUpSftbZc2ih9E"
+      },
+      "artists": [
+        {
+          "name": "Bigflo & Oli",
+          "url": "https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168465,
+      "name": "le Vrai Oli",
+      "url": "https://open.spotify.com/track/1j3TVjQGzIQ11vkpCqvHQp"
+    },
+    {
+      "album": {
         "name": "Le calme avant la temp\u00eate",
         "url": "https://open.spotify.com/album/4ITWZzzEkduCXSaIHb4Llp"
       },
@@ -9408,6 +9484,28 @@
       "duration_ms": 140800,
       "name": "LES NUAGES",
       "url": "https://open.spotify.com/track/5Qq4sDu1AnFOlpldGnjO9Y"
+    },
+    {
+      "album": {
+        "name": "GREEN ARC",
+        "url": "https://open.spotify.com/album/0HCMlpA8iM3ksPPZ7hqke3"
+      },
+      "artists": [
+        {
+          "name": "K!RA OJI",
+          "url": "https://open.spotify.com/artist/5qL0GdnYTCXlr2wJK6XCQm"
+        },
+        {
+          "name": "Nicky Savage",
+          "url": "https://open.spotify.com/artist/1yG7xAkT8v6Ora2dBdkrgq"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149004,
+      "name": "LESSOUSEFFACENTLESSOUVENIRS",
+      "url": "https://open.spotify.com/track/4S1QvmLpzIMUbhBXhJjjeS"
     },
     {
       "album": {
@@ -13794,7 +13892,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 195692,
       "name": "Quotidien du bendo",
       "url": "https://open.spotify.com/track/610azyMA9SLUG0xk6cy5cR"
@@ -14082,6 +14180,24 @@
       "duration_ms": 172800,
       "name": "RFD",
       "url": "https://open.spotify.com/track/5vBMjRxBaSHUI6tKE4wXg8"
+    },
+    {
+      "album": {
+        "name": "Rien d'sp\u00e9cial",
+        "url": "https://open.spotify.com/album/2G3b3lQCswzJAcyyvpuaoT"
+      },
+      "artists": [
+        {
+          "name": "Mandyspie",
+          "url": "https://open.spotify.com/artist/1EKlBG4TgOac9aboMbphiM"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121756,
+      "name": "Rien d'sp\u00e9cial",
+      "url": "https://open.spotify.com/track/7pp96ENsiKQXQD59w2q2CI"
     },
     {
       "album": {
@@ -15298,7 +15414,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 154008,
       "name": "skam",
       "url": "https://open.spotify.com/track/32bXxGi0HdWPzBphvDs4ae"
@@ -17762,6 +17878,40 @@
       "duration_ms": 174750,
       "name": "\u00c9cart type",
       "url": "https://open.spotify.com/track/7elFP749giV9I0f1LQHeFM"
+    },
+    {
+      "album": {
+        "name": "SWVG VMERICVIN",
+        "url": "https://open.spotify.com/album/3oxCTi66b9wwVvluskpw9W"
+      },
+      "artists": [
+        {
+          "name": "Vago",
+          "url": "https://open.spotify.com/artist/7uy5FZOHPwE01q5QXpqZRe"
+        },
+        {
+          "name": "kinji00",
+          "url": "https://open.spotify.com/artist/19GYu85T8PlAbWVKKSDWFF"
+        },
+        {
+          "name": "Monsi",
+          "url": "https://open.spotify.com/artist/661OaLLiM0A7216Hsty0oX"
+        },
+        {
+          "name": "Monzo",
+          "url": "https://open.spotify.com/artist/5OA8cF6bhtvkQRC7gI1rgZ"
+        },
+        {
+          "name": "Jahs",
+          "url": "https://open.spotify.com/artist/7AG40r3r0lm51MkOVEKbem"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167832,
+      "name": "\u00c9lastique",
+      "url": "https://open.spotify.com/track/5ofA8lpQ9k8BOIIWH9CyYM"
     },
     {
       "album": {

@@ -1863,6 +1863,28 @@
     },
     {
       "album": {
+        "name": "AURA",
+        "url": "https://open.spotify.com/album/0xDAR4nDF29Q7Wohr9Uzw3"
+      },
+      "artists": [
+        {
+          "name": "Hector Nazza",
+          "url": "https://open.spotify.com/artist/1WGxt0iUo8qfQlzwIAlxQB"
+        },
+        {
+          "name": "Maisak",
+          "url": "https://open.spotify.com/artist/6B1hSmaLdOvChinK2Z7gfi"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204782,
+      "name": "Dile Que Tu",
+      "url": "https://open.spotify.com/track/5CTwsWjCWvkwKDo4AJp1Xk"
+    },
+    {
+      "album": {
         "name": "Dios me oy\u00f3",
         "url": "https://open.spotify.com/album/38z2KCKrMaDbQsAksyk97V"
       },
@@ -2207,6 +2229,28 @@
     },
     {
       "album": {
+        "name": "Estrella",
+        "url": "https://open.spotify.com/album/0weeK2PIS2b6eO9jWkbvmz"
+      },
+      "artists": [
+        {
+          "name": "Oblivion's Mighty Trash",
+          "url": "https://open.spotify.com/artist/3UKTWNfZH3dyR2hI1rNtUH"
+        },
+        {
+          "name": "Tuny D",
+          "url": "https://open.spotify.com/artist/0L5AaZ94npT6FbdTGNGdFH"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196000,
+      "name": "Estrella",
+      "url": "https://open.spotify.com/track/2Jzx8vqaMPLVGDBzv0ZH4j"
+    },
+    {
+      "album": {
         "name": "Estuve Ah\u00ed",
         "url": "https://open.spotify.com/album/4Xw68DlfaFUwGOLFvnpZxW"
       },
@@ -2534,7 +2578,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 166736,
       "name": "I Like",
       "url": "https://open.spotify.com/track/52SfHOhe7ipBcNryfocmye"
@@ -2698,6 +2742,32 @@
       "duration_ms": 162000,
       "name": "Instagram",
       "url": "https://open.spotify.com/track/0EFxJw34fK8DWlTxx9qYeW"
+    },
+    {
+      "album": {
+        "name": "Vueltas Raras \"Sopa & Seco\"",
+        "url": "https://open.spotify.com/album/5052YPca77WKwciKlrqKi3"
+      },
+      "artists": [
+        {
+          "name": "Ma\u00f1as Ru-Fino",
+          "url": "https://open.spotify.com/artist/78rkeQAvjl85yNyLAqEMVe"
+        },
+        {
+          "name": "Doble Porcion",
+          "url": "https://open.spotify.com/artist/4PLGokgPkAapRsKDwXq408"
+        },
+        {
+          "name": "Ily Wonder",
+          "url": "https://open.spotify.com/artist/25DD0Rmi6vCjhnuWL3C0FI"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157415,
+      "name": "Juego Sucio",
+      "url": "https://open.spotify.com/track/345JQhdTwY5yxKnTeqI1tf"
     },
     {
       "album": {

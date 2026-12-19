@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-03-26",
-  "description": "Kumpulan lagu yang sedang menyebar luas. Cover: keshi",
+  "description": "Kumpulan lagu yang sedang menyebar luas. Cover: Tenxi",
   "name": "Lagi Viral",
   "tracks": [
     {
@@ -6642,7 +6642,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 219614,
       "name": "Dan Tidurlah",
       "url": "https://open.spotify.com/track/5gACWKaHuUHPoEkB2oFwUC"
@@ -7834,7 +7834,7 @@
       ],
       "date_added": "2025-09-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-06",
+      "date_removed": null,
       "duration_ms": 167307,
       "name": "Doa",
       "url": "https://open.spotify.com/track/4wCiTliB8X4GioUQW0nupW"
@@ -22286,7 +22286,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 287741,
       "name": "Pesawat Tempurku",
       "url": "https://open.spotify.com/track/4TiolTayUoFbofihzIT8rM"
@@ -22948,7 +22948,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 347417,
       "name": "Pulung",
       "url": "https://open.spotify.com/track/7LFnMli6c1cPbAzjqvYCWI"
@@ -24290,6 +24290,24 @@
       "duration_ms": 254000,
       "name": "Sabar (Sinau Bareng)",
       "url": "https://open.spotify.com/track/1jOASJ1rcIzVvX4QB1z7ze"
+    },
+    {
+      "album": {
+        "name": "Sabda Cinta",
+        "url": "https://open.spotify.com/album/3zfHxWlS7VeRgyTgc9d7zj"
+      },
+      "artists": [
+        {
+          "name": "Budi Doremi",
+          "url": "https://open.spotify.com/artist/6Ifk2cbxyVzT41jLexYCas"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264349,
+      "name": "Sabda Cinta",
+      "url": "https://open.spotify.com/track/5y0J0daS67Msudh14NWKmp"
     },
     {
       "album": {
@@ -30532,6 +30550,24 @@
       "duration_ms": 190373,
       "name": "Tiramisu Cake",
       "url": "https://open.spotify.com/track/2LNe50dfsa7WaFa7LprfQg"
+    },
+    {
+      "album": {
+        "name": "Titik Jenuh.",
+        "url": "https://open.spotify.com/album/0gTs1o86dtJI5C8812Pd2W"
+      },
+      "artists": [
+        {
+          "name": "e\u0144au",
+          "url": "https://open.spotify.com/artist/0agUNq8PH1QSgm88EuhM1u"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246720,
+      "name": "Titik Jenuh.",
+      "url": "https://open.spotify.com/track/7risleMrtU2m9flqf4rvRQ"
     },
     {
       "album": {

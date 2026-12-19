@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6GJXiuZRisr.md) - [plain]
 
 > Progressive <a href="spotify:genre:edm\_dance">house</a> music for the late night highway.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,619,391 likes - 98 songs - 6 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,619,409 likes - 98 songs - 6 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -80,8 +80,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6GJXiuZRisr.md) - [plain]
 | 70 | [million angels](https://open.spotify.com/track/5A19V4mQ66x8JTz6WSqW5x) | [Aaron Hibell](https://open.spotify.com/artist/6KJPsGYJN54GllYOKTleaj) | [SYNCHRONICITY](https://open.spotify.com/album/5epFPEGNPEK9eaDSSZ9qjX) | 4:17 |
 | 71 | [Machine](https://open.spotify.com/track/6SkahbG67GrZCRqq0K3tRZ) | [Joris Voorn](https://open.spotify.com/artist/4jGpKAmwvU263l0tUh4xKU), [Roddy Lima](https://open.spotify.com/artist/0Bg1joLOL52mJS0kf0pIDx), [Taylr Renee](https://open.spotify.com/artist/27feHJH3VKyk8FgOndiWU8) | [Machine](https://open.spotify.com/album/5QhSoysXYsOllxEnA7qXio) | 2:33 |
 | 72 | [High On A Feeling](https://open.spotify.com/track/2VatF2I9Ycq1m81JFzwPML) | [Layla Benitez](https://open.spotify.com/artist/3StMSo3rzsZBfuGaGLq3IE), [FR3ADY](https://open.spotify.com/artist/2peUHQAGgVjVEI5vW8FJya), [JULIANNA](https://open.spotify.com/artist/3ging4yOPy9F9itepV403Q) | [High On A Feeling](https://open.spotify.com/album/477yy8ei0onc2exI3LQ2CR) | 3:31 |
-| 73 | [Arcadia](https://open.spotify.com/track/4pNicFII86qbS5BgFkx6Wa) | [Michael Canitrot](https://open.spotify.com/artist/6cHlz9dCAlPQakpsEnuIMv) | [Arcadia](https://open.spotify.com/album/0AlqNZFSsJlDIoMBvrrZtF) | 3:47 |
-| 74 | [On Fire](https://open.spotify.com/track/1T1vC3MiuhjmeGmiZzIQBn) | [Andrew Rayel](https://open.spotify.com/artist/1UtBjqMZBAmqIPlDrKu7Tr), [Daijo](https://open.spotify.com/artist/4esLZ8cHaY0jchCxXDVVSQ) | [On Fire](https://open.spotify.com/album/5ywMl2Va7lGZJq4LsJOiI1) | 3:14 |
+| 73 | [On Fire](https://open.spotify.com/track/1T1vC3MiuhjmeGmiZzIQBn) | [Andrew Rayel](https://open.spotify.com/artist/1UtBjqMZBAmqIPlDrKu7Tr), [Daijo](https://open.spotify.com/artist/4esLZ8cHaY0jchCxXDVVSQ) | [On Fire](https://open.spotify.com/album/5ywMl2Va7lGZJq4LsJOiI1) | 3:14 |
+| 74 | [Arcadia](https://open.spotify.com/track/4pNicFII86qbS5BgFkx6Wa) | [Michael Canitrot](https://open.spotify.com/artist/6cHlz9dCAlPQakpsEnuIMv) | [Arcadia](https://open.spotify.com/album/0AlqNZFSsJlDIoMBvrrZtF) | 3:47 |
 | 75 | [Attraction \- Marsh's Mix](https://open.spotify.com/track/0lqQP09YJFxYPd5M0AUTJc) | [Marsh](https://open.spotify.com/artist/1eucLGnPT27tdEh6MU29wp), [Ferry Corsten](https://open.spotify.com/artist/2ohlvFf9PBsDELdRstPtlP) | [Attraction \(Marsh's Mix\)](https://open.spotify.com/album/1DOvj0TbwyTUTlKzZJD18w) | 4:45 |
 | 76 | [Blink](https://open.spotify.com/track/2TnIT2ztSmAE6iswiCPIQV) | [Bob Moses](https://open.spotify.com/artist/6LHsnRBUYhFyt01PdKXAF5) | [Blink](https://open.spotify.com/album/3ZXDOcCdVL2RE4WnuzJwyY) | 5:14 |
 | 77 | [I'm On My Way](https://open.spotify.com/track/41mux6XUTiOdDnlk0UFo9Y) | [anamē](https://open.spotify.com/artist/3sZvCZHU2V2idOYyUl3fBi), [Elmar](https://open.spotify.com/artist/7EHz93VYnMoRUKt46XUnom) | [I'm On My Way](https://open.spotify.com/album/1PmoRrq9lPAVg7uDGOWyX7) | 3:27 |
@@ -102,9 +102,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6GJXiuZRisr.md) - [plain]
 | 92 | [FF](https://open.spotify.com/track/2SAHdtlsnoPrsidwL6HWOg) | [Helsloot](https://open.spotify.com/artist/6dC41opH96WjFwWhhAxBsS) | [FF](https://open.spotify.com/album/5CLSpLtVq3ioQebRQxkwuT) | 3:12 |
 | 93 | [Estimulo](https://open.spotify.com/track/0BgvIwYRHI64uIM7XjOEBw) | [Ezequiel Arias](https://open.spotify.com/artist/6GyqhF3pwKcbo3U3Ncm8TJ) | [Estimulo](https://open.spotify.com/album/002sr4Jvvxix3fxg8g6kHQ) | 3:48 |
 | 94 | [Do Not Disturb](https://open.spotify.com/track/5dAeH0aTauat7QCwxeyy9r) | [Robby East](https://open.spotify.com/artist/4PVHdWG0LtOCDDXo3Vh2yW) | [Do Not Disturb](https://open.spotify.com/album/2LvV5NlwQJbg46aqp8jTuL) | 4:44 |
-| 95 | [Children \- Edit Mix](https://open.spotify.com/track/0pJDnLRe38vYS1zAhpsESV) | [Tinlicker](https://open.spotify.com/artist/5EmEZjq8eHEC6qFnT63Lza), [Robert Miles](https://open.spotify.com/artist/2YVF0Ou5zIc4mpgtLIlGN0) | [Children](https://open.spotify.com/album/4x87urW3BcnGOCcKeSvl6Y) | 4:05 |
-| 96 | [Sin Control](https://open.spotify.com/track/4JChOHUQjLmX9EDUOWDL2E) | [Ezequiel Arias](https://open.spotify.com/artist/6GyqhF3pwKcbo3U3Ncm8TJ) | [Sin Control](https://open.spotify.com/album/2yKkU9PlPNAdQQL1sk0llO) | 3:58 |
-| 97 | [Between Worlds](https://open.spotify.com/track/567WUMjsir3vh28LdP28od) | [Mesa & Boss](https://open.spotify.com/artist/286crklkKR6w66BO79BJQG), [HALIENE](https://open.spotify.com/artist/1sKIizVYeHkGy7Tjmn9QRj) | [Between Worlds](https://open.spotify.com/album/0SexgY3e6pZwryFoUGn6T3) | 3:13 |
-| 98 | [Love Again](https://open.spotify.com/track/7cJgAkOuK2g5dX0L9tJ2kA) | [IZKO](https://open.spotify.com/artist/1BgmLUmytJuDy5CEzP7SL6), [Keanu Silva](https://open.spotify.com/artist/1zLMhO4zzzxt5PMV4wMS3y), [Justin J\. Moore](https://open.spotify.com/artist/5a3lC3q5ngxoZVcIf1nryN) | [Love Again](https://open.spotify.com/album/673gnqbRVLicknKRO42a0n) | 2:29 |
+| 95 | [Between Worlds](https://open.spotify.com/track/567WUMjsir3vh28LdP28od) | [Mesa & Boss](https://open.spotify.com/artist/286crklkKR6w66BO79BJQG), [HALIENE](https://open.spotify.com/artist/1sKIizVYeHkGy7Tjmn9QRj) | [Between Worlds](https://open.spotify.com/album/0SexgY3e6pZwryFoUGn6T3) | 3:13 |
+| 96 | [Love Again](https://open.spotify.com/track/7cJgAkOuK2g5dX0L9tJ2kA) | [IZKO](https://open.spotify.com/artist/1BgmLUmytJuDy5CEzP7SL6), [Keanu Silva](https://open.spotify.com/artist/1zLMhO4zzzxt5PMV4wMS3y), [Justin J\. Moore](https://open.spotify.com/artist/5a3lC3q5ngxoZVcIf1nryN) | [Love Again](https://open.spotify.com/album/673gnqbRVLicknKRO42a0n) | 2:29 |
+| 97 | [Children \- Edit Mix](https://open.spotify.com/track/0pJDnLRe38vYS1zAhpsESV) | [Tinlicker](https://open.spotify.com/artist/5EmEZjq8eHEC6qFnT63Lza), [Robert Miles](https://open.spotify.com/artist/2YVF0Ou5zIc4mpgtLIlGN0) | [Children](https://open.spotify.com/album/4x87urW3BcnGOCcKeSvl6Y) | 4:05 |
+| 98 | [Sin Control](https://open.spotify.com/track/4JChOHUQjLmX9EDUOWDL2E) | [Ezequiel Arias](https://open.spotify.com/artist/6GyqhF3pwKcbo3U3Ncm8TJ) | [Sin Control](https://open.spotify.com/album/2yKkU9PlPNAdQQL1sk0llO) | 3:58 |
 
 Snapshot ID: `AAAAAGguuAMBH/kl+LsADwC5zc6F6A2V`

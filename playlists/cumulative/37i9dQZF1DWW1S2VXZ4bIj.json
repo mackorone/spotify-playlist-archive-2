@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u0e40\u0e1e\u0e25\u0e07\u0e43\u0e2b\u0e21\u0e48\u0e21\u0e32\u0e41\u0e23\u0e07 \u0e40\u0e1e\u0e25\u0e07\u0e2e\u0e34\u0e15\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14 \u0e17\u0e35\u0e48\u0e19\u0e35\u0e48\u0e40\u0e25\u0e22. \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: BILLKIN",
+  "description": "\u0e40\u0e1e\u0e25\u0e07\u0e43\u0e2b\u0e21\u0e48\u0e21\u0e32\u0e41\u0e23\u0e07 \u0e40\u0e1e\u0e25\u0e07\u0e2e\u0e34\u0e15\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14 \u0e17\u0e35\u0e48\u0e19\u0e35\u0e48\u0e40\u0e25\u0e22. \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: Three Man Down",
   "name": "\u0e2e\u0e34\u0e15\u0e15\u0e34\u0e14\u0e01\u0e23\u0e30\u0e41\u0e2a",
   "tracks": [
     {
@@ -1876,6 +1876,24 @@
       "duration_ms": 175459,
       "name": "Espresso",
       "url": "https://open.spotify.com/track/2qSkIjg1o9h3YT9RAgYN75"
+    },
+    {
+      "album": {
+        "name": "GOLDEN ERA",
+        "url": "https://open.spotify.com/album/4v3oj8RzhjuN5xRbpZLrEf"
+      },
+      "artists": [
+        {
+          "name": "Season Five",
+          "url": "https://open.spotify.com/artist/2DWxd6CkiJVMnTqSbtd56H"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200000,
+      "name": "Event",
+      "url": "https://open.spotify.com/track/69R76jmCfq3wz7A7N3E5Js"
     },
     {
       "album": {
@@ -3764,7 +3782,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 181270,
       "name": "Nicole Kidman",
       "url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J"
@@ -5190,7 +5208,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 233341,
       "name": "STUCK ON U",
       "url": "https://open.spotify.com/track/6RQBxMzcFx2B4bH2gXNEua"
@@ -5288,7 +5306,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 210250,
       "name": "SUNSHINE (\u2600\ufe0f)",
       "url": "https://open.spotify.com/track/0ahkhmJrLeH5GfYXmFhF3O"
@@ -7034,7 +7052,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 356500,
       "name": "\u0e02\u0e2d (WARM EYES)",
       "url": "https://open.spotify.com/track/5MZe9NqyaSvtoaZKCeyGee"
@@ -7422,6 +7440,24 @@
       "duration_ms": 222028,
       "name": "\u0e02\u0e49\u0e32\u0e07\u0e46\u0e01\u0e31\u0e19 (I'm yours)",
       "url": "https://open.spotify.com/track/52y8d1DKe4VunBDTyN4P9O"
+    },
+    {
+      "album": {
+        "name": "\u0e02\u0e49\u0e32\u0e21\u0e27\u0e31\u0e19\u0e02\u0e49\u0e32\u0e21\u0e1b\u0e35 ( With You)",
+        "url": "https://open.spotify.com/album/1jMgNB0wltfsLCube2e4XI"
+      },
+      "artists": [
+        {
+          "name": "GOODMOOD",
+          "url": "https://open.spotify.com/artist/2obSYixUts1MEx2lJfNTCJ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240456,
+      "name": "\u0e02\u0e49\u0e32\u0e21\u0e27\u0e31\u0e19\u0e02\u0e49\u0e32\u0e21\u0e1b\u0e35 ( With You)",
+      "url": "https://open.spotify.com/track/2ymuzp5pdIu0ETV2EIdUQ0"
     },
     {
       "album": {
@@ -11478,6 +11514,24 @@
       "duration_ms": 215714,
       "name": "\u0e22\u0e31\u0e07\u0e44\u0e07\u0e01\u0e47\u0e40\u0e18\u0e2d",
       "url": "https://open.spotify.com/track/1zP5IYbYe1Gi1BaiGJEK64"
+    },
+    {
+      "album": {
+        "name": "\u0e22\u0e31\u0e07\u0e44\u0e07\u0e01\u0e47\u0e44\u0e21\u0e48\u0e40\u0e25\u0e34\u0e01\u0e01\u0e31\u0e19",
+        "url": "https://open.spotify.com/album/0xoE54XebuDEMmOjp4wKKv"
+      },
+      "artists": [
+        {
+          "name": "Three Man Down",
+          "url": "https://open.spotify.com/artist/1qAOsY7jv9GFTv4HoVof5P"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220698,
+      "name": "\u0e22\u0e31\u0e07\u0e44\u0e07\u0e01\u0e47\u0e44\u0e21\u0e48\u0e40\u0e25\u0e34\u0e01\u0e01\u0e31\u0e19",
+      "url": "https://open.spotify.com/track/264RwFChAutlQ0b944WzG5"
     },
     {
       "album": {
@@ -17124,6 +17178,24 @@
       "duration_ms": 240410,
       "name": "\u0e44\u0e21\u0e48\u0e43\u0e2b\u0e49\u0e44\u0e1b",
       "url": "https://open.spotify.com/track/0zLFNFvbnPmWZfDewtyaVg"
+    },
+    {
+      "album": {
+        "name": "BLOOD",
+        "url": "https://open.spotify.com/album/7x6jExjFfw4f6OLt261eXk"
+      },
+      "artists": [
+        {
+          "name": "BLVCKHEART",
+          "url": "https://open.spotify.com/artist/3Ld1g6LjfR2ILDB6SD8aJV"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236069,
+      "name": "\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e31\u0e49\u0e07\u0e15\u0e31\u0e27 (Without Goodbye)",
+      "url": "https://open.spotify.com/track/5RRRpR2ZiUMGxXOkDiYkzJ"
     },
     {
       "album": {

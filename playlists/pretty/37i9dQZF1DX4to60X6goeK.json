@@ -1,6 +1,6 @@
 {
   "description": "Go hard or go home. Cover: SOTA",
-  "num_followers": 77533,
+  "num_followers": 77539,
   "original_name": "Jump Up!",
   "owner": {
     "name": "Spotify",
@@ -243,42 +243,6 @@
     {
       "added_at": "2026-10-22 23:00:31",
       "album": {
-        "name": "Cigarette",
-        "url": "https://open.spotify.com/album/4t4NGhv3ws51s50LFD4ayG"
-      },
-      "artists": [
-        {
-          "name": "Mozey",
-          "url": "https://open.spotify.com/artist/1h8wkWuZQKyDiwbLogtoL0"
-        },
-        {
-          "name": "Entity",
-          "url": "https://open.spotify.com/artist/5L8dqEpUKv5tG6ut6BLa1t"
-        }
-      ],
-      "duration_ms": 139310,
-      "name": "Cigarette",
-      "url": "https://open.spotify.com/track/5WxvNw9tY5MttliFP6LRVG"
-    },
-    {
-      "added_at": "2026-10-22 23:00:31",
-      "album": {
-        "name": "Patience",
-        "url": "https://open.spotify.com/album/1StN2iNJ26sRO0AVIpX9NZ"
-      },
-      "artists": [
-        {
-          "name": "Levela",
-          "url": "https://open.spotify.com/artist/0sDeXbVK3kNuzYQlVib9ib"
-        }
-      ],
-      "duration_ms": 177808,
-      "name": "Patience",
-      "url": "https://open.spotify.com/track/1GkGL2dQjZ1PYj3ZJk0jii"
-    },
-    {
-      "added_at": "2026-10-22 23:00:31",
-      "album": {
         "name": "Options",
         "url": "https://open.spotify.com/album/0coZoi5RIGHl1myhhZLZi6"
       },
@@ -299,6 +263,42 @@
       "duration_ms": 202758,
       "name": "Options",
       "url": "https://open.spotify.com/track/4owdWOLUOV9GuYxaTRIcdu"
+    },
+    {
+      "added_at": "2026-10-22 23:00:31",
+      "album": {
+        "name": "Patience",
+        "url": "https://open.spotify.com/album/1StN2iNJ26sRO0AVIpX9NZ"
+      },
+      "artists": [
+        {
+          "name": "Levela",
+          "url": "https://open.spotify.com/artist/0sDeXbVK3kNuzYQlVib9ib"
+        }
+      ],
+      "duration_ms": 177808,
+      "name": "Patience",
+      "url": "https://open.spotify.com/track/1GkGL2dQjZ1PYj3ZJk0jii"
+    },
+    {
+      "added_at": "2026-10-22 23:00:31",
+      "album": {
+        "name": "Cigarette",
+        "url": "https://open.spotify.com/album/4t4NGhv3ws51s50LFD4ayG"
+      },
+      "artists": [
+        {
+          "name": "Mozey",
+          "url": "https://open.spotify.com/artist/1h8wkWuZQKyDiwbLogtoL0"
+        },
+        {
+          "name": "Entity",
+          "url": "https://open.spotify.com/artist/5L8dqEpUKv5tG6ut6BLa1t"
+        }
+      ],
+      "duration_ms": 139310,
+      "name": "Cigarette",
+      "url": "https://open.spotify.com/track/5WxvNw9tY5MttliFP6LRVG"
     },
     {
       "added_at": "2026-10-22 23:00:31",
@@ -419,46 +419,6 @@
     {
       "added_at": "2026-10-22 23:00:31",
       "album": {
-        "name": "Energy In Motion (A.M.C Remix)",
-        "url": "https://open.spotify.com/album/5iMr6Uas4a1sL2PZjJDpDB"
-      },
-      "artists": [
-        {
-          "name": "Circadian",
-          "url": "https://open.spotify.com/artist/1YrGu3E2y8jG5JJFlDEWFE"
-        },
-        {
-          "name": "A.M.C",
-          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
-        }
-      ],
-      "duration_ms": 183448,
-      "name": "Energy In Motion - A.M.C Remix",
-      "url": "https://open.spotify.com/track/2p0La37C82W5Nsfarwx2xe"
-    },
-    {
-      "added_at": "2026-10-22 23:00:31",
-      "album": {
-        "name": "NO SURRENDER (No Retreat)",
-        "url": "https://open.spotify.com/album/2YTbTLwXVyRDmR8zyo8a77"
-      },
-      "artists": [
-        {
-          "name": "SOTA",
-          "url": "https://open.spotify.com/artist/78UYwUXnotbqcp2NTxjujP"
-        },
-        {
-          "name": "Pirapus",
-          "url": "https://open.spotify.com/artist/7KgEOoJ0CawH7NOaLe34Qe"
-        }
-      ],
-      "duration_ms": 209828,
-      "name": "NO SURRENDER (No Retreat)",
-      "url": "https://open.spotify.com/track/1BwAmOqvZjLf8ynLWnQ9LC"
-    },
-    {
-      "added_at": "2026-10-22 23:00:31",
-      "album": {
         "name": "Sientelo (Sota & Circadian Remix)",
         "url": "https://open.spotify.com/album/3nRCHcfRdwHgKkYyYYYj4h"
       },
@@ -487,6 +447,46 @@
     {
       "added_at": "2026-10-22 23:00:31",
       "album": {
+        "name": "NO SURRENDER (No Retreat)",
+        "url": "https://open.spotify.com/album/2YTbTLwXVyRDmR8zyo8a77"
+      },
+      "artists": [
+        {
+          "name": "SOTA",
+          "url": "https://open.spotify.com/artist/78UYwUXnotbqcp2NTxjujP"
+        },
+        {
+          "name": "Pirapus",
+          "url": "https://open.spotify.com/artist/7KgEOoJ0CawH7NOaLe34Qe"
+        }
+      ],
+      "duration_ms": 209828,
+      "name": "NO SURRENDER (No Retreat)",
+      "url": "https://open.spotify.com/track/1BwAmOqvZjLf8ynLWnQ9LC"
+    },
+    {
+      "added_at": "2026-10-22 23:00:31",
+      "album": {
+        "name": "Energy In Motion (A.M.C Remix)",
+        "url": "https://open.spotify.com/album/5iMr6Uas4a1sL2PZjJDpDB"
+      },
+      "artists": [
+        {
+          "name": "Circadian",
+          "url": "https://open.spotify.com/artist/1YrGu3E2y8jG5JJFlDEWFE"
+        },
+        {
+          "name": "A.M.C",
+          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
+        }
+      ],
+      "duration_ms": 183448,
+      "name": "Energy In Motion - A.M.C Remix",
+      "url": "https://open.spotify.com/track/2p0La37C82W5Nsfarwx2xe"
+    },
+    {
+      "added_at": "2026-10-22 23:00:31",
+      "album": {
         "name": "Feel The Pulse",
         "url": "https://open.spotify.com/album/11EmKfSdfbhFslAWgr9EAQ"
       },
@@ -499,26 +499,6 @@
       "duration_ms": 200028,
       "name": "Feel The Pulse",
       "url": "https://open.spotify.com/track/6l0VAs8qEzsGh1mqusoQQx"
-    },
-    {
-      "added_at": "2026-10-22 23:00:31",
-      "album": {
-        "name": "Here For You",
-        "url": "https://open.spotify.com/album/16rUalTYqLriazFBIgM6EE"
-      },
-      "artists": [
-        {
-          "name": "Macky Gee",
-          "url": "https://open.spotify.com/artist/5EDztvTkyoKtK0ZdEdhOFx"
-        },
-        {
-          "name": "KRITIKAL",
-          "url": "https://open.spotify.com/artist/10feVbXaLX6SFyu8sCMi5S"
-        }
-      ],
-      "duration_ms": 202971,
-      "name": "Here For You",
-      "url": "https://open.spotify.com/track/11OMHCCxjfjbdiP5EXRvsY"
     },
     {
       "added_at": "2026-10-22 23:00:31",
@@ -539,6 +519,26 @@
       "duration_ms": 177136,
       "name": "Outlaw",
       "url": "https://open.spotify.com/track/1dgTcXVMLvp0aeiBFPtW9a"
+    },
+    {
+      "added_at": "2026-10-22 23:00:31",
+      "album": {
+        "name": "Here For You",
+        "url": "https://open.spotify.com/album/16rUalTYqLriazFBIgM6EE"
+      },
+      "artists": [
+        {
+          "name": "Macky Gee",
+          "url": "https://open.spotify.com/artist/5EDztvTkyoKtK0ZdEdhOFx"
+        },
+        {
+          "name": "KRITIKAL",
+          "url": "https://open.spotify.com/artist/10feVbXaLX6SFyu8sCMi5S"
+        }
+      ],
+      "duration_ms": 202971,
+      "name": "Here For You",
+      "url": "https://open.spotify.com/track/11OMHCCxjfjbdiP5EXRvsY"
     },
     {
       "added_at": "2026-10-22 23:00:31",
@@ -895,6 +895,26 @@
     {
       "added_at": "2026-10-22 23:00:31",
       "album": {
+        "name": "Skanka",
+        "url": "https://open.spotify.com/album/7iLy4GlBqnLAneS5KuPboU"
+      },
+      "artists": [
+        {
+          "name": "Disrupta",
+          "url": "https://open.spotify.com/artist/6VJ0MDdr6OO6ih2TKP5g2G"
+        },
+        {
+          "name": "Jaybee (UK)",
+          "url": "https://open.spotify.com/artist/0Qe56XT4qjMaQhwVSFSFbH"
+        }
+      ],
+      "duration_ms": 190689,
+      "name": "Skanka",
+      "url": "https://open.spotify.com/track/0oQsppeTfYFHbDHLrPFXno"
+    },
+    {
+      "added_at": "2026-10-22 23:00:31",
+      "album": {
         "name": "Good Times (feat. ellen lynch)",
         "url": "https://open.spotify.com/album/53fbG8wV8ADsa1iIc2ZeAu"
       },
@@ -915,26 +935,6 @@
       "duration_ms": 201603,
       "name": "Good Times (feat. ellen lynch)",
       "url": "https://open.spotify.com/track/5YrrUGwh8YgQCnj2sMRMEf"
-    },
-    {
-      "added_at": "2026-10-22 23:00:31",
-      "album": {
-        "name": "Skanka",
-        "url": "https://open.spotify.com/album/7iLy4GlBqnLAneS5KuPboU"
-      },
-      "artists": [
-        {
-          "name": "Disrupta",
-          "url": "https://open.spotify.com/artist/6VJ0MDdr6OO6ih2TKP5g2G"
-        },
-        {
-          "name": "Jaybee (UK)",
-          "url": "https://open.spotify.com/artist/0Qe56XT4qjMaQhwVSFSFbH"
-        }
-      ],
-      "duration_ms": 190689,
-      "name": "Skanka",
-      "url": "https://open.spotify.com/track/0oQsppeTfYFHbDHLrPFXno"
     },
     {
       "added_at": "2026-10-22 23:00:31",
@@ -1059,18 +1059,18 @@
     {
       "added_at": "2026-10-22 23:00:31",
       "album": {
-        "name": "Sticks & Stones",
-        "url": "https://open.spotify.com/album/7LXcPDrT8Ldx3L1OqPjljq"
+        "name": "Come With It",
+        "url": "https://open.spotify.com/album/0xwUWz3tDMxaWHvQXIphvy"
       },
       "artists": [
         {
-          "name": "Primate",
-          "url": "https://open.spotify.com/artist/37C3qTCakuZc3EjTari9lU"
+          "name": "Selecta J-Man",
+          "url": "https://open.spotify.com/artist/25UCJWhCAOcXmm7i4hLyNP"
         }
       ],
-      "duration_ms": 233103,
-      "name": "Sticks & Stones",
-      "url": "https://open.spotify.com/track/3QTI12GOy7qzizzwOb9Oi1"
+      "duration_ms": 200228,
+      "name": "Come With It",
+      "url": "https://open.spotify.com/track/5molMz6TA3virLoLO8Hzn2"
     },
     {
       "added_at": "2026-10-22 23:00:31",

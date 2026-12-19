@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-1,055 songs - 2 day 17 hr 47 min
+1,059 songs - 2 day 18 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -372,11 +372,13 @@
 | [Gum On My Shoe](https://open.spotify.com/track/6RxMgMkrKsNBW6OFClALJf) | [Steve Hines](https://open.spotify.com/artist/7wnyATyxlbNuEZ8FzjIAvv) | [Gum On My Shoe](https://open.spotify.com/album/1pCNAudbov019XN9bmYycg) | 2:49 | 2026-10-12 | 2026-12-02 |
 | [Hag of the Mist](https://open.spotify.com/track/6jxNSVpJl3uNvJhLZngFrd) | [KK Verkefni](https://open.spotify.com/artist/1FVghWQaVyzv3bkCU6K26e) | [Hag of the Mist](https://open.spotify.com/album/3fETRZrElTcfZzsCAP4tS7) | 3:55 | 2026-07-12 | 2026-08-10 |
 | [Haga Lo Que Haga](https://open.spotify.com/track/7rtCC8R2Id26sFryZuO13A) | [Mil Disparos](https://open.spotify.com/artist/4yhzOd2WrjwPz9yHG2TwKn) | [Haga Lo Que Haga](https://open.spotify.com/album/1VKklGTrS2IZ2HlskmH7Ql) | 2:34 | 2026-07-15 | 2026-08-01 |
+| [Hair of the Wolf](https://open.spotify.com/track/75yuo6HUnFY30GAL3PdvsB) | [Memphis Clay](https://open.spotify.com/artist/0GIhgVGE2w3eSDyaxKq1S0) | [Born Outlaw](https://open.spotify.com/album/1Y5v01yrIDPJZGWvIpWr6p) | 2:43 | 2026-12-18 |  |
 | [Half\-Life of a Heartbeat](https://open.spotify.com/track/2P9XNblTIpL9ioNcCbQymA) | [Billy Zain](https://open.spotify.com/artist/4Ee9brJj365XxmzTtgz3cA) | [Ink and Amber](https://open.spotify.com/album/7FvBEOcjFPjcma46YjY8XL) | 3:48 | 2026-04-28 | 2026-05-26 |
 | [Halfway Down The Road](https://open.spotify.com/track/5lkJZmsHA2dTQLNUB4Otka) | [Lark](https://open.spotify.com/artist/7IkbUEUIzEVuwxLo42da5n) | [Halfway Down The Road](https://open.spotify.com/album/6ZIyRpkF61BJtdLSSP7nIq) | 4:39 | 2026-02-22 | 2026-12-02 |
 | [Halle klebt](https://open.spotify.com/track/3mL5eUXyowIDKW6hOTzgrf) | [NAPOCK](https://open.spotify.com/artist/77ED2nkxoyZuvzbrFqbjqG) | [Halle klebt](https://open.spotify.com/album/0FQX4LCBCuGwbVENoCEPz2) | 2:37 | 2026-04-27 | 2026-05-26 |
 | [Hangover](https://open.spotify.com/track/1AAetcgV5lmgLM07i3gxDW) | [Rollin Bee](https://open.spotify.com/artist/1SzjCvXYlJ3gW3WsivnYFR) | [First Sting](https://open.spotify.com/album/2KtYi2vu5RqNIhU50G9bMm) | 3:14 | 2025-09-26 | 2025-12-17 |
 | [Happiness and Being Smart](https://open.spotify.com/track/17sNT4G9qAC6em6wL5SoIk) | [Americarnage](https://open.spotify.com/artist/5TZzoAg1h3A8z6DIPZMRiD) | [Plato](https://open.spotify.com/album/1qktosBCuz1WBowp8dQg0x) | 3:09 | 2026-04-02 | 2026-04-21 |
+| [Happy New Year To You](https://open.spotify.com/track/48X1azk50X7dMXZAX5Of89) | [Joanncee](https://open.spotify.com/artist/5KIt4StQwdROfru1KFjRlC) | [Happy New Year To You](https://open.spotify.com/album/6bGpM7AeaZwvBbottwuCc0) | 3:24 | 2026-12-18 |  |
 | [Hard Country](https://open.spotify.com/track/2L1KX6BpiWNkKNPT91Qqne) | [Backstrom](https://open.spotify.com/artist/31DB1gJNtSbXs06VuQgx8h) | [Hard Country](https://open.spotify.com/album/1iYZDKxioYiwrL07Zu1oHb) | 3:11 | 2026-04-27 | 2026-05-26 |
 | [HardTimesTimesTimes](https://open.spotify.com/track/2RtACPtJIOptw2m7nsU6De) | [Roses!Hands!](https://open.spotify.com/artist/2IIPLXX4gc8oKR37sOsa9o), [yukigloom](https://open.spotify.com/artist/6JGwAjF1SceQb8y5mMVuha) | [HardTimesTimesTimes](https://open.spotify.com/album/7d9PFJkDJAm2pXD6VWbuen) | 3:04 | 2026-12-14 |  |
 | [He's My Best Friend](https://open.spotify.com/track/5b3aXT4oMVQqwmR4x9bmuS) | [Benj Clarke](https://open.spotify.com/artist/1dQvzl3MgJ9iok8Erpg5dn), [Bill Brandenburgh](https://open.spotify.com/artist/32skbbFJEqpuO0Fe6x2H2x) | [He's My Best Friend](https://open.spotify.com/album/3uKnZLigSGqoGYtoVBsSiz) | 4:15 | 2026-11-03 |  |
@@ -463,6 +465,7 @@
 | [Jim Beam Interlude](https://open.spotify.com/track/63ep6PgJWhx1D5kPrgGvC6) | [Kennon](https://open.spotify.com/artist/47zcpuymv5pP6Mdcf1OKA9) | [Jim Beam Interlude](https://open.spotify.com/album/4Fwi2mky3CowxhhGx2g3F3) | 2:40 | 2025-12-16 | 2026-04-21 |
 | [Joy](https://open.spotify.com/track/5ud498A0z25t615wY15rBb) | [The Fades](https://open.spotify.com/artist/58FnrTrMiP3T8lUjkbNZdZ) | [Joy](https://open.spotify.com/album/1p1BPkpelCCzk7gD9aLZtT) | 2:32 | 2026-06-18 | 2026-07-12 |
 | [Juge Intérieur](https://open.spotify.com/track/0kaCY1PCDFVZ6X34ShqiM9) | [Slave To Sin](https://open.spotify.com/artist/7wj1eU7FmWZiBJqPziYtHl) | [Juge Intérieur](https://open.spotify.com/album/1vsDPffM48kqA5sUw9bOJm) | 3:18 | 2026-04-30 | 2026-05-26 |
+| [Juntemos os Sonhos](https://open.spotify.com/track/4bHvTZsFPtz1V5aaOvEUcK) | [Leandro Barbosa](https://open.spotify.com/artist/7EDpTG6N9LLCLG1Jph113P) | [Juntemos os Sonhos](https://open.spotify.com/album/2IF5okvompAtZcr75YKGOa) | 4:32 | 2026-12-18 |  |
 | [Junto a Você](https://open.spotify.com/track/0asNRDoTJwotvMZ4f4DjAv) | [Old Crow](https://open.spotify.com/artist/1pRtZmdNN5EkXAn1bVDRrI) | [Junto a Você](https://open.spotify.com/album/4JGTu2FgtF2SlE3YkvDhnz) | 3:43 | 2026-12-15 |  |
 | [JUST A F\*CKING JERK](https://open.spotify.com/track/1bDEJ36UrsLxJN4QcEdoK3) | [Sun Riot](https://open.spotify.com/artist/794su3T7gFAJoGNXF3ZxS6) | [JUST A F\*CKING JERK](https://open.spotify.com/album/6XrcVv03gbVns5HrZgTLyE) | 3:17 | 2026-11-25 |  |
 | [Just Before Sunrise](https://open.spotify.com/track/3S3EBrid1z5Dsgj0NjHj77) | [Guest](https://open.spotify.com/artist/5F8rALP4C5MXmNeLgOtJ0t) | [See the Sun](https://open.spotify.com/album/6ezu2PIyB2NK6twZUcJzTs) | 2:38 | 2025-09-21 | 2025-11-28 |
@@ -894,6 +897,7 @@
 | [TEMPEST](https://open.spotify.com/track/7bfADsqwUF3uy4c8rfkuxD) | [BLOODWOOLF](https://open.spotify.com/artist/1PZTnKLKktvhb3yEmFOGAf) | [TEMPEST](https://open.spotify.com/album/0gC2Xsc1ItTQFmTEitIdkq) | 4:46 | 2026-11-07 |  |
 | [Temptaitions](https://open.spotify.com/track/3KNHuU49oFzpJYu4KcQRTB) | [Backstrom](https://open.spotify.com/artist/31DB1gJNtSbXs06VuQgx8h), [Bart Topher](https://open.spotify.com/artist/3mvp7QP1kba2iFsaSZOA6a) | [Temptaitions](https://open.spotify.com/album/6O55lTKdy0kkOxnUiSfkoV) | 3:57 | 2025-09-24 | 2025-12-17 |
 | [That's the Story of My Life](https://open.spotify.com/track/4Hy90CTI3ZGt6z6yvAtdGC) | [Exzenya](https://open.spotify.com/artist/5xpe1fPWU3vzvhx9iJcUc0) | [That's the Story of My Life](https://open.spotify.com/album/0i7NwC632Q4RF36P2xXJLh) | 4:12 | 2026-06-01 | 2026-06-18 |
+| [The Aeronaut](https://open.spotify.com/track/3LNoFpD8YSjzpiVLr0azZs) | [Live Oak Sunburst](https://open.spotify.com/artist/4QHJTuyBl6eDWAikRZaAmB) | [The Aeronaut](https://open.spotify.com/album/4Gb7c5s6ygNJfvD9fxGKFd) | 3:38 | 2026-12-18 |  |
 | [The Best of Me Belongs to You](https://open.spotify.com/track/311iEqzTpmxHiuyTBiv0hq) | [Lucas Orione](https://open.spotify.com/artist/3zMzklK5gKCsSKLvgDxZee) | [The Best of Me Belongs to You](https://open.spotify.com/album/2ZnfjQwHVqvdzQALylLElI) | 3:42 | 2026-04-02 | 2026-04-21 |
 | [The Bond](https://open.spotify.com/track/5WYkSDKAz2B8NA182Di5Go) | [Evon Rose](https://open.spotify.com/artist/3DyWzJwbk4fijpMYOrc7R5) | [The Bond](https://open.spotify.com/album/7Kp7wrTCNan7B0ZW6DjZSR) | 3:29 | 2025-10-04 | 2025-12-17 |
 | [The Climb](https://open.spotify.com/track/44zc9DyvJH506kYjDA11xt) | [Trinity Aliens](https://open.spotify.com/artist/474QILfXBzOPrLt52iN4R0) | [The Climb](https://open.spotify.com/album/3UbYbh2Z3jxP42jKh7X0O2) | 2:59 | 2026-10-13 | 2026-12-02 |

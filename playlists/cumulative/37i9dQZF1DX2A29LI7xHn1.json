@@ -784,7 +784,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 125533,
       "name": "60 mgs",
       "url": "https://open.spotify.com/track/3g0UsA0hxpwAtkrk9JHW9l"
@@ -922,7 +922,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 115200,
       "name": "A$$ Like That",
       "url": "https://open.spotify.com/track/78QAuyJvdL8d47XHd9YJC9"
@@ -4565,6 +4565,24 @@
     },
     {
       "album": {
+        "name": "Body",
+        "url": "https://open.spotify.com/album/2A4a8hGbwfDLgMfkl9LVKV"
+      },
+      "artists": [
+        {
+          "name": "Bfb Da Packman",
+          "url": "https://open.spotify.com/artist/3C1bStPNVIPmGIrORT5OlF"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 113554,
+      "name": "Body",
+      "url": "https://open.spotify.com/track/5fDAoJnVBnhg9FRuH8CtjB"
+    },
+    {
+      "album": {
         "name": "OCTANE",
         "url": "https://open.spotify.com/album/131x9G87mD0hP0hGZc9qYN"
       },
@@ -5442,7 +5460,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 119986,
       "name": "Buss Down (1 Thing)",
       "url": "https://open.spotify.com/track/0au5KKpyNF8ejpWTiPzhLh"
@@ -9894,6 +9912,24 @@
       "duration_ms": 141103,
       "name": "EXCITED",
       "url": "https://open.spotify.com/track/2AVAOOKEtWZ4o776j022eH"
+    },
+    {
+      "album": {
+        "name": "Exit",
+        "url": "https://open.spotify.com/album/0hducURtb2cSl1u1ue5EiP"
+      },
+      "artists": [
+        {
+          "name": "YoungBoy Never Broke Again",
+          "url": "https://open.spotify.com/artist/7wlFDEWiM5OoIAt8RSli8b"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173937,
+      "name": "Exit",
+      "url": "https://open.spotify.com/track/0sLFQx9xCfTNXGpDzQ9c7S"
     },
     {
       "album": {
@@ -14490,7 +14526,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 151181,
       "name": "Hold Me",
       "url": "https://open.spotify.com/track/0C6EgNTEH6O3JFHZbfAEC7"
@@ -27521,6 +27557,32 @@
     },
     {
       "album": {
+        "name": "Shake Sum",
+        "url": "https://open.spotify.com/album/1DUmKCReqkQIu0zZTzorQA"
+      },
+      "artists": [
+        {
+          "name": "YKNIECE",
+          "url": "https://open.spotify.com/artist/0W1zQBUWnDofTkc0APdaog"
+        },
+        {
+          "name": "ZEDDY WILL",
+          "url": "https://open.spotify.com/artist/1alf4P7GDe5aNpALBzWIGf"
+        },
+        {
+          "name": "ATL Jacob",
+          "url": "https://open.spotify.com/artist/7jAs1uPnpfNmT6e5qtEPxq"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121816,
+      "name": "Shake Sum",
+      "url": "https://open.spotify.com/track/57EKvjqPEIqFpQMwCFmXY6"
+    },
+    {
+      "album": {
         "name": "CALL DA FIREMAN",
         "url": "https://open.spotify.com/album/3oDobVNZ3U9BpxOdokk0fL"
       },
@@ -34710,6 +34772,28 @@
       "duration_ms": 238607,
       "name": "What We On (with Don Toliver)",
       "url": "https://open.spotify.com/track/5euOEb5B1ALxnB06Oto5d8"
+    },
+    {
+      "album": {
+        "name": "WHAT YA NAME IS?",
+        "url": "https://open.spotify.com/album/20VHi42zYP9TQjbTWMMXsa"
+      },
+      "artists": [
+        {
+          "name": "Eem Triplin",
+          "url": "https://open.spotify.com/artist/5kxnZh8gXyXdIvCWbDMevT"
+        },
+        {
+          "name": "Smino",
+          "url": "https://open.spotify.com/artist/1ybINI1qPiFbwDXamRtwxD"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172426,
+      "name": "WHAT YA NAME IS?",
+      "url": "https://open.spotify.com/track/5uFhUrzLEiSM7AbtMVE1EG"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYoYGBbGKurt.md) - [plain]
 
 > Lazy slow lofi beats for laid\-back moments.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,152,241 likes - 205 songs - 7 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,152,368 likes - 205 songs - 7 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -214,4 +214,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYoYGBbGKurt.md) - [plain]
 | 204 | [an endless spring](https://open.spotify.com/track/0XIFV4GDAm0eGSpzDQgU5o) | [slowburn](https://open.spotify.com/artist/4wSDv48fN9mItDjtMpSEDo) | [an endless spring](https://open.spotify.com/album/0EYe6j5EaDj1E4pi2XkYLa) | 1:52 |
 | 205 | [Always What It Seems](https://open.spotify.com/track/1EfRIMGa28dH3Adr11HPLn) | [Guustavv](https://open.spotify.com/artist/4ztOXfl03SlHkzRIsrvWmX) | [Always What It Seems](https://open.spotify.com/album/2RyZoQVGu0k1YPIt8fFry3) | 2:18 |
 
-Snapshot ID: `AAAAAD81ECtvpXVot1U2ceQWpkhn1jhJ`
+Snapshot ID: `AAAAANScYk7IY1e3F3uVIGbK7RlPT5tg`

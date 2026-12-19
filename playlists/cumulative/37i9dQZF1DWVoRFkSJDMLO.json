@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-06-01",
-  "description": "The latest in African & Caribbean music. From the continent, to the islands with Burna Boy.",
+  "description": "The latest in African & Caribbean music. From the continent, to the islands with Uncle Waffles.",
   "name": "Crxss Current",
   "tracks": [
     {
@@ -366,7 +366,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 154705,
       "name": "2FRESH",
       "url": "https://open.spotify.com/track/0UBGGJAUGlzl7nQ3DIUbnm"
@@ -2962,6 +2962,32 @@
       "duration_ms": 168406,
       "name": "Bad Vibes (feat. Seyi Vibez)",
       "url": "https://open.spotify.com/track/6HTjqv0AsiZ34fOMcGCbSX"
+    },
+    {
+      "album": {
+        "name": "BADDIE (with Skillibeng & Ice Beats Slide)",
+        "url": "https://open.spotify.com/album/2IQF79040dRn5M47DmYu3u"
+      },
+      "artists": [
+        {
+          "name": "Uncle Waffles",
+          "url": "https://open.spotify.com/artist/68McnNC9twEtiynOAJRRgZ"
+        },
+        {
+          "name": "Skillibeng",
+          "url": "https://open.spotify.com/artist/5FkUhnHQ0KC63549LHHtst"
+        },
+        {
+          "name": "Ice Beats Slide",
+          "url": "https://open.spotify.com/artist/6ynMrlCLJfmijr0XFdtvH5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246141,
+      "name": "BADDIE (with Skillibeng & Ice Beats Slide)",
+      "url": "https://open.spotify.com/track/28d0MATLzjwtSStTzNyQs5"
     },
     {
       "album": {
@@ -8183,6 +8209,28 @@
     },
     {
       "album": {
+        "name": "Dashout",
+        "url": "https://open.spotify.com/album/2ToH1aD2GGMhcp40mVVIxM"
+      },
+      "artists": [
+        {
+          "name": "Tycoon 52",
+          "url": "https://open.spotify.com/artist/5Vq76mzOL5MKYG2NogZJuB"
+        },
+        {
+          "name": "Gold Up",
+          "url": "https://open.spotify.com/artist/5ht4EDZMGo7d1K4czZTUYa"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178846,
+      "name": "Dashout",
+      "url": "https://open.spotify.com/track/3SWOajVByc3O0Z9tpXGEE3"
+    },
+    {
+      "album": {
         "name": "Dat Bad",
         "url": "https://open.spotify.com/album/3aQtWdtWWtPo9JQD16zimR"
       },
@@ -8668,7 +8716,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 235150,
       "name": "Deyah",
       "url": "https://open.spotify.com/track/70xQXhm7BKijW4MRvQtizM"
@@ -8686,7 +8734,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 158589,
       "name": "Diamonds",
       "url": "https://open.spotify.com/track/45xtVdVTQtIISLQgHiP8CR"
@@ -8832,7 +8880,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 207200,
       "name": "DIP",
       "url": "https://open.spotify.com/track/0cLQo9kMwh075LzY4vWit0"
@@ -17987,6 +18035,28 @@
     },
     {
       "album": {
+        "name": "SWAGUU (DELUXE)",
+        "url": "https://open.spotify.com/album/7hJoEolpazuYeutOKmYwa0"
+      },
+      "artists": [
+        {
+          "name": "Seyi Vibez",
+          "url": "https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx"
+        },
+        {
+          "name": "Burna Boy",
+          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146916,
+      "name": "Korin (feat. Burna Boy)",
+      "url": "https://open.spotify.com/track/3DeUqiIXw3wKmSdBnkHcBT"
+    },
+    {
+      "album": {
         "name": "Koul Dan Mon Do (Poirier Remix)",
         "url": "https://open.spotify.com/album/2iobnENM6adAVjT2cmxpu7"
       },
@@ -20555,6 +20625,24 @@
     },
     {
       "album": {
+        "name": "Me Gan Gan",
+        "url": "https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0"
+      },
+      "artists": [
+        {
+          "name": "EF Moon",
+          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141762,
+      "name": "Me Gan Gan",
+      "url": "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ"
+    },
+    {
+      "album": {
         "name": "Mek Dem Fret",
         "url": "https://open.spotify.com/album/6RHKjNYgcJKYHxGOkAHPxY"
       },
@@ -21506,7 +21594,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 165294,
       "name": "MONEY TRICKY - Miss Kitty Remix",
       "url": "https://open.spotify.com/track/2gT0x3R4QYy1yc6SwYrgq2"
@@ -22244,7 +22332,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 202758,
       "name": "Na Money",
       "url": "https://open.spotify.com/track/3t1pZTZDedrrHRbxlXeVA1"
@@ -28899,6 +28987,28 @@
     },
     {
       "album": {
+        "name": "Say To Me",
+        "url": "https://open.spotify.com/album/2uKSWMXdPsB8VdjQZKXqyR"
+      },
+      "artists": [
+        {
+          "name": "Sean Paul",
+          "url": "https://open.spotify.com/artist/3Isy6kedDrgPYoTS1dazA9"
+        },
+        {
+          "name": "Barrington Levy",
+          "url": "https://open.spotify.com/artist/5mMuiFhh7faS7qxnTLRA6u"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185217,
+      "name": "Say To Me",
+      "url": "https://open.spotify.com/track/44ohP9B1IRTh0OZ86ONeFy"
+    },
+    {
+      "album": {
         "name": "Say Yes",
         "url": "https://open.spotify.com/album/2zhz35R1n3DwNbS6j98ueD"
       },
@@ -30106,7 +30216,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 159272,
       "name": "SLICK Remix (feat. Don Toliver & Summer Walker)",
       "url": "https://open.spotify.com/track/6irCSFEZshdPKI3F9kpW2i"
@@ -33178,6 +33288,24 @@
       "duration_ms": 181082,
       "name": "The Spirit",
       "url": "https://open.spotify.com/track/6mbYbtYsmCRQmeHuJJpgr4"
+    },
+    {
+      "album": {
+        "name": "The Sun",
+        "url": "https://open.spotify.com/album/2cBNHFQqBjSUYB9pwQ2taU"
+      },
+      "artists": [
+        {
+          "name": "Vybz Kartel",
+          "url": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184347,
+      "name": "The Sun",
+      "url": "https://open.spotify.com/track/3M89wtFl2IaJenv0aQY2IW"
     },
     {
       "album": {
@@ -37180,6 +37308,24 @@
       "duration_ms": 216032,
       "name": "Wine Up Your Waist",
       "url": "https://open.spotify.com/track/2XdL160MN1HStlfkoRsApH"
+    },
+    {
+      "album": {
+        "name": "WINNER",
+        "url": "https://open.spotify.com/album/4Rc3L7e5Pm4DJdD0g9JThv"
+      },
+      "artists": [
+        {
+          "name": "MAUVEY",
+          "url": "https://open.spotify.com/artist/6AdFoQsWjrVfWwi4BWYXCH"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177815,
+      "name": "WINNER",
+      "url": "https://open.spotify.com/track/7n3Y4nb5bcQYh3xfEnUUEl"
     },
     {
       "album": {

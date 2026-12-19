@@ -1,6 +1,6 @@
 {
   "description": "Praise and Worship the Almighty God with the best songs. A mix of both African and International songs. ",
-  "num_followers": 343179,
+  "num_followers": 343294,
   "original_name": "Praise and Worship",
   "owner": {
     "name": "Spotify",
@@ -259,6 +259,26 @@
       "duration_ms": 388000,
       "name": "The Same Man - Live",
       "url": "https://open.spotify.com/track/2eqHg80eRRnow7dSSWQkUX"
+    },
+    {
+      "added_at": "2026-12-18 00:01:24",
+      "album": {
+        "name": "ONYE OMA",
+        "url": "https://open.spotify.com/album/3GigrkBhkhXuwM3zve8A6j"
+      },
+      "artists": [
+        {
+          "name": "Olumide Williams",
+          "url": "https://open.spotify.com/artist/613Ii7CwlrNKMF2LdLe2Mb"
+        },
+        {
+          "name": "Lilian Nneji",
+          "url": "https://open.spotify.com/artist/2Ay5bXW6SZOV8sOkqkfNpa"
+        }
+      ],
+      "duration_ms": 251952,
+      "name": "ONYE OMA",
+      "url": "https://open.spotify.com/track/61gNhe7E9h295lsEP2ceuz"
     },
     {
       "added_at": "2026-11-13 00:01:39",
@@ -1089,26 +1109,6 @@
       "url": "https://open.spotify.com/track/0JgTmcVrSqq4dbfmlRSixK"
     },
     {
-      "added_at": "2026-10-23 00:01:12",
-      "album": {
-        "name": "Glorified",
-        "url": "https://open.spotify.com/album/50NJLke2qbJYVvsaYjhTn6"
-      },
-      "artists": [
-        {
-          "name": "Esther Oji",
-          "url": "https://open.spotify.com/artist/5Hd4U5JFovPR2yNcXa3Pm4"
-        },
-        {
-          "name": "kaestrings",
-          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
-        }
-      ],
-      "duration_ms": 1125880,
-      "name": "Glorified",
-      "url": "https://open.spotify.com/track/2CvLzpnCmSngJLwNzlcS6S"
-    },
-    {
       "added_at": "2025-10-31 00:01:28",
       "album": {
         "name": "Agnus Dei (Ao Vivo)",
@@ -1131,6 +1131,26 @@
       "duration_ms": 356470,
       "name": "Agnus Dei - Ao Vivo",
       "url": "https://open.spotify.com/track/4auepyf7VQ2j6YGKEGy3wd"
+    },
+    {
+      "added_at": "2026-10-23 00:01:12",
+      "album": {
+        "name": "Glorified",
+        "url": "https://open.spotify.com/album/50NJLke2qbJYVvsaYjhTn6"
+      },
+      "artists": [
+        {
+          "name": "Esther Oji",
+          "url": "https://open.spotify.com/artist/5Hd4U5JFovPR2yNcXa3Pm4"
+        },
+        {
+          "name": "kaestrings",
+          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
+        }
+      ],
+      "duration_ms": 1125880,
+      "name": "Glorified",
+      "url": "https://open.spotify.com/track/2CvLzpnCmSngJLwNzlcS6S"
     },
     {
       "added_at": "2024-02-16 00:01:00",
@@ -1425,30 +1445,6 @@
       "url": "https://open.spotify.com/track/1bJzg8QXIxBiGsgMKUq7d9"
     },
     {
-      "added_at": "2024-02-16 00:01:00",
-      "album": {
-        "name": "He Who Is To Come",
-        "url": "https://open.spotify.com/album/5zKF5mAt03NcwrTKa3Z5or"
-      },
-      "artists": [
-        {
-          "name": "Passion",
-          "url": "https://open.spotify.com/artist/6piIAIurGAryW5h1rqQC16"
-        },
-        {
-          "name": "Kristian Stanfill",
-          "url": "https://open.spotify.com/artist/61fqRzZ9aHyPeTdUIqEEFx"
-        },
-        {
-          "name": "Cody Carnes",
-          "url": "https://open.spotify.com/artist/7apN8bBgl19E0Ona9pvPq0"
-        }
-      ],
-      "duration_ms": 410958,
-      "name": "He Who Is To Come",
-      "url": "https://open.spotify.com/track/5HKXRikAE7tdWY0XR5J7z9"
-    },
-    {
       "added_at": "2026-03-13 00:01:17",
       "album": {
         "name": "Reckless Lover",
@@ -1487,6 +1483,30 @@
       "duration_ms": 166000,
       "name": "Miracle No Dey Tire Jesus",
       "url": "https://open.spotify.com/track/4BdSQteqYNDGU8oD487KEU"
+    },
+    {
+      "added_at": "2024-02-16 00:01:00",
+      "album": {
+        "name": "He Who Is To Come",
+        "url": "https://open.spotify.com/album/5zKF5mAt03NcwrTKa3Z5or"
+      },
+      "artists": [
+        {
+          "name": "Passion",
+          "url": "https://open.spotify.com/artist/6piIAIurGAryW5h1rqQC16"
+        },
+        {
+          "name": "Kristian Stanfill",
+          "url": "https://open.spotify.com/artist/61fqRzZ9aHyPeTdUIqEEFx"
+        },
+        {
+          "name": "Cody Carnes",
+          "url": "https://open.spotify.com/artist/7apN8bBgl19E0Ona9pvPq0"
+        }
+      ],
+      "duration_ms": 410958,
+      "name": "He Who Is To Come",
+      "url": "https://open.spotify.com/track/5HKXRikAE7tdWY0XR5J7z9"
     }
   ],
   "unique_name": "Praise and Worship",

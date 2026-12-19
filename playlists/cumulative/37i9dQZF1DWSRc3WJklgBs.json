@@ -1160,7 +1160,7 @@
       ],
       "date_added": "2024-09-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 202935,
       "name": "All My Life",
       "url": "https://open.spotify.com/track/3bX3KMbLrkbxUb4p1jzaus"
@@ -1222,7 +1222,7 @@
       ],
       "date_added": "2024-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 194560,
       "name": "ALL MY LOVE - PNAU x Coldplay",
       "url": "https://open.spotify.com/track/0TwKov50GELgwuAW4I3oeN"
@@ -3240,7 +3240,7 @@
       ],
       "date_added": "2025-01-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 154285,
       "name": "Believe (Shooting Stars)",
       "url": "https://open.spotify.com/track/7fJdto9euM593wybpCdEPV"
@@ -5704,7 +5704,7 @@
       ],
       "date_added": "2024-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 133233,
       "name": "Coin Toss",
       "url": "https://open.spotify.com/track/4b8QGJe1GVyMxHXUonJIzE"
@@ -7322,7 +7322,7 @@
       ],
       "date_added": "2024-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 282897,
       "name": "don't leave",
       "url": "https://open.spotify.com/track/0XJUlFtz2y9AHOlqBtVjzW"
@@ -7668,7 +7668,7 @@
       ],
       "date_added": "2025-04-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 176666,
       "name": "Dream A Little Dream",
       "url": "https://open.spotify.com/track/3QLYpJeGjyLMIDj7roEphJ"
@@ -8590,7 +8590,7 @@
       ],
       "date_added": "2025-01-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 231821,
       "name": "Everything Changes (But I Won't)",
       "url": "https://open.spotify.com/track/2WGOTUuDEW2NxuJVFWvmcB"
@@ -9398,6 +9398,32 @@
       "duration_ms": 212650,
       "name": "FeelGood (Pierce Fulton Radio Edit) [feat. Pierce Fulton]",
       "url": "https://open.spotify.com/track/6bVvhftkW0Jweh6gijftPm"
+    },
+    {
+      "album": {
+        "name": "Feelin You (Remixes)",
+        "url": "https://open.spotify.com/album/0fK1Fz1BATi4rpxF5oUMP8"
+      },
+      "artists": [
+        {
+          "name": "Cosmo's Midnight",
+          "url": "https://open.spotify.com/artist/4VivsO1n4n2Mi2Btyb5gfL"
+        },
+        {
+          "name": "Sofia D'Angelo",
+          "url": "https://open.spotify.com/artist/4dZ7XqXL0hD6rSIkUs11b5"
+        },
+        {
+          "name": "Soul Wun",
+          "url": "https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204546,
+      "name": "Feelin You - Soul Wun Remix",
+      "url": "https://open.spotify.com/track/0XGVvjxgWQqB8fIR7Dopfr"
     },
     {
       "album": {
@@ -10424,7 +10450,7 @@
       ],
       "date_added": "2024-09-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 140500,
       "name": "Forever (feat. Malou & Yuna)",
       "url": "https://open.spotify.com/track/0WS1qLcXKsCGt5e3dqq30S"
@@ -10604,7 +10630,7 @@
       ],
       "date_added": "2025-04-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 200778,
       "name": "Found Love",
       "url": "https://open.spotify.com/track/1mO3hOEayERMNUGIpAwImF"
@@ -12444,7 +12470,7 @@
       ],
       "date_added": "2024-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 172945,
       "name": "Help Me Lose My Mind",
       "url": "https://open.spotify.com/track/0yKlFaSKtA5wdF8pWgyoo1"
@@ -15676,7 +15702,7 @@
       ],
       "date_added": "2025-04-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 159387,
       "name": "In My Room",
       "url": "https://open.spotify.com/track/5Yqqm8RJ5Rm7FDAv3g1obU"
@@ -17150,6 +17176,28 @@
       "duration_ms": 240120,
       "name": "Lessons In Love v3",
       "url": "https://open.spotify.com/track/2uBwusfzbuqmr3WXkOkuIX"
+    },
+    {
+      "album": {
+        "name": "Let Me Back (feat. Kaleena Zanders)",
+        "url": "https://open.spotify.com/album/375TzMeSS0X67WL3QjOHFq"
+      },
+      "artists": [
+        {
+          "name": "Collect 200",
+          "url": "https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE"
+        },
+        {
+          "name": "Kaleena Zanders",
+          "url": "https://open.spotify.com/artist/0Sz2jslaxjcw2VM5zYh2jK"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200313,
+      "name": "Let Me Back (feat. Kaleena Zanders)",
+      "url": "https://open.spotify.com/track/2azf0AFEbpNxZmyV7wR0rG"
     },
     {
       "album": {
@@ -20363,6 +20411,24 @@
     },
     {
       "album": {
+        "name": "More Of Us",
+        "url": "https://open.spotify.com/album/4j2Z2VZ7vubJTsxirxWO7M"
+      },
+      "artists": [
+        {
+          "name": "TELYKAST",
+          "url": "https://open.spotify.com/artist/7vWC03wqXwUqjPON8hc1tz"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200224,
+      "name": "More Of Us",
+      "url": "https://open.spotify.com/track/5FTmPlk6P63PXuRRROcfAL"
+    },
+    {
+      "album": {
         "name": "More Than A Feeling (feat. Grace Tither)",
         "url": "https://open.spotify.com/album/2qkuefgzRm1yK8ckW9iR22"
       },
@@ -21356,7 +21422,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 185196,
       "name": "Next To Me",
       "url": "https://open.spotify.com/track/6nEsyBcYBDN9rQ2c9Nh1kO"
@@ -21410,7 +21476,7 @@
       ],
       "date_added": "2025-02-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 203572,
       "name": "Next To You",
       "url": "https://open.spotify.com/track/0Zo0QQMAV1zsImiaol6pI7"
@@ -21520,7 +21586,7 @@
       ],
       "date_added": "2024-08-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 211313,
       "name": "No Gravity (feat. Bava)",
       "url": "https://open.spotify.com/track/6r4ual3l2rTXnxp6T8WM1g"
@@ -22056,7 +22122,7 @@
       ],
       "date_added": "2024-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 196923,
       "name": "Ocean",
       "url": "https://open.spotify.com/track/6jhAJgaS9OttFwP5Cn8WII"
@@ -23776,7 +23842,7 @@
       ],
       "date_added": "2025-06-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 139911,
       "name": "R U DOWN?",
       "url": "https://open.spotify.com/track/7DPGoEqSqJb8DuMjlwPCaD"
@@ -25534,7 +25600,7 @@
       ],
       "date_added": "2025-06-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 215555,
       "name": "Save My Love (with Ellie Goulding & AVAION)",
       "url": "https://open.spotify.com/track/4w3Uy4n1hfj1mx6ag7bII5"
@@ -28640,7 +28706,7 @@
       ],
       "date_added": "2024-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 226101,
       "name": "Sweet Release",
       "url": "https://open.spotify.com/track/0C6Sbwuo42ebcvGWeWCSEq"
@@ -29236,7 +29302,7 @@
       ],
       "date_added": "2025-02-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 143709,
       "name": "Tell Me That You Love Me",
       "url": "https://open.spotify.com/track/5twVbF7fNd93mdVs2MpbKN"
@@ -30048,7 +30114,7 @@
       ],
       "date_added": "2025-07-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 218854,
       "name": "thinkin bout u",
       "url": "https://open.spotify.com/track/7cKk67Ej2gfP1tnrcA6hje"
@@ -31300,6 +31366,24 @@
       "duration_ms": 181904,
       "name": "Turn Back Time",
       "url": "https://open.spotify.com/track/1AhiOzObMBqfonJDKtirj9"
+    },
+    {
+      "album": {
+        "name": "U & I",
+        "url": "https://open.spotify.com/album/25pqVBr2l9TX991CVYhgIz"
+      },
+      "artists": [
+        {
+          "name": "DJ Seinfeld",
+          "url": "https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237969,
+      "name": "U & I",
+      "url": "https://open.spotify.com/track/7eo41j7dIQhLHIn3NNEgZP"
     },
     {
       "album": {
@@ -32956,7 +33040,7 @@
       ],
       "date_added": "2024-11-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 174404,
       "name": "WHEN IT COMES TO YOU",
       "url": "https://open.spotify.com/track/7E4k65CjSEhmEUZ0y2E47A"
@@ -33178,7 +33262,7 @@
       ],
       "date_added": "2025-06-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 208290,
       "name": "Where You Are Is Home",
       "url": "https://open.spotify.com/track/40O1HVeE12pexNHXAZA6ok"

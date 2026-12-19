@@ -15309,6 +15309,24 @@
     },
     {
       "album": {
+        "name": "THINK ABOUT US",
+        "url": "https://open.spotify.com/album/2717sRgQmscVHMmeRS8Ets"
+      },
+      "artists": [
+        {
+          "name": "whotfisarya",
+          "url": "https://open.spotify.com/artist/3iGveRFAnbTrMQ9YAmvcTI"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176000,
+      "name": "THINK ABOUT US",
+      "url": "https://open.spotify.com/track/7uNsAz4juJi4dnjB69mthe"
+    },
+    {
+      "album": {
         "name": "THINKIN BOUT YOU",
         "url": "https://open.spotify.com/album/1xGuSADsstny1TgJRQFz1e"
       },

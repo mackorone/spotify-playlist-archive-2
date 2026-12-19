@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,093 likes - 207 songs - 13 hr 13 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,090 likes - 211 songs - 13 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -215,5 +215,9 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 205 | [My Dying Song](https://open.spotify.com/track/7aHl2P4FAOLESBxn48R42u) | [Revelations](https://open.spotify.com/artist/50dU5NIxnNpuCclTlmKR94) | [My Dying Song](https://open.spotify.com/album/5WzVWX5VK261rmZtcHtFts) | 5:11 |
 | 206 | [I got your back](https://open.spotify.com/track/0SGQAl0PO1Snwv5mOpHOcu) | [LOST DESTINY](https://open.spotify.com/artist/2UehYPbvA7GYZ9MG4pS5wc) | [I got your back](https://open.spotify.com/album/6z1Q37leTW1EqBHb9u09eV) | 3:02 |
 | 207 | [Fell The Essence Of Blues](https://open.spotify.com/track/2bSbnVD4rBq4482zR1xpai) | [Cyrax](https://open.spotify.com/artist/4O3WfGMmFAXWupm9cG2rFI) | [Reflections](https://open.spotify.com/album/1m1nhfJKYrtDx1efOzzy95) | 4:23 |
+| 208 | [Juntemos os Sonhos](https://open.spotify.com/track/4bHvTZsFPtz1V5aaOvEUcK) | [Leandro Barbosa](https://open.spotify.com/artist/7EDpTG6N9LLCLG1Jph113P) | [Juntemos os Sonhos](https://open.spotify.com/album/2IF5okvompAtZcr75YKGOa) | 4:32 |
+| 209 | [Happy New Year To You](https://open.spotify.com/track/48X1azk50X7dMXZAX5Of89) | [Joanncee](https://open.spotify.com/artist/5KIt4StQwdROfru1KFjRlC) | [Happy New Year To You](https://open.spotify.com/album/6bGpM7AeaZwvBbottwuCc0) | 3:24 |
+| 210 | [Hair of the Wolf](https://open.spotify.com/track/75yuo6HUnFY30GAL3PdvsB) | [Memphis Clay](https://open.spotify.com/artist/0GIhgVGE2w3eSDyaxKq1S0) | [Born Outlaw](https://open.spotify.com/album/1Y5v01yrIDPJZGWvIpWr6p) | 2:43 |
+| 211 | [The Aeronaut](https://open.spotify.com/track/3LNoFpD8YSjzpiVLr0azZs) | [Live Oak Sunburst](https://open.spotify.com/artist/4QHJTuyBl6eDWAikRZaAmB) | [The Aeronaut](https://open.spotify.com/album/4Gb7c5s6ygNJfvD9fxGKFd) | 3:38 |
 
-Snapshot ID: `AAAN8ON1ZuvbqTx71PSE0mFgHQLNwwN2`
+Snapshot ID: `AAAN9CfgMSDKRAIGlPbAVKDtECffCfNS`

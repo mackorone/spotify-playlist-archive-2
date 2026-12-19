@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-06-13",
-  "description": "La lista donde viven los hits m\u00e1s grandes de la Isla del Encanto. Cover: Yan Block",
+  "description": "La lista donde viven los hits m\u00e1s grandes de la Isla del Encanto. Cover: Anuel AA & De La Rose",
   "name": "\u00c9xitos Puerto Rico",
   "tracks": [
     {
@@ -80,6 +80,24 @@
       "duration_ms": 231791,
       "name": "$UELTA GATITA $UELTA",
       "url": "https://open.spotify.com/track/01xWRzLhSgANX9CGgBzssk"
+    },
+    {
+      "album": {
+        "name": "+ INTERES",
+        "url": "https://open.spotify.com/album/5rIUXqLPqMD0YV9fdxksPt"
+      },
+      "artists": [
+        {
+          "name": "Remers",
+          "url": "https://open.spotify.com/artist/5bVgn8ImAnQDIB1NjxfSvb"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178512,
+      "name": "+ INTERES",
+      "url": "https://open.spotify.com/track/1JlnbbT0fESkvBfaDUBFU6"
     },
     {
       "album": {
@@ -320,7 +338,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 140307,
       "name": "666",
       "url": "https://open.spotify.com/track/5DSlJ0cO7WlcJcSK82yn20"
@@ -542,7 +560,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-17",
+      "date_removed": null,
       "duration_ms": 167428,
       "name": "After",
       "url": "https://open.spotify.com/track/6xNVBgIRbb9cHKR1ipzIfm"
@@ -564,7 +582,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 189697,
       "name": "After (feat. Young Miko)",
       "url": "https://open.spotify.com/track/59cR3FClp2PlkHV5511R7x"
@@ -1146,7 +1164,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 201376,
       "name": "Bellaqueo",
       "url": "https://open.spotify.com/track/7jszl3fB5DAfiE3Zmi5nlX"
@@ -1372,7 +1390,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 187098,
       "name": "Body",
       "url": "https://open.spotify.com/track/2LDvRwKpty6vuYWGGAYs75"
@@ -1518,7 +1536,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 175841,
       "name": "Buenas",
       "url": "https://open.spotify.com/track/7yTv8oxqVyog5VFosot2KS"
@@ -1791,6 +1809,28 @@
     },
     {
       "album": {
+        "name": "CANDELA",
+        "url": "https://open.spotify.com/album/1ydx8dgUaHteMYSrQbZbvR"
+      },
+      "artists": [
+        {
+          "name": "YOVNGCHIMI",
+          "url": "https://open.spotify.com/artist/4aSlfXDn9R60UlbZEboBUy"
+        },
+        {
+          "name": "Rauw Alejandro",
+          "url": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214716,
+      "name": "CANDELA",
+      "url": "https://open.spotify.com/track/3Ax3SHv0xfaaB2pcwDxiVD"
+    },
+    {
+      "album": {
         "name": "LA CIUDAD",
         "url": "https://open.spotify.com/album/0sWJ3v0FROzcNzyjNYUs6t"
       },
@@ -1832,6 +1872,24 @@
       "duration_ms": 187920,
       "name": "CARBON VRMOR",
       "url": "https://open.spotify.com/track/5pQed9UAd4DqG6cWUQegGm"
+    },
+    {
+      "album": {
+        "name": "CARITA FELIZ",
+        "url": "https://open.spotify.com/album/72fKROtde4M6Rv14mgIOpm"
+      },
+      "artists": [
+        {
+          "name": "Myke Towers",
+          "url": "https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193910,
+      "name": "CARITA FELIZ",
+      "url": "https://open.spotify.com/track/6bQsFck5fRznOrCfJMxF1c"
     },
     {
       "album": {
@@ -1886,6 +1944,24 @@
       "duration_ms": 155294,
       "name": "Chi-Partner",
       "url": "https://open.spotify.com/track/6zDNe5siIEoMYOx5m8nYfv"
+    },
+    {
+      "album": {
+        "name": "12 Modos",
+        "url": "https://open.spotify.com/album/52Yd3l6Kf04WuN94X6ecPJ"
+      },
+      "artists": [
+        {
+          "name": "K John",
+          "url": "https://open.spotify.com/artist/1FmV3JhbfZN6l1jNarZyVz"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 112978,
+      "name": "Choc\u00e1ndote",
+      "url": "https://open.spotify.com/track/5daWWRGu61Aguk46wLAlMo"
     },
     {
       "album": {
@@ -2159,7 +2235,7 @@
     },
     {
       "album": {
-        "name": "Contigo Na M\u00e1s - Remix (feat. Ozuna, Hades66, Jay Wheeler) [Bonus Track]",
+        "name": "Contigo Na' M\u00e1s - Remix (feat. Ozuna, Hades66, Jay Wheeler) [Bonus Track]",
         "url": "https://open.spotify.com/album/6vwUSUBR0Hly5NATwN0RnT"
       },
       "artists": [
@@ -2196,7 +2272,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 466486,
-      "name": "Contigo Na M\u00e1s - Remix (feat. Ozuna, Hades66, Jay Wheeler) - Bonus Track",
+      "name": "Contigo Na' M\u00e1s - Remix (feat. Ozuna, Hades66, Jay Wheeler) - Bonus Track",
       "url": "https://open.spotify.com/track/4UjjHtqpIwH69uOlLc0VIY"
     },
     {
@@ -2531,6 +2607,28 @@
     },
     {
       "album": {
+        "name": "DEEPER",
+        "url": "https://open.spotify.com/album/31kXt5qY3BMpoF1963aZOX"
+      },
+      "artists": [
+        {
+          "name": "Elintruso",
+          "url": "https://open.spotify.com/artist/2B0kqVR4WqvgZ1MLHc0gEU"
+        },
+        {
+          "name": "K John",
+          "url": "https://open.spotify.com/artist/1FmV3JhbfZN6l1jNarZyVz"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181723,
+      "name": "DEEPER",
+      "url": "https://open.spotify.com/track/1ec1VIsHYBGxMinpIsQ73Y"
+    },
+    {
+      "album": {
         "name": "LA PANTERA NEGRA (DELUXE)",
         "url": "https://open.spotify.com/album/3pkIK8SI5mcUUjb9jNjx4H"
       },
@@ -2616,7 +2714,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 175642,
       "name": "Destino",
       "url": "https://open.spotify.com/track/0nJAC7qAANkxKOv6WGQQ8C"
@@ -2725,6 +2823,24 @@
     },
     {
       "album": {
+        "name": "NO PASA NADA HOMBRE",
+        "url": "https://open.spotify.com/album/4ArjbWv4T84aHRHzMsclzB"
+      },
+      "artists": [
+        {
+          "name": "Clarent",
+          "url": "https://open.spotify.com/artist/78F6Xkd46aMHkr4AP60TXY"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189026,
+      "name": "Dime Baby",
+      "url": "https://open.spotify.com/track/1i1VqbJKfTMZYyO4fcMBO1"
+    },
+    {
+      "album": {
         "name": "Dime Baby",
         "url": "https://open.spotify.com/album/3ORiiEK2HQQYUAA9IFmtQJ"
       },
@@ -2736,7 +2852,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 189026,
       "name": "Dime Baby",
       "url": "https://open.spotify.com/track/4Du97m5kFIyMZ1nTekYlnh"
@@ -3576,7 +3692,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 195840,
       "name": "EXTASIS",
       "url": "https://open.spotify.com/track/2NwIaSJ97tDv8rovS4f3Ua"
@@ -3892,10 +4008,28 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 181277,
       "name": "Fuga",
       "url": "https://open.spotify.com/track/1nsSptqJG7xzP6vDgeoJ41"
+    },
+    {
+      "album": {
+        "name": "Fuga (Extended)",
+        "url": "https://open.spotify.com/album/6F0bNm4mVaCRKB3nHNwdnk"
+      },
+      "artists": [
+        {
+          "name": "Jay Wheeler",
+          "url": "https://open.spotify.com/artist/2cPqdH7XMvwaBJEVjheH8g"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224676,
+      "name": "Fuga - Extended",
+      "url": "https://open.spotify.com/track/2PD2wIQTSGIKaBDphxiWnx"
     },
     {
       "album": {
@@ -4342,7 +4476,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 253333,
       "name": "Honguito - Remix",
       "url": "https://open.spotify.com/track/7A8zFqJKiZh9qbwduW7Ylj"
@@ -4464,6 +4598,24 @@
       "duration_ms": 246967,
       "name": "JOVEN OG (feat. Clarent, Miky Woodz)",
       "url": "https://open.spotify.com/track/1vFp4eGIWtHRNFLJX9Cfnv"
+    },
+    {
+      "album": {
+        "name": "Flavorz Pack",
+        "url": "https://open.spotify.com/album/2hky4LGRpZzc892hOMYxGv"
+      },
+      "artists": [
+        {
+          "name": "Dei V",
+          "url": "https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131608,
+      "name": "JuanSoto",
+      "url": "https://open.spotify.com/track/7rkmuHoiQttXFkTpk3Bx6K"
     },
     {
       "album": {
@@ -4688,7 +4840,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 158400,
       "name": "Kobe Brray",
       "url": "https://open.spotify.com/track/7l0P7PKi5SjdOyln7vWgN1"
@@ -5154,7 +5306,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 159840,
       "name": "Las mas bonitas son p#tas",
       "url": "https://open.spotify.com/track/4vJaNTSA8fYLLLSauHmkLe"
@@ -5215,6 +5367,24 @@
     },
     {
       "album": {
+        "name": "LNMLDM",
+        "url": "https://open.spotify.com/album/1nEcDPHutEtjsWpvjHuPhR"
+      },
+      "artists": [
+        {
+          "name": "Hades66",
+          "url": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164642,
+      "name": "LNMLDM",
+      "url": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq"
+    },
+    {
+      "album": {
         "name": "DeB\u00cd TiRAR M\u00e1S FOToS",
         "url": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb"
       },
@@ -5255,6 +5425,24 @@
     },
     {
       "album": {
+        "name": "Lokito",
+        "url": "https://open.spotify.com/album/06GiJcE4vKF0NRJiUPF88R"
+      },
+      "artists": [
+        {
+          "name": "iZaak",
+          "url": "https://open.spotify.com/artist/4s6Xg38sbqh4xpf4OqhVUK"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227299,
+      "name": "Lokito",
+      "url": "https://open.spotify.com/track/69h5fYXHMtOirXzwlbOaii"
+    },
+    {
+      "album": {
         "name": "LOS FLAVORZ",
         "url": "https://open.spotify.com/album/22BVJ7Phbagnr8hhECDzqk"
       },
@@ -5274,6 +5462,32 @@
       "duration_ms": 159501,
       "name": "Lolly (with Clarent)",
       "url": "https://open.spotify.com/track/4B18y89IGhU1XbTzDK8Q4k"
+    },
+    {
+      "album": {
+        "name": "Real Hasta La Muerte II",
+        "url": "https://open.spotify.com/album/4Gqg391dMB9BA7pPW331Ag"
+      },
+      "artists": [
+        {
+          "name": "Anuel AA",
+          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+        },
+        {
+          "name": "Cosculluela",
+          "url": "https://open.spotify.com/artist/00me4Ke1LsvMxt5kydlMyU"
+        },
+        {
+          "name": "Chris Jedi",
+          "url": "https://open.spotify.com/artist/0qTZZWLzuD59Un5r1speHm"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 280000,
+      "name": "Los Diablos",
+      "url": "https://open.spotify.com/track/5uEAwz0xd8qsvVmWs5O5nQ"
     },
     {
       "album": {
@@ -5514,7 +5728,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 361844,
       "name": "Loyalty 4 Ever Remix (feat. Kendo Kaponi, \u00d1engo Flow)",
       "url": "https://open.spotify.com/track/3AKfIiT8uYN5VQhVHqyafd"
@@ -5612,6 +5826,24 @@
       "duration_ms": 196800,
       "name": "LUNA",
       "url": "https://open.spotify.com/track/7bywjHOc0wSjGGbj04XbVi"
+    },
+    {
+      "album": {
+        "name": "NO PASA NADA HOMBRE",
+        "url": "https://open.spotify.com/album/2LZilHeJFb3m7Rr95Fapqr"
+      },
+      "artists": [
+        {
+          "name": "Clarent",
+          "url": "https://open.spotify.com/artist/78F6Xkd46aMHkr4AP60TXY"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192321,
+      "name": "L\u00e1grimas De Alegr\u00eda",
+      "url": "https://open.spotify.com/track/3nhB5nz4O63ohFO000UAvm"
     },
     {
       "album": {
@@ -5732,10 +5964,40 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 135019,
       "name": "Manhattan II",
       "url": "https://open.spotify.com/track/4iK6DxY48lY27FHklxpEGY"
+    },
+    {
+      "album": {
+        "name": "AMATERASU",
+        "url": "https://open.spotify.com/album/1b6PrhZQmi5h3MvahNHTGu"
+      },
+      "artists": [
+        {
+          "name": "Midnvght",
+          "url": "https://open.spotify.com/artist/2f0j8IhXgOli2Ub2amAiUZ"
+        },
+        {
+          "name": "Mama Estoy Brillando*",
+          "url": "https://open.spotify.com/artist/7F80MM5KjNrCvLPZcMDG3R"
+        },
+        {
+          "name": "KENDAYA",
+          "url": "https://open.spotify.com/artist/600A9kCCYYLjWsYBI3EznN"
+        },
+        {
+          "name": "Lil Geniuz",
+          "url": "https://open.spotify.com/artist/7nuTWfojdN0o8d7NGDo71U"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202669,
+      "name": "MANIFIESTO",
+      "url": "https://open.spotify.com/track/6WAA22whme7usi1UncUCAY"
     },
     {
       "album": {
@@ -6152,6 +6414,28 @@
       "duration_ms": 122500,
       "name": "MI VIDA",
       "url": "https://open.spotify.com/track/3y6LWNCHXJd4o2H5WzkB7a"
+    },
+    {
+      "album": {
+        "name": "MICHELAMY",
+        "url": "https://open.spotify.com/album/34KKXIaIJLPZqCBETxDD6c"
+      },
+      "artists": [
+        {
+          "name": "FANTA ROSARIO",
+          "url": "https://open.spotify.com/artist/60QJavT1315GeS57lU0YXN"
+        },
+        {
+          "name": "PONLOS",
+          "url": "https://open.spotify.com/artist/2Xhffsd1IuQp50RRjHkNKt"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156000,
+      "name": "MICHELAMY",
+      "url": "https://open.spotify.com/track/2bIr9Yw7Adbs5BBerhusgW"
     },
     {
       "album": {
@@ -6581,6 +6865,28 @@
     },
     {
       "album": {
+        "name": "Real Hasta La Muerte II",
+        "url": "https://open.spotify.com/album/4Gqg391dMB9BA7pPW331Ag"
+      },
+      "artists": [
+        {
+          "name": "Anuel AA",
+          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+        },
+        {
+          "name": "Ovy On The Drums",
+          "url": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217731,
+      "name": "Neblina",
+      "url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso"
+    },
+    {
+      "album": {
         "name": "NETFLIX AND CHILL",
         "url": "https://open.spotify.com/album/7F1YcZQm1HvLwPFNEpdRpR"
       },
@@ -6710,6 +7016,28 @@
       "duration_ms": 145806,
       "name": "NO ES PUT@",
       "url": "https://open.spotify.com/track/0d1Xvy5dGxV7g0TBhYtB6p"
+    },
+    {
+      "album": {
+        "name": "No La Merece",
+        "url": "https://open.spotify.com/album/3BP4TuVnlWvJl3n2NHQIj6"
+      },
+      "artists": [
+        {
+          "name": "Luar La L",
+          "url": "https://open.spotify.com/artist/4axKuDPr6WKcDCyh8vueTY"
+        },
+        {
+          "name": "Myke Towers",
+          "url": "https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 263750,
+      "name": "No La Merece",
+      "url": "https://open.spotify.com/track/7Dcp3R2UVeVFp66Pk07ePu"
     },
     {
       "album": {
@@ -7524,7 +7852,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 197872,
       "name": "Piso 30",
       "url": "https://open.spotify.com/track/5cHSgKEOFqmjFT7WxqDUIt"
@@ -7656,7 +7984,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 177662,
       "name": "Polaroid",
       "url": "https://open.spotify.com/track/0JvBiJKZuJRl3wKDwGxJBV"
@@ -7708,7 +8036,7 @@
       ],
       "date_added": "2026-04-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 189197,
       "name": "PONGO",
       "url": "https://open.spotify.com/track/3vohqCtAozZw4ifTAtwbxu"
@@ -7782,7 +8110,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 260799,
       "name": "Pose\u00edda",
       "url": "https://open.spotify.com/track/5sAwSZoR7zlpUsngHu9yKm"
@@ -8680,7 +9008,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 160000,
       "name": "SE VA",
       "url": "https://open.spotify.com/track/3xoHVt0FLR05c0QIWHB7lC"
@@ -8750,6 +9078,28 @@
       "duration_ms": 247468,
       "name": "SERIO CON ESE Q",
       "url": "https://open.spotify.com/track/4kCGXKoHyfvpSF535X4Z4p"
+    },
+    {
+      "album": {
+        "name": "Real Hasta La Muerte II",
+        "url": "https://open.spotify.com/album/4Gqg391dMB9BA7pPW331Ag"
+      },
+      "artists": [
+        {
+          "name": "Anuel AA",
+          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+        },
+        {
+          "name": "De La Rose",
+          "url": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 299428,
+      "name": "Sexo Nama",
+      "url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in"
     },
     {
       "album": {
@@ -9294,6 +9644,28 @@
       "duration_ms": 219813,
       "name": "Sport+ RMX",
       "url": "https://open.spotify.com/track/52IODvPwFf6LEzNOGKMSrZ"
+    },
+    {
+      "album": {
+        "name": "Squirt Garden",
+        "url": "https://open.spotify.com/album/3zZsg2GKUIbahE22e951Rp"
+      },
+      "artists": [
+        {
+          "name": "Tutu",
+          "url": "https://open.spotify.com/artist/2oJG42nDNigJngS1nlWm2W"
+        },
+        {
+          "name": "Conep",
+          "url": "https://open.spotify.com/artist/5kCv5opFav2P7nPl8FiEQx"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173734,
+      "name": "Squirt Garden",
+      "url": "https://open.spotify.com/track/1zFp2yMCQY2TRcOiDPFPmf"
     },
     {
       "album": {
@@ -9875,6 +10247,28 @@
     },
     {
       "album": {
+        "name": "Tremendo Desastre",
+        "url": "https://open.spotify.com/album/6SO08tJ1GFnMqzXLzA9E3t"
+      },
+      "artists": [
+        {
+          "name": "Myke Towers",
+          "url": "https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W"
+        },
+        {
+          "name": "Rauw Alejandro",
+          "url": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202573,
+      "name": "Tremendo Desastre",
+      "url": "https://open.spotify.com/track/55iSVA6k6fDtFMK98XKy7w"
+    },
+    {
+      "album": {
         "name": "Trending Remix (with Myke Towers)",
         "url": "https://open.spotify.com/album/0I0LtVW3UJjJtXkCJ7RPLO"
       },
@@ -10338,7 +10732,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 201818,
       "name": "Vendetta",
       "url": "https://open.spotify.com/track/7mGZQR7jfW7VTm6sFAUOmD"
@@ -10404,6 +10798,24 @@
       "duration_ms": 200000,
       "name": "Vetements",
       "url": "https://open.spotify.com/track/7DACCN4AceR9hgiP9s99PC"
+    },
+    {
+      "album": {
+        "name": "Vice City",
+        "url": "https://open.spotify.com/album/2MkzOKJeb5pv1l3vJhGvgS"
+      },
+      "artists": [
+        {
+          "name": "Hanzel La H",
+          "url": "https://open.spotify.com/artist/5VKY4vo0U20tbsQi6OdH9o"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197333,
+      "name": "Vice City",
+      "url": "https://open.spotify.com/track/59PEdnQfzMnoN1AOWfCri9"
     },
     {
       "album": {
@@ -10674,7 +11086,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 269596,
       "name": "WO OH OH",
       "url": "https://open.spotify.com/track/0h54mLixODOqU6vTcZMqVM"

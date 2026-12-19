@@ -4,7 +4,7 @@
 
 > New and trending dance hits released by Spinnin' Records and its sublabels\. For more new Dance, click <a href="https://open.spotify.com/playlist/7FspvXYqFgcUdxn479q2pr?si=b45626bb4f804244">here</a>\. Cover: MORTEN
 
-2,111 songs - 4 day 5 hr 41 min
+2,112 songs - 4 day 5 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -242,6 +242,7 @@
 | [Bounce Generation \(NOBILEE X TBR 2026 Remix\)](https://open.spotify.com/track/5RL0Hh4GAaTa9K4rwwFG7A) | [TJR](https://open.spotify.com/artist/2L8yW8GIoirHEdeW4bWQXq), [VINAI](https://open.spotify.com/artist/4mrBetqy378Jf1y6NLszlx), [NOBILEE](https://open.spotify.com/artist/3bpyd2gHLELtjKVGh6OjZ5), [TBR](https://open.spotify.com/artist/5qpNUMXSRYc7FOLIjcYWzv) | [Bounce Generation \(NOBILEE X TBR 2026 Remix\)](https://open.spotify.com/album/43kTVe9TJIgmOQqpM4JHBF) | 2:33 | 2026-09-04 |  |
 | [Bounce That](https://open.spotify.com/track/3cz3isVn5lwlp2FLpY15pJ) | [GUI2IN](https://open.spotify.com/artist/65U4lJ60s7ip5O2gXCxbql), [Formalize](https://open.spotify.com/artist/7K7dMPJRdhhSBMLgFV6ano) | [Bounce That](https://open.spotify.com/album/6MGJSvXeytc2IaNAZdcVZx) | 2:59 | 2022-12-15 | 2023-01-06 |
 | [Break !t Down](https://open.spotify.com/track/6GozvuBGFBI5dbrSNqkRkL) | [Damian Clarke](https://open.spotify.com/artist/76vfiinPOoRvOVOJOVQThQ) | [Break !t Down](https://open.spotify.com/album/5Lz52PR7ghAJwbFo7Q3RS6) | 3:38 | 2026-09-24 |  |
+| [Break The Rules \- Radio Edit](https://open.spotify.com/track/0fvmDctKXAOu1zOiPrRD1F) | [Eugene McCauley](https://open.spotify.com/artist/4jkdIIjLEjFDyb7xwRzRPe) | [Break The Rules \(Radio Edit\)](https://open.spotify.com/album/7qPNXp53yBvSchoGM9kZtD) | 2:52 | 2026-12-18 |  |
 | [Breathe](https://open.spotify.com/track/3cfjEkn8J26kUy2RsCQvDI) | [InntRaw](https://open.spotify.com/artist/0j6Tcp4NiZqsS3OEl4ppLw) | [Breathe](https://open.spotify.com/album/3m3kxtsysSRoDxbJM8U3Q0) | 3:42 | 2025-07-24 |  |
 | [Breathe](https://open.spotify.com/track/5WzW9TJyM9crru0ATLE1tm) | [Yves V](https://open.spotify.com/artist/47BEc2RoW53owMyxacXWdV), [Lukas Vane](https://open.spotify.com/artist/4KG9oqu0VXEqu6fNdiip0U) | [Breathe](https://open.spotify.com/album/12svB8ZOlbG8t3wXr8l84b) | 2:36 | 2024-02-09 | 2024-02-23 |
 | [Breathe \(with Jerome\)](https://open.spotify.com/track/2MNq4nkmeFTj6YOF4xu4F6) | [Police In Paris](https://open.spotify.com/artist/2NQvfk2OahqD2YybayOHC2), [Jerome](https://open.spotify.com/artist/4xcDVatLFh6qlcm41er3LV) | [Breathe \(with Jerome\)](https://open.spotify.com/album/2y7vu7uO0GjDfN5OzLPOVY) | 2:28 | 2025-05-08 | 2025-05-31 |

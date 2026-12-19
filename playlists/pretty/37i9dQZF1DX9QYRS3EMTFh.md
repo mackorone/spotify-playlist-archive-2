@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9QYRS3EMTFh.md) - [plain]
 
 > Les hits dancehall, shatta, bouyon & dembow du moment\. Photo : Blaiz Fayah x Jok'air
 
-[Spotify](https://open.spotify.com/user/spotify) - 258,654 likes - 50 songs - 2 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 258,647 likes - 50 songs - 2 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9QYRS3EMTFh.md) - [plain]
 | 5 | [Cuenta \(feat\. Meryl & Shay\)](https://open.spotify.com/track/1JAigfQReciQ8yK8XikLEr) | [Ronisia](https://open.spotify.com/artist/4krMq8pXkLVTGplpYgHlnV), [Meryl](https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA), [Shay](https://open.spotify.com/artist/3MNnSV5hDd2UzZzgqD8xlU) | [Cuenta \(feat\. Meryl & Shay\)](https://open.spotify.com/album/3weZpGpJ469y9iAN7i7wXU) | 3:03 |
 | 6 | [OhOhOh \#Oui!](https://open.spotify.com/track/2TP6YLEMiOjc51NyMKYFp0) | [Le Jèm'ss](https://open.spotify.com/artist/4jHxx44qWURhTlbw0Dmygp), [Yo Joshy](https://open.spotify.com/artist/6nqbsvHdj0s0m3JVobStqm) | [OhOhOh \#Oui!](https://open.spotify.com/album/3EtxWYaZmXpvcKXNCIxzyc) | 2:33 |
 | 7 | [Nikki](https://open.spotify.com/track/5yWthlFYMiTdL5l80OpqV1) | [TKS 2G](https://open.spotify.com/artist/26ZKmgHKJWQdnSKUZCVEKa) | [TONIGHT](https://open.spotify.com/album/1OTfJFoGv5Rl6O67eiN6M0) | 2:41 |
-| 8 | [Track 1](https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP) | [Matieu White](https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9) | [LIÉS](https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ) | 0:00 |
+| 8 | [IDKW](https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP) | [Matieu White](https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9), [Maurane Voyer](https://open.spotify.com/artist/6Lm6gwG8tJd3cvUL9he351) | [LIÉS](https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ) | 3:04 |
 | 9 | [San Ou \(Sans Toi\)](https://open.spotify.com/track/5nqQ1vA6oDMK5xUjVXGlE3) | [DJ TFIISH](https://open.spotify.com/artist/5BqbVPzkQxOSlCEGswwFyf), [Jahyanai](https://open.spotify.com/artist/09FXva53dWku8Gu5N73rR8), [N'Ken](https://open.spotify.com/artist/7CiDghduh4uqMn0zSkPx1p) | [San Ou \(Sans Toi\)](https://open.spotify.com/album/3gYtoYS6C7PAksbI9x5lUK) | 2:15 |
 | 10 | [GIMMIE THAT](https://open.spotify.com/track/4EIbLyhSKXppCIlKFKSqdf) | [Lucky lukee](https://open.spotify.com/artist/0nkpIYM3zrDKfNgveXJexG), [DJ SKYLIGHT](https://open.spotify.com/artist/1I9DYlsXZiKfFwJTe5qqzJ) | [GIMMIE THAT](https://open.spotify.com/album/20zn1DBrLexlGE9LvInEob) | 2:15 |
 | 11 | [QUI VA LA](https://open.spotify.com/track/77xD93Q3IWJoL5ZOrTNiqZ) | [K\-Rosif](https://open.spotify.com/artist/5gFPNO9iQl6MI5vUawFGcV), [Shaz](https://open.spotify.com/artist/4SINBSA4jou9ptE88AYQE9) | [QUI VA LA](https://open.spotify.com/album/0InuMr8hxqBOAC3DcPNJuS) | 2:11 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6K3mlB5G3WG.md) - [plain]
 
 > The Kolors in cover  + le migliori nuove uscite 🇮🇹 e 🌎!
 
-[Spotify](https://open.spotify.com/user/spotify) - 65,292 likes - 100 songs - 4 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 65,298 likes - 100 songs - 5 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6K3mlB5G3WG.md) - [plain]
 | 9 | [Se hai paura dammi un bacio](https://open.spotify.com/track/6K4VV9lI2gWoJb5NKc7LAJ) | [Sissi](https://open.spotify.com/artist/6P7jNZ4DCs766yu5td601i) | [Se hai paura dammi un bacio](https://open.spotify.com/album/1KxrbKqLXXu0EWLaFIaShr) | 3:05 |
 | 10 | [NOTTE](https://open.spotify.com/track/64IXPFKWEeboolVDm0veEr) | [TOMASI](https://open.spotify.com/artist/5YuDBIvOZmgg9NzJuNjJMr) | [NOTTE](https://open.spotify.com/album/2B2zCarEs5HTU9SeUJqaN1) | 2:48 |
 | 11 | [Acqua tonica](https://open.spotify.com/track/4V6FP15ndynvToYy2ESokc) | [FRERO](https://open.spotify.com/artist/0bAPSQOMp1MhjF47XhXrox) | [Acqua tonica](https://open.spotify.com/album/1wJTBtmtaPn14AKAyCl7Pk) | 2:16 |
-| 12 | [Track 1](https://open.spotify.com/track/4YyonqRt0L5lGuEa6uzJLs) | [Sierra](https://open.spotify.com/artist/5LxvWvFRXBDQBVI9LwwmVp) | [INTIFADA](https://open.spotify.com/album/7IPf8Mge6gobVEvuD7emm0) | 0:00 |
+| 12 | [l’immenso](https://open.spotify.com/track/4YyonqRt0L5lGuEa6uzJLs) | [Sierra](https://open.spotify.com/artist/5LxvWvFRXBDQBVI9LwwmVp) | [INTIFADA](https://open.spotify.com/album/7IPf8Mge6gobVEvuD7emm0) | 2:52 |
 | 13 | [FANTASTICA](https://open.spotify.com/track/3w0n8hjKGR66wc2Yf8KIOX) | [GionnyScandal](https://open.spotify.com/artist/7EyPI6TWLhz3XUpxkbyCV2) | [FANTASTICA](https://open.spotify.com/album/1YIbhShTkLLd1U8YZSxNQh) | 2:53 |
 | 14 | [NON CI SAREMO PIÙ \(l'apocalisse\)](https://open.spotify.com/track/79Zpwrv2gzMq8t4kOUawQH) | [Tancredi](https://open.spotify.com/artist/6BeaPpdgW7R4Q1ZGqENbV0) | [NON CI SAREMO PIÙ \(l'apocalisse\)](https://open.spotify.com/album/0JhEjxGo41ViL1UvrSYDbK) | 2:34 |
 | 15 | [Il Meglio Di Me](https://open.spotify.com/track/0IzQWJM1V8KbzoeXDbEy0z) | [Marco Carta](https://open.spotify.com/artist/3fNxc8lFimZHQfRZHeskfj) | [Il Meglio Di Me](https://open.spotify.com/album/3Fgplx26exRUA02Jq2uxnr) | 3:45 |

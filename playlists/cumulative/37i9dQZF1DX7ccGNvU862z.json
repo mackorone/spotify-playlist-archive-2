@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-23",
-  "description": "\u0e40\u0e1e\u0e25\u0e22\u0e4c\u0e25\u0e34\u0e2a\u0e15\u0e4c\u0e2e\u0e34\u0e1b\u0e2e\u0e2d\u0e1b\u0e02\u0e2d\u0e07\u0e08\u0e23\u0e34\u0e07 \u0e2e\u0e34\u0e1b\u0e2e\u0e2d\u0e1b R.E.A.L. \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: 1ST",
+  "description": "\u0e40\u0e1e\u0e25\u0e22\u0e4c\u0e25\u0e34\u0e2a\u0e15\u0e4c\u0e2e\u0e34\u0e1b\u0e2e\u0e2d\u0e1b\u0e02\u0e2d\u0e07\u0e08\u0e23\u0e34\u0e07 \u0e2e\u0e34\u0e1b\u0e2e\u0e2d\u0e1b R.E.A.L. \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: K6Y",
   "name": "\u0e2e\u0e34\u0e1b\u0e2e\u0e2d\u0e1b R.E.A.L. ",
   "tracks": [
     {
@@ -5923,6 +5923,28 @@
     },
     {
       "album": {
+        "name": "OBSESSED",
+        "url": "https://open.spotify.com/album/306QTi35tuSfYUggvdlt6t"
+      },
+      "artists": [
+        {
+          "name": "Brownzer",
+          "url": "https://open.spotify.com/artist/0LHn6BdvxwBWXfxXv54hP5"
+        },
+        {
+          "name": "YUNGTARR",
+          "url": "https://open.spotify.com/artist/1KXxfYnhxzq9xBkhFZaYxX"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181000,
+      "name": "OBSESSED",
+      "url": "https://open.spotify.com/track/4Qvc2qwSqt3DpsZf4Pmyst"
+    },
+    {
+      "album": {
         "name": "OK OK OK",
         "url": "https://open.spotify.com/album/58XMTyaFP0x8top2ePeeb1"
       },
@@ -6380,6 +6402,36 @@
       "duration_ms": 150000,
       "name": "PLAN A",
       "url": "https://open.spotify.com/track/4GjLk8UIWMdENOd1lw9RHP"
+    },
+    {
+      "album": {
+        "name": "134340",
+        "url": "https://open.spotify.com/album/6RxTICBZmQgSSA2FHFboaq"
+      },
+      "artists": [
+        {
+          "name": "Highhot",
+          "url": "https://open.spotify.com/artist/7clhNqbmk9enpeaBH9ACiZ"
+        },
+        {
+          "name": "SAMBLACK",
+          "url": "https://open.spotify.com/artist/39iFHReRQ9ZJnzbe3yhl4C"
+        },
+        {
+          "name": "LAZYLOXY",
+          "url": "https://open.spotify.com/artist/5w5u1DluuMvsS9o02rqWO5"
+        },
+        {
+          "name": "OG-ANIC",
+          "url": "https://open.spotify.com/artist/1OXHqAK6r5mF0FV94nc0pD"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260377,
+      "name": "Pluto(134340)",
+      "url": "https://open.spotify.com/track/2m6p4oCeVwiLuy7grEx8Xl"
     },
     {
       "album": {
@@ -8272,7 +8324,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 207000,
       "name": "TOMORROW NOT TODAY",
       "url": "https://open.spotify.com/track/4REhbkw2Ek02SuBp1Zwl3q"
@@ -8560,7 +8612,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 144657,
       "name": "WAKANDA",
       "url": "https://open.spotify.com/track/2Kp7xmMDMfomq7Z0zBGbce"
@@ -12499,6 +12551,24 @@
     },
     {
       "album": {
+        "name": "\u0e17\u0e34\u0e19\u0e01\u0e23",
+        "url": "https://open.spotify.com/album/6btKQu6tBoxDH8cJKfjkPP"
+      },
+      "artists": [
+        {
+          "name": "1ST",
+          "url": "https://open.spotify.com/artist/5p5YOMEbKadO6P7e4YxwKC"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139399,
+      "name": "\u0e17\u0e34\u0e19\u0e01\u0e23",
+      "url": "https://open.spotify.com/track/5steSDUIolt65VT3Pof1oq"
+    },
+    {
+      "album": {
         "name": "\u0e17\u0e34\u0e49\u0e07\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e17\u0e34\u0e49\u0e07",
         "url": "https://open.spotify.com/album/1TGxo7Ps1QMJIWOGzXqmEx"
       },
@@ -12736,6 +12806,32 @@
       "duration_ms": 152149,
       "name": "\u0e19\u0e32\u0e07\u0e04\u0e19\u0e07\u0e32\u0e21",
       "url": "https://open.spotify.com/track/1G6uMKUOJNNqqKnxqMpEVX"
+    },
+    {
+      "album": {
+        "name": "\u0e19\u0e32\u0e19 (Trauma)",
+        "url": "https://open.spotify.com/album/1iRScfcIbOsUWBc8m1Q0F9"
+      },
+      "artists": [
+        {
+          "name": "Navabxxm",
+          "url": "https://open.spotify.com/artist/3FLYokImQu0TmBgMPRaOPc"
+        },
+        {
+          "name": "nakkinpak",
+          "url": "https://open.spotify.com/artist/4id7tMo5Pv2hn4fQ4jYTee"
+        },
+        {
+          "name": "SYDNEYS",
+          "url": "https://open.spotify.com/artist/68cA9ofNRTwVfctRHR67q8"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238747,
+      "name": "\u0e19\u0e32\u0e19 (Trauma)",
+      "url": "https://open.spotify.com/track/0ycFJy7RgtpExCRaChXsvd"
     },
     {
       "album": {
@@ -16088,7 +16184,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 229178,
       "name": "\u0e2a\u0e32\u0e27\u0e40\u0e2d\u0e01\u0e21\u0e31\u0e22",
       "url": "https://open.spotify.com/track/6zozj8s4kDkM1ocrCtXZZA"
@@ -18850,7 +18946,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 165200,
       "name": "\u0e40\u0e27\u0e49\u0e32\u0e27\u0e2d\u0e19",
       "url": "https://open.spotify.com/track/09dnqZ5U6AcdrYX42bzQQD"
@@ -18938,6 +19034,28 @@
       "duration_ms": 196105,
       "name": "\u0e40\u0e2b\u0e07\u0e32",
       "url": "https://open.spotify.com/track/3W5XQaWlAn8lTVG5EUoiaW"
+    },
+    {
+      "album": {
+        "name": "\u0e40\u0e2b\u0e07\u0e32\u0e02\u0e49\u0e32\u0e21\u0e1b\u0e35 (feat. SIMON)",
+        "url": "https://open.spotify.com/album/0R4w7csNMB2lNI0r1vb13D"
+      },
+      "artists": [
+        {
+          "name": "The BESTS",
+          "url": "https://open.spotify.com/artist/6e8TDjcAEEGD0yhbhKocWE"
+        },
+        {
+          "name": "SIMON",
+          "url": "https://open.spotify.com/artist/4Dz036NLSs8GPIFaCPJWGU"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273600,
+      "name": "\u0e40\u0e2b\u0e07\u0e32\u0e02\u0e49\u0e32\u0e21\u0e1b\u0e35 (feat. SIMON)",
+      "url": "https://open.spotify.com/track/4BJA0BKG44iYROFoR9LdnX"
     },
     {
       "album": {
@@ -21084,7 +21202,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 215789,
       "name": "\u0e44\u0e2b\u0e19\u0e27\u0e48\u0e32\u0e08\u0e30\u0e01\u0e25\u0e31\u0e1a\u0e21\u0e32",
       "url": "https://open.spotify.com/track/2ZbxfLA2zSdmIqJWcJdGgv"

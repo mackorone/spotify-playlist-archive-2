@@ -1931,6 +1931,24 @@
     },
     {
       "album": {
+        "name": "Algorithms",
+        "url": "https://open.spotify.com/album/2DmjjO6YwevM3VeRg4OOvA"
+      },
+      "artists": [
+        {
+          "name": "Joey Sherrett",
+          "url": "https://open.spotify.com/artist/6yGOa4SYnYUvyYiWeWUJPC"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 127955,
+      "name": "Algorithms",
+      "url": "https://open.spotify.com/track/7MPy7TpwtSTbrngJzc5BC5"
+    },
+    {
+      "album": {
         "name": "Alibi",
         "url": "https://open.spotify.com/album/5TBoKcvVVdO6hqiUQJyJTs"
       },
@@ -7182,7 +7200,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 161219,
       "name": "Blood In Your Eyes (from GTAVI: The Album)",
       "url": "https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj"
@@ -10904,7 +10922,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 179199,
       "name": "Church Of Sound",
       "url": "https://open.spotify.com/track/4oSl6HeQDlehJkIAw3aiid"
@@ -15032,7 +15050,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 171922,
       "name": "Digital Girlfriend",
       "url": "https://open.spotify.com/track/4BuyW9oEVj7oliRL4P2kcs"
@@ -15740,6 +15758,36 @@
       "duration_ms": 157556,
       "name": "Dog",
       "url": "https://open.spotify.com/track/5eBhs4ethVM65azitjNAFv"
+    },
+    {
+      "album": {
+        "name": "Dogfight",
+        "url": "https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej"
+      },
+      "artists": [
+        {
+          "name": "Carrie Okay",
+          "url": "https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT"
+        },
+        {
+          "name": "salem ilese",
+          "url": "https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT"
+        },
+        {
+          "name": "Alna",
+          "url": "https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f"
+        },
+        {
+          "name": "L\u00d8L\u00d8",
+          "url": "https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149634,
+      "name": "Dogfight",
+      "url": "https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl"
     },
     {
       "album": {
@@ -18502,7 +18550,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 223935,
       "name": "expectations (feat. Chappell Roan)",
       "url": "https://open.spotify.com/track/3XmwAZpIMNpTJy8faw3ajD"
@@ -30765,6 +30813,24 @@
     },
     {
       "album": {
+        "name": "Idols",
+        "url": "https://open.spotify.com/album/4W4iDPAQjbWR5SwWzxaxF8"
+      },
+      "artists": [
+        {
+          "name": "Ralph",
+          "url": "https://open.spotify.com/artist/1Ss8sy3C3XXQgxYRwjDln8"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 245144,
+      "name": "Idols",
+      "url": "https://open.spotify.com/track/0NP2hjLuDdhx5w4Ih1iYoD"
+    },
+    {
+      "album": {
         "name": "If Anything's Left",
         "url": "https://open.spotify.com/album/6A49EyetnYOdFfM8IWKCqY"
       },
@@ -34258,7 +34324,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 222478,
       "name": "Lasso The Moon",
       "url": "https://open.spotify.com/track/0ibJ83Ei65gTmiV0aHZg47"
@@ -35990,6 +36056,24 @@
       "duration_ms": 185379,
       "name": "LOLLIPOP",
       "url": "https://open.spotify.com/track/7E3UP6YUTplvpnBfaSjEiG"
+    },
+    {
+      "album": {
+        "name": "Lonely",
+        "url": "https://open.spotify.com/album/4toamrd1Bhp3w7C8F55Gst"
+      },
+      "artists": [
+        {
+          "name": "Lous and The Yakuza",
+          "url": "https://open.spotify.com/artist/2HPiMwJktBXqakN0hnON2R"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207000,
+      "name": "Lonely",
+      "url": "https://open.spotify.com/track/37us1Hjxg0jGS7pkDIMiRP"
     },
     {
       "album": {
@@ -41691,6 +41775,24 @@
     },
     {
       "album": {
+        "name": "My mess",
+        "url": "https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj"
+      },
+      "artists": [
+        {
+          "name": "Lucy Blue",
+          "url": "https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176217,
+      "name": "My mess",
+      "url": "https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2"
+    },
+    {
+      "album": {
         "name": "My Mess",
         "url": "https://open.spotify.com/album/6SJIgDyt7PDWKtlFP77VLu"
       },
@@ -45494,6 +45596,24 @@
       "duration_ms": 159226,
       "name": "Our Year",
       "url": "https://open.spotify.com/track/4faHxt98lvOrv4InWwgR6U"
+    },
+    {
+      "album": {
+        "name": "Out Of Air",
+        "url": "https://open.spotify.com/album/70PRI34cJcNHAdQrdW8VKG"
+      },
+      "artists": [
+        {
+          "name": "Preston Pablo",
+          "url": "https://open.spotify.com/artist/5TvdGhdmRObqOkU6eGfXb5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213553,
+      "name": "Out Of Air",
+      "url": "https://open.spotify.com/track/732zcq3JZZZZEmqwjiVC0B"
     },
     {
       "album": {
@@ -51802,6 +51922,28 @@
       "duration_ms": 128972,
       "name": "Scary Hot",
       "url": "https://open.spotify.com/track/7KPKwEJElXTqP67xhHGxPE"
+    },
+    {
+      "album": {
+        "name": "School (KAYTRANADA Remix)",
+        "url": "https://open.spotify.com/album/6fdGsUXZtKpos64c5C5Oiq"
+      },
+      "artists": [
+        {
+          "name": "Madonna",
+          "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW"
+        },
+        {
+          "name": "KAYTRANADA",
+          "url": "https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288736,
+      "name": "School - KAYTRANADA Remix",
+      "url": "https://open.spotify.com/track/1C8dypNzFXxxX6sCNRn3ex"
     },
     {
       "album": {
@@ -65798,7 +65940,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 160060,
       "name": "What If We Kissed",
       "url": "https://open.spotify.com/track/3Xh11v9LycYmL3lAvWHiYL"

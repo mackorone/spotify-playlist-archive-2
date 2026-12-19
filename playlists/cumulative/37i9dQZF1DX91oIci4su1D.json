@@ -12937,6 +12937,24 @@
     },
     {
       "album": {
+        "name": "idontevenloveyou",
+        "url": "https://open.spotify.com/album/3BYD2cC7QWmb0YcxtXTP3N"
+      },
+      "artists": [
+        {
+          "name": "YOUNA",
+          "url": "https://open.spotify.com/artist/4Y7OfWwgt2hCgZfyPMFUzC"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215935,
+      "name": "idontevenloveyou",
+      "url": "https://open.spotify.com/track/2JM2bTQsT1ZXkniRrOt3cM"
+    },
+    {
+      "album": {
         "name": "Archangel",
         "url": "https://open.spotify.com/album/2EEBcfRDbyyZQDESqiT48d"
       },
@@ -16952,7 +16970,7 @@
       ],
       "date_added": "2024-08-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 305142,
       "name": "Miss You",
       "url": "https://open.spotify.com/track/2KSPqh7e2jEh9tGMudKcAW"
@@ -27122,7 +27140,7 @@
       ],
       "date_added": "2024-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 168107,
       "name": "Time (feat. Sarah de Warren)",
       "url": "https://open.spotify.com/track/5QaLH46RKpOPru82IPFaxj"
@@ -29196,6 +29214,28 @@
       "duration_ms": 212173,
       "name": "Weight of The World",
       "url": "https://open.spotify.com/track/2NDwDSOgLdxb4HX17bw1SV"
+    },
+    {
+      "album": {
+        "name": "Weightless",
+        "url": "https://open.spotify.com/album/57KMLw5QOqrqfKY9c0jySr"
+      },
+      "artists": [
+        {
+          "name": "Pagan",
+          "url": "https://open.spotify.com/artist/64DMGOuRN75gf19FY7eVme"
+        },
+        {
+          "name": "Kumi",
+          "url": "https://open.spotify.com/artist/4F0iWY7tCoKbFTErEuavxT"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182000,
+      "name": "Weightless",
+      "url": "https://open.spotify.com/track/6EWHJRBDsOHUo4tlc8BvUy"
     },
     {
       "album": {

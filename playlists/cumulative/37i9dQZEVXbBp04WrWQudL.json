@@ -162,7 +162,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 184960,
       "name": "Ain't In LA",
       "url": "https://open.spotify.com/track/2N9Ph3q44rrDoGzG0fWVxL"
@@ -3218,7 +3218,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 220511,
       "name": "hate that i made you love me - live from the eternal sunshine tour",
       "url": "https://open.spotify.com/track/53JQykEeFgdGRnfhKr9chz"
@@ -3660,7 +3660,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 192832,
       "name": "I Knew It, I Knew You x Our Song - Live on The 60th Annual CMA Awards",
       "url": "https://open.spotify.com/track/28WhgZycgd0HRaRZ8PBN40"
@@ -4421,6 +4421,24 @@
     },
     {
       "album": {
+        "name": "Like a Dog",
+        "url": "https://open.spotify.com/album/3HYxeOlrOQQiTnHZWG9jhw"
+      },
+      "artists": [
+        {
+          "name": "Bella Kay",
+          "url": "https://open.spotify.com/artist/4Z8MrrKMBHMPa8d04Ivur8"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165056,
+      "name": "Like a Dog",
+      "url": "https://open.spotify.com/track/5VNuclhi8D6fIyAm1GTvyy"
+    },
+    {
+      "album": {
         "name": "like it was.",
         "url": "https://open.spotify.com/album/3NcqYy9mPsjLx6SjvawBWN"
       },
@@ -4450,7 +4468,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 164759,
       "name": "LNMLDM",
       "url": "https://open.spotify.com/track/358lNRd5ysplKPxkREtsn5"
@@ -4737,6 +4755,28 @@
     },
     {
       "album": {
+        "name": "Malas Ideas",
+        "url": "https://open.spotify.com/album/1lYHpv5vTGLtqhsXEEHf6A"
+      },
+      "artists": [
+        {
+          "name": "Ozuna",
+          "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+        },
+        {
+          "name": "De La Rose",
+          "url": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218816,
+      "name": "Malas Ideas",
+      "url": "https://open.spotify.com/track/4p0SyqxrJp2dpYixWDAmtD"
+    },
+    {
+      "album": {
         "name": "Malas Ma\u00f1as",
         "url": "https://open.spotify.com/album/1oDDWLZK0KmPHlfzvLu2va"
       },
@@ -4770,7 +4810,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 201850,
       "name": "Man I Need",
       "url": "https://open.spotify.com/track/5KM54A1t75yWCZdA9iEb1U"
@@ -4962,7 +5002,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 277290,
       "name": "Merry Christmas Everyone (Snow is Falling)",
       "url": "https://open.spotify.com/track/3ktEWtza0c3phCO0hGZ9j1"
@@ -5348,7 +5388,7 @@
       ],
       "date_added": "2026-09-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 219633,
       "name": "Nicole Kidman",
       "url": "https://open.spotify.com/track/4fBnFBSVjHfDv8dqXxKw05"
@@ -6180,6 +6220,24 @@
       "duration_ms": 131764,
       "name": "Quebec",
       "url": "https://open.spotify.com/track/2ob7ZotnJQiHcmbERf0OZR"
+    },
+    {
+      "album": {
+        "name": "Quevedo: SCANDIC (Live) | 2026 Wrapped",
+        "url": "https://open.spotify.com/album/1eWXEEaQuQQIh0MA1xjZSc"
+      },
+      "artists": [
+        {
+          "name": "Quevedo",
+          "url": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198528,
+      "name": "Quevedo: SCANDIC (Live) | 2026 Wrapped",
+      "url": "https://open.spotify.com/track/0JYVNjsPbr9lvTRCSHzlMC"
     },
     {
       "album": {
@@ -7277,6 +7335,28 @@
     },
     {
       "album": {
+        "name": "Suzuki (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/2GqV0uoayjdzDgTvfLsSl0"
+      },
+      "artists": [
+        {
+          "name": "Fuerza Regida",
+          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 114708,
+      "name": "Suzuki (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/0FJtckjcLZYikopo076VKa"
+    },
+    {
+      "album": {
         "name": "SWIM (Live Clip II.) (Swimming Pool ver.)",
         "url": "https://open.spotify.com/album/34uciNqbK9ahfNCBhpboNI"
       },
@@ -7498,6 +7578,28 @@
       "duration_ms": 238162,
       "name": "The Fate of Ophelia",
       "url": "https://open.spotify.com/track/6g8bTcPOpvBK2LXbF0Q0s6"
+    },
+    {
+      "album": {
+        "name": "The Governor's Waltz (Live at Electric Lady)",
+        "url": "https://open.spotify.com/album/5rjMt8DmQOaTxMmGloIh4f"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        },
+        {
+          "name": "Brooklyn Youth Chorus",
+          "url": "https://open.spotify.com/artist/1GWl4Xx2O4QywxMtxXI6mM"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210458,
+      "name": "The Governor's Waltz - Live at Electric Lady",
+      "url": "https://open.spotify.com/track/0ZkiAfyLsztEgF0AWapFet"
     },
     {
       "album": {

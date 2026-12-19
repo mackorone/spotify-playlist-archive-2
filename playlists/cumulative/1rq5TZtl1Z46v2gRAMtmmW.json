@@ -3835,6 +3835,32 @@
     },
     {
       "album": {
+        "name": "\u00d6.2",
+        "url": "https://open.spotify.com/album/5IiKbGIQXNpyGyODDwUb0l"
+      },
+      "artists": [
+        {
+          "name": "Fcukers",
+          "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO"
+        },
+        {
+          "name": "Rog\u00ea",
+          "url": "https://open.spotify.com/artist/2qLU3VUpp3uV2Oyf786FC3"
+        },
+        {
+          "name": "Beck",
+          "url": "https://open.spotify.com/artist/3vbKDsSS70ZX9D2OcvbZmS"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243093,
+      "name": "Feel The Real",
+      "url": "https://open.spotify.com/track/7GmGfqqQl9PlZ7IXxwG1qt"
+    },
+    {
+      "album": {
         "name": "Feeling (Hold On You)",
         "url": "https://open.spotify.com/album/5I47KwFb8gDioJY7BlKmDr"
       },

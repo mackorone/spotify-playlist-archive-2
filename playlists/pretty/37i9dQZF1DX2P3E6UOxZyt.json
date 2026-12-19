@@ -1,18 +1,18 @@
 {
   "description": " 2026 \u7a81\u570d\u7684\u65b0\u8072\u97f3\u3002Cover: KAXA",
-  "num_followers": 31523,
+  "num_followers": 31524,
   "original_name": "Best of RADAR \u65b0\u52e2\u529b2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA0rUiK7A6wq3HgMa4CivlNFPr9h",
+  "snapshot_id": "AAAAANBEikV+9FY+oVgUJGGY4fn8zqnx",
   "tracks": [
     {
-      "added_at": "2026-09-24 16:00:22",
+      "added_at": "2026-12-18 08:00:28",
       "album": {
-        "name": "\u96b1\u766e (\u5f71\u96c6\u300a\u90f5\u7968\u8207\u8212\u8299\u857e\u300b\u4e3b\u984c\u66f2)",
-        "url": "https://open.spotify.com/album/6VH4LNvAEFfswzrIuEAJJt"
+        "name": "SiGNAL",
+        "url": "https://open.spotify.com/album/4bKaime0XLPsTDHYDQw7Fc"
       },
       "artists": [
         {
@@ -20,9 +20,9 @@
           "url": "https://open.spotify.com/artist/5Hq9W4AHt4ykIEJp6ObqOG"
         }
       ],
-      "duration_ms": 209705,
-      "name": "\u96b1\u766e (\u5f71\u96c6\u300a\u90f5\u7968\u8207\u8212\u8299\u857e\u300b\u4e3b\u984c\u66f2)",
-      "url": "https://open.spotify.com/track/2KSaDdRadbOLfvU3kWMPxy"
+      "duration_ms": 198403,
+      "name": "SiGN",
+      "url": "https://open.spotify.com/track/6OGtAigBgxWlVmmwHoalOg"
     },
     {
       "added_at": "2026-12-14 08:00:30",
@@ -55,6 +55,22 @@
       "duration_ms": 124800,
       "name": "scuba diving",
       "url": "https://open.spotify.com/track/1U0wlGCP2aB88ZFDjYu1CE"
+    },
+    {
+      "added_at": "2026-09-24 16:00:22",
+      "album": {
+        "name": "\u96b1\u766e (\u5f71\u96c6\u300a\u90f5\u7968\u8207\u8212\u8299\u857e\u300b\u4e3b\u984c\u66f2)",
+        "url": "https://open.spotify.com/album/6VH4LNvAEFfswzrIuEAJJt"
+      },
+      "artists": [
+        {
+          "name": "KAXA",
+          "url": "https://open.spotify.com/artist/5Hq9W4AHt4ykIEJp6ObqOG"
+        }
+      ],
+      "duration_ms": 209705,
+      "name": "\u96b1\u766e (\u5f71\u96c6\u300a\u90f5\u7968\u8207\u8212\u8299\u857e\u300b\u4e3b\u984c\u66f2)",
+      "url": "https://open.spotify.com/track/2KSaDdRadbOLfvU3kWMPxy"
     },
     {
       "added_at": "2026-09-24 16:00:22",

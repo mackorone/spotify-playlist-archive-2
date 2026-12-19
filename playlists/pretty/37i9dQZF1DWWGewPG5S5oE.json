@@ -473,6 +473,26 @@
       "url": "https://open.spotify.com/track/18us37rGhbqOAMyVMzwFFh"
     },
     {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Lims",
+        "url": "https://open.spotify.com/album/3UFsV7eEi8jztQlKV3D3uw"
+      },
+      "artists": [
+        {
+          "name": "\u8cfd",
+          "url": "https://open.spotify.com/artist/4SnEXsyTXJi4auNP46cr7b"
+        },
+        {
+          "name": "Kojoe",
+          "url": "https://open.spotify.com/artist/3yP8JwasYIrAxRT2Dw1xZu"
+        }
+      ],
+      "duration_ms": 269739,
+      "name": "The qante",
+      "url": "https://open.spotify.com/track/4mdrdhKGAhrFBpPpIXsDDC"
+    },
+    {
       "added_at": "2026-11-10 15:00:23",
       "album": {
         "name": "\u571f\u4f50\u30a4\u30ba\u30e02\uff5e\u30af\u30b8\u30e9\u306f\u3069\u3053\u3060!?\uff5e",
@@ -493,24 +513,36 @@
       "url": "https://open.spotify.com/track/1SJP72r5jUG78GnTyGdh7u"
     },
     {
-      "added_at": "2026-09-15 15:00:14",
+      "added_at": "2026-12-11 01:46:32",
       "album": {
-        "name": "Lims",
-        "url": "https://open.spotify.com/album/3UFsV7eEi8jztQlKV3D3uw"
+        "name": "Dressing Room",
+        "url": "https://open.spotify.com/album/5bcBJOjo07KMLq0WB0t40a"
       },
       "artists": [
         {
-          "name": "\u8cfd",
-          "url": "https://open.spotify.com/artist/4SnEXsyTXJi4auNP46cr7b"
-        },
-        {
-          "name": "Kojoe",
-          "url": "https://open.spotify.com/artist/3yP8JwasYIrAxRT2Dw1xZu"
+          "name": "JUTESETS",
+          "url": "https://open.spotify.com/artist/2CPomDYCyBRq6RT6VuKuGe"
         }
       ],
-      "duration_ms": 269739,
-      "name": "The qante",
-      "url": "https://open.spotify.com/track/4mdrdhKGAhrFBpPpIXsDDC"
+      "duration_ms": 230505,
+      "name": "Dressing Room",
+      "url": "https://open.spotify.com/track/3g69RKvE7AebcFgJpfd425"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "MORAL",
+        "url": "https://open.spotify.com/album/4JRl0xfAis9pesCw9P2rIj"
+      },
+      "artists": [
+        {
+          "name": "SALVALAI",
+          "url": "https://open.spotify.com/artist/5zCSsv346I2xgK1fVGJ7H3"
+        }
+      ],
+      "duration_ms": 201842,
+      "name": "MORAL",
+      "url": "https://open.spotify.com/track/5dcST3zpET68pcCSawQJIF"
     },
     {
       "added_at": "2026-09-23 00:01:49",
@@ -535,18 +567,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "MORAL",
-        "url": "https://open.spotify.com/album/4JRl0xfAis9pesCw9P2rIj"
+        "name": "An Airship",
+        "url": "https://open.spotify.com/album/6ZsY9gSuwihcsl9zGSn307"
       },
       "artists": [
         {
-          "name": "SALVALAI",
-          "url": "https://open.spotify.com/artist/5zCSsv346I2xgK1fVGJ7H3"
+          "name": "\u8cfd",
+          "url": "https://open.spotify.com/artist/4SnEXsyTXJi4auNP46cr7b"
         }
       ],
-      "duration_ms": 201842,
-      "name": "MORAL",
-      "url": "https://open.spotify.com/track/5dcST3zpET68pcCSawQJIF"
+      "duration_ms": 279483,
+      "name": "\u304a\u9db4",
+      "url": "https://open.spotify.com/track/7pXOQzssyTtQgg0JEPlJHZ"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -603,22 +635,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "An Airship",
-        "url": "https://open.spotify.com/album/6ZsY9gSuwihcsl9zGSn307"
-      },
-      "artists": [
-        {
-          "name": "\u8cfd",
-          "url": "https://open.spotify.com/artist/4SnEXsyTXJi4auNP46cr7b"
-        }
-      ],
-      "duration_ms": 279483,
-      "name": "\u304a\u9db4",
-      "url": "https://open.spotify.com/track/7pXOQzssyTtQgg0JEPlJHZ"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "SLAK",
         "url": "https://open.spotify.com/album/77SwPn3bUUba2blV2wxT5c"
       },
@@ -631,38 +647,6 @@
       "duration_ms": 332542,
       "name": "Sleeping Giant",
       "url": "https://open.spotify.com/track/7EuPou4Xsee5MjH8HScM3r"
-    },
-    {
-      "added_at": "2026-12-11 01:46:32",
-      "album": {
-        "name": "Dressing Room",
-        "url": "https://open.spotify.com/album/5bcBJOjo07KMLq0WB0t40a"
-      },
-      "artists": [
-        {
-          "name": "JUTESETS",
-          "url": "https://open.spotify.com/artist/2CPomDYCyBRq6RT6VuKuGe"
-        }
-      ],
-      "duration_ms": 230505,
-      "name": "Dressing Room",
-      "url": "https://open.spotify.com/track/3g69RKvE7AebcFgJpfd425"
-    },
-    {
-      "added_at": "2026-10-06 15:00:35",
-      "album": {
-        "name": "Happy-Go-Lucky",
-        "url": "https://open.spotify.com/album/0MnW4HhziyrHouQ9FNAZFq"
-      },
-      "artists": [
-        {
-          "name": "Chihiro Yamanaka",
-          "url": "https://open.spotify.com/artist/6o9XvN8S83IlUqiDA4XIqD"
-        }
-      ],
-      "duration_ms": 267184,
-      "name": "Choro",
-      "url": "https://open.spotify.com/track/0YZWinFPvpGMH9yv7fm9Hp"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -697,20 +681,20 @@
       "url": "https://open.spotify.com/track/16tAecK1qfWKagmzFIYG30"
     },
     {
-      "added_at": "2026-09-15 15:00:14",
+      "added_at": "2026-10-06 15:00:35",
       "album": {
-        "name": "Sue Ann \uff5e\u30a2\u30f3\u30c8\u30cb\u30aa\u30fb\u30ab\u30eb\u30ed\u30b9\u30fb\u30b8\u30e7\u30d3\u30f3\u3078\u306e\u30aa\u30de\u30fc\u30b8\u30e5 (Deluxe)",
-        "url": "https://open.spotify.com/album/7hKAowNMFPIFXqXkxUWab3"
+        "name": "Happy-Go-Lucky",
+        "url": "https://open.spotify.com/album/0MnW4HhziyrHouQ9FNAZFq"
       },
       "artists": [
         {
-          "name": "Lisa Ono",
-          "url": "https://open.spotify.com/artist/4WJ4FSFiEsJbK4SpGi4w1k"
+          "name": "Chihiro Yamanaka",
+          "url": "https://open.spotify.com/artist/6o9XvN8S83IlUqiDA4XIqD"
         }
       ],
-      "duration_ms": 284006,
-      "name": "\u5f7c\u5973\u306f\u30ab\u30ea\u30aa\u30ab",
-      "url": "https://open.spotify.com/track/4vWgtzAjtLWKXPncsEBuwz"
+      "duration_ms": 267184,
+      "name": "Choro",
+      "url": "https://open.spotify.com/track/0YZWinFPvpGMH9yv7fm9Hp"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -727,6 +711,22 @@
       "duration_ms": 349329,
       "name": "Gravity",
       "url": "https://open.spotify.com/track/4y91NCwOXl4y3wM9S40N3v"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Sue Ann \uff5e\u30a2\u30f3\u30c8\u30cb\u30aa\u30fb\u30ab\u30eb\u30ed\u30b9\u30fb\u30b8\u30e7\u30d3\u30f3\u3078\u306e\u30aa\u30de\u30fc\u30b8\u30e5 (Deluxe)",
+        "url": "https://open.spotify.com/album/7hKAowNMFPIFXqXkxUWab3"
+      },
+      "artists": [
+        {
+          "name": "Lisa Ono",
+          "url": "https://open.spotify.com/artist/4WJ4FSFiEsJbK4SpGi4w1k"
+        }
+      ],
+      "duration_ms": 284006,
+      "name": "\u5f7c\u5973\u306f\u30ab\u30ea\u30aa\u30ab",
+      "url": "https://open.spotify.com/track/4vWgtzAjtLWKXPncsEBuwz"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -827,22 +827,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Spatial Boundary",
-        "url": "https://open.spotify.com/album/0rXKJZIoKZumEHDF6BrT12"
-      },
-      "artists": [
-        {
-          "name": "\u6e05\u6c34\u662d\u597d",
-          "url": "https://open.spotify.com/artist/1vMmONE6vxygeHbM7ABFrK"
-        }
-      ],
-      "duration_ms": 365694,
-      "name": "Spatial Boundary",
-      "url": "https://open.spotify.com/track/4ERuth2KWan8j5CbWXQcEA"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "Les Fleurs",
         "url": "https://open.spotify.com/album/65G0cgLf48rPAtl9GmZEec"
       },
@@ -855,6 +839,22 @@
       "duration_ms": 312930,
       "name": "Les Fleurs",
       "url": "https://open.spotify.com/track/5qZlBTwuQDR2FUB6cWQeDY"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Spatial Boundary",
+        "url": "https://open.spotify.com/album/0rXKJZIoKZumEHDF6BrT12"
+      },
+      "artists": [
+        {
+          "name": "\u6e05\u6c34\u662d\u597d",
+          "url": "https://open.spotify.com/artist/1vMmONE6vxygeHbM7ABFrK"
+        }
+      ],
+      "duration_ms": 365694,
+      "name": "Spatial Boundary",
+      "url": "https://open.spotify.com/track/4ERuth2KWan8j5CbWXQcEA"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -971,22 +971,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Workaholic",
-        "url": "https://open.spotify.com/album/3XRgo5gZLMgvgv8EA024XG"
-      },
-      "artists": [
-        {
-          "name": "SALVALAI",
-          "url": "https://open.spotify.com/artist/5zCSsv346I2xgK1fVGJ7H3"
-        }
-      ],
-      "duration_ms": 266140,
-      "name": "Workaholic",
-      "url": "https://open.spotify.com/track/3sQtlzHErgTBuF3PB8SXrQ"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "Lines",
         "url": "https://open.spotify.com/album/2p4PWeYlcUFGCRKZfge8Fe"
       },
@@ -999,6 +983,22 @@
       "duration_ms": 313080,
       "name": "Rhizome Changes",
       "url": "https://open.spotify.com/track/5ed2reDZh99JGolP1p8AXc"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Workaholic",
+        "url": "https://open.spotify.com/album/3XRgo5gZLMgvgv8EA024XG"
+      },
+      "artists": [
+        {
+          "name": "SALVALAI",
+          "url": "https://open.spotify.com/artist/5zCSsv346I2xgK1fVGJ7H3"
+        }
+      ],
+      "duration_ms": 266140,
+      "name": "Workaholic",
+      "url": "https://open.spotify.com/track/3sQtlzHErgTBuF3PB8SXrQ"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1051,22 +1051,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Cross Again",
-        "url": "https://open.spotify.com/album/5PLuPCKFm8xyJGdYqs22Zf"
-      },
-      "artists": [
-        {
-          "name": "tsuqiyomu",
-          "url": "https://open.spotify.com/artist/0hwEAShEVaObGI3FcfLx0b"
-        }
-      ],
-      "duration_ms": 244986,
-      "name": "Cross Again",
-      "url": "https://open.spotify.com/track/2iTijsnmas6C4ezW1f5YAr"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "Dolce Vita",
         "url": "https://open.spotify.com/album/3BtyE6qhphnxtfmZqQTlRg"
       },
@@ -1083,22 +1067,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "kopfkino",
-        "url": "https://open.spotify.com/album/5E2B6rVoK14lDOjYsXQHSN"
-      },
-      "artists": [
-        {
-          "name": "\u9999\u7530 \u60a0\u771f",
-          "url": "https://open.spotify.com/artist/6VzrikesByN5Ogb8A67n47"
-        }
-      ],
-      "duration_ms": 183973,
-      "name": "kopfkino",
-      "url": "https://open.spotify.com/track/20ZQW7lVjcw1XP7LWtJLeB"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "Blood But Blues",
         "url": "https://open.spotify.com/album/5aUhK30kDj2pXn31qT634w"
       },
@@ -1111,6 +1079,38 @@
       "duration_ms": 433586,
       "name": "Gotta Decent Shoes?",
       "url": "https://open.spotify.com/track/5QKHJtbjIt9kKGmVmVvTDq"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Cross Again",
+        "url": "https://open.spotify.com/album/5PLuPCKFm8xyJGdYqs22Zf"
+      },
+      "artists": [
+        {
+          "name": "tsuqiyomu",
+          "url": "https://open.spotify.com/artist/0hwEAShEVaObGI3FcfLx0b"
+        }
+      ],
+      "duration_ms": 244986,
+      "name": "Cross Again",
+      "url": "https://open.spotify.com/track/2iTijsnmas6C4ezW1f5YAr"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "kopfkino",
+        "url": "https://open.spotify.com/album/5E2B6rVoK14lDOjYsXQHSN"
+      },
+      "artists": [
+        {
+          "name": "\u9999\u7530 \u60a0\u771f",
+          "url": "https://open.spotify.com/artist/6VzrikesByN5Ogb8A67n47"
+        }
+      ],
+      "duration_ms": 183973,
+      "name": "kopfkino",
+      "url": "https://open.spotify.com/track/20ZQW7lVjcw1XP7LWtJLeB"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1247,6 +1247,22 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
+        "name": "Today Is Another Day",
+        "url": "https://open.spotify.com/album/1rfz7JSqXPVU4w2gxm49Yf"
+      },
+      "artists": [
+        {
+          "name": "Chihiro Yamanaka",
+          "url": "https://open.spotify.com/artist/6o9XvN8S83IlUqiDA4XIqD"
+        }
+      ],
+      "duration_ms": 376013,
+      "name": "So Tender",
+      "url": "https://open.spotify.com/track/6SGFjRU5INlp6dBTLWfr4O"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
         "name": "\u5076\u7136\u306e\u4e00\u81f4",
         "url": "https://open.spotify.com/album/77LZP3ZbG1hbKmSUzzdgkJ"
       },
@@ -1263,22 +1279,6 @@
       "duration_ms": 251445,
       "name": "\u5076\u7136\u306e\u4e00\u81f4",
       "url": "https://open.spotify.com/track/4t9kLLMLdjWfEtXbM3K6r1"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
-        "name": "Today Is Another Day",
-        "url": "https://open.spotify.com/album/1rfz7JSqXPVU4w2gxm49Yf"
-      },
-      "artists": [
-        {
-          "name": "Chihiro Yamanaka",
-          "url": "https://open.spotify.com/artist/6o9XvN8S83IlUqiDA4XIqD"
-        }
-      ],
-      "duration_ms": 376013,
-      "name": "So Tender",
-      "url": "https://open.spotify.com/track/6SGFjRU5INlp6dBTLWfr4O"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1307,22 +1307,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Trionfi",
-        "url": "https://open.spotify.com/album/4oyzrmSkOa7yHrLV0mqyaJ"
-      },
-      "artists": [
-        {
-          "name": "\u8349\u7530\u4e00\u99ff",
-          "url": "https://open.spotify.com/artist/2aQPh8oulkkCiOeqRwSlCh"
-        }
-      ],
-      "duration_ms": 446882,
-      "name": "Stargazer",
-      "url": "https://open.spotify.com/track/4bTuXikreX9vQTcs69vgyS"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "HARU",
         "url": "https://open.spotify.com/album/5A2GCI8off7bbcyfqafcuu"
       },
@@ -1335,6 +1319,22 @@
       "duration_ms": 311935,
       "name": "HARU",
       "url": "https://open.spotify.com/track/5JhwlmQCauaK3cxXXRo5wz"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Trionfi",
+        "url": "https://open.spotify.com/album/4oyzrmSkOa7yHrLV0mqyaJ"
+      },
+      "artists": [
+        {
+          "name": "\u8349\u7530\u4e00\u99ff",
+          "url": "https://open.spotify.com/artist/2aQPh8oulkkCiOeqRwSlCh"
+        }
+      ],
+      "duration_ms": 446882,
+      "name": "Stargazer",
+      "url": "https://open.spotify.com/track/4bTuXikreX9vQTcs69vgyS"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1407,18 +1407,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Quiet Clown",
-        "url": "https://open.spotify.com/album/0bqi6Hw8qCq4s5TFt9n7Wn"
+        "name": "Friends",
+        "url": "https://open.spotify.com/album/7Bl9aIDEdyIU2jtOqI34mw"
       },
       "artists": [
         {
-          "name": "Solitary Circus",
-          "url": "https://open.spotify.com/artist/3tC21Y0BhX2kIIhcUIvaL3"
+          "name": "Makoto Ozone",
+          "url": "https://open.spotify.com/artist/7Gv9weyLTeDrDjABqHnged"
         }
       ],
-      "duration_ms": 247266,
-      "name": "Half Moon",
-      "url": "https://open.spotify.com/track/2M0XvBBSxE26LTFfGIJQdU"
+      "duration_ms": 390000,
+      "name": "Friends",
+      "url": "https://open.spotify.com/track/5AHCGY9OE9ZxsqVrXrmyfc"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1439,18 +1439,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Friends",
-        "url": "https://open.spotify.com/album/7Bl9aIDEdyIU2jtOqI34mw"
+        "name": "Quiet Clown",
+        "url": "https://open.spotify.com/album/0bqi6Hw8qCq4s5TFt9n7Wn"
       },
       "artists": [
         {
-          "name": "Makoto Ozone",
-          "url": "https://open.spotify.com/artist/7Gv9weyLTeDrDjABqHnged"
+          "name": "Solitary Circus",
+          "url": "https://open.spotify.com/artist/3tC21Y0BhX2kIIhcUIvaL3"
         }
       ],
-      "duration_ms": 390000,
-      "name": "Friends",
-      "url": "https://open.spotify.com/track/5AHCGY9OE9ZxsqVrXrmyfc"
+      "duration_ms": 247266,
+      "name": "Half Moon",
+      "url": "https://open.spotify.com/track/2M0XvBBSxE26LTFfGIJQdU"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1491,6 +1491,22 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
+        "name": "Kazumi Tateishi Trio meets Beautiful Standards",
+        "url": "https://open.spotify.com/album/0eEfR2lSeW2SaYZ4BEFXUH"
+      },
+      "artists": [
+        {
+          "name": "Kazumi Tateishi Trio",
+          "url": "https://open.spotify.com/artist/0lrEYsRTl6UNtTagWmJAqZ"
+        }
+      ],
+      "duration_ms": 290933,
+      "name": "Raindrops Keep Fallin' On My Head",
+      "url": "https://open.spotify.com/track/2O4uIdTdn1JPC9DtnQpefK"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
         "name": "Danse Macabre",
         "url": "https://open.spotify.com/album/32snEbymf2b2ZwqVAYT1oG"
       },
@@ -1515,22 +1531,6 @@
       "duration_ms": 394065,
       "name": "Danse Macabre",
       "url": "https://open.spotify.com/track/7yhQ6CwshrZgwlW4JipRPQ"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
-        "name": "Kazumi Tateishi Trio meets Beautiful Standards",
-        "url": "https://open.spotify.com/album/0eEfR2lSeW2SaYZ4BEFXUH"
-      },
-      "artists": [
-        {
-          "name": "Kazumi Tateishi Trio",
-          "url": "https://open.spotify.com/artist/0lrEYsRTl6UNtTagWmJAqZ"
-        }
-      ],
-      "duration_ms": 290933,
-      "name": "Raindrops Keep Fallin' On My Head",
-      "url": "https://open.spotify.com/track/2O4uIdTdn1JPC9DtnQpefK"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1579,6 +1579,22 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
+        "name": "LOST AND FOUND",
+        "url": "https://open.spotify.com/album/6gAE7QWM0Ry10n1qoMrgvz"
+      },
+      "artists": [
+        {
+          "name": "Ryoko Moriyama",
+          "url": "https://open.spotify.com/artist/1nw3JzV7O0FpOLcwmZ2IMP"
+        }
+      ],
+      "duration_ms": 451509,
+      "name": "LOST AND FOUND",
+      "url": "https://open.spotify.com/track/6XFmI9JrepfB54inQuA5c1"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
         "name": "Sakura",
         "url": "https://open.spotify.com/album/6Z3K33I4C210gGaHUwTt65"
       },
@@ -1599,22 +1615,6 @@
       "duration_ms": 259151,
       "name": "Sakura",
       "url": "https://open.spotify.com/track/7djuD2TyLhcKMaH9270auq"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
-        "name": "LOST AND FOUND",
-        "url": "https://open.spotify.com/album/6gAE7QWM0Ry10n1qoMrgvz"
-      },
-      "artists": [
-        {
-          "name": "Ryoko Moriyama",
-          "url": "https://open.spotify.com/artist/1nw3JzV7O0FpOLcwmZ2IMP"
-        }
-      ],
-      "duration_ms": 451509,
-      "name": "LOST AND FOUND",
-      "url": "https://open.spotify.com/track/6XFmI9JrepfB54inQuA5c1"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1799,18 +1799,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "HOPE FOR TOMORROW (LIVE)",
-        "url": "https://open.spotify.com/album/5XFMFFK0I0MArDSHcfFiM5"
+        "name": "Zig-Zag",
+        "url": "https://open.spotify.com/album/2uB686S8OuIgQ3QZHbJxyy"
       },
       "artists": [
         {
-          "name": "Sadao Watanabe",
-          "url": "https://open.spotify.com/artist/2hGDAhezELu9olOncSWZYI"
+          "name": "Hiroaki Nakahara",
+          "url": "https://open.spotify.com/artist/0SEnJE6D4QGANQU6IYGEq5"
         }
       ],
-      "duration_ms": 413506,
-      "name": "BUTTERFLY (LIVE)",
-      "url": "https://open.spotify.com/track/6ND3US4IXyqUN1v9UQEpl0"
+      "duration_ms": 266000,
+      "name": "Zig-Zag",
+      "url": "https://open.spotify.com/track/2TtrLyX6HKHCZPX0mebwEw"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1831,18 +1831,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Zig-Zag",
-        "url": "https://open.spotify.com/album/2uB686S8OuIgQ3QZHbJxyy"
+        "name": "HOPE FOR TOMORROW (LIVE)",
+        "url": "https://open.spotify.com/album/5XFMFFK0I0MArDSHcfFiM5"
       },
       "artists": [
         {
-          "name": "Hiroaki Nakahara",
-          "url": "https://open.spotify.com/artist/0SEnJE6D4QGANQU6IYGEq5"
+          "name": "Sadao Watanabe",
+          "url": "https://open.spotify.com/artist/2hGDAhezELu9olOncSWZYI"
         }
       ],
-      "duration_ms": 266000,
-      "name": "Zig-Zag",
-      "url": "https://open.spotify.com/track/2TtrLyX6HKHCZPX0mebwEw"
+      "duration_ms": 413506,
+      "name": "BUTTERFLY (LIVE)",
+      "url": "https://open.spotify.com/track/6ND3US4IXyqUN1v9UQEpl0"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -2039,22 +2039,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Woman \u201cW\u306e\u60b2\u5287\u201d\u3088\u308a",
-        "url": "https://open.spotify.com/album/6pdNJgvPa8LfnZXD8giqfx"
-      },
-      "artists": [
-        {
-          "name": "cleaned",
-          "url": "https://open.spotify.com/artist/1yp2KhukqTL1SNjjQDCNj3"
-        }
-      ],
-      "duration_ms": 233826,
-      "name": "Woman \u201cW\u306e\u60b2\u5287\u201d\u3088\u308a",
-      "url": "https://open.spotify.com/track/2LekJIHMXmm2PEZ0sPfFfj"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "REQUESTS",
         "url": "https://open.spotify.com/album/5yygVC8GBO62YTt9HF6fpx"
       },
@@ -2071,6 +2055,22 @@
       "duration_ms": 466293,
       "name": "Alice in Wonderland",
       "url": "https://open.spotify.com/track/4DC3UVUPIfrnYMa3Y6Nq8i"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Woman \u201cW\u306e\u60b2\u5287\u201d\u3088\u308a",
+        "url": "https://open.spotify.com/album/6pdNJgvPa8LfnZXD8giqfx"
+      },
+      "artists": [
+        {
+          "name": "cleaned",
+          "url": "https://open.spotify.com/artist/1yp2KhukqTL1SNjjQDCNj3"
+        }
+      ],
+      "duration_ms": 233826,
+      "name": "Woman \u201cW\u306e\u60b2\u5287\u201d\u3088\u308a",
+      "url": "https://open.spotify.com/track/2LekJIHMXmm2PEZ0sPfFfj"
     },
     {
       "added_at": "2026-09-15 15:00:14",

@@ -636,6 +636,24 @@
     {
       "album": {
         "name": "PTSD (Deluxe)",
+        "url": "https://open.spotify.com/album/6sH7Va2eKdtZzFEgH5iUm5"
+      },
+      "artists": [
+        {
+          "name": "G Herbo",
+          "url": "https://open.spotify.com/artist/5QdEbQJ3ylBnc3gsIASAT5"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196659,
+      "name": "Cap Guns",
+      "url": "https://open.spotify.com/track/0nmO3IYhby2PG0TFJJrrpK"
+    },
+    {
+      "album": {
+        "name": "PTSD (Deluxe)",
         "url": "https://open.spotify.com/album/19trhRvgk1m0PnD3kmMKLY"
       },
       "artists": [
@@ -1101,6 +1119,28 @@
     },
     {
       "album": {
+        "name": "Il Caos",
+        "url": "https://open.spotify.com/album/63EVd2WEMC9GQXFbSksDwy"
+      },
+      "artists": [
+        {
+          "name": "G Herbo",
+          "url": "https://open.spotify.com/artist/5QdEbQJ3ylBnc3gsIASAT5"
+        },
+        {
+          "name": "Victor Victor Presents",
+          "url": "https://open.spotify.com/artist/6qiKUAYtRUe7XBgIJC0dCs"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137869,
+      "name": "Disgusting",
+      "url": "https://open.spotify.com/track/0vC5lfO1D33m5uFDApVXWX"
+    },
+    {
+      "album": {
         "name": "F*CK LOVE 3+: OVER YOU",
         "url": "https://open.spotify.com/album/576UTio7xgY7YUxrHMzxeI"
       },
@@ -1340,7 +1380,7 @@
       ],
       "date_added": "2022-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 156133,
       "name": "Facetime (feat. G Herbo)",
       "url": "https://open.spotify.com/track/0AfBqvVQowOxKyau7NxUWp"
@@ -2456,10 +2496,32 @@
       ],
       "date_added": "2022-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 179444,
       "name": "Kill Shit (feat. Lil Bibby) - Bonus Track",
       "url": "https://open.spotify.com/track/4DLO89J3G62BcXy6coIukw"
+    },
+    {
+      "album": {
+        "name": "Welcome to Fazoland",
+        "url": "https://open.spotify.com/album/79vkeXVILstHcaHb3dhtWA"
+      },
+      "artists": [
+        {
+          "name": "G Herbo",
+          "url": "https://open.spotify.com/artist/5QdEbQJ3ylBnc3gsIASAT5"
+        },
+        {
+          "name": "Lil Bibby",
+          "url": "https://open.spotify.com/artist/4uSN8Y3kgFNVULUWsZEAVW"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179444,
+      "name": "Kill Shit - Bonus Track",
+      "url": "https://open.spotify.com/track/2z9cHxRBzs5GJnpc0cUMwz"
     },
     {
       "album": {
@@ -3910,7 +3972,7 @@
       ],
       "date_added": "2022-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 162217,
       "name": "Real One",
       "url": "https://open.spotify.com/track/2rBQUcuBP89PonXz4A9QJh"

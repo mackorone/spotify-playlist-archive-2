@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVwRuJjs9A3S.md) - [plain]
 
 > Det senaste och bästa från världen av indie\. Cover: Isak Benjamin & Johanna Söderberg
 
-[Spotify](https://open.spotify.com/user/spotify) - 115,614 likes - 199 songs - 11 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 115,615 likes - 199 songs - 11 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

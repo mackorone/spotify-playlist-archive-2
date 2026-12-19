@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-10-07",
-  "description": "Chillout hip-hop vibes. Cover: Cordae & Anderson .Paak",
+  "description": "Chillout hip-hop vibes. Cover: J. Cole",
   "name": "Mellow Bars",
   "tracks": [
     {
@@ -3120,7 +3120,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 225606,
       "name": "Back Where I Started",
       "url": "https://open.spotify.com/track/58JWmC4q3rLbsYF0PmlHDw"
@@ -18665,6 +18665,24 @@
     },
     {
       "album": {
+        "name": "Abominable",
+        "url": "https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0"
+      },
+      "artists": [
+        {
+          "name": "Jeezy",
+          "url": "https://open.spotify.com/artist/4yBK75WVCQXej1p04GWqxH"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243000,
+      "name": "Like They Use To",
+      "url": "https://open.spotify.com/track/6g9QHnNfs87eA81EbMfp3W"
+    },
+    {
+      "album": {
         "name": "Like This",
         "url": "https://open.spotify.com/album/30yhiv5DQ2shRgrdKBtFNo"
       },
@@ -21178,6 +21196,40 @@
       "duration_ms": 232053,
       "name": "My Favorite Song",
       "url": "https://open.spotify.com/track/6d6Rm6ZHVz8AkE28HkO8eM"
+    },
+    {
+      "album": {
+        "name": "NO1LIVESFOREVER",
+        "url": "https://open.spotify.com/album/4zBTBDNCf34aFGJNYkLgOG"
+      },
+      "artists": [
+        {
+          "name": "Flatbush Zombies",
+          "url": "https://open.spotify.com/artist/1dqGS5sT6PE2wEvP1gROZC"
+        },
+        {
+          "name": "Meechy Darko",
+          "url": "https://open.spotify.com/artist/5QRlmTynCos8JyojtmgNq6"
+        },
+        {
+          "name": "Zombie Juice",
+          "url": "https://open.spotify.com/artist/3yAXW26fnch5fOTDL1vvJR"
+        },
+        {
+          "name": "2DEAD BOYZ",
+          "url": "https://open.spotify.com/artist/4JuXkitoXoAUH9cLRjVOre"
+        },
+        {
+          "name": "Wiz Khalifa",
+          "url": "https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182013,
+      "name": "My FiRST (with Wiz Khalifa)",
+      "url": "https://open.spotify.com/track/5JyWud1V1iGKwtMpdlx1Fc"
     },
     {
       "album": {
@@ -24468,6 +24520,24 @@
       "duration_ms": 180878,
       "name": "pop n olive",
       "url": "https://open.spotify.com/track/7mx3o5H3YzWolHZe0Wtbam"
+    },
+    {
+      "album": {
+        "name": "Popcorn & Chocolate",
+        "url": "https://open.spotify.com/album/4TRJ4u24YDUVYkhUn6F5vo"
+      },
+      "artists": [
+        {
+          "name": "Wallo267",
+          "url": "https://open.spotify.com/artist/4CDHyGh4gnewa65FSdKNG1"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158185,
+      "name": "Popcorn & Chocolate",
+      "url": "https://open.spotify.com/track/52zvmXdCYBGeIhoJwUKIX8"
     },
     {
       "album": {
@@ -29818,7 +29888,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 130275,
       "name": "STRAWBERRY",
       "url": "https://open.spotify.com/track/2F9mBUmAVNezOgD72ivdpM"
@@ -33478,7 +33548,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 121600,
       "name": "Type shit",
       "url": "https://open.spotify.com/track/57a1kOBmjLJ1f6hUWNy4Dy"
@@ -34264,7 +34334,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 243880,
       "name": "Way Too Much",
       "url": "https://open.spotify.com/track/5ugBXrVSfcQK66D4s6FRSe"

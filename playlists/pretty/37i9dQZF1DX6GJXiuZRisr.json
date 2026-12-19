@@ -1,6 +1,6 @@
 {
   "description": "Progressive <a href=\"spotify:genre:edm_dance\">house</a> music for the late night highway.",
-  "num_followers": 1619391,
+  "num_followers": 1619409,
   "original_name": "Night Rider",
   "owner": {
     "name": "Spotify",
@@ -1439,22 +1439,6 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "Arcadia",
-        "url": "https://open.spotify.com/album/0AlqNZFSsJlDIoMBvrrZtF"
-      },
-      "artists": [
-        {
-          "name": "Michael Canitrot",
-          "url": "https://open.spotify.com/artist/6cHlz9dCAlPQakpsEnuIMv"
-        }
-      ],
-      "duration_ms": 227520,
-      "name": "Arcadia",
-      "url": "https://open.spotify.com/track/4pNicFII86qbS5BgFkx6Wa"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
         "name": "On Fire",
         "url": "https://open.spotify.com/album/5ywMl2Va7lGZJq4LsJOiI1"
       },
@@ -1471,6 +1455,22 @@
       "duration_ms": 194000,
       "name": "On Fire",
       "url": "https://open.spotify.com/track/1T1vC3MiuhjmeGmiZzIQBn"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
+        "name": "Arcadia",
+        "url": "https://open.spotify.com/album/0AlqNZFSsJlDIoMBvrrZtF"
+      },
+      "artists": [
+        {
+          "name": "Michael Canitrot",
+          "url": "https://open.spotify.com/artist/6cHlz9dCAlPQakpsEnuIMv"
+        }
+      ],
+      "duration_ms": 227520,
+      "name": "Arcadia",
+      "url": "https://open.spotify.com/track/4pNicFII86qbS5BgFkx6Wa"
     },
     {
       "added_at": "2026-12-18 04:00:11",
@@ -1843,42 +1843,6 @@
     {
       "added_at": "2026-12-18 04:00:11",
       "album": {
-        "name": "Children",
-        "url": "https://open.spotify.com/album/4x87urW3BcnGOCcKeSvl6Y"
-      },
-      "artists": [
-        {
-          "name": "Tinlicker",
-          "url": "https://open.spotify.com/artist/5EmEZjq8eHEC6qFnT63Lza"
-        },
-        {
-          "name": "Robert Miles",
-          "url": "https://open.spotify.com/artist/2YVF0Ou5zIc4mpgtLIlGN0"
-        }
-      ],
-      "duration_ms": 245927,
-      "name": "Children - Edit Mix",
-      "url": "https://open.spotify.com/track/0pJDnLRe38vYS1zAhpsESV"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
-        "name": "Sin Control",
-        "url": "https://open.spotify.com/album/2yKkU9PlPNAdQQL1sk0llO"
-      },
-      "artists": [
-        {
-          "name": "Ezequiel Arias",
-          "url": "https://open.spotify.com/artist/6GyqhF3pwKcbo3U3Ncm8TJ"
-        }
-      ],
-      "duration_ms": 238064,
-      "name": "Sin Control",
-      "url": "https://open.spotify.com/track/4JChOHUQjLmX9EDUOWDL2E"
-    },
-    {
-      "added_at": "2026-12-18 04:00:11",
-      "album": {
         "name": "Between Worlds",
         "url": "https://open.spotify.com/album/0SexgY3e6pZwryFoUGn6T3"
       },
@@ -1919,6 +1883,42 @@
       "duration_ms": 149318,
       "name": "Love Again",
       "url": "https://open.spotify.com/track/7cJgAkOuK2g5dX0L9tJ2kA"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
+        "name": "Children",
+        "url": "https://open.spotify.com/album/4x87urW3BcnGOCcKeSvl6Y"
+      },
+      "artists": [
+        {
+          "name": "Tinlicker",
+          "url": "https://open.spotify.com/artist/5EmEZjq8eHEC6qFnT63Lza"
+        },
+        {
+          "name": "Robert Miles",
+          "url": "https://open.spotify.com/artist/2YVF0Ou5zIc4mpgtLIlGN0"
+        }
+      ],
+      "duration_ms": 245927,
+      "name": "Children - Edit Mix",
+      "url": "https://open.spotify.com/track/0pJDnLRe38vYS1zAhpsESV"
+    },
+    {
+      "added_at": "2026-12-18 04:00:11",
+      "album": {
+        "name": "Sin Control",
+        "url": "https://open.spotify.com/album/2yKkU9PlPNAdQQL1sk0llO"
+      },
+      "artists": [
+        {
+          "name": "Ezequiel Arias",
+          "url": "https://open.spotify.com/artist/6GyqhF3pwKcbo3U3Ncm8TJ"
+        }
+      ],
+      "duration_ms": 238064,
+      "name": "Sin Control",
+      "url": "https://open.spotify.com/track/4JChOHUQjLmX9EDUOWDL2E"
     }
   ],
   "unique_name": "Night Rider",

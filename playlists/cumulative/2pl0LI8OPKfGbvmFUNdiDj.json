@@ -11279,6 +11279,24 @@
     },
     {
       "album": {
+        "name": "When We Start to Breathe",
+        "url": "https://open.spotify.com/album/685VmIoHvCXQaknVUT1J70"
+      },
+      "artists": [
+        {
+          "name": "Herr Schoen",
+          "url": "https://open.spotify.com/artist/383GyjlwR95K6Btnz4Ym77"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273399,
+      "name": "When We Start to Breathe",
+      "url": "https://open.spotify.com/track/6D61sA0bwRR9ilYIw5R5sX"
+    },
+    {
+      "album": {
         "name": "Where Did The Time Go ?",
         "url": "https://open.spotify.com/album/5HsFc733bwG90PUlCPjPR4"
       },

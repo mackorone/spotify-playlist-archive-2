@@ -4,7 +4,7 @@
 
 > Real nasty house 🔥🔥 featuring VENGA
 
-1,544 songs - 3 day 5 hr 22 min
+1,545 songs - 3 day 5 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1289,6 +1289,7 @@
 | [Supah Fly](https://open.spotify.com/track/4zndIOEwqNne000JFuaGoD) | [Nostalgix](https://open.spotify.com/artist/6CarTAUaWnQb6bp7yjP0Zz), [Michael Sparks](https://open.spotify.com/artist/1zuQZzeqzzlwUKVMYHvA87) | [Supah Fly](https://open.spotify.com/album/2wmk33OnnDzrrPPydJcpsd) | 3:01 | 2022-10-07 | 2024-05-03 |
 | [Surdose](https://open.spotify.com/track/4LC69zHD4ErGxZZBzHpThq) | [Tony Romera](https://open.spotify.com/artist/7GQsOji7pfixzkLt63awo5), [Joey Valence](https://open.spotify.com/artist/6BkiL5nhcwWK6JqWbBjNgu) | [Surdose](https://open.spotify.com/album/6ky2LQD22BcQtCeqyxRmfr) | 4:00 | 2022-04-29 | 2022-10-13 |
 | [Surdose](https://open.spotify.com/track/117bHhXQMRhZPpAQ9JF7PY) | [Tony Romera](https://open.spotify.com/artist/7GQsOji7pfixzkLt63awo5), [Joey Valence & Brae](https://open.spotify.com/artist/1q4618qKswelCGLoanFKQh) | [Surdose](https://open.spotify.com/album/5QrtzLtFshW96oO7VGVRiB) | 4:00 | 2022-07-22 | 2023-03-22 |
+| [Surrender \- Emmy Adelle Remix](https://open.spotify.com/track/2uq3nic1wfJhMOQJsNTewo) | [Westend](https://open.spotify.com/artist/4epc3Bd0DOBA0kDywkRAsu), [Lizzy Land](https://open.spotify.com/artist/1Cg7AdS9hOJBqmGUdbQ6Ux), [Emmy Adelle](https://open.spotify.com/artist/6wYMMrkpIsZle8uBBR8pVv) | [Surrender \(Emmy Adelle Remix\)](https://open.spotify.com/album/7h8ciQsDvhoc6e58C7txaW) | 3:17 | 2026-12-18 |  |
 | [Swagger Feet](https://open.spotify.com/track/05zlLlHThHGTjH5Xpgb4n2) | [BIJOU](https://open.spotify.com/artist/3abRKajGbb3kLMy9AWzfMA), [BRANDON](https://open.spotify.com/artist/7HHxWuXHsKdcTbWDqqYbsY) | [Swagger Feet](https://open.spotify.com/album/7LXd9hQxk9DkCqVYI3Yr6I) | 3:29 | 2024-07-19 | 2024-11-16 |
 | [Sweat](https://open.spotify.com/track/4KFPs9vsmvNNKdZe5AbcfC) | [Austin Millz](https://open.spotify.com/artist/43UmVQp9qZILibJ5vHq21k), [SKILAH](https://open.spotify.com/artist/0ILzznvRwQsrGX7BsaDer0) | [Sweat](https://open.spotify.com/album/7Ibg79a6Uj578bLmHrSVq8) | 2:20 | 2026-01-09 | 2026-11-04 |
 | [Sweat](https://open.spotify.com/track/694KwHLls5cZF2HvsOIuFA) | [Austin Millz](https://open.spotify.com/artist/43UmVQp9qZILibJ5vHq21k), [SKILAH](https://open.spotify.com/artist/0ILzznvRwQsrGX7BsaDer0) | [Sweat](https://open.spotify.com/album/15ETuT3f79dmEM23ppNeH4) | 2:20 | 2025-04-18 | 2026-06-09 |
@@ -1325,7 +1326,7 @@
 | [Talk to You](https://open.spotify.com/track/2nMMmLYXRj4mh8YL16vcJL) | [BLCKLGHT](https://open.spotify.com/artist/4go2W5luQfPng5QNIZPAQl), [Linney](https://open.spotify.com/artist/0vomb9Zaob10lPzxBcIiNb) | [Talk to You](https://open.spotify.com/album/0I64lKZ66PErO3mZYiVTeA) | 3:52 | 2025-09-26 | 2025-10-31 |
 | [Taste](https://open.spotify.com/track/3MV9KGnjB8ENLKcEP1pPfn) | [KuKs](https://open.spotify.com/artist/5PWpXV7tpqjNx2Laro6Ytx) | [Taste](https://open.spotify.com/album/6yyYlbbJMiHdxBJHOCja5S) | 2:43 | 2025-06-06 | 2025-07-19 |
 | [Taste](https://open.spotify.com/track/3dQ1gvudu6vdVCo5TZ7U7e) | [Lukas Vane](https://open.spotify.com/artist/4KG9oqu0VXEqu6fNdiip0U) | [Taste](https://open.spotify.com/album/6suFwTz2e2M0QOXrDxwaAC) | 2:16 | 2025-05-09 | 2025-05-17 |
-| [Tease](https://open.spotify.com/track/6uyPxNh9jZSdwQkfaOF9FF) | [N2N](https://open.spotify.com/artist/3ZnVC33s8MBcF0KmAC4rj5) | [Tease](https://open.spotify.com/album/7pkI6v49HH4NPz79BdvCvx) | 3:03 | 2025-10-10 |  |
+| [Tease](https://open.spotify.com/track/6uyPxNh9jZSdwQkfaOF9FF) | [N2N](https://open.spotify.com/artist/3ZnVC33s8MBcF0KmAC4rj5) | [Tease](https://open.spotify.com/album/7pkI6v49HH4NPz79BdvCvx) | 3:03 | 2025-10-10 | 2026-12-19 |
 | [Teaser](https://open.spotify.com/track/16Mm6LWsaARg2MnhqWJhUS) | [BROHUG](https://open.spotify.com/artist/3IHsD0sttucHrX8b32Vcab) | [Teaser](https://open.spotify.com/album/6pUlx6jz0BChTHeNqXvPYB) | 2:25 | 2025-04-11 | 2025-05-03 |
 | [TEC\-9](https://open.spotify.com/track/44prQa5cc4wj0gnS5y5tt1) | [longstoryshort](https://open.spotify.com/artist/1ExbGBgD1r1eRfFlVyAWWl) | [TEC\-9](https://open.spotify.com/album/36agK8BrIfyOpjrP0sMxsK) | 2:22 | 2022-11-11 | 2023-12-09 |
 | [Tech Phonk](https://open.spotify.com/track/2EyE6jwl6HC7yhkaPJbH8R) | [Raven & Kreyn](https://open.spotify.com/artist/6STjC3QJTieuM5WHHtkGuh), [KDH](https://open.spotify.com/artist/7n5vSYBZcqMfr8zHl6rdcx), [Pure Cold](https://open.spotify.com/artist/63xJ8YYPv8AtvO8sj3ssLI) | [Tech Phonk](https://open.spotify.com/album/77WEJ0P9dlOSZNhco4LxRV) | 2:02 | 2024-06-14 | 2025-05-24 |

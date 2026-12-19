@@ -4,7 +4,7 @@
 
 > The final chapter of Ruby and James\. Listen to the music from all three seasons of Maxton Hall: The World Between Us, now streaming on Prime Video.
 
-111 songs - 5 hr 28 min
+112 songs - 5 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -43,6 +43,7 @@
 | [Hide My Thunder \(feat\. Danina Elise\) \- from "Maxton Hall"](https://open.spotify.com/track/6O4Frqv3q5hs8o493MW52G) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6), [Danina Elise](https://open.spotify.com/artist/7qjB8KA21dBRZ78Sx8yply) | [Maxton Hall: The World Between Us \(Season 3 \- Episodes 1 & 2\) \(Prime Original Series Soundtrack\)](https://open.spotify.com/album/7i2a1zgup1EKrozcSVR66e) | 2:53 | 2026-12-09 |  |
 | [High Life \(feat\. Victoria Hillestad\) \- from "Maxton Hall"](https://open.spotify.com/track/1juIr1XUf9BrFAIYkya0Lu) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6), [Victoria Hillestad](https://open.spotify.com/artist/5PQx75WvXW8l49ONY0C7IC) | [Maxton Hall: The World Between Us \(Season 1\) \(Amazon Original Series Soundtrack\)](https://open.spotify.com/album/3AjUBcGTv6uYjAH0VUPRQt) | 1:27 | 2024-06-06 |  |
 | [Homebody](https://open.spotify.com/track/42xC67XlyV7iMaWV2v9VyP) | [Billy Raffoul](https://open.spotify.com/artist/5gw5ANPCVcxU0maLiGRzzP) | [Homebody](https://open.spotify.com/album/2OBsW6muRmMNJk6i6gYW2q) | 2:58 | 2025-11-14 |  |
+| [How Did You Save Me \- from Maxton Hall](https://open.spotify.com/track/7moeXg3AnDh87iX6iWZaWx) | [SYML](https://open.spotify.com/artist/6AyATGg7mDgBlZ4N5uNog0) | [How Did You Save Me \(from Maxton Hall\)](https://open.spotify.com/album/0TbcUlnAXKlHQaUv9NJpQT) | 3:35 | 2026-12-18 |  |
 | [How Villains Are Made](https://open.spotify.com/track/1HbYQltjl5TMkgKuu5DZ6h) | [Madalen Duke](https://open.spotify.com/artist/5qElg3REYcoPscmGLy0NmU) | [Talking to Myself](https://open.spotify.com/album/5RNjmpv2H68w4h8XyYgnmr) | 3:26 | 2026-12-09 |  |
 | [I Am Fire \(feat\. Victoria Hillestad\) \- from "Maxton Hall"](https://open.spotify.com/track/5ftt7WBCPHENFJ58qJjUFr) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6), [Victoria Hillestad](https://open.spotify.com/artist/5PQx75WvXW8l49ONY0C7IC) | [Maxton Hall: The World Between Us \(Season 3 \- Episodes 3 & 4\) \(Prime Original Series Soundtrack\)](https://open.spotify.com/album/0lRVrARQBQMI7whea4f9p7) | 2:08 | 2026-12-16 |  |
 | [I Found](https://open.spotify.com/track/5zT5cMnMKoyruPj13TQXGx) | [Amber Run](https://open.spotify.com/artist/0MmnmsAuQKRFpo6vJElcaU) | [5AM \(Expanded Edition\)](https://open.spotify.com/album/05WTBdwkHAqk5Mg68ugD7L) | 4:33 | 2024-06-06 |  |

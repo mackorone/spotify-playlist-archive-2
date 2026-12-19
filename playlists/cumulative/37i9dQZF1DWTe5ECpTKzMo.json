@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-07-24",
-  "description": "La tierra del Rap de oro puro. Ovi, Victor Mendivil y Kris R. en portada.",
+  "description": "La tierra del Rap de oro puro. Omar Camacho en portada.",
   "name": "Hip-Hop MX 24k",
   "tracks": [
     {
@@ -474,7 +474,7 @@
       ],
       "date_added": "2024-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 149742,
       "name": "Andrea Pirlo",
       "url": "https://open.spotify.com/track/5n7QrK0TuDaqrwBTXgHFX8"
@@ -1172,6 +1172,36 @@
       "duration_ms": 193421,
       "name": "Desde Cero (feat. Santa Fe Klan)",
       "url": "https://open.spotify.com/track/56dwc4Rm7t00qpsQzefuVi"
+    },
+    {
+      "album": {
+        "name": "DMX (Olivia La Flaka 2)",
+        "url": "https://open.spotify.com/album/0cjy845FAIc6kmhBXIsjJ3"
+      },
+      "artists": [
+        {
+          "name": "Natanael Cano",
+          "url": "https://open.spotify.com/artist/0elWFr7TW8piilVRYJUe4P"
+        },
+        {
+          "name": "Tito Double P",
+          "url": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG"
+        },
+        {
+          "name": "Victor Mendivil",
+          "url": "https://open.spotify.com/artist/5YqI7p8zYsOpKJtjxYdOce"
+        },
+        {
+          "name": "Ovi",
+          "url": "https://open.spotify.com/artist/4o0NtnL2m0lzZmEdRas1qv"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 285957,
+      "name": "DMX - Olivia La Flaka 2",
+      "url": "https://open.spotify.com/track/5c33mICcgyyVw6XlSYrmTT"
     },
     {
       "album": {
@@ -2772,7 +2802,7 @@
       ],
       "date_added": "2024-03-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 223586,
       "name": "NO SON KLLE",
       "url": "https://open.spotify.com/track/4dUES55SAFKZp4ekMlLHWZ"
@@ -2812,7 +2842,7 @@
       ],
       "date_added": "2024-09-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 207679,
       "name": "No tengo amigos",
       "url": "https://open.spotify.com/track/5Kf28YdJzA9sd1BhpQ1UNr"
@@ -2874,6 +2904,24 @@
       "duration_ms": 233273,
       "name": "Odio el Drama",
       "url": "https://open.spotify.com/track/3vhPJL3xarF2lPYTMTU8v5"
+    },
+    {
+      "album": {
+        "name": "Ohtani",
+        "url": "https://open.spotify.com/album/4XpZRenU8lIP8zPigNRYKk"
+      },
+      "artists": [
+        {
+          "name": "Omar Camacho",
+          "url": "https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132857,
+      "name": "Ohtani",
+      "url": "https://open.spotify.com/track/7kIj8EM77XOjhjOM4YfsdY"
     },
     {
       "album": {
@@ -3044,6 +3092,28 @@
       "duration_ms": 214491,
       "name": "Patto D'Onore",
       "url": "https://open.spotify.com/track/6je1urczCCZLzhKDwJGXkm"
+    },
+    {
+      "album": {
+        "name": "PAYDAY",
+        "url": "https://open.spotify.com/album/3EU76AGvueXFl7DR86yiXO"
+      },
+      "artists": [
+        {
+          "name": "Wicked Outside",
+          "url": "https://open.spotify.com/artist/1yXwx64WBkmerp2sVO53mT"
+        },
+        {
+          "name": "Victor Mendivil",
+          "url": "https://open.spotify.com/artist/5YqI7p8zYsOpKJtjxYdOce"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134845,
+      "name": "PAYDAY",
+      "url": "https://open.spotify.com/track/5PGYX8KoeH4HefRDNWlhoh"
     },
     {
       "album": {
@@ -3390,7 +3460,7 @@
       ],
       "date_added": "2024-07-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 154200,
       "name": "PUT EM IN THE FRIDGE",
       "url": "https://open.spotify.com/track/2BACqEbfDpPMOO7xhSOz2B"
@@ -3526,6 +3596,32 @@
       "duration_ms": 260631,
       "name": "Roberto G\u00f3mez Bola\u00f1os",
       "url": "https://open.spotify.com/track/7pXwx7adDm53P1mHDcz21Y"
+    },
+    {
+      "album": {
+        "name": "Rodeo Drive (Remix)",
+        "url": "https://open.spotify.com/album/5bzE2tbPZDyED3f5CxHcZW"
+      },
+      "artists": [
+        {
+          "name": "Hybert Daniel",
+          "url": "https://open.spotify.com/artist/4XUmhvUbf4A6lrEZtYhjIZ"
+        },
+        {
+          "name": "Los Vagos De La Cuadra",
+          "url": "https://open.spotify.com/artist/18iOGWNXPaC93zua91MU2R"
+        },
+        {
+          "name": "LOBO66",
+          "url": "https://open.spotify.com/artist/3Zaq4wjYJCghs8zn0CXYeo"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246857,
+      "name": "Rodeo Drive - Remix",
+      "url": "https://open.spotify.com/track/66tapfFrW2Q6lxjxGBCjvC"
     },
     {
       "album": {

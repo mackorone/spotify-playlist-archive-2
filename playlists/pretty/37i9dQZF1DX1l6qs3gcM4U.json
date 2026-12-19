@@ -1,6 +1,6 @@
 {
   "description": "Fall in love with the sensual sounds of Kizomba! Cover: Loony Johnson",
-  "num_followers": 253798,
+  "num_followers": 253825,
   "original_name": "Dancing Kizomba",
   "owner": {
     "name": "Spotify",
@@ -815,6 +815,22 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
+        "name": "Passada",
+        "url": "https://open.spotify.com/album/6iAjsqDaXBNlnU1o2hjpdG"
+      },
+      "artists": [
+        {
+          "name": "Garry",
+          "url": "https://open.spotify.com/artist/3U0IGidZSk3ObLUMwDxVxS"
+        }
+      ],
+      "duration_ms": 223657,
+      "name": "Passada",
+      "url": "https://open.spotify.com/track/5ig7dqFjwpLy9FlM7IkGws"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
         "name": "Bom Dia",
         "url": "https://open.spotify.com/album/5yMkVXNyaa2AA9RqDuAqzX"
       },
@@ -835,22 +851,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "O Jeito Dela",
-        "url": "https://open.spotify.com/album/3soRnkMgKurzDLFH41Zb8g"
-      },
-      "artists": [
-        {
-          "name": "Gasso Franco",
-          "url": "https://open.spotify.com/artist/4vmi92Wdt4eTFUA6o4ST0i"
-        }
-      ],
-      "duration_ms": 216127,
-      "name": "O Jeito Dela - Radio Edit",
-      "url": "https://open.spotify.com/track/1IPfgonCiEuHRIsDddkBWq"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Suficiente",
         "url": "https://open.spotify.com/album/1PrjC0qhFbOu2JDD4pDP8c"
       },
@@ -867,18 +867,18 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Passada",
-        "url": "https://open.spotify.com/album/6iAjsqDaXBNlnU1o2hjpdG"
+        "name": "O Jeito Dela",
+        "url": "https://open.spotify.com/album/3soRnkMgKurzDLFH41Zb8g"
       },
       "artists": [
         {
-          "name": "Garry",
-          "url": "https://open.spotify.com/artist/3U0IGidZSk3ObLUMwDxVxS"
+          "name": "Gasso Franco",
+          "url": "https://open.spotify.com/artist/4vmi92Wdt4eTFUA6o4ST0i"
         }
       ],
-      "duration_ms": 223657,
-      "name": "Passada",
-      "url": "https://open.spotify.com/track/5ig7dqFjwpLy9FlM7IkGws"
+      "duration_ms": 216127,
+      "name": "O Jeito Dela - Radio Edit",
+      "url": "https://open.spotify.com/track/1IPfgonCiEuHRIsDddkBWq"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1119,22 +1119,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Eu Aceito",
-        "url": "https://open.spotify.com/album/0ikkXnUTYB4sazp41V2RQe"
-      },
-      "artists": [
-        {
-          "name": "Jey V",
-          "url": "https://open.spotify.com/artist/02aXxScVRfbF0xFjGvi1mu"
-        }
-      ],
-      "duration_ms": 173051,
-      "name": "Eu Aceito",
-      "url": "https://open.spotify.com/track/5r6LFt6e22ozJx4dmmkV0B"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Porta",
         "url": "https://open.spotify.com/album/2V1L3nWQLyxPE7adD05tDC"
       },
@@ -1147,6 +1131,22 @@
       "duration_ms": 221538,
       "name": "Porta",
       "url": "https://open.spotify.com/track/6qP8HCOpt40MQ8gGJcuVRr"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Eu Aceito",
+        "url": "https://open.spotify.com/album/0ikkXnUTYB4sazp41V2RQe"
+      },
+      "artists": [
+        {
+          "name": "Jey V",
+          "url": "https://open.spotify.com/artist/02aXxScVRfbF0xFjGvi1mu"
+        }
+      ],
+      "duration_ms": 173051,
+      "name": "Eu Aceito",
+      "url": "https://open.spotify.com/track/5r6LFt6e22ozJx4dmmkV0B"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1183,22 +1183,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "\u00c9s Ka Podi",
-        "url": "https://open.spotify.com/album/2dSj38ryuzyezQCpF6CCsZ"
-      },
-      "artists": [
-        {
-          "name": "Soraia Ramos",
-          "url": "https://open.spotify.com/artist/6Hdj9MS399KY29SP12gI0L"
-        }
-      ],
-      "duration_ms": 159230,
-      "name": "\u00c9s Ka Podi",
-      "url": "https://open.spotify.com/track/0OQoXTTyR48ZgFQXLYwxRq"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "BATOTA",
         "url": "https://open.spotify.com/album/3lvCADbf6qOq34TllBbG6L"
       },
@@ -1223,6 +1207,22 @@
       "duration_ms": 232340,
       "name": "BATOTA",
       "url": "https://open.spotify.com/track/5JB2CNifWQV75f0RlWLmXI"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "\u00c9s Ka Podi",
+        "url": "https://open.spotify.com/album/2dSj38ryuzyezQCpF6CCsZ"
+      },
+      "artists": [
+        {
+          "name": "Soraia Ramos",
+          "url": "https://open.spotify.com/artist/6Hdj9MS399KY29SP12gI0L"
+        }
+      ],
+      "duration_ms": 159230,
+      "name": "\u00c9s Ka Podi",
+      "url": "https://open.spotify.com/track/0OQoXTTyR48ZgFQXLYwxRq"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1331,34 +1331,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Ilus\u00e3o",
-        "url": "https://open.spotify.com/album/7KZ5tJxMCnxWo2pqyUN5Mm"
-      },
-      "artists": [
-        {
-          "name": "Soarito",
-          "url": "https://open.spotify.com/artist/4Gbn1gCF4FzZ08ST13lesv"
-        },
-        {
-          "name": "Anderson M\u00e1rio",
-          "url": "https://open.spotify.com/artist/1CS75XxFYNouLuB55te4YO"
-        },
-        {
-          "name": "Button Rose",
-          "url": "https://open.spotify.com/artist/6K2uG6jS3G38wI9ue1ifiD"
-        },
-        {
-          "name": "Shalom Beatz",
-          "url": "https://open.spotify.com/artist/6u7nHw6ucOBFUxpTr5LmWI"
-        }
-      ],
-      "duration_ms": 181764,
-      "name": "Ilus\u00e3o",
-      "url": "https://open.spotify.com/track/795GBlhlnKl1LQvO7kYAVv"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Versos & Poesias #7: Onda Passageira",
         "url": "https://open.spotify.com/album/1c5RGsct11j9rxqi6BBlxA"
       },
@@ -1403,6 +1375,34 @@
       "duration_ms": 424716,
       "name": "Versos & Poesias #7: Onda Passageira",
       "url": "https://open.spotify.com/track/4KAn1ENtf2U6bqyF5Mpoaj"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Ilus\u00e3o",
+        "url": "https://open.spotify.com/album/7KZ5tJxMCnxWo2pqyUN5Mm"
+      },
+      "artists": [
+        {
+          "name": "Soarito",
+          "url": "https://open.spotify.com/artist/4Gbn1gCF4FzZ08ST13lesv"
+        },
+        {
+          "name": "Anderson M\u00e1rio",
+          "url": "https://open.spotify.com/artist/1CS75XxFYNouLuB55te4YO"
+        },
+        {
+          "name": "Button Rose",
+          "url": "https://open.spotify.com/artist/6K2uG6jS3G38wI9ue1ifiD"
+        },
+        {
+          "name": "Shalom Beatz",
+          "url": "https://open.spotify.com/artist/6u7nHw6ucOBFUxpTr5LmWI"
+        }
+      ],
+      "duration_ms": 181764,
+      "name": "Ilus\u00e3o",
+      "url": "https://open.spotify.com/track/795GBlhlnKl1LQvO7kYAVv"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1467,22 +1467,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Pilon Di Pikena",
-        "url": "https://open.spotify.com/album/31w9tQ4Q0sDJRpIL9QaE4Z"
-      },
-      "artists": [
-        {
-          "name": "Soraia Ramos",
-          "url": "https://open.spotify.com/artist/6Hdj9MS399KY29SP12gI0L"
-        }
-      ],
-      "duration_ms": 149700,
-      "name": "Pilon Di Pikena",
-      "url": "https://open.spotify.com/track/0EmVVA0ewHGRnj8kNctIzN"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Versos & Poesias #8: Tarde Demais",
         "url": "https://open.spotify.com/album/1xJvKUz6boFNmYfEN1i9EN"
       },
@@ -1531,6 +1515,22 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
+        "name": "Pilon Di Pikena",
+        "url": "https://open.spotify.com/album/31w9tQ4Q0sDJRpIL9QaE4Z"
+      },
+      "artists": [
+        {
+          "name": "Soraia Ramos",
+          "url": "https://open.spotify.com/artist/6Hdj9MS399KY29SP12gI0L"
+        }
+      ],
+      "duration_ms": 149700,
+      "name": "Pilon Di Pikena",
+      "url": "https://open.spotify.com/track/0EmVVA0ewHGRnj8kNctIzN"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
         "name": "Boss",
         "url": "https://open.spotify.com/album/6fqxi82on9spYcoqiQ5mRl"
       },
@@ -1543,22 +1543,6 @@
       "duration_ms": 183396,
       "name": "Boss",
       "url": "https://open.spotify.com/track/7KvpAuRJ0Mk7V69FR5578v"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
-        "name": "Hey Odja",
-        "url": "https://open.spotify.com/album/7HKI7EfF4p7zD5sUyfi6SU"
-      },
-      "artists": [
-        {
-          "name": "Neyna",
-          "url": "https://open.spotify.com/artist/6lrpKiPnrnPLeKxKqIq7A7"
-        }
-      ],
-      "duration_ms": 167180,
-      "name": "Hey Odja",
-      "url": "https://open.spotify.com/track/1QhtXQu9c9HJsGUmuJf4yd"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1603,6 +1587,22 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
+        "name": "Hey Odja",
+        "url": "https://open.spotify.com/album/7HKI7EfF4p7zD5sUyfi6SU"
+      },
+      "artists": [
+        {
+          "name": "Neyna",
+          "url": "https://open.spotify.com/artist/6lrpKiPnrnPLeKxKqIq7A7"
+        }
+      ],
+      "duration_ms": 167180,
+      "name": "Hey Odja",
+      "url": "https://open.spotify.com/track/1QhtXQu9c9HJsGUmuJf4yd"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
         "name": "I Love You",
         "url": "https://open.spotify.com/album/2EhWvwxCdHOLcIZbrylw8o"
       },
@@ -1623,22 +1623,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Libra",
-        "url": "https://open.spotify.com/album/4LdlwdEpvdicYhV7SC5qsi"
-      },
-      "artists": [
-        {
-          "name": "Yasmine",
-          "url": "https://open.spotify.com/artist/1E1m4bwOYgSMH4Q8o7DJYr"
-        }
-      ],
-      "duration_ms": 157419,
-      "name": "Quero Mais",
-      "url": "https://open.spotify.com/track/4oeSPyT7VejCz5duJ1lwnV"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "Si Ki Min Kr\u00e8",
         "url": "https://open.spotify.com/album/0VW7FjphPCaebGCrlTlpzW"
       },
@@ -1655,6 +1639,38 @@
       "duration_ms": 159157,
       "name": "Si Ki Min Kr\u00e8",
       "url": "https://open.spotify.com/track/5XG59w0v2cDzu4Al2xcUMl"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Otu Padaz",
+        "url": "https://open.spotify.com/album/4dYpEAF4MYTVArbvo2B0cw"
+      },
+      "artists": [
+        {
+          "name": "Yasmine",
+          "url": "https://open.spotify.com/artist/1E1m4bwOYgSMH4Q8o7DJYr"
+        }
+      ],
+      "duration_ms": 205301,
+      "name": "Otu Padaz",
+      "url": "https://open.spotify.com/track/7KRzYyu3vBMSGF03Ez3Dru"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Viver Tudo Hoje",
+        "url": "https://open.spotify.com/album/6boYtyCptIErvbTlBAL3DC"
+      },
+      "artists": [
+        {
+          "name": "Jay Oliver",
+          "url": "https://open.spotify.com/artist/19ynMaKoJYvOhZATkHYt3X"
+        }
+      ],
+      "duration_ms": 191080,
+      "name": "Viver Tudo Hoje",
+      "url": "https://open.spotify.com/track/2iid8EMD4EwTXe9IdjTnHj"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1695,24 +1711,32 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Viver Tudo Hoje",
-        "url": "https://open.spotify.com/album/6boYtyCptIErvbTlBAL3DC"
+        "name": "Eyes of Love",
+        "url": "https://open.spotify.com/album/64gtrs8eA1XHFcfeBVlmfL"
       },
       "artists": [
         {
-          "name": "Jay Oliver",
-          "url": "https://open.spotify.com/artist/19ynMaKoJYvOhZATkHYt3X"
+          "name": "Nice Life",
+          "url": "https://open.spotify.com/artist/3aItXxnatnsBD8y7r80GuZ"
+        },
+        {
+          "name": "Tony Z",
+          "url": "https://open.spotify.com/artist/1LQV4iAHmqsgD14kDSm3Pt"
+        },
+        {
+          "name": "Skuco",
+          "url": "https://open.spotify.com/artist/4nLc6AQhRPQKGWc615P1B6"
         }
       ],
-      "duration_ms": 191080,
-      "name": "Viver Tudo Hoje",
-      "url": "https://open.spotify.com/track/2iid8EMD4EwTXe9IdjTnHj"
+      "duration_ms": 208635,
+      "name": "Eyes of Love",
+      "url": "https://open.spotify.com/track/0N5rU2oZkDgbSrX4j6PGCx"
     },
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Otu Padaz",
-        "url": "https://open.spotify.com/album/4dYpEAF4MYTVArbvo2B0cw"
+        "name": "Libra",
+        "url": "https://open.spotify.com/album/4LdlwdEpvdicYhV7SC5qsi"
       },
       "artists": [
         {
@@ -1720,9 +1744,9 @@
           "url": "https://open.spotify.com/artist/1E1m4bwOYgSMH4Q8o7DJYr"
         }
       ],
-      "duration_ms": 205301,
-      "name": "Otu Padaz",
-      "url": "https://open.spotify.com/track/7KRzYyu3vBMSGF03Ez3Dru"
+      "duration_ms": 157419,
+      "name": "Quero Mais",
+      "url": "https://open.spotify.com/track/4oeSPyT7VejCz5duJ1lwnV"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1775,30 +1799,6 @@
     {
       "added_at": "2026-12-18 00:00:44",
       "album": {
-        "name": "Eyes of Love",
-        "url": "https://open.spotify.com/album/64gtrs8eA1XHFcfeBVlmfL"
-      },
-      "artists": [
-        {
-          "name": "Nice Life",
-          "url": "https://open.spotify.com/artist/3aItXxnatnsBD8y7r80GuZ"
-        },
-        {
-          "name": "Tony Z",
-          "url": "https://open.spotify.com/artist/1LQV4iAHmqsgD14kDSm3Pt"
-        },
-        {
-          "name": "Skuco",
-          "url": "https://open.spotify.com/artist/4nLc6AQhRPQKGWc615P1B6"
-        }
-      ],
-      "duration_ms": 208635,
-      "name": "Eyes of Love",
-      "url": "https://open.spotify.com/track/0N5rU2oZkDgbSrX4j6PGCx"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
         "name": "CICLOS",
         "url": "https://open.spotify.com/album/5XY0auxYieXVEG7pmn6ANc"
       },
@@ -1811,6 +1811,22 @@
       "duration_ms": 151579,
       "name": "14",
       "url": "https://open.spotify.com/track/2PNLTYeAebJgoMOxYb7i2S"
+    },
+    {
+      "added_at": "2026-12-18 00:00:44",
+      "album": {
+        "name": "Inveja",
+        "url": "https://open.spotify.com/album/3lfVIqbMPtJdS2bU3Vbbc3"
+      },
+      "artists": [
+        {
+          "name": "Nice Life",
+          "url": "https://open.spotify.com/artist/3aItXxnatnsBD8y7r80GuZ"
+        }
+      ],
+      "duration_ms": 217265,
+      "name": "Inveja",
+      "url": "https://open.spotify.com/track/0Z0mQyMYYex69RfaBoCs4L"
     },
     {
       "added_at": "2026-12-18 00:00:44",
@@ -1871,22 +1887,6 @@
       "duration_ms": 176770,
       "name": "Mais Nada",
       "url": "https://open.spotify.com/track/2DDBR1QD9d9Qjg0a1hwOAJ"
-    },
-    {
-      "added_at": "2026-12-18 00:00:44",
-      "album": {
-        "name": "Inveja",
-        "url": "https://open.spotify.com/album/3lfVIqbMPtJdS2bU3Vbbc3"
-      },
-      "artists": [
-        {
-          "name": "Nice Life",
-          "url": "https://open.spotify.com/artist/3aItXxnatnsBD8y7r80GuZ"
-        }
-      ],
-      "duration_ms": 217265,
-      "name": "Inveja",
-      "url": "https://open.spotify.com/track/0Z0mQyMYYex69RfaBoCs4L"
     }
   ],
   "unique_name": "Dancing Kizomba",

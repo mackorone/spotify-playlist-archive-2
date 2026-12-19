@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6IZDpJNxVZP.md) - [plain]
 
 > Celebrate the season with these fun tracks
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,202 likes - 100 songs - 4 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,208 likes - 100 songs - 4 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Waiting on Santa Fox](https://open.spotify.com/track/4czY2jn9eArnco6gY1BWRz) | [Disney Junior](https://open.spotify.com/artist/2mo58TszPz2XVmsp1IZt0H), [Ozzy Fox](https://open.spotify.com/artist/1YzwZ87k1mqvNAhrCtSO1i) | [Disney Jr\. Music: Ozzy Fox \- Holiday](https://open.spotify.com/album/0NE9suHw0FVC2BN92Havhb) | 2:07 |
-| 2 | [12 Days of Christmas \(with Dr\. Seuss' The Grinch\)](https://open.spotify.com/track/0deq9cFXJkKFdIegqMaOih) | [Sesame Street](https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT), [Dr\. Seuss](https://open.spotify.com/artist/4mi47OiK1uIz0TygMvYgW2), [Dr\. Seuss' The Grinch](https://open.spotify.com/artist/4q05wtPY6EvBQfK903ITdy) | [12 Days of Christmas \(with Dr\. Seuss' The Grinch\)](https://open.spotify.com/album/37QFMpEMbSEQWgxK2KafAR) | 2:06 |
-| 3 | [Merry Christmases](https://open.spotify.com/track/5s91hk0jDrzN6aKn1hbmN8) | [SpongeBob SquarePants](https://open.spotify.com/artist/3zCAmjKyHsG7kTGsls1cfj), [Nickelodeon](https://open.spotify.com/artist/6EP1XFnygH4lAap7EsBs65) | [Merry Christmas, Mr\. Plankton](https://open.spotify.com/album/56XuV1ptDQt7PYDUbKZ1Gd) | 1:17 |
+| 2 | [Merry Christmases](https://open.spotify.com/track/5s91hk0jDrzN6aKn1hbmN8) | [SpongeBob SquarePants](https://open.spotify.com/artist/3zCAmjKyHsG7kTGsls1cfj), [Nickelodeon](https://open.spotify.com/artist/6EP1XFnygH4lAap7EsBs65) | [Merry Christmas, Mr\. Plankton](https://open.spotify.com/album/56XuV1ptDQt7PYDUbKZ1Gd) | 1:17 |
+| 3 | [It's Christmas](https://open.spotify.com/track/23qVkx6jK4B0r9n3bF1w3s) | [BlushCrunch Studio](https://open.spotify.com/artist/3reUoqshdfVhY2KXiLxiXF), [Tin Man Music](https://open.spotify.com/artist/6ZJwmVPmDIEb91zB5WTmvB) | [It's Christmas](https://open.spotify.com/album/3O3UsfkPdiQJsnrbEbA9L3) | 3:13 |
 | 4 | [All I Want for Christmas Is U](https://open.spotify.com/track/0za4kFNgYfyF989uSaMuKK) | [Sesame Street](https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT) | [A Merry Monster Christmas](https://open.spotify.com/album/7lZCf7GnjiJ4u9BmfpA6VJ) | 2:56 |
 | 5 | [Winter Wonderland](https://open.spotify.com/track/2SpDJYesIcA2xQQQ8OBrEQ) | [Mother Goose Club](https://open.spotify.com/artist/6h76MLMaPUoWVPC7VnEw86) | [Winter Wonderland](https://open.spotify.com/album/6aIUpsDNQFM7qWcfBnxoGW) | 2:03 |
 | 6 | [Five Little Reindeer Jumping On The Bed](https://open.spotify.com/track/6y81AcuyJtIOjV1Z26gN6Q) | [Lah\-Lah](https://open.spotify.com/artist/6Cmgy0JwJP82zSFZkiCNmm) | [Five Little Reindeer Jumping On The Bed](https://open.spotify.com/album/51WazgZ2uQqo2QvxZPowb4) | 2:57 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6IZDpJNxVZP.md) - [plain]
 | 99 | [Up on the Housetop](https://open.spotify.com/track/3psbuTV2kE7qTFdTDQU39w) | [Fisher\-Price](https://open.spotify.com/artist/6TjbqpZF5EKmSYlcUZULk1), [Mattel](https://open.spotify.com/artist/6HoB8dDlgkJJXl9tH1qBaY) | [Fisher\-Price Holiday Favorites](https://open.spotify.com/album/1Zb1osR7tSDPUcbh28NqaR) | 1:23 |
 | 100 | [LOCA NAVIDAD](https://open.spotify.com/track/2dVg3aNxEyDqHaj4VL7uTY) | [Picus](https://open.spotify.com/artist/2BUqEy3gCJYDKmKqV06Ojt), [Los Esquivel](https://open.spotify.com/artist/4ZdPHdArIbz2GSBXkozQYC) | [LOCA NAVIDAD](https://open.spotify.com/album/59RAxEjafry6sNP6CPw06b) | 2:36 |
 
-Snapshot ID: `AAAAABncBvK4gKMmLKPlsLXIPXb4JpIA`
+Snapshot ID: `AAAAABAtTD+UdGhgBgmqRb3hqpwfx1PX`

@@ -6,7 +6,7 @@
     "name": "Record Union",
     "url": "https://open.spotify.com/user/recordunion"
   },
-  "snapshot_id": "AAAGH6q24aq8EFTNMeTLoQr5awOB6wL7",
+  "snapshot_id": "AAAGIolckg8l8hatmcAT8xosZ2P4et3F",
   "tracks": [
     {
       "added_at": "2026-12-11 13:33:07",
@@ -139,22 +139,6 @@
     {
       "added_at": "2026-12-11 13:33:07",
       "album": {
-        "name": "Open Silent",
-        "url": "https://open.spotify.com/album/4z1b5EixMKJ7xyIJzZvbm0"
-      },
-      "artists": [
-        {
-          "name": "loveoleglove",
-          "url": "https://open.spotify.com/artist/5M8cwMyfjCKE53X3hdqzB7"
-        }
-      ],
-      "duration_ms": 277760,
-      "name": "Open Silent",
-      "url": "https://open.spotify.com/track/2PDWTjEy6jqTjRU44p8oTx"
-    },
-    {
-      "added_at": "2026-12-11 13:33:07",
-      "album": {
         "name": "CHANGE",
         "url": "https://open.spotify.com/album/62sQ6UEgVKU5sjaPXIf1wh"
       },
@@ -249,20 +233,332 @@
       "url": "https://open.spotify.com/track/5OOAG7pGGKHMtGphd3QaeD"
     },
     {
-      "added_at": "2026-12-11 13:33:07",
+      "added_at": "2026-12-18 14:35:01",
       "album": {
-        "name": "New obsession",
-        "url": "https://open.spotify.com/album/2GBKktAm548q8D49AWoi6P"
+        "name": "Koning King Kral",
+        "url": "https://open.spotify.com/album/4p34z8HUKFF5YoHZbKuTSP"
       },
       "artists": [
         {
-          "name": "Disco Cheval",
-          "url": "https://open.spotify.com/artist/2kyutTon9hl2EVm8KkQdxJ"
+          "name": "Sultan",
+          "url": "https://open.spotify.com/artist/16EQuNU6K3sGYYgd4OnEJM"
         }
       ],
-      "duration_ms": 187562,
-      "name": "New obsession",
-      "url": "https://open.spotify.com/track/056gBSf3kDGTHB6OFM6H4M"
+      "duration_ms": 180342,
+      "name": "Koning King Kral",
+      "url": "https://open.spotify.com/track/08YQ0VipkxuZCNADYNUxtM"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "G\u00f6khan Saki",
+        "url": "https://open.spotify.com/album/6ebBWJ0ljHDIQkcntaV9Xl"
+      },
+      "artists": [
+        {
+          "name": "Sultan",
+          "url": "https://open.spotify.com/artist/16EQuNU6K3sGYYgd4OnEJM"
+        }
+      ],
+      "duration_ms": 127343,
+      "name": "G\u00f6khan Saki",
+      "url": "https://open.spotify.com/track/7ssrgvLgQ1Pm7s5XsphYE6"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Plast & Digital",
+        "url": "https://open.spotify.com/album/31zGvEiOW46SqYfoUQiQ21"
+      },
+      "artists": [
+        {
+          "name": "Anel & Dirty D",
+          "url": "https://open.spotify.com/artist/5Rj4iXgZ4uPKSWYnP4XR3V"
+        }
+      ],
+      "duration_ms": 168620,
+      "name": "Plast & Digital",
+      "url": "https://open.spotify.com/track/7Gx9uspfEABjNu0Dlawsj3"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Ahneet Siat",
+        "url": "https://open.spotify.com/album/3Hdsxn5pnoV7C1jpCwbmlu"
+      },
+      "artists": [
+        {
+          "name": "Jumal X10 Lavis",
+          "url": "https://open.spotify.com/artist/6lHf0qmlpXJdpRxaB9tuPG"
+        }
+      ],
+      "duration_ms": 172602,
+      "name": "Ahneet Siat",
+      "url": "https://open.spotify.com/track/08dYX1q0JNoa0q0Mg0KGrr"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Down",
+        "url": "https://open.spotify.com/album/5410YSStauk4PNVOV5XwSh"
+      },
+      "artists": [
+        {
+          "name": "Zini",
+          "url": "https://open.spotify.com/artist/0jy5KbYexv9k3zx2KWxXYQ"
+        },
+        {
+          "name": "M\u00e5rten Hillbom",
+          "url": "https://open.spotify.com/artist/7hHoxsJGkv8HorH0MTjoxH"
+        },
+        {
+          "name": "Muaz Ceyhan",
+          "url": "https://open.spotify.com/artist/1xlRrEXSQPhtLjFuQIF47p"
+        }
+      ],
+      "duration_ms": 284765,
+      "name": "Down",
+      "url": "https://open.spotify.com/track/36pv3Obh4QzOuh3ZinGrcC"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Vad Var Det Jag Sa",
+        "url": "https://open.spotify.com/album/6TJ8QPTS1RgyjzCbapipHc"
+      },
+      "artists": [
+        {
+          "name": "SandraZ",
+          "url": "https://open.spotify.com/artist/4t3HuHAltuxdqcV9GWTsYR"
+        }
+      ],
+      "duration_ms": 200026,
+      "name": "Vad Var Det Jag Sa",
+      "url": "https://open.spotify.com/track/4off4Y3VCrsxrpPjfnRY9l"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "The Days We Walked Together",
+        "url": "https://open.spotify.com/album/7hBiM0kzNYWu7qTlXFfKby"
+      },
+      "artists": [
+        {
+          "name": "Martin Karlsson",
+          "url": "https://open.spotify.com/artist/0c561F7dseNGfrfxJgm6Ff"
+        },
+        {
+          "name": "Wilhart",
+          "url": "https://open.spotify.com/artist/5st6rXMpN43v5CU0qAPA79"
+        }
+      ],
+      "duration_ms": 177598,
+      "name": "The Days We Walked Together",
+      "url": "https://open.spotify.com/track/4ss1vU54E44aSSf6yqSM6s"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Backlit",
+        "url": "https://open.spotify.com/album/0nBb1yZGYUlOhh3ATHzuzX"
+      },
+      "artists": [
+        {
+          "name": "Guru Griff",
+          "url": "https://open.spotify.com/artist/5Z5xacWm71NpXvZwLJf2B8"
+        },
+        {
+          "name": "bird boi",
+          "url": "https://open.spotify.com/artist/7zn47MP2c6M3utFSQDwpgJ"
+        }
+      ],
+      "duration_ms": 122500,
+      "name": "Backlit",
+      "url": "https://open.spotify.com/track/3UdftRvQZUmQtk0tczgvGF"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Start This Way",
+        "url": "https://open.spotify.com/album/3ajQtWkSoGAlJCNRYYLppo"
+      },
+      "artists": [
+        {
+          "name": "Henry Reffanto",
+          "url": "https://open.spotify.com/artist/2TajvQo5B8NsKbBw6UOmyZ"
+        }
+      ],
+      "duration_ms": 237449,
+      "name": "Start This Way",
+      "url": "https://open.spotify.com/track/7EJlxxA1irB5phYxX2lh90"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Sunday Paper",
+        "url": "https://open.spotify.com/album/5hjv29ZKhKPZC9mCK1hmf8"
+      },
+      "artists": [
+        {
+          "name": "The Night Parrots",
+          "url": "https://open.spotify.com/artist/1F9tpDnuGk3WaYe4AQyILo"
+        }
+      ],
+      "duration_ms": 218918,
+      "name": "Sunday Paper",
+      "url": "https://open.spotify.com/track/4QurKLoTcMLQskbJL6Gehl"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Free / End Note",
+        "url": "https://open.spotify.com/album/5wyxGyn3xF1jEDjqSwD6Ng"
+      },
+      "artists": [
+        {
+          "name": "NRG",
+          "url": "https://open.spotify.com/artist/6I9YWZZ2bUIBxrEzsnZYbn"
+        }
+      ],
+      "duration_ms": 214474,
+      "name": "Free",
+      "url": "https://open.spotify.com/track/7loDqDCBPKOpLFlsRHRqSq"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Kontrollverlust",
+        "url": "https://open.spotify.com/album/3vVbti6KlhRHgy8zwhaPjl"
+      },
+      "artists": [
+        {
+          "name": "LKE",
+          "url": "https://open.spotify.com/artist/6JBydR2Qv4jrC9AOw547rk"
+        }
+      ],
+      "duration_ms": 306086,
+      "name": "Kontrollverlust",
+      "url": "https://open.spotify.com/track/1iu6dk5Hwat2D6m3Svonk1"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Coconut Christmas",
+        "url": "https://open.spotify.com/album/5u6Jgr5uu7CSb50bzuMDmv"
+      },
+      "artists": [
+        {
+          "name": "Mango Wille",
+          "url": "https://open.spotify.com/artist/61BRh1VldCflNmwlws6HFZ"
+        }
+      ],
+      "duration_ms": 157200,
+      "name": "Coconut Christmas",
+      "url": "https://open.spotify.com/track/5sSWBB6aP3M4YcffbuJUnL"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Julen \u00e4r min",
+        "url": "https://open.spotify.com/album/17qryss7qISsfrBHBbsZdl"
+      },
+      "artists": [
+        {
+          "name": "Magnus Betn\u00e9r",
+          "url": "https://open.spotify.com/artist/3PAYFigM929fvratSqaAjB"
+        }
+      ],
+      "duration_ms": 116365,
+      "name": "Julen \u00e4r min",
+      "url": "https://open.spotify.com/track/2hkdj8xkoRFqJ3yq9vi9I9"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Stockholmsjul",
+        "url": "https://open.spotify.com/album/3xO1B0JfaboMd96EsW6DY0"
+      },
+      "artists": [
+        {
+          "name": "Tbaxtstan",
+          "url": "https://open.spotify.com/artist/0HhFOkZCQMSTdUJ17hy4pm"
+        },
+        {
+          "name": "Wille Crafoord",
+          "url": "https://open.spotify.com/artist/5c6gSK67nlUmsWBjCY8u7B"
+        }
+      ],
+      "duration_ms": 195562,
+      "name": "Stockholmsjul",
+      "url": "https://open.spotify.com/track/0Z9JOX0R5fkw3e9lGptsbn"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "\u03a3\u0395 \u039a\u039f\u039d\u03a4\u03a1\u0391 \u0392\u039f\u03a1\u0399\u0391",
+        "url": "https://open.spotify.com/album/7aqBeCVAGc0bgS92t5sikb"
+      },
+      "artists": [
+        {
+          "name": "Sinema",
+          "url": "https://open.spotify.com/artist/05GIHtJwLqTiTjwNojBYgr"
+        }
+      ],
+      "duration_ms": 325827,
+      "name": "\u039a\u03a5\u039c\u0391 - LIVE AT STAVROS TOU NOTOU",
+      "url": "https://open.spotify.com/track/2UatzRXidIzP8t9DIPwmee"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Mik\u00e4\u00e4n Ei Oo Pyh\u00e4\u00e4",
+        "url": "https://open.spotify.com/album/5ro3lyk9DeVAuWQTvFqxAW"
+      },
+      "artists": [
+        {
+          "name": "OG Ulla-Maija",
+          "url": "https://open.spotify.com/artist/0OYspJRShx3Yx7QIykOJgq"
+        },
+        {
+          "name": "Miquminad",
+          "url": "https://open.spotify.com/artist/0h2Psgc7oQbWdvGCJrq2ew"
+        }
+      ],
+      "duration_ms": 195526,
+      "name": "Mik\u00e4\u00e4n Ei Oo Pyh\u00e4\u00e4",
+      "url": "https://open.spotify.com/track/6aG8SA2IdR93NJpluZ3YpL"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "Looking Back On Today",
+        "url": "https://open.spotify.com/album/4rVGBdCl4EgPa8PerlimdS"
+      },
+      "artists": [
+        {
+          "name": "Elliot Minor",
+          "url": "https://open.spotify.com/artist/2KvBmoT8NJfNCXZXw7Trh4"
+        }
+      ],
+      "duration_ms": 296076,
+      "name": "Looking Back On Today",
+      "url": "https://open.spotify.com/track/60MftWiXNzd2iCpbaEJEZQ"
+    },
+    {
+      "added_at": "2026-12-18 14:35:01",
+      "album": {
+        "name": "DOUBLE DARE",
+        "url": "https://open.spotify.com/album/707QMcRIDy5ic06VtG7nvv"
+      },
+      "artists": [
+        {
+          "name": "DATSKO",
+          "url": "https://open.spotify.com/artist/2b1Yc522In2BV3Q1fj2JzY"
+        }
+      ],
+      "duration_ms": 329186,
+      "name": "DOUBLE DARE",
+      "url": "https://open.spotify.com/track/35HyOY2YAOXgNYNWg69rcG"
     }
   ],
   "unique_name": "Independent Music Friday",

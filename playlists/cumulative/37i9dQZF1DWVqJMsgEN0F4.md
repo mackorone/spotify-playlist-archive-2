@@ -2,7 +2,7 @@
 
 ### [ALT NOW](https://open.spotify.com/playlist/37i9dQZF1DWVqJMsgEN0F4)
 
-> Imagine Dragons along with the hottest alternative songs right now.
+> Justice along with the hottest alternative songs right now.
 
 1,248 songs - 2 day 23 hr 28 min
 

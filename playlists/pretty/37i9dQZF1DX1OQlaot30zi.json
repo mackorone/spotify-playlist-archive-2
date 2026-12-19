@@ -1,6 +1,6 @@
 {
   "description": "Sempre aggiornata \ud83d\ude08 Con nuovi brani di G. Mineiro, Salmo, VillaBanks e tanti altri.",
-  "num_followers": 56460,
+  "num_followers": 56481,
   "original_name": "Novit\u00e0 Rap Italiano",
   "owner": {
     "name": "Spotify",
@@ -42,10 +42,14 @@
         {
           "name": "Salmo",
           "url": "https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW"
+        },
+        {
+          "name": "LE CARIE",
+          "url": "https://open.spotify.com/artist/2A8udj5MEQyHsfVJjXmukj"
         }
       ],
       "duration_ms": 166000,
-      "name": "SKHATE",
+      "name": "SKHATE (feat. LE CARIE)",
       "url": "https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe"
     },
     {
@@ -346,6 +350,10 @@
         {
           "name": "Whizy",
           "url": "https://open.spotify.com/artist/5Cb508kGFzNJvPDsu9KgP2"
+        },
+        {
+          "name": "Yung Snapp",
+          "url": "https://open.spotify.com/artist/4y5lvMadZv6NAv8RgcCRem"
         }
       ],
       "duration_ms": 148656,

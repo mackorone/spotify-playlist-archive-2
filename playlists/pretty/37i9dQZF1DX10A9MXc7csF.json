@@ -1,13 +1,49 @@
 {
-  "description": "The new school of M\u00fasica Mexicana. Janeth Valenzuela \ud83d\udcf8",
-  "num_followers": 200228,
+  "description": "The new school of M\u00fasica Mexicana. LENCHO, El Rabbanito \ud83d\udcf8",
+  "num_followers": 200262,
   "original_name": "M\u00fasica Mexicana Rising",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAt9DMrahC+9Alg3fOgBUWzo3WNg",
+  "snapshot_id": "AAAAAF/EH1b+qNrn8asC3+R82rhD0FgJ",
   "tracks": [
+    {
+      "added_at": "2026-12-18 06:00:16",
+      "album": {
+        "name": "Sick Love",
+        "url": "https://open.spotify.com/album/76T6Scg2yV9Egi6AfOnSq5"
+      },
+      "artists": [
+        {
+          "name": "LENCHO",
+          "url": "https://open.spotify.com/artist/34pmYm95tyjrnk8Cbj6nFo"
+        },
+        {
+          "name": "El Rabbanito",
+          "url": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
+        }
+      ],
+      "duration_ms": 162236,
+      "name": "Sick Love",
+      "url": "https://open.spotify.com/track/1XtW7pCsLapqLameQLmZjL"
+    },
+    {
+      "added_at": "2026-12-18 06:00:16",
+      "album": {
+        "name": "Le Dije Carnal",
+        "url": "https://open.spotify.com/album/7bdfz6CVux7Kow0VbjXlyh"
+      },
+      "artists": [
+        {
+          "name": "Eley Romero",
+          "url": "https://open.spotify.com/artist/59LngyBMq7f3sseWJKSLdl"
+        }
+      ],
+      "duration_ms": 117093,
+      "name": "Le Dije Carnal",
+      "url": "https://open.spotify.com/track/0x0rnemZxGCcxcwZmyDtv2"
+    },
     {
       "added_at": "2026-12-11 06:00:38",
       "album": {
@@ -23,6 +59,58 @@
       "duration_ms": 273043,
       "name": "La Orden Ya Viene de Arriba - En Vivo",
       "url": "https://open.spotify.com/track/2c4BjQj8L75S6UAqRNXf1F"
+    },
+    {
+      "added_at": "2026-12-18 06:00:16",
+      "album": {
+        "name": "Gala.",
+        "url": "https://open.spotify.com/album/3vmX6TQZQuaWeMUS2AU7rn"
+      },
+      "artists": [
+        {
+          "name": "Linea Personal",
+          "url": "https://open.spotify.com/artist/5Bb18koIu6bYuvZWzYKkLJ"
+        }
+      ],
+      "duration_ms": 151760,
+      "name": "Gala.",
+      "url": "https://open.spotify.com/track/5HSMMMRoLl7G86KP1syXnn"
+    },
+    {
+      "added_at": "2026-12-18 06:00:16",
+      "album": {
+        "name": "Ronaldo",
+        "url": "https://open.spotify.com/album/2gPTazwkEnxBgQ8En1bOJq"
+      },
+      "artists": [
+        {
+          "name": "miguel cornejo",
+          "url": "https://open.spotify.com/artist/67s0oOKE73W45e5UawllhS"
+        },
+        {
+          "name": "Alfonso Mu\u00f1oz",
+          "url": "https://open.spotify.com/artist/0PQgqflwYTFSjgRG9hBxUT"
+        }
+      ],
+      "duration_ms": 186201,
+      "name": "Ronaldo",
+      "url": "https://open.spotify.com/track/7zgW5r00xaZwgXDnKX3SVP"
+    },
+    {
+      "added_at": "2026-12-18 06:00:16",
+      "album": {
+        "name": "Full Black",
+        "url": "https://open.spotify.com/album/15Ss0THnkliClL90VKrmoc"
+      },
+      "artists": [
+        {
+          "name": "Los Juniors de La Monta\u00f1a",
+          "url": "https://open.spotify.com/artist/304T5qiPITdwBthiURWORg"
+        }
+      ],
+      "duration_ms": 142762,
+      "name": "Full Black",
+      "url": "https://open.spotify.com/track/1fbvRAgQ29skcEHnLo1xHJ"
     },
     {
       "added_at": "2026-12-11 06:00:38",

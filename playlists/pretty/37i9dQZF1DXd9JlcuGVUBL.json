@@ -1,12 +1,12 @@
 {
   "description": "Die beste country musiek. Omslag: Cordelia en Chris Else",
-  "num_followers": 45503,
+  "num_followers": 45520,
   "original_name": "Country Musiek",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHMMXMgKr3ZVkEk/iuKIFnuQFCoG",
+  "snapshot_id": "AAAAAGdpvJInYfpx9mj3aCmKBzsVI/UC",
   "tracks": [
     {
       "added_at": "2026-12-11 05:48:36",
@@ -853,20 +853,20 @@
       "url": "https://open.spotify.com/track/0dXPW8HPmTl4oIGkshXo9F"
     },
     {
-      "added_at": "2026-08-27 22:01:31",
+      "added_at": "2026-04-17 10:59:38",
       "album": {
-        "name": "Choosin' Texas",
-        "url": "https://open.spotify.com/album/5ulLgaXSGELJRGFsO8p2pZ"
+        "name": "Options",
+        "url": "https://open.spotify.com/album/20aeq6HnVyERNhHNw9GD04"
       },
       "artists": [
         {
-          "name": "Ella Langley",
-          "url": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
+          "name": "Cameron Whitcomb",
+          "url": "https://open.spotify.com/artist/6dhXvR5MsnlwYguRuqoapR"
         }
       ],
-      "duration_ms": 421269,
-      "name": "Choosin' Texas",
-      "url": "https://open.spotify.com/track/61oXWlM80pXSYi17C7tzvL"
+      "duration_ms": 169331,
+      "name": "Options",
+      "url": "https://open.spotify.com/track/5CKp1RqaCeUYDGqo14KMfU"
     }
   ],
   "unique_name": "Country Musiek",

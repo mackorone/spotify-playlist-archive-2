@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-09",
-  "description": "Las canciones de pop m\u00e1s exitosas en M\u00e9xico. DANNA en portada.\n",
+  "description": "Las canciones de pop m\u00e1s exitosas en M\u00e9xico. Neton Vega, Michelle G\u00f3mez en portada.\n",
   "name": "S\u00f3lo Pop",
   "tracks": [
     {
@@ -872,7 +872,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 191107,
       "name": "AGUA",
       "url": "https://open.spotify.com/track/5UIyNcyxW33PXKyf86GJW9"
@@ -6365,6 +6365,28 @@
     },
     {
       "album": {
+        "name": "El Gato (From the Motion Picture \"Campe\u00f3n Gabacho\")",
+        "url": "https://open.spotify.com/album/4adDYf0iZlS4TvxbVlX4Gu"
+      },
+      "artists": [
+        {
+          "name": "Anitta",
+          "url": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
+        },
+        {
+          "name": "Campe\u00f3n Gabacho",
+          "url": "https://open.spotify.com/artist/16rslKKMSg1vZmr42ojqaV"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125962,
+      "name": "El Gato - From the Motion Picture \"Campe\u00f3n Gabacho\"",
+      "url": "https://open.spotify.com/track/6j8lioDniktqfVWEuYJukK"
+    },
+    {
+      "album": {
         "name": "EL HECHIZO",
         "url": "https://open.spotify.com/album/7cWrHFNgZmtltUv0ZW0BNE"
       },
@@ -8735,6 +8757,28 @@
     },
     {
       "album": {
+        "name": "INSTA FAMOSA \"La Bonita & La Placosa\"",
+        "url": "https://open.spotify.com/album/72ycP9LMvD7jQSNigraG7i"
+      },
+      "artists": [
+        {
+          "name": "Neton Vega",
+          "url": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
+        },
+        {
+          "name": "Michelle Gomez",
+          "url": "https://open.spotify.com/artist/5nh2kyPugIVie3VAvwb0rL"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217263,
+      "name": "INSTA FAMOSA \"La Bonita & La Placosa\"",
+      "url": "https://open.spotify.com/track/4AZjgfQFy3wv26rVlatofo"
+    },
+    {
+      "album": {
         "name": "Istanbul",
         "url": "https://open.spotify.com/album/3ABBjz0LWeVcKhAuQMkJBE"
       },
@@ -8928,7 +8972,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 189500,
       "name": "Karaoke!",
       "url": "https://open.spotify.com/track/0fUf47UOGN00OjJGSfyQiD"
@@ -11931,6 +11975,28 @@
     },
     {
       "album": {
+        "name": "Mejor Hotel",
+        "url": "https://open.spotify.com/album/5Y0N4CEIj93qbJTiuhOcK2"
+      },
+      "artists": [
+        {
+          "name": "Joaquin Medina",
+          "url": "https://open.spotify.com/artist/6bpv92ES2Vcv2OKA3DAhgw"
+        },
+        {
+          "name": "Micro TDH",
+          "url": "https://open.spotify.com/artist/1aWJsBQa67l72j1VT3D6Ow"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195000,
+      "name": "Mejor Hotel",
+      "url": "https://open.spotify.com/track/2sALZCytn8IqQK4eMvkNqH"
+    },
+    {
+      "album": {
         "name": "Mejor Sola",
         "url": "https://open.spotify.com/album/3TI2wvsbQINrmuV5CIXwWH"
       },
@@ -14308,7 +14374,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 184666,
       "name": "ORIGAMI - &TEAM",
       "url": "https://open.spotify.com/track/7ryS70o9gUeHXAwsEAQIQv"

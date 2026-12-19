@@ -1621,6 +1621,24 @@
     },
     {
       "album": {
+        "name": "CHIKITITA",
+        "url": "https://open.spotify.com/album/5loSFMvlahXOjmso009Bnb"
+      },
+      "artists": [
+        {
+          "name": "Koora",
+          "url": "https://open.spotify.com/artist/3mWID7rld1CKPADQLJnqQI"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130000,
+      "name": "CHIKITITA",
+      "url": "https://open.spotify.com/track/1D6ZvB1xDNOmSiYKHLpSTH"
+    },
+    {
+      "album": {
         "name": "Chimbiando",
         "url": "https://open.spotify.com/album/7crWoBYWALhKVmqFF3Bx22"
       },

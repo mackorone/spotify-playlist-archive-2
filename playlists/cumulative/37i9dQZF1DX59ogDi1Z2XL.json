@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-10",
-  "description": "The coldest sounds in hip-hop, coming out of Canada. Cover: AR Paisley & Jay Trak",
+  "description": "The coldest sounds in hip-hop, coming out of Canada. Cover: Smiley",
   "name": "Northern Bars",
   "tracks": [
     {
@@ -4550,7 +4550,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 155294,
       "name": "Bang Out",
       "url": "https://open.spotify.com/track/6cCIqNjA6TMGMDHPSBpY6L"
@@ -9268,7 +9268,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 142978,
       "name": "Cloudy",
       "url": "https://open.spotify.com/track/0V9P1WUSa9micxwaWueiOS"
@@ -10167,6 +10167,32 @@
     },
     {
       "album": {
+        "name": "Cross Border",
+        "url": "https://open.spotify.com/album/3q7sZNO5oJJxqu4US6dzWb"
+      },
+      "artists": [
+        {
+          "name": "448 Brad",
+          "url": "https://open.spotify.com/artist/1ZXapzLBq55qvL2yFEgfST"
+        },
+        {
+          "name": "38 Spesh",
+          "url": "https://open.spotify.com/artist/32cT1WQRSDg4xsReG7eqyT"
+        },
+        {
+          "name": "Daniel Son",
+          "url": "https://open.spotify.com/artist/6Hrq57am01Bxyp89bUWqFF"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130909,
+      "name": "Cross Border",
+      "url": "https://open.spotify.com/track/2X8lUCYCQ3xvfs0h8qNHLJ"
+    },
+    {
+      "album": {
         "name": "CROSS ME, CROSSED OUT",
         "url": "https://open.spotify.com/album/35swiQ4Bk1HwtKmORy9TAa"
       },
@@ -11014,6 +11040,24 @@
       "duration_ms": 201768,
       "name": "DerekFisher",
       "url": "https://open.spotify.com/track/0PvO963e79vKYyC42iUDnc"
+    },
+    {
+      "album": {
+        "name": "Des mouchoirs et des violons",
+        "url": "https://open.spotify.com/album/1V1CkE7UyNgPaISmV9IAnQ"
+      },
+      "artists": [
+        {
+          "name": "Lost",
+          "url": "https://open.spotify.com/artist/5Pd7zqwUqC1INMJAT2Df7b"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150156,
+      "name": "Des mouchoirs et des violons",
+      "url": "https://open.spotify.com/track/3xtCqBkPYgR2f3Ig2257GI"
     },
     {
       "album": {
@@ -16077,6 +16121,24 @@
     },
     {
       "album": {
+        "name": "The Waterfront",
+        "url": "https://open.spotify.com/album/3HFw8igJUR038coT0qQgma"
+      },
+      "artists": [
+        {
+          "name": "Evil Ebenezer",
+          "url": "https://open.spotify.com/artist/1E1u1P7Fse6SKnETGdo6XK"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151321,
+      "name": "French Connection",
+      "url": "https://open.spotify.com/track/2vCCRPpaOer5kL7I2EROGg"
+    },
+    {
+      "album": {
         "name": "French River",
         "url": "https://open.spotify.com/album/4kEeJ5rWgwlX3iJZyFXveP"
       },
@@ -17740,7 +17802,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 187500,
       "name": "Good Karma",
       "url": "https://open.spotify.com/track/3mPIT4FDXOIYDFmDLV9WAP"
@@ -25436,7 +25498,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 123839,
       "name": "Maestro",
       "url": "https://open.spotify.com/track/2kjF4yjx8nhxlokjA5nUq4"
@@ -27504,10 +27566,28 @@
       ],
       "date_added": "2025-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 165789,
       "name": "MR RECOUP",
       "url": "https://open.spotify.com/track/38iBHQloAVZNpKsFVU8aAd"
+    },
+    {
+      "album": {
+        "name": "Mr. Get Back",
+        "url": "https://open.spotify.com/album/5H78iXVF3b4Gn8FBFX0zNL"
+      },
+      "artists": [
+        {
+          "name": "SonReal",
+          "url": "https://open.spotify.com/artist/2OlZK0VIzr7wQYSrj9bOvF"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160457,
+      "name": "Mr. Get Back",
+      "url": "https://open.spotify.com/track/76h4W3NFcOnqijc4meN1BZ"
     },
     {
       "album": {
@@ -33309,6 +33389,24 @@
     },
     {
       "album": {
+        "name": "Polaris",
+        "url": "https://open.spotify.com/album/6MrvmdXjMhZQn97pTx5zXJ"
+      },
+      "artists": [
+        {
+          "name": "Quake Matthews",
+          "url": "https://open.spotify.com/artist/2I2GpkVOATiTrXSXCafxvO"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138795,
+      "name": "Polaris",
+      "url": "https://open.spotify.com/track/6lzHJHAq6ThTHI4gt5pngG"
+    },
+    {
+      "album": {
         "name": "Polaroid",
         "url": "https://open.spotify.com/album/61ONDrW4ZxgajZrXRioYdq"
       },
@@ -33890,7 +33988,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 155633,
       "name": "Pressure & Pain",
       "url": "https://open.spotify.com/track/4CfTBnpsFXvTtwOdmmwIAp"
@@ -36939,6 +37037,28 @@
     },
     {
       "album": {
+        "name": "Sorry's Not Enough",
+        "url": "https://open.spotify.com/album/3pcMYKy1yiQJsNoUj959hz"
+      },
+      "artists": [
+        {
+          "name": "Burna Bandz",
+          "url": "https://open.spotify.com/artist/6wyGyjn9ixZDXBwcapqapJ"
+        },
+        {
+          "name": "Pressa",
+          "url": "https://open.spotify.com/artist/5olrQpDroHT7sjmYWMLivy"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170975,
+      "name": "Same Time",
+      "url": "https://open.spotify.com/track/0jHrKx14p7IeFOvUUcMrE9"
+    },
+    {
+      "album": {
         "name": "Sandalwood",
         "url": "https://open.spotify.com/album/7v60jZzWXx878gXxpp1r7q"
       },
@@ -39310,6 +39430,28 @@
       "duration_ms": 103985,
       "name": "Stash",
       "url": "https://open.spotify.com/track/5UFhsTLoUugjkO7LHDTWvu"
+    },
+    {
+      "album": {
+        "name": "Stash Box",
+        "url": "https://open.spotify.com/album/4EqfRE5i2mX5svRCiZgrDZ"
+      },
+      "artists": [
+        {
+          "name": "Smiley",
+          "url": "https://open.spotify.com/artist/6jeg7JBX9J9097esK752iR"
+        },
+        {
+          "name": "Savv4x",
+          "url": "https://open.spotify.com/artist/6ljuVTdHjv6rz6QLiNXg2r"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195840,
+      "name": "Stash Box",
+      "url": "https://open.spotify.com/track/1rHphPG2cyC1EqdwvvB7iD"
     },
     {
       "album": {

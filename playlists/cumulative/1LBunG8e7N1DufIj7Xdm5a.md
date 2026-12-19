@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,579 songs - 13 day 0 hr 17 min
+5,582 songs - 13 day 0 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2510,6 +2510,7 @@
 | [Jamás](https://open.spotify.com/track/0ScrUVrcTYIZijbqDZ3CJE) | [Camilo Sesto](https://open.spotify.com/artist/2Cy7KBSkqu7otJfuMTWT7Y) | [Amor Libre](https://open.spotify.com/album/2EKOijjOeD2UQ9gXAp1xF8) | 3:24 | 2026-11-03 |  |
 | [Janis fuori dalla macchina \- Redux](https://open.spotify.com/track/4i5TmDIA93OG2meBrNUdTY) | [Lorenzo Boggi](https://open.spotify.com/artist/5jhfzAWUaa3U9TLFsCHSa3) | [Ammazzati!](https://open.spotify.com/album/0spAYAbHznwRh79gPS9fPu) | 5:57 | 2025-09-16 |  |
 | [Japanese](https://open.spotify.com/track/6yS6RxFQO2ZifnjxxUPKC1) | [Oxdead](https://open.spotify.com/artist/5d7wjK3C2HChu5FT0UwtTv) | [M.I.A](https://open.spotify.com/album/5QhTvdYyeFXWGdgCCScKQu) | 2:16 | 2026-01-17 |  |
+| [Je m'en fous](https://open.spotify.com/track/1SPKyhwzomQMePyAa1wTz2) | [ANGELO](https://open.spotify.com/artist/6TDcDHUYcKAmqdabRHToIG) | [Je m'en fous](https://open.spotify.com/album/6vpICETgp57a0HbzAfAFlT) | 4:19 | 2026-12-18 |  |
 | [Je so funk, tu no](https://open.spotify.com/track/5pcpinHpX2y7oa2sBhUAI9) | [Nidio Casorcio](https://open.spotify.com/artist/2XZ6iL4cbs8XYRXSVq5sSL), [the Afragola Dance Orchestra](https://open.spotify.com/artist/5J5k8zMH0Ny8ikFur9k0BT) | [Je so funk, tu no](https://open.spotify.com/album/43himZTmQIgZgMJeKjuvmN) | 3:03 | 2025-06-25 |  |
 | [Jeje](https://open.spotify.com/track/77z31h4jZ0dQkUeGzMbsgA) | [Bleczzy](https://open.spotify.com/artist/3V8QLnG4DKXxh042fz7wZJ) | [Jeje](https://open.spotify.com/album/1OyG3NuEgccSUkIuviNZTa) | 3:30 | 2025-06-04 |  |
 | [Jeje](https://open.spotify.com/track/1z8ZBV2GCabNrvszLNCTmn) | [Edson Rano](https://open.spotify.com/artist/0VDMBcRWv0KoUaVbhWA00a) | [Enemy Or Friend](https://open.spotify.com/album/0gcf2Qf2lppiQ8MivTQenZ) | 3:06 | 2025-06-05 |  |
@@ -2765,6 +2766,7 @@
 | [Like The Dragonflies](https://open.spotify.com/track/6wupREgOCQGRn6TUdAaw7e) | [AnnoLuce](https://open.spotify.com/artist/0RAepJjLAqVtjFtufCgL3A), [Mat Neumann](https://open.spotify.com/artist/6Ewb0KHn0X3JkieRDGBTYn) | [Like The Dragonflies](https://open.spotify.com/album/2NJ28PGU3y3gwyzF4YJzRj) | 4:08 | 2025-06-06 |  |
 | [Linger \- Remastered 2026](https://open.spotify.com/track/1WYrTfvKjQYaYfVziGG1ET) | [The Cranberries](https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9) | [Everybody Else Is Doing It, So Why Can't We? \(Remastered 2026\)](https://open.spotify.com/album/4xIcI1EC3MoCNZWkhMjShN) | 4:34 | 2026-11-03 |  |
 | [Liquido](https://open.spotify.com/track/0s2F4Ier4llM9eBIeAUjpx) | [Sono](https://open.spotify.com/artist/4I9E7P0A63ze5UdhH43gpK) | [Liquido](https://open.spotify.com/album/3b9OWypa3OURckhAqUrHQd) | 3:34 | 2025-05-27 |  |
+| [Lise](https://open.spotify.com/track/56T0eHmjOAWEMAgr7Dltej) | [The Poisoners](https://open.spotify.com/artist/5RfzwapHjOVV5qPkPWgilR) | [The Poisoners](https://open.spotify.com/album/5CoXFKJlRmSIs1HPrAJSFb) | 3:40 | 2026-12-18 |  |
 | [Listen](https://open.spotify.com/track/3xXLoMwMlHayghrTphzWuv) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Addictive Pop](https://open.spotify.com/album/31BLqQI2Fuq0nTlBzmDUx4) | 3:35 | 2025-09-18 |  |
 | [Listen \(another\)](https://open.spotify.com/track/335euGRa8JKZ0YftY8ThNJ) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Addictive Pop](https://open.spotify.com/album/31BLqQI2Fuq0nTlBzmDUx4) | 3:29 | 2025-09-18 |  |
 | [Listen Again](https://open.spotify.com/track/7Hj0rhYTDCZNAnfvmVxkYv) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Addictive Pop](https://open.spotify.com/album/31BLqQI2Fuq0nTlBzmDUx4) | 2:25 | 2025-09-18 |  |
@@ -3088,6 +3090,7 @@
 | [Mine \- Remix](https://open.spotify.com/track/5lHd35yEPJJ9txb2o5op0T) | [DayEyez](https://open.spotify.com/artist/1aQedVQXAyjHdMzJbCUeAG), [Shaun Dayman](https://open.spotify.com/artist/33U4wuMpmtGxKKsSfXJIpU) | [Mine \(Remix\)](https://open.spotify.com/album/3m3kr2jwqEEcgt9k5W68Pl) | 4:08 | 2025-07-26 |  |
 | [Minha Canção Vai Te Tocar](https://open.spotify.com/track/2DNdccmDGY4UUtXSeOhbBN) | [Thiago Barba](https://open.spotify.com/artist/08IHljRCkTZ3v2X65B1U5I) | [Dueto](https://open.spotify.com/album/6od0qOZJPuGeXp1Bi5y3vX) | 4:29 | 2025-05-04 |  |
 | [Minha Terra, Minha Herança](https://open.spotify.com/track/58XddiyL6PEqeB6LqrDhaJ) | [Akayama João](https://open.spotify.com/artist/3ElN1hJYpFJ3hPwu5tVLDZ) | [Minha Terra, Minha Herança](https://open.spotify.com/album/6W78otyKyrKrnKEDODEthI) | 3:14 | 2026-10-25 |  |
+| [Minha vida não é de ninguém](https://open.spotify.com/track/59iexdWNVCcLxYvO3qetAA) | [Hugo Zenaro](https://open.spotify.com/artist/08wUYKhjmWs3t0YfxW9tKW) | [Minha vida não é de ninguém](https://open.spotify.com/album/37ujcICbjsUMPIqJJ333lE) | 2:56 | 2026-12-18 |  |
 | [Minor](https://open.spotify.com/track/2hUFTMMDBg1aFcB4WTOyeH) | [Halera](https://open.spotify.com/artist/7xPzY5l1ihZL1BgCxHIFvJ) | [Minor](https://open.spotify.com/album/4pVvmobCRUtv2W3oLtENZ7) | 4:49 | 2026-07-29 |  |
 | [Minor \- Instrumental](https://open.spotify.com/track/4iueX3n23phxmUct2zEHgL) | [Halera](https://open.spotify.com/artist/7xPzY5l1ihZL1BgCxHIFvJ) | [Minor](https://open.spotify.com/album/4pVvmobCRUtv2W3oLtENZ7) | 4:49 | 2026-07-29 |  |
 | [MIRACOLO \(RIP\)](https://open.spotify.com/track/39I8mcs3nMG7ctWyk3GM70) | [Maximilian](https://open.spotify.com/artist/2ysBLiVHbTXWPcYXNE9U4m) | [RAGIONE e SENTIMENTO](https://open.spotify.com/album/70wL7Os7BJR41xUZtpKbWv) | 3:10 | 2026-02-13 |  |

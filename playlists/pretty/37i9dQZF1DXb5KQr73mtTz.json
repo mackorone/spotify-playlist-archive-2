@@ -1,6 +1,6 @@
 {
   "description": "\uc774\ubcc4, \uc2ac\ud514, \uacf5\ud5c8\ud568. \ub098\uc758 \uc6b0\uc6b8\uc5d0 \uacf5\uac10\ud574\ubcf4\uc138\uc694",
-  "num_followers": 22702,
+  "num_followers": 22713,
   "original_name": "\ub098\uc758 \uc6b0\uc6b8\uc740, (K-Pop Sad Songs)",
   "owner": {
     "name": "Spotify",
@@ -619,6 +619,22 @@
     {
       "added_at": "2026-09-22 14:14:58",
       "album": {
+        "name": "Once again OST Part 1",
+        "url": "https://open.spotify.com/album/23T8IExqplmEeLrmNhXpQR"
+      },
+      "artists": [
+        {
+          "name": "Park Boram",
+          "url": "https://open.spotify.com/artist/6tvrEIVX5eKJlipdzt11wi"
+        }
+      ],
+      "duration_ms": 216830,
+      "name": "Let`s never meet again",
+      "url": "https://open.spotify.com/track/1ds0NS97ocY31n1PSE1DUT"
+    },
+    {
+      "added_at": "2026-09-22 14:14:58",
+      "album": {
         "name": "Phantom Pain",
         "url": "https://open.spotify.com/album/1UHtWE0ml91fMJkFHfsupS"
       },
@@ -683,22 +699,6 @@
     {
       "added_at": "2026-09-22 14:14:58",
       "album": {
-        "name": "O",
-        "url": "https://open.spotify.com/album/42k8JWt7Czu6cLEevU2bus"
-      },
-      "artists": [
-        {
-          "name": "YUJU",
-          "url": "https://open.spotify.com/artist/7Bu0r4MCDX3sbhcFD5IXyx"
-        }
-      ],
-      "duration_ms": 217040,
-      "name": "Without U",
-      "url": "https://open.spotify.com/track/6uy6OjdR33a74DfkaJ8Ar1"
-    },
-    {
-      "added_at": "2026-09-22 14:14:58",
-      "album": {
         "name": "Still Here",
         "url": "https://open.spotify.com/album/1vhPhbQYVSAuDI8ZKsG0VU"
       },
@@ -715,18 +715,18 @@
     {
       "added_at": "2026-09-22 14:14:58",
       "album": {
-        "name": "Once again OST Part 1",
-        "url": "https://open.spotify.com/album/23T8IExqplmEeLrmNhXpQR"
+        "name": "O",
+        "url": "https://open.spotify.com/album/42k8JWt7Czu6cLEevU2bus"
       },
       "artists": [
         {
-          "name": "Park Boram",
-          "url": "https://open.spotify.com/artist/6tvrEIVX5eKJlipdzt11wi"
+          "name": "YUJU",
+          "url": "https://open.spotify.com/artist/7Bu0r4MCDX3sbhcFD5IXyx"
         }
       ],
-      "duration_ms": 216830,
-      "name": "Let`s never meet again",
-      "url": "https://open.spotify.com/track/1ds0NS97ocY31n1PSE1DUT"
+      "duration_ms": 217040,
+      "name": "Without U",
+      "url": "https://open.spotify.com/track/6uy6OjdR33a74DfkaJ8Ar1"
     },
     {
       "added_at": "2026-09-22 14:14:58",

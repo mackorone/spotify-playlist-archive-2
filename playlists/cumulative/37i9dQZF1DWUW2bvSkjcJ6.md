@@ -4,7 +4,7 @@
 
 > Neue Musik von SYML, Haftbefehl, LACAZETTE, Juju, David Guetta, Anna Grey & vielen mehr!
 
-11,668 songs - 23 day 19 hr 29 min
+11,669 songs - 23 day 19 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2988,6 +2988,7 @@
 | [EiNEN LETZTEN ZUG](https://open.spotify.com/track/78xsYshIMSJjwjXbV2bAv7) | [FiNCH](https://open.spotify.com/artist/1ZyqnbV7Brg5LgyS4EZCUD) | [EiNEN LETZTEN ZUG](https://open.spotify.com/album/3rTJl7Y2tNfJEwZf4SE5Lp) | 2:35 | 2024-11-14 | 2024-11-22 |
 | [Einer liebt immer mehr](https://open.spotify.com/track/2rMbK64Aj3meR2alB9vt8b) | [SANITO](https://open.spotify.com/artist/45vHPR6n5JrfHQusM0zbT2), [Fabian Wegerer](https://open.spotify.com/artist/3O6oippEBKDR0OJDo6O1cZ) | [Einer liebt immer mehr](https://open.spotify.com/album/7DbdSd2anwbRHx1F5Igkm4) | 2:01 | 2025-12-11 | 2025-12-19 |
 | [Eines Tages](https://open.spotify.com/track/4WmLIItdA3c9WZdyJMc3ZZ) | [Carlo5](https://open.spotify.com/artist/1A8G3z6a78odCcAjUDaU6a) | [Eines Tages](https://open.spotify.com/album/5NS31GNoaqa6GSCu6uAb0l) | 2:51 | 2026-11-12 | 2026-11-20 |
+| [Eines Tages \(feat\. Barbara Thalheim\)](https://open.spotify.com/track/5w4D8guQhXlLYeOJrUNCq6) | [Robin Schulz](https://open.spotify.com/artist/3t5xRXzsuZmMDkQzgOX35S), [Barbara Thalheim](https://open.spotify.com/artist/2htngtPi1XmeSCYmM6hQzb) | [Eines Tages \(feat\. Barbara Thalheim\)](https://open.spotify.com/album/2qDyFaJ06YsnLmNPJPDNiO) | 2:53 | 2026-12-18 |  |
 | [Einfach Machen](https://open.spotify.com/track/49hpN42gh2aK5U1r2GFutE) | [Revolverheld](https://open.spotify.com/artist/5FYfIAuN8mV5KgVtugwfc0) | [Einfach Machen](https://open.spotify.com/album/1tkxNvFZNqw50K1zbFncLy) | 3:26 | 2024-07-04 | 2024-07-12 |
 | [Einfach Nichts](https://open.spotify.com/track/1DaQUiNLccpiUHfVmgyeR5) | [Mathea](https://open.spotify.com/artist/3r5Kc95Oz8lDc8BL9ChO7n) | [Einfach Nichts](https://open.spotify.com/album/3taHpQuD4yeFghjzdgQYTl) | 3:14 | 2026-06-04 | 2026-06-12 |
 | [Einfach sein](https://open.spotify.com/track/79ZfFZxU80HL49D6QdoaAU) | [JAS](https://open.spotify.com/artist/6z8C5UXOpIz82zLSvj1Xc9) | [Einfach sein](https://open.spotify.com/album/0309n4dzi1kqWpZwXEabae) | 2:45 | 2025-07-10 | 2025-07-18 |
@@ -7117,6 +7118,7 @@
 | [Nasser Asphalt](https://open.spotify.com/track/6UZhlIQvEUaCuonBy1Nqbh) | [Tuana](https://open.spotify.com/artist/3ZWwXDrjt9O5p1w7vxLyUv) | [Nasser Asphalt](https://open.spotify.com/album/2lOqQM0TNxtwuP3PMNJvP9) | 3:15 | 2026-02-12 | 2026-02-20 |
 | [Nasty](https://open.spotify.com/track/1sKLFVc86oelMYuXvZ4LBg) | [Kungs](https://open.spotify.com/artist/7keGfmQR4X5w0two1xKZ7d), [Channel Tres](https://open.spotify.com/artist/4cUkGQyhLFqKHBtL58HYVp) | [Nasty](https://open.spotify.com/album/06npIIgUg1GgZSK7DkKz6U) | 2:54 | 2025-11-13 | 2025-11-21 |
 | [Nasty](https://open.spotify.com/track/29FBmRrebixRofs0flcm4O) | [Leah Kate](https://open.spotify.com/artist/6oWOHAOyBUn6aJlKIPJK9r) | [Nasty](https://open.spotify.com/album/5hZdkqHIgR3kdeTFFlZ7Dj) | 2:36 | 2024-08-30 | 2024-09-06 |
+| [Natty Wine](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 3:01 | 2026-12-17 |  |
 | [Natural Blues](https://open.spotify.com/track/0YMP9iIN0kPO3kp7pnxZpB) | [Moby](https://open.spotify.com/artist/3OsRAKCvk37zwYcnzRf5XF), [BLOND:ISH](https://open.spotify.com/artist/6zsJjoCtL1WByG0VsuFWzR), [Kiko Franco](https://open.spotify.com/artist/3SNKZ8uTQoSyMsUNqNBOD2) | [Natural Blues](https://open.spotify.com/album/1Il6vUKaKu9dwdxWSvtoSC) | 2:35 | 2025-05-29 | 2025-06-06 |
 | [Natural Disaster](https://open.spotify.com/track/1GzENjFiUZL7O6jreawkQE) | [Lauren Spencer Smith](https://open.spotify.com/artist/79AyR6ATpj2LTPxfb6FX50) | [Natural Disaster](https://open.spotify.com/album/1SqQrfSJRJZKRFi2gSoYDK) | 3:02 | 2026-01-29 | 2026-02-06 |
 | [Natural Disaster](https://open.spotify.com/track/49PxAddYDPWtMY1HcHAV8B) | [Picture This](https://open.spotify.com/artist/7jLSEPYCYQ5ssWU3BICqrW) | [Parked Car Conversations \(Deluxe Edition\)](https://open.spotify.com/album/4NT4YMnOYMc29uJqQjgS1p) | 3:23 | 2024-10-03 | 2024-10-11 |
@@ -10288,7 +10290,6 @@
 | [Toyota \(2016\)](https://open.spotify.com/track/6rdy1vGWSpfPxKnHujzMmY) | [Bonez MC](https://open.spotify.com/artist/1aS5tqEs9ci5P9KD9tZWa6) | [Toyota \(2016\)](https://open.spotify.com/album/6Wq84hoViqD2GBVqqVAaQJ) | 2:39 | 2025-01-02 | 2025-01-10 |
 | [TP](https://open.spotify.com/track/3rDYrvKA6bLhp6llXm9vOd) | [KALIM](https://open.spotify.com/artist/2NJWI8byqTSqDaJRnqJY2z), [Nizi19](https://open.spotify.com/artist/2IVvZIe3P9BMuCI6h48Bjg), [CANEY030](https://open.spotify.com/artist/0ZqNAlpzFTJI4tyK4UwJE2) | [TP](https://open.spotify.com/album/32BZEkw7xTwB8zLnsm78ph) | 2:14 | 2025-01-23 | 2025-01-31 |
 | [Traces](https://open.spotify.com/track/02K9rGknqp9ZPLVCHLs2X4) | [Michael Patrick Kelly](https://open.spotify.com/artist/4OGiMt96TFUKkKWf7Imlno) | [Traces](https://open.spotify.com/album/0BY5Jbqjlr2cobJaTIScsM) | 3:20 | 2025-10-30 | 2025-11-07 |
-| [Track 3](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 0:00 | 2026-12-17 |  |
 | [Track Team](https://open.spotify.com/track/4DXaHQVSIEn6TzCvTOKJP8) | [Sydney Rose](https://open.spotify.com/artist/5vx4pDmiFDyKMhuOIgpiRv) | [Track Team](https://open.spotify.com/album/5OjS6NVhELa2DEJPenjsVL) | 3:25 | 2026-07-09 | 2026-07-17 |
 | [Trade Places](https://open.spotify.com/track/3yBI1IVune0k7Tsmcy8BVh) | [Jack Harlow](https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ) | [Monica](https://open.spotify.com/album/4TcxLc5EAuqIgYxXMD3ZES) | 3:02 | 2026-03-12 | 2026-03-20 |
 | [TRAFFIC](https://open.spotify.com/track/1v6ZinRNvDOeWgt3BHEnOb) | [THIZZY52](https://open.spotify.com/artist/1dVKBw8iMPpS1almxwIVI3) | [BLOCKKIDS](https://open.spotify.com/album/426TLSetvXiI796ITDOhU5) | 2:50 | 2026-10-08 | 2026-10-16 |

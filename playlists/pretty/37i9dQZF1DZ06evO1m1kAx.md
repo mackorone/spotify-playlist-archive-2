@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1m1kAx.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,233 likes - 50 songs - 3 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,238 likes - 50 songs - 3 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1m1kAx.md) - [plain]
 | 49 | [Open My Way](https://open.spotify.com/track/5bUa5idn7lGYFMad13Q4FO) | [Kelly Hansome](https://open.spotify.com/artist/4dqnFiVNU2LiZj2S3KkKdW), [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp) | [Open My Way](https://open.spotify.com/album/5PiIvOPKpG2mFKykk1rgRl) | 3:53 |
 | 50 | [Iworiwo](https://open.spotify.com/track/5IbJ4vB2z0OzlZFjvaPA7n) | [Larry Gaaga](https://open.spotify.com/artist/62s0EsXQNJEwy8fKZ386VU), [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp) | [Living In Bondage: Breaking Free \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/4wgSQ9eLiaPRTcChkR3FTj) | 4:02 |
 
-Snapshot ID: `ayHUgAAAAAB7ZeoNbVWMqQiVZgas4uC/`
+Snapshot ID: `ayMmAAAAAAD8p2qF8BwBmgO3g79in+fj`

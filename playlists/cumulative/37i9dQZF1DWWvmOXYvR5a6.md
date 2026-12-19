@@ -2,9 +2,9 @@
 
 ### [TrenChill K\-Hip Hop](https://open.spotify.com/playlist/37i9dQZF1DWWvmOXYvR5a6)
 
-> Trendy x Chill K\-Hip Hop\.  \(Cover: RAKUNELAMA\) \(트렌디 x 칠! 세련되고 듣기 편한 힙합음악들을 즐겨보세요.\)
+> Trendy x Chill K\-Hip Hop\.  \(Cover: OSUN\) \(트렌디 x 칠! 세련되고 듣기 편한 힙합음악들을 즐겨보세요.\)
 
-874 songs - 1 day 22 hr 24 min
+875 songs - 1 day 22 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -88,7 +88,7 @@
 | [Black Swan \(Feat\. Leellamarz, DON MALIK\)](https://open.spotify.com/track/0rG31ihx1Jurb7hzc6ixc0) | [Gist](https://open.spotify.com/artist/7MWT3sTDz6GemZla4Y5oCk), [Leellamarz](https://open.spotify.com/artist/79g2STpP2iV1xfgHuhrhX0), [DON MALIK](https://open.spotify.com/artist/1DKIdDHKHi3rIwG4UB5zLE) | [Beginning](https://open.spotify.com/album/7D1eIygExQO5kvrCWF9mf0) | 3:01 | 2022-05-05 |  |
 | [Blessin](https://open.spotify.com/track/2zGPJuadZyPGeVILObLb0o) | [NSW yoon](https://open.spotify.com/artist/6xlIFpRmRNDoVuFUqzuMFE) | [Blessin](https://open.spotify.com/album/5zOByi7iocKtWjuY8g0Q3v) | 1:53 | 2023-05-31 | 2023-06-15 |
 | [Blink \(Feat\. Reddy\) \(Prod\. PATEKO\)](https://open.spotify.com/track/1OAClVF6RGn4WhLf1dPkBD) | [snzae](https://open.spotify.com/artist/55l6wA0gGh2Y1OpE5lUYLc), [Reddy](https://open.spotify.com/artist/69H1Ooj2eBJXLTk3IEBV0v) | [Day](https://open.spotify.com/album/2j6ufwzCjQglhOc60VodiB) | 2:59 | 2022-04-01 | 2022-07-20 |
-| [bloom](https://open.spotify.com/track/7K0Fs00qKCr9TxvoiwQ0Ei) | [rosy](https://open.spotify.com/artist/30AghIfoMJrMo1YqoUkEMM) | [bloom](https://open.spotify.com/album/0KbszuWv3OmcHaresqffdy) | 2:49 | 2026-11-03 |  |
+| [bloom](https://open.spotify.com/track/7K0Fs00qKCr9TxvoiwQ0Ei) | [rosy](https://open.spotify.com/artist/30AghIfoMJrMo1YqoUkEMM) | [bloom](https://open.spotify.com/album/0KbszuWv3OmcHaresqffdy) | 2:49 | 2026-11-03 | 2026-12-19 |
 | [Blow Your Mind \(feat\. Sik\-K, Bryan Chase\)](https://open.spotify.com/track/4XdW9YaG8lXOYXswzxmuEB) | [Yorch](https://open.spotify.com/artist/5okdmXsuAKNIXebXJ5MyIl), [Sik\-K](https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn), [Bryan Chase](https://open.spotify.com/artist/0qOcjTObT75YJLbDBfSgXw) | [Blow Your Mind](https://open.spotify.com/album/1D1qNLuTQCq0jhXCrefnJ9) | 3:35 | 2026-06-05 |  |
 | [BLUE](https://open.spotify.com/track/0IPwPBdilB2M6sdr9MA5BK) | [GongGongGoo009](https://open.spotify.com/artist/1xI51JmMVnw1XVCPeA4eiY) | [BLUE](https://open.spotify.com/album/5IMgzDMHVHTihgT5DO8ure) | 2:28 | 2023-01-10 | 2023-01-26 |
 | [Blue Dream \(feat\. jeebanoff\)](https://open.spotify.com/track/1IgbfeNsJ53v3erHCPiVPd) | [Jomalxne](https://open.spotify.com/artist/6Cjo9LtMQwwLxADdvjvGpE), [HRDR](https://open.spotify.com/artist/4MnUg5KTHF78ooiHoqT0RQ), [jeebanoff](https://open.spotify.com/artist/6FK6uP46ntwU9gaQQxTlDV) | [Blue Dream \(feat\. jeebanoff\)](https://open.spotify.com/album/1MioSGyZuQ08T6vSQa6dIi) | 4:00 | 2022-04-21 | 2022-07-26 |
@@ -171,6 +171,7 @@
 | [Dangerous \(feat\. Ruf.d\)](https://open.spotify.com/track/50mWLy36Ib9tMjjd9pZSpz) | [Emetsound](https://open.spotify.com/artist/4dKJnc3oBTZWbuNQiQvFLd), [Ruf.d](https://open.spotify.com/artist/14YZN6ahjzUJWTqFYc3945) | [Dangerous \(feat\. Ruf.d\)](https://open.spotify.com/album/6HDaYXCwPtlr7i2mXJE4Gu) | 2:44 | 2022-06-13 | 2022-06-19 |
 | [Dank](https://open.spotify.com/track/46sgzGh1EoiaGqZDBikbDe) | [Jay Park](https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI) | [V](https://open.spotify.com/album/3rPMmkJnHMZVqGejpjD1ii) | 3:18 | 2022-04-21 | 2022-07-23 |
 | [Dank](https://open.spotify.com/track/11r7IfsMb8jT8AMFaGvsh4) | [Jay Park](https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI) | [V](https://open.spotify.com/album/09agRqLawn8DRSVYlKsJJo) | 3:18 | 2022-07-24 | 2024-04-19 |
+| [DARE TO DREAM](https://open.spotify.com/track/3vZwBlDVQjQUhm8S2oEbxz) | [OSUN](https://open.spotify.com/artist/5B0qfgiKQ1593oBKreR5Fb) | [OMO SANZA LETTERE](https://open.spotify.com/album/6vNEKRdD0A1r4HrgjvJtBA) | 4:20 | 2026-12-18 |  |
 | [Day & Night \(feat\. Jay Park\)](https://open.spotify.com/track/7IuuFQShxmy7zMZ3vZvMFj) | [Lee Young Ji](https://open.spotify.com/artist/0Y2AcMPMpeuPXtPQGVvRBq), [Jay Park](https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI) | [Day & Night \(feat\. Jay Park\)](https://open.spotify.com/album/0pIB5R9hfgTH25CPrQWsyU) | 3:35 | 2022-04-01 | 2026-10-06 |
 | [DAY OFF](https://open.spotify.com/track/0dbwg8PpOML96BwB7VjM7W) | [Sik\-K](https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn), [HAON](https://open.spotify.com/artist/2krUNMgFZYm5s4Nn0g91W9) | [DAY OFF](https://open.spotify.com/album/7tu4q0JJgKWOjjlFeT28Xd) | 3:03 | 2023-09-20 | 2023-11-22 |
 | [Day or Night](https://open.spotify.com/track/1xp8Dh7UcXKJqUEoumnIB4) | [Way Ched](https://open.spotify.com/artist/75OcDAFGCzj0qehe1mADeM), [Sik\-K](https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn) | [COMFY](https://open.spotify.com/album/0W4CJSly8XGaY4Bqlzudcf) | 3:34 | 2022-04-01 | 2022-07-02 |

@@ -3252,7 +3252,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 155035,
       "name": "\u0411\u043b\u0438\u0437\u044c\u043a\u0456 \u0414\u0440\u0443\u0437\u0456",
       "url": "https://open.spotify.com/track/7MV7LApRxLvrSX6Rgq7DLg"
@@ -12782,12 +12782,12 @@
       },
       "artists": [
         {
-          "name": "badactress",
-          "url": "https://open.spotify.com/artist/6tWEWLQxHcea8qSHfbyWUV"
-        },
-        {
           "name": "SHEPIL",
           "url": "https://open.spotify.com/artist/75bGmlEbr7EaENITjtUO9J"
+        },
+        {
+          "name": "badactress",
+          "url": "https://open.spotify.com/artist/6tWEWLQxHcea8qSHfbyWUV"
         }
       ],
       "date_added": "2026-12-17",
@@ -17222,7 +17222,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 269692,
       "name": "\u0442\u0438\u0445\u043e\u0445\u043e\u0434\u0438",
       "url": "https://open.spotify.com/track/1by7KYxKzBj0jmsiMkVJ9R"

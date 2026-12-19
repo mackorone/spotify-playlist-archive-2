@@ -4,7 +4,7 @@
 
 > best festival music \- summer festival \- best festivals \- festival summer \- mainstage music \- tomorrowland festival \- awakenings festival \- zomer festivals \- festival vibes
 
-526 songs - 1 day 2 hr 15 min
+528 songs - 1 day 2 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -178,6 +178,7 @@
 | [Feel Me Baby](https://open.spotify.com/track/0Mr35ce7VqaDXNqKQZg2KS) | [Shapov](https://open.spotify.com/artist/36VSvhsPFTdsj1CtmatPiQ), [Swanky Tunes](https://open.spotify.com/artist/06cLuOP0p7VAnBnqil1eWX) | [Feel Me Baby](https://open.spotify.com/album/3WVEcj1a9hXD7uHPSmZgni) | 2:40 | 2024-11-28 | 2025-03-13 |
 | [Feel My Love \(feat\. Joe Taylor\) \- Festival Mix](https://open.spotify.com/track/7kB4ZalpJf99nZgftlV73E) | [Lucas & Steve](https://open.spotify.com/artist/5wwneIFdawNgQ7GvKK29Z3), [DubVision](https://open.spotify.com/artist/3XINWZaloea97SIRiyTJxX), [Joe Taylor](https://open.spotify.com/artist/5SVWcqMyPHjP4Fnp33LlJB) | [Feel My Love \(feat\. Joe Taylor\) \[Festival Mix\]](https://open.spotify.com/album/4k5O3Q13AoUSvJZymOtuk1) | 3:06 | 2022-07-29 | 2025-10-09 |
 | [Feel The Beat](https://open.spotify.com/track/5lcW8RJu6wXwGImnScNMej) | [KAAZE](https://open.spotify.com/artist/6WGE3kO8ULME2ErBcOksSR) | [Feel The Beat](https://open.spotify.com/album/1xnzN2CviZvmKmhxv5l2yt) | 2:54 | 2026-10-09 |  |
+| [Feel The Ecstasy](https://open.spotify.com/track/2oJFLPOK9JTWoTVO2TBqrf) | [Kevin D'Angello](https://open.spotify.com/artist/5cg7ESNx1k1NLAkdx78P9y), [Caroline Roxy](https://open.spotify.com/artist/65E2g1HICX11fDBessVxkW) | [Feel The Ecstasy](https://open.spotify.com/album/4pA9DR8kfCAboGADytM5L1) | 2:21 | 2026-12-18 |  |
 | [Feeling](https://open.spotify.com/track/3OmgmgITVPRzUJluqJP5Bi) | [Florian Cassiede](https://open.spotify.com/artist/7naMaORlCT3FPSo5EoSCHz), [ZUNØ](https://open.spotify.com/artist/7Lx1XwlPWVOIcgCvkrhil7) | [For The Love Of Progressive EP 6.0](https://open.spotify.com/album/0bKpFKixMLQOta8jg47rSZ) | 3:26 | 2025-09-11 |  |
 | [Ferrari](https://open.spotify.com/track/5xKJI9aPQhuTdTq8BrJ8fL) | [James Hype](https://open.spotify.com/artist/43BxCL6t4c73BQnIJtry5v), [Miggy Dela Rosa](https://open.spotify.com/artist/45ruzGUmIr8WLjLOPJ9mGU) | [Ferrari](https://open.spotify.com/album/4WLkmuc0lGCBJLtj1yxJI0) | 3:05 | 2023-08-10 |  |
 | [Fields Of Gold](https://open.spotify.com/track/4qBai1uujncH1mSGRGFsT8) | [Mydn](https://open.spotify.com/artist/7codSMNNqXVVHJ6zIuUo6g), [okafuwa](https://open.spotify.com/artist/34MSwSLRID464bAqEzGrFj) | [Fields Of Gold](https://open.spotify.com/album/4YVhrXkAX7LB66tG62TsC6) | 3:04 | 2024-11-08 | 2025-03-13 |
@@ -451,6 +452,7 @@
 | [The Darkness](https://open.spotify.com/track/4tR8fRaxfqK8cbBTGUW4CV) | [Sick Individuals](https://open.spotify.com/artist/0XqFDQJjqW5PfhfBCb53LR) | [The Darkness](https://open.spotify.com/album/1XWG1uWWEu4ojBEPSNakYK) | 3:01 | 2023-11-23 | 2024-03-22 |
 | [The Deal](https://open.spotify.com/track/3WVwBe9JdXuetcnjkcs9oQ) | [Achilles](https://open.spotify.com/artist/1BgLi10FdtjQtMigV9Ddka), [Afterfab](https://open.spotify.com/artist/48VdMxJ3HAgAMmjPoXc28i) | [The Deal](https://open.spotify.com/album/2m1rt9ckFcIfeAMUJwewMF) | 2:53 | 2023-07-07 | 2023-12-09 |
 | [The Final Countdown 2025](https://open.spotify.com/track/21bk4m2BIbuHZ6GKiPqFsG) | [David Guetta](https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai), [Hypaton](https://open.spotify.com/artist/5GYaRwCWwhU6SIQrQ5G3b7), [Europe](https://open.spotify.com/artist/7Js6Lde8thlIHXggv2SCBz) | [The Final Countdown 2025](https://open.spotify.com/album/6zFqyTMIN7FIz15ajOZPlC) | 3:02 | 2025-05-30 | 2025-10-09 |
+| [The Grid](https://open.spotify.com/track/7B7BQ5tHEUHHk9BosWCRDA) | [VE/RA](https://open.spotify.com/artist/5vzzAbMiHvpgS9TzUcM7aC) | [The Grid EP](https://open.spotify.com/album/4Oeg7KeQP2UAQzhPmXuqlM) | 3:21 | 2026-12-18 |  |
 | [The Less I Know The Better](https://open.spotify.com/track/7lDGg8CFySbkKUrjgzcLlY) | [Mau P](https://open.spotify.com/artist/0w1sbtZVQoK6GzV4A4OkCv) | [The Less I Know The Better](https://open.spotify.com/album/37k9VMEhAj9tO9g7MTkHWk) | 2:56 | 2025-10-08 |  |
 | [The Light](https://open.spotify.com/track/5IVEBBkuAscVnEwfroexOZ) | [Dyro](https://open.spotify.com/artist/03MVmfitJTVJIxYmObhQn9) | [The Light](https://open.spotify.com/album/1Gw2vUSjEihUAU7TbRJ6xd) | 2:56 | 2026-05-29 |  |
 | [The Moment \(Living Like It's Golden\)](https://open.spotify.com/track/0ZSiQQeGZp2ct1qupFtYSw) | [XYNTHESIZE](https://open.spotify.com/artist/5J9yQhiZO5jfcrRJYUiO2d), [KVELL](https://open.spotify.com/artist/5pL9g2lZ8YpZNmoD1zcIL1) | [The Moment \(Living Like It's Golden\)](https://open.spotify.com/album/2Q8Aq4ZZcfoU4dzJbSmdl6) | 3:31 | 2022-12-23 | 2023-02-18 |

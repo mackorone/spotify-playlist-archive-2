@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXRzAsbxGrBZ.md) - [plain]
 
 > Get revived with some of the best Deep House South Africa has to offer\. Cover: Lady Deep SA
 
-[Spotify](https://open.spotify.com/user/spotify) - 123,510 likes - 74 songs - 8 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 123,566 likes - 74 songs - 8 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -83,4 +83,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXRzAsbxGrBZ.md) - [plain]
 | 73 | [Angisakhoni](https://open.spotify.com/track/5DmShmiXG3tr1ecawIj5lU) | [Mr Shane SA](https://open.spotify.com/artist/59ktOxkRezipbkRhjsDCHZ), [Nto Musica](https://open.spotify.com/artist/5tY5mwl5YNRpp2nQhRU4JR) | [Angisakhoni](https://open.spotify.com/album/4OjvvWAt33gzXlopHCjE2Z) | 5:36 |
 | 74 | [I Am Loved](https://open.spotify.com/track/4waowmPdquezTA3vyK1gR2) | [pM.Mp](https://open.spotify.com/artist/6VTnAkEybCrMG4SVNmEiVC), [NtoMusica](https://open.spotify.com/artist/7JlErV6ZjUdULnC01bNbGw) | [I Am Loved](https://open.spotify.com/album/7jmY18hziQ2KGjvfJwKKUt) | 5:44 |
 
-Snapshot ID: `AAAAAPDCfzgyrPOFoLgtxOGqVQW1dIjy`
+Snapshot ID: `AAAAALI3F3orc3KPdCyZqPat6H/PibVF`

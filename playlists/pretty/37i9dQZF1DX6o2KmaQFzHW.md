@@ -4,21 +4,21 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6o2KmaQFzHW.md) - [plain]
 
 > Lo mejor del folklore nacional 📸  Luciano Pereyra
 
-[Spotify](https://open.spotify.com/user/spotify) - 254,706 likes - 100 songs - 5 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 254,739 likes - 100 songs - 5 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [El Mata Arañas](https://open.spotify.com/track/3dc4075OhsIzCdZ6ouh34Z) | [Luciano Pereyra](https://open.spotify.com/artist/6ZZ2DeepA3GpoGU4KwqSlU) | [Tierra De Chacareras](https://open.spotify.com/album/34ekULw6AQFa1cszytgWCu) | 2:39 |
-| 2 | [Oración del remanso](https://open.spotify.com/track/4bQKKN5jf9uoqawS5DKBhy) | [Sele Vera Y Los Pampas](https://open.spotify.com/artist/4HV6BIPvbEwBgQT3y7yGOM) | [Cantándole a la patria](https://open.spotify.com/album/6wdRRyjUISuk8tZlVSGpxJ) | 5:00 |
+| 2 | [El mismo aire \- Sesión en vivo](https://open.spotify.com/track/3UYNQFqfqOtbbV4GSEj5xu) | [Sele Vera Y Los Pampas](https://open.spotify.com/artist/4HV6BIPvbEwBgQT3y7yGOM) | [A campo abierto \(Sesión en vivo\)](https://open.spotify.com/album/1WPBYLpHEee6kLFhejf5Pg) | 3:10 |
 | 3 | [La Noche Sin Tí](https://open.spotify.com/track/6dT5W7zuEcUZHnZuVlSIJ5) | [Los Huayra](https://open.spotify.com/artist/796YUyTCTkXZAZg4CLUoWl) | [La Voz Del Viento](https://open.spotify.com/album/0fbAh4EhR85ddKTzO7vS8a) | 4:18 |
 | 4 | [Vale la pena](https://open.spotify.com/track/50OsSFQ77Uw7mXS5IBgCwk) | [Soledad](https://open.spotify.com/artist/0K59Fm1y7s3j498ueS4qzY) | [Vale la pena](https://open.spotify.com/album/3KRj2HhWqOaVWtiJcAQEqC) | 3:56 |
 | 5 | [Jangadero](https://open.spotify.com/track/6baKbE9hmJotIaHULwyIpF) | [Milo j](https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3), [Mercedes Sosa](https://open.spotify.com/artist/2HvyR5FsU37QMqVzIbGwl7) | [Jangadero](https://open.spotify.com/album/3kDzb6GxoMiGKL3OsNb6w3) | 4:30 |
-| 6 | [Eterno Amor](https://open.spotify.com/track/3wo5ZlsWZNVAeemkiel7Ds) | [Los Manseros Santiagueños](https://open.spotify.com/artist/0IAWTLWnUIzKVQDTGoYJk2) | [Mejor Que Nunca](https://open.spotify.com/album/7jSJ1FNwZOFzkVETCPSTLx) | 3:41 |
-| 7 | [La Ley Y La Trampa](https://open.spotify.com/track/2sb31nQbx4QnFD9FQv2D28) | [Chaqueño Palavecino](https://open.spotify.com/artist/1GlOpg3dPUft550esb82K3) | [La Ley Y La Trampa](https://open.spotify.com/album/4u22Umljn6A5UYjDfQSOjc) | 2:48 |
-| 8 | [Ni Una Sola Palabra](https://open.spotify.com/track/1qCfOZFOcZCHF6d3wxIHgS) | [Maite Guzmán y Su Estilo Campero](https://open.spotify.com/artist/6KiwVOfbuzvDmlR4BbvjEz) | [Ni Una Sola Palabra](https://open.spotify.com/album/19RFziCPrvqOvLQmdxdS8x) | 3:30 |
-| 9 | [No saber de ti](https://open.spotify.com/track/2b0UgHgZIz8rDEZLI1P7ob) | [Sele Vera Y Los Pampas](https://open.spotify.com/artist/4HV6BIPvbEwBgQT3y7yGOM) | [No saber de ti](https://open.spotify.com/album/4oa60ZayATHVLj8cCJxbik) | 4:46 |
-| 10 | [La Taleñita](https://open.spotify.com/track/4WNLvcC5EbYYCVKFCFvNU7) | [Chaqueño Palavecino](https://open.spotify.com/artist/1GlOpg3dPUft550esb82K3) | [La Pura Verdad](https://open.spotify.com/album/5NquvVWNgtuJVNCwqC042S) | 3:00 |
-| 11 | [Parte del Cielo](https://open.spotify.com/track/12gxcvpCjxzE2UBetra3cx) | [Noelia Santander](https://open.spotify.com/artist/1oD6JTE5cD6H4776HOHRCH), [La Bruja Salguero](https://open.spotify.com/artist/1PvGlWWeeIvW3xeTjAZxda) | [Parte del Cielo](https://open.spotify.com/album/64rz8OGAoNmVE9ZTsZyTgK) | 4:03 |
+| 6 | [Oración del remanso](https://open.spotify.com/track/4bQKKN5jf9uoqawS5DKBhy) | [Sele Vera Y Los Pampas](https://open.spotify.com/artist/4HV6BIPvbEwBgQT3y7yGOM) | [Cantándole a la patria](https://open.spotify.com/album/6wdRRyjUISuk8tZlVSGpxJ) | 5:00 |
+| 7 | [Eterno Amor](https://open.spotify.com/track/3wo5ZlsWZNVAeemkiel7Ds) | [Los Manseros Santiagueños](https://open.spotify.com/artist/0IAWTLWnUIzKVQDTGoYJk2) | [Mejor Que Nunca](https://open.spotify.com/album/7jSJ1FNwZOFzkVETCPSTLx) | 3:41 |
+| 8 | [La Ley Y La Trampa](https://open.spotify.com/track/2sb31nQbx4QnFD9FQv2D28) | [Chaqueño Palavecino](https://open.spotify.com/artist/1GlOpg3dPUft550esb82K3) | [La Ley Y La Trampa](https://open.spotify.com/album/4u22Umljn6A5UYjDfQSOjc) | 2:48 |
+| 9 | [Ni Una Sola Palabra](https://open.spotify.com/track/1qCfOZFOcZCHF6d3wxIHgS) | [Maite Guzmán y Su Estilo Campero](https://open.spotify.com/artist/6KiwVOfbuzvDmlR4BbvjEz) | [Ni Una Sola Palabra](https://open.spotify.com/album/19RFziCPrvqOvLQmdxdS8x) | 3:30 |
+| 10 | [No saber de ti](https://open.spotify.com/track/2b0UgHgZIz8rDEZLI1P7ob) | [Sele Vera Y Los Pampas](https://open.spotify.com/artist/4HV6BIPvbEwBgQT3y7yGOM) | [No saber de ti](https://open.spotify.com/album/4oa60ZayATHVLj8cCJxbik) | 4:46 |
+| 11 | [La Taleñita](https://open.spotify.com/track/4WNLvcC5EbYYCVKFCFvNU7) | [Chaqueño Palavecino](https://open.spotify.com/artist/1GlOpg3dPUft550esb82K3) | [La Pura Verdad](https://open.spotify.com/album/5NquvVWNgtuJVNCwqC042S) | 3:00 |
 | 12 | [Amor Salvaje](https://open.spotify.com/track/0drALgikHfRAxeVPsZp7D6) | [Chaqueño Palavecino](https://open.spotify.com/artist/1GlOpg3dPUft550esb82K3) | [20 Grandes Exitos](https://open.spotify.com/album/5sRlBY5xX2BaIkyMaYUM7p) | 3:15 |
 | 13 | [La del Abuelo](https://open.spotify.com/track/7suf7DOG7Gb9cUubeyQyNi) | [Campedrinos](https://open.spotify.com/artist/5EQuMf3chH4yv7UPEiVIxx) | [La del Abuelo](https://open.spotify.com/album/0z4QIAfee1mJqfeKPTPOXP) | 2:44 |
 | 14 | [Vienes y Te Vas](https://open.spotify.com/track/188wTON3SZIoUVG39rINeq) | [Los Nocheros](https://open.spotify.com/artist/2ydE5oBt6cwsDxH1TpIFmO), [Los Tekis](https://open.spotify.com/artist/0iutktJLkNNtErs8c3EoF6) | [Carnaval, Pasión del Norte](https://open.spotify.com/album/0WaV0ZGsHi6ImqIe8OTDvC) | 3:05 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6o2KmaQFzHW.md) - [plain]
 | 99 | [Lucia](https://open.spotify.com/track/1ltkqKbynbJo8glnagaeiZ) | [Milo j](https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3), [Soledad](https://open.spotify.com/artist/0K59Fm1y7s3j498ueS4qzY) | [La Vida Era Más Corta](https://open.spotify.com/album/0sQR1p7NyAUqMPmWdZ6UBd) | 3:09 |
 | 100 | [A Don Ata](https://open.spotify.com/track/5ahNFk2wkkKqsLHBeSt6Ow) | [Horacio Guarany](https://open.spotify.com/artist/7exkSLWDTlXJYcmBhWp9cl) | [Horacio Guarany](https://open.spotify.com/album/7aD2UhWw7u2wqK23hVKpsT) | 3:13 |
 
-Snapshot ID: `AAAAAPdPcu699d8zLgaPNLZschECOmCn`
+Snapshot ID: `AAAAAGM3c7vWdkag/xMBbxnrm7H1Hnid`

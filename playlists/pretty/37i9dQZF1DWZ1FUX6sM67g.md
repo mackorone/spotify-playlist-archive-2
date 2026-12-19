@@ -4,18 +4,18 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ1FUX6sM67g.md) - [plain]
 
 > ¡En este punto tropical, se encuentra un poco de todo! Foto: Manuel Turizo y J Balvin
 
-[Spotify](https://open.spotify.com/user/spotify) - 549,934 likes - 65 songs - 3 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 549,928 likes - 65 songs - 3 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [COMO FUERA](https://open.spotify.com/track/7AzErgLuGGqMfLcpdaj3N5) | [Manuel Turizo](https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B), [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5) | [Apambichao, Vol\. 2](https://open.spotify.com/album/52MlGKVyJ0SCV9QDSZE96h) | 2:48 |
 | 2 | [AGUA](https://open.spotify.com/track/5UIyNcyxW33PXKyf86GJW9) | [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau), [Shakira](https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp) | [AGUA](https://open.spotify.com/album/5Y5rJEiGpeNsSHCEwgKGIF) | 3:11 |
-| 3 | [Pa' Bailar](https://open.spotify.com/track/6TdsrHJVLFBApxontMWJeB) | [Elvis Crespo](https://open.spotify.com/artist/1c22GXH30ijlOfXhfLz9Df), [Beéle](https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7) | [Pa' Bailar](https://open.spotify.com/album/42ZqoMkyYzh1V2BwLlkmJy) | 2:41 |
-| 4 | [Tu recuerdo](https://open.spotify.com/track/1RqUyxhNCRqfXOzA2Z2NEf) | [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau) | [Tu recuerdo](https://open.spotify.com/album/6mZb6eIfSgtTrqs0G6fQSw) | 3:55 |
-| 5 | [Nada Que Me Pagan](https://open.spotify.com/track/4pH4hyu6sNdcZBCllIbo1u) | [La\-33](https://open.spotify.com/artist/1Y2yzHPbBWZouNYTOGFq7u), [Juan Pablo Vega](https://open.spotify.com/artist/2PfyKA4qhjkxUVkerTCxz0) | [Nada Que Me Pagan](https://open.spotify.com/album/3iumjIgms5xHd1WtX9YbuS) | 4:18 |
-| 6 | [Dime Que Más](https://open.spotify.com/track/4XvcJR6jXViuJMpvugyTBs) | [Gian Marco](https://open.spotify.com/artist/2gDqGAadPIPiA7LtmNn74g) | [Dime Que Más](https://open.spotify.com/album/1YbLyZpsfKyO4lgWfPazqj) | 3:17 |
-| 7 | [RULAY](https://open.spotify.com/track/440u0o6IMKbLgqNhmuYD8M) | [menteabierta](https://open.spotify.com/artist/3Z5jrGaclyPGZxbGcVuCFy), [Cali Flow Latino](https://open.spotify.com/artist/6osZmjgq0xc7VroWgQoRcD) | [RULAY](https://open.spotify.com/album/70x2Y06HOorSVh6OLtPupJ) | 2:43 |
-| 8 | [País Portátil](https://open.spotify.com/track/0rBXRLeDu6TUcOvGCj1MHN) | [Rubén Blades](https://open.spotify.com/artist/5BwMgvRwlq61SmknvsVIQj), [Roberto Delgado & Orquesta](https://open.spotify.com/artist/5rj835Uo7VJGoT5KHkW23c) | [País Portátil](https://open.spotify.com/album/0nTh4P89pSjDm6YFoDdWS0) | 4:25 |
+| 3 | [kanelita kafÉ](https://open.spotify.com/track/3lEvFHncX7F3cK5I1cK79T) | [MAKKENZIE](https://open.spotify.com/artist/0IseeeAVefGRffCnAkMYPH) | [ENERGIA del SUNSET](https://open.spotify.com/album/4BI2wCkIvoA10JlnuYwezc) | 2:41 |
+| 4 | [Pa' Bailar](https://open.spotify.com/track/6TdsrHJVLFBApxontMWJeB) | [Elvis Crespo](https://open.spotify.com/artist/1c22GXH30ijlOfXhfLz9Df), [Beéle](https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7) | [Pa' Bailar](https://open.spotify.com/album/42ZqoMkyYzh1V2BwLlkmJy) | 2:41 |
+| 5 | [Tu recuerdo](https://open.spotify.com/track/1RqUyxhNCRqfXOzA2Z2NEf) | [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau) | [Tu recuerdo](https://open.spotify.com/album/6mZb6eIfSgtTrqs0G6fQSw) | 3:55 |
+| 6 | [Nada Que Me Pagan](https://open.spotify.com/track/4pH4hyu6sNdcZBCllIbo1u) | [La\-33](https://open.spotify.com/artist/1Y2yzHPbBWZouNYTOGFq7u), [Juan Pablo Vega](https://open.spotify.com/artist/2PfyKA4qhjkxUVkerTCxz0) | [Nada Que Me Pagan](https://open.spotify.com/album/3iumjIgms5xHd1WtX9YbuS) | 4:18 |
+| 7 | [Dime Que Más](https://open.spotify.com/track/4XvcJR6jXViuJMpvugyTBs) | [Gian Marco](https://open.spotify.com/artist/2gDqGAadPIPiA7LtmNn74g) | [Dime Que Más](https://open.spotify.com/album/1YbLyZpsfKyO4lgWfPazqj) | 3:17 |
+| 8 | [RULAY](https://open.spotify.com/track/440u0o6IMKbLgqNhmuYD8M) | [menteabierta](https://open.spotify.com/artist/3Z5jrGaclyPGZxbGcVuCFy), [Cali Flow Latino](https://open.spotify.com/artist/6osZmjgq0xc7VroWgQoRcD) | [RULAY](https://open.spotify.com/album/70x2Y06HOorSVh6OLtPupJ) | 2:43 |
 | 9 | [Me Despido](https://open.spotify.com/track/0wXfqhvBXsTy0Uj8FvJDnH) | [Luis Fonsi](https://open.spotify.com/artist/4V8Sr092TqfHkfAA5fXXqG) | [Me Despido](https://open.spotify.com/album/7x47TvmcsJe4YA8uaHbDoW) | 2:49 |
 | 10 | [mariposas en el estómago](https://open.spotify.com/track/5tn1VPSdS9fHnvX58JjBIT) | [RaiNao](https://open.spotify.com/artist/42LEQxfXLEuzdqorKBbUVN), [El Laberinto del Coco](https://open.spotify.com/artist/2Xvxlkf21E6JeWIV0lAMMM) | [Marcriá](https://open.spotify.com/album/40x1qnn7kg9oovxvd6jwMI) | 3:40 |
 | 11 | [Caer y Levantarse](https://open.spotify.com/track/3JXgEwGO2WOV4SThJ3C8wl) | [Pedro Capó](https://open.spotify.com/artist/4QVBYiagIaa6ZGSPMbybpy) | [Caer y Levantarse](https://open.spotify.com/album/04sLZAL409mz0BhFwDIP4B) | 4:31 |
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ1FUX6sM67g.md) - [plain]
 | 64 | [Bailando Bachata](https://open.spotify.com/track/0wJTU840o7lLDqWumgyf33) | [Napoles](https://open.spotify.com/artist/4mqcM1hVacykEmQIB0aJvO), [MAYKEL](https://open.spotify.com/artist/7Gd7D8evygezZAFemifKMC) | [Bailando Bachata](https://open.spotify.com/album/29fbzUtbrxI4VBEcH5odVx) | 3:43 |
 | 65 | [De Vuelta Pa' La Vuelta](https://open.spotify.com/track/7AUhck1sPy11OExQmDDx4P) | [Daddy Yankee](https://open.spotify.com/artist/4VMYDCV2IEDYJArk749S6m), [Marc Anthony](https://open.spotify.com/artist/4wLXwxDeWQ8mtUIRPxGiD6) | [De Vuelta Pa' La Vuelta](https://open.spotify.com/album/1mFvOlraT4JKt4D7aGb9tc) | 3:51 |
 
-Snapshot ID: `AAAAAGPst3zFDZhQuCfrn6ADNsNnTAXU`
+Snapshot ID: `AAAAAAaBGspIZJsZFylFx2DTL4wlLX6l`

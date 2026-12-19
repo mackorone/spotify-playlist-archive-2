@@ -111,6 +111,24 @@
     },
     {
       "album": {
+        "name": "Call A Genocide A Genocide",
+        "url": "https://open.spotify.com/album/7uDQFEFWCkBadvHeDLHsNV"
+      },
+      "artists": [
+        {
+          "name": "Rain McMey",
+          "url": "https://open.spotify.com/artist/2R6pdnNMUXqLyw3pFZ4LRe"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118725,
+      "name": "Call A Genocide A Genocide",
+      "url": "https://open.spotify.com/track/7mvabL27N7M0NFfnrNiqhX"
+    },
+    {
+      "album": {
         "name": "If I Had a Hammer: Songs of Hope and Struggle",
         "url": "https://open.spotify.com/album/21k0wecYa9yprQ937HR62H"
       },

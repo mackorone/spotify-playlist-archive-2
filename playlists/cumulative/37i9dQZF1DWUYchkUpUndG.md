@@ -2,9 +2,9 @@
 
 ### [Fresh Gospel Africa](https://open.spotify.com/playlist/37i9dQZF1DWUYchkUpUndG)
 
-> Discover new christian and gospel music\. Cover: Jimmy D Psalmist
+> Discover new christian and gospel music\. Cover: Moses Akoh
 
-9,834 songs - 31 day 6 hr 32 min
+9,836 songs - 31 day 6 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -725,6 +725,7 @@
 | [AYAYA](https://open.spotify.com/track/1S7AkkUV56TitvkQUYVZao) | [The Love Trybe](https://open.spotify.com/artist/7JUHFG3LARPNiGoFqRuEjJ), [King Dareal](https://open.spotify.com/artist/2Fh0nGDeyjps1Y1L4bayKY) | [AYAYA](https://open.spotify.com/album/24aG60ZgM6gETJ0zswxpf8) | 2:55 | 2024-04-19 | 2024-05-03 |
 | [AYAYAYA](https://open.spotify.com/track/1tKTY4tYK13MoGgpO3fnia) | [LC Beatz](https://open.spotify.com/artist/5XkBrq2jCva8S9IKRphUVi), [Shirlvin Desir](https://open.spotify.com/artist/4Hbu64CrdG7DMOmKl57S0Y) | [AYAYAYA](https://open.spotify.com/album/2kgt9QIKdyZjaytBs5jsA3) | 2:44 | 2024-07-19 | 2024-08-02 |
 | [AYE](https://open.spotify.com/track/5wDtmZ8wKSUN6oozVrSjNA) | [Scott Evans](https://open.spotify.com/artist/7cNvuCgJHQfzdOZlhQ3W5r), [PEREZ MUSIK](https://open.spotify.com/artist/64jhMYAtHXyKNnHxPmCJth) | [GRACE IS LUXURY](https://open.spotify.com/album/5znp5BsEEbvcJkWjXXQLoB) | 2:42 | 2023-11-10 | 2023-11-17 |
+| [Aye](https://open.spotify.com/track/0jx35FDybmXZsFPWeTy1la) | [Vic Lucas](https://open.spotify.com/artist/5XJm3bzY74v1IEmIc6S5jG), [Malcolm Rue](https://open.spotify.com/artist/22eqNziE8ta7JfDrEkUx8H), [A Tribe Apart](https://open.spotify.com/artist/340V5J1uTrpMO40hEHmN21) | [Aye](https://open.spotify.com/album/0nl6WyXYLvc7Lo8fU9UFP6) | 3:02 | 2026-12-18 |  |
 | [AYE NLA \(Live\)](https://open.spotify.com/track/7grODwKMciTgZwqH6Ho7eR) | [Adebukola Akinkunmi](https://open.spotify.com/artist/7nGwjZNBkDwhBaa98JKb5v) | [AYE NLA \(Live\)](https://open.spotify.com/album/7KjUgzVuXG0u967pCdYrKT) | 7:09 | 2025-10-10 | 2025-10-24 |
 | [Aye O](https://open.spotify.com/track/1gKYBRttcD0aOJ9TQXOztZ) | [Joseph Kwesi Kai](https://open.spotify.com/artist/4jXMIaSmhlUdpfJnVQ1WKA), [Ps\. Isaiah Fosu\-Kwakye Jnr](https://open.spotify.com/artist/4BNF9eVDeOefBoK4llYrgh) | [Aye O](https://open.spotify.com/album/5Hx4kaB6U0zoDBNuRAb2vh) | 13:47 | 2024-03-25 | 2024-04-05 |
 | [Aye Ole](https://open.spotify.com/track/7mIleQr6RzlpZKbFJzLXqC) | [Henry praise](https://open.spotify.com/artist/1X0clNkDAFGRPTC9F2buZo) | [Aye Ole](https://open.spotify.com/album/0a0dFNpLAWzTl3QVxhjm64) | 1:44 | 2023-12-15 | 2023-12-30 |
@@ -5365,6 +5366,7 @@
 | [MIGHTY](https://open.spotify.com/track/1ByJhlIOspZVpKfPJoE5h5) | [Elsammy](https://open.spotify.com/artist/0w5NXZhWTCSqsPQuuXbMPL), [Echow Clay](https://open.spotify.com/artist/6L3FtVc42qiH1J9PUtdUDu) | [MIGHTY](https://open.spotify.com/album/28VPUniWDcIuj2RxuC4LFp) | 2:34 | 2024-05-17 | 2024-06-01 |
 | [Mighty](https://open.spotify.com/track/6CpeBLNw7lzMnokEYgUjzf) | [Maikon West](https://open.spotify.com/artist/3QKJ7PXenJvvf1MiicgBIG), [Shirlvin Desir](https://open.spotify.com/artist/4Hbu64CrdG7DMOmKl57S0Y) | [Mighty](https://open.spotify.com/album/6HJ0pySgPrueCDO3RAakuQ) | 3:16 | 2023-11-10 | 2023-11-24 |
 | [Mighty](https://open.spotify.com/track/4JWHESzS2UmPYaOIDSFQ6K) | [SaxbyTwins](https://open.spotify.com/artist/4gKoJlqp9vHQYvXF41yrNJ) | [Mighty](https://open.spotify.com/album/0FWvpXlb3VIRqYTnifszZ3) | 3:53 | 2025-09-05 | 2025-09-19 |
+| [Mighty Defender](https://open.spotify.com/track/7JfAnCSbINnSfR8TZ171O2) | [AratheJay](https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN) | [CHRISTO DISCO \(Deluxe\)](https://open.spotify.com/album/0G4FTW0V8k9HQDR5F17ViV) | 3:05 | 2026-12-18 |  |
 | [Mighty God](https://open.spotify.com/track/2JJCz6F82dhrqqfEP6Lhdz) | [Adegrace](https://open.spotify.com/artist/3ycO6fT2nSoiIiXuo2Omoe) | [Mighty God](https://open.spotify.com/album/0bkicWP841KMp8KcTmDlKd) | 3:06 | 2025-12-05 | 2025-12-20 |
 | [Mighty God](https://open.spotify.com/track/3SyRpqCwznSJO0CcsuSoci) | [Fredrock](https://open.spotify.com/artist/7lGQM4ChTijSo7u4dKP5Jy) | [Mighty God](https://open.spotify.com/album/7gM5ZFoMrnJyq1Up1gmLOX) | 4:16 | 2024-08-16 | 2024-08-30 |
 | [Mighty God \(Devotion\)](https://open.spotify.com/track/3eOAFQCIsCnrHDjbm0Qwuv) | [I\-fee Sound](https://open.spotify.com/artist/2KksbUKNi1zlUA3f2YEilP) | [Mighty God \(Devotion\)](https://open.spotify.com/album/3LWIAywRBvLuoP7m5qwRyc) | 2:49 | 2024-09-20 | 2024-10-04 |
@@ -6631,6 +6633,7 @@
 | [Onye Nmeri \(Conqueror Chant\)](https://open.spotify.com/track/2Q13d3Ox0Sz1EtxJ8SJG2F) | [Obiora Obiwon](https://open.spotify.com/artist/4dcClaDsQLTenTq7YDCV0P), [Angella](https://open.spotify.com/artist/49bqvz6AMxSiPNi6lX5RNr), [Favour Chukwuma](https://open.spotify.com/artist/3dZ1mVA53jdwfnXhjYEEVJ), [Nolly](https://open.spotify.com/artist/1qDxmgIV0aTR4QGRL4zXWM) | [Onye Nmeri \(Conqueror Chant\)](https://open.spotify.com/album/51Nk14k7OtGIscXtcspjW4) | 9:47 | 2024-03-29 | 2024-04-05 |
 | [Onye Nwem](https://open.spotify.com/track/0wW5dgZ3YDguSGFnksglL4) | [Chinma Umeh](https://open.spotify.com/artist/4jQNPCc1U8hzqLT5QJmw6e) | [Onye Nwem](https://open.spotify.com/album/43C2jNBtDjH7YZkswalvcZ) | 7:06 | 2026-07-31 | 2026-08-07 |
 | [Onye Nwere Jesus](https://open.spotify.com/track/0pNKTx7bqXmJqnNU995iLC) | [Minister Prudence](https://open.spotify.com/artist/1nyFNgSDFMVOez6h1v8Ya5) | [Onye Nwere Jesus](https://open.spotify.com/album/428gdxIjTNMwArLwibsu69) | 5:10 | 2025-07-11 | 2025-07-25 |
+| [ONYE OMA](https://open.spotify.com/track/61gNhe7E9h295lsEP2ceuz) | [Olumide Williams](https://open.spotify.com/artist/613Ii7CwlrNKMF2LdLe2Mb), [Lilian Nneji](https://open.spotify.com/artist/2Ay5bXW6SZOV8sOkqkfNpa) | [ONYE OMA](https://open.spotify.com/album/3GigrkBhkhXuwM3zve8A6j) | 4:11 | 2026-12-18 |  |
 | [ONYEKA](https://open.spotify.com/track/2PMxj5texqcLMi1fCEnTjS) | [The Good Wine](https://open.spotify.com/artist/2FBwrTpnf1ALMhLW1EMsUj) | [ONYEKA](https://open.spotify.com/album/45tqoY2wwgILxRlO24sdhq) | 1:55 | 2026-11-20 | 2026-12-04 |
 | [Onyeoma](https://open.spotify.com/track/2fxqRy947t1t3TpA7rrndP) | [CalledOut Music](https://open.spotify.com/artist/3VY7IlU2547DIC1ca88lRH) | [Onyeoma](https://open.spotify.com/album/3jmtM9JNGoBcCucjWNsw6v) | 2:11 | 2025-04-11 | 2025-04-25 |
 | [Onyeoma](https://open.spotify.com/track/5588H7zOa4iIQqyATtXSmW) | [Dabo Williams](https://open.spotify.com/artist/2b1gzVa6dmkHEXKPCLOCHY) | [Onyeoma](https://open.spotify.com/album/40rjHBTnGUVlkxSzHtzgwL) | 2:33 | 2025-04-04 | 2025-04-18 |
@@ -8599,8 +8602,6 @@
 | [Toxic](https://open.spotify.com/track/1aTAnmQGXqz82RXhoLBSsQ) | [FOEVA](https://open.spotify.com/artist/2heAYgLQ8mW1NBwAIWYDfI) | [Toxic](https://open.spotify.com/album/2WGaiKFPFEat303TwLbuUt) | 2:40 | 2024-01-19 | 2024-02-02 |
 | [TOXIC \(Racing Thoughts\)](https://open.spotify.com/track/5U4Ovjih4AkPzm6qKgRSHs) | [XLVI K](https://open.spotify.com/artist/25gWj8pjTtslFIsLHx31IT) | [TOXIC \(Racing Thoughts\)](https://open.spotify.com/album/4rMQD6m79Z10fLzHwWUaKs) | 3:22 | 2024-03-08 | 2024-03-16 |
 | [TPC](https://open.spotify.com/track/4NeAVZAhCl8c2AX7Cwr5zL) | [Da Voice](https://open.spotify.com/artist/5Dc9tfmomwFNnBY10xj0kj) | [TPC](https://open.spotify.com/album/3s7VHDyi99q9iFlxY1slbq) | 3:48 | 2024-09-27 | 2024-10-11 |
-| [Track 1](https://open.spotify.com/track/38QQjBRAwjcAryOiL62Upk) | [Sola Allyson](https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY) | [Ṣ'AYÉ \(Live\)](https://open.spotify.com/album/4ztPq8DCLQ5KuewXweTqyE) | 0:00 | 2026-12-18 |  |
-| [Track 9](https://open.spotify.com/track/7JfAnCSbINnSfR8TZ171O2) | [AratheJay](https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN) | [CHRISTO DISCO \(Deluxe\)](https://open.spotify.com/album/0G4FTW0V8k9HQDR5F17ViV) | 0:00 | 2026-12-18 |  |
 | [Transitions](https://open.spotify.com/track/6Hz9LQZ6Ojoa3a5DmVVP4N) | [Rohi Shaapera](https://open.spotify.com/artist/10C5zzyN7mS8BBJLqyTYUr) | [Transitions](https://open.spotify.com/album/7Gz5EoGHx4kRNzkTSelrF9) | 2:42 | 2025-07-04 | 2025-07-18 |
 | [Traumatized](https://open.spotify.com/track/4IuztXrOUvnDUONYGT5pc3) | [2Larni](https://open.spotify.com/artist/0OEREBZdg9v3W9w1L5xY4d) | [Traumatized](https://open.spotify.com/album/5dhM2pMbxRKCn65QwKccw9) | 1:28 | 2024-02-09 | 2024-02-16 |
 | [Traveller](https://open.spotify.com/track/0mCxma7UENksj35Hxm1k88) | [Father Ankrah Music](https://open.spotify.com/artist/0yt8H7q2YCQi8kUi1KeK6N) | [Traveller](https://open.spotify.com/album/19Xf6cvv5NKVkMDuZiesH2) | 3:13 | 2025-03-28 | 2025-04-11 |
@@ -9837,6 +9838,7 @@
 | [Ó Dára](https://open.spotify.com/track/7FzPrWUZ5WCBPYICSTZmmr) | [Nathaniel Bassey](https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn) | [Ó Dára](https://open.spotify.com/album/5sxgXCn36fH43SxVlLVM5S) | 8:27 | 2025-12-19 | 2026-01-15 |
 | [ÓJÓ CHÉNÉMÍ](https://open.spotify.com/track/27z1yN6ztJjNSgNo1TXC9h) | [World Famous Abraham](https://open.spotify.com/artist/69h1nC45WQBZumPNRfWh5V), [Pda Truth](https://open.spotify.com/artist/7eqkOQ81gRvDDioVj5udPQ), [JKP COLLECTIVE](https://open.spotify.com/artist/3w1ntm2mjZQVnJpZfl4O0B) | [ÓJÓ CHÉNÉMÍ](https://open.spotify.com/album/6pgj0s313kGLEUStWhy0x4) | 2:31 | 2024-11-29 | 2024-12-13 |
 | [ብዙ የተደረገለት](https://open.spotify.com/track/4bQrbJnANo6yaAPwtXncom) | [Tamagn Muluneh](https://open.spotify.com/artist/2vm3HFXnQpwHLtUpczT4mU) | [ብዙ የተደረገለት](https://open.spotify.com/album/6PUIybelUWcC8ufZgjPnE1) | 6:56 | 2025-10-10 | 2025-10-17 |
+| [Ṣ'AYÉ \- Live](https://open.spotify.com/track/38QQjBRAwjcAryOiL62Upk) | [Sola Allyson](https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY) | [Ṣ'AYÉ \(Live\)](https://open.spotify.com/album/4ztPq8DCLQ5KuewXweTqyE) | 15:04 | 2026-12-18 |  |
 | [Ṣirāṭ](https://open.spotify.com/track/4mitjn9yGuxR4uwWDNu0SK) | [Dasmart](https://open.spotify.com/artist/1TR30QWtapklwjTmVV89v6) | [Ṣirāṭ](https://open.spotify.com/album/1MvQhiOTmIEaZSnQupWsr1) | 2:25 | 2026-09-18 | 2026-10-02 |
 | [ṢỌLÁ'S CLASSICS 1 \- Live](https://open.spotify.com/track/0fU1xRwL8zbbUoNcB6TpqH) | [Sola Allyson](https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY) | [20 Years After EJI ÒWÚRỌ̀ Concert \(Live\)](https://open.spotify.com/album/3bPryYx9IIh7eiaPQLoCcy) | 5:13 | 2024-12-13 | 2024-12-27 |
 | [Ẹṣé \- DRILL VERSION](https://open.spotify.com/track/4sVhwg0P9j7puDx5AiU9YM) | [Chapta5ive](https://open.spotify.com/artist/4Ey8WbKfZAkHyRTaBHApQy), [LAMB CULTURE.](https://open.spotify.com/artist/7ekDyLis0zh78DffR8wjW9) | [Ẹṣé \(DRILL VERSION\)](https://open.spotify.com/album/1FiW8RLSa9zEmHQQaUNRjv) | 3:18 | 2025-01-03 | 2025-01-17 |

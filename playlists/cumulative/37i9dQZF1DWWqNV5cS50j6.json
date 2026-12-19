@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2020-10-13",
-  "description": "Alternative indie music etc. Cover: Ethel Cain",
+  "description": "Alternative indie music etc. Cover: nowhere else to be",
   "name": "anti pop",
   "tracks": [
     {
@@ -748,6 +748,24 @@
       "duration_ms": 210000,
       "name": "A Song About the Sun",
       "url": "https://open.spotify.com/track/2ylXMli4RzeVjIhRsjdoWn"
+    },
+    {
+      "album": {
+        "name": "nowhere else to be",
+        "url": "https://open.spotify.com/album/0i6eir1WVbcTXYq5TfbpPy"
+      },
+      "artists": [
+        {
+          "name": "nowhere else to be",
+          "url": "https://open.spotify.com/artist/5NfvuQIqXTZotSdszPEpHw"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213740,
+      "name": "across the line",
+      "url": "https://open.spotify.com/track/67QZilbA1oCm90XPo5IKyf"
     },
     {
       "album": {
@@ -3818,7 +3836,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 273198,
       "name": "black33",
       "url": "https://open.spotify.com/track/1corH4C9dbYGfhfUR3dwIH"
@@ -9655,6 +9673,24 @@
     },
     {
       "album": {
+        "name": "Dream Facility",
+        "url": "https://open.spotify.com/album/5AZPNu6j0xya4OborPQd8x"
+      },
+      "artists": [
+        {
+          "name": "ARK IDENTITY",
+          "url": "https://open.spotify.com/artist/569UPpViTfeKYYJRjggAz8"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197847,
+      "name": "Dream Facility",
+      "url": "https://open.spotify.com/track/77miZsEvJrflZCkCpxiJa2"
+    },
+    {
+      "album": {
         "name": "dreamin'",
         "url": "https://open.spotify.com/album/4OVHuaHyH9KpFwgbJTdSS1"
       },
@@ -14864,7 +14900,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 116000,
       "name": "Head Up (feat. EKKSTACY)",
       "url": "https://open.spotify.com/track/0olie3vMDEjcdfi5rxxCQ8"
@@ -15972,7 +16008,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 160602,
       "name": "Holy Moses",
       "url": "https://open.spotify.com/track/0F0rixNVdD8gRVkxOxQBUV"
@@ -19172,6 +19208,24 @@
       "duration_ms": 197373,
       "name": "KILLING GOD WITH COMPUTERS",
       "url": "https://open.spotify.com/track/45wasIhGDIplDfMXXAaiEJ"
+    },
+    {
+      "album": {
+        "name": "KillingOnMyMind",
+        "url": "https://open.spotify.com/album/4jJIP8wKz8QnenImdXwFD5"
+      },
+      "artists": [
+        {
+          "name": "ThxSoMch",
+          "url": "https://open.spotify.com/artist/4MvZhE1iuzttcoyepkpfdF"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128228,
+      "name": "KillingOnMyMind",
+      "url": "https://open.spotify.com/track/6bCYN6hUp2VPgSe80Gt4q3"
     },
     {
       "album": {
@@ -27596,7 +27650,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 515368,
       "name": "Punish II",
       "url": "https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42"
@@ -32594,6 +32648,32 @@
       "duration_ms": 216841,
       "name": "Starving (feat. Teezo Touchdown)",
       "url": "https://open.spotify.com/track/6zELuTXrMMOk4fFIf3OErT"
+    },
+    {
+      "album": {
+        "name": "static damage.",
+        "url": "https://open.spotify.com/album/7env8WZvcmjpgNfgi9jMAU"
+      },
+      "artists": [
+        {
+          "name": "Brothel",
+          "url": "https://open.spotify.com/artist/3xYvvJ6tjXyJJdEXBs8qf0"
+        },
+        {
+          "name": "Sidewalks and Skeletons",
+          "url": "https://open.spotify.com/artist/48nHO1cuTbpx4ELhChsxX1"
+        },
+        {
+          "name": "Northside Hollow",
+          "url": "https://open.spotify.com/artist/7CTwgcHGx4eMeP4YeW1lC5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153260,
+      "name": "static damage.",
+      "url": "https://open.spotify.com/track/7fhjZLWKO1Lms8QxSGRVy1"
     },
     {
       "album": {
@@ -38750,6 +38830,24 @@
       "duration_ms": 184756,
       "name": "WHERE FLOWERS GO TO DIE",
       "url": "https://open.spotify.com/track/41v1NkuMJPYcDhM9j2S2v5"
+    },
+    {
+      "album": {
+        "name": "where i wanna be",
+        "url": "https://open.spotify.com/album/5aO4ietg1VNpk83A4TLC4s"
+      },
+      "artists": [
+        {
+          "name": "shane",
+          "url": "https://open.spotify.com/artist/328tDiwMTmuvnBGudZtb4o"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164994,
+      "name": "where i wanna be",
+      "url": "https://open.spotify.com/track/0NRE0p4dx8W8zOg042xkaZ"
     },
     {
       "album": {

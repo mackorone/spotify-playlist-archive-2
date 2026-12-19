@@ -96,7 +96,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 156294,
       "name": "A Stillness Within",
       "url": "https://open.spotify.com/track/2I58ajetaUKB6nl7963Tm7"
@@ -168,7 +168,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 137183,
       "name": "All For You",
       "url": "https://open.spotify.com/track/10OUbLj4inL5Y5mfqQC1Mb"
@@ -782,7 +782,7 @@
       ],
       "date_added": "2024-07-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 176080,
       "name": "Chitarra Romantica",
       "url": "https://open.spotify.com/track/1NlE6SA19XddOVILXQTmsw"
@@ -1114,7 +1114,7 @@
       ],
       "date_added": "2022-03-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 277258,
       "name": "El Banco De La Plaza",
       "url": "https://open.spotify.com/track/4dvP23JMvMggnNx9SWSL1d"
@@ -1168,7 +1168,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 130000,
       "name": "El Sur De La Playa",
       "url": "https://open.spotify.com/track/10OirwvrDIp2KymmwGQ5Rw"
@@ -1186,7 +1186,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 134250,
       "name": "Elizabeth",
       "url": "https://open.spotify.com/track/79Z5yXBRvSyTkClUowAiWe"
@@ -1356,7 +1356,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 164000,
       "name": "Evening Moon",
       "url": "https://open.spotify.com/track/0R8IzgJ8CVVtYAJ4sDiGqr"
@@ -1464,7 +1464,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 122053,
       "name": "Galactic Dream",
       "url": "https://open.spotify.com/track/3TQRCNmBo9OZqylFqf7704"
@@ -1558,7 +1558,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 124836,
       "name": "Grindenwald",
       "url": "https://open.spotify.com/track/7CXyCkaDup65KOrBWrUeAC"
@@ -1630,7 +1630,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 144654,
       "name": "In Any Direction",
       "url": "https://open.spotify.com/track/3e5pYvJwKCGq8aYD5wrUdt"
@@ -1882,6 +1882,24 @@
       "duration_ms": 182198,
       "name": "Lake Tahoe",
       "url": "https://open.spotify.com/track/1WzAwlgMrKrbImVPK7nxHY"
+    },
+    {
+      "album": {
+        "name": "Las Calles de Sevilla",
+        "url": "https://open.spotify.com/album/0aPTMa0ovUJ4YLS8txC33H"
+      },
+      "artists": [
+        {
+          "name": "M. Rose",
+          "url": "https://open.spotify.com/artist/6mDntABgyJFtNZ3IkqCJIn"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141839,
+      "name": "Las Calles de Sevilla",
+      "url": "https://open.spotify.com/track/6Gmvj9SS4bD8GdG2OQtOCj"
     },
     {
       "album": {
@@ -2398,7 +2416,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 131750,
       "name": "Neighbours",
       "url": "https://open.spotify.com/track/0otKrLgbKomSRpuD3kGa12"
@@ -2510,7 +2528,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 148506,
       "name": "Ocean Haze",
       "url": "https://open.spotify.com/track/6YSDucCL3s410c2X02T6q8"
@@ -2600,7 +2618,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 132500,
       "name": "Papaver Sent",
       "url": "https://open.spotify.com/track/3XtCzcM0ZuhiqXBfDXH3RJ"
@@ -2864,7 +2882,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 125036,
       "name": "Quiet Echoes",
       "url": "https://open.spotify.com/track/5WMGSUKlxniqWzMgTPeQs3"
@@ -3222,7 +3240,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 129675,
       "name": "Serene Sea",
       "url": "https://open.spotify.com/track/5mfYwOxLzCLO0yiUpklhxI"
@@ -3258,7 +3276,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 128000,
       "name": "Seville",
       "url": "https://open.spotify.com/track/1pkqemCYXtYloDgcWgInN3"
@@ -3276,7 +3294,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 175013,
       "name": "Shades of Gold",
       "url": "https://open.spotify.com/track/1DwsosLW4IcmnhHQvIoLyY"
@@ -3352,7 +3370,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 147725,
       "name": "Sound of Speech",
       "url": "https://open.spotify.com/track/7JW97t2t5VSwnInDKb9KaK"
@@ -3830,7 +3848,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 151254,
       "name": "Travels With",
       "url": "https://open.spotify.com/track/4JDoLzT7035DoHKErpgDQV"
@@ -3978,7 +3996,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 117625,
       "name": "Wandering Heart",
       "url": "https://open.spotify.com/track/2CBBLrBIdKR5AMbxKmgZY0"
@@ -4032,7 +4050,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 152500,
       "name": "Windwhispers",
       "url": "https://open.spotify.com/track/2n9g8qHLjanQ5eSpDu20cp"

@@ -4,7 +4,7 @@
 
 > Level up your gaming with the best copyright\-free music from NCS \(NoCopyrightSounds\)\. Epic EDM, electronic anthems, bass and high\-energy tracks for gaming videos, YouTube, Twitch streams and more\. Updated regularly with fresh releases and fan favourites\. 🎮
 
-620 songs - 1 day 8 hr 7 min
+622 songs - 1 day 8 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -228,6 +228,7 @@
 | [Ghost Town](https://open.spotify.com/track/2YO54djjxe6AYyhCpYZm2s) | [Arcando](https://open.spotify.com/artist/0ycvq8upLhNmddPdQXhLOy), [ThatBehavior](https://open.spotify.com/artist/5t9XxQeHFQ0dXRbbEK7MjB), [Vanessa Campagna](https://open.spotify.com/artist/4a4KcYuu2DZrL8sTGyu5sM) | [Ghost Town](https://open.spotify.com/album/2gTAy9SOcnOWdMxxtFT3nv) | 2:32 | 2022-10-18 | 2023-08-11 |
 | [Give It To Me](https://open.spotify.com/track/7e183uUugg3fWXxkTZRa2L) | [Cesqeaux](https://open.spotify.com/artist/1EAFXic0Cfiwpe7nSuTrGL), [Tisoki](https://open.spotify.com/artist/0XW7mqhbaQnRtHmwfAVg64) | [Give It To Me](https://open.spotify.com/album/6e9kvUHw10kurARb524Pyf) | 2:46 | 2026-11-22 |  |
 | [Give It To Me \(NCS\)](https://open.spotify.com/track/5J5lXkB6oycwehvBJBmaUc) | [Cesqeaux](https://open.spotify.com/artist/1EAFXic0Cfiwpe7nSuTrGL), [Tisoki](https://open.spotify.com/artist/0XW7mqhbaQnRtHmwfAVg64) | [Give It To Me \(NCS\)](https://open.spotify.com/album/4ZF80hXHTGvFwFDa9wyOIL) | 2:46 | 2023-03-17 | 2026-11-23 |
+| [GIVE ME A SIGN](https://open.spotify.com/track/1wTC4eZFFGjcrMAfdRUdoc) | [tonytonychopper999](https://open.spotify.com/artist/4s6Z4DHaTxDZ4HLG4GMCvM) | [GIVE ME A SIGN](https://open.spotify.com/album/4Tocks0XHty94Fixj6mGgA) | 2:25 | 2026-12-18 |  |
 | [Give Up On You](https://open.spotify.com/track/1Ju1JMsx9zmVxAHYnt7Iv9) | [hayve](https://open.spotify.com/artist/6HT10ZbNJFIRYirBe3PTxs), [ROY KNOX](https://open.spotify.com/artist/6rADW3yvxPKpxWuNUKEed3), [imallryt](https://open.spotify.com/artist/5WXjAq5jNEHfrvZDhEYDDD) | [Give Up On You](https://open.spotify.com/album/3fWEMGfQhcEp7rm0A2V5Ni) | 2:35 | 2022-02-03 | 2022-09-15 |
 | [Gone](https://open.spotify.com/track/0imRyOIkwxkEzdNikpK3UM) | [Wiguez](https://open.spotify.com/artist/25waW5SfUCXqYCUeV8gvvU), [Rico 56](https://open.spotify.com/artist/1fMQutD7EmZamY65WftFWm) | [4 LOVE](https://open.spotify.com/album/2t6EAss7zjbFsn7F3xrNCe) | 2:39 | 2023-02-14 | 2023-08-11 |
 | [Good With It](https://open.spotify.com/track/3YOaNc8IzHkGCKqoP4ePBa) | [Rameses B](https://open.spotify.com/artist/06EfEcjc0vdvI6VNL0soIO), [SOUNDR](https://open.spotify.com/artist/0YnlfML5Nu6DrpCshXMH0X) | [Good With It](https://open.spotify.com/album/0RtdWilPUDpbDjs4Gc8yV5) | 3:52 | 2022-12-02 | 2023-08-11 |
@@ -298,6 +299,7 @@
 | [LET THEM HAVE IT](https://open.spotify.com/track/2jIsuagXr3WQcLncgEdyDv) | [ANGELPLAYA](https://open.spotify.com/artist/4WcJRxmR6wNm0L1acKLKVo) | [LET THEM HAVE IT](https://open.spotify.com/album/3Ac3YKOao4WGPs3GiD06ZA) | 2:19 | 2026-11-22 |  |
 | [Let's Play](https://open.spotify.com/track/4XoTO4jKYPdvGyfj0cUqVP) | [MADZI](https://open.spotify.com/artist/3TfYPq0TUpyzE2QR4iEU8K) | [Let's Play](https://open.spotify.com/album/364GIgp0PFkrFr7FaqGP6K) | 2:32 | 2024-07-08 | 2026-11-23 |
 | [LEVITATE](https://open.spotify.com/track/1CTtPSqqZEGXOi42FFb736) | [Neoni](https://open.spotify.com/artist/38wxcfNEqMwuPniHvplin5) | [LEVITATE](https://open.spotify.com/album/0D8oXXB0uBxGCsjUeLmkay) | 3:03 | 2022-02-03 | 2023-08-11 |
+| [liar](https://open.spotify.com/track/1POhydmoenVbY3AXcDLJVu) | [SAY3AM](https://open.spotify.com/artist/3UxUktdCJsomjKqozWDWSu), [CXSMPX](https://open.spotify.com/artist/5Oqwobm3opos4qxXF5jLhA) | [liar](https://open.spotify.com/album/3MY2vvQBaJRM8NAFCvSUdl) | 2:41 | 2026-12-18 |  |
 | [Light](https://open.spotify.com/track/6pO4iuzfi0PVODLtm0y4dN) | [Andromedik](https://open.spotify.com/artist/7miXLG9boDOGHJaEelSL7T), [Murdock](https://open.spotify.com/artist/501MfkAIop4dRLvOqjlMHl), [Dualistic](https://open.spotify.com/artist/5kVFEq0ZL9wPGx6nnJDcm8) | [Light](https://open.spotify.com/album/2TGOblwUSAVufEeIDQeOoP) | 4:13 | 2023-01-20 | 2024-11-20 |
 | [Lightning Child](https://open.spotify.com/track/2cfwF2Xl7qC5IDkYX4a22S) | [Raiko](https://open.spotify.com/artist/3WSfFTgrSbcAMbZaGfKvzC), [Remi Willow](https://open.spotify.com/artist/4r7tEhBT2Qrr5VaiWBJQm0) | [Lightning Child](https://open.spotify.com/album/3yaeX1JEXZuJedDdBg5AG5) | 3:03 | 2026-11-22 |  |
 | [Lights](https://open.spotify.com/track/5ClsKXRg335WLC1SOJxfVG) | [Whales](https://open.spotify.com/artist/5zId1SmYy46E9v2KQsSTFR) | [Lights](https://open.spotify.com/album/6z03XGw4rRfXExUIbLJUWw) | 3:15 | 2026-11-22 |  |

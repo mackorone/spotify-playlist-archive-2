@@ -4,7 +4,7 @@
 
 > 香港獨立樂隊及音樂人新浪潮集合晒喺度！記得聽真啲！Cover:   COPAK
 
-1,798 songs - 4 day 5 hr 26 min
+1,799 songs - 4 day 5 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1390,6 +1390,7 @@
 | [小鹿亂撞\(feat\. Teriver Cheung\)](https://open.spotify.com/track/2t5nL7RagGw1jJGy0Bve76) | [Novel Friday](https://open.spotify.com/artist/2c2dutthGptIGoIlB6Nh68), [Teriver Cheung](https://open.spotify.com/artist/4vPd1Ln6Xn65TCTvhT6ARy) | [小鹿亂撞\(feat\. Teriver Cheung\)](https://open.spotify.com/album/65MVSKnupszlQDM48dTzqr) | 4:06 | 2022-05-26 | 2022-07-29 |
 | [少甜](https://open.spotify.com/track/0iDcvBt8SH50PaEc7ZPD5e) | [Lester Lam 藍奕持](https://open.spotify.com/artist/2oicwXEZfc7OVHxgpszBX9) | [少甜](https://open.spotify.com/album/14YapR2na4uJRXj5K6ljPK) | 2:43 | 2026-04-23 | 2026-09-25 |
 | [尖沙咀P出口](https://open.spotify.com/track/30nrLOtULxN9OoqMtDcFdg) | [Salty Chick](https://open.spotify.com/artist/37gag5BhRpch91IX5dEf5A) | [尖沙咀P出口](https://open.spotify.com/album/1f49qUyAIJtSb4Zli6Dg0Q) | 3:10 | 2024-03-21 | 2024-11-15 |
+| [就係咁隨意](https://open.spotify.com/track/5kinEjhrEAsPD7OuJ94Gle) | [Teddy Fan](https://open.spotify.com/artist/2xcfjDx4F8seDu5jN0geQH) | [就係咁隨意](https://open.spotify.com/album/7EhNXwQqUz5TXyFTZ5Hvio) | 2:45 | 2026-12-17 |  |
 | [就係自己友](https://open.spotify.com/track/32CIyZTHJmgqwKaXzKOXQm) | [Billy Choi](https://open.spotify.com/artist/1tHLv9kMiqAZhpMEGZ4rFw) | [就係自己友](https://open.spotify.com/album/2Wi9QmjhuLLnpphJvV88us) | 3:16 | 2024-08-01 | 2024-11-15 |
 | [就這樣結束](https://open.spotify.com/track/6eCwLQW1wfuv0MpMR3JdGD) | [Salty Chick](https://open.spotify.com/artist/37gag5BhRpch91IX5dEf5A) | [使人生change雞湯](https://open.spotify.com/album/3qSu8j2Jt0ZitleGqi4lqk) | 2:49 | 2024-11-22 | 2025-03-14 |
 | [尾班機](https://open.spotify.com/track/3vRIimxnT6mDObIRzsaWrB) | [MATCH](https://open.spotify.com/artist/3Chg16F5OR4qSf1zE4vywa) | [尾班機](https://open.spotify.com/album/3KnSzDopyBIVdyXm5iMKOl) | 3:56 | 2024-08-29 | 2024-12-13 |

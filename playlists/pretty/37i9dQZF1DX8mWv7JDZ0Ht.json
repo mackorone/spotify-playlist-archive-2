@@ -1,6 +1,6 @@
 {
   "description": "Novidades e hits do pop nacional pra te deixar mais leve. Foto: Elana Dara",
-  "num_followers": 432414,
+  "num_followers": 432404,
   "original_name": "Pop Leve",
   "owner": {
     "name": "Spotify",
@@ -231,6 +231,22 @@
     {
       "added_at": "2026-12-18 03:00:25",
       "album": {
+        "name": "Luzes de Dezembro",
+        "url": "https://open.spotify.com/album/3tSU8C8h4fTixuXbf9yRXM"
+      },
+      "artists": [
+        {
+          "name": "Mariana Nolasco",
+          "url": "https://open.spotify.com/artist/2DMXwm5MCyjDIQ7W3Zh7EH"
+        }
+      ],
+      "duration_ms": 120118,
+      "name": "Luzes de Dezembro - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/6DaJYNMuQRhL5FWOx6LOUN"
+    },
+    {
+      "added_at": "2026-12-18 03:00:25",
+      "album": {
         "name": "Emaranhei",
         "url": "https://open.spotify.com/album/75Q84Fp94DPjOYcxTtKUTR"
       },
@@ -251,38 +267,18 @@
     {
       "added_at": "2026-12-18 03:00:25",
       "album": {
-        "name": "Luzes de Dezembro",
-        "url": "https://open.spotify.com/album/3tSU8C8h4fTixuXbf9yRXM"
+        "name": "Disco Tropical",
+        "url": "https://open.spotify.com/album/48u742La5dmspDrdWrvHvC"
       },
       "artists": [
         {
-          "name": "Mariana Nolasco",
-          "url": "https://open.spotify.com/artist/2DMXwm5MCyjDIQ7W3Zh7EH"
+          "name": "Lucas Pretti",
+          "url": "https://open.spotify.com/artist/248XKLuHF7rx0BAJmgq1Op"
         }
       ],
-      "duration_ms": 120118,
-      "name": "Luzes de Dezembro - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/6DaJYNMuQRhL5FWOx6LOUN"
-    },
-    {
-      "added_at": "2026-12-18 03:00:25",
-      "album": {
-        "name": "Sussurrou",
-        "url": "https://open.spotify.com/album/4XdszGEKZYCWSpB3cwEONA"
-      },
-      "artists": [
-        {
-          "name": "Guga Lamar",
-          "url": "https://open.spotify.com/artist/3QigRg4SZFhg2NWT9LD80N"
-        },
-        {
-          "name": "IVYSON",
-          "url": "https://open.spotify.com/artist/4oZ941RuRcTCaWxV8YptJu"
-        }
-      ],
-      "duration_ms": 165500,
-      "name": "Sussurrou",
-      "url": "https://open.spotify.com/track/0icRdAELjHn3D3nKjSSDkh"
+      "duration_ms": 177655,
+      "name": "Jungle Kids",
+      "url": "https://open.spotify.com/track/7KMFSpd2r9OqOCQBgpXXFI"
     },
     {
       "added_at": "2026-12-18 03:00:25",
@@ -315,18 +311,22 @@
     {
       "added_at": "2026-12-18 03:00:25",
       "album": {
-        "name": "Disco Tropical",
-        "url": "https://open.spotify.com/album/48u742La5dmspDrdWrvHvC"
+        "name": "Sussurrou",
+        "url": "https://open.spotify.com/album/4XdszGEKZYCWSpB3cwEONA"
       },
       "artists": [
         {
-          "name": "Lucas Pretti",
-          "url": "https://open.spotify.com/artist/248XKLuHF7rx0BAJmgq1Op"
+          "name": "Guga Lamar",
+          "url": "https://open.spotify.com/artist/3QigRg4SZFhg2NWT9LD80N"
+        },
+        {
+          "name": "IVYSON",
+          "url": "https://open.spotify.com/artist/4oZ941RuRcTCaWxV8YptJu"
         }
       ],
-      "duration_ms": 177655,
-      "name": "Jungle Kids",
-      "url": "https://open.spotify.com/track/7KMFSpd2r9OqOCQBgpXXFI"
+      "duration_ms": 165500,
+      "name": "Sussurrou",
+      "url": "https://open.spotify.com/track/0icRdAELjHn3D3nKjSSDkh"
     },
     {
       "added_at": "2026-12-18 03:00:25",
@@ -371,6 +371,22 @@
     {
       "added_at": "2026-12-18 03:00:25",
       "album": {
+        "name": "AMARINA Canta Kid Abelha",
+        "url": "https://open.spotify.com/album/4iuSPxyDs724tP27eWWrEP"
+      },
+      "artists": [
+        {
+          "name": "AMARINA",
+          "url": "https://open.spotify.com/artist/51NkA7l8OQvbk3p40xzdYG"
+        }
+      ],
+      "duration_ms": 227410,
+      "name": "L\u00e1grimas e Chuva",
+      "url": "https://open.spotify.com/track/5nZ8tWzucUEgElfP919F3A"
+    },
+    {
+      "added_at": "2026-12-18 03:00:25",
+      "album": {
         "name": "Rubel & Orquestra (Ao Vivo)",
         "url": "https://open.spotify.com/album/3NGLa8zENIze1NTD71K1eY"
       },
@@ -399,22 +415,6 @@
       "duration_ms": 244877,
       "name": "Acontece - Spotify e J\u00e3o: Cada lembran\u00e7a nos trouxe at\u00e9 aqui - Ao Vivo",
       "url": "https://open.spotify.com/track/1V8ZAy7X8N09WHXFQYAwcl"
-    },
-    {
-      "added_at": "2026-12-18 03:00:25",
-      "album": {
-        "name": "AMARINA Canta Kid Abelha",
-        "url": "https://open.spotify.com/album/4iuSPxyDs724tP27eWWrEP"
-      },
-      "artists": [
-        {
-          "name": "AMARINA",
-          "url": "https://open.spotify.com/artist/51NkA7l8OQvbk3p40xzdYG"
-        }
-      ],
-      "duration_ms": 227410,
-      "name": "L\u00e1grimas e Chuva",
-      "url": "https://open.spotify.com/track/5nZ8tWzucUEgElfP919F3A"
     },
     {
       "added_at": "2026-12-18 03:00:25",
@@ -543,6 +543,26 @@
     {
       "added_at": "2026-12-18 03:00:25",
       "album": {
+        "name": "Branca",
+        "url": "https://open.spotify.com/album/2JcdU4HBsoWM1jeLJQkNGt"
+      },
+      "artists": [
+        {
+          "name": "Zecca",
+          "url": "https://open.spotify.com/artist/6rJsohcj1w6VKAoyDwSXcS"
+        },
+        {
+          "name": "Tianastacia",
+          "url": "https://open.spotify.com/artist/3ucYi2JRu3j12lHbfqms9u"
+        }
+      ],
+      "duration_ms": 168051,
+      "name": "Branca",
+      "url": "https://open.spotify.com/track/5VXwwVcGmd1kiG1hC5tan6"
+    },
+    {
+      "added_at": "2026-12-18 03:00:25",
+      "album": {
         "name": "Quando me ver passar",
         "url": "https://open.spotify.com/album/2xUiJzdSoTEB16fD117fR7"
       },
@@ -555,6 +575,22 @@
       "duration_ms": 134753,
       "name": "Quando me ver passar",
       "url": "https://open.spotify.com/track/2CUIL76u0Nh37k1hcIwC4P"
+    },
+    {
+      "added_at": "2026-12-18 03:00:25",
+      "album": {
+        "name": "me devora (no canto da cama)",
+        "url": "https://open.spotify.com/album/4wGcJDkEMWcRuwahExFw6Q"
+      },
+      "artists": [
+        {
+          "name": "garotamilena",
+          "url": "https://open.spotify.com/artist/1DwC5f9hcduIrHM6gp7mVo"
+        }
+      ],
+      "duration_ms": 158445,
+      "name": "me devora (no canto da cama)",
+      "url": "https://open.spotify.com/track/0CLQ7zlbTepVX6j1sJpccP"
     },
     {
       "added_at": "2026-12-18 03:00:25",
@@ -579,42 +615,6 @@
     {
       "added_at": "2026-12-18 03:00:25",
       "album": {
-        "name": "me devora (no canto da cama)",
-        "url": "https://open.spotify.com/album/4wGcJDkEMWcRuwahExFw6Q"
-      },
-      "artists": [
-        {
-          "name": "garotamilena",
-          "url": "https://open.spotify.com/artist/1DwC5f9hcduIrHM6gp7mVo"
-        }
-      ],
-      "duration_ms": 158445,
-      "name": "me devora (no canto da cama)",
-      "url": "https://open.spotify.com/track/0CLQ7zlbTepVX6j1sJpccP"
-    },
-    {
-      "added_at": "2026-12-18 03:00:25",
-      "album": {
-        "name": "Branca",
-        "url": "https://open.spotify.com/album/2JcdU4HBsoWM1jeLJQkNGt"
-      },
-      "artists": [
-        {
-          "name": "Zecca",
-          "url": "https://open.spotify.com/artist/6rJsohcj1w6VKAoyDwSXcS"
-        },
-        {
-          "name": "Tianastacia",
-          "url": "https://open.spotify.com/artist/3ucYi2JRu3j12lHbfqms9u"
-        }
-      ],
-      "duration_ms": 168051,
-      "name": "Branca",
-      "url": "https://open.spotify.com/track/5VXwwVcGmd1kiG1hC5tan6"
-    },
-    {
-      "added_at": "2026-12-18 03:00:25",
-      "album": {
         "name": "Pra Almar no Frio",
         "url": "https://open.spotify.com/album/28vRC789Hnqk5UKqpvoH0T"
       },
@@ -631,22 +631,6 @@
     {
       "added_at": "2026-12-18 03:00:25",
       "album": {
-        "name": "Bela Vista, 133",
-        "url": "https://open.spotify.com/album/47l7dEphOlDIUb0anLNH0w"
-      },
-      "artists": [
-        {
-          "name": "Bryan Behr",
-          "url": "https://open.spotify.com/artist/1nbIxJpSdhe1dzImxd8WfF"
-        }
-      ],
-      "duration_ms": 143810,
-      "name": "Concreto, ferro e saudade",
-      "url": "https://open.spotify.com/track/5F93PvARHaMpnkzCdK7rkQ"
-    },
-    {
-      "added_at": "2026-12-18 03:00:25",
-      "album": {
         "name": "QUASE",
         "url": "https://open.spotify.com/album/5i3ZFneZMIxAtBSpcQFyFZ"
       },
@@ -659,6 +643,22 @@
       "duration_ms": 158023,
       "name": "QUASE",
       "url": "https://open.spotify.com/track/5df0v8MZSS3Tp5f1dgVSjo"
+    },
+    {
+      "added_at": "2026-12-18 03:00:25",
+      "album": {
+        "name": "Bela Vista, 133",
+        "url": "https://open.spotify.com/album/47l7dEphOlDIUb0anLNH0w"
+      },
+      "artists": [
+        {
+          "name": "Bryan Behr",
+          "url": "https://open.spotify.com/artist/1nbIxJpSdhe1dzImxd8WfF"
+        }
+      ],
+      "duration_ms": 143810,
+      "name": "Concreto, ferro e saudade",
+      "url": "https://open.spotify.com/track/5F93PvARHaMpnkzCdK7rkQ"
     },
     {
       "added_at": "2026-12-18 03:00:25",
@@ -767,6 +767,22 @@
     {
       "added_at": "2026-12-18 03:00:25",
       "album": {
+        "name": "Camomila",
+        "url": "https://open.spotify.com/album/2nJ0mtFA55IltDGnAlXhYl"
+      },
+      "artists": [
+        {
+          "name": "Leo Schiappadini",
+          "url": "https://open.spotify.com/artist/0Pexv1Z2KnlQylSyrwlTcr"
+        }
+      ],
+      "duration_ms": 190000,
+      "name": "Camomila",
+      "url": "https://open.spotify.com/track/5ArcYmUZCUH5tVQCNP7IhR"
+    },
+    {
+      "added_at": "2026-12-18 03:00:25",
+      "album": {
         "name": "NORTEAR",
         "url": "https://open.spotify.com/album/11sBu1W6HvPSC9KrgIQLjq"
       },
@@ -787,18 +803,18 @@
     {
       "added_at": "2026-12-18 03:00:25",
       "album": {
-        "name": "Camomila",
-        "url": "https://open.spotify.com/album/2nJ0mtFA55IltDGnAlXhYl"
+        "name": "Inimagin\u00e1vel (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/1AjehfvtwQTt5vFZMbv8Ue"
       },
       "artists": [
         {
-          "name": "Leo Schiappadini",
-          "url": "https://open.spotify.com/artist/0Pexv1Z2KnlQylSyrwlTcr"
+          "name": "Rod Melim",
+          "url": "https://open.spotify.com/artist/1jrAx0NUqEwHHkkxD2UbAM"
         }
       ],
-      "duration_ms": 190000,
-      "name": "Camomila",
-      "url": "https://open.spotify.com/track/5ArcYmUZCUH5tVQCNP7IhR"
+      "duration_ms": 189073,
+      "name": "M\u00e1gica - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/3FH8pFYgAjejTNrztxUU0B"
     },
     {
       "added_at": "2026-12-18 03:00:25",
@@ -827,22 +843,6 @@
       "duration_ms": 124005,
       "name": "Onde Mora Voc\u00ea",
       "url": "https://open.spotify.com/track/55e8KE3qMjGejMgwMm6si7"
-    },
-    {
-      "added_at": "2026-12-18 03:00:25",
-      "album": {
-        "name": "Inimagin\u00e1vel (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/1AjehfvtwQTt5vFZMbv8Ue"
-      },
-      "artists": [
-        {
-          "name": "Rod Melim",
-          "url": "https://open.spotify.com/artist/1jrAx0NUqEwHHkkxD2UbAM"
-        }
-      ],
-      "duration_ms": 189073,
-      "name": "M\u00e1gica - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/3FH8pFYgAjejTNrztxUU0B"
     },
     {
       "added_at": "2026-12-18 03:00:25",
@@ -1103,6 +1103,22 @@
     {
       "added_at": "2026-12-18 03:00:25",
       "album": {
+        "name": "Chuva de Ver\u00e3o",
+        "url": "https://open.spotify.com/album/1eJcnVDAiY1dWH3daN9sMo"
+      },
+      "artists": [
+        {
+          "name": "Pilar",
+          "url": "https://open.spotify.com/artist/73m22Pkj7wtATvxtsnuLhe"
+        }
+      ],
+      "duration_ms": 166736,
+      "name": "Chuva de Ver\u00e3o",
+      "url": "https://open.spotify.com/track/2lcbWL9oyHhlfxZzlKoCBB"
+    },
+    {
+      "added_at": "2026-12-18 03:00:25",
+      "album": {
         "name": "Tudo que deu pra fazer em um ano",
         "url": "https://open.spotify.com/album/5ef1VhRr9OuXuEnqErdp5I"
       },
@@ -1119,38 +1135,6 @@
       "duration_ms": 131538,
       "name": "Nada vai ser como antes",
       "url": "https://open.spotify.com/track/6EGAre3TGtj7hlhR8C7A1n"
-    },
-    {
-      "added_at": "2026-12-18 03:00:25",
-      "album": {
-        "name": "s\u00f3 n\u00f3s dois",
-        "url": "https://open.spotify.com/album/2kuhmuTN0leFEBwPDJbKzs"
-      },
-      "artists": [
-        {
-          "name": "Davi Sham\u00e1",
-          "url": "https://open.spotify.com/artist/2VYUK62O7RydFXkOBS7rGV"
-        }
-      ],
-      "duration_ms": 180526,
-      "name": "s\u00f3 n\u00f3s dois",
-      "url": "https://open.spotify.com/track/5UabYY9L9GDv2ua4NGY9MV"
-    },
-    {
-      "added_at": "2026-12-18 03:00:25",
-      "album": {
-        "name": "Chuva de Ver\u00e3o",
-        "url": "https://open.spotify.com/album/1eJcnVDAiY1dWH3daN9sMo"
-      },
-      "artists": [
-        {
-          "name": "Pilar",
-          "url": "https://open.spotify.com/artist/73m22Pkj7wtATvxtsnuLhe"
-        }
-      ],
-      "duration_ms": 166736,
-      "name": "Chuva de Ver\u00e3o",
-      "url": "https://open.spotify.com/track/2lcbWL9oyHhlfxZzlKoCBB"
     },
     {
       "added_at": "2026-12-18 03:00:25",
@@ -1175,6 +1159,22 @@
       "duration_ms": 115422,
       "name": "te quero sem final",
       "url": "https://open.spotify.com/track/3KhIaL5rfQFfl2t5K65jN6"
+    },
+    {
+      "added_at": "2026-12-18 03:00:25",
+      "album": {
+        "name": "s\u00f3 n\u00f3s dois",
+        "url": "https://open.spotify.com/album/2kuhmuTN0leFEBwPDJbKzs"
+      },
+      "artists": [
+        {
+          "name": "Davi Sham\u00e1",
+          "url": "https://open.spotify.com/artist/2VYUK62O7RydFXkOBS7rGV"
+        }
+      ],
+      "duration_ms": 180526,
+      "name": "s\u00f3 n\u00f3s dois",
+      "url": "https://open.spotify.com/track/5UabYY9L9GDv2ua4NGY9MV"
     },
     {
       "added_at": "2026-12-18 03:00:25",
@@ -1363,6 +1363,22 @@
     {
       "added_at": "2026-12-18 03:00:25",
       "album": {
+        "name": "Beira Do Mar 2",
+        "url": "https://open.spotify.com/album/0S3Rn398I6Od2gxjsPpdYI"
+      },
+      "artists": [
+        {
+          "name": "Rod Melim",
+          "url": "https://open.spotify.com/artist/1jrAx0NUqEwHHkkxD2UbAM"
+        }
+      ],
+      "duration_ms": 178022,
+      "name": "Segundo Perdido",
+      "url": "https://open.spotify.com/track/3ECTwYBE9u4edDE2pYw4Pt"
+    },
+    {
+      "added_at": "2026-12-18 03:00:25",
+      "album": {
         "name": "Clau (Live Forno Session)",
         "url": "https://open.spotify.com/album/2AWtUfPm4zKsMBCnYOKZvE"
       },
@@ -1379,22 +1395,6 @@
       "duration_ms": 225267,
       "name": "Cigana - Live Forno Session",
       "url": "https://open.spotify.com/track/60mB0tUVE7Z5x2u3Q172ib"
-    },
-    {
-      "added_at": "2026-12-18 03:00:25",
-      "album": {
-        "name": "Beira Do Mar 2",
-        "url": "https://open.spotify.com/album/0S3Rn398I6Od2gxjsPpdYI"
-      },
-      "artists": [
-        {
-          "name": "Rod Melim",
-          "url": "https://open.spotify.com/artist/1jrAx0NUqEwHHkkxD2UbAM"
-        }
-      ],
-      "duration_ms": 178022,
-      "name": "Segundo Perdido",
-      "url": "https://open.spotify.com/track/3ECTwYBE9u4edDE2pYw4Pt"
     },
     {
       "added_at": "2026-12-18 03:00:25",
@@ -1435,6 +1435,22 @@
     {
       "added_at": "2026-12-18 03:00:25",
       "album": {
+        "name": "Salvador (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/0Pqwh1myv58D8Jto2X5v2d"
+      },
+      "artists": [
+        {
+          "name": "TIAGO IORC",
+          "url": "https://open.spotify.com/artist/4iWkwAVzssjb8XgxdoOL6M"
+        }
+      ],
+      "duration_ms": 143470,
+      "name": "Salvador - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/1IIhN3MkjATKaw4UNhJxeG"
+    },
+    {
+      "added_at": "2026-12-18 03:00:25",
+      "album": {
         "name": "P\u00f4r Do Sol Avisa",
         "url": "https://open.spotify.com/album/5iA2tzeH3oY00TtCvPbNYS"
       },
@@ -1451,22 +1467,6 @@
       "duration_ms": 145079,
       "name": "P\u00f4r Do Sol Avisa",
       "url": "https://open.spotify.com/track/4SfcwRf4bxWOKACtH4uAz8"
-    },
-    {
-      "added_at": "2026-12-18 03:00:25",
-      "album": {
-        "name": "Salvador (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/0Pqwh1myv58D8Jto2X5v2d"
-      },
-      "artists": [
-        {
-          "name": "TIAGO IORC",
-          "url": "https://open.spotify.com/artist/4iWkwAVzssjb8XgxdoOL6M"
-        }
-      ],
-      "duration_ms": 143470,
-      "name": "Salvador - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/1IIhN3MkjATKaw4UNhJxeG"
     },
     {
       "added_at": "2026-12-18 03:00:25",

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-24",
-  "description": "R&B of the moment by the artists of the future. Cover: Karri",
+  "description": "R&B of the moment by the artists of the future. Cover: Qui",
   "name": "R&B Rising",
   "tracks": [
     {
@@ -3462,7 +3462,7 @@
       ],
       "date_added": "2026-06-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 169784,
       "name": "Beautiful Things 1st scene/audition",
       "url": "https://open.spotify.com/track/3FqJdAxQaJBjLPQAbf7tPS"
@@ -5814,7 +5814,7 @@
       ],
       "date_added": "2026-06-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 195000,
       "name": "CANDYLAND!",
       "url": "https://open.spotify.com/track/2TxEe5Rqfzq5z6JG7eEzlh"
@@ -6208,7 +6208,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 214500,
       "name": "Ceiling Fans",
       "url": "https://open.spotify.com/track/0miYpuYzvsiJ2MG4plbhac"
@@ -7141,6 +7141,28 @@
     },
     {
       "album": {
+        "name": "Pretty Strokes",
+        "url": "https://open.spotify.com/album/6Kwg6UwuY6i5ds22C2oo0h"
+      },
+      "artists": [
+        {
+          "name": "Qui",
+          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
+        },
+        {
+          "name": "TheARTI$t",
+          "url": "https://open.spotify.com/artist/0lzz7vFjUA0jCmEy1PR53a"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173760,
+      "name": "Come Inside",
+      "url": "https://open.spotify.com/track/1Cq7TnXM59baHQrPoNreDB"
+    },
+    {
+      "album": {
         "name": "Come Inside",
         "url": "https://open.spotify.com/album/1LkjSwzhtTBxQyVP5YJ9U3"
       },
@@ -7156,7 +7178,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 173760,
       "name": "Come Inside",
       "url": "https://open.spotify.com/track/4LH7yBD5CUbSMLM6aZeqXC"
@@ -11038,6 +11060,24 @@
       "duration_ms": 180000,
       "name": "FADE",
       "url": "https://open.spotify.com/track/0r0MdpaQW7iLmD0OojRK8p"
+    },
+    {
+      "album": {
+        "name": "faded love",
+        "url": "https://open.spotify.com/album/0Qw0sXdNt0EWY6BSvRP4iv"
+      },
+      "artists": [
+        {
+          "name": "RHYN",
+          "url": "https://open.spotify.com/artist/2AoyO95ybHwLeEOgFfje6W"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147465,
+      "name": "faded love",
+      "url": "https://open.spotify.com/track/4N4lNnZJR9jrvx7bMBWLaJ"
     },
     {
       "album": {
@@ -16484,7 +16524,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 177173,
       "name": "Hvnly (feat. JIHYO)",
       "url": "https://open.spotify.com/track/2PqFh92NTHhlbshWLOumzl"
@@ -17246,7 +17286,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 175182,
       "name": "I'll Take Care Of U (ITCOFU)",
       "url": "https://open.spotify.com/track/3g3w1cpcgFS6QEPrjfAAZn"
@@ -18142,7 +18182,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 86648,
       "name": "ironic",
       "url": "https://open.spotify.com/track/20DqrRX3TWpLRE0CgGNWXG"
@@ -29096,7 +29136,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 193803,
       "name": "Roses In The Dark",
       "url": "https://open.spotify.com/track/7jWryoFLkDR1jeht78uUeQ"
@@ -31638,7 +31678,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 181728,
       "name": "Souls Tied",
       "url": "https://open.spotify.com/track/5PuBX5ovZuAsTHSBEXl9vS"
@@ -33270,7 +33310,7 @@
       ],
       "date_added": "2026-06-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 224826,
       "name": "Superstar",
       "url": "https://open.spotify.com/track/1FIHSjnhz7OtPokWOE7hD1"
@@ -34882,6 +34922,28 @@
       "duration_ms": 145964,
       "name": "THIRST",
       "url": "https://open.spotify.com/track/7d5FHMxgFBCATaIWUjpv08"
+    },
+    {
+      "album": {
+        "name": "thoudadoubt",
+        "url": "https://open.spotify.com/album/3DdTJ5XwZ4eY5wn4tIbcgl"
+      },
+      "artists": [
+        {
+          "name": "Makind\u00e9",
+          "url": "https://open.spotify.com/artist/3I3SykpjLRxcEzbiqSbFp1"
+        },
+        {
+          "name": "millkzy",
+          "url": "https://open.spotify.com/artist/7sxM2gRejxUDw7fKtCISzR"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131724,
+      "name": "thoudadoubt",
+      "url": "https://open.spotify.com/track/1NCZos7JB5dzgMNkkdXRd1"
     },
     {
       "album": {
@@ -37300,7 +37362,7 @@
       ],
       "date_added": "2026-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 200727,
       "name": "what did you think love would be?",
       "url": "https://open.spotify.com/track/7cJGicwTADorJ8GfR2hxIB"
@@ -38343,6 +38405,24 @@
     },
     {
       "album": {
+        "name": "Pretty Strokes",
+        "url": "https://open.spotify.com/album/6Kwg6UwuY6i5ds22C2oo0h"
+      },
+      "artists": [
+        {
+          "name": "Qui",
+          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121403,
+      "name": "With U",
+      "url": "https://open.spotify.com/track/2oYq5pizxK4a9UqNgioK7B"
+    },
+    {
+      "album": {
         "name": "With You",
         "url": "https://open.spotify.com/album/1U22hjL3og5gV4xC2x7mQz"
       },
@@ -38774,7 +38854,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 207010,
       "name": "Wouldn't You Like To Know",
       "url": "https://open.spotify.com/track/6Cqt0IQ4OJEB0ndMCd7BI5"
@@ -38828,7 +38908,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 220067,
       "name": "WYW",
       "url": "https://open.spotify.com/track/3ZfkwBDXNyN5rXKzV30zK2"

@@ -4,7 +4,7 @@
 
 > Ouça as novidades e grandes louvores Pentecostais\. Foto: Sara Evelyn
 
-279 songs - 1 day 0 hr 9 min
+281 songs - 1 day 0 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -150,6 +150,7 @@
 | [Me Ajuda Deus](https://open.spotify.com/track/3mxtkBGt6vx4sS1bIicypQ) | [Lucas Roque e Gabriel](https://open.spotify.com/artist/6TNQ4E64w9DeBKWPhKdH4O) | [Me Ajuda Deus](https://open.spotify.com/album/1f8pXGg6sm3ZpqzjdJe6fN) | 4:28 | 2023-01-13 | 2023-02-25 |
 | [Medley \(Revestido de Glória / Desemborca o Vaso / Receba de Deus / Festa no Céu / Fogo Santo / Aqui Tem Glória\) \(Ao Vivo\)](https://open.spotify.com/track/5p63CZ4R0gUE30iL1TbarD) | [Cassiane](https://open.spotify.com/artist/6MQhMvMTFK4nAQzoOKrwY3) | [Medley \(Revestido de Glória / Desemborca o Vaso / Receba de Deus / Festa no Céu / Fogo Santo / Aqui Tem Glória\) \(Ao Vivo\)](https://open.spotify.com/album/6Be9JdrnglYnu86FhhXJPi) | 8:13 | 2023-03-24 | 2023-05-13 |
 | [Melhor Amigo / O Que Seria de Mim \- Ao Vivo](https://open.spotify.com/track/7oIrgnR8LIkuFPJPITmGAE) | [Nair Nany](https://open.spotify.com/artist/2FytFld4ckIocJkdotYqho), [Dimy Francisco](https://open.spotify.com/artist/0IhNu2CI6WYmku2qxXPUX8), [Eunice Zumbuca](https://open.spotify.com/artist/23Kx0j8nIsQ7J7PcvWfV1p) | [Melhor Amigo / O Que Seria de Mim \(Ao Vivo\)](https://open.spotify.com/album/0M1MWbqzgq6IKEgS5LgfN7) | 11:18 | 2025-08-01 | 2026-04-21 |
+| [Mesmo Sendo Deus \(Ao Vivo\)](https://open.spotify.com/track/2oM1o88i9GSxnc3CYt6B0R) | [Anderson Freire](https://open.spotify.com/artist/1HxtfSGL8pWUwAyVgpbU5B), [Eli Soares](https://open.spotify.com/artist/5zblJYkCzvB51Jh29FB07V) | [Mesmo Sendo Deus \(Ao Vivo\)](https://open.spotify.com/album/3QxOHFCDkfctdeOp0S6S56) | 5:03 | 2026-12-18 |  |
 | [Metade do Filho \(Ao Vivo\)](https://open.spotify.com/track/0bI0ggOso17BOsNbsVJ2Om) | [Carol Miranda](https://open.spotify.com/artist/2UeU6QwYpItw9sLDw0Ow9g), [Gisele Nascimento](https://open.spotify.com/artist/5vXZDaOrGiU7bvoqJiDo0m) | [Metade do Filho \(Ao Vivo\)](https://open.spotify.com/album/3Z8BEUValYjbut2GmhC4wC) | 5:00 | 2026-02-13 |  |
 | [Meu Deus É Grande](https://open.spotify.com/track/1T1hRHr86C3AkhwZoghk4f) | [Conceição Cabral](https://open.spotify.com/artist/261lMqvy7n9kYVHrAUTOqF) | [Meu Deus É Grande](https://open.spotify.com/album/5cEE4XjAdOvf8rIiRDSHJa) | 5:34 | 2024-09-20 | 2025-04-15 |
 | [Meu Mestre \- Ao Vivo](https://open.spotify.com/track/1Znhv9B3Vq3KiNr09L7YrU) | [Lukas Agustinho](https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O), [Isabela Agustinho](https://open.spotify.com/artist/3JX73Mj715yHnSXe6DOwSt) | [Meu Mestre \(Ao Vivo\)](https://open.spotify.com/album/1CfuJQp4qFRKK4p9ojHQ35) | 4:46 | 2024-08-16 | 2025-09-13 |
@@ -174,6 +175,7 @@
 | [Não Tem Como Dar Errado \- Ao Vivo em Salvador](https://open.spotify.com/track/15DX1TCnLzCXMcjWnsUkMe) | [Maria Marçal](https://open.spotify.com/artist/1pZ1kGj7yoPvG1sSN74imk) | [Não Tem Como Dar Errado](https://open.spotify.com/album/5NMVWJzQs8ZRk5ablWbYW0) | 3:22 | 2025-03-17 | 2025-08-30 |
 | [Não Vai Se Repetir](https://open.spotify.com/track/6TOpwzPKVZzXkb1DPbIIlv) | [Suellen Brum](https://open.spotify.com/artist/69JNsAi4crxqz9IjhQXvqX) | [Não Vai Se Repetir](https://open.spotify.com/album/69wBvGibtNNlm6qK40R1M3) | 4:35 | 2022-09-09 | 2025-04-19 |
 | [O Amor de Deus](https://open.spotify.com/track/33EQhf72X79yomlKYCkIlf) | [Gerson Rufino](https://open.spotify.com/artist/0y9kZHlHvgvMQDcFAQJziR) | [Jesus e Eu](https://open.spotify.com/album/3yirJSowuG0LVwqiuOjN8l) | 4:02 | 2023-04-15 | 2023-05-06 |
+| [O Carpinteiro \- Ao Vivo](https://open.spotify.com/track/75b3tYyV1Fwym8mz8iQyTY) | [Emanuelles](https://open.spotify.com/artist/4vA2shoyNOoU8Lf6ssq4Ap), [Soraya Moraes](https://open.spotify.com/artist/0IPQAIkLxcVSsxlTPPn3Bp) | [Emanuelles Ao Vivo](https://open.spotify.com/album/2MwiiyqhsCe0tua7hswknE) | 2:44 | 2026-12-18 |  |
 | [O Céu Tem Mais](https://open.spotify.com/track/4yNZ4iN6Cinc2leaCnIqhA) | [Valesca Mayssa](https://open.spotify.com/artist/4K4fsuNkaAwysF3AxRPLNh), [Sarah Farias](https://open.spotify.com/artist/3YvHDhzmrkcYZuKN7A2KBK), [Todah Music](https://open.spotify.com/artist/1A5kGvmKIVtX7NhcbtTZJY) | [O Céu Tem Mais](https://open.spotify.com/album/1g1bympJzlFfIie5LZo8qz) | 7:32 | 2022-09-09 | 2025-06-07 |
 | [O Desfecho](https://open.spotify.com/track/1UsGjeLpVIGxcoXUZ1GbBo) | [Kemilly Santos](https://open.spotify.com/artist/0IkWyvcpQ0bdOmRvnJl5ld) | [O Desfecho](https://open.spotify.com/album/0G9gOTBQQWseQIir6oyJLU) | 5:08 | 2022-09-09 | 2023-09-02 |
 | [O Deus Incomparável](https://open.spotify.com/track/2Ssp73mcKby8cJQnonnmtS) | [Ruthe Dayanne](https://open.spotify.com/artist/75b4ed2olY9BBhGZoHDjdo), [Rayanne Vanessa](https://open.spotify.com/artist/0EN9R1jAJm4BRchke0xceY) | [O Deus Incomparável](https://open.spotify.com/album/1YtRptMSLaYic90xjdpLmt) | 4:06 | 2022-09-09 | 2023-07-29 |

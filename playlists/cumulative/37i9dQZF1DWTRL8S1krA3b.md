@@ -4,7 +4,7 @@
 
 > This year's new country holiday songs! Cover: Ashley Cooke
 
-338 songs - 18 hr 9 min
+339 songs - 18 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -58,6 +58,7 @@
 | [Christmas In Dixie](https://open.spotify.com/track/2HUqqFjgoqUgkfckEQo7RX) | [Chris Janson](https://open.spotify.com/artist/60gmlHZmT16wiO9GiXKYK9), [Alabama](https://open.spotify.com/artist/6rJqqRce0Kvo2dJUXoHleC) | [Christmas In Dixie](https://open.spotify.com/album/0HGDbKzBdcSBA2feW9A2bG) | 3:36 | 2024-11-22 | 2025-11-08 |
 | [Christmas in Dixie](https://open.spotify.com/track/5jHnZ8W8oEmhBu6ZHbyJqs) | [Scotty Inman](https://open.spotify.com/artist/3pWCPKVckgJonKRHNkGY2o), [Chosen Road](https://open.spotify.com/artist/2DFoaBr8ZkxOjcQ8Qvwqwh) | [Christmas in Dixie](https://open.spotify.com/album/17y61aySQrunp1m5a95hNo) | 3:30 | 2026-10-30 |  |
 | [Christmas in July](https://open.spotify.com/track/5vvqRqpxUuALe6WS0PDlg5) | [Grace Tyler](https://open.spotify.com/artist/7rJg0c4D0Xu1TtLmkaEMDH) | [A Very Grace Christmas](https://open.spotify.com/album/4hlwbCZXLAtkjFHNwJTICr) | 2:51 | 2026-11-06 |  |
+| [Christmas In Prison \(feat\. Josiah and the Bonnevilles\)](https://open.spotify.com/track/6i1BIjkp0BrdXAZlYtcs5z) | [Max Alan](https://open.spotify.com/artist/5iZ49r3ayCqsUesaetPDcr), [Josiah and the Bonnevilles](https://open.spotify.com/artist/3FMcVBx2TMq2f5gEPcUieC) | [Christmas In Prison \(feat\. Josiah and the Bonnevilles\)](https://open.spotify.com/album/7t9jVz0Rio8AMxq0cc9NnK) | 3:09 | 2026-12-18 |  |
 | [Christmas In The Backyard](https://open.spotify.com/track/4tb8C9aWere1hZXiC5CQcR) | [Morgan Evans](https://open.spotify.com/artist/6fzQ81ouajOEFqCIB9VwrS) | [Christmas In The Backyard](https://open.spotify.com/album/29beFzNrz6x5wI3vAqJytO) | 2:36 | 2023-11-24 | 2024-10-19 |
 | [Christmas Is](https://open.spotify.com/track/3bevuid8HsXwCo3RIzJv0Y) | [MaRynn Taylor](https://open.spotify.com/artist/40oKC5KWScA0TPIiKAofI8) | [Christmas Is](https://open.spotify.com/album/6vsBjtv7f5laIdOB6NNUcM) | 2:55 | 2024-11-01 | 2025-11-08 |
 | [Christmas Isn't Christmas](https://open.spotify.com/track/0pRknaXkPSLsmmkXZz8G0P) | [Michael Bolton](https://open.spotify.com/artist/6YHEMoNPbcheiWS2haGzkn), [Mickey Guyton](https://open.spotify.com/artist/6nfN5B7Jmi853SHa9106Hz) | [Christmas Isn't Christmas](https://open.spotify.com/album/0AGOmWdA3YPhNrKy4GUP3h) | 3:12 | 2023-11-24 | 2024-10-19 |

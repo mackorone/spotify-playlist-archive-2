@@ -4,7 +4,7 @@
 
 > For those who like a little bit of coffee with their Jesus.
 
-638 songs - 1 day 15 hr 22 min
+639 songs - 1 day 15 hr 27 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -139,7 +139,7 @@
 | [Drowning](https://open.spotify.com/track/1HJhbVuPkikmPUSSx48n4a) | [Gabby Poli](https://open.spotify.com/artist/4gLuj01C8v07FzdFOkHPFq) | [Drowning](https://open.spotify.com/album/5xZ5eO5YPmdyqyWyrdnc5W) | 2:42 | 2026-12-07 |  |
 | [dulce sentencia](https://open.spotify.com/track/4I21ggxl4PLkvzXzFkQIye) | [Genock Gabriel](https://open.spotify.com/artist/5g25JYxFKsH3nKaycuSodP) | [dulce sentencia](https://open.spotify.com/album/6kzHf3dtFyk2LbMttSVpKT) | 3:33 | 2026-12-07 |  |
 | [Dusty Bibles](https://open.spotify.com/track/4Ax4D1H5St8eDVkFgiKKZ9) | [Josiah Queen](https://open.spotify.com/artist/7yAymwuYh9RcpX84GSNIq2), [Avery Anna](https://open.spotify.com/artist/5rjz63sgMaAUAyBMyCUK5D) | [Dusty Bibles](https://open.spotify.com/album/47evnhp5JhC3d3CauNzEAU) | 3:10 | 2025-10-19 | 2026-03-24 |
-| [Dwell In The House](https://open.spotify.com/track/3Qo5Y6SA4fRJLmQ1DqLuWH) | [Victory House Worship](https://open.spotify.com/artist/6kzOnutG18rqaBCLzY0gwI) | [LoFi Reimagined, Vol\. 1](https://open.spotify.com/album/0f4sJaVr1cKSJaJRNMFpq3) | 3:57 | 2026-07-29 |  |
+| [Dwell In The House](https://open.spotify.com/track/3Qo5Y6SA4fRJLmQ1DqLuWH) | [Victory House Worship](https://open.spotify.com/artist/6kzOnutG18rqaBCLzY0gwI) | [LoFi Reimagined, Vol\. 1](https://open.spotify.com/album/0f4sJaVr1cKSJaJRNMFpq3) | 3:57 | 2026-07-29 | 2026-12-19 |
 | [Echoes Of Love](https://open.spotify.com/track/5Soqtv37Gb1ROUIAVCfOeW) | [Aremmic](https://open.spotify.com/artist/7BT40oP5mx0gTwoR8KmbCN) | [Echoes Of Love](https://open.spotify.com/album/1mUh5G47foAbuBVgVmbDzt) | 3:31 | 2024-06-23 | 2024-08-03 |
 | [Elohim](https://open.spotify.com/track/5Q4JduIFVtirezPnU9RggG) | [Sondae](https://open.spotify.com/artist/2PCl4hx9Qds8sjcnoWUdqp) | [By The Water](https://open.spotify.com/album/5uPncwBKPjbBEwNfBfS0vn) | 2:50 | 2023-07-28 | 2024-06-24 |
 | [Emoji](https://open.spotify.com/track/1NslSQmmWld562HPeASfst) | [Jonathan McReynolds](https://open.spotify.com/artist/5ItTHwcEtFh6DEOBheMub9), [Jordan G\. Welch](https://open.spotify.com/artist/7FoyFSZKYKQXPDfrITKxrs) | [Closer](https://open.spotify.com/album/7ug3T3uwftsFJqZiUhqYlH) | 4:40 | 2026-04-17 | 2026-07-30 |
@@ -231,6 +231,7 @@
 | [Heavenly Things](https://open.spotify.com/track/5JGZWUlNDO7ArFLmvK7MGD) | [Enter The Worship Circle](https://open.spotify.com/artist/3bMEwmvETOTYS7A53MmWms), [Ben Pasley](https://open.spotify.com/artist/1s3W4h5q7HK0ZqgITQtuBP), [Karla Adolphe](https://open.spotify.com/artist/3lINHrhs0GDu39etcqpMBp) | [Down Here and Up Above \(feat\. Ben Pasley & Karla Adolphe\)](https://open.spotify.com/album/5w3fMNLrbJiBqbUQQNNmdJ) | 4:37 | 2020-08-31 | 2024-06-11 |
 | [Her](https://open.spotify.com/track/4IvgjdQD4mG7yDvftdBOft) | [Leanna Crawford](https://open.spotify.com/artist/3dm6lDgdQh05XDHGhb9XQf) | [Thank God](https://open.spotify.com/album/6KI31QMuC77LZi5GS8Ipqf) | 2:53 | 2026-07-29 |  |
 | [Here In The Moment](https://open.spotify.com/track/1TlIZbnfUgZdW8vRucbYeD) | [Elyssa Figueroa](https://open.spotify.com/artist/0u6BP0u3FLrJrlWU3XwC8l) | [aroma:devotion](https://open.spotify.com/album/0Is8pbhwqDFPyNiAqlkJja) | 3:46 | 2026-07-29 |  |
+| [Hidden](https://open.spotify.com/track/6n0vpKNArOOadmGT1nSNGp) | [Echo Harbor Worship](https://open.spotify.com/artist/0RMjAlLDOtjinKZEj6tJci), [Sarah Kroger](https://open.spotify.com/artist/22cW8LmhiJAWAaFd0cfEbH) | [Hidden](https://open.spotify.com/album/3KUX6F4InRKo4cn0F9QFIO) | 4:42 | 2026-12-07 |  |
 | [hide and seek](https://open.spotify.com/track/05VfUthfCJ34GsPQkQh8nD) | [Hailey Picardi](https://open.spotify.com/artist/1DmaV9kf0Na68JAi0NylBI) | [hide and seek](https://open.spotify.com/album/6X2k0WqDwuRf4h1USksWTv) | 2:47 | 2026-07-29 | 2026-12-08 |
 | [HIGHEST](https://open.spotify.com/track/4S1AZVd2GP4cWRYKVSehoZ) | [Not Klyde](https://open.spotify.com/artist/052Mwr5vCyfzG81pUr19Kw), [LIN D](https://open.spotify.com/artist/5LOZTJ6I1sTLRiK14eSWDr) | [HIGHEST](https://open.spotify.com/album/2lTz1x0IwGgdvqKVg7LDfh) | 3:18 | 2026-07-29 | 2026-12-08 |
 | [Highlands \(Song of Ascent\)](https://open.spotify.com/track/3Zyz8rGBTpSlCUUwIROIPe) | [Shaylee Simeone](https://open.spotify.com/artist/0gp2s7j9MdVVkcu7UIfpHQ) | [Songs I've Needed](https://open.spotify.com/album/3qmGo2mmcMfwD1wBaGD8JO) | 6:31 | 2024-08-03 | 2025-10-11 |

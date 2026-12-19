@@ -4,7 +4,7 @@
 
 > la nuova scena pop 🇮🇹 @gabriele in cover
 
-1,724 songs - 3 day 10 hr 38 min
+1,725 songs - 3 day 10 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1405,6 +1405,7 @@
 | [serie TV](https://open.spotify.com/track/02j3ptVqdbOscaKxHTp0wL) | [Ilaria Kappler](https://open.spotify.com/artist/03s1E1AnbOI5jsZ8CywUBh) | [serie TV](https://open.spotify.com/album/3RF7zl9xjWCHGugy3NqyDm) | 3:02 | 2026-11-26 |  |
 | [serio](https://open.spotify.com/track/0zAfYnYZHkjBcAgl5IoqdR) | [Loomy](https://open.spotify.com/artist/45RGCn3VfDcq6tYwOEObYG) | [serio](https://open.spotify.com/album/5CfIqRuJNNJdaQO0oMkHPH) | 2:10 | 2026-09-17 | 2026-10-09 |
 | [Serotonina \- Sped Up Version](https://open.spotify.com/track/6XStIjezeaLi5aWPMwF2zr) | [ade](https://open.spotify.com/artist/33nZuWJNPGmm9hlpBmSoDq) | [Serotonina](https://open.spotify.com/album/7EKjalDcwBaMcVso4X06PC) | 2:22 | 2024-06-27 | 2024-07-27 |
+| [Serotonina Amica Mia](https://open.spotify.com/track/11TLZRXILMxYinOvqNNwFD) | [SELMI](https://open.spotify.com/artist/52ckPP690n7mGS4jQIDbys) | [Serotonina Amica Mia](https://open.spotify.com/album/0EEJ4GQ1SjSUg8VDEhTboD) | 2:31 | 2026-12-18 |  |
 | [Serratura](https://open.spotify.com/track/0JhubsNzDfRxDjQMAAAV2q) | [Lea Gavino](https://open.spotify.com/artist/5MQsxFq3dAF5ujx3DJjiCL) | [11 volte](https://open.spotify.com/album/4HZ33U04jJcIobqR2f7zqA) | 3:04 | 2026-04-30 | 2026-05-29 |
 | [Settembre ti perdonerò anche se](https://open.spotify.com/track/3yJSb76nbOlK3iZKMxzQR7) | [Nuvola](https://open.spotify.com/artist/1DxW7i7SZhmYiNxXIYbV79) | [Settembre ti perdonerò anche se](https://open.spotify.com/album/7LtrScZDATq4zXff91Mog4) | 3:20 | 2025-09-11 | 2025-10-24 |
 | [settimana](https://open.spotify.com/track/567XQhZ1mzbicn3Xmxd8bV) | [Sethu](https://open.spotify.com/artist/5N9yiZXsLClmcg1KHZuJf5), [Jiz](https://open.spotify.com/artist/38CThoTDmXugNnfonW466d) | [settimana](https://open.spotify.com/album/66wxYSekAvRQ3EeHrytLeV) | 2:18 | 2026-07-30 | 2026-10-16 |

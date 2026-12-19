@@ -26831,6 +26831,24 @@
     },
     {
       "album": {
+        "name": "Serotonina Amica Mia",
+        "url": "https://open.spotify.com/album/0EEJ4GQ1SjSUg8VDEhTboD"
+      },
+      "artists": [
+        {
+          "name": "SELMI",
+          "url": "https://open.spotify.com/artist/52ckPP690n7mGS4jQIDbys"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151209,
+      "name": "Serotonina Amica Mia",
+      "url": "https://open.spotify.com/track/11TLZRXILMxYinOvqNNwFD"
+    },
+    {
+      "album": {
         "name": "11 volte",
         "url": "https://open.spotify.com/album/4HZ33U04jJcIobqR2f7zqA"
       },

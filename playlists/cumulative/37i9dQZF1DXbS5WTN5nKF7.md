@@ -2,7 +2,7 @@
 
 ### [Hit Radio](https://open.spotify.com/playlist/37i9dQZF1DXbS5WTN5nKF7)
 
-> Le meilleur des hits avec Teddy Swims.
+> Le meilleur des hits avec TeddyBear.
 
 573 songs - 1 day 5 hr 40 min
 

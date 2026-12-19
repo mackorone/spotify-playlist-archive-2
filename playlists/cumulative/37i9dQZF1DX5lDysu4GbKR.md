@@ -2,9 +2,9 @@
 
 ### [Acoustic Soul](https://open.spotify.com/playlist/37i9dQZF1DX5lDysu4GbKR)
 
-> Stripped back vibes\. Cover:  EJ Ross
+> Stripped back vibes\. Cover: Kehlani
 
-325 songs - 18 hr 47 min
+326 songs - 18 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -273,6 +273,7 @@
 | [Spell It Out \- Demo](https://open.spotify.com/track/1KdJeNUjmIdA3qoSsA1YxI) | [Sophia Galaté](https://open.spotify.com/artist/04S1CtevxNth6ziKrxx7AZ) | [Spell It Out \(Demo\)](https://open.spotify.com/album/2wVazdXHkuNXghWKOI9kPU) | 3:06 | 2024-12-06 |  |
 | [START OVER \- Acoustic](https://open.spotify.com/track/6GJfB3PI0OAkyXsDEZKc6H) | [chromonicci](https://open.spotify.com/artist/746nA9NSKsqBDRk343UtkE) | [START OVER II.](https://open.spotify.com/album/7GyuBVawGjSCm4FFMgTh25) | 3:38 | 2025-11-21 |  |
 | [Step Back \- Acoustic](https://open.spotify.com/track/2wNrBuvxAaNgqzs52bXIPj) | [Storm Ford](https://open.spotify.com/artist/0On2yf7ZQXFJJ4CbZoYty2) | [Deposit](https://open.spotify.com/album/6Q3hvYLQBNK5vsq2ZXFjBU) | 2:59 | 2026-03-13 |  |
+| [Still \- Live from Blue Note LA](https://open.spotify.com/track/1RcvVAzMivJh644ox2bkpi) | [Kehlani](https://open.spotify.com/artist/0cGUm45nv7Z6M6qdXYQGTX) | [Kehlani, Live from Blue Note LA](https://open.spotify.com/album/5ZWFw0A5o2EulZXe8wy8Kd) | 4:16 | 2026-12-18 |  |
 | [Still \- Mahogany Sessions](https://open.spotify.com/track/3oVKIhOJZwe2BttWt3yYbG) | [Noah Slee](https://open.spotify.com/artist/2inX1svE5swPuIBIJdrFyo), [Mahogany](https://open.spotify.com/artist/4Kp21tQEUB0PHgNV3B86ah) | [America / Still \(Mahogany Sessions\)](https://open.spotify.com/album/2AIEo0JzqtJX6iyuZWDtqw) | 3:18 | 2022-12-15 | 2023-04-09 |
 | [Still \- Mahogany Sessions](https://open.spotify.com/track/4YE0W3TgLWGr5lbRjCynfl) | [Noah Slee](https://open.spotify.com/artist/2inX1svE5swPuIBIJdrFyo), [Mahogany](https://open.spotify.com/artist/4Kp21tQEUB0PHgNV3B86ah) | [America / Still \(Mahogany Sessions\)](https://open.spotify.com/album/5mvlL1QYEbuXfWBCtX3EZL) | 3:18 | 2021-12-09 | 2022-12-25 |
 | [STILL HAVE YOU](https://open.spotify.com/track/3LZ8BWLWzzNhub4LR0fQ1Z) | [Jake Isaac](https://open.spotify.com/artist/6q94KewnCnut4Ta36dCoaB) | [STILL HAVE YOU](https://open.spotify.com/album/4DQBCDttZkfo2p5Fz0N9fX) | 2:22 | 2023-03-09 |  |

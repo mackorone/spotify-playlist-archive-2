@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1WhyP6stXXl.md) - [plain]
 
 > Neues aus der Welt des Pop\. Cover: BANNERS
 
-[Spotify](https://open.spotify.com/user/spotify) - 509,856 likes - 90 songs - 4 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 509,866 likes - 90 songs - 4 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Unrequited Love Song](https://open.spotify.com/track/7x7kWi5eNtYxyYOsmaduyC) | [BANNERS](https://open.spotify.com/artist/4qWnlmXWuGv2TtuxtIWlJX) | [Unrequited Love Song](https://open.spotify.com/album/6RltLCps5CMwUuGta8fAdb) | 3:25 |
 | 2 | [How Did You Save Me \- from Maxton Hall](https://open.spotify.com/track/7moeXg3AnDh87iX6iWZaWx) | [SYML](https://open.spotify.com/artist/6AyATGg7mDgBlZ4N5uNog0) | [How Did You Save Me \(from Maxton Hall\)](https://open.spotify.com/album/0TbcUlnAXKlHQaUv9NJpQT) | 3:35 |
 | 3 | [Go Easy \(from GTAVI: The Album\)](https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4) | [Dua Lipa](https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Go Easy \(from GTAVI: The Album\)](https://open.spotify.com/album/7o1zyOQAQwAcseaLOHRpHe) | 3:11 |
-| 4 | [Track 3](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 0:00 |
+| 4 | [Natty Wine](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 3:01 |
 | 5 | [no more...](https://open.spotify.com/track/1boqfNh1G9MAhRbT2Qx9NI) | [Lara Trautmann](https://open.spotify.com/artist/1nDLF3w7597CIdMzNEaxZZ), [felix jaehn](https://open.spotify.com/artist/4bL2B6hmLlMWnUEZnorEtG), [Lara Loft](https://open.spotify.com/artist/5joMJdp3RaxAj8xFbSLdmJ) | [no more...](https://open.spotify.com/album/4zUYFdmZFRae27lfl3RXlR) | 2:55 |
 | 6 | [I Love Myself](https://open.spotify.com/track/3YD1imtFkXpGmTAGeQIPHA) | [Leony](https://open.spotify.com/artist/2NpPlwwDVYR5dIj0F31EcC) | [I Love Myself](https://open.spotify.com/album/66VP3YBd30ymDum7fquO50) | 2:56 |
 | 7 | [Obvious](https://open.spotify.com/track/4qAamqiWiVgytULtdLaoGL) | [Isaac Levi](https://open.spotify.com/artist/4g75VELuqAmS29Xhlu7ZFC) | [Obvious](https://open.spotify.com/album/6soJ7Du51wA2xzQ93UPDK1) | 3:04 |

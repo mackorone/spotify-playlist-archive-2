@@ -1127,6 +1127,24 @@
     },
     {
       "album": {
+        "name": "All Wrapped Up",
+        "url": "https://open.spotify.com/album/0VZ8BT8BzVUfPLFLExaX4r"
+      },
+      "artists": [
+        {
+          "name": "Maggie Szabo",
+          "url": "https://open.spotify.com/artist/1V5IVmwHG2veT0CUw3kb48"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208235,
+      "name": "All Wrapped Up",
+      "url": "https://open.spotify.com/track/5SzAdZDHITGKgjVQ2BEMg5"
+    },
+    {
+      "album": {
         "name": "All Wrapped Up In You (2026 Version)",
         "url": "https://open.spotify.com/album/1iJ9t4DG0517RBE3LhSKN3"
       },
@@ -7572,6 +7590,32 @@
       "duration_ms": 186414,
       "name": "Give Love This Year",
       "url": "https://open.spotify.com/track/6YSVLKG1tGk5GSxg9xJUZr"
+    },
+    {
+      "album": {
+        "name": "Gloria (feat. Sonyae)",
+        "url": "https://open.spotify.com/album/1AIeCVibtMqo2d1nWnGlTX"
+      },
+      "artists": [
+        {
+          "name": "Chance the Rapper",
+          "url": "https://open.spotify.com/artist/1anyVhU62p31KFi8MEzkbf"
+        },
+        {
+          "name": "Jeremih",
+          "url": "https://open.spotify.com/artist/3KV3p5EY4AvKxOlhGHORLg"
+        },
+        {
+          "name": "Sonyae",
+          "url": "https://open.spotify.com/artist/57SI9O6izEzHGTpvJ6auv8"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177300,
+      "name": "Gloria (feat. Sonyae)",
+      "url": "https://open.spotify.com/track/1bcFYYtnlPV4QMPp03rAtw"
     },
     {
       "album": {
@@ -15092,6 +15136,24 @@
     {
       "album": {
         "name": "Mistletoe",
+        "url": "https://open.spotify.com/album/4lAlyO3cnE80UWX9EYqtJ0"
+      },
+      "artists": [
+        {
+          "name": "Sophia Stel",
+          "url": "https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219200,
+      "name": "Mistletoe",
+      "url": "https://open.spotify.com/track/6mAf3toIlu1NuU0k3SUzUq"
+    },
+    {
+      "album": {
+        "name": "Mistletoe",
         "url": "https://open.spotify.com/album/2DZ94ju5IjhT0LjNZ3ZnHP"
       },
       "artists": [
@@ -15568,6 +15630,24 @@
       "duration_ms": 216373,
       "name": "Nights In December",
       "url": "https://open.spotify.com/track/4gzI4ztYkEmfKeAbtfwoOw"
+    },
+    {
+      "album": {
+        "name": "Oh Christmas Trees",
+        "url": "https://open.spotify.com/album/0WehLDwwTbr13mUcQuBZNr"
+      },
+      "artists": [
+        {
+          "name": "October London",
+          "url": "https://open.spotify.com/artist/1eNO1DUCOtZgCzlwtjtb1t"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198435,
+      "name": "No More Mistletoe",
+      "url": "https://open.spotify.com/track/2Ukf2sSsb8754RcD1fsbvM"
     },
     {
       "album": {

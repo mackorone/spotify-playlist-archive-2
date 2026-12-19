@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-07-23",
-  "description": "Sucessos e novidades do rock calminho pra relaxar o seu dia! Foto: Flerte Flamingo",
+  "description": "Sucessos e novidades do rock calminho pra relaxar o seu dia! Foto: NX Zero",
   "name": "Rock Leve",
   "tracks": [
     {
@@ -832,7 +832,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 165823,
       "name": "Causas Naturais",
       "url": "https://open.spotify.com/track/3B8vuwgs2jyjiBFQe2WB9X"
@@ -1816,7 +1816,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 228720,
       "name": "Guardei Voc\u00ea Aqui",
       "url": "https://open.spotify.com/track/0xL0pZRHQtqCQVZX7z8ASI"
@@ -1994,6 +1994,24 @@
       "duration_ms": 179263,
       "name": "Incondicional - Ao Vivo",
       "url": "https://open.spotify.com/track/0LLYWHqp4AgGnx4B2krt9x"
+    },
+    {
+      "album": {
+        "name": "Incontrol\u00e1vel",
+        "url": "https://open.spotify.com/album/3VfPXjKHeI9iwWCHSFbe1H"
+      },
+      "artists": [
+        {
+          "name": "NX Zero",
+          "url": "https://open.spotify.com/artist/1A3dFCPF68vh5lyxzBqLUH"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227366,
+      "name": "Incontrol\u00e1vel",
+      "url": "https://open.spotify.com/track/7p6xXOWD1MVLOnW0LzZVkQ"
     },
     {
       "album": {
@@ -3900,6 +3918,24 @@
       "duration_ms": 246618,
       "name": "Sete Cores do Meu C\u00e9u",
       "url": "https://open.spotify.com/track/1MOCZhEQZkLaQxd8VitPFi"
+    },
+    {
+      "album": {
+        "name": "Seu Jogo",
+        "url": "https://open.spotify.com/album/5YGZ3HEmyylT55LuvxhmNd"
+      },
+      "artists": [
+        {
+          "name": "Viralata",
+          "url": "https://open.spotify.com/artist/4nzGWvAnomcGsvVhNyZ0xn"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177096,
+      "name": "Seu Jogo",
+      "url": "https://open.spotify.com/track/1P19rqhZv1TMzoOQIqvh5C"
     },
     {
       "album": {

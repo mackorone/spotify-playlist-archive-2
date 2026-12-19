@@ -1,60 +1,32 @@
 {
-  "description": "R&B of the moment by the artists of the future. Cover: Karri",
-  "num_followers": 60734,
+  "description": "R&B of the moment by the artists of the future. Cover: Qui",
+  "num_followers": 60736,
   "original_name": "R&B Rising",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAC7zczSY+BESIZ41nQL0Vd/PWLg3",
+  "snapshot_id": "AAAAALJcCpi3qcDN8tlPy9t3lq3tK6qW",
   "tracks": [
     {
-      "added_at": "2026-12-04 06:43:08",
+      "added_at": "2026-12-18 07:20:28",
       "album": {
-        "name": "Stay (Don't Go Far)",
-        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
+        "name": "Pretty Strokes",
+        "url": "https://open.spotify.com/album/6Kwg6UwuY6i5ds22C2oo0h"
       },
       "artists": [
         {
-          "name": "Lekan",
-          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
-        }
-      ],
-      "duration_ms": 189176,
-      "name": "Stay (Don't Go Far)",
-      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
-    },
-    {
-      "added_at": "2026-12-11 05:01:00",
-      "album": {
-        "name": "THE EDGE (Deluxe Version)",
-        "url": "https://open.spotify.com/album/0bkhzrDy8cxdDr6ElCb09L"
-      },
-      "artists": [
+          "name": "Qui",
+          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
+        },
         {
-          "name": "Tone Stith",
-          "url": "https://open.spotify.com/artist/756t7CBmWLNYsshVtS6P44"
+          "name": "TheARTI$t",
+          "url": "https://open.spotify.com/artist/0lzz7vFjUA0jCmEy1PR53a"
         }
       ],
-      "duration_ms": 179714,
-      "name": "WAY I FEEL",
-      "url": "https://open.spotify.com/track/364SDjt3ohqh6j4Pb1t2U7"
-    },
-    {
-      "added_at": "2026-12-04 06:43:08",
-      "album": {
-        "name": "Undercover Lover",
-        "url": "https://open.spotify.com/album/7lLOoZmOxHZCPTGCJbCp4e"
-      },
-      "artists": [
-        {
-          "name": "Amaria",
-          "url": "https://open.spotify.com/artist/2clS9uX2uOrHHqkyDMkzA1"
-        }
-      ],
-      "duration_ms": 228760,
-      "name": "Undercover Lover",
-      "url": "https://open.spotify.com/track/27U1hNlO19kSbWx3PZP3de"
+      "duration_ms": 173760,
+      "name": "Come Inside",
+      "url": "https://open.spotify.com/track/1Cq7TnXM59baHQrPoNreDB"
     },
     {
       "added_at": "2026-12-11 05:01:00",
@@ -73,6 +45,38 @@
       "url": "https://open.spotify.com/track/1rs9xPqwl7sD9EMdtiOWWj"
     },
     {
+      "added_at": "2026-12-04 06:43:08",
+      "album": {
+        "name": "Stay (Don't Go Far)",
+        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
+      },
+      "artists": [
+        {
+          "name": "Lekan",
+          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
+        }
+      ],
+      "duration_ms": 189176,
+      "name": "Stay (Don't Go Far)",
+      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
+    },
+    {
+      "added_at": "2026-12-04 06:43:08",
+      "album": {
+        "name": "Undercover Lover",
+        "url": "https://open.spotify.com/album/7lLOoZmOxHZCPTGCJbCp4e"
+      },
+      "artists": [
+        {
+          "name": "Amaria",
+          "url": "https://open.spotify.com/artist/2clS9uX2uOrHHqkyDMkzA1"
+        }
+      ],
+      "duration_ms": 228760,
+      "name": "Undercover Lover",
+      "url": "https://open.spotify.com/track/27U1hNlO19kSbWx3PZP3de"
+    },
+    {
       "added_at": "2026-11-13 08:11:32",
       "album": {
         "name": "Maggie",
@@ -89,20 +93,40 @@
       "url": "https://open.spotify.com/track/2b6o3jzIhpH5sWFxrsa0x5"
     },
     {
-      "added_at": "2026-12-11 05:01:00",
+      "added_at": "2026-12-18 07:20:28",
       "album": {
-        "name": "7 months later...",
-        "url": "https://open.spotify.com/album/04zeeKO0yXNRUdG2Hft5Je"
+        "name": "thoudadoubt",
+        "url": "https://open.spotify.com/album/3DdTJ5XwZ4eY5wn4tIbcgl"
       },
       "artists": [
         {
-          "name": "Jastin Martin",
-          "url": "https://open.spotify.com/artist/44JW18XzNr86kKNWJq8eg1"
+          "name": "Makind\u00e9",
+          "url": "https://open.spotify.com/artist/3I3SykpjLRxcEzbiqSbFp1"
+        },
+        {
+          "name": "millkzy",
+          "url": "https://open.spotify.com/artist/7sxM2gRejxUDw7fKtCISzR"
         }
       ],
-      "duration_ms": 151124,
-      "name": "overcast",
-      "url": "https://open.spotify.com/track/1Q8vU2DQ8zhv7z4Rwo51aK"
+      "duration_ms": 131724,
+      "name": "thoudadoubt",
+      "url": "https://open.spotify.com/track/1NCZos7JB5dzgMNkkdXRd1"
+    },
+    {
+      "added_at": "2026-12-11 05:01:00",
+      "album": {
+        "name": "THE EDGE (Deluxe Version)",
+        "url": "https://open.spotify.com/album/0bkhzrDy8cxdDr6ElCb09L"
+      },
+      "artists": [
+        {
+          "name": "Tone Stith",
+          "url": "https://open.spotify.com/artist/756t7CBmWLNYsshVtS6P44"
+        }
+      ],
+      "duration_ms": 179714,
+      "name": "WAY I FEEL",
+      "url": "https://open.spotify.com/track/364SDjt3ohqh6j4Pb1t2U7"
     },
     {
       "added_at": "2026-11-20 06:27:18",
@@ -141,6 +165,38 @@
       "url": "https://open.spotify.com/track/5d142LBQKrfUBtEOBICe35"
     },
     {
+      "added_at": "2026-12-11 05:01:00",
+      "album": {
+        "name": "7 months later...",
+        "url": "https://open.spotify.com/album/04zeeKO0yXNRUdG2Hft5Je"
+      },
+      "artists": [
+        {
+          "name": "Jastin Martin",
+          "url": "https://open.spotify.com/artist/44JW18XzNr86kKNWJq8eg1"
+        }
+      ],
+      "duration_ms": 151124,
+      "name": "overcast",
+      "url": "https://open.spotify.com/track/1Q8vU2DQ8zhv7z4Rwo51aK"
+    },
+    {
+      "added_at": "2026-12-18 07:20:28",
+      "album": {
+        "name": "faded love",
+        "url": "https://open.spotify.com/album/0Qw0sXdNt0EWY6BSvRP4iv"
+      },
+      "artists": [
+        {
+          "name": "RHYN",
+          "url": "https://open.spotify.com/artist/2AoyO95ybHwLeEOgFfje6W"
+        }
+      ],
+      "duration_ms": 147465,
+      "name": "faded love",
+      "url": "https://open.spotify.com/track/4N4lNnZJR9jrvx7bMBWLaJ"
+    },
+    {
       "added_at": "2026-12-04 19:30:59",
       "album": {
         "name": "cityofthedamned",
@@ -157,24 +213,20 @@
       "url": "https://open.spotify.com/track/30VjnwEG3h8e503PULifeq"
     },
     {
-      "added_at": "2026-12-11 05:01:00",
+      "added_at": "2026-12-18 07:20:28",
       "album": {
-        "name": "Come Inside",
-        "url": "https://open.spotify.com/album/1LkjSwzhtTBxQyVP5YJ9U3"
+        "name": "Pretty Strokes",
+        "url": "https://open.spotify.com/album/6Kwg6UwuY6i5ds22C2oo0h"
       },
       "artists": [
         {
           "name": "Qui",
           "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
-        },
-        {
-          "name": "TheARTI$t",
-          "url": "https://open.spotify.com/artist/0lzz7vFjUA0jCmEy1PR53a"
         }
       ],
-      "duration_ms": 173760,
-      "name": "Come Inside",
-      "url": "https://open.spotify.com/track/4LH7yBD5CUbSMLM6aZeqXC"
+      "duration_ms": 121403,
+      "name": "With U",
+      "url": "https://open.spotify.com/track/2oYq5pizxK4a9UqNgioK7B"
     },
     {
       "added_at": "2026-11-06 18:12:42",
@@ -1327,22 +1379,6 @@
     {
       "added_at": "2026-10-09 06:44:31",
       "album": {
-        "name": "Souls Tied",
-        "url": "https://open.spotify.com/album/0GHdjmwwcNvBE25eeIThWw"
-      },
-      "artists": [
-        {
-          "name": "Qui",
-          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
-        }
-      ],
-      "duration_ms": 181728,
-      "name": "Souls Tied",
-      "url": "https://open.spotify.com/track/5PuBX5ovZuAsTHSBEXl9vS"
-    },
-    {
-      "added_at": "2026-10-09 06:44:31",
-      "album": {
         "name": "HOLD THE LIGHT",
         "url": "https://open.spotify.com/album/44KPaVDcs5MjqlpBDzXNis"
       },
@@ -2141,22 +2177,6 @@
       "url": "https://open.spotify.com/track/7AwGXSjR7fIRk0bGqw223P"
     },
     {
-      "added_at": "2026-09-04 04:02:39",
-      "album": {
-        "name": "Ceiling Fans",
-        "url": "https://open.spotify.com/album/1czFYqNwS2AiW53J7f5CcC"
-      },
-      "artists": [
-        {
-          "name": "Tejy",
-          "url": "https://open.spotify.com/artist/4mOvX6YYTQ1qdtNWPS6rmk"
-        }
-      ],
-      "duration_ms": 214500,
-      "name": "Ceiling Fans",
-      "url": "https://open.spotify.com/track/0miYpuYzvsiJ2MG4plbhac"
-    },
-    {
       "added_at": "2026-08-28 04:08:27",
       "album": {
         "name": "Vinyls and Ashtrays: Disc One",
@@ -2759,22 +2779,6 @@
     {
       "added_at": "2026-07-10 05:29:33",
       "album": {
-        "name": "I\u2019ll Take Care Of U (ITCOFU)",
-        "url": "https://open.spotify.com/album/4BMkaqDj1ckCqsD5smAuhp"
-      },
-      "artists": [
-        {
-          "name": "JayO",
-          "url": "https://open.spotify.com/artist/1IMENE2OCzsrXuu62aW1mD"
-        }
-      ],
-      "duration_ms": 175182,
-      "name": "I'll Take Care Of U (ITCOFU)",
-      "url": "https://open.spotify.com/track/3g3w1cpcgFS6QEPrjfAAZn"
-    },
-    {
-      "added_at": "2026-07-10 05:29:33",
-      "album": {
         "name": "Voices In My Head",
         "url": "https://open.spotify.com/album/3Zg0vOH7zsN17dAAngLP8s"
       },
@@ -2787,22 +2791,6 @@
       "duration_ms": 171910,
       "name": "Voices In My Head",
       "url": "https://open.spotify.com/track/0NWsPR62mulEiwUXF5W7Ql"
-    },
-    {
-      "added_at": "2026-06-26 05:40:08",
-      "album": {
-        "name": "Roses In The Dark",
-        "url": "https://open.spotify.com/album/6xpgyjIqQRJiNQ55Fd5XBx"
-      },
-      "artists": [
-        {
-          "name": "Nectar Woode",
-          "url": "https://open.spotify.com/artist/6XwbawUNwNcZ7OXtvMVyKK"
-        }
-      ],
-      "duration_ms": 193803,
-      "name": "Roses In The Dark",
-      "url": "https://open.spotify.com/track/7jWryoFLkDR1jeht78uUeQ"
     },
     {
       "added_at": "2026-06-26 05:40:08",
@@ -2925,54 +2913,6 @@
       "url": "https://open.spotify.com/track/2oyLgQOfWSA5Q1BH4LzuOJ"
     },
     {
-      "added_at": "2026-06-05 04:01:54",
-      "album": {
-        "name": "CANDYLAND!",
-        "url": "https://open.spotify.com/album/1c4mq3KrEto6RdMFuFdisO"
-      },
-      "artists": [
-        {
-          "name": "Natanya",
-          "url": "https://open.spotify.com/artist/4QlEFh3gBGqmboPVc7AwUp"
-        }
-      ],
-      "duration_ms": 195000,
-      "name": "CANDYLAND!",
-      "url": "https://open.spotify.com/track/2TxEe5Rqfzq5z6JG7eEzlh"
-    },
-    {
-      "added_at": "2026-06-12 05:12:18",
-      "album": {
-        "name": "The Yearbook (Extended Version)",
-        "url": "https://open.spotify.com/album/6kew6zxZaMi5fLdURyEwhC"
-      },
-      "artists": [
-        {
-          "name": "2BYG",
-          "url": "https://open.spotify.com/artist/4G6aMODE9CTOZyZ9S39DUE"
-        }
-      ],
-      "duration_ms": 220067,
-      "name": "WYW",
-      "url": "https://open.spotify.com/track/3ZfkwBDXNyN5rXKzV30zK2"
-    },
-    {
-      "added_at": "2026-06-12 05:12:18",
-      "album": {
-        "name": "Wouldn't You Like To Know",
-        "url": "https://open.spotify.com/album/2dgLCpy0RFM2syxoLuCUwz"
-      },
-      "artists": [
-        {
-          "name": "Reign Judge",
-          "url": "https://open.spotify.com/artist/3G7N2G4Gpx0P8uBMu2Sv9v"
-        }
-      ],
-      "duration_ms": 207010,
-      "name": "Wouldn't You Like To Know",
-      "url": "https://open.spotify.com/track/6Cqt0IQ4OJEB0ndMCd7BI5"
-    },
-    {
       "added_at": "2026-05-29 04:02:53",
       "album": {
         "name": "Can't Phase Me",
@@ -2993,22 +2933,6 @@
       "url": "https://open.spotify.com/track/6CD8YpwCjh8Ma2L3rjAjEh"
     },
     {
-      "added_at": "2026-06-05 04:01:54",
-      "album": {
-        "name": "UNDRA",
-        "url": "https://open.spotify.com/album/6ZWgGE2bq3nV7dtrCX0zbG"
-      },
-      "artists": [
-        {
-          "name": "reggie",
-          "url": "https://open.spotify.com/artist/2kAP2prnGAq7s3DwRT6s16"
-        }
-      ],
-      "duration_ms": 169784,
-      "name": "Beautiful Things 1st scene/audition",
-      "url": "https://open.spotify.com/track/3FqJdAxQaJBjLPQAbf7tPS"
-    },
-    {
       "added_at": "2026-05-29 04:02:53",
       "album": {
         "name": "Teeth",
@@ -3023,22 +2947,6 @@
       "duration_ms": 182750,
       "name": "Without U",
       "url": "https://open.spotify.com/track/6iuThyBRFa7jNctNj9DL8b"
-    },
-    {
-      "added_at": "2026-06-05 04:01:54",
-      "album": {
-        "name": "Superstar",
-        "url": "https://open.spotify.com/album/0MciTHpaNVEPcZBA3oBczI"
-      },
-      "artists": [
-        {
-          "name": "Sipprell",
-          "url": "https://open.spotify.com/artist/065qyjvmeguYcKpAln7buu"
-        }
-      ],
-      "duration_ms": 224826,
-      "name": "Superstar",
-      "url": "https://open.spotify.com/track/1FIHSjnhz7OtPokWOE7hD1"
     },
     {
       "added_at": "2026-06-05 04:01:54",
@@ -3179,22 +3087,6 @@
     {
       "added_at": "2026-05-29 04:02:53",
       "album": {
-        "name": "what did you think love would be?",
-        "url": "https://open.spotify.com/album/50K3AQ94ZoG7aDi2rzXYVJ"
-      },
-      "artists": [
-        {
-          "name": "Avara",
-          "url": "https://open.spotify.com/artist/63PeJBCkvzMDtyfc0krQyd"
-        }
-      ],
-      "duration_ms": 200727,
-      "name": "what did you think love would be?",
-      "url": "https://open.spotify.com/track/7cJGicwTADorJ8GfR2hxIB"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
         "name": "ZODIAC SINE",
         "url": "https://open.spotify.com/album/39r8RmnljzvFLBQmolyjBo"
       },
@@ -3215,22 +3107,6 @@
     {
       "added_at": "2026-05-29 04:02:53",
       "album": {
-        "name": "april showers",
-        "url": "https://open.spotify.com/album/0ZJqPDvP8qunZSLwsbSaEz"
-      },
-      "artists": [
-        {
-          "name": "Malaya",
-          "url": "https://open.spotify.com/artist/0qeCnlpThKmwCQezKhnVQb"
-        }
-      ],
-      "duration_ms": 86648,
-      "name": "ironic",
-      "url": "https://open.spotify.com/track/20DqrRX3TWpLRE0CgGNWXG"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
         "name": "Serial Romantic",
         "url": "https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp"
       },
@@ -3243,26 +3119,6 @@
       "duration_ms": 207256,
       "name": "Love Ain't Shit",
       "url": "https://open.spotify.com/track/2UKa3EzviDMvdcAvlVNUo6"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "CRYSALIS (CODA)",
-        "url": "https://open.spotify.com/album/1J4F7Yozx9ckI5xc6yjlqu"
-      },
-      "artists": [
-        {
-          "name": "Jenevieve",
-          "url": "https://open.spotify.com/artist/0dUYLC7DLjeS8gIh8cz2Pq"
-        },
-        {
-          "name": "JIHYO",
-          "url": "https://open.spotify.com/artist/7F1iAHRYxR3MY7yAEuFqgL"
-        }
-      ],
-      "duration_ms": 177173,
-      "name": "Hvnly (feat. JIHYO)",
-      "url": "https://open.spotify.com/track/2PqFh92NTHhlbshWLOumzl"
     },
     {
       "added_at": "2026-05-29 04:02:53",

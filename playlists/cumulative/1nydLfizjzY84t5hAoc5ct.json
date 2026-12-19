@@ -4753,6 +4753,24 @@
     },
     {
       "album": {
+        "name": "Knots",
+        "url": "https://open.spotify.com/album/76Ks2tYsoCSgiREFPDBIj6"
+      },
+      "artists": [
+        {
+          "name": "Tom Collins",
+          "url": "https://open.spotify.com/artist/1xNta7Lpbfs5kxVyCpMvgl"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225000,
+      "name": "Knots",
+      "url": "https://open.spotify.com/track/7oHt8WR8dnkMjqZkUbyGT3"
+    },
+    {
+      "album": {
         "name": "La voix des incendies",
         "url": "https://open.spotify.com/album/4C0aMabeQ9lvB9EEQvWT4I"
       },

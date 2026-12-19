@@ -6613,6 +6613,32 @@
     },
     {
       "album": {
+        "name": "Animal",
+        "url": "https://open.spotify.com/album/1ojUOxFqzdGpqanI9ttL5z"
+      },
+      "artists": [
+        {
+          "name": "AViVA",
+          "url": "https://open.spotify.com/artist/50tDsT4wwq8FCMJNkn1D67"
+        },
+        {
+          "name": "V!RTUA",
+          "url": "https://open.spotify.com/artist/7tvpDJUOiQuU6gzZM2bz65"
+        },
+        {
+          "name": "Mblue",
+          "url": "https://open.spotify.com/artist/4134TXTLVwvAo2oe3lMVCJ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191111,
+      "name": "Animal",
+      "url": "https://open.spotify.com/track/1Xucwt4KBiriqW1UfRZl6t"
+    },
+    {
+      "album": {
         "name": "ANIMAL",
         "url": "https://open.spotify.com/album/6aStZdKkyeBQaOK6EzaNMj"
       },
@@ -13866,7 +13892,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 134064,
       "name": "Black Dress",
       "url": "https://open.spotify.com/track/7f9QbXrtoLncimxYnHQrb9"
@@ -18018,7 +18044,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 182727,
       "name": "Caffeine",
       "url": "https://open.spotify.com/track/1f7wOMiAv4Pt80YCwuqXaz"
@@ -19251,6 +19277,24 @@
     },
     {
       "album": {
+        "name": "Care Like That",
+        "url": "https://open.spotify.com/album/4PWDLrVcTrTly3GpWiBSBh"
+      },
+      "artists": [
+        {
+          "name": "Conor Matthews",
+          "url": "https://open.spotify.com/artist/5iWU68xnsNiacwbt1fYEcq"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173513,
+      "name": "Care Like That",
+      "url": "https://open.spotify.com/track/0orqoodh0unM43AG5UUWNl"
+    },
+    {
+      "album": {
         "name": "CARGO",
         "url": "https://open.spotify.com/album/113S4s52yL4OzHqQsCNn2W"
       },
@@ -19656,6 +19700,24 @@
       "duration_ms": 172235,
       "name": "CASH",
       "url": "https://open.spotify.com/track/4wqkSyNnqml2qWDSPm03BJ"
+    },
+    {
+      "album": {
+        "name": "Caso Perdido",
+        "url": "https://open.spotify.com/album/04XaeRvgr7CsN5gEbEORV7"
+      },
+      "artists": [
+        {
+          "name": "Niko Falero",
+          "url": "https://open.spotify.com/artist/2XEkeHFfw9gjyrL2Qoi0vj"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153709,
+      "name": "Caso Perdido",
+      "url": "https://open.spotify.com/track/7tP6imPbwoUvEAdCxK33BV"
     },
     {
       "album": {
@@ -22657,6 +22719,32 @@
     },
     {
       "album": {
+        "name": "Coffee Shop in Amsterdam",
+        "url": "https://open.spotify.com/album/2GCsQ7SRaWivAsDdH1UB2V"
+      },
+      "artists": [
+        {
+          "name": "Controller 7",
+          "url": "https://open.spotify.com/artist/59nXfDLYaaiz0UkUrQAdjY"
+        },
+        {
+          "name": "Boldy James",
+          "url": "https://open.spotify.com/artist/4fpwOzxFRMVGfd197dKIdY"
+        },
+        {
+          "name": "AJ Suede",
+          "url": "https://open.spotify.com/artist/7dlFDnUJOBYzDxph0CKByU"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225647,
+      "name": "Coffee Shop in Amsterdam",
+      "url": "https://open.spotify.com/track/0LhxWJ7c1rmPcwjZ7lnnwD"
+    },
+    {
+      "album": {
         "name": "zero sugar",
         "url": "https://open.spotify.com/album/5uGcUbiP86J9bBixtROrxV"
       },
@@ -24140,6 +24228,24 @@
       "duration_ms": 205960,
       "name": "Constant Call",
       "url": "https://open.spotify.com/track/5hm7tFWmZmlxHja6nQAcXn"
+    },
+    {
+      "album": {
+        "name": "Lo Que Llevo Dentro (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/5l73vfEiGKIBQ8X1ZtaSEU"
+      },
+      "artists": [
+        {
+          "name": "Mar\u00eda Gil",
+          "url": "https://open.spotify.com/artist/6gieFk9ohXw04swsw2mIq7"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162466,
+      "name": "Contacto Cero - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/60ktg1Pzt4q83f1fIuOrny"
     },
     {
       "album": {
@@ -29609,6 +29715,24 @@
     },
     {
       "album": {
+        "name": "Risk Free",
+        "url": "https://open.spotify.com/album/3Wu7zUjYq1UVKqOPohRBS7"
+      },
+      "artists": [
+        {
+          "name": "Taylor Moss",
+          "url": "https://open.spotify.com/artist/6kk3eFuZoE4Lq7dD03Ehkj"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141000,
+      "name": "DIY",
+      "url": "https://open.spotify.com/track/6ZJO69ZYFqyG4WTiyVGoXu"
+    },
+    {
+      "album": {
         "name": "DIY!!",
         "url": "https://open.spotify.com/album/4LuQCJpW0setS8RMais5pu"
       },
@@ -31884,6 +32008,24 @@
       "duration_ms": 163846,
       "name": "Driftwood",
       "url": "https://open.spotify.com/track/1pqO9Go49HkfPvBvfLRiMW"
+    },
+    {
+      "album": {
+        "name": "Holding Space",
+        "url": "https://open.spotify.com/album/3n3H3HvaOJ8GaybTvhCIau"
+      },
+      "artists": [
+        {
+          "name": "Rod Coote",
+          "url": "https://open.spotify.com/artist/5xifoiBHJPatPhtG96G1ck"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163846,
+      "name": "Driftwood",
+      "url": "https://open.spotify.com/track/7lOdMolBYl71ev5eGRQDNw"
     },
     {
       "album": {
@@ -36172,7 +36314,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 170400,
       "name": "Eyes On You",
       "url": "https://open.spotify.com/track/5HAoktFSiMpYCpY63JO1aK"
@@ -37892,7 +38034,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 156774,
       "name": "Feeling Something",
       "url": "https://open.spotify.com/track/2sqpHKD0wXN8DgQBep8kI6"
@@ -38526,7 +38668,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 110471,
       "name": "Finer Things",
       "url": "https://open.spotify.com/track/2MDPmglXJirdYgYADhcR9d"
@@ -40148,7 +40290,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 197297,
       "name": "FOREIGN LOVE",
       "url": "https://open.spotify.com/track/71uX2M4DBP5JrPW0dNywTq"
@@ -44168,6 +44310,32 @@
       "duration_ms": 162324,
       "name": "Glizzock",
       "url": "https://open.spotify.com/track/50F40CdIRO70n7frT879nO"
+    },
+    {
+      "album": {
+        "name": "Gloria (feat. Sonyae)",
+        "url": "https://open.spotify.com/album/1AIeCVibtMqo2d1nWnGlTX"
+      },
+      "artists": [
+        {
+          "name": "Chance the Rapper",
+          "url": "https://open.spotify.com/artist/1anyVhU62p31KFi8MEzkbf"
+        },
+        {
+          "name": "Jeremih",
+          "url": "https://open.spotify.com/artist/3KV3p5EY4AvKxOlhGHORLg"
+        },
+        {
+          "name": "Sonyae",
+          "url": "https://open.spotify.com/artist/57SI9O6izEzHGTpvJ6auv8"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177300,
+      "name": "Gloria (feat. Sonyae)",
+      "url": "https://open.spotify.com/track/1bcFYYtnlPV4QMPp03rAtw"
     },
     {
       "album": {
@@ -48811,6 +48979,24 @@
     },
     {
       "album": {
+        "name": "Here Again",
+        "url": "https://open.spotify.com/album/2MjmiMMARPSAFKJ56vJMvd"
+      },
+      "artists": [
+        {
+          "name": "Eyewonder",
+          "url": "https://open.spotify.com/artist/382fgUv3X5FVJYa4tlBHsu"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231247,
+      "name": "Here Again",
+      "url": "https://open.spotify.com/track/0ILreR3xAUeOuy3tA1JEOI"
+    },
+    {
+      "album": {
         "name": "Here and Now (STATEOFLIVING Remix)",
         "url": "https://open.spotify.com/album/0qghGEZva0TVMvmBDiZQhw"
       },
@@ -50350,7 +50536,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 162438,
       "name": "honest",
       "url": "https://open.spotify.com/track/3oB95ywFkgMFjequzsbjaW"
@@ -51266,6 +51452,24 @@
       "duration_ms": 204155,
       "name": "How You Feel",
       "url": "https://open.spotify.com/track/1CFNT2NBfm0x4fTO3rY7eo"
+    },
+    {
+      "album": {
+        "name": "How You've Grown",
+        "url": "https://open.spotify.com/album/7ukxT6Tzvep08PrAp6HlGC"
+      },
+      "artists": [
+        {
+          "name": "Taylor Bennett",
+          "url": "https://open.spotify.com/artist/6CqjoQyGZlnhnq5gAUz92c"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240016,
+      "name": "How You've Grown",
+      "url": "https://open.spotify.com/track/4hJ1IhO5c5HoowvjDoC9tv"
     },
     {
       "album": {
@@ -62736,7 +62940,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 196360,
       "name": "Lies in the Eyes of Love",
       "url": "https://open.spotify.com/track/5JQuDFh7QKTjJDoEQAmaO8"
@@ -68080,6 +68284,24 @@
       "duration_ms": 123459,
       "name": "Magic",
       "url": "https://open.spotify.com/track/3hfFAZ25jguZiLihKYWnU0"
+    },
+    {
+      "album": {
+        "name": "Unbroken (B Side)",
+        "url": "https://open.spotify.com/album/23iGKGppHwgedabKD8cUSx"
+      },
+      "artists": [
+        {
+          "name": "Yung Fume",
+          "url": "https://open.spotify.com/artist/1h5mZb0u9bcFGeViohj87o"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210808,
+      "name": "Magic City",
+      "url": "https://open.spotify.com/track/6u1fCM40EQghMDivJxieWK"
     },
     {
       "album": {
@@ -75386,7 +75608,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 136845,
       "name": "Need To Know",
       "url": "https://open.spotify.com/track/4FsHWOMau5n1evkXFOgzlD"
@@ -82622,7 +82844,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 161037,
       "name": "out west",
       "url": "https://open.spotify.com/track/5wmtWS6aHkZHQ4kBtpoyFf"
@@ -91490,7 +91712,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 112663,
       "name": "Ride or Die",
       "url": "https://open.spotify.com/track/4So79a72CTrd0RRK0DSJCV"
@@ -93712,6 +93934,24 @@
       "duration_ms": 237660,
       "name": "Safe House",
       "url": "https://open.spotify.com/track/0T77r6HXkg1N6kRYC1KBkj"
+    },
+    {
+      "album": {
+        "name": "Feels",
+        "url": "https://open.spotify.com/album/6cU3ldvHaSK32uuAP1VftG"
+      },
+      "artists": [
+        {
+          "name": "Conducta",
+          "url": "https://open.spotify.com/artist/1lMcg4Y7nW5hHgIVsN9Shn"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157083,
+      "name": "Safe Landing",
+      "url": "https://open.spotify.com/track/4DZOzEEHuv68Cg0tRdt1FB"
     },
     {
       "album": {
@@ -96978,7 +97218,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 231333,
       "name": "Shells",
       "url": "https://open.spotify.com/track/1vtuuLA1GTiqcnmDleBqje"
@@ -121308,7 +121548,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 121573,
       "name": "Where My Heart Is",
       "url": "https://open.spotify.com/track/1PUdETqSEjkgJCUVt3LuRF"
@@ -122192,6 +122432,24 @@
       "duration_ms": 178536,
       "name": "Why Don't We Linger?",
       "url": "https://open.spotify.com/track/4cF7XFihYzeWwrvXH21QLe"
+    },
+    {
+      "album": {
+        "name": "Why Even Try",
+        "url": "https://open.spotify.com/album/77WjJVULR8K5JSCuqU4Hg5"
+      },
+      "artists": [
+        {
+          "name": "Young Saab",
+          "url": "https://open.spotify.com/artist/3koEtGT6SxcjRgwh6YwDx5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131599,
+      "name": "Why Even Try",
+      "url": "https://open.spotify.com/track/7qld0ehuNytOfY6qk2iZqW"
     },
     {
       "album": {
@@ -123506,7 +123764,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 108270,
       "name": "Write Off",
       "url": "https://open.spotify.com/track/4mo05dwngmyEZoRfhWCSz2"
@@ -124448,7 +124706,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 178828,
       "name": "You Ain't It",
       "url": "https://open.spotify.com/track/4H9xiGkn2jXCJ16BW3VEGy"

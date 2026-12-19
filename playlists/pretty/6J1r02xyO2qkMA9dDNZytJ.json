@@ -1,13 +1,49 @@
 {
   "description": "All the biggest House &amp; Tech House anthems of right now! Follow us on <a href=\"https://www.instagram.com/toolroomrecords/\">Instagram</a> ",
-  "num_followers": 63526,
+  "num_followers": 63525,
   "original_name": "Toolroom House 2026",
   "owner": {
     "name": "Toolroom Records",
     "url": "https://open.spotify.com/user/1135439236"
   },
-  "snapshot_id": "AAAr45IrJYZ1o9FuqVOS8q7CGy7NxiBR",
+  "snapshot_id": "AAAr/nwnwdUbWa+XJEDldbprbVLCE6Lg",
   "tracks": [
+    {
+      "added_at": "2026-12-18 11:08:09",
+      "album": {
+        "name": "Anything And Everything (HASKELL Remix)",
+        "url": "https://open.spotify.com/album/0zaUzOtQ86mYGkduA7iL22"
+      },
+      "artists": [
+        {
+          "name": "CASSIMM",
+          "url": "https://open.spotify.com/artist/1dA7pt23MNLlDsLpABATtG"
+        },
+        {
+          "name": "HASKELL",
+          "url": "https://open.spotify.com/artist/5ry5gHsT7l1X84yGPZeVIj"
+        }
+      ],
+      "duration_ms": 182124,
+      "name": "Anything And Everything - HASKELL Remix",
+      "url": "https://open.spotify.com/track/1AMMzGU0SFYacwBogxLNod"
+    },
+    {
+      "added_at": "2026-12-18 11:10:27",
+      "album": {
+        "name": "glory (new life)",
+        "url": "https://open.spotify.com/album/5uhwkriswtlqf1QGcDq6mO"
+      },
+      "artists": [
+        {
+          "name": "BLOND:ISH",
+          "url": "https://open.spotify.com/artist/6zsJjoCtL1WByG0VsuFWzR"
+        }
+      ],
+      "duration_ms": 174908,
+      "name": "glory (new life)",
+      "url": "https://open.spotify.com/track/7MOAum6pbmcXmpRLKhOAOU"
+    },
     {
       "added_at": "2026-12-11 10:56:16",
       "album": {
@@ -33,56 +69,24 @@
       "url": "https://open.spotify.com/track/4meOw3Mke6KgIkNZURPsLj"
     },
     {
-      "added_at": "2026-12-11 11:03:13",
+      "added_at": "2026-12-18 11:10:45",
       "album": {
-        "name": "Shapeshifter",
-        "url": "https://open.spotify.com/album/0d4wVLAwbMe9wzlEUoIYS5"
+        "name": "The K Dance (Retouch)",
+        "url": "https://open.spotify.com/album/23OXvQJLcAYt72sDOehpiH"
       },
       "artists": [
         {
-          "name": "Jamie Jones",
-          "url": "https://open.spotify.com/artist/4admDxmnri5Zco0xYrJ0ji"
-        }
-      ],
-      "duration_ms": 202913,
-      "name": "Shapeshifter",
-      "url": "https://open.spotify.com/track/1pWa9vFydMlrC1xb5MiVpA"
-    },
-    {
-      "added_at": "2026-11-20 11:33:09",
-      "album": {
-        "name": "Rockin' The Place",
-        "url": "https://open.spotify.com/album/5bnGkLdj2BzBAxWN1TiDZK"
-      },
-      "artists": [
-        {
-          "name": "RSquared",
-          "url": "https://open.spotify.com/artist/3uuAdAghYzgytUdLDQUHZ2"
-        }
-      ],
-      "duration_ms": 185156,
-      "name": "Rockin' The Place",
-      "url": "https://open.spotify.com/track/3YY7MMGK0hd9dWzIxr8ntX"
-    },
-    {
-      "added_at": "2026-12-11 11:32:55",
-      "album": {
-        "name": "Funky EP",
-        "url": "https://open.spotify.com/album/2eqIavEyxuDhuZJX6UQpZS"
-      },
-      "artists": [
-        {
-          "name": "ALOS",
-          "url": "https://open.spotify.com/artist/1IwOwDQfGB1lFAf2kgIz5J"
+          "name": "Adam Ten",
+          "url": "https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S"
         },
         {
-          "name": "Laura Davie",
-          "url": "https://open.spotify.com/artist/6M3bolFum1y8rBbrubby1f"
+          "name": "Yamagucci",
+          "url": "https://open.spotify.com/artist/6EuSg8aungYTh6vNgL1EpG"
         }
       ],
-      "duration_ms": 181875,
-      "name": "Funky",
-      "url": "https://open.spotify.com/track/5y9BYG0v7cZSiTgQUuKlja"
+      "duration_ms": 223200,
+      "name": "The K Dance (Retouch)",
+      "url": "https://open.spotify.com/track/7zF06VWQt5Yw35NhgNMLRo"
     },
     {
       "added_at": "2026-11-27 13:36:53",
@@ -103,6 +107,106 @@
       "duration_ms": 198750,
       "name": "Believe",
       "url": "https://open.spotify.com/track/7epufSKAHvEzCD7Yud4Tq1"
+    },
+    {
+      "added_at": "2026-11-20 11:33:09",
+      "album": {
+        "name": "Rockin' The Place",
+        "url": "https://open.spotify.com/album/5bnGkLdj2BzBAxWN1TiDZK"
+      },
+      "artists": [
+        {
+          "name": "RSquared",
+          "url": "https://open.spotify.com/artist/3uuAdAghYzgytUdLDQUHZ2"
+        }
+      ],
+      "duration_ms": 185156,
+      "name": "Rockin' The Place",
+      "url": "https://open.spotify.com/track/3YY7MMGK0hd9dWzIxr8ntX"
+    },
+    {
+      "added_at": "2026-11-20 11:32:19",
+      "album": {
+        "name": "Get Some Lovin'",
+        "url": "https://open.spotify.com/album/64MavbWT0DVu8NbHe989Vq"
+      },
+      "artists": [
+        {
+          "name": "Alaia & Gallo",
+          "url": "https://open.spotify.com/artist/0VN7mz2rIvpw0FOvZV6p25"
+        }
+      ],
+      "duration_ms": 198779,
+      "name": "Get Some Lovin'",
+      "url": "https://open.spotify.com/track/703vYn6JhyicyMygbMxLAZ"
+    },
+    {
+      "added_at": "2026-12-18 11:11:32",
+      "album": {
+        "name": "The Party",
+        "url": "https://open.spotify.com/album/1Vl7Oz6n55ojX4Pg2iXoXy"
+      },
+      "artists": [
+        {
+          "name": "Butters",
+          "url": "https://open.spotify.com/artist/2bJsNg3FLooqOymiRx2F1e"
+        }
+      ],
+      "duration_ms": 192727,
+      "name": "The Party",
+      "url": "https://open.spotify.com/track/6sitdFEwtjUg8YXow0g9aZ"
+    },
+    {
+      "added_at": "2026-12-18 09:07:06",
+      "album": {
+        "name": "Let Nobody",
+        "url": "https://open.spotify.com/album/4rPHmTcN2X6l8KnEIUZhOB"
+      },
+      "artists": [
+        {
+          "name": "Cocho",
+          "url": "https://open.spotify.com/artist/6bL4pO0TGo8umUn9e8WkNa"
+        }
+      ],
+      "duration_ms": 151933,
+      "name": "Let Nobody",
+      "url": "https://open.spotify.com/track/4c8JDGFugXSdVaUxYmmdPx"
+    },
+    {
+      "added_at": "2026-12-11 11:03:13",
+      "album": {
+        "name": "Shapeshifter",
+        "url": "https://open.spotify.com/album/0d4wVLAwbMe9wzlEUoIYS5"
+      },
+      "artists": [
+        {
+          "name": "Jamie Jones",
+          "url": "https://open.spotify.com/artist/4admDxmnri5Zco0xYrJ0ji"
+        }
+      ],
+      "duration_ms": 202913,
+      "name": "Shapeshifter",
+      "url": "https://open.spotify.com/track/1pWa9vFydMlrC1xb5MiVpA"
+    },
+    {
+      "added_at": "2026-12-11 11:32:55",
+      "album": {
+        "name": "Funky EP",
+        "url": "https://open.spotify.com/album/2eqIavEyxuDhuZJX6UQpZS"
+      },
+      "artists": [
+        {
+          "name": "ALOS",
+          "url": "https://open.spotify.com/artist/1IwOwDQfGB1lFAf2kgIz5J"
+        },
+        {
+          "name": "Laura Davie",
+          "url": "https://open.spotify.com/artist/6M3bolFum1y8rBbrubby1f"
+        }
+      ],
+      "duration_ms": 181875,
+      "name": "Funky",
+      "url": "https://open.spotify.com/track/5y9BYG0v7cZSiTgQUuKlja"
     },
     {
       "added_at": "2026-12-11 11:05:28",
@@ -173,22 +277,6 @@
       "url": "https://open.spotify.com/track/2vnTDyxivA9eVQIXGUXgMW"
     },
     {
-      "added_at": "2026-11-20 11:32:19",
-      "album": {
-        "name": "Get Some Lovin'",
-        "url": "https://open.spotify.com/album/64MavbWT0DVu8NbHe989Vq"
-      },
-      "artists": [
-        {
-          "name": "Alaia & Gallo",
-          "url": "https://open.spotify.com/artist/0VN7mz2rIvpw0FOvZV6p25"
-        }
-      ],
-      "duration_ms": 198779,
-      "name": "Get Some Lovin'",
-      "url": "https://open.spotify.com/track/703vYn6JhyicyMygbMxLAZ"
-    },
-    {
       "added_at": "2026-12-11 11:03:35",
       "album": {
         "name": "FaCet, Vol. 6",
@@ -203,6 +291,22 @@
       "duration_ms": 437444,
       "name": "Not Likely",
       "url": "https://open.spotify.com/track/4zm43elBnlSu7wDaPni7jx"
+    },
+    {
+      "added_at": "2026-12-04 08:39:20",
+      "album": {
+        "name": "I Wanna Be",
+        "url": "https://open.spotify.com/album/5Rvo8P01iilxB2RaDpfNwJ"
+      },
+      "artists": [
+        {
+          "name": "Kelly Cappuccio",
+          "url": "https://open.spotify.com/artist/2T0LzgdjiIHse4LRSLyveX"
+        }
+      ],
+      "duration_ms": 176777,
+      "name": "I Wanna Be",
+      "url": "https://open.spotify.com/track/66DfvTNBZb3xRJzsDKC8Qf"
     },
     {
       "added_at": "2026-12-11 08:42:42",
@@ -241,6 +345,30 @@
       "url": "https://open.spotify.com/track/2NVAjTv8LrwdgK0HQbG6C8"
     },
     {
+      "added_at": "2026-10-30 09:05:02",
+      "album": {
+        "name": "Feelings",
+        "url": "https://open.spotify.com/album/5a9QfV16uH5DVzLFyBd7qZ"
+      },
+      "artists": [
+        {
+          "name": "Junior Jack",
+          "url": "https://open.spotify.com/artist/583EYzsIVCz1HsEKZbuJ1k"
+        },
+        {
+          "name": "Mark Knight",
+          "url": "https://open.spotify.com/artist/3h11MHQeCrcsUgRRijI1zL"
+        },
+        {
+          "name": "James Hurr",
+          "url": "https://open.spotify.com/artist/2g9i2kA0jUr6sfAT28l2vL"
+        }
+      ],
+      "duration_ms": 204285,
+      "name": "Feelings",
+      "url": "https://open.spotify.com/track/1I1J5PKyYma6QjBQTpQnNM"
+    },
+    {
       "added_at": "2026-11-20 11:35:13",
       "album": {
         "name": "Rule Number 1",
@@ -259,22 +387,6 @@
       "duration_ms": 207297,
       "name": "Rule Number 1",
       "url": "https://open.spotify.com/track/4i6bM25r13Dd24kBaijT3y"
-    },
-    {
-      "added_at": "2026-12-04 08:39:20",
-      "album": {
-        "name": "I Wanna Be",
-        "url": "https://open.spotify.com/album/5Rvo8P01iilxB2RaDpfNwJ"
-      },
-      "artists": [
-        {
-          "name": "Kelly Cappuccio",
-          "url": "https://open.spotify.com/artist/2T0LzgdjiIHse4LRSLyveX"
-        }
-      ],
-      "duration_ms": 176777,
-      "name": "I Wanna Be",
-      "url": "https://open.spotify.com/track/66DfvTNBZb3xRJzsDKC8Qf"
     },
     {
       "added_at": "2026-12-04 08:40:04",
@@ -321,28 +433,24 @@
       "url": "https://open.spotify.com/track/3UV2n3Qy3V0n6Y5yGPv5Vi"
     },
     {
-      "added_at": "2026-10-30 09:05:02",
+      "added_at": "2026-12-18 09:07:23",
       "album": {
-        "name": "Feelings",
-        "url": "https://open.spotify.com/album/5a9QfV16uH5DVzLFyBd7qZ"
+        "name": "Dirty Grooving",
+        "url": "https://open.spotify.com/album/22Cp4PwH8GYewCMpHtinVk"
       },
       "artists": [
         {
-          "name": "Junior Jack",
-          "url": "https://open.spotify.com/artist/583EYzsIVCz1HsEKZbuJ1k"
+          "name": "Julio Navas",
+          "url": "https://open.spotify.com/artist/1xTuChuImQkqK7A0aGaZqr"
         },
         {
-          "name": "Mark Knight",
-          "url": "https://open.spotify.com/artist/3h11MHQeCrcsUgRRijI1zL"
-        },
-        {
-          "name": "James Hurr",
-          "url": "https://open.spotify.com/artist/2g9i2kA0jUr6sfAT28l2vL"
+          "name": "KPD",
+          "url": "https://open.spotify.com/artist/0hfAYH44GGDMvBJ4uGp4u0"
         }
       ],
-      "duration_ms": 204285,
-      "name": "Feelings",
-      "url": "https://open.spotify.com/track/1I1J5PKyYma6QjBQTpQnNM"
+      "duration_ms": 275624,
+      "name": "Dirty Grooving",
+      "url": "https://open.spotify.com/track/22KyXsj6HPzy9VfY93OSr8"
     },
     {
       "added_at": "2026-11-20 11:39:51",
@@ -1763,162 +1871,6 @@
       "duration_ms": 401860,
       "name": "Baby - Tony Romera Remix",
       "url": "https://open.spotify.com/track/1ArFwgEU2iQMq9dU43sGZ9"
-    },
-    {
-      "added_at": "2026-08-21 10:32:22",
-      "album": {
-        "name": "I Get Lifted",
-        "url": "https://open.spotify.com/album/4uY1d1AMUCyRn8ksJt8pms"
-      },
-      "artists": [
-        {
-          "name": "Michael Gray",
-          "url": "https://open.spotify.com/artist/2aM5jpQ0WTcQDeHsil8Ihz"
-        },
-        {
-          "name": "Barbara Tucker",
-          "url": "https://open.spotify.com/artist/6txh5tFMJyxSwT0iE7wX2w"
-        }
-      ],
-      "duration_ms": 174346,
-      "name": "I Get Lifted",
-      "url": "https://open.spotify.com/track/4mKair9ELAl1JWqI8odk5P"
-    },
-    {
-      "added_at": "2026-07-10 12:51:15",
-      "album": {
-        "name": "Sweat",
-        "url": "https://open.spotify.com/album/1LcasmjXAYOpNbQZDI5CMJ"
-      },
-      "artists": [
-        {
-          "name": "Tita Lau",
-          "url": "https://open.spotify.com/artist/5g93IJMEpfC68NUaeVjr4h"
-        },
-        {
-          "name": "James Hurr",
-          "url": "https://open.spotify.com/artist/2g9i2kA0jUr6sfAT28l2vL"
-        }
-      ],
-      "duration_ms": 175348,
-      "name": "Sweat",
-      "url": "https://open.spotify.com/track/5rVIjomTZ8KdqC6o5F4qsF"
-    },
-    {
-      "added_at": "2026-07-24 08:00:41",
-      "album": {
-        "name": "Overdrive",
-        "url": "https://open.spotify.com/album/0a9NVhsLXeEXZlK20zHhzB"
-      },
-      "artists": [
-        {
-          "name": "Bruno Furlan",
-          "url": "https://open.spotify.com/artist/6gssIbF04dCX3COZvyr0JF"
-        }
-      ],
-      "duration_ms": 181769,
-      "name": "Overdrive",
-      "url": "https://open.spotify.com/track/2DhLh8MFQLFXiH9rm1Y5Ix"
-    },
-    {
-      "added_at": "2026-09-11 08:06:14",
-      "album": {
-        "name": "Freak Like You",
-        "url": "https://open.spotify.com/album/6kBQGy0AC718gTnM7YZBWX"
-      },
-      "artists": [
-        {
-          "name": "ESSNCE",
-          "url": "https://open.spotify.com/artist/69VhscT7ZUKA4VcD5gjz7S"
-        }
-      ],
-      "duration_ms": 153000,
-      "name": "Freak Like You",
-      "url": "https://open.spotify.com/track/4g3hwBUn3Q0OfLtQ48CeLp"
-    },
-    {
-      "added_at": "2026-08-21 10:30:14",
-      "album": {
-        "name": "High In Ibiza",
-        "url": "https://open.spotify.com/album/6H0z59p0oklDvTPkrVwCIH"
-      },
-      "artists": [
-        {
-          "name": "HoneyLuv",
-          "url": "https://open.spotify.com/artist/1sl3gVNz3Nxd4poA8f76sl"
-        },
-        {
-          "name": "Marshall Jefferson",
-          "url": "https://open.spotify.com/artist/2Di8r9df6xjyj6CVOqbGVz"
-        },
-        {
-          "name": "rhys from the sticks",
-          "url": "https://open.spotify.com/artist/4tmqN5uP0Aj50ylHgfwvVa"
-        }
-      ],
-      "duration_ms": 142500,
-      "name": "High In Ibiza",
-      "url": "https://open.spotify.com/track/1hiKvffSphbFpWEr2VJYJP"
-    },
-    {
-      "added_at": "2026-07-03 08:59:01",
-      "album": {
-        "name": "No Pares Sigue",
-        "url": "https://open.spotify.com/album/22iju7e4JQZ69ibyQnSoC7"
-      },
-      "artists": [
-        {
-          "name": "Dario Nunez",
-          "url": "https://open.spotify.com/artist/2xjAjRLHCAgqazA88wwDLh"
-        },
-        {
-          "name": "Danny Rhys",
-          "url": "https://open.spotify.com/artist/2M6Re1FK8R8PfaKrlpF19S"
-        }
-      ],
-      "duration_ms": 150028,
-      "name": "No Pares Sigue",
-      "url": "https://open.spotify.com/track/4NLxZv2BWJ9T8vFOzFzB9N"
-    },
-    {
-      "added_at": "2026-08-30 16:09:44",
-      "album": {
-        "name": "Wanna Rock It",
-        "url": "https://open.spotify.com/album/4anj800wf4rTxzwUFSCdyE"
-      },
-      "artists": [
-        {
-          "name": "Kapuzen",
-          "url": "https://open.spotify.com/artist/33t6iueXWtstQC1Q0RdojN"
-        },
-        {
-          "name": "NIUBII",
-          "url": "https://open.spotify.com/artist/5GP9ioGCIqhsoMvl9vGdgn"
-        }
-      ],
-      "duration_ms": 180923,
-      "name": "Wanna Rock It",
-      "url": "https://open.spotify.com/track/5J1lGSHZ4NYSnUbVAywapI"
-    },
-    {
-      "added_at": "2026-06-12 09:37:21",
-      "album": {
-        "name": "Right Here",
-        "url": "https://open.spotify.com/album/4UoL4onc23Fw6tAUOymPpW"
-      },
-      "artists": [
-        {
-          "name": "Illyus Barrientos",
-          "url": "https://open.spotify.com/artist/6n5ccknvteaKfN4WA2qf3C"
-        },
-        {
-          "name": "MALU",
-          "url": "https://open.spotify.com/artist/5TJUKt4SuQ9QONkLH6BeQx"
-        }
-      ],
-      "duration_ms": 188726,
-      "name": "Right Here",
-      "url": "https://open.spotify.com/track/5kYqVDT652SAo1jYhsYSu3"
     }
   ],
   "unique_name": "Toolroom House 2026",

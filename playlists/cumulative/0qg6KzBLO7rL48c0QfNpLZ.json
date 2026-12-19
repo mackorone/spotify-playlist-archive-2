@@ -594,7 +594,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 247760,
       "name": "Afterword",
       "url": "https://open.spotify.com/track/2v2X9DUk3KrnIpMhstO1dO"
@@ -13690,7 +13690,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 222133,
       "name": "Forever Yours",
       "url": "https://open.spotify.com/track/4kaDiQ90sgt58WqJAr89Yr"
@@ -17874,7 +17874,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 223999,
       "name": "I Feel Your Love",
       "url": "https://open.spotify.com/track/6ikjE12KL67f3OqIZRq9OL"
@@ -18514,6 +18514,24 @@
       "duration_ms": 148060,
       "name": "I Will Hold You",
       "url": "https://open.spotify.com/track/3S8KOpNzVk9ur4VnBSgDdC"
+    },
+    {
+      "album": {
+        "name": "I Wish (Children of Ukraine Version)",
+        "url": "https://open.spotify.com/album/0JyjhWAYGPzSf5rJeZHAX1"
+      },
+      "artists": [
+        {
+          "name": "Random Acts of Kindness",
+          "url": "https://open.spotify.com/artist/7IaRUXPpo70oU8BQILHtwz"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229505,
+      "name": "I Wish - Children of Ukraine Version",
+      "url": "https://open.spotify.com/track/5Pz6xiFqGqFeroxb6B1dcq"
     },
     {
       "album": {
@@ -20010,6 +20028,32 @@
       "duration_ms": 129677,
       "name": "It's Not Living (If It's Not With You)",
       "url": "https://open.spotify.com/track/1EgvFSaFRALgJJg5FqV6b4"
+    },
+    {
+      "album": {
+        "name": "It's Where We Began",
+        "url": "https://open.spotify.com/album/79gSX7EQxROeemNKX2XvPe"
+      },
+      "artists": [
+        {
+          "name": "King-NDK",
+          "url": "https://open.spotify.com/artist/4jNxA9z4otkGajhRPUPu49"
+        },
+        {
+          "name": "Hinolai",
+          "url": "https://open.spotify.com/artist/2UTHEOfPKLNiV2a8vcDHTb"
+        },
+        {
+          "name": "swits",
+          "url": "https://open.spotify.com/artist/0mIg13DOeEKZTEzEX7AC3R"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168000,
+      "name": "It's Where We Began",
+      "url": "https://open.spotify.com/track/2Z8rpevTk93BpbwKDme2vv"
     },
     {
       "album": {
@@ -26063,6 +26107,24 @@
     },
     {
       "album": {
+        "name": "Myself",
+        "url": "https://open.spotify.com/album/3l6QZCFEQkCFv88Mh0uisV"
+      },
+      "artists": [
+        {
+          "name": "Luna Blue",
+          "url": "https://open.spotify.com/artist/1JNyuExWIvx8kH5NOlSBuA"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146000,
+      "name": "Myself",
+      "url": "https://open.spotify.com/track/083GDj5rhMBhveAXRuMU5B"
+    },
+    {
+      "album": {
         "name": "M\u00e9lancolie d'\u00e9t\u00e9",
         "url": "https://open.spotify.com/album/2RdaNke1ZWWRxcGNOk9kvS"
       },
@@ -27656,7 +27718,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 175536,
       "name": "Number One",
       "url": "https://open.spotify.com/track/4zazCZYpHUSDyB8tX25moH"
@@ -31632,7 +31694,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 253200,
       "name": "Rose",
       "url": "https://open.spotify.com/track/4MXQdGef5V6lG1G218VA4k"
@@ -38592,6 +38654,24 @@
     {
       "album": {
         "name": "This Feeling",
+        "url": "https://open.spotify.com/album/3z1QeYE6JkK7vvf7mehb6m"
+      },
+      "artists": [
+        {
+          "name": "Floating Club",
+          "url": "https://open.spotify.com/artist/0NVIwt8ActAN9HoUOYAa0y"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146500,
+      "name": "This Feeling",
+      "url": "https://open.spotify.com/track/4lr0Jq1oo1EKWDeKOmw0fS"
+    },
+    {
+      "album": {
+        "name": "This Feeling",
         "url": "https://open.spotify.com/album/1co159eEFa65CFDR8QpjJo"
       },
       "artists": [
@@ -40024,6 +40104,32 @@
       "duration_ms": 173613,
       "name": "Untamed",
       "url": "https://open.spotify.com/track/0w2TCDxeJs053BojGKsYI3"
+    },
+    {
+      "album": {
+        "name": "Until Next Year",
+        "url": "https://open.spotify.com/album/1ad91dqB6zJBxRr2VtRrrq"
+      },
+      "artists": [
+        {
+          "name": "TOZZ",
+          "url": "https://open.spotify.com/artist/2ekk7QvrGs9H8B4s1VzfKY"
+        },
+        {
+          "name": "may or june",
+          "url": "https://open.spotify.com/artist/5pGhVXVhUJymmXeJdV6LQx"
+        },
+        {
+          "name": "blue my mind",
+          "url": "https://open.spotify.com/artist/6D1wjtA3nKandBjo3erjkJ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171032,
+      "name": "Until Next Year",
+      "url": "https://open.spotify.com/track/757K1iBUbGdhyQ30gZ6fYa"
     },
     {
       "album": {

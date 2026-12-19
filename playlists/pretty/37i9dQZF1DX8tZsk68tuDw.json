@@ -1,12 +1,12 @@
 {
-  "description": "Tomorrow's <a href=\"spotify:playlist:37i9dQZF1DX4dyzvuaRJ0n\">dance hits</a>, featuring X Club and KETTAMA",
-  "num_followers": 1797346,
+  "description": "Tomorrow's <a href=\"spotify:playlist:37i9dQZF1DX4dyzvuaRJ0n\">dance hits</a>, featuring Miss Monique",
+  "num_followers": 1797232,
   "original_name": "Dance Rising",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABj60y81x7/J03zPvmdGzNM0mXN7",
+  "snapshot_id": "AAAAACxoSqVoUGR/d/Ogy6RIwBrf7tyi",
   "tracks": [
     {
       "added_at": "2026-12-11 05:00:43",
@@ -49,6 +49,62 @@
       "url": "https://open.spotify.com/track/106q4adDEY7C6uuthKmx1d"
     },
     {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "The Unknown",
+        "url": "https://open.spotify.com/album/4RD2yEu3rj3Ypc7u3xgW8n"
+      },
+      "artists": [
+        {
+          "name": "Miss Monique",
+          "url": "https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR"
+        }
+      ],
+      "duration_ms": 183515,
+      "name": "The Unknown",
+      "url": "https://open.spotify.com/track/0oTT6kA36aaTQPpMyUvTnA"
+    },
+    {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "BADDIE (with Skillibeng & Ice Beats Slide)",
+        "url": "https://open.spotify.com/album/2IQF79040dRn5M47DmYu3u"
+      },
+      "artists": [
+        {
+          "name": "Uncle Waffles",
+          "url": "https://open.spotify.com/artist/68McnNC9twEtiynOAJRRgZ"
+        },
+        {
+          "name": "Skillibeng",
+          "url": "https://open.spotify.com/artist/5FkUhnHQ0KC63549LHHtst"
+        },
+        {
+          "name": "Ice Beats Slide",
+          "url": "https://open.spotify.com/artist/6ynMrlCLJfmijr0XFdtvH5"
+        }
+      ],
+      "duration_ms": 246141,
+      "name": "BADDIE (with Skillibeng & Ice Beats Slide)",
+      "url": "https://open.spotify.com/track/28d0MATLzjwtSStTzNyQs5"
+    },
+    {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "More Of Us",
+        "url": "https://open.spotify.com/album/4j2Z2VZ7vubJTsxirxWO7M"
+      },
+      "artists": [
+        {
+          "name": "TELYKAST",
+          "url": "https://open.spotify.com/artist/7vWC03wqXwUqjPON8hc1tz"
+        }
+      ],
+      "duration_ms": 200224,
+      "name": "More Of Us",
+      "url": "https://open.spotify.com/track/5FTmPlk6P63PXuRRROcfAL"
+    },
+    {
       "added_at": "2026-12-11 05:00:43",
       "album": {
         "name": "Peach",
@@ -71,6 +127,54 @@
       "duration_ms": 210235,
       "name": "Peach",
       "url": "https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7"
+    },
+    {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "Wanting You",
+        "url": "https://open.spotify.com/album/1MmfQ2C6N3Kn8Qb2ZJoQNo"
+      },
+      "artists": [
+        {
+          "name": "Franky Rizardo",
+          "url": "https://open.spotify.com/artist/2UgphhGSlC9QWgaZWUOCkl"
+        }
+      ],
+      "duration_ms": 155076,
+      "name": "Wanting You",
+      "url": "https://open.spotify.com/track/2qI5CQUcDP4xulByOQ3vBK"
+    },
+    {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "NASIB",
+        "url": "https://open.spotify.com/album/2A66JlA5tYgbJWGSeZTFrm"
+      },
+      "artists": [
+        {
+          "name": "Amal Nemer",
+          "url": "https://open.spotify.com/artist/4dJbkK58s6mj9RGElqCNhm"
+        }
+      ],
+      "duration_ms": 140000,
+      "name": "Feel It",
+      "url": "https://open.spotify.com/track/3ASDnnYybUOUF1LtQghaij"
+    },
+    {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "Like the Way",
+        "url": "https://open.spotify.com/album/39Q8AZuuVDX46j91cd4LxS"
+      },
+      "artists": [
+        {
+          "name": "Korey (UK)",
+          "url": "https://open.spotify.com/artist/2i324o33yKijEgemsCQqnb"
+        }
+      ],
+      "duration_ms": 181374,
+      "name": "Like the Way",
+      "url": "https://open.spotify.com/track/20jCpop0Uv6FnCW7WJtriM"
     },
     {
       "added_at": "2026-12-04 05:00:50",
@@ -149,6 +253,38 @@
       "url": "https://open.spotify.com/track/2q4ihvgDdJp7TxS5cNipao"
     },
     {
+      "added_at": "2026-12-11 05:00:43",
+      "album": {
+        "name": "Kinda Like That",
+        "url": "https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX"
+      },
+      "artists": [
+        {
+          "name": "Emily Nash",
+          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "Move",
+      "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
+    },
+    {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "Shapeshifter",
+        "url": "https://open.spotify.com/album/0d4wVLAwbMe9wzlEUoIYS5"
+      },
+      "artists": [
+        {
+          "name": "Jamie Jones",
+          "url": "https://open.spotify.com/artist/4admDxmnri5Zco0xYrJ0ji"
+        }
+      ],
+      "duration_ms": 202913,
+      "name": "Shapeshifter",
+      "url": "https://open.spotify.com/track/1pWa9vFydMlrC1xb5MiVpA"
+    },
+    {
       "added_at": "2026-11-20 20:08:24",
       "album": {
         "name": "Lost (In All The Lights)",
@@ -183,6 +319,22 @@
       "duration_ms": 231562,
       "name": "Keep Me Up",
       "url": "https://open.spotify.com/track/4U8HGyQPnClspBlkHBYQbv"
+    },
+    {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "glory (new life)",
+        "url": "https://open.spotify.com/album/5uhwkriswtlqf1QGcDq6mO"
+      },
+      "artists": [
+        {
+          "name": "BLOND:ISH",
+          "url": "https://open.spotify.com/artist/6zsJjoCtL1WByG0VsuFWzR"
+        }
+      ],
+      "duration_ms": 174908,
+      "name": "glory (new life)",
+      "url": "https://open.spotify.com/track/7MOAum6pbmcXmpRLKhOAOU"
     },
     {
       "added_at": "2026-12-04 05:00:50",
@@ -249,20 +401,56 @@
       "url": "https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9"
     },
     {
-      "added_at": "2026-12-11 05:00:43",
+      "added_at": "2026-12-18 05:00:57",
       "album": {
-        "name": "Kinda Like That",
-        "url": "https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX"
+        "name": "Evil Mind",
+        "url": "https://open.spotify.com/album/2LeJSZPmNLEdBJODhMLHyM"
       },
       "artists": [
         {
-          "name": "Emily Nash",
-          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
+          "name": "Di Chiara Brothers",
+          "url": "https://open.spotify.com/artist/5JywRcVtRJR2yVvjCb2O5H"
         }
       ],
-      "duration_ms": 186000,
-      "name": "Move",
-      "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
+      "duration_ms": 182693,
+      "name": "Evil Mind",
+      "url": "https://open.spotify.com/track/0SAQu2EdnfTR8EUO2PDJo9"
+    },
+    {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "Let Me Back (feat. Kaleena Zanders)",
+        "url": "https://open.spotify.com/album/375TzMeSS0X67WL3QjOHFq"
+      },
+      "artists": [
+        {
+          "name": "Collect 200",
+          "url": "https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE"
+        },
+        {
+          "name": "Kaleena Zanders",
+          "url": "https://open.spotify.com/artist/0Sz2jslaxjcw2VM5zYh2jK"
+        }
+      ],
+      "duration_ms": 200313,
+      "name": "Let Me Back (feat. Kaleena Zanders)",
+      "url": "https://open.spotify.com/track/2azf0AFEbpNxZmyV7wR0rG"
+    },
+    {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "U & I",
+        "url": "https://open.spotify.com/album/25pqVBr2l9TX991CVYhgIz"
+      },
+      "artists": [
+        {
+          "name": "DJ Seinfeld",
+          "url": "https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q"
+        }
+      ],
+      "duration_ms": 237969,
+      "name": "U & I",
+      "url": "https://open.spotify.com/track/7eo41j7dIQhLHIn3NNEgZP"
     },
     {
       "added_at": "2026-11-13 05:00:32",
@@ -351,30 +539,6 @@
       "duration_ms": 167876,
       "name": "Firecracker",
       "url": "https://open.spotify.com/track/29PW5e6DTW1urv1i9PQItw"
-    },
-    {
-      "added_at": "2026-10-23 04:00:54",
-      "album": {
-        "name": "PEOPLE IN THE PLACE",
-        "url": "https://open.spotify.com/album/78iUsF9B6QeA6p5nG6GHoQ"
-      },
-      "artists": [
-        {
-          "name": "A.B.C.",
-          "url": "https://open.spotify.com/artist/4uqq5ILbNFCt9Q8AdaIVlN"
-        },
-        {
-          "name": "Silva Bumpa",
-          "url": "https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf"
-        },
-        {
-          "name": "Rossi.",
-          "url": "https://open.spotify.com/artist/7itMGcVGRKS43LcTQvJitf"
-        }
-      ],
-      "duration_ms": 203105,
-      "name": "PEOPLE IN THE PLACE",
-      "url": "https://open.spotify.com/track/3Mep8LVvhULlNgkn6oTLNu"
     },
     {
       "added_at": "2026-10-23 04:00:54",
@@ -561,6 +725,34 @@
       "url": "https://open.spotify.com/track/67mvZnIexRlcJCHXuxPWgc"
     },
     {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "Throw Sum Mo'",
+        "url": "https://open.spotify.com/album/1dYFGT38SjbouwcX5zAfl9"
+      },
+      "artists": [
+        {
+          "name": "YDG",
+          "url": "https://open.spotify.com/artist/286Ranmy5NZOVyIwNwAUE4"
+        },
+        {
+          "name": "Flozone",
+          "url": "https://open.spotify.com/artist/3SoFUkULAf5goHkXVeppoh"
+        },
+        {
+          "name": "CREG",
+          "url": "https://open.spotify.com/artist/3BoSgaNGMiAiEyRxECZgc9"
+        },
+        {
+          "name": "Karra",
+          "url": "https://open.spotify.com/artist/24CzPFC4y3bM4AkUnZfuAU"
+        }
+      ],
+      "duration_ms": 198857,
+      "name": "Throw Sum Mo'",
+      "url": "https://open.spotify.com/track/7Kb0qkoko5Yn8s4ZviI1hx"
+    },
+    {
       "added_at": "2026-10-23 04:00:54",
       "album": {
         "name": "Skin To Skin",
@@ -657,6 +849,42 @@
       "url": "https://open.spotify.com/track/3JGVhjbPvMdxKqDE7NDJEK"
     },
     {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "Bass Diva",
+        "url": "https://open.spotify.com/album/0OirhBtKvl4ysFXqWOxsNV"
+      },
+      "artists": [
+        {
+          "name": "Dale Howard",
+          "url": "https://open.spotify.com/artist/0SnbG2YfyykWmnsXwBXonJ"
+        }
+      ],
+      "duration_ms": 165241,
+      "name": "Bass Diva",
+      "url": "https://open.spotify.com/track/2KkZ6gW5NIjc7GRgxtX010"
+    },
+    {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "Don't Back",
+        "url": "https://open.spotify.com/album/2Vp2fTXvC7YVMicyWDL0IC"
+      },
+      "artists": [
+        {
+          "name": "Darius Syrossian",
+          "url": "https://open.spotify.com/artist/6PDUdAoMV9dMy0wOt09Rsf"
+        },
+        {
+          "name": "MUCKANIKS",
+          "url": "https://open.spotify.com/artist/0IDqRhRjbfBwTycszcMerZ"
+        }
+      ],
+      "duration_ms": 171984,
+      "name": "Don't Back",
+      "url": "https://open.spotify.com/track/6O8pnuJZWqmDrQFgJZM3dL"
+    },
+    {
       "added_at": "2026-11-06 05:01:47",
       "album": {
         "name": "Don't Call Me (feat. EVALINA)",
@@ -675,6 +903,22 @@
       "duration_ms": 154615,
       "name": "Don't Call Me (feat. EVALINA)",
       "url": "https://open.spotify.com/track/2T8WhPKsCxZeylhcxL5z3Y"
+    },
+    {
+      "added_at": "2026-12-18 05:00:57",
+      "album": {
+        "name": "Lovin'",
+        "url": "https://open.spotify.com/album/6fWSETlRo5ndcu0QJCrB4j"
+      },
+      "artists": [
+        {
+          "name": "SYREETA",
+          "url": "https://open.spotify.com/artist/6NLeKpbb77Bgp6hPZjf6KJ"
+        }
+      ],
+      "duration_ms": 150015,
+      "name": "Lovin'",
+      "url": "https://open.spotify.com/track/1Ic7GuVW0zaNbkp3n5yOUC"
     },
     {
       "added_at": "2026-11-06 05:01:47",
@@ -731,26 +975,6 @@
       "duration_ms": 381732,
       "name": "Clown Shoes",
       "url": "https://open.spotify.com/track/3PfdD5fDE4tIF1qU6y60a9"
-    },
-    {
-      "added_at": "2026-12-11 05:00:43",
-      "album": {
-        "name": "riflessi riflessi",
-        "url": "https://open.spotify.com/album/2fWFykZRudAL8qRYG25jeq"
-      },
-      "artists": [
-        {
-          "name": "okgiorgio",
-          "url": "https://open.spotify.com/artist/3SAZh4k4iDPFngB60QKpxg"
-        },
-        {
-          "name": "PARISI",
-          "url": "https://open.spotify.com/artist/1UJfZU4rQx3bJ3tGypRuAT"
-        }
-      ],
-      "duration_ms": 224879,
-      "name": "Liberi liberi",
-      "url": "https://open.spotify.com/track/1bhYYzBfj0rRQhRM8dNks1"
     },
     {
       "added_at": "2026-12-04 05:00:50",
@@ -833,26 +1057,6 @@
       "url": "https://open.spotify.com/track/5ykLR5Vvk8BmajyW6duOf5"
     },
     {
-      "added_at": "2026-11-13 05:00:32",
-      "album": {
-        "name": "Undertone",
-        "url": "https://open.spotify.com/album/6Pj4otyxWEqyhaT6JsdKEK"
-      },
-      "artists": [
-        {
-          "name": "Miss Monique",
-          "url": "https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR"
-        },
-        {
-          "name": "Paradoks",
-          "url": "https://open.spotify.com/artist/0wKUDx34qpJqHSSGOFSAkf"
-        }
-      ],
-      "duration_ms": 186785,
-      "name": "Undertone",
-      "url": "https://open.spotify.com/track/5AFINGs0La7oRTsG8foLA9"
-    },
-    {
       "added_at": "2026-11-06 05:01:47",
       "album": {
         "name": "Give You Love",
@@ -879,26 +1083,6 @@
     {
       "added_at": "2026-11-06 05:01:47",
       "album": {
-        "name": "Mayday",
-        "url": "https://open.spotify.com/album/3pbsnLYLe0fAshG1Uyzyd5"
-      },
-      "artists": [
-        {
-          "name": "Saint Ludo",
-          "url": "https://open.spotify.com/artist/3UBYL8t0DhD4uhJxF0FtGT"
-        },
-        {
-          "name": "Ceebo",
-          "url": "https://open.spotify.com/artist/4wtelmF043mIcSEjNs7wWB"
-        }
-      ],
-      "duration_ms": 198000,
-      "name": "Mayday",
-      "url": "https://open.spotify.com/track/3bhGt6n1v1htyY1pXDA4cz"
-    },
-    {
-      "added_at": "2026-11-06 05:01:47",
-      "album": {
         "name": "Gimme A Beat",
         "url": "https://open.spotify.com/album/0sftpsszaUp9L2EP3THRjP"
       },
@@ -915,22 +1099,6 @@
       "duration_ms": 183581,
       "name": "Gimme A Beat",
       "url": "https://open.spotify.com/track/4guJccRQ3OYLW9MU88h434"
-    },
-    {
-      "added_at": "2026-10-23 04:00:54",
-      "album": {
-        "name": "Levi Did It",
-        "url": "https://open.spotify.com/album/0MyBDaWaPoZDIPPCjeL0au"
-      },
-      "artists": [
-        {
-          "name": "BUNT.",
-          "url": "https://open.spotify.com/artist/2CpLIMBoE2ZzyY3ZBCRZ7j"
-        }
-      ],
-      "duration_ms": 192704,
-      "name": "Back To The Start",
-      "url": "https://open.spotify.com/track/6O1Amd1GbUPMg2ugA4OIqh"
     },
     {
       "added_at": "2026-10-23 04:00:54",
@@ -979,54 +1147,6 @@
       "duration_ms": 183529,
       "name": "Out of Sight, Out of Mind",
       "url": "https://open.spotify.com/track/2Ox1sFQQbiMwKsBpJ1mD3q"
-    },
-    {
-      "added_at": "2026-11-06 05:01:47",
-      "album": {
-        "name": "Disappear (feat. Sissa)",
-        "url": "https://open.spotify.com/album/66yalpzTWCGkwHUYBK36zZ"
-      },
-      "artists": [
-        {
-          "name": "Adriatique",
-          "url": "https://open.spotify.com/artist/02DWGcShQivFepRvGJ7xhB"
-        },
-        {
-          "name": "Sissa",
-          "url": "https://open.spotify.com/artist/4bP00ULIcJnMrt76uXWnGY"
-        }
-      ],
-      "duration_ms": 188577,
-      "name": "Disappear (feat. Sissa)",
-      "url": "https://open.spotify.com/track/219b8va1KpTSrCxI7djbDF"
-    },
-    {
-      "added_at": "2026-10-30 04:00:58",
-      "album": {
-        "name": "Looking For You",
-        "url": "https://open.spotify.com/album/0wY4yjXzBpL5wXSNjVMSD7"
-      },
-      "artists": [
-        {
-          "name": "Jimi Jules",
-          "url": "https://open.spotify.com/artist/6RsLLSkSTcL4YrvgRcBTQd"
-        },
-        {
-          "name": "Tri/xon",
-          "url": "https://open.spotify.com/artist/7oFpeew5rSVQEUDcJ9y4F5"
-        },
-        {
-          "name": "Dixon",
-          "url": "https://open.spotify.com/artist/3wc57nV2fGEoM8x4xPK1O9"
-        },
-        {
-          "name": "Trikk",
-          "url": "https://open.spotify.com/artist/4wPR8PhvdOB0vksHMUWDZY"
-        }
-      ],
-      "duration_ms": 235025,
-      "name": "Looking For You",
-      "url": "https://open.spotify.com/track/0XBjuhpiYKYObByQrud95Z"
     },
     {
       "added_at": "2026-11-06 05:01:47",
@@ -1165,86 +1285,6 @@
       "url": "https://open.spotify.com/track/5beDh4JJBRdw6TlsHIuYGA"
     },
     {
-      "added_at": "2026-10-30 04:00:58",
-      "album": {
-        "name": "Takes Me",
-        "url": "https://open.spotify.com/album/5scm2yACuFl5yzHvsWvtVY"
-      },
-      "artists": [
-        {
-          "name": "Sapian",
-          "url": "https://open.spotify.com/artist/4hWjDdwaSTU6SgOk5ZP3GT"
-        }
-      ],
-      "duration_ms": 202846,
-      "name": "Takes Me",
-      "url": "https://open.spotify.com/track/67bFYf2med80JPPkf4rPoO"
-    },
-    {
-      "added_at": "2026-10-09 04:01:50",
-      "album": {
-        "name": "Twice As Nice",
-        "url": "https://open.spotify.com/album/4y0R1nqcF9uKO9zjKCFUAU"
-      },
-      "artists": [
-        {
-          "name": "D.O.D",
-          "url": "https://open.spotify.com/artist/0Cs47vvRsPgEfliBU9KDiB"
-        },
-        {
-          "name": "Armand Van Helden",
-          "url": "https://open.spotify.com/artist/3cQA9WH8liZfeja1DxcDYE"
-        },
-        {
-          "name": "Sam Harper",
-          "url": "https://open.spotify.com/artist/0czTwfZBBvlvlOiypvDvwe"
-        }
-      ],
-      "duration_ms": 172684,
-      "name": "Twice As Nice",
-      "url": "https://open.spotify.com/track/6tXigQ1u91pcakrezKtC8R"
-    },
-    {
-      "added_at": "2026-10-02 04:03:10",
-      "album": {
-        "name": "To The Front",
-        "url": "https://open.spotify.com/album/0Soq75XwHqXGTgReaqVCtr"
-      },
-      "artists": [
-        {
-          "name": "AFROJACK",
-          "url": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz"
-        },
-        {
-          "name": "bradeazy",
-          "url": "https://open.spotify.com/artist/1dESZUZevzhd5dzq9ZsMLI"
-        }
-      ],
-      "duration_ms": 138161,
-      "name": "To The Front",
-      "url": "https://open.spotify.com/track/7fF7p3s2PcYRuGpUPZweTm"
-    },
-    {
-      "added_at": "2026-10-23 04:00:54",
-      "album": {
-        "name": "Bring Some Acid",
-        "url": "https://open.spotify.com/album/2zcQ4bAMsYEXtZQyvyRsZr"
-      },
-      "artists": [
-        {
-          "name": "Novah",
-          "url": "https://open.spotify.com/artist/7qvjUtp2ccRD9AiDnukyFF"
-        },
-        {
-          "name": "Marie Vaunt",
-          "url": "https://open.spotify.com/artist/50KydUSYhBFGorhAgUcrL5"
-        }
-      ],
-      "duration_ms": 136050,
-      "name": "Bring Some Acid",
-      "url": "https://open.spotify.com/track/0FeVfJULLFzARZb1TvZroq"
-    },
-    {
       "added_at": "2026-10-09 04:01:50",
       "album": {
         "name": "Someone Like You",
@@ -1261,24 +1301,24 @@
       "url": "https://open.spotify.com/track/34kzZyRcTKCDql0or0qKLS"
     },
     {
-      "added_at": "2026-10-09 04:01:50",
+      "added_at": "2026-12-11 05:00:43",
       "album": {
-        "name": "Heartbeats",
-        "url": "https://open.spotify.com/album/14NtoX2L7v9aGf8sghFA8d"
+        "name": "riflessi riflessi",
+        "url": "https://open.spotify.com/album/2fWFykZRudAL8qRYG25jeq"
       },
       "artists": [
         {
-          "name": "Effin",
-          "url": "https://open.spotify.com/artist/6l0u1oM2imxw0isrGcXpmH"
+          "name": "okgiorgio",
+          "url": "https://open.spotify.com/artist/3SAZh4k4iDPFngB60QKpxg"
         },
         {
-          "name": "Jkyl & Hyde",
-          "url": "https://open.spotify.com/artist/23AH13eC6V0NB0QCkV6206"
+          "name": "PARISI",
+          "url": "https://open.spotify.com/artist/1UJfZU4rQx3bJ3tGypRuAT"
         }
       ],
-      "duration_ms": 199448,
-      "name": "Crazy",
-      "url": "https://open.spotify.com/track/3t4No2YWNcNIxJO4mRPOti"
+      "duration_ms": 224879,
+      "name": "Liberi liberi",
+      "url": "https://open.spotify.com/track/1bhYYzBfj0rRQhRM8dNks1"
     },
     {
       "added_at": "2026-10-23 04:00:54",
@@ -1299,70 +1339,6 @@
       "duration_ms": 254365,
       "name": "Heartbreaker",
       "url": "https://open.spotify.com/track/1n7FS2Rm3ptTAOeN82ehRn"
-    },
-    {
-      "added_at": "2026-10-02 04:03:10",
-      "album": {
-        "name": "Connected By Light",
-        "url": "https://open.spotify.com/album/6b9DMqotjI0cUcw8CE1u3W"
-      },
-      "artists": [
-        {
-          "name": "Sam Alfred",
-          "url": "https://open.spotify.com/artist/4PVzoVUDxey3mxGdkf4HgR"
-        },
-        {
-          "name": "Luuk Van Dijk",
-          "url": "https://open.spotify.com/artist/1KFfk3NtblIJtGEqyiR31t"
-        },
-        {
-          "name": "Storm Mollison",
-          "url": "https://open.spotify.com/artist/6GOV6moAmOS8qzIEvjKoVC"
-        }
-      ],
-      "duration_ms": 208854,
-      "name": "Connected By Light",
-      "url": "https://open.spotify.com/track/1HBJvNFEPWy8puFVlud8GU"
-    },
-    {
-      "added_at": "2026-10-16 04:00:57",
-      "album": {
-        "name": "Body",
-        "url": "https://open.spotify.com/album/7uFFn4zZWRhiPF4b5eGFpy"
-      },
-      "artists": [
-        {
-          "name": "Nala",
-          "url": "https://open.spotify.com/artist/2rTvgpXa8PA62yBCfwdQxf"
-        },
-        {
-          "name": "The Bloody Beetroots",
-          "url": "https://open.spotify.com/artist/0QJKELJZZuLAjqLOOixJm5"
-        }
-      ],
-      "duration_ms": 170909,
-      "name": "Body",
-      "url": "https://open.spotify.com/track/4AaIxGkrWS5rQeDoE9k1Hx"
-    },
-    {
-      "added_at": "2026-11-20 20:08:24",
-      "album": {
-        "name": "DO NOT TOUCH",
-        "url": "https://open.spotify.com/album/4EXphG82x55XoJf36KJSpW"
-      },
-      "artists": [
-        {
-          "name": "Space Laces",
-          "url": "https://open.spotify.com/artist/37PZXblQTqpEWGdjctNcGP"
-        },
-        {
-          "name": "Nitepunk",
-          "url": "https://open.spotify.com/artist/6iPbI11utXY9CVhX6SPXEg"
-        }
-      ],
-      "duration_ms": 206222,
-      "name": "DO NOT TOUCH",
-      "url": "https://open.spotify.com/track/0fj7LbbOaTu22hoemvDFSc"
     }
   ],
   "unique_name": "Dance Rising",

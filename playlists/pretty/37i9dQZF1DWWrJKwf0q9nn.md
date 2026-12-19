@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWrJKwf0q9nn.md) - [plain]
 
 > Wekelijkse update! Cover: Franky Rizardo
 
-[Spotify](https://open.spotify.com/user/spotify) - 156,249 likes - 99 songs - 4 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 156,254 likes - 99 songs - 4 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWrJKwf0q9nn.md) - [plain]
 | 11 | [Ain't in LA](https://open.spotify.com/track/6YQ4P9lWejB6TnH87XYuaZ) | [Robert Falcon](https://open.spotify.com/artist/5CVwY7MrkxGF1aM4f1u6Xk) | [Ain't in LA](https://open.spotify.com/album/2DtJQixx7DwAI0JVQPIbYR) | 2:51 |
 | 12 | [Work](https://open.spotify.com/track/2xqgaeYZDr1XladyUXgPe6) | [MAXI MERAKI](https://open.spotify.com/artist/7xGBxYsje4pkBngv1dcLmm), [Greggio](https://open.spotify.com/artist/5q0CEw8Nj1l5fR83EHRLR3) | [Work](https://open.spotify.com/album/7m33Lsz8kj3aAdXxnVQ8Nf) | 3:26 |
 | 13 | [Dangerous](https://open.spotify.com/track/6SiSZynb5tvSTD2IwVRSEs) | [Chapter & Verse](https://open.spotify.com/artist/5yPVuutf3WAXUt1VqDaN1t) | [Dangerous](https://open.spotify.com/album/3WbzOaShDGqiR4ZzwYZT5r) | 3:19 |
-| 14 | [Track 3](https://open.spotify.com/track/6fEsyjfMRTujbrynyRS3mz) | [D\-Devils](https://open.spotify.com/artist/00Q38FFuCE7XCDMhuYYTao) | [Techno Is Dead](https://open.spotify.com/album/0RS0pDwFXQVjPSArxw0cpB) | 0:00 |
+| 14 | [Techno Is Dead](https://open.spotify.com/track/6fEsyjfMRTujbrynyRS3mz) | [D\-Devils](https://open.spotify.com/artist/00Q38FFuCE7XCDMhuYYTao) | [Techno Is Dead](https://open.spotify.com/album/0RS0pDwFXQVjPSArxw0cpB) | 3:32 |
 | 15 | [Follow My Soul \- Radio Mix](https://open.spotify.com/track/0OVxL7iFNuQEJy6qx2lEnc) | [Kleinefrigo](https://open.spotify.com/artist/4Ds8tVensycYF6njpyIupZ) | [Follow My Soul](https://open.spotify.com/album/6ingJsbxYcVpirJ2LhoK7U) | 3:24 |
 | 16 | [This One Is For All The Ravers](https://open.spotify.com/track/1qRHFWlvfMV3tTg0wIvF0d) | [KI/KI](https://open.spotify.com/artist/0UMs6dTf23FC2fHc40fXNS) | [This One Is For All The Ravers](https://open.spotify.com/album/4gOChFLoqZCPQDquDOVOlR) | 3:11 |
 | 17 | [Summer Is A State of Mind](https://open.spotify.com/track/6RUoZKdOqUib3POoMx3H9I) | [Bebe Rexha](https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb) | [DIRTY BLONDE: CHEMICAL CUT](https://open.spotify.com/album/2UJ9Bh6ng8pQnDGZDtnA90) | 3:17 |

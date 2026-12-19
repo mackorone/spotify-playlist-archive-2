@@ -4,7 +4,7 @@
 
 > Tinsel! Lights! Yelling! These family\-friendly Christmas songs will get the party started.
 
-211 songs - 10 hr 26 min
+213 songs - 10 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -38,9 +38,10 @@
 | [Christmas on Island Time](https://open.spotify.com/track/7qJxMXGtCowTWt8d4H2kEz) | [Teacher Peter](https://open.spotify.com/artist/4qK4Sehk0WdkDGP80zo4xY), [Everett Green](https://open.spotify.com/artist/32xhUgpc5QkovWlpyY6pP6) | [Christmas on Island Time](https://open.spotify.com/album/61BsgzXuPsu39JCYj36XJO) | 2:50 | 2024-11-29 |  |
 | [Christmas Tree Farm](https://open.spotify.com/track/2mvabkN1i2gLnGAPUVdwek) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | [Christmas Tree Farm](https://open.spotify.com/album/5JnnrTE35MQagEnEkFthiF) | 3:48 | 2021-12-07 |  |
 | [Christmas Wonderland](https://open.spotify.com/track/0SwJIaB6TBJj5QxfTkBDU6) | [Ava Max](https://open.spotify.com/artist/4npEfmQ6YuiwW1GpUmaq3F) | [Christmas Wonderland](https://open.spotify.com/album/4gJX2z7gsmcs0mGXhl5ehe) | 3:44 | 2026-11-23 |  |
-| [Christmas Wrapping](https://open.spotify.com/track/25vlyDxSf8SsjPRr5CieWF) | [Kidz Bop Kids](https://open.spotify.com/artist/1Vvvx45Apu6dQqwuZQxtgW) | [KIDZ BOP Christmas Wish List](https://open.spotify.com/album/4PprECLcYiT8IGZjgivKTJ) | 4:15 | 2021-12-07 |  |
+| [Christmas Wrapping](https://open.spotify.com/track/25vlyDxSf8SsjPRr5CieWF) | [Kidz Bop Kids](https://open.spotify.com/artist/1Vvvx45Apu6dQqwuZQxtgW) | [KIDZ BOP Christmas Wish List](https://open.spotify.com/album/4PprECLcYiT8IGZjgivKTJ) | 4:15 | 2021-12-07 | 2026-12-19 |
 | [Christmas Wrapping](https://open.spotify.com/track/50NkxhlikfEt1LsLNOblbc) | [Kidz Bop Kids](https://open.spotify.com/artist/1Vvvx45Apu6dQqwuZQxtgW) | [Kidz Bop Christmas Wish List](https://open.spotify.com/album/0LunqhlyZksTB2Vcg9MeWf) | 4:15 | 2021-12-07 | 2022-11-13 |
 | [Christmas Wrapping](https://open.spotify.com/track/02rYLVEqPgWIkp6yQ1DmtB) | [Kidz Bop Kids](https://open.spotify.com/artist/1Vvvx45Apu6dQqwuZQxtgW) | [Kidz Bop Christmas!](https://open.spotify.com/album/2wiCCX3B5AVPbE1pugk04N) | 4:16 | 2021-12-07 | 2024-04-19 |
+| [Christmas Wrapping](https://open.spotify.com/track/1O2ymfIOPUz7RLzjDCnCWv) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Goodbye](https://open.spotify.com/album/1ANKUQ8iU1mnN3jpGXFiT1) | 4:17 | 2026-12-18 |  |
 | [December](https://open.spotify.com/track/6nx2z3uGS0LhvRor8LpoIb) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [Christmas & Chill](https://open.spotify.com/album/5wJD60fqranwuUGvOGSiyt) | 1:56 | 2023-11-06 | 2023-12-16 |
 | [December](https://open.spotify.com/track/2r3gfGANsuPbAwmLWGv0ET) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [Christmas & Chill](https://open.spotify.com/album/5BFg8l4NYyZ90DWqcBjbt6) | 1:56 | 2021-12-07 |  |
 | [December](https://open.spotify.com/track/7zrhy9OhtcO7MdIvbbJiOa) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [Christmas & Chill](https://open.spotify.com/album/6yi7FjzeCHGVJJAdWRYAmk) | 1:56 | 2021-12-07 | 2024-04-19 |
@@ -179,6 +180,7 @@
 | [Silent Night](https://open.spotify.com/track/68O6sUs4JEYVR9BsuhTICT) | [Good NEWZ Girls](https://open.spotify.com/artist/72RsQdxG1n4NDTHnP9e4zs) | [Winter Getaway](https://open.spotify.com/album/43ODupJCQcldhBfnDakQ29) | 1:49 | 2021-12-07 | 2022-11-11 |
 | [Silent Night](https://open.spotify.com/track/7CDYiIMkpvCWVsJXJRX4o5) | [Good NEWZ Girls](https://open.spotify.com/artist/72RsQdxG1n4NDTHnP9e4zs) | [Winter Getaway \(Bonus Track\)](https://open.spotify.com/album/2YuXNTjxS4DR2oTMJhjIiB) | 1:49 | 2021-12-07 | 2023-11-07 |
 | [Silent Night](https://open.spotify.com/track/7qCZOApel8eCUQXICqfxL8) | [Walk off the Earth](https://open.spotify.com/artist/6jEiUoyyJNPHzSR0Nib6HX) | [A Walk Off the Earth Christmas](https://open.spotify.com/album/4mZeWbE7FbYYkoFSlLY1tM) | 1:19 | 2021-12-07 | 2024-12-16 |
+| [Sleigh Ride](https://open.spotify.com/track/7enVhl0fuHvQ4ErXvAXYIH) | [Miley Cyrus](https://open.spotify.com/artist/5YGY8feqx7naU7z4HrwZM6) | [Spotify Singles \- Holiday](https://open.spotify.com/album/0kCDFEzZ3zNnr5zdO0Bh08) | 3:04 | 2026-12-18 |  |
 | [Sleigh Ride](https://open.spotify.com/track/5y62ADY0ZgH2Q3mhiZ1bZL) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [2 Become 1](https://open.spotify.com/album/66BdpsScvv2guA3SqcITRG) | 3:20 | 2021-12-07 | 2023-11-07 |
 | [Snow In California](https://open.spotify.com/track/6BqE2EzcqW6sNYf7SeGfuN) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [Christmas Kisses](https://open.spotify.com/album/7nIbIFeXJSBFWY0C7xGg9O) | 3:26 | 2021-12-07 |  |
 | [Snow In California](https://open.spotify.com/track/6Uc4EHr3ktYmLfLDY7LifJ) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [Christmas Kisses](https://open.spotify.com/album/5MfeQZrrNfMqcaq03U9qOr) | 3:26 | 2021-12-07 | 2024-04-19 |

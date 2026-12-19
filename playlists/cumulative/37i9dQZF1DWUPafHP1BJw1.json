@@ -3397,6 +3397,32 @@
     },
     {
       "album": {
+        "name": "Love of my Life",
+        "url": "https://open.spotify.com/album/6ElHzqVMKW8TenoPSYz7oS"
+      },
+      "artists": [
+        {
+          "name": "Jan Vogler",
+          "url": "https://open.spotify.com/artist/3LcP8zEKaPiCG1s5MlMWJA"
+        },
+        {
+          "name": "Moritzburg Ensemble",
+          "url": "https://open.spotify.com/artist/0cfPipoXojPaJ5deRb7oGa"
+        },
+        {
+          "name": "Julien Quentin",
+          "url": "https://open.spotify.com/artist/374U7fciZF54RvuwwZY3bR"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215000,
+      "name": "Love of my Life",
+      "url": "https://open.spotify.com/track/6ikrFUQw6XoJe6lochbLZX"
+    },
+    {
+      "album": {
         "name": "Love Story (Instrumental)",
         "url": "https://open.spotify.com/album/6Q9kKG8ZkVb8mq9FptA793"
       },

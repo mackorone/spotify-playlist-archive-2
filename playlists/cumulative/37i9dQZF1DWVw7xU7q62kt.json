@@ -3418,7 +3418,7 @@
       ],
       "date_added": "2025-02-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 154862,
       "name": "deep in it",
       "url": "https://open.spotify.com/track/3J2WUEn6oFN8eDPZov7w9I"
@@ -4534,7 +4534,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 116220,
       "name": "Every Time Again",
       "url": "https://open.spotify.com/track/0iMduZqMiskhtdJKZrE34X"
@@ -8388,7 +8388,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 131200,
       "name": "Lazy Sunset",
       "url": "https://open.spotify.com/track/6twHBtqGmsc81Q6nUsfDB4"
@@ -12080,6 +12080,24 @@
       "duration_ms": 103043,
       "name": "P_Optimist",
       "url": "https://open.spotify.com/track/02MFno0s2lpD3rycI7cllL"
+    },
+    {
+      "album": {
+        "name": "Pages",
+        "url": "https://open.spotify.com/album/6Vzgf09jQUbBq9dpl9RpGX"
+      },
+      "artists": [
+        {
+          "name": "RMB Justize",
+          "url": "https://open.spotify.com/artist/2xLhxXgR236ZtWjZOfa0Kd"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136941,
+      "name": "Pages",
+      "url": "https://open.spotify.com/track/6bEA2Qh6T0Go0wGXr30hns"
     },
     {
       "album": {

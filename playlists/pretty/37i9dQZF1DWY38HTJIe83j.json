@@ -1,15 +1,51 @@
 {
   "description": "A lovely mix of videos from your favorite indie artists. Cover: Phoebe Bridgers",
-  "num_followers": 1916,
+  "num_followers": 1927,
   "original_name": "New & beloved indie ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKtdVfQOI49QHIeBcqvqwcOkypZp",
+  "snapshot_id": "AAAAABCq/Rq1iINqRy6W1mFz95zqOYgw",
   "tracks": [
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
+      "album": {
+        "name": "Mistletoe",
+        "url": "https://open.spotify.com/album/0w8ltAebNxVLNWaikg7trM"
+      },
+      "artists": [
+        {
+          "name": "Sophia Stel",
+          "url": "https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex"
+        }
+      ],
+      "duration_ms": 219200,
+      "name": "Mistletoe",
+      "url": "https://open.spotify.com/track/6vlAZQ7volt0c4EWxRxdym"
+    },
+    {
+      "added_at": "2026-12-18 05:00:38",
+      "album": {
+        "name": "Bobby (Live at Electric Lady)",
+        "url": "https://open.spotify.com/album/62iDqH72NLwAcwI39TqNLS"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        },
+        {
+          "name": "Brooklyn Youth Chorus",
+          "url": "https://open.spotify.com/artist/1GWl4Xx2O4QywxMtxXI6mM"
+        }
+      ],
+      "duration_ms": 186416,
+      "name": "Bobby - Live at Electric Lady",
+      "url": "https://open.spotify.com/track/52RCuQPAWuowR8j3Mu5OWp"
+    },
+    {
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "SMALL TOWN",
         "url": "https://open.spotify.com/album/6mrbA3NgqD7EFE72Msjjyp"
@@ -33,23 +69,7 @@
       "url": "https://open.spotify.com/track/2JeHeYLij5us2NILMwuq7F"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
-      "album": {
-        "name": "Lost Boys",
-        "url": "https://open.spotify.com/album/27icmvQUsd2y0DHUEp9P0x"
-      },
-      "artists": [
-        {
-          "name": "Phoebe Bridgers",
-          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
-        }
-      ],
-      "duration_ms": 263978,
-      "name": "Lost Boys",
-      "url": "https://open.spotify.com/track/5jCIvo0SMGbBMYbPAzzijJ"
-    },
-    {
-      "added_at": "2026-10-06 20:21:00",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "of everyone in the world\u2026",
         "url": "https://open.spotify.com/album/7fq7Yq9P2RVcJ1ivEuSHXE"
@@ -65,7 +85,7 @@
       "url": "https://open.spotify.com/track/0YfpN0fhuguT8cnU7Yq4hV"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "If I Had The Hand Of God",
         "url": "https://open.spotify.com/album/4Whoq1kdoih5V7VzeMYKQQ"
@@ -81,7 +101,7 @@
       "url": "https://open.spotify.com/track/6wVCmbSXLzUKhEMlz43UDh"
     },
     {
-      "added_at": "2026-10-06 21:05:54",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "The Rage",
         "url": "https://open.spotify.com/album/3rATpXb10GsrrKV2Gzfavk"
@@ -97,7 +117,7 @@
       "url": "https://open.spotify.com/track/3WT7mTie7v1QxBmzJjOYzc"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Stone Fruit",
         "url": "https://open.spotify.com/album/263WxvVqUbvXADFoSiHho2"
@@ -113,7 +133,7 @@
       "url": "https://open.spotify.com/track/3jYDorq64lAz2h7yZfu8YZ"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Keep It To Yourself",
         "url": "https://open.spotify.com/album/51USQqekHnufQYomSXRCOr"
@@ -129,7 +149,7 @@
       "url": "https://open.spotify.com/track/76QoxYSnU7KCLju4gVdr3X"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Rocksteady/HeavyMetal",
         "url": "https://open.spotify.com/album/6So7hv1oH8OL0WsMw8j7yk"
@@ -149,7 +169,7 @@
       "url": "https://open.spotify.com/track/6GCS874bhrBlJ7fOyNQXNW"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "American Teenager",
         "url": "https://open.spotify.com/album/2T1vJM7CyKRQ9MQ7gSPpeu"
@@ -165,7 +185,7 @@
       "url": "https://open.spotify.com/track/7uSSi92eoi46gq6omWv9Zn"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Over country",
         "url": "https://open.spotify.com/album/0BFwepGthMB319nJjcGhHe"
@@ -181,7 +201,23 @@
       "url": "https://open.spotify.com/track/506eYW3L8N4ViJ4gTwVHb6"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
+      "album": {
+        "name": "Lost Boys",
+        "url": "https://open.spotify.com/album/27icmvQUsd2y0DHUEp9P0x"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        }
+      ],
+      "duration_ms": 263978,
+      "name": "Lost Boys",
+      "url": "https://open.spotify.com/track/5jCIvo0SMGbBMYbPAzzijJ"
+    },
+    {
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Secret Language",
         "url": "https://open.spotify.com/album/1zLLrMgTFx4eWOxiKvgvBQ"
@@ -197,7 +233,7 @@
       "url": "https://open.spotify.com/track/32qMqYbNkDGKhODW4rArEk"
     },
     {
-      "added_at": "2026-09-28 18:21:21",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Au Pays du Cocaine",
         "url": "https://open.spotify.com/album/7FSc0JfYuAwyParTfPwe8k"
@@ -213,7 +249,7 @@
       "url": "https://open.spotify.com/track/1j6gc2kZpz8OU9hEwbdhfI"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "I-40",
         "url": "https://open.spotify.com/album/1x6XdZ8rRNV05NArsDi8DL"
@@ -229,7 +265,7 @@
       "url": "https://open.spotify.com/track/4RjwUtmjgetmbL5dztp0zC"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Look At That Woman",
         "url": "https://open.spotify.com/album/45cJsjakFFxmeJxckRmtqg"
@@ -245,7 +281,7 @@
       "url": "https://open.spotify.com/track/3B47tkTozy9XcFdrrwZwtP"
     },
     {
-      "added_at": "2026-10-06 20:21:00",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Best Friend",
         "url": "https://open.spotify.com/album/49MlWSSiSlKzIxA3ADPkZ1"
@@ -261,7 +297,7 @@
       "url": "https://open.spotify.com/track/3kfTlXN4j637v75nKh0MUx"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Blood",
         "url": "https://open.spotify.com/album/4UY0VVYaL9eIZ7rmPqpFER"
@@ -277,7 +313,23 @@
       "url": "https://open.spotify.com/track/6wRgOph8iyfGGygRUXDc7a"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
+      "album": {
+        "name": "HERE NOW / FRANK",
+        "url": "https://open.spotify.com/album/1VHLQVhoFUUT8b8nRF1RG5"
+      },
+      "artists": [
+        {
+          "name": "KatzPascale",
+          "url": "https://open.spotify.com/artist/23vJAg53gio3DsY5jJof5H"
+        }
+      ],
+      "duration_ms": 167269,
+      "name": "HERE NOW",
+      "url": "https://open.spotify.com/track/2DKudvFN7v0ppq0nFPZb8i"
+    },
+    {
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Queen",
         "url": "https://open.spotify.com/album/6CZlcbWRR7ptVtdoiu7hoj"
@@ -293,7 +345,7 @@
       "url": "https://open.spotify.com/track/0OzrEp1To8S4OYHe4ae1lA"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "I'll Take It",
         "url": "https://open.spotify.com/album/6HMLPiHJ1I9DDf1TYxc7uP"
@@ -309,7 +361,7 @@
       "url": "https://open.spotify.com/track/5gJF4fvTyB8y9gtJEGQcnG"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Write Me A Letter",
         "url": "https://open.spotify.com/album/0WKEVOgXRrpZfYw0SCf1vY"
@@ -325,7 +377,7 @@
       "url": "https://open.spotify.com/track/4SrRwC1t4dDpTPZn08Hv05"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "the bridge",
         "url": "https://open.spotify.com/album/3G8hKAn4uTQZ77ZjU5cIwi"
@@ -345,7 +397,7 @@
       "url": "https://open.spotify.com/track/3z0nNELGfWxjatVfmC6Vda"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "IMAGINE",
         "url": "https://open.spotify.com/album/1FGWFvO7aneUXxxBVDtkrA"
@@ -361,7 +413,7 @@
       "url": "https://open.spotify.com/track/42W9PfH8ZLkVilaqdeJVFZ"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Breathe",
         "url": "https://open.spotify.com/album/3C50R5v9TTZcZokYeLiohH"
@@ -377,7 +429,7 @@
       "url": "https://open.spotify.com/track/7GMeztgvk1J3h4gbl04rkF"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "the feeling",
         "url": "https://open.spotify.com/album/0ox0bcTYieBO03Uaueye9u"
@@ -393,7 +445,7 @@
       "url": "https://open.spotify.com/track/3SoarlzPEiF7NgSeGsh44S"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "You Say I Love You",
         "url": "https://open.spotify.com/album/1ytthovd5q9UUFFLQ545WS"
@@ -409,7 +461,7 @@
       "url": "https://open.spotify.com/track/6dyMwoy966SCD30Q08DERd"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Day One",
         "url": "https://open.spotify.com/album/3WnCRNl5vCTL8ORfnPeXoy"
@@ -433,7 +485,7 @@
       "url": "https://open.spotify.com/track/3u8uhbZgq57ERK2W4tfDLN"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "The Reason",
         "url": "https://open.spotify.com/album/4dnbHpCBi5aPGEzT0wp8ig"
@@ -449,7 +501,7 @@
       "url": "https://open.spotify.com/track/3WppG4RfqEDn607du4tGfr"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Tell Me",
         "url": "https://open.spotify.com/album/7FXNnodT02QXBxx8QXqIvF"
@@ -469,7 +521,7 @@
       "url": "https://open.spotify.com/track/49Um1IgUerN8il8i3n3zdp"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "blade bird",
         "url": "https://open.spotify.com/album/7KgtoXh2EXyD7jikIw2BYd"
@@ -485,7 +537,27 @@
       "url": "https://open.spotify.com/track/5RY51UkwC5SS89X9qXW9e0"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
+      "album": {
+        "name": "Long Lost Weekend (Live at Electric Lady)",
+        "url": "https://open.spotify.com/album/2UfPQ79NTfrt6fkKLeXXzn"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        },
+        {
+          "name": "Brooklyn Youth Chorus",
+          "url": "https://open.spotify.com/artist/1GWl4Xx2O4QywxMtxXI6mM"
+        }
+      ],
+      "duration_ms": 257875,
+      "name": "Long Lost Weekend - Live at Electric Lady",
+      "url": "https://open.spotify.com/track/3z6bIeSFdOvsoC1nut4JJg"
+    },
+    {
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "lao shi",
         "url": "https://open.spotify.com/album/3HI9RfsGoJDqxXFt3yh1k0"
@@ -501,7 +573,7 @@
       "url": "https://open.spotify.com/track/7FFxqRnYHN97TOcm72KvT4"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Love It If We Made It",
         "url": "https://open.spotify.com/album/41Ggo5M6iWN36zN2AbPDtT"
@@ -517,7 +589,7 @@
       "url": "https://open.spotify.com/track/1OWBgaA5RpAtwYa9czJDk9"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Spilled",
         "url": "https://open.spotify.com/album/1j2EOM8xd4XQNYpCxvBuGY"
@@ -533,7 +605,7 @@
       "url": "https://open.spotify.com/track/0MfBrS3KErpMzFmUVwJk7B"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Better Man",
         "url": "https://open.spotify.com/album/1iATSjI7yAazoi4Uu7uAqE"
@@ -549,7 +621,7 @@
       "url": "https://open.spotify.com/track/5R9Qx03Tm6gOxz3NESFPkF"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Violins",
         "url": "https://open.spotify.com/album/2wVRL1bz7UUe7pY9X9lQ1U"
@@ -565,7 +637,7 @@
       "url": "https://open.spotify.com/track/5wtcGxgt37YOOgyXHzMzfn"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Billy Came Back",
         "url": "https://open.spotify.com/album/5PWPGFNrbIuXQoLcI8FsAe"
@@ -581,7 +653,7 @@
       "url": "https://open.spotify.com/track/4llSkj7K4ekT5wzcLKd4C5"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "The Great Divide",
         "url": "https://open.spotify.com/album/6RKyHulYYNgnj38W8WEzy3"
@@ -597,7 +669,7 @@
       "url": "https://open.spotify.com/track/7MOJKL5iIlMJgDFiTQWovR"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "whole thing",
         "url": "https://open.spotify.com/album/2N8RMFZy8FPO9QqceRAOY8"
@@ -613,7 +685,7 @@
       "url": "https://open.spotify.com/track/2gNcvLAYKHxDA42uaoa7hH"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Geezer",
         "url": "https://open.spotify.com/album/4xuCCHy2gW0u6nv1ToO0MC"
@@ -633,7 +705,7 @@
       "url": "https://open.spotify.com/track/0b2BfNekZ4F0dz1s2y3ulb"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Backseat",
         "url": "https://open.spotify.com/album/2qnoiUDfPhjfs9432i5Dlp"
@@ -649,7 +721,7 @@
       "url": "https://open.spotify.com/track/3xVHbWPoi5Qn95ZDIsVjxX"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Take Me To Sunrise",
         "url": "https://open.spotify.com/album/3GzMILK86apswlnXACw5sW"
@@ -665,7 +737,7 @@
       "url": "https://open.spotify.com/track/6OBDcrOoa3Gf4c4B4f6jCw"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Halfway",
         "url": "https://open.spotify.com/album/4i8z4BCcPFAssvyseNUNId"
@@ -681,7 +753,7 @@
       "url": "https://open.spotify.com/track/28ph07EU5S3GBf3MBIQnLj"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Just Two Girls",
         "url": "https://open.spotify.com/album/0kV1ISaYNZosy3VPTvCkfL"
@@ -697,7 +769,7 @@
       "url": "https://open.spotify.com/track/78RasmklLiA9Y0lig8gZyY"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "All I Really Want Is You",
         "url": "https://open.spotify.com/album/5eqBnfbx5sbPRdYnYbACuC"
@@ -713,7 +785,7 @@
       "url": "https://open.spotify.com/track/5TclDk4zU4CgOSuDxKcst8"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Alvvays - Archie, Marry Me [OFFICIAL MUSIC VIDEO]",
         "url": "https://open.spotify.com/album/37T5unsOfFJXiJn8KusbIh"
@@ -729,7 +801,7 @@
       "url": "https://open.spotify.com/track/1OXCwHbjwpBEDdr8B7arRz"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Fallingwater",
         "url": "https://open.spotify.com/album/4dzeXKxHIjmogBhji4sEGE"
@@ -745,7 +817,7 @@
       "url": "https://open.spotify.com/track/5AcJeufonHLk5w3q5qW8q6"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Pushing It Down and Praying",
         "url": "https://open.spotify.com/album/1ZRTxcKjOpIIdluPlRnj7o"
@@ -761,7 +833,7 @@
       "url": "https://open.spotify.com/track/6kzN48RtknrOWkOmi2k7y8"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Saw You In A Dream",
         "url": "https://open.spotify.com/album/1cCARVktY2w5q8tqKCIAnO"
@@ -777,7 +849,7 @@
       "url": "https://open.spotify.com/track/2gjXomPXFUGiYWjIuscPO1"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Endlessly Waiting / The Reason",
         "url": "https://open.spotify.com/album/5ffrJDdRb2XjsphU3OxZRH"
@@ -793,7 +865,7 @@
       "url": "https://open.spotify.com/track/1EnFnuMg7nRXdQYqnkOpNe"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "But Not Kiss",
         "url": "https://open.spotify.com/album/1VMdcmkaV1RbJ5x2FxnyVH"
@@ -809,7 +881,7 @@
       "url": "https://open.spotify.com/track/33Toupepl0eCyEwMFBhxd3"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Julia Jacklin - Body [OFFICIAL MUSIC VIDEO]",
         "url": "https://open.spotify.com/album/772CfYbcXbUvuKBdbK4uKN"
@@ -825,7 +897,7 @@
       "url": "https://open.spotify.com/track/6yz1PGEAOFc1mmKWM6PPuf"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Where's My Phone?",
         "url": "https://open.spotify.com/album/6V2kSlaj32GGIR9CLDRWVO"
@@ -841,7 +913,7 @@
       "url": "https://open.spotify.com/track/36a0StgGBL9zIvlkZGNSM0"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Garage Rooftop",
         "url": "https://open.spotify.com/album/4d47bdPh7LABPVGwMzZ8Wi"
@@ -857,7 +929,7 @@
       "url": "https://open.spotify.com/track/5kAI09kJpXt7spFxr7dtA1"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Dracula",
         "url": "https://open.spotify.com/album/3Tnb7BOBuaHHnK8bHbqb71"
@@ -873,7 +945,7 @@
       "url": "https://open.spotify.com/track/24EXmIgd5kCZUhemrWFnY3"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "What Was That",
         "url": "https://open.spotify.com/album/6On1ZLimsqlm0ACsBb8kF3"
@@ -889,7 +961,7 @@
       "url": "https://open.spotify.com/track/5CY157S4Ftj6Dwojaakp88"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "do you light up?",
         "url": "https://open.spotify.com/album/5MS9lgYZAcG6kpH87rB4w4"
@@ -905,7 +977,7 @@
       "url": "https://open.spotify.com/track/1KK8Vk9wPwzpVtlHj9Beu2"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Ride",
         "url": "https://open.spotify.com/album/5oLcf8uob52kDfRqP5GHSb"
@@ -921,7 +993,7 @@
       "url": "https://open.spotify.com/track/7opwtlA9vf2ifKDMkstXnH"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "back to friends",
         "url": "https://open.spotify.com/album/7yYMssiAqkt52ZuqSuxUS6"
@@ -937,7 +1009,7 @@
       "url": "https://open.spotify.com/track/3gCEBalMhCFY4zWOLhzSWt"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "He's My Man",
         "url": "https://open.spotify.com/album/5gmLogVaSiIcZ20ilQjkks"
@@ -953,7 +1025,7 @@
       "url": "https://open.spotify.com/track/38IcjLBfv9dXAZoJK7tgUN"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Babydoll",
         "url": "https://open.spotify.com/album/5MmlbyI4DHDu6jqlkapGw8"
@@ -969,7 +1041,7 @@
       "url": "https://open.spotify.com/track/0j6oaxFNCIJVCSXAci3MAg"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Song for the Messenger",
         "url": "https://open.spotify.com/album/5dA0qrdsUmthwxsKgTjFPG"
@@ -985,7 +1057,7 @@
       "url": "https://open.spotify.com/track/24h4xdIu9W4UgoAJWpsGBk"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "Lazuli",
         "url": "https://open.spotify.com/album/2OeVuF0zcn9o7vZZmjZ9AV"
@@ -1001,7 +1073,7 @@
       "url": "https://open.spotify.com/track/3JRfdGSiX9p2OrvlNcMfcf"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "I Love You, I'm Sorry",
         "url": "https://open.spotify.com/album/512PpqB3XPiAdWd3YE9qBE"
@@ -1017,7 +1089,7 @@
       "url": "https://open.spotify.com/track/6JJMWsidZ1rXZIE5Oe9Nut"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "In Violet",
         "url": "https://open.spotify.com/album/5z86TjJAwCzrOGIuRHz7o7"
@@ -1033,7 +1105,7 @@
       "url": "https://open.spotify.com/track/0XBBCoLXMKUKmRlYos1e3F"
     },
     {
-      "added_at": "2026-09-25 17:49:30",
+      "added_at": "2026-12-18 05:00:38",
       "album": {
         "name": "4EVER",
         "url": "https://open.spotify.com/album/0wNbkcRbFMoYx93bUyXdXK"

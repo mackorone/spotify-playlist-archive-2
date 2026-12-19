@@ -6651,6 +6651,24 @@
     },
     {
       "album": {
+        "name": "2u",
+        "url": "https://open.spotify.com/album/3vL6tNnTUz6JoPTOr2N6UD"
+      },
+      "artists": [
+        {
+          "name": "Blu!",
+          "url": "https://open.spotify.com/artist/1h1ibSD4qKUTkVcI7eoOPu"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135173,
+      "name": "ded2u",
+      "url": "https://open.spotify.com/track/75IoQZmlzK5MO7Xy3cnyUO"
+    },
+    {
+      "album": {
         "name": "Delirious",
         "url": "https://open.spotify.com/album/5FDoDgTYABj2JlscUuojsP"
       },

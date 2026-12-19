@@ -78103,7 +78103,7 @@
     },
     {
       "album": {
-        "name": "Coeur envol\u00e9",
+        "name": "C\u0153ur envol\u00e9",
         "url": "https://open.spotify.com/album/3Z4aMqHCsugfeWpdLNDtrt"
       },
       "artists": [
@@ -96988,6 +96988,28 @@
       "duration_ms": 171322,
       "name": "Idk",
       "url": "https://open.spotify.com/track/0PCNmy8zuWYwJFpMlFkh6t"
+    },
+    {
+      "album": {
+        "name": "LI\u00c9S",
+        "url": "https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ"
+      },
+      "artists": [
+        {
+          "name": "Matieu White",
+          "url": "https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9"
+        },
+        {
+          "name": "Maurane Voyer",
+          "url": "https://open.spotify.com/artist/6Lm6gwG8tJd3cvUL9he351"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184053,
+      "name": "IDKW",
+      "url": "https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP"
     },
     {
       "album": {
@@ -146514,6 +146536,24 @@
       "duration_ms": 133866,
       "name": "NATHALIE",
       "url": "https://open.spotify.com/track/11F43N5iKagRM8g5EZ3CuW"
+    },
+    {
+      "album": {
+        "name": "Incomplete",
+        "url": "https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl"
+      },
+      "artists": [
+        {
+          "name": "X Ambassadors",
+          "url": "https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181000,
+      "name": "Natty Wine",
+      "url": "https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp"
     },
     {
       "album": {
@@ -219671,42 +219711,6 @@
     },
     {
       "album": {
-        "name": "LI\u00c9S",
-        "url": "https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ"
-      },
-      "artists": [
-        {
-          "name": "Matieu White",
-          "url": "https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9"
-        }
-      ],
-      "date_added": "2026-12-17",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 1",
-      "url": "https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP"
-    },
-    {
-      "album": {
-        "name": "Incomplete",
-        "url": "https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl"
-      },
-      "artists": [
-        {
-          "name": "X Ambassadors",
-          "url": "https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB"
-        }
-      ],
-      "date_added": "2026-12-17",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 3",
-      "url": "https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp"
-    },
-    {
-      "album": {
         "name": "Track Team",
         "url": "https://open.spotify.com/album/5OjS6NVhELa2DEJPenjsVL"
       },
@@ -241883,7 +241887,7 @@
     },
     {
       "album": {
-        "name": "\u00c9toile Filante",
+        "name": "\u00c9toile filante",
         "url": "https://open.spotify.com/album/02o6yQRHzcr6hQaFPpwydn"
       },
       "artists": [
@@ -241896,7 +241900,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 184189,
-      "name": "\u00c9toile Filante",
+      "name": "\u00c9toile filante",
       "url": "https://open.spotify.com/track/035uC7pFh0HRHjuIBaNXFk"
     },
     {

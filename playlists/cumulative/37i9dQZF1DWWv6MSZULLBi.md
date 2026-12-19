@@ -2,9 +2,9 @@
 
 ### [Folk & Friends](https://open.spotify.com/playlist/37i9dQZF1DWWv6MSZULLBi)
 
-> A laid\-back trip in the folk scene\. Cover: The East Pointers
+> A laid\-back trip in the folk scene\. Cover: Helena Deland
 
-2,064 songs - 5 day 4 hr 12 min
+2,071 songs - 5 day 4 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -457,6 +457,7 @@
 | [don't think twice, it's all right](https://open.spotify.com/track/25vZnGdv7idDqLEK0gghVa) | [Noah Derksen](https://open.spotify.com/artist/31wEHfLGUKIlJAayR6K936) | [stolen serenades](https://open.spotify.com/album/4VQd4EGNgistcqwBcx7yTo) | 4:45 | 2025-02-21 | 2025-07-05 |
 | [Don't Wake Me Up \[Feat\. Jesse Welles\]](https://open.spotify.com/track/28Lt8UhUhJLgGsJQpDEJDE) | [Margo Price](https://open.spotify.com/artist/09yvLritEUxHrzx5TlFvbl), [Jesse Welles](https://open.spotify.com/artist/366xgdzfRGQoiDRGidGlDJ) | [Don't Wake Me Up \[Feat\. Jesse Welles\]](https://open.spotify.com/album/0FU6mSNsf8fDlQGQhwIg2M) | 4:13 | 2025-07-18 | 2025-09-12 |
 | [Don't Wanna Talk](https://open.spotify.com/track/2wHN2KgmzDPOszIJ8QMqHO) | [Houndmouth](https://open.spotify.com/artist/7EGwUS3c5dXduO4sMyLWC5) | [Don't Wanna Talk](https://open.spotify.com/album/414F4S6uHCVsRZCJuBgY95) | 2:49 | 2026-06-19 | 2026-08-08 |
+| [Don’t Forget to Call](https://open.spotify.com/track/0V9JQUhHrvnBgRd26iaEYr) | [yeemz](https://open.spotify.com/artist/3esOPpGsiTP1Rc5lS1Jr6a) | [Don’t Forget to Call](https://open.spotify.com/album/2EwbNX0yKWLqxVqWpdM66U) | 4:24 | 2026-12-18 |  |
 | [Don’t Let ‘Em \(Get Inside of Your Head\)](https://open.spotify.com/track/5Ji2fMtataaupfgg3SlLdS) | [Julian Taylor](https://open.spotify.com/artist/35k2toFgs8gru6GMPChzo6), [Jim James](https://open.spotify.com/artist/1MhtYlJvUqfd2EgHSQTGK4) | [Don’t Let ‘Em \(Get Inside of Your Head\)](https://open.spotify.com/album/6t5AGNTVsSIsAGWhichoba) | 3:23 | 2025-10-24 | 2026-03-28 |
 | [Don’t Listen to Me](https://open.spotify.com/track/3p4o3npb3XvHNtdNNfXdYO) | [Martin Kerr](https://open.spotify.com/artist/3Qg69CFtPUh3Uu14OfjV2t) | [Don't Listen to Me](https://open.spotify.com/album/06dXUUq97AhxSoKp5x5rgt) | 3:51 | 2023-04-28 | 2023-06-03 |
 | [Doomed](https://open.spotify.com/track/1eSADzvm7DFVwRUOXpAmdf) | [Avery Laird](https://open.spotify.com/artist/3kwAG9BYmYer35EEMZHadZ) | [Doomed](https://open.spotify.com/album/29RCGtgIZKezj1TQuG60eq) | 5:38 | 2026-06-12 | 2026-08-22 |
@@ -701,6 +702,7 @@
 | [Good To Be](https://open.spotify.com/track/0rdGHLnsyAdnLcO4rz5sMK) | [Mark Ambor](https://open.spotify.com/artist/11p2E654TTU8e0nZWBR4AL) | [Good To Be](https://open.spotify.com/album/6lVzd7PgdTCzmN8P9rOA0o) | 2:27 | 2024-03-08 | 2024-03-16 |
 | [Good To Be](https://open.spotify.com/track/2hPGC3ZuGsJUF1ixwzNMU6) | [Mark Ambor](https://open.spotify.com/artist/11p2E654TTU8e0nZWBR4AL) | [Good To Be](https://open.spotify.com/album/0GBpszNiUBiRAKZoCRb9KW) | 2:27 | 2024-01-26 | 2024-03-13 |
 | [Goodbye, America](https://open.spotify.com/track/3N4Iooh5ihj3JAgr8abatg) | [Dan Mangan](https://open.spotify.com/artist/5ByjU6oarxRC2Y85JpKx1n) | [Goodbye, America](https://open.spotify.com/album/5YqNlCP4VYDNJghI769Jr6) | 4:00 | 2026-10-30 |  |
+| [Great Dreams](https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc) | [Helena Deland](https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0) | [Great Dreams](https://open.spotify.com/album/7vJPjU7BWmxEDX5NP21fXr) | 5:02 | 2026-12-18 |  |
 | [Green and Trying](https://open.spotify.com/track/606Mx6N4MbFz9TOD1kUmWJ) | [Michaela Slinger](https://open.spotify.com/artist/59QPoeNCHdaVDlFxw7ZDVQ) | [Green and Trying](https://open.spotify.com/album/2xit8EWWeziQHsIm7nxjdl) | 3:24 | 2026-09-25 |  |
 | [Green Morning](https://open.spotify.com/track/42VWxciaW70cNreVvpx368) | [Bobby Bazini](https://open.spotify.com/artist/57FbfTkxFU7crAkIEtioth) | [Green Morning](https://open.spotify.com/album/608J5tNM6Lt827kWtBRaMw) | 4:10 | 2024-05-17 | 2024-06-08 |
 | [Greyhound](https://open.spotify.com/track/2c7BU7qdz3xGSndyj5OQKN) | [Benjamin Dakota Rogers](https://open.spotify.com/artist/255w1O3tp19jnUZPI6cMVL) | [Greyhound](https://open.spotify.com/album/65CRcFpY94KnI8NGo6Ezq5) | 4:15 | 2022-08-26 | 2023-01-21 |
@@ -711,6 +713,7 @@
 | [Hail](https://open.spotify.com/track/450ZDkFvuRfdsfbbeDQfyq) | [Josephine Illingworth](https://open.spotify.com/artist/47tAxYSbAuzh3Pm6FDTUDQ) | [Bright Things I Found In The Dark](https://open.spotify.com/album/2xLweeSXmZEPeXMWoRpudT) | 4:40 | 2026-05-01 | 2026-08-01 |
 | [Half of forever](https://open.spotify.com/track/5v3MSh7CD3VNyCwAoSha5p) | [Henrik](https://open.spotify.com/artist/7osFcSwjlRPwxZdVALIOuC) | [Half of forever](https://open.spotify.com/album/4aGApWZt5TP9pINDg8Gjlc) | 2:33 | 2024-01-05 | 2024-05-25 |
 | [Half\-Built Buildings](https://open.spotify.com/track/35tdVMfCQIAjBXgCPOxh7S) | [Tim Baker](https://open.spotify.com/artist/2peeSULgQ6AFn3kHzvWQTq) | [Half\-Built Buildings](https://open.spotify.com/album/5c6EB9pqWchgiwUtN39Jl2) | 4:28 | 2024-06-07 | 2024-11-16 |
+| [Hallelujah Anyhow](https://open.spotify.com/track/6cabHwo9KVLbjQvDAhUkWx) | [Joshua Hyslop](https://open.spotify.com/artist/1I7oHjCjMrMUz66v67yJJu) | [Hallelujah Anyhow](https://open.spotify.com/album/5xMDH8ljxZVMHjtMSShD2M) | 3:31 | 2026-12-18 |  |
 | [Hallelujah Anyway](https://open.spotify.com/track/2i6U0iTND18B5gD6QmCo2M) | [Luke Sital\-Singh](https://open.spotify.com/artist/3Lw97gGh8bp1MftsYmwJHG) | [Hallelujah Anyway](https://open.spotify.com/album/6iG1EIMbUXhXTpb99kcHhi) | 3:33 | 2023-05-12 | 2023-07-29 |
 | [Halloween Store](https://open.spotify.com/track/3oWGBitSdsizfiIlCfwUqV) | [Andy Shauf](https://open.spotify.com/artist/5mFKYdmiYwNJTDtSzgFyQx) | [Norm](https://open.spotify.com/album/0TaN6TZg6BpT0lQNJAhGrC) | 2:59 | 2023-02-10 | 2023-07-15 |
 | [Hand to Hand](https://open.spotify.com/track/4AaVY4XuXeHJZwUBSRSoC6) | [Katy Kirby](https://open.spotify.com/artist/3ZH4IYVc5qVlKyJoZhGpwy) | [Hand to Hand](https://open.spotify.com/album/7HUM44SiRxsE6TXDjNF7wp) | 3:46 | 2024-01-05 | 2024-02-04 |
@@ -806,6 +809,7 @@
 | [Hotel TV](https://open.spotify.com/track/1hxwdWDVrjlyKRMXqYr6gv) | [Folk Bitch Trio](https://open.spotify.com/artist/26jdbJyBkpr6LivDYvKp2r) | [Hotel TV](https://open.spotify.com/album/0aHSi8fDgyazya4a9KccTn) | 4:37 | 2025-07-28 | 2025-10-10 |
 | [House of Mirrors](https://open.spotify.com/track/1OztfHjlH6Li4OgmRSEnFq) | [AHI](https://open.spotify.com/artist/08Uextujt6ZT2iQmSYAJfH) | [House of Mirrors](https://open.spotify.com/album/2TvD2HKK2vXZjAD67KDQkU) | 3:21 | 2026-03-27 | 2026-06-27 |
 | [House Song](https://open.spotify.com/track/1kr0XkYcWe2HTuCFN3BuGA) | [Searows](https://open.spotify.com/artist/0nugNBwdWaptgIAsEtx1It) | [House Song](https://open.spotify.com/album/7oOTLwRSrfnGY1yFjBZYL2) | 4:54 | 2023-02-03 | 2023-05-27 |
+| [How Did You Save Me \- from Maxton Hall](https://open.spotify.com/track/7moeXg3AnDh87iX6iWZaWx) | [SYML](https://open.spotify.com/artist/6AyATGg7mDgBlZ4N5uNog0) | [How Did You Save Me \(from Maxton Hall\)](https://open.spotify.com/album/0TbcUlnAXKlHQaUv9NJpQT) | 3:35 | 2026-12-18 |  |
 | [How Do You Like Me Now](https://open.spotify.com/track/4bAbkWQVY9tjSYH5jLhufV) | [Helena Deland](https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0) | [How Do You Like Me Now](https://open.spotify.com/album/2AFgIaJDyU9EUa8EjNzN8t) | 2:26 | 2026-09-18 |  |
 | [how do you love a man](https://open.spotify.com/track/45L2t9a6fkpWtiawD6VbNl) | [La Force](https://open.spotify.com/artist/6Wt2zqLZOrA36sooqmAvFH) | [how do you love a man](https://open.spotify.com/album/3AgtsxMN4cz7sALetNurdC) | 3:32 | 2023-08-25 | 2024-01-27 |
 | [How I Know I'm Home](https://open.spotify.com/track/37rHeA3LTQxdlHpllFVyz1) | [Nixon Boyd](https://open.spotify.com/artist/6uCdumKzVD3qp3gOH9QwSM) | [How I Know I'm Home](https://open.spotify.com/album/3MlI5G3Hf4pXCtSGC3f2sh) | 2:28 | 2026-05-01 | 2026-07-04 |
@@ -972,6 +976,7 @@
 | [Kansas](https://open.spotify.com/track/0x0OjST3CNulTlhzLybBc9) | [Whitney](https://open.spotify.com/artist/32aUoW94mJ7xTJI7fG0V1G) | [Kansas](https://open.spotify.com/album/6Pjx7eyaHx64bGn2LUr9Dx) | 3:31 | 2023-08-11 | 2023-10-21 |
 | [Keep Me Honest](https://open.spotify.com/track/4UjWi9O04gSjMFS2gZF1U7) | [Michael Marcagi](https://open.spotify.com/artist/4j96cMcT8GRi11qbvo1cLQ) | [Keep Me Honest](https://open.spotify.com/album/3Q31EPb80KbZiB2sYJOshy) | 3:10 | 2024-12-13 | 2025-03-01 |
 | [Keep You](https://open.spotify.com/track/2yfUnaOSiO4ffdlglZhHzw) | [Emma Ogier](https://open.spotify.com/artist/7lVBH2nQlHcpcU4RiY7izm) | [Keep You](https://open.spotify.com/album/2Ef6j9urevxzRVU6n7Cr0r) | 2:32 | 2026-09-11 | 2026-11-14 |
+| [Keeping It Light](https://open.spotify.com/track/2B1Z66rZMgzAZLdo8Rklvb) | [Sarah Julia](https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ) | [Keeping It Light](https://open.spotify.com/album/1dJSr69DIlgS6trwAvGRQ0) | 2:46 | 2026-12-18 |  |
 | [Kickin'](https://open.spotify.com/track/0QYtTLeHPRBBBljChyZ1IG) | [Devarrow](https://open.spotify.com/artist/6MrZj6wqVagXe1UQ8AYWgZ) | [Kickin' / In Time](https://open.spotify.com/album/7GpPn6g8ehm8jJA0FFXD5K) | 2:40 | 2024-03-29 | 2024-04-27 |
 | [Kids](https://open.spotify.com/track/4fy2glNtG9LGuaH7wKhFLs) | [Noah Rinker](https://open.spotify.com/artist/7Iz5t3KpNWPtB2uB2YyeN6) | [Kids](https://open.spotify.com/album/5AVI0FM7X6di5BYfrJzuzx) | 3:11 | 2026-11-13 |  |
 | [Kindergarten Heart](https://open.spotify.com/track/4sfkyrxPn0YOCohtvBRPJo) | [Shaina Hayes](https://open.spotify.com/artist/07BSJfATf49EmPNOzM01cZ) | [Kindergarten Heart](https://open.spotify.com/album/3H7nFcNvSTRr5e1hOU3neJ) | 2:57 | 2024-02-23 | 2024-06-29 |
@@ -1258,6 +1263,7 @@
 | [Nosebleed](https://open.spotify.com/track/1t9B1TnwUwJj1gwmB1oLLY) | [Marko](https://open.spotify.com/artist/1gBpdTK92fXFog9vxL9eL5) | [Nosebleed](https://open.spotify.com/album/1uSM9q9HIiDlJJnhRWyWnG) | 3:36 | 2023-12-22 | 2024-05-25 |
 | [not a king](https://open.spotify.com/track/4FVzimiTl5SZXWMVgJ4nEe) | [Powfu](https://open.spotify.com/artist/6bmlMHgSheBauioMgKv2tn) | [Gathered By The Lantern](https://open.spotify.com/album/5zkd8WmnZPaQUdFe360xfM) | 2:29 | 2023-10-06 | 2024-03-02 |
 | [Not Apart](https://open.spotify.com/track/57yByCEjVUxaLzmZdf7Kyr) | [John Muirhead](https://open.spotify.com/artist/5LbFyIkuT9CraXUmsARWX0) | [The Nomad](https://open.spotify.com/album/6OSGtvY63VG5S2s444EkBo) | 3:43 | 2026-07-24 | 2026-09-19 |
+| [Not Fair](https://open.spotify.com/track/2L3wHVFWsOTOIEF7mwTiHr) | [Verzache](https://open.spotify.com/artist/59KX7XUUgAOOo5IyDjca0T) | [Not Fair](https://open.spotify.com/album/5l8vsF76iVYpnSCy5sifLC) | 3:46 | 2026-12-18 |  |
 | [Not In A Bad Way](https://open.spotify.com/track/7kG0xEuxb9Det04joUDh0d) | [Dominique Way](https://open.spotify.com/artist/5kROZ1F7ExRZyFnHvKdlJ7) | [Sprig B Sides](https://open.spotify.com/album/69kymU1rW1EQlHIbsKU5Xp) | 2:59 | 2025-05-23 | 2025-08-15 |
 | [Not in This World](https://open.spotify.com/track/1CLaYfj5aevW18H24cNLLY) | [Dallas Good](https://open.spotify.com/artist/0dJtWy71D8lV9h8vGvPx4H), [Richard Reed Parry](https://open.spotify.com/artist/7kdBCYCfsZQPu4dVYpvswY) | [Were The Watchtowers](https://open.spotify.com/album/66Js6ULRXFFd0KBM6FgF9N) | 2:56 | 2026-06-26 | 2026-08-28 |
 | [Not Me](https://open.spotify.com/track/2Gw646aqq8l6SIQgIC8nPN) | [Squirrel Flower](https://open.spotify.com/artist/7bI1v9NGBBhq8iGfytctni) | [Not Me / Sick Tooth](https://open.spotify.com/album/0i8DuUKaN822221vlPw3zP) | 3:17 | 2026-07-10 | 2026-09-12 |
@@ -1624,6 +1630,7 @@
 | [Southern Star](https://open.spotify.com/track/6KoHiQmj10mI4V9Xu7CMRN) | [Leif Vollebekk](https://open.spotify.com/artist/3jzXlBF2157k4exx7idecs) | [Southern Star](https://open.spotify.com/album/3FZsjVIsJqoZ3gc7Bp3P24) | 5:05 | 2024-06-28 | 2024-09-07 |
 | [Southern Star \(feat\. AURORA\)](https://open.spotify.com/track/4rDNGiBF4tZbCDeeTH42II) | [Leif Vollebekk](https://open.spotify.com/artist/3jzXlBF2157k4exx7idecs), [AURORA](https://open.spotify.com/artist/1WgXqy2Dd70QQOU7Ay074N) | [Southern Star \(feat\. AURORA\)](https://open.spotify.com/album/09ffeND0KDUNaU5UvzHioj) | 5:04 | 2025-10-24 | 2026-03-28 |
 | [Spain Song](https://open.spotify.com/track/2DfjNp0HzEim8lCIv5uaG1) | [claire my flair](https://open.spotify.com/artist/0YJlDaNrY5A0if0WeHF1uJ) | [Spain Song](https://open.spotify.com/album/7HTjFUkfQdxPqOHEeMqpqi) | 4:31 | 2026-11-27 |  |
+| [special](https://open.spotify.com/track/4R64RFmQTmzbxIvPeApeQ3) | [Ella Woolsey](https://open.spotify.com/artist/6ZA874uHCLTNsLGKVUdbB9) | [special](https://open.spotify.com/album/1BMBKtNzFZVRAcFv65Qsuo) | 2:43 | 2026-12-18 |  |
 | [Special](https://open.spotify.com/track/6XMIGkfs34gxTn0lBRBKQT) | [Tasha](https://open.spotify.com/artist/4ZbFpxbORhzU78ve8e62Ej) | [You Are Spring!](https://open.spotify.com/album/10FoDGoTLJ1fmOwpLbJRjT) | 4:36 | 2026-06-26 | 2026-08-28 |
 | [Spill My Wine](https://open.spotify.com/track/2i1wCVx8fkd4SqraEb97C5) | [Clara Smallman](https://open.spotify.com/artist/77tfrMyPTZhylacDaqY8SQ) | [Spill My Wine](https://open.spotify.com/album/6gd0ZuJxPETARwjH6n9q3p) | 5:09 | 2025-07-18 | 2025-09-12 |
 | [Spring Bug](https://open.spotify.com/track/1m9B9sIeBibHosu4h5uae6) | [Helena Deland](https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0) | [Spring Bug](https://open.spotify.com/album/3KqVVm7Gwy3lbz12qFTf0L) | 3:27 | 2023-06-02 | 2023-09-16 |

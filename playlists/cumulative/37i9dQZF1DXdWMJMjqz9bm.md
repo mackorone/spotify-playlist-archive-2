@@ -4,7 +4,7 @@
 
 > a little rap, a little pop, a little country..\. sometimes\. earfzilla on the cover.
 
-904 songs - 1 day 17 hr 11 min
+905 songs - 1 day 17 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -802,6 +802,7 @@
 | [the other side](https://open.spotify.com/track/3wledcRROg8EvoTbc27Xfw) | [Arden Jones](https://open.spotify.com/artist/3mMogqf2JyBUQZxFZlC79w) | [age tape 2](https://open.spotify.com/album/4VFcsJluDONGiR78zu3h6a) | 1:57 | 2022-03-04 | 2022-05-07 |
 | [Therapy Music \(feat\. Russ\)](https://open.spotify.com/track/3WRT8uD7wYPzIJagtFRVjF) | [Logic](https://open.spotify.com/artist/4xRYI6VqpkE3UwrDrAZL8L), [Russ](https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS) | [Therapy Music](https://open.spotify.com/album/0umXnJRqobrCwHOlWlHZc9) | 4:22 | 2022-05-06 | 2022-05-20 |
 | [Things In The Way](https://open.spotify.com/track/1IgXO5HhDA3Cnxo5Et9Da8) | [Porsh Bet$](https://open.spotify.com/artist/6744gF2rjCRtqwbMb9ldk4) | [Things In The Way](https://open.spotify.com/album/3uZsMBgZ9xSJDHMmxPaTlJ) | 2:39 | 2022-01-28 | 2022-02-26 |
+| [THINK ABOUT US](https://open.spotify.com/track/7uNsAz4juJi4dnjB69mthe) | [whotfisarya](https://open.spotify.com/artist/3iGveRFAnbTrMQ9YAmvcTI) | [THINK ABOUT US](https://open.spotify.com/album/2717sRgQmscVHMmeRS8Ets) | 2:56 | 2026-12-18 |  |
 | [THINKIN BOUT YOU](https://open.spotify.com/track/5GzTxQw4J6Qv1ekHJBxqRB) | [People R Ugly](https://open.spotify.com/artist/1kXY7pco0sC6GEgJW9xxyI) | [THINKIN BOUT YOU](https://open.spotify.com/album/1xGuSADsstny1TgJRQFz1e) | 3:08 | 2025-08-05 | 2026-05-23 |
 | [This Could Be Us](https://open.spotify.com/track/4jTiyLlOJVJj3mCr7yfPQD) | [Rae Sremmurd](https://open.spotify.com/artist/7iZtZyCzp3LItcw1wtPI3D) | [SremmLife](https://open.spotify.com/album/6eDx949ONWDCN0O22wFZf7) | 3:26 | 2022-04-04 | 2023-01-07 |
 | [This Isn't Heaven, It Must Be Hell](https://open.spotify.com/track/5NICLsAN2wxcFQEdriIV1s) | [Louyah](https://open.spotify.com/artist/4FH6xGueB6CRmiEdtPnu41) | [This Isn't Heaven, It Must Be Hell](https://open.spotify.com/album/3l4Np4G1QZYOIoicvsXE6c) | 2:59 | 2022-03-04 | 2022-05-20 |

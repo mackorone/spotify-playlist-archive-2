@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 
 ### [New Music Friday UK & Ireland](https://open.spotify.com/playlist/37i9dQZF1DX4W3aJJYCDfV)
 
-> Brand new music from Silva Bumpa, Rex Orange County, Sinead Harnett, Fred again.\. and more!
+> Brand new music from Silva Bumpa ft\. Kepler, Rex Orange County, Sinead Harnett, Fred again.\. and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,039,967 likes - 85 songs - 4 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,040,666 likes - 85 songs - 4 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -85,7 +85,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 75 | [Why Even Try](https://open.spotify.com/track/7qld0ehuNytOfY6qk2iZqW) | [Young Saab](https://open.spotify.com/artist/3koEtGT6SxcjRgwh6YwDx5) | [Why Even Try](https://open.spotify.com/album/77WjJVULR8K5JSCuqU4Hg5) | 2:11 |
 | 76 | [Can't Take No More](https://open.spotify.com/track/5bIvBuGhYy54v5J62ECtaA) | [The Four Owls](https://open.spotify.com/artist/0W2ZH8knJiOzH0ZwXnsgox) | [Can't Take No More](https://open.spotify.com/album/0JM7MpwgbVe11LXbpBWHQe) | 3:19 |
 | 77 | [What A Life](https://open.spotify.com/track/0wQx6RzKAaqABYsAL7SZnj) | [REESE](https://open.spotify.com/artist/2MRXCqZSMkdI9K46WDWCUX) | [What A Life](https://open.spotify.com/album/3DLvY2fY8z1Csh5FexSpeF) | 2:41 |
-| 78 | [Track 1](https://open.spotify.com/track/4f4F6HiAOXCAVmTJ4jvM4c) | [Shugz](https://open.spotify.com/artist/4tMlRT8e6fHXzLSbbVpvcV) | [The Drums](https://open.spotify.com/album/6gUvjJJnxERhFHPusfQSPT) | 0:00 |
+| 78 | [The Drums](https://open.spotify.com/track/4f4F6HiAOXCAVmTJ4jvM4c) | [Shugz](https://open.spotify.com/artist/4tMlRT8e6fHXzLSbbVpvcV) | [The Drums](https://open.spotify.com/album/6gUvjJJnxERhFHPusfQSPT) | 4:13 |
 | 79 | [Take Your Shot](https://open.spotify.com/track/7abF6BKluTdFXfDl43X2er) | [Optikal](https://open.spotify.com/artist/1JsMlvi2ErCH2XCqo8JdWO), [Duke Boara](https://open.spotify.com/artist/6EL8x2zkCRGzb32jvrSI56) | [Take Your Shot](https://open.spotify.com/album/7oxH0BOF1redqvHWlVaoUg) | 3:44 |
 | 80 | [Chosen](https://open.spotify.com/track/64KybTUK7vyivfcqpMAfUK) | [Dutch Uncles](https://open.spotify.com/artist/77bjO3iNEdkJfszgcf6YnB) | [Chosen](https://open.spotify.com/album/6tUUhFDkvF6phc4fZJyBUS) | 3:53 |
 | 81 | [Light In The Aisle](https://open.spotify.com/track/2g3OShrRhqjGYaVVlaXGCy) | [Theo Bleak](https://open.spotify.com/artist/1P7Y9mc5VzxlEeo15JpNAk) | [Light In The Aisle](https://open.spotify.com/album/6fYwPPXoS82LDTbOapo9Tp) | 3:00 |
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 84 | [The Party](https://open.spotify.com/track/6sitdFEwtjUg8YXow0g9aZ) | [Butters](https://open.spotify.com/artist/2bJsNg3FLooqOymiRx2F1e) | [The Party](https://open.spotify.com/album/1Vl7Oz6n55ojX4Pg2iXoXy) | 3:12 |
 | 85 | [Bella](https://open.spotify.com/track/4KVibPgv7I8K3bW98KQ3SG) | [Heaven Sent](https://open.spotify.com/artist/2qJoEuEmzPXQOZ6pef9D97) | [Bella](https://open.spotify.com/album/5lTGYXKfacb8xGNX44Zhlk) | 3:55 |
 
-Snapshot ID: `AAAAAId7msOdo+haRe7oBn02etwmJ2y9`
+Snapshot ID: `AAAAAA4JaIR4Mz/tjQyleaeQ3TTGadxl`

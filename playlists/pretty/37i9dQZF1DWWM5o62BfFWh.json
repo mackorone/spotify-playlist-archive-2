@@ -1,6 +1,6 @@
 {
   "description": "De Cuba pa'l mundo \ud83c\udde8\ud83c\uddfa Reparto, cubat\u00f3n y m\u00e1s. Cover: Dany Ome & Kevincito El 13",
-  "num_followers": 169545,
+  "num_followers": 169551,
   "original_name": "Hecho en Cuba",
   "owner": {
     "name": "Spotify",
@@ -583,6 +583,26 @@
     {
       "added_at": "2026-12-16 23:58:15",
       "album": {
+        "name": "Mi GANA2",
+        "url": "https://open.spotify.com/album/77c5MxJaSR6v6sG0pG1FF3"
+      },
+      "artists": [
+        {
+          "name": "El Yohas",
+          "url": "https://open.spotify.com/artist/20B0WeQNPMewUYWzxwhkYV"
+        },
+        {
+          "name": "Ronni",
+          "url": "https://open.spotify.com/artist/3gG0yOuvHSQVCr3P73bbDc"
+        }
+      ],
+      "duration_ms": 162782,
+      "name": "Mi GANA2",
+      "url": "https://open.spotify.com/track/06p0dR5xGENHul3ZdawDl6"
+    },
+    {
+      "added_at": "2026-12-16 23:58:15",
+      "album": {
         "name": "EL PROBLEMA SOY YO",
         "url": "https://open.spotify.com/album/41QxG4croIE1tKMHx58bfW"
       },
@@ -607,26 +627,6 @@
       "duration_ms": 211490,
       "name": "EL PROBLEMA SOY YO",
       "url": "https://open.spotify.com/track/4sQTbV2DblGqo0vKuiaUZz"
-    },
-    {
-      "added_at": "2026-12-16 23:58:15",
-      "album": {
-        "name": "Mi GANA2",
-        "url": "https://open.spotify.com/album/77c5MxJaSR6v6sG0pG1FF3"
-      },
-      "artists": [
-        {
-          "name": "El Yohas",
-          "url": "https://open.spotify.com/artist/20B0WeQNPMewUYWzxwhkYV"
-        },
-        {
-          "name": "Ronni",
-          "url": "https://open.spotify.com/artist/3gG0yOuvHSQVCr3P73bbDc"
-        }
-      ],
-      "duration_ms": 162782,
-      "name": "Mi GANA2",
-      "url": "https://open.spotify.com/track/06p0dR5xGENHul3ZdawDl6"
     },
     {
       "added_at": "2026-12-16 23:58:15",
@@ -963,6 +963,26 @@
     {
       "added_at": "2026-12-16 23:58:15",
       "album": {
+        "name": "TODO SE SUPERA",
+        "url": "https://open.spotify.com/album/1dwGmtihvoExwvQ29jP3tw"
+      },
+      "artists": [
+        {
+          "name": "Melanie Santiler",
+          "url": "https://open.spotify.com/artist/1ZN9ReUi4VKQjhzQDVV3Zk"
+        },
+        {
+          "name": "Velito el Buf\u00f3n",
+          "url": "https://open.spotify.com/artist/6cGZCBTS162TDm8xUImWfB"
+        }
+      ],
+      "duration_ms": 165312,
+      "name": "TODO SE SUPERA",
+      "url": "https://open.spotify.com/track/7yclBy0HutOePT34WzbAxi"
+    },
+    {
+      "added_at": "2026-12-16 23:58:15",
+      "album": {
         "name": "Fantasia",
         "url": "https://open.spotify.com/album/6GPX8ih1SqGIY87K4dcJ2Y"
       },
@@ -995,26 +1015,6 @@
       "duration_ms": 218971,
       "name": "Fantasia - Prod. by Dave Produce x Michel Boutic",
       "url": "https://open.spotify.com/track/1fm0VuzsnXbS1ovFLYol67"
-    },
-    {
-      "added_at": "2026-12-16 23:58:15",
-      "album": {
-        "name": "TODO SE SUPERA",
-        "url": "https://open.spotify.com/album/1dwGmtihvoExwvQ29jP3tw"
-      },
-      "artists": [
-        {
-          "name": "Melanie Santiler",
-          "url": "https://open.spotify.com/artist/1ZN9ReUi4VKQjhzQDVV3Zk"
-        },
-        {
-          "name": "Velito el Buf\u00f3n",
-          "url": "https://open.spotify.com/artist/6cGZCBTS162TDm8xUImWfB"
-        }
-      ],
-      "duration_ms": 165312,
-      "name": "TODO SE SUPERA",
-      "url": "https://open.spotify.com/track/7yclBy0HutOePT34WzbAxi"
     },
     {
       "added_at": "2026-12-16 23:58:15",
@@ -1115,30 +1115,22 @@
     {
       "added_at": "2026-12-16 23:58:15",
       "album": {
-        "name": "POQUITICO",
-        "url": "https://open.spotify.com/album/6qHvjG50ACS7ELdCLBmOFT"
+        "name": "De Ping4",
+        "url": "https://open.spotify.com/album/75LHeZMkEZP1Nkwbum0kKg"
       },
       "artists": [
         {
-          "name": "Zurdo Mc",
-          "url": "https://open.spotify.com/artist/2WPnRprqCgkxTrErb9xuqN"
+          "name": "Wow Popy",
+          "url": "https://open.spotify.com/artist/6DwZmisccKHHGmMGnCn4yv"
         },
         {
-          "name": "Payaso x Ley",
-          "url": "https://open.spotify.com/artist/0ZbitUHy4wYrvbCiRPS1qA"
-        },
-        {
-          "name": "Ernesto Losa",
-          "url": "https://open.spotify.com/artist/74nlOfeYl09FVGJdX396zS"
-        },
-        {
-          "name": "Wildey",
-          "url": "https://open.spotify.com/artist/7CNxv71fklGu3VhjX0QDiS"
+          "name": "Charaway",
+          "url": "https://open.spotify.com/artist/2vjXRf6qBN4ckt5Tbt4lvy"
         }
       ],
-      "duration_ms": 198000,
-      "name": "POQUITICO",
-      "url": "https://open.spotify.com/track/1WOwgd7rhOlidOhkn2rcp7"
+      "duration_ms": 177762,
+      "name": "De Ping4",
+      "url": "https://open.spotify.com/track/0TZx2Nlsrgrsv9Dm88pmn0"
     },
     {
       "added_at": "2026-12-16 23:58:15",
@@ -1163,22 +1155,30 @@
     {
       "added_at": "2026-12-16 23:58:15",
       "album": {
-        "name": "De Ping4",
-        "url": "https://open.spotify.com/album/75LHeZMkEZP1Nkwbum0kKg"
+        "name": "POQUITICO",
+        "url": "https://open.spotify.com/album/6qHvjG50ACS7ELdCLBmOFT"
       },
       "artists": [
         {
-          "name": "Wow Popy",
-          "url": "https://open.spotify.com/artist/6DwZmisccKHHGmMGnCn4yv"
+          "name": "Zurdo Mc",
+          "url": "https://open.spotify.com/artist/2WPnRprqCgkxTrErb9xuqN"
         },
         {
-          "name": "Charaway",
-          "url": "https://open.spotify.com/artist/2vjXRf6qBN4ckt5Tbt4lvy"
+          "name": "Payaso x Ley",
+          "url": "https://open.spotify.com/artist/0ZbitUHy4wYrvbCiRPS1qA"
+        },
+        {
+          "name": "Ernesto Losa",
+          "url": "https://open.spotify.com/artist/74nlOfeYl09FVGJdX396zS"
+        },
+        {
+          "name": "Wildey",
+          "url": "https://open.spotify.com/artist/7CNxv71fklGu3VhjX0QDiS"
         }
       ],
-      "duration_ms": 177762,
-      "name": "De Ping4",
-      "url": "https://open.spotify.com/track/0TZx2Nlsrgrsv9Dm88pmn0"
+      "duration_ms": 198000,
+      "name": "POQUITICO",
+      "url": "https://open.spotify.com/track/1WOwgd7rhOlidOhkn2rcp7"
     },
     {
       "added_at": "2026-12-16 23:58:15",

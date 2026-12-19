@@ -4,7 +4,7 @@
 
 > 日本のシンガーソングライターを特集。Featuring Japanese Singer\-Songwriters\. Cover: OSHIKIKEIGO
 
-1,872 songs - 4 day 21 hr 9 min
+1,873 songs - 4 day 21 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@
 | [1991](https://open.spotify.com/track/33ilcTkjNwGmeXZqwM2qdy) | [LUCKY TAPES](https://open.spotify.com/artist/7tyrh2CwSnilzMD8olQxcx) | [1991](https://open.spotify.com/album/4QJ7NdBhEfuB8jmziEObfn) | 3:58 | 2025-06-11 | 2025-06-18 |
 | [19sai S](https://open.spotify.com/track/2IveO1xgI0JOi1m6lDm5Rl) | [Shikao Suga](https://open.spotify.com/artist/3sddhwNhGabYSvzYKhB7qj) | [BEST SESSIONS!](https://open.spotify.com/album/3c5aFQcR7gVtcn9GSXJ9N4) | 4:07 | 2026-07-14 | 2026-07-22 |
 | [1mm](https://open.spotify.com/track/4TZAlnT2z2pCcBWxlRjI7y) | [Vuat](https://open.spotify.com/artist/6h9BmNBKahaCmcSYFnJn2Y) | [1mm](https://open.spotify.com/album/2BjAfUZZXzJgkDxnIFSDmA) | 3:35 | 2026-09-01 | 2026-09-23 |
+| [24/7](https://open.spotify.com/track/40fy1jNLpRK5cvrlxM4KV2) | [Leina](https://open.spotify.com/artist/0ufoLkr55gheQNunOgkTae) | [24/7](https://open.spotify.com/album/7vo4GuZzwVuUOUF4CINZOE) | 3:36 | 2026-12-15 |  |
 | [25\-26](https://open.spotify.com/track/7ypDYILkOC7ymgNN8t3X2L) | [whaledontsleep](https://open.spotify.com/artist/5lEzAveEBteB85UVvKTanp) | [25\-26](https://open.spotify.com/album/04LqSEb2RCe5ay8Ny2fwUM) | 3:04 | 2026-07-21 | 2026-10-07 |
 | [29](https://open.spotify.com/track/4mdRh20aUVLSThTikKaKYC) | [桃野陽介](https://open.spotify.com/artist/0PdgrJnkphPuXlJp3wjcDw) | [29](https://open.spotify.com/album/6bNqSbLyFMlyLiIiaGBrbH) | 4:18 | 2024-07-30 | 2024-09-04 |
 | [2から始める](https://open.spotify.com/track/0OP1GmPPFUIpoCfmeSCDX2) | [Chiharu Mitamura](https://open.spotify.com/artist/3aYCXxcTwQRHlHmmEAiuhQ) | [2から始める](https://open.spotify.com/album/02xdYjTcXrzopOJIXtElcP) | 4:07 | 2025-09-16 | 2025-09-24 |
@@ -1236,7 +1237,7 @@
 | [バグダッドカフェで待ち合わせ](https://open.spotify.com/track/2Oq6qQrmAynTHYaB1G5ksC) | [Keiichi Sokabe](https://open.spotify.com/artist/5L2Y03AcUOXCgvRMTy2Gwq) | [バグダッドカフェで待ち合わせ](https://open.spotify.com/album/654Da6LeEDdhYPgnryAiEt) | 4:16 | 2025-02-18 | 2025-02-26 |
 | [バケモノ](https://open.spotify.com/track/52EsnKcbjM1KTV8GPym53i) | [のへる](https://open.spotify.com/artist/7z0pq7J460PuilxvczP4gg) | [バケモノ](https://open.spotify.com/album/27vIdwBhT4bc2TSlOvQzBK) | 3:18 | 2025-04-08 | 2025-04-16 |
 | [バブル \- Bubble](https://open.spotify.com/track/0czwFOJ6lZAcV0FgZOyKpa) | [tuki.](https://open.spotify.com/artist/1Y5vJqABeI6QI6R95EDV6o) | [バブル \- Bubble](https://open.spotify.com/album/6ndrC8VMLmXj8W5ORtUO1B) | 3:18 | 2026-08-25 |  |
-| [バロン](https://open.spotify.com/track/6lSFbukSZrPoRvUbsGmgGn) | [syudou](https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa) | [UKA](https://open.spotify.com/album/3Ny0YtVTGx1Ll2jmvYeHYI) | 2:55 | 2026-11-03 |  |
+| [バロン](https://open.spotify.com/track/6lSFbukSZrPoRvUbsGmgGn) | [syudou](https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa) | [UKA](https://open.spotify.com/album/3Ny0YtVTGx1Ll2jmvYeHYI) | 2:55 | 2026-11-03 | 2026-12-19 |
 | [バーゲンセール](https://open.spotify.com/track/1s2zRN7iZsHAfAFVAp3yt5) | [音田 雅則](https://open.spotify.com/artist/7KSbqXHO0xzNQhzaIWILIo) | [バーゲンセール](https://open.spotify.com/album/095tdiHOZ8p8icawhCWW55) | 2:25 | 2024-07-02 | 2024-12-18 |
 | [バースデー](https://open.spotify.com/track/0hWDOEdBKn5AegGVruHUc0) | [柚凪。](https://open.spotify.com/artist/4ko7VgzAJUqs6zrTNAUGYk) | [バースデー](https://open.spotify.com/album/5PazxviRqQwIXjOcnlUh6A) | 3:11 | 2026-08-25 | 2026-09-09 |
 | [パズル](https://open.spotify.com/track/2vdoeTuRLpYeyo3JZC9yzR) | [Lilas](https://open.spotify.com/artist/1qM11R4ylJyQiPJ0DffE9z) | [パズル](https://open.spotify.com/album/374nxZf7LeBYBvUVKx4fMt) | 3:16 | 2026-01-20 | 2026-06-24 |

@@ -4,7 +4,7 @@
 
 > Lo mejor del folklore nacional 📸  Luciano Pereyra
 
-300 songs - 17 hr 23 min
+301 songs - 17 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@
 | [El Invisible](https://open.spotify.com/track/7sgfnHbbLRv3suSjBrvGXI) | [Milo j](https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3), [Cuti y Roberto Carabajal](https://open.spotify.com/artist/4GN1eZnMxHLMX8a7sBBbFc) | [La Vida Era Más Corta](https://open.spotify.com/album/0sQR1p7NyAUqMPmWdZ6UBd) | 3:23 | 2026-06-24 |  |
 | [El Linyerita](https://open.spotify.com/track/7ereLsS9rzQ5TJJfD3dpAR) | [Los Sacheros](https://open.spotify.com/artist/0TLoZhTnP0vyp61bIO4FgF) | [Entre el Cielo, Vos y Yo](https://open.spotify.com/album/4s3rhCpVOyMjLVGypuCXuY) | 3:25 | 2021-07-23 | 2024-11-14 |
 | [El Mata Arañas](https://open.spotify.com/track/3dc4075OhsIzCdZ6ouh34Z) | [Luciano Pereyra](https://open.spotify.com/artist/6ZZ2DeepA3GpoGU4KwqSlU) | [Tierra De Chacareras](https://open.spotify.com/album/34ekULw6AQFa1cszytgWCu) | 2:39 | 2026-12-11 |  |
+| [El mismo aire \- Sesión en vivo](https://open.spotify.com/track/3UYNQFqfqOtbbV4GSEj5xu) | [Sele Vera Y Los Pampas](https://open.spotify.com/artist/4HV6BIPvbEwBgQT3y7yGOM) | [A campo abierto \(Sesión en vivo\)](https://open.spotify.com/album/1WPBYLpHEee6kLFhejf5Pg) | 3:10 | 2026-12-18 |  |
 | [El Olvidao](https://open.spotify.com/track/523zLOhskKQKBTG8GifGNB) | [Néstor Garnica](https://open.spotify.com/artist/5MJFjxBEw8HCzFvYhYMs5w) | [La Fiesta Del Violinero](https://open.spotify.com/album/2DNMVVPeOmnUDUe9b8n5zC) | 3:00 | 2021-07-23 |  |
 | [El Olvidao](https://open.spotify.com/track/5nWttGi56oq0TQjSfW6vnV) | [Néstor Garnica](https://open.spotify.com/artist/5MJFjxBEw8HCzFvYhYMs5w) | [La Fiesta del Violinero](https://open.spotify.com/album/63O1KYHdzlbS66klVJbXiL) | 3:00 | 2022-02-21 | 2024-04-19 |
 | [El Pastor](https://open.spotify.com/track/2rx096DLTOIwU5WcE3oIKn) | [Los 3 Del Río](https://open.spotify.com/artist/36d5z1gYjS3JTSkG7qh61z) | [Los 3 Del Río](https://open.spotify.com/album/4BMvkK3SHicB9fj05q4s0Q) | 3:49 | 2021-07-23 |  |
@@ -225,7 +226,7 @@
 | [Oración del remanso](https://open.spotify.com/track/4bQKKN5jf9uoqawS5DKBhy) | [Sele Vera Y Los Pampas](https://open.spotify.com/artist/4HV6BIPvbEwBgQT3y7yGOM) | [Cantándole a la patria](https://open.spotify.com/album/6wdRRyjUISuk8tZlVSGpxJ) | 5:00 | 2025-07-11 |  |
 | [Para Cantar He Nacido](https://open.spotify.com/track/447ORDEfYxu77edFodcfr6) | [Abel Pintos](https://open.spotify.com/artist/6HTUcOExehqydqa7C3usAa) | [Para Cantar He Nacido](https://open.spotify.com/album/38hLzv8jhDNS99eGb8d3XR) | 3:26 | 2021-07-23 |  |
 | [Para los Ojos Más Bellos](https://open.spotify.com/track/4w9ax8d0trOBzXX36a9rEe) | [Los Manseros Santiagueños](https://open.spotify.com/artist/0IAWTLWnUIzKVQDTGoYJk2) | [30 Años Con el Canto](https://open.spotify.com/album/10WOUoHlzhyTLKhMJdVP0x) | 2:53 | 2021-07-23 |  |
-| [Parte del Cielo](https://open.spotify.com/track/12gxcvpCjxzE2UBetra3cx) | [Noelia Santander](https://open.spotify.com/artist/1oD6JTE5cD6H4776HOHRCH), [La Bruja Salguero](https://open.spotify.com/artist/1PvGlWWeeIvW3xeTjAZxda) | [Parte del Cielo](https://open.spotify.com/album/64rz8OGAoNmVE9ZTsZyTgK) | 4:03 | 2026-10-23 |  |
+| [Parte del Cielo](https://open.spotify.com/track/12gxcvpCjxzE2UBetra3cx) | [Noelia Santander](https://open.spotify.com/artist/1oD6JTE5cD6H4776HOHRCH), [La Bruja Salguero](https://open.spotify.com/artist/1PvGlWWeeIvW3xeTjAZxda) | [Parte del Cielo](https://open.spotify.com/album/64rz8OGAoNmVE9ZTsZyTgK) | 4:03 | 2026-10-23 | 2026-12-19 |
 | [Pedro Canoero](https://open.spotify.com/track/5EGWO5XHAdLsTjsXva5wbO) | [Mercedes Sosa](https://open.spotify.com/artist/2HvyR5FsU37QMqVzIbGwl7), [Teresa Parodi](https://open.spotify.com/artist/4D56DujhnBViJ4oYCSl1GK) | [Sin Estribos \(Vol\. 4\)](https://open.spotify.com/album/4SjktbPWYfGC3m8f9uPOb8) | 1:50 | 2021-07-23 | 2025-08-15 |
 | [Perfume de Carnaval](https://open.spotify.com/track/2Apj65TU37CJWqqR45wCf4) | [Peteco Carabajal](https://open.spotify.com/artist/2v28P580xseflEKfwYtIb6), [Jacinto Piedra](https://open.spotify.com/artist/3gUs4foho2rbIjihCN0d2a) | [Santiagueños \- Transmisión Huaucke](https://open.spotify.com/album/1zbSzuc845hjgZ280XiLus) | 3:52 | 2025-08-14 |  |
 | [Perfume de Carnaval \(En Vivo Gran Rex\)](https://open.spotify.com/track/2Wdw8YYwX8k4QFUXS0GpUD) | [Soledad](https://open.spotify.com/artist/0K59Fm1y7s3j498ueS4qzY), [Emiliano Brancciari](https://open.spotify.com/artist/6Xdjhy4MawcCmBq5MYM5N8) | [Perfume de Carnaval \(En Vivo Gran Rex\)](https://open.spotify.com/album/3QJ9WQhUIeyr1FNacIgmwv) | 4:16 | 2025-06-27 | 2026-08-22 |

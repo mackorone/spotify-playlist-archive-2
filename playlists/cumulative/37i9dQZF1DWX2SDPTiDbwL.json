@@ -1371,6 +1371,24 @@
     },
     {
       "album": {
+        "name": "Las Calles de Sevilla",
+        "url": "https://open.spotify.com/album/0aPTMa0ovUJ4YLS8txC33H"
+      },
+      "artists": [
+        {
+          "name": "M. Rose",
+          "url": "https://open.spotify.com/artist/6mDntABgyJFtNZ3IkqCJIn"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141839,
+      "name": "Las Calles de Sevilla",
+      "url": "https://open.spotify.com/track/6Gmvj9SS4bD8GdG2OQtOCj"
+    },
+    {
+      "album": {
         "name": "Layla",
         "url": "https://open.spotify.com/album/2y1HsBsgDxbH62lMTFKavT"
       },

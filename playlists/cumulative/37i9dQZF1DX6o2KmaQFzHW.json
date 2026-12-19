@@ -1997,6 +1997,24 @@
     },
     {
       "album": {
+        "name": "A campo abierto (Sesi\u00f3n en vivo)",
+        "url": "https://open.spotify.com/album/1WPBYLpHEee6kLFhejf5Pg"
+      },
+      "artists": [
+        {
+          "name": "Sele Vera Y Los Pampas",
+          "url": "https://open.spotify.com/artist/4HV6BIPvbEwBgQT3y7yGOM"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190500,
+      "name": "El mismo aire - Sesi\u00f3n en vivo",
+      "url": "https://open.spotify.com/track/3UYNQFqfqOtbbV4GSEj5xu"
+    },
+    {
+      "album": {
         "name": "La Fiesta Del Violinero",
         "url": "https://open.spotify.com/album/2DNMVVPeOmnUDUe9b8n5zC"
       },
@@ -4118,7 +4136,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 243428,
       "name": "Parte del Cielo",
       "url": "https://open.spotify.com/track/12gxcvpCjxzE2UBetra3cx"

@@ -1,10 +1,10 @@
 [pretty](/playlists/pretty/6nuo9FYCAGV0WalhCluicG.md) - cumulative - [plain](/playlists/plain/6nuo9FYCAGV0WalhCluicG) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/6nuo9FYCAGV0WalhCluicG)
 
-### [UK Rap 2026](https://open.spotify.com/playlist/6nuo9FYCAGV0WalhCluicG)
+### [UK Rap 2027](https://open.spotify.com/playlist/6nuo9FYCAGV0WalhCluicG)
 
 > The hottest UK rap, drill, grime and hip\-hop right now\. British rap, drill rap and freestyle rap, with british grime, british bangers and bangers only from Nemzzz, EsDeeKid, KidWild and more\. Cover: Nemzzz\.  Today's hit: Gass \- Travis Scott x Nemzzz
 
-235 songs - 10 hr 40 min
+236 songs - 10 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -125,7 +125,7 @@
 | [ICEMAN FREESTYLE](https://open.spotify.com/track/0YskQDMYYgtxyFp1yTabRu) | [Central Cee](https://open.spotify.com/artist/5H4yInM5zmHqpKIoMNAx4r) | [ICEMAN FREESTYLE](https://open.spotify.com/album/2WffTc00muxCNZhwopltsi) | 3:06 | 2026-03-13 | 2026-06-27 |
 | [IDK](https://open.spotify.com/track/6KCYee1OzhVGlxwcUEyEiw) | [Clavish](https://open.spotify.com/artist/4ygR3mAG9AsBRVKIlmFYP1) | [IDK](https://open.spotify.com/album/6hpyQ2dUVBY8f2g4GumI9w) | 3:18 | 2025-10-03 |  |
 | [Incredible Sauce \(feat\. Dave\)](https://open.spotify.com/track/7jxnHknJtjE1MM8IfUidMF) | [Giggs](https://open.spotify.com/artist/3S0tlB4fE7ChxI2pWz8Xip), [Dave](https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK) | [Zero Tolerance](https://open.spotify.com/album/09XgqxfkwCXTMAkIDtrksk) | 4:03 | 2025-10-03 | 2026-03-14 |
-| [Innocent Smile \(feat\. Suggs & Chase & Status\)](https://open.spotify.com/track/2vaQLoyoTBiG07lwseHd3f) | [Skepta](https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN), [Suggs](https://open.spotify.com/artist/4ybqvfut7DoHdBy2lRbTFC), [Chase & Status](https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq) | [Innocent Smile \(feat\. Suggs & Chase & Status\)](https://open.spotify.com/album/4dpwfuCDm2Lv0AtRAq88aq) | 2:40 | 2026-10-02 |  |
+| [Innocent Smile \(feat\. Suggs & Chase & Status\)](https://open.spotify.com/track/2vaQLoyoTBiG07lwseHd3f) | [Skepta](https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN), [Suggs](https://open.spotify.com/artist/4ybqvfut7DoHdBy2lRbTFC), [Chase & Status](https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq) | [Innocent Smile \(feat\. Suggs & Chase & Status\)](https://open.spotify.com/album/4dpwfuCDm2Lv0AtRAq88aq) | 2:40 | 2026-10-02 | 2026-12-19 |
 | [Joga Bonito](https://open.spotify.com/track/13bPROSNrEszkMcTtX2SHh) | [AJ Tracey](https://open.spotify.com/artist/4Xi6LSfFqv26XgP9NKN26U) | [Joga Bonito](https://open.spotify.com/album/3wUqdGZHeCToWX30bQMphr) | 2:04 | 2025-10-03 | 2026-03-14 |
 | [Keep Up](https://open.spotify.com/track/1W7NwoNXkeQHtPNykbXwaP) | [Travy](https://open.spotify.com/artist/3Jlb9WCVsroYGv8TKOGLly) | [Keep Up](https://open.spotify.com/album/3NzDCbjZaErLctPH77vbaV) | 1:30 | 2026-08-07 | 2026-09-19 |
 | [KEHLANI \(REMIX\) \[feat\. Kehlani\]](https://open.spotify.com/track/5Nt2FMqnKI2mlp7lztURNo) | [Jordan Adetunji](https://open.spotify.com/artist/0jPHHnU8GUWEF7rwPE9osY), [Kehlani](https://open.spotify.com/artist/0cGUm45nv7Z6M6qdXYQGTX) | [KEHLANI \(REMIX\) \[feat\. Kehlani\]](https://open.spotify.com/album/3nvHqMFKLvVafOzbR6dANQ) | 2:59 | 2025-10-03 | 2026-03-14 |
@@ -241,6 +241,7 @@
 | [WOW](https://open.spotify.com/track/7ezqWiO4OTxHg5EJmdFnWm) | [Chip](https://open.spotify.com/artist/0tJCNteqwm7LmRZ6KWr8GT), [Nafe Smallz](https://open.spotify.com/artist/3dKjmeRZcSUw617CoMzEA0) | [WOW](https://open.spotify.com/album/2rfzTU6eD889ohkn7XEtXv) | 2:32 | 2025-10-03 | 2026-03-14 |
 | [WYA](https://open.spotify.com/track/0pWe6arB3oGxI8msYHObbA) | [Nemzzz](https://open.spotify.com/artist/3DHtfeD4PsmR9YGhCP4VF7) | [WYA](https://open.spotify.com/album/7I5lABeFEjFJcdgrVltGr7) | 2:16 | 2025-10-03 | 2026-03-14 |
 | [Ye](https://open.spotify.com/track/0oEhMEWHXOiYs58LP6ioC9) | [163Margs](https://open.spotify.com/artist/3YCLjLKCZN6U1t7IBJv8k2), [Clavish](https://open.spotify.com/artist/4ygR3mAG9AsBRVKIlmFYP1) | [Ye](https://open.spotify.com/album/3clavYvvQGYh01lciAx3t3) | 3:13 | 2026-10-02 | 2026-10-17 |
+| [You Know \(Southside\)](https://open.spotify.com/track/5rDtQEFq8aPcyxMYMCLw6R) | [Krept & Konan](https://open.spotify.com/artist/31lnFZEM6ysvjOx59VyxRE), [Dirtbike Lb](https://open.spotify.com/artist/3LxQ9uN2B3DAn7riENlpcQ), [D\-Block Europe](https://open.spotify.com/artist/5VadK1havLhK1OpKYsXv9y), [Ling Hussle](https://open.spotify.com/artist/5dRGjTajHb5S33PwfxAaBj) | [You Know \(Southside\)](https://open.spotify.com/album/0EITUhPWOYxidr6aHYDyqF) | 3:42 | 2026-12-18 |  |
 | [You've Changed](https://open.spotify.com/track/1yCuloYO2IJNmKoMwWjlno) | [Headie One](https://open.spotify.com/artist/6UCQYrcJ6wab6gnQ89OJFh) | [You've Changed](https://open.spotify.com/album/2BLonWEwLiNzXp7cfaeFLr) | 3:15 | 2026-03-13 | 2026-05-09 |
 | [You, Me Or The Drugs](https://open.spotify.com/track/5ibLa9wvvd3viqjgI7CVuh) | [Nafe Smallz](https://open.spotify.com/artist/3dKjmeRZcSUw617CoMzEA0) | [You, Me Or The Drugs](https://open.spotify.com/album/4rn4bJv1BtAx42wnF3Pejv) | 3:45 | 2025-10-03 |  |
 

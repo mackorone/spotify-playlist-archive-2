@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnyndhASBe.md) - [plain]
 
 > Największe rapowe kawałki w tej chwili\. Cover: Pezet, Sokół
 
-[Spotify](https://open.spotify.com/user/spotify) - 572,253 likes - 50 songs - 2 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 572,282 likes - 50 songs - 2 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Trzeci dzień](https://open.spotify.com/track/55kig6mJ7Yjd3XXPpXPoCu) | [Pezet](https://open.spotify.com/artist/4z93wkjfGntA0XFqnv4wj7), [Sokół](https://open.spotify.com/artist/5Kuxl5ZenCl9fYzmtin6ot), [Livka](https://open.spotify.com/artist/0eWYWLizN5us1MOF1rdyh9) | [Trzeci dzień](https://open.spotify.com/album/3nVlqcarPtZIndeESMj8eo) | 2:53 |
+| 1 | [Trzeci dzień](https://open.spotify.com/track/55kig6mJ7Yjd3XXPpXPoCu) | [Pezet](https://open.spotify.com/artist/4z93wkjfGntA0XFqnv4wj7), [Sokół](https://open.spotify.com/artist/5Kuxl5ZenCl9fYzmtin6ot), [Livka](https://open.spotify.com/artist/0eWYWLizN5us1MOF1rdyh9), [Mercury](https://open.spotify.com/artist/65KzmKTmARM8EBVoxki2gn) | [Trzeci dzień](https://open.spotify.com/album/3nVlqcarPtZIndeESMj8eo) | 2:53 |
 | 2 | [ZA KAŻDYM RA2EM](https://open.spotify.com/track/4ZK57Y0nD0NFj2P8n7g2oQ) | [Young Multi](https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI), [Jula](https://open.spotify.com/artist/6ZNzdFWBlmXZ6PqHuV72bg), [Kubi Producent](https://open.spotify.com/artist/0WDJa0qnagyOnMaiD26wht), [marceli](https://open.spotify.com/artist/0XKfjDLjLR6qFYUiMKXpXe) | [ZA KAŻDYM RA2EM](https://open.spotify.com/album/0iCigoQ7ouq3U8IqmxKmQc) | 3:22 |
 | 3 | [NIENAWIDZĘ WARSZAWY](https://open.spotify.com/track/0dx4T3AnNFqEw2f64UK60y) | [Otsochodzi](https://open.spotify.com/artist/4zvO09rVUIVTeALhs6xLoB), [lohleq](https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF) | [RIOTT](https://open.spotify.com/album/7KN9JNFNdqFcKUbFxBzxKM) | 3:06 |
 | 4 | [GATSBY](https://open.spotify.com/track/65tPzQrFJ5evMlv274MXKU) | [SVM!R](https://open.spotify.com/artist/4K8wRpyAE3Cwq4q5Jpgpdh), [OKI](https://open.spotify.com/artist/1oxn6cQ37twQ7yGnlE3ETd) | [GATSBY](https://open.spotify.com/album/0eWB225L9LczrWgDL9dgdJ) | 2:21 |

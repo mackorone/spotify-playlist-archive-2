@@ -1,12 +1,12 @@
 {
   "description": " CRUSH, EDIS ve haftan\u0131n en iyi \u00e7\u0131k\u0131\u015flar\u0131!",
-  "num_followers": 332008,
+  "num_followers": 332620,
   "original_name": "New Music Friday T\u00fcrkiye",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPWcFBDS3XA85nSOEQGMD2wOndZE",
+  "snapshot_id": "AAAAAI606PeaZlKdupJyEux4WJGzb/P+",
   "tracks": [
     {
       "added_at": "2026-12-17 21:00:31",
@@ -137,6 +137,22 @@
       "url": "https://open.spotify.com/track/0cQR8kmVqUjSrMHEeXSxH2"
     },
     {
+      "added_at": "2026-12-18 09:10:20",
+      "album": {
+        "name": "SKZ-REPLAY 2026 Pt.2",
+        "url": "https://open.spotify.com/album/2ay9eYq6jeYv76mGoyw7gA"
+      },
+      "artists": [
+        {
+          "name": "Stray Kids",
+          "url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE"
+        }
+      ],
+      "duration_ms": 187000,
+      "name": "Irreplaceable",
+      "url": "https://open.spotify.com/track/1Ln7VgLhVT1Tze8N3MwHxy"
+    },
+    {
       "added_at": "2026-12-17 21:00:31",
       "album": {
         "name": "Deliler Gibi",
@@ -167,6 +183,22 @@
       "duration_ms": 158181,
       "name": "G\u00fcne\u015f Do\u011farken \u0130zin Almaz",
       "url": "https://open.spotify.com/track/5Qdw5dOekLMnwYMm0B8pN5"
+    },
+    {
+      "added_at": "2026-12-18 09:10:20",
+      "album": {
+        "name": "Abominable",
+        "url": "https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0"
+      },
+      "artists": [
+        {
+          "name": "Jeezy",
+          "url": "https://open.spotify.com/artist/4yBK75WVCQXej1p04GWqxH"
+        }
+      ],
+      "duration_ms": 206906,
+      "name": "Black N Blue",
+      "url": "https://open.spotify.com/track/5J5OH0Fy6RR8XTPxyhJ3If"
     },
     {
       "added_at": "2026-12-17 21:00:31",
@@ -1332,8 +1364,8 @@
           "url": "https://open.spotify.com/artist/5Dsg7x6lNQTgWSgnYlIpif"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 2",
+      "duration_ms": 113076,
+      "name": "Birds and Flowers",
       "url": "https://open.spotify.com/track/5RKjJlp8ek4RIpOzc9V8UB"
     },
     {
@@ -1558,10 +1590,14 @@
         {
           "name": "Reaktive",
           "url": "https://open.spotify.com/artist/4HZBOaKcf8FjVoFvdTKoMG"
+        },
+        {
+          "name": "KRTK",
+          "url": "https://open.spotify.com/artist/2jmSRVZ2ScZxjy25YwnQDu"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 2",
+      "duration_ms": 189375,
+      "name": "Give & Take",
       "url": "https://open.spotify.com/track/4Sj9BwO5Jinq3EZ4CVp7RD"
     },
     {

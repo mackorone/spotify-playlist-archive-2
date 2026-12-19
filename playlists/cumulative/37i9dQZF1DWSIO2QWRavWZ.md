@@ -2,9 +2,9 @@
 
 ### [Queen](https://open.spotify.com/playlist/37i9dQZF1DWSIO2QWRavWZ)
 
-> New music from your favorite women\.  Cover: Qui
+> New music from your favorite women\.  Cover: Jastin Martin
 
-966 songs - 2 day 6 hr 30 min
+969 songs - 2 day 6 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -110,7 +110,7 @@
 | [Better Days](https://open.spotify.com/track/7qB7rGGpRoy8tw9K8tN4k0) | [Naomi Sharon](https://open.spotify.com/artist/27WVFBOddxovimxMmBN4fb) | [Better Days](https://open.spotify.com/album/1rACb8oIp38Dld8SD1glZ1) | 3:22 | 2026-05-08 | 2026-06-06 |
 | [Better Than This](https://open.spotify.com/track/3AKXYHa9w1gyX1fEAwDssN) | [Mary Ann Alexander](https://open.spotify.com/artist/5Nd0pl530GmwyCK1lRGQqd) | [Better Than This](https://open.spotify.com/album/1qRLVRUB4QJkNzxNIah5Pc) | 2:06 | 2026-02-27 | 2026-06-27 |
 | [Big Boss \(Interlude\)](https://open.spotify.com/track/7EuktT4CgA637ci366IrYW) | [Victoria Monét](https://open.spotify.com/artist/63XBtGSEZINSyXylZxEUbv) | [JAGUAR](https://open.spotify.com/album/6aW67R0sshdUwtbJEG2uQR) | 1:31 | 2023-08-25 | 2023-11-11 |
-| [Big Shot](https://open.spotify.com/track/61opBcsBWRg15cIhxEKpFJ) | [Chxrry](https://open.spotify.com/artist/6HhmgikznhjpcHnh14n9dJ), [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS) | [U, Me & My Ego \(Deluxe\)](https://open.spotify.com/album/6qUk95DmctTsm4StDZSFEN) | 2:49 | 2026-11-06 |  |
+| [Big Shot](https://open.spotify.com/track/61opBcsBWRg15cIhxEKpFJ) | [Chxrry](https://open.spotify.com/artist/6HhmgikznhjpcHnh14n9dJ), [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS) | [U, Me & My Ego \(Deluxe\)](https://open.spotify.com/album/6qUk95DmctTsm4StDZSFEN) | 2:49 | 2026-11-06 | 2026-12-19 |
 | [Bitch Better Have My Money](https://open.spotify.com/track/0NTMtAO2BV4tnGvw9EgBVq) | [Rihanna](https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H) | [Bitch Better Have My Money](https://open.spotify.com/album/4S8F794ucXJcAtycwOZgR9) | 3:39 | 2023-11-10 | 2024-02-02 |
 | [Blame It On Me](https://open.spotify.com/track/5Cm2KMs2vNukKNVJ1H1Epo) | [Larissa Lambert](https://open.spotify.com/artist/1tM4ox3QsSpl3R2VwLjJ47) | [Chronosick](https://open.spotify.com/album/758TBtA1Agn07O0qNfmXia) | 2:51 | 2025-09-19 | 2026-02-28 |
 | [Blessings](https://open.spotify.com/track/6gnBph4YxYhytTAwfZi6TE) | [Tamera](https://open.spotify.com/artist/4S68J6bchvHhqHO1Kp8W9X) | [Blessings](https://open.spotify.com/album/55V4fiGjaQdSEshPbZL7Ij) | 2:54 | 2025-12-12 | 2026-04-04 |
@@ -175,7 +175,7 @@
 | [Chemistry](https://open.spotify.com/track/5oPmBiPFQWgQmMdKDoojS2) | [Qui](https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396) | [Chemistry](https://open.spotify.com/album/1sOuWg2UVd11bVykUCDQ0E) | 1:44 | 2025-12-19 | 2026-05-23 |
 | [Cherish the Day](https://open.spotify.com/track/22QiTJqDn1BIRSh4mkNJ5w) | [Sade](https://open.spotify.com/artist/47zz7sob9NUcODy0BTDvKx) | [Love Deluxe](https://open.spotify.com/album/2PfGKHtqEX58bHtkQxJnWG) | 5:32 | 2023-11-10 | 2024-02-10 |
 | [Choose](https://open.spotify.com/track/0H9Zh0k1DLrjYpipQu7bYg) | [Inayah](https://open.spotify.com/artist/2jomvyAKdqYYimeLl3XcdZ) | [Choose](https://open.spotify.com/album/3A9SdjMibU11v6vGvYxPcO) | 3:56 | 2026-02-13 | 2026-05-02 |
-| [chuuuuurch](https://open.spotify.com/track/2EcLXurcaewiQzrUXi7L0F) | [Dawn Richard](https://open.spotify.com/artist/6pSsE5y0uJMwYj83KrPyf9), [Anjelika Jelly Joseph](https://open.spotify.com/artist/2nuE9rQG1CdFcI2VtoEFJt) | [chuuuuurch](https://open.spotify.com/album/5XKNU7jguaD5jb8nzCdokL) | 3:51 | 2026-08-28 |  |
+| [chuuuuurch](https://open.spotify.com/track/2EcLXurcaewiQzrUXi7L0F) | [Dawn Richard](https://open.spotify.com/artist/6pSsE5y0uJMwYj83KrPyf9), [Anjelika Jelly Joseph](https://open.spotify.com/artist/2nuE9rQG1CdFcI2VtoEFJt) | [chuuuuurch](https://open.spotify.com/album/5XKNU7jguaD5jb8nzCdokL) | 3:51 | 2026-08-28 | 2026-12-19 |
 | [Class A](https://open.spotify.com/track/3X5VHuawDizSLFIYpJQD5U) | [Summer Banton](https://open.spotify.com/artist/2Zm0yCmCc5wudHmHSIzESI) | [Symptoms of Me](https://open.spotify.com/album/3j2DGHCJMkOzvHddr8GkKs) | 2:29 | 2025-09-12 | 2026-04-11 |
 | [Closer To God \(feat\. Teyana Taylor\)](https://open.spotify.com/track/6tEMQwdoXU7pkFwf4FjJjj) | [Diddy](https://open.spotify.com/artist/59wfkuBoNyhDMQGCljbUbA), [Teyana Taylor](https://open.spotify.com/artist/4ULO7IGI3M2bo0Ap7B9h8a) | [The Love Album: Off The Grid](https://open.spotify.com/album/1Z67w2JtLfO8D2dP0Mwpy1) | 4:04 | 2023-11-10 | 2024-02-02 |
 | [Collide \- From "Queen & Slim: The Soundtrack"](https://open.spotify.com/track/1mEO3xiJqEWXYIdZalDzHR) | [Tiana Major9](https://open.spotify.com/artist/1Naqgo0HMRoumRP0e2MXD9), [EARTHGANG](https://open.spotify.com/artist/5MbNzCW3qokGyoo9giHA3V) | [Collide \(From "Queen & Slim: The Soundtrack"\)](https://open.spotify.com/album/0Y9i5YM95iEHAQpppUN76A) | 3:25 | 2022-02-11 | 2023-08-26 |
@@ -360,6 +360,7 @@
 | [Good Days](https://open.spotify.com/track/4PMqSO5qyjpvzhlLI5GnID) | [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP) | [SOS](https://open.spotify.com/album/07w0rG5TETcyihsEIZR3qG) | 4:38 | 2024-02-09 | 2024-10-05 |
 | [Good Intentions](https://open.spotify.com/track/6QtcGEyLF3SPMoR8i5bsKI) | [Ego Ella May](https://open.spotify.com/artist/7ANeFdhioipksT9lqg0Ay6), [J Warner](https://open.spotify.com/artist/2qFIyqgMSxeb3rb9UDnOuo) | [Good Intentions](https://open.spotify.com/album/7KZbPMVX1MIgaamombQinf) | 3:14 | 2026-03-20 | 2026-09-26 |
 | [Good Is A LIE](https://open.spotify.com/track/0nD4peo8xBWxCkiL21ymlO) | [Samara Cyn](https://open.spotify.com/artist/4nqQTosM2Mbg7iRjvJU0N0) | [Detour](https://open.spotify.com/album/69vMzrlvjJc7dBCJgR9jZP) | 2:36 | 2026-04-03 |  |
+| [Good Lawd](https://open.spotify.com/track/1PzCwpxFVboQFEqQvMoB5F) | [Qui](https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396) | [Pretty Strokes](https://open.spotify.com/album/6Kwg6UwuY6i5ds22C2oo0h) | 3:09 | 2026-12-18 |  |
 | [Good Morning Gorgeous](https://open.spotify.com/track/77z6mJeFcHlRWVfbOdBCtc) | [Mary J\. Blige](https://open.spotify.com/artist/1XkoF8ryArs86LZvFOkbyr) | [Good Morning Gorgeous](https://open.spotify.com/album/0mDZswykT2LDXe3YGWZgbc) | 2:54 | 2022-02-11 | 2023-08-26 |
 | [Goodbye](https://open.spotify.com/track/4y4tYbxyLRxFbaBZGnMrtN) | [Jazlyn Martin](https://open.spotify.com/artist/6qnQ8pEWian26DWdjRMXr0) | [Goodbye](https://open.spotify.com/album/7iOcqyXzrV1ntKXNa1D8Fp) | 2:42 | 2026-04-17 | 2026-09-19 |
 | [Gossip](https://open.spotify.com/track/0iwKajImcqDYLdEY5Muvp5) | [Limage](https://open.spotify.com/artist/7uezObA5zpd0BUDsxnQ0Y6) | [Wine for Breakfast](https://open.spotify.com/album/7f7yB273ug78y5uOArfPTI) | 2:23 | 2026-11-13 |  |
@@ -575,6 +576,7 @@
 | [My Funny Valentine \- from Waiting to Exhale \- Original Soundtrack](https://open.spotify.com/track/1yaqIxledr7Tpdp5hGU8wf) | [Chaka Khan](https://open.spotify.com/artist/6mQfAAqZGBzIfrmlZCeaYT) | [Waiting To Exhale](https://open.spotify.com/album/2EHFZkzTbRFDt1tomCBToM) | 4:06 | 2023-11-10 | 2024-02-02 |
 | [My Life](https://open.spotify.com/track/7ytES33eLYS9WaZLKqWfYM) | [Mary J\. Blige](https://open.spotify.com/artist/1XkoF8ryArs86LZvFOkbyr) | [My Life](https://open.spotify.com/album/1OQ5l5rHKqUumPpn559zJC) | 4:17 | 2024-02-01 | 2024-02-10 |
 | [my man..\. \(feat\. Mariah The Scientist\)](https://open.spotify.com/track/1aXJeavB4ztnMd6eGvhl0y) | [Queen Naija](https://open.spotify.com/artist/3nViOFa3kZW8OMSNOzwr98), [Mariah the Scientist](https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E) | [30.](https://open.spotify.com/album/3XAOKZb6n3bx6j9OvDSPvc) | 2:28 | 2025-10-24 | 2026-08-01 |
+| [My Reflection](https://open.spotify.com/track/55GDcDv25EnUWqotjuB8KU) | [Kennedy Ryon](https://open.spotify.com/artist/02QGxgemaZGHvNZBDn53yH) | [Can I Evolve?](https://open.spotify.com/album/0nRm6IR7jul0ncVUJa6JES) | 4:19 | 2026-12-18 |  |
 | [My up and Down](https://open.spotify.com/track/3XmaNnRquEYkDjw2ODrjjz) | [Adina Howard](https://open.spotify.com/artist/266SmBZTt4zRzaKEANWbfQ) | [Do You Wanna Ride?](https://open.spotify.com/album/0Tcn0XVUiS6eXoD8vZdQSk) | 3:41 | 2024-02-01 | 2024-02-10 |
 | [My World \(beyond\)](https://open.spotify.com/track/32ifMUB1J4IPP08kd0NI1u) | [anaiis](https://open.spotify.com/artist/0OtS8ueEJDd0RZnHdHOJDl) | [My World \(beyond\)](https://open.spotify.com/album/3kvP7kuhhSGKHsZEXJMd8b) | 4:05 | 2025-08-15 | 2026-07-18 |
 | [N.Y.F.F.](https://open.spotify.com/track/05MKzSVIFWyzD0tLw4jKaL) | [Jessie Reyez](https://open.spotify.com/artist/3KedxarmBCyFBevnqQHy3P) | [N.Y.F.F.](https://open.spotify.com/album/6j8bGTE15Qqce0qRNJmRDp) | 2:25 | 2026-04-17 | 2026-05-02 |
@@ -883,6 +885,7 @@
 | [Trying](https://open.spotify.com/track/0ZyRqzVfrqqGt4XbTzKOVx) | [Storm Ford](https://open.spotify.com/artist/0On2yf7ZQXFJJ4CbZoYty2) | [Trying](https://open.spotify.com/album/0VvYgptccj6sVwbTJbSCwY) | 3:34 | 2025-10-10 | 2026-03-07 |
 | [Trying \(Live\)](https://open.spotify.com/track/2T1chp5SqqfIsQlQt7NzJp) | [Storm Ford](https://open.spotify.com/artist/0On2yf7ZQXFJJ4CbZoYty2), [Bar4Bar.TV](https://open.spotify.com/artist/1q6Nm7NjJz9EhrL6Ru4Mrl) | [Deposit](https://open.spotify.com/album/1jrCYQykFIk8HTFPlTgRBa) | 3:47 | 2026-04-17 | 2026-05-02 |
 | [Tunnel Vision](https://open.spotify.com/track/3rFcgqq2tPwNT5G5TzISDA) | [Larissa Lambert](https://open.spotify.com/artist/1tM4ox3QsSpl3R2VwLjJ47) | [Tunnel Vision](https://open.spotify.com/album/7v8HsW73eimpHbkFajmNzV) | 2:59 | 2026-07-17 | 2026-10-03 |
+| [Turning](https://open.spotify.com/track/33kfxg7D6RSiNW7OAcPDov) | [Sinéad Harnett](https://open.spotify.com/artist/6tUJpYN2aYiXbzAcg0pIOo) | [Turning](https://open.spotify.com/album/2rAkTvYmJYZlIdZ93ZI3av) | 3:10 | 2026-12-18 |  |
 | [Twentyfive Eight](https://open.spotify.com/track/53CV4cXgvGsThfPwnDrQmB) | [Tinashe](https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD) | [Popstar](https://open.spotify.com/album/06CjF89lLSSiVWXujVVtQs) | 3:08 | 2026-10-09 |  |
 | [Twerkulator](https://open.spotify.com/track/2Ty7EDf9XLYzEUqEIwJfDC) | [City Girls](https://open.spotify.com/artist/37hAfseJWi0G3Scife12Il) | [Twerkulator](https://open.spotify.com/album/0UMsQl5qJZAjhcj2985joB) | 2:18 | 2021-11-24 | 2022-02-12 |
 | [Two Ships](https://open.spotify.com/track/2yMzgNJml0Vlp41r3gYSSw) | [Felicia Temple](https://open.spotify.com/artist/0F3X6Fta17Df58PeXnaUAv) | [A Soft Place To Land](https://open.spotify.com/album/55ggRxWon8h7NSVUG6Tpq6) | 3:24 | 2025-11-14 | 2026-03-07 |
@@ -928,7 +931,7 @@
 | [what u want](https://open.spotify.com/track/68icwERFCZaV107eHjqt77) | [nomi.](https://open.spotify.com/artist/2scpaVg6mZa6OmhTqHRvo4) | [what u want](https://open.spotify.com/album/1612UsrmvEmTZjKSYtJblo) | 2:45 | 2026-07-10 |  |
 | [What You Need](https://open.spotify.com/track/7x5RhTT2bzS6CCQFeNb5HU) | [Tems](https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq) | [Love Is A Kingdom](https://open.spotify.com/album/3aI43F5shWPnoW4KMfxM1c) | 3:54 | 2025-11-21 | 2026-10-10 |
 | [Whatever](https://open.spotify.com/track/282CsTYfTGnMvTawclZOEh) | [Africaine](https://open.spotify.com/artist/1zS57YVtuOi5HChrk22mT7) | [Whatever](https://open.spotify.com/album/66wTqPfpV5TyLlemiXc52B) | 2:45 | 2026-06-05 | 2026-07-25 |
-| [What’s It Gonna Take?](https://open.spotify.com/track/78VtRnPMH2En5nJ19uWJFj) | [Amaria](https://open.spotify.com/artist/2clS9uX2uOrHHqkyDMkzA1) | [What’s It Gonna Take?](https://open.spotify.com/album/6eoylEkYXlv3HR7Fd6vTQe) | 3:57 | 2026-09-25 |  |
+| [What’s It Gonna Take?](https://open.spotify.com/track/78VtRnPMH2En5nJ19uWJFj) | [Amaria](https://open.spotify.com/artist/2clS9uX2uOrHHqkyDMkzA1) | [What’s It Gonna Take?](https://open.spotify.com/album/6eoylEkYXlv3HR7Fd6vTQe) | 3:57 | 2026-09-25 | 2026-12-19 |
 | [When I See U](https://open.spotify.com/track/4iuNZTcvT9diFySSzVsnVS) | [Fantasia](https://open.spotify.com/artist/7xAcVHPiirnUqfdqo0USb1) | [Fantasia](https://open.spotify.com/album/42DybH3gl3WcfXAQySOEiX) | 3:37 | 2024-02-09 | 2025-06-21 |
 | [When I'm in Your Arms](https://open.spotify.com/track/47s5hKfwGXliAAB8wKMiNo) | [Cleo Sol](https://open.spotify.com/artist/3ETLPQkcEd7z4k3IbZmXMq) | [Rose in the Dark](https://open.spotify.com/album/4o5dzQHDzmBBc4Z3jSWVR9) | 5:35 | 2023-08-25 | 2025-06-21 |
 | [When The Money Comes](https://open.spotify.com/track/63mIqHCyGzEADBb9hM4pum) | [Binta](https://open.spotify.com/artist/3b7sumHiRjBxU4R71H3KfI) | [On the Move](https://open.spotify.com/album/6WbKgjj3v28mBjKNP2w9kt) | 2:08 | 2025-12-12 | 2026-05-16 |

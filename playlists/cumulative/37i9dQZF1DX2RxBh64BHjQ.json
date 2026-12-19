@@ -6121,6 +6121,24 @@
     },
     {
       "album": {
+        "name": "Bestfriends",
+        "url": "https://open.spotify.com/album/3G5Gpmn5JzxiZVT9aHKjqd"
+      },
+      "artists": [
+        {
+          "name": "DaBoii",
+          "url": "https://open.spotify.com/artist/1R4jDezcLcFxrJ9PHNrbG0"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124759,
+      "name": "Bestfriends",
+      "url": "https://open.spotify.com/track/3JNn93L5QFRgtIyEPuNGAp"
+    },
+    {
+      "album": {
         "name": "BPL",
         "url": "https://open.spotify.com/album/5gHs4xLkr2g66PRNsvSh83"
       },
@@ -7904,6 +7922,24 @@
       "duration_ms": 156149,
       "name": "BOAT REMIX (feat. Pooh Shiesty) SLIMEY EDITION",
       "url": "https://open.spotify.com/track/2H6gkx5JlvwWER9CwELggP"
+    },
+    {
+      "album": {
+        "name": "Body",
+        "url": "https://open.spotify.com/album/2A4a8hGbwfDLgMfkl9LVKV"
+      },
+      "artists": [
+        {
+          "name": "Bfb Da Packman",
+          "url": "https://open.spotify.com/artist/3C1bStPNVIPmGIrORT5OlF"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 113554,
+      "name": "Body",
+      "url": "https://open.spotify.com/track/5fDAoJnVBnhg9FRuH8CtjB"
     },
     {
       "album": {
@@ -20607,6 +20643,24 @@
     },
     {
       "album": {
+        "name": "Gang Unit",
+        "url": "https://open.spotify.com/album/0B2AQyUjMUigPiAYGBInnr"
+      },
+      "artists": [
+        {
+          "name": "Chuckyy",
+          "url": "https://open.spotify.com/artist/0HRGx78eQaMqoHoopLfi2h"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108000,
+      "name": "Gang Unit",
+      "url": "https://open.spotify.com/track/5nOamZNlv6lnrskeggyDQR"
+    },
+    {
+      "album": {
         "name": "Like..?",
         "url": "https://open.spotify.com/album/53cTBnSWosJkQCDPHzumvg"
       },
@@ -22063,6 +22117,24 @@
     },
     {
       "album": {
+        "name": "Go Back In Time",
+        "url": "https://open.spotify.com/album/3RXBNkak7Is4QKqUmSnIDy"
+      },
+      "artists": [
+        {
+          "name": "Nino Paid",
+          "url": "https://open.spotify.com/artist/0WqsT2a4CBuQ0LC7vrJD0H"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 96716,
+      "name": "Go Back In Time",
+      "url": "https://open.spotify.com/track/0aAlGhJd3WBMFsLSB3KZZN"
+    },
+    {
+      "album": {
         "name": "Go Crazy",
         "url": "https://open.spotify.com/album/1LsmeBhzyMmWnwyaxz7UuT"
       },
@@ -22446,7 +22518,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 137414,
       "name": "Gone Mad",
       "url": "https://open.spotify.com/track/1gBoKcRXMxkVlcIWRoLGzy"
@@ -29801,6 +29873,24 @@
     },
     {
       "album": {
+        "name": "Klive Khristian",
+        "url": "https://open.spotify.com/album/2AO9bC1zYdE8gKPMgNoQq5"
+      },
+      "artists": [
+        {
+          "name": "Fox BD",
+          "url": "https://open.spotify.com/artist/2yGWnsBhRJCKKjuaiUsoYD"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159007,
+      "name": "Klive Khristian",
+      "url": "https://open.spotify.com/track/76Ggb0I1WEFIJz4813Bt2H"
+    },
+    {
+      "album": {
         "name": "Klosure",
         "url": "https://open.spotify.com/album/63tXsoUXzz63htNEK19MRT"
       },
@@ -30816,6 +30906,28 @@
       "duration_ms": 189865,
       "name": "Lessons",
       "url": "https://open.spotify.com/track/5xyqfAbWfT6kLJ7WbtbQIJ"
+    },
+    {
+      "album": {
+        "name": "Until The Return (Disc 2)",
+        "url": "https://open.spotify.com/album/0fEVxxtdsLGyyGzzJMKTek"
+      },
+      "artists": [
+        {
+          "name": "BAK Jay",
+          "url": "https://open.spotify.com/artist/7L2tttKztwzcNqrKUiEbZR"
+        },
+        {
+          "name": "FBG Murda",
+          "url": "https://open.spotify.com/artist/7epN7rM4Hg4WRdl9e4Rsr5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159660,
+      "name": "Let Em See",
+      "url": "https://open.spotify.com/track/2Mn3oEhJXBLRmj1NzggMBh"
     },
     {
       "album": {
@@ -32918,6 +33030,32 @@
       "duration_ms": 148522,
       "name": "Luv U Better",
       "url": "https://open.spotify.com/track/5mptX9ZQT0n8tUY4kPAH6R"
+    },
+    {
+      "album": {
+        "name": "TGS & B.A.K presents: The Lunch Table",
+        "url": "https://open.spotify.com/album/2QMe2TpMQc2YQLOuiJMUiB"
+      },
+      "artists": [
+        {
+          "name": "The Lunch Table",
+          "url": "https://open.spotify.com/artist/144NMorzMbrKAAXz33r68S"
+        },
+        {
+          "name": "Vayda",
+          "url": "https://open.spotify.com/artist/3x8MpdnONnHCqbwizrn29H"
+        },
+        {
+          "name": "Ovrkast.",
+          "url": "https://open.spotify.com/artist/4YISTUJnoZtAy6LjgOpRL7"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124800,
+      "name": "LuvDaSoundOfit",
+      "url": "https://open.spotify.com/track/1kAYlDevjry1qOZEJCWFJY"
     },
     {
       "album": {
@@ -41409,6 +41547,24 @@
     },
     {
       "album": {
+        "name": "OUT YO LEAGUE",
+        "url": "https://open.spotify.com/album/51WTsKvMnZY7TrtOxocF7x"
+      },
+      "artists": [
+        {
+          "name": "KARRAHBOOO",
+          "url": "https://open.spotify.com/artist/3vXXs7JjWfPO0YHhDnj4SP"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 119133,
+      "name": "OUT YO LEAGUE",
+      "url": "https://open.spotify.com/track/7dgASLbPRum8oZrWCsm8Uo"
+    },
+    {
+      "album": {
         "name": "Outrageous",
         "url": "https://open.spotify.com/album/3QGfzF79s7IMddonxo0EcH"
       },
@@ -44764,6 +44920,24 @@
       "duration_ms": 142809,
       "name": "Pucci (feat. Zeddy Will)",
       "url": "https://open.spotify.com/track/0R8PunCMerQPUwBxzD2sUs"
+    },
+    {
+      "album": {
+        "name": "Pull Over",
+        "url": "https://open.spotify.com/album/6rCr1WyBiHD1G12SpyVX7M"
+      },
+      "artists": [
+        {
+          "name": "Bankroll Ni",
+          "url": "https://open.spotify.com/artist/6557ikOFsjiDmV7gjHYuiD"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120068,
+      "name": "Pull Over",
+      "url": "https://open.spotify.com/track/0q8njnAmXFyGbk2QMlGiBp"
     },
     {
       "album": {
@@ -49182,6 +49356,32 @@
       "duration_ms": 118249,
       "name": "Shake It (feat. Cardi B, Dougie B & Bory300)",
       "url": "https://open.spotify.com/track/0RkCnqwF8Tfl2QGPZwopyk"
+    },
+    {
+      "album": {
+        "name": "Shake Sum",
+        "url": "https://open.spotify.com/album/1DUmKCReqkQIu0zZTzorQA"
+      },
+      "artists": [
+        {
+          "name": "YKNIECE",
+          "url": "https://open.spotify.com/artist/0W1zQBUWnDofTkc0APdaog"
+        },
+        {
+          "name": "ZEDDY WILL",
+          "url": "https://open.spotify.com/artist/1alf4P7GDe5aNpALBzWIGf"
+        },
+        {
+          "name": "ATL Jacob",
+          "url": "https://open.spotify.com/artist/7jAs1uPnpfNmT6e5qtEPxq"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121816,
+      "name": "Shake Sum",
+      "url": "https://open.spotify.com/track/57EKvjqPEIqFpQMwCFmXY6"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-03-30",
-  "description": "Best of Hindi Hip-Hop! Cover: J Trix",
+  "description": "Best of Hindi Hip-Hop! Cover: Yashraj & Dropped Out",
   "name": "RAP 91 Hindi",
   "tracks": [
     {
@@ -3233,6 +3233,32 @@
     },
     {
       "album": {
+        "name": "I'm Him",
+        "url": "https://open.spotify.com/album/1C455mX49ld5iuzIA8S4NQ"
+      },
+      "artists": [
+        {
+          "name": "Dflacko",
+          "url": "https://open.spotify.com/artist/29EZU832cmCBp3idxrKpdM"
+        },
+        {
+          "name": "2raw",
+          "url": "https://open.spotify.com/artist/5oUQFkXemNEsbIdmZmwWmW"
+        },
+        {
+          "name": "RYDM",
+          "url": "https://open.spotify.com/artist/6W9khjGtXkfdtzVH2bUIrk"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143333,
+      "name": "I'm Him",
+      "url": "https://open.spotify.com/track/4NMXHpjnghtUAdBOh5Fj7e"
+    },
+    {
+      "album": {
         "name": "HARD DRIVE Vol. 1",
         "url": "https://open.spotify.com/album/1AHeeHqsxY6YxuMzHESiEv"
       },
@@ -3478,7 +3504,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 169461,
       "name": "Jaisa / Waisa",
       "url": "https://open.spotify.com/track/7M61HKtU29uI34X6ANlGGx"
@@ -3674,6 +3700,36 @@
       "duration_ms": 132000,
       "name": "Josh Mei",
       "url": "https://open.spotify.com/track/4rp5sYagMaZK9TH3S5CG1d"
+    },
+    {
+      "album": {
+        "name": "Kaali Company",
+        "url": "https://open.spotify.com/album/50l8RhN4i1OeP6FBRjjrfe"
+      },
+      "artists": [
+        {
+          "name": "Rare",
+          "url": "https://open.spotify.com/artist/7o4lfpJj0DmrSsY3rY6N6p"
+        },
+        {
+          "name": "VIZEN",
+          "url": "https://open.spotify.com/artist/6LaOlXH1rrIffIG2tvsa2S"
+        },
+        {
+          "name": "Y.D.S",
+          "url": "https://open.spotify.com/artist/5vXT1Oeq1eeIEGrj7S0gH0"
+        },
+        {
+          "name": "Lil Sprit 37",
+          "url": "https://open.spotify.com/artist/080H9FgaKUlgyGosemvTuY"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259500,
+      "name": "Kaali Company",
+      "url": "https://open.spotify.com/track/3YDqLMSYkkby6R017az9Ju"
     },
     {
       "album": {
@@ -5130,7 +5186,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 164000,
       "name": "Mr. K City",
       "url": "https://open.spotify.com/track/422b8Fz7z2AhnBg5HU1ct8"

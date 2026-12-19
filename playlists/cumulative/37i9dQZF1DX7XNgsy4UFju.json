@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-01",
-  "description": "The Best Indie Tracks of the Moment w/ nowhere else to be",
+  "description": "The Best Indie Tracks of the Moment w/ Helena Deland",
   "name": "Indie All Stars",
   "tracks": [
     {
@@ -3468,7 +3468,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 167820,
       "name": "angela the traveller",
       "url": "https://open.spotify.com/track/7wYS0Yk08Hfcj323MTo2KD"
@@ -8222,7 +8222,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 132000,
       "name": "BRAINROT",
       "url": "https://open.spotify.com/track/438ovU2kAenxHXy4Bb6y3d"
@@ -23095,6 +23095,24 @@
     },
     {
       "album": {
+        "name": "Grand Canyon",
+        "url": "https://open.spotify.com/album/1FgNqe7XnKnIuzVF1zzrec"
+      },
+      "artists": [
+        {
+          "name": "Cold Fame",
+          "url": "https://open.spotify.com/artist/0Y6fegYjM0nlrAtUA4YLCH"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204003,
+      "name": "Grand Canyon",
+      "url": "https://open.spotify.com/track/6qc9lgzHPBMydY2U5Qmj8F"
+    },
+    {
+      "album": {
         "name": "Grandma Song",
         "url": "https://open.spotify.com/album/48eCxWORHd5e5rKLtU5b7I"
       },
@@ -23182,6 +23200,24 @@
       "duration_ms": 213445,
       "name": "graves",
       "url": "https://open.spotify.com/track/640VqmPmQyA4IoyzPxvUyA"
+    },
+    {
+      "album": {
+        "name": "Great Dreams",
+        "url": "https://open.spotify.com/album/7vJPjU7BWmxEDX5NP21fXr"
+      },
+      "artists": [
+        {
+          "name": "Helena Deland",
+          "url": "https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 302887,
+      "name": "Great Dreams",
+      "url": "https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc"
     },
     {
       "album": {
@@ -24250,6 +24286,24 @@
       "duration_ms": 148500,
       "name": "hasty!",
       "url": "https://open.spotify.com/track/0yuPdnuIWmLFqme2kdYGsO"
+    },
+    {
+      "album": {
+        "name": "hate this city / goodbye to love",
+        "url": "https://open.spotify.com/album/16f4kPye4DqVOV845G8cc8"
+      },
+      "artists": [
+        {
+          "name": "Rex Orange County",
+          "url": "https://open.spotify.com/artist/7pbDxGE6nQSZVfiFdq9lOL"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206099,
+      "name": "hate this city",
+      "url": "https://open.spotify.com/track/17dAvJIP2mhOFrda7qpNxy"
     },
     {
       "album": {
@@ -29044,7 +29098,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 197534,
       "name": "I'll Never Know",
       "url": "https://open.spotify.com/track/70jY17DMBD1G10ezCO6Ffu"
@@ -33224,7 +33278,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 178374,
       "name": "Ladylike",
       "url": "https://open.spotify.com/track/2M2FkJJImaEzChIpVLE3Tu"
@@ -41653,6 +41707,28 @@
     },
     {
       "album": {
+        "name": "Normal",
+        "url": "https://open.spotify.com/album/6AvZYqSW61A4TsxTOOMywn"
+      },
+      "artists": [
+        {
+          "name": "LULLANAS",
+          "url": "https://open.spotify.com/artist/3b8jXMWK6VSV8FlQ4hbVkd"
+        },
+        {
+          "name": "Jon Bryant",
+          "url": "https://open.spotify.com/artist/2gzH4rGNFJeNg13yv2uI4L"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214061,
+      "name": "Normal",
+      "url": "https://open.spotify.com/track/2YSyufQZDWszUO340GZ7UX"
+    },
+    {
+      "album": {
         "name": "normal guy",
         "url": "https://open.spotify.com/album/13g7nCC2ymuBKupOuKHMc0"
       },
@@ -41740,6 +41816,24 @@
       "duration_ms": 232106,
       "name": "Not Around Anymore",
       "url": "https://open.spotify.com/track/1kPZab1lC7DztnzVSgQ9VX"
+    },
+    {
+      "album": {
+        "name": "Not Fair",
+        "url": "https://open.spotify.com/album/5l8vsF76iVYpnSCy5sifLC"
+      },
+      "artists": [
+        {
+          "name": "Verzache",
+          "url": "https://open.spotify.com/artist/59KX7XUUgAOOo5IyDjca0T"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226194,
+      "name": "Not Fair",
+      "url": "https://open.spotify.com/track/2L3wHVFWsOTOIEF7mwTiHr"
     },
     {
       "album": {
@@ -47874,7 +47968,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 256651,
       "name": "redstar",
       "url": "https://open.spotify.com/track/7iswvp4cEuvT7C9593N0hE"
@@ -52572,7 +52666,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 202086,
       "name": "Smartest Person in the Room",
       "url": "https://open.spotify.com/track/6VDE9z9Ld25UhlC9SXnbRX"
@@ -52846,7 +52940,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 205533,
       "name": "So Cold",
       "url": "https://open.spotify.com/track/0AwpflMCC4eJOo3UsxzMqW"
@@ -53848,6 +53942,24 @@
       "duration_ms": 170764,
       "name": "Sound Of You Laughing",
       "url": "https://open.spotify.com/track/7jwXdNgy5fOnPiXQJAaZtd"
+    },
+    {
+      "album": {
+        "name": "sound therapy",
+        "url": "https://open.spotify.com/album/3iD1AJJSRJvT53QmLCvRAT"
+      },
+      "artists": [
+        {
+          "name": "meat computer",
+          "url": "https://open.spotify.com/artist/7JU13ATc2v3kzIuSqNNPWN"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122857,
+      "name": "sound therapy",
+      "url": "https://open.spotify.com/track/1d4IHgzEdid1FwlGkEz2gu"
     },
     {
       "album": {
@@ -57342,7 +57454,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 240186,
       "name": "Tell Arizona",
       "url": "https://open.spotify.com/track/6gIOb6B3X5Z1ZWgMbAgL3E"
@@ -60325,6 +60437,24 @@
     },
     {
       "album": {
+        "name": "this love is a dream, and I'm waking up",
+        "url": "https://open.spotify.com/album/30bfnE6JbeON9HvcQ2yH4F"
+      },
+      "artists": [
+        {
+          "name": "Lastli",
+          "url": "https://open.spotify.com/artist/65FAUmJiIuVJ6qthQbjgIe"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223103,
+      "name": "this love is a dream, and I'm waking up",
+      "url": "https://open.spotify.com/track/6VDKV4DCzLHsbUdHzknSQW"
+    },
+    {
+      "album": {
         "name": "This Time",
         "url": "https://open.spotify.com/album/1FP5BG78Zrej8cyry5DZ2w"
       },
@@ -61624,7 +61754,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 575880,
       "name": "Tortue",
       "url": "https://open.spotify.com/track/1qLHBFuFNdk2pvIDT1QSkM"
@@ -66784,6 +66914,24 @@
       "duration_ms": 253026,
       "name": "Wolf",
       "url": "https://open.spotify.com/track/4g3alZ0okNvZiOWW4pGUpw"
+    },
+    {
+      "album": {
+        "name": "Wolfsbane",
+        "url": "https://open.spotify.com/album/5wh5P31uGeK6tcW1BjgNqa"
+      },
+      "artists": [
+        {
+          "name": "Babyteeth",
+          "url": "https://open.spotify.com/artist/5G4r8ljlfEd8oFcI2Fneax"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203426,
+      "name": "Wolfsbane",
+      "url": "https://open.spotify.com/track/6JHxBsMGf63plRlYCn1O00"
     },
     {
       "album": {

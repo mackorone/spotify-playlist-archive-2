@@ -1,13 +1,173 @@
 {
-  "description": "Latest music from Payal Dev, Paradox, Akhil Sachdeva, Javed Ali and more.",
-  "num_followers": 103891,
+  "description": "Latest music from Taylor Jones, Sunidhi Chauhan, Aditya Rikhari and more.",
+  "num_followers": 104034,
   "original_name": "New Music Friday I-Pop ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACH3D77QyHZ/7UqEUTfqDSlh4ZRi",
+  "snapshot_id": "AAAAAJfI5/sMRD4JzNOjhQEe8t9kFaiw",
   "tracks": [
+    {
+      "added_at": "2026-12-18 05:00:45",
+      "album": {
+        "name": "One Late Night",
+        "url": "https://open.spotify.com/album/265ZkEIKo1rVuYJZ5sr8eR"
+      },
+      "artists": [
+        {
+          "name": "Taylor Jones",
+          "url": "https://open.spotify.com/artist/5C6lPaG7wWdGG7alTgjH9A"
+        },
+        {
+          "name": "Sunidhi Chauhan",
+          "url": "https://open.spotify.com/artist/3eDT9fwXKuHWFvgZaaYC5v"
+        },
+        {
+          "name": "Shraddha Pandit",
+          "url": "https://open.spotify.com/artist/4rhk6lDh2srdV1a1qmIqGa"
+        }
+      ],
+      "duration_ms": 174642,
+      "name": "One Late Night",
+      "url": "https://open.spotify.com/track/3wFjRulJHWkfpfpPnxGvZy"
+    },
+    {
+      "added_at": "2026-12-18 05:00:45",
+      "album": {
+        "name": "Saath Chale (From \"Between Distances\")",
+        "url": "https://open.spotify.com/album/3jU8jnFsaMn3QJKCugH87l"
+      },
+      "artists": [
+        {
+          "name": "Aditya Rikhari",
+          "url": "https://open.spotify.com/artist/3ozYqVCLohfpXIhalkhM8D"
+        },
+        {
+          "name": "Bismil",
+          "url": "https://open.spotify.com/artist/1dU8OXH7zI79wpLxei4EDu"
+        },
+        {
+          "name": "Shikhar Saxena",
+          "url": "https://open.spotify.com/artist/7BEvfFMDEh6L6q8Oycvq1D"
+        }
+      ],
+      "duration_ms": 205069,
+      "name": "Saath Chale (From \"Between Distances\")",
+      "url": "https://open.spotify.com/track/7gZFunTjsmVvZ3KVHJbzVO"
+    },
+    {
+      "added_at": "2026-12-18 05:00:45",
+      "album": {
+        "name": "Dilruba Dilnasheen (Unplugged)",
+        "url": "https://open.spotify.com/album/1owRvoFGrqXot5wTOCGC6X"
+      },
+      "artists": [
+        {
+          "name": "Rito Riba",
+          "url": "https://open.spotify.com/artist/63QHbwCDdJ50C72D4ojeo1"
+        },
+        {
+          "name": "Siddhant Kaushal",
+          "url": "https://open.spotify.com/artist/18Y28RRuXPliKAa253retJ"
+        }
+      ],
+      "duration_ms": 175304,
+      "name": "Dilruba Dilnasheen - Unplugged",
+      "url": "https://open.spotify.com/track/0dHr4CTSXqLKCfNOlqGAuQ"
+    },
+    {
+      "added_at": "2026-12-18 05:00:45",
+      "album": {
+        "name": "Dekhi Javaan",
+        "url": "https://open.spotify.com/album/14aoAylHzIVRmnLYM6Sn1s"
+      },
+      "artists": [
+        {
+          "name": "Goldie Sohel",
+          "url": "https://open.spotify.com/artist/5Y9YGMxRoQYfJFj4kJ9TVv"
+        }
+      ],
+      "duration_ms": 167608,
+      "name": "Dekhi Javaan",
+      "url": "https://open.spotify.com/track/1Y7xgylH6RQdUHC1XfkURq"
+    },
+    {
+      "added_at": "2026-12-18 05:00:45",
+      "album": {
+        "name": "Namkeeniyaan",
+        "url": "https://open.spotify.com/album/1C4kHjrV0fDqx1wZCWlNLl"
+      },
+      "artists": [
+        {
+          "name": "Saaj Bhatt",
+          "url": "https://open.spotify.com/artist/5X6ShVeOR0RNA0QLpFksuj"
+        },
+        {
+          "name": "JUNO",
+          "url": "https://open.spotify.com/artist/0uwbmn6SWX4kujbrDTnjaj"
+        },
+        {
+          "name": "Kanchan Jadhao",
+          "url": "https://open.spotify.com/artist/2vhOOW927YXB7S7leL65Tr"
+        }
+      ],
+      "duration_ms": 325333,
+      "name": "Namkeeniyaan",
+      "url": "https://open.spotify.com/track/0Fie6FxhAW9pE5S9r4DVjd"
+    },
+    {
+      "added_at": "2026-12-18 05:00:45",
+      "album": {
+        "name": "Mankahi",
+        "url": "https://open.spotify.com/album/5Bs1kPUb3NrzxRTWJhPqCU"
+      },
+      "artists": [
+        {
+          "name": "Anupam Roy",
+          "url": "https://open.spotify.com/artist/5LZ894xYE9MG1sal0gjt5L"
+        },
+        {
+          "name": "Bickram Ghosh",
+          "url": "https://open.spotify.com/artist/5OKmLebAGFQrReDP0cS5GA"
+        },
+        {
+          "name": "Sutapa Basu",
+          "url": "https://open.spotify.com/artist/1dwR61HzONcgddsmeQTAKs"
+        }
+      ],
+      "duration_ms": 268083,
+      "name": "Mankahi",
+      "url": "https://open.spotify.com/track/6AlbIOIzLYYofKktqX7fRh"
+    },
+    {
+      "added_at": "2026-12-18 05:00:45",
+      "album": {
+        "name": "Main Toh Kuch Nahi Kehta",
+        "url": "https://open.spotify.com/album/25wf8qq40dp307S3RaQP5l"
+      },
+      "artists": [
+        {
+          "name": "Shaan",
+          "url": "https://open.spotify.com/artist/5cB4d4jPYjMT326sjihQ4m"
+        },
+        {
+          "name": "Raju Singh",
+          "url": "https://open.spotify.com/artist/7nok5RndHMd3FHe4ubHX80"
+        },
+        {
+          "name": "Joshua Singh",
+          "url": "https://open.spotify.com/artist/38HBNhl3BVneu8qCuG8wW9"
+        },
+        {
+          "name": "Javed Akhtar",
+          "url": "https://open.spotify.com/artist/3UpmjPgIFSGqnxXuiwD014"
+        }
+      ],
+      "duration_ms": 282360,
+      "name": "Main Toh Kuch Nahi Kehta",
+      "url": "https://open.spotify.com/track/5guUAfpBmtLX0xVFjC9cJu"
+    },
     {
       "added_at": "2026-12-11 06:00:27",
       "album": {
@@ -55,6 +215,42 @@
       "duration_ms": 225094,
       "name": "Tu Main Hum",
       "url": "https://open.spotify.com/track/6jaOqnmWSanBGmqQCiFSZu"
+    },
+    {
+      "added_at": "2026-12-18 05:00:45",
+      "album": {
+        "name": "Just Say Yes",
+        "url": "https://open.spotify.com/album/2rmvtqMF3WsFlnSntJaYZ6"
+      },
+      "artists": [
+        {
+          "name": "Ashish Bhatia",
+          "url": "https://open.spotify.com/artist/2msR4dHmBiBa99uLmuqFFk"
+        },
+        {
+          "name": "Kashish Ratnani",
+          "url": "https://open.spotify.com/artist/5maYabmLqXL3Y5fhFaD3zk"
+        }
+      ],
+      "duration_ms": 162857,
+      "name": "Just Say Yes",
+      "url": "https://open.spotify.com/track/7EPEHvF8NB12uAVU6lhUH4"
+    },
+    {
+      "added_at": "2026-12-18 05:00:45",
+      "album": {
+        "name": "Mehroom",
+        "url": "https://open.spotify.com/album/7vW8gRXiLfLzRz4Q346GHA"
+      },
+      "artists": [
+        {
+          "name": "Bharatt-Saurabh",
+          "url": "https://open.spotify.com/artist/2BNj9F2NMmWTRpO3S3C0dK"
+        }
+      ],
+      "duration_ms": 139200,
+      "name": "Mehroom",
+      "url": "https://open.spotify.com/track/5SplzlwR6iT6276QMb7Clx"
     },
     {
       "added_at": "2026-12-11 06:00:27",
@@ -759,30 +955,6 @@
     {
       "added_at": "2026-12-11 06:00:27",
       "album": {
-        "name": "Fasl-E-Gul",
-        "url": "https://open.spotify.com/album/2y31BcpHy0vAygyNTatW37"
-      },
-      "artists": [
-        {
-          "name": "Gajendra Verma",
-          "url": "https://open.spotify.com/artist/1yzgJmZf5CxtFfGfRFm4Si"
-        },
-        {
-          "name": "Nusrat Fateh Ali Khan",
-          "url": "https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl"
-        },
-        {
-          "name": "Ravator",
-          "url": "https://open.spotify.com/artist/1cZXy31snJUWXKwhWRyDgs"
-        }
-      ],
-      "duration_ms": 229163,
-      "name": "Fasl-E-Gul",
-      "url": "https://open.spotify.com/track/4B2iEBlcCX1oVJNyvr6Pw9"
-    },
-    {
-      "added_at": "2026-12-11 06:00:27",
-      "album": {
         "name": "Tab Se",
         "url": "https://open.spotify.com/album/73jBkRk7v7OZGfcyKJmt4i"
       },
@@ -799,42 +971,6 @@
       "duration_ms": 283759,
       "name": "Tab Se",
       "url": "https://open.spotify.com/track/3h7iEgYOJykyI8LxN4yJbc"
-    },
-    {
-      "added_at": "2026-12-11 06:00:27",
-      "album": {
-        "name": "Mahiya Ve",
-        "url": "https://open.spotify.com/album/0keCiGU04dmv1XakWRGS5d"
-      },
-      "artists": [
-        {
-          "name": "Varun Jain",
-          "url": "https://open.spotify.com/artist/4gzrZDyL5gYiROkv27pYKx"
-        }
-      ],
-      "duration_ms": 177750,
-      "name": "Mahiya Ve",
-      "url": "https://open.spotify.com/track/1jbC00v8Zx4yu8pwvXyKdW"
-    },
-    {
-      "added_at": "2026-12-11 06:00:27",
-      "album": {
-        "name": "Gehra Gulabi",
-        "url": "https://open.spotify.com/album/32D8kZJQToioHX7xc5LfDo"
-      },
-      "artists": [
-        {
-          "name": "Abhay Jodhpurkar",
-          "url": "https://open.spotify.com/artist/27rK4pP0VMqWiRe7pamKe5"
-        },
-        {
-          "name": "Wrisha Dutta",
-          "url": "https://open.spotify.com/artist/3TFm1PRKeadFnQ8srkLv5A"
-        }
-      ],
-      "duration_ms": 219198,
-      "name": "Gehra Gulabi",
-      "url": "https://open.spotify.com/track/3fMt9alEm4D9cKFkpC3CsM"
     },
     {
       "added_at": "2026-12-11 06:00:27",
@@ -895,38 +1031,6 @@
       "duration_ms": 134400,
       "name": "SO WHAT",
       "url": "https://open.spotify.com/track/0PsfXX5l0miZWOssZxcI4r"
-    },
-    {
-      "added_at": "2026-12-11 06:00:27",
-      "album": {
-        "name": "Tere Bina",
-        "url": "https://open.spotify.com/album/12RQyQ8XDBYDfZCCI1hnIB"
-      },
-      "artists": [
-        {
-          "name": "Abhijeet Srivastava",
-          "url": "https://open.spotify.com/artist/4FJhE5ToBQGzOGf0D5Xd1C"
-        }
-      ],
-      "duration_ms": 207786,
-      "name": "Tere Bina",
-      "url": "https://open.spotify.com/track/6WKJGC2AFo6SwDJfKXwQRM"
-    },
-    {
-      "added_at": "2026-12-11 06:00:27",
-      "album": {
-        "name": "Rani",
-        "url": "https://open.spotify.com/album/1fiV4DqIEHpk7c71mVi5Om"
-      },
-      "artists": [
-        {
-          "name": "Manan Bhardwaj",
-          "url": "https://open.spotify.com/artist/3pQ4aA7dkolyjUAMrVScgh"
-        }
-      ],
-      "duration_ms": 152052,
-      "name": "Rani",
-      "url": "https://open.spotify.com/track/4ozTOPaacVgbZmfvo8SeZR"
     },
     {
       "added_at": "2026-12-11 06:00:27",
@@ -1067,94 +1171,6 @@
       "duration_ms": 173138,
       "name": "Dilruba Dilnasheen",
       "url": "https://open.spotify.com/track/3ZhV3K4tmdYofyLKPS5KqF"
-    },
-    {
-      "added_at": "2026-12-11 06:00:27",
-      "album": {
-        "name": "Ruswa",
-        "url": "https://open.spotify.com/album/68OWPNkrffCLS475DblVcn"
-      },
-      "artists": [
-        {
-          "name": "Madhur Sharma",
-          "url": "https://open.spotify.com/artist/2kfi47LWmlXzQ3p3kWonfQ"
-        },
-        {
-          "name": "Inayat Kaur Bajaj",
-          "url": "https://open.spotify.com/artist/3tUsiQAwzswWX1pTflob0o"
-        },
-        {
-          "name": "Hiten",
-          "url": "https://open.spotify.com/artist/597A6e3D22Vq4gxyh4mUjh"
-        }
-      ],
-      "duration_ms": 176703,
-      "name": "Ruswa",
-      "url": "https://open.spotify.com/track/4wZupOMgj8NHad5ooySxZg"
-    },
-    {
-      "added_at": "2026-12-11 06:00:27",
-      "album": {
-        "name": "Kaali Raat",
-        "url": "https://open.spotify.com/album/1QG5T9RZDFpGnWJKW4QDzd"
-      },
-      "artists": [
-        {
-          "name": "Asees Kaur",
-          "url": "https://open.spotify.com/artist/1sVmXkzX2ukc6QvasrDBES"
-        },
-        {
-          "name": "Samyak Prasana",
-          "url": "https://open.spotify.com/artist/64j5rJTsD25fTAcOiZWAiY"
-        },
-        {
-          "name": "Snipr",
-          "url": "https://open.spotify.com/artist/5FBBHL5ycaBTQZNUjQnOtu"
-        }
-      ],
-      "duration_ms": 219718,
-      "name": "Kaali Raat",
-      "url": "https://open.spotify.com/track/3Cp1EgGfWx4STEeipgMlGO"
-    },
-    {
-      "added_at": "2026-12-11 06:00:27",
-      "album": {
-        "name": "Naal Naal Ve",
-        "url": "https://open.spotify.com/album/6hS0LHNH8te8zHRD67IWSe"
-      },
-      "artists": [
-        {
-          "name": "Darshan Raval",
-          "url": "https://open.spotify.com/artist/2GoeZ0qOTt6kjsWW4eA6LS"
-        },
-        {
-          "name": "Suvarna Tiwari",
-          "url": "https://open.spotify.com/artist/1Uy4rDTdXHBBSAjDTOKoRC"
-        }
-      ],
-      "duration_ms": 187806,
-      "name": "Naal Naal Ve",
-      "url": "https://open.spotify.com/track/2TFbVOp5TlWXjYYordWhC6"
-    },
-    {
-      "added_at": "2026-12-11 06:00:27",
-      "album": {
-        "name": "I Met Her Again",
-        "url": "https://open.spotify.com/album/4Vkrye5i3q1Hd5Tb7dfDBy"
-      },
-      "artists": [
-        {
-          "name": "Maan Panu",
-          "url": "https://open.spotify.com/artist/3lRhKw5gfTNnpnPFFE7TfQ"
-        },
-        {
-          "name": "tav",
-          "url": "https://open.spotify.com/artist/0vBZXvMTqOaXp3oKnrpvoy"
-        }
-      ],
-      "duration_ms": 216176,
-      "name": "I Met Her Again",
-      "url": "https://open.spotify.com/track/0iAV4HUaAXBZ4U1EBNVM94"
     }
   ],
   "unique_name": "New Music Friday I-Pop ",

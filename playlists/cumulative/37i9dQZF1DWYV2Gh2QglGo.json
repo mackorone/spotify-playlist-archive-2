@@ -4547,6 +4547,24 @@
     },
     {
       "album": {
+        "name": "For All I Know",
+        "url": "https://open.spotify.com/album/3a3WFqPSuxmRHOGpHZJL9R"
+      },
+      "artists": [
+        {
+          "name": "Evan Burrison",
+          "url": "https://open.spotify.com/artist/429Zw6geVC0AUPv1sq0bf4"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183704,
+      "name": "For All I Know",
+      "url": "https://open.spotify.com/track/5ENYIsSklTr75whUfbZ7DR"
+    },
+    {
+      "album": {
         "name": "For the First Time",
         "url": "https://open.spotify.com/album/3bY5ENBrcf8t8G5M4sFOm3"
       },

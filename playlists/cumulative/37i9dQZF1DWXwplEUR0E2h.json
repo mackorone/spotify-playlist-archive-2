@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-10-03",
-  "description": "\u00a1Los mejores sonidos urbanos desde la tierra del ritmo! En portada: Blessd",
+  "description": "\u00a1Los mejores sonidos urbanos desde la tierra del ritmo! En portada: Feid, Alvaro Diaz",
   "name": "Reggaet\u00f3n Colombia",
   "tracks": [
     {
@@ -1497,6 +1497,28 @@
     },
     {
       "album": {
+        "name": "EL GREEN PRINT: La Saga (Disc 3) - BABYXXITA MOR",
+        "url": "https://open.spotify.com/album/5qrg7rKD9n09QgK67qQWeg"
+      },
+      "artists": [
+        {
+          "name": "Feid",
+          "url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+        },
+        {
+          "name": "Alvaro Diaz",
+          "url": "https://open.spotify.com/artist/5J7rXWjtn5HzUkJ4Jet8Fr"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168987,
+      "name": "Dualingo",
+      "url": "https://open.spotify.com/track/3GCA6V6wYrQYue9snyIAjR"
+    },
+    {
+      "album": {
         "name": "D\u00e9jala Que Vuelva (feat. Manuel Turizo)",
         "url": "https://open.spotify.com/album/70WadO9CAH4rOI1rEbTS0a"
       },
@@ -1970,7 +1992,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 171103,
       "name": "Facto",
       "url": "https://open.spotify.com/track/7HqSiPzheRFYilPig3Zsr4"
@@ -2530,7 +2552,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 166736,
       "name": "I Like",
       "url": "https://open.spotify.com/track/52SfHOhe7ipBcNryfocmye"
@@ -4886,6 +4908,36 @@
       "duration_ms": 205087,
       "name": "Quiero una Chica",
       "url": "https://open.spotify.com/track/5SLr9gbC0irFDJQx5gY3p4"
+    },
+    {
+      "album": {
+        "name": "Qu\u00e9 Rico",
+        "url": "https://open.spotify.com/album/2WvUGmK79W9FYoCthXgNmp"
+      },
+      "artists": [
+        {
+          "name": "Perro Negro",
+          "url": "https://open.spotify.com/artist/2rIeXiq0ji7G9VbW9eaBpN"
+        },
+        {
+          "name": "Jhay P",
+          "url": "https://open.spotify.com/artist/4NGOJedxkGWwkbB5QiSJd1"
+        },
+        {
+          "name": "SOG",
+          "url": "https://open.spotify.com/artist/18dspUI6gqabm5XCC2RcUD"
+        },
+        {
+          "name": "The Ozakis",
+          "url": "https://open.spotify.com/artist/1v8YIG0I9MqWw9pSNAiEuV"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "Qu\u00e9 Rico",
+      "url": "https://open.spotify.com/track/4wbeQp6VKR3fgCXMhVaywq"
     },
     {
       "album": {

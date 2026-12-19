@@ -1,6 +1,6 @@
 {
   "description": "Turn up the volume for some filthy bassline! ",
-  "num_followers": 289388,
+  "num_followers": 289422,
   "original_name": "Bassline Bangers",
   "owner": {
     "name": "Spotify",
@@ -483,6 +483,22 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
+        "name": "Lawd Have Mercy",
+        "url": "https://open.spotify.com/album/0jJwIrcbe45CwzDuzxv98d"
+      },
+      "artists": [
+        {
+          "name": "Mary Droppinz",
+          "url": "https://open.spotify.com/artist/4tPVnr7VB15UA9TRsie3cS"
+        }
+      ],
+      "duration_ms": 233239,
+      "name": "Lawd Have Mercy",
+      "url": "https://open.spotify.com/track/4BR3tNnej9KQoFBQD2EnEO"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
         "name": "One More Night",
         "url": "https://open.spotify.com/album/48cUtMWSyrz04CmJDJrkTb"
       },
@@ -503,18 +519,18 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "Lawd Have Mercy",
-        "url": "https://open.spotify.com/album/0jJwIrcbe45CwzDuzxv98d"
+        "name": "If You Could Be My Sweetheart",
+        "url": "https://open.spotify.com/album/3sj0bKkzDvsnN98kCExSIt"
       },
       "artists": [
         {
-          "name": "Mary Droppinz",
-          "url": "https://open.spotify.com/artist/4tPVnr7VB15UA9TRsie3cS"
+          "name": "Chad Harrison",
+          "url": "https://open.spotify.com/artist/0JVUKTXdvxf1IhktrBchZP"
         }
       ],
-      "duration_ms": 233239,
-      "name": "Lawd Have Mercy",
-      "url": "https://open.spotify.com/track/4BR3tNnej9KQoFBQD2EnEO"
+      "duration_ms": 246857,
+      "name": "If You Could Be My Sweetheart",
+      "url": "https://open.spotify.com/track/5TvqrZ5FvZkHqyoAjtjwGW"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -535,22 +551,6 @@
       "duration_ms": 173871,
       "name": "Bun It Down",
       "url": "https://open.spotify.com/track/7gHfPm4qWfbBVVz8Zk92pK"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
-        "name": "If You Could Be My Sweetheart",
-        "url": "https://open.spotify.com/album/3sj0bKkzDvsnN98kCExSIt"
-      },
-      "artists": [
-        {
-          "name": "Chad Harrison",
-          "url": "https://open.spotify.com/artist/0JVUKTXdvxf1IhktrBchZP"
-        }
-      ],
-      "duration_ms": 246857,
-      "name": "If You Could Be My Sweetheart",
-      "url": "https://open.spotify.com/track/5TvqrZ5FvZkHqyoAjtjwGW"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -615,26 +615,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "Combat (feat. Gardna)",
-        "url": "https://open.spotify.com/album/1JhrnCt2mtkLDx6V7RU2tG"
-      },
-      "artists": [
-        {
-          "name": "Declan Knapp",
-          "url": "https://open.spotify.com/artist/1dvBU2hQV77ywL1HTIA0O4"
-        },
-        {
-          "name": "Gardna",
-          "url": "https://open.spotify.com/artist/4thIP9ruwthrnBaBU9Wz8U"
-        }
-      ],
-      "duration_ms": 147000,
-      "name": "Combat (feat. Gardna)",
-      "url": "https://open.spotify.com/track/6skKv1NTay0aBQhfLX5dP1"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "I've Got A Crush",
         "url": "https://open.spotify.com/album/3FG9tVSWEaQWPhX4SsjtKb"
       },
@@ -651,6 +631,26 @@
       "duration_ms": 148956,
       "name": "I've Got A Crush",
       "url": "https://open.spotify.com/track/2XKfp08ckG6CUBVKOky6oI"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "Combat (feat. Gardna)",
+        "url": "https://open.spotify.com/album/1JhrnCt2mtkLDx6V7RU2tG"
+      },
+      "artists": [
+        {
+          "name": "Declan Knapp",
+          "url": "https://open.spotify.com/artist/1dvBU2hQV77ywL1HTIA0O4"
+        },
+        {
+          "name": "Gardna",
+          "url": "https://open.spotify.com/artist/4thIP9ruwthrnBaBU9Wz8U"
+        }
+      ],
+      "duration_ms": 147000,
+      "name": "Combat (feat. Gardna)",
+      "url": "https://open.spotify.com/track/6skKv1NTay0aBQhfLX5dP1"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -747,22 +747,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "The Way I Love You",
-        "url": "https://open.spotify.com/album/30XJtJhtrYMbsBnSmMS8iA"
-      },
-      "artists": [
-        {
-          "name": "Jorja Smith",
-          "url": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
-        }
-      ],
-      "duration_ms": 203813,
-      "name": "The Way I Love You",
-      "url": "https://open.spotify.com/track/1OZI3RisxFgtx2IdZB7i4X"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "The Things That We Should Say",
         "url": "https://open.spotify.com/album/5hKTOpcOjDIuADjCPGDtTv"
       },
@@ -779,6 +763,22 @@
       "duration_ms": 128394,
       "name": "The Things That We Should Say",
       "url": "https://open.spotify.com/track/0Oxp5ffTLYpazt1SehzCx6"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "The Way I Love You",
+        "url": "https://open.spotify.com/album/30XJtJhtrYMbsBnSmMS8iA"
+      },
+      "artists": [
+        {
+          "name": "Jorja Smith",
+          "url": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
+        }
+      ],
+      "duration_ms": 203813,
+      "name": "The Way I Love You",
+      "url": "https://open.spotify.com/track/1OZI3RisxFgtx2IdZB7i4X"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -803,22 +803,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "ON JOB",
-        "url": "https://open.spotify.com/album/0P8FoWrMOpB4JZWdvJzzvy"
-      },
-      "artists": [
-        {
-          "name": "Zero",
-          "url": "https://open.spotify.com/artist/6ocDQwCTkVro3cmejcF1DH"
-        }
-      ],
-      "duration_ms": 198002,
-      "name": "ON JOB",
-      "url": "https://open.spotify.com/track/0QgRQ5uxzGcRFcjXU0bt9L"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "Hit The Ground",
         "url": "https://open.spotify.com/album/0dWpeo9sWga7EWg19nOCZJ"
       },
@@ -835,22 +819,18 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "SEND IT",
-        "url": "https://open.spotify.com/album/7LES3d1vjIX4vOgT569O3v"
+        "name": "ON JOB",
+        "url": "https://open.spotify.com/album/0P8FoWrMOpB4JZWdvJzzvy"
       },
       "artists": [
         {
-          "name": "SEMPA",
-          "url": "https://open.spotify.com/artist/3zB3FoF3rsKoqa1ZlXJMbQ"
-        },
-        {
-          "name": "Local",
-          "url": "https://open.spotify.com/artist/5pNualCkz8Fih2WjCYwEZ2"
+          "name": "Zero",
+          "url": "https://open.spotify.com/artist/6ocDQwCTkVro3cmejcF1DH"
         }
       ],
-      "duration_ms": 126857,
-      "name": "SEND IT",
-      "url": "https://open.spotify.com/track/5H8QJ075Kpaf4B3GKKLDw1"
+      "duration_ms": 198002,
+      "name": "ON JOB",
+      "url": "https://open.spotify.com/track/0QgRQ5uxzGcRFcjXU0bt9L"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -871,6 +851,26 @@
       "duration_ms": 275962,
       "name": "Lovesick",
       "url": "https://open.spotify.com/track/2f0bZbD4u8HX3Kn7PjKi6C"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "SEND IT",
+        "url": "https://open.spotify.com/album/7LES3d1vjIX4vOgT569O3v"
+      },
+      "artists": [
+        {
+          "name": "SEMPA",
+          "url": "https://open.spotify.com/artist/3zB3FoF3rsKoqa1ZlXJMbQ"
+        },
+        {
+          "name": "Local",
+          "url": "https://open.spotify.com/artist/5pNualCkz8Fih2WjCYwEZ2"
+        }
+      ],
+      "duration_ms": 126857,
+      "name": "SEND IT",
+      "url": "https://open.spotify.com/track/5H8QJ075Kpaf4B3GKKLDw1"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -963,30 +963,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "Sorry I'm Like This",
-        "url": "https://open.spotify.com/album/5JXnm6iu35ZAR9mjswrILS"
-      },
-      "artists": [
-        {
-          "name": "p-rallel",
-          "url": "https://open.spotify.com/artist/0YSI1Vwzd1u7wO7p3md4qD"
-        },
-        {
-          "name": "Blanco",
-          "url": "https://open.spotify.com/artist/5FxsPS1K61fHEVB3FNZw6Y"
-        },
-        {
-          "name": "ODF",
-          "url": "https://open.spotify.com/artist/14Md2pjzFKO47fz1vq9KLu"
-        }
-      ],
-      "duration_ms": 172904,
-      "name": "Sorry I'm Like This",
-      "url": "https://open.spotify.com/track/4F3aBBLzNf56Yx23TZFfgJ"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "Club Orthodontics",
         "url": "https://open.spotify.com/album/2H9QqWVpc5FwkrIZzCPWG3"
       },
@@ -1007,6 +983,30 @@
       "duration_ms": 152871,
       "name": "No Chase",
       "url": "https://open.spotify.com/track/6mFBj2KS2sWIBFya5dO36K"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "Sorry I'm Like This",
+        "url": "https://open.spotify.com/album/5JXnm6iu35ZAR9mjswrILS"
+      },
+      "artists": [
+        {
+          "name": "p-rallel",
+          "url": "https://open.spotify.com/artist/0YSI1Vwzd1u7wO7p3md4qD"
+        },
+        {
+          "name": "Blanco",
+          "url": "https://open.spotify.com/artist/5FxsPS1K61fHEVB3FNZw6Y"
+        },
+        {
+          "name": "ODF",
+          "url": "https://open.spotify.com/artist/14Md2pjzFKO47fz1vq9KLu"
+        }
+      ],
+      "duration_ms": 172904,
+      "name": "Sorry I'm Like This",
+      "url": "https://open.spotify.com/track/4F3aBBLzNf56Yx23TZFfgJ"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -1087,6 +1087,22 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
+        "name": "It Wasn't Me",
+        "url": "https://open.spotify.com/album/1qQhcoBUWE0fxcpV3H0sck"
+      },
+      "artists": [
+        {
+          "name": "Mike Jasom",
+          "url": "https://open.spotify.com/artist/4NkFX8DIlWt8ZFL8CsdPGB"
+        }
+      ],
+      "duration_ms": 134673,
+      "name": "It Wasn't Me",
+      "url": "https://open.spotify.com/track/0e0HSHdFdrzGV4wkTiPUv3"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
         "name": "Inside The Rider (DJ Q Edit)",
         "url": "https://open.spotify.com/album/179LwpIK6WQIOywG1ldVLu"
       },
@@ -1103,22 +1119,6 @@
       "duration_ms": 236571,
       "name": "Inside The Rider - DJ Q Edit",
       "url": "https://open.spotify.com/track/4aYOasbeZxnf5OZmF5kUuw"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
-        "name": "It Wasn't Me",
-        "url": "https://open.spotify.com/album/1qQhcoBUWE0fxcpV3H0sck"
-      },
-      "artists": [
-        {
-          "name": "Mike Jasom",
-          "url": "https://open.spotify.com/artist/4NkFX8DIlWt8ZFL8CsdPGB"
-        }
-      ],
-      "duration_ms": 134673,
-      "name": "It Wasn't Me",
-      "url": "https://open.spotify.com/track/0e0HSHdFdrzGV4wkTiPUv3"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -1199,6 +1199,26 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
+        "name": "Excuses / Dem Ones",
+        "url": "https://open.spotify.com/album/0zxktwa5kjbYbfI0PZFf4K"
+      },
+      "artists": [
+        {
+          "name": "DJ Pantha",
+          "url": "https://open.spotify.com/artist/4E0sJWY67kmUAJHtu4ZcEL"
+        },
+        {
+          "name": "AMEENAH",
+          "url": "https://open.spotify.com/artist/7ocz03yDMOh5NOWuoSgg6r"
+        }
+      ],
+      "duration_ms": 277787,
+      "name": "Excuses",
+      "url": "https://open.spotify.com/track/4cNwGH7jW3oXpu4ZLxyF2X"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
         "name": "Play Me",
         "url": "https://open.spotify.com/album/3WoFyZovPkmh9TZaQ3AKjY"
       },
@@ -1247,26 +1267,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "Excuses / Dem Ones",
-        "url": "https://open.spotify.com/album/0zxktwa5kjbYbfI0PZFf4K"
-      },
-      "artists": [
-        {
-          "name": "DJ Pantha",
-          "url": "https://open.spotify.com/artist/4E0sJWY67kmUAJHtu4ZcEL"
-        },
-        {
-          "name": "AMEENAH",
-          "url": "https://open.spotify.com/artist/7ocz03yDMOh5NOWuoSgg6r"
-        }
-      ],
-      "duration_ms": 277787,
-      "name": "Excuses",
-      "url": "https://open.spotify.com/track/4cNwGH7jW3oXpu4ZLxyF2X"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "Lose Control",
         "url": "https://open.spotify.com/album/5KLQOtW3tmMLCdMx16UGVv"
       },
@@ -1311,22 +1311,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "shake_leg",
-        "url": "https://open.spotify.com/album/2hcRHv6WmZTPxeGIA5EDxh"
-      },
-      "artists": [
-        {
-          "name": "Nori",
-          "url": "https://open.spotify.com/artist/7slFzVc5aRrBk0U69aQiXJ"
-        }
-      ],
-      "duration_ms": 137558,
-      "name": "shake_leg",
-      "url": "https://open.spotify.com/track/0pdPeMA0ZtA5Pgdfkuh3Z7"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "Lyrically Ill",
         "url": "https://open.spotify.com/album/3y0EuLlQ2mYOls7yWycvlv"
       },
@@ -1339,6 +1323,22 @@
       "duration_ms": 222911,
       "name": "Lyrically Ill",
       "url": "https://open.spotify.com/track/4KDwVMAww2vyI08I9gwiHk"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "shake_leg",
+        "url": "https://open.spotify.com/album/2hcRHv6WmZTPxeGIA5EDxh"
+      },
+      "artists": [
+        {
+          "name": "Nori",
+          "url": "https://open.spotify.com/artist/7slFzVc5aRrBk0U69aQiXJ"
+        }
+      ],
+      "duration_ms": 137558,
+      "name": "shake_leg",
+      "url": "https://open.spotify.com/track/0pdPeMA0ZtA5Pgdfkuh3Z7"
     },
     {
       "added_at": "2026-11-05 13:22:27",

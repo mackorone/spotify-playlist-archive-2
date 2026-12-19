@@ -597,6 +597,28 @@
     },
     {
       "album": {
+        "name": "Devotional Fade",
+        "url": "https://open.spotify.com/album/0D0G4xXNX5HkKESWLFPFbx"
+      },
+      "artists": [
+        {
+          "name": "Matt Gold",
+          "url": "https://open.spotify.com/artist/7DapsX7G1WFd9hHBZmOr1f"
+        },
+        {
+          "name": "Dustin Laurenzi",
+          "url": "https://open.spotify.com/artist/68NwvVbVSEjUeYEQYVOegw"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 508493,
+      "name": "Devotional Fade",
+      "url": "https://open.spotify.com/track/05G8c51Bsdg1pNYcBc1Tb5"
+    },
+    {
+      "album": {
         "name": "Trio of Bloom",
         "url": "https://open.spotify.com/album/3W7vcjz6gUfx6p6ZXd3rGb"
       },
@@ -1086,7 +1108,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 152764,
       "name": "Jicama",
       "url": "https://open.spotify.com/track/6fFuQ4DcHlLVgXLS0BM1Tb"
@@ -1248,6 +1270,28 @@
       "duration_ms": 247680,
       "name": "Lubbock",
       "url": "https://open.spotify.com/track/5G5OAFhNQMKtm9zTqYbYSl"
+    },
+    {
+      "album": {
+        "name": "Extra Stars",
+        "url": "https://open.spotify.com/album/05KQ2R3tyBHgqlsbE1t2II"
+      },
+      "artists": [
+        {
+          "name": "Gregory Uhlmann",
+          "url": "https://open.spotify.com/artist/3apnkNwaHdhoNIvKVMiC5S"
+        },
+        {
+          "name": "Alabaster DePlume",
+          "url": "https://open.spotify.com/artist/3LfKt6bEMIfFIEryeai8Mm"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200680,
+      "name": "Lucia",
+      "url": "https://open.spotify.com/track/0fXktjx3IT01Y1uHU2fzef"
     },
     {
       "album": {
@@ -1464,7 +1508,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 230855,
       "name": "No Such Thing",
       "url": "https://open.spotify.com/track/3djalDl19r0uL22mWLqh5k"

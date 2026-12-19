@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,965 songs - 7 day 4 hr 49 min
+2,966 songs - 7 day 4 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -514,6 +514,7 @@
 | [Conscious Dub](https://open.spotify.com/track/7ooCts2V5Xk3OLq8S6l1fc) | [Foshan Roots](https://open.spotify.com/artist/0Erm3ZsKDZVUF4NdUMfYtj) | [The Wing Chun Album](https://open.spotify.com/album/4Ev2WLIu3iZJp3rWGYVh5m) | 3:46 | 2024-03-25 |  |
 | [Consecuencias](https://open.spotify.com/track/1AY7Qsg1WTVGx5vTbtScu3) | [Exilio a Plutón](https://open.spotify.com/artist/0RDcwUWOCSUSxJe3mMNhqh) | [Consecuencias](https://open.spotify.com/album/1MbrJiwSAlT5Gav4b7cmCm) | 3:32 | 2025-07-01 |  |
 | [convenient](https://open.spotify.com/track/1BXDjv5BqlC52TrjKfnP0y) | [RINNIE](https://open.spotify.com/artist/2d6vYkXPElcFB8XVtt1eI3) | [convenient](https://open.spotify.com/album/6UMpZ0ihDKy9tkC2353r0K) | 4:20 | 2026-07-28 |  |
+| [Conversation With Me](https://open.spotify.com/track/7IBDtFIsTZzZS8pQhTTWoS) | [Ghost VnX](https://open.spotify.com/artist/7eWmMe9oiDdCuGkIkOsjQA) | [Conversation With Me](https://open.spotify.com/album/1DyEmeBIVMHg8TOcp9Yqab) | 2:00 | 2026-12-19 |  |
 | [Conversations](https://open.spotify.com/track/1CiGPpVTxckVEtiLyJVitO) | [Elastica Dub](https://open.spotify.com/artist/1nyZ7QOTyzJ0lhHLGaikIW), [Sarod Mystics](https://open.spotify.com/artist/3kJxKnA7yH4xLE0wAgcGHn) | [Tales Of Raj](https://open.spotify.com/album/7LhsTPpHRBkUAYZ9k66UVd) | 3:40 | 2025-11-14 |  |
 | [CORAZÓN VACÍO \- REMIX](https://open.spotify.com/track/6M0xRnXOaFrJTVSJ4qFdHS) | [Rubby Whitte](https://open.spotify.com/artist/1eikOOHQenv243gX7qlTFg), [Osdan](https://open.spotify.com/artist/1wlxixMLItWsJIUnpf1gMc), [Walter On The Beat](https://open.spotify.com/artist/4wHvAGhuZZrEYqOHgEpXvS), [Flow Urbano Inc](https://open.spotify.com/artist/3tKHkTr4T3sgQ7TeVcmxJH) | [CORAZÓN VACÍO](https://open.spotify.com/album/3JFMZYSm2av5370vn0tUBQ) | 3:08 | 2025-09-26 |  |
 | [Coração Aperreado](https://open.spotify.com/track/6a4nGjomHY3chN3fqk4W1g) | [Marie Saintonge](https://open.spotify.com/artist/4zoazU56tM6R4SgnnlLEcb), [Rodrigo Simões](https://open.spotify.com/artist/4aXOn9pGlALR3T48PQcPFq) | [Céu de Caju](https://open.spotify.com/album/0HSYrkXLqisr3lj1Uig00W) | 3:18 | 2026-02-06 |  |

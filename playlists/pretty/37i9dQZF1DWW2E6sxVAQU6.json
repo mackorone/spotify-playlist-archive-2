@@ -1,12 +1,12 @@
 {
   "description": "Dedicata a chi non ha rischiato ed \u00e8 sempre andato al massimo  \u26a1\ufe0f",
-  "num_followers": 13685,
+  "num_followers": 13689,
   "original_name": "Sanremo: Schegge Impazzite",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMaqEYXjkvA4K9DKNj1TAOKBQapl",
+  "snapshot_id": "AAAAALTyGt+A07uMBv4khtVuGMOgFb2/",
   "tracks": [
     {
       "added_at": "2026-12-11 11:53:30",
@@ -619,6 +619,22 @@
     {
       "added_at": "2026-12-11 11:53:30",
       "album": {
+        "name": "Fotografie",
+        "url": "https://open.spotify.com/album/0VUxmTTE6ka4B6iw56kufZ"
+      },
+      "artists": [
+        {
+          "name": "Garbo",
+          "url": "https://open.spotify.com/artist/7klJT9ZfZwUiXaprwIxbso"
+        }
+      ],
+      "duration_ms": 247465,
+      "name": "Cose Veloci",
+      "url": "https://open.spotify.com/track/18ZdbJMhUcNpXtbk9kTA1B"
+    },
+    {
+      "added_at": "2026-12-11 11:53:30",
+      "album": {
         "name": "Eiffel 65 (Italian Album)",
         "url": "https://open.spotify.com/album/1JhmNKRWia4bEo6IH8AFpg"
       },
@@ -639,18 +655,18 @@
     {
       "added_at": "2026-12-11 11:53:30",
       "album": {
-        "name": "Fotografie",
-        "url": "https://open.spotify.com/album/0VUxmTTE6ka4B6iw56kufZ"
+        "name": "Righeira The 80's Hit Songs",
+        "url": "https://open.spotify.com/album/0kXv5aOToWfQDF31IfM7mm"
       },
       "artists": [
         {
-          "name": "Garbo",
-          "url": "https://open.spotify.com/artist/7klJT9ZfZwUiXaprwIxbso"
+          "name": "Righeira",
+          "url": "https://open.spotify.com/artist/6hfVCgKTJbLM6M18e2z7OI"
         }
       ],
-      "duration_ms": 247465,
-      "name": "Cose Veloci",
-      "url": "https://open.spotify.com/track/18ZdbJMhUcNpXtbk9kTA1B"
+      "duration_ms": 229523,
+      "name": "Innamoratissimo",
+      "url": "https://open.spotify.com/track/6zFbHceSJ23viD2FKoXS06"
     },
     {
       "added_at": "2026-12-11 11:53:30",
@@ -671,22 +687,6 @@
       "duration_ms": 141226,
       "name": "Pafff.. bum!",
       "url": "https://open.spotify.com/track/3rIyt8qnPDXR8GRaWeiVtX"
-    },
-    {
-      "added_at": "2026-12-11 11:53:30",
-      "album": {
-        "name": "Righeira The 80's Hit Songs",
-        "url": "https://open.spotify.com/album/0kXv5aOToWfQDF31IfM7mm"
-      },
-      "artists": [
-        {
-          "name": "Righeira",
-          "url": "https://open.spotify.com/artist/6hfVCgKTJbLM6M18e2z7OI"
-        }
-      ],
-      "duration_ms": 229523,
-      "name": "Innamoratissimo",
-      "url": "https://open.spotify.com/track/6zFbHceSJ23viD2FKoXS06"
     },
     {
       "added_at": "2026-12-11 11:53:30",

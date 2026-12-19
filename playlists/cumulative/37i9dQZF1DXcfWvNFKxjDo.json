@@ -39947,6 +39947,28 @@
     },
     {
       "album": {
+        "name": "Eines Tages (feat. Barbara Thalheim)",
+        "url": "https://open.spotify.com/album/2qDyFaJ06YsnLmNPJPDNiO"
+      },
+      "artists": [
+        {
+          "name": "Robin Schulz",
+          "url": "https://open.spotify.com/artist/3t5xRXzsuZmMDkQzgOX35S"
+        },
+        {
+          "name": "Barbara Thalheim",
+          "url": "https://open.spotify.com/artist/2htngtPi1XmeSCYmM6hQzb"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173057,
+      "name": "Eines Tages (feat. Barbara Thalheim)",
+      "url": "https://open.spotify.com/track/5w4D8guQhXlLYeOJrUNCq6"
+    },
+    {
+      "album": {
         "name": "Eisb\u00e4r",
         "url": "https://open.spotify.com/album/2Fp3YLVybzCvbXuGBKDJwz"
       },
@@ -148569,7 +148591,7 @@
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 168385,
+      "duration_ms": 169882,
       "name": "U Remind Me (Pt. II)",
       "url": "https://open.spotify.com/track/2el6f5fZSb91BjkyrJ0Fl5"
     },
@@ -154418,6 +154440,24 @@
       "duration_ms": 164637,
       "name": "We Got The Love",
       "url": "https://open.spotify.com/track/5DlXVIeKgralYcYojBzhjP"
+    },
+    {
+      "album": {
+        "name": "We Like To Party",
+        "url": "https://open.spotify.com/album/3MolsFiXoKgazBnCjbzFoG"
+      },
+      "artists": [
+        {
+          "name": "Anna Ullrich",
+          "url": "https://open.spotify.com/artist/50KbwRJgMFxSmT50FamuDN"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205721,
+      "name": "We Like To Party",
+      "url": "https://open.spotify.com/track/79cYXQoVfLvFAE65rf86lw"
     },
     {
       "album": {

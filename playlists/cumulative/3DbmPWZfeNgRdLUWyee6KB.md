@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,816 songs - 4 day 10 hr 16 min
+1,821 songs - 4 day 10 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -756,6 +756,7 @@
 | [It's Not A Love Song](https://open.spotify.com/track/2nYU8y9PJSY6eB2KZvUSUK) | [Denny Haze](https://open.spotify.com/artist/4otN1ZekQ3YABzwrSLPsT1) | [It's Not A Love Song](https://open.spotify.com/album/4G15K8x7LWsUsoQMLR7A6V) | 4:09 | 2026-08-24 | 2026-09-20 |
 | [It's Not Easy](https://open.spotify.com/track/03R0J7m4j17qRL7gyrj1zp) | [David Monni](https://open.spotify.com/artist/0yL1F00rnkzQbRlb4FBmRx) | [It's Not Easy](https://open.spotify.com/album/5d5pEwZ6eegnIcW8RAO3ZJ) | 3:52 | 2026-11-07 |  |
 | [It's You](https://open.spotify.com/track/4OSreDxciehHjXiDIecQav) | [McKayla Michelle](https://open.spotify.com/artist/14RIpvHLel1ghkovrPsu6h) | [It's You](https://open.spotify.com/album/6eMmuyv2I41OrR0M7E7qe8) | 2:38 | 2025-12-26 | 2026-01-24 |
+| [Itaca](https://open.spotify.com/track/55VcEhuBJSsvLMkoSUSsSM) | [Antonio Panice](https://open.spotify.com/artist/51CMOjtOwsg5kADL09GHQU) | [Rime Sperse](https://open.spotify.com/album/4PsWnF51AEQgiaFSQMFwhL) | 3:18 | 2026-12-18 |  |
 | [Itaca](https://open.spotify.com/track/0BkmtLxSHmj3UYK28E9ii6) | [Erodoto Project](https://open.spotify.com/artist/0xRMcCIFa30RXvMGpTaDir) | [Stories: Lands, Men and Gods](https://open.spotify.com/album/28lSO60QhDMkpAaRWJDjme) | 2:26 | 2023-04-20 | 2025-11-29 |
 | [Ithaca](https://open.spotify.com/track/1vAACesNNPk8WAv26SmVUf) | [South August](https://open.spotify.com/artist/0xIi0tD6QNXv9Oq0lEw2Bl) | [Itching Through the Permafrost](https://open.spotify.com/album/21aFPA1VXrE7OtKVCBNPyY) | 3:07 | 2026-01-19 | 2026-02-20 |
 | [Iza Bella](https://open.spotify.com/track/2m33TemOMBEDzRpw1TsLhd) | [The Marica Frequency](https://open.spotify.com/artist/0s9He55onisVMQR4FVMWm0) | [Haze](https://open.spotify.com/album/0UWOt7EEXl2rOz7YPynmmn) | 3:24 | 2026-04-25 | 2026-06-05 |
@@ -988,6 +989,7 @@
 | [Midnight Train](https://open.spotify.com/track/75ndxPSgPcezSP8xz2UuSb) | [RayOrbit](https://open.spotify.com/artist/1kG8I34nBNWoXtkp53JdT2) | [Midnight Train](https://open.spotify.com/album/6ia67fR6ixurUa0oysyGXn) | 4:50 | 2026-03-01 | 2026-03-25 |
 | [Might As Well](https://open.spotify.com/track/5RG0bjdZ3mGsuammzTobwS) | [Lucy Blu](https://open.spotify.com/artist/0zEgohBueDJpD4E4nz8sp1) | [Might As Well](https://open.spotify.com/album/4ZJtK4TIQk23LzdJC8NNpJ) | 3:42 | 2026-07-04 | 2026-08-10 |
 | [MIGHT BE](https://open.spotify.com/track/3pzikv3e84YM3hZxqm4Rhw) | [Michael Paul Binz](https://open.spotify.com/artist/5O2KNKnPVqW5RcOwOvPCRl) | [LET ME BE](https://open.spotify.com/album/580qg1xelP5QfdPFDvJacY) | 2:49 | 2026-03-11 | 2026-04-12 |
+| [Mighty God](https://open.spotify.com/track/4dV7incYzwxjkF0bNZwwof) | [Sotom Beals](https://open.spotify.com/artist/6QVhJaJhSInMO4s4Fj9H9F) | [Mighty God](https://open.spotify.com/album/6lNzJd1Wsmw6O4KpMjVAtw) | 5:27 | 2026-12-18 |  |
 | [Milenios de Amor](https://open.spotify.com/track/5SKERroWJAtPprqyweRjuO) | [Sebastián Emilio Alvarez Parafita](https://open.spotify.com/artist/2eNK11WGWZMF8rCVjxwh3j) | [¿A dónde irá el amor?](https://open.spotify.com/album/70mPEYs6WVlLBIDXtP4m0R) | 3:28 | 2025-12-09 | 2026-01-05 |
 | [Milestones](https://open.spotify.com/track/5V5qXouUYJzfuiZoT9FmNN) | [Ryan woollard](https://open.spotify.com/artist/05GAeBHIoOtFhm6Or5d8kF) | [Milestones](https://open.spotify.com/album/2Zny4qnmZmJMx2T7YfCA30) | 4:56 | 2026-04-11 | 2026-05-14 |
 | [Minding My Business](https://open.spotify.com/track/1AYKrxVWjGxkUdcOxadqzw) | [CallMeWhoElse](https://open.spotify.com/artist/3sLFnlQ8XFsPNqZ2ly2cCo) | [Minding My Business](https://open.spotify.com/album/5XZYS9zWdncFogtSThtheL) | 1:39 | 2026-06-02 | 2026-07-03 |
@@ -1554,6 +1556,7 @@
 | [The ritual sound of silence](https://open.spotify.com/track/0RJ2p6teIbZtKbj2y4e2Bg) | [ANNAPURNA](https://open.spotify.com/artist/024P13nvZpteU80GYonzzQ) | [Vitanova](https://open.spotify.com/album/4Q974cR2eM18ZwOEDFlBDL) | 4:07 | 2026-07-13 | 2026-08-10 |
 | [THE ROAR](https://open.spotify.com/track/6Xv112AXvwY5Mo5dzvVSLS) | [OTA3D3](https://open.spotify.com/artist/7zTt9AcgJTtOgkIjs45qnp) | [THE ROAR](https://open.spotify.com/album/1dR1Jr4m8CYfA6G4XFwj2t) | 3:23 | 2026-03-09 | 2026-04-12 |
 | [The Shadow](https://open.spotify.com/track/1mcneLdPg8ossSX5Mu8Epz) | [Burnt Log](https://open.spotify.com/artist/7q1PrhTwEgtU72kJ3g7qdC), [Pain in the Yeahs](https://open.spotify.com/artist/2h3u3wJ0xRr93FoibwB3hd) | [The Shadow](https://open.spotify.com/album/5PiWNYUNyiCqNZ7WVJxaXQ) | 3:16 | 2026-07-18 | 2026-08-30 |
+| [The Things You Don't Say](https://open.spotify.com/track/5jgM7xqUxgqkw1vTLyAFwn) | [McKayla Michelle](https://open.spotify.com/artist/14RIpvHLel1ghkovrPsu6h) | [The Things You Don't Say](https://open.spotify.com/album/1toh8XZjOXgBuMVbMlkHQw) | 3:38 | 2026-12-18 |  |
 | [The True Meaning of Christmas Time](https://open.spotify.com/track/1ghb8yg6QDsCucqXz9GTqA) | [Alexander Joseph](https://open.spotify.com/artist/6mKG3qBCVYOgF6UcpWQnPw) | [The True Meaning of Christmas Time](https://open.spotify.com/album/0W8buLReXH9clpdJKMkpiD) | 3:10 | 2026-12-05 |  |
 | [The Voiceless](https://open.spotify.com/track/0vbPyXsxrJqxuj6AjiXKaF) | [Purple Microdot](https://open.spotify.com/artist/7a8uvG9bm2pkf2BeVpJiB4) | [The Voiceless](https://open.spotify.com/album/4Lq6CpG2nc0wFg6zRXxr4S) | 1:59 | 2026-01-02 | 2026-02-03 |
 | [The Whistleblower](https://open.spotify.com/track/3tjz79WyUdxsnt3RvGsbdh) | [Philip Morgan Lewis](https://open.spotify.com/artist/6dttJ9KPpPk9qoo8mEWkR5) | [Under The East End Sky](https://open.spotify.com/album/7a3Bw6t0OBpaH6NNya0wnD) | 3:37 | 2025-12-23 | 2026-01-24 |
@@ -1590,6 +1593,7 @@
 | [Timewasters](https://open.spotify.com/track/56G3Tk04fSDDi4foq9PGvX) | [Worldview](https://open.spotify.com/artist/53AOSoE3dHnIV5IO2F1A0J) | [Timewasters](https://open.spotify.com/album/60UHrTyIUWd2vJGCJzhkao) | 3:50 | 2026-10-20 | 2026-12-04 |
 | [Tita](https://open.spotify.com/track/3szBoeI0YAihQVqTI70Dgz) | [Last Song Bea](https://open.spotify.com/artist/4EMwMsHZTGFZSE4Mxl3dhV) | [Tita](https://open.spotify.com/album/27TYK7VqoPwcGZFhU880y7) | 5:08 | 2026-05-19 | 2026-07-03 |
 | [To Love And Be Loved](https://open.spotify.com/track/5KJgyTaeYJ29Jj5To4gGLJ) | [Kirsten McCormick](https://open.spotify.com/artist/5aVcXf0H7xVRjipXnldgi8) | [Loving Well and Badly](https://open.spotify.com/album/4kT4HzepPBPjrbVm7vIFDU) | 4:53 | 2026-12-01 |  |
+| [To What Is Gone](https://open.spotify.com/track/0Rud6OSBuc1jOPL9UPf9Pl) | [M+P+G=1](https://open.spotify.com/artist/2JGOZ5vT5RbnpaktBV4wQH) | [Around The Corner](https://open.spotify.com/album/6QdDZbnY03ttz40oaSrZk0) | 3:25 | 2026-12-18 |  |
 | [Todo va a salir bien](https://open.spotify.com/track/6VZzhC7afhXcilHde5w6BG) | [LuzAzuL](https://open.spotify.com/artist/0zQiZWTwq8iqanSdpFSi5I) | [Todo va a salir bien](https://open.spotify.com/album/2XUEtNtVxkcSZMwefZfJrz) | 3:15 | 2026-12-10 |  |
 | [Together Forever](https://open.spotify.com/track/52iZ8XgcPT09O8zs4KZz48) | [Distortion Peak](https://open.spotify.com/artist/7f6wI2Pt4JIYxcvjwyfCix) | [Together Forever](https://open.spotify.com/album/6rRWrGfD2j9MsJIIYwlRCR) | 2:45 | 2026-08-08 | 2026-09-17 |
 | [Tokyo City](https://open.spotify.com/track/7hWRBBTkJQRQEKA3sdVArg) | [The OMOMURO's](https://open.spotify.com/artist/7g4BuqT0XyynpFi1g9WyJV) | [Tokyo City](https://open.spotify.com/album/0OniCpsKsW4a41bQeDhnmY) | 3:48 | 2026-12-17 |  |
@@ -1702,6 +1706,7 @@
 | [wasn't sure why \- demo](https://open.spotify.com/track/0ZniB7IHEuKlNjbVaZjLBg) | [RINNIE](https://open.spotify.com/artist/2d6vYkXPElcFB8XVtt1eI3) | [unforeseen \(live demo EP\)](https://open.spotify.com/album/1sFI8YCtrMhXMTTQqybUjR) | 4:07 | 2026-09-28 | 2026-11-12 |
 | [Wasted](https://open.spotify.com/track/0TiJ38Y29vd3RiOFzjUM44) | [Church of Elder](https://open.spotify.com/artist/6k5TPRqgd3Hvi0to5s05gQ) | [Wasted](https://open.spotify.com/album/1DD2XZIV8cYiMhF1rMbyC9) | 3:52 | 2026-04-06 | 2026-05-03 |
 | [Wasted](https://open.spotify.com/track/7bMFnhweGI4LXrdeqgPQHX) | [Ludwig Jonsson](https://open.spotify.com/artist/6pWJeM6v6cLKjblDNWYNdx) | [Wasted](https://open.spotify.com/album/5lMCclH2lhpNpLABYIsNnK) | 3:42 | 2026-05-26 | 2026-07-03 |
+| [Wasted Opportunity](https://open.spotify.com/track/3oKChyT4jveN3nCmqP1F2a) | [Slim Loris](https://open.spotify.com/artist/4i1M26n7NN5vINKv3VfuHu) | [Slim Loris](https://open.spotify.com/album/2T8J5nYDNsaLIdIZdZ6KMf) | 3:48 | 2026-12-18 |  |
 | [Way Down in the Hole](https://open.spotify.com/track/3Gy312YZVCRt5WBLcY5pnS) | [VKB Band](https://open.spotify.com/artist/4z5Gn36zfWAKYW3jut0Pop) | [Way Down in the Hole](https://open.spotify.com/album/1AZQBllm4mi3dLzLpSzxkt) | 3:53 | 2026-02-17 | 2026-03-25 |
 | [Way She Goes](https://open.spotify.com/track/6RxRMnvwRMrygN4baCLMKb) | [KAY BRETTE](https://open.spotify.com/artist/5upymWMVUM7pZ2XvrUDyZo) | [Way She Goes](https://open.spotify.com/album/2Kc0j3Pq0ydAw6VlWU1GTK) | 3:31 | 2025-12-15 | 2026-01-15 |
 | [Wayfaring stranger](https://open.spotify.com/track/5mxDs8Vh2Ho262f5OF6IF3) | [Juan El Grande](https://open.spotify.com/artist/1EKGn7PcgUA19OXlhZ7xgS) | [Wayfaring stranger](https://open.spotify.com/album/1x5z1sFMbEzJ6LVrBaDU1B) | 3:38 | 2026-03-08 | 2026-04-12 |

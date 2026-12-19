@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,347 likes - 159 songs - 9 hr 29 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,347 likes - 164 songs - 9 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -167,5 +167,10 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 157 | [Timelaps](https://open.spotify.com/track/5PYU6j7op28iiGZWhYOAzv) | [DOXAN](https://open.spotify.com/artist/5X246ObvluQlKKfjS2nZVJ) | [Timelaps](https://open.spotify.com/album/2kf64gZrr57bmI30zFv2XP) | 5:24 |
 | 158 | [Tokyo City](https://open.spotify.com/track/7hWRBBTkJQRQEKA3sdVArg) | [The OMOMURO's](https://open.spotify.com/artist/7g4BuqT0XyynpFi1g9WyJV) | [Tokyo City](https://open.spotify.com/album/0OniCpsKsW4a41bQeDhnmY) | 3:48 |
 | 159 | [CANVAS \- Piano & Strings Version](https://open.spotify.com/track/6hOR83PJN3mFTVVoxwZ314) | [Derek Brumby](https://open.spotify.com/artist/6h2OCVuZZaDlftHgLbFYP6) | [CANVAS \(Piano & Strings Version\)](https://open.spotify.com/album/0O6C7wUN5oyRPaHUaResvK) | 3:50 |
+| 160 | [Mighty God](https://open.spotify.com/track/4dV7incYzwxjkF0bNZwwof) | [Sotom Beals](https://open.spotify.com/artist/6QVhJaJhSInMO4s4Fj9H9F) | [Mighty God](https://open.spotify.com/album/6lNzJd1Wsmw6O4KpMjVAtw) | 5:27 |
+| 161 | [Itaca](https://open.spotify.com/track/55VcEhuBJSsvLMkoSUSsSM) | [Antonio Panice](https://open.spotify.com/artist/51CMOjtOwsg5kADL09GHQU) | [Rime Sperse](https://open.spotify.com/album/4PsWnF51AEQgiaFSQMFwhL) | 3:18 |
+| 162 | [To What Is Gone](https://open.spotify.com/track/0Rud6OSBuc1jOPL9UPf9Pl) | [M+P+G=1](https://open.spotify.com/artist/2JGOZ5vT5RbnpaktBV4wQH) | [Around The Corner](https://open.spotify.com/album/6QdDZbnY03ttz40oaSrZk0) | 3:25 |
+| 163 | [The Things You Don't Say](https://open.spotify.com/track/5jgM7xqUxgqkw1vTLyAFwn) | [McKayla Michelle](https://open.spotify.com/artist/14RIpvHLel1ghkovrPsu6h) | [The Things You Don't Say](https://open.spotify.com/album/1toh8XZjOXgBuMVbMlkHQw) | 3:38 |
+| 164 | [Wasted Opportunity](https://open.spotify.com/track/3oKChyT4jveN3nCmqP1F2a) | [Slim Loris](https://open.spotify.com/artist/4i1M26n7NN5vINKv3VfuHu) | [Slim Loris](https://open.spotify.com/album/2T8J5nYDNsaLIdIZdZ6KMf) | 3:48 |
 
-Snapshot ID: `AAAaf+e3DRVH+MwNpEQQxSrVyCfXmc8a`
+Snapshot ID: `AAAahNGZM6RyXWpRnd5z6ACbNw5tFq3W`

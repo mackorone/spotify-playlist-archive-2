@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-27",
-  "description": "Aquele som que \u00e9 pura brisa. \ud83c\udf43 Foto: Teto",
+  "description": "Aquele som que \u00e9 pura brisa. \ud83c\udf43 Foto: Maui",
   "name": "brisa",
   "tracks": [
     {
@@ -1730,7 +1730,7 @@
       ],
       "date_added": "2024-08-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 205672,
       "name": "Cairo",
       "url": "https://open.spotify.com/track/6wpqAxnc59HZ4WbdPzLjam"
@@ -2141,6 +2141,28 @@
     },
     {
       "album": {
+        "name": "Chegou o Ver\u00e3o",
+        "url": "https://open.spotify.com/album/5rnqd30RrT8Td1eLFJRvLG"
+      },
+      "artists": [
+        {
+          "name": "Voraz",
+          "url": "https://open.spotify.com/artist/54emVun9PakI9opV4aT5Jb"
+        },
+        {
+          "name": "Tx\u00e9llo",
+          "url": "https://open.spotify.com/artist/4VS0ojdhDJZt9DDTyjZDKU"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161216,
+      "name": "Chegou o Ver\u00e3o",
+      "url": "https://open.spotify.com/track/1p0TdLdru1xTm2XsQBRxzh"
+    },
+    {
+      "album": {
         "name": "Ch\u00e1",
         "url": "https://open.spotify.com/album/40T8klDCDKX48Pe59gZD3Y"
       },
@@ -2454,7 +2476,7 @@
       ],
       "date_added": "2022-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 182933,
       "name": "CULPADO",
       "url": "https://open.spotify.com/track/0rj4xjLTzUui03rlljrYfN"
@@ -6303,6 +6325,32 @@
     },
     {
       "album": {
+        "name": "Me Lambuza",
+        "url": "https://open.spotify.com/album/36JyRntWIUUFRegvNWav8N"
+      },
+      "artists": [
+        {
+          "name": "Bixarte",
+          "url": "https://open.spotify.com/artist/3Fpst9Ng2gdZjD0xfIla3o"
+        },
+        {
+          "name": "Cuper",
+          "url": "https://open.spotify.com/artist/5nxSXjNaqM5nInGmULlfpG"
+        },
+        {
+          "name": "\u00c9oCROSSS",
+          "url": "https://open.spotify.com/artist/48wUBdaDEv211RQW2OU9S0"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138823,
+      "name": "Me Lambuza",
+      "url": "https://open.spotify.com/track/6LiaxE7yvTeFgYq7QsNMcU"
+    },
+    {
+      "album": {
         "name": "Medida Certa",
         "url": "https://open.spotify.com/album/4QptkBkKgK640CMy4kaivu"
       },
@@ -7946,7 +7994,7 @@
       ],
       "date_added": "2025-01-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 178795,
       "name": "Onda (Cita\u00e7\u00e3o A onda)",
       "url": "https://open.spotify.com/track/629TanzHDvm1G2Z9VQsEgE"
@@ -9732,7 +9780,7 @@
       ],
       "date_added": "2025-04-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 186486,
       "name": "Quem sabe?",
       "url": "https://open.spotify.com/track/5HPvLVF78LE2OD8fboFDo1"
@@ -11120,6 +11168,28 @@
       "duration_ms": 129780,
       "name": "Soul Sol",
       "url": "https://open.spotify.com/track/3xWhGkuEcvB1LCb000rAe5"
+    },
+    {
+      "album": {
+        "name": "SoulTrem & SempreQueTuQuiser",
+        "url": "https://open.spotify.com/album/2niIJCO6M3V7adSZAZJNYD"
+      },
+      "artists": [
+        {
+          "name": "Maui",
+          "url": "https://open.spotify.com/artist/36KguyRusb89rBTNnL32ed"
+        },
+        {
+          "name": "Duda Raupp",
+          "url": "https://open.spotify.com/artist/1TblNIhFNuu2fTJbTp6rDp"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213461,
+      "name": "Soul Trem",
+      "url": "https://open.spotify.com/track/2vXMK4ofjXOJMTOCJIuhHq"
     },
     {
       "album": {

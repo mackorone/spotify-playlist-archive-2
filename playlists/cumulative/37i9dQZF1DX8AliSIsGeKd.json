@@ -17783,6 +17783,24 @@
     },
     {
       "album": {
+        "name": "Boggie Boggie EP",
+        "url": "https://open.spotify.com/album/5gnR6cNhRp0ErHLb473dIl"
+      },
+      "artists": [
+        {
+          "name": "Pako Ramirez",
+          "url": "https://open.spotify.com/artist/1Yk3A7cwqCkruY0cn497AU"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180923,
+      "name": "Boggie Boggie",
+      "url": "https://open.spotify.com/track/1Q6r9jPEMRUNZVcenYKHh0"
+    },
+    {
+      "album": {
         "name": "Boheme EP",
         "url": "https://open.spotify.com/album/4HSqVO5I1y6gkffcmiVEqX"
       },
@@ -27972,6 +27990,24 @@
       "duration_ms": 239000,
       "name": "CONTROL",
       "url": "https://open.spotify.com/track/2Kwdw6BD60UGjrYQxeFhbM"
+    },
+    {
+      "album": {
+        "name": "Control",
+        "url": "https://open.spotify.com/album/54ictepCxGdqRSnIAnix0x"
+      },
+      "artists": [
+        {
+          "name": "THISO",
+          "url": "https://open.spotify.com/artist/5EfxH7IbMythnXm9REuSyr"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212011,
+      "name": "Control",
+      "url": "https://open.spotify.com/track/2vCE5oYB2lBY5EQugsFdUL"
     },
     {
       "album": {
@@ -47524,7 +47560,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 307384,
       "name": "Feel the Tension",
       "url": "https://open.spotify.com/track/38tuH5zb9Ts2CeWHx8WyXt"
@@ -145117,60 +145153,6 @@
     },
     {
       "album": {
-        "name": "Boggie Boggie EP",
-        "url": "https://open.spotify.com/album/5gnR6cNhRp0ErHLb473dIl"
-      },
-      "artists": [
-        {
-          "name": "Pako Ramirez",
-          "url": "https://open.spotify.com/artist/1Yk3A7cwqCkruY0cn497AU"
-        }
-      ],
-      "date_added": "2026-12-17",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 1",
-      "url": "https://open.spotify.com/track/1Q6r9jPEMRUNZVcenYKHh0"
-    },
-    {
-      "album": {
-        "name": "Control",
-        "url": "https://open.spotify.com/album/54ictepCxGdqRSnIAnix0x"
-      },
-      "artists": [
-        {
-          "name": "THISO",
-          "url": "https://open.spotify.com/artist/5EfxH7IbMythnXm9REuSyr"
-        }
-      ],
-      "date_added": "2026-12-17",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 1",
-      "url": "https://open.spotify.com/track/2vCE5oYB2lBY5EQugsFdUL"
-    },
-    {
-      "album": {
-        "name": "love (sic), you wanted to know",
-        "url": "https://open.spotify.com/album/7yIYgdtyhWDY49Ki3JQYtl"
-      },
-      "artists": [
-        {
-          "name": "warner case",
-          "url": "https://open.spotify.com/artist/106OuakzOxxbXTuigEEf01"
-        }
-      ],
-      "date_added": "2026-12-17",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 1",
-      "url": "https://open.spotify.com/track/2hdrcGq0zLg3KnXETGmUnc"
-    },
-    {
-      "album": {
         "name": "Wet EP",
         "url": "https://open.spotify.com/album/0L1x5Qg0KtmgSQtMUbk9sc"
       },
@@ -160070,6 +160052,24 @@
       "duration_ms": 268461,
       "name": "You Want This",
       "url": "https://open.spotify.com/track/22bTukupwvCWePqS9aGhTb"
+    },
+    {
+      "album": {
+        "name": "love (sic), you wanted to know",
+        "url": "https://open.spotify.com/album/7yIYgdtyhWDY49Ki3JQYtl"
+      },
+      "artists": [
+        {
+          "name": "warner case",
+          "url": "https://open.spotify.com/artist/106OuakzOxxbXTuigEEf01"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231219,
+      "name": "you wanted to know",
+      "url": "https://open.spotify.com/track/2hdrcGq0zLg3KnXETGmUnc"
     },
     {
       "album": {

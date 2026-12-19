@@ -1,28 +1,60 @@
 {
-  "description": "\u65b0\u6b4c\u4e0d\u53ea\u7528\u807d\u7684\uff0c\u9084\u8981\u7528\u770b\u7684\uff01\u6700\u65b0\u83ef\u8a9e MV \u4e00\u6b21\u6536\u597d\uff0c\u73fe\u5728\u5c31\u770b\u8d77\u4f86\uff01Cover: \u9811\u7ae5Mj116",
-  "num_followers": 140760,
+  "description": "\u6700\u65b0\u83ef\u8a9e MV \u4e00\u6b21\u6536\u597d\uff0c\u73fe\u5728\u5c31\u770b\u8d77\u4f86\uff01Cover: \u6211\u662f\u6a5f\u8eca\u5c11\u5973 I'mdifficult",
+  "num_followers": 140753,
   "original_name": "\u9ad8\u4eba\u6c23MV",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAL1OaBAnkWr7gLsnKbH1YVZFhRG7",
+  "snapshot_id": "AAAAABcxsOuB26o3POuH6puw54A/CpkE",
   "tracks": [
     {
-      "added_at": "2026-11-27 08:00:16",
+      "added_at": "2026-12-18 08:00:29",
       "album": {
-        "name": "\u5927\u684c\u5b50",
-        "url": "https://open.spotify.com/album/4BQQJ2lcTepU2KM4FX9XZq"
+        "name": "Fighter",
+        "url": "https://open.spotify.com/album/0rOPRAZVuKBlpDEBU10KV2"
       },
       "artists": [
         {
-          "name": "\u9811\u7ae5Mj116",
-          "url": "https://open.spotify.com/artist/7aMQdNM05rPkcHS1ethHUx"
+          "name": "\u6211\u662f\u6a5f\u8eca\u5c11\u5973",
+          "url": "https://open.spotify.com/artist/00RNgtcAow7k32rk5KiUcl"
         }
       ],
-      "duration_ms": 205476,
-      "name": "\u5927\u684c\u5b50",
-      "url": "https://open.spotify.com/track/0zZSlAshdpVI71ZeeQsQUF"
+      "duration_ms": 235242,
+      "name": "\u8ca1\u5bcc",
+      "url": "https://open.spotify.com/track/1xBPrM50OhOasqKHyotaOV"
+    },
+    {
+      "added_at": "2026-12-18 08:00:29",
+      "album": {
+        "name": "LOVE WEI BACK Vol.3",
+        "url": "https://open.spotify.com/album/6OJHGseoVjZNtSWyxJ9omH"
+      },
+      "artists": [
+        {
+          "name": "WeiBird",
+          "url": "https://open.spotify.com/artist/7y3HnWCFEvWj4KM9GFSkiX"
+        }
+      ],
+      "duration_ms": 234460,
+      "name": "\u6beb\u7121\u4ee3\u50f9\u5531\u6211\u81ea\u5df1\u7684\u6b4c",
+      "url": "https://open.spotify.com/track/1t6jCMUW0qHwc63UFTB89I"
+    },
+    {
+      "added_at": "2026-12-18 08:00:29",
+      "album": {
+        "name": "\u4f60\u60f3\u8981\u7684",
+        "url": "https://open.spotify.com/album/1eR4HsOfs4EPbROg7JuICu"
+      },
+      "artists": [
+        {
+          "name": "\u963f\u862d AC",
+          "url": "https://open.spotify.com/artist/4rmyrkHJMMD1i00eFs5jem"
+        }
+      ],
+      "duration_ms": 193431,
+      "name": "\u8f15\u60b2\u5287",
+      "url": "https://open.spotify.com/track/7ljTVxPBAA9vxQhYqsuPdG"
     },
     {
       "added_at": "2026-10-08 16:00:08",
@@ -55,38 +87,6 @@
       "duration_ms": 286132,
       "name": "\u5728\u9019\u88e1\u7b49\u4f60",
       "url": "https://open.spotify.com/track/7pgeLYJOrqYhgDhtNj3gqm"
-    },
-    {
-      "added_at": "2026-10-08 16:00:08",
-      "album": {
-        "name": "\u4e00\u500b\u4eba",
-        "url": "https://open.spotify.com/album/3GuEwEqnG9TilL1MDYmxlb"
-      },
-      "artists": [
-        {
-          "name": "A-Lin",
-          "url": "https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a"
-        }
-      ],
-      "duration_ms": 298322,
-      "name": "\u4e00\u500b\u4eba",
-      "url": "https://open.spotify.com/track/5Vxi8yyujUP3tw8hfR6abp"
-    },
-    {
-      "added_at": "2026-11-27 08:00:16",
-      "album": {
-        "name": "\u592a\u967d\u4e4b\u5b50",
-        "url": "https://open.spotify.com/album/4dMIYhrKin0DcYPyHTYFdN"
-      },
-      "artists": [
-        {
-          "name": "Jay Chou",
-          "url": "https://open.spotify.com/artist/2elBjNSdBE2Y3f0j1mjrql"
-        }
-      ],
-      "duration_ms": 238361,
-      "name": "\u6e58\u5973\u591a\u60c5",
-      "url": "https://open.spotify.com/track/5YUQbuyl3jrunVHO2yMyMj"
     },
     {
       "added_at": "2026-11-27 08:00:16",
@@ -179,6 +179,22 @@
     {
       "added_at": "2026-11-27 08:00:16",
       "album": {
+        "name": "\u5927\u684c\u5b50",
+        "url": "https://open.spotify.com/album/4BQQJ2lcTepU2KM4FX9XZq"
+      },
+      "artists": [
+        {
+          "name": "\u9811\u7ae5Mj116",
+          "url": "https://open.spotify.com/artist/7aMQdNM05rPkcHS1ethHUx"
+        }
+      ],
+      "duration_ms": 205476,
+      "name": "\u5927\u684c\u5b50",
+      "url": "https://open.spotify.com/track/0zZSlAshdpVI71ZeeQsQUF"
+    },
+    {
+      "added_at": "2026-11-27 08:00:16",
+      "album": {
         "name": "\u4e00\u53bb\u4e0d\u8fd4 (\u96fb\u5f71\u300a\u9ed1\u6f6e\u300b\u4e3b\u984c\u66f2)",
         "url": "https://open.spotify.com/album/4lvaWbRK5UwWHmKDP7XsQr"
       },
@@ -195,22 +211,6 @@
       "duration_ms": 246686,
       "name": "\u4e00\u53bb\u4e0d\u8fd4 - \u96fb\u5f71\u300a\u9ed1\u6f6e\u300b\u4e3b\u984c\u66f2",
       "url": "https://open.spotify.com/track/4dOmbLu4Dy36HlZKU77qFS"
-    },
-    {
-      "added_at": "2026-10-08 16:00:08",
-      "album": {
-        "name": "\u7e5e\u8def",
-        "url": "https://open.spotify.com/album/7LEQYEoBYvnlsoos9STleJ"
-      },
-      "artists": [
-        {
-          "name": "A-Lin",
-          "url": "https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a"
-        }
-      ],
-      "duration_ms": 276253,
-      "name": "\u7e5e\u8def",
-      "url": "https://open.spotify.com/track/38RcCZ3geLYeYMzxTF1tpg"
     },
     {
       "added_at": "2026-11-27 08:00:16",
@@ -279,22 +279,6 @@
     {
       "added_at": "2026-10-08 16:00:08",
       "album": {
-        "name": "\u5e78\u798f\u5728\u6b4c\u5531 (\u96fb\u5f71\u300a\u967d\u5149\u5973\u5b50\u5408\u5531\u5718\u300b\u5e78\u798f\u7248\u4e3b\u984c\u66f2)",
-        "url": "https://open.spotify.com/album/4NinJjUJ7jqP3zu2PSBovX"
-      },
-      "artists": [
-        {
-          "name": "A-Lin",
-          "url": "https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a"
-        }
-      ],
-      "duration_ms": 279923,
-      "name": "\u5e78\u798f\u5728\u6b4c\u5531 - \u96fb\u5f71\u300a\u967d\u5149\u5973\u5b50\u5408\u5531\u5718\u300b\u5e78\u798f\u7248\u4e3b\u984c\u66f2",
-      "url": "https://open.spotify.com/track/3VHi5bCUek6XdiDmqqrirs"
-    },
-    {
-      "added_at": "2026-10-08 16:00:08",
-      "album": {
         "name": "Love Me Again",
         "url": "https://open.spotify.com/album/2Ui78PqChH0aFRBOfmxsSv"
       },
@@ -307,6 +291,46 @@
       "duration_ms": 214426,
       "name": "Love Me Again",
       "url": "https://open.spotify.com/track/5qmJIlMbH22MJjlEjlFAPX"
+    },
+    {
+      "added_at": "2026-12-18 08:00:29",
+      "album": {
+        "name": "\u958b\u8eca\u97f3\u6a02",
+        "url": "https://open.spotify.com/album/4gnfbDqI6ma8UVz8smOG0O"
+      },
+      "artists": [
+        {
+          "name": "\u8607\u88d4\u975e",
+          "url": "https://open.spotify.com/artist/6CRSvuMviai5Vchp57cMg5"
+        },
+        {
+          "name": "Yosebe",
+          "url": "https://open.spotify.com/artist/4UaaMRWrMZQoxALdzgy8kP"
+        }
+      ],
+      "duration_ms": 135937,
+      "name": "\u958b\u8eca\u97f3\u6a02",
+      "url": "https://open.spotify.com/track/2WnOLP5b6PHU4APnC9RBAZ"
+    },
+    {
+      "added_at": "2026-12-18 08:00:29",
+      "album": {
+        "name": "\u96fb\u68af\u97f3\u6a02",
+        "url": "https://open.spotify.com/album/6YnFfAfJxzeMZhlXOG6x44"
+      },
+      "artists": [
+        {
+          "name": "\u8607\u88d4\u975e",
+          "url": "https://open.spotify.com/artist/6CRSvuMviai5Vchp57cMg5"
+        },
+        {
+          "name": "Soby",
+          "url": "https://open.spotify.com/artist/1XAvoXmSaZ203RbTiGzfmI"
+        }
+      ],
+      "duration_ms": 140487,
+      "name": "\u96fb\u68af\u97f3\u6a02",
+      "url": "https://open.spotify.com/track/5VN7R4DxEfLGDIdvl67Skz"
     },
     {
       "added_at": "2026-10-08 16:00:08",
@@ -1219,22 +1243,6 @@
       "duration_ms": 124800,
       "name": "scuba diving",
       "url": "https://open.spotify.com/track/4vHtTlW8yvweqJxTvJwtsf"
-    },
-    {
-      "added_at": "2026-11-20 08:00:07",
-      "album": {
-        "name": "\u91cd\u555f (\u539f\u5275\u5f71\u96c6\u300a\u91cd\u751f\u5bc6\u78bc\u300b\u4e3b\u984c\u66f2)",
-        "url": "https://open.spotify.com/album/0otnQbEq5tG4kvnp0TNvl5"
-      },
-      "artists": [
-        {
-          "name": "WeiBird",
-          "url": "https://open.spotify.com/artist/7y3HnWCFEvWj4KM9GFSkiX"
-        }
-      ],
-      "duration_ms": 180155,
-      "name": "\u91cd\u555f - \u539f\u5275\u5f71\u96c6\u300a\u91cd\u751f\u5bc6\u78bc\u300b\u4e3b\u984c\u66f2",
-      "url": "https://open.spotify.com/track/22hBu3qXJq6uEUrQFsH6rs"
     },
     {
       "added_at": "2026-10-08 16:00:08",

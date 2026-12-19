@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFGqQaoBGw8hI.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/1253lWxXfmfZeT2vRLhBUq">Elton John</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,968 likes - 634 songs - 1 day 20 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,967 likes - 634 songs - 1 day 20 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -255,8 +255,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFGqQaoBGw8hI.md) - [plain]
 | 245 | [Your Song](https://open.spotify.com/track/59iLJ96lpFkECWmIQQiLVU) | [Isla Bell](https://open.spotify.com/artist/0W4zTvt8vI2WqTHuDluYth) | [Keyside](https://open.spotify.com/album/49IFyAZfe4AgHNpxcZjBsF) | 4:25 |
 | 246 | [Dream \# 3](https://open.spotify.com/track/7cnCGtAN2cNPanepvsfW0G) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [The Diving Board \(Deluxe Version\)](https://open.spotify.com/album/6NhOx6UV8nYDgrzPquDFLh) | 1:36 |
 | 247 | [Before](https://open.spotify.com/track/1Rm3auGZYJE8Rk1DXc6X9g) | [The Legendary Smooth B](https://open.spotify.com/artist/7bZcX8i1Agw7PYNh9u1qNc), [Outlawz](https://open.spotify.com/artist/2jp3Fk52x0HbymU0lNYbSC) | [Before](https://open.spotify.com/album/6u7LI5lUTIAaGijPllpDpS) | 3:21 |
-| 248 | [Phoenix](https://open.spotify.com/track/7hZgVPoWLQ6wicIT2iD3Zv) | [Elton John vs Pnau](https://open.spotify.com/artist/5cwANc87RyiNKHM46y1nPf) | [Good Morning To The Night](https://open.spotify.com/album/20tf6bNLQKKxb6lFxVOVuL) | 3:29 |
-| 249 | [Pinky \- Remastered 1995](https://open.spotify.com/track/6IPDeuzjnlKUfxDwJUHrzD) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [Caribou \(Remastered 1995\)](https://open.spotify.com/album/2R5dzEQT6MDsnwiZSpWgqC) | 3:54 |
+| 248 | [Pinky \- Remastered 1995](https://open.spotify.com/track/6IPDeuzjnlKUfxDwJUHrzD) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [Caribou \(Remastered 1995\)](https://open.spotify.com/album/2R5dzEQT6MDsnwiZSpWgqC) | 3:54 |
+| 249 | [Phoenix](https://open.spotify.com/track/7hZgVPoWLQ6wicIT2iD3Zv) | [Elton John vs Pnau](https://open.spotify.com/artist/5cwANc87RyiNKHM46y1nPf) | [Good Morning To The Night](https://open.spotify.com/album/20tf6bNLQKKxb6lFxVOVuL) | 3:29 |
 | 250 | [I'm Going To Be A Teenage Idol](https://open.spotify.com/track/6bZ4nYreRpdPikggxXbzc6) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [Don't Shoot Me I'm Only The Piano Player](https://open.spotify.com/album/1reJ8DttK5EGwdyf7y9FBR) | 3:55 |
 | 251 | [One More Arrow](https://open.spotify.com/track/06TZGqGlFbXRapJ60wfswv) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [Too Low For Zero](https://open.spotify.com/album/0OmYuz9hwn1XoqmDaU0yJ7) | 3:47 |
 | 252 | [Cry To Heaven](https://open.spotify.com/track/6XOoAqdkeebLjIy2b8zTvG) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [Ice On Fire](https://open.spotify.com/album/0xuxPr53iRlhWCu7QqHH24) | 4:16 |
@@ -487,8 +487,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFGqQaoBGw8hI.md) - [plain]
 | 477 | [The Wide\-Eyed And Laughing](https://open.spotify.com/track/6TBDAzlg1zkTRH2NDutTqN) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [Blue Moves](https://open.spotify.com/album/0XsM7TdicJh19osmKPUoR2) | 3:27 |
 | 478 | [Queen Of Cities \- From "The Road To El Dorado" Soundtrack](https://open.spotify.com/track/72O82V1EopNTdV2X7kRsHb) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [The Road To El Dorado \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5GAGfiaxn35fhwQlBGFgpf) | 3:54 |
 | 479 | [Slow Rivers](https://open.spotify.com/track/2CW3BiW1wuGFtZFILgbPkr) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b), [Cliff Richard](https://open.spotify.com/artist/2nvKpWcP8etYTq4JrRiUiy) | [Leather Jackets](https://open.spotify.com/album/6LJWMUVW2N2vvshxq3XCS6) | 3:07 |
-| 480 | [Shooting Star](https://open.spotify.com/track/2ewZevXBQuNuNQVHhSKdmC) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [A Single Man](https://open.spotify.com/album/3nCMMolz1wMdEIwlf0SbZp) | 2:44 |
-| 481 | [Girl For The Job](https://open.spotify.com/track/4MHWKC7aCAYG0knK87sgKy) | [The Devil Wears Prada Original West End Cast](https://open.spotify.com/artist/3b9mqCrbSkiDrvLZujmVd9), [Georgie Buckland](https://open.spotify.com/artist/29T4BD2F39CvYCt1n94fPN) | [The Devil Wears Prada: A New Musical](https://open.spotify.com/album/4wVOH8PfZ1PCYsGqyVjOYM) | 2:28 |
+| 480 | [Girl For The Job](https://open.spotify.com/track/4MHWKC7aCAYG0knK87sgKy) | [The Devil Wears Prada Original West End Cast](https://open.spotify.com/artist/3b9mqCrbSkiDrvLZujmVd9), [Georgie Buckland](https://open.spotify.com/artist/29T4BD2F39CvYCt1n94fPN) | [The Devil Wears Prada: A New Musical](https://open.spotify.com/album/4wVOH8PfZ1PCYsGqyVjOYM) | 2:28 |
+| 481 | [Shooting Star](https://open.spotify.com/track/2ewZevXBQuNuNQVHhSKdmC) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [A Single Man](https://open.spotify.com/album/3nCMMolz1wMdEIwlf0SbZp) | 2:44 |
 | 482 | [Who's She](https://open.spotify.com/track/0HMvTK9IPUmHvJ4mdl2qqJ) | [The Devil Wears Prada Original West End Cast](https://open.spotify.com/artist/3b9mqCrbSkiDrvLZujmVd9), [Georgie Buckland](https://open.spotify.com/artist/29T4BD2F39CvYCt1n94fPN), [Lloyd Davies](https://open.spotify.com/artist/2IlaHscfE08IciMTfkiYmR) | [The Devil Wears Prada: A New Musical](https://open.spotify.com/album/4wVOH8PfZ1PCYsGqyVjOYM) | 4:03 |
 | 483 | [Theme From A Non\-Existent TV Series](https://open.spotify.com/track/20MO6EEhXXDqopJFg97J5z) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [Blue Moves](https://open.spotify.com/album/0XsM7TdicJh19osmKPUoR2) | 1:19 |
 | 484 | [Slow Down Georgie \(She's Poison\)](https://open.spotify.com/track/5KwePD7DfNdGs9EpFTiuCW) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [Breaking Hearts](https://open.spotify.com/album/572Rt1N8EW6yMEEQ298qQJ) | 4:09 |
@@ -643,4 +643,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFGqQaoBGw8hI.md) - [plain]
 | 633 | [Tak Já Zas Stojím](https://open.spotify.com/track/3wdzFK4hcZRrnl6wYEAJy4) | [Alena](https://open.spotify.com/artist/43Ubj5xwJn75ljUs0eQEtG) | [Já a ty](https://open.spotify.com/album/7EXwdt5mIE6GAdSCuaPnMN) | 3:17 |
 | 634 | [Net Als Iedereen](https://open.spotify.com/track/1EVhlnA3fm7OANpxPVDrZu) | [Conny Vandenbos](https://open.spotify.com/artist/4U9bAa04kxvEeWVVAGQiVC) | [Net Als Iedereen \(Expanded Edition\)](https://open.spotify.com/album/4MPBforpm7ZveKwSZtCpgS) | 3:52 |
 
-Snapshot ID: `AcklTAAAAACspz3s7BkksrbXJ9NjPkP3`
+Snapshot ID: `Ackq4gAAAAARQ7n9uveP4R4JbwRGIG8h`

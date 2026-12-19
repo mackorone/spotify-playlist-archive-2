@@ -6641,24 +6641,6 @@
     },
     {
       "album": {
-        "name": "\u1e62'AY\u00c9 (Live)",
-        "url": "https://open.spotify.com/album/4ztPq8DCLQ5KuewXweTqyE"
-      },
-      "artists": [
-        {
-          "name": "Sola Allyson",
-          "url": "https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY"
-        }
-      ],
-      "date_added": "2026-12-18",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 1",
-      "url": "https://open.spotify.com/track/38QQjBRAwjcAryOiL62Upk"
-    },
-    {
-      "album": {
         "name": "Heart Of Worship Vol. 2",
         "url": "https://open.spotify.com/album/78bKt7eOSzSbXlotysuYEw"
       },
@@ -7860,6 +7842,24 @@
       "duration_ms": 462800,
       "name": "\u00c0\u00e1n\u00fa (Live)",
       "url": "https://open.spotify.com/track/5sgKNXUfwjMEKBGlTUXy9W"
+    },
+    {
+      "album": {
+        "name": "\u1e62'AY\u00c9 (Live)",
+        "url": "https://open.spotify.com/album/4ztPq8DCLQ5KuewXweTqyE"
+      },
+      "artists": [
+        {
+          "name": "Sola Allyson",
+          "url": "https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 904000,
+      "name": "\u1e62'AY\u00c9 - Live",
+      "url": "https://open.spotify.com/track/38QQjBRAwjcAryOiL62Upk"
     },
     {
       "album": {

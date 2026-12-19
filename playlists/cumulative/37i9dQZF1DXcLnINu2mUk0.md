@@ -4,7 +4,7 @@
 
 > Chill rap e R&B: É um mood suave e envolvente\. Foto: Plutonio.
 
-965 songs - 2 day 2 hr 49 min
+966 songs - 2 day 2 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -467,7 +467,7 @@
 | [Let You Go](https://open.spotify.com/track/2Z8pPatBfVlRqNlsnmMdhV) | [Richie Campbell](https://open.spotify.com/artist/2swvbEAfN70ZFcQB4Y7MaS) | [Let You Go](https://open.spotify.com/album/75YlSkZGyWUGB1BzPd9Egz) | 3:24 | 2022-07-07 | 2025-04-11 |
 | [Licor](https://open.spotify.com/track/2sDi2QrFLpQEWbBNmE8Suc) | [Jaca](https://open.spotify.com/artist/2kMADMJ2Haa8p3x0Dj6SPH) | [Licor De Jaca](https://open.spotify.com/album/5TGbNOBIR8jdm5cVOYJcfK) | 3:26 | 2022-11-25 | 2023-02-03 |
 | [Lidar](https://open.spotify.com/track/6XaA1fw4pejU2lNPPMBjCO) | [Soarito](https://open.spotify.com/artist/4Gbn1gCF4FzZ08ST13lesv), [T\-Rex](https://open.spotify.com/artist/6QHREBOQktWsYBfrxW93rk) | [Caixa Azul](https://open.spotify.com/album/01cC39lWhez36xLYn5jRsI) | 3:12 | 2023-12-08 | 2024-04-19 |
-| [Liga Quando A Festa Acabar](https://open.spotify.com/track/58e7qocOqK9P3V78CAy38L) | [Satiro](https://open.spotify.com/artist/2s0vdOp4RtF3VBYH6wxxbM) | [Liga Quando A Festa Acabar](https://open.spotify.com/album/0dxvk23gepW1r9YaiRMj2G) | 3:09 | 2025-04-03 |  |
+| [Liga Quando A Festa Acabar](https://open.spotify.com/track/58e7qocOqK9P3V78CAy38L) | [Satiro](https://open.spotify.com/artist/2s0vdOp4RtF3VBYH6wxxbM) | [Liga Quando A Festa Acabar](https://open.spotify.com/album/0dxvk23gepW1r9YaiRMj2G) | 3:09 | 2025-04-03 | 2026-12-19 |
 | [Like I Do](https://open.spotify.com/track/0vmWtB8G1aRXLyJfMrQxUY) | [Carla Prata](https://open.spotify.com/artist/7vWp4MLdsECG1Dmu5NDLRS) | [Like I Do](https://open.spotify.com/album/1bvspZUxsN3OAfLzgHSGPo) | 3:11 | 2026-04-09 | 2026-05-15 |
 | [Linda](https://open.spotify.com/track/6efl1kQkelA67zwWlFINd0) | [Soarito](https://open.spotify.com/artist/4Gbn1gCF4FzZ08ST13lesv) | [Linda](https://open.spotify.com/album/3CU34m1I3EBP0Tq7lOIlTH) | 2:32 | 2023-07-27 | 2024-02-16 |
 | [Linguagem](https://open.spotify.com/track/5wRVkvXzeXa8aG9MFDHUp0) | [Guga](https://open.spotify.com/artist/5bHp05UXAArdXldRyU8lJP) | [Linguagem](https://open.spotify.com/album/2KDs8oaMwbKmVqzO0BF0Cd) | 4:26 | 2026-04-23 | 2026-05-08 |
@@ -733,6 +733,7 @@
 | [Regra Do Jogo](https://open.spotify.com/track/4BAylI99ZwsfDX2rIYi6U1) | [Mano Chaba](https://open.spotify.com/artist/28oWVPePPjpqgwfULL2rnk), [Deezy](https://open.spotify.com/artist/6EoXtJUmzYqNzkMVH1o5gN) | [Regra Do Jogo](https://open.spotify.com/album/5SlSTCgocavqz0enwGuHmp) | 2:56 | 2024-10-10 | 2024-11-22 |
 | [Remy](https://open.spotify.com/track/1MG01FgAeKUMTJNvNYVA8I) | [Dengaz](https://open.spotify.com/artist/4nT1hsAySSK78ycor1bVn0) | [Remy](https://open.spotify.com/album/21WYPFHGfnT4q37RwgZotC) | 3:03 | 2025-01-24 | 2025-02-14 |
 | [Replay](https://open.spotify.com/track/0p91gGZkNb2i0n2QLtf5rB) | [Kota Manda](https://open.spotify.com/artist/6j7FwyhrTqJ89tzLixAMxw), [Menor MC](https://open.spotify.com/artist/78Y1NpgD0yMKoBetaYlUzS), [Gree Cassua](https://open.spotify.com/artist/2TXfWr90cpiyJ1MHrwsjnQ), [Erick Lobato](https://open.spotify.com/artist/66k6ocJM9K8SKMDSQqlo64), [Vittau](https://open.spotify.com/artist/4fz3smvxYWXvGdLyFDOHv8), [TOCS](https://open.spotify.com/artist/5b7vII1orAZUTN9qR9NCtx) | [Replay](https://open.spotify.com/album/11of4rayZUkQv4wEy17NAt) | 3:37 | 2023-11-10 | 2024-02-16 |
+| [resolver](https://open.spotify.com/track/2a4TQsvOkx9ytyWD3gIWaL) | [Solbee](https://open.spotify.com/artist/6QUhW3F6mOIKgq2X0dEDNd) | [december files](https://open.spotify.com/album/5exv5BpKWBJBwcKTqglTIx) | 2:02 | 2026-12-18 |  |
 | [Respirar](https://open.spotify.com/track/5844Z4R9re8PFo3A5VCWkI) | [Satiro](https://open.spotify.com/artist/2s0vdOp4RtF3VBYH6wxxbM), [Trista](https://open.spotify.com/artist/1hsrQJC4A7sVS6wOwTxRxw) | [888](https://open.spotify.com/album/3j8NuMWTR6Fu2CAZlHBOUC) | 3:19 | 2024-12-06 | 2024-12-13 |
 | [Responsabilidades](https://open.spotify.com/track/2XSi6JE0ILLgn5rF8WTqWZ) | [WAY 45](https://open.spotify.com/artist/5HecInQ5WBDHP4mkrU9TXv) | [Responsabilidades](https://open.spotify.com/album/0xQVlYEaxPhajcy7fr1vio) | 2:12 | 2025-09-11 | 2025-10-17 |
 | [REVOLVER](https://open.spotify.com/track/6Ncfl5A354xEKXWAxdp1bj) | [Extrazen](https://open.spotify.com/artist/2PcroavCL0hrKcRgRUGa7O) | [I THINK I THINK TOO MUCH](https://open.spotify.com/album/2YFKwrCMam3s3KWl97Rbwo) | 3:25 | 2022-09-22 | 2022-10-14 |

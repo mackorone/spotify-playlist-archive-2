@@ -4,7 +4,7 @@
 
 > Don Toliver's got that big energy.
 
-712 songs - 1 day 11 hr 39 min
+713 songs - 1 day 11 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -68,6 +68,7 @@
 | [Back It up and Dump It \(Dump Truck\)](https://open.spotify.com/track/3hFnQwSt5zAWaYpLuMSWB7) | [GC Eternal](https://open.spotify.com/artist/0ZOCqmN2WKW2Pd4X5soZ02), [Kinfolk Thugs](https://open.spotify.com/artist/3HKeu1ODauzWmisaf17RBS), [Tyme Bomb](https://open.spotify.com/artist/0mDzqk1BoBvyKUYfcg6Zbd), [Tre'v](https://open.spotify.com/artist/3G4S7c0YyMbTNf09kdVybp) | [Back It Up and Dump It \(Dump Truck\)](https://open.spotify.com/album/71hlcT83y4lzW8a2nn0PyM) | 3:27 | 2024-03-08 | 2024-05-18 |
 | [BACK OUTSIDE \(feat\. Latto\)](https://open.spotify.com/track/5zHqXGQkZ1BSGePTAg6xSF) | [Anycia](https://open.spotify.com/artist/4bOqkIGQCcuZgjfDxNuX1I), [Latto](https://open.spotify.com/artist/3MdXrJWsbVzdn6fe5JYkSQ) | [BACK OUTSIDE \(feat\. Latto\)](https://open.spotify.com/album/1NUu71LKvnQJHfrMvrYfap) | 2:53 | 2024-01-26 | 2024-02-18 |
 | [BAD BOY](https://open.spotify.com/track/1CdJUMDI868MDRZXEF0Vzt) | [BAMBII](https://open.spotify.com/artist/6kf69CwzgodrETRgzcjX95) | [BAD BOY](https://open.spotify.com/album/6tpAQ0U2U8qblcluGpw83C) | 2:16 | 2025-03-28 | 2025-05-17 |
+| [BADDIE \(with Skillibeng & Ice Beats Slide\)](https://open.spotify.com/track/28d0MATLzjwtSStTzNyQs5) | [Uncle Waffles](https://open.spotify.com/artist/68McnNC9twEtiynOAJRRgZ), [Skillibeng](https://open.spotify.com/artist/5FkUhnHQ0KC63549LHHtst), [Ice Beats Slide](https://open.spotify.com/artist/6ynMrlCLJfmijr0XFdtvH5) | [BADDIE \(with Skillibeng & Ice Beats Slide\)](https://open.spotify.com/album/2IQF79040dRn5M47DmYu3u) | 4:06 | 2026-12-18 |  |
 | [Baddies](https://open.spotify.com/track/4urrkJVnmWnlgupkHuLnGD) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [BARE CHAT](https://open.spotify.com/album/47uDkYlLrtQMT26ywUpaGQ) | 2:53 | 2024-12-31 | 2025-08-16 |
 | [Baddies](https://open.spotify.com/track/72ZVTeHKV9Uzkk8qtYbkss) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [Baddies](https://open.spotify.com/album/6wj8Zd0xmL1zPc4m6AFSH1) | 2:53 | 2024-04-19 | 2024-07-06 |
 | [Baddy On The Floor](https://open.spotify.com/track/3CqaTHbiU2nBy3Ar9RnDHN) | [Jamie xx](https://open.spotify.com/artist/7A0awCXkE1FtSU8B0qwOJQ), [Honey Dijon](https://open.spotify.com/artist/0XfQBWgzisaS9ltDV9bXAS) | [Baddy On The Floor](https://open.spotify.com/album/2fDJNwprKYSK4ovmRzcoe4) | 3:42 | 2024-04-19 | 2025-01-11 |
@@ -266,7 +267,7 @@
 | [Go Low](https://open.spotify.com/track/4XOdCFCCortagag6YCi7Qu) | [Pheelz](https://open.spotify.com/artist/5Jv1MsZBh0sqokFq7pU8Xg) | [Go Low](https://open.spotify.com/album/46qAo4a7iWazSa0jzHNa73) | 2:04 | 2024-03-15 | 2024-04-19 |
 | [GO WITH GUT](https://open.spotify.com/track/7mRFGJZ5TUuNbOALh3tDwV) | [KABEAUSHÉ](https://open.spotify.com/artist/0NNG4hBbXRp6HQ2EMEkYlj) | [GO WITH GUT](https://open.spotify.com/album/01Xj382BlVU0Jlcd46b4ra) | 3:20 | 2023-09-22 | 2023-11-11 |
 | [Going On](https://open.spotify.com/track/6h0ZTPpSl9qT7vmaja9COF) | [Young Franco](https://open.spotify.com/artist/6mK0vAO13gT8jWYANyoXAl), [piri](https://open.spotify.com/artist/4DpmPt7gfAAq7WEx0E1X8s), [MC DT](https://open.spotify.com/artist/4cHj4iJzUsjzbEbZLuojl6) | [Going On](https://open.spotify.com/album/4xyoHJX2KL01cxZBEPYI9P) | 2:38 | 2024-11-22 | 2025-01-01 |
-| [Good Karma](https://open.spotify.com/track/3mPIT4FDXOIYDFmDLV9WAP) | [ARDN](https://open.spotify.com/artist/5jxe5kzLkm5ICEy03BcLwo) | [Good Karma](https://open.spotify.com/album/4ynfISPekj2DBoTL09R3ta) | 3:07 | 2026-11-13 |  |
+| [Good Karma](https://open.spotify.com/track/3mPIT4FDXOIYDFmDLV9WAP) | [ARDN](https://open.spotify.com/artist/5jxe5kzLkm5ICEy03BcLwo) | [Good Karma](https://open.spotify.com/album/4ynfISPekj2DBoTL09R3ta) | 3:07 | 2026-11-13 | 2026-12-19 |
 | [GOODTIME](https://open.spotify.com/track/3CN6YEns6bX9k88E49tFbu) | [Shelailai](https://open.spotify.com/artist/6rhcTWIMphyIXBGVo3B0gc) | [GOODTIME](https://open.spotify.com/album/0hSOM2pULHVVCgOyI98rHy) | 2:44 | 2024-09-20 | 2025-02-08 |
 | [Gotta](https://open.spotify.com/track/0jSECADSXPJ1YnBlN5AqX2) | [De La Ghetto](https://open.spotify.com/artist/3EiLUeyEcA6fbRPSHkG5kb), [Oryane](https://open.spotify.com/artist/6ealaBsCtCp93xGB1sL1Mz), [Gyptian](https://open.spotify.com/artist/2JX4h8xm0hNxCB0aNBWzyi) | [Gotta](https://open.spotify.com/album/0HuKERuRN16uvegUjmBsfH) | 3:32 | 2023-09-22 | 2023-10-14 |
 | [Grandma's Kitchen](https://open.spotify.com/track/2BU9FTy2ctWdTjiPiXLZZr) | [KwolleM](https://open.spotify.com/artist/5SFnJjOMV4N33wEpGvDwik), [AJ Tracey](https://open.spotify.com/artist/4Xi6LSfFqv26XgP9NKN26U) | [Melo](https://open.spotify.com/album/3m8xFZm5azXCXreTC3rJ0Q) | 2:27 | 2023-11-10 | 2023-12-12 |

@@ -7131,6 +7131,28 @@
     },
     {
       "album": {
+        "name": "Girl from Ghana",
+        "url": "https://open.spotify.com/album/2iID6SYwJmkymfl54TT0tr"
+      },
+      "artists": [
+        {
+          "name": "Wendy Shay",
+          "url": "https://open.spotify.com/artist/5yrRN6GxtTSHbcw7qxPg4S"
+        },
+        {
+          "name": "KiDi",
+          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "Temperature",
+      "url": "https://open.spotify.com/track/4QrL59oGdBsoc1G5kHYYmh"
+    },
+    {
+      "album": {
         "name": "Thank You",
         "url": "https://open.spotify.com/album/1EMXcQR3uuFepCADgtQYsT"
       },
@@ -7460,24 +7482,6 @@
       "duration_ms": 261333,
       "name": "Top 2",
       "url": "https://open.spotify.com/track/6pXY8PeDIt9fd11QQr5wod"
-    },
-    {
-      "album": {
-        "name": "Girl from Ghana",
-        "url": "https://open.spotify.com/album/2iID6SYwJmkymfl54TT0tr"
-      },
-      "artists": [
-        {
-          "name": "Wendy Shay",
-          "url": "https://open.spotify.com/artist/5yrRN6GxtTSHbcw7qxPg4S"
-        }
-      ],
-      "date_added": "2026-12-18",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 2",
-      "url": "https://open.spotify.com/track/4QrL59oGdBsoc1G5kHYYmh"
     },
     {
       "album": {

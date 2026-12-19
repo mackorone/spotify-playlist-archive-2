@@ -520,7 +520,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 123870,
       "name": "500G's",
       "url": "https://open.spotify.com/track/0xLfQV95txd3qqldD8vZt7"
@@ -1178,6 +1178,32 @@
       "duration_ms": 188202,
       "name": "Bad Company",
       "url": "https://open.spotify.com/track/30zRC8Lm6rXgCauxTnazbc"
+    },
+    {
+      "album": {
+        "name": "Bad Guy",
+        "url": "https://open.spotify.com/album/56fGucZD9QkuPWG8jSEVCw"
+      },
+      "artists": [
+        {
+          "name": "Gill Saab Music",
+          "url": "https://open.spotify.com/artist/0EEmpZWPcOa1i1XYG2zkdQ"
+        },
+        {
+          "name": "PAMMA",
+          "url": "https://open.spotify.com/artist/3NVXC77TBtcTwCHDygf6WC"
+        },
+        {
+          "name": "Baaz 4G",
+          "url": "https://open.spotify.com/artist/2wcoLWUU8h1sn8bd0nEmji"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162374,
+      "name": "Bad Guy",
+      "url": "https://open.spotify.com/track/2QulNuBAEekRnBNLdzmDPh"
     },
     {
       "album": {
@@ -3790,7 +3816,7 @@
       ],
       "date_added": "2026-09-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 145714,
       "name": "Hayi Shawa",
       "url": "https://open.spotify.com/track/7vgIycqzTFCBsJ8Lr10Ifc"
@@ -6770,6 +6796,28 @@
       "duration_ms": 165161,
       "name": "Reign",
       "url": "https://open.spotify.com/track/1116nfUXzoKZ4zyjEVAC0U"
+    },
+    {
+      "album": {
+        "name": "Revenge",
+        "url": "https://open.spotify.com/album/5S6sd16DGtu5zhzGBPvN4P"
+      },
+      "artists": [
+        {
+          "name": "Debi Langiana",
+          "url": "https://open.spotify.com/artist/5ZpGPiwMAJEibCLwPryDwa"
+        },
+        {
+          "name": "Jind Universe",
+          "url": "https://open.spotify.com/artist/5KmFbbptaZhEtmMibvibUE"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176000,
+      "name": "Revenge",
+      "url": "https://open.spotify.com/track/2fMVdTJBxuw0EfNKLd2n6m"
     },
     {
       "album": {

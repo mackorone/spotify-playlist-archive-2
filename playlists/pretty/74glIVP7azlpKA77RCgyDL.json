@@ -1,13 +1,113 @@
 {
   "description": "Every week badass heavy-music artists drop badass new cuts, and every week we&#x27;ll add those tracks to this evolving list for your headbanging pleasure.",
-  "num_followers": 9220,
+  "num_followers": 9224,
   "original_name": "Best New Songs Right Now",
   "owner": {
     "name": "revolvermagazine",
     "url": "https://open.spotify.com/user/revolvermagazine"
   },
-  "snapshot_id": "AAARpq09ovg7PHjzSh/uBm+88dJ/f7s7",
+  "snapshot_id": "AAARtq5CluSF7eKJsguEvp/aeclTZk8F",
   "tracks": [
+    {
+      "added_at": "2026-12-18 20:55:43",
+      "album": {
+        "name": "Negative Charge (Radio Edit)",
+        "url": "https://open.spotify.com/album/76HJ4fS3oIclMfswukjZ9V"
+      },
+      "artists": [
+        {
+          "name": "Unto Others",
+          "url": "https://open.spotify.com/artist/1W5khHrkcznsyChxwIBfAI"
+        }
+      ],
+      "duration_ms": 260853,
+      "name": "Negative Charge - Radio Edit",
+      "url": "https://open.spotify.com/track/39wO54xMaFtgl7DyEROK6h"
+    },
+    {
+      "added_at": "2026-12-18 20:54:04",
+      "album": {
+        "name": "They Only Like You (When You're Skinny)",
+        "url": "https://open.spotify.com/album/3PvA1xkIkApOsYSut1Ibyg"
+      },
+      "artists": [
+        {
+          "name": "Kim Dracula",
+          "url": "https://open.spotify.com/artist/526TMJFuJibm9j2p9td9Yp"
+        }
+      ],
+      "duration_ms": 228166,
+      "name": "They Only Like You (When You're Skinny)",
+      "url": "https://open.spotify.com/track/1rvqJZtoO97ohjb9565kOX"
+    },
+    {
+      "added_at": "2026-12-18 20:54:41",
+      "album": {
+        "name": "Wake of Dissolution",
+        "url": "https://open.spotify.com/album/2fkJtM48Yphf9CabVaxEDX"
+      },
+      "artists": [
+        {
+          "name": "Burial Path",
+          "url": "https://open.spotify.com/artist/0H3OT5fRfWx8jFkLAEQOIb"
+        }
+      ],
+      "duration_ms": 208960,
+      "name": "Wake of Dissolution",
+      "url": "https://open.spotify.com/track/10swYyVfxIpaGD3wBci3rB"
+    },
+    {
+      "added_at": "2026-12-18 20:54:53",
+      "album": {
+        "name": "Warning Sound",
+        "url": "https://open.spotify.com/album/0HVdEGAHmcgWd6WnwypWhF"
+      },
+      "artists": [
+        {
+          "name": "mercury",
+          "url": "https://open.spotify.com/artist/0MaDtBu4Hw0qLH95poDSCk"
+        }
+      ],
+      "duration_ms": 189276,
+      "name": "Warning Sound",
+      "url": "https://open.spotify.com/track/2ckWpgzInWgqnF9QZ1Pd38"
+    },
+    {
+      "added_at": "2026-12-18 20:55:11",
+      "album": {
+        "name": "Pick Up Your Cross",
+        "url": "https://open.spotify.com/album/1GkGTLVF9BWvaFZ65dbz5F"
+      },
+      "artists": [
+        {
+          "name": "Impending Doom",
+          "url": "https://open.spotify.com/artist/0sxW2BJTemkPy8tDeO1s0t"
+        }
+      ],
+      "duration_ms": 207902,
+      "name": "Pick Up Your Cross",
+      "url": "https://open.spotify.com/track/150wol6JftkfCffb5RGWcj"
+    },
+    {
+      "added_at": "2026-12-18 20:54:24",
+      "album": {
+        "name": "Vault of Shadows",
+        "url": "https://open.spotify.com/album/50rHgtQinUw9mzt7so2EkD"
+      },
+      "artists": [
+        {
+          "name": "Sol Invicto",
+          "url": "https://open.spotify.com/artist/5dyPWLr4wOvR1d6tSSVgrv"
+        },
+        {
+          "name": "Richie Londres",
+          "url": "https://open.spotify.com/artist/38ZoSddjoRbcCcEXyqdWIj"
+        }
+      ],
+      "duration_ms": 315360,
+      "name": "Tokyo Nights",
+      "url": "https://open.spotify.com/track/1cENfOmw3WhIy7eci3Cyw6"
+    },
     {
       "added_at": "2026-12-11 19:47:12",
       "album": {

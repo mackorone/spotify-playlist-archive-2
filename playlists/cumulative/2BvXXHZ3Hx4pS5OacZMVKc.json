@@ -4713,6 +4713,24 @@
     },
     {
       "album": {
+        "name": "GIVE ME A SIGN",
+        "url": "https://open.spotify.com/album/4Tocks0XHty94Fixj6mGgA"
+      },
+      "artists": [
+        {
+          "name": "tonytonychopper999",
+          "url": "https://open.spotify.com/artist/4s6Z4DHaTxDZ4HLG4GMCvM"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145454,
+      "name": "GIVE ME A SIGN",
+      "url": "https://open.spotify.com/track/1wTC4eZFFGjcrMAfdRUdoc"
+    },
+    {
+      "album": {
         "name": "Give Up On You",
         "url": "https://open.spotify.com/album/3fWEMGfQhcEp7rm0A2V5Ni"
       },
@@ -6230,6 +6248,28 @@
       "duration_ms": 183274,
       "name": "LEVITATE",
       "url": "https://open.spotify.com/track/1CTtPSqqZEGXOi42FFb736"
+    },
+    {
+      "album": {
+        "name": "liar",
+        "url": "https://open.spotify.com/album/3MY2vvQBaJRM8NAFCvSUdl"
+      },
+      "artists": [
+        {
+          "name": "SAY3AM",
+          "url": "https://open.spotify.com/artist/3UxUktdCJsomjKqozWDWSu"
+        },
+        {
+          "name": "CXSMPX",
+          "url": "https://open.spotify.com/artist/5Oqwobm3opos4qxXF5jLhA"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161786,
+      "name": "liar",
+      "url": "https://open.spotify.com/track/1POhydmoenVbY3AXcDLJVu"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-26",
-  "description": "Del rancho a la ciudad, las historias que pocos se atreven a contar. Cover: Codiciado, Christian Ortega, Clemente y su Elexion Privada",
+  "description": "Del rancho a la ciudad, las historias que pocos se atreven a contar. Cover: Luis R Conriquez y Oswaldo_NR",
   "name": "Corridos Perrones",
   "tracks": [
     {
@@ -38,7 +38,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 171984,
       "name": "100 TROCAS POLVEADAS",
       "url": "https://open.spotify.com/track/3jD4G3ffPoINcQDj7lVCwy"
@@ -273,6 +273,32 @@
     },
     {
       "album": {
+        "name": "ATRAVESAO",
+        "url": "https://open.spotify.com/album/0N2N0fNmfFL9PGIL67ziRw"
+      },
+      "artists": [
+        {
+          "name": "Rey Quinto",
+          "url": "https://open.spotify.com/artist/7EpdzasUopr1eDw9i66Of0"
+        },
+        {
+          "name": "Luis R Conriquez",
+          "url": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8"
+        },
+        {
+          "name": "Clave Especial",
+          "url": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176664,
+      "name": "42",
+      "url": "https://open.spotify.com/track/5cwnMTafbgsYfrzSFvAVW9"
+    },
+    {
+      "album": {
         "name": "TODO \u00d8 NADA",
         "url": "https://open.spotify.com/album/3RtTWm3ks5SxtmpH1ZYTam"
       },
@@ -488,6 +514,24 @@
       "duration_ms": 154375,
       "name": "A Mi Modo",
       "url": "https://open.spotify.com/track/3wgDR3jj9elv01jGkBiVzz"
+    },
+    {
+      "album": {
+        "name": "Vencedor",
+        "url": "https://open.spotify.com/album/4cPRux21b3M1X668qR5lZ3"
+      },
+      "artists": [
+        {
+          "name": "Valent\u00edn Elizalde",
+          "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183800,
+      "name": "A Mis Enemigos",
+      "url": "https://open.spotify.com/track/7JepvPNg4yOnEq0i5UbDHz"
     },
     {
       "album": {
@@ -752,6 +796,28 @@
       "duration_ms": 198466,
       "name": "Al Estilo Rancheron",
       "url": "https://open.spotify.com/track/0G1D3gX48Y56yKMQB5Q1UJ"
+    },
+    {
+      "album": {
+        "name": "AL MILL\u00d3N",
+        "url": "https://open.spotify.com/album/7CZC32CZ7vMcOEA74jMBMg"
+      },
+      "artists": [
+        {
+          "name": "C\u00f3digo FN",
+          "url": "https://open.spotify.com/artist/4A4qYy2jK9DDN1OHV0nLkH"
+        },
+        {
+          "name": "El Rabbanito",
+          "url": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175566,
+      "name": "AL MILL\u00d3N",
+      "url": "https://open.spotify.com/track/11u45gUyvDAYmIdrnpwack"
     },
     {
       "album": {
@@ -1500,7 +1566,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 165384,
       "name": "Backpack Boyz",
       "url": "https://open.spotify.com/track/54YITRlbGVJIQ09OBDTRUn"
@@ -4455,6 +4521,24 @@
     },
     {
       "album": {
+        "name": "Una Vez Mas",
+        "url": "https://open.spotify.com/album/269w5rS4viMFaaWEkL7SeP"
+      },
+      "artists": [
+        {
+          "name": "Herencia De Grandes",
+          "url": "https://open.spotify.com/artist/0ocHleb3SllGNQQcDH35Xz"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150250,
+      "name": "El Barbas 2",
+      "url": "https://open.spotify.com/track/7kVpGDQ3Qwxv4G9ikyRvoo"
+    },
+    {
+      "album": {
         "name": "De Sonora A Chihuahua",
         "url": "https://open.spotify.com/album/0mgHUfCpaihSguk7LLGPyj"
       },
@@ -6321,6 +6405,24 @@
     },
     {
       "album": {
+        "name": "Al Estilo 602",
+        "url": "https://open.spotify.com/album/4Ja6WNfYc47vvMX7OdsDpn"
+      },
+      "artists": [
+        {
+          "name": "Edgardo Nu\u00f1ez",
+          "url": "https://open.spotify.com/artist/0mA4dkNGiN4fqTBi2SLlAv"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170115,
+      "name": "El Necio",
+      "url": "https://open.spotify.com/track/0X8m67lGuvhccjPPa7ItMS"
+    },
+    {
+      "album": {
         "name": "El Nini",
         "url": "https://open.spotify.com/album/4t9ykJcRqh40msncpBbLF0"
       },
@@ -6358,6 +6460,24 @@
       "duration_ms": 263111,
       "name": "El Ni\u00f1o Sicario",
       "url": "https://open.spotify.com/track/1bDQbuDh588gw9zxRaQzWI"
+    },
+    {
+      "album": {
+        "name": "El Noble",
+        "url": "https://open.spotify.com/album/1FiRl9L3jSym6tCYVtEeIG"
+      },
+      "artists": [
+        {
+          "name": "Equipo HC",
+          "url": "https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173802,
+      "name": "El Noble",
+      "url": "https://open.spotify.com/track/2SShVRoLgbBqwGbicRHSjH"
     },
     {
       "album": {
@@ -7720,10 +7840,28 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 163983,
       "name": "Filoso",
       "url": "https://open.spotify.com/track/6h3IkDgzW9livzwgH9dKeX"
+    },
+    {
+      "album": {
+        "name": "Filoso (En Vivo)",
+        "url": "https://open.spotify.com/album/7miTqjBBnESsoXjCeLjqn3"
+      },
+      "artists": [
+        {
+          "name": "Kane Rodriguez",
+          "url": "https://open.spotify.com/artist/163DQlpiiNqxgn2m4WsD3e"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160053,
+      "name": "Filoso - En Vivo",
+      "url": "https://open.spotify.com/track/7u08achRn0BC71wAFOwuUq"
     },
     {
       "album": {
@@ -8118,7 +8256,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 160128,
       "name": "Gente de Rancho",
       "url": "https://open.spotify.com/track/275hTOOo0FTvaxNcaJ1ooj"
@@ -9026,7 +9164,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 195777,
       "name": "JEFFREY PALMS",
       "url": "https://open.spotify.com/track/1Y7dCW7WtcDm85xzRUm39G"
@@ -10974,16 +11112,16 @@
           "url": "https://open.spotify.com/artist/0a9vSkyCTnB36E2iZbRVtl"
         },
         {
-          "name": "Legion RG",
-          "url": "https://open.spotify.com/artist/0V10XqRWsn8EGBwzCVAE7V"
-        },
-        {
           "name": "El Rabbanito",
           "url": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
         },
         {
           "name": "Los Chavalitos",
           "url": "https://open.spotify.com/artist/49EltEYUgnAeLArhavWfT0"
+        },
+        {
+          "name": "Legion RG",
+          "url": "https://open.spotify.com/artist/0V10XqRWsn8EGBwzCVAE7V"
         }
       ],
       "date_added": "2026-10-23",
@@ -11402,7 +11540,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 230941,
       "name": "Manuel Ju\u00e1rez",
       "url": "https://open.spotify.com/track/2sQfx5w2a8O3Tes2nCxvXN"
@@ -12591,6 +12729,28 @@
     },
     {
       "album": {
+        "name": "No Es Novedad",
+        "url": "https://open.spotify.com/album/0oNPf29Xt4AOSH1c9qb9nI"
+      },
+      "artists": [
+        {
+          "name": "Beto Vega",
+          "url": "https://open.spotify.com/artist/4sB1zr9B9t2OgQtdejswak"
+        },
+        {
+          "name": "Ra\u00fal Beltran",
+          "url": "https://open.spotify.com/artist/1XrNDYzPQVM08PdMRn1mvP"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131945,
+      "name": "No Es Novedad",
+      "url": "https://open.spotify.com/track/0znZXxbPyJ1wOakxGVes1t"
+    },
+    {
+      "album": {
         "name": "CRISTIAN",
         "url": "https://open.spotify.com/album/1g5DtpsRYh0UzdkxHEZY4F"
       },
@@ -13070,7 +13230,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 181149,
       "name": "PASE Y PASE",
       "url": "https://open.spotify.com/track/3UI9nM0xrI0ywhqoZQvLFt"
@@ -14092,7 +14252,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 151640,
       "name": "Rancheritos de Juguete",
       "url": "https://open.spotify.com/track/08SCrWKp03RzxjOKKNPWwU"

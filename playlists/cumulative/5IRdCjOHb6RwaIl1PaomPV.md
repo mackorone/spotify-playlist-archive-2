@@ -4,7 +4,7 @@
 
 > The latest tracks from Mad Decent\. Featuring new cuts from TDJ, The Deep, Erika de Casier &amp; more.
 
-947 songs - 2 day 4 hr 57 min
+948 songs - 2 day 5 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -69,6 +69,7 @@
 | [Angelica](https://open.spotify.com/track/6ACkoKsRIwPoUuk5d43Srq) | [Rabit](https://open.spotify.com/artist/2X3e2rDdxibDfJGv0CwS7A), [Eartheater](https://open.spotify.com/artist/18ca9d5EU5R1AhVKPR1cm0) | [Angelica](https://open.spotify.com/album/2BAONNyVg9AtaAU8kUTHfP) | 3:35 | 2022-10-25 | 2022-11-13 |
 | [Another High](https://open.spotify.com/track/7r3a3qfIejvsNbzYfASg5t) | [Snow Strippers](https://open.spotify.com/artist/6TsAG8Ve1icEC8ydeHm3C8) | [Night Killaz Vol\. 1](https://open.spotify.com/album/0BYXEDtEXZ1fMYXCOb9Pnw) | 2:18 | 2024-09-20 | 2024-09-28 |
 | [Any Way \(feat\. Maggie Rogers\)](https://open.spotify.com/track/2NvYdollt2CTUJYn66OBt9) | [L'Impératrice](https://open.spotify.com/artist/4PwlsrN0t5mLN0C827cbEU), [Maggie Rogers](https://open.spotify.com/artist/4NZvixzsSefsNiIqXn0NDe) | [Any Way \(feat\. Maggie Rogers\)](https://open.spotify.com/album/2Qc9dnPXbHlfB2eXZoDPlF) | 5:09 | 2024-06-07 | 2024-11-28 |
+| [Anything & Everything](https://open.spotify.com/track/62ag4BoRG77PrOoC2ySliH) | [Glayden](https://open.spotify.com/artist/5GsNEQd9Q8J3Yi721r1Tsj) | [Anything & Everything](https://open.spotify.com/album/1HfWmSjwMdoNbR4xteR3dE) | 3:13 | 2026-12-18 |  |
 | [Anything \- Body Ocean Remix](https://open.spotify.com/track/4piGD6lbuj57rxausi0brN) | [Alison Wonderland](https://open.spotify.com/artist/11gWrKZMBsGQWmobv3oNfW), [Valentino Khan](https://open.spotify.com/artist/0deIjoDjl9g9Zpw0sCIOHh), [Body Ocean](https://open.spotify.com/artist/33f4HE9MrvJAlX9cOuhAay) | [Anything \(Body Ocean Remix\)](https://open.spotify.com/album/3DYyloWn8eb2qdye4gjVEG) | 4:23 | 2022-06-03 | 2022-08-06 |
 | [Apotelesma](https://open.spotify.com/track/18TSHNsT0VXjJxPTBcZQKI) | [Baby Pantera](https://open.spotify.com/artist/2BvDJauylrTkLmxrT6S1Eg), [Mssingno](https://open.spotify.com/artist/7iNWihBrDST1H86nEeFY9W) | [Apotelesma](https://open.spotify.com/album/7lCSj0e2ZMNEK2KgHxSeYD) | 3:05 | 2026-02-27 | 2026-07-21 |
 | [Aquamarine / Arcamarine](https://open.spotify.com/track/5Ay8JjpPx5LUauY9G0FMuV) | [Addison Rae](https://open.spotify.com/artist/4gvjmrtzydbMpyJaXUtwvP), [Arca](https://open.spotify.com/artist/4SQdUpG4f7UbkJG3cJ2Iyj) | [Aquamarine / Arcamarine](https://open.spotify.com/album/1rZqd8GKPidOGirnCmU9WN) | 3:14 | 2024-11-16 | 2025-06-28 |

@@ -4,7 +4,7 @@
 
 > Curl up this winter with cozy vibes.
 
-118 songs - 4 hr 56 min
+119 songs - 4 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -123,6 +123,7 @@
 | [Wander](https://open.spotify.com/track/0ies7PA42O8rBca3oxSIAy) | [Owen Pearson](https://open.spotify.com/artist/30Zx8PMqcPaUdyifi9tBeY) | [Wander](https://open.spotify.com/album/5S8GjwHjUhXff9T7tpc8MY) | 2:35 | 2026-07-24 | 2026-11-20 |
 | [Westmoor Park](https://open.spotify.com/track/4sVJY7cS2xrVXZgLtv78GA) | [R\. Coxwell](https://open.spotify.com/artist/7jNyI8cwWANZyQKpBp4ua9) | [Westmoor Park](https://open.spotify.com/album/3eaatGS30oceabBwpkbSnF) | 1:56 | 2026-07-24 |  |
 | [White Sand](https://open.spotify.com/track/3fAXP2QcFWVRK1b98qygpP) | [Eduardo Genovese](https://open.spotify.com/artist/0C5G9gWdD393xSCYigpzho) | [White Sand](https://open.spotify.com/album/51xMYNQXwuiiqCN6URRwH3) | 2:14 | 2026-10-02 |  |
+| [Winter Walz](https://open.spotify.com/track/3W6cbqDH8eqN9ANc70edsp) | [Dean Caplan](https://open.spotify.com/artist/5S8R73SrnsbicfhME9Ix5q) | [Winter Walz](https://open.spotify.com/album/0JBQHYRuaE6Mw4ZA0Yz2kd) | 2:16 | 2026-12-18 |  |
 | [Wisteria](https://open.spotify.com/track/6fgn2T1UfMKnsfRgk6hRL6) | [The Piano Herbarium](https://open.spotify.com/artist/0QiOtbuT3B1A7Xa5gaKhfW) | [Wisteria](https://open.spotify.com/album/1hQ78fhZCkp1uJ6esZPYiQ) | 2:49 | 2026-11-20 |  |
 | [Wood & Static](https://open.spotify.com/track/5I60nXmxtLOKQ06EJlvIgF) | [SoftKey](https://open.spotify.com/artist/73P22uwEYwcNzLZhc63iFX) | [Wood & Static](https://open.spotify.com/album/3VVQMgT622VIRUgHaYuErB) | 2:36 | 2026-10-02 |  |
 | [Worn 1](https://open.spotify.com/track/51wGJFpD3N8zdUau6qFQgr) | [Quentin Lachapèle](https://open.spotify.com/artist/2j7F6xrsJx8NwRsAG367tb) | [Still Point I](https://open.spotify.com/album/5AwctW8p9cxT6GyHbVk8sf) | 5:52 | 2026-07-24 |  |

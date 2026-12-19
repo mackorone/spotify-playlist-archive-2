@@ -4,7 +4,7 @@
 
 > Obama&\#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list\. \(2026, 2024 &amp; 2023 + bonus tracks\) Enjoy!
 
-6,824 songs - 15 day 22 hr 3 min
+6,825 songs - 15 day 22 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -17,6 +17,7 @@
 | [$U$HI](https://open.spotify.com/track/6dgCutBT5LHK1oQuCMy679) | [DEVMO](https://open.spotify.com/artist/51nSMscQQbsgJY3QnW8hJY), [Majesti](https://open.spotify.com/artist/7MbVIwFVltp3b3RW7Gkkye) | [$U$HI](https://open.spotify.com/album/7E2C3Wx6mY18gBNValBFMX) | 1:57 | 2024-03-09 | 2024-03-21 |
 | [$ugar Mami](https://open.spotify.com/track/49hL5gVxYjtjQFpHZ4kAQj) | [Angel Bleu](https://open.spotify.com/artist/4SiL7PKZJKkh1DU5rSTAMO) | [$ugar Mami](https://open.spotify.com/album/2Ayqn6oH8PF2lyEHjppitx) | 3:08 | 2024-09-16 | 2024-09-28 |
 | ['bout time](https://open.spotify.com/track/0HzPHOXGLBp10XbIZMwBQs) | [Earl Hondo](https://open.spotify.com/artist/6wtwOmHik96gteVK9Kt28x) | ['bout time](https://open.spotify.com/album/2GBFfrc1DA0gwL0hSIQ4BP) | 4:02 | 2025-01-24 | 2025-02-18 |
+| ['O mare parla 'e te](https://open.spotify.com/track/08boWE5aYbS6mQZnOaLST4) | [Lucya](https://open.spotify.com/artist/0Xg8PoHJghxrn0g6coKbUy) | ['O mare parla 'e te](https://open.spotify.com/album/4o3quIpHzXMmzTAUErySfy) | 2:49 | 2026-12-18 |  |
 | [\(Bonus\)Miss Me?](https://open.spotify.com/track/6LG6HBOxA6bHSuRyQ6Wx9L) | [MyaJoy](https://open.spotify.com/artist/3m1KYVu8CVLxABsf7a9Jxp) | [Letters From A Lover](https://open.spotify.com/album/1cAyEeTe31xxXRWUGMFsll) | 3:35 | 2024-11-15 | 2024-11-27 |
 | [\(I Can't Get No\) Satisfaction \- Mono](https://open.spotify.com/track/2PzU4IB8Dr6mxV3lHuaG34) | [The Rolling Stones](https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe) | [Out Of Our Heads](https://open.spotify.com/album/2Q5MwpTmtjscaS34mJFXQQ) | 3:42 | 2024-08-12 |  |
 | [\(I Know\) I'm Losing You](https://open.spotify.com/track/3iOhnTyhUKragKz3bB43I3) | [The Temptations](https://open.spotify.com/artist/3RwQ26hR2tJtA8F9p2n7jG) | [Gold](https://open.spotify.com/album/6l2O9hr1WQ7FvSq6Z0Zy2i) | 2:29 | 2026-07-30 |  |
@@ -5525,7 +5526,7 @@
 | [Suddenly](https://open.spotify.com/track/5xIy9cysQ2zQ2VPlKxs1wk) | [Elline Day](https://open.spotify.com/artist/0iClslv1V4PdKWLVzXyn2g) | [Suddenly](https://open.spotify.com/album/5h6OGZIm80BtGbDTopuPuv) | 2:17 | 2024-10-26 | 2024-11-07 |
 | [sueña lindo, corazón](https://open.spotify.com/track/0uq0OrFNaOhCDOlySbYTUx) | [Macario Martínez](https://open.spotify.com/artist/6Lr01PlejUgfDqDPlRV8px) | [sueña lindo, corazón / nuestra casa en el mar](https://open.spotify.com/album/7t3GAAbmZEmkiUlN7mss28) | 2:02 | 2025-01-29 | 2025-02-09 |
 | [Sueño De Verano](https://open.spotify.com/track/6qYXc6mGRhYy7yqKb5PzJt) | [Sergi Barranco](https://open.spotify.com/artist/7dOw0iVZzE0c3kzJcDrh5w), [Carmen Arráez](https://open.spotify.com/artist/4wK8q4slC1jdxgiUejKwEY), [La Vecina](https://open.spotify.com/artist/23d8X4AewGJySQDXyvk88W) | [Anáforas](https://open.spotify.com/album/4V987WePrxIr8LCkoWVnJJ) | 2:40 | 2024-02-24 | 2024-03-03 |
-| [Sueños](https://open.spotify.com/track/01nY6VvdQozYklrDeVQ4WX) | [Turbides](https://open.spotify.com/artist/4HXgu3qxsuz1jbAwmKWDSJ), [Bernardo Turbides](https://open.spotify.com/artist/7z8lecrwUQQbUo9iHvLq9E) | [Sueños](https://open.spotify.com/album/6GcxZU48Be3QlomAknJSCi) | 3:14 | 2026-11-22 |  |
+| [Sueños](https://open.spotify.com/track/01nY6VvdQozYklrDeVQ4WX) | [Turbides](https://open.spotify.com/artist/4HXgu3qxsuz1jbAwmKWDSJ), [Bernardo Turbides](https://open.spotify.com/artist/7z8lecrwUQQbUo9iHvLq9E) | [Sueños](https://open.spotify.com/album/6GcxZU48Be3QlomAknJSCi) | 3:14 | 2026-11-22 | 2026-12-19 |
 | [Sugar Daddy](https://open.spotify.com/track/2R1759HDsyHhhOn4PM3pSk) | [Jordan Rivers & The Real Juice](https://open.spotify.com/artist/23V3hZ8OOhLund0FUEW6Cm) | [Sugar Daddy](https://open.spotify.com/album/71XTpdu6oVhIWfjHsr4hBQ) | 4:05 | 2024-01-28 | 2024-02-05 |
 | [Sugar Rush](https://open.spotify.com/track/5bik4LKCGQq0s6KRuBjB36) | [Ay Wing](https://open.spotify.com/artist/7cjLa6AQcbH9XWQYmPNpX4) | [Sugar Rush](https://open.spotify.com/album/38lLpEsRcfJW91jcNBsYOK) | 2:37 | 2024-06-14 | 2024-06-26 |
 | [Sugar Rush](https://open.spotify.com/track/4a5zjlrFccOGX4BQB8QkYN) | [Honezty](https://open.spotify.com/artist/4GJEgiGuXq4NaZOKKPXv5T) | [Sugar Rush](https://open.spotify.com/album/0oHSlmXvnRdz6llLyDIShj) | 3:10 | 2025-02-06 | 2025-02-18 |

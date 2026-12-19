@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-09",
-  "description": "\u00a1Sube el volumen y disfruta del pop m\u00e1s fresh! Nicole Horts en portada \u2728",
+  "description": "\u00a1Sube el volumen y disfruta del pop m\u00e1s fresh! AQROSS & Pablito Pesadilla en portada \u2728",
   "name": "Oye Pop",
   "tracks": [
     {
@@ -686,7 +686,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 148738,
       "name": "Algo Bueno",
       "url": "https://open.spotify.com/track/1pc5dn5G4KH2ik9KKW9dxs"
@@ -918,7 +918,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 188461,
       "name": "antes",
       "url": "https://open.spotify.com/track/0BDmPtaZ37Tk7EL1Q2MMvU"
@@ -1946,7 +1946,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 163676,
       "name": "Buena Suerte",
       "url": "https://open.spotify.com/track/5mFhtA76jRmMgruoKlkQkv"
@@ -4963,6 +4963,24 @@
     },
     {
       "album": {
+        "name": "Estrellas Perennes",
+        "url": "https://open.spotify.com/album/33O8FW6LrLE2RqWLQva1o6"
+      },
+      "artists": [
+        {
+          "name": "Carlos Sadness",
+          "url": "https://open.spotify.com/artist/2LCcy9CZWwZ7Vvykt8IVVq"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188664,
+      "name": "Estrellas Perennes",
+      "url": "https://open.spotify.com/track/5Qv2gWEWY7huXvR0nqMSza"
+    },
+    {
+      "album": {
         "name": "DISTANTE & tarde !!!",
         "url": "https://open.spotify.com/album/2EYql05GEvhAARlphRH6xH"
       },
@@ -4996,6 +5014,24 @@
       "duration_ms": 183157,
       "name": "Est\u00fapida Inocente",
       "url": "https://open.spotify.com/track/7K1xys7lxKtsUDvzNzvcVi"
+    },
+    {
+      "album": {
+        "name": "Exagerado Amor",
+        "url": "https://open.spotify.com/album/6MS1PRdSSIHSuNnzFGwiTy"
+      },
+      "artists": [
+        {
+          "name": "Tony Aguirre",
+          "url": "https://open.spotify.com/artist/6twEaJ9RPRYiCmWapjG8xh"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237115,
+      "name": "Exagerado Amor",
+      "url": "https://open.spotify.com/track/1fRzpUBrqZyHFyFSzW6HLS"
     },
     {
       "album": {
@@ -5294,6 +5330,28 @@
       "duration_ms": 167870,
       "name": "Frida",
       "url": "https://open.spotify.com/track/4FJ3UEXLSb071ZWAmoYjyx"
+    },
+    {
+      "album": {
+        "name": "FRIKIAO",
+        "url": "https://open.spotify.com/album/368Ch0J8RAGA8eDG3BQShl"
+      },
+      "artists": [
+        {
+          "name": "AQROSS",
+          "url": "https://open.spotify.com/artist/1tg6SNEx6wOz4muQiXLBwI"
+        },
+        {
+          "name": "Pablito Pesadilla",
+          "url": "https://open.spotify.com/artist/41vcoPejPG3vv8emJ2R5Ox"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181333,
+      "name": "FRIKIAO",
+      "url": "https://open.spotify.com/track/6rnxsC5RsIoW4udv8sPIPB"
     },
     {
       "album": {
@@ -6502,7 +6560,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 155454,
       "name": "la del proceso",
       "url": "https://open.spotify.com/track/2MgYu1rPCtpBvO4NRl0XuB"
@@ -7746,7 +7804,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 210181,
       "name": "Mantra",
       "url": "https://open.spotify.com/track/4NoDlGcDYyRuAWdZPR9COL"
@@ -8004,7 +8062,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 173812,
       "name": "Me Gustas T\u00fa",
       "url": "https://open.spotify.com/track/19EYGI7tNhLwD6l6APT8f6"
@@ -8070,6 +8128,28 @@
       "duration_ms": 201529,
       "name": "Me Pasa (Piscis)",
       "url": "https://open.spotify.com/track/4xNlMIBSdUd4py9z0ia2Wi"
+    },
+    {
+      "album": {
+        "name": "Me Pierdo Contigo (Live from NPR's Tiny Desk)",
+        "url": "https://open.spotify.com/album/1I2h8j4tufLXy5kCrSnxwI"
+      },
+      "artists": [
+        {
+          "name": "Alex Ferreira",
+          "url": "https://open.spotify.com/artist/3COVuPWvshbsdm0kdMMTr7"
+        },
+        {
+          "name": "Silvana Estrada",
+          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270500,
+      "name": "Me Pierdo Contigo - Live from NPR's Tiny Desk",
+      "url": "https://open.spotify.com/track/6TdJOMLcOngsU0zBDrveZj"
     },
     {
       "album": {
@@ -8146,6 +8226,28 @@
       "duration_ms": 145000,
       "name": "Me Vas A Mat@r",
       "url": "https://open.spotify.com/track/1ZMsQAhPXiWEL7HDCR9nVE"
+    },
+    {
+      "album": {
+        "name": "Mejor Hotel",
+        "url": "https://open.spotify.com/album/5Y0N4CEIj93qbJTiuhOcK2"
+      },
+      "artists": [
+        {
+          "name": "Joaquin Medina",
+          "url": "https://open.spotify.com/artist/6bpv92ES2Vcv2OKA3DAhgw"
+        },
+        {
+          "name": "Micro TDH",
+          "url": "https://open.spotify.com/artist/1aWJsBQa67l72j1VT3D6Ow"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195000,
+      "name": "Mejor Hotel",
+      "url": "https://open.spotify.com/track/2sALZCytn8IqQK4eMvkNqH"
     },
     {
       "album": {
@@ -12960,7 +13062,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 264610,
       "name": "Te Quise Olvidar",
       "url": "https://open.spotify.com/track/0OdyVzNHEOyy61CqzucbEo"
@@ -14406,7 +14508,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 168463,
       "name": "YA NO TE",
       "url": "https://open.spotify.com/track/1QLBC1p9jzVOs4SPcKt7vF"
@@ -14626,7 +14728,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 208581,
       "name": "\u00c0NGELA",
       "url": "https://open.spotify.com/track/0ysR3nl5KkIwAej6c8qB2l"

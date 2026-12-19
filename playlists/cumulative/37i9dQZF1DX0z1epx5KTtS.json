@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-29",
-  "description": "The best of Coup\u00e9 D\u00e9cal\u00e9 and Biama from the continent to Paris. Photo : KOMMANDER SAMO",
+  "description": "The best of Coup\u00e9 D\u00e9cal\u00e9 and Biama from the continent to Paris. Photo : Agato",
   "name": "Coup\u00e9 D\u00e9cal\u00e9",
   "tracks": [
     {
@@ -2034,6 +2034,24 @@
       "duration_ms": 168756,
       "name": "DJAKOTO",
       "url": "https://open.spotify.com/track/4bbLwc6FSnibrV6iZeJ2hM"
+    },
+    {
+      "album": {
+        "name": "Djandjouya",
+        "url": "https://open.spotify.com/album/32nMoCjW4PjfYptTyDB1li"
+      },
+      "artists": [
+        {
+          "name": "Bigyne wiz",
+          "url": "https://open.spotify.com/artist/2wEFYJGGlDtJz7hrN2USb9"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139755,
+      "name": "Djandjouya",
+      "url": "https://open.spotify.com/track/5YdfUIQkDka0SsQBH1aEq4"
     },
     {
       "album": {

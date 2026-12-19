@@ -1547,6 +1547,28 @@
     },
     {
       "album": {
+        "name": "Estrella",
+        "url": "https://open.spotify.com/album/0weeK2PIS2b6eO9jWkbvmz"
+      },
+      "artists": [
+        {
+          "name": "Oblivion's Mighty Trash",
+          "url": "https://open.spotify.com/artist/3UKTWNfZH3dyR2hI1rNtUH"
+        },
+        {
+          "name": "Tuny D",
+          "url": "https://open.spotify.com/artist/0L5AaZ94npT6FbdTGNGdFH"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196000,
+      "name": "Estrella",
+      "url": "https://open.spotify.com/track/2Jzx8vqaMPLVGDBzv0ZH4j"
+    },
+    {
+      "album": {
         "name": "Exc\u00e1libur",
         "url": "https://open.spotify.com/album/74iGL5ud1G2NZ0B5rTFoFF"
       },
@@ -2364,7 +2386,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 276874,
       "name": "La Via Del Tren",
       "url": "https://open.spotify.com/track/39BvXMotxDZEC3HbncRpEN"

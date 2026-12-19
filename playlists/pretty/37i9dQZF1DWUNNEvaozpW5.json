@@ -1,6 +1,6 @@
 {
   "description": "Lo mejor del rock de aqu\u00ed, como Ultraligera.",
-  "num_followers": 621502,
+  "num_followers": 621528,
   "original_name": "Rock Espa\u00f1ol",
   "owner": {
     "name": "Spotify",
@@ -1043,22 +1043,6 @@
     {
       "added_at": "2026-12-10 23:01:13",
       "album": {
-        "name": "Ba\u00efonarena (Live)",
-        "url": "https://open.spotify.com/album/7i5eD0VAL2fdeUNO1IQBDj"
-      },
-      "artists": [
-        {
-          "name": "Manu Chao",
-          "url": "https://open.spotify.com/artist/6wH6iStAh4KIaWfuhf0NYM"
-        }
-      ],
-      "duration_ms": 288146,
-      "name": "Me Quedo Contigo (Si Me Das A Elegir) - Live Ba\u00efonarena",
-      "url": "https://open.spotify.com/track/6u9GgwXbMs5jJlA29zGHu5"
-    },
-    {
-      "added_at": "2026-12-10 23:01:13",
-      "album": {
         "name": "Gigante",
         "url": "https://open.spotify.com/album/3jf4hE1DY8n3eE8p7KpBVO"
       },
@@ -1071,6 +1055,22 @@
       "duration_ms": 218781,
       "name": "Cuarenta Mil",
       "url": "https://open.spotify.com/track/5m8gxrOo5vlwntpyn75eHF"
+    },
+    {
+      "added_at": "2026-12-10 23:01:13",
+      "album": {
+        "name": "Ba\u00efonarena (Live)",
+        "url": "https://open.spotify.com/album/7i5eD0VAL2fdeUNO1IQBDj"
+      },
+      "artists": [
+        {
+          "name": "Manu Chao",
+          "url": "https://open.spotify.com/artist/6wH6iStAh4KIaWfuhf0NYM"
+        }
+      ],
+      "duration_ms": 288146,
+      "name": "Me Quedo Contigo (Si Me Das A Elegir) - Live Ba\u00efonarena",
+      "url": "https://open.spotify.com/track/6u9GgwXbMs5jJlA29zGHu5"
     },
     {
       "added_at": "2026-12-10 23:01:13",
@@ -1363,22 +1363,6 @@
     {
       "added_at": "2026-12-10 23:01:13",
       "album": {
-        "name": "Dej\u00e9moslo Como Estaba",
-        "url": "https://open.spotify.com/album/5DdqS1tEM2HzExhj0fXK1G"
-      },
-      "artists": [
-        {
-          "name": "Alcal\u00e1 Norte",
-          "url": "https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR"
-        }
-      ],
-      "duration_ms": 207400,
-      "name": "Campos De Golf",
-      "url": "https://open.spotify.com/track/2POzBe7i64yZF0ngCST3MG"
-    },
-    {
-      "added_at": "2026-12-10 23:01:13",
-      "album": {
         "name": "Mediterr\u00e1naeo",
         "url": "https://open.spotify.com/album/7CZDkvrW1btWAv7oV0Sl3o"
       },
@@ -1395,18 +1379,18 @@
     {
       "added_at": "2026-12-10 23:01:13",
       "album": {
-        "name": "Turnedo (versi\u00f3n 2025)",
-        "url": "https://open.spotify.com/album/2qfp7ki85DSCNX5SEUQRCK"
+        "name": "Dej\u00e9moslo Como Estaba",
+        "url": "https://open.spotify.com/album/5DdqS1tEM2HzExhj0fXK1G"
       },
       "artists": [
         {
-          "name": "Ivan Ferreiro",
-          "url": "https://open.spotify.com/artist/3qUrABCNqnkb5gc2YmPVzP"
+          "name": "Alcal\u00e1 Norte",
+          "url": "https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR"
         }
       ],
-      "duration_ms": 191189,
-      "name": "Turnedo - versi\u00f3n 2025",
-      "url": "https://open.spotify.com/track/7LlPW9MCyp7YqbCRvNFe1V"
+      "duration_ms": 207400,
+      "name": "Campos De Golf",
+      "url": "https://open.spotify.com/track/2POzBe7i64yZF0ngCST3MG"
     },
     {
       "added_at": "2026-12-10 23:01:13",
@@ -1423,6 +1407,22 @@
       "duration_ms": 263506,
       "name": "Tu frialdad",
       "url": "https://open.spotify.com/track/2A3WfAbX9KHMQhewdpUiok"
+    },
+    {
+      "added_at": "2026-12-10 23:01:13",
+      "album": {
+        "name": "Turnedo (versi\u00f3n 2025)",
+        "url": "https://open.spotify.com/album/2qfp7ki85DSCNX5SEUQRCK"
+      },
+      "artists": [
+        {
+          "name": "Ivan Ferreiro",
+          "url": "https://open.spotify.com/artist/3qUrABCNqnkb5gc2YmPVzP"
+        }
+      ],
+      "duration_ms": 191189,
+      "name": "Turnedo - versi\u00f3n 2025",
+      "url": "https://open.spotify.com/track/7LlPW9MCyp7YqbCRvNFe1V"
     },
     {
       "added_at": "2026-12-10 23:01:13",
@@ -1507,18 +1507,18 @@
     {
       "added_at": "2026-12-10 23:01:13",
       "album": {
-        "name": "El Cuartito de la Lavadora / Flor de Piel",
-        "url": "https://open.spotify.com/album/0sxUR3hlAWnWGkkiqSmIsS"
+        "name": "Gigante",
+        "url": "https://open.spotify.com/album/4GQpWhe2XtYdluFaDjqRup"
       },
       "artists": [
         {
-          "name": "Rupatrupa",
-          "url": "https://open.spotify.com/artist/4NMzrymQlZzpXs0LT3Arei"
+          "name": "Leiva",
+          "url": "https://open.spotify.com/artist/5Hsv8dUHHOdnn72q4XIVz7"
         }
       ],
-      "duration_ms": 342714,
-      "name": "El Cuartito de la Lavadora",
-      "url": "https://open.spotify.com/track/1jqwXZqRwPxohSYCoH78Mj"
+      "duration_ms": 252874,
+      "name": "Gigante",
+      "url": "https://open.spotify.com/track/2utHyBwLp3ONsYUkGoWoPw"
     },
     {
       "added_at": "2026-12-10 23:01:13",
@@ -1539,18 +1539,18 @@
     {
       "added_at": "2026-12-10 23:01:13",
       "album": {
-        "name": "Gigante",
-        "url": "https://open.spotify.com/album/4GQpWhe2XtYdluFaDjqRup"
+        "name": "El Cuartito de la Lavadora / Flor de Piel",
+        "url": "https://open.spotify.com/album/0sxUR3hlAWnWGkkiqSmIsS"
       },
       "artists": [
         {
-          "name": "Leiva",
-          "url": "https://open.spotify.com/artist/5Hsv8dUHHOdnn72q4XIVz7"
+          "name": "Rupatrupa",
+          "url": "https://open.spotify.com/artist/4NMzrymQlZzpXs0LT3Arei"
         }
       ],
-      "duration_ms": 252874,
-      "name": "Gigante",
-      "url": "https://open.spotify.com/track/2utHyBwLp3ONsYUkGoWoPw"
+      "duration_ms": 342714,
+      "name": "El Cuartito de la Lavadora",
+      "url": "https://open.spotify.com/track/1jqwXZqRwPxohSYCoH78Mj"
     },
     {
       "added_at": "2026-12-10 23:01:13",
@@ -1627,22 +1627,6 @@
     {
       "added_at": "2026-12-10 23:01:13",
       "album": {
-        "name": "Los Singles",
-        "url": "https://open.spotify.com/album/4OHtmXevEbNgLl7nfa9IMG"
-      },
-      "artists": [
-        {
-          "name": "Barricada",
-          "url": "https://open.spotify.com/artist/5llr3wJl6JrJoHSJAR804R"
-        }
-      ],
-      "duration_ms": 245533,
-      "name": "En Blanco Y Negro",
-      "url": "https://open.spotify.com/track/0FJBWXOa9tYcJCxv1YxP9H"
-    },
-    {
-      "added_at": "2026-12-10 23:01:13",
-      "album": {
         "name": "Fitograf\u00eda",
         "url": "https://open.spotify.com/album/4zSihveMwgYWHA5Bkw29Ug"
       },
@@ -1655,6 +1639,22 @@
       "duration_ms": 269373,
       "name": "Por la boca vive el pez",
       "url": "https://open.spotify.com/track/1mOOMcUSzzsyzKmlukM1m4"
+    },
+    {
+      "added_at": "2026-12-10 23:01:13",
+      "album": {
+        "name": "Los Singles",
+        "url": "https://open.spotify.com/album/4OHtmXevEbNgLl7nfa9IMG"
+      },
+      "artists": [
+        {
+          "name": "Barricada",
+          "url": "https://open.spotify.com/artist/5llr3wJl6JrJoHSJAR804R"
+        }
+      ],
+      "duration_ms": 245533,
+      "name": "En Blanco Y Negro",
+      "url": "https://open.spotify.com/track/0FJBWXOa9tYcJCxv1YxP9H"
     },
     {
       "added_at": "2026-12-10 23:01:13",
@@ -1719,6 +1719,22 @@
     {
       "added_at": "2026-12-10 23:01:13",
       "album": {
+        "name": "Matricula De Honor/New Booklet",
+        "url": "https://open.spotify.com/album/4ajHTO6YQLBIgfsF9MpKBv"
+      },
+      "artists": [
+        {
+          "name": "Tequila",
+          "url": "https://open.spotify.com/artist/6stZWw6L5Sjy5m7OdUR3rO"
+        }
+      ],
+      "duration_ms": 180266,
+      "name": "Rock And Roll en la Plaza del Pueblo",
+      "url": "https://open.spotify.com/track/5fCYRuYxc1ox7yWKcKD6tf"
+    },
+    {
+      "added_at": "2026-12-10 23:01:13",
+      "album": {
         "name": "Otra noche sin dormir",
         "url": "https://open.spotify.com/album/753WFdgyz5M1h3ZQnSSQDL"
       },
@@ -1739,18 +1755,18 @@
     {
       "added_at": "2026-12-10 23:01:13",
       "album": {
-        "name": "Matricula De Honor/New Booklet",
-        "url": "https://open.spotify.com/album/4ajHTO6YQLBIgfsF9MpKBv"
+        "name": "La misma canci\u00f3n",
+        "url": "https://open.spotify.com/album/1MCpSDB8Ofg9qrjFizu4qU"
       },
       "artists": [
         {
-          "name": "Tequila",
-          "url": "https://open.spotify.com/artist/6stZWw6L5Sjy5m7OdUR3rO"
+          "name": "Sidecars",
+          "url": "https://open.spotify.com/artist/1OxGzd3ks0V8CVWtXT1VMj"
         }
       ],
-      "duration_ms": 180266,
-      "name": "Rock And Roll en la Plaza del Pueblo",
-      "url": "https://open.spotify.com/track/5fCYRuYxc1ox7yWKcKD6tf"
+      "duration_ms": 286534,
+      "name": "La misma canci\u00f3n",
+      "url": "https://open.spotify.com/track/5FzIQ5CdSgWekevt2916CE"
     },
     {
       "added_at": "2026-12-10 23:01:13",
@@ -1767,22 +1783,6 @@
       "duration_ms": 241608,
       "name": "SOY VIEJO PERO PUNKY",
       "url": "https://open.spotify.com/track/5UWWf8qAyPJYh9eDczJiPE"
-    },
-    {
-      "added_at": "2026-12-10 23:01:13",
-      "album": {
-        "name": "La misma canci\u00f3n",
-        "url": "https://open.spotify.com/album/1MCpSDB8Ofg9qrjFizu4qU"
-      },
-      "artists": [
-        {
-          "name": "Sidecars",
-          "url": "https://open.spotify.com/artist/1OxGzd3ks0V8CVWtXT1VMj"
-        }
-      ],
-      "duration_ms": 286534,
-      "name": "La misma canci\u00f3n",
-      "url": "https://open.spotify.com/track/5FzIQ5CdSgWekevt2916CE"
     },
     {
       "added_at": "2026-12-10 23:01:13",
@@ -1968,13 +1968,13 @@
       },
       "artists": [
         {
-          "name": "Pereza",
-          "url": "https://open.spotify.com/artist/6mfK6Q2tzLMEchAr0e9Uzu"
+          "name": "Tequila",
+          "url": "https://open.spotify.com/artist/6stZWw6L5Sjy5m7OdUR3rO"
         }
       ],
-      "duration_ms": 173226,
-      "name": "Pienso en Aquella Tarde",
-      "url": "https://open.spotify.com/track/0O3pXUg9rgLYgBJcO91b37"
+      "duration_ms": 190013,
+      "name": "Salta!!!",
+      "url": "https://open.spotify.com/track/4lpA2O8BwukysKGtUyMVtn"
     },
     {
       "added_at": "2026-12-10 23:01:13",
@@ -1984,13 +1984,13 @@
       },
       "artists": [
         {
-          "name": "Tequila",
-          "url": "https://open.spotify.com/artist/6stZWw6L5Sjy5m7OdUR3rO"
+          "name": "Pereza",
+          "url": "https://open.spotify.com/artist/6mfK6Q2tzLMEchAr0e9Uzu"
         }
       ],
-      "duration_ms": 190013,
-      "name": "Salta!!!",
-      "url": "https://open.spotify.com/track/4lpA2O8BwukysKGtUyMVtn"
+      "duration_ms": 173226,
+      "name": "Pienso en Aquella Tarde",
+      "url": "https://open.spotify.com/track/0O3pXUg9rgLYgBJcO91b37"
     },
     {
       "added_at": "2026-12-10 23:01:13",

@@ -4,7 +4,7 @@
 
 > The best of the legendary composer.
 
-137 songs - 10 hr 5 min
+138 songs - 10 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -26,6 +26,7 @@
 | [Davy Jones](https://open.spotify.com/track/6buHoQU9OTdbJrAuniVwGL) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Pirates of the Caribbean: Dead Man's Chest \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5eQEdvd6pq0uo2pQa56aUH) | 3:15 | 2021-07-26 |  |
 | [Day One](https://open.spotify.com/track/2H4zwjbv0D0ggDhf0E8j8j) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Interstellar \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7a78GiEowpaCa7ZJs44xUU) | 3:19 | 2021-07-26 |  |
 | [Day One \(Interstellar Theme\)](https://open.spotify.com/track/4WmB04GBqS4xPMYN9dHgBw) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Interstellar \(Original Motion Picture Soundtrack\) \[Expanded Edition\]](https://open.spotify.com/album/3B61kSKTxlY36cYgzvf3cP) | 3:19 | 2021-07-26 | 2024-04-19 |
+| [Desert Chant \- from "Dune: Part Three"](https://open.spotify.com/track/4JeHJOO9oKEIXfGVHn5FeQ) | [Timothée Chalamet](https://open.spotify.com/artist/6XowGYJnrtyso0fKDfK7xb), [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Dune: Part Three \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7jNmgdUlhSbJd9GywXBWiq) | 2:33 | 2026-12-18 |  |
 | [Dies Mercurii I Martius \- From The Da Vinci Code Original Motion Picture Soundtrack](https://open.spotify.com/track/20Y9QaknVufH479KzfBhjS) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ), [Richard Harvey](https://open.spotify.com/artist/3J8wY38gX35pp2soOa4vje) | [The Da Vinci Code](https://open.spotify.com/album/4GuLx38y1727p45spIvslr) | 6:03 | 2021-07-26 |  |
 | [Discombobulate](https://open.spotify.com/track/73GjO4GovgH7atouhm0rsW) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Sherlock Holmes \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7CuJ2PHqrlYMbJ2j1JttXO) | 2:24 | 2021-07-26 |  |
 | [Discombobulate](https://open.spotify.com/track/0cm6cAtRu0C0sEZzDjZFsx) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Sherlock Holmes \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/4eouZPpapIAd6TvYkUTGDq) | 2:25 | 2021-07-26 |  |

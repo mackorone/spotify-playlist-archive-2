@@ -1,6 +1,6 @@
 {
   "description": "Conhe\u00e7a as novas vozes da m\u00fasica sertaneja! Foto: Heitor & Henrique, Israel & Rodolffo",
-  "num_followers": 482843,
+  "num_followers": 482848,
   "original_name": "Gera\u00e7\u00e3o Sertaneja",
   "owner": {
     "name": "Spotify",
@@ -215,6 +215,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
+        "name": "Nando Moreno na Cavalgada, Vol. 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/08fgG5VnLebtUQvFqb8pYQ"
+      },
+      "artists": [
+        {
+          "name": "Nando Moreno",
+          "url": "https://open.spotify.com/artist/5Ej65Fc57FkxAlzXPZ2Z8t"
+        }
+      ],
+      "duration_ms": 166500,
+      "name": "Tanto Faz - Ao Vivo",
+      "url": "https://open.spotify.com/track/4QZXIh65DLZLnaJ0D4uSOr"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
         "name": "Tudo Menos Eu (Ao Vivo)",
         "url": "https://open.spotify.com/album/1dZDM4hUMAR9f3hxZE3gQS"
       },
@@ -235,18 +251,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Nando Moreno na Cavalgada, Vol. 1 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/08fgG5VnLebtUQvFqb8pYQ"
+        "name": "Ayala & Julio Cesar (Ao Vivo Em Goi\u00e2nia)",
+        "url": "https://open.spotify.com/album/3gFNUpamog1CINhbBhcygz"
       },
       "artists": [
         {
-          "name": "Nando Moreno",
-          "url": "https://open.spotify.com/artist/5Ej65Fc57FkxAlzXPZ2Z8t"
+          "name": "Ayala & Julio Cesar",
+          "url": "https://open.spotify.com/artist/71LzUs63QPYh0DpGVruDLh"
+        },
+        {
+          "name": "Panda",
+          "url": "https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz"
         }
       ],
-      "duration_ms": 166500,
-      "name": "Tanto Faz - Ao Vivo",
-      "url": "https://open.spotify.com/track/4QZXIh65DLZLnaJ0D4uSOr"
+      "duration_ms": 191369,
+      "name": "Sofrendo no Escuro - Ao Vivo",
+      "url": "https://open.spotify.com/track/0HmjUrTo98SR6DHGvXYGwS"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -267,26 +287,6 @@
       "duration_ms": 200446,
       "name": "Cora\u00e7\u00f5es Ego\u00edstas - Ao Vivo",
       "url": "https://open.spotify.com/track/2qkQepMIeGGSJJUMpADU4T"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
-        "name": "Ayala & Julio Cesar (Ao Vivo Em Goi\u00e2nia)",
-        "url": "https://open.spotify.com/album/3gFNUpamog1CINhbBhcygz"
-      },
-      "artists": [
-        {
-          "name": "Ayala & Julio Cesar",
-          "url": "https://open.spotify.com/artist/71LzUs63QPYh0DpGVruDLh"
-        },
-        {
-          "name": "Panda",
-          "url": "https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz"
-        }
-      ],
-      "duration_ms": 191369,
-      "name": "Sofrendo no Escuro - Ao Vivo",
-      "url": "https://open.spotify.com/track/0HmjUrTo98SR6DHGvXYGwS"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -367,6 +367,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
+        "name": "Rastros",
+        "url": "https://open.spotify.com/album/4kNt9qMV9sqePGrj9uUKD9"
+      },
+      "artists": [
+        {
+          "name": "Breno & Caio Cesar",
+          "url": "https://open.spotify.com/artist/0qzIE6qGhz0erJe0Fy8RHt"
+        }
+      ],
+      "duration_ms": 171684,
+      "name": "Rastros",
+      "url": "https://open.spotify.com/track/25X7VcSsx26elZFaso3vQv"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
         "name": "Papai e Mam\u00e3e (Ao Vivo)",
         "url": "https://open.spotify.com/album/5EawNPgczyiHwgeaByF0mx"
       },
@@ -387,22 +403,6 @@
       "duration_ms": 146000,
       "name": "Papai e Mam\u00e3e - Ao Vivo",
       "url": "https://open.spotify.com/track/5DsTj9hLyM1RD5ryNEmzqN"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
-        "name": "Rastros",
-        "url": "https://open.spotify.com/album/4kNt9qMV9sqePGrj9uUKD9"
-      },
-      "artists": [
-        {
-          "name": "Breno & Caio Cesar",
-          "url": "https://open.spotify.com/artist/0qzIE6qGhz0erJe0Fy8RHt"
-        }
-      ],
-      "duration_ms": 171684,
-      "name": "Rastros",
-      "url": "https://open.spotify.com/track/25X7VcSsx26elZFaso3vQv"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -443,22 +443,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "A Ruiva",
-        "url": "https://open.spotify.com/album/6b9uFOvH1gi2475a9vMrcl"
-      },
-      "artists": [
-        {
-          "name": "Jonathan Pacheco",
-          "url": "https://open.spotify.com/artist/2Zyq3ZucGUHbwdg7kgkp18"
-        }
-      ],
-      "duration_ms": 186428,
-      "name": "A Ruiva",
-      "url": "https://open.spotify.com/track/7afjrVvElkLj5xEhy91PrT"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Retronejo (Ao Vivo)",
         "url": "https://open.spotify.com/album/01wk7MYyaS6GEHKb9tpwzX"
       },
@@ -471,6 +455,22 @@
       "duration_ms": 145722,
       "name": "Cerveja Falando - Ao Vivo",
       "url": "https://open.spotify.com/track/0rD068pBtD2L4DAolWFD20"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "A Ruiva",
+        "url": "https://open.spotify.com/album/6b9uFOvH1gi2475a9vMrcl"
+      },
+      "artists": [
+        {
+          "name": "Jonathan Pacheco",
+          "url": "https://open.spotify.com/artist/2Zyq3ZucGUHbwdg7kgkp18"
+        }
+      ],
+      "duration_ms": 186428,
+      "name": "A Ruiva",
+      "url": "https://open.spotify.com/track/7afjrVvElkLj5xEhy91PrT"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -535,22 +535,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Barzin, Vol. 2 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6OMUQZatjKKedEXu1hV7Ig"
-      },
-      "artists": [
-        {
-          "name": "Bruna Lipiani",
-          "url": "https://open.spotify.com/artist/3qsb1v2HkuCUWGWI0rHOPK"
-        }
-      ],
-      "duration_ms": 178356,
-      "name": "Porteira Fechada - Ao Vivo",
-      "url": "https://open.spotify.com/track/1yAnmsUZERvZbolGbKwCFx"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Lugar Que Interessa",
         "url": "https://open.spotify.com/album/3wzn8k6wsC6FzqDy03CYKB"
       },
@@ -567,6 +551,22 @@
       "duration_ms": 164337,
       "name": "Lugar Que Interessa",
       "url": "https://open.spotify.com/track/7A9CAVUuNBsD0I5JaFX4hQ"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Barzin, Vol. 2 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6OMUQZatjKKedEXu1hV7Ig"
+      },
+      "artists": [
+        {
+          "name": "Bruna Lipiani",
+          "url": "https://open.spotify.com/artist/3qsb1v2HkuCUWGWI0rHOPK"
+        }
+      ],
+      "duration_ms": 178356,
+      "name": "Porteira Fechada - Ao Vivo",
+      "url": "https://open.spotify.com/track/1yAnmsUZERvZbolGbKwCFx"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -631,26 +631,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Conte\u00fado Abusivo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2U3WV15ARM57gJBQCYL4oG"
-      },
-      "artists": [
-        {
-          "name": "EMY",
-          "url": "https://open.spotify.com/artist/13fMx723suUQcpO78PPD8W"
-        },
-        {
-          "name": "Mariana Fagundes",
-          "url": "https://open.spotify.com/artist/63yBOaK3N1kG2g1M5ZxBox"
-        }
-      ],
-      "duration_ms": 165481,
-      "name": "Conte\u00fado Abusivo - Ao Vivo",
-      "url": "https://open.spotify.com/track/64WaTsz7QqYEXPYv0uidA7"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Cora\u00e7\u00e3o do Bruto (Ao Vivo)",
         "url": "https://open.spotify.com/album/2sHIiUvzJf4QYCZl2BR22I"
       },
@@ -667,6 +647,26 @@
       "duration_ms": 182570,
       "name": "Cora\u00e7\u00e3o do Bruto - Ao Vivo",
       "url": "https://open.spotify.com/track/7tXRESqmBQk9kd5NeLWDuP"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Conte\u00fado Abusivo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2U3WV15ARM57gJBQCYL4oG"
+      },
+      "artists": [
+        {
+          "name": "EMY",
+          "url": "https://open.spotify.com/artist/13fMx723suUQcpO78PPD8W"
+        },
+        {
+          "name": "Mariana Fagundes",
+          "url": "https://open.spotify.com/artist/63yBOaK3N1kG2g1M5ZxBox"
+        }
+      ],
+      "duration_ms": 165481,
+      "name": "Conte\u00fado Abusivo - Ao Vivo",
+      "url": "https://open.spotify.com/track/64WaTsz7QqYEXPYv0uidA7"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -731,6 +731,26 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
+        "name": "Mais 18",
+        "url": "https://open.spotify.com/album/5LSNuS83GtsRNFOYTsmb6h"
+      },
+      "artists": [
+        {
+          "name": "Jayne Martins",
+          "url": "https://open.spotify.com/artist/4lOuQLXOSijhR3rectatOm"
+        },
+        {
+          "name": "Lucca e Mateus",
+          "url": "https://open.spotify.com/artist/0410LsuDnINVvVPRBE7pOo"
+        }
+      ],
+      "duration_ms": 163605,
+      "name": "Mais 18",
+      "url": "https://open.spotify.com/track/2D5BT7DLrPLcz8CCGyvsAF"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
         "name": "Guarda Roupa (Ao Vivo)",
         "url": "https://open.spotify.com/album/7ISRu7phDPu6rhOvNb3lXX"
       },
@@ -771,22 +791,18 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Mais 18",
-        "url": "https://open.spotify.com/album/5LSNuS83GtsRNFOYTsmb6h"
+        "name": "Mo\u00e7a Do Vestido Preto (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2BMNdpnrpjfTkTLi7eGHG5"
       },
       "artists": [
         {
-          "name": "Jayne Martins",
-          "url": "https://open.spotify.com/artist/4lOuQLXOSijhR3rectatOm"
-        },
-        {
-          "name": "Lucca e Mateus",
-          "url": "https://open.spotify.com/artist/0410LsuDnINVvVPRBE7pOo"
+          "name": "S\u00e2mi Rico",
+          "url": "https://open.spotify.com/artist/6glVyoyoX2Rt180V8BzE0k"
         }
       ],
-      "duration_ms": 163605,
-      "name": "Mais 18",
-      "url": "https://open.spotify.com/track/2D5BT7DLrPLcz8CCGyvsAF"
+      "duration_ms": 155496,
+      "name": "Mo\u00e7a Do Vestido Preto - Ao Vivo",
+      "url": "https://open.spotify.com/track/22RkZFkkQ6ysBPTD2wigY7"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -823,22 +839,6 @@
       "duration_ms": 131277,
       "name": "Melhor Que Nada",
       "url": "https://open.spotify.com/track/3AO9yY4VXDs0lXkqjhUCVh"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
-        "name": "Mo\u00e7a Do Vestido Preto (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2BMNdpnrpjfTkTLi7eGHG5"
-      },
-      "artists": [
-        {
-          "name": "S\u00e2mi Rico",
-          "url": "https://open.spotify.com/artist/6glVyoyoX2Rt180V8BzE0k"
-        }
-      ],
-      "duration_ms": 155496,
-      "name": "Mo\u00e7a Do Vestido Preto - Ao Vivo",
-      "url": "https://open.spotify.com/track/22RkZFkkQ6ysBPTD2wigY7"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -899,6 +899,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
+        "name": "Dois Tipos de Gente (Ao Vivo em S\u00e3o Paulo)",
+        "url": "https://open.spotify.com/album/2novUiRmG54NHsEmTumUBL"
+      },
+      "artists": [
+        {
+          "name": "Thainara e Thatiane",
+          "url": "https://open.spotify.com/artist/0zbqv1rXBlxjfA0nkTvIN8"
+        }
+      ],
+      "duration_ms": 148750,
+      "name": "Dois Tipos de Gente (Ao Vivo em S\u00e3o Paulo)",
+      "url": "https://open.spotify.com/track/1abnsyQr0I5v6uZWw6YWlz"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
         "name": "Desce \u00c1lcool",
         "url": "https://open.spotify.com/album/3rcKvg4eioRnsf2x8ltth5"
       },
@@ -915,22 +931,6 @@
       "duration_ms": 132291,
       "name": "Desce \u00c1lcool",
       "url": "https://open.spotify.com/track/3nTHxfQNhlmCsWoR7TPJ2M"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
-        "name": "Dois Tipos de Gente (Ao Vivo em S\u00e3o Paulo)",
-        "url": "https://open.spotify.com/album/2novUiRmG54NHsEmTumUBL"
-      },
-      "artists": [
-        {
-          "name": "Thainara e Thatiane",
-          "url": "https://open.spotify.com/artist/0zbqv1rXBlxjfA0nkTvIN8"
-        }
-      ],
-      "duration_ms": 148750,
-      "name": "Dois Tipos de Gente (Ao Vivo em S\u00e3o Paulo)",
-      "url": "https://open.spotify.com/track/1abnsyQr0I5v6uZWw6YWlz"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -1035,18 +1035,18 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Donas do Bar em Goi\u00e2nia - Parte 1 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6Fgxf3hh1OXOjCDjPi5Dbk"
+        "name": "Sequ\u00eancia de Fotos (Ao Vivo)",
+        "url": "https://open.spotify.com/album/7pktxBCrRL1drzh01aWGtn"
       },
       "artists": [
         {
-          "name": "Donas do Bar",
-          "url": "https://open.spotify.com/artist/6fF0MJ2PuMeOuiJ1soyMcY"
+          "name": "Elis Justi",
+          "url": "https://open.spotify.com/artist/6RyDipQUMxlpR31UPdnilt"
         }
       ],
-      "duration_ms": 158982,
-      "name": "Duzent\u00e3o - Ao Vivo",
-      "url": "https://open.spotify.com/track/0SES1umyru6s8TpgcZqEi3"
+      "duration_ms": 165822,
+      "name": "Sequ\u00eancia de Fotos - Ao Vivo",
+      "url": "https://open.spotify.com/track/4EnJEBV61bd4A0HflT2Vfr"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -1071,6 +1071,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
+        "name": "Donas do Bar em Goi\u00e2nia - Parte 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6Fgxf3hh1OXOjCDjPi5Dbk"
+      },
+      "artists": [
+        {
+          "name": "Donas do Bar",
+          "url": "https://open.spotify.com/artist/6fF0MJ2PuMeOuiJ1soyMcY"
+        }
+      ],
+      "duration_ms": 158982,
+      "name": "Duzent\u00e3o - Ao Vivo",
+      "url": "https://open.spotify.com/track/0SES1umyru6s8TpgcZqEi3"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
         "name": "Do Vinho ao Caf\u00e9",
         "url": "https://open.spotify.com/album/0aTP82z3eE0QQJbR4ieeu3"
       },
@@ -1083,22 +1099,6 @@
       "duration_ms": 174517,
       "name": "Do Vinho ao Caf\u00e9",
       "url": "https://open.spotify.com/track/1nRWHXuu8jH3eYGKAYwcKu"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
-        "name": "Sequ\u00eancia de Fotos (Ao Vivo)",
-        "url": "https://open.spotify.com/album/7pktxBCrRL1drzh01aWGtn"
-      },
-      "artists": [
-        {
-          "name": "Elis Justi",
-          "url": "https://open.spotify.com/artist/6RyDipQUMxlpR31UPdnilt"
-        }
-      ],
-      "duration_ms": 165822,
-      "name": "Sequ\u00eancia de Fotos - Ao Vivo",
-      "url": "https://open.spotify.com/track/4EnJEBV61bd4A0HflT2Vfr"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -1179,22 +1179,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "No Rancho, Vol. 01 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/01bDZkfxolGLZ2kG18EHK6"
-      },
-      "artists": [
-        {
-          "name": "Ana Karla",
-          "url": "https://open.spotify.com/artist/7mw9XzFeAIy1kpWqdnuRG3"
-        }
-      ],
-      "duration_ms": 162837,
-      "name": "N\u00e3o Tenho Advogado - Ao Vivo",
-      "url": "https://open.spotify.com/track/5UThpd6uiIEi9cJWmNpKe6"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "M\u00e3os Juntas (Ao Vivo)",
         "url": "https://open.spotify.com/album/7sckhZS1n1hp0ucF9muWTK"
       },
@@ -1207,6 +1191,22 @@
       "duration_ms": 214571,
       "name": "M\u00e3os Juntas - Ao Vivo",
       "url": "https://open.spotify.com/track/1cd046aQyr3pb0jzsOPkRE"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "No Rancho, Vol. 01 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/01bDZkfxolGLZ2kG18EHK6"
+      },
+      "artists": [
+        {
+          "name": "Ana Karla",
+          "url": "https://open.spotify.com/artist/7mw9XzFeAIy1kpWqdnuRG3"
+        }
+      ],
+      "duration_ms": 162837,
+      "name": "N\u00e3o Tenho Advogado - Ao Vivo",
+      "url": "https://open.spotify.com/track/5UThpd6uiIEi9cJWmNpKe6"
     },
     {
       "added_at": "2026-11-20 03:01:05",

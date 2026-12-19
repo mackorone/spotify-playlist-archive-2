@@ -4,7 +4,7 @@
 
 > A lovely mix of videos from your favorite indie artists\. Cover: Phoebe Bridgers
 
-64 songs - 4 hr 14 min
+68 songs - 4 hr 27 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -21,6 +21,7 @@
 | [Billy Came Back](https://open.spotify.com/track/4llSkj7K4ekT5wzcLKd4C5) | [This Is Lorelei](https://open.spotify.com/artist/0GmYGGZZIU8vHbI0bAXZun) | [Billy Came Back](https://open.spotify.com/album/5PWPGFNrbIuXQoLcI8FsAe) | 3:09 | 2026-09-25 |  |
 | [blade bird](https://open.spotify.com/track/5RY51UkwC5SS89X9qXW9e0) | [Oklou](https://open.spotify.com/artist/6fFcUOFcbjeIuEomuUthkw) | [blade bird](https://open.spotify.com/album/7KgtoXh2EXyD7jikIw2BYd) | 3:42 | 2026-09-25 |  |
 | [Blood](https://open.spotify.com/track/6wRgOph8iyfGGygRUXDc7a) | [mary in the junkyard](https://open.spotify.com/artist/48Kc3HRodbvm5ropMf9B6M) | [Blood](https://open.spotify.com/album/4UY0VVYaL9eIZ7rmPqpFER) | 3:59 | 2026-09-25 |  |
+| [Bobby \- Live at Electric Lady](https://open.spotify.com/track/52RCuQPAWuowR8j3Mu5OWp) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG), [Brooklyn Youth Chorus](https://open.spotify.com/artist/1GWl4Xx2O4QywxMtxXI6mM) | [Bobby \(Live at Electric Lady\)](https://open.spotify.com/album/62iDqH72NLwAcwI39TqNLS) | 3:06 | 2026-12-18 |  |
 | [Body](https://open.spotify.com/track/6yz1PGEAOFc1mmKWM6PPuf) | [Julia Jacklin](https://open.spotify.com/artist/12fRkVfO2fUsz1QHgDAG3g) | [Julia Jacklin \- Body \[OFFICIAL MUSIC VIDEO\]](https://open.spotify.com/album/772CfYbcXbUvuKBdbK4uKN) | 5:06 | 2026-09-25 |  |
 | [Breathe](https://open.spotify.com/track/7GMeztgvk1J3h4gbl04rkF) | [Malcolm Todd](https://open.spotify.com/artist/7eKkW1zo5uzW8kUntiiBvz) | [Breathe](https://open.spotify.com/album/3C50R5v9TTZcZokYeLiohH) | 2:56 | 2026-09-25 |  |
 | [But Not Kiss](https://open.spotify.com/track/33Toupepl0eCyEwMFBhxd3) | [Faye Webster](https://open.spotify.com/artist/5szilpXHcwOqnyKLqGco5j) | [But Not Kiss](https://open.spotify.com/album/1VMdcmkaV1RbJ5x2FxnyVH) | 4:12 | 2026-09-25 |  |
@@ -34,6 +35,7 @@
 | [Good Looking](https://open.spotify.com/track/4GGMOcRqh3QXeVuNIkD69m) | [Suki Waterhouse](https://open.spotify.com/artist/5GGJosGMs08YEmKTZJe1fL) | [Good Looking](https://open.spotify.com/album/26ZQe74g5pQVsRbSJzF5uD) | 3:34 | 2026-09-25 | 2026-10-20 |
 | [Halfway](https://open.spotify.com/track/28ph07EU5S3GBf3MBIQnLj) | [Swapmeet](https://open.spotify.com/artist/02ngaZWfkvv0Fzmh7FhJqj) | [Halfway](https://open.spotify.com/album/4i8z4BCcPFAssvyseNUNId) | 3:33 | 2026-09-25 |  |
 | [He's My Man](https://open.spotify.com/track/38IcjLBfv9dXAZoJK7tgUN) | [Luvcat](https://open.spotify.com/artist/2IprcYDAYTYzCl4AJH3AuT) | [He's My Man](https://open.spotify.com/album/5gmLogVaSiIcZ20ilQjkks) | 3:56 | 2026-09-25 |  |
+| [HERE NOW](https://open.spotify.com/track/2DKudvFN7v0ppq0nFPZb8i) | [KatzPascale](https://open.spotify.com/artist/23vJAg53gio3DsY5jJof5H) | [HERE NOW / FRANK](https://open.spotify.com/album/1VHLQVhoFUUT8b8nRF1RG5) | 2:47 | 2026-12-18 |  |
 | [I Love You, I'm Sorry](https://open.spotify.com/track/6JJMWsidZ1rXZIE5Oe9Nut) | [Gracie Abrams](https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5) | [I Love You, I'm Sorry](https://open.spotify.com/album/512PpqB3XPiAdWd3YE9qBE) | 3:53 | 2026-09-25 |  |
 | [I'll Take It](https://open.spotify.com/track/5gJF4fvTyB8y9gtJEGQcnG) | [Sophia Stel](https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex) | [I'll Take It](https://open.spotify.com/album/6HMLPiHJ1I9DDf1TYxc7uP) | 3:24 | 2026-09-25 |  |
 | [I\-40](https://open.spotify.com/track/4RjwUtmjgetmbL5dztp0zC) | [Hudson Freeman](https://open.spotify.com/artist/6k3W2iGuRZrhUnfVZOMQo8) | [I\-40](https://open.spotify.com/album/1x6XdZ8rRNV05NArsDi8DL) | 3:51 | 2026-09-25 |  |
@@ -44,9 +46,11 @@
 | [Keep It To Yourself](https://open.spotify.com/track/76QoxYSnU7KCLju4gVdr3X) | [Love Spells](https://open.spotify.com/artist/5iiqhuffUTPEOjAUDj19IW) | [Keep It To Yourself](https://open.spotify.com/album/51USQqekHnufQYomSXRCOr) | 4:20 | 2026-09-25 |  |
 | [lao shi](https://open.spotify.com/track/7FFxqRnYHN97TOcm72KvT4) | [Helena Gao](https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h) | [lao shi](https://open.spotify.com/album/3HI9RfsGoJDqxXFt3yh1k0) | 2:11 | 2026-09-25 |  |
 | [Lazuli](https://open.spotify.com/track/3JRfdGSiX9p2OrvlNcMfcf) | [Beach House](https://open.spotify.com/artist/56ZTgzPBDge0OvCGgMO3OY) | [Lazuli](https://open.spotify.com/album/2OeVuF0zcn9o7vZZmjZ9AV) | 5:11 | 2026-09-25 |  |
+| [Long Lost Weekend \- Live at Electric Lady](https://open.spotify.com/track/3z6bIeSFdOvsoC1nut4JJg) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG), [Brooklyn Youth Chorus](https://open.spotify.com/artist/1GWl4Xx2O4QywxMtxXI6mM) | [Long Lost Weekend \(Live at Electric Lady\)](https://open.spotify.com/album/2UfPQ79NTfrt6fkKLeXXzn) | 4:17 | 2026-12-18 |  |
 | [Look At That Woman](https://open.spotify.com/track/3B47tkTozy9XcFdrrwZwtP) | [ROLE MODEL](https://open.spotify.com/artist/1dy5WNgIKQU6ezkpZs4y8z) | [Look At That Woman](https://open.spotify.com/album/45cJsjakFFxmeJxckRmtqg) | 3:29 | 2026-09-25 |  |
 | [Lost Boys](https://open.spotify.com/track/5jCIvo0SMGbBMYbPAzzijJ) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [Lost Boys](https://open.spotify.com/album/27icmvQUsd2y0DHUEp9P0x) | 4:23 | 2026-09-25 |  |
 | [Love It If We Made It](https://open.spotify.com/track/1OWBgaA5RpAtwYa9czJDk9) | [The 1975](https://open.spotify.com/artist/3mIj9lX2MWuHmhNCA7LSCW) | [Love It If We Made It](https://open.spotify.com/album/41Ggo5M6iWN36zN2AbPDtT) | 4:25 | 2026-09-25 |  |
+| [Mistletoe](https://open.spotify.com/track/6vlAZQ7volt0c4EWxRxdym) | [Sophia Stel](https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex) | [Mistletoe](https://open.spotify.com/album/0w8ltAebNxVLNWaikg7trM) | 3:39 | 2026-12-18 |  |
 | [of everyone in the world…](https://open.spotify.com/track/0YfpN0fhuguT8cnU7Yq4hV) | [Forrest Nolan](https://open.spotify.com/artist/3M8UUCqb0mIEn5S2lO13yv) | [of everyone in the world…](https://open.spotify.com/album/7fq7Yq9P2RVcJ1ivEuSHXE) | 2:59 | 2026-10-06 |  |
 | [Over country](https://open.spotify.com/track/506eYW3L8N4ViJ4gTwVHb6) | [Lizzy McAlpine](https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS) | [Over country](https://open.spotify.com/album/0BFwepGthMB319nJjcGhHe) | 5:02 | 2026-09-25 |  |
 | [Pushing It Down and Praying](https://open.spotify.com/track/6kzN48RtknrOWkOmi2k7y8) | [Lizzy McAlpine](https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS) | [Pushing It Down and Praying](https://open.spotify.com/album/1ZRTxcKjOpIIdluPlRnj7o) | 4:20 | 2026-09-25 |  |

@@ -3785,6 +3785,28 @@
     },
     {
       "album": {
+        "name": "Feel The Ecstasy",
+        "url": "https://open.spotify.com/album/4pA9DR8kfCAboGADytM5L1"
+      },
+      "artists": [
+        {
+          "name": "Kevin D'Angello",
+          "url": "https://open.spotify.com/artist/5cg7ESNx1k1NLAkdx78P9y"
+        },
+        {
+          "name": "Caroline Roxy",
+          "url": "https://open.spotify.com/artist/65E2g1HICX11fDBessVxkW"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141677,
+      "name": "Feel The Ecstasy",
+      "url": "https://open.spotify.com/track/2oJFLPOK9JTWoTVO2TBqrf"
+    },
+    {
+      "album": {
         "name": "For The Love Of Progressive EP 6.0",
         "url": "https://open.spotify.com/album/0bKpFKixMLQOta8jg47rSZ"
       },
@@ -9840,6 +9862,24 @@
       "duration_ms": 182343,
       "name": "The Final Countdown 2025",
       "url": "https://open.spotify.com/track/21bk4m2BIbuHZ6GKiPqFsG"
+    },
+    {
+      "album": {
+        "name": "The Grid EP",
+        "url": "https://open.spotify.com/album/4Oeg7KeQP2UAQzhPmXuqlM"
+      },
+      "artists": [
+        {
+          "name": "VE/RA",
+          "url": "https://open.spotify.com/artist/5vzzAbMiHvpgS9TzUcM7aC"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201891,
+      "name": "The Grid",
+      "url": "https://open.spotify.com/track/7B7BQ5tHEUHHk9BosWCRDA"
     },
     {
       "album": {

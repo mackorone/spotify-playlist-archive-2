@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1PgTwYgvl4t.md) - [plain]
 
 > Get served with the best Nigerian worship songs\. Cover: Kaestrings
 
-[Spotify](https://open.spotify.com/user/spotify) - 138,640 likes - 100 songs - 15 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 138,732 likes - 100 songs - 15 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

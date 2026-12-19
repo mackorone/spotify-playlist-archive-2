@@ -1,13 +1,29 @@
 {
   "description": "The latest tracks from Mad Decent. Featuring new cuts from TDJ, The Deep, Erika de Casier &amp; more.",
-  "num_followers": 49964,
+  "num_followers": 49962,
   "original_name": "Decent Weekly",
   "owner": {
     "name": "Mad Decent",
     "url": "https://open.spotify.com/user/maddecent"
   },
-  "snapshot_id": "AAAfIfob2OjTlmHhNCYbu2gaJJ+39ltD",
+  "snapshot_id": "AAAfJx+HcT2qngGQogAfWSAZAmOCzbyM",
   "tracks": [
+    {
+      "added_at": "2026-12-18 17:40:40",
+      "album": {
+        "name": "Anything & Everything",
+        "url": "https://open.spotify.com/album/1HfWmSjwMdoNbR4xteR3dE"
+      },
+      "artists": [
+        {
+          "name": "Glayden",
+          "url": "https://open.spotify.com/artist/5GsNEQd9Q8J3Yi721r1Tsj"
+        }
+      ],
+      "duration_ms": 193636,
+      "name": "Anything & Everything",
+      "url": "https://open.spotify.com/track/62ag4BoRG77PrOoC2ySliH"
+    },
     {
       "added_at": "2026-12-17 22:48:31",
       "album": {
@@ -25,20 +41,20 @@
       "url": "https://open.spotify.com/track/6ckPCerqHpfN5zmLJBaHUd"
     },
     {
-      "added_at": "2026-12-17 22:49:13",
+      "added_at": "2026-12-02 05:43:10",
       "album": {
-        "name": "KRAZY AUDIO",
-        "url": "https://open.spotify.com/album/1GZ77sNvSytJg39nRCad17"
+        "name": "Whispers",
+        "url": "https://open.spotify.com/album/5Mo6eSAVWITxgvIjfAeLF7"
       },
       "artists": [
         {
-          "name": "Dyltwosix",
-          "url": "https://open.spotify.com/artist/00J6Tan9XAjt4RDwcWUqmj"
+          "name": "Erika de Casier",
+          "url": "https://open.spotify.com/artist/1nIJEqPyIj5qutlgWNmQB0"
         }
       ],
-      "duration_ms": 167811,
-      "name": "KRAZY AUDIO",
-      "url": "https://open.spotify.com/track/6SNVWeOAQzgxdKR35bpLuG"
+      "duration_ms": 224800,
+      "name": "Whispers",
+      "url": "https://open.spotify.com/track/4JQbBJYPjnQjqmTeuNb4VK"
     },
     {
       "added_at": "2026-12-17 22:49:32",
@@ -57,6 +73,22 @@
       "url": "https://open.spotify.com/track/3bSUh4YyprYxAluY8zHw1o"
     },
     {
+      "added_at": "2026-12-17 22:49:13",
+      "album": {
+        "name": "KRAZY AUDIO",
+        "url": "https://open.spotify.com/album/1GZ77sNvSytJg39nRCad17"
+      },
+      "artists": [
+        {
+          "name": "Dyltwosix",
+          "url": "https://open.spotify.com/artist/00J6Tan9XAjt4RDwcWUqmj"
+        }
+      ],
+      "duration_ms": 167811,
+      "name": "KRAZY AUDIO",
+      "url": "https://open.spotify.com/track/6SNVWeOAQzgxdKR35bpLuG"
+    },
+    {
       "added_at": "2026-12-17 23:02:00",
       "album": {
         "name": "Baddies forced to wait",
@@ -71,22 +103,6 @@
       "duration_ms": 181215,
       "name": "Baddies forced to wait",
       "url": "https://open.spotify.com/track/3QIUPxTtg1kvMFyrtmktk4"
-    },
-    {
-      "added_at": "2026-12-02 05:43:10",
-      "album": {
-        "name": "Whispers",
-        "url": "https://open.spotify.com/album/5Mo6eSAVWITxgvIjfAeLF7"
-      },
-      "artists": [
-        {
-          "name": "Erika de Casier",
-          "url": "https://open.spotify.com/artist/1nIJEqPyIj5qutlgWNmQB0"
-        }
-      ],
-      "duration_ms": 224800,
-      "name": "Whispers",
-      "url": "https://open.spotify.com/track/4JQbBJYPjnQjqmTeuNb4VK"
     },
     {
       "added_at": "2026-12-01 19:03:17",

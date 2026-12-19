@@ -4,7 +4,7 @@
 
 > Resonancias extraordinarias de luminiscencia inclasificable\. Con Irepelusa en portada.
 
-339 songs - 18 hr 39 min
+340 songs - 18 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -104,6 +104,7 @@
 | [El corazón no engaña a su dueño \(ECNEASD\)](https://open.spotify.com/track/68xkXOW4aA6oFOsXGsg0Gj) | [La Lá](https://open.spotify.com/artist/7nZ3e67Mo4DLU1RC81KX8H), [Iluso](https://open.spotify.com/artist/0i51gGztiY5rG4qdmkQeCP) | [El corazón no engaña a su dueño \(ECNEASD\)](https://open.spotify.com/album/3zvfgER0YAVkUu64r72r8P) | 2:53 | 2023-09-22 | 2023-10-21 |
 | [EL DÍA DEL AMIGO](https://open.spotify.com/track/74eICpWmMuVmBtaOr3YqPN) | [CA7RIEL & Paco Amoroso](https://open.spotify.com/artist/6I8TDGeUmmLom8auKPzMdX) | [PAPOTA](https://open.spotify.com/album/1NDJk94691Vydq1IrIeGC0) | 2:50 | 2025-08-01 | 2026-05-23 |
 | [El Fondo Del Mar](https://open.spotify.com/track/0IZDehr1gLrSW8KnqSA4Xb) | [Armenia](https://open.spotify.com/artist/4FmrAtWfKHAIysakSpmatx) | [El Fondo Del Mar](https://open.spotify.com/album/6w3vkKC7lecNEsOZKLrMIv) | 3:35 | 2026-01-30 | 2026-05-09 |
+| [El huevo o la gallina](https://open.spotify.com/track/2HcuWr8YvRNWzONnOGK50Z) | [Juan Pablo Vega](https://open.spotify.com/artist/2PfyKA4qhjkxUVkerTCxz0) | [Cachacoleto \(Deluxe\)](https://open.spotify.com/album/3wQjSe6ermmRXgwsiuqTF0) | 3:34 | 2026-12-18 |  |
 | [El Juego](https://open.spotify.com/track/32JCK5B9YEYNVpDNdZKZ32) | [Lorena Blume](https://open.spotify.com/artist/3rv2Lj8grP2g6UhyD98L6W), [Lido Pimienta](https://open.spotify.com/artist/1IdkKQ9CM1i0wygfxYV4Z3) | [El Juego](https://open.spotify.com/album/2azntgtYhJNnQqjMNglofk) | 3:37 | 2025-06-20 | 2026-05-09 |
 | [El Rio](https://open.spotify.com/track/2NqjGg4EqGXJdByHPE3ptK) | [Loyal Lobos](https://open.spotify.com/artist/26BPVK55HCqiBNb32TXfBf) | [El Rio](https://open.spotify.com/album/1VpvgK7zD5GMTB33PJ8tlb) | 2:14 | 2023-09-22 | 2023-10-14 |
 | [El Triste](https://open.spotify.com/track/0u7u1vVxQHagcqOK1lANhL) | [Kevin Kaarl](https://open.spotify.com/artist/6OBGbSaBUvQtk9wpQfDbOE) | [El Triste](https://open.spotify.com/album/6ZvocIvlt006fUlDF1d7Nq) | 4:45 | 2025-04-04 | 2026-04-25 |
@@ -344,7 +345,7 @@
 | [Ya no estás](https://open.spotify.com/track/5nPUP7GjkfASfMP6PUu1dC) | [Kei Linch](https://open.spotify.com/artist/343DJXR8dV27YepfAS5uGf) | [Ya no estás](https://open.spotify.com/album/69KictUlgQGyu9OQ7J438h) | 2:42 | 2026-01-30 | 2026-09-19 |
 | [Yo no pasé por aquí](https://open.spotify.com/track/1Hr8MRlGfi8JR1VbtmWk8s) | [Alejandro y Maria Laura](https://open.spotify.com/artist/3jAurSJUGt2LY7V417BF0u), [Muerdo](https://open.spotify.com/artist/3Tn4gmQQde9am94ntk2NBq) | [Yo no pasé por aquí](https://open.spotify.com/album/1K3GtmQI0i9NNnWJZ9q7wA) | 3:27 | 2024-02-02 | 2024-04-13 |
 | [Yo te llevo](https://open.spotify.com/track/5Dnp6m0HaBJBEA70d1p8S6) | [Piel Camaleón](https://open.spotify.com/artist/1cfJThcgMhg9IU5kYVhUbq), [Plastical People](https://open.spotify.com/artist/2CRgHQ611m9QPLCSN2G3k6) | [audio cámara flash \(Deluuuuxe\)](https://open.spotify.com/album/756e3ACRKLdFVJHiBX55wg) | 3:07 | 2026-12-04 |  |
-| [yourmovie](https://open.spotify.com/track/58i2W3ysfBLyeBqOWdlqI1) | [Piel Camaleón](https://open.spotify.com/artist/1cfJThcgMhg9IU5kYVhUbq), [Lunalé](https://open.spotify.com/artist/19JUD3vdAL8B0G7hpxQHuu) | [audio cámara flash](https://open.spotify.com/album/4aCgaAk5Etw04smccyarhM) | 2:25 | 2026-10-09 |  |
+| [yourmovie](https://open.spotify.com/track/58i2W3ysfBLyeBqOWdlqI1) | [Piel Camaleón](https://open.spotify.com/artist/1cfJThcgMhg9IU5kYVhUbq), [Lunalé](https://open.spotify.com/artist/19JUD3vdAL8B0G7hpxQHuu) | [audio cámara flash](https://open.spotify.com/album/4aCgaAk5Etw04smccyarhM) | 2:25 | 2026-10-09 | 2026-12-19 |
 | [¡Cuántas Veces!](https://open.spotify.com/track/1VOctrAPWBD54MY4WHYmU2) | [Katie James](https://open.spotify.com/artist/22CvgjvwICkeXjcYWLykD3) | [Respirar](https://open.spotify.com/album/0Drx3BVtsnApCkXvLgLlZz) | 3:36 | 2026-03-18 | 2026-03-27 |
 | [Ángel](https://open.spotify.com/track/1cLl605RLNVbleRjNjZZz2) | [Simon Grossmann](https://open.spotify.com/artist/6t38N9HASTn9ca0PIxfReQ) | [Mostly Fresh](https://open.spotify.com/album/53phqGvLGYTs2BrqyF5YvR) | 2:47 | 2023-11-24 | 2024-01-20 |
 

@@ -345,6 +345,28 @@
     },
     {
       "album": {
+        "name": "El Muchacho de los Tratos",
+        "url": "https://open.spotify.com/album/36UjbeQDdQRoV0LqhXoXsy"
+      },
+      "artists": [
+        {
+          "name": "Los Bohemios de Sinaloa",
+          "url": "https://open.spotify.com/artist/3x1ZLPgWf6jDKeGUifNxE7"
+        },
+        {
+          "name": "Ariel Camacho y Los Plebes Del Rancho",
+          "url": "https://open.spotify.com/artist/2Lxa3SFNEW0alfRvtdXOul"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180401,
+      "name": "El Muchacho de los Tratos",
+      "url": "https://open.spotify.com/track/6WuipZrz4PzZ3XKu1U3AiN"
+    },
+    {
+      "album": {
         "name": "El Karma (Deluxe Version)",
         "url": "https://open.spotify.com/album/2ReeGlHU8J7gkxsMGlpNhY"
       },

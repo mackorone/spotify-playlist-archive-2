@@ -2,9 +2,9 @@
 
 ### [Coffee house \| Koffie & Chill](https://open.spotify.com/playlist/0PzTB0SzhsYdmq3lvb0zgv)
 
-> Chill acoustic, mellow pop and singer\-songwriter music for focus, relaxation, studying and working\. Coffee house vibes and calm background music for a cozy café or lounge mood \|\| Rustige achtergrond afspeellijst voor ontspanning, studeren en werken, met ontspannen muziek voor een koffie tent sfeer.
+> Chill acoustic, mellow pop and singer\-songwriter music for focus, relaxation, studying and working\. Coffee vibes and calm background music for a cozy café or lounge mood \|\| Rustige achtergrond afspeellijst voor ontspanning, studeren en werken, met ontspannen muziek voor een koffie tent sfeer\. Kerst
 
-631 songs - 1 day 11 hr 13 min
+633 songs - 1 day 11 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -221,6 +221,7 @@
 | [Hanging on Hope](https://open.spotify.com/track/2VlikHNvR4PcBzQwJBGqzt) | [Buffalo Traffic Jam](https://open.spotify.com/artist/22LEPYRDhoThnbpShy6fV7) | [Hanging on Hope](https://open.spotify.com/album/7G19bGALEOrsvf2BRqVckz) | 3:43 | 2026-03-13 |  |
 | [Hannah Montana](https://open.spotify.com/track/4cbiqQu0CPmSGggAItMrx0) | [Rex Orange County](https://open.spotify.com/artist/7pbDxGE6nQSZVfiFdq9lOL) | [Hannah Montana](https://open.spotify.com/album/6PS6r4GQ2hG1QtOVrKC31X) | 3:33 | 2026-10-16 | 2026-11-14 |
 | [Happiness Anytime](https://open.spotify.com/track/06CdB50OBa7Y3MjNLmX63q) | [Leon Bridges](https://open.spotify.com/artist/3qnGvpP8Yth1AqSBMqON5x) | [Happiness Anytime: Part 2](https://open.spotify.com/album/7dn6XRgEhJV7DRnupARxs9) | 2:38 | 2026-08-25 |  |
+| [hate this city](https://open.spotify.com/track/17dAvJIP2mhOFrda7qpNxy) | [Rex Orange County](https://open.spotify.com/artist/7pbDxGE6nQSZVfiFdq9lOL) | [hate this city / goodbye to love](https://open.spotify.com/album/16f4kPye4DqVOV845G8cc8) | 3:26 | 2026-12-18 |  |
 | [He Loves Us Both \(feat\. H.E.R.\)](https://open.spotify.com/track/5SvKcEK87sdbOyrthx9ZAU) | [Lila Iké](https://open.spotify.com/artist/0uAUrmEQbwcDFzg0v7VicO), [H.E.R.](https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os) | [He Loves Us Both \(feat\. H.E.R.\)](https://open.spotify.com/album/0x1tZBPycC2BPbosebRSr5) | 3:41 | 2025-07-18 |  |
 | [He Said, She Said](https://open.spotify.com/track/0WVqGklPRYtJD9bjWiMXvM) | [Khamari](https://open.spotify.com/artist/6kmDosYCYjFQtywDq0DLPZ) | [To Dry a Tear](https://open.spotify.com/album/30ObM5UE8nSeiMYURlo4id) | 3:44 | 2025-08-22 | 2025-11-01 |
 | [healthy habit](https://open.spotify.com/track/3jYZFB7ohoWPuZ5wLhZkuk) | [Madison Beer](https://open.spotify.com/artist/2kRfqPViCqYdSGhYSM9R0Q) | [locket](https://open.spotify.com/album/766kQKYQvONQk339t5payy) | 1:56 | 2026-01-16 | 2026-02-20 |
@@ -230,6 +231,7 @@
 | [Heavy on My Soul](https://open.spotify.com/track/0eVYZZq53ITKg7FGKQf3wR) | [Jungle](https://open.spotify.com/artist/59oA5WbbQvomJz2BuRG071) | [Sunshine](https://open.spotify.com/album/6xvFXJsIgOC70xQMwho7do) | 3:21 | 2026-09-09 |  |
 | [Hell N Back \(feat\. Summer Walker\)](https://open.spotify.com/track/0jcw8cJf3TNMZN0BXlueML) | [Bakar](https://open.spotify.com/artist/3K2Srho6NCF3o9MswGR76H), [Summer Walker](https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS) | [Halo](https://open.spotify.com/album/2VJD6kU8nmxXVrScRyddqV) | 3:15 | 2025-07-18 | 2026-01-15 |
 | [Hello My Old Lover](https://open.spotify.com/track/2ZMetkVW6HlEE5T0Paei2Z) | [Dove Cameron](https://open.spotify.com/artist/2W8yFh0Ga6Yf3jiayVxwkE) | [Hello My Old Lover](https://open.spotify.com/album/576OBHrTMTv0uNbSrCZQHp) | 3:09 | 2025-11-07 | 2026-02-19 |
+| [Helplessly Hoping](https://open.spotify.com/track/67sHJMGdzCQWluBzPw4bOp) | [Ruel](https://open.spotify.com/artist/5xkAtLTf309LAGZTbvULBn), [War Child Australia](https://open.spotify.com/artist/6sUxWZARLpqGR29ZgdmYOr) | [Forever Young](https://open.spotify.com/album/3M5nckC9bQo1qV3C968bgL) | 2:35 | 2026-12-18 |  |
 | [Her Face](https://open.spotify.com/track/2fa8SftlyWKUaBfRyCjPiq) | [Isabel LaRosa](https://open.spotify.com/artist/5arKwJZEvT5uKq4o0JfqR4) | [Her Face](https://open.spotify.com/album/1bznvIKet5ndYNcpMjIehg) | 3:23 | 2025-11-07 | 2026-02-19 |
 | [Here Honey](https://open.spotify.com/track/1uF0hzguOCWKw3ntEaH73u) | [Esmeralda Road](https://open.spotify.com/artist/6S9cVNSaKsE2rdeVqban5w) | [Here Honey](https://open.spotify.com/album/28FYJakvYebJS5qtd2OmIa) | 3:38 | 2026-10-30 |  |
 | [Here Then We're Gone \- From The Hunger Games: Sunrise on the Reaping \- The Album](https://open.spotify.com/track/6xNzyD86vjr7FFaW7uk83G) | [Ella Langley](https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8), [The Hunger Games](https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF) | [Here Then We're Gone](https://open.spotify.com/album/2U94N59iUPCBcaeFFPO1e6) | 4:06 | 2026-11-13 |  |

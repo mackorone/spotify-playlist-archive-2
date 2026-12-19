@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "Ultimate 101 Punjabi Hits with Shubh",
+  "description": "Ultimate 101 Punjabi Hits with Kunwarr",
   "name": "Punjabi 101",
   "tracks": [
     {
@@ -924,7 +924,7 @@
       ],
       "date_added": "2025-07-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 153402,
       "name": "Akh Gabru Di",
       "url": "https://open.spotify.com/track/4p4n1ISof9WQG6USGDlGMe"
@@ -3308,7 +3308,7 @@
       ],
       "date_added": "2025-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 211836,
       "name": "Deewana",
       "url": "https://open.spotify.com/track/2KDDpTTvMODGoo3vmz29x4"
@@ -3554,6 +3554,32 @@
       "duration_ms": 195200,
       "name": "Dil Dardeh",
       "url": "https://open.spotify.com/track/0ku4NlnENAuhWyYnKfI4DA"
+    },
+    {
+      "album": {
+        "name": "Dil Diyan Gallan (From \"Sanjog\")",
+        "url": "https://open.spotify.com/album/5aieLkJ16iYGfj0raroxhX"
+      },
+      "artists": [
+        {
+          "name": "Jassie Gill",
+          "url": "https://open.spotify.com/artist/3xZnxcyeC0vVaJvEA9VqrA"
+        },
+        {
+          "name": "Happy Raikoti",
+          "url": "https://open.spotify.com/artist/6q71Xu33Q9DBhLFSUCLMUM"
+        },
+        {
+          "name": "Avvy Sra",
+          "url": "https://open.spotify.com/artist/4qjiRRFcM4WZ0aJ3IHdWPN"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198571,
+      "name": "Dil Diyan Gallan (From \"Sanjog\")",
+      "url": "https://open.spotify.com/track/2NLvE4FT9ecCtr5S1tmHzk"
     },
     {
       "album": {
@@ -4712,7 +4738,7 @@
       ],
       "date_added": "2025-06-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 167995,
       "name": "Garroor",
       "url": "https://open.spotify.com/track/0rR7f4QGCEURzJpm8NwJuT"
@@ -8091,6 +8117,28 @@
     },
     {
       "album": {
+        "name": "Mohabbat Si Zamaana Si",
+        "url": "https://open.spotify.com/album/1ZwRsFkVDcq5vfAIJA05sh"
+      },
+      "artists": [
+        {
+          "name": "Sandeep Aulakh",
+          "url": "https://open.spotify.com/artist/3allL5EVHCpBzNZHN2JCc5"
+        },
+        {
+          "name": "Honey Dhillon",
+          "url": "https://open.spotify.com/artist/0d4qS5KvrIwi0l5OMiftsH"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166363,
+      "name": "Mohabbat Si Zamaana Si",
+      "url": "https://open.spotify.com/track/62W9llkCtXXJmBDxN7FlR9"
+    },
+    {
+      "album": {
         "name": "Mombattiye",
         "url": "https://open.spotify.com/album/590RLFrfBBcRJyZyeqvt5R"
       },
@@ -8704,7 +8752,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 183416,
       "name": "Ni Sohniye",
       "url": "https://open.spotify.com/track/4Xwtr4VOcV71rSAk6YACaz"
@@ -9702,6 +9750,32 @@
       "duration_ms": 224146,
       "name": "Pasoori",
       "url": "https://open.spotify.com/track/7lvDsmTRXFE3dK4OjvRiWB"
+    },
+    {
+      "album": {
+        "name": "Pataka",
+        "url": "https://open.spotify.com/album/1Yy3G6uk0cUJSmALupaltQ"
+      },
+      "artists": [
+        {
+          "name": "Kulwinder Sohi",
+          "url": "https://open.spotify.com/artist/4ZuPcTmzv64QazoSJizaxe"
+        },
+        {
+          "name": "Husan Galwatti",
+          "url": "https://open.spotify.com/artist/6QYK5wmqsrKJc9NRkDkEq2"
+        },
+        {
+          "name": "Gaiphy",
+          "url": "https://open.spotify.com/artist/0skC3fyzwvZzjtrJ4iUP7B"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151778,
+      "name": "Pataka",
+      "url": "https://open.spotify.com/track/5JXUB5CjYW8ZWpEiiQpsZ6"
     },
     {
       "album": {
@@ -11884,6 +11958,32 @@
       "duration_ms": 158048,
       "name": "Street Style",
       "url": "https://open.spotify.com/track/4RULn5FlCuqIFSreEVp2Lb"
+    },
+    {
+      "album": {
+        "name": "STT",
+        "url": "https://open.spotify.com/album/0ri8untkRB6YLPJJ5iUPYz"
+      },
+      "artists": [
+        {
+          "name": "Navaan Sandhu",
+          "url": "https://open.spotify.com/artist/6PdJJhJWHFRtoERTQ8JGq1"
+        },
+        {
+          "name": "Bajwa",
+          "url": "https://open.spotify.com/artist/235cIEn6QoaIkUtO2lLQzA"
+        },
+        {
+          "name": "RXTRO",
+          "url": "https://open.spotify.com/artist/7lGDbXQAFrqSli1Xg28orT"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246279,
+      "name": "STT",
+      "url": "https://open.spotify.com/track/4PI0smI6y2cRiJMcVjgEIb"
     },
     {
       "album": {

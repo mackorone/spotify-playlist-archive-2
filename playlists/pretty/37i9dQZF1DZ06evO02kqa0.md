@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO02kqa0.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 41,211 likes - 50 songs - 3 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 41,215 likes - 50 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO02kqa0.md) - [plain]
 | 49 | [Saint\-Saëns: Samson et Dalila, Op\. 47, Act 1: "Printemps qui commence" \(Dalila\)](https://open.spotify.com/track/4m6ytPVequobQIcSBAwuHH) | [Camille Saint\-Saëns](https://open.spotify.com/artist/436sYg6CZhNefQJogaXeK0), [Maria Callas](https://open.spotify.com/artist/0bjdfjE8XbLa2Odstu6E1E), [Georges Prêtre](https://open.spotify.com/artist/5lfbI21DXOiKTCT3Gb802r), [French National Radio Orchestra](https://open.spotify.com/artist/32qnav8uyfq88NUle7CnhZ) | [Callas sings Great Arias from French Operas \- Callas Remastered](https://open.spotify.com/album/1oolP2nPF4furJV0ubUALc) | 5:18 |
 | 50 | [Bellini: La sonnambula, Act 2: "Ah! non credea mirarti" \(Amina, Elvino\)](https://open.spotify.com/track/3pnz6iH26OTEYGjIXmeiVv) | [Vincenzo Bellini](https://open.spotify.com/artist/6AphpMkKDU4I3Z6XaGu1UV), [Maria Callas](https://open.spotify.com/artist/0bjdfjE8XbLa2Odstu6E1E), [Nicola Monti](https://open.spotify.com/artist/1XjJAHf6nVO3YXcjmM7Voe), [Orchestra del Teatro alla Scala, Milano](https://open.spotify.com/artist/7JdPe4gzrYmbcko3FTav57) | [Bellini: La sonnambula \(1957 \- Votto\) \- Callas Remastered](https://open.spotify.com/album/5Fv6QjtHNRwWZAXy9tdKeX) | 4:43 |
 
-Snapshot ID: `ayCDAAAAAACGPPzCwxo77U0WRHFe/OAI`
+Snapshot ID: `ayHUgAAAAABgzVEnYUq6vQA2rXLRAx00`

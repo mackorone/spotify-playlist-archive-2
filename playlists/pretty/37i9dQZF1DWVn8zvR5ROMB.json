@@ -1,51 +1,259 @@
 {
-  "description": "Country music's latest offerings featuring Kameron Marlowe, Charles Wesley Godwin with Bebe Stockwell, Abbie Callahan with Meels and more.",
-  "num_followers": 413799,
+  "description": "Country music's latest offerings featuring Matt Schuster, Twin Fin and more.",
+  "num_followers": 413849,
   "original_name": "All New Country",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMRCBZoc/gz5l6LTryFLukrpnNkf",
+  "snapshot_id": "AAAAAI9fH8jvmhJhDCbt89sI7F+NPva0",
   "tracks": [
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
-        "name": "Never Said Goodbye",
-        "url": "https://open.spotify.com/album/4iDVLks3GHobJAYXuNb4ht"
+        "name": "Tequila Bottles",
+        "url": "https://open.spotify.com/album/37OcpLpVJhJgvxUD3n1ffr"
       },
       "artists": [
         {
-          "name": "Kameron Marlowe",
-          "url": "https://open.spotify.com/artist/31n3CN1jSC5ALUJ9dwT8UI"
+          "name": "Matt Schuster",
+          "url": "https://open.spotify.com/artist/4HNYqvVDimiWSfGfSyGJGD"
         }
       ],
-      "duration_ms": 199266,
-      "name": "Never Said Goodbye",
-      "url": "https://open.spotify.com/track/1hss39sCbvyNYuW4Jlfw4w"
+      "duration_ms": 168351,
+      "name": "Tequila Bottles",
+      "url": "https://open.spotify.com/track/3U5CSJj0UpYf7OVvm1RImT"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
-        "name": "Made You Cry",
-        "url": "https://open.spotify.com/album/2a4TIlmqiUyXTV5D1T5cFF"
+        "name": "Intergalactic Space Cowboy",
+        "url": "https://open.spotify.com/album/6f8PQENblLzuAKwaUfcO8K"
       },
       "artists": [
         {
-          "name": "Charles Wesley Godwin",
-          "url": "https://open.spotify.com/artist/2ErsJAz6qJ5cqjoVAvfvaC"
+          "name": "Twin Fin",
+          "url": "https://open.spotify.com/artist/3m3H5WsWpUQ0pp2csvmcE8"
+        }
+      ],
+      "duration_ms": 230070,
+      "name": "Intergalactic Space Cowboy",
+      "url": "https://open.spotify.com/track/0SbrTSJVYbZifIBLABdzZp"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "For All I Know",
+        "url": "https://open.spotify.com/album/3a3WFqPSuxmRHOGpHZJL9R"
+      },
+      "artists": [
+        {
+          "name": "Evan Burrison",
+          "url": "https://open.spotify.com/artist/429Zw6geVC0AUPv1sq0bf4"
+        }
+      ],
+      "duration_ms": 183704,
+      "name": "For All I Know",
+      "url": "https://open.spotify.com/track/5ENYIsSklTr75whUfbZ7DR"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "Racin' to the Grave",
+        "url": "https://open.spotify.com/album/5WHNiSwPhP9Vm75nGk52FS"
+      },
+      "artists": [
+        {
+          "name": "Hunter Root",
+          "url": "https://open.spotify.com/artist/47SbXzs4EiqXQCeZBvUtmh"
+        }
+      ],
+      "duration_ms": 216499,
+      "name": "Racin' to the Grave",
+      "url": "https://open.spotify.com/track/6zAyjQvgzLLtwvCbipjN3p"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "Code Red",
+        "url": "https://open.spotify.com/album/0LTBW4EoVZwMU6A0LKPeSl"
+      },
+      "artists": [
+        {
+          "name": "Aidan Palmer",
+          "url": "https://open.spotify.com/artist/0dD5Qh92k6QCRHLJR3g80j"
+        }
+      ],
+      "duration_ms": 190471,
+      "name": "Code Red",
+      "url": "https://open.spotify.com/track/7zo7ZTIpnRSNDuYsNBjbC9"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "Save My Soul (Reprise)",
+        "url": "https://open.spotify.com/album/4w9utiIEALdePg6junngUX"
+      },
+      "artists": [
+        {
+          "name": "Noah Rinker",
+          "url": "https://open.spotify.com/artist/7Iz5t3KpNWPtB2uB2YyeN6"
+        }
+      ],
+      "duration_ms": 311733,
+      "name": "Save My Soul - Reprise",
+      "url": "https://open.spotify.com/track/3alPQklfrzTeKWP2m3DM18"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "ANGEL ON SUNDAY",
+        "url": "https://open.spotify.com/album/0A0Y7HqMn8u7KZEyBxjzoN"
+      },
+      "artists": [
+        {
+          "name": "David J",
+          "url": "https://open.spotify.com/artist/3PO1jRVb0lsv2140VTXOQo"
+        }
+      ],
+      "duration_ms": 174005,
+      "name": "ANGEL ON SUNDAY",
+      "url": "https://open.spotify.com/track/5mFN2f58ukaBJH6t37G8LV"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "A Toast",
+        "url": "https://open.spotify.com/album/4xLRu7Ozrmm5xw5DIgvxi7"
+      },
+      "artists": [
+        {
+          "name": "Elijah Scott",
+          "url": "https://open.spotify.com/artist/1KpQ1cGIyjXvRWmxb5MXnE"
+        }
+      ],
+      "duration_ms": 180026,
+      "name": "A Toast",
+      "url": "https://open.spotify.com/track/4mkexfodEcTXNdGMObM2pk"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "Whiskey and Wildflowers",
+        "url": "https://open.spotify.com/album/4WsRYdhcvSjxxfuFSt0FZI"
+      },
+      "artists": [
+        {
+          "name": "Jay Webb",
+          "url": "https://open.spotify.com/artist/74a1KhMBkw4iweAtpbjuHk"
         },
         {
-          "name": "Bebe Stockwell",
-          "url": "https://open.spotify.com/artist/2KPSR6XA83w8XYrwWekhA9"
+          "name": "Clo\u0113 Hubbard",
+          "url": "https://open.spotify.com/artist/0SS4X3G4qpXh0hyIcZFFWS"
         }
       ],
-      "duration_ms": 221032,
-      "name": "Made You Cry (feat. Bebe Stockwell)",
-      "url": "https://open.spotify.com/track/50H938wW4ngRykPuacsj7I"
+      "duration_ms": 140981,
+      "name": "Whiskey and Wildflowers",
+      "url": "https://open.spotify.com/track/3sfVsQMo10uauexb2NjM1p"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "You're My Church",
+        "url": "https://open.spotify.com/album/37a15jDnwZEq916UEGILo2"
+      },
+      "artists": [
+        {
+          "name": "Orianthi",
+          "url": "https://open.spotify.com/artist/0yNy8fi1yBBq526E6mx4Zs"
+        }
+      ],
+      "duration_ms": 214805,
+      "name": "You're My Church",
+      "url": "https://open.spotify.com/track/6xQ06KkWSyVay92sQ7GoT6"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "Bottom of It",
+        "url": "https://open.spotify.com/album/2gDggwHe4bfnDaMEj1EmyJ"
+      },
+      "artists": [
+        {
+          "name": "Cole Gibbs",
+          "url": "https://open.spotify.com/artist/0BNxJMwew787OoGuw3RGCy"
+        }
+      ],
+      "duration_ms": 125909,
+      "name": "Bottom of It",
+      "url": "https://open.spotify.com/track/4sygBIOZKzIgzycvfKninL"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "Painkiller",
+        "url": "https://open.spotify.com/album/0c1dkwg5YKZGQnRhPjPOw6"
+      },
+      "artists": [
+        {
+          "name": "Brabo Gator",
+          "url": "https://open.spotify.com/artist/65Hl3kqIp39UAQcG4FgSHN"
+        }
+      ],
+      "duration_ms": 204197,
+      "name": "Painkiller",
+      "url": "https://open.spotify.com/track/3KMKqUGZ00BnKf68zClIRd"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "Risk Free",
+        "url": "https://open.spotify.com/album/3Wu7zUjYq1UVKqOPohRBS7"
+      },
+      "artists": [
+        {
+          "name": "Taylor Moss",
+          "url": "https://open.spotify.com/artist/6kk3eFuZoE4Lq7dD03Ehkj"
+        }
+      ],
+      "duration_ms": 176400,
+      "name": "Risk Free",
+      "url": "https://open.spotify.com/track/5Dit94J3hvsgwAPZIqwCtE"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "Bite My Tongue",
+        "url": "https://open.spotify.com/album/5D8ap59mS1tjavUq0mMakz"
+      },
+      "artists": [
+        {
+          "name": "Eddie Flint",
+          "url": "https://open.spotify.com/artist/1OiaW9PZCUJlkINotRihrA"
+        }
+      ],
+      "duration_ms": 121705,
+      "name": "Bite My Tongue",
+      "url": "https://open.spotify.com/track/16380SfYVNF8RG1YcN0wW7"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
+      "album": {
+        "name": "Me and Johnny",
+        "url": "https://open.spotify.com/album/63PUjL0WF876wXiyVNb9Bx"
+      },
+      "artists": [
+        {
+          "name": "SirLockeHolmes",
+          "url": "https://open.spotify.com/artist/3P40h7b9cyXPGhb2Cdk7ev"
+        }
+      ],
+      "duration_ms": 198666,
+      "name": "Me and Johnny",
+      "url": "https://open.spotify.com/track/6a1W95JVGxJhd1Ru85jDEY"
+    },
+    {
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Not My Circus",
         "url": "https://open.spotify.com/album/2V6I2TEkTkiFPRD6pfP5Q9"
@@ -65,7 +273,7 @@
       "url": "https://open.spotify.com/track/0ywoHRNt62uiiNCH7TpHel"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Prayers",
         "url": "https://open.spotify.com/album/35FrcN2eNmCpszpS1HTkQq"
@@ -81,7 +289,7 @@
       "url": "https://open.spotify.com/track/7h7ZMq4oXBx0Qiuu834aQ3"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "A Lover Like You",
         "url": "https://open.spotify.com/album/71KYhbg0DcEw1uY1GEPRAS"
@@ -97,7 +305,7 @@
       "url": "https://open.spotify.com/track/2lDrBVeOjrvAg0iLmkMJBM"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "December",
         "url": "https://open.spotify.com/album/3DyLodm7V10lkpCQxAxeol"
@@ -113,7 +321,7 @@
       "url": "https://open.spotify.com/track/6W07xvoWz9oUJsCrHLgO6R"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "January",
         "url": "https://open.spotify.com/album/1Ht2MxZhdX7DDprkwTuTsS"
@@ -133,7 +341,7 @@
       "url": "https://open.spotify.com/track/6m1lOFUOadqEgmFNlwNfA1"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "You Me A\u00f1ejo",
         "url": "https://open.spotify.com/album/6UUBk11LOee7NA8W0JgZjT"
@@ -153,7 +361,7 @@
       "url": "https://open.spotify.com/track/5KkgOppf5DF1lqQYb9u7Kb"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Happy For You (feat. Willow Avalon) [Backwoods Sessions]",
         "url": "https://open.spotify.com/album/4uFP12OqC4ZA8Zj3XkuUga"
@@ -173,7 +381,7 @@
       "url": "https://open.spotify.com/track/0hRUSeopCELkguQgf78KPy"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Bulletproof",
         "url": "https://open.spotify.com/album/5MjrmyUWacPiByI9fwqllA"
@@ -189,7 +397,7 @@
       "url": "https://open.spotify.com/track/5ESenXLBmyy6cJVZgOqFXe"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Life\u2019ll Find a Way",
         "url": "https://open.spotify.com/album/3tPYt5DXXaMexotW33Y23n"
@@ -205,7 +413,7 @@
       "url": "https://open.spotify.com/track/5efaqsDebkN6nfXzK28HRj"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Fix Things",
         "url": "https://open.spotify.com/album/6uHc4TmkqZDHCKAEH9O1mc"
@@ -221,7 +429,7 @@
       "url": "https://open.spotify.com/track/0UUwhLaIRPQMGknIyNXfdu"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Addicted to Dance Halls",
         "url": "https://open.spotify.com/album/4wyIfgiXwSkuo7EAoENePU"
@@ -241,7 +449,7 @@
       "url": "https://open.spotify.com/track/7LIAjG8oE8NRcj8BUC3HcG"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Not Enough",
         "url": "https://open.spotify.com/album/5eK4Hh96Ee3T3VoDJHqci0"
@@ -257,7 +465,7 @@
       "url": "https://open.spotify.com/track/41eqQhK74eoFbnKZPuDVqZ"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Love Yourself",
         "url": "https://open.spotify.com/album/0VZa8qr1JlEP1nMzCLj1MF"
@@ -273,7 +481,7 @@
       "url": "https://open.spotify.com/track/4LogTYa7OEU8N0YuRjZHm9"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Heart of the Matter",
         "url": "https://open.spotify.com/album/2yB7BkRTi4KbkUiXwUWdWn"
@@ -289,7 +497,7 @@
       "url": "https://open.spotify.com/track/58WMKsSn1O2Vrl54e3GQf0"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Moon Over Georgia (Her POV)",
         "url": "https://open.spotify.com/album/1KRv82YBM7Tbq0Eec2VQPs"
@@ -305,7 +513,7 @@
       "url": "https://open.spotify.com/track/2uX0EwnYSqB2N5osaSD9RF"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Take A Bow",
         "url": "https://open.spotify.com/album/7xjdDk7b7rRmvfmsF1cjXc"
@@ -321,7 +529,7 @@
       "url": "https://open.spotify.com/track/6aT0go0WEnWxmzOMBYUod1"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Entertained Yet?",
         "url": "https://open.spotify.com/album/1phAROblUzBgGI907kGW2l"
@@ -337,7 +545,7 @@
       "url": "https://open.spotify.com/track/6YDNGuSxTTAhHih5t8Smoi"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Deer Jesus",
         "url": "https://open.spotify.com/album/18wxaRoeafmWkOgpbkeAeB"
@@ -353,7 +561,7 @@
       "url": "https://open.spotify.com/track/7tqh2ggLwuAsHofrBZhjC9"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "One Day At A Time",
         "url": "https://open.spotify.com/album/138RILb6I8ogX8RcOMDyXP"
@@ -373,7 +581,7 @@
       "url": "https://open.spotify.com/track/0V2RSKHfFZn0BDjewQdYQP"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "DIRT",
         "url": "https://open.spotify.com/album/5lDHpA05SsaLhU2ineCrwk"
@@ -393,7 +601,7 @@
       "url": "https://open.spotify.com/track/5Sj6pjx3aCTBZx5DuYYANj"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "D-R-U-N-K",
         "url": "https://open.spotify.com/album/2OIc1CYPnhocpdMje4mj9P"
@@ -413,7 +621,7 @@
       "url": "https://open.spotify.com/track/15HtmwxrA7NJegl3zKv027"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Hell in a Heartbeat",
         "url": "https://open.spotify.com/album/2T3ru6OS5Z8zaGYewtnPKY"
@@ -429,7 +637,7 @@
       "url": "https://open.spotify.com/track/253UMmf3vF0XYCsRlSr3SY"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Camo Jacket",
         "url": "https://open.spotify.com/album/3p5qA2D3EgMDFVPFGNTZlz"
@@ -445,7 +653,7 @@
       "url": "https://open.spotify.com/track/2xiZ4hxIkNhgv5BAV88j0t"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Dusty Boots",
         "url": "https://open.spotify.com/album/2CcJxQRagfvFgE48DTYRP8"
@@ -461,7 +669,7 @@
       "url": "https://open.spotify.com/track/03JmEy6YXWiYneh2ZhQ6pH"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Ends With You",
         "url": "https://open.spotify.com/album/18hzTz3QaHcSiknYsBI3NP"
@@ -477,7 +685,7 @@
       "url": "https://open.spotify.com/track/3F4bMisHbZpn56gsDRRxLr"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Crazy",
         "url": "https://open.spotify.com/album/2H3Efn6rgUyq10UxEoYc6t"
@@ -493,7 +701,7 @@
       "url": "https://open.spotify.com/track/3X3BEBwWVagZ6pPH0H78S0"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "This One's for You",
         "url": "https://open.spotify.com/album/6cnwNNPainkSTz3eaaxiNr"
@@ -509,7 +717,7 @@
       "url": "https://open.spotify.com/track/5uVKeVgJ9EkxaXjrMls8OH"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Get It Over With",
         "url": "https://open.spotify.com/album/2M5466ILlU1nMf7gRp7hOk"
@@ -525,7 +733,7 @@
       "url": "https://open.spotify.com/track/3QW8RIikPsBNLxQM6Ju3ta"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Angel From Montgomery",
         "url": "https://open.spotify.com/album/4ijO45EDew0ebAIDt4Ojwu"
@@ -545,7 +753,7 @@
       "url": "https://open.spotify.com/track/0ApySSjkK9e1qtVaINDEDH"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "A Song Like That",
         "url": "https://open.spotify.com/album/2BCMyYcP9sEEWymScpml4Q"
@@ -565,7 +773,7 @@
       "url": "https://open.spotify.com/track/35eiY0dDRyIKfY1xUGaXCv"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Life Well-Loved",
         "url": "https://open.spotify.com/album/64hGU3PN8j404Sb1XBhYwH"
@@ -585,7 +793,7 @@
       "url": "https://open.spotify.com/track/2gQbga4tIvHn1ek3ixJQBq"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Dark Side Of The Neon",
         "url": "https://open.spotify.com/album/0rRf26wVOVvkGAdzn1da64"
@@ -601,7 +809,7 @@
       "url": "https://open.spotify.com/track/2QwT6NzZ6Bx9TwePtm1KAk"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Hellfire",
         "url": "https://open.spotify.com/album/3yoisBQd7LLxchu5BOgkcl"
@@ -617,7 +825,7 @@
       "url": "https://open.spotify.com/track/2gh63sc0eibhMTkI5xnmXe"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Man In My Mind",
         "url": "https://open.spotify.com/album/6ahcpKakKIPgwaKlJx2twV"
@@ -633,7 +841,7 @@
       "url": "https://open.spotify.com/track/7ts2gBIlir2iG6gUinF34D"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Airport",
         "url": "https://open.spotify.com/album/0TFMk8Pf8vmXJQuPChOLn3"
@@ -649,7 +857,7 @@
       "url": "https://open.spotify.com/track/5nORlFM8aP6ceDYyWiDu7b"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "I\u2019m Thinking Maybe",
         "url": "https://open.spotify.com/album/7difnP9aO5tp5mKZAZAhbW"
@@ -665,7 +873,7 @@
       "url": "https://open.spotify.com/track/6SU85gS1kxvjYjGJYAu64o"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Eye To Eye",
         "url": "https://open.spotify.com/album/5mFCrJXuAhRDgPuZyhrehm"
@@ -681,7 +889,7 @@
       "url": "https://open.spotify.com/track/24evwPKiMsjUP2YKluo2bW"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "I Don't Plan On Leaving You Today",
         "url": "https://open.spotify.com/album/39mpSIGtk25aetQ0m2pvxN"
@@ -697,7 +905,7 @@
       "url": "https://open.spotify.com/track/2BLm7WpElfHGzNmbgLeWLg"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Fall",
         "url": "https://open.spotify.com/album/3nWZWDMm7rfwQR4FuZOxjn"
@@ -713,7 +921,7 @@
       "url": "https://open.spotify.com/track/7giCW08332oBixdVLupaYk"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "I Drive",
         "url": "https://open.spotify.com/album/1ks8ydwRmJret0ZzMOKvJU"
@@ -729,7 +937,7 @@
       "url": "https://open.spotify.com/track/45RzswNn2zN8MFTGny6G7U"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Praying for a Boy",
         "url": "https://open.spotify.com/album/6sCv7LdXgqcWkkJl58PGnt"
@@ -745,7 +953,7 @@
       "url": "https://open.spotify.com/track/6LO0ahzHHPBLRtiS0ZSXmy"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Self Aware",
         "url": "https://open.spotify.com/album/1SuWeRB4MvyT8UCZoXCoZm"
@@ -761,7 +969,7 @@
       "url": "https://open.spotify.com/track/2kBWNOZdiZqdg7lnv0hoJv"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "this 4th of july",
         "url": "https://open.spotify.com/album/7LxeGyT8ux5dciwWVYn7c7"
@@ -777,7 +985,7 @@
       "url": "https://open.spotify.com/track/2DTihw3vjEnB8TbZYMNvDY"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "I'll Be Home",
         "url": "https://open.spotify.com/album/3QcPxqTImDlPgnOoHQfyci"
@@ -793,7 +1001,7 @@
       "url": "https://open.spotify.com/track/66YgPuD4NB3JkGuje7hxmn"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Whole Lotta Nothin'",
         "url": "https://open.spotify.com/album/72igj2dRrXMZzQLzbjRf83"
@@ -809,7 +1017,7 @@
       "url": "https://open.spotify.com/track/08S4tIKQZXVlWnZPuTlymM"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Ain't Worth The Lead",
         "url": "https://open.spotify.com/album/5rS6l5ZzwiVXzFaLFTrRhq"
@@ -825,7 +1033,7 @@
       "url": "https://open.spotify.com/track/3lSmYBSnlr2NTnfa3MWVMM"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Drive",
         "url": "https://open.spotify.com/album/0tgZYmz3ZHwayQMFoCYWDu"
@@ -841,7 +1049,7 @@
       "url": "https://open.spotify.com/track/0mnTSxZKeoo8OJQc1HpI8g"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Gas Station Famous",
         "url": "https://open.spotify.com/album/1mRlMLfhotqzdYzBaWHjzw"
@@ -857,7 +1065,7 @@
       "url": "https://open.spotify.com/track/1DiZiAtTHytrVdjkf8kIGt"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Whiskey House",
         "url": "https://open.spotify.com/album/0aPTEkD2Vn65jNy6EdFHfi"
@@ -873,7 +1081,7 @@
       "url": "https://open.spotify.com/track/16zpQaDdEJn92UTo6sTYlb"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Miss TN",
         "url": "https://open.spotify.com/album/3VXo3WC3obwFe5kscDwgKI"
@@ -889,7 +1097,7 @@
       "url": "https://open.spotify.com/track/16J2rpMCCXqxBw85T4qvJ9"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "In My Sleep",
         "url": "https://open.spotify.com/album/62vtWB0CpDudYeFDxKxRjV"
@@ -905,7 +1113,7 @@
       "url": "https://open.spotify.com/track/2Qj9RG8dRHbbd6E9ruArgu"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Halfway to Death",
         "url": "https://open.spotify.com/album/7s9JteiomcP01OarSFQMyY"
@@ -921,7 +1129,7 @@
       "url": "https://open.spotify.com/track/7EM8E8dsC9g1J898xo0fBa"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Grandpa's Hall of Fame",
         "url": "https://open.spotify.com/album/271VVZkZgomVY1gPFh4GZ0"
@@ -937,7 +1145,7 @@
       "url": "https://open.spotify.com/track/1WgpYOrC2QmIyZJz6RZUEP"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Sounds Like Home to Me",
         "url": "https://open.spotify.com/album/1JWIltvNpBE68tq1OHl4wC"
@@ -953,7 +1161,7 @@
       "url": "https://open.spotify.com/track/516MfRkHTMe7mNaCOXvF34"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Home",
         "url": "https://open.spotify.com/album/7KOMjOpeuPNNkMQnWcQxM6"
@@ -973,7 +1181,7 @@
       "url": "https://open.spotify.com/track/6SkKK4pKFDH2tP1rR2OLiT"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "simple gurl",
         "url": "https://open.spotify.com/album/6zbSLTSuzGJLjyrlsEpKsl"
@@ -989,7 +1197,7 @@
       "url": "https://open.spotify.com/track/4THdJ5qnqvVXRGrT1hMR1P"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Harbour",
         "url": "https://open.spotify.com/album/3cLJ88RtJZybY3egooX9wq"
@@ -1005,7 +1213,7 @@
       "url": "https://open.spotify.com/track/7yLbjJmGFZ9je1Lbz9ausL"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Sad State Of Mind",
         "url": "https://open.spotify.com/album/5NIJwhadrjFd7zqbaFWdTs"
@@ -1021,7 +1229,7 @@
       "url": "https://open.spotify.com/track/5nmRoF8pVdB2R4QbkpkFJH"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "I Will Wait",
         "url": "https://open.spotify.com/album/2qNG3NUt5mbs3zQ1HWAE7q"
@@ -1037,7 +1245,7 @@
       "url": "https://open.spotify.com/track/5WXS6w3OxpqxakGcaNk2K4"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Where I've Been",
         "url": "https://open.spotify.com/album/6aMrpPetitN7Wp4GYCwkFy"
@@ -1053,7 +1261,7 @@
       "url": "https://open.spotify.com/track/3nLhgowpnTVVSIvhYqXnW7"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Ready or Not",
         "url": "https://open.spotify.com/album/7J5p6Cie7kl7VRO6aWpIZL"
@@ -1069,7 +1277,7 @@
       "url": "https://open.spotify.com/track/0h3FiMyk37p9Yscp5Rwt4K"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Los Angeles",
         "url": "https://open.spotify.com/album/17jEsZDUgqfBssHGHehmK4"
@@ -1085,7 +1293,7 @@
       "url": "https://open.spotify.com/track/1yEwnUbTxAulb1SSYKIdOk"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "GABRIEL: Walker (Deluxe)",
         "url": "https://open.spotify.com/album/5BhcsGc3xyD2UK7jPVGCqr"
@@ -1101,7 +1309,7 @@
       "url": "https://open.spotify.com/track/2WEdpcGE8WCFs85n14IYbD"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Good Ol' Boys",
         "url": "https://open.spotify.com/album/0SdpW5gfPjt7lnRYIa4yU3"
@@ -1121,7 +1329,7 @@
       "url": "https://open.spotify.com/track/03nViDKX4l6UtQU6zA9zys"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "HEALING",
         "url": "https://open.spotify.com/album/0OXfTiqTeH0ARSV0RF5ms0"
@@ -1137,7 +1345,7 @@
       "url": "https://open.spotify.com/track/2fw41G3uhrkM5gK011ENFH"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Lost Hotel 20th Anniversary Edition",
         "url": "https://open.spotify.com/album/0pmI09Xp8PggTeupPXUXfS"
@@ -1153,7 +1361,7 @@
       "url": "https://open.spotify.com/track/61tfqyUk1CDl6IRkngUxH7"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "DIY",
         "url": "https://open.spotify.com/album/1FRfFDDKR9TluXHydQmDbf"
@@ -1169,7 +1377,7 @@
       "url": "https://open.spotify.com/track/3qJGn7h1wsZ7d4IwzuDHy0"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "All I Want",
         "url": "https://open.spotify.com/album/6d9RpvoNf1WgO4Q5sBDW2f"
@@ -1185,7 +1393,7 @@
       "url": "https://open.spotify.com/track/4SuvrVvyofAiSa5rOZ8cUP"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Cowboy Blues",
         "url": "https://open.spotify.com/album/5AtMUhM5NO2qgpNQHLtsp4"
@@ -1201,7 +1409,7 @@
       "url": "https://open.spotify.com/track/2lagAuTH9tQqLczxgTt0Nd"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Thinkin' Of Me",
         "url": "https://open.spotify.com/album/37YAlsp7W56mRv1bQZiB8u"
@@ -1221,7 +1429,7 @@
       "url": "https://open.spotify.com/track/6HW7lZmd5B8qA3zRqxYe9O"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Once Again",
         "url": "https://open.spotify.com/album/1KrfmGpPI9nI0GhwdAnh6w"
@@ -1241,7 +1449,7 @@
       "url": "https://open.spotify.com/track/5vyKIf6vjR0KMzqfgje25d"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Good Lord",
         "url": "https://open.spotify.com/album/20bzdjZZyvuHwoj9zY1xsI"
@@ -1257,7 +1465,7 @@
       "url": "https://open.spotify.com/track/7v6GQMlq3Vejxue251OKvc"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Heartbreak Queen",
         "url": "https://open.spotify.com/album/1FiQ0bBffgeRgSt7QTJC7Y"
@@ -1273,7 +1481,7 @@
       "url": "https://open.spotify.com/track/4uX0q6HO5rhdLBeuFdPbx6"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Jump",
         "url": "https://open.spotify.com/album/0FWAPvPu0F5VDRj943fTEx"
@@ -1289,7 +1497,7 @@
       "url": "https://open.spotify.com/track/5fFyMLbisEvYhtj2hNN3q1"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Loved You a Little",
         "url": "https://open.spotify.com/album/1HfIJD5HQxAcpxxnemUJ8t"
@@ -1305,7 +1513,7 @@
       "url": "https://open.spotify.com/track/37ZGAAQ7xKkMejFEWsAhXQ"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Meant Something",
         "url": "https://open.spotify.com/album/2AiuFJxVgBJ4NDEMtaJUxM"
@@ -1321,7 +1529,7 @@
       "url": "https://open.spotify.com/track/3CXd0cUGouSSi3z6WNocKp"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Shaky Wagon",
         "url": "https://open.spotify.com/album/5fgXpKX3IcyN2Bd20PMQSf"
@@ -1337,7 +1545,7 @@
       "url": "https://open.spotify.com/track/0BjClhI0LTb9xPQz9GbCTT"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Ballerina",
         "url": "https://open.spotify.com/album/0I8PDrCeIMfAuk6TkM5bvz"
@@ -1353,7 +1561,7 @@
       "url": "https://open.spotify.com/track/1gjsY4zCcsEtbwbdCTsZZ6"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Wizard of Aus (Warnie's Song)",
         "url": "https://open.spotify.com/album/6kgqNt5ekPRwzlwEYeoCqt"
@@ -1369,7 +1577,7 @@
       "url": "https://open.spotify.com/track/6PS06Wp8AwkttSn9Ld8HJd"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Poviboy",
         "url": "https://open.spotify.com/album/70AuvuVqsQ72XGIC0RGuLm"
@@ -1385,7 +1593,7 @@
       "url": "https://open.spotify.com/track/7jgIx5bzGfrLczecrm7AFG"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Ain't Now, Never Was",
         "url": "https://open.spotify.com/album/5m4uAzc5RBMlBTAt2QGE9m"
@@ -1401,7 +1609,7 @@
       "url": "https://open.spotify.com/track/5IqYTs9toItrM1uwSyqMpf"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Touch Me Like You Want Me",
         "url": "https://open.spotify.com/album/0QnL3jknuOzbZ4zZdL8qyg"
@@ -1417,7 +1625,7 @@
       "url": "https://open.spotify.com/track/4fCXc5OssxJq0HH2pSmwny"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Hot Rod Heart (Deluxe Edition)",
         "url": "https://open.spotify.com/album/1JWAL7He0qftkRqk8BfV2Z"
@@ -1433,7 +1641,7 @@
       "url": "https://open.spotify.com/track/1raRB0dW2MHpLrkPfrKmjz"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Take the Time",
         "url": "https://open.spotify.com/album/5ODLPJNBPxOzS0a5YJk9vP"
@@ -1449,7 +1657,7 @@
       "url": "https://open.spotify.com/track/3oXpQSoIUZqHvMfAT7Wcbg"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Out of the Blue: Extended Forecast (Deluxe)",
         "url": "https://open.spotify.com/album/3vmBk7M6J4H9mi3UNWhgZe"
@@ -1465,7 +1673,7 @@
       "url": "https://open.spotify.com/track/43d02wU1sfmd3bMVHfMGHK"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Nature of the Beast",
         "url": "https://open.spotify.com/album/15RFAxndVVC27Y7Csu9BXm"
@@ -1481,7 +1689,7 @@
       "url": "https://open.spotify.com/track/4cexcLUw3fLZNBoCOPclpG"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Picture Perfect",
         "url": "https://open.spotify.com/album/4jJ97zwZkWNnF7tFKysYg0"
@@ -1497,7 +1705,7 @@
       "url": "https://open.spotify.com/track/1xscHM12HTHQIQUxN3hEaG"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "You're Gonna Be Mine",
         "url": "https://open.spotify.com/album/5JxJENop54thrtxGaxZjJR"
@@ -1513,7 +1721,7 @@
       "url": "https://open.spotify.com/track/6BahKlqAKvNjBxiOwYYwaD"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Out of the Blue",
         "url": "https://open.spotify.com/album/5YH7pjRLP5uwYnyQDPRgUj"
@@ -1529,7 +1737,7 @@
       "url": "https://open.spotify.com/track/1OVvJ9gxYEJkn02Z1pGbQZ"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Sometimes It Don't",
         "url": "https://open.spotify.com/album/6hTVVP47njiroQawvdLczW"
@@ -1545,7 +1753,7 @@
       "url": "https://open.spotify.com/track/0iJ3idKSIcM7sGf8gUjQZQ"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Does Heaven Need a Man",
         "url": "https://open.spotify.com/album/63MWay9aBHKeiPiv9hxBac"
@@ -1561,7 +1769,7 @@
       "url": "https://open.spotify.com/track/2XaRDvK5cDAm6GlDX6Zeze"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Past The Picket",
         "url": "https://open.spotify.com/album/1w9qQxxGWEdGYn38PNHtrp"
@@ -1577,7 +1785,7 @@
       "url": "https://open.spotify.com/track/0ompJd0umJshCVxFSw4cfH"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Tornadoes",
         "url": "https://open.spotify.com/album/5mmI98FJ88pE3WtgM1UU6n"
@@ -1593,7 +1801,7 @@
       "url": "https://open.spotify.com/track/3eiVPM6VdOsBAhkOw9sdJi"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Doin' My Best",
         "url": "https://open.spotify.com/album/739VSc9KXV5mBLomJwKIth"
@@ -1609,7 +1817,7 @@
       "url": "https://open.spotify.com/track/7dv7UPXnWfckIPFb1aLWEv"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Somethin' Wrong With The Whiskey",
         "url": "https://open.spotify.com/album/5YUjeBqgrvR2YHVjU5QJz5"
@@ -1625,7 +1833,7 @@
       "url": "https://open.spotify.com/track/72HRxpaMQdvaBE1lmwSTUM"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Save Me A Seat",
         "url": "https://open.spotify.com/album/64kxtQZwlpEe78wDRRtFOW"
@@ -1641,7 +1849,7 @@
       "url": "https://open.spotify.com/track/4xm4YZkfQLNTJWi6zOpR7R"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Bet the Farm",
         "url": "https://open.spotify.com/album/5oI1E5D6lZWWZzDcUugy0R"
@@ -1657,7 +1865,7 @@
       "url": "https://open.spotify.com/track/5Qr2nx3FJqfm7zCi2Jvh8X"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Seasons Change",
         "url": "https://open.spotify.com/album/2kKvgOpiAczHLomXSlXho4"
@@ -1673,7 +1881,7 @@
       "url": "https://open.spotify.com/track/3KzXUUlzldtHhrCEWby9GQ"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Can't Love Me Back",
         "url": "https://open.spotify.com/album/32xND6vzXZvXLdCkwa657s"
@@ -1689,7 +1897,7 @@
       "url": "https://open.spotify.com/track/7m6kryVyPBJyaDKKSo0dHI"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "The Guest Room",
         "url": "https://open.spotify.com/album/374DcR4mOsUutxymdtqySx"
@@ -1705,7 +1913,7 @@
       "url": "https://open.spotify.com/track/7o6Qh6jSlHDRmV4eBj5Y4j"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "NEED ME MORE OF YOU",
         "url": "https://open.spotify.com/album/1wpO9t2p7EMc5notEm0V6b"
@@ -1721,7 +1929,7 @@
       "url": "https://open.spotify.com/track/0y0Miq1D0uwCky6IEm6Zzg"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Crying to the Cuervo",
         "url": "https://open.spotify.com/album/3cCD02NVIOEHTS093Swd9N"
@@ -1737,7 +1945,7 @@
       "url": "https://open.spotify.com/track/4hQZBlNOcDL4b40070supr"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Simplest Way",
         "url": "https://open.spotify.com/album/18UH546GEAJDGBF32YN2Rg"
@@ -1753,7 +1961,7 @@
       "url": "https://open.spotify.com/track/3bskwTN8otD1ghJrChowPI"
     },
     {
-      "added_at": "2026-12-11 17:02:08",
+      "added_at": "2026-12-18 05:01:15",
       "album": {
         "name": "Another Life",
         "url": "https://open.spotify.com/album/1eI97OmxVmkJJqqaLc0d4S"

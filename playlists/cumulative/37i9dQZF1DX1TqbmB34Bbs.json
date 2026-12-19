@@ -7305,6 +7305,28 @@
     },
     {
       "album": {
+        "name": "DAMMIT",
+        "url": "https://open.spotify.com/album/2sEopEZ9iYIrTe4WJZNLnM"
+      },
+      "artists": [
+        {
+          "name": "GooseBumps",
+          "url": "https://open.spotify.com/artist/1QM3jZpgkf0Z53ljiV5VMi"
+        },
+        {
+          "name": "Danny Chung",
+          "url": "https://open.spotify.com/artist/0bQYVeIWSRyfHqH4NYatyj"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "DAMMIT (Feat. Danny Chung)",
+      "url": "https://open.spotify.com/track/4Wjzmtcnr49baZthMtHXef"
+    },
+    {
+      "album": {
         "name": "DANCE 4 U",
         "url": "https://open.spotify.com/album/7EJErcEdOkRJUo6DnvXMdh"
       },
@@ -20444,7 +20466,7 @@
       ],
       "date_added": "2022-05-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 212903,
       "name": "OKGO",
       "url": "https://open.spotify.com/track/6WhPsudPEsQVRuSys2KqrK"
@@ -28702,6 +28724,32 @@
       "duration_ms": 186266,
       "name": "Trash Talk (Feat. CHANGMO)",
       "url": "https://open.spotify.com/track/400mdliER9Oc9xA8TSDNvE"
+    },
+    {
+      "album": {
+        "name": "TRAV3LING",
+        "url": "https://open.spotify.com/album/3gYc731CobrjS17ve1hjZo"
+      },
+      "artists": [
+        {
+          "name": "IKAS\u00c9",
+          "url": "https://open.spotify.com/artist/24NbGggbEWhuMgwin4KW7Q"
+        },
+        {
+          "name": "PINO",
+          "url": "https://open.spotify.com/artist/3qoLUMuIaDEhL0XMeKf1n2"
+        },
+        {
+          "name": "SIM",
+          "url": "https://open.spotify.com/artist/5qyrii0dHrgx2ACo0NWgF1"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108500,
+      "name": "TRAVELING",
+      "url": "https://open.spotify.com/track/7DBBaVsiWiCm3IdJIRQZWy"
     },
     {
       "album": {

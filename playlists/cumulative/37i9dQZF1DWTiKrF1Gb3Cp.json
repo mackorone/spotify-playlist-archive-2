@@ -170,7 +170,7 @@
       ],
       "date_added": "2023-03-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 206645,
       "name": "7",
       "url": "https://open.spotify.com/track/4xrsV0Sy36rxEYoyDoz11a"
@@ -730,7 +730,7 @@
       ],
       "date_added": "2024-06-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 162002,
       "name": "Antrax",
       "url": "https://open.spotify.com/track/47rbXVaDwAfPrKolyEWWfT"
@@ -1990,6 +1990,36 @@
       "duration_ms": 220595,
       "name": "Ditroi (Detroit)",
       "url": "https://open.spotify.com/track/6FxQzTDQJuMd5Sq80p4XMd"
+    },
+    {
+      "album": {
+        "name": "DMX (Olivia La Flaka 2)",
+        "url": "https://open.spotify.com/album/0cjy845FAIc6kmhBXIsjJ3"
+      },
+      "artists": [
+        {
+          "name": "Natanael Cano",
+          "url": "https://open.spotify.com/artist/0elWFr7TW8piilVRYJUe4P"
+        },
+        {
+          "name": "Tito Double P",
+          "url": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG"
+        },
+        {
+          "name": "Victor Mendivil",
+          "url": "https://open.spotify.com/artist/5YqI7p8zYsOpKJtjxYdOce"
+        },
+        {
+          "name": "Ovi",
+          "url": "https://open.spotify.com/artist/4o0NtnL2m0lzZmEdRas1qv"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 285957,
+      "name": "DMX - Olivia La Flaka 2",
+      "url": "https://open.spotify.com/track/5c33mICcgyyVw6XlSYrmTT"
     },
     {
       "album": {
@@ -4290,7 +4320,7 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 176760,
       "name": "Lunetas",
       "url": "https://open.spotify.com/track/5stvPTThbnckmxWgW8Nswj"
@@ -4901,6 +4931,28 @@
     },
     {
       "album": {
+        "name": "Mr. Siniestro",
+        "url": "https://open.spotify.com/album/4T2vEGgCwb7t60bT8QobyN"
+      },
+      "artists": [
+        {
+          "name": "EL DE LA TINTA",
+          "url": "https://open.spotify.com/artist/6VNymaTBHnYKnBfST2A5Cv"
+        },
+        {
+          "name": "Joa Perez",
+          "url": "https://open.spotify.com/artist/6Q6kFxsxmYGcF60htRl1YH"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220327,
+      "name": "Mr. Siniestro",
+      "url": "https://open.spotify.com/track/71OGIek7Ak7N46GSS1ghcv"
+    },
+    {
+      "album": {
         "name": "My Name",
         "url": "https://open.spotify.com/album/5VX1xk0uVSPBVUsD80v1ji"
       },
@@ -5412,6 +5464,28 @@
       "duration_ms": 199560,
       "name": "Payaso",
       "url": "https://open.spotify.com/track/5DvZUEmCZ6YghXnrZMLgV2"
+    },
+    {
+      "album": {
+        "name": "PAYDAY",
+        "url": "https://open.spotify.com/album/3EU76AGvueXFl7DR86yiXO"
+      },
+      "artists": [
+        {
+          "name": "Wicked Outside",
+          "url": "https://open.spotify.com/artist/1yXwx64WBkmerp2sVO53mT"
+        },
+        {
+          "name": "Victor Mendivil",
+          "url": "https://open.spotify.com/artist/5YqI7p8zYsOpKJtjxYdOce"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134845,
+      "name": "PAYDAY",
+      "url": "https://open.spotify.com/track/5PGYX8KoeH4HefRDNWlhoh"
     },
     {
       "album": {
@@ -6633,6 +6707,28 @@
     },
     {
       "album": {
+        "name": "Traigo Lonche",
+        "url": "https://open.spotify.com/album/3TB2h6LoAJdizXH0tsVb1R"
+      },
+      "artists": [
+        {
+          "name": "Legion RG",
+          "url": "https://open.spotify.com/artist/0V10XqRWsn8EGBwzCVAE7V"
+        },
+        {
+          "name": "Ruben Salazar",
+          "url": "https://open.spotify.com/artist/3gZzeJxVHgffS6L99rXXZ7"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181248,
+      "name": "Traigo Lonche",
+      "url": "https://open.spotify.com/track/3YQ9JeFgIhUiCgsGwri0DU"
+    },
+    {
+      "album": {
         "name": "Trakas Belico",
         "url": "https://open.spotify.com/album/1DsEIRuqKVBpZSCvfLZfpx"
       },
@@ -7028,7 +7124,7 @@
       ],
       "date_added": "2023-02-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 196235,
       "name": "WARZONE FREESTYLE",
       "url": "https://open.spotify.com/track/3cXHViSCDDH5m4tWJa2VjI"

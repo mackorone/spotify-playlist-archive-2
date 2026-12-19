@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWViUlcvfltyZ.md) - [plain]
 
 > Rock, indie e punk dall'Italia 🎸clauscalmo in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 82,979 likes - 100 songs - 6 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 82,978 likes - 100 songs - 6 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWViUlcvfltyZ.md) - [plain]
 | 3 | [vou](https://open.spotify.com/track/7lyvCKr8ABKYPJ0nwZItD8) | [Lembrete](https://open.spotify.com/artist/6IfnY1i1ReRAZD3Spl7JCm) | [soneca](https://open.spotify.com/album/3IVLhipOtLBNDziVU8l6CI) | 2:51 |
 | 4 | [Papa fascista](https://open.spotify.com/track/56v55a6u528VeuedL6ksEJ) | [CIGNO](https://open.spotify.com/artist/70Fvv8XwCCBE4PM0JaTsKI) | [Papa fascista](https://open.spotify.com/album/59eNnQ3vSITJy4u8RbzURi) | 2:47 |
 | 5 | [Vivian](https://open.spotify.com/track/6QkXWOi9lL54T2QOf2IFeP) | [Alex Fontana](https://open.spotify.com/artist/4WxHNeMUO9NIo0A0M6hkr9) | [Vivian](https://open.spotify.com/album/5R4UcURDTa8iAhmADCrY4j) | 3:02 |
-| 6 | [SKHATE](https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe) | [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW) | [LEBONSKI PARK LIVE26](https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1) | 2:46 |
+| 6 | [SKHATE \(feat\. LE CARIE\)](https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe) | [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW), [LE CARIE](https://open.spotify.com/artist/2A8udj5MEQyHsfVJjXmukj) | [LEBONSKI PARK LIVE26](https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1) | 2:46 |
 | 7 | [Cerco una ragazza, disperatamente](https://open.spotify.com/track/5dZMGTFtmIfhuEul3bXBhv) | [Tommaso Ottomano](https://open.spotify.com/artist/254iU0xjqUkOf7qaFutraU), [Topo Nero Rock](https://open.spotify.com/artist/6yu3yrvAdb3nIC9WqmPWHN) | [Cerco una ragazza, disperatamente](https://open.spotify.com/album/7BiIwCTIhykxRlLaHJjV3m) | 3:19 |
 | 8 | [Batteri](https://open.spotify.com/track/7IhQMhUF0r0f50bXhEeImw) | [MANAGEMENT DEL DOLORE POST\-OPERATORIO](https://open.spotify.com/artist/5RRnJxnVoqmFFqZBXkAW3F) | [Gli anni di strapiombo](https://open.spotify.com/album/75QGiL1RwBAlXMaGA0ClT7) | 2:53 |
 | 9 | [disordine \(l'inizio\)](https://open.spotify.com/track/7hupUibQoCreDPHG9VpJUN) | [hotelcasino](https://open.spotify.com/artist/5Or3IONhWnfvHdGEYdkDs0) | [disordine \(l'inizio\)](https://open.spotify.com/album/2A17NtVMYEclTNwjH6fuAO) | 3:15 |

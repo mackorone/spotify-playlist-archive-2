@@ -1,15 +1,55 @@
 {
-  "description": "Endelig fredag og ny musikk fra bl.a. Smash Into Pieces,  Jimi Somewhere og mange flere \ud83d\udd0e",
-  "num_followers": 204701,
+  "description": "Endelig fredag og ny musikk fra bl.a. Ruben, Jimi Somewhere og mange flere \ud83d\udd0e",
+  "num_followers": 204775,
   "original_name": "New Music Friday Norway",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAUH2fqy9X+Dc5Lq06S1fN0wPHkn",
+  "snapshot_id": "AAAAAFbwP2VEzL6RxHSUMOyPc+2pLuc/",
   "tracks": [
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
+      "album": {
+        "name": "Lenge leve livet",
+        "url": "https://open.spotify.com/album/30X92KBbO8tjnnrqrJmHgi"
+      },
+      "artists": [
+        {
+          "name": "Ruben",
+          "url": "https://open.spotify.com/artist/0x3PXj1WnuW7YsBxQK57xM"
+        },
+        {
+          "name": "Hver gang vi m\u00f8tes",
+          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+        }
+      ],
+      "duration_ms": 170635,
+      "name": "Lenge leve livet",
+      "url": "https://open.spotify.com/track/1tWFH5Gz2TQHQVGpIgp6Cn"
+    },
+    {
+      "added_at": "2026-12-18 12:08:32",
+      "album": {
+        "name": "Special Pheeling",
+        "url": "https://open.spotify.com/album/52J0AERUyDTVPJAyA1oCH8"
+      },
+      "artists": [
+        {
+          "name": "Jimi Somewhere",
+          "url": "https://open.spotify.com/artist/5rXanKVc707nhQmW1Is2pB"
+        },
+        {
+          "name": "phem",
+          "url": "https://open.spotify.com/artist/0MGJHTThvyAyqKuEAgPqDr"
+        }
+      ],
+      "duration_ms": 182961,
+      "name": "Special Pheeling",
+      "url": "https://open.spotify.com/track/23ZGK1WnXhRMclCKONCik4"
+    },
+    {
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "STRANGER THAN HEAVEN",
         "url": "https://open.spotify.com/album/5UDCUG3ADIithNd84M96sn"
@@ -37,43 +77,23 @@
       "url": "https://open.spotify.com/track/0qNIgz7eXvu5kKBDxjBqFw"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
-        "name": "Special Pheeling",
-        "url": "https://open.spotify.com/album/52J0AERUyDTVPJAyA1oCH8"
+        "name": "okay",
+        "url": "https://open.spotify.com/album/3koiP6ZAFd5Fuep9EzSmUk"
       },
       "artists": [
         {
-          "name": "Jimi Somewhere",
-          "url": "https://open.spotify.com/artist/5rXanKVc707nhQmW1Is2pB"
-        },
-        {
-          "name": "phem",
-          "url": "https://open.spotify.com/artist/0MGJHTThvyAyqKuEAgPqDr"
+          "name": "bob junior",
+          "url": "https://open.spotify.com/artist/2fug6DU1q1uRkPG9L7r2Ne"
         }
       ],
-      "duration_ms": 182961,
-      "name": "Special Pheeling",
-      "url": "https://open.spotify.com/track/23ZGK1WnXhRMclCKONCik4"
+      "duration_ms": 195000,
+      "name": "okay",
+      "url": "https://open.spotify.com/track/5PWupsICUaCz49CYJquFf7"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
-      "album": {
-        "name": "My mess",
-        "url": "https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj"
-      },
-      "artists": [
-        {
-          "name": "Lucy Blue",
-          "url": "https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo"
-        }
-      ],
-      "duration_ms": 176217,
-      "name": "My mess",
-      "url": "https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2"
-    },
-    {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Take a Piece of Me (From Tunna Bl\u00e5 Linjen)",
         "url": "https://open.spotify.com/album/4VoIdJTWrmUfrRurG8GcYp"
@@ -93,7 +113,7 @@
       "url": "https://open.spotify.com/track/7d4YgMdpHs5jDTAkR9DLgq"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "KJEDELIG KAR",
         "url": "https://open.spotify.com/album/1vCvJIykMXwbwYZwJYUi2k"
@@ -109,23 +129,7 @@
       "url": "https://open.spotify.com/track/0ridpQGB9i3IM0Ch0V5e8V"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
-      "album": {
-        "name": "okay",
-        "url": "https://open.spotify.com/album/3koiP6ZAFd5Fuep9EzSmUk"
-      },
-      "artists": [
-        {
-          "name": "bob junior",
-          "url": "https://open.spotify.com/artist/2fug6DU1q1uRkPG9L7r2Ne"
-        }
-      ],
-      "duration_ms": 195000,
-      "name": "okay",
-      "url": "https://open.spotify.com/track/5PWupsICUaCz49CYJquFf7"
-    },
-    {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "SWAGUU (DELUXE)",
         "url": "https://open.spotify.com/album/7hJoEolpazuYeutOKmYwa0"
@@ -145,7 +149,7 @@
       "url": "https://open.spotify.com/track/3DeUqiIXw3wKmSdBnkHcBT"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "DunkDr\u00e5per",
         "url": "https://open.spotify.com/album/7GeYXwrQYCwQ1wlxYfjSJI"
@@ -161,7 +165,7 @@
       "url": "https://open.spotify.com/track/15VHJmlQQQYPosJ7FrOpZe"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Crazy",
         "url": "https://open.spotify.com/album/0HdOGeJvpQbcmHUvrakol1"
@@ -177,7 +181,7 @@
       "url": "https://open.spotify.com/track/3eK7Ylamc41qjcgpiOBZVf"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "REMISSION",
         "url": "https://open.spotify.com/album/06nBsjy2tneAg0ix0XRngs"
@@ -193,27 +197,7 @@
       "url": "https://open.spotify.com/track/2ZT0fW8W7PP5TuWjsNRW3H"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
-      "album": {
-        "name": "N\u00e5r stenger \u00f8lsalget? (Julen 2026)",
-        "url": "https://open.spotify.com/album/3de5c1ebYg7QkH5YcKgH17"
-      },
-      "artists": [
-        {
-          "name": "Slam Dunk",
-          "url": "https://open.spotify.com/artist/0dei79O9i0uYwCGYniYGzZ"
-        },
-        {
-          "name": "a$apienza",
-          "url": "https://open.spotify.com/artist/0RrbE1jHSXvB1BK3yS0FRS"
-        }
-      ],
-      "duration_ms": 99974,
-      "name": "N\u00e5r stenger \u00f8lsalget? (Julen 2026)",
-      "url": "https://open.spotify.com/track/5anvLdUo3jamx6wb3n357o"
-    },
-    {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "MissTaken (Hjemmesnekk)",
         "url": "https://open.spotify.com/album/2z7LXpJP0n5GmYF8I5a1OW"
@@ -233,7 +217,27 @@
       "url": "https://open.spotify.com/track/4qQOY2dyMtmAhx7o6icLuE"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
+      "album": {
+        "name": "N\u00e5r stenger \u00f8lsalget? (Julen 2026)",
+        "url": "https://open.spotify.com/album/3de5c1ebYg7QkH5YcKgH17"
+      },
+      "artists": [
+        {
+          "name": "Slam Dunk",
+          "url": "https://open.spotify.com/artist/0dei79O9i0uYwCGYniYGzZ"
+        },
+        {
+          "name": "a$apienza",
+          "url": "https://open.spotify.com/artist/0RrbE1jHSXvB1BK3yS0FRS"
+        }
+      ],
+      "duration_ms": 99974,
+      "name": "N\u00e5r stenger \u00f8lsalget? (Julen 2026)",
+      "url": "https://open.spotify.com/track/5anvLdUo3jamx6wb3n357o"
+    },
+    {
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "The Shirt",
         "url": "https://open.spotify.com/album/7mlcSvrSdmezIfhTLMIxXW"
@@ -249,7 +253,23 @@
       "url": "https://open.spotify.com/track/235gjVpFuNAfk3MLZfObXK"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
+      "album": {
+        "name": "My mess",
+        "url": "https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj"
+      },
+      "artists": [
+        {
+          "name": "Lucy Blue",
+          "url": "https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo"
+        }
+      ],
+      "duration_ms": 176217,
+      "name": "My mess",
+      "url": "https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2"
+    },
+    {
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Even The Sun",
         "url": "https://open.spotify.com/album/2YSmIOTnbxFmJ3Ci2lFdOs"
@@ -265,7 +285,7 @@
       "url": "https://open.spotify.com/track/32Wslpv6ZqtCxWfy76S7jj"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "what a waste of us",
         "url": "https://open.spotify.com/album/2nYYDLH7A5pi0KSaLb5cw2"
@@ -281,7 +301,7 @@
       "url": "https://open.spotify.com/track/3Ab2vwbD7XhJeLAgJRzk90"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Dogfight",
         "url": "https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej"
@@ -309,7 +329,7 @@
       "url": "https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Certified Music From The Heart",
         "url": "https://open.spotify.com/album/0csxV118tR0No7QveklBPv"
@@ -325,7 +345,7 @@
       "url": "https://open.spotify.com/track/1hZqjOqES2x8qYpod1MovW"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "digitale fotspor",
         "url": "https://open.spotify.com/album/5BKcU88Wju3lxWM8uEo4qg"
@@ -337,11 +357,11 @@
         }
       ],
       "duration_ms": 99857,
-      "name": "massoverv\u00e5kning",
+      "name": "masseoverv\u00e5kning",
       "url": "https://open.spotify.com/track/2lsdR2jVeQ7OHvoiYJVLQE"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "TREKAR IN BL\u00c5$AR UT",
         "url": "https://open.spotify.com/album/5qAR3zciKsswCNX4gOm9wK"
@@ -357,7 +377,7 @@
       "url": "https://open.spotify.com/track/5cE4QmwBk6WuBbGdaSeV44"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Karl Jakob",
         "url": "https://open.spotify.com/album/2DUOICVmIf4KM8kMr5avHD"
@@ -373,7 +393,23 @@
       "url": "https://open.spotify.com/track/4JfZxWw3rwGIHAGXXq3Nkr"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
+      "album": {
+        "name": "A World So Cold",
+        "url": "https://open.spotify.com/album/5FKNMvsrXL5G3YKpWbpdiY"
+      },
+      "artists": [
+        {
+          "name": "Smash Into Pieces",
+          "url": "https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq"
+        }
+      ],
+      "duration_ms": 211601,
+      "name": "A World So Cold",
+      "url": "https://open.spotify.com/track/6hT01vPTSs0QP1eJNo5ODu"
+    },
+    {
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Alt jeg ville ha",
         "url": "https://open.spotify.com/album/6T5i9CFSvjFSFQjW3HHtfK"
@@ -389,7 +425,7 @@
       "url": "https://open.spotify.com/track/0iocDn0u51Taq4ujYyIzji"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Backdoor To Heaven / Pretty Toes",
         "url": "https://open.spotify.com/album/5YG3KwkyZ2VKKYEnDnP1pM"
@@ -405,7 +441,7 @@
       "url": "https://open.spotify.com/track/1rQRaSO8J6zPgZZLcx8MeX"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "I Still Care For You",
         "url": "https://open.spotify.com/album/72rDdWl6HYFmOIKUnIxf11"
@@ -425,23 +461,7 @@
       "url": "https://open.spotify.com/track/0qJsg6HceuXva0FoNQLNDi"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
-      "album": {
-        "name": "A World So Cold",
-        "url": "https://open.spotify.com/album/5FKNMvsrXL5G3YKpWbpdiY"
-      },
-      "artists": [
-        {
-          "name": "Smash Into Pieces",
-          "url": "https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq"
-        }
-      ],
-      "duration_ms": 211601,
-      "name": "A World So Cold",
-      "url": "https://open.spotify.com/track/6hT01vPTSs0QP1eJNo5ODu"
-    },
-    {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Great Dreams",
         "url": "https://open.spotify.com/album/7vJPjU7BWmxEDX5NP21fXr"
@@ -457,7 +477,7 @@
       "url": "https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Anything & Everything",
         "url": "https://open.spotify.com/album/1HfWmSjwMdoNbR4xteR3dE"
@@ -473,7 +493,7 @@
       "url": "https://open.spotify.com/track/62ag4BoRG77PrOoC2ySliH"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Havets v\u00e4xlingar",
         "url": "https://open.spotify.com/album/5LE4bJqJZIp9KMBBQMlCDn"
@@ -493,7 +513,7 @@
       "url": "https://open.spotify.com/track/1NeDmxjrpiIWKp7AZOnIOL"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Loose Clue",
         "url": "https://open.spotify.com/album/5AnzECJe6fPTxm4L5G9xNQ"
@@ -509,7 +529,7 @@
       "url": "https://open.spotify.com/track/2ogowW9gsRjKJ5u6WBgrPa"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Light Year",
         "url": "https://open.spotify.com/album/3PtsVImJvWzoEeaCZJA0r4"
@@ -529,7 +549,7 @@
       "url": "https://open.spotify.com/track/19ENwEDaZUKwYYvpSGwo19"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Cell Therapy",
         "url": "https://open.spotify.com/album/3dTW8jjosdYErbwLcqSulV"
@@ -545,7 +565,7 @@
       "url": "https://open.spotify.com/track/1mPVi7xec0Ce5i4KiRe91s"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "GOLDEN",
         "url": "https://open.spotify.com/album/60zqDJNbxclEFO4rPnKHqK"
@@ -561,7 +581,7 @@
       "url": "https://open.spotify.com/track/0us1xBgL8QhfVth23GZq5G"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Your Eyes - From \u201cUntil Dawn 2\u201d",
         "url": "https://open.spotify.com/album/2aZfGN9rJBQJzXkxIzjjH2"
@@ -577,7 +597,7 @@
       "url": "https://open.spotify.com/track/3j3r3T3oATnGVgHPgI0TgV"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Puzzles",
         "url": "https://open.spotify.com/album/6wnjgZjce45NgkTInghhW3"
@@ -593,7 +613,7 @@
       "url": "https://open.spotify.com/track/13xDYoz0REgS33fBPMmu1b"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "louisiana",
         "url": "https://open.spotify.com/album/0KhR693kaYz1sAcSPaBYhy"
@@ -609,7 +629,7 @@
       "url": "https://open.spotify.com/track/7nLNNHwgaSu1fbGpkOSc7n"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Test Us",
         "url": "https://open.spotify.com/album/3wtHhtb6JvifR0bQSfemot"
@@ -629,7 +649,7 @@
       "url": "https://open.spotify.com/track/6evT7rbqpZvhT9mCOdEfl7"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Sunrise",
         "url": "https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY"
@@ -645,7 +665,7 @@
       "url": "https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Born 2 Fuck EP",
         "url": "https://open.spotify.com/album/3iGBiGLAt3tFWPKbtn5LFo"
@@ -661,7 +681,7 @@
       "url": "https://open.spotify.com/track/2T52ny8eiUtP5Pxz2kFqJa"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "ICY (TAKE IT OFF) [+ Blusher]",
         "url": "https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng"
@@ -681,7 +701,7 @@
       "url": "https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Gimme That Shit Hard",
         "url": "https://open.spotify.com/album/5tT6Kizc91isLspJ4qH5Ql"
@@ -701,7 +721,7 @@
       "url": "https://open.spotify.com/track/2Ohskq0R4SmM7PgF3o2BwO"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "The Prince of Stockholm",
         "url": "https://open.spotify.com/album/7eW1wLXu6QDH5Q1xH8z1KR"
@@ -717,7 +737,7 @@
       "url": "https://open.spotify.com/track/4aKDECAJb3HjhRjPHFtTGf"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Shining For Me",
         "url": "https://open.spotify.com/album/0rZRSUOaTUAh2RHGB2qrI6"
@@ -737,7 +757,7 @@
       "url": "https://open.spotify.com/track/6FWLZw9kIMPjKZOebEjthk"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "FML",
         "url": "https://open.spotify.com/album/1gkgiZwRgBSVZMOXJj6JWW"
@@ -753,7 +773,7 @@
       "url": "https://open.spotify.com/track/1uIozSgKKD2OUhL86jDHuV"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "connect-the-dots",
         "url": "https://open.spotify.com/album/5NfQGAmdrsIikMfTUSE76P"
@@ -773,7 +793,7 @@
       "url": "https://open.spotify.com/track/6yVGVCcx31GDLgUeTJWkQT"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "it's friday",
         "url": "https://open.spotify.com/album/4z5NNGUAXwYRj5s5FPVIFo"
@@ -789,7 +809,7 @@
       "url": "https://open.spotify.com/track/2ZZ4R4dNMXw4yxc1klHeWX"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Good Luck",
         "url": "https://open.spotify.com/album/1bzdBrY24TQ2HLmFN9xwLo"
@@ -805,7 +825,7 @@
       "url": "https://open.spotify.com/track/598vqdNuZdPrqiUu4q7hPc"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "Disconnection",
         "url": "https://open.spotify.com/album/2lMKyxwQ0bV4pPRzM4Nn51"
@@ -821,7 +841,7 @@
       "url": "https://open.spotify.com/track/7rYoJzEBxyuhKsmrdCJe3y"
     },
     {
-      "added_at": "2026-12-17 23:01:24",
+      "added_at": "2026-12-18 12:08:32",
       "album": {
         "name": "she's my guardian",
         "url": "https://open.spotify.com/album/0lz2RqPA2eUwiEmsBTYGoI"

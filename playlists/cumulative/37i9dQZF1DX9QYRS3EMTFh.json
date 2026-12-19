@@ -10729,6 +10729,28 @@
     },
     {
       "album": {
+        "name": "LI\u00c9S",
+        "url": "https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ"
+      },
+      "artists": [
+        {
+          "name": "Matieu White",
+          "url": "https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9"
+        },
+        {
+          "name": "Maurane Voyer",
+          "url": "https://open.spotify.com/artist/6Lm6gwG8tJd3cvUL9he351"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184053,
+      "name": "IDKW",
+      "url": "https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP"
+    },
+    {
+      "album": {
         "name": "Nothing Without God",
         "url": "https://open.spotify.com/album/65clKbczk7FXoDZP4HUWOY"
       },
@@ -22932,24 +22954,6 @@
       "duration_ms": 162500,
       "name": "TOXIC",
       "url": "https://open.spotify.com/track/2FdKThGyfjl2fgD7q61BCg"
-    },
-    {
-      "album": {
-        "name": "LI\u00c9S",
-        "url": "https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ"
-      },
-      "artists": [
-        {
-          "name": "Matieu White",
-          "url": "https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9"
-        }
-      ],
-      "date_added": "2026-12-17",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 1",
-      "url": "https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP"
     },
     {
       "album": {

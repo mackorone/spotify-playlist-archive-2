@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "Stripped back vibes. Cover:  EJ Ross",
+  "description": "Stripped back vibes. Cover: Kehlani",
   "name": "Acoustic Soul",
   "tracks": [
     {
@@ -4988,6 +4988,24 @@
       "duration_ms": 179047,
       "name": "Step Back - Acoustic",
       "url": "https://open.spotify.com/track/2wNrBuvxAaNgqzs52bXIPj"
+    },
+    {
+      "album": {
+        "name": "Kehlani, Live from Blue Note LA",
+        "url": "https://open.spotify.com/album/5ZWFw0A5o2EulZXe8wy8Kd"
+      },
+      "artists": [
+        {
+          "name": "Kehlani",
+          "url": "https://open.spotify.com/artist/0cGUm45nv7Z6M6qdXYQGTX"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256995,
+      "name": "Still - Live from Blue Note LA",
+      "url": "https://open.spotify.com/track/1RcvVAzMivJh644ox2bkpi"
     },
     {
       "album": {

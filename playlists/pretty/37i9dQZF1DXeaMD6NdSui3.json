@@ -1,6 +1,6 @@
 {
   "description": "Texas Blues at its best.",
-  "num_followers": 184942,
+  "num_followers": 184959,
   "original_name": "Lone Star Blues",
   "owner": {
     "name": "Spotify",
@@ -105,20 +105,20 @@
       "url": "https://open.spotify.com/track/1oT20g6f8rvymheUIdFr19"
     },
     {
-      "added_at": "2016-03-18 21:56:19",
+      "added_at": "2018-02-27 16:43:49",
       "album": {
-        "name": "Catch Up With The Blues",
-        "url": "https://open.spotify.com/album/7j9s4SGnWipClu5teWbqqV"
+        "name": "Getting Ready...",
+        "url": "https://open.spotify.com/album/2bNjljctm6ynfp9Xzdy7RI"
       },
       "artists": [
         {
-          "name": "Johnny Copeland",
-          "url": "https://open.spotify.com/artist/641QgCXSYTbRm9kigj0ABL"
+          "name": "Freddie King",
+          "url": "https://open.spotify.com/artist/5dCuFngSPyOOnTAvrC7v2s"
         }
       ],
-      "duration_ms": 394333,
-      "name": "Rolling With The Punches",
-      "url": "https://open.spotify.com/track/0ECyZFXS02fUPW1AxMCUBQ"
+      "duration_ms": 220240,
+      "name": "Palace Of The King",
+      "url": "https://open.spotify.com/track/2T6pMaivfX7w4tfAUX4uU9"
     },
     {
       "added_at": "2016-03-18 21:56:19",
@@ -137,20 +137,20 @@
       "url": "https://open.spotify.com/track/4nFUyC6eDW1wJsYSYLMqZd"
     },
     {
-      "added_at": "2018-02-27 16:43:49",
+      "added_at": "2016-03-18 21:56:19",
       "album": {
-        "name": "Getting Ready...",
-        "url": "https://open.spotify.com/album/2bNjljctm6ynfp9Xzdy7RI"
+        "name": "Catch Up With The Blues",
+        "url": "https://open.spotify.com/album/7j9s4SGnWipClu5teWbqqV"
       },
       "artists": [
         {
-          "name": "Freddie King",
-          "url": "https://open.spotify.com/artist/5dCuFngSPyOOnTAvrC7v2s"
+          "name": "Johnny Copeland",
+          "url": "https://open.spotify.com/artist/641QgCXSYTbRm9kigj0ABL"
         }
       ],
-      "duration_ms": 220240,
-      "name": "Palace Of The King",
-      "url": "https://open.spotify.com/track/2T6pMaivfX7w4tfAUX4uU9"
+      "duration_ms": 394333,
+      "name": "Rolling With The Punches",
+      "url": "https://open.spotify.com/track/0ECyZFXS02fUPW1AxMCUBQ"
     },
     {
       "added_at": "2016-03-18 21:56:19",
@@ -601,22 +601,6 @@
       "url": "https://open.spotify.com/track/5J0LnWOXiQY2usZd2SFDdn"
     },
     {
-      "added_at": "2018-02-27 16:43:49",
-      "album": {
-        "name": "Ride With Me",
-        "url": "https://open.spotify.com/album/0l5L2aVeZ9IVE31mmERdvy"
-      },
-      "artists": [
-        {
-          "name": "Long John Hunter",
-          "url": "https://open.spotify.com/artist/7z5ixtgDexP9ffmFvFoRlW"
-        }
-      ],
-      "duration_ms": 341933,
-      "name": "Crazy Love",
-      "url": "https://open.spotify.com/track/5iJoZZBSFpVtRPUWdERzeb"
-    },
-    {
       "added_at": "2016-03-18 21:56:19",
       "album": {
         "name": "The Fabulous Thunderbirds",
@@ -631,6 +615,22 @@
       "duration_ms": 183560,
       "name": "Wait On Time",
       "url": "https://open.spotify.com/track/71ptjbbVkrMPebtE3CgBZS"
+    },
+    {
+      "added_at": "2018-02-27 16:43:49",
+      "album": {
+        "name": "Ride With Me",
+        "url": "https://open.spotify.com/album/0l5L2aVeZ9IVE31mmERdvy"
+      },
+      "artists": [
+        {
+          "name": "Long John Hunter",
+          "url": "https://open.spotify.com/artist/7z5ixtgDexP9ffmFvFoRlW"
+        }
+      ],
+      "duration_ms": 341933,
+      "name": "Crazy Love",
+      "url": "https://open.spotify.com/track/5iJoZZBSFpVtRPUWdERzeb"
     },
     {
       "added_at": "2018-02-27 16:43:49",

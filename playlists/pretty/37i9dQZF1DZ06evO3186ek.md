@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3186ek.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 167,151 likes - 50 songs - 5 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 167,156 likes - 50 songs - 5 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3186ek.md) - [plain]
 | 49 | [Lonely Dirt Road](https://open.spotify.com/track/6d0g54JbUGZvRBGMh4cmmJ) | [Dax](https://open.spotify.com/artist/5icKdCmMhNMYoAzVBAWt39), [Maverick City Music](https://open.spotify.com/artist/58r1rB5t3VF5X6yXGPequV), [Nick Day](https://open.spotify.com/artist/3qk6ZVoPsbOxEvOdXaoeaz) | [Lonely Dirt Road \(feat\. Maverick City Music and Nick Day\)](https://open.spotify.com/album/2c6G5kgUjQO93Q7WbMbCmP) | 4:11 |
 | 50 | [RUN 2 U](https://open.spotify.com/track/2PtFjEZQgKYaei2JsCU8xJ) | [Maverick City Music](https://open.spotify.com/artist/58r1rB5t3VF5X6yXGPequV), [Hindrix Brown](https://open.spotify.com/artist/0MKSEV762KVJJXueLFnQut) | [I Was Made To Glorify Your Name](https://open.spotify.com/album/5WUPJV4LB0mMvypBL8Sfc0) | 3:22 |
 
-Snapshot ID: `ayCDAAAAAABNIUjDKfoxP+2iZb2JuYXl`
+Snapshot ID: `ayHUgAAAAABlaTnx3huJU66nuuOa8F7U`

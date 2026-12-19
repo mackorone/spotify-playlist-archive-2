@@ -4,7 +4,7 @@
 
 > Estas son las grandes voces del Hip Hop\. Foto: chelo hop
 
-256 songs - 13 hr 39 min
+257 songs - 13 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -75,6 +75,7 @@
 | [El Sol](https://open.spotify.com/track/2qaRS0nH4KHINXl2nMNQFZ) | [LosPetitFellas](https://open.spotify.com/artist/0KuSKX95imv2ymBDqrixLv) | [El Sol](https://open.spotify.com/album/1wpkzV51fjsIlKpTPfx5pl) | 3:44 | 2025-01-17 | 2025-03-29 |
 | [Embrujo](https://open.spotify.com/track/1nfgedLEIR61luO1vkeKo3) | [Métricas Frías](https://open.spotify.com/artist/10MeG72hSqEKGbUdBowf9k), [DeeJohend](https://open.spotify.com/artist/6XUEYOORHZPpLe6hoCegF1), [Doble Porcion](https://open.spotify.com/artist/4PLGokgPkAapRsKDwXq408) | [Embrujo](https://open.spotify.com/album/7qwAOX3k3Fr2Zt20q5MNg0) | 3:01 | 2023-05-26 | 2024-10-12 |
 | [Estrapgos](https://open.spotify.com/track/0NayxfCD9umqeRlllJHO2y) | [Crew Peligrosos](https://open.spotify.com/artist/0Coet47KeEkkmyD64KeW2g), [Rap Bang Club](https://open.spotify.com/artist/0cRHRB8jrBv74aDfyXQPrd) | [Estrapgos](https://open.spotify.com/album/4k8WeuQ4oAzj07EymJ7NwQ) | 4:07 | 2023-05-26 | 2023-09-09 |
+| [Estrella](https://open.spotify.com/track/2Jzx8vqaMPLVGDBzv0ZH4j) | [Oblivion's Mighty Trash](https://open.spotify.com/artist/3UKTWNfZH3dyR2hI1rNtUH), [Tuny D](https://open.spotify.com/artist/0L5AaZ94npT6FbdTGNGdFH) | [Estrella](https://open.spotify.com/album/0weeK2PIS2b6eO9jWkbvmz) | 3:16 | 2026-12-18 |  |
 | [Excálibur](https://open.spotify.com/track/0n28ai4yMotZny94Wn9QPt) | [Robert Tiamo](https://open.spotify.com/artist/7M4raOQ6EsBzMYM0oyKlTu), [Horus](https://open.spotify.com/artist/4DO3YOE8E3NS1chgm6ZKxf), [Yakari.](https://open.spotify.com/artist/4fUkVU0iJ24G3nfCllwoWs) | [Excálibur](https://open.spotify.com/album/74iGL5ud1G2NZ0B5rTFoFF) | 3:17 | 2023-11-10 | 2026-02-14 |
 | [Falsedades](https://open.spotify.com/track/0iIjgyZqFQdBeQUe8FRGDo) | [Tres Coronas](https://open.spotify.com/artist/5kROocD0ED0BYdVo7tJrSe) | [Mixtape Remix](https://open.spotify.com/album/4XiFkOXtaJpruodj7vV6sW) | 4:40 | 2024-08-23 |  |
 | [Feliz](https://open.spotify.com/track/6F96Id5jfazR47isaGh1OK) | [Ali Aka Mind](https://open.spotify.com/artist/5ZdWGWlHFXgo51ouiol6hl), [Marco Polo](https://open.spotify.com/artist/3FQVWA8Owd6lje2nMg1qcl), [Masta Ace](https://open.spotify.com/artist/1wo9h8DP7M0M1orKuGZgWv) | [Solo para entendidos](https://open.spotify.com/album/7LxnCL5EHjTSXLjXnIk5GA) | 3:23 | 2026-10-23 |  |
@@ -112,7 +113,7 @@
 | [La Primera](https://open.spotify.com/track/4F12uZbVbzzvyI1shTud4m) | [La Potter](https://open.spotify.com/artist/77MeU6c9Jk51GTy2D5GgDu), [Dímelo Seven](https://open.spotify.com/artist/07vf4pTHRfVOm6rS88dugW) | [La Primera](https://open.spotify.com/album/39ICZEfQgeMWBVWMisix9A) | 2:23 | 2026-03-18 | 2026-03-27 |
 | [La Sabia Escuela](https://open.spotify.com/track/22JYKMt5XrcRQO0dzY5fwE) | [Akapellah](https://open.spotify.com/artist/6fMZytDgX1Q9OV6ndSugym), [Canserbero](https://open.spotify.com/artist/1wGIhYkKWSq4yACtTkCkSX), [Lil Supa](https://open.spotify.com/artist/0qHbO3z6lgLE6ZYCkQBo1K) | [Pedro Elías](https://open.spotify.com/album/0K2ccPqz7qApwmiZF1f3BM) | 4:35 | 2024-04-26 |  |
 | [La Verdad del Pobre](https://open.spotify.com/track/5A6krTKbn9GJJLZ21keUh4) | [Nanpa Básico](https://open.spotify.com/artist/1cUpGtXcSQsovNYEZOQgOG) | [Pureza](https://open.spotify.com/album/4obatkmABoD3jq8zoBbM6C) | 2:27 | 2023-05-26 | 2025-03-29 |
-| [La Via Del Tren](https://open.spotify.com/track/39BvXMotxDZEC3HbncRpEN) | [Tres Coronas](https://open.spotify.com/artist/5kROocD0ED0BYdVo7tJrSe), [Charles Ans](https://open.spotify.com/artist/5lYeiQxUTcGKVgAuTqbTeL) | [Inter](https://open.spotify.com/album/0yR1qd06IkTYHpu2qhLMl0) | 4:36 | 2026-09-25 |  |
+| [La Via Del Tren](https://open.spotify.com/track/39BvXMotxDZEC3HbncRpEN) | [Tres Coronas](https://open.spotify.com/artist/5kROocD0ED0BYdVo7tJrSe), [Charles Ans](https://open.spotify.com/artist/5lYeiQxUTcGKVgAuTqbTeL) | [Inter](https://open.spotify.com/album/0yR1qd06IkTYHpu2qhLMl0) | 4:36 | 2026-09-25 | 2026-12-19 |
 | [Las Calles Son Clases](https://open.spotify.com/track/0Ptr4kYE9yVxrYWjaYw8D7) | [Penyair](https://open.spotify.com/artist/0hKJVChUaok3RN4noo7G3c), [Mc Kno](https://open.spotify.com/artist/0t0wGSeL96MtZyjZiNHPCk), [Alka Produce](https://open.spotify.com/artist/7g38keVpPTJYsgkh7I4V3q) | [Las Calles Son Clases](https://open.spotify.com/album/45O6BO1jUcdqoR0kJEGmaH) | 2:40 | 2023-08-11 | 2024-05-15 |
 | [Las Cuchas Tenían Razón](https://open.spotify.com/track/0RMBWyOliXTv6Fczr4NjZW) | [Oblivion's Mighty Trash](https://open.spotify.com/artist/3UKTWNfZH3dyR2hI1rNtUH), [Anlly Marín](https://open.spotify.com/artist/1CkiILgUUV8OFr0t9AUpkr), [Silva](https://open.spotify.com/artist/4llOn6AWn6fSG738WDSahS) | [Las Cuchas Tenían Razón](https://open.spotify.com/album/4jv8isW3knaosEfpfhcrsC) | 3:38 | 2026-05-22 |  |
 | [Le decían que no podía](https://open.spotify.com/track/1H74BSIoJD0Usb5Boyocsl) | [Penyair](https://open.spotify.com/artist/0hKJVChUaok3RN4noo7G3c) | [Le decían que no podía](https://open.spotify.com/album/78PzqEJVrRaKmjHoXdOHdv) | 3:04 | 2024-09-13 |  |

@@ -100,6 +100,24 @@
     {
       "album": {
         "name": "Abide With Me",
+        "url": "https://open.spotify.com/album/7dwCJJoYezKV3dqpqGoLtu"
+      },
+      "artists": [
+        {
+          "name": "Caye Skye",
+          "url": "https://open.spotify.com/artist/3ocLLPDmkfgvjHZ5Yn10oW"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131006,
+      "name": "Abide With Me",
+      "url": "https://open.spotify.com/track/3QOJ27etC40YegsMmrTrfp"
+    },
+    {
+      "album": {
+        "name": "Abide With Me",
         "url": "https://open.spotify.com/album/4jqFjSAWfcqmZ8Pa8JGNgR"
       },
       "artists": [
@@ -1090,6 +1108,24 @@
     {
       "album": {
         "name": "In Christ Alone",
+        "url": "https://open.spotify.com/album/6Xdn0f8xvGQFxmo4jxixeB"
+      },
+      "artists": [
+        {
+          "name": "Haupu",
+          "url": "https://open.spotify.com/artist/4MmKQsRQZ1bHFIhYxMJOv0"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150627,
+      "name": "In Christ Alone",
+      "url": "https://open.spotify.com/track/6B6ZxCpR1rB2gOJu0gRC6j"
+    },
+    {
+      "album": {
+        "name": "In Christ Alone",
         "url": "https://open.spotify.com/album/5PdWLoUSCqXuxFiyfnWyb2"
       },
       "artists": [
@@ -1140,6 +1176,24 @@
       "duration_ms": 168074,
       "name": "In Your Arms",
       "url": "https://open.spotify.com/track/1Y0jvSloelDbT0ZjuFF3oW"
+    },
+    {
+      "album": {
+        "name": "In Your Blessing",
+        "url": "https://open.spotify.com/album/6Je1bNZMLBsByy2rdNykCc"
+      },
+      "artists": [
+        {
+          "name": "Mano E Mano",
+          "url": "https://open.spotify.com/artist/6ZTtCGJlH0694XxyTFbPZ9"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145949,
+      "name": "In Your Blessing",
+      "url": "https://open.spotify.com/track/3U0ST0oP8i7yoBKZXVju1z"
     },
     {
       "album": {
@@ -1377,6 +1431,24 @@
     },
     {
       "album": {
+        "name": "No Greater Love",
+        "url": "https://open.spotify.com/album/16yHu5SWHmcf813RZSKycw"
+      },
+      "artists": [
+        {
+          "name": "Alain Charles",
+          "url": "https://open.spotify.com/artist/2L2Vb334f3AI43K4SLIw5R"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137007,
+      "name": "No Greater Love",
+      "url": "https://open.spotify.com/track/4me8tutXpgrJiHkTglCQwZ"
+    },
+    {
+      "album": {
         "name": "o how wonderful (Instrumental)",
         "url": "https://open.spotify.com/album/3Z9bELfk7Ac0sxYNfwdhzv"
       },
@@ -1604,7 +1676,7 @@
       ],
       "date_added": "2024-07-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 141053,
       "name": "Safe In The Arms of Jesus - Piano Version",
       "url": "https://open.spotify.com/track/6yXZXfLp3mEA7MLQRyRjYQ"

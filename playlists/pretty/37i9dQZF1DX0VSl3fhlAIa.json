@@ -1,6 +1,6 @@
 {
   "description": "Japanese R&B flowing with the graceful smoothness and radiant sheen of a silk kimono.",
-  "num_followers": 12301,
+  "num_followers": 12324,
   "original_name": "Kimono R&B",
   "owner": {
     "name": "Spotify",
@@ -747,6 +747,22 @@
     {
       "added_at": "2026-10-20 15:37:24",
       "album": {
+        "name": "Crystal",
+        "url": "https://open.spotify.com/album/3QFHFLCxtePvkDaObgDCgc"
+      },
+      "artists": [
+        {
+          "name": "Double",
+          "url": "https://open.spotify.com/artist/17R4EPcqqyTa84kesDmNGq"
+        }
+      ],
+      "duration_ms": 321400,
+      "name": "BED (DOUBLES)",
+      "url": "https://open.spotify.com/track/5AhAbUiIlGP6Cp4Lq6rigR"
+    },
+    {
+      "added_at": "2026-10-20 15:37:24",
+      "album": {
         "name": "When was that",
         "url": "https://open.spotify.com/album/3ZQiUTHlL1t3v4tPoQ52PB"
       },
@@ -763,18 +779,18 @@
     {
       "added_at": "2026-10-20 15:37:24",
       "album": {
-        "name": "Crystal",
-        "url": "https://open.spotify.com/album/3QFHFLCxtePvkDaObgDCgc"
+        "name": "Chosen One",
+        "url": "https://open.spotify.com/album/1zamcgFy1aMew8FQBVUS31"
       },
       "artists": [
         {
-          "name": "Double",
-          "url": "https://open.spotify.com/artist/17R4EPcqqyTa84kesDmNGq"
+          "name": "aimi",
+          "url": "https://open.spotify.com/artist/4YejPGH3QAUl4dj1ZZk6e7"
         }
       ],
-      "duration_ms": 321400,
-      "name": "BED (DOUBLES)",
-      "url": "https://open.spotify.com/track/5AhAbUiIlGP6Cp4Lq6rigR"
+      "duration_ms": 151891,
+      "name": "Chosen One",
+      "url": "https://open.spotify.com/track/4VZJyx96dNBeRAZnUyNfrB"
     },
     {
       "added_at": "2026-10-20 15:37:24",
@@ -799,22 +815,6 @@
     {
       "added_at": "2026-10-20 15:37:24",
       "album": {
-        "name": "Chosen One",
-        "url": "https://open.spotify.com/album/1zamcgFy1aMew8FQBVUS31"
-      },
-      "artists": [
-        {
-          "name": "aimi",
-          "url": "https://open.spotify.com/artist/4YejPGH3QAUl4dj1ZZk6e7"
-        }
-      ],
-      "duration_ms": 151891,
-      "name": "Chosen One",
-      "url": "https://open.spotify.com/track/4VZJyx96dNBeRAZnUyNfrB"
-    },
-    {
-      "added_at": "2026-10-20 15:37:24",
-      "album": {
         "name": "Sunny Side Of Original Love",
         "url": "https://open.spotify.com/album/1tXNcSMy345oksuxlQppRH"
       },
@@ -831,22 +831,18 @@
     {
       "added_at": "2026-10-20 15:37:24",
       "album": {
-        "name": "Love / Hate",
-        "url": "https://open.spotify.com/album/7IVEMKNDRehODrCp0owdds"
+        "name": "double",
+        "url": "https://open.spotify.com/album/215aaYIKF4stitCyFZ95al"
       },
       "artists": [
         {
-          "name": "SUKISHA",
-          "url": "https://open.spotify.com/artist/2Ea7qJOrKOD6OYkXNEUwrs"
-        },
-        {
-          "name": "\u8352\u8c37\u7fd4\u5927",
-          "url": "https://open.spotify.com/artist/3H8pmg8yKsqyghjN9h1As2"
+          "name": "Double",
+          "url": "https://open.spotify.com/artist/17R4EPcqqyTa84kesDmNGq"
         }
       ],
-      "duration_ms": 276818,
-      "name": "Love / Hate",
-      "url": "https://open.spotify.com/track/2dr0U0kEHfZv19o0lESsPO"
+      "duration_ms": 297106,
+      "name": "I'm In Love",
+      "url": "https://open.spotify.com/track/0ZHEfv2raGfXN9zC9R9fOo"
     }
   ],
   "unique_name": "Kimono R&B",

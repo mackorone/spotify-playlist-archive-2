@@ -1,6 +1,6 @@
 {
   "description": "The weather is cooler out! It's time to slow down and get cozy as you listen to these songs of faith and encouragement!",
-  "num_followers": 34683,
+  "num_followers": 34687,
   "original_name": "Winter Spirit",
   "owner": {
     "name": "Spotify",
@@ -283,22 +283,6 @@
     {
       "added_at": "2026-12-07 12:00:22",
       "album": {
-        "name": "You Were There",
-        "url": "https://open.spotify.com/album/4bcFP1yBd7q2OhN3k6HXZh"
-      },
-      "artists": [
-        {
-          "name": "CHPTRS",
-          "url": "https://open.spotify.com/artist/3BWtALtalPxptLllZwZ4QI"
-        }
-      ],
-      "duration_ms": 255837,
-      "name": "You Were There",
-      "url": "https://open.spotify.com/track/3MeR0AmJgQcmYZgHNCdIaq"
-    },
-    {
-      "added_at": "2026-12-07 12:00:22",
-      "album": {
         "name": "Mo Wa Dupe (Thank You)",
         "url": "https://open.spotify.com/album/2EgrK2xpy5MCeKeA6gTdzb"
       },
@@ -311,6 +295,22 @@
       "duration_ms": 214158,
       "name": "Mo Wa Dupe (Thank You)",
       "url": "https://open.spotify.com/track/08K3tNcYdKQiACiOiP9EJK"
+    },
+    {
+      "added_at": "2026-12-07 12:00:22",
+      "album": {
+        "name": "You Were There",
+        "url": "https://open.spotify.com/album/4bcFP1yBd7q2OhN3k6HXZh"
+      },
+      "artists": [
+        {
+          "name": "CHPTRS",
+          "url": "https://open.spotify.com/artist/3BWtALtalPxptLllZwZ4QI"
+        }
+      ],
+      "duration_ms": 255837,
+      "name": "You Were There",
+      "url": "https://open.spotify.com/track/3MeR0AmJgQcmYZgHNCdIaq"
     },
     {
       "added_at": "2026-12-07 12:00:22",
@@ -635,22 +635,6 @@
     {
       "added_at": "2026-12-07 12:00:22",
       "album": {
-        "name": "The Writing Room",
-        "url": "https://open.spotify.com/album/7gRUJE7gHgwdWYaAMlh1Ng"
-      },
-      "artists": [
-        {
-          "name": "Nick Herbert",
-          "url": "https://open.spotify.com/artist/2d1xKAOMjV142Pf9cEmYeS"
-        }
-      ],
-      "duration_ms": 202400,
-      "name": "I Love You Lord (Because you Loved me)",
-      "url": "https://open.spotify.com/track/1N5cNSKcWKwhLnMytJvjZy"
-    },
-    {
-      "added_at": "2026-12-07 12:00:22",
-      "album": {
         "name": "Resonance",
         "url": "https://open.spotify.com/album/2QFb7a2l0xoa0guWTeki0n"
       },
@@ -679,6 +663,22 @@
       "duration_ms": 237727,
       "name": "This Little Light",
       "url": "https://open.spotify.com/track/4QPw5vMjdmmTbyLGxUOOI4"
+    },
+    {
+      "added_at": "2026-12-07 12:00:22",
+      "album": {
+        "name": "The Writing Room",
+        "url": "https://open.spotify.com/album/7gRUJE7gHgwdWYaAMlh1Ng"
+      },
+      "artists": [
+        {
+          "name": "Nick Herbert",
+          "url": "https://open.spotify.com/artist/2d1xKAOMjV142Pf9cEmYeS"
+        }
+      ],
+      "duration_ms": 202400,
+      "name": "I Love You Lord (Because you Loved me)",
+      "url": "https://open.spotify.com/track/1N5cNSKcWKwhLnMytJvjZy"
     },
     {
       "added_at": "2026-12-07 12:00:22",

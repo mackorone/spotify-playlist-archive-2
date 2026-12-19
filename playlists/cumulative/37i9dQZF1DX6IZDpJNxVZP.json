@@ -82,7 +82,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 126733,
       "name": "12 Days of Christmas (with Dr. Seuss' The Grinch)",
       "url": "https://open.spotify.com/track/0deq9cFXJkKFdIegqMaOih"
@@ -3364,6 +3364,28 @@
       "duration_ms": 149852,
       "name": "It Must Be Halloween",
       "url": "https://open.spotify.com/track/1f1svbp3KN0QkxWh3Ecx7W"
+    },
+    {
+      "album": {
+        "name": "It's Christmas",
+        "url": "https://open.spotify.com/album/3O3UsfkPdiQJsnrbEbA9L3"
+      },
+      "artists": [
+        {
+          "name": "BlushCrunch Studio",
+          "url": "https://open.spotify.com/artist/3reUoqshdfVhY2KXiLxiXF"
+        },
+        {
+          "name": "Tin Man Music",
+          "url": "https://open.spotify.com/artist/6ZJwmVPmDIEb91zB5WTmvB"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193839,
+      "name": "It's Christmas",
+      "url": "https://open.spotify.com/track/23qVkx6jK4B0r9n3bF1w3s"
     },
     {
       "album": {

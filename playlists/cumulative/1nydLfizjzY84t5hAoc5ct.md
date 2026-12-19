@@ -4,7 +4,7 @@
 
 > OffAxisTours.com \| Indie \| Folk \| Electro \| Rock \| Pop \| Metal \| Punk etc  NO autotune, AI or instrumental
 
-508 songs - 1 day 6 hr 33 min
+509 songs - 1 day 6 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -262,6 +262,7 @@
 | [Keep it 2 myself](https://open.spotify.com/track/2wqjLB4EJEpgIMFr9bZWg1) | [Anna Marx](https://open.spotify.com/artist/0uVaLTYvT29QKgp1NIkPp8) | [Keep it 2 myself](https://open.spotify.com/album/1TtaUfTMgQtFASvLldBP9P) | 2:26 | 2026-09-03 | 2026-09-28 |
 | [Kiasu My Love](https://open.spotify.com/track/5jKYyED5GgTgn1r6qM4wfi) | [Unlimited Voices](https://open.spotify.com/artist/1BzFdwCGv8f5uQ8HvLy7Yd) | [Kiasu My Love](https://open.spotify.com/album/05CZKNODrLOyax7xwlSRUF) | 2:51 | 2026-08-19 | 2026-08-22 |
 | [Kindness Is The Rule \- Acoustic Version](https://open.spotify.com/track/1FcmeRpxhfVbAegzbWbnKs) | [Frallzone](https://open.spotify.com/artist/1WehD5r0hUWYOK6AK7nsHr) | [Kindness Is The Rule \(Acoustic Version\)](https://open.spotify.com/album/03ekYPM0j2P37vTIJ8ntg5) | 4:06 | 2026-06-09 | 2026-06-20 |
+| [Knots](https://open.spotify.com/track/7oHt8WR8dnkMjqZkUbyGT3) | [Tom Collins](https://open.spotify.com/artist/1xNta7Lpbfs5kxVyCpMvgl) | [Knots](https://open.spotify.com/album/76Ks2tYsoCSgiREFPDBIj6) | 3:45 | 2026-12-18 |  |
 | [La voix des incendies](https://open.spotify.com/track/3amWDAyIhzqFdmutY48F2b) | [La Nuit Américaine](https://open.spotify.com/artist/5WJizH3K1fRjTS2dYtpVCf) | [La voix des incendies](https://open.spotify.com/album/4C0aMabeQ9lvB9EEQvWT4I) | 3:53 | 2026-11-16 | 2026-11-28 |
 | [Lady](https://open.spotify.com/track/7f1zenijQQBqbdMnP7K3Sf) | [Decade](https://open.spotify.com/artist/4gX6GMBVlHl2O27Cq0awyi) | [Lady](https://open.spotify.com/album/2OTHb14DYzCrHkP9tZWHex) | 3:24 | 2026-08-13 | 2026-10-17 |
 | [Landing](https://open.spotify.com/track/3JYkqeNDO72o8hNPwKsD6e) | [Fragile Animals](https://open.spotify.com/artist/3gyJTWjf5CdT9tuQVAcwq7) | [Landing](https://open.spotify.com/album/1wYMTM3mpZLYsoGzl5OFvR) | 3:52 | 2026-05-29 | 2026-07-22 |

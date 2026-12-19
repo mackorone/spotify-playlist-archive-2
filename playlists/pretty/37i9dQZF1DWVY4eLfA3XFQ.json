@@ -1,13 +1,33 @@
 {
   "description": "50% techno, 50% house \ud83c\udf51 Tech house operators, featuring Vintage Culture + Nariman",
-  "num_followers": 723169,
+  "num_followers": 723268,
   "original_name": "Tech House Operator",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMVnetNt+Oh+A6Vake0H2y/PNUUE",
+  "snapshot_id": "AAAAAJCbgaYEf0jDu0aSvtPeSBrcLpQ+",
   "tracks": [
+    {
+      "added_at": "2026-12-18 04:00:48",
+      "album": {
+        "name": "Whatever",
+        "url": "https://open.spotify.com/album/4xEcDv62A9nekYZOnl5GIG"
+      },
+      "artists": [
+        {
+          "name": "J\u00d8RD",
+          "url": "https://open.spotify.com/artist/2dhLVCzAEMbAu1SSkAoOGV"
+        },
+        {
+          "name": "NO STATIC",
+          "url": "https://open.spotify.com/artist/0L0qL52Z7atqrLIw4nOR29"
+        }
+      ],
+      "duration_ms": 160015,
+      "name": "Whatever",
+      "url": "https://open.spotify.com/track/1RDLnHWvVupqeEHDktyILM"
+    },
     {
       "added_at": "2026-12-11 05:00:46",
       "album": {
@@ -49,24 +69,28 @@
       "url": "https://open.spotify.com/track/1RNhur7TI1mZsOMJFvJcFr"
     },
     {
-      "added_at": "2026-09-18 04:02:10",
+      "added_at": "2026-12-18 04:00:48",
       "album": {
-        "name": "Ask Me Tomorrow",
-        "url": "https://open.spotify.com/album/70MHD4LFrK6yOsniB1OSsz"
+        "name": "Can I Ride (Kyle Watson Remix)",
+        "url": "https://open.spotify.com/album/7kub4L1sJwTgSJu2I5b8FD"
       },
       "artists": [
         {
-          "name": "Kyle Watson",
-          "url": "https://open.spotify.com/artist/7LJSAfWhO7jhjnewy6pKyZ"
+          "name": "SIDEPIECE",
+          "url": "https://open.spotify.com/artist/5czbzNZZfWpyFgZyfT3Mkk"
         },
         {
-          "name": "Walker & Royce",
-          "url": "https://open.spotify.com/artist/1lAwVq9MxNJkB0dEY6xNoV"
+          "name": "95 South",
+          "url": "https://open.spotify.com/artist/3vjd6YHdWCqO3MWaYbxDf0"
+        },
+        {
+          "name": "Kyle Watson",
+          "url": "https://open.spotify.com/artist/7LJSAfWhO7jhjnewy6pKyZ"
         }
       ],
-      "duration_ms": 174390,
-      "name": "Losing Focus",
-      "url": "https://open.spotify.com/track/1S6zM3qxtd1OFNXwvWLFdq"
+      "duration_ms": 207807,
+      "name": "Can I Ride - Kyle Watson Remix",
+      "url": "https://open.spotify.com/track/1BwwDbWhtIo7oJmk2b06nA"
     },
     {
       "added_at": "2026-12-11 05:00:46",
@@ -93,6 +117,22 @@
       "url": "https://open.spotify.com/track/0nv1H8i8gWpwdfJvioJMOA"
     },
     {
+      "added_at": "2026-12-18 04:00:48",
+      "album": {
+        "name": "Evil Mind",
+        "url": "https://open.spotify.com/album/2LeJSZPmNLEdBJODhMLHyM"
+      },
+      "artists": [
+        {
+          "name": "Di Chiara Brothers",
+          "url": "https://open.spotify.com/artist/5JywRcVtRJR2yVvjCb2O5H"
+        }
+      ],
+      "duration_ms": 182693,
+      "name": "Evil Mind",
+      "url": "https://open.spotify.com/track/0SAQu2EdnfTR8EUO2PDJo9"
+    },
+    {
       "added_at": "2026-12-04 05:00:53",
       "album": {
         "name": "Love Forever (feat. Kuuda) [Joseph Capriati Remix]",
@@ -115,6 +155,26 @@
       "duration_ms": 177692,
       "name": "Love Forever (feat. Kuuda) - Joseph Capriati Remix",
       "url": "https://open.spotify.com/track/6AtGvpAXRFywRl9kEQkUAH"
+    },
+    {
+      "added_at": "2026-12-18 04:00:48",
+      "album": {
+        "name": "Don't Back",
+        "url": "https://open.spotify.com/album/2Vp2fTXvC7YVMicyWDL0IC"
+      },
+      "artists": [
+        {
+          "name": "Darius Syrossian",
+          "url": "https://open.spotify.com/artist/6PDUdAoMV9dMy0wOt09Rsf"
+        },
+        {
+          "name": "MUCKANIKS",
+          "url": "https://open.spotify.com/artist/0IDqRhRjbfBwTycszcMerZ"
+        }
+      ],
+      "duration_ms": 171984,
+      "name": "Don't Back",
+      "url": "https://open.spotify.com/track/6O8pnuJZWqmDrQFgJZM3dL"
     },
     {
       "added_at": "2026-12-11 05:00:46",
@@ -221,6 +281,22 @@
       "url": "https://open.spotify.com/track/6GVOmOiwc6YrFeIMD5V5qU"
     },
     {
+      "added_at": "2026-12-18 04:00:48",
+      "album": {
+        "name": "Hallelujah",
+        "url": "https://open.spotify.com/album/0yKfglcR5cNClaUPcjzOqA"
+      },
+      "artists": [
+        {
+          "name": "Jil Tanner",
+          "url": "https://open.spotify.com/artist/6S9C7LP9TXbeJhoV18RmEK"
+        }
+      ],
+      "duration_ms": 254116,
+      "name": "Hallelujah",
+      "url": "https://open.spotify.com/track/0bWqIaKMY184qHgXXzWDCX"
+    },
+    {
       "added_at": "2026-11-27 05:01:31",
       "album": {
         "name": "Hell Yea (feat. Waxmaster)",
@@ -263,6 +339,26 @@
       "duration_ms": 164332,
       "name": "Street Player (ESSED Club Edit)",
       "url": "https://open.spotify.com/track/6TtVu3UO75uS0V9r2D1wgq"
+    },
+    {
+      "added_at": "2026-09-18 04:02:10",
+      "album": {
+        "name": "Ask Me Tomorrow",
+        "url": "https://open.spotify.com/album/70MHD4LFrK6yOsniB1OSsz"
+      },
+      "artists": [
+        {
+          "name": "Kyle Watson",
+          "url": "https://open.spotify.com/artist/7LJSAfWhO7jhjnewy6pKyZ"
+        },
+        {
+          "name": "Walker & Royce",
+          "url": "https://open.spotify.com/artist/1lAwVq9MxNJkB0dEY6xNoV"
+        }
+      ],
+      "duration_ms": 174390,
+      "name": "Losing Focus",
+      "url": "https://open.spotify.com/track/1S6zM3qxtd1OFNXwvWLFdq"
     },
     {
       "added_at": "2026-12-11 05:00:46",
@@ -385,6 +481,26 @@
       "url": "https://open.spotify.com/track/1IDEBzrNjsYnix1WgPOKfs"
     },
     {
+      "added_at": "2026-12-18 04:00:48",
+      "album": {
+        "name": "Overdrive",
+        "url": "https://open.spotify.com/album/4fulD3FTKffCSJgWxW8CW7"
+      },
+      "artists": [
+        {
+          "name": "Waterm\u00e4t",
+          "url": "https://open.spotify.com/artist/4a9sClW4YpYQE5jUMAWx5W"
+        },
+        {
+          "name": "James Mac",
+          "url": "https://open.spotify.com/artist/2mrrXxzLsLPgLSiJz9COWB"
+        }
+      ],
+      "duration_ms": 145816,
+      "name": "Overdrive",
+      "url": "https://open.spotify.com/track/1fF4qK0B45aRjeXOXZZ3ok"
+    },
+    {
       "added_at": "2026-11-27 05:01:31",
       "album": {
         "name": "Talk",
@@ -399,6 +515,26 @@
       "duration_ms": 226976,
       "name": "Talk",
       "url": "https://open.spotify.com/track/6e3oQD7XgqOCYxrp72RBO8"
+    },
+    {
+      "added_at": "2026-12-18 04:00:48",
+      "album": {
+        "name": "Mirror, Mirror",
+        "url": "https://open.spotify.com/album/51CL63GVJgkyXRC9ctYsdX"
+      },
+      "artists": [
+        {
+          "name": "George Privatti",
+          "url": "https://open.spotify.com/artist/2sasskQYJB0zDfvUUtw0L6"
+        },
+        {
+          "name": "LOVRA",
+          "url": "https://open.spotify.com/artist/4fIPBdK4awAR1W14u3v1J5"
+        }
+      ],
+      "duration_ms": 177230,
+      "name": "Love Music",
+      "url": "https://open.spotify.com/track/3rSkuhwTKR53pY35JK14LS"
     },
     {
       "added_at": "2026-12-11 05:00:46",
@@ -595,26 +731,6 @@
       "duration_ms": 202846,
       "name": "Takes Me",
       "url": "https://open.spotify.com/track/67bFYf2med80JPPkf4rPoO"
-    },
-    {
-      "added_at": "2026-10-02 04:03:08",
-      "album": {
-        "name": "Can I Ride",
-        "url": "https://open.spotify.com/album/4N2frseoAuec502jnHYCb8"
-      },
-      "artists": [
-        {
-          "name": "SIDEPIECE",
-          "url": "https://open.spotify.com/artist/5czbzNZZfWpyFgZyfT3Mkk"
-        },
-        {
-          "name": "95 South",
-          "url": "https://open.spotify.com/artist/3vjd6YHdWCqO3MWaYbxDf0"
-        }
-      ],
-      "duration_ms": 163888,
-      "name": "Can I Ride",
-      "url": "https://open.spotify.com/track/3gXGtYT41b4FXYctdxMwCI"
     },
     {
       "added_at": "2026-12-04 05:00:53",
@@ -993,22 +1109,6 @@
       "url": "https://open.spotify.com/track/4Wxi3LCqhnGeyJfNq3Kk2f"
     },
     {
-      "added_at": "2026-11-06 05:00:58",
-      "album": {
-        "name": "Ritmo",
-        "url": "https://open.spotify.com/album/38LLENeVs9GB9B81WBwWDz"
-      },
-      "artists": [
-        {
-          "name": "Bruno Furlan",
-          "url": "https://open.spotify.com/artist/6gssIbF04dCX3COZvyr0JF"
-        }
-      ],
-      "duration_ms": 172615,
-      "name": "Ritmo",
-      "url": "https://open.spotify.com/track/7uRyOC4juoLwmXjKmzvZG9"
-    },
-    {
       "added_at": "2026-11-20 05:00:43",
       "album": {
         "name": "Again",
@@ -1027,26 +1127,6 @@
       "duration_ms": 324923,
       "name": "Again",
       "url": "https://open.spotify.com/track/6yC3iJWLItJAXY9JdGglPs"
-    },
-    {
-      "added_at": "2026-10-02 04:03:08",
-      "album": {
-        "name": "Hot Girl Walk",
-        "url": "https://open.spotify.com/album/5GUlkDaeCQeSCr2JUcp9yp"
-      },
-      "artists": [
-        {
-          "name": "WELKER",
-          "url": "https://open.spotify.com/artist/2cKII1nypeEZZ1JsRSPs3t"
-        },
-        {
-          "name": "NO STATIC",
-          "url": "https://open.spotify.com/artist/0L0qL52Z7atqrLIw4nOR29"
-        }
-      ],
-      "duration_ms": 167441,
-      "name": "Hot Girl Walk",
-      "url": "https://open.spotify.com/track/0QJCL0efLzWSvT4SbURv25"
     },
     {
       "added_at": "2026-11-13 05:00:52",
@@ -1397,26 +1477,6 @@
       "url": "https://open.spotify.com/track/3GQURTVhI9LRYy8Q8CCggN"
     },
     {
-      "added_at": "2026-07-24 04:02:18",
-      "album": {
-        "name": "Bad B$tch",
-        "url": "https://open.spotify.com/album/4kH82moo8TpsOtlwrbrnf9"
-      },
-      "artists": [
-        {
-          "name": "DvirNuns",
-          "url": "https://open.spotify.com/artist/5RIPjT0oNRQ8XGPcnwBL8n"
-        },
-        {
-          "name": "DOX",
-          "url": "https://open.spotify.com/artist/36jHmnMMKH4XOhdAj4LGe3"
-        }
-      ],
-      "duration_ms": 200000,
-      "name": "Bad B$tch",
-      "url": "https://open.spotify.com/track/0zmb9BlKv3YkdET099a0jU"
-    },
-    {
       "added_at": "2026-09-25 04:01:59",
       "album": {
         "name": "Bassline",
@@ -1443,22 +1503,6 @@
       "duration_ms": 142765,
       "name": "Bassline",
       "url": "https://open.spotify.com/track/7KLsZrIzZc4S3sy3dYiX1g"
-    },
-    {
-      "added_at": "2026-10-02 04:03:08",
-      "album": {
-        "name": "Lets Go Down",
-        "url": "https://open.spotify.com/album/3PdQAOzlsY96sAbXcLmay7"
-      },
-      "artists": [
-        {
-          "name": "Greggio",
-          "url": "https://open.spotify.com/artist/5q0CEw8Nj1l5fR83EHRLR3"
-        }
-      ],
-      "duration_ms": 180073,
-      "name": "Lets Go Down",
-      "url": "https://open.spotify.com/track/3Fzb6ZBiRag6b4lQasZXDc"
     },
     {
       "added_at": "2026-10-16 04:01:00",
@@ -1637,30 +1681,6 @@
       "url": "https://open.spotify.com/track/6h24FgXlNWcEPH5cwynJL2"
     },
     {
-      "added_at": "2026-07-17 04:00:51",
-      "album": {
-        "name": "Ball Up Top",
-        "url": "https://open.spotify.com/album/5xC48qtWO5UelD30KjwynP"
-      },
-      "artists": [
-        {
-          "name": "N2N",
-          "url": "https://open.spotify.com/artist/3ZnVC33s8MBcF0KmAC4rj5"
-        },
-        {
-          "name": "Luxo",
-          "url": "https://open.spotify.com/artist/3ECUg6kTV5tp9vJ2UFNYZ9"
-        },
-        {
-          "name": "Nevve",
-          "url": "https://open.spotify.com/artist/3RTklnRcfHgkQJwFpgOq3t"
-        }
-      ],
-      "duration_ms": 178000,
-      "name": "Ball Up Top",
-      "url": "https://open.spotify.com/track/4zD8KzcZ3JhPp2vYgxqqHP"
-    },
-    {
       "added_at": "2026-08-21 04:01:23",
       "album": {
         "name": "Baby Do You Wanna Bump",
@@ -1819,26 +1839,6 @@
       "duration_ms": 172500,
       "name": "Take You There",
       "url": "https://open.spotify.com/track/0TlJ9h0O9wJeda51rW9ktj"
-    },
-    {
-      "added_at": "2026-07-31 04:37:32",
-      "album": {
-        "name": "Disco Biscuit",
-        "url": "https://open.spotify.com/album/6qakIlOrsTgUcYfM7jyBSD"
-      },
-      "artists": [
-        {
-          "name": "Broken Hill",
-          "url": "https://open.spotify.com/artist/1hivPylohVo1WNOWyU1zRQ"
-        },
-        {
-          "name": "The Botanist",
-          "url": "https://open.spotify.com/artist/15ZbPLr8nbvNDZ1vaqr75W"
-        }
-      ],
-      "duration_ms": 213750,
-      "name": "Disco Biscuit",
-      "url": "https://open.spotify.com/track/3oRxAZstpoc5xrT9HYFIJv"
     },
     {
       "added_at": "2026-08-07 04:01:14",

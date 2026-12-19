@@ -1,6 +1,6 @@
 {
   "description": "mindful genieten \ud83c\udf31. Cover: Sarah Julia",
-  "num_followers": 97789,
+  "num_followers": 97788,
   "original_name": "Touching Grass",
   "owner": {
     "name": "Spotify",
@@ -271,22 +271,6 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "SABLE, fABLE",
-        "url": "https://open.spotify.com/album/3L3UjpXtom6T0Plt1j6l1T"
-      },
-      "artists": [
-        {
-          "name": "Bon Iver",
-          "url": "https://open.spotify.com/artist/4LEiUm1SRbFMgfqnQTwUbQ"
-        }
-      ],
-      "duration_ms": 316487,
-      "name": "AWARDS SEASON",
-      "url": "https://open.spotify.com/track/0QOs67pGVjeCdUpzato35p"
-    },
-    {
-      "added_at": "2026-12-10 23:00:56",
-      "album": {
         "name": "Sling",
         "url": "https://open.spotify.com/album/32ium7Cxb1Xwp2MLzH2459"
       },
@@ -299,6 +283,22 @@
       "duration_ms": 159841,
       "name": "Reaper",
       "url": "https://open.spotify.com/track/2P0qa2otcQdjrnypyueuJl"
+    },
+    {
+      "added_at": "2026-12-10 23:00:56",
+      "album": {
+        "name": "SABLE, fABLE",
+        "url": "https://open.spotify.com/album/3L3UjpXtom6T0Plt1j6l1T"
+      },
+      "artists": [
+        {
+          "name": "Bon Iver",
+          "url": "https://open.spotify.com/artist/4LEiUm1SRbFMgfqnQTwUbQ"
+        }
+      ],
+      "duration_ms": 316487,
+      "name": "AWARDS SEASON",
+      "url": "https://open.spotify.com/track/0QOs67pGVjeCdUpzato35p"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -319,22 +319,6 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "Wishing Stone",
-        "url": "https://open.spotify.com/album/5Rq1WgYz5l7DSHU7FYgtbE"
-      },
-      "artists": [
-        {
-          "name": "Sarah Julia",
-          "url": "https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ"
-        }
-      ],
-      "duration_ms": 228395,
-      "name": "Wishing Stone",
-      "url": "https://open.spotify.com/track/2vXS0Aia2hmzUvZg2iFpEz"
-    },
-    {
-      "added_at": "2026-12-10 23:00:56",
-      "album": {
         "name": "garden green eyes",
         "url": "https://open.spotify.com/album/5pH4FPzMU4Wnuo2g5pv2jn"
       },
@@ -347,6 +331,22 @@
       "duration_ms": 178775,
       "name": "garden green eyes",
       "url": "https://open.spotify.com/track/76ubvikrOTzDV73Wvi4mkA"
+    },
+    {
+      "added_at": "2026-12-10 23:00:56",
+      "album": {
+        "name": "Wishing Stone",
+        "url": "https://open.spotify.com/album/5Rq1WgYz5l7DSHU7FYgtbE"
+      },
+      "artists": [
+        {
+          "name": "Sarah Julia",
+          "url": "https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ"
+        }
+      ],
+      "duration_ms": 228395,
+      "name": "Wishing Stone",
+      "url": "https://open.spotify.com/track/2vXS0Aia2hmzUvZg2iFpEz"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -399,22 +399,6 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "Death in the Business of Whaling",
-        "url": "https://open.spotify.com/album/5bqWbWR0tokA3hQio9h5cl"
-      },
-      "artists": [
-        {
-          "name": "Searows",
-          "url": "https://open.spotify.com/artist/0nugNBwdWaptgIAsEtx1It"
-        }
-      ],
-      "duration_ms": 208720,
-      "name": "Photograph of a Cyclone",
-      "url": "https://open.spotify.com/track/3Xa6wbikubNAiKSIWKprId"
-    },
-    {
-      "added_at": "2026-12-10 23:00:56",
-      "album": {
         "name": "Earthstar Mountain",
         "url": "https://open.spotify.com/album/29NwfbBz9hexhTMa6rfBTF"
       },
@@ -427,6 +411,22 @@
       "duration_ms": 239895,
       "name": "Mountain",
       "url": "https://open.spotify.com/track/04TCm13pPRL7HqKdWc8Pf6"
+    },
+    {
+      "added_at": "2026-12-10 23:00:56",
+      "album": {
+        "name": "Death in the Business of Whaling",
+        "url": "https://open.spotify.com/album/5bqWbWR0tokA3hQio9h5cl"
+      },
+      "artists": [
+        {
+          "name": "Searows",
+          "url": "https://open.spotify.com/artist/0nugNBwdWaptgIAsEtx1It"
+        }
+      ],
+      "duration_ms": 208720,
+      "name": "Photograph of a Cyclone",
+      "url": "https://open.spotify.com/track/3Xa6wbikubNAiKSIWKprId"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -643,8 +643,8 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "Speak Softly",
-        "url": "https://open.spotify.com/album/4SBPSulqoUsJbjrrvjl0lP"
+        "name": "Under The Stars",
+        "url": "https://open.spotify.com/album/45qOszWoyXp2uB4eYAkf3h"
       },
       "artists": [
         {
@@ -652,9 +652,9 @@
           "url": "https://open.spotify.com/artist/4YVmec1RYeLcalC4yvHv2T"
         }
       ],
-      "duration_ms": 301000,
-      "name": "Six Missed Calls",
-      "url": "https://open.spotify.com/track/3A11OV16IvmGERXBn8MjSV"
+      "duration_ms": 240500,
+      "name": "Under The Stars",
+      "url": "https://open.spotify.com/track/27nWNqsvnbItv2jvlfCFDz"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -723,8 +723,8 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "Under The Stars",
-        "url": "https://open.spotify.com/album/45qOszWoyXp2uB4eYAkf3h"
+        "name": "Speak Softly",
+        "url": "https://open.spotify.com/album/4SBPSulqoUsJbjrrvjl0lP"
       },
       "artists": [
         {
@@ -732,9 +732,9 @@
           "url": "https://open.spotify.com/artist/4YVmec1RYeLcalC4yvHv2T"
         }
       ],
-      "duration_ms": 240500,
-      "name": "Under The Stars",
-      "url": "https://open.spotify.com/track/27nWNqsvnbItv2jvlfCFDz"
+      "duration_ms": 301000,
+      "name": "Six Missed Calls",
+      "url": "https://open.spotify.com/track/3A11OV16IvmGERXBn8MjSV"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -819,22 +819,6 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "Figure Me Out",
-        "url": "https://open.spotify.com/album/44DxmrynYCH8Q76eKyatBb"
-      },
-      "artists": [
-        {
-          "name": "Julia Adriana",
-          "url": "https://open.spotify.com/artist/2EiAH8EU1rWo8ZWaivtwvc"
-        }
-      ],
-      "duration_ms": 166949,
-      "name": "Figure Me Out",
-      "url": "https://open.spotify.com/track/09c2a3vT1KBsbROet7Nxxm"
-    },
-    {
-      "added_at": "2026-12-10 23:00:56",
-      "album": {
         "name": "Underwear",
         "url": "https://open.spotify.com/album/2bLVEtFJZFX94OZ2oeUa9Y"
       },
@@ -847,6 +831,22 @@
       "duration_ms": 207130,
       "name": "Underwear",
       "url": "https://open.spotify.com/track/10zG0Yamj5zQoWcRCnQI7Z"
+    },
+    {
+      "added_at": "2026-12-10 23:00:56",
+      "album": {
+        "name": "Figure Me Out",
+        "url": "https://open.spotify.com/album/44DxmrynYCH8Q76eKyatBb"
+      },
+      "artists": [
+        {
+          "name": "Julia Adriana",
+          "url": "https://open.spotify.com/artist/2EiAH8EU1rWo8ZWaivtwvc"
+        }
+      ],
+      "duration_ms": 166949,
+      "name": "Figure Me Out",
+      "url": "https://open.spotify.com/track/09c2a3vT1KBsbROet7Nxxm"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -883,22 +883,6 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "Wild Mountain Thyme",
-        "url": "https://open.spotify.com/album/0TBcf52Rt7ULny9VX9QP6d"
-      },
-      "artists": [
-        {
-          "name": "Roodnoot",
-          "url": "https://open.spotify.com/artist/3I4WW7NbmYkKG988d3OKQI"
-        }
-      ],
-      "duration_ms": 268778,
-      "name": "Wild Mountain Thyme",
-      "url": "https://open.spotify.com/track/1uDOVXkGFMJlsTndb2h3Mk"
-    },
-    {
-      "added_at": "2026-12-10 23:00:56",
-      "album": {
         "name": "happiness (live)",
         "url": "https://open.spotify.com/album/5ZBOV5VfT8r4TU17gKOYX0"
       },
@@ -911,6 +895,22 @@
       "duration_ms": 208180,
       "name": "happiness - live",
       "url": "https://open.spotify.com/track/43zJRyV2RM1Zk9FIw9xx74"
+    },
+    {
+      "added_at": "2026-12-10 23:00:56",
+      "album": {
+        "name": "Wild Mountain Thyme",
+        "url": "https://open.spotify.com/album/0TBcf52Rt7ULny9VX9QP6d"
+      },
+      "artists": [
+        {
+          "name": "Roodnoot",
+          "url": "https://open.spotify.com/artist/3I4WW7NbmYkKG988d3OKQI"
+        }
+      ],
+      "duration_ms": 268778,
+      "name": "Wild Mountain Thyme",
+      "url": "https://open.spotify.com/track/1uDOVXkGFMJlsTndb2h3Mk"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -931,18 +931,18 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "In Between Station",
-        "url": "https://open.spotify.com/album/6lo8n8CWv3HfCpJkjy1GWq"
+        "name": "red sky at night",
+        "url": "https://open.spotify.com/album/6nTaOFO6qZb0YbOciCEPZu"
       },
       "artists": [
         {
-          "name": "tjels",
-          "url": "https://open.spotify.com/artist/47rSKopkbamYzXzYY7PoIX"
+          "name": "Orange Oak",
+          "url": "https://open.spotify.com/artist/622vfvXmIK16EfIZszsVYy"
         }
       ],
-      "duration_ms": 206083,
-      "name": "In Between Station",
-      "url": "https://open.spotify.com/track/5jY7TEqaFOOBvbEyFAECzQ"
+      "duration_ms": 176818,
+      "name": "red sky at night",
+      "url": "https://open.spotify.com/track/5PLGmfrSqRq7Q1dKvJ7S7M"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -963,6 +963,22 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
+        "name": "In Between Station",
+        "url": "https://open.spotify.com/album/6lo8n8CWv3HfCpJkjy1GWq"
+      },
+      "artists": [
+        {
+          "name": "tjels",
+          "url": "https://open.spotify.com/artist/47rSKopkbamYzXzYY7PoIX"
+        }
+      ],
+      "duration_ms": 206083,
+      "name": "In Between Station",
+      "url": "https://open.spotify.com/track/5jY7TEqaFOOBvbEyFAECzQ"
+    },
+    {
+      "added_at": "2026-12-10 23:00:56",
+      "album": {
         "name": "Nothing Comes Easy",
         "url": "https://open.spotify.com/album/4uPXWqH0hBzxT5u67PxLHy"
       },
@@ -975,54 +991,6 @@
       "duration_ms": 174087,
       "name": "Nothing Comes Easy",
       "url": "https://open.spotify.com/track/1DTsVhtb0tUaYncdT5yT6W"
-    },
-    {
-      "added_at": "2026-12-10 23:00:56",
-      "album": {
-        "name": "red sky at night",
-        "url": "https://open.spotify.com/album/6nTaOFO6qZb0YbOciCEPZu"
-      },
-      "artists": [
-        {
-          "name": "Orange Oak",
-          "url": "https://open.spotify.com/artist/622vfvXmIK16EfIZszsVYy"
-        }
-      ],
-      "duration_ms": 176818,
-      "name": "red sky at night",
-      "url": "https://open.spotify.com/track/5PLGmfrSqRq7Q1dKvJ7S7M"
-    },
-    {
-      "added_at": "2026-12-10 23:00:56",
-      "album": {
-        "name": "A Good Run",
-        "url": "https://open.spotify.com/album/3PEIbtEGaXsuI796aBVgyl"
-      },
-      "artists": [
-        {
-          "name": "Gildor",
-          "url": "https://open.spotify.com/artist/2DyS2mSsaFkj5nFB3P6KqU"
-        }
-      ],
-      "duration_ms": 173141,
-      "name": "A Good Run",
-      "url": "https://open.spotify.com/track/5tTDFBl4KqXZj0baFufH2q"
-    },
-    {
-      "added_at": "2026-12-10 23:00:56",
-      "album": {
-        "name": "You and I",
-        "url": "https://open.spotify.com/album/5ILxuigcogkefZqzMuHU2t"
-      },
-      "artists": [
-        {
-          "name": "Lily Meola",
-          "url": "https://open.spotify.com/artist/5WC6EbIrTO76x30w5LtzS6"
-        }
-      ],
-      "duration_ms": 169278,
-      "name": "You and I",
-      "url": "https://open.spotify.com/track/3veAtMxHWM7SbZOXfJ142t"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -1043,6 +1011,22 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
+        "name": "A Good Run",
+        "url": "https://open.spotify.com/album/3PEIbtEGaXsuI796aBVgyl"
+      },
+      "artists": [
+        {
+          "name": "Gildor",
+          "url": "https://open.spotify.com/artist/2DyS2mSsaFkj5nFB3P6KqU"
+        }
+      ],
+      "duration_ms": 173141,
+      "name": "A Good Run",
+      "url": "https://open.spotify.com/track/5tTDFBl4KqXZj0baFufH2q"
+    },
+    {
+      "added_at": "2026-12-10 23:00:56",
+      "album": {
         "name": "God Loves Weirdos",
         "url": "https://open.spotify.com/album/0Goshi4S6DLOdTCoPDTsXB"
       },
@@ -1055,6 +1039,22 @@
       "duration_ms": 189411,
       "name": "God Loves Weirdos",
       "url": "https://open.spotify.com/track/2ZrUGV4BYg13r4Q3ilGdt3"
+    },
+    {
+      "added_at": "2026-12-10 23:00:56",
+      "album": {
+        "name": "You and I",
+        "url": "https://open.spotify.com/album/5ILxuigcogkefZqzMuHU2t"
+      },
+      "artists": [
+        {
+          "name": "Lily Meola",
+          "url": "https://open.spotify.com/artist/5WC6EbIrTO76x30w5LtzS6"
+        }
+      ],
+      "duration_ms": 169278,
+      "name": "You and I",
+      "url": "https://open.spotify.com/track/3veAtMxHWM7SbZOXfJ142t"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -1075,18 +1075,22 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "Darling",
-        "url": "https://open.spotify.com/album/0UK2D5JonE1BKF04uxYH4k"
+        "name": "Sanctuary",
+        "url": "https://open.spotify.com/album/6i7qwDdRw1MsSQa61qDiWt"
       },
       "artists": [
         {
-          "name": "Alice Phoebe Lou",
-          "url": "https://open.spotify.com/artist/03uMw43UVu9MsQCcHVSGjX"
+          "name": "Tamino",
+          "url": "https://open.spotify.com/artist/3IWdvItNhmdo282Wwp0CwH"
+        },
+        {
+          "name": "Mitski",
+          "url": "https://open.spotify.com/artist/2uYWxilOVlUdk4oV9DvwqK"
         }
       ],
-      "duration_ms": 210650,
-      "name": "Darling",
-      "url": "https://open.spotify.com/track/1OQWeYu8b2QZoS2kGUTkCM"
+      "duration_ms": 211061,
+      "name": "Sanctuary",
+      "url": "https://open.spotify.com/track/6HEWgg6dWX226zCg5D3442"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -1107,22 +1111,18 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "Sanctuary",
-        "url": "https://open.spotify.com/album/6i7qwDdRw1MsSQa61qDiWt"
+        "name": "Darling",
+        "url": "https://open.spotify.com/album/0UK2D5JonE1BKF04uxYH4k"
       },
       "artists": [
         {
-          "name": "Tamino",
-          "url": "https://open.spotify.com/artist/3IWdvItNhmdo282Wwp0CwH"
-        },
-        {
-          "name": "Mitski",
-          "url": "https://open.spotify.com/artist/2uYWxilOVlUdk4oV9DvwqK"
+          "name": "Alice Phoebe Lou",
+          "url": "https://open.spotify.com/artist/03uMw43UVu9MsQCcHVSGjX"
         }
       ],
-      "duration_ms": 211061,
-      "name": "Sanctuary",
-      "url": "https://open.spotify.com/track/6HEWgg6dWX226zCg5D3442"
+      "duration_ms": 210650,
+      "name": "Darling",
+      "url": "https://open.spotify.com/track/1OQWeYu8b2QZoS2kGUTkCM"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -1159,22 +1159,6 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "The Surface",
-        "url": "https://open.spotify.com/album/08x9Txl6jTNKIgfL64iwaG"
-      },
-      "artists": [
-        {
-          "name": "Alice Phoebe Lou",
-          "url": "https://open.spotify.com/artist/03uMw43UVu9MsQCcHVSGjX"
-        }
-      ],
-      "duration_ms": 235000,
-      "name": "The Surface",
-      "url": "https://open.spotify.com/track/4329XA7OGxcJXruj4nirnn"
-    },
-    {
-      "added_at": "2026-12-10 23:00:56",
-      "album": {
         "name": "In My House / Like A Thorn",
         "url": "https://open.spotify.com/album/4zubTJub6ZIAwNGVsLjl6Z"
       },
@@ -1191,22 +1175,6 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "Colour On The Wall",
-        "url": "https://open.spotify.com/album/1oNTMpPsU2g8xgoHftYpXT"
-      },
-      "artists": [
-        {
-          "name": "Olive Jones",
-          "url": "https://open.spotify.com/artist/2DwbPVZ7uyW2B0AgoHuzLn"
-        }
-      ],
-      "duration_ms": 198189,
-      "name": "Colour On The Wall",
-      "url": "https://open.spotify.com/track/5HE9cEXsyLuqSKptTd5RxV"
-    },
-    {
-      "added_at": "2026-12-10 23:00:56",
-      "album": {
         "name": "Bus Back To Richmond / More Than Friends",
         "url": "https://open.spotify.com/album/7MJlctOJwPCNL39oaag0ce"
       },
@@ -1219,6 +1187,38 @@
       "duration_ms": 174744,
       "name": "Bus Back To Richmond",
       "url": "https://open.spotify.com/track/0uP3nr5ygvojAQftifZ0ga"
+    },
+    {
+      "added_at": "2026-12-10 23:00:56",
+      "album": {
+        "name": "The Surface",
+        "url": "https://open.spotify.com/album/08x9Txl6jTNKIgfL64iwaG"
+      },
+      "artists": [
+        {
+          "name": "Alice Phoebe Lou",
+          "url": "https://open.spotify.com/artist/03uMw43UVu9MsQCcHVSGjX"
+        }
+      ],
+      "duration_ms": 235000,
+      "name": "The Surface",
+      "url": "https://open.spotify.com/track/4329XA7OGxcJXruj4nirnn"
+    },
+    {
+      "added_at": "2026-12-10 23:00:56",
+      "album": {
+        "name": "Colour On The Wall",
+        "url": "https://open.spotify.com/album/1oNTMpPsU2g8xgoHftYpXT"
+      },
+      "artists": [
+        {
+          "name": "Olive Jones",
+          "url": "https://open.spotify.com/artist/2DwbPVZ7uyW2B0AgoHuzLn"
+        }
+      ],
+      "duration_ms": 198189,
+      "name": "Colour On The Wall",
+      "url": "https://open.spotify.com/track/5HE9cEXsyLuqSKptTd5RxV"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -1327,6 +1327,22 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
+        "name": "Come with Me and Hide",
+        "url": "https://open.spotify.com/album/23pr3SrInhrmHAwBZxcJYY"
+      },
+      "artists": [
+        {
+          "name": "Mooneye",
+          "url": "https://open.spotify.com/artist/5WHt1gMUaK0iEm53NKNdxL"
+        }
+      ],
+      "duration_ms": 229146,
+      "name": "Changing",
+      "url": "https://open.spotify.com/track/71Bicxf83u2pxsdpRzm39W"
+    },
+    {
+      "added_at": "2026-12-10 23:00:56",
+      "album": {
         "name": "Overboda",
         "url": "https://open.spotify.com/album/3T6sNT79Wwaiv8gLuAy3sd"
       },
@@ -1359,22 +1375,6 @@
       "duration_ms": 182720,
       "name": "Hold On",
       "url": "https://open.spotify.com/track/61t4YbSe1FRAcOLJZPOg5z"
-    },
-    {
-      "added_at": "2026-12-10 23:00:56",
-      "album": {
-        "name": "Come with Me and Hide",
-        "url": "https://open.spotify.com/album/23pr3SrInhrmHAwBZxcJYY"
-      },
-      "artists": [
-        {
-          "name": "Mooneye",
-          "url": "https://open.spotify.com/artist/5WHt1gMUaK0iEm53NKNdxL"
-        }
-      ],
-      "duration_ms": 229146,
-      "name": "Changing",
-      "url": "https://open.spotify.com/track/71Bicxf83u2pxsdpRzm39W"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -1555,22 +1555,6 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "green",
-        "url": "https://open.spotify.com/album/3wtbk8hyZN77OqkubXcAtc"
-      },
-      "artists": [
-        {
-          "name": "philine",
-          "url": "https://open.spotify.com/artist/5VyGPIz23xzQUyXocTxAvL"
-        }
-      ],
-      "duration_ms": 186435,
-      "name": "green",
-      "url": "https://open.spotify.com/track/08q9oymzN5ozNuE8q4YzrG"
-    },
-    {
-      "added_at": "2026-12-10 23:00:56",
-      "album": {
         "name": "Pittsburgh In The Rain",
         "url": "https://open.spotify.com/album/5JHW5vMc6vNIJwmrql3yDT"
       },
@@ -1587,18 +1571,18 @@
     {
       "added_at": "2026-12-10 23:00:56",
       "album": {
-        "name": "It's Gotta Be Me",
-        "url": "https://open.spotify.com/album/2HHEKBteGRBSv5VZXvKZma"
+        "name": "green",
+        "url": "https://open.spotify.com/album/3wtbk8hyZN77OqkubXcAtc"
       },
       "artists": [
         {
-          "name": "BLUAI",
-          "url": "https://open.spotify.com/artist/5CJhBRBaE9MaWfPwcg2WbF"
+          "name": "philine",
+          "url": "https://open.spotify.com/artist/5VyGPIz23xzQUyXocTxAvL"
         }
       ],
-      "duration_ms": 225283,
-      "name": "It's Gotta Be Me",
-      "url": "https://open.spotify.com/track/0Wd8KUSoSCJ7P0qaJ8Ze6H"
+      "duration_ms": 186435,
+      "name": "green",
+      "url": "https://open.spotify.com/track/08q9oymzN5ozNuE8q4YzrG"
     },
     {
       "added_at": "2026-12-10 23:00:56",
@@ -1615,6 +1599,22 @@
       "duration_ms": 210050,
       "name": "Clover",
       "url": "https://open.spotify.com/track/072IesDWOkpw6SKWz21reJ"
+    },
+    {
+      "added_at": "2026-12-10 23:00:56",
+      "album": {
+        "name": "It's Gotta Be Me",
+        "url": "https://open.spotify.com/album/2HHEKBteGRBSv5VZXvKZma"
+      },
+      "artists": [
+        {
+          "name": "BLUAI",
+          "url": "https://open.spotify.com/artist/5CJhBRBaE9MaWfPwcg2WbF"
+        }
+      ],
+      "duration_ms": 225283,
+      "name": "It's Gotta Be Me",
+      "url": "https://open.spotify.com/track/0Wd8KUSoSCJ7P0qaJ8Ze6H"
     },
     {
       "added_at": "2026-12-10 23:00:56",

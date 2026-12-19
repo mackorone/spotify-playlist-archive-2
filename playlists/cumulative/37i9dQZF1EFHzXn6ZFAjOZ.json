@@ -1682,6 +1682,24 @@
     {
       "album": {
         "name": "Middle Child",
+        "url": "https://open.spotify.com/album/2SlPZaxbN6331jX3AQLOJR"
+      },
+      "artists": [
+        {
+          "name": "Amma",
+          "url": "https://open.spotify.com/artist/6rYqTmpl2LNEovR30mauo2"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206433,
+      "name": "God Be My Witness",
+      "url": "https://open.spotify.com/track/4eiKbjQ1GFp08bQx1IAeaq"
+    },
+    {
+      "album": {
+        "name": "Middle Child",
         "url": "https://open.spotify.com/album/40UETJYLuyi0ys3kWhFuXM"
       },
       "artists": [
@@ -1692,7 +1710,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 206433,
       "name": "God Be My Witness",
       "url": "https://open.spotify.com/track/6E3R15Sd3Dl5f1JoI9hzPi"

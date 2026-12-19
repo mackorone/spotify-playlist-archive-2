@@ -4,7 +4,7 @@
 
 > Le meilleur du rap africain francophone\. Photo : Ameka Zrai
 
-521 songs - 23 hr 57 min
+522 songs - 23 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -110,6 +110,7 @@
 | [CDG VOL 2](https://open.spotify.com/track/3eSahiMkW8oIug9n4Hqupc) | [WIZY K](https://open.spotify.com/artist/7rj7FttMXXNENt7qUiR1O1) | [CDG VOL 2](https://open.spotify.com/album/37xz2PaRAwYuLq38Jpsz06) | 2:23 | 2025-11-06 | 2025-11-21 |
 | [CELLOPHANE](https://open.spotify.com/track/1Vgz50GPeRkV8jCZCLCnv0) | [THB](https://open.spotify.com/artist/3j8UeECAXgsoZNWuf2DFK4), [døpelym](https://open.spotify.com/artist/6CIALFc80ExDhcy2xI6eJs) | [JEUNE RICHE & CELEBRE \(DELUXE\)](https://open.spotify.com/album/2XCp1gNLrKh4LgqInDWcj3) | 2:38 | 2026-11-19 |  |
 | [CEO](https://open.spotify.com/track/1tVQLXGoJUQL3j2X2oWaS4) | [ODK.](https://open.spotify.com/artist/6M7fV1KXrCJmZI36Ooiu2D) | [CEO](https://open.spotify.com/album/7jbYmV8bKXBDDGT0N0MiXZ) | 2:38 | 2026-10-08 | 2026-10-23 |
+| [Chanel](https://open.spotify.com/track/4dG9QGkZ2RVarmxmootdGP) | [belito](https://open.spotify.com/artist/7u6XY4sPltSmClwCxDJDWG), [dramco](https://open.spotify.com/artist/1mC01bV3arAznVbQNzVYOR) | [Chanel](https://open.spotify.com/album/67mAdmCBzr0w4RX569zmZk) | 2:39 | 2026-12-17 |  |
 | [Changé](https://open.spotify.com/track/48Rs1K0mkLfIKh0vDSW0cq) | [Devone](https://open.spotify.com/artist/42n26sVrqcTkYhNLFQ4UFF) | [Changé](https://open.spotify.com/album/6nVQZxPT1UgvT6DrpkfkPa) | 2:11 | 2026-04-16 | 2026-05-22 |
 | [Changé Numéro](https://open.spotify.com/track/3Wg22N6Gqn6gggoOMnnEGj) | [Nyerky](https://open.spotify.com/artist/5U4o1zywerDRWMxteldGoC), [Ameka Zrai](https://open.spotify.com/artist/2PG1Fj7Mp49NqxNtjZdMsv) | [Changé Numéro](https://open.spotify.com/album/6xxQxl4VSbyue4vuQPgK65) | 2:20 | 2026-04-16 | 2026-12-18 |
 | [Chapilé](https://open.spotify.com/track/5VaxCatCYypNtiYT1i6184) | [King Of Ntcham](https://open.spotify.com/artist/6uuOFWfVXWTRI0DLAYWI05), [L'Oiseau Rare](https://open.spotify.com/artist/4IAlTRWiKoAqAQLgyupL0U) | [Chapilé](https://open.spotify.com/album/74RNArnBHpElPWJja8cKAb) | 2:34 | 2026-08-13 | 2026-11-20 |

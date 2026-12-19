@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT22037si3kl.md) - [plain]
 
 > pralém de outfit\. AURA\. Foto: Bruno Kroz
 
-[Spotify](https://open.spotify.com/user/spotify) - 151,344 likes - 50 songs - 2 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 151,339 likes - 50 songs - 2 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,8 +46,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT22037si3kl.md) - [plain]
 | 36 | [Não toca na lace](https://open.spotify.com/track/1wmrYnjGEuGIDBwDYJXbpO) | [Kisha zO](https://open.spotify.com/artist/2R2j4v3NGFzYkaxJCaExpu), [LINS](https://open.spotify.com/artist/15VsaSOIGZwFh9OWwl5KcT) | [Não toca na lace](https://open.spotify.com/album/4vaAzCXLSHKFoPJgNLSgH9) | 2:12 |
 | 37 | [Alta Massa \(ATM\)](https://open.spotify.com/track/6NmhXdIUkHYO8gojTVaAMM) | [Emitê Único](https://open.spotify.com/artist/4z8ieq95PTFrqoxYhozY75) | [Alta Massa \(ATM\)](https://open.spotify.com/album/0Twjd4TvTqehiFjeaKPiAE) | 2:17 |
 | 38 | [SP](https://open.spotify.com/track/3FGySXuYYgAco8XpOYaxhf) | [Danzo](https://open.spotify.com/artist/5ZyT4ZJtpQdihQ7MTMTluE), [Labbel Rec](https://open.spotify.com/artist/4tfQzFEhNTBnKUrYueeLKX), [Torelli](https://open.spotify.com/artist/5JXS7XaVoUTFBUHaS4RMxu), [Stick](https://open.spotify.com/artist/06DkLIR1RQFV7kEom04Frt), [Honaiser](https://open.spotify.com/artist/0PNcEYeVDBqbywI00Y3ANT) | [SP](https://open.spotify.com/album/7rEaFJDwmU1ThmYoheDUfX) | 2:35 |
-| 39 | [JOYSTICK](https://open.spotify.com/track/1vQrVAc9sHU6jlSqTB8CFV) | [Cashley](https://open.spotify.com/artist/2Qwqi6HFAxi1QZSS0fQrPC), [bwhatudoin](https://open.spotify.com/artist/4efJOhkoi4uqW0vULYPEUR), [Yoko](https://open.spotify.com/artist/0UenuJp55lQTf168bwDCcH) | [JOYSTICK](https://open.spotify.com/album/6Ew1gAQb5w56O5BiZWbWyQ) | 2:20 |
-| 40 | [Uen Uen Uen](https://open.spotify.com/track/6KugUjPZU5ppLRumh4P3eC) | [Suiky](https://open.spotify.com/artist/3nDW2GZ3lX2zuT5aYentM6) | [Uen Uen Uen](https://open.spotify.com/album/3lOWqe9C98T0ItSVRVwUTv) | 3:28 |
+| 39 | [Uen Uen Uen](https://open.spotify.com/track/6KugUjPZU5ppLRumh4P3eC) | [Suiky](https://open.spotify.com/artist/3nDW2GZ3lX2zuT5aYentM6) | [Uen Uen Uen](https://open.spotify.com/album/3lOWqe9C98T0ItSVRVwUTv) | 3:28 |
+| 40 | [JOYSTICK](https://open.spotify.com/track/1vQrVAc9sHU6jlSqTB8CFV) | [Cashley](https://open.spotify.com/artist/2Qwqi6HFAxi1QZSS0fQrPC), [bwhatudoin](https://open.spotify.com/artist/4efJOhkoi4uqW0vULYPEUR), [Yoko](https://open.spotify.com/artist/0UenuJp55lQTf168bwDCcH) | [JOYSTICK](https://open.spotify.com/album/6Ew1gAQb5w56O5BiZWbWyQ) | 2:20 |
 | 41 | [GET RICH](https://open.spotify.com/track/02n0kRA0M2Gs83V9QtWw0v) | [TheJovemJota](https://open.spotify.com/artist/4IdpYE1f4LlAOuVVJqCcvV), [Mvt](https://open.spotify.com/artist/6Kl9FDZ096aIBZr7Qq6bcZ), [Kenji](https://open.spotify.com/artist/4CraoGHLUgiiUxEaataOGO), [CASA 11](https://open.spotify.com/artist/5dDz0iCihss5uzRjrDlLZy) | [GET RICH](https://open.spotify.com/album/6Ju8WvKcYuBLWrC3AGDlzm) | 2:19 |
 | 42 | [IMPÉRIO](https://open.spotify.com/track/5DC5J4ki3mJHGjbaegsD3L) | [M'DEP](https://open.spotify.com/artist/15kozB9dePAB5UgN0umJcS), [Zion](https://open.spotify.com/artist/4mzvw0V6YE2OkbXZmIXnh6), [CASA 11](https://open.spotify.com/artist/5dDz0iCihss5uzRjrDlLZy) | [IMPÉRIO](https://open.spotify.com/album/4HQ1aKcnPhlsHawRiBBs7S) | 2:30 |
 | 43 | [Spliff](https://open.spotify.com/track/3FlS1FD5u18ovrbxcAVkfs) | [Oklin](https://open.spotify.com/artist/4Mi4PoP5thS6fGcdirgh0A), [Prod\. 2t'](https://open.spotify.com/artist/2odDxuVA7vqMK2Mrrf7uRN), [Vertigo](https://open.spotify.com/artist/7CSCYgC7CofoVB57eCeI5j) | [Spliff](https://open.spotify.com/album/0sssgcz8dkkpIF54LCUf0C) | 2:17 |

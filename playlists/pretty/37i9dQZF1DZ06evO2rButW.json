@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 807563,
+  "num_followers": 807668,
   "original_name": "This Is Mon Laferte",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayHUgAAAAAAcRgHkR6Tqjz8/X1chOYYF",
+  "snapshot_id": "ayMmAAAAAADpdwFGa06+2WnuUpA9RUVO",
   "tracks": [
     {
       "added_at": null,
@@ -671,26 +671,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Fruta (Vol. II X Aniversario - Remastered 2025)",
-        "url": "https://open.spotify.com/album/4bWsOX6S8KmH9zegKB5qWQ"
-      },
-      "artists": [
-        {
-          "name": "Caloncho",
-          "url": "https://open.spotify.com/artist/2z3KntXLyEF5Lvz1kpdBoA"
-        },
-        {
-          "name": "Mon Laferte",
-          "url": "https://open.spotify.com/artist/4boI7bJtmB1L3b1cuL75Zr"
-        }
-      ],
-      "duration_ms": 191704,
-      "name": "Palmar - Remastered 2025",
-      "url": "https://open.spotify.com/track/5XaPmQUhM2dbKTv2BWofdw"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Salvavidas de hielo",
         "url": "https://open.spotify.com/album/3wYcE0a2LSxxQF2Rk3Drw0"
       },
@@ -723,6 +703,26 @@
       "duration_ms": 204733,
       "name": "Paisaje Japon\u00e9s",
       "url": "https://open.spotify.com/track/0Yo6IZJ5e4DJFKxlVPtzma"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Fruta (Vol. II X Aniversario - Remastered 2025)",
+        "url": "https://open.spotify.com/album/4bWsOX6S8KmH9zegKB5qWQ"
+      },
+      "artists": [
+        {
+          "name": "Caloncho",
+          "url": "https://open.spotify.com/artist/2z3KntXLyEF5Lvz1kpdBoA"
+        },
+        {
+          "name": "Mon Laferte",
+          "url": "https://open.spotify.com/artist/4boI7bJtmB1L3b1cuL75Zr"
+        }
+      ],
+      "duration_ms": 191704,
+      "name": "Palmar - Remastered 2025",
+      "url": "https://open.spotify.com/track/5XaPmQUhM2dbKTv2BWofdw"
     },
     {
       "added_at": null,

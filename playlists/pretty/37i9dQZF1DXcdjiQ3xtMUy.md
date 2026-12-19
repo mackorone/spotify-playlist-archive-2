@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcdjiQ3xtMUy.md) - [plain]
 
 > Τα καλύτερα της ελληνικής ποπ σκηνής αυτή τη στιγμή\. Εξώφυλλο: Christos Mastoras
 
-[Spotify](https://open.spotify.com/user/spotify) - 53,544 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 53,549 likes - 50 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcdjiQ3xtMUy.md) - [plain]
 | 7 | [Diki Mou](https://open.spotify.com/track/77L5gCG85jveuOV3XxvfNs) | [Claydee](https://open.spotify.com/artist/2rcsCDLsJw6erBukvjEsrP), [Rena Morfi](https://open.spotify.com/artist/35QNo6nfps7vs25jpz5jl1) | [Diki Mou](https://open.spotify.com/album/76fii419uVSFAjj3u9U6sJ) | 3:10 |
 | 8 | [An De Theleis Mia](https://open.spotify.com/track/6wKUMBZtMOkSHB92Ow2Att) | [Giorgos Sabanis](https://open.spotify.com/artist/6ZGwdAmu91r8mpA6SXodzd) | [An De Theleis Mia](https://open.spotify.com/album/1YEIk6LRqhc0xMWhKB6CQ9) | 4:16 |
 | 9 | [AVGOUSTOS](https://open.spotify.com/track/3X9IIjWv3B96N7LZkMLb5O) | [ZAF](https://open.spotify.com/artist/0vC9IaLo87ruiqkOXmPvPO) | [AVGOUSTOS](https://open.spotify.com/album/55Bf3rw7yRyg8lGBWbv9Cb) | 3:30 |
-| 10 | [Track 12](https://open.spotify.com/track/2SuxH7MF90BJhU3RLrpZ8t) | [Sakis Rouvas](https://open.spotify.com/artist/0VuyN0xzSqykiDB2MxihTe) | [Karma](https://open.spotify.com/album/2L4r3FsbzDsZVm8DXhrORo) | 0:00 |
+| 10 | [Egw Ki Esy \(Veranta\)](https://open.spotify.com/track/2SuxH7MF90BJhU3RLrpZ8t) | [Sakis Rouvas](https://open.spotify.com/artist/0VuyN0xzSqykiDB2MxihTe), [George Theofanous](https://open.spotify.com/artist/1rNn8vt3hmIxbDuqMVzXpA) | [Karma](https://open.spotify.com/album/2L4r3FsbzDsZVm8DXhrORo) | 3:25 |
 | 11 | [Mona Zyga](https://open.spotify.com/track/2BKianLXOG9WSuPQ5Mm2Wc) | [Ivi Adamou](https://open.spotify.com/artist/2arQ0lfcNGLrJOHoJksWOw), [Stavento](https://open.spotify.com/artist/43LNzVQi3AUDm6NGSlg4BK) | [Mona Zyga](https://open.spotify.com/album/7f36ILToXOtfa9FroSYIHc) | 3:03 |
 | 12 | [So Sexy](https://open.spotify.com/track/7HdGDJZU94wGFFmTyr0YBu) | [Eleni Foureira](https://open.spotify.com/artist/39E15l8zeCDYpSZwFNX4G2), [ARCADE](https://open.spotify.com/artist/565UjtVObRIa1hdNFUJajr) | [So Sexy](https://open.spotify.com/album/5mAXg6Zf1K4a6xH5JQFcRc) | 2:59 |
 | 13 | [Tis Nyxtes Mou Leipeis Pio Poly](https://open.spotify.com/track/69JXbZE0nCPqcH0fe9OMEi) | [Mando](https://open.spotify.com/artist/1OojDymajqO5mQAdUJ0HvV), [ARCADE](https://open.spotify.com/artist/565UjtVObRIa1hdNFUJajr) | [Tis Nyxtes Mou Leipeis Pio Poly](https://open.spotify.com/album/35dxPuxzftw1XgWxFGCGTh) | 4:33 |

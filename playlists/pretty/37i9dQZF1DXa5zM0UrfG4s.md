@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa5zM0UrfG4s.md) - [plain]
 
 > rølp og sånt
 
-[Spotify](https://open.spotify.com/user/spotify) - 118,456 likes - 70 songs - 3 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 118,452 likes - 70 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -32,9 +32,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa5zM0UrfG4s.md) - [plain]
 | 22 | [faller du faller jeg](https://open.spotify.com/track/1Tx7QA3Fu158OnSpQq1xWr) | [Oda Rose](https://open.spotify.com/artist/6hAwdJ5eKrRbnbsllZsfE8) | [faller du faller jeg](https://open.spotify.com/album/2hi9B5MJDczVTPpUJEuWge) | 2:54 |
 | 23 | [Skulle vore mi](https://open.spotify.com/track/4c1LpPV3TWZ3VbYBliL2BJ) | [Rotlaus](https://open.spotify.com/artist/4ivFOCSoFSwxPXQawDqylT) | [Skulle vore mi](https://open.spotify.com/album/6VeGdxpcOOy6pdKg47EXxV) | 3:56 |
 | 24 | [Siste refreng](https://open.spotify.com/track/4tE2FctqyplhSsdrYL5b5Z) | [Sebb Ottesen](https://open.spotify.com/artist/6iDVsJ3FJROGJ9Y40GrnMQ) | [Siste refreng](https://open.spotify.com/album/1oYc55ihHjU5R7AovoHNwh) | 3:45 |
-| 25 | [Kæm Tok Ho Me Sæ](https://open.spotify.com/track/6h5hwJ9ZfFZ81JqBjhgLwe) | [Too Far Gone](https://open.spotify.com/artist/6lrVaoOsYaOwqsG0whjurP) | [Bæst I Test](https://open.spotify.com/album/3uk4DtG5e9pMRXodwV3pxk) | 3:06 |
+| 25 | [Pakk mæ opp](https://open.spotify.com/track/1ePTWidqjlndes66DLurmn) | [Ingrid Vårvik](https://open.spotify.com/artist/0EZzUcdUUvHZbw77Cmy5uU) | [Pakk mæ opp](https://open.spotify.com/album/2HhpzupuKkeUbaLo5XhqGr) | 2:44 |
 | 26 | [Jentekveld](https://open.spotify.com/track/3ULg1vFh05UW6TPSnsgGpy) | [Sandra Lyng](https://open.spotify.com/artist/6OS2jyNVjuVsvA63jsw3Rf), [Carina Dahl](https://open.spotify.com/artist/3nuhBdXXO0mnjugdrDxkmt) | [Jentekveld](https://open.spotify.com/album/6sQugPUwv6kMn83YM4Ooaz) | 2:18 |
-| 27 | [Pakk mæ opp](https://open.spotify.com/track/1ePTWidqjlndes66DLurmn) | [Ingrid Vårvik](https://open.spotify.com/artist/0EZzUcdUUvHZbw77Cmy5uU) | [Pakk mæ opp](https://open.spotify.com/album/2HhpzupuKkeUbaLo5XhqGr) | 2:44 |
+| 27 | [Kæm Tok Ho Me Sæ](https://open.spotify.com/track/6h5hwJ9ZfFZ81JqBjhgLwe) | [Too Far Gone](https://open.spotify.com/artist/6lrVaoOsYaOwqsG0whjurP) | [Bæst I Test](https://open.spotify.com/album/3uk4DtG5e9pMRXodwV3pxk) | 3:06 |
 | 28 | [Berre i natt](https://open.spotify.com/track/6zUYBBR8WX5Yi2dESzrsLR) | [Rotlaus](https://open.spotify.com/artist/4ivFOCSoFSwxPXQawDqylT) | [Berre i natt](https://open.spotify.com/album/0ozDhiimWIbVeYO0Pbbxgj) | 3:49 |
 | 29 | [Elektrisk](https://open.spotify.com/track/0mQOTQHZ64Xojgf7ypkrKh) | [Hagle](https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW), [Staysman](https://open.spotify.com/artist/5J10DHSs5nFktP4DNYncwj), [Hver gang vi møtes](https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO) | [Elektrisk](https://open.spotify.com/album/40IR6P8ox7OUd6MK1uciEE) | 2:23 |
 | 30 | [Banens beste på bar \(Fast inventar\)](https://open.spotify.com/track/472VPrN6RadFuQhuYHC0zW) | [Sebb Ottesen](https://open.spotify.com/artist/6iDVsJ3FJROGJ9Y40GrnMQ) | [Banens beste på bar](https://open.spotify.com/album/2uJchvbZlmKU8e51AUImfM) | 3:23 |

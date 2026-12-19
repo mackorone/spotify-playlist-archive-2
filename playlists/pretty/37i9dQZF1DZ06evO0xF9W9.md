@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0xF9W9.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,724 likes - 50 songs - 2 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,724 likes - 50 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,23 +40,23 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0xF9W9.md) - [plain]
 | 30 | [Pegate](https://open.spotify.com/track/4lIGs3YtSyB99WuOh4OLIq) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Desire](https://open.spotify.com/album/4NeGSe9mxAesx5r9dVzcec) | 2:45 |
 | 31 | [Olvidando el pasado](https://open.spotify.com/track/4W4GNgS2O0YbrkXsTdkBVa) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X), [Latinnites Music](https://open.spotify.com/artist/0c0Yh1P4gMYmDwebhyzIDv), [Kuv507](https://open.spotify.com/artist/0kwa5ELbi8xm7vbwywoLtg) | [Olvidando el pasado](https://open.spotify.com/album/44f7j8TXQoWm9msEgyAFRI) | 3:18 |
 | 32 | [Una Como Tu](https://open.spotify.com/track/3KSkWY17uXtjDkwz9puuEN) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Una Como Tu](https://open.spotify.com/album/2YjF5MZfofFQ0IJ5TvGBCZ) | 3:20 |
-| 33 | [Ruta](https://open.spotify.com/track/6yToupHMF7KRbAthyR5POJ) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Ruta](https://open.spotify.com/album/53rI2kESC0eAG3jkVfFS5I) | 2:30 |
-| 34 | [Una Noche Tranquila](https://open.spotify.com/track/1ocn5kMVqFyYC7qXb2zLPk) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X), [Jhon king](https://open.spotify.com/artist/1ctoTm3eWDymF5xx4oVte3) | [Una Noche Tranquila](https://open.spotify.com/album/0XkaPG9Q6L4QTH6fTQmcXH) | 3:04 |
-| 35 | [Provoca](https://open.spotify.com/track/3I7DArlMv8E8FiRslMLvVz) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Provoca](https://open.spotify.com/album/61KINxMTi3tqeCEppDskc4) | 3:26 |
+| 33 | [Provoca](https://open.spotify.com/track/3I7DArlMv8E8FiRslMLvVz) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Provoca](https://open.spotify.com/album/61KINxMTi3tqeCEppDskc4) | 3:26 |
+| 34 | [Ruta](https://open.spotify.com/track/6yToupHMF7KRbAthyR5POJ) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Ruta](https://open.spotify.com/album/53rI2kESC0eAG3jkVfFS5I) | 2:30 |
+| 35 | [Una Noche Tranquila](https://open.spotify.com/track/1ocn5kMVqFyYC7qXb2zLPk) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X), [Jhon king](https://open.spotify.com/artist/1ctoTm3eWDymF5xx4oVte3) | [Una Noche Tranquila](https://open.spotify.com/album/0XkaPG9Q6L4QTH6fTQmcXH) | 3:04 |
 | 36 | [El Puto Amo](https://open.spotify.com/track/2cE8NFkwGrPBUwChlpkqaG) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [El Puto Amo](https://open.spotify.com/album/2Kz1M3efVHHJ9f4azQ14zA) | 2:06 |
 | 37 | [Soledad](https://open.spotify.com/track/7b2ondpAcEVseJO5t9n4FB) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X), [Freko](https://open.spotify.com/artist/3WZWxJh1UzDONnI7kl4tNl), [Koko](https://open.spotify.com/artist/58pqy50vIEhqbk6ad978VJ) | [Soledad](https://open.spotify.com/album/78TTKt4xwI5HPfTv57EyHp) | 3:15 |
 | 38 | [Cuando Barre la Avenida](https://open.spotify.com/track/4pRUhDumDyLyaK62CKYdzA) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 3:15 |
 | 39 | [Niebla Sobre los Techos](https://open.spotify.com/track/6LABgwgnn5G32GEUkN4gti) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Plata Por Pila](https://open.spotify.com/album/6gl9WZY8XyIhjZmSD4fuVA) | 2:35 |
 | 40 | [Vamono Lejos](https://open.spotify.com/track/4xdl8WUxPsgG0gZdIP4yS8) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X), [Sacra Mr Melody](https://open.spotify.com/artist/03A4rAqMAxVwjkRIPZxZ9Y) | [Vamono Lejos](https://open.spotify.com/album/2XJ0HDrDyFqGuzGP4vQbGg) | 3:07 |
 | 41 | [Después de la Tormenta](https://open.spotify.com/track/12SQpnN1B37begYT3P3XDk) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 3:13 |
-| 42 | [Ventanas del Autobús](https://open.spotify.com/track/7IkHuoBp3gB6CXlSrsTghX) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Plata Por Pila](https://open.spotify.com/album/6gl9WZY8XyIhjZmSD4fuVA) | 3:15 |
-| 43 | [El Sonido del Montacargas](https://open.spotify.com/track/4HzlZ6OuE0dcokmw7OIFm9) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 2:25 |
-| 44 | [Llaves en el Cinturón](https://open.spotify.com/track/3MfRHs4j7dqVmR5SeyBMGz) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Plata Por Pila](https://open.spotify.com/album/6gl9WZY8XyIhjZmSD4fuVA) | 2:53 |
-| 45 | [El Cuarto de los Medidores](https://open.spotify.com/track/3RpBVqCtEdHIyogkZeBzMB) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 2:27 |
+| 42 | [Llaves en el Cinturón](https://open.spotify.com/track/3MfRHs4j7dqVmR5SeyBMGz) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Plata Por Pila](https://open.spotify.com/album/6gl9WZY8XyIhjZmSD4fuVA) | 2:53 |
+| 43 | [Kilómetros de Sal](https://open.spotify.com/track/6KVlfTlqroYugqM9MBNBoA) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 3:15 |
+| 44 | [Ventanas del Autobús](https://open.spotify.com/track/7IkHuoBp3gB6CXlSrsTghX) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Plata Por Pila](https://open.spotify.com/album/6gl9WZY8XyIhjZmSD4fuVA) | 3:15 |
+| 45 | [El Sonido del Montacargas](https://open.spotify.com/track/4HzlZ6OuE0dcokmw7OIFm9) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 2:25 |
 | 46 | [Piso Mojado](https://open.spotify.com/track/2QVhoCIuXVi5XUASKDiTm3) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Plata Por Pila](https://open.spotify.com/album/6gl9WZY8XyIhjZmSD4fuVA) | 3:15 |
-| 47 | [Cemento y Madrugada](https://open.spotify.com/track/4q019SxyXdA9s9xl7H6LDt) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 3:14 |
-| 48 | [Monedas en la Secadora](https://open.spotify.com/track/3bIjw3vaa3597oCMdfX4Ev) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Plata Por Pila](https://open.spotify.com/album/6gl9WZY8XyIhjZmSD4fuVA) | 2:21 |
-| 49 | [Cuatro Sillas Vacías](https://open.spotify.com/track/71cLDONLJ8TlFqtsp3wJzE) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 3:15 |
+| 47 | [El Cuarto de los Medidores](https://open.spotify.com/track/3RpBVqCtEdHIyogkZeBzMB) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 2:27 |
+| 48 | [Puente de Servicio](https://open.spotify.com/track/2ASmtHW0nZxPKr48HqqWLn) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Plata Por Pila](https://open.spotify.com/album/6gl9WZY8XyIhjZmSD4fuVA) | 2:24 |
+| 49 | [Boleto Arrugado](https://open.spotify.com/track/7MXW4dW3kScs9YNT3ESjf9) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Silueta Perfecta](https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN) | 2:37 |
 | 50 | [Sin Luz en el Parqueo](https://open.spotify.com/track/39X5Pgb3ScFzf62F0yb4h8) | [Engel Montaz](https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X) | [Plata Por Pila](https://open.spotify.com/album/6gl9WZY8XyIhjZmSD4fuVA) | 3:00 |
 
 Snapshot ID: `ayHUgAAAAABwnX1LtrfyDePcONlSvP42`

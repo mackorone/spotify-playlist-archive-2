@@ -339,6 +339,24 @@
     },
     {
       "album": {
+        "name": "Ana In the World",
+        "url": "https://open.spotify.com/album/2z45gAb1qJTFBS0JavQCP3"
+      },
+      "artists": [
+        {
+          "name": "Ana del Castillo",
+          "url": "https://open.spotify.com/artist/7uxS8IKq7xAVrLcpGPrdR7"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166441,
+      "name": "Ana In the World",
+      "url": "https://open.spotify.com/track/1j0UhYEwcC4569Pmi1EUKi"
+    },
+    {
+      "album": {
         "name": "La Historia... Los \u00c9xitos",
         "url": "https://open.spotify.com/album/5hVmKtEt52RcmAk6LYB2vJ"
       },
@@ -3760,7 +3778,7 @@
       ],
       "date_added": "2021-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 200946,
       "name": "Tres Perlas",
       "url": "https://open.spotify.com/track/3VFxQ09UP5ttUyRRDLG2qB"

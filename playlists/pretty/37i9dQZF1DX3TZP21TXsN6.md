@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3TZP21TXsN6.md) - [plain]
 
 > LangeSB, SKO, LV, Josbros en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 157,996 likes - 77 songs - 3 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 158,000 likes - 77 songs - 3 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -66,7 +66,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3TZP21TXsN6.md) - [plain]
 | 56 | [BEKIJK HET](https://open.spotify.com/track/7ww8ambKhWX4d5YZ7KtdS3) | [Ysavv](https://open.spotify.com/artist/1mloPWSzK1ktjXszZhg6Jn) | [BEKIJK HET](https://open.spotify.com/album/7zolsjYC9kPgXPwPOcyv5y) | 2:14 |
 | 57 | [Life Maakt Mij Crazy](https://open.spotify.com/track/5X9K1PTxMhWleDNEpS5NjI) | [KNALLER](https://open.spotify.com/artist/2ovH0tGdgfnM3OwsuJykd0), [Trankey](https://open.spotify.com/artist/34yOrI1coazP2WRpRBPPfY) | [Life Maakt Mij Crazy](https://open.spotify.com/album/255zT8ByqPSELyySMfZP9j) | 1:54 |
 | 58 | [GTA 6](https://open.spotify.com/track/2PEQxHiF9vWwH9W1gkvI2t) | [Dubbel R](https://open.spotify.com/artist/2k7e8KVpfI8vSlhhC2quhR) | [GTA 6](https://open.spotify.com/album/4eUMLmH0GpUeyXZcEUZgfj) | 1:28 |
-| 59 | [F\*ck A Hater](https://open.spotify.com/track/5JKLx8aPiTdzsQqFA9SDKn) | [Bandzz](https://open.spotify.com/artist/3UFuRmmkVk2vSpORCzuu20) | [F\*ck A Hater](https://open.spotify.com/album/7nds4RNrDbilxDdR0SYG2R) | 2:40 |
+| 59 | [F\*ck A Hater](https://open.spotify.com/track/5JKLx8aPiTdzsQqFA9SDKn) | [Bandzz](https://open.spotify.com/artist/0g2Z9XUL28UN5CNcfjdNeg) | [F\*ck A Hater](https://open.spotify.com/album/7nds4RNrDbilxDdR0SYG2R) | 2:40 |
 | 60 | [Maffiosi](https://open.spotify.com/track/6ZuhvYLDBvirokJvgFwGON) | [TOBI](https://open.spotify.com/artist/6T7plMrMcV7crSRxRRB3ZG), [Jantje](https://open.spotify.com/artist/4qkXUou0EQ56wmcais8uwJ), [Public Figure](https://open.spotify.com/artist/3ad52LK4v43lgKOAOUYi5Y) | [Maffiosi](https://open.spotify.com/album/6t84G9f7XCy5q7uXAdY9K3) | 2:29 |
 | 61 | [True Zijn](https://open.spotify.com/track/2TUC4ZBmjfJvcx2S0R72ME) | [Gilly](https://open.spotify.com/artist/5P6kllyzE7PLpjJECO5LnN) | [True Zijn](https://open.spotify.com/album/5CEgLdV90CR8drqpSbH6wm) | 2:40 |
 | 62 | [Y](https://open.spotify.com/track/6ZfRa9vVjqJRXUqaXG1cQk) | [Oomto](https://open.spotify.com/artist/10Tmpcwo1bS6hnYOBI1Gip) | [Y](https://open.spotify.com/album/2RdMjztxVrd8m6SgEtzREn) | 2:27 |

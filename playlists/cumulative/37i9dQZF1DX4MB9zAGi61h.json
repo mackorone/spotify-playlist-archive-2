@@ -2079,6 +2079,24 @@
     },
     {
       "album": {
+        "name": "Winter Walz",
+        "url": "https://open.spotify.com/album/0JBQHYRuaE6Mw4ZA0Yz2kd"
+      },
+      "artists": [
+        {
+          "name": "Dean Caplan",
+          "url": "https://open.spotify.com/artist/5S8R73SrnsbicfhME9Ix5q"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136868,
+      "name": "Winter Walz",
+      "url": "https://open.spotify.com/track/3W6cbqDH8eqN9ANc70edsp"
+    },
+    {
+      "album": {
         "name": "Wisteria",
         "url": "https://open.spotify.com/album/1hQ78fhZCkp1uJ6esZPYiQ"
       },

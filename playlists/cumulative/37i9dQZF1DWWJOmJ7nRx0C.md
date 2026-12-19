@@ -2,9 +2,9 @@
 
 ### [VOLUME](https://open.spotify.com/playlist/37i9dQZF1DWWJOmJ7nRx0C)
 
-> Rock songs you need to know\. Turn it  ⬆️ Cover: Dexter and the Moonrocks
+> Rock songs you need to know\. Turn it  ⬆️ Cover: Fall Out Boy
 
-2,072 songs - 5 day 4 hr 6 min
+2,074 songs - 5 day 4 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -754,7 +754,8 @@
 | [Gone](https://open.spotify.com/track/6B2IqGrF7Dh0WQlnO5C34c) | [Atreyu](https://open.spotify.com/artist/3LkSiHbjqOHCKCqBfEZOTv) | [The Beautiful Dark of Life](https://open.spotify.com/album/0nr7lYXQacc7pEf4MrZjGp) | 3:43 | 2023-12-08 | 2024-05-18 |
 | [Good American](https://open.spotify.com/track/1w4ycJmkVn4GLTDLhAbvxB) | [Spanish Love Songs](https://open.spotify.com/artist/5DaZV3qmFT3aS57df8KPkV) | [Good American](https://open.spotify.com/album/5M9R4gC7uh7LB5VZUNRQcx) | 3:52 | 2026-09-04 | 2026-10-09 |
 | [Good For Me](https://open.spotify.com/track/1OAMZ1AV5y6DHI5kzP0L3V) | [The Paradox](https://open.spotify.com/artist/6GhcI55xfZf5vqmmNqYzxW) | [Good For Me](https://open.spotify.com/album/4eQhubbT1QHzrBqAynOWhq) | 2:54 | 2026-07-03 | 2026-07-25 |
-| [Good Fortune](https://open.spotify.com/track/6h9g67CxwZf4RcsQF4SZZb) | [Citizen](https://open.spotify.com/artist/0znuUIjvP0LXEslfaq0Nor) | [Halcyon Blues](https://open.spotify.com/album/3vUBcLeVjcC2HIztGj0T7F) | 3:07 | 2026-08-07 |  |
+| [Good For You](https://open.spotify.com/track/2knAeOHFy7ECWJH3Lt8xAu) | [Dirty Honey](https://open.spotify.com/artist/0XBRd3N11rCbh0s8qHf41m) | [Good For You](https://open.spotify.com/album/39fxOW9vOYRlmQNozfTJRl) | 3:38 | 2026-12-18 |  |
+| [Good Fortune](https://open.spotify.com/track/6h9g67CxwZf4RcsQF4SZZb) | [Citizen](https://open.spotify.com/artist/0znuUIjvP0LXEslfaq0Nor) | [Halcyon Blues](https://open.spotify.com/album/3vUBcLeVjcC2HIztGj0T7F) | 3:07 | 2026-08-07 | 2026-12-19 |
 | [Good In Goodbye](https://open.spotify.com/track/1eDMcpnxaWCIBVzv9ZSR8X) | [Catch Your Breath](https://open.spotify.com/artist/2fqPOGxG12nEERj8YG7p22) | [Shame On Me \(Deluxe Edition\)](https://open.spotify.com/album/2b3QhRrFnyLEjYsLOfFOB0) | 3:38 | 2024-10-04 | 2025-02-15 |
 | [Good Time](https://open.spotify.com/track/52mt7K5dPckj5TD2XzZwj2) | [Buckcherry](https://open.spotify.com/artist/0yN7xI1blow9nYIK0R8nM7) | [Good Time](https://open.spotify.com/album/3GMKkw7aQfIO3lGFg6jK76) | 2:52 | 2023-03-10 | 2023-06-05 |
 | [Good Time](https://open.spotify.com/track/7lJ0CEmlSdD2TUt0PVshMb) | [Buckcherry](https://open.spotify.com/artist/0yN7xI1blow9nYIK0R8nM7) | [Vol\. 10](https://open.spotify.com/album/6Noy1xgW6lBTqW0CA70Mep) | 2:52 | 2023-06-02 | 2023-07-29 |
@@ -1316,7 +1317,7 @@
 | [Pale Moonlight](https://open.spotify.com/track/1IQA1li1Io3D5WY6RNekD6) | [Dayseeker](https://open.spotify.com/artist/5FjQVp1Lb0kltmwIuu5kfj) | [Pale Moonlight](https://open.spotify.com/album/5ad8oCDDBwNymZEBEBNDJs) | 3:40 | 2025-04-25 | 2026-01-24 |
 | [Panoramic View](https://open.spotify.com/track/24DMpa4roYV1VkykwCSNMG) | [AWOLNATION](https://open.spotify.com/artist/4njdEjTnLfcGImKZu1iSrz) | [Panoramic View](https://open.spotify.com/album/3lN0LPFg54r1NQOmLW24Jz) | 3:52 | 2024-03-29 | 2024-09-28 |
 | [Paper Machete](https://open.spotify.com/track/5vdEuDGGG5PuyHwN6xtc6W) | [Queens of the Stone Age](https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn) | [Paper Machete](https://open.spotify.com/album/2ec7VED8zxmb93zpjdFYBM) | 3:22 | 2023-07-14 | 2023-12-09 |
-| [Paradise](https://open.spotify.com/track/0tbAUZAHXDemjIRZoKtWiD) | [I Prevail](https://open.spotify.com/artist/3Uobr6LgQpBbk6k4QGAb3V), [Amira Elfeky](https://open.spotify.com/artist/6Z4kwq0LOaYQW2CqudoOIk) | [Paradise](https://open.spotify.com/album/4ixCpPB7DbIoThOljd0xHo) | 3:17 | 2026-06-26 |  |
+| [Paradise](https://open.spotify.com/track/0tbAUZAHXDemjIRZoKtWiD) | [I Prevail](https://open.spotify.com/artist/3Uobr6LgQpBbk6k4QGAb3V), [Amira Elfeky](https://open.spotify.com/artist/6Z4kwq0LOaYQW2CqudoOIk) | [Paradise](https://open.spotify.com/album/4ixCpPB7DbIoThOljd0xHo) | 3:17 | 2026-06-26 | 2026-12-19 |
 | [Paradox](https://open.spotify.com/track/6A7sTvj68RJAVgTduJEQnA) | [Survive Said The Prophet](https://open.spotify.com/artist/7zyObVag8rUjItn71SkIrh) | [Paradox](https://open.spotify.com/album/5CVLZcnzPNgpSUqJA71HYz) | 4:01 | 2023-04-07 | 2023-08-19 |
 | [Paralyzed](https://open.spotify.com/track/6PKxJG1HapLGNqaKoRaIq4) | [Lenny Kravitz](https://open.spotify.com/artist/5gznATMVO85ZcLTkE9ULU7) | [Paralyzed](https://open.spotify.com/album/1CBaF78AkVYS2S3PufMKgl) | 4:28 | 2024-05-24 | 2024-10-12 |
 | [Paralyzed](https://open.spotify.com/track/59KSuPsR2uzx7nKoFj3Bf3) | [Secrets](https://open.spotify.com/artist/1TRVqozKc5Qk1cjwRdWBSl) | [Paralyzed](https://open.spotify.com/album/60vVun2EgKk6rt9ww8fLDE) | 3:09 | 2025-10-03 | 2026-01-15 |
@@ -1698,6 +1699,7 @@
 | [Talking To Ourselves](https://open.spotify.com/track/6glcMk6zo6lPifFJOMueLw) | [Rise Against](https://open.spotify.com/artist/6Wr3hh341P84m3EI8qdn9O) | [Nowhere Generation](https://open.spotify.com/album/4t8eylrNR3Z5kYc7VEENLW) | 3:24 | 2021-10-22 | 2022-06-18 |
 | [TAPDAT](https://open.spotify.com/track/0pQ9gtLMkVhioRBVl5yCHs) | [Chiodos](https://open.spotify.com/artist/4ZIBrskTJWmkJUvM7uAu1o) | [TAPDAT](https://open.spotify.com/album/5Px1m7A7KMovRNG2JGAGV6) | 4:06 | 2026-07-24 | 2026-09-12 |
 | [Taunt Me](https://open.spotify.com/track/4p5S0Yn39eWAkHNJ6LuK77) | [Dream State](https://open.spotify.com/artist/3PPxT6AXgPvvajfvP1LQtw) | [Taunt Me](https://open.spotify.com/album/1DOLXGRrzOfSEGelL71udE) | 3:53 | 2022-10-21 | 2023-01-28 |
+| [Taxi](https://open.spotify.com/track/6Da9eWScnuUPkXIeH08Gbf) | [Michigander](https://open.spotify.com/artist/0oL26Dn9y761yfJgNb3vfu) | [Over Before You Know It](https://open.spotify.com/album/1LEKs8IGyDCPA5SHIojXVh) | 2:07 | 2026-12-18 |  |
 | [Te'Kill'Ya](https://open.spotify.com/track/2FY3V309Dc0X6VS8OWFxC9) | [GXTP](https://open.spotify.com/artist/7aJ0lXaVRlmeij1J0NrrFK), [Killer Mike](https://open.spotify.com/artist/2N4EYkIlG1kv25g6Wv8LGI), [Santana](https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P) | [Te'Kill'Ya](https://open.spotify.com/album/29kd82BQka5Gs290XCHC4G) | 3:39 | 2024-10-25 | 2024-12-21 |
 | [Teach Me To Be Bad](https://open.spotify.com/track/2f3JUM4a2jJnmJrMvDDIpN) | [Sunflower Bean](https://open.spotify.com/artist/1xVcjJ5YsYOClO2Unt3Rm8) | [Teach Me To Be Bad](https://open.spotify.com/album/5vU4w6Q0MIDvka5Y5Ae5LZ) | 2:48 | 2024-09-13 | 2025-01-18 |
 | [Teacher Has A Gun](https://open.spotify.com/track/21b4iOoZDS7eyTs5jrji9S) | [Badflower](https://open.spotify.com/artist/3T55D3LMiygE9eSKFpiAye) | [Teacher Has A Gun](https://open.spotify.com/album/4agqtrbOGxTILqjJfgyg81) | 3:07 | 2024-06-28 | 2024-07-27 |

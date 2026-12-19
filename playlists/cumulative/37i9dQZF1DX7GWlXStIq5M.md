@@ -4,7 +4,7 @@
 
 > Hits e novidades do pop experimental no mesmo palco! Foto: Caike Souza
 
-1,276 songs - 2 day 15 hr 23 min
+1,278 songs - 2 day 15 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -258,6 +258,7 @@
 | [CHARME](https://open.spotify.com/track/2saiiXH63lUebPVEFf0Ysa) | [Liniker](https://open.spotify.com/artist/2O6q06oNcmOIPg1qidSU3C) | [CHARME](https://open.spotify.com/album/52UMGPQVJjiXH8Md6byhwh) | 3:03 | 2026-02-06 | 2026-06-26 |
 | [CHATA](https://open.spotify.com/track/4VCcq6VeIwwIdTf4KWBBbr) | [Boombeat](https://open.spotify.com/artist/6a0FqgWigKdF7FsjHYMspg), [Duquesa](https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx), [Urias](https://open.spotify.com/artist/6BXiBj4eAZsiynbcmSRHUs) | [CHATA](https://open.spotify.com/album/2ViIh0f9ZLlQA5H00kcncj) | 2:36 | 2024-04-26 | 2024-06-01 |
 | [Chegou ao Fim](https://open.spotify.com/track/6wFzrcUOVKdz6KheZBRdCh) | [Carol Coelho](https://open.spotify.com/artist/0kUQhmoDuKZSmanybdtRwo) | [Chegou ao Fim](https://open.spotify.com/album/2Fw3vpcYADaatQUkWjSKGZ) | 3:32 | 2024-09-06 | 2024-10-12 |
+| [Chegou o Verão](https://open.spotify.com/track/1p0TdLdru1xTm2XsQBRxzh) | [Voraz](https://open.spotify.com/artist/54emVun9PakI9opV4aT5Jb), [Txéllo](https://open.spotify.com/artist/4VS0ojdhDJZt9DDTyjZDKU) | [Chegou o Verão](https://open.spotify.com/album/5rnqd30RrT8Td1eLFJRvLG) | 2:41 | 2026-12-18 |  |
 | [CHOVE \(calor em sp\)](https://open.spotify.com/track/5WqMwoLQyTVQY7OhkMKukX) | [Olívia](https://open.spotify.com/artist/2ujvd2c3fhWYQAzC9mT8UQ), [Kweller](https://open.spotify.com/artist/4W4NkfM4A1sX2S2bfYlV07), [Riff](https://open.spotify.com/artist/3hVaXZ6pyvforJCQD78BmH), [Jay Kay](https://open.spotify.com/artist/1hMrgRIkEemGJWByc74Kki) | [CHOVE \(calor em sp\)](https://open.spotify.com/album/69BgJJZqwM497GrqP4LqtS) | 3:19 | 2023-05-05 | 2023-06-17 |
 | [CHUVA DE VERÃO](https://open.spotify.com/track/1tCtNyrOXNwB1fZbBwbbWn) | [GABI LINS](https://open.spotify.com/artist/6AntiZOHajTmgPhdLGKYNm) | [TRÓPICO 96 \(Edição de Verão\)](https://open.spotify.com/album/4VqaMQC992nJjlkOVDlmyJ) | 3:06 | 2025-02-21 | 2026-01-24 |
 | [Ciclone](https://open.spotify.com/track/2J4nJffXU569d2ld9yxH6D) | [Juliette](https://open.spotify.com/artist/5coW9ioCpvEYGx4v1nvWec) | [Ciclone](https://open.spotify.com/album/4IWuMtqZOCu5or3RXZQ26v) | 2:54 | 2023-08-25 | 2023-12-16 |
@@ -775,7 +776,7 @@
 | [não consigo mais chorar](https://open.spotify.com/track/5yFSlEnufHWEwZPw79cQVP) | [TINN](https://open.spotify.com/artist/36I80iG1HUNzgtpM34yJlq) | [não consigo mais chorar](https://open.spotify.com/album/1PUjhle1aE7ntdXqMh9qgG) | 3:06 | 2023-02-14 | 2023-04-09 |
 | [Não conversamos, mas](https://open.spotify.com/track/6IiO96wuVwJhvXZVUwjGeX) | [Sidoka](https://open.spotify.com/artist/7EyzyrMNgqiK8bMrbkOT9l) | [Futuruz](https://open.spotify.com/album/7v3QqNKdhBQ6n3IrjZO5mq) | 3:15 | 2020-10-20 | 2022-07-29 |
 | [Não Devo Nada](https://open.spotify.com/track/7Mhe1VdenqiiRAqsSIyxHo) | [Wanessa Camargo](https://open.spotify.com/artist/4tKyqcDgQpGEIvJlbhl07P) | [Livre: ATO 2](https://open.spotify.com/album/07oyUUroJbtsVPz2xgYLQh) | 2:46 | 2023-06-23 | 2023-09-30 |
-| [Não Dá](https://open.spotify.com/track/6IY63g89h1eLEyZd4Kpo69) | [D Black](https://open.spotify.com/artist/1d6FfM3N0rH6LhbHj9wIvo), [Calena](https://open.spotify.com/artist/05b2pxULrPTg4M5LCUzlzc) | [Não Dá](https://open.spotify.com/album/4GMivsfM7IxpZSuQxpggiG) | 3:24 | 2026-12-18 |  |
+| [Não Dá](https://open.spotify.com/track/6IY63g89h1eLEyZd4Kpo69) | [D Black](https://open.spotify.com/artist/1d6FfM3N0rH6LhbHj9wIvo), [Calena](https://open.spotify.com/artist/05b2pxULrPTg4M5LCUzlzc) | [Não Dá](https://open.spotify.com/album/4GMivsfM7IxpZSuQxpggiG) | 3:24 | 2026-12-18 | 2026-12-19 |
 | [Não Faz Sentido](https://open.spotify.com/track/615tcYA19Ceex9dW7viduJ) | [Luiza Possi](https://open.spotify.com/artist/46P1tvf6evAk5wk2Rg3jOq), [Elana Dara](https://open.spotify.com/artist/4wh03gpwWgB5koOyZr8XxB) | [LUIZA POP](https://open.spotify.com/album/0a9e2Nv9yS8uNb6hm6uN1m) | 2:55 | 2023-07-21 | 2023-08-26 |
 | [Não Me Sinto Mal Mais](https://open.spotify.com/track/2YJtRdd9duQ0bEDMKZ79Hw) | [Sidoka](https://open.spotify.com/artist/7EyzyrMNgqiK8bMrbkOT9l) | [Não Me Sinto Mal Mais](https://open.spotify.com/album/38xxqYIupf9TLEPjhAShBP) | 4:25 | 2020-10-20 | 2023-02-15 |
 | [Não Me Sinto Mal Mais](https://open.spotify.com/track/563yuGweEqRVQtjfsDVRyK) | [Sidoka](https://open.spotify.com/artist/7EyzyrMNgqiK8bMrbkOT9l) | [Não Me Sinto Mal Mais](https://open.spotify.com/album/3GkFmC2guCvyAkcaS95nhc) | 4:25 | 2020-10-20 | 2022-08-27 |
@@ -1111,6 +1112,7 @@
 | [Sucesso Na Vida](https://open.spotify.com/track/3AB0wf9nh9lDanoFRcKHKB) | [Choice](https://open.spotify.com/artist/4kqedTxyE5EDJWLLplYXpu), [FBC](https://open.spotify.com/artist/29QKtXMaVczUBDiI3aPBWS), [Nobru Black](https://open.spotify.com/artist/5t7bPHYwPWyUo2J0RBUiy7) | [Sucesso Na Vida](https://open.spotify.com/album/5nbd1s29YCurkES92kAHJU) | 3:38 | 2020-10-20 | 2022-07-20 |
 | [SUGAR](https://open.spotify.com/track/6U0FIYXCQ3TGrk4tFpLrEA) | [BROCKHAMPTON](https://open.spotify.com/artist/1Bl6wpkWCQ4KVgnASpvzzA) | [GINGER](https://open.spotify.com/album/1jToVugwBEzcak8gJNZG2f) | 3:24 | 2020-10-20 | 2023-02-15 |
 | [Sumaúma](https://open.spotify.com/track/5UGW4lRaR6jfx1be4WxOn8) | [Kaê Guajajara](https://open.spotify.com/artist/3PMGE59u9984fAh4jVYP6C) | [Sumaúma](https://open.spotify.com/album/2n9Jup0IdHxQFNZGROe6FS) | 4:16 | 2024-08-09 | 2024-11-23 |
+| [SUPERSTAR](https://open.spotify.com/track/3Ypv9wSfuHwUXZxvHYvi8q) | [Bárbara Grando](https://open.spotify.com/artist/3Q7SOEZnnLV4lzp4I09k9F) | [AURA RARA](https://open.spotify.com/album/5zN64zKYuq6e9edl7hB5em) | 3:44 | 2026-12-18 |  |
 | [Supostamente](https://open.spotify.com/track/0aCnTf7i406SHv5XWw5w8R) | [Bea Duarte](https://open.spotify.com/artist/5LwfyJYVJBnqzbueSiWQqe) | [Supostamente](https://open.spotify.com/album/0QRc2o7nY438LOAMB997pn) | 3:05 | 2025-05-03 | 2025-07-05 |
 | [Surra De Hãn](https://open.spotify.com/track/31r961ztHOxUU2vAoF0iiv) | [WD](https://open.spotify.com/artist/0h1aO8j7tyQ45Ws8xnjcq5) | [Surra De Hãn](https://open.spotify.com/album/7xTky1RYQJvtei1CbQ8O3h) | 2:43 | 2023-06-16 | 2023-08-19 |
 | [Surreal](https://open.spotify.com/track/1dv8qeBPtLAli7J3xNeTDR) | [Luísa Sonza](https://open.spotify.com/artist/4PzYKhC14sTJNEr0dzoo0d), [Baco Exu do Blues](https://open.spotify.com/artist/78nr1pVnDR7qZH6QbVMYZf) | [Escândalo Íntimo](https://open.spotify.com/album/39nlfd4MoNcVGgvx64Opnt) | 3:54 | 2023-09-01 | 2024-04-19 |

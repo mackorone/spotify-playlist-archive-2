@@ -16,7 +16,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 216768,
       "name": "2000 Miles",
       "url": "https://open.spotify.com/track/6GGlntAA0VqEvTLh5E8TZy"
@@ -149,6 +149,24 @@
     },
     {
       "album": {
+        "name": "Another Year",
+        "url": "https://open.spotify.com/album/2KgVr6wmqGUYm157iGvMQt"
+      },
+      "artists": [
+        {
+          "name": "James Blunt",
+          "url": "https://open.spotify.com/artist/7KMqksf0UMdyA0UCf4R3ux"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225066,
+      "name": "Another Year",
+      "url": "https://open.spotify.com/track/4Yqb6sPH48bk4bgfmeNEkX"
+    },
+    {
+      "album": {
         "name": "Holiday Wishes",
         "url": "https://open.spotify.com/album/0EGX5qfw6VEPOMoCUFJFHl"
       },
@@ -243,6 +261,42 @@
     },
     {
       "album": {
+        "name": "A Joyful Christmas",
+        "url": "https://open.spotify.com/album/5xNlh7jrBgNiM0U9aueO0Y"
+      },
+      "artists": [
+        {
+          "name": "Joy Denalane",
+          "url": "https://open.spotify.com/artist/5vP3nmsaGrondXXS5BvrSH"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158856,
+      "name": "Christmas (Baby Please Come Home)",
+      "url": "https://open.spotify.com/track/6eBeZf2Ev2xihDFeUS4OrC"
+    },
+    {
+      "album": {
+        "name": "Christmas Came Early",
+        "url": "https://open.spotify.com/album/5Cp8pA9m4lapsiK4F06vPZ"
+      },
+      "artists": [
+        {
+          "name": "LISA",
+          "url": "https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175047,
+      "name": "Christmas Came Early",
+      "url": "https://open.spotify.com/track/391cyQGBom3dN2oCqE5r62"
+    },
+    {
+      "album": {
         "name": "Tougher Than Leather (Expanded Edition)",
         "url": "https://open.spotify.com/album/5opAMGIf8Hn7xIaTPdHFDv"
       },
@@ -276,6 +330,24 @@
       "duration_ms": 244475,
       "name": "Christmas in New England",
       "url": "https://open.spotify.com/track/1EC1ZsLtwpCYtnmH5gwFnF"
+    },
+    {
+      "album": {
+        "name": "Christmas in New England (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2AluydjcnSvfMKT0CXcVRI"
+      },
+      "artists": [
+        {
+          "name": "Ryan Peter Murphy",
+          "url": "https://open.spotify.com/artist/3Mtej0J9pd8zxe4vnbZcMP"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244475,
+      "name": "Christmas in New England",
+      "url": "https://open.spotify.com/track/5CDRu4EoLllQzEaH56bVBJ"
     },
     {
       "album": {
@@ -1043,6 +1115,24 @@
     },
     {
       "album": {
+        "name": "Merry Christmas To You",
+        "url": "https://open.spotify.com/album/3sezui6g1b5uDwD04t2crI"
+      },
+      "artists": [
+        {
+          "name": "A*Teens",
+          "url": "https://open.spotify.com/artist/5zMgvYBz4AW0gFyPtg7fR9"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169000,
+      "name": "Merry Christmas To You",
+      "url": "https://open.spotify.com/track/0yJApfcqJck3tHooVNXZz4"
+    },
+    {
+      "album": {
         "name": "Home For Christmas",
         "url": "https://open.spotify.com/album/6uIB97CqMcssTss9WrtX8c"
       },
@@ -1278,10 +1368,28 @@
       ],
       "date_added": "2026-10-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 189753,
       "name": "santa doesn\u2019t know you like i do",
       "url": "https://open.spotify.com/track/5mi0HQrZMhRb2MRdFiUP6v"
+    },
+    {
+      "album": {
+        "name": "santa doesn\u2019t know you like i do",
+        "url": "https://open.spotify.com/album/7DEvDCApRT2LOtWxl8eWwF"
+      },
+      "artists": [
+        {
+          "name": "Sabrina Carpenter",
+          "url": "https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220096,
+      "name": "santa doesn\u2019t know you like i do",
+      "url": "https://open.spotify.com/track/3EYsQPk14bNA4O8vJO2evJ"
     },
     {
       "album": {
@@ -1542,6 +1650,24 @@
       "duration_ms": 177685,
       "name": "take me home (4 christmas)",
       "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu"
+    },
+    {
+      "album": {
+        "name": "The Christmas Song",
+        "url": "https://open.spotify.com/album/1XihsRNijZ4GXrAHmQQv6n"
+      },
+      "artists": [
+        {
+          "name": "Olivia Dean",
+          "url": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175338,
+      "name": "The Christmas Song",
+      "url": "https://open.spotify.com/track/4WRb5qAPnvMbUIrnjLaggC"
     },
     {
       "album": {

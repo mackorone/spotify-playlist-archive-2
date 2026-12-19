@@ -4,7 +4,7 @@
 
 > The best NCS songs that are copyright free and safe music for gaming, live streaming, studying\. Official playlist from NoCopyrightSounds\. Cover: Don Diablo
 
-2,499 songs - 5 day 12 hr 25 min
+2,501 songs - 5 day 12 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -880,6 +880,7 @@
 | [Girlfriend](https://open.spotify.com/track/2DAd3HAMjN1DabOXbMEZwe) | [Paul Flint](https://open.spotify.com/artist/7daAovtbFBvpYCDg18wSU1), [Phil Lees](https://open.spotify.com/artist/3FcrhlFQlhFBPcR8AVvXNP), [LW](https://open.spotify.com/artist/4D9ag4UZVuKNmgIUDkyZMS) | [Girlfriend](https://open.spotify.com/album/5HAgBU2SsqtMxw4jyo5kBa) | 3:58 | 2026-11-22 |  |
 | [Give It To Me](https://open.spotify.com/track/5J5lXkB6oycwehvBJBmaUc) | [Cesqeaux](https://open.spotify.com/artist/1EAFXic0Cfiwpe7nSuTrGL), [Tisoki](https://open.spotify.com/artist/0XW7mqhbaQnRtHmwfAVg64) | [Give It To Me](https://open.spotify.com/album/4ZF80hXHTGvFwFDa9wyOIL) | 2:46 | 2023-03-17 | 2023-08-10 |
 | [Give It To Me](https://open.spotify.com/track/7e183uUugg3fWXxkTZRa2L) | [Cesqeaux](https://open.spotify.com/artist/1EAFXic0Cfiwpe7nSuTrGL), [Tisoki](https://open.spotify.com/artist/0XW7mqhbaQnRtHmwfAVg64) | [Give It To Me](https://open.spotify.com/album/6e9kvUHw10kurARb524Pyf) | 2:46 | 2026-11-22 |  |
+| [GIVE ME A SIGN](https://open.spotify.com/track/1wTC4eZFFGjcrMAfdRUdoc) | [tonytonychopper999](https://open.spotify.com/artist/4s6Z4DHaTxDZ4HLG4GMCvM) | [GIVE ME A SIGN](https://open.spotify.com/album/4Tocks0XHty94Fixj6mGgA) | 2:25 | 2026-12-18 |  |
 | [Give Up](https://open.spotify.com/track/3hqWkyqEVCo6oLqzmDCMS0) | [Clarx](https://open.spotify.com/artist/0FlpBojQwomu07ckcyz3wr), [Shiah Maisel](https://open.spotify.com/artist/7wGFrLo9v8FKS2iWyYx75t) | [Give Up](https://open.spotify.com/album/6SrrHULdewRSUZ5hvzevcw) | 2:49 | 2023-12-13 |  |
 | [Give Up On You](https://open.spotify.com/track/2KhRWH3yY2lU8W8c9LSkGi) | [hayve](https://open.spotify.com/artist/6HT10ZbNJFIRYirBe3PTxs), [ROY KNOX](https://open.spotify.com/artist/6rADW3yvxPKpxWuNUKEed3), [imallryt](https://open.spotify.com/artist/5WXjAq5jNEHfrvZDhEYDDD) | [Give Up On You](https://open.spotify.com/album/081ypVEJHoSICC1RAKphmS) | 2:35 | 2026-11-22 |  |
 | [Giving In](https://open.spotify.com/track/4WS0wPMK67yUGgC4EEogI5) | [ElementD](https://open.spotify.com/artist/1E7kD5wnDgBGtEFvUL5UWv), [Mees van den Berg](https://open.spotify.com/artist/0qhovkXzkzBWNDH3amp5W0) | [Giving In](https://open.spotify.com/album/0sdkd0ACl4gyK7ksWvzeqD) | 3:48 | 2026-11-22 |  |
@@ -1227,6 +1228,7 @@
 | [Letter](https://open.spotify.com/track/1Il509NFY3bKr3Jyh7VaBV) | [Electro\-Light](https://open.spotify.com/artist/1rpHb27OjM9LHmYm2zjnk5), [Shiah Maisel](https://open.spotify.com/artist/7wGFrLo9v8FKS2iWyYx75t) | [Letter](https://open.spotify.com/album/1qERRdPLzTLD2dXKiAtaSP) | 2:51 | 2026-11-22 |  |
 | [Levitate](https://open.spotify.com/track/33wl4xEX3zkhjvshezwdh8) | [JPB](https://open.spotify.com/artist/0t5H8FcoVPzn4sVeNxibMU), [Joe Erickson](https://open.spotify.com/artist/7cNksYHo3MZTuJPnUVAO3E) | [NCS: Infinity](https://open.spotify.com/album/5Ivlv0zGgaxBBPCpyYjYXk) | 3:17 | 2026-11-22 |  |
 | [LEVITATE](https://open.spotify.com/track/1dIvijH6OjJ04H4BrtLdUv) | [Neoni](https://open.spotify.com/artist/38wxcfNEqMwuPniHvplin5) | [LEVITATE](https://open.spotify.com/album/3JB2l1U4FsQKrAG0sfEaXe) | 3:03 | 2026-11-22 |  |
+| [liar](https://open.spotify.com/track/1POhydmoenVbY3AXcDLJVu) | [SAY3AM](https://open.spotify.com/artist/3UxUktdCJsomjKqozWDWSu), [CXSMPX](https://open.spotify.com/artist/5Oqwobm3opos4qxXF5jLhA) | [liar](https://open.spotify.com/album/3MY2vvQBaJRM8NAFCvSUdl) | 2:41 | 2026-12-18 |  |
 | [Lies](https://open.spotify.com/track/3tkfu51XGoO7bnv44QL9iX) | [Diamond Eyes](https://open.spotify.com/artist/7u7MDzwo7VtVe7FhS3cq8Y) | [Lies](https://open.spotify.com/album/2Yia5sGQfwQFtpvl90YwDc) | 3:56 | 2024-01-05 |  |
 | [Life is Over](https://open.spotify.com/track/1vzAKLrrcyExUVNMO9eOvb) | [Anikdote](https://open.spotify.com/artist/41LqrhKD3Hs6MOOFPhb59G), [Sanna Hartfield](https://open.spotify.com/artist/7aABQHYVkQlSkDAcjzQvhy) | [Life is Over](https://open.spotify.com/album/11Hak9XbTHWjNoIafUUPbk) | 3:56 | 2026-11-22 |  |
 | [Lifelong](https://open.spotify.com/track/0h9nHy21AoYONukbYZVuSh) | [Chime](https://open.spotify.com/artist/3hMTYaexWgGkXqvbkt6EIS) | [Lifelong](https://open.spotify.com/album/3fSYvc3JZ4FeoivI3AknfI) | 3:46 | 2026-11-22 |  |

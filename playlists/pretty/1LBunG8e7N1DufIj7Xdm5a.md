@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,621 songs - 13 day 2 hr 29 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,626 songs - 13 day 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5629,5 +5629,10 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5619 | [Ghost of Paris Square](https://open.spotify.com/track/45LOcDxw9QwI3brWr7SgY1) | [Continental Lovers](https://open.spotify.com/artist/6cc52xhf2jcAUXOnAPdI6K) | [Ghost of Paris Square](https://open.spotify.com/album/2GZQ6y16qXyF2syESWCr1C) | 3:36 |
 | 5620 | [What If You Leave](https://open.spotify.com/track/0ZEWK6kwhPCUa9vrZGHJBo) | [Tilde](https://open.spotify.com/artist/4Vm7RaGmSZfsTd21X0BKb1) | [What If You Leave](https://open.spotify.com/album/7ugJKetBPwPJKnuG4lWds9) | 3:04 |
 | 5621 | [One Step](https://open.spotify.com/track/06kIqrGZboF8IYDenpWwG7) | [NitRo \- Tunes](https://open.spotify.com/artist/4jYkECQhDrMZPm8DNPafYP) | [One Step](https://open.spotify.com/album/6NzTkakiHwfed45Xf5dbIv) | 4:17 |
+| 5622 | [Minha vida não é de ninguém](https://open.spotify.com/track/59iexdWNVCcLxYvO3qetAA) | [Hugo Zenaro](https://open.spotify.com/artist/08wUYKhjmWs3t0YfxW9tKW) | [Minha vida não é de ninguém](https://open.spotify.com/album/37ujcICbjsUMPIqJJ333lE) | 2:56 |
+| 5623 | [Pliz non la skippare](https://open.spotify.com/track/1Oj3hSFsRVMVSPrMqWKrGa) | [001 BEST](https://open.spotify.com/artist/6TRNSImrwuzqY01nZHXiSn) | [Pliz non la skippare](https://open.spotify.com/album/35Hx1zfxo8WY4t5LiBjXPl) | 3:45 |
+| 5624 | [No se si viste](https://open.spotify.com/track/0ozrNexIXvE7Jmxbmbmonz) | [Quiet Horizon Waves](https://open.spotify.com/artist/4FrytmPi4F5nDr9yxn5uPh) | [No se si viste](https://open.spotify.com/album/0SEbSanJakOzEZ0um34Fhq) | 2:45 |
+| 5625 | [Je m'en fous](https://open.spotify.com/track/1SPKyhwzomQMePyAa1wTz2) | [ANGELO](https://open.spotify.com/artist/6TDcDHUYcKAmqdabRHToIG) | [Je m'en fous](https://open.spotify.com/album/6vpICETgp57a0HbzAfAFlT) | 4:19 |
+| 5626 | [Lise](https://open.spotify.com/track/56T0eHmjOAWEMAgr7Dltej) | [The Poisoners](https://open.spotify.com/artist/5RfzwapHjOVV5qPkPWgilR) | [The Poisoners](https://open.spotify.com/album/5CoXFKJlRmSIs1HPrAJSFb) | 3:40 |
 
-Snapshot ID: `AAALW5h+6o2fj/K7D5pbH+E3lpkkKtk7`
+Snapshot ID: `AAALYD1qefpxqdjoieQWKexDGKI5VmcO`

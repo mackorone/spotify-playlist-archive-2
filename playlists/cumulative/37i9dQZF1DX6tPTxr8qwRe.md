@@ -4,7 +4,7 @@
 
 > sweet\. sharp\. unbothered \- Ella Red on the cover
 
-1,203 songs - 2 day 7 hr 57 min
+1,205 songs - 2 day 8 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -108,7 +108,7 @@
 | [beetlejuice \(dead to me\)](https://open.spotify.com/track/6fKlTefffyQnLwwHnnmiiL) | [TAELA](https://open.spotify.com/artist/0UpJN0IU36gOyMJLHYHTYq) | [life's a bitch..\. but it gets better](https://open.spotify.com/album/2bRpk2HmQS7y9SEyKnybUq) | 2:06 | 2023-10-06 | 2024-02-24 |
 | [beetlejuice \(dead to me\)](https://open.spotify.com/track/7uwGJNxwruP07ME7Z1vkVr) | [TAELA](https://open.spotify.com/artist/0UpJN0IU36gOyMJLHYHTYq) | [beetlejuice \(dead to me\)](https://open.spotify.com/album/6JKYIbJaSDxsnzE33TWyMv) | 2:06 | 2023-08-18 | 2023-10-23 |
 | [Behind The Scenes](https://open.spotify.com/track/0YlKym9x7HYSmPIWJIWHbz) | [TEYA](https://open.spotify.com/artist/3o9SkahUjtGQ6U9IU0BjhI) | [Behind The Scenes](https://open.spotify.com/album/7qEddKPXAqRR35cDQGHTVZ) | 2:36 | 2024-03-22 | 2024-06-29 |
-| [Bender](https://open.spotify.com/track/3lc0I6QEKB8BAp8342J8N6) | [UPSAHL](https://open.spotify.com/artist/1294QqYm1VuxxjRiL9M0h9) | [Bender](https://open.spotify.com/album/0s4rVGY7s4aqu4kNLKCAEJ) | 2:10 | 2026-09-18 |  |
+| [Bender](https://open.spotify.com/track/3lc0I6QEKB8BAp8342J8N6) | [UPSAHL](https://open.spotify.com/artist/1294QqYm1VuxxjRiL9M0h9) | [Bender](https://open.spotify.com/album/0s4rVGY7s4aqu4kNLKCAEJ) | 2:10 | 2026-09-18 | 2026-12-19 |
 | [Bestie](https://open.spotify.com/track/1JKJM2mGFmBE3ZVIKlbfIW) | [Rosemary Joaquin](https://open.spotify.com/artist/5siWl4GNJu9rBMoexPD9R6) | [Bestie](https://open.spotify.com/album/0Vc8shcZCkNiVyqVeI30q8) | 2:34 | 2024-05-10 | 2024-06-29 |
 | [BETTER](https://open.spotify.com/track/2QgZpszbkDWUYtf0Khmrge) | [Royal & the Serpent](https://open.spotify.com/artist/64EHXDoln95lnccszdPum0) | [IF I DIED WOULD ANYONE CARE](https://open.spotify.com/album/0Ze8BkvkvoZ9VmiIM7s2hQ) | 2:57 | 2022-01-28 | 2022-05-14 |
 | [Better On Mute](https://open.spotify.com/track/4PUoS8YRJCKdG76cYjbdpL) | [Sophie Powers](https://open.spotify.com/artist/0hrMKLqgNEIemiF4Ag8dTI) | [Better On Mute](https://open.spotify.com/album/11cXlTcVE4u0BTEm6YID09) | 2:37 | 2023-11-10 | 2024-01-05 |
@@ -210,6 +210,7 @@
 | [Cherry Picking](https://open.spotify.com/track/53XLxGfbbHqFC7U6h21raj) | [poutyface](https://open.spotify.com/artist/0H44O4IYqpTOGx4c5nV37f) | [Cherry Picking](https://open.spotify.com/album/285nPVh4Kx9Iwe2qRkO7F8) | 2:30 | 2022-03-04 | 2022-05-28 |
 | [Chocolate](https://open.spotify.com/track/7tLC5vaAL5GcyTDHeNHMpg) | [Featurette](https://open.spotify.com/artist/53LcgV1grfplFF71oaW3E2) | [Chocolate](https://open.spotify.com/album/5M5MseaP4OPbERX4VORT9D) | 2:48 | 2024-07-26 | 2024-09-07 |
 | [CHOKE](https://open.spotify.com/track/79Su9VyzxvgDUwqcSATn8O) | [emlyn](https://open.spotify.com/artist/1qMJAm3nqZq6AsqeaAk2m1) | [CHOKE](https://open.spotify.com/album/6F9PXpFXHnlLmhR2c0yReW) | 2:10 | 2024-10-25 | 2025-04-12 |
+| [Cigarette Daydreams](https://open.spotify.com/track/6vG2jwdsDUIg3S0jxSYrG5) | [colby!](https://open.spotify.com/artist/7hIwzGVyJCBJqYust8VyDl) | [Cigarette Daydreams](https://open.spotify.com/album/2SzuXWVRNbWxMWIOOiVMNi) | 3:29 | 2026-12-18 |  |
 | [Cinderella Snapped](https://open.spotify.com/track/3udCid1W2whR6CQrVpsKUh) | [Jax](https://open.spotify.com/artist/7DQYAz99eM3Y5PkP9WtUew) | [Cinderella Snapped](https://open.spotify.com/album/7iUDdeaEqO2asWLp8zPE3n) | 2:53 | 2023-03-03 | 2023-09-04 |
 | [cinderella's dead](https://open.spotify.com/track/5MWXOo8DJwgODtPGaietNz) | [EMELINE](https://open.spotify.com/artist/4S38gbKfKkEbty2YAIDIlV) | [cinderella's dead](https://open.spotify.com/album/7xynMeclusR20e0CXvvSOS) | 2:00 | 2022-04-01 | 2022-09-17 |
 | [Claws](https://open.spotify.com/track/4lOAlq0GpCLH7VqlFOmCVJ) | [MAY\-A](https://open.spotify.com/artist/5J8UACGRZtDb4WdOzo9YJN) | [Claws](https://open.spotify.com/album/0w7WFXa2rHkGhXcfyCFSlc) | 2:47 | 2025-11-28 | 2026-05-02 |
@@ -293,6 +294,7 @@
 | [Do or Die](https://open.spotify.com/track/3cbxDXAReyXQj8Ri5cAh5e) | [Natalie Jane](https://open.spotify.com/artist/5bfglVyGJppmmNoC2rhBUG) | [Do or Die](https://open.spotify.com/album/3u5w7GyGSddv0OadCcjvR2) | 2:30 | 2023-08-25 | 2024-01-20 |
 | [do the math](https://open.spotify.com/track/4brpx6ZUKRDaEJZvbbBMl8) | [Dove Cameron](https://open.spotify.com/artist/2W8yFh0Ga6Yf3jiayVxwkE) | [do the math](https://open.spotify.com/album/47h8egYsKcWi6oRDc0cZIR) | 3:06 | 2026-10-23 |  |
 | [Do You Hate Me?](https://open.spotify.com/track/1aHFl2Phf6PRMj1Mt1065m) | [Tender Misfit](https://open.spotify.com/artist/1fkaNNQRGflvAClVJM0b6I) | [Do You Hate Me? EP](https://open.spotify.com/album/0abHrs7DkJU4rXHgCCBtgt) | 3:08 | 2024-11-15 | 2025-03-22 |
+| [Dogfight](https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl) | [Carrie Okay](https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT), [salem ilese](https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT), [Alna](https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f), [LØLØ](https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0) | [Dogfight](https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej) | 2:29 | 2026-12-18 |  |
 | [Doing Better](https://open.spotify.com/track/6sMEb3eNrQiW2mxrvURMGc) | [FLETCHER](https://open.spotify.com/artist/5qa31A9HySw3T7MKWI9bGg) | [Doing Better](https://open.spotify.com/album/64WbXlIjvrqkf5AI019x0L) | 2:33 | 2024-03-01 | 2024-06-08 |
 | [DOLLFACE](https://open.spotify.com/track/3gL9Jv6egpdDp1znk8XFJS) | [Ellise](https://open.spotify.com/artist/2FovgCfOwN9iqbkCBlKFdT), [Ashley Sienna](https://open.spotify.com/artist/2dfNhCW7cElnUBvmDvKGGi) | [DOLLFACE](https://open.spotify.com/album/2Wy6NQSU8DschVzSF2UCcA) | 1:47 | 2024-03-22 | 2024-06-29 |
 | [Dolls](https://open.spotify.com/track/0tFUl3tPqBzUM2aV0gitdq) | [Bella Poarch](https://open.spotify.com/artist/26cMerAxjx9GedFt0lMDjm) | [Dolls](https://open.spotify.com/album/6NgwO4JwL6tuwwQObi0HBe) | 2:12 | 2022-07-15 | 2022-09-17 |
@@ -523,7 +525,7 @@
 | [I BELIEVE IN GHOSTS](https://open.spotify.com/track/4HMSZp8GPo07JE1OgMR92G) | [Chri$tian Gate$](https://open.spotify.com/artist/0OEYE03fBF2VoTBxGuaUxL) | [I BELIEVE IN GHOSTS](https://open.spotify.com/album/6BYbERfjuYQ9bBv9wignHx) | 2:54 | 2026-10-30 |  |
 | [I Dare You](https://open.spotify.com/track/1s166KHIHNHlsmREqxQm5Y) | [Bentez](https://open.spotify.com/artist/4rWmSn2xY1knToB6aIfoaf) | [I Dare You](https://open.spotify.com/album/26IkVnsFMO6WiWat5WYV4f) | 3:05 | 2025-08-29 | 2026-02-21 |
 | [I Dated A Monster](https://open.spotify.com/track/2E2BQgdpVKcgDdS6IIJVrK) | [CATTY](https://open.spotify.com/artist/0SAfVY2Qy5TbA3mreZfHyf) | [I Dated A Monster](https://open.spotify.com/album/5gGqwJK1phJFLisHG3CLPl) | 3:59 | 2024-03-01 | 2024-06-15 |
-| [I Don't Have Any Problems](https://open.spotify.com/track/28lnAZtEMdyBW3IWYsqko5) | [Olga Myko](https://open.spotify.com/artist/2Qs6c7sk2XP8MONg0SjaGm) | [I Don't Have Any Problems](https://open.spotify.com/album/0U4GusNemic0pIDqPiFmuj) | 2:03 | 2026-09-25 |  |
+| [I Don't Have Any Problems](https://open.spotify.com/track/28lnAZtEMdyBW3IWYsqko5) | [Olga Myko](https://open.spotify.com/artist/2Qs6c7sk2XP8MONg0SjaGm) | [I Don't Have Any Problems](https://open.spotify.com/album/0U4GusNemic0pIDqPiFmuj) | 2:03 | 2026-09-25 | 2026-12-19 |
 | [I DON'T LIKE YOU](https://open.spotify.com/track/1bPX434rtJb556MIkQt6mi) | [CG5](https://open.spotify.com/artist/3YJDqtTSjydvUpTvU1fJ6O) | [I DON'T LIKE YOU](https://open.spotify.com/album/3YeED48niwqqRwnnK3H8Hh) | 2:26 | 2026-06-26 | 2026-10-02 |
 | [i feel everything](https://open.spotify.com/track/110y35XBBoCyzv1jClu3Kv) | [Amelia Moore](https://open.spotify.com/artist/61shKG2hWuRTW2PEAPk7fo) | [teaching a robot to love](https://open.spotify.com/album/0BOp6BSkFIfrUPaAOu2VgL) | 2:18 | 2022-06-03 | 2023-02-04 |
 | [I Gotta Be Cool](https://open.spotify.com/track/7ux2e8AFpQ7aM5YDjyNCwi) | [CATTY](https://open.spotify.com/artist/0SAfVY2Qy5TbA3mreZfHyf) | [Healing Out of Spite](https://open.spotify.com/album/1afriBMjB8dx1CVmTsEI5a) | 3:29 | 2024-10-18 | 2025-03-01 |

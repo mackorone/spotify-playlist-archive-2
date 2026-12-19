@@ -1,6 +1,6 @@
 {
   "description": "pral\u00e9m de outfit. AURA. Foto: Bruno Kroz",
-  "num_followers": 151344,
+  "num_followers": 151339,
   "original_name": "O Drip",
   "owner": {
     "name": "Spotify",
@@ -899,6 +899,22 @@
     {
       "added_at": "2026-11-27 15:17:05",
       "album": {
+        "name": "Uen Uen Uen",
+        "url": "https://open.spotify.com/album/3lOWqe9C98T0ItSVRVwUTv"
+      },
+      "artists": [
+        {
+          "name": "Suiky",
+          "url": "https://open.spotify.com/artist/3nDW2GZ3lX2zuT5aYentM6"
+        }
+      ],
+      "duration_ms": 208421,
+      "name": "Uen Uen Uen",
+      "url": "https://open.spotify.com/track/6KugUjPZU5ppLRumh4P3eC"
+    },
+    {
+      "added_at": "2026-11-27 15:17:05",
+      "album": {
         "name": "JOYSTICK",
         "url": "https://open.spotify.com/album/6Ew1gAQb5w56O5BiZWbWyQ"
       },
@@ -919,22 +935,6 @@
       "duration_ms": 140282,
       "name": "JOYSTICK",
       "url": "https://open.spotify.com/track/1vQrVAc9sHU6jlSqTB8CFV"
-    },
-    {
-      "added_at": "2026-11-27 15:17:05",
-      "album": {
-        "name": "Uen Uen Uen",
-        "url": "https://open.spotify.com/album/3lOWqe9C98T0ItSVRVwUTv"
-      },
-      "artists": [
-        {
-          "name": "Suiky",
-          "url": "https://open.spotify.com/artist/3nDW2GZ3lX2zuT5aYentM6"
-        }
-      ],
-      "duration_ms": 208421,
-      "name": "Uen Uen Uen",
-      "url": "https://open.spotify.com/track/6KugUjPZU5ppLRumh4P3eC"
     },
     {
       "added_at": "2026-11-27 15:17:05",

@@ -6,7 +6,7 @@
     "name": "Jesseka",
     "url": "https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6"
   },
-  "snapshot_id": "AAANZxrkYu1hd2SliSZoJIZzT6HE2l5f",
+  "snapshot_id": "AAANalG2zFolowDQ9XUsxnoYsfrN5XYx",
   "tracks": [
     {
       "added_at": "2021-11-26 04:21:31",
@@ -51790,6 +51790,10 @@
         {
           "name": "TCM",
           "url": "https://open.spotify.com/artist/26JDxOz4FrVBX1AquFCzdp"
+        },
+        {
+          "name": "WINTERWERK",
+          "url": "https://open.spotify.com/artist/4WIUDQVnOPhEMic9RjQiLD"
         }
       ],
       "duration_ms": 157971,
@@ -62175,6 +62179,58 @@
       "duration_ms": 108804,
       "name": "Believe",
       "url": "https://open.spotify.com/track/6aLZ59hkLHLJSlzG0ISzO5"
+    },
+    {
+      "added_at": "2026-12-18 21:42:00",
+      "album": {
+        "name": "Up To No Good",
+        "url": "https://open.spotify.com/album/57F2EG7zGl0CErYkGBjeYP"
+      },
+      "artists": [
+        {
+          "name": "Restricted",
+          "url": "https://open.spotify.com/artist/7mx6iGwPF157vXwYcl1DQ3"
+        }
+      ],
+      "duration_ms": 246000,
+      "name": "Up To No Good",
+      "url": "https://open.spotify.com/track/4kECnm9sXBOLuCywEdn1dL"
+    },
+    {
+      "added_at": "2026-12-18 22:08:09",
+      "album": {
+        "name": "HARD MUSIC",
+        "url": "https://open.spotify.com/album/5QjoSGftO9v3yM0SL5458K"
+      },
+      "artists": [
+        {
+          "name": "Cardination",
+          "url": "https://open.spotify.com/artist/4toQz3bR47E3eTqP8PssZm"
+        },
+        {
+          "name": "Mortis",
+          "url": "https://open.spotify.com/artist/3tajJBYnLR0spUlPS2NhnM"
+        }
+      ],
+      "duration_ms": 127500,
+      "name": "HARD MUSIC",
+      "url": "https://open.spotify.com/track/6Hp1vfjEodmIgZsTyBiEiy"
+    },
+    {
+      "added_at": "2026-12-19 00:56:43",
+      "album": {
+        "name": "I Just Died In Your Arms",
+        "url": "https://open.spotify.com/album/42Nf2nwWr18ojzJ0PHb6rY"
+      },
+      "artists": [
+        {
+          "name": "Unproven",
+          "url": "https://open.spotify.com/artist/5WPHwuzXyFyIheuZKM42lI"
+        }
+      ],
+      "duration_ms": 182670,
+      "name": "I Just Died In Your Arms",
+      "url": "https://open.spotify.com/track/6z8JADaaOyc6c4P1YVSyLl"
     }
   ],
   "unique_name": "UK Hardcore/Hardstyle/Hardcore/J-Core/Frenchcore/Uptempo/Hard Dance",

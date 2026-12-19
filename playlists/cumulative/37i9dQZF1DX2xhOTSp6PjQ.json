@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "Khuphuka lapho\u2026 seku-late! Cover: IZINGANE ZOMA",
+  "description": "Khuphuka lapho\u2026 seku-late! Cover: Zulu Queens",
   "name": "Bhinca Nation",
   "tracks": [
     {
@@ -266,6 +266,28 @@
       "duration_ms": 221474,
       "name": "AMABULAWO",
       "url": "https://open.spotify.com/track/47F1eJNUYIvzU3MwdWI7VS"
+    },
+    {
+      "album": {
+        "name": "AMADIMONI",
+        "url": "https://open.spotify.com/album/631HNjnwTUxQlwiFxc9A9r"
+      },
+      "artists": [
+        {
+          "name": "Khuthuza",
+          "url": "https://open.spotify.com/artist/0OPeZ6oxm2MldHasnoBTpM"
+        },
+        {
+          "name": "Jikijiki",
+          "url": "https://open.spotify.com/artist/5BOQOjq6T5TORcwEO53Tmy"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259239,
+      "name": "AMADIMONI",
+      "url": "https://open.spotify.com/track/7EoysVFULVcPX9ZHUx2QVV"
     },
     {
       "album": {
@@ -5114,7 +5136,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 277095,
       "name": "Siponono Sami",
       "url": "https://open.spotify.com/track/5pKz6QZoI5yVNH4moR5RX5"
@@ -6306,7 +6328,7 @@
       ],
       "date_added": "2026-03-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 333334,
       "name": "Uthando Lwami 2.0",
       "url": "https://open.spotify.com/track/1pBdkvTWIOTqMSKbBh13gr"
@@ -6526,6 +6548,32 @@
       "duration_ms": 239160,
       "name": "Wamuhle (feat. Shwi Nomtekhala)",
       "url": "https://open.spotify.com/track/3Mn0yb2hJuU3AcH66apMei"
+    },
+    {
+      "album": {
+        "name": "Wang'convinser",
+        "url": "https://open.spotify.com/album/6B5lUJjJbCSeX1sAhXqtS4"
+      },
+      "artists": [
+        {
+          "name": "MaShandu",
+          "url": "https://open.spotify.com/artist/40lqiTOqy6rNO9zU2OolEF"
+        },
+        {
+          "name": "Okwanda",
+          "url": "https://open.spotify.com/artist/3CUkDwGba5GzzVyw5fZ2SM"
+        },
+        {
+          "name": "LilyFaith",
+          "url": "https://open.spotify.com/artist/4NptbBcRjmRZYpFSMfmutv"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244523,
+      "name": "Wang'convinser",
+      "url": "https://open.spotify.com/track/18Jv5KaJtZIXdm3gxta6nJ"
     },
     {
       "album": {

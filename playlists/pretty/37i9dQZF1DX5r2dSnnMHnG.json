@@ -931,6 +931,22 @@
     {
       "added_at": "2026-04-25 04:24:32",
       "album": {
+        "name": "\uc0ac\ub791\ud55c\ub300",
+        "url": "https://open.spotify.com/album/6nLFj1hXgkR7nal3Kcet6E"
+      },
+      "artists": [
+        {
+          "name": "Jukjae",
+          "url": "https://open.spotify.com/artist/7bWYN0sHvyH7yv1uefX07U"
+        }
+      ],
+      "duration_ms": 291902,
+      "name": "\uc0ac\ub791\ud55c\ub300",
+      "url": "https://open.spotify.com/track/1y5Ksa62m6wDfkdQGIwvpq"
+    },
+    {
+      "added_at": "2026-04-25 04:24:32",
+      "album": {
         "name": "because I'm stupid? (feat. KIXO)",
         "url": "https://open.spotify.com/album/217BpIDe2TpUsAGbCzuFIk"
       },
@@ -951,18 +967,22 @@
     {
       "added_at": "2026-04-25 04:24:32",
       "album": {
-        "name": "\uc0ac\ub791\ud55c\ub300",
-        "url": "https://open.spotify.com/album/6nLFj1hXgkR7nal3Kcet6E"
+        "name": "With You",
+        "url": "https://open.spotify.com/album/0BZvg9IGUoW11JIbOycQeM"
       },
       "artists": [
         {
-          "name": "Jukjae",
-          "url": "https://open.spotify.com/artist/7bWYN0sHvyH7yv1uefX07U"
+          "name": "soowoo",
+          "url": "https://open.spotify.com/artist/6yrdEI0g5zLDdYiBmqNYxo"
+        },
+        {
+          "name": "sido",
+          "url": "https://open.spotify.com/artist/4cr53OzLrX7pz6uB5AqUkn"
         }
       ],
-      "duration_ms": 291902,
-      "name": "\uc0ac\ub791\ud55c\ub300",
-      "url": "https://open.spotify.com/track/1y5Ksa62m6wDfkdQGIwvpq"
+      "duration_ms": 156000,
+      "name": "With You",
+      "url": "https://open.spotify.com/track/63KtXm5kjHE6Y1c5TeSvT1"
     },
     {
       "added_at": "2026-04-25 04:24:32",
@@ -995,26 +1015,6 @@
       "duration_ms": 170746,
       "name": "Say I Love U",
       "url": "https://open.spotify.com/track/1qwn1cLzaOKb501YwbuF1H"
-    },
-    {
-      "added_at": "2026-04-25 04:24:32",
-      "album": {
-        "name": "With You",
-        "url": "https://open.spotify.com/album/0BZvg9IGUoW11JIbOycQeM"
-      },
-      "artists": [
-        {
-          "name": "soowoo",
-          "url": "https://open.spotify.com/artist/6yrdEI0g5zLDdYiBmqNYxo"
-        },
-        {
-          "name": "sido",
-          "url": "https://open.spotify.com/artist/4cr53OzLrX7pz6uB5AqUkn"
-        }
-      ],
-      "duration_ms": 156000,
-      "name": "With You",
-      "url": "https://open.spotify.com/track/63KtXm5kjHE6Y1c5TeSvT1"
     },
     {
       "added_at": "2026-04-25 04:24:32",
@@ -1235,18 +1235,18 @@
     {
       "added_at": "2026-04-25 04:24:32",
       "album": {
-        "name": "First Love Story (Original Soundtrack from the Webtoon Fight For My Way)",
-        "url": "https://open.spotify.com/album/1e5e5KZ97uAAUufTpjd5OJ"
+        "name": "Love Catcher in Bali, Pt. 3 (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/439TfzqRqaIX84wfVmSrg4"
       },
       "artists": [
         {
-          "name": "Baek A Yeon",
-          "url": "https://open.spotify.com/artist/5UKoKVlU7EDN4UgDuVRAbX"
+          "name": "KIM YO HAN",
+          "url": "https://open.spotify.com/artist/49p6UP6XmVrB73XB2CSOVD"
         }
       ],
-      "duration_ms": 207773,
-      "name": "First Love Story",
-      "url": "https://open.spotify.com/track/7yaFG7IYstppb3WrI7nMWY"
+      "duration_ms": 194786,
+      "name": "My Destiny",
+      "url": "https://open.spotify.com/track/2AttvRNr7CW8KEYOaK2ElA"
     }
   ],
   "unique_name": "*\ubd04 \uc124\ub808\uc784",

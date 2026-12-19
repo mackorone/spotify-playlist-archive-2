@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1TxhZPYjnhx.md) - [plain]
 
 > Discover new favorites or tomorrow's hits today\. Cover: Finn Askew
 
-[Spotify](https://open.spotify.com/user/spotify) - 13,459 likes - 95 songs - 5 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 13,457 likes - 95 songs - 5 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1TxhZPYjnhx.md) - [plain]
 | 9 | [Met my match](https://open.spotify.com/track/2qzeC0fnqNv8ZHdPYir7fc) | [Say Now](https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn) | [Say what you see](https://open.spotify.com/album/2H9148vrCwSS9qB0SIv5xp) | 2:45 |
 | 10 | [Repeat](https://open.spotify.com/track/1C6QAbsL1cwwxqV20oD4w9) | [Soulidified](https://open.spotify.com/artist/3nE9FhhwfDdyuObjky2v55) | [Repeat](https://open.spotify.com/album/1O0ZZD6GYCzm6EVDtCW7J7) | 2:49 |
 | 11 | [The Middle](https://open.spotify.com/track/19ENwEDaZUKwYYvpSGwo19) | [The Chainsmokers](https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp), [Crankdat](https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb) | [Light Year](https://open.spotify.com/album/3PtsVImJvWzoEeaCZJA0r4) | 3:06 |
-| 12 | [Black N Blue](https://open.spotify.com/track/5J5OH0Fy6RR8XTPxyhJ3If) | [Jeezy](https://open.spotify.com/artist/4yBK75WVCQXej1p04GWqxH), [Metro Boomin](https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp) | [Abominable](https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0) | 3:26 |
+| 12 | [Black N Blue](https://open.spotify.com/track/5J5OH0Fy6RR8XTPxyhJ3If) | [Jeezy](https://open.spotify.com/artist/4yBK75WVCQXej1p04GWqxH) | [Abominable](https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0) | 3:26 |
 | 13 | [How Did You Save Me \- from Maxton Hall](https://open.spotify.com/track/7moeXg3AnDh87iX6iWZaWx) | [SYML](https://open.spotify.com/artist/6AyATGg7mDgBlZ4N5uNog0) | [How Did You Save Me \(from Maxton Hall\)](https://open.spotify.com/album/0TbcUlnAXKlHQaUv9NJpQT) | 3:35 |
 | 14 | [pity problems](https://open.spotify.com/track/10n9VZXh8e9jMINxYQId6v) | [hongjoin](https://open.spotify.com/artist/2zDF6PeSxBlLKma4IMAlLu) | [pity problems](https://open.spotify.com/album/2hdZJ6KOGeQX0fzjZGVO7V) | 3:13 |
 | 15 | [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg) | [JADE](https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3), [Lara Raj](https://open.spotify.com/artist/6s4Dce8eaUfrEDjwPkLfzG) | [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1) | 3:33 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYW0wKwdPj2g.md) - [plain]
 
 > In the mood for live Christian and Gospel music? This is the one\. Cover: Kaestrings
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,486 likes - 100 songs - 14 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,563 likes - 100 songs - 14 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYW0wKwdPj2g.md) - [plain]
 | 7 | [Rahama \(Live\)](https://open.spotify.com/track/4QYJFByYxJpmmpKknW1651) | [kaestrings](https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC) | [Rahama \(Live\)](https://open.spotify.com/album/3KZjGboiC4GMKw7mo2opPI) | 9:56 |
 | 8 | [Galalela \- Live](https://open.spotify.com/track/2GE8CsW01WAlA0RGdYIdAS) | [Omega Khunou](https://open.spotify.com/artist/5kiRFLzxYedX55EwwIDuj3) | [Let There Be Light \(Live\)](https://open.spotify.com/album/4OzEgIBnM0dFFfNGyLoo8W) | 5:11 |
 | 9 | [Live For Jesus \(Live\)](https://open.spotify.com/track/4rbxtE2L0G0i9AQ4wRXv0d) | [Onome Ovwori](https://open.spotify.com/artist/3BVYzOXEHmFZGLy9jHiXIy), [BUKOLA BEKES](https://open.spotify.com/artist/2dNXRI4NkBERMYl4x5dcxR) | [Live For Jesus \(Live\)](https://open.spotify.com/album/5xe4MCvqVM0GeO1Mi6XrYL) | 7:30 |
-| 10 | [Track 1](https://open.spotify.com/track/38QQjBRAwjcAryOiL62Upk) | [Sola Allyson](https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY) | [Ṣ'AYÉ \(Live\)](https://open.spotify.com/album/4ztPq8DCLQ5KuewXweTqyE) | 0:00 |
+| 10 | [Ṣ'AYÉ \- Live](https://open.spotify.com/track/38QQjBRAwjcAryOiL62Upk) | [Sola Allyson](https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY) | [Ṣ'AYÉ \(Live\)](https://open.spotify.com/album/4ztPq8DCLQ5KuewXweTqyE) | 15:04 |
 | 11 | [I PREVAIL \- Live](https://open.spotify.com/track/05e71J5stPJGlANXswQDDu) | [Joepraize](https://open.spotify.com/artist/36zaJBikfrPslhG3cYnv8s) | [I PREVAIL \(Live\)](https://open.spotify.com/album/2wl36NDzFQBM0WyXvuHXoL) | 12:58 |
 | 12 | [Worthy of My Praise](https://open.spotify.com/track/2TfDq6YUBAiX09xTlH2bhX) | [Dunsin Oyekan](https://open.spotify.com/artist/49BZ6sJNhvubVBsomYuLFM), [Lawrence Oyor](https://open.spotify.com/artist/5VjrwmzHaE5YI54qdzIoiI) | [The Great Commission](https://open.spotify.com/album/1ceKYPCijmkMxAaD3eIpJc) | 13:28 |
 | 13 | [Calling My Name \(I'm A Soldier\) \- Live](https://open.spotify.com/track/6pKrwKfT1IUq6GvO7xtlIW) | [Ebuka Songs](https://open.spotify.com/artist/1voWj2pMS3ApzUroyIcHXM) | [Calling My Name \(I'm A Soldier\) \[Live\]](https://open.spotify.com/album/43Ezc94qcwnX6mnmuUQnUO) | 10:38 |

@@ -1,10 +1,10 @@
 [pretty](/playlists/pretty/37i9dQZF1DX1wN04stbxdr.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DX1wN04stbxdr) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DX1wN04stbxdr)
 
-### [Hver gang vi møtes 2026](https://open.spotify.com/playlist/37i9dQZF1DX1wN04stbxdr)
+### [Hver gang vi møtes 2027](https://open.spotify.com/playlist/37i9dQZF1DX1wN04stbxdr)
 
 > Hør årets tolkninger her!
 
-147 songs - 7 hr 20 min
+148 songs - 7 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -80,6 +80,7 @@
 | [Kniven i hjertet](https://open.spotify.com/track/7hDJBn2vLNOgPg2X2IyHf6) | [Herborg Kråkevik](https://open.spotify.com/artist/5uvwGfXbw7uUF9JI0KqKK5), [Hver gang vi møtes](https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO), [Forsvarets Stabsmusikkorps](https://open.spotify.com/artist/4DSDUs4nuqsHmS4LisPi9U) | [Kniven i hjertet](https://open.spotify.com/album/60vE5wnbCvdlXwj0stElPP) | 3:02 | 2026-02-05 |  |
 | [Kor langt vil du gå](https://open.spotify.com/track/317Z7s4VTuuveubdV1HJEw) | [Stein Torleif Bjella](https://open.spotify.com/artist/5S2AgI8b86lQyL14ykyYYm), [Hver gang vi møtes](https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO) | [Kor langt vil du gå](https://open.spotify.com/album/7LmtN5zFdhpWQICfeZLmno) | 3:00 | 2025-01-02 |  |
 | [La den mannen vere](https://open.spotify.com/track/3gwOlol1hbBGAFSExWART8) | [Kjartan Lauritzen](https://open.spotify.com/artist/0TW5M8RYADmgeCP1q523hf), [Hver gang vi møtes](https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO) | [La den mannen vere](https://open.spotify.com/album/4fZD65Zw7QYGZwm96ALmS4) | 3:15 | 2025-01-09 |  |
+| [Lenge leve livet](https://open.spotify.com/track/1tWFH5Gz2TQHQVGpIgp6Cn) | [Ruben](https://open.spotify.com/artist/0x3PXj1WnuW7YsBxQK57xM), [Hver gang vi møtes](https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO) | [Lenge leve livet](https://open.spotify.com/album/30X92KBbO8tjnnrqrJmHgi) | 2:50 | 2026-12-18 |  |
 | [Let Me Be](https://open.spotify.com/track/0ng3CDiY5WsuEYeL6JdK4U) | [Thomas Dybdahl](https://open.spotify.com/artist/6kUglM25Mvn6Uy7EDXsT1n), [Hver gang vi møtes](https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO) | [Let Me Be](https://open.spotify.com/album/59rjWQLgoihgWak7Z70eMT) | 2:54 | 2025-01-30 |  |
 | [Lily](https://open.spotify.com/track/5mB5BluEAu2mM4ezxeNyta) | [Odin](https://open.spotify.com/artist/2mahtxdlhgnZfENR1k7l6Z), [Hver gang vi møtes](https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO) | [Lily](https://open.spotify.com/album/2QBiw2guG8CLLxnPsc9zhd) | 3:04 | 2024-06-18 | 2025-01-03 |
 | [Liten fuggel](https://open.spotify.com/track/6scwnpVDC17DFAmCM8UqqY) | [Matoma](https://open.spotify.com/artist/4YXycRbyyAE0wozTk7QMEq), [Jonas Benyoub](https://open.spotify.com/artist/13FLfwjYGlKjGG2bqiRxdU), [Hver gang vi møtes](https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO) | [Liten fuggel](https://open.spotify.com/album/1hCfCYk7vWz0Mi2kURZx5b) | 3:02 | 2024-06-18 | 2025-01-03 |

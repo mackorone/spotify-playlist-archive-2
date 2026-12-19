@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3grxzg.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 232,732 likes - 50 songs - 2 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 232,720 likes - 50 songs - 2 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3grxzg.md) - [plain]
 | 49 | [Sola](https://open.spotify.com/track/0deRqPZ00M95Wum7f4M8gU) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Latidos de Pop Vol\. 1](https://open.spotify.com/album/2DDP0nJfEIbLwBaBwAPT5S) | 3:05 |
 | 50 | [Quiero Quedarme Aqui](https://open.spotify.com/track/3Cdtu8nzkLB2wJy6wvqNx5) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB), [Mateo](https://open.spotify.com/artist/3ZSqOgN2W2NrJ0kDoMj2g0) | [Mimos para peques](https://open.spotify.com/album/7398zkmq6j19rKe5DTCWVa) | 2:42 |
 
-Snapshot ID: `ayCDAAAAAAD+x9jx5SL7tjEzSRd36u0L`
+Snapshot ID: `ayHUgAAAAABUWV5WVp9PMgTyM1+Kc0wi`

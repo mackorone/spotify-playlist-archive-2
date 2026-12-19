@@ -4,7 +4,7 @@
 
 > mostly furry
 
-621 songs - 1 day 7 hr 12 min
+622 songs - 1 day 7 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -366,6 +366,7 @@
 | [Neko](https://open.spotify.com/track/5gc7zSNnbnqXF3AVlK9W8l) | [Verplex](https://open.spotify.com/artist/18ntTe4n8s186NjAUNvxX4) | [Song Every Day For 30 Days](https://open.spotify.com/album/7qAWecHdD8NKV3saBi38Qe) | 1:45 | 2025-04-22 |  |
 | [Neon Nights](https://open.spotify.com/track/2VJh8U5UwsOutJL4axwBM7) | [Tundra Fox](https://open.spotify.com/artist/5YhzBLEPDn6WsOletqmX5M) | [Neon Nights](https://open.spotify.com/album/2xFz8Lg7e3EQFUKV7mVbtq) | 2:59 | 2024-01-16 |  |
 | [Never Feel Ashamed](https://open.spotify.com/track/0b3zVrnaTgrI88eqZbHLNx) | [Verplex](https://open.spotify.com/artist/18ntTe4n8s186NjAUNvxX4) | [Song Every Day For 30 Days](https://open.spotify.com/album/7qAWecHdD8NKV3saBi38Qe) | 2:34 | 2025-04-22 |  |
+| [Never Look Back](https://open.spotify.com/track/4wFvYIpfJV14V8Feee6sMa) | [Studi01](https://open.spotify.com/artist/6JahkHwKoCgQsAc2wxYKy3) | [Never Look Back](https://open.spotify.com/album/3If7o97Mciv8DjpakdIhcw) | 3:13 | 2026-12-18 |  |
 | [NEVER MET! \- 100 gecs r3mix \(feat\. Glitch Gum\)](https://open.spotify.com/track/5EjBvv27sI75Kh1iUJgo8O) | [CMTEN](https://open.spotify.com/artist/3ReVTyprRfKmKquryr9UeA), [Glitch Gum](https://open.spotify.com/artist/1wpftBruYql3kTa4Px6kze), [100 gecs](https://open.spotify.com/artist/6PfSUFtkMVoDkx4MQkzOi3) | [NEVER MET! \[100 gecs r3mix \(feat\. Glitch Gum\)\]](https://open.spotify.com/album/4dzcFZ142CoQQuwGCpKS0n) | 1:48 | 2026-07-17 |  |
 | [Never Really Over](https://open.spotify.com/track/0JfnDIhgc3QbhUlQBviV5H) | [Whsprs](https://open.spotify.com/artist/6Eu37PvzuV9ylWqU9G5z3h) | [Never Really Over](https://open.spotify.com/album/5ZRieeVltYiwOsMh1UXUZI) | 3:37 | 2024-01-18 |  |
 | [Never Too Late](https://open.spotify.com/track/57TjYFXXsqx66fDZuJpmCb) | [Verplex](https://open.spotify.com/artist/18ntTe4n8s186NjAUNvxX4) | [Verplex Originals](https://open.spotify.com/album/43xO23OT1dvjB3XtCXuZu9) | 2:37 | 2024-01-25 |  |

@@ -4,7 +4,7 @@
 
 > If you're driving a car, flying a plane, or riding a bus \- these songs about transportation are for you.
 
-122 songs - 4 hr 20 min
+123 songs - 4 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -56,6 +56,7 @@
 | [Freight Train Boogie/Choo Choo Ch'Boogie](https://open.spotify.com/track/1lQ0L938tQgoNQxjxoBpQm) | [John Denver](https://open.spotify.com/artist/7EK1bQADBoqbYXnT4Cqv9w) | [All Aboard!](https://open.spotify.com/album/75ChgvAlfFOk9145qwMzD6) | 2:43 | 2019-10-29 |  |
 | [Go Go Go](https://open.spotify.com/track/1bGMbn805C7ShUTdHbT8qj) | [Blippi](https://open.spotify.com/artist/30niqFGUKKUg1horQSgwBn), [Yellowcard](https://open.spotify.com/artist/3zxKH0qp3nBCuPZCZT5Vaf) | [Go Go Go](https://open.spotify.com/album/60haVFPrULT1eaGLzI2WRo) | 2:01 | 2026-03-27 |  |
 | [Go, Fire Truck, Go](https://open.spotify.com/track/5w1H9AcQAUrxCRaILcW9Iw) | [Suzi Shelton](https://open.spotify.com/artist/6KVBsjr33qLBA2CnlnRYEf) | [Smile in My Heart](https://open.spotify.com/album/4dYhbLticgz5Q4AWigzVSH) | 2:29 | 2019-10-29 |  |
+| [Hurry Hurry Drive The Firetruck](https://open.spotify.com/track/4fYffkhGVDoTVeEdIaIrEN) | [Lah\-Lah](https://open.spotify.com/artist/6Cmgy0JwJP82zSFZkiCNmm) | [Hurry Hurry Drive The Firetruck](https://open.spotify.com/album/59uIDNBW5O6PlV1RXVqy14) | 2:21 | 2026-12-18 |  |
 | [I Love My Garbage Truck](https://open.spotify.com/track/3PpcKAAJE38yKAz3FE9sJ3) | [Super Simple Songs](https://open.spotify.com/artist/7CdGfkCRgPhElnqy3HPJ4a) | [I Love My Garbage Truck](https://open.spotify.com/album/6Hij9YO3vsLCiNuO38woCm) | 2:46 | 2024-03-01 |  |
 | [Let's Go For a Ride](https://open.spotify.com/track/5PubI4gBAyms9yfChFjMP2) | [Wee Sing](https://open.spotify.com/artist/4lzlU08DosVqrpEoOvf3DQ) | [Wee Sing In the Car](https://open.spotify.com/album/35WDq0szwSvGFQtJ6oOmLM) | 1:14 | 2019-10-29 |  |
 | [Let’s Drive \- Acoustic](https://open.spotify.com/track/7xAPNbxoHpksH9tfVe0OAB) | [Bounce Patrol](https://open.spotify.com/artist/1S9SPfRo9eyxOcyfUGC2Tm) | [Acoustic Adventures](https://open.spotify.com/album/4rYU8RoFHKio4aHeCYCzUb) | 2:43 | 2024-03-01 |  |

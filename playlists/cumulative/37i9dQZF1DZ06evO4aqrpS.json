@@ -591,6 +591,28 @@
     },
     {
       "album": {
+        "name": "Me Pierdo Contigo (Live from NPR's Tiny Desk)",
+        "url": "https://open.spotify.com/album/1I2h8j4tufLXy5kCrSnxwI"
+      },
+      "artists": [
+        {
+          "name": "Alex Ferreira",
+          "url": "https://open.spotify.com/artist/3COVuPWvshbsdm0kdMMTr7"
+        },
+        {
+          "name": "Silvana Estrada",
+          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270500,
+      "name": "Me Pierdo Contigo - Live from NPR's Tiny Desk",
+      "url": "https://open.spotify.com/track/6TdJOMLcOngsU0zBDrveZj"
+    },
+    {
+      "album": {
         "name": "Milagro y Desastre",
         "url": "https://open.spotify.com/album/4rEAyzDK664s39haBdgaqh"
       },

@@ -1,6 +1,6 @@
 {
   "description": "LA P*TA GAMA LA MAMI \ud83d\udcf8 Nasty Vato ",
-  "num_followers": 313049,
+  "num_followers": 313063,
   "original_name": "El Diablo Viste a La Gama ",
   "owner": {
     "name": "Spotify",
@@ -571,6 +571,22 @@
     {
       "added_at": "2026-12-11 06:00:26",
       "album": {
+        "name": "Sentenciados",
+        "url": "https://open.spotify.com/album/06Qf0LWw8snASh8qeCxRTp"
+      },
+      "artists": [
+        {
+          "name": "Baby Rasta y Gringo",
+          "url": "https://open.spotify.com/artist/3IEvQoAohcGX7CdrbtIle7"
+        }
+      ],
+      "duration_ms": 224391,
+      "name": "El Carnaval",
+      "url": "https://open.spotify.com/track/3WoInfouCx0DmDeDbzxKbu"
+    },
+    {
+      "added_at": "2026-12-11 06:00:26",
+      "album": {
         "name": "Ronroneame (Remix)",
         "url": "https://open.spotify.com/album/3X1zZAbQqANWThAyGreonG"
       },
@@ -603,22 +619,6 @@
       "duration_ms": 208800,
       "name": "Ronroneame - Remix",
       "url": "https://open.spotify.com/track/2OIAZwUVdcA69G4swtCbSx"
-    },
-    {
-      "added_at": "2026-12-11 06:00:26",
-      "album": {
-        "name": "Sentenciados",
-        "url": "https://open.spotify.com/album/06Qf0LWw8snASh8qeCxRTp"
-      },
-      "artists": [
-        {
-          "name": "Baby Rasta y Gringo",
-          "url": "https://open.spotify.com/artist/3IEvQoAohcGX7CdrbtIle7"
-        }
-      ],
-      "duration_ms": 224391,
-      "name": "El Carnaval",
-      "url": "https://open.spotify.com/track/3WoInfouCx0DmDeDbzxKbu"
     },
     {
       "added_at": "2026-12-11 06:00:26",
@@ -1043,38 +1043,6 @@
     {
       "added_at": "2026-12-11 06:00:26",
       "album": {
-        "name": "TRABAJANDO",
-        "url": "https://open.spotify.com/album/0Z0QsiRive6QhZ2yqlr1uf"
-      },
-      "artists": [
-        {
-          "name": "Alan Dazmel",
-          "url": "https://open.spotify.com/artist/3C1SUHXW7THF8hkOP7Rekm"
-        },
-        {
-          "name": "WOKER",
-          "url": "https://open.spotify.com/artist/3hdl5i4HfCBQAJM6EadjIp"
-        },
-        {
-          "name": "Malandrito",
-          "url": "https://open.spotify.com/artist/1cIXAJsJFwq8nhZ9rInubH"
-        },
-        {
-          "name": "dj chakita",
-          "url": "https://open.spotify.com/artist/62XpFZZBGqHqfLmM7XGp6V"
-        },
-        {
-          "name": "AHUJA",
-          "url": "https://open.spotify.com/artist/5OFSCSxuf7xn7zBvF5QJAY"
-        }
-      ],
-      "duration_ms": 153722,
-      "name": "TRABAJANDO",
-      "url": "https://open.spotify.com/track/0LPRPUnkcCkZ3ZtEpQuema"
-    },
-    {
-      "added_at": "2026-12-11 06:00:26",
-      "album": {
         "name": "Folleteo",
         "url": "https://open.spotify.com/album/5Z8bI43xtTWxDVMSFZye94"
       },
@@ -1095,6 +1063,30 @@
       "duration_ms": 144466,
       "name": "Folleteo",
       "url": "https://open.spotify.com/track/3V1W881oZ1J7lCYnzphow2"
+    },
+    {
+      "added_at": "2026-12-11 06:00:26",
+      "album": {
+        "name": "Az\u00f3tala",
+        "url": "https://open.spotify.com/album/1TBmqJYGALVmI3MVzVTPtZ"
+      },
+      "artists": [
+        {
+          "name": "Uzielito Mix",
+          "url": "https://open.spotify.com/artist/7wgrXbrp9RJQMri26GZgyH"
+        },
+        {
+          "name": "Ivy Wavy",
+          "url": "https://open.spotify.com/artist/0f1hBCKMEIIvZ5TNgChNuC"
+        },
+        {
+          "name": "Emex",
+          "url": "https://open.spotify.com/artist/6nmmRJCDNKGX7HMRwwAV6h"
+        }
+      ],
+      "duration_ms": 156734,
+      "name": "Az\u00f3tala",
+      "url": "https://open.spotify.com/track/4tCXVTfdgsA3DZKkqr8jsP"
     }
   ],
   "unique_name": "El Diablo Viste a La Gama ",

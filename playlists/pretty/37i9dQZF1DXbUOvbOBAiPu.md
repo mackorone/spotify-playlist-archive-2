@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 
 > New music from Loïc Nottet, Dressed Like Boys, Pegassi,  Issah & John Fraser and more  ...
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,351 likes - 70 songs - 3 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,472 likes - 70 songs - 3 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,11 +28,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 | 18 | [Rockstar](https://open.spotify.com/track/3TcNEVwi1JrQd4Hb52XrI5) | [Blaiz Fayah](https://open.spotify.com/artist/2WyypmYjOdaXg0bXDP67j7), [Jok'air](https://open.spotify.com/artist/2kIs76sEGiulKeqetZq6ua) | [Rockstar](https://open.spotify.com/album/1CfupvV2mk0iWMJoU7AYdP) | 2:21 |
 | 19 | [You & I](https://open.spotify.com/track/6QfpcBFWbbRXC80jjkn8G8) | [NIVIRO](https://open.spotify.com/artist/2nsCjA4fEasmnlOK0wXU7T) | [You & I](https://open.spotify.com/album/2KXyB4U8cdp9PsNWaiD2yz) | 2:41 |
 | 20 | [Home Sweet Home](https://open.spotify.com/track/6gcqwC8kmIoldDkXKq50VN) | [Josua Peter](https://open.spotify.com/artist/1cOAQlxoO4hLqaCHeJEDFt) | [Home Sweet Home](https://open.spotify.com/album/4sIETImKTeeke5YZ7dbdNL) | 3:41 |
-| 21 | [Track 3](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 0:00 |
+| 21 | [Natty Wine](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 3:01 |
 | 22 | [GOYARD \#2](https://open.spotify.com/track/0aFSPJJwCcaeos4mDltarQ) | [BNG](https://open.spotify.com/artist/5XSTy1419FMYBBfyw6Tum3), [AMIN](https://open.spotify.com/artist/0CA8jbz5CnyVRLR807BskD), [Lin's](https://open.spotify.com/artist/4RzyRJEYiCd5oO9VakznZ8), [Barksdale](https://open.spotify.com/artist/6UZnDYGMOJgsSwuJAnBuxh) | [GOYARD \#2](https://open.spotify.com/album/0xEtN8Dp0FiH1wOGSARBR2) | 4:08 |
 | 23 | [Thunder](https://open.spotify.com/track/4CzdiB4OwHZvz1YAbgA2Af) | [Junior Jack](https://open.spotify.com/artist/583EYzsIVCz1HsEKZbuJ1k), [Pat BDS](https://open.spotify.com/artist/1PorUXjtqZ1f5J9jhwwzR4) | [Thunder](https://open.spotify.com/album/2q5Gf8mWHkvikExlhuFh6i) | 9:32 |
 | 24 | [Comme Toi](https://open.spotify.com/track/5bnXIPpI9I38cyuL88dK8G) | [Josman](https://open.spotify.com/artist/6dbdXbyAWk2qx8Qttw0knR) | [MEMENTO MORI](https://open.spotify.com/album/3NlZGo3Ax47ll6qWzj9CsC) | 3:45 |
-| 25 | [Lilac \- DWIG's tasty twisted thank you mood](https://open.spotify.com/track/5dhSwID6Trb6MvqSxYffew) | [Stavroz](https://open.spotify.com/artist/7su1fG75ZwXHA6ei9Zcy7T), [RY X](https://open.spotify.com/artist/2KjAo6wVc9d2WcxdxSArpV), [DWIG](https://open.spotify.com/artist/13ZYzKJHN4B7o3zqxr54wn) | [Lilac \(DWIG's tasty twisted thank you mood\)](https://open.spotify.com/album/2szFdcceeCXn2XPfHetEfE) | 5:34 |
+| 25 | [Lilac \- DWIG's tasty twisted thank you mood](https://open.spotify.com/track/5dhSwID6Trb6MvqSxYffew) | [Stavroz](https://open.spotify.com/artist/7su1fG75ZwXHA6ei9Zcy7T), [DWIG](https://open.spotify.com/artist/13ZYzKJHN4B7o3zqxr54wn) | [Lilac \(DWIG's tasty twisted thank you mood\)](https://open.spotify.com/album/2szFdcceeCXn2XPfHetEfE) | 5:34 |
 | 26 | [Keeping It Light](https://open.spotify.com/track/2B1Z66rZMgzAZLdo8Rklvb) | [Sarah Julia](https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ) | [Keeping It Light](https://open.spotify.com/album/1dJSr69DIlgS6trwAvGRQ0) | 2:46 |
 | 27 | [The Middle](https://open.spotify.com/track/19ENwEDaZUKwYYvpSGwo19) | [The Chainsmokers](https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp), [Crankdat](https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb) | [Light Year](https://open.spotify.com/album/3PtsVImJvWzoEeaCZJA0r4) | 3:06 |
 | 28 | [Ain't in LA](https://open.spotify.com/track/6YQ4P9lWejB6TnH87XYuaZ) | [Robert Falcon](https://open.spotify.com/artist/5CVwY7MrkxGF1aM4f1u6Xk) | [Ain't in LA](https://open.spotify.com/album/2DtJQixx7DwAI0JVQPIbYR) | 2:51 |
@@ -53,7 +53,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 | 43 | [Painless](https://open.spotify.com/track/4EY7ZMqLbx6ZTg79SvLAZ3) | [Mark Hoffen](https://open.spotify.com/artist/3A8kUNQpjSMpY7v37aw2Rm), [jasper.wav](https://open.spotify.com/artist/69H3w1KragVQijsuYudCor) | [Painless](https://open.spotify.com/album/4igZW2DsTmHJX6VF1nRg73) | 3:25 |
 | 44 | [Utopia](https://open.spotify.com/track/5YG55gPOs7frnVNySOP6xa) | [Clara Ysé](https://open.spotify.com/artist/5resnspF60fUdkKmQHn8em) | [Utopia](https://open.spotify.com/album/4SAMTDLXx4e4kzCIQaX11Y) | 1:58 |
 | 45 | [Timebreak](https://open.spotify.com/track/5va8q9Mi5iKg7jn8V5guqA) | [Joyhauser](https://open.spotify.com/artist/59a1Bp0JQfL2mGnpL0lW2Y) | [Timebreak](https://open.spotify.com/album/3c8ViYDe8JErldDpRaNmbt) | 3:55 |
-| 46 | [Track 3](https://open.spotify.com/track/6fEsyjfMRTujbrynyRS3mz) | [D\-Devils](https://open.spotify.com/artist/00Q38FFuCE7XCDMhuYYTao) | [Techno Is Dead](https://open.spotify.com/album/0RS0pDwFXQVjPSArxw0cpB) | 0:00 |
+| 46 | [Techno Is Dead](https://open.spotify.com/track/6fEsyjfMRTujbrynyRS3mz) | [D\-Devils](https://open.spotify.com/artist/00Q38FFuCE7XCDMhuYYTao) | [Techno Is Dead](https://open.spotify.com/album/0RS0pDwFXQVjPSArxw0cpB) | 3:32 |
 | 47 | [Azul](https://open.spotify.com/track/1O2r56wYzCjZx37RrmNeUh) | [Rim'K](https://open.spotify.com/artist/2eh8cEKZk4VeruUrGq748D) | [Azul](https://open.spotify.com/album/4QJhjObHSBskKg8ECQkPZm) | 1:58 |
 | 48 | [WHERE HAVE YOU BEEN](https://open.spotify.com/track/3yie5pXLlSz83nLcsFzcOz) | [4444 OF A KIND](https://open.spotify.com/artist/69aOmjpvxqUDUaZUvuw6Di), [D\-Block & S\-te\-Fan](https://open.spotify.com/artist/6L7a6wPGpvLtTwOsMLnF1z), [Sub Zero Project](https://open.spotify.com/artist/4f0OXMMSxr0r8Ztx6CdpAl) | [WHERE HAVE YOU BEEN](https://open.spotify.com/album/218uRK7n3QxQijz8IHYK3U) | 3:07 |
 | 49 | [BRASERO](https://open.spotify.com/track/7n3KwubZEiCGoz4Uf5kNMc) | [Nams](https://open.spotify.com/artist/6v7AMMneq70XzQypIJBMwp) | [BRASERO](https://open.spotify.com/album/2L9RNZWu1Zg5DGMd2hh7Nf) | 3:28 |

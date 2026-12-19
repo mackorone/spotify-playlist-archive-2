@@ -18605,6 +18605,24 @@
     },
     {
       "album": {
+        "name": "Snowflake Day",
+        "url": "https://open.spotify.com/album/7bpHD6AIRt0jtKzdr65ZQh"
+      },
+      "artists": [
+        {
+          "name": "Daniel Tiger\u2019s Neighborhood",
+          "url": "https://open.spotify.com/artist/0T91UD2v3byVXh8aSP8oHG"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 82649,
+      "name": "Snowflake Day Song",
+      "url": "https://open.spotify.com/track/5YM6Yb33W7SSUX4joTyAJy"
+    },
+    {
+      "album": {
         "name": "So Glad You're My Friend",
         "url": "https://open.spotify.com/album/7ryqibjyNUEfSiSERlYxfR"
       },
@@ -19996,7 +20014,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 147692,
       "name": "Teddy Bear Teddy Bear",
       "url": "https://open.spotify.com/track/4HUlBoItv73QJifzyFbZmc"
@@ -20804,7 +20822,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 127849,
       "name": "The First Day of School",
       "url": "https://open.spotify.com/track/1F0GS50NFBIeYks6sUGIU6"

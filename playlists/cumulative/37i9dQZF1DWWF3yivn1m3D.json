@@ -377,6 +377,28 @@
     },
     {
       "album": {
+        "name": "Dune: Part Three (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/7jNmgdUlhSbJd9GywXBWiq"
+      },
+      "artists": [
+        {
+          "name": "Timoth\u00e9e Chalamet",
+          "url": "https://open.spotify.com/artist/6XowGYJnrtyso0fKDfK7xb"
+        },
+        {
+          "name": "Hans Zimmer",
+          "url": "https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153999,
+      "name": "Desert Chant - from \"Dune: Part Three\"",
+      "url": "https://open.spotify.com/track/4JeHJOO9oKEIXfGVHn5FeQ"
+    },
+    {
+      "album": {
         "name": "The Da Vinci Code",
         "url": "https://open.spotify.com/album/4GuLx38y1727p45spIvslr"
       },

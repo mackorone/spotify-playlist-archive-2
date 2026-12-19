@@ -2041,6 +2041,24 @@
     },
     {
       "album": {
+        "name": "Buluttum",
+        "url": "https://open.spotify.com/album/3AwYzM0JwUATHqBdpbKKWQ"
+      },
+      "artists": [
+        {
+          "name": "Kay\u0131ts\u0131z",
+          "url": "https://open.spotify.com/artist/0j3Pv5j6D3NajU2oYKpVr0"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195666,
+      "name": "Buluttum",
+      "url": "https://open.spotify.com/track/51kzw9ze4HeDusSsiWjKYz"
+    },
+    {
+      "album": {
         "name": "Bunun Ad\u0131 A\u015fk De\u011fil",
         "url": "https://open.spotify.com/album/3aSM6ZFZSjyGCqm1Y6HZ6W"
       },
@@ -2560,7 +2578,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 171360,
       "name": "Derine",
       "url": "https://open.spotify.com/track/7G2WXWqRBDptlJYanzsuji"
@@ -4378,7 +4396,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 430048,
       "name": "\u0130kilik",
       "url": "https://open.spotify.com/track/1cBXStv4YgCXTQ7cVcWrz8"
@@ -6344,6 +6362,24 @@
       "duration_ms": 130736,
       "name": "SANA YOK",
       "url": "https://open.spotify.com/track/6guSXEILlodbBe1uLen7Jf"
+    },
+    {
+      "album": {
+        "name": "Sanki Bi R\u00fcya",
+        "url": "https://open.spotify.com/album/69Zbyc8PYEVVAH3sFxriYN"
+      },
+      "artists": [
+        {
+          "name": "Eda Akman",
+          "url": "https://open.spotify.com/artist/0iM2eUgsDMMfF4yr1zFFrb"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186879,
+      "name": "Sanki Bi R\u00fcya",
+      "url": "https://open.spotify.com/track/7pjvrnnEEEbw0QEznTZu6E"
     },
     {
       "album": {

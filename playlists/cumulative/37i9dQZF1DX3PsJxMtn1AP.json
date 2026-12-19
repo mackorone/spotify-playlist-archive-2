@@ -1529,6 +1529,24 @@
     },
     {
       "album": {
+        "name": "Brainglow Nights",
+        "url": "https://open.spotify.com/album/5IwKMfVrxjaYtE9PKd0DU2"
+      },
+      "artists": [
+        {
+          "name": "R. Missing",
+          "url": "https://open.spotify.com/artist/4EVSMYb2zBDoSHSGEqeztu"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146493,
+      "name": "Brainglow Nights",
+      "url": "https://open.spotify.com/track/1H8R0IiVnfhidEmkd9Z94x"
+    },
+    {
+      "album": {
         "name": "Bodhiria",
         "url": "https://open.spotify.com/album/3fVXh36WypsZR2JGathvkq"
       },
@@ -3667,6 +3685,24 @@
     },
     {
       "album": {
+        "name": "Glasswing",
+        "url": "https://open.spotify.com/album/4ekGAT3RrJkNomMUdzQqNj"
+      },
+      "artists": [
+        {
+          "name": "Offthewally",
+          "url": "https://open.spotify.com/artist/5szdoaeT1yHXbbj6w6z2eD"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227533,
+      "name": "Glasswing",
+      "url": "https://open.spotify.com/track/0fFsiOHf9xaIvUsa0QVKTT"
+    },
+    {
+      "album": {
         "name": "La boca aigua",
         "url": "https://open.spotify.com/album/4O89ZOWZTSBnHErFVYGWPI"
       },
@@ -3882,7 +3918,7 @@
       ],
       "date_added": "2025-01-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 214917,
       "name": "Hablar de M\u00e1s",
       "url": "https://open.spotify.com/track/3NmM5cmYlgkFJyDg0zTC4z"
@@ -4338,6 +4374,24 @@
       "duration_ms": 155058,
       "name": "I'm Yours",
       "url": "https://open.spotify.com/track/4oSKpF8rOPAnU9RfEvi9yf"
+    },
+    {
+      "album": {
+        "name": "If Not Destroyed: True",
+        "url": "https://open.spotify.com/album/6f6pN8jtMrvX8buliPVNqg"
+      },
+      "artists": [
+        {
+          "name": "Mogwai",
+          "url": "https://open.spotify.com/artist/34UhPkLbtFKRq3nmfFgejG"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184083,
+      "name": "If Not Destroyed: True",
+      "url": "https://open.spotify.com/track/51x8yA11H1JIZ2tPIGcsF4"
     },
     {
       "album": {
@@ -6275,6 +6329,24 @@
     },
     {
       "album": {
+        "name": "Noche Fr\u00eda",
+        "url": "https://open.spotify.com/album/58KtAK0QW6ogrurdVopIiS"
+      },
+      "artists": [
+        {
+          "name": "LUSILLON",
+          "url": "https://open.spotify.com/artist/3boSqy30OQ3ES9e3UJb6Up"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224660,
+      "name": "Noche Fr\u00eda",
+      "url": "https://open.spotify.com/track/3T1IEncVTw6D91tGCkoCJj"
+    },
+    {
+      "album": {
         "name": "Nodos",
         "url": "https://open.spotify.com/album/6Ja5JJOhoIkI7hf0r5pNlf"
       },
@@ -6652,6 +6724,28 @@
       "duration_ms": 170595,
       "name": "PARA PARA",
       "url": "https://open.spotify.com/track/2gEoLrQPZowcrjZoETZ3J2"
+    },
+    {
+      "album": {
+        "name": "Paradise Rains",
+        "url": "https://open.spotify.com/album/1M809IBjQNGTHtmf4iNU7D"
+      },
+      "artists": [
+        {
+          "name": "Eartheater",
+          "url": "https://open.spotify.com/artist/18ca9d5EU5R1AhVKPR1cm0"
+        },
+        {
+          "name": "Sounds like Paulin",
+          "url": "https://open.spotify.com/artist/72vbzsCIRupAAW4r8MwKPy"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195914,
+      "name": "Paradise Rains",
+      "url": "https://open.spotify.com/track/0054qfR1aE2nnIoC9iZj2t"
     },
     {
       "album": {
@@ -7920,6 +8014,24 @@
       "duration_ms": 220192,
       "name": "See you soon",
       "url": "https://open.spotify.com/track/5TMGf0iNjOVLOgBf9vgq2O"
+    },
+    {
+      "album": {
+        "name": "Senro",
+        "url": "https://open.spotify.com/album/4oyYLcyuJrw8TOamIvCqiH"
+      },
+      "artists": [
+        {
+          "name": "Mei Semones",
+          "url": "https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 308933,
+      "name": "Senro",
+      "url": "https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1"
     },
     {
       "album": {

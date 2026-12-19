@@ -1,6 +1,6 @@
 {
   "description": "Sabah al khair, start your day with extra cardamom and mellow tunes.",
-  "num_followers": 227022,
+  "num_followers": 227036,
   "original_name": "Arabic Coffee",
   "owner": {
     "name": "Spotify",
@@ -695,18 +695,22 @@
     {
       "added_at": "2026-10-15 15:27:19",
       "album": {
-        "name": "Rouh Ya Amar",
-        "url": "https://open.spotify.com/album/6Se4NtTSbdIK9tQToOcQB6"
+        "name": "Dangerous",
+        "url": "https://open.spotify.com/album/0rcO8q6LbFt3EW7NuHj4kR"
       },
       "artists": [
         {
-          "name": "Hiba Tawaji",
-          "url": "https://open.spotify.com/artist/2CitZjt8DI9S447r6GBGAX"
+          "name": "Charbel Rouhana",
+          "url": "https://open.spotify.com/artist/544JiY0RNPRFaxnkLS3cFL"
+        },
+        {
+          "name": "Abeer Nehme",
+          "url": "https://open.spotify.com/artist/22VZmipYTMSoNzvBaWkVwF"
         }
       ],
-      "duration_ms": 242947,
-      "name": "Rouh Ya Amar",
-      "url": "https://open.spotify.com/track/2lIKMzHpP3KzZpxK6QwM5O"
+      "duration_ms": 219306,
+      "name": "Coffee",
+      "url": "https://open.spotify.com/track/1BGwh1ZIWiq181jgOdpUWC"
     },
     {
       "added_at": "2026-10-15 15:27:19",
@@ -727,22 +731,18 @@
     {
       "added_at": "2026-10-15 15:27:19",
       "album": {
-        "name": "Dangerous",
-        "url": "https://open.spotify.com/album/0rcO8q6LbFt3EW7NuHj4kR"
+        "name": "Rouh Ya Amar",
+        "url": "https://open.spotify.com/album/6Se4NtTSbdIK9tQToOcQB6"
       },
       "artists": [
         {
-          "name": "Charbel Rouhana",
-          "url": "https://open.spotify.com/artist/544JiY0RNPRFaxnkLS3cFL"
-        },
-        {
-          "name": "Abeer Nehme",
-          "url": "https://open.spotify.com/artist/22VZmipYTMSoNzvBaWkVwF"
+          "name": "Hiba Tawaji",
+          "url": "https://open.spotify.com/artist/2CitZjt8DI9S447r6GBGAX"
         }
       ],
-      "duration_ms": 219306,
-      "name": "Coffee",
-      "url": "https://open.spotify.com/track/1BGwh1ZIWiq181jgOdpUWC"
+      "duration_ms": 242947,
+      "name": "Rouh Ya Amar",
+      "url": "https://open.spotify.com/track/2lIKMzHpP3KzZpxK6QwM5O"
     },
     {
       "added_at": "2026-10-15 15:27:19",

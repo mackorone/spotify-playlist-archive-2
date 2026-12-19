@@ -1701,6 +1701,24 @@
     },
     {
       "album": {
+        "name": "Cold Blooded",
+        "url": "https://open.spotify.com/album/0IjwuUnGCvHftvkTne83H8"
+      },
+      "artists": [
+        {
+          "name": "April Girl",
+          "url": "https://open.spotify.com/artist/6F6kiCnzdyGJlHGCeGukPs"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173520,
+      "name": "Cold Blooded",
+      "url": "https://open.spotify.com/track/7hgHeem4Br6DrWVQB0lJ4c"
+    },
+    {
+      "album": {
         "name": "Cold Heart (PNAU Remix)",
         "url": "https://open.spotify.com/album/5D8Rdb09BkmHscEGSWAlA6"
       },

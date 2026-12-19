@@ -4,7 +4,7 @@
 
 > In the mood for live Christian and Gospel music? This is the one\. Cover: Kaestrings
 
-395 songs - 2 day 6 hr 1 min
+395 songs - 2 day 6 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -342,7 +342,6 @@
 | [This Kind God Alujo \- Live](https://open.spotify.com/track/02dKUrS82pTtmcPaASGngT) | [Samuel Folabi](https://open.spotify.com/artist/2MhhZ3x6FKYWCNzZDObdqM), [David Kida](https://open.spotify.com/artist/50cYD84szsuxLcCjTfTDZ7), [Ola Samuel](https://open.spotify.com/artist/0SrrbuWNAn0xj5SIk8TwTm) | [This Kind God Alujo \(Live\)](https://open.spotify.com/album/5Al2abdve5LM6NGstofKB1) | 4:04 | 2024-04-26 |  |
 | [To You Be All Glory \- Live](https://open.spotify.com/track/7uqIqXsPPxCxnC6Env58xR) | [Boluwatife](https://open.spotify.com/artist/7MfvjfOp8CPbA1kDsGZvPr), [Segun Atoyebi](https://open.spotify.com/artist/33zxTd6b6orXgdlthlR2E3) | [To You Be All Glory \(Live\)](https://open.spotify.com/album/0RLtb5PNbrrOx8ol7vGz6O) | 8:49 | 2026-07-03 | 2026-10-16 |
 | [Tobechukwu \- Live](https://open.spotify.com/track/79zFqU5mmz9wnuKfjaiPJp) | [Nathaniel Bassey](https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn), [MERCY CHINWO BLESSED](https://open.spotify.com/artist/1wo9fKt92KBDi8UxJyGFJI) | [HALLELUJAH LIVE](https://open.spotify.com/album/5xe3knii9RbZzikwkiIqBY) | 8:08 | 2024-02-23 | 2026-12-11 |
-| [Track 1](https://open.spotify.com/track/38QQjBRAwjcAryOiL62Upk) | [Sola Allyson](https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY) | [Ṣ'AYÉ \(Live\)](https://open.spotify.com/album/4ztPq8DCLQ5KuewXweTqyE) | 0:00 | 2026-12-18 |  |
 | [Ubonakalise \- Live at State Theatre Pretoria](https://open.spotify.com/track/49YNFxhVD9AcUSQbXSAPC6) | [Busi Sibiya](https://open.spotify.com/artist/4Socq1uqmPOvJoneN5NiFe) | [Heart Of Worship Vol\. 2](https://open.spotify.com/album/78bKt7eOSzSbXlotysuYEw) | 9:43 | 2026-03-06 | 2026-06-19 |
 | [Ukuphila \- Live](https://open.spotify.com/track/5Fft3xcH817tgZtd6IKUQp) | [Puleng March](https://open.spotify.com/artist/65cfvyR00rBULLtOhWfNTn) | [Worship In Newness \(Live\)](https://open.spotify.com/album/2KGge9CX8aegzYEq3X8f02) | 6:25 | 2025-03-28 | 2026-05-01 |
 | [Unexplainable \(Live\)](https://open.spotify.com/track/4CEiffL07Bv7id508nhVIU) | [Evans Ogboi](https://open.spotify.com/artist/2atv3xZ8TKAZoDUWES3ho0), [Purist Ogboi](https://open.spotify.com/artist/4XDbxHH7eeR8BTf0OnkMvE) | [Unexplainable \(Live\)](https://open.spotify.com/album/20Z4Vmw0Uws9hCRJIw1xWg) | 4:56 | 2025-04-25 | 2025-10-24 |
@@ -401,6 +400,7 @@
 | [Zion \(Live at Heartfelt Arena, December 2025\) \(feat\. Oncemore Six\)](https://open.spotify.com/track/1xGzQH5GXLuT35QiKdfGav) | [Mmuso Worship](https://open.spotify.com/artist/5r5sBwAXxOibX4NHzP6j9s), [Oncemore Six](https://open.spotify.com/artist/2dvNUHcfNDLyItfiAB40Rd) | [Zion \(Live at Heartfelt Arena, December 2025\) \(feat\. Oncemore Six\)](https://open.spotify.com/album/30L6uy81pdUPvY1MT4GJic) | 8:58 | 2026-02-06 |  |
 | [Zion \- Live](https://open.spotify.com/track/62mOMfOyGULp9302XwMCI1) | [Fiyin Adeniyi](https://open.spotify.com/artist/7b4BZkj7cS5gokEOCrNuN0), [Daniel Bentley](https://open.spotify.com/artist/0mxPrIzGozDccr6pwtRlXZ) | [ZION \(Live\)](https://open.spotify.com/album/4a2WaxJvxtnPwhbbMJ6z46) | 5:21 | 2026-01-09 | 2026-05-15 |
 | [Àánú \(Live\)](https://open.spotify.com/track/5sgKNXUfwjMEKBGlTUXy9W) | [Neon Adejo](https://open.spotify.com/artist/1Ywypkj7wYHenVdKnsp3Nn) | [Àánú / Here By Mercy](https://open.spotify.com/album/7KxQwlSdCYbkR48iWm0ZAR) | 7:42 | 2025-01-24 | 2025-05-16 |
+| [Ṣ'AYÉ \- Live](https://open.spotify.com/track/38QQjBRAwjcAryOiL62Upk) | [Sola Allyson](https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY) | [Ṣ'AYÉ \(Live\)](https://open.spotify.com/album/4ztPq8DCLQ5KuewXweTqyE) | 15:04 | 2026-12-18 |  |
 | [ṢÈ'MỌ́LẸ̀ \- Live](https://open.spotify.com/track/5EYh85WjSFAumcyyc9LcU4) | [Sola Allyson](https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY) | [ṢÈ'MỌ́LẸ̀ \(Live\)](https://open.spotify.com/album/3Fyfe79bqPpBAXGOyMH82h) | 20:46 | 2025-11-28 |  |
 | [ṢỌLÁ'S CLASSICS 1 \- Live](https://open.spotify.com/track/0fU1xRwL8zbbUoNcB6TpqH) | [Sola Allyson](https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY) | [20 Years After EJI ÒWÚRỌ̀ Concert \(Live\)](https://open.spotify.com/album/3bPryYx9IIh7eiaPQLoCcy) | 5:13 | 2024-12-13 | 2025-04-18 |
 

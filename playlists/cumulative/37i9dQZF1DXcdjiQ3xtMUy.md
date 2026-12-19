@@ -4,7 +4,7 @@
 
 > Τα καλύτερα της ελληνικής ποπ σκηνής αυτή τη στιγμή\. Εξώφυλλο: Christos Mastoras
 
-358 songs - 18 hr 16 min
+358 songs - 18 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -106,6 +106,7 @@
 | [Edo Ine Pou Gelame \(Ha Ha Ha\)](https://open.spotify.com/track/3ONbiq1hckf523AUT0iWEu) | [Malu](https://open.spotify.com/artist/7yRdQVDlefMJhDk3vbhjah) | [Edo Ine Pou Gelame \(Ha Ha Ha\)](https://open.spotify.com/album/3peZF56AWhoLGRcw69eXBw) | 3:19 | 2024-06-27 | 2024-07-05 |
 | [EDO POU M'AFISES](https://open.spotify.com/track/7FeFn3Logx1WPueRdk26Rj) | [LILA](https://open.spotify.com/artist/69EosSfMcqIxCMw7VeVPVC), [Beyond](https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP), [Sin Laurent](https://open.spotify.com/artist/6OBgaDVTONTa4rkGpE7sVE) | [EDO POU M'AFISES](https://open.spotify.com/album/1F4AB6ww2VyzX5OXIpPjCG) | 3:33 | 2024-06-27 | 2024-09-13 |
 | [Efkola Kleo Teleftea](https://open.spotify.com/track/7eXeRGuctQtavsqRrE7F69) | [Christos Dantis](https://open.spotify.com/artist/1TKXk9QDdArvRAKdW2sMyc) | [Efkola Kleo Teleftea](https://open.spotify.com/album/61vKal4bgQQfkBxTvLHxff) | 3:45 | 2026-09-24 |  |
+| [Egw Ki Esy \(Veranta\)](https://open.spotify.com/track/2SuxH7MF90BJhU3RLrpZ8t) | [Sakis Rouvas](https://open.spotify.com/artist/0VuyN0xzSqykiDB2MxihTe), [George Theofanous](https://open.spotify.com/artist/1rNn8vt3hmIxbDuqMVzXpA) | [Karma](https://open.spotify.com/album/2L4r3FsbzDsZVm8DXhrORo) | 3:25 | 2026-12-17 |  |
 | [Eimai Gunaika](https://open.spotify.com/track/0UUvTGK23QN4qBvypAziwQ) | [Despina Vandi](https://open.spotify.com/artist/4aJpTCLUTPTeXfn3c9r9F0), [Teo Tzimas](https://open.spotify.com/artist/7CkEq9a4CwfkweA1tRgxgh) | [Eimai Gunaika](https://open.spotify.com/album/6GrpUFuJGnoA2T9SQhENUu) | 2:42 | 2024-07-11 | 2024-09-27 |
 | [Einai Taksidi](https://open.spotify.com/track/6UXso6tzfw4OEygxdVvn8k) | [Giorgos Papadopoulos](https://open.spotify.com/artist/4ONfSbgDnJ1fGfSRHKPbyz) | [Einai Taksidi](https://open.spotify.com/album/6FcbcCbHQJoKSniWruPVnB) | 2:12 | 2025-04-03 | 2025-05-23 |
 | [Einai Xristougenna](https://open.spotify.com/track/0YyfBNnNimq3ounL4W0zdc) | [Josephine](https://open.spotify.com/artist/1fAotS2jUxpI8bnIxd5cIR) | [Einai Xristougenna](https://open.spotify.com/album/7HdKvSEBkRfiYnalxp43j0) | 2:55 | 2024-11-21 | 2025-01-17 |
@@ -339,7 +340,6 @@
 | [TOP](https://open.spotify.com/track/0IJrMuRsw30NKa1d5KzNBw) | [Tamta](https://open.spotify.com/artist/0VGybH10ziMPo99SYOwMoQ), [BARBZ](https://open.spotify.com/artist/0I570b72DF4WXlk8zcKaPc) | [TOP](https://open.spotify.com/album/2satLXIf7PYPV6pqg69168) | 2:36 | 2026-01-22 | 2026-05-08 |
 | [Tou Agoriou Apenanti](https://open.spotify.com/track/0yY0iAdNJDfUno1SKVN5NR) | [Papazó](https://open.spotify.com/artist/31z8duLz87iJxfXN5PoltZ), [Marseaux](https://open.spotify.com/artist/6hyFvbMnKrLVujJZnovsWz) | [To Balkoni Tou Papazó](https://open.spotify.com/album/7zZZ1k99daZPC8HHr9WJxL) | 2:18 | 2026-09-25 |  |
 | [Tourísta](https://open.spotify.com/track/2XTxnII8KE0wRoIqyf3nsx) | [Evangelia](https://open.spotify.com/artist/3J7SI1JrZt43ZBlH24IqCK) | [Peproméno](https://open.spotify.com/album/3rqiucHK1cixqLeXd7I6A2) | 2:57 | 2025-06-13 | 2025-08-01 |
-| [Track 12](https://open.spotify.com/track/2SuxH7MF90BJhU3RLrpZ8t) | [Sakis Rouvas](https://open.spotify.com/artist/0VuyN0xzSqykiDB2MxihTe) | [Karma](https://open.spotify.com/album/2L4r3FsbzDsZVm8DXhrORo) | 0:00 | 2026-12-17 |  |
 | [Tragoudao Dinata](https://open.spotify.com/track/1zbPYnhRaPooiirF9rc4j1) | [Stelios Rokkos](https://open.spotify.com/artist/01GDS9NmGwhzHm2VjbZFcG) | [Tragoudao Dinata](https://open.spotify.com/album/3MvFgf053daWKzR5EcL6vK) | 3:09 | 2025-12-04 | 2026-06-12 |
 | [Trelane Mas](https://open.spotify.com/track/5CnaKQEtOPnY8jf1npotRQ) | [Marseaux](https://open.spotify.com/artist/6hyFvbMnKrLVujJZnovsWz), [DJ.Silence](https://open.spotify.com/artist/4lpfvtAHLELZcezTOUHiQX) | [Trelane Mas](https://open.spotify.com/album/5q5Yc64p2GhKiM2deSXvBi) | 3:18 | 2025-06-19 | 2026-02-13 |
 | [Truth or Dare](https://open.spotify.com/track/3tY0UN3X71k0xsU80x4ru4) | [Juan Magán](https://open.spotify.com/artist/1ackd5XprZEkH3McKbQD51), [Brando](https://open.spotify.com/artist/5uEeqYFuIChoWKy34jp8xE), [Eleni Foureira](https://open.spotify.com/artist/39E15l8zeCDYpSZwFNX4G2) | [Truth or Dare](https://open.spotify.com/album/584E3gdT4NWJtIYwHX0iTH) | 2:16 | 2025-09-11 | 2026-04-03 |

@@ -1889,6 +1889,32 @@
     },
     {
       "album": {
+        "name": "All I Wanna Do",
+        "url": "https://open.spotify.com/album/7vzgO8dHvZxftJuNAsPdpP"
+      },
+      "artists": [
+        {
+          "name": "Dj Gutta Butta",
+          "url": "https://open.spotify.com/artist/4z4fau4MH9Ul0mS8MFsmjZ"
+        },
+        {
+          "name": "Slimmy B",
+          "url": "https://open.spotify.com/artist/0BfxMYdkqRuwPXsSwEf5RE"
+        },
+        {
+          "name": "P-Lo",
+          "url": "https://open.spotify.com/artist/2QLM9IFaHBtB16b8ZDaA3A"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158400,
+      "name": "All I Wanna Do",
+      "url": "https://open.spotify.com/track/5EmHQCES6Hxu0IhGJes85g"
+    },
+    {
+      "album": {
         "name": "ALL IN",
         "url": "https://open.spotify.com/album/193wg0lwoipCYBEneekEkv"
       },
@@ -3991,6 +4017,24 @@
     },
     {
       "album": {
+        "name": "Bestfriends",
+        "url": "https://open.spotify.com/album/3G5Gpmn5JzxiZVT9aHKjqd"
+      },
+      "artists": [
+        {
+          "name": "DaBoii",
+          "url": "https://open.spotify.com/artist/1R4jDezcLcFxrJ9PHNrbG0"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124759,
+      "name": "Bestfriends",
+      "url": "https://open.spotify.com/track/3JNn93L5QFRgtIyEPuNGAp"
+    },
+    {
+      "album": {
         "name": "BPL",
         "url": "https://open.spotify.com/album/5gHs4xLkr2g66PRNsvSh83"
       },
@@ -4614,7 +4658,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 136390,
       "name": "Blacks on Blacks",
       "url": "https://open.spotify.com/track/1wuNh8HypRekoHG4RnzihP"
@@ -5258,7 +5302,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 137142,
       "name": "Bracken 4gain",
       "url": "https://open.spotify.com/track/1pylPe6cuITVH8Q0HGulQe"
@@ -5662,6 +5706,28 @@
       "duration_ms": 154108,
       "name": "Built",
       "url": "https://open.spotify.com/track/4s6TzExJfy6OdM2WyZyaps"
+    },
+    {
+      "album": {
+        "name": "Bulletproof Truck (Remix)",
+        "url": "https://open.spotify.com/album/5EvoknX5rypFRWClDRJeii"
+      },
+      "artists": [
+        {
+          "name": "JRedie",
+          "url": "https://open.spotify.com/artist/5QiILiVBRaERz33IMZ2ySj"
+        },
+        {
+          "name": "GmoneyDt",
+          "url": "https://open.spotify.com/artist/6pvsJaUjR3yONUm4NJGZq4"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157346,
+      "name": "Bulletproof Truck - Remix",
+      "url": "https://open.spotify.com/track/1WRdXAEs2J7jJgk2oprefZ"
     },
     {
       "album": {
@@ -7950,7 +8016,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 580465,
       "name": "Creative Luxury 2 (Freestyle)",
       "url": "https://open.spotify.com/track/3mdYffy3GLyysx05Xwzi0P"
@@ -7990,7 +8056,7 @@
       ],
       "date_added": "2026-02-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 145318,
       "name": "Crestside",
       "url": "https://open.spotify.com/track/0xtJIZQhWI37q31lAN7MEp"
@@ -8640,6 +8706,24 @@
       "duration_ms": 156655,
       "name": "Dem Freaky Girls",
       "url": "https://open.spotify.com/track/0dkBKkgLSkazEP8V058rnU"
+    },
+    {
+      "album": {
+        "name": "Deserve It",
+        "url": "https://open.spotify.com/album/3GUf6cKJFgaZzGjX2TsUYb"
+      },
+      "artists": [
+        {
+          "name": "Lefty Gunplay",
+          "url": "https://open.spotify.com/artist/1jiZvw42D4oquLl24x2VWV"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 92782,
+      "name": "Deserve It",
+      "url": "https://open.spotify.com/track/6GpCNGQDWb6zuGL5ppaxxz"
     },
     {
       "album": {
@@ -13850,7 +13934,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 196099,
       "name": "Get Yours On",
       "url": "https://open.spotify.com/track/7b1YLD3IP6XKANMLhLSBd5"
@@ -17070,7 +17154,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 133846,
       "name": "I Got Money",
       "url": "https://open.spotify.com/track/1bFG4H152LhATVvaFZ5wOv"
@@ -20785,6 +20869,24 @@
     },
     {
       "album": {
+        "name": "Live In The Clouds",
+        "url": "https://open.spotify.com/album/4Elfw9QudDH9tyTUj6n02h"
+      },
+      "artists": [
+        {
+          "name": "aroomfullofmirrors",
+          "url": "https://open.spotify.com/artist/4CxaPxktjqoN6F9nyftKYW"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248817,
+      "name": "Live In The Clouds",
+      "url": "https://open.spotify.com/track/34aF0sXxoq7hXIcQyZtd6N"
+    },
+    {
+      "album": {
         "name": "Caught Up in The Game",
         "url": "https://open.spotify.com/album/6aLUjs9hV7p9J6TUaGQFC6"
       },
@@ -24008,7 +24110,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 138682,
       "name": "No Brakes (feat. Drake)",
       "url": "https://open.spotify.com/track/4kzHrtFZN81CuF0HHTiDyu"
@@ -25388,7 +25490,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 126071,
       "name": "On That Shit",
       "url": "https://open.spotify.com/track/0KjFUWbmdVayrBzr8FOE3f"
@@ -25634,6 +25736,24 @@
       "duration_ms": 121142,
       "name": "One Time",
       "url": "https://open.spotify.com/track/4Q0HwxjwDAPq7doGaLUxCk"
+    },
+    {
+      "album": {
+        "name": "One Two",
+        "url": "https://open.spotify.com/album/0avWkgnm1Zf9rfHoGm7f0o"
+      },
+      "artists": [
+        {
+          "name": "Wallie the Sensei",
+          "url": "https://open.spotify.com/artist/6cUpFVxDYWed9WxtC4QgC5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201048,
+      "name": "One Two",
+      "url": "https://open.spotify.com/track/2OUZjkiEiIoCHb99fGVd9P"
     },
     {
       "album": {
@@ -29040,6 +29160,28 @@
       "duration_ms": 158869,
       "name": "Ricky's",
       "url": "https://open.spotify.com/track/2sWQ6NVSI3QdDuIUeUbBOK"
+    },
+    {
+      "album": {
+        "name": "RICKY'S GOT A GUN",
+        "url": "https://open.spotify.com/album/3q5bVdCK6CZjVODdNI0xNk"
+      },
+      "artists": [
+        {
+          "name": "Red Lotus",
+          "url": "https://open.spotify.com/artist/66wzgV56SBWa9ckuwGglRs"
+        },
+        {
+          "name": "NLE Choppa",
+          "url": "https://open.spotify.com/artist/0ErzCpIMyLcjPiwT4elrtZ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171638,
+      "name": "RICKY'S GOT A GUN",
+      "url": "https://open.spotify.com/track/6UP8WVM2egCGuJOTOnJgfj"
     },
     {
       "album": {

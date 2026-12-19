@@ -4,7 +4,7 @@
 
 > Your ears on the ground in Music City\. Cover: KC Bruner
 
-4,656 songs - 10 day 10 hr 30 min
+4,660 songs - 10 day 10 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -84,6 +84,7 @@
 | [A Sinner and A Saint](https://open.spotify.com/track/5uxc8WInrKasHQAZCZwTjG) | [Sean Stemaly](https://open.spotify.com/artist/2dZ1l4hWgtbMS0N5T9Oalb) | [A Sinner and A Saint](https://open.spotify.com/album/6kIKa6DGOj391Vj6KCD156) | 2:39 | 2023-06-30 | 2023-09-23 |
 | [A Small Town Near You](https://open.spotify.com/track/1x4AxvJmuPs6WfoSYj1zgf) | [Nick Nash](https://open.spotify.com/artist/03evdtQP9vcuqdDU6hOluN) | [A Small Town Near You](https://open.spotify.com/album/7EveHfp892PEl2KN9E0rLd) | 2:06 | 2024-05-10 | 2024-08-24 |
 | [A Song For The Stone](https://open.spotify.com/track/7dP1sBlkj7rcHEybZtFnaJ) | [Ryan Bingham](https://open.spotify.com/artist/31z9f9AyPawiq0qlBO1M3i) | [A Song For The Stone](https://open.spotify.com/album/23Kzf2Qgh3CJmW9wkBihWr) | 4:05 | 2024-12-13 | 2025-01-18 |
+| [A Toast](https://open.spotify.com/track/4mkexfodEcTXNdGMObM2pk) | [Elijah Scott](https://open.spotify.com/artist/1KpQ1cGIyjXvRWmxb5MXnE) | [A Toast](https://open.spotify.com/album/4xLRu7Ozrmm5xw5DIgvxi7) | 3:00 | 2026-12-18 |  |
 | [A Town Near You](https://open.spotify.com/track/3ajE00W2FzyPDWQqtV0lCJ) | [The Droptines](https://open.spotify.com/artist/5MKl9FP3O6MpQhVx7QRFyc), [Zandi Holup](https://open.spotify.com/artist/4nDqdCi31TxVG3j6cyMQtR) | [Drought Flower](https://open.spotify.com/album/6J4n3kDHvxsNrCNh333h7O) | 3:19 | 2026-04-10 | 2026-07-11 |
 | [A Woman](https://open.spotify.com/track/595ROjlCK9DmjZWP5Lr1Xu) | [Morgan Johnston](https://open.spotify.com/artist/7Id5sMAP4fhLdPeweOusnC) | [A Woman](https://open.spotify.com/album/4ncmspx1cT9w3nrYwQ9jju) | 2:42 | 2024-12-13 | 2025-03-08 |
 | [Acres](https://open.spotify.com/track/2QUuvRYxQd0X0AHZKUmkzO) | [Brian Kelley](https://open.spotify.com/artist/46c50yWMo9wiTgVe1VxBbQ) | [Tennessee Truth](https://open.spotify.com/album/3JXT0VtuMwE4kdZh0KErF8) | 3:13 | 2024-05-10 | 2024-06-15 |
@@ -226,6 +227,7 @@
 | [And Then Some](https://open.spotify.com/track/3LG52jSOmhJh2rQ6l9ID8j) | [Restless Road](https://open.spotify.com/artist/5XLWHp9tjK7PWm7SMcvo2q) | [And Then Some](https://open.spotify.com/album/5UPCq2Hb87wJRDQXlb8Lt5) | 3:21 | 2025-06-20 | 2025-09-14 |
 | [Andy Griffith](https://open.spotify.com/track/2Yu7Rg5For83zjKQ6SvUDu) | [Wyatt McCubbin](https://open.spotify.com/artist/4HxnSRFjP0vKzW7z21kuPf) | [Andy Griffith](https://open.spotify.com/album/5H33djTlkNN80x7OBzpWC2) | 3:22 | 2026-08-07 | 2026-09-19 |
 | [Andy's Song](https://open.spotify.com/track/0pyre3u71jFvwCqyzGXlqg) | [Sheyna Gee](https://open.spotify.com/artist/05BcZCAQvpZCJSRqWFzSnF) | [Andy's Song](https://open.spotify.com/album/2pa4i0eZUBzI5xEI8nwiWb) | 3:23 | 2026-08-14 | 2026-11-14 |
+| [ANGEL ON SUNDAY](https://open.spotify.com/track/5mFN2f58ukaBJH6t37G8LV) | [David J](https://open.spotify.com/artist/3PO1jRVb0lsv2140VTXOQo) | [ANGEL ON SUNDAY](https://open.spotify.com/album/0A0Y7HqMn8u7KZEyBxjzoN) | 2:54 | 2026-12-18 |  |
 | [Angela](https://open.spotify.com/track/4sEojVU7y6f05BCZehv9Tt) | [Sheyna Gee](https://open.spotify.com/artist/05BcZCAQvpZCJSRqWFzSnF) | [Angela](https://open.spotify.com/album/7DxAj4kh0QOMarpfc0z8TM) | 2:45 | 2023-03-24 | 2023-06-17 |
 | [Angels](https://open.spotify.com/track/2YruL9YfuL6wjVROhh8cer) | [Riley Thomas](https://open.spotify.com/artist/5eBOFT8dGahqsNY97nwuJB) | [Angels](https://open.spotify.com/album/1ZaUVoB502PNgnfsWdpO6z) | 3:00 | 2024-08-02 | 2024-10-26 |
 | [Angels](https://open.spotify.com/track/2PhJC1jsvVIbpbBjDs9Bkv) | [Thomas Rhett](https://open.spotify.com/artist/6x2LnllRG5uGarZMsD4iO8) | [Angels](https://open.spotify.com/album/4HHsYvJLSiZ8f7WnU6Xiie) | 3:34 | 2022-01-14 | 2022-02-05 |
@@ -2112,6 +2114,7 @@
 | [In This Town](https://open.spotify.com/track/6ndf4BahK3UEiuuvrM4WPc) | [Homegrown Trio](https://open.spotify.com/artist/2BVJ6xbABKHgRHAOXgaei2) | [Part One](https://open.spotify.com/album/74PXR9KISCAXtpaC5AeQKf) | 3:09 | 2025-03-07 | 2025-07-05 |
 | [Independent With You](https://open.spotify.com/track/3e90277REF5UJoUrZQPnIY) | [Kylie Morgan](https://open.spotify.com/artist/3g2yaL04Uapb5fxmwsUZgV) | [Independent With You](https://open.spotify.com/album/3KXIuxq6GgclGOfde5I0mK) | 2:42 | 2022-02-25 | 2022-04-09 |
 | [Insanity](https://open.spotify.com/track/3I1ElhvfUD6bdSPhTYjxby) | [Faith Hopkins](https://open.spotify.com/artist/326PYQYslGD5zlF1gJVx2W) | [Love & Insanity](https://open.spotify.com/album/6VjNEiBTuYHJzWi7jJDyPV) | 2:54 | 2026-04-24 | 2026-08-08 |
+| [Intergalactic Space Cowboy](https://open.spotify.com/track/0SbrTSJVYbZifIBLABdzZp) | [Twin Fin](https://open.spotify.com/artist/3m3H5WsWpUQ0pp2csvmcE8) | [Intergalactic Space Cowboy](https://open.spotify.com/album/6f8PQENblLzuAKwaUfcO8K) | 3:50 | 2026-12-18 |  |
 | [Interrupted](https://open.spotify.com/track/5uTinaRIAMHvB6nROHhXx3) | [Kelsey Lamb](https://open.spotify.com/artist/2eoYr2pnDgyoDe9GLhuBoo) | [Interrupted](https://open.spotify.com/album/2bJsCUiW4IBv2lDW4NumAi) | 2:51 | 2025-09-19 | 2025-12-13 |
 | [Into The Wild](https://open.spotify.com/track/7gi6qm37yAemeScs6avpo6) | [Ryan Griffin](https://open.spotify.com/artist/7dMEBGtGI6O7PoTEucAaBT) | [Into The Wild](https://open.spotify.com/album/01mQBbQwdiibQ768ObCRLZ) | 3:03 | 2025-04-11 | 2025-07-05 |
 | [Introduce You to God](https://open.spotify.com/track/4EoyDUpn3VtkwXTa5ZUhKB) | [Ian Munsick](https://open.spotify.com/artist/7HjGPPtdNuHcK8crc7iNkn) | [White Buffalo \(Introduce You To God\)](https://open.spotify.com/album/1523Ot5YIJnrFfxsAEemjj) | 3:34 | 2024-04-05 | 2024-07-06 |
@@ -4412,6 +4415,7 @@
 | [Whipped](https://open.spotify.com/track/7FcGomj7SwgEaJKoP2wDjV) | [Emily Ann Roberts](https://open.spotify.com/artist/4ZuggB1YawAAZOBL4pI9J8) | [Whipped](https://open.spotify.com/album/5kBO9A4p5se9r0z65vR9ZW) | 2:55 | 2026-02-13 | 2026-05-02 |
 | [Whiskey & Hemingway](https://open.spotify.com/track/1VKYq5UFc4Nrgll74HSCnF) | [Angie K](https://open.spotify.com/artist/7tk53T02nvDYOvWz5T9qZL) | [Whiskey & Hemingway](https://open.spotify.com/album/7E81ArgdxRZAfi33W37vds) | 3:29 | 2026-06-26 | 2026-08-15 |
 | [Whiskey and Water](https://open.spotify.com/track/4tDj7Nlfn1OfOFfXpvrm6g) | [Rose Falcon](https://open.spotify.com/artist/3M2ei8oRgZ3TwTo6F6votj) | [Whiskey and Water](https://open.spotify.com/album/7bWBIhSORAl6lwF48LgaaY) | 3:44 | 2025-12-05 | 2026-03-28 |
+| [Whiskey and Wildflowers](https://open.spotify.com/track/3sfVsQMo10uauexb2NjM1p) | [Jay Webb](https://open.spotify.com/artist/74a1KhMBkw4iweAtpbjuHk), [Cloē Hubbard](https://open.spotify.com/artist/0SS4X3G4qpXh0hyIcZFFWS) | [Whiskey and Wildflowers](https://open.spotify.com/album/4WsRYdhcvSjxxfuFSt0FZI) | 2:20 | 2026-12-18 |  |
 | [Whiskey Burns](https://open.spotify.com/track/4TTCNL6pAEpLdtiizilpDp) | [Scoot Teasley](https://open.spotify.com/artist/0E9OojU6St18Zi8hPGD2kJ) | [Whiskey Burns](https://open.spotify.com/album/5DPNJCQXAfsU3APgwbzbJk) | 3:09 | 2025-05-16 | 2025-07-19 |
 | [Whiskey Does](https://open.spotify.com/track/7uTQhDK5TT9hjR2VyOvbPp) | [Jon Langston](https://open.spotify.com/artist/4BANbHDs1IluagTx5eRW2P) | [Whiskey Does](https://open.spotify.com/album/0vGZV8fU55GJlNo29EjReS) | 2:57 | 2023-06-23 | 2023-07-29 |
 | [Whiskey Does](https://open.spotify.com/track/2bF19xlwpmPzrAv7Y8Ql5W) | [Tim Hicks](https://open.spotify.com/artist/05kfnkzu8HdqnCdHHkJeci) | [Whiskey Does](https://open.spotify.com/album/4JKZvwBhJbbKQ38rsBTbA3) | 3:36 | 2022-02-25 | 2022-04-09 |

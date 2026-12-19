@@ -1,12 +1,12 @@
 {
   "description": "All things <a href=\"spotify:genre:0JQ5DAqbMKFCuT8GwyTHgN\">bass</a> \ud83d\ude80\ud83d\ude80 featuring St. Mary",
-  "num_followers": 995986,
+  "num_followers": 996011,
   "original_name": "Bass Arcade",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAChMsTW9TjC3Hf/vzt4Q+ZhxpRb1",
+  "snapshot_id": "AAAAAHGvp2rkTFZySgF80Y+01VNMv+yG",
   "tracks": [
     {
       "added_at": "2026-11-20 05:01:54",
@@ -73,6 +73,26 @@
       "url": "https://open.spotify.com/track/46PQfChsuZZdk4I4BVtUQB"
     },
     {
+      "added_at": "2026-12-18 05:00:59",
+      "album": {
+        "name": "Answer The Phone",
+        "url": "https://open.spotify.com/album/4zjZOHSXulm2RG00vxdUDM"
+      },
+      "artists": [
+        {
+          "name": "BARELY ALIVE",
+          "url": "https://open.spotify.com/artist/5c3akKV3CUqAVOnGZqf4S3"
+        },
+        {
+          "name": "Kill The Noise",
+          "url": "https://open.spotify.com/artist/3qnMl4DHT4gndzFAcG4FlM"
+        }
+      ],
+      "duration_ms": 147428,
+      "name": "Answer The Phone",
+      "url": "https://open.spotify.com/track/39BwEkhGPKmCtJcfBJnKCd"
+    },
+    {
       "added_at": "2026-11-27 05:01:40",
       "album": {
         "name": "Trail Mix EP",
@@ -115,6 +135,22 @@
       "duration_ms": 198857,
       "name": "Throw Sum Mo'",
       "url": "https://open.spotify.com/track/7Kb0qkoko5Yn8s4ZviI1hx"
+    },
+    {
+      "added_at": "2026-12-18 05:00:59",
+      "album": {
+        "name": "BassQuest, Vol. 4",
+        "url": "https://open.spotify.com/album/2v0weHllAGSj6arKRY7Wp7"
+      },
+      "artists": [
+        {
+          "name": "AHEE",
+          "url": "https://open.spotify.com/artist/1gbDc1TANALgP8lLvO5UEf"
+        }
+      ],
+      "duration_ms": 180413,
+      "name": "Universal Love",
+      "url": "https://open.spotify.com/track/6Z2gkXSmxY3RI9P5ua8uYh"
     },
     {
       "added_at": "2026-12-04 05:01:31",
@@ -187,6 +223,22 @@
       "duration_ms": 161142,
       "name": "Middle Of The Night",
       "url": "https://open.spotify.com/track/6bJ4UI9N9An4XJgPw8TRw3"
+    },
+    {
+      "added_at": "2026-12-18 05:00:59",
+      "album": {
+        "name": "Break It Down",
+        "url": "https://open.spotify.com/album/2nZQiAduVr8id7GKqqUiOu"
+      },
+      "artists": [
+        {
+          "name": "Nash Rly",
+          "url": "https://open.spotify.com/artist/0fEqU2Ir4Gh4VpUOhD5GGn"
+        }
+      ],
+      "duration_ms": 177822,
+      "name": "Break It Down",
+      "url": "https://open.spotify.com/track/766KtdDskW9NzrFttWzUXe"
     },
     {
       "added_at": "2026-12-04 05:01:31",
@@ -435,22 +487,6 @@
       "duration_ms": 140571,
       "name": "RECORDS!",
       "url": "https://open.spotify.com/track/63x7dPav3hwcEbSq8HOrJA"
-    },
-    {
-      "added_at": "2026-10-30 04:01:26",
-      "album": {
-        "name": "BassQuest Vol. 3",
-        "url": "https://open.spotify.com/album/6WJQhHQmGnpKOHsR5mothS"
-      },
-      "artists": [
-        {
-          "name": "AHEE",
-          "url": "https://open.spotify.com/artist/1gbDc1TANALgP8lLvO5UEf"
-        }
-      ],
-      "duration_ms": 108169,
-      "name": "Galactic Gas",
-      "url": "https://open.spotify.com/track/4gR5Cn1UOr9wYX2VaRMy4z"
     },
     {
       "added_at": "2026-11-27 05:01:40",
@@ -1669,26 +1705,6 @@
       "url": "https://open.spotify.com/track/0dMhvueZHZdHfJN99uMzcb"
     },
     {
-      "added_at": "2026-08-07 04:02:19",
-      "album": {
-        "name": "WHATEVER HAPPENED TO DUBSTEP",
-        "url": "https://open.spotify.com/album/4D9Yp6XGuC6RO6xwWn58qd"
-      },
-      "artists": [
-        {
-          "name": "BARELY ALIVE",
-          "url": "https://open.spotify.com/artist/5c3akKV3CUqAVOnGZqf4S3"
-        },
-        {
-          "name": "Cyclops",
-          "url": "https://open.spotify.com/artist/1vOTVnnyLvVTeuwrZLghCN"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "WHATEVER HAPPENED TO DUBSTEP",
-      "url": "https://open.spotify.com/track/2emabNibRllH5L6CvwX8tP"
-    },
-    {
       "added_at": "2026-09-18 04:14:57",
       "album": {
         "name": "Fire",
@@ -1911,26 +1927,6 @@
       "duration_ms": 195362,
       "name": "HARD IN DA PAINT",
       "url": "https://open.spotify.com/track/3CL5yUXDzK8YXCdMC8HWhr"
-    },
-    {
-      "added_at": "2025-09-12 04:00:22",
-      "album": {
-        "name": "All The Things She Said (Culture Shock Version)",
-        "url": "https://open.spotify.com/album/4iHVL611SiXiIYtgEJbmRS"
-      },
-      "artists": [
-        {
-          "name": "Culture Shock",
-          "url": "https://open.spotify.com/artist/6lp2VnIRXXpC9Wz7hSX6RE"
-        },
-        {
-          "name": "Sarah de Warren",
-          "url": "https://open.spotify.com/artist/2V431yZGG08uroH2CZAgur"
-        }
-      ],
-      "duration_ms": 158620,
-      "name": "All The Things She Said (Culture Shock Version)",
-      "url": "https://open.spotify.com/track/4hp4cs1fKConq0Cmr4luW9"
     },
     {
       "added_at": "2025-09-05 04:00:28",

@@ -4,7 +4,7 @@
 
 > Hear the unforgettable songs that defined Stranger Things as the series enters its last chapter.
 
-350 songs - 20 hr 31 min
+351 songs - 20 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -166,6 +166,7 @@
 | [It's Just Ice](https://open.spotify.com/track/1gk1v5MUHmsiLUs9zhfcyI) | [Kyle Dixon & Michael Stein](https://open.spotify.com/artist/00oL7zWxmWveTsKF7DnIRd) | [Stranger Things 3 \(Original Score from the Netflix Original Series\)](https://open.spotify.com/album/3qjUxwtbMHsiO0U20ezOjR) | 4:00 | 2023-02-27 |  |
 | [It's Just Ice](https://open.spotify.com/track/4mfLt3g1xUCQx44jzImphW) | [Kyle Dixon & Michael Stein](https://open.spotify.com/artist/00oL7zWxmWveTsKF7DnIRd) | [Stranger Things 3 \(Original Score from the Netflix Original Series\)](https://open.spotify.com/album/3yWXEa4TRUts0oMWjNo2qc) | 4:00 | 2019-07-10 | 2025-12-26 |
 | [Italian gigolo](https://open.spotify.com/track/2rVsrqkjAdxGNXCyhBqUYR) | [Vincenzo Salvia](https://open.spotify.com/artist/0B1OIGHmTqq2gEn4IMaEci) | [B\-side](https://open.spotify.com/album/7dtTKyIndETZViyWdBQQRR) | 3:06 | 2019-07-10 | 2025-12-26 |
+| [Italian gigolo](https://open.spotify.com/track/0uAkCG8Ad68RRy02zbc4ji) | [Vincenzo Salvia](https://open.spotify.com/artist/0B1OIGHmTqq2gEn4IMaEci) | [B\-Side](https://open.spotify.com/album/5hdiNGA5KEGRaeVgMUl3aq) | 3:06 | 2026-12-18 |  |
 | [I’m Not Afraid Anymore](https://open.spotify.com/track/78gR1xRii918rTZUTIDNV3) | [Dan Romer](https://open.spotify.com/artist/5ppJZFMF0gAfrHfZTGuHe4) | [Stranger Things: The Orchestral Cues \(from the Netflix Series\)](https://open.spotify.com/album/1nPJ79NnQlJ0zzMyc7brjr) | 4:18 | 2026-02-09 |  |
 | [Jack Tar's Hornpipe](https://open.spotify.com/track/6tbfEtqhGbGGRLCism9n1L) | [John Leach](https://open.spotify.com/artist/6AezXSEGAwTPfgZv6KPcoq) | [Kpm 1000 Series: Traditional Folk Music of Great Britain and France](https://open.spotify.com/album/5eqYt125fQEO5ePSKUvRiQ) | 1:09 | 2019-07-10 | 2025-12-26 |
 | [Jenny May](https://open.spotify.com/track/4GBOWK3lV5zSVtcgEfTWFT) | [Trader Horne](https://open.spotify.com/artist/3kqRce9Kv4QgTeUaQ9sqYy) | [Morning Way](https://open.spotify.com/album/1wwod56wMvGvc8cmLEZGGo) | 2:26 | 2017-12-20 | 2025-12-26 |

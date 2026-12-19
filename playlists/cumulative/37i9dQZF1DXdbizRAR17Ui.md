@@ -4,7 +4,7 @@
 
 > When the night isn't over just yet.
 
-472 songs - 1 day 7 hr 34 min
+473 songs - 1 day 7 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@
 | [2 Far Gone \- Vocal Mix](https://open.spotify.com/track/52xfLFRofgK561PNQUlUTt) | [Moses Boyd](https://open.spotify.com/artist/1otDUlTEBjcyDQg6CkHRaV), [Katy B](https://open.spotify.com/artist/5EUdiv20t58GCS09VMKk7M) | [2 Far Gone \(Vocal Mix\)](https://open.spotify.com/album/6mNB0bSEqpW8qJiTZtU8B0) | 5:09 | 2021-11-24 | 2022-01-06 |
 | [28 Eyes](https://open.spotify.com/track/6ZiLYTqYr7oT22hrwGzOVM) | [Jasper Tygner](https://open.spotify.com/artist/2D7akgJBXcsp8Y2FKdPJCh), [holybones](https://open.spotify.com/artist/5BrxhXnto2nqDoweFmBnJ0) | [28 Eyes](https://open.spotify.com/album/1803IIMVPWQpD4yc2UG0F0) | 3:46 | 2025-12-12 | 2026-01-31 |
 | [2am](https://open.spotify.com/track/35nrBgPSIQMWvnqelfv2kk) | [Jam City](https://open.spotify.com/artist/4jEa9eTpzzkuDQ9JMr0LT3), [gianna](https://open.spotify.com/artist/4V2V6Rrf5Q3tmL6bj5SI0E) | [2am](https://open.spotify.com/album/7scYvSluq3s6VOoIzmPtQx) | 5:36 | 2026-09-10 | 2026-11-05 |
-| [2Love \(feat\. FAUZIA\)](https://open.spotify.com/track/0aTchi7o5BEChVOmdAHrNW) | [Logic1000](https://open.spotify.com/artist/2EFsfh1zewsSWhDINv7j1I), [FAUZIA](https://open.spotify.com/artist/5a8f6ZZzBZ3lFtv9wQClHl) | [Confirmation!](https://open.spotify.com/album/2eoLkddmrf8ZtNFAhluX0g) | 2:44 | 2026-10-02 |  |
+| [2Love \(feat\. FAUZIA\)](https://open.spotify.com/track/0aTchi7o5BEChVOmdAHrNW) | [Logic1000](https://open.spotify.com/artist/2EFsfh1zewsSWhDINv7j1I), [FAUZIA](https://open.spotify.com/artist/5a8f6ZZzBZ3lFtv9wQClHl) | [Confirmation!](https://open.spotify.com/album/2eoLkddmrf8ZtNFAhluX0g) | 2:44 | 2026-10-02 | 2026-12-19 |
 | [6 De La Mañana](https://open.spotify.com/track/6u2uAR3w98nDi2KBuH4oBo) | [Jimmy Whoo](https://open.spotify.com/artist/526SiOeohcxxzAqB1JCuQb), [A.CHAL](https://open.spotify.com/artist/0pkwrPVI8UyXtPkavyJoZ4) | [6 De La Mañana](https://open.spotify.com/album/1giPJnE8jnkO7qwNmhX01Y) | 2:51 | 2024-01-05 | 2024-05-06 |
 | [8 Hours, Still No Rain](https://open.spotify.com/track/7u3tmftMEaOYqYE6fUnNmX) | [Hosini](https://open.spotify.com/artist/3DQ7WGIfJ4z4aQzNE1bNFF), [Jones Meadow](https://open.spotify.com/artist/3MK71khOrqZwGpyfYzwKXR) | [8 Hours, Still No Rain EP](https://open.spotify.com/album/0BOaheOSk6cpvXPm3spOx0) | 3:02 | 2021-11-24 | 2024-06-07 |
 | [A Brand New Start](https://open.spotify.com/track/6QanbknK7HJMOaUqlNCxhz) | [Ross from Friends](https://open.spotify.com/artist/1Ma3pJzPIrAyYPNRkp3SUF) | [Tread](https://open.spotify.com/album/5wKXfInna4rPKYVhdiSgQA) | 2:35 | 2021-11-24 | 2024-07-05 |
@@ -409,6 +409,7 @@
 | [Summer Long, Now Gone](https://open.spotify.com/track/015yLo8o9clSU9JUeKtedi) | [Third Son](https://open.spotify.com/artist/3V0CkmupRFH97LSOafzfbc) | [20 Days](https://open.spotify.com/album/0sFQ6nwaSm5qUyYHCPfI2Z) | 1:59 | 2022-06-20 | 2022-07-04 |
 | [Sun\_3hd](https://open.spotify.com/track/3SZNh86XYkpDumjfWaV1b0) | [Rein](https://open.spotify.com/artist/5RUjaQZcU0IX0ayjFQrQQt) | [Sun\_3hd](https://open.spotify.com/album/1h9XUarVfrkzHUk350s4K1) | 6:16 | 2021-11-24 | 2022-07-29 |
 | [Sunshine](https://open.spotify.com/track/3c7s8EXeQpSRfy9UtZ6lN5) | [Surya Sen](https://open.spotify.com/artist/4hqsQ13aH4njud9LBg2Qap) | [Sunshine](https://open.spotify.com/album/27WtbsG9A8Rnaru5BG9ew2) | 2:19 | 2024-08-16 | 2025-01-31 |
+| [Super](https://open.spotify.com/track/2uyWkyLX57V6dqKnmzqWmn) | [Lauren Duffus](https://open.spotify.com/artist/0jYQCtRXU4qVKfMjqnn05l) | [Super / Lewisham](https://open.spotify.com/album/3rwZCNZ0Cl4o4wiJaoxbXF) | 4:38 | 2026-11-04 |  |
 | [Swarm](https://open.spotify.com/track/24RVLhKVJv7jivoVTTQhD3) | [Max Cooper](https://open.spotify.com/artist/0WSSKmoRbxqLf3MnXInQ2J) | [Swarm](https://open.spotify.com/album/7lQ7md6HKhxlI9Axyw4d8Y) | 4:28 | 2021-11-24 | 2022-05-31 |
 | [Swim](https://open.spotify.com/track/76jLlcqIuqBv3SXx5fcnfW) | [Henry Green](https://open.spotify.com/artist/0VbDAlm2KUlKI5UhXRBKWp) | [Swim](https://open.spotify.com/album/7tkmjD2hcGbjZvHhpQnLBI) | 4:03 | 2024-06-07 |  |
 | [Swim](https://open.spotify.com/track/7I1e5uMItJ9kiTWFyUayVs) | [Hugo Mari](https://open.spotify.com/artist/6BmSO09b1cngqE8X2SEygU) | [Swim](https://open.spotify.com/album/1DEJoLpHJgQrKW4g6OtNSp) | 4:12 | 2021-11-24 | 2022-01-08 |

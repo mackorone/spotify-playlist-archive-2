@@ -4,7 +4,7 @@
 
 > 한국 R&B\. New & fresh K\-R&B\. \(Cover: Chan\)
 
-699 songs - 1 day 13 hr 21 min
+700 songs - 1 day 13 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -41,6 +41,7 @@
 | [All About You](https://open.spotify.com/track/4BPHgRFpbYJZhYLp5161Qi) | [KATIE](https://open.spotify.com/artist/2nDC4PH8XE1gHeeAxVLXRO) | [ADAMAS, Pt\. 5 \(Original Television Soundtrack\)](https://open.spotify.com/album/1MkWm3teh6zqfBVkpPUaji) | 4:17 | 2022-09-05 | 2022-12-16 |
 | [All of Me \(feat\. Kelsey Kuan\)](https://open.spotify.com/track/4X4W051XN4gViiCy6rlIy1) | [Dept](https://open.spotify.com/artist/48JtfAggQQpfUXQNxkGm5U), [Kelsey Kuan](https://open.spotify.com/artist/4aWzckAj2ZOeSBbLyYXtR9) | [Dawn](https://open.spotify.com/album/08TpxyrRBMTmC3NT9TVwY8) | 3:02 | 2022-05-28 | 2022-07-08 |
 | [ALMOND JOY](https://open.spotify.com/track/4JBWIzJG9Y37GtP7Pi11bF) | [Yel](https://open.spotify.com/artist/6vz9KUVgEo1gXIobqiwJ15) | [PRAISE](https://open.spotify.com/album/2aG8BXFCuU5r6ys9aL8DLm) | 2:42 | 2026-10-15 |  |
+| [alone](https://open.spotify.com/track/13YZ75tXKKHlGE2agXsTdN) | [R3D](https://open.spotify.com/artist/7cVHBnRZvI2TQCzUV56LhD) | [REDLIST](https://open.spotify.com/album/6pKpWAecZqc76IopHXd8MA) | 3:00 | 2026-12-18 |  |
 | [Alone \(Feat\. GSoul\)](https://open.spotify.com/track/0TXGMVMHbmV8oHgayKayHs) | [JUNGKEY](https://open.spotify.com/artist/6fTEkjuuZ3hH6fdeBxxbA2), [GSoul](https://open.spotify.com/artist/4oEXworvhegyK83rZwVyWL) | [look](https://open.spotify.com/album/0i1vQkPkubyuGSdSGH3zdV) | 4:14 | 2022-05-28 | 2022-06-10 |
 | [Alone Again \(feat\. THAMA\)](https://open.spotify.com/track/1BrauT7ZpUxrqrOJSUgiFb) | [Moon Sujin](https://open.spotify.com/artist/36MQil20hjOpG5f52NQ4du), [THAMA](https://open.spotify.com/artist/1Ktiv08TbBy195pQUH8Qld) | [Alone Again \(feat\. THAMA\)](https://open.spotify.com/album/01gJ7173tqD41Hn1NSRXjw) | 2:45 | 2024-12-18 | 2025-04-18 |
 | [and you \(Feat\. ZICO\)](https://open.spotify.com/track/5r3VFyq4KrdCeRNUDtGfJq) | [MEENOI](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH), [ZICO](https://open.spotify.com/artist/4XpUIb8uuNlIWVKmgKZXC0) | [and you](https://open.spotify.com/album/09eU8fwmDGBQg264AnjTS3) | 3:24 | 2023-11-10 | 2024-04-05 |
@@ -413,7 +414,7 @@
 | [Mother](https://open.spotify.com/track/0md3x2yZXAkXeK3Pw7Sgfh) | [HEIZE](https://open.spotify.com/artist/5dCvSnVduaFleCnyy98JMo) | [Mother](https://open.spotify.com/album/43g68A9Q4Xltflzp3XwfLQ) | 2:56 | 2022-05-28 | 2022-07-05 |
 | [MUSIC \(Feat\. LEE CHANHYUK\)](https://open.spotify.com/track/3SYveDpgawfdQtiMDlm4gi) | [BIG Naughty](https://open.spotify.com/artist/7cEaNXXTHx3LokbjUUyHal), [LEE CHANHYUK](https://open.spotify.com/artist/4RkTSLr5Qf79FfUkeaDKbl) | [MUSIC](https://open.spotify.com/album/1dWHATlZ1wxvpTwCUV0TR0) | 2:39 | 2025-06-20 | 2025-11-26 |
 | [MY BAD](https://open.spotify.com/track/1Fp1aWRIK78nrKN3femdpi) | [JAEHA](https://open.spotify.com/artist/4CF0QZtzsHDYdTHqipMGdh) | [I LOVE YOU, MY BAD](https://open.spotify.com/album/7eQwYtraQhqcKqMWPH9fD3) | 2:52 | 2025-09-01 | 2026-03-20 |
-| [My Gravity](https://open.spotify.com/track/57B0qkzXUntlW1LiCAayBL) | [Seori](https://open.spotify.com/artist/2bWTIIQP9zaVc55RaMGu7e), [Kim Jong Wan of NELL](https://open.spotify.com/artist/7ksQJtsXSRSrI5306UwIgH) | [My Gravity](https://open.spotify.com/album/10wM1ZrpvmMAnXxrVfkc1d) | 3:41 | 2026-06-11 |  |
+| [My Gravity](https://open.spotify.com/track/57B0qkzXUntlW1LiCAayBL) | [Seori](https://open.spotify.com/artist/2bWTIIQP9zaVc55RaMGu7e), [Kim Jong Wan of NELL](https://open.spotify.com/artist/7ksQJtsXSRSrI5306UwIgH) | [My Gravity](https://open.spotify.com/album/10wM1ZrpvmMAnXxrVfkc1d) | 3:41 | 2026-06-11 | 2026-12-19 |
 | [My Home](https://open.spotify.com/track/4d3y4RHBHrQGZcoTAHsfcT) | [Jimmy Brown](https://open.spotify.com/artist/5YPCpDIPOY4WqY9Bqdw4Uc) | [My Home](https://open.spotify.com/album/0HozvH2bWEQSkUXVZ0yuKL) | 3:36 | 2025-05-13 | 2025-09-02 |
 | [MY LOVE \(feat\. RAVI\)](https://open.spotify.com/track/7cbKVbe8nbPj0qtpkguN3N) | [Seo In Guk](https://open.spotify.com/artist/433F0GjVZRnsjP8ztGEso1), [RAVI](https://open.spotify.com/artist/42xj5mBLvrFdW6tYns6mxs) | [LOVE&LOVE](https://open.spotify.com/album/1PYXDudDPVlluVB6sv0aY8) | 3:25 | 2022-06-14 | 2022-10-05 |
 | [My Memory](https://open.spotify.com/track/6pSNLABOjuqymQSkfyXuGt) | [Hawoong](https://open.spotify.com/artist/57saO8Z8WQgBNCfhRc1i3G) | [My Memory](https://open.spotify.com/album/22osHqy2luFmK18jEc39MZ) | 3:28 | 2025-04-18 | 2025-08-06 |

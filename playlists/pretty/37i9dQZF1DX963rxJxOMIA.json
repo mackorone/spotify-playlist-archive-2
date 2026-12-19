@@ -1,12 +1,12 @@
 {
   "description": "Fino y elegante como K\u00f8ddy G y Ryan Castro. ",
-  "num_followers": 225293,
+  "num_followers": 225360,
   "original_name": "FINO",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHGOhi7gsU0hMsmMw9He6KUgOCq6",
+  "snapshot_id": "AAAAAMAflcg+9j63Sgh68I84/xxPO5vT",
   "tracks": [
     {
       "added_at": "2026-12-04 04:59:27",
@@ -199,6 +199,22 @@
       "duration_ms": 138976,
       "name": "Bachateo",
       "url": "https://open.spotify.com/track/2uxr0pjA4XuAhprkOqPyNe"
+    },
+    {
+      "added_at": "2026-12-18 04:59:22",
+      "album": {
+        "name": "CHIKITITA",
+        "url": "https://open.spotify.com/album/5loSFMvlahXOjmso009Bnb"
+      },
+      "artists": [
+        {
+          "name": "Koora",
+          "url": "https://open.spotify.com/artist/3mWID7rld1CKPADQLJnqQI"
+        }
+      ],
+      "duration_ms": 130000,
+      "name": "CHIKITITA",
+      "url": "https://open.spotify.com/track/1D6ZvB1xDNOmSiYKHLpSTH"
     },
     {
       "added_at": "2026-11-06 04:59:37",

@@ -41768,14 +41768,6 @@
         {
           "name": "G\u00e4by",
           "url": "https://open.spotify.com/artist/0hGY9ECI7udzvzgrP8yVK3"
-        },
-        {
-          "name": "Rahman Jago",
-          "url": "https://open.spotify.com/artist/65ekBj6zdws3gFRSYH7yNS"
-        },
-        {
-          "name": "King Dr. Saheed Osupa",
-          "url": "https://open.spotify.com/artist/44bzPvFDA5djUYE6cvumyu"
         }
       ],
       "date_added": "2026-12-18",
@@ -90419,6 +90411,24 @@
     },
     {
       "album": {
+        "name": "CHRISTO DISCO (Deluxe)",
+        "url": "https://open.spotify.com/album/0G4FTW0V8k9HQDR5F17ViV"
+      },
+      "artists": [
+        {
+          "name": "AratheJay",
+          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185793,
+      "name": "Mighty Defender",
+      "url": "https://open.spotify.com/track/7JfAnCSbINnSfR8TZ171O2"
+    },
+    {
+      "album": {
         "name": "Mignon Gar\u00e7on",
         "url": "https://open.spotify.com/album/1WIiGoSuSliouuJevYqviW"
       },
@@ -96750,24 +96760,6 @@
       "duration_ms": 190588,
       "name": "N-POP",
       "url": "https://open.spotify.com/track/3SFfNOLAJmnEmsEPncJvkP"
-    },
-    {
-      "album": {
-        "name": "Na Mare Ka",
-        "url": "https://open.spotify.com/album/1y9ddCTxluJgvNnH8BP59q"
-      },
-      "artists": [
-        {
-          "name": "King Paluta",
-          "url": "https://open.spotify.com/artist/7b6IvXftHBf6fYfFRsEhQT"
-        }
-      ],
-      "date_added": "2026-12-18",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 199846,
-      "name": "Na Mare Ka",
-      "url": "https://open.spotify.com/track/6rWxZHWIwUiSXjqnzm9Z4O"
     },
     {
       "album": {
@@ -109868,6 +109860,24 @@
       "duration_ms": 200412,
       "name": "Out Again (feat. Ywaya Tajiri)",
       "url": "https://open.spotify.com/track/1EKgYuXgBxVGV6Abke8UcF"
+    },
+    {
+      "album": {
+        "name": "Out here Chilling",
+        "url": "https://open.spotify.com/album/1y9ddCTxluJgvNnH8BP59q"
+      },
+      "artists": [
+        {
+          "name": "King Paluta",
+          "url": "https://open.spotify.com/artist/7b6IvXftHBf6fYfFRsEhQT"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173165,
+      "name": "Out here Chilling",
+      "url": "https://open.spotify.com/track/6rWxZHWIwUiSXjqnzm9Z4O"
     },
     {
       "album": {
@@ -140901,6 +140911,28 @@
     },
     {
       "album": {
+        "name": "Girl from Ghana",
+        "url": "https://open.spotify.com/album/2iID6SYwJmkymfl54TT0tr"
+      },
+      "artists": [
+        {
+          "name": "Wendy Shay",
+          "url": "https://open.spotify.com/artist/5yrRN6GxtTSHbcw7qxPg4S"
+        },
+        {
+          "name": "KiDi",
+          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "Temperature",
+      "url": "https://open.spotify.com/track/4QrL59oGdBsoc1G5kHYYmh"
+    },
+    {
+      "album": {
         "name": "Temperature (E Dey Hot)",
         "url": "https://open.spotify.com/album/1rsNVVWjJEUf6CPEggHgDv"
       },
@@ -146912,42 +146944,6 @@
       "duration_ms": 0,
       "name": "Track 1",
       "url": "https://open.spotify.com/track/61j282lTW0Q2F2Zl7MDQZ9"
-    },
-    {
-      "album": {
-        "name": "Girl from Ghana",
-        "url": "https://open.spotify.com/album/2iID6SYwJmkymfl54TT0tr"
-      },
-      "artists": [
-        {
-          "name": "Wendy Shay",
-          "url": "https://open.spotify.com/artist/5yrRN6GxtTSHbcw7qxPg4S"
-        }
-      ],
-      "date_added": "2026-12-18",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 2",
-      "url": "https://open.spotify.com/track/4QrL59oGdBsoc1G5kHYYmh"
-    },
-    {
-      "album": {
-        "name": "CHRISTO DISCO (Deluxe)",
-        "url": "https://open.spotify.com/album/0G4FTW0V8k9HQDR5F17ViV"
-      },
-      "artists": [
-        {
-          "name": "AratheJay",
-          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
-        }
-      ],
-      "date_added": "2026-12-18",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 9",
-      "url": "https://open.spotify.com/track/7JfAnCSbINnSfR8TZ171O2"
     },
     {
       "album": {

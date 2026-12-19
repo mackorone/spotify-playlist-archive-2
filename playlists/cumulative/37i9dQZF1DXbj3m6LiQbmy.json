@@ -1771,6 +1771,24 @@
     },
     {
       "album": {
+        "name": "CONTIGO",
+        "url": "https://open.spotify.com/album/0fWikJKxAToxzadikrTHzg"
+      },
+      "artists": [
+        {
+          "name": "STE",
+          "url": "https://open.spotify.com/artist/16i7FBlZiqIoL0E5NzzLWz"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170163,
+      "name": "CONTIGO",
+      "url": "https://open.spotify.com/track/2uGwUdGJ0FDOuScyEhyFcw"
+    },
+    {
+      "album": {
         "name": "Confident",
         "url": "https://open.spotify.com/album/56yYgfX6M5FlpETfyZSHkn"
       },
@@ -2420,7 +2438,7 @@
       ],
       "date_added": "2024-03-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 123268,
       "name": "Elevator",
       "url": "https://open.spotify.com/track/6fDRfO9Llh64gJSPDgiig0"
@@ -3035,6 +3053,24 @@
     },
     {
       "album": {
+        "name": "Getsemani",
+        "url": "https://open.spotify.com/album/0jDD5rVtmVONy3avJPJxUD"
+      },
+      "artists": [
+        {
+          "name": "Santissima Benedetta",
+          "url": "https://open.spotify.com/artist/5kK3KxEx5q4JAIbQbSTsHW"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183829,
+      "name": "Getsemani",
+      "url": "https://open.spotify.com/track/3cC5y5RIO9mIBQcsoF2eCA"
+    },
+    {
+      "album": {
         "name": "Giovanna Hardcore (P:Gold Remix by Obi Baby & Lorenzo Lsp)",
         "url": "https://open.spotify.com/album/6Yu9S6msBjiFwLOKKFqBef"
       },
@@ -3249,6 +3285,28 @@
     },
     {
       "album": {
+        "name": "HISTORY",
+        "url": "https://open.spotify.com/album/3UXLBqcmeadho9ewOdbwwn"
+      },
+      "artists": [
+        {
+          "name": "Andrea Di Giovanni",
+          "url": "https://open.spotify.com/artist/6LgSivOZVfHs4mY4TYobQa"
+        },
+        {
+          "name": "Tiiva",
+          "url": "https://open.spotify.com/artist/7xPH48skEkdWGdzNzZwVKF"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144705,
+      "name": "HISTORY",
+      "url": "https://open.spotify.com/track/7I4IHmxQRONtR34JQF5Pae"
+    },
+    {
+      "album": {
         "name": "HIT PER LA FASHION WEEK",
         "url": "https://open.spotify.com/album/1ljmpgng7xmdsdspXSftDW"
       },
@@ -3412,7 +3470,7 @@
       ],
       "date_added": "2024-03-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 215789,
       "name": "I Missed You Too",
       "url": "https://open.spotify.com/track/4o2c5swMPdirnnahplyswy"
@@ -6271,6 +6329,24 @@
     },
     {
       "album": {
+        "name": "sacrificio",
+        "url": "https://open.spotify.com/album/6FfK4r1cRGXUnSV0YakQud"
+      },
+      "artists": [
+        {
+          "name": "Alec Temple",
+          "url": "https://open.spotify.com/artist/0vRy2jN13Cf9RzO9yt5p4k"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174857,
+      "name": "sacrificio",
+      "url": "https://open.spotify.com/track/7cn5G4EMKIFdiOQv81IO0b"
+    },
+    {
+      "album": {
         "name": "SAD GIRLZ LUV MONEY Remix (feat. Kali Uchis and Moliy)",
         "url": "https://open.spotify.com/album/4lYcrnwCwPmh63E03VyAv2"
       },
@@ -7208,7 +7284,7 @@
       ],
       "date_added": "2024-02-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 160746,
       "name": "Te e Me",
       "url": "https://open.spotify.com/track/6koVfWb4Vl7FxQY3SLEPlA"

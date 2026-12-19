@@ -4,7 +4,7 @@
 
 > Your guide to R&B in Canada, with Pino from Ajax, ON.
 
-1,852 songs - 4 day 0 hr 5 min
+1,853 songs - 4 day 0 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1362,6 +1362,7 @@
 | [Running Loose](https://open.spotify.com/track/7gIsweU9wPiX525caZVglz) | [Kubla](https://open.spotify.com/artist/7KgcPkeaO1Rpa4MFl2sLOm) | [Running Loose](https://open.spotify.com/album/4GOqt9sG3DojO5Zgv3x3uH) | 4:20 | 2023-02-03 | 2023-04-15 |
 | [Running Out](https://open.spotify.com/track/1pI9fT4KIqDMP3yAUzX1Rp) | [Maz B](https://open.spotify.com/artist/7dmwSItAEr4EhkUH5C9aXH) | [Running Out](https://open.spotify.com/album/17tPnUBoBHno1o79HnW3Cx) | 2:07 | 2026-05-01 | 2026-09-12 |
 | [S'CAPTER](https://open.spotify.com/track/4sXlVea4xm9kfDZkxzOPjq) | [MADRiiNA](https://open.spotify.com/artist/71hlGt1GyQq0HOXC12ZGQ7) | [S'CAPTER](https://open.spotify.com/album/0Qxi8CZ2UYRMmuV5bGcUcT) | 3:07 | 2024-07-26 | 2024-10-12 |
+| [s.a.d](https://open.spotify.com/track/32i8EkyJHHdm4ANcE4jVwj) | [Haley Smalls](https://open.spotify.com/artist/5uTsMjH1CdE81ncmOnE4WY) | [STUPID AND DUMB](https://open.spotify.com/album/7CPDw9Sml8oum3iqq8OjFT) | 3:18 | 2026-12-18 |  |
 | [S.A.H](https://open.spotify.com/track/5LmFUIauD945qiisprGagf) | [Kalisway](https://open.spotify.com/artist/36w05i5hz4ktQ9sWnmKgtK) | [S.A.H \(SIDE A\_SIDE B\)](https://open.spotify.com/album/7sIbbNmqrbO3eCpP3Oz8AM) | 2:54 | 2026-02-13 | 2026-02-21 |
 | [Sacrifice](https://open.spotify.com/track/0ebZQ0Oz7FToua8ydU92CW) | [Chxrry22](https://open.spotify.com/artist/0SVd0yQpJ6xcZ3vTKXUaro) | [Sacrifice](https://open.spotify.com/album/31igSerGxvettqWnhH0IsC) | 4:15 | 2022-11-18 | 2023-01-06 |
 | [SAD GIRL DISCO](https://open.spotify.com/track/24dJ7fDXFjBjoTKAICL8vU) | [Mopao Mumu](https://open.spotify.com/artist/2FGcCdhsLNAlPS1pCpBFf3) | [COLLIDE](https://open.spotify.com/album/4HC7EHKHEMR4iT0sTt6hNr) | 2:52 | 2025-09-12 | 2025-10-05 |
@@ -1550,7 +1551,7 @@
 | [STRICTLY FOR MY SHORTY](https://open.spotify.com/track/6ozfsoNlcP11SqY4tEVtl8) | [RUSSELL!](https://open.spotify.com/artist/1cEcF3RdBDSBjhF5Udcmdb) | [DEARLY LOVED: EL CARIÑO \(Deluxe\)](https://open.spotify.com/album/1tN3mEL5qYKT3mh2WW2Tpw) | 2:01 | 2024-10-04 | 2024-11-16 |
 | [Stronger Than You Know](https://open.spotify.com/track/566iyMrmzbowNCMDO0eOO3) | [Tasha Angela](https://open.spotify.com/artist/55icKM7WkjXWnyfvCTlqbk) | [Stronger Than You Know](https://open.spotify.com/album/5xGwWSDZVRk6KAAntKONuX) | 3:36 | 2023-02-10 | 2023-06-10 |
 | [Stuck On You](https://open.spotify.com/track/1HeMmzT6i53MTYFiMODEBD) | [Alice Aera](https://open.spotify.com/artist/1r6ajY5Cgb1Rhl88UWG4B7) | [Stuck On You](https://open.spotify.com/album/2q3cWrPl7r6ClccTNJwTeE) | 3:10 | 2023-05-12 | 2023-10-07 |
-| [stuck on you](https://open.spotify.com/track/6lXNwoh8R2mD0JqM3FxQGI) | [Haley Smalls](https://open.spotify.com/artist/5uTsMjH1CdE81ncmOnE4WY) | [stuck on you](https://open.spotify.com/album/75f2nccIOr4rx0ohMRTERL) | 3:27 | 2026-11-20 |  |
+| [stuck on you](https://open.spotify.com/track/6lXNwoh8R2mD0JqM3FxQGI) | [Haley Smalls](https://open.spotify.com/artist/5uTsMjH1CdE81ncmOnE4WY) | [stuck on you](https://open.spotify.com/album/75f2nccIOr4rx0ohMRTERL) | 3:27 | 2026-11-20 | 2026-12-19 |
 | [STW](https://open.spotify.com/track/0JyuTdkZdx0uUUS2a0A8O5) | [Gordon](https://open.spotify.com/artist/67YpieTZ3kCV2MjVCYGE6g) | [Unconditional](https://open.spotify.com/album/0q3zbKFteQq0ALLU97dZeT) | 1:51 | 2026-05-15 | 2026-09-19 |
 | [sub me in \(feat\. Maurice Moore\)](https://open.spotify.com/track/66m6XgZHQfVrrXVfdVOHKG) | [Dylan Reese](https://open.spotify.com/artist/6m3JhzmHaGOTO2XKns88fy), [Maurice Moore](https://open.spotify.com/artist/2r3A0lVppaYaTz2ttY1Jws) | [sub me in \(feat\. Maurice Moore\)](https://open.spotify.com/album/7KgCXOGLEYj6Hd8tDZSBoK) | 3:10 | 2022-10-14 | 2023-02-18 |
 | [Sublimation](https://open.spotify.com/track/3ovzms5fWVT3cayO5fGZN4) | [Legendes Industries](https://open.spotify.com/artist/0DJutzzjro4AISmIYnzQKZ), [Anaïs Cardot](https://open.spotify.com/artist/4Y8Fqly07jv3GLevDRv4qU) | [Sublimation](https://open.spotify.com/album/6dA3Y7WIjixKFCqflFgkFk) | 2:54 | 2024-10-25 | 2024-11-23 |

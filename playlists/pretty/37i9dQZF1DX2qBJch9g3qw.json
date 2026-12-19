@@ -1,6 +1,6 @@
 {
   "description": "lost in a haze",
-  "num_followers": 179218,
+  "num_followers": 179217,
   "original_name": "dazed",
   "owner": {
     "name": "Spotify",
@@ -975,6 +975,22 @@
     {
       "added_at": "2025-11-13 16:46:16",
       "album": {
+        "name": "For All We Know",
+        "url": "https://open.spotify.com/album/2BmceJHiy9RTyvaB1IU0P6"
+      },
+      "artists": [
+        {
+          "name": "Nao",
+          "url": "https://open.spotify.com/artist/7aFTOGFDEqDtJUCziLVsVC"
+        }
+      ],
+      "duration_ms": 246640,
+      "name": "In the Morning",
+      "url": "https://open.spotify.com/track/3pRyeZCIGdaO84RSBj9Bj7"
+    },
+    {
+      "added_at": "2025-11-13 16:46:16",
+      "album": {
         "name": "Chaos Is Her Name",
         "url": "https://open.spotify.com/album/4ByQRQAS26m9GMvdcmall1"
       },
@@ -995,22 +1011,6 @@
       "duration_ms": 253012,
       "name": "Sleepless",
       "url": "https://open.spotify.com/track/3CKDp64bfqvd0YniAuTUoj"
-    },
-    {
-      "added_at": "2025-11-13 16:46:16",
-      "album": {
-        "name": "For All We Know",
-        "url": "https://open.spotify.com/album/2BmceJHiy9RTyvaB1IU0P6"
-      },
-      "artists": [
-        {
-          "name": "Nao",
-          "url": "https://open.spotify.com/artist/7aFTOGFDEqDtJUCziLVsVC"
-        }
-      ],
-      "duration_ms": 246640,
-      "name": "In the Morning",
-      "url": "https://open.spotify.com/track/3pRyeZCIGdaO84RSBj9Bj7"
     },
     {
       "added_at": "2025-11-13 16:46:16",

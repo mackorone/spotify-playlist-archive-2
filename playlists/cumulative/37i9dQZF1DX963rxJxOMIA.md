@@ -4,7 +4,7 @@
 
 > Fino y elegante como Køddy G y Ryan Castro.
 
-516 songs - 1 day 3 hr 4 min
+517 songs - 1 day 3 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -80,6 +80,7 @@
 | [Chichi Pana](https://open.spotify.com/track/0Lqxq5eO2zfQJadlzh89YM) | [Maldy](https://open.spotify.com/artist/4IndUOBCZYZg61557iq2A9), [Ryan Castro](https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz) | [Chichi Pana](https://open.spotify.com/album/7aLKhm7x1iCzRyHqyqCVdK) | 3:01 | 2024-01-26 | 2026-06-19 |
 | [Chicokis](https://open.spotify.com/track/0B4pPvg3BkxwfqleM2ZSWM) | [Nicky Jam](https://open.spotify.com/artist/1SupJlEpv7RS2tPNRaHViT), [Ryan Castro](https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz) | [Chicokis](https://open.spotify.com/album/7nwpYVW58MD6SmbW8beX7s) | 3:05 | 2024-06-14 | 2024-07-27 |
 | [CHICOKIS](https://open.spotify.com/track/3hcmAfl9p2yweLkwVkcleV) | [Nicky Jam](https://open.spotify.com/artist/1SupJlEpv7RS2tPNRaHViT), [Ryan Castro](https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz) | [CHICOKIS](https://open.spotify.com/album/4wMrIc506ApUxxIHjMS5aZ) | 3:05 | 2026-05-29 | 2026-06-19 |
+| [CHIKITITA](https://open.spotify.com/track/1D6ZvB1xDNOmSiYKHLpSTH) | [Koora](https://open.spotify.com/artist/3mWID7rld1CKPADQLJnqQI) | [CHIKITITA](https://open.spotify.com/album/5loSFMvlahXOjmso009Bnb) | 2:10 | 2026-12-18 |  |
 | [Chimbiando](https://open.spotify.com/track/2JuzL1lCVol7VJaKn8WnCn) | [El Clooy](https://open.spotify.com/artist/2iBSDwlk9bvp1aKT4ubGoC) | [Chimbiando](https://open.spotify.com/album/7crWoBYWALhKVmqFF3Bx22) | 2:37 | 2023-10-20 | 2023-11-25 |
 | [Chingar \(Remix\)](https://open.spotify.com/track/3yPV7Z22Hf1Zsw8wkpExCc) | [Philip Ariaz](https://open.spotify.com/artist/0OJB7a56o2eMyB6hOmv6vC), [El Clooy](https://open.spotify.com/artist/2iBSDwlk9bvp1aKT4ubGoC) | [Chingar \(Remix\)](https://open.spotify.com/album/1JVd3rY42r8rDAZb4X6Pq5) | 3:07 | 2023-02-02 | 2023-03-10 |
 | [Chiruza](https://open.spotify.com/track/4EWVEbbiVXuOljV0CFfDJP) | [GeezyDee](https://open.spotify.com/artist/6LGGOg5XbaaB5cBo7HR61a), [Topboy TGR](https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei) | [Chiruza](https://open.spotify.com/album/337NlF1ItBzcf05f1ynkpK) | 2:50 | 2026-11-13 | 2026-12-04 |

@@ -10649,6 +10649,24 @@
     },
     {
       "album": {
+        "name": "In My Head",
+        "url": "https://open.spotify.com/album/7kozIOp87C4ionWOMULhyW"
+      },
+      "artists": [
+        {
+          "name": "MAG",
+          "url": "https://open.spotify.com/artist/2sQ9kBVar16Vw0VIKhksDm"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 324000,
+      "name": "In My Head",
+      "url": "https://open.spotify.com/track/5xbbIA7OVlLJh69NKUTXgH"
+    },
+    {
+      "album": {
         "name": "In My Mind",
         "url": "https://open.spotify.com/album/4wzWrWfeDDpklQSvyH9oqK"
       },
@@ -20823,6 +20841,46 @@
     },
     {
       "album": {
+        "name": "Street Knowledge",
+        "url": "https://open.spotify.com/album/1zj9Is5YNVgVOOLGwxtWQ6"
+      },
+      "artists": [
+        {
+          "name": "Max Kilian",
+          "url": "https://open.spotify.com/artist/7i9LZ5LaSzbGqkeInRYNK0"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152307,
+      "name": "Street Knowledge",
+      "url": "https://open.spotify.com/track/3paS33mj0qTlRJf4NA4ub4"
+    },
+    {
+      "album": {
+        "name": "Street Player (ESSED Remix)",
+        "url": "https://open.spotify.com/album/1nyaQDHz8seHXQS5bmdZ4L"
+      },
+      "artists": [
+        {
+          "name": "Chicago",
+          "url": "https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0"
+        },
+        {
+          "name": "ESSED",
+          "url": "https://open.spotify.com/artist/2OIFoELOhUQ0FJF4H2Qrlo"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145847,
+      "name": "Street Player (ESSED Remix)",
+      "url": "https://open.spotify.com/track/3iTscwYvHnJCQIMsbI1OQP"
+    },
+    {
+      "album": {
         "name": "STRESS (Andry J Remix)",
         "url": "https://open.spotify.com/album/2m4fi5kR9BNloNaIS0hkeF"
       },
@@ -22786,6 +22844,28 @@
       "duration_ms": 170880,
       "name": "The Way You Move",
       "url": "https://open.spotify.com/track/4UrSEYzI7NB1OuHtcXAS6K"
+    },
+    {
+      "album": {
+        "name": "Therapy",
+        "url": "https://open.spotify.com/album/2BcEGmt2oWew6cRKlbwuUH"
+      },
+      "artists": [
+        {
+          "name": "SILAS",
+          "url": "https://open.spotify.com/artist/3xoTekzbrQOmLWafyKlS32"
+        },
+        {
+          "name": "VNES",
+          "url": "https://open.spotify.com/artist/6q18QeBgyUKmb5am0dj8ql"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193672,
+      "name": "Therapy",
+      "url": "https://open.spotify.com/track/6p3Dcr7Zo9ra728hNlsni4"
     },
     {
       "album": {

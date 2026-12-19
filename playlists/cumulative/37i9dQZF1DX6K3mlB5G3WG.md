@@ -4,7 +4,7 @@
 
 > The Kolors in cover  + le migliori nuove uscite 🇮🇹 e 🌎!
 
-4,202 songs - 9 day 1 hr 16 min
+4,202 songs - 9 day 1 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2151,6 +2151,7 @@
 | [L’AMMOR](https://open.spotify.com/track/6nPe7QOainnAHCOKD4WTXd) | [TonyPitony](https://open.spotify.com/artist/07yfI2D37Ir0pGQ8huDd4j), [Tommy Cash](https://open.spotify.com/artist/44XzG6GoJZNtkIGW19hsUK) | [L’AMMOR](https://open.spotify.com/album/6V3t2Cd8jbqpc5PUX4p5zB) | 2:15 | 2026-04-16 | 2026-05-08 |
 | [L’amore capita](https://open.spotify.com/track/4oArbBGpMUZOyJQF1Oh5TR) | [Niccolò Fabi](https://open.spotify.com/artist/2pboyZFylWoAL86o6E1gDo) | [L'amore capita](https://open.spotify.com/album/25v4QJR8Jh1U4sEDgW13TF) | 6:11 | 2025-05-15 | 2025-06-06 |
 | [L’ANTIDOTO](https://open.spotify.com/track/3LoF82vdIovbNRhhye7MVu) | [Mida](https://open.spotify.com/artist/2Pr26KMbfrX8zb8Vk6jFHe) | [L’ANTIDOTO](https://open.spotify.com/album/7kcfPADNgBevXaUV3H9u4Q) | 2:28 | 2025-03-20 | 2025-04-18 |
+| [l’immenso](https://open.spotify.com/track/4YyonqRt0L5lGuEa6uzJLs) | [Sierra](https://open.spotify.com/artist/5LxvWvFRXBDQBVI9LwwmVp) | [INTIFADA](https://open.spotify.com/album/7IPf8Mge6gobVEvuD7emm0) | 2:52 | 2026-12-17 |  |
 | [L’ULTIMO BALLO](https://open.spotify.com/track/3uzoJDU3aIn1jxe8ZZSOCq) | [Luk3](https://open.spotify.com/artist/0whO28HUyJLt9F0bLNzqU1) | [L’ULTIMO BALLO](https://open.spotify.com/album/55H2h4lHwyusVP4qaU4qRm) | 2:50 | 2025-10-02 | 2025-10-24 |
 | [M'AMA NON M'AMA](https://open.spotify.com/track/62Fhtd4RS4ZJFeuIflGKyg) | [Madame](https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3) | [M'AMA NON M'AMA](https://open.spotify.com/album/3AtmmwCyWNlimeMrEC8rq7) | 2:32 | 2026-06-18 | 2026-08-28 |
 | [Ma Bella](https://open.spotify.com/track/34KVzhprgWGL6YcOV2ZlnT) | [Jul](https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy), [MC Menor JP](https://open.spotify.com/artist/7mnSf7ctK2nPCEI781P1wU), [The Ironix](https://open.spotify.com/artist/47PlThLkeouzT58n1Urjdm) | [Ma Bella](https://open.spotify.com/album/1yj73JbxUMPylKfek1w5H0) | 2:35 | 2025-09-04 | 2025-10-04 |
@@ -3805,7 +3806,6 @@
 | [TRA LE LUNE E LE DUNE](https://open.spotify.com/track/1SjWttp0uxEZFDjfVpTdN0) | [Giorgia](https://open.spotify.com/artist/0gm1lHoOXAdy5OB4AwFYRr) | [G](https://open.spotify.com/album/5gvYcdf39vRCCPGBuh72VG) | 3:06 | 2025-11-06 | 2025-11-28 |
 | [Tra le mani un cuore](https://open.spotify.com/track/1Xx6THZu4z3IoKFZhLHz1y) | [Massimo Ranieri](https://open.spotify.com/artist/1VZvpyWFZWk1GitulKUo3d) | [Tra le mani un cuore](https://open.spotify.com/album/5kBEwe5XOm8c3wP8voJltU) | 3:15 | 2025-02-12 | 2025-03-07 |
 | [Tra le onde](https://open.spotify.com/track/4TfxicRtSNQwfdWPSZ7JQc) | [Il Volo](https://open.spotify.com/artist/0dE9ooTNz8iEKIKItRI66t) | [Tra le onde](https://open.spotify.com/album/3lAn7sXbnuxqnjzaUTU1w1) | 3:06 | 2024-12-05 | 2025-01-10 |
-| [Track 1](https://open.spotify.com/track/4YyonqRt0L5lGuEa6uzJLs) | [Sierra](https://open.spotify.com/artist/5LxvWvFRXBDQBVI9LwwmVp) | [INTIFADA](https://open.spotify.com/album/7IPf8Mge6gobVEvuD7emm0) | 0:00 | 2026-12-17 |  |
 | [Track and Field](https://open.spotify.com/track/49pUZuG2dMJATu4Hc82QyE) | [JJerome87](https://open.spotify.com/artist/2UzQILybhlgKlKSiBikOio), [alt\-J](https://open.spotify.com/artist/3XHO7cRUPCLOr6jwp8vsx5) | [Track and Field](https://open.spotify.com/album/7lJIJZp0dR8I5dfLACSYKA) | 3:15 | 2026-04-16 | 2026-05-15 |
 | [Trade Places](https://open.spotify.com/track/3yBI1IVune0k7Tsmcy8BVh) | [Jack Harlow](https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ) | [Monica](https://open.spotify.com/album/4TcxLc5EAuqIgYxXMD3ZES) | 3:02 | 2026-03-12 | 2026-04-03 |
 | [Traitor](https://open.spotify.com/track/6RJUH9V6OBskrZlKhudD7p) | [Zoe Wees](https://open.spotify.com/artist/03d2mJXSMtuPI0nIvLnhoS) | [MegaHits 2025 \- Die Erste](https://open.spotify.com/album/5tuEP1oRBPT1A3hsrsSkdw) | 2:28 | 2025-01-16 | 2025-02-12 |

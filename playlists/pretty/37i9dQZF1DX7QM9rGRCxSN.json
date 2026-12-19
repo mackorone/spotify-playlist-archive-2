@@ -1,6 +1,6 @@
 {
   "description": "La  selecci\u00f3n  musical de la inconmensurable tristeza latina bajo la mirada de un simple editor de Spotify",
-  "num_followers": 39661,
+  "num_followers": 39659,
   "original_name": "Emo En Tu Idioma",
   "owner": {
     "name": "Spotify",
@@ -579,6 +579,22 @@
     {
       "added_at": "2026-12-04 06:00:24",
       "album": {
+        "name": "Parras",
+        "url": "https://open.spotify.com/album/4nyIodEOBoNS05fp8rfG8l"
+      },
+      "artists": [
+        {
+          "name": "no hay ni\u00f1os en el parque",
+          "url": "https://open.spotify.com/artist/0PDCp8aQ1WUGhQDyMIGegw"
+        }
+      ],
+      "duration_ms": 214360,
+      "name": "Parras",
+      "url": "https://open.spotify.com/track/5PN7ynq0HnyrJ2ekMfQzeJ"
+    },
+    {
+      "added_at": "2026-12-04 06:00:24",
+      "album": {
         "name": "Ya no hay m\u00e1s",
         "url": "https://open.spotify.com/album/4tm3JmX8uqBXxuEYigY1kf"
       },
@@ -599,18 +615,18 @@
     {
       "added_at": "2026-12-04 06:00:24",
       "album": {
-        "name": "Parras",
-        "url": "https://open.spotify.com/album/4nyIodEOBoNS05fp8rfG8l"
+        "name": "Muchas Formas de Decir Casa",
+        "url": "https://open.spotify.com/album/6w90GXtYSucNXlwo19qk0u"
       },
       "artists": [
         {
-          "name": "no hay ni\u00f1os en el parque",
-          "url": "https://open.spotify.com/artist/0PDCp8aQ1WUGhQDyMIGegw"
+          "name": "recuerdo acariciar con miedo las alas de un ave herida",
+          "url": "https://open.spotify.com/artist/5VpDAX7Mz6ZYj0odIGXcHu"
         }
       ],
-      "duration_ms": 214360,
-      "name": "Parras",
-      "url": "https://open.spotify.com/track/5PN7ynq0HnyrJ2ekMfQzeJ"
+      "duration_ms": 232000,
+      "name": "Jard\u00edn de Plastilina",
+      "url": "https://open.spotify.com/track/5TlBGBCObj3AGtuwUIcJE9"
     },
     {
       "added_at": "2026-12-04 06:00:24",
@@ -627,22 +643,6 @@
       "duration_ms": 176896,
       "name": "Santa Rosa",
       "url": "https://open.spotify.com/track/59pr4mXuQU6VbpXQjVoN5L"
-    },
-    {
-      "added_at": "2026-12-04 06:00:24",
-      "album": {
-        "name": "Muchas Formas de Decir Casa",
-        "url": "https://open.spotify.com/album/6w90GXtYSucNXlwo19qk0u"
-      },
-      "artists": [
-        {
-          "name": "recuerdo acariciar con miedo las alas de un ave herida",
-          "url": "https://open.spotify.com/artist/5VpDAX7Mz6ZYj0odIGXcHu"
-        }
-      ],
-      "duration_ms": 232000,
-      "name": "Jard\u00edn de Plastilina",
-      "url": "https://open.spotify.com/track/5TlBGBCObj3AGtuwUIcJE9"
     },
     {
       "added_at": "2026-12-04 06:00:24",
@@ -807,18 +807,18 @@
     {
       "added_at": "2026-12-04 06:00:24",
       "album": {
-        "name": "lo que no tiene forma",
-        "url": "https://open.spotify.com/album/3avJy5qJtoSHjiCndzhtGx"
+        "name": "Nossos Amigos e os Lugares Que Visitamos",
+        "url": "https://open.spotify.com/album/24YfO3Xo7TaMG8yKVOdtvL"
       },
       "artists": [
         {
-          "name": "miraflores",
-          "url": "https://open.spotify.com/artist/2gNsyO8EaIN8NcBekODo7g"
+          "name": "El Toro Fuerte",
+          "url": "https://open.spotify.com/artist/2YElQs97LTX6gn5Td89FaQ"
         }
       ],
-      "duration_ms": 251894,
-      "name": "lo que no tiene forma",
-      "url": "https://open.spotify.com/track/5tcYqt8wdni44SB6vijp02"
+      "duration_ms": 381335,
+      "name": "Anivers\u00e1rios S\u00e3o Dif\u00edceis",
+      "url": "https://open.spotify.com/track/0RgZbsnGWKQ0sgfImPl5WY"
     }
   ],
   "unique_name": "Emo En Tu Idioma",

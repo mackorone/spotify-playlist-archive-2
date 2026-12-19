@@ -1580,7 +1580,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 197905,
       "name": "ANNI D'ORO",
       "url": "https://open.spotify.com/track/3Ol7vlg6ckIpTj811TAMHk"
@@ -10706,6 +10706,24 @@
       "duration_ms": 150200,
       "name": "il problema ero io",
       "url": "https://open.spotify.com/track/1IW2xjoKjXIRsWHAY6y2S8"
+    },
+    {
+      "album": {
+        "name": "Il seme nell'arancia",
+        "url": "https://open.spotify.com/album/6VkHF8BkqIbdNNklyZa1Np"
+      },
+      "artists": [
+        {
+          "name": "OCCHI",
+          "url": "https://open.spotify.com/artist/1gxSzslBaKRwyT69Q8PJKU"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 89400,
+      "name": "Il seme nell'arancia",
+      "url": "https://open.spotify.com/track/0dENHJu2mnmj4YanzIbSRp"
     },
     {
       "album": {

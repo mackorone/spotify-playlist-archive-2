@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 
 > Sempre aggiornata 😈 Con nuovi brani di G\. Mineiro, Salmo, VillaBanks e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,460 likes - 114 songs - 5 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,481 likes - 114 songs - 5 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [L’Amante & il Bpolare](https://open.spotify.com/track/2E0rjpic3dPMYCdk8bL0Fk) | [G.Mineiro](https://open.spotify.com/artist/1dlyjeDlgXalzt5oqbgWDs), [Flatpearl](https://open.spotify.com/artist/2ifTEcQqKSPwijIEcPHQ1R), [Succo](https://open.spotify.com/artist/1l1A1U8VJM15W7zonFqKhg) | [L’Amante & il Bpolare](https://open.spotify.com/album/6ypBtNjdscOUNrlLHzHBmX) | 3:11 |
-| 2 | [SKHATE](https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe) | [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW) | [LEBONSKI PARK LIVE26](https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1) | 2:46 |
+| 2 | [SKHATE \(feat\. LE CARIE\)](https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe) | [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW), [LE CARIE](https://open.spotify.com/artist/2A8udj5MEQyHsfVJjXmukj) | [LEBONSKI PARK LIVE26](https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1) | 2:46 |
 | 3 | [A controcuore](https://open.spotify.com/track/11LFhfOurC0d0yENbjNg66) | [VillaBanks](https://open.spotify.com/artist/3ASAxVN1hNoYfoMcIkzZWL) | [A controcuore](https://open.spotify.com/album/0xEyA7gsIN5BzbEw1MOYQQ) | 2:23 |
 | 4 | [SCP\-096](https://open.spotify.com/track/06zanuq934DONEwB6maLbH) | [Giovane Drago](https://open.spotify.com/artist/5LYEbvNUxagnuPZiYao6zg) | [SCP\-096](https://open.spotify.com/album/6yCe98sTLwXHajdfihB1bZ) | 2:01 |
 | 5 | [Top Del Top](https://open.spotify.com/track/0qHODwJTQimFY0CPNlneBA) | [DECE](https://open.spotify.com/artist/2HKtgBTmN62XHz06cIZiOZ), [Baby Gang](https://open.spotify.com/artist/3LvwPiJQJ0da0GurKMToV0) | [Top Del Top](https://open.spotify.com/album/2vagqVukJTaK7TP9HtYf28) | 2:46 |
@@ -26,7 +26,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 | 16 | [ANSEDONIA ™](https://open.spotify.com/track/412dXTXLRRypEO8oVIYtJJ) | [GABRIEL TONELLI](https://open.spotify.com/artist/3gzEVxb4jUC0579HQ08Opx) | [ANSEDONIA ™](https://open.spotify.com/album/7pIacTjxzdvOOqBxxJPT3P) | 2:18 |
 | 17 | [Paranoia \(feat\. LILCR\)](https://open.spotify.com/track/1TyTSTjndUjCJ17IpoProd) | [Abby 6ix](https://open.spotify.com/artist/19nW3VjtThtO0ek8Ymmg9P), [LILCR](https://open.spotify.com/artist/44pyDZDAHZP2Tt0kcPHK1S) | [Corner Tales](https://open.spotify.com/album/5f155bvL0PvXjNgPGRuRyI) | 3:31 |
 | 18 | [IL MIO MODO DI FARE](https://open.spotify.com/track/6WMDASa71p7GEtzLCnKiZH) | [foocus](https://open.spotify.com/artist/1XYpSPrrhDCaqMWhRBOuk8) | [IL MIO MODO DI FARE](https://open.spotify.com/album/5twqljz8wjtOPYsFIZcLKS) | 2:20 |
-| 19 | [Toma](https://open.spotify.com/track/38bG0nfR5wAnRjIBPCG4vW) | [DDM](https://open.spotify.com/artist/0G8zq8IrKIR5at4Lsq2XmV), [Whizy](https://open.spotify.com/artist/5Cb508kGFzNJvPDsu9KgP2) | [Toma](https://open.spotify.com/album/0SiaJGdA1ZPtCJtrswG36Y) | 2:28 |
+| 19 | [Toma](https://open.spotify.com/track/38bG0nfR5wAnRjIBPCG4vW) | [DDM](https://open.spotify.com/artist/0G8zq8IrKIR5at4Lsq2XmV), [Whizy](https://open.spotify.com/artist/5Cb508kGFzNJvPDsu9KgP2), [Yung Snapp](https://open.spotify.com/artist/4y5lvMadZv6NAv8RgcCRem) | [Toma](https://open.spotify.com/album/0SiaJGdA1ZPtCJtrswG36Y) | 2:28 |
 | 20 | [LUCKY BOY \(feat\. Madame, Ele A\)](https://open.spotify.com/track/5nRXcawnaN7zniqZXqfIl0) | [Night Skinny](https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h), [Madame](https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3), [Ele A](https://open.spotify.com/artist/2p8QkcgkfvIcUTpudqcqRM) | [SILK ROAD](https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4) | 3:02 |
 | 21 | [TIPSY](https://open.spotify.com/track/477dask6e891CM3v46u5iD) | [MamboLosco](https://open.spotify.com/artist/4BFn4jmfqSNaHtPWHTcy41) | [TIPSY](https://open.spotify.com/album/2FscRlI9x5v4eZnVRvjBml) | 2:40 |
 | 22 | [STFU](https://open.spotify.com/track/7fVoVUUm3ybDGJKV7j1oV5) | [Marte](https://open.spotify.com/artist/3IWdXZamAg5bhIa0KyRBNb) | [STFU](https://open.spotify.com/album/4Ra8YBieZPgDr8PXISEvOF) | 1:55 |

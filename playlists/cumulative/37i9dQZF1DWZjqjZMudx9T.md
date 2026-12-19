@@ -2,9 +2,9 @@
 
 ### [MANSIÓN REGGAETÓN](https://open.spotify.com/playlist/37i9dQZF1DWZjqjZMudx9T)
 
-> De la Calle a la Cima con Anuel AA.
+> De la Calle a la Cima con Feid y Alvaro Diaz.
 
-763 songs - 1 day 17 hr 47 min
+764 songs - 1 day 17 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -297,6 +297,7 @@
 | [Gitana \(feat\. Bryartz\)](https://open.spotify.com/track/4mnpgUTLYMs3XFpqTWxVyA) | [Pablo Chill\-E](https://open.spotify.com/artist/2XcZshqzPKm3iZcmt73R8D), [Bryartz](https://open.spotify.com/artist/7kvnG7JhX0ycVMVb8SP8EL) | [Los Gangsters Tambien Lloran](https://open.spotify.com/album/1CCiPkCw8kCVIwXsNVQgJR) | 3:41 | 2024-04-26 | 2024-09-14 |
 | [GLA](https://open.spotify.com/track/2KbPTTNKEYlOUmW34shHOW) | [Standly](https://open.spotify.com/artist/0rjms710nwQTdrQheXHJfz) | [Hasta Que Salga el Sol](https://open.spotify.com/album/0UNRbvfFLN52BfTVI2DqlH) | 3:00 | 2025-01-31 | 2025-02-15 |
 | [GODIVA](https://open.spotify.com/track/3eBTioPtHkBHLiHXEmLtaA) | [Ovy On The Drums](https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA), [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W), [Blessd](https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX), [Ryan Castro](https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz) | [CASSETTE 01](https://open.spotify.com/album/0cuBq2nDgGbjalgB4iUc7M) | 3:39 | 2024-03-15 | 2024-08-23 |
+| [GS VOL 2](https://open.spotify.com/track/25teklN0VDQwbuIjgEH5qb) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo), [Alvaro Diaz](https://open.spotify.com/artist/5J7rXWjtn5HzUkJ4Jet8Fr) | [EL GREEN PRINT: La Saga \(Disc 3\) \- BABYXXITA MOR](https://open.spotify.com/album/5qrg7rKD9n09QgK67qQWeg) | 3:54 | 2026-12-18 |  |
 | [Guatauba](https://open.spotify.com/track/0xJFWROBNTBL4sKEuA5pm6) | [Plan B](https://open.spotify.com/artist/2jSGzJw0ebJLu7OLVSOcBP) | [Guatauba XXX](https://open.spotify.com/album/2VcnobeKvV4FPuENazZozO) | 2:42 | 2023-12-21 | 2024-01-05 |
 | [Guatauba Remix \(feat\. Conep\)](https://open.spotify.com/track/599bxbI5tNHVggffZO1btK) | [Ñejo](https://open.spotify.com/artist/2OHKEe204spO7G7NcbeO2o), [Brray](https://open.spotify.com/artist/1GKIlPFdcewHtpDVCQ8zmJ), [Juanka](https://open.spotify.com/artist/3Wb38LDP3N4tkobValgE9D), [Jon Z](https://open.spotify.com/artist/5bWUlnPx9OYKsLiUJrhCA1), [Conep](https://open.spotify.com/artist/5kCv5opFav2P7nPl8FiEQx) | [YO SOY LA FAMA VOL.2](https://open.spotify.com/album/3oGLYz9TjxFM2DRMzoGRj7) | 4:27 | 2025-11-21 | 2026-01-31 |
 | [GUCCI FENDI](https://open.spotify.com/track/30VNqIVJx9ONVBNJorbemZ) | [Justin Quiles](https://open.spotify.com/artist/14zUHaJZo1mnYtn6IBRaRP), [Eladio Carrion](https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e) | [GUCCI FENDI](https://open.spotify.com/album/4gq09H4WcVcwhBgvvBsWI8) | 2:52 | 2022-03-11 | 2022-05-20 |
@@ -425,7 +426,7 @@
 | [Mi Gata](https://open.spotify.com/track/6J8lLpZoRCmB5pTrnB5jpV) | [Standly](https://open.spotify.com/artist/0rjms710nwQTdrQheXHJfz), [El Barto](https://open.spotify.com/artist/5RnwLXlnWPF57yzdmUnnvP) | [Mi Gata](https://open.spotify.com/album/3q8hLBzvjSHKczrS3ScvSO) | 3:22 | 2022-01-07 | 2022-10-15 |
 | [Mi Gata \- Remix](https://open.spotify.com/track/4llRitxwDsJF4NJbXPfatx) | [Standly](https://open.spotify.com/artist/0rjms710nwQTdrQheXHJfz), [El Barto](https://open.spotify.com/artist/5RnwLXlnWPF57yzdmUnnvP), [Blessd](https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX) | [Mi Gata \(Remix\)](https://open.spotify.com/album/49nXirxfEoHGlEkrzCp2tE) | 4:06 | 2023-02-10 | 2023-05-20 |
 | [Mi Yo De Antes](https://open.spotify.com/track/5JYGc8GO8v3He5zzzL8F6J) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY) | [Mi Yo De Antes](https://open.spotify.com/album/6fg1BYMy7ZcZ4uRJ728xno) | 3:04 | 2026-06-19 | 2026-09-12 |
-| [MILLONETA](https://open.spotify.com/track/2DNN1f2MOdTYWY1GnST9kr) | [Jere Klein](https://open.spotify.com/artist/35oGZihZclGoTVuICPXRP9), [Blessd](https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX), [Raven la R](https://open.spotify.com/artist/0CfmWLXx6Ttp9rNUggslVq) | [MILLONETA](https://open.spotify.com/album/24GhQrJxVWIbnRNLCrvdLx) | 2:40 | 2026-10-15 |  |
+| [MILLONETA](https://open.spotify.com/track/2DNN1f2MOdTYWY1GnST9kr) | [Jere Klein](https://open.spotify.com/artist/35oGZihZclGoTVuICPXRP9), [Blessd](https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX), [Raven la R](https://open.spotify.com/artist/0CfmWLXx6Ttp9rNUggslVq) | [MILLONETA](https://open.spotify.com/album/24GhQrJxVWIbnRNLCrvdLx) | 2:40 | 2026-10-15 | 2026-12-19 |
 | [Mini Mini](https://open.spotify.com/track/3KI4rfS7kRC58Dd4ToY7P3) | [Punto40](https://open.spotify.com/artist/2C1Pj5TMq8QjqbwQ4tmDtO), [Marcianeke](https://open.spotify.com/artist/5XQWXnMwsvuvCPMneXUbsy) | [Mini Mini](https://open.spotify.com/album/4zeYzXnl5RwCm4riSOuvOE) | 3:17 | 2022-11-11 | 2023-06-10 |
 | [Minnie 2](https://open.spotify.com/track/1tJWvlF0fawkIKrsiTGCUl) | [Kidd Voodoo](https://open.spotify.com/artist/10VBp06W8NIgMW4JruLCC4), [Cris Mj](https://open.spotify.com/artist/1Yj5Xey7kTwvZla8sqdsdE) | [Minnie 2](https://open.spotify.com/album/5e41lx6k8TLJWeLfFhiIhJ) | 4:23 | 2025-04-11 | 2025-05-17 |
 | [MIRALA](https://open.spotify.com/track/3ps5MDjfpA3wAbKMitNWgM) | [Ovy On The Drums](https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA), [Jere Klein](https://open.spotify.com/artist/35oGZihZclGoTVuICPXRP9) | [MIRALA](https://open.spotify.com/album/6Mceu7aQRzVzP9dx8tUd2T) | 2:26 | 2024-10-25 | 2024-12-20 |

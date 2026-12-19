@@ -2,9 +2,9 @@
 
 ### [Coupé Décalé](https://open.spotify.com/playlist/37i9dQZF1DX0z1epx5KTtS)
 
-> The best of Coupé Décalé and Biama from the continent to Paris\. Photo : KOMMANDER SAMO
+> The best of Coupé Décalé and Biama from the continent to Paris\. Photo : Agato
 
-330 songs - 17 hr 43 min
+331 songs - 17 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -106,6 +106,7 @@
 | [Dinguélé](https://open.spotify.com/track/2TcxT7BfOGhWMfEUsrSL6w) | [Bebi Philip](https://open.spotify.com/artist/4DPAkF8h2JInYO0wOLQhRt), [Lady Ponce](https://open.spotify.com/artist/4WF183Kl7QhmBH35vvQnzM) | [Dinguélé](https://open.spotify.com/album/3wqeNz3dhkiTOiR98SwK1T) | 3:44 | 2023-08-24 | 2023-09-08 |
 | [Dis merci à Dieu](https://open.spotify.com/track/2KqGneSnIJJATSwpv2mbA3) | [DJ KEROZEN](https://open.spotify.com/artist/6CPW7jlE6totfvrymgqV7W), [Toofan](https://open.spotify.com/artist/5BfpzKNakWiXUNm1RfBgUi) | [Dis merci à Dieu](https://open.spotify.com/album/3FWMC015RDd3VS86NUrohj) | 3:26 | 2021-12-20 | 2022-06-03 |
 | [DJAKOTO](https://open.spotify.com/track/4bbLwc6FSnibrV6iZeJ2hM) | [Agato](https://open.spotify.com/artist/7sDqcdPnwu8MAy5zulMiNz), [Dayo Lamar](https://open.spotify.com/artist/05bfMROifJpylezJUnm10j) | [DJAKOTO](https://open.spotify.com/album/6UylXYPAXpU6Ohpm2Y8Ad5) | 2:48 | 2022-12-08 | 2023-05-19 |
+| [Djandjouya](https://open.spotify.com/track/5YdfUIQkDka0SsQBH1aEq4) | [Bigyne wiz](https://open.spotify.com/artist/2wEFYJGGlDtJz7hrN2USb9) | [Djandjouya](https://open.spotify.com/album/32nMoCjW4PjfYptTyDB1li) | 2:19 | 2026-12-18 |  |
 | [Djeneba Djaba](https://open.spotify.com/track/6Pt5lnHwIUAfnEXItAjmfp) | [Debordo Leekunfa](https://open.spotify.com/artist/5FifERNGZjGW4axWwm0Q8f) | [Djeneba Djaba](https://open.spotify.com/album/4y5SQcEOQN25EhFMYt3XpD) | 2:59 | 2024-11-07 |  |
 | [Do Do Do](https://open.spotify.com/track/5wyf3C0w1PUynV1BwyCTp1) | [Debordo Leekunfa](https://open.spotify.com/artist/5FifERNGZjGW4axWwm0Q8f), [Didi B](https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4) | [Do Do Do](https://open.spotify.com/album/6grnvx5NFLY3SyONFUCZsT) | 3:49 | 2023-03-23 | 2024-12-06 |
 | [Domaye](https://open.spotify.com/track/79hliJaIj0CYOPAKf5NzZA) | [3xdavs](https://open.spotify.com/artist/5d0mxlfcRm41HzyFrNfxlr) | [Ma façon \(DELUXE\)](https://open.spotify.com/album/7xDkJIFa6CZztIZ3vWA3HS) | 3:03 | 2025-04-03 | 2025-05-09 |

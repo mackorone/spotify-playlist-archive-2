@@ -1,6 +1,6 @@
 {
   "description": "It's just us.",
-  "num_followers": 1141354,
+  "num_followers": 1141331,
   "original_name": "You & Me",
   "owner": {
     "name": "Spotify",
@@ -287,22 +287,6 @@
     {
       "added_at": "2026-02-18 18:45:42",
       "album": {
-        "name": "Sacred Hearts Club",
-        "url": "https://open.spotify.com/album/5lFvZh6pCTJzr9UStebyCF"
-      },
-      "artists": [
-        {
-          "name": "Foster The People",
-          "url": "https://open.spotify.com/artist/7gP3bB2nilZXLfPHJhMdvc"
-        }
-      ],
-      "duration_ms": 243146,
-      "name": "Sit Next to Me",
-      "url": "https://open.spotify.com/track/4BdGO1CaObRD4La9l5Zanz"
-    },
-    {
-      "added_at": "2026-02-18 18:45:42",
-      "album": {
         "name": "Depression Cherry",
         "url": "https://open.spotify.com/album/194CqC2Zi0kUFEPWedb3qr"
       },
@@ -315,6 +299,22 @@
       "duration_ms": 219453,
       "name": "Wildflower",
       "url": "https://open.spotify.com/track/24bzJwjGBWtGCs7xKIKQsB"
+    },
+    {
+      "added_at": "2026-02-18 18:45:42",
+      "album": {
+        "name": "Sacred Hearts Club",
+        "url": "https://open.spotify.com/album/5lFvZh6pCTJzr9UStebyCF"
+      },
+      "artists": [
+        {
+          "name": "Foster The People",
+          "url": "https://open.spotify.com/artist/7gP3bB2nilZXLfPHJhMdvc"
+        }
+      ],
+      "duration_ms": 243146,
+      "name": "Sit Next to Me",
+      "url": "https://open.spotify.com/track/4BdGO1CaObRD4La9l5Zanz"
     },
     {
       "added_at": "2026-02-18 18:45:42",
@@ -803,22 +803,6 @@
     {
       "added_at": "2026-02-18 18:45:42",
       "album": {
-        "name": "Stars Are on Your Side",
-        "url": "https://open.spotify.com/album/5hzwL3gTvGugF4qOXUCQar"
-      },
-      "artists": [
-        {
-          "name": "Ross Copperman",
-          "url": "https://open.spotify.com/artist/5nHR37FDSU4I0QQta0AZ1C"
-        }
-      ],
-      "duration_ms": 218004,
-      "name": "Stars Are on Your Side",
-      "url": "https://open.spotify.com/track/5dH4xnErpUOIDrGySWGkfJ"
-    },
-    {
-      "added_at": "2026-02-18 18:45:42",
-      "album": {
         "name": "Tiny Moves",
         "url": "https://open.spotify.com/album/1d8D5z3nU0BEsv7azmcVE6"
       },
@@ -831,6 +815,22 @@
       "duration_ms": 228381,
       "name": "Tiny Moves",
       "url": "https://open.spotify.com/track/6pP7muebYMLT46IOZOLvyN"
+    },
+    {
+      "added_at": "2026-02-18 18:45:42",
+      "album": {
+        "name": "Stars Are on Your Side",
+        "url": "https://open.spotify.com/album/5hzwL3gTvGugF4qOXUCQar"
+      },
+      "artists": [
+        {
+          "name": "Ross Copperman",
+          "url": "https://open.spotify.com/artist/5nHR37FDSU4I0QQta0AZ1C"
+        }
+      ],
+      "duration_ms": 218004,
+      "name": "Stars Are on Your Side",
+      "url": "https://open.spotify.com/track/5dH4xnErpUOIDrGySWGkfJ"
     },
     {
       "added_at": "2026-02-18 18:45:42",
@@ -1499,6 +1499,22 @@
     {
       "added_at": "2026-02-18 18:45:42",
       "album": {
+        "name": "Equatorial Ultravox EP",
+        "url": "https://open.spotify.com/album/2vXASNgxhjWSV5cGkJc28o"
+      },
+      "artists": [
+        {
+          "name": "Chad Valley",
+          "url": "https://open.spotify.com/artist/1rzpgMqxYjRQo4UmWZimFc"
+        }
+      ],
+      "duration_ms": 262213,
+      "name": "Shell Suite",
+      "url": "https://open.spotify.com/track/1TlB3z3e5D8OaqYXQAVIcj"
+    },
+    {
+      "added_at": "2026-02-18 18:45:42",
+      "album": {
         "name": "I'll Keep You In Mind, From Time to Time",
         "url": "https://open.spotify.com/album/7aMvv0lYIhPyudfM1TmItV"
       },
@@ -1543,22 +1559,6 @@
       "duration_ms": 180400,
       "name": "Free Animal",
       "url": "https://open.spotify.com/track/5l8oNQsDDPNFUIV5M4lzRJ"
-    },
-    {
-      "added_at": "2026-02-18 18:45:42",
-      "album": {
-        "name": "Equatorial Ultravox EP",
-        "url": "https://open.spotify.com/album/2vXASNgxhjWSV5cGkJc28o"
-      },
-      "artists": [
-        {
-          "name": "Chad Valley",
-          "url": "https://open.spotify.com/artist/1rzpgMqxYjRQo4UmWZimFc"
-        }
-      ],
-      "duration_ms": 262213,
-      "name": "Shell Suite",
-      "url": "https://open.spotify.com/track/1TlB3z3e5D8OaqYXQAVIcj"
     },
     {
       "added_at": "2026-02-18 18:45:42",

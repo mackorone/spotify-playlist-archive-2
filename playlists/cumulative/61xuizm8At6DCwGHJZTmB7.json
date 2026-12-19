@@ -7079,6 +7079,28 @@
     },
     {
       "album": {
+        "name": "How Great Thou Art (From The Sydney Opera House)",
+        "url": "https://open.spotify.com/album/7FZkDq2C6HogBDkdcsHxxk"
+      },
+      "artists": [
+        {
+          "name": "Bella Taylor Smith",
+          "url": "https://open.spotify.com/artist/5KZN09Gq54DniaMMM7rKCQ"
+        },
+        {
+          "name": "Worship Together",
+          "url": "https://open.spotify.com/artist/3DMbpVPUYdZnft4OoqHqPc"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 385147,
+      "name": "How Great Thou Art - From The Sydney Opera House",
+      "url": "https://open.spotify.com/track/190TzBRLtVLD2Z523GIn03"
+    },
+    {
+      "album": {
         "name": "How Majestic",
         "url": "https://open.spotify.com/album/7lNSEuwea3EGZ98Odvgp5R"
       },

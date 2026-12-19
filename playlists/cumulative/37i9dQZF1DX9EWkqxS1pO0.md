@@ -4,7 +4,7 @@
 
 > Yeni favori sanatçını keşfet ⚡ Kapak: CİVAN
 
-537 songs - 1 day 3 hr 37 min
+539 songs - 1 day 3 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -120,6 +120,7 @@
 | [Bubi Tuzağı](https://open.spotify.com/track/1X5GPRR4W7FLcJi8zs9yTf) | [HAZE!](https://open.spotify.com/artist/3L0XBqslF2LVbq2WXxDfIT) | [Bubi Tuzağı](https://open.spotify.com/album/60dCTd6jJ6LWNyEjOIzuIs) | 3:16 | 2026-04-10 | 2026-05-23 |
 | [Bul Beni](https://open.spotify.com/track/6GVDTvq8dEIP2rMsvR3lDf) | [Dediler Ki](https://open.spotify.com/artist/0yFSM40PwMDdDgK7XCBmiH) | [Bul Beni](https://open.spotify.com/album/4BXnJB347wYgWhhxrIXXiu) | 4:00 | 2026-09-15 | 2026-10-07 |
 | [Bulamıyorum Artık](https://open.spotify.com/track/5SiZ0rnQL10k42tUN40uF0) | [yirmiki](https://open.spotify.com/artist/1i6TBYrhcnI1yNrnHZv7oO) | [Bulamıyorum Artık](https://open.spotify.com/album/6k4dmJTsl8DNei0d2xQj7E) | 3:18 | 2026-02-27 | 2026-03-26 |
+| [Buluttum](https://open.spotify.com/track/51kzw9ze4HeDusSsiWjKYz) | [Kayıtsız](https://open.spotify.com/artist/0j3Pv5j6D3NajU2oYKpVr0) | [Buluttum](https://open.spotify.com/album/3AwYzM0JwUATHqBdpbKKWQ) | 3:15 | 2026-12-15 |  |
 | [Bunun Adı Aşk Değil](https://open.spotify.com/track/5VWsQWfnybilHFndqRdQxT) | [Masal](https://open.spotify.com/artist/0T8Qsmk6VosVBTPdx5hX7x) | [Bunun Adı Aşk Değil](https://open.spotify.com/album/3aSM6ZFZSjyGCqm1Y6HZ6W) | 3:30 | 2026-01-08 | 2026-02-14 |
 | [buyuk TABAN](https://open.spotify.com/track/6znxbGcH3iNiM3W4nlkbUZ) | [Sapsarı](https://open.spotify.com/artist/3lunRn48dILiRvxj5FKDym) | [buyuk TABAN](https://open.spotify.com/album/7BMJK3rPdnMCBUb7hswsJu) | 1:53 | 2026-12-01 | 2026-12-13 |
 | [Böylesi Güzel](https://open.spotify.com/track/5VcQzVAwGJbCY8Aha6udxz) | [Düşgezer](https://open.spotify.com/artist/4ocqexTJMtJOJ0IEytggmJ), [Zeki Dizdar](https://open.spotify.com/artist/24APBiHTNXuEpwYC2jag26) | [Böylesi Güzel](https://open.spotify.com/album/1C4T1wO4TPEvpElQUx93K0) | 4:37 | 2025-05-15 | 2025-05-30 |
@@ -148,7 +149,7 @@
 | [DENEDİM](https://open.spotify.com/track/3tU7TL9iW0U8MfBD3IyuCa) | [Turgut Çıngı](https://open.spotify.com/artist/35YhU76tb48fqmNxu2dZ1W) | [DENEDİM](https://open.spotify.com/album/6i8NNzjPrEXAHcBpeZ0KvB) | 3:09 | 2024-11-28 | 2025-02-09 |
 | [Denerim](https://open.spotify.com/track/2SSA0UN1VcHakUXH4JPqzS) | [KAOL](https://open.spotify.com/artist/1boFLjOE17z2zp7BtHLB3v) | [Denerim](https://open.spotify.com/album/2rTW4ASwjLM8D17NcbrcYH) | 4:42 | 2025-05-29 | 2026-12-01 |
 | [Denge](https://open.spotify.com/track/3CqV6CvOlsOd4Cs8EKyKgt) | [Ezgi Alaş](https://open.spotify.com/artist/3MPYl70VF5QlFVTOTRC9PZ) | [Denge](https://open.spotify.com/album/7osWDA40E72p6fvSrQZUdB) | 3:01 | 2026-03-27 | 2026-04-11 |
-| [Derine](https://open.spotify.com/track/7G2WXWqRBDptlJYanzsuji) | [Ozan Buğra Kaya](https://open.spotify.com/artist/2ojjkWS7CBgLd9UIHdjG1l) | [Derine](https://open.spotify.com/album/2EVdKSfIVS01PeaDKixYsO) | 2:51 | 2026-11-24 |  |
+| [Derine](https://open.spotify.com/track/7G2WXWqRBDptlJYanzsuji) | [Ozan Buğra Kaya](https://open.spotify.com/artist/2ojjkWS7CBgLd9UIHdjG1l) | [Derine](https://open.spotify.com/album/2EVdKSfIVS01PeaDKixYsO) | 2:51 | 2026-11-24 | 2026-12-19 |
 | [Dikenli Diller](https://open.spotify.com/track/0JwRs88fqOrZiuuhWM6tBG) | [Tesadüfen Karşılaştık](https://open.spotify.com/artist/1Fm0unHNngf7VWVc0yR0H6) | [Dikenli Diller](https://open.spotify.com/album/7bMds6kPZ63g9emOEpEcTu) | 3:40 | 2026-09-15 |  |
 | [Dilek](https://open.spotify.com/track/6qFCqCsgyHTquQGCkthy0Q) | [Tutku Tarçın](https://open.spotify.com/artist/0bScMiM2EDnMKYMhkS2zBW) | [Dilek](https://open.spotify.com/album/7egQJBrpZY1eSGuI3YVFTO) | 2:52 | 2026-10-06 | 2026-11-18 |
 | [Dilemma](https://open.spotify.com/track/13FS4vkbfSGZOBcXkGBdVx) | [MA RA](https://open.spotify.com/artist/768QxHapruFsSAhTeWlrlw) | [Dilemma](https://open.spotify.com/album/7aUESfoPjoABUQfSNrQBiw) | 2:21 | 2026-11-17 | 2026-12-08 |
@@ -247,7 +248,7 @@
 | [ilk](https://open.spotify.com/track/5bqa2T8pBDYO7zimJHONCJ) | [Mert Üçkardeş](https://open.spotify.com/artist/0YyvO3CyEqiwVmNBKtAwj8) | [ilk](https://open.spotify.com/album/0ooHVswDJnvGsT5TbI8CY9) | 3:20 | 2026-02-19 | 2026-04-11 |
 | [Işığın Kendisi](https://open.spotify.com/track/7HyH3W2vcx9A4i5BG0EZd7) | [Idil](https://open.spotify.com/artist/0zNz4hmI6mCNUdj4BngitI) | [Işığın Kendisi](https://open.spotify.com/album/2F9LlyUGEDDFvu4busTwHX) | 3:05 | 2025-03-06 | 2025-04-13 |
 | [İki Buz](https://open.spotify.com/track/01vublxkWMotaDh7LCgd04) | [Deyim Yerindeyse](https://open.spotify.com/artist/2JGVad7QxMqyZzI0GhlJ1P) | [Nim](https://open.spotify.com/album/2QzSlCKqc3PA3QJXG10NGX) | 3:58 | 2026-04-17 | 2026-05-09 |
-| [İkilik](https://open.spotify.com/track/1cBXStv4YgCXTQ7cVcWrz8) | [İstanbul West Side Collective](https://open.spotify.com/artist/1CmYDzZsEskChgwiEuPXsX) | [İkilik](https://open.spotify.com/album/6aUm3H9HohRjl00nlWzfND) | 7:10 | 2026-12-01 |  |
+| [İkilik](https://open.spotify.com/track/1cBXStv4YgCXTQ7cVcWrz8) | [İstanbul West Side Collective](https://open.spotify.com/artist/1CmYDzZsEskChgwiEuPXsX) | [İkilik](https://open.spotify.com/album/6aUm3H9HohRjl00nlWzfND) | 7:10 | 2026-12-01 | 2026-12-19 |
 | [İnanmadın Bana](https://open.spotify.com/track/6lr7nzm8MhQNVMFwjYGyu4) | [Mert Nadir](https://open.spotify.com/artist/30iUiyRwy0msR9kSZ3rmRU) | [İnanmadın Bana](https://open.spotify.com/album/7HqTO6UsIeCAhjJAgJdwQJ) | 3:04 | 2026-10-06 | 2026-12-05 |
 | [İnsan Sanmıştım Seni](https://open.spotify.com/track/4bqX5bfH6Hekw2ufxk0DlA) | [Tuğçe Türker](https://open.spotify.com/artist/6Z8HhuPI82uubrWMs7BymI) | [İnsan Sanmıştım Seni](https://open.spotify.com/album/012t7ZnX1FkafamtZxTwiW) | 2:59 | 2025-05-01 | 2025-07-11 |
 | [İstanbul](https://open.spotify.com/track/1BvDzl4hiSy95vXpoNiI3o) | [Keskin Band](https://open.spotify.com/artist/6KPsAUprTWqiFxb2YEQ0S7) | [İstanbul](https://open.spotify.com/album/0K9he069jJYRZ53ZCqXKju) | 2:27 | 2024-10-10 | 2024-12-01 |
@@ -355,6 +356,7 @@
 | [Sana Değen Ellerim](https://open.spotify.com/track/1aYBSPmq9ORPj1cGCejlUU) | [Bahadır Macit](https://open.spotify.com/artist/0FL1jGhozSxbhJoOt7uacc) | [Sana Değen Ellerim](https://open.spotify.com/album/1hzJneiAVLILxU5K2OjS30) | 3:03 | 2025-07-10 | 2026-11-25 |
 | [Sana Saygımdan](https://open.spotify.com/track/7zruRpV7lwBpNOznSB0ajp) | [Çağrı Kaymak](https://open.spotify.com/artist/48lJuxfvMSWwx2R5885xtb) | [Sana Saygımdan](https://open.spotify.com/album/5UIN7Fdlqsv2ph8ZcNKLfl) | 2:37 | 2025-09-25 | 2025-12-13 |
 | [SANA YOK](https://open.spotify.com/track/6guSXEILlodbBe1uLen7Jf) | [Öykü](https://open.spotify.com/artist/4RhGRpWkUswnIi6vHMa0Jr) | [SANA YOK](https://open.spotify.com/album/3zblBLTGuW38AaBv1jbkCw) | 2:10 | 2026-01-08 | 2026-04-11 |
+| [Sanki Bi Rüya](https://open.spotify.com/track/7pjvrnnEEEbw0QEznTZu6E) | [Eda Akman](https://open.spotify.com/artist/0iM2eUgsDMMfF4yr1zFFrb) | [Sanki Bi Rüya](https://open.spotify.com/album/69Zbyc8PYEVVAH3sFxriYN) | 3:06 | 2026-12-15 |  |
 | [Satırlara Bak](https://open.spotify.com/track/2cwXgJGi6pfZ5bim1eWU60) | [Sürüngenler Kulübü](https://open.spotify.com/artist/6x2SauF8BUmk9RVbQvgnvn) | [Satırlara Bak](https://open.spotify.com/album/1R6fso7ois2f8S9rFP2S7w) | 3:22 | 2026-09-22 | 2026-11-14 |
 | [SAVRULURUZ](https://open.spotify.com/track/40xDK5CODlbvu7akOBNCP8) | [SALİ](https://open.spotify.com/artist/6ppkNaM5kypGlnXcDhgU5n), [Miray Aydeniz](https://open.spotify.com/artist/5UC7nJ05FNTqJ475xECecW) | [SAVRULURUZ](https://open.spotify.com/album/65cFkjcg21FM3mW5UOH4tx) | 2:08 | 2026-12-15 |  |
 | [Say](https://open.spotify.com/track/4no0XGOaz8wTxZhOfW9yZy) | [İkbal Özkan](https://open.spotify.com/artist/4jpJ7QKQCkp7Y8B0xbuC41) | [Say](https://open.spotify.com/album/1IihZjrYbFHHOhlf02HQRq) | 2:48 | 2025-09-04 | 2025-11-07 |

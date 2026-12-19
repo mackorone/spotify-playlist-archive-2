@@ -1,6 +1,6 @@
 {
   "description": "Le meilleur du rap africain francophone. Photo : Ameka Zrai",
-  "num_followers": 82071,
+  "num_followers": 82142,
   "original_name": "Afro Rap",
   "owner": {
     "name": "Spotify",
@@ -255,6 +255,26 @@
       "duration_ms": 218709,
       "name": "BIRDMAN & WEEZY",
       "url": "https://open.spotify.com/track/5quU5eEvZCoIMe52Yg47ZA"
+    },
+    {
+      "added_at": "2026-12-17 23:05:38",
+      "album": {
+        "name": "Chanel",
+        "url": "https://open.spotify.com/album/67mAdmCBzr0w4RX569zmZk"
+      },
+      "artists": [
+        {
+          "name": "belito",
+          "url": "https://open.spotify.com/artist/7u6XY4sPltSmClwCxDJDWG"
+        },
+        {
+          "name": "dramco",
+          "url": "https://open.spotify.com/artist/1mC01bV3arAznVbQNzVYOR"
+        }
+      ],
+      "duration_ms": 159057,
+      "name": "Chanel",
+      "url": "https://open.spotify.com/track/4dG9QGkZ2RVarmxmootdGP"
     },
     {
       "added_at": "2026-12-17 23:05:38",

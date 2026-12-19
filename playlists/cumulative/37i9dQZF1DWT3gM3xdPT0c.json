@@ -347,6 +347,24 @@
     },
     {
       "album": {
+        "name": "Alpes",
+        "url": "https://open.spotify.com/album/2u2TBPzawjE8HGgUloGZcZ"
+      },
+      "artists": [
+        {
+          "name": "Armand Beck",
+          "url": "https://open.spotify.com/artist/2XPkhhGa0J9qSSTtJU0GEa"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147864,
+      "name": "Alpes",
+      "url": "https://open.spotify.com/track/7y6DkjOXBzPZzxwyfwB3uv"
+    },
+    {
+      "album": {
         "name": "Alt Evolution",
         "url": "https://open.spotify.com/album/4faddULwhKK0FTU1IrXCRL"
       },
@@ -6137,6 +6155,24 @@
     },
     {
       "album": {
+        "name": "Resting On The Hill",
+        "url": "https://open.spotify.com/album/0PwS25XCiclKbDueKg3Vt7"
+      },
+      "artists": [
+        {
+          "name": "Suno Light",
+          "url": "https://open.spotify.com/artist/2ZcyQDuJb3xFY8QxgqsX8h"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154737,
+      "name": "Resting On The Hill",
+      "url": "https://open.spotify.com/track/6xilPjRfM7FjEqBPseDKg1"
+    },
+    {
+      "album": {
         "name": "Reunited",
         "url": "https://open.spotify.com/album/1WeMb5lu8JhRQrfNH4311X"
       },
@@ -6940,7 +6976,7 @@
       ],
       "date_added": "2025-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 138324,
       "name": "Stretch Through",
       "url": "https://open.spotify.com/track/5lwzLUn70mmFyHmX28Lfte"

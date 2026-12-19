@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5pOp62IUR81.md) - [plain]
 
 > Doomsday is coming\. Listen to your favorite Marvel themes and get ready for Avengers: Doomsday in theaters soon.
 
-[Spotify](https://open.spotify.com/user/spotify) - 210,222 likes - 86 songs - 4 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 210,897 likes - 86 songs - 4 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,12 +12,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5pOp62IUR81.md) - [plain]
 | 2 | [The Avengers](https://open.spotify.com/track/5SXsXjVJCWeJuf7FHvgBYR) | [Alan Silvestri](https://open.spotify.com/artist/0Xk15jHKly4c3AhPr5vjoA) | [The Avengers \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3wvpIkfl4oOgZLMaQBWadf) | 2:03 |
 | 3 | [Captain America](https://open.spotify.com/track/4V2s08BMEqJWIfa3PcNOpR) | [Alan Silvestri](https://open.spotify.com/artist/0Xk15jHKly4c3AhPr5vjoA) | [Captain America: The First Avenger](https://open.spotify.com/album/0La1Tskamjd6akysepE8r5) | 1:06 |
 | 4 | [Portals](https://open.spotify.com/track/0OVtnS3l4vThGxkdqCxN6K) | [Alan Silvestri](https://open.spotify.com/artist/0Xk15jHKly4c3AhPr5vjoA) | [Avengers: Endgame \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6r4Vfnoifx2CLiTKCaKji8) | 3:17 |
-| 5 | [Purpose Is Glorious](https://open.spotify.com/track/14ttivyM8Dj0xichnst1Vd) | [Natalie Holt](https://open.spotify.com/artist/04ZLnodB6WbVvYg2LECqpQ) | [Loki: Season 2 \- Vol\. 2 \(Episodes 4\-6\) \[Original Soundtrack\]](https://open.spotify.com/album/1bn4dWCtQfJnsuuUTbJFvQ) | 3:08 |
-| 6 | [Resist\. Rebel\. Rebuild.](https://open.spotify.com/track/2G1fZX0CNVMiGhgUs2QqeC) | [The Newton Brothers](https://open.spotify.com/artist/7dlJy6RJTqYprtHmWYBOv3) | [Marvel's Daredevil: Born Again \- Season 2: Vol\. 1 \(Episodes 1\-4\) \[Original Soundtrack\]](https://open.spotify.com/album/5okv8MnorM4j6AeCvO6hrX) | 2:52 |
-| 7 | [Black Tears](https://open.spotify.com/track/76MPOMsHa41j0AHZd7oFva) | [Tyler Bates](https://open.spotify.com/artist/75fIuwXxhZ1atNzWLMrgF0) | [Guardians of the Galaxy \(Original Score\)](https://open.spotify.com/album/3KxwtSwqC6Ed49laQpSlJM) | 2:43 |
-| 8 | [LFG \- Theme from "Deadpool & Wolverine"](https://open.spotify.com/track/5m14N7UR6nG69ccaQ0Qssa) | [Rob Simonsen](https://open.spotify.com/artist/2ZeUaZT3s3NSbeV7OS094J) | [Deadpool & Wolverine \(Original Motion Picture Soundtrack/Deluxe Edition\)](https://open.spotify.com/album/7tTd4gjNDz51x9jXHdP73D) | 1:49 |
-| 9 | [Thor: The Dark World \- From "Thor: The Dark World"/Score](https://open.spotify.com/track/5rQmuNRjKT6t33JlNJbc6I) | [Brian Tyler](https://open.spotify.com/artist/109FvbnDVNag1UcJDVpFlr) | [Thor: The Dark World \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2dTEXpN7fg9cJPKCCyDJ1y) | 2:10 |
-| 10 | [Avengers: Doomsday End Credits](https://open.spotify.com/track/0C8xBbOTpdeeHhhG1KXmRQ) | [Alan Silvestri](https://open.spotify.com/artist/0Xk15jHKly4c3AhPr5vjoA) | [Avengers: Doomsday \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7IeUbl7C6wCDujoF0l2MLO) | 3:43 |
+| 5 | [Avengers: Doomsday End Credits](https://open.spotify.com/track/0C8xBbOTpdeeHhhG1KXmRQ) | [Alan Silvestri](https://open.spotify.com/artist/0Xk15jHKly4c3AhPr5vjoA) | [Avengers: Doomsday \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7IeUbl7C6wCDujoF0l2MLO) | 3:43 |
+| 6 | [Purpose Is Glorious](https://open.spotify.com/track/14ttivyM8Dj0xichnst1Vd) | [Natalie Holt](https://open.spotify.com/artist/04ZLnodB6WbVvYg2LECqpQ) | [Loki: Season 2 \- Vol\. 2 \(Episodes 4\-6\) \[Original Soundtrack\]](https://open.spotify.com/album/1bn4dWCtQfJnsuuUTbJFvQ) | 3:08 |
+| 7 | [Resist\. Rebel\. Rebuild.](https://open.spotify.com/track/2G1fZX0CNVMiGhgUs2QqeC) | [The Newton Brothers](https://open.spotify.com/artist/7dlJy6RJTqYprtHmWYBOv3) | [Marvel's Daredevil: Born Again \- Season 2: Vol\. 1 \(Episodes 1\-4\) \[Original Soundtrack\]](https://open.spotify.com/album/5okv8MnorM4j6AeCvO6hrX) | 2:52 |
+| 8 | [Black Tears](https://open.spotify.com/track/76MPOMsHa41j0AHZd7oFva) | [Tyler Bates](https://open.spotify.com/artist/75fIuwXxhZ1atNzWLMrgF0) | [Guardians of the Galaxy \(Original Score\)](https://open.spotify.com/album/3KxwtSwqC6Ed49laQpSlJM) | 2:43 |
+| 9 | [LFG \- Theme from "Deadpool & Wolverine"](https://open.spotify.com/track/5m14N7UR6nG69ccaQ0Qssa) | [Rob Simonsen](https://open.spotify.com/artist/2ZeUaZT3s3NSbeV7OS094J) | [Deadpool & Wolverine \(Original Motion Picture Soundtrack/Deluxe Edition\)](https://open.spotify.com/album/7tTd4gjNDz51x9jXHdP73D) | 1:49 |
+| 10 | [Thor: The Dark World \- From "Thor: The Dark World"/Score](https://open.spotify.com/track/5rQmuNRjKT6t33JlNJbc6I) | [Brian Tyler](https://open.spotify.com/artist/109FvbnDVNag1UcJDVpFlr) | [Thor: The Dark World \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2dTEXpN7fg9cJPKCCyDJ1y) | 2:10 |
 | 11 | [Doomsday](https://open.spotify.com/track/6acrekYEzNAcMnf6zF42we) | [ATEEZ](https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L) | [Doomsday \(From "MARVEL Rivals: Galactic Tunes Vol\. 3"\)](https://open.spotify.com/album/4Jwhfk6wfFj48ceVxSlj0M) | 3:15 |
 | 12 | [It's Bucky!](https://open.spotify.com/track/5VbZuUanVLWJBpgnjrPC5i) | [Son Lux](https://open.spotify.com/artist/3kZdsaTYgaaolNxpnJ4iDe) | [Thunderbolts\* \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5JTAY7hOUdzJx2GslB4nwc) | 1:16 |
 | 13 | [The Real Hero](https://open.spotify.com/track/3KHrXuByzDnDOaVR15rZH7) | [Alan Silvestri](https://open.spotify.com/artist/0Xk15jHKly4c3AhPr5vjoA) | [Avengers: Endgame \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6r4Vfnoifx2CLiTKCaKji8) | 5:54 |
@@ -95,4 +95,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5pOp62IUR81.md) - [plain]
 | 85 | [Showtime, A\-holes](https://open.spotify.com/track/35RaFNWvYLgutIP2sO8axR) | [Tyler Bates](https://open.spotify.com/artist/75fIuwXxhZ1atNzWLMrgF0) | [Guardians of the Galaxy Vol\. 2 \(Original Score\)](https://open.spotify.com/album/7zlX0VjDNoIXhZA1IzVN96) | 1:27 |
 | 86 | [Greater Together \(Album Version\)](https://open.spotify.com/track/7D3owndTfR0iPyRO7sHR3g) | [John Paesano](https://open.spotify.com/artist/3MhnTc9AODdRGMrtntEqIz), [Ben Billions](https://open.spotify.com/artist/5sPlkg8kBNhEMGNTMy8Ey5) | [Marvel's Spider\-Man 2 \(Original Video Game Soundtrack\)](https://open.spotify.com/album/5C3YrS6NdLwSrkNQWRAwLR) | 3:18 |
 
-Snapshot ID: `AAAAAMSwgbPQTgVDdaK2TAASo8F8EUpe`
+Snapshot ID: `AAAAAMfacbNevSRyVkD87YolZDcjbSAo`

@@ -4,7 +4,7 @@
 
 > Piezas acústicas que te ayudarán a enfocarte.
 
-128 songs - 6 hr 25 min
+129 songs - 6 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -76,6 +76,7 @@
 | [La Fogata](https://open.spotify.com/track/0lIee3QNGXfs0AVJr29yIo) | [Antonio Garcia Isaac](https://open.spotify.com/artist/7IH9NOjltyAfO5HsuAt9W3) | [La Fogata](https://open.spotify.com/album/72AEnJLKgvXxsPuVQAWPvi) | 2:32 | 2023-12-15 |  |
 | [La Frase Importante](https://open.spotify.com/track/6W4kU5OcSgSsn0e0yrZ6Na) | [El Equipo Del Norte](https://open.spotify.com/artist/3NlkrQ9iKKw6VZlWr0lk0U) | [La Frase Importante](https://open.spotify.com/album/7IGHlC1Vf7aOa5i4OaeVCu) | 3:02 | 2023-12-15 | 2025-02-25 |
 | [lago azul](https://open.spotify.com/track/5TaKQs2zs5EvEcZVeQKXcv) | [Jesse Edwards](https://open.spotify.com/artist/709zLNADbgTrKat7mNELgy) | [Camilla](https://open.spotify.com/album/57cP0FEzhoCtxvuge5fh2u) | 3:22 | 2023-12-15 |  |
+| [Las Calles de Sevilla](https://open.spotify.com/track/6Gmvj9SS4bD8GdG2OQtOCj) | [M\. Rose](https://open.spotify.com/artist/6mDntABgyJFtNZ3IkqCJIn) | [Las Calles de Sevilla](https://open.spotify.com/album/0aPTMa0ovUJ4YLS8txC33H) | 2:21 | 2026-12-18 |  |
 | [Lejos De Ti](https://open.spotify.com/track/7fpdfABPSZoTSrv6CSYIsw) | [Las Tres Abejas](https://open.spotify.com/artist/4AAGqhXf0H3FXHXkQzgLOi) | [Lejos De Ti](https://open.spotify.com/album/66vBj0KWsYEQUthU4gLmHO) | 3:11 | 2023-12-15 |  |
 | [Lisboa Antigua](https://open.spotify.com/track/2YAVQk1lzcWoNfhgSeAbcy) | [Joaquim da Silva](https://open.spotify.com/artist/1ssOJMbsSC24dNCIzuof7r) | [Lisboa Antigua](https://open.spotify.com/album/4VegrkVCRH26FZlHPXN9oL) | 2:37 | 2023-12-15 |  |
 | [Mais tarde](https://open.spotify.com/track/3OsoopvnzJWLErS19g6kkH) | [Margot Leavitt](https://open.spotify.com/artist/0eqVgQI4iTRtSBjclCTV5D) | [Mais tarde](https://open.spotify.com/album/76UFpZeSUJmxeefnkVmSSy) | 3:17 | 2023-12-15 |  |

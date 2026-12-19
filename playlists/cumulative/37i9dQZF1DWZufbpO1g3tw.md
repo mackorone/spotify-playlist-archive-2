@@ -4,7 +4,7 @@
 
 > Música en familia para todos los gustos
 
-343 songs - 20 hr 51 min
+344 songs - 20 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -253,6 +253,7 @@
 | [Piel Canela](https://open.spotify.com/track/7qBT9qcbtkLqrfm9LiTNB4) | [Cuco](https://open.spotify.com/artist/2Tglaf8nvDzwSQnpSrjLHP) | [Piel Canela](https://open.spotify.com/album/2sNKWMhg0kOHdPDlvl0w6t) | 1:42 | 2021-10-20 | 2022-12-22 |
 | [POLVO ROSA \(feat\. Snow Tha Product\)](https://open.spotify.com/track/2YYYxYVLMidrTkSGuYWD2Q) | [Cricket](https://open.spotify.com/artist/61OzoWX94CuVRqcqHaQx4R), [Santa Fe Klan](https://open.spotify.com/artist/4tm8CEdm4pkQsEh4jIr9Yp), [Yng Lvcas](https://open.spotify.com/artist/1NNRWkhwmcXRimFYSBpB1y), [Snow Tha Product](https://open.spotify.com/artist/3p3jPcp8b7WL9XYj4xlsWj) | [POLVO ROSA \(feat\. Snow Tha Product\)](https://open.spotify.com/album/4BmqaWWrg22IiW5UTeWeyK) | 3:48 | 2024-03-15 | 2024-05-24 |
 | [Por Una Lagrima](https://open.spotify.com/track/5XBtCDWEbrNMNYPl73SGu5) | [Marcos Flores](https://open.spotify.com/artist/3nYcUUXBpc8o7Iwgms5U6D), [Banda Jerez](https://open.spotify.com/artist/48LhRfIdXbGSxKrYcok6Tn) | [De Nueva Cuenta](https://open.spotify.com/album/0yyfGnZEgRiTWBmpzu1DL4) | 2:58 | 2022-10-28 | 2023-11-23 |
+| [PREGÚNTALE](https://open.spotify.com/track/0IosvjZunjOyxUqVgEaqrg) | [Edgar Barrera](https://open.spotify.com/artist/5p2QNI22POwnRWG3m9sPJB), [Keityn](https://open.spotify.com/artist/70gmCJBwFhY24cRxl4FqUu), [Grupo Frontera](https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW), [Grupo Firme](https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS) | [PREGÚNTALE](https://open.spotify.com/album/6IhSzxBGlZi3IYFNXa9tDp) | 3:33 | 2026-12-18 |  |
 | [Pvta Luna](https://open.spotify.com/track/33MeEaRCeIQMSRyFTr5ZJU) | [Neton Vega](https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa) | [Pvta Luna](https://open.spotify.com/album/0Cw2JMk1YfzkuXk7B1yBYa) | 3:18 | 2025-10-10 | 2026-12-11 |
 | [Pájaro Cenzontle](https://open.spotify.com/track/3QYQIrQ5ccLToSwFJ1cZcW) | [Son Rompe Pera](https://open.spotify.com/artist/0UKHKimjIGeFoS29LxWf4V) | [Batuco](https://open.spotify.com/album/3M8Eepfnzl2kaKyBVqjguX) | 3:40 | 2021-10-20 | 2023-11-23 |
 | [Pájaro Cenzontle](https://open.spotify.com/track/64nxvGPOjsIeVF99qhcKwn) | [Son Rompe Pera](https://open.spotify.com/artist/0UKHKimjIGeFoS29LxWf4V) | [Batuco](https://open.spotify.com/album/6E3Yb6f93bEEOyAzYwKCIQ) | 3:40 | 2021-10-20 | 2022-07-29 |
@@ -345,7 +346,7 @@
 | [¡Ay, Mi Corazón!](https://open.spotify.com/track/0GausS98RDplDHbITzyRMJ) | [Lusaí](https://open.spotify.com/artist/07az5xPssRyz3AwWTrISnB) | [¡Ay, Mi Corazón!](https://open.spotify.com/album/3qSj9um4kvtXA0ghXomqQw) | 3:55 | 2022-04-20 | 2022-10-29 |
 | [¡Ay, Mi Corazón!](https://open.spotify.com/track/1D8664oUPv5el6VLBkzi7e) | [Lusaí](https://open.spotify.com/artist/07az5xPssRyz3AwWTrISnB) | [¡Ay, Mi Corazón!](https://open.spotify.com/album/3SYeXGtFmXnwVQ10k0fRJ5) | 3:55 | 2022-04-20 | 2022-10-01 |
 | [¿A Dónde Van los Muertos?](https://open.spotify.com/track/1EnD6nyUG8FvCR1WH8V1cB) | [Kinky](https://open.spotify.com/artist/4WOIfFwyvx22jM0eg2fpKv) | [Reina](https://open.spotify.com/album/26dJbCfhnNR8behCRM3GGn) | 4:17 | 2024-01-16 | 2024-04-19 |
-| [¿A Dónde Van Los Muertos?](https://open.spotify.com/track/5GM1JrgJIkBUffYRa6f0XX) | [Kinky](https://open.spotify.com/artist/4WOIfFwyvx22jM0eg2fpKv) | [Reina De Lujo](https://open.spotify.com/album/3epHmXXmEAcM6ys20QLvk0) | 4:17 | 2024-04-12 |  |
+| [¿A Dónde Van Los Muertos?](https://open.spotify.com/track/5GM1JrgJIkBUffYRa6f0XX) | [Kinky](https://open.spotify.com/artist/4WOIfFwyvx22jM0eg2fpKv) | [Reina De Lujo](https://open.spotify.com/album/3epHmXXmEAcM6ys20QLvk0) | 4:17 | 2024-04-12 | 2026-12-19 |
 | [¿A Dónde Van Los Muertos?](https://open.spotify.com/track/6xfzArMzaOM2xJsoEja1oe) | [Kinky](https://open.spotify.com/artist/4WOIfFwyvx22jM0eg2fpKv) | [Reina \(Bonus Track Version\)](https://open.spotify.com/album/1KxsbEol0Bh7DVyTgz9oeL) | 4:17 | 2023-11-22 | 2024-01-21 |
 | [¿Dónde estabas tú?](https://open.spotify.com/track/3mNKgwNiyOkGPWCo3jV1Ap) | [Omara Portuondo](https://open.spotify.com/artist/1h4iSQAKdvAAm07l6FX6dy) | [Omara Portuondo \(Buena Vista Social Club Presents\)](https://open.spotify.com/album/49I0jh6YTRjT56eqZvR0fs) | 3:43 | 2021-10-20 | 2023-11-03 |
 | [¿Dónde Estabas Tú?](https://open.spotify.com/track/3EUxtYagZRbXB7is7UjSg7) | [Omara Portuondo](https://open.spotify.com/artist/1h4iSQAKdvAAm07l6FX6dy) | [Omara Portuondo \(Buena Vista Social Club Presents\)](https://open.spotify.com/album/1nEoXu83WPlqrfKAznidDw) | 3:47 | 2023-05-09 | 2023-11-23 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZxM58TRkuqg.md) - [plain]
 
 > Deretan musik Indonesia terpopuler saat ini\.  Cover: Warren Hue
 
-[Spotify](https://open.spotify.com/user/spotify) - 786,798 likes - 100 songs - 6 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 786,773 likes - 100 songs - 6 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZxM58TRkuqg.md) - [plain]
 | 99 | [Unspoken Goodbye](https://open.spotify.com/track/4R2TH8TO2JkjcHbWiQIgoD) | [Jordy Riz](https://open.spotify.com/artist/02b3NF3lcXPtBGDsrWAbfo) | [Never Ours](https://open.spotify.com/album/7IZqcST46LL3ByZTt4nbRu) | 3:36 |
 | 100 | [Apa Kabar?](https://open.spotify.com/track/34IPiW2cwzwBfH0c5dC6CV) | [Kunto Aji](https://open.spotify.com/artist/7dfFM5cBUOBmOH08sGNDcy) | [Apa Kabar?](https://open.spotify.com/album/28bXlA4cKzuZjFrEewVvW3) | 3:37 |
 
-Snapshot ID: `AAAAAEOFc5goaK8Ndi2tTTwOOt/bifsu`
+Snapshot ID: `AAAAAABYgTIk+OWZiT8xsUlSuMPn5/wZ`

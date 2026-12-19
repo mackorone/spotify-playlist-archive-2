@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 446802,
+  "num_followers": 446838,
   "original_name": "This Is The Offspring",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayCDAAAAAAC2csSOiR9pTSgzi0qGNc1c",
+  "snapshot_id": "ayHUgAAAAAALOJG9B4lrBUGImWIAmOXo",
   "tracks": [
     {
       "added_at": null,
@@ -223,22 +223,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Days Go By",
-        "url": "https://open.spotify.com/album/43NzXURI2kqUYBxWyV6Ep9"
-      },
-      "artists": [
-        {
-          "name": "The Offspring",
-          "url": "https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ"
-        }
-      ],
-      "duration_ms": 156000,
-      "name": "Slim Pickens Does The Right Thing And Rides The Bomb To Hell",
-      "url": "https://open.spotify.com/track/1feH81BVs89SplmcJzuh1F"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Rise And Fall, Rage And Grace",
         "url": "https://open.spotify.com/album/67v63ubEsvDUQkYMzI7A9t"
       },
@@ -251,6 +235,22 @@
       "duration_ms": 205946,
       "name": "Half-Truism",
       "url": "https://open.spotify.com/track/7xm8RWCCBYvEVx1VyErDa3"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Days Go By",
+        "url": "https://open.spotify.com/album/43NzXURI2kqUYBxWyV6Ep9"
+      },
+      "artists": [
+        {
+          "name": "The Offspring",
+          "url": "https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ"
+        }
+      ],
+      "duration_ms": 156000,
+      "name": "Slim Pickens Does The Right Thing And Rides The Bomb To Hell",
+      "url": "https://open.spotify.com/track/1feH81BVs89SplmcJzuh1F"
     },
     {
       "added_at": null,
@@ -403,22 +403,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Splinter",
-        "url": "https://open.spotify.com/album/6mVLRZmHfO3CQIk5e1WXBL"
-      },
-      "artists": [
-        {
-          "name": "The Offspring",
-          "url": "https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ"
-        }
-      ],
-      "duration_ms": 204240,
-      "name": "Spare Me The Details",
-      "url": "https://open.spotify.com/track/2mZ2h6VPJK2Xf2Nkik5r65"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Greatest Hits",
         "url": "https://open.spotify.com/album/5HDj9yjtyhPduBMVax56pg"
       },
@@ -463,6 +447,22 @@
       "duration_ms": 148663,
       "name": "Oi To The World!",
       "url": "https://open.spotify.com/track/3PCNP6H9g7NxgAXh6CG76S"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Splinter",
+        "url": "https://open.spotify.com/album/6mVLRZmHfO3CQIk5e1WXBL"
+      },
+      "artists": [
+        {
+          "name": "The Offspring",
+          "url": "https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ"
+        }
+      ],
+      "duration_ms": 204240,
+      "name": "Spare Me The Details",
+      "url": "https://open.spotify.com/track/2mZ2h6VPJK2Xf2Nkik5r65"
     },
     {
       "added_at": null,

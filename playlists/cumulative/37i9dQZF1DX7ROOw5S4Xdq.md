@@ -4,7 +4,7 @@
 
 > Ouça os últimos lançamentos da música Cristã\. Foto: Aline Barros
 
-3,873 songs - 13 day 16 hr 54 min
+3,873 songs - 13 day 16 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -3126,6 +3126,7 @@
 | [Sempre Que me Olhares \- Ao Vivo](https://open.spotify.com/track/2CxaMPE1uOCPtmO48b4Wz0) | [Som Do Reino](https://open.spotify.com/artist/4Bei91U4XakJsOUQVxH2Cq), [TOMATULUGAR](https://open.spotify.com/artist/44RfC7kgNNz6s2MD3gJqXX), [André Aquino](https://open.spotify.com/artist/6xHt6gUd0LMPtKm0XokFiq), [Marcos Brunet](https://open.spotify.com/artist/7cLoxFihGCVL3s1K3xHK4I) | [Sempre Que me Olhares \(Ao Vivo\)](https://open.spotify.com/album/6fAimW8PjjVeL2Wy3AVeHt) | 12:47 | 2024-11-08 | 2024-11-30 |
 | [Sempre Será Deus \(Ao Vivo\)](https://open.spotify.com/track/5N5UPNOhkcuF5mcP39BkRS) | [Jozyanne](https://open.spotify.com/artist/4oJ2DIfW0G5XQ9embSbIyh) | [Sempre Será Deus \(Ao Vivo\)](https://open.spotify.com/album/0BKwxsUF9s9MdfjoVSBd7K) | 4:47 | 2026-07-31 | 2026-08-15 |
 | [Sempre Te Amei / O Mandamento / Mais Que Um Diamante / Cheiro de Gratidão / Se Deus É Por Nós](https://open.spotify.com/track/1ITo1wNWFMfBzaGi2kWSQs) | [Daniel & Samuel](https://open.spotify.com/artist/2d8TXKlooYDA5nz6A5yFBU) | [Sempre Te Amei / O Mandamento / Mais Que Um Diamante / Cheiro de Gratidão / Se Deus É Por Nós](https://open.spotify.com/album/30sJ7T5aWnoQHFlNfQ00FY) | 7:10 | 2024-12-13 | 2024-12-28 |
+| [Sempre é Deus](https://open.spotify.com/track/4j1REA4E7jhIXszG9VuUTf) | [Thiagão](https://open.spotify.com/artist/4fcCRuk90UtfkJmTkGxmgw), [Wesley Cruz](https://open.spotify.com/artist/77A1ucBEoXxohcGB3fOSeN) | [Sempre É Deus, Pt\. 2](https://open.spotify.com/album/3YvTxkPNMu5ShQOSKgtv35) | 3:24 | 2026-12-18 |  |
 | [Senhor dos Exércitos \- Ao Vivo](https://open.spotify.com/track/6zeA7gTkx0Cttexj4XOiHr) | [Isaias Saad](https://open.spotify.com/artist/1THj0JI7zld7YDsWERcSUz), [Fernandinho](https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY) | [Senhor dos Exércitos \(Ao Vivo\)](https://open.spotify.com/album/3A18e58JoJ0SItSd62SVoG) | 4:41 | 2023-07-07 | 2023-07-22 |
 | [Senhor Te Louvo](https://open.spotify.com/track/0QfKwCYyx6ZEBWP1J1lsRb) | [João Liasch](https://open.spotify.com/artist/14bf70fSLj7nNUFYvuqEtG) | [Senhor Te Louvo](https://open.spotify.com/album/1hFS38hjlGF1MhXCzsoi3x) | 3:20 | 2024-09-27 | 2024-10-12 |
 | [Senhor, Eu Te Amo \(Ao Vivo\)](https://open.spotify.com/track/1FtPOWLPXpxjl50eIsfeCc) | [Eyshila](https://open.spotify.com/artist/3mbX6eftyC0S5l17m31ZSW) | [Senhor, Eu Te Amo \(Ao Vivo\)](https://open.spotify.com/album/0IpK3AANbgpbuq1Jht67iT) | 5:44 | 2025-11-07 | 2025-11-28 |
@@ -3417,7 +3418,6 @@
 | [Totalmente Dependente](https://open.spotify.com/track/4vwsV33SRn9sp81wQ1TqJM) | [Hiago Klayton](https://open.spotify.com/artist/2XcKlKmIFaf5AoOpfrvC6m), [ CGM \- Central Gospel Music](https://open.spotify.com/artist/0w3McsbWl0CdYnJ9SOruUq) | [Totalmente Dependente](https://open.spotify.com/album/5VUeY2sDCiG9nPPTPIAFpf) | 5:07 | 2026-10-30 | 2026-11-27 |
 | [Totalmente Poderoso \(Ao Vivo\)](https://open.spotify.com/track/2bT1dqHozRSLiTat7jhO2r) | [Sophia Vitória](https://open.spotify.com/artist/47neBS9tvIdGta1S3aq08v), [Elaine Martins](https://open.spotify.com/artist/4rVAT3ktBeOdexcKic0mC8) | [Totalmente Poderoso \(Ao Vivo\)](https://open.spotify.com/album/5yaupvi51aNood4uYEkvR0) | 3:40 | 2026-08-14 | 2026-09-11 |
 | [Trabalho Duro \- Deluxe](https://open.spotify.com/track/4GmyRRbamtB2G39PK7jhk7) | [2metro](https://open.spotify.com/artist/2X9dC91SeQxCJwWk2LyjEV) | [Trabalho Duro \- Deluxe](https://open.spotify.com/album/0JTucnGKKHiCUlUF1c3W9T) | 3:26 | 2024-08-30 | 2024-09-07 |
-| [Track 2](https://open.spotify.com/track/4j1REA4E7jhIXszG9VuUTf) | [Thiagão](https://open.spotify.com/artist/4fcCRuk90UtfkJmTkGxmgw) | [Sempre É Deus, Pt\. 2](https://open.spotify.com/album/3YvTxkPNMu5ShQOSKgtv35) | 0:00 | 2026-12-18 |  |
 | [Tragam Suas Vasilhas \- Ao vivo](https://open.spotify.com/track/4ixDVetdu4PkAHQuojumDM) | [Altomonte](https://open.spotify.com/artist/0og3M3KKOkuzyw2L6PH6tu), [Zoe Lilly](https://open.spotify.com/artist/65XV4wYM95HcitXnKDOFkp) | [Tragam Suas Vasilhas \(Ao Vivo\)](https://open.spotify.com/album/7IISqDRueMy006SHDOFWIO) | 7:19 | 2024-06-14 | 2024-06-29 |
 | [TRAIÇÃO NA MESA](https://open.spotify.com/track/5klH9yQ6VRFvfdP654eIg4) | [Israel Santos](https://open.spotify.com/artist/4YI34fXVNnt3gsRhXjRcSu) | [TRAIÇÃO NA MESA](https://open.spotify.com/album/0Eqbeu7lWpuIW2Kgsy3MOo) | 3:03 | 2025-09-05 | 2025-09-26 |
 | [Trajeto de Uma Oração](https://open.spotify.com/track/4oFTo955xdpdewPdkQUbh6) | [Pr\. Lucas](https://open.spotify.com/artist/5uBdPagL8e7AwfIzrM8zuS) | [Trajeto de Uma Oração](https://open.spotify.com/album/2KbS1m4cfGgPnolOC6KK7x) | 4:50 | 2024-09-27 | 2024-10-12 |

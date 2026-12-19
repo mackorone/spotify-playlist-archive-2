@@ -758,7 +758,7 @@
       ],
       "date_added": "2022-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 216208,
       "name": "C\u00f3mo Poder Olvidar - Spotify Sad Sierre\u00f1o Holiday Singles",
       "url": "https://open.spotify.com/track/4OZCu7pKTrlkFEScQiaBPw"
@@ -2102,7 +2102,7 @@
       ],
       "date_added": "2025-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 203109,
       "name": "Lleg\u00f3 Navidad",
       "url": "https://open.spotify.com/track/3AknclWyWPLqIyUEyLPmKi"
@@ -2414,6 +2414,28 @@
       "duration_ms": 181574,
       "name": "Mi Regalito Eres T\u00fa",
       "url": "https://open.spotify.com/track/2Oej5AvQmrjaReH7zQq7MQ"
+    },
+    {
+      "album": {
+        "name": "Mi Unico Regalo",
+        "url": "https://open.spotify.com/album/44auReNF92olTEs6oXfsji"
+      },
+      "artists": [
+        {
+          "name": "Dylan",
+          "url": "https://open.spotify.com/artist/6MNDsKmYfRubMvFbKaIZiL"
+        },
+        {
+          "name": "Eix",
+          "url": "https://open.spotify.com/artist/384MqcXCGGFh9UcjI5Tpc5"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161142,
+      "name": "Mi Unico Regalo",
+      "url": "https://open.spotify.com/track/3Gxnu0Duxt424X6WPm8ofc"
     },
     {
       "album": {
@@ -3192,7 +3214,7 @@
       ],
       "date_added": "2022-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 206000,
       "name": "Por Ti - Spotify Sad Sierre\u00f1o Holiday Singles",
       "url": "https://open.spotify.com/track/49NNSyz1YPHIYmtfNdJ9zT"
@@ -3696,6 +3718,28 @@
       "duration_ms": 191117,
       "name": "Solo En Navidad",
       "url": "https://open.spotify.com/track/1mUWJgTCug0Fq1vLtdqUjl"
+    },
+    {
+      "album": {
+        "name": "Suena A Navidad (Jingle Bells)",
+        "url": "https://open.spotify.com/album/27PCW82NxxbqqkfYJgAZ1v"
+      },
+      "artists": [
+        {
+          "name": "Mariachi Divas de Cindy Shea",
+          "url": "https://open.spotify.com/artist/3D5AzlMCW0gCYlNvFANoEd"
+        },
+        {
+          "name": "Lupita Infante",
+          "url": "https://open.spotify.com/artist/6tljZS5Y8cTsYagpA2pBpJ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123734,
+      "name": "Suena A Navidad (Jingle Bells)",
+      "url": "https://open.spotify.com/track/5ngRS4twuJvBPY2Ul5cdPx"
     },
     {
       "album": {
@@ -4394,7 +4438,7 @@
       ],
       "date_added": "2025-12-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 162709,
       "name": "voy a pedirte a ti (esta navidad)",
       "url": "https://open.spotify.com/track/7dziPQ5f3Qek1rHouGzsrM"

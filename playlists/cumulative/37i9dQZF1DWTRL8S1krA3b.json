@@ -937,6 +937,28 @@
     },
     {
       "album": {
+        "name": "Christmas In Prison (feat. Josiah and the Bonnevilles)",
+        "url": "https://open.spotify.com/album/7t9jVz0Rio8AMxq0cc9NnK"
+      },
+      "artists": [
+        {
+          "name": "Max Alan",
+          "url": "https://open.spotify.com/artist/5iZ49r3ayCqsUesaetPDcr"
+        },
+        {
+          "name": "Josiah and the Bonnevilles",
+          "url": "https://open.spotify.com/artist/3FMcVBx2TMq2f5gEPcUieC"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189306,
+      "name": "Christmas In Prison (feat. Josiah and the Bonnevilles)",
+      "url": "https://open.spotify.com/track/6i1BIjkp0BrdXAZlYtcs5z"
+    },
+    {
+      "album": {
         "name": "Christmas In The Backyard",
         "url": "https://open.spotify.com/album/29beFzNrz6x5wI3vAqJytO"
       },

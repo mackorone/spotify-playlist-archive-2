@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,021 songs - 7 day 8 hr 7 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,022 songs - 7 day 8 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3029,5 +3029,6 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3019 | [Fuego](https://open.spotify.com/track/67JUtmI4tx5nSSCt9uiftp) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Quédate Aquí](https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v) | 4:07 |
 | 3020 | [Anonyme](https://open.spotify.com/track/3e7aoXFSusVxVkfhaUBe3q) | [Foad Jafari](https://open.spotify.com/artist/0bD1tTxPLVkAFvaHliwAnk) | [Anonyme](https://open.spotify.com/album/4WZeQCts2PmQRxkGERGsvH) | 2:50 |
 | 3021 | [Con Verte Respirar](https://open.spotify.com/track/0l1BjzTyjFl9iUBGhaRlKM) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Quédate Aquí](https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v) | 3:50 |
+| 3022 | [Conversation With Me](https://open.spotify.com/track/7IBDtFIsTZzZS8pQhTTWoS) | [Ghost VnX](https://open.spotify.com/artist/7eWmMe9oiDdCuGkIkOsjQA) | [Conversation With Me](https://open.spotify.com/album/1DyEmeBIVMHg8TOcp9Yqab) | 2:00 |
 
-Snapshot ID: `AAAMpq8jClg2q98vZY5fZUfw/wiR+U97`
+Snapshot ID: `AAAMp1acO5H/+G7efsxiQ1ML93PTwyxE`

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u7121\u8ad6\u98a8\u683c\u6c23\u5473\u5ee0\u724c\u51fa\u8eab\uff0c\u5531\u4f5c\u8868\u73fe\u6e05\u6e05\u695a\u695a\uff01Cover: \u5e15\u5d0e\u62c9PACHILA",
+  "description": "\u7121\u8ad6\u98a8\u683c\u6c23\u5473\u5ee0\u724c\u51fa\u8eab\uff0c\u5531\u4f5c\u8868\u73fe\u6e05\u6e05\u695a\u695a\uff01Cover: \u90c1\u53ef\u552f",
   "name": "\u8072\u6027\u4e0d\u7f88",
   "tracks": [
     {
@@ -5286,7 +5286,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 174193,
       "name": "Dark Horse",
       "url": "https://open.spotify.com/track/2bYjHJN7rucBIkgCuhNcJ6"
@@ -8823,6 +8823,24 @@
     },
     {
       "album": {
+        "name": "GPT",
+        "url": "https://open.spotify.com/album/19g6dvBQhyPvhQyDrRSf6i"
+      },
+      "artists": [
+        {
+          "name": "ana",
+          "url": "https://open.spotify.com/artist/4FltjZrBvXgVkoN591o4jR"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193987,
+      "name": "GPT",
+      "url": "https://open.spotify.com/track/6RCuBCzEII87rTfapZFfT0"
+    },
+    {
+      "album": {
         "name": "Grilled Chicken Caesar Salad",
         "url": "https://open.spotify.com/album/0w8LdAgt20Ci75O8vYRWdp"
       },
@@ -10451,6 +10469,24 @@
     },
     {
       "album": {
+        "name": "Idek",
+        "url": "https://open.spotify.com/album/6jCia28lYa1G4ONvD9wnWx"
+      },
+      "artists": [
+        {
+          "name": "\u73c2\u62c9\u742a Collage",
+          "url": "https://open.spotify.com/artist/1YtYHaWLV0IU7SwhvG6Luk"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 278450,
+      "name": "Idek",
+      "url": "https://open.spotify.com/track/7t69n8Nrma7vOdCfZ1wG2N"
+    },
+    {
+      "album": {
         "name": "idk wts is this...maybe local shit",
         "url": "https://open.spotify.com/album/4QmUPPZFLeSadtkLInkRA9"
       },
@@ -11132,7 +11168,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 157500,
       "name": "IV Drip",
       "url": "https://open.spotify.com/track/1HX10fp5NygwksWg6x7edm"
@@ -25054,7 +25090,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 189344,
       "name": "\u4e00\u5c0d\u4e00",
       "url": "https://open.spotify.com/track/4sut0wodsc2Vxm4HevjZpK"
@@ -42049,6 +42085,24 @@
     },
     {
       "album": {
+        "name": "CD\u51fa\u53e3",
+        "url": "https://open.spotify.com/album/6gpAHrE8UnkCvJM9ydAC4T"
+      },
+      "artists": [
+        {
+          "name": "\u66f9\u6eaaCD",
+          "url": "https://open.spotify.com/artist/05pPbQdJlMJWxAHlT8juYl"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 322304,
+      "name": "\u5b64\u7368\u7684",
+      "url": "https://open.spotify.com/track/6Tb9BojSDoFBKOWkiriTcc"
+    },
+    {
+      "album": {
         "name": "\u5b64\u7368\u7684\u5929\u880d The Loneliest Scorpion",
         "url": "https://open.spotify.com/album/59dF4r5yzxmLe3P7dE3wIs"
       },
@@ -44301,6 +44355,24 @@
     },
     {
       "album": {
+        "name": "\u5e73\u539f",
+        "url": "https://open.spotify.com/album/3nDG5Em4dSWbi16fN8l84g"
+      },
+      "artists": [
+        {
+          "name": "Yisa Yu",
+          "url": "https://open.spotify.com/artist/75CM5fojYdKYD0xYSFh22Z"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216501,
+      "name": "\u5e73\u539f",
+      "url": "https://open.spotify.com/track/1t3qDoU3uI1Jn8SukbFZ27"
+    },
+    {
+      "album": {
         "name": "\u5e73\u539f\u4e0a\u7684\u706b\u7130",
         "url": "https://open.spotify.com/album/6X1pxcmtzP3y3fSp7WrZdz"
       },
@@ -45322,7 +45394,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 184396,
       "name": "\u5fae\u91ba\u7684\u611b - \u5f71\u96c6\u300a\u5fae\u91ba\u5927\u98ef\u5e971980s\u300b\u63d2\u66f2",
       "url": "https://open.spotify.com/track/6QoPFe7jvqMF2tTHBFNPsH"
@@ -71048,7 +71120,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 179796,
       "name": "\u8584\u8377\u7da0\u8272",
       "url": "https://open.spotify.com/track/1BspmOVjMeIDLU3kPriNcf"
@@ -77168,6 +77240,28 @@
       "duration_ms": 200176,
       "name": "\u9178\u6885\u9b3c\u81c9",
       "url": "https://open.spotify.com/track/6tHUhfsQdfCLV0aTOAt33V"
+    },
+    {
+      "album": {
+        "name": "\u6f02\u6d6e\u5cf6",
+        "url": "https://open.spotify.com/album/4Thd5QauUbgBlfkQfRjX6X"
+      },
+      "artists": [
+        {
+          "name": "Cliff",
+          "url": "https://open.spotify.com/artist/76KAKnuU3rFJn0BSrm2vwO"
+        },
+        {
+          "name": "\u5f35\u5929\u5049",
+          "url": "https://open.spotify.com/artist/1rpohrhAeagU1iCZpvg0Ew"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200000,
+      "name": "\u9178\u6885\u9b3c\u81c9 (feat. \u5f35\u5929\u5049)",
+      "url": "https://open.spotify.com/track/5K8BRXT388Ot2hozR293cn"
     },
     {
       "album": {

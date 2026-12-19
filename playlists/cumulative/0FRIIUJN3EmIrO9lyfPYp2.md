@@ -4,7 +4,7 @@
 
 > updated with new <a href="https://youtube.com/c/dreamscapeyt">youtube uploads</a>...
 
-1,134 songs - 1 day 15 hr 22 min
+1,139 songs - 1 day 15 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -214,6 +214,7 @@
 | [day 52](https://open.spotify.com/track/1qCS3JUdkJ9ajySBXl5x0X) | [statika](https://open.spotify.com/artist/3KPFNV6o4yLNlhNGPBGz83) | [wallwatching](https://open.spotify.com/album/14w1OvfR3mDpmjUYLqqnUD) | 2:23 | 2026-08-01 |  |
 | [day dreams](https://open.spotify.com/track/1z23afc7Y0BNAhuz5Yh4kB) | [Geego Boy](https://open.spotify.com/artist/4lYlJVXSRFSmHOrRct5HsK) | [Fading Echoes](https://open.spotify.com/album/5XHkSVUjS2EYGseEj2beTD) | 1:24 | 2025-06-27 | 2026-01-03 |
 | [daydream](https://open.spotify.com/track/0JwTsFo9VCDCpEnxjCgSU9) | [.diedlonely](https://open.spotify.com/artist/2LbjW13j6rNtFgYcPjR2ur), [Fujiwara](https://open.spotify.com/artist/2Cr0utmWeACahVtcJwnwVX) | [daydream](https://open.spotify.com/album/2hnODuCBmKDc0Aq0J0raR1) | 2:08 | 2026-03-27 |  |
+| [dear yesterday](https://open.spotify.com/track/3jWFl1b8pF7ziFGJzyRmDJ) | [hiræth](https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf) | [dear yesterday](https://open.spotify.com/album/0bTvKBnJnJ0C9oW3EgfzbX) | 2:40 | 2026-12-18 |  |
 | [deletemyself](https://open.spotify.com/track/3ErRG6n9UKiA7A3X9ZctEJ) | [énouement](https://open.spotify.com/artist/4Si65uDCzmOuXSLocLHiaU), [hiræth](https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf) | [deletemyself](https://open.spotify.com/album/6F84Q8A1hBjhUO5esrfljc) | 2:16 | 2025-09-20 |  |
 | [delight](https://open.spotify.com/track/3kr7IKSSmOI2qHTs24s38D) | [CNQR+](https://open.spotify.com/artist/0Yoj4rKPSKtGEFHEvGNHuj), [les](https://open.spotify.com/artist/6V8L1msbb4Hl8psDzB58bi) | [delight](https://open.spotify.com/album/7jb5KzPcOFIROCZ6nJpTOU) | 2:04 | 2025-06-20 |  |
 | [derealization \- slowed](https://open.spotify.com/track/6HEtHj1ifIVBW4sjKh9ylo) | [this voice in my head](https://open.spotify.com/artist/4veu6m04pjS1xl8mx1cIG5) | [derealization](https://open.spotify.com/album/2j9NklOoq39g0qPucokbf2) | 1:46 | 2025-11-21 |  |
@@ -330,6 +331,7 @@
 | [face in the window](https://open.spotify.com/track/1bEayhuQZk1N5Ybx9S3Far) | [Soli2ude](https://open.spotify.com/artist/7ubxVOWczeDrGXewrxeNpu) | [broken dreams](https://open.spotify.com/album/5meV7MUTXITWkvikfkZnpN) | 2:03 | 2025-05-02 |  |
 | [fade away](https://open.spotify.com/track/6Ccy5ZiRYNdKHcFuMRtFea) | [Etsu](https://open.spotify.com/artist/1KevMNL4UNuuESpeV7iVrk) | [fade away](https://open.spotify.com/album/1z7QZ4RUmGAb0WwtzwlgP5) | 1:22 | 2026-03-22 |  |
 | [fade into light](https://open.spotify.com/track/3KyWZt5V5FIrkIFIzxHU8q) | [énouement](https://open.spotify.com/artist/4Si65uDCzmOuXSLocLHiaU) | [fade into light](https://open.spotify.com/album/3Du1wXc6ROKOj2Nkr9kRnG) | 2:10 | 2026-04-10 |  |
+| [fade into light \(Passa Tempo remix\)](https://open.spotify.com/track/5ICB7wym9wvEW0GtlvQ3uM) | [énouement](https://open.spotify.com/artist/4Si65uDCzmOuXSLocLHiaU), [Passa Tempo](https://open.spotify.com/artist/6Qpnrt9GMCBN54ec9eTsAu) | [fade into light \(Passa Tempo remix\)](https://open.spotify.com/album/45DZGx6OvXWJRFiguYua4q) | 2:48 | 2026-12-18 |  |
 | [faded](https://open.spotify.com/track/0aFvB8Zw14oXmb8iF7cgwO) | [sasa.mp3](https://open.spotify.com/artist/6kkUSbZyCWq8fx0Kx46lDS) | [faded](https://open.spotify.com/album/3fSpaPSR6e9SX8JRmt9Njd) | 2:21 | 2025-01-31 |  |
 | [faded away](https://open.spotify.com/track/7I0zqk6HGvbkEBN5BgJKsp) | [Adlersdamn](https://open.spotify.com/artist/1SJJcmvCHV9ElfZEw5DvPO) | [faded away](https://open.spotify.com/album/4oHYhK3dMLIK7Ey9AYGZwn) | 2:06 | 2025-08-02 | 2026-01-03 |
 | [faded letters](https://open.spotify.com/track/03PQirdpPFtSZk93r1ySFW) | [gaua](https://open.spotify.com/artist/47RkbrYM4wkU4mnOFZHQpT) | [faded letters](https://open.spotify.com/album/6qBVQpdOwIsgyeE8K9fJlu) | 1:51 | 2026-02-27 |  |
@@ -507,6 +509,7 @@
 | [i was born to be loved](https://open.spotify.com/track/69UYwja6nKskWFCh7gxXLP) | [forworn](https://open.spotify.com/artist/7JfmD7ppQAdkpWbqbGunko) | [i was born to be loved](https://open.spotify.com/album/7L3AuhwO5RV5cn5mRUwmnw) | 1:38 | 2026-05-16 |  |
 | [i was invisible](https://open.spotify.com/track/5rqdYQiV2LFyJl3EDoRm27) | [still surface](https://open.spotify.com/artist/2uRI6ZNZLsmNnc7qRoyOcs) | [i was invisible](https://open.spotify.com/album/0JICPnL60SwOox1bBWYltQ) | 2:03 | 2026-09-12 |  |
 | [i wasn’t important](https://open.spotify.com/track/34fzusvpcyCPWEqSMHqN7J) | [empty street](https://open.spotify.com/artist/7ELpHgqHZTRYMlIt1vm89X) | [false friendship](https://open.spotify.com/album/75J9z94NlFud8dXIcniGVv) | 2:09 | 2026-05-09 |  |
+| [i wish i could go](https://open.spotify.com/track/1t81u6HRGXXUPNHbR9kmtk) | [remind me](https://open.spotify.com/artist/60xAlF5GiiiIY7uvQL9NxI) | [i wish i could go](https://open.spotify.com/album/29Ld5BIHaGuKYrsKltuRVE) | 2:08 | 2026-12-18 |  |
 | [i would give anything to hold your hand](https://open.spotify.com/track/5UGc31Eu1IVtXmNKegEtce) | [alixe.](https://open.spotify.com/artist/5CqGgJNg6sTMBr8KbBCqYn), [Bluegaze](https://open.spotify.com/artist/01pwFek4TL5JjzczP9lriM) | [i would give anything to hold your hand](https://open.spotify.com/album/61UHUI4n7QdlpGizdOW7gR) | 2:14 | 2026-02-27 |  |
 | [i'll be there for you](https://open.spotify.com/track/4D74ASV653kLqL16GqHIXj) | [Mineve](https://open.spotify.com/artist/5wjoFDv800hd0vRsp4RRo5), [Meltone](https://open.spotify.com/artist/1dUCNPeKalY47gZ7DKOLQI), [deneb](https://open.spotify.com/artist/7Jro097UIKHEzMEWWiio5P) | [i'll be there for you](https://open.spotify.com/album/3pDsMRzvkkk5yUcQuStQHJ) | 1:58 | 2025-11-07 | 2026-01-03 |
 | [i'll make you proud](https://open.spotify.com/track/7w9cTuLKoeVbKCfIh247WM) | [castle hearts](https://open.spotify.com/artist/76RNkLoEvMKNJM1OxkBRBe) | [i'll make you proud](https://open.spotify.com/album/1Cx9vG10ddVMBufcoaszKL) | 2:03 | 2025-04-18 |  |
@@ -950,6 +953,7 @@
 | [that one august morning](https://open.spotify.com/track/0C6Lxsme4Si2n6XDlqKse4) | [Unnholy](https://open.spotify.com/artist/5um0tGaoeKhLVjLjPFG0UX) | [noise garden](https://open.spotify.com/album/7uJFQOC6p1ANPrrhguuTVG) | 1:30 | 2025-03-14 |  |
 | [the art of being yourself](https://open.spotify.com/track/0gZylhIStzDsw22qrtqHow) | [Dean Korso](https://open.spotify.com/artist/0X7zZBoY6ObInbi8IUVfpx) | [the art of being yourself](https://open.spotify.com/album/1i7NmkjDUxN3DPyG7xcBua) | 2:03 | 2025-04-11 |  |
 | [the day after you went](https://open.spotify.com/track/5vveVB5F2sKNzqvQrwm3YU) | [hiræth](https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf) | [the day after you went](https://open.spotify.com/album/0daMBK72KTALWnU0UrbiGG) | 1:58 | 2026-08-01 |  |
+| [the first snow with you](https://open.spotify.com/track/4Ku64qT40i7IdSdrb2VHfS) | [mzzz](https://open.spotify.com/artist/6MP8apwI0LmBEG5tmh8hyI), [.nobackup](https://open.spotify.com/artist/4bme4uyaMe7Net55YCUgCV) | [the first snow with you](https://open.spotify.com/album/3nKzCnEBWu4r3dKNMBBZQ0) | 1:27 | 2026-12-18 |  |
 | [the healing fields](https://open.spotify.com/track/33qrQyleeBfVHxoQWoKG8E) | [Unnholy](https://open.spotify.com/artist/5um0tGaoeKhLVjLjPFG0UX) | [the healing fields](https://open.spotify.com/album/6mSQ87ZrNwZ6mqzTxz0Gbe) | 2:07 | 2025-05-30 |  |
 | [the hurt](https://open.spotify.com/track/0Shn2iTLYHkRhd7JzinWDN) | [inertia.](https://open.spotify.com/artist/3g0TdQT1NW2ZQUiertTxxH) | [the hurt](https://open.spotify.com/album/0r3OwvHfOStezfQluI0iaL) | 2:11 | 2025-07-19 |  |
 | [the last morning we had](https://open.spotify.com/track/5nXpTvEMnLJ0EZeRJIdjzE) | [Unnholy](https://open.spotify.com/artist/5um0tGaoeKhLVjLjPFG0UX), [les](https://open.spotify.com/artist/6V8L1msbb4Hl8psDzB58bi) | [the last morning we had](https://open.spotify.com/album/3NWx0GBmcEsTiy14FAEyMC) | 2:00 | 2025-09-20 |  |
@@ -1036,6 +1040,7 @@
 | [vision](https://open.spotify.com/track/7KI8NevbMiDe9IF1q18ghA) | [Fabient](https://open.spotify.com/artist/4IpyzrRwL6yMgbTqPvXY1I) | [What can be seen behind close doors](https://open.spotify.com/album/0HpXiM6mKa1vCfprKrcW4T) | 2:47 | 2026-12-02 |  |
 | [vital signs](https://open.spotify.com/track/0QDDFcVqm9nwFrk37L5mGo) | [distvnt](https://open.spotify.com/artist/5N92pkygd7ftsemgq1iLxO) | [vital signs](https://open.spotify.com/album/0kZWXRLvCk8yb0QQze4JVw) | 1:48 | 2025-08-15 | 2026-01-03 |
 | [voener](https://open.spotify.com/track/68pDOV1Ba3VtXZGzurNhJk) | [hiræth](https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf), [énouement](https://open.spotify.com/artist/4Si65uDCzmOuXSLocLHiaU) | [ambient furniture vol\. 1](https://open.spotify.com/album/67UXMf6wcWrn6t8tkRDukq) | 1:41 | 2026-10-11 |  |
+| [voices from the stars](https://open.spotify.com/track/1wbNNrKZgCiD0Tk0A7n7vF) | [sevenlies](https://open.spotify.com/artist/5Rk8mfDsfEfTWfh3EsY9n7) | [voices from the stars](https://open.spotify.com/album/2qEYXhoJtha96rlirqeHpA) | 2:12 | 2026-12-18 |  |
 | [Void Stare](https://open.spotify.com/track/0oCwhhwFCax6n78a9Sr4wK) | [Imxone](https://open.spotify.com/artist/5dQkXg88bY6gNMyNo3gtDP) | [Void Stare](https://open.spotify.com/album/7IKRN8KkXyQcvbHd1rIZct) | 2:31 | 2025-04-25 |  |
 | [Voyage](https://open.spotify.com/track/0EkYU9pOXv66UFV9ySZ6Nn) | [jakub.](https://open.spotify.com/artist/7hUhXAakX6BPEcosMTAPUI) | [Voyage](https://open.spotify.com/album/2KglvZwgcpljMww8BhoaoL) | 1:54 | 2025-02-14 |  |
 | [vybor...](https://open.spotify.com/track/4PamLAmkAWOM0GvIiGpGEd) | [Ybyrayy](https://open.spotify.com/artist/47tK41FkaXhZOMGszQrYBs) | [vybor...](https://open.spotify.com/album/4H5KavUesccONARdEjislu) | 0:55 | 2026-03-07 |  |

@@ -1311,6 +1311,28 @@
     },
     {
       "album": {
+        "name": "Chulbula",
+        "url": "https://open.spotify.com/album/1gs68JIJHiHyhtTFnVqARo"
+      },
+      "artists": [
+        {
+          "name": "Inayat Kaur Bajaj",
+          "url": "https://open.spotify.com/artist/3tUsiQAwzswWX1pTflob0o"
+        },
+        {
+          "name": "Jaya Rohilla",
+          "url": "https://open.spotify.com/artist/6hAMialSGkEoYb0eMtPjAH"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183642,
+      "name": "Chulbula",
+      "url": "https://open.spotify.com/track/5JL4vd0GNc5jehvUI5eezc"
+    },
+    {
+      "album": {
         "name": "Daira",
         "url": "https://open.spotify.com/album/1ObrRiBiUCUSiVw8skwxcM"
       },
@@ -2788,7 +2810,7 @@
       ],
       "date_added": "2026-02-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 173597,
       "name": "Jaan Se Zyada",
       "url": "https://open.spotify.com/track/4MuqA3HaelY0K7OfUHQEOP"

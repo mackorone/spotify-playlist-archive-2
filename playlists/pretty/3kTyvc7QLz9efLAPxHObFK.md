@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 
 > 
 
-[Jesseka](https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6) - 18 likes - 3,310 songs - 7 day 1 hr 49 min
+[Jesseka](https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6) - 18 likes - 3,313 songs - 7 day 1 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -2767,7 +2767,7 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 | 2757 | [Never Back Down](https://open.spotify.com/track/6FaX8toA9F6xPZV0R5crjo) | [Wildstylez](https://open.spotify.com/artist/0wr85NuJuAYZsRzP1lJgiV), [Amanda Collis](https://open.spotify.com/artist/2RXmfgMl9V8akCT4wzTyE9) | [Never Back Down \(feat\. Amanda Collis\)](https://open.spotify.com/album/11f8UIsIIPBpktwx9dw1mn) | 3:42 |
 | 2758 | [Ready For You](https://open.spotify.com/track/4yVTnXsyTh62XHzl14J90A) | [K\-Style](https://open.spotify.com/artist/0O3T7774twOW0Wv1asJvp9), [Haino](https://open.spotify.com/artist/1m4CI21615FVSZzTnzYxkC) | [Ready For You](https://open.spotify.com/album/2qh4t21NA9CYaj5KLYxTgU) | 3:43 |
 | 2759 | [RUNNING 2 U](https://open.spotify.com/track/51eW7OE7mjMbvlGaPmh5Qq) | [Frontliner](https://open.spotify.com/artist/7momuad2Twkv5O7MY3dODa), [DEEZL](https://open.spotify.com/artist/5Gmt205UikGABaRkBaTX5L) | [RUNNING 2 U](https://open.spotify.com/album/5c7CbTGh9yiwelIUBVLaLo) | 2:31 |
-| 2760 | [Jingle Bell Rock \- TCM Hardstyle Remix](https://open.spotify.com/track/1LWOHNpVaMVQQGkUyycFBK) | [Kayote](https://open.spotify.com/artist/5h9NCujJrwNVZz9bDIDbvn), [Roman Messer](https://open.spotify.com/artist/25DnzR3jtrD8StkyyRCvHR), [TCM](https://open.spotify.com/artist/26JDxOz4FrVBX1AquFCzdp) | [Project Xmas \(A Not So Silent Night\)](https://open.spotify.com/album/52HXbHCG60p5meflbQrBEL) | 2:37 |
+| 2760 | [Jingle Bell Rock \- TCM Hardstyle Remix](https://open.spotify.com/track/1LWOHNpVaMVQQGkUyycFBK) | [Kayote](https://open.spotify.com/artist/5h9NCujJrwNVZz9bDIDbvn), [Roman Messer](https://open.spotify.com/artist/25DnzR3jtrD8StkyyRCvHR), [TCM](https://open.spotify.com/artist/26JDxOz4FrVBX1AquFCzdp), [WINTERWERK](https://open.spotify.com/artist/4WIUDQVnOPhEMic9RjQiLD) | [Project Xmas \(A Not So Silent Night\)](https://open.spotify.com/album/52HXbHCG60p5meflbQrBEL) | 2:37 |
 | 2761 | [Psycho Side](https://open.spotify.com/track/0Gc2pw8kQcuiVBzeJuCXkP) | [Double Trouble](https://open.spotify.com/artist/5GPepE4EJ70TsAFBlkaF7A) | [Psycho Side](https://open.spotify.com/album/5ii1cRbtOEvyJlvvKpsaZ1) | 2:20 |
 | 2762 | [Filthy](https://open.spotify.com/track/1G2oCe9UAfOD4gXS2FDsZO) | [The Dope Doctor](https://open.spotify.com/artist/5aoT8gj20bt8UN42nzbAHh) | [Filthy](https://open.spotify.com/album/09oSzs8M8Xr88lKseHbJQP) | 2:16 |
 | 2763 | [DAMN GIRL](https://open.spotify.com/track/2R4P8huZXkvp8kXWsTuUcN) | [Dr.Z](https://open.spotify.com/artist/5kcfpIWkJYRZYW0cvgyl2N) | [DAMN GIRL](https://open.spotify.com/album/5WDskXkHwsP72NdisXFJA3) | 2:39 |
@@ -3318,5 +3318,8 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 | 3308 | [Milano](https://open.spotify.com/track/5zXJ0W534E969nKPaiKOhW) | [Devin Wild](https://open.spotify.com/artist/4ksdbwHbqSmv7sWP3W6L21), [The Purge](https://open.spotify.com/artist/4CyjDlfEi7Sb4NLgWP0x3w) | [Milano](https://open.spotify.com/album/5QOZniDI91kfekZUZDxbAi) | 3:42 |
 | 3309 | [EXECUTED](https://open.spotify.com/track/6i9kA1HXkWOsBikkyDUM9J) | [Revelation](https://open.spotify.com/artist/4xSp6WltH5N47OrAu4pjKw), [Damaxy](https://open.spotify.com/artist/7iH754eigCrs80sQ08MFAx), [Detailed](https://open.spotify.com/artist/4iqEVZEav7vIiv1HStr6Gx) | [THE LAST LIVE EP](https://open.spotify.com/album/6UX13WwlGcFUik4Qmk844m) | 3:07 |
 | 3310 | [Believe](https://open.spotify.com/track/6aLZ59hkLHLJSlzG0ISzO5) | [Dual Damage](https://open.spotify.com/artist/05bETZtzSdUI5fconFIKRX) | [Believe](https://open.spotify.com/album/6n1namopqxohyaAycbtuta) | 1:48 |
+| 3311 | [Up To No Good](https://open.spotify.com/track/4kECnm9sXBOLuCywEdn1dL) | [Restricted](https://open.spotify.com/artist/7mx6iGwPF157vXwYcl1DQ3) | [Up To No Good](https://open.spotify.com/album/57F2EG7zGl0CErYkGBjeYP) | 4:06 |
+| 3312 | [HARD MUSIC](https://open.spotify.com/track/6Hp1vfjEodmIgZsTyBiEiy) | [Cardination](https://open.spotify.com/artist/4toQz3bR47E3eTqP8PssZm), [Mortis](https://open.spotify.com/artist/3tajJBYnLR0spUlPS2NhnM) | [HARD MUSIC](https://open.spotify.com/album/5QjoSGftO9v3yM0SL5458K) | 2:07 |
+| 3313 | [I Just Died In Your Arms](https://open.spotify.com/track/6z8JADaaOyc6c4P1YVSyLl) | [Unproven](https://open.spotify.com/artist/5WPHwuzXyFyIheuZKM42lI) | [I Just Died In Your Arms](https://open.spotify.com/album/42Nf2nwWr18ojzJ0PHb6rY) | 3:02 |
 
-Snapshot ID: `AAANZxrkYu1hd2SliSZoJIZzT6HE2l5f`
+Snapshot ID: `AAANalG2zFolowDQ9XUsxnoYsfrN5XYx`

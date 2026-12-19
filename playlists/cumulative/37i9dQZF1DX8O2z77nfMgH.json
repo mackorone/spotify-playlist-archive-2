@@ -90288,6 +90288,24 @@
     {
       "album": {
         "name": "El Malo",
+        "url": "https://open.spotify.com/album/2FVhfvNVSvyYi37TD8JARO"
+      },
+      "artists": [
+        {
+          "name": "Manuel Medrano",
+          "url": "https://open.spotify.com/artist/0i5iO6icb7kxg48thi9gBM"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248531,
+      "name": "El Malo",
+      "url": "https://open.spotify.com/track/2ryEeTzaIsru4R68BlpQad"
+    },
+    {
+      "album": {
+        "name": "El Malo",
         "url": "https://open.spotify.com/album/67U1kwS0PBZnxJclw4TSaZ"
       },
       "artists": [
@@ -104585,7 +104603,7 @@
     },
     {
       "album": {
-        "name": "15 Anos - Vol.1 (Ao Vivo Em Bras\u00edlia)",
+        "name": "15 Anos (Ao Vivo Em Bras\u00edlia)",
         "url": "https://open.spotify.com/album/23BwGFcxhq10gQeC4K1Jh9"
       },
       "artists": [
@@ -316324,6 +316342,24 @@
       "duration_ms": 204693,
       "name": "Y Si Tratan",
       "url": "https://open.spotify.com/track/4PtSWPKgZHV2XXyPBlWVQp"
+    },
+    {
+      "album": {
+        "name": "Y Si Vuelves",
+        "url": "https://open.spotify.com/album/4LFMA5QM4a7tO6Ta1GfNLJ"
+      },
+      "artists": [
+        {
+          "name": "Johan Sanabria",
+          "url": "https://open.spotify.com/artist/1K3jKSzJRcwgOMJBgMxqdn"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141800,
+      "name": "Y Si Vuelves",
+      "url": "https://open.spotify.com/track/3tqAl4dwpQaLXWavs9rNvC"
     },
     {
       "album": {

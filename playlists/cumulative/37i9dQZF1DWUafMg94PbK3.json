@@ -901,6 +901,24 @@
     },
     {
       "album": {
+        "name": "Hurry Hurry Drive The Firetruck",
+        "url": "https://open.spotify.com/album/59uIDNBW5O6PlV1RXVqy14"
+      },
+      "artists": [
+        {
+          "name": "Lah-Lah",
+          "url": "https://open.spotify.com/artist/6Cmgy0JwJP82zSFZkiCNmm"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141237,
+      "name": "Hurry Hurry Drive The Firetruck",
+      "url": "https://open.spotify.com/track/4fYffkhGVDoTVeEdIaIrEN"
+    },
+    {
+      "album": {
         "name": "I Love My Garbage Truck",
         "url": "https://open.spotify.com/album/6Hij9YO3vsLCiNuO38woCm"
       },

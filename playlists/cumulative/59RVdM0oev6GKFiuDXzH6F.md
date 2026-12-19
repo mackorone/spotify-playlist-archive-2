@@ -4,7 +4,7 @@
 
 > Club tracks and dancefloor essentials\. The best floor fillers\. Change your living room to a nightclub with these tracks!
 
-1,252 songs - 2 day 16 hr 29 min
+1,256 songs - 2 day 16 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -520,6 +520,7 @@
 | [Immersion](https://open.spotify.com/track/543Z89apRQXgXFj0R2yITx) | [Alar](https://open.spotify.com/artist/2uEy5EYHvxxd2SyVq4Pn1a), [Yes No Maybe](https://open.spotify.com/artist/1jbwmOdN9yD10QBoIe1t36) | [Immersion](https://open.spotify.com/album/1t3IrbQ68XHX2bMM1KmHSW) | 4:10 | 2024-12-05 | 2025-03-14 |
 | [In Luv Wit U](https://open.spotify.com/track/33NyqLTPjJvHQftSiqgRpX) | [Will Clarke](https://open.spotify.com/artist/1OmOdgwIzub8DYPxQYbbbi) | [In Luv Wit U](https://open.spotify.com/album/1hIL3ZLoOhbqe0xZXHu0wJ) | 3:49 | 2023-09-15 | 2023-12-14 |
 | [In My Head](https://open.spotify.com/track/3rXFpt7WCEDi3EPQGOVLo6) | [Faiolli](https://open.spotify.com/artist/6oBVe2YK3rG8pS4eLf36wO) | [In My Head](https://open.spotify.com/album/0cXacz7I0fKilaALwGJv8B) | 2:44 | 2026-06-25 |  |
+| [In My Head](https://open.spotify.com/track/5xbbIA7OVlLJh69NKUTXgH) | [MAG](https://open.spotify.com/artist/2sQ9kBVar16Vw0VIKhksDm) | [In My Head](https://open.spotify.com/album/7kozIOp87C4ionWOMULhyW) | 5:24 | 2026-12-18 |  |
 | [In My Mind](https://open.spotify.com/track/3y5LDvgjA1pb18RsKjSOoo) | [Bleu Clair](https://open.spotify.com/artist/7kA4sEagpoNK91I7wr9tYr) | [In My Mind](https://open.spotify.com/album/4wzWrWfeDDpklQSvyH9oqK) | 3:28 | 2023-07-03 | 2023-07-14 |
 | [In The Air](https://open.spotify.com/track/1d6drNGnLw63kP9Bm8aQtz) | [Matroda](https://open.spotify.com/artist/45lcbTsX07JWzmTIjcdyBz) | [In The Air](https://open.spotify.com/album/4JHdM4BYdqOJGGw12t1bzX) | 2:44 | 2023-07-28 | 2023-08-11 |
 | [In The City](https://open.spotify.com/track/0QahulT2TcE9WPSZL4tqK4) | [VENGA](https://open.spotify.com/artist/4SHOU5SKwu9LVOwGPHUotS) | [In The City](https://open.spotify.com/album/33GB0es8zwuyvf1QFnmD2e) | 2:51 | 2023-11-17 | 2025-01-09 |
@@ -1001,6 +1002,8 @@
 | [Stompin' \(Friendly Fire Remix\)](https://open.spotify.com/track/1KrqHhPJFuN9RNqNycwUdx) | [Pickle](https://open.spotify.com/artist/3RuyFkjMNXXXabK3bH5DQt), [Friendly Fire](https://open.spotify.com/artist/1JtDSmvj4bVA8pBszG43fK) | [Stompin' \(Friendly Fire Remix\)](https://open.spotify.com/album/1lQk3JKq0iz3u8PO8ckF5l) | 2:42 | 2024-02-29 | 2025-01-09 |
 | [Stop](https://open.spotify.com/track/5yyeiEZfWlDN6baL4RWpck) | [Sam Collins](https://open.spotify.com/artist/60OCVcCxsNKT3VgR0hnDKx), [Jake Tarry](https://open.spotify.com/artist/7qIllFUqzpSFXfdcwQlP7r) | [Stop](https://open.spotify.com/album/2ly2gMYkdPRP3CUrydtkDo) | 2:41 | 2024-03-11 | 2024-04-13 |
 | [Strangers](https://open.spotify.com/track/5mjYQaktjmjcMKcUIcqz4s) | [Kenya Grace](https://open.spotify.com/artist/7uMDnSZyUYNBPLhPMNuaM2) | [Strangers](https://open.spotify.com/album/18ogtNq9F7DmMkNYO6Xb4k) | 2:52 | 2024-12-05 |  |
+| [Street Knowledge](https://open.spotify.com/track/3paS33mj0qTlRJf4NA4ub4) | [Max Kilian](https://open.spotify.com/artist/7i9LZ5LaSzbGqkeInRYNK0) | [Street Knowledge](https://open.spotify.com/album/1zj9Is5YNVgVOOLGwxtWQ6) | 2:32 | 2026-12-18 |  |
+| [Street Player \(ESSED Remix\)](https://open.spotify.com/track/3iTscwYvHnJCQIMsbI1OQP) | [Chicago](https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0), [ESSED](https://open.spotify.com/artist/2OIFoELOhUQ0FJF4H2Qrlo) | [Street Player \(ESSED Remix\)](https://open.spotify.com/album/1nyaQDHz8seHXQS5bmdZ4L) | 2:25 | 2026-12-18 |  |
 | [STRESS \- Andry J Remix](https://open.spotify.com/track/2Zie9bbu0a4d8n4AHMuQjN) | [YuB](https://open.spotify.com/artist/4jebwGrnlyNNecjXMuIxqi), [DJ Keys](https://open.spotify.com/artist/6dE1DevqS4To8Mb5VuvTbL), [Andry J](https://open.spotify.com/artist/2hAfluo80uBMGpmRI1kLF7) | [STRESS \(Andry J Remix\)](https://open.spotify.com/album/2m4fi5kR9BNloNaIS0hkeF) | 2:20 | 2023-03-31 | 2023-04-15 |
 | [Stronger](https://open.spotify.com/track/531G4SslBwxWHkbohJBkLH) | [FLX](https://open.spotify.com/artist/5ReEaUoPEJMxR0hefo2QZ4), [Dtrch](https://open.spotify.com/artist/69iYNBeJLpQOXY0AbD2Cln) | [Stronger](https://open.spotify.com/album/5Xw5r94VrYCIpS1jViFHXs) | 2:22 | 2024-12-05 | 2025-03-14 |
 | [Stumblin' In](https://open.spotify.com/track/0h3Xy4V4apMraB5NuM8U7Z) | [CYRIL](https://open.spotify.com/artist/11kt6ggsdxvI8MhyeSMKom) | [Stumblin' In](https://open.spotify.com/album/2HxzXLKO0AvkScWYHSspQc) | 3:33 | 2024-12-05 |  |
@@ -1094,6 +1097,7 @@
 | [The Truth Is Coming Out](https://open.spotify.com/track/2LCs6j2TnnW4vaq1wsduec) | [Gerry Read](https://open.spotify.com/artist/5FIfw6s4iYUFu6tA3iIIOQ) | [The Truth Is Coming Out](https://open.spotify.com/album/0ggOgFM7EFOKgPFC4M4ABL) | 3:41 | 2024-12-05 |  |
 | [The Warehouse](https://open.spotify.com/track/3aGl9EKwX38Uob6MVtBDWw) | [Bhaskar](https://open.spotify.com/artist/6kT18gnkVrCz8xJQcrib7L), [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W) | [CONTROVERSIA by Bhaskar Vol\. 012](https://open.spotify.com/album/6Hb7MWG19j1LIHdYfkmcwe) | 3:11 | 2023-12-22 | 2024-09-26 |
 | [The Way You Move](https://open.spotify.com/track/4UrSEYzI7NB1OuHtcXAS6K) | [ROOSTERJAXX](https://open.spotify.com/artist/5s9BO1SFLuFK7SgVd86h1l), [LexBlaze](https://open.spotify.com/artist/6qfJBqhy4o6zpyuONoegri) | [The Way You Move](https://open.spotify.com/album/48W74v1uwvMHpCqZ8ea2OR) | 2:50 | 2023-08-18 | 2023-08-28 |
+| [Therapy](https://open.spotify.com/track/6p3Dcr7Zo9ra728hNlsni4) | [SILAS](https://open.spotify.com/artist/3xoTekzbrQOmLWafyKlS32), [VNES](https://open.spotify.com/artist/6q18QeBgyUKmb5am0dj8ql) | [Therapy](https://open.spotify.com/album/2BcEGmt2oWew6cRKlbwuUH) | 3:13 | 2026-12-18 |  |
 | [There’s Nothing Else](https://open.spotify.com/track/3379x2xu9JNFFjY3XFn61Z) | [Saffron Stone](https://open.spotify.com/artist/71FmTfYoEXhF3kSsbPiuKz) | [There’s Nothing Else](https://open.spotify.com/album/0xZtYRqv5nZfnBvFpZjTmi) | 3:06 | 2024-12-05 | 2025-03-14 |
 | [They Not Us](https://open.spotify.com/track/7lmyru1csct3dKD6KD8cpa) | [Lady Bee](https://open.spotify.com/artist/5WuoHUDzojO8oto22ahnwN) | [They Not Us](https://open.spotify.com/album/1jaBnYJ6vkb8iNIPNjetTu) | 3:24 | 2024-02-02 | 2024-09-26 |
 | [Think](https://open.spotify.com/track/39Ig6IbAC01NYSORLtPsOL) | [hittrr](https://open.spotify.com/artist/5p0YhqAiywMqTB10mdN01W), [Wux](https://open.spotify.com/artist/2i5bFKnyyin7g3ZwknYrWR) | [Think](https://open.spotify.com/album/3QMdsS9PakY3Nktvm7gsvZ) | 2:37 | 2023-07-21 | 2023-07-29 |

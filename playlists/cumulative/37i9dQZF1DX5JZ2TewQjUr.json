@@ -26381,6 +26381,24 @@
     },
     {
       "album": {
+        "name": "\u5c31\u4fc2\u5481\u96a8\u610f",
+        "url": "https://open.spotify.com/album/7EhNXwQqUz5TXyFTZ5Hvio"
+      },
+      "artists": [
+        {
+          "name": "Teddy Fan",
+          "url": "https://open.spotify.com/artist/2xcfjDx4F8seDu5jN0geQH"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165147,
+      "name": "\u5c31\u4fc2\u5481\u96a8\u610f",
+      "url": "https://open.spotify.com/track/5kinEjhrEAsPD7OuJ94Gle"
+    },
+    {
+      "album": {
         "name": "\u5c31\u4fc2\u81ea\u5df1\u53cb",
         "url": "https://open.spotify.com/album/2Wi9QmjhuLLnpphJvV88us"
       },

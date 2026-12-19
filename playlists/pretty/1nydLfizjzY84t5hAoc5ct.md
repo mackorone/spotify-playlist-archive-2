@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1nydLfizjzY84t5hAoc5ct.md) - [plain]
 
 > OffAxisTours.com \| Indie \| Folk \| Electro \| Rock \| Pop \| Metal \| Punk etc  NO autotune, AI or instrumental
 
-[newfoundsound](https://open.spotify.com/user/newfoundsound) - 1,436 likes - 97 songs - 5 hr 38 min
+[newfoundsound](https://open.spotify.com/user/newfoundsound) - 1,436 likes - 100 songs - 5 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -105,5 +105,8 @@ pretty - [cumulative](/playlists/cumulative/1nydLfizjzY84t5hAoc5ct.md) - [plain]
 | 95 | [Duct Taped to a Flag Pole](https://open.spotify.com/track/2BifBYcHECHuBrEyCVFUiy) | [Party Cannon](https://open.spotify.com/artist/5Oz5WX5xkESHBH5I4Wp09C) | [Partied in Half](https://open.spotify.com/album/3wuQ7lNppeiwAfgyiv20x4) | 5:31 |
 | 96 | [An Turas Dhachaigh](https://open.spotify.com/track/0NpR7mcf2SNRR9bRc0EtkY) | [Josie Duncan](https://open.spotify.com/artist/37YlEmaL9YkB5UiIvH1MPv) | [An Turas Dhachaigh](https://open.spotify.com/album/76FnZXybvCGIGL9YQwl19e) | 2:53 |
 | 97 | [Moon & Stars](https://open.spotify.com/track/6eCoREWLXNaBWoRQaDrhrf) | [Josie Duncan](https://open.spotify.com/artist/37YlEmaL9YkB5UiIvH1MPv) | [Moon & Stars](https://open.spotify.com/album/5N8FgegPgYsQjbGEbtO0Lq) | 3:48 |
+| 98 | [Knots](https://open.spotify.com/track/7oHt8WR8dnkMjqZkUbyGT3) | [Tom Collins](https://open.spotify.com/artist/1xNta7Lpbfs5kxVyCpMvgl) | [Knots](https://open.spotify.com/album/76Ks2tYsoCSgiREFPDBIj6) | 3:45 |
+| 99 | [Knots](https://open.spotify.com/track/7oHt8WR8dnkMjqZkUbyGT3) | [Tom Collins](https://open.spotify.com/artist/1xNta7Lpbfs5kxVyCpMvgl) | [Knots](https://open.spotify.com/album/76Ks2tYsoCSgiREFPDBIj6) | 3:45 |
+| 100 | [Knots](https://open.spotify.com/track/7oHt8WR8dnkMjqZkUbyGT3) | [Tom Collins](https://open.spotify.com/artist/1xNta7Lpbfs5kxVyCpMvgl) | [Knots](https://open.spotify.com/album/76Ks2tYsoCSgiREFPDBIj6) | 3:45 |
 
-Snapshot ID: `AACIOyhwi586yrvUn2z3fzz9dUfOce1y`
+Snapshot ID: `AACIPoKjLlYnTU9nf0TN3JsQNeqJjsyh`

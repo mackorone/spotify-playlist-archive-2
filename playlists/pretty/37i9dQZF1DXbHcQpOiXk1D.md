@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbHcQpOiXk1D.md) - [plain]
 
 > The best from Britain's vibrant scene\. Cover: Moses Boyd
 
-[Spotify](https://open.spotify.com/user/spotify) - 339,250 likes - 75 songs - 5 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 339,264 likes - 75 songs - 5 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,9 +49,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbHcQpOiXk1D.md) - [plain]
 | 39 | [Tracy Beaker](https://open.spotify.com/track/05TozN4UwwoZQDBoTj3Vsu) | [BINA.](https://open.spotify.com/artist/2cOj9uwYqm3PHx1i5n7BkC) | [Tracy Beaker](https://open.spotify.com/album/0XUreXCfVUmvoERNXyGS8s) | 2:57 |
 | 40 | [What We Do](https://open.spotify.com/track/4oMAEqrhyRwGL1d2iLTVxU) | [Ego Ella May](https://open.spotify.com/artist/7ANeFdhioipksT9lqg0Ay6) | [What We Do](https://open.spotify.com/album/5PvZJH5xtKDchKS7viqgov) | 3:19 |
 | 41 | [Blame](https://open.spotify.com/track/0O343Jy6qgeeZUmxIriCCF) | [Arjuna Oakes](https://open.spotify.com/artist/724Bei6TsAHJYvnLHGdEAF) | [Blame](https://open.spotify.com/album/47Ej3YAV40mRK7LFS76iFH) | 3:37 |
-| 42 | [Azimuth](https://open.spotify.com/track/0IbfVp3NAjPFW5NpA9e2I3) | [Nubiyan Twist](https://open.spotify.com/artist/5HNkGissAKlCv88sus7rVO), [eniola](https://open.spotify.com/artist/5EsMaB2W2psSvdrcbWkhDY) | [Azimuth](https://open.spotify.com/album/7ICY4AzOwrAx2WkPYZmSrA) | 4:26 |
+| 42 | [Pink](https://open.spotify.com/track/3q1uWf6BulnqldbYrDJ45U) | [Lucy Rose](https://open.spotify.com/artist/2uvY5pgdD9t1CZ5zMNw1rl) | [Pink](https://open.spotify.com/album/0utv7DeJSHoEHBYu0kol5R) | 3:18 |
 | 43 | [THIEF](https://open.spotify.com/track/4LtWEmxk2fW2tPiTUh2YII) | [corto.alto](https://open.spotify.com/artist/5Kd7e5lauV4CDdTHm5uiJH) | [THIEF](https://open.spotify.com/album/6xQzdxhFSXzY43USc4EmJJ) | 3:02 |
-| 44 | [Pink](https://open.spotify.com/track/3q1uWf6BulnqldbYrDJ45U) | [Lucy Rose](https://open.spotify.com/artist/2uvY5pgdD9t1CZ5zMNw1rl) | [Pink](https://open.spotify.com/album/0utv7DeJSHoEHBYu0kol5R) | 3:18 |
+| 44 | [Azimuth](https://open.spotify.com/track/0IbfVp3NAjPFW5NpA9e2I3) | [Nubiyan Twist](https://open.spotify.com/artist/5HNkGissAKlCv88sus7rVO), [eniola](https://open.spotify.com/artist/5EsMaB2W2psSvdrcbWkhDY) | [Azimuth](https://open.spotify.com/album/7ICY4AzOwrAx2WkPYZmSrA) | 4:26 |
 | 45 | [Artfullee](https://open.spotify.com/track/1G8avRirERm9OTZxxZRCCU) | [Giacomo Smith](https://open.spotify.com/artist/6mW13TDxyopjGM4ZNOr4ex), [Snorre Kirk](https://open.spotify.com/artist/1QgZiL5uQ3WN1sMkmbVaGM), [Joe Webb](https://open.spotify.com/artist/1sOlO8Btmufez22Yf0Ofs6), [Anders Fjeldsted](https://open.spotify.com/artist/3cMGXEInQZ35t6Qb3M1s8N) | [Artfullee](https://open.spotify.com/album/3EFxNRNLq63nFtBhUvak9c) | 6:47 |
 | 46 | [You can count on me.](https://open.spotify.com/track/4buhsm0hBj9buN2B2mn0LK) | [Bolden.](https://open.spotify.com/artist/4CxK8Xr9IqYUzhTLhdSfp5) | [You can count on me.](https://open.spotify.com/album/2gPoDqhG5UholG4AfzFun5) | 2:13 |
 | 47 | [It Could Be](https://open.spotify.com/track/65k36tJQgts8gqSMnWx47m) | [Amanda Whiting](https://open.spotify.com/artist/6PGBkPJLeNHQQTM3wvlVv5) | [Can You See Me Now?](https://open.spotify.com/album/4NuVAezhA18lt3V9wG75qs) | 3:17 |
@@ -77,11 +77,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbHcQpOiXk1D.md) - [plain]
 | 67 | [Acid Jazz Revenge](https://open.spotify.com/track/6Pxz8ReFmfZS8V7nr4KxJp) | [Galliano](https://open.spotify.com/artist/5wCNzQ86Wfer6KdOxaPlQG) | [Unreliable Memories of Contested Conversations](https://open.spotify.com/album/6TvgsdZeKxKFUTTeGrZmct) | 4:33 |
 | 68 | [How We Next Evolve?](https://open.spotify.com/track/2ItTNwQ690Lcxj98SEhsAM) | [Louis VI](https://open.spotify.com/artist/7tQDfSGEfN1CJcCmnnN4FV), [NATURE](https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1), [Yelfris Valdés](https://open.spotify.com/artist/5maB2WqB6U2Mi7DKZQYmcS) | [How We Next Evolve?](https://open.spotify.com/album/5IvSI41DOuaDkxfzpSEShH) | 3:59 |
 | 69 | [Reverse](https://open.spotify.com/track/3JD2p4jLnXYpTfNw6Toz2Y) | [Marla Kether](https://open.spotify.com/artist/6FkMrtFxVIbhdx0y62sTCU), [Sofia Grant](https://open.spotify.com/artist/00k1APrXylDwP3HInytxvI) | [Reverse](https://open.spotify.com/album/5MTX1WtLafoufvJ2x1sAot) | 3:16 |
-| 70 | [balance](https://open.spotify.com/track/1UbFmeNiUpZUvVuLq2j8nu) | [cktrl](https://open.spotify.com/artist/2eO4klJg324zroGqnBkqk3) | [balance](https://open.spotify.com/album/5JXZK9UfkbChAMN0zyKmtk) | 2:54 |
-| 71 | [Dawn Patrol](https://open.spotify.com/track/0k0iArgkcuCIbug49dhrzR) | [Yazz Ahmed](https://open.spotify.com/artist/1srvW9AP2k4GLhS3hlC3IN) | [Dawn Patrol](https://open.spotify.com/album/5BPZwwJTfD90jBlE9I8Wic) | 7:00 |
+| 70 | [Dawn Patrol](https://open.spotify.com/track/0k0iArgkcuCIbug49dhrzR) | [Yazz Ahmed](https://open.spotify.com/artist/1srvW9AP2k4GLhS3hlC3IN) | [Dawn Patrol](https://open.spotify.com/album/5BPZwwJTfD90jBlE9I8Wic) | 7:00 |
+| 71 | [balance](https://open.spotify.com/track/1UbFmeNiUpZUvVuLq2j8nu) | [cktrl](https://open.spotify.com/artist/2eO4klJg324zroGqnBkqk3) | [balance](https://open.spotify.com/album/5JXZK9UfkbChAMN0zyKmtk) | 2:54 |
 | 72 | [Smiley](https://open.spotify.com/track/3bVzCiIlDQHRj6AceYv5IQ) | [DARGZ](https://open.spotify.com/artist/0AggcZhPMyJglaaruoxJpN), [Blue Lab Beats](https://open.spotify.com/artist/4YLUMAgNyttwx4hUHgtBtR), [birty](https://open.spotify.com/artist/4p81Kbhx0mkop7JXpKoqlA) | [Smiley](https://open.spotify.com/album/4qrWD7B7c7y3sUACC1VPwD) | 2:34 |
 | 73 | [Never Gonna Be A Boxer](https://open.spotify.com/track/38d90hGqh10VeQXDmlbYcE) | [Knats](https://open.spotify.com/artist/0l2OFUKz7eXLlPfO1LrGt7) | [Never Gonna Be A Boxer](https://open.spotify.com/album/7rtY9Btpo8FbCMtKhCocNs) | 6:12 |
-| 74 | [A Future Untold](https://open.spotify.com/track/6gthXQDyhf3OaWw3QvuYtA) | [Shabaka](https://open.spotify.com/artist/6ywMpa6AmGJpV5Sbyy58Js) | [A Future Untold / Marwa The Mountain](https://open.spotify.com/album/7shmmsOvUVpzmxPiipmxAv) | 3:22 |
-| 75 | [Ode To Friend](https://open.spotify.com/track/51h16aD5I2qGmuE46fYKjz) | [Frida Touray](https://open.spotify.com/artist/1MgSB6mX42chKoI7UjkdSm) | [Ode To Friend](https://open.spotify.com/album/4JqxoQZmtPSo2OPIWIEbsr) | 3:29 |
+| 74 | [Ode To Friend](https://open.spotify.com/track/51h16aD5I2qGmuE46fYKjz) | [Frida Touray](https://open.spotify.com/artist/1MgSB6mX42chKoI7UjkdSm) | [Ode To Friend](https://open.spotify.com/album/4JqxoQZmtPSo2OPIWIEbsr) | 3:29 |
+| 75 | [A Future Untold](https://open.spotify.com/track/6gthXQDyhf3OaWw3QvuYtA) | [Shabaka](https://open.spotify.com/artist/6ywMpa6AmGJpV5Sbyy58Js) | [A Future Untold / Marwa The Mountain](https://open.spotify.com/album/7shmmsOvUVpzmxPiipmxAv) | 3:22 |
 
 Snapshot ID: `AAAAAED1clleR0xrWmINrEI4RexVguYc`

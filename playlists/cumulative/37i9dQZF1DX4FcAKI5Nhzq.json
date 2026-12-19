@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2020-10-13",
-  "description": "Future K-Pop hits! (Cover: tripleS)",
+  "description": "Future K-Pop hits! (Cover: WAYF BOYS)",
   "name": "K-Pop Rising",
   "tracks": [
     {
@@ -6387,6 +6387,24 @@
     },
     {
       "album": {
+        "name": "Crater in My Heart",
+        "url": "https://open.spotify.com/album/1Jyn5rVsfMjDEHHK7jBnst"
+      },
+      "artists": [
+        {
+          "name": "WAYF BOYS",
+          "url": "https://open.spotify.com/artist/1jTKZZY2LPLQxovKq7vIFC"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228000,
+      "name": "Crater in My Heart",
+      "url": "https://open.spotify.com/track/041HaaB2Iy2hK5oaOaKIoH"
+    },
+    {
+      "album": {
         "name": "Crazier - The 11th Album",
         "url": "https://open.spotify.com/album/7oHYGWTIBkoJLcg0ybZcbj"
       },
@@ -10988,7 +11006,7 @@
       ],
       "date_added": "2026-07-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 195792,
       "name": "Fruits (Feat. Gemini)",
       "url": "https://open.spotify.com/track/4XNkq4wCao7xQSpU84oVTZ"

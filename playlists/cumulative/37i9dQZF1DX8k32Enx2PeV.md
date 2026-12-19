@@ -4,7 +4,7 @@
 
 > ¡Trópico y vanguardia! Deja que la brisa impulse tu espíritu.
 
-215 songs - 11 hr 47 min
+216 songs - 11 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -76,6 +76,7 @@
 | [Dame Un Break](https://open.spotify.com/track/0GcoJFAS8gvhdMZ7OkSwYH) | [Rawayana](https://open.spotify.com/artist/2AbQwU2cuEGfD465wCXlg2) | [Dame Un Break](https://open.spotify.com/album/1FOZrLg79d0DCro3tsnRJq) | 3:20 | 2023-04-28 |  |
 | [Decir Adiós](https://open.spotify.com/track/3HtgDkkz75AuFIPA8Pfw6X) | [10 QUI](https://open.spotify.com/artist/7IdLxoTRYCmshnnFh8V6Fq), [Esteban Rojas](https://open.spotify.com/artist/680tleL97NcpJiib89V6UU) | [Decir Adiós](https://open.spotify.com/album/2B8V0BWHYqDKaBgzfoGc4v) | 3:00 | 2026-02-20 | 2026-09-19 |
 | [Dile Que Tu](https://open.spotify.com/track/5CTwsWjCWvkwKDo4AJp1Xk) | [Hector Nazza](https://open.spotify.com/artist/1WGxt0iUo8qfQlzwIAlxQB), [Maisak](https://open.spotify.com/artist/6B1hSmaLdOvChinK2Z7gfi) | [AURA](https://open.spotify.com/album/0xDAR4nDF29Q7Wohr9Uzw3) | 3:24 | 2026-12-04 |  |
+| [DISTINTO](https://open.spotify.com/track/0rGFwb26WoKhlS4f5gYBKc) | [Jheral](https://open.spotify.com/artist/4zsxko6Co1HikDuBTWcm7E), [Jao Beats](https://open.spotify.com/artist/4Q53RDJb0LrokF4Ef2S3Wm) | [DISTINTO](https://open.spotify.com/album/7jOz4zWjEBDBKZmAK30aZu) | 1:59 | 2026-12-18 |  |
 | [El AchanTAdo](https://open.spotify.com/track/3fr52NaaVxb2UxPNxDtaQx) | [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY) | [El AchanTAdo](https://open.spotify.com/album/1T8WIYEepKDl4j27kdZIox) | 3:45 | 2026-02-27 |  |
 | [El Boton del Pantalon](https://open.spotify.com/track/5buBommaU2Fky8bZGd6aLW) | [Systema Solar](https://open.spotify.com/artist/2fsQcmsoEVZD4EHZOzARdx) | [La Revancha del Burro](https://open.spotify.com/album/6wcGpbAMUEAMiqNuVS8nbt) | 5:11 | 2023-04-28 |  |
 | [El Pozo](https://open.spotify.com/track/3NWmE8R8Ly7RBRakINvnj6) | [Soley](https://open.spotify.com/artist/1zo2ucFhzu58hKcniMpSQs), [FARIANA](https://open.spotify.com/artist/7cYik4OyfBXYV5Z2TI7p90), [Jøtta](https://open.spotify.com/artist/2wnVvfvSkFJbtOinte4sC3) | [El Pozo](https://open.spotify.com/album/1Eix5nUL3MbKdHSTXK0NaT) | 3:05 | 2026-07-31 | 2026-09-19 |

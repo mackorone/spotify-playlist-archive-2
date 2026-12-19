@@ -4,7 +4,7 @@
 
 > Praise and Worship the Almighty God with the best songs\. A mix of both African and International songs.
 
-1,048 songs - 4 day 16 hr 10 min
+1,049 songs - 4 day 16 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -711,6 +711,7 @@
 | [Only You Jesus](https://open.spotify.com/track/4fZrdDQUCJGA2GoyYUgcPf) | [Salt & Grace](https://open.spotify.com/artist/2yaom9TYZfkhHXgk3Zr3sy) | [Only You Jesus](https://open.spotify.com/album/3eoylkKdNJlpVBpWuq4iHH) | 3:56 | 2025-05-02 | 2025-06-06 |
 | [Only You Satisfy](https://open.spotify.com/track/7EHn5jHANk2kTMXL8dN0Wr) | [Mercy Chinwo](https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp) | [Overwhelming Victory](https://open.spotify.com/album/1RPUyIlbmnswrtnUidC7jV) | 5:12 | 2024-03-01 | 2024-05-17 |
 | [Onye eze](https://open.spotify.com/track/3Rr4jAOBZDxtvSQAjbFih8) | [Frank Edwards](https://open.spotify.com/artist/73H0cSqI8qcSV5EvZ52LDg) | [MELODY](https://open.spotify.com/album/0ixZo2uyDnmSU95hYll2jQ) | 5:24 | 2022-06-30 | 2023-05-30 |
+| [ONYE OMA](https://open.spotify.com/track/61gNhe7E9h295lsEP2ceuz) | [Olumide Williams](https://open.spotify.com/artist/613Ii7CwlrNKMF2LdLe2Mb), [Lilian Nneji](https://open.spotify.com/artist/2Ay5bXW6SZOV8sOkqkfNpa) | [ONYE OMA](https://open.spotify.com/album/3GigrkBhkhXuwM3zve8A6j) | 4:11 | 2026-12-18 |  |
 | [Onyeoma](https://open.spotify.com/track/4PmFb1SxM2HZ4zfjWwDnNw) | [Timipah](https://open.spotify.com/artist/5hUchSk6fAUCxrUHgq5Bju) | [Onyeoma](https://open.spotify.com/album/62XXNEAyEIMsPHSDvJeb41) | 4:06 | 2026-08-07 | 2026-09-04 |
 | [Onyeoma \(Good God\)](https://open.spotify.com/track/7wowCk9oxF24GO00AhCwx8) | [Mercy Chinwo](https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp) | [Onyeoma \(Good God\)](https://open.spotify.com/album/7wwg5quAluBg8IHJN1lUWM) | 4:25 | 2025-08-15 | 2025-08-29 |
 | [Oranmonise](https://open.spotify.com/track/17rXiC1IuXGJ0FBDrzSMKN) | [Sunmisola Agbebi](https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU) | [Oranmonise](https://open.spotify.com/album/5rH2z6G9wONmPLzbBNPJsd) | 9:38 | 2026-04-17 | 2026-12-11 |

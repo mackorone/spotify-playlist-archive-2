@@ -4,7 +4,7 @@
 
 > The home of Canadian country music\. Cover: Noah Brigden
 
-960 songs - 2 day 3 hr 34 min
+961 songs - 2 day 3 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -253,6 +253,7 @@
 | [Five Beers From Now](https://open.spotify.com/track/6LGAKE2ueo1S3K74wST2zU) | [Riley Taylor](https://open.spotify.com/artist/6dmjczHicFnkqGNmDmjku9) | [Five Beers From Now](https://open.spotify.com/album/5WrD6JrbGQNvoirJTTnuiP) | 3:03 | 2024-08-23 | 2025-03-15 |
 | [Flower Tattoos](https://open.spotify.com/track/64M1eOWdGnNTlkF4vKUmJ5) | [Cameron Whitcomb](https://open.spotify.com/artist/6dhXvR5MsnlwYguRuqoapR) | [Quitter](https://open.spotify.com/album/23tD5uyi8NdGSKR8OsuU5t) | 3:47 | 2024-09-27 | 2024-11-02 |
 | [Fools](https://open.spotify.com/track/58T9niWI2sJJVnwbv57Zfn) | [High Valley](https://open.spotify.com/artist/5sQqZtsAbXAoAnvA8iN9kN) | [Paradise & Hurricanes](https://open.spotify.com/album/2r9AsTcJn97CcARYFM8pMx) | 3:24 | 2026-03-06 | 2026-10-03 |
+| [For All I Know](https://open.spotify.com/track/5ENYIsSklTr75whUfbZ7DR) | [Evan Burrison](https://open.spotify.com/artist/429Zw6geVC0AUPv1sq0bf4) | [For All I Know](https://open.spotify.com/album/3a3WFqPSuxmRHOGpHZJL9R) | 3:03 | 2026-12-18 |  |
 | [For the First Time](https://open.spotify.com/track/2eTnZEDxXO1bZhudGX7Xw3) | [William Prince](https://open.spotify.com/artist/5GJWwpX2tnOruZviItXvM6) | [For the First Time](https://open.spotify.com/album/3bY5ENBrcf8t8G5M4sFOm3) | 3:30 | 2025-09-05 | 2025-10-10 |
 | [For The Record](https://open.spotify.com/track/6Vt0ybRcsCNOuDJwdp6NDL) | [Kelsi Mayne](https://open.spotify.com/artist/6uv2fPLMbVveROjIuS1WER) | [For The Record](https://open.spotify.com/album/1TRn6TNE4FkQIEC4NQVhbq) | 3:22 | 2025-12-19 | 2026-07-04 |
 | [Foraine](https://open.spotify.com/track/1tBoPHs23Y9lYSpikSj3dq) | [Léa Jarry](https://open.spotify.com/artist/4J8nCSHWHbf4a5YUkRy9Da) | [Foraine](https://open.spotify.com/album/1CqNbhG9hvthcQ5bw3UQG7) | 2:56 | 2026-02-06 | 2026-06-27 |

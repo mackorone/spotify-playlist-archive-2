@@ -4,7 +4,7 @@
 
 > Les hits dancehall, shatta, bouyon & dembow du moment\. Photo : Blaiz Fayah x Jok'air
 
-1,127 songs - 1 day 23 hr 42 min
+1,127 songs - 1 day 23 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -494,6 +494,7 @@
 | [I ja ni](https://open.spotify.com/track/1DqQSNC57l4LxsR7XHDf2m) | [Lijay](https://open.spotify.com/artist/0fEd76ZuO65826Q6ilZIuO), [Lu City](https://open.spotify.com/artist/5UoVuwjRIYT6WGDUJjT1Se) | [I ja ni](https://open.spotify.com/album/7cGlmlcpOeXTJpzd1KEHHt) | 2:52 | 2025-08-28 | 2025-09-25 |
 | [I Love It](https://open.spotify.com/track/0xjmTJrupL1MA0kDLgqUkR) | [Kybba](https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA), [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5), [Rytikal](https://open.spotify.com/artist/2XmUEusYfpe4UG5BJtRwgX) | [I Love It](https://open.spotify.com/album/2DOF69xUSSBvWZ173pgEId) | 2:58 | 2026-02-12 | 2026-04-03 |
 | [Ice cream](https://open.spotify.com/track/7GLHAjSbax5SlnwJlUeTwq) | [Liine](https://open.spotify.com/artist/2qnxVuZSDmKCnMgyXImYFg), [DJ Chinwax](https://open.spotify.com/artist/02E9hsI1o5kTbiYlP6Ae8i) | [Ice cream](https://open.spotify.com/album/2lYU4Y33bxMus6FOZxTlCJ) | 1:55 | 2023-02-02 | 2023-04-28 |
+| [IDKW](https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP) | [Matieu White](https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9), [Maurane Voyer](https://open.spotify.com/artist/6Lm6gwG8tJd3cvUL9he351) | [LIÉS](https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ) | 3:04 | 2026-12-17 |  |
 | [Immortal Life](https://open.spotify.com/track/2zB0nv4Xh29wGrvWSHitrh) | [Popcaan](https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR) | [Nothing Without God](https://open.spotify.com/album/65clKbczk7FXoDZP4HUWOY) | 2:41 | 2025-11-06 | 2025-11-28 |
 | [IMPACT](https://open.spotify.com/track/7MfhyNDciKARpHvx2EEVIL) | [SIKEM](https://open.spotify.com/artist/1E2l9VxEscguzMQiDG81gt) | [IMPACT](https://open.spotify.com/album/4vbePtcsDudDiTjiS6GHgY) | 1:51 | 2025-10-02 | 2025-11-07 |
 | [In Da Car](https://open.spotify.com/track/3UOg91DTKgZuWsYsV1Zn13) | [NSG](https://open.spotify.com/artist/31Ua7zSTJxegjyd49ujbSA), [MHD](https://open.spotify.com/artist/4WnAHZz1pgl8hus8hidIRV) | [In Da Car](https://open.spotify.com/album/1DvFMj5C6pMKt0pebSlWhv) | 4:18 | 2022-09-01 | 2023-02-03 |
@@ -1041,7 +1042,6 @@
 | [Toutouni](https://open.spotify.com/track/7ikBpw38gzuCBlpiPje6o8) | [Blaxco](https://open.spotify.com/artist/1kT5chZT4CCrgIJh78fT89) | [Toutouni](https://open.spotify.com/album/4xYO34ADSBEIgckyD4Cnlh) | 2:11 | 2026-07-09 | 2026-08-21 |
 | [Toxic](https://open.spotify.com/track/6ZSXbBz7FeFzxTKYCa18Rq) | [Kima](https://open.spotify.com/artist/0hp836fJ9Dleva1XuehHiS) | [Baby project](https://open.spotify.com/album/1blVOUqpdw9FH1RAuNSynO) | 2:35 | 2023-06-08 | 2024-05-17 |
 | [TOXIC](https://open.spotify.com/track/2FdKThGyfjl2fgD7q61BCg) | [Ndeuzo](https://open.spotify.com/artist/2sAR7R5quSeYI9SwfnJY1q), [JLN PROD](https://open.spotify.com/artist/0sr8LXGzQf7NG4jdNreump) | [TOXIC](https://open.spotify.com/album/0ZAj5tRZLoTD0nR88r1uFw) | 2:42 | 2026-10-08 | 2026-11-06 |
-| [Track 1](https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP) | [Matieu White](https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9) | [LIÉS](https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ) | 0:00 | 2026-12-17 |  |
 | [Tremor](https://open.spotify.com/track/3PXtntjqL9xJxtW270fDQX) | [Lu City](https://open.spotify.com/artist/5UoVuwjRIYT6WGDUJjT1Se) | [Tremor](https://open.spotify.com/album/3rD9fNOvN2Pi90kgBnDPfU) | 2:06 | 2023-02-23 | 2023-05-26 |
 | [Tropics](https://open.spotify.com/track/4a2RUg8Jwp3bLl5eh7ZYJ0) | [Busy Signal](https://open.spotify.com/artist/4RfTXjK9aiiIKDaKUHpL57), [P Skinna](https://open.spotify.com/artist/2vGSsUbRGtgfwCvGyJCJSV), [Liondub](https://open.spotify.com/artist/7HuGtUW71ocVHeaeasyFlB) | [Tropics](https://open.spotify.com/album/0Gi5mHgVkU5YKS48OMkriL) | 2:57 | 2022-01-06 | 2022-04-29 |
 | [Trouble](https://open.spotify.com/track/0V1QS3ISdTKr2zIashgVcO) | [Chinese Man](https://open.spotify.com/artist/6vgw0jwJkUnW2NR1rzsQU3), [Stylo G](https://open.spotify.com/artist/7qPISKHhhKDLZTmYcX7bWd) | [Trouble](https://open.spotify.com/album/6wtD4C6KoazckwXVcUNquC) | 3:02 | 2024-02-01 | 2024-03-01 |

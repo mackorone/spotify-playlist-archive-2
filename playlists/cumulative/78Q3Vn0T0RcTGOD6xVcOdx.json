@@ -356,7 +356,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 452400,
       "name": "Alive",
       "url": "https://open.spotify.com/track/52N4TQbXfbpYSv3XhAUI2Q"
@@ -751,6 +751,24 @@
     },
     {
       "album": {
+        "name": "Dancing through life",
+        "url": "https://open.spotify.com/album/6HgyNxgnH6QC3WcR1aCH64"
+      },
+      "artists": [
+        {
+          "name": "Cromwells Hat",
+          "url": "https://open.spotify.com/artist/35PzcdKeKS2vf5BHBn6zfl"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213838,
+      "name": "Baby Balloons",
+      "url": "https://open.spotify.com/track/2q0l5TqbUkv4lZJjVozxfu"
+    },
+    {
+      "album": {
         "name": "Don't Forget About Me, Demos",
         "url": "https://open.spotify.com/album/05jbNkYoEQdjVDHEHtg1gY"
       },
@@ -1036,7 +1054,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 490919,
       "name": "Bonjour",
       "url": "https://open.spotify.com/track/3FjHnJUYkCVLfIrnesxPh2"
@@ -1224,7 +1242,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 345575,
       "name": "Burning Sparrow",
       "url": "https://open.spotify.com/track/6Lm7Lip7BrFUqNiNtovzgx"
@@ -2848,7 +2866,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 193160,
       "name": "Fair Minded Panda",
       "url": "https://open.spotify.com/track/0j301Dv8m7Jt2Ly1HwqwCv"
@@ -4028,7 +4046,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 168480,
       "name": "I Want It All",
       "url": "https://open.spotify.com/track/7Fz6tWUxIZBR9sh3DlvEcd"
@@ -4046,7 +4064,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 236190,
       "name": "I'll Follow",
       "url": "https://open.spotify.com/track/30EGgezbFTSZ2RBI2Zhcs5"
@@ -4100,7 +4118,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 182857,
       "name": "In Him",
       "url": "https://open.spotify.com/track/71mRfDtCL7VrtVRp1FkUUm"
@@ -4201,6 +4219,24 @@
     },
     {
       "album": {
+        "name": "DAMAGE CONTROL",
+        "url": "https://open.spotify.com/album/28msZNmbNnXNAFfFmP7eu1"
+      },
+      "artists": [
+        {
+          "name": "MARK OVIN",
+          "url": "https://open.spotify.com/artist/7AuFoZQgb2ekBCPLnY0Mfz"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150250,
+      "name": "It's Yours",
+      "url": "https://open.spotify.com/track/1HokhDXIpO82GV3uEUhZhJ"
+    },
+    {
+      "album": {
         "name": "Jardin",
         "url": "https://open.spotify.com/album/38sYRstMv3NvVVZTaZY7lk"
       },
@@ -4234,6 +4270,24 @@
       "duration_ms": 165600,
       "name": "Jesus Our Evidence",
       "url": "https://open.spotify.com/track/2HNAUdse8wWWginG2G9JEx"
+    },
+    {
+      "album": {
+        "name": "777",
+        "url": "https://open.spotify.com/album/1iq1NxA68yLZZEEo8PEhhg"
+      },
+      "artists": [
+        {
+          "name": "Hence.Ratchet",
+          "url": "https://open.spotify.com/artist/1RQphzOj5tPrYryBf5aiLN"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140355,
+      "name": "JJM",
+      "url": "https://open.spotify.com/track/5KMl01BGzOZa53qT2lMa5x"
     },
     {
       "album": {
@@ -4407,6 +4461,28 @@
     },
     {
       "album": {
+        "name": "Kihowotcha",
+        "url": "https://open.spotify.com/album/3OYZCP8ptTbC1YAP2sQ0O3"
+      },
+      "artists": [
+        {
+          "name": "Eduaah",
+          "url": "https://open.spotify.com/artist/1EiUp9p70XxxNaPiSN7imw"
+        },
+        {
+          "name": "Adox Stackeny",
+          "url": "https://open.spotify.com/artist/2YX3p0L71FjPDf6KoKW13e"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162124,
+      "name": "Kihowotcha",
+      "url": "https://open.spotify.com/track/3xYUntcyhaS9likDdnLOgD"
+    },
+    {
+      "album": {
         "name": "La Casualidad",
         "url": "https://open.spotify.com/album/5lh5hKld470xi0EyFtU8RR"
       },
@@ -4476,6 +4552,24 @@
       "duration_ms": 221500,
       "name": "La Fuerza",
       "url": "https://open.spotify.com/track/35jHNHp2T0MRY8m5T4uiug"
+    },
+    {
+      "album": {
+        "name": "La Funda",
+        "url": "https://open.spotify.com/album/5R0EHYE4VPaOaXI4h86jwZ"
+      },
+      "artists": [
+        {
+          "name": "Capotillo Freestyle",
+          "url": "https://open.spotify.com/artist/1Zh8D2mb5oKdx4kudfbOlf"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216526,
+      "name": "La Funda",
+      "url": "https://open.spotify.com/track/7GbIhHViz9oEYtSE3QMK3L"
     },
     {
       "album": {
@@ -4798,7 +4892,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 251909,
       "name": "Looking Glass",
       "url": "https://open.spotify.com/track/4hNY5a2IyPhGP3L1pmxzIz"
@@ -4820,6 +4914,24 @@
       "duration_ms": 222000,
       "name": "Los D\u00edas Que Pasan",
       "url": "https://open.spotify.com/track/7eTRf5Zv9DEKWIOwizRemP"
+    },
+    {
+      "album": {
+        "name": "Lost in Translation",
+        "url": "https://open.spotify.com/album/0viDw7Oon3iW0wgYe3anfn"
+      },
+      "artists": [
+        {
+          "name": "Loonie Tunnes",
+          "url": "https://open.spotify.com/artist/31kzTBHJ7F2wcqMQNai8we"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 263839,
+      "name": "Lost in Translation",
+      "url": "https://open.spotify.com/track/0S5db14SALPuWi8TCjpNPj"
     },
     {
       "album": {
@@ -5218,7 +5330,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 396096,
       "name": "Mayibabo",
       "url": "https://open.spotify.com/track/7qnL94HMP9sY7KS4gdfENY"
@@ -7154,7 +7266,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 154285,
       "name": "Ready Pa Mi",
       "url": "https://open.spotify.com/track/0PvUdcCiEav7M7ZUByqTpO"
@@ -7280,7 +7392,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 228196,
       "name": "Reverie",
       "url": "https://open.spotify.com/track/2TSqs1vjEz7dqyM47NndAU"
@@ -7338,6 +7450,24 @@
       "duration_ms": 161399,
       "name": "Rise up and Stand",
       "url": "https://open.spotify.com/track/7ht8UUs0YO5bhRajnf3nSV"
+    },
+    {
+      "album": {
+        "name": "RIVALS",
+        "url": "https://open.spotify.com/album/7c36qcTe9Lk2dFkhs4ujma"
+      },
+      "artists": [
+        {
+          "name": "BROKEN",
+          "url": "https://open.spotify.com/artist/0v8w2qFzBRBUXT9XWRfQnG"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 83134,
+      "name": "RIVALS",
+      "url": "https://open.spotify.com/track/1wNPCvBUq7hxAUxR8wVoA8"
     },
     {
       "album": {
@@ -8144,7 +8274,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 222813,
       "name": "Stuck On You",
       "url": "https://open.spotify.com/track/5oCRZyLHIvCyouOnIilI40"
@@ -8298,6 +8428,24 @@
       "duration_ms": 179500,
       "name": "T HACE MAL",
       "url": "https://open.spotify.com/track/6K11rw2zA1nR77PBL9YDDj"
+    },
+    {
+      "album": {
+        "name": "Ode 2 Ratchet",
+        "url": "https://open.spotify.com/album/5xY0TiGxpcVstoW8vJuJak"
+      },
+      "artists": [
+        {
+          "name": "Hence.Ratchet",
+          "url": "https://open.spotify.com/artist/1RQphzOj5tPrYryBf5aiLN"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162037,
+      "name": "Taking My Time",
+      "url": "https://open.spotify.com/track/7f4Y0vSQCVaUaePuR9WI6r"
     },
     {
       "album": {
@@ -9038,7 +9186,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 443965,
       "name": "Umthandazo",
       "url": "https://open.spotify.com/track/3AtEEKWmMF1cepLU4o4c86"
@@ -9632,7 +9780,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 252800,
       "name": "While We Still Can",
       "url": "https://open.spotify.com/track/6YzbSxzvFYF8CUSPCzkh8w"
@@ -9758,7 +9906,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 224839,
       "name": "Without U",
       "url": "https://open.spotify.com/track/1sQHj3yMt9EyeBnTZvnxbz"

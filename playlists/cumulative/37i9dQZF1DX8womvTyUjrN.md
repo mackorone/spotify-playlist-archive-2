@@ -2,9 +2,9 @@
 
 ### [el nuevo pop](https://open.spotify.com/playlist/37i9dQZF1DX8womvTyUjrN)
 
-> The new wave of Latin pop 🌊 Cover: Ela Taubert & Zhamira
+> The new wave of Latin pop 🌊 Cover: GALE
 
-1,378 songs - 2 day 20 hr 35 min
+1,379 songs - 2 day 20 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -599,7 +599,7 @@
 | [KAWASAKI](https://open.spotify.com/track/1ojKC4x3rDKoaikvEx1Lt2) | [SANTOS BRAVOS](https://open.spotify.com/artist/24Vjp1gvnNuNSWJ0vFMZ6G) | [KAWASAKI](https://open.spotify.com/album/5AsNKgoGpbkOGSJyLjY4mM) | 2:37 | 2026-01-30 | 2026-03-28 |
 | [KAWASAKI \(&TEAM Remix\)](https://open.spotify.com/track/6bzFCRAZBn0LBDxUlErNJQ) | [SANTOS BRAVOS](https://open.spotify.com/artist/24Vjp1gvnNuNSWJ0vFMZ6G), [&TEAM](https://open.spotify.com/artist/2xfxRiKxoHl5tI0MKyvqV7) | [KAWASAKI \(&TEAM Remix\)](https://open.spotify.com/album/4OGsFWXB5l0WfI4TYcZmY8) | 2:41 | 2026-02-27 | 2026-04-18 |
 | [KEEP UP!](https://open.spotify.com/track/7gEIItxbIeyeNrC4CmQERl) | [Mariangela](https://open.spotify.com/artist/6rbhHufoSGkldXNhOtb6Mf) | [KEEP UP!](https://open.spotify.com/album/5O8DIN0LOm6GwNrkyx1iJu) | 2:24 | 2025-05-30 | 2025-07-26 |
-| [KINKY](https://open.spotify.com/track/5nzJwpQA2DiUfvNeWLp91b) | [PEDRO SAMPAIO](https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1), [Kenia Os](https://open.spotify.com/artist/31VFEohvhOUKrtAONEBhMG) | [KINKY](https://open.spotify.com/album/2P3o7T3rBrFKd5i8wkIssO) | 2:03 | 2026-10-16 |  |
+| [KINKY](https://open.spotify.com/track/5nzJwpQA2DiUfvNeWLp91b) | [PEDRO SAMPAIO](https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1), [Kenia Os](https://open.spotify.com/artist/31VFEohvhOUKrtAONEBhMG) | [KINKY](https://open.spotify.com/album/2P3o7T3rBrFKd5i8wkIssO) | 2:03 | 2026-10-16 | 2026-12-19 |
 | [KINTSUGI](https://open.spotify.com/track/1qbql17v0Hazo94o5RUyWQ) | [HUMBE](https://open.spotify.com/artist/1b7AEdUSudOQoZF5ebUxCL) | [KINTSUGI](https://open.spotify.com/album/2icg5AKoqW4jWW9vdkENlZ) | 3:57 | 2024-09-27 | 2025-02-01 |
 | [KIZAO](https://open.spotify.com/track/2ejhK0OtBe4CdfD67uqzGB) | [MILLENNIUM PARADE](https://open.spotify.com/artist/0GZ65zwBwkkwGNJ3zagtTZ), [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq), [Tainy](https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB) | [KIZAO](https://open.spotify.com/album/6QrInZintbiWaOGfxE5RtK) | 3:40 | 2024-10-18 | 2024-11-23 |
 | [Kokeo](https://open.spotify.com/track/3ae5wSGD2kCCnUdPb0TmoS) | [Erubey](https://open.spotify.com/artist/2TXfinCMGjuBZuWsJI8YAd), [Dejota2021](https://open.spotify.com/artist/5NpCde9H57MxIZqbmfkElY) | [Kokeo](https://open.spotify.com/album/5Zsf7H9Z5QMKV8GcXjQ3wC) | 3:26 | 2022-05-09 | 2022-07-29 |
@@ -867,6 +867,7 @@
 | [No Me Controles](https://open.spotify.com/track/4G83XIKqqzv9ofGZs47SmF) | [Rvssian](https://open.spotify.com/artist/1fctva4kpRbg2k3v7kwRuS), [Danny Ocean](https://open.spotify.com/artist/5H1nN1SzW0qNeUEZvuXjAj), [Sean Paul](https://open.spotify.com/artist/3Isy6kedDrgPYoTS1dazA9) | [No Me Controles](https://open.spotify.com/album/3XqaX2LpehvqTSehktQkhC) | 2:42 | 2023-03-17 | 2023-07-22 |
 | [No me creas](https://open.spotify.com/track/4YVeAMz8NusUU7dVDEKAQR) | [Sebastian Llosa](https://open.spotify.com/artist/10vr6MNGdriyVivl7Ls8Xx) | [No me creas](https://open.spotify.com/album/1ZHB0X6tAelp1Vo8B9LirU) | 3:26 | 2025-10-24 | 2026-01-17 |
 | [no me importa](https://open.spotify.com/track/6O4QnV6zuewfbBhVW4YghD) | [Marc Seguí](https://open.spotify.com/artist/5FQ8tBUtIamA2hRtatrYUF) | [no me importa](https://open.spotify.com/album/3Tbq5jFyncpgjEiZeJH5mL) | 3:20 | 2026-03-20 | 2026-05-16 |
+| [No Me Pares](https://open.spotify.com/track/1vvHafTttPEaaUCaX1Ae4G) | [GALE](https://open.spotify.com/artist/04pH6pkJugHJ7g3DTCQBVM) | [No Me Pares](https://open.spotify.com/album/3lmVnNAlN8vxT6GQiVES22) | 2:50 | 2026-12-18 |  |
 | [No Me Pidas](https://open.spotify.com/track/1aYLhqcAHM0zRLpke7YkcS) | [Alondra Bravo](https://open.spotify.com/artist/1ziR8FcSwB1AyqYyJsXhE4) | [No Me Pidas](https://open.spotify.com/album/0lKF1oEOEPZeOicVrswFLx) | 3:53 | 2026-08-28 | 2026-10-17 |
 | [No Me Quiero Ir](https://open.spotify.com/track/1i5igOpwnzwAMzPtdENbCa) | [Zhamira Zambrano](https://open.spotify.com/artist/2IdDxiUkjLI0WfypRO1Rh3) | [No Me Quiero Ir](https://open.spotify.com/album/3jYbMty8suTMMj7pYMzeKv) | 3:20 | 2025-07-04 | 2025-09-06 |
 | [No me vuelvo a enamorar](https://open.spotify.com/track/1D9HeHrfmxYBtxswHTOAnM) | [YEИDRY](https://open.spotify.com/artist/3Lk9AWrpD4bminO5LwmBOw) | [Como agua](https://open.spotify.com/album/5Ez4CgkoPdaPgmwgruraUG) | 2:33 | 2026-09-18 | 2026-11-06 |

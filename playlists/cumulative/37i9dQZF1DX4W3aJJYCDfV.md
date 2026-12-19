@@ -2,9 +2,9 @@
 
 ### [New Music Friday UK & Ireland](https://open.spotify.com/playlist/37i9dQZF1DX4W3aJJYCDfV)
 
-> Brand new music from Silva Bumpa, Rex Orange County, Sinead Harnett, Fred again.\. and more!
+> Brand new music from Silva Bumpa ft\. Kepler, Rex Orange County, Sinead Harnett, Fred again.\. and more!
 
-24,886 songs - 56 day 5 hr 14 min
+24,886 songs - 56 day 5 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -21317,6 +21317,7 @@
 | [The Downfall](https://open.spotify.com/track/5JeKlM4tr6EsdNOtCPjEA5) | [LEAP](https://open.spotify.com/artist/538iX6YCTybcgzsrjDTrFi) | [The Downfall](https://open.spotify.com/album/3HiKtj609zB1IYtQsu4xUG) | 4:44 | 2024-11-29 | 2024-12-06 |
 | [The Dream of Delphi](https://open.spotify.com/track/0E1XkkuTTQ0CftF3Svxwmx) | [Bat For Lashes](https://open.spotify.com/artist/6l77PmL5iuEEcYjGl8K6s7) | [The Dream of Delphi](https://open.spotify.com/album/1SEVZdoADFGC2WMWhyWfuc) | 4:42 | 2024-02-23 | 2024-03-01 |
 | [The Dress \(Dijon Cover\) \(Live\) \- Spotify Live Room](https://open.spotify.com/track/1fZHgUUmFduHFLlvmiyNJX) | [Olivia Dean](https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW) | [Olivia Dean \- Spotify Live Room](https://open.spotify.com/album/2BH28DBpJbk7fVT7a4IdYX) | 3:03 | 2025-09-11 | 2025-09-20 |
+| [The Drums](https://open.spotify.com/track/4f4F6HiAOXCAVmTJ4jvM4c) | [Shugz](https://open.spotify.com/artist/4tMlRT8e6fHXzLSbbVpvcV) | [The Drums](https://open.spotify.com/album/6gUvjJJnxERhFHPusfQSPT) | 4:13 | 2026-12-18 |  |
 | [The Dumb Song](https://open.spotify.com/track/5udkv8BEG1sAN5ZtR6CAzv) | [AJR](https://open.spotify.com/artist/6s22t5Y3prQHyaHWUN1R1C) | [The Dumb Song](https://open.spotify.com/album/1W2Srir1JwdyDQMrN66CF5) | 3:46 | 2023-04-20 | 2023-04-28 |
 | [The Earth is a Very Small Dot](https://open.spotify.com/track/0WNKKSvQmWcdoI7MvYtcqh) | [Matt Maltese](https://open.spotify.com/artist/12j6dJrPXanCBwY599pZxf) | [The Earth is a Very Small Dot](https://open.spotify.com/album/7IkpXmbNKP6mZteubgagqG) | 3:56 | 2023-09-21 | 2023-09-29 |
 | [The Echo](https://open.spotify.com/track/6Fq1iw0M6LXwk51fdjoMAC) | [IST IST](https://open.spotify.com/artist/5YiRgqaj5yVjVtUp4G6iUq) | [DAGGER](https://open.spotify.com/album/55HepBmKiLSq2A7ThJddW8) | 3:05 | 2026-02-06 | 2026-02-13 |
@@ -22408,7 +22409,6 @@
 | [TR Smooth](https://open.spotify.com/track/6NV9a8WK4MvuJZg6VSu2KD) | [Tiga](https://open.spotify.com/artist/5l9wiTZVfqQTfMDOt0HtwC), [Hudson Mohawke](https://open.spotify.com/artist/6olWbKW2VLhFCHfOi0iEDb) | [L'Ecstasy](https://open.spotify.com/album/5gHsDs3ofg8qejWBcIGtJv) | 3:42 | 2023-12-01 | 2023-12-08 |
 | [traces](https://open.spotify.com/track/3Jwty961fAsNPRzX3O2GPi) | [TYLER LEWIS](https://open.spotify.com/artist/6GYUZI5gXIfKpZ3xJtTv7p) | [traces](https://open.spotify.com/album/6LMSl2csKzVIpHUFOZBX1f) | 3:25 | 2025-06-26 | 2025-07-04 |
 | [Tracing Lines](https://open.spotify.com/track/3HD4vh1AGcy0ub2OMfzPJL) | [Deaf Havana](https://open.spotify.com/artist/0exhrQcReCdr11oPbOh22M) | [Tracing Lines](https://open.spotify.com/album/7EdSp9CD44UYEzHTbWiWBD) | 4:06 | 2025-09-18 | 2025-09-26 |
-| [Track 1](https://open.spotify.com/track/4f4F6HiAOXCAVmTJ4jvM4c) | [Shugz](https://open.spotify.com/artist/4tMlRT8e6fHXzLSbbVpvcV) | [The Drums](https://open.spotify.com/album/6gUvjJJnxERhFHPusfQSPT) | 0:00 | 2026-12-18 |  |
 | [Track and Field](https://open.spotify.com/track/49pUZuG2dMJATu4Hc82QyE) | [JJerome87](https://open.spotify.com/artist/2UzQILybhlgKlKSiBikOio), [alt\-J](https://open.spotify.com/artist/3XHO7cRUPCLOr6jwp8vsx5) | [Track and Field](https://open.spotify.com/album/7lJIJZp0dR8I5dfLACSYKA) | 3:15 | 2026-04-16 | 2026-04-24 |
 | [Tracksuit](https://open.spotify.com/track/0QXNgg60Ck504AdrheBAox) | [Scene Queen](https://open.spotify.com/artist/6WandyxeDxlcOTwxtnTKP4) | [Tracksuit](https://open.spotify.com/album/0DMYE3JEGsx1qllM7ZjjMH) | 2:30 | 2026-05-07 | 2026-05-15 |
 | [Tractor Beam](https://open.spotify.com/track/3SCe8EBhzxVx5Tqhv9cYqi) | [Snail Mail](https://open.spotify.com/artist/4QkSD9TRUnMtI8Fq1jXJJe) | [Tractor Beam](https://open.spotify.com/album/4ZkRrdsD1RP5UdCmDP6s8Q) | 3:34 | 2026-03-27 | 2026-04-03 |

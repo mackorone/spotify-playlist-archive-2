@@ -1,6 +1,6 @@
 {
   "description": "M\u00fasica tranquila para evadirse.",
-  "num_followers": 449495,
+  "num_followers": 449531,
   "original_name": "Relax en casa",
   "owner": {
     "name": "Spotify",
@@ -811,6 +811,22 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "Massive Shoe",
+        "url": "https://open.spotify.com/album/7iOuhPNM8lxGVLBO9Jz9lL"
+      },
+      "artists": [
+        {
+          "name": "Way Dynamic",
+          "url": "https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk"
+        }
+      ],
+      "duration_ms": 246240,
+      "name": "Miffed It",
+      "url": "https://open.spotify.com/track/2Akjix15UL9ec80rPlzW9P"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "T'estimo tant",
         "url": "https://open.spotify.com/album/5jeVqyBskdQV0FAY82QDxt"
       },
@@ -827,22 +843,6 @@
       "duration_ms": 183231,
       "name": "T'estimo tant",
       "url": "https://open.spotify.com/track/0jZcdLFYg3XDFqQaqzGlaQ"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "Massive Shoe",
-        "url": "https://open.spotify.com/album/7iOuhPNM8lxGVLBO9Jz9lL"
-      },
-      "artists": [
-        {
-          "name": "Way Dynamic",
-          "url": "https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk"
-        }
-      ],
-      "duration_ms": 246240,
-      "name": "Miffed It",
-      "url": "https://open.spotify.com/track/2Akjix15UL9ec80rPlzW9P"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1147,22 +1147,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "Me Vas A Matar",
-        "url": "https://open.spotify.com/album/47p8ezM1oipFKpKu8Vtesj"
-      },
-      "artists": [
-        {
-          "name": "Teo Planell",
-          "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
-        }
-      ],
-      "duration_ms": 188013,
-      "name": "Me Vas A Matar",
-      "url": "https://open.spotify.com/track/4GytDQxnbGL5KoR5NHkbFu"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "dondenoquedanada",
         "url": "https://open.spotify.com/album/5TSnTnimnT52TXVheC8rgn"
       },
@@ -1179,6 +1163,22 @@
       "duration_ms": 213226,
       "name": "dondenoquedanada",
       "url": "https://open.spotify.com/track/4RqlSyTxXJUHLbHGrAVynk"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "Me Vas A Matar",
+        "url": "https://open.spotify.com/album/47p8ezM1oipFKpKu8Vtesj"
+      },
+      "artists": [
+        {
+          "name": "Teo Planell",
+          "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
+        }
+      ],
+      "duration_ms": 188013,
+      "name": "Me Vas A Matar",
+      "url": "https://open.spotify.com/track/4GytDQxnbGL5KoR5NHkbFu"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1323,22 +1323,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "SANGRE SUCIA",
-        "url": "https://open.spotify.com/album/5IJdvt0teywA092QRwMSJM"
-      },
-      "artists": [
-        {
-          "name": "\u00c1ngeles Toledano",
-          "url": "https://open.spotify.com/artist/4E1RSsrjfViRShEG4r0ofW"
-        }
-      ],
-      "duration_ms": 224132,
-      "name": "ERES GUAPA (\u273f\u00b4\u203f`) - Taranta",
-      "url": "https://open.spotify.com/track/4qK6x2jGnY7foFReTrFojR"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "Bones",
         "url": "https://open.spotify.com/album/1wIySeB9NtReed6unvzzm8"
       },
@@ -1351,6 +1335,22 @@
       "duration_ms": 176160,
       "name": "Time (For You)",
       "url": "https://open.spotify.com/track/3wVS7nupxHDXUKfAcVdtj4"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "SANGRE SUCIA",
+        "url": "https://open.spotify.com/album/5IJdvt0teywA092QRwMSJM"
+      },
+      "artists": [
+        {
+          "name": "\u00c1ngeles Toledano",
+          "url": "https://open.spotify.com/artist/4E1RSsrjfViRShEG4r0ofW"
+        }
+      ],
+      "duration_ms": 224132,
+      "name": "ERES GUAPA (\u273f\u00b4\u203f`) - Taranta",
+      "url": "https://open.spotify.com/track/4qK6x2jGnY7foFReTrFojR"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1491,22 +1491,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "Antes de Caer",
-        "url": "https://open.spotify.com/album/0j7RecAyv3RRg1QZeLiT1r"
-      },
-      "artists": [
-        {
-          "name": "Lucyid",
-          "url": "https://open.spotify.com/artist/1wxjc06h0Wj2VYeJAgjRsU"
-        }
-      ],
-      "duration_ms": 187870,
-      "name": "Nostradamus",
-      "url": "https://open.spotify.com/track/1lL3eqUOJr0LQ79IMRrT4v"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "Cat Fun",
         "url": "https://open.spotify.com/album/4ZDmo9qQxFWdJYr5VExeZm"
       },
@@ -1519,6 +1503,22 @@
       "duration_ms": 208700,
       "name": "Cat Fun",
       "url": "https://open.spotify.com/track/3w4nZeRSVFl1a0zAPGfoRA"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "Antes de Caer",
+        "url": "https://open.spotify.com/album/0j7RecAyv3RRg1QZeLiT1r"
+      },
+      "artists": [
+        {
+          "name": "Lucyid",
+          "url": "https://open.spotify.com/artist/1wxjc06h0Wj2VYeJAgjRsU"
+        }
+      ],
+      "duration_ms": 187870,
+      "name": "Nostradamus",
+      "url": "https://open.spotify.com/track/1lL3eqUOJr0LQ79IMRrT4v"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1551,26 +1551,6 @@
       "duration_ms": 148000,
       "name": "B\u00c9SAME",
       "url": "https://open.spotify.com/track/7pAfQYhLaUURacktsLhuJS"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "ni bien ni mal",
-        "url": "https://open.spotify.com/album/7LELxHSO8uIZ5VxmpiyMvg"
-      },
-      "artists": [
-        {
-          "name": "Gozzo",
-          "url": "https://open.spotify.com/artist/6HDR2lQmTURDW8wfd7Gbz4"
-        },
-        {
-          "name": "JNull",
-          "url": "https://open.spotify.com/artist/6n4XUJWTCbESSDDmeomYDn"
-        }
-      ],
-      "duration_ms": 146086,
-      "name": "ni bien ni mal",
-      "url": "https://open.spotify.com/track/3fDKcU0kqpomv2sD6yyIef"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1611,6 +1591,26 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "ni bien ni mal",
+        "url": "https://open.spotify.com/album/7LELxHSO8uIZ5VxmpiyMvg"
+      },
+      "artists": [
+        {
+          "name": "Gozzo",
+          "url": "https://open.spotify.com/artist/6HDR2lQmTURDW8wfd7Gbz4"
+        },
+        {
+          "name": "JNull",
+          "url": "https://open.spotify.com/artist/6n4XUJWTCbESSDDmeomYDn"
+        }
+      ],
+      "duration_ms": 146086,
+      "name": "ni bien ni mal",
+      "url": "https://open.spotify.com/track/3fDKcU0kqpomv2sD6yyIef"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "Mentirosa",
         "url": "https://open.spotify.com/album/0ZD649L9iJC2K7ta70vxNc"
       },
@@ -1643,22 +1643,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "surub\u00ed",
-        "url": "https://open.spotify.com/album/3RYRZMMe98SfBYzYvJN1eq"
-      },
-      "artists": [
-        {
-          "name": "Daniel Boudzali",
-          "url": "https://open.spotify.com/artist/4eaFfMoSIsblL3UN33ucQq"
-        }
-      ],
-      "duration_ms": 161680,
-      "name": "surub\u00ed",
-      "url": "https://open.spotify.com/track/5U4P3PbG2SUazQgoEneybe"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "Consid\u00e9rame",
         "url": "https://open.spotify.com/album/1lJgGaY7TGhn8eEJ1ofH5E"
       },
@@ -1671,6 +1655,22 @@
       "duration_ms": 154500,
       "name": "Consid\u00e9rame",
       "url": "https://open.spotify.com/track/4twnCu8bEEX5Z0zmtnBFwm"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "surub\u00ed",
+        "url": "https://open.spotify.com/album/3RYRZMMe98SfBYzYvJN1eq"
+      },
+      "artists": [
+        {
+          "name": "Daniel Boudzali",
+          "url": "https://open.spotify.com/artist/4eaFfMoSIsblL3UN33ucQq"
+        }
+      ],
+      "duration_ms": 161680,
+      "name": "surub\u00ed",
+      "url": "https://open.spotify.com/track/5U4P3PbG2SUazQgoEneybe"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1727,22 +1727,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "Tamesis",
-        "url": "https://open.spotify.com/album/1TJGpB0M8m8PAycC8vCDo9"
-      },
-      "artists": [
-        {
-          "name": "Zurito",
-          "url": "https://open.spotify.com/artist/3zyjOpipjSnFWFRKQvO57T"
-        }
-      ],
-      "duration_ms": 475250,
-      "name": "Gymnopedie N. 1",
-      "url": "https://open.spotify.com/track/3ciSwoLfrJMGJbwCCEGfHs"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "C\u00edrculo de Luz / Un Hogar Acogedor",
         "url": "https://open.spotify.com/album/2EdM84zZvTBx6UoOZTV3qD"
       },
@@ -1755,6 +1739,22 @@
       "duration_ms": 162774,
       "name": "C\u00edrculo de Luz / Un Hogar Acogedor",
       "url": "https://open.spotify.com/track/0eQHNYQuheNBqIZ2i9qMuP"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "Tamesis",
+        "url": "https://open.spotify.com/album/1TJGpB0M8m8PAycC8vCDo9"
+      },
+      "artists": [
+        {
+          "name": "Zurito",
+          "url": "https://open.spotify.com/artist/3zyjOpipjSnFWFRKQvO57T"
+        }
+      ],
+      "duration_ms": 475250,
+      "name": "Gymnopedie N. 1",
+      "url": "https://open.spotify.com/track/3ciSwoLfrJMGJbwCCEGfHs"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1931,22 +1931,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "San Antonio",
-        "url": "https://open.spotify.com/album/4PDZZ5BndPzVtfK5sDy7x3"
-      },
-      "artists": [
-        {
-          "name": "caracazador",
-          "url": "https://open.spotify.com/artist/7hZOaMYny31bAxM3BhzHca"
-        }
-      ],
-      "duration_ms": 238208,
-      "name": "San Antonio",
-      "url": "https://open.spotify.com/track/4VyA4EalislpEMrNF7IBvu"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "El Noi de la Mare",
         "url": "https://open.spotify.com/album/1GyYr7au04PcBI5x3FgLtG"
       },
@@ -1963,6 +1947,22 @@
       "duration_ms": 243020,
       "name": "El Noi de la Mare",
       "url": "https://open.spotify.com/track/66g8zLOa9PaF5bXQ6ubktQ"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "San Antonio",
+        "url": "https://open.spotify.com/album/4PDZZ5BndPzVtfK5sDy7x3"
+      },
+      "artists": [
+        {
+          "name": "caracazador",
+          "url": "https://open.spotify.com/artist/7hZOaMYny31bAxM3BhzHca"
+        }
+      ],
+      "duration_ms": 238208,
+      "name": "San Antonio",
+      "url": "https://open.spotify.com/track/4VyA4EalislpEMrNF7IBvu"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -2047,22 +2047,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "Algo F\u00edsico",
-        "url": "https://open.spotify.com/album/4yF6s3q899p66cBNkXfqpI"
-      },
-      "artists": [
-        {
-          "name": "Julia Nar",
-          "url": "https://open.spotify.com/artist/0JbCnWvA7UUb7QwBM2EHSL"
-        }
-      ],
-      "duration_ms": 167386,
-      "name": "Algo F\u00edsico",
-      "url": "https://open.spotify.com/track/4APkyHgmXLWdS0NKP4Ejnm"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "Gestionando movidas",
         "url": "https://open.spotify.com/album/06DXGd1HqhB6UW6WvHzq9u"
       },
@@ -2079,18 +2063,18 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "No quiero volver a ser la de antes",
-        "url": "https://open.spotify.com/album/61cXMcq4Oq1UHrW96AggZx"
+        "name": "Algo F\u00edsico",
+        "url": "https://open.spotify.com/album/4yF6s3q899p66cBNkXfqpI"
       },
       "artists": [
         {
-          "name": "L\u00eda Luque",
-          "url": "https://open.spotify.com/artist/0FHwXD2qLe7i1TReZjztpj"
+          "name": "Julia Nar",
+          "url": "https://open.spotify.com/artist/0JbCnWvA7UUb7QwBM2EHSL"
         }
       ],
-      "duration_ms": 212068,
-      "name": "No quiero volver a ser la de antes",
-      "url": "https://open.spotify.com/track/6oZVPofBrKsvWg0pJ1uE7c"
+      "duration_ms": 167386,
+      "name": "Algo F\u00edsico",
+      "url": "https://open.spotify.com/track/4APkyHgmXLWdS0NKP4Ejnm"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -2115,6 +2099,22 @@
       "duration_ms": 151821,
       "name": "esa cara",
       "url": "https://open.spotify.com/track/4aN7X1buWStoLqvJrZgIWC"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "No quiero volver a ser la de antes",
+        "url": "https://open.spotify.com/album/61cXMcq4Oq1UHrW96AggZx"
+      },
+      "artists": [
+        {
+          "name": "L\u00eda Luque",
+          "url": "https://open.spotify.com/artist/0FHwXD2qLe7i1TReZjztpj"
+        }
+      ],
+      "duration_ms": 212068,
+      "name": "No quiero volver a ser la de antes",
+      "url": "https://open.spotify.com/track/6oZVPofBrKsvWg0pJ1uE7c"
     },
     {
       "added_at": "2026-12-03 23:01:51",

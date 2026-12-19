@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ROOw5S4Xdq.md) - [plain]
 
 > Ouça os últimos lançamentos da música Cristã\. Foto: Aline Barros
 
-[Spotify](https://open.spotify.com/user/spotify) - 387,249 likes - 50 songs - 4 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 387,420 likes - 50 songs - 4 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Deus Poderoso](https://open.spotify.com/track/7A2O5Hmk5EFnACgg9l3k5g) | [Aline Barros](https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo), [Felipe Rodrigues](https://open.spotify.com/artist/2Fg24GlhFBtqn2c9FxzFrS) | [Tem Que Haver Mais](https://open.spotify.com/album/4lCsMCf35JYOVVtJZHbxXj) | 5:36 |
 | 2 | [Olhos em Chamas \(Nazareno\) \- Ad11 \(Ao Vivo\)](https://open.spotify.com/track/4nmXalVtLw1ytycx4C9fCk) | [Colo de Deus](https://open.spotify.com/artist/1AY6YtpuVujP4Pa3ibD1M1) | [Adoração na Nossa Casa É Assim \- 11](https://open.spotify.com/album/3elRb4CUqayJyQXYu45IYL) | 7:36 |
 | 3 | [Aquele que faz \- Ao vivo](https://open.spotify.com/track/10021uQQwRiEiJzHXnWfMw) | [Isaias Saad](https://open.spotify.com/artist/1THj0JI7zld7YDsWERcSUz), [Julliany Souza](https://open.spotify.com/artist/0d71FlLkqZzdpEQifcngQq) | [Aquele que faz \(Ao vivo\)](https://open.spotify.com/album/023vQlSjsHmOUg40EzSI1M) | 8:04 |
-| 4 | [Track 2](https://open.spotify.com/track/4j1REA4E7jhIXszG9VuUTf) | [Thiagão](https://open.spotify.com/artist/4fcCRuk90UtfkJmTkGxmgw) | [Sempre É Deus, Pt\. 2](https://open.spotify.com/album/3YvTxkPNMu5ShQOSKgtv35) | 0:00 |
+| 4 | [Sempre é Deus](https://open.spotify.com/track/4j1REA4E7jhIXszG9VuUTf) | [Thiagão](https://open.spotify.com/artist/4fcCRuk90UtfkJmTkGxmgw), [Wesley Cruz](https://open.spotify.com/artist/77A1ucBEoXxohcGB3fOSeN) | [Sempre É Deus, Pt\. 2](https://open.spotify.com/album/3YvTxkPNMu5ShQOSKgtv35) | 3:24 |
 | 5 | [Vou Mergulhar \- Ao Vivo](https://open.spotify.com/track/2XFhxQP316yxXud6CL9rSK) | [Rodrigo Torres](https://open.spotify.com/artist/7d39sb27yeZFIV3QhEjaQ9) | [Pra Sempre Te Adorar, Vol 2 \(Ao Vivo\)](https://open.spotify.com/album/1mckYHXgrs6UwiHhDK3zwM) | 4:37 |
 | 6 | [Só Há Um Deus \- Ao Vivo](https://open.spotify.com/track/72S61OhKzpm8RhR6Bp0N30) | [Marcos Freire](https://open.spotify.com/artist/1WhgPbb1dZTZWicZlNbB7g), [Fernanda Brum](https://open.spotify.com/artist/0ercYDYc6IMdLiiBfMwId8) | [United \(Ao Vivo\)](https://open.spotify.com/album/363XZ5CApHzCMK3VfjxS0c) | 7:13 |
 | 7 | [Meu Salvador](https://open.spotify.com/track/3gso27gcllR9U8GyB7iaK5) | [Eli Soares](https://open.spotify.com/artist/5zblJYkCzvB51Jh29FB07V), [Késia Soares](https://open.spotify.com/artist/1kFQW1pOLiBkqK9Lu8Wook) | [Meu Salvador](https://open.spotify.com/album/1HT5eFWLbOO4bR5tNO8il9) | 4:55 |

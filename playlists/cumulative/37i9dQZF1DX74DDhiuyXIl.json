@@ -52,7 +52,7 @@
       ],
       "date_added": "2026-02-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 190466,
       "name": "3721",
       "url": "https://open.spotify.com/track/7De0GsDbOWwFy1gL1a2Iwz"
@@ -882,6 +882,28 @@
       "duration_ms": 216026,
       "name": "\u4e00\u5343\u5ea7\u5c71",
       "url": "https://open.spotify.com/track/2jCaqj2qP63yMoiUWYXJmL"
+    },
+    {
+      "album": {
+        "name": "\u4e00\u534a\u4e00\u534a",
+        "url": "https://open.spotify.com/album/1Cr1Wuyr8H1Kh3vx4w9y8x"
+      },
+      "artists": [
+        {
+          "name": "Top Barry",
+          "url": "https://open.spotify.com/artist/3CSQfCUHVB3sZBfUfdWuph"
+        },
+        {
+          "name": "INDEcompany",
+          "url": "https://open.spotify.com/artist/3bFdBTYErmHlLmdRZZxffh"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235285,
+      "name": "\u4e00\u534a\u4e00\u534a",
+      "url": "https://open.spotify.com/track/21x0N6lu6D9kO8rVtTU3mH"
     },
     {
       "album": {
@@ -2405,6 +2427,28 @@
     },
     {
       "album": {
+        "name": "BAD IDEA",
+        "url": "https://open.spotify.com/album/2DOpZAVuMfTjrW7OnPGOhr"
+      },
+      "artists": [
+        {
+          "name": "Patrick Brasca",
+          "url": "https://open.spotify.com/artist/1xCrrnnj9xif5G0y3ie5dM"
+        },
+        {
+          "name": "\u9673\u83ef",
+          "url": "https://open.spotify.com/artist/5ZxRmJ21NzjxD2ZGBxi7um"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227093,
+      "name": "\u4f60\u6c92\u7b49\u6211\u53bb\u7684\u820a\u91d1\u5c71",
+      "url": "https://open.spotify.com/track/5OS7eerznHr2equPXgGBqD"
+    },
+    {
+      "album": {
         "name": "Bii WITH YOU",
         "url": "https://open.spotify.com/album/5EFyCMyWnQFRvlwek5z2il"
       },
@@ -3282,6 +3326,24 @@
       "duration_ms": 262758,
       "name": "\u518d\u898b\u611b\u4eba",
       "url": "https://open.spotify.com/track/4iHfUerBawpJJfwe7xRGUv"
+    },
+    {
+      "album": {
+        "name": "\u518d\u898b\u7684\u6642\u5019 (\u96fb\u5f71\u300a\u967d\u5149\u5973\u5b50\u5408\u5531\u5718\u300b\u4e3b\u984c\u66f2-\u518d\u898b\u7248)",
+        "url": "https://open.spotify.com/album/6a1qQ7TMu8Gwj3yijI5xHF"
+      },
+      "artists": [
+        {
+          "name": "Pei-Yu Hung",
+          "url": "https://open.spotify.com/artist/0rARfHZ4ZteUlzbAuxUwAs"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234614,
+      "name": "\u518d\u898b\u7684\u6642\u5019 - \u96fb\u5f71\u300a\u967d\u5149\u5973\u5b50\u5408\u5531\u5718\u300b\u4e3b\u984c\u66f2-\u518d\u898b\u7248",
+      "url": "https://open.spotify.com/track/3IBYp3fKyydZ5dDtirLY6P"
     },
     {
       "album": {
@@ -6335,6 +6397,24 @@
     },
     {
       "album": {
+        "name": "\u5e78\u798f\u5728\u6b4c\u5531 (\u96fb\u5f71\u300a\u967d\u5149\u5973\u5b50\u5408\u5531\u5718\u300b\u5e78\u798f\u7248\u4e3b\u984c\u66f2)",
+        "url": "https://open.spotify.com/album/4NinJjUJ7jqP3zu2PSBovX"
+      },
+      "artists": [
+        {
+          "name": "A-Lin",
+          "url": "https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 279923,
+      "name": "\u5e78\u798f\u5728\u6b4c\u5531 - \u96fb\u5f71\u300a\u967d\u5149\u5973\u5b50\u5408\u5531\u5718\u300b\u5e78\u798f\u7248\u4e3b\u984c\u66f2",
+      "url": "https://open.spotify.com/track/3VHi5bCUek6XdiDmqqrirs"
+    },
+    {
+      "album": {
         "name": "\u5e78\u798f\u8fd8\u597d (Chinese)",
         "url": "https://open.spotify.com/album/2IlyPTydzgAZa5YEfGA7EX"
       },
@@ -6671,6 +6751,24 @@
     },
     {
       "album": {
+        "name": "\u7d42\u65bc\u4e86\u89e3\u81ea\u7531 (Deluxe)",
+        "url": "https://open.spotify.com/album/2lrmHLTedOpdP6TaZDZ77F"
+      },
+      "artists": [
+        {
+          "name": "Eric Chou",
+          "url": "https://open.spotify.com/artist/5fEQLwq1BWWQNR8GzhOIvi"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 321040,
+      "name": "\u600e\u9ebc\u4e86",
+      "url": "https://open.spotify.com/track/5cU1O9P0EDA0rPkPDykhIm"
+    },
+    {
+      "album": {
         "name": "\u602a\u5496",
         "url": "https://open.spotify.com/album/0wt7vfE7K0C6rymlxXHCvt"
       },
@@ -6954,7 +7052,7 @@
       ],
       "date_added": "2024-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 240461,
       "name": "\u60f3\u5ff5\u4f60\u60f3\u6211",
       "url": "https://open.spotify.com/track/48shm8jmaY2daKSe4gSKP6"
@@ -7056,6 +7154,24 @@
       "duration_ms": 247392,
       "name": "\u610f\u5916\u52c7\u6562\u7684\u81c9\u9f90 (\u300a\u6211\u5011\u610f\u5916\u7684\u52c7\u6c23\u300b \u96fb\u5f71\u6b4c\u66f2)",
       "url": "https://open.spotify.com/track/58MACqp7zbHhiRszHpa9og"
+    },
+    {
+      "album": {
+        "name": "HeartBreakFast \u50b7\u5fc3\u65e9\u9910\u5e97",
+        "url": "https://open.spotify.com/album/3B4ldF0a4F6FXi2SB94m4U"
+      },
+      "artists": [
+        {
+          "name": "Crowd Lu",
+          "url": "https://open.spotify.com/artist/2JBUyLiFvpFPWdZGqIGYLD"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258000,
+      "name": "\u611a\u4eba\u7bc0\u5feb\u6a02",
+      "url": "https://open.spotify.com/track/3bQeHxH1x4pVUfsRpuLAlH"
     },
     {
       "album": {
@@ -7764,7 +7880,7 @@
       ],
       "date_added": "2026-02-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 210845,
       "name": "\u6211\u5011\u8aaa\u597d\u7684",
       "url": "https://open.spotify.com/track/0l3NJ2rco3STW2jFLnVTt6"
@@ -10220,7 +10336,7 @@
       ],
       "date_added": "2026-02-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 258000,
       "name": "\u6c92\u6709\u4f60\u4ee5\u5f8c",
       "url": "https://open.spotify.com/track/7uroux8G4nwOYMJFUkZ1Mw"
@@ -10484,7 +10600,7 @@
       ],
       "date_added": "2022-06-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 271018,
       "name": "\u6eab\u67d4 #MaydayBlue20th - feat.\u5b6b\u71d5\u59ff",
       "url": "https://open.spotify.com/track/40fcXSuSb80MekMZM1ei2J"
@@ -12126,7 +12242,7 @@
       ],
       "date_added": "2026-02-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 245495,
       "name": "\u81ea\u5f9e",
       "url": "https://open.spotify.com/track/4xQq025auEHYMk7xspaNJb"

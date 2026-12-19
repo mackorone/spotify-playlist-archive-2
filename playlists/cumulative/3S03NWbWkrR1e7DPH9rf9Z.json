@@ -554,7 +554,7 @@
       ],
       "date_added": "2025-07-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 195485,
       "name": "Beauty of Silence - VIP Mix",
       "url": "https://open.spotify.com/track/3liSV859pCLM7WN1ZPqCOq"
@@ -944,7 +944,7 @@
       ],
       "date_added": "2025-07-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 171176,
       "name": "Can You Hear Me",
       "url": "https://open.spotify.com/track/36sRkngMlQND4AhklENGzQ"
@@ -2852,7 +2852,7 @@
       ],
       "date_added": "2025-07-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 154218,
       "name": "I Feel Whole",
       "url": "https://open.spotify.com/track/3JYeqQ9Gmruj26KRfp5PhH"
@@ -3200,6 +3200,24 @@
       "duration_ms": 189857,
       "name": "Light",
       "url": "https://open.spotify.com/track/0eZ1bxe4xOuPg4rs1GrIT7"
+    },
+    {
+      "album": {
+        "name": "Like That",
+        "url": "https://open.spotify.com/album/6ouaFb97p7DlPSdoLcqyba"
+      },
+      "artists": [
+        {
+          "name": "Kyros",
+          "url": "https://open.spotify.com/artist/2S3kBNViBz3BiYj243glZu"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215492,
+      "name": "Like That",
+      "url": "https://open.spotify.com/track/1y0QxrsAXgDJg7t95my4ub"
     },
     {
       "album": {

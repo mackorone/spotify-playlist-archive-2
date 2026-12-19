@@ -7355,6 +7355,24 @@
     },
     {
       "album": {
+        "name": "Celeb life",
+        "url": "https://open.spotify.com/album/2LYbHnNZHYyhXICgF30E9T"
+      },
+      "artists": [
+        {
+          "name": "Omega Sapien",
+          "url": "https://open.spotify.com/artist/46KQM3HJyONaKRTbcfNPlU"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203146,
+      "name": "Celeb life",
+      "url": "https://open.spotify.com/track/0WqL5NCSvgU29xUu1qogot"
+    },
+    {
+      "album": {
         "name": "Caught in a Parade",
         "url": "https://open.spotify.com/album/6ogjWRRZa9qyaj6Fw62KgG"
       },

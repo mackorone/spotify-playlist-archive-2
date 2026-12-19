@@ -1,12 +1,12 @@
 {
-  "description": "Discover new christian and gospel music. Cover: Jimmy D Psalmist",
-  "num_followers": 69445,
+  "description": "Discover new christian and gospel music. Cover: Moses Akoh",
+  "num_followers": 69525,
   "original_name": "Fresh Gospel Africa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANCAUAnzNTiQrvs9/fb07M2P0sCz",
+  "snapshot_id": "AAAAAMSvs3tdMEw+lnPkhnBOOi9rOkRA",
   "tracks": [
     {
       "added_at": "2026-12-18 00:01:38",
@@ -27,6 +27,46 @@
       "duration_ms": 592462,
       "name": "Forever",
       "url": "https://open.spotify.com/track/5HP2Ql5SVahnwkWe6MpWz2"
+    },
+    {
+      "added_at": "2026-12-18 00:01:38",
+      "album": {
+        "name": "Aye",
+        "url": "https://open.spotify.com/album/0nl6WyXYLvc7Lo8fU9UFP6"
+      },
+      "artists": [
+        {
+          "name": "Vic Lucas",
+          "url": "https://open.spotify.com/artist/5XJm3bzY74v1IEmIc6S5jG"
+        },
+        {
+          "name": "Malcolm Rue",
+          "url": "https://open.spotify.com/artist/22eqNziE8ta7JfDrEkUx8H"
+        },
+        {
+          "name": "A Tribe Apart",
+          "url": "https://open.spotify.com/artist/340V5J1uTrpMO40hEHmN21"
+        }
+      ],
+      "duration_ms": 182390,
+      "name": "Aye",
+      "url": "https://open.spotify.com/track/0jx35FDybmXZsFPWeTy1la"
+    },
+    {
+      "added_at": "2026-12-18 00:01:38",
+      "album": {
+        "name": "Spirit of Moses",
+        "url": "https://open.spotify.com/album/4RPAWM8wHa8in5ktOuKp0h"
+      },
+      "artists": [
+        {
+          "name": "Moses Akoh",
+          "url": "https://open.spotify.com/artist/6mUEeS22r3xn9ksKKgENrT"
+        }
+      ],
+      "duration_ms": 516000,
+      "name": "The King Is Coming",
+      "url": "https://open.spotify.com/track/5vksNOS5R0717RLDCy02sD"
     },
     {
       "added_at": "2026-12-11 00:02:09",
@@ -96,9 +136,29 @@
           "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 9",
+      "duration_ms": 185793,
+      "name": "Mighty Defender",
       "url": "https://open.spotify.com/track/7JfAnCSbINnSfR8TZ171O2"
+    },
+    {
+      "added_at": "2026-12-18 00:01:38",
+      "album": {
+        "name": "ONYE OMA",
+        "url": "https://open.spotify.com/album/3GigrkBhkhXuwM3zve8A6j"
+      },
+      "artists": [
+        {
+          "name": "Olumide Williams",
+          "url": "https://open.spotify.com/artist/613Ii7CwlrNKMF2LdLe2Mb"
+        },
+        {
+          "name": "Lilian Nneji",
+          "url": "https://open.spotify.com/artist/2Ay5bXW6SZOV8sOkqkfNpa"
+        }
+      ],
+      "duration_ms": 251952,
+      "name": "ONYE OMA",
+      "url": "https://open.spotify.com/track/61gNhe7E9h295lsEP2ceuz"
     },
     {
       "added_at": "2026-12-11 00:02:09",
@@ -132,25 +192,9 @@
           "url": "https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 1",
+      "duration_ms": 904000,
+      "name": "\u1e62'AY\u00c9 - Live",
       "url": "https://open.spotify.com/track/38QQjBRAwjcAryOiL62Upk"
-    },
-    {
-      "added_at": "2026-12-18 00:01:38",
-      "album": {
-        "name": "Spirit of Moses",
-        "url": "https://open.spotify.com/album/4RPAWM8wHa8in5ktOuKp0h"
-      },
-      "artists": [
-        {
-          "name": "Moses Akoh",
-          "url": "https://open.spotify.com/artist/6mUEeS22r3xn9ksKKgENrT"
-        }
-      ],
-      "duration_ms": 516000,
-      "name": "The King Is Coming",
-      "url": "https://open.spotify.com/track/5vksNOS5R0717RLDCy02sD"
     },
     {
       "added_at": "2026-12-11 00:02:09",

@@ -1,32 +1,44 @@
 {
-  "description": "New music from your favorite women.  Cover: Qui",
-  "num_followers": 234274,
+  "description": "New music from your favorite women.  Cover: Jastin Martin",
+  "num_followers": 234285,
   "original_name": "Queen",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGU0wfVTZ5Rc5k8sMYEjOdUpMLjV",
+  "snapshot_id": "AAAAAFerY+sGsbQX1ip8F9ZynlIUt04I",
   "tracks": [
     {
-      "added_at": "2026-12-11 05:01:02",
+      "added_at": "2026-09-18 07:05:18",
       "album": {
-        "name": "Come Inside",
-        "url": "https://open.spotify.com/album/1LkjSwzhtTBxQyVP5YJ9U3"
+        "name": "Catch Me (Before It's Too Late)",
+        "url": "https://open.spotify.com/album/1MTXNvQsdJDpUNr01ZEosw"
+      },
+      "artists": [
+        {
+          "name": "Jastin Martin",
+          "url": "https://open.spotify.com/artist/44JW18XzNr86kKNWJq8eg1"
+        }
+      ],
+      "duration_ms": 154560,
+      "name": "Catch Me (Before It's Too Late)",
+      "url": "https://open.spotify.com/track/3cXTJ9Sll0axx5leptQShq"
+    },
+    {
+      "added_at": "2026-12-18 07:37:23",
+      "album": {
+        "name": "Pretty Strokes",
+        "url": "https://open.spotify.com/album/6Kwg6UwuY6i5ds22C2oo0h"
       },
       "artists": [
         {
           "name": "Qui",
           "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
-        },
-        {
-          "name": "TheARTI$t",
-          "url": "https://open.spotify.com/artist/0lzz7vFjUA0jCmEy1PR53a"
         }
       ],
-      "duration_ms": 173760,
-      "name": "Come Inside",
-      "url": "https://open.spotify.com/track/4LH7yBD5CUbSMLM6aZeqXC"
+      "duration_ms": 189375,
+      "name": "Good Lawd",
+      "url": "https://open.spotify.com/track/1PzCwpxFVboQFEqQvMoB5F"
     },
     {
       "added_at": "2026-11-13 08:25:36",
@@ -85,6 +97,22 @@
       "url": "https://open.spotify.com/track/7GNJ9UkXiSgviAu6KzZere"
     },
     {
+      "added_at": "2026-12-18 07:37:23",
+      "album": {
+        "name": "Turning",
+        "url": "https://open.spotify.com/album/2rAkTvYmJYZlIdZ93ZI3av"
+      },
+      "artists": [
+        {
+          "name": "Sin\u00e9ad Harnett",
+          "url": "https://open.spotify.com/artist/6tUJpYN2aYiXbzAcg0pIOo"
+        }
+      ],
+      "duration_ms": 190920,
+      "name": "Turning",
+      "url": "https://open.spotify.com/track/33kfxg7D6RSiNW7OAcPDov"
+    },
+    {
       "added_at": "2026-12-04 06:53:31",
       "album": {
         "name": "Undercover Lover",
@@ -99,22 +127,6 @@
       "duration_ms": 228760,
       "name": "Undercover Lover",
       "url": "https://open.spotify.com/track/27U1hNlO19kSbWx3PZP3de"
-    },
-    {
-      "added_at": "2026-09-25 07:44:15",
-      "album": {
-        "name": "Westside (Stripped)",
-        "url": "https://open.spotify.com/album/7E9WmxXXdPTXKWxOjyYjNL"
-      },
-      "artists": [
-        {
-          "name": "Alex Isley",
-          "url": "https://open.spotify.com/artist/7E2ioKxoxI2J94tUkIx6As"
-        }
-      ],
-      "duration_ms": 198352,
-      "name": "Westside - Stripped",
-      "url": "https://open.spotify.com/track/72AbuBAmAw25LzCJvBbFbi"
     },
     {
       "added_at": "2026-12-04 06:53:31",
@@ -133,36 +145,20 @@
       "url": "https://open.spotify.com/track/592W4aPrbdFz6ed7PxRKn4"
     },
     {
-      "added_at": "2026-12-11 05:01:02",
+      "added_at": "2026-09-25 07:44:15",
       "album": {
-        "name": "7 months later...",
-        "url": "https://open.spotify.com/album/04zeeKO0yXNRUdG2Hft5Je"
+        "name": "Westside (Stripped)",
+        "url": "https://open.spotify.com/album/7E9WmxXXdPTXKWxOjyYjNL"
       },
       "artists": [
         {
-          "name": "Jastin Martin",
-          "url": "https://open.spotify.com/artist/44JW18XzNr86kKNWJq8eg1"
+          "name": "Alex Isley",
+          "url": "https://open.spotify.com/artist/7E2ioKxoxI2J94tUkIx6As"
         }
       ],
-      "duration_ms": 151124,
-      "name": "overcast",
-      "url": "https://open.spotify.com/track/1Q8vU2DQ8zhv7z4Rwo51aK"
-    },
-    {
-      "added_at": "2026-12-04 06:53:31",
-      "album": {
-        "name": "At Last I Am Free",
-        "url": "https://open.spotify.com/album/3YBupoKw1SYMPt7AXggD4Z"
-      },
-      "artists": [
-        {
-          "name": "Lianne La Havas",
-          "url": "https://open.spotify.com/artist/2RP4pPHTXlQpDnO9LvR7Yt"
-        }
-      ],
-      "duration_ms": 242500,
-      "name": "At Last I Am Free",
-      "url": "https://open.spotify.com/track/6AmiXOSYmfM9di5gVnRe9i"
+      "duration_ms": 198352,
+      "name": "Westside - Stripped",
+      "url": "https://open.spotify.com/track/72AbuBAmAw25LzCJvBbFbi"
     },
     {
       "added_at": "2026-11-06 18:35:09",
@@ -179,6 +175,38 @@
       "duration_ms": 242256,
       "name": "Over and Over",
       "url": "https://open.spotify.com/track/1nxrZb6CTpxdajFn2NhpQx"
+    },
+    {
+      "added_at": "2026-12-18 07:37:23",
+      "album": {
+        "name": "Can I Evolve?",
+        "url": "https://open.spotify.com/album/0nRm6IR7jul0ncVUJa6JES"
+      },
+      "artists": [
+        {
+          "name": "Kennedy Ryon",
+          "url": "https://open.spotify.com/artist/02QGxgemaZGHvNZBDn53yH"
+        }
+      ],
+      "duration_ms": 259832,
+      "name": "My Reflection",
+      "url": "https://open.spotify.com/track/55GDcDv25EnUWqotjuB8KU"
+    },
+    {
+      "added_at": "2026-12-04 06:53:31",
+      "album": {
+        "name": "At Last I Am Free",
+        "url": "https://open.spotify.com/album/3YBupoKw1SYMPt7AXggD4Z"
+      },
+      "artists": [
+        {
+          "name": "Lianne La Havas",
+          "url": "https://open.spotify.com/artist/2RP4pPHTXlQpDnO9LvR7Yt"
+        }
+      ],
+      "duration_ms": 242500,
+      "name": "At Last I Am Free",
+      "url": "https://open.spotify.com/track/6AmiXOSYmfM9di5gVnRe9i"
     },
     {
       "added_at": "2026-11-20 06:50:42",
@@ -241,22 +269,6 @@
       "url": "https://open.spotify.com/track/6vQqtIxxXg8MiIHEhQaFNO"
     },
     {
-      "added_at": "2026-12-11 05:01:02",
-      "album": {
-        "name": "Soundtrack de la vie",
-        "url": "https://open.spotify.com/album/0JyahBHXnmrEQbrGwNwm3V"
-      },
-      "artists": [
-        {
-          "name": "Chrystel",
-          "url": "https://open.spotify.com/artist/256du56ykQ0aoQBdKFCDH0"
-        }
-      ],
-      "duration_ms": 86935,
-      "name": "Everybody",
-      "url": "https://open.spotify.com/track/4qEUAEtoj67vy2VoflR6CJ"
-    },
-    {
       "added_at": "2026-09-18 07:05:18",
       "album": {
         "name": "Yeeha",
@@ -271,6 +283,58 @@
       "duration_ms": 239613,
       "name": "Yeeha",
       "url": "https://open.spotify.com/track/1POaAJ2xIIxPJPbrN72LyW"
+    },
+    {
+      "added_at": "2026-12-11 05:01:02",
+      "album": {
+        "name": "Come Inside",
+        "url": "https://open.spotify.com/album/1LkjSwzhtTBxQyVP5YJ9U3"
+      },
+      "artists": [
+        {
+          "name": "Qui",
+          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
+        },
+        {
+          "name": "TheARTI$t",
+          "url": "https://open.spotify.com/artist/0lzz7vFjUA0jCmEy1PR53a"
+        }
+      ],
+      "duration_ms": 173760,
+      "name": "Come Inside",
+      "url": "https://open.spotify.com/track/4LH7yBD5CUbSMLM6aZeqXC"
+    },
+    {
+      "added_at": "2026-12-11 05:01:02",
+      "album": {
+        "name": "7 months later...",
+        "url": "https://open.spotify.com/album/04zeeKO0yXNRUdG2Hft5Je"
+      },
+      "artists": [
+        {
+          "name": "Jastin Martin",
+          "url": "https://open.spotify.com/artist/44JW18XzNr86kKNWJq8eg1"
+        }
+      ],
+      "duration_ms": 151124,
+      "name": "overcast",
+      "url": "https://open.spotify.com/track/1Q8vU2DQ8zhv7z4Rwo51aK"
+    },
+    {
+      "added_at": "2026-12-11 05:01:02",
+      "album": {
+        "name": "Soundtrack de la vie",
+        "url": "https://open.spotify.com/album/0JyahBHXnmrEQbrGwNwm3V"
+      },
+      "artists": [
+        {
+          "name": "Chrystel",
+          "url": "https://open.spotify.com/artist/256du56ykQ0aoQBdKFCDH0"
+        }
+      ],
+      "duration_ms": 86935,
+      "name": "Everybody",
+      "url": "https://open.spotify.com/track/4qEUAEtoj67vy2VoflR6CJ"
     },
     {
       "added_at": "2026-11-20 06:50:42",
@@ -305,10 +369,10 @@
       "url": "https://open.spotify.com/track/5UQPo4DofgIrrSZfliJYKR"
     },
     {
-      "added_at": "2026-11-06 18:35:09",
+      "added_at": "2026-05-01 07:00:07",
       "album": {
-        "name": "U, Me & My Ego (Deluxe)",
-        "url": "https://open.spotify.com/album/6qUk95DmctTsm4StDZSFEN"
+        "name": "Bottles & Lights",
+        "url": "https://open.spotify.com/album/5Wvm7Co0vhdyPk5Ac0uZk6"
       },
       "artists": [
         {
@@ -316,13 +380,13 @@
           "url": "https://open.spotify.com/artist/6HhmgikznhjpcHnh14n9dJ"
         },
         {
-          "name": "Rema",
-          "url": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
+          "name": "Mariah the Scientist",
+          "url": "https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E"
         }
       ],
-      "duration_ms": 169032,
-      "name": "Big Shot",
-      "url": "https://open.spotify.com/track/61opBcsBWRg15cIhxEKpFJ"
+      "duration_ms": 205714,
+      "name": "Bottles & Lights",
+      "url": "https://open.spotify.com/track/1it6w7qVrXo10od5OMjn7H"
     },
     {
       "added_at": "2026-11-20 06:50:42",
@@ -1297,22 +1361,6 @@
       "url": "https://open.spotify.com/track/2N1ppcmn1zJVTooSi27O1p"
     },
     {
-      "added_at": "2026-09-25 07:44:15",
-      "album": {
-        "name": "What\u2019s It Gonna Take?",
-        "url": "https://open.spotify.com/album/6eoylEkYXlv3HR7Fd6vTQe"
-      },
-      "artists": [
-        {
-          "name": "Amaria",
-          "url": "https://open.spotify.com/artist/2clS9uX2uOrHHqkyDMkzA1"
-        }
-      ],
-      "duration_ms": 237440,
-      "name": "What\u2019s It Gonna Take?",
-      "url": "https://open.spotify.com/track/78VtRnPMH2En5nJ19uWJFj"
-    },
-    {
       "added_at": "2026-10-09 07:24:45",
       "album": {
         "name": "Everything Has Changed",
@@ -1495,22 +1543,6 @@
       "duration_ms": 182372,
       "name": "Hot Topic",
       "url": "https://open.spotify.com/track/5YYSYdSzUim2KqqMnClkoH"
-    },
-    {
-      "added_at": "2026-09-18 07:05:18",
-      "album": {
-        "name": "Catch Me (Before It's Too Late)",
-        "url": "https://open.spotify.com/album/1MTXNvQsdJDpUNr01ZEosw"
-      },
-      "artists": [
-        {
-          "name": "Jastin Martin",
-          "url": "https://open.spotify.com/artist/44JW18XzNr86kKNWJq8eg1"
-        }
-      ],
-      "duration_ms": 154560,
-      "name": "Catch Me (Before It's Too Late)",
-      "url": "https://open.spotify.com/track/3cXTJ9Sll0axx5leptQShq"
     },
     {
       "added_at": "2026-09-25 07:44:15",
@@ -1951,26 +1983,6 @@
       "duration_ms": 240466,
       "name": "Gentlewoman",
       "url": "https://open.spotify.com/track/5D3bHecBBMUXUYZcgBvySo"
-    },
-    {
-      "added_at": "2026-08-28 04:47:31",
-      "album": {
-        "name": "chuuuuurch",
-        "url": "https://open.spotify.com/album/5XKNU7jguaD5jb8nzCdokL"
-      },
-      "artists": [
-        {
-          "name": "Dawn Richard",
-          "url": "https://open.spotify.com/artist/6pSsE5y0uJMwYj83KrPyf9"
-        },
-        {
-          "name": "Anjelika Jelly Joseph",
-          "url": "https://open.spotify.com/artist/2nuE9rQG1CdFcI2VtoEFJt"
-        }
-      ],
-      "duration_ms": 231627,
-      "name": "chuuuuurch",
-      "url": "https://open.spotify.com/track/2EcLXurcaewiQzrUXi7L0F"
     },
     {
       "added_at": "2026-08-21 05:11:39",
@@ -2911,26 +2923,6 @@
       "duration_ms": 238346,
       "name": "If I Let You",
       "url": "https://open.spotify.com/track/5lyLBXZXjHNX0wi5zy2Wrt"
-    },
-    {
-      "added_at": "2026-05-01 07:00:07",
-      "album": {
-        "name": "Bottles & Lights",
-        "url": "https://open.spotify.com/album/5Wvm7Co0vhdyPk5Ac0uZk6"
-      },
-      "artists": [
-        {
-          "name": "Chxrry",
-          "url": "https://open.spotify.com/artist/6HhmgikznhjpcHnh14n9dJ"
-        },
-        {
-          "name": "Mariah the Scientist",
-          "url": "https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E"
-        }
-      ],
-      "duration_ms": 205714,
-      "name": "Bottles & Lights",
-      "url": "https://open.spotify.com/track/1it6w7qVrXo10od5OMjn7H"
     },
     {
       "added_at": "2026-06-26 06:21:40",

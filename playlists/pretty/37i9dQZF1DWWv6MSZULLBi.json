@@ -1,13 +1,125 @@
 {
-  "description": "A laid-back trip in the folk scene. Cover: The East Pointers",
-  "num_followers": 165347,
+  "description": "A laid-back trip in the folk scene. Cover: Helena Deland",
+  "num_followers": 165336,
   "original_name": "Folk & Friends",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAD5vNt4WM63/uxZhpBs17Ge2YPtv",
+  "snapshot_id": "AAAAAHf8Y6LvyJZSQ6n2xrMk0lBuIYZS",
   "tracks": [
+    {
+      "added_at": "2026-12-18 18:03:34",
+      "album": {
+        "name": "Great Dreams",
+        "url": "https://open.spotify.com/album/7vJPjU7BWmxEDX5NP21fXr"
+      },
+      "artists": [
+        {
+          "name": "Helena Deland",
+          "url": "https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0"
+        }
+      ],
+      "duration_ms": 302887,
+      "name": "Great Dreams",
+      "url": "https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc"
+    },
+    {
+      "added_at": "2026-12-18 18:03:34",
+      "album": {
+        "name": "Hallelujah Anyhow",
+        "url": "https://open.spotify.com/album/5xMDH8ljxZVMHjtMSShD2M"
+      },
+      "artists": [
+        {
+          "name": "Joshua Hyslop",
+          "url": "https://open.spotify.com/artist/1I7oHjCjMrMUz66v67yJJu"
+        }
+      ],
+      "duration_ms": 211130,
+      "name": "Hallelujah Anyhow",
+      "url": "https://open.spotify.com/track/6cabHwo9KVLbjQvDAhUkWx"
+    },
+    {
+      "added_at": "2026-12-18 18:03:34",
+      "album": {
+        "name": "Not Fair",
+        "url": "https://open.spotify.com/album/5l8vsF76iVYpnSCy5sifLC"
+      },
+      "artists": [
+        {
+          "name": "Verzache",
+          "url": "https://open.spotify.com/artist/59KX7XUUgAOOo5IyDjca0T"
+        }
+      ],
+      "duration_ms": 226194,
+      "name": "Not Fair",
+      "url": "https://open.spotify.com/track/2L3wHVFWsOTOIEF7mwTiHr"
+    },
+    {
+      "added_at": "2026-12-18 18:03:34",
+      "album": {
+        "name": "Don\u2019t Forget to Call",
+        "url": "https://open.spotify.com/album/2EwbNX0yKWLqxVqWpdM66U"
+      },
+      "artists": [
+        {
+          "name": "yeemz",
+          "url": "https://open.spotify.com/artist/3esOPpGsiTP1Rc5lS1Jr6a"
+        }
+      ],
+      "duration_ms": 264474,
+      "name": "Don\u2019t Forget to Call",
+      "url": "https://open.spotify.com/track/0V9JQUhHrvnBgRd26iaEYr"
+    },
+    {
+      "added_at": "2026-12-18 18:03:34",
+      "album": {
+        "name": "How Did You Save Me (from Maxton Hall)",
+        "url": "https://open.spotify.com/album/0TbcUlnAXKlHQaUv9NJpQT"
+      },
+      "artists": [
+        {
+          "name": "SYML",
+          "url": "https://open.spotify.com/artist/6AyATGg7mDgBlZ4N5uNog0"
+        }
+      ],
+      "duration_ms": 215186,
+      "name": "How Did You Save Me - from Maxton Hall",
+      "url": "https://open.spotify.com/track/7moeXg3AnDh87iX6iWZaWx"
+    },
+    {
+      "added_at": "2026-12-18 18:03:34",
+      "album": {
+        "name": "special",
+        "url": "https://open.spotify.com/album/1BMBKtNzFZVRAcFv65Qsuo"
+      },
+      "artists": [
+        {
+          "name": "Ella Woolsey",
+          "url": "https://open.spotify.com/artist/6ZA874uHCLTNsLGKVUdbB9"
+        }
+      ],
+      "duration_ms": 163755,
+      "name": "special",
+      "url": "https://open.spotify.com/track/4R64RFmQTmzbxIvPeApeQ3"
+    },
+    {
+      "added_at": "2026-12-18 18:03:34",
+      "album": {
+        "name": "Keeping It Light",
+        "url": "https://open.spotify.com/album/1dJSr69DIlgS6trwAvGRQ0"
+      },
+      "artists": [
+        {
+          "name": "Sarah Julia",
+          "url": "https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ"
+        }
+      ],
+      "duration_ms": 166293,
+      "name": "Keeping It Light",
+      "url": "https://open.spotify.com/track/2B1Z66rZMgzAZLdo8Rklvb"
+    },
     {
       "added_at": "2026-12-11 05:02:31",
       "album": {

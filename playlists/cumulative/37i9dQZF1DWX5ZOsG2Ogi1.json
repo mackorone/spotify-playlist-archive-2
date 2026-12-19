@@ -721,6 +721,24 @@
     },
     {
       "album": {
+        "name": "ACHO BABY",
+        "url": "https://open.spotify.com/album/5Ks5Pqi5ZVZI3voR3PMsLp"
+      },
+      "artists": [
+        {
+          "name": "Lyanno",
+          "url": "https://open.spotify.com/artist/1Ts9of7VPZElwPQnqnDSfW"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146693,
+      "name": "ACHO BABY",
+      "url": "https://open.spotify.com/track/7kEmTHMowJTQuvZxXi9U8W"
+    },
+    {
+      "album": {
         "name": "Multimillo, Vol. 1",
         "url": "https://open.spotify.com/album/2pfBdekMfDRVf1MfDnwTSv"
       },
@@ -1920,7 +1938,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 206037,
       "name": "Baddie",
       "url": "https://open.spotify.com/track/1m1TxyemQszgMx1sJuc7Vv"
@@ -2320,7 +2338,7 @@
       ],
       "date_added": "2025-05-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 141274,
       "name": "Bella",
       "url": "https://open.spotify.com/track/4mvD8af1IQary3hoe0KgOU"
@@ -3654,7 +3672,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 149400,
       "name": "Chicas Superpoderosas",
       "url": "https://open.spotify.com/track/64ut6dUBVdMtYJurIxydDz"
@@ -3732,7 +3750,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 195866,
       "name": "CHIMBIAR",
       "url": "https://open.spotify.com/track/2lIXeV7rgzDaOoXTHfDtI1"
@@ -4406,7 +4424,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 163404,
       "name": "Como Un Sue\u00f1o",
       "url": "https://open.spotify.com/track/5EnCwwoIQgCjuBQEZHQJsB"
@@ -8330,7 +8348,7 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 162058,
       "name": "ESTE",
       "url": "https://open.spotify.com/track/0GfWTZZOc7co6oVqyQ556l"
@@ -9722,7 +9740,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 195166,
       "name": "GIN TONIC",
       "url": "https://open.spotify.com/track/5r499Gq3m3FitQsTf6kEG8"
@@ -10862,7 +10880,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 145000,
       "name": "Joker y Harley",
       "url": "https://open.spotify.com/track/302wvxIMy3RwCZhWZDk7vU"
@@ -10968,7 +10986,7 @@
       ],
       "date_added": "2024-04-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 225270,
       "name": "Kilerito",
       "url": "https://open.spotify.com/track/3kGMgEDHQoWykByLL6Jut3"
@@ -12150,7 +12168,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 177368,
       "name": "LEER TUS PENSAMIENTOS",
       "url": "https://open.spotify.com/track/6zRAJ97ey0RjKa5uKkXfNA"
@@ -13338,7 +13356,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 200911,
       "name": "Mani\u00e1tica",
       "url": "https://open.spotify.com/track/49PGN1jRbJ2Qk2izoGzv5r"
@@ -15611,6 +15629,28 @@
     },
     {
       "album": {
+        "name": "No La Merece",
+        "url": "https://open.spotify.com/album/3BP4TuVnlWvJl3n2NHQIj6"
+      },
+      "artists": [
+        {
+          "name": "Luar La L",
+          "url": "https://open.spotify.com/artist/4axKuDPr6WKcDCyh8vueTY"
+        },
+        {
+          "name": "Myke Towers",
+          "url": "https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 263750,
+      "name": "No La Merece",
+      "url": "https://open.spotify.com/track/7Dcp3R2UVeVFp66Pk07ePu"
+    },
+    {
+      "album": {
         "name": "Cartel Burlado 420",
         "url": "https://open.spotify.com/album/766cF6yNu3MT1CHL7kpz4K"
       },
@@ -16796,7 +16836,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 209791,
       "name": "P*RNSTAR",
       "url": "https://open.spotify.com/track/6KIUvMGrTFGL00ijV7QkZ6"
@@ -19614,7 +19654,7 @@
       ],
       "date_added": "2023-07-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 150618,
       "name": "QUEMA",
       "url": "https://open.spotify.com/track/2hn2zOA2XFlv6DSmesylrL"
@@ -19848,6 +19888,36 @@
       "duration_ms": 191018,
       "name": "Qu\u00e9 Pasar\u00eda...",
       "url": "https://open.spotify.com/track/0l0vcZMU7AOeQmUIREoI2U"
+    },
+    {
+      "album": {
+        "name": "Qu\u00e9 Rico",
+        "url": "https://open.spotify.com/album/2WvUGmK79W9FYoCthXgNmp"
+      },
+      "artists": [
+        {
+          "name": "Perro Negro",
+          "url": "https://open.spotify.com/artist/2rIeXiq0ji7G9VbW9eaBpN"
+        },
+        {
+          "name": "Jhay P",
+          "url": "https://open.spotify.com/artist/4NGOJedxkGWwkbB5QiSJd1"
+        },
+        {
+          "name": "SOG",
+          "url": "https://open.spotify.com/artist/18dspUI6gqabm5XCC2RcUD"
+        },
+        {
+          "name": "The Ozakis",
+          "url": "https://open.spotify.com/artist/1v8YIG0I9MqWw9pSNAiEuV"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "Qu\u00e9 Rico",
+      "url": "https://open.spotify.com/track/4wbeQp6VKR3fgCXMhVaywq"
     },
     {
       "album": {
@@ -20508,6 +20578,28 @@
       "duration_ms": 169149,
       "name": "ROCKERITA",
       "url": "https://open.spotify.com/track/5f9QSUA9XFA8y7SB2x9db6"
+    },
+    {
+      "album": {
+        "name": "EL GREEN PRINT: La Saga (Disc 3) - BABYXXITA MOR",
+        "url": "https://open.spotify.com/album/5qrg7rKD9n09QgK67qQWeg"
+      },
+      "artists": [
+        {
+          "name": "Feid",
+          "url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+        },
+        {
+          "name": "Alvaro Diaz",
+          "url": "https://open.spotify.com/artist/5J7rXWjtn5HzUkJ4Jet8Fr"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163240,
+      "name": "Romansexx del Ruido",
+      "url": "https://open.spotify.com/track/0dYOvGgHgR8ADJXEB6h0mV"
     },
     {
       "album": {
@@ -21255,6 +21347,28 @@
     },
     {
       "album": {
+        "name": "Sexo Nama",
+        "url": "https://open.spotify.com/album/5F3qFo6k1GPRjArwSLmX67"
+      },
+      "artists": [
+        {
+          "name": "Anuel AA",
+          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+        },
+        {
+          "name": "De La Rose",
+          "url": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 299428,
+      "name": "Sexo Nama",
+      "url": "https://open.spotify.com/track/17YbJi6ITSHtVhglbm5AF9"
+    },
+    {
+      "album": {
         "name": "Welcome To The Jungle",
         "url": "https://open.spotify.com/album/6ZDd9FZ6CDmNjTkPx8t9rz"
       },
@@ -21270,7 +21384,7 @@
       ],
       "date_added": "2025-04-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 218506,
       "name": "Sexo Seguro",
       "url": "https://open.spotify.com/track/5pOu3vSiKrEmj65N1CWqOI"
@@ -22232,7 +22346,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 143428,
       "name": "SOPERUTANA",
       "url": "https://open.spotify.com/track/0nSgfgv1r9iABqSf3PSTve"
@@ -22268,7 +22382,7 @@
       ],
       "date_added": "2024-06-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 207746,
       "name": "SORRY 4 THAT MUCH",
       "url": "https://open.spotify.com/track/63pLfjK6FvcYJYMGwtHjd6"
@@ -22986,7 +23100,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 252558,
       "name": "TE MANIFEST\u00c9",
       "url": "https://open.spotify.com/track/17WJHoNRPttRbXH6jkBPWH"
@@ -24378,7 +24492,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 154737,
       "name": "TULUM",
       "url": "https://open.spotify.com/track/7ejQXhdz1jBEk27RjJYQjK"
@@ -24882,6 +24996,28 @@
       "duration_ms": 196489,
       "name": "Una Rosa",
       "url": "https://open.spotify.com/track/0mRWlO0dZkgtTU02L2rHzp"
+    },
+    {
+      "album": {
+        "name": "Una Sola Nota",
+        "url": "https://open.spotify.com/album/37xWuIoFbnhAXriuIR3hJW"
+      },
+      "artists": [
+        {
+          "name": "K\u00f8ddy G",
+          "url": "https://open.spotify.com/artist/4N1uqOIvymj2CbBSH33cks"
+        },
+        {
+          "name": "THE FAVORITES",
+          "url": "https://open.spotify.com/artist/7xCeAo7w31Gmz29052qZ5I"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187741,
+      "name": "Una Sola Nota",
+      "url": "https://open.spotify.com/track/19ugok6M57yaIlKjZbkjya"
     },
     {
       "album": {

@@ -1,12 +1,12 @@
 {
   "description": "Celebrate the season with these fun tracks",
-  "num_followers": 69202,
+  "num_followers": 69208,
   "original_name": "Kids Christmas",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABncBvK4gKMmLKPlsLXIPXb4JpIA",
+  "snapshot_id": "AAAAABAtTD+UdGhgBgmqRb3hqpwfx1PX",
   "tracks": [
     {
       "added_at": "2026-12-11 05:00:26",
@@ -29,30 +29,6 @@
       "url": "https://open.spotify.com/track/4czY2jn9eArnco6gY1BWRz"
     },
     {
-      "added_at": "2026-12-04 05:00:27",
-      "album": {
-        "name": "12 Days of Christmas (with Dr. Seuss' The Grinch)",
-        "url": "https://open.spotify.com/album/37QFMpEMbSEQWgxK2KafAR"
-      },
-      "artists": [
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        },
-        {
-          "name": "Dr. Seuss",
-          "url": "https://open.spotify.com/artist/4mi47OiK1uIz0TygMvYgW2"
-        },
-        {
-          "name": "Dr. Seuss' The Grinch",
-          "url": "https://open.spotify.com/artist/4q05wtPY6EvBQfK903ITdy"
-        }
-      ],
-      "duration_ms": 126733,
-      "name": "12 Days of Christmas (with Dr. Seuss' The Grinch)",
-      "url": "https://open.spotify.com/track/0deq9cFXJkKFdIegqMaOih"
-    },
-    {
       "added_at": "2026-11-27 05:00:24",
       "album": {
         "name": "Merry Christmas, Mr. Plankton",
@@ -71,6 +47,26 @@
       "duration_ms": 77613,
       "name": "Merry Christmases",
       "url": "https://open.spotify.com/track/5s91hk0jDrzN6aKn1hbmN8"
+    },
+    {
+      "added_at": "2026-12-18 05:00:49",
+      "album": {
+        "name": "It's Christmas",
+        "url": "https://open.spotify.com/album/3O3UsfkPdiQJsnrbEbA9L3"
+      },
+      "artists": [
+        {
+          "name": "BlushCrunch Studio",
+          "url": "https://open.spotify.com/artist/3reUoqshdfVhY2KXiLxiXF"
+        },
+        {
+          "name": "Tin Man Music",
+          "url": "https://open.spotify.com/artist/6ZJwmVPmDIEb91zB5WTmvB"
+        }
+      ],
+      "duration_ms": 193839,
+      "name": "It's Christmas",
+      "url": "https://open.spotify.com/track/23qVkx6jK4B0r9n3bF1w3s"
     },
     {
       "added_at": "2026-11-20 05:00:45",

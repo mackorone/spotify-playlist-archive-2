@@ -4,7 +4,7 @@
 
 > Cozy Christmas piano and a crackling log fire.
 
-119 songs - 5 hr 3 min
+121 songs - 5 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@
 | [Away In A Manger](https://open.spotify.com/track/3mmrvjjegYOE7TommYSqYO) | [Julia Tide](https://open.spotify.com/artist/2in6cp2GcdrkLqaY19ciPb) | [Away In A Manger](https://open.spotify.com/album/5HrT0q7RGt0A5SFapgg2zs) | 2:05 | 2023-11-21 | 2025-09-03 |
 | [Baby It's Cold Outside \- Fireplace](https://open.spotify.com/track/1mB5ASqFUWws6HPbUKLYhz) | [Leyton Lake](https://open.spotify.com/artist/6eq5DdF14hc1mW6b1zEtHQ) | [Christmas Chillin' By The Fireplace](https://open.spotify.com/album/5POi8oLGWuxuOOHpYMW8Aa) | 3:12 | 2023-11-21 |  |
 | [Bella Notte](https://open.spotify.com/track/45qsOYssqRyznoi3RZ6vn0) | [Milan Lavrentyev](https://open.spotify.com/artist/4gyDf1JXBfwbJNn6eY22yJ) | [Bella Notte](https://open.spotify.com/album/5TxsZGy2gzxibexnENbuay) | 2:48 | 2023-11-21 | 2025-09-03 |
+| [Christmas Canon \- Fireside](https://open.spotify.com/track/0gshsr2jbMAlZxM8unbCjd) | [Anders Roy](https://open.spotify.com/artist/0GLWOkUqKDMF6foWDMzOy0) | [Christmas Canon / What Child Is This? \(Fireside\)](https://open.spotify.com/album/5UPEGN87gjjrtHXBbNQIhI) | 2:34 | 2026-12-18 |  |
 | [Christmas Time Is Here](https://open.spotify.com/track/0KECgQzZvJ0O2rKD16EUx7) | [Johnny Blackwood](https://open.spotify.com/artist/0Cp7RkxzaI0pJm1GvYHuSe) | [Christmas Time Is Here](https://open.spotify.com/album/250FL8QVK07VqCoHJquukf) | 1:54 | 2025-12-01 | 2026-11-14 |
 | [Christmas Time Is Here \(fireside\)](https://open.spotify.com/track/6tNrUddtY2PP7KogBTPcpL) | [Camille Laurent](https://open.spotify.com/artist/7abyHm5fBQV0OD8QJn2NOd) | [Christmas Time Is Here \(fireside\)](https://open.spotify.com/album/1kD935yfuCwNWyksbOylDy) | 2:48 | 2026-11-13 |  |
 | [Christmas Time Is Here \- Cosy Cottage](https://open.spotify.com/track/7yBQwOmWh8brY1fZwcNkqM) | [Amy Soonyoung](https://open.spotify.com/artist/3PsjPJKC9SjOmEYcHRw5Rd) | [Christmas Time Is Here](https://open.spotify.com/album/3HgsNXKka2w0bxShbNt71t) | 2:48 | 2023-11-21 | 2025-09-03 |
@@ -38,7 +39,7 @@
 | [Do You Hear What I Hear \- Fireplace](https://open.spotify.com/track/7tlBeryJIvr9ZjpWmfFGUV) | [Manny Heights](https://open.spotify.com/artist/3whru6xFIYhdqBRrDD12Wb) | [Do You Hear What I Hear](https://open.spotify.com/album/5211ajJwXcxcWkP9gX0sKf) | 3:18 | 2023-11-21 |  |
 | [Do You Want To Build A Snowman \- By The Fire](https://open.spotify.com/track/7txqEbOCcacXqRl2fruzmD) | [Ivan Clarke](https://open.spotify.com/artist/6CDPO2Fvp4FmhIuopGwy2W) | [Christmas By The Fire](https://open.spotify.com/album/1k256NIUtEGBKOUCdNSHVJ) | 3:05 | 2023-11-21 |  |
 | [Driving Home For Christmas](https://open.spotify.com/track/1ESYZV2BfSHDd97fgFxh2M) | [Sean Murphy](https://open.spotify.com/artist/3tYPwi8YXV9PTnt445WJKq) | [Driving Home For Christmas](https://open.spotify.com/album/4AixBlF9yNxThgkF3IipEX) | 3:04 | 2026-11-13 |  |
-| [Feliz Navidad](https://open.spotify.com/track/2gCZKqKEAtRZjTJGzHIf01) | [Elin Porsinger](https://open.spotify.com/artist/6t3WAdzh5pbRFB2piKubXK) | [Feliz Navidad](https://open.spotify.com/album/4akxMu1ZtYGIAd6NV405Hc) | 3:05 | 2024-12-06 |  |
+| [Feliz Navidad](https://open.spotify.com/track/2gCZKqKEAtRZjTJGzHIf01) | [Elin Porsinger](https://open.spotify.com/artist/6t3WAdzh5pbRFB2piKubXK) | [Feliz Navidad](https://open.spotify.com/album/4akxMu1ZtYGIAd6NV405Hc) | 3:05 | 2024-12-06 | 2026-12-19 |
 | [Frosty the Snowman \(Fireplace Piano Version\)](https://open.spotify.com/track/6pIuvivHv7ZxZYbOHvJrJV) | [Matthew L\. Fisher](https://open.spotify.com/artist/2ih4rjK8ZgiEpVu3BJ6sUb) | [Frosty the Snowman \(Fireplace Piano Version\)](https://open.spotify.com/album/6AQsf0YqdrrELZdnE6yzo2) | 2:04 | 2025-10-21 |  |
 | [Give Love on Christmas Day](https://open.spotify.com/track/5Un2fvHZqhPpmUnwilx5jS) | [Doreen Koch](https://open.spotify.com/artist/1xpWsGfQSWaSKdzRUhFyoY) | [Give Love on Christmas Day](https://open.spotify.com/album/1qtJJViXBqI5gcl4LYsFtf) | 2:55 | 2023-11-21 | 2025-09-03 |
 | [Go Tell It on the Mountain](https://open.spotify.com/track/01XBz40kq9A8lOT9IQtPsg) | [Emil Weber](https://open.spotify.com/artist/0rdRMUSbxULvNOcWG7UJhi) | [Go Tell It on the Mountain](https://open.spotify.com/album/2rHwXkXBo8QiffS6A0yLAr) | 2:24 | 2026-11-13 |  |
@@ -60,6 +61,7 @@
 | [Here Comes Santa Claus \(Right Down Santa Claus Lane\) \(Fireside\)](https://open.spotify.com/track/08Avcik46W6yewFtQOJ4ec) | [Caleb Rowan](https://open.spotify.com/artist/7hkmKmf613XNUHA7rp3K3K) | [Here Comes Santa Claus \(Right Down Santa Claus Lane\) \(Fireside\)](https://open.spotify.com/album/7thNOf6UtWibhUmTbzbmHU) | 2:28 | 2025-10-08 |  |
 | [Home For The Holidays \(Fireside\)](https://open.spotify.com/track/1Uset1E9sCpqEec4Ue0moI) | [Micah Loren](https://open.spotify.com/artist/67c6K0JnvmUKbddZO1UNvg) | [Home For The Holidays \(Fireside\)](https://open.spotify.com/album/5DEFjHlwB9xnbIhe2ZKN44) | 1:51 | 2025-10-08 |  |
 | [I Heard the Bells on Christmas Day](https://open.spotify.com/track/4BT4Wk0PWYFSoJdiBzZPqU) | [The Guy Downstairs](https://open.spotify.com/artist/4xE3jQ2KgDqoKkz4F4GFud) | [I Heard the Bells on Christmas Day](https://open.spotify.com/album/09SAMjkZHbIuK3QGmBH4fE) | 2:50 | 2024-11-06 |  |
+| [I Heard The Bells On Christmas Day \(Fireside\)](https://open.spotify.com/track/4dlPKnoDja1BuvLgvx3bi9) | [Merry Pines](https://open.spotify.com/artist/5R2MLk0AVIoRCxZ6JvamzW) | [I Heard The Bells On Christmas Day \(Fireside\)](https://open.spotify.com/album/4lDisBV2Kw96RPZz8xKips) | 2:18 | 2026-12-18 |  |
 | [I Heard The Bells On Christmas Day \- Fireplace](https://open.spotify.com/track/5MXMACwSgfDLN5uX8B7ut2) | [Manny Heights](https://open.spotify.com/artist/3whru6xFIYhdqBRrDD12Wb) | [Do You Hear What I Hear](https://open.spotify.com/album/5211ajJwXcxcWkP9gX0sKf) | 2:06 | 2023-11-21 | 2025-09-17 |
 | [I Saw Mommy Kissing Santa Claus](https://open.spotify.com/track/06U6JHJdJzblXO2xlWsqRu) | [Kaelyn Aitken](https://open.spotify.com/artist/1PK1Qzjcr6QYgBy1linRrY) | [I Saw Mommy Kissing Santa Claus](https://open.spotify.com/album/4RQ3ioyZK5ly2mm7vyt3e5) | 1:52 | 2023-11-21 | 2025-10-09 |
 | [I Saw Mommy Kissing Santa Claus \(Fireside\)](https://open.spotify.com/track/3P3EeCuVzzmgLpgPfaQbWR) | [Jonah Thorne](https://open.spotify.com/artist/23pmsLpKKrDU3RS2sSjJr5) | [I Saw Mommy Kissing Santa Claus \(Fireside\)](https://open.spotify.com/album/4o5KFrNzVmV5kd3436FPMO) | 2:28 | 2025-10-08 |  |

@@ -4,7 +4,7 @@
 
 > solo le tracce con l'aura migliore 👾 Don Pero in cover
 
-1,411 songs - 2 day 17 hr 51 min
+1,412 songs - 2 day 17 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -90,7 +90,7 @@
 | [Anima Tormentata](https://open.spotify.com/track/7C1cnKPhNwieQsKORc0hE1) | [BLANCO](https://open.spotify.com/artist/1MRiIeZbc0cRuxOafDUCtH) | [Innamorato](https://open.spotify.com/album/44iFvVtFduw0s4bPAk5skP) | 2:56 | 2023-04-13 | 2023-05-19 |
 | [anna](https://open.spotify.com/track/2Si3OTjGbzsEEOkJ8nH14k) | [Alfa](https://open.spotify.com/artist/7GacyaFUp0qkEJglERX9N7) | [Non so chi ha creato il mondo ma so che era innamorato \(Deluxe\)](https://open.spotify.com/album/3JfkXgTLhmdaikTlkHRFEV) | 3:01 | 2025-05-29 | 2026-01-16 |
 | [Anni 70](https://open.spotify.com/track/4gExrhPC8TKtMqbO6MrjAP) | [wax](https://open.spotify.com/artist/0UYKwcrTJkzFpp5ozPPlMS) | [Anni 70](https://open.spotify.com/album/3CH6Le8XzQhnzWMQBELzmE) | 2:27 | 2023-05-15 | 2024-03-29 |
-| [ANNI D'ORO](https://open.spotify.com/track/3Ol7vlg6ckIpTj811TAMHk) | [DOXX](https://open.spotify.com/artist/1rlz0TbW8EjjvvOxPxoVsr) | [ANNI D'ORO](https://open.spotify.com/album/50QPSGDu2RZh0oWs5RUnEP) | 3:17 | 2026-11-26 |  |
+| [ANNI D'ORO](https://open.spotify.com/track/3Ol7vlg6ckIpTj811TAMHk) | [DOXX](https://open.spotify.com/artist/1rlz0TbW8EjjvvOxPxoVsr) | [ANNI D'ORO](https://open.spotify.com/album/50QPSGDu2RZh0oWs5RUnEP) | 3:17 | 2026-11-26 | 2026-12-19 |
 | [Anno bisestile](https://open.spotify.com/track/0w6ZOTuFt1h7nbEe8coKWw) | [Wako](https://open.spotify.com/artist/0b7ySAAZntR9rpgsSQLlnx) | [Anno bisestile](https://open.spotify.com/album/5hRHu0nMriMUoWdBAn3TUE) | 2:34 | 2026-10-01 | 2026-11-06 |
 | [ANNO DEL DRAGO](https://open.spotify.com/track/5MfKKRonzepIH2UaCQFF8u) | [SENZA CRI](https://open.spotify.com/artist/73yuykr68rP33twpiNpIoX) | [ANNO DEL DRAGO](https://open.spotify.com/album/4GQvwJwxJ3r5FQ1mwt4dBe) | 3:08 | 2025-09-18 | 2025-11-21 |
 | [ANSEDONIA ™](https://open.spotify.com/track/412dXTXLRRypEO8oVIYtJJ) | [GABRIEL TONELLI](https://open.spotify.com/artist/3gzEVxb4jUC0579HQ08Opx) | [ANSEDONIA ™](https://open.spotify.com/album/7pIacTjxzdvOOqBxxJPT3P) | 2:18 | 2026-12-17 |  |
@@ -564,6 +564,7 @@
 | [IL PIRATA](https://open.spotify.com/track/1ZG56p0N3cJIkZ1XqgmdYA) | [ALBE.x](https://open.spotify.com/artist/20pY261He7JCdV1FbbGZQb) | [IL PIRATA](https://open.spotify.com/album/5SL4Nn89PtbWrLjn1hS7Gh) | 2:35 | 2026-07-23 | 2026-10-09 |
 | [il ponte dell'arcobaleno](https://open.spotify.com/track/2tHizGPJG1anePrnrby0qB) | [GionnyScandal](https://open.spotify.com/artist/7EyPI6TWLhz3XUpxkbyCV2) | [il ponte dell'arcobaleno](https://open.spotify.com/album/5rLnO7NXQqTBueE4QrZzfc) | 2:55 | 2026-01-22 | 2026-02-13 |
 | [il problema ero io](https://open.spotify.com/track/1IW2xjoKjXIRsWHAY6y2S8) | [GionnyScandal](https://open.spotify.com/artist/7EyPI6TWLhz3XUpxkbyCV2) | [il problema ero io](https://open.spotify.com/album/0ACp7I86LSwsRr4NCOMp16) | 2:30 | 2024-02-29 | 2024-03-15 |
+| [Il seme nell'arancia](https://open.spotify.com/track/0dENHJu2mnmj4YanzIbSRp) | [OCCHI](https://open.spotify.com/artist/1gxSzslBaKRwyT69Q8PJKU) | [Il seme nell'arancia](https://open.spotify.com/album/6VkHF8BkqIbdNNklyZa1Np) | 1:29 | 2026-12-18 |  |
 | [Il sesso](https://open.spotify.com/track/2fp7g2vZsq3OprQu8Pibwi) | [Vybes](https://open.spotify.com/artist/1CCl7am3EnML5UThCzoVJE) | [Il sesso](https://open.spotify.com/album/3ilxQoR2lcuZ6hfJtthmuy) | 3:06 | 2026-05-28 | 2026-06-19 |
 | [IL SOLE \(feat\. Alvaro Soler & Roy Paci\)](https://open.spotify.com/track/7Eg0McMVERpFrpuJ9P4e0O) | [Welo](https://open.spotify.com/artist/0dzIqD49huTggBCvkduz72), [Alvaro Soler](https://open.spotify.com/artist/2urF8dgLVfDjunO0pcHUEe), [Roy Paci](https://open.spotify.com/artist/6ZABE2V1BqiqDoTT8kgeJb) | [IL SOLE \(feat\. Alvaro Soler & Roy Paci\)](https://open.spotify.com/album/3hv1rvBltcEwa2VN0bK80U) | 2:10 | 2026-09-03 | 2026-10-09 |
 | [Il Tempo Cura](https://open.spotify.com/track/5Bci187pV67UOsYp8q0hce) | [Tony Boy](https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk) | [Il Tempo Cura](https://open.spotify.com/album/16t4humL85l0QvihcPSYRN) | 2:32 | 2024-08-27 | 2024-09-27 |

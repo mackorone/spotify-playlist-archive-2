@@ -9288,7 +9288,7 @@
       ],
       "date_added": "2025-01-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 217773,
       "name": "Quand je pleure, je suis content",
       "url": "https://open.spotify.com/track/4Snl6VOCsYVWp0UMKHJwtC"
@@ -10680,7 +10680,7 @@
       ],
       "date_added": "2026-06-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 157750,
       "name": "TABLE DU FOND",
       "url": "https://open.spotify.com/track/1jadj1wZaSp72gWTkja6Zj"
@@ -11175,6 +11175,28 @@
     },
     {
       "album": {
+        "name": "Th\u00e8me (le premier souffle d\u2019un monde sans nous)",
+        "url": "https://open.spotify.com/album/4NpKVFxfcEL6szq3o252sw"
+      },
+      "artists": [
+        {
+          "name": "Justine Charland",
+          "url": "https://open.spotify.com/artist/2eFClG8KNzKXvxEPwxUjNf"
+        },
+        {
+          "name": "JJJu",
+          "url": "https://open.spotify.com/artist/6GAgLKKBqpSrgyCYb9wB1q"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153144,
+      "name": "Th\u00e8me (le premier souffle d\u2019un monde sans nous)",
+      "url": "https://open.spotify.com/track/7lOy2R9ARa9m5YVqOdiw48"
+    },
+    {
+      "album": {
         "name": "HI-FI",
         "url": "https://open.spotify.com/album/3IH6c5ijayUgXcr6SGwhnI"
       },
@@ -11636,6 +11658,28 @@
       "duration_ms": 195980,
       "name": "ulysse",
       "url": "https://open.spotify.com/track/2eDUDLy9PtmrawkrIIOxvM"
+    },
+    {
+      "album": {
+        "name": "un air de famille",
+        "url": "https://open.spotify.com/album/7udDKZbouh8iM8iFiIzivZ"
+      },
+      "artists": [
+        {
+          "name": "Tom\u00e1s Jensen",
+          "url": "https://open.spotify.com/artist/6589fvi46EUYl0jInr8haq"
+        },
+        {
+          "name": "Clara Roy-Jensen",
+          "url": "https://open.spotify.com/artist/1JZu5DVhnKHHPWa9q4IJbZ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168311,
+      "name": "un air de famille",
+      "url": "https://open.spotify.com/track/4BTHbMRCJDpCZSYg0jNiLf"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSBZhfF4ZHr8.md) - [plain]
 
 > Les meilleures nouveautés de la variété française avec Adèle Castillon.
 
-[Spotify](https://open.spotify.com/user/spotify) - 286,757 likes - 50 songs - 2 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 286,805 likes - 50 songs - 2 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSBZhfF4ZHr8.md) - [plain]
 | 17 | [Cybersensible](https://open.spotify.com/track/2o5ghGw2qfZEPWMDO2YHei) | [Jeanne](https://open.spotify.com/artist/6GxI473jNE1DmkBFA5D4bZ) | [Naïri](https://open.spotify.com/album/1KjrceHRQfpwzYU0OS3u4z) | 2:40 |
 | 18 | [victoria](https://open.spotify.com/track/5qmiwa0OV398JpaRVADAId) | [Ambre](https://open.spotify.com/artist/28YPWin68aYoxfouVteGYQ) | [Victoria](https://open.spotify.com/album/2bzGYcOx57o3FLJVpA1E4a) | 3:18 |
 | 19 | [La chanson](https://open.spotify.com/track/1rs2i4zAgHUKhUVnTWggRr) | [Slimane](https://open.spotify.com/artist/4OV6uYSnHxSYkjDYuBVBUz), [Lara Fabian](https://open.spotify.com/artist/7ocwZINHqO9DZJgFtc1B20) | [La chanson](https://open.spotify.com/album/7G21XOJ3nkj7Ln7Tiphwzl) | 3:13 |
-| 20 | [Étoile Filante](https://open.spotify.com/track/035uC7pFh0HRHjuIBaNXFk) | [Adela Jens](https://open.spotify.com/artist/3n2VXz6FfVZJp30KywlrRL) | [Étoile Filante](https://open.spotify.com/album/02o6yQRHzcr6hQaFPpwydn) | 3:04 |
+| 20 | [Étoile filante](https://open.spotify.com/track/035uC7pFh0HRHjuIBaNXFk) | [Adela Jens](https://open.spotify.com/artist/3n2VXz6FfVZJp30KywlrRL) | [Étoile filante](https://open.spotify.com/album/02o6yQRHzcr6hQaFPpwydn) | 3:04 |
 | 21 | [Amour Rodéo](https://open.spotify.com/track/3MvpEJmsN7rbiIsoAw5iAm) | [Eloïz](https://open.spotify.com/artist/1J7b2Snol73xTmYILnCk1t) | [Amour Rodéo](https://open.spotify.com/album/1g0Nr5ryY32wmanZEy56CY) | 3:40 |
 | 22 | [un peu beaucoup](https://open.spotify.com/track/2ZNMr57GGEELFGV3w49qVT) | [marguerite](https://open.spotify.com/artist/4jF2P66DtNEficnixuIhKQ) | [guérir](https://open.spotify.com/album/5SLhRamBJlp8UHE5VhKj5Y) | 2:32 |
 | 23 | [Y'a que de l'amour chez toi](https://open.spotify.com/track/3teVqb0dd11dhBFnCVeuaU) | [Christophe Maé](https://open.spotify.com/artist/7jgnJBnpZTiGnCF2Wvka2Z) | [Fête foraine](https://open.spotify.com/album/01kMh4dyMdDfU7LchEKQCH) | 3:32 |

@@ -9717,6 +9717,24 @@
     },
     {
       "album": {
+        "name": "Conversation With Me",
+        "url": "https://open.spotify.com/album/1DyEmeBIVMHg8TOcp9Yqab"
+      },
+      "artists": [
+        {
+          "name": "Ghost VnX",
+          "url": "https://open.spotify.com/artist/7eWmMe9oiDdCuGkIkOsjQA"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120166,
+      "name": "Conversation With Me",
+      "url": "https://open.spotify.com/track/7IBDtFIsTZzZS8pQhTTWoS"
+    },
+    {
+      "album": {
         "name": "Tales Of Raj",
         "url": "https://open.spotify.com/album/7LhsTPpHRBkUAYZ9k66UVd"
       },

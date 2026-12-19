@@ -2921,6 +2921,24 @@
     },
     {
       "album": {
+        "name": "B-Side",
+        "url": "https://open.spotify.com/album/5hdiNGA5KEGRaeVgMUl3aq"
+      },
+      "artists": [
+        {
+          "name": "Vincenzo Salvia",
+          "url": "https://open.spotify.com/artist/0B1OIGHmTqq2gEn4IMaEci"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186096,
+      "name": "Italian gigolo",
+      "url": "https://open.spotify.com/track/0uAkCG8Ad68RRy02zbc4ji"
+    },
+    {
+      "album": {
         "name": "Stranger Things: The Orchestral Cues (from the Netflix Series)",
         "url": "https://open.spotify.com/album/1nPJ79NnQlJ0zzMyc7brjr"
       },

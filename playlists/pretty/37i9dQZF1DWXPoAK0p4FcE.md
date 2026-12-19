@@ -2,21 +2,21 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXPoAK0p4FcE.md) - [plain]
 
 ### [อินดี้ศาสตร์ Indieology](https://open.spotify.com/playlist/37i9dQZF1DWXPoAK0p4FcE)
 
-> อินดี้ที่ปัง ต้องฟังอินดี้ศาสตร์! ศิลปิน: AYLA's
+> อินดี้ที่ปัง ต้องฟังอินดี้ศาสตร์! ศิลปิน: LEMONY
 
-[Spotify](https://open.spotify.com/user/spotify) - 142,474 likes - 50 songs - 3 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 142,467 likes - 50 songs - 3 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [รักหน่อย \(Started\)](https://open.spotify.com/track/2C8MUBnz1Yjdpa5mHXoZCu) | [PURPEECH](https://open.spotify.com/artist/3xlC7Dw0uiwprXDHCU9SAu) | [รักหน่อย \(Started\)](https://open.spotify.com/album/5muEx1to2rKKhKDg25h6S0) | 4:24 |
-| 2 | [เดิมเดิม \(Once\)](https://open.spotify.com/track/4TqFl2pIoapHiNe6L7f998) | [LANDOKMAI](https://open.spotify.com/artist/4k22J4XE3nfRlv4IH7D5Vt) | [เดิมเดิม \(Once\)](https://open.spotify.com/album/5EcLwO8l0hJBaRHSGiCWHQ) | 3:59 |
-| 3 | [แค่อีกวัน \[Amnesia\]](https://open.spotify.com/track/7fja9UqweVe5Nb2q2jwdnT) | [AYLA's](https://open.spotify.com/artist/2XiaPu2j4nBMhF8pIlt6Bk) | [แค่อีกวัน \[Amnesia\]](https://open.spotify.com/album/524uILXZ4Gu0YMDczWGIqb) | 3:58 |
+| 1 | [กลัวว่าฉันจะไม่เสียใจ \(Fear\)](https://open.spotify.com/track/4ntIPuXf6DpvrZExXrn5QA) | [PURPEECH](https://open.spotify.com/artist/3xlC7Dw0uiwprXDHCU9SAu) | [กลัวว่าฉันจะไม่เสียใจ \(Fear\)](https://open.spotify.com/album/1Uwz9ZHd0kCz4cqxNCUs7K) | 4:47 |
+| 2 | [แค่อีกวัน \[Amnesia\]](https://open.spotify.com/track/7fja9UqweVe5Nb2q2jwdnT) | [AYLA's](https://open.spotify.com/artist/2XiaPu2j4nBMhF8pIlt6Bk) | [แค่อีกวัน \[Amnesia\]](https://open.spotify.com/album/524uILXZ4Gu0YMDczWGIqb) | 3:58 |
+| 3 | [เหลือเพียงน้ำตา \(Still\)](https://open.spotify.com/track/3aC89xDVpVaWO1bsyB2ve9) | [LEMONY](https://open.spotify.com/artist/5cetvYPbzGsnkRZdL4hre2) | [เหลือเพียงน้ำตา \(Still\)](https://open.spotify.com/album/2Owk8P2a8sq6pHALgDP749) | 3:39 |
 | 4 | [พรภาวนา \(PRAY\)](https://open.spotify.com/track/4IrRw8f8Yv3unQD25sRTPR) | [Anatomy Rabbit](https://open.spotify.com/artist/73M9RjjrrKjXnf6Is6hNdg) | [พรภาวนา \(PRAY\)](https://open.spotify.com/album/4bzgqOjPI8y0326ZBrFLuY) | 3:30 |
-| 5 | [Trip](https://open.spotify.com/track/21ZrZNVs5O7QmebYR0q7b8) | [loserpop](https://open.spotify.com/artist/4BI5Vr4SPJSKI0ofzhlsLV), [SCRUBB](https://open.spotify.com/artist/3zSMaWnvUzyNlOW0Tj2s4N) | [Trip](https://open.spotify.com/album/2KJMyweSpKCHty9diQEYIL) | 5:03 |
-| 6 | [กลัวว่าฉันจะไม่เสียใจ \(Fear\)](https://open.spotify.com/track/4ntIPuXf6DpvrZExXrn5QA) | [PURPEECH](https://open.spotify.com/artist/3xlC7Dw0uiwprXDHCU9SAu) | [กลัวว่าฉันจะไม่เสียใจ \(Fear\)](https://open.spotify.com/album/1Uwz9ZHd0kCz4cqxNCUs7K) | 4:47 |
-| 7 | [Stars](https://open.spotify.com/track/08614YUJvxwJ7ysSB26Uk4) | [Blackbeans](https://open.spotify.com/artist/3u45DFB1kjVXKwE14FKXCo) | [Stars](https://open.spotify.com/album/3ra4Ha17GKrY48DQokHNoz) | 4:05 |
+| 5 | [เดิมเดิม \(Once\)](https://open.spotify.com/track/4TqFl2pIoapHiNe6L7f998) | [LANDOKMAI](https://open.spotify.com/artist/4k22J4XE3nfRlv4IH7D5Vt) | [เดิมเดิม \(Once\)](https://open.spotify.com/album/5EcLwO8l0hJBaRHSGiCWHQ) | 3:59 |
+| 6 | [รักหน่อย \(Started\)](https://open.spotify.com/track/2C8MUBnz1Yjdpa5mHXoZCu) | [PURPEECH](https://open.spotify.com/artist/3xlC7Dw0uiwprXDHCU9SAu) | [รักหน่อย \(Started\)](https://open.spotify.com/album/5muEx1to2rKKhKDg25h6S0) | 4:24 |
+| 7 | [Trip](https://open.spotify.com/track/21ZrZNVs5O7QmebYR0q7b8) | [loserpop](https://open.spotify.com/artist/4BI5Vr4SPJSKI0ofzhlsLV), [SCRUBB](https://open.spotify.com/artist/3zSMaWnvUzyNlOW0Tj2s4N) | [Trip](https://open.spotify.com/album/2KJMyweSpKCHty9diQEYIL) | 5:03 |
 | 8 | [เหมือนเธอไม่เคยจาก \(missing\) \[feat\. Anatomy Rabbit\]](https://open.spotify.com/track/3DWsZ2HoLoqGTp7YrCYwoh) | [AYLA's](https://open.spotify.com/artist/2XiaPu2j4nBMhF8pIlt6Bk), [Anatomy Rabbit](https://open.spotify.com/artist/73M9RjjrrKjXnf6Is6hNdg) | [เหมือนเธอไม่เคยจาก \(missing\) \[feat\. Anatomy Rabbit\]](https://open.spotify.com/album/23fqjl4BuIVzTcLEQCdU45) | 4:05 |
-| 9 | [เหลือเพียงน้ำตา \(Still\)](https://open.spotify.com/track/3aC89xDVpVaWO1bsyB2ve9) | [LEMONY](https://open.spotify.com/artist/5cetvYPbzGsnkRZdL4hre2) | [เหลือเพียงน้ำตา \(Still\)](https://open.spotify.com/album/2Owk8P2a8sq6pHALgDP749) | 3:39 |
+| 9 | [Stars](https://open.spotify.com/track/08614YUJvxwJ7ysSB26Uk4) | [Blackbeans](https://open.spotify.com/artist/3u45DFB1kjVXKwE14FKXCo) | [Stars](https://open.spotify.com/album/3ra4Ha17GKrY48DQokHNoz) | 4:05 |
 | 10 | [มนุษย์ต่างดาว \(WHO R U ? \)](https://open.spotify.com/track/2aOgahAZL1biEeqsSgIjJ2) | [QLER](https://open.spotify.com/artist/1P3bwZsaq5vobeBAmrsAFk) | [มนุษย์ต่างดาว \(WHO R U ? \)](https://open.spotify.com/album/0PdWNkrPQfsnCnidVY7YGf) | 4:28 |
 | 11 | [ไม่มีวันไหนที่ไม่คิดถึง \(starlost.\)](https://open.spotify.com/track/2L54tWSpB5yeAYvienaKTT) | [PURPEECH](https://open.spotify.com/artist/3xlC7Dw0uiwprXDHCU9SAu) | [ไม่มีวันไหนที่ไม่คิดถึง \(starlost.\)](https://open.spotify.com/album/1JCH3jvq3lj4KeIpWwTj32) | 4:40 |
 | 12 | [ดวงดาวแห่งรัก](https://open.spotify.com/track/3DizXflSx3dC4fl8fyu3h8) | [Newery](https://open.spotify.com/artist/2ztuZ95DKP7O7DDAxCKYen) | [ดวงดาวแห่งรัก](https://open.spotify.com/album/70418WtsP84XCMocNb6c6R) | 4:33 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXPoAK0p4FcE.md) - [plain]
 | 49 | [กลับมาไม่มีเธอให้กอด \(deserved\)](https://open.spotify.com/track/306CSpkvZDDv5S4sqSDAn7) | [Newery](https://open.spotify.com/artist/2ztuZ95DKP7O7DDAxCKYen) | [กลับมาไม่มีเธอให้กอด \(deserved\)](https://open.spotify.com/album/4bmOGGTtXBr5Iw4aeqKNNP) | 5:01 |
 | 50 | [ฉันจะไปหาเธอ \(Head in the Clouds\)](https://open.spotify.com/track/4QwGxSTyjtkZlzZmTqJH5U) | [Television off](https://open.spotify.com/artist/1KmzHN004Sm7O5pqRmh9hA) | [ฉันจะไปหาเธอ \(Head in the Clouds\)](https://open.spotify.com/album/0tMYTIQIbNZrdC5BMQ4fbJ) | 4:45 |
 
-Snapshot ID: `AAAAALcyixJM2Lc7A5OzB4FZR7nUjTwi`
+Snapshot ID: `AAAAANq9tvWkryAYqAAr2crQ4FiDK8aC`

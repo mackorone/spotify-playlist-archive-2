@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-29",
-  "description": "With Yeat, Ken Carson, Cuo Zay and more",
+  "description": "With Yeat, Autumn!, Favo and more",
   "name": "Taewitdak Radio",
   "tracks": [
     {
@@ -536,7 +536,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 141176,
       "name": "Baked Up (Ur Mom)",
       "url": "https://open.spotify.com/track/6QBdg2rafLrbHLPPAabKDn"
@@ -624,7 +624,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 126024,
       "name": "Ball Hog",
       "url": "https://open.spotify.com/track/6u7JXmQ2WEM9nrJedKqzEi"
@@ -2044,7 +2044,7 @@
       ],
       "date_added": "2026-04-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 133500,
       "name": "F.E.A.R. - feat. Niontay",
       "url": "https://open.spotify.com/track/2gNXxgXqZTZuSLBiSV6HKS"
@@ -2184,6 +2184,24 @@
       "duration_ms": 133413,
       "name": "Fan Of The Fuss",
       "url": "https://open.spotify.com/track/1uRRkNWCN7apsZmy9mIWc7"
+    },
+    {
+      "album": {
+        "name": "MASTER OF NONE",
+        "url": "https://open.spotify.com/album/0I9Vl4hW0u2ZctjwtZ91xE"
+      },
+      "artists": [
+        {
+          "name": "DATBOYHAJ",
+          "url": "https://open.spotify.com/artist/0JoCiKqEec6KJ7tpjXeTWa"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170138,
+      "name": "FANTASY",
+      "url": "https://open.spotify.com/track/6ttb6X4N1EQznANHAGM0rs"
     },
     {
       "album": {
@@ -4626,7 +4644,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 160000,
       "name": "No Blickout",
       "url": "https://open.spotify.com/track/0iEdMRUq1zm6NbBC12mNY0"
@@ -4906,7 +4924,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 162026,
       "name": "off that block",
       "url": "https://open.spotify.com/track/7H6XXir404KlFXyhvNWkSV"
@@ -5232,7 +5250,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 180389,
       "name": "Porsches In The Rain",
       "url": "https://open.spotify.com/track/0WMgVB4OEm5JEj08lBtBgf"
@@ -5930,7 +5948,7 @@
       ],
       "date_added": "2025-11-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-11",
+      "date_removed": null,
       "duration_ms": 183671,
       "name": "Simple!",
       "url": "https://open.spotify.com/track/1LBl0ojqqA2hfLCrs3Vcn1"
@@ -6610,7 +6628,7 @@
       ],
       "date_added": "2026-04-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 120639,
       "name": "Tap Hour",
       "url": "https://open.spotify.com/track/5fB6BsaBff7NzskLlUDvHY"
@@ -7656,7 +7674,7 @@
       ],
       "date_added": "2026-10-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 122801,
       "name": "you said its that",
       "url": "https://open.spotify.com/track/35GEqisilvl0kdwPYTN8UU"

@@ -4,7 +4,7 @@
 
 > FurryRadio.com, furry music for furs, by furs.
 
-660 songs - 1 day 10 hr 52 min
+661 songs - 1 day 11 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -494,7 +494,7 @@
 | [ROCKSTAR](https://open.spotify.com/track/2yJ5ttbALAxdihVUSRVfPt) | [Can of Bliss](https://open.spotify.com/artist/7aU24qpooQbJgquWphpTdT) | [CHAMPION](https://open.spotify.com/album/5lufjyPgNitwHis7Ch5n38) | 3:44 | 2025-11-11 |  |
 | [Rose\-Tinted Glasses](https://open.spotify.com/track/71ykIZT3YrrA4tCc1rGFng) | [Anthemics](https://open.spotify.com/artist/5Resf7AxjXHnKIYgsDgPlv) | [Hiraeth](https://open.spotify.com/album/6adnvm6S8BEKBn6AsyHWd5) | 3:24 | 2023-12-15 | 2026-03-01 |
 | [Royalty](https://open.spotify.com/track/3luIPCWax6JFzBN0BIGRHH) | [Hi I'm Case](https://open.spotify.com/artist/5KpXcJfw137FINbN6Ukcvt) | [Another](https://open.spotify.com/album/4ku6hiP8aiueGRUtaDzwT0) | 3:05 | 2025-10-20 |  |
-| [ROYALTY](https://open.spotify.com/track/7km3vpKM3z7Febi2p69ij3) | [Hi I'm Case](https://open.spotify.com/artist/5KpXcJfw137FINbN6Ukcvt) | [ROYALTY](https://open.spotify.com/album/7x8QpxqMPfoN2rOYP50QGx) | 3:05 | 2025-03-01 |  |
+| [ROYALTY](https://open.spotify.com/track/7km3vpKM3z7Febi2p69ij3) | [Hi I'm Case](https://open.spotify.com/artist/5KpXcJfw137FINbN6Ukcvt) | [ROYALTY](https://open.spotify.com/album/7x8QpxqMPfoN2rOYP50QGx) | 3:05 | 2025-03-01 | 2026-12-19 |
 | [rubicon](https://open.spotify.com/track/4la9cJckhhANFdSIMlycTw) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo), [Stephanafro](https://open.spotify.com/artist/3EKlD3ejEcFDsUe5ZvjzMf) | [Raised by Aliens](https://open.spotify.com/album/1mTM51rvOXPen3pVzekCf3) | 3:46 | 2024-12-06 |  |
 | [RUDOLPH REINDEER BOY](https://open.spotify.com/track/77UiDteFZF5JDw5ZdSMiMZ) | [alottadogs](https://open.spotify.com/artist/1vuMbz8SdGeSE8UaOQiXuN), [r u s s e l b u c k](https://open.spotify.com/artist/3Si34xQXMZlrics4njesF2) | [RUDOLPH REINDEER BOY](https://open.spotify.com/album/17U7c7NQ4sQNYYCevBywkI) | 2:20 | 2025-12-25 |  |
 | [run amok!](https://open.spotify.com/track/2j1Wv50igdxKp2JTsqzkdd) | [sharkbarksss](https://open.spotify.com/artist/7wrGMUFl9bK7T4st7GG1wS) | [run amok!](https://open.spotify.com/album/1GuaHRa0owkz2jxmqh3Q4J) | 3:03 | 2025-06-05 |  |
@@ -628,6 +628,7 @@
 | [UNLEASHED](https://open.spotify.com/track/0Hoy5t0UA8GsnoMwhpu6sM) | [passengerprincess](https://open.spotify.com/artist/1q6wY1iLFFyx75yoKiemZ3) | [PUPPYLUV!!!](https://open.spotify.com/album/3DIJwrwD4Q05nEV6mWoxQT) | 2:19 | 2026-10-23 | 2026-10-26 |
 | [UNMARKETABLE](https://open.spotify.com/track/1GXQG1drYNjW9EmZ60RkLY) | [lizzy's personal army](https://open.spotify.com/artist/6cakL54DPLwi90i79FrKal), [AQUASINE](https://open.spotify.com/artist/77ncj3o51Ng6KaJCp5wTiG) | [UNMARKETABLE](https://open.spotify.com/album/3jG4mLZZsaBBaMVNCKMQkl) | 2:06 | 2024-05-28 |  |
 | [unnatural](https://open.spotify.com/track/0j5qyShUNV8rfsf6NKPZ7U) | [Frizk](https://open.spotify.com/artist/2kytM35nXuQfdxPeoLgE0K) | [unnatural](https://open.spotify.com/album/4SE527rqdn3uWmkFbISANw) | 2:09 | 2026-08-27 |  |
+| [UNVEILED](https://open.spotify.com/track/0YqGLR9MOWVTkFbzx0GJhz) | [Pent Up Pup](https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy) | [INTRASONA](https://open.spotify.com/album/0LmrLfMdlB3GMHDL0A2A61) | 8:00 | 2026-12-18 |  |
 | [venison](https://open.spotify.com/track/7FVHg9T2UZRlDpiO0tXHya) | [bit depth](https://open.spotify.com/artist/3ANWcrMiEHWt9CdQaLBRiZ) | [venison](https://open.spotify.com/album/7M1VWXKFDAt3bM8R0kcmEG) | 3:49 | 2026-06-16 |  |
 | [VENOMOUS](https://open.spotify.com/track/4rPKifkzrhIYAsl1njwmjd) | [passengerprincess](https://open.spotify.com/artist/1q6wY1iLFFyx75yoKiemZ3) | [PASSENGERPRINCESS](https://open.spotify.com/album/6Sm7ZO5A4G1gVWqUJXeut9) | 2:16 | 2025-11-17 | 2025-11-29 |
 | [Voices in my head](https://open.spotify.com/track/47q6JbwiwqxIud1FcbbCDm) | [Lilvzexy](https://open.spotify.com/artist/70gmOi8Mk9xG69yTicnvBi), [snuffles](https://open.spotify.com/artist/0Ac3GAeNAnVxWGsSrrNob6) | [Chapter 2](https://open.spotify.com/album/0EWerXaZCXA5KmMfEKJN2x) | 2:41 | 2024-07-14 | 2026-03-01 |

@@ -4,7 +4,7 @@
 
 > Presentando a: Los Tres Reyes Magos y el que se perdió 👑 👑 👑 Con Fruko, Joe Arroyo y Rodolfo Aicardi en portada.
 
-455 songs - 1 day 3 hr 10 min
+456 songs - 1 day 3 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -390,7 +390,7 @@
 | [Se Me Perdio La Cadenita](https://open.spotify.com/track/0vtaaIAwWzIQgdSMG59KGx) | [La Sonora Dinamita](https://open.spotify.com/artist/13or1Wf6ipcvSIiurZATvw) | [Narcos, Vol\. 2 \(More Music from the Netflix Original Series\)](https://open.spotify.com/album/0EJRlYjvVcym9K4wrww9vB) | 2:37 | 2023-02-03 |  |
 | [Se Me Perdió la Cadenita](https://open.spotify.com/track/7187wJoQMEZ4OhYIOp90Lk) | [La Sonora Dinamita](https://open.spotify.com/artist/13or1Wf6ipcvSIiurZATvw), [Lucho Perez](https://open.spotify.com/artist/1FkShPhdyKcNIsGpxiYogj) | [Dinamitazos Tropicales de Siempre](https://open.spotify.com/album/2qBPvlvZqAqZ7oiGJYTpko) | 2:35 | 2024-09-01 | 2024-10-18 |
 | [Se Va El Caimán](https://open.spotify.com/track/3jkVN9ccFjs6HlZD4RtNC8) | [Billo's Caracas Boys](https://open.spotify.com/artist/38zyliF0xdJKS7k1BIEuL6), [Los Melódicos](https://open.spotify.com/artist/4LdArZAC1QPQdyz8JNOYVW) | [Las 2 Grandes Orquestas de Venezuela](https://open.spotify.com/album/3onbCnIGyRWV1BLNgtxiR0) | 2:55 | 2025-12-17 | 2026-02-24 |
-| [Se Va la Vida](https://open.spotify.com/track/5ayLeELVP0BNklcdHvSiDj) | [Rodolfo Aicardi](https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414) | [Listos para Bailar](https://open.spotify.com/album/6fxDh3ZygNQVsqNvnj6oYM) | 3:39 | 2023-12-20 |  |
+| [Se Va la Vida](https://open.spotify.com/track/5ayLeELVP0BNklcdHvSiDj) | [Rodolfo Aicardi](https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414) | [Listos para Bailar](https://open.spotify.com/album/6fxDh3ZygNQVsqNvnj6oYM) | 3:39 | 2023-12-20 | 2026-12-19 |
 | [Señor Prohibido](https://open.spotify.com/track/5JEQTVfwRtrPJYiUBTaSy9) | [Arelys Henao](https://open.spotify.com/artist/7G2AGQxjKPwIfraPoQvkDC) | [Unica](https://open.spotify.com/album/2JQvAPGWvqnM4hnjrnmsUD) | 3:27 | 2023-02-03 | 2026-09-25 |
 | [Señora](https://open.spotify.com/track/1aWlzqhPWYcmMK5H9lgpP6) | [Otto Serge](https://open.spotify.com/artist/5CSek6ot4XS2AWiw1NFTiF), [Rafael Ricardo](https://open.spotify.com/artist/2Aq0u75FM7QuhP4vUqsFVe) | [Muy Nuestro](https://open.spotify.com/album/11vSLzBjLYwRX1tjqTDsQQ) | 3:58 | 2023-11-09 | 2024-04-19 |
 | [Si No Puedo Ser Tu Amor](https://open.spotify.com/track/3HALoTXV3g4jEqx6oU3cLE) | [Jose Miguel Class](https://open.spotify.com/artist/1bLcdHalDusGM70EM8oxmk) | [Los Grandes Éxitos de Jose Miguel Class](https://open.spotify.com/album/3WJlGjYRBaNKHGOsiNK7lt) | 2:47 | 2023-02-03 | 2026-09-25 |
@@ -438,6 +438,7 @@
 | [Todo Es Amor](https://open.spotify.com/track/2c032My2b1gSCVUMSgkXjA) | [Ibarra y Medina](https://open.spotify.com/artist/20Uda1t31CPZ79yOtMbKgM) | [Clasicas de la Cancion Popular, Vol\. 5](https://open.spotify.com/album/3kv4gOvF572KH6yBm2B2zq) | 3:00 | 2023-02-03 | 2026-09-25 |
 | [Toma de Mí](https://open.spotify.com/track/7x24lss6mYJTc1RFMIkK5c) | [Erick Escobar](https://open.spotify.com/artist/4WWNNgB0VUh7xYkldxV74W), [Nayo Quintero](https://open.spotify.com/artist/3VJqPtgfD62abRloZW1xWO) | [La Decisión Vallenata: la Huella de Tu Amor](https://open.spotify.com/album/1u7Xd4ZE0fRCo6pba98oWr) | 4:59 | 2023-12-20 | 2025-11-23 |
 | [Tomando Licores](https://open.spotify.com/track/6thiX6DACm3bxPPDjN6x09) | [Sonia Y Carlos](https://open.spotify.com/artist/3mB0DGOFMia4eGJ4uBxprx) | [Tomando Licores](https://open.spotify.com/album/03pZt8XZQVSXhVjb2MY851) | 3:02 | 2023-02-03 | 2024-09-02 |
+| [Tormentos](https://open.spotify.com/track/5eo0PWDVYIo83HHTLWy5Ub) | [Rodolfo Aicardi](https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414) | [Historia Musical de Rodolfo Bailable](https://open.spotify.com/album/3l7Fd0pmT6wdIgJmG0TaoJ) | 4:20 | 2026-12-18 |  |
 | [Traicionera](https://open.spotify.com/track/1mmR1F48d1taWksNH9mQqa) | [Pastor Lopez](https://open.spotify.com/artist/6Ud6RjvNXVe39mKiGUb7zE) | [Éxitos Pastor López](https://open.spotify.com/album/6aYiYSjRloFEj6ecvPFAh8) | 3:34 | 2024-09-01 | 2026-08-25 |
 | [Traicionera](https://open.spotify.com/track/2LuUbyqweBpiAFmt2u8a36) | [Pastor Lopez](https://open.spotify.com/artist/6Ud6RjvNXVe39mKiGUb7zE) | [Historia Musical de Pastor López](https://open.spotify.com/album/35ujbVpz83fkSh1YdI6NhY) | 3:34 | 2026-09-24 |  |
 | [Traicionera](https://open.spotify.com/track/6nm233Y2u9kgwP1bPxdSdI) | [Pastor Lopez Y Su Combo](https://open.spotify.com/artist/1OaJc4r2SBZ7Iokg2Gkwde) | [16 Exitos, Vol\. 2](https://open.spotify.com/album/7mLIBfO0xxRysZZwleqwP4) | 3:35 | 2025-09-09 | 2025-10-04 |

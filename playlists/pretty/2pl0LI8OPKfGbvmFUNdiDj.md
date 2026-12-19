@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pl0LI8OPKfGbvmFUNdiDj.md) - [plain]
 
 > Hand\-picked songs by unsigned bands and independent artists\. Updated Daily.
 
-[pma4real](https://open.spotify.com/user/jasonwaroff) - 1,429 likes - 59 songs - 3 hr 23 min
+[pma4real](https://open.spotify.com/user/jasonwaroff) - 1,431 likes - 60 songs - 3 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -67,5 +67,6 @@ pretty - [cumulative](/playlists/cumulative/2pl0LI8OPKfGbvmFUNdiDj.md) - [plain]
 | 57 | [Forget\-Me\-Not](https://open.spotify.com/track/0oGA4vdW816Yx0hRbKOsB1) | [Beach Of Diamonds](https://open.spotify.com/artist/79oochOGUxGcTYLQtJh7Pc) | [Forget\-Me\-Not](https://open.spotify.com/album/3hTIA1NpCyxxro5aT8TTxo) | 2:59 |
 | 58 | [strange!](https://open.spotify.com/track/1ghrdMu33eFpiGQlxEm4kW) | [Wavediffraction](https://open.spotify.com/artist/76q0NXdh3xAMgtSVhmpHpd) | [strange!](https://open.spotify.com/album/3dCR2wuIZsgHtpRSaicUlt) | 2:14 |
 | 59 | [Count On Me](https://open.spotify.com/track/55OA3f60b3lh4jOInfAd4Z) | [Gregg Lindor](https://open.spotify.com/artist/6objSyYBvfA8DCERGN7ukc) | [Sex, Drugs & A Breakfast Burrito](https://open.spotify.com/album/0eck7VPIed8k8V00x6EXjY) | 3:42 |
+| 60 | [When We Start to Breathe](https://open.spotify.com/track/6D61sA0bwRR9ilYIw5R5sX) | [Herr Schoen](https://open.spotify.com/artist/383GyjlwR95K6Btnz4Ym77) | [When We Start to Breathe](https://open.spotify.com/album/685VmIoHvCXQaknVUT1J70) | 4:33 |
 
-Snapshot ID: `AAAE1K7+UiSgWpZgklbdq5iWbVayiu9I`
+Snapshot ID: `AAAE1Tv2kfpzcWKZPe52N7US1lQFliNc`

@@ -2021,6 +2021,28 @@
     },
     {
       "album": {
+        "name": "Karma",
+        "url": "https://open.spotify.com/album/2L4r3FsbzDsZVm8DXhrORo"
+      },
+      "artists": [
+        {
+          "name": "Sakis Rouvas",
+          "url": "https://open.spotify.com/artist/0VuyN0xzSqykiDB2MxihTe"
+        },
+        {
+          "name": "George Theofanous",
+          "url": "https://open.spotify.com/artist/1rNn8vt3hmIxbDuqMVzXpA"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205111,
+      "name": "Egw Ki Esy (Veranta)",
+      "url": "https://open.spotify.com/track/2SuxH7MF90BJhU3RLrpZ8t"
+    },
+    {
+      "album": {
         "name": "Eimai Gunaika",
         "url": "https://open.spotify.com/album/6GrpUFuJGnoA2T9SQhENUu"
       },
@@ -6860,24 +6882,6 @@
       "duration_ms": 177240,
       "name": "Tour\u00edsta",
       "url": "https://open.spotify.com/track/2XTxnII8KE0wRoIqyf3nsx"
-    },
-    {
-      "album": {
-        "name": "Karma",
-        "url": "https://open.spotify.com/album/2L4r3FsbzDsZVm8DXhrORo"
-      },
-      "artists": [
-        {
-          "name": "Sakis Rouvas",
-          "url": "https://open.spotify.com/artist/0VuyN0xzSqykiDB2MxihTe"
-        }
-      ],
-      "date_added": "2026-12-17",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 12",
-      "url": "https://open.spotify.com/track/2SuxH7MF90BJhU3RLrpZ8t"
     },
     {
       "album": {

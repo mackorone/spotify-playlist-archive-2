@@ -4,7 +4,7 @@
 
 > Le R&B français, nouvelle ère\. Photo : Ronisia
 
-853 songs - 1 day 15 hr 55 min
+853 songs - 1 day 15 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -321,6 +321,7 @@
 | [I love you](https://open.spotify.com/track/2QcTf5lLMrrWTiElDInpTb) | [Dadju](https://open.spotify.com/artist/4sbXXFzEWJY2zsZjelerjX), [Tayc](https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60) | [I love you](https://open.spotify.com/album/58fJZLZiBzdbcEEIxi3FC6) | 3:57 | 2023-12-08 | 2024-05-10 |
 | [I.L.Y](https://open.spotify.com/track/17Lm73gZfp5A5Dk1ZOTzBI) | [Low Jay](https://open.spotify.com/artist/33hTLTCjEmYAKaLspM8M2N), [Lisandro Cuxi](https://open.spotify.com/artist/18B188KE3gPEhXfx15XnhY) | [I.L.Y](https://open.spotify.com/album/4Wb9L50cvod37wFyTsruxS) | 2:35 | 2025-09-18 | 2025-11-14 |
 | [Ici ou ailleurs](https://open.spotify.com/track/2j1moEf05wADCnu8DIEsHR) | [Osmaus](https://open.spotify.com/artist/7lJjHV1eg3KjdzvohgBKlF) | [Ici ou ailleurs](https://open.spotify.com/album/6FXBHn3jXoPQePa1KeH8bd) | 3:42 | 2025-11-27 | 2026-01-16 |
+| [IDKW](https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP) | [Matieu White](https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9), [Maurane Voyer](https://open.spotify.com/artist/6Lm6gwG8tJd3cvUL9he351) | [LIÉS](https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ) | 3:04 | 2026-12-17 |  |
 | [Il a mal](https://open.spotify.com/track/3PNcjTTi99AUL2TLCeT8vQ) | [Aïshé](https://open.spotify.com/artist/0d332SkvomPxlORvEKIrBo), [mademoiselle lou](https://open.spotify.com/artist/4CJClbpfpLi7UET4Nq1r3N) | [Il a mal](https://open.spotify.com/album/3J3mrL3O3dkSZ3KesmgVM5) | 2:28 | 2026-09-03 | 2026-10-23 |
 | [Il Aimerait Bien](https://open.spotify.com/track/1amJMgQQXSazfvzDkqASGx) | [Tayron Kwidan's](https://open.spotify.com/artist/1wlqglR1kdPF2T0Rxee11v) | [Il Aimerait Bien](https://open.spotify.com/album/1a2YLaQJEoHm85oX5RQZvw) | 2:40 | 2025-05-29 | 2025-10-04 |
 | [Il s'appelait Tayc](https://open.spotify.com/track/2BXseQq9ypAA6Bp1urAbM4) | [Tayc](https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60) | [Il s'appelait Tayc](https://open.spotify.com/album/5J0faaooCsZuiFkF7s18we) | 3:40 | 2025-11-06 | 2026-02-13 |
@@ -804,7 +805,6 @@
 | [Tout se sait](https://open.spotify.com/track/3AwtCxUXJfQqy2mwWVRzTl) | [Lyna Mahyem](https://open.spotify.com/artist/0Yj3N31EWXHc6e3eDyJPLP), [Imen Es](https://open.spotify.com/artist/7CW7QdOgRStOg7JktRuZ3E) | [Tout se sait](https://open.spotify.com/album/4HopVoWJplseTouNu1qJnU) | 3:32 | 2026-01-15 | 2026-02-27 |
 | [Toxic](https://open.spotify.com/track/69YKkqBo1RGZzW6z3cBfiQ) | [Djeneva](https://open.spotify.com/artist/74Bk9HuRAbkzv775XaTS2E) | [Djene's Room](https://open.spotify.com/album/2Cw6MkVoG0jxOfywMc9zyE) | 2:48 | 2024-12-05 | 2025-01-17 |
 | [TPMP](https://open.spotify.com/track/5c99frMDxk1WXXhyd9jdHb) | [Lyna Mahyem](https://open.spotify.com/artist/0Yj3N31EWXHc6e3eDyJPLP) | [TPMP](https://open.spotify.com/album/4Z2k0UlODEiPW49gbqL7AT) | 2:42 | 2024-01-11 | 2024-05-17 |
-| [Track 1](https://open.spotify.com/track/6NeWDDM7y7AEd6v530epOP) | [Matieu White](https://open.spotify.com/artist/5sMW0JQcC3IVmpZ7nr0Wh9) | [LIÉS](https://open.spotify.com/album/63gkMTmycxRWtQBqH9KmyQ) | 0:00 | 2026-12-17 |  |
 | [Trahison](https://open.spotify.com/track/4KlcmzQslGv5RDpGLEykG9) | [Maïssa](https://open.spotify.com/artist/2E1HBeu5oSprLnGtpuEv1Y) | [Pièce Maîtresse](https://open.spotify.com/album/3ZAiBEiCKVYwdeiWHEYIU3) | 2:56 | 2023-10-26 | 2023-12-08 |
 | [TRAHISON](https://open.spotify.com/track/269DbrTGcrViFXKbNw7per) | [SenSey'](https://open.spotify.com/artist/23u2dvae3e0f3caJSqdlN5) | [De retour à Konoha](https://open.spotify.com/album/06EMw6WnmOqIuiFufY7eYg) | 3:03 | 2026-12-03 | 2026-12-15 |
 | [TRASH](https://open.spotify.com/track/1hxmWeKn0vU5Re70KXEUhy) | [Sassy](https://open.spotify.com/artist/7xctvxd7HiY2nLko37YEx2), [Mkz03](https://open.spotify.com/artist/74v95iW9MSTppigeI0g5Fi) | [TRASH](https://open.spotify.com/album/4ZDOGNZRO5uWmSXiFLwTn8) | 3:30 | 2023-12-21 | 2024-03-01 |

@@ -1,12 +1,12 @@
 {
   "description": "Hand-picked songs by unsigned bands and independent artists. Updated Daily.",
-  "num_followers": 1429,
+  "num_followers": 1431,
   "original_name": "Fresh Sounds From The Underground: Discover Unsigned and Independent Emerging Artists",
   "owner": {
     "name": "pma4real",
     "url": "https://open.spotify.com/user/jasonwaroff"
   },
-  "snapshot_id": "AAAE1K7+UiSgWpZgklbdq5iWbVayiu9I",
+  "snapshot_id": "AAAE1Tv2kfpzcWKZPe52N7US1lQFliNc",
   "tracks": [
     {
       "added_at": "2026-06-05 18:13:27",
@@ -967,6 +967,22 @@
       "duration_ms": 222368,
       "name": "Count On Me",
       "url": "https://open.spotify.com/track/55OA3f60b3lh4jOInfAd4Z"
+    },
+    {
+      "added_at": "2026-12-19 01:16:20",
+      "album": {
+        "name": "When We Start to Breathe",
+        "url": "https://open.spotify.com/album/685VmIoHvCXQaknVUT1J70"
+      },
+      "artists": [
+        {
+          "name": "Herr Schoen",
+          "url": "https://open.spotify.com/artist/383GyjlwR95K6Btnz4Ym77"
+        }
+      ],
+      "duration_ms": 273399,
+      "name": "When We Start to Breathe",
+      "url": "https://open.spotify.com/track/6D61sA0bwRR9ilYIw5R5sX"
     }
   ],
   "unique_name": "Fresh Sounds From The Underground: Discover Unsigned and Independent Emerging Artists",

@@ -2,9 +2,9 @@
 
 ### [New Music Friday Norway](https://open.spotify.com/playlist/37i9dQZF1DWV3RrjH1jDkx)
 
-> Endelig fredag og ny musikk fra bl.a\. Smash Into Pieces,  Jimi Somewhere og mange flere 🔎
+> Endelig fredag og ny musikk fra bl.a\. Ruben, Jimi Somewhere og mange flere 🔎
 
-13,555 songs - 29 day 11 hr 4 min
+13,556 songs - 29 day 11 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -6990,6 +6990,7 @@
 | [lemons](https://open.spotify.com/track/4RAcbzQKnivPzbLcYkQNQn) | [joel](https://open.spotify.com/artist/01iqB1OLOnd5sNm6wo1jSR) | [lemons](https://open.spotify.com/album/1QTp2ZyRYYbVnpoxZMpek2) | 3:14 | 2025-02-20 | 2025-02-28 |
 | [Leng 2025](https://open.spotify.com/track/4QGOQ5zk8FpNWYLsOIMGga) | [Pisani](https://open.spotify.com/artist/4gHAXGGSEsiffWAnMpu8Xu), [Roc Meiniac](https://open.spotify.com/artist/66aKUYvwgllTvHd5JL2uwb), [Bølla](https://open.spotify.com/artist/6jqBam92sljV7rBw7zFLi3) | [Leng 2025](https://open.spotify.com/album/1FTYqufOB4729e1aUdRWA1) | 3:09 | 2024-10-24 | 2024-11-01 |
 | [lenge leve livet](https://open.spotify.com/track/3zxTqUf0uLjsBGnZgeqYRM) | [lille Caesar](https://open.spotify.com/artist/79ydqO3TZ35NwkWtjyvugR) | [LENGE LEVE LIVET](https://open.spotify.com/album/4hka0YqBcLB9uWydvhcx0R) | 3:05 | 2025-03-20 | 2025-03-28 |
+| [Lenge leve livet](https://open.spotify.com/track/1tWFH5Gz2TQHQVGpIgp6Cn) | [Ruben](https://open.spotify.com/artist/0x3PXj1WnuW7YsBxQK57xM), [Hver gang vi møtes](https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO) | [Lenge leve livet](https://open.spotify.com/album/30X92KBbO8tjnnrqrJmHgi) | 2:50 | 2026-12-18 |  |
 | [Lenge siden](https://open.spotify.com/track/3AcjIuc10QNI2YuM88z8Uh) | [Isabelle](https://open.spotify.com/artist/3bGn9A7AP9KvLhCfb1n2vn) | [ISABELLE](https://open.spotify.com/album/14KZdLgO5plAreRAHdneae) | 2:40 | 2026-05-28 | 2026-06-05 |
 | [Lengte hjem](https://open.spotify.com/track/6gOYo4DFfN5i6qStHEpUO9) | [Mathilde Frei](https://open.spotify.com/artist/10USXs7iXIXqqqF3OC7Uhx) | [Lengte hjem](https://open.spotify.com/album/5YaDWjnQoqhfQvhj2nyLTK) | 2:40 | 2026-03-26 | 2026-04-03 |
 | [Leppestift & Lægs \(feat\. Arif Murakami & Mwuana\)](https://open.spotify.com/track/754CvGq3G8zEao08BJJoJ5) | [Stig Brenner](https://open.spotify.com/artist/35j3Bv3gRKUHbiFSxVjjIf), [Arif Murakami](https://open.spotify.com/artist/46pSx5MtwhorubZuHbwM0Q), [Mwuana](https://open.spotify.com/artist/0ahIOvoOixJ6reWSvAsshX) | [Slipp Meg Ut](https://open.spotify.com/album/31yxZN5WCV3tEbgqUVQ7Ul) | 2:44 | 2025-10-09 | 2025-10-17 |
@@ -7752,7 +7753,7 @@
 | [Maskin](https://open.spotify.com/track/5tbGrpIbm4z5HmKvBDI0hr) | [Klossmajor](https://open.spotify.com/artist/1XgbkJNbyHcYaa4WAjGlCc) | [Maskin](https://open.spotify.com/album/1wAj0CaRy7o39VqldPpss3) | 2:47 | 2024-08-15 | 2024-08-23 |
 | [Maskulin](https://open.spotify.com/track/771dXT0ppsiSU8frVIDWJL) | [Ylva](https://open.spotify.com/artist/3BLtF1cfHaJ98drJiRefIG) | [Maskulin](https://open.spotify.com/album/1yyhzVZMl7jRc8bHaRTKxX) | 3:03 | 2025-06-05 | 2025-06-13 |
 | [Massacre](https://open.spotify.com/track/473ImsIIIX3XxE5fr79wQ3) | [Murex](https://open.spotify.com/artist/3v73yV0xtIge5cSlUF0Dby) | [Massacre](https://open.spotify.com/album/2z3jdGl1joL7e7yhJLi9Nr) | 2:55 | 2026-05-14 | 2026-05-22 |
-| [massovervåkning](https://open.spotify.com/track/2lsdR2jVeQ7OHvoiYJVLQE) | [Smul](https://open.spotify.com/artist/6yzB12Hct4KrBIlZIYRB7o) | [digitale fotspor](https://open.spotify.com/album/5BKcU88Wju3lxWM8uEo4qg) | 1:39 | 2026-12-17 |  |
+| [masseovervåkning](https://open.spotify.com/track/2lsdR2jVeQ7OHvoiYJVLQE) | [Smul](https://open.spotify.com/artist/6yzB12Hct4KrBIlZIYRB7o) | [digitale fotspor](https://open.spotify.com/album/5BKcU88Wju3lxWM8uEo4qg) | 1:39 | 2026-12-17 |  |
 | [Masterpiece](https://open.spotify.com/track/4vQA83b0yqqBnnvGMJQQeX) | [Betty Bass](https://open.spotify.com/artist/0TwII45Qeh2MAqMjEIoQ8b) | [Masterpiece](https://open.spotify.com/album/4s9vqgOkTjFGePUvbEA7w4) | 3:13 | 2024-11-07 | 2024-11-15 |
 | [MATADORA](https://open.spotify.com/track/6cWxlpfHEcNXojMyCKcIpx) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla) | [MATADORA](https://open.spotify.com/album/0fjs4nBJ9w4qk1A9mg90HW) | 2:24 | 2026-07-30 | 2026-08-07 |
 | [Matches](https://open.spotify.com/track/4WD2uWSnU5NmwrfZRM0Vpo) | [Jonah Kagen](https://open.spotify.com/artist/5KsRA81UaMVKvLNiwDySfp) | [Matches](https://open.spotify.com/album/4yeVLevHA6aGtIifw9T1WI) | 2:17 | 2024-07-26 | 2024-08-02 |

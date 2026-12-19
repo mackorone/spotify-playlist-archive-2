@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 
 > Brand new music from The Grogans, Corella, Obongyjar, Ayra Starr, The Chainsmokers + more
 
-[Spotify](https://open.spotify.com/user/spotify) - 464,248 likes - 51 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 464,506 likes - 51 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 | 3 | [Six Weeks](https://open.spotify.com/track/5cQ0RaUU2aluQ8jBFt2s4t) | [The Grogans](https://open.spotify.com/artist/3LiQA7CeDBEpoWI0TNBJgv) | [Six Weeks](https://open.spotify.com/album/1KUmTEO76V5rU11kFoQshN) | 2:32 |
 | 4 | [The Middle](https://open.spotify.com/track/19ENwEDaZUKwYYvpSGwo19) | [The Chainsmokers](https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp), [Crankdat](https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb) | [Light Year](https://open.spotify.com/album/3PtsVImJvWzoEeaCZJA0r4) | 3:06 |
 | 5 | [hate this city](https://open.spotify.com/track/17dAvJIP2mhOFrda7qpNxy) | [Rex Orange County](https://open.spotify.com/artist/7pbDxGE6nQSZVfiFdq9lOL) | [hate this city / goodbye to love](https://open.spotify.com/album/16f4kPye4DqVOV845G8cc8) | 3:26 |
-| 6 | [Black N Blue](https://open.spotify.com/track/5J5OH0Fy6RR8XTPxyhJ3If) | [Jeezy](https://open.spotify.com/artist/4yBK75WVCQXej1p04GWqxH), [Metro Boomin](https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp) | [Abominable](https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0) | 3:26 |
+| 6 | [Black N Blue](https://open.spotify.com/track/5J5OH0Fy6RR8XTPxyhJ3If) | [Jeezy](https://open.spotify.com/artist/4yBK75WVCQXej1p04GWqxH) | [Abominable](https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0) | 3:26 |
 | 7 | [world in colour](https://open.spotify.com/track/55OcBDAg6BGKvBOmLBQjD3) | [Vancouver Sleep Clinic](https://open.spotify.com/artist/77BznF1Dr1k5KyEZ6Nn3jB) | [world in colour](https://open.spotify.com/album/4lFCl7TMMa72OdcRfKRRu8) | 3:01 |
 | 8 | [Sunrise](https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs) | [Swimming Paul](https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s) | [Sunrise](https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY) | 3:35 |
 | 9 | [Darling There's Another Me](https://open.spotify.com/track/5oFha7qrlyy6QEV1c77VLG) | [Natalie Imbruglia](https://open.spotify.com/artist/0dlOr0VIysztGWvU1dpjmP) | [Algorithm \(Deluxe\)](https://open.spotify.com/album/3aNvkltAeSZwj1ohmGyg1V) | 3:18 |
@@ -46,7 +46,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 | 36 | [GOBSMACKED](https://open.spotify.com/track/6RMjFU9FW5rlIwERCcxSsh) | [Horrorshow](https://open.spotify.com/artist/4sL6dLwItg7ppqj4NwEQr6), [Grieves](https://open.spotify.com/artist/2ActkR0xU2ZiDhWYhijydE) | [GOBSMACKED](https://open.spotify.com/album/6HWKUiSTnPBLP6dwdXEmCr) | 3:16 |
 | 37 | [Stash Box](https://open.spotify.com/track/1rHphPG2cyC1EqdwvvB7iD) | [Smiley](https://open.spotify.com/artist/6jeg7JBX9J9097esK752iR), [Savv4x](https://open.spotify.com/artist/6ljuVTdHjv6rz6QLiNXg2r) | [Stash Box](https://open.spotify.com/album/4EqfRE5i2mX5svRCiZgrDZ) | 3:15 |
 | 38 | [Gone Tomorrow](https://open.spotify.com/track/14heIXS44zXLbSjMGvcKwH) | [X & Ivy](https://open.spotify.com/artist/5GrYSX7RkjYmhl0eUWRcpH) | [Gone Tomorrow](https://open.spotify.com/album/16V6Cq10opTmgIdubGeAcj) | 3:58 |
-| 39 | [Nothing's Here For Long](https://open.spotify.com/track/7Du11YcEv9hGKnlFzW797o) | [Fletcher Kent](https://open.spotify.com/artist/296NGRpJWhJMiY68OVtZiR) | [A Part of it All](https://open.spotify.com/album/52T1FW0n92ilXuGlVPCxDr) | 5:17 |
+| 39 | [Nothing's Here For Long](https://open.spotify.com/track/7Du11YcEv9hGKnlFzW797o) | [Fletcher Kent](https://open.spotify.com/artist/296NGRpJWhJMiY68OVtZiR) | [A Part Of It All](https://open.spotify.com/album/52T1FW0n92ilXuGlVPCxDr) | 5:17 |
 | 40 | [Showstoppa](https://open.spotify.com/track/7ucXMGK1diTOEZgxTLA7s5) | [Peach Tree Rascals](https://open.spotify.com/artist/0imE3buPhAowREqCrr4CYe) | [Showstoppa](https://open.spotify.com/album/6gYE7QZVYNUNCvEUcouWrB) | 2:34 |
 | 41 | [Gave You My Everything](https://open.spotify.com/track/2JAy22Wc5UrrWEjYvrVF1T) | [Squid the Kid](https://open.spotify.com/artist/4coyhVK9odGK0xhrCo9gx2) | [Gave You My Everything](https://open.spotify.com/album/4jGUHyFjPn9VatXMQ087dS) | 2:44 |
 | 42 | [CRIMINAL MINDS](https://open.spotify.com/track/7fEwKu2ykPIWBteFVRRvDL) | [SXMPRA](https://open.spotify.com/artist/14uo609t1MvRGZcskySt9R), [Pouya](https://open.spotify.com/artist/4nXOZlYoAD67hF9aUEncMY) | [CRIMINAL MINDS](https://open.spotify.com/album/7DcDYXdPac6cPTZb25MRj4) | 2:09 |

@@ -2526,7 +2526,7 @@
       ],
       "date_added": "2026-07-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-19",
       "duration_ms": 237226,
       "name": "Dwell In The House",
       "url": "https://open.spotify.com/track/3Qo5Y6SA4fRJLmQ1DqLuWH"
@@ -4296,6 +4296,28 @@
       "duration_ms": 226790,
       "name": "Here In The Moment",
       "url": "https://open.spotify.com/track/1TlIZbnfUgZdW8vRucbYeD"
+    },
+    {
+      "album": {
+        "name": "Hidden",
+        "url": "https://open.spotify.com/album/3KUX6F4InRKo4cn0F9QFIO"
+      },
+      "artists": [
+        {
+          "name": "Echo Harbor Worship",
+          "url": "https://open.spotify.com/artist/0RMjAlLDOtjinKZEj6tJci"
+        },
+        {
+          "name": "Sarah Kroger",
+          "url": "https://open.spotify.com/artist/22cW8LmhiJAWAaFd0cfEbH"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 282567,
+      "name": "Hidden",
+      "url": "https://open.spotify.com/track/6n0vpKNArOOadmGT1nSNGp"
     },
     {
       "album": {

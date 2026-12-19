@@ -4,7 +4,7 @@
 
 > late night vibes – notifications off\. cover: Chase Shakur
 
-373 songs - 17 hr 8 min
+375 songs - 17 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -78,7 +78,8 @@
 | [CONTAGIOUS](https://open.spotify.com/track/4L2Vv8QvsO4jfMPG3luF3z) | [Ye Ali](https://open.spotify.com/artist/0Maq4Nk8ZM6keGZjTCXGIH), [Pino](https://open.spotify.com/artist/58DUKFTIbamsxqTHfoofpu) | [CONTAGIOUS](https://open.spotify.com/album/5Pw0A6OC6N4sHCBimyfWgm) | 3:06 | 2025-10-10 |  |
 | [Control](https://open.spotify.com/track/6czZfg7WqAHuzNDhGkcvwr) | [Dee Gatti](https://open.spotify.com/artist/7w8xMJxmzaZeeHRV8eToLT) | [Control](https://open.spotify.com/album/4LtgBIoZXPzm42lDIUei7m) | 2:27 | 2025-03-21 |  |
 | [Control](https://open.spotify.com/track/71ZjnF821UfnKTBZIMdZoE) | [Dee Gatti](https://open.spotify.com/artist/7w8xMJxmzaZeeHRV8eToLT) | [Control](https://open.spotify.com/album/2CtkXsu8Z9YsyPYTaNc1xU) | 2:27 | 2025-03-21 | 2026-06-04 |
-| [Crash](https://open.spotify.com/track/0SqZYUwMBFQYTrfHPMER6J) | [Qiuntellii](https://open.spotify.com/artist/7z4jd5dG5vdldHa66iHZvS) | [Crash](https://open.spotify.com/album/2xbCoJzjH4gkrxxdpEkHeB) | 2:32 | 2026-09-11 |  |
+| [Crash](https://open.spotify.com/track/0SqZYUwMBFQYTrfHPMER6J) | [Qiuntellii](https://open.spotify.com/artist/7z4jd5dG5vdldHa66iHZvS) | [Crash](https://open.spotify.com/album/2xbCoJzjH4gkrxxdpEkHeB) | 2:32 | 2026-09-11 | 2026-12-19 |
+| [Crash \- Remix](https://open.spotify.com/track/5Yj5WYqCMet2UibJ0SE5Lo) | [Qiuntellii](https://open.spotify.com/artist/7z4jd5dG5vdldHa66iHZvS), [K CAMP](https://open.spotify.com/artist/5bgfj5zUoWpyeVatGDjn6H) | [Room Service \(Deluxe\)](https://open.spotify.com/album/42gEmWEKJu3MLt30OnNWYY) | 2:32 | 2026-12-18 |  |
 | [Crisis Evasion](https://open.spotify.com/track/4i09IieVZUDPilgSnOMpin) | [Maz B](https://open.spotify.com/artist/7dmwSItAEr4EhkUH5C9aXH), [Avenoir](https://open.spotify.com/artist/3Z7onAknzpinUu3KtmgeZb) | [Crisis Evasion](https://open.spotify.com/album/3hlLYKWn1HdOujfn1NTKNP) | 2:34 | 2025-01-17 |  |
 | [cruel 2 u](https://open.spotify.com/track/7GsE1qdviyLVRoc3NleJJd) | [@WAR](https://open.spotify.com/artist/31EqzztLNVAKfqgIQ3O5qU) | [Cruelwrld](https://open.spotify.com/album/68Jp2ZDrkn5KXGcDoVJ9gY) | 1:34 | 2026-12-11 |  |
 | [curse](https://open.spotify.com/track/5kcDKvz8ETrm8MxJy4H8nL) | [AMIRKUJO](https://open.spotify.com/artist/7nvXDn6ZoiujFBXswzAk5l) | [curse](https://open.spotify.com/album/2sXTtUVrTJD2W4vKeL8XLe) | 2:19 | 2025-12-05 |  |
@@ -327,6 +328,7 @@
 | [Tell Me \- Remix](https://open.spotify.com/track/54tr3MfsfOI17ioN4pyUyb) | [Alfie Haile](https://open.spotify.com/artist/6LmQQxnZLoeIqAycSZfDbu), [LARIICA](https://open.spotify.com/artist/4ToRGHPORYxQMdyn7nKm9h) | [Tell Me \(Remix\)](https://open.spotify.com/album/4LiD0EZtHrFWlPmDMZr0U5) | 2:55 | 2025-12-05 | 2026-02-28 |
 | [Tempt Me](https://open.spotify.com/track/3CAws2VaEfaIvOeTcXVpGi) | [Lithe](https://open.spotify.com/artist/7LVC96BEVGugTAp38AajV6) | [Tempt Me](https://open.spotify.com/album/7ehRZk4A4DfCtxrg7Omgvk) | 2:10 | 2024-07-26 | 2026-03-14 |
 | [Temptress](https://open.spotify.com/track/6ZSlsP0RI2qQZ8IXRXLFrp) | [Odeal](https://open.spotify.com/artist/2BPwxhCvvcb8xDl8GWIjbh) | [Temptress](https://open.spotify.com/album/2k8lsJUwNL2ikePfYmp3PG) | 2:56 | 2024-10-18 |  |
+| [That Way](https://open.spotify.com/track/0zYbkoZkPKSH1pbXd0ItgK) | [5an](https://open.spotify.com/artist/3Tbr5rH41ZuPmeHf1GFN17) | [Love $old Separately \(V Deluxe\)](https://open.spotify.com/album/4xgQQrmdzUpTgE6qyj5J6X) | 2:23 | 2026-12-18 |  |
 | [That's Tough](https://open.spotify.com/track/2usPqK1pQdIxR0v1kzNard) | [Leo Waters](https://open.spotify.com/artist/3ZIvVs9CoUB4YkYTwG36eX) | [That's Tough](https://open.spotify.com/album/32sftiKKnCDLyLa0g72K2V) | 2:24 | 2024-03-29 | 2025-09-20 |
 | [THATS MY BABY](https://open.spotify.com/track/4JwYLiyUMUDtvOG5w6AnRq) | [Che Ecru](https://open.spotify.com/artist/45AMD9qU0ERQY5RvR7deHR) | [Ghosts Need Love 2](https://open.spotify.com/album/7pqfjSqeoEdlaZbcu1vmzq) | 4:32 | 2024-02-02 | 2024-10-19 |
 | [THE BOOKER PT.2](https://open.spotify.com/track/5XqyoSix2H426tWRiSahVi) | [Kae](https://open.spotify.com/artist/1fSG1RjY50eGpdvtHECCRm) | [THE BOOKER PT.2](https://open.spotify.com/album/5OFfHOzzO5Dz825CE22qDn) | 2:01 | 2025-05-16 |  |

@@ -4527,6 +4527,24 @@
     },
     {
       "album": {
+        "name": "SiGNAL",
+        "url": "https://open.spotify.com/album/4bKaime0XLPsTDHYDQw7Fc"
+      },
+      "artists": [
+        {
+          "name": "KAXA",
+          "url": "https://open.spotify.com/artist/5Hq9W4AHt4ykIEJp6ObqOG"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198403,
+      "name": "SiGN",
+      "url": "https://open.spotify.com/track/6OGtAigBgxWlVmmwHoalOg"
+    },
+    {
+      "album": {
         "name": "Six Degrees",
         "url": "https://open.spotify.com/album/1GiYC9prlXmNGgYAbQ5Jiu"
       },

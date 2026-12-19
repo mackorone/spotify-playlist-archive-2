@@ -4,7 +4,7 @@
 
 > Äntligen fredag och ny musik från Deki Alem, GULEED och DJ Seinfeld med flera\. Happy New Music Friday!
 
-26,980 songs - 58 day 9 hr 32 min
+26,981 songs - 58 day 9 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -9779,6 +9779,7 @@
 | [Hate The Game](https://open.spotify.com/track/1prkey1P8Dbu5Lrh6bWNne) | [Avada K3davra](https://open.spotify.com/artist/4hwPVBZVP7jiE52fn0vk5F) | [Hate The Game](https://open.spotify.com/album/7GubzOXIWApfVfJj1Jz3JZ) | 1:28 | 2024-02-22 | 2024-02-24 |
 | [hate the way you love me](https://open.spotify.com/track/6GXRPqb0daBCcA9SRJMTMe) | [renforshort](https://open.spotify.com/artist/3GYvf7puxwkr51EYoD9E7D) | [dear amelia](https://open.spotify.com/album/2BFeOSMMljkZs37e4uYLtG) | 2:53 | 2022-07-08 | 2022-07-15 |
 | [Hate This City](https://open.spotify.com/track/1LjYTLhhU12ueaNPTUOVxS) | [BBYBLUE](https://open.spotify.com/artist/7CxTUUW2YunBHOUkHsszGG) | [Hate This City](https://open.spotify.com/album/7rnSWCU6E8t9AiAXwki13B) | 2:25 | 2026-08-13 | 2026-08-21 |
+| [hate this city](https://open.spotify.com/track/17dAvJIP2mhOFrda7qpNxy) | [Rex Orange County](https://open.spotify.com/artist/7pbDxGE6nQSZVfiFdq9lOL) | [hate this city / goodbye to love](https://open.spotify.com/album/16f4kPye4DqVOV845G8cc8) | 3:26 | 2026-12-18 |  |
 | [hate to be lame \(feat\. FINNEAS\)](https://open.spotify.com/track/3QEX5O23KVp1yg1tj6Hycp) | [Lizzy McAlpine](https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS), [FINNEAS](https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX) | [hate to be lame](https://open.spotify.com/album/5op9qDxPxMSBpV593Nxsaj) | 2:36 | 2022-04-07 | 2022-04-15 |
 | [hate to be you](https://open.spotify.com/track/7wDIcTm9EQiKxH60Z28jRU) | [Lexi Jayde](https://open.spotify.com/artist/69761NObDw2KwmmFgZmxzC) | [hate to be you](https://open.spotify.com/album/6EFy6eC5CF3XUUMx2cwwAG) | 3:02 | 2022-03-10 | 2022-03-18 |
 | [Hate To Love](https://open.spotify.com/track/0FQrZ9z8qTnG6teIZhb3EY) | [Eagle\-Eye Cherry](https://open.spotify.com/artist/3ngKsDXZAssmljeXCvEgOe) | [Hate To Love](https://open.spotify.com/album/5AXLTxMpHICBifTJXDESzS) | 3:05 | 2025-06-06 | 2025-06-13 |

@@ -4,7 +4,7 @@
 
 > Wekelijkse update! Cover: Franky Rizardo
 
-1,767 songs - 3 day 17 hr 59 min
+1,767 songs - 3 day 18 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1512,6 +1512,7 @@
 | [Talkin'](https://open.spotify.com/track/3M8MsPZ4HGxgM7oKdr5dmj) | [AVALAN ROKSTON](https://open.spotify.com/artist/3WqiBOiSB2FlD25EX9893G), [Avalan](https://open.spotify.com/artist/13v2M5UZ3bbOCGmuvo7uFw), [Rokston](https://open.spotify.com/artist/5XWSzLJ3W6zr7Hf1XhNvPP) | [Talkin'](https://open.spotify.com/album/20fOWyim6AgzQNTU85AVKE) | 2:52 | 2026-05-14 | 2026-06-19 |
 | [Talking Slow](https://open.spotify.com/track/5KmU1Uqh0YCSRBsMDZuDkY) | [Bontan](https://open.spotify.com/artist/1tZgoMqNTa7lII4w9pV3ud) | [Talking Slow](https://open.spotify.com/album/0pZoi7Kis24QwZB90HWfTU) | 3:23 | 2026-10-22 | 2026-11-27 |
 | [Te conocí \- with Nicky Jam](https://open.spotify.com/track/30qIZD62rSNzXMhoLc5dij) | [Zenar](https://open.spotify.com/artist/1VwhS6UWlj4h2z1YLQqHyh), [Nicky Jam](https://open.spotify.com/artist/1SupJlEpv7RS2tPNRaHViT) | [Te conocí \(with Nicky Jam\)](https://open.spotify.com/album/35iJeh8op5DStnwA1BXPYF) | 3:02 | 2026-10-12 | 2026-10-23 |
+| [Techno Is Dead](https://open.spotify.com/track/6fEsyjfMRTujbrynyRS3mz) | [D\-Devils](https://open.spotify.com/artist/00Q38FFuCE7XCDMhuYYTao) | [Techno Is Dead](https://open.spotify.com/album/0RS0pDwFXQVjPSArxw0cpB) | 3:32 | 2026-12-17 |  |
 | [Techno Rocker](https://open.spotify.com/track/1qEdy4SngOIHrZIwt0vgKQ) | [LYNSY](https://open.spotify.com/artist/5BMrgT9eEWEWWambA5iFjn) | [Techno Rocker](https://open.spotify.com/album/6epLEDtolN7ai7YYceHdXS) | 2:54 | 2026-02-13 | 2026-03-20 |
 | [TECHY MF](https://open.spotify.com/track/3j17V2ltFQ6XBs9tPljYCb) | [Lilly Palmer](https://open.spotify.com/artist/4h8IEOdrg60WM5XGyNOCVU) | [TECHY MF](https://open.spotify.com/album/3wdsImiyiJLpawSLSaXscX) | 2:54 | 2025-09-25 | 2025-10-17 |
 | [Tell A Lie](https://open.spotify.com/track/2MUkrXUfZwm6KOPIottn8p) | [JOA](https://open.spotify.com/artist/3rOSOkPQ5PHYOiR7mvLTMA) | [Tell A Lie](https://open.spotify.com/album/6MVa4LCRAMXcaMEKb1qFrR) | 2:54 | 2026-12-03 |  |
@@ -1594,7 +1595,6 @@
 | [Tokyo Drift](https://open.spotify.com/track/4pjRWk1NWcAkPndod5Ai0x) | [DJ Kuba](https://open.spotify.com/artist/1dhLLX9IY5DD8uElJwjZFX), [Neitan](https://open.spotify.com/artist/0zKD9ej0a7KR2evA0Hu0KG) | [Tokyo Drift](https://open.spotify.com/album/3iYooV7ZPKlf0Nh28G4WCv) | 2:43 | 2026-10-29 | 2026-12-11 |
 | [Tomorrow Can Wait](https://open.spotify.com/track/3rBnU7nnxpfJd4SZDqpkSX) | [D\-Block & S\-te\-Fan](https://open.spotify.com/artist/6L7a6wPGpvLtTwOsMLnF1z), [Dual Damage](https://open.spotify.com/artist/05bETZtzSdUI5fconFIKRX) | [Tomorrow Can Wait](https://open.spotify.com/album/23R50J5esOKMbTLcnQmBjU) | 3:12 | 2026-06-25 | 2026-08-15 |
 | [Touch It](https://open.spotify.com/track/5vbPAYlJb40a8BW56hAkDD) | [Adam Sellouk](https://open.spotify.com/artist/2T7HN3rqTpIn8OiVb0I5oq), [Zerky](https://open.spotify.com/artist/3DAlQBPv5zWasPxV5Tr8ok) | [Touch It](https://open.spotify.com/album/3gTF2ONDns1Byk5PO0YMdL) | 3:03 | 2025-10-09 | 2025-11-08 |
-| [Track 3](https://open.spotify.com/track/6fEsyjfMRTujbrynyRS3mz) | [D\-Devils](https://open.spotify.com/artist/00Q38FFuCE7XCDMhuYYTao) | [Techno Is Dead](https://open.spotify.com/album/0RS0pDwFXQVjPSArxw0cpB) | 0:00 | 2026-12-17 |  |
 | [Traffic Jam \- Code Rood Remix](https://open.spotify.com/track/605Hfbi7qsYr7kWYOq9xso) | [5NAPBACK](https://open.spotify.com/artist/0ERCrnTOTP6m7KbCLTliEj), [Holliz](https://open.spotify.com/artist/1GcM7yt6bCkRdj82FxVY45), [Code Rood](https://open.spotify.com/artist/4bdCXQ4wEcfojdlPl0Vup5) | [Traffic Jam \(Code Rood Remix\)](https://open.spotify.com/album/3Ig9S3c7Hur5IlOdL2O3LN) | 3:20 | 2025-08-07 | 2025-09-27 |
 | [Trainride](https://open.spotify.com/track/5wFw60FvwrkOyvCKHvZig5) | [MOTi](https://open.spotify.com/artist/1vo8zHmO1KzkuU9Xxh6J7W) | [Trainride](https://open.spotify.com/album/129QptoNRPwYM5BeTdl9qg) | 2:45 | 2026-05-28 | 2026-06-09 |
 | [Tranquilo](https://open.spotify.com/track/7FZpjVxw7suo9LtSjZUybp) | [Sico Vox](https://open.spotify.com/artist/2pNk2cveUVPedNtESA1PsP), [Impani](https://open.spotify.com/artist/17aRTH8IYiW9945DeGB25Y), [Nelson Clarke](https://open.spotify.com/artist/7aP66fMwHS0ZNi5OCWmaNF) | [Tranquilo](https://open.spotify.com/album/4lqBDfWRZTDDzNoNgzDfiW) | 2:27 | 2026-05-14 | 2026-05-29 |
