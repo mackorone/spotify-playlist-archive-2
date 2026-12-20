@@ -1,12 +1,12 @@
 {
   "description": "These are some independent alternative rock bands you need to hear. Updated weekly.",
-  "num_followers": 978,
+  "num_followers": 993,
   "original_name": "Unsigned Alternative Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAEOvR72hzEK+qj44WVXRc8hVhXFZyO",
+  "snapshot_id": "AAAEQXIppNRtyLqAKOeOeIYbkoVzQ4qP",
   "tracks": [
     {
       "added_at": "2026-02-16 17:21:01",
@@ -705,262 +705,6 @@
       "url": "https://open.spotify.com/track/65GKZJPncKvGka5X4dTsO9"
     },
     {
-      "added_at": "2026-10-26 21:13:44",
-      "album": {
-        "name": "Hail Saturn / Damnation",
-        "url": "https://open.spotify.com/album/2b2T6BtljYWoiPKhtfPEiD"
-      },
-      "artists": [
-        {
-          "name": "Starikova",
-          "url": "https://open.spotify.com/artist/7lVjvuDLeUaqOqsTAiw2oA"
-        }
-      ],
-      "duration_ms": 156856,
-      "name": "Damnation",
-      "url": "https://open.spotify.com/track/6qngy0jHZBM489p6WIYFJq"
-    },
-    {
-      "added_at": "2026-10-28 21:11:32",
-      "album": {
-        "name": "Goodbye on a High",
-        "url": "https://open.spotify.com/album/4q8q2GmUdveEdHA33E2sb9"
-      },
-      "artists": [
-        {
-          "name": "Elliott Jones",
-          "url": "https://open.spotify.com/artist/7MWQM2kFM8HyN61ef30q0a"
-        }
-      ],
-      "duration_ms": 179142,
-      "name": "Goodbye on a High",
-      "url": "https://open.spotify.com/track/1Rpf3vtHZIjk8QlfuqFZRA"
-    },
-    {
-      "added_at": "2026-11-02 20:15:33",
-      "album": {
-        "name": "Overrated",
-        "url": "https://open.spotify.com/album/1cOWmLcLfqKCdHEcUDNlhe"
-      },
-      "artists": [
-        {
-          "name": "FaveRiot",
-          "url": "https://open.spotify.com/artist/7AGu8oKURh8TtjLCBKacqN"
-        }
-      ],
-      "duration_ms": 144406,
-      "name": "Overrated",
-      "url": "https://open.spotify.com/track/5OUfkGbStbslpI2tHo9ljb"
-    },
-    {
-      "added_at": "2026-11-02 20:20:30",
-      "album": {
-        "name": "Humane!",
-        "url": "https://open.spotify.com/album/66tIJHMVDylzOmKh9wMwCo"
-      },
-      "artists": [
-        {
-          "name": "Punkest",
-          "url": "https://open.spotify.com/artist/4qMFkTNAstjymMOMegqOKP"
-        }
-      ],
-      "duration_ms": 209832,
-      "name": "With All of Us",
-      "url": "https://open.spotify.com/track/0VI8zM8jJChx9Iv8fZ9ScQ"
-    },
-    {
-      "added_at": "2026-11-02 20:39:45",
-      "album": {
-        "name": "Breakwall",
-        "url": "https://open.spotify.com/album/3zEunuVIRMYJw74PHKdy5I"
-      },
-      "artists": [
-        {
-          "name": "Skyway",
-          "url": "https://open.spotify.com/artist/7Gls7YN8kthen9FXXWIM3R"
-        }
-      ],
-      "duration_ms": 209886,
-      "name": "Breakwall",
-      "url": "https://open.spotify.com/track/1d4c6s3OpMXu98TVvH0mXr"
-    },
-    {
-      "added_at": "2026-11-02 21:24:24",
-      "album": {
-        "name": "Suicide Sugar",
-        "url": "https://open.spotify.com/album/1tcQBg0EwqqVlxr37XHKWd"
-      },
-      "artists": [
-        {
-          "name": "Gran Fenwick",
-          "url": "https://open.spotify.com/artist/0VEN5dR1HedhA1jEGYMRcz"
-        }
-      ],
-      "duration_ms": 231335,
-      "name": "Suicide Sugar",
-      "url": "https://open.spotify.com/track/4SbP8W45yuDFNXWnjbC7Hz"
-    },
-    {
-      "added_at": "2026-11-06 16:55:00",
-      "album": {
-        "name": "Warning Signs",
-        "url": "https://open.spotify.com/album/62Wv503SOc96RcJkdt0DNn"
-      },
-      "artists": [
-        {
-          "name": "Chaotic Hearts",
-          "url": "https://open.spotify.com/artist/0AnkSBsvP4dDvfXrqE6eLq"
-        }
-      ],
-      "duration_ms": 186250,
-      "name": "Warning Signs",
-      "url": "https://open.spotify.com/track/5zFMIxhLh0iqGB2fSuskvU"
-    },
-    {
-      "added_at": "2026-11-06 17:19:45",
-      "album": {
-        "name": "Colliding Into Space",
-        "url": "https://open.spotify.com/album/1lokk5aTuMMv3qwSCBsZLb"
-      },
-      "artists": [
-        {
-          "name": "Andreas Gavl\u00e9n",
-          "url": "https://open.spotify.com/artist/3oyWiGnLb2la5YPtEZEeXL"
-        },
-        {
-          "name": "Burnt Log",
-          "url": "https://open.spotify.com/artist/7q1PrhTwEgtU72kJ3g7qdC"
-        }
-      ],
-      "duration_ms": 238384,
-      "name": "Colliding Into Space",
-      "url": "https://open.spotify.com/track/367Pbr28bYyIGqWs93miSd"
-    },
-    {
-      "added_at": "2026-11-06 17:32:48",
-      "album": {
-        "name": "Dethroned",
-        "url": "https://open.spotify.com/album/2YANVUxhMLXy7CY1SYX8pk"
-      },
-      "artists": [
-        {
-          "name": "Condition Baker",
-          "url": "https://open.spotify.com/artist/6FRx7aC6xjwPX4XM1Ryicu"
-        }
-      ],
-      "duration_ms": 177975,
-      "name": "Dethroned - Single Version",
-      "url": "https://open.spotify.com/track/4qozyUj1G2qVakk2p7bn2t"
-    },
-    {
-      "added_at": "2026-11-06 18:47:23",
-      "album": {
-        "name": "Impossible Highs",
-        "url": "https://open.spotify.com/album/2iTVRC8XPaUn4bcsV7JP1q"
-      },
-      "artists": [
-        {
-          "name": "Seelenpein",
-          "url": "https://open.spotify.com/artist/3zOFOdI46zJqqGMKYhUTDV"
-        },
-        {
-          "name": "Sonic Panda",
-          "url": "https://open.spotify.com/artist/0b9czBoJTsWwxyjOdVK1RL"
-        }
-      ],
-      "duration_ms": 210947,
-      "name": "Impossible Highs",
-      "url": "https://open.spotify.com/track/3OVxd0CP3WqKZZcR5bv01Y"
-    },
-    {
-      "added_at": "2026-11-10 22:13:42",
-      "album": {
-        "name": "The Best I Ever Had",
-        "url": "https://open.spotify.com/album/1DoLpPzVKAP1rouoBVrgYU"
-      },
-      "artists": [
-        {
-          "name": "No Friends Left",
-          "url": "https://open.spotify.com/artist/4SDEigdJCKwEnByUzQhgNj"
-        }
-      ],
-      "duration_ms": 245647,
-      "name": "The Best I Ever Had",
-      "url": "https://open.spotify.com/track/4kN0Ubypez9j3PwRsigim4"
-    },
-    {
-      "added_at": "2026-11-10 22:42:10",
-      "album": {
-        "name": "We Go High",
-        "url": "https://open.spotify.com/album/06bJj8X2ci5w8lIBA1llYM"
-      },
-      "artists": [
-        {
-          "name": "Sam Brace",
-          "url": "https://open.spotify.com/artist/6aGaZJLvzxVCAcKV1nq0oH"
-        },
-        {
-          "name": "The Merciless Bronze",
-          "url": "https://open.spotify.com/artist/7IVGe5SIp4zL7ORcomos5E"
-        }
-      ],
-      "duration_ms": 240947,
-      "name": "We Go High",
-      "url": "https://open.spotify.com/track/400xZzpdwKLfcBpMMsxtfM"
-    },
-    {
-      "added_at": "2026-11-14 16:36:59",
-      "album": {
-        "name": "Fever & Bones",
-        "url": "https://open.spotify.com/album/1tkgilTKgANUhJuhw1SAhJ"
-      },
-      "artists": [
-        {
-          "name": "Sam Brace",
-          "url": "https://open.spotify.com/artist/6aGaZJLvzxVCAcKV1nq0oH"
-        },
-        {
-          "name": "The Merciless Bronze",
-          "url": "https://open.spotify.com/artist/3TWXXqRb1D85MC7HZAtvzK"
-        }
-      ],
-      "duration_ms": 209480,
-      "name": "Year Of Punk",
-      "url": "https://open.spotify.com/track/37nDxc0a8SSorpRNFvQiYE"
-    },
-    {
-      "added_at": "2026-11-14 17:56:56",
-      "album": {
-        "name": "Guardians of the Phallicy",
-        "url": "https://open.spotify.com/album/1onQnwCOdZxDvjoUS0YXJU"
-      },
-      "artists": [
-        {
-          "name": "AG Session",
-          "url": "https://open.spotify.com/artist/2cG7L3KAgqNIDuR8Te8bGy"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "Reflection",
-      "url": "https://open.spotify.com/track/4dX0OfG8roXvyO7PVfUwg7"
-    },
-    {
-      "added_at": "2026-11-14 21:55:42",
-      "album": {
-        "name": "Un Instant",
-        "url": "https://open.spotify.com/album/61lbQnoTQLAPYH60zCC3Wv"
-      },
-      "artists": [
-        {
-          "name": "ToloV",
-          "url": "https://open.spotify.com/artist/4t3awapuIDzb4fGOMWR35Q"
-        }
-      ],
-      "duration_ms": 178693,
-      "name": "Un Instant",
-      "url": "https://open.spotify.com/track/4U4or2vzNiblQa6RX5pdn2"
-    },
-    {
       "added_at": "2026-11-26 15:12:28",
       "album": {
         "name": "Medusa",
@@ -991,22 +735,6 @@
       "duration_ms": 222147,
       "name": "Just Another Sun Going Down",
       "url": "https://open.spotify.com/track/0opwEDW1ipm3aGgCawAyye"
-    },
-    {
-      "added_at": "2026-11-29 21:34:21",
-      "album": {
-        "name": "Lullaby",
-        "url": "https://open.spotify.com/album/1kXCVoaXp2o3SLD5qbzk70"
-      },
-      "artists": [
-        {
-          "name": "The Streetlights",
-          "url": "https://open.spotify.com/artist/4wkbEfCePFwRy83imzOOuy"
-        }
-      ],
-      "duration_ms": 197173,
-      "name": "Lullaby",
-      "url": "https://open.spotify.com/track/0FA9cvyi34mdfwsjEoWsUg"
     },
     {
       "added_at": "2026-12-03 22:19:44",
@@ -1203,6 +931,74 @@
       "duration_ms": 293863,
       "name": "If the Lights Go Out",
       "url": "https://open.spotify.com/track/1oKiW2P1nPZRujmYpzvkwN"
+    },
+    {
+      "added_at": "2026-12-19 16:53:14",
+      "album": {
+        "name": "Numb",
+        "url": "https://open.spotify.com/album/3EsDA8iLpBu1NIUAYCGTRR"
+      },
+      "artists": [
+        {
+          "name": "Lone Tree",
+          "url": "https://open.spotify.com/artist/0VAj0iiD96mFA60tqZrtUU"
+        }
+      ],
+      "duration_ms": 266036,
+      "name": "Numb",
+      "url": "https://open.spotify.com/track/7HqIvd6PvGOw7pl5JQzu6w"
+    },
+    {
+      "added_at": "2026-12-19 18:20:27",
+      "album": {
+        "name": "LOW LIFE ANTHEM (9-5)",
+        "url": "https://open.spotify.com/album/3oUeeMsmsGPTSGgL7aRRuA"
+      },
+      "artists": [
+        {
+          "name": "Crash Valentine",
+          "url": "https://open.spotify.com/artist/0nBySb6p0rqQu4JNrSXUvw"
+        }
+      ],
+      "duration_ms": 159890,
+      "name": "LOW LIFE ANTHEM (9-5)",
+      "url": "https://open.spotify.com/track/4H6xciB1N7fYeKproashRX"
+    },
+    {
+      "added_at": "2026-12-19 22:00:16",
+      "album": {
+        "name": "VERTIGO",
+        "url": "https://open.spotify.com/album/24OG8MIxPBMNMsDpG5qjBU"
+      },
+      "artists": [
+        {
+          "name": "JMOON",
+          "url": "https://open.spotify.com/artist/6IVzGoMqJpspQIWmzFDsXL"
+        }
+      ],
+      "duration_ms": 151485,
+      "name": "VERTIGO",
+      "url": "https://open.spotify.com/track/7CBkthUiHLZZpm3VulDYgT"
+    },
+    {
+      "added_at": "2026-12-19 22:22:38",
+      "album": {
+        "name": "All Girls Are The Same (Cover Version)",
+        "url": "https://open.spotify.com/album/5NUi3Mpj2W7v3Wk4VutDGW"
+      },
+      "artists": [
+        {
+          "name": "Andrew Wilson",
+          "url": "https://open.spotify.com/artist/7nJeosmDpSeqMG1gjzuRLk"
+        },
+        {
+          "name": "Joshua Castle",
+          "url": "https://open.spotify.com/artist/6ymdWyI0XmEOfWmzIpZqim"
+        }
+      ],
+      "duration_ms": 172290,
+      "name": "All Girls Are The Same - Cover Version",
+      "url": "https://open.spotify.com/track/0CZbCAmLMWoFW2EKqyu8mv"
     }
   ],
   "unique_name": "Unsigned Alternative Rock",

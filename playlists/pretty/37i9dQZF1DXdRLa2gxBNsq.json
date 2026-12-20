@@ -1,6 +1,6 @@
 {
   "description": "No, el punk espa\u00f1ol NO EST\u00c1 MUERTO. Foto: Non Servium con Soziedad Alkoholika.",
-  "num_followers": 118175,
+  "num_followers": 118190,
   "original_name": "Punk Espa\u00f1ol",
   "owner": {
     "name": "Spotify",
@@ -731,6 +731,22 @@
     {
       "added_at": "2026-12-17 23:02:02",
       "album": {
+        "name": "Quiero que sepas",
+        "url": "https://open.spotify.com/album/63eBCTHHIFZw0gyEapFaIz"
+      },
+      "artists": [
+        {
+          "name": "Segismundo Toxic\u00f3mano",
+          "url": "https://open.spotify.com/artist/0sKBEhvr6hz7Wpptw0fY8U"
+        }
+      ],
+      "duration_ms": 170662,
+      "name": "Quiero que sepas",
+      "url": "https://open.spotify.com/track/33Dh6Ot8qS3nC13zAopC5y"
+    },
+    {
+      "added_at": "2026-12-17 23:02:02",
+      "album": {
         "name": "Ni\u00f1a Bala",
         "url": "https://open.spotify.com/album/7gKI5zEnU6NKeLhXhQo0bh"
       },
@@ -751,22 +767,6 @@
       "duration_ms": 170459,
       "name": "Nena bala",
       "url": "https://open.spotify.com/track/0bVE8VHTJObpK38myvBTBT"
-    },
-    {
-      "added_at": "2026-12-17 23:02:02",
-      "album": {
-        "name": "Quiero que sepas",
-        "url": "https://open.spotify.com/album/63eBCTHHIFZw0gyEapFaIz"
-      },
-      "artists": [
-        {
-          "name": "Segismundo Toxic\u00f3mano",
-          "url": "https://open.spotify.com/artist/0sKBEhvr6hz7Wpptw0fY8U"
-        }
-      ],
-      "duration_ms": 170662,
-      "name": "Quiero que sepas",
-      "url": "https://open.spotify.com/track/33Dh6Ot8qS3nC13zAopC5y"
     },
     {
       "added_at": "2026-12-17 23:02:02",
@@ -879,22 +879,18 @@
     {
       "added_at": "2026-12-17 23:02:02",
       "album": {
-        "name": "Nuestra Huella",
-        "url": "https://open.spotify.com/album/7JYzGtcNCkhdeeBEz4iLD1"
+        "name": "Punk Latino Vol. 1",
+        "url": "https://open.spotify.com/album/1FOLdlGQrTwxpA7nhGd4zN"
       },
       "artists": [
         {
-          "name": "Obsesi\u00f3n Fatal",
-          "url": "https://open.spotify.com/artist/5Ic9AEmWPrNID2sMAsFYjP"
-        },
-        {
-          "name": "Fernando Reincidentes",
-          "url": "https://open.spotify.com/artist/4189x5Md7w8lVuQPOFi1K5"
+          "name": "La Polla",
+          "url": "https://open.spotify.com/artist/1hUMfVjUdE0cymGOv2J70J"
         }
       ],
-      "duration_ms": 258221,
-      "name": "Nuestra Huella",
-      "url": "https://open.spotify.com/track/4q1Gvn24rmm41jh1kWZcvj"
+      "duration_ms": 266733,
+      "name": "Ellos Dicen Mierda (Live)",
+      "url": "https://open.spotify.com/track/4ZhVqaagIdAhVswRMxkUTl"
     },
     {
       "added_at": "2026-12-17 23:02:02",
@@ -915,18 +911,22 @@
     {
       "added_at": "2026-12-17 23:02:02",
       "album": {
-        "name": "Punk Latino Vol. 1",
-        "url": "https://open.spotify.com/album/1FOLdlGQrTwxpA7nhGd4zN"
+        "name": "Nuestra Huella",
+        "url": "https://open.spotify.com/album/7JYzGtcNCkhdeeBEz4iLD1"
       },
       "artists": [
         {
-          "name": "La Polla",
-          "url": "https://open.spotify.com/artist/1hUMfVjUdE0cymGOv2J70J"
+          "name": "Obsesi\u00f3n Fatal",
+          "url": "https://open.spotify.com/artist/5Ic9AEmWPrNID2sMAsFYjP"
+        },
+        {
+          "name": "Fernando Reincidentes",
+          "url": "https://open.spotify.com/artist/4189x5Md7w8lVuQPOFi1K5"
         }
       ],
-      "duration_ms": 266733,
-      "name": "Ellos Dicen Mierda (Live)",
-      "url": "https://open.spotify.com/track/4ZhVqaagIdAhVswRMxkUTl"
+      "duration_ms": 258221,
+      "name": "Nuestra Huella",
+      "url": "https://open.spotify.com/track/4q1Gvn24rmm41jh1kWZcvj"
     },
     {
       "added_at": "2026-12-17 23:02:02",

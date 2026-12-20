@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSvKsRPPnv5o.md) - [plain]
 
 > Holdin' it down for the westside\. Cover: Drakeo The Ruler
 
-[Spotify](https://open.spotify.com/user/spotify) - 747,796 likes - 101 songs - 4 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 747,736 likes - 101 songs - 4 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Danny Glover](https://open.spotify.com/track/2VWscjbOpbhLtucbPcZO4I) | [Drakeo the Ruler](https://open.spotify.com/artist/0p4ViyfJUTW0IT4SCBLexf) | [Danny Glover](https://open.spotify.com/album/6MOirhq6wgYKPt82NQ3juC) | 3:20 |
 | 2 | [Pop It](https://open.spotify.com/track/6QO09nz74dE1bVMwFFVp0W) | [YG](https://open.spotify.com/artist/0A0FS04o6zMoto8OKPsDwY), [Mike Sherm](https://open.spotify.com/artist/3tqosLbNFNekyZyO2KJ6qd) | [Pop It](https://open.spotify.com/album/3q5r99K4cX1VeSbw5roOp8) | 2:32 |
 | 3 | [Lamb Truck Keys](https://open.spotify.com/track/0YZkkvAyPLdpNLB8Uj07XE) | [AZ Chike](https://open.spotify.com/artist/6fqjJNsLs7g6F3PXy01Xnw) | [No Rest for The Wicked](https://open.spotify.com/album/0YlI85OJE1zupVO6kNXVeL) | 2:32 |
-| 4 | [One Two](https://open.spotify.com/track/2OUZjkiEiIoCHb99fGVd9P) | [Wallie the Sensei](https://open.spotify.com/artist/6cUpFVxDYWed9WxtC4QgC5) | [One Two](https://open.spotify.com/album/0avWkgnm1Zf9rfHoGm7f0o) | 3:21 |
+| 4 | [One Two](https://open.spotify.com/track/2OUZjkiEiIoCHb99fGVd9P) | [Wallie the Sensei](https://open.spotify.com/artist/6cUpFVxDYWed9WxtC4QgC5) | [One Two](https://open.spotify.com/album/0avWkgnm1Zf9rfHoGm7f0o) | 3:16 |
 | 5 | [Live In The Clouds](https://open.spotify.com/track/34aF0sXxoq7hXIcQyZtd6N) | [aroomfullofmirrors](https://open.spotify.com/artist/4CxaPxktjqoN6F9nyftKYW) | [Live In The Clouds](https://open.spotify.com/album/4Elfw9QudDH9tyTUj6n02h) | 4:08 |
 | 6 | [Got Me Singing](https://open.spotify.com/track/2yknGupcGWT8OCEiF1j7Di) | [Larry June](https://open.spotify.com/artist/1grN0519h2zYqpRtYbDZAl), [Jake One](https://open.spotify.com/artist/3uKU7PMJ1n14NcZ131I6wd), [Monroe Flow](https://open.spotify.com/artist/3k1r4MyxGh3oVE906HXt9s) | [A Morning Walk](https://open.spotify.com/album/4foa4x6hJnnt4P7zX9hATm) | 3:23 |
 | 7 | [RICKY'S GOT A GUN](https://open.spotify.com/track/6UP8WVM2egCGuJOTOnJgfj) | [Red Lotus](https://open.spotify.com/artist/66wzgV56SBWa9ckuwGglRs), [NLE Choppa](https://open.spotify.com/artist/0ErzCpIMyLcjPiwT4elrtZ) | [RICKY'S GOT A GUN](https://open.spotify.com/album/3q5bVdCK6CZjVODdNI0xNk) | 2:51 |

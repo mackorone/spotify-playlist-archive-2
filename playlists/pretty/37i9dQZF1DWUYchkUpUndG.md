@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 
 > Discover new christian and gospel music\. Cover: Moses Akoh
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,525 likes - 100 songs - 8 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,569 likes - 100 songs - 8 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 | 19 | [Worthy Is the Lamb](https://open.spotify.com/track/7nTYS6QP7wBXOBxPJytR1i) | [Preye Odede](https://open.spotify.com/artist/7Aqgu2MNhHNHobtzJB1DlK), [Noble G](https://open.spotify.com/artist/5QMR3QbX1ufqYCWPsphyUm), [Deraspeaks](https://open.spotify.com/artist/2WUytyijyQk4DVUHpJIch4) | [Worthy Is the Lamb](https://open.spotify.com/album/0Q8bm5LwEnc2jy9V7Gc4kW) | 15:29 |
 | 20 | [Chidubem \- Radio Edit](https://open.spotify.com/track/1s1QeNkdk27Ad0d12kGcyg) | [Minstrel John Leke](https://open.spotify.com/artist/4Y9c0hrqtHikpZFb7lif8o), [HP Orchestra](https://open.spotify.com/artist/5XPXRKnSEYijRfcxAuavkU) | [Chidubem \(Radio Edit\)](https://open.spotify.com/album/5ZFq64fKpSOpXi9MLIi1l9) | 6:12 |
 | 21 | [Urhobo \- Isoko Ebio Praise Medley \- Live](https://open.spotify.com/track/13KhfurHU60kv2MU0Z1bq6) | [Naomi Classik](https://open.spotify.com/artist/6UvgdnOto2BWiiK8ycagqW) | [Urhobo \- Isoko Ebio Praise Medley \(Live\)](https://open.spotify.com/album/5H9SHdlMmSa4pfLKdwjb4N) | 11:14 |
-| 22 | [Testimony Jaga](https://open.spotify.com/track/4OsPKQvhUKLdgulIedDAwr) | [TESTIMONY JAGA](https://open.spotify.com/artist/0RuEx08C8sVTmomMsW9N3h) | [Biggie Biggie Medley](https://open.spotify.com/album/0LQH1fKIH1Rbe4xuUNmc73) | 11:03 |
+| 22 | [Biggie Biggie Medley](https://open.spotify.com/track/4OsPKQvhUKLdgulIedDAwr) | [TESTIMONY JAGA](https://open.spotify.com/artist/0RuEx08C8sVTmomMsW9N3h) | [Biggie Biggie Medley](https://open.spotify.com/album/0LQH1fKIH1Rbe4xuUNmc73) | 11:03 |
 | 23 | [Wishing You a Merry Christmas](https://open.spotify.com/track/5Fu9XHi5B5QleJ3SmaP1PF) | [Gabriel Eziashi](https://open.spotify.com/artist/6sx0dcFppnpZl1HSX6cCqx) | [Wishing You a Merry Christmas](https://open.spotify.com/album/0CxQbUrdj4sVtxTmjcFhVi) | 3:42 |
 | 24 | [Chosen To Look \- Live](https://open.spotify.com/track/3Rs3wQ6UyrnTSLCzUO8lCM) | [Pastor Wise Michael](https://open.spotify.com/artist/0N8XWcxOudGb76cxJEvrHX) | [Chosen To Look \(Live\)](https://open.spotify.com/album/0qqRs52xuMRuxjl2PNXsWb) | 5:00 |
 | 25 | [Ijó](https://open.spotify.com/track/3KfRNYC32AR6asnY2o6omw) | [Paul Tomisin](https://open.spotify.com/artist/5lFNvgjjW0gug2hAG5RPrQ) | [Ijó](https://open.spotify.com/album/3A1m6lpLhaN64Lzy94C2qN) | 4:19 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaqIZ7YXxc6o.md) - [plain]
 
 > Your weekly dose of new dance\. Cover: Swimming Paul
 
-[Spotify](https://open.spotify.com/user/spotify) - 148,830 likes - 100 songs - 5 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 148,839 likes - 100 songs - 5 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaqIZ7YXxc6o.md) - [plain]
 | 13 | [U & I](https://open.spotify.com/track/7eo41j7dIQhLHIn3NNEgZP) | [DJ Seinfeld](https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q) | [U & I](https://open.spotify.com/album/25pqVBr2l9TX991CVYhgIz) | 3:57 |
 | 14 | [Nicole Kidman](https://open.spotify.com/track/0a48542wdfBi2aiI4RuEQh) | [WILL K](https://open.spotify.com/artist/7m3cYjDlffT2RvkaRrJksn) | [Nicole Kidman](https://open.spotify.com/album/2IRmDPuHCSXKAzDIEiSDRs) | 2:52 |
 | 15 | [glory \(new life\)](https://open.spotify.com/track/7MOAum6pbmcXmpRLKhOAOU) | [BLOND:ISH](https://open.spotify.com/artist/6zsJjoCtL1WByG0VsuFWzR) | [glory \(new life\)](https://open.spotify.com/album/5uhwkriswtlqf1QGcDq6mO) | 2:54 |
-| 16 | [Tere Bin](https://open.spotify.com/track/087MDv8WDe3nNLYd9h6V07) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl) | [P ★ K I](https://open.spotify.com/album/2y1prRtwVuujlCVYcbcwEg) | 3:27 |
+| 16 | [Tere Bin](https://open.spotify.com/track/087MDv8WDe3nNLYd9h6V07) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl), [Partners in Rhyme](https://open.spotify.com/artist/29EuGFxmto4dmwNkrthLK7) | [P ★ K I](https://open.spotify.com/album/2y1prRtwVuujlCVYcbcwEg) | 3:27 |
 | 17 | [Trippin](https://open.spotify.com/track/2yRkOH3pZCCRucPaDrOrBc) | [Valentina Soto](https://open.spotify.com/artist/41TOOGX3nHghrVvmDJDHhQ) | [Trippin](https://open.spotify.com/album/5JHDX5z4UqWW4Tqf2dyydV) | 3:11 |
 | 18 | [Only One \(from GTAVI: The Album\)](https://open.spotify.com/track/1EBW8POUrUWFhoRKDKee5T) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Only One \(from GTAVI: The Album\)](https://open.spotify.com/album/27g5wxNLx7uxD04mYb2tDm) | 2:25 |
 | 19 | [Love on Me](https://open.spotify.com/track/5J73nBgcs4pqnz6b7RxBWM) | [Levi](https://open.spotify.com/artist/1M4OBXDWyLtubqa3SBLxwC), [Sam Harper](https://open.spotify.com/artist/0czTwfZBBvlvlOiypvDvwe) | [Love on Me](https://open.spotify.com/album/6ER2VjN2UGzmXHRNPgWRIM) | 2:30 |
@@ -84,7 +84,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaqIZ7YXxc6o.md) - [plain]
 | 74 | [babe](https://open.spotify.com/track/7fNa3d7f70o9qhIKQ9TJ7q) | [felix jaehn](https://open.spotify.com/artist/4bL2B6hmLlMWnUEZnorEtG) | [babe](https://open.spotify.com/album/7y3SZsxPFytKGzyJsDClNN) | 1:29 |
 | 75 | [Water](https://open.spotify.com/track/2rhmjUU57blXd38ket5gNE) | [Marlon Hoffstadt](https://open.spotify.com/artist/0HHa7ZJZxUQlg5l2mB0N0f), [Niko Rubio](https://open.spotify.com/artist/6XdCL1kwMFNqPim2JwXjKa) | [Water](https://open.spotify.com/album/6vRwDEY1SKVzvS4WkDhOYu) | 3:04 |
 | 76 | [I Should Say It More](https://open.spotify.com/track/0xm1wgBPTMGXLUZklPLnXH) | [nimino](https://open.spotify.com/artist/5x0R3zoC09GMiRJomoexLV), [Manta](https://open.spotify.com/artist/6AGlSGZh0z7CwUXEnFYXyJ) | [I Should Say It More](https://open.spotify.com/album/7dpMjwvwPXU4JKeukGNaIF) | 4:29 |
-| 77 | [F\#ck it](https://open.spotify.com/track/5ke7cXQU3hHBAc24TOL2CI) | [Malaa](https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS) | [F\#ck it](https://open.spotify.com/album/76G1hpJejGfRmTvSAJtaMb) | 2:59 |
+| 77 | [F\#ck it](https://open.spotify.com/track/5ke7cXQU3hHBAc24TOL2CI) | [Malaa](https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS), [Illegal Music](https://open.spotify.com/artist/1GtUSudmcirmaUqcgBzu3u) | [F\#ck it](https://open.spotify.com/album/76G1hpJejGfRmTvSAJtaMb) | 2:59 |
 | 78 | [BETTER](https://open.spotify.com/track/6ZtOolwY0BchNvioXZwh1x) | [HAVEN.](https://open.spotify.com/artist/7ouEqUl1PCVPlNninecdcz), [IVANA](https://open.spotify.com/artist/7pn6Syh1RaJDbprpLFz58N) | [BETTER](https://open.spotify.com/album/3VGaZivGLt8p0RjiUMrEjX) | 2:17 |
 | 79 | [Piece of Your Love](https://open.spotify.com/track/0MmSOjUpkoSu8WePBIzH88) | [MEDUZA](https://open.spotify.com/artist/0xRXCcSX89eobfrshSVdyu), [Chromeo](https://open.spotify.com/artist/2mV8aJphiSHYJf43DxL7Gt) | [Piece of Your Love](https://open.spotify.com/album/5aqKsW1DEwhyFWopnzWykz) | 2:07 |
 | 80 | [In My Dreams](https://open.spotify.com/track/4Oj57oTJWMJ8A3BEGE2ZGD) | [Loods](https://open.spotify.com/artist/1uF7AFfGahplhiaHEy9NNl), [Hayden James](https://open.spotify.com/artist/4csQIMQm6vI2A2SCVDuM2z) | [In My Dreams](https://open.spotify.com/album/46oBCvaG8O3tAZc9V9vWdH) | 2:53 |

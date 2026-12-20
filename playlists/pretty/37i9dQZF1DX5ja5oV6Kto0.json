@@ -1,12 +1,12 @@
 {
   "description": "The new wave of alternative, genre-bending and creative afro fusion music: Zaylevelten",
-  "num_followers": 115160,
+  "num_followers": 115199,
   "original_name": "Alt\u00e9 Cruise",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIN9rJIoO2lxfxPeqbAAkZcbE3DC",
+  "snapshot_id": "AAAAAFE7gDvoQJKuLDafNLBohc2M/EUr",
   "tracks": [
     {
       "added_at": "2026-12-11 00:01:36",
@@ -475,22 +475,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "OLORIN PACK",
-        "url": "https://open.spotify.com/album/4sWFA2NbXUPfbvuK3rjtiQ"
-      },
-      "artists": [
-        {
-          "name": "scottyolorin",
-          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
-        }
-      ],
-      "duration_ms": 114461,
-      "name": "DEELA",
-      "url": "https://open.spotify.com/track/5rsXxjz8FQ1SZMjj7QZiYG"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "Money (feat. Scottyolorin)",
         "url": "https://open.spotify.com/album/19LOy9jhWSbcmKU50Ql196"
       },
@@ -507,6 +491,22 @@
       "duration_ms": 157714,
       "name": "Money (feat. Scottyolorin)",
       "url": "https://open.spotify.com/track/5xHTQE15LbvdqtfNdBTIqF"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "OLORIN PACK",
+        "url": "https://open.spotify.com/album/4sWFA2NbXUPfbvuK3rjtiQ"
+      },
+      "artists": [
+        {
+          "name": "scottyolorin",
+          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
+        }
+      ],
+      "duration_ms": 114461,
+      "name": "DEELA",
+      "url": "https://open.spotify.com/track/5rsXxjz8FQ1SZMjj7QZiYG"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -535,26 +535,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "0pay",
-        "url": "https://open.spotify.com/album/4IBb63cAgOlMPJ6Ga5umub"
-      },
-      "artists": [
-        {
-          "name": "Minz",
-          "url": "https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT"
-        },
-        {
-          "name": "Blaqbonez",
-          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
-        }
-      ],
-      "duration_ms": 158181,
-      "name": "0pay",
-      "url": "https://open.spotify.com/track/2VZDOoKIs7TWZB2dxSshrO"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "Comfort Zone Vol 1",
         "url": "https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8"
       },
@@ -575,18 +555,22 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "BALLER",
-        "url": "https://open.spotify.com/album/4bvkcz78SjbsxFuUEgEkHU"
+        "name": "0pay",
+        "url": "https://open.spotify.com/album/4IBb63cAgOlMPJ6Ga5umub"
       },
       "artists": [
         {
-          "name": "scottyolorin",
-          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
+          "name": "Minz",
+          "url": "https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT"
+        },
+        {
+          "name": "Blaqbonez",
+          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
         }
       ],
-      "duration_ms": 116751,
-      "name": "BALLER",
-      "url": "https://open.spotify.com/track/5UpTDiAmanLIQEWXxw1lnB"
+      "duration_ms": 158181,
+      "name": "0pay",
+      "url": "https://open.spotify.com/track/2VZDOoKIs7TWZB2dxSshrO"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -607,6 +591,22 @@
       "duration_ms": 174915,
       "name": "Stay a Little Longer",
       "url": "https://open.spotify.com/track/5fYfkdAKlwSuEPxwkv7xep"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "BALLER",
+        "url": "https://open.spotify.com/album/4bvkcz78SjbsxFuUEgEkHU"
+      },
+      "artists": [
+        {
+          "name": "scottyolorin",
+          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
+        }
+      ],
+      "duration_ms": 116751,
+      "name": "BALLER",
+      "url": "https://open.spotify.com/track/5UpTDiAmanLIQEWXxw1lnB"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1015,6 +1015,22 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "O r\u00ed mi",
+        "url": "https://open.spotify.com/album/1O6BfPiNKoMy1iIZOHekVG"
+      },
+      "artists": [
+        {
+          "name": "Solana",
+          "url": "https://open.spotify.com/artist/3l476od4bTSjScrR20hpjR"
+        }
+      ],
+      "duration_ms": 165882,
+      "name": "O r\u00ed mi",
+      "url": "https://open.spotify.com/track/3R4GEid3JLlWuujA7HlRQt"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "the yabz .",
         "url": "https://open.spotify.com/album/4Xexx4IL82AAPyMpIQLc6J"
       },
@@ -1035,22 +1051,6 @@
       "duration_ms": 102240,
       "name": "the yabz .",
       "url": "https://open.spotify.com/track/7CX8ZUiOx53CbMtEH52E5S"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "O r\u00ed mi",
-        "url": "https://open.spotify.com/album/1O6BfPiNKoMy1iIZOHekVG"
-      },
-      "artists": [
-        {
-          "name": "Solana",
-          "url": "https://open.spotify.com/artist/3l476od4bTSjScrR20hpjR"
-        }
-      ],
-      "duration_ms": 165882,
-      "name": "O r\u00ed mi",
-      "url": "https://open.spotify.com/track/3R4GEid3JLlWuujA7HlRQt"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1183,22 +1183,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "5am in Paris",
-        "url": "https://open.spotify.com/album/7tA8uKGR4lF3HJQ10sFDSP"
-      },
-      "artists": [
-        {
-          "name": "Mckay",
-          "url": "https://open.spotify.com/artist/25HwdWPhsQyAgTcOy4IW71"
-        }
-      ],
-      "duration_ms": 113780,
-      "name": "5am in Paris",
-      "url": "https://open.spotify.com/track/0ZbFZwQD4tCeJd6aj5URJ1"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "Ten Ten",
         "url": "https://open.spotify.com/album/2S3DHXubpBKKAdlpz6VfCz"
       },
@@ -1227,6 +1211,22 @@
       "duration_ms": 156997,
       "name": "Isn't It Beautiful",
       "url": "https://open.spotify.com/track/02OZQgVAKaV0HE52l1eF0Y"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "5am in Paris",
+        "url": "https://open.spotify.com/album/7tA8uKGR4lF3HJQ10sFDSP"
+      },
+      "artists": [
+        {
+          "name": "Mckay",
+          "url": "https://open.spotify.com/artist/25HwdWPhsQyAgTcOy4IW71"
+        }
+      ],
+      "duration_ms": 113780,
+      "name": "5am in Paris",
+      "url": "https://open.spotify.com/track/0ZbFZwQD4tCeJd6aj5URJ1"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1287,6 +1287,22 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "\u00d4'sassin",
+        "url": "https://open.spotify.com/album/140Eql7bC0A0l8kDret5Tw"
+      },
+      "artists": [
+        {
+          "name": "Y\u00f4rkk",
+          "url": "https://open.spotify.com/artist/4KLrpPDaqivMxsrJ7X6byv"
+        }
+      ],
+      "duration_ms": 154111,
+      "name": "\u00d4'sassin",
+      "url": "https://open.spotify.com/track/0g06jpN64q2uNXwRT03qtz"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "Understand Me",
         "url": "https://open.spotify.com/album/08wSUNoBVnufVVXiR0uXao"
       },
@@ -1327,22 +1343,6 @@
       "duration_ms": 223020,
       "name": "OTS",
       "url": "https://open.spotify.com/track/4Wq6zxgdDDHqsVOYv9T0bz"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "\u00d4'sassin",
-        "url": "https://open.spotify.com/album/140Eql7bC0A0l8kDret5Tw"
-      },
-      "artists": [
-        {
-          "name": "Y\u00f4rkk",
-          "url": "https://open.spotify.com/artist/4KLrpPDaqivMxsrJ7X6byv"
-        }
-      ],
-      "duration_ms": 154111,
-      "name": "\u00d4'sassin",
-      "url": "https://open.spotify.com/track/0g06jpN64q2uNXwRT03qtz"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1459,46 +1459,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "Out The Mud",
-        "url": "https://open.spotify.com/album/2zUbYr0EsC9FcatnR2AT3A"
-      },
-      "artists": [
-        {
-          "name": "Kwartengg",
-          "url": "https://open.spotify.com/artist/5dppxSKCDPqIAoJQXuZ5HE"
-        },
-        {
-          "name": "M.anifest",
-          "url": "https://open.spotify.com/artist/1DHw3LmhwuCZUaHtMhMpGX"
-        }
-      ],
-      "duration_ms": 194307,
-      "name": "Out The Mud",
-      "url": "https://open.spotify.com/track/0ew3fsc3ljIZlb46OeTKJs"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "#flowstate",
-        "url": "https://open.spotify.com/album/6MWeAxK9tsH3ozNCcy1lfH"
-      },
-      "artists": [
-        {
-          "name": "Zen Univrse",
-          "url": "https://open.spotify.com/artist/5CSSzEHLGMcRVwq340BpHl"
-        },
-        {
-          "name": "PsychoYP",
-          "url": "https://open.spotify.com/artist/4Hyl7QROvzELSzMO7OXdjr"
-        }
-      ],
-      "duration_ms": 112741,
-      "name": "#toomuchswag",
-      "url": "https://open.spotify.com/track/1STZzSByzeHohDFEQbe7Vn"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "CHASE",
         "url": "https://open.spotify.com/album/1cg0O9A1WBH5AtojamA5r0"
       },
@@ -1519,6 +1479,26 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "Out The Mud",
+        "url": "https://open.spotify.com/album/2zUbYr0EsC9FcatnR2AT3A"
+      },
+      "artists": [
+        {
+          "name": "Kwartengg",
+          "url": "https://open.spotify.com/artist/5dppxSKCDPqIAoJQXuZ5HE"
+        },
+        {
+          "name": "M.anifest",
+          "url": "https://open.spotify.com/artist/1DHw3LmhwuCZUaHtMhMpGX"
+        }
+      ],
+      "duration_ms": 194307,
+      "name": "Out The Mud",
+      "url": "https://open.spotify.com/track/0ew3fsc3ljIZlb46OeTKJs"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "FRIENDS",
         "url": "https://open.spotify.com/album/3y1nLsqq6RbF22AaJPzJdS"
       },
@@ -1531,6 +1511,26 @@
       "duration_ms": 158537,
       "name": "ROCK & SLIDE",
       "url": "https://open.spotify.com/track/1MiinqNShZaTkB2QA1Budc"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "#flowstate",
+        "url": "https://open.spotify.com/album/6MWeAxK9tsH3ozNCcy1lfH"
+      },
+      "artists": [
+        {
+          "name": "Zen Univrse",
+          "url": "https://open.spotify.com/artist/5CSSzEHLGMcRVwq340BpHl"
+        },
+        {
+          "name": "PsychoYP",
+          "url": "https://open.spotify.com/artist/4Hyl7QROvzELSzMO7OXdjr"
+        }
+      ],
+      "duration_ms": 112741,
+      "name": "#toomuchswag",
+      "url": "https://open.spotify.com/track/1STZzSByzeHohDFEQbe7Vn"
     }
   ],
   "unique_name": "Alt\u00e9 Cruise",

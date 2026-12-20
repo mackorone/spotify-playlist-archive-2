@@ -1,12 +1,12 @@
 {
   "description": "Your own corner of the Marvel universe. A mix made just for you from music across Marvel history. Avengers: Doomsday, in theaters soon.",
-  "num_followers": 25028,
+  "num_followers": 34619,
   "original_name": "Marvel Mix",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGhhcYT9xwi7TdAYWfVx3e9H3v7l",
+  "snapshot_id": "AAAAAJM+135AFsY+qSX0DrE1Otz1gxyD",
   "tracks": [
     {
       "added_at": "2026-12-11 05:00:23",
@@ -847,18 +847,22 @@
     {
       "added_at": "2026-12-11 05:00:23",
       "album": {
-        "name": "Resident Alien",
-        "url": "https://open.spotify.com/album/6vOmA5zWeFeKvuRBxaO59A"
+        "name": "Black Panther The Album Music From And Inspired By",
+        "url": "https://open.spotify.com/album/3pLdWdkj83EYfDN6H2N8MR"
       },
       "artists": [
         {
-          "name": "Spacehog",
-          "url": "https://open.spotify.com/artist/3NZE8jDD2cCzd4vUyZ5CQQ"
+          "name": "The Weeknd",
+          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        },
+        {
+          "name": "Kendrick Lamar",
+          "url": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
         }
       ],
-      "duration_ms": 299506,
-      "name": "In the Meantime",
-      "url": "https://open.spotify.com/track/02lTDOxHeXTHsdwXoz6lpC"
+      "duration_ms": 211440,
+      "name": "Pray For Me (with Kendrick Lamar)",
+      "url": "https://open.spotify.com/track/77UjLW8j5UAGAGVGhR5oUK"
     }
   ],
   "unique_name": "Marvel Mix",

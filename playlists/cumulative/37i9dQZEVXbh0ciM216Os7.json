@@ -11299,6 +11299,24 @@
     },
     {
       "album": {
+        "name": "Portal (The Otherside)",
+        "url": "https://open.spotify.com/album/4rUA8j4GmV9VfAmKsMOmHy"
+      },
+      "artists": [
+        {
+          "name": "Balu Brigada",
+          "url": "https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128000,
+      "name": "But I Do",
+      "url": "https://open.spotify.com/track/4psXQLYA5iR4YyHZGAiswq"
+    },
+    {
+      "album": {
         "name": "But Not For Me (Live)",
         "url": "https://open.spotify.com/album/1h63FW9MPUwJi3jFFOUhrD"
       },
@@ -41996,7 +42014,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 200571,
       "name": "Largate",
       "url": "https://open.spotify.com/track/3g9MD1bGGHDCCB1CbWBhTM"
@@ -50058,6 +50076,28 @@
       "duration_ms": 156101,
       "name": "Mr. McAdams",
       "url": "https://open.spotify.com/track/7uPVu05kl4tGCJ3KRUucBT"
+    },
+    {
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "SZA",
+          "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "MSG (feat. SZA)",
+      "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy"
     },
     {
       "album": {
@@ -72176,7 +72216,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 184875,
       "name": "Sweet Like Candy",
       "url": "https://open.spotify.com/track/1QusS0DZ2KK8ukxsAoFZPK"

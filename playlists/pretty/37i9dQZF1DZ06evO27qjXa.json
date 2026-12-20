@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 43098,
+  "num_followers": 43214,
   "original_name": "This Is Danny Go!",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayMmAAAAAABg+rT/FjLhNv2JrnFlVUpu",
+  "snapshot_id": "ayR3gAAAAABfgpvwoJYTzjRwyoC1V2s5",
   "tracks": [
     {
       "added_at": null,
@@ -219,22 +219,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Fire & Ice Freeze Dance",
-        "url": "https://open.spotify.com/album/5WnNucbVmWXSsKRYwDQWbs"
-      },
-      "artists": [
-        {
-          "name": "Danny Go!",
-          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
-        }
-      ],
-      "duration_ms": 216049,
-      "name": "Fire & Ice Freeze Dance",
-      "url": "https://open.spotify.com/track/3SH9M9yL2uX10ma5EcORXP"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Santa Freeze Dance",
         "url": "https://open.spotify.com/album/583gezSYj8kkTElZj0PgPk"
       },
@@ -247,6 +231,22 @@
       "duration_ms": 205939,
       "name": "The Santa Freeze Dance",
       "url": "https://open.spotify.com/track/2TxdsyEHKhlswsw7CJl8E1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Fire & Ice Freeze Dance",
+        "url": "https://open.spotify.com/album/5WnNucbVmWXSsKRYwDQWbs"
+      },
+      "artists": [
+        {
+          "name": "Danny Go!",
+          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
+        }
+      ],
+      "duration_ms": 216049,
+      "name": "Fire & Ice Freeze Dance",
+      "url": "https://open.spotify.com/track/3SH9M9yL2uX10ma5EcORXP"
     },
     {
       "added_at": null,
@@ -340,9 +340,9 @@
           "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
         }
       ],
-      "duration_ms": 255250,
-      "name": "Great Big Sea Lullaby",
-      "url": "https://open.spotify.com/track/1uJsAWQ72UOxOBTqxaXTkF"
+      "duration_ms": 209076,
+      "name": "Razz Ma Tazz Lullaby",
+      "url": "https://open.spotify.com/track/3NhHZ4RuTSTrD7mG0JcLaI"
     },
     {
       "added_at": null,
@@ -363,22 +363,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Bravest Knight!",
-        "url": "https://open.spotify.com/album/7DiWcMXwZb4kOJGcjZmmJs"
-      },
-      "artists": [
-        {
-          "name": "Danny Go!",
-          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
-        }
-      ],
-      "duration_ms": 560875,
-      "name": "The Bravest Knight!",
-      "url": "https://open.spotify.com/track/4L3JmesNmUOkvC73qhdUeq"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Escape From Tiger Island!",
         "url": "https://open.spotify.com/album/2B9Nqk0mkXmEr7n23dUVs8"
       },
@@ -395,6 +379,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Bravest Knight!",
+        "url": "https://open.spotify.com/album/7DiWcMXwZb4kOJGcjZmmJs"
+      },
+      "artists": [
+        {
+          "name": "Danny Go!",
+          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
+        }
+      ],
+      "duration_ms": 560875,
+      "name": "The Bravest Knight!",
+      "url": "https://open.spotify.com/track/4L3JmesNmUOkvC73qhdUeq"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Danny Go! Sleep Music",
         "url": "https://open.spotify.com/album/04fLbxdpEhCuNWIWdbaB7R"
       },
@@ -404,9 +404,9 @@
           "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
         }
       ],
-      "duration_ms": 209076,
-      "name": "Razz Ma Tazz Lullaby",
-      "url": "https://open.spotify.com/track/3NhHZ4RuTSTrD7mG0JcLaI"
+      "duration_ms": 255250,
+      "name": "Great Big Sea Lullaby",
+      "url": "https://open.spotify.com/track/1uJsAWQ72UOxOBTqxaXTkF"
     },
     {
       "added_at": null,
@@ -427,22 +427,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Creepy Crawl",
-        "url": "https://open.spotify.com/album/53kXMqX4i6E0kJwwbAxkNn"
-      },
-      "artists": [
-        {
-          "name": "Danny Go!",
-          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
-        }
-      ],
-      "duration_ms": 162391,
-      "name": "The Creepy Crawl",
-      "url": "https://open.spotify.com/track/3sjwPrNmCYwkGMvAm8wlS2"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Animal Dance Game",
         "url": "https://open.spotify.com/album/1gBWrEqXqUh6KzWSDSDRGF"
       },
@@ -455,6 +439,22 @@
       "duration_ms": 227613,
       "name": "The Animal Dance Game",
       "url": "https://open.spotify.com/track/7uK3on96wGPbnOQWPpRFz8"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Creepy Crawl",
+        "url": "https://open.spotify.com/album/53kXMqX4i6E0kJwwbAxkNn"
+      },
+      "artists": [
+        {
+          "name": "Danny Go!",
+          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
+        }
+      ],
+      "duration_ms": 162391,
+      "name": "The Creepy Crawl",
+      "url": "https://open.spotify.com/track/3sjwPrNmCYwkGMvAm8wlS2"
     },
     {
       "added_at": null,
@@ -539,6 +539,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Monkey Dance",
+        "url": "https://open.spotify.com/album/5IHb5jK2ej5WRvL88hfVs9"
+      },
+      "artists": [
+        {
+          "name": "Danny Go!",
+          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
+        }
+      ],
+      "duration_ms": 142168,
+      "name": "The Monkey Dance",
+      "url": "https://open.spotify.com/track/2CqFULRDTD6TGRTgEpEOxI"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Brand New Day (Good Morning Dance)",
         "url": "https://open.spotify.com/album/2ZqxJ0m0mJVw6KyA0hJYQb"
       },
@@ -567,22 +583,6 @@
       "duration_ms": 341374,
       "name": "Magnet Mania!",
       "url": "https://open.spotify.com/track/29BvKOZz1KNd0aHKNHeAjB"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Monkey Dance",
-        "url": "https://open.spotify.com/album/5IHb5jK2ej5WRvL88hfVs9"
-      },
-      "artists": [
-        {
-          "name": "Danny Go!",
-          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
-        }
-      ],
-      "duration_ms": 142168,
-      "name": "The Monkey Dance",
-      "url": "https://open.spotify.com/track/2CqFULRDTD6TGRTgEpEOxI"
     },
     {
       "added_at": null,
@@ -667,6 +667,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Little Cat",
+        "url": "https://open.spotify.com/album/7khTtFbmq7o0y1hrydp7VB"
+      },
+      "artists": [
+        {
+          "name": "Danny Go!",
+          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
+        }
+      ],
+      "duration_ms": 194700,
+      "name": "Little Cat",
+      "url": "https://open.spotify.com/track/0DAtPFHyXrKNhqnHqbh5hN"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "The Space Race Planet Dance",
         "url": "https://open.spotify.com/album/6d8g23NRnlaL3DJylM8x8w"
       },
@@ -679,6 +695,22 @@
       "duration_ms": 240393,
       "name": "The Space Race Planet Dance",
       "url": "https://open.spotify.com/track/5jvTizDVo08steVEiqXMbh"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Ice King Freeze Dance 2 (Arctic Avalanche)",
+        "url": "https://open.spotify.com/album/51SRXEk9DfmGTtL107MXVi"
+      },
+      "artists": [
+        {
+          "name": "Danny Go!",
+          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
+        }
+      ],
+      "duration_ms": 232098,
+      "name": "The Ice King Freeze Dance 2 - Arctic Avalanche",
+      "url": "https://open.spotify.com/track/1YIWFnXR5AfpP10ls7GThB"
     },
     {
       "added_at": null,
@@ -715,70 +747,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Skeleton Shake",
-        "url": "https://open.spotify.com/album/2qli6dz1uCBAj1IeU3KMu5"
-      },
-      "artists": [
-        {
-          "name": "Danny Go!",
-          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
-        }
-      ],
-      "duration_ms": 217103,
-      "name": "The Skeleton Shake",
-      "url": "https://open.spotify.com/track/0c6Ljz58jgF8X4FPAN544F"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Danny Go! Sleep Music, Vol. 2 (Lullaby Version)",
-        "url": "https://open.spotify.com/album/6p92UHr7NrpLtb13KO0gqe"
-      },
-      "artists": [
-        {
-          "name": "Danny Go!",
-          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
-        }
-      ],
-      "duration_ms": 329705,
-      "name": "Slime Time - Lullaby Version",
-      "url": "https://open.spotify.com/track/5Y4VSzUPDpcgo8wrypzD1f"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Little Cat",
-        "url": "https://open.spotify.com/album/7khTtFbmq7o0y1hrydp7VB"
-      },
-      "artists": [
-        {
-          "name": "Danny Go!",
-          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
-        }
-      ],
-      "duration_ms": 194700,
-      "name": "Little Cat",
-      "url": "https://open.spotify.com/track/0DAtPFHyXrKNhqnHqbh5hN"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Ice King Freeze Dance 2 (Arctic Avalanche)",
-        "url": "https://open.spotify.com/album/51SRXEk9DfmGTtL107MXVi"
-      },
-      "artists": [
-        {
-          "name": "Danny Go!",
-          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
-        }
-      ],
-      "duration_ms": 232098,
-      "name": "The Ice King Freeze Dance 2 - Arctic Avalanche",
-      "url": "https://open.spotify.com/track/1YIWFnXR5AfpP10ls7GThB"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Grocery Store DASH!",
         "url": "https://open.spotify.com/album/51yipUUQPWXDyvvxkn2tkP"
       },
@@ -795,6 +763,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Skeleton Shake",
+        "url": "https://open.spotify.com/album/2qli6dz1uCBAj1IeU3KMu5"
+      },
+      "artists": [
+        {
+          "name": "Danny Go!",
+          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
+        }
+      ],
+      "duration_ms": 217103,
+      "name": "The Skeleton Shake",
+      "url": "https://open.spotify.com/track/0c6Ljz58jgF8X4FPAN544F"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Digging In The Dirt (Construction Vehicles Dance)",
         "url": "https://open.spotify.com/album/37KlVr59FQRgCLnI1LSIUq"
       },
@@ -807,6 +791,22 @@
       "duration_ms": 216673,
       "name": "Digging In The Dirt - Construction Vehicles Dance",
       "url": "https://open.spotify.com/track/01hdETjucKH5ZrB4vkUqwV"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ka-Pow! 2: Attack of the Gravity Goldfish!",
+        "url": "https://open.spotify.com/album/06DxKoTL6ZTc8igBpiMV4t"
+      },
+      "artists": [
+        {
+          "name": "Danny Go!",
+          "url": "https://open.spotify.com/artist/3DQZdH2A5YhL1XIt4DKfUm"
+        }
+      ],
+      "duration_ms": 454854,
+      "name": "Ka-Pow! 2: Attack of the Gravity Goldfish!",
+      "url": "https://open.spotify.com/track/4Q2K0ZwwkafTcW1vwWSLOg"
     }
   ],
   "unique_name": "This Is Danny Go!",

@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/1puyOVU3elVRRIblfAnQ8Q.md) - [plain]
 
 > Celebrating 10 Years of Deadbeats\. <a href="https://shop.deadbeats.com">Shop the collection now</a>
 
-[Zeds Dead](https://open.spotify.com/user/zedsdeadofficial) - 62,289 likes - 29 songs - 1 hr 37 min
+[Zeds Dead](https://open.spotify.com/user/zedsdeadofficial) - 62,290 likes - 29 songs - 1 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [GIRLS](https://open.spotify.com/track/7EWb2S3j0K0aU8p6OPhCnq) | [JONCASS](https://open.spotify.com/artist/3JH8SMhKgkplKreWHSY025), [Deemon](https://open.spotify.com/artist/7zzgMdfYbyhQ3YbR0gwZGo) | [GIRLS / KEELAH](https://open.spotify.com/album/42YigIdAmIYZAhWcVpuIVh) | 2:52 |
+| 1 | [GIRLS](https://open.spotify.com/track/7EWb2S3j0K0aU8p6OPhCnq) | [JONCASS](https://open.spotify.com/artist/3JH8SMhKgkplKreWHSY025), [DEEMON](https://open.spotify.com/artist/7zzgMdfYbyhQ3YbR0gwZGo) | [GIRLS / KEELAH](https://open.spotify.com/album/42YigIdAmIYZAhWcVpuIVh) | 2:52 |
 | 2 | [The Return](https://open.spotify.com/track/4T9iiFDFOfLqwSb7SApQ9R) | [Zeds Dead](https://open.spotify.com/artist/67qogtRNI0GjUr8PlaG6Zh) | [Return to the Return \(of the Spectrum of Intergalactic Happiness\)](https://open.spotify.com/album/2suK6AyM6XGaWHo9hHqiMz) | 1:48 |
 | 3 | [SHOOTA](https://open.spotify.com/track/2GsYtMDhk9OxTOsIAMndmL) | [Zero](https://open.spotify.com/artist/6ocDQwCTkVro3cmejcF1DH) | [SHOOTA](https://open.spotify.com/album/7FkVTKrQ66e8JaMEiai7lP) | 3:14 |
 | 4 | [Nobody Can Stop Richard Finger \- Levity Remix](https://open.spotify.com/track/6p0UeENf3kkdW6Gxwp4erX) | [Richard Finger](https://open.spotify.com/artist/6RpTSnRCbiGgArzdMeklj7), [Levity](https://open.spotify.com/artist/1PbO7aQiVeKbGp8GYWDL9C) | [Nobody Can Stop Richard Finger \(Levity Remix\)](https://open.spotify.com/album/4w6TSi3TrLdwbhIQpeKhp8) | 3:15 |

@@ -190,7 +190,7 @@
       ],
       "date_added": "2026-06-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 47072,
       "name": "Eloise & Theo - From the Netflix Series \u201cBridgerton Season Two\u201d",
       "url": "https://open.spotify.com/track/1nqAZQ2aEWWl7m367vlMyH"
@@ -482,7 +482,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 77970,
       "name": "Nothing Could Keep Me Away - From the Netflix Series \u201cBridgerton Season Two\u201d",
       "url": "https://open.spotify.com/track/6qgk650u7bie0MlLEMcndW"
@@ -500,10 +500,28 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 89342,
       "name": "Sisters",
       "url": "https://open.spotify.com/track/2Fu2RKSNdvhhPNhY1hUJYE"
+    },
+    {
+      "album": {
+        "name": "Mr. Irrelevant (Music from the Motion Picture)",
+        "url": "https://open.spotify.com/album/0Z8RdnGl0uRp06WCrsb6Zu"
+      },
+      "artists": [
+        {
+          "name": "Kris Bowers",
+          "url": "https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 100568,
+      "name": "Storm the Field",
+      "url": "https://open.spotify.com/track/6fm7g2NXmO7hyabeZMnT65"
     },
     {
       "album": {

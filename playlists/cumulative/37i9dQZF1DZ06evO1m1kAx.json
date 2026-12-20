@@ -27,6 +27,32 @@
     },
     {
       "album": {
+        "name": "Power of 1 (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1is5ZmVGuKjnS2gw3TarCG"
+      },
+      "artists": [
+        {
+          "name": "Kelly Hansome",
+          "url": "https://open.spotify.com/artist/4dqnFiVNU2LiZj2S3KkKdW"
+        },
+        {
+          "name": "2Baba",
+          "url": "https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp"
+        },
+        {
+          "name": "Sound Sultan",
+          "url": "https://open.spotify.com/artist/3ncebjXyf0NwYMutzK2DNg"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 282195,
+      "name": "4 Instance Again",
+      "url": "https://open.spotify.com/track/0oguIbsC4AKImMzYls6Z9s"
+    },
+    {
+      "album": {
         "name": "L.I.F.E - Leaving an Impact for Eternity (Deluxe Edition)",
         "url": "https://open.spotify.com/album/7pqUKMWH6P7AJPIjUiphTS"
       },
@@ -3074,7 +3100,7 @@
       ],
       "date_added": "2022-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 296693,
       "name": "U No Holy Pass",
       "url": "https://open.spotify.com/track/3dmMDnpDq1GaS9zAX8ycas"

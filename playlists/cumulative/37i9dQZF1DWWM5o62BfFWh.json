@@ -1090,7 +1090,7 @@
       ],
       "date_added": "2023-05-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 218666,
       "name": "El Men2 Remix",
       "url": "https://open.spotify.com/track/2gZgg2MnrUYtmlUYuaqWlY"
@@ -2560,6 +2560,24 @@
       "duration_ms": 232523,
       "name": "Me Quiero Perder",
       "url": "https://open.spotify.com/track/5YZtKHTOn2ZfvRwSttpSTW"
+    },
+    {
+      "album": {
+        "name": "Medicina",
+        "url": "https://open.spotify.com/album/5gHCFV7lvp0PuHcLGEg03v"
+      },
+      "artists": [
+        {
+          "name": "Gente De Zona",
+          "url": "https://open.spotify.com/artist/2cy1zPcrFcXAJTP0APWewL"
+        }
+      ],
+      "date_added": "2026-12-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170138,
+      "name": "Medicina",
+      "url": "https://open.spotify.com/track/5TL2ZiaSHOQ2KY4xpxkRm4"
     },
     {
       "album": {

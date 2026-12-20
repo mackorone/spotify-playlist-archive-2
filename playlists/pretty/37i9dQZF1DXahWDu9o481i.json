@@ -1,6 +1,6 @@
 {
   "description": "The best new songs of the month, handpicked by Spotify editors. Cover: Julien Baker",
-  "num_followers": 126298,
+  "num_followers": 126304,
   "original_name": "Editors' Picks: Best Songs of November",
   "owner": {
     "name": "Spotify",
@@ -463,22 +463,6 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
-        "name": "GOOD DOPE SELL ITSELF",
-        "url": "https://open.spotify.com/album/1klnZYqw7rMDLendqpetLm"
-      },
-      "artists": [
-        {
-          "name": "Belly Gang Kushington",
-          "url": "https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI"
-        }
-      ],
-      "duration_ms": 129700,
-      "name": "OK",
-      "url": "https://open.spotify.com/track/6XUb3D2TL0KH6XMJanCwNk"
-    },
-    {
-      "added_at": "2026-12-03 21:21:09",
-      "album": {
         "name": "Morning Blue",
         "url": "https://open.spotify.com/album/3UNColIC41CYMlTXK3qGl8"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 207308,
       "name": "Lipstick",
       "url": "https://open.spotify.com/track/6M5RWnOZZLzO9zQIIXWhxg"
+    },
+    {
+      "added_at": "2026-12-03 21:21:09",
+      "album": {
+        "name": "GOOD DOPE SELL ITSELF",
+        "url": "https://open.spotify.com/album/1klnZYqw7rMDLendqpetLm"
+      },
+      "artists": [
+        {
+          "name": "Belly Gang Kushington",
+          "url": "https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI"
+        }
+      ],
+      "duration_ms": 129700,
+      "name": "OK",
+      "url": "https://open.spotify.com/track/6XUb3D2TL0KH6XMJanCwNk"
     },
     {
       "added_at": "2026-12-03 21:21:09",
@@ -711,6 +711,22 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
+        "name": "afraid to feel",
+        "url": "https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC"
+      },
+      "artists": [
+        {
+          "name": "ktmelodies",
+          "url": "https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd"
+        }
+      ],
+      "duration_ms": 131428,
+      "name": "i havent heard from u in days",
+      "url": "https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy"
+    },
+    {
+      "added_at": "2026-12-03 21:21:09",
+      "album": {
         "name": "untitled (halo)",
         "url": "https://open.spotify.com/album/4TKFP2DLk1z8zn1ZGuVbsh"
       },
@@ -747,22 +763,6 @@
       "duration_ms": 220235,
       "name": "Circles",
       "url": "https://open.spotify.com/track/2OReovfjKHti68EZWPX9uf"
-    },
-    {
-      "added_at": "2026-12-03 21:21:09",
-      "album": {
-        "name": "afraid to feel",
-        "url": "https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC"
-      },
-      "artists": [
-        {
-          "name": "ktmelodies",
-          "url": "https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd"
-        }
-      ],
-      "duration_ms": 131428,
-      "name": "i havent heard from u in days",
-      "url": "https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy"
     },
     {
       "added_at": "2026-12-03 21:21:09",

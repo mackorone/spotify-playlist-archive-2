@@ -3347,6 +3347,24 @@
     },
     {
       "album": {
+        "name": "Bully",
+        "url": "https://open.spotify.com/album/2Q4Qfg1RqBjjcTWFDSv0P7"
+      },
+      "artists": [
+        {
+          "name": "Monaky",
+          "url": "https://open.spotify.com/artist/3pUdWI84GUyM40TiEKXR6Q"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146386,
+      "name": "Bully",
+      "url": "https://open.spotify.com/track/1MkuUagmzdRVZj6dPdoKJW"
+    },
+    {
+      "album": {
         "name": "Bunda",
         "url": "https://open.spotify.com/album/3MOmmbWZDPXjR49nDTVLAv"
       },
@@ -12916,7 +12934,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 159757,
       "name": "Money Lingo",
       "url": "https://open.spotify.com/track/6D8hcXxA3Eyu3JWKXwjEbh"

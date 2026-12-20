@@ -4,7 +4,7 @@
 
 > Bhangra is our pride, Bhangra is our culture\. Cover: Inderpal Moga, Intense, Jazzy B & Chani Nattan
 
-445 songs - 22 hr 48 min
+446 songs - 22 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -83,7 +83,7 @@
 | [Busy Getting Paid](https://open.spotify.com/track/6JQuDtJCyQcfVdtA0K8ivR) | [Ammy Virk](https://open.spotify.com/artist/2RlWC7XKizSOsZ8F3uGi59), [DIVINE](https://open.spotify.com/artist/4Ai0pGz6GhQavjzaRhPTvz) | [Busy Getting Paid](https://open.spotify.com/album/7cyE3wvdW2DEf6nUBmygBK) | 3:07 | 2023-07-26 | 2024-10-26 |
 | [C Walk](https://open.spotify.com/track/78SUtcXKU42oqnW105CUZS) | [Navaan Sandhu](https://open.spotify.com/artist/6PdJJhJWHFRtoERTQ8JGq1) | [Way Maker](https://open.spotify.com/album/3LgutfrQ1qA1wt09i9JpB0) | 2:45 | 2022-02-17 | 2025-06-21 |
 | [Camera](https://open.spotify.com/track/7EnLZ9X7ySjZQozi8RiHEb) | [Zafar](https://open.spotify.com/artist/27zc1MNtaVbjkqsk6bSDVP), [Sidhu Jajjal](https://open.spotify.com/artist/0rI2MT63XUDFkBUxuO745Q), [Black Virus](https://open.spotify.com/artist/3baDngVJ6Eof0PzTWf42lU) | [Camera](https://open.spotify.com/album/4tB7ATCLxFAUwS4XqpsefJ) | 3:03 | 2025-12-01 | 2026-01-30 |
-| [Candle Light](https://open.spotify.com/track/1w5Lsoj4LlUivk3993nzJ3) | [G\. Sidhu](https://open.spotify.com/artist/1cqZQSRjE8Bl0PABOkVU9c) | [Candle Light](https://open.spotify.com/album/6HvqpwaASSVKk6Mg4swVbn) | 2:38 | 2026-12-04 |  |
+| [Candle Light](https://open.spotify.com/track/1w5Lsoj4LlUivk3993nzJ3) | [G\. Sidhu](https://open.spotify.com/artist/1cqZQSRjE8Bl0PABOkVU9c) | [Candle Light](https://open.spotify.com/album/6HvqpwaASSVKk6Mg4swVbn) | 2:38 | 2026-12-04 | 2026-12-20 |
 | [Case](https://open.spotify.com/track/0TdWXMXyfTQ2qp5vvU9LID) | [Diljit Dosanjh](https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR), [Intense](https://open.spotify.com/artist/0OS0NZnK7TGIAWx8MkWNFN) | [Ghost](https://open.spotify.com/album/1d1FYLFpu2NITI6ilVaHDd) | 2:15 | 2023-11-17 | 2025-02-20 |
 | [Case](https://open.spotify.com/track/2irS0WFQGvi1aoJY9hUd6s) | [R Nait](https://open.spotify.com/artist/4buk1Dwc5ynSnOGVeMJOON), [Deepak Dhillon](https://open.spotify.com/artist/647Ivke8w05hNzKHs68ZSY) | [Case](https://open.spotify.com/album/6hcj3kDj61GfdHUpVqFVrl) | 3:49 | 2026-06-24 | 2026-08-30 |
 | [Cat Eyes](https://open.spotify.com/track/77lFXIyotgp3OC3HZWqDVK) | [Kulwinder Billa](https://open.spotify.com/artist/0CP2yDO5i5Q2G1fRj6C8JV), [Aman Hayer](https://open.spotify.com/artist/2BbbmzjRFPhzLWrLQxvlus), [G Dhaliwal](https://open.spotify.com/artist/3BrDeXeroHgkZRJAP11adZ) | [Cat Eyes](https://open.spotify.com/album/2erEOl2BzcUjdnDcrVdMlb) | 2:58 | 2025-08-02 | 2025-08-14 |
@@ -130,6 +130,7 @@
 | [Don't Look](https://open.spotify.com/track/5f3PgI4zW2oErM3j3MWTWW) | [Karan Aujla](https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ) | [Don't Look](https://open.spotify.com/album/0deuGuFI4MG9hTa5QI4Sar) | 3:06 | 2025-01-28 | 2026-02-23 |
 | [Drivery](https://open.spotify.com/track/6DVVw7tUxuwHVaVDlLm6it) | [Mani Longia](https://open.spotify.com/artist/4T8KtF2YGesSSw3jgAVura), [Aman Hayer](https://open.spotify.com/artist/2BbbmzjRFPhzLWrLQxvlus) | [From The Vault](https://open.spotify.com/album/5vQqYDEX8meQm9UJoFAC2b) | 2:44 | 2025-11-11 | 2025-11-25 |
 | [Duniya](https://open.spotify.com/track/0bX401SlVTPxMzEYiluoWV) | [Sikandar](https://open.spotify.com/artist/5AdlGyzoCVQTEl48YZnkHp), [Gulab Sidhu](https://open.spotify.com/artist/0OytfiwNkc1KzXE4ImyjgW) | [Duniya](https://open.spotify.com/album/285MvBlmV2ELiusPMpwepb) | 3:17 | 2025-11-04 |  |
+| [ELECTION](https://open.spotify.com/track/2amSAHn7FeCCRq1xzVTY3M) | [Shree Brar](https://open.spotify.com/artist/5Dr08SCxyjTmDovDDRZCa2), [Gurlez Akhtar](https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ) | [ELECTION](https://open.spotify.com/album/0QkM1Vu0ncfC527y9LcA2Z) | 2:41 | 2026-12-18 |  |
 | [Entry](https://open.spotify.com/track/5pMWgXYwwDTlzBGoFXVEF6) | [Amrit Maan](https://open.spotify.com/artist/7GgAwYJnBBFT1WogNWf0oj), [Desi Crew](https://open.spotify.com/artist/6lMIhndzcevFkVWSJnXPt2) | [Hattrick](https://open.spotify.com/album/3qjy2ASixumOpuSeU1JPLX) | 2:31 | 2026-03-02 |  |
 | [Exclusive](https://open.spotify.com/track/01tY8ZMQXs2sO6dPQQMAIt) | [Pavitar Lassoi](https://open.spotify.com/artist/3fn50P81Whm1meTnMmS8zX), [Deol Harman](https://open.spotify.com/artist/2N8tEhXkaUz7bBi5Ym9Xqa) | [The Lassoi Code](https://open.spotify.com/album/4pY5u16GsIyIpmr1JTPxmL) | 2:22 | 2025-05-08 | 2026-06-24 |
 | [Excuses](https://open.spotify.com/track/29m79w9xPMH4YCD6r8JSmV) | [AP Dhillon](https://open.spotify.com/artist/6LEG9Ld1aLImEFEVHdWNSB), [Gurinder Gill](https://open.spotify.com/artist/5DHi2MeoRgAwPE0A0qwRMl), [Intense](https://open.spotify.com/artist/0OS0NZnK7TGIAWx8MkWNFN) | [Excuses](https://open.spotify.com/album/3GkXRRRkV3rfgwG1wJset9) | 2:56 | 2021-12-18 | 2024-09-17 |

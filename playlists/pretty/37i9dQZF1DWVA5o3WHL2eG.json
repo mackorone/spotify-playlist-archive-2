@@ -1,6 +1,6 @@
 {
   "description": "Women at full volume! Cover: badm\u00f3mzjay",
-  "num_followers": 51876,
+  "num_followers": 51875,
   "original_name": "Best of EQUAL GSA 2026",
   "owner": {
     "name": "Spotify",
@@ -111,26 +111,6 @@
     {
       "added_at": "2026-12-02 12:17:21",
       "album": {
-        "name": "Lieben wir uns genug",
-        "url": "https://open.spotify.com/album/3M1wsswjmMykyTiNrcjX0H"
-      },
-      "artists": [
-        {
-          "name": "LEA",
-          "url": "https://open.spotify.com/artist/5Yo5iU2nf4H41waPl4ZnS1"
-        },
-        {
-          "name": "Zs\u00e1 Zs\u00e1",
-          "url": "https://open.spotify.com/artist/2tV5iP4TyDyLFU9WmfXMLZ"
-        }
-      ],
-      "duration_ms": 155442,
-      "name": "Lieben wir uns genug",
-      "url": "https://open.spotify.com/track/565Xq4DJ5kXwzhL6dDov2J"
-    },
-    {
-      "added_at": "2026-12-02 12:17:21",
-      "album": {
         "name": "Bitch (feat. Ikkimel)",
         "url": "https://open.spotify.com/album/1pRTWtQ3KGQXFuzlI4oWrc"
       },
@@ -163,6 +143,26 @@
       "duration_ms": 180419,
       "name": "Leiser",
       "url": "https://open.spotify.com/track/6GYEi9LziCOWOatIircFLS"
+    },
+    {
+      "added_at": "2026-12-02 12:17:21",
+      "album": {
+        "name": "Lieben wir uns genug",
+        "url": "https://open.spotify.com/album/3M1wsswjmMykyTiNrcjX0H"
+      },
+      "artists": [
+        {
+          "name": "LEA",
+          "url": "https://open.spotify.com/artist/5Yo5iU2nf4H41waPl4ZnS1"
+        },
+        {
+          "name": "Zs\u00e1 Zs\u00e1",
+          "url": "https://open.spotify.com/artist/2tV5iP4TyDyLFU9WmfXMLZ"
+        }
+      ],
+      "duration_ms": 155442,
+      "name": "Lieben wir uns genug",
+      "url": "https://open.spotify.com/track/565Xq4DJ5kXwzhL6dDov2J"
     },
     {
       "added_at": "2026-12-02 12:17:21",

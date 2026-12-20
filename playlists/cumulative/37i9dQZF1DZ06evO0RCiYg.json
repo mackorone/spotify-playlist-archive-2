@@ -1474,10 +1474,32 @@
       ],
       "date_added": "2023-07-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 201142,
       "name": "Shake Ya Boom Boom",
       "url": "https://open.spotify.com/track/1gVZRO8RdxbaUuxKNRcFsd"
+    },
+    {
+      "album": {
+        "name": "Shake Ya Boom Boom",
+        "url": "https://open.spotify.com/album/0R1pcpeJjTZsXWvTQ4c8VN"
+      },
+      "artists": [
+        {
+          "name": "Static & Ben El",
+          "url": "https://open.spotify.com/artist/0xHa28taiElkcQf9o3z76g"
+        },
+        {
+          "name": "Black Eyed Peas",
+          "url": "https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201142,
+      "name": "Shake Ya Boom Boom",
+      "url": "https://open.spotify.com/track/61azKCb32LGfcZq9xidfL0"
     },
     {
       "album": {

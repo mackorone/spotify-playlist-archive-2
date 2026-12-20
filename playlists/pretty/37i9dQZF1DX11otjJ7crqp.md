@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11otjJ7crqp.md) - [plain]
 
 > All this week's best new pop releases\. Cover: Lucy Blue
 
-[Spotify](https://open.spotify.com/user/spotify) - 363,329 likes - 149 songs - 7 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 363,771 likes - 149 songs - 7 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -158,4 +158,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11otjJ7crqp.md) - [plain]
 | 148 | [HERETIC](https://open.spotify.com/track/5u74bjEr8UeSVFcBAcYGtP) | [PEGGY](https://open.spotify.com/artist/1E6ADXoD9nUhFEwKgwjEdh) | [ONCE UPON A TIME](https://open.spotify.com/album/6EdSkWoFNcsrKV4tRPlzmq) | 3:16 |
 | 149 | [Lucky Stars](https://open.spotify.com/track/2DOcDfVs1KuMapsTEwW4R9) | [Avery Lynch](https://open.spotify.com/artist/7aO285xSsCbjy0q9zEqXEk) | [Lucky Stars / Actress](https://open.spotify.com/album/5M2N3MKnskuepHKFaZWxEl) | 3:07 |
 
-Snapshot ID: `AAAAACvwuJQ99MCZZ551OxXn4C59YcLW`
+Snapshot ID: `AAAAAGL+GdMErv7JYZtN12DzUXFAjyZ0`

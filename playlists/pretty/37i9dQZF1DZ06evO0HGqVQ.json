@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 32735,
+  "num_followers": 32740,
   "original_name": "This Is Los inquietos del vallenato",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayHUgAAAAADkPhFQ6QTO5fgFHOiBotEv",
+  "snapshot_id": "ayR3gAAAAADnrS5uM4eAWqABXzGnUWOR",
   "tracks": [
     {
       "added_at": null,
@@ -180,9 +180,9 @@
           "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
         }
       ],
-      "duration_ms": 284600,
-      "name": "Ven A M\u00ed",
-      "url": "https://open.spotify.com/track/1GdNQquq0BgZandu8lxfrx"
+      "duration_ms": 303546,
+      "name": "Ven Y Dime",
+      "url": "https://open.spotify.com/track/67SvCf7lfwSkVyAPlvZ1AS"
     },
     {
       "added_at": null,
@@ -244,9 +244,9 @@
           "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
         }
       ],
-      "duration_ms": 303546,
-      "name": "Ven Y Dime",
-      "url": "https://open.spotify.com/track/67SvCf7lfwSkVyAPlvZ1AS"
+      "duration_ms": 284600,
+      "name": "Ven A M\u00ed",
+      "url": "https://open.spotify.com/track/1GdNQquq0BgZandu8lxfrx"
     },
     {
       "added_at": null,
@@ -743,22 +743,6 @@
       "duration_ms": 279146,
       "name": "Si La Ves",
       "url": "https://open.spotify.com/track/5YQFXXgC97Hh82y4sTB3gI"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Llega Navidad",
-        "url": "https://open.spotify.com/album/1QRjKWM7QAxvmgmqVWyJ80"
-      },
-      "artists": [
-        {
-          "name": "Los inquietos del vallenato",
-          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
-        }
-      ],
-      "duration_ms": 221900,
-      "name": "Llega Navidad",
-      "url": "https://open.spotify.com/track/2IxHplhTBvwuorIeFXj7dY"
     }
   ],
   "unique_name": "This Is Los inquietos del vallenato",

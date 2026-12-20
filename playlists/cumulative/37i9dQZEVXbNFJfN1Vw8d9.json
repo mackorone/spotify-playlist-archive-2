@@ -23281,6 +23281,24 @@
     },
     {
       "album": {
+        "name": "Megan Foxxx",
+        "url": "https://open.spotify.com/album/1ZhwamZSx3hkLBzvqBlJ9B"
+      },
+      "artists": [
+        {
+          "name": "Cyril Kamer",
+          "url": "https://open.spotify.com/artist/3J1MhhyXLJRNRZVrx11Lbf"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140400,
+      "name": "Megan Foxxx",
+      "url": "https://open.spotify.com/track/3TJxVOXtwo3OGOvDKgWNie"
+    },
+    {
+      "album": {
         "name": "LA PANTERA NEGRA",
         "url": "https://open.spotify.com/album/6NmYJszy5BaEm1WF4tJL7Z"
       },
@@ -27304,7 +27322,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 142121,
       "name": "Pa Mi",
       "url": "https://open.spotify.com/track/7rFE9rzLN7vwn76c0fLFsb"
@@ -27488,7 +27506,7 @@
       ],
       "date_added": "2025-01-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-04",
+      "date_removed": null,
       "duration_ms": 171733,
       "name": "Palillos y Panderos",
       "url": "https://open.spotify.com/track/57ND119bD1fI0pkxH8sH05"
@@ -37427,6 +37445,28 @@
     },
     {
       "album": {
+        "name": "COCOTEO FM",
+        "url": "https://open.spotify.com/album/6Q7jxz5s1WUeXRLdpQXCpQ"
+      },
+      "artists": [
+        {
+          "name": "SHARAPOVA",
+          "url": "https://open.spotify.com/artist/40rmPaz7KHZKzTVjOqiV62"
+        },
+        {
+          "name": "ENYGMA",
+          "url": "https://open.spotify.com/artist/0vEdDnCHvTLHs67T2Y0BXP"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162684,
+      "name": "TRAMBOLIKEO",
+      "url": "https://open.spotify.com/track/2lJ98b0Cm4KqveFYeYhw8b"
+    },
+    {
+      "album": {
         "name": "TRAMBOLIKEO",
         "url": "https://open.spotify.com/album/5vyzN4YUmTL7Mco9qrXeJO"
       },
@@ -37442,7 +37482,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 162684,
       "name": "TRAMBOLIKEO",
       "url": "https://open.spotify.com/track/30omZUTD5sPxn8JN1izOsj"
@@ -37670,7 +37710,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 202573,
       "name": "Tremendo Desastre",
       "url": "https://open.spotify.com/track/55iSVA6k6fDtFMK98XKy7w"

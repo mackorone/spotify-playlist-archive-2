@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2941,
+  "num_followers": 2944,
   "original_name": "This Is X-Ray Spex",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayHUgAAAAACzaNX3LAMCY9x22qJfNsY+",
+  "snapshot_id": "ayXJAAAAAADRAdw5bwJPYauW8OTTLDkF",
   "tracks": [
     {
       "added_at": null,
@@ -164,9 +164,9 @@
           "url": "https://open.spotify.com/artist/5BgWMOdEUJYdUBH3WXfMWt"
         }
       ],
-      "duration_ms": 202973,
-      "name": "Junk Food Junkie",
-      "url": "https://open.spotify.com/track/11ciu5NrdW7DMp4dezYlkF"
+      "duration_ms": 168933,
+      "name": "Party",
+      "url": "https://open.spotify.com/track/3AekeEt7Fn2erIUo1YoOQa"
     },
     {
       "added_at": null,
@@ -196,9 +196,9 @@
           "url": "https://open.spotify.com/artist/5BgWMOdEUJYdUBH3WXfMWt"
         }
       ],
-      "duration_ms": 168933,
-      "name": "Party",
-      "url": "https://open.spotify.com/track/3AekeEt7Fn2erIUo1YoOQa"
+      "duration_ms": 202973,
+      "name": "Junk Food Junkie",
+      "url": "https://open.spotify.com/track/11ciu5NrdW7DMp4dezYlkF"
     },
     {
       "added_at": null,

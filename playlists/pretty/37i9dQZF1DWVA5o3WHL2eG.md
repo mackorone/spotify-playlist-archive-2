@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 
 > Women at full volume! Cover: badmómzjay
 
-[Spotify](https://open.spotify.com/user/spotify) - 51,876 likes - 50 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 51,875 likes - 50 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,9 +14,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 4 | [Schnee Engel](https://open.spotify.com/track/0orTySS5mdbRIYBJ9AdexB) | [panicbaby](https://open.spotify.com/artist/2na7I8tiC5cQ1TxJlXlrRA), [Kayla Shyx](https://open.spotify.com/artist/37NnQM5PCvTKYI1MIWiNx8) | [Schnee Engel](https://open.spotify.com/album/7jDuKEsHfd4Xv7L5OnU9rW) | 2:16 |
 | 5 | [CRASHOUT FREESTYLE](https://open.spotify.com/track/0qNtlNWO173tjllF1Isilr) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:15 |
 | 6 | [Pause](https://open.spotify.com/track/6IM2LNtEfICxZrLrL8QKQX) | [Lilli](https://open.spotify.com/artist/0EdqMUSITvHwlyAc5SwPcK) | [Pause](https://open.spotify.com/album/74mhbiFIWl58S3erMjR3GP) | 2:23 |
-| 7 | [Lieben wir uns genug](https://open.spotify.com/track/565Xq4DJ5kXwzhL6dDov2J) | [LEA](https://open.spotify.com/artist/5Yo5iU2nf4H41waPl4ZnS1), [Zsá Zsá](https://open.spotify.com/artist/2tV5iP4TyDyLFU9WmfXMLZ) | [Lieben wir uns genug](https://open.spotify.com/album/3M1wsswjmMykyTiNrcjX0H) | 2:35 |
-| 8 | [Bitch \(feat\. Ikkimel\)](https://open.spotify.com/track/47SANiKPFr9ahY9rublsio) | [Katja Krasavice](https://open.spotify.com/artist/0lFLP59V4TY3XgnrkFIwxK), [Ikkimel](https://open.spotify.com/artist/0CzoJbqBbtBNLArLyAFDPn) | [Bitch \(feat\. Ikkimel\)](https://open.spotify.com/album/1pRTWtQ3KGQXFuzlI4oWrc) | 2:14 |
-| 9 | [Leiser](https://open.spotify.com/track/6GYEi9LziCOWOatIircFLS) | [LIYO](https://open.spotify.com/artist/4jBNboxETqKU5YBdRBfeQk) | [Leiser](https://open.spotify.com/album/70xvlvuhKUmzJoFxNjt0yY) | 3:00 |
+| 7 | [Bitch \(feat\. Ikkimel\)](https://open.spotify.com/track/47SANiKPFr9ahY9rublsio) | [Katja Krasavice](https://open.spotify.com/artist/0lFLP59V4TY3XgnrkFIwxK), [Ikkimel](https://open.spotify.com/artist/0CzoJbqBbtBNLArLyAFDPn) | [Bitch \(feat\. Ikkimel\)](https://open.spotify.com/album/1pRTWtQ3KGQXFuzlI4oWrc) | 2:14 |
+| 8 | [Leiser](https://open.spotify.com/track/6GYEi9LziCOWOatIircFLS) | [LIYO](https://open.spotify.com/artist/4jBNboxETqKU5YBdRBfeQk) | [Leiser](https://open.spotify.com/album/70xvlvuhKUmzJoFxNjt0yY) | 3:00 |
+| 9 | [Lieben wir uns genug](https://open.spotify.com/track/565Xq4DJ5kXwzhL6dDov2J) | [LEA](https://open.spotify.com/artist/5Yo5iU2nf4H41waPl4ZnS1), [Zsá Zsá](https://open.spotify.com/artist/2tV5iP4TyDyLFU9WmfXMLZ) | [Lieben wir uns genug](https://open.spotify.com/album/3M1wsswjmMykyTiNrcjX0H) | 2:35 |
 | 10 | [denkst du man liebt dich…](https://open.spotify.com/track/6jTmQNNyXOFeWGjuYuvjs9) | [VICKY](https://open.spotify.com/artist/7JJqR4GbZwWeUMkRGAk0Va) | [denkst du man liebt dich...](https://open.spotify.com/album/6NpGATeIdwLMHYxmZXWY7D) | 3:03 |
 | 11 | [Big World](https://open.spotify.com/track/6CBvZGRx0BGjCyWY2hKlcO) | [Nora En Pure](https://open.spotify.com/artist/24DO0PijjITGIEWsO8XaPs) | [Big World](https://open.spotify.com/album/4vceLCk3xXL8DTpdWrE3ss) | 3:24 |
 | 12 | [Luftkuss](https://open.spotify.com/track/2BiDON4uyW5VvPXJN5IOpZ) | [Ceren](https://open.spotify.com/artist/6sgeY4vovk7KfxVwiu2V9E) | [Luftkuss](https://open.spotify.com/album/2dAs0KawfQSD9DgNdjOCtO) | 1:53 |

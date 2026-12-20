@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT6MhXz0jw61.md) - [plain]
 
 > Chillout hip\-hop vibes\. Cover: J\. Cole
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,396,097 likes - 100 songs - 5 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,396,087 likes - 100 songs - 5 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT6MhXz0jw61.md) - [plain]
 | 15 | [Got Me Singing](https://open.spotify.com/track/2yknGupcGWT8OCEiF1j7Di) | [Larry June](https://open.spotify.com/artist/1grN0519h2zYqpRtYbDZAl), [Jake One](https://open.spotify.com/artist/3uKU7PMJ1n14NcZ131I6wd), [Monroe Flow](https://open.spotify.com/artist/3k1r4MyxGh3oVE906HXt9s) | [A Morning Walk](https://open.spotify.com/album/4foa4x6hJnnt4P7zX9hATm) | 3:23 |
 | 16 | [Anything You Want \(feat\. Muni Long & 6LACK\)](https://open.spotify.com/track/0qM19x73ZAYzJWiLmHZcIA) | [2 Chainz](https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp), [Muni Long](https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6), [6LACK](https://open.spotify.com/artist/4IVAbR2w4JJNJDDRFP3E83) | [Playaz Only Live Once](https://open.spotify.com/album/686Ifxn58wAfaKiXz1VEtr) | 3:16 |
 | 17 | [Worthy](https://open.spotify.com/track/2RwXDJrkEADmW4INHX29DF) | [Malz Monday](https://open.spotify.com/artist/3qIFdbarxYx2moJbhM1pLy) | [Worthy](https://open.spotify.com/album/3VaftrPhxYLYUyQqWwuVXo) | 2:24 |
-| 18 | [Popcorn & Chocolate](https://open.spotify.com/track/52zvmXdCYBGeIhoJwUKIX8) | [Wallo267](https://open.spotify.com/artist/4CDHyGh4gnewa65FSdKNG1) | [Popcorn & Chocolate](https://open.spotify.com/album/4TRJ4u24YDUVYkhUn6F5vo) | 2:38 |
+| 18 | [Popcorn & Chocolate](https://open.spotify.com/track/52zvmXdCYBGeIhoJwUKIX8) | [Wallo267](https://open.spotify.com/artist/4CDHyGh4gnewa65FSdKNG1) | [Popcorn & Chocolate](https://open.spotify.com/album/4TRJ4u24YDUVYkhUn6F5vo) | 2:35 |
 | 19 | [Get Ready](https://open.spotify.com/track/64aSNVyt0La1Z527pLPvu9) | [Busta Rhymes](https://open.spotify.com/artist/1YfEcTuGvBQ8xSD1f53UnK), [J Dilla](https://open.spotify.com/artist/0IVcLMMbm05VIjnzPkGCyp), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq) | [DILLAGENCE II \(DELUXE\)](https://open.spotify.com/album/6LA8vtCWAxyB7hkpGxTYGq) | 4:22 |
 | 20 | [Miss Thing](https://open.spotify.com/track/5P7inaogIQ2nU8CETcSHvr) | [Wynne](https://open.spotify.com/artist/3fhz0PcZrd3o3xB8APuoPX), [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Miss Thing](https://open.spotify.com/album/67wayTGw2oI3Bo0oZ3CYYh) | 3:19 |
 | 21 | [Get Like You](https://open.spotify.com/track/3JnWRfZr9hAx6togM06icV) | [Dear Silas](https://open.spotify.com/artist/4C6vnglzmsWszcdp5WaX6O), [Paul Wall](https://open.spotify.com/artist/0k7Xl1pqI3tu8sSEjo5oEg), [Cookie](https://open.spotify.com/artist/3lWaJCgIdzXSnfqrkzPOZU) | [Get Like You](https://open.spotify.com/album/6uq0uiGhA4TKWIPnk6AIev) | 6:42 |

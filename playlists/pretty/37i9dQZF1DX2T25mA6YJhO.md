@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2T25mA6YJhO.md) - [plain]
 
 > Súbete a la nueva ola del rock español\. Foto: Tiburona.
 
-[Spotify](https://open.spotify.com/user/spotify) - 37,166 likes - 100 songs - 5 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 37,181 likes - 100 songs - 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2T25mA6YJhO.md) - [plain]
 | 7 | [No te necesito para ser feliz](https://open.spotify.com/track/3X2sHFaJlakwX31ngq88d6) | [La Maravillosa Orquesta del Alcohol](https://open.spotify.com/artist/1vBn5Puz4mdZopZEHq1QDq), [Repion](https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24) | [No te necesito para ser feliz](https://open.spotify.com/album/2bXPANmjU7Hkse3hz5Csap) | 3:52 |
 | 8 | [Rayitos](https://open.spotify.com/track/5yvMkB23Ud87J2wBXDEsV6) | [Joaquín Fénix](https://open.spotify.com/artist/4nElXUxyGrDvNpZrbyU6Tg) | [Rayitos](https://open.spotify.com/album/6QPJpZ7eG9VvNVtuUmY13D) | 2:56 |
 | 9 | [Walking](https://open.spotify.com/track/3t7Mv4p7c4S7gXFxFJa7lp) | [Amygdala](https://open.spotify.com/artist/7BGTl5Swxc7pcXnSgqzSSM) | [Walking](https://open.spotify.com/album/7iXDXvjMc3IXvQhMnLVU0N) | 3:38 |
-| 10 | [Eso que te Vuela la Cabeza \- Versión Extendida](https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz) | [Amaral](https://open.spotify.com/artist/4OkeTQCk0fvX6VBYpOOxDi), [Repion](https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24) | [Eso que te Vuela la Cabeza \(Versión Extendida\)](https://open.spotify.com/album/2iGkMiSjzXzeVgg0p1cnQr) | 3:19 |
+| 10 | [Eso que te Vuela la Cabeza \(feat\. Repion\)](https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz) | [Amaral](https://open.spotify.com/artist/4OkeTQCk0fvX6VBYpOOxDi), [Repion](https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24) | [Eso que te Vuela la Cabeza \(feat\. Repion\)](https://open.spotify.com/album/2iGkMiSjzXzeVgg0p1cnQr) | 3:19 |
 | 11 | [Volvió la luz](https://open.spotify.com/track/3Jxhx8vnQ3PbCS73A5CBmx) | [Sanguijuelas del Guadiana](https://open.spotify.com/artist/1myJQ6hUJMP6cfvwSdjw01) | [Volvió la luz](https://open.spotify.com/album/30Rzf5Lf0UMLgK4UnNO3Pb) | 3:30 |
 | 12 | [OBAMA HOPE](https://open.spotify.com/track/2ACymUqk6vRhU7mCcn6Buj) | [Las Petunias](https://open.spotify.com/artist/5ahvDss0AH60cd2AWqoU1r) | [OBAMA HOPE](https://open.spotify.com/album/4bERb7aZ57jfqv5Z4HWnuV) | 3:54 |
 | 13 | [Cuando vas borracho](https://open.spotify.com/track/1sHFuT4PfoamN3buNNH1JJ) | [Cabo Ventura](https://open.spotify.com/artist/5YWx6f5YHavV3E98NKzNP9) | [Cuando vas borracho](https://open.spotify.com/album/4XXEfyd3DhEHElYbO06afB) | 2:19 |

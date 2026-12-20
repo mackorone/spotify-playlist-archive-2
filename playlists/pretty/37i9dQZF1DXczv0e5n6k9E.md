@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 
 > Η ελληνική ραπ σκηνή στα καλύτερά της\. Εξώφυλλο: Ivan Greko
 
-[Spotify](https://open.spotify.com/user/spotify) - 73,692 likes - 60 songs - 2 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 73,687 likes - 60 songs - 2 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 | 7 | [Do The Dance](https://open.spotify.com/track/44bdfnAH054AdyKkiR6dmX) | [Lil Koni](https://open.spotify.com/artist/4md2OwykkDpAVx2keVXBBV), [Echo](https://open.spotify.com/artist/0JfrxGQOdnHYZWBAtzPezD), [Yama](https://open.spotify.com/artist/5PmSkZlPqZxUzN0pdSnL5J) | [IKONIK DELUXE](https://open.spotify.com/album/3uz3BpqikHHkC08UrgMgBM) | 2:12 |
 | 8 | [MASHALLAH](https://open.spotify.com/track/6APmdxSkn82DfxYPVppLNO) | [TOQUEL](https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG), [FLY LO](https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu), [Beyond](https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP) | [ILEGAL II](https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv) | 2:46 |
 | 9 | [Babygirl](https://open.spotify.com/track/0Q8ZvN0AXtpYarDhs2XBS8) | [Thug Slime](https://open.spotify.com/artist/2CeSpJpSDU42CUgPdGfyo0) | [Babygirl](https://open.spotify.com/album/3URKXUv18WfIVZIIPLPnut) | 2:55 |
-| 10 | [KAKO DUO](https://open.spotify.com/track/3e4kpfR9sIvBcObRA4bIke) | [Ivan Greko](https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV), [Light](https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2) | [KAKO DUO](https://open.spotify.com/album/1f9Yk4F8aH1ahhhYGSgjqL) | 2:06 |
+| 10 | [KAKO DUO](https://open.spotify.com/track/3e4kpfR9sIvBcObRA4bIke) | [Ivan Greko](https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV), [Light](https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2), [Destiny](https://open.spotify.com/artist/00EuEpMzi9sEgwVRxuPBky) | [KAKO DUO](https://open.spotify.com/album/1f9Yk4F8aH1ahhhYGSgjqL) | 2:06 |
 | 11 | [ME THELEIS](https://open.spotify.com/track/4ix53i2aa11Oh5rbHuKjBq) | [Yolte](https://open.spotify.com/artist/41Pv6UAIHbAoaWNKRTdENm) | [O ENAS](https://open.spotify.com/album/6ix1kEPFykT7m5HiK8TheL) | 2:19 |
 | 12 | [ROULETA](https://open.spotify.com/track/5fEY2nFjY7JRAWJaDzAwFf) | [Trannos](https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc), [Don One](https://open.spotify.com/artist/0MRhqkUwgMcuTfBXGnvzTL) | [BECAUSE I ALWAYS WIN](https://open.spotify.com/album/1D6qHLfNLt4ouUkdsXGNWz) | 2:21 |
 | 13 | [504](https://open.spotify.com/track/3DiXtko8M1bUC6w495eLa6) | [RICTA](https://open.spotify.com/artist/4YiKEuOS5GwMujJMkIPGFN), [Yanek](https://open.spotify.com/artist/3qQbT0KRi9n6xs3dAd8hz5) | [504](https://open.spotify.com/album/33khzJoAup2dE5M6eko1JD) | 3:18 |

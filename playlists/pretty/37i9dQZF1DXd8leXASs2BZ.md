@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8leXASs2BZ.md) - [plain]
 
 > Spotifyが注目する、J\-Hip Hopの「その先」を担うフレッシュなアーティスト。Cover: Joe Cupertino
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,125 likes - 121 songs - 5 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,130 likes - 121 songs - 5 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8leXASs2BZ.md) - [plain]
 | 19 | [本音](https://open.spotify.com/track/6SV9rLnYlcNg3m2t2GZEIv) | [PM Kenobi](https://open.spotify.com/artist/4UKQgh3XTopmXatJChUMHL) | [一生懸命](https://open.spotify.com/album/7DQ5QL8fcA5gpFCXTYIglR) | 4:04 |
 | 20 | [Tooth](https://open.spotify.com/track/1P6zdaFtdCellkFG0ET1KC) | [TAKEKO420](https://open.spotify.com/artist/2FtjPnppfeem0hu0wteHr0), [ShowyRENZO](https://open.spotify.com/artist/1MLMBTcgBXus7IgbvLaoP4) | [Tooth](https://open.spotify.com/album/1WlaZmYm9Yiw2hUnvT88ao) | 2:19 |
 | 21 | [Uuuuu](https://open.spotify.com/track/1hMHPxtpWYyuO1yblytKWu) | [BABYWOODROSE](https://open.spotify.com/artist/1XzfqpnX0VAcE77JE21mPB) | [Uuuuu](https://open.spotify.com/album/19pnDVauS42FKEc86k0LVV) | 2:20 |
-| 22 | [BLACK LOUIS VUITTON](https://open.spotify.com/track/576HWi4u2Hk4QsE6Ie8Jvx) | [Jahxncho](https://open.spotify.com/artist/1xF8q5zFMA0Hz5RSjciswQ), [VLOT](https://open.spotify.com/artist/1mQAemXF3MwXgxBRNDFnwn) | [FLY](https://open.spotify.com/album/5t9dClItO8cn2Uj4spWrwk) | 2:24 |
+| 22 | [BLACK LOUIS VUITTON](https://open.spotify.com/track/576HWi4u2Hk4QsE6Ie8Jvx) | [Jahxncho](https://open.spotify.com/artist/1xF8q5zFMA0Hz5RSjciswQ), [VLOT](https://open.spotify.com/artist/5I9DSyEXlMP12Qw59gshyk) | [FLY](https://open.spotify.com/album/5t9dClItO8cn2Uj4spWrwk) | 2:24 |
 | 23 | [Late At Night](https://open.spotify.com/track/0cEijN6tIhSAKTOM8PKWVX) | [Tepa Roucci](https://open.spotify.com/artist/6bvWel7yJaCrCjx6PkJwTz) | [Late At Night](https://open.spotify.com/album/2JSYSjtiuKhOO9r6tudgvT) | 2:57 |
 | 24 | [KAIDAN](https://open.spotify.com/track/7moZauS3uKlEBVonCQ1frD) | [Young Blood](https://open.spotify.com/artist/1zqTZsgRDbKdplyBQ6Qxsg) | [KAIDAN](https://open.spotify.com/album/5rAsn5WItDTpGvxL3sjzEE) | 1:55 |
 | 25 | [Mayonaka Contigo \(feat\. Kaneee\)](https://open.spotify.com/track/1h9O8VVOqR4DOpsDveuCkf) | [thepini](https://open.spotify.com/artist/2SX09mehDolXzvV3Sr3FfN), [Kaneee](https://open.spotify.com/artist/0W87Hy5tKKzDfphqAfbf09) | [Eterno but two cities](https://open.spotify.com/album/21OogUsiIRsfZUBtizDK6d) | 3:21 |

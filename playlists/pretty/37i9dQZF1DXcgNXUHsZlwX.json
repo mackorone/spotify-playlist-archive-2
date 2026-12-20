@@ -1,6 +1,6 @@
 {
   "description": "De la douceur pour accompagner votre journ\u00e9e. \ud83c\udf41",
-  "num_followers": 144462,
+  "num_followers": 144461,
   "original_name": "Caf\u00e9 montr\u00e9alais",
   "owner": {
     "name": "Spotify",
@@ -143,10 +143,6 @@
         "url": "https://open.spotify.com/album/4NpKVFxfcEL6szq3o252sw"
       },
       "artists": [
-        {
-          "name": "Justine Charland",
-          "url": "https://open.spotify.com/artist/2eFClG8KNzKXvxEPwxUjNf"
-        },
         {
           "name": "JJJu",
           "url": "https://open.spotify.com/artist/6GAgLKKBqpSrgyCYb9wB1q"
@@ -611,18 +607,18 @@
     {
       "added_at": "2026-12-18 05:02:12",
       "album": {
-        "name": "ulysse",
-        "url": "https://open.spotify.com/album/5GetJfVIdvTUJt7lgGYnpt"
+        "name": "how about you",
+        "url": "https://open.spotify.com/album/0LKNZWKYoMpgkyEhxUVxWl"
       },
       "artists": [
         {
-          "name": "Jean-Michel Blais",
-          "url": "https://open.spotify.com/artist/2uHlq6ERoXk8dqRZmq2OEr"
+          "name": "dee holt",
+          "url": "https://open.spotify.com/artist/4PGmuxahHxpeLAGrR6ygKL"
         }
       ],
-      "duration_ms": 195980,
-      "name": "ulysse",
-      "url": "https://open.spotify.com/track/2eDUDLy9PtmrawkrIIOxvM"
+      "duration_ms": 168484,
+      "name": "how about you",
+      "url": "https://open.spotify.com/track/4fT8g8gOjuESajNpgHESDU"
     },
     {
       "added_at": "2026-12-18 05:02:12",
@@ -643,18 +639,18 @@
     {
       "added_at": "2026-12-18 05:02:12",
       "album": {
-        "name": "how about you",
-        "url": "https://open.spotify.com/album/0LKNZWKYoMpgkyEhxUVxWl"
+        "name": "ulysse",
+        "url": "https://open.spotify.com/album/5GetJfVIdvTUJt7lgGYnpt"
       },
       "artists": [
         {
-          "name": "dee holt",
-          "url": "https://open.spotify.com/artist/4PGmuxahHxpeLAGrR6ygKL"
+          "name": "Jean-Michel Blais",
+          "url": "https://open.spotify.com/artist/2uHlq6ERoXk8dqRZmq2OEr"
         }
       ],
-      "duration_ms": 168484,
-      "name": "how about you",
-      "url": "https://open.spotify.com/track/4fT8g8gOjuESajNpgHESDU"
+      "duration_ms": 195980,
+      "name": "ulysse",
+      "url": "https://open.spotify.com/track/2eDUDLy9PtmrawkrIIOxvM"
     },
     {
       "added_at": "2026-12-18 05:02:12",
@@ -691,22 +687,6 @@
     {
       "added_at": "2026-12-18 05:02:12",
       "album": {
-        "name": "A Week in Nashville",
-        "url": "https://open.spotify.com/album/2fAW7oQpHAHNg31yVgMWg1"
-      },
-      "artists": [
-        {
-          "name": "Charlotte Cardin",
-          "url": "https://open.spotify.com/artist/1G0YV9WooUBjrwDq0Q7EFK"
-        }
-      ],
-      "duration_ms": 199909,
-      "name": "Did Life Work Out for You?",
-      "url": "https://open.spotify.com/track/16pDdqp376bpBsBFAZqb0R"
-    },
-    {
-      "added_at": "2026-12-18 05:02:12",
-      "album": {
         "name": "Snowbird",
         "url": "https://open.spotify.com/album/5vtftVsDSsN7vyuK4hICyq"
       },
@@ -723,18 +703,18 @@
     {
       "added_at": "2026-12-18 05:02:12",
       "album": {
-        "name": "Loose Ends",
-        "url": "https://open.spotify.com/album/2i4biYAqbgxIzrUOk0CB46"
+        "name": "A Week in Nashville",
+        "url": "https://open.spotify.com/album/2fAW7oQpHAHNg31yVgMWg1"
       },
       "artists": [
         {
-          "name": "Half Moon Run",
-          "url": "https://open.spotify.com/artist/3ceQN2NVlLg1hgTzljDE4n"
+          "name": "Charlotte Cardin",
+          "url": "https://open.spotify.com/artist/1G0YV9WooUBjrwDq0Q7EFK"
         }
       ],
-      "duration_ms": 181448,
-      "name": "Loose Ends",
-      "url": "https://open.spotify.com/track/7vYDu6ViTuxBIE88LjyfEk"
+      "duration_ms": 199909,
+      "name": "Did Life Work Out for You?",
+      "url": "https://open.spotify.com/track/16pDdqp376bpBsBFAZqb0R"
     },
     {
       "added_at": "2026-12-18 05:02:12",
@@ -755,6 +735,22 @@
       "duration_ms": 159039,
       "name": "minable",
       "url": "https://open.spotify.com/track/5Tkf1sFqEqImeV6ETYPXMV"
+    },
+    {
+      "added_at": "2026-12-18 05:02:12",
+      "album": {
+        "name": "Loose Ends",
+        "url": "https://open.spotify.com/album/2i4biYAqbgxIzrUOk0CB46"
+      },
+      "artists": [
+        {
+          "name": "Half Moon Run",
+          "url": "https://open.spotify.com/artist/3ceQN2NVlLg1hgTzljDE4n"
+        }
+      ],
+      "duration_ms": 181448,
+      "name": "Loose Ends",
+      "url": "https://open.spotify.com/track/7vYDu6ViTuxBIE88LjyfEk"
     },
     {
       "added_at": "2026-12-18 05:02:12",
@@ -891,22 +887,18 @@
     {
       "added_at": "2026-12-18 05:02:12",
       "album": {
-        "name": "Bridge Back to Me (Acoustic)",
-        "url": "https://open.spotify.com/album/0TVdCyrVFP1Iyu8n7od5u4"
+        "name": "Passer l'hiver",
+        "url": "https://open.spotify.com/album/0kPm4Ra8PSC6XNZHJzQxqs"
       },
       "artists": [
         {
-          "name": "Al Nicol",
-          "url": "https://open.spotify.com/artist/7MlkcMZ5n9BgU5wNgYcNvu"
-        },
-        {
-          "name": "Benedikt MacIsaac",
-          "url": "https://open.spotify.com/artist/6qD9LwEvJDCeiLJUHxRMnA"
+          "name": "Luan Larobina",
+          "url": "https://open.spotify.com/artist/37q74NMKjVZ4fwH0OZhk6h"
         }
       ],
-      "duration_ms": 166506,
-      "name": "Bridge Back to Me - Acoustic",
-      "url": "https://open.spotify.com/track/7hCgoPQ1R2A1vUYNPeqBzJ"
+      "duration_ms": 221820,
+      "name": "Passer l'hiver",
+      "url": "https://open.spotify.com/track/6OGeOCv594hNDCH55j1c16"
     },
     {
       "added_at": "2026-12-18 05:02:12",
@@ -927,18 +919,22 @@
     {
       "added_at": "2026-12-18 05:02:12",
       "album": {
-        "name": "Passer l'hiver",
-        "url": "https://open.spotify.com/album/0kPm4Ra8PSC6XNZHJzQxqs"
+        "name": "Bridge Back to Me (Acoustic)",
+        "url": "https://open.spotify.com/album/0TVdCyrVFP1Iyu8n7od5u4"
       },
       "artists": [
         {
-          "name": "Luan Larobina",
-          "url": "https://open.spotify.com/artist/37q74NMKjVZ4fwH0OZhk6h"
+          "name": "Al Nicol",
+          "url": "https://open.spotify.com/artist/7MlkcMZ5n9BgU5wNgYcNvu"
+        },
+        {
+          "name": "Benedikt MacIsaac",
+          "url": "https://open.spotify.com/artist/6qD9LwEvJDCeiLJUHxRMnA"
         }
       ],
-      "duration_ms": 221820,
-      "name": "Passer l'hiver",
-      "url": "https://open.spotify.com/track/6OGeOCv594hNDCH55j1c16"
+      "duration_ms": 166506,
+      "name": "Bridge Back to Me - Acoustic",
+      "url": "https://open.spotify.com/track/7hCgoPQ1R2A1vUYNPeqBzJ"
     },
     {
       "added_at": "2026-12-18 05:02:12",
@@ -1431,6 +1427,22 @@
     {
       "added_at": "2026-12-18 05:02:12",
       "album": {
+        "name": "AVALANCHE (n.f.)",
+        "url": "https://open.spotify.com/album/4MQDLiKQEN9d9Nojx2hBXb"
+      },
+      "artists": [
+        {
+          "name": "Ariane Roy",
+          "url": "https://open.spotify.com/artist/1MDlZmN8IgqV4AYZChlWPM"
+        }
+      ],
+      "duration_ms": 188516,
+      "name": "Tu pars",
+      "url": "https://open.spotify.com/track/0UZKY6BwwDUTtDxHDYY9dC"
+    },
+    {
+      "added_at": "2026-12-18 05:02:12",
+      "album": {
         "name": "Fantasy Prologue",
         "url": "https://open.spotify.com/album/4e6CxjLswiuoTkqMAPP7gL"
       },
@@ -1447,18 +1459,18 @@
     {
       "added_at": "2026-12-18 05:02:12",
       "album": {
-        "name": "AVALANCHE (n.f.)",
-        "url": "https://open.spotify.com/album/4MQDLiKQEN9d9Nojx2hBXb"
+        "name": "L'\u00e9trange pays",
+        "url": "https://open.spotify.com/album/13hzRu1yUCald5cfl6xtsp"
       },
       "artists": [
         {
-          "name": "Ariane Roy",
-          "url": "https://open.spotify.com/artist/1MDlZmN8IgqV4AYZChlWPM"
+          "name": "Jean Leloup",
+          "url": "https://open.spotify.com/artist/4wxSKb9ur3AbGRCv81xFAd"
         }
       ],
-      "duration_ms": 188516,
-      "name": "Tu pars",
-      "url": "https://open.spotify.com/track/0UZKY6BwwDUTtDxHDYY9dC"
+      "duration_ms": 200706,
+      "name": "Passe ton chemin",
+      "url": "https://open.spotify.com/track/6wKUnfSAJRQagiCuvNgMbB"
     },
     {
       "added_at": "2026-12-18 05:02:12",
@@ -1479,22 +1491,6 @@
       "duration_ms": 193493,
       "name": "Si les bateaux",
       "url": "https://open.spotify.com/track/6NSZLL51gW99UML3gcSiog"
-    },
-    {
-      "added_at": "2026-12-18 05:02:12",
-      "album": {
-        "name": "L'\u00e9trange pays",
-        "url": "https://open.spotify.com/album/13hzRu1yUCald5cfl6xtsp"
-      },
-      "artists": [
-        {
-          "name": "Jean Leloup",
-          "url": "https://open.spotify.com/artist/4wxSKb9ur3AbGRCv81xFAd"
-        }
-      ],
-      "duration_ms": 200706,
-      "name": "Passe ton chemin",
-      "url": "https://open.spotify.com/track/6wKUnfSAJRQagiCuvNgMbB"
     },
     {
       "added_at": "2026-12-18 05:02:12",
@@ -1567,18 +1563,18 @@
     {
       "added_at": "2026-12-18 05:02:12",
       "album": {
-        "name": "Exit",
-        "url": "https://open.spotify.com/album/69WcaVxBfsOULZYJpX4fVI"
+        "name": "Une Version Am\u00e9lior\u00e9e De La Tristesse",
+        "url": "https://open.spotify.com/album/6LEzxNkoWFGGDEOErpG8jr"
       },
       "artists": [
         {
-          "name": "sunniva",
-          "url": "https://open.spotify.com/artist/4yRxs98NWc2ZkVBzSapuU2"
+          "name": "Peter Peter",
+          "url": "https://open.spotify.com/artist/52NQGJWKvdWMbKxThs2fNC"
         }
       ],
-      "duration_ms": 132370,
-      "name": "Exit",
-      "url": "https://open.spotify.com/track/6VkIn85vLcKt68HNSjzgFb"
+      "duration_ms": 235910,
+      "name": "Une version am\u00e9lior\u00e9e de la tristesse",
+      "url": "https://open.spotify.com/track/3QpRq1JRHYn4T07ifdtP0S"
     },
     {
       "added_at": "2026-12-18 05:02:12",
@@ -1599,38 +1595,6 @@
     {
       "added_at": "2026-12-18 05:02:12",
       "album": {
-        "name": "Grief",
-        "url": "https://open.spotify.com/album/550I7qG07HwCBmMWrdd0EJ"
-      },
-      "artists": [
-        {
-          "name": "Montreal Chill Panic",
-          "url": "https://open.spotify.com/artist/4m5IRea4VkknvXaL8vQBBQ"
-        }
-      ],
-      "duration_ms": 208000,
-      "name": "Fading Signals",
-      "url": "https://open.spotify.com/track/4JFRps7Ca8SUWdus3Udf8k"
-    },
-    {
-      "added_at": "2026-12-18 05:02:12",
-      "album": {
-        "name": "Une Version Am\u00e9lior\u00e9e De La Tristesse",
-        "url": "https://open.spotify.com/album/6LEzxNkoWFGGDEOErpG8jr"
-      },
-      "artists": [
-        {
-          "name": "Peter Peter",
-          "url": "https://open.spotify.com/artist/52NQGJWKvdWMbKxThs2fNC"
-        }
-      ],
-      "duration_ms": 235910,
-      "name": "Une version am\u00e9lior\u00e9e de la tristesse",
-      "url": "https://open.spotify.com/track/3QpRq1JRHYn4T07ifdtP0S"
-    },
-    {
-      "added_at": "2026-12-18 05:02:12",
-      "album": {
         "name": "Et on pleurera ensemble",
         "url": "https://open.spotify.com/album/1xS5iWIeXKgWqNfWX1x7CM"
       },
@@ -1643,6 +1607,38 @@
       "duration_ms": 191280,
       "name": "Le vent se l\u00e8ve",
       "url": "https://open.spotify.com/track/3xXFfmiWrbSpOfOb4AnTPM"
+    },
+    {
+      "added_at": "2026-12-18 05:02:12",
+      "album": {
+        "name": "Exit",
+        "url": "https://open.spotify.com/album/69WcaVxBfsOULZYJpX4fVI"
+      },
+      "artists": [
+        {
+          "name": "sunniva",
+          "url": "https://open.spotify.com/artist/4yRxs98NWc2ZkVBzSapuU2"
+        }
+      ],
+      "duration_ms": 132370,
+      "name": "Exit",
+      "url": "https://open.spotify.com/track/6VkIn85vLcKt68HNSjzgFb"
+    },
+    {
+      "added_at": "2026-12-18 05:02:12",
+      "album": {
+        "name": "Grief",
+        "url": "https://open.spotify.com/album/550I7qG07HwCBmMWrdd0EJ"
+      },
+      "artists": [
+        {
+          "name": "Montreal Chill Panic",
+          "url": "https://open.spotify.com/artist/4m5IRea4VkknvXaL8vQBBQ"
+        }
+      ],
+      "duration_ms": 208000,
+      "name": "Fading Signals",
+      "url": "https://open.spotify.com/track/4JFRps7Ca8SUWdus3Udf8k"
     },
     {
       "added_at": "2026-12-18 05:02:12",

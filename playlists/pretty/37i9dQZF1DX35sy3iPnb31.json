@@ -1,6 +1,6 @@
 {
   "description": "The best Canadian songs of the year, handpicked by Spotify Canada editors. Cover: Angine de Poitrine",
-  "num_followers": 3803,
+  "num_followers": 3839,
   "original_name": "Editors' Picks: Best Canadian Songs of 2026",
   "owner": {
     "name": "Spotify",
@@ -627,22 +627,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "\"forever\"",
-        "url": "https://open.spotify.com/album/03GwlzAfUKRGtr1jI8mSVK"
-      },
-      "artists": [
-        {
-          "name": "Alicia Moffet",
-          "url": "https://open.spotify.com/artist/5ph9A8j6xyDlLNZTqYgNV1"
-        }
-      ],
-      "duration_ms": 210263,
-      "name": "\"forever\"",
-      "url": "https://open.spotify.com/track/4gjGFK3zf2I3Rq6topLZQW"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Mademoiselle",
         "url": "https://open.spotify.com/album/5OCHnxfcb5Rgi3SmDsZJEJ"
       },
@@ -655,6 +639,22 @@
       "duration_ms": 197435,
       "name": "Mademoiselle",
       "url": "https://open.spotify.com/track/6l6bh1BetpFBtKZRhNIN2v"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "\"forever\"",
+        "url": "https://open.spotify.com/album/03GwlzAfUKRGtr1jI8mSVK"
+      },
+      "artists": [
+        {
+          "name": "Alicia Moffet",
+          "url": "https://open.spotify.com/artist/5ph9A8j6xyDlLNZTqYgNV1"
+        }
+      ],
+      "duration_ms": 210263,
+      "name": "\"forever\"",
+      "url": "https://open.spotify.com/track/4gjGFK3zf2I3Rq6topLZQW"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -787,22 +787,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Greyhound",
-        "url": "https://open.spotify.com/album/1o5qIyhha8idsRxsDtadeP"
-      },
-      "artists": [
-        {
-          "name": "Katie Tupper",
-          "url": "https://open.spotify.com/artist/4uReB9HwMdEgwDXredJoVW"
-        }
-      ],
-      "duration_ms": 211669,
-      "name": "Disappear",
-      "url": "https://open.spotify.com/track/7ecFrdTfBsazcrZwE3iluC"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "PRAY FOR ME",
         "url": "https://open.spotify.com/album/3yZEEszzCOqgfBvehBC2Zs"
       },
@@ -815,6 +799,22 @@
       "duration_ms": 195687,
       "name": "96 Camry",
       "url": "https://open.spotify.com/track/6a40yy8ldfwr4YbO7DkfbF"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Greyhound",
+        "url": "https://open.spotify.com/album/1o5qIyhha8idsRxsDtadeP"
+      },
+      "artists": [
+        {
+          "name": "Katie Tupper",
+          "url": "https://open.spotify.com/artist/4uReB9HwMdEgwDXredJoVW"
+        }
+      ],
+      "duration_ms": 211669,
+      "name": "Disappear",
+      "url": "https://open.spotify.com/track/7ecFrdTfBsazcrZwE3iluC"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -939,22 +939,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "In search of ocean",
-        "url": "https://open.spotify.com/album/6AUU4IBSYYS4Sx2TcY8tJd"
-      },
-      "artists": [
-        {
-          "name": "Natek",
-          "url": "https://open.spotify.com/artist/7fkpO0QrLpyYAhCr7jKpSh"
-        }
-      ],
-      "duration_ms": 225019,
-      "name": "Chokehold",
-      "url": "https://open.spotify.com/track/7jQxbk2thKFe0PzgjKLE2J"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Romanticize The Dive",
         "url": "https://open.spotify.com/album/75oefoG5Cn2MbBc32uNPnu"
       },
@@ -967,6 +951,22 @@
       "duration_ms": 264586,
       "name": "Time Is A Bomb",
       "url": "https://open.spotify.com/track/2hrTEv28VPdDPnwbFMokyz"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "In search of ocean",
+        "url": "https://open.spotify.com/album/6AUU4IBSYYS4Sx2TcY8tJd"
+      },
+      "artists": [
+        {
+          "name": "Natek",
+          "url": "https://open.spotify.com/artist/7fkpO0QrLpyYAhCr7jKpSh"
+        }
+      ],
+      "duration_ms": 225019,
+      "name": "Chokehold",
+      "url": "https://open.spotify.com/track/7jQxbk2thKFe0PzgjKLE2J"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1063,22 +1063,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "the afterparty",
-        "url": "https://open.spotify.com/album/3pLr1vkqIbe2SXdWEhpiaN"
-      },
-      "artists": [
-        {
-          "name": "Andy Shauf",
-          "url": "https://open.spotify.com/artist/5mFKYdmiYwNJTDtSzgFyQx"
-        }
-      ],
-      "duration_ms": 171219,
-      "name": "losing",
-      "url": "https://open.spotify.com/track/68HOXJC0DollthoJOWk73S"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Under the Same Sky",
         "url": "https://open.spotify.com/album/0rXmFmuQm7cbb2NuPHF8lS"
       },
@@ -1091,6 +1075,22 @@
       "duration_ms": 161525,
       "name": "You Found Her",
       "url": "https://open.spotify.com/track/5JSyd3ormliZCoveePc63H"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "the afterparty",
+        "url": "https://open.spotify.com/album/3pLr1vkqIbe2SXdWEhpiaN"
+      },
+      "artists": [
+        {
+          "name": "Andy Shauf",
+          "url": "https://open.spotify.com/artist/5mFKYdmiYwNJTDtSzgFyQx"
+        }
+      ],
+      "duration_ms": 171219,
+      "name": "losing",
+      "url": "https://open.spotify.com/track/68HOXJC0DollthoJOWk73S"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1279,22 +1279,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "A Sign In The Weather",
-        "url": "https://open.spotify.com/album/17nzheejzWjrbPH3DjOcmz"
-      },
-      "artists": [
-        {
-          "name": "Bella White",
-          "url": "https://open.spotify.com/artist/7Bk7ojRJfkv48w69JNF66V"
-        }
-      ],
-      "duration_ms": 236739,
-      "name": "Pink Living Room",
-      "url": "https://open.spotify.com/track/7yukQFalWNEmAKe8X8Rkwo"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Unstoppable",
         "url": "https://open.spotify.com/album/0QkTFRB3Osbp0u1zfHcMY9"
       },
@@ -1307,6 +1291,22 @@
       "duration_ms": 235088,
       "name": "Not So Sweet",
       "url": "https://open.spotify.com/track/66vJAQwClGJXQsBzRUYPKE"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "A Sign In The Weather",
+        "url": "https://open.spotify.com/album/17nzheejzWjrbPH3DjOcmz"
+      },
+      "artists": [
+        {
+          "name": "Bella White",
+          "url": "https://open.spotify.com/artist/7Bk7ojRJfkv48w69JNF66V"
+        }
+      ],
+      "duration_ms": 236739,
+      "name": "Pink Living Room",
+      "url": "https://open.spotify.com/track/7yukQFalWNEmAKe8X8Rkwo"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1639,22 +1639,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "DON'T DISTURB THE GROOVE: AFROSOUL (DELUXE)",
-        "url": "https://open.spotify.com/album/6qVzB5GJrWScu2kZUkfVwn"
-      },
-      "artists": [
-        {
-          "name": "THEHONESTGUY",
-          "url": "https://open.spotify.com/artist/5Pqfj0BtkBBdvxrAhfOdIt"
-        }
-      ],
-      "duration_ms": 202010,
-      "name": "WAHALA RIDDIM",
-      "url": "https://open.spotify.com/track/7iWZZV4s3dbmvCrA01s8JT"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Hershey Kiss",
         "url": "https://open.spotify.com/album/4VxBxBwI53yqjCXJVwrfFI"
       },
@@ -1671,6 +1655,22 @@
       "duration_ms": 128640,
       "name": "Hershey Kiss",
       "url": "https://open.spotify.com/track/35FdQMOqXsK23qBA4c9nJg"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "DON'T DISTURB THE GROOVE: AFROSOUL (DELUXE)",
+        "url": "https://open.spotify.com/album/6qVzB5GJrWScu2kZUkfVwn"
+      },
+      "artists": [
+        {
+          "name": "THEHONESTGUY",
+          "url": "https://open.spotify.com/artist/5Pqfj0BtkBBdvxrAhfOdIt"
+        }
+      ],
+      "duration_ms": 202010,
+      "name": "WAHALA RIDDIM",
+      "url": "https://open.spotify.com/track/7iWZZV4s3dbmvCrA01s8JT"
     },
     {
       "added_at": "2026-12-02 12:18:43",

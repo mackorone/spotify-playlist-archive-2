@@ -1,6 +1,6 @@
 {
   "description": "Nousussa olevat hitit. \ud83c\udf2a\ufe0f ",
-  "num_followers": 59004,
+  "num_followers": 58998,
   "original_name": "Nousussa",
   "owner": {
     "name": "Spotify",
@@ -479,6 +479,22 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
+        "name": "Spotlight",
+        "url": "https://open.spotify.com/album/6VwTeoRtfBmQttXOKaSEUq"
+      },
+      "artists": [
+        {
+          "name": "Lage",
+          "url": "https://open.spotify.com/artist/7zakYXqhliziu6I44dJa9c"
+        }
+      ],
+      "duration_ms": 158833,
+      "name": "Spotlight",
+      "url": "https://open.spotify.com/track/3ZJD0WtycqCumq58Lrpdiu"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
         "name": "Is It Time?",
         "url": "https://open.spotify.com/album/7tQZYNAQfx2FE1vuVtsymB"
       },
@@ -495,22 +511,6 @@
       "duration_ms": 149095,
       "name": "Is It Time?",
       "url": "https://open.spotify.com/track/3C0PGpoJoWbSu7RRmcTBWi"
-    },
-    {
-      "added_at": "2026-12-17 22:00:05",
-      "album": {
-        "name": "Ne varotti sust",
-        "url": "https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK"
-      },
-      "artists": [
-        {
-          "name": "jambo",
-          "url": "https://open.spotify.com/artist/1fy2OEMI7TX9ayBKxErHK0"
-        }
-      ],
-      "duration_ms": 177194,
-      "name": "Ne varotti sust",
-      "url": "https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF"
     },
     {
       "added_at": "2026-12-17 22:00:05",
@@ -535,18 +535,18 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "Spotlight",
-        "url": "https://open.spotify.com/album/6VwTeoRtfBmQttXOKaSEUq"
+        "name": "Ne varotti sust",
+        "url": "https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK"
       },
       "artists": [
         {
-          "name": "Lage",
-          "url": "https://open.spotify.com/artist/7zakYXqhliziu6I44dJa9c"
+          "name": "jambo",
+          "url": "https://open.spotify.com/artist/1fy2OEMI7TX9ayBKxErHK0"
         }
       ],
-      "duration_ms": 158833,
-      "name": "Spotlight",
-      "url": "https://open.spotify.com/track/3ZJD0WtycqCumq58Lrpdiu"
+      "duration_ms": 177194,
+      "name": "Ne varotti sust",
+      "url": "https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF"
     },
     {
       "added_at": "2026-12-17 22:00:05",
@@ -619,22 +619,6 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "Lapsuudensankari",
-        "url": "https://open.spotify.com/album/3cLY8rCIQiFvmHnOqEZIGn"
-      },
-      "artists": [
-        {
-          "name": "KAUKUA",
-          "url": "https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ"
-        }
-      ],
-      "duration_ms": 155523,
-      "name": "Lapsuudensankari",
-      "url": "https://open.spotify.com/track/16KLqW6EqlPiGliBO1IdfY"
-    },
-    {
-      "added_at": "2026-12-17 22:00:05",
-      "album": {
         "name": "BRATZIT",
         "url": "https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC"
       },
@@ -655,22 +639,18 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "Ei rakastuta ikin\u00e4",
-        "url": "https://open.spotify.com/album/4PPaurLOAgdSJY08vbRQgn"
+        "name": "Lapsuudensankari",
+        "url": "https://open.spotify.com/album/3cLY8rCIQiFvmHnOqEZIGn"
       },
       "artists": [
         {
-          "name": "Diya",
-          "url": "https://open.spotify.com/artist/7aVx10WNIKLScTvZm7oNk5"
-        },
-        {
-          "name": "Ella Herold",
-          "url": "https://open.spotify.com/artist/7sokmrbjchlLzeqcOrX9aM"
+          "name": "KAUKUA",
+          "url": "https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ"
         }
       ],
-      "duration_ms": 174416,
-      "name": "Ei rakastuta ikin\u00e4",
-      "url": "https://open.spotify.com/track/2dTtoCWrVhb8qDXcbavZ7J"
+      "duration_ms": 155523,
+      "name": "Lapsuudensankari",
+      "url": "https://open.spotify.com/track/16KLqW6EqlPiGliBO1IdfY"
     },
     {
       "added_at": "2026-12-17 22:00:05",
@@ -691,6 +671,26 @@
       "duration_ms": 174217,
       "name": "DJ sai mut rakastumaan",
       "url": "https://open.spotify.com/track/244CFRXiL4LZQinQkq8d83"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "Ei rakastuta ikin\u00e4",
+        "url": "https://open.spotify.com/album/4PPaurLOAgdSJY08vbRQgn"
+      },
+      "artists": [
+        {
+          "name": "Diya",
+          "url": "https://open.spotify.com/artist/7aVx10WNIKLScTvZm7oNk5"
+        },
+        {
+          "name": "Ella Herold",
+          "url": "https://open.spotify.com/artist/7sokmrbjchlLzeqcOrX9aM"
+        }
+      ],
+      "duration_ms": 174416,
+      "name": "Ei rakastuta ikin\u00e4",
+      "url": "https://open.spotify.com/track/2dTtoCWrVhb8qDXcbavZ7J"
     },
     {
       "added_at": "2026-12-17 22:00:05",
@@ -743,6 +743,22 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
+        "name": "Dancing Alone",
+        "url": "https://open.spotify.com/album/4iTpD1smBxizFvBs13HTzI"
+      },
+      "artists": [
+        {
+          "name": "Kiara Nelson",
+          "url": "https://open.spotify.com/artist/1OtLLpkbo3xLGlPUQV4YHa"
+        }
+      ],
+      "duration_ms": 136000,
+      "name": "Dancing Alone",
+      "url": "https://open.spotify.com/track/7lcOwbhhqpVRqudzulstWt"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
         "name": "Mielikuvitusta",
         "url": "https://open.spotify.com/album/0VMhBfd8rNpddav5BRBY4F"
       },
@@ -771,22 +787,6 @@
       "duration_ms": 153246,
       "name": "Edestakaisin",
       "url": "https://open.spotify.com/track/6fONXxK5VYRSv4cFETHyBy"
-    },
-    {
-      "added_at": "2026-12-17 22:00:05",
-      "album": {
-        "name": "Dancing Alone",
-        "url": "https://open.spotify.com/album/4iTpD1smBxizFvBs13HTzI"
-      },
-      "artists": [
-        {
-          "name": "Kiara Nelson",
-          "url": "https://open.spotify.com/artist/1OtLLpkbo3xLGlPUQV4YHa"
-        }
-      ],
-      "duration_ms": 136000,
-      "name": "Dancing Alone",
-      "url": "https://open.spotify.com/track/7lcOwbhhqpVRqudzulstWt"
     },
     {
       "added_at": "2026-12-17 22:00:05",

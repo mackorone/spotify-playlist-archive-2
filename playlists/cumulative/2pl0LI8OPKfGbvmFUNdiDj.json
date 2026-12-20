@@ -572,7 +572,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 241500,
       "name": "All Things Left Behind",
       "url": "https://open.spotify.com/track/3GNP2odSFQaSHqeeLXIJdQ"
@@ -1128,7 +1128,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 175826,
       "name": "back again",
       "url": "https://open.spotify.com/track/6yD4FoZeOPQyPsyMuupj9m"
@@ -1602,7 +1602,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 192857,
       "name": "Birds of a feather",
       "url": "https://open.spotify.com/track/0nB0Oi1gyh8cgmo3RR4yVX"
@@ -1782,7 +1782,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 189521,
       "name": "Break the Walls",
       "url": "https://open.spotify.com/track/5fM2U7gWzsjwNkGC8r1bS5"
@@ -3228,7 +3228,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 236962,
       "name": "Dreams",
       "url": "https://open.spotify.com/track/24q4l4i4XrTMIEVT63cT0J"
@@ -3246,7 +3246,7 @@
       ],
       "date_added": "2026-11-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 192240,
       "name": "Drift Away",
       "url": "https://open.spotify.com/track/5YbeIvCEriRjdb3FGcyq70"
@@ -3676,7 +3676,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 462773,
       "name": "Father Time",
       "url": "https://open.spotify.com/track/6yG2tmhMQ1bUyPV55urRoq"
@@ -3694,7 +3694,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 147500,
       "name": "Feel the Vibes",
       "url": "https://open.spotify.com/track/2Yn3ht6bIMQiJhY8IRIKdn"
@@ -4290,7 +4290,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 176037,
       "name": "Good but not Okay",
       "url": "https://open.spotify.com/track/6hlWLgVkAF5KZzEPs0L1TW"
@@ -4986,7 +4986,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 241120,
       "name": "I Can See You In The Stars",
       "url": "https://open.spotify.com/track/3MfA1yDe4qSraFjCxqjK8w"
@@ -5372,7 +5372,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 206896,
       "name": "Indigo",
       "url": "https://open.spotify.com/track/7yrwz7QkYtNkntwUc0ei8q"
@@ -6014,7 +6014,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 197067,
       "name": "Let It Go",
       "url": "https://open.spotify.com/track/7mH3Js8nXCxDmbNkN0UZft"
@@ -6072,6 +6072,24 @@
       "duration_ms": 177600,
       "name": "Libero",
       "url": "https://open.spotify.com/track/5hF1NTbssOdxNlq1gff94O"
+    },
+    {
+      "album": {
+        "name": "Lie to Me",
+        "url": "https://open.spotify.com/album/38y3gYWTQ5GMrY6uRLaAog"
+      },
+      "artists": [
+        {
+          "name": "Anchor End",
+          "url": "https://open.spotify.com/artist/3KzOQRh1A98EEqIOmguy1Z"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136137,
+      "name": "Lie to Me",
+      "url": "https://open.spotify.com/track/6JiT9L1teaMCii6788912a"
     },
     {
       "album": {
@@ -6364,7 +6382,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 233707,
       "name": "Lost In The Darkness.",
       "url": "https://open.spotify.com/track/3Ly5QSh3yGfNLZJPSuOf3l"
@@ -6422,6 +6440,24 @@
       "duration_ms": 144491,
       "name": "Love is",
       "url": "https://open.spotify.com/track/47fnHzZbyVzoun68XD6ZV0"
+    },
+    {
+      "album": {
+        "name": "Goodbye and See You Never !",
+        "url": "https://open.spotify.com/album/7xWXhKPrGxTJokrRgabEkd"
+      },
+      "artists": [
+        {
+          "name": "Jules Martinez",
+          "url": "https://open.spotify.com/artist/4hn3AObsESMShZlS90Mt56"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166374,
+      "name": "Love is a Sad Place",
+      "url": "https://open.spotify.com/track/4EVnAOaybakB83aWIn5lhc"
     },
     {
       "album": {
@@ -7350,7 +7386,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 235773,
       "name": "Nights Like These",
       "url": "https://open.spotify.com/track/4VA5EXvQ8AXhszTsAuZFPe"
@@ -7552,7 +7588,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 237635,
       "name": "OMG",
       "url": "https://open.spotify.com/track/7Hne5xde6zGqJWx4LTa93l"
@@ -7624,7 +7660,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 227706,
       "name": "Once More Again (Promo)",
       "url": "https://open.spotify.com/track/6te6JY4BzKxhDPxjdru98T"
@@ -7772,7 +7808,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 151451,
       "name": "Out of Sight Out of Mind",
       "url": "https://open.spotify.com/track/4r8lcR7J6O9sfCuShKjEQt"
@@ -8082,7 +8118,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 226500,
       "name": "Quien Eres Tu",
       "url": "https://open.spotify.com/track/7wLDuGIKohd5uL2XS6aElg"
@@ -9330,7 +9366,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 222239,
       "name": "Storm The Castle",
       "url": "https://open.spotify.com/track/5fgmSdZasnBozSkgcw5yQK"
@@ -9572,6 +9608,24 @@
       "duration_ms": 271000,
       "name": "Surfing to Nowhere",
       "url": "https://open.spotify.com/track/6PN45BwdFZexnyNNPWkxyg"
+    },
+    {
+      "album": {
+        "name": "Analog Soul",
+        "url": "https://open.spotify.com/album/6JiEvXmwnDAO0zIzo5pyNK"
+      },
+      "artists": [
+        {
+          "name": "David Barker",
+          "url": "https://open.spotify.com/artist/4UDSkUqrACHzelxN3VbQDM"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228053,
+      "name": "Sympathy",
+      "url": "https://open.spotify.com/track/4dHRAsGtaWzmucHg5fXygl"
     },
     {
       "album": {
@@ -10164,7 +10218,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 132106,
       "name": "The Thinker And The Prover",
       "url": "https://open.spotify.com/track/271dv3OBpfRS1YmHqubWZQ"
@@ -10468,7 +10522,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 220689,
       "name": "Together",
       "url": "https://open.spotify.com/track/6bBsxc8InnRqUJIreqTvxQ"
@@ -10870,7 +10924,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 230309,
       "name": "Used To Be",
       "url": "https://open.spotify.com/track/3jiX9nLavQLNs0afYgP6Bf"
@@ -11540,7 +11594,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 235858,
       "name": "Without You - Remastered",
       "url": "https://open.spotify.com/track/0BbpZV48cEyJRF0iYxat8v"
@@ -11926,7 +11980,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 142522,
       "name": "\u00daltima Carta",
       "url": "https://open.spotify.com/track/7DfztahOXQyW1wtOHuH8rx"

@@ -1,6 +1,6 @@
 {
   "description": "viral, trend ve y\u00fckselenler. Kapak: Ahiyan",
-  "num_followers": 588853,
+  "num_followers": 588857,
   "original_name": "trend 2026",
   "owner": {
     "name": "Spotify",
@@ -523,22 +523,6 @@
     {
       "added_at": "2026-12-16 10:00:12",
       "album": {
-        "name": "PERMAVERSE",
-        "url": "https://open.spotify.com/album/66y2SEVH0068Kg0XIgoZ6O"
-      },
-      "artists": [
-        {
-          "name": "PERMA",
-          "url": "https://open.spotify.com/artist/4P4eANB9QIIM1hFAlG5mPt"
-        }
-      ],
-      "duration_ms": 176590,
-      "name": "Bug\u00fcnlerde",
-      "url": "https://open.spotify.com/track/7nncjKCKoXepYoonBIX327"
-    },
-    {
-      "added_at": "2026-12-16 10:00:12",
-      "album": {
         "name": "yenildi\u011fim tek sava\u015ft\u0131n",
         "url": "https://open.spotify.com/album/7IGZT2iYwqszAQ5CTJKB30"
       },
@@ -559,6 +543,22 @@
       "duration_ms": 109470,
       "name": "yenildi\u011fim tek sava\u015ft\u0131n",
       "url": "https://open.spotify.com/track/0nLCr2HyRIAMyDbFnYQjnG"
+    },
+    {
+      "added_at": "2026-12-16 10:00:12",
+      "album": {
+        "name": "PERMAVERSE",
+        "url": "https://open.spotify.com/album/66y2SEVH0068Kg0XIgoZ6O"
+      },
+      "artists": [
+        {
+          "name": "PERMA",
+          "url": "https://open.spotify.com/artist/4P4eANB9QIIM1hFAlG5mPt"
+        }
+      ],
+      "duration_ms": 176590,
+      "name": "Bug\u00fcnlerde",
+      "url": "https://open.spotify.com/track/7nncjKCKoXepYoonBIX327"
     },
     {
       "added_at": "2026-12-16 10:00:12",

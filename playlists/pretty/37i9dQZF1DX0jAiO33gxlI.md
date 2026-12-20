@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0jAiO33gxlI.md) - [plain]
 
 > Os lançamentos e melhores sons do rap nacional\. Foto: Sotam
 
-[Spotify](https://open.spotify.com/user/spotify) - 225,944 likes - 75 songs - 3 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 225,958 likes - 75 songs - 3 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0jAiO33gxlI.md) - [plain]
 | 3 | [FATOS](https://open.spotify.com/track/3OBFt4K54SALQwVstPled0) | [Avila Beatz](https://open.spotify.com/artist/7xUdVOv7jgGkwdfMlvxaRf), [Laura Sette](https://open.spotify.com/artist/0MAXbFqd77wekpgo1nNUYc), [Mylena Drague](https://open.spotify.com/artist/1ODMXHrfQ2k5trZl4HqM4d), [Alta Rec](https://open.spotify.com/artist/4S88NckzXHTMwvXw7kY0Ii) | [Eunice](https://open.spotify.com/album/4ZwsuuI6g01ilMAdzJDhEy) | 2:44 |
 | 4 | ["Esquiva" Grime \#1](https://open.spotify.com/track/4u2m1zPYk1JGZdGWqdN0sX) | [Thxuzz](https://open.spotify.com/artist/6TsiOiUUPJYw90hx3aAb0q) | ["Esquiva" Grime \#1](https://open.spotify.com/album/46KPlvueQNvDXLRYyXVLqQ) | 2:45 |
 | 5 | [O Chefe II \(Se Eles Dizem\)](https://open.spotify.com/track/3eQxF3Xjtt8yc799mOQGxN) | [Racionais MC's](https://open.spotify.com/artist/29CQLw9uLWsl8Qkz9holfr), [Mano Brown](https://open.spotify.com/artist/0fMjaafeNhHPA6mJ5ZglAJ) | [terradeninguem.com](https://open.spotify.com/album/0eVdC7Mb0Rx7c193oWyYmi) | 1:50 |
-| 6 | [DOSE KALIBRADA](https://open.spotify.com/track/4vg8XPJFWSWmHB6Bx5AzG0) | [Oklin](https://open.spotify.com/artist/4Mi4PoP5thS6fGcdirgh0A) | [Mr\. Lupa Mixtape](https://open.spotify.com/album/43wn1JrHsnqu9p1iDyxD14) | 1:57 |
+| 6 | [DOSE KALIBRADA](https://open.spotify.com/track/4vg8XPJFWSWmHB6Bx5AzG0) | [Oklin](https://open.spotify.com/artist/4Mi4PoP5thS6fGcdirgh0A), [Gibin](https://open.spotify.com/artist/7lC3tO6g2CQhlN0yeDVLDM) | [Mr\. Lupa Mixtape](https://open.spotify.com/album/43wn1JrHsnqu9p1iDyxD14) | 1:57 |
 | 7 | [A cor púrpura](https://open.spotify.com/track/4jJcQY9DI8jACWpYX7048F) | [Emicida](https://open.spotify.com/artist/2d9LRvQJnAXRijqIJDDs2K), [Nave](https://open.spotify.com/artist/2Xpiwporhsl8LXdC96Xs8J), [Majis](https://open.spotify.com/artist/3lnLNnaT6xGvLdXcy1QjeX), [AJULLIACOSTA](https://open.spotify.com/artist/0eHkGhhUyp3LZdtZjaA8gd), [Thiago Jamelão](https://open.spotify.com/artist/7zHj1zkd6BDHQhMwWXLxQj) | [A cor púrpura](https://open.spotify.com/album/6IEy6NVwUZWxxL0TYsYdWQ) | 4:36 |
 | 8 | [Sankofa](https://open.spotify.com/track/7pb8cZds817fu55blr5X8o) | [Guthi](https://open.spotify.com/artist/57KShIeqTzLWMR64ZV1FCB), [Jogzz](https://open.spotify.com/artist/0JdCnTEH50FSYNKnTNVfR2) | [Onã](https://open.spotify.com/album/3dzA3tkC6fheIgFITwW6WW) | 2:45 |
 | 9 | [Intrusivo](https://open.spotify.com/track/0Kgv7vwbU175LxNQteT8H5) | [Tribo da Periferia](https://open.spotify.com/artist/1xxS2WrLlgl9QNGEUCsbPG), [Duckjay](https://open.spotify.com/artist/7b5XefluHSHw1lKQkqIZO0) | [Intrusivo](https://open.spotify.com/album/6jbi3c6A9LDbiXJvxbOSKl) | 10:33 |

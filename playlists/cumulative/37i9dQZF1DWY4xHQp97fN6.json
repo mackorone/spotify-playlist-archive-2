@@ -6357,6 +6357,24 @@
     },
     {
       "album": {
+        "name": "City Cinderella",
+        "url": "https://open.spotify.com/album/66HrXUpGRlJdwXIw7B9SQI"
+      },
+      "artists": [
+        {
+          "name": "JT",
+          "url": "https://open.spotify.com/artist/39af15p0feaAOdL9DTRj3m"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166956,
+      "name": "DOD",
+      "url": "https://open.spotify.com/track/4VjWhs9rWkI6n5jZTtkMAq"
+    },
+    {
+      "album": {
         "name": "DOG HOUSE",
         "url": "https://open.spotify.com/album/3r4vAHYjjrGp84E0g909W6"
       },
@@ -9144,7 +9162,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 114928,
       "name": "Get Hit",
       "url": "https://open.spotify.com/track/1yH6JkYm9GvAEYysxrcrE3"
@@ -10356,6 +10374,24 @@
       "duration_ms": 137952,
       "name": "Hannah Montana (with NLE Choppa & DaBaby)",
       "url": "https://open.spotify.com/track/11KgBg77VfJjv0oifmE7M7"
+    },
+    {
+      "album": {
+        "name": "Haters",
+        "url": "https://open.spotify.com/album/3kvvjQzank7IXh5ZD1GcFK"
+      },
+      "artists": [
+        {
+          "name": "O.T. Genasis",
+          "url": "https://open.spotify.com/artist/1Zatb2YN4erBOoSivOXc0o"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141174,
+      "name": "Haters",
+      "url": "https://open.spotify.com/track/1OkCsgiieL2o37rwov0lmT"
     },
     {
       "album": {

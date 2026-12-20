@@ -1,12 +1,12 @@
 {
   "description": "New music picks every Friday from your friends at Brownies &amp; Lemonade",
-  "num_followers": 22274,
+  "num_followers": 22277,
   "original_name": "B&L Fresh Batch Friday",
   "owner": {
     "name": "Brownies & Lemonade",
     "url": "https://open.spotify.com/user/browniesandlemonade"
   },
-  "snapshot_id": "AAAK62g6BuDLHdOKw4CF7OO32v67Y2n/",
+  "snapshot_id": "AAAK7M9y95qmWw1l7uDCyeWM7Gk8vf5m",
   "tracks": [
     {
       "added_at": "2026-12-18 20:26:45",
@@ -35,26 +35,6 @@
     {
       "added_at": "2026-12-18 20:26:45",
       "album": {
-        "name": "wayUP",
-        "url": "https://open.spotify.com/album/3OM1O1T3gadCDsHzbzfAyD"
-      },
-      "artists": [
-        {
-          "name": "FrostTop",
-          "url": "https://open.spotify.com/artist/6T9vLiLn2HpWHNaaEajGB4"
-        },
-        {
-          "name": "RemK",
-          "url": "https://open.spotify.com/artist/4IVi10Tw5s4iwiPUvh6DcF"
-        }
-      ],
-      "duration_ms": 161142,
-      "name": "wayUP",
-      "url": "https://open.spotify.com/track/5HhtrW1eKn3A74exnewSn3"
-    },
-    {
-      "added_at": "2026-12-18 20:26:45",
-      "album": {
         "name": "Move for Me (Whethan Remix)",
         "url": "https://open.spotify.com/album/7woOnk2xHYJvq9tLfUON3z"
       },
@@ -79,6 +59,26 @@
       "duration_ms": 197142,
       "name": "Move for Me - Whethan Remix",
       "url": "https://open.spotify.com/track/0KCPmAW5Z97w2QbFI2hpdN"
+    },
+    {
+      "added_at": "2026-12-18 20:26:45",
+      "album": {
+        "name": "wayUP",
+        "url": "https://open.spotify.com/album/3OM1O1T3gadCDsHzbzfAyD"
+      },
+      "artists": [
+        {
+          "name": "FrostTop",
+          "url": "https://open.spotify.com/artist/6T9vLiLn2HpWHNaaEajGB4"
+        },
+        {
+          "name": "RemK",
+          "url": "https://open.spotify.com/artist/4IVi10Tw5s4iwiPUvh6DcF"
+        }
+      ],
+      "duration_ms": 161142,
+      "name": "wayUP",
+      "url": "https://open.spotify.com/track/5HhtrW1eKn3A74exnewSn3"
     },
     {
       "added_at": "2026-12-18 20:26:45",
@@ -491,7 +491,7 @@
     {
       "added_at": "2026-12-18 20:26:45",
       "album": {
-        "name": "YOU DIDN'T SAT IT DOE",
+        "name": "YOU DIDN'T SAY IT DOE",
         "url": "https://open.spotify.com/album/69hcY86J9ee3oC3TaPppTL"
       },
       "artists": [
@@ -501,7 +501,7 @@
         }
       ],
       "duration_ms": 259997,
-      "name": "YOU DIDN'T SAT IT DOE",
+      "name": "YOU DIDN'T SAY IT DOE",
       "url": "https://open.spotify.com/track/53pVq3o4HU0MCMp8qobcIx"
     },
     {
@@ -2390,6 +2390,10 @@
         {
           "name": "Malaa",
           "url": "https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS"
+        },
+        {
+          "name": "Illegal Music",
+          "url": "https://open.spotify.com/artist/1GtUSudmcirmaUqcgBzu3u"
         }
       ],
       "duration_ms": 179527,

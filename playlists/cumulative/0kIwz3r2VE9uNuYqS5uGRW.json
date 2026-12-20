@@ -2293,6 +2293,24 @@
     },
     {
       "album": {
+        "name": "Hallucinating",
+        "url": "https://open.spotify.com/album/4b9ClJM8a4lNbkNWuYd1Fl"
+      },
+      "artists": [
+        {
+          "name": "False Perspective",
+          "url": "https://open.spotify.com/artist/0DudYfnSfP19MxrmGNimOy"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201607,
+      "name": "Hallucinating",
+      "url": "https://open.spotify.com/track/5BV4QdX6GQCBHMHoDekGV2"
+    },
+    {
+      "album": {
         "name": "Heart Don't Beat No Fear",
         "url": "https://open.spotify.com/album/3cP2lWFVTlDHhqtWQN12Zl"
       },
@@ -3216,6 +3234,24 @@
       "duration_ms": 122823,
       "name": "lightspeed",
       "url": "https://open.spotify.com/track/4OEBTrZ4bUE3fUIcPdTqiB"
+    },
+    {
+      "album": {
+        "name": "Arctium",
+        "url": "https://open.spotify.com/album/1KAkhHYJCypmeM0jBDDW5G"
+      },
+      "artists": [
+        {
+          "name": "MKTM",
+          "url": "https://open.spotify.com/artist/0OLjwojWrPQT1pQY8lUGKf"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164409,
+      "name": "Lightwave",
+      "url": "https://open.spotify.com/track/7AEytkIMs2gZJyg19udKy9"
     },
     {
       "album": {
@@ -5612,6 +5648,28 @@
       "duration_ms": 223500,
       "name": "Tu Boca",
       "url": "https://open.spotify.com/track/3po03pa6i2K3a6kzLw02Xk"
+    },
+    {
+      "album": {
+        "name": "Tu Boquita (RMX)",
+        "url": "https://open.spotify.com/album/7qz7MlJ02oU1jIYcXN1jCA"
+      },
+      "artists": [
+        {
+          "name": "Mr Asiel",
+          "url": "https://open.spotify.com/artist/09I3QnAZB37vG86YkblDQP"
+        },
+        {
+          "name": "Dicelojarek",
+          "url": "https://open.spotify.com/artist/0y2wiFFDegCLo8IsVJOUlR"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155151,
+      "name": "Tu Boquita - RMX",
+      "url": "https://open.spotify.com/track/3A4gjdu42XuS1hw6aHIsn1"
     },
     {
       "album": {

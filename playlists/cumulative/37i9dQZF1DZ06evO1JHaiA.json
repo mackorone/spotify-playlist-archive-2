@@ -453,6 +453,24 @@
     },
     {
       "album": {
+        "name": "Cowboys to Girls",
+        "url": "https://open.spotify.com/album/4otscgqzgKPQZSdPhiC5fr"
+      },
+      "artists": [
+        {
+          "name": "The Intruders",
+          "url": "https://open.spotify.com/artist/30q5mqJmdYPaKabPMytzvv"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146620,
+      "name": "Everyday Is a Holiday",
+      "url": "https://open.spotify.com/track/4f2nQb5kj9Bgm1Shv3h8ET"
+    },
+    {
+      "album": {
         "name": "Energy of Love",
         "url": "https://open.spotify.com/album/56ppptQbKsmQMSSEMHyle5"
       },
@@ -1686,7 +1704,7 @@
       ],
       "date_added": "2022-05-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 154293,
       "name": "Turn the Hands of Time",
       "url": "https://open.spotify.com/track/2hVGNk2SveZLU1UhRQjTvf"

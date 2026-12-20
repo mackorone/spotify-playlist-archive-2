@@ -828,7 +828,7 @@
       ],
       "date_added": "2025-12-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 180512,
       "name": "ESC\u00c1PATE",
       "url": "https://open.spotify.com/track/3mZ4DzjjzyH4hAsR6dVFKE"
@@ -2296,6 +2296,28 @@
       "duration_ms": 193000,
       "name": "R8",
       "url": "https://open.spotify.com/track/3a7qCKAsriTv30qXsh2zV9"
+    },
+    {
+      "album": {
+        "name": "Rifando Solo",
+        "url": "https://open.spotify.com/album/12tsoSPea0LyB9QYLJDbLD"
+      },
+      "artists": [
+        {
+          "name": "Made X La Calle",
+          "url": "https://open.spotify.com/artist/65XnSO2UIDvG0zQIjcrFAJ"
+        },
+        {
+          "name": "Santa Fe Klan",
+          "url": "https://open.spotify.com/artist/4tm8CEdm4pkQsEh4jIr9Yp"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240000,
+      "name": "Rifando Solo",
+      "url": "https://open.spotify.com/track/1DVKSV4ky3GavINRBTAUGa"
     },
     {
       "album": {

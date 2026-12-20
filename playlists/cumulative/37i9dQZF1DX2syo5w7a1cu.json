@@ -6147,24 +6147,6 @@
     },
     {
       "album": {
-        "name": "Savage Garden (Remix album - The Future Of Earthly Delites)",
-        "url": "https://open.spotify.com/album/63wget7ukuzqDfFHiC2wI4"
-      },
-      "artists": [
-        {
-          "name": "Savage Garden",
-          "url": "https://open.spotify.com/artist/3NRFinRTEqUCfaTTZmk8ek"
-        }
-      ],
-      "date_added": "2021-02-02",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 277333,
-      "name": "Truly Madly Deeply",
-      "url": "https://open.spotify.com/track/4jFxD1ap00GeFesop82Nfs"
-    },
-    {
-      "album": {
         "name": "Truly Madly Completely - The Best of Savage Garden",
         "url": "https://open.spotify.com/album/5S4ycMpNlcTpLaO7u6mkkb"
       },
@@ -6180,6 +6162,24 @@
       "duration_ms": 279400,
       "name": "Truly Madly Deeply",
       "url": "https://open.spotify.com/track/7xUVverKyPPPAW3sDqXhfi"
+    },
+    {
+      "album": {
+        "name": "Savage Garden (Remix album - The Future Of Earthly Delites)",
+        "url": "https://open.spotify.com/album/63wget7ukuzqDfFHiC2wI4"
+      },
+      "artists": [
+        {
+          "name": "Savage Garden",
+          "url": "https://open.spotify.com/artist/3NRFinRTEqUCfaTTZmk8ek"
+        }
+      ],
+      "date_added": "2021-02-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 277333,
+      "name": "Truly Madly Deeply - US Version",
+      "url": "https://open.spotify.com/track/4jFxD1ap00GeFesop82Nfs"
     },
     {
       "album": {

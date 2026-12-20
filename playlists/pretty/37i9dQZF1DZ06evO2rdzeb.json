@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 21240,
+  "num_followers": 21263,
   "original_name": "This Is Adrianne Lenker",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayHUgAAAAACyDQaYAK/oNilq4hTKaY7M",
+  "snapshot_id": "ayR3gAAAAADrfKAZnVSBJZ3+IgzshoQb",
   "tracks": [
     {
       "added_at": null,
@@ -120,9 +120,9 @@
           "url": "https://open.spotify.com/artist/4mYY0UqYdvgdz60psupYBR"
         }
       ],
-      "duration_ms": 128853,
-      "name": "Jonathan",
-      "url": "https://open.spotify.com/track/2516lVkDpm86amjTlKVIMC"
+      "duration_ms": 157440,
+      "name": "Indiana",
+      "url": "https://open.spotify.com/track/1EUYnTI3P1DzoeccZ0IHdD"
     },
     {
       "added_at": null,
@@ -188,9 +188,9 @@
           "url": "https://open.spotify.com/artist/4mYY0UqYdvgdz60psupYBR"
         }
       ],
-      "duration_ms": 157440,
-      "name": "Indiana",
-      "url": "https://open.spotify.com/track/1EUYnTI3P1DzoeccZ0IHdD"
+      "duration_ms": 128853,
+      "name": "Jonathan",
+      "url": "https://open.spotify.com/track/2516lVkDpm86amjTlKVIMC"
     },
     {
       "added_at": null,

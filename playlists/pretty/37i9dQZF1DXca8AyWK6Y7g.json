@@ -1,12 +1,12 @@
 {
   "description": "just trying our best \ud83d\udcf8 Sasha Cee",
-  "num_followers": 1508159,
+  "num_followers": 1507993,
   "original_name": "young & free",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIxv6wUMEqEGqDULEDmPRb/3rM2i",
+  "snapshot_id": "AAAAAAu+NhTA5ONqN4FdSTjHuy4d10MY",
   "tracks": [
     {
       "added_at": "2026-12-11 05:01:34",
@@ -73,6 +73,34 @@
       "url": "https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS"
     },
     {
+      "added_at": "2026-12-19 18:04:39",
+      "album": {
+        "name": "Dogfight",
+        "url": "https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej"
+      },
+      "artists": [
+        {
+          "name": "Carrie Okay",
+          "url": "https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT"
+        },
+        {
+          "name": "salem ilese",
+          "url": "https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT"
+        },
+        {
+          "name": "Alna",
+          "url": "https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f"
+        },
+        {
+          "name": "L\u00d8L\u00d8",
+          "url": "https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0"
+        }
+      ],
+      "duration_ms": 149634,
+      "name": "Dogfight",
+      "url": "https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl"
+    },
+    {
       "added_at": "2026-11-20 05:02:26",
       "album": {
         "name": "Mud",
@@ -119,6 +147,38 @@
       "duration_ms": 203021,
       "name": "Killing The Mood",
       "url": "https://open.spotify.com/track/23aN2ayUPGtpoox5n3eeyG"
+    },
+    {
+      "added_at": "2026-12-19 18:04:39",
+      "album": {
+        "name": "New York baby",
+        "url": "https://open.spotify.com/album/7Gl5YcBu20g2ZS0Qkl1RQP"
+      },
+      "artists": [
+        {
+          "name": "Eilish Constance",
+          "url": "https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj"
+        }
+      ],
+      "duration_ms": 142555,
+      "name": "New York baby",
+      "url": "https://open.spotify.com/track/4TcagcYHZvgTdXdvpSRU84"
+    },
+    {
+      "added_at": "2026-10-24 04:11:25",
+      "album": {
+        "name": "Look At All The Happy People",
+        "url": "https://open.spotify.com/album/1Bs77WR0J40UQHikv1cKEU"
+      },
+      "artists": [
+        {
+          "name": "Bluegirl",
+          "url": "https://open.spotify.com/artist/0avm7uM7BVbFqihRZjxPGr"
+        }
+      ],
+      "duration_ms": 206564,
+      "name": "Look At All The Happy People",
+      "url": "https://open.spotify.com/track/18o11AfvD5c8x6LjCSeCYG"
     },
     {
       "added_at": "2026-12-15 18:28:27",
@@ -189,20 +249,20 @@
       "url": "https://open.spotify.com/track/4BMSTla2bxnKi2GV3DnWSg"
     },
     {
-      "added_at": "2026-10-24 04:11:25",
+      "added_at": "2026-12-19 18:04:39",
       "album": {
-        "name": "Look At All The Happy People",
-        "url": "https://open.spotify.com/album/1Bs77WR0J40UQHikv1cKEU"
+        "name": "My mess",
+        "url": "https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj"
       },
       "artists": [
         {
-          "name": "Bluegirl",
-          "url": "https://open.spotify.com/artist/0avm7uM7BVbFqihRZjxPGr"
+          "name": "Lucy Blue",
+          "url": "https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo"
         }
       ],
-      "duration_ms": 206564,
-      "name": "Look At All The Happy People",
-      "url": "https://open.spotify.com/track/18o11AfvD5c8x6LjCSeCYG"
+      "duration_ms": 176217,
+      "name": "My mess",
+      "url": "https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2"
     },
     {
       "added_at": "2026-12-11 05:01:34",
@@ -299,38 +359,6 @@
       "duration_ms": 187883,
       "name": "What Happened to Love",
       "url": "https://open.spotify.com/track/5DHe3wk4ojJTmQWP5V1rhX"
-    },
-    {
-      "added_at": "2026-11-27 05:01:07",
-      "album": {
-        "name": "Long Way Home",
-        "url": "https://open.spotify.com/album/0pe1IhCBa259ryvQITblYO"
-      },
-      "artists": [
-        {
-          "name": "GUZO",
-          "url": "https://open.spotify.com/artist/5kYNsgbRhmiRs9FZxwaFwV"
-        }
-      ],
-      "duration_ms": 189584,
-      "name": "I Hate Endings",
-      "url": "https://open.spotify.com/track/3lDXbWPcHuIC0nqIpiyQk7"
-    },
-    {
-      "added_at": "2026-11-22 23:30:46",
-      "album": {
-        "name": "Ladybirds",
-        "url": "https://open.spotify.com/album/4by9Uss8JOqlY7D7dcVTGt"
-      },
-      "artists": [
-        {
-          "name": "Lucy Blue",
-          "url": "https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo"
-        }
-      ],
-      "duration_ms": 182739,
-      "name": "Ladybirds",
-      "url": "https://open.spotify.com/track/0pL94IbabpLNr3TTrzXKLy"
     },
     {
       "added_at": "2026-12-11 05:01:34",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2nd8BSnFnzT.md) - [plain]
 
 > Lançamentos 100% rock brasileiro\. Foto: Ciça Moreira
 
-[Spotify](https://open.spotify.com/user/spotify) - 465,490 likes - 55 songs - 3 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 465,415 likes - 55 songs - 3 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -64,4 +64,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2nd8BSnFnzT.md) - [plain]
 | 54 | [Dia de Rua](https://open.spotify.com/track/7doQF1xJy60MTcm5N98Uff) | [Selvagens à Procura de Lei](https://open.spotify.com/artist/093ybF4c81CndQe6qWtc8S), [Leo Suricate](https://open.spotify.com/artist/6pRlpTqFXEJfhRvK8KC5ln) | [Dia de Rua](https://open.spotify.com/album/0UiaaaWzDHVJSUPvtSIVKi) | 3:08 |
 | 55 | [Tudo de Novo](https://open.spotify.com/track/0gHMuNQnjfnhKbGPp1XAYn) | [Filipe 13](https://open.spotify.com/artist/444T1i1u5YIzoxo7hcGUE0), [Dropallien](https://open.spotify.com/artist/59uO2uoCSPFwU4pZYhhqyD), [Gigante No Mic](https://open.spotify.com/artist/5NjusDYM3H7nGyjgDOtLNX) | [Tudo de Novo](https://open.spotify.com/album/0tJMaAPhgpcBbZCJM8cGoj) | 3:16 |
 
-Snapshot ID: `AAAAABE1IjTfp5WC5Hunb6PmQZ1zsbX5`
+Snapshot ID: `AAAAAELp8/hJFDMF8tXk4hoxVo/fVvD8`

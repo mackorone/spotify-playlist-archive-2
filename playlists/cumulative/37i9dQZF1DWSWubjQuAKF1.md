@@ -4,7 +4,7 @@
 
 > świeże brzmienia na horyzoncie ✨ Cover: Julia Rocka
 
-1,071 songs - 2 day 4 hr 17 min
+1,072 songs - 2 day 4 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -674,7 +674,7 @@
 | [Panienka](https://open.spotify.com/track/1Lgg81BvOvFYjup8x9Gqeg) | [Kamil Kowalski](https://open.spotify.com/artist/0e06gUDSCntc3X6v8mL6kk) | [Panienka](https://open.spotify.com/album/0pXaZr73ujYW4B0QgUUZ4x) | 2:49 | 2026-03-12 | 2026-04-18 |
 | [Para](https://open.spotify.com/track/1v5hiDzRDTqFaOlkw6w4ew) | [Jan Marczewski](https://open.spotify.com/artist/0JIgW2OFhm0hH8UdCMU5SU), [Zuza Jabłońska](https://open.spotify.com/artist/2obyllmx54A5zB0yZe5ikt) | [Momenty](https://open.spotify.com/album/4PzF7jH91o75GXjFwvTaLa) | 3:08 | 2025-01-30 | 2025-03-16 |
 | [PARANOJA](https://open.spotify.com/track/7o42yfJFnEldFhMN7bAT4D) | [Hugo Tarres](https://open.spotify.com/artist/6VaYrjshHIPyNBnmVdLdgQ) | [PARANOJA](https://open.spotify.com/album/3QtM4vAwBExJsuWJSnx7dz) | 1:56 | 2026-06-25 | 2026-09-25 |
-| [Parasolka](https://open.spotify.com/track/7ArKXOg6lAKARi5xC1QkEZ) | [Nita](https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi) | [Parasolka](https://open.spotify.com/album/1V2yU8T8TMLdo11yrkws3C) | 3:05 | 2026-11-05 |  |
+| [Parasolka](https://open.spotify.com/track/7ArKXOg6lAKARi5xC1QkEZ) | [Nita](https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi) | [Parasolka](https://open.spotify.com/album/1V2yU8T8TMLdo11yrkws3C) | 3:05 | 2026-11-05 | 2026-12-20 |
 | [Pasmo Nocne](https://open.spotify.com/track/27AvlBteYUBAgryj3kXabB) | [Lav'](https://open.spotify.com/artist/1c2q5R7DXjuTldvTAgFl1v), [Odys](https://open.spotify.com/artist/6AatL3YtstbqZymDDoxLYm) | [Pasmo Nocne](https://open.spotify.com/album/6v5esqO3xg2ehMuaz85yod) | 2:34 | 2025-09-04 | 2025-10-22 |
 | [PASSPORT](https://open.spotify.com/track/6PWfx76OvEAGRcomQSdJnt) | [Sara James](https://open.spotify.com/artist/6flsK6BZEkCqoz4t3M4oeV) | [PASSPORT](https://open.spotify.com/album/3EFv9uC4C4kSP3osSDiJ1K) | 2:11 | 2025-09-16 | 2026-01-19 |
 | [PASTEL SKIES](https://open.spotify.com/track/3dMD87OLuqQfvm5EjNQiuH) | [PIXY](https://open.spotify.com/artist/5AGVMquElW7QIas7i21Xmz) | [XY](https://open.spotify.com/album/1yiVOuCt6cgP6lHVNALOrV) | 2:28 | 2026-03-26 | 2026-05-30 |
@@ -868,6 +868,7 @@
 | [Taki plan](https://open.spotify.com/track/11bS9b18NOz23W3Vwj6B9M) | [Zaleś](https://open.spotify.com/artist/3IQIVYEmRr7wZnEqpSjfV5) | [Na Dwoje Lampa Świeciła](https://open.spotify.com/album/2BoUXwHl2EKmvS7qRWZSWn) | 3:02 | 2024-11-07 | 2025-01-24 |
 | [Taki sam](https://open.spotify.com/track/02jQS3HryEg3epjoGqObzC) | [Daniel Godson](https://open.spotify.com/artist/7ruGjTmqO10lSqHWRIchnU), [Moo Latte](https://open.spotify.com/artist/3gNjxcKLkMfZYKlLxn0O9F) | [Taki sam](https://open.spotify.com/album/4pmvIGVvSWytUyKU50mdJ8) | 2:55 | 2024-06-28 | 2024-09-07 |
 | [Takie Jak Ty](https://open.spotify.com/track/2gcZYpILe02niCNP9NNGVf) | [Michał Anioł](https://open.spotify.com/artist/7jIDRyneRCnRsLQyuO91pS) | [Takie Jak Ty](https://open.spotify.com/album/237gwWoHj5bnmq2Y3TvQIO) | 3:05 | 2026-04-17 | 2026-05-01 |
+| [Takie życie](https://open.spotify.com/track/7DOKxuKCqe0xqCzWHDVOuh) | [GirlZ](https://open.spotify.com/artist/43wtvko5zeW4a9FIu7T6Ms) | [GirlZ](https://open.spotify.com/album/7g1GYkFRAx0ma0GTewe6F9) | 2:20 | 2026-12-17 |  |
 | [Talk Me Down](https://open.spotify.com/track/5RfTkZXXAq7ofaPOBZAXvb) | [Moody Joody](https://open.spotify.com/artist/0ndpuECxVStTsHhzq4Euxz) | [Talk Me Down](https://open.spotify.com/album/0ksRUgPVLT45egqtYf0yeL) | 2:52 | 2025-03-13 | 2025-04-04 |
 | [Talking To Jesus](https://open.spotify.com/track/52cTqjEjB5PEftPWqKxmgD) | [Amma](https://open.spotify.com/artist/6rYqTmpl2LNEovR30mauo2) | [Middle Child](https://open.spotify.com/album/40UETJYLuyi0ys3kWhFuXM) | 3:32 | 2026-04-17 | 2026-05-30 |
 | [Tam czeka mnie dom](https://open.spotify.com/track/2R5JI5M63xGVesrcwILZ0B) | [Maciej Skiba](https://open.spotify.com/artist/0cCuYYHtLT5cQJsdIj04Tq) | [Tam czeka mnie dom](https://open.spotify.com/album/1BFCotBzxEo6Od7Uk0g2OH) | 2:17 | 2024-09-13 | 2024-10-05 |

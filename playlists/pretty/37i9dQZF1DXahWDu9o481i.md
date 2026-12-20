@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 
 > The best new songs of the month, handpicked by Spotify editors\. Cover: Julien Baker
 
-[Spotify](https://open.spotify.com/user/spotify) - 126,298 likes - 51 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 126,304 likes - 51 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -33,8 +33,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 | 23 | [I just realized\. ft\. FUTURE & Rod Wave.](https://open.spotify.com/track/26QAZ076d9e582io8i4OKq) | [YFN Lucci](https://open.spotify.com/artist/5Berubt6ysOy2LCMyqhmXP), [Rod Wave](https://open.spotify.com/artist/45TgXXqMDdF8BkjA83OM7z), [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i) | [everything i said i am\. / everything she said she is.](https://open.spotify.com/album/49Cx6ll4BOruqwiHoPVcIj) | 5:26 |
 | 24 | [Whispers](https://open.spotify.com/track/4JQbBJYPjnQjqmTeuNb4VK) | [Erika de Casier](https://open.spotify.com/artist/1nIJEqPyIj5qutlgWNmQB0) | [Whispers](https://open.spotify.com/album/5Mo6eSAVWITxgvIjfAeLF7) | 3:44 |
 | 25 | [underneath](https://open.spotify.com/track/17fYcNeZOig9908CA4paoO) | [Amie Blu](https://open.spotify.com/artist/3WWvqxymB3Nypxej8XcQKC) | [underneath](https://open.spotify.com/album/3Ef5QxE08ZcBYp7ruQDAhU) | 3:29 |
-| 26 | [OK](https://open.spotify.com/track/6XUb3D2TL0KH6XMJanCwNk) | [Belly Gang Kushington](https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI) | [GOOD DOPE SELL ITSELF](https://open.spotify.com/album/1klnZYqw7rMDLendqpetLm) | 2:09 |
-| 27 | [Lipstick](https://open.spotify.com/track/6M5RWnOZZLzO9zQIIXWhxg) | [Appleseed](https://open.spotify.com/artist/5M5tZKYazaZLsl9HZouMoj) | [Morning Blue](https://open.spotify.com/album/3UNColIC41CYMlTXK3qGl8) | 3:27 |
+| 26 | [Lipstick](https://open.spotify.com/track/6M5RWnOZZLzO9zQIIXWhxg) | [Appleseed](https://open.spotify.com/artist/5M5tZKYazaZLsl9HZouMoj) | [Morning Blue](https://open.spotify.com/album/3UNColIC41CYMlTXK3qGl8) | 3:27 |
+| 27 | [OK](https://open.spotify.com/track/6XUb3D2TL0KH6XMJanCwNk) | [Belly Gang Kushington](https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI) | [GOOD DOPE SELL ITSELF](https://open.spotify.com/album/1klnZYqw7rMDLendqpetLm) | 2:09 |
 | 28 | [Forever](https://open.spotify.com/track/37GUzBOW6gbF68KIAFnjh6) | [Quiet Light](https://open.spotify.com/artist/6Uy2IwBjxdF0MxQVIN18n9) | [Forever](https://open.spotify.com/album/2iIbQxBJG9cX0HCtfVDXQt) | 4:05 |
 | 29 | [HERE NOW](https://open.spotify.com/track/2DKudvFN7v0ppq0nFPZb8i) | [KatzPascale](https://open.spotify.com/artist/23vJAg53gio3DsY5jJof5H) | [HERE NOW / FRANK](https://open.spotify.com/album/1VHLQVhoFUUT8b8nRF1RG5) | 2:47 |
 | 30 | [Mess](https://open.spotify.com/track/434zOIC7NUw4fBlRl8WIaD) | [mercury](https://open.spotify.com/artist/0MaDtBu4Hw0qLH95poDSCk) | [Mess](https://open.spotify.com/album/3y5tcA5iWOW2EKnQVTH1dO) | 3:13 |
@@ -48,9 +48,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 | 38 | [Amen](https://open.spotify.com/track/4BbYT91rlp5nfVJsFhaTe5) | [Kitty Ca$h](https://open.spotify.com/artist/1WcZXhILKBJktTKnqfjWMT) | [Amen](https://open.spotify.com/album/2JYPeLjZU8OSckGI3bmIlJ) | 4:40 |
 | 39 | [All These Dreams](https://open.spotify.com/track/1g0Rrc2FjsyhEDGQIKO0Va) | [Emma Ogier](https://open.spotify.com/artist/7lVBH2nQlHcpcU4RiY7izm) | [Fly 1111](https://open.spotify.com/album/6tq0sS8PvlJMBWEXGn70fM) | 4:07 |
 | 40 | [Grace](https://open.spotify.com/track/76ZIobdl3bsAhyaf5bgOge) | [Ranger Trucco](https://open.spotify.com/artist/36N80lh8tNu7XedcW55NC3) | [Grace EP](https://open.spotify.com/album/2Vv3FpZ3eufYqLXgrc9H0T) | 3:17 |
-| 41 | [how to make your love \(stay\)](https://open.spotify.com/track/0k66KVUV7hzKPsemb6Wmf5) | [untitled \(halo\)](https://open.spotify.com/artist/3r9Q5Yy2TA8QG4CtJlvhIn) | [untitled \(halo\)](https://open.spotify.com/album/4TKFP2DLk1z8zn1ZGuVbsh) | 2:24 |
-| 42 | [Circles](https://open.spotify.com/track/2OReovfjKHti68EZWPX9uf) | [sunandmoon](https://open.spotify.com/artist/3ikGms7GwFvw8noOZqgo0e), [Ogi](https://open.spotify.com/artist/60nDKjd690Luygtd3Fm0Cu), [Anoop](https://open.spotify.com/artist/3996HCdpgDyZ3UewAm5IZy) | [Circles](https://open.spotify.com/album/0cYnmsIOUzTu8ooIHdjQwg) | 3:40 |
-| 43 | [i havent heard from u in days](https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy) | [ktmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [afraid to feel](https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC) | 2:11 |
+| 41 | [i havent heard from u in days](https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy) | [ktmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [afraid to feel](https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC) | 2:11 |
+| 42 | [how to make your love \(stay\)](https://open.spotify.com/track/0k66KVUV7hzKPsemb6Wmf5) | [untitled \(halo\)](https://open.spotify.com/artist/3r9Q5Yy2TA8QG4CtJlvhIn) | [untitled \(halo\)](https://open.spotify.com/album/4TKFP2DLk1z8zn1ZGuVbsh) | 2:24 |
+| 43 | [Circles](https://open.spotify.com/track/2OReovfjKHti68EZWPX9uf) | [sunandmoon](https://open.spotify.com/artist/3ikGms7GwFvw8noOZqgo0e), [Ogi](https://open.spotify.com/artist/60nDKjd690Luygtd3Fm0Cu), [Anoop](https://open.spotify.com/artist/3996HCdpgDyZ3UewAm5IZy) | [Circles](https://open.spotify.com/album/0cYnmsIOUzTu8ooIHdjQwg) | 3:40 |
 | 44 | [Believing](https://open.spotify.com/track/6blBGEgOegGgvJh2UFg8uz) | [Emma Ogier](https://open.spotify.com/artist/7lVBH2nQlHcpcU4RiY7izm) | [Fly 1111](https://open.spotify.com/album/6tq0sS8PvlJMBWEXGn70fM) | 4:00 |
 | 45 | [\(I Can't Get Out Of\) My Own Way](https://open.spotify.com/track/5mx3Sm7ercSZASQBShNrpN) | [Touché Amoré](https://open.spotify.com/artist/16QCJENzcdhwka9bTKYMVB) | [\(I Can't Get Out Of\) My Own Way](https://open.spotify.com/album/3kjhTh83RH01cJbkbUtT8s) | 2:32 |
 | 46 | [PLAY ME](https://open.spotify.com/track/4FzVSlf2EpTfm6jJhz5TYF) | [Evar](https://open.spotify.com/artist/0YWTSwecJ4cKrEQjrh46la), [EQ](https://open.spotify.com/artist/1B8ycQsEGw3fUTkzWs5kFD) | [iD](https://open.spotify.com/album/4lQn6FJQ0tYewK6OaKYW83) | 2:05 |

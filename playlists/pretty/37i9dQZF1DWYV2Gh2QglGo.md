@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYV2Gh2QglGo.md) - [plain]
 
 > The home of Canadian country music\. Cover: Noah Brigden
 
-[Spotify](https://open.spotify.com/user/spotify) - 84,569 likes - 201 songs - 10 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 84,568 likes - 201 songs - 10 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/4wCJ7LHeFGJxtYRwCxFHOA">Charlene Meulenberg</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-71 songs - 3 hr 41 min
+72 songs - 3 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -35,6 +35,7 @@
 | [Falling Fast](https://open.spotify.com/track/0VsMUwqiV7vQpTBcyQFJiN) | [April Darby](https://open.spotify.com/artist/3hYoiohAx0QaaQ6bKfBmyq) | [Falling Fast](https://open.spotify.com/album/6SrZvzG41xmPawJTZSxfiQ) | 3:03 | 2022-07-25 | 2026-09-12 |
 | [Falling Fast](https://open.spotify.com/track/2jiV48bpvHRnxhnvjiU7G1) | [April Darby](https://open.spotify.com/artist/3hYoiohAx0QaaQ6bKfBmyq) | [Falling Fast](https://open.spotify.com/album/058E68fxknsRcGsDKP3xRV) | 3:03 | 2022-05-29 | 2022-07-26 |
 | [FLY AWAY](https://open.spotify.com/track/6xcC3CXu7MI0HFzSF5Zkh5) | [Sofia Sole](https://open.spotify.com/artist/7l4Os2z0JD7Lz8lKcBDdRO) | [FLY AWAY](https://open.spotify.com/album/60qE1C65gbxL7oStfjNGYE) | 3:09 | 2022-05-29 | 2026-09-12 |
+| [Found You](https://open.spotify.com/track/0oWlpyWyTwcOXHh72X6bgV) | [Craig Connelly](https://open.spotify.com/artist/78UUH1buA0gDtDnkX2dPgL), [Lasada](https://open.spotify.com/artist/036waz4w9csK4GHayAXNmR) | [Found You](https://open.spotify.com/album/39mNnOUH58zslTHVuTBkPG) | 4:36 | 2026-12-19 |  |
 | [Friends Online](https://open.spotify.com/track/2yiBmShIPmx7UqotxC25gd) | [Nambyar](https://open.spotify.com/artist/2OVh8vBXmBS9Sc5w6G5Ko9) | [How Would It Feel](https://open.spotify.com/album/3ZGIUHyrzEsvkE6e6OQAOd) | 4:42 | 2022-05-29 | 2026-09-12 |
 | [Heartbeat](https://open.spotify.com/track/6rs9noqED5d5SRVfK5evQC) | [Leroy Styles](https://open.spotify.com/artist/2MoxYOhy9ooC8KRcdgIFif), [Sydnee Carter](https://open.spotify.com/artist/2URnDoxQb8QV2GlfMVDy99) | [Heartbeat](https://open.spotify.com/album/3gzilPfL1qhPsSKjJ4RYlO) | 3:41 | 2022-05-29 | 2026-09-12 |
 | [Hier bij jou](https://open.spotify.com/track/4ppcWL675MFv1NRVP1SH6A) | [Quido van de Graaf](https://open.spotify.com/artist/0EeBSdffc4ckG8Yh9HOPuj) | [Hier bij jou](https://open.spotify.com/album/43dUIyykCYWuvmnia0Ab4t) | 2:51 | 2022-05-29 | 2026-09-11 |

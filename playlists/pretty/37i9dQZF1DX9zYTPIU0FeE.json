@@ -1,6 +1,6 @@
 {
   "description": "Journey through the sounds of South African Jazz. Cover: Saul Madiope",
-  "num_followers": 15051,
+  "num_followers": 15056,
   "original_name": "Jazz NEXT",
   "owner": {
     "name": "Spotify",
@@ -379,6 +379,22 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
+        "name": "Idabi Labantu",
+        "url": "https://open.spotify.com/album/16gWRJdfbaNMbTDIuUtp21"
+      },
+      "artists": [
+        {
+          "name": "iPhupho L'ka Biko",
+          "url": "https://open.spotify.com/artist/69TRZAKuYvfQEpDIkKYQaq"
+        }
+      ],
+      "duration_ms": 305071,
+      "name": "Idabi Labantu",
+      "url": "https://open.spotify.com/track/6qi5vAQlXgBjWPJfvqFo5u"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
         "name": "Days Begin To Sing",
         "url": "https://open.spotify.com/album/02Wod8VLumZiz6Qlr1vynH"
       },
@@ -411,22 +427,6 @@
       "duration_ms": 374388,
       "name": "Chance",
       "url": "https://open.spotify.com/track/1vxATOQuc29oW4nQOnbtNE"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
-        "name": "Idabi Labantu",
-        "url": "https://open.spotify.com/album/16gWRJdfbaNMbTDIuUtp21"
-      },
-      "artists": [
-        {
-          "name": "iPhupho L'ka Biko",
-          "url": "https://open.spotify.com/artist/69TRZAKuYvfQEpDIkKYQaq"
-        }
-      ],
-      "duration_ms": 305071,
-      "name": "Idabi Labantu",
-      "url": "https://open.spotify.com/track/6qi5vAQlXgBjWPJfvqFo5u"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -487,22 +487,6 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "Family Gathering",
-        "url": "https://open.spotify.com/album/7udmP1WAhbaQVLSw3nuvYD"
-      },
-      "artists": [
-        {
-          "name": "Vimbs Mavimbs",
-          "url": "https://open.spotify.com/artist/17miQtSakhWQ0YJQtNdCeN"
-        }
-      ],
-      "duration_ms": 296668,
-      "name": "Family Gathering",
-      "url": "https://open.spotify.com/track/7lxprar02ISIdUnNr4WeaT"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
         "name": "nomthandazo",
         "url": "https://open.spotify.com/album/0yaSKg83zo7r7TfTRBORs1"
       },
@@ -515,6 +499,22 @@
       "duration_ms": 232533,
       "name": "indlela",
       "url": "https://open.spotify.com/track/4eajZbdg8VneL3FBe1BoHO"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "Family Gathering",
+        "url": "https://open.spotify.com/album/7udmP1WAhbaQVLSw3nuvYD"
+      },
+      "artists": [
+        {
+          "name": "Vimbs Mavimbs",
+          "url": "https://open.spotify.com/artist/17miQtSakhWQ0YJQtNdCeN"
+        }
+      ],
+      "duration_ms": 296668,
+      "name": "Family Gathering",
+      "url": "https://open.spotify.com/track/7lxprar02ISIdUnNr4WeaT"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -675,8 +675,8 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "Common Ground",
-        "url": "https://open.spotify.com/album/0CxcBTRqAXosN7Ux6aNqAw"
+        "name": "Ransome",
+        "url": "https://open.spotify.com/album/1OVSlDC8KEWjuB7kpI2zHl"
       },
       "artists": [
         {
@@ -684,9 +684,9 @@
           "url": "https://open.spotify.com/artist/46zBMWkU58KyXCD5WuS3ha"
         }
       ],
-      "duration_ms": 398891,
-      "name": "Inveterate",
-      "url": "https://open.spotify.com/track/3rADL2yuY67rUBUs5o2Zib"
+      "duration_ms": 322073,
+      "name": "Ransome, Pt. 1",
+      "url": "https://open.spotify.com/track/6Qq0U6mp8ziiObrYHiVFwU"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -743,38 +743,6 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "Let The Sky Open Under Your Feet",
-        "url": "https://open.spotify.com/album/5KbTt2xYPBeZXvChMbMwec"
-      },
-      "artists": [
-        {
-          "name": "Skyjack",
-          "url": "https://open.spotify.com/artist/6gSBRCbcqIIaD7slbHymwa"
-        }
-      ],
-      "duration_ms": 395213,
-      "name": "Let The Sky Open Under Your Feet",
-      "url": "https://open.spotify.com/track/2Pe4C7EbOhkb2ELEGsLfDc"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
-        "name": "Ransome",
-        "url": "https://open.spotify.com/album/1OVSlDC8KEWjuB7kpI2zHl"
-      },
-      "artists": [
-        {
-          "name": "Kujenga",
-          "url": "https://open.spotify.com/artist/46zBMWkU58KyXCD5WuS3ha"
-        }
-      ],
-      "duration_ms": 322073,
-      "name": "Ransome, Pt. 1",
-      "url": "https://open.spotify.com/track/6Qq0U6mp8ziiObrYHiVFwU"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
         "name": "The Crossover II",
         "url": "https://open.spotify.com/album/3jyWT4o0KD5VMAuUAJM5BE"
       },
@@ -795,6 +763,38 @@
       "duration_ms": 129998,
       "name": "Brunch In Harlem",
       "url": "https://open.spotify.com/track/3DNguS5r1FV5U8nikhRkJ9"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "Common Ground",
+        "url": "https://open.spotify.com/album/0CxcBTRqAXosN7Ux6aNqAw"
+      },
+      "artists": [
+        {
+          "name": "Kujenga",
+          "url": "https://open.spotify.com/artist/46zBMWkU58KyXCD5WuS3ha"
+        }
+      ],
+      "duration_ms": 398891,
+      "name": "Inveterate",
+      "url": "https://open.spotify.com/track/3rADL2yuY67rUBUs5o2Zib"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "Let The Sky Open Under Your Feet",
+        "url": "https://open.spotify.com/album/5KbTt2xYPBeZXvChMbMwec"
+      },
+      "artists": [
+        {
+          "name": "Skyjack",
+          "url": "https://open.spotify.com/artist/6gSBRCbcqIIaD7slbHymwa"
+        }
+      ],
+      "duration_ms": 395213,
+      "name": "Let The Sky Open Under Your Feet",
+      "url": "https://open.spotify.com/track/2Pe4C7EbOhkb2ELEGsLfDc"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -911,22 +911,6 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "Ngoma",
-        "url": "https://open.spotify.com/album/6z90PwFcPKHcUDUEyqKFEL"
-      },
-      "artists": [
-        {
-          "name": "SPARTZ",
-          "url": "https://open.spotify.com/artist/2SLukHg2sfRgdzJunl2Dt3"
-        }
-      ],
-      "duration_ms": 337500,
-      "name": "Ngoma",
-      "url": "https://open.spotify.com/track/21HJycogNkwu5A3oaNY1e2"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
         "name": "Water from an Ancient Well",
         "url": "https://open.spotify.com/album/1uv54Z6J6BygVGHWYzFHN0"
       },
@@ -947,6 +931,22 @@
       "duration_ms": 244278,
       "name": "Water from an Ancient Well - Single Edit",
       "url": "https://open.spotify.com/track/3Bvd6K9tTXq51kJxtL9sbj"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "Ngoma",
+        "url": "https://open.spotify.com/album/6z90PwFcPKHcUDUEyqKFEL"
+      },
+      "artists": [
+        {
+          "name": "SPARTZ",
+          "url": "https://open.spotify.com/artist/2SLukHg2sfRgdzJunl2Dt3"
+        }
+      ],
+      "duration_ms": 337500,
+      "name": "Ngoma",
+      "url": "https://open.spotify.com/track/21HJycogNkwu5A3oaNY1e2"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -999,26 +999,6 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "ZINZA",
-        "url": "https://open.spotify.com/album/7zGVonHUJ4gCvcFNrol6qv"
-      },
-      "artists": [
-        {
-          "name": "BandaBanda",
-          "url": "https://open.spotify.com/artist/3OLZRJOs5iUQCJfzhRBT6k"
-        },
-        {
-          "name": "Fatoumata Diawara",
-          "url": "https://open.spotify.com/artist/4G5ZJny3HvX6Il7eHVfnNC"
-        }
-      ],
-      "duration_ms": 270120,
-      "name": "Ngeke!",
-      "url": "https://open.spotify.com/track/0Km8060UTy8Bd2pUnbRanR"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
         "name": "Homecoming (Part 1) [Revisited]",
         "url": "https://open.spotify.com/album/3L92zDOHjNuj33K1jWZJjT"
       },
@@ -1043,6 +1023,26 @@
       "duration_ms": 371396,
       "name": "Homecoming (Part 1) - Revisited",
       "url": "https://open.spotify.com/track/1S62PSTgmuEycOj5qJvjOH"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "ZINZA",
+        "url": "https://open.spotify.com/album/7zGVonHUJ4gCvcFNrol6qv"
+      },
+      "artists": [
+        {
+          "name": "BandaBanda",
+          "url": "https://open.spotify.com/artist/3OLZRJOs5iUQCJfzhRBT6k"
+        },
+        {
+          "name": "Fatoumata Diawara",
+          "url": "https://open.spotify.com/artist/4G5ZJny3HvX6Il7eHVfnNC"
+        }
+      ],
+      "duration_ms": 270120,
+      "name": "Ngeke!",
+      "url": "https://open.spotify.com/track/0Km8060UTy8Bd2pUnbRanR"
     },
     {
       "added_at": "2026-11-27 08:57:45",

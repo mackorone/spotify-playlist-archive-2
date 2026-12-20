@@ -2771,6 +2771,42 @@
     },
     {
       "album": {
+        "name": "INTRASONA",
+        "url": "https://open.spotify.com/album/0LmrLfMdlB3GMHDL0A2A61"
+      },
+      "artists": [
+        {
+          "name": "Pent Up Pup",
+          "url": "https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 110545,
+      "name": "DOG BLESS",
+      "url": "https://open.spotify.com/track/52EGnRVLvjoj0oQLibaZQm"
+    },
+    {
+      "album": {
+        "name": "INTRASONA",
+        "url": "https://open.spotify.com/album/0LmrLfMdlB3GMHDL0A2A61"
+      },
+      "artists": [
+        {
+          "name": "Pent Up Pup",
+          "url": "https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 271500,
+      "name": "DOG DAYS",
+      "url": "https://open.spotify.com/track/4LhTxI4fZSdVMBtEJjaII4"
+    },
+    {
+      "album": {
         "name": "Keychain",
         "url": "https://open.spotify.com/album/0YTa3pfGMUMjqtlfC3tp8I"
       },
@@ -5922,7 +5958,7 @@
       ],
       "date_added": "2024-07-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-01",
+      "date_removed": null,
       "duration_ms": 136423,
       "name": "JUST ARTIST STRUGGLES",
       "url": "https://open.spotify.com/track/2wZUYejbABGk8QPZZbadFa"

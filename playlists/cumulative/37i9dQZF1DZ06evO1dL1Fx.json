@@ -430,7 +430,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 105066,
       "name": "Eternity",
       "url": "https://open.spotify.com/track/4pKubmh1HlmJByL5OeBmz1"
@@ -574,7 +574,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 136200,
       "name": "Luminous Night",
       "url": "https://open.spotify.com/track/5Bc06izKiUTRgf92dxezwd"
@@ -1028,10 +1028,40 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 172720,
       "name": "The Road: 3. Hardangervidda I",
       "url": "https://open.spotify.com/track/09YtXZdqXFJ2yRpiVA4c1a"
+    },
+    {
+      "album": {
+        "name": "Dreamweaver",
+        "url": "https://open.spotify.com/album/0Rl8k1ma1GgJEQHZIskHGX"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "The Choir of Royal Holloway",
+          "url": "https://open.spotify.com/artist/1vasMRKeTuE5wtYduxAETj"
+        },
+        {
+          "name": "Royal Philharmonic Orchestra",
+          "url": "https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1"
+        },
+        {
+          "name": "Rupert Gough",
+          "url": "https://open.spotify.com/artist/5hzVruo6hza65D4Xz1iJsG"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200813,
+      "name": "The Road: 4. Hardangervidda II",
+      "url": "https://open.spotify.com/track/70vSLDMuw53qW5fottjiyK"
     },
     {
       "album": {

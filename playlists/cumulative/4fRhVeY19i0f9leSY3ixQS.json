@@ -286,7 +286,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 243000,
       "name": "1988",
       "url": "https://open.spotify.com/track/53pPNgSBI8cZdTOvUWJtCK"
@@ -358,7 +358,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 219635,
       "name": "27 Luglio",
       "url": "https://open.spotify.com/track/7K0FoVVI3y0rlyL0OL9YfZ"
@@ -520,7 +520,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 182458,
       "name": "7 Deep",
       "url": "https://open.spotify.com/track/6S9cfWVNtjxiI3uzOJkSm7"
@@ -920,7 +920,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 242993,
       "name": "Absence Of Light",
       "url": "https://open.spotify.com/track/59y49qm2IHGDhTYyQrOrLq"
@@ -3093,6 +3093,24 @@
     },
     {
       "album": {
+        "name": "Aurora Succession",
+        "url": "https://open.spotify.com/album/1mnaWoRKVoXzVFe5rh0lbU"
+      },
+      "artists": [
+        {
+          "name": "La Paille",
+          "url": "https://open.spotify.com/artist/1QTk8okhIb8ISXBHGNYtOc"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248000,
+      "name": "Aurora Succession",
+      "url": "https://open.spotify.com/track/6ci6TawtCjt53AWk3Q5ylI"
+    },
+    {
+      "album": {
         "name": "Auto-translate",
         "url": "https://open.spotify.com/album/6WY0SPKAAHoX147bBIuN9i"
       },
@@ -3500,7 +3518,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 230672,
       "name": "Bad Memory",
       "url": "https://open.spotify.com/track/1YmbHX3XirSkhRG1LcV40N"
@@ -6350,7 +6368,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 126560,
       "name": "Brand Nu Day",
       "url": "https://open.spotify.com/track/0gWZKPe2WB3UZrYzazZSDV"
@@ -6678,7 +6696,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 231022,
       "name": "Bridges",
       "url": "https://open.spotify.com/track/1TgECOpDv2qTVt0x5pobIa"
@@ -9471,6 +9489,24 @@
     },
     {
       "album": {
+        "name": "All I Think About Is Death & Sex",
+        "url": "https://open.spotify.com/album/1Aofm4aIG1MwsfV9FPkYYi"
+      },
+      "artists": [
+        {
+          "name": "Cult Lovely",
+          "url": "https://open.spotify.com/artist/60peBeYVeMZoxUQ2Jos14x"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131830,
+      "name": "Cold Hands",
+      "url": "https://open.spotify.com/track/5JUbK1fJgNQEKmLvA20sXj"
+    },
+    {
+      "album": {
         "name": "Cold Void",
         "url": "https://open.spotify.com/album/4U5TZLO36RiUtZq9BJTFkj"
       },
@@ -9916,7 +9952,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 180968,
       "name": "Content",
       "url": "https://open.spotify.com/track/12Q4p5rIXKB896e1xxf9PR"
@@ -10966,7 +11002,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 171462,
       "name": "Damned If She Breathes",
       "url": "https://open.spotify.com/track/0tjKD2jhHOUh5Ddvk6OQbb"
@@ -14520,7 +14556,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 218680,
       "name": "Eight Years - Remix",
       "url": "https://open.spotify.com/track/2kDsqbOWbxWgfCrI32j0mC"
@@ -15922,7 +15958,7 @@
       ],
       "date_added": "2026-07-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 216924,
       "name": "Fair Weather Friends",
       "url": "https://open.spotify.com/track/2wavKpqLdYX7zzUEWLsZEK"
@@ -17538,7 +17574,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 189140,
       "name": "FRACTURE",
       "url": "https://open.spotify.com/track/0DJNvMXd6ZWyH88akqiuHQ"
@@ -19865,6 +19901,24 @@
     },
     {
       "album": {
+        "name": "Grave Mistake",
+        "url": "https://open.spotify.com/album/2tusNAbkXGm5MDdjBOy1RW"
+      },
+      "artists": [
+        {
+          "name": "Neast",
+          "url": "https://open.spotify.com/artist/2UYmrvG9mfM0s41gPaRRAp"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203000,
+      "name": "Grave Mistake",
+      "url": "https://open.spotify.com/track/3H9RcSjx2yjEsLzpcYLKMm"
+    },
+    {
+      "album": {
         "name": "Gravedigger",
         "url": "https://open.spotify.com/album/3TeQgN8n5SdhVLwJ3wAjMq"
       },
@@ -21918,7 +21972,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 244997,
       "name": "HOLLOW CYLINDER",
       "url": "https://open.spotify.com/track/5edwow1sFprRGpiTQveon1"
@@ -22902,6 +22956,24 @@
       "duration_ms": 121840,
       "name": "I hate the Circus",
       "url": "https://open.spotify.com/track/2yzdcB6lEkKlbqqwJtGkUy"
+    },
+    {
+      "album": {
+        "name": "The Day the World Didn't End",
+        "url": "https://open.spotify.com/album/1SLrQD5bGttQgWRBtXCbl2"
+      },
+      "artists": [
+        {
+          "name": "Darrel Smith Jr",
+          "url": "https://open.spotify.com/artist/6YQ1CAyR0Y3z1POggouv6k"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 91254,
+      "name": "I Hate You",
+      "url": "https://open.spotify.com/track/1UpJikWKFSvjeK7cTRYK2j"
     },
     {
       "album": {
@@ -24214,6 +24286,24 @@
       "duration_ms": 181826,
       "name": "Impostor",
       "url": "https://open.spotify.com/track/5M2Xbywtmoe2wdhHy7gMHe"
+    },
+    {
+      "album": {
+        "name": "In A Heartbeat",
+        "url": "https://open.spotify.com/album/6jxK7RLoeIIim6PU2CgMFt"
+      },
+      "artists": [
+        {
+          "name": "Mike Power",
+          "url": "https://open.spotify.com/artist/6o38TL7BKpRI2FF4ohlo6b"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180041,
+      "name": "In A Heartbeat",
+      "url": "https://open.spotify.com/track/2bIq1AyYRGLgH3TwjYycky"
     },
     {
       "album": {
@@ -25662,7 +25752,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 242119,
       "name": "Jolly Ass",
       "url": "https://open.spotify.com/track/6VXEPcZEp3FbpZeYzcjtjD"
@@ -33506,7 +33596,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 178139,
       "name": "Not Thinking About Tomorrow",
       "url": "https://open.spotify.com/track/1XBRpBFJlMxW3FiPpoTwVK"
@@ -33560,7 +33650,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 155000,
       "name": "Not up for Grabs",
       "url": "https://open.spotify.com/track/6aSo76lr6l9l91oGNVGw0c"
@@ -33650,7 +33740,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 225854,
       "name": "Nothing Hits the Same",
       "url": "https://open.spotify.com/track/2gXlXZ4zBc2LMcBeOBfts7"
@@ -35482,7 +35572,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 206732,
       "name": "Palinuro",
       "url": "https://open.spotify.com/track/3GFtvziBK5oTDhIy6OMpEf"
@@ -36102,7 +36192,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 202059,
       "name": "Per restare qui",
       "url": "https://open.spotify.com/track/75M25E7g4ANiBevbz2FADd"
@@ -38580,7 +38670,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 152661,
       "name": "Red Flagg",
       "url": "https://open.spotify.com/track/1KF49XM6vRZdqos43gdTp9"
@@ -45568,7 +45658,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 174857,
       "name": "Superman (inner child anthem)",
       "url": "https://open.spotify.com/track/0vQBYCpgudaGTUqUnQ0v9c"
@@ -47540,7 +47630,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 219000,
       "name": "The Devil You Know",
       "url": "https://open.spotify.com/track/3FaqpZtM6NeUE9Is7DiOk7"
@@ -50402,7 +50492,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 156157,
       "name": "Too Dramatic, Too Paralyzed",
       "url": "https://open.spotify.com/track/2036p5xAA4IXOKHoRTuR9j"
@@ -55406,7 +55496,7 @@
       ],
       "date_added": "2026-06-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-22",
+      "date_removed": null,
       "duration_ms": 179923,
       "name": "You Don't Wanna Go Home",
       "url": "https://open.spotify.com/track/5TAd5qBYgM65fvHgAD0uAI"

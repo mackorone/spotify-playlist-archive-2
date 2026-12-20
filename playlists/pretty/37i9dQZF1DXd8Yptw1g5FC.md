@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 
 > CRUSH, EDIS ve haftanın en iyi çıkışları!
 
-[Spotify](https://open.spotify.com/user/spotify) - 332,620 likes - 143 songs - 7 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 332,799 likes - 143 songs - 7 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 | 13 | [Bazı Gerçekler \- V.2.0](https://open.spotify.com/track/1gGzUyD71JOKLwRpps5R7h) | [Tan Taşçı](https://open.spotify.com/artist/2rNgr1pkSDfxQTYhqCT45D), [Ceren Sagu](https://open.spotify.com/artist/4F85cxjAmlT0r7DZKu3ABX), [Esad Fidan](https://open.spotify.com/artist/6mtZUUdwq7pAGHVKG8Yswe) | [Bazı Gerçekler \(V.2.0\)](https://open.spotify.com/album/6IyLYuhTQRevEoYYxbp5W2) | 3:13 |
 | 14 | [Elimde Duran Fotoğrafın](https://open.spotify.com/track/1E2SAeCOwfl0hDHzJ30IPA) | [Safir](https://open.spotify.com/artist/6JmsCPdSkII4u4eOY0HS3X), [Yener Çevik](https://open.spotify.com/artist/5rBUMBV7L6zPsEKnlgiOm9) | [Elimde Duran Fotoğrafın](https://open.spotify.com/album/6BcLY3yxwLX8uW2u2NPvNY) | 2:25 |
 | 15 | [Say To Me](https://open.spotify.com/track/44ohP9B1IRTh0OZ86ONeFy) | [Sean Paul](https://open.spotify.com/artist/3Isy6kedDrgPYoTS1dazA9), [Barrington Levy](https://open.spotify.com/artist/5mMuiFhh7faS7qxnTLRA6u) | [Say To Me](https://open.spotify.com/album/2uKSWMXdPsB8VdjQZKXqyR) | 3:05 |
-| 16 | [Yağmur](https://open.spotify.com/track/559Frov8ypgigGHfBjRllE) | [Doçend](https://open.spotify.com/artist/6Jn6KXd0JB8BKedEf92fpX), [Sancak](https://open.spotify.com/artist/3IiSjfHNSsynS08uC6w9u3) | [Yağmur](https://open.spotify.com/album/1of3LPX9c08fOlMzpJiB4o) | 2:53 |
+| 16 | [Yağmur 2.0](https://open.spotify.com/track/559Frov8ypgigGHfBjRllE) | [Doçend](https://open.spotify.com/artist/6Jn6KXd0JB8BKedEf92fpX), [Sancak](https://open.spotify.com/artist/3IiSjfHNSsynS08uC6w9u3) | [Yağmur 2.0](https://open.spotify.com/album/1of3LPX9c08fOlMzpJiB4o) | 2:53 |
 | 17 | [vasiyet](https://open.spotify.com/track/738T9j1VjSGY8JTyWcgYYT) | [wayb](https://open.spotify.com/artist/29gpTAlwRTTA0LPefQr22Y), [Afra](https://open.spotify.com/artist/4TofTRvEUQsznrSPnYnHx9) | [vasiyet](https://open.spotify.com/album/40gQ8mCkyXMnPXFvgNLDlh) | 2:41 |
 | 18 | [The Middle](https://open.spotify.com/track/19ENwEDaZUKwYYvpSGwo19) | [The Chainsmokers](https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp), [Crankdat](https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb) | [Light Year](https://open.spotify.com/album/3PtsVImJvWzoEeaCZJA0r4) | 3:06 |
 | 19 | [İhtimaller](https://open.spotify.com/track/1csZN6IMPIn2atAr3YQs6V) | [Pınar Soykan](https://open.spotify.com/artist/7pTztLjOOA9VWk2E0rYQkJ), [Furkaner](https://open.spotify.com/artist/4ykWcjdf4zhyro66SWXsB6) | [İhtimaller](https://open.spotify.com/album/5L8g1TYfYj8bhzWdBTjWkr) | 2:48 |

@@ -1,6 +1,6 @@
 {
   "description": "Just lean back and enjoy relaxed beats.",
-  "num_followers": 1999827,
+  "num_followers": 1999704,
   "original_name": "Chillout Lounge",
   "owner": {
     "name": "Spotify",
@@ -791,22 +791,6 @@
     {
       "added_at": "2026-08-07 04:01:24",
       "album": {
-        "name": "Calmy / Slowly",
-        "url": "https://open.spotify.com/album/3UyHlhjnsAOdoxKoA5CpH0"
-      },
-      "artists": [
-        {
-          "name": "Chris Luno",
-          "url": "https://open.spotify.com/artist/2fttFhhXMsCbJgf9KqSGcq"
-        }
-      ],
-      "duration_ms": 208690,
-      "name": "Calmy",
-      "url": "https://open.spotify.com/track/4j18Cq3PmR4TmOz9ooec2P"
-    },
-    {
-      "added_at": "2026-08-07 04:01:24",
-      "album": {
         "name": "The Lovers",
         "url": "https://open.spotify.com/album/2YVUSJsWAhCSQGCS7KrN11"
       },
@@ -823,6 +807,22 @@
       "duration_ms": 204363,
       "name": "The Lovers",
       "url": "https://open.spotify.com/track/422o6ex3eHTXDc2DtOFh7R"
+    },
+    {
+      "added_at": "2026-08-07 04:01:24",
+      "album": {
+        "name": "Calmy / Slowly",
+        "url": "https://open.spotify.com/album/3UyHlhjnsAOdoxKoA5CpH0"
+      },
+      "artists": [
+        {
+          "name": "Chris Luno",
+          "url": "https://open.spotify.com/artist/2fttFhhXMsCbJgf9KqSGcq"
+        }
+      ],
+      "duration_ms": 208690,
+      "name": "Calmy",
+      "url": "https://open.spotify.com/track/4j18Cq3PmR4TmOz9ooec2P"
     },
     {
       "added_at": "2026-08-07 04:01:24",
@@ -927,22 +927,6 @@
     {
       "added_at": "2026-08-07 04:01:24",
       "album": {
-        "name": "Barracudas EP",
-        "url": "https://open.spotify.com/album/1B0KEF9AAm5mesLSGo5hhJ"
-      },
-      "artists": [
-        {
-          "name": "Andr\u00e9 Aguado",
-          "url": "https://open.spotify.com/artist/6USxBSmx4wkhLW61dT1DgC"
-        }
-      ],
-      "duration_ms": 253098,
-      "name": "Barracudas",
-      "url": "https://open.spotify.com/track/64x1uZe5weXDU9S8dwyWYk"
-    },
-    {
-      "added_at": "2026-08-07 04:01:24",
-      "album": {
         "name": "Beau",
         "url": "https://open.spotify.com/album/5BiZr5UfayYF60iP9624TT"
       },
@@ -955,22 +939,6 @@
       "duration_ms": 152618,
       "name": "Beau",
       "url": "https://open.spotify.com/track/56xQeo2Z64CwjDGLi4OGni"
-    },
-    {
-      "added_at": "2026-08-07 04:01:24",
-      "album": {
-        "name": "Vella",
-        "url": "https://open.spotify.com/album/0WSLBPf8mXcAFQpaq6EteH"
-      },
-      "artists": [
-        {
-          "name": "Valante",
-          "url": "https://open.spotify.com/artist/3s1vSYK2eb5fflFHezIbUh"
-        }
-      ],
-      "duration_ms": 282526,
-      "name": "Rissa",
-      "url": "https://open.spotify.com/track/3UxADbf7B5ZCuJxSxdbf5O"
     },
     {
       "added_at": "2026-08-07 04:01:24",
@@ -1007,18 +975,34 @@
     {
       "added_at": "2026-08-07 04:01:24",
       "album": {
-        "name": "Don't Worry",
-        "url": "https://open.spotify.com/album/3GJxRhegDoOkFd727RlTS1"
+        "name": "Barracudas EP",
+        "url": "https://open.spotify.com/album/1B0KEF9AAm5mesLSGo5hhJ"
       },
       "artists": [
         {
-          "name": "Mellowdy",
-          "url": "https://open.spotify.com/artist/2qcHi6YzCJYvbHIs0jvHGc"
+          "name": "Andr\u00e9 Aguado",
+          "url": "https://open.spotify.com/artist/6USxBSmx4wkhLW61dT1DgC"
         }
       ],
-      "duration_ms": 144354,
-      "name": "Don't Worry",
-      "url": "https://open.spotify.com/track/1a6r66Fc1mvkgQ4A2XP5Mk"
+      "duration_ms": 253098,
+      "name": "Barracudas",
+      "url": "https://open.spotify.com/track/64x1uZe5weXDU9S8dwyWYk"
+    },
+    {
+      "added_at": "2026-08-07 04:01:24",
+      "album": {
+        "name": "Vella",
+        "url": "https://open.spotify.com/album/0WSLBPf8mXcAFQpaq6EteH"
+      },
+      "artists": [
+        {
+          "name": "Valante",
+          "url": "https://open.spotify.com/artist/3s1vSYK2eb5fflFHezIbUh"
+        }
+      ],
+      "duration_ms": 282526,
+      "name": "Rissa",
+      "url": "https://open.spotify.com/track/3UxADbf7B5ZCuJxSxdbf5O"
     },
     {
       "added_at": "2026-08-07 04:01:24",
@@ -1039,6 +1023,22 @@
       "duration_ms": 130819,
       "name": "Zula",
       "url": "https://open.spotify.com/track/2OC0kob06GxOeWL9TxCHds"
+    },
+    {
+      "added_at": "2026-08-07 04:01:24",
+      "album": {
+        "name": "Don't Worry",
+        "url": "https://open.spotify.com/album/3GJxRhegDoOkFd727RlTS1"
+      },
+      "artists": [
+        {
+          "name": "Mellowdy",
+          "url": "https://open.spotify.com/artist/2qcHi6YzCJYvbHIs0jvHGc"
+        }
+      ],
+      "duration_ms": 144354,
+      "name": "Don't Worry",
+      "url": "https://open.spotify.com/track/1a6r66Fc1mvkgQ4A2XP5Mk"
     },
     {
       "added_at": "2026-08-07 04:01:24",
@@ -1227,22 +1227,6 @@
     {
       "added_at": "2026-08-07 04:01:24",
       "album": {
-        "name": "Vibrant Presence",
-        "url": "https://open.spotify.com/album/25yfnORQ9evqQ3bdd0UpnL"
-      },
-      "artists": [
-        {
-          "name": "Dye O",
-          "url": "https://open.spotify.com/artist/3AihmaPi9Wr3O7z578f6mH"
-        }
-      ],
-      "duration_ms": 215520,
-      "name": "Vibrant Presence",
-      "url": "https://open.spotify.com/track/3rvXYpm4BncYG1iZd2EDUk"
-    },
-    {
-      "added_at": "2026-08-07 04:01:24",
-      "album": {
         "name": "A Glitch",
         "url": "https://open.spotify.com/album/3m5DMoORrvBiIaBDzDjDrv"
       },
@@ -1255,6 +1239,22 @@
       "duration_ms": 198314,
       "name": "A Glitch",
       "url": "https://open.spotify.com/track/2aIkJY5Fqg5F5r09nk47GG"
+    },
+    {
+      "added_at": "2026-08-07 04:01:24",
+      "album": {
+        "name": "Vibrant Presence",
+        "url": "https://open.spotify.com/album/25yfnORQ9evqQ3bdd0UpnL"
+      },
+      "artists": [
+        {
+          "name": "Dye O",
+          "url": "https://open.spotify.com/artist/3AihmaPi9Wr3O7z578f6mH"
+        }
+      ],
+      "duration_ms": 215520,
+      "name": "Vibrant Presence",
+      "url": "https://open.spotify.com/track/3rvXYpm4BncYG1iZd2EDUk"
     },
     {
       "added_at": "2026-08-07 04:01:24",
@@ -1291,22 +1291,6 @@
       "duration_ms": 172000,
       "name": "BITTERSUITE",
       "url": "https://open.spotify.com/track/2ZeL4tbxmbRdy9ITO3q2eR"
-    },
-    {
-      "added_at": "2026-08-07 04:01:24",
-      "album": {
-        "name": "No Stress in Cres",
-        "url": "https://open.spotify.com/album/4R3hOElsUNXGykwoXwdsef"
-      },
-      "artists": [
-        {
-          "name": "Sound Nomaden",
-          "url": "https://open.spotify.com/artist/1R4DbF6CAroRPIDBAkPIi0"
-        }
-      ],
-      "duration_ms": 291305,
-      "name": "No Stress in Cres",
-      "url": "https://open.spotify.com/track/0gRVYjk3IFVQBUtfdoLc5W"
     },
     {
       "added_at": "2026-08-07 04:01:24",
@@ -1359,6 +1343,22 @@
     {
       "added_at": "2026-08-07 04:01:24",
       "album": {
+        "name": "No Stress in Cres",
+        "url": "https://open.spotify.com/album/4R3hOElsUNXGykwoXwdsef"
+      },
+      "artists": [
+        {
+          "name": "Sound Nomaden",
+          "url": "https://open.spotify.com/artist/1R4DbF6CAroRPIDBAkPIi0"
+        }
+      ],
+      "duration_ms": 291305,
+      "name": "No Stress in Cres",
+      "url": "https://open.spotify.com/track/0gRVYjk3IFVQBUtfdoLc5W"
+    },
+    {
+      "added_at": "2026-08-07 04:01:24",
+      "album": {
         "name": "As Long As You Love Me",
         "url": "https://open.spotify.com/album/6rhRsutNATQlnIarYSAC8m"
       },
@@ -1407,18 +1407,22 @@
     {
       "added_at": "2026-08-07 04:01:24",
       "album": {
-        "name": "Mukiwa",
-        "url": "https://open.spotify.com/album/1bcZrChvD2hTnjERAZUgOo"
+        "name": "Your Light",
+        "url": "https://open.spotify.com/album/6HZj6UYuBMmQFnj3Al8z6v"
       },
       "artists": [
         {
-          "name": "Jones Meadow",
-          "url": "https://open.spotify.com/artist/3MK71khOrqZwGpyfYzwKXR"
+          "name": "Sunmoon",
+          "url": "https://open.spotify.com/artist/5AUNYfOEjduhpVTnozqYxv"
+        },
+        {
+          "name": "James Hersey",
+          "url": "https://open.spotify.com/artist/0lzV2CiahHRiGd6qpADtPS"
         }
       ],
-      "duration_ms": 258124,
-      "name": "Mukiwa",
-      "url": "https://open.spotify.com/track/1Cq1IvarVqiQ3bU7TYhdsd"
+      "duration_ms": 162500,
+      "name": "Your Light",
+      "url": "https://open.spotify.com/track/15zgTTprtCpllRcMPUWG4f"
     },
     {
       "added_at": "2026-08-07 04:01:24",
@@ -1443,22 +1447,18 @@
     {
       "added_at": "2026-08-07 04:01:24",
       "album": {
-        "name": "Your Light",
-        "url": "https://open.spotify.com/album/6HZj6UYuBMmQFnj3Al8z6v"
+        "name": "Mukiwa",
+        "url": "https://open.spotify.com/album/1bcZrChvD2hTnjERAZUgOo"
       },
       "artists": [
         {
-          "name": "Sunmoon",
-          "url": "https://open.spotify.com/artist/5AUNYfOEjduhpVTnozqYxv"
-        },
-        {
-          "name": "James Hersey",
-          "url": "https://open.spotify.com/artist/0lzV2CiahHRiGd6qpADtPS"
+          "name": "Jones Meadow",
+          "url": "https://open.spotify.com/artist/3MK71khOrqZwGpyfYzwKXR"
         }
       ],
-      "duration_ms": 162500,
-      "name": "Your Light",
-      "url": "https://open.spotify.com/track/15zgTTprtCpllRcMPUWG4f"
+      "duration_ms": 258124,
+      "name": "Mukiwa",
+      "url": "https://open.spotify.com/track/1Cq1IvarVqiQ3bU7TYhdsd"
     },
     {
       "added_at": "2026-08-07 04:01:24",
@@ -1499,22 +1499,6 @@
     {
       "added_at": "2026-08-07 04:01:24",
       "album": {
-        "name": "Alike / Surface",
-        "url": "https://open.spotify.com/album/7bW443i5eXrdKMV2bXtOLk"
-      },
-      "artists": [
-        {
-          "name": "Jones Meadow",
-          "url": "https://open.spotify.com/artist/3MK71khOrqZwGpyfYzwKXR"
-        }
-      ],
-      "duration_ms": 195147,
-      "name": "Alike",
-      "url": "https://open.spotify.com/track/7eH248LazDFbqSZVWSUufn"
-    },
-    {
-      "added_at": "2026-08-07 04:01:24",
-      "album": {
         "name": "Dont Let Go",
         "url": "https://open.spotify.com/album/6q3wkxd0NSe2S34P1DplUV"
       },
@@ -1543,6 +1527,22 @@
       "duration_ms": 394762,
       "name": "Never Thought",
       "url": "https://open.spotify.com/track/7J6C6egjH7ZmFMko8ESITj"
+    },
+    {
+      "added_at": "2026-08-07 04:01:24",
+      "album": {
+        "name": "Alike / Surface",
+        "url": "https://open.spotify.com/album/7bW443i5eXrdKMV2bXtOLk"
+      },
+      "artists": [
+        {
+          "name": "Jones Meadow",
+          "url": "https://open.spotify.com/artist/3MK71khOrqZwGpyfYzwKXR"
+        }
+      ],
+      "duration_ms": 195147,
+      "name": "Alike",
+      "url": "https://open.spotify.com/track/7eH248LazDFbqSZVWSUufn"
     },
     {
       "added_at": "2026-08-07 04:01:24",
@@ -1707,22 +1707,6 @@
     {
       "added_at": "2026-08-07 04:01:24",
       "album": {
-        "name": "flux de vibrations",
-        "url": "https://open.spotify.com/album/5alTmX5H7d7W8JTWQwxYM9"
-      },
-      "artists": [
-        {
-          "name": "Paon Bleu",
-          "url": "https://open.spotify.com/artist/4WYWCaNbo0tE3g7D3CEjzZ"
-        }
-      ],
-      "duration_ms": 176052,
-      "name": "flux de vibrations",
-      "url": "https://open.spotify.com/track/44pzUk3UueCxKWuj8rbfvu"
-    },
-    {
-      "added_at": "2026-08-07 04:01:24",
-      "album": {
         "name": "Love Tonight",
         "url": "https://open.spotify.com/album/2WdG47U5Pnd7sPZMkJh9hV"
       },
@@ -1735,6 +1719,22 @@
       "duration_ms": 174739,
       "name": "Love Tonight",
       "url": "https://open.spotify.com/track/7upogXdc53IaJBvkR4L0Vj"
+    },
+    {
+      "added_at": "2026-08-07 04:01:24",
+      "album": {
+        "name": "flux de vibrations",
+        "url": "https://open.spotify.com/album/5alTmX5H7d7W8JTWQwxYM9"
+      },
+      "artists": [
+        {
+          "name": "Paon Bleu",
+          "url": "https://open.spotify.com/artist/4WYWCaNbo0tE3g7D3CEjzZ"
+        }
+      ],
+      "duration_ms": 176052,
+      "name": "flux de vibrations",
+      "url": "https://open.spotify.com/track/44pzUk3UueCxKWuj8rbfvu"
     },
     {
       "added_at": "2026-08-07 04:01:24",

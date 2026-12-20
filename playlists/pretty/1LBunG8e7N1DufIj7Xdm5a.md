@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,626 songs - 13 day 2 hr 47 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,629 songs - 13 day 2 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5471,7 +5471,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5461 | [Stand By Me](https://open.spotify.com/track/3SdTKo2uVsxFblQjpScoHy) | [Ben E\. King](https://open.spotify.com/artist/3plJVWt88EqjvtuB4ZDRV3) | [Don't Play That Song \(Mono\)](https://open.spotify.com/album/18Fj7coTfyMi7mEPXIweN7) | 3:00 |
 | 5462 | [What's Love Got to Do with It](https://open.spotify.com/track/4kOfxxnW1ukZdsNbCKY9br) | [Tina Turner](https://open.spotify.com/artist/1zuJe6b1roixEKMOtyrEak) | [What's Love Got to Do with It?](https://open.spotify.com/album/5HmYiJnUkFuciiqRrAAv4o) | 3:46 |
 | 5463 | [Baby, I Love Your Way](https://open.spotify.com/track/2le9fblYnfoLr9dkZIsJUa) | [Big Mountain](https://open.spotify.com/artist/0Jeckitay8SbvKwqAzWuYH) | [Unity](https://open.spotify.com/album/079QiYtMEMsGPv0TNAWZPe) | 4:09 |
-| 5464 | [Truly Madly Deeply](https://open.spotify.com/track/013AWvizllIUEC2FOBzOnh) | [Savage Garden](https://open.spotify.com/artist/3NRFinRTEqUCfaTTZmk8ek) | [Savage Garden](https://open.spotify.com/album/64peTvbTLBDeSBu0GsCRE4) | 4:37 |
+| 5464 | [Truly Madly Deeply \- US Version](https://open.spotify.com/track/013AWvizllIUEC2FOBzOnh) | [Savage Garden](https://open.spotify.com/artist/3NRFinRTEqUCfaTTZmk8ek) | [Savage Garden](https://open.spotify.com/album/64peTvbTLBDeSBu0GsCRE4) | 4:37 |
 | 5465 | [Material Girl](https://open.spotify.com/track/7bkyXSi4GtVfD7itZRUR3e) | [Madonna](https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW) | [Like a Virgin](https://open.spotify.com/album/2IU9ftOgyRL2caQGWK1jjX) | 4:00 |
 | 5466 | [Dancing Queen](https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr) | [ABBA](https://open.spotify.com/artist/0LcJLqbBmaGUft1e9Mm8HV) | [Arrival](https://open.spotify.com/album/1V6a99EbTTIegOhWoPxYI9) | 3:50 |
 | 5467 | [Dreams](https://open.spotify.com/track/1lbXEepatjRVjoG8pZMtdp) | [Fleetwood Mac](https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X) | [Greatest Hits](https://open.spotify.com/album/0LfM3PGkXE6KvJEE1HkOnz) | 4:14 |
@@ -5634,5 +5634,8 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5624 | [No se si viste](https://open.spotify.com/track/0ozrNexIXvE7Jmxbmbmonz) | [Quiet Horizon Waves](https://open.spotify.com/artist/4FrytmPi4F5nDr9yxn5uPh) | [No se si viste](https://open.spotify.com/album/0SEbSanJakOzEZ0um34Fhq) | 2:45 |
 | 5625 | [Je m'en fous](https://open.spotify.com/track/1SPKyhwzomQMePyAa1wTz2) | [ANGELO](https://open.spotify.com/artist/6TDcDHUYcKAmqdabRHToIG) | [Je m'en fous](https://open.spotify.com/album/6vpICETgp57a0HbzAfAFlT) | 4:19 |
 | 5626 | [Lise](https://open.spotify.com/track/56T0eHmjOAWEMAgr7Dltej) | [The Poisoners](https://open.spotify.com/artist/5RfzwapHjOVV5qPkPWgilR) | [The Poisoners](https://open.spotify.com/album/5CoXFKJlRmSIs1HPrAJSFb) | 3:40 |
+| 5627 | [L'Anima Non Muore](https://open.spotify.com/track/0ZlC7ojq2BadKL5iVHHW8o) | [Ghery DJ](https://open.spotify.com/artist/4ctaN43l6SdbHJf3whZlo6) | [L'Anima Non Muore](https://open.spotify.com/album/6WFCjOFRuORWUayKR4l3yq) | 4:04 |
+| 5628 | [Tropical Chill](https://open.spotify.com/track/19OCnUvRm496xFgedwIVjn) | [Mistika Vibz](https://open.spotify.com/artist/0fCofM5jiVA9qVGYQIZpAe) | [Tropical Chill](https://open.spotify.com/album/1sNzdTmG41ddkmTkqbqbVH) | 2:48 |
+| 5629 | [Bandido](https://open.spotify.com/track/1hIMoIq7VlQzu5Uomk3Khy) | [Mala Fama G](https://open.spotify.com/artist/6CmxGetOUMaZvdL2QQeLRY), [EL TIO ZETTA](https://open.spotify.com/artist/52prEhuq9zDgQht8UfCLe0) | [Bandido](https://open.spotify.com/album/5WUvYWNx8c8XghVtoKGf7R) | 2:44 |
 
-Snapshot ID: `AAALYD1qefpxqdjoieQWKexDGKI5VmcO`
+Snapshot ID: `AAALY9l+ig8X6RHxfDeIOh7gTD67JtD7`

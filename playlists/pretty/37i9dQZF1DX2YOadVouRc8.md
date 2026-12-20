@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2YOadVouRc8.md) - [plain]
 
 > afrobeats: best served chill
 
-[Spotify](https://open.spotify.com/user/spotify) - 51,644 likes - 80 songs - 3 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 51,671 likes - 80 songs - 3 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -50,8 +50,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2YOadVouRc8.md) - [plain]
 | 40 | [Ferawa](https://open.spotify.com/track/0N1DsTvTxWE6fjN1kjIOgh) | [Magixx](https://open.spotify.com/artist/0rskhjcLm5BxjwZDRs4142), [Shoday](https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW) | [Ferawa](https://open.spotify.com/album/1a53BwC3qZc8pVO2eb67tr) | 2:29 |
 | 41 | [TOO LIT](https://open.spotify.com/track/2yirN2SCfxotgZi6xwipv4) | [Victony](https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG) | [STARLIFE](https://open.spotify.com/album/7mj5fvMdUDCtTy9HPpjBHr) | 2:04 |
 | 42 | [YoYo](https://open.spotify.com/track/1KIv5Z3YLlURsQ8e2OwXuo) | [Joshua Baraka](https://open.spotify.com/artist/3sjmAVaeka80SCvK69bedW) | [YoYo](https://open.spotify.com/album/50zFt2TgGXsfDnf6W0gYys) | 3:20 |
-| 43 | [Money Lingo](https://open.spotify.com/track/6D8hcXxA3Eyu3JWKXwjEbh) | [Lojay](https://open.spotify.com/artist/3ONGmday8YN8AkbsRk01iL) | [Money Lingo](https://open.spotify.com/album/32FoDV663F5kdRb1ct0hKM) | 2:39 |
-| 44 | [Bully](https://open.spotify.com/track/1MkuUagmzdRVZj6dPdoKJW) | [Monaky](https://open.spotify.com/artist/3pUdWI84GUyM40TiEKXR6Q) | [Bully](https://open.spotify.com/album/2Q4Qfg1RqBjjcTWFDSv0P7) | 2:26 |
+| 43 | [Bully](https://open.spotify.com/track/1MkuUagmzdRVZj6dPdoKJW) | [Monaky](https://open.spotify.com/artist/3pUdWI84GUyM40TiEKXR6Q) | [Bully](https://open.spotify.com/album/2Q4Qfg1RqBjjcTWFDSv0P7) | 2:26 |
+| 44 | [Money Lingo](https://open.spotify.com/track/6D8hcXxA3Eyu3JWKXwjEbh) | [Lojay](https://open.spotify.com/artist/3ONGmday8YN8AkbsRk01iL) | [Money Lingo](https://open.spotify.com/album/32FoDV663F5kdRb1ct0hKM) | 2:39 |
 | 45 | [Pretty Nun](https://open.spotify.com/track/6TX6IMV1PAlpSlrmVFurNA) | [Chella](https://open.spotify.com/artist/3Idn4rRQLKL7cDHbaWx3GI) | [Pretty Nun](https://open.spotify.com/album/1veGoY6KzA20jq35UD5kdB) | 3:31 |
 | 46 | [2FRESH](https://open.spotify.com/track/0UBGGJAUGlzl7nQ3DIUbnm) | [Victony](https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG) | [STARLIFE](https://open.spotify.com/album/7mj5fvMdUDCtTy9HPpjBHr) | 2:34 |
 | 47 | [Na Money](https://open.spotify.com/track/3t1pZTZDedrrHRbxlXeVA1) | [DJ Tunez](https://open.spotify.com/artist/64oW4P0vsDhlorOxZKQi6a), [Shoday](https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW) | [In Tunez We Trust Vol\. 1](https://open.spotify.com/album/7juWJSfCEy4gJ5AfQF63RO) | 3:22 |
@@ -67,8 +67,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2YOadVouRc8.md) - [plain]
 | 57 | [Masculine Love](https://open.spotify.com/track/4qwFfzcMM1qoOxxmCJBti4) | [Llona](https://open.spotify.com/artist/3hz0ZIs5SlEnlK0ML7FmNc) | [On The Road](https://open.spotify.com/album/3Jf7CAW4GkcpfPpXfli4Oa) | 3:05 |
 | 58 | [Shy Lover](https://open.spotify.com/track/7miAnx549SadDs2wFvAzSZ) | [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9) | [Shy Lover](https://open.spotify.com/album/0MFGCY6DDl4rA0Y10S8W5I) | 2:43 |
 | 59 | [Find Our Way](https://open.spotify.com/track/2TxqCxyA3R7542kTBeD5wh) | [LULU.](https://open.spotify.com/artist/65hPbr4xlxQ3jLfAqKv0Ch) | [Find Our Way](https://open.spotify.com/album/4DMnTXKuLVkjWYivU7XzaQ) | 2:33 |
-| 60 | [0pay](https://open.spotify.com/track/2VZDOoKIs7TWZB2dxSshrO) | [Minz](https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT), [Blaqbonez](https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W) | [0pay](https://open.spotify.com/album/4IBb63cAgOlMPJ6Ga5umub) | 2:38 |
-| 61 | [Into You](https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH) | [Boj](https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW), [Kunmie](https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF) | [Comfort Zone Vol 1](https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8) | 2:41 |
+| 60 | [Into You](https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH) | [Boj](https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW), [Kunmie](https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF) | [Comfort Zone Vol 1](https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8) | 2:41 |
+| 61 | [0pay](https://open.spotify.com/track/2VZDOoKIs7TWZB2dxSshrO) | [Minz](https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT), [Blaqbonez](https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W) | [0pay](https://open.spotify.com/album/4IBb63cAgOlMPJ6Ga5umub) | 2:38 |
 | 62 | [CUTLASS](https://open.spotify.com/track/5jD8HMgbV74dlOA7WZdK1I) | [Juls](https://open.spotify.com/artist/7BIkk865pwBrSZetA8Izic), [Projexx](https://open.spotify.com/artist/2DFzMI8SSWPYBBSxVF7b2N), [Pa Salieu](https://open.spotify.com/artist/290nCNEce1y6rfoJiO2rK7) | [JUNCTION](https://open.spotify.com/album/4NHInxPNr71YfYTLl90XNe) | 2:49 |
 | 63 | [Apala Groove](https://open.spotify.com/track/3DRcePAOqjaqfpjV5nlLy9) | [DJ Tunez](https://open.spotify.com/artist/64oW4P0vsDhlorOxZKQi6a), [Terry Apala](https://open.spotify.com/artist/0lHE0lpGvHJWcbieicn5wM) | [Apala Groove](https://open.spotify.com/album/4Fi4ydQzaJ2709uu2yQMNr) | 3:35 |
 | 64 | [How It Feels](https://open.spotify.com/track/56AqS7gEgU1q258EVDZeGT) | [Mannywellz](https://open.spotify.com/artist/3fP3g1UvspOUHoeT4QUoLL), [Wale](https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE) | [How It Feels](https://open.spotify.com/album/6O5y0QRemVryP7gGNZutzH) | 2:36 |

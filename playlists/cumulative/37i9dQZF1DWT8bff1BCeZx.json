@@ -11184,7 +11184,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 263810,
       "name": "Jesus is Life (JIL)",
       "url": "https://open.spotify.com/track/1mSEK1rRQoejMU2ckPVoXf"
@@ -12431,6 +12431,24 @@
     },
     {
       "album": {
+        "name": "Gratitude",
+        "url": "https://open.spotify.com/album/4zN1xpWCXUKETpWoAjiAzJ"
+      },
+      "artists": [
+        {
+          "name": "Joepraize",
+          "url": "https://open.spotify.com/artist/36zaJBikfrPslhG3cYnv8s"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 304921,
+      "name": "LORD I'M GRATEFUL",
+      "url": "https://open.spotify.com/track/6dXTX3YiPjOs4LdM0tj9Or"
+    },
+    {
+      "album": {
         "name": "Lord I\u2019m Grateful",
         "url": "https://open.spotify.com/album/7IYiEzriD4pVzV94XwoMiW"
       },
@@ -13356,6 +13374,24 @@
       "duration_ms": 195398,
       "name": "MIGHTY",
       "url": "https://open.spotify.com/track/3xNjE6DkeGcbY609vKInbD"
+    },
+    {
+      "album": {
+        "name": "CHRISTO DISCO (Deluxe)",
+        "url": "https://open.spotify.com/album/0G4FTW0V8k9HQDR5F17ViV"
+      },
+      "artists": [
+        {
+          "name": "AratheJay",
+          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185793,
+      "name": "Mighty Defender",
+      "url": "https://open.spotify.com/track/7JfAnCSbINnSfR8TZ171O2"
     },
     {
       "album": {
@@ -24758,7 +24794,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 361846,
       "name": "You have done me well",
       "url": "https://open.spotify.com/track/6O0L0N1TKQpAbWg5VREspl"

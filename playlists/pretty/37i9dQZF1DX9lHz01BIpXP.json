@@ -1,6 +1,6 @@
 {
   "description": "Die beste in Afrikaanse Hip Hop. Cover: Ziggy4x",
-  "num_followers": 3791,
+  "num_followers": 3795,
   "original_name": "Afrikaanse Hip Hop",
   "owner": {
     "name": "Spotify",
@@ -887,6 +887,26 @@
     {
       "added_at": "2025-06-27 09:27:23",
       "album": {
+        "name": "Don",
+        "url": "https://open.spotify.com/album/1Mc6atryEO6LZZAhVlwgS5"
+      },
+      "artists": [
+        {
+          "name": "Interlecc Za",
+          "url": "https://open.spotify.com/artist/2cxm02LkeTCk6MlJcsiCrv"
+        },
+        {
+          "name": "Profit CPT",
+          "url": "https://open.spotify.com/artist/63ApYqxoOmMlvFm6RjyeNq"
+        }
+      ],
+      "duration_ms": 179043,
+      "name": "Don",
+      "url": "https://open.spotify.com/track/5ZgA7T4JNxagkTWrdMPdMc"
+    },
+    {
+      "added_at": "2025-06-27 09:27:23",
+      "album": {
         "name": "Ek Sal Nie Lieg Nie",
         "url": "https://open.spotify.com/album/0P2QBEdQVwvUwQJXWVJ4mQ"
       },
@@ -907,22 +927,6 @@
     {
       "added_at": "2025-06-27 09:27:23",
       "album": {
-        "name": "Exs Die Ou",
-        "url": "https://open.spotify.com/album/6QJR1nAn1kQzI0s8uc85J4"
-      },
-      "artists": [
-        {
-          "name": "Mr Heinz",
-          "url": "https://open.spotify.com/artist/1ONbGb6rAiwalf2VHjsdxL"
-        }
-      ],
-      "duration_ms": 186723,
-      "name": "Exs Die Ou",
-      "url": "https://open.spotify.com/track/3ka1g6KZDn50XNLVDatqcP"
-    },
-    {
-      "added_at": "2025-06-27 09:27:23",
-      "album": {
         "name": "Staan Uit",
         "url": "https://open.spotify.com/album/0mvIsFDJYMjnYqNOlRaiPw"
       },
@@ -939,22 +943,18 @@
     {
       "added_at": "2025-06-27 09:27:23",
       "album": {
-        "name": "Don",
-        "url": "https://open.spotify.com/album/1Mc6atryEO6LZZAhVlwgS5"
+        "name": "Exs Die Ou",
+        "url": "https://open.spotify.com/album/6QJR1nAn1kQzI0s8uc85J4"
       },
       "artists": [
         {
-          "name": "Interlecc Za",
-          "url": "https://open.spotify.com/artist/2cxm02LkeTCk6MlJcsiCrv"
-        },
-        {
-          "name": "Profit CPT",
-          "url": "https://open.spotify.com/artist/63ApYqxoOmMlvFm6RjyeNq"
+          "name": "Mr Heinz",
+          "url": "https://open.spotify.com/artist/1ONbGb6rAiwalf2VHjsdxL"
         }
       ],
-      "duration_ms": 179043,
-      "name": "Don",
-      "url": "https://open.spotify.com/track/5ZgA7T4JNxagkTWrdMPdMc"
+      "duration_ms": 186723,
+      "name": "Exs Die Ou",
+      "url": "https://open.spotify.com/track/3ka1g6KZDn50XNLVDatqcP"
     },
     {
       "added_at": "2025-06-27 09:27:23",

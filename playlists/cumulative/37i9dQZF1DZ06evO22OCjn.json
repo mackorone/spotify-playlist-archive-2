@@ -351,6 +351,28 @@
     },
     {
       "album": {
+        "name": "SWAGUU (DELUXE)",
+        "url": "https://open.spotify.com/album/7hJoEolpazuYeutOKmYwa0"
+      },
+      "artists": [
+        {
+          "name": "Seyi Vibez",
+          "url": "https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx"
+        },
+        {
+          "name": "Burna Boy",
+          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146440,
+      "name": "Aza mi (feat. Burna Boy)",
+      "url": "https://open.spotify.com/track/457qCjhjhaagvcyMaxjxkQ"
+    },
+    {
+      "album": {
         "name": "B. D'OR (feat. Wizkid)",
         "url": "https://open.spotify.com/album/5A5mRL4y540qRyt9N6MNdZ"
       },
@@ -366,7 +388,7 @@
       ],
       "date_added": "2026-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 189800,
       "name": "B. D'OR (feat. Wizkid)",
       "url": "https://open.spotify.com/track/1n6vbblzNmLgkfyPiQK4Ig"
@@ -1272,7 +1294,7 @@
       ],
       "date_added": "2024-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 187609,
       "name": "Gbona",
       "url": "https://open.spotify.com/track/1PlYxNrefqOBvk52umixt9"
@@ -1794,6 +1816,28 @@
       "duration_ms": 152824,
       "name": "Kilometre",
       "url": "https://open.spotify.com/track/0oQgoesQJq0fRnWOY1D73g"
+    },
+    {
+      "album": {
+        "name": "SWAGUU (DELUXE)",
+        "url": "https://open.spotify.com/album/7hJoEolpazuYeutOKmYwa0"
+      },
+      "artists": [
+        {
+          "name": "Seyi Vibez",
+          "url": "https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx"
+        },
+        {
+          "name": "Burna Boy",
+          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146916,
+      "name": "Korin (feat. Burna Boy)",
+      "url": "https://open.spotify.com/track/3DeUqiIXw3wKmSdBnkHcBT"
     },
     {
       "album": {

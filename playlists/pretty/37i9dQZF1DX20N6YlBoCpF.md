@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX20N6YlBoCpF.md) - [plain]
 
 > Al die nuutste Afrikaanse musiek met Tasha, GSTRiNG, Henru, Hushpuppy en meer!
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,297 likes - 80 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,298 likes - 80 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -57,7 +57,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX20N6YlBoCpF.md) - [plain]
 | 47 | [Lekker Kuier](https://open.spotify.com/track/7I5bBYq26tojt4BIKLUxVH) | [Daniel Hoffmann](https://open.spotify.com/artist/3JdglLgnqthoUlF5m1cBGX) | [Lekker Kuier](https://open.spotify.com/album/6K1gw8w9SZKbjWBapaSoej) | 3:02 |
 | 48 | [Vanaf Vreemdelinge](https://open.spotify.com/track/4MByQJ9KMcdqyWnJ2mZRpD) | [Siklus](https://open.spotify.com/artist/7bk6pvA7GKYb9g60cudGJs) | [Vanaf Vreemdelinge](https://open.spotify.com/album/57zvrKXCJBrZw43IUwH7Bc) | 3:58 |
 | 49 | [Engel Op Aarde \(feat\. Barto\)](https://open.spotify.com/track/65e0IZMa4RsOQBiuo4oTZQ) | [Droomsindroom](https://open.spotify.com/artist/36P4zQxOGCSabr44bXS8kW), [Barto](https://open.spotify.com/artist/0A9Qss9nQZjLNmlFAPuydC) | [Engel Op Aarde \(feat\. Barto\)](https://open.spotify.com/album/2A8j4DpQB9zY43b0qNyZsL) | 2:42 |
-| 50 | [Tusen\-In Kind](https://open.spotify.com/track/5RlSUKKtDxAbOuwJN9e4Qr) | [Felecia Pretorius](https://open.spotify.com/artist/1CIGVRZkaalHIJ4TUxfSbB) | [Tusen\-In Kind](https://open.spotify.com/album/1f17FAwvpiYRgUka469bUW) | 3:11 |
+| 50 | [Tussen\-In Kind](https://open.spotify.com/track/5RlSUKKtDxAbOuwJN9e4Qr) | [Felecia Pretorius](https://open.spotify.com/artist/1CIGVRZkaalHIJ4TUxfSbB) | [Tussen\-In Kind](https://open.spotify.com/album/1f17FAwvpiYRgUka469bUW) | 3:11 |
 | 51 | [Reané](https://open.spotify.com/track/7LL7M3y3COAW6Atuy6Uxxv) | [Hennas](https://open.spotify.com/artist/4Po3zvrGkk4GaqzFkfBuyw) | [Reané](https://open.spotify.com/album/4DTSxBfBuyghqGu1zamhYu) | 3:08 |
 | 52 | [Vêr Vêr Weg](https://open.spotify.com/track/7uJN8sQmKIVjwP86zD5VAs) | [Jammer](https://open.spotify.com/artist/4fFAhBaPkNqlELaWEY9jHf) | [Vêr Vêr Weg](https://open.spotify.com/album/66md4bDuY3vmGWqmvwwGgF) | 2:05 |
 | 53 | [Wanneer Is Die Woord](https://open.spotify.com/track/0NZpM596JZOd1LxZMEaRZS) | [Juan Boucher](https://open.spotify.com/artist/1XyiWEHBHDPuVDaxajN1ZH) | [Ek Is Bereid](https://open.spotify.com/album/1UKv7jrpL669na8ULmKAMj) | 3:28 |

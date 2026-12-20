@@ -1,12 +1,12 @@
 {
   "description": "Your weekly update of the most played tracks right now - Brazil.",
-  "num_followers": 250019,
+  "num_followers": 250073,
   "original_name": "Top Songs - Brazil",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "Mri0YAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
       "added_at": "2026-12-18 18:15:20",
@@ -1380,8 +1380,8 @@
           "url": "https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY"
         },
         {
-          "name": "Men\u00f3 Prod\u00edgio",
-          "url": "https://open.spotify.com/artist/1CH99bkFw0BvyhuBfDzaNh"
+          "name": "MC Jvila",
+          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
         },
         {
           "name": "MC Meno K",
@@ -1392,16 +1392,16 @@
           "url": "https://open.spotify.com/artist/5b5iPEtmmilqQQJ673Va4s"
         },
         {
-          "name": "MC Jvila",
-          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
-        },
-        {
           "name": "MUC4",
           "url": "https://open.spotify.com/artist/45tpYMlsyruhEpOVf6rE8M"
         },
         {
           "name": "Mc Lele JP",
           "url": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
+        },
+        {
+          "name": "Men\u00f3 Prod\u00edgio",
+          "url": "https://open.spotify.com/artist/1CH99bkFw0BvyhuBfDzaNh"
         }
       ],
       "duration_ms": 426666,

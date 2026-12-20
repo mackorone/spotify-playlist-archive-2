@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa71eg5j9dKZ.md) - [plain]
 
 > The home for alternative electronic music\. Cover: ATRIP
 
-[Spotify](https://open.spotify.com/user/spotify) - 546,995 likes - 100 songs - 6 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 546,988 likes - 100 songs - 6 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -91,7 +91,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa71eg5j9dKZ.md) - [plain]
 | 81 | [Forgetful Angel](https://open.spotify.com/track/5DswW6DJY5ahdWFcvAG8KS) | [DJ Python](https://open.spotify.com/artist/1LoZxxInSyuVFKSMAB4BPl), [Tony Bontana](https://open.spotify.com/artist/65KD0ITHfxE6ix28iRAZdl) | [Forgetful Angel](https://open.spotify.com/album/0joqV38S9QIxfwIWdmdrV4) | 4:03 |
 | 82 | [Sad Piano House \- Kelbin Remix](https://open.spotify.com/track/0R6QT8YxsM940uOb833wak) | [Daphni](https://open.spotify.com/artist/4nhvb6x9ZhPiYCzrHDNia9), [Kelbin](https://open.spotify.com/artist/08lwmg7ki4mdO5VN7cKdi6) | [Sad Piano House / Cloudy \(Kelbin Remixes\)](https://open.spotify.com/album/6S7g5c37if5FAFyiX8TmOf) | 4:33 |
 | 83 | [Unquiet](https://open.spotify.com/track/15Uu1CX29BRj53cZAZWnm4) | [Otik](https://open.spotify.com/artist/6yvENIf7GmNwYnspB8UCpB) | [Unquiet](https://open.spotify.com/album/6MIvVDCq7XgFiG5VIeVmvS) | 4:43 |
-| 84 | [Tere Bin](https://open.spotify.com/track/4mlJPRX7pJ00ZhnSdTHiJg) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl) | [Tere Bin](https://open.spotify.com/album/6jbk6MREl2XfBhMqC2CtJn) | 3:27 |
+| 84 | [Tere Bin](https://open.spotify.com/track/4mlJPRX7pJ00ZhnSdTHiJg) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl), [Partners in Rhyme](https://open.spotify.com/artist/29EuGFxmto4dmwNkrthLK7) | [Tere Bin](https://open.spotify.com/album/6jbk6MREl2XfBhMqC2CtJn) | 3:27 |
 | 85 | [Flecks](https://open.spotify.com/track/1kFuUDSo0yObN3LshaMC5T) | [Max Cooper](https://open.spotify.com/artist/0WSSKmoRbxqLf3MnXInQ2J), [LSB](https://open.spotify.com/artist/7M5ogsZnEm96Va8wLKvftN) | [Flecks / Hash](https://open.spotify.com/album/18hdUoQhXbcZ8xwnQs8ap7) | 4:54 |
 | 86 | [The Ladder](https://open.spotify.com/track/1nZu07VvySocuOdQ1jQuUg) | [George FitzGerald](https://open.spotify.com/artist/3KOHpygRuo1ruQAbEneR3t) | [The Ladder](https://open.spotify.com/album/0BnvRhQDmp6pPITNv9jqAs) | 4:09 |
 | 87 | [Put Your Guard Down](https://open.spotify.com/track/2uUWh99vL74YaGWKDJZaVy) | [DOREY](https://open.spotify.com/artist/5P7dSJOFqnDQ3oY1Q7z0id) | [Put Your Guard Down](https://open.spotify.com/album/5VMb6YeQyFmmtN4FNn18iu) | 5:17 |

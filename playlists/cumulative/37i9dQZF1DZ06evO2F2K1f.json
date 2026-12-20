@@ -161,6 +161,24 @@
     },
     {
       "album": {
+        "name": "Window of the World",
+        "url": "https://open.spotify.com/album/0Cw7HeT41mHj2RSEeOVVhC"
+      },
+      "artists": [
+        {
+          "name": "Alan Hawkshaw",
+          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 61226,
+      "name": "Arts Class",
+      "url": "https://open.spotify.com/track/5YS4wxMWKAEy5aD3TWONos"
+    },
+    {
+      "album": {
         "name": "Bruton BRI6: Frontiers of Science",
         "url": "https://open.spotify.com/album/69yhwzUOl8NMtkS4GatWat"
       },
@@ -862,7 +880,7 @@
       ],
       "date_added": "2024-02-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 187404,
       "name": "Dark Vision",
       "url": "https://open.spotify.com/track/5WuOblWMG2QcshyAU0eKxN"
@@ -1052,7 +1070,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 155807,
       "name": "Delivery Date",
       "url": "https://open.spotify.com/track/4L52veCQjEWqchlfnxl9tA"
@@ -1458,7 +1476,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 136086,
       "name": "Gingerbread",
       "url": "https://open.spotify.com/track/5MmtlCXtL6FUAEwlHPczFq"
@@ -1476,7 +1494,7 @@
       ],
       "date_added": "2022-05-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 137374,
       "name": "Gingerbread",
       "url": "https://open.spotify.com/track/4lIVwUYL7ZmTjXs8hUWiab"
@@ -1806,7 +1824,7 @@
       ],
       "date_added": "2022-05-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 329789,
       "name": "In The Clouds",
       "url": "https://open.spotify.com/track/4DwjPKXBx1HmHSIEbr2y25"
@@ -2212,7 +2230,7 @@
       ],
       "date_added": "2022-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 264352,
       "name": "Marrakech",
       "url": "https://open.spotify.com/track/5g8V7qpugfxt7rKyL7oEwB"
@@ -2466,7 +2484,7 @@
       ],
       "date_added": "2022-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 169215,
       "name": "Mystique Voyage",
       "url": "https://open.spotify.com/track/4sgv8AIbpS2ABbxVtiOCCc"
@@ -3530,7 +3548,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 108971,
       "name": "Studio 69",
       "url": "https://open.spotify.com/track/2KfVbQxpjred2kz6nMI3xe"
@@ -3548,7 +3566,7 @@
       ],
       "date_added": "2022-05-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-11",
+      "date_removed": null,
       "duration_ms": 114440,
       "name": "Studio 69",
       "url": "https://open.spotify.com/track/2hETyXkSvWidMCtUAd5xFZ"

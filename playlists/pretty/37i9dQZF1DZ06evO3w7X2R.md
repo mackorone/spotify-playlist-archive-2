@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3w7X2R.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 389 likes - 14 songs - 37 min 55 sec
+[Spotify](https://open.spotify.com/user/spotify) - 390 likes - 15 songs - 41 min 12 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,8 +19,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3w7X2R.md) - [plain]
 | 9 | [Tricks Are For Kids \- R&B ONLY SESSIONS](https://open.spotify.com/track/4qoevvvgdBvLY7BnK8BHqX) | [R&B ONLY](https://open.spotify.com/artist/48zrLqRRtFQ7jAeWNs1j7F), [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW) | [Tricks Are For Kids \- R&B ONLY SESSIONS](https://open.spotify.com/album/4ZhCMvtcCk18y1BJHtM1kS) | 2:08 |
 | 10 | [Catchabody](https://open.spotify.com/track/16vGnsL61LARux3T9hqBjJ) | [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW) | [At Least She's Beautiful](https://open.spotify.com/album/3kTzp0zFyAUnm2YP2YxHpL) | 3:01 |
 | 11 | [War Without Me](https://open.spotify.com/track/3sNethWu4xE0fs3kobPyQI) | [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh), [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW) | [War Without Me](https://open.spotify.com/album/42MnatGgN4VJBQVIKnp8Vi) | 2:39 |
-| 12 | [Loud Silence](https://open.spotify.com/track/7oy8nSUaWx7hMBl2xSDAc9) | [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW), [Jaymin](https://open.spotify.com/artist/0E75S8bHq2dxcl9WGQvn94) | [At Least She's Beautiful](https://open.spotify.com/album/3kTzp0zFyAUnm2YP2YxHpL) | 2:49 |
-| 13 | [Same Ole Dreams](https://open.spotify.com/track/6hCzYVmRGvPCpCAh3AdMXS) | [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW), [Nali](https://open.spotify.com/artist/3CMbroLqMKEfk0BMcfz5h9) | [At Least She's Beautiful](https://open.spotify.com/album/3kTzp0zFyAUnm2YP2YxHpL) | 2:44 |
-| 14 | [Know Now](https://open.spotify.com/track/6WItNAzTTmewC6v4Ineux7) | [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW) | [At Least She's Beautiful](https://open.spotify.com/album/3kTzp0zFyAUnm2YP2YxHpL) | 2:31 |
+| 12 | [Listen While I'm Honest](https://open.spotify.com/track/6DJjSyTAJhsvUkg1P6KKrS) | [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh), [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW) | [CALL ME WHILE I'M HONEST](https://open.spotify.com/album/5mMdn24iiKqM0FIhJ9nXHC) | 3:16 |
+| 13 | [Loud Silence](https://open.spotify.com/track/7oy8nSUaWx7hMBl2xSDAc9) | [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW), [Jaymin](https://open.spotify.com/artist/0E75S8bHq2dxcl9WGQvn94) | [At Least She's Beautiful](https://open.spotify.com/album/3kTzp0zFyAUnm2YP2YxHpL) | 2:49 |
+| 14 | [Same Ole Dreams](https://open.spotify.com/track/6hCzYVmRGvPCpCAh3AdMXS) | [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW), [Nali](https://open.spotify.com/artist/3CMbroLqMKEfk0BMcfz5h9) | [At Least She's Beautiful](https://open.spotify.com/album/3kTzp0zFyAUnm2YP2YxHpL) | 2:44 |
+| 15 | [Know Now](https://open.spotify.com/track/6WItNAzTTmewC6v4Ineux7) | [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW) | [At Least She's Beautiful](https://open.spotify.com/album/3kTzp0zFyAUnm2YP2YxHpL) | 2:31 |
 
-Snapshot ID: `ayHUgAAAAABOycTJPPDKKi3oWM6m12+a`
+Snapshot ID: `ayR3gAAAAACCL+p2nBxXpTucfAAY+6Cx`

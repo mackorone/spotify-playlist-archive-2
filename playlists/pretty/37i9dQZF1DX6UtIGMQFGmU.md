@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6UtIGMQFGmU.md) - [plain]
 
 > Gamma waves at 40 Hz and above\. For concentration and studying.
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,320 likes - 100 songs - 4 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,476 likes - 100 songs - 4 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6UtIGMQFGmU.md) - [plain]
 | 99 | [Breaking Walls Gamma \(60\-107hz\)](https://open.spotify.com/track/2gc4HYHB0UYE18cAC7Pddc) | [Misted Minds](https://open.spotify.com/artist/0OKqDI3WyLeYdZA5xd6hdU) | [Breaking Walls Gamma \(60\-107hz\)](https://open.spotify.com/album/0VSo867aIqwHSoRfiQYeaT) | 2:44 |
 | 100 | [Moving Forward Gamma 87\-117hz](https://open.spotify.com/track/2XSpSm9vdIgLWppjR5SGit) | [Dream State](https://open.spotify.com/artist/1luJRbb6O7s7dczdofVIVs) | [Moving Forward Gamma 87\-117hz](https://open.spotify.com/album/5ovGinFpNl1gOg9RFkuOAI) | 2:48 |
 
-Snapshot ID: `AAAAAHKNAhf7vpcIa2AZDwunC2d/UmvK`
+Snapshot ID: `AAAAAPEn8ZsE1tSkv1vFLBgFjjAgHVFh`

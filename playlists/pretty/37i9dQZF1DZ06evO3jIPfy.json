@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 104562,
+  "num_followers": 104572,
   "original_name": "This Is Yo-Yo Ma",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayMmAAAAAACZnS9O3ujnBLJjJAr66Cj+",
+  "snapshot_id": "ayR3gAAAAADF9Hhc86VI5li7KXP+xCSd",
   "tracks": [
     {
       "added_at": null,
@@ -36,8 +36,8 @@
       },
       "artists": [
         {
-          "name": "Johannes Brahms",
-          "url": "https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq"
+          "name": "Camille Saint-Sa\u00ebns",
+          "url": "https://open.spotify.com/artist/436sYg6CZhNefQJogaXeK0"
         },
         {
           "name": "Yo-Yo Ma",
@@ -48,9 +48,9 @@
           "url": "https://open.spotify.com/artist/7JmDqds7Y1LRSWZVM8e0Og"
         }
       ],
-      "duration_ms": 109800,
-      "name": "Wiegenlied, Op. 49, No. 4 (Arr. for Cello and Piano) [Brahms Lullaby]",
-      "url": "https://open.spotify.com/track/59cPOVxrn3Yjwydl1pullI"
+      "duration_ms": 174266,
+      "name": "The Carnival of the Animals, R. 125: XIII. The Swan (Arr. for Cello and Piano)",
+      "url": "https://open.spotify.com/track/0jOnZhF75V68VsBObWx2XO"
     },
     {
       "added_at": null,
@@ -176,8 +176,8 @@
       },
       "artists": [
         {
-          "name": "Camille Saint-Sa\u00ebns",
-          "url": "https://open.spotify.com/artist/436sYg6CZhNefQJogaXeK0"
+          "name": "Johannes Brahms",
+          "url": "https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq"
         },
         {
           "name": "Yo-Yo Ma",
@@ -188,9 +188,9 @@
           "url": "https://open.spotify.com/artist/7JmDqds7Y1LRSWZVM8e0Og"
         }
       ],
-      "duration_ms": 174266,
-      "name": "The Carnival of the Animals, R. 125: XIII. The Swan (Arr. for Cello and Piano)",
-      "url": "https://open.spotify.com/track/0jOnZhF75V68VsBObWx2XO"
+      "duration_ms": 109800,
+      "name": "Wiegenlied, Op. 49, No. 4 (Arr. for Cello and Piano) [Brahms Lullaby]",
+      "url": "https://open.spotify.com/track/59cPOVxrn3Yjwydl1pullI"
     },
     {
       "added_at": null,
@@ -335,26 +335,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Bach: Unaccompanied Cello Suites (Remastered)",
-        "url": "https://open.spotify.com/album/2OpnKgmVYPEN2GldgBponI"
-      },
-      "artists": [
-        {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
-        },
-        {
-          "name": "Yo-Yo Ma",
-          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
-        }
-      ],
-      "duration_ms": 176293,
-      "name": "Cello Suite No. 1 in G Major, BWV 1007: IV. Sarabande",
-      "url": "https://open.spotify.com/track/7jOJwH4kze92qMREpVI4cr"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Essential Yo-Yo Ma",
         "url": "https://open.spotify.com/album/528CHvW7EMT21kVKwZfu5N"
       },
@@ -371,6 +351,26 @@
       "duration_ms": 346853,
       "name": "Tha\u00efs: M\u00e9ditation (Arr. for Cello & Piano)",
       "url": "https://open.spotify.com/track/1suv0FzP6WA1rIK7tSJ1oH"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Bach: Unaccompanied Cello Suites (Remastered)",
+        "url": "https://open.spotify.com/album/2OpnKgmVYPEN2GldgBponI"
+      },
+      "artists": [
+        {
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+        },
+        {
+          "name": "Yo-Yo Ma",
+          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
+        }
+      ],
+      "duration_ms": 176293,
+      "name": "Cello Suite No. 1 in G Major, BWV 1007: IV. Sarabande",
+      "url": "https://open.spotify.com/track/7jOJwH4kze92qMREpVI4cr"
     },
     {
       "added_at": null,
@@ -451,22 +451,30 @@
     {
       "added_at": null,
       "album": {
-        "name": "Bach: Unaccompanied Cello Suites (Remastered)",
-        "url": "https://open.spotify.com/album/2OpnKgmVYPEN2GldgBponI"
+        "name": "Haydn: Cello Concertos (Remastered)",
+        "url": "https://open.spotify.com/album/7M3Q7tG8qbEjk91laYhHIA"
       },
       "artists": [
         {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+          "name": "Joseph Haydn",
+          "url": "https://open.spotify.com/artist/656RXuyw7CE0dtjdPgjJV6"
         },
         {
           "name": "Yo-Yo Ma",
           "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
+        },
+        {
+          "name": "English Chamber Orchestra",
+          "url": "https://open.spotify.com/artist/2DO4p3CPDnInsJfg0jFfaF"
+        },
+        {
+          "name": "Jos\u00e9-Luis Garcia",
+          "url": "https://open.spotify.com/artist/3cQxD3FIUmh3VTeXAcAaoS"
         }
       ],
-      "duration_ms": 186013,
-      "name": "Cello Suite No. 1 in G Major, BWV 1007: V. Menuets I & II",
-      "url": "https://open.spotify.com/track/4JXQV1LS3lw09MwCFFASso"
+      "duration_ms": 493800,
+      "name": "Cello Concerto No. 1 in C Major, Hob. VIIb:1: II. Adagio",
+      "url": "https://open.spotify.com/track/3cc1BpGtocKOEnROApTv8M"
     },
     {
       "added_at": null,
@@ -495,30 +503,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Haydn: Cello Concertos (Remastered)",
-        "url": "https://open.spotify.com/album/7M3Q7tG8qbEjk91laYhHIA"
+        "name": "Bach: Unaccompanied Cello Suites (Remastered)",
+        "url": "https://open.spotify.com/album/2OpnKgmVYPEN2GldgBponI"
       },
       "artists": [
         {
-          "name": "Joseph Haydn",
-          "url": "https://open.spotify.com/artist/656RXuyw7CE0dtjdPgjJV6"
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
         },
         {
           "name": "Yo-Yo Ma",
           "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
-        },
-        {
-          "name": "English Chamber Orchestra",
-          "url": "https://open.spotify.com/artist/2DO4p3CPDnInsJfg0jFfaF"
-        },
-        {
-          "name": "Jos\u00e9-Luis Garcia",
-          "url": "https://open.spotify.com/artist/3cQxD3FIUmh3VTeXAcAaoS"
         }
       ],
-      "duration_ms": 493800,
-      "name": "Cello Concerto No. 1 in C Major, Hob. VIIb:1: II. Adagio",
-      "url": "https://open.spotify.com/track/3cc1BpGtocKOEnROApTv8M"
+      "duration_ms": 186013,
+      "name": "Cello Suite No. 1 in G Major, BWV 1007: V. Menuets I & II",
+      "url": "https://open.spotify.com/track/4JXQV1LS3lw09MwCFFASso"
     },
     {
       "added_at": null,
@@ -835,38 +835,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Beethoven for Three: Symphony No. 3 \"Eroica\" and Leonore Overture No. 3",
-        "url": "https://open.spotify.com/album/3Hw8f8DBaeohURaMuWo2Bb"
-      },
-      "artists": [
-        {
-          "name": "Ludwig van Beethoven",
-          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
-        },
-        {
-          "name": "Yo-Yo Ma",
-          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
-        },
-        {
-          "name": "Leonidas Kavakos",
-          "url": "https://open.spotify.com/artist/16XP6b4v1MdN8UYRBlgVKn"
-        },
-        {
-          "name": "Emanuel Ax",
-          "url": "https://open.spotify.com/artist/17yd2V3A2UmwD0a00hmjX5"
-        },
-        {
-          "name": "Antoine Tamestit",
-          "url": "https://open.spotify.com/artist/31U8AuKww3USO1uWfUBnlr"
-        }
-      ],
-      "duration_ms": 812000,
-      "name": "Leonore Overture No. 3 in C Major, Op. 72b",
-      "url": "https://open.spotify.com/track/3Yz8BuiJ47zkKpbYhFPHMw"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Piano Trio No. 3 in C Minor, Op. 1, No. 3/II. Andante cantabile con variazioni",
         "url": "https://open.spotify.com/album/68q3yTkL4BARSPZDzaOkSa"
       },
@@ -891,6 +859,26 @@
       "duration_ms": 458586,
       "name": "Piano Trio No. 3 in C Minor, Op. 1, No. 3: II. Andante cantabile con variazioni",
       "url": "https://open.spotify.com/track/0F2Htrs5xXvQaid44GLIHq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Bach: Cello Suites Nos. 1, 5 & 6",
+        "url": "https://open.spotify.com/album/3cvjMNWg7t46NyDZzujfNg"
+      },
+      "artists": [
+        {
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+        },
+        {
+          "name": "Yo-Yo Ma",
+          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
+        }
+      ],
+      "duration_ms": 227026,
+      "name": "Cello Suite No. 1 in G Major, BWV 1007: II. Allemande",
+      "url": "https://open.spotify.com/track/69YGQcPqbb7uwqNHKZcbiE"
     },
     {
       "added_at": null,
@@ -935,22 +923,34 @@
     {
       "added_at": null,
       "album": {
-        "name": "Bach: Cello Suites Nos. 1, 5 & 6",
-        "url": "https://open.spotify.com/album/3cvjMNWg7t46NyDZzujfNg"
+        "name": "Beethoven for Three: Symphony No. 3 \"Eroica\" and Leonore Overture No. 3",
+        "url": "https://open.spotify.com/album/3Hw8f8DBaeohURaMuWo2Bb"
       },
       "artists": [
         {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+          "name": "Ludwig van Beethoven",
+          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
         },
         {
           "name": "Yo-Yo Ma",
           "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
+        },
+        {
+          "name": "Leonidas Kavakos",
+          "url": "https://open.spotify.com/artist/16XP6b4v1MdN8UYRBlgVKn"
+        },
+        {
+          "name": "Emanuel Ax",
+          "url": "https://open.spotify.com/artist/17yd2V3A2UmwD0a00hmjX5"
+        },
+        {
+          "name": "Antoine Tamestit",
+          "url": "https://open.spotify.com/artist/31U8AuKww3USO1uWfUBnlr"
         }
       ],
-      "duration_ms": 227026,
-      "name": "Cello Suite No. 1 in G Major, BWV 1007: II. Allemande",
-      "url": "https://open.spotify.com/track/69YGQcPqbb7uwqNHKZcbiE"
+      "duration_ms": 812000,
+      "name": "Leonore Overture No. 3 in C Major, Op. 72b",
+      "url": "https://open.spotify.com/track/3Yz8BuiJ47zkKpbYhFPHMw"
     },
     {
       "added_at": null,
@@ -1179,6 +1179,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Six Evolutions - Bach: Cello Suites",
+        "url": "https://open.spotify.com/album/6XaCGjrIRFiS5D5IVg66vb"
+      },
+      "artists": [
+        {
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+        },
+        {
+          "name": "Yo-Yo Ma",
+          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
+        }
+      ],
+      "duration_ms": 108413,
+      "name": "Unaccompanied Cello Suite No. 2 in D Minor, BWV 1008: III. Courante",
+      "url": "https://open.spotify.com/track/1xvvuNKdndTwtS6EH4AxFZ"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Symphony No. 3 in E-Flat Major, Op. 55 \"Eroica\"/III. Scherzo. Allegro vivace",
         "url": "https://open.spotify.com/album/0Z3NEbszFJ6dMTCIloKdQP"
       },
@@ -1207,26 +1227,6 @@
       "duration_ms": 343786,
       "name": "Symphony No. 3 in E-Flat Major, Op. 55 \"Eroica\": III. Scherzo. Allegro vivace",
       "url": "https://open.spotify.com/track/6boOjP1lz9HUKZBe8xlOh2"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Six Evolutions - Bach: Cello Suites",
-        "url": "https://open.spotify.com/album/6XaCGjrIRFiS5D5IVg66vb"
-      },
-      "artists": [
-        {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
-        },
-        {
-          "name": "Yo-Yo Ma",
-          "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
-        }
-      ],
-      "duration_ms": 108413,
-      "name": "Unaccompanied Cello Suite No. 2 in D Minor, BWV 1008: III. Courante",
-      "url": "https://open.spotify.com/track/1xvvuNKdndTwtS6EH4AxFZ"
     },
     {
       "added_at": null,
@@ -1279,30 +1279,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Goat Rodeo Sessions",
-        "url": "https://open.spotify.com/album/3P7xbl4YB4T73vWRHgcHMa"
+        "name": "Six Evolutions - Bach: Cello Suites",
+        "url": "https://open.spotify.com/album/6XaCGjrIRFiS5D5IVg66vb"
       },
       "artists": [
         {
-          "name": "Stuart Duncan",
-          "url": "https://open.spotify.com/artist/53pmIwVqcTM68qW6PVhjW2"
-        },
-        {
-          "name": "Edgar Meyer",
-          "url": "https://open.spotify.com/artist/7jkhwa4XMe9XSt1r0AWNqD"
-        },
-        {
-          "name": "Chris Thile",
-          "url": "https://open.spotify.com/artist/1dyGPAYZZHHW6WIqwKN5QF"
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
         },
         {
           "name": "Yo-Yo Ma",
           "url": "https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk"
         }
       ],
-      "duration_ms": 341855,
-      "name": "Attaboy",
-      "url": "https://open.spotify.com/track/2Y0tFR4iYR57EnBK4mf34l"
+      "duration_ms": 219853,
+      "name": "Unaccompanied Cello Suite No. 3 in C Major, BWV 1009: V. Bourr\u00e9es I & II",
+      "url": "https://open.spotify.com/track/31CvpPHo8u00TmTzmUKZIO"
     }
   ],
   "unique_name": "This Is Yo-Yo Ma",

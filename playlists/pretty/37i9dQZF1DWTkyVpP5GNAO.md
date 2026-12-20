@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTkyVpP5GNAO.md) - [plain]
 
 > Dale a Dios toda la gloria y alabanza! Foto: Sarai Rivera
 
-[Spotify](https://open.spotify.com/user/spotify) - 569,941 likes - 80 songs - 9 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 569,982 likes - 80 songs - 9 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTkyVpP5GNAO.md) - [plain]
 | 79 | [Gloria A Dios Aleluya Amén](https://open.spotify.com/track/3T8ZYvtXYvUgIz37y41DHP) | [Hillsong en Español](https://open.spotify.com/artist/3phVKYqeq84Ai91CHTQfNq) | [Santo Es Su Nombre](https://open.spotify.com/album/27X0U0GsZ7d4dqouOnFesh) | 5:11 |
 | 80 | [Mi Primer Amor](https://open.spotify.com/track/33Wr1cv6HYuTLbqiIgxEUP) | [Seth Condrey](https://open.spotify.com/artist/4DeiqSO9kyWDr1KuQTYMVg) | [Mi Primer Amor](https://open.spotify.com/album/5hTiFDFmmR84rDuqBeVqwe) | 4:07 |
 
-Snapshot ID: `AAAAAL8YlooT6R82SFHnW/AI0EnjgWJO`
+Snapshot ID: `AAAAADcpigvH8t3DsOhbMP+1kZU8ISKw`

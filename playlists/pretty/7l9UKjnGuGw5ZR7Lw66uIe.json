@@ -1,13 +1,29 @@
 {
   "description": "neler ya\u015fam\u0131\u015f\u0131m ben ya...",
-  "num_followers": 442,
+  "num_followers": 443,
   "original_name": "Works by Mert \u00c7odur \u270d\ud83c\udffb",
   "owner": {
     "name": "Mert \u00c7odur",
     "url": "https://open.spotify.com/user/mertcodur"
   },
-  "snapshot_id": "AAAA6infAIGElKS/iYi2mu3t/LxyANXp",
+  "snapshot_id": "AAAA7r7c9kr6RyCf39dyz9BLlnJUn2hC",
   "tracks": [
+    {
+      "added_at": "2026-12-19 11:57:58",
+      "album": {
+        "name": "A\u011fla\u015f\u0131r\u0131z Beraber",
+        "url": "https://open.spotify.com/album/4s78ttzE1w4rNLZcoQMBfy"
+      },
+      "artists": [
+        {
+          "name": "Mert \u00c7odur",
+          "url": "https://open.spotify.com/artist/2qc9hUbCzCqU3svfjrs1Tg"
+        }
+      ],
+      "duration_ms": 170274,
+      "name": "A\u011fla\u015f\u0131r\u0131z Beraber",
+      "url": "https://open.spotify.com/track/0zM6Vn8Yo0LVMmsxzLRujO"
+    },
     {
       "added_at": "2026-08-06 23:27:24",
       "album": {

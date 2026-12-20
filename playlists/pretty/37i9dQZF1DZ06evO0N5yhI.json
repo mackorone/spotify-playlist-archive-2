@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 159958,
+  "num_followers": 160108,
   "original_name": "This Is Phoebe Bridgers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayHUgAAAAABwOcaQeN9i+a+yoNFA57P/",
+  "snapshot_id": "ayR3gAAAAAAQhiWyRyW54FQRenjCkjQI",
   "tracks": [
     {
       "added_at": null,
@@ -372,9 +372,9 @@
           "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
         }
       ],
-      "duration_ms": 217205,
-      "name": "I Can\u2019t Wait",
-      "url": "https://open.spotify.com/track/5s50vIGQHK8FG8LfSdHC5q"
+      "duration_ms": 254614,
+      "name": "Lost Boys",
+      "url": "https://open.spotify.com/track/6eoIuFQSEXcwQqr0RnFdW8"
     },
     {
       "added_at": null,
@@ -476,9 +476,25 @@
           "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
         }
       ],
-      "duration_ms": 184524,
-      "name": "Kyoto",
-      "url": "https://open.spotify.com/track/4vjvx7Zxkb4AltGcZ0BBvI"
+      "duration_ms": 241640,
+      "name": "Savior Complex",
+      "url": "https://open.spotify.com/track/5BN59BDczcpxstFKILIH0q"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "lost demos",
+        "url": "https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        }
+      ],
+      "duration_ms": 65814,
+      "name": "this machine is killing me",
+      "url": "https://open.spotify.com/track/1eC2FxPxQ8soXFCvjde8B4"
     },
     {
       "added_at": null,
@@ -543,6 +559,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "lost demos",
+        "url": "https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        }
+      ],
+      "duration_ms": 49990,
+      "name": "the outro",
+      "url": "https://open.spotify.com/track/2Ye3zV4LGvhql6XiilrEER"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "boygenius",
         "url": "https://open.spotify.com/album/6RjlLIuDFC8Dw91yRAdPz9"
       },
@@ -567,22 +599,6 @@
       "duration_ms": 206465,
       "name": "Me & My Dog",
       "url": "https://open.spotify.com/track/74uoN2UfgdUAzwVeFaRUE2"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "lost demos",
-        "url": "https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0"
-      },
-      "artists": [
-        {
-          "name": "Phoebe Bridgers",
-          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
-        }
-      ],
-      "duration_ms": 65814,
-      "name": "this machine is killing me",
-      "url": "https://open.spotify.com/track/1eC2FxPxQ8soXFCvjde8B4"
     },
     {
       "added_at": null,
@@ -615,8 +631,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Spotify Singles",
-        "url": "https://open.spotify.com/album/3k3IHMRB7BZEf9VEh4HZsm"
+        "name": "lost demos",
+        "url": "https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0"
       },
       "artists": [
         {
@@ -624,9 +640,9 @@
           "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
         }
       ],
-      "duration_ms": 220812,
-      "name": "Friday I\u2019m In Love - Recorded at Spotify Studios NYC",
-      "url": "https://open.spotify.com/track/6vC7mF2CXYW6MVF2voO4FU"
+      "duration_ms": 32884,
+      "name": "dammit bobby",
+      "url": "https://open.spotify.com/track/2Y1JmSmNoUOOIpBgZ6krtW"
     },
     {
       "added_at": null,
@@ -659,22 +675,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "lost demos",
-        "url": "https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0"
-      },
-      "artists": [
-        {
-          "name": "Phoebe Bridgers",
-          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
-        }
-      ],
-      "duration_ms": 49990,
-      "name": "the outro",
-      "url": "https://open.spotify.com/track/2Ye3zV4LGvhql6XiilrEER"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "the record",
         "url": "https://open.spotify.com/album/0e9GjrztzBw8oMC6n2CDeI"
       },
@@ -699,6 +699,22 @@
       "duration_ms": 214866,
       "name": "Emily I'm Sorry",
       "url": "https://open.spotify.com/track/693xmBAOD4xwkS4W71W1Jn"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "lost demos",
+        "url": "https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        }
+      ],
+      "duration_ms": 57572,
+      "name": "broken rib christian",
+      "url": "https://open.spotify.com/track/0wf4kgJy8dVdaq8j1kAtFe"
     },
     {
       "added_at": null,
@@ -731,6 +747,38 @@
     {
       "added_at": null,
       "album": {
+        "name": "lost demos",
+        "url": "https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        }
+      ],
+      "duration_ms": 85062,
+      "name": "always there",
+      "url": "https://open.spotify.com/track/3tG9smQpne8UKbUOdydHl3"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "lost demos",
+        "url": "https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        }
+      ],
+      "duration_ms": 75310,
+      "name": "panorama idea maxine snoring",
+      "url": "https://open.spotify.com/track/58CAYHbLZTAPTQDUNsM3Fb"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Punisher",
         "url": "https://open.spotify.com/album/6Pp6qGEywDdofgFC1oFbSH"
       },
@@ -740,9 +788,9 @@
           "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
         }
       ],
-      "duration_ms": 241640,
-      "name": "Savior Complex",
-      "url": "https://open.spotify.com/track/5BN59BDczcpxstFKILIH0q"
+      "duration_ms": 184524,
+      "name": "Kyoto",
+      "url": "https://open.spotify.com/track/4vjvx7Zxkb4AltGcZ0BBvI"
     },
     {
       "added_at": null,

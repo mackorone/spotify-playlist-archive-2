@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 
 > All the New Joints featuring Jeezy, Youngboy Never Broke Again, Loe Shimmy and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 400,448 likes - 59 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 400,501 likes - 59 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 | 19 | [OUT YO LEAGUE](https://open.spotify.com/track/7dgASLbPRum8oZrWCsm8Uo) | [KARRAHBOOO](https://open.spotify.com/artist/3vXXs7JjWfPO0YHhDnj4SP) | [OUT YO LEAGUE](https://open.spotify.com/album/51WTsKvMnZY7TrtOxocF7x) | 1:59 |
 | 20 | [2for2](https://open.spotify.com/track/1iqA0KRxAwQu2DINPCw014) | [Jace!](https://open.spotify.com/artist/2SPxiIMMkdVY00DphiIjxR) | [2for2](https://open.spotify.com/album/2cq0jiOZB9dKcfExACt1SR) | 2:23 |
 | 21 | [Twisted](https://open.spotify.com/track/57tOFAB7wacWmkhbDXHbRV) | [Kid Ink](https://open.spotify.com/artist/6KZDXtSj0SzGOV705nNeh3) | [Twisted](https://open.spotify.com/album/577A7KxKPrlfgIRH3t4E3B) | 2:33 |
-| 22 | [One Two](https://open.spotify.com/track/2OUZjkiEiIoCHb99fGVd9P) | [Wallie the Sensei](https://open.spotify.com/artist/6cUpFVxDYWed9WxtC4QgC5) | [One Two](https://open.spotify.com/album/0avWkgnm1Zf9rfHoGm7f0o) | 3:21 |
+| 22 | [One Two](https://open.spotify.com/track/2OUZjkiEiIoCHb99fGVd9P) | [Wallie the Sensei](https://open.spotify.com/artist/6cUpFVxDYWed9WxtC4QgC5) | [One Two](https://open.spotify.com/album/0avWkgnm1Zf9rfHoGm7f0o) | 3:16 |
 | 23 | [A Little More \- feat\. Max B](https://open.spotify.com/track/3JL4yGJMlOqRoTa1O3Bhph) | [MIKE](https://open.spotify.com/artist/1wlzPS1hSNrkriIIwLFTmU), [Max B](https://open.spotify.com/artist/7f35VZGDpomj11PXdNn5D9) | [A Little More \(feat\. Max B\)](https://open.spotify.com/album/1biX23y3HPSwgqo1wt0zlv) | 3:37 |
 | 24 | [My FiRST \(with Wiz Khalifa\)](https://open.spotify.com/track/5JyWud1V1iGKwtMpdlx1Fc) | [Flatbush Zombies](https://open.spotify.com/artist/1dqGS5sT6PE2wEvP1gROZC), [Meechy Darko](https://open.spotify.com/artist/5QRlmTynCos8JyojtmgNq6), [Zombie Juice](https://open.spotify.com/artist/3yAXW26fnch5fOTDL1vvJR), [2DEAD BOYZ](https://open.spotify.com/artist/4JuXkitoXoAUH9cLRjVOre), [Wiz Khalifa](https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop) | [NO1LIVESFOREVER](https://open.spotify.com/album/4zBTBDNCf34aFGJNYkLgOG) | 3:02 |
 | 25 | [Hold My Nuts](https://open.spotify.com/track/5LcTsT7Rw1pbf0KWZEFoDj) | [Luhh Dyl](https://open.spotify.com/artist/4dZBZceC6PDa9XCr3mJwq2) | [Hold My Nuts](https://open.spotify.com/album/4rwZXeykmRDXNRkZaeHTxO) | 2:14 |
@@ -58,7 +58,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 | 48 | [Shooters](https://open.spotify.com/track/48ESftEbbO0zQJWlbTEWPz) | [Barney Bones](https://open.spotify.com/artist/7rzyYETlkvNEdxdtSUXXTV) | [Shooters](https://open.spotify.com/album/2zAniJxhHYqqHop45uKQfn) | 1:46 |
 | 49 | [SWEATIN](https://open.spotify.com/track/7I38m25tIJBBGBzqbYD8d0) | [The Lunch Table](https://open.spotify.com/artist/144NMorzMbrKAAXz33r68S), [Pink Siifu](https://open.spotify.com/artist/40ZElxHldNyvn7x8WRC6fh) | [TGS & B.A.K presents: The Lunch Table](https://open.spotify.com/album/2QMe2TpMQc2YQLOuiJMUiB) | 1:09 |
 | 50 | [Smokescreen](https://open.spotify.com/track/2VV25q9zfob08HIutvpM2E) | [Cousin Stizz](https://open.spotify.com/artist/0KpCz7V5XRkqKuM1JDf56O) | [Smokescreen](https://open.spotify.com/album/6SKNPmBHtHedXaLofwb848) | 3:36 |
-| 51 | [Popcorn & Chocolate](https://open.spotify.com/track/52zvmXdCYBGeIhoJwUKIX8) | [Wallo267](https://open.spotify.com/artist/4CDHyGh4gnewa65FSdKNG1) | [Popcorn & Chocolate](https://open.spotify.com/album/4TRJ4u24YDUVYkhUn6F5vo) | 2:38 |
+| 51 | [Popcorn & Chocolate](https://open.spotify.com/track/52zvmXdCYBGeIhoJwUKIX8) | [Wallo267](https://open.spotify.com/artist/4CDHyGh4gnewa65FSdKNG1) | [Popcorn & Chocolate](https://open.spotify.com/album/4TRJ4u24YDUVYkhUn6F5vo) | 2:35 |
 | 52 | [Oedipus Rex](https://open.spotify.com/track/3gPvZS1FRpbhf5V5CBsnGV) | [Nickelus F](https://open.spotify.com/artist/68DGxDpMWfSsPJEjT4wQnW), [Lil Ugly Mane](https://open.spotify.com/artist/2gPLG9mGaU67woC5L0luYA) | [Trick Dice: Expanded Edition](https://open.spotify.com/album/2q0OpmEhEfYTYRmpWhBibn) | 3:43 |
 | 53 | [Trenches](https://open.spotify.com/track/24WP47W7cyKrjiJx5sAwYk) | [Yung Skooley](https://open.spotify.com/artist/5hfKHmE2Vo9XyLyIJZe3rl), [Rob49](https://open.spotify.com/artist/1jBoSSrbz9n4ehQWA4cZgB), [Eddie Valero](https://open.spotify.com/artist/36D0kxl3fMPvw8tK0SoSKS) | [Return Of Balmain Yungin](https://open.spotify.com/album/3BkKG8huUpkZ8dPoM6BtRX) | 2:24 |
 | 54 | [Church](https://open.spotify.com/track/4x78skEqviCvWA5p6jNR5g) | [Robb Bank$](https://open.spotify.com/artist/7KduBCxhfAMiQlhMOHL3IZ) | [PMW \- Side B \- unhappy](https://open.spotify.com/album/1wWsnni8Avw2NoG6xjUp2I) | 2:43 |

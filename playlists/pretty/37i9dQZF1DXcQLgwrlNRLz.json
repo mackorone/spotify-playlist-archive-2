@@ -1,6 +1,6 @@
 {
   "description": "Le plus chauds d'Afrique Francophone. Cover: Lamoula$",
-  "num_followers": 21019,
+  "num_followers": 21047,
   "original_name": "Francophone.wav",
   "owner": {
     "name": "Spotify",
@@ -555,22 +555,6 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
-        "name": "MOOD3 (Glish)",
-        "url": "https://open.spotify.com/album/1WnYvTAoJM8BfXj4DpLCYR"
-      },
-      "artists": [
-        {
-          "name": "Franglish",
-          "url": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
-        }
-      ],
-      "duration_ms": 183865,
-      "name": "Trop parler",
-      "url": "https://open.spotify.com/track/3S1BOUUpxzHoSddKKsrg5z"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
         "name": "CHORD",
         "url": "https://open.spotify.com/album/7t1nqu0zfrVlPCxukwIxRc"
       },
@@ -587,6 +571,22 @@
       "duration_ms": 157000,
       "name": "Bouw\u00e9y",
       "url": "https://open.spotify.com/track/3sxcR3k3ZkNmvmXQB28Qnr"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
+        "name": "MOOD3 (Glish)",
+        "url": "https://open.spotify.com/album/1WnYvTAoJM8BfXj4DpLCYR"
+      },
+      "artists": [
+        {
+          "name": "Franglish",
+          "url": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
+        }
+      ],
+      "duration_ms": 183865,
+      "name": "Trop parler",
+      "url": "https://open.spotify.com/track/3S1BOUUpxzHoSddKKsrg5z"
     },
     {
       "added_at": "2026-12-18 00:01:53",
@@ -719,22 +719,6 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
-        "name": "Aucune attache",
-        "url": "https://open.spotify.com/album/2u9Mg8knLxFwiEsALkFslI"
-      },
-      "artists": [
-        {
-          "name": "KeBlack",
-          "url": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
-        }
-      ],
-      "duration_ms": 161977,
-      "name": "Aucune attache",
-      "url": "https://open.spotify.com/track/3KZN01EuBoqh04jyGXpnxr"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
         "name": "TAPER POTO",
         "url": "https://open.spotify.com/album/3Fn4cFnKup5vNFRNyif87c"
       },
@@ -751,6 +735,22 @@
       "duration_ms": 161293,
       "name": "TAPER POTO",
       "url": "https://open.spotify.com/track/5CLdYQozg5y1GFPnC7vaNc"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
+        "name": "Aucune attache",
+        "url": "https://open.spotify.com/album/2u9Mg8knLxFwiEsALkFslI"
+      },
+      "artists": [
+        {
+          "name": "KeBlack",
+          "url": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+        }
+      ],
+      "duration_ms": 161977,
+      "name": "Aucune attache",
+      "url": "https://open.spotify.com/track/3KZN01EuBoqh04jyGXpnxr"
     },
     {
       "added_at": "2026-12-18 00:01:53",
@@ -855,6 +855,22 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
+        "name": "Formule 7",
+        "url": "https://open.spotify.com/album/3QioaSF8lar1qnvwhMKDM6"
+      },
+      "artists": [
+        {
+          "name": "Fally Ipupa",
+          "url": "https://open.spotify.com/artist/6IflU2YrY5Cyw7YoBICosV"
+        }
+      ],
+      "duration_ms": 448746,
+      "name": "SL",
+      "url": "https://open.spotify.com/track/7rKlN5VfDQ54sM4mHPTg6P"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
         "name": "D GA",
         "url": "https://open.spotify.com/album/2EDrkvEVqIClNvvqLc4xT6"
       },
@@ -871,22 +887,6 @@
       "duration_ms": 180462,
       "name": "D GA",
       "url": "https://open.spotify.com/track/2TxXO0GXIOCHkwRR35q4vP"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
-        "name": "Formule 7",
-        "url": "https://open.spotify.com/album/3QioaSF8lar1qnvwhMKDM6"
-      },
-      "artists": [
-        {
-          "name": "Fally Ipupa",
-          "url": "https://open.spotify.com/artist/6IflU2YrY5Cyw7YoBICosV"
-        }
-      ],
-      "duration_ms": 448746,
-      "name": "SL",
-      "url": "https://open.spotify.com/track/7rKlN5VfDQ54sM4mHPTg6P"
     },
     {
       "added_at": "2026-12-18 00:01:53",
@@ -1315,34 +1315,18 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
-        "name": "R\u00c9SONANCE",
-        "url": "https://open.spotify.com/album/3oTWVmJQnrNaRlyqiyarha"
+        "name": "Tchaga",
+        "url": "https://open.spotify.com/album/26cXNBeZr6PMp14c4gWo9v"
       },
       "artists": [
         {
-          "name": "Josey",
-          "url": "https://open.spotify.com/artist/5Dd8Qrck8pEc9EucV9xdjq"
+          "name": "Lamoula$",
+          "url": "https://open.spotify.com/artist/4cNtgPYsS8zJp72VrSky1L"
         }
       ],
-      "duration_ms": 167704,
-      "name": "Woman King (T'as Capt\u00e9)",
-      "url": "https://open.spotify.com/track/4PK87EGuXkX6fJYNj10Aqz"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
-        "name": "Champagne",
-        "url": "https://open.spotify.com/album/3SMcEleyk37pji0boeVbSg"
-      },
-      "artists": [
-        {
-          "name": "RJ Kanierra",
-          "url": "https://open.spotify.com/artist/3bUA7po6oFl7sVyq6ukrlx"
-        }
-      ],
-      "duration_ms": 214777,
-      "name": "Champagne",
-      "url": "https://open.spotify.com/track/02KQ3XZFUwq7B02nPS71fG"
+      "duration_ms": 151034,
+      "name": "Tchaga",
+      "url": "https://open.spotify.com/track/6uHOemfDIfQDJFkOHRLnyt"
     },
     {
       "added_at": "2026-12-18 00:01:53",
@@ -1367,6 +1351,38 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
+        "name": "Champagne",
+        "url": "https://open.spotify.com/album/3SMcEleyk37pji0boeVbSg"
+      },
+      "artists": [
+        {
+          "name": "RJ Kanierra",
+          "url": "https://open.spotify.com/artist/3bUA7po6oFl7sVyq6ukrlx"
+        }
+      ],
+      "duration_ms": 214777,
+      "name": "Champagne",
+      "url": "https://open.spotify.com/track/02KQ3XZFUwq7B02nPS71fG"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
+        "name": "R\u00c9SONANCE",
+        "url": "https://open.spotify.com/album/3oTWVmJQnrNaRlyqiyarha"
+      },
+      "artists": [
+        {
+          "name": "Josey",
+          "url": "https://open.spotify.com/artist/5Dd8Qrck8pEc9EucV9xdjq"
+        }
+      ],
+      "duration_ms": 167704,
+      "name": "Woman King (T'as Capt\u00e9)",
+      "url": "https://open.spotify.com/track/4PK87EGuXkX6fJYNj10Aqz"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
         "name": "Week-end",
         "url": "https://open.spotify.com/album/7u0t6yU5fKiQGCwEk7lHtx"
       },
@@ -1383,22 +1399,6 @@
       "duration_ms": 146734,
       "name": "Week-end",
       "url": "https://open.spotify.com/track/5Rlw2V7CpUzuDQqnXwIqYe"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
-        "name": "Tchaga",
-        "url": "https://open.spotify.com/album/26cXNBeZr6PMp14c4gWo9v"
-      },
-      "artists": [
-        {
-          "name": "Lamoula$",
-          "url": "https://open.spotify.com/artist/4cNtgPYsS8zJp72VrSky1L"
-        }
-      ],
-      "duration_ms": 151034,
-      "name": "Tchaga",
-      "url": "https://open.spotify.com/track/6uHOemfDIfQDJFkOHRLnyt"
     },
     {
       "added_at": "2026-12-18 00:01:53",

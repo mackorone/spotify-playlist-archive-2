@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4dyzvuaRJ0n.md) - [plain]
 
 > The world's biggest dance & electronic hits\. Cover: Silva Bumpa & Kepler.
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,384,309 likes - 75 songs - 4 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,383,376 likes - 75 songs - 4 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4dyzvuaRJ0n.md) - [plain]
 | 12 | [Break Ya Neck](https://open.spotify.com/track/65f7oyUrmKCKtb9cErD0Bp) | [MPH](https://open.spotify.com/artist/62SCu33InHVq97VaWw3eof), [IRAH](https://open.spotify.com/artist/17fY0VRyqRgmqI3dHlE1UU) | [Here, Forever](https://open.spotify.com/album/2Ulg9K7ts7BP2nApQQrJf6) | 3:04 |
 | 13 | [Football Anthem \(4x4\)](https://open.spotify.com/track/7o6qTnHjTi31FpgoJnfKUq) | [DJ Sliink](https://open.spotify.com/artist/0t9dGS12PMZmiJiZa9vpyk) | [Football Anthem \(4x4\)](https://open.spotify.com/album/5UKAPXhDNKM2Kws3GJNWQa) | 2:14 |
 | 14 | [Repeaty](https://open.spotify.com/track/4PgcKyByDFEXm5RQA07WD2) | [Sammy Virji](https://open.spotify.com/artist/1GuqTQbuixFHD6eBkFwVcb) | [Open Late](https://open.spotify.com/album/6SrOv99B12ZeggHewdjp56) | 3:56 |
-| 15 | [Tere Bin](https://open.spotify.com/track/087MDv8WDe3nNLYd9h6V07) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl) | [P ★ K I](https://open.spotify.com/album/2y1prRtwVuujlCVYcbcwEg) | 3:27 |
+| 15 | [Tere Bin](https://open.spotify.com/track/087MDv8WDe3nNLYd9h6V07) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl), [Partners in Rhyme](https://open.spotify.com/artist/29EuGFxmto4dmwNkrthLK7) | [P ★ K I](https://open.spotify.com/album/2y1prRtwVuujlCVYcbcwEg) | 3:27 |
 | 16 | [Rising Up](https://open.spotify.com/track/3IWZTh5IP1bcrJoTLu4hWH) | [Carlita](https://open.spotify.com/artist/1GVbOnrND8b3eh2JZ4opw8), [Cleo Simone](https://open.spotify.com/artist/5J88KX5m3P3TxnoUo1h2Ne) | [Telepathy](https://open.spotify.com/album/4fA6Xs32GLxwCWIksGhJIG) | 3:20 |
 | 17 | [Waiting](https://open.spotify.com/track/4i0zhaZWHfXBFkVqWNCzCT) | [GRiZ](https://open.spotify.com/artist/25oLRSUjJk4YHNUsQXk7Ut), [A Little Sound](https://open.spotify.com/artist/1Jv2F8VFJsSr2XKte0vpbQ) | [Waiting](https://open.spotify.com/album/7dnMc4khkuhZsc5sE10iAZ) | 3:15 |
 | 18 | [Don't Play Around \(from GTAVI: The Album\)](https://open.spotify.com/track/1H8KYXECpmJPpt01Nb97h9) | [CHRIS STASSY](https://open.spotify.com/artist/3BxjasMelf9pKaE4f7Y0So), [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Don't Play Around \(from GTAVI: The Album\)](https://open.spotify.com/album/2AGSNLBGHNjweIr8J1dxVO) | 5:23 |

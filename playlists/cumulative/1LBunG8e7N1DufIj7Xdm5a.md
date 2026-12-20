@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,582 songs - 13 day 0 hr 28 min
+5,585 songs - 13 day 0 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -445,6 +445,7 @@
 | [Ban Ke Chaand](https://open.spotify.com/track/5HNApijXQvJKWI4vuHgSWt) | [Digital Pandit](https://open.spotify.com/artist/2bvkbJhJKy40qcIipIbPjT) | [Ban Ke Chaand](https://open.spotify.com/album/3g4qHvWdGvZjfTH3Ff5kIt) | 4:02 | 2026-11-03 |  |
 | [Band Palkon Mein \| बंद पलकों में](https://open.spotify.com/track/79ELHmwqCAWjgyuh8rm4HV) | [Digital Pandit](https://open.spotify.com/artist/2bvkbJhJKy40qcIipIbPjT) | [Band Palkon Mein \| बंद पलकों में](https://open.spotify.com/album/2FVcGezx3RQ1WpKXgnKLg7) | 4:03 | 2025-05-05 |  |
 | [Bandido](https://open.spotify.com/track/6F1gSmB8W8bkQppKxCbvvd) | [EL TIO ZETTA](https://open.spotify.com/artist/52prEhuq9zDgQht8UfCLe0), [Mala Fama G](https://open.spotify.com/artist/6CmxGetOUMaZvdL2QQeLRY) | [Bandido](https://open.spotify.com/album/5MVcKEnoC47BZC5Cy4vGyQ) | 2:44 | 2026-06-09 |  |
+| [Bandido](https://open.spotify.com/track/1hIMoIq7VlQzu5Uomk3Khy) | [Mala Fama G](https://open.spotify.com/artist/6CmxGetOUMaZvdL2QQeLRY), [EL TIO ZETTA](https://open.spotify.com/artist/52prEhuq9zDgQht8UfCLe0) | [Bandido](https://open.spotify.com/album/5WUvYWNx8c8XghVtoKGf7R) | 2:44 | 2026-12-20 |  |
 | [BANG](https://open.spotify.com/track/5xJ5GIa2PEj0Ge2EP7Drbu) | [Raspa](https://open.spotify.com/artist/3uOzdkTdzJ45THE7lObbwl), [Grabe](https://open.spotify.com/artist/7fZpPUm1a85m3YjebN3gcz), [Blvck](https://open.spotify.com/artist/2vIZZ7INi9MMbRyeN1uO3K) | [BANG](https://open.spotify.com/album/6H4oXVlWyiJrqhAQIItsfN) | 3:16 | 2025-06-16 |  |
 | [Bank Teller.](https://open.spotify.com/track/7lWIwOOialndshBkc13sTm) | [HOZATHEBOSS](https://open.spotify.com/artist/5qlQBBPsnIsx0UxLSVotFj) | [Bank Teller.](https://open.spotify.com/album/2IRFHEUeU5WSQesKUSAIDl) | 2:09 | 2025-07-24 |  |
 | [Banshee](https://open.spotify.com/track/2NfuInPKrFxgWOZQwh3o1p) | [Wolves of Totem](https://open.spotify.com/artist/1YPgVxpuJHs9FVRejxxKV4) | [Dance of the Dead](https://open.spotify.com/album/7nJFwiZnbSFdxXQ8ZjFeDW) | 4:08 | 2025-05-27 |  |
@@ -2583,6 +2584,7 @@
 | [Kto pyta nie błądzi](https://open.spotify.com/track/0Y40l5gCn7dgKBhNgBrw2C) | [KRiSU Krzysztof Bańka](https://open.spotify.com/artist/73m6LntQaeyAemA4YFLwp4) | [Zatrzymane](https://open.spotify.com/album/7jb1dGdbuTdmiQpnzmOsEJ) | 2:27 | 2026-02-11 |  |
 | [Kumbala](https://open.spotify.com/track/5EfHXTq8UPCFyPDvCNIKMm) | [Maldita Vecindad Y Los Hijos Del 5to\. Patio](https://open.spotify.com/artist/6WvDtNFHOWHfiNy8NVHujT) | [El Circo](https://open.spotify.com/album/5VJ9cWdT6Kv9UawePqLhCI) | 4:27 | 2026-11-03 |  |
 | [Kēr](https://open.spotify.com/track/5g29iKtdGonCnt4we4wkLJ) | [AKERO](https://open.spotify.com/artist/6e1aFysEzyJ4eBy0z7uFqQ) | [Men](https://open.spotify.com/album/2ek6a8NVclSB1KfxuLsXCG) | 5:26 | 2026-01-16 |  |
+| [L'Anima Non Muore](https://open.spotify.com/track/0ZlC7ojq2BadKL5iVHHW8o) | [Ghery DJ](https://open.spotify.com/artist/4ctaN43l6SdbHJf3whZlo6) | [L'Anima Non Muore](https://open.spotify.com/album/6WFCjOFRuORWUayKR4l3yq) | 4:04 | 2026-12-19 |  |
 | [L'aquila](https://open.spotify.com/track/0WYYbzplvExx3bGFAKaqye) | [Lityo](https://open.spotify.com/artist/2trwqCdfVqrWrY0TXfwIsJ) | [L'aquila](https://open.spotify.com/album/7pv9l6zLv2UgUBiB2YpNip) | 4:00 | 2025-07-24 |  |
 | [L'aria serena](https://open.spotify.com/track/1mxwU0i01gdx7EM1wqw288) | [Cristian Nevola](https://open.spotify.com/artist/5obCJ7rIcd96XExURB2NTv) | [Amaroamore](https://open.spotify.com/album/4YRkPuAuBGSCFzD4Inbum7) | 3:13 | 2021-11-13 |  |
 | [L'ASCENSORE](https://open.spotify.com/track/3JqvnuxORZD829YsW8yJfj) | [SULABU](https://open.spotify.com/artist/5OFSadrsMqs6HOOMJg63iJ) | [L'ASCENSORE](https://open.spotify.com/album/3rehCSq3MyMceGKkaL0CvD) | 3:43 | 2026-03-05 |  |
@@ -5011,10 +5013,11 @@
 | [Trickster](https://open.spotify.com/track/6JYy7LDA1QpixBxuiLu0Ii) | [Menervah](https://open.spotify.com/artist/2aiGy5FSWy22PUb03v0qSU) | [Born to Burn](https://open.spotify.com/album/4zR6Py3y4WCIKJjaex2BTh) | 4:04 | 2025-06-06 |  |
 | [Trippin West](https://open.spotify.com/track/30VU4GcDMHezll8weqvPJZ) | [EUR](https://open.spotify.com/artist/1XJzQKMr8MnjvkkS5979DP), [InsaneBeatz](https://open.spotify.com/artist/7MvgBdam1DGJRvb3sZSRRk), [Honey\-B\-Sweet](https://open.spotify.com/artist/5AkKowgn3CXueWEWimq5mm) | [Trippin West](https://open.spotify.com/album/0ilXjpzUnLNdS723lVLko6) | 3:16 | 2025-06-05 |  |
 | [Trippin West \- Instrumental](https://open.spotify.com/track/6q8RZaUYJChaGiYmpYmQ4M) | [EUR](https://open.spotify.com/artist/1XJzQKMr8MnjvkkS5979DP), [InsaneBeatz](https://open.spotify.com/artist/7MvgBdam1DGJRvb3sZSRRk) | [Trippin West](https://open.spotify.com/album/0ilXjpzUnLNdS723lVLko6) | 3:16 | 2025-06-05 |  |
+| [Tropical Chill](https://open.spotify.com/track/19OCnUvRm496xFgedwIVjn) | [Mistika Vibz](https://open.spotify.com/artist/0fCofM5jiVA9qVGYQIZpAe) | [Tropical Chill](https://open.spotify.com/album/1sNzdTmG41ddkmTkqbqbVH) | 2:48 | 2026-12-19 |  |
 | [Troubles \(Demo\)](https://open.spotify.com/track/295n2d6DXXvHJav0ijHmrb) | [L'orca](https://open.spotify.com/artist/3Otlm558Nxk1NbixN4qgmp) | [Summer Sessions](https://open.spotify.com/album/7r3MBsfRHkQI5BHAMgMSBw) | 3:53 | 2025-05-12 |  |
 | [True Friends](https://open.spotify.com/track/2eqtXSBIO0mya5fipLROhu) | [Donkey Shots](https://open.spotify.com/artist/30je3FKxjeqo7gHq3VYVNx) | [True Friends](https://open.spotify.com/album/6ChEwlwzpOMTLUcqjtQnQx) | 3:46 | 2025-08-11 |  |
 | [true perspective](https://open.spotify.com/track/1uwiTdqmW7fwgsNNcSoqxN) | [Lucy Bedroque](https://open.spotify.com/artist/2I8H267eH5va9da4vGt38O) | [true perspective](https://open.spotify.com/album/6gY2HApVOnrMbn4y47Im0q) | 2:05 | 2025-07-28 |  |
-| [Truly Madly Deeply](https://open.spotify.com/track/013AWvizllIUEC2FOBzOnh) | [Savage Garden](https://open.spotify.com/artist/3NRFinRTEqUCfaTTZmk8ek) | [Savage Garden](https://open.spotify.com/album/64peTvbTLBDeSBu0GsCRE4) | 4:37 | 2026-11-03 |  |
+| [Truly Madly Deeply \- US Version](https://open.spotify.com/track/013AWvizllIUEC2FOBzOnh) | [Savage Garden](https://open.spotify.com/artist/3NRFinRTEqUCfaTTZmk8ek) | [Savage Garden](https://open.spotify.com/album/64peTvbTLBDeSBu0GsCRE4) | 4:37 | 2026-11-03 |  |
 | [Truman Show](https://open.spotify.com/track/1ydnnYfGssqlnLsfJX3Ked) | [Guida Galattica](https://open.spotify.com/artist/6dALgmDuM8lbsYjTRh7xlv) | [Truman Show](https://open.spotify.com/album/3zvQuQUm2qMwDOD49kRNi1) | 3:29 | 2025-05-27 |  |
 | [Truth Shows Up](https://open.spotify.com/track/7L3KxmC2uRc6fRL3lheVL2) | [PaSK](https://open.spotify.com/artist/0ubHnI1tYSkVVxslIkr3gO) | [Truth Shows Up](https://open.spotify.com/album/5DYRpTEVeQOoaClbDLMmZS) | 3:35 | 2025-03-03 |  |
 | [Truth Without A Voice](https://open.spotify.com/track/6VWCYsFaSzmtdmzSrTKMW7) | [Changeover](https://open.spotify.com/artist/2u4GX0Bif1sfEzNfj6ehmg) | [Truth Without A Voice](https://open.spotify.com/album/3zEX5kzLx0JYkhFhyW9ZVt) | 3:10 | 2026-05-11 |  |

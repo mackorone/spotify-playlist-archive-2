@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX34KNiFQJNVm.md) - [plain]
 
 > Os lançamentos dessa semana incluem Teto, Anitta, Racionais MC's, Felipe e Rodrigo e muito mais!
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,324,360 likes - 65 songs - 3 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,324,690 likes - 65 songs - 3 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX34KNiFQJNVm.md) - [plain]
 | 45 | [Esqueça \(Timbalatú\)](https://open.spotify.com/track/06rq1m8zXlLww4QOPyYdjp) | [Timbalada](https://open.spotify.com/artist/1Da4NyNC4CLayaNGGmL9uZ), [Filipe Escandurras](https://open.spotify.com/artist/0LzKJGPuCzCpzO1nzfasU4), [Zé Felipe](https://open.spotify.com/artist/7cmuxPnXRJxwuYDHfbD8Eu) | [Esqueça, Seu Amor Sou Eu](https://open.spotify.com/album/4XPUPKXULQuMANM8egxcs0) | 3:13 |
 | 46 | [CHAPADO!](https://open.spotify.com/track/7huaSMKvVOAwjzQBWcXYTH) | [Braão](https://open.spotify.com/artist/0GGDntDaQgJVknzJlXD1Nd), [LKP](https://open.spotify.com/artist/3jSZfzqwQeCbMKOf9e9yZO) | [CHAPADO!](https://open.spotify.com/album/49yOlmDzmHRjhCmS9FgQxH) | 1:57 |
 | 47 | [Eu Sou Da Pavuna 2](https://open.spotify.com/track/6qt17fyCFRlLoNGqZJQEy8) | [PAVUNA](https://open.spotify.com/artist/5k9CYypxcHvZKIztYvtmCx), [Pedrin](https://open.spotify.com/artist/7nhTCM7Tuu7NRQZsmpBIBg), [Js da Torre](https://open.spotify.com/artist/4HSHSwbclouX2q2qw4cEC2), [Bebeto](https://open.spotify.com/artist/2KHYG7vNRKtN0e3xdueQdz), [Renanzin](https://open.spotify.com/artist/5jTWEGcaLWZbxEtV9xW925) | [Eu Sou Da Pavuna 2](https://open.spotify.com/album/5o2qMnLJGFzsTIhHDTKR4E) | 4:27 |
-| 48 | [Correria](https://open.spotify.com/track/5CzQPJ6MpWdb3ozNxuKb19) | [Edi Rock](https://open.spotify.com/artist/2fYAyTS2erZgqEHKHYqgi2), [Lakersepá](https://open.spotify.com/artist/6b6XhrRGJMvUOyysbN4x0J), [Pulga do ABC](https://open.spotify.com/artist/2Sz7891LUZnIjWegtyDUqg) | [EDI ROCK](https://open.spotify.com/album/4WtFPdL0Qt00bofs7Rs8f8) | 3:53 |
+| 48 | [Correria](https://open.spotify.com/track/5CzQPJ6MpWdb3ozNxuKb19) | [Edi Rock](https://open.spotify.com/artist/2fYAyTS2erZgqEHKHYqgi2), [Lakersepá](https://open.spotify.com/artist/6b6XhrRGJMvUOyysbN4x0J), [Pulga do ABC](https://open.spotify.com/artist/0NArDjnDy8w6W1BXCITkD8) | [EDI ROCK](https://open.spotify.com/album/4WtFPdL0Qt00bofs7Rs8f8) | 3:53 |
 | 49 | [Salvador \- Acústico](https://open.spotify.com/track/1IIhN3MkjATKaw4UNhJxeG) | [TIAGO IORC](https://open.spotify.com/artist/4iWkwAVzssjb8XgxdoOL6M) | [Salvador \(Acústico\)](https://open.spotify.com/album/0Pqwh1myv58D8Jto2X5v2d) | 2:23 |
 | 50 | [Medos e Segredos](https://open.spotify.com/track/7Lu0hdaOO9cWeT54XgVyUk) | [Fagner](https://open.spotify.com/artist/5j3htXVskZF0u8qWY5zcF8), [Michael Sullivan](https://open.spotify.com/artist/3lF1WfwVjShSiYwJqhuZBb), [Acertei](https://open.spotify.com/artist/1zzQeAzbxN9ctihMrpTo3H) | [Medos e Segredos](https://open.spotify.com/album/62h0NeZI8uG13ApIBN7IV2) | 3:57 |
 | 51 | [BUBBALOO](https://open.spotify.com/track/5Viu0E8hnEHvRZ3C34Vay3) | [MATHEUS ALVES](https://open.spotify.com/artist/1WA2YgK6RudLFgrIIPfUeR), [Lexa](https://open.spotify.com/artist/0jTDeBJQr3unrK29LklnAv) | [BUBBALOO](https://open.spotify.com/album/1RJB2NgH4eOwG7y0Atctie) | 1:57 |

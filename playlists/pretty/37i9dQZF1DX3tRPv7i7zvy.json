@@ -1,12 +1,12 @@
 {
   "description": "We Outsideeeee!",
-  "num_followers": 24323,
+  "num_followers": 24374,
   "original_name": "Abonten ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEcZVjIMEAkorSHGJohq6D6xdMsT",
+  "snapshot_id": "AAAAAP0ZIfZtYImZhWIz6ir2HUq8beY3",
   "tracks": [
     {
       "added_at": "2026-12-09 14:13:27",
@@ -483,22 +483,6 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "Redemption Valley",
-        "url": "https://open.spotify.com/album/5yrqs9rxblxjsZL7FEniJw"
-      },
-      "artists": [
-        {
-          "name": "Kwesi Arthur",
-          "url": "https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY"
-        }
-      ],
-      "duration_ms": 165981,
-      "name": "Yawa (Hosanna)",
-      "url": "https://open.spotify.com/track/6z8ar5d1V3YMtpa5KBWIAP"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
         "name": "Darkest Style",
         "url": "https://open.spotify.com/album/7GvXEXzV1KzVVicSTLcge3"
       },
@@ -515,6 +499,22 @@
       "duration_ms": 138053,
       "name": "Darkest Style",
       "url": "https://open.spotify.com/track/1PcHLgffCAgtPcHjFkIM0W"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
+        "name": "Redemption Valley",
+        "url": "https://open.spotify.com/album/5yrqs9rxblxjsZL7FEniJw"
+      },
+      "artists": [
+        {
+          "name": "Kwesi Arthur",
+          "url": "https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY"
+        }
+      ],
+      "duration_ms": 165981,
+      "name": "Yawa (Hosanna)",
+      "url": "https://open.spotify.com/track/6z8ar5d1V3YMtpa5KBWIAP"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -959,22 +959,6 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "CAME OF AGE: DELUXE EDITION",
-        "url": "https://open.spotify.com/album/0AML48tEvO24BfMfEdlYwH"
-      },
-      "artists": [
-        {
-          "name": "O'Kenneth",
-          "url": "https://open.spotify.com/artist/3EyOT8FSuINDoWYHfm8TIM"
-        }
-      ],
-      "duration_ms": 132592,
-      "name": "SAVE ME",
-      "url": "https://open.spotify.com/track/7eZWymo3fZhBQZDwdAOsf0"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
         "name": "Aso II",
         "url": "https://open.spotify.com/album/4b5WPLK3aUss1Thmu6v6HQ"
       },
@@ -995,6 +979,22 @@
       "duration_ms": 266967,
       "name": "Aso II",
       "url": "https://open.spotify.com/track/2OAZTmQH3HwsVzDYeK3LDw"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
+        "name": "CAME OF AGE: DELUXE EDITION",
+        "url": "https://open.spotify.com/album/0AML48tEvO24BfMfEdlYwH"
+      },
+      "artists": [
+        {
+          "name": "O'Kenneth",
+          "url": "https://open.spotify.com/artist/3EyOT8FSuINDoWYHfm8TIM"
+        }
+      ],
+      "duration_ms": 132592,
+      "name": "SAVE ME",
+      "url": "https://open.spotify.com/track/7eZWymo3fZhBQZDwdAOsf0"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -1051,22 +1051,6 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "Awurade Aye",
-        "url": "https://open.spotify.com/album/0iMv1LDtzvVJWrZ1nBAjs4"
-      },
-      "artists": [
-        {
-          "name": "R2Bees",
-          "url": "https://open.spotify.com/artist/0LFsP7WPfu5inz9a1amcE4"
-        }
-      ],
-      "duration_ms": 219428,
-      "name": "Awurade Aye",
-      "url": "https://open.spotify.com/track/5MO3ZW5mDhQiUmrYoYfitt"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
         "name": "TSOOBI (AKONOBA)",
         "url": "https://open.spotify.com/album/298RAd7DjwBSO2PYx9NEIV"
       },
@@ -1099,22 +1083,18 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "Antigua",
-        "url": "https://open.spotify.com/album/3iKbSXJNFlKqgAzzFxlEZN"
+        "name": "Awurade Aye",
+        "url": "https://open.spotify.com/album/0iMv1LDtzvVJWrZ1nBAjs4"
       },
       "artists": [
         {
-          "name": "Sarkodie",
-          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
-        },
-        {
-          "name": "King Promise",
-          "url": "https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf"
+          "name": "R2Bees",
+          "url": "https://open.spotify.com/artist/0LFsP7WPfu5inz9a1amcE4"
         }
       ],
-      "duration_ms": 196192,
-      "name": "Antigua",
-      "url": "https://open.spotify.com/track/5ZCRfow7u1txLEVETJFvMk"
+      "duration_ms": 219428,
+      "name": "Awurade Aye",
+      "url": "https://open.spotify.com/track/5MO3ZW5mDhQiUmrYoYfitt"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -1131,6 +1111,26 @@
       "duration_ms": 131094,
       "name": "Aba Jane",
       "url": "https://open.spotify.com/track/6Av0AzALj5GnUJvWqIlIWu"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
+        "name": "Antigua",
+        "url": "https://open.spotify.com/album/3iKbSXJNFlKqgAzzFxlEZN"
+      },
+      "artists": [
+        {
+          "name": "Sarkodie",
+          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
+        },
+        {
+          "name": "King Promise",
+          "url": "https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf"
+        }
+      ],
+      "duration_ms": 196192,
+      "name": "Antigua",
+      "url": "https://open.spotify.com/track/5ZCRfow7u1txLEVETJFvMk"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -1203,22 +1203,18 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "The Championship",
-        "url": "https://open.spotify.com/album/5n8qjShh7JbArXrVMfJ4Cp"
+        "name": "We Deh Inside",
+        "url": "https://open.spotify.com/album/6J0SP2HLnih6IHlEPOutts"
       },
       "artists": [
         {
-          "name": "Sarkodie",
-          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
-        },
-        {
-          "name": "Beeztrap KOTM",
-          "url": "https://open.spotify.com/artist/39IXXExWT64CmkWwkO2ANn"
+          "name": "Shatta Wale",
+          "url": "https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI"
         }
       ],
-      "duration_ms": 203077,
-      "name": "AMEN",
-      "url": "https://open.spotify.com/track/0GzT6ee1Maf91W2f737jex"
+      "duration_ms": 224026,
+      "name": "We Deh Inside",
+      "url": "https://open.spotify.com/track/1ggelQKWMb1pBGcbRm72iC"
     }
   ],
   "unique_name": "Abonten ",

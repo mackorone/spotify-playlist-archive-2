@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1MT1Ubz4wvO.md) - [plain]
 
 > Todas las semanas los nuevos lanzamientos de rock en español 📸 kor!
 
-[Spotify](https://open.spotify.com/user/spotify) - 461,974 likes - 50 songs - 3 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 461,932 likes - 50 songs - 3 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1MT1Ubz4wvO.md) - [plain]
 | 4 | [Vamos Perdiendo](https://open.spotify.com/track/4hGYAGA2ocEUtXUpeygAzv) | [Shaila](https://open.spotify.com/artist/3OnGarphsE4EG2Qcvww1nV) | [La Constante](https://open.spotify.com/album/5ijjVqqYf7bmxYH66jVoNk) | 3:40 |
 | 5 | [Bienvenidos A Mi Templo](https://open.spotify.com/track/46RgN07KeFIv5040KP3F9N) | [Pressive](https://open.spotify.com/artist/0A5tnsz3SjTXp9SOWc2Rx4), [Lng Sht](https://open.spotify.com/artist/2q9p1IXueDbcN4de5C9fI2), [Toser One](https://open.spotify.com/artist/1oHPSeQJBwNmpq0J52Wjn1) | [Bienvenidos A Mi Templo](https://open.spotify.com/album/35wsc8LHidEGM0U9rYNfWn) | 3:37 |
 | 6 | [Triste Sister](https://open.spotify.com/track/1jKwDwyQFq4P35RBp8Y40w) | [BRUSES](https://open.spotify.com/artist/5bRLeMl4Tnozmg9wR1pY7y) | [Triste Sister](https://open.spotify.com/album/5oqZ31S4rSwXVVSsG1usFe) | 3:40 |
-| 7 | [Eso que te Vuela la Cabeza \- Versión Extendida](https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz) | [Amaral](https://open.spotify.com/artist/4OkeTQCk0fvX6VBYpOOxDi), [Repion](https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24) | [Eso que te Vuela la Cabeza \(Versión Extendida\)](https://open.spotify.com/album/2iGkMiSjzXzeVgg0p1cnQr) | 3:19 |
+| 7 | [Eso que te Vuela la Cabeza \(feat\. Repion\)](https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz) | [Amaral](https://open.spotify.com/artist/4OkeTQCk0fvX6VBYpOOxDi), [Repion](https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24) | [Eso que te Vuela la Cabeza \(feat\. Repion\)](https://open.spotify.com/album/2iGkMiSjzXzeVgg0p1cnQr) | 3:19 |
 | 8 | [Irracional](https://open.spotify.com/track/1jJ2at9Y5r3mjiVoFw0mWY) | [Bulo](https://open.spotify.com/artist/0NhWrefsKunWHfuz7KkJ47), [Dani Martín](https://open.spotify.com/artist/3AIPhNgeF9S1Kyg9Yy3UQW) | [Irracional](https://open.spotify.com/album/6WtlfkC8UAhSNIZFIw8DpN) | 4:44 |
 | 9 | [Nada para ti](https://open.spotify.com/track/4jPFqAXwiVBGRhsYofFu3s) | [Duck Fizz](https://open.spotify.com/artist/6sk1tzWevukbzNTIDTlhzy) | [Nada para ti](https://open.spotify.com/album/3UYQpNSO6VQaP1NzjKvKOl) | 3:50 |
 | 10 | [Fénix](https://open.spotify.com/track/6L44snew9mPQbRUAApCmaT) | [Elli Noise](https://open.spotify.com/artist/6yphIkIqAO5zE9v47ybUFE) | [Fénix](https://open.spotify.com/album/2AZVOyy8Y0wBYCuRMUCpSa) | 3:28 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1MT1Ubz4wvO.md) - [plain]
 | 49 | [Mis crímenes](https://open.spotify.com/track/6q3gTtSDe43RDWOIc30LeR) | [Ruïnosa y las Strippers de Rahola](https://open.spotify.com/artist/6JcoLHQLRlm12My6cACmlT) | [Mis crímenes](https://open.spotify.com/album/3UippZsVfwTpsFHljXqkOw) | 4:07 |
 | 50 | [Peaky Flaite](https://open.spotify.com/track/5rJasdNnEFxs1LR5RGsUGG) | [Hermanos Ilabaca](https://open.spotify.com/artist/0PyhxG9e14b5UvwUH0X3Qd) | [PEAKYFLAITE](https://open.spotify.com/album/5o26NC8DWJpsNaSeX2n61S) | 5:35 |
 
-Snapshot ID: `AAAAAPSd6ybQ0VlsM/ViCgTNGZKRvOTD`
+Snapshot ID: `AAAAAHrAmd8aFAC8WSSt5cqcxpPfxTqY`

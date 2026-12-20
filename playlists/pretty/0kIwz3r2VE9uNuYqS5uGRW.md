@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 
 > 
 
-[CerVon Campbell](https://open.spotify.com/user/1275620579) - 523 likes - 337 songs - 17 hr 46 min
+[CerVon Campbell](https://open.spotify.com/user/1275620579) - 523 likes - 340 songs - 17 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -345,5 +345,8 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 | 335 | [I'm Going Down To The River](https://open.spotify.com/track/66brH3o97MZ3hA1VUCGae4) | [Machine Soul Collective](https://open.spotify.com/artist/0nBWvb4v45GYOo6FoQMU6X), [Lila James](https://open.spotify.com/artist/3YxjOQ4DoxaJ2dRtVcizJ4) | [I Won't Come Running](https://open.spotify.com/album/4h44PikXLjXcjgXzpVbTvO) | 3:12 |
 | 336 | [Love Find Me](https://open.spotify.com/track/4tTVOWm8ArAZPcSgErgPKy) | [Shena!](https://open.spotify.com/artist/0haLVvR1nJoe6wvxPIlOZZ) | [Love Find Me](https://open.spotify.com/album/0nvqIjrCdsMDX5P6doAOIc) | 3:44 |
 | 337 | [Sex](https://open.spotify.com/track/7bzuvvkqA1O2en4k4aMPbN) | [EwellicK](https://open.spotify.com/artist/50qdUpcfvZ0owzNabCPs9c), [SONETS DJS](https://open.spotify.com/artist/4GaAMlrdaBSXMm1dNRwU1b) | [Sex](https://open.spotify.com/album/3dJcUDn1ICvMK6J0Wd7G1r) | 2:22 |
+| 338 | [Tu Boquita \- RMX](https://open.spotify.com/track/3A4gjdu42XuS1hw6aHIsn1) | [Mr Asiel](https://open.spotify.com/artist/09I3QnAZB37vG86YkblDQP), [Dicelojarek](https://open.spotify.com/artist/0y2wiFFDegCLo8IsVJOUlR) | [Tu Boquita \(RMX\)](https://open.spotify.com/album/7qz7MlJ02oU1jIYcXN1jCA) | 2:35 |
+| 339 | [Lightwave](https://open.spotify.com/track/7AEytkIMs2gZJyg19udKy9) | [MKTM](https://open.spotify.com/artist/0OLjwojWrPQT1pQY8lUGKf) | [Arctium](https://open.spotify.com/album/1KAkhHYJCypmeM0jBDDW5G) | 2:44 |
+| 340 | [Hallucinating](https://open.spotify.com/track/5BV4QdX6GQCBHMHoDekGV2) | [False Perspective](https://open.spotify.com/artist/0DudYfnSfP19MxrmGNimOy) | [Hallucinating](https://open.spotify.com/album/4b9ClJM8a4lNbkNWuYd1Fl) | 3:21 |
 
-Snapshot ID: `AAAWWIDtT4T8kMIy0HkGzxOfBH3nioRo`
+Snapshot ID: `AAAWW8rdPj8DE5n9xJxe9DcZ10MRSgUf`

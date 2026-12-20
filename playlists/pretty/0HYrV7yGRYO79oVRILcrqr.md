@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,090 likes - 211 songs - 13 hr 27 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,088 likes - 216 songs - 13 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -219,5 +219,10 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 209 | [Happy New Year To You](https://open.spotify.com/track/48X1azk50X7dMXZAX5Of89) | [Joanncee](https://open.spotify.com/artist/5KIt4StQwdROfru1KFjRlC) | [Happy New Year To You](https://open.spotify.com/album/6bGpM7AeaZwvBbottwuCc0) | 3:24 |
 | 210 | [Hair of the Wolf](https://open.spotify.com/track/75yuo6HUnFY30GAL3PdvsB) | [Memphis Clay](https://open.spotify.com/artist/0GIhgVGE2w3eSDyaxKq1S0) | [Born Outlaw](https://open.spotify.com/album/1Y5v01yrIDPJZGWvIpWr6p) | 2:43 |
 | 211 | [The Aeronaut](https://open.spotify.com/track/3LNoFpD8YSjzpiVLr0azZs) | [Live Oak Sunburst](https://open.spotify.com/artist/4QHJTuyBl6eDWAikRZaAmB) | [The Aeronaut](https://open.spotify.com/album/4Gb7c5s6ygNJfvD9fxGKFd) | 3:38 |
+| 212 | [Chain\-Link Fence Reality](https://open.spotify.com/track/1zghP6j2v7aOs2k7ezMqR2) | [Grayson](https://open.spotify.com/artist/2JNqUQjkMeA62LJnrXVkO4) | [Round by Round](https://open.spotify.com/album/43AdxJbWIPIBknxTsLwuxm) | 2:57 |
+| 213 | [Christmas Eve Night](https://open.spotify.com/track/0N5ukK18xDeVgzu46mr91L) | [Joanncee](https://open.spotify.com/artist/5KIt4StQwdROfru1KFjRlC) | [Christmas Eve Night](https://open.spotify.com/album/42xHPZottWXMryqghSHM2a) | 3:16 |
+| 214 | [Calling It](https://open.spotify.com/track/3uf93XVZgiFAIzWMjCu0nI) | [Tigerbread](https://open.spotify.com/artist/5oTbd0X9ObZ85Zs0cTApfW) | [10 Hours of Snooker](https://open.spotify.com/album/1qHCC6L8oLHDJH0AwuwYO3) | 4:31 |
+| 215 | [What's It Like to Be Free](https://open.spotify.com/track/64Y1ueFwl3HN72YtlzZHFf) | [Steven Luke](https://open.spotify.com/artist/0qobGcpriZgcybhS24cc8f) | [Night Full of Dreams](https://open.spotify.com/album/1VKiZPptGJp6rgox28phC4) | 3:35 |
+| 216 | [Halt](https://open.spotify.com/track/3zQU0snsvN8VD4jmHhdlYq) | [Sweet Baby Jakey](https://open.spotify.com/artist/7lqBx5CrVELwG1NEgnjceT) | [Freddy and the Red Forest](https://open.spotify.com/album/1Owxgfryv00gvbOMhhxn3M) | 2:06 |
 
-Snapshot ID: `AAAN9CfgMSDKRAIGlPbAVKDtECffCfNS`
+Snapshot ID: `AAAN+XoUVrD1AM2vSqEcc/uczs79IEqS`

@@ -1,6 +1,6 @@
 {
   "description": "Give thanks to the Lord, in all circumstances, with these songs about being grateful.",
-  "num_followers": 81814,
+  "num_followers": 81880,
   "original_name": "Give Thanks",
   "owner": {
     "name": "Spotify",
@@ -531,6 +531,22 @@
     {
       "added_at": "2026-11-16 14:49:12",
       "album": {
+        "name": "At This Table",
+        "url": "https://open.spotify.com/album/3x5gkpYT2I80yewupH8FP6"
+      },
+      "artists": [
+        {
+          "name": "Selah",
+          "url": "https://open.spotify.com/artist/5dZiRoY9Vpp6qrxqXNRwPE"
+        }
+      ],
+      "duration_ms": 239932,
+      "name": "At This Table",
+      "url": "https://open.spotify.com/track/60TpgJ947vNb9A1UGQWkNm"
+    },
+    {
+      "added_at": "2026-11-16 14:49:12",
+      "album": {
         "name": "House Of Worship (Deluxe)",
         "url": "https://open.spotify.com/album/5lkkzGifyKChKzHZkafoNr"
       },
@@ -547,22 +563,6 @@
       "duration_ms": 252460,
       "name": "Thank The Lord",
       "url": "https://open.spotify.com/track/4hvR3kSiV3opZ9v7lffVEu"
-    },
-    {
-      "added_at": "2026-11-16 14:49:12",
-      "album": {
-        "name": "At This Table",
-        "url": "https://open.spotify.com/album/3x5gkpYT2I80yewupH8FP6"
-      },
-      "artists": [
-        {
-          "name": "Selah",
-          "url": "https://open.spotify.com/artist/5dZiRoY9Vpp6qrxqXNRwPE"
-        }
-      ],
-      "duration_ms": 239932,
-      "name": "At This Table",
-      "url": "https://open.spotify.com/track/60TpgJ947vNb9A1UGQWkNm"
     },
     {
       "added_at": "2026-11-16 14:49:12",
@@ -759,22 +759,6 @@
     {
       "added_at": "2026-11-16 14:49:12",
       "album": {
-        "name": "Things I'm Thankful For",
-        "url": "https://open.spotify.com/album/3Ya7msaCiI22qG9iIRo0cn"
-      },
-      "artists": [
-        {
-          "name": "JJ Heller",
-          "url": "https://open.spotify.com/artist/7dq8KEwf0kQXJhM79iwcPh"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "Things I'm Thankful For",
-      "url": "https://open.spotify.com/track/1dskRzY3rg3ilpyQvkUrPS"
-    },
-    {
-      "added_at": "2026-11-16 14:49:12",
-      "album": {
         "name": "Thankful",
         "url": "https://open.spotify.com/album/2CW02evpO85vRxOSYx7zcP"
       },
@@ -787,6 +771,22 @@
       "duration_ms": 203800,
       "name": "Thankful",
       "url": "https://open.spotify.com/track/1zxCbt2G7rxOgIqghYRFIV"
+    },
+    {
+      "added_at": "2026-11-16 14:49:12",
+      "album": {
+        "name": "Things I'm Thankful For",
+        "url": "https://open.spotify.com/album/3Ya7msaCiI22qG9iIRo0cn"
+      },
+      "artists": [
+        {
+          "name": "JJ Heller",
+          "url": "https://open.spotify.com/artist/7dq8KEwf0kQXJhM79iwcPh"
+        }
+      ],
+      "duration_ms": 190000,
+      "name": "Things I'm Thankful For",
+      "url": "https://open.spotify.com/track/1dskRzY3rg3ilpyQvkUrPS"
     },
     {
       "added_at": "2026-11-16 14:49:12",
@@ -851,22 +851,6 @@
     {
       "added_at": "2026-11-16 14:49:12",
       "album": {
-        "name": "All I Can Say",
-        "url": "https://open.spotify.com/album/64ifFrA1yrkEQGdTExRvbk"
-      },
-      "artists": [
-        {
-          "name": "MK Green",
-          "url": "https://open.spotify.com/artist/1NbqPxNpV0iJnmWWvKAc96"
-        }
-      ],
-      "duration_ms": 181733,
-      "name": "All I Can Say",
-      "url": "https://open.spotify.com/track/1SSSatPYMfoGhKF68qVti0"
-    },
-    {
-      "added_at": "2026-11-16 14:49:12",
-      "album": {
         "name": "Grateful",
         "url": "https://open.spotify.com/album/2l5xqSAVtEUj0U26vjL0SQ"
       },
@@ -887,22 +871,6 @@
     {
       "added_at": "2026-11-16 14:49:12",
       "album": {
-        "name": "How Good of God",
-        "url": "https://open.spotify.com/album/5aqixOvRJiO8k0gvZfUiZT"
-      },
-      "artists": [
-        {
-          "name": "Matthew West",
-          "url": "https://open.spotify.com/artist/6e8OTLDQpaz1Tl2GEaxsNj"
-        }
-      ],
-      "duration_ms": 164632,
-      "name": "How Good of God",
-      "url": "https://open.spotify.com/track/5hP9ouI6yMgG1EPq1hs76t"
-    },
-    {
-      "added_at": "2026-11-16 14:49:12",
-      "album": {
         "name": "Esta es la Vida",
         "url": "https://open.spotify.com/album/2TEbT1PdwFQgjhuACyZ0Xw"
       },
@@ -919,6 +887,38 @@
       "duration_ms": 205090,
       "name": "Gracias",
       "url": "https://open.spotify.com/track/1v8E1gSfre87TGJ7rSuKMo"
+    },
+    {
+      "added_at": "2026-11-16 14:49:12",
+      "album": {
+        "name": "How Good of God",
+        "url": "https://open.spotify.com/album/5aqixOvRJiO8k0gvZfUiZT"
+      },
+      "artists": [
+        {
+          "name": "Matthew West",
+          "url": "https://open.spotify.com/artist/6e8OTLDQpaz1Tl2GEaxsNj"
+        }
+      ],
+      "duration_ms": 164632,
+      "name": "How Good of God",
+      "url": "https://open.spotify.com/track/5hP9ouI6yMgG1EPq1hs76t"
+    },
+    {
+      "added_at": "2026-11-16 14:49:12",
+      "album": {
+        "name": "All I Can Say",
+        "url": "https://open.spotify.com/album/64ifFrA1yrkEQGdTExRvbk"
+      },
+      "artists": [
+        {
+          "name": "MK Green",
+          "url": "https://open.spotify.com/artist/1NbqPxNpV0iJnmWWvKAc96"
+        }
+      ],
+      "duration_ms": 181733,
+      "name": "All I Can Say",
+      "url": "https://open.spotify.com/track/1SSSatPYMfoGhKF68qVti0"
     },
     {
       "added_at": "2026-11-16 14:49:12",
@@ -995,22 +995,6 @@
     {
       "added_at": "2026-11-16 14:49:12",
       "album": {
-        "name": "I Thank God",
-        "url": "https://open.spotify.com/album/5WM4v69Mjz5u9aqT5bFpcU"
-      },
-      "artists": [
-        {
-          "name": "Genavieve Linkowski",
-          "url": "https://open.spotify.com/artist/3ZTcBbm31RFUaoTeFAuiJF"
-        }
-      ],
-      "duration_ms": 221739,
-      "name": "I Thank God",
-      "url": "https://open.spotify.com/track/7ImIqqZ1Fmz0hMo5cu298d"
-    },
-    {
-      "added_at": "2026-11-16 14:49:12",
-      "album": {
         "name": "We Are Thankful",
         "url": "https://open.spotify.com/album/1KKYYSgmg5879WhTpgEqBq"
       },
@@ -1027,6 +1011,22 @@
     {
       "added_at": "2026-11-16 14:49:12",
       "album": {
+        "name": "I Thank God",
+        "url": "https://open.spotify.com/album/5WM4v69Mjz5u9aqT5bFpcU"
+      },
+      "artists": [
+        {
+          "name": "Genavieve Linkowski",
+          "url": "https://open.spotify.com/artist/3ZTcBbm31RFUaoTeFAuiJF"
+        }
+      ],
+      "duration_ms": 221739,
+      "name": "I Thank God",
+      "url": "https://open.spotify.com/track/7ImIqqZ1Fmz0hMo5cu298d"
+    },
+    {
+      "added_at": "2026-11-16 14:49:12",
+      "album": {
         "name": "Not The Same",
         "url": "https://open.spotify.com/album/0VFPdgc6mUfCNXSkvGqs0p"
       },
@@ -1039,6 +1039,22 @@
       "duration_ms": 141049,
       "name": "Days Like This",
       "url": "https://open.spotify.com/track/1DE1SPuhjnsgKa9Uu5m5P9"
+    },
+    {
+      "added_at": "2026-11-16 14:49:12",
+      "album": {
+        "name": "Nothing Else Matters",
+        "url": "https://open.spotify.com/album/0w9GZohthFktowKLWmBEYq"
+      },
+      "artists": [
+        {
+          "name": "Marvin Sapp",
+          "url": "https://open.spotify.com/artist/5r0KYGxdIZEHZ6z6XbkVbo"
+        }
+      ],
+      "duration_ms": 327000,
+      "name": "Give Thanks",
+      "url": "https://open.spotify.com/track/0NZnbmbjxWKDGAUZYGDB2m"
     },
     {
       "added_at": "2026-11-16 14:49:12",
@@ -1063,22 +1079,6 @@
       "duration_ms": 186814,
       "name": "Thank You Isn't Enough",
       "url": "https://open.spotify.com/track/77772WZUj2IYuZAgH5Ufuy"
-    },
-    {
-      "added_at": "2026-11-16 14:49:12",
-      "album": {
-        "name": "Nothing Else Matters",
-        "url": "https://open.spotify.com/album/0w9GZohthFktowKLWmBEYq"
-      },
-      "artists": [
-        {
-          "name": "Marvin Sapp",
-          "url": "https://open.spotify.com/artist/5r0KYGxdIZEHZ6z6XbkVbo"
-        }
-      ],
-      "duration_ms": 327000,
-      "name": "Give Thanks",
-      "url": "https://open.spotify.com/track/0NZnbmbjxWKDGAUZYGDB2m"
     },
     {
       "added_at": "2026-11-16 14:49:12",
@@ -1667,22 +1667,6 @@
     {
       "added_at": "2026-11-16 14:49:12",
       "album": {
-        "name": "Give Thanks",
-        "url": "https://open.spotify.com/album/1lWryrB5wYLjMNjb92XsrK"
-      },
-      "artists": [
-        {
-          "name": "DOE",
-          "url": "https://open.spotify.com/artist/7z7byOJ4AJnMY2NHE66ZpW"
-        }
-      ],
-      "duration_ms": 271211,
-      "name": "Give Thanks",
-      "url": "https://open.spotify.com/track/0GP883AbjnoO3iTvvjzVO5"
-    },
-    {
-      "added_at": "2026-11-16 14:49:12",
-      "album": {
         "name": "God of the Ages (Live At The Manor)",
         "url": "https://open.spotify.com/album/5giG6lnLqUdnrweJXvbbxu"
       },
@@ -1707,6 +1691,22 @@
       "duration_ms": 256437,
       "name": "God of the Ages - Single Version - Live",
       "url": "https://open.spotify.com/track/2FnKGHRKjeWyxOJstK0Ld0"
+    },
+    {
+      "added_at": "2026-11-16 14:49:12",
+      "album": {
+        "name": "Give Thanks",
+        "url": "https://open.spotify.com/album/1lWryrB5wYLjMNjb92XsrK"
+      },
+      "artists": [
+        {
+          "name": "DOE",
+          "url": "https://open.spotify.com/artist/7z7byOJ4AJnMY2NHE66ZpW"
+        }
+      ],
+      "duration_ms": 271211,
+      "name": "Give Thanks",
+      "url": "https://open.spotify.com/track/0GP883AbjnoO3iTvvjzVO5"
     },
     {
       "added_at": "2026-11-16 14:49:12",
@@ -1831,22 +1831,6 @@
     {
       "added_at": "2026-11-16 14:49:12",
       "album": {
-        "name": "Thank You",
-        "url": "https://open.spotify.com/album/6hYNb0Bu73paVyrGwhJmGM"
-      },
-      "artists": [
-        {
-          "name": "Rachael Ryan",
-          "url": "https://open.spotify.com/artist/4w2fF5b9OiQBhh6Z34rL8t"
-        }
-      ],
-      "duration_ms": 231848,
-      "name": "Thank You",
-      "url": "https://open.spotify.com/track/2YSFG4eMG4W1bPlsQ13wB1"
-    },
-    {
-      "added_at": "2026-11-16 14:49:12",
-      "album": {
         "name": "Faithful To Believe",
         "url": "https://open.spotify.com/album/5jbp09QYOKPcxnqrokbz61"
       },
@@ -1859,6 +1843,22 @@
       "duration_ms": 386466,
       "name": "Thankful",
       "url": "https://open.spotify.com/track/0NQFXVSRCtWXRRKGuQTgFm"
+    },
+    {
+      "added_at": "2026-11-16 14:49:12",
+      "album": {
+        "name": "Thank You",
+        "url": "https://open.spotify.com/album/6hYNb0Bu73paVyrGwhJmGM"
+      },
+      "artists": [
+        {
+          "name": "Rachael Ryan",
+          "url": "https://open.spotify.com/artist/4w2fF5b9OiQBhh6Z34rL8t"
+        }
+      ],
+      "duration_ms": 231848,
+      "name": "Thank You",
+      "url": "https://open.spotify.com/track/2YSFG4eMG4W1bPlsQ13wB1"
     },
     {
       "added_at": "2026-11-16 14:49:12",

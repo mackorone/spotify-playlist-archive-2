@@ -10250,7 +10250,7 @@
       ],
       "date_added": "2026-01-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 213440,
       "name": "La Vida Ruina",
       "url": "https://open.spotify.com/track/1nXyvU2q1JmteOpJTs5Wyf"
@@ -13542,6 +13542,28 @@
       "duration_ms": 212382,
       "name": "Perdon Mama",
       "url": "https://open.spotify.com/track/6WbkWq6e8KuD6k26L1yePw"
+    },
+    {
+      "album": {
+        "name": "Perd\u00f3name Madre",
+        "url": "https://open.spotify.com/album/0XuDvkyO3O1axjnQdZLYZb"
+      },
+      "artists": [
+        {
+          "name": "Los Chavalitos",
+          "url": "https://open.spotify.com/artist/49EltEYUgnAeLArhavWfT0"
+        },
+        {
+          "name": "Eley Romero",
+          "url": "https://open.spotify.com/artist/59LngyBMq7f3sseWJKSLdl"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131283,
+      "name": "Perd\u00f3name Madre",
+      "url": "https://open.spotify.com/track/0ZKeHPeJL5R366BYufA7Eg"
     },
     {
       "album": {

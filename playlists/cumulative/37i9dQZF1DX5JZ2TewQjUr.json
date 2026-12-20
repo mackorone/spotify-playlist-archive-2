@@ -30385,6 +30385,24 @@
     },
     {
       "album": {
+        "name": "\u6f38\u8b8a\u8272\u7684\u96e8",
+        "url": "https://open.spotify.com/album/1n3KSiIArV3tO9y8Em93mU"
+      },
+      "artists": [
+        {
+          "name": "Vincy \u8607\u8a60\u6df3",
+          "url": "https://open.spotify.com/artist/1Uo1h4cGK34qpSLdlg4GUA"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162735,
+      "name": "\u6f38\u8b8a\u8272\u7684\u96e8",
+      "url": "https://open.spotify.com/track/4pQg7hcdjzH5JuL7Tp1AL7"
+    },
+    {
+      "album": {
         "name": "\u6f5b\u610f\u8b58\u559c\u6b61\u4f60 (live)",
         "url": "https://open.spotify.com/album/1xwIg2YdBPNmzNjXQhkaWV"
       },

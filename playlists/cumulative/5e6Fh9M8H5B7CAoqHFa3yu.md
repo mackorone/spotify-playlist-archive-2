@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,966 songs - 7 day 4 hr 51 min
+2,974 songs - 7 day 5 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -454,6 +454,7 @@
 | [Chillin' on the Beach](https://open.spotify.com/track/1DJf4RFu7mjBm8CwycLWxw) | [ZZZSomnus](https://open.spotify.com/artist/5KW9n7z2wnatM8CwCO7krD) | [Chillin' on the Beach](https://open.spotify.com/album/3X8MNNmIHD6VB9sD5ZyOcf) | 1:10 | 2026-09-13 |  |
 | [Chillin´ All Day Dub](https://open.spotify.com/track/0ooRkn4FbMSyO1gJuC3FVX) | [Eter Dub](https://open.spotify.com/artist/0jJUaAYWFTgU3u2rJ2hemD) | [Eternally Wise](https://open.spotify.com/album/55JXe3ycpfulvzRPxaWxM9) | 10:43 | 2024-05-01 |  |
 | [Chispeo ft\. Ovy On The Drums \- Spotify Singles](https://open.spotify.com/track/2xfDE32mrcMyk9MpBVfY0F) | [Loyal Lobos](https://open.spotify.com/artist/26BPVK55HCqiBNb32TXfBf), [Ovy On The Drums](https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA) | [Chispeo ft\. Ovy On The Drums \- Spotify Singles](https://open.spotify.com/album/19bgWVSbdr6hodfxeJd4wU) | 2:10 | 2025-10-19 |  |
+| [Christmas is here](https://open.spotify.com/track/6Eu0B6MrXWI2qpE0XVQx4a) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [Christmas is here](https://open.spotify.com/album/00CmzltMsLcpNYnkBjb7J0) | 2:37 | 2026-12-20 |  |
 | [Christmas Lights \(Dance Tonight\)](https://open.spotify.com/track/0RoCz2k3evjds0GqgMuTEd) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [PROVAI WINTER](https://open.spotify.com/album/13s38xML9DeGXcV6IO6sGm) | 3:31 | 2025-12-19 |  |
 | [Christmas Lights \(Dance Tonight\)](https://open.spotify.com/track/2tGj48yEbynyn0L1wa1I78) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Christmas Lights \(Dance Tonight\)](https://open.spotify.com/album/4l2lAICEgG8GGUSVzJkBst) | 3:31 | 2025-11-25 |  |
 | [Christmas Together](https://open.spotify.com/track/54rDS7IEwKSIIDZdWK1vzT) | [Shwah](https://open.spotify.com/artist/3tKCUuSFC6w2dMOdxWDOVQ) | [Christmas Together](https://open.spotify.com/album/6fU7UwKdsK3dRV8hPcRU8B) | 2:34 | 2026-12-08 |  |
@@ -473,6 +474,7 @@
 | [Climax](https://open.spotify.com/track/5ZOLTTGTuiwf8joS2gKD2F) | [Daniel Asciros](https://open.spotify.com/artist/58G7REknkNjf2GRF1nNI0Z) | [Climax](https://open.spotify.com/album/0tUb8yu4Uy7lTTApwFfDZA) | 3:37 | 2025-06-30 |  |
 | [Clonazepam](https://open.spotify.com/track/4qggI8I4GdjeAFttyFLf0o) | [Adrian Quickus](https://open.spotify.com/artist/5VdLBmGaaSDMvAIcJmAcHf) | [Clonazepam](https://open.spotify.com/album/5E4cZn80csF6HwNtLVJeOU) | 2:35 | 2025-06-09 |  |
 | [Close](https://open.spotify.com/track/3VD3K1yTGF4bvqYddUhbS9) | [Teezee](https://open.spotify.com/artist/7tOHddgqzhOY9lDz3NfL9D) | [Close](https://open.spotify.com/album/2zeQG69Omrxy1bSrsrB3m7) | 2:55 | 2026-02-05 |  |
+| [Closer Than Forever](https://open.spotify.com/track/40iWrTon30nqnsjMY16Usu) | [Andreaa](https://open.spotify.com/artist/6DbxOJ3Qauc0FsDAbUKJ53) | [Seasons Learn to Love](https://open.spotify.com/album/63cjRi7G48hIzneT1l639G) | 1:35 | 2026-12-19 |  |
 | [Closer to Jah](https://open.spotify.com/track/1TOABTELrbUcgF9VmW53ZQ) | [The Manor](https://open.spotify.com/artist/6gdW8jo9cNfl6up39hTKOp) | [Walk with Jah](https://open.spotify.com/album/3t5pK2FwJxeUeIuR3u0pFc) | 3:38 | 2024-03-23 |  |
 | [Clouds In The Sky](https://open.spotify.com/track/4Hk557nn3hnPofJs7PcSgJ) | [Dubussy](https://open.spotify.com/artist/19fgYI58BbUW0qHhiCnAYC) | [Magic Roots](https://open.spotify.com/album/1syGJgqeUtCF9xQYPdQQNU) | 3:58 | 2026-10-28 |  |
 | [Coffee](https://open.spotify.com/track/5GXyCj24iKfdoGUmAmtbg2) | [Ovi Caloni](https://open.spotify.com/artist/0inPbbC0PnvOpFPui3KQK7) | [Coffee](https://open.spotify.com/album/4H3e7U0UPU2x4RC3IT4Zd5) | 3:24 | 2026-03-25 |  |
@@ -753,6 +755,7 @@
 | [EM](https://open.spotify.com/track/3KKSjlHOya4AaRM6ht6eFU) | [Muupe B\. Horto](https://open.spotify.com/artist/6Dq8fIdjjfW20AXixOxyKa) | [Tuntosarvi](https://open.spotify.com/album/4WsdrEzof5vYTjPi6fXoQX) | 3:04 | 2026-11-15 |  |
 | [EM x EM](https://open.spotify.com/track/7016hlHUkyhzpy9H5hoNVc) | [Muupe B\. Horto](https://open.spotify.com/artist/6Dq8fIdjjfW20AXixOxyKa) | [Dörf](https://open.spotify.com/album/7qBnyrXwtdNaGiv3PHh9QO) | 2:17 | 2026-09-23 | 2026-10-06 |
 | [em.algum.lugar](https://open.spotify.com/track/3aV5cSt4mUEIEldbueao93) | [AlonUshi](https://open.spotify.com/artist/5ff5myNBPYGziyBDXwsEAp) | [SUPERVACÂNEO](https://open.spotify.com/album/6sy8S1Wkb5ybi5mbHyAb0e) | 2:01 | 2025-10-08 |  |
+| [Emerald Dream Thief](https://open.spotify.com/track/0danlFBbkKxE9REpM5pi8I) | [Ben's Imaginary Band](https://open.spotify.com/artist/5kuY8JKeaeTXlzO9TDn3aa) | [Trust LP](https://open.spotify.com/album/6Pypa7odzmqNdXJNfrN59j) | 3:10 | 2026-12-19 |  |
 | [Emmanuel](https://open.spotify.com/track/2SVANwohUs3n7naS0YfMP6) | [Muflon Dub Soundsystem](https://open.spotify.com/artist/2Ezu1DrYA7N80DduUwUnE1), [Karolina](https://open.spotify.com/artist/5UCcU04GZsZJY2g2qmisNp), [Muflon Man](https://open.spotify.com/artist/0VeWs0QhnTT7hKeo5D0DlV) | [Moc](https://open.spotify.com/album/0ujTermjf1TD2P0Ea9GoEE) | 4:42 | 2024-05-04 |  |
 | [Emmanuel Dub](https://open.spotify.com/track/2rZdzdPKTpSSYPxfkiehlm) | [Muflon Dub Soundsystem](https://open.spotify.com/artist/2Ezu1DrYA7N80DduUwUnE1), [Karolina](https://open.spotify.com/artist/5UCcU04GZsZJY2g2qmisNp), [Muflon Man](https://open.spotify.com/artist/0VeWs0QhnTT7hKeo5D0DlV) | [Moc](https://open.spotify.com/album/0ujTermjf1TD2P0Ea9GoEE) | 4:42 | 2024-05-04 |  |
 | [Empty Café](https://open.spotify.com/track/234O4vdmoE7RdIKby3eoGK) | [Celo Relax](https://open.spotify.com/artist/7clLuVpdgcqkETFLfdLlOw) | [Lo\-Fi Melancholic \(Midnight Rain Memories\)](https://open.spotify.com/album/3EouwdNKKtCByj5YvJv49l) | 7:59 | 2026-10-05 |  |
@@ -1393,6 +1396,7 @@
 | [La Música te Salva](https://open.spotify.com/track/01g4UErYYoMIIj4Y3bQf6T) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [La Música te Salva](https://open.spotify.com/album/0mg1HX7tRrOyJTUY2VkTB2) | 3:12 | 2026-10-03 |  |
 | [La Música te Salva](https://open.spotify.com/track/7w4tX0c9pbRvoKpRZBOIVr) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Quédate Aquí](https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v) | 3:12 | 2026-12-12 |  |
 | [La notte è mia](https://open.spotify.com/track/1e0gOhesGPO3cxuViKbRzv) | [NeroVivo](https://open.spotify.com/artist/0op0Ux45RUDErA0Fi00qew) | [La notte è mia](https://open.spotify.com/album/57ebWCFaqk8GWgv3cYSEQj) | 2:56 | 2025-08-14 |  |
+| [la oferta](https://open.spotify.com/track/4dzQNzt9baPdDxyoGj1jyw) | [FÚJUR](https://open.spotify.com/artist/49AkEhEczWkAaIASzqltBG) | [la oferta](https://open.spotify.com/album/6e2Kls1ElBTRBccRzg7M3L) | 2:35 | 2026-12-19 |  |
 | [La Parade des Loups\-Garous](https://open.spotify.com/track/2ljY6wNce0YG6W0l2EPZ2v) | [Dominique Daumann](https://open.spotify.com/artist/1Nm0cvOQp7njIOVzZ3Wqe6) | [La Parade des Loups\-Garous](https://open.spotify.com/album/6kjozTIjsT44vc18E8yDIG) | 3:51 | 2025-07-20 |  |
 | [La Porta dell' Est \(Trieste è così\)](https://open.spotify.com/track/51Sra4wnL833h6knzB72YA) | [Fabrizio Urbani](https://open.spotify.com/artist/2pQiqp2nTCDI4JnPgxGbIN) | [La Porta dell' Est \(Trieste è così\)](https://open.spotify.com/album/3SNaeqdZ3BRk7b9waYNdmk) | 4:30 | 2025-11-14 |  |
 | [La Root](https://open.spotify.com/track/09HsYUF9T2bEJMJQUesg5J) | [Moune](https://open.spotify.com/artist/1tgyjeMiFgkVj1GemMhR3G) | [The Legacy Of the Sun](https://open.spotify.com/album/5pIVHjl7bwGOEzDI82JN0s) | 3:20 | 2024-03-10 |  |
@@ -1468,6 +1472,7 @@
 | [Like a Virgin](https://open.spotify.com/track/1ZPlNanZsJSPK5h9YZZFbZ) | [Madonna](https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW) | [Like a Virgin](https://open.spotify.com/album/2IU9ftOgyRL2caQGWK1jjX) | 3:38 | 2023-03-15 |  |
 | [Like Animals](https://open.spotify.com/track/2IFND3phjzIG1RcPnHh2hP) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [ARIRANG](https://open.spotify.com/album/3ukkRHDHbN8tNRPKsGZR1h) | 3:09 | 2026-04-12 |  |
 | [Like I Am](https://open.spotify.com/track/4c4KieMqXEXag8Vxfg2Wdx) | [MARTA MONEY](https://open.spotify.com/artist/4lQ14fxhXj6vb98eo24In5) | [Nice to Meet Me](https://open.spotify.com/album/7cvM0BmZtdn6clZ8oSD0uf) | 3:42 | 2024-06-11 |  |
+| [Like Sinatra](https://open.spotify.com/track/3lCsYlejBN3iQ3i3mQeIsP) | [Jhefferson Santos](https://open.spotify.com/artist/0w3yyWSbIsFY087TRa5rFn) | [Like Sinatra](https://open.spotify.com/album/5IplB0FxnW25XvlJRfVn12) | 2:56 | 2026-12-19 |  |
 | [Limbs](https://open.spotify.com/track/69tkcr56AzEWTRmteGeED8) | [iGL & Alecho](https://open.spotify.com/artist/0P7Ws2hOKvUgOadBq0nTXn) | [From A Droplet](https://open.spotify.com/album/2KkhkN4s5St2MqJNVeojam) | 4:59 | 2024-03-25 |  |
 | [Limbs \- Indamouse Remix](https://open.spotify.com/track/2iiAndeWRQrdCU2Utq1hpK) | [iGL & Alecho](https://open.spotify.com/artist/0P7Ws2hOKvUgOadBq0nTXn), [Indamouse](https://open.spotify.com/artist/62P4EuESxJDFrX6RQWhXtO) | [From A Droplet](https://open.spotify.com/album/2KkhkN4s5St2MqJNVeojam) | 4:33 | 2024-03-25 |  |
 | [LimeTrees](https://open.spotify.com/track/2yCIeEFZXN6US1Z7bUhU2B) | [Corporate Jacket](https://open.spotify.com/artist/3cKSHEN4fLm5jJcKRwGXLo) | [Artifacts](https://open.spotify.com/album/0qvolRFZLkH2f6DvogQEYF) | 3:52 | 2026-05-26 |  |
@@ -1837,6 +1842,7 @@
 | [obsessed with u \- Roberto Senchiu Remix](https://open.spotify.com/track/0E44JjLoTipMWa0fpxWAQS) | [nvrsench](https://open.spotify.com/artist/1ddVrWgnuFa6pNnWlcqpbr), [Roberto Senchiu](https://open.spotify.com/artist/6YOzBCyZMjxlDtQmpYvgoC) | [obsessed with u \(Roberto Senchiu Remix\)](https://open.spotify.com/album/6Wj9vRs13osgajEgzxj9QI) | 2:14 | 2026-03-23 |  |
 | [Ocean Waves](https://open.spotify.com/track/7CYsRfmQ1GAnPApL5RRAXH) | [Teezee](https://open.spotify.com/artist/7tOHddgqzhOY9lDz3NfL9D) | [Beat Tape 1](https://open.spotify.com/album/0MzgGHyTQ7D0gZhS5Ucxy3) | 1:51 | 2026-10-02 |  |
 | [Odyssey](https://open.spotify.com/track/1nwjUYSbzhN050UZGEzHzE) | [ARBN](https://open.spotify.com/artist/1nVYJWThC8pLbjdniuPSfE) | [Odyssey](https://open.spotify.com/album/3zeVxRjNVV2l4cUMgTMNfy) | 3:02 | 2026-04-10 | 2026-09-30 |
+| [Of Yours](https://open.spotify.com/track/01qQ86KEAisSWTKhezQhcF) | [The Hillway](https://open.spotify.com/artist/5PfnxzxSHvrR2hAWR5nuhs) | [Of Yours](https://open.spotify.com/album/7h8VqIt6wdbOlUBF10FeMC) | 3:13 | 2026-12-19 |  |
 | [Oh Boy, Gardening Tools.](https://open.spotify.com/track/4zMc33eSJ32q36cv1p1PiI) | [Boring Spies](https://open.spotify.com/artist/2iE5PkDbdVzASg92uEw7K3) | [Oh Boy, Gardening Tools.](https://open.spotify.com/album/3aHuhktFQcyJk3lJiI5B2s) | 3:34 | 2025-09-23 |  |
 | [Oh Jesus My Lord](https://open.spotify.com/track/3nUkU3GivXt6Dk1AoaNHBA) | [Lou Lollio](https://open.spotify.com/artist/3e4hlZjeNc6W5jnfFXGYgd) | [Oh Jesus My Lord](https://open.spotify.com/album/2JOmU41Qa1xAaKl7djQvSv) | 4:23 | 2025-10-02 |  |
 | [Oh Lord](https://open.spotify.com/track/7nQsw8bVgROT0QMji2y26g) | [The Manor](https://open.spotify.com/artist/6gdW8jo9cNfl6up39hTKOp) | [Oh Lord](https://open.spotify.com/album/295rLiiItLsAZr9m21M0b5) | 4:07 | 2024-03-10 |  |
@@ -1968,6 +1974,7 @@
 | [Por el Sendero de la Utopia](https://open.spotify.com/track/2GG4V8WAkDnD8EqNemWSWk) | [Lonely Days For](https://open.spotify.com/artist/4yTcl4GvLCu068IP0chIQw) | [Transición](https://open.spotify.com/album/7H8t3H9Az4FLBQ9e7EwGC4) | 2:37 | 2025-07-15 |  |
 | [Por Ti](https://open.spotify.com/track/066HXmIFhUAnOSzXsdJBil) | [Skndalosos M.A.S](https://open.spotify.com/artist/3j6m7q3u03ijqgvtFYWmw0), [Saturno](https://open.spotify.com/artist/0Abmg2HYpZnps2B9hLhXG3) | [Por Ti](https://open.spotify.com/album/7xUdmCUG7PjtkNUdbpTZjr) | 2:03 | 2025-11-17 |  |
 | [Por Você Mãe](https://open.spotify.com/track/0v66kiW2dWkYAIQ7OKoFGX) | [LuquinhaMaker](https://open.spotify.com/artist/2aAIHDLdT5HsmNCFRJeeEY), [Alessandra](https://open.spotify.com/artist/1YoMfaBisEhbIaYAlmagLW) | [Por Você Mãe](https://open.spotify.com/album/1dhBeKTmQW2LM74UWdv41J) | 3:09 | 2025-07-01 |  |
+| [Portcullis](https://open.spotify.com/track/21xyLkExE9dCjmR809AJit) | [Monzarc](https://open.spotify.com/artist/4lmG1YXfns7Fi9VR0DBNeG) | [Basquiat's Crown](https://open.spotify.com/album/4NDM3WS0NHHBqk5kVvwxED) | 3:12 | 2026-12-19 |  |
 | [Post Teens](https://open.spotify.com/track/5tjZ91tbeZIssQRgaHnG3r) | [Antillectual](https://open.spotify.com/artist/1Z2XrFvat8f47ZaRfjTgZL) | [Post Teens](https://open.spotify.com/album/7lqpOdUkBqgjko7FTFOyq3) | 3:56 | 2026-05-07 |  |
 | [Poupée Vaudou](https://open.spotify.com/track/1joDNTcwDoJrbzJXRqMS6K) | [Dominique Daumann](https://open.spotify.com/artist/1Nm0cvOQp7njIOVzZ3Wqe6) | [La parade des loups\-garous](https://open.spotify.com/album/4EYMdV25eZul4vWVEQ9I98) | 3:18 | 2025-09-01 |  |
 | [POV](https://open.spotify.com/track/4dXgGefcdokfTg9m7VGdoR) | [Reptile Room](https://open.spotify.com/artist/2GxPyV0YIHRNi0hAaqzgER) | [POV](https://open.spotify.com/album/7BYEbUuuIOu7tjg2cNJO6O) | 2:47 | 2025-05-05 |  |
@@ -2974,5 +2981,6 @@
 | [好きになったもん負け。なんて信じない！](https://open.spotify.com/track/1a5L2HXxeJRDrc8wJq6Z8C) | [yoursヅ](https://open.spotify.com/artist/6d43Wnj1AyDAGjumbWqivc) | [好きになったもん負け。なんて信じない！](https://open.spotify.com/album/7A1cBtzaQ5LwHMrPGtIdvx) | 4:37 | 2026-02-06 |  |
 | [約束の地](https://open.spotify.com/track/1YR77jndeytCjluhJYX1ji) | [アニングスドラゴン](https://open.spotify.com/artist/0nbrD5mGsTeWQFyXKBSx3r) | [約束の地](https://open.spotify.com/album/5f7HkfplGdBOXjlCQlJDos) | 3:58 | 2026-07-30 |  |
 | [외로운](https://open.spotify.com/track/5bkAjRU9TqX2WYllFctSye) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [외로운](https://open.spotify.com/album/0eXigaP8ZlhbdbkBkB4o1B) | 3:54 | 2026-12-14 |  |
+| [전화해 봐](https://open.spotify.com/track/0Xg9EGigudCJxZfrzTBLnp) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [전화해 봐](https://open.spotify.com/album/6zpQLTBSU0CSmhaDzqY2F1) | 3:18 | 2026-12-20 |  |
 
 \*This playlist was first scraped on 2025-11-19. Prior content cannot be recovered.

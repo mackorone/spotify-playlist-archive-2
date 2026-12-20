@@ -52,7 +52,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 137088,
       "name": "Anahulu",
       "url": "https://open.spotify.com/track/3GSevoaiKN4XIFNgJO9y19"
@@ -430,7 +430,7 @@
       ],
       "date_added": "2024-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 163300,
       "name": "Ka\u02bbililauokekoa",
       "url": "https://open.spotify.com/track/6Gt7HYjiDSgxPLFGUMRUOk"
@@ -556,7 +556,7 @@
       ],
       "date_added": "2024-05-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 189518,
       "name": "Liliko\u02bbi",
       "url": "https://open.spotify.com/track/1I6Am54J32Q3LJkv7BL2nv"
@@ -866,7 +866,7 @@
       ],
       "date_added": "2024-01-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 138921,
       "name": "Pololei Oiaio / Na Moku Eha",
       "url": "https://open.spotify.com/track/4yXcbK0ySTXKPMqKf11pY9"
@@ -1050,7 +1050,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 174391,
       "name": "Uluwehi Ho\u02bbolehua",
       "url": "https://open.spotify.com/track/7xciDkrtpiMPwEGuMxquv0"
@@ -1072,6 +1072,28 @@
       "duration_ms": 187178,
       "name": "Wehiwehi M\u0101noa",
       "url": "https://open.spotify.com/track/5amwFXDIBc9BCvncknwE9r"
+    },
+    {
+      "album": {
+        "name": "Keauhou",
+        "url": "https://open.spotify.com/album/4hDluwslVpgRDAovwCyjO5"
+      },
+      "artists": [
+        {
+          "name": "Keauhou",
+          "url": "https://open.spotify.com/artist/2GZLTtHWCgY8ITTKfNhoyq"
+        },
+        {
+          "name": "Robert Cazimero",
+          "url": "https://open.spotify.com/artist/3gSrWzUg3IwdkDV90rJGbV"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248742,
+      "name": "Wehiwehi Oe",
+      "url": "https://open.spotify.com/track/3ubUOaT9KzqbFagxTx1fUA"
     },
     {
       "album": {

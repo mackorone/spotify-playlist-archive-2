@@ -1,6 +1,6 @@
 {
   "description": "Our favourite new music, curated by the XL team. ",
-  "num_followers": 16753,
+  "num_followers": 16756,
   "original_name": "XL Play",
   "owner": {
     "name": "XL Recordings",
@@ -1110,6 +1110,10 @@
         {
           "name": "Nusrat Fateh Ali Khan",
           "url": "https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl"
+        },
+        {
+          "name": "Partners in Rhyme",
+          "url": "https://open.spotify.com/artist/29EuGFxmto4dmwNkrthLK7"
         }
       ],
       "duration_ms": 207692,

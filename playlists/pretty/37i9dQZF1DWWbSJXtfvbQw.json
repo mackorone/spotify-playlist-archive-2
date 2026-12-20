@@ -1,6 +1,6 @@
 {
   "description": "The biggest songs in Latin America in 2016. Cover: Shakira\n\n",
-  "num_followers": 76351,
+  "num_followers": 76388,
   "original_name": "Latin Hits 2016",
   "owner": {
     "name": "Spotify",
@@ -119,22 +119,6 @@
     {
       "added_at": "2024-07-13 01:19:45",
       "album": {
-        "name": "F\u00e9nix",
-        "url": "https://open.spotify.com/album/2dBgWXp41imu2zBNv9oFxZ"
-      },
-      "artists": [
-        {
-          "name": "Nicky Jam",
-          "url": "https://open.spotify.com/artist/1SupJlEpv7RS2tPNRaHViT"
-        }
-      ],
-      "duration_ms": 198706,
-      "name": "Hasta el Amanecer",
-      "url": "https://open.spotify.com/track/5Fim1gaXBgsiFfsQAfQSDS"
-    },
-    {
-      "added_at": "2024-07-13 01:19:45",
-      "album": {
         "name": "FIVE (Deluxe Edition)",
         "url": "https://open.spotify.com/album/7fIqsFfeYEEP9RO25KHj8P"
       },
@@ -147,6 +131,22 @@
       "duration_ms": 238706,
       "name": "La Carretera",
       "url": "https://open.spotify.com/track/2yvjjJrWzVzA2zg4VsoEmo"
+    },
+    {
+      "added_at": "2024-07-13 01:19:45",
+      "album": {
+        "name": "F\u00e9nix",
+        "url": "https://open.spotify.com/album/2dBgWXp41imu2zBNv9oFxZ"
+      },
+      "artists": [
+        {
+          "name": "Nicky Jam",
+          "url": "https://open.spotify.com/artist/1SupJlEpv7RS2tPNRaHViT"
+        }
+      ],
+      "duration_ms": 198706,
+      "name": "Hasta el Amanecer",
+      "url": "https://open.spotify.com/track/5Fim1gaXBgsiFfsQAfQSDS"
     },
     {
       "added_at": "2024-07-13 01:19:45",
@@ -619,8 +619,8 @@
     {
       "added_at": "2024-07-13 01:19:45",
       "album": {
-        "name": "Te Vas",
-        "url": "https://open.spotify.com/album/2xVWpgjaOYXIBaci6rRaWc"
+        "name": "En la Intimidad",
+        "url": "https://open.spotify.com/album/7azq3plJ1x80tMRD5IzUbk"
       },
       "artists": [
         {
@@ -628,9 +628,9 @@
           "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
         }
       ],
-      "duration_ms": 196520,
-      "name": "Te Vas",
-      "url": "https://open.spotify.com/track/6TGwxVbZHpRNZmMW43SRLS"
+      "duration_ms": 256183,
+      "name": "En la Intimidad",
+      "url": "https://open.spotify.com/track/45qvBgXbCxkmRYKNJQFm3g"
     },
     {
       "added_at": "2024-07-13 01:19:45",
@@ -703,8 +703,8 @@
     {
       "added_at": "2024-07-13 01:19:45",
       "album": {
-        "name": "En la Intimidad",
-        "url": "https://open.spotify.com/album/7azq3plJ1x80tMRD5IzUbk"
+        "name": "Te Vas",
+        "url": "https://open.spotify.com/album/2xVWpgjaOYXIBaci6rRaWc"
       },
       "artists": [
         {
@@ -712,9 +712,9 @@
           "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
         }
       ],
-      "duration_ms": 256183,
-      "name": "En la Intimidad",
-      "url": "https://open.spotify.com/track/45qvBgXbCxkmRYKNJQFm3g"
+      "duration_ms": 196520,
+      "name": "Te Vas",
+      "url": "https://open.spotify.com/track/6TGwxVbZHpRNZmMW43SRLS"
     },
     {
       "added_at": "2024-07-13 01:19:45",
@@ -871,22 +871,6 @@
     {
       "added_at": "2024-07-13 01:19:45",
       "album": {
-        "name": "Me Enamor\u00e9 De Ti",
-        "url": "https://open.spotify.com/album/01akT8TopYGRiYtyeN0qTU"
-      },
-      "artists": [
-        {
-          "name": "David Bisbal",
-          "url": "https://open.spotify.com/artist/5gOJTI4TusSENizxhcG7jB"
-        }
-      ],
-      "duration_ms": 206173,
-      "name": "Me Enamor\u00e9 De Ti",
-      "url": "https://open.spotify.com/track/6DT0LvU0a2wI3RN7SQs8P6"
-    },
-    {
-      "added_at": "2024-07-13 01:19:45",
-      "album": {
         "name": "Mon Laferte (Vol. 1/ Edicion Especial)",
         "url": "https://open.spotify.com/album/7oSZcpIqBMS86O9C4m82lk"
       },
@@ -899,6 +883,22 @@
       "duration_ms": 278373,
       "name": "Tu Falta De Querer - En Vivo",
       "url": "https://open.spotify.com/track/1zBpoBt0ss3onvb5wwFETQ"
+    },
+    {
+      "added_at": "2024-07-13 01:19:45",
+      "album": {
+        "name": "Me Enamor\u00e9 De Ti",
+        "url": "https://open.spotify.com/album/01akT8TopYGRiYtyeN0qTU"
+      },
+      "artists": [
+        {
+          "name": "David Bisbal",
+          "url": "https://open.spotify.com/artist/5gOJTI4TusSENizxhcG7jB"
+        }
+      ],
+      "duration_ms": 206173,
+      "name": "Me Enamor\u00e9 De Ti",
+      "url": "https://open.spotify.com/track/6DT0LvU0a2wI3RN7SQs8P6"
     },
     {
       "added_at": "2024-07-13 01:19:45",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0e5BFIQWSDG.md) - [plain]
 
 > Οι μεγαλύτερες επιτυχίες του σήμερα και του αύριο, επιλεγμένες από την ομάδα μας\. Εξώφυλλο: Trannos
 
-[Spotify](https://open.spotify.com/user/spotify) - 286,079 likes - 50 songs - 2 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 286,043 likes - 50 songs - 2 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0e5BFIQWSDG.md) - [plain]
 | 3 | [AI](https://open.spotify.com/track/4E8v6LbqsNOIZ55KX4elAz) | [TOQUEL](https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG), [FLY LO](https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu), [Beyond](https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP) | [ILEGAL II](https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv) | 3:13 |
 | 4 | [Connect](https://open.spotify.com/track/2jF7qWsCNW3sbUdYaCEJIo) | [Bres](https://open.spotify.com/artist/3KqadO00DMt4lSqyEE5CTr), [Light](https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2), [Ivan Greko](https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV) | [Plata o Nada](https://open.spotify.com/album/2WHOsHKpKToDRXuapNKCDA) | 3:16 |
 | 5 | [MUNDIAL](https://open.spotify.com/track/1xZ1SvALoui3R4pSqkqprW) | [Trannos](https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc), [CHEKKIS](https://open.spotify.com/artist/43eXh1mPvuHJJg8xRELhYO), [SKEZ](https://open.spotify.com/artist/5ILWyExKu5I8poAuLyEvNH), [Don One](https://open.spotify.com/artist/0MRhqkUwgMcuTfBXGnvzTL) | [BECAUSE I ALWAYS WIN](https://open.spotify.com/album/1D6qHLfNLt4ouUkdsXGNWz) | 2:06 |
-| 6 | [KAKO DUO](https://open.spotify.com/track/3e4kpfR9sIvBcObRA4bIke) | [Ivan Greko](https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV), [Light](https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2) | [KAKO DUO](https://open.spotify.com/album/1f9Yk4F8aH1ahhhYGSgjqL) | 2:06 |
+| 6 | [KAKO DUO](https://open.spotify.com/track/3e4kpfR9sIvBcObRA4bIke) | [Ivan Greko](https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV), [Light](https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2), [Destiny](https://open.spotify.com/artist/00EuEpMzi9sEgwVRxuPBky) | [KAKO DUO](https://open.spotify.com/album/1f9Yk4F8aH1ahhhYGSgjqL) | 2:06 |
 | 7 | [Thelima Theou](https://open.spotify.com/track/11sHO43Co3TkVkFtiydsQe) | [Giorgos Mazonakis](https://open.spotify.com/artist/1gyBRbQACz4JJX2HRROigK), [Foivos](https://open.spotify.com/artist/3ppjSilJ2mCYvCq2iiU1Vn) | [Thelima Theou](https://open.spotify.com/album/1qlbOZuykxofQk6mmaLNCq) | 4:48 |
 | 8 | [Xeno Nisi](https://open.spotify.com/track/7yzcbzhDUt0MACVK6uEz6f) | [JOJO](https://open.spotify.com/artist/7y3Vc1nVxf9MK2BXv5G3ul), [Saske](https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p), [Oge](https://open.spotify.com/artist/5NFeyNwaFGFHFycOg6zvs9) | [Xeno Nisi](https://open.spotify.com/album/4kgB71eDE1trY21XdcARR5) | 2:49 |
 | 9 | [Baba Yaga](https://open.spotify.com/track/2okQ93Cd5SyqHI66rLdwDJ) | [Light](https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2) | [Baba Yaga](https://open.spotify.com/album/0biPCWdyno3WC3wURTzZZB) | 2:30 |

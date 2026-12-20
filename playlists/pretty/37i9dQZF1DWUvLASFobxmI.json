@@ -1,6 +1,6 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as.Los Chavalitos, Joss Favela en portada.",
-  "num_followers": 533119,
+  "num_followers": 533175,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
@@ -395,6 +395,26 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Vuelve (Remix)",
+        "url": "https://open.spotify.com/album/3QVxBhdz0c6MAaurRdOwbm"
+      },
+      "artists": [
+        {
+          "name": "Emmanuel Cortes",
+          "url": "https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox"
+        },
+        {
+          "name": "Grupo Firme",
+          "url": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
+        }
+      ],
+      "duration_ms": 189184,
+      "name": "Vuelve - Remix",
+      "url": "https://open.spotify.com/track/2xZbR9IGwJ0s07mIJA3MhE"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Wall Street",
         "url": "https://open.spotify.com/album/3FvLAl9WsHBnWqhKPS3kQD"
       },
@@ -427,26 +447,6 @@
       "duration_ms": 143506,
       "name": "Oveja Negra",
       "url": "https://open.spotify.com/track/7LcDqOSX8tVQSAbDAdFUuk"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Vuelve (Remix)",
-        "url": "https://open.spotify.com/album/3QVxBhdz0c6MAaurRdOwbm"
-      },
-      "artists": [
-        {
-          "name": "Emmanuel Cortes",
-          "url": "https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox"
-        },
-        {
-          "name": "Grupo Firme",
-          "url": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
-        }
-      ],
-      "duration_ms": 189184,
-      "name": "Vuelve - Remix",
-      "url": "https://open.spotify.com/track/2xZbR9IGwJ0s07mIJA3MhE"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -495,22 +495,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "La Sonrisa No Se Borra",
-        "url": "https://open.spotify.com/album/1yOquZ4pGf5ZgYJZtNdQML"
-      },
-      "artists": [
-        {
-          "name": "Aldo Trujillo",
-          "url": "https://open.spotify.com/artist/0l6WgSoqo4UqeuXFKnTQRu"
-        }
-      ],
-      "duration_ms": 159984,
-      "name": "La Sonrisa No Se Borra",
-      "url": "https://open.spotify.com/track/3S8tpQirmBXYhd7HS5Df15"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "En La Sand\u00eda",
         "url": "https://open.spotify.com/album/6GYiYhHSE15ELc2lumPjJd"
       },
@@ -531,6 +515,22 @@
       "duration_ms": 149162,
       "name": "En La Sand\u00eda",
       "url": "https://open.spotify.com/track/6Q84T0vLrUdYtkaDwwTwA6"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "La Sonrisa No Se Borra",
+        "url": "https://open.spotify.com/album/1yOquZ4pGf5ZgYJZtNdQML"
+      },
+      "artists": [
+        {
+          "name": "Aldo Trujillo",
+          "url": "https://open.spotify.com/artist/0l6WgSoqo4UqeuXFKnTQRu"
+        }
+      ],
+      "duration_ms": 159984,
+      "name": "La Sonrisa No Se Borra",
+      "url": "https://open.spotify.com/track/3S8tpQirmBXYhd7HS5Df15"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -707,22 +707,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Siempre Para Arriba",
-        "url": "https://open.spotify.com/album/2AYsMgvFIUXHULXjTOFfuz"
-      },
-      "artists": [
-        {
-          "name": "Los Tigres Del Norte",
-          "url": "https://open.spotify.com/artist/3hYtANQYrE6pd2PbtEyTIy"
-        }
-      ],
-      "duration_ms": 194306,
-      "name": "Siempre Para Arriba",
-      "url": "https://open.spotify.com/track/6aOxAL1cgF3ar7Z7ZBFcl5"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Bien Positivo",
         "url": "https://open.spotify.com/album/22n1PzVQeJfjouj4bkU9YG"
       },
@@ -739,6 +723,22 @@
       "duration_ms": 153586,
       "name": "Bien Positivo",
       "url": "https://open.spotify.com/track/3fT487dNhFYz3kzgfW5n1Z"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Siempre Para Arriba",
+        "url": "https://open.spotify.com/album/2AYsMgvFIUXHULXjTOFfuz"
+      },
+      "artists": [
+        {
+          "name": "Los Tigres Del Norte",
+          "url": "https://open.spotify.com/artist/3hYtANQYrE6pd2PbtEyTIy"
+        }
+      ],
+      "duration_ms": 194306,
+      "name": "Siempre Para Arriba",
+      "url": "https://open.spotify.com/track/6aOxAL1cgF3ar7Z7ZBFcl5"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -847,22 +847,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "El error de mi vida",
-        "url": "https://open.spotify.com/album/5fm7P0aasIZKpexFPd7Uct"
-      },
-      "artists": [
-        {
-          "name": "Abraham Vazquez",
-          "url": "https://open.spotify.com/artist/063Vp9es6lLAbFUDtIAkFD"
-        }
-      ],
-      "duration_ms": 190714,
-      "name": "El error de mi vida",
-      "url": "https://open.spotify.com/track/01fgPfRLD5PzzLsMYPNmpq"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Ya Estuvo Bueno",
         "url": "https://open.spotify.com/album/7pztHDjdl3wvjhjpBebAob"
       },
@@ -875,6 +859,22 @@
       "duration_ms": 174865,
       "name": "Ya Estuvo Bueno",
       "url": "https://open.spotify.com/track/10qJgUxpJMToQ8X3D01NKZ"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "El error de mi vida",
+        "url": "https://open.spotify.com/album/5fm7P0aasIZKpexFPd7Uct"
+      },
+      "artists": [
+        {
+          "name": "Abraham Vazquez",
+          "url": "https://open.spotify.com/artist/063Vp9es6lLAbFUDtIAkFD"
+        }
+      ],
+      "duration_ms": 190714,
+      "name": "El error de mi vida",
+      "url": "https://open.spotify.com/track/01fgPfRLD5PzzLsMYPNmpq"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1235,22 +1235,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Gustos Caros",
-        "url": "https://open.spotify.com/album/7xtw1gFmRtuZV1uh3H5Z8z"
-      },
-      "artists": [
-        {
-          "name": "Hector Vargas",
-          "url": "https://open.spotify.com/artist/6kV4bBUVqjAQkAPoAu7oeq"
-        }
-      ],
-      "duration_ms": 143617,
-      "name": "Gustos Caros",
-      "url": "https://open.spotify.com/track/6LZgfIg7ucOswOVwpmqpW8"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Huapangos Time",
         "url": "https://open.spotify.com/album/6XN4KDwGF2I3HNPllptNSZ"
       },
@@ -1263,6 +1247,22 @@
       "duration_ms": 577778,
       "name": "Huapangos Time",
       "url": "https://open.spotify.com/track/6crlDcHe5DGBkng2Qfbn9D"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Gustos Caros",
+        "url": "https://open.spotify.com/album/7xtw1gFmRtuZV1uh3H5Z8z"
+      },
+      "artists": [
+        {
+          "name": "Hector Vargas",
+          "url": "https://open.spotify.com/artist/6kV4bBUVqjAQkAPoAu7oeq"
+        }
+      ],
+      "duration_ms": 143617,
+      "name": "Gustos Caros",
+      "url": "https://open.spotify.com/track/6LZgfIg7ucOswOVwpmqpW8"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1319,6 +1319,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Todo Que Ver",
+        "url": "https://open.spotify.com/album/1KpxgjaggPGNYyqVhDJ58e"
+      },
+      "artists": [
+        {
+          "name": "Grupo Anexxado",
+          "url": "https://open.spotify.com/artist/5U4SQ3MLlKmphCGAcD1Ls9"
+        }
+      ],
+      "duration_ms": 174753,
+      "name": "Todo Que Ver",
+      "url": "https://open.spotify.com/track/1cM3NABxmtqxQWHA8N8d0S"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "La Loteria",
         "url": "https://open.spotify.com/album/66SMUDjiObL6694DcDwxDe"
       },
@@ -1335,22 +1351,6 @@
       "duration_ms": 229103,
       "name": "La Loteria",
       "url": "https://open.spotify.com/track/19O9uQaDRYRfdHO8tyv7CF"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Todo Que Ver",
-        "url": "https://open.spotify.com/album/1KpxgjaggPGNYyqVhDJ58e"
-      },
-      "artists": [
-        {
-          "name": "Grupo Anexxado",
-          "url": "https://open.spotify.com/artist/5U4SQ3MLlKmphCGAcD1Ls9"
-        }
-      ],
-      "duration_ms": 174753,
-      "name": "Todo Que Ver",
-      "url": "https://open.spotify.com/track/1cM3NABxmtqxQWHA8N8d0S"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1451,22 +1451,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Volver\u00e9 a Amar",
-        "url": "https://open.spotify.com/album/5OEgiBDwIKVyg79cYoNyEE"
-      },
-      "artists": [
-        {
-          "name": "Los Valedores de la Sierra",
-          "url": "https://open.spotify.com/artist/78gn565x9ST44fKZEuOTJy"
-        }
-      ],
-      "duration_ms": 225233,
-      "name": "Volver\u00e9 a Amar",
-      "url": "https://open.spotify.com/track/3pUP1Vst9HLBfHLYRuSJGF"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "La Troca Del Mo\u00f1o Negro",
         "url": "https://open.spotify.com/album/713u3gA9Tbki9Ym7ma50JT"
       },
@@ -1479,6 +1463,22 @@
       "duration_ms": 180617,
       "name": "La Troca Del Mo\u00f1o Negro",
       "url": "https://open.spotify.com/track/2SoDzw6EJ1rA8WZwe6zwwH"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Volver\u00e9 a Amar",
+        "url": "https://open.spotify.com/album/5OEgiBDwIKVyg79cYoNyEE"
+      },
+      "artists": [
+        {
+          "name": "Los Valedores de la Sierra",
+          "url": "https://open.spotify.com/artist/78gn565x9ST44fKZEuOTJy"
+        }
+      ],
+      "duration_ms": 225233,
+      "name": "Volver\u00e9 a Amar",
+      "url": "https://open.spotify.com/track/3pUP1Vst9HLBfHLYRuSJGF"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1499,6 +1499,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Corridos En Vivo Fiesta Privada Vol 2",
+        "url": "https://open.spotify.com/album/4zk1ll7jJETuVITNkZTffP"
+      },
+      "artists": [
+        {
+          "name": "Grupo Exclusivo",
+          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
+        }
+      ],
+      "duration_ms": 212618,
+      "name": "El Sapo",
+      "url": "https://open.spotify.com/track/13WvgzaoACBTlCvW3aNkTQ"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Un Oso en el Bosque (En Vivo)",
         "url": "https://open.spotify.com/album/4PgSo75CzLsgZ96XHvUNul"
       },
@@ -1511,26 +1527,6 @@
       "duration_ms": 260706,
       "name": "Clavado en un Bar - En Vivo",
       "url": "https://open.spotify.com/track/7GjZqPa5HDaKnI6BLgzZ2V"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Noche Perfecta",
-        "url": "https://open.spotify.com/album/2wzUhUA9r9XjioenmL9b2C"
-      },
-      "artists": [
-        {
-          "name": "Calle 24",
-          "url": "https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR"
-        },
-        {
-          "name": "Fuerza Regida",
-          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-        }
-      ],
-      "duration_ms": 204321,
-      "name": "Noche Perfecta",
-      "url": "https://open.spotify.com/track/66g9ZeqWCbpcFfv1B2W6of"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1575,18 +1571,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Corridos En Vivo Fiesta Privada Vol 2",
-        "url": "https://open.spotify.com/album/4zk1ll7jJETuVITNkZTffP"
+        "name": "Noche Perfecta",
+        "url": "https://open.spotify.com/album/2wzUhUA9r9XjioenmL9b2C"
       },
       "artists": [
         {
-          "name": "Grupo Exclusivo",
-          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
+          "name": "Calle 24",
+          "url": "https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR"
+        },
+        {
+          "name": "Fuerza Regida",
+          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
         }
       ],
-      "duration_ms": 212618,
-      "name": "El Sapo",
-      "url": "https://open.spotify.com/track/13WvgzaoACBTlCvW3aNkTQ"
+      "duration_ms": 204321,
+      "name": "Noche Perfecta",
+      "url": "https://open.spotify.com/track/66g9ZeqWCbpcFfv1B2W6of"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1687,22 +1687,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Mi Versi\u00f3n",
-        "url": "https://open.spotify.com/album/4Ag9O7l4v6Z50FtfoptUgo"
-      },
-      "artists": [
-        {
-          "name": "Grupo otro estilo",
-          "url": "https://open.spotify.com/artist/0eOpVjUVJbfkZidyb44JI8"
-        }
-      ],
-      "duration_ms": 207750,
-      "name": "Mi Versi\u00f3n",
-      "url": "https://open.spotify.com/track/5ktty7oDBrF6a6lZmeSmFv"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Romanticos",
         "url": "https://open.spotify.com/album/5To49olSMfnzhSAdxXYPi6"
       },
@@ -1715,6 +1699,22 @@
       "duration_ms": 198225,
       "name": "Entre Golpes Y Besos",
       "url": "https://open.spotify.com/track/4XkWzUXLNSrJ6O9o7ogVOD"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Mi Versi\u00f3n",
+        "url": "https://open.spotify.com/album/4Ag9O7l4v6Z50FtfoptUgo"
+      },
+      "artists": [
+        {
+          "name": "Grupo otro estilo",
+          "url": "https://open.spotify.com/artist/0eOpVjUVJbfkZidyb44JI8"
+        }
+      ],
+      "duration_ms": 207750,
+      "name": "Mi Versi\u00f3n",
+      "url": "https://open.spotify.com/track/5ktty7oDBrF6a6lZmeSmFv"
     },
     {
       "added_at": "2026-12-18 06:00:21",

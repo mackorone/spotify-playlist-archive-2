@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-1,059 songs - 2 day 18 hr 2 min
+1,064 songs - 2 day 18 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -130,6 +130,7 @@
 | [Búsqueda](https://open.spotify.com/track/3omNsXHqJL3sg5Rj3Swwgw) | [Galaxia Ventura](https://open.spotify.com/artist/7CLTzydEhFbCSNaNPzGgu5) | [Un cambio](https://open.spotify.com/album/2JFhyiCmKYdr7R3vdQcr9e) | 3:05 | 2025-11-28 | 2025-12-17 |
 | [Call My Name](https://open.spotify.com/track/33xuhHhDgCVaEMHXHB9bd8) | [L'Orely & The Scarlett Band](https://open.spotify.com/artist/12aIeiS0nbNCcfRIJss29n) | [Ne doute pas](https://open.spotify.com/album/4rlD5iOOSof6wuxrihIsuW) | 3:40 | 2025-11-02 | 2025-12-17 |
 | [Call you back](https://open.spotify.com/track/3VXc89NGL6vON6uPmRkOcv) | [Musicismost](https://open.spotify.com/artist/1e9D47jZbnrgXSD9HlJSPK) | [Call you back](https://open.spotify.com/album/2MDW8YMzggu0z0mzr9vS09) | 3:07 | 2026-01-02 | 2026-03-18 |
+| [Calling It](https://open.spotify.com/track/3uf93XVZgiFAIzWMjCu0nI) | [Tigerbread](https://open.spotify.com/artist/5oTbd0X9ObZ85Zs0cTApfW) | [10 Hours of Snooker](https://open.spotify.com/album/1qHCC6L8oLHDJH0AwuwYO3) | 4:31 | 2026-12-19 |  |
 | [Camaleon \(ahora cambio de color\)](https://open.spotify.com/track/7FPQ5ISQL4g19BBEIG9LzQ) | [El Abuelo](https://open.spotify.com/artist/54DZYT3m4fOOnka59lH2HY) | [Camaleon \(ahora cambio de color\)](https://open.spotify.com/album/41QRsUC4fsy6lGfahFWRwN) | 4:29 | 2026-06-01 | 2026-06-18 |
 | [Camgirl](https://open.spotify.com/track/5YXhWJnu9N8MWknVCROT4s) | [Dirty Heavens](https://open.spotify.com/artist/7oVjzuQ1XlgK3y5qCsEm3e) | [Camgirl](https://open.spotify.com/album/2AMBpnaYyvfBN9XRFNeZkt) | 4:08 | 2026-01-13 | 2026-03-18 |
 | [Caminhos de Paz](https://open.spotify.com/track/0S28V1639JxeR58ByJYUF8) | [De Santtis](https://open.spotify.com/artist/2HnzHLy6N3v8egi2chpYmN) | [Caminhos de Paz](https://open.spotify.com/album/1HgyvbF4rQJ3pvO4IGqVFM) | 3:38 | 2025-12-30 | 2026-03-18 |
@@ -144,6 +145,7 @@
 | [Caught in the Stillness](https://open.spotify.com/track/2tDI6WG6dRN7dzIgUpT3B3) | [The Hollow Frays](https://open.spotify.com/artist/4p9MmGhxHuh8SEcsOTiU9L) | [Caught in the Stillness](https://open.spotify.com/album/0UQ0WNh2D6S0InS8ETa4v7) | 3:26 | 2026-03-01 | 2026-03-18 |
 | [Central Park](https://open.spotify.com/track/2fBodXDJPkxHUFm1sJpVYZ) | [FADED](https://open.spotify.com/artist/60g0Lh476VUxWoXsLexU9W) | [Central Park](https://open.spotify.com/album/090XzHeLD5gzIJVVMBz0z8) | 4:03 | 2026-11-13 | 2026-12-02 |
 | [Chain of Tears](https://open.spotify.com/track/08SiekDZZVLFZOuXH6hyjb) | [NEBO](https://open.spotify.com/artist/1xa8wXy8Vr8bNIZBXC5MzW) | [Metaphysical Machines](https://open.spotify.com/album/72ySfGq5j24M8HZe9JvSNq) | 4:33 | 2026-03-15 | 2026-12-02 |
+| [Chain\-Link Fence Reality](https://open.spotify.com/track/1zghP6j2v7aOs2k7ezMqR2) | [Grayson](https://open.spotify.com/artist/2JNqUQjkMeA62LJnrXVkO4) | [Round by Round](https://open.spotify.com/album/43AdxJbWIPIBknxTsLwuxm) | 2:57 | 2026-12-19 |  |
 | [Champagne & Caviar](https://open.spotify.com/track/0xBnzLuiZ7iQVB19QSOSa6) | [HOOLIGANO](https://open.spotify.com/artist/17nMcEbapxnmW7VT4qEwUg) | [Champagne & Caviar](https://open.spotify.com/album/7yxbHE9j9dTH7pDQqvvdvn) | 2:29 | 2026-12-03 |  |
 | [Change](https://open.spotify.com/track/4R2lNQAf735RGb9Q1ujGj5) | [Claudia Ferri](https://open.spotify.com/artist/1AuF1gQexqDz6ccd06Mge0) | [Change](https://open.spotify.com/album/3IY95C3MaVS42sm8FXxGYj) | 2:48 | 2026-07-25 | 2026-08-15 |
 | [Change](https://open.spotify.com/track/1nGRY3bE1QRyXVl3GgV67F) | [Lefteris Carvelas](https://open.spotify.com/artist/6oAbJshe0J1iYVslAdMEFi) | [Change](https://open.spotify.com/album/21IEZd0uKhWQl3cDhealwj) | 3:41 | 2026-12-17 |  |
@@ -155,6 +157,7 @@
 | [Chicago Slow Evening](https://open.spotify.com/track/59f99k0X8tvkoEtBP3KO9P) | [Carlito Home](https://open.spotify.com/artist/0txTwV2vs7SBaepqBjalf0), [Mister BoO](https://open.spotify.com/artist/6r70GFn8sPjePrZadKcPHu) | [Chicago Slow Evening](https://open.spotify.com/album/54u39w6v10Pf3CTXCHwLHX) | 3:14 | 2026-11-27 |  |
 | [children of fire](https://open.spotify.com/track/1HnALDQX52FkoP0g1nfMpO) | [Neonblaze](https://open.spotify.com/artist/70iNFfcV3UwEAU0u1YFbgR) | [children of fire](https://open.spotify.com/album/4OZOVr4MGfBhIFlROBVJNA) | 4:54 | 2026-12-07 |  |
 | [Chillin’ on the breakdown lane](https://open.spotify.com/track/3zxaF7GYPsMnGk65APHrn2) | [Billy Zain](https://open.spotify.com/artist/4Ee9brJj365XxmzTtgz3cA) | [Chillin on the breakdown lane](https://open.spotify.com/album/2vSEepJdDbIcqvHArpOiVq) | 3:56 | 2026-01-07 | 2026-03-18 |
+| [Christmas Eve Night](https://open.spotify.com/track/0N5ukK18xDeVgzu46mr91L) | [Joanncee](https://open.spotify.com/artist/5KIt4StQwdROfru1KFjRlC) | [Christmas Eve Night](https://open.spotify.com/album/42xHPZottWXMryqghSHM2a) | 3:16 | 2026-12-19 |  |
 | [Chronicle](https://open.spotify.com/track/2biOIcSMHCulJrNV966WSO) | [Venerated By Frost](https://open.spotify.com/artist/7vjTD8pNHl35g6NvMakc0I) | [Chronicle](https://open.spotify.com/album/4AloOat16bPLmLO9jVzLnd) | 4:00 | 2026-04-30 | 2026-05-26 |
 | [Cicatriz de besos](https://open.spotify.com/track/2pPYQQjGsjoXtPkBfLaIQe) | [Xeimar](https://open.spotify.com/artist/2ogDO2M2jDroY1ms13KwKa) | [Cicatriz de besos](https://open.spotify.com/album/3F3qpCClHX7mydgVrxVg0y) | 3:49 | 2026-05-11 | 2026-05-26 |
 | [City Life](https://open.spotify.com/track/0Drc5FqVoJKozyyzzRsujs) | [MOKAs](https://open.spotify.com/artist/1IczCTas4lUyZa8wQRst9C) | [City Life](https://open.spotify.com/album/5gSYQTFL50MJ4ThTzYmJgg) | 3:33 | 2026-07-30 | 2026-08-15 |
@@ -376,6 +379,7 @@
 | [Half\-Life of a Heartbeat](https://open.spotify.com/track/2P9XNblTIpL9ioNcCbQymA) | [Billy Zain](https://open.spotify.com/artist/4Ee9brJj365XxmzTtgz3cA) | [Ink and Amber](https://open.spotify.com/album/7FvBEOcjFPjcma46YjY8XL) | 3:48 | 2026-04-28 | 2026-05-26 |
 | [Halfway Down The Road](https://open.spotify.com/track/5lkJZmsHA2dTQLNUB4Otka) | [Lark](https://open.spotify.com/artist/7IkbUEUIzEVuwxLo42da5n) | [Halfway Down The Road](https://open.spotify.com/album/6ZIyRpkF61BJtdLSSP7nIq) | 4:39 | 2026-02-22 | 2026-12-02 |
 | [Halle klebt](https://open.spotify.com/track/3mL5eUXyowIDKW6hOTzgrf) | [NAPOCK](https://open.spotify.com/artist/77ED2nkxoyZuvzbrFqbjqG) | [Halle klebt](https://open.spotify.com/album/0FQX4LCBCuGwbVENoCEPz2) | 2:37 | 2026-04-27 | 2026-05-26 |
+| [Halt](https://open.spotify.com/track/3zQU0snsvN8VD4jmHhdlYq) | [Sweet Baby Jakey](https://open.spotify.com/artist/7lqBx5CrVELwG1NEgnjceT) | [Freddy and the Red Forest](https://open.spotify.com/album/1Owxgfryv00gvbOMhhxn3M) | 2:06 | 2026-12-20 |  |
 | [Hangover](https://open.spotify.com/track/1AAetcgV5lmgLM07i3gxDW) | [Rollin Bee](https://open.spotify.com/artist/1SzjCvXYlJ3gW3WsivnYFR) | [First Sting](https://open.spotify.com/album/2KtYi2vu5RqNIhU50G9bMm) | 3:14 | 2025-09-26 | 2025-12-17 |
 | [Happiness and Being Smart](https://open.spotify.com/track/17sNT4G9qAC6em6wL5SoIk) | [Americarnage](https://open.spotify.com/artist/5TZzoAg1h3A8z6DIPZMRiD) | [Plato](https://open.spotify.com/album/1qktosBCuz1WBowp8dQg0x) | 3:09 | 2026-04-02 | 2026-04-21 |
 | [Happy New Year To You](https://open.spotify.com/track/48X1azk50X7dMXZAX5Of89) | [Joanncee](https://open.spotify.com/artist/5KIt4StQwdROfru1KFjRlC) | [Happy New Year To You](https://open.spotify.com/album/6bGpM7AeaZwvBbottwuCc0) | 3:24 | 2026-12-18 |  |
@@ -1007,6 +1011,7 @@
 | [What I Need from You](https://open.spotify.com/track/0AWDRo8aeuR6JBfc15g0wj) | [Byron Walker](https://open.spotify.com/artist/48aPWjDPQcizEOJHQ8ghcJ) | [What I Need from You](https://open.spotify.com/album/3DgJSlbyGOLwkfF6DFr4SE) | 5:19 | 2025-10-04 | 2025-12-17 |
 | [What If I told you ?](https://open.spotify.com/track/5p9tGySB7Rd3fvDLAEHvhE) | [Mare E Sheehan](https://open.spotify.com/artist/7AoXGlS8YP1Kf2HtjAJmAW) | [What If I told you ?](https://open.spotify.com/album/1FPaYkXAZG65aGw9G4AOzJ) | 5:41 | 2026-06-16 | 2026-06-25 |
 | [What You Mean To Me](https://open.spotify.com/track/4li8wXH4ddF3r16UsVVK0e) | [CulturalException](https://open.spotify.com/artist/7jX8waGsSoJDrsZyrmKW09), [Enlia](https://open.spotify.com/artist/4pGE3dPAL7rlSvoBgTw91S) | [What You Mean To Me](https://open.spotify.com/album/5lvrmaQymbPBCK8eqMA5xz) | 4:11 | 2026-05-27 | 2026-06-18 |
+| [What's It Like to Be Free](https://open.spotify.com/track/64Y1ueFwl3HN72YtlzZHFf) | [Steven Luke](https://open.spotify.com/artist/0qobGcpriZgcybhS24cc8f) | [Night Full of Dreams](https://open.spotify.com/album/1VKiZPptGJp6rgox28phC4) | 3:35 | 2026-12-20 |  |
 | [What's the Deal](https://open.spotify.com/track/65mwECblaHqM3LSRBTT1nE) | [Paranoize](https://open.spotify.com/artist/2IsNoOamJMVdmEKK4dQKcS) | [What's the Deal](https://open.spotify.com/album/2nZMIWpDc27QL0NAFKWk4C) | 2:37 | 2026-05-12 | 2026-05-26 |
 | [What's Wrong With You?](https://open.spotify.com/track/34xB6KsnoMR2oTSZn47aIS) | [Upwood Avenue](https://open.spotify.com/artist/6vxgfCzu5GGJWOfARnonrI) | [What's Wrong With You?](https://open.spotify.com/album/493LfPZPFGetvhsX9xH3KK) | 4:20 | 2026-11-22 | 2026-12-02 |
 | [Whatever Is Has Already Been](https://open.spotify.com/track/6cWeXN39jNVDqRk7hn5W0U) | [HELIOSYNTH](https://open.spotify.com/artist/4lgSjXq41NLvsZvcDuVlXw) | [Tedious](https://open.spotify.com/album/6sGsjQLly8sQ2GfXqn8fCE) | 7:46 | 2026-12-08 |  |

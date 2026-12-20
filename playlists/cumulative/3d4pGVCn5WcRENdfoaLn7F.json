@@ -257,6 +257,28 @@
     },
     {
       "album": {
+        "name": "All Girls Are The Same (Cover Version)",
+        "url": "https://open.spotify.com/album/5NUi3Mpj2W7v3Wk4VutDGW"
+      },
+      "artists": [
+        {
+          "name": "Andrew Wilson",
+          "url": "https://open.spotify.com/artist/7nJeosmDpSeqMG1gjzuRLk"
+        },
+        {
+          "name": "Joshua Castle",
+          "url": "https://open.spotify.com/artist/6ymdWyI0XmEOfWmzIpZqim"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172290,
+      "name": "All Girls Are The Same - Cover Version",
+      "url": "https://open.spotify.com/track/0CZbCAmLMWoFW2EKqyu8mv"
+    },
+    {
+      "album": {
         "name": "A Light On The Horizon",
         "url": "https://open.spotify.com/album/6zRSgRECoeWvyG6UQq2Fdw"
       },
@@ -924,7 +946,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 209886,
       "name": "Breakwall",
       "url": "https://open.spotify.com/track/1d4c6s3OpMXu98TVvH0mXr"
@@ -1346,7 +1368,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 238384,
       "name": "Colliding Into Space",
       "url": "https://open.spotify.com/track/367Pbr28bYyIGqWs93miSd"
@@ -1588,7 +1610,7 @@
       ],
       "date_added": "2026-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 156856,
       "name": "Damnation",
       "url": "https://open.spotify.com/track/6qngy0jHZBM489p6WIYFJq"
@@ -1732,7 +1754,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 177975,
       "name": "Dethroned - Single Version",
       "url": "https://open.spotify.com/track/4qozyUj1G2qVakk2p7bn2t"
@@ -2676,7 +2698,7 @@
       ],
       "date_added": "2026-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 179142,
       "name": "Goodbye on a High",
       "url": "https://open.spotify.com/track/1Rpf3vtHZIjk8QlfuqFZRA"
@@ -3416,7 +3438,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 210947,
       "name": "Impossible Highs",
       "url": "https://open.spotify.com/track/3OVxd0CP3WqKZZcR5bv01Y"
@@ -4255,6 +4277,24 @@
     },
     {
       "album": {
+        "name": "LOW LIFE ANTHEM (9-5)",
+        "url": "https://open.spotify.com/album/3oUeeMsmsGPTSGgL7aRRuA"
+      },
+      "artists": [
+        {
+          "name": "Crash Valentine",
+          "url": "https://open.spotify.com/artist/0nBySb6p0rqQu4JNrSXUvw"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159890,
+      "name": "LOW LIFE ANTHEM (9-5)",
+      "url": "https://open.spotify.com/track/4H6xciB1N7fYeKproashRX"
+    },
+    {
+      "album": {
         "name": "Lullaby",
         "url": "https://open.spotify.com/album/1kXCVoaXp2o3SLD5qbzk70"
       },
@@ -4266,7 +4306,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 197173,
       "name": "Lullaby",
       "url": "https://open.spotify.com/track/0FA9cvyi34mdfwsjEoWsUg"
@@ -5063,6 +5103,24 @@
     },
     {
       "album": {
+        "name": "Numb",
+        "url": "https://open.spotify.com/album/3EsDA8iLpBu1NIUAYCGTRR"
+      },
+      "artists": [
+        {
+          "name": "Lone Tree",
+          "url": "https://open.spotify.com/artist/0VAj0iiD96mFA60tqZrtUU"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266036,
+      "name": "Numb",
+      "url": "https://open.spotify.com/track/7HqIvd6PvGOw7pl5JQzu6w"
+    },
+    {
+      "album": {
         "name": "O amor nao pode parar",
         "url": "https://open.spotify.com/album/0Js0Dek5wf5KDMtgMsqRBE"
       },
@@ -5362,7 +5420,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 144406,
       "name": "Overrated",
       "url": "https://open.spotify.com/track/5OUfkGbStbslpI2tHo9ljb"
@@ -5888,7 +5946,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 160000,
       "name": "Reflection",
       "url": "https://open.spotify.com/track/4dX0OfG8roXvyO7PVfUwg7"
@@ -6876,7 +6934,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 231335,
       "name": "Suicide Sugar",
       "url": "https://open.spotify.com/track/4SbP8W45yuDFNXWnjbC7Hz"
@@ -7132,7 +7190,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 245647,
       "name": "The Best I Ever Had",
       "url": "https://open.spotify.com/track/4kN0Ubypez9j3PwRsigim4"
@@ -7854,7 +7912,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 178693,
       "name": "Un Instant",
       "url": "https://open.spotify.com/track/4U4or2vzNiblQa6RX5pdn2"
@@ -8005,6 +8063,24 @@
     },
     {
       "album": {
+        "name": "VERTIGO",
+        "url": "https://open.spotify.com/album/24OG8MIxPBMNMsDpG5qjBU"
+      },
+      "artists": [
+        {
+          "name": "JMOON",
+          "url": "https://open.spotify.com/artist/6IVzGoMqJpspQIWmzFDsXL"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151485,
+      "name": "VERTIGO",
+      "url": "https://open.spotify.com/track/7CBkthUiHLZZpm3VulDYgT"
+    },
+    {
+      "album": {
         "name": "VHS",
         "url": "https://open.spotify.com/album/4OzI2lFutyo5Tqb1rRCXqF"
       },
@@ -8106,7 +8182,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 186250,
       "name": "Warning Signs",
       "url": "https://open.spotify.com/track/5zFMIxhLh0iqGB2fSuskvU"
@@ -8182,7 +8258,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 240947,
       "name": "We Go High",
       "url": "https://open.spotify.com/track/400xZzpdwKLfcBpMMsxtfM"
@@ -8452,7 +8528,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 209832,
       "name": "With All of Us",
       "url": "https://open.spotify.com/track/0VI8zM8jJChx9Iv8fZ9ScQ"
@@ -8586,7 +8662,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 209480,
       "name": "Year Of Punk",
       "url": "https://open.spotify.com/track/37nDxc0a8SSorpRNFvQiYE"

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 372,
+  "num_followers": 373,
   "original_name": "This Is Jai'Len Josey",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayHUgAAAAAD/TEBqVnqOP5levveKoCaX",
+  "snapshot_id": "ayR3gAAAAAAh8+6oeyMJASn6SmR2sS0v",
   "tracks": [
     {
       "added_at": null,
@@ -135,8 +135,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Southern Delicacy",
-        "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
+        "name": "Conversations From A Payphone",
+        "url": "https://open.spotify.com/album/0T4Z5y6addAX9snpSlDNr7"
       },
       "artists": [
         {
@@ -144,9 +144,9 @@
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 160843,
-      "name": "Willie's Interlude",
-      "url": "https://open.spotify.com/track/3DsCXUEP6VLzzMUEZ1SbBA"
+      "duration_ms": 280495,
+      "name": "Playground",
+      "url": "https://open.spotify.com/track/1perwA1K2XAy6wSRzrVW7Q"
     },
     {
       "added_at": null,
@@ -167,8 +167,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Conversations From A Payphone",
-        "url": "https://open.spotify.com/album/0T4Z5y6addAX9snpSlDNr7"
+        "name": "Southern Delicacy",
+        "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
       },
       "artists": [
         {
@@ -176,9 +176,9 @@
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 280495,
-      "name": "Playground",
-      "url": "https://open.spotify.com/track/1perwA1K2XAy6wSRzrVW7Q"
+      "duration_ms": 160843,
+      "name": "Willie's Interlude",
+      "url": "https://open.spotify.com/track/3DsCXUEP6VLzzMUEZ1SbBA"
     },
     {
       "added_at": null,
@@ -195,38 +195,6 @@
       "duration_ms": 189097,
       "name": "She Got It",
       "url": "https://open.spotify.com/track/4AebZz6zjrNpqk7mehE24x"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Southern Delicacy",
-        "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
-      },
-      "artists": [
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 165090,
-      "name": "Good Soup",
-      "url": "https://open.spotify.com/track/5xMWNzqWHBrUld2AIEVXoH"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Serial Romantic",
-        "url": "https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp"
-      },
-      "artists": [
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 217428,
-      "name": "Out Of My Body",
-      "url": "https://open.spotify.com/track/5nayW8BHKzHEOvNBqrzw5b"
     },
     {
       "added_at": null,
@@ -251,8 +219,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Illustrations",
-        "url": "https://open.spotify.com/album/00pFZrH0XRIXJGo86PQSYW"
+        "name": "Serial Romantic",
+        "url": "https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp"
       },
       "artists": [
         {
@@ -260,9 +228,9 @@
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 174700,
-      "name": "When We Jump",
-      "url": "https://open.spotify.com/track/5YNYX1iBbTXfbFDZLrPXEU"
+      "duration_ms": 217428,
+      "name": "Out Of My Body",
+      "url": "https://open.spotify.com/track/5nayW8BHKzHEOvNBqrzw5b"
     },
     {
       "added_at": null,
@@ -276,15 +244,15 @@
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 123810,
-      "name": "Man In Your Bed",
-      "url": "https://open.spotify.com/track/2NNJpaJ8DRYJy5IY35MQWE"
+      "duration_ms": 165090,
+      "name": "Good Soup",
+      "url": "https://open.spotify.com/track/5xMWNzqWHBrUld2AIEVXoH"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Serial Romantic",
-        "url": "https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp"
+        "name": "Illustrations",
+        "url": "https://open.spotify.com/album/00pFZrH0XRIXJGo86PQSYW"
       },
       "artists": [
         {
@@ -292,9 +260,9 @@
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 159212,
-      "name": "Housewife",
-      "url": "https://open.spotify.com/track/5XL0u4OlkzjotTazxDzjNL"
+      "duration_ms": 174700,
+      "name": "When We Jump",
+      "url": "https://open.spotify.com/track/5YNYX1iBbTXfbFDZLrPXEU"
     },
     {
       "added_at": null,
@@ -339,6 +307,38 @@
     {
       "added_at": null,
       "album": {
+        "name": "Serial Romantic",
+        "url": "https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp"
+      },
+      "artists": [
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 159212,
+      "name": "Housewife",
+      "url": "https://open.spotify.com/track/5XL0u4OlkzjotTazxDzjNL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Southern Delicacy",
+        "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
+      },
+      "artists": [
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 123810,
+      "name": "Man In Your Bed",
+      "url": "https://open.spotify.com/track/2NNJpaJ8DRYJy5IY35MQWE"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "As I Am",
         "url": "https://open.spotify.com/album/1M0VIXPymzW0uscfSIRHUr"
       },
@@ -359,8 +359,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Southern Delicacy",
-        "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
+        "name": "All Mine",
+        "url": "https://open.spotify.com/album/7m1EABoUFNU7A4w3R9JAEa"
       },
       "artists": [
         {
@@ -368,9 +368,9 @@
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 230635,
-      "name": "Pay For My Drink",
-      "url": "https://open.spotify.com/track/50AACYCHYrN9v3r2NmZ1Am"
+      "duration_ms": 208261,
+      "name": "All Mine",
+      "url": "https://open.spotify.com/track/4zveG9JtaKJBrWWLWOKa40"
     },
     {
       "added_at": null,
@@ -391,8 +391,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "All Mine",
-        "url": "https://open.spotify.com/album/7m1EABoUFNU7A4w3R9JAEa"
+        "name": "Southern Delicacy",
+        "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
       },
       "artists": [
         {
@@ -400,9 +400,9 @@
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 208261,
-      "name": "All Mine",
-      "url": "https://open.spotify.com/track/4zveG9JtaKJBrWWLWOKa40"
+      "duration_ms": 230635,
+      "name": "Pay For My Drink",
+      "url": "https://open.spotify.com/track/50AACYCHYrN9v3r2NmZ1Am"
     },
     {
       "added_at": null,
@@ -419,22 +419,6 @@
       "duration_ms": 126146,
       "name": "Welcome Home",
       "url": "https://open.spotify.com/track/4d6v0CvPR7lnsE5P4djMYj"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Southern Delicacy",
-        "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
-      },
-      "artists": [
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 180795,
-      "name": "Take Me Higher",
-      "url": "https://open.spotify.com/track/20Qi5xqrPlQXAW7wzn72gG"
     },
     {
       "added_at": null,
@@ -471,6 +455,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Southern Delicacy",
+        "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
+      },
+      "artists": [
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 180795,
+      "name": "Take Me Higher",
+      "url": "https://open.spotify.com/track/20Qi5xqrPlQXAW7wzn72gG"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "A Few Things",
         "url": "https://open.spotify.com/album/3WsKR6yPEDVmkB4auGVWwv"
       },
@@ -491,6 +491,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Illustrations",
+        "url": "https://open.spotify.com/album/00pFZrH0XRIXJGo86PQSYW"
+      },
+      "artists": [
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 400391,
+      "name": "Fall",
+      "url": "https://open.spotify.com/track/6INqijEvx76YGUVYYRCyPE"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "SAVE!",
         "url": "https://open.spotify.com/album/3ZhL5dmsbLOlYR7Kk15dpE"
       },
@@ -507,22 +523,6 @@
       "duration_ms": 150393,
       "name": "Rescue",
       "url": "https://open.spotify.com/track/3OgfVYxNgEMcmrNUdrGGAZ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Illustrations",
-        "url": "https://open.spotify.com/album/00pFZrH0XRIXJGo86PQSYW"
-      },
-      "artists": [
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 400391,
-      "name": "Fall",
-      "url": "https://open.spotify.com/track/6INqijEvx76YGUVYYRCyPE"
     },
     {
       "added_at": null,

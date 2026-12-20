@@ -1896,7 +1896,7 @@
       ],
       "date_added": "2021-03-27",
       "date_added_asterisk": true,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 315960,
       "name": "Bertaut",
       "url": "https://open.spotify.com/track/630DpnzdfjdVqv2yLfPbAX"
@@ -2628,7 +2628,7 @@
       ],
       "date_added": "2026-02-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-08",
+      "date_removed": null,
       "duration_ms": 237586,
       "name": "Cinta Terakhir",
       "url": "https://open.spotify.com/track/7gB98EWp4p9VKxOToaqrhM"
@@ -2812,7 +2812,7 @@
       ],
       "date_added": "2025-04-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 288706,
       "name": "Dan...",
       "url": "https://open.spotify.com/track/1MdjZzEInrmDBXf8zs0nKS"
@@ -4854,7 +4854,7 @@
       ],
       "date_added": "2022-03-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 242000,
       "name": "Hati-Hati di Jalan",
       "url": "https://open.spotify.com/track/2hHeGD57S0BcopfVcmehdl"
@@ -5160,7 +5160,7 @@
       ],
       "date_added": "2025-11-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 235946,
       "name": "Hujan",
       "url": "https://open.spotify.com/track/30nitOpjzC3rV54QbLHTV8"
@@ -8796,7 +8796,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 352584,
       "name": "Negoro Angin",
       "url": "https://open.spotify.com/track/0RMd2sfxpmlZ9cP8XqP4LM"
@@ -13354,7 +13354,7 @@
       ],
       "date_added": "2025-05-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 288981,
       "name": "Tarot",
       "url": "https://open.spotify.com/track/4XHijJfABTtUCW3Bp6KFvr"
@@ -14328,6 +14328,24 @@
       "duration_ms": 254600,
       "name": "Tujuh Belas",
       "url": "https://open.spotify.com/track/5TReP8XK4aTOe2m44ZjQqz"
+    },
+    {
+      "album": {
+        "name": "Kisah Klasik Untuk Masa Depan",
+        "url": "https://open.spotify.com/album/4bPUtZdWsvU1eTPmJFuvwm"
+      },
+      "artists": [
+        {
+          "name": "Sheila On 7",
+          "url": "https://open.spotify.com/artist/6q87vizIEdEN4NvlR6mjfT"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 307280,
+      "name": "Tunggu Aku Di Jakarta",
+      "url": "https://open.spotify.com/track/0Z0K5nZGqw8WuV4WOLxVnR"
     },
     {
       "album": {

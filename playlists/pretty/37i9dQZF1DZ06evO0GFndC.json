@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 65525,
+  "num_followers": 65523,
   "original_name": "This Is Grupo Los de la O",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayMmAAAAAAAsRY2EUYuMOtaGefN2fNvg",
+  "snapshot_id": "ayR3gAAAAAAQpuZDIxDNeCidXMgpejZz",
   "tracks": [
     {
       "added_at": null,
@@ -299,22 +299,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pura Manzanita",
-        "url": "https://open.spotify.com/album/4F68rXd0HXHAiFvyw7Mj0V"
-      },
-      "artists": [
-        {
-          "name": "Grupo Los de la O",
-          "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
-        }
-      ],
-      "duration_ms": 187066,
-      "name": "Criminales de Verdad - En Vivo",
-      "url": "https://open.spotify.com/track/4l3BeSMDaVOgwnZQ151xA7"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Backwood Gelatto",
         "url": "https://open.spotify.com/album/4lo4sBCAQTOejalwcgxOhA"
       },
@@ -331,6 +315,22 @@
       "duration_ms": 134848,
       "name": "Backwood Gelatto",
       "url": "https://open.spotify.com/track/6KC8DnIHlAtw6flVYWncxI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Pura Manzanita",
+        "url": "https://open.spotify.com/album/4F68rXd0HXHAiFvyw7Mj0V"
+      },
+      "artists": [
+        {
+          "name": "Grupo Los de la O",
+          "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
+        }
+      ],
+      "duration_ms": 187066,
+      "name": "Criminales de Verdad - En Vivo",
+      "url": "https://open.spotify.com/track/4l3BeSMDaVOgwnZQ151xA7"
     },
     {
       "added_at": null,
@@ -394,11 +394,15 @@
         {
           "name": "Grupo Los de la O",
           "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
+        },
+        {
+          "name": "Jessy Castillo",
+          "url": "https://open.spotify.com/artist/6MPmMMvkDjhd2SxWm8jQ61"
         }
       ],
-      "duration_ms": 194026,
-      "name": "CUIDAME DE LA ENVIDIA",
-      "url": "https://open.spotify.com/track/1FTmKrBe1yS9NhOaE291tm"
+      "duration_ms": 187583,
+      "name": "CLASE 63",
+      "url": "https://open.spotify.com/track/5K65GcDbhSPF2P8q7jcGN5"
     },
     {
       "added_at": null,
@@ -464,9 +468,9 @@
           "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
         }
       ],
-      "duration_ms": 155200,
-      "name": "FULL LA CARTERA",
-      "url": "https://open.spotify.com/track/2dJrJX3D8FyF54HfUF0q1G"
+      "duration_ms": 194026,
+      "name": "CUIDAME DE LA ENVIDIA",
+      "url": "https://open.spotify.com/track/1FTmKrBe1yS9NhOaE291tm"
     },
     {
       "added_at": null,
@@ -530,15 +534,11 @@
         {
           "name": "Grupo Los de la O",
           "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
-        },
-        {
-          "name": "Jessy Castillo",
-          "url": "https://open.spotify.com/artist/6MPmMMvkDjhd2SxWm8jQ61"
         }
       ],
-      "duration_ms": 187583,
-      "name": "CLASE 63",
-      "url": "https://open.spotify.com/track/5K65GcDbhSPF2P8q7jcGN5"
+      "duration_ms": 155200,
+      "name": "FULL LA CARTERA",
+      "url": "https://open.spotify.com/track/2dJrJX3D8FyF54HfUF0q1G"
     },
     {
       "added_at": null,
@@ -755,22 +755,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Tras las Rejas",
-        "url": "https://open.spotify.com/album/7hB1CaOKvGszWvjLKFkluN"
-      },
-      "artists": [
-        {
-          "name": "Grupo Los de la O",
-          "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
-        }
-      ],
-      "duration_ms": 171000,
-      "name": "Problemas Mentales",
-      "url": "https://open.spotify.com/track/5eEESdRtqJYTt5flYYg3jE"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Caravana de Carros",
         "url": "https://open.spotify.com/album/5EuUYNWx0jmsGyWkMV3MP2"
       },
@@ -791,8 +775,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pura Manzanita",
-        "url": "https://open.spotify.com/album/4F68rXd0HXHAiFvyw7Mj0V"
+        "name": "Tras las Rejas",
+        "url": "https://open.spotify.com/album/7hB1CaOKvGszWvjLKFkluN"
       },
       "artists": [
         {
@@ -800,9 +784,9 @@
           "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
         }
       ],
-      "duration_ms": 194845,
-      "name": "Se\u00f1or de la A - En Vivo",
-      "url": "https://open.spotify.com/track/4LmuzqcwGGERD1BvBhz4vy"
+      "duration_ms": 171000,
+      "name": "Problemas Mentales",
+      "url": "https://open.spotify.com/track/5eEESdRtqJYTt5flYYg3jE"
     },
     {
       "added_at": null,
@@ -823,6 +807,22 @@
       "duration_ms": 160746,
       "name": "El Fabi",
       "url": "https://open.spotify.com/track/31ErKBwXb8AAtg1ia8mr90"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Pura Manzanita",
+        "url": "https://open.spotify.com/album/4F68rXd0HXHAiFvyw7Mj0V"
+      },
+      "artists": [
+        {
+          "name": "Grupo Los de la O",
+          "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
+        }
+      ],
+      "duration_ms": 194845,
+      "name": "Se\u00f1or de la A - En Vivo",
+      "url": "https://open.spotify.com/track/4LmuzqcwGGERD1BvBhz4vy"
     },
     {
       "added_at": null,
@@ -863,18 +863,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pura Manzanita",
-        "url": "https://open.spotify.com/album/4F68rXd0HXHAiFvyw7Mj0V"
+        "name": "Mi C\u00edrculo Vicioso",
+        "url": "https://open.spotify.com/album/6IgXzPjWIIBWJHCjRqGBiw"
       },
       "artists": [
+        {
+          "name": "Los Minis de Caborca",
+          "url": "https://open.spotify.com/artist/09Hzsy5bgnADJzIVlYUoQ3"
+        },
         {
           "name": "Grupo Los de la O",
           "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
         }
       ],
-      "duration_ms": 190544,
-      "name": "Porte Fino - En Vivo",
-      "url": "https://open.spotify.com/track/3eOU1OIeGUKvoBFHxDhhik"
+      "duration_ms": 219301,
+      "name": "Mi C\u00edrculo Vicioso",
+      "url": "https://open.spotify.com/track/5OAaWOy7nfXBCy4VRQ6tmS"
     }
   ],
   "unique_name": "This Is Grupo Los de la O",

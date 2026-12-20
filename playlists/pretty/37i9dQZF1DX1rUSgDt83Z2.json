@@ -1,6 +1,6 @@
 {
   "description": "Fijn voor thuis of op werk. Helemaal van eigen bodem \ud83c\uddf3\ud83c\uddf1",
-  "num_followers": 82274,
+  "num_followers": 82278,
   "original_name": "Helemaal NL",
   "owner": {
     "name": "Spotify",
@@ -647,18 +647,18 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "Teveel Is Niet Genoeg",
-        "url": "https://open.spotify.com/album/7gRDr3BmTd9R0XnlOgjJE7"
+        "name": "Jouw Licht",
+        "url": "https://open.spotify.com/album/604ULnRc17vkDFRUQw37hL"
       },
       "artists": [
         {
-          "name": "Van Dik Hout",
-          "url": "https://open.spotify.com/artist/7t1YgV4PxSjBg9P8ZqE4Vo"
+          "name": "Kiya",
+          "url": "https://open.spotify.com/artist/5AmyUXItyIVvSaIMO4seW9"
         }
       ],
-      "duration_ms": 199134,
-      "name": "Waar Heb Je Op Gewacht",
-      "url": "https://open.spotify.com/track/0ZPXDZWfZCFECzPS39PZYj"
+      "duration_ms": 193518,
+      "name": "Jouw Licht",
+      "url": "https://open.spotify.com/track/3EbvrCLm5MPJlhmQjXZ2Fg"
     },
     {
       "added_at": "2026-12-17 23:01:30",
@@ -679,18 +679,18 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "Jouw Licht",
-        "url": "https://open.spotify.com/album/604ULnRc17vkDFRUQw37hL"
+        "name": "Teveel Is Niet Genoeg",
+        "url": "https://open.spotify.com/album/7gRDr3BmTd9R0XnlOgjJE7"
       },
       "artists": [
         {
-          "name": "Kiya",
-          "url": "https://open.spotify.com/artist/5AmyUXItyIVvSaIMO4seW9"
+          "name": "Van Dik Hout",
+          "url": "https://open.spotify.com/artist/7t1YgV4PxSjBg9P8ZqE4Vo"
         }
       ],
-      "duration_ms": 193518,
-      "name": "Jouw Licht",
-      "url": "https://open.spotify.com/track/3EbvrCLm5MPJlhmQjXZ2Fg"
+      "duration_ms": 199134,
+      "name": "Waar Heb Je Op Gewacht",
+      "url": "https://open.spotify.com/track/0ZPXDZWfZCFECzPS39PZYj"
     },
     {
       "added_at": "2026-12-17 23:01:30",
@@ -807,22 +807,6 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "Als je eerlijk bent, Ben",
-        "url": "https://open.spotify.com/album/2eWTXaYSJQy8j36o5OJHj2"
-      },
-      "artists": [
-        {
-          "name": "Benjamin",
-          "url": "https://open.spotify.com/artist/4bbWyNlf0IomlOPHEYba2d"
-        }
-      ],
-      "duration_ms": 156585,
-      "name": "Als je eerlijk bent, Ben",
-      "url": "https://open.spotify.com/track/6ToR2lNMZho12BD8BvWBK5"
-    },
-    {
-      "added_at": "2026-12-17 23:01:30",
-      "album": {
         "name": "Ik Voel Me Zo Verdomd Alleen",
         "url": "https://open.spotify.com/album/0oX41WkvPP4HxEVFJr6Y37"
       },
@@ -835,6 +819,22 @@
       "duration_ms": 197799,
       "name": "Ik Voel Me Zo Verdomd Alleen",
       "url": "https://open.spotify.com/track/2zdytivZ0uHPIJdMwPFfPG"
+    },
+    {
+      "added_at": "2026-12-17 23:01:30",
+      "album": {
+        "name": "Als je eerlijk bent, Ben",
+        "url": "https://open.spotify.com/album/2eWTXaYSJQy8j36o5OJHj2"
+      },
+      "artists": [
+        {
+          "name": "Benjamin",
+          "url": "https://open.spotify.com/artist/4bbWyNlf0IomlOPHEYba2d"
+        }
+      ],
+      "duration_ms": 156585,
+      "name": "Als je eerlijk bent, Ben",
+      "url": "https://open.spotify.com/track/6ToR2lNMZho12BD8BvWBK5"
     },
     {
       "added_at": "2026-12-17 23:01:30",
@@ -1023,22 +1023,6 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "Zaterdag",
-        "url": "https://open.spotify.com/album/6XjibqogPY8nHCfO6LxBwv"
-      },
-      "artists": [
-        {
-          "name": "Sabien",
-          "url": "https://open.spotify.com/artist/5crEEdqLKMj9sfD2vdeo5o"
-        }
-      ],
-      "duration_ms": 183794,
-      "name": "Zaterdag (Akoestisch)",
-      "url": "https://open.spotify.com/track/0ruFNPpOJweogVfyfBadpD"
-    },
-    {
-      "added_at": "2026-12-17 23:01:30",
-      "album": {
         "name": "Wat zou 't mooi zijn",
         "url": "https://open.spotify.com/album/1MGoFk5bx8bB5B7kJh7pwd"
       },
@@ -1051,6 +1035,22 @@
       "duration_ms": 184679,
       "name": "Wat zou 't mooi zijn",
       "url": "https://open.spotify.com/track/3cCX0zlD1j8ikVrNaCHPTb"
+    },
+    {
+      "added_at": "2026-12-17 23:01:30",
+      "album": {
+        "name": "Zaterdag",
+        "url": "https://open.spotify.com/album/6XjibqogPY8nHCfO6LxBwv"
+      },
+      "artists": [
+        {
+          "name": "Sabien",
+          "url": "https://open.spotify.com/artist/5crEEdqLKMj9sfD2vdeo5o"
+        }
+      ],
+      "duration_ms": 183794,
+      "name": "Zaterdag (Akoestisch)",
+      "url": "https://open.spotify.com/track/0ruFNPpOJweogVfyfBadpD"
     },
     {
       "added_at": "2026-12-17 23:01:30",

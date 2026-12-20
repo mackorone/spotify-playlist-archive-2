@@ -1,12 +1,12 @@
 {
   "description": "It&#x27;s 5 o&#x27;clock somewhere and best believe there&#x27;s a local band there ready to rock when the sun goes down.",
-  "num_followers": 654,
+  "num_followers": 665,
   "original_name": "Local Rock Bands",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAACdXp+5x/eTo8jaPNAmpKhcJbTnGSf",
+  "snapshot_id": "AAACecUlsmv6Yi/50Ybg4ZvtJ66lJdY4",
   "tracks": [
     {
       "added_at": "2025-09-16 13:19:37",
@@ -1119,6 +1119,82 @@
       "duration_ms": 213319,
       "name": "Fallen Angel",
       "url": "https://open.spotify.com/track/1JciOh1P3qM72p1iIwysyW"
+    },
+    {
+      "added_at": "2026-12-19 14:42:00",
+      "album": {
+        "name": "Last Dance",
+        "url": "https://open.spotify.com/album/78JtDVMB2kcXw5e7n7bLPg"
+      },
+      "artists": [
+        {
+          "name": "Painted Over Rust",
+          "url": "https://open.spotify.com/artist/0dUr6HD60bL2VtMpvohoRx"
+        },
+        {
+          "name": "Julian Simeonov",
+          "url": "https://open.spotify.com/artist/0vLGcYusvxYRyY4Sj9CZfp"
+        },
+        {
+          "name": "Teodor Iwanusiw",
+          "url": "https://open.spotify.com/artist/373HzENE5PTKYlteq4Pfyk"
+        },
+        {
+          "name": "Carlos Rios",
+          "url": "https://open.spotify.com/artist/6ubxatxad2La39Qna95dGH"
+        }
+      ],
+      "duration_ms": 247500,
+      "name": "Echo Chamber",
+      "url": "https://open.spotify.com/track/1jTPArHnFf6IasHAZCagY9"
+    },
+    {
+      "added_at": "2026-12-19 21:22:03",
+      "album": {
+        "name": "Temptation",
+        "url": "https://open.spotify.com/album/5z74fnC5RK2Jnqa96MHrwe"
+      },
+      "artists": [
+        {
+          "name": "Reckoned With",
+          "url": "https://open.spotify.com/artist/2no5q2Qeob9MpKmn3eriJB"
+        }
+      ],
+      "duration_ms": 317700,
+      "name": "Temptation",
+      "url": "https://open.spotify.com/track/7r0eg0nmwqvXdTUKekt1E4"
+    },
+    {
+      "added_at": "2026-12-19 21:58:23",
+      "album": {
+        "name": "Mommy Issues",
+        "url": "https://open.spotify.com/album/55ZYJ16DJwAdur0TlrUmi4"
+      },
+      "artists": [
+        {
+          "name": "Triiiplesixxx",
+          "url": "https://open.spotify.com/artist/55rQFsoNEHp3uIpF8mrhDI"
+        }
+      ],
+      "duration_ms": 174187,
+      "name": "Mommy Issues",
+      "url": "https://open.spotify.com/track/4kWupAt7IpR5MdP9RwAiqW"
+    },
+    {
+      "added_at": "2026-12-19 23:12:46",
+      "album": {
+        "name": "Resonant Actions",
+        "url": "https://open.spotify.com/album/1wZviJwYiEQgC6BdlKEhN5"
+      },
+      "artists": [
+        {
+          "name": "Louis Armato",
+          "url": "https://open.spotify.com/artist/05gtbmJpuir1A6qAB0MmLV"
+        }
+      ],
+      "duration_ms": 219584,
+      "name": "Resonant Actions",
+      "url": "https://open.spotify.com/track/6Jn6NEwaLavYNtymOl9Y49"
     }
   ],
   "unique_name": "Local Rock Bands",

@@ -1,6 +1,6 @@
 {
   "description": "Best EQUAL tracks from 2026 as determined by our editors. Cover: AD\u00c9LA",
-  "num_followers": 1016591,
+  "num_followers": 1016503,
   "original_name": "Best of EQUAL 2026",
   "owner": {
     "name": "Spotify",
@@ -731,22 +731,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "IMPERFECT",
-        "url": "https://open.spotify.com/album/2XRyyT430G3Y2GgYx98jue"
-      },
-      "artists": [
-        {
-          "name": "XONARA",
-          "url": "https://open.spotify.com/artist/6Lp69qFA6hBPyvTIyQnujb"
-        }
-      ],
-      "duration_ms": 208800,
-      "name": "IMPERFECT",
-      "url": "https://open.spotify.com/track/27u25Xi7maxRX0likQbKif"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "GI\u1eeeA M\u1ed8T V\u1ea0N NG\u01af\u1edcI",
         "url": "https://open.spotify.com/album/74mqLtK9JQryMAJXt5Bcas"
       },
@@ -759,6 +743,22 @@
       "duration_ms": 230631,
       "name": "\u01af\u1edaC ANH TAN N\u00c1T CON TIM",
       "url": "https://open.spotify.com/track/7dDbzI8ZchvQbrTHrpOUAA"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "IMPERFECT",
+        "url": "https://open.spotify.com/album/2XRyyT430G3Y2GgYx98jue"
+      },
+      "artists": [
+        {
+          "name": "XONARA",
+          "url": "https://open.spotify.com/artist/6Lp69qFA6hBPyvTIyQnujb"
+        }
+      ],
+      "duration_ms": 208800,
+      "name": "IMPERFECT",
+      "url": "https://open.spotify.com/track/27u25Xi7maxRX0likQbKif"
     },
     {
       "added_at": "2026-12-02 12:15:35",

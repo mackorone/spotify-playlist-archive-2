@@ -1,6 +1,6 @@
 {
   "description": "Expand your mind with these psychedelic rock treasures. Cover: The Doors",
-  "num_followers": 1268914,
+  "num_followers": 1269026,
   "original_name": "Psychedelic Rock",
   "owner": {
     "name": "Spotify",
@@ -691,22 +691,6 @@
     {
       "added_at": "2024-07-12 17:17:21",
       "album": {
-        "name": "Electric Music For The Mind And Body",
-        "url": "https://open.spotify.com/album/1PdqT2EZfFkWTsN18x1SZk"
-      },
-      "artists": [
-        {
-          "name": "Country Joe & The Fish",
-          "url": "https://open.spotify.com/artist/0a63dfrxBQKqh160P8iUNL"
-        }
-      ],
-      "duration_ms": 303000,
-      "name": "Bass Strings",
-      "url": "https://open.spotify.com/track/0MjNwys4xsfX3MoiJUtMfw"
-    },
-    {
-      "added_at": "2024-07-12 17:17:21",
-      "album": {
         "name": "The Madcap Laughs",
         "url": "https://open.spotify.com/album/2sKUa8zDgmnn1pHzIou05r"
       },
@@ -719,6 +703,22 @@
       "duration_ms": 302733,
       "name": "Terrapin",
       "url": "https://open.spotify.com/track/07QZXkXxtkjlm1GPxfH4gt"
+    },
+    {
+      "added_at": "2024-07-12 17:17:21",
+      "album": {
+        "name": "Electric Music For The Mind And Body",
+        "url": "https://open.spotify.com/album/1PdqT2EZfFkWTsN18x1SZk"
+      },
+      "artists": [
+        {
+          "name": "Country Joe & The Fish",
+          "url": "https://open.spotify.com/artist/0a63dfrxBQKqh160P8iUNL"
+        }
+      ],
+      "duration_ms": 303000,
+      "name": "Bass Strings",
+      "url": "https://open.spotify.com/track/0MjNwys4xsfX3MoiJUtMfw"
     },
     {
       "added_at": "2024-07-12 17:17:21",
@@ -1199,22 +1199,6 @@
     {
       "added_at": "2024-07-12 17:17:21",
       "album": {
-        "name": "The Best Of Ten Years After",
-        "url": "https://open.spotify.com/album/23K9VQeaaFKzmyEg2Z4V0u"
-      },
-      "artists": [
-        {
-          "name": "Ten Years After",
-          "url": "https://open.spotify.com/artist/7nkLRaWHImCvWGHdNGnhVE"
-        }
-      ],
-      "duration_ms": 223960,
-      "name": "I'd Love To Change The World",
-      "url": "https://open.spotify.com/track/3s9ri7hKv6ijDn2k89veEU"
-    },
-    {
-      "added_at": "2024-07-12 17:17:21",
-      "album": {
         "name": "Born To Be Wild (Best Of....)",
         "url": "https://open.spotify.com/album/14Gu72n79AHDrcFWJ86mdc"
       },
@@ -1227,6 +1211,22 @@
       "duration_ms": 348560,
       "name": "The Pusher",
       "url": "https://open.spotify.com/track/28sa14rbWiHZPs9m1IeDI5"
+    },
+    {
+      "added_at": "2024-07-12 17:17:21",
+      "album": {
+        "name": "The Best Of Ten Years After",
+        "url": "https://open.spotify.com/album/23K9VQeaaFKzmyEg2Z4V0u"
+      },
+      "artists": [
+        {
+          "name": "Ten Years After",
+          "url": "https://open.spotify.com/artist/7nkLRaWHImCvWGHdNGnhVE"
+        }
+      ],
+      "duration_ms": 223960,
+      "name": "I'd Love To Change The World",
+      "url": "https://open.spotify.com/track/3s9ri7hKv6ijDn2k89veEU"
     }
   ],
   "unique_name": "Psychedelic Rock",

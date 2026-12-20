@@ -483,6 +483,28 @@
     },
     {
       "album": {
+        "name": "everything is a lot (still). [Deluxe]",
+        "url": "https://open.spotify.com/album/0WSPc6pXJ6rgYMCySKHBqW"
+      },
+      "artists": [
+        {
+          "name": "Wale",
+          "url": "https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE"
+        },
+        {
+          "name": "Summer Walker",
+          "url": "https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223861,
+      "name": "Fly Away Pt. 2 (feat. Summer Walker)",
+      "url": "https://open.spotify.com/track/2fmjfNaAOzCvQylaO0bD9T"
+    },
+    {
+      "album": {
         "name": "Fly Away Pt. 2 (feat. Summer Walker)",
         "url": "https://open.spotify.com/album/0vjCjrezbR6MCymfzcs2pY"
       },
@@ -498,7 +520,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 223861,
       "name": "Fly Away Pt. 2 (feat. Summer Walker)",
       "url": "https://open.spotify.com/track/7BYpEYzHwKHIrQgzZYhMB6"
@@ -758,6 +780,24 @@
       "duration_ms": 179973,
       "name": "I'll Kill You (feat. Jhen\u00e9 Aiko)",
       "url": "https://open.spotify.com/track/7EkiMl81fUHVwpItgtzI4r"
+    },
+    {
+      "album": {
+        "name": "Still Over It",
+        "url": "https://open.spotify.com/album/4lPqFAvgmG97pxyxQsyCQx"
+      },
+      "artists": [
+        {
+          "name": "Summer Walker",
+          "url": "https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189905,
+      "name": "Insane",
+      "url": "https://open.spotify.com/track/3pcxxaUxAMSfz2zgetHydD"
     },
     {
       "album": {
@@ -1156,7 +1196,7 @@
       ],
       "date_added": "2025-07-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 182037,
       "name": "Reciprocate",
       "url": "https://open.spotify.com/track/5xGqh5mjKgOhp9TOlFeCcJ"

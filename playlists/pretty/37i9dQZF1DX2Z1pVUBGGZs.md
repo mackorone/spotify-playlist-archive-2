@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2Z1pVUBGGZs.md) - [plain]
 
 > a playlist without boundaries 🚀 cover: Leonie Biney
 
-[Spotify](https://open.spotify.com/user/spotify) - 293,572 likes - 60 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 293,536 likes - 60 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2Z1pVUBGGZs.md) - [plain]
 | 59 | [before you hit the water.](https://open.spotify.com/track/2V1sCdp5P2uLVjPiPY9GMI) | [Sebastian Schub](https://open.spotify.com/artist/2tHFi6J76BSMMB6VyWIOeS) | [before you hit the water.](https://open.spotify.com/album/6bSls2Yh63Ei5G0VQ5or8l) | 3:03 |
 | 60 | [Write Me A Letter](https://open.spotify.com/track/2NQKHBLNYbTKyd3jHzAdoo) | [beabadoobee](https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB) | [Pylon](https://open.spotify.com/album/310lmJwtNvQv6SERdmD34Z) | 3:14 |
 
-Snapshot ID: `AAAAAFic51x8tYgcQDAqTeZt/IrC2X/a`
+Snapshot ID: `AAAAAC+dwYQVsSsFphTPzk4QtHN4tUTu`

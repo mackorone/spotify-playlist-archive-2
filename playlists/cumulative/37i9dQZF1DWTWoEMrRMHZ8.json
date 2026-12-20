@@ -691,7 +691,7 @@
         },
         {
           "name": "M\u00f4nica Salmaso",
-          "url": "https://open.spotify.com/artist/1UaFyaKEutboGQBQUY7A1y"
+          "url": "https://open.spotify.com/artist/6m9OlwfRBWVyiazPouhBGx"
         }
       ],
       "date_added": "2026-07-17",
@@ -13399,6 +13399,32 @@
     },
     {
       "album": {
+        "name": "Medos e Segredos",
+        "url": "https://open.spotify.com/album/62h0NeZI8uG13ApIBN7IV2"
+      },
+      "artists": [
+        {
+          "name": "Fagner",
+          "url": "https://open.spotify.com/artist/5j3htXVskZF0u8qWY5zcF8"
+        },
+        {
+          "name": "Michael Sullivan",
+          "url": "https://open.spotify.com/artist/3lF1WfwVjShSiYwJqhuZBb"
+        },
+        {
+          "name": "Acertei",
+          "url": "https://open.spotify.com/artist/1zzQeAzbxN9ctihMrpTo3H"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237848,
+      "name": "Medos e Segredos",
+      "url": "https://open.spotify.com/track/7Lu0hdaOO9cWeT54XgVyUk"
+    },
+    {
+      "album": {
         "name": "Meia Colorida",
         "url": "https://open.spotify.com/album/3i1S41Qo9MPLPNeN8U87Sc"
       },
@@ -19378,7 +19404,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 213157,
       "name": "Previs\u00e3o do Tempo",
       "url": "https://open.spotify.com/track/6WhTPX1PJdBWE2deYUnEpc"

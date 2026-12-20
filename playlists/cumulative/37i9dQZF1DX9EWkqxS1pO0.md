@@ -4,7 +4,7 @@
 
 > Yeni favori sanatçını keşfet ⚡ Kapak: CİVAN
 
-539 songs - 1 day 3 hr 44 min
+540 songs - 1 day 3 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -371,7 +371,7 @@
 | [Sen Ol](https://open.spotify.com/track/3jfK4hieQJyLEnQkpTcEjf) | [Ekin Kurt](https://open.spotify.com/artist/0iM3AuF59TOPyxJkpl3MiM), [Julia Jarabanda](https://open.spotify.com/artist/6hHrXYqMiRMiOQ0hTeFaTz) | [Sen Ol](https://open.spotify.com/album/72FRlkbaouw3dYnCuUHwg2) | 3:12 | 2025-08-28 | 2025-09-05 |
 | [sendin izlerim](https://open.spotify.com/track/4bQtBQfboIxsdKwLP7Do8s) | [zei](https://open.spotify.com/artist/0EuuCfvKdq4FHDyXHoOspa), [Cotard](https://open.spotify.com/artist/0OR34vxRvcPuyDK9s7EuQ8) | [mani](https://open.spotify.com/album/39HaoKUrwGZnMpxgiqPvpH) | 2:35 | 2024-06-20 | 2024-09-06 |
 | [Seni Sevmek Kaldı](https://open.spotify.com/track/5BEqptwkS8PnvKY6s5hqJF) | [Soner Han](https://open.spotify.com/artist/6rwdqGbhoOisi9wCeLKJs8) | [Seni Sevmek Kaldı](https://open.spotify.com/album/4QsAQhdmqreEcmJ7tJ2BDK) | 3:02 | 2024-08-15 | 2024-10-24 |
-| [Seni Unutamadım](https://open.spotify.com/track/2TSihn4foVahsS8Uau6876) | [Piiz](https://open.spotify.com/artist/3K2LeXoWGM9YnbtrRj4WS3) | [Seni Unutamadım](https://open.spotify.com/album/4JHiqViEOv2I69jxRxlypN) | 3:32 | 2024-09-27 | 2026-12-13 |
+| [Seni Unutamadım](https://open.spotify.com/track/2TSihn4foVahsS8Uau6876) | [Piiz](https://open.spotify.com/artist/3K2LeXoWGM9YnbtrRj4WS3) | [Seni Unutamadım](https://open.spotify.com/album/4JHiqViEOv2I69jxRxlypN) | 3:32 | 2024-09-27 |  |
 | [senin bi' hikayen yok](https://open.spotify.com/track/4kPnDITlHE8oA8H8vMe3Aa) | [Öykü Dörter](https://open.spotify.com/artist/610R56u4V2V2kVtyLenbFA) | [senin bi' hikayen yok](https://open.spotify.com/album/5AAcBxqQRiKja1wBDHUlfq) | 2:24 | 2024-10-03 | 2024-12-07 |
 | [Senin Olsun](https://open.spotify.com/track/6IRuWQvn6p0ite4H4s7J2n) | [Ceylin Arslan](https://open.spotify.com/artist/1WQSj0aNrCPWRw7zf1PYcw) | [Senin Olsun](https://open.spotify.com/album/25erIZ2spmY3cH5TgwMJUp) | 2:18 | 2025-11-06 | 2026-11-25 |
 | [Senin Yüzünden](https://open.spotify.com/track/2WPDvv1Mew0mcnh68D1LSG) | [Işıl Ayman](https://open.spotify.com/artist/5q6bMEU5EbDAOrTFUvOsC0) | [Senin Yüzünden](https://open.spotify.com/album/2WobQE09DjAqAOVne4Q4j1) | 2:56 | 2024-06-20 | 2026-11-08 |
@@ -424,8 +424,8 @@
 | [Tatlı Kız](https://open.spotify.com/track/7drxlVHRDPggmxpIBToxHc) | [Ali Beykant](https://open.spotify.com/artist/4HT1hlLO6xFV13XIP2WbxZ), [Beyza Yiğit](https://open.spotify.com/artist/4ndEPqnJy4fsarj8Qqq7T8) | [Tatlı Kız](https://open.spotify.com/album/3M8asaH08zYAiAgsSjZeJf) | 2:05 | 2024-06-20 | 2024-11-11 |
 | [tek başına](https://open.spotify.com/track/5lv27x8BSXpDH5HbbdihYh) | [aslı](https://open.spotify.com/artist/0c6PVCYwCrVOW87YxACtIX) | [tek başına](https://open.spotify.com/album/103VaX7xrzJESAto7HJBlC) | 3:29 | 2025-05-15 | 2025-08-06 |
 | [Ters Yüz](https://open.spotify.com/track/0IL6Ug2su4V6TRITbyWMoa) | [üçkuruş](https://open.spotify.com/artist/52j3mRmOcAWQ5BfBAwkoqK) | [Madalyon](https://open.spotify.com/album/3FHGnqSJkAn0g2jbLlF3OV) | 2:41 | 2025-09-18 | 2025-11-17 |
-| [teselli etme](https://open.spotify.com/track/2PbXX3AzVMF71R4nzinwua) | [MELISSA](https://open.spotify.com/artist/6haP8iRvvSvk1drQ3orYYB) | [teselli etme](https://open.spotify.com/album/2te7go3HvVP20oVebYo8Kt) | 2:58 | 2026-11-17 |  |
-| [Tozbahar](https://open.spotify.com/track/5Hu2tp1xuzDQDuGgNmCuYD) | [Dedikodu](https://open.spotify.com/artist/22gRkjIbMSNfS6gjtsFEG6) | [Tozbahar](https://open.spotify.com/album/4zfUlKCSkihmOaTJL3M1oQ) | 5:11 | 2026-10-13 |  |
+| [teselli etme](https://open.spotify.com/track/2PbXX3AzVMF71R4nzinwua) | [MELISSA](https://open.spotify.com/artist/6haP8iRvvSvk1drQ3orYYB) | [teselli etme](https://open.spotify.com/album/2te7go3HvVP20oVebYo8Kt) | 2:58 | 2026-11-17 | 2026-12-20 |
+| [Tozbahar](https://open.spotify.com/track/5Hu2tp1xuzDQDuGgNmCuYD) | [Dedikodu](https://open.spotify.com/artist/22gRkjIbMSNfS6gjtsFEG6) | [Tozbahar](https://open.spotify.com/album/4zfUlKCSkihmOaTJL3M1oQ) | 5:11 | 2026-10-13 | 2026-12-20 |
 | [Tut Bi Matem](https://open.spotify.com/track/2Hvz5etcEwMKOwIWBkAuWs) | [Ezgi Kardelen](https://open.spotify.com/artist/7zsUgz62mb3WVFOq6qXhKP) | [Tut Bi Matem](https://open.spotify.com/album/776Wj1zIBKeKs3p60bUuR7) | 2:58 | 2026-04-10 | 2026-05-09 |
 | [Tuzak](https://open.spotify.com/track/4DtnCAHmLkAvZDaVE6Qx2q) | [KINDER](https://open.spotify.com/artist/3QXCxT7diCTwLa7Lqy7Oik) | [Tuzak](https://open.spotify.com/album/2oI7KegpLv1iWuwm0leddL) | 3:50 | 2026-11-10 |  |
 | [Tuzak](https://open.spotify.com/track/4xcVpRjyq8awiIR3Zc7c00) | [Tutku](https://open.spotify.com/artist/5hgO3u5FjBwpPJZFP8W7DX) | [Tuzak](https://open.spotify.com/album/6Aw0ZEOpaXoAQ4xjCQkgPt) | 2:53 | 2025-03-20 | 2025-05-16 |
@@ -528,6 +528,7 @@
 | [Çok Benziyorsun](https://open.spotify.com/track/5FOHqzcJrbClIfaPPJNJy6) | [Can Artsan](https://open.spotify.com/artist/4V97EwFBVuXfAAjLrqC2jt) | [Çok Benziyorsun](https://open.spotify.com/album/1V85sLGfJ1qYwU7BX18RPg) | 4:35 | 2025-07-10 | 2025-08-16 |
 | [Çok Sevdim](https://open.spotify.com/track/13n0yHb4lidng6qEkLASaP) | [Böyleyken Böyle](https://open.spotify.com/artist/3yLCFdWSpXsvl8rK2INQRH) | [Çok Sevdim](https://open.spotify.com/album/5eyMBgyFcS8Ji46F6Kg5RH) | 2:54 | 2024-09-05 | 2026-02-27 |
 | [çok zor](https://open.spotify.com/track/3Y6y88sc61ZSciTpyBiIAv) | [FEM](https://open.spotify.com/artist/43bCw3UGd9GkTQqlPganbd) | [çok zor](https://open.spotify.com/album/5wfdpXP7VUi714AfOTJBVB) | 2:27 | 2025-02-13 | 2025-03-07 |
+| [Çokmuşuz Birisine](https://open.spotify.com/track/7ucMwI48azDvwTelB72glu) | [Hande Plak](https://open.spotify.com/artist/5GoAyIuCxfPGitzpTkMLox), [Uğur Büyükçınar](https://open.spotify.com/artist/2Zo3ptMbzAsZl9FOenS41W) | [Çokmuşuz Birisine](https://open.spotify.com/album/467aYlWu9WI3ZRSiREH6H4) | 3:01 | 2026-12-15 |  |
 | [Çorba](https://open.spotify.com/track/5ewUwzoIdPI3GYyMdoaOeW) | [Tutku](https://open.spotify.com/artist/5hgO3u5FjBwpPJZFP8W7DX) | [Çorba](https://open.spotify.com/album/5vBmUAFkcCD4eyIeKUSln8) | 2:46 | 2025-01-16 | 2025-04-21 |
 | [Çöplük](https://open.spotify.com/track/30Pcf8Mjxnx7FhLTNv135Q) | [Buse Çağla](https://open.spotify.com/artist/5PYjl3ZvZWW6OOCPYpLACy) | [Çöplük](https://open.spotify.com/album/27L6GFaHeOmAc9xaaBxoDS) | 2:26 | 2025-03-20 | 2025-06-29 |
 | [Çöpçüler](https://open.spotify.com/track/3Mj1V9zwJpq7xtnaeLpVga) | [Nihan Belgin](https://open.spotify.com/artist/6v7zvtUlRA6xkUxFZqJnWw) | [Çöpçüler](https://open.spotify.com/album/0JEwaMcoUvCgjox56qy8na) | 2:51 | 2024-11-07 | 2024-11-14 |

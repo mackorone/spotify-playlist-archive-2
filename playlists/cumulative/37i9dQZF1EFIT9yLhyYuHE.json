@@ -535,6 +535,28 @@
     },
     {
       "album": {
+        "name": "Found You",
+        "url": "https://open.spotify.com/album/39mNnOUH58zslTHVuTBkPG"
+      },
+      "artists": [
+        {
+          "name": "Craig Connelly",
+          "url": "https://open.spotify.com/artist/78UUH1buA0gDtDnkX2dPgL"
+        },
+        {
+          "name": "Lasada",
+          "url": "https://open.spotify.com/artist/036waz4w9csK4GHayAXNmR"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 276444,
+      "name": "Found You",
+      "url": "https://open.spotify.com/track/0oWlpyWyTwcOXHh72X6bgV"
+    },
+    {
+      "album": {
         "name": "How Would It Feel",
         "url": "https://open.spotify.com/album/3ZGIUHyrzEsvkE6e6OQAOd"
       },

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,022 songs - 7 day 8 hr 9 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,030 songs - 7 day 8 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3030,5 +3030,13 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3020 | [Anonyme](https://open.spotify.com/track/3e7aoXFSusVxVkfhaUBe3q) | [Foad Jafari](https://open.spotify.com/artist/0bD1tTxPLVkAFvaHliwAnk) | [Anonyme](https://open.spotify.com/album/4WZeQCts2PmQRxkGERGsvH) | 2:50 |
 | 3021 | [Con Verte Respirar](https://open.spotify.com/track/0l1BjzTyjFl9iUBGhaRlKM) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Quédate Aquí](https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v) | 3:50 |
 | 3022 | [Conversation With Me](https://open.spotify.com/track/7IBDtFIsTZzZS8pQhTTWoS) | [Ghost VnX](https://open.spotify.com/artist/7eWmMe9oiDdCuGkIkOsjQA) | [Conversation With Me](https://open.spotify.com/album/1DyEmeBIVMHg8TOcp9Yqab) | 2:00 |
+| 3023 | [Like Sinatra](https://open.spotify.com/track/3lCsYlejBN3iQ3i3mQeIsP) | [Jhefferson Santos](https://open.spotify.com/artist/0w3yyWSbIsFY087TRa5rFn) | [Like Sinatra](https://open.spotify.com/album/5IplB0FxnW25XvlJRfVn12) | 2:56 |
+| 3024 | [Closer Than Forever](https://open.spotify.com/track/40iWrTon30nqnsjMY16Usu) | [Andreaa](https://open.spotify.com/artist/6DbxOJ3Qauc0FsDAbUKJ53) | [Seasons Learn to Love](https://open.spotify.com/album/63cjRi7G48hIzneT1l639G) | 1:35 |
+| 3025 | [la oferta](https://open.spotify.com/track/4dzQNzt9baPdDxyoGj1jyw) | [FÚJUR](https://open.spotify.com/artist/49AkEhEczWkAaIASzqltBG) | [la oferta](https://open.spotify.com/album/6e2Kls1ElBTRBccRzg7M3L) | 2:35 |
+| 3026 | [Emerald Dream Thief](https://open.spotify.com/track/0danlFBbkKxE9REpM5pi8I) | [Ben's Imaginary Band](https://open.spotify.com/artist/5kuY8JKeaeTXlzO9TDn3aa) | [Trust LP](https://open.spotify.com/album/6Pypa7odzmqNdXJNfrN59j) | 3:10 |
+| 3027 | [Of Yours](https://open.spotify.com/track/01qQ86KEAisSWTKhezQhcF) | [The Hillway](https://open.spotify.com/artist/5PfnxzxSHvrR2hAWR5nuhs) | [Of Yours](https://open.spotify.com/album/7h8VqIt6wdbOlUBF10FeMC) | 3:13 |
+| 3028 | [Portcullis](https://open.spotify.com/track/21xyLkExE9dCjmR809AJit) | [Monzarc](https://open.spotify.com/artist/4lmG1YXfns7Fi9VR0DBNeG) | [Basquiat's Crown](https://open.spotify.com/album/4NDM3WS0NHHBqk5kVvwxED) | 3:12 |
+| 3029 | [전화해 봐](https://open.spotify.com/track/0Xg9EGigudCJxZfrzTBLnp) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [전화해 봐](https://open.spotify.com/album/6zpQLTBSU0CSmhaDzqY2F1) | 3:18 |
+| 3030 | [Christmas is here](https://open.spotify.com/track/6Eu0B6MrXWI2qpE0XVQx4a) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [Christmas is here](https://open.spotify.com/album/00CmzltMsLcpNYnkBjb7J0) | 2:37 |
 
-Snapshot ID: `AAAMp1acO5H/+G7efsxiQ1ML93PTwyxE`
+Snapshot ID: `AAAMsPG2uQo4YnsuqC1QONBD0kBAeOK3`

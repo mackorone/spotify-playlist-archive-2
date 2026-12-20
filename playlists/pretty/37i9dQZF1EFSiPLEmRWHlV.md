@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFSiPLEmRWHlV.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/7m9p3l6oKvnMHJyEDsQvyA">Clementine Douglas</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 332 likes - 164 songs - 9 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 333 likes - 164 songs - 9 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -115,8 +115,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFSiPLEmRWHlV.md) - [plain]
 | 105 | [Untold Business](https://open.spotify.com/track/6t0kYXM5ng8Pc4twDZjHoF) | [Mark Knight](https://open.spotify.com/artist/3h11MHQeCrcsUgRRijI1zL), [Gene Farris](https://open.spotify.com/artist/49qOEODA3n8HiVUY4uwJbU), [Jafunk](https://open.spotify.com/artist/5KtUig38eqxK2rOtHZnz0k) | [Untold Business](https://open.spotify.com/album/186HTycU1jAk9PociChcpO) | 4:00 |
 | 106 | [Passion \- Tantrum Desire Remix](https://open.spotify.com/track/2v88kuFdMAZofeB3Wo1DLX) | [The Prototypes](https://open.spotify.com/artist/7F6nxkPQrlh4qWDetjgnpX), [Tantrum Desire](https://open.spotify.com/artist/7HBMCyflAmijk08T1si9wS) | [Ten Thousand Feet & Rising \(The Remixes\)](https://open.spotify.com/album/7kp17InWsncD5sl6B7yakM) | 4:47 |
 | 107 | [Everything We Talked About \(feat\. Clementine Douglas\)](https://open.spotify.com/track/6wFqs3zRpqBVRdzzQX35xX) | [Tommy Farrow](https://open.spotify.com/artist/48PJbNNOaXy5gbHGHlar5T), [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6) | [Everything We Talked About \(feat\. Clementine Douglas\)](https://open.spotify.com/album/6uQ4y0kpKhtBkoX9ySR1OG) | 3:41 |
-| 108 | [Heat Of The Sun](https://open.spotify.com/track/0MpdQSs4jWNIbBhJi2w7Pp) | [OTR](https://open.spotify.com/artist/0oeUdHJ3cy1oveb8WguJJt), [JONES](https://open.spotify.com/artist/6Mn5HNY6bJSqK31cRa0uiv) | [Be Quiet, They're Listening](https://open.spotify.com/album/0EIbZV49z7ETAM1Y2g6PrJ) | 2:45 |
-| 109 | [Butterflies](https://open.spotify.com/track/5Rt6sNo8sARFYCUQSgflPm) | [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6) | [Trust EP](https://open.spotify.com/album/2xKS6ZzrQvWQ9aE1ykZwZa) | 3:33 |
+| 108 | [Butterflies](https://open.spotify.com/track/5Rt6sNo8sARFYCUQSgflPm) | [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6) | [Trust EP](https://open.spotify.com/album/2xKS6ZzrQvWQ9aE1ykZwZa) | 3:33 |
+| 109 | [Heat Of The Sun](https://open.spotify.com/track/0MpdQSs4jWNIbBhJi2w7Pp) | [OTR](https://open.spotify.com/artist/0oeUdHJ3cy1oveb8WguJJt), [JONES](https://open.spotify.com/artist/6Mn5HNY6bJSqK31cRa0uiv) | [Be Quiet, They're Listening](https://open.spotify.com/album/0EIbZV49z7ETAM1Y2g6PrJ) | 2:45 |
 | 110 | [Free Again](https://open.spotify.com/track/5n66lPIb8QuuIwRJlVjGgV) | [DJ Zinc](https://open.spotify.com/artist/1cwlYsgHBYvLzT4C24AliQ) | [Free Again](https://open.spotify.com/album/4ZGNAnIunLi6EMWMUlYpZA) | 2:25 |
 | 111 | [Starting Fires](https://open.spotify.com/track/6LnahsMwgdkqLuuVlTVvgV) | [Naomi Sharon](https://open.spotify.com/artist/27WVFBOddxovimxMmBN4fb) | [No Sleep In Paradise](https://open.spotify.com/album/1P85Y6niCUJ0ZQyIoRMaHg) | 3:52 |
 | 112 | [Best Behaviour \(feat\. Clementine Douglas\)](https://open.spotify.com/track/1nFO8tDFnEuoQ8HpVjqHgl) | [Majid Jordan](https://open.spotify.com/artist/4HzKw8XcD0piJmDrrPRCYk), [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6) | [Two Roads](https://open.spotify.com/album/0Vc48CANIrBcl0VBDy1TTX) | 4:07 |
@@ -147,8 +147,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFSiPLEmRWHlV.md) - [plain]
 | 137 | [Tell Me Where](https://open.spotify.com/track/338rDlKC6cSQ1hT3scDyrK) | [El Train](https://open.spotify.com/artist/5q4pPTzefHs5kUuBSQSHbJ) | [Puzzles](https://open.spotify.com/album/2tRCZOp6egFlp7ZINBNuaW) | 3:55 |
 | 138 | [Faith In You](https://open.spotify.com/track/0LAcW6CIofoZO6s7mL9ziT) | [Silque](https://open.spotify.com/artist/78KwNsjhjWzZYejeBTtsNW) | [Faith In You & It Ain’t Over](https://open.spotify.com/album/3erx7l9SWRzrMlh9GVBGr9) | 3:12 |
 | 139 | [I Want To Feel](https://open.spotify.com/track/0Um0sGHLnktSqGcyKW5PNJ) | [OTR](https://open.spotify.com/artist/0oeUdHJ3cy1oveb8WguJJt) | [Be Quiet, They're Listening](https://open.spotify.com/album/0EIbZV49z7ETAM1Y2g6PrJ) | 3:32 |
-| 140 | [When the Night Is Over](https://open.spotify.com/track/3u5JhMHnFrkNlROhDYgqSP) | [Kudu Blue](https://open.spotify.com/artist/2kYJ8VmL78aetgtGxQV0Z4) | [Are You With Me?](https://open.spotify.com/album/2Yv55gk5Sa144UCTfDthtf) | 3:37 |
-| 141 | [Pressure](https://open.spotify.com/track/2IEO1XZakHd0SmKI1uoiSR) | [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6) | [Trust EP](https://open.spotify.com/album/2xKS6ZzrQvWQ9aE1ykZwZa) | 3:42 |
+| 140 | [Pressure](https://open.spotify.com/track/2IEO1XZakHd0SmKI1uoiSR) | [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6) | [Trust EP](https://open.spotify.com/album/2xKS6ZzrQvWQ9aE1ykZwZa) | 3:42 |
+| 141 | [When the Night Is Over](https://open.spotify.com/track/3u5JhMHnFrkNlROhDYgqSP) | [Kudu Blue](https://open.spotify.com/artist/2kYJ8VmL78aetgtGxQV0Z4) | [Are You With Me?](https://open.spotify.com/album/2Yv55gk5Sa144UCTfDthtf) | 3:37 |
 | 142 | [Hold On](https://open.spotify.com/track/1Bj286OtRqZeE87Y4JHS2U) | [Hollaphonic](https://open.spotify.com/artist/5MOWxZWdW3Hi4IPyyRrRTi) | [Hold On](https://open.spotify.com/album/03t57S3XQ8hJEOvlcqxbry) | 2:54 |
 | 143 | [Are You With Me?](https://open.spotify.com/track/1EjxFbCPnKL84gXL2CGTRv) | [Kudu Blue](https://open.spotify.com/artist/2kYJ8VmL78aetgtGxQV0Z4) | [Are You With Me?](https://open.spotify.com/album/2Yv55gk5Sa144UCTfDthtf) | 3:45 |
 | 144 | [Heaven\-I](https://open.spotify.com/track/5ynjLKhFbyI9qnx7UWlkBl) | [Courage](https://open.spotify.com/artist/1kGMaFXRovFOZJqxbVdnHq) | [Music For Waltzers](https://open.spotify.com/album/3heoA7WTbjIXnibKVDLLMS) | 3:17 |
@@ -173,4 +173,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFSiPLEmRWHlV.md) - [plain]
 | 163 | [Falling](https://open.spotify.com/track/7i95fZDQo6DIIMpbI3YxV5) | [Mandyngo](https://open.spotify.com/artist/7GPVVWlYgHMHha6F86wfxQ), [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6) | [Falling](https://open.spotify.com/album/7L29duYYvRaVbGg2oBidYV) | 7:13 |
 | 164 | [Something To Hold On To](https://open.spotify.com/track/399skmHomnkN8OjT5LkksR) | [Novacloud](https://open.spotify.com/artist/1DQ2eWExbkRIVws95wkAoQ) | [Something To Hold On To](https://open.spotify.com/album/1eZhQKJiyepf5SXl1s6Dxq) | 3:02 |
 
-Snapshot ID: `AckqxAAAAABTeKMwpzjvRDviGCTdUwJR`
+Snapshot ID: `Ack0YAAAAADEK8x7T83PTXISBqz2q9ZY`

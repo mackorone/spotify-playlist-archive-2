@@ -81,8 +81,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBM3EPpwQw4z.md) - [plain]
 | 71 | [Make Your Move](https://open.spotify.com/track/5e4R55vfc66MwriJSN9cDA) | [Gabe Ruth](https://open.spotify.com/artist/0evGXiUWevQ66dh3cJbK2P), [Rosie Kate](https://open.spotify.com/artist/0xrLQlrBpNDgPr0DrBmpxg) | [Make Your Move](https://open.spotify.com/album/60Pguyahz1pUacVjDmXZsV) | 2:20 |
 | 72 | [Come Thru](https://open.spotify.com/track/0hn8lFibQnnruBtfjOTmTO) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Alter EP](https://open.spotify.com/album/1cNtoofX8TnCb3ExzRg86J) | 3:17 |
 | 73 | [Giver](https://open.spotify.com/track/0bT1k41qDD0fQUhlziToXT) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3), [Dena Amy](https://open.spotify.com/artist/6A1M7uYGABvWsuIPrMaGLM) | [Giver](https://open.spotify.com/album/01cbm7RUoB7Xs9A4lrzPyd) | 3:35 |
-| 74 | [Wash Wash Wash](https://open.spotify.com/track/5v45vvdQy7AKVSRXegwNWD) | [Diver City](https://open.spotify.com/artist/7tlC25wkoaK9cCpTF6Ex8k) | [Welcome to Diver City](https://open.spotify.com/album/60gI1kcOLfTGBUBftJXnfJ) | 2:25 |
-| 75 | [Set The Sun \- Klaas Remix](https://open.spotify.com/track/5n9pjbHRNZKWUyfBkyvIko) | [Attack Attack!](https://open.spotify.com/artist/1FcRUsTmnEQfVCH5OIKSpb) | [Nervous Nitelife: Electro Sweat 2](https://open.spotify.com/album/6pqcdSEa9sWFr7DHC42ctN) | 4:25 |
+| 74 | [Set The Sun \- Klaas Remix](https://open.spotify.com/track/5n9pjbHRNZKWUyfBkyvIko) | [Attack Attack!](https://open.spotify.com/artist/1FcRUsTmnEQfVCH5OIKSpb) | [Nervous Nitelife: Electro Sweat 2](https://open.spotify.com/album/6pqcdSEa9sWFr7DHC42ctN) | 4:25 |
+| 75 | [Wash Wash Wash](https://open.spotify.com/track/5v45vvdQy7AKVSRXegwNWD) | [Diver City](https://open.spotify.com/artist/7tlC25wkoaK9cCpTF6Ex8k) | [Welcome to Diver City](https://open.spotify.com/album/60gI1kcOLfTGBUBftJXnfJ) | 2:25 |
 | 76 | [Love is Love \(Rainbow Family\)](https://open.spotify.com/track/5pCCM63CTua6J8PszAZdyZ) | [Diver City](https://open.spotify.com/artist/7tlC25wkoaK9cCpTF6Ex8k) | [Dance Silly](https://open.spotify.com/album/2tAzTmRwDTTbaLUoO6A6Js) | 2:24 |
 | 77 | [Cherry](https://open.spotify.com/track/0ogVsVpcHhUqFW9fnjVXub) | [Wongo](https://open.spotify.com/artist/7yx47vjNgvQXPtHis6Hi91), [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Cherry](https://open.spotify.com/album/09ItbJ3SPHMP35arQ3LWpA) | 3:00 |
 | 78 | [Best Believe](https://open.spotify.com/track/4mt55zXhF2IyLbVhvsOLAb) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Best Believe](https://open.spotify.com/album/2dm5OZS7bL1YCrX2lJZz0H) | 2:59 |
@@ -124,4 +124,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBM3EPpwQw4z.md) - [plain]
 | 114 | [For Myself](https://open.spotify.com/track/7pZVOPDehm7pTj9LFsOH9s) | [Jjoska](https://open.spotify.com/artist/30jtQ4tZS8uBg285avUmBb) | [For Myself](https://open.spotify.com/album/1UA45mIsnhI4y021tUbhnw) | 4:50 |
 | 115 | [Bye from Diver City](https://open.spotify.com/track/6Xcqc0mPY3hTysRngiyMd1) | [Diver City](https://open.spotify.com/artist/7tlC25wkoaK9cCpTF6Ex8k) | [Dance Silly](https://open.spotify.com/album/2tAzTmRwDTTbaLUoO6A6Js) | 0:13 |
 
-Snapshot ID: `Ackq4gAAAAACfaPvRRwkSBmMINpTIMu+`
+Snapshot ID: `Ack0fgAAAAA8qHXFtzxbXL1P0HtHf76q`

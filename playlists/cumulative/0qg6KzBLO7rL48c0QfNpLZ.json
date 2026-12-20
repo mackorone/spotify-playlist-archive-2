@@ -13458,7 +13458,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 113124,
       "name": "For The Love",
       "url": "https://open.spotify.com/track/4MT32SxoNqnPQvJl5rvFlT"
@@ -15835,6 +15835,24 @@
     },
     {
       "album": {
+        "name": "Heaven On The Dance Floor",
+        "url": "https://open.spotify.com/album/3bLnt9y1G7qEfUqd79vGfx"
+      },
+      "artists": [
+        {
+          "name": "Michael Gilas",
+          "url": "https://open.spotify.com/artist/412oFoFK213H1r4PBmz9Bn"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232655,
+      "name": "Heaven On The Dance Floor",
+      "url": "https://open.spotify.com/track/6jr5W4k0Pf1czHARKA7jvm"
+    },
+    {
+      "album": {
         "name": "Her Eyes",
         "url": "https://open.spotify.com/album/0S1R1lBQWa3G7Icz5Mvh3c"
       },
@@ -17192,7 +17210,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 201386,
       "name": "Hopes Up",
       "url": "https://open.spotify.com/track/04X5sHZzvFu452uh8v1Hjf"
@@ -26956,7 +26974,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 207646,
       "name": "No One is Alone",
       "url": "https://open.spotify.com/track/0CHOTeQnN4nPEbWrTRoCCo"
@@ -27736,7 +27754,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 217482,
       "name": "O Come, O Come Emmanuel",
       "url": "https://open.spotify.com/track/2btw8X2TslakE64D6s3QJ3"
@@ -29060,7 +29078,7 @@
       ],
       "date_added": "2024-01-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 148800,
       "name": "Out In The Rain",
       "url": "https://open.spotify.com/track/5csgts2ipHmBYjxWd4nTMo"
@@ -41930,7 +41948,7 @@
       ],
       "date_added": "2024-01-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 118956,
       "name": "When We Were Still Alive",
       "url": "https://open.spotify.com/track/3GPpcpOtmES1Diskvswhnr"
@@ -41978,6 +41996,36 @@
       "duration_ms": 114230,
       "name": "When You Fall",
       "url": "https://open.spotify.com/track/4cCs9UQTSlSmBS3CQz0kTm"
+    },
+    {
+      "album": {
+        "name": "Whenever, Wherever",
+        "url": "https://open.spotify.com/album/62M7PrXQMYJhuyQaECP5c5"
+      },
+      "artists": [
+        {
+          "name": "MARSTEREON",
+          "url": "https://open.spotify.com/artist/7jEVO7yGtLTH2UsMcuA8Ap"
+        },
+        {
+          "name": "Sup I'm Bianca",
+          "url": "https://open.spotify.com/artist/1RyTw0arFCyOJYG5SKNo8o"
+        },
+        {
+          "name": "Harddope",
+          "url": "https://open.spotify.com/artist/0wfl4Df1okXQp1cCxkHo6E"
+        },
+        {
+          "name": "Afro Queen",
+          "url": "https://open.spotify.com/artist/0iQaClnw8ysyL24QKIeFuT"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134369,
+      "name": "Whenever, Wherever",
+      "url": "https://open.spotify.com/track/3ih3CUzVxgFzhl8s4Sl3sN"
     },
     {
       "album": {

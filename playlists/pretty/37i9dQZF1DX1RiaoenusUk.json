@@ -1,6 +1,6 @@
 {
   "description": "M\u00fasica groovera, for the true Funk Soldiers!",
-  "num_followers": 35828,
+  "num_followers": 35838,
   "original_name": "Nota Funk",
   "owner": {
     "name": "Spotify",
@@ -291,22 +291,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "BA\u00d1O MAR\u00cdA (En Vivo - Buenos Aires)",
-        "url": "https://open.spotify.com/album/6rvic8QKIwa5ywIXzKtJ69"
-      },
-      "artists": [
-        {
-          "name": "CA7RIEL & Paco Amoroso",
-          "url": "https://open.spotify.com/artist/6I8TDGeUmmLom8auKPzMdX"
-        }
-      ],
-      "duration_ms": 206107,
-      "name": "BAD BITCH - En Vivo - Buenos Aires",
-      "url": "https://open.spotify.com/track/5HtAqnaTQBrX43aclqXrLw"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "tamagochi",
         "url": "https://open.spotify.com/album/6ww0tfSZNb8FM1MVHwoEwh"
       },
@@ -323,6 +307,22 @@
       "duration_ms": 335112,
       "name": "never 2 much 4 evrybody",
       "url": "https://open.spotify.com/track/4BWWoNE1kmgQkELGvklQ22"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "BA\u00d1O MAR\u00cdA (En Vivo - Buenos Aires)",
+        "url": "https://open.spotify.com/album/6rvic8QKIwa5ywIXzKtJ69"
+      },
+      "artists": [
+        {
+          "name": "CA7RIEL & Paco Amoroso",
+          "url": "https://open.spotify.com/artist/6I8TDGeUmmLom8auKPzMdX"
+        }
+      ],
+      "duration_ms": 206107,
+      "name": "BAD BITCH - En Vivo - Buenos Aires",
+      "url": "https://open.spotify.com/track/5HtAqnaTQBrX43aclqXrLw"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -391,22 +391,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Fe",
-        "url": "https://open.spotify.com/album/5vk3olvzG9kcELAZ1i8Pym"
-      },
-      "artists": [
-        {
-          "name": "Mamma Soul",
-          "url": "https://open.spotify.com/artist/6v6v20hL82eZfIRpGeocjj"
-        }
-      ],
-      "duration_ms": 194466,
-      "name": "Eternamente",
-      "url": "https://open.spotify.com/track/4jSbJmZXOmLKLz2nkG3oup"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "La Semilla",
         "url": "https://open.spotify.com/album/5KB8vJGorzz68q7Ei2xZyk"
       },
@@ -419,6 +403,22 @@
       "duration_ms": 203557,
       "name": "Solo Quiero (funk)",
       "url": "https://open.spotify.com/track/3PJ99tQgPE8ORNxs7DqniW"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "Fe",
+        "url": "https://open.spotify.com/album/5vk3olvzG9kcELAZ1i8Pym"
+      },
+      "artists": [
+        {
+          "name": "Mamma Soul",
+          "url": "https://open.spotify.com/artist/6v6v20hL82eZfIRpGeocjj"
+        }
+      ],
+      "duration_ms": 194466,
+      "name": "Eternamente",
+      "url": "https://open.spotify.com/track/4jSbJmZXOmLKLz2nkG3oup"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -535,26 +535,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "La Iguana en el Jard\u00edn",
-        "url": "https://open.spotify.com/album/2UVA2n1nfEu6Xemet5VwjH"
-      },
-      "artists": [
-        {
-          "name": "Claudio Taddei",
-          "url": "https://open.spotify.com/artist/7nn8SAjbKT0CMqRyRhMpAh"
-        },
-        {
-          "name": "Ruben Rada",
-          "url": "https://open.spotify.com/artist/5AfGpwSbYKelc5nJjUVRmb"
-        }
-      ],
-      "duration_ms": 184111,
-      "name": "Estoy Contento, Nena",
-      "url": "https://open.spotify.com/track/3nN9r5nOaA16ev82clDomt"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "flaitelegante",
         "url": "https://open.spotify.com/album/4rR775JAUeEFFaVIpRRZRO"
       },
@@ -571,6 +551,26 @@
       "duration_ms": 225000,
       "name": "flaitelegante",
       "url": "https://open.spotify.com/track/2tO7o50o83GmCf8mDaKziP"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "La Iguana en el Jard\u00edn",
+        "url": "https://open.spotify.com/album/2UVA2n1nfEu6Xemet5VwjH"
+      },
+      "artists": [
+        {
+          "name": "Claudio Taddei",
+          "url": "https://open.spotify.com/artist/7nn8SAjbKT0CMqRyRhMpAh"
+        },
+        {
+          "name": "Ruben Rada",
+          "url": "https://open.spotify.com/artist/5AfGpwSbYKelc5nJjUVRmb"
+        }
+      ],
+      "duration_ms": 184111,
+      "name": "Estoy Contento, Nena",
+      "url": "https://open.spotify.com/track/3nN9r5nOaA16ev82clDomt"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -679,22 +679,18 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "D\u00cdA 3",
-        "url": "https://open.spotify.com/album/10pLIYumFEMuL69sxaFQcJ"
+        "name": "Sinestesia",
+        "url": "https://open.spotify.com/album/7nV7O5zQXQeCCFRLyXI5JT"
       },
       "artists": [
         {
-          "name": "Dante Spinetta",
-          "url": "https://open.spotify.com/artist/4Dcz7srpGyeBFxFpQTxlvC"
-        },
-        {
-          "name": "De La Ghetto",
-          "url": "https://open.spotify.com/artist/3EiLUeyEcA6fbRPSHkG5kb"
+          "name": "Antes de Nacer",
+          "url": "https://open.spotify.com/artist/1TxWs211DxYPxHvI5bNqfo"
         }
       ],
-      "duration_ms": 240561,
-      "name": "Mia Mia",
-      "url": "https://open.spotify.com/track/02SIubR3tBpcxUa3jp4NX7"
+      "duration_ms": 267705,
+      "name": "Sinestesia",
+      "url": "https://open.spotify.com/track/6zpSJygrnJU29m8caIL44a"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -715,18 +711,22 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Sinestesia",
-        "url": "https://open.spotify.com/album/7nV7O5zQXQeCCFRLyXI5JT"
+        "name": "D\u00cdA 3",
+        "url": "https://open.spotify.com/album/10pLIYumFEMuL69sxaFQcJ"
       },
       "artists": [
         {
-          "name": "Antes de Nacer",
-          "url": "https://open.spotify.com/artist/1TxWs211DxYPxHvI5bNqfo"
+          "name": "Dante Spinetta",
+          "url": "https://open.spotify.com/artist/4Dcz7srpGyeBFxFpQTxlvC"
+        },
+        {
+          "name": "De La Ghetto",
+          "url": "https://open.spotify.com/artist/3EiLUeyEcA6fbRPSHkG5kb"
         }
       ],
-      "duration_ms": 267705,
-      "name": "Sinestesia",
-      "url": "https://open.spotify.com/track/6zpSJygrnJU29m8caIL44a"
+      "duration_ms": 240561,
+      "name": "Mia Mia",
+      "url": "https://open.spotify.com/track/02SIubR3tBpcxUa3jp4NX7"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -979,18 +979,22 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Starlight",
-        "url": "https://open.spotify.com/album/1Tx0nvD2lCBrjgWvBJ2IXB"
+        "name": "Afromama Jams",
+        "url": "https://open.spotify.com/album/5eLwYeM4bFzNhPiIPC4FiC"
       },
       "artists": [
         {
-          "name": "Dante Spinetta",
-          "url": "https://open.spotify.com/artist/4Dcz7srpGyeBFxFpQTxlvC"
+          "name": "Afromama",
+          "url": "https://open.spotify.com/artist/7jSATcOaLux4k5T2TTc2tN"
+        },
+        {
+          "name": "Low97",
+          "url": "https://open.spotify.com/artist/2y0suU2ggVXoogAbliPZD7"
         }
       ],
-      "duration_ms": 229113,
-      "name": "Starlight",
-      "url": "https://open.spotify.com/track/6QRzoZsudSIAA0vwZSrqe7"
+      "duration_ms": 183651,
+      "name": "Afromama Jams",
+      "url": "https://open.spotify.com/track/1tf8i6ceZQkUSi5LhNXG2q"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -1031,22 +1035,18 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Afromama Jams",
-        "url": "https://open.spotify.com/album/5eLwYeM4bFzNhPiIPC4FiC"
+        "name": "Starlight",
+        "url": "https://open.spotify.com/album/1Tx0nvD2lCBrjgWvBJ2IXB"
       },
       "artists": [
         {
-          "name": "Afromama",
-          "url": "https://open.spotify.com/artist/7jSATcOaLux4k5T2TTc2tN"
-        },
-        {
-          "name": "Low97",
-          "url": "https://open.spotify.com/artist/2y0suU2ggVXoogAbliPZD7"
+          "name": "Dante Spinetta",
+          "url": "https://open.spotify.com/artist/4Dcz7srpGyeBFxFpQTxlvC"
         }
       ],
-      "duration_ms": 183651,
-      "name": "Afromama Jams",
-      "url": "https://open.spotify.com/track/1tf8i6ceZQkUSi5LhNXG2q"
+      "duration_ms": 229113,
+      "name": "Starlight",
+      "url": "https://open.spotify.com/track/6QRzoZsudSIAA0vwZSrqe7"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -1243,22 +1243,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Ac\u00e9rcame a Tu Piel",
-        "url": "https://open.spotify.com/album/1C2qwptH5EQFTo8jwiDq4o"
-      },
-      "artists": [
-        {
-          "name": "Santiago Soul",
-          "url": "https://open.spotify.com/artist/0DmhysmjwL1OymWMDEEXl9"
-        }
-      ],
-      "duration_ms": 248832,
-      "name": "Ac\u00e9rcame a Tu Piel",
-      "url": "https://open.spotify.com/track/37iJ5FeoZwPSw5RadQWbwv"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "Sobrado",
         "url": "https://open.spotify.com/album/1FOA8jYE6xy7EoezghqF6a"
       },
@@ -1271,6 +1255,22 @@
       "duration_ms": 163250,
       "name": "Sobrado",
       "url": "https://open.spotify.com/track/6ZIyRHUA5KUoSGq4UrttIb"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "Ac\u00e9rcame a Tu Piel",
+        "url": "https://open.spotify.com/album/1C2qwptH5EQFTo8jwiDq4o"
+      },
+      "artists": [
+        {
+          "name": "Santiago Soul",
+          "url": "https://open.spotify.com/artist/0DmhysmjwL1OymWMDEEXl9"
+        }
+      ],
+      "duration_ms": 248832,
+      "name": "Ac\u00e9rcame a Tu Piel",
+      "url": "https://open.spotify.com/track/37iJ5FeoZwPSw5RadQWbwv"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -1295,6 +1295,22 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
+        "name": "Ando Buscando",
+        "url": "https://open.spotify.com/album/2tVhz3vgd1Ic2PpTH10SU1"
+      },
+      "artists": [
+        {
+          "name": "Flor Lovaglio",
+          "url": "https://open.spotify.com/artist/3ZeKtTdfEsMQX1SlnK5BWU"
+        }
+      ],
+      "duration_ms": 206142,
+      "name": "Ando Buscando",
+      "url": "https://open.spotify.com/track/7nBwBoDKXzHVKwfmR4fiFk"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
         "name": "Volverte a Ver",
         "url": "https://open.spotify.com/album/0vryHuywlY0re96fmjap4c"
       },
@@ -1315,22 +1331,6 @@
       "duration_ms": 173112,
       "name": "Volverte a Ver",
       "url": "https://open.spotify.com/track/5eFwMCx6eYjMxMKIv0wYXL"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
-        "name": "Ando Buscando",
-        "url": "https://open.spotify.com/album/2tVhz3vgd1Ic2PpTH10SU1"
-      },
-      "artists": [
-        {
-          "name": "Flor Lovaglio",
-          "url": "https://open.spotify.com/artist/3ZeKtTdfEsMQX1SlnK5BWU"
-        }
-      ],
-      "duration_ms": 206142,
-      "name": "Ando Buscando",
-      "url": "https://open.spotify.com/track/7nBwBoDKXzHVKwfmR4fiFk"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -1511,22 +1511,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Super 8",
-        "url": "https://open.spotify.com/album/6BRH0cYxNgjKLy9kronvWw"
-      },
-      "artists": [
-        {
-          "name": "Goro Wins",
-          "url": "https://open.spotify.com/artist/4udKE6AUVjem2QFCLZjXoG"
-        }
-      ],
-      "duration_ms": 270706,
-      "name": "Traffic (Groovin' de bondi)",
-      "url": "https://open.spotify.com/track/3aMjSLWrgzlBsfHNXpNCSP"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "Crisis",
         "url": "https://open.spotify.com/album/4vux7VUf8tpFUNa1dcHgRU"
       },
@@ -1539,6 +1523,22 @@
       "duration_ms": 131315,
       "name": "Droga",
       "url": "https://open.spotify.com/track/5Ocq5x5VfdKk6C5IXAsooi"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "Super 8",
+        "url": "https://open.spotify.com/album/6BRH0cYxNgjKLy9kronvWw"
+      },
+      "artists": [
+        {
+          "name": "Goro Wins",
+          "url": "https://open.spotify.com/artist/4udKE6AUVjem2QFCLZjXoG"
+        }
+      ],
+      "duration_ms": 270706,
+      "name": "Traffic (Groovin' de bondi)",
+      "url": "https://open.spotify.com/track/3aMjSLWrgzlBsfHNXpNCSP"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -1599,22 +1599,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Que Me Pasa",
-        "url": "https://open.spotify.com/album/36Yq1giRnYqaPbscTc49HX"
-      },
-      "artists": [
-        {
-          "name": "Ale Zurita",
-          "url": "https://open.spotify.com/artist/10kKK9vhtKk2vyeizLcNZq"
-        }
-      ],
-      "duration_ms": 184421,
-      "name": "Que Me Pasa",
-      "url": "https://open.spotify.com/track/0BvV03WShjAUdRJHkL33u2"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "Crisis",
         "url": "https://open.spotify.com/album/4vux7VUf8tpFUNa1dcHgRU"
       },
@@ -1627,6 +1611,22 @@
       "duration_ms": 161379,
       "name": "Sujeto a Espacio",
       "url": "https://open.spotify.com/track/1Q6cCRmlEmgqSEwdBsfbFb"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "Que Me Pasa",
+        "url": "https://open.spotify.com/album/36Yq1giRnYqaPbscTc49HX"
+      },
+      "artists": [
+        {
+          "name": "Ale Zurita",
+          "url": "https://open.spotify.com/artist/10kKK9vhtKk2vyeizLcNZq"
+        }
+      ],
+      "duration_ms": 184421,
+      "name": "Que Me Pasa",
+      "url": "https://open.spotify.com/track/0BvV03WShjAUdRJHkL33u2"
     },
     {
       "added_at": "2026-10-23 03:00:47",

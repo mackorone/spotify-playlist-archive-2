@@ -2374,10 +2374,28 @@
       ],
       "date_added": "2022-01-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 196813,
       "name": "Streets of Philadelphia - Single Edit",
       "url": "https://open.spotify.com/track/3fbnbn6A5O5RNb08tlUEgd"
+    },
+    {
+      "album": {
+        "name": "The Essential Bruce Springsteen",
+        "url": "https://open.spotify.com/album/0CR8Q3InJ651Wke81ihesx"
+      },
+      "artists": [
+        {
+          "name": "Bruce Springsteen",
+          "url": "https://open.spotify.com/artist/3eqjTLE0HfPfh78zjh6TqT"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197360,
+      "name": "Streets of Philadelphia - Single Edit",
+      "url": "https://open.spotify.com/track/2DPMECcSj0utOP1VLBU7sF"
     },
     {
       "album": {

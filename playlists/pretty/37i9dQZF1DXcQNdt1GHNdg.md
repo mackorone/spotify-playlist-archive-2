@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcQNdt1GHNdg.md) - [plain]
 
 > Pump up your adrenaline with Cheema Y & more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 244,888 likes - 50 songs - 2 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 244,948 likes - 50 songs - 2 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcQNdt1GHNdg.md) - [plain]
 | 6 | [Balenci](https://open.spotify.com/track/3nKO2BajBQ1wNJd5f2eJhw) | [Shubh](https://open.spotify.com/artist/5r3wPya2PpeTTsXsGhQU8O) | [Balenci](https://open.spotify.com/album/298UXj0QGtqX9UWZh0ejXP) | 3:02 |
 | 7 | [Power](https://open.spotify.com/track/1nXmrffPHGGzfX72uh9Xph) | [Himmat Sandhu](https://open.spotify.com/artist/3wsrcGXTRAukQgXrUHJMwC), [Kahlon](https://open.spotify.com/artist/6rHyVOJFRsLEOo1aOd2zQG), [Preet Hundal](https://open.spotify.com/artist/3jbXizgjZpi8FZ9g28wb1c) | [Show Stopper](https://open.spotify.com/album/5A7vYffYcNao10TPBXvLn8) | 3:08 |
 | 8 | [Devil](https://open.spotify.com/track/6rGOy7dWFadX9gZIxvC3fM) | [Diljit Dosanjh](https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR), [Intense](https://open.spotify.com/artist/0OS0NZnK7TGIAWx8MkWNFN), [HIZZY HUNDAL](https://open.spotify.com/artist/24ITAwyfcSHMMJGzAWnKJv) | [I'm an Artist Bro](https://open.spotify.com/album/4ARSnCAzktqCDEKuBUBgdE) | 2:32 |
-| 9 | [Revenge](https://open.spotify.com/track/2fMVdTJBxuw0EfNKLd2n6m) | [Debi Langiana](https://open.spotify.com/artist/5ZpGPiwMAJEibCLwPryDwa), [Jind Universe](https://open.spotify.com/artist/5KmFbbptaZhEtmMibvibUE) | [Revenge](https://open.spotify.com/album/5S6sd16DGtu5zhzGBPvN4P) | 2:56 |
+| 9 | [Revenge](https://open.spotify.com/track/2fMVdTJBxuw0EfNKLd2n6m) | [Debi Langiana](https://open.spotify.com/artist/5ZpGPiwMAJEibCLwPryDwa), [Jind Universe](https://open.spotify.com/artist/7vKYH8wWVLsrou8PsL5oE9) | [Revenge](https://open.spotify.com/album/5S6sd16DGtu5zhzGBPvN4P) | 2:56 |
 | 10 | [Greatest](https://open.spotify.com/track/77mI75scDZpgK0gZ565FNZ) | [Arjan Dhillon](https://open.spotify.com/artist/64DvMieEUCdrYKmEIhDt8G) | [Patandar](https://open.spotify.com/album/7w80tk12K6vKuXC7MriUIh) | 2:58 |
 | 11 | [Refugee](https://open.spotify.com/track/5uHCw6YJdAv3LO8boVPg9p) | [Jordan Sandhu](https://open.spotify.com/artist/3TozxPbDes76aGFdfv7PMv), [Kaptaan](https://open.spotify.com/artist/0F4kRjMBP6NrjpEBEoL0Xb), [ABY](https://open.spotify.com/artist/474lx20917Ts6yKqKc6lF5) | [God’s Favorite](https://open.spotify.com/album/4bHtB4mKSgQxpbiB4UAYxU) | 2:28 |
 | 12 | [Asla](https://open.spotify.com/track/2evIekFZQjJZJSetzjUBgA) | [Watan Sahi](https://open.spotify.com/artist/60AHsnenfij85IExxs2456), [Syphr](https://open.spotify.com/artist/1p0cpaSetvDyBCogumWAXM) | [Asla](https://open.spotify.com/album/48ksAgJxBlNxQhjAb5Im8Z) | 2:06 |

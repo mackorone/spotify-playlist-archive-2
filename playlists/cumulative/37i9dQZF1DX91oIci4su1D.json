@@ -9585,6 +9585,24 @@
     },
     {
       "album": {
+        "name": "Follow My Soul",
+        "url": "https://open.spotify.com/album/6ingJsbxYcVpirJ2LhoK7U"
+      },
+      "artists": [
+        {
+          "name": "Kleinefrigo",
+          "url": "https://open.spotify.com/artist/4Ds8tVensycYF6njpyIupZ"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204759,
+      "name": "Follow My Soul - Radio Mix",
+      "url": "https://open.spotify.com/track/0OVxL7iFNuQEJy6qx2lEnc"
+    },
+    {
+      "album": {
         "name": "Follow The King (David Forbes Remix)",
         "url": "https://open.spotify.com/album/5GTLTbA5XjbR5T8QBDBVpq"
       },
@@ -13670,7 +13688,7 @@
       ],
       "date_added": "2025-02-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 214872,
       "name": "Is It Beautiful? (A State of Trance 2025 TRANSFORMATION Anthem)",
       "url": "https://open.spotify.com/track/0oVnw2HtmZAMQAyUoWx2k1"
@@ -20087,6 +20105,32 @@
     },
     {
       "album": {
+        "name": "Play With The Voice",
+        "url": "https://open.spotify.com/album/5t9h3ZSqTlwEG3FNefU7sU"
+      },
+      "artists": [
+        {
+          "name": "Armin van Buuren",
+          "url": "https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5"
+        },
+        {
+          "name": "AVIRA",
+          "url": "https://open.spotify.com/artist/7rznn3BVOuA5jyPB275jmS"
+        },
+        {
+          "name": "Joe T Vannelli",
+          "url": "https://open.spotify.com/artist/7rOL7gedH7SbjDlMNrXSH6"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190805,
+      "name": "Play With The Voice",
+      "url": "https://open.spotify.com/track/0dvMwdaOawBMoHnDUFoTPI"
+    },
+    {
+      "album": {
         "name": "Playfulness [The Magic]",
         "url": "https://open.spotify.com/album/1uoq2vszzd4NymRD7TbGFW"
       },
@@ -20848,7 +20892,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 191612,
       "name": "Real Feel",
       "url": "https://open.spotify.com/track/3z31mj9aAJAyQugCCfLkz6"

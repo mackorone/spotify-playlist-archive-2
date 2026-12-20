@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayHUgAAAAACtbFq0wUgVWHlxCRPsjioP",
+  "snapshot_id": "ayR3gAAAAACrflViE3BlU4D5fuFKWaHf",
   "tracks": [
     {
       "added_at": null,
@@ -367,18 +367,38 @@
     {
       "added_at": null,
       "album": {
-        "name": "Voices",
-        "url": "https://open.spotify.com/album/5eQftRGnqOO9cp86ULqc8f"
+        "name": "Alexander (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/4znQpOW0WhreuYyRJSLyw0"
       },
       "artists": [
         {
           "name": "Vangelis",
           "url": "https://open.spotify.com/artist/4P70aqttdpJ9vuYFDmf7f6"
+        },
+        {
+          "name": "Maria Bildea",
+          "url": "https://open.spotify.com/artist/1ft7wSsl5xVNOzuIteOqi4"
+        },
+        {
+          "name": "Irina Valentinovna Karpouchina",
+          "url": "https://open.spotify.com/artist/6EFd1h6niaS79UnMV9PlU4"
+        },
+        {
+          "name": "Konstantinos Paliatsaras",
+          "url": "https://open.spotify.com/artist/1pM22HiX08GjuozIH3NOCi"
+        },
+        {
+          "name": "Vanessa-Mae Vanakorn Nicholson",
+          "url": "https://open.spotify.com/artist/5KM9N7qB2m9DD6ZaeJGrFL"
+        },
+        {
+          "name": "Epirus Polyphonic Ensemble",
+          "url": "https://open.spotify.com/artist/3Vw17o3vjrvPvZ20KFwj5v"
         }
       ],
-      "duration_ms": 356626,
-      "name": "Dream in an Open Place",
-      "url": "https://open.spotify.com/track/2Jbdcc1ZSqOBGhLEtoiLuh"
+      "duration_ms": 252293,
+      "name": "Across the Mountains (From \"Alexander\" Soundtrack)",
+      "url": "https://open.spotify.com/track/77AdHF6krPumIKlANWeRsC"
     },
     {
       "added_at": null,
@@ -415,38 +435,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Alexander (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/4znQpOW0WhreuYyRJSLyw0"
+        "name": "Voices",
+        "url": "https://open.spotify.com/album/5eQftRGnqOO9cp86ULqc8f"
       },
       "artists": [
         {
           "name": "Vangelis",
           "url": "https://open.spotify.com/artist/4P70aqttdpJ9vuYFDmf7f6"
-        },
-        {
-          "name": "Maria Bildea",
-          "url": "https://open.spotify.com/artist/1ft7wSsl5xVNOzuIteOqi4"
-        },
-        {
-          "name": "Irina Valentinovna Karpouchina",
-          "url": "https://open.spotify.com/artist/6EFd1h6niaS79UnMV9PlU4"
-        },
-        {
-          "name": "Konstantinos Paliatsaras",
-          "url": "https://open.spotify.com/artist/1pM22HiX08GjuozIH3NOCi"
-        },
-        {
-          "name": "Vanessa-Mae Vanakorn Nicholson",
-          "url": "https://open.spotify.com/artist/5KM9N7qB2m9DD6ZaeJGrFL"
-        },
-        {
-          "name": "Epirus Polyphonic Ensemble",
-          "url": "https://open.spotify.com/artist/3Vw17o3vjrvPvZ20KFwj5v"
         }
       ],
-      "duration_ms": 252293,
-      "name": "Across the Mountains (From \"Alexander\" Soundtrack)",
-      "url": "https://open.spotify.com/track/77AdHF6krPumIKlANWeRsC"
+      "duration_ms": 356626,
+      "name": "Dream in an Open Place",
+      "url": "https://open.spotify.com/track/2Jbdcc1ZSqOBGhLEtoiLuh"
     },
     {
       "added_at": null,
@@ -531,8 +531,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Alexander (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/4znQpOW0WhreuYyRJSLyw0"
+        "name": "Voices",
+        "url": "https://open.spotify.com/album/5eQftRGnqOO9cp86ULqc8f"
       },
       "artists": [
         {
@@ -540,9 +540,9 @@
           "url": "https://open.spotify.com/artist/4P70aqttdpJ9vuYFDmf7f6"
         }
       ],
-      "duration_ms": 239133,
-      "name": "Titans (From \"Alexander\" Soundtrack)",
-      "url": "https://open.spotify.com/track/0VXRPy0D20PsuV35XIiJ1j"
+      "duration_ms": 421293,
+      "name": "Voices",
+      "url": "https://open.spotify.com/track/2pgjiHXeXRTqXxabugZoLD"
     },
     {
       "added_at": null,
@@ -563,8 +563,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Voices",
-        "url": "https://open.spotify.com/album/5eQftRGnqOO9cp86ULqc8f"
+        "name": "Alexander (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/4znQpOW0WhreuYyRJSLyw0"
       },
       "artists": [
         {
@@ -572,9 +572,9 @@
           "url": "https://open.spotify.com/artist/4P70aqttdpJ9vuYFDmf7f6"
         }
       ],
-      "duration_ms": 421293,
-      "name": "Voices",
-      "url": "https://open.spotify.com/track/2pgjiHXeXRTqXxabugZoLD"
+      "duration_ms": 239133,
+      "name": "Titans (From \"Alexander\" Soundtrack)",
+      "url": "https://open.spotify.com/track/0VXRPy0D20PsuV35XIiJ1j"
     },
     {
       "added_at": null,
@@ -723,8 +723,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "El Greco - Original Motion Picture Soundtrack By Vangelis",
-        "url": "https://open.spotify.com/album/4hGJ3SaDnxyOnouNUe9kQi"
+        "name": "Alexander (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/4znQpOW0WhreuYyRJSLyw0"
       },
       "artists": [
         {
@@ -732,9 +732,9 @@
           "url": "https://open.spotify.com/artist/4P70aqttdpJ9vuYFDmf7f6"
         }
       ],
-      "duration_ms": 238360,
-      "name": "El Greco - Part 1",
-      "url": "https://open.spotify.com/track/1QXSIk5n6CJWdFe34uLebP"
+      "duration_ms": 277320,
+      "name": "Eternal Alexander (From \"Alexander\" Soundtrack)",
+      "url": "https://open.spotify.com/track/6DDH5VNbeYP5Z7IpQJSv1H"
     },
     {
       "added_at": null,
@@ -771,8 +771,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Alexander (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/4znQpOW0WhreuYyRJSLyw0"
+        "name": "El Greco - Original Motion Picture Soundtrack By Vangelis",
+        "url": "https://open.spotify.com/album/4hGJ3SaDnxyOnouNUe9kQi"
       },
       "artists": [
         {
@@ -780,9 +780,9 @@
           "url": "https://open.spotify.com/artist/4P70aqttdpJ9vuYFDmf7f6"
         }
       ],
-      "duration_ms": 277320,
-      "name": "Eternal Alexander (From \"Alexander\" Soundtrack)",
-      "url": "https://open.spotify.com/track/6DDH5VNbeYP5Z7IpQJSv1H"
+      "duration_ms": 238360,
+      "name": "El Greco - Part 1",
+      "url": "https://open.spotify.com/track/1QXSIk5n6CJWdFe34uLebP"
     },
     {
       "added_at": null,

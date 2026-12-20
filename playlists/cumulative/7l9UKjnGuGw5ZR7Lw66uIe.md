@@ -4,13 +4,14 @@
 
 > neler yaşamışım ben ya...
 
-49 songs - 2 hr 21 min
+50 songs - 2 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [Alıştım Zehrine](https://open.spotify.com/track/0QH13vxepuaLmJvBFRwDDD) | [İrem Derici](https://open.spotify.com/artist/5h2jTdwf4p0dM34aBykPzZ) | [Alıştım Zehrine](https://open.spotify.com/album/6xL4FouxMMHxeQjbMJZNn0) | 2:39 | 2023-10-12 |  |
 | [alıştım zehrine](https://open.spotify.com/track/3jkf9V7EeZCXkUiXaklsPO) | [Mert Çodur](https://open.spotify.com/artist/2qc9hUbCzCqU3svfjrs1Tg) | [alıştım zehrine](https://open.spotify.com/album/4xtGQOKRGRTBtKCxA1xJuk) | 2:39 | 2022-07-29 |  |
 | [Amadeyim Emrine](https://open.spotify.com/track/2QfoZEbanUUXZZWQJQmSkn) | [Berkay](https://open.spotify.com/artist/5juVQV1lGuA4o5IrLwpZar) | [Kavi](https://open.spotify.com/album/5HUqAZDTtciZsDmQqlyFst) | 3:15 | 2026-07-16 |  |
+| [Ağlaşırız Beraber](https://open.spotify.com/track/0zM6Vn8Yo0LVMmsxzLRujO) | [Mert Çodur](https://open.spotify.com/artist/2qc9hUbCzCqU3svfjrs1Tg) | [Ağlaşırız Beraber](https://open.spotify.com/album/4s78ttzE1w4rNLZcoQMBfy) | 2:50 | 2026-12-19 |  |
 | [Benim Hatam](https://open.spotify.com/track/46Ebc31kxd3o3FVM2PovWy) | [Gizem](https://open.spotify.com/artist/3igRNd6ybREmpQOjHnWZyU) | [Benim Hatam](https://open.spotify.com/album/2KKKUPW7ouGBxrEjQSuDjQ) | 2:08 | 2024-03-01 |  |
 | [Bilen Varsa](https://open.spotify.com/track/4X7mqQVz8rs6rbbe0iTMiC) | [Mert Çodur](https://open.spotify.com/artist/2qc9hUbCzCqU3svfjrs1Tg) | [Bilen Varsa](https://open.spotify.com/album/1InCVaeeXbDzR3kSLD08VA) | 2:20 | 2026-03-12 |  |
 | [Derin Mevzular](https://open.spotify.com/track/65jBnp5troNslpir74QATL) | [Murat Boz](https://open.spotify.com/artist/53oeVgECSa18dkHBQ9X6Eh) | [Derin Mevzular](https://open.spotify.com/album/0WvQu884CNsdFUNJt067MX) | 2:51 | 2023-06-24 |  |

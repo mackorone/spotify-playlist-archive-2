@@ -1,6 +1,6 @@
 {
   "description": "Instrumental bliss beyond genre classification.",
-  "num_followers": 469624,
+  "num_followers": 469640,
   "original_name": "Genre Glitch",
   "owner": {
     "name": "Spotify",
@@ -559,22 +559,6 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
-        "name": "Exotic Contents / Pulse at the Centre of Being",
-        "url": "https://open.spotify.com/album/0I0azaQfHlf1JEIJuwHF5a"
-      },
-      "artists": [
-        {
-          "name": "Max Cooper",
-          "url": "https://open.spotify.com/artist/0WSSKmoRbxqLf3MnXInQ2J"
-        }
-      ],
-      "duration_ms": 346588,
-      "name": "Exotic Contents",
-      "url": "https://open.spotify.com/track/6svlauimgL7pyT2IciIE6P"
-    },
-    {
-      "added_at": "2026-11-06 06:00:11",
-      "album": {
         "name": "Data Passenger EP",
         "url": "https://open.spotify.com/album/3K4cvowbf3loJkuPneBRia"
       },
@@ -587,6 +571,22 @@
       "duration_ms": 307278,
       "name": "Data Passenger",
       "url": "https://open.spotify.com/track/2L52S4jeIP7AHrb24v0cZv"
+    },
+    {
+      "added_at": "2026-11-06 06:00:11",
+      "album": {
+        "name": "Exotic Contents / Pulse at the Centre of Being",
+        "url": "https://open.spotify.com/album/0I0azaQfHlf1JEIJuwHF5a"
+      },
+      "artists": [
+        {
+          "name": "Max Cooper",
+          "url": "https://open.spotify.com/artist/0WSSKmoRbxqLf3MnXInQ2J"
+        }
+      ],
+      "duration_ms": 346588,
+      "name": "Exotic Contents",
+      "url": "https://open.spotify.com/track/6svlauimgL7pyT2IciIE6P"
     },
     {
       "added_at": "2026-11-06 06:00:11",
@@ -607,22 +607,6 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
-        "name": "Chicago Tapes",
-        "url": "https://open.spotify.com/album/4AUf9uk1r5yCmbQax1DNxN"
-      },
-      "artists": [
-        {
-          "name": "Angelika Niescier",
-          "url": "https://open.spotify.com/artist/0TVVnyWZyFPfyt2fBdsq97"
-        }
-      ],
-      "duration_ms": 671600,
-      "name": "SAMO (bsqt)",
-      "url": "https://open.spotify.com/track/06RMnhprAKdKMW5xvUYOTy"
-    },
-    {
-      "added_at": "2026-11-06 06:00:11",
-      "album": {
         "name": "neo-geo",
         "url": "https://open.spotify.com/album/3u3CvULmcqtcegC62hjV5p"
       },
@@ -635,6 +619,22 @@
       "duration_ms": 111066,
       "name": "neo-geo",
       "url": "https://open.spotify.com/track/5ZvUxYupZi8wRvl9l3WVoO"
+    },
+    {
+      "added_at": "2026-11-06 06:00:11",
+      "album": {
+        "name": "Chicago Tapes",
+        "url": "https://open.spotify.com/album/4AUf9uk1r5yCmbQax1DNxN"
+      },
+      "artists": [
+        {
+          "name": "Angelika Niescier",
+          "url": "https://open.spotify.com/artist/0TVVnyWZyFPfyt2fBdsq97"
+        }
+      ],
+      "duration_ms": 671600,
+      "name": "SAMO (bsqt)",
+      "url": "https://open.spotify.com/track/06RMnhprAKdKMW5xvUYOTy"
     },
     {
       "added_at": "2026-11-06 06:00:11",
@@ -807,22 +807,6 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
-        "name": "Jump & Shuffle (Live at the Hardware Store)",
-        "url": "https://open.spotify.com/album/1uqxjNEEo4BqGcohTJ1uKb"
-      },
-      "artists": [
-        {
-          "name": "Kid Koala",
-          "url": "https://open.spotify.com/artist/2s0438sn0pYL2OuukcFqPN"
-        }
-      ],
-      "duration_ms": 202866,
-      "name": "Jump & Shuffle - Live at the Hardware Store",
-      "url": "https://open.spotify.com/track/2rL3vSTQbqpHnC5poWweIL"
-    },
-    {
-      "added_at": "2026-11-06 06:00:11",
-      "album": {
         "name": "Ingenting Forblir",
         "url": "https://open.spotify.com/album/1898t6IRJVcR5mxx3mfDuJ"
       },
@@ -835,6 +819,22 @@
       "duration_ms": 277140,
       "name": "La barna leve",
       "url": "https://open.spotify.com/track/2DQQe15WZLelM2exoYLC1n"
+    },
+    {
+      "added_at": "2026-11-06 06:00:11",
+      "album": {
+        "name": "Jump & Shuffle (Live at the Hardware Store)",
+        "url": "https://open.spotify.com/album/1uqxjNEEo4BqGcohTJ1uKb"
+      },
+      "artists": [
+        {
+          "name": "Kid Koala",
+          "url": "https://open.spotify.com/artist/2s0438sn0pYL2OuukcFqPN"
+        }
+      ],
+      "duration_ms": 202866,
+      "name": "Jump & Shuffle - Live at the Hardware Store",
+      "url": "https://open.spotify.com/track/2rL3vSTQbqpHnC5poWweIL"
     },
     {
       "added_at": "2026-11-06 06:00:11",
@@ -871,22 +871,18 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
-        "name": "Promises",
-        "url": "https://open.spotify.com/album/7y6QonZa3omz4lgMqLwOON"
+        "name": "Zan",
+        "url": "https://open.spotify.com/album/2eyvj3p4GzodK91J7lPwub"
       },
       "artists": [
         {
-          "name": "Sunareht",
-          "url": "https://open.spotify.com/artist/4E2w3DKsTpmnbxLApe9p5O"
-        },
-        {
-          "name": "Le Dom",
-          "url": "https://open.spotify.com/artist/4XAj4OqOBRYiYqeliUTS8P"
+          "name": "Max Graef",
+          "url": "https://open.spotify.com/artist/4AflEeXdD0VohMzZvOGo55"
         }
       ],
-      "duration_ms": 226118,
-      "name": "Promises",
-      "url": "https://open.spotify.com/track/7jbt4qgjVkr1mdGEjXnPHM"
+      "duration_ms": 285000,
+      "name": "Zan",
+      "url": "https://open.spotify.com/track/1JVboyYVrqt0BBTqoUwvyn"
     }
   ],
   "unique_name": "Genre Glitch",

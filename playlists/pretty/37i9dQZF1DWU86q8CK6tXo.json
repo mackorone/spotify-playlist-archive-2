@@ -1,6 +1,6 @@
 {
   "description": "Listen to women at full volume. Cover: The Womack Sisters",
-  "num_followers": 65569,
+  "num_followers": 65572,
   "original_name": "EQUAL US",
   "owner": {
     "name": "Spotify",
@@ -459,22 +459,6 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
-        "name": "Crucified",
-        "url": "https://open.spotify.com/album/3tIOkJNW020tMZq0zq7D8A"
-      },
-      "artists": [
-        {
-          "name": "Gore.",
-          "url": "https://open.spotify.com/artist/29lirphalEtxlf1f8XlGes"
-        }
-      ],
-      "duration_ms": 190680,
-      "name": "Crucified",
-      "url": "https://open.spotify.com/track/1nXjpHh6L97kyDHsQPhdO1"
-    },
-    {
-      "added_at": "2026-11-08 19:40:25",
-      "album": {
         "name": "Any Place In Time",
         "url": "https://open.spotify.com/album/4QZDDxKkCBKjpuyasd6Kog"
       },
@@ -487,6 +471,22 @@
       "duration_ms": 195143,
       "name": "Any Place In Time",
       "url": "https://open.spotify.com/track/0Y72XLGZnYGDeUfFwXvxCS"
+    },
+    {
+      "added_at": "2026-11-08 19:40:25",
+      "album": {
+        "name": "Crucified",
+        "url": "https://open.spotify.com/album/3tIOkJNW020tMZq0zq7D8A"
+      },
+      "artists": [
+        {
+          "name": "Gore.",
+          "url": "https://open.spotify.com/artist/29lirphalEtxlf1f8XlGes"
+        }
+      ],
+      "duration_ms": 190680,
+      "name": "Crucified",
+      "url": "https://open.spotify.com/track/1nXjpHh6L97kyDHsQPhdO1"
     },
     {
       "added_at": "2026-11-08 19:40:25",
@@ -523,34 +523,22 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
-        "name": "Too Much Of A Good Thing",
-        "url": "https://open.spotify.com/album/72fu5cHbVyHCdTRNO3se9x"
-      },
-      "artists": [
-        {
-          "name": "Ashley Kutcher",
-          "url": "https://open.spotify.com/artist/1Zi1c8sWZTy5rDiN3lAuEj"
-        }
-      ],
-      "duration_ms": 173827,
-      "name": "Too Much Of A Good Thing",
-      "url": "https://open.spotify.com/track/60UGNZlMSAQnNwWVlKS4Ma"
-    },
-    {
-      "added_at": "2026-11-08 19:40:25",
-      "album": {
-        "name": "NO CAP",
-        "url": "https://open.spotify.com/album/73fplZaiXzMcXALbVjAYpN"
+        "name": "NOT DA 2",
+        "url": "https://open.spotify.com/album/3Ntu1axGIlTbDhtAWFIeYi"
       },
       "artists": [
         {
           "name": "KARRAHBOOO",
           "url": "https://open.spotify.com/artist/3vXXs7JjWfPO0YHhDnj4SP"
+        },
+        {
+          "name": "Monaleo",
+          "url": "https://open.spotify.com/artist/2sflbTtCirog5VxD6jPAfb"
         }
       ],
-      "duration_ms": 141120,
-      "name": "NO CAP",
-      "url": "https://open.spotify.com/track/1IMJpWsaVVZ2jq2SjVlr3e"
+      "duration_ms": 156986,
+      "name": "WYO",
+      "url": "https://open.spotify.com/track/7y306i1Fyfzapyo0CbeMRp"
     },
     {
       "added_at": "2026-11-08 19:40:25",
@@ -567,6 +555,22 @@
       "duration_ms": 192200,
       "name": "Shipwrecked",
       "url": "https://open.spotify.com/track/5geDH5qB7P6lT5VJwkcJLa"
+    },
+    {
+      "added_at": "2026-11-08 19:40:25",
+      "album": {
+        "name": "Too Much Of A Good Thing",
+        "url": "https://open.spotify.com/album/72fu5cHbVyHCdTRNO3se9x"
+      },
+      "artists": [
+        {
+          "name": "Ashley Kutcher",
+          "url": "https://open.spotify.com/artist/1Zi1c8sWZTy5rDiN3lAuEj"
+        }
+      ],
+      "duration_ms": 173827,
+      "name": "Too Much Of A Good Thing",
+      "url": "https://open.spotify.com/track/60UGNZlMSAQnNwWVlKS4Ma"
     },
     {
       "added_at": "2026-11-08 19:40:25",
@@ -603,6 +607,22 @@
     {
       "added_at": "2026-11-08 19:40:25",
       "album": {
+        "name": "NO CAP",
+        "url": "https://open.spotify.com/album/73fplZaiXzMcXALbVjAYpN"
+      },
+      "artists": [
+        {
+          "name": "KARRAHBOOO",
+          "url": "https://open.spotify.com/artist/3vXXs7JjWfPO0YHhDnj4SP"
+        }
+      ],
+      "duration_ms": 141120,
+      "name": "NO CAP",
+      "url": "https://open.spotify.com/track/1IMJpWsaVVZ2jq2SjVlr3e"
+    },
+    {
+      "added_at": "2026-11-08 19:40:25",
+      "album": {
         "name": "Lovers",
         "url": "https://open.spotify.com/album/3WilUQCyrwSCmiZ0mLZ9yi"
       },
@@ -615,26 +635,6 @@
       "duration_ms": 262401,
       "name": "Lovers",
       "url": "https://open.spotify.com/track/1RNQC5wa8N94Go2DUcOzvx"
-    },
-    {
-      "added_at": "2026-11-08 19:40:25",
-      "album": {
-        "name": "NOT DA 2",
-        "url": "https://open.spotify.com/album/3Ntu1axGIlTbDhtAWFIeYi"
-      },
-      "artists": [
-        {
-          "name": "KARRAHBOOO",
-          "url": "https://open.spotify.com/artist/3vXXs7JjWfPO0YHhDnj4SP"
-        },
-        {
-          "name": "Monaleo",
-          "url": "https://open.spotify.com/artist/2sflbTtCirog5VxD6jPAfb"
-        }
-      ],
-      "duration_ms": 156986,
-      "name": "WYO",
-      "url": "https://open.spotify.com/track/7y306i1Fyfzapyo0CbeMRp"
     },
     {
       "added_at": "2026-11-08 19:40:25",

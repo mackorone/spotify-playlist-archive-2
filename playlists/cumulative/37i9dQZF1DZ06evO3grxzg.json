@@ -407,6 +407,28 @@
     },
     {
       "album": {
+        "name": "Pop Latino Buen\u00edsimo",
+        "url": "https://open.spotify.com/album/5pq52qRxMcHTYJDDeihwtg"
+      },
+      "artists": [
+        {
+          "name": "Aitana",
+          "url": "https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25"
+        },
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181426,
+      "name": "AQYNE",
+      "url": "https://open.spotify.com/track/1died6rm8iDFQEIdzDvfap"
+    },
+    {
+      "album": {
         "name": "alpha",
         "url": "https://open.spotify.com/album/7itZH9cqWCweOqCGsjWlLx"
       },
@@ -422,7 +444,7 @@
       ],
       "date_added": "2023-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 181426,
       "name": "AQYNE",
       "url": "https://open.spotify.com/track/3dFu4LIz5TqqWRISI7CJj1"
@@ -702,6 +724,24 @@
       "duration_ms": 208133,
       "name": "Chiquita Pero Picosa - Versi\u00f3n Pop",
       "url": "https://open.spotify.com/track/1Y6p6wf7CSisJGw4ijUNTF"
+    },
+    {
+      "album": {
+        "name": "Canciones para Ni\u00f1os",
+        "url": "https://open.spotify.com/album/3ZGpUddvw2c7D4XN6zqk2N"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208133,
+      "name": "Chiquita Pero Picosa - Versi\u00f3n Pop",
+      "url": "https://open.spotify.com/track/5sUkfv8Bhpv82qTmHPrC7X"
     },
     {
       "album": {
@@ -1386,7 +1426,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 197453,
       "name": "Hot Pops",
       "url": "https://open.spotify.com/track/359enltbtv1EJk23y5ZOhv"
@@ -2648,7 +2688,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 199880,
       "name": "Pintando El Amor",
       "url": "https://open.spotify.com/track/4gYGT8ud6atK0SfaEs0uBN"
@@ -3142,7 +3182,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 179720,
       "name": "So Good",
       "url": "https://open.spotify.com/track/5Q92txQVY1xiu5bJwB6nAG"

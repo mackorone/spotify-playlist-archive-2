@@ -4,7 +4,7 @@
 
 > Songs you love right now
 
-748 songs - 1 day 18 hr 4 min
+749 songs - 1 day 18 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -144,6 +144,7 @@
 | [COPYCAT](https://open.spotify.com/track/57aMyrC1ts3HlTSwBk2BIZ) | [Tiffany Day](https://open.spotify.com/artist/5D5Qbe1lf3aMnLsPSzXItu) | [HALO](https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO) | 2:15 | 2026-06-03 | 2026-06-28 |
 | [Cornelia Street \- Live From Paris](https://open.spotify.com/track/3fGnrtrtL1IHSX9t4DKOYf) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | [Cornelia Street \(Live From Paris\)](https://open.spotify.com/album/4CF0YV0iNyfKoDt9jHbGj7) | 4:56 | 2025-05-21 | 2025-05-25 |
 | [Cowgirl \(feat\. Lourdiz\)](https://open.spotify.com/track/4HTorCbFoJGyiQAbkvCW4E) | [Nicki Minaj](https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh), [Lourdiz](https://open.spotify.com/artist/54nb7VPvMgQEW6pC9Mz0an) | [Pink Friday 2 \(Gag City PLUTO Edition\)](https://open.spotify.com/album/2lbQSK3qnWtWVYwjZiyvbM) | 3:36 | 2024-06-27 | 2025-10-03 |
+| [CRANK](https://open.spotify.com/track/6eqQLOOiqBnrwKQEzXoHll) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [WOR$T GIRL IN AMERICA](https://open.spotify.com/album/5siV9C6eK0NpAqER2FfCVA) | 2:55 | 2026-12-20 |  |
 | [Cruel](https://open.spotify.com/track/4DXth8wEpuYO2ZyANSE586) | [The Veronicas](https://open.spotify.com/artist/1dIdBZaaHRW2bDTkHNfWln) | [The Veronicas](https://open.spotify.com/album/2zzBNay9x9XyCmk5SzesAD) | 3:43 | 2025-04-13 | 2025-08-02 |
 | [CRUSH](https://open.spotify.com/track/1WUsiRA6CCf6FmFzkt88fa) | [Katy Perry](https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X) | [143](https://open.spotify.com/album/3jxt1S4JtW4uFalBwlfehS) | 2:57 | 2024-09-23 | 2024-10-08 |
 | [CRUSH](https://open.spotify.com/track/3ldc3Y0Oz8FVaXIutOSCaD) | [Katy Perry](https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X) | [1432](https://open.spotify.com/album/5Xd0KCzb0EJtPbUEiyxYVH) | 2:57 | 2025-08-18 | 2026-07-10 |
@@ -238,7 +239,7 @@
 | [Friesenjung](https://open.spotify.com/track/6tAKikIvnoWfUeZrfkopLL) | [Ski Aggu](https://open.spotify.com/artist/6CP5wWvO8oIxedESJNCN4H), [Joost](https://open.spotify.com/artist/6s5ubAp65wXoTZefE01RNR), [Otto Waalkes](https://open.spotify.com/artist/1T6DQ853AlyL47W8a2jC0f) | [Friesenjung](https://open.spotify.com/album/4yavemUxS14K84SLwsHNmn) | 2:26 | 2024-10-04 | 2025-01-24 |
 | [Friesenjung](https://open.spotify.com/track/7b8Z1GU2plJy3aASZTiolF) | [Ski Aggu](https://open.spotify.com/artist/6CP5wWvO8oIxedESJNCN4H), [Joost](https://open.spotify.com/artist/6s5ubAp65wXoTZefE01RNR), [Otto Waalkes](https://open.spotify.com/artist/1T6DQ853AlyL47W8a2jC0f) | [denk mal drüber nach...](https://open.spotify.com/album/2amQje8nzCnpbbjYpTJizx) | 2:26 | 2026-01-20 | 2026-01-24 |
 | [Fuck Mon Ordinateur](https://open.spotify.com/track/4Hw4Jzjb66b6IIkHxtqeuk) | [Ninajirachi](https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR), [Cannelle](https://open.spotify.com/artist/0wBhtCF5VHSgXPGm7xfDtg) | [I Love My Computer, All My Friends Are Inside It](https://open.spotify.com/album/1RF4uWLsRDErOvBNwXTn87) | 3:05 | 2026-11-28 |  |
-| [Fuck My Computer](https://open.spotify.com/track/5ZbztTcvj6QWWbeYsL4GTa) | [Ninajirachi](https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR) | [I Love My Computer](https://open.spotify.com/album/77CZUF57sYqgtznUe3OikQ) | 3:10 | 2026-01-17 |  |
+| [Fuck My Computer](https://open.spotify.com/track/5ZbztTcvj6QWWbeYsL4GTa) | [Ninajirachi](https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR) | [I Love My Computer](https://open.spotify.com/album/77CZUF57sYqgtznUe3OikQ) | 3:10 | 2026-01-17 | 2026-12-20 |
 | [Fuck My Computer \- Frost Children Remix](https://open.spotify.com/track/02Z1gFFXkh7Uj9bjCcXdGw) | [Ninajirachi](https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR), [Frost Children](https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag) | [I Love My Computer, All My Friends Are Inside It](https://open.spotify.com/album/1RF4uWLsRDErOvBNwXTn87) | 3:17 | 2026-11-28 |  |
 | [Funeral](https://open.spotify.com/track/4GvdsVns332wQ3JsWAg2OV) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [Stranger in the Alps \(Deluxe Edition\)](https://open.spotify.com/album/5rcJ5xCMYYLCgGilFDKRZl) | 3:52 | 2024-09-07 | 2024-10-23 |
 | [G.U.Y.](https://open.spotify.com/track/4rYLpaNFzt6pkQnrCvVHUw) | [Lady Gaga](https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms) | [ARTPOP](https://open.spotify.com/album/2eRJUtI7nXrQ5uYQ7tzTo9) | 3:52 | 2024-10-25 | 2024-11-01 |

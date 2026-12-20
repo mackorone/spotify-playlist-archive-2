@@ -1718,7 +1718,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 158974,
       "name": "Candle Light",
       "url": "https://open.spotify.com/track/1w5Lsoj4LlUivk3993nzJ3"
@@ -2806,6 +2806,28 @@
       "duration_ms": 197927,
       "name": "Duniya",
       "url": "https://open.spotify.com/track/0bX401SlVTPxMzEYiluoWV"
+    },
+    {
+      "album": {
+        "name": "ELECTION",
+        "url": "https://open.spotify.com/album/0QkM1Vu0ncfC527y9LcA2Z"
+      },
+      "artists": [
+        {
+          "name": "Shree Brar",
+          "url": "https://open.spotify.com/artist/5Dr08SCxyjTmDovDDRZCa2"
+        },
+        {
+          "name": "Gurlez Akhtar",
+          "url": "https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161999,
+      "name": "ELECTION",
+      "url": "https://open.spotify.com/track/2amSAHn7FeCCRq1xzVTY3M"
     },
     {
       "album": {

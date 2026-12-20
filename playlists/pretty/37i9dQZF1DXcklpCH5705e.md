@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcklpCH5705e.md) - [plain]
 
 > Hotpot & HOTPOP 我們都愛！新鮮滾熱辣 Mando\-HOTpop track ! Cover: 王菲 Faye Wong
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,948 likes - 80 songs - 5 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,953 likes - 80 songs - 5 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcklpCH5705e.md) - [plain]
 | 19 | [自由的你](https://open.spotify.com/track/2a3CGolEag3y3weurGvkLV) | [G.E.M.](https://open.spotify.com/artist/7aRC4L63dBn3CiLDuWaLSI) | [自由的你](https://open.spotify.com/album/6a7wyq3SNMhGrtYfWdGU4M) | 4:56 |
 | 20 | [青春多美麗](https://open.spotify.com/track/3lzCbYGF6Ps7YQ7H3BzyZU) | [LAWA](https://open.spotify.com/artist/6YRem17JxNaJkYGXm13ElV), [puppiebelly](https://open.spotify.com/artist/0F6XRzs1Qe3Idwo1QBzVv6) | [活著的副作用](https://open.spotify.com/album/2hi3wSxoWpEulgEXsWfJpT) | 4:32 |
 | 21 | [小男孩](https://open.spotify.com/track/5MCetooewW8peXz9GsOcAv) | [木马](https://open.spotify.com/artist/2ePXsqBFF6jqFEZlebc3sz), [Mavis Fan](https://open.spotify.com/artist/25rFapdPzsR0PEl8dFWL3I) | [小男孩](https://open.spotify.com/album/4eqv2I68SceEErnBMYUGIg) | 4:27 |
-| 22 | [做好准备再落泪](https://open.spotify.com/track/5yW86Bg8Y180RATTJZhDb6) | [希林娜依•高](https://open.spotify.com/artist/2BzEJybfRAL6DxCeYW2e7G) | [No One Is Coming](https://open.spotify.com/album/2JJ3i62EMTXZhhrABlnNqv) | 3:45 |
+| 22 | [做好準備再落淚](https://open.spotify.com/track/5yW86Bg8Y180RATTJZhDb6) | [希林娜依•高](https://open.spotify.com/artist/2BzEJybfRAL6DxCeYW2e7G) | [No One Is Coming](https://open.spotify.com/album/2JJ3i62EMTXZhhrABlnNqv) | 3:45 |
 | 23 | [懂的都懂](https://open.spotify.com/track/6MDgM4iLuZajkwEYwsnxrH) | [Dizzy Dizzo 蔡詩芸](https://open.spotify.com/artist/5rEuIFwgGGp7t4b3t8ShJw) | [懂的都懂](https://open.spotify.com/album/4UmlHS19LWaNyYkcco8aRT) | 2:34 |
 | 24 | [脑海中的告白墙](https://open.spotify.com/track/49mVs9UcplIHRnkIwNDi4U) | [廖俊濤](https://open.spotify.com/artist/5adlUVCbDi96sYGUwJPoG9) | [俊涛的猜想](https://open.spotify.com/album/1Iyfqcy7kYWy2PCDSktszh) | 3:51 |
 | 25 | [最後一個謊](https://open.spotify.com/track/1jvdnSKL2KzLG5vwxrl0C6) | [理想混蛋](https://open.spotify.com/artist/0Awqm7GXGiBp8fJNGvywra) | [偶像包袱](https://open.spotify.com/album/50zKMXgPXVzjcDPokBHy9d) | 4:08 |

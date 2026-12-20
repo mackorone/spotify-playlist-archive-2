@@ -1,6 +1,6 @@
 {
   "description": "Good vibes only! Aqu\u00ed solo hay buena vibra.",
-  "num_followers": 431276,
+  "num_followers": 431230,
   "original_name": "Buenas Vibras",
   "owner": {
     "name": "Spotify",
@@ -1843,26 +1843,6 @@
     {
       "added_at": "2026-12-15 00:01:18",
       "album": {
-        "name": "PAL WEST",
-        "url": "https://open.spotify.com/album/4aLJ4oerIEoqeBKNr5lGfi"
-      },
-      "artists": [
-        {
-          "name": "Pj Sin Suela",
-          "url": "https://open.spotify.com/artist/0AdjzZxHJ4MfbImx2rD0Df"
-        },
-        {
-          "name": "Pink Pablo",
-          "url": "https://open.spotify.com/artist/6grKEGFYz5bqq0IQraQhsQ"
-        }
-      ],
-      "duration_ms": 220903,
-      "name": "PAL WEST",
-      "url": "https://open.spotify.com/track/1CpqbYWjJTltMgRRXC2cRf"
-    },
-    {
-      "added_at": "2026-12-15 00:01:18",
-      "album": {
         "name": "Anoche",
         "url": "https://open.spotify.com/album/6sj1zdh540uTNRdHyUNOLu"
       },
@@ -1879,6 +1859,26 @@
       "duration_ms": 144950,
       "name": "Anoche",
       "url": "https://open.spotify.com/track/58Jy5NMhkBLzE8Au5KFqLT"
+    },
+    {
+      "added_at": "2026-12-15 00:01:18",
+      "album": {
+        "name": "PAL WEST",
+        "url": "https://open.spotify.com/album/4aLJ4oerIEoqeBKNr5lGfi"
+      },
+      "artists": [
+        {
+          "name": "Pj Sin Suela",
+          "url": "https://open.spotify.com/artist/0AdjzZxHJ4MfbImx2rD0Df"
+        },
+        {
+          "name": "Pink Pablo",
+          "url": "https://open.spotify.com/artist/6grKEGFYz5bqq0IQraQhsQ"
+        }
+      ],
+      "duration_ms": 220903,
+      "name": "PAL WEST",
+      "url": "https://open.spotify.com/track/1CpqbYWjJTltMgRRXC2cRf"
     },
     {
       "added_at": "2026-12-15 00:01:18",

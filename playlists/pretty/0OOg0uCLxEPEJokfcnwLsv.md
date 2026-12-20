@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,547 likes - 96 songs - 5 hr 50 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,559 likes - 100 songs - 6 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -104,5 +104,9 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 94 | [Nights Into Days](https://open.spotify.com/track/5EAF8yTW6L37IFpr3Vilyc) | [Xellay](https://open.spotify.com/artist/2BchMZ58NcNDLLerRnF0NR) | [Nights Into Days](https://open.spotify.com/album/1F2tD3nAMioevG0dKprvaA) | 3:11 |
 | 95 | [If the Lights Go Out](https://open.spotify.com/track/1oKiW2P1nPZRujmYpzvkwN) | [No Promises](https://open.spotify.com/artist/3omWGSxvLutpW1CqPb0FSO) | [If the Lights Go Out](https://open.spotify.com/album/4BhS3KPFMiUUCFSk6u6pfv) | 4:53 |
 | 96 | [Running Away](https://open.spotify.com/track/3IdgfJzNlctF8JVMjcreDB) | [Elysium](https://open.spotify.com/artist/2NC1GXUAZDH9D8uu809kXg) | [Running Away](https://open.spotify.com/album/7o947LoPV98tTy5DjgUBZG) | 4:42 |
+| 97 | [Prometían](https://open.spotify.com/track/4jWNzkWyCuR4SZNXwEAssc) | [Maldita Entropía](https://open.spotify.com/artist/2X3UQkEVrVa5W2gokbsyBt) | [Prometían](https://open.spotify.com/album/0G14frgJHvUCtWmr3CM5I7) | 3:25 |
+| 98 | [All Girls Are The Same \- Cover Version](https://open.spotify.com/track/0CZbCAmLMWoFW2EKqyu8mv) | [Andrew Wilson](https://open.spotify.com/artist/7nJeosmDpSeqMG1gjzuRLk), [Joshua Castle](https://open.spotify.com/artist/6ymdWyI0XmEOfWmzIpZqim) | [All Girls Are The Same \(Cover Version\)](https://open.spotify.com/album/5NUi3Mpj2W7v3Wk4VutDGW) | 2:52 |
+| 99 | [Resonant Actions](https://open.spotify.com/track/6Jn6NEwaLavYNtymOl9Y49) | [Louis Armato](https://open.spotify.com/artist/05gtbmJpuir1A6qAB0MmLV) | [Resonant Actions](https://open.spotify.com/album/1wZviJwYiEQgC6BdlKEhN5) | 3:39 |
+| 100 | [This Is Your Captain Speaking](https://open.spotify.com/track/1bnSTeasf6UMJJlTuvPYVS) | [Harley Olivia](https://open.spotify.com/artist/0NUdYtWcipuS3w8k8w3hRo) | [Let Them Talk](https://open.spotify.com/album/0JY0B1B759q0QsKnOzmAsU) | 4:48 |
 
-Snapshot ID: `AAAHiNopqYtXPWaAKdEkPEfY0C9P1wT5`
+Snapshot ID: `AAAHjIDwlo9ZutQtdQ6L1g+/gBPRutgS`

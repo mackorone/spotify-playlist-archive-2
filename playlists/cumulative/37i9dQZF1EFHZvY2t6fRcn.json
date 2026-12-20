@@ -4083,6 +4083,24 @@
     },
     {
       "album": {
+        "name": "Vida Loca",
+        "url": "https://open.spotify.com/album/4LlEilzcnhxTXo61cg0koH"
+      },
+      "artists": [
+        {
+          "name": "Sistek",
+          "url": "https://open.spotify.com/artist/7AfIBbjDpPR6FlLWLsAcHu"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193278,
+      "name": "Vida Loca",
+      "url": "https://open.spotify.com/track/7m02hveaVPHwjN5kjxrUpO"
+    },
+    {
+      "album": {
         "name": "Vitamin P",
         "url": "https://open.spotify.com/album/1BY3L8DqvUpT1x58yRSRB9"
       },

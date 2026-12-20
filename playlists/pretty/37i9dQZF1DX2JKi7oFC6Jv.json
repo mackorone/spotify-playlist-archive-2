@@ -1,6 +1,6 @@
 {
   "description": "The best in UK Funky. Cover: Roska",
-  "num_followers": 110057,
+  "num_followers": 110064,
   "original_name": "UK Funky",
   "owner": {
     "name": "Spotify",
@@ -955,18 +955,22 @@
     {
       "added_at": "2026-06-19 15:31:00",
       "album": {
-        "name": "One More Dance",
-        "url": "https://open.spotify.com/album/0dtUARWA1xg637IQdo4BNl"
+        "name": "Str8 Rum 2",
+        "url": "https://open.spotify.com/album/3baBsm8dNr2cBrEgITKEum"
       },
       "artists": [
         {
-          "name": "Mumzy Stranger",
-          "url": "https://open.spotify.com/artist/1ZjTtkG8iHppYgibGNc4rw"
+          "name": "Roska",
+          "url": "https://open.spotify.com/artist/5p8U1acntDKzfbbZLwWYE5"
+        },
+        {
+          "name": "Serocee",
+          "url": "https://open.spotify.com/artist/6eccR9J1A0lXF0AFvj5JO9"
         }
       ],
-      "duration_ms": 201413,
-      "name": "One More Dance (Crazy Cousinz Mix - Crazy Cousinz)",
-      "url": "https://open.spotify.com/track/1ScCS3o6A1PnFMJuwAysdI"
+      "duration_ms": 176780,
+      "name": "Bounce",
+      "url": "https://open.spotify.com/track/3myQSDJmH49vj05O5N0LUA"
     },
     {
       "added_at": "2026-06-19 15:31:00",
@@ -987,22 +991,18 @@
     {
       "added_at": "2026-06-19 15:31:00",
       "album": {
-        "name": "Str8 Rum 2",
-        "url": "https://open.spotify.com/album/3baBsm8dNr2cBrEgITKEum"
+        "name": "One More Dance",
+        "url": "https://open.spotify.com/album/0dtUARWA1xg637IQdo4BNl"
       },
       "artists": [
         {
-          "name": "Roska",
-          "url": "https://open.spotify.com/artist/5p8U1acntDKzfbbZLwWYE5"
-        },
-        {
-          "name": "Serocee",
-          "url": "https://open.spotify.com/artist/6eccR9J1A0lXF0AFvj5JO9"
+          "name": "Mumzy Stranger",
+          "url": "https://open.spotify.com/artist/1ZjTtkG8iHppYgibGNc4rw"
         }
       ],
-      "duration_ms": 176780,
-      "name": "Bounce",
-      "url": "https://open.spotify.com/track/3myQSDJmH49vj05O5N0LUA"
+      "duration_ms": 201413,
+      "name": "One More Dance (Crazy Cousinz Mix - Crazy Cousinz)",
+      "url": "https://open.spotify.com/track/1ScCS3o6A1PnFMJuwAysdI"
     },
     {
       "added_at": "2026-06-19 15:31:00",
@@ -1027,30 +1027,6 @@
     {
       "added_at": "2026-06-19 15:31:00",
       "album": {
-        "name": "Tek Wine",
-        "url": "https://open.spotify.com/album/0KiTjfwb1IoFsdEHEBMlzG"
-      },
-      "artists": [
-        {
-          "name": "Jamz Supernova",
-          "url": "https://open.spotify.com/artist/7phxLHaKymoKWRg61jrBt8"
-        },
-        {
-          "name": "Sam Interface",
-          "url": "https://open.spotify.com/artist/04dcWSXP57PDMzOuQ2tgMw"
-        },
-        {
-          "name": "Jeremiah Asiamah",
-          "url": "https://open.spotify.com/artist/4a8asYwblfRPbHxD6Oc7W4"
-        }
-      ],
-      "duration_ms": 199829,
-      "name": "Tek Wine",
-      "url": "https://open.spotify.com/track/7MHVrEu009KLQO1xPbPSsn"
-    },
-    {
-      "added_at": "2026-06-19 15:31:00",
-      "album": {
         "name": "Condo (feat. T-Pain) [Remixes]",
         "url": "https://open.spotify.com/album/2LRP4vOT55IKQHnQvi4hwr"
       },
@@ -1071,6 +1047,30 @@
       "duration_ms": 232504,
       "name": "Condo (feat. T-Pain) - Roska Remix",
       "url": "https://open.spotify.com/track/2Sr9fbiNrVxIWav7F3Z1qP"
+    },
+    {
+      "added_at": "2026-06-19 15:31:00",
+      "album": {
+        "name": "Tek Wine",
+        "url": "https://open.spotify.com/album/0KiTjfwb1IoFsdEHEBMlzG"
+      },
+      "artists": [
+        {
+          "name": "Jamz Supernova",
+          "url": "https://open.spotify.com/artist/7phxLHaKymoKWRg61jrBt8"
+        },
+        {
+          "name": "Sam Interface",
+          "url": "https://open.spotify.com/artist/04dcWSXP57PDMzOuQ2tgMw"
+        },
+        {
+          "name": "Jeremiah Asiamah",
+          "url": "https://open.spotify.com/artist/4a8asYwblfRPbHxD6Oc7W4"
+        }
+      ],
+      "duration_ms": 199829,
+      "name": "Tek Wine",
+      "url": "https://open.spotify.com/track/7MHVrEu009KLQO1xPbPSsn"
     },
     {
       "added_at": "2026-06-19 15:31:00",

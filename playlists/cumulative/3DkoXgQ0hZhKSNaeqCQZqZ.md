@@ -4,7 +4,7 @@
 
 > FurryRadio.com, furry music for furs, by furs.
 
-661 songs - 1 day 11 hr 0 min
+663 songs - 1 day 11 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -147,6 +147,8 @@
 | [DISGUSTING \- HYPER MIX](https://open.spotify.com/track/5edTtWpuM6fz0zcQt8DVAp) | [lil fasty](https://open.spotify.com/artist/6yaCScRjwHuniWvfDEyBcU), [lil toasterz](https://open.spotify.com/artist/5hjt5HNrrt6Op3RtETLJ2H), [Mek\-9](https://open.spotify.com/artist/1hwHio6WU1HAhrevPbEqTQ) | [INTERNET PROTOGEN](https://open.spotify.com/album/71CIaayjmPOL03eRUNVzjw) | 2:36 | 2025-10-20 |  |
 | [Distraction](https://open.spotify.com/track/7iV6Qd17zrFGLSimz2CbDG) | [Multi Fox](https://open.spotify.com/artist/1YPaCMVNOqU6ZTICZPgsTs) | [Bits & Bytes, Vol\. 1](https://open.spotify.com/album/2gERJhdpyprBByroGo4oEM) | 3:56 | 2024-06-04 |  |
 | [Do It All](https://open.spotify.com/track/21m4G0iFptQHoLZy8RngNg) | [GABUISLOST](https://open.spotify.com/artist/1gVZVEcZQvNwe6hEdRlugH) | [Bite Me](https://open.spotify.com/album/0VVg7Cu5eHBM3IVmWe7LuK) | 3:24 | 2026-07-03 | 2026-07-09 |
+| [DOG BLESS](https://open.spotify.com/track/52EGnRVLvjoj0oQLibaZQm) | [Pent Up Pup](https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy) | [INTRASONA](https://open.spotify.com/album/0LmrLfMdlB3GMHDL0A2A61) | 1:50 | 2026-12-19 |  |
+| [DOG DAYS](https://open.spotify.com/track/4LhTxI4fZSdVMBtEJjaII4) | [Pent Up Pup](https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy) | [INTRASONA](https://open.spotify.com/album/0LmrLfMdlB3GMHDL0A2A61) | 4:31 | 2026-12-19 |  |
 | [Dog Ears](https://open.spotify.com/track/0e6I94eva07huDA7Fplb01) | [scuttlefuzz](https://open.spotify.com/artist/4ll5RlLT3paku0bQDJCqlu) | [Keychain](https://open.spotify.com/album/0YTa3pfGMUMjqtlfC3tp8I) | 3:24 | 2024-08-15 | 2026-03-01 |
 | [DOG SHOW](https://open.spotify.com/track/1UXoz4ZN0RxWmsNnh3Wd46) | [passengerprincess](https://open.spotify.com/artist/1q6wY1iLFFyx75yoKiemZ3) | [PUPPYLUV!!!](https://open.spotify.com/album/3DIJwrwD4Q05nEV6mWoxQT) | 2:56 | 2026-10-23 |  |
 | [dogwhistle](https://open.spotify.com/track/3HMMFZFgUWhxvqtwklHLBx) | [sixwing](https://open.spotify.com/artist/5sWRqo85wbqXVUAw3c6FTV) | [my teeth will free you](https://open.spotify.com/album/6ieL6pmFGmestYx7pqn5ZR) | 4:49 | 2025-09-19 |  |
@@ -307,7 +309,7 @@
 | [Joyful Bytes Remix \- Multi Fox Remix](https://open.spotify.com/track/4yIOiovEnQRhCO4i6cJd4L) | [Crazyjump15](https://open.spotify.com/artist/5U9kEd81S4XlSMR0Ielhip), [Multi Fox](https://open.spotify.com/artist/1YPaCMVNOqU6ZTICZPgsTs) | [Joyful Bytes Remix \(Multi Fox Remix\)](https://open.spotify.com/album/0AQqN7bjOCaBVYohR8dYhM) | 2:50 | 2025-02-22 | 2026-03-01 |
 | [junk](https://open.spotify.com/track/0wHvcNpZpYHaBtGMBTwo0B) | [fauxx](https://open.spotify.com/artist/4smmSBpafc7gjOz5qIB8mU) | [junk](https://open.spotify.com/album/0LDlUwMHU7FrhVpPFYAybu) | 2:11 | 2025-07-25 |  |
 | [Just a Little Better](https://open.spotify.com/track/13jSiZCcJYHaBYUWYdc637) | [snuffles](https://open.spotify.com/artist/0Ac3GAeNAnVxWGsSrrNob6) | [Forgive Me Please](https://open.spotify.com/album/1XH0VUiya3bbunW4KiLpo7) | 3:08 | 2023-09-25 | 2025-11-10 |
-| [JUST ARTIST STRUGGLES](https://open.spotify.com/track/2wZUYejbABGk8QPZZbadFa) | [r u s s e l b u c k](https://open.spotify.com/artist/3Si34xQXMZlrics4njesF2) | [JUST ARTIST STRUGGLES](https://open.spotify.com/album/0jP65We8pL1jznmxY2YsNp) | 2:16 | 2024-07-22 | 2026-03-01 |
+| [JUST ARTIST STRUGGLES](https://open.spotify.com/track/2wZUYejbABGk8QPZZbadFa) | [r u s s e l b u c k](https://open.spotify.com/artist/3Si34xQXMZlrics4njesF2) | [JUST ARTIST STRUGGLES](https://open.spotify.com/album/0jP65We8pL1jznmxY2YsNp) | 2:16 | 2024-07-22 |  |
 | [JUST ARTIST STRUGGLES \- Wyntr\. Remix](https://open.spotify.com/track/4K6QeJZQeqkDNCVo7y6O21) | [r u s s e l b u c k](https://open.spotify.com/artist/3Si34xQXMZlrics4njesF2), [Wyntr.](https://open.spotify.com/artist/0KewIgBlbp2Jy5exPqyyvM) | [RAVEPOP REMIXES](https://open.spotify.com/album/68lxAjDdbnmQrI1BPdLYKO) | 2:04 | 2026-05-05 | 2026-05-18 |
 | [Just Be Competent](https://open.spotify.com/track/2q5JF3bRPDeAS8EO8KIjEH) | [r u s s e l b u c k](https://open.spotify.com/artist/3Si34xQXMZlrics4njesF2) | [Just Be Competent](https://open.spotify.com/album/1y1d8qRhQtD3UkkUFHsJOS) | 2:36 | 2025-01-25 |  |
 | [JUST BE COMPETENT \- Bloghaund Remix](https://open.spotify.com/track/6VUZ2V81dooTC389OVGPKN) | [r u s s e l b u c k](https://open.spotify.com/artist/3Si34xQXMZlrics4njesF2), [Bloghaund](https://open.spotify.com/artist/0Yq2l9IYcajREGYOUijlqI) | [RAVEPOP REMIXES](https://open.spotify.com/album/68lxAjDdbnmQrI1BPdLYKO) | 3:14 | 2026-05-05 | 2026-05-18 |

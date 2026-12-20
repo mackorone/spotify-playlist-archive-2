@@ -1,6 +1,6 @@
 {
   "description": "New morning mercies. \u2600\ufe0f",
-  "num_followers": 126846,
+  "num_followers": 126863,
   "original_name": "GOoD Morning",
   "owner": {
     "name": "Spotify",
@@ -151,6 +151,22 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
+        "name": "Down In My Heart (Joy)",
+        "url": "https://open.spotify.com/album/0vAd51CBFDJXarTCGnTDGK"
+      },
+      "artists": [
+        {
+          "name": "Joseph O'Brien",
+          "url": "https://open.spotify.com/artist/1ibVSKkKjRcDYXTJrUprGa"
+        }
+      ],
+      "duration_ms": 177293,
+      "name": "Down In My Heart (Joy)",
+      "url": "https://open.spotify.com/track/53P88AP6l1f8I9IikB55Ex"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
         "name": "A Forgiving God",
         "url": "https://open.spotify.com/album/03qQZpsdCV4kS3yIWIu5Ud"
       },
@@ -167,22 +183,6 @@
       "duration_ms": 228731,
       "name": "Fruit Takes Time",
       "url": "https://open.spotify.com/track/0wljFigxwGXT2juoxYPNbi"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
-        "name": "Down In My Heart (Joy)",
-        "url": "https://open.spotify.com/album/0vAd51CBFDJXarTCGnTDGK"
-      },
-      "artists": [
-        {
-          "name": "Joseph O'Brien",
-          "url": "https://open.spotify.com/artist/1ibVSKkKjRcDYXTJrUprGa"
-        }
-      ],
-      "duration_ms": 177293,
-      "name": "Down In My Heart (Joy)",
-      "url": "https://open.spotify.com/track/53P88AP6l1f8I9IikB55Ex"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -959,22 +959,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Good Morning (Live)",
-        "url": "https://open.spotify.com/album/35tgZxinl7ylrXq7LcgrFL"
-      },
-      "artists": [
-        {
-          "name": "William Murphy",
-          "url": "https://open.spotify.com/artist/1FQJqgKQDNLWfeLBQoQLmD"
-        }
-      ],
-      "duration_ms": 286437,
-      "name": "Good Morning - Live",
-      "url": "https://open.spotify.com/track/6Ig52FtLA9NiOl1QmRdfdf"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "Happy Song",
         "url": "https://open.spotify.com/album/6puwQ7UxKF00TT75wByboX"
       },
@@ -987,6 +971,22 @@
       "duration_ms": 147452,
       "name": "Happy Song",
       "url": "https://open.spotify.com/track/0SO8tJC5e504QtFiZ84sqC"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Good Morning (Live)",
+        "url": "https://open.spotify.com/album/35tgZxinl7ylrXq7LcgrFL"
+      },
+      "artists": [
+        {
+          "name": "William Murphy",
+          "url": "https://open.spotify.com/artist/1FQJqgKQDNLWfeLBQoQLmD"
+        }
+      ],
+      "duration_ms": 286437,
+      "name": "Good Morning - Live",
+      "url": "https://open.spotify.com/track/6Ig52FtLA9NiOl1QmRdfdf"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1315,22 +1315,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Good Morning",
-        "url": "https://open.spotify.com/album/5C47DQlpqPQ2tBIWOlmkGB"
-      },
-      "artists": [
-        {
-          "name": "Jubril",
-          "url": "https://open.spotify.com/artist/14wFCdihbMYV9y8Ba0VtHX"
-        }
-      ],
-      "duration_ms": 145262,
-      "name": "Good Morning",
-      "url": "https://open.spotify.com/track/2A4gRO5i9fZvmS5rRyVRhF"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "So Good",
         "url": "https://open.spotify.com/album/3rEGp31cARIIlik4WK9xyB"
       },
@@ -1351,6 +1335,22 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
+        "name": "Good Morning",
+        "url": "https://open.spotify.com/album/5C47DQlpqPQ2tBIWOlmkGB"
+      },
+      "artists": [
+        {
+          "name": "Jubril",
+          "url": "https://open.spotify.com/artist/14wFCdihbMYV9y8Ba0VtHX"
+        }
+      ],
+      "duration_ms": 145262,
+      "name": "Good Morning",
+      "url": "https://open.spotify.com/track/2A4gRO5i9fZvmS5rRyVRhF"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
         "name": "Joy Comes",
         "url": "https://open.spotify.com/album/6zZi74NcUwGK0uX7lvnACy"
       },
@@ -1363,22 +1363,6 @@
       "duration_ms": 231375,
       "name": "Joy Comes",
       "url": "https://open.spotify.com/track/11cM33H4S1YN6iSjB7uAvQ"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
-        "name": "Surrounded",
-        "url": "https://open.spotify.com/album/3nN8aSgpM6zDKZEd4Wu7zs"
-      },
-      "artists": [
-        {
-          "name": "Anthem Lights",
-          "url": "https://open.spotify.com/artist/7kwEvDE8e7EBGKh5bLczqQ"
-        }
-      ],
-      "duration_ms": 183711,
-      "name": "Surrounded",
-      "url": "https://open.spotify.com/track/060RZ3PLJSvIxuxIhFv5gA"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1399,6 +1383,22 @@
       "duration_ms": 150198,
       "name": "WAKE UP",
       "url": "https://open.spotify.com/track/2xrEND8nyYh9TQjkJoonVQ"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Surrounded",
+        "url": "https://open.spotify.com/album/3nN8aSgpM6zDKZEd4Wu7zs"
+      },
+      "artists": [
+        {
+          "name": "Anthem Lights",
+          "url": "https://open.spotify.com/artist/7kwEvDE8e7EBGKh5bLczqQ"
+        }
+      ],
+      "duration_ms": 183711,
+      "name": "Surrounded",
+      "url": "https://open.spotify.com/track/060RZ3PLJSvIxuxIhFv5gA"
     },
     {
       "added_at": "2026-12-07 12:00:24",
@@ -1475,22 +1475,6 @@
     {
       "added_at": "2026-12-07 12:00:24",
       "album": {
-        "name": "Joy Is Coming",
-        "url": "https://open.spotify.com/album/7luJgr2jPaTffmI16Nsfgk"
-      },
-      "artists": [
-        {
-          "name": "Vic Lucas",
-          "url": "https://open.spotify.com/artist/5XJm3bzY74v1IEmIc6S5jG"
-        }
-      ],
-      "duration_ms": 154743,
-      "name": "Joy Is Coming",
-      "url": "https://open.spotify.com/track/4t9D6MbFQQ6SWhsrsAJpfb"
-    },
-    {
-      "added_at": "2026-12-07 12:00:24",
-      "album": {
         "name": "Seeking",
         "url": "https://open.spotify.com/album/4CR9mh2tbBq6OqCRPokdBf"
       },
@@ -1511,6 +1495,22 @@
       "duration_ms": 214000,
       "name": "Seeking",
       "url": "https://open.spotify.com/track/1Od2rkHMK2AfGyZ0LgqGB8"
+    },
+    {
+      "added_at": "2026-12-07 12:00:24",
+      "album": {
+        "name": "Joy Is Coming",
+        "url": "https://open.spotify.com/album/7luJgr2jPaTffmI16Nsfgk"
+      },
+      "artists": [
+        {
+          "name": "Vic Lucas",
+          "url": "https://open.spotify.com/artist/5XJm3bzY74v1IEmIc6S5jG"
+        }
+      ],
+      "duration_ms": 154743,
+      "name": "Joy Is Coming",
+      "url": "https://open.spotify.com/track/4t9D6MbFQQ6SWhsrsAJpfb"
     },
     {
       "added_at": "2026-12-07 12:00:24",

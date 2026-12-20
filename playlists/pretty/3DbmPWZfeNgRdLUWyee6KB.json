@@ -6,7 +6,7 @@
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAahNGZM6RyXWpRnd5z6ACbNw5tFq3W",
+  "snapshot_id": "AAAaibG1XYwI7C73F2usPFybgx61XX8K",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -2699,6 +2699,86 @@
       "duration_ms": 228797,
       "name": "Wasted Opportunity",
       "url": "https://open.spotify.com/track/3oKChyT4jveN3nCmqP1F2a"
+    },
+    {
+      "added_at": "2026-12-20 17:42:37",
+      "album": {
+        "name": "Wieder kaputt",
+        "url": "https://open.spotify.com/album/2wTS8Z0ghKkvqOL2LPdtl0"
+      },
+      "artists": [
+        {
+          "name": "K3\u00d8",
+          "url": "https://open.spotify.com/artist/45bezWABMpll8ZGL5ScmAU"
+        }
+      ],
+      "duration_ms": 163157,
+      "name": "Wieder kaputt",
+      "url": "https://open.spotify.com/track/1LNvzOWKXWWiqHEXsLw3ck"
+    },
+    {
+      "added_at": "2026-12-20 17:42:42",
+      "album": {
+        "name": "Baking Man Blues",
+        "url": "https://open.spotify.com/album/53QKiPhMFtO9SeFvbcoLr0"
+      },
+      "artists": [
+        {
+          "name": "Benny Bianco",
+          "url": "https://open.spotify.com/artist/0hhm40NV7HM1x69XiMDrna"
+        }
+      ],
+      "duration_ms": 208882,
+      "name": "Baking Man Blues",
+      "url": "https://open.spotify.com/track/5pfCXUT6c5WuFkR1cU2qTI"
+    },
+    {
+      "added_at": "2026-12-20 17:42:45",
+      "album": {
+        "name": "Zehar",
+        "url": "https://open.spotify.com/album/7wCdhmt2oyz4szfEYDGGgO"
+      },
+      "artists": [
+        {
+          "name": "Vishal Pandey",
+          "url": "https://open.spotify.com/artist/1773bemalg3BJ6NrVyn4En"
+        }
+      ],
+      "duration_ms": 245126,
+      "name": "Zehar",
+      "url": "https://open.spotify.com/track/347WFeAvQC1CpbqOA9HbM1"
+    },
+    {
+      "added_at": "2026-12-20 17:42:48",
+      "album": {
+        "name": "\u00bfqu\u00e9 pas\u00f3? (con lo que te dec\u00edas)",
+        "url": "https://open.spotify.com/album/5wJAsvGSSN0ABZ0ITKyJ5E"
+      },
+      "artists": [
+        {
+          "name": "Mati Badillo",
+          "url": "https://open.spotify.com/artist/3gKuifolT6mgQ0Tm8ZwISi"
+        }
+      ],
+      "duration_ms": 171732,
+      "name": "\u00bfqu\u00e9 pas\u00f3? (con lo que te dec\u00edas)",
+      "url": "https://open.spotify.com/track/728lDtBcyoZ9YWKtrZQ7RQ"
+    },
+    {
+      "added_at": "2026-12-20 17:42:53",
+      "album": {
+        "name": "Out of My Mind",
+        "url": "https://open.spotify.com/album/4axxN4gfQtgTirsJLUjbUo"
+      },
+      "artists": [
+        {
+          "name": "Sammy Czutrin",
+          "url": "https://open.spotify.com/artist/140i1cnayfu0dilEwNlJ5P"
+        }
+      ],
+      "duration_ms": 182309,
+      "name": "Out of My Mind",
+      "url": "https://open.spotify.com/track/5aCoGafNwrt4Yie562V53L"
     }
   ],
   "unique_name": "New Indie Music",

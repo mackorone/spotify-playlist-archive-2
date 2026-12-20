@@ -1,6 +1,6 @@
 {
   "description": "Homespun holiday cheer from your favorite roots artists",
-  "num_followers": 15088,
+  "num_followers": 15640,
   "original_name": "Americana Christmas",
   "owner": {
     "name": "Spotify",
@@ -451,22 +451,6 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "Every Day Will Be Like A Holiday",
-        "url": "https://open.spotify.com/album/5P8GsBhwdeR0BWF8E3ZzUL"
-      },
-      "artists": [
-        {
-          "name": "The Band Loula",
-          "url": "https://open.spotify.com/artist/3BkvqhICmG3IyD4z9xGu7i"
-        }
-      ],
-      "duration_ms": 200266,
-      "name": "Every Day Will Be Like A Holiday",
-      "url": "https://open.spotify.com/track/7atdNxVyqvUr9rx9gopbEZ"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
         "name": "SOCKS",
         "url": "https://open.spotify.com/album/6GFdPihjWOAE7OsauYu5uC"
       },
@@ -479,6 +463,22 @@
       "duration_ms": 176826,
       "name": "Ugly Sweater Blues",
       "url": "https://open.spotify.com/track/4vqUiwZ2f6bYjpmbo7LW5x"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
+        "name": "Every Day Will Be Like A Holiday",
+        "url": "https://open.spotify.com/album/5P8GsBhwdeR0BWF8E3ZzUL"
+      },
+      "artists": [
+        {
+          "name": "The Band Loula",
+          "url": "https://open.spotify.com/artist/3BkvqhICmG3IyD4z9xGu7i"
+        }
+      ],
+      "duration_ms": 200266,
+      "name": "Every Day Will Be Like A Holiday",
+      "url": "https://open.spotify.com/track/7atdNxVyqvUr9rx9gopbEZ"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -539,6 +539,22 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
+        "name": "Light of the Stable (Expanded & Remastered)",
+        "url": "https://open.spotify.com/album/3FGUuuml7BwQVDrhb20Elz"
+      },
+      "artists": [
+        {
+          "name": "Emmylou Harris",
+          "url": "https://open.spotify.com/artist/5s6TJEuHTr9GR894wc6VfP"
+        }
+      ],
+      "duration_ms": 161266,
+      "name": "The First Noel - 2004 Remaster",
+      "url": "https://open.spotify.com/track/0HoBChp8kED3vN81I5wA5l"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
         "name": "When It Snows In Texas",
         "url": "https://open.spotify.com/album/7A9urqXlw6unu8iR8aYaEe"
       },
@@ -555,22 +571,6 @@
       "duration_ms": 166500,
       "name": "When It Snows In Texas",
       "url": "https://open.spotify.com/track/5By307vqu6ZwxuLlkHpDRx"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
-        "name": "Light of the Stable (Expanded & Remastered)",
-        "url": "https://open.spotify.com/album/3FGUuuml7BwQVDrhb20Elz"
-      },
-      "artists": [
-        {
-          "name": "Emmylou Harris",
-          "url": "https://open.spotify.com/artist/5s6TJEuHTr9GR894wc6VfP"
-        }
-      ],
-      "duration_ms": 161266,
-      "name": "The First Noel - 2004 Remaster",
-      "url": "https://open.spotify.com/track/0HoBChp8kED3vN81I5wA5l"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -759,6 +759,22 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
+        "name": "Christmas Time's A-Comin'",
+        "url": "https://open.spotify.com/album/0xPg9PcMvCBTzLFuVhAi5v"
+      },
+      "artists": [
+        {
+          "name": "Jerry Garcia Acoustic Band",
+          "url": "https://open.spotify.com/artist/1bpAKUPEfzaaoeYsptuIy1"
+        }
+      ],
+      "duration_ms": 182406,
+      "name": "Christmas Time's A-Comin' - Live",
+      "url": "https://open.spotify.com/track/73HWCVxHIAnbjkuFDrJ67b"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
         "name": "we did a Christmas thing",
         "url": "https://open.spotify.com/album/2vS1HIL3bYR8HPtM5KGU5K"
       },
@@ -775,18 +791,22 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "Christmas Time's A-Comin'",
-        "url": "https://open.spotify.com/album/0xPg9PcMvCBTzLFuVhAi5v"
+        "name": "I Heard The Bells on Christmas Day",
+        "url": "https://open.spotify.com/album/4o5J8wjJkPOhvDQoVLBGVe"
       },
       "artists": [
         {
-          "name": "Jerry Garcia Acoustic Band",
-          "url": "https://open.spotify.com/artist/1bpAKUPEfzaaoeYsptuIy1"
+          "name": "The Blind Boys Of Alabama",
+          "url": "https://open.spotify.com/artist/5TVL4FXEntBYZb3ujyt6fH"
+        },
+        {
+          "name": "Jay Buchanan",
+          "url": "https://open.spotify.com/artist/4yxxlbLkkrnChV7826Cxv7"
         }
       ],
-      "duration_ms": 182406,
-      "name": "Christmas Time's A-Comin' - Live",
-      "url": "https://open.spotify.com/track/73HWCVxHIAnbjkuFDrJ67b"
+      "duration_ms": 189360,
+      "name": "I Heard The Bells on Christmas Day",
+      "url": "https://open.spotify.com/track/3Oi83xSgtotKahPSTUFdH3"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -823,26 +843,6 @@
       "duration_ms": 183933,
       "name": "Christmas Is Coming Soon",
       "url": "https://open.spotify.com/track/4tJ2WB2yfkypZ9Ve15HmlI"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
-        "name": "I Heard The Bells on Christmas Day",
-        "url": "https://open.spotify.com/album/4o5J8wjJkPOhvDQoVLBGVe"
-      },
-      "artists": [
-        {
-          "name": "The Blind Boys Of Alabama",
-          "url": "https://open.spotify.com/artist/5TVL4FXEntBYZb3ujyt6fH"
-        },
-        {
-          "name": "Jay Buchanan",
-          "url": "https://open.spotify.com/artist/4yxxlbLkkrnChV7826Cxv7"
-        }
-      ],
-      "duration_ms": 189360,
-      "name": "I Heard The Bells on Christmas Day",
-      "url": "https://open.spotify.com/track/3Oi83xSgtotKahPSTUFdH3"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -983,22 +983,6 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "A Clay Street Country Christmas",
-        "url": "https://open.spotify.com/album/6pejhIzadTgu2BFkF7ncza"
-      },
-      "artists": [
-        {
-          "name": "Clay Street Unit",
-          "url": "https://open.spotify.com/artist/0HmpQ609wnu7isR6i96CWb"
-        }
-      ],
-      "duration_ms": 208346,
-      "name": "Season's Greetings",
-      "url": "https://open.spotify.com/track/0YbfOogem8kINOj0z0S3pW"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
         "name": "Merry Christmas Asshole",
         "url": "https://open.spotify.com/album/5hw1XopOflGny25y4XchSo"
       },
@@ -1011,6 +995,22 @@
       "duration_ms": 185056,
       "name": "Merry Christmas Asshole",
       "url": "https://open.spotify.com/track/36yx9kC32DCtEWitp0WR4c"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
+        "name": "A Clay Street Country Christmas",
+        "url": "https://open.spotify.com/album/6pejhIzadTgu2BFkF7ncza"
+      },
+      "artists": [
+        {
+          "name": "Clay Street Unit",
+          "url": "https://open.spotify.com/artist/0HmpQ609wnu7isR6i96CWb"
+        }
+      ],
+      "duration_ms": 208346,
+      "name": "Season's Greetings",
+      "url": "https://open.spotify.com/track/0YbfOogem8kINOj0z0S3pW"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -1083,18 +1083,18 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "I'll Be Home For Christmas",
-        "url": "https://open.spotify.com/album/55QFgvx4XeO2IHViGcHRZJ"
+        "name": "Christmas Tree in the Window",
+        "url": "https://open.spotify.com/album/2rwOJbEi8XzqrNHPl705ES"
       },
       "artists": [
         {
-          "name": "Jamestown Revival",
-          "url": "https://open.spotify.com/artist/4w1ZBtHF0HxrGqQdB7i1it"
+          "name": "Dawes",
+          "url": "https://open.spotify.com/artist/0CDUUM6KNRvgBFYIbWxJwV"
         }
       ],
-      "duration_ms": 176095,
-      "name": "I'll Be Home For Christmas",
-      "url": "https://open.spotify.com/track/5JbMcvqOl1BqgtnV58Hczx"
+      "duration_ms": 264000,
+      "name": "Christmas Tree in the Window",
+      "url": "https://open.spotify.com/track/0yvWyeKe1Og8DDprkEv8gS"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -1135,18 +1135,18 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "Christmas Tree in the Window",
-        "url": "https://open.spotify.com/album/2rwOJbEi8XzqrNHPl705ES"
+        "name": "I'll Be Home For Christmas",
+        "url": "https://open.spotify.com/album/55QFgvx4XeO2IHViGcHRZJ"
       },
       "artists": [
         {
-          "name": "Dawes",
-          "url": "https://open.spotify.com/artist/0CDUUM6KNRvgBFYIbWxJwV"
+          "name": "Jamestown Revival",
+          "url": "https://open.spotify.com/artist/4w1ZBtHF0HxrGqQdB7i1it"
         }
       ],
-      "duration_ms": 264000,
-      "name": "Christmas Tree in the Window",
-      "url": "https://open.spotify.com/track/0yvWyeKe1Og8DDprkEv8gS"
+      "duration_ms": 176095,
+      "name": "I'll Be Home For Christmas",
+      "url": "https://open.spotify.com/track/5JbMcvqOl1BqgtnV58Hczx"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -1203,6 +1203,22 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
+        "name": "Winter Wonderland",
+        "url": "https://open.spotify.com/album/6H69IpUOiZqIYZ9W529Hfy"
+      },
+      "artists": [
+        {
+          "name": "Devon Gilfillian",
+          "url": "https://open.spotify.com/artist/5cbak2U6nZWXDYiG72E3lH"
+        }
+      ],
+      "duration_ms": 218386,
+      "name": "Winter Wonderland",
+      "url": "https://open.spotify.com/track/39KIuW3VSBGZMo4aiKOzMr"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
         "name": "Have Yourself A Merry Little Christmas",
         "url": "https://open.spotify.com/album/0Lt81n1P5yl3I35EbUrvd3"
       },
@@ -1235,22 +1251,6 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "Winter Wonderland",
-        "url": "https://open.spotify.com/album/6H69IpUOiZqIYZ9W529Hfy"
-      },
-      "artists": [
-        {
-          "name": "Devon Gilfillian",
-          "url": "https://open.spotify.com/artist/5cbak2U6nZWXDYiG72E3lH"
-        }
-      ],
-      "duration_ms": 218386,
-      "name": "Winter Wonderland",
-      "url": "https://open.spotify.com/track/39KIuW3VSBGZMo4aiKOzMr"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
         "name": "Run Run Rudolph",
         "url": "https://open.spotify.com/album/0EqYc3ksSCvtYEAvDKL8XU"
       },
@@ -1275,22 +1275,6 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "Merry Christmas Wherever You Are",
-        "url": "https://open.spotify.com/album/1VpsEKroDanRq84EDMU5G0"
-      },
-      "artists": [
-        {
-          "name": "Tanya Tucker",
-          "url": "https://open.spotify.com/artist/7dmeVSH4lJqxXU7C87dKIB"
-        }
-      ],
-      "duration_ms": 181133,
-      "name": "Merry Christmas Wherever You Are",
-      "url": "https://open.spotify.com/track/0SYgFF1AP2og3u30MhkAwD"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
         "name": "The Sound of Christmas",
         "url": "https://open.spotify.com/album/0muSWDx1IVqWeVr6aFKvrH"
       },
@@ -1303,6 +1287,22 @@
       "duration_ms": 278409,
       "name": "Don't Go Leaving Me (It's Christmas Eve)",
       "url": "https://open.spotify.com/track/6mWR4jxmxFMTOxxN38mSnN"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
+        "name": "Merry Christmas Wherever You Are",
+        "url": "https://open.spotify.com/album/1VpsEKroDanRq84EDMU5G0"
+      },
+      "artists": [
+        {
+          "name": "Tanya Tucker",
+          "url": "https://open.spotify.com/artist/7dmeVSH4lJqxXU7C87dKIB"
+        }
+      ],
+      "duration_ms": 181133,
+      "name": "Merry Christmas Wherever You Are",
+      "url": "https://open.spotify.com/track/0SYgFF1AP2og3u30MhkAwD"
     },
     {
       "added_at": "2026-12-15 16:06:09",

@@ -1,6 +1,6 @@
 {
   "description": "The perfect mixtape for an anime fight scene. Also, check out <a href='spotify:playlist:37i9dQZF1EId8uVIwoG4N5'>Anime Rap Mix</a>.",
-  "num_followers": 1341650,
+  "num_followers": 1341712,
   "original_name": "sh\u014dnen",
   "owner": {
     "name": "Spotify",
@@ -59,22 +59,6 @@
     {
       "added_at": "2024-09-18 21:12:46",
       "album": {
-        "name": "Hate.",
-        "url": "https://open.spotify.com/album/58Wux1agKhGHX31vtdmKsV"
-      },
-      "artists": [
-        {
-          "name": "ThxSoMch",
-          "url": "https://open.spotify.com/artist/4MvZhE1iuzttcoyepkpfdF"
-        }
-      ],
-      "duration_ms": 134769,
-      "name": "Hate.",
-      "url": "https://open.spotify.com/track/2XynYulas10Wmef4Gqrxw9"
-    },
-    {
-      "added_at": "2024-09-18 21:12:46",
-      "album": {
         "name": "Rotten",
         "url": "https://open.spotify.com/album/2jgKK8iIX83mPrCyDhvEdf"
       },
@@ -87,6 +71,22 @@
       "duration_ms": 139440,
       "name": "HDMI",
       "url": "https://open.spotify.com/track/7I4ibsZgwuf46g0xHuTC8s"
+    },
+    {
+      "added_at": "2024-09-18 21:12:46",
+      "album": {
+        "name": "Hate.",
+        "url": "https://open.spotify.com/album/58Wux1agKhGHX31vtdmKsV"
+      },
+      "artists": [
+        {
+          "name": "ThxSoMch",
+          "url": "https://open.spotify.com/artist/4MvZhE1iuzttcoyepkpfdF"
+        }
+      ],
+      "duration_ms": 134769,
+      "name": "Hate.",
+      "url": "https://open.spotify.com/track/2XynYulas10Wmef4Gqrxw9"
     },
     {
       "added_at": "2024-09-18 21:12:46",
@@ -1211,26 +1211,6 @@
     {
       "added_at": "2024-09-18 21:12:46",
       "album": {
-        "name": "Sword & Sorcery",
-        "url": "https://open.spotify.com/album/1rkKP96HMoC6T9lDp7gNK4"
-      },
-      "artists": [
-        {
-          "name": "Rustage",
-          "url": "https://open.spotify.com/artist/6cd3XfCAc3e596RQW8P94H"
-        },
-        {
-          "name": "McGwire",
-          "url": "https://open.spotify.com/artist/411VUMJLq5DVLoU7OaBwk7"
-        }
-      ],
-      "duration_ms": 173142,
-      "name": "Devil's Luck",
-      "url": "https://open.spotify.com/track/0LcUDd9Pz0qSC1Tn09G4kn"
-    },
-    {
-      "added_at": "2024-09-18 21:12:46",
-      "album": {
         "name": "Sukuna Freestyle",
         "url": "https://open.spotify.com/album/2XarFqquxUGflYNEW8DkmQ"
       },
@@ -1247,6 +1227,26 @@
       "duration_ms": 185823,
       "name": "Sukuna Freestyle",
       "url": "https://open.spotify.com/track/46yDbFxszXw8BIEFWqeHxw"
+    },
+    {
+      "added_at": "2024-09-18 21:12:46",
+      "album": {
+        "name": "Sword & Sorcery",
+        "url": "https://open.spotify.com/album/1rkKP96HMoC6T9lDp7gNK4"
+      },
+      "artists": [
+        {
+          "name": "Rustage",
+          "url": "https://open.spotify.com/artist/6cd3XfCAc3e596RQW8P94H"
+        },
+        {
+          "name": "McGwire",
+          "url": "https://open.spotify.com/artist/411VUMJLq5DVLoU7OaBwk7"
+        }
+      ],
+      "duration_ms": 173142,
+      "name": "Devil's Luck",
+      "url": "https://open.spotify.com/track/0LcUDd9Pz0qSC1Tn09G4kn"
     },
     {
       "added_at": "2024-09-18 21:12:46",
@@ -1303,26 +1303,6 @@
     {
       "added_at": "2024-09-18 21:12:46",
       "album": {
-        "name": "SOLO",
-        "url": "https://open.spotify.com/album/2uUtMMIbcPIT5qHtab90CB"
-      },
-      "artists": [
-        {
-          "name": "Rustage",
-          "url": "https://open.spotify.com/artist/6cd3XfCAc3e596RQW8P94H"
-        },
-        {
-          "name": "anoravt",
-          "url": "https://open.spotify.com/artist/4szuM6PQ5KeTofZSykuhgK"
-        }
-      ],
-      "duration_ms": 171140,
-      "name": "SOLO",
-      "url": "https://open.spotify.com/track/2zkTK9vKqjNkLp4SOzpSXc"
-    },
-    {
-      "added_at": "2024-09-18 21:12:46",
-      "album": {
         "name": "Heart Attack",
         "url": "https://open.spotify.com/album/45zTQIoXr2QXHDM9DFgs9L"
       },
@@ -1339,6 +1319,26 @@
       "duration_ms": 98344,
       "name": "Heart Attack",
       "url": "https://open.spotify.com/track/3nSEvbi2v1z1QATbznIvTT"
+    },
+    {
+      "added_at": "2024-09-18 21:12:46",
+      "album": {
+        "name": "SOLO",
+        "url": "https://open.spotify.com/album/2uUtMMIbcPIT5qHtab90CB"
+      },
+      "artists": [
+        {
+          "name": "Rustage",
+          "url": "https://open.spotify.com/artist/6cd3XfCAc3e596RQW8P94H"
+        },
+        {
+          "name": "anoravt",
+          "url": "https://open.spotify.com/artist/4szuM6PQ5KeTofZSykuhgK"
+        }
+      ],
+      "duration_ms": 171140,
+      "name": "SOLO",
+      "url": "https://open.spotify.com/track/2zkTK9vKqjNkLp4SOzpSXc"
     },
     {
       "added_at": "2024-09-18 21:12:46",

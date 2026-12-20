@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKzoK95AbRy9.md) - [plain]
 
 > Your weekly update of the most played tracks right now \- Brazil.
 
-[Spotify](https://open.spotify.com/user/spotify) - 250,019 likes - 50 songs - 3 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 250,073 likes - 50 songs - 3 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKzoK95AbRy9.md) - [plain]
 | 46 | [DESFILE BÉLICO](https://open.spotify.com/track/5zghRet0cSO1q8HW5KOrr5) | [TOKIODK](https://open.spotify.com/artist/3l3kTDXnvYNA4u1kLLvLn2), [Pietro Zucaratto](https://open.spotify.com/artist/1NYy1PKT7lckH0Uph0xsD6) | [ESTILHAÇOS DE UM ANJO REBELDE \(COMPLETO\)](https://open.spotify.com/album/2EJVefQBNHegDF9PPK76CZ) | 3:12 |
 | 47 | [Apaga Apaga Apaga \- Ao Vivo](https://open.spotify.com/track/17tg01y3RhlfRKMnd333yL) | [Danilo e Davi](https://open.spotify.com/artist/5DaqVKaxeqDbJuxaIP9m4u) | [Toma Essa Verdade \(Ao Vivo\)](https://open.spotify.com/album/6vour1AXVo2RNRspJQjQoV) | 2:58 |
 | 48 | [Plano C \- Ao Vivo](https://open.spotify.com/track/6xQwzsTwW0GFeYfADodNsc) | [Zé Neto & Cristiano](https://open.spotify.com/artist/487N2T9nIPEHrlTZLL3SQs) | [Vocês & Deus \(Ao Vivo no Rio de Janeiro\)](https://open.spotify.com/album/7fF43JKZ1MTkFiWRzrkzcn) | 2:54 |
-| 49 | [Contagem Regressiva 2](https://open.spotify.com/track/20XfYXeABLuSrsZvmDG4Ef) | [Mc IG](https://open.spotify.com/artist/2q9wk5fkeU2C9CgCKdh4AN), [MC Ryan SP](https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY), [Menó Prodígio](https://open.spotify.com/artist/1CH99bkFw0BvyhuBfDzaNh), [MC Meno K](https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK), [Dj TC](https://open.spotify.com/artist/5b5iPEtmmilqQQJ673Va4s), [MC Jvila](https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO), [MUC4](https://open.spotify.com/artist/45tpYMlsyruhEpOVf6rE8M), [Mc Lele JP](https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY) | [Contagem Regressiva 2](https://open.spotify.com/album/5FY7oa5PBdo17l1AJ7O8MF) | 7:06 |
+| 49 | [Contagem Regressiva 2](https://open.spotify.com/track/20XfYXeABLuSrsZvmDG4Ef) | [Mc IG](https://open.spotify.com/artist/2q9wk5fkeU2C9CgCKdh4AN), [MC Ryan SP](https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY), [MC Jvila](https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO), [MC Meno K](https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK), [Dj TC](https://open.spotify.com/artist/5b5iPEtmmilqQQJ673Va4s), [MUC4](https://open.spotify.com/artist/45tpYMlsyruhEpOVf6rE8M), [Mc Lele JP](https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY), [Menó Prodígio](https://open.spotify.com/artist/1CH99bkFw0BvyhuBfDzaNh) | [Contagem Regressiva 2](https://open.spotify.com/album/5FY7oa5PBdo17l1AJ7O8MF) | 7:06 |
 | 50 | [Lembrança Boa](https://open.spotify.com/track/34Kc1t0lNHHH0OYIvFCWFh) | [Pedro e Benicio](https://open.spotify.com/artist/6fh11OgZMuzObXNUf4AEOr) | [Louca de Saudade](https://open.spotify.com/album/3F9jUoykqtz4OelTXFd2N5) | 2:13 |
 
-Snapshot ID: `Mri0YAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`

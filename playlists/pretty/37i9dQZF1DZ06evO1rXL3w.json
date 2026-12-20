@@ -1,13 +1,29 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2724,
+  "num_followers": 2722,
   "original_name": "This Is Kris Bowers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayMmAAAAAABxzGGaH1AGGoNREkLoDTvl",
+  "snapshot_id": "ayR3gAAAAABhFFMq/zQtrgYAnK9n/3QR",
   "tracks": [
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mr. Irrelevant (Music from the Motion Picture)",
+        "url": "https://open.spotify.com/album/0Z8RdnGl0uRp06WCrsb6Zu"
+      },
+      "artists": [
+        {
+          "name": "Kris Bowers",
+          "url": "https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ"
+        }
+      ],
+      "duration_ms": 100568,
+      "name": "Storm the Field",
+      "url": "https://open.spotify.com/track/6fm7g2NXmO7hyabeZMnT65"
+    },
     {
       "added_at": null,
       "album": {
@@ -268,9 +284,9 @@
           "url": "https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ"
         }
       ],
-      "duration_ms": 83301,
-      "name": "Almost Kiss - from the Netflix Series \"Queen Charlotte\"",
-      "url": "https://open.spotify.com/track/4clo8rW8pMDBKq6Ewz3APL"
+      "duration_ms": 152429,
+      "name": "Thank You - from the Netflix Series \"Queen Charlotte\"",
+      "url": "https://open.spotify.com/track/7DLgRYCtEARiOuZPYoWYfJ"
     },
     {
       "added_at": null,
@@ -316,9 +332,9 @@
           "url": "https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ"
         }
       ],
-      "duration_ms": 152429,
-      "name": "Thank You - from the Netflix Series \"Queen Charlotte\"",
-      "url": "https://open.spotify.com/track/7DLgRYCtEARiOuZPYoWYfJ"
+      "duration_ms": 83301,
+      "name": "Almost Kiss - from the Netflix Series \"Queen Charlotte\"",
+      "url": "https://open.spotify.com/track/4clo8rW8pMDBKq6Ewz3APL"
     },
     {
       "added_at": null,
@@ -380,9 +396,9 @@
           "url": "https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ"
         }
       ],
-      "duration_ms": 77970,
-      "name": "Nothing Could Keep Me Away - From the Netflix Series \u201cBridgerton Season Two\u201d",
-      "url": "https://open.spotify.com/track/6qgk650u7bie0MlLEMcndW"
+      "duration_ms": 47072,
+      "name": "Eloise & Theo - From the Netflix Series \u201cBridgerton Season Two\u201d",
+      "url": "https://open.spotify.com/track/1nqAZQ2aEWWl7m367vlMyH"
     },
     {
       "added_at": null,
@@ -399,22 +415,6 @@
       "duration_ms": 95465,
       "name": "Kiss and Tell - from the Netflix Series \"Queen Charlotte\"",
       "url": "https://open.spotify.com/track/4OjHxLkdHaRUVY8ogageyL"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Steps (Soundtrack from the Netflix Film)",
-        "url": "https://open.spotify.com/album/5QR57qRfOJVqqieBL1I0sW"
-      },
-      "artists": [
-        {
-          "name": "Kris Bowers",
-          "url": "https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ"
-        }
-      ],
-      "duration_ms": 89342,
-      "name": "Sisters",
-      "url": "https://open.spotify.com/track/2Fu2RKSNdvhhPNhY1hUJYE"
     }
   ],
   "unique_name": "This Is Kris Bowers",

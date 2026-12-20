@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd2F3qj8iYeN.md) - [plain]
 
 > Listen to the music that inspired Dune, curated by Hans Zimmer, plus tracks from all three films\. Dune: Part Three, in theatres soon.
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,745 likes - 54 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,749 likes - 54 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

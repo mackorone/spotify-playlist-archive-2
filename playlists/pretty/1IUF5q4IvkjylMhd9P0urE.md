@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1IUF5q4IvkjylMhd9P0urE.md) - [plain]
 
 > Our favourite new music, curated by the XL team.
 
-[XL Recordings](https://open.spotify.com/user/xlrecordings) - 16,753 likes - 130 songs - 7 hr 1 min
+[XL Recordings](https://open.spotify.com/user/xlrecordings) - 16,756 likes - 130 songs - 7 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -67,7 +67,7 @@ pretty - [cumulative](/playlists/cumulative/1IUF5q4IvkjylMhd9P0urE.md) - [plain]
 | 57 | [Go!](https://open.spotify.com/track/4lCIrVa8wxC1ItHo7iUpc5) | [iKeda](https://open.spotify.com/artist/0xP5DJaYjqU3oTOPbP7Skt) | [Go!](https://open.spotify.com/album/59ILYFRxCcj72Q2QW4JLZl) | 2:50 |
 | 58 | [Alyse](https://open.spotify.com/track/3KJ9LSGMl7vTZ1lHIP2CBZ) | [Shygirl](https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy) | [Alyse](https://open.spotify.com/album/3S4XqwT4tjFW1f6R1kmlo3) | 3:51 |
 | 59 | [Talk To Us](https://open.spotify.com/track/3seQbLVKLV93Gt3rLbala4) | [MJ Cole](https://open.spotify.com/artist/49GY4uPAwdlk5lSGtfKWYl), [A\. K\. Paul](https://open.spotify.com/artist/5Ur4wFDyKGnavclr0esWLe) | [Talk To Us](https://open.spotify.com/album/1oRLjsdxRcWHxjHCKQbQfF) | 3:15 |
-| 60 | [Tere Bin](https://open.spotify.com/track/4mlJPRX7pJ00ZhnSdTHiJg) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl) | [Tere Bin](https://open.spotify.com/album/6jbk6MREl2XfBhMqC2CtJn) | 3:27 |
+| 60 | [Tere Bin](https://open.spotify.com/track/4mlJPRX7pJ00ZhnSdTHiJg) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl), [Partners in Rhyme](https://open.spotify.com/artist/29EuGFxmto4dmwNkrthLK7) | [Tere Bin](https://open.spotify.com/album/6jbk6MREl2XfBhMqC2CtJn) | 3:27 |
 | 61 | [wish u](https://open.spotify.com/track/26IfYU72LrRxfi7sxvYNrl) | [The Twins](https://open.spotify.com/artist/6vsNRwGyyXmphFE9Lu27qi) | [wish u](https://open.spotify.com/album/0aKeyMr8TBJZ87ToNctoqF) | 1:50 |
 | 62 | [an apple a day](https://open.spotify.com/track/08IKQb7qhq6BnZDd8lDO9O) | [horsegiirL](https://open.spotify.com/artist/0auP293abZeTWwMUi3fZw2) | [an apple a day](https://open.spotify.com/album/4MRBQyuMxJgao3Z96O7mPn) | 5:16 |
 | 63 | [Year of the Dragon](https://open.spotify.com/track/7ga18SwJQ0nsigswfazZ9N) | [Bassvictim](https://open.spotify.com/artist/7f8ydynRRnrJBqWxevKLcM), [Worldpeace DMT](https://open.spotify.com/artist/48Nf4afKn9nV8OqgnTP7dV) | [Year of the Dragon](https://open.spotify.com/album/0jW3wSM0l8sOZNlBUYaul3) | 3:29 |

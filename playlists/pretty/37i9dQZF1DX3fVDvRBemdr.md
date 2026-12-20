@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 
 > De nieuwste Hollands & Volkspop\. Cover: Rene Froger & Tino Martin
 
-[Spotify](https://open.spotify.com/user/spotify) - 156,614 likes - 100 songs - 4 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 156,606 likes - 100 songs - 4 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 | 24 | [Jij Kan Alles Aan Me Kwijt](https://open.spotify.com/track/6DhYFNbxDluQpHxpmtfItH) | [Wesly Bronkhorst](https://open.spotify.com/artist/6PBYhsdRwm1WbQC4GvNiCp) | [Jij Kan Alles Aan Me Kwijt](https://open.spotify.com/album/0rlwG7ADxEP3ayDP2uAtjD) | 3:15 |
 | 25 | [Op de Bühne](https://open.spotify.com/track/0q45SqL7C7uG4u8UCbmz8p) | [Devon Donovan](https://open.spotify.com/artist/7wTuORIGm6GpISodPaFNX0) | [Op De Bühne](https://open.spotify.com/album/05PlHQmrLDUfgfELqcQmei) | 2:30 |
 | 26 | [Je Leeft Maar Ene Keer](https://open.spotify.com/track/2Kk1MCZRA7o5lQJ3Vwj8RH) | [Rene Karst](https://open.spotify.com/artist/3upXQVqKZlTKRES3LQ9VjO) | [Je Leeft Maar Ene Keer](https://open.spotify.com/album/02LlsDMwvj1bsTsUdNmgdN) | 3:04 |
-| 27 | [We Doen Het Vandaag](https://open.spotify.com/track/19PuSPNSIkWOydJeKmsy2n) | [Quincy](https://open.spotify.com/artist/4fRfbdOrNz7rMisq8Ff78c) | [We Doen Het Vandaag](https://open.spotify.com/album/0pIbgoavaKq189WidrFlOK) | 3:12 |
+| 27 | [We Doen Het Vandaag](https://open.spotify.com/track/19PuSPNSIkWOydJeKmsy2n) | [Quincy](https://open.spotify.com/artist/4fRfbdOrNz7rMisq8Ff78c) | [We Doen Het Vandaag](https://open.spotify.com/album/0pIbgoavaKq189WidrFlOK) | 3:13 |
 | 28 | [Hé Jij](https://open.spotify.com/track/6J8i09HsgwXGKVpbJa0UlM) | [Charelle](https://open.spotify.com/artist/4Jipfp3lXzbLWtJrzVPJqG) | [Hé Jij](https://open.spotify.com/album/6yp4xRj2PFBWu6UmAZq1fp) | 3:36 |
 | 29 | [Ze Noemen Mij Een Zangertje](https://open.spotify.com/track/1TXUthLsghZLPyXV3WJdAE) | [Danny Nicolay](https://open.spotify.com/artist/6BV68aodcpCUseKkS7CbOa) | [Ze Noemen Mij Een Zangertje](https://open.spotify.com/album/0As9cSK4jSNYHSr9eR74qu) | 2:28 |
 | 30 | [Vrienden Voor Altijd](https://open.spotify.com/track/3WmyRqkjV14uKcueq03IEV) | [Justen de Wildt](https://open.spotify.com/artist/3z2daXDBOR0uFDF3TB788X), [Sven Versteeg](https://open.spotify.com/artist/0NJI3CV8t7MIgRhC3Ov2vV), [Samantha Steenwijk](https://open.spotify.com/artist/74KdLwJ1opjUx5tahaMZo8) | [Vrienden Voor Altijd](https://open.spotify.com/album/6HUkKUsSc7gvuyQ4yLjbhI) | 2:47 |

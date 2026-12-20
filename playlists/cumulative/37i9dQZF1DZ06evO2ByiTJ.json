@@ -752,7 +752,7 @@
       ],
       "date_added": "2026-05-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 259079,
       "name": "F\u00e9 / De Valor em Valor (Ao Vivo)",
       "url": "https://open.spotify.com/track/7paEEGbwylvFQgP2Bnc9dH"
@@ -1212,6 +1212,24 @@
       "duration_ms": 258239,
       "name": "O Segredo Pra Vencer (Ao Vivo)",
       "url": "https://open.spotify.com/track/0nZ2CC7P8mGVsrC8dMEh8e"
+    },
+    {
+      "album": {
+        "name": "O Senhor Vai \u00e0 Frente (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6WQVikR3Yr91nqO3UQvfXR"
+      },
+      "artists": [
+        {
+          "name": "Elaine Martins",
+          "url": "https://open.spotify.com/artist/4rVAT3ktBeOdexcKic0mC8"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219986,
+      "name": "O Senhor Vai \u00e0 Frente (Ao Vivo)",
+      "url": "https://open.spotify.com/track/4RowkHkyTNOhIWxDrNwZ60"
     },
     {
       "album": {

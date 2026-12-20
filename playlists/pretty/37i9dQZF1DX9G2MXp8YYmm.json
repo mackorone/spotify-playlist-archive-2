@@ -1,6 +1,6 @@
 {
   "description": "Popun sevilen isimleri. Kapak: Ersay \u00dcner",
-  "num_followers": 186069,
+  "num_followers": 186090,
   "original_name": "Pop Radyo",
   "owner": {
     "name": "Spotify",
@@ -595,18 +595,22 @@
     {
       "added_at": "2026-12-15 10:00:16",
       "album": {
-        "name": "Ge\u00e7mi\u015f Ge\u00e7mi\u015fte",
-        "url": "https://open.spotify.com/album/4jQsJm1yAeMDObLT0G25ST"
+        "name": "Bu A\u015fk",
+        "url": "https://open.spotify.com/album/2A7WbHun5kFmeBcytyz8Kl"
       },
       "artists": [
         {
-          "name": "Emir Can \u0130\u011frek",
-          "url": "https://open.spotify.com/artist/4XP7cGw4t8BqZ8Du5q3bHg"
+          "name": "Samet Karde\u015fler",
+          "url": "https://open.spotify.com/artist/4Jah47VbnOtQGLtmdrDRXp"
+        },
+        {
+          "name": "S\u0131la \u015eahin",
+          "url": "https://open.spotify.com/artist/7p71hjdN4GlGgIsmCQIvuC"
         }
       ],
-      "duration_ms": 177023,
-      "name": "Ge\u00e7mi\u015f Ge\u00e7mi\u015fte",
-      "url": "https://open.spotify.com/track/7MQwZFRuBUutdsKEoMkwZe"
+      "duration_ms": 169375,
+      "name": "Bu A\u015fk",
+      "url": "https://open.spotify.com/track/6HZlnr3eRUrPY9nnMRhQ06"
     },
     {
       "added_at": "2026-12-15 10:00:16",
@@ -627,22 +631,18 @@
     {
       "added_at": "2026-12-15 10:00:16",
       "album": {
-        "name": "Bu A\u015fk",
-        "url": "https://open.spotify.com/album/2A7WbHun5kFmeBcytyz8Kl"
+        "name": "Ge\u00e7mi\u015f Ge\u00e7mi\u015fte",
+        "url": "https://open.spotify.com/album/4jQsJm1yAeMDObLT0G25ST"
       },
       "artists": [
         {
-          "name": "Samet Karde\u015fler",
-          "url": "https://open.spotify.com/artist/4Jah47VbnOtQGLtmdrDRXp"
-        },
-        {
-          "name": "S\u0131la \u015eahin",
-          "url": "https://open.spotify.com/artist/7p71hjdN4GlGgIsmCQIvuC"
+          "name": "Emir Can \u0130\u011frek",
+          "url": "https://open.spotify.com/artist/4XP7cGw4t8BqZ8Du5q3bHg"
         }
       ],
-      "duration_ms": 169375,
-      "name": "Bu A\u015fk",
-      "url": "https://open.spotify.com/track/6HZlnr3eRUrPY9nnMRhQ06"
+      "duration_ms": 177023,
+      "name": "Ge\u00e7mi\u015f Ge\u00e7mi\u015fte",
+      "url": "https://open.spotify.com/track/7MQwZFRuBUutdsKEoMkwZe"
     },
     {
       "added_at": "2026-12-15 10:00:16",
@@ -915,22 +915,6 @@
     {
       "added_at": "2026-12-15 10:00:16",
       "album": {
-        "name": "Ka\u00e7sam Gitsem",
-        "url": "https://open.spotify.com/album/4oxsJFAb6MdQpIBmOuoUGh"
-      },
-      "artists": [
-        {
-          "name": "Elif Buse Do\u011fan",
-          "url": "https://open.spotify.com/artist/56hgP8k96P8s7hQyMvXCHS"
-        }
-      ],
-      "duration_ms": 168864,
-      "name": "Ka\u00e7sam Gitsem",
-      "url": "https://open.spotify.com/track/6vmhvj2k8RyAoOy4BmD5Nc"
-    },
-    {
-      "added_at": "2026-12-15 10:00:16",
-      "album": {
         "name": "Bul Beni",
         "url": "https://open.spotify.com/album/3xWTi7rq9KVc4qPwX5uMTi"
       },
@@ -943,6 +927,22 @@
       "duration_ms": 214270,
       "name": "Bul Beni",
       "url": "https://open.spotify.com/track/79ZCY0rTnJ03lVjNmZgJ78"
+    },
+    {
+      "added_at": "2026-12-15 10:00:16",
+      "album": {
+        "name": "Ka\u00e7sam Gitsem",
+        "url": "https://open.spotify.com/album/4oxsJFAb6MdQpIBmOuoUGh"
+      },
+      "artists": [
+        {
+          "name": "Elif Buse Do\u011fan",
+          "url": "https://open.spotify.com/artist/56hgP8k96P8s7hQyMvXCHS"
+        }
+      ],
+      "duration_ms": 168864,
+      "name": "Ka\u00e7sam Gitsem",
+      "url": "https://open.spotify.com/track/6vmhvj2k8RyAoOy4BmD5Nc"
     },
     {
       "added_at": "2026-12-15 10:00:16",
@@ -1339,22 +1339,6 @@
     {
       "added_at": "2026-12-15 10:00:16",
       "album": {
-        "name": "Bana Sen Laz\u0131ms\u0131n",
-        "url": "https://open.spotify.com/album/2perBbJykm8mplu2gkrWip"
-      },
-      "artists": [
-        {
-          "name": "Tu\u011fkan",
-          "url": "https://open.spotify.com/artist/2h1EEQ0lD01lPKDRGisvL4"
-        }
-      ],
-      "duration_ms": 170878,
-      "name": "Bana Sen Laz\u0131ms\u0131n",
-      "url": "https://open.spotify.com/track/79w5nMsjhmdAy7PSvgOTrv"
-    },
-    {
-      "added_at": "2026-12-15 10:00:16",
-      "album": {
         "name": "Ac\u0131yor Kalbim",
         "url": "https://open.spotify.com/album/2svxTBuMYsgzUq6er9ROiA"
       },
@@ -1371,6 +1355,38 @@
       "duration_ms": 128804,
       "name": "Ac\u0131yor Kalbim",
       "url": "https://open.spotify.com/track/5at6EvpZwE8neKRrDrk7gI"
+    },
+    {
+      "added_at": "2026-12-15 10:00:16",
+      "album": {
+        "name": "Bana Sen Laz\u0131ms\u0131n",
+        "url": "https://open.spotify.com/album/2perBbJykm8mplu2gkrWip"
+      },
+      "artists": [
+        {
+          "name": "Tu\u011fkan",
+          "url": "https://open.spotify.com/artist/2h1EEQ0lD01lPKDRGisvL4"
+        }
+      ],
+      "duration_ms": 170878,
+      "name": "Bana Sen Laz\u0131ms\u0131n",
+      "url": "https://open.spotify.com/track/79w5nMsjhmdAy7PSvgOTrv"
+    },
+    {
+      "added_at": "2026-12-15 10:00:16",
+      "album": {
+        "name": "Bir Derdi Var",
+        "url": "https://open.spotify.com/album/5kbapXRrIIY7JCuXJU58uO"
+      },
+      "artists": [
+        {
+          "name": "VIBE",
+          "url": "https://open.spotify.com/artist/4eZlWM5DfDqRqKWYl0AHrL"
+        }
+      ],
+      "duration_ms": 177087,
+      "name": "Bir Derdi Var",
+      "url": "https://open.spotify.com/track/7qrhagyPGPoJLkXgibUfP3"
     },
     {
       "added_at": "2026-12-15 10:00:16",
@@ -1395,22 +1411,6 @@
       "duration_ms": 170307,
       "name": "Heyecan",
       "url": "https://open.spotify.com/track/7L3GLSWe2zd1YPwHLxJvR7"
-    },
-    {
-      "added_at": "2026-12-15 10:00:16",
-      "album": {
-        "name": "Bir Derdi Var",
-        "url": "https://open.spotify.com/album/5kbapXRrIIY7JCuXJU58uO"
-      },
-      "artists": [
-        {
-          "name": "VIBE",
-          "url": "https://open.spotify.com/artist/4eZlWM5DfDqRqKWYl0AHrL"
-        }
-      ],
-      "duration_ms": 177087,
-      "name": "Bir Derdi Var",
-      "url": "https://open.spotify.com/track/7qrhagyPGPoJLkXgibUfP3"
     },
     {
       "added_at": "2026-12-15 10:00:16",
@@ -1515,22 +1515,6 @@
     {
       "added_at": "2026-12-15 10:00:16",
       "album": {
-        "name": "G\u00fczeliz",
-        "url": "https://open.spotify.com/album/1MZkaDmNaKkDpJFPyAybo0"
-      },
-      "artists": [
-        {
-          "name": "Hakan Altun",
-          "url": "https://open.spotify.com/artist/2AhmWHekrahJri4f5e08Tf"
-        }
-      ],
-      "duration_ms": 170405,
-      "name": "G\u00fczeliz",
-      "url": "https://open.spotify.com/track/1Vkqgm6mSFV9loJc7YrvvC"
-    },
-    {
-      "added_at": "2026-12-15 10:00:16",
-      "album": {
         "name": "Benim Gibi Olmayacak",
         "url": "https://open.spotify.com/album/2rREPd63PJDPTqWDSjlpBw"
       },
@@ -1543,6 +1527,22 @@
       "duration_ms": 169714,
       "name": "Benim Gibi Olmayacak",
       "url": "https://open.spotify.com/track/7wLUC7Pj8YTNJ0WPnF2t2b"
+    },
+    {
+      "added_at": "2026-12-15 10:00:16",
+      "album": {
+        "name": "G\u00fczeliz",
+        "url": "https://open.spotify.com/album/1MZkaDmNaKkDpJFPyAybo0"
+      },
+      "artists": [
+        {
+          "name": "Hakan Altun",
+          "url": "https://open.spotify.com/artist/2AhmWHekrahJri4f5e08Tf"
+        }
+      ],
+      "duration_ms": 170405,
+      "name": "G\u00fczeliz",
+      "url": "https://open.spotify.com/track/1Vkqgm6mSFV9loJc7YrvvC"
     },
     {
       "added_at": "2026-12-15 10:00:16",
@@ -1627,22 +1627,6 @@
     {
       "added_at": "2026-12-15 10:00:16",
       "album": {
-        "name": "tenimde",
-        "url": "https://open.spotify.com/album/27JGA03aonoGSlRAJ33VEY"
-      },
-      "artists": [
-        {
-          "name": "aisu",
-          "url": "https://open.spotify.com/artist/6WCTGeTYQ71cApZr34u4er"
-        }
-      ],
-      "duration_ms": 121958,
-      "name": "tenimde",
-      "url": "https://open.spotify.com/track/7zJFIGXKzpZPAYslzdMIIW"
-    },
-    {
-      "added_at": "2026-12-15 10:00:16",
-      "album": {
         "name": "Kara G\u00f6zl\u00fcm",
         "url": "https://open.spotify.com/album/2M352Yf7ymjex8FYfVgszh"
       },
@@ -1659,6 +1643,22 @@
     {
       "added_at": "2026-12-15 10:00:16",
       "album": {
+        "name": "tenimde",
+        "url": "https://open.spotify.com/album/27JGA03aonoGSlRAJ33VEY"
+      },
+      "artists": [
+        {
+          "name": "aisu",
+          "url": "https://open.spotify.com/artist/6WCTGeTYQ71cApZr34u4er"
+        }
+      ],
+      "duration_ms": 121958,
+      "name": "tenimde",
+      "url": "https://open.spotify.com/track/7zJFIGXKzpZPAYslzdMIIW"
+    },
+    {
+      "added_at": "2026-12-15 10:00:16",
+      "album": {
         "name": "Anlatas\u0131m Var",
         "url": "https://open.spotify.com/album/2qMIz3YNB30GPbj6hTurWQ"
       },
@@ -1671,22 +1671,6 @@
       "duration_ms": 239051,
       "name": "Esmer Yang\u0131n",
       "url": "https://open.spotify.com/track/5vHOz4L13HSQuKTw6TXwxZ"
-    },
-    {
-      "added_at": "2026-12-15 10:00:16",
-      "album": {
-        "name": "Al\u0131\u015f\u0131r\u0131m Sand\u0131m",
-        "url": "https://open.spotify.com/album/4lfjn6Sthh7q4R5d3i1Sog"
-      },
-      "artists": [
-        {
-          "name": "Ceren Sagu",
-          "url": "https://open.spotify.com/artist/4F85cxjAmlT0r7DZKu3ABX"
-        }
-      ],
-      "duration_ms": 170420,
-      "name": "Al\u0131\u015f\u0131r\u0131m Sand\u0131m",
-      "url": "https://open.spotify.com/track/1kjfCYd1x5zF4dm0z9qxqv"
     },
     {
       "added_at": "2026-12-15 10:00:16",
@@ -1711,6 +1695,22 @@
       "duration_ms": 172015,
       "name": "\u00c7ingenem",
       "url": "https://open.spotify.com/track/6BeEKJEEaZlR2pyjrLDs4r"
+    },
+    {
+      "added_at": "2026-12-15 10:00:16",
+      "album": {
+        "name": "Al\u0131\u015f\u0131r\u0131m Sand\u0131m",
+        "url": "https://open.spotify.com/album/4lfjn6Sthh7q4R5d3i1Sog"
+      },
+      "artists": [
+        {
+          "name": "Ceren Sagu",
+          "url": "https://open.spotify.com/artist/4F85cxjAmlT0r7DZKu3ABX"
+        }
+      ],
+      "duration_ms": 170420,
+      "name": "Al\u0131\u015f\u0131r\u0131m Sand\u0131m",
+      "url": "https://open.spotify.com/track/1kjfCYd1x5zF4dm0z9qxqv"
     },
     {
       "added_at": "2026-12-15 10:00:16",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJfnUiYjUKT.md) - [plain]
 
 > The very best in new music from around the world, with Carrie Okay on the cover.
 
-[Spotify](https://open.spotify.com/user/spotify) - 534,063 likes - 100 songs - 5 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 534,127 likes - 100 songs - 5 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJfnUiYjUKT.md) - [plain]
 | 52 | [Tequila Bottles](https://open.spotify.com/track/3U5CSJj0UpYf7OVvm1RImT) | [Matt Schuster](https://open.spotify.com/artist/4HNYqvVDimiWSfGfSyGJGD) | [Tequila Bottles](https://open.spotify.com/album/37OcpLpVJhJgvxUD3n1ffr) | 2:48 |
 | 53 | [Gang Unit](https://open.spotify.com/track/5nOamZNlv6lnrskeggyDQR) | [Chuckyy](https://open.spotify.com/artist/0HRGx78eQaMqoHoopLfi2h) | [Gang Unit](https://open.spotify.com/album/0B2AQyUjMUigPiAYGBInnr) | 1:48 |
 | 54 | [U & I](https://open.spotify.com/track/7eo41j7dIQhLHIn3NNEgZP) | [DJ Seinfeld](https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q) | [U & I](https://open.spotify.com/album/25pqVBr2l9TX991CVYhgIz) | 3:57 |
-| 55 | [One Two](https://open.spotify.com/track/2OUZjkiEiIoCHb99fGVd9P) | [Wallie the Sensei](https://open.spotify.com/artist/6cUpFVxDYWed9WxtC4QgC5) | [One Two](https://open.spotify.com/album/0avWkgnm1Zf9rfHoGm7f0o) | 3:21 |
+| 55 | [One Two](https://open.spotify.com/track/2OUZjkiEiIoCHb99fGVd9P) | [Wallie the Sensei](https://open.spotify.com/artist/6cUpFVxDYWed9WxtC4QgC5) | [One Two](https://open.spotify.com/album/0avWkgnm1Zf9rfHoGm7f0o) | 3:16 |
 | 56 | [Let Me Get My One](https://open.spotify.com/track/3SGrRuriJGGFYVSsUvwuAz) | [Teezo Touchdown](https://open.spotify.com/artist/0fGcIStdT1OpFFhOC7Wp36) | [Let Me Get My One](https://open.spotify.com/album/0pYRPbf2IWYfauwdnmA4mR) | 3:06 |
 | 57 | [Obvious](https://open.spotify.com/track/4qAamqiWiVgytULtdLaoGL) | [Isaac Levi](https://open.spotify.com/artist/4g75VELuqAmS29Xhlu7ZFC) | [Obvious](https://open.spotify.com/album/6soJ7Du51wA2xzQ93UPDK1) | 3:04 |
 | 58 | [Keeping It Light](https://open.spotify.com/track/2B1Z66rZMgzAZLdo8Rklvb) | [Sarah Julia](https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ) | [Keeping It Light](https://open.spotify.com/album/1dJSr69DIlgS6trwAvGRQ0) | 2:46 |

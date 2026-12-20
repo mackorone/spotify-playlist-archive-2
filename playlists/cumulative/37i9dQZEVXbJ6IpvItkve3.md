@@ -4,7 +4,7 @@
 
 > Your daily update of the most played tracks right now \- Israel.
 
-1,537 songs - 3 day 14 hr 49 min
+1,538 songs - 3 day 14 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -670,7 +670,7 @@
 | [אהבה ראשונה](https://open.spotify.com/track/6JPlSTk7mpboMx3VRxiFTC) | [נדב חנציס](https://open.spotify.com/artist/4ZXLucEFePscKcgUlD0Sf9) | [שירים בפתקים](https://open.spotify.com/album/3W7rpLDKrMVpNR0UwINLb2) | 3:01 | 2026-02-10 |  |
 | [אהבות ליום אחד](https://open.spotify.com/track/5N9I2p1Z9K4hi6Rs6FmgNF) | [Noam Bettan](https://open.spotify.com/artist/0RzO7EUuiJ1urqHiJecPdn) | [מעל המים](https://open.spotify.com/album/6Q3omzaKTo5xT39LJqUEfb) | 3:05 | 2026-01-25 | 2026-01-27 |
 | [אהבת אותי](https://open.spotify.com/track/1hPyp13B8rWWxAduMcPsdM) | [Tuna](https://open.spotify.com/artist/17pbOSPIn3lmY0vHhOlKGL), [Ravid Plotnik](https://open.spotify.com/artist/2JQK9mzxqKz16lSgICHDTx) | [רובים ותלתלים](https://open.spotify.com/album/2IUqqrHhooIUMDoSHvSknW) | 2:44 | 2025-05-31 | 2025-07-20 |
-| [אהבת השם](https://open.spotify.com/track/0rNhXjwIf1748jqeHo3n6z) | [בן צור](https://open.spotify.com/artist/13Bny64Z0lG2BQFHhrMTPb) | [חלק א' \- הוויה](https://open.spotify.com/album/4fZUiRvlUJrLzW9WNvocrV) | 2:15 | 2026-02-25 |  |
+| [אהבת השם](https://open.spotify.com/track/0rNhXjwIf1748jqeHo3n6z) | [בן צור](https://open.spotify.com/artist/13Bny64Z0lG2BQFHhrMTPb) | [חלק א' \- הוויה](https://open.spotify.com/album/4fZUiRvlUJrLzW9WNvocrV) | 2:15 | 2026-02-25 | 2026-12-20 |
 | [אהבת חיי](https://open.spotify.com/track/4T87Z2bkvgdLI9sECWYF7i) | [חנן בן ארי](https://open.spotify.com/artist/343YYaA5MSjiZZ5cGyTr4u) | [אהבת חיי](https://open.spotify.com/album/74pNigP1FQzmaxpCt5cOxq) | 3:27 | 2025-12-06 | 2025-12-12 |
 | [אהבת חיי](https://open.spotify.com/track/0A1D1YYzOJjpqUTImCkIgA) | [רואי אדם](https://open.spotify.com/artist/0UaHRQkfX3cJ90fsXYvjjG) | [אהבת חיי](https://open.spotify.com/album/6MCx3UTuwxqibfwN5QCtrf) | 3:01 | 2026-02-13 |  |
 | [אהובי](https://open.spotify.com/track/1FbTqrNXhdbrqyCfwQQ4yb) | [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [MOR 4FM](https://open.spotify.com/album/0l8TkW3OM88I8OpzkdA4f1) | 3:19 | 2026-01-02 | 2026-03-15 |
@@ -1023,7 +1023,7 @@
 | [ילד מטריה](https://open.spotify.com/track/29ZGOiRf0t8zjvz5JwwdM4) | [עטרה אוריה](https://open.spotify.com/artist/2B5CIVuJLzMYbtw6ViL85R) | [ילד מטריה](https://open.spotify.com/album/0RMHBV15CrRX9qvub7MjwN) | 3:10 | 2023-07-22 | 2023-09-30 |
 | [ילדה מטורפת](https://open.spotify.com/track/43xdB1ayCiXibE6oi0Ybz6) | [Bar Tzabary](https://open.spotify.com/artist/3lDTgudSVNR05wyiJ1RptF) | [ילדה מטורפת](https://open.spotify.com/album/2qVyCGj4HVWXVheRxpVRhD) | 3:34 | 2026-07-24 | 2026-08-23 |
 | [ילדה מטורפת](https://open.spotify.com/track/5e6drWIXYtTwW6EFOwTU65) | [Bar Tzabary](https://open.spotify.com/artist/3lDTgudSVNR05wyiJ1RptF) | [איזה כיף לחיות](https://open.spotify.com/album/3LZ4TBWlBTszjrU3LNTRPy) | 3:34 | 2026-08-22 |  |
-| [ילדה מטורפת \(מיוחד למצעד השנתי תשפ"ו\)](https://open.spotify.com/track/6ZT08N4tOjUZyD3JaO6bhS) | [Itay Levi](https://open.spotify.com/artist/6VdxGMRiiFQhI8F0FkuQZg), [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX), [כאן גימל](https://open.spotify.com/artist/4WQlIWFXTbWSeWLfEqXYhx) | [ילדה מטורפת \(מיוחד למצעד השנתי תשפ"ו\)](https://open.spotify.com/album/3StQSwD5C6leWnoN7jCJXd) | 3:30 | 2026-08-23 |  |
+| [ילדה מטורפת \(מיוחד למצעד השנתי תשפ"ו\)](https://open.spotify.com/track/6ZT08N4tOjUZyD3JaO6bhS) | [Itay Levi](https://open.spotify.com/artist/6VdxGMRiiFQhI8F0FkuQZg), [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX), [כאן גימל](https://open.spotify.com/artist/4WQlIWFXTbWSeWLfEqXYhx) | [ילדה מטורפת \(מיוחד למצעד השנתי תשפ"ו\)](https://open.spotify.com/album/3StQSwD5C6leWnoN7jCJXd) | 3:30 | 2026-08-23 | 2026-12-20 |
 | [ים הרחמים](https://open.spotify.com/track/5OLFgqtdjdZJVByMwUEZfg) | [Kobi Aflalo](https://open.spotify.com/artist/0xYY2tRJGTvQC6rPjk758w) | [בא מן השתיקה](https://open.spotify.com/album/5KsNUKsnSKIrYH8X23Ykgi) | 3:59 | 2023-04-26 | 2023-04-28 |
 | [יצאה שבת](https://open.spotify.com/track/4f15d7Qc81qw4LKMAQhfYz) | [Omer Adam](https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL) | [סוף העולם](https://open.spotify.com/album/1wkBFAYxB3n1hriR7rAZlT) | 3:08 | 2023-06-02 | 2023-09-14 |
 | [יצאת לטיול](https://open.spotify.com/track/5X7EZzrGDp4YgzdFW3ZdZU) | [Omer Adam](https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL) | [תסמינים של פרידה](https://open.spotify.com/album/5zW2JPL3VdVwRwntUZ0F43) | 3:19 | 2025-06-11 | 2025-09-12 |
@@ -1081,7 +1081,7 @@
 | [לא נרגע](https://open.spotify.com/track/3u2kyAe7mj38p6ETztE5mP) | [Avihai Hollender](https://open.spotify.com/artist/7xdmWLAYEUMdYhgoYMZge1) | [לא נרגע](https://open.spotify.com/album/4ORqv9AlK35BYbO9SZTMSF) | 3:17 | 2023-01-13 | 2023-01-16 |
 | [לא קונה אותי](https://open.spotify.com/track/5Ix2aNOllVyb7gsyu8aQag) | [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [MOR 6FM](https://open.spotify.com/album/3rpO1L7WvEFCrt1StiqaEy) | 2:55 | 2026-06-02 |  |
 | [לא קונה אותי / כל העיר יודעת \- Live](https://open.spotify.com/track/6wHzsXtcX4vVSV91pd4vdD) | [Itay Levi](https://open.spotify.com/artist/6VdxGMRiiFQhI8F0FkuQZg), [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [לא קונה אותי / כל העיר יודעת \(Live\)](https://open.spotify.com/album/2DifUQ3LOZIxKlRgR8PvUE) | 4:51 | 2026-10-31 | 2026-11-24 |
-| [לא שבת ולא שלום](https://open.spotify.com/track/5W8FripY28nqThH37zmSHn) | [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [MOR 6FM](https://open.spotify.com/album/3rpO1L7WvEFCrt1StiqaEy) | 3:33 | 2026-08-16 | 2026-12-19 |
+| [לא שבת ולא שלום](https://open.spotify.com/track/5W8FripY28nqThH37zmSHn) | [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [MOR 6FM](https://open.spotify.com/album/3rpO1L7WvEFCrt1StiqaEy) | 3:33 | 2026-08-16 |  |
 | [לא שומעת \(Prod\. by Triangle\)](https://open.spotify.com/track/6CbXdfNyGnHf8hxFR5cAxD) | [Agam Buhbut](https://open.spotify.com/artist/3JPKPnzWJGjccn8SnjwA5i) | [לא שומעת \(Prod\. by Triangle\)](https://open.spotify.com/album/3nxNC2KSRt306Go8ELMh87) | 2:53 | 2023-03-29 | 2023-04-12 |
 | [לא שם](https://open.spotify.com/track/0yr0G0YFJcfsU38nP2OUCT) | [Osher Cohen](https://open.spotify.com/artist/2LUB7PhWK2j2obgSTeD3GN) | [Life Lately](https://open.spotify.com/album/3TEETsW2tjzuqXArpb53sz) | 4:13 | 2026-02-17 | 2026-05-13 |
 | [לא תיקח לי את האושר](https://open.spotify.com/track/6O06JhXqGKnz3fGa0v7vyC) | [אודיה](https://open.spotify.com/artist/28jEBK1RysfSUBHFofFflA) | [השם יעזור](https://open.spotify.com/album/5tuYABXBjwZ5aUYQHmXzNk) | 3:31 | 2026-05-18 | 2026-06-05 |
@@ -1433,6 +1433,7 @@
 | [רוקד כל כך יפה](https://open.spotify.com/track/1vCqClcWSEiIGQ8IjkSfBd) | [ליעד מאיר](https://open.spotify.com/artist/0pv7p5CElqhjhzyPD4eXpe) | [רוקד כל כך יפה](https://open.spotify.com/album/4xpVZ6u53lUR6z7M9RtZI5) | 2:14 | 2026-10-18 | 2026-12-15 |
 | [רוקד לי על העצב](https://open.spotify.com/track/5R2KoD3IlLRvCPHVhwdaEe) | [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [רוקד לי על העצב](https://open.spotify.com/album/0RcgspZ4OvKayfaPDS1gcY) | 2:58 | 2025-05-14 | 2026-11-13 |
 | [רוקד עם הכאב](https://open.spotify.com/track/4ra4WsUIRDxIQ6p0l5t276) | [פאר טסי](https://open.spotify.com/artist/24HI9hevLjIQtj7xp2CeHs) | [כוחה של אהבה](https://open.spotify.com/album/2L5KLSiiUaV5xJRKZ0tXTB) | 4:01 | 2025-09-19 | 2026-02-20 |
+| [רוקד עם הלב](https://open.spotify.com/track/1xYAEkDL152PK4q7Fu9t1O) | [משתתפי הפסטיגל](https://open.spotify.com/artist/0ehy5mA5ijLfloflQwKPsb), [Amir Banai](https://open.spotify.com/artist/74a4xDP0bWmZm74Bo8Ndj9) | [TOP SECRET פסטיגל \- שירי התחרות](https://open.spotify.com/album/2iuNedS45koMvnZWkR97or) | 2:38 | 2026-12-20 |  |
 | [רוקי](https://open.spotify.com/track/1oZbzZEpWVtmwMjxo12SzV) | [אודיה](https://open.spotify.com/artist/28jEBK1RysfSUBHFofFflA) | [Van da'M](https://open.spotify.com/album/4f4oaIUkUWwveb5KZe1pNx) | 3:09 | 2025-10-06 | 2026-05-16 |
 | [רוקנרול](https://open.spotify.com/track/2tFX3wqEPyya8k2bS8pHqW) | [Omer Adam](https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL) | [לחנים שבורים](https://open.spotify.com/album/6qBbLMrB32FOw0uitKl2RR) | 2:43 | 2024-11-11 | 2025-03-16 |
 | [רחוב המשבר](https://open.spotify.com/track/3sehBAUnI9J14iGW2KOEdk) | [פאר טסי](https://open.spotify.com/artist/24HI9hevLjIQtj7xp2CeHs) | [רדיו שטח 3](https://open.spotify.com/album/16r1AhCbAHBrumtC2LOKW2) | 3:47 | 2025-06-30 | 2025-07-13 |

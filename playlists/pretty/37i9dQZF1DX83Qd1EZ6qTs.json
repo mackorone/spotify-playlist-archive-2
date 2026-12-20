@@ -1,6 +1,6 @@
 {
   "description": "Ease out your mind with the rhythmic Tabla sounds, from Indian maestros & modern geniuses. Cover : Zakir Hussain",
-  "num_followers": 9922,
+  "num_followers": 9926,
   "original_name": "ECHO : Tabla Rhythms",
   "owner": {
     "name": "Spotify",
@@ -259,22 +259,6 @@
     {
       "added_at": "2025-07-09 11:42:50",
       "album": {
-        "name": "Tabla and Beyond",
-        "url": "https://open.spotify.com/album/0ejADj4ASGiKt2Tn9mlZHM"
-      },
-      "artists": [
-        {
-          "name": "Zakir Hussain",
-          "url": "https://open.spotify.com/artist/6DDCjHWtL6jTl1B5wG8tF6"
-        }
-      ],
-      "duration_ms": 722400,
-      "name": "The Great Indian Desert",
-      "url": "https://open.spotify.com/track/2G79o24ysNqEFAu93OddNd"
-    },
-    {
-      "added_at": "2025-07-09 11:42:50",
-      "album": {
         "name": "Tabla Yoga Healing",
         "url": "https://open.spotify.com/album/1X0MXAy0e7W7lIvv4CJeBB"
       },
@@ -287,6 +271,22 @@
       "duration_ms": 205571,
       "name": "Earth Kingdom",
       "url": "https://open.spotify.com/track/3t5fjhDsIRJ6x15Tzg9mDc"
+    },
+    {
+      "added_at": "2025-07-09 11:42:50",
+      "album": {
+        "name": "Tabla and Beyond",
+        "url": "https://open.spotify.com/album/0ejADj4ASGiKt2Tn9mlZHM"
+      },
+      "artists": [
+        {
+          "name": "Zakir Hussain",
+          "url": "https://open.spotify.com/artist/6DDCjHWtL6jTl1B5wG8tF6"
+        }
+      ],
+      "duration_ms": 722400,
+      "name": "The Great Indian Desert",
+      "url": "https://open.spotify.com/track/2G79o24ysNqEFAu93OddNd"
     },
     {
       "added_at": "2025-07-09 11:42:50",
@@ -347,22 +347,6 @@
     {
       "added_at": "2025-07-09 11:42:50",
       "album": {
-        "name": "The World's Musical Traditions, Vol. 10: Tabla Tarang--Melody on Drums",
-        "url": "https://open.spotify.com/album/0DJueTg43GmAiEKG50wAIJ"
-      },
-      "artists": [
-        {
-          "name": "Kamalesh Maitra",
-          "url": "https://open.spotify.com/artist/3QumuwOoJQCbexmiDt9s51"
-        }
-      ],
-      "duration_ms": 588133,
-      "name": "Raag Bhupal Todi",
-      "url": "https://open.spotify.com/track/4vZXN5gsRpEcsDJdIwTJJJ"
-    },
-    {
-      "added_at": "2025-07-09 11:42:50",
-      "album": {
         "name": "TablaTrap",
         "url": "https://open.spotify.com/album/0k3N7vIB6q6AKwQN1XycNQ"
       },
@@ -375,6 +359,22 @@
       "duration_ms": 220488,
       "name": "TablaTrap",
       "url": "https://open.spotify.com/track/0iw0rCaC2gw63fo8MqI0Hn"
+    },
+    {
+      "added_at": "2025-07-09 11:42:50",
+      "album": {
+        "name": "The World's Musical Traditions, Vol. 10: Tabla Tarang--Melody on Drums",
+        "url": "https://open.spotify.com/album/0DJueTg43GmAiEKG50wAIJ"
+      },
+      "artists": [
+        {
+          "name": "Kamalesh Maitra",
+          "url": "https://open.spotify.com/artist/3QumuwOoJQCbexmiDt9s51"
+        }
+      ],
+      "duration_ms": 588133,
+      "name": "Raag Bhupal Todi",
+      "url": "https://open.spotify.com/track/4vZXN5gsRpEcsDJdIwTJJJ"
     },
     {
       "added_at": "2025-07-09 11:42:50",
@@ -563,22 +563,6 @@
     {
       "added_at": "2025-07-09 11:42:50",
       "album": {
-        "name": "Get Recharged! \u2013 World Fusion",
-        "url": "https://open.spotify.com/album/7uAdx4T1tcIpMMSDFSiwdL"
-      },
-      "artists": [
-        {
-          "name": "Anuradha Pal",
-          "url": "https://open.spotify.com/artist/3dwrhshMCjEwJxJDEbWXWT"
-        }
-      ],
-      "duration_ms": 320640,
-      "name": "Rhythmic Passion",
-      "url": "https://open.spotify.com/track/7sxcB99i4Bm0RJ3qwY3hrl"
-    },
-    {
-      "added_at": "2025-07-09 11:42:50",
-      "album": {
         "name": "Synergy",
         "url": "https://open.spotify.com/album/4SnossBXBAwj2DtVPNH2jt"
       },
@@ -595,6 +579,22 @@
       "duration_ms": 348615,
       "name": "Tabla Solo - Taal Rupak",
       "url": "https://open.spotify.com/track/5cdhZYN3heCcIaZyyj4nWs"
+    },
+    {
+      "added_at": "2025-07-09 11:42:50",
+      "album": {
+        "name": "Get Recharged! \u2013 World Fusion",
+        "url": "https://open.spotify.com/album/7uAdx4T1tcIpMMSDFSiwdL"
+      },
+      "artists": [
+        {
+          "name": "Anuradha Pal",
+          "url": "https://open.spotify.com/artist/3dwrhshMCjEwJxJDEbWXWT"
+        }
+      ],
+      "duration_ms": 320640,
+      "name": "Rhythmic Passion",
+      "url": "https://open.spotify.com/track/7sxcB99i4Bm0RJ3qwY3hrl"
     },
     {
       "added_at": "2025-07-09 11:42:50",
@@ -655,6 +655,22 @@
     {
       "added_at": "2025-07-09 11:42:50",
       "album": {
+        "name": "Wander",
+        "url": "https://open.spotify.com/album/0NtsRlMtC5jJiPwi8QxlJG"
+      },
+      "artists": [
+        {
+          "name": "Ishaan Ghosh",
+          "url": "https://open.spotify.com/artist/6wyqjy0sSEo1nosRslokLL"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "Wander",
+      "url": "https://open.spotify.com/track/7j53xRQzT5VXy5hz8WnQLT"
+    },
+    {
+      "added_at": "2025-07-09 11:42:50",
+      "album": {
         "name": "Top 25 Fusion Ringtunes",
         "url": "https://open.spotify.com/album/1FNe4CLnDIwT9GBfxAIwJ1"
       },
@@ -675,18 +691,18 @@
     {
       "added_at": "2025-07-09 11:42:50",
       "album": {
-        "name": "Wander",
-        "url": "https://open.spotify.com/album/0NtsRlMtC5jJiPwi8QxlJG"
+        "name": "Get Recharged! \u2013 World Fusion",
+        "url": "https://open.spotify.com/album/7uAdx4T1tcIpMMSDFSiwdL"
       },
       "artists": [
         {
-          "name": "Ishaan Ghosh",
-          "url": "https://open.spotify.com/artist/6wyqjy0sSEo1nosRslokLL"
+          "name": "Anuradha Pal",
+          "url": "https://open.spotify.com/artist/3dwrhshMCjEwJxJDEbWXWT"
         }
       ],
-      "duration_ms": 180000,
-      "name": "Wander",
-      "url": "https://open.spotify.com/track/7j53xRQzT5VXy5hz8WnQLT"
+      "duration_ms": 408888,
+      "name": "Ecstasy",
+      "url": "https://open.spotify.com/track/3cpUVxVvbZ42OhVC7MF07h"
     },
     {
       "added_at": "2025-07-09 11:42:50",
@@ -707,22 +723,6 @@
       "duration_ms": 278316,
       "name": "LITTLE KRISHNA'S DANCE",
       "url": "https://open.spotify.com/track/1ab08g5dW8AIEJzXcD561V"
-    },
-    {
-      "added_at": "2025-07-09 11:42:50",
-      "album": {
-        "name": "Get Recharged! \u2013 World Fusion",
-        "url": "https://open.spotify.com/album/7uAdx4T1tcIpMMSDFSiwdL"
-      },
-      "artists": [
-        {
-          "name": "Anuradha Pal",
-          "url": "https://open.spotify.com/artist/3dwrhshMCjEwJxJDEbWXWT"
-        }
-      ],
-      "duration_ms": 408888,
-      "name": "Ecstasy",
-      "url": "https://open.spotify.com/track/3cpUVxVvbZ42OhVC7MF07h"
     },
     {
       "added_at": "2025-07-09 11:42:50",
@@ -775,6 +775,22 @@
     {
       "added_at": "2025-07-09 11:42:50",
       "album": {
+        "name": "Taaleem: Tabla Solos",
+        "url": "https://open.spotify.com/album/3mjbUgpIzaDUbT3uTGFARj"
+      },
+      "artists": [
+        {
+          "name": "Anuradha Pal",
+          "url": "https://open.spotify.com/artist/3dwrhshMCjEwJxJDEbWXWT"
+        }
+      ],
+      "duration_ms": 570506,
+      "name": "Drut Teentaal (Tabla solo)",
+      "url": "https://open.spotify.com/track/3lduWcXFj4zjMVsSlL4qdd"
+    },
+    {
+      "added_at": "2025-07-09 11:42:50",
+      "album": {
         "name": "Euphoria",
         "url": "https://open.spotify.com/album/4BD93NQSsyizGs0sEIffLy"
       },
@@ -787,22 +803,6 @@
       "duration_ms": 196374,
       "name": "Euphoria",
       "url": "https://open.spotify.com/track/25gcjUAUwRC2CH7uLkh9aN"
-    },
-    {
-      "added_at": "2025-07-09 11:42:50",
-      "album": {
-        "name": "Taaleem- Tabla Solos",
-        "url": "https://open.spotify.com/album/3mjbUgpIzaDUbT3uTGFARj"
-      },
-      "artists": [
-        {
-          "name": "Anuradha Pal",
-          "url": "https://open.spotify.com/artist/3dwrhshMCjEwJxJDEbWXWT"
-        }
-      ],
-      "duration_ms": 570506,
-      "name": "Drut Teentaal (Tabla solo)",
-      "url": "https://open.spotify.com/track/3lduWcXFj4zjMVsSlL4qdd"
     },
     {
       "added_at": "2025-07-09 11:42:50",

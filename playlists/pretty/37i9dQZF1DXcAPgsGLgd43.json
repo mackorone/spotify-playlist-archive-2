@@ -1,6 +1,6 @@
 {
   "description": "The pulse of Latin House \ud83c\udf00 featuring Andruss & Juos",
-  "num_followers": 123768,
+  "num_followers": 123790,
   "original_name": "Latin House",
   "owner": {
     "name": "Spotify",
@@ -1831,22 +1831,6 @@
     {
       "added_at": "2026-12-11 05:00:51",
       "album": {
-        "name": "Mi Gentee EP",
-        "url": "https://open.spotify.com/album/6RStukcwjW3DzS9eR9BJKG"
-      },
-      "artists": [
-        {
-          "name": "Chinonegro",
-          "url": "https://open.spotify.com/artist/22aMI6KbqOX9MdtGK58fyY"
-        }
-      ],
-      "duration_ms": 208782,
-      "name": "Mi Gentee",
-      "url": "https://open.spotify.com/track/4LLkiwgCnowzc4vosFDJGQ"
-    },
-    {
-      "added_at": "2026-12-11 05:00:51",
-      "album": {
         "name": "Vida",
         "url": "https://open.spotify.com/album/49WSoPCFjeCJPcLxkyYrrI"
       },
@@ -1871,6 +1855,22 @@
     {
       "added_at": "2026-12-11 05:00:51",
       "album": {
+        "name": "Mi Gentee EP",
+        "url": "https://open.spotify.com/album/6RStukcwjW3DzS9eR9BJKG"
+      },
+      "artists": [
+        {
+          "name": "Chinonegro",
+          "url": "https://open.spotify.com/artist/22aMI6KbqOX9MdtGK58fyY"
+        }
+      ],
+      "duration_ms": 208782,
+      "name": "Mi Gentee",
+      "url": "https://open.spotify.com/track/4LLkiwgCnowzc4vosFDJGQ"
+    },
+    {
+      "added_at": "2026-12-11 05:00:51",
+      "album": {
         "name": "Maracuya",
         "url": "https://open.spotify.com/album/1WdOhzT6Wc46jKegklKBgp"
       },
@@ -1887,22 +1887,26 @@
     {
       "added_at": "2026-12-11 05:00:51",
       "album": {
-        "name": "La Gata",
-        "url": "https://open.spotify.com/album/3v9ML87T9upUOXhPNSMEF8"
+        "name": "Morenita",
+        "url": "https://open.spotify.com/album/1tVe5NkJfNSwnEArPYH5Yr"
       },
       "artists": [
         {
-          "name": "Antho Decks",
-          "url": "https://open.spotify.com/artist/1nPH0F1TGQSBWHa76MKBie"
+          "name": "Cumbiafrica",
+          "url": "https://open.spotify.com/artist/72zmP13MQQhZHt4Kl0FOTs"
         },
         {
-          "name": "PolyRhythm",
-          "url": "https://open.spotify.com/artist/22B7oQnW4uoL75IbCuyoLY"
+          "name": "Lucas Estrada",
+          "url": "https://open.spotify.com/artist/2tndYCXQneCV4jtoWRwVpz"
+        },
+        {
+          "name": "Paradise Inc.",
+          "url": "https://open.spotify.com/artist/67vOeDGgGxBetc1ckJH6Ka"
         }
       ],
-      "duration_ms": 144390,
-      "name": "La Gata",
-      "url": "https://open.spotify.com/track/4qZeDhG7rRoNysWzpoglkC"
+      "duration_ms": 178816,
+      "name": "Morenita",
+      "url": "https://open.spotify.com/track/76UOMh4rQocYNavvGLgGiw"
     },
     {
       "added_at": "2026-12-11 05:00:51",
@@ -1931,26 +1935,22 @@
     {
       "added_at": "2026-12-11 05:00:51",
       "album": {
-        "name": "Morenita",
-        "url": "https://open.spotify.com/album/1tVe5NkJfNSwnEArPYH5Yr"
+        "name": "La Gata",
+        "url": "https://open.spotify.com/album/3v9ML87T9upUOXhPNSMEF8"
       },
       "artists": [
         {
-          "name": "Cumbiafrica",
-          "url": "https://open.spotify.com/artist/72zmP13MQQhZHt4Kl0FOTs"
+          "name": "Antho Decks",
+          "url": "https://open.spotify.com/artist/1nPH0F1TGQSBWHa76MKBie"
         },
         {
-          "name": "Lucas Estrada",
-          "url": "https://open.spotify.com/artist/2tndYCXQneCV4jtoWRwVpz"
-        },
-        {
-          "name": "Paradise Inc.",
-          "url": "https://open.spotify.com/artist/67vOeDGgGxBetc1ckJH6Ka"
+          "name": "PolyRhythm",
+          "url": "https://open.spotify.com/artist/22B7oQnW4uoL75IbCuyoLY"
         }
       ],
-      "duration_ms": 178816,
-      "name": "Morenita",
-      "url": "https://open.spotify.com/track/76UOMh4rQocYNavvGLgGiw"
+      "duration_ms": 144390,
+      "name": "La Gata",
+      "url": "https://open.spotify.com/track/4qZeDhG7rRoNysWzpoglkC"
     },
     {
       "added_at": "2026-12-11 05:00:51",

@@ -1,12 +1,12 @@
 {
   "description": "These are some independent rock bands you need to hear.",
-  "num_followers": 1547,
+  "num_followers": 1559,
   "original_name": "Unsigned Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAHiNopqYtXPWaAKdEkPEfY0C9P1wT5",
+  "snapshot_id": "AAAHjIDwlo9ZutQtdQ6L1g+/gBPRutgS",
   "tracks": [
     {
       "added_at": "2026-08-18 04:07:14",
@@ -1555,6 +1555,74 @@
       "duration_ms": 282206,
       "name": "Running Away",
       "url": "https://open.spotify.com/track/3IdgfJzNlctF8JVMjcreDB"
+    },
+    {
+      "added_at": "2026-12-19 15:18:06",
+      "album": {
+        "name": "Promet\u00edan",
+        "url": "https://open.spotify.com/album/0G14frgJHvUCtWmr3CM5I7"
+      },
+      "artists": [
+        {
+          "name": "Maldita Entrop\u00eda",
+          "url": "https://open.spotify.com/artist/2X3UQkEVrVa5W2gokbsyBt"
+        }
+      ],
+      "duration_ms": 205590,
+      "name": "Promet\u00edan",
+      "url": "https://open.spotify.com/track/4jWNzkWyCuR4SZNXwEAssc"
+    },
+    {
+      "added_at": "2026-12-19 21:24:01",
+      "album": {
+        "name": "All Girls Are The Same (Cover Version)",
+        "url": "https://open.spotify.com/album/5NUi3Mpj2W7v3Wk4VutDGW"
+      },
+      "artists": [
+        {
+          "name": "Andrew Wilson",
+          "url": "https://open.spotify.com/artist/7nJeosmDpSeqMG1gjzuRLk"
+        },
+        {
+          "name": "Joshua Castle",
+          "url": "https://open.spotify.com/artist/6ymdWyI0XmEOfWmzIpZqim"
+        }
+      ],
+      "duration_ms": 172290,
+      "name": "All Girls Are The Same - Cover Version",
+      "url": "https://open.spotify.com/track/0CZbCAmLMWoFW2EKqyu8mv"
+    },
+    {
+      "added_at": "2026-12-19 23:12:33",
+      "album": {
+        "name": "Resonant Actions",
+        "url": "https://open.spotify.com/album/1wZviJwYiEQgC6BdlKEhN5"
+      },
+      "artists": [
+        {
+          "name": "Louis Armato",
+          "url": "https://open.spotify.com/artist/05gtbmJpuir1A6qAB0MmLV"
+        }
+      ],
+      "duration_ms": 219584,
+      "name": "Resonant Actions",
+      "url": "https://open.spotify.com/track/6Jn6NEwaLavYNtymOl9Y49"
+    },
+    {
+      "added_at": "2026-12-19 23:16:15",
+      "album": {
+        "name": "Let Them Talk",
+        "url": "https://open.spotify.com/album/0JY0B1B759q0QsKnOzmAsU"
+      },
+      "artists": [
+        {
+          "name": "Harley Olivia",
+          "url": "https://open.spotify.com/artist/0NUdYtWcipuS3w8k8w3hRo"
+        }
+      ],
+      "duration_ms": 288386,
+      "name": "This Is Your Captain Speaking",
+      "url": "https://open.spotify.com/track/1bnSTeasf6UMJJlTuvPYVS"
     }
   ],
   "unique_name": "Unsigned Rock",

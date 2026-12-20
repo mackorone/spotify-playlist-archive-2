@@ -1763,6 +1763,36 @@
     },
     {
       "album": {
+        "name": "Last Dance",
+        "url": "https://open.spotify.com/album/78JtDVMB2kcXw5e7n7bLPg"
+      },
+      "artists": [
+        {
+          "name": "Painted Over Rust",
+          "url": "https://open.spotify.com/artist/0dUr6HD60bL2VtMpvohoRx"
+        },
+        {
+          "name": "Julian Simeonov",
+          "url": "https://open.spotify.com/artist/0vLGcYusvxYRyY4Sj9CZfp"
+        },
+        {
+          "name": "Teodor Iwanusiw",
+          "url": "https://open.spotify.com/artist/373HzENE5PTKYlteq4Pfyk"
+        },
+        {
+          "name": "Carlos Rios",
+          "url": "https://open.spotify.com/artist/6ubxatxad2La39Qna95dGH"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247500,
+      "name": "Echo Chamber",
+      "url": "https://open.spotify.com/track/1jTPArHnFf6IasHAZCagY9"
+    },
+    {
+      "album": {
         "name": "Eco friendly",
         "url": "https://open.spotify.com/album/4JD9UxKxUa3Ar8FaX0QvUq"
       },
@@ -3761,6 +3791,24 @@
     },
     {
       "album": {
+        "name": "Mommy Issues",
+        "url": "https://open.spotify.com/album/55ZYJ16DJwAdur0TlrUmi4"
+      },
+      "artists": [
+        {
+          "name": "Triiiplesixxx",
+          "url": "https://open.spotify.com/artist/55rQFsoNEHp3uIpF8mrhDI"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174187,
+      "name": "Mommy Issues",
+      "url": "https://open.spotify.com/track/4kWupAt7IpR5MdP9RwAiqW"
+    },
+    {
+      "album": {
         "name": "Don't Forget the Roll",
         "url": "https://open.spotify.com/album/5wuEmaSZr4KX0WxiXCVyjk"
       },
@@ -4911,6 +4959,24 @@
     },
     {
       "album": {
+        "name": "Resonant Actions",
+        "url": "https://open.spotify.com/album/1wZviJwYiEQgC6BdlKEhN5"
+      },
+      "artists": [
+        {
+          "name": "Louis Armato",
+          "url": "https://open.spotify.com/artist/05gtbmJpuir1A6qAB0MmLV"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219584,
+      "name": "Resonant Actions",
+      "url": "https://open.spotify.com/track/6Jn6NEwaLavYNtymOl9Y49"
+    },
+    {
+      "album": {
         "name": "Reveal",
         "url": "https://open.spotify.com/album/21O7YHeOghdgNHX1E76AeC"
       },
@@ -5790,6 +5856,24 @@
       "duration_ms": 214842,
       "name": "Tell Me No Lies - Single Edit",
       "url": "https://open.spotify.com/track/6CbrodR7Czvh2gOSzlheTw"
+    },
+    {
+      "album": {
+        "name": "Temptation",
+        "url": "https://open.spotify.com/album/5z74fnC5RK2Jnqa96MHrwe"
+      },
+      "artists": [
+        {
+          "name": "Reckoned With",
+          "url": "https://open.spotify.com/artist/2no5q2Qeob9MpKmn3eriJB"
+        }
+      ],
+      "date_added": "2026-12-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 317700,
+      "name": "Temptation",
+      "url": "https://open.spotify.com/track/7r0eg0nmwqvXdTUKekt1E4"
     },
     {
       "album": {

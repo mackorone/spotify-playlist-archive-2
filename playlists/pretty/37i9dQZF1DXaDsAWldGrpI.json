@@ -1,6 +1,6 @@
 {
   "description": "Your favorite artists, recorded live - just like you were there! Cover: Treaty Oak Revival",
-  "num_followers": 143305,
+  "num_followers": 143301,
   "original_name": "Country Live",
   "owner": {
     "name": "Spotify",
@@ -571,6 +571,22 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
+        "name": "HIGH AND A(LIVE)",
+        "url": "https://open.spotify.com/album/1q6FBBTLay0BuSkMFgOVOL"
+      },
+      "artists": [
+        {
+          "name": "Keith Urban",
+          "url": "https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf"
+        }
+      ],
+      "duration_ms": 188200,
+      "name": "You Get What You Give - Live from the HIGH AND ALIVE WORLD TOUR",
+      "url": "https://open.spotify.com/track/3G5OWChi7RlexYHqzWsn9I"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
         "name": "Thomas Rhett Live From Fenway Park",
         "url": "https://open.spotify.com/album/350LbZri3dtBkAMAFqvXlS"
       },
@@ -587,22 +603,6 @@
       "duration_ms": 317168,
       "name": "Somethin' 'Bout A Woman - Live From Fenway Park",
       "url": "https://open.spotify.com/track/6pCBIdt549KZRupgHVLG02"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "HIGH AND A(LIVE)",
-        "url": "https://open.spotify.com/album/1q6FBBTLay0BuSkMFgOVOL"
-      },
-      "artists": [
-        {
-          "name": "Keith Urban",
-          "url": "https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf"
-        }
-      ],
-      "duration_ms": 188200,
-      "name": "You Get What You Give - Live from the HIGH AND ALIVE WORLD TOUR",
-      "url": "https://open.spotify.com/track/3G5OWChi7RlexYHqzWsn9I"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -727,22 +727,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Live",
-        "url": "https://open.spotify.com/album/1oqiAakWVX3wj3URQ1CaoO"
-      },
-      "artists": [
-        {
-          "name": "Alison Krauss & Union Station",
-          "url": "https://open.spotify.com/artist/0OTnx2X2FDXeewcm72lavT"
-        }
-      ],
-      "duration_ms": 261839,
-      "name": "When You Say Nothing At All - Live From The Louisville Palace, Kentucky / 2002",
-      "url": "https://open.spotify.com/track/3QRwconsUHckZPZeZJqEf0"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "FISHIN' IN THE DARK (Live from the Road)",
         "url": "https://open.spotify.com/album/5zBeDeoGCCBq8OYdtYQcKl"
       },
@@ -759,18 +743,34 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Haywire (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/3d1QX5vNzJbqbZLTZoxFaZ"
+        "name": "Hell Of A Year (Live on NYE at Dickie\u2019s Arena)",
+        "url": "https://open.spotify.com/album/2Xvak7Itiz0k6TscKPvtc3"
       },
       "artists": [
         {
-          "name": "Josh Turner",
-          "url": "https://open.spotify.com/artist/7vCtweS8UVAXTyau2j0rDT"
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
         }
       ],
-      "duration_ms": 225173,
-      "name": "Your Man - Live In Ohio/2009",
-      "url": "https://open.spotify.com/track/0Rf194SGlahVwho1MUtA12"
+      "duration_ms": 293076,
+      "name": "Hell of a Year - Live on NYE at Dickie\u2019s Arena",
+      "url": "https://open.spotify.com/track/1YFVngXPyBAaKcj2T3IrPG"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "Live",
+        "url": "https://open.spotify.com/album/1oqiAakWVX3wj3URQ1CaoO"
+      },
+      "artists": [
+        {
+          "name": "Alison Krauss & Union Station",
+          "url": "https://open.spotify.com/artist/0OTnx2X2FDXeewcm72lavT"
+        }
+      ],
+      "duration_ms": 261839,
+      "name": "When You Say Nothing At All - Live From The Louisville Palace, Kentucky / 2002",
+      "url": "https://open.spotify.com/track/3QRwconsUHckZPZeZJqEf0"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -791,6 +791,22 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
+        "name": "Haywire (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/3d1QX5vNzJbqbZLTZoxFaZ"
+      },
+      "artists": [
+        {
+          "name": "Josh Turner",
+          "url": "https://open.spotify.com/artist/7vCtweS8UVAXTyau2j0rDT"
+        }
+      ],
+      "duration_ms": 225173,
+      "name": "Your Man - Live In Ohio/2009",
+      "url": "https://open.spotify.com/track/0Rf194SGlahVwho1MUtA12"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
         "name": "Speak Now World Tour Live",
         "url": "https://open.spotify.com/album/6fyR4wBPwLHKcRtxgd4sGh"
       },
@@ -803,22 +819,6 @@
       "duration_ms": 245973,
       "name": "Ours - Live/2011",
       "url": "https://open.spotify.com/track/68QyrSzpnoU04AAhE5z8lj"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "Hell Of A Year (Live on NYE at Dickie\u2019s Arena)",
-        "url": "https://open.spotify.com/album/2Xvak7Itiz0k6TscKPvtc3"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 293076,
-      "name": "Hell of a Year - Live on NYE at Dickie\u2019s Arena",
-      "url": "https://open.spotify.com/track/1YFVngXPyBAaKcj2T3IrPG"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1419,22 +1419,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Arkansas Diamond/Copperhead Road (Live from Cain's Ballroom)",
-        "url": "https://open.spotify.com/album/5jnUVBr7vgLnuz1DssPxcx"
-      },
-      "artists": [
-        {
-          "name": "Waylon Wyatt",
-          "url": "https://open.spotify.com/artist/6Ff2omMMZOd8FWNqb980Ol"
-        }
-      ],
-      "duration_ms": 236132,
-      "name": "Arkansas Diamond - Live from Cain's Ballroom",
-      "url": "https://open.spotify.com/track/1K4FZAVYsgffBDUIBeVvIV"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "Let Her Cry (Live at the Horseshoe, University of South Carolina, Columbia, SC, 4/19/1996)",
         "url": "https://open.spotify.com/album/2U08jVY5Rbd50VO1jvtyF4"
       },
@@ -1447,6 +1431,22 @@
       "duration_ms": 323421,
       "name": "Let Her Cry - Live at the Horseshoe, University of South Carolina, Columbia, SC, 4/19/1996",
       "url": "https://open.spotify.com/track/50hNcAvdqytGjew7mjM6A1"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "Arkansas Diamond/Copperhead Road (Live from Cain's Ballroom)",
+        "url": "https://open.spotify.com/album/5jnUVBr7vgLnuz1DssPxcx"
+      },
+      "artists": [
+        {
+          "name": "Waylon Wyatt",
+          "url": "https://open.spotify.com/artist/6Ff2omMMZOd8FWNqb980Ol"
+        }
+      ],
+      "duration_ms": 236132,
+      "name": "Arkansas Diamond - Live from Cain's Ballroom",
+      "url": "https://open.spotify.com/track/1K4FZAVYsgffBDUIBeVvIV"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1703,18 +1703,18 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Live at Billy Bob's Texas",
-        "url": "https://open.spotify.com/album/1PkurrIW7Sc98yl29ySlEm"
+        "name": "One Bad Habit (Live)",
+        "url": "https://open.spotify.com/album/2WHkHvzjILIUTrxNR7yq5Y"
       },
       "artists": [
         {
-          "name": "Johnny Lee",
-          "url": "https://open.spotify.com/artist/45rAZqRt5nUUMatQzk8qJu"
+          "name": "Tim McGraw",
+          "url": "https://open.spotify.com/artist/6roFdX1y5BYSbp60OTJWMd"
         }
       ],
-      "duration_ms": 242369,
-      "name": "Lookin' For Love",
-      "url": "https://open.spotify.com/track/1dWA2xldshVfzaVFBU1mq5"
+      "duration_ms": 196022,
+      "name": "One Bad Habit - Live",
+      "url": "https://open.spotify.com/track/459HlWTIWPXEPG5b6QXttu"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1739,18 +1739,18 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "One Bad Habit (Live)",
-        "url": "https://open.spotify.com/album/2WHkHvzjILIUTrxNR7yq5Y"
+        "name": "Still The One: Live From Vegas",
+        "url": "https://open.spotify.com/album/7w8yxmTdAltZOJdzMMm3KC"
       },
       "artists": [
         {
-          "name": "Tim McGraw",
-          "url": "https://open.spotify.com/artist/6roFdX1y5BYSbp60OTJWMd"
+          "name": "Shania Twain",
+          "url": "https://open.spotify.com/artist/5e4Dhzv426EvQe3aDb64jL"
         }
       ],
-      "duration_ms": 196022,
-      "name": "One Bad Habit - Live",
-      "url": "https://open.spotify.com/track/459HlWTIWPXEPG5b6QXttu"
+      "duration_ms": 297640,
+      "name": "(If You're Not In It For Love) I'm Outta Here! - Live",
+      "url": "https://open.spotify.com/track/3awAtCdmdZukTe4S0WGOz4"
     }
   ],
   "unique_name": "Country Live",

@@ -1,6 +1,6 @@
 {
   "description": "100% ska en espa\u00f1ol. FBC en portada.",
-  "num_followers": 493013,
+  "num_followers": 493015,
   "original_name": "Ska Latino ",
   "owner": {
     "name": "Spotify",
@@ -999,6 +999,26 @@
     {
       "added_at": "2026-12-04 06:00:41",
       "album": {
+        "name": "Masacrados Por La Felicidad",
+        "url": "https://open.spotify.com/album/2ShR2NhAnFCSzyoTADk3tS"
+      },
+      "artists": [
+        {
+          "name": "Santaferia",
+          "url": "https://open.spotify.com/artist/22QaKKmBIH3QiotuG30W3o"
+        },
+        {
+          "name": "Macha",
+          "url": "https://open.spotify.com/artist/16QcrGi8KouBjobR8dEIoz"
+        }
+      ],
+      "duration_ms": 203695,
+      "name": "Golpes En El Coraz\u00f3n",
+      "url": "https://open.spotify.com/track/09uXwwlVhiRpSpmcRoLJFP"
+    },
+    {
+      "added_at": "2026-12-04 06:00:41",
+      "album": {
         "name": "Frecuencia Extrema",
         "url": "https://open.spotify.com/album/4JrqAwLYv9qODsJ8QogUbA"
       },
@@ -1031,26 +1051,6 @@
       "duration_ms": 208909,
       "name": "Y Te Aprovechas",
       "url": "https://open.spotify.com/track/7wvzKAujTdye9Elv6lySCJ"
-    },
-    {
-      "added_at": "2026-12-04 06:00:41",
-      "album": {
-        "name": "Masacrados Por La Felicidad",
-        "url": "https://open.spotify.com/album/2ShR2NhAnFCSzyoTADk3tS"
-      },
-      "artists": [
-        {
-          "name": "Santaferia",
-          "url": "https://open.spotify.com/artist/22QaKKmBIH3QiotuG30W3o"
-        },
-        {
-          "name": "Macha",
-          "url": "https://open.spotify.com/artist/16QcrGi8KouBjobR8dEIoz"
-        }
-      ],
-      "duration_ms": 203695,
-      "name": "Golpes En El Coraz\u00f3n",
-      "url": "https://open.spotify.com/track/09uXwwlVhiRpSpmcRoLJFP"
     },
     {
       "added_at": "2026-12-04 06:00:41",
@@ -1435,18 +1435,22 @@
     {
       "added_at": "2026-12-04 06:00:41",
       "album": {
-        "name": "Inflammable",
-        "url": "https://open.spotify.com/album/4jaLhhO7r5c920fcAaW0Al"
+        "name": "Fuegos del barrio",
+        "url": "https://open.spotify.com/album/4Xq4HVyPAewLj2LnKAY0WB"
       },
       "artists": [
         {
-          "name": "Skampida",
-          "url": "https://open.spotify.com/artist/2gFTHPd5iboV0IvQgsATno"
+          "name": "La Pegatina",
+          "url": "https://open.spotify.com/artist/4xvB67czbtvemGVXGa81oK"
+        },
+        {
+          "name": "Eskorzo",
+          "url": "https://open.spotify.com/artist/766jwjrI3TM0rZvmNdzNx8"
         }
       ],
-      "duration_ms": 171693,
-      "name": "La Manifestacion",
-      "url": "https://open.spotify.com/track/1eQ9gQAcNDVSNqVHREotR9"
+      "duration_ms": 218623,
+      "name": "Impura",
+      "url": "https://open.spotify.com/track/6nzYm2iQKGrui6A1k5GVok"
     },
     {
       "added_at": "2026-12-04 06:00:41",
@@ -1471,42 +1475,18 @@
     {
       "added_at": "2026-12-04 06:00:41",
       "album": {
-        "name": "Fuegos del barrio",
-        "url": "https://open.spotify.com/album/4Xq4HVyPAewLj2LnKAY0WB"
+        "name": "Inflammable",
+        "url": "https://open.spotify.com/album/4jaLhhO7r5c920fcAaW0Al"
       },
       "artists": [
         {
-          "name": "La Pegatina",
-          "url": "https://open.spotify.com/artist/4xvB67czbtvemGVXGa81oK"
-        },
-        {
-          "name": "Eskorzo",
-          "url": "https://open.spotify.com/artist/766jwjrI3TM0rZvmNdzNx8"
+          "name": "Skampida",
+          "url": "https://open.spotify.com/artist/2gFTHPd5iboV0IvQgsATno"
         }
       ],
-      "duration_ms": 218623,
-      "name": "Impura",
-      "url": "https://open.spotify.com/track/6nzYm2iQKGrui6A1k5GVok"
-    },
-    {
-      "added_at": "2026-12-04 06:00:41",
-      "album": {
-        "name": "El Noa Noa",
-        "url": "https://open.spotify.com/album/7xnbpk68Ce4n0mrz6Bk1ol"
-      },
-      "artists": [
-        {
-          "name": "Tomo Como Rey",
-          "url": "https://open.spotify.com/artist/7DGQ1BwG33jSlcQC6krZLD"
-        },
-        {
-          "name": "Hermanos Ilabaca",
-          "url": "https://open.spotify.com/artist/0PyhxG9e14b5UvwUH0X3Qd"
-        }
-      ],
-      "duration_ms": 198000,
-      "name": "El Noa Noa",
-      "url": "https://open.spotify.com/track/50LU52gDwAHLVRzpFiZyQ0"
+      "duration_ms": 171693,
+      "name": "La Manifestacion",
+      "url": "https://open.spotify.com/track/1eQ9gQAcNDVSNqVHREotR9"
     },
     {
       "added_at": "2026-12-04 06:00:41",
@@ -1543,6 +1523,26 @@
       "duration_ms": 198823,
       "name": "El Color de tus Ojos",
       "url": "https://open.spotify.com/track/6Cx6IG27uQ0pb4HryzN3VV"
+    },
+    {
+      "added_at": "2026-12-04 06:00:41",
+      "album": {
+        "name": "El Noa Noa",
+        "url": "https://open.spotify.com/album/7xnbpk68Ce4n0mrz6Bk1ol"
+      },
+      "artists": [
+        {
+          "name": "Tomo Como Rey",
+          "url": "https://open.spotify.com/artist/7DGQ1BwG33jSlcQC6krZLD"
+        },
+        {
+          "name": "Hermanos Ilabaca",
+          "url": "https://open.spotify.com/artist/0PyhxG9e14b5UvwUH0X3Qd"
+        }
+      ],
+      "duration_ms": 198000,
+      "name": "El Noa Noa",
+      "url": "https://open.spotify.com/track/50LU52gDwAHLVRzpFiZyQ0"
     },
     {
       "added_at": "2026-12-04 06:00:41",
@@ -1711,18 +1711,22 @@
     {
       "added_at": "2026-12-04 06:00:41",
       "album": {
-        "name": "Botella de Merlot",
-        "url": "https://open.spotify.com/album/1GvebAPY5P5xGfZKuhyo7t"
+        "name": "En Vivo Desde el Teatro Metrop\u00f3litan",
+        "url": "https://open.spotify.com/album/1zU1ZCHv0ZlTJNOmyCqzVc"
       },
       "artists": [
         {
-          "name": "Itaca Band",
-          "url": "https://open.spotify.com/artist/1tQtaouRCs37gaJVi7HTYR"
+          "name": "Out Of Control Army",
+          "url": "https://open.spotify.com/artist/71j95n0DvSMJIYUcTk3lQy"
+        },
+        {
+          "name": "Panteon Rococo",
+          "url": "https://open.spotify.com/artist/11mqrDSFRRz8g0Wb3syJj5"
         }
       ],
-      "duration_ms": 160836,
-      "name": "Botella de Merlot",
-      "url": "https://open.spotify.com/track/0MhyN8pMl3iHkU8snasiLl"
+      "duration_ms": 241306,
+      "name": "Fuera de Control - En Vivo",
+      "url": "https://open.spotify.com/track/1XRXgTDztVIYcgGY6iwEzd"
     },
     {
       "added_at": "2026-12-04 06:00:41",
@@ -1747,22 +1751,18 @@
     {
       "added_at": "2026-12-04 06:00:41",
       "album": {
-        "name": "En Vivo Desde el Teatro Metrop\u00f3litan",
-        "url": "https://open.spotify.com/album/1zU1ZCHv0ZlTJNOmyCqzVc"
+        "name": "Botella de Merlot",
+        "url": "https://open.spotify.com/album/1GvebAPY5P5xGfZKuhyo7t"
       },
       "artists": [
         {
-          "name": "Out Of Control Army",
-          "url": "https://open.spotify.com/artist/71j95n0DvSMJIYUcTk3lQy"
-        },
-        {
-          "name": "Panteon Rococo",
-          "url": "https://open.spotify.com/artist/11mqrDSFRRz8g0Wb3syJj5"
+          "name": "Itaca Band",
+          "url": "https://open.spotify.com/artist/1tQtaouRCs37gaJVi7HTYR"
         }
       ],
-      "duration_ms": 241306,
-      "name": "Fuera de Control - En Vivo",
-      "url": "https://open.spotify.com/track/1XRXgTDztVIYcgGY6iwEzd"
+      "duration_ms": 160836,
+      "name": "Botella de Merlot",
+      "url": "https://open.spotify.com/track/0MhyN8pMl3iHkU8snasiLl"
     }
   ],
   "unique_name": "Ska Latino ",

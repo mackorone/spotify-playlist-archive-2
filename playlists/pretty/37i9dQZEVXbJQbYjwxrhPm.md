@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbJQbYjwxrhPm.md) - [plain]
 
 > Your weekly update of the most played tracks right now \- Bulgaria.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,039 likes - 50 songs - 2 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,041 likes - 50 songs - 2 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbJQbYjwxrhPm.md) - [plain]
 | 49 | [Вдига му бившата](https://open.spotify.com/track/3iiSZNHW0SScG7pvi0fIUv) | [Selina](https://open.spotify.com/artist/583wxBpo6S1maGz1bqYekZ) | [Вдига му бившата](https://open.spotify.com/album/2jz1sg31aNS943JsYNaxl6) | 3:13 |
 | 50 | [Роклята ти пада](https://open.spotify.com/track/4SAkhbT3gRgT0vMhxQnwtT) | [Galin](https://open.spotify.com/artist/5amPFw5XVlNzP7uSKBXtai), [Yanitsa](https://open.spotify.com/artist/3a4iT4FdFp6x0IqVTl47vR) | [Роклята ти пада](https://open.spotify.com/album/21G1yBasNLkT1pjFXbMG7f) | 3:50 |
 
-Snapshot ID: `Mri0YAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 
 > sometimes i can be evil without even trying..\. sometimes i'm tryin\. cover: Faye Wong <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack here\~</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,184,104 likes - 157 songs - 9 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,184,414 likes - 157 songs - 9 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

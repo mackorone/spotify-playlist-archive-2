@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayHUgAAAAABp5IPuHQIjAOHfHWmMgpWo",
+  "snapshot_id": "ayXJAAAAAAD6zs/cqfDFdphkCMZRcbNx",
   "tracks": [
     {
       "added_at": null,
@@ -136,9 +136,9 @@
           "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
         }
       ],
-      "duration_ms": 197760,
-      "name": "Dirty Deeds",
-      "url": "https://open.spotify.com/track/467yP2IMsETCOa6SYeaaIG"
+      "duration_ms": 213840,
+      "name": "Have You Ever Seen the Rain?",
+      "url": "https://open.spotify.com/track/3Z900JDFWm60pRruOQXf5H"
     },
     {
       "added_at": null,
@@ -200,9 +200,9 @@
           "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
         }
       ],
-      "duration_ms": 213840,
-      "name": "Have You Ever Seen the Rain?",
-      "url": "https://open.spotify.com/track/3Z900JDFWm60pRruOQXf5H"
+      "duration_ms": 197760,
+      "name": "Dirty Deeds",
+      "url": "https://open.spotify.com/track/467yP2IMsETCOa6SYeaaIG"
     },
     {
       "added_at": null,
@@ -239,22 +239,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Love Is All Around",
-        "url": "https://open.spotify.com/album/4gupToLDb6Q3wV8QUsxeeM"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 143640,
-      "name": "Love Is All Around",
-      "url": "https://open.spotify.com/track/6XnxqKeKxH9yl5VnDfKnjV"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Dream Into It",
         "url": "https://open.spotify.com/album/4Trti87I17wUxMIymbKcZG"
       },
@@ -271,6 +255,22 @@
       "duration_ms": 216865,
       "name": "Wildside - feat. Joan Jett",
       "url": "https://open.spotify.com/track/1zaXFoTfjdNpZyMHnlWGSj"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Love Is All Around",
+        "url": "https://open.spotify.com/album/4gupToLDb6Q3wV8QUsxeeM"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 143640,
+      "name": "Love Is All Around",
+      "url": "https://open.spotify.com/track/6XnxqKeKxH9yl5VnDfKnjV"
     },
     {
       "added_at": null,
@@ -432,9 +432,9 @@
           "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
         }
       ],
-      "duration_ms": 219753,
-      "name": "You're Too Possessive - Shadow Album Version",
-      "url": "https://open.spotify.com/track/08IQvjiqabLSgYgsyDGVLJ"
+      "duration_ms": 125249,
+      "name": "Bits and Pieces - Shadow Album Version",
+      "url": "https://open.spotify.com/track/3NjqEggOYg41LipCEXu2gN"
     },
     {
       "added_at": null,
@@ -496,9 +496,9 @@
           "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
         }
       ],
-      "duration_ms": 261574,
-      "name": "Wait for Me - Shadow Album Version",
-      "url": "https://open.spotify.com/track/5KSXmK0e0jWp4LLaO6xYhk"
+      "duration_ms": 219753,
+      "name": "You're Too Possessive - Shadow Album Version",
+      "url": "https://open.spotify.com/track/08IQvjiqabLSgYgsyDGVLJ"
     },
     {
       "added_at": null,
@@ -519,22 +519,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "First Sessions",
-        "url": "https://open.spotify.com/album/7i1OFBJxdffF2n51eE8DWv"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 161066,
-      "name": "I Want You",
-      "url": "https://open.spotify.com/track/3k3HYJsn50Gq3dEwD43tA1"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Good Music",
         "url": "https://open.spotify.com/album/2bwQ6NSbu002DTWRKIbk6D"
       },
@@ -547,6 +531,22 @@
       "duration_ms": 345000,
       "name": "Good Music",
       "url": "https://open.spotify.com/track/3H3e9wWaEjGDjPxZYVkNHp"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "First Sessions",
+        "url": "https://open.spotify.com/album/7i1OFBJxdffF2n51eE8DWv"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 161066,
+      "name": "I Want You",
+      "url": "https://open.spotify.com/track/3k3HYJsn50Gq3dEwD43tA1"
     },
     {
       "added_at": null,
@@ -624,9 +624,9 @@
           "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
         }
       ],
-      "duration_ms": 125249,
-      "name": "Bits and Pieces - Shadow Album Version",
-      "url": "https://open.spotify.com/track/3NjqEggOYg41LipCEXu2gN"
+      "duration_ms": 261574,
+      "name": "Wait for Me - Shadow Album Version",
+      "url": "https://open.spotify.com/track/5KSXmK0e0jWp4LLaO6xYhk"
     },
     {
       "added_at": null,
@@ -727,22 +727,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Flashback",
-        "url": "https://open.spotify.com/album/0VuwTQocDzfql2T14ARdHL"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 215440,
-      "name": "Activity Grrrl",
-      "url": "https://open.spotify.com/track/2AcF2eTslhoR8ktNt03rlc"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Up Your Alley",
         "url": "https://open.spotify.com/album/2pkv3nrNrwtUdT8VNWwt5U"
       },
@@ -759,6 +743,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Flashback",
+        "url": "https://open.spotify.com/album/0VuwTQocDzfql2T14ARdHL"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 215440,
+      "name": "Activity Grrrl",
+      "url": "https://open.spotify.com/track/2AcF2eTslhoR8ktNt03rlc"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Sinner",
         "url": "https://open.spotify.com/album/6qang4P5Ki0TKkQUl61hZc"
       },
@@ -771,42 +771,6 @@
       "duration_ms": 188053,
       "name": "Androgynous",
       "url": "https://open.spotify.com/track/6Dks5KMCopv8WqhzXJ3Urm"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Fake Friends",
-        "url": "https://open.spotify.com/album/6mEhhqIxasWb9MAc2thrPR"
-      },
-      "artists": [
-        {
-          "name": "L7",
-          "url": "https://open.spotify.com/artist/2zMQOJ4Cyl4BYbw6WqaO3h"
-        },
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 188880,
-      "name": "Fake Friends (feat. Joan Jett)",
-      "url": "https://open.spotify.com/track/7l24L0JxuMCU14BJk5rTPS"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Hit List",
-        "url": "https://open.spotify.com/album/1RjBf95Z4ltd5TMMlZZeZV"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 141773,
-      "name": "Tush",
-      "url": "https://open.spotify.com/track/12tFpmVUAaQTrTbxGJUlTI"
     },
     {
       "added_at": null,
@@ -831,6 +795,42 @@
       "duration_ms": 170506,
       "name": "Two Shots",
       "url": "https://open.spotify.com/track/3xmDEGMS0QDkMe4Mhm8Gxy"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Hit List",
+        "url": "https://open.spotify.com/album/1RjBf95Z4ltd5TMMlZZeZV"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 141773,
+      "name": "Tush",
+      "url": "https://open.spotify.com/track/12tFpmVUAaQTrTbxGJUlTI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Fake Friends",
+        "url": "https://open.spotify.com/album/6mEhhqIxasWb9MAc2thrPR"
+      },
+      "artists": [
+        {
+          "name": "L7",
+          "url": "https://open.spotify.com/artist/2zMQOJ4Cyl4BYbw6WqaO3h"
+        },
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 188880,
+      "name": "Fake Friends (feat. Joan Jett)",
+      "url": "https://open.spotify.com/track/7l24L0JxuMCU14BJk5rTPS"
     }
   ],
   "unique_name": "This Is Joan Jett & the Blackhearts",

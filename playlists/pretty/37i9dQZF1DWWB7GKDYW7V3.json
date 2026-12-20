@@ -1,6 +1,6 @@
 {
   "description": "De Spotify muziekredactie tipt 40 acts voor LL26! Nieuwe namen bekend: Kelis, Celeste, Willem, ZEP, Lambrini Girls en meer... ",
-  "num_followers": 36903,
+  "num_followers": 36904,
   "original_name": "Best of Lowlands",
   "owner": {
     "name": "Spotify",
@@ -1947,6 +1947,22 @@
     {
       "added_at": "2026-05-12 09:00:32",
       "album": {
+        "name": "De Lachende Derde",
+        "url": "https://open.spotify.com/album/2xBEH6Yx2yaKVJNljOW2V4"
+      },
+      "artists": [
+        {
+          "name": "De Jeugd Van Tegenwoordig",
+          "url": "https://open.spotify.com/artist/1u7uShzlA1tXJeox3jMFPq"
+        }
+      ],
+      "duration_ms": 220946,
+      "name": "Sterrenstof",
+      "url": "https://open.spotify.com/track/7D5vAulNfrQV6xEwzgH0OF"
+    },
+    {
+      "added_at": "2026-05-12 09:00:32",
+      "album": {
         "name": "Don't You Want Me (KI/KI Remix)",
         "url": "https://open.spotify.com/album/7xADCLcpIhA57Qc1sW8SmJ"
       },
@@ -1963,22 +1979,6 @@
       "duration_ms": 227006,
       "name": "Don't You Want Me - KI/KI Remix",
       "url": "https://open.spotify.com/track/2HcD8DL6fVvASQWRFzmIVG"
-    },
-    {
-      "added_at": "2026-05-12 09:00:32",
-      "album": {
-        "name": "De Lachende Derde",
-        "url": "https://open.spotify.com/album/2xBEH6Yx2yaKVJNljOW2V4"
-      },
-      "artists": [
-        {
-          "name": "De Jeugd Van Tegenwoordig",
-          "url": "https://open.spotify.com/artist/1u7uShzlA1tXJeox3jMFPq"
-        }
-      ],
-      "duration_ms": 220946,
-      "name": "Sterrenstof",
-      "url": "https://open.spotify.com/track/7D5vAulNfrQV6xEwzgH0OF"
     },
     {
       "added_at": "2026-05-12 09:00:32",

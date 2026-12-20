@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2zkfhOwEu0kZdafRiEMP0G.md) - [plain]
 
 > 
 
-[Starkoft](https://open.spotify.com/user/xnh6geml57106421pi4l32t6v) - 2 likes - 83 songs - 6 hr 16 min
+[Starkoft](https://open.spotify.com/user/xnh6geml57106421pi4l32t6v) - 2 likes - 85 songs - 6 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -91,5 +91,7 @@ pretty - [cumulative](/playlists/cumulative/2zkfhOwEu0kZdafRiEMP0G.md) - [plain]
 | 81 | [Focus](https://open.spotify.com/track/7Ihfo1uUH5Jtzj9rgF66Lf) | [Dior Goodjohn](https://open.spotify.com/artist/3tEE1OlE32IMEEYjkUymys) | [Focus](https://open.spotify.com/album/3HmF4njoLdW3EzVFvk6d2h) | 2:30 |
 | 82 | [God's Favorite](https://open.spotify.com/track/5T2LLUOmVcMQmFOqgPOCbO) | [Dior Goodjohn](https://open.spotify.com/artist/3tEE1OlE32IMEEYjkUymys) | [God's Favorite](https://open.spotify.com/album/15EfuUkZov3P29ujcdbE26) | 2:41 |
 | 83 | [We Both Reached For The Gun](https://open.spotify.com/track/2L7E2IsUbGiGqT9aSehkID) | [Christine Baranski](https://open.spotify.com/artist/1L4nOFaQKejFy75REi9BKh), [Cleve Asbury](https://open.spotify.com/artist/6wjokoKqfrA5kDbJq8PJz9), [Shaun Amyot](https://open.spotify.com/artist/0Z487FdUNbwgAjUBQFUnEf), [Rick Negron](https://open.spotify.com/artist/0WAdUXwBab1ocSTCgmWtOR), [Taye Diggs](https://open.spotify.com/artist/6jRmwlzMVSICyO97aN7UnT) | [Chicago \- Music From The Miramax Motion Picture](https://open.spotify.com/album/3RH2do6C88Owoka8V51LsP) | 3:58 |
+| 84 | [Drag Path](https://open.spotify.com/track/0TlcczkVTGpinpkGJpT81L) | [Twenty One Pilots](https://open.spotify.com/artist/3YQKmKGau1PzlVlkL1iodx) | [Drag Path](https://open.spotify.com/album/27KwvdCscr3IQtSbnyAZpo) | 3:44 |
+| 85 | [Satisfied](https://open.spotify.com/track/2fRflpnEPF8piunog39XIw) | [Renée Elise Goldsberry](https://open.spotify.com/artist/5VJN4jB6PqqEg4kJiAj6Eu) | [Satisfied](https://open.spotify.com/album/2bGvbZG0qlZjCgXhpLOkWZ) | 4:36 |
 
-Snapshot ID: `AAAHX2v4YWFO33ZQLTCz2zUF9uVF4Wa8`
+Snapshot ID: `AAAHYU1UhIcTFWJHgd361uYoUbnDk4T3`

@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-132 songs - 21 hr 40 min
+133 songs - 22 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -18,7 +18,8 @@
 | [Ajoyio](https://open.spotify.com/track/3tWmLZjzhvnQq7Xci21luT) | [Chief Commander Ebenezer Obey](https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv), [His International Brothers](https://open.spotify.com/artist/17QTCTNCIuruw8FQlCHJvm) | [Nigeria 70 \- Sweet Times: Afro\-Funk, Highlife & Juju from 1970s Lagos](https://open.spotify.com/album/6Md7Px2lT7kYkKAUq6AMqW) | 6:39 | 2022-02-20 | 2024-03-03 |
 | [Alo Mi Alo Medley \(Part 2\)](https://open.spotify.com/track/7v6JS4cQiYR8dgKNwxCvhu) | [Chief Commander Ebenezer Obey](https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv) | [Alo Mi Alo](https://open.spotify.com/album/2RCqoBobW6z7XAxSl6MAR3) | 21:14 | 2024-01-28 | 2025-07-28 |
 | [Alowo Ma Jaiye](https://open.spotify.com/track/3IyPnYN89uPeS6c1NiUYm1) | [Chief Commander Ebenezer Obey](https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv) | [Evergreen Songs Original 2](https://open.spotify.com/album/6r0fOzKcnXh7efk26LAP95) | 19:40 | 2024-05-08 |  |
-| [Anjade Loni Eledumare](https://open.spotify.com/track/7wbpuNT1z9s4HMWblEW7yZ) | [Chief Commander Ebenezer Obey](https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv) | [51 Lex Presents: Singing For The People](https://open.spotify.com/album/1SCsPSmAmX1BhnEqA5WQNa) | 20:30 | 2024-11-08 |  |
+| [Anjade Loni Eledumare](https://open.spotify.com/track/7wbpuNT1z9s4HMWblEW7yZ) | [Chief Commander Ebenezer Obey](https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv) | [51 Lex Presents: Singing For The People](https://open.spotify.com/album/1SCsPSmAmX1BhnEqA5WQNa) | 20:30 | 2024-11-08 | 2026-12-20 |
+| [Anjade Loni Eledumare Medley \(Pt 1\)](https://open.spotify.com/track/4BpmlL3xcwng30Lbly5fq5) | [Chief Commander Ebenezer Obey](https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv) | [Singing For The People](https://open.spotify.com/album/6HJYfGcjp44aBPxFJsgZVR) | 20:26 | 2026-12-20 |  |
 | [Ara Nba Da Owo Oje](https://open.spotify.com/track/0juqnABofBDYtzZQ0sUZja) | [Chief Commander Ebenezer Obey](https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv) | [Evergreen Songs Original 6](https://open.spotify.com/album/30jDRu2udWrunytzkcUjCO) | 21:12 | 2024-05-15 |  |
 | [Austerity Measure](https://open.spotify.com/track/4xHAk3d35NjPe5zb9WJ9CD) | [Chief Commander Ebenezer Obey](https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv) | [Evergreen Songs 32](https://open.spotify.com/album/3SLsmP1ydaSxN39MLRXGYx) | 17:32 | 2022-07-16 |  |
 | [Awon Alhaji](https://open.spotify.com/track/1M0DIMkMAJ6BVMFGxeIE8q) | [Chief Commander Ebenezer Obey](https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv) | [Obey In the 60's \(Vol 2\)](https://open.spotify.com/album/3YAXXz0OUxJQqFlYAOOu7a) | 4:27 | 2025-08-14 | 2026-05-01 |

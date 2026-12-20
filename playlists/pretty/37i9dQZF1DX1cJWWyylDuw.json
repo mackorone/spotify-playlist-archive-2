@@ -1,6 +1,6 @@
 {
   "description": "A mix of the best modern Deathcore tracks. Cover: Rev3rent",
-  "num_followers": 320243,
+  "num_followers": 320478,
   "original_name": "Deathcore",
   "owner": {
     "name": "Spotify",
@@ -239,22 +239,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Squeeze",
-        "url": "https://open.spotify.com/album/4Ki0BVKrJQCutQZs9Wdiei"
-      },
-      "artists": [
-        {
-          "name": "Thy Art Is Murder",
-          "url": "https://open.spotify.com/artist/3et9upNERQI5IYt5jEDTxM"
-        }
-      ],
-      "duration_ms": 245108,
-      "name": "Squeeze",
-      "url": "https://open.spotify.com/track/5k7jFZjFGrqMDM4dsF1F9e"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "Unwelcome Guest",
         "url": "https://open.spotify.com/album/4LchU9bc3MTZbssgHixTXN"
       },
@@ -267,6 +251,22 @@
       "duration_ms": 131324,
       "name": "Track One",
       "url": "https://open.spotify.com/track/7xsdZM3k86ugE1fqIo6BO2"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "Squeeze",
+        "url": "https://open.spotify.com/album/4Ki0BVKrJQCutQZs9Wdiei"
+      },
+      "artists": [
+        {
+          "name": "Thy Art Is Murder",
+          "url": "https://open.spotify.com/artist/3et9upNERQI5IYt5jEDTxM"
+        }
+      ],
+      "duration_ms": 245108,
+      "name": "Squeeze",
+      "url": "https://open.spotify.com/track/5k7jFZjFGrqMDM4dsF1F9e"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -323,18 +323,18 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Russian Grizzly In America",
-        "url": "https://open.spotify.com/album/14lk6034z1NFepKWDzAzmj"
+        "name": "Gun In The Duffel Bag",
+        "url": "https://open.spotify.com/album/7Gm8YxceqFlYL4rARkmzTh"
       },
       "artists": [
         {
-          "name": "Slaughter to Prevail",
-          "url": "https://open.spotify.com/artist/24Oiw7BlvO1BETecDLJt6m"
+          "name": "Left to Suffer",
+          "url": "https://open.spotify.com/artist/36d1uVy1ZuZWqfnsPxCUOk"
         }
       ],
-      "duration_ms": 254376,
-      "name": "Russian Grizzly In America",
-      "url": "https://open.spotify.com/track/7y8B5xo2qC9rrRyovjpccI"
+      "duration_ms": 187488,
+      "name": "Gun In The Duffel Bag",
+      "url": "https://open.spotify.com/track/3UQRbslQYuNJBEJx18F9DK"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -355,22 +355,6 @@
       "duration_ms": 229982,
       "name": "Imdead",
       "url": "https://open.spotify.com/track/26aLMyO5qLNTHCHqioC3bn"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
-        "name": "Gun In The Duffel Bag",
-        "url": "https://open.spotify.com/album/7Gm8YxceqFlYL4rARkmzTh"
-      },
-      "artists": [
-        {
-          "name": "Left to Suffer",
-          "url": "https://open.spotify.com/artist/36d1uVy1ZuZWqfnsPxCUOk"
-        }
-      ],
-      "duration_ms": 187488,
-      "name": "Gun In The Duffel Bag",
-      "url": "https://open.spotify.com/track/3UQRbslQYuNJBEJx18F9DK"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -407,6 +391,22 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
+        "name": "This Used To Be Heaven",
+        "url": "https://open.spotify.com/album/07LWr7254wJ34xjfkcpOPT"
+      },
+      "artists": [
+        {
+          "name": "Angelmaker",
+          "url": "https://open.spotify.com/artist/1AdrYGYDz4oa9dvW2jfFrG"
+        }
+      ],
+      "duration_ms": 304843,
+      "name": "This Used To Be Heaven",
+      "url": "https://open.spotify.com/track/5q8gANtwtWqdla2UXVpyDI"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
         "name": "The Apparition",
         "url": "https://open.spotify.com/album/6lf0yejImjlIFd2wNNkR2O"
       },
@@ -423,6 +423,22 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
+        "name": "Russian Grizzly In America",
+        "url": "https://open.spotify.com/album/14lk6034z1NFepKWDzAzmj"
+      },
+      "artists": [
+        {
+          "name": "Slaughter to Prevail",
+          "url": "https://open.spotify.com/artist/24Oiw7BlvO1BETecDLJt6m"
+        }
+      ],
+      "duration_ms": 254376,
+      "name": "Russian Grizzly In America",
+      "url": "https://open.spotify.com/track/7y8B5xo2qC9rrRyovjpccI"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
         "name": "Last One Here",
         "url": "https://open.spotify.com/album/1FDfwBUZdcIV1Wtq8CNO4l"
       },
@@ -435,22 +451,6 @@
       "duration_ms": 200493,
       "name": "Last One Here",
       "url": "https://open.spotify.com/track/7q7Hv1ofFjGNbNcaIWR6U7"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
-        "name": "This Used To Be Heaven",
-        "url": "https://open.spotify.com/album/07LWr7254wJ34xjfkcpOPT"
-      },
-      "artists": [
-        {
-          "name": "Angelmaker",
-          "url": "https://open.spotify.com/artist/1AdrYGYDz4oa9dvW2jfFrG"
-        }
-      ],
-      "duration_ms": 304843,
-      "name": "This Used To Be Heaven",
-      "url": "https://open.spotify.com/track/5q8gANtwtWqdla2UXVpyDI"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -671,6 +671,22 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
+        "name": "Merciless by Nature",
+        "url": "https://open.spotify.com/album/0fGRbNlKAXoHUdTOqEt66K"
+      },
+      "artists": [
+        {
+          "name": "Viscera",
+          "url": "https://open.spotify.com/artist/4jBjMnUHg8VCv9HM7KKbFd"
+        }
+      ],
+      "duration_ms": 284040,
+      "name": "Merciless by Nature",
+      "url": "https://open.spotify.com/track/36uRrdlW2azUbV6ZPcfD9d"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
         "name": "Carry The Weight",
         "url": "https://open.spotify.com/album/3F6AqVyNhhgbW8N6GwI1zY"
       },
@@ -687,22 +703,6 @@
       "duration_ms": 173990,
       "name": "Carry The Weight",
       "url": "https://open.spotify.com/track/68OwvHG4vUHckIvzWWSKZS"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
-        "name": "Merciless by Nature",
-        "url": "https://open.spotify.com/album/0fGRbNlKAXoHUdTOqEt66K"
-      },
-      "artists": [
-        {
-          "name": "Viscera",
-          "url": "https://open.spotify.com/artist/4jBjMnUHg8VCv9HM7KKbFd"
-        }
-      ],
-      "duration_ms": 284040,
-      "name": "Merciless by Nature",
-      "url": "https://open.spotify.com/track/36uRrdlW2azUbV6ZPcfD9d"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1159,22 +1159,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Nothing Left to Hate",
-        "url": "https://open.spotify.com/album/0E2gDJcCMVouqy8PeT6H2A"
-      },
-      "artists": [
-        {
-          "name": "Distant",
-          "url": "https://open.spotify.com/artist/7dfpBi0QvO9FmlhBK6XHwJ"
-        }
-      ],
-      "duration_ms": 192848,
-      "name": "Nothing Left to Hate",
-      "url": "https://open.spotify.com/track/0i4ygpC8IvP4CsKdfbz5eV"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "Endless",
         "url": "https://open.spotify.com/album/5lxqoACoFFCyZaISr77Hdj"
       },
@@ -1187,6 +1171,22 @@
       "duration_ms": 263400,
       "name": "Forlorn",
       "url": "https://open.spotify.com/track/5BCK5qslfX22rNkVnwomkw"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "Nothing Left to Hate",
+        "url": "https://open.spotify.com/album/0E2gDJcCMVouqy8PeT6H2A"
+      },
+      "artists": [
+        {
+          "name": "Distant",
+          "url": "https://open.spotify.com/artist/7dfpBi0QvO9FmlhBK6XHwJ"
+        }
+      ],
+      "duration_ms": 192848,
+      "name": "Nothing Left to Hate",
+      "url": "https://open.spotify.com/track/0i4ygpC8IvP4CsKdfbz5eV"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1243,6 +1243,22 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
+        "name": "ALL WE MADE",
+        "url": "https://open.spotify.com/album/7j7F5kAN1RkqaN9vK1bXMC"
+      },
+      "artists": [
+        {
+          "name": "Monument Of A Memory",
+          "url": "https://open.spotify.com/artist/05c2505LW4Jc0MfEkrUjUZ"
+        }
+      ],
+      "duration_ms": 189268,
+      "name": "ALL WE MADE",
+      "url": "https://open.spotify.com/track/4yFwYsGJUwWZzsd3yuWPyZ"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
         "name": "EYESTALK ABLATIONS",
         "url": "https://open.spotify.com/album/48jUKiaEuju9RBAbz2MPJr"
       },
@@ -1275,22 +1291,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "ALL WE MADE",
-        "url": "https://open.spotify.com/album/7j7F5kAN1RkqaN9vK1bXMC"
-      },
-      "artists": [
-        {
-          "name": "Monument Of A Memory",
-          "url": "https://open.spotify.com/artist/05c2505LW4Jc0MfEkrUjUZ"
-        }
-      ],
-      "duration_ms": 189268,
-      "name": "ALL WE MADE",
-      "url": "https://open.spotify.com/track/4yFwYsGJUwWZzsd3yuWPyZ"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "HOLY MOONLIGHT",
         "url": "https://open.spotify.com/album/3chxstOY9xzmGyR37xA869"
       },
@@ -1307,22 +1307,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "kill.me_please",
-        "url": "https://open.spotify.com/album/0vUsd9UcsBbKxrjsA5toto"
-      },
-      "artists": [
-        {
-          "name": "VCTMS",
-          "url": "https://open.spotify.com/artist/0Gav1syIZzd1D6fiyhd9dT"
-        }
-      ],
-      "duration_ms": 174214,
-      "name": "kill.me_please",
-      "url": "https://open.spotify.com/track/0jfGdeggNXcgvLIv1nHp8j"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "Rat Torture",
         "url": "https://open.spotify.com/album/0gqOFfSQkDEl6bSotv3mjb"
       },
@@ -1335,6 +1319,22 @@
       "duration_ms": 178478,
       "name": "Rat Torture",
       "url": "https://open.spotify.com/track/7GPuygB482Cs5GawFITv38"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "kill.me_please",
+        "url": "https://open.spotify.com/album/0vUsd9UcsBbKxrjsA5toto"
+      },
+      "artists": [
+        {
+          "name": "VCTMS",
+          "url": "https://open.spotify.com/artist/0Gav1syIZzd1D6fiyhd9dT"
+        }
+      ],
+      "duration_ms": 174214,
+      "name": "kill.me_please",
+      "url": "https://open.spotify.com/track/0jfGdeggNXcgvLIv1nHp8j"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1403,22 +1403,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Disfigured",
-        "url": "https://open.spotify.com/album/1aghj04fhxEzEeTzE3S6gp"
-      },
-      "artists": [
-        {
-          "name": "Gates to Hell",
-          "url": "https://open.spotify.com/artist/5LcybrMKewCzWmVWvWAauw"
-        }
-      ],
-      "duration_ms": 97295,
-      "name": "Disfigured",
-      "url": "https://open.spotify.com/track/5GV3docVmNAbEk7An8iX3S"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "BLUEPRINTS FOR IDOL GENOCIDE",
         "url": "https://open.spotify.com/album/2YCZtOSfnNefFFun4RYwKO"
       },
@@ -1431,6 +1415,22 @@
       "duration_ms": 220514,
       "name": "BLUEPRINTS FOR IDOL GENOCIDE",
       "url": "https://open.spotify.com/track/1Jr9NlooITJqwUd8aJdmYB"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "Disfigured",
+        "url": "https://open.spotify.com/album/1aghj04fhxEzEeTzE3S6gp"
+      },
+      "artists": [
+        {
+          "name": "Gates to Hell",
+          "url": "https://open.spotify.com/artist/5LcybrMKewCzWmVWvWAauw"
+        }
+      ],
+      "duration_ms": 97295,
+      "name": "Disfigured",
+      "url": "https://open.spotify.com/track/5GV3docVmNAbEk7An8iX3S"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1483,22 +1483,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Fade",
-        "url": "https://open.spotify.com/album/6gZvkk0TM59WaTArSjdEv0"
-      },
-      "artists": [
-        {
-          "name": "Carcosa",
-          "url": "https://open.spotify.com/artist/2bhtSpyMNiPZJlkisy4T9G"
-        }
-      ],
-      "duration_ms": 162817,
-      "name": "Fade",
-      "url": "https://open.spotify.com/track/4bnvA2bBblfMTBiGetjxdG"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "DISSOLVING PATTERNS",
         "url": "https://open.spotify.com/album/5cmgIc4QwUtEqvXwqbWBuA"
       },
@@ -1519,6 +1503,22 @@
       "duration_ms": 208000,
       "name": "DISSOLVING PATTERNS",
       "url": "https://open.spotify.com/track/7mPSKlMBA0tQDkCRbGZz4u"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "Fade",
+        "url": "https://open.spotify.com/album/6gZvkk0TM59WaTArSjdEv0"
+      },
+      "artists": [
+        {
+          "name": "Carcosa",
+          "url": "https://open.spotify.com/artist/2bhtSpyMNiPZJlkisy4T9G"
+        }
+      ],
+      "duration_ms": 162817,
+      "name": "Fade",
+      "url": "https://open.spotify.com/track/4bnvA2bBblfMTBiGetjxdG"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1623,22 +1623,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "LIBERATION FRONT",
-        "url": "https://open.spotify.com/album/1uMmulSgOnh9XXYdjavMlN"
-      },
-      "artists": [
-        {
-          "name": "To The Grave",
-          "url": "https://open.spotify.com/artist/3jr9qsKWQjf3iMNQ3rWVDQ"
-        }
-      ],
-      "duration_ms": 188594,
-      "name": "CALF SLICER",
-      "url": "https://open.spotify.com/track/7ijSjOsLCviNa87wFuAVZq"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "Spirit (feat. Tyler Beam of The Last Ten Seconds Of Life)",
         "url": "https://open.spotify.com/album/2kvMb8wE8J9hnrBzvBecNI"
       },
@@ -1659,6 +1643,22 @@
       "duration_ms": 173624,
       "name": "Spirit (feat. Tyler Beam of The Last Ten Seconds Of Life)",
       "url": "https://open.spotify.com/track/2hSjpNE3JZtPDuA8zG6pMT"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "LIBERATION FRONT",
+        "url": "https://open.spotify.com/album/1uMmulSgOnh9XXYdjavMlN"
+      },
+      "artists": [
+        {
+          "name": "To The Grave",
+          "url": "https://open.spotify.com/artist/3jr9qsKWQjf3iMNQ3rWVDQ"
+        }
+      ],
+      "duration_ms": 188594,
+      "name": "CALF SLICER",
+      "url": "https://open.spotify.com/track/7ijSjOsLCviNa87wFuAVZq"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1723,22 +1723,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "I'm Bored",
-        "url": "https://open.spotify.com/album/7aRdLgA0zwgv0RzsmmtSZn"
-      },
-      "artists": [
-        {
-          "name": "Lauren Babic",
-          "url": "https://open.spotify.com/artist/6nT7RjBCuuggrafnb43vUX"
-        }
-      ],
-      "duration_ms": 225429,
-      "name": "I'm Bored",
-      "url": "https://open.spotify.com/track/0BpSXduCeEkdTwUHuDcJUD"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "Fleshweaver",
         "url": "https://open.spotify.com/album/5Jbu1MEHnNvbNpHqXC4JPQ"
       },
@@ -1755,18 +1739,34 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "III. The Leviathan",
-        "url": "https://open.spotify.com/album/3FJ2HVutiP6Tl1WLF2inv8"
+        "name": "I'm Bored",
+        "url": "https://open.spotify.com/album/7aRdLgA0zwgv0RzsmmtSZn"
       },
       "artists": [
         {
-          "name": "The Crimson Armada",
-          "url": "https://open.spotify.com/artist/3goEJ24SHcTW0ZkHcmiaRZ"
+          "name": "Lauren Babic",
+          "url": "https://open.spotify.com/artist/6nT7RjBCuuggrafnb43vUX"
         }
       ],
-      "duration_ms": 333796,
-      "name": "III. The Leviathan",
-      "url": "https://open.spotify.com/track/2UrLzCiI85WVtUqMbGSiF7"
+      "duration_ms": 225429,
+      "name": "I'm Bored",
+      "url": "https://open.spotify.com/track/0BpSXduCeEkdTwUHuDcJUD"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "Dawn Of The Iconoclast",
+        "url": "https://open.spotify.com/album/08iPL2nhkuigxxDw6DZtIW"
+      },
+      "artists": [
+        {
+          "name": "Worm Shepherd",
+          "url": "https://open.spotify.com/artist/7hsOYe7y8uBqV4UUsVne73"
+        }
+      ],
+      "duration_ms": 284466,
+      "name": "Feast",
+      "url": "https://open.spotify.com/track/4I3w9Jvab9DomBSuHZrGx3"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1791,18 +1791,18 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Dawn Of The Iconoclast",
-        "url": "https://open.spotify.com/album/08iPL2nhkuigxxDw6DZtIW"
+        "name": "III. The Leviathan",
+        "url": "https://open.spotify.com/album/3FJ2HVutiP6Tl1WLF2inv8"
       },
       "artists": [
         {
-          "name": "Worm Shepherd",
-          "url": "https://open.spotify.com/artist/7hsOYe7y8uBqV4UUsVne73"
+          "name": "The Crimson Armada",
+          "url": "https://open.spotify.com/artist/3goEJ24SHcTW0ZkHcmiaRZ"
         }
       ],
-      "duration_ms": 284466,
-      "name": "Feast",
-      "url": "https://open.spotify.com/track/4I3w9Jvab9DomBSuHZrGx3"
+      "duration_ms": 333796,
+      "name": "III. The Leviathan",
+      "url": "https://open.spotify.com/track/2UrLzCiI85WVtUqMbGSiF7"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -2019,22 +2019,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Drop Dead Gorgeous",
-        "url": "https://open.spotify.com/album/3g0e9UejRcmvoM2ADd4qeE"
-      },
-      "artists": [
-        {
-          "name": "Mauled",
-          "url": "https://open.spotify.com/artist/6UcO509nWHNHlMhDYbuel2"
-        }
-      ],
-      "duration_ms": 188906,
-      "name": "TheLastThingYouSee",
-      "url": "https://open.spotify.com/track/43VDdSuslycwdg8XEGWFql"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "Fractured Will",
         "url": "https://open.spotify.com/album/7jqlswRbi22fcLJjpUAX5f"
       },
@@ -2051,6 +2035,22 @@
       "duration_ms": 230199,
       "name": "Fractured Will",
       "url": "https://open.spotify.com/track/72X3m3pbp0Gs9szH0FXa4K"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "Drop Dead Gorgeous",
+        "url": "https://open.spotify.com/album/3g0e9UejRcmvoM2ADd4qeE"
+      },
+      "artists": [
+        {
+          "name": "Mauled",
+          "url": "https://open.spotify.com/artist/6UcO509nWHNHlMhDYbuel2"
+        }
+      ],
+      "duration_ms": 188906,
+      "name": "TheLastThingYouSee",
+      "url": "https://open.spotify.com/track/43VDdSuslycwdg8XEGWFql"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -2243,22 +2243,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Plague Of Flies",
-        "url": "https://open.spotify.com/album/1YNHAAvfs1YuHeSJAZaUQE"
-      },
-      "artists": [
-        {
-          "name": "Bodysnatcher",
-          "url": "https://open.spotify.com/artist/2tCl0ipvwJJRJLAuIGf6tm"
-        }
-      ],
-      "duration_ms": 162026,
-      "name": "Plague Of Flies",
-      "url": "https://open.spotify.com/track/1MJQQB2rqgt3xixtzWH9OX"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "A Place For Those Who Suffer, Alone",
         "url": "https://open.spotify.com/album/4Sc7kfaImi7z8peeYXP0rd"
       },
@@ -2287,6 +2271,22 @@
       "duration_ms": 158527,
       "name": "Dreadful Existence",
       "url": "https://open.spotify.com/track/5hWnLWS0la6UxNn5EnJ1wr"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "Plague Of Flies",
+        "url": "https://open.spotify.com/album/1YNHAAvfs1YuHeSJAZaUQE"
+      },
+      "artists": [
+        {
+          "name": "Bodysnatcher",
+          "url": "https://open.spotify.com/artist/2tCl0ipvwJJRJLAuIGf6tm"
+        }
+      ],
+      "duration_ms": 162026,
+      "name": "Plague Of Flies",
+      "url": "https://open.spotify.com/track/1MJQQB2rqgt3xixtzWH9OX"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -2543,6 +2543,22 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
+        "name": "death//rebirth.",
+        "url": "https://open.spotify.com/album/6SzLntIEIxuUU8EqnWylKF"
+      },
+      "artists": [
+        {
+          "name": "THROATCUT.",
+          "url": "https://open.spotify.com/artist/47gBz1Pk9infYqGMRxj6f5"
+        }
+      ],
+      "duration_ms": 166813,
+      "name": "death//rebirth.",
+      "url": "https://open.spotify.com/track/3jlAKXnB5hOe69VQYsEMAW"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
         "name": "Deadweight",
         "url": "https://open.spotify.com/album/1Kqk4KaVjjCQjHGNXEGPzc"
       },
@@ -2563,18 +2579,18 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "death//rebirth.",
-        "url": "https://open.spotify.com/album/6SzLntIEIxuUU8EqnWylKF"
+        "name": "Spawn of Decay",
+        "url": "https://open.spotify.com/album/6LsqLflc8xUk2YvyYHOvUa"
       },
       "artists": [
         {
-          "name": "THROATCUT.",
-          "url": "https://open.spotify.com/artist/47gBz1Pk9infYqGMRxj6f5"
+          "name": "The Archaic Epidemic",
+          "url": "https://open.spotify.com/artist/5g1ErYWibd11yq9eJkL38l"
         }
       ],
-      "duration_ms": 166813,
-      "name": "death//rebirth.",
-      "url": "https://open.spotify.com/track/3jlAKXnB5hOe69VQYsEMAW"
+      "duration_ms": 199923,
+      "name": "Spawn of Decay",
+      "url": "https://open.spotify.com/track/1tqJHuTMqMV1IDaOcTjtEM"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -2591,22 +2607,6 @@
       "duration_ms": 164914,
       "name": "Sworn To Repay",
       "url": "https://open.spotify.com/track/7eotZ4yZxAh6ktFjowQnXA"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
-        "name": "Spawn of Decay",
-        "url": "https://open.spotify.com/album/6LsqLflc8xUk2YvyYHOvUa"
-      },
-      "artists": [
-        {
-          "name": "The Archaic Epidemic",
-          "url": "https://open.spotify.com/artist/5g1ErYWibd11yq9eJkL38l"
-        }
-      ],
-      "duration_ms": 199923,
-      "name": "Spawn of Decay",
-      "url": "https://open.spotify.com/track/1tqJHuTMqMV1IDaOcTjtEM"
     },
     {
       "added_at": "2026-11-20 05:02:07",

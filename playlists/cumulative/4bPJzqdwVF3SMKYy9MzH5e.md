@@ -4,7 +4,7 @@
 
 > 
 
-2,486 songs - 5 day 13 hr 37 min
+2,487 songs - 5 day 13 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1311,6 +1311,7 @@
 | [Lotus Flower Remastered](https://open.spotify.com/track/3kCy9RbYgwGlfryKG3irZW) | [James Otha](https://open.spotify.com/artist/1liqV2SoxfozNCbBl4dLSR) | [Lotus Flower Remastered](https://open.spotify.com/album/1RFO3Ga46xNwlCfOGnM3xo) | 3:00 | 2021-08-05 |  |
 | [lov me stupid](https://open.spotify.com/track/5hGscQ7JZB6bwkz1jXI8wk) | [Ezekiel](https://open.spotify.com/artist/4qUoZ6ErhTYFhAI0W1iI9q) | [lov me stupid](https://open.spotify.com/album/266OZ1We0NcBRy6KUad842) | 2:43 | 2022-02-04 |  |
 | [Love](https://open.spotify.com/track/2Kerz9H9IejzeIpjhDJoYG) | [Lana Del Rey](https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa) | [Lust For Life](https://open.spotify.com/album/7xYiTrbTL57QO0bb4hXIKo) | 4:32 | 2021-08-05 |  |
+| [Love & War](https://open.spotify.com/track/293mQGfVwgXIOdA1GpiwAt) | [Kodak Black](https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7) | [Back For Everything](https://open.spotify.com/album/7sX9VE0I4zbslanrLXR5aR) | 3:59 | 2026-12-20 |  |
 | [Love On The Brain](https://open.spotify.com/track/5oO3drDxtziYU2H1X23ZIp) | [Rihanna](https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H) | [ANTI \(Deluxe\)](https://open.spotify.com/album/4UlGauD7ROb3YbVOFMgW5u) | 3:44 | 2021-08-05 |  |
 | [Love Story](https://open.spotify.com/track/28iWca1I2wjlrkfiMMP0aL) | [Sarah Cothran](https://open.spotify.com/artist/3kft86DbqCNr7rjq3pEj0G) | [Love Story](https://open.spotify.com/album/0ao7Hy2A1MbyH8CccdzOgx) | 3:10 | 2021-08-05 |  |
 | [Love Taste](https://open.spotify.com/track/0XVoD3TmJVEYdRzZoe0Ewy) | [Moe Shop](https://open.spotify.com/artist/7cvljqLNhWNFMb8wP2NImJ) | [Love Taste](https://open.spotify.com/album/0r9YlVLiJf93hXHxCiJKCt) | 2:56 | 2022-06-10 |  |

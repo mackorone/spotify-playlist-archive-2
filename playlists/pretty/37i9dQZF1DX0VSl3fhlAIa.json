@@ -1,6 +1,6 @@
 {
   "description": "Japanese R&B flowing with the graceful smoothness and radiant sheen of a silk kimono.",
-  "num_followers": 12324,
+  "num_followers": 12364,
   "original_name": "Kimono R&B",
   "owner": {
     "name": "Spotify",
@@ -579,22 +579,6 @@
     {
       "added_at": "2026-10-20 15:37:24",
       "album": {
-        "name": "\u7de9\u308a\u3089\u3089",
-        "url": "https://open.spotify.com/album/1CJAwiWiBFKgxbkxNhHzLv"
-      },
-      "artists": [
-        {
-          "name": "\u7b20\u539f\u7460\u6597",
-          "url": "https://open.spotify.com/artist/7r93kNe7B9HyEXuLvbjXIr"
-        }
-      ],
-      "duration_ms": 240506,
-      "name": "\u7de9\u308a\u3089\u3089",
-      "url": "https://open.spotify.com/track/6riSc8FTUeqwFvClmN6M73"
-    },
-    {
-      "added_at": "2026-10-20 15:37:24",
-      "album": {
         "name": "Slow brew morning",
         "url": "https://open.spotify.com/album/6HfItavipVgNp1zCSbpBrv"
       },
@@ -607,6 +591,22 @@
       "duration_ms": 162797,
       "name": "Slow brew morning",
       "url": "https://open.spotify.com/track/3cTHSRJq34IYP3uadM3UGb"
+    },
+    {
+      "added_at": "2026-10-20 15:37:24",
+      "album": {
+        "name": "\u7de9\u308a\u3089\u3089",
+        "url": "https://open.spotify.com/album/1CJAwiWiBFKgxbkxNhHzLv"
+      },
+      "artists": [
+        {
+          "name": "\u7b20\u539f\u7460\u6597",
+          "url": "https://open.spotify.com/artist/7r93kNe7B9HyEXuLvbjXIr"
+        }
+      ],
+      "duration_ms": 240506,
+      "name": "\u7de9\u308a\u3089\u3089",
+      "url": "https://open.spotify.com/track/6riSc8FTUeqwFvClmN6M73"
     },
     {
       "added_at": "2026-10-20 15:37:24",
@@ -763,22 +763,6 @@
     {
       "added_at": "2026-10-20 15:37:24",
       "album": {
-        "name": "When was that",
-        "url": "https://open.spotify.com/album/3ZQiUTHlL1t3v4tPoQ52PB"
-      },
-      "artists": [
-        {
-          "name": "Sincere",
-          "url": "https://open.spotify.com/artist/3ucekCZdcSOBgiLZ37nKyn"
-        }
-      ],
-      "duration_ms": 166426,
-      "name": "no pride",
-      "url": "https://open.spotify.com/track/1Wy8HDBwISAY6l97Pm1I9X"
-    },
-    {
-      "added_at": "2026-10-20 15:37:24",
-      "album": {
         "name": "Chosen One",
         "url": "https://open.spotify.com/album/1zamcgFy1aMew8FQBVUS31"
       },
@@ -791,6 +775,22 @@
       "duration_ms": 151891,
       "name": "Chosen One",
       "url": "https://open.spotify.com/track/4VZJyx96dNBeRAZnUyNfrB"
+    },
+    {
+      "added_at": "2026-10-20 15:37:24",
+      "album": {
+        "name": "When was that",
+        "url": "https://open.spotify.com/album/3ZQiUTHlL1t3v4tPoQ52PB"
+      },
+      "artists": [
+        {
+          "name": "Sincere",
+          "url": "https://open.spotify.com/artist/3ucekCZdcSOBgiLZ37nKyn"
+        }
+      ],
+      "duration_ms": 166426,
+      "name": "no pride",
+      "url": "https://open.spotify.com/track/1Wy8HDBwISAY6l97Pm1I9X"
     },
     {
       "added_at": "2026-10-20 15:37:24",

@@ -4,7 +4,7 @@
 
 > 
 
-324 songs - 16 hr 58 min
+327 songs - 17 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -126,6 +126,7 @@
 | [Good Feeling](https://open.spotify.com/track/6N2xNs1V1jU2j1K2stuDiW) | [Nicole Gi](https://open.spotify.com/artist/0tgBoKNlruzIxaE0CwNhhr), [Thundason](https://open.spotify.com/artist/2rI1l3PrvcjkXU4JbwTTp8), [1depth](https://open.spotify.com/artist/6WCG6NUWO7AegpQN8asWwq) | [Good Feeling](https://open.spotify.com/album/2bWNDUFJZwdBLOsVT1LXnJ) | 2:11 | 2026-12-03 |  |
 | [Got Me Feeling Down](https://open.spotify.com/track/3mdi1GiOhAAyNcVd72wDoy) | [Crimson Helles](https://open.spotify.com/artist/6bFi5UTNn2BgqBKkbuBdi2), [Chris Cool](https://open.spotify.com/artist/7A73QX7I2ArWocgWfBY6Bs) | [Got Me Feeling Down](https://open.spotify.com/album/70kSlrGmXFDGE9LoGFr8x9) | 3:33 | 2025-11-07 |  |
 | [GROW](https://open.spotify.com/track/3htcj4Dd4cIfHVFTD2ajh6) | [Kamy](https://open.spotify.com/artist/2i03xVEyzsYwm84ifehJUS) | [GROW](https://open.spotify.com/album/1ZAvMLlyVmb1gM3bNzdNuN) | 3:35 | 2025-08-20 |  |
+| [Hallucinating](https://open.spotify.com/track/5BV4QdX6GQCBHMHoDekGV2) | [False Perspective](https://open.spotify.com/artist/0DudYfnSfP19MxrmGNimOy) | [Hallucinating](https://open.spotify.com/album/4b9ClJM8a4lNbkNWuYd1Fl) | 3:21 | 2026-12-20 |  |
 | [Heart Don't Beat No Fear](https://open.spotify.com/track/5pmLY4W35dyS7VvUpoBtHM) | [Your Friend Death](https://open.spotify.com/artist/2wFQuwL5t22Xi117f8nzRx) | [Heart Don't Beat No Fear](https://open.spotify.com/album/3cP2lWFVTlDHhqtWQN12Zl) | 3:08 | 2026-04-02 |  |
 | [Heart of glass](https://open.spotify.com/track/7iBlEvdq7wmGdmb9FCNVPR) | [KAIFlaiy](https://open.spotify.com/artist/4B6GyvcrfRvy2i2CCzBWtS) | [Heart of glass](https://open.spotify.com/album/0SV4qCRVN9uRzKLSpiV5F0) | 3:05 | 2026-06-29 |  |
 | [Heart Of The West](https://open.spotify.com/track/6F1x5PDpncCybbnAqbnPDj) | [Kinga Talarek](https://open.spotify.com/artist/6vGaMJPqkdKmVdvOrM5DCG), [KOSHE](https://open.spotify.com/artist/2BmuePXK1PgAmJ61m981rU) | [Heart Of The West](https://open.spotify.com/album/10pstk0OxkUJi6Qe8yBO9z) | 2:51 | 2025-11-02 |  |
@@ -175,6 +176,7 @@
 | [Learning to Miss You](https://open.spotify.com/track/1yJ0t8Sf2TdkIj4Ye9pm7x) | [City Builders](https://open.spotify.com/artist/3U28N05cLVVNS1iW4NOA3A) | [Learning to Miss You](https://open.spotify.com/album/2sftCIduUO3KFOu8z1kOJI) | 3:19 | 2025-05-16 |  |
 | [Let them](https://open.spotify.com/track/6LH4XRb1VsDfqb2KvznJwG) | [Merla](https://open.spotify.com/artist/1GgYEBhQle66sXg6jOdA8K) | [Let them](https://open.spotify.com/album/5S8Yuc25oFb8PAZNm2USLr) | 2:52 | 2026-06-25 |  |
 | [lightspeed](https://open.spotify.com/track/4OEBTrZ4bUE3fUIcPdTqiB) | [JailBird Sage](https://open.spotify.com/artist/1vuRh9rOX23PMKyz4Aj0MB), [saoirse dream](https://open.spotify.com/artist/2xNs2zfnh52ORUTI4Qfvxf) | [indie princess](https://open.spotify.com/album/6ZA10YUMKPLMpWwB7sfMf3) | 2:02 | 2025-04-08 |  |
+| [Lightwave](https://open.spotify.com/track/7AEytkIMs2gZJyg19udKy9) | [MKTM](https://open.spotify.com/artist/0OLjwojWrPQT1pQY8lUGKf) | [Arctium](https://open.spotify.com/album/1KAkhHYJCypmeM0jBDDW5G) | 2:44 | 2026-12-20 |  |
 | [Lisa](https://open.spotify.com/track/04iAtfM5oQS6wvrido4xDY) | [BEVIxPlanett](https://open.spotify.com/artist/0QgxDZ9yAoGgSRfxipFOtM) | [Lisa](https://open.spotify.com/album/0p6GGF380E8EIMoBEeNcBs) | 2:37 | 2026-01-18 |  |
 | [Llueve a las 3 de la mañana](https://open.spotify.com/track/5jWQXuWUFN4b4lhYZsk4HD) | [No Hana](https://open.spotify.com/artist/2O6qXZs283cofBBPPxbMAT) | [Llueve a las 3 de la mañana](https://open.spotify.com/album/1Ek1TXnz4Fs68b7lkbrTeI) | 2:11 | 2026-08-05 |  |
 | [Looking For Someone Else](https://open.spotify.com/track/1utWfzvkT6PKtaX2Bgtr3t) | [Yudiee](https://open.spotify.com/artist/0dNbGpKbJIlqywH7WOeBZi) | [Looking For Someone Else](https://open.spotify.com/album/1ZrVlTdpWzSJtUFSr78Smy) | 2:42 | 2025-03-12 |  |
@@ -301,6 +303,7 @@
 | [time to part\(y\)](https://open.spotify.com/track/0ZU8QOJ00sgMaUFh7YFpm5) | [Władek Sheen](https://open.spotify.com/artist/5elwcM1iBIib16jSGK1SQe) | [time to part\(y\)](https://open.spotify.com/album/2jCGwUJdfsyBUzO3Kr0qTD) | 2:25 | 2026-03-05 |  |
 | [To Her](https://open.spotify.com/track/5Xa32y3yYAqQjuSnQ9e2nC) | [Libby Ember](https://open.spotify.com/artist/33b3osf81duwVT6hgdGxba) | [To Her](https://open.spotify.com/album/1M9XLvmAovyW7kQsxZXjc1) | 4:40 | 2025-11-18 |  |
 | [Tu Boca](https://open.spotify.com/track/3po03pa6i2K3a6kzLw02Xk) | [Kris Ferrer](https://open.spotify.com/artist/0yIDYHbJhDpDXiGTHCLXh7) | [Tu Boca](https://open.spotify.com/album/298jSFyPbaASkohAaHEc5J) | 3:43 | 2025-04-06 |  |
+| [Tu Boquita \- RMX](https://open.spotify.com/track/3A4gjdu42XuS1hw6aHIsn1) | [Mr Asiel](https://open.spotify.com/artist/09I3QnAZB37vG86YkblDQP), [Dicelojarek](https://open.spotify.com/artist/0y2wiFFDegCLo8IsVJOUlR) | [Tu Boquita \(RMX\)](https://open.spotify.com/album/7qz7MlJ02oU1jIYcXN1jCA) | 2:35 | 2026-12-20 |  |
 | [TU FAIS LA MORTE](https://open.spotify.com/track/3MM9zNGAgckkNknPsp2OVR) | [Doctor Ly](https://open.spotify.com/artist/28dgxNbA7czFkjfUMJN3RA) | [TU FAIS LA MORTE](https://open.spotify.com/album/3Ye99MmmiPKSJex4cxZzHO) | 3:16 | 2025-12-10 |  |
 | [Tu mirada](https://open.spotify.com/track/6nQiWo06oUAeFwWBvsYh4v) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Verso de amor](https://open.spotify.com/album/54Gb8eFYdCaoPW1trLPtqK) | 3:46 | 2026-11-28 |  |
 | [Tu veux du fric](https://open.spotify.com/track/1K8iNo9h6XliHQirVWga5H) | [Cody Blackstone](https://open.spotify.com/artist/5GqF0wXj5zyOE5O5gcOkqC) | [Instant T](https://open.spotify.com/album/4PuvykWwdBaxjdxNSkoX2f) | 3:06 | 2025-04-03 |  |

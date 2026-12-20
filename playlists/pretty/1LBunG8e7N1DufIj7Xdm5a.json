@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAALYD1qefpxqdjoieQWKexDGKI5VmcO",
+  "snapshot_id": "AAALY9l+ig8X6RHxfDeIOh7gTD67JtD7",
   "tracks": [
     {
       "added_at": "2026-10-18 07:35:50",
@@ -89157,7 +89157,7 @@
         }
       ],
       "duration_ms": 277266,
-      "name": "Truly Madly Deeply",
+      "name": "Truly Madly Deeply - US Version",
       "url": "https://open.spotify.com/track/013AWvizllIUEC2FOBzOnh"
     },
     {
@@ -91771,6 +91771,58 @@
       "duration_ms": 220242,
       "name": "Lise",
       "url": "https://open.spotify.com/track/56T0eHmjOAWEMAgr7Dltej"
+    },
+    {
+      "added_at": "2026-12-19 14:24:05",
+      "album": {
+        "name": "L'Anima Non Muore",
+        "url": "https://open.spotify.com/album/6WFCjOFRuORWUayKR4l3yq"
+      },
+      "artists": [
+        {
+          "name": "Ghery DJ",
+          "url": "https://open.spotify.com/artist/4ctaN43l6SdbHJf3whZlo6"
+        }
+      ],
+      "duration_ms": 244640,
+      "name": "L'Anima Non Muore",
+      "url": "https://open.spotify.com/track/0ZlC7ojq2BadKL5iVHHW8o"
+    },
+    {
+      "added_at": "2026-12-19 14:28:55",
+      "album": {
+        "name": "Tropical Chill",
+        "url": "https://open.spotify.com/album/1sNzdTmG41ddkmTkqbqbVH"
+      },
+      "artists": [
+        {
+          "name": "Mistika Vibz",
+          "url": "https://open.spotify.com/artist/0fCofM5jiVA9qVGYQIZpAe"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "Tropical Chill",
+      "url": "https://open.spotify.com/track/19OCnUvRm496xFgedwIVjn"
+    },
+    {
+      "added_at": "2026-12-20 10:20:43",
+      "album": {
+        "name": "Bandido",
+        "url": "https://open.spotify.com/album/5WUvYWNx8c8XghVtoKGf7R"
+      },
+      "artists": [
+        {
+          "name": "Mala Fama G",
+          "url": "https://open.spotify.com/artist/6CmxGetOUMaZvdL2QQeLRY"
+        },
+        {
+          "name": "EL TIO ZETTA",
+          "url": "https://open.spotify.com/artist/52prEhuq9zDgQht8UfCLe0"
+        }
+      ],
+      "duration_ms": 164663,
+      "name": "Bandido",
+      "url": "https://open.spotify.com/track/1hIMoIq7VlQzu5Uomk3Khy"
     }
   ],
   "unique_name": "playlist spotify free",

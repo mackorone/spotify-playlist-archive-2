@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcBBHjTe4oAd.md) - [plain]
 
 > porque el barrio es el barrio, desde Neza para el mundo: El More en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 283,019 likes - 70 songs - 3 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 283,060 likes - 70 songs - 3 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcBBHjTe4oAd.md) - [plain]
 | 14 | [Dale Bogueto](https://open.spotify.com/track/4KsHBUWbmzVaG6iQxh6k2S) | [El Bogueto](https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP), [DJ Antena](https://open.spotify.com/artist/3x4HzYxQSgtmomxVVlCEiW), [Uzielito Mix](https://open.spotify.com/artist/7wgrXbrp9RJQMri26GZgyH) | [Reggaetoñerito](https://open.spotify.com/album/4n7RrYFvdnl53Yc6hv17Z8) | 3:07 |
 | 15 | [Piripituchy](https://open.spotify.com/track/0ptRUFCCeO5AmWrY56tz9m) | [El Bogueto](https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP), [Uzielito Mix](https://open.spotify.com/artist/7wgrXbrp9RJQMri26GZgyH) | [Reggaetoñerito](https://open.spotify.com/album/4n7RrYFvdnl53Yc6hv17Z8) | 3:00 |
 | 16 | [Jordan Flight](https://open.spotify.com/track/1sZH9ZyLQQk9LIVpyJFQlI) | [El Bogueto](https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP), [Tensec](https://open.spotify.com/artist/02EGOrDhdvWL7nbN6psJaB), [Uzielito Mix](https://open.spotify.com/artist/7wgrXbrp9RJQMri26GZgyH) | [Reggaetoñerito](https://open.spotify.com/album/4n7RrYFvdnl53Yc6hv17Z8) | 2:39 |
-| 17 | [descontrol \(feat\. Ruzzo Doblezz\)](https://open.spotify.com/track/5BimcGZWyx0ArOozA1niJK) | [Jose Alatorre](https://open.spotify.com/artist/2elQouERAEbISjxoAO3cPy), [Ruzzo Doblezz](https://open.spotify.com/artist/4GK4U1lkvejUHBFsqyv23D) | [descontrol \(feat\. Ruzzo Doblezz\)](https://open.spotify.com/album/32jcEzD0UzYJLij6xNHMT7) | 2:12 |
+| 17 | [descontrol](https://open.spotify.com/track/5BimcGZWyx0ArOozA1niJK) | [Jose Alatorre](https://open.spotify.com/artist/2elQouERAEbISjxoAO3cPy), [Ruzzo Doblezz](https://open.spotify.com/artist/4GK4U1lkvejUHBFsqyv23D) | [descontrol](https://open.spotify.com/album/32jcEzD0UzYJLij6xNHMT7) | 2:12 |
 | 18 | [CACHORRITA](https://open.spotify.com/track/2btMYUGL8XsCGV1CgUBBlE) | [xosa](https://open.spotify.com/artist/4qSk9MT1h4mKVB1cVLvGpK) | [CACHORRITA](https://open.spotify.com/album/55W8yBb19AAhyWDw3BNhBs) | 2:27 |
 | 19 | [G Low Kitty](https://open.spotify.com/track/0UPv2w5bv4wLAXf7dCXuPk) | [El Bogueto](https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP), [Uzielito Mix](https://open.spotify.com/artist/7wgrXbrp9RJQMri26GZgyH), [El Malilla](https://open.spotify.com/artist/6BV37tKh6pY97mnNdTCzly), [Dj Rockwel Mx](https://open.spotify.com/artist/2eobLT6bmdvl5yGG5qPAgd) | [Reggaetoñerito](https://open.spotify.com/album/4n7RrYFvdnl53Yc6hv17Z8) | 3:34 |
 | 20 | [Nenas Mafiosas](https://open.spotify.com/track/33E72WM96PhNU9qyqHiccb) | [Sayuri & Sopholov](https://open.spotify.com/artist/6IcW0vncoYwp4NQWSm4uXc), [Fuentes Prod](https://open.spotify.com/artist/6nLUmIv3Hi88nYI0Xn67XV), [YOUNG MAFIA](https://open.spotify.com/artist/4caOQIWaFZ948M8onUK2RZ) | [Nenas Mafiosas](https://open.spotify.com/album/1rBCAtb1Y9bUbsOlzcSn53) | 2:26 |

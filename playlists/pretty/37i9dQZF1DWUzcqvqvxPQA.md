@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 
 > The weather is cooler out! It's time to slow down and get cozy as you listen to these songs of faith and encouragement!
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,687 likes - 50 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,688 likes - 50 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -43,11 +43,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 | 33 | [Hiding](https://open.spotify.com/track/0QpGLHJ8BL9MUgRwLiZqPX) | [Michael Gabriel Monroe](https://open.spotify.com/artist/63ox6qPSxB4PsktUu1Qu75) | [Hiding](https://open.spotify.com/album/1Xxhvik8PgVkopZMehSHjN) | 4:48 |
 | 34 | [Find a Way](https://open.spotify.com/track/0yBWf8P9yWyo5VLQk6cy6R) | [Ivan Theva](https://open.spotify.com/artist/5DXiy58vu9lP6cW5eKDeBg) | [Find a Way](https://open.spotify.com/album/6BzztXgD78cSb7ErNgl7mt) | 3:35 |
 | 35 | [A Home](https://open.spotify.com/track/1bW42PUDpXYDlNclguRfoX) | [Stephen Willo](https://open.spotify.com/artist/34uEJg0k0siI2NxKK2TeHa) | [A Home](https://open.spotify.com/album/4lVWKD4da9U9rfcYT6g0HZ) | 3:01 |
-| 36 | [Take Care](https://open.spotify.com/track/4WYduAQZo11fd28KLhiRCc) | [Emilie Weiss](https://open.spotify.com/artist/58aCPqTdL2wim0FOUm2txg) | [Resonance](https://open.spotify.com/album/2QFb7a2l0xoa0guWTeki0n) | 5:56 |
-| 37 | [This Little Light](https://open.spotify.com/track/4QPw5vMjdmmTbyLGxUOOI4) | [Carsen Gray](https://open.spotify.com/artist/2Rghdsv4GA0dvKqLAnAWZs) | [This Little Light](https://open.spotify.com/album/0uwNyqu5fmJNpWc9oq1T9L) | 3:57 |
-| 38 | [I Love You Lord \(Because you Loved me\)](https://open.spotify.com/track/1N5cNSKcWKwhLnMytJvjZy) | [Nick Herbert](https://open.spotify.com/artist/2d1xKAOMjV142Pf9cEmYeS) | [The Writing Room](https://open.spotify.com/album/7gRUJE7gHgwdWYaAMlh1Ng) | 3:22 |
-| 39 | [All The Time \(He's There\)](https://open.spotify.com/track/1vqZ0t9lzE0RhoIi0R8Eao) | [Poetics](https://open.spotify.com/artist/6sdgbah9YMIS5jSYdyzpBP) | [All The Time \(He's There\)](https://open.spotify.com/album/6DWRWR594BTB9KUWAdR1mS) | 1:36 |
-| 40 | [Great Is Thy Faithfulness](https://open.spotify.com/track/7EuppaeW5v6xwUAq3icHFs) | [Chad Graham](https://open.spotify.com/artist/4Pxdl89t4lmaURMT1Yakep), [Fallon Graham](https://open.spotify.com/artist/5j3s0l1jY44TmPB6jwKvOg) | [Great Is Thy Faithfulness](https://open.spotify.com/album/5vIRIwiKd64x47y8PoLU9G) | 2:50 |
+| 36 | [I Love You Lord \(Because you Loved me\)](https://open.spotify.com/track/1N5cNSKcWKwhLnMytJvjZy) | [Nick Herbert](https://open.spotify.com/artist/2d1xKAOMjV142Pf9cEmYeS) | [The Writing Room](https://open.spotify.com/album/7gRUJE7gHgwdWYaAMlh1Ng) | 3:22 |
+| 37 | [Take Care](https://open.spotify.com/track/4WYduAQZo11fd28KLhiRCc) | [Emilie Weiss](https://open.spotify.com/artist/58aCPqTdL2wim0FOUm2txg) | [Resonance](https://open.spotify.com/album/2QFb7a2l0xoa0guWTeki0n) | 5:56 |
+| 38 | [This Little Light](https://open.spotify.com/track/4QPw5vMjdmmTbyLGxUOOI4) | [Carsen Gray](https://open.spotify.com/artist/2Rghdsv4GA0dvKqLAnAWZs) | [This Little Light](https://open.spotify.com/album/0uwNyqu5fmJNpWc9oq1T9L) | 3:57 |
+| 39 | [Great Is Thy Faithfulness](https://open.spotify.com/track/7EuppaeW5v6xwUAq3icHFs) | [Chad Graham](https://open.spotify.com/artist/4Pxdl89t4lmaURMT1Yakep), [Fallon Graham](https://open.spotify.com/artist/5j3s0l1jY44TmPB6jwKvOg) | [Great Is Thy Faithfulness](https://open.spotify.com/album/5vIRIwiKd64x47y8PoLU9G) | 2:50 |
+| 40 | [All The Time \(He's There\)](https://open.spotify.com/track/1vqZ0t9lzE0RhoIi0R8Eao) | [Poetics](https://open.spotify.com/artist/6sdgbah9YMIS5jSYdyzpBP) | [All The Time \(He's There\)](https://open.spotify.com/album/6DWRWR594BTB9KUWAdR1mS) | 1:36 |
 | 41 | [Holyyy](https://open.spotify.com/track/6BIqxltXDYT6O9txkfrGHe) | [Grace Marr](https://open.spotify.com/artist/1P3CFDHqo5bzitX1Y3fOZd) | [Saving Grace \(to be set apart for...\)](https://open.spotify.com/album/0XAxRkBa24vrCFw3kylJs5) | 3:14 |
 | 42 | [Softly](https://open.spotify.com/track/0QST4dTRitZquNmLodBdON) | [Sondae](https://open.spotify.com/artist/2PCl4hx9Qds8sjcnoWUdqp) | [Softly](https://open.spotify.com/album/0FQHtuBu64K3EW1kc2oiKx) | 3:36 |
 | 43 | [Walk With Me](https://open.spotify.com/track/6rZJYuFcQ33R9TbFa9ld3u) | [The Porter's Gate](https://open.spotify.com/artist/3lFjLxwdFzhGr9fhWzE0SW), [Tinayeshe](https://open.spotify.com/artist/6xRJNS1IbS0nKZp81T05F6), [Sandra McCracken](https://open.spotify.com/artist/435UmkDo0uchwmDeHdKWGN) | [Walk With Me](https://open.spotify.com/album/7N3eZlO1SG6n8PzXTLrNcQ) | 2:42 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1qM6uIWT515JJgESWF8Qba.md) - [plain]
 
 > It&\#x27;s 5 o&\#x27;clock somewhere and best believe there&\#x27;s a local band there ready to rock when the sun goes down.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 654 likes - 69 songs - 4 hr 35 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 665 likes - 73 songs - 4 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,5 +77,9 @@ pretty - [cumulative](/playlists/cumulative/1qM6uIWT515JJgESWF8Qba.md) - [plain]
 | 67 | [Ritual](https://open.spotify.com/track/2Si2i7LLkGIl1PSm2MEXov) | [Phantom Heart](https://open.spotify.com/artist/5BRfIfZqBuKXYbG3b9Errd) | [Phantom Heart](https://open.spotify.com/album/4DarEB0vxOHFVTDUnKWXi8) | 5:50 |
 | 68 | [I Recall](https://open.spotify.com/track/2nPipeTw0use1VhyMieplA) | [Point Pleasant](https://open.spotify.com/artist/3hgIVMcwENmMH8A0dl6Njt) | [I Recall](https://open.spotify.com/album/6MSiWr5RrWjchLnyLDBcKv) | 4:19 |
 | 69 | [Fallen Angel](https://open.spotify.com/track/1JciOh1P3qM72p1iIwysyW) | [ARMAGELION](https://open.spotify.com/artist/4SbqNuXLiu8IFt1RdIDtia) | [Fallen Angel](https://open.spotify.com/album/0oA9k5Fsr3xsqCx3RPArvO) | 3:33 |
+| 70 | [Echo Chamber](https://open.spotify.com/track/1jTPArHnFf6IasHAZCagY9) | [Painted Over Rust](https://open.spotify.com/artist/0dUr6HD60bL2VtMpvohoRx), [Julian Simeonov](https://open.spotify.com/artist/0vLGcYusvxYRyY4Sj9CZfp), [Teodor Iwanusiw](https://open.spotify.com/artist/373HzENE5PTKYlteq4Pfyk), [Carlos Rios](https://open.spotify.com/artist/6ubxatxad2La39Qna95dGH) | [Last Dance](https://open.spotify.com/album/78JtDVMB2kcXw5e7n7bLPg) | 4:07 |
+| 71 | [Temptation](https://open.spotify.com/track/7r0eg0nmwqvXdTUKekt1E4) | [Reckoned With](https://open.spotify.com/artist/2no5q2Qeob9MpKmn3eriJB) | [Temptation](https://open.spotify.com/album/5z74fnC5RK2Jnqa96MHrwe) | 5:17 |
+| 72 | [Mommy Issues](https://open.spotify.com/track/4kWupAt7IpR5MdP9RwAiqW) | [Triiiplesixxx](https://open.spotify.com/artist/55rQFsoNEHp3uIpF8mrhDI) | [Mommy Issues](https://open.spotify.com/album/55ZYJ16DJwAdur0TlrUmi4) | 2:54 |
+| 73 | [Resonant Actions](https://open.spotify.com/track/6Jn6NEwaLavYNtymOl9Y49) | [Louis Armato](https://open.spotify.com/artist/05gtbmJpuir1A6qAB0MmLV) | [Resonant Actions](https://open.spotify.com/album/1wZviJwYiEQgC6BdlKEhN5) | 3:39 |
 
-Snapshot ID: `AAACdXp+5x/eTo8jaPNAmpKhcJbTnGSf`
+Snapshot ID: `AAACecUlsmv6Yi/50Ybg4ZvtJ66lJdY4`

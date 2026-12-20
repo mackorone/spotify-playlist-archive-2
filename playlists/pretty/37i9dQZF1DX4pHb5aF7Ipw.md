@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4pHb5aF7Ipw.md) - [plain]
 
 > Fresh Punjabi Hip\-Hop Tracks by Roop Bhullar, Cheema, Tanveer and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 54,087 likes - 75 songs - 3 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 54,105 likes - 75 songs - 3 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4pHb5aF7Ipw.md) - [plain]
 | 2 | [My Ego](https://open.spotify.com/track/7CsOoU0FcrsS90Ai1fz6Us) | [Cheema](https://open.spotify.com/artist/2Q5bNdXbSQLSdLqMCNTJfR), [Skywar](https://open.spotify.com/artist/5GRF2OUN2zIW9MbSqrQETT) | [Greedy](https://open.spotify.com/album/5vZ5wA0udw6fBjUvKP8XEI) | 2:19 |
 | 3 | [Shakeera](https://open.spotify.com/track/2t9kgy2FSOFjUyiRSrHqg0) | [Tanveer](https://open.spotify.com/artist/5oU1Pnt6PYgFrcsmMj5GMe), [PRFKT](https://open.spotify.com/artist/7ILaOyCcPhZR17UoE6zqVt) | [Shakeera](https://open.spotify.com/album/4oa3Yz4ZyevECQE1BvkeUg) | 2:33 |
 | 4 | [Bad Guy](https://open.spotify.com/track/2QulNuBAEekRnBNLdzmDPh) | [Gill Saab Music](https://open.spotify.com/artist/0EEmpZWPcOa1i1XYG2zkdQ), [PAMMA](https://open.spotify.com/artist/3NVXC77TBtcTwCHDygf6WC), [Baaz 4G](https://open.spotify.com/artist/2wcoLWUU8h1sn8bd0nEmji) | [Bad Guy](https://open.spotify.com/album/56fGucZD9QkuPWG8jSEVCw) | 2:42 |
-| 5 | [Revenge](https://open.spotify.com/track/2fMVdTJBxuw0EfNKLd2n6m) | [Debi Langiana](https://open.spotify.com/artist/5ZpGPiwMAJEibCLwPryDwa), [Jind Universe](https://open.spotify.com/artist/5KmFbbptaZhEtmMibvibUE) | [Revenge](https://open.spotify.com/album/5S6sd16DGtu5zhzGBPvN4P) | 2:56 |
+| 5 | [Revenge](https://open.spotify.com/track/2fMVdTJBxuw0EfNKLd2n6m) | [Debi Langiana](https://open.spotify.com/artist/5ZpGPiwMAJEibCLwPryDwa), [Jind Universe](https://open.spotify.com/artist/7vKYH8wWVLsrou8PsL5oE9) | [Revenge](https://open.spotify.com/album/5S6sd16DGtu5zhzGBPvN4P) | 2:56 |
 | 6 | [Billboard](https://open.spotify.com/track/5ZfDbXF7v4QH5XKVgjcNRF) | [Freedom Sidhu](https://open.spotify.com/artist/4iwEXTR1Qhm3nRUGDug1zO) | [Billboard](https://open.spotify.com/album/1tcn15WlfMSJfowqT2cEUf) | 2:45 |
 | 7 | [Eyes don't Lie \( E.D.L\)](https://open.spotify.com/track/3QeLkxgvnIZLh8qA6jsMX6) | [Mani Singh](https://open.spotify.com/artist/0Ht9gQJUMVifXSEaUCW5Zt), [karanveer](https://open.spotify.com/artist/1mInYsZ6yqnBYHX43rTbN0), [VK](https://open.spotify.com/artist/25oZc0a1WlKXAFpm6kZhJY) | [Eyes don't Lie \( E.D.L\)](https://open.spotify.com/album/4sfp1V3AFv92Uu0aHJxet3) | 3:17 |
 | 8 | [Argent Noir](https://open.spotify.com/track/2fCVn26URrzetEkwYU5IPd) | [SUNNY DHILLON](https://open.spotify.com/artist/3fMCxKSd7XpsJpar8cYkCW), [Dark Soul Studioz](https://open.spotify.com/artist/3EZPIndtuKArWIo9IgLMwg) | [Argent Noir](https://open.spotify.com/album/0pldcVqJ23b2I96zWElc2T) | 1:51 |

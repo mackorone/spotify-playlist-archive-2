@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdpF2suW27SP.md) - [plain]
 
 > Slow J e Papillon entram na zona.
 
-[Spotify](https://open.spotify.com/user/spotify) - 192,776 likes - 75 songs - 4 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 192,784 likes - 75 songs - 4 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdpF2suW27SP.md) - [plain]
 | 9 | [2745](https://open.spotify.com/track/3B1HyVNTIX4YBQUzzthnDH) | [LEO2745](https://open.spotify.com/artist/1MBezd5OaoWoOTQVs16FOx) | [2745](https://open.spotify.com/album/5hFyFSKzjb72pNZ9W1ttIY) | 5:53 |
 | 10 | [Look What You've Done](https://open.spotify.com/track/1Umi992NaKD6NoFkUujkNS) | [Richie Campbell](https://open.spotify.com/artist/2swvbEAfN70ZFcQB4Y7MaS) | [Elephant In The Room](https://open.spotify.com/album/55aRlTcoJzesDzpi4qlbua) | 2:47 |
 | 11 | [Eu não sou romântico](https://open.spotify.com/track/62EPZM3N3z5zZW9eBKuhsr) | [Força Suprema](https://open.spotify.com/artist/5aHBo7aTtbveyygEOFqOX3) | [A Prenda 4](https://open.spotify.com/album/2F8gpajrKfID3f7PqL0L38) | 3:18 |
-| 12 | [Numanave](https://open.spotify.com/track/0ElpsQd0kGKCqg7F4lEtVP) | [Jimmy P](https://open.spotify.com/artist/0Odg6UKDVyJQruefzF19FU), [Dj Perez](https://open.spotify.com/artist/6VQP9aktRX327UiQ95miAC), [Zara G](https://open.spotify.com/artist/7gem2HsdUnIMlGuhZT22Sb), [BUH BUH](https://open.spotify.com/artist/2heTC0O1xw4oamnO7APYBU) | [Numanave](https://open.spotify.com/album/4kwWotHrgVPc3VChHhoIng) | 3:14 |
+| 12 | [NUMANAVE](https://open.spotify.com/track/0ElpsQd0kGKCqg7F4lEtVP) | [Jimmy P](https://open.spotify.com/artist/0Odg6UKDVyJQruefzF19FU), [Dj Perez](https://open.spotify.com/artist/6VQP9aktRX327UiQ95miAC), [Zara G](https://open.spotify.com/artist/7gem2HsdUnIMlGuhZT22Sb), [BUH BUH](https://open.spotify.com/artist/2heTC0O1xw4oamnO7APYBU) | [NUMANAVE](https://open.spotify.com/album/4kwWotHrgVPc3VChHhoIng) | 3:14 |
 | 13 | [C'est La Vie Remix \(feat\. Headie One & Plutonio\)](https://open.spotify.com/track/6rnp7oQTtrs7JakpNVqV9H) | [Richie Campbell](https://open.spotify.com/artist/2swvbEAfN70ZFcQB4Y7MaS), [Headie One](https://open.spotify.com/artist/6UCQYrcJ6wab6gnQ89OJFh), [Plutonio](https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G) | [C'est La Vie Remix \(feat\. Headie One & Plutonio\)](https://open.spotify.com/album/2rBdu0DhCw7T2DYHH5uYL9) | 3:08 |
 | 14 | [Ka Xatian](https://open.spotify.com/track/1774WQuRoKs5iy6GyxKjJd) | [DJ Deekay](https://open.spotify.com/artist/74qBM24iaS5pVUCIfEvUPo), [Julinho Ksd](https://open.spotify.com/artist/7kR1Yw4RqYhhDD3a8QRyG6) | [Ka Xatian](https://open.spotify.com/album/7KQEKpDkOwxfIUiueI0CgC) | 3:01 |
 | 15 | [Assunto Meu](https://open.spotify.com/track/4sjDdTecsvoxV4vjvmUhMO) | [xtinto](https://open.spotify.com/artist/6jVOHz5AjBoJImzesvZeGx) | [Assunto Meu](https://open.spotify.com/album/14BI8fS7mq1oGcf6mGP6XH) | 2:07 |

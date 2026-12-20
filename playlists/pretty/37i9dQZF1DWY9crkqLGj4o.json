@@ -1,6 +1,6 @@
 {
   "description": "Lavando e louvando a Deus com grandes hinos.",
-  "num_followers": 453266,
+  "num_followers": 453304,
   "original_name": "Louvando e Lou\u00e7a",
   "owner": {
     "name": "Spotify",
@@ -327,22 +327,6 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
-        "name": "Aos P\u00e9s da Cruz",
-        "url": "https://open.spotify.com/album/1ZkYnMRXuCh6GigjaGeBI4"
-      },
-      "artists": [
-        {
-          "name": "Kleber Lucas",
-          "url": "https://open.spotify.com/artist/1giin6byO7ehdqZBBmbI1N"
-        }
-      ],
-      "duration_ms": 244924,
-      "name": "Aos P\u00e9s da Cruz",
-      "url": "https://open.spotify.com/track/6MH2UdjbDRXLmOcnSJAJuE"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
         "name": "Esconderijo",
         "url": "https://open.spotify.com/album/3jMLnHksYKlHMOExcsx7dh"
       },
@@ -359,6 +343,22 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
+        "name": "Aos P\u00e9s da Cruz",
+        "url": "https://open.spotify.com/album/1ZkYnMRXuCh6GigjaGeBI4"
+      },
+      "artists": [
+        {
+          "name": "Kleber Lucas",
+          "url": "https://open.spotify.com/artist/1giin6byO7ehdqZBBmbI1N"
+        }
+      ],
+      "duration_ms": 244924,
+      "name": "Aos P\u00e9s da Cruz",
+      "url": "https://open.spotify.com/track/6MH2UdjbDRXLmOcnSJAJuE"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
         "name": "Alfa e \u00d4mega",
         "url": "https://open.spotify.com/album/2zFxoq9gamojSN5gIoh1Fo"
       },
@@ -371,22 +371,6 @@
       "duration_ms": 364878,
       "name": "Alfa e \u00d4mega",
       "url": "https://open.spotify.com/track/2crjmyGUfpWOeOPAnTqCN6"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
-        "name": "Anderson Freire Ao Vivo",
-        "url": "https://open.spotify.com/album/6xuwIhCtxo8DjCuA3X9aaL"
-      },
-      "artists": [
-        {
-          "name": "Anderson Freire e Gisele Nascimento",
-          "url": "https://open.spotify.com/artist/3yXOAfmEH8M4DJbkmRMhml"
-        }
-      ],
-      "duration_ms": 310311,
-      "name": "O Mapa do Tesouro",
-      "url": "https://open.spotify.com/track/4IoRFVUCHDfHnTi4AhsXfx"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -411,18 +395,18 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
-        "name": "Profeta da Esperan\u00e7a",
-        "url": "https://open.spotify.com/album/3oBk0frkoQ28ueSzWY8OsF"
+        "name": "Anderson Freire Ao Vivo",
+        "url": "https://open.spotify.com/album/6xuwIhCtxo8DjCuA3X9aaL"
       },
       "artists": [
         {
-          "name": "Kleber Lucas",
-          "url": "https://open.spotify.com/artist/1giin6byO7ehdqZBBmbI1N"
+          "name": "Anderson Freire e Gisele Nascimento",
+          "url": "https://open.spotify.com/artist/3yXOAfmEH8M4DJbkmRMhml"
         }
       ],
-      "duration_ms": 280125,
-      "name": "Vou Deixar na Cruz",
-      "url": "https://open.spotify.com/track/3CbPjnoNaOh07rbJxI9IBW"
+      "duration_ms": 310311,
+      "name": "O Mapa do Tesouro",
+      "url": "https://open.spotify.com/track/4IoRFVUCHDfHnTi4AhsXfx"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -443,6 +427,22 @@
       "duration_ms": 374986,
       "name": "Nada Al\u00e9m de Ti - Ao Vivo",
       "url": "https://open.spotify.com/track/5EDXCypGSkaJLRGNvhsL4h"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
+        "name": "Profeta da Esperan\u00e7a",
+        "url": "https://open.spotify.com/album/3oBk0frkoQ28ueSzWY8OsF"
+      },
+      "artists": [
+        {
+          "name": "Kleber Lucas",
+          "url": "https://open.spotify.com/artist/1giin6byO7ehdqZBBmbI1N"
+        }
+      ],
+      "duration_ms": 280125,
+      "name": "Vou Deixar na Cruz",
+      "url": "https://open.spotify.com/track/3CbPjnoNaOh07rbJxI9IBW"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -635,6 +635,22 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
+        "name": "Como Nunca Antes",
+        "url": "https://open.spotify.com/album/3bbpurLdQMfiC7KgQPU4F9"
+      },
+      "artists": [
+        {
+          "name": "Isadora Pompeo",
+          "url": "https://open.spotify.com/artist/0f59qYByNYzspwAr7huTSB"
+        }
+      ],
+      "duration_ms": 283360,
+      "name": "Como Nunca Antes",
+      "url": "https://open.spotify.com/track/6Z3Hm5K81QquaY8nh83TST"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
         "name": "Tuas \u00c1guas",
         "url": "https://open.spotify.com/album/0Zbya7Y1hAjWuvkIe7Id8M"
       },
@@ -651,22 +667,6 @@
       "duration_ms": 310200,
       "name": "Tuas \u00c1guas",
       "url": "https://open.spotify.com/track/4viVbBp6H0iP8VeCp3EQge"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
-        "name": "Como Nunca Antes",
-        "url": "https://open.spotify.com/album/3bbpurLdQMfiC7KgQPU4F9"
-      },
-      "artists": [
-        {
-          "name": "Isadora Pompeo",
-          "url": "https://open.spotify.com/artist/0f59qYByNYzspwAr7huTSB"
-        }
-      ],
-      "duration_ms": 283360,
-      "name": "Como Nunca Antes",
-      "url": "https://open.spotify.com/track/6Z3Hm5K81QquaY8nh83TST"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -975,6 +975,22 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
+        "name": "N\u00e3o Tem Como Dar Errado",
+        "url": "https://open.spotify.com/album/5NMVWJzQs8ZRk5ablWbYW0"
+      },
+      "artists": [
+        {
+          "name": "Maria Mar\u00e7al",
+          "url": "https://open.spotify.com/artist/1pZ1kGj7yoPvG1sSN74imk"
+        }
+      ],
+      "duration_ms": 202398,
+      "name": "N\u00e3o Tem Como Dar Errado - Ao Vivo em Salvador",
+      "url": "https://open.spotify.com/track/15DX1TCnLzCXMcjWnsUkMe"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
         "name": "Enche-me (Ao Vivo)",
         "url": "https://open.spotify.com/album/74y0JyRZhViylaRsmrx8mk"
       },
@@ -995,18 +1011,22 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
-        "name": "N\u00e3o Tem Como Dar Errado",
-        "url": "https://open.spotify.com/album/5NMVWJzQs8ZRk5ablWbYW0"
+        "name": "Tem Que Haver Mais",
+        "url": "https://open.spotify.com/album/4lCsMCf35JYOVVtJZHbxXj"
       },
       "artists": [
         {
-          "name": "Maria Mar\u00e7al",
-          "url": "https://open.spotify.com/artist/1pZ1kGj7yoPvG1sSN74imk"
+          "name": "Aline Barros",
+          "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
+        },
+        {
+          "name": "Felipe Rodrigues",
+          "url": "https://open.spotify.com/artist/2Fg24GlhFBtqn2c9FxzFrS"
         }
       ],
-      "duration_ms": 202398,
-      "name": "N\u00e3o Tem Como Dar Errado - Ao Vivo em Salvador",
-      "url": "https://open.spotify.com/track/15DX1TCnLzCXMcjWnsUkMe"
+      "duration_ms": 336923,
+      "name": "Deus Poderoso",
+      "url": "https://open.spotify.com/track/7A2O5Hmk5EFnACgg9l3k5g"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -1103,22 +1123,6 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
-        "name": "Gl\u00f3ria E Honra (Ao Vivo)",
-        "url": "https://open.spotify.com/album/4TLWr1MWdEj98RHapVcnLm"
-      },
-      "artists": [
-        {
-          "name": "N\u00edvea Soares",
-          "url": "https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk"
-        }
-      ],
-      "duration_ms": 365093,
-      "name": "Teu Amor N\u00e3o Falha Ao Vivo - Ao Vivo",
-      "url": "https://open.spotify.com/track/2BslVGgN43vtWfAFI7vJnr"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
         "name": "Ligado no C\u00e9u",
         "url": "https://open.spotify.com/album/6dIALTE7fW6V1PWGDDDXuw"
       },
@@ -1139,6 +1143,22 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
+        "name": "Gl\u00f3ria E Honra (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4TLWr1MWdEj98RHapVcnLm"
+      },
+      "artists": [
+        {
+          "name": "N\u00edvea Soares",
+          "url": "https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk"
+        }
+      ],
+      "duration_ms": 365093,
+      "name": "Teu Amor N\u00e3o Falha Ao Vivo - Ao Vivo",
+      "url": "https://open.spotify.com/track/2BslVGgN43vtWfAFI7vJnr"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
         "name": "Jesus em Tua Presen\u00e7a // Ao \u00danico // Eu Navegarei (Ao Vivo)",
         "url": "https://open.spotify.com/album/6bf32mEPUvr7XLD2oStDL7"
       },
@@ -1151,26 +1171,6 @@
       "duration_ms": 669421,
       "name": "Jesus em Tua Presen\u00e7a // Ao \u00danico // Eu Navegarei - Ao Vivo",
       "url": "https://open.spotify.com/track/3FL7T4DvAFmnVNpnnvZqNb"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
-        "name": "Tem Que Haver Mais",
-        "url": "https://open.spotify.com/album/4lCsMCf35JYOVVtJZHbxXj"
-      },
-      "artists": [
-        {
-          "name": "Aline Barros",
-          "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
-        },
-        {
-          "name": "Felipe Rodrigues",
-          "url": "https://open.spotify.com/artist/2Fg24GlhFBtqn2c9FxzFrS"
-        }
-      ],
-      "duration_ms": 336923,
-      "name": "Deus Poderoso",
-      "url": "https://open.spotify.com/track/7A2O5Hmk5EFnACgg9l3k5g"
     },
     {
       "added_at": "2026-12-18 03:00:13",

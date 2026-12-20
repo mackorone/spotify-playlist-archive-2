@@ -1,6 +1,6 @@
 {
   "description": "L\u2019alternatif qu\u00e9b\u00e9cois \u00e0 plein volume. Photo: Kamilou",
-  "num_followers": 10581,
+  "num_followers": 10582,
   "original_name": "ALT_QC",
   "owner": {
     "name": "Spotify",
@@ -611,6 +611,22 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
+        "name": "Tigre et diesel",
+        "url": "https://open.spotify.com/album/2SYQmPgnHQKQaNFFUDB59A"
+      },
+      "artists": [
+        {
+          "name": "Galaxie",
+          "url": "https://open.spotify.com/artist/4RGr0QWqqUMDcXBIWTJ1xa"
+        }
+      ],
+      "duration_ms": 191213,
+      "name": "Piste 1",
+      "url": "https://open.spotify.com/track/01mnEMxeVCcPQAroyE6ZTM"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
         "name": "DES FOIS DANSER",
         "url": "https://open.spotify.com/album/6rWNACy0stQJ3cS8zHPcRU"
       },
@@ -623,22 +639,6 @@
       "duration_ms": 134878,
       "name": "attends minute!",
       "url": "https://open.spotify.com/track/25DOZnnizcymQ4LQXWQsko"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
-        "name": "angels on my mind",
-        "url": "https://open.spotify.com/album/2BduGKHzV0iotjWKAraPE3"
-      },
-      "artists": [
-        {
-          "name": "l i l a",
-          "url": "https://open.spotify.com/artist/36DAMwnbeEoi00GrX1eesi"
-        }
-      ],
-      "duration_ms": 190486,
-      "name": "on your shoulders",
-      "url": "https://open.spotify.com/track/02Pqy45XxE5MK2vX5uUFGq"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -659,18 +659,18 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Tigre et diesel",
-        "url": "https://open.spotify.com/album/2SYQmPgnHQKQaNFFUDB59A"
+        "name": "angels on my mind",
+        "url": "https://open.spotify.com/album/2BduGKHzV0iotjWKAraPE3"
       },
       "artists": [
         {
-          "name": "Galaxie",
-          "url": "https://open.spotify.com/artist/4RGr0QWqqUMDcXBIWTJ1xa"
+          "name": "l i l a",
+          "url": "https://open.spotify.com/artist/36DAMwnbeEoi00GrX1eesi"
         }
       ],
-      "duration_ms": 191213,
-      "name": "Piste 1",
-      "url": "https://open.spotify.com/track/01mnEMxeVCcPQAroyE6ZTM"
+      "duration_ms": 190486,
+      "name": "on your shoulders",
+      "url": "https://open.spotify.com/track/02Pqy45XxE5MK2vX5uUFGq"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -755,22 +755,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Une Version Am\u00e9lior\u00e9e De La Tristesse",
-        "url": "https://open.spotify.com/album/6LEzxNkoWFGGDEOErpG8jr"
-      },
-      "artists": [
-        {
-          "name": "Peter Peter",
-          "url": "https://open.spotify.com/artist/52NQGJWKvdWMbKxThs2fNC"
-        }
-      ],
-      "duration_ms": 235910,
-      "name": "Une version am\u00e9lior\u00e9e de la tristesse",
-      "url": "https://open.spotify.com/track/3QpRq1JRHYn4T07ifdtP0S"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Darth Vapor",
         "url": "https://open.spotify.com/album/4ITo43fKbywNwLHE6hEqBL"
       },
@@ -783,6 +767,22 @@
       "duration_ms": 255965,
       "name": "Darth Vapor",
       "url": "https://open.spotify.com/track/75u37R1IZGJ287WUWJmibo"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Une Version Am\u00e9lior\u00e9e De La Tristesse",
+        "url": "https://open.spotify.com/album/6LEzxNkoWFGGDEOErpG8jr"
+      },
+      "artists": [
+        {
+          "name": "Peter Peter",
+          "url": "https://open.spotify.com/artist/52NQGJWKvdWMbKxThs2fNC"
+        }
+      ],
+      "duration_ms": 235910,
+      "name": "Une version am\u00e9lior\u00e9e de la tristesse",
+      "url": "https://open.spotify.com/track/3QpRq1JRHYn4T07ifdtP0S"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1059,22 +1059,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "M\u00e9t\u00e9ore",
-        "url": "https://open.spotify.com/album/1ZsojG5afqwXS0Nj6ZazDC"
-      },
-      "artists": [
-        {
-          "name": "Lewis Dice",
-          "url": "https://open.spotify.com/artist/1iaZQt5adyiD1DrDwYjCea"
-        }
-      ],
-      "duration_ms": 137379,
-      "name": "M\u00e9t\u00e9ore",
-      "url": "https://open.spotify.com/track/6cQZr8TWFyf36sQE7yM4Ld"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "\u00c9ther",
         "url": "https://open.spotify.com/album/1n2uhtZob0c4Zq6Xvixb5A"
       },
@@ -1091,18 +1075,18 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Living Light",
-        "url": "https://open.spotify.com/album/3EPWOMRIcIkxkyUIKGFCjC"
+        "name": "M\u00e9t\u00e9ore",
+        "url": "https://open.spotify.com/album/1ZsojG5afqwXS0Nj6ZazDC"
       },
       "artists": [
         {
-          "name": "Plus!",
-          "url": "https://open.spotify.com/artist/4T3kfNwk72BFFtDhfCONnW"
+          "name": "Lewis Dice",
+          "url": "https://open.spotify.com/artist/1iaZQt5adyiD1DrDwYjCea"
         }
       ],
-      "duration_ms": 213269,
-      "name": "Living Light",
-      "url": "https://open.spotify.com/track/0nzwzVPFrPRswVFYh5nGD6"
+      "duration_ms": 137379,
+      "name": "M\u00e9t\u00e9ore",
+      "url": "https://open.spotify.com/track/6cQZr8TWFyf36sQE7yM4Ld"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1119,22 +1103,6 @@
       "duration_ms": 139570,
       "name": "Dah Bahs",
       "url": "https://open.spotify.com/track/2LD4nLt5XuNcuvuEX3bmKz"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
-        "name": "L'empire",
-        "url": "https://open.spotify.com/album/5CqBu7hPa9060XL0rGgG2X"
-      },
-      "artists": [
-        {
-          "name": "maudit vincent",
-          "url": "https://open.spotify.com/artist/25mJaUC1juKOVjIfb0JUqJ"
-        }
-      ],
-      "duration_ms": 205501,
-      "name": "L'empire",
-      "url": "https://open.spotify.com/track/5UOTnqeoCkIVBAo8jxOkma"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1159,6 +1127,22 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
+        "name": "L'empire",
+        "url": "https://open.spotify.com/album/5CqBu7hPa9060XL0rGgG2X"
+      },
+      "artists": [
+        {
+          "name": "maudit vincent",
+          "url": "https://open.spotify.com/artist/25mJaUC1juKOVjIfb0JUqJ"
+        }
+      ],
+      "duration_ms": 205501,
+      "name": "L'empire",
+      "url": "https://open.spotify.com/track/5UOTnqeoCkIVBAo8jxOkma"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
         "name": "Unessential Oils",
         "url": "https://open.spotify.com/album/7wv2WyE90zTTbgEGKVWtaq"
       },
@@ -1171,6 +1155,22 @@
       "duration_ms": 334333,
       "name": "Overwhelmed and Unprepared",
       "url": "https://open.spotify.com/track/11y1l29W0zhq2c5Fv58kGs"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Living Light",
+        "url": "https://open.spotify.com/album/3EPWOMRIcIkxkyUIKGFCjC"
+      },
+      "artists": [
+        {
+          "name": "Plus!",
+          "url": "https://open.spotify.com/artist/4T3kfNwk72BFFtDhfCONnW"
+        }
+      ],
+      "duration_ms": 213269,
+      "name": "Living Light",
+      "url": "https://open.spotify.com/track/0nzwzVPFrPRswVFYh5nGD6"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1191,38 +1191,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "J'en sais rien",
-        "url": "https://open.spotify.com/album/0RtuI6zhAvZLUvaO1hmeXA"
-      },
-      "artists": [
-        {
-          "name": "Thierry Larose",
-          "url": "https://open.spotify.com/artist/3yg2vJlvkadhe8wLeLlzxt"
-        }
-      ],
-      "duration_ms": 214853,
-      "name": "J'en sais rien",
-      "url": "https://open.spotify.com/track/3QL5fvzPzHtSCcNbXMrYOp"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
-        "name": "Chewbacca",
-        "url": "https://open.spotify.com/album/63fC1HKkBL6NlssViw2eMi"
-      },
-      "artists": [
-        {
-          "name": "PRINCESSES",
-          "url": "https://open.spotify.com/artist/6xxREfIH6g5mdbVCcxaxLA"
-        }
-      ],
-      "duration_ms": 193133,
-      "name": "Chewbacca",
-      "url": "https://open.spotify.com/track/5ZOtXSAWwBPmy68gZLbz97"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Dans la seconde",
         "url": "https://open.spotify.com/album/7HnrrSMdDJHGb3rlvLEqNx"
       },
@@ -1239,18 +1207,18 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "400 CROIX",
-        "url": "https://open.spotify.com/album/0F5Oj7Wh8zp1bi8YTmHDWZ"
+        "name": "Chewbacca",
+        "url": "https://open.spotify.com/album/63fC1HKkBL6NlssViw2eMi"
       },
       "artists": [
         {
-          "name": "Lo\u00efc Lafrance",
-          "url": "https://open.spotify.com/artist/68zsBMMCbmXplV5pBArgwI"
+          "name": "PRINCESSES",
+          "url": "https://open.spotify.com/artist/6xxREfIH6g5mdbVCcxaxLA"
         }
       ],
-      "duration_ms": 177468,
-      "name": "400 CROIX",
-      "url": "https://open.spotify.com/track/5dTzRqiv6KkOUzotsqLEhw"
+      "duration_ms": 193133,
+      "name": "Chewbacca",
+      "url": "https://open.spotify.com/track/5ZOtXSAWwBPmy68gZLbz97"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1275,6 +1243,22 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
+        "name": "J'en sais rien",
+        "url": "https://open.spotify.com/album/0RtuI6zhAvZLUvaO1hmeXA"
+      },
+      "artists": [
+        {
+          "name": "Thierry Larose",
+          "url": "https://open.spotify.com/artist/3yg2vJlvkadhe8wLeLlzxt"
+        }
+      ],
+      "duration_ms": 214853,
+      "name": "J'en sais rien",
+      "url": "https://open.spotify.com/track/3QL5fvzPzHtSCcNbXMrYOp"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
         "name": "infinite money glitch",
         "url": "https://open.spotify.com/album/49mZnQbpDD6NM58ZVG8gIa"
       },
@@ -1291,6 +1275,22 @@
       "duration_ms": 107540,
       "name": "29",
       "url": "https://open.spotify.com/track/0KWEkdgat6KgL7P64D1Z0Y"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "400 CROIX",
+        "url": "https://open.spotify.com/album/0F5Oj7Wh8zp1bi8YTmHDWZ"
+      },
+      "artists": [
+        {
+          "name": "Lo\u00efc Lafrance",
+          "url": "https://open.spotify.com/artist/68zsBMMCbmXplV5pBArgwI"
+        }
+      ],
+      "duration_ms": 177468,
+      "name": "400 CROIX",
+      "url": "https://open.spotify.com/track/5dTzRqiv6KkOUzotsqLEhw"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1327,22 +1327,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Nir Wactenama",
-        "url": "https://open.spotify.com/album/3OdRlIQltc3XXbk4YhsKlB"
-      },
-      "artists": [
-        {
-          "name": "Laura Niquay",
-          "url": "https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z"
-        }
-      ],
-      "duration_ms": 245813,
-      "name": "Mikwetc",
-      "url": "https://open.spotify.com/track/3daYKjZMOiV2ZYou1zHGXP"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Hail Mary",
         "url": "https://open.spotify.com/album/1pBrdXujAE8sqU6R0JQnZ5"
       },
@@ -1371,6 +1355,22 @@
       "duration_ms": 152481,
       "name": "RICH!",
       "url": "https://open.spotify.com/track/034J9CitLjXmZZSqZhY1VK"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Nir Wactenama",
+        "url": "https://open.spotify.com/album/3OdRlIQltc3XXbk4YhsKlB"
+      },
+      "artists": [
+        {
+          "name": "Laura Niquay",
+          "url": "https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z"
+        }
+      ],
+      "duration_ms": 245813,
+      "name": "Mikwetc",
+      "url": "https://open.spotify.com/track/3daYKjZMOiV2ZYou1zHGXP"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1415,22 +1415,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Turbulences",
-        "url": "https://open.spotify.com/album/4dQGQcGmBtC07HVxmo7ZAj"
-      },
-      "artists": [
-        {
-          "name": "Man\u00e8ges",
-          "url": "https://open.spotify.com/artist/3aHCC5XL7q7F6UCfOOL4XO"
-        }
-      ],
-      "duration_ms": 229201,
-      "name": "Turbulences",
-      "url": "https://open.spotify.com/track/0u19lGnitw5hKYxqL6zdQZ"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "BASS WOMB ROOM: My \u201890s 4-Track Demos x Field Recordings",
         "url": "https://open.spotify.com/album/6fjU91qQwCfo7tlQ2yQx8p"
       },
@@ -1443,6 +1427,22 @@
       "duration_ms": 221587,
       "name": "... And The Next Day",
       "url": "https://open.spotify.com/track/5InE9SicL7UXEdGeg92g9n"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Turbulences",
+        "url": "https://open.spotify.com/album/4dQGQcGmBtC07HVxmo7ZAj"
+      },
+      "artists": [
+        {
+          "name": "Man\u00e8ges",
+          "url": "https://open.spotify.com/artist/3aHCC5XL7q7F6UCfOOL4XO"
+        }
+      ],
+      "duration_ms": 229201,
+      "name": "Turbulences",
+      "url": "https://open.spotify.com/track/0u19lGnitw5hKYxqL6zdQZ"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1463,22 +1463,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Joey",
-        "url": "https://open.spotify.com/album/40a1v9kfK7wrFJzgZj0iRd"
-      },
-      "artists": [
-        {
-          "name": "Wizaard",
-          "url": "https://open.spotify.com/artist/1z4KX6U3ieDwUjKDwMz4IK"
-        }
-      ],
-      "duration_ms": 190179,
-      "name": "Joey",
-      "url": "https://open.spotify.com/track/6w36CLMZhG5kyyKR6K44QS"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Got It Bad",
         "url": "https://open.spotify.com/album/1XjiogaRYttwHOaA0Y6QEd"
       },
@@ -1491,6 +1475,22 @@
       "duration_ms": 108136,
       "name": "Got It Bad",
       "url": "https://open.spotify.com/track/6g637SZdJY7UM0kqFSu94k"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Joey",
+        "url": "https://open.spotify.com/album/40a1v9kfK7wrFJzgZj0iRd"
+      },
+      "artists": [
+        {
+          "name": "Wizaard",
+          "url": "https://open.spotify.com/artist/1z4KX6U3ieDwUjKDwMz4IK"
+        }
+      ],
+      "duration_ms": 190179,
+      "name": "Joey",
+      "url": "https://open.spotify.com/track/6w36CLMZhG5kyyKR6K44QS"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1511,22 +1511,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "half smile",
-        "url": "https://open.spotify.com/album/5G1gVUZZilR2abtg15VI6A"
-      },
-      "artists": [
-        {
-          "name": "Hockitay",
-          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
-        }
-      ],
-      "duration_ms": 228240,
-      "name": "half smile",
-      "url": "https://open.spotify.com/track/0TpdlGxaVraIe1dDXdFehk"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Where You Haunt Me: Part 2",
         "url": "https://open.spotify.com/album/2LXonM7FX9YMTfSRASV2Rb"
       },
@@ -1543,6 +1527,22 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
+        "name": "half smile",
+        "url": "https://open.spotify.com/album/5G1gVUZZilR2abtg15VI6A"
+      },
+      "artists": [
+        {
+          "name": "Hockitay",
+          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
+        }
+      ],
+      "duration_ms": 228240,
+      "name": "half smile",
+      "url": "https://open.spotify.com/track/0TpdlGxaVraIe1dDXdFehk"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
         "name": "Amaro",
         "url": "https://open.spotify.com/album/2bq7mOidVQrgdhNq5ZveNq"
       },
@@ -1555,22 +1555,6 @@
       "duration_ms": 178200,
       "name": "Washing Machine",
       "url": "https://open.spotify.com/track/061FmEAYZyUEY0hONIJ3OZ"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
-        "name": "Les fant\u00f4mes",
-        "url": "https://open.spotify.com/album/7e9tE04o6f9jOP2wjGi7Kb"
-      },
-      "artists": [
-        {
-          "name": "Chenier",
-          "url": "https://open.spotify.com/artist/6CyZpauvBib7G1oZd5Mztx"
-        }
-      ],
-      "duration_ms": 187969,
-      "name": "Tous les miroirs",
-      "url": "https://open.spotify.com/track/3Kkz6SJnDHpzUY0uyvvycr"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1635,6 +1619,22 @@
       "duration_ms": 357013,
       "name": "Attendre - mstr 01",
       "url": "https://open.spotify.com/track/0EdGzrAXzvOaBXGB5NjI41"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Les fant\u00f4mes",
+        "url": "https://open.spotify.com/album/7e9tE04o6f9jOP2wjGi7Kb"
+      },
+      "artists": [
+        {
+          "name": "Chenier",
+          "url": "https://open.spotify.com/artist/6CyZpauvBib7G1oZd5Mztx"
+        }
+      ],
+      "duration_ms": 187969,
+      "name": "Tous les miroirs",
+      "url": "https://open.spotify.com/track/3Kkz6SJnDHpzUY0uyvvycr"
     }
   ],
   "unique_name": "ALT_QC",

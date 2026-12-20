@@ -18173,6 +18173,24 @@
     },
     {
       "album": {
+        "name": "\u00cd h\u00e1t\u00ed\u00f0arskapi",
+        "url": "https://open.spotify.com/album/4tUiEk5pgFp3IWMlvEikxu"
+      },
+      "artists": [
+        {
+          "name": "Ragnar Bjarnason",
+          "url": "https://open.spotify.com/artist/7wEKXvipNQLX3moiynhxXq"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199087,
+      "name": "Er l\u00ed\u00f0a fer a\u00f0 j\u00f3lum",
+      "url": "https://open.spotify.com/track/0hb5n6SAAPqRr97Jwa4Fw7"
+    },
+    {
+      "album": {
         "name": "\u00deri\u00f0ja Kryddi\u00f0",
         "url": "https://open.spotify.com/album/43HcD9yQyJxymeq6fhRGP6"
       },
@@ -19260,7 +19278,7 @@
       ],
       "date_added": "2023-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 272466,
       "name": "Fairytale of New York (feat. Kirsty MacColl)",
       "url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK"
@@ -27472,7 +27490,7 @@
       ],
       "date_added": "2021-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 119786,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE"
@@ -27508,7 +27526,7 @@
       ],
       "date_added": "2025-11-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-15",
+      "date_removed": null,
       "duration_ms": 121526,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
@@ -32528,7 +32546,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 239026,
       "name": "J\u00f3lan\u00f3tt",
       "url": "https://open.spotify.com/track/1myOBz7ASK5qR3SOX0pTvL"
@@ -36146,7 +36164,7 @@
       ],
       "date_added": "2022-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 152415,
       "name": "Litlar stj\u00f6rnur",
       "url": "https://open.spotify.com/track/1l2AHO7bb47QGFKJmXhXMz"
@@ -43581,6 +43599,28 @@
     },
     {
       "album": {
+        "name": "\u00dea\u00f0 eru j\u00f3l",
+        "url": "https://open.spotify.com/album/6hOSgHo9DzJ2fmENDP6hUW"
+      },
+      "artists": [
+        {
+          "name": "Sigur\u00f0ur Gu\u00f0mundsson",
+          "url": "https://open.spotify.com/artist/0j0YjzQLf57Dc9tpehBDdU"
+        },
+        {
+          "name": "Sigr\u00ed\u00f0ur Thorlacius",
+          "url": "https://open.spotify.com/artist/0T04PagPKSdhG73hgOMgy1"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241750,
+      "name": "Notalegt",
+      "url": "https://open.spotify.com/track/53ywovHUPjkpnwDMMBGZVt"
+    },
+    {
+      "album": {
         "name": "I Do Not Want What I Haven't Got",
         "url": "https://open.spotify.com/album/0fV9DAddjwNZcmCP1Q8b01"
       },
@@ -46298,7 +46338,7 @@
       ],
       "date_added": "2023-12-02",
       "date_added_asterisk": false,
-      "date_removed": "2024-12-26",
+      "date_removed": null,
       "duration_ms": 203254,
       "name": "PART\u00ddJ\u00d3L",
       "url": "https://open.spotify.com/track/0mnMSFmMdRHqwCs2XvBG7k"
@@ -54460,7 +54500,7 @@
       ],
       "date_added": "2022-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 133050,
       "name": "Sof\u00f0u unga \u00e1stin m\u00edn",
       "url": "https://open.spotify.com/track/0Xh9sOCT7ZvmKg8KthRYnH"
@@ -57808,7 +57848,7 @@
       ],
       "date_added": "2024-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 190775,
       "name": "Svona eru j\u00f3lin",
       "url": "https://open.spotify.com/track/2Xtrtgnz2K5uAqHa1EGKPU"
@@ -70880,7 +70920,7 @@
       ],
       "date_added": "2022-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 99613,
       "name": "\u00d3skasteinar",
       "url": "https://open.spotify.com/track/5myQVDBhZvE7DIvsQICuKn"
@@ -72030,7 +72070,7 @@
       ],
       "date_added": "2023-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 212526,
       "name": "\u00de\u00fa Komst Me\u00f0 J\u00f3lin Til M\u00edn",
       "url": "https://open.spotify.com/track/4kOGrZrLC9Rw5lalje5azy"

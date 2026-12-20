@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 90362,
+  "num_followers": 90388,
   "original_name": "This Is Trivium",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayHUgAAAAAAnJzYgFJLn6qgzhiVpOdQi",
+  "snapshot_id": "ayR3gAAAAAC9fQvHDdSNJVBzuBtgN/gn",
   "tracks": [
     {
       "added_at": null,
@@ -500,9 +500,9 @@
           "url": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP"
         }
       ],
-      "duration_ms": 330126,
-      "name": "Like A Sword Over Damocles",
-      "url": "https://open.spotify.com/track/5YhmiVbhzLVP9aA20scJCs"
+      "duration_ms": 309029,
+      "name": "In The Court Of The Dragon",
+      "url": "https://open.spotify.com/track/1N8HMQL90GFdDaFUz6ONcs"
     },
     {
       "added_at": null,
@@ -564,9 +564,9 @@
           "url": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP"
         }
       ],
-      "duration_ms": 309029,
-      "name": "In The Court Of The Dragon",
-      "url": "https://open.spotify.com/track/1N8HMQL90GFdDaFUz6ONcs"
+      "duration_ms": 330126,
+      "name": "Like A Sword Over Damocles",
+      "url": "https://open.spotify.com/track/5YhmiVbhzLVP9aA20scJCs"
     },
     {
       "added_at": null,

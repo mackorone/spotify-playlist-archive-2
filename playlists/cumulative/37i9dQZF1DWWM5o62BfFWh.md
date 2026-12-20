@@ -4,7 +4,7 @@
 
 > De Cuba pa'l mundo 🇨🇺 Reparto, cubatón y más\. Cover: Dany Ome & Kevincito El 13
 
-218 songs - 12 hr 19 min
+219 songs - 12 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@
 | [El Farsante \- Timba Remix](https://open.spotify.com/track/1YyACfmqsUNOEqiN0fx85H) | [Los 4](https://open.spotify.com/artist/4HIOOPiZCJm2MPRU8Cs4MK) | [El Farsante \(Timba Remix\)](https://open.spotify.com/album/32GQ07hItxgvXWSEdUFIvE) | 3:59 | 2023-12-08 | 2024-04-19 |
 | [El Gavilan](https://open.spotify.com/track/7fQb0rLMdcqIpuedld1yVp) | [El Taiger](https://open.spotify.com/artist/4PFgfReja3r59JaekHpeuf), [Gente De Zona](https://open.spotify.com/artist/2cy1zPcrFcXAJTP0APWewL) | [El Gavilan](https://open.spotify.com/album/0PIJm7nEq8hfMKp88XtR2E) | 3:27 | 2022-02-25 | 2026-07-01 |
 | [El Mambo](https://open.spotify.com/track/51QmqegeWI2orK2mzDfnIH) | [Kiko Rivera](https://open.spotify.com/artist/0HSGpDMeXaEmH5aUIHjnBF) | [El Mambo](https://open.spotify.com/album/4x4MeHDoVU7VRVJwrt4QRC) | 2:09 | 2023-12-08 | 2026-12-17 |
-| [El Men2 Remix](https://open.spotify.com/track/2gZgg2MnrUYtmlUYuaqWlY) | [EL YORDY DK](https://open.spotify.com/artist/4Sjaa8KPxSPX7VqcixAGn8), [La Tankeria](https://open.spotify.com/artist/46zSeracS4TMCzr21OKLiu), [Michel Boutic](https://open.spotify.com/artist/1uac76BPb8mnvmQv6AtBZ9) | [El Men2 Remix](https://open.spotify.com/album/2xli8e3TDgvnF2zUIWt2Vg) | 3:38 | 2023-05-12 |  |
+| [El Men2 Remix](https://open.spotify.com/track/2gZgg2MnrUYtmlUYuaqWlY) | [EL YORDY DK](https://open.spotify.com/artist/4Sjaa8KPxSPX7VqcixAGn8), [La Tankeria](https://open.spotify.com/artist/46zSeracS4TMCzr21OKLiu), [Michel Boutic](https://open.spotify.com/artist/1uac76BPb8mnvmQv6AtBZ9) | [El Men2 Remix](https://open.spotify.com/album/2xli8e3TDgvnF2zUIWt2Vg) | 3:38 | 2023-05-12 | 2026-12-20 |
 | [El Millonario](https://open.spotify.com/track/2NlpcZgmPZMnyJqlcwBz3R) | [Ronkalunga](https://open.spotify.com/artist/5SmPM5iZnmOGwkepCkEukC) | [La Chiva](https://open.spotify.com/album/15LGO0weK6qGrhSAAdt7Ct) | 4:10 | 2026-07-31 |  |
 | [El Negrito](https://open.spotify.com/track/3OymSyNaXj5AQI6veTh9f2) | [Gente De Zona](https://open.spotify.com/artist/2cy1zPcrFcXAJTP0APWewL), [Carlos Vives](https://open.spotify.com/artist/4vhNDa5ycK0ST968ek7kRr) | [De Menor a Mayor](https://open.spotify.com/album/2e2SQ7KNvfX4B5MinwH4Cs) | 2:56 | 2022-04-08 | 2026-07-01 |
 | [El Pana](https://open.spotify.com/track/1aOPV0btoLbXNPEY0Mpfgm) | [El Taiger](https://open.spotify.com/artist/4PFgfReja3r59JaekHpeuf), [El Micha](https://open.spotify.com/artist/0d7jzRhjOifL8X9hxNvbEn) | [El Pana](https://open.spotify.com/album/7yRMicqXUQjxQGGH3oYmyB) | 3:09 | 2022-02-25 | 2023-05-13 |
@@ -119,6 +119,7 @@
 | [Me Imagino](https://open.spotify.com/track/6VsrmWdxO5GgFKPS6WVCix) | [Yomil y El Dany](https://open.spotify.com/artist/2eQMfQXKQGV98HKiCOB7en) | [Sobredosis](https://open.spotify.com/album/3HmzYPOlw8lMs37DMZpBJ4) | 3:12 | 2022-04-08 | 2024-04-19 |
 | [Me Quiero Perder](https://open.spotify.com/track/0K4etmnBqe0Pgn2aiyL5ws) | [El Chacal](https://open.spotify.com/artist/1xFn1xod58AGaSZjrxdiXA), [Tempo](https://open.spotify.com/artist/76whng5pl9msPkkjFUtWYn) | [Me Quiero Perder](https://open.spotify.com/album/5XbtS59Hc93vezHWksGKvp) | 3:52 | 2022-04-08 | 2024-04-19 |
 | [Me Quiero Perder](https://open.spotify.com/track/5YZtKHTOn2ZfvRwSttpSTW) | [El Chacal](https://open.spotify.com/artist/1xFn1xod58AGaSZjrxdiXA), [Tempo](https://open.spotify.com/artist/76whng5pl9msPkkjFUtWYn) | [Me Quiero Perder](https://open.spotify.com/album/733cXIjtuT0EIhDPyeuYvp) | 3:52 | 2022-02-25 | 2026-07-01 |
+| [Medicina](https://open.spotify.com/track/5TL2ZiaSHOQ2KY4xpxkRm4) | [Gente De Zona](https://open.spotify.com/artist/2cy1zPcrFcXAJTP0APWewL) | [Medicina](https://open.spotify.com/album/5gHCFV7lvp0PuHcLGEg03v) | 2:50 | 2026-12-16 |  |
 | [Mentira Por Verdad](https://open.spotify.com/track/7laeO3wKVaPcC2l2uLjGWp) | [El Taiger](https://open.spotify.com/artist/4PFgfReja3r59JaekHpeuf), [DJ Conds](https://open.spotify.com/artist/42ppAzaKW3DW3bYRmxd1Dw) | [Mentira Por Verdad](https://open.spotify.com/album/5P1nl4E9G5KxMzrvaXsSot) | 4:08 | 2022-02-25 | 2026-07-01 |
 | [Mi Corazon Es Tuyo](https://open.spotify.com/track/3UThAi8qq6eKxIkWBFzMXF) | [El Chacal](https://open.spotify.com/artist/1xFn1xod58AGaSZjrxdiXA) | [Tu Romántico de Siempre \(Una colección de éxitos Románticos\)](https://open.spotify.com/album/7MIOcUGGtTpykne1RsTs3R) | 3:32 | 2022-04-08 | 2023-02-11 |
 | [Mi Corazon Es Tuyo](https://open.spotify.com/track/779KpRk1wpwdkHjmGzuvWl) | [El Chacal](https://open.spotify.com/artist/1xFn1xod58AGaSZjrxdiXA) | [Mi Corazon Es Tuyo](https://open.spotify.com/album/4rieMAfZRkILDXBKKli3m0) | 3:32 | 2022-04-08 | 2022-11-13 |

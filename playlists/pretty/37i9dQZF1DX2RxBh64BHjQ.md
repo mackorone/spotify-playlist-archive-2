@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2RxBh64BHjQ.md) - [plain]
 
 > The official voice of the next generation\. Cover: <a href="spotify:artist:1zEHBw7xQf0drXZagRkciU">Molly Santana</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,679,534 likes - 109 songs - 4 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,679,224 likes - 109 songs - 4 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2RxBh64BHjQ.md) - [plain]
 | 25 | [Pain in My Eyes \(feat\. NoCap\)](https://open.spotify.com/track/2iEKt8qxLS6s09otIDUo6f) | [Bally Baby](https://open.spotify.com/artist/7I0vkHapi0O00Yd6BZcl2Z), [NoCap](https://open.spotify.com/artist/4PNHuWkk4ee6R8WEhFVPf5) | [The Last Sipper \(Deluxe\)](https://open.spotify.com/album/03Lzg9piBQXVQbQIUgePXG) | 2:58 |
 | 26 | [Shotta's.](https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3) | [Season 25](https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat) | [Shotta's.](https://open.spotify.com/album/1XUTYkp36yxfOmOaNlbxiE) | 2:22 |
 | 27 | [Go Back In Time](https://open.spotify.com/track/0aAlGhJd3WBMFsLSB3KZZN) | [Nino Paid](https://open.spotify.com/artist/0WqsT2a4CBuQ0LC7vrJD0H) | [Go Back In Time](https://open.spotify.com/album/3RXBNkak7Is4QKqUmSnIDy) | 1:36 |
-| 28 | [LuvDaSoundOfit](https://open.spotify.com/track/1kAYlDevjry1qOZEJCWFJY) | [The Lunch Table](https://open.spotify.com/artist/144NMorzMbrKAAXz33r68S), [Vayda](https://open.spotify.com/artist/3x8MpdnONnHCqbwizrn29H), [Ovrkast.](https://open.spotify.com/artist/4YISTUJnoZtAy6LjgOpRL7) | [TGS & B.A.K presents: The Lunch Table](https://open.spotify.com/album/2QMe2TpMQc2YQLOuiJMUiB) | 2:04 |
+| 28 | [LuvDaSoundOfit](https://open.spotify.com/track/1kAYlDevjry1qOZEJCWFJY) | [The Lunch Table](https://open.spotify.com/artist/144NMorzMbrKAAXz33r68S), [Vayda](https://open.spotify.com/artist/3x8MpdnONnHCqbwizrn29H) | [TGS & B.A.K presents: The Lunch Table](https://open.spotify.com/album/2QMe2TpMQc2YQLOuiJMUiB) | 2:04 |
 | 29 | [Pull Over](https://open.spotify.com/track/0q8njnAmXFyGbk2QMlGiBp) | [Bankroll Ni](https://open.spotify.com/artist/6557ikOFsjiDmV7gjHYuiD) | [Pull Over](https://open.spotify.com/album/6rCr1WyBiHD1G12SpyVX7M) | 2:00 |
 | 30 | [Lump Sums](https://open.spotify.com/track/2UkPc0nbVKC2b2dPxTjtHa) | [Ro$ama](https://open.spotify.com/artist/6sacEP77oivRMuZRlOuSCr) | [Lump Sums](https://open.spotify.com/album/7c6EkRHDvA3RQUgbxkPCYE) | 2:01 |
 | 31 | [SUNSHINE](https://open.spotify.com/track/2AqCR6YDU2IDQfYkBm51EJ) | [Surf7](https://open.spotify.com/artist/1GqOAHeo3iMrmaisKTANNj) | [WHOVILLE: THE OTHER SIDE](https://open.spotify.com/album/2FZ3s9UZUNzkIHFWCcfMed) | 1:51 |

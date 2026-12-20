@@ -4,7 +4,7 @@
 
 > 香港獨立樂隊及音樂人新浪潮集合晒喺度！記得聽真啲！Cover:   COPAK
 
-1,799 songs - 4 day 5 hr 29 min
+1,800 songs - 4 day 5 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1600,6 +1600,7 @@
 | [漂流鯨](https://open.spotify.com/track/71MtuDzB0yuqB5Zx8ayf5X) | [INTROVERSE](https://open.spotify.com/artist/71md0yuGVfBVCun7P4AyKn) | [漂流鯨](https://open.spotify.com/album/3zo9y6MG8FWBcouA05hQSk) | 4:31 | 2024-05-23 | 2024-11-15 |
 | [漪](https://open.spotify.com/track/2W346APeNn2vYyrPGsSp2m) | [Just a broken machine](https://open.spotify.com/artist/1DLbiQXsesKp5HMktwfC64) | [《漪》](https://open.spotify.com/album/0cuVA3cYepTiSirlWus68L) | 4:39 | 2025-06-19 | 2025-11-21 |
 | [漸空](https://open.spotify.com/track/4M5wtKptoXz2Qfopqmmk03) | [rosemances](https://open.spotify.com/artist/7lq5r4rEXkxtYt3bGK4fAK) | [漸空](https://open.spotify.com/album/2UNf7Yb57Ywuz3eH1TMlZ1) | 3:56 | 2023-12-21 | 2024-02-16 |
+| [漸變色的雨](https://open.spotify.com/track/4pQg7hcdjzH5JuL7Tp1AL7) | [Vincy 蘇詠淳](https://open.spotify.com/artist/1Uo1h4cGK34qpSLdlg4GUA) | [漸變色的雨](https://open.spotify.com/album/1n3KSiIArV3tO9y8Em93mU) | 2:42 | 2026-12-17 |  |
 | [潛意識喜歡你 \- live](https://open.spotify.com/track/1E0SqeptBemNRhFz0lHcqF) | [5gjm999](https://open.spotify.com/artist/06M2LuWYlrYVjg0guNWZJb) | [潛意識喜歡你 \(live\)](https://open.spotify.com/album/1xwIg2YdBPNmzNjXQhkaWV) | 3:06 | 2025-02-27 | 2025-07-11 |
 | [火海](https://open.spotify.com/track/2A4bsoid4UOsxaxZFdfV73) | [Lau Heung King](https://open.spotify.com/artist/72AJX3x6g9ISakQ4X8N8Pd) | [火海](https://open.spotify.com/album/30fW4yZKzTaLnzKssLlcEi) | 4:55 | 2023-01-05 | 2023-09-15 |
 | [炮台山黎生](https://open.spotify.com/track/3PC6spEpqUDyXJfQzoT4JZ) | [Ant Chan](https://open.spotify.com/artist/7kAosYOzDiSkn5LXfUSU0m) | [炮台山黎生](https://open.spotify.com/album/2IyPtMdBqwdIzTyyzWcQaY) | 2:26 | 2024-05-23 | 2024-11-15 |

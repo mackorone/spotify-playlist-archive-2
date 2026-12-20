@@ -1,47 +1,15 @@
 {
   "description": "Your daily update of the most played music videos right now - Global.",
-  "num_followers": 12771,
+  "num_followers": 12847,
   "original_name": "Music Video Charts - Global",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "Mri0YAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
-        "url": "https://open.spotify.com/album/0Ird3BTe1tW5ru9cMLhpwK"
-      },
-      "artists": [
-        {
-          "name": "The Weeknd",
-          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-        }
-      ],
-      "duration_ms": 222976,
-      "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
-      "url": "https://open.spotify.com/track/2KSPGgMz3fdWRGSiinMSSh"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Last Christmas",
-        "url": "https://open.spotify.com/album/6KwQ61tsNF4ru0Di47b5Df"
-      },
-      "artists": [
-        {
-          "name": "Wham!",
-          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-        }
-      ],
-      "duration_ms": 277781,
-      "name": "Last Christmas",
-      "url": "https://open.spotify.com/track/2sIvNRBvLNQX1rxVoPwJPE"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "All I Want For Christmas Is You",
         "url": "https://open.spotify.com/album/3Y3HGHWLrtJEzdwuTWU6Tp"
@@ -57,7 +25,23 @@
       "url": "https://open.spotify.com/track/0XSzsXxRtHARGF0wuULAUG"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Last Christmas",
+        "url": "https://open.spotify.com/album/6KwQ61tsNF4ru0Di47b5Df"
+      },
+      "artists": [
+        {
+          "name": "Wham!",
+          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+        }
+      ],
+      "duration_ms": 277781,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/2sIvNRBvLNQX1rxVoPwJPE"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "Jingle Bell Rock",
         "url": "https://open.spotify.com/album/1tJYYXnms7BP6ssPSme35N"
@@ -73,7 +57,7 @@
       "url": "https://open.spotify.com/track/5tDCvnUhZ6i56UTamEQUo5"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "Rockin' Around The Christmas Tree",
         "url": "https://open.spotify.com/album/3v9TQC44lcHLiHlbND1m7z"
@@ -89,23 +73,7 @@
       "url": "https://open.spotify.com/track/04ND14bW1gyo8bDNDgv5Cc"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Snowman",
-        "url": "https://open.spotify.com/album/40XYrlP145PTVWNZBQzJMM"
-      },
-      "artists": [
-        {
-          "name": "Sia",
-          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
-        }
-      ],
-      "duration_ms": 172266,
-      "name": "Snowman",
-      "url": "https://open.spotify.com/track/4478hK5vl9IVnYr2pxW7jP"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "Santa Tell Me",
         "url": "https://open.spotify.com/album/58U3R37geWab1eYfUSh5zt"
@@ -121,7 +89,39 @@
       "url": "https://open.spotify.com/track/0xai4CfhBoCFfKqPQJ9URa"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
+        "url": "https://open.spotify.com/album/0Ird3BTe1tW5ru9cMLhpwK"
+      },
+      "artists": [
+        {
+          "name": "The Weeknd",
+          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        }
+      ],
+      "duration_ms": 222976,
+      "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
+      "url": "https://open.spotify.com/track/2KSPGgMz3fdWRGSiinMSSh"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Snowman",
+        "url": "https://open.spotify.com/album/40XYrlP145PTVWNZBQzJMM"
+      },
+      "artists": [
+        {
+          "name": "Sia",
+          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+        }
+      ],
+      "duration_ms": 172266,
+      "name": "Snowman",
+      "url": "https://open.spotify.com/track/4478hK5vl9IVnYr2pxW7jP"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "Underneath the Tree",
         "url": "https://open.spotify.com/album/6ujNsCA5MLvAqlRUm6b4o2"
@@ -137,7 +137,7 @@
       "url": "https://open.spotify.com/track/4SPPEJQS7HjoJ4WUBRaUKD"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "It's the Most Wonderful Time of the Year",
         "url": "https://open.spotify.com/album/74OT8kuxobjgKY39TP8gHk"
@@ -153,39 +153,7 @@
       "url": "https://open.spotify.com/track/1VA6PuxJV09rs3qBtRXd3E"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Resenha 011",
-        "url": "https://open.spotify.com/album/7krbQjp0pl7TyiAnVJ3HAD"
-      },
-      "artists": [
-        {
-          "name": "DG e Batid\u00e3o Stronda",
-          "url": "https://open.spotify.com/artist/7gIeuq2qBfYhO1budb6TSQ"
-        }
-      ],
-      "duration_ms": 536938,
-      "name": "Resenha 011",
-      "url": "https://open.spotify.com/track/3d6hgbSIWHQUQTAOgKNXd0"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Sleigh Ride",
-        "url": "https://open.spotify.com/album/0ghp9ki0bxO4KpvZajAyqO"
-      },
-      "artists": [
-        {
-          "name": "The Ronettes",
-          "url": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo"
-        }
-      ],
-      "duration_ms": 181760,
-      "name": "Sleigh Ride",
-      "url": "https://open.spotify.com/track/2pKNCmXX8NyGz88xfw9cc5"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "Let It Snow! Let It Snow! Let It Snow!",
         "url": "https://open.spotify.com/album/32NtPV0J3xkRXDslV8H4mV"
@@ -201,7 +169,23 @@
       "url": "https://open.spotify.com/track/05QiGprgJxR3u2xsheW2a4"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Sleigh Ride",
+        "url": "https://open.spotify.com/album/0ghp9ki0bxO4KpvZajAyqO"
+      },
+      "artists": [
+        {
+          "name": "The Ronettes",
+          "url": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo"
+        }
+      ],
+      "duration_ms": 181760,
+      "name": "Sleigh Ride",
+      "url": "https://open.spotify.com/track/2pKNCmXX8NyGz88xfw9cc5"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "It's Beginning to Look a Lot like Christmas",
         "url": "https://open.spotify.com/album/4zrXOi2GJgGYEIdr1PtOhE"
@@ -217,31 +201,23 @@
       "url": "https://open.spotify.com/track/2mcGxpc9wsuXm2JTKkJOxf"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
-        "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-        "url": "https://open.spotify.com/album/72bmic4crQ82XTL3pixOQr"
+        "name": "Resenha 011",
+        "url": "https://open.spotify.com/album/7krbQjp0pl7TyiAnVJ3HAD"
       },
       "artists": [
         {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        },
-        {
-          "name": "Tame Impala",
-          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-        },
-        {
-          "name": "FKA twigs",
-          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+          "name": "DG e Batid\u00e3o Stronda",
+          "url": "https://open.spotify.com/artist/7gIeuq2qBfYhO1budb6TSQ"
         }
       ],
-      "duration_ms": 219840,
-      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-      "url": "https://open.spotify.com/track/4bDuMySQigKCs7SdvqA0p6"
+      "duration_ms": 536938,
+      "name": "Resenha 011",
+      "url": "https://open.spotify.com/track/3d6hgbSIWHQUQTAOgKNXd0"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "The Christmas Song (Merry Christmas To You)",
         "url": "https://open.spotify.com/album/65VEEneIBdDnM73SH4IWyn"
@@ -257,39 +233,7 @@
       "url": "https://open.spotify.com/track/2R4rDMOdyQYirHkjtBsqYG"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Babydoll",
-        "url": "https://open.spotify.com/album/1FELSuT6qsHJHTen2TRA4Z"
-      },
-      "artists": [
-        {
-          "name": "Jamie Miller",
-          "url": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
-        }
-      ],
-      "duration_ms": 189924,
-      "name": "Babydoll",
-      "url": "https://open.spotify.com/track/0Lsu4kjV6NSxOLaYh1nL97"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
-        "url": "https://open.spotify.com/album/68V0UNmojiy3FdfX3MgshH"
-      },
-      "artists": [
-        {
-          "name": "SIENNA SPIRO",
-          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
-        }
-      ],
-      "duration_ms": 170880,
-      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
-      "url": "https://open.spotify.com/track/7cHl0IFDvszPoC7paK38eB"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "Christmas (Baby Please Come Home)",
         "url": "https://open.spotify.com/album/0PJVaaf0o1CXKu7JVQYgH9"
@@ -305,51 +249,7 @@
       "url": "https://open.spotify.com/track/0hgnoXC6xF6GXsyYRhfne6"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "I Feel It Coming",
-        "url": "https://open.spotify.com/album/6suCsOg5ta72irJOxXfqPT"
-      },
-      "artists": [
-        {
-          "name": "The Weeknd",
-          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-        },
-        {
-          "name": "Daft Punk",
-          "url": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
-        }
-      ],
-      "duration_ms": 272322,
-      "name": "I Feel It Coming",
-      "url": "https://open.spotify.com/track/1OKSeE1sOwjtieiGRlypSc"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "BbY WOW",
-        "url": "https://open.spotify.com/album/5nxte76LzyziSGXcU7qwq8"
-      },
-      "artists": [
-        {
-          "name": "KAROL G",
-          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
-        },
-        {
-          "name": "Judeline",
-          "url": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
-        },
-        {
-          "name": "rusowsky",
-          "url": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
-        }
-      ],
-      "duration_ms": 227986,
-      "name": "BbY WOW",
-      "url": "https://open.spotify.com/track/2d4FSdKcsMiKVFKBcZxs2f"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "Mistletoe",
         "url": "https://open.spotify.com/album/1J2MZW1aI6qi8Bd1QHTLSa"
@@ -365,43 +265,7 @@
       "url": "https://open.spotify.com/track/6jBl1C0kbIXV02ryDWbmQE"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Quevedo: SCANDIC (Live) | 2026 Wrapped",
-        "url": "https://open.spotify.com/album/1eWXEEaQuQQIh0MA1xjZSc"
-      },
-      "artists": [
-        {
-          "name": "Quevedo",
-          "url": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
-        }
-      ],
-      "duration_ms": 198528,
-      "name": "Quevedo: SCANDIC (Live) | 2026 Wrapped",
-      "url": "https://open.spotify.com/track/0JYVNjsPbr9lvTRCSHzlMC"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Dai Dai",
-        "url": "https://open.spotify.com/album/4VTgcjLUtqudJhB0X7irDx"
-      },
-      "artists": [
-        {
-          "name": "Shakira",
-          "url": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
-        },
-        {
-          "name": "Burna Boy",
-          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
-        }
-      ],
-      "duration_ms": 237504,
-      "name": "Dai Dai",
-      "url": "https://open.spotify.com/track/59ulCNXlrxTeZ86ZshGkS8"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "Happy Xmas (War Is Over)",
         "url": "https://open.spotify.com/album/3IROpkbxKnPcxIWbGr76Kj"
@@ -421,43 +285,75 @@
       "url": "https://open.spotify.com/track/0Md3tMXV3bvLQFJyuMYf8u"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
-        "name": "The Governor's Waltz (Live at Electric Lady)",
-        "url": "https://open.spotify.com/album/5rjMt8DmQOaTxMmGloIh4f"
+        "name": "Wonderful Christmastime",
+        "url": "https://open.spotify.com/album/0gT24wj25yglFEVkFVE8bQ"
       },
       "artists": [
         {
-          "name": "Phoebe Bridgers",
-          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+          "name": "Paul McCartney",
+          "url": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
+        }
+      ],
+      "duration_ms": 226400,
+      "name": "Wonderful Christmastime",
+      "url": "https://open.spotify.com/track/67SKkrVGH5rkeqFZ1JkaPu"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Dai Dai",
+        "url": "https://open.spotify.com/album/4VTgcjLUtqudJhB0X7irDx"
+      },
+      "artists": [
+        {
+          "name": "Shakira",
+          "url": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
         },
         {
-          "name": "Brooklyn Youth Chorus",
-          "url": "https://open.spotify.com/artist/1GWl4Xx2O4QywxMtxXI6mM"
+          "name": "Burna Boy",
+          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
         }
       ],
-      "duration_ms": 210458,
-      "name": "The Governor's Waltz - Live at Electric Lady",
-      "url": "https://open.spotify.com/track/0ZkiAfyLsztEgF0AWapFet"
+      "duration_ms": 237504,
+      "name": "Dai Dai",
+      "url": "https://open.spotify.com/track/59ulCNXlrxTeZ86ZshGkS8"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
-        "name": "Housewife (Live from The Victoria's Secret Fashion Show 2026)",
-        "url": "https://open.spotify.com/album/1FVI4nxZlKMv5zvU0KMQGp"
+        "name": "Babydoll",
+        "url": "https://open.spotify.com/album/1FELSuT6qsHJHTen2TRA4Z"
       },
       "artists": [
         {
-          "name": "Tate McRae",
-          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+          "name": "Jamie Miller",
+          "url": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
         }
       ],
-      "duration_ms": 219690,
-      "name": "Housewife - Live from The Victoria's Secret Fashion Show 2026",
-      "url": "https://open.spotify.com/track/61LsiYvjx6R4taEZUOyWQb"
+      "duration_ms": 189924,
+      "name": "Babydoll",
+      "url": "https://open.spotify.com/track/0Lsu4kjV6NSxOLaYh1nL97"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Santa, Can\u2019t You Hear Me (from When Christmas Comes Around on NBC)",
+        "url": "https://open.spotify.com/album/4rENrJoXoDE6TajmTTMO3d"
+      },
+      "artists": [
+        {
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "duration_ms": 220357,
+      "name": "Santa, Can\u2019t You Hear Me - (from When Christmas Comes Around on NBC)",
+      "url": "https://open.spotify.com/track/5J5pYNaaD9OTn5eBpqOStx"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
         "url": "https://open.spotify.com/album/0YjLqjvxSnOJxC9Wf0Atis"
@@ -481,71 +377,251 @@
       "url": "https://open.spotify.com/track/4dIiOFr2QdX2pjbwxxZo68"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
-        "name": "SWIM (Live at Pier 17) | Presented by Spotify",
-        "url": "https://open.spotify.com/album/31iTpQCIEaHrv3WxPfurxD"
+        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "url": "https://open.spotify.com/album/68V0UNmojiy3FdfX3MgshH"
       },
       "artists": [
         {
-          "name": "BTS",
-          "url": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
+          "name": "SIENNA SPIRO",
+          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
         }
       ],
-      "duration_ms": 162163,
-      "name": "SWIM (Live at Pier 17) | Presented by Spotify",
-      "url": "https://open.spotify.com/track/0KWuWlRY6IRCWUS7IJ2ObH"
+      "duration_ms": 170880,
+      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "url": "https://open.spotify.com/track/7cHl0IFDvszPoC7paK38eB"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
-        "name": "Wonderful Christmastime",
-        "url": "https://open.spotify.com/album/0gT24wj25yglFEVkFVE8bQ"
+        "name": "Korin",
+        "url": "https://open.spotify.com/album/4xbjrxCrbJTQcVy1bentyv"
       },
       "artists": [
         {
-          "name": "Paul McCartney",
-          "url": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
+          "name": "Seyi Vibez",
+          "url": "https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx"
+        },
+        {
+          "name": "Burna Boy",
+          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
         }
       ],
-      "duration_ms": 226400,
-      "name": "Wonderful Christmastime",
-      "url": "https://open.spotify.com/track/67SKkrVGH5rkeqFZ1JkaPu"
+      "duration_ms": 157888,
+      "name": "Korin (feat. Burna Boy)",
+      "url": "https://open.spotify.com/track/3VLrWAUHNJLZH8O8ZfOl90"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
-        "name": "2.0 (Live at Pier 17) | Presented by Spotify",
-        "url": "https://open.spotify.com/album/1PtRZuSJNqM03FYgdbzWih"
+        "name": "BbY WOW",
+        "url": "https://open.spotify.com/album/5nxte76LzyziSGXcU7qwq8"
       },
       "artists": [
         {
-          "name": "BTS",
-          "url": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
+          "name": "KAROL G",
+          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+        },
+        {
+          "name": "Judeline",
+          "url": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+        },
+        {
+          "name": "rusowsky",
+          "url": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
         }
       ],
-      "duration_ms": 190281,
-      "name": "2.0 (Live at Pier 17) | Presented by Spotify",
-      "url": "https://open.spotify.com/track/44dQsteUZzZ5aN1uS8lhRj"
+      "duration_ms": 227986,
+      "name": "BbY WOW",
+      "url": "https://open.spotify.com/track/2d4FSdKcsMiKVFKBcZxs2f"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
-        "name": "Santa, Can\u2019t You Hear Me (from When Christmas Comes Around on NBC)",
-        "url": "https://open.spotify.com/album/4rENrJoXoDE6TajmTTMO3d"
+        "name": "Step Into Christmas",
+        "url": "https://open.spotify.com/album/3L6KW21tb13eVovhyo3oQR"
       },
       "artists": [
         {
-          "name": "Kelly Clarkson",
-          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+          "name": "Elton John",
+          "url": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
         }
       ],
-      "duration_ms": 220357,
-      "name": "Santa, Can\u2019t You Hear Me - (from When Christmas Comes Around on NBC)",
-      "url": "https://open.spotify.com/track/5J5pYNaaD9OTn5eBpqOStx"
+      "duration_ms": 296608,
+      "name": "Step Into Christmas",
+      "url": "https://open.spotify.com/track/1l6QXpzHbu7UOtUJM6R3RQ"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Merry Christmas Everyone (Snow is Falling)",
+        "url": "https://open.spotify.com/album/1gzTz8N7Ullre1KZeCDrrH"
+      },
+      "artists": [
+        {
+          "name": "Shakin' Stevens",
+          "url": "https://open.spotify.com/artist/0wi4yTYlGtEnbGo4ltZTib"
+        }
+      ],
+      "duration_ms": 277290,
+      "name": "Merry Christmas Everyone (Snow is Falling)",
+      "url": "https://open.spotify.com/track/3ktEWtza0c3phCO0hGZ9j1"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Run Rudolph Run",
+        "url": "https://open.spotify.com/album/5VBcfsP71w2aTIzbY1MBAy"
+      },
+      "artists": [
+        {
+          "name": "Chuck Berry",
+          "url": "https://open.spotify.com/artist/293zczrfYafIItmnmM3coR"
+        }
+      ],
+      "duration_ms": 177383,
+      "name": "Run Rudolph Run",
+      "url": "https://open.spotify.com/track/0uhkvR6x5bCtRGaKRwH8t9"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Merry Christmas",
+        "url": "https://open.spotify.com/album/3mCse7Gfjolek5GaDG3PzF"
+      },
+      "artists": [
+        {
+          "name": "Ed Sheeran",
+          "url": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+        },
+        {
+          "name": "Elton John",
+          "url": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
+        }
+      ],
+      "duration_ms": 210751,
+      "name": "Merry Christmas",
+      "url": "https://open.spotify.com/track/5bJ51ARfjbSp8AI7RcDdHZ"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Hallelujah",
+        "url": "https://open.spotify.com/album/3luByEmzc5gEUOFRkdonst"
+      },
+      "artists": [
+        {
+          "name": "Pentatonix",
+          "url": "https://open.spotify.com/artist/26AHtbjWKiwYzsoGoUZq53"
+        }
+      ],
+      "duration_ms": 272042,
+      "name": "Hallelujah",
+      "url": "https://open.spotify.com/track/0fhdfe0xWlLe8z3eHtA8se"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Suzuki (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/2GqV0uoayjdzDgTvfLsSl0"
+      },
+      "artists": [
+        {
+          "name": "Fuerza Regida",
+          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "duration_ms": 114708,
+      "name": "Suzuki (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/0FJtckjcLZYikopo076VKa"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Let It Snow! Let It Snow! Let It Snow!",
+        "url": "https://open.spotify.com/album/3rk2nn3L5QLr4iaPBVrbzr"
+      },
+      "artists": [
+        {
+          "name": "Frank Sinatra",
+          "url": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
+        }
+      ],
+      "duration_ms": 157056,
+      "name": "Let It Snow! Let It Snow! Let It Snow!",
+      "url": "https://open.spotify.com/track/01Kq0MRHMXsO3Sq65fHXWn"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+        "url": "https://open.spotify.com/album/72bmic4crQ82XTL3pixOQr"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+        }
+      ],
+      "duration_ms": 219840,
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "url": "https://open.spotify.com/track/4bDuMySQigKCs7SdvqA0p6"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "White Christmas",
+        "url": "https://open.spotify.com/album/63woFzs7hZIPaTiUUUI7MT"
+      },
+      "artists": [
+        {
+          "name": "Bing Crosby",
+          "url": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
+        },
+        {
+          "name": "Ken Darby Singers",
+          "url": "https://open.spotify.com/artist/69UfPJgUmFFAVT740qGVZi"
+        },
+        {
+          "name": "John Scott Trotter & His Orchestra",
+          "url": "https://open.spotify.com/artist/735L650pvygCZZlPMyHqsN"
+        }
+      ],
+      "duration_ms": 203425,
+      "name": "White Christmas",
+      "url": "https://open.spotify.com/track/4jSfDkPa0XS9aOyfJRWYYE"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "P\u00f3s (Ao Vivo)",
+        "url": "https://open.spotify.com/album/46ULCI22PFVSZqGWSZYKGI"
+      },
+      "artists": [
+        {
+          "name": "Felipe e Rodrigo",
+          "url": "https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F"
+        }
+      ],
+      "duration_ms": 92821,
+      "name": "P\u00f3s - Ao Vivo",
+      "url": "https://open.spotify.com/track/7HwhXxizGIXkdZV8yzgoBH"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "Stop The Wedding!",
         "url": "https://open.spotify.com/album/6SoOItn8A9lwORTSuoVa1X"
@@ -561,43 +637,79 @@
       "url": "https://open.spotify.com/track/4aMJ34GZtHbDu5rolkF0Hy"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
-        "name": "Vuelve",
-        "url": "https://open.spotify.com/album/4WHQLXePiOEUb2oWwPrIQx"
+        "name": "You Make It Feel Like Christmas",
+        "url": "https://open.spotify.com/album/4kaYEYiXaDGDNA1wc7qRPW"
       },
       "artists": [
         {
-          "name": "Anuel AA",
-          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-        }
-      ],
-      "duration_ms": 290718,
-      "name": "Vuelve",
-      "url": "https://open.spotify.com/track/55JGFPfzflPicYMXvpKeig"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Love is Blind (Feat. Jung Kook of BTS)",
-        "url": "https://open.spotify.com/album/3vgW7fdENC0Xz58j4GBBQ6"
-      },
-      "artists": [
-        {
-          "name": "CODE KUNST",
-          "url": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ"
+          "name": "Gwen Stefani",
+          "url": "https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP"
         },
         {
-          "name": "Jung Kook",
-          "url": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc"
+          "name": "Blake Shelton",
+          "url": "https://open.spotify.com/artist/1UTPBmNbXNTittyMJrNkvw"
         }
       ],
-      "duration_ms": 213076,
-      "name": "Love is Blind (Feat. Jung Kook of BTS)",
-      "url": "https://open.spotify.com/track/3jBmeAZawZikGiVVLgexLx"
+      "duration_ms": 183433,
+      "name": "You Make It Feel Like Christmas",
+      "url": "https://open.spotify.com/track/7sWq1qcnvlz7AbT02cayiG"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Postinho de Gasolina",
+        "url": "https://open.spotify.com/album/4KTmr1K2nYNZIl2LjibV3d"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gustavo e Murilo",
+          "url": "https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl"
+        }
+      ],
+      "duration_ms": 149418,
+      "name": "Postinho de Gasolina",
+      "url": "https://open.spotify.com/track/6UZq14fcGEzuMvnryb02He"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "The Governor's Waltz (Live at Electric Lady)",
+        "url": "https://open.spotify.com/album/5rjMt8DmQOaTxMmGloIh4f"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        },
+        {
+          "name": "Brooklyn Youth Chorus",
+          "url": "https://open.spotify.com/artist/1GWl4Xx2O4QywxMtxXI6mM"
+        }
+      ],
+      "duration_ms": 210458,
+      "name": "The Governor's Waltz - Live at Electric Lady",
+      "url": "https://open.spotify.com/track/0ZkiAfyLsztEgF0AWapFet"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Jingle Bells",
+        "url": "https://open.spotify.com/album/1NSUP6w8apv5zv5dCLTmsN"
+      },
+      "artists": [
+        {
+          "name": "Frank Sinatra",
+          "url": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
+        }
+      ],
+      "duration_ms": 125166,
+      "name": "Jingle Bells",
+      "url": "https://open.spotify.com/track/5hntWYz2N1PBDjO9mdKvyS"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "BATE COXA",
         "url": "https://open.spotify.com/album/6I4RYv1K4D9lgbVxHvhipa"
@@ -625,75 +737,47 @@
       "url": "https://open.spotify.com/track/6GhMk1USRZ7O6zBbNQRweX"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
-        "name": "The Happy Song",
-        "url": "https://open.spotify.com/album/7yXL5f1zaLiL8DOiewjU5m"
+        "name": "Fairytale of New York (feat. Kirsty MacColl)",
+        "url": "https://open.spotify.com/album/3Y4GebcvYqgur1fBeQgVkc"
       },
       "artists": [
         {
-          "name": "Imogen Heap",
-          "url": "https://open.spotify.com/artist/6Xb4ezwoAQC4516kI89nWz"
-        }
-      ],
-      "duration_ms": 157802,
-      "name": "The Happy Song",
-      "url": "https://open.spotify.com/track/6rGCAmKx251e3P77NPc1LP"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Cuando El Agua Hirviendo (En Vivo desde Colombia)",
-        "url": "https://open.spotify.com/album/16kFcLCCypyiltgpLUo0Ac"
-      },
-      "artists": [
-        {
-          "name": "Milo j",
-          "url": "https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3"
+          "name": "The Pogues",
+          "url": "https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH"
         },
         {
-          "name": "Silvana Estrada",
-          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
+          "name": "Kirsty MacColl",
+          "url": "https://open.spotify.com/artist/6UlNIFEuWlBqb4TvlVCekq"
         }
       ],
-      "duration_ms": 219200,
-      "name": "Cuando El Agua Hirviendo - En Vivo desde Colombia",
-      "url": "https://open.spotify.com/track/7vqgovQZfgD6po0vU2uwCv"
+      "duration_ms": 242666,
+      "name": "Fairytale of New York (feat. Kirsty MacColl)",
+      "url": "https://open.spotify.com/track/47F8BybNy7lkEafPW0vMeL"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
-        "name": "Run Rudolph Run",
-        "url": "https://open.spotify.com/album/5VBcfsP71w2aTIzbY1MBAy"
+        "name": "Mele Kalikimaka",
+        "url": "https://open.spotify.com/album/3euzZqLGuxz0coP4ypHUrd"
       },
       "artists": [
         {
-          "name": "Chuck Berry",
-          "url": "https://open.spotify.com/artist/293zczrfYafIItmnmM3coR"
-        }
-      ],
-      "duration_ms": 177383,
-      "name": "Run Rudolph Run",
-      "url": "https://open.spotify.com/track/0uhkvR6x5bCtRGaKRwH8t9"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Let's Get Back",
-        "url": "https://open.spotify.com/album/5GOrRIKWwz3yzQzjoG5Q30"
-      },
-      "artists": [
+          "name": "Bing Crosby",
+          "url": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
+        },
         {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+          "name": "The Andrews Sisters",
+          "url": "https://open.spotify.com/artist/2NCGI6dLTxLdI9XHdv7QfM"
         }
       ],
-      "duration_ms": 128298,
-      "name": "Let's Get Back",
-      "url": "https://open.spotify.com/track/4dytFhGu7hQNseLaQ5DDll"
+      "duration_ms": 180674,
+      "name": "Mele Kalikimaka",
+      "url": "https://open.spotify.com/track/0q5f1nSTpzR4uibdsmLdkn"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "Housewife",
         "url": "https://open.spotify.com/album/2ebbnxsdZE76RvNxL1Z74C"
@@ -709,167 +793,23 @@
       "url": "https://open.spotify.com/track/7C6i75mzAOyJz1K3nqgMAr"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
-        "name": "NORMAL (Live at Pier 17) | Presented by Spotify",
-        "url": "https://open.spotify.com/album/1ZHVo1MDKy7BXmLASfqc2C"
+        "name": "A Holly Jolly Christmas",
+        "url": "https://open.spotify.com/album/0yo5XaIiWkvIxBiqiIO5kq"
       },
       "artists": [
         {
-          "name": "BTS",
-          "url": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
+          "name": "Burl Ives",
+          "url": "https://open.spotify.com/artist/0MHgLfmQdutffmvWe5XBTN"
         }
       ],
-      "duration_ms": 191305,
-      "name": "NORMAL (Live at Pier 17) | Presented by Spotify",
-      "url": "https://open.spotify.com/track/15rwL0jnoGk8n2kmYY8DP0"
+      "duration_ms": 142851,
+      "name": "A Holly Jolly Christmas",
+      "url": "https://open.spotify.com/track/0Thd4rR9nOMaO1XgOFkGZq"
     },
     {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Malas Ideas",
-        "url": "https://open.spotify.com/album/1lYHpv5vTGLtqhsXEEHf6A"
-      },
-      "artists": [
-        {
-          "name": "Ozuna",
-          "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
-        },
-        {
-          "name": "De La Rose",
-          "url": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
-        }
-      ],
-      "duration_ms": 218816,
-      "name": "Malas Ideas",
-      "url": "https://open.spotify.com/track/4p0SyqxrJp2dpYixWDAmtD"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Step Into Christmas",
-        "url": "https://open.spotify.com/album/3L6KW21tb13eVovhyo3oQR"
-      },
-      "artists": [
-        {
-          "name": "Elton John",
-          "url": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
-        }
-      ],
-      "duration_ms": 296608,
-      "name": "Step Into Christmas",
-      "url": "https://open.spotify.com/track/1l6QXpzHbu7UOtUJM6R3RQ"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Like a Dog",
-        "url": "https://open.spotify.com/album/3HYxeOlrOQQiTnHZWG9jhw"
-      },
-      "artists": [
-        {
-          "name": "Bella Kay",
-          "url": "https://open.spotify.com/artist/4Z8MrrKMBHMPa8d04Ivur8"
-        }
-      ],
-      "duration_ms": 165056,
-      "name": "Like a Dog",
-      "url": "https://open.spotify.com/track/5VNuclhi8D6fIyAm1GTvyy"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "P\u00f3s (Ao Vivo)",
-        "url": "https://open.spotify.com/album/46ULCI22PFVSZqGWSZYKGI"
-      },
-      "artists": [
-        {
-          "name": "Felipe e Rodrigo",
-          "url": "https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F"
-        }
-      ],
-      "duration_ms": 92821,
-      "name": "P\u00f3s - Ao Vivo",
-      "url": "https://open.spotify.com/track/7HwhXxizGIXkdZV8yzgoBH"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "White Christmas",
-        "url": "https://open.spotify.com/album/63woFzs7hZIPaTiUUUI7MT"
-      },
-      "artists": [
-        {
-          "name": "Bing Crosby",
-          "url": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
-        },
-        {
-          "name": "Ken Darby Singers",
-          "url": "https://open.spotify.com/artist/69UfPJgUmFFAVT740qGVZi"
-        },
-        {
-          "name": "John Scott Trotter & His Orchestra",
-          "url": "https://open.spotify.com/artist/735L650pvygCZZlPMyHqsN"
-        }
-      ],
-      "duration_ms": 203425,
-      "name": "White Christmas",
-      "url": "https://open.spotify.com/track/4jSfDkPa0XS9aOyfJRWYYE"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Let It Snow! Let It Snow! Let It Snow!",
-        "url": "https://open.spotify.com/album/3rk2nn3L5QLr4iaPBVrbzr"
-      },
-      "artists": [
-        {
-          "name": "Frank Sinatra",
-          "url": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
-        }
-      ],
-      "duration_ms": 157056,
-      "name": "Let It Snow! Let It Snow! Let It Snow!",
-      "url": "https://open.spotify.com/track/01Kq0MRHMXsO3Sq65fHXWn"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Merry Christmas Everyone (Snow is Falling)",
-        "url": "https://open.spotify.com/album/1gzTz8N7Ullre1KZeCDrrH"
-      },
-      "artists": [
-        {
-          "name": "Shakin' Stevens",
-          "url": "https://open.spotify.com/artist/0wi4yTYlGtEnbGo4ltZTib"
-        }
-      ],
-      "duration_ms": 277290,
-      "name": "Merry Christmas Everyone (Snow is Falling)",
-      "url": "https://open.spotify.com/track/3ktEWtza0c3phCO0hGZ9j1"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
-      "album": {
-        "name": "Suzuki (from GTAVI: The Album)",
-        "url": "https://open.spotify.com/album/2GqV0uoayjdzDgTvfLsSl0"
-      },
-      "artists": [
-        {
-          "name": "Fuerza Regida",
-          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        }
-      ],
-      "duration_ms": 114708,
-      "name": "Suzuki (from GTAVI: The Album)",
-      "url": "https://open.spotify.com/track/0FJtckjcLZYikopo076VKa"
-    },
-    {
-      "added_at": "2026-12-18 17:54:12",
+      "added_at": "2026-12-20 15:53:15",
       "album": {
         "name": "Resenha dos Amigos 4.0",
         "url": "https://open.spotify.com/album/6AD3CVg0y8JHrct8RTfuSI"
@@ -883,6 +823,74 @@
       "duration_ms": 444992,
       "name": "Resenha dos Amigos 4.0",
       "url": "https://open.spotify.com/track/5YyNgNIPA4V1Zz4I2TfZ3T"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Vuelve",
+        "url": "https://open.spotify.com/album/4WHQLXePiOEUb2oWwPrIQx"
+      },
+      "artists": [
+        {
+          "name": "Anuel AA",
+          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+        }
+      ],
+      "duration_ms": 290718,
+      "name": "Vuelve",
+      "url": "https://open.spotify.com/track/55JGFPfzflPicYMXvpKeig"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Romansexx del Ruido",
+        "url": "https://open.spotify.com/album/4L3pelu3dH82WCwKWDzDhP"
+      },
+      "artists": [
+        {
+          "name": "Feid",
+          "url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+        },
+        {
+          "name": "Alvaro Diaz",
+          "url": "https://open.spotify.com/artist/5J7rXWjtn5HzUkJ4Jet8Fr"
+        }
+      ],
+      "duration_ms": 166299,
+      "name": "Romansexx del Ruido",
+      "url": "https://open.spotify.com/track/5k7YbzaNBXaZykwdim92Jf"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "The Happy Song",
+        "url": "https://open.spotify.com/album/7yXL5f1zaLiL8DOiewjU5m"
+      },
+      "artists": [
+        {
+          "name": "Imogen Heap",
+          "url": "https://open.spotify.com/artist/6Xb4ezwoAQC4516kI89nWz"
+        }
+      ],
+      "duration_ms": 157802,
+      "name": "The Happy Song",
+      "url": "https://open.spotify.com/track/6rGCAmKx251e3P77NPc1LP"
+    },
+    {
+      "added_at": "2026-12-20 15:53:15",
+      "album": {
+        "name": "Little Saint Nick",
+        "url": "https://open.spotify.com/album/5LNw9TGBP00YrlGhLVRXzA"
+      },
+      "artists": [
+        {
+          "name": "The Beach Boys",
+          "url": "https://open.spotify.com/artist/3oDbviiivRWhXwIE8hxkVV"
+        }
+      ],
+      "duration_ms": 135841,
+      "name": "Little Saint Nick",
+      "url": "https://open.spotify.com/track/57LOIKnRcgotXfRU3x4i9D"
     }
   ],
   "unique_name": "Music Video Charts - Global",

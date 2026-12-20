@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 
 > The best new Christmas tracks of all Christian, Gospel, Worship & Inspirational music genres! Cover: Kirk Franklin
 
-[Spotify](https://open.spotify.com/user/spotify) - 379,291 likes - 182 songs - 11 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 379,794 likes - 182 songs - 11 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 | 10 | [O Come All Ye Faithful/All Hail King Jesus](https://open.spotify.com/track/0v5eerXRFZgoM6anxM8Nt3) | [Bethel Music](https://open.spotify.com/artist/26T4yOaOoFJvUvxR87Y9HO), [Garett & Kate](https://open.spotify.com/artist/0XGtfaGeQDd2jje9soKMPM) | [O Come All Ye Faithful/All Hail King Jesus](https://open.spotify.com/album/07YOdbpLbABH9RgcFfzmt9) | 5:51 |
 | 11 | [It's Time For Christmas](https://open.spotify.com/track/47wSmxF7bhMZ22pJ1Uffyx) | [Big Daddy Weave](https://open.spotify.com/artist/4SsMf4SjhOlSqEitcprgBt) | [It's Time For Christmas](https://open.spotify.com/album/5HuCOtvSvuabSfYgmANYjh) | 3:05 |
 | 12 | [Tu Nombre Proclamamos](https://open.spotify.com/track/5BUrqK615kFuGmhOFr4PX9) | [Comunidad Music](https://open.spotify.com/artist/5qzNDbhaScIgGBcByNzJQd), [Catalina Castaño](https://open.spotify.com/artist/5aIHcTYriz799e51WJWY9o), [Samuel Arroyave](https://open.spotify.com/artist/525KpcmXJz3NFfm6tXS7Cp), [Miguel Ibañez](https://open.spotify.com/artist/0TRZ28ZMERih7XbJXWBuqJ), [Juli Escobar](https://open.spotify.com/artist/21npOZpMnSe5APSSlpuxtD) | [Emanuel](https://open.spotify.com/album/73zR2P52URGMr45AEdmrOx) | 3:05 |
-| 13 | [O Holy Night! \- Main Mix \- Visualizer](https://open.spotify.com/track/2caAulTc17PXmMU3zYEgwS) | [Bryan Andrew Wilson](https://open.spotify.com/artist/1QgAQ6qXAMN1Gkxk0AEy7i) | [O Holy Night! \- Main Mix \(Visualizer\)](https://open.spotify.com/album/5VYoik02zSxZOyWyZ1lus4) | 5:00 |
+| 13 | [O Holy Night! \- Main Mix Ft\. Lola Falana \- Visualizer](https://open.spotify.com/track/2caAulTc17PXmMU3zYEgwS) | [Bryan Andrew Wilson](https://open.spotify.com/artist/1QgAQ6qXAMN1Gkxk0AEy7i) | [O Holy Night! \- Main Mix Ft\. Lola Falana \(Visualizer\)](https://open.spotify.com/album/5VYoik02zSxZOyWyZ1lus4) | 5:00 |
 | 14 | [Angels We Have Heard On High](https://open.spotify.com/track/4CN71XxNZgqPVu9uBOPBcf) | [Love & The Outcome](https://open.spotify.com/artist/1xU1V8I8pFrMOjtuSmjPBs) | [Angels We Have Heard On High](https://open.spotify.com/album/6sjvC4kFLtkWbsVFgcBJ1V) | 3:01 |
 | 15 | [Glory In The Highest](https://open.spotify.com/track/2TXRtRzIRBVJmLfH2lRHYa) | [Co Campbell](https://open.spotify.com/artist/7DrN33FjivpGOZN364ajdd), [Omega Sparx](https://open.spotify.com/artist/1Klr6MQLx3SDdpWcTGcJKd) | [Glory In The Highest](https://open.spotify.com/album/2KAXYPQkXTPhyjH7c6WlCF) | 2:21 |
 | 16 | [Welcome To Our World](https://open.spotify.com/track/442GhpfCdKEgI16DqFqJtx) | [Hannah Kerr](https://open.spotify.com/artist/5FxshnB3eJ2YDn8xN8zDKq) | [Welcome To Our World](https://open.spotify.com/album/2PTBYehAW7YSFoX0aquY0h) | 2:52 |

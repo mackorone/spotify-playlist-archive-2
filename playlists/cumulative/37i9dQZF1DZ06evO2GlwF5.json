@@ -965,6 +965,24 @@
     },
     {
       "album": {
+        "name": "Driving in the silence",
+        "url": "https://open.spotify.com/album/5KKm1v4tLs6WzwdgAaCg5h"
+      },
+      "artists": [
+        {
+          "name": "Maaya Sakamoto",
+          "url": "https://open.spotify.com/artist/4zT3gUH3Xb50swQKT4E9vw"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217393,
+      "name": "Sayonara Santa",
+      "url": "https://open.spotify.com/track/21IcAD4uBM5ZUyyaaHi3q3"
+    },
+    {
+      "album": {
         "name": "\u304b\u305c\u3088\u307f",
         "url": "https://open.spotify.com/album/0lhUq6EneNsa5onks6pTIl"
       },
@@ -2948,7 +2966,7 @@
       ],
       "date_added": "2022-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-20",
       "duration_ms": 343000,
       "name": "\u8272\u5f69-unplugged session-",
       "url": "https://open.spotify.com/track/3CjlH3sNGezw2gQoDBKGQn"

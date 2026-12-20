@@ -1,6 +1,6 @@
 {
   "description": "Canada's best dance hits featuring TDJ",
-  "num_followers": 296480,
+  "num_followers": 296449,
   "original_name": "mint Canada",
   "owner": {
     "name": "Spotify",
@@ -382,6 +382,10 @@
         {
           "name": "Nusrat Fateh Ali Khan",
           "url": "https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl"
+        },
+        {
+          "name": "Partners in Rhyme",
+          "url": "https://open.spotify.com/artist/29EuGFxmto4dmwNkrthLK7"
         }
       ],
       "duration_ms": 207692,

@@ -1,6 +1,6 @@
 {
   "description": "Timeless & classic Arabic songs. Cover: Warda",
-  "num_followers": 131665,
+  "num_followers": 131845,
   "original_name": "Arabic Classics",
   "owner": {
     "name": "Spotify",
@@ -679,22 +679,6 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Umm Kulthum 1",
-        "url": "https://open.spotify.com/album/4fr12i7Bw7CC6fvGA6bnkn"
-      },
-      "artists": [
-        {
-          "name": "Umm Kulthum",
-          "url": "https://open.spotify.com/artist/52lsD82iOqGtyfEMqWgk4f"
-        }
-      ],
-      "duration_ms": 2497280,
-      "name": "Alf Leila We Leila",
-      "url": "https://open.spotify.com/track/7kOtvS6igRttHxNnJDyaQD"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
         "name": "Habibi",
         "url": "https://open.spotify.com/album/1fcbJS5Ous4vC0Sdx0GrdK"
       },
@@ -707,22 +691,6 @@
       "duration_ms": 327439,
       "name": "Habibi",
       "url": "https://open.spotify.com/track/1VSLxZvSN0RAeION7bK8AL"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
-        "name": "Best Of Nasri Shamsedine",
-        "url": "https://open.spotify.com/album/7KQav4kCbFKdschirLT49w"
-      },
-      "artists": [
-        {
-          "name": "Nasri Shamseddine",
-          "url": "https://open.spotify.com/artist/1WST6nXZrdhBeSPO2yGYQT"
-        }
-      ],
-      "duration_ms": 201560,
-      "name": "Tallo Tallo El Siyadi",
-      "url": "https://open.spotify.com/track/19R3nkpFwmgJ9rVUhHGY1I"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -743,18 +711,18 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Arabic Golden Oldies: Sabah - Dahabiyat, Vol. 2",
-        "url": "https://open.spotify.com/album/3t2DQoQFV3TqWV5O9Grh5I"
+        "name": "Best Of Nasri Shamsedine",
+        "url": "https://open.spotify.com/album/7KQav4kCbFKdschirLT49w"
       },
       "artists": [
         {
-          "name": "Sabah",
-          "url": "https://open.spotify.com/artist/1sA9ybX80IVJ00sdbm5kB9"
+          "name": "Nasri Shamseddine",
+          "url": "https://open.spotify.com/artist/1WST6nXZrdhBeSPO2yGYQT"
         }
       ],
-      "duration_ms": 283733,
-      "name": "Zakfe Ya Shabab",
-      "url": "https://open.spotify.com/track/3mllE3vXvito7KG8K66w0Y"
+      "duration_ms": 201560,
+      "name": "Tallo Tallo El Siyadi",
+      "url": "https://open.spotify.com/track/19R3nkpFwmgJ9rVUhHGY1I"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -768,9 +736,25 @@
           "url": "https://open.spotify.com/artist/52lsD82iOqGtyfEMqWgk4f"
         }
       ],
-      "duration_ms": 3550973,
-      "name": "Enta Omry",
-      "url": "https://open.spotify.com/track/20Do21Zj0KVsM8ol1iFWhN"
+      "duration_ms": 2497280,
+      "name": "Alf Leila We Leila",
+      "url": "https://open.spotify.com/track/7kOtvS6igRttHxNnJDyaQD"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
+        "name": "Arabic Golden Oldies: Sabah - Dahabiyat, Vol. 2",
+        "url": "https://open.spotify.com/album/3t2DQoQFV3TqWV5O9Grh5I"
+      },
+      "artists": [
+        {
+          "name": "Sabah",
+          "url": "https://open.spotify.com/artist/1sA9ybX80IVJ00sdbm5kB9"
+        }
+      ],
+      "duration_ms": 283733,
+      "name": "Zakfe Ya Shabab",
+      "url": "https://open.spotify.com/track/3mllE3vXvito7KG8K66w0Y"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -831,6 +815,22 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
+        "name": "Umm Kulthum 1",
+        "url": "https://open.spotify.com/album/4fr12i7Bw7CC6fvGA6bnkn"
+      },
+      "artists": [
+        {
+          "name": "Umm Kulthum",
+          "url": "https://open.spotify.com/artist/52lsD82iOqGtyfEMqWgk4f"
+        }
+      ],
+      "duration_ms": 3550973,
+      "name": "Enta Omry",
+      "url": "https://open.spotify.com/track/20Do21Zj0KVsM8ol1iFWhN"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
         "name": "Law Fina",
         "url": "https://open.spotify.com/album/6i64TppqvGbIw0feHLRgNB"
       },
@@ -843,22 +843,6 @@
       "duration_ms": 371890,
       "name": "Law Fina",
       "url": "https://open.spotify.com/track/0K8PqycedBtxFhNmknWF6s"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
-        "name": "Umm Kulthum 3",
-        "url": "https://open.spotify.com/album/015VImtXnHnaJ06FjJcxfy"
-      },
-      "artists": [
-        {
-          "name": "Umm Kulthum",
-          "url": "https://open.spotify.com/artist/52lsD82iOqGtyfEMqWgk4f"
-        }
-      ],
-      "duration_ms": 2353813,
-      "name": "Siret El Hob",
-      "url": "https://open.spotify.com/track/1PkyJNFqmxHhwGhphkcy5y"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -923,6 +907,46 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
+        "name": "Umm Kulthum 3",
+        "url": "https://open.spotify.com/album/015VImtXnHnaJ06FjJcxfy"
+      },
+      "artists": [
+        {
+          "name": "Umm Kulthum",
+          "url": "https://open.spotify.com/artist/52lsD82iOqGtyfEMqWgk4f"
+        }
+      ],
+      "duration_ms": 2353813,
+      "name": "Siret El Hob",
+      "url": "https://open.spotify.com/track/1PkyJNFqmxHhwGhphkcy5y"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
+        "name": "Nwina Al Jaze",
+        "url": "https://open.spotify.com/album/6ooFb3kCRYgK0LxKbaq1mO"
+      },
+      "artists": [
+        {
+          "name": "Rabih El Khawli",
+          "url": "https://open.spotify.com/artist/4EVDTHkfVtAUhPty544cQV"
+        },
+        {
+          "name": "Sami El Mallah",
+          "url": "https://open.spotify.com/artist/3N12ATcXTIJlxPy97k0lgP"
+        },
+        {
+          "name": "Nour El Mallah",
+          "url": "https://open.spotify.com/artist/5qxorz4IaiQ3zzLAvNZWs3"
+        }
+      ],
+      "duration_ms": 415040,
+      "name": "Ya Ahl El Hawa",
+      "url": "https://open.spotify.com/track/1CoN7VnsENHvbSD7TuiIjg"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
         "name": "Khodni Habibi",
         "url": "https://open.spotify.com/album/1uZKkPLUIu7hIQcQqp8Ihp"
       },
@@ -935,6 +959,42 @@
       "duration_ms": 357200,
       "name": "Amm Yess'alouni Aleyk",
       "url": "https://open.spotify.com/track/1IzvSfblwi7EJuIjQbGXvL"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
+        "name": "Samir Hanna Sings Elias Rahbani, Vol. 1",
+        "url": "https://open.spotify.com/album/5xpuYvYWnsl01vJic7hZaq"
+      },
+      "artists": [
+        {
+          "name": "Samir Hanna",
+          "url": "https://open.spotify.com/artist/1wQLIAsJsjPiOCrK2onDFW"
+        },
+        {
+          "name": "Elias Rahbani",
+          "url": "https://open.spotify.com/artist/2DDCp0fnUwgy0cYI99GEyS"
+        }
+      ],
+      "duration_ms": 207293,
+      "name": "Ma Zal Bhob Rbina",
+      "url": "https://open.spotify.com/track/4yDyc4KLT5oxvObDqH2hom"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
+        "name": "Rawae'a Sabah Fakhri",
+        "url": "https://open.spotify.com/album/4ApaCr7XP2xblaNjyh34Tg"
+      },
+      "artists": [
+        {
+          "name": "Sabah Fakhri",
+          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
+        }
+      ],
+      "duration_ms": 374026,
+      "name": "Fouq annakhl",
+      "url": "https://open.spotify.com/track/5TLnM9z7xmVMf8ZTrZmz6n"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -979,26 +1039,6 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Samir Hanna Sings Elias Rahbani, Vol. 1",
-        "url": "https://open.spotify.com/album/5xpuYvYWnsl01vJic7hZaq"
-      },
-      "artists": [
-        {
-          "name": "Samir Hanna",
-          "url": "https://open.spotify.com/artist/1wQLIAsJsjPiOCrK2onDFW"
-        },
-        {
-          "name": "Elias Rahbani",
-          "url": "https://open.spotify.com/artist/2DDCp0fnUwgy0cYI99GEyS"
-        }
-      ],
-      "duration_ms": 207293,
-      "name": "Ma Zal Bhob Rbina",
-      "url": "https://open.spotify.com/track/4yDyc4KLT5oxvObDqH2hom"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
         "name": "King of Al Houwara, Vol. 5",
         "url": "https://open.spotify.com/album/5yI95WEND0I52ephQ6SqjV"
       },
@@ -1019,62 +1059,6 @@
       "duration_ms": 424840,
       "name": "Houwaret El Abraj",
       "url": "https://open.spotify.com/track/3LGlf7bezYOiE0M63Nr1up"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
-        "name": "Rawae'a Sabah Fakhri",
-        "url": "https://open.spotify.com/album/4ApaCr7XP2xblaNjyh34Tg"
-      },
-      "artists": [
-        {
-          "name": "Sabah Fakhri",
-          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
-        }
-      ],
-      "duration_ms": 374026,
-      "name": "Fouq annakhl",
-      "url": "https://open.spotify.com/track/5TLnM9z7xmVMf8ZTrZmz6n"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
-        "name": "Umm Kulthum 3",
-        "url": "https://open.spotify.com/album/015VImtXnHnaJ06FjJcxfy"
-      },
-      "artists": [
-        {
-          "name": "Umm Kulthum",
-          "url": "https://open.spotify.com/artist/52lsD82iOqGtyfEMqWgk4f"
-        }
-      ],
-      "duration_ms": 3577800,
-      "name": "Fakarouny",
-      "url": "https://open.spotify.com/track/4ejiWxKQCKiv184LTpA6ym"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
-        "name": "Nwina Al Jaze",
-        "url": "https://open.spotify.com/album/6ooFb3kCRYgK0LxKbaq1mO"
-      },
-      "artists": [
-        {
-          "name": "Rabih El Khawli",
-          "url": "https://open.spotify.com/artist/4EVDTHkfVtAUhPty544cQV"
-        },
-        {
-          "name": "Sami El Mallah",
-          "url": "https://open.spotify.com/artist/3N12ATcXTIJlxPy97k0lgP"
-        },
-        {
-          "name": "Nour El Mallah",
-          "url": "https://open.spotify.com/artist/5qxorz4IaiQ3zzLAvNZWs3"
-        }
-      ],
-      "duration_ms": 415040,
-      "name": "Ya Ahl El Hawa",
-      "url": "https://open.spotify.com/track/1CoN7VnsENHvbSD7TuiIjg"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -1115,6 +1099,22 @@
       "duration_ms": 265200,
       "name": "Yess'idli Sabahou",
       "url": "https://open.spotify.com/track/6RI8xt9epvjxKNYhi2G9wX"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
+        "name": "Umm Kulthum 3",
+        "url": "https://open.spotify.com/album/015VImtXnHnaJ06FjJcxfy"
+      },
+      "artists": [
+        {
+          "name": "Umm Kulthum",
+          "url": "https://open.spotify.com/artist/52lsD82iOqGtyfEMqWgk4f"
+        }
+      ],
+      "duration_ms": 3577800,
+      "name": "Fakarouny",
+      "url": "https://open.spotify.com/track/4ejiWxKQCKiv184LTpA6ym"
     },
     {
       "added_at": "2025-09-15 06:53:21",

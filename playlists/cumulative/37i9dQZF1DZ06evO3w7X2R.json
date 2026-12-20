@@ -155,6 +155,28 @@
     },
     {
       "album": {
+        "name": "CALL ME WHILE I'M HONEST",
+        "url": "https://open.spotify.com/album/5mMdn24iiKqM0FIhJ9nXHC"
+      },
+      "artists": [
+        {
+          "name": "Keith Turner",
+          "url": "https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh"
+        },
+        {
+          "name": "rjtheweirdo",
+          "url": "https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196923,
+      "name": "Listen While I'm Honest",
+      "url": "https://open.spotify.com/track/6DJjSyTAJhsvUkg1P6KKrS"
+    },
+    {
+      "album": {
         "name": "At Least She's Beautiful",
         "url": "https://open.spotify.com/album/3kTzp0zFyAUnm2YP2YxHpL"
       },

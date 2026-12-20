@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,347 likes - 164 songs - 9 hr 49 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,347 likes - 169 songs - 10 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -172,5 +172,10 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 162 | [To What Is Gone](https://open.spotify.com/track/0Rud6OSBuc1jOPL9UPf9Pl) | [M+P+G=1](https://open.spotify.com/artist/2JGOZ5vT5RbnpaktBV4wQH) | [Around The Corner](https://open.spotify.com/album/6QdDZbnY03ttz40oaSrZk0) | 3:25 |
 | 163 | [The Things You Don't Say](https://open.spotify.com/track/5jgM7xqUxgqkw1vTLyAFwn) | [McKayla Michelle](https://open.spotify.com/artist/14RIpvHLel1ghkovrPsu6h) | [The Things You Don't Say](https://open.spotify.com/album/1toh8XZjOXgBuMVbMlkHQw) | 3:38 |
 | 164 | [Wasted Opportunity](https://open.spotify.com/track/3oKChyT4jveN3nCmqP1F2a) | [Slim Loris](https://open.spotify.com/artist/4i1M26n7NN5vINKv3VfuHu) | [Slim Loris](https://open.spotify.com/album/2T8J5nYDNsaLIdIZdZ6KMf) | 3:48 |
+| 165 | [Wieder kaputt](https://open.spotify.com/track/1LNvzOWKXWWiqHEXsLw3ck) | [K3Ø](https://open.spotify.com/artist/45bezWABMpll8ZGL5ScmAU) | [Wieder kaputt](https://open.spotify.com/album/2wTS8Z0ghKkvqOL2LPdtl0) | 2:43 |
+| 166 | [Baking Man Blues](https://open.spotify.com/track/5pfCXUT6c5WuFkR1cU2qTI) | [Benny Bianco](https://open.spotify.com/artist/0hhm40NV7HM1x69XiMDrna) | [Baking Man Blues](https://open.spotify.com/album/53QKiPhMFtO9SeFvbcoLr0) | 3:28 |
+| 167 | [Zehar](https://open.spotify.com/track/347WFeAvQC1CpbqOA9HbM1) | [Vishal Pandey](https://open.spotify.com/artist/1773bemalg3BJ6NrVyn4En) | [Zehar](https://open.spotify.com/album/7wCdhmt2oyz4szfEYDGGgO) | 4:05 |
+| 168 | [¿qué pasó? \(con lo que te decías\)](https://open.spotify.com/track/728lDtBcyoZ9YWKtrZQ7RQ) | [Mati Badillo](https://open.spotify.com/artist/3gKuifolT6mgQ0Tm8ZwISi) | [¿qué pasó? \(con lo que te decías\)](https://open.spotify.com/album/5wJAsvGSSN0ABZ0ITKyJ5E) | 2:51 |
+| 169 | [Out of My Mind](https://open.spotify.com/track/5aCoGafNwrt4Yie562V53L) | [Sammy Czutrin](https://open.spotify.com/artist/140i1cnayfu0dilEwNlJ5P) | [Out of My Mind](https://open.spotify.com/album/4axxN4gfQtgTirsJLUjbUo) | 3:02 |
 
-Snapshot ID: `AAAahNGZM6RyXWpRnd5z6ACbNw5tFq3W`
+Snapshot ID: `AAAaibG1XYwI7C73F2usPFybgx61XX8K`

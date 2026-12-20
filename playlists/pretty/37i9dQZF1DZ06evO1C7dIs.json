@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 267763,
+  "num_followers": 267775,
   "original_name": "This Is Nightwish",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayMmAAAAAAA03spYSGGzWYOdBnuiop0I",
+  "snapshot_id": "ayR3gAAAAABa7gxKfe8gwWGDv9X4D7Au",
   "tracks": [
     {
       "added_at": null,
@@ -187,6 +187,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Once",
+        "url": "https://open.spotify.com/album/2wM6svkNOCsYP8sr9gP2zc"
+      },
+      "artists": [
+        {
+          "name": "Nightwish",
+          "url": "https://open.spotify.com/artist/2NPduAUeLVsfIauhRwuft1"
+        }
+      ],
+      "duration_ms": 602080,
+      "name": "Ghost Love Score",
+      "url": "https://open.spotify.com/track/5dyQ8spGuggi5RBqhkUToy"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "The Sound of Nightwish Reborn",
         "url": "https://open.spotify.com/album/4A8TYBcOB8B2lIOlpU4k30"
       },
@@ -231,22 +247,6 @@
       "duration_ms": 302266,
       "name": "Over The Hills And Far Away",
       "url": "https://open.spotify.com/track/7xgQ0KuuTmKu3pQ4Tn85p7"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Once",
-        "url": "https://open.spotify.com/album/2wM6svkNOCsYP8sr9gP2zc"
-      },
-      "artists": [
-        {
-          "name": "Nightwish",
-          "url": "https://open.spotify.com/artist/2NPduAUeLVsfIauhRwuft1"
-        }
-      ],
-      "duration_ms": 602080,
-      "name": "Ghost Love Score",
-      "url": "https://open.spotify.com/track/5dyQ8spGuggi5RBqhkUToy"
     },
     {
       "added_at": null,
@@ -555,6 +555,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Greatest 30 Years On Earth (Live)",
+        "url": "https://open.spotify.com/album/2S7qPcX4ZJqTS8Y5mfT4GC"
+      },
+      "artists": [
+        {
+          "name": "Nightwish",
+          "url": "https://open.spotify.com/artist/2NPduAUeLVsfIauhRwuft1"
+        }
+      ],
+      "duration_ms": 76480,
+      "name": "Intro - Live in Amsterdam 2022",
+      "url": "https://open.spotify.com/track/7MD9nc5cr55Z7lbdkqPRNK"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Yesterwynde",
         "url": "https://open.spotify.com/album/39CVUoSmw8915LRClkNH0o"
       },
@@ -599,22 +615,6 @@
       "duration_ms": 305972,
       "name": "The Islander",
       "url": "https://open.spotify.com/track/7DCLfDduecRwxLkcLUY2kQ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Greatest 30 Years On Earth (Live)",
-        "url": "https://open.spotify.com/album/2S7qPcX4ZJqTS8Y5mfT4GC"
-      },
-      "artists": [
-        {
-          "name": "Nightwish",
-          "url": "https://open.spotify.com/artist/2NPduAUeLVsfIauhRwuft1"
-        }
-      ],
-      "duration_ms": 76480,
-      "name": "Intro - Live in Amsterdam 2022",
-      "url": "https://open.spotify.com/track/7MD9nc5cr55Z7lbdkqPRNK"
     },
     {
       "added_at": null,

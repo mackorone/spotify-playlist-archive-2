@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ROOw5S4Xdq.md) - [plain]
 
 > Ouça os últimos lançamentos da música Cristã\. Foto: Aline Barros
 
-[Spotify](https://open.spotify.com/user/spotify) - 387,420 likes - 50 songs - 4 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 387,481 likes - 50 songs - 4 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ROOw5S4Xdq.md) - [plain]
 | 45 | [Controle](https://open.spotify.com/track/7ARFyMraY9voq2hBmB1jbo) | [Gui Hazel](https://open.spotify.com/artist/5aoZ1HQ8sRZeMPnTr1IHJP), [TRDD Records](https://open.spotify.com/artist/4QLjATAO4xBWYJBSYxzwc9) | [Controle](https://open.spotify.com/album/3C7yafTi1K1WTrB1a7e2ep) | 2:25 |
 | 46 | [No Esconderijo \- Ao Vivo](https://open.spotify.com/track/7vivPy1CGJxZenJigq7oFC) | [Samuel Eleoterio](https://open.spotify.com/artist/1S4E2bNyTqNi1Pi303fcLv) | [No Esconderijo \(Ao Vivo\)](https://open.spotify.com/album/2Xv3Jbw0Mjb68LVG2L5GGE) | 2:47 |
 | 47 | [Me Ama \- Live](https://open.spotify.com/track/7wXaUqb74SIS4x94FzCr41) | [Edu Bezerra](https://open.spotify.com/artist/3tkNJdX9mtqYLie8bmysZw) | [Me Ama \(Live\)](https://open.spotify.com/album/1d9PXIFqkHbfCjh6JgdXxm) | 7:55 |
-| 48 | [Borboleta](https://open.spotify.com/track/6zMuWYyiSciNzTmP8hC9qx) | [Dadai](https://open.spotify.com/artist/3n8n1KDgP2xO1eBFnrdAhL) | [Borboleta](https://open.spotify.com/album/1vDkdXEjjo2GAAR74CDLwM) | 4:02 |
+| 48 | [Borboleta](https://open.spotify.com/track/6zMuWYyiSciNzTmP8hC9qx) | [Dadai](https://open.spotify.com/artist/3n8n1KDgP2xO1eBFnrdAhL) | [Borboleta](https://open.spotify.com/album/1vDkdXEjjo2GAAR74CDLwM) | 3:45 |
 | 49 | [Maranata](https://open.spotify.com/track/0Ri0t6Wd82xlTeT4zR99ZM) | [Guga Lima](https://open.spotify.com/artist/1ka6wX3NsVwVGw1AaHSus5) | [Maranata](https://open.spotify.com/album/48rlbeceVOcoolNaIGfpk9) | 5:24 |
 | 50 | [Só Espero em Deus](https://open.spotify.com/track/3lzJOJgvGycZl2nYCPvU3R) | [Denis Sant Ana](https://open.spotify.com/artist/6fxcVpsJBruOpRAsNv7DAq) | [Só Espero em Deus](https://open.spotify.com/album/18OaSfpX7JSLwgZFmoj3xA) | 3:59 |
 

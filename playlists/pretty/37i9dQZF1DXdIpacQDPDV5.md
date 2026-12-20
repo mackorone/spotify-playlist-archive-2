@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdIpacQDPDV5.md) - [plain]
 
 > Canada's best dance hits featuring TDJ
 
-[Spotify](https://open.spotify.com/user/spotify) - 296,480 likes - 75 songs - 4 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 296,449 likes - 75 songs - 4 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdIpacQDPDV5.md) - [plain]
 | 17 | [Heaven Knows](https://open.spotify.com/track/1UZVJ5rRvLkFJgUaL9V5zz) | [X CLUB.](https://open.spotify.com/artist/4CYPaFp9yDrNduNptv0DPQ), [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4) | [Heaven Knows](https://open.spotify.com/album/08kl15QGwaS8mM3dSmuGoB) | 3:58 |
 | 18 | [die4u](https://open.spotify.com/track/67mvZnIexRlcJCHXuxPWgc) | [Dabin](https://open.spotify.com/artist/7lZauDnRoAC3kmaYae2opv), [Ray Volpe](https://open.spotify.com/artist/2K9qsrYnsu1EWt7ZQkkuXb) | [die4u](https://open.spotify.com/album/3pExxrjpFI8BdNjXJWENTJ) | 2:32 |
 | 19 | [Everything Started Changing \(feat\. CLOVES\)](https://open.spotify.com/track/4ZRvdi2lE8YHtkOuIL9doO) | [Gorgon City](https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx), [CLOVES](https://open.spotify.com/artist/355SqtHY4qKt2wIXrWku0c) | [Aether](https://open.spotify.com/album/24jwW4VYmuqawdcBOG6qY4) | 4:12 |
-| 20 | [Tere Bin](https://open.spotify.com/track/087MDv8WDe3nNLYd9h6V07) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl) | [P ★ K I](https://open.spotify.com/album/2y1prRtwVuujlCVYcbcwEg) | 3:27 |
+| 20 | [Tere Bin](https://open.spotify.com/track/087MDv8WDe3nNLYd9h6V07) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl), [Partners in Rhyme](https://open.spotify.com/artist/29EuGFxmto4dmwNkrthLK7) | [P ★ K I](https://open.spotify.com/album/2y1prRtwVuujlCVYcbcwEg) | 3:27 |
 | 21 | [White Jeep](https://open.spotify.com/track/1foMReJmDkBZLxvzbMbuDd) | [Omar+](https://open.spotify.com/artist/06HO1b1nd4kQzRakdZBTSc) | [White Jeep](https://open.spotify.com/album/5UwyJkZMfucNz2dWvTJNqx) | 3:12 |
 | 22 | [Break Ya Neck](https://open.spotify.com/track/65f7oyUrmKCKtb9cErD0Bp) | [MPH](https://open.spotify.com/artist/62SCu33InHVq97VaWw3eof), [IRAH](https://open.spotify.com/artist/17fY0VRyqRgmqI3dHlE1UU) | [Here, Forever](https://open.spotify.com/album/2Ulg9K7ts7BP2nApQQrJf6) | 3:04 |
 | 23 | [Ca$h Money](https://open.spotify.com/track/2FcpiWtvB7WaLWeAxiu5Yy) | [Turbine](https://open.spotify.com/artist/6dgkvmzy1qR5cK7ueTM47M) | [Badman](https://open.spotify.com/album/5Fy5Jg7dPQHAyD6XmYKIGo) | 4:30 |

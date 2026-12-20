@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-15 songs - 43 min 15 sec
+16 songs - 46 min 31 sec
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [ketchup](https://open.spotify.com/track/5CClLYNxzroYGFERtiqPPX) | [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW) | [ketchup](https://open.spotify.com/album/2sMPQOC4wpJ27WTdh1hcDG) | 3:28 | 2026-11-04 |  |
 | [Know Now](https://open.spotify.com/track/6WItNAzTTmewC6v4Ineux7) | [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW) | [At Least She's Beautiful](https://open.spotify.com/album/3kTzp0zFyAUnm2YP2YxHpL) | 2:31 | 2026-11-04 |  |
 | [Let Me Go \(feat\. rjtheweirdo\)](https://open.spotify.com/track/6DSZODqpPJjcHt5p6VWnkv) | [RJMrLA](https://open.spotify.com/artist/6kQWPGBItT0oMCHZy3M9DN), [Joe Moses](https://open.spotify.com/artist/54QA4zjZDOyaLN8bVthBjP), [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW) | [Never Left](https://open.spotify.com/album/5sfrVGtldj9CCvDWV1qWcf) | 5:19 | 2026-11-04 | 2026-11-07 |
+| [Listen While I'm Honest](https://open.spotify.com/track/6DJjSyTAJhsvUkg1P6KKrS) | [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh), [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW) | [CALL ME WHILE I'M HONEST](https://open.spotify.com/album/5mMdn24iiKqM0FIhJ9nXHC) | 3:16 | 2026-12-20 |  |
 | [Loud Silence](https://open.spotify.com/track/7oy8nSUaWx7hMBl2xSDAc9) | [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW), [Jaymin](https://open.spotify.com/artist/0E75S8bHq2dxcl9WGQvn94) | [At Least She's Beautiful](https://open.spotify.com/album/3kTzp0zFyAUnm2YP2YxHpL) | 2:49 | 2026-11-04 |  |
 | [New to Love](https://open.spotify.com/track/4tX7t9p8jMLMsou83f6FLm) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb), [Bizzy Crook](https://open.spotify.com/artist/3IE9OtMFMZFj8CEgflFlPw) | [New to Love](https://open.spotify.com/album/23dHlSzv3ymbgpbQjQ8zQU) | 3:34 | 2026-11-04 |  |
 | [Same Ole Dreams](https://open.spotify.com/track/6hCzYVmRGvPCpCAh3AdMXS) | [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW), [Nali](https://open.spotify.com/artist/3CMbroLqMKEfk0BMcfz5h9) | [At Least She's Beautiful](https://open.spotify.com/album/3kTzp0zFyAUnm2YP2YxHpL) | 2:44 | 2026-11-04 |  |
