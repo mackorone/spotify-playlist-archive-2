@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT3qht9CfnL3.md) - [plain]
 
 > LA P\*TA GAMA LA MAMI 📸 Nasty Vato
 
-[Spotify](https://open.spotify.com/user/spotify) - 313,068 likes - 50 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 313,072 likes - 50 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT3qht9CfnL3.md) - [plain]
 | 46 | [Aprovechalo](https://open.spotify.com/track/1Lemz4ontF9cKujEkDWiBO) | [Wisin & Yandel](https://open.spotify.com/artist/1wZtkThiXbVNtj6hee6dz9) | [Los Extraterrestres \- Otra Dimension](https://open.spotify.com/album/6cM4MzyjtE9hJqOEFOjlTL) | 2:49 |
 | 47 | [candyOperreo](https://open.spotify.com/track/66IBtyHXlV1TpTOrslG113) | [Jose Alatorre](https://open.spotify.com/artist/2elQouERAEbISjxoAO3cPy) | [candyOperreo](https://open.spotify.com/album/0ILOLC0v8YFOVuyKu1RWmD) | 2:00 |
 | 48 | [Folleteo](https://open.spotify.com/track/3V1W881oZ1J7lCYnzphow2) | [Ron Elegant](https://open.spotify.com/artist/0ZxZcbQqsVBRZLrRcWZPM6), [Alan Dazmel](https://open.spotify.com/artist/3C1SUHXW7THF8hkOP7Rekm), [Alexito Mix](https://open.spotify.com/artist/1EJlMs9YAmWYkkZrQ01DK4) | [Folleteo](https://open.spotify.com/album/5Z8bI43xtTWxDVMSFZye94) | 2:24 |
-| 49 | [OUTFIT VERGUERO](https://open.spotify.com/track/0jNdez1U9yeZtJkA0kTh3j) | [bbbartex](https://open.spotify.com/artist/03HM5sMMzLHphEemDVqJz3), [xosa](https://open.spotify.com/artist/4qSk9MT1h4mKVB1cVLvGpK), [8.am](https://open.spotify.com/artist/0IExmfoarrF3Yugnj9Rhl7) | [OUTFIT VERGUERO](https://open.spotify.com/album/3VGOkF4rKSP2Hw7OUyQWMA) | 3:12 |
-| 50 | [Azótala](https://open.spotify.com/track/4tCXVTfdgsA3DZKkqr8jsP) | [Uzielito Mix](https://open.spotify.com/artist/7wgrXbrp9RJQMri26GZgyH), [Ivy Wavy](https://open.spotify.com/artist/0f1hBCKMEIIvZ5TNgChNuC), [Emex](https://open.spotify.com/artist/6nmmRJCDNKGX7HMRwwAV6h) | [Azótala](https://open.spotify.com/album/1TBmqJYGALVmI3MVzVTPtZ) | 2:36 |
+| 49 | [Azótala](https://open.spotify.com/track/4tCXVTfdgsA3DZKkqr8jsP) | [Uzielito Mix](https://open.spotify.com/artist/7wgrXbrp9RJQMri26GZgyH), [Ivy Wavy](https://open.spotify.com/artist/0f1hBCKMEIIvZ5TNgChNuC), [Emex](https://open.spotify.com/artist/6nmmRJCDNKGX7HMRwwAV6h) | [Azótala](https://open.spotify.com/album/1TBmqJYGALVmI3MVzVTPtZ) | 2:36 |
+| 50 | [OUTFIT VERGUERO](https://open.spotify.com/track/0jNdez1U9yeZtJkA0kTh3j) | [bbbartex](https://open.spotify.com/artist/03HM5sMMzLHphEemDVqJz3), [xosa](https://open.spotify.com/artist/4qSk9MT1h4mKVB1cVLvGpK), [8.am](https://open.spotify.com/artist/0IExmfoarrF3Yugnj9Rhl7) | [OUTFIT VERGUERO](https://open.spotify.com/album/3VGOkF4rKSP2Hw7OUyQWMA) | 3:12 |
 
 Snapshot ID: `AAAAAJSdnmqlyDY4e2O/9oHTPgtJizz2`

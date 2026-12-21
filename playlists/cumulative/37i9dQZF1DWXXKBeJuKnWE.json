@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-01-15",
-  "description": "The sound of the underground. Cover: Tropic Gold",
+  "description": "The sound of the underground. Cover: Gallows",
   "name": "The Pit",
   "tracks": [
     {
@@ -406,7 +406,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 201333,
       "name": "About a Boy",
       "url": "https://open.spotify.com/track/1jZ3F93OJqUQtpTsQvwAoP"
@@ -2847,6 +2847,24 @@
     },
     {
       "album": {
+        "name": "CHAOS & ROT",
+        "url": "https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs"
+      },
+      "artists": [
+        {
+          "name": "Gallows",
+          "url": "https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191171,
+      "name": "CHAOS",
+      "url": "https://open.spotify.com/track/4RSVuWQOWSvi2NDnFBExYg"
+    },
+    {
+      "album": {
         "name": "Take Me Back To Eden",
         "url": "https://open.spotify.com/album/1gjugH97doz3HktiEjx2vY"
       },
@@ -3998,6 +4016,24 @@
       "duration_ms": 272000,
       "name": "Death To Something",
       "url": "https://open.spotify.com/track/691foVXBeyjG2KPY4PGeFy"
+    },
+    {
+      "album": {
+        "name": "DEATHTRAP",
+        "url": "https://open.spotify.com/album/0zTirKWOZfY6KszyH9UE22"
+      },
+      "artists": [
+        {
+          "name": "Point North",
+          "url": "https://open.spotify.com/artist/5Vp7LqcfAtx2U1RfIX8i7r"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219587,
+      "name": "DEATHTRAP",
+      "url": "https://open.spotify.com/track/2yb6zBqYKOtoYdk8A1HpFU"
     },
     {
       "album": {
@@ -5282,7 +5318,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 215684,
       "name": "Everything Changed",
       "url": "https://open.spotify.com/track/4hWjHl41OZpUJ5QhFAVpP1"
@@ -5926,7 +5962,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 232403,
       "name": "Fool",
       "url": "https://open.spotify.com/track/43QcY6QM8NxPERJA1uzaKk"
@@ -5944,7 +5980,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 232403,
       "name": "Fool",
       "url": "https://open.spotify.com/track/6otg3nHJ97hRBgdYKGnuxM"
@@ -7490,7 +7526,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 187642,
       "name": "Heartclub",
       "url": "https://open.spotify.com/track/6fPSg0YuQCE9blVpANajuR"
@@ -8652,7 +8688,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 217919,
       "name": "Invisible",
       "url": "https://open.spotify.com/track/19S5ZFnGn1kQhVjudxuskt"
@@ -9272,7 +9308,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 200493,
       "name": "Last One Here",
       "url": "https://open.spotify.com/track/7q7Hv1ofFjGNbNcaIWR6U7"
@@ -9517,6 +9553,24 @@
     },
     {
       "album": {
+        "name": "Lie (like you mean it)",
+        "url": "https://open.spotify.com/album/0HgOEOi9UTohMtf0sUsAZl"
+      },
+      "artists": [
+        {
+          "name": "The Standard Issues",
+          "url": "https://open.spotify.com/artist/6n5jiF66SX6T8ZzNsYHZAi"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205989,
+      "name": "Lie (like you mean it)",
+      "url": "https://open.spotify.com/track/5lm0lr9kUkoTaqD4SQZlyf"
+    },
+    {
+      "album": {
         "name": "Lightyears",
         "url": "https://open.spotify.com/album/7tKPG7ZvlXwHogkvrW5V2g"
       },
@@ -9658,7 +9712,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 249594,
       "name": "Limerent Death - Demo",
       "url": "https://open.spotify.com/track/6ERtCbT7HtIkce5n2mo1nX"
@@ -9680,6 +9734,24 @@
       "duration_ms": 201390,
       "name": "Limousine",
       "url": "https://open.spotify.com/track/3lqHuM3Fx4tqG2WYRY7RUM"
+    },
+    {
+      "album": {
+        "name": "Little Cuts",
+        "url": "https://open.spotify.com/album/1JE7hxSyYMtVgjlqElopVK"
+      },
+      "artists": [
+        {
+          "name": "Dream State",
+          "url": "https://open.spotify.com/artist/3PPxT6AXgPvvajfvP1LQtw"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238706,
+      "name": "Little Cuts",
+      "url": "https://open.spotify.com/track/6igz7kGavAOHN7nrIiVLra"
     },
     {
       "album": {
@@ -10179,6 +10251,24 @@
     },
     {
       "album": {
+        "name": "Magnolia",
+        "url": "https://open.spotify.com/album/2EQ7YVco1No0c5L3jLvp7U"
+      },
+      "artists": [
+        {
+          "name": "Silent Planet",
+          "url": "https://open.spotify.com/artist/0JGTiwfinlCuANGu4Gq2XU"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 329506,
+      "name": "Magnolia",
+      "url": "https://open.spotify.com/track/3OABnJrLgaKXNPMqjC63GY"
+    },
+    {
+      "album": {
         "name": "Big Ole Album Vol. 1",
         "url": "https://open.spotify.com/album/1lAeYgoPZlOyPCudqqmSOg"
       },
@@ -10464,6 +10554,24 @@
       "duration_ms": 351354,
       "name": "METAL KINGDOM",
       "url": "https://open.spotify.com/track/5qL6RJj9Nj20DGAajzGAYi"
+    },
+    {
+      "album": {
+        "name": "Metamorphosis",
+        "url": "https://open.spotify.com/album/4hFnBTYuyrZq6iMkDlNIAZ"
+      },
+      "artists": [
+        {
+          "name": "Cassyette",
+          "url": "https://open.spotify.com/artist/3X8VK5wNpLQCVEo4sWBH2A"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224373,
+      "name": "Metamorphosis",
+      "url": "https://open.spotify.com/track/6zfHe1LOvawYgPB4r1Laqe"
     },
     {
       "album": {
@@ -12139,6 +12247,24 @@
     },
     {
       "album": {
+        "name": "Violent Nature (Deluxe)",
+        "url": "https://open.spotify.com/album/1pbiGHDY8rU95tOYAhxK2I"
+      },
+      "artists": [
+        {
+          "name": "I Prevail",
+          "url": "https://open.spotify.com/artist/3Uobr6LgQpBbk6k4QGAb3V"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191531,
+      "name": "Pray",
+      "url": "https://open.spotify.com/track/717aKR7LQehme5MPrBcNgg"
+    },
+    {
+      "album": {
         "name": "Precinct 3 / Scavenger",
         "url": "https://open.spotify.com/album/3zPrUvKsKqARv9v1UOzS1d"
       },
@@ -12442,7 +12568,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 240109,
       "name": "R.I.P. (feat. Skylar Grey)",
       "url": "https://open.spotify.com/track/4t2iBQXTof6BoWCIxkgFF1"
@@ -12850,7 +12976,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 203800,
       "name": "Ritual",
       "url": "https://open.spotify.com/track/7bbMBpP6706PQTzmjFA1se"
@@ -14600,7 +14726,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 215026,
       "name": "Summer Rain MMXXVI",
       "url": "https://open.spotify.com/track/7xIPBBG1zpiUtdSRFlLKlQ"
@@ -14676,6 +14802,24 @@
       "duration_ms": 173456,
       "name": "SUPER TURBO.",
       "url": "https://open.spotify.com/track/7HiHUkIPAp8Sgq8AcIoM86"
+    },
+    {
+      "album": {
+        "name": "Supernova",
+        "url": "https://open.spotify.com/album/6JwFLBHuu9kqWlotUuroql"
+      },
+      "artists": [
+        {
+          "name": "Rise Of The Northstar",
+          "url": "https://open.spotify.com/artist/5vDfbSPkurKQxpVVXALJ4K"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189040,
+      "name": "Supernova",
+      "url": "https://open.spotify.com/track/0pYkaH8njdmlNFsnQOsKS7"
     },
     {
       "album": {
@@ -16532,6 +16676,24 @@
       "duration_ms": 161306,
       "name": "Ultraviolet Parasite",
       "url": "https://open.spotify.com/track/19xaqmguTFdtJepNgV0EsR"
+    },
+    {
+      "album": {
+        "name": "umbrella",
+        "url": "https://open.spotify.com/album/0MrTlewHH5jiJZTOxljrdw"
+      },
+      "artists": [
+        {
+          "name": "duskydemise",
+          "url": "https://open.spotify.com/artist/5y9Swh1G1KLBrlyM3wlNst"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183571,
+      "name": "umbrella",
+      "url": "https://open.spotify.com/track/6tPYPiOc1dIeNx5Eyfl1SH"
     },
     {
       "album": {

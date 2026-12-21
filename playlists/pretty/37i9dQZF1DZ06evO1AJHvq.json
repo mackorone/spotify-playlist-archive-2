@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 450841,
+  "num_followers": 450837,
   "original_name": "This Is Ariel Camacho y Los Plebes Del Rancho",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAAAl5mflwRvsRT/Nj3lIxFz/",
+  "snapshot_id": "ayXJAAAAAABGLSHYkoXqxAwcrVpogEg2",
   "tracks": [
     {
       "added_at": null,
@@ -631,6 +631,26 @@
       "duration_ms": 246256,
       "name": "Entre Pl\u00e1ticas y Dudas",
       "url": "https://open.spotify.com/track/6SioyND0oist3wmDjJc6dO"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "El Muchacho de los Tratos",
+        "url": "https://open.spotify.com/album/36UjbeQDdQRoV0LqhXoXsy"
+      },
+      "artists": [
+        {
+          "name": "Los Bohemios de Sinaloa",
+          "url": "https://open.spotify.com/artist/3x1ZLPgWf6jDKeGUifNxE7"
+        },
+        {
+          "name": "Ariel Camacho y Los Plebes Del Rancho",
+          "url": "https://open.spotify.com/artist/2Lxa3SFNEW0alfRvtdXOul"
+        }
+      ],
+      "duration_ms": 180401,
+      "name": "El Muchacho de los Tratos",
+      "url": "https://open.spotify.com/track/6WuipZrz4PzZ3XKu1U3AiN"
     },
     {
       "added_at": null,

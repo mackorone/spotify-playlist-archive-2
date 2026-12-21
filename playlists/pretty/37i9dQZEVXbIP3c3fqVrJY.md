@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbIP3c3fqVrJY.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Czech Republic.
 
-[Spotify](https://open.spotify.com/user/spotify) - 71,286 likes - 50 songs - 2 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 71,284 likes - 50 songs - 2 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -26,12 +26,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbIP3c3fqVrJY.md) - [plain]
 | 16 | [Pistácie \(feat\. Sofian Medjmedj\)](https://open.spotify.com/track/5LG6E6hwx6u84X7hMVkpKp) | [Calin](https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd), [Sofian Medjmedj](https://open.spotify.com/artist/2ZHJEckf6HJXMSuD2icSSW) | [Bieber Fever Tour Life](https://open.spotify.com/album/5MlxIyYE1oUZg9bp1vXI52) | 2:54 |
 | 17 | [Pražský holky](https://open.spotify.com/track/3aMAB9HR14SJ3jves85YqR) | [Calin](https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd) | [Toxic Love](https://open.spotify.com/album/2ugwR7azxnNqnVuHUBDy0w) | 2:06 |
 | 18 | [Ryba rybě](https://open.spotify.com/track/5Y7GNFYVC7iccsA27iYXt1) | [Janek Ledecky](https://open.spotify.com/artist/79bOGlqgcX5k0XF1giVvNO) | [Sliby se maj plnit o Vánocích \- 20 let](https://open.spotify.com/album/6xfN43TSIcLlSaVznz62xg) | 4:09 |
-| 19 | [Holly Jolly Christmas](https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas](https://open.spotify.com/album/3CKVXhODttZebJAzjUs2un) | 1:59 |
+| 19 | [Holly Jolly Christmas](https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas \(Deluxe 10th Anniversary Edition\)](https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt) | 2:01 |
 | 20 | [Santa Tell Me](https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [Santa Tell Me](https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97) | 3:24 |
 | 21 | [COUPÉ](https://open.spotify.com/track/5dKhmVbvctqme1rfkuGAJz) | [Yzomandias](https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk), [Sara Rikas](https://open.spotify.com/artist/4TwaN115hEDGfkAtJG0USo) | [EXIT U PALICE](https://open.spotify.com/album/4O1zXnKumXCyMx0blYB7fi) | 2:50 |
 | 22 | [It's Beginning to Look a Lot like Christmas](https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas \(Deluxe 10th Anniversary Edition\)](https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt) | 3:27 |
 | 23 | [Milióóóny Přání](https://open.spotify.com/track/6cHIlTBxzGoCivKNUs8fwD) | [Chinaski](https://open.spotify.com/artist/5zAfxm1qJy2tnVNhRcKbGo), [Katarina Knechtova](https://open.spotify.com/artist/0z3P3pZfNH9PP0pMwVkSwh) | [Milióóóny Přání](https://open.spotify.com/album/3RfV4hfOoLDbO9vckUrg0M) | 3:14 |
-| 24 | [Underneath the Tree](https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ) | 3:49 |
+| 24 | [Underneath the Tree](https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6) | 3:49 |
 | 25 | [Vzpomeneš si?](https://open.spotify.com/track/6IZJzEaBEHhyc3kFFM157L) | [Ewa Farna](https://open.spotify.com/artist/6xajh3A5qhxsNffhhBNntC), [Mirai](https://open.spotify.com/artist/5m2pDQbSRuWbxRR1FUcHle) | [ADHD POP](https://open.spotify.com/album/3P4vUalpTqo6xixUQ5eZTx) | 3:25 |
 | 26 | [Luana](https://open.spotify.com/track/4CxXpegBmsRoBoH0BcRrvk) | [Calin](https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd) | [Toxic Love](https://open.spotify.com/album/2ugwR7azxnNqnVuHUBDy0w) | 2:41 |
 | 27 | [Let It Snow! Let It Snow! Let It Snow!](https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9) | [A Winter Romance](https://open.spotify.com/album/5I48ENiZiaZZSOpec6PdS5) | 1:57 |
@@ -44,7 +44,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbIP3c3fqVrJY.md) - [plain]
 | 34 | [Půjdem spolu do Betléma](https://open.spotify.com/track/5AlBWmYSNQsldOfRoF2wK3) | [Dětský sbor](https://open.spotify.com/artist/0sySYREvn2IRaynpbf4Fmj) | [Vánoční koledy \(Tichá noc\)](https://open.spotify.com/album/1dZOrRi6207ALSq4NY5UeI) | 1:04 |
 | 35 | [Balkan Paradise \(feat\. CA$HANOVA BULHAR\)](https://open.spotify.com/track/4Jzkzpf018hwnwNEpd0HU4) | [Calin](https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd), [CA$HANOVA BULHAR](https://open.spotify.com/artist/3aBiDlzy0xIlHfbHAWYton) | [Balkan Paradise \(feat\. CA$HANOVA BULHAR\)](https://open.spotify.com/album/1lQIjnHBgf4OTAKRkuIZZX) | 2:50 |
 | 36 | [Sliby se maj plnit o Vánocích](https://open.spotify.com/track/6NrF748CUGYJ7wS7GXUL7r) | [Janek Ledecky](https://open.spotify.com/artist/79bOGlqgcX5k0XF1giVvNO) | [Právě teď](https://open.spotify.com/album/7CbnHITnajL25NiiQuRf39) | 4:02 |
-| 37 | [Stedry vecer nastal](https://open.spotify.com/track/37juTjuPcJj8fY5qePVOJ0) | [XINDL X](https://open.spotify.com/artist/2pQJyBmoLjRouM3bg8doKu) | [Laska](https://open.spotify.com/album/55zzsrMNMtuMXgKLrEeNZH) | 3:51 |
+| 37 | [Štědrý večer nastal](https://open.spotify.com/track/2emR8Zt7u8o8RWn7Z7dyzg) | [XINDL X](https://open.spotify.com/artist/2pQJyBmoLjRouM3bg8doKu) | [Anděl v blbým věku \(Best of 2008\-2019\)](https://open.spotify.com/album/6HlmH2pBYZ86NhT9ylWJng) | 3:51 |
 | 38 | [Ain't In LA](https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9) | [ADÉLA](https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP) | [PRIMA](https://open.spotify.com/album/2yDFVH9CeOHt0sc9eI0aBs) | 3:04 |
 | 39 | [Vítej mezi náma \(feat\. STEIN27\)](https://open.spotify.com/track/4oLJGn19J4OWAPC7fV5b5E) | [Calin](https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd), [STEIN27](https://open.spotify.com/artist/2A3rmRL2kja5NoroAGdZPb) | [Bieber Fever Tour Life](https://open.spotify.com/album/5MlxIyYE1oUZg9bp1vXI52) | 3:13 |
 | 40 | [Vánoce jako dřív](https://open.spotify.com/track/3CpohZA83EHkZESssbvvMe) | [Marek Ztracený](https://open.spotify.com/artist/7s4NiavZ071gzNghPJVmUu), [Hana Zagorová](https://open.spotify.com/artist/4cFceELvzYd8CJBtN6WCBV) | [Originál](https://open.spotify.com/album/4DZq7L8crhVRWMnVpTeA2C) | 3:10 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbIP3c3fqVrJY.md) - [plain]
 | 49 | [Nádech](https://open.spotify.com/track/2Vsci1GxM2V4YlTZoeqS5J) | [P T K](https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz) | [Nádech](https://open.spotify.com/album/76nezzdje9ugAr3mBqyo8p) | 2:30 |
 | 50 | [Sleigh Ride](https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr) | [The Ronettes](https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo) | [Sleigh Ride](https://open.spotify.com/album/3aYOF3HVkIr1IzhePfQS7s) | 3:01 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

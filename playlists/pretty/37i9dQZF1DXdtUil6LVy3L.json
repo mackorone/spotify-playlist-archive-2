@@ -1,6 +1,6 @@
 {
   "description": "Cozy Christmas jazz tunes for your shopping, wrapping, cooking, studying or relaxing.",
-  "num_followers": 66623,
+  "num_followers": 67142,
   "original_name": "Jazzy Christmas Chill\ud83c\udf84\u2728",
   "owner": {
     "name": "Spotify",
@@ -123,22 +123,6 @@
     {
       "added_at": "2026-12-18 09:07:10",
       "album": {
-        "name": "Have Yourself A Merry Little Christmas",
-        "url": "https://open.spotify.com/album/6m7JdrIDGe2xc7l3nCOFh5"
-      },
-      "artists": [
-        {
-          "name": "Denzel Sachs",
-          "url": "https://open.spotify.com/artist/3SB6ICG4p7cvBEjSLNSBMw"
-        }
-      ],
-      "duration_ms": 251053,
-      "name": "Have Yourself A Merry Little Christmas",
-      "url": "https://open.spotify.com/track/0enMSlACfwj5R3U6cKjNeF"
-    },
-    {
-      "added_at": "2026-12-18 09:07:10",
-      "album": {
         "name": "Jingle Bells",
         "url": "https://open.spotify.com/album/2qywGmaYwao9a8NnWUJVhM"
       },
@@ -151,6 +135,22 @@
       "duration_ms": 163277,
       "name": "Jingle Bells",
       "url": "https://open.spotify.com/track/05q69fBUn0jOLzb5Ayx4Xh"
+    },
+    {
+      "added_at": "2026-12-18 09:07:10",
+      "album": {
+        "name": "Have Yourself A Merry Little Christmas",
+        "url": "https://open.spotify.com/album/6m7JdrIDGe2xc7l3nCOFh5"
+      },
+      "artists": [
+        {
+          "name": "Denzel Sachs",
+          "url": "https://open.spotify.com/artist/3SB6ICG4p7cvBEjSLNSBMw"
+        }
+      ],
+      "duration_ms": 251053,
+      "name": "Have Yourself A Merry Little Christmas",
+      "url": "https://open.spotify.com/track/0enMSlACfwj5R3U6cKjNeF"
     },
     {
       "added_at": "2026-12-18 09:07:10",
@@ -219,18 +219,18 @@
     {
       "added_at": "2026-12-18 09:07:10",
       "album": {
-        "name": "O come all ye faithful",
-        "url": "https://open.spotify.com/album/5RYjwFs6SoHvS4XzobAAD1"
+        "name": "I'll Be Home for Christmas",
+        "url": "https://open.spotify.com/album/2xxJD8McJsnlQlkNj9NILv"
       },
       "artists": [
         {
-          "name": "Jeff Laine & Co",
-          "url": "https://open.spotify.com/artist/4i2Ps9G6SHd16reEGA5xva"
+          "name": "Corner Table Trio",
+          "url": "https://open.spotify.com/artist/0qpszOIZxPxJbvYHnpWtBs"
         }
       ],
-      "duration_ms": 186590,
-      "name": "O come all ye faithful",
-      "url": "https://open.spotify.com/track/4UgEfUpPFhMAQKbH9ewEog"
+      "duration_ms": 154031,
+      "name": "I'll Be Home for Christmas",
+      "url": "https://open.spotify.com/track/3F1Fpjt9EksbXyF88kwlvc"
     },
     {
       "added_at": "2026-12-18 09:07:10",
@@ -251,34 +251,18 @@
     {
       "added_at": "2026-12-18 09:07:10",
       "album": {
-        "name": "Christmas Time Is Here",
-        "url": "https://open.spotify.com/album/0XMkRH1T6WidEsdE7VuQ4S"
+        "name": "O come all ye faithful",
+        "url": "https://open.spotify.com/album/5RYjwFs6SoHvS4XzobAAD1"
       },
       "artists": [
         {
-          "name": "Dennis Riley-Jones",
-          "url": "https://open.spotify.com/artist/5x35NpbnjiEoY5sntHQLgr"
+          "name": "Jeff Laine & Co",
+          "url": "https://open.spotify.com/artist/4i2Ps9G6SHd16reEGA5xva"
         }
       ],
-      "duration_ms": 166392,
-      "name": "Christmas Time Is Here",
-      "url": "https://open.spotify.com/track/35OqFuNbclT3cFT92fYGTH"
-    },
-    {
-      "added_at": "2026-12-18 09:07:10",
-      "album": {
-        "name": "I'll Be Home for Christmas",
-        "url": "https://open.spotify.com/album/2xxJD8McJsnlQlkNj9NILv"
-      },
-      "artists": [
-        {
-          "name": "Corner Table Trio",
-          "url": "https://open.spotify.com/artist/0qpszOIZxPxJbvYHnpWtBs"
-        }
-      ],
-      "duration_ms": 154031,
-      "name": "I'll Be Home for Christmas",
-      "url": "https://open.spotify.com/track/3F1Fpjt9EksbXyF88kwlvc"
+      "duration_ms": 186590,
+      "name": "O come all ye faithful",
+      "url": "https://open.spotify.com/track/4UgEfUpPFhMAQKbH9ewEog"
     },
     {
       "added_at": "2026-12-18 09:07:10",
@@ -295,6 +279,22 @@
       "duration_ms": 147547,
       "name": "In the Bleak Midwinter",
       "url": "https://open.spotify.com/track/5QCub19WJvIa3TDtJaHl8I"
+    },
+    {
+      "added_at": "2026-12-18 09:07:10",
+      "album": {
+        "name": "Christmas Time Is Here",
+        "url": "https://open.spotify.com/album/0XMkRH1T6WidEsdE7VuQ4S"
+      },
+      "artists": [
+        {
+          "name": "Dennis Riley-Jones",
+          "url": "https://open.spotify.com/artist/5x35NpbnjiEoY5sntHQLgr"
+        }
+      ],
+      "duration_ms": 166392,
+      "name": "Christmas Time Is Here",
+      "url": "https://open.spotify.com/track/35OqFuNbclT3cFT92fYGTH"
     },
     {
       "added_at": "2026-12-18 09:07:10",
@@ -379,22 +379,6 @@
     {
       "added_at": "2026-12-18 09:07:10",
       "album": {
-        "name": "A Christmas Feeling",
-        "url": "https://open.spotify.com/album/65h1sbXFjZCaVuTQMfkZeF"
-      },
-      "artists": [
-        {
-          "name": "Baker St.",
-          "url": "https://open.spotify.com/artist/0k4UL5tOqUHXxJpxM4Wyae"
-        }
-      ],
-      "duration_ms": 193537,
-      "name": "A Christmas Feeling",
-      "url": "https://open.spotify.com/track/02pcI6xxVuefKcYNA7prZh"
-    },
-    {
-      "added_at": "2026-12-18 09:07:10",
-      "album": {
         "name": "Dancing into Christmas",
         "url": "https://open.spotify.com/album/5FQc1bCxPuxsRMVu9UiflB"
       },
@@ -407,6 +391,22 @@
       "duration_ms": 124494,
       "name": "Dancing into Christmas",
       "url": "https://open.spotify.com/track/2HRk2NalXh1j4AaNPFsKRo"
+    },
+    {
+      "added_at": "2026-12-18 09:07:10",
+      "album": {
+        "name": "A Christmas Feeling",
+        "url": "https://open.spotify.com/album/65h1sbXFjZCaVuTQMfkZeF"
+      },
+      "artists": [
+        {
+          "name": "Baker St.",
+          "url": "https://open.spotify.com/artist/0k4UL5tOqUHXxJpxM4Wyae"
+        }
+      ],
+      "duration_ms": 193537,
+      "name": "A Christmas Feeling",
+      "url": "https://open.spotify.com/track/02pcI6xxVuefKcYNA7prZh"
     },
     {
       "added_at": "2026-12-18 09:07:10",
@@ -443,22 +443,6 @@
     {
       "added_at": "2026-12-18 09:07:10",
       "album": {
-        "name": "This Christmas",
-        "url": "https://open.spotify.com/album/0LZXy3bTmkeN0Y631Mk3oy"
-      },
-      "artists": [
-        {
-          "name": "Dean St. Trio",
-          "url": "https://open.spotify.com/artist/52jln3hXT2MJVGtwDY8vq7"
-        }
-      ],
-      "duration_ms": 203008,
-      "name": "This Christmas",
-      "url": "https://open.spotify.com/track/2wECVlvwseHtgUOoTVROVm"
-    },
-    {
-      "added_at": "2026-12-18 09:07:10",
-      "album": {
         "name": "Snowflakes and Candlelight",
         "url": "https://open.spotify.com/album/5CfZRrRdsFDOCx8759Urko"
       },
@@ -471,6 +455,22 @@
       "duration_ms": 216552,
       "name": "Snowflakes and Candlelight",
       "url": "https://open.spotify.com/track/2EtkYde8Ae1d2ODrpjCArJ"
+    },
+    {
+      "added_at": "2026-12-18 09:07:10",
+      "album": {
+        "name": "This Christmas",
+        "url": "https://open.spotify.com/album/0LZXy3bTmkeN0Y631Mk3oy"
+      },
+      "artists": [
+        {
+          "name": "Dean St. Trio",
+          "url": "https://open.spotify.com/artist/52jln3hXT2MJVGtwDY8vq7"
+        }
+      ],
+      "duration_ms": 203008,
+      "name": "This Christmas",
+      "url": "https://open.spotify.com/track/2wECVlvwseHtgUOoTVROVm"
     },
     {
       "added_at": "2026-12-18 09:07:10",
@@ -795,22 +795,6 @@
     {
       "added_at": "2026-12-18 09:07:10",
       "album": {
-        "name": "Once in Royal David's City",
-        "url": "https://open.spotify.com/album/5dDT9Nh3MCITsacmvIv6lp"
-      },
-      "artists": [
-        {
-          "name": "Red Brick Lane",
-          "url": "https://open.spotify.com/artist/2zw8MpGMCASv0YfeAuUUzJ"
-        }
-      ],
-      "duration_ms": 165225,
-      "name": "Once in Royal David's City",
-      "url": "https://open.spotify.com/track/68ugUmH1wjIN0vCR98sC7G"
-    },
-    {
-      "added_at": "2026-12-18 09:07:10",
-      "album": {
         "name": "This year christmas is mine",
         "url": "https://open.spotify.com/album/3Nj82ORNyD2N4JTFUXl0vU"
       },
@@ -875,6 +859,22 @@
     {
       "added_at": "2026-12-18 09:07:10",
       "album": {
+        "name": "Once in Royal David's City",
+        "url": "https://open.spotify.com/album/5dDT9Nh3MCITsacmvIv6lp"
+      },
+      "artists": [
+        {
+          "name": "Red Brick Lane",
+          "url": "https://open.spotify.com/artist/2zw8MpGMCASv0YfeAuUUzJ"
+        }
+      ],
+      "duration_ms": 165225,
+      "name": "Once in Royal David's City",
+      "url": "https://open.spotify.com/track/68ugUmH1wjIN0vCR98sC7G"
+    },
+    {
+      "added_at": "2026-12-18 09:07:10",
+      "album": {
         "name": "Happy Holidays",
         "url": "https://open.spotify.com/album/5TmzO6sqC7TgII0LkIHyDQ"
       },
@@ -923,22 +923,6 @@
     {
       "added_at": "2026-12-18 09:07:10",
       "album": {
-        "name": "We Three Kings",
-        "url": "https://open.spotify.com/album/1Q2yEQkTcFH0O7wp5tA1bH"
-      },
-      "artists": [
-        {
-          "name": "Augustus Step",
-          "url": "https://open.spotify.com/artist/6pLbnxGxHee8tyi6X1f44M"
-        }
-      ],
-      "duration_ms": 179183,
-      "name": "We Three Kings",
-      "url": "https://open.spotify.com/track/220q8pjM8CL42cIGT1jSBj"
-    },
-    {
-      "added_at": "2026-12-18 09:07:10",
-      "album": {
         "name": "Away in a manger",
         "url": "https://open.spotify.com/album/5aO0KpQkTRPpVKErKhE3Wz"
       },
@@ -951,6 +935,22 @@
       "duration_ms": 126007,
       "name": "Away in a manger",
       "url": "https://open.spotify.com/track/0E6J6VqH8KDsWoRW9uwNBY"
+    },
+    {
+      "added_at": "2026-12-18 09:07:10",
+      "album": {
+        "name": "We Three Kings",
+        "url": "https://open.spotify.com/album/1Q2yEQkTcFH0O7wp5tA1bH"
+      },
+      "artists": [
+        {
+          "name": "Augustus Step",
+          "url": "https://open.spotify.com/artist/6pLbnxGxHee8tyi6X1f44M"
+        }
+      ],
+      "duration_ms": 179183,
+      "name": "We Three Kings",
+      "url": "https://open.spotify.com/track/220q8pjM8CL42cIGT1jSBj"
     },
     {
       "added_at": "2026-12-18 09:07:10",
@@ -971,22 +971,6 @@
     {
       "added_at": "2026-12-18 09:07:10",
       "album": {
-        "name": "O Tannenbaum",
-        "url": "https://open.spotify.com/album/0bUeT7ZJYJgnulpvq30EHN"
-      },
-      "artists": [
-        {
-          "name": "A Little Time",
-          "url": "https://open.spotify.com/artist/3GjKdKhPY5KYrtJaWe6xfR"
-        }
-      ],
-      "duration_ms": 123173,
-      "name": "O Tannenbaum",
-      "url": "https://open.spotify.com/track/0Qh82xyuVeCP8TU9LHZOk7"
-    },
-    {
-      "added_at": "2026-12-18 09:07:10",
-      "album": {
         "name": "The Christmas Song",
         "url": "https://open.spotify.com/album/6TxctcVc4GMhjXPGP8pWyt"
       },
@@ -999,6 +983,22 @@
       "duration_ms": 216493,
       "name": "The Christmas Song",
       "url": "https://open.spotify.com/track/0J1HBjPpOOpB9iKSbvFi6n"
+    },
+    {
+      "added_at": "2026-12-18 09:07:10",
+      "album": {
+        "name": "O Tannenbaum",
+        "url": "https://open.spotify.com/album/0bUeT7ZJYJgnulpvq30EHN"
+      },
+      "artists": [
+        {
+          "name": "A Little Time",
+          "url": "https://open.spotify.com/artist/3GjKdKhPY5KYrtJaWe6xfR"
+        }
+      ],
+      "duration_ms": 123173,
+      "name": "O Tannenbaum",
+      "url": "https://open.spotify.com/track/0Qh82xyuVeCP8TU9LHZOk7"
     },
     {
       "added_at": "2026-12-18 09:07:10",
@@ -1195,34 +1195,18 @@
     {
       "added_at": "2026-12-18 09:07:10",
       "album": {
-        "name": "A Wishful Night",
-        "url": "https://open.spotify.com/album/3YOAvLdHA3542tlY3VwUtA"
+        "name": "Christmas Time",
+        "url": "https://open.spotify.com/album/4O0xBHOwwopsTrx6Jo3MRt"
       },
       "artists": [
         {
-          "name": "Martin Landstr\u00f6m",
-          "url": "https://open.spotify.com/artist/4S6bYPPOxQPs9hSnUBbGBN"
+          "name": "Dan Evans-Parker",
+          "url": "https://open.spotify.com/artist/4OSxWbYWRbUZzmkKS6PRM4"
         }
       ],
-      "duration_ms": 147450,
-      "name": "A Wishful Night",
-      "url": "https://open.spotify.com/track/3jWmXtJ3wsEeT7irjvhSWD"
-    },
-    {
-      "added_at": "2026-12-18 09:07:10",
-      "album": {
-        "name": "Meet Me Under the Mistletoe",
-        "url": "https://open.spotify.com/album/7eWMP5eQSUrOKivRDD9rHc"
-      },
-      "artists": [
-        {
-          "name": "Belleville",
-          "url": "https://open.spotify.com/artist/6OZLCBcT66pK5nRLz4xC2V"
-        }
-      ],
-      "duration_ms": 204187,
-      "name": "Meet Me Under the Mistletoe",
-      "url": "https://open.spotify.com/track/39kbAYlQI8I9WA6j3YxKSD"
+      "duration_ms": 73034,
+      "name": "Up on the Housetop",
+      "url": "https://open.spotify.com/track/2vGxnEVP4CQXSij7f2Bil9"
     },
     {
       "added_at": "2026-12-18 09:07:10",
@@ -1243,18 +1227,18 @@
     {
       "added_at": "2026-12-18 09:07:10",
       "album": {
-        "name": "Christmas Time",
-        "url": "https://open.spotify.com/album/4O0xBHOwwopsTrx6Jo3MRt"
+        "name": "Meet Me Under the Mistletoe",
+        "url": "https://open.spotify.com/album/7eWMP5eQSUrOKivRDD9rHc"
       },
       "artists": [
         {
-          "name": "Dan Evans-Parker",
-          "url": "https://open.spotify.com/artist/4OSxWbYWRbUZzmkKS6PRM4"
+          "name": "Belleville",
+          "url": "https://open.spotify.com/artist/6OZLCBcT66pK5nRLz4xC2V"
         }
       ],
-      "duration_ms": 73034,
-      "name": "Up on the Housetop",
-      "url": "https://open.spotify.com/track/2vGxnEVP4CQXSij7f2Bil9"
+      "duration_ms": 204187,
+      "name": "Meet Me Under the Mistletoe",
+      "url": "https://open.spotify.com/track/39kbAYlQI8I9WA6j3YxKSD"
     },
     {
       "added_at": "2026-12-18 09:07:10",
@@ -1271,6 +1255,22 @@
       "duration_ms": 128886,
       "name": "Do you hear what I hear",
       "url": "https://open.spotify.com/track/6vjR177b1q4PVztpoOssHM"
+    },
+    {
+      "added_at": "2026-12-18 09:07:10",
+      "album": {
+        "name": "A Wishful Night",
+        "url": "https://open.spotify.com/album/3YOAvLdHA3542tlY3VwUtA"
+      },
+      "artists": [
+        {
+          "name": "Martin Landstr\u00f6m",
+          "url": "https://open.spotify.com/artist/4S6bYPPOxQPs9hSnUBbGBN"
+        }
+      ],
+      "duration_ms": 147450,
+      "name": "A Wishful Night",
+      "url": "https://open.spotify.com/track/3jWmXtJ3wsEeT7irjvhSWD"
     },
     {
       "added_at": "2026-12-18 09:07:10",

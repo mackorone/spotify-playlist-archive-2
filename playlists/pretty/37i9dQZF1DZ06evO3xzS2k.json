@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 3187,
+  "num_followers": 3188,
   "original_name": "This Is Nothing",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAADKbozGepZlpWP4UwzeVnrc",
+  "snapshot_id": "ayXJAAAAAADUCSZd88X6oZ3eSwuKjEAz",
   "tracks": [
     {
       "added_at": null,
@@ -216,9 +216,9 @@
           "url": "https://open.spotify.com/artist/60mqEPQp1eNjuwt1Z4yL4J"
         }
       ],
-      "duration_ms": 227733,
-      "name": "toothless coal",
-      "url": "https://open.spotify.com/track/1ckFnaRw0D1yG4ZECJCyUM"
+      "duration_ms": 219653,
+      "name": "never come never morning",
+      "url": "https://open.spotify.com/track/1Ooknnmn9MT0ssFoeDDSY0"
     },
     {
       "added_at": null,
@@ -280,9 +280,9 @@
           "url": "https://open.spotify.com/artist/60mqEPQp1eNjuwt1Z4yL4J"
         }
       ],
-      "duration_ms": 219653,
-      "name": "never come never morning",
-      "url": "https://open.spotify.com/track/1Ooknnmn9MT0ssFoeDDSY0"
+      "duration_ms": 227733,
+      "name": "toothless coal",
+      "url": "https://open.spotify.com/track/1ckFnaRw0D1yG4ZECJCyUM"
     },
     {
       "added_at": null,

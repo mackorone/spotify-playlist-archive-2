@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6PYajiT4pAf.md) - [plain]
 
 > Juseph, Cyril Kamer, Dani Martín, Mala Rodríguez, Vicco y más novedades de la semana.
 
-[Spotify](https://open.spotify.com/user/spotify) - 421,055 likes - 80 songs - 3 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 421,045 likes - 80 songs - 3 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

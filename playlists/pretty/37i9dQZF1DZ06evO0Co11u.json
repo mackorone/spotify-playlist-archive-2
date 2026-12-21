@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 199487,
+  "num_followers": 199496,
   "original_name": "This Is Louis Armstrong",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAACybshZa03Y87pC1BLIcWim",
+  "snapshot_id": "ayXJAAAAAAAZZqzdmei9XouqoM1m7I8x",
   "tracks": [
     {
       "added_at": null,
@@ -911,26 +911,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Satchmo In Style (Expanded Edition)",
-        "url": "https://open.spotify.com/album/39pZKbuS93KkNXwLsYCmQ7"
-      },
-      "artists": [
-        {
-          "name": "Louis Armstrong",
-          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
-        },
-        {
-          "name": "Gordon Jenkins & His Orchestra",
-          "url": "https://open.spotify.com/artist/2zxOdG2ascAD3oLdP03mYU"
-        }
-      ],
-      "duration_ms": 156333,
-      "name": "Spooks",
-      "url": "https://open.spotify.com/track/5WJ0I8oaf1XYrxwVr0Fp7j"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Best Of The Decca Years Volume One: The Singer",
         "url": "https://open.spotify.com/album/1z3T9KhIbOb7k2sBVCsn6p"
       },
@@ -947,6 +927,26 @@
       "duration_ms": 150160,
       "name": "Gone Fishin' - Single Version",
       "url": "https://open.spotify.com/track/3IDuZQtbMDYu7icCo98D4t"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Bing & Satchmo",
+        "url": "https://open.spotify.com/album/5QqqOp93onGPoxXQyszq6L"
+      },
+      "artists": [
+        {
+          "name": "Bing Crosby",
+          "url": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
+        },
+        {
+          "name": "Louis Armstrong",
+          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        }
+      ],
+      "duration_ms": 313040,
+      "name": "Sugar (That Sugar Baby O' Mine)",
+      "url": "https://open.spotify.com/track/0GS9KVmvaknZf8WhW9uq2U"
     }
   ],
   "unique_name": "This Is Louis Armstrong",

@@ -2,9 +2,9 @@
 
 ### [Pop Girlies](https://open.spotify.com/playlist/37i9dQZF1DX5mnuNDnqL7Z)
 
-> Who run the world? Cover: JADE, Lara Raj of KATSEYE
+> Who run the world? Cover: Lucy Blue
 
-495 songs - 1 day 1 hr 57 min
+498 songs - 1 day 2 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -90,7 +90,7 @@
 | [clementine](https://open.spotify.com/track/720NjMRiTI3YMHUeKQzSZc) | [GAYLE](https://open.spotify.com/artist/2VSHKHBTiXWplO8lxcnUC9) | [Observing Chaos](https://open.spotify.com/album/2PDL5zrh8O9xF8ukEfltam) | 2:44 | 2026-09-21 | 2026-10-19 |
 | [Clementine](https://open.spotify.com/track/0XVTFq4y1XmpGThOAHKEc8) | [Ruby Rose Turner](https://open.spotify.com/artist/6F8yrN99JnFHqSF9CZcj2V) | [Clementine](https://open.spotify.com/album/6LSKAWq0LXaEFczkqRRe6q) | 2:34 | 2026-10-05 | 2026-12-11 |
 | [CLICK](https://open.spotify.com/track/1zyNO73bPNPC6KBi3raNmZ) | [JISOO](https://open.spotify.com/artist/6UZ0ba50XreR4TM8u322gs) | [CLICK](https://open.spotify.com/album/6wj16ihEX2pPqKzbtCZ0N3) | 2:39 | 2026-09-07 | 2026-11-16 |
-| [Click](https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD) | [yeule](https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X) | [a+e](https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT) | 3:05 | 2026-12-14 |  |
+| [Click](https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD) | [yeule](https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X) | [a+e](https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT) | 3:05 | 2026-12-14 | 2026-12-21 |
 | [Click Clack Symphony\. \(feat\. Hans Zimmer\)](https://open.spotify.com/track/5PspYmmQ8nKESNTcBY2LlX) | [RAYE](https://open.spotify.com/artist/5KKpBU5eC2tJDzf0wmlRp2), [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Click Clack Symphony\. \(feat\. Hans Zimmer\)](https://open.spotify.com/album/16dAl7WPULgJnqi536jTjh) | 5:01 | 2026-03-23 | 2026-11-02 |
 | [Clickbait](https://open.spotify.com/track/6g6gSXFVocKGvW2dTVDp2X) | [Leigh\-Anne](https://open.spotify.com/artist/79QUtAVxGAAoiWNlqBz9iy) | [Clickbait](https://open.spotify.com/album/7iJLeFiumAc8c1sp0kg8QI) | 3:07 | 2026-10-19 |  |
 | [Close To You](https://open.spotify.com/track/2bl81llf715VEEbAx03yvB) | [Gracie Abrams](https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5) | [The Secret of Us](https://open.spotify.com/album/56bdWeO40o3WfAD2Lja4dl) | 3:45 | 2026-03-16 | 2026-03-23 |
@@ -110,6 +110,7 @@
 | [Danceteria](https://open.spotify.com/track/3a49TEtsbeAgzZAQH9WiDZ) | [Madonna](https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW) | [CONFESSIONS II](https://open.spotify.com/album/1CWY6mfnuLlF4BKRLFcUDQ) | 3:55 | 2026-07-06 | 2026-09-08 |
 | [Danceteria Afterhours](https://open.spotify.com/track/3j7BhP71ROCpc9R3w9P9UE) | [Madonna](https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW), [Charli xcx](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5) | [Danceteria Afterhours](https://open.spotify.com/album/7jX2nfe1lBHd4BsOLwuzh9) | 3:50 | 2026-09-28 |  |
 | [Dancing](https://open.spotify.com/track/4rcF5dwIHEVOgQQhva1OOI) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [What Are The Odds](https://open.spotify.com/album/53Rf76kJAhJNtyrxLgKTRa) | 2:41 | 2026-08-25 | 2026-09-28 |
+| [Darling There's Another Me](https://open.spotify.com/track/5oFha7qrlyy6QEV1c77VLG) | [Natalie Imbruglia](https://open.spotify.com/artist/0dlOr0VIysztGWvU1dpjmP) | [Algorithm \(Deluxe\)](https://open.spotify.com/album/3aNvkltAeSZwj1ohmGyg1V) | 3:18 | 2026-12-21 |  |
 | [Delusional](https://open.spotify.com/track/4h9sNzgP3m0gSyNGatmOa8) | [Mae Stephens](https://open.spotify.com/artist/311uEW9rt5g2NmzjGEKS2E) | [Delusional](https://open.spotify.com/album/0ypHHAUT74yYKJjdOQgqQi) | 3:16 | 2026-04-20 | 2026-06-09 |
 | [DEPENDS](https://open.spotify.com/track/23rcMbTChRPIwtCycyb3E4) | [XG](https://open.spotify.com/artist/0LOK81e9H5lr61HlGGHqwA) | [DEPENDS](https://open.spotify.com/album/1ovXAdBxEGkXoYkIEg0IG8) | 3:05 | 2026-11-10 | 2026-11-15 |
 | [Didn't I](https://open.spotify.com/track/4O4f29FbJH50Nu8jBXKtQT) | [Ruth B.](https://open.spotify.com/artist/2WzaAvm2bBCf4pEhyuDgCY) | [Didn't I](https://open.spotify.com/album/6MtBtFiKOgpwO5RaCBClhs) | 3:19 | 2026-06-23 | 2026-08-18 |
@@ -181,7 +182,7 @@
 | [Happy Now](https://open.spotify.com/track/0XRf5KvljGef9eVvuT14yx) | [Lykke Li](https://open.spotify.com/artist/6oBm8HB0yfrIc9IHbxs6in) | [Happy Now](https://open.spotify.com/album/2QTQJB2vF5vtpHoWgzQwQP) | 2:42 | 2026-05-18 | 2026-06-25 |
 | [Hate Her Enough](https://open.spotify.com/track/0oHC9pm1PuEglAIuSByBFD) | [Katherine Li](https://open.spotify.com/artist/6C7CCNJVIGEla8AI1LuBxI) | [I Love You, or Whatever](https://open.spotify.com/album/5HPRb2tueCP2qFJFbRLHPc) | 2:53 | 2026-11-02 |  |
 | [hate that i made you love me](https://open.spotify.com/track/20jbSiX29FDX4oQxBXyUEi) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [hate that i made you love me](https://open.spotify.com/album/1x159B5VzbDWAGBik5cr1z) | 3:17 | 2026-06-08 |  |
-| [He Likes Boys](https://open.spotify.com/track/2x6WrmlKty6mFRHSVj8Xi5) | [Chloe Qisha](https://open.spotify.com/artist/1WNmfSqydnt1FDJKg3l6lw) | [He Likes Boys](https://open.spotify.com/album/1l1BqdPBkhjUXr69FPefgH) | 3:34 | 2026-11-02 |  |
+| [He Likes Boys](https://open.spotify.com/track/2x6WrmlKty6mFRHSVj8Xi5) | [Chloe Qisha](https://open.spotify.com/artist/1WNmfSqydnt1FDJKg3l6lw) | [He Likes Boys](https://open.spotify.com/album/1l1BqdPBkhjUXr69FPefgH) | 3:34 | 2026-11-02 | 2026-12-21 |
 | [Head First](https://open.spotify.com/track/1yYCpm0ptEcHV8OwAAs4Nj) | [JESSIA](https://open.spotify.com/artist/6DdbeAeBlrYj8bNToZv4TY) | [Head First](https://open.spotify.com/album/4ySsGKZAPMYkHl0PGYqLvM) | 3:19 | 2026-11-10 |  |
 | [Heartbeat](https://open.spotify.com/track/6TNPOjND8T6bUhhve9Iknk) | [Perrie](https://open.spotify.com/artist/0o18Cfq9RAxRqi5W4JOEPe) | [Perrie \(Fan Edition\)](https://open.spotify.com/album/3VYER2TreguhiDUlXnTkli) | 3:06 | 2026-09-01 | 2026-10-05 |
 | [HEAVEN](https://open.spotify.com/track/6uhCnqc4Tncn1vqkuGubPO) | [JENNIE](https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M) | [Fallen Angel](https://open.spotify.com/album/2k3ICqEXZR7jmZESOqXxWx) | 3:06 | 2026-09-01 |  |
@@ -233,7 +234,7 @@
 | [Illegal](https://open.spotify.com/track/1WmBVbFmLt0w6zPP37TeCG) | [PinkPantheress](https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t) | [Fancy That](https://open.spotify.com/album/3o81FH5FTYVtoBQOZr3T7y) | 2:29 | 2026-03-16 | 2026-03-23 |
 | [iloveitiloveitiloveit](https://open.spotify.com/track/5IMpnpD0tQVcqWlVIgtAtV) | [Bella Kay](https://open.spotify.com/artist/4Z8MrrKMBHMPa8d04Ivur8) | [iloveitiloveitiloveit](https://open.spotify.com/album/6XxrC3tz3EuqoW5RMbYzaF) | 3:03 | 2026-03-23 | 2026-11-02 |
 | [ILOVEYOU](https://open.spotify.com/track/7e2I9fP4d80xDYOpMjb3Av) | [Elle Coves](https://open.spotify.com/artist/3Hey7RF0bxnjPP8IEXmPRa) | [Nobody Wants This: Season 3 \(Soundtrack from the Netflix Series\)](https://open.spotify.com/album/3NxKJiRAZkeZTJ6JvcHK0b) | 2:38 | 2026-11-02 | 2026-12-14 |
-| [IMITATE](https://open.spotify.com/track/42GoMVuTK8BXAMpJXDxg9d) | [PEGGY](https://open.spotify.com/artist/1E6ADXoD9nUhFEwKgwjEdh) | [IMITATE](https://open.spotify.com/album/4Q2vZIVKADXCKegHeyDCAC) | 3:09 | 2026-11-02 |  |
+| [IMITATE](https://open.spotify.com/track/42GoMVuTK8BXAMpJXDxg9d) | [PEGGY](https://open.spotify.com/artist/1E6ADXoD9nUhFEwKgwjEdh) | [IMITATE](https://open.spotify.com/album/4Q2vZIVKADXCKegHeyDCAC) | 3:09 | 2026-11-02 | 2026-12-21 |
 | [In & Out](https://open.spotify.com/track/6KLLoGHAIYPfNYfRo4U1Ql) | [Ravyn Lenae](https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz) | [Blue Island](https://open.spotify.com/album/7I4OxTeNnQgLalOEJZzBqG) | 3:20 | 2026-08-11 | 2026-09-22 |
 | [In My Victoria's Secret](https://open.spotify.com/track/3k5OStPX5fNfTd3ZQL8RkY) | [flowerovlove](https://open.spotify.com/artist/1JspXUvEv3D9ddMeLNqYWj) | [In My Victoria's Secret](https://open.spotify.com/album/6tUTuceOlc0o9osQphRnzF) | 2:40 | 2026-07-20 | 2026-09-08 |
 | [In The Name Of Healing \- from the Prime Original Movie ‘Your Fault: London’](https://open.spotify.com/track/6nnt4dluOfRFlrZawFHTbc) | [Griff](https://open.spotify.com/artist/5RJFJWYgtgWktosLrUDzff) | [In The Name Of Healing \(from the Prime Original Movie ‘Your Fault: London’\)](https://open.spotify.com/album/1T0yBHa2eKYVtAXMu7UxCn) | 2:37 | 2026-06-25 | 2026-07-20 |
@@ -319,6 +320,7 @@
 | [My Big Secret](https://open.spotify.com/track/4XOiu5FCyjz7TIjeJ9qKle) | [Britney Spears](https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4) | [Britney \(25th Anniversary Edition\)](https://open.spotify.com/album/5OO1ICgEF6ZaVjLwXgtpIx) | 4:31 | 2026-11-10 |  |
 | [My Boy](https://open.spotify.com/track/3iecnkddipTVKwQdxz41FW) | [Bella Poarch](https://open.spotify.com/artist/26cMerAxjx9GedFt0lMDjm) | [My Boy](https://open.spotify.com/album/4bLThdUFHWgOgT0mjzp4Bz) | 2:29 | 2026-06-29 | 2026-08-26 |
 | [My First Time](https://open.spotify.com/track/41eSXYnHiAkD7PKCprJDsa) | [Sydney Rose](https://open.spotify.com/artist/5vx4pDmiFDyKMhuOIgpiRv) | [My First Time](https://open.spotify.com/album/7CjKtY2iqbhFHpfE993MxP) | 3:42 | 2026-09-28 | 2026-11-02 |
+| [My mess](https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2) | [Lucy Blue](https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo) | [My mess](https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj) | 2:56 | 2026-12-21 |  |
 | [My Regards](https://open.spotify.com/track/52CDVCBt7tQI29r9ovQOJt) | [Maisie Peters](https://open.spotify.com/artist/2RVvqRBon9NgaGXKfywDSs) | [My Regards](https://open.spotify.com/album/5j242B2iACKvvgwUFs60t2) | 3:11 | 2026-03-16 | 2026-05-19 |
 | [nan peng you](https://open.spotify.com/track/3K7wEeOTaJR5IS2LuDzvuY) | [Helena Gao](https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h) | [gao dan dan](https://open.spotify.com/album/79UIu9ToXdjzDmL7GqGZOJ) | 2:12 | 2026-09-14 | 2026-10-19 |
 | [Need For Speed](https://open.spotify.com/track/1b104gnwd0zxCIhZPNLyf8) | [Kim Petras](https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J) | [Need For Speed](https://open.spotify.com/album/6SBOaYOprgqWNIMA5vN22n) | 3:15 | 2026-04-27 | 2026-06-09 |
@@ -501,6 +503,7 @@
 | [Yellow Top](https://open.spotify.com/track/57MNWjHcvTGTliv298LfS5) | [Icona Pop](https://open.spotify.com/artist/1VBflYyxBhnDc9uVib98rw) | [Yellow Top](https://open.spotify.com/album/6bni6exoOWeXnaytmn8z9S) | 2:41 | 2026-06-29 | 2026-08-18 |
 | [young & dumb](https://open.spotify.com/track/3LAsfRkeWzKUmVQT1wElPr) | [GIRLSET](https://open.spotify.com/artist/3D2TVeexyIXOtc8F4qEZ6P) | [young & dumb](https://open.spotify.com/album/4NYe4gTTihWZ0jBTKJkg37) | 2:50 | 2026-11-16 |  |
 | [Younger You \- From the "Hannah Montana 20th Anniversary Special"](https://open.spotify.com/track/4kK5moArviedZ9LcKIDu1Z) | [Miley Cyrus](https://open.spotify.com/artist/5YGY8feqx7naU7z4HrwZM6) | [Younger You \(From the "Hannah Montana 20th Anniversary Special"\)](https://open.spotify.com/album/3tlEOoxO3h3mkLyLgftdz6) | 2:47 | 2026-03-30 | 2026-08-12 |
+| [Your Eyes \- From “Until Dawn 2”](https://open.spotify.com/track/3j3r3T3oATnGVgHPgI0TgV) | [Ella Boh](https://open.spotify.com/artist/3UWNE3idxa2v2TMzrBRX11) | [Your Eyes \- From “Until Dawn 2”](https://open.spotify.com/album/2aZfGN9rJBQJzXkxIzjjH2) | 3:36 | 2026-12-21 |  |
 | [your time](https://open.spotify.com/track/75yQOshwRa0DiiCOylVwnV) | [Gabriela Bee](https://open.spotify.com/artist/4z0EquFxDCtiHuPGiWDCq1) | [your time](https://open.spotify.com/album/0spRhGlADdVIuQZc2y2IqJ) | 3:09 | 2026-03-16 | 2026-04-28 |
 | [Çike Çike](https://open.spotify.com/track/5sSX7WUAGL1TUSWnGgnTA8) | [Bebe Rexha](https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb) | [Çike Çike](https://open.spotify.com/album/0cbMbvL8IPDDG4hHlOsXgk) | 2:19 | 2026-03-16 | 2026-04-07 |
 

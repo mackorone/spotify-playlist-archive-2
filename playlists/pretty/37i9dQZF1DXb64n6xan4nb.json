@@ -1,6 +1,6 @@
 {
   "description": "Enjoy the popular Korean Cyworld bgm that embroidered the 2000s and 2010s. (\ud55c \uc2dc\uc808 \uac10\uc131\uc744 \ub300\ud45c\ud588\ub358 \uc2f8\uc774\uc6d4\ub4dc BGM\uc744 \uac10\uc0c1\ud574\ubcf4\uc138\uc694.)",
-  "num_followers": 41833,
+  "num_followers": 41835,
   "original_name": "CYWORLD BGM (\uc2f8\uc774\uc6d4\ub4dc BGM)",
   "owner": {
     "name": "Spotify",
@@ -451,6 +451,22 @@
     {
       "added_at": "2022-06-13 13:22:46",
       "album": {
+        "name": "Espresso",
+        "url": "https://open.spotify.com/album/746nbyp8GqmfObP8o4CEZb"
+      },
+      "artists": [
+        {
+          "name": "DELISPICE",
+          "url": "https://open.spotify.com/artist/3zH8Xu8C1GnnmfpBqzdLPf"
+        }
+      ],
+      "duration_ms": 323531,
+      "name": "\uace0\ubc31",
+      "url": "https://open.spotify.com/track/20tWEsVsKU6FfzXGt4IOuV"
+    },
+    {
+      "added_at": "2022-06-13 13:22:46",
+      "album": {
         "name": "Princess Hours (Original Television Soundtrack)",
         "url": "https://open.spotify.com/album/0VyUBfpNgMgI3DBQgp4Ogu"
       },
@@ -467,22 +483,6 @@
       "duration_ms": 275342,
       "name": "Perhaps Love",
       "url": "https://open.spotify.com/track/73lwJ5P3ehRiqimOgWiwOE"
-    },
-    {
-      "added_at": "2022-06-13 13:22:46",
-      "album": {
-        "name": "Espresso",
-        "url": "https://open.spotify.com/album/746nbyp8GqmfObP8o4CEZb"
-      },
-      "artists": [
-        {
-          "name": "DELISPICE",
-          "url": "https://open.spotify.com/artist/3zH8Xu8C1GnnmfpBqzdLPf"
-        }
-      ],
-      "duration_ms": 323531,
-      "name": "\uace0\ubc31",
-      "url": "https://open.spotify.com/track/20tWEsVsKU6FfzXGt4IOuV"
     },
     {
       "added_at": "2022-06-13 13:22:46",
@@ -555,22 +555,6 @@
     {
       "added_at": "2022-06-13 13:22:46",
       "album": {
-        "name": "Morning Of Buzz",
-        "url": "https://open.spotify.com/album/0ZEhWeY6nR0uGZddxRpLGX"
-      },
-      "artists": [
-        {
-          "name": "BUZZ",
-          "url": "https://open.spotify.com/artist/4SdXXEHKFa5NSoh10QxeN2"
-        }
-      ],
-      "duration_ms": 259799,
-      "name": "Monologue",
-      "url": "https://open.spotify.com/track/0ay8fHEeIE1n4Mt6qKaTyt"
-    },
-    {
-      "added_at": "2022-06-13 13:22:46",
-      "album": {
         "name": "Like The Bible",
         "url": "https://open.spotify.com/album/4eBXK4EXrxjzSaAonbyRSe"
       },
@@ -583,6 +567,22 @@
       "duration_ms": 299426,
       "name": "\uccb4\ub150",
       "url": "https://open.spotify.com/track/2GQNIuqbHbsSJPjvp91AJg"
+    },
+    {
+      "added_at": "2022-06-13 13:22:46",
+      "album": {
+        "name": "Morning Of Buzz",
+        "url": "https://open.spotify.com/album/0ZEhWeY6nR0uGZddxRpLGX"
+      },
+      "artists": [
+        {
+          "name": "BUZZ",
+          "url": "https://open.spotify.com/artist/4SdXXEHKFa5NSoh10QxeN2"
+        }
+      ],
+      "duration_ms": 259799,
+      "name": "Monologue",
+      "url": "https://open.spotify.com/track/0ay8fHEeIE1n4Mt6qKaTyt"
     },
     {
       "added_at": "2022-06-13 13:22:46",
@@ -751,18 +751,18 @@
     {
       "added_at": "2022-06-13 13:22:46",
       "album": {
-        "name": "Third Eye",
-        "url": "https://open.spotify.com/album/4ANwiBBR2ZV7UI5jolOBzz"
+        "name": "Op. 4",
+        "url": "https://open.spotify.com/album/54OnWD6Ei0QGcjwsDBkS8F"
       },
       "artists": [
         {
-          "name": "cherryfilter",
-          "url": "https://open.spotify.com/artist/3uk3Jz2yT37niCo3c5GMf2"
+          "name": "Lena Park",
+          "url": "https://open.spotify.com/artist/7MNyflLAWpaH0EPw1fdORD"
         }
       ],
-      "duration_ms": 245866,
-      "name": "flying duck",
-      "url": "https://open.spotify.com/track/00ddDV60MFTJkWSGC7IGIv"
+      "duration_ms": 337066,
+      "name": "In dreams",
+      "url": "https://open.spotify.com/track/1hNYiYh10zoFl4L6RrLDHq"
     },
     {
       "added_at": "2022-06-13 13:22:46",
@@ -783,18 +783,18 @@
     {
       "added_at": "2022-06-13 13:22:46",
       "album": {
-        "name": "Op. 4",
-        "url": "https://open.spotify.com/album/54OnWD6Ei0QGcjwsDBkS8F"
+        "name": "Third Eye",
+        "url": "https://open.spotify.com/album/4ANwiBBR2ZV7UI5jolOBzz"
       },
       "artists": [
         {
-          "name": "Lena Park",
-          "url": "https://open.spotify.com/artist/7MNyflLAWpaH0EPw1fdORD"
+          "name": "cherryfilter",
+          "url": "https://open.spotify.com/artist/3uk3Jz2yT37niCo3c5GMf2"
         }
       ],
-      "duration_ms": 337066,
-      "name": "In dreams",
-      "url": "https://open.spotify.com/track/1hNYiYh10zoFl4L6RrLDHq"
+      "duration_ms": 245866,
+      "name": "flying duck",
+      "url": "https://open.spotify.com/track/00ddDV60MFTJkWSGC7IGIv"
     },
     {
       "added_at": "2022-06-13 13:22:46",
@@ -899,22 +899,6 @@
     {
       "added_at": "2022-06-13 13:22:46",
       "album": {
-        "name": "Lovers in Paris (Original Television Soundtrack)",
-        "url": "https://open.spotify.com/album/0e2VSNZvj1vIOmthsh7Qii"
-      },
-      "artists": [
-        {
-          "name": "Jo Sung Mo",
-          "url": "https://open.spotify.com/artist/52IPniXhQmDTYa5xQnoA2K"
-        }
-      ],
-      "duration_ms": 249352,
-      "name": "\ub108\uc758 \uacc1\uc73c\ub85c",
-      "url": "https://open.spotify.com/track/72cdYcriYaCOBzxTu42YfH"
-    },
-    {
-      "added_at": "2022-06-13 13:22:46",
-      "album": {
         "name": "Re - Feel",
         "url": "https://open.spotify.com/album/027uEuNqUt0SUZ5GKfiW3w"
       },
@@ -927,6 +911,22 @@
       "duration_ms": 245159,
       "name": "I drink again",
       "url": "https://open.spotify.com/track/68SpcwzDfyFYaM6dMSEtRk"
+    },
+    {
+      "added_at": "2022-06-13 13:22:46",
+      "album": {
+        "name": "Lovers in Paris (Original Television Soundtrack)",
+        "url": "https://open.spotify.com/album/0e2VSNZvj1vIOmthsh7Qii"
+      },
+      "artists": [
+        {
+          "name": "Jo Sung Mo",
+          "url": "https://open.spotify.com/artist/52IPniXhQmDTYa5xQnoA2K"
+        }
+      ],
+      "duration_ms": 249352,
+      "name": "\ub108\uc758 \uacc1\uc73c\ub85c",
+      "url": "https://open.spotify.com/track/72cdYcriYaCOBzxTu42YfH"
     },
     {
       "added_at": "2022-06-13 13:22:46",
@@ -1419,6 +1419,22 @@
     {
       "added_at": "2022-06-13 13:22:46",
       "album": {
+        "name": "I Have A Dream",
+        "url": "https://open.spotify.com/album/3YtezvI7xfOPQvweV49HBY"
+      },
+      "artists": [
+        {
+          "name": "Rich",
+          "url": "https://open.spotify.com/artist/7u7IoxAp30boHFfPpcy6VG"
+        }
+      ],
+      "duration_ms": 251428,
+      "name": "\uc0ac\ub791\ud574, \uc774 \ub9d0 \ubc16\uc5d4...",
+      "url": "https://open.spotify.com/track/55Gh7kOThfeDEiO3MTvXOD"
+    },
+    {
+      "added_at": "2022-06-13 13:22:46",
+      "album": {
         "name": "\ud22c\uc720 \ud504\ub85c\uc81d\ud2b8 - \uc288\uac00\ub9e8 Pt.5",
         "url": "https://open.spotify.com/album/3O0r88fVgzaZ6YDhDiSypI"
       },
@@ -1447,22 +1463,6 @@
       "duration_ms": 235773,
       "name": "Brown City",
       "url": "https://open.spotify.com/track/5yMUXmoOqQbXPlj5C2Q3Au"
-    },
-    {
-      "added_at": "2022-06-13 13:22:46",
-      "album": {
-        "name": "I Have A Dream",
-        "url": "https://open.spotify.com/album/3YtezvI7xfOPQvweV49HBY"
-      },
-      "artists": [
-        {
-          "name": "Rich",
-          "url": "https://open.spotify.com/artist/7u7IoxAp30boHFfPpcy6VG"
-        }
-      ],
-      "duration_ms": 251428,
-      "name": "\uc0ac\ub791\ud574, \uc774 \ub9d0 \ubc16\uc5d4...",
-      "url": "https://open.spotify.com/track/55Gh7kOThfeDEiO3MTvXOD"
     },
     {
       "added_at": "2022-06-13 13:22:46",

@@ -21,7 +21,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbNHwMxAkvmF8.md) - [plain]
 | 11 | [SOHA NE FÉLJ](https://open.spotify.com/track/6KRBZkYk0Fs9z3laJTu7pu) | [Moriones](https://open.spotify.com/artist/5Y82XghASZwxaZGe7tJVUJ) | [SOHA NE FÉLJ](https://open.spotify.com/album/0mJmJObPfIwLFII0ufOtHu) | 3:32 |
 | 12 | [Kiskece](https://open.spotify.com/track/0nbfu1zUY9CrSOIA5UNjOe) | [DESH](https://open.spotify.com/artist/4dqqy9z09htrVsRiJpoQmw), [Young Fly](https://open.spotify.com/artist/0zmW213tzA7NFv6ESRso7N) | [Kiskece](https://open.spotify.com/album/6VioEsOGLZlfveutyY89Yc) | 3:02 |
 | 13 | [KABARÉ](https://open.spotify.com/track/6bPbceAs749ikEF9MmtRdu) | [Szilver](https://open.spotify.com/artist/4XsRVYfQgld2414XL85ApN), [Bruno X Spacc](https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv) | [KABARÉ](https://open.spotify.com/album/6aN42QXkHdrpE5iIhxBnG6) | 2:07 |
-| 14 | [Underneath the Tree](https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6) | 3:49 |
+| 14 | [Underneath the Tree](https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ) | 3:49 |
 | 15 | [Santa Tell Me](https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [Santa Tell Me](https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97) | 3:24 |
 | 16 | [Let It Snow! Let It Snow! Let It Snow!](https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9) | [A Winter Romance](https://open.spotify.com/album/5I48ENiZiaZZSOpec6PdS5) | 1:57 |
 | 17 | [PRNSTR](https://open.spotify.com/track/2W4kPpKMD433pAW7rs4Bwu) | [KKevin](https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5), [Bruno X Spacc](https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv), [VINI](https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV) | [PRNSTR](https://open.spotify.com/album/6mVHjJjZzgeoU738rjGayb) | 2:18 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbNHwMxAkvmF8.md) - [plain]
 | 49 | [The Christmas Song \(Merry Christmas To You\) \- Remastered 1999](https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw) | [Nat King Cole](https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7) | [Christmas Hits](https://open.spotify.com/album/0XJZ6V6mCjennH5mOjbk8T) | 3:12 |
 | 50 | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO) | [Darlene Love](https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu) | [Darlene Love Feat\. Winter Wonderland](https://open.spotify.com/album/4swIribbYPrL6aUa5PR3bo) | 2:46 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

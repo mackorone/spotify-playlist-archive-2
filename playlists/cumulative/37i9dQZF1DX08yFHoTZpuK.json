@@ -933,6 +933,28 @@
     },
     {
       "album": {
+        "name": "KICK IT OUT -Risa Taniguchi remix",
+        "url": "https://open.spotify.com/album/2u9bMrmqtJcYmEyG3PRqdW"
+      },
+      "artists": [
+        {
+          "name": "BOOM BOOM SATELLITES",
+          "url": "https://open.spotify.com/artist/0vCGPbugjEi38T41ZHny1o"
+        },
+        {
+          "name": "Risa Taniguchi",
+          "url": "https://open.spotify.com/artist/44HyyC4bGo2Z30zoaaeTxy"
+        }
+      ],
+      "date_added": "2026-11-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 343311,
+      "name": "KICK IT OUT -Risa Taniguchi remix",
+      "url": "https://open.spotify.com/track/2WSASb74LgzZBGKIoMjY2d"
+    },
+    {
+      "album": {
         "name": "KURU KURU HARAJUKU",
         "url": "https://open.spotify.com/album/72Rq4jmmzkQ4db2CgliNvP"
       },
@@ -1388,7 +1410,7 @@
       ],
       "date_added": "2025-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 175200,
       "name": "RESONATE",
       "url": "https://open.spotify.com/track/1mdRxbIa2bhGhx62PWxHK5"

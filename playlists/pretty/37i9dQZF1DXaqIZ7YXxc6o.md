@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaqIZ7YXxc6o.md) - [plain]
 
 > Your weekly dose of new dance\. Cover: Swimming Paul
 
-[Spotify](https://open.spotify.com/user/spotify) - 148,839 likes - 100 songs - 5 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 148,834 likes - 100 songs - 5 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaqIZ7YXxc6o.md) - [plain]
 | 36 | [Work](https://open.spotify.com/track/2xqgaeYZDr1XladyUXgPe6) | [MAXI MERAKI](https://open.spotify.com/artist/7xGBxYsje4pkBngv1dcLmm), [Greggio](https://open.spotify.com/artist/5q0CEw8Nj1l5fR83EHRLR3) | [Work](https://open.spotify.com/album/7m33Lsz8kj3aAdXxnVQ8Nf) | 3:26 |
 | 37 | [Hold On To Me, Pt\. 2](https://open.spotify.com/track/3Mk2FUYZiMSCINNmDQkiuN) | [Open Till L8](https://open.spotify.com/artist/6niasBrBbbzrUe7iWT6swJ), [Jay Sean](https://open.spotify.com/artist/4pADjHPWyrlAF0FA7joK2H) | [Hold On To Me, Pt\. 2](https://open.spotify.com/album/1qTgFDMsGG8FHQL55LXDur) | 2:46 |
 | 38 | [U Remind Me](https://open.spotify.com/track/323rc1juJoGNPjxvG860j4) | [Joel Corry](https://open.spotify.com/artist/6DgP9otnZw5z6daOntINxp) | [U Remind Me](https://open.spotify.com/album/0T8h5A7txPM4rybKV0I9vJ) | 2:31 |
-| 39 | [ICY \(TAKE IT OFF\) \- + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) \[+ Blusher\]](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
+| 39 | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
 | 40 | [Lost \(In All The Lights\)](https://open.spotify.com/track/7ePlnZqXWbaryOgABGbhrv) | [Cassian](https://open.spotify.com/artist/1ChtRJ3f4rbv4vtz87i6CD) | [Lost \(In All The Lights\)](https://open.spotify.com/album/354PlL7RC6QKmolEblejz6) | 3:16 |
 | 41 | [Thrills \- Walker & Royce Remix](https://open.spotify.com/track/1FcojHH4xDgKSIs3VuGPpW) | [Peking Duk](https://open.spotify.com/artist/0UZ1nu3kcdNlCoiKRjmSSY), [Rico Nasty](https://open.spotify.com/artist/2OaHYHb2XcFPvqL3VsyPzU), [Walker & Royce](https://open.spotify.com/artist/1lAwVq9MxNJkB0dEY6xNoV) | [Thrills \(Walker & Royce Remix\)](https://open.spotify.com/album/1KCoqq0gbnPiYSw2l3QN9M) | 3:38 |
 | 42 | [Dancin in the Street](https://open.spotify.com/track/2rH21QlKAXJAEFGpBMz5TI) | [Little Fritter](https://open.spotify.com/artist/4SV6cezgr2EYpAUV7j8ABo) | [In My Bones](https://open.spotify.com/album/1VOh66GT7AeHyPJZbEV8yW) | 4:45 |

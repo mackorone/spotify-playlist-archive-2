@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLZ52XmnySJg.md) - [plain]
 
 > Your daily update of the most played tracks right now \- India.
 
-[Spotify](https://open.spotify.com/user/spotify) - 642,481 likes - 50 songs - 3 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 642,487 likes - 50 songs - 3 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLZ52XmnySJg.md) - [plain]
 | 31 | [Jo Tum Mere Ho](https://open.spotify.com/track/0eCajpR75pDW0r64U6hP2x) | [Anuv Jain](https://open.spotify.com/artist/4gdMJYnopf2nEUcanAwstx) | [Jo Tum Mere Ho](https://open.spotify.com/album/0upenH0uUT36nBbVM5mQhW) | 4:11 |
 | 32 | [Sahiba](https://open.spotify.com/track/0eLtIxPRNJfsmehITZ1qaJ) | [Aditya Rikhari](https://open.spotify.com/artist/3ozYqVCLohfpXIhalkhM8D) | [Sahiba](https://open.spotify.com/album/250nGZusEhq33ZIZYJ7eVb) | 3:10 |
 | 33 | [I Met Her Again](https://open.spotify.com/track/0iAV4HUaAXBZ4U1EBNVM94) | [Maan Panu](https://open.spotify.com/artist/3lRhKw5gfTNnpnPFFE7TfQ), [tav](https://open.spotify.com/artist/0vBZXvMTqOaXp3oKnrpvoy) | [I Met Her Again](https://open.spotify.com/album/4Vkrye5i3q1Hd5Tb7dfDBy) | 3:36 |
-| 34 | [Sohnea](https://open.spotify.com/track/1oWUmMsn0znMYoXfRPCy3A) | [Miss Pooja](https://open.spotify.com/artist/0DyXyd0D6fMUsuD6yONANx), [Millind Gaba](https://open.spotify.com/artist/7hVmdlsJp0E2WQIvVl8ngN) | [Sohnea](https://open.spotify.com/album/6G2LjFuKokzsNpJ85Zri61) | 4:29 |
+| 34 | [Sohnea](https://open.spotify.com/track/7xt1AuUbQBZC4yvxxm4nAI) | [Miss Pooja](https://open.spotify.com/artist/0DyXyd0D6fMUsuD6yONANx), [Millind Gaba](https://open.spotify.com/artist/7hVmdlsJp0E2WQIvVl8ngN) | [Sohnea](https://open.spotify.com/album/6P21Kvx0Wv34un0r1mSnxO) | 4:29 |
 | 35 | [Humsafar \(From "Badrinath Ki Dulhania"\)](https://open.spotify.com/track/7aE1lfskJLMHQnzCCP1zsV) | [Akhil Sachdeva](https://open.spotify.com/artist/3TOhzLRYnkkul71yRBxIoM), [Mansheel Gujral](https://open.spotify.com/artist/7zfceKY7I04Tc0J2o7043h) | [Best Of Akhil Sachdeva](https://open.spotify.com/album/1kjmB9cfxSjPJFfqwZ9eHN) | 4:28 |
 | 36 | [Tu Thodi Der Aur Thehar Ja \- From "Half Girlfriend"](https://open.spotify.com/track/26hGKGgAh7pQtBrgHSeC9A) | [Shreya Ghoshal](https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy), [Farhan Saeed](https://open.spotify.com/artist/1W67L8OH9z7C3b9YJJbVYq), [Kumaar](https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk) | [Shreya Ghoshal Favourites](https://open.spotify.com/album/3qY4hZx0wHoa9dwLi5m9Nf) | 4:56 |
 | 37 | [Chahun Main Ya Naa \(From "Aashiqui 2"\)](https://open.spotify.com/track/7Imk0IG6S5GA5iYWkjmMW5) | [Palak Muchhal](https://open.spotify.com/artist/3yMmYEklQ7gLOZXEFNd3xr), [Arijit Singh](https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw) | [Best Of Palak Muchhal](https://open.spotify.com/album/4dYNdtPc5EUSmKtyZ9x0l0) | 5:04 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLZ52XmnySJg.md) - [plain]
 | 49 | [Tu Mil Jaaye \(From "KING"\)](https://open.spotify.com/track/2g20aO38HBLIpg6NbCrjE3) | [Sachin\-Jigar](https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO), [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V), [Arijit Singh](https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw), [Kumaar](https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk), [Madhubanti Bagchi](https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h) | [Tu Mil Jaaye \(From "KING"\)](https://open.spotify.com/album/2tZVL9wbyu3UXw9ctZ36X1) | 5:15 |
 | 50 | [Putaapu Gang](https://open.spotify.com/track/55ePB3CmrchPFWCZKWZvhW) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O), [Thamizh Aadhavan](https://open.spotify.com/artist/2naoxh21roEyvOd7NWwDUb) | [Jailer 2 \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1uwOU5ZjczJJozQkhzrGJr) | 2:40 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

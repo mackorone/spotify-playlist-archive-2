@@ -1,6 +1,6 @@
 {
   "description": "\u039a\u03b1\u03c4\u03b5\u03c5\u03b8\u03b5\u03af\u03b1\u03bd \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd \u03c0\u03af\u03c3\u03c4\u03b1, \u03c4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b1 \u03bb\u03b1\u03ca\u03ba\u03ac \u03c4\u03c1\u03b1\u03b3\u03bf\u03cd\u03b4\u03b9\u03b1 \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c3\u03c4\u03b9\u03b3\u03bc\u03ae. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bfr: Petros Iakovidis\n",
-  "num_followers": 46219,
+  "num_followers": 46217,
   "original_name": "Laika tou Simera",
   "owner": {
     "name": "Spotify",
@@ -487,6 +487,22 @@
     {
       "added_at": "2026-12-17 22:00:18",
       "album": {
+        "name": "Safari",
+        "url": "https://open.spotify.com/album/3HpW5sydy4XsJACERKphUg"
+      },
+      "artists": [
+        {
+          "name": "Ria Ellinidou",
+          "url": "https://open.spotify.com/artist/5xs1rri2ZKfDpkKLqreHlc"
+        }
+      ],
+      "duration_ms": 194658,
+      "name": "Safari",
+      "url": "https://open.spotify.com/track/2BH6JRPce640O4m9CcIS3f"
+    },
+    {
+      "added_at": "2026-12-17 22:00:18",
+      "album": {
         "name": "Thimizeis Kati Apo Ellada",
         "url": "https://open.spotify.com/album/0XE3PFWYxFVowo50Sm5S03"
       },
@@ -503,22 +519,6 @@
       "duration_ms": 194099,
       "name": "Thimizeis Kati Apo Ellada",
       "url": "https://open.spotify.com/track/6A9SlQ6TcZC0YeQurcjFXg"
-    },
-    {
-      "added_at": "2026-12-17 22:00:18",
-      "album": {
-        "name": "Safari",
-        "url": "https://open.spotify.com/album/3HpW5sydy4XsJACERKphUg"
-      },
-      "artists": [
-        {
-          "name": "Ria Ellinidou",
-          "url": "https://open.spotify.com/artist/5xs1rri2ZKfDpkKLqreHlc"
-        }
-      ],
-      "duration_ms": 194658,
-      "name": "Safari",
-      "url": "https://open.spotify.com/track/2BH6JRPce640O4m9CcIS3f"
     },
     {
       "added_at": "2026-12-17 22:00:18",
@@ -555,22 +555,6 @@
     {
       "added_at": "2026-12-17 22:00:18",
       "album": {
-        "name": "Anoixti Akroasi",
-        "url": "https://open.spotify.com/album/2G0oh11UtSGSqNdJJiYF8t"
-      },
-      "artists": [
-        {
-          "name": "Panos Kiamos",
-          "url": "https://open.spotify.com/artist/2EsTolBYIEICM1kx7MGluy"
-        }
-      ],
-      "duration_ms": 183157,
-      "name": "Anoixti Akroasi",
-      "url": "https://open.spotify.com/track/2l1iGk6ZV9fGQkCJW4Gxbb"
-    },
-    {
-      "added_at": "2026-12-17 22:00:18",
-      "album": {
         "name": "Apo Sinithia",
         "url": "https://open.spotify.com/album/6ZyzBzsHGwr0BWAGq1F9x8"
       },
@@ -583,6 +567,22 @@
       "duration_ms": 196000,
       "name": "Apo Sinithia",
       "url": "https://open.spotify.com/track/461CoqMaalVtGWSBrZ4YUr"
+    },
+    {
+      "added_at": "2026-12-17 22:00:18",
+      "album": {
+        "name": "Anoixti Akroasi",
+        "url": "https://open.spotify.com/album/2G0oh11UtSGSqNdJJiYF8t"
+      },
+      "artists": [
+        {
+          "name": "Panos Kiamos",
+          "url": "https://open.spotify.com/artist/2EsTolBYIEICM1kx7MGluy"
+        }
+      ],
+      "duration_ms": 183157,
+      "name": "Anoixti Akroasi",
+      "url": "https://open.spotify.com/track/2l1iGk6ZV9fGQkCJW4Gxbb"
     },
     {
       "added_at": "2026-12-17 22:00:18",
@@ -739,26 +739,6 @@
     {
       "added_at": "2026-12-17 22:00:18",
       "album": {
-        "name": "Ti Sou Hrostao",
-        "url": "https://open.spotify.com/album/4aQB3sUB56Gn52u3BJ1lel"
-      },
-      "artists": [
-        {
-          "name": "Elli Kokkinou",
-          "url": "https://open.spotify.com/artist/3dHMnH9LXTSuhfdcWfjnoc"
-        },
-        {
-          "name": "Foivos",
-          "url": "https://open.spotify.com/artist/3ppjSilJ2mCYvCq2iiU1Vn"
-        }
-      ],
-      "duration_ms": 203797,
-      "name": "Ti Sou Hrostao",
-      "url": "https://open.spotify.com/track/0oFoDNiUUSxcx0wzZsT8y2"
-    },
-    {
-      "added_at": "2026-12-17 22:00:18",
-      "album": {
         "name": "MAYA",
         "url": "https://open.spotify.com/album/4Wgt6axRoEIpHPkcGAECDt"
       },
@@ -775,6 +755,26 @@
       "duration_ms": 154117,
       "name": "MAYA",
       "url": "https://open.spotify.com/track/78B3DFc8zvcwGrC9Tf520Z"
+    },
+    {
+      "added_at": "2026-12-17 22:00:18",
+      "album": {
+        "name": "Ti Sou Hrostao",
+        "url": "https://open.spotify.com/album/4aQB3sUB56Gn52u3BJ1lel"
+      },
+      "artists": [
+        {
+          "name": "Elli Kokkinou",
+          "url": "https://open.spotify.com/artist/3dHMnH9LXTSuhfdcWfjnoc"
+        },
+        {
+          "name": "Foivos",
+          "url": "https://open.spotify.com/artist/3ppjSilJ2mCYvCq2iiU1Vn"
+        }
+      ],
+      "duration_ms": 203797,
+      "name": "Ti Sou Hrostao",
+      "url": "https://open.spotify.com/track/0oFoDNiUUSxcx0wzZsT8y2"
     },
     {
       "added_at": "2026-12-17 22:00:18",

@@ -3997,13 +3997,17 @@
     },
     {
       "album": {
-        "name": "Dois Lados",
+        "name": "Dois Lados (Remix)",
         "url": "https://open.spotify.com/album/3nnzlDZUdbp8Kdkh3NQSIR"
       },
       "artists": [
         {
           "name": "Davi Motta",
           "url": "https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5"
+        },
+        {
+          "name": "Luan Pereira",
+          "url": "https://open.spotify.com/artist/5kVgcCdPbeUwxBqWxi2Ktl"
         },
         {
           "name": "DLIMA7",
@@ -4013,8 +4017,8 @@
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 161508,
-      "name": "Dois Lados",
+      "duration_ms": 163862,
+      "name": "Dois Lados - Remix",
       "url": "https://open.spotify.com/track/2ljKrvT1QAagYrPChI87YB"
     },
     {

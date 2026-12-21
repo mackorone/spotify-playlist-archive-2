@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAAD17WbQad0xGUv/v1cRbwV8",
+  "snapshot_id": "ayXJAAAAAAApIAkXYT1hDy8/dP5ZUJ7R",
   "tracks": [
     {
       "added_at": null,
@@ -728,9 +728,9 @@
           "url": "https://open.spotify.com/artist/2kQnsbKnIiMahOetwlfcaS"
         }
       ],
-      "duration_ms": 260826,
-      "name": "Time Flies",
-      "url": "https://open.spotify.com/track/0z6aLSVOKcrq5UuCjzEw5z"
+      "duration_ms": 167320,
+      "name": "Magic",
+      "url": "https://open.spotify.com/track/3oSsklj0Q1zDzJbV8iXtDL"
     },
     {
       "added_at": null,
@@ -760,9 +760,9 @@
           "url": "https://open.spotify.com/artist/2kQnsbKnIiMahOetwlfcaS"
         }
       ],
-      "duration_ms": 167320,
-      "name": "Magic",
-      "url": "https://open.spotify.com/track/3oSsklj0Q1zDzJbV8iXtDL"
+      "duration_ms": 260826,
+      "name": "Time Flies",
+      "url": "https://open.spotify.com/track/0z6aLSVOKcrq5UuCjzEw5z"
     },
     {
       "added_at": null,

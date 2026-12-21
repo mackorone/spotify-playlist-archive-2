@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbBp04WrWQudL.md) - [plain]
 
 > Your daily update of the most played music videos right now \- Global.
 
-[Spotify](https://open.spotify.com/user/spotify) - 12,847 likes - 50 songs - 2 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 12,853 likes - 50 songs - 2 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbBp04WrWQudL.md) - [plain]
 | 49 | [The Happy Song](https://open.spotify.com/track/6rGCAmKx251e3P77NPc1LP) | [Imogen Heap](https://open.spotify.com/artist/6Xb4ezwoAQC4516kI89nWz) | [The Happy Song](https://open.spotify.com/album/7yXL5f1zaLiL8DOiewjU5m) | 2:37 |
 | 50 | [Little Saint Nick](https://open.spotify.com/track/57LOIKnRcgotXfRU3x4i9D) | [The Beach Boys](https://open.spotify.com/artist/3oDbviiivRWhXwIE8hxkVV) | [Little Saint Nick](https://open.spotify.com/album/5LNw9TGBP00YrlGhLVRXzA) | 2:15 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

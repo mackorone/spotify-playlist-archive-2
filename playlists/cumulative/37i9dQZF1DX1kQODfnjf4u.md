@@ -2,7 +2,7 @@
 
 ### [Hot Hits Česká republika](https://open.spotify.com/playlist/37i9dQZF1DX1kQODfnjf4u)
 
-> 50 nejžhavějších hitů v České republice\. Cover: P T K
+> 50 nejžhavějších hitů v České republice\. Cover: Sara Rikas
 
 286 songs - 13 hr 57 min
 

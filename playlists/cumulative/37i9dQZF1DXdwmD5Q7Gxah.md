@@ -4,7 +4,7 @@
 
 > sometimes i can be evil without even trying..\. sometimes i'm tryin\. cover: Faye Wong <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack here\~</a>
 
-4,129 songs - 9 day 10 hr 43 min
+4,131 songs - 9 day 10 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -377,6 +377,7 @@
 | [Bedache](https://open.spotify.com/track/6XSlSieQ9sCCDfZNxnJ7Zv) | [Christian Leave](https://open.spotify.com/artist/2G8UkPZnQ8i78L8TfqP1X6) | [Bedache](https://open.spotify.com/album/7E4axvIVSOMQzexbtbEoa8) | 2:33 | 2020-11-20 | 2021-03-06 |
 | [BedHead](https://open.spotify.com/track/5d3QY0Kq63rwQqPDe5usTs) | [Balu Brigada](https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2) | [BedHead](https://open.spotify.com/album/1mVpDxO2tC5KB65ofEwVEc) | 5:02 | 2026-08-28 |  |
 | [Bedroom](https://open.spotify.com/track/3LH6EfPCeySeuymuK2gWAO) | [Litany](https://open.spotify.com/artist/2z6JjrrJKNLilqlx8mlxcc) | [4 Track EP](https://open.spotify.com/album/64NBfuKfE49atmxBp4H3ZZ) | 3:06 | 2019-07-30\* | 2019-11-14 |
+| [bedroom eyes](https://open.spotify.com/track/0XI04CeMe4ewt0EE3WQeyo) | [horse laugh](https://open.spotify.com/artist/782d2c3U9RvIwEvl4Xxzt8) | [bedroom eyes](https://open.spotify.com/album/4A7ON7gxXCVXFoueP0f8zs) | 2:15 | 2026-12-21 |  |
 | [bedroom walls](https://open.spotify.com/track/6juSWnv6yERefw1dM13Qyu) | [Lexi Jayde](https://open.spotify.com/artist/69761NObDw2KwmmFgZmxzC) | [bedroom walls](https://open.spotify.com/album/6cDZkG4uTrz3jlI3Bilapt) | 2:12 | 2021-06-05 | 2021-08-14 |
 | [Bedside](https://open.spotify.com/track/0WIb4zQlCptgIkV5oIBadk) | [Pierz Barry](https://open.spotify.com/artist/2dzdUgM8QYmJYG3BIFn4J1) | [Bedside](https://open.spotify.com/album/6KbYLgPQPoXADBXV4LhtkR) | 4:13 | 2022-08-03 | 2022-10-15 |
 | [Before Dawn](https://open.spotify.com/track/5wVwKdWcEwgf2pX3SgBod4) | [Unflirt](https://open.spotify.com/artist/19fxSFm3VSC8tg7msuw8zV) | [Before Dawn](https://open.spotify.com/album/1yXSX2NYq0beXees0O5EXg) | 4:17 | 2022-08-24 | 2022-10-26 |
@@ -831,6 +832,7 @@
 | [Cross The Street](https://open.spotify.com/track/2q7ayA58xy4MfsSV1Au7Uw) | [Junior Varsity](https://open.spotify.com/artist/27tsCOGutD6wmFnv4eKWMp) | [Cross The Street](https://open.spotify.com/album/6Dca4zL73vfGNmlVJnMFdH) | 2:47 | 2024-09-27 | 2025-01-18 |
 | [Cross Your Mind](https://open.spotify.com/track/3a3zDlE4bgI6ZvU00m6o84) | [Shelly](https://open.spotify.com/artist/4z1P9QhvHGEJzPhQAjXYPE) | [Shelly 2](https://open.spotify.com/album/4THHnIlzoybD2SpgzsAmCX) | 3:48 | 2025-07-02 | 2026-02-07 |
 | [Crossed Out](https://open.spotify.com/track/0UmjMgq7MEBPx1pPMEqNU8) | [Angus Maude](https://open.spotify.com/artist/2gY6B2dPmOXJaqXjSV4GIo), [Daniel Lin](https://open.spotify.com/artist/5JunRwYHa8kpYtiWEu8DsE) | [Crossed Out](https://open.spotify.com/album/395RRLmxtfaSdGzYZTk4pd) | 2:45 | 2021-01-15 | 2021-02-09 |
+| [CROSSWALK](https://open.spotify.com/track/0C4FuozkM5gh0DL8uvHDpD) | [sierra soldier](https://open.spotify.com/artist/1PDh4WdSUoCqg66v74iDv8) | [CROSSWALK](https://open.spotify.com/album/2FSLwgmn0rnwRinuFzZEZF) | 2:50 | 2026-12-21 |  |
 | [Crowd](https://open.spotify.com/track/3aR3QcB1B0bD6YJEEkSdTS) | [Fabianossa](https://open.spotify.com/artist/5xpWQhc6jnWmc9unFQ017H) | [Crowd](https://open.spotify.com/album/4jv6ZTRoXUq1Z13cjHdLJC) | 3:24 | 2021-05-15 | 2021-07-31 |
 | [Crown](https://open.spotify.com/track/0eejiUWdzDJ0dmy5xpzmId) | [Etta Marcus](https://open.spotify.com/artist/2OWXhbFm7SsZN0DXAD7iBg) | [Crown](https://open.spotify.com/album/3U4yJ1rULRDNhQweRGVs3L) | 3:44 | 2022-08-19 | 2023-01-19 |
 | [Crucify](https://open.spotify.com/track/1dTS33FJotvy7LaJNQclqS) | [Estrada](https://open.spotify.com/artist/2GneXHHf3TSS7swhr1uzzE), [Stevedreez](https://open.spotify.com/artist/3KJzwEs0Tr6egQZ65WTncE) | [Crucify](https://open.spotify.com/album/0gsM7pGfqDB6VZtaO1G8JI) | 3:39 | 2021-06-26 | 2021-07-20 |

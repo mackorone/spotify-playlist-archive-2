@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 
 > The best new tracks in metal, hard rock, and all things heavy\. Cover: Kim Dracula
 
-[Spotify](https://open.spotify.com/user/spotify) - 813,263 likes - 150 songs - 9 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 813,256 likes - 150 songs - 9 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 | 25 | [Faking My Death To Get To Heaven](https://open.spotify.com/track/3GF77R4EmgEVCleQTRsafe) | [Palisades](https://open.spotify.com/artist/2w6slVluzWlwADP8aB5yz5) | [Faking My Death To Get To Heaven](https://open.spotify.com/album/55nAXLGIrqzwTAmrxVJCC2) | 3:32 |
 | 26 | [Colors 'N Flavors](https://open.spotify.com/track/2ri1q0Na5XyeQ6wlUmJyAk) | [Hellhills](https://open.spotify.com/artist/3LYHyZn68mKbs47fuX4lPg) | [Colors 'N Flavors](https://open.spotify.com/album/5i8xoEAxzFYyRyEdNj23ox) | 3:16 |
 | 27 | [Through The White](https://open.spotify.com/track/5EKuG9mCDOetoJMeARUI4u) | [Breaking Benjamin](https://open.spotify.com/artist/5BtHciL0e0zOP7prIHn3pP) | [Through The White](https://open.spotify.com/album/5ZvEeopm9Hq3tR4GhL5Wnv) | 2:48 |
-| 28 | [SATISFIED?? \- feat\. Awich & Aske](https://open.spotify.com/track/3f8RjT0uYIvpm1QWkIOohi) | [Paledusk](https://open.spotify.com/artist/2GWuBfYdmPB91krBNQavHa), [Awich](https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5), [Shimizu Eisuke](https://open.spotify.com/artist/2E1EqsTx4PIY1eezC953Bd) | [SATISFIED?? \(feat\. Awich & Aske\)](https://open.spotify.com/album/0bMWCdYBWWjjmb8G5sipYU) | 3:55 |
+| 28 | [SATISFIED?? \- feat\. Awich & Aske](https://open.spotify.com/track/3f8RjT0uYIvpm1QWkIOohi) | [Paledusk](https://open.spotify.com/artist/2GWuBfYdmPB91krBNQavHa), [Awich](https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5), [Age Factory](https://open.spotify.com/artist/7pgRyTH4nTH4KoruoGuAQo) | [SATISFIED?? \(feat\. Awich & Aske\)](https://open.spotify.com/album/0bMWCdYBWWjjmb8G5sipYU) | 3:55 |
 | 29 | [Them Bones](https://open.spotify.com/track/2xK7PVTc2uM5HspE4DL2MQ) | [I Prevail](https://open.spotify.com/artist/3Uobr6LgQpBbk6k4QGAb3V) | [Violent Nature \(Deluxe\)](https://open.spotify.com/album/1pbiGHDY8rU95tOYAhxK2I) | 2:32 |
 | 30 | [e n 1 g m a](https://open.spotify.com/track/7vE9jTLb2BX4YNtYil5dph) | [STARSET](https://open.spotify.com/artist/0kD8IT1CzF7js2XKM9lLLa) | [r e v e l a t 1 0 n s](https://open.spotify.com/album/2NoOSCLUMXeodNjFM2Ilnu) | 3:25 |
 | 31 | [Hollow Spine](https://open.spotify.com/track/03pxXNcNyozditPAhLhbkJ) | [ACCVSED](https://open.spotify.com/artist/4GeOwEvBs2fJYEIjWrxvZS) | [Hollow Spine](https://open.spotify.com/album/49uJSxpQp9YSaYBhpWiWT7) | 4:15 |

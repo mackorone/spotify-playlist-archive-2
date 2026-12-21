@@ -1,6 +1,6 @@
 {
   "description": "The very best in Scandifolk - from Icelandic blues rock to Norwegicana.",
-  "num_followers": 226522,
+  "num_followers": 226521,
   "original_name": "Nordic Folk",
   "owner": {
     "name": "Spotify",
@@ -359,26 +359,18 @@
     {
       "added_at": "2026-12-17 23:00:29",
       "album": {
-        "name": "Black Magic",
-        "url": "https://open.spotify.com/album/6hi4PpWER2tBbTCzQJPkJM"
+        "name": "Goodbye to the Valley Low (Side A)",
+        "url": "https://open.spotify.com/album/4y08yRIEOIAcGkuJWwWZ91"
       },
       "artists": [
         {
-          "name": "Good Wild Gods",
-          "url": "https://open.spotify.com/artist/6XY9ZdPBtDFSHv4bRUW1E3"
-        },
-        {
-          "name": "Old Sea Brigade",
-          "url": "https://open.spotify.com/artist/6vUNwmljZAcn7tNtUoxG45"
-        },
-        {
-          "name": "Luke Sital-Singh",
-          "url": "https://open.spotify.com/artist/3Lw97gGh8bp1MftsYmwJHG"
+          "name": "Hazlett",
+          "url": "https://open.spotify.com/artist/1zO3MgzmcwZLLNUQqeU2XH"
         }
       ],
-      "duration_ms": 210026,
-      "name": "Black Magic",
-      "url": "https://open.spotify.com/track/6X5YclGknPL4zxirSAcxWQ"
+      "duration_ms": 181130,
+      "name": "Stolen Seasons",
+      "url": "https://open.spotify.com/track/4I1MhYsQQ71wkE5DiCWw5T"
     },
     {
       "added_at": "2026-12-17 23:00:29",
@@ -399,18 +391,26 @@
     {
       "added_at": "2026-12-17 23:00:29",
       "album": {
-        "name": "Goodbye to the Valley Low (Side A)",
-        "url": "https://open.spotify.com/album/4y08yRIEOIAcGkuJWwWZ91"
+        "name": "Black Magic",
+        "url": "https://open.spotify.com/album/6hi4PpWER2tBbTCzQJPkJM"
       },
       "artists": [
         {
-          "name": "Hazlett",
-          "url": "https://open.spotify.com/artist/1zO3MgzmcwZLLNUQqeU2XH"
+          "name": "Good Wild Gods",
+          "url": "https://open.spotify.com/artist/6XY9ZdPBtDFSHv4bRUW1E3"
+        },
+        {
+          "name": "Old Sea Brigade",
+          "url": "https://open.spotify.com/artist/6vUNwmljZAcn7tNtUoxG45"
+        },
+        {
+          "name": "Luke Sital-Singh",
+          "url": "https://open.spotify.com/artist/3Lw97gGh8bp1MftsYmwJHG"
         }
       ],
-      "duration_ms": 181130,
-      "name": "Stolen Seasons",
-      "url": "https://open.spotify.com/track/4I1MhYsQQ71wkE5DiCWw5T"
+      "duration_ms": 210026,
+      "name": "Black Magic",
+      "url": "https://open.spotify.com/track/6X5YclGknPL4zxirSAcxWQ"
     },
     {
       "added_at": "2026-12-17 23:00:29",
@@ -719,22 +719,6 @@
     {
       "added_at": "2026-12-17 23:00:29",
       "album": {
-        "name": "Goodbye to the Valley Low (Side A)",
-        "url": "https://open.spotify.com/album/4y08yRIEOIAcGkuJWwWZ91"
-      },
-      "artists": [
-        {
-          "name": "Hazlett",
-          "url": "https://open.spotify.com/artist/1zO3MgzmcwZLLNUQqeU2XH"
-        }
-      ],
-      "duration_ms": 172304,
-      "name": "Cemetery",
-      "url": "https://open.spotify.com/track/0y4zq960wgBj2gTdpshCZ1"
-    },
-    {
-      "added_at": "2026-12-17 23:00:29",
-      "album": {
         "name": "Til the music starts again",
         "url": "https://open.spotify.com/album/5F7JWDPml2qSmPhLRAOtuK"
       },
@@ -755,6 +739,22 @@
       "duration_ms": 208571,
       "name": "Til the music starts again",
       "url": "https://open.spotify.com/track/68hnuOkBpjcx2p1nJqbYR1"
+    },
+    {
+      "added_at": "2026-12-17 23:00:29",
+      "album": {
+        "name": "Goodbye to the Valley Low (Side A)",
+        "url": "https://open.spotify.com/album/4y08yRIEOIAcGkuJWwWZ91"
+      },
+      "artists": [
+        {
+          "name": "Hazlett",
+          "url": "https://open.spotify.com/artist/1zO3MgzmcwZLLNUQqeU2XH"
+        }
+      ],
+      "duration_ms": 172304,
+      "name": "Cemetery",
+      "url": "https://open.spotify.com/track/0y4zq960wgBj2gTdpshCZ1"
     },
     {
       "added_at": "2026-12-17 23:00:29",
@@ -807,22 +807,6 @@
     {
       "added_at": "2026-12-17 23:00:29",
       "album": {
-        "name": "GUTWORK",
-        "url": "https://open.spotify.com/album/19jfPmJsR2KHzZF9Wq9k9F"
-      },
-      "artists": [
-        {
-          "name": "Winnie Raeder",
-          "url": "https://open.spotify.com/artist/1QnifH4HAt0yWP9A9IcoMK"
-        }
-      ],
-      "duration_ms": 203373,
-      "name": "Nights Like These",
-      "url": "https://open.spotify.com/track/1QCEVDKBXdnMniG3Aw1M98"
-    },
-    {
-      "added_at": "2026-12-17 23:00:29",
-      "album": {
         "name": "Never Gonna Last",
         "url": "https://open.spotify.com/album/09kV21v80qDfWgNBSp92yL"
       },
@@ -839,34 +823,34 @@
     {
       "added_at": "2026-12-17 23:00:29",
       "album": {
-        "name": "Beekeeping",
-        "url": "https://open.spotify.com/album/2ieHUPZ6fxs7jJhnw7tQpu"
+        "name": "GUTWORK",
+        "url": "https://open.spotify.com/album/19jfPmJsR2KHzZF9Wq9k9F"
       },
       "artists": [
         {
-          "name": "Free Carmen",
-          "url": "https://open.spotify.com/artist/6P4zkYj5jjhOHdlob4OUYx"
+          "name": "Winnie Raeder",
+          "url": "https://open.spotify.com/artist/1QnifH4HAt0yWP9A9IcoMK"
         }
       ],
-      "duration_ms": 241826,
-      "name": "Sliding Off",
-      "url": "https://open.spotify.com/track/1OVV0K78qGXa4jolTrIrRs"
+      "duration_ms": 203373,
+      "name": "Nights Like These",
+      "url": "https://open.spotify.com/track/1QCEVDKBXdnMniG3Aw1M98"
     },
     {
       "added_at": "2026-12-17 23:00:29",
       "album": {
-        "name": "Deadline",
-        "url": "https://open.spotify.com/album/4CqcV7Ci1YEKqDppaa2SVO"
+        "name": "Feels like That",
+        "url": "https://open.spotify.com/album/74iE9zshOGQsSLWsAtmPlq"
       },
       "artists": [
         {
-          "name": "Simen Mitlid",
-          "url": "https://open.spotify.com/artist/3AE2EXc8hnJxb0AoGf3i2A"
+          "name": "Victor Lundberg",
+          "url": "https://open.spotify.com/artist/3aPt0ITiKD1r1GXV3RvOUh"
         }
       ],
-      "duration_ms": 243000,
-      "name": "Deadline",
-      "url": "https://open.spotify.com/track/1SOM6upNBqbWhkJ0mSiDCI"
+      "duration_ms": 216955,
+      "name": "Feels like That",
+      "url": "https://open.spotify.com/track/6odNsNmG4RJbxIkNBe9otp"
     },
     {
       "added_at": "2026-12-17 23:00:29",
@@ -887,18 +871,34 @@
     {
       "added_at": "2026-12-17 23:00:29",
       "album": {
-        "name": "Feels like That",
-        "url": "https://open.spotify.com/album/74iE9zshOGQsSLWsAtmPlq"
+        "name": "Deadline",
+        "url": "https://open.spotify.com/album/4CqcV7Ci1YEKqDppaa2SVO"
       },
       "artists": [
         {
-          "name": "Victor Lundberg",
-          "url": "https://open.spotify.com/artist/3aPt0ITiKD1r1GXV3RvOUh"
+          "name": "Simen Mitlid",
+          "url": "https://open.spotify.com/artist/3AE2EXc8hnJxb0AoGf3i2A"
         }
       ],
-      "duration_ms": 216955,
-      "name": "Feels like That",
-      "url": "https://open.spotify.com/track/6odNsNmG4RJbxIkNBe9otp"
+      "duration_ms": 243000,
+      "name": "Deadline",
+      "url": "https://open.spotify.com/track/1SOM6upNBqbWhkJ0mSiDCI"
+    },
+    {
+      "added_at": "2026-12-17 23:00:29",
+      "album": {
+        "name": "Beekeeping",
+        "url": "https://open.spotify.com/album/2ieHUPZ6fxs7jJhnw7tQpu"
+      },
+      "artists": [
+        {
+          "name": "Free Carmen",
+          "url": "https://open.spotify.com/artist/6P4zkYj5jjhOHdlob4OUYx"
+        }
+      ],
+      "duration_ms": 241826,
+      "name": "Sliding Off",
+      "url": "https://open.spotify.com/track/1OVV0K78qGXa4jolTrIrRs"
     },
     {
       "added_at": "2026-12-17 23:00:29",

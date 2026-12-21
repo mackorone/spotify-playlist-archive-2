@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1qM6uIWT515JJgESWF8Qba.md) - [plain]
 
 > It&\#x27;s 5 o&\#x27;clock somewhere and best believe there&\#x27;s a local band there ready to rock when the sun goes down.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 665 likes - 73 songs - 4 hr 51 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 664 likes - 61 songs - 3 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -57,29 +57,17 @@ pretty - [cumulative](/playlists/cumulative/1qM6uIWT515JJgESWF8Qba.md) - [plain]
 | 47 | [In The Red](https://open.spotify.com/track/7hJfu7KZC5XuadNyHNejzF) | [The UNSOLVED](https://open.spotify.com/artist/2o8svnvt9r8DbgH2DHvtCO) | [The Gauntlet](https://open.spotify.com/album/0ZCGfrukq5jzMuymHqn9eb) | 3:21 |
 | 48 | [Rhoads](https://open.spotify.com/track/7HoeaXhjgR8M9rd6B6vD9R) | [Dirty Heavens](https://open.spotify.com/artist/7oVjzuQ1XlgK3y5qCsEm3e) | [Drive](https://open.spotify.com/album/2K31pQeLiHFAZVGL1IC6tS) | 3:03 |
 | 49 | [The Runaround](https://open.spotify.com/track/0ORTqNtEa0vnT28dUYgGEq) | [Wreckless Strangers](https://open.spotify.com/artist/3niRRJFTVQEmQAVtrCHMu5) | [The Runaround](https://open.spotify.com/album/7bRIOQfdUKMVvBcnkfpzZJ) | 3:31 |
-| 50 | [Non Mi Troverai](https://open.spotify.com/track/2xvIZraE0QZRMKghPhzbIC) | [Rockify](https://open.spotify.com/artist/0dBJU6HM8zSIx6ITiNfl33) | [Non Mi Troverai](https://open.spotify.com/album/5i9qmAEmZna27PgyYhAB80) | 3:43 |
-| 51 | [Bummer](https://open.spotify.com/track/1GxYnDuvyqYgCcEpA04Eaj) | [the dt's](https://open.spotify.com/artist/4nZVHrZrnqw6nNruvY3G0t) | [Bummer](https://open.spotify.com/album/446bKk4pXnkNFOgpXIQmcI) | 4:29 |
-| 52 | [Drums Beat Riff](https://open.spotify.com/track/3g9s1J0iK0v3dJaCbg3M1G) | [On\-Off](https://open.spotify.com/artist/3Qb1E9hm1R0In79aIumUsR) | [Borderline](https://open.spotify.com/album/5naCmg7cIFEsG4tuHeaKll) | 3:27 |
-| 53 | [Clementine](https://open.spotify.com/track/2JzVE0Wyy7pvhjIq1StV4l) | [Every Living Beast](https://open.spotify.com/artist/2J3ATpiJf8oNmJLnVBmj1Z) | [Clementine](https://open.spotify.com/album/2TFnTOk9Aqk3QXz5XukWgt) | 2:55 |
-| 54 | [Ocean Floor](https://open.spotify.com/track/1Ftf2kYACoXtuBXiqh8Y8K) | [Cam Get'm](https://open.spotify.com/artist/5fma43UccUMYLftsgZWoWh) | [Ocean Floor](https://open.spotify.com/album/7qMJHefVxa2LLZ9AH4HHO0) | 4:04 |
-| 55 | [Read my Rights](https://open.spotify.com/track/0XGD6SwvkNiWJFr210ZikL) | [The Garbage Gang](https://open.spotify.com/artist/1iSFR5LUg4HcCTtOKiaX0s) | [Read my Rights](https://open.spotify.com/album/0Q0aTQdsJelK56hZ731jry) | 3:02 |
-| 56 | [Immortalized](https://open.spotify.com/track/4kk2VWSqNOb6vL7N0id4tn) | [No Fucking Good](https://open.spotify.com/artist/7xu0zu8LsAeUDdOxWI9iHS) | [Good for Nothing](https://open.spotify.com/album/1G7PsPs1tq25rNBTAPBSjr) | 3:18 |
-| 57 | [Chasing The Pain](https://open.spotify.com/track/1QTIeW4raevjoFoqCnpyJN) | [Eric Dover](https://open.spotify.com/artist/7gsPTHnMvjXV2j2yI5o7rA), [Devilfire](https://open.spotify.com/artist/4NzMsvQzasrFhegc5P5zLn) | [Black Soul Vendetta](https://open.spotify.com/album/3Q1t7CRjx91TZjWu15fpXn) | 3:57 |
-| 58 | [Paranoia](https://open.spotify.com/track/34gsr87ouP8s2JFvGuVtEO) | [Black Grouse](https://open.spotify.com/artist/5jzQOtU6ojkmCHcQhffLk4) | [Paranoia](https://open.spotify.com/album/7cztImoabH0nnQFCja9TKR) | 2:45 |
-| 59 | [Fuck Off](https://open.spotify.com/track/1Q01zHMDA70SNdcrUZxwIT) | [Black Grouse](https://open.spotify.com/artist/5jzQOtU6ojkmCHcQhffLk4) | [Fuck Off](https://open.spotify.com/album/0r2zCLxvtQdFeO4lIQlS6u) | 2:54 |
-| 60 | [City To Ourselves](https://open.spotify.com/track/6BkXcKxGTEV8InQPa56gvN) | [Hag Roast](https://open.spotify.com/artist/7FN51i8wVHCTx72xQEOzEQ) | [City To Ourselves](https://open.spotify.com/album/0yRXOtTOW4YHWwVIhYGOZ5) | 3:38 |
-| 61 | [Nostalgia](https://open.spotify.com/track/6jVrywFRidATOA5opVWDAg) | [Piglets DDeep Forest](https://open.spotify.com/artist/6yS1xH7mEPy1iKQliItoeY) | [DDeep in Soul](https://open.spotify.com/album/5sObpToTONHJqsGCV7KMe6) | 14:06 |
-| 62 | [Storm The Castle](https://open.spotify.com/track/5fgmSdZasnBozSkgcw5yQK) | [Dangerous Times for the Dead](https://open.spotify.com/artist/3oYyw3Wy4IuN27X2eIFVWD) | [Storm The Castle](https://open.spotify.com/album/4hB4aK6vwxjHlWP1umA8ON) | 3:42 |
-| 63 | [Make Way For The King](https://open.spotify.com/track/4Tc9hUFubPxWZg6ZVROomE) | [Malabari](https://open.spotify.com/artist/4CnyEflqNfnU0nGAt0PQ77) | [...And Into The Abyss](https://open.spotify.com/album/3ZohHVNaWlwn0FZfqB7LfP) | 3:58 |
-| 64 | [Karma](https://open.spotify.com/track/06YcxX0ZY8j2bItl4vH3nY) | [James Ec](https://open.spotify.com/artist/3WausLWOfDcxxAr2Bm7Ly9) | [HOLLYWOOD](https://open.spotify.com/album/2bDEgpO7QOfiiOaIefEgrV) | 2:52 |
-| 65 | [Never Lose Hope](https://open.spotify.com/track/5jcknYDx6OBKpvtzUiOm9V) | [X\-Rated 1994](https://open.spotify.com/artist/71QiZSo2Jl9MO98vg3JSO0) | [Never Lose Hope](https://open.spotify.com/album/6D41v42jSUkqUxrM9Ut6T1) | 4:14 |
-| 66 | [Wear You Thin](https://open.spotify.com/track/2oqhGBAFFXk9t5YHG1XIyU) | [Aidan Rixx](https://open.spotify.com/artist/2n86dLbP5XbIR3DAhbLrMj) | [Wear You Thin](https://open.spotify.com/album/6wVelqZsEjnsa27Jj1rxyF) | 5:13 |
-| 67 | [Ritual](https://open.spotify.com/track/2Si2i7LLkGIl1PSm2MEXov) | [Phantom Heart](https://open.spotify.com/artist/5BRfIfZqBuKXYbG3b9Errd) | [Phantom Heart](https://open.spotify.com/album/4DarEB0vxOHFVTDUnKWXi8) | 5:50 |
-| 68 | [I Recall](https://open.spotify.com/track/2nPipeTw0use1VhyMieplA) | [Point Pleasant](https://open.spotify.com/artist/3hgIVMcwENmMH8A0dl6Njt) | [I Recall](https://open.spotify.com/album/6MSiWr5RrWjchLnyLDBcKv) | 4:19 |
-| 69 | [Fallen Angel](https://open.spotify.com/track/1JciOh1P3qM72p1iIwysyW) | [ARMAGELION](https://open.spotify.com/artist/4SbqNuXLiu8IFt1RdIDtia) | [Fallen Angel](https://open.spotify.com/album/0oA9k5Fsr3xsqCx3RPArvO) | 3:33 |
-| 70 | [Echo Chamber](https://open.spotify.com/track/1jTPArHnFf6IasHAZCagY9) | [Painted Over Rust](https://open.spotify.com/artist/0dUr6HD60bL2VtMpvohoRx), [Julian Simeonov](https://open.spotify.com/artist/0vLGcYusvxYRyY4Sj9CZfp), [Teodor Iwanusiw](https://open.spotify.com/artist/373HzENE5PTKYlteq4Pfyk), [Carlos Rios](https://open.spotify.com/artist/6ubxatxad2La39Qna95dGH) | [Last Dance](https://open.spotify.com/album/78JtDVMB2kcXw5e7n7bLPg) | 4:07 |
-| 71 | [Temptation](https://open.spotify.com/track/7r0eg0nmwqvXdTUKekt1E4) | [Reckoned With](https://open.spotify.com/artist/2no5q2Qeob9MpKmn3eriJB) | [Temptation](https://open.spotify.com/album/5z74fnC5RK2Jnqa96MHrwe) | 5:17 |
-| 72 | [Mommy Issues](https://open.spotify.com/track/4kWupAt7IpR5MdP9RwAiqW) | [Triiiplesixxx](https://open.spotify.com/artist/55rQFsoNEHp3uIpF8mrhDI) | [Mommy Issues](https://open.spotify.com/album/55ZYJ16DJwAdur0TlrUmi4) | 2:54 |
-| 73 | [Resonant Actions](https://open.spotify.com/track/6Jn6NEwaLavYNtymOl9Y49) | [Louis Armato](https://open.spotify.com/artist/05gtbmJpuir1A6qAB0MmLV) | [Resonant Actions](https://open.spotify.com/album/1wZviJwYiEQgC6BdlKEhN5) | 3:39 |
+| 50 | [Storm The Castle](https://open.spotify.com/track/5fgmSdZasnBozSkgcw5yQK) | [Dangerous Times for the Dead](https://open.spotify.com/artist/3oYyw3Wy4IuN27X2eIFVWD) | [Storm The Castle](https://open.spotify.com/album/4hB4aK6vwxjHlWP1umA8ON) | 3:42 |
+| 51 | [Make Way For The King](https://open.spotify.com/track/4Tc9hUFubPxWZg6ZVROomE) | [Malabari](https://open.spotify.com/artist/4CnyEflqNfnU0nGAt0PQ77) | [...And Into The Abyss](https://open.spotify.com/album/3ZohHVNaWlwn0FZfqB7LfP) | 3:58 |
+| 52 | [Karma](https://open.spotify.com/track/06YcxX0ZY8j2bItl4vH3nY) | [James Ec](https://open.spotify.com/artist/3WausLWOfDcxxAr2Bm7Ly9) | [HOLLYWOOD](https://open.spotify.com/album/2bDEgpO7QOfiiOaIefEgrV) | 2:52 |
+| 53 | [Never Lose Hope](https://open.spotify.com/track/5jcknYDx6OBKpvtzUiOm9V) | [X\-Rated 1994](https://open.spotify.com/artist/71QiZSo2Jl9MO98vg3JSO0) | [Never Lose Hope](https://open.spotify.com/album/6D41v42jSUkqUxrM9Ut6T1) | 4:14 |
+| 54 | [Wear You Thin](https://open.spotify.com/track/2oqhGBAFFXk9t5YHG1XIyU) | [Aidan Rixx](https://open.spotify.com/artist/2n86dLbP5XbIR3DAhbLrMj) | [Wear You Thin](https://open.spotify.com/album/6wVelqZsEjnsa27Jj1rxyF) | 5:13 |
+| 55 | [Ritual](https://open.spotify.com/track/2Si2i7LLkGIl1PSm2MEXov) | [Phantom Heart](https://open.spotify.com/artist/5BRfIfZqBuKXYbG3b9Errd) | [Phantom Heart](https://open.spotify.com/album/4DarEB0vxOHFVTDUnKWXi8) | 5:50 |
+| 56 | [I Recall](https://open.spotify.com/track/2nPipeTw0use1VhyMieplA) | [Point Pleasant](https://open.spotify.com/artist/3hgIVMcwENmMH8A0dl6Njt) | [I Recall](https://open.spotify.com/album/6MSiWr5RrWjchLnyLDBcKv) | 4:19 |
+| 57 | [Fallen Angel](https://open.spotify.com/track/1JciOh1P3qM72p1iIwysyW) | [ARMAGELION](https://open.spotify.com/artist/4SbqNuXLiu8IFt1RdIDtia) | [Fallen Angel](https://open.spotify.com/album/0oA9k5Fsr3xsqCx3RPArvO) | 3:33 |
+| 58 | [Echo Chamber](https://open.spotify.com/track/1jTPArHnFf6IasHAZCagY9) | [Painted Over Rust](https://open.spotify.com/artist/0dUr6HD60bL2VtMpvohoRx), [Julian Simeonov](https://open.spotify.com/artist/0vLGcYusvxYRyY4Sj9CZfp), [Teodor Iwanusiw](https://open.spotify.com/artist/373HzENE5PTKYlteq4Pfyk), [Carlos Rios](https://open.spotify.com/artist/6ubxatxad2La39Qna95dGH) | [Last Dance](https://open.spotify.com/album/78JtDVMB2kcXw5e7n7bLPg) | 4:07 |
+| 59 | [Temptation](https://open.spotify.com/track/7r0eg0nmwqvXdTUKekt1E4) | [Reckoned With](https://open.spotify.com/artist/2no5q2Qeob9MpKmn3eriJB) | [Temptation](https://open.spotify.com/album/5z74fnC5RK2Jnqa96MHrwe) | 5:17 |
+| 60 | [Mommy Issues](https://open.spotify.com/track/4kWupAt7IpR5MdP9RwAiqW) | [Triiiplesixxx](https://open.spotify.com/artist/55rQFsoNEHp3uIpF8mrhDI) | [Mommy Issues](https://open.spotify.com/album/55ZYJ16DJwAdur0TlrUmi4) | 2:54 |
+| 61 | [Resonant Actions](https://open.spotify.com/track/6Jn6NEwaLavYNtymOl9Y49) | [Louis Armato](https://open.spotify.com/artist/05gtbmJpuir1A6qAB0MmLV) | [Resonant Actions](https://open.spotify.com/album/1wZviJwYiEQgC6BdlKEhN5) | 3:39 |
 
-Snapshot ID: `AAACecUlsmv6Yi/50Ybg4ZvtJ66lJdY4`
+Snapshot ID: `AAACevXrtFJnLW2VmI69K08/SY1YrNVA`

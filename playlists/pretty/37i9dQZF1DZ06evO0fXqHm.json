@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAACwF5mirV0yxgY1Ry/QX7TZ",
+  "snapshot_id": "ayXJAAAAAABGQaP23xX1XjikM49NttH2",
   "tracks": [
     {
       "added_at": null,
@@ -243,6 +243,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Faixa Rosa",
+        "url": "https://open.spotify.com/album/7i0jFr54qXDGJsHjmqEoMS"
+      },
+      "artists": [
+        {
+          "name": "O Muriel",
+          "url": "https://open.spotify.com/artist/4tuEa306iAefne5kgwLFnD"
+        },
+        {
+          "name": "Mac J\u00falia",
+          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
+        }
+      ],
+      "duration_ms": 137458,
+      "name": "Faixa Rosa",
+      "url": "https://open.spotify.com/track/5mBBGPIndZSNb2Dnfn7k3R"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "BAILE",
         "url": "https://open.spotify.com/album/0PsH3WANJaTcff9FpPDE6i"
       },
@@ -263,26 +283,6 @@
       "duration_ms": 115859,
       "name": "Se T\u00e1 Solteira",
       "url": "https://open.spotify.com/track/6a5JCYemYOR4lta1mzaetS"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Faixa Rosa",
-        "url": "https://open.spotify.com/album/7i0jFr54qXDGJsHjmqEoMS"
-      },
-      "artists": [
-        {
-          "name": "O Muriel",
-          "url": "https://open.spotify.com/artist/4tuEa306iAefne5kgwLFnD"
-        },
-        {
-          "name": "Mac J\u00falia",
-          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
-        }
-      ],
-      "duration_ms": 137458,
-      "name": "Faixa Rosa",
-      "url": "https://open.spotify.com/track/5mBBGPIndZSNb2Dnfn7k3R"
     },
     {
       "added_at": null,
@@ -447,6 +447,30 @@
     {
       "added_at": null,
       "album": {
+        "name": "Kiss Me",
+        "url": "https://open.spotify.com/album/41hVDuP1Tgac4Jfi3nLWGV"
+      },
+      "artists": [
+        {
+          "name": "Felipe Amorim",
+          "url": "https://open.spotify.com/artist/3CIIaeZuFYrAD6PRVyuO4U"
+        },
+        {
+          "name": "Ana Liz",
+          "url": "https://open.spotify.com/artist/3IGD9W9i4JwkWkGSRH6tND"
+        },
+        {
+          "name": "Mac J\u00falia",
+          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
+        }
+      ],
+      "duration_ms": 184615,
+      "name": "Medley 7dputaria",
+      "url": "https://open.spotify.com/track/2DPkOQ3uFuv0Zdie4VkueH"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Recebi Meu Salario",
         "url": "https://open.spotify.com/album/5Uj1bMfxDFULotXlrGE77D"
       },
@@ -551,30 +575,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Kiss Me",
-        "url": "https://open.spotify.com/album/41hVDuP1Tgac4Jfi3nLWGV"
-      },
-      "artists": [
-        {
-          "name": "Felipe Amorim",
-          "url": "https://open.spotify.com/artist/3CIIaeZuFYrAD6PRVyuO4U"
-        },
-        {
-          "name": "Ana Liz",
-          "url": "https://open.spotify.com/artist/3IGD9W9i4JwkWkGSRH6tND"
-        },
-        {
-          "name": "Mac J\u00falia",
-          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
-        }
-      ],
-      "duration_ms": 184615,
-      "name": "Medley 7dputaria",
-      "url": "https://open.spotify.com/track/2DPkOQ3uFuv0Zdie4VkueH"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "RITMADA DO OURO",
         "url": "https://open.spotify.com/album/6C0SzxXp2Kh1PGefhOwr9p"
       },
@@ -667,6 +667,30 @@
     {
       "added_at": null,
       "album": {
+        "name": "Boteco da Mac",
+        "url": "https://open.spotify.com/album/4WA2uvrLivMxnE4jkIvIdu"
+      },
+      "artists": [
+        {
+          "name": "Mac J\u00falia",
+          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
+        },
+        {
+          "name": "myha",
+          "url": "https://open.spotify.com/artist/7qTiXFFyOSbvs6KTNbcJIB"
+        },
+        {
+          "name": "Jackson Ganga",
+          "url": "https://open.spotify.com/artist/2eAUt3uGVV4YJlyM9ZW161"
+        }
+      ],
+      "duration_ms": 144000,
+      "name": "Parar de Beber",
+      "url": "https://open.spotify.com/track/3GXfq6P6tTOvX0Z32AeJbY"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "O Veneno do Escorpi\u00e3o V.2",
         "url": "https://open.spotify.com/album/6pm74umdTVp42BxkbDJbu4"
       },
@@ -691,30 +715,6 @@
       "duration_ms": 236330,
       "name": "Maresias",
       "url": "https://open.spotify.com/track/7ucgou5K8ab9WjMzJnvImn"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Boteco da Mac",
-        "url": "https://open.spotify.com/album/4WA2uvrLivMxnE4jkIvIdu"
-      },
-      "artists": [
-        {
-          "name": "Mac J\u00falia",
-          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
-        },
-        {
-          "name": "myha",
-          "url": "https://open.spotify.com/artist/7qTiXFFyOSbvs6KTNbcJIB"
-        },
-        {
-          "name": "Jackson Ganga",
-          "url": "https://open.spotify.com/artist/2eAUt3uGVV4YJlyM9ZW161"
-        }
-      ],
-      "duration_ms": 144000,
-      "name": "Parar de Beber",
-      "url": "https://open.spotify.com/track/3GXfq6P6tTOvX0Z32AeJbY"
     },
     {
       "added_at": null,
@@ -771,30 +771,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Rua do Ouro (Eletrofunk)",
-        "url": "https://open.spotify.com/album/4ksbVadLWPcc6Bx6QBjsaJ"
-      },
-      "artists": [
-        {
-          "name": "Dj Apollo Oficial",
-          "url": "https://open.spotify.com/artist/4CVVlMzyW5oKy7SEmkKPSA"
-        },
-        {
-          "name": "Mac J\u00falia",
-          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
-        },
-        {
-          "name": "MC Rica",
-          "url": "https://open.spotify.com/artist/60ArvoSDGNI2WPhezAqz6u"
-        }
-      ],
-      "duration_ms": 139392,
-      "name": "Rua do Ouro (Eletrofunk)",
-      "url": "https://open.spotify.com/track/4AcpXH1WQUJSKSsGjbI63a"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Boteco da Mac",
         "url": "https://open.spotify.com/album/4WA2uvrLivMxnE4jkIvIdu"
       },
@@ -815,6 +791,30 @@
       "duration_ms": 171294,
       "name": "Saudade Que D\u00f3i",
       "url": "https://open.spotify.com/track/4DjWB4lAkdlriQE6w929Ys"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Rua do Ouro (Eletrofunk)",
+        "url": "https://open.spotify.com/album/4ksbVadLWPcc6Bx6QBjsaJ"
+      },
+      "artists": [
+        {
+          "name": "Dj Apollo Oficial",
+          "url": "https://open.spotify.com/artist/4CVVlMzyW5oKy7SEmkKPSA"
+        },
+        {
+          "name": "Mac J\u00falia",
+          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
+        },
+        {
+          "name": "MC Rica",
+          "url": "https://open.spotify.com/artist/60ArvoSDGNI2WPhezAqz6u"
+        }
+      ],
+      "duration_ms": 139392,
+      "name": "Rua do Ouro (Eletrofunk)",
+      "url": "https://open.spotify.com/track/4AcpXH1WQUJSKSsGjbI63a"
     },
     {
       "added_at": null,
@@ -855,6 +855,30 @@
     {
       "added_at": null,
       "album": {
+        "name": "Boteco da Mac",
+        "url": "https://open.spotify.com/album/4WA2uvrLivMxnE4jkIvIdu"
+      },
+      "artists": [
+        {
+          "name": "Mac J\u00falia",
+          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
+        },
+        {
+          "name": "myha",
+          "url": "https://open.spotify.com/artist/7qTiXFFyOSbvs6KTNbcJIB"
+        },
+        {
+          "name": "Jackson Ganga",
+          "url": "https://open.spotify.com/artist/2eAUt3uGVV4YJlyM9ZW161"
+        }
+      ],
+      "duration_ms": 113534,
+      "name": "Fica Comigo",
+      "url": "https://open.spotify.com/track/7pvnt9vL5LPkwnC0unj0An"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "A Pe\u00e7a Final",
         "url": "https://open.spotify.com/album/7wOg102RsIsFYkYSRI1STQ"
       },
@@ -879,30 +903,6 @@
       "duration_ms": 136615,
       "name": "Proibido",
       "url": "https://open.spotify.com/track/3F9y4nfxXCkt8KFr3DuC1H"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Boteco da Mac",
-        "url": "https://open.spotify.com/album/4WA2uvrLivMxnE4jkIvIdu"
-      },
-      "artists": [
-        {
-          "name": "Mac J\u00falia",
-          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
-        },
-        {
-          "name": "myha",
-          "url": "https://open.spotify.com/artist/7qTiXFFyOSbvs6KTNbcJIB"
-        },
-        {
-          "name": "Jackson Ganga",
-          "url": "https://open.spotify.com/artist/2eAUt3uGVV4YJlyM9ZW161"
-        }
-      ],
-      "duration_ms": 113534,
-      "name": "Fica Comigo",
-      "url": "https://open.spotify.com/track/7pvnt9vL5LPkwnC0unj0An"
     },
     {
       "added_at": null,
@@ -963,30 +963,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Baile da Dona On\u00e7a",
-        "url": "https://open.spotify.com/album/6tWDy3FS2naau5PI4FnRey"
-      },
-      "artists": [
-        {
-          "name": "Mac J\u00falia",
-          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
-        },
-        {
-          "name": "MC NAHARA",
-          "url": "https://open.spotify.com/artist/1Vnwxb3UkZxMF4S3J6hxAS"
-        },
-        {
-          "name": "Dj Mack",
-          "url": "https://open.spotify.com/artist/5ZflLwWVyy7wFkCQXkfgw7"
-        }
-      ],
-      "duration_ms": 132923,
-      "name": "Fiel \u00e0 Cachorrada",
-      "url": "https://open.spotify.com/track/6XbwsJyQ9E5vf3e0dAVd5d"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Boteco da Mac",
         "url": "https://open.spotify.com/album/4WA2uvrLivMxnE4jkIvIdu"
       },
@@ -1011,6 +987,30 @@
       "duration_ms": 135111,
       "name": "Te Jurei Meu Amor",
       "url": "https://open.spotify.com/track/1yKtkfLs0tK1Pc3qBOaWkv"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Baile da Dona On\u00e7a",
+        "url": "https://open.spotify.com/album/6tWDy3FS2naau5PI4FnRey"
+      },
+      "artists": [
+        {
+          "name": "Mac J\u00falia",
+          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
+        },
+        {
+          "name": "MC NAHARA",
+          "url": "https://open.spotify.com/artist/1Vnwxb3UkZxMF4S3J6hxAS"
+        },
+        {
+          "name": "Dj Mack",
+          "url": "https://open.spotify.com/artist/5ZflLwWVyy7wFkCQXkfgw7"
+        }
+      ],
+      "duration_ms": 132923,
+      "name": "Fiel \u00e0 Cachorrada",
+      "url": "https://open.spotify.com/track/6XbwsJyQ9E5vf3e0dAVd5d"
     },
     {
       "added_at": null,
@@ -1175,6 +1175,38 @@
     {
       "added_at": null,
       "album": {
+        "name": "Julieta",
+        "url": "https://open.spotify.com/album/0kPKJotOUGlg0t0yqBBBxw"
+      },
+      "artists": [
+        {
+          "name": "Mc Magrinho",
+          "url": "https://open.spotify.com/artist/4JA9UvIYD3D5kL7utiGJMI"
+        },
+        {
+          "name": "Mc Anjim",
+          "url": "https://open.spotify.com/artist/0DjQFfVxBipTFTXRCwImMP"
+        },
+        {
+          "name": "Mac J\u00falia",
+          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
+        },
+        {
+          "name": "dj menor do m.u",
+          "url": "https://open.spotify.com/artist/2MT6vcfAtDEGCykh45gY6i"
+        },
+        {
+          "name": "dj artur",
+          "url": "https://open.spotify.com/artist/0REau7znA1rFALlTt1ksmD"
+        }
+      ],
+      "duration_ms": 188653,
+      "name": "Julieta",
+      "url": "https://open.spotify.com/track/2M77FN8mCJu6TBkqAGxmqX"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Puta Que Pariu",
         "url": "https://open.spotify.com/album/515WImJFOyl2duvuIV1lo6"
       },
@@ -1203,30 +1235,6 @@
       "duration_ms": 151951,
       "name": "Puta Que Pariu",
       "url": "https://open.spotify.com/track/4NDvt31QU8VSXjfEk7O64A"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Safada Gostosa",
-        "url": "https://open.spotify.com/album/7H5ttQp4QcDWGxIJCEiAOt"
-      },
-      "artists": [
-        {
-          "name": "DJ ABAYOMI",
-          "url": "https://open.spotify.com/artist/2Wf0Gz4zVtlWYHAUsNmXte"
-        },
-        {
-          "name": "Mac J\u00falia",
-          "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
-        },
-        {
-          "name": "MC NAHARA",
-          "url": "https://open.spotify.com/artist/1Vnwxb3UkZxMF4S3J6hxAS"
-        }
-      ],
-      "duration_ms": 121850,
-      "name": "Safada Gostosa",
-      "url": "https://open.spotify.com/track/30WGmP9ckeTdCBbDz1OaE0"
     },
     {
       "added_at": null,
@@ -1271,34 +1279,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "Julieta",
-        "url": "https://open.spotify.com/album/0kPKJotOUGlg0t0yqBBBxw"
+        "name": "Safada Gostosa",
+        "url": "https://open.spotify.com/album/7H5ttQp4QcDWGxIJCEiAOt"
       },
       "artists": [
         {
-          "name": "Mc Magrinho",
-          "url": "https://open.spotify.com/artist/4JA9UvIYD3D5kL7utiGJMI"
-        },
-        {
-          "name": "Mc Anjim",
-          "url": "https://open.spotify.com/artist/0DjQFfVxBipTFTXRCwImMP"
+          "name": "DJ ABAYOMI",
+          "url": "https://open.spotify.com/artist/2Wf0Gz4zVtlWYHAUsNmXte"
         },
         {
           "name": "Mac J\u00falia",
           "url": "https://open.spotify.com/artist/0xXEI1dXDaCOmkIPNYtPWF"
         },
         {
-          "name": "dj menor do m.u",
-          "url": "https://open.spotify.com/artist/2MT6vcfAtDEGCykh45gY6i"
-        },
-        {
-          "name": "dj artur",
-          "url": "https://open.spotify.com/artist/0REau7znA1rFALlTt1ksmD"
+          "name": "MC NAHARA",
+          "url": "https://open.spotify.com/artist/1Vnwxb3UkZxMF4S3J6hxAS"
         }
       ],
-      "duration_ms": 188653,
-      "name": "Julieta",
-      "url": "https://open.spotify.com/track/2M77FN8mCJu6TBkqAGxmqX"
+      "duration_ms": 121850,
+      "name": "Safada Gostosa",
+      "url": "https://open.spotify.com/track/30WGmP9ckeTdCBbDz1OaE0"
     }
   ],
   "unique_name": "This Is Mac J\u00falia",

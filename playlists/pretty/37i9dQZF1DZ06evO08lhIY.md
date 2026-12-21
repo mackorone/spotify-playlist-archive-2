@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08lhIY.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 11,483 likes - 50 songs - 2 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 11,482 likes - 50 songs - 2 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08lhIY.md) - [plain]
 | 49 | [Grateful](https://open.spotify.com/track/4vuaE0qbFTLPFvujV1EqaZ) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Moses Bliss](https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM) | [Grateful](https://open.spotify.com/album/3xDrVck1imDVwTBANPjfBU) | 3:44 |
 | 50 | [Fade Away](https://open.spotify.com/track/1pscjrBlPPkzYwNgOmSj1T) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Dena Mwana](https://open.spotify.com/artist/3hI9YP4rI93GyoPk5E9zT3) | [Fade Away](https://open.spotify.com/album/5o934KiJcvWwFhhPbPINvz) | 2:57 |
 
-Snapshot ID: `ayR3gAAAAAAsVsUw5aSZIiK1Wf1aRs1C`
+Snapshot ID: `ayXJAAAAAAAaIXMO28yXEd6b9zK8vWSi`

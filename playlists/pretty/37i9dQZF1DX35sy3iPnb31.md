@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX35sy3iPnb31.md) - [plain]
 
 > The best Canadian songs of the year, handpicked by Spotify Canada editors\. Cover: Angine de Poitrine
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,839 likes - 100 songs - 5 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,841 likes - 100 songs - 5 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,8 +53,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX35sy3iPnb31.md) - [plain]
 | 43 | [Le bon choix](https://open.spotify.com/track/0V2DYyeSvQeiMfq10ED6M6) | [Gabriel Fredette](https://open.spotify.com/artist/11PwmjAI0MyeST8BA7ipB4) | [Qui je suis](https://open.spotify.com/album/4GUr2nwOgVYxFAslKpFlw1) | 2:15 |
 | 44 | [Serial Kisser](https://open.spotify.com/track/0XSj08H0vgkV8MFZiaL2D5) | [Devon Cole](https://open.spotify.com/artist/1VFt2HpmFG8Ufq6SDCoZe4) | [Serial Kisser](https://open.spotify.com/album/33QYD1uYMCpsPMKllkvGZ6) | 2:46 |
 | 45 | [FERAL CHILD ;\-0](https://open.spotify.com/track/3piymdCmCYONn6VT8mOjlW) | [Saya Gray](https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl) | [QWERTY III](https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY) | 2:39 |
-| 46 | [I'll Let You Finish](https://open.spotify.com/track/2zVJXqtPeqcKJXZUFEZKrY) | [Finn Wolfhard](https://open.spotify.com/artist/2nmWcAqQtfgNp8Kpixa2CG) | [Fire From The Hip](https://open.spotify.com/album/43mE12XfH3PQ7iX3mPj2Ri) | 3:54 |
-| 47 | [Wouldn't Say](https://open.spotify.com/track/0z8Y7rDrEiDWS1KXras9em) | [Monsune](https://open.spotify.com/artist/6NgYKD0TKGjwtRFqTyyqKF) | [Sure](https://open.spotify.com/album/0SU94xgKeZccltp7hn3yWi) | 4:35 |
+| 46 | [Wouldn't Say](https://open.spotify.com/track/0z8Y7rDrEiDWS1KXras9em) | [Monsune](https://open.spotify.com/artist/6NgYKD0TKGjwtRFqTyyqKF) | [Sure](https://open.spotify.com/album/0SU94xgKeZccltp7hn3yWi) | 4:35 |
+| 47 | [I'll Let You Finish](https://open.spotify.com/track/2zVJXqtPeqcKJXZUFEZKrY) | [Finn Wolfhard](https://open.spotify.com/artist/2nmWcAqQtfgNp8Kpixa2CG) | [Fire From The Hip](https://open.spotify.com/album/43mE12XfH3PQ7iX3mPj2Ri) | 3:54 |
 | 48 | [96 Camry](https://open.spotify.com/track/6a40yy8ldfwr4YbO7DkfbF) | [RAAHiiM](https://open.spotify.com/artist/5Bo5WRNdz8ZOSVA6nJs5M9) | [PRAY FOR ME](https://open.spotify.com/album/3yZEEszzCOqgfBvehBC2Zs) | 3:15 |
 | 49 | [Disappear](https://open.spotify.com/track/7ecFrdTfBsazcrZwE3iluC) | [Katie Tupper](https://open.spotify.com/artist/4uReB9HwMdEgwDXredJoVW) | [Greyhound](https://open.spotify.com/album/1o5qIyhha8idsRxsDtadeP) | 3:31 |
 | 50 | [It's You \- from "Heated Rivalry"](https://open.spotify.com/track/43901JjFLX7O6rCgh1eAnU) | [Peter Peter](https://open.spotify.com/artist/52NQGJWKvdWMbKxThs2fNC), [Heated Rivalry](https://open.spotify.com/artist/0pDgAgv55HFzAlAh2uQEqz) | [Heated Rivalry \(Original Series Soundtrack\)](https://open.spotify.com/album/1nINHwH5P6718MK0unzYcN) | 4:00 |
@@ -102,8 +102,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX35sy3iPnb31.md) - [plain]
 | 92 | [TELL ME](https://open.spotify.com/track/6FDO6kE0vgbcm4V5Fa1Ubw) | [OAKK](https://open.spotify.com/artist/5Fxhpw4yw2CH0k6q3b4q0y) | [DREAMS & DIVERSIONS](https://open.spotify.com/album/2hWCYFIEy8Dmdi2Fq87HwT) | 2:31 |
 | 93 | [Lean](https://open.spotify.com/track/0zf5ioC2WZ5S8SU8T6MMYy) | [Charlotte Day Wilson](https://open.spotify.com/artist/3GQboECxDT1xqPPWC30p7v), [Saya Gray](https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl) | [Patchwork](https://open.spotify.com/album/0rMSgeNBmQ7gvOf3ooebN0) | 3:53 |
 | 94 | [Same Life](https://open.spotify.com/track/7v6vhBET8PwoFuvRBucGZz) | [GUS](https://open.spotify.com/artist/3SdiTECGpryAOC4TKsA2ij) | [Same Life](https://open.spotify.com/album/1bFUMVDgxLwdzeLanCtqcW) | 3:18 |
-| 95 | [Gut](https://open.spotify.com/track/1KJUdGbJILllYPBOsM4z9m) | [Gliiico](https://open.spotify.com/artist/0ZNWpCvfaeqJo4sbjlBUmK) | [The Veil](https://open.spotify.com/album/5Mq7m9OCPceg7rM9L3hSS1) | 2:25 |
-| 96 | [You've Got Everything \- But A Smile \(Theme from "Dead Lover"\)](https://open.spotify.com/track/6NrYRk0QcfZDSWrezlywEu) | [U.S\. Girls](https://open.spotify.com/artist/3AHFDfqhSqPBecjQDIOIJA) | [You've Got Everything \- But A Smile \(Theme from "Dead Lover"\)](https://open.spotify.com/album/2YFCpBi8HIa9jWgZbSpF4g) | 2:46 |
+| 95 | [You've Got Everything \- But A Smile \(Theme from "Dead Lover"\)](https://open.spotify.com/track/6NrYRk0QcfZDSWrezlywEu) | [U.S\. Girls](https://open.spotify.com/artist/3AHFDfqhSqPBecjQDIOIJA) | [You've Got Everything \- But A Smile \(Theme from "Dead Lover"\)](https://open.spotify.com/album/2YFCpBi8HIa9jWgZbSpF4g) | 2:46 |
+| 96 | [Gut](https://open.spotify.com/track/1KJUdGbJILllYPBOsM4z9m) | [Gliiico](https://open.spotify.com/artist/0ZNWpCvfaeqJo4sbjlBUmK) | [The Veil](https://open.spotify.com/album/5Mq7m9OCPceg7rM9L3hSS1) | 2:25 |
 | 97 | [Hershey Kiss](https://open.spotify.com/track/35FdQMOqXsK23qBA4c9nJg) | [Naomi](https://open.spotify.com/artist/7kCkigPAOvUemaGziItnCo), [SLM](https://open.spotify.com/artist/5QHTLKljfEpL3ne0vopw3r) | [Hershey Kiss](https://open.spotify.com/album/4VxBxBwI53yqjCXJVwrfFI) | 2:08 |
 | 98 | [WAHALA RIDDIM](https://open.spotify.com/track/7iWZZV4s3dbmvCrA01s8JT) | [THEHONESTGUY](https://open.spotify.com/artist/5Pqfj0BtkBBdvxrAhfOdIt) | [DON'T DISTURB THE GROOVE: AFROSOUL \(DELUXE\)](https://open.spotify.com/album/6qVzB5GJrWScu2kZUkfVwn) | 3:22 |
 | 99 | [Past Life](https://open.spotify.com/track/4Ckl9wqbIhMIbQCw0nTNyX) | [Maddee Ritter](https://open.spotify.com/artist/7lRmMHNCYeMP14S7ArmF1A) | [Past Life](https://open.spotify.com/album/32vwxGRTcO4fo4dSzXsBsP) | 3:04 |

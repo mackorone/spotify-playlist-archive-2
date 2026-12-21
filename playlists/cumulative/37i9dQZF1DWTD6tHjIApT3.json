@@ -43857,6 +43857,24 @@
     },
     {
       "album": {
+        "name": "\u3042\u306e\u9803\u6b7b\u3093\u3067\u3057\u307e\u308f\u306a\u304f\u3066\u3088\u304b\u3063\u305f",
+        "url": "https://open.spotify.com/album/64owHG8ImfQYjVDmcUgBAT"
+      },
+      "artists": [
+        {
+          "name": "ReoNa",
+          "url": "https://open.spotify.com/artist/2SIBY7Jwq1kYng12Zguo3C"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254040,
+      "name": "\u3042\u306e\u9803\u6b7b\u3093\u3067\u3057\u307e\u308f\u306a\u304f\u3066\u3088\u304b\u3063\u305f",
+      "url": "https://open.spotify.com/track/2L4zA7lGIdYKieirCAD1PK"
+    },
+    {
+      "album": {
         "name": "\u3042\u307e\u306e\u3058\u3083\u304f\u30d2\u30fc\u30ed\u30fc",
         "url": "https://open.spotify.com/album/7jKdFjmbk6BJ98V0yiqEK3"
       },
@@ -58202,7 +58220,7 @@
       ],
       "date_added": "2026-02-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 277800,
       "name": "\u4eca\u65e5\u3068\u3044\u3046\u65e5\u3092",
       "url": "https://open.spotify.com/track/2iZFyqTZpXgh6mZFxvHtgS"

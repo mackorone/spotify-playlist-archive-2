@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 256037,
+  "num_followers": 256038,
   "original_name": "This Is Cultura Prof\u00e9tica",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAABCyQRrIWuQ3AgoyC54vunN",
+  "snapshot_id": "ayXJAAAAAAC8Dz4aI7SVPZnOZ2kdBpX5",
   "tracks": [
     {
       "added_at": null,
@@ -327,22 +327,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "M. O. T. A.",
-        "url": "https://open.spotify.com/album/480KRHziOVWmBEuXX5MB6N"
-      },
-      "artists": [
-        {
-          "name": "Cultura Prof\u00e9tica",
-          "url": "https://open.spotify.com/artist/65HuWBUC1d8ty1q6J42Nfi"
-        }
-      ],
-      "duration_ms": 349226,
-      "name": "Ritmo Que Pesa",
-      "url": "https://open.spotify.com/track/0GNgWD17OTCcxPJ78ynXwY"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Solo Un Eco",
         "url": "https://open.spotify.com/album/5UHNIjot3Su72sWvuuy0WH"
       },
@@ -355,6 +339,22 @@
       "duration_ms": 285117,
       "name": "Solo Un Eco",
       "url": "https://open.spotify.com/track/4SBZcKzK0Vhat4I6u1ogXh"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "M. O. T. A.",
+        "url": "https://open.spotify.com/album/480KRHziOVWmBEuXX5MB6N"
+      },
+      "artists": [
+        {
+          "name": "Cultura Prof\u00e9tica",
+          "url": "https://open.spotify.com/artist/65HuWBUC1d8ty1q6J42Nfi"
+        }
+      ],
+      "duration_ms": 349226,
+      "name": "Ritmo Que Pesa",
+      "url": "https://open.spotify.com/track/0GNgWD17OTCcxPJ78ynXwY"
     },
     {
       "added_at": null,

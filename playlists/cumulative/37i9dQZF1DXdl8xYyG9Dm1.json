@@ -1144,7 +1144,7 @@
       ],
       "date_added": "2026-05-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 215040,
       "name": "BARA BARA",
       "url": "https://open.spotify.com/track/3yAYLtB0WUSd3XBvBtWf2r"
@@ -7914,6 +7914,28 @@
       "duration_ms": 161428,
       "name": "Rebel Music",
       "url": "https://open.spotify.com/track/6Yao9XJedGa6cFON02GIVV"
+    },
+    {
+      "album": {
+        "name": "PRINCE MOULA$: COURONNEMENT (Deluxe)",
+        "url": "https://open.spotify.com/album/77nfk0TWv98nqkVxVfxeLd"
+      },
+      "artists": [
+        {
+          "name": "Lamoula$",
+          "url": "https://open.spotify.com/artist/4cNtgPYsS8zJp72VrSky1L"
+        },
+        {
+          "name": "d\u00f8pelym",
+          "url": "https://open.spotify.com/artist/6CIALFc80ExDhcy2xI6eJs"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152920,
+      "name": "Redemption",
+      "url": "https://open.spotify.com/track/4fSyJWeJoKVTYFN1dl2QCD"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9mHcd54VItZ.md) - [plain]
 
 > The best new and classic South African Rock\. Cover: Vreemd
 
-[Spotify](https://open.spotify.com/user/spotify) - 29,077 likes - 50 songs - 2 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 29,078 likes - 50 songs - 2 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,9 +23,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9mHcd54VItZ.md) - [plain]
 | 13 | [A Date With Myself](https://open.spotify.com/track/4pGeeJPxrPNDAcZqp5FAKk) | [Reverend Beat\-Man](https://open.spotify.com/artist/0QadvhbAld0b6jk5ei3b5S), [Bye Beneco](https://open.spotify.com/artist/3kMHWNlRYrb3c6NpmP8EQh) | [Blood Orange \- 6 Irritating variations in Psychedelic Blues](https://open.spotify.com/album/2lJmjsUuI60XJzR35aRObq) | 4:07 |
 | 14 | [Hoe Nou?](https://open.spotify.com/track/5woFmhSriTtpjYcaho6Ici) | [Die Heuwels Fantasties](https://open.spotify.com/artist/0FrkoXLOCHCWfMXw10Apxb), [Die Piesangskille](https://open.spotify.com/artist/0ziQukaJM4x6Wgus61oFrS), [Johan Viljoen](https://open.spotify.com/artist/5sLYgGnmf2ra6V7hLHbvG8) | [Hoe Nou?](https://open.spotify.com/album/0V6lrn2sG7eTXkJitsPjDC) | 2:59 |
 | 15 | [Penguin Small](https://open.spotify.com/track/3wxY93aaiHl4NAkPN2QgYy) | [Metro Villa](https://open.spotify.com/artist/5ix8M9VgoCHupwSJu5022W) | [Penguin Small](https://open.spotify.com/album/6vckJ8klWEbGiHSRMQYM3Y) | 4:27 |
-| 16 | [not your wife](https://open.spotify.com/track/6vahp1JzG4nrgq7Acb2QLC) | [Coasters](https://open.spotify.com/artist/4VjyjBUcEwwx4xqtU359Ep) | [not your wife](https://open.spotify.com/album/5AjiZWW1elqJecfnCKMKUA) | 3:45 |
+| 16 | [Ryk Met Tyd](https://open.spotify.com/track/2LhwiVyryaBgqfUSbYNlZZ) | [Barto](https://open.spotify.com/artist/4gzfjw2nlFFo1tda8jgJbG), [Zaan Sonnekus](https://open.spotify.com/artist/1QsjWZGFjaIYKyvxaQUJuR) | [Ryk Met Tyd](https://open.spotify.com/album/15VflOMtWCTGAndX9rfoct) | 2:28 |
 | 17 | [DORP OPFOK](https://open.spotify.com/track/4LjLQRfvGD5PP4RDOuKHdw) | [Bloumoord](https://open.spotify.com/artist/0BKNk93PhvcdLj5Jgtttaa) | [DORP OPFOK](https://open.spotify.com/album/1SxAhHPUSuPMbVwsCVeb7T) | 2:39 |
-| 18 | [Ryk Met Tyd](https://open.spotify.com/track/2LhwiVyryaBgqfUSbYNlZZ) | [Barto](https://open.spotify.com/artist/4gzfjw2nlFFo1tda8jgJbG), [Zaan Sonnekus](https://open.spotify.com/artist/1QsjWZGFjaIYKyvxaQUJuR) | [Ryk Met Tyd](https://open.spotify.com/album/15VflOMtWCTGAndX9rfoct) | 2:28 |
+| 18 | [not your wife](https://open.spotify.com/track/6vahp1JzG4nrgq7Acb2QLC) | [Coasters](https://open.spotify.com/artist/4VjyjBUcEwwx4xqtU359Ep) | [not your wife](https://open.spotify.com/album/5AjiZWW1elqJecfnCKMKUA) | 3:45 |
 | 19 | [I'm the Evidence](https://open.spotify.com/track/6fYgcG1G63KpfaL3SU8tA9) | [Babette](https://open.spotify.com/artist/4U4ZzduTBxu3bSKxWo3DJa) | [I'm the Evidence](https://open.spotify.com/album/0OGhqFPTEVOLek3f3dnITp) | 3:12 |
 | 20 | [Vlugteling](https://open.spotify.com/track/6rhIzSp4KslsMpEUtTLgdj) | [Die Heuwels Fantasties](https://open.spotify.com/artist/0FrkoXLOCHCWfMXw10Apxb) | [Vlugteling](https://open.spotify.com/album/6bmbl1gbnzMfYDqSRiUNuj) | 3:48 |
 | 21 | [Switserland](https://open.spotify.com/track/7GNaA2fTrWArAos25hjnvZ) | [Skobbejakus](https://open.spotify.com/artist/1nZW9M9Dq7Fu9yYAByFAR9) | [Switserland](https://open.spotify.com/album/2Ppsaq6HdruaVnAs2YGW48) | 3:43 |

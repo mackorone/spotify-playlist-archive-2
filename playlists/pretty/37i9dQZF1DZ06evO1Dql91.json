@@ -6,24 +6,8 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAADW+sYJLBZJOU0ge/vM/v/S",
+  "snapshot_id": "ayXJAAAAAADHz+CzQae86100elelex6B",
   "tracks": [
-    {
-      "added_at": null,
-      "album": {
-        "name": "INFINITY SONG",
-        "url": "https://open.spotify.com/album/3Soghp3FR1HNqmHjQktQT4"
-      },
-      "artists": [
-        {
-          "name": "Infinity Song",
-          "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
-        }
-      ],
-      "duration_ms": 221000,
-      "name": "Hurricane",
-      "url": "https://open.spotify.com/track/7eN33HacgLXQbJYWl7oARA"
-    },
     {
       "added_at": null,
       "album": {
@@ -43,6 +27,22 @@
       "duration_ms": 146738,
       "name": "Oops",
       "url": "https://open.spotify.com/track/5HUqlNEKgLwBiPfpK9wBaX"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "INFINITY SONG",
+        "url": "https://open.spotify.com/album/3Soghp3FR1HNqmHjQktQT4"
+      },
+      "artists": [
+        {
+          "name": "Infinity Song",
+          "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
+        }
+      ],
+      "duration_ms": 221000,
+      "name": "Hurricane",
+      "url": "https://open.spotify.com/track/7eN33HacgLXQbJYWl7oARA"
     },
     {
       "added_at": null,
@@ -115,18 +115,30 @@
     {
       "added_at": null,
       "album": {
-        "name": "INFINITY SONG",
-        "url": "https://open.spotify.com/album/3Soghp3FR1HNqmHjQktQT4"
+        "name": "THE BRIDGE",
+        "url": "https://open.spotify.com/album/136DnJdQKnudDjbqn97oNV"
       },
       "artists": [
         {
+          "name": "Tobe Nwigwe",
+          "url": "https://open.spotify.com/artist/3Qh89pgJeZq6d8uM1bTot3"
+        },
+        {
           "name": "Infinity Song",
           "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
+        },
+        {
+          "name": "Fat Nwigwe",
+          "url": "https://open.spotify.com/artist/6vKEwTQ0TVz0aJoobvLG1Y"
+        },
+        {
+          "name": "The Cavemen.",
+          "url": "https://open.spotify.com/artist/1cnBVQulaNSvbind6A0dVD"
         }
       ],
-      "duration_ms": 177466,
-      "name": "Sayonara",
-      "url": "https://open.spotify.com/track/3W2yA6zPsnPWgPs4mg1qB2"
+      "duration_ms": 154000,
+      "name": "WHAT LOVERS DO",
+      "url": "https://open.spotify.com/track/01FJTTSRharY3U5JUzzgkj"
     },
     {
       "added_at": null,
@@ -183,34 +195,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "THE BRIDGE",
-        "url": "https://open.spotify.com/album/136DnJdQKnudDjbqn97oNV"
-      },
-      "artists": [
-        {
-          "name": "Tobe Nwigwe",
-          "url": "https://open.spotify.com/artist/3Qh89pgJeZq6d8uM1bTot3"
-        },
-        {
-          "name": "Infinity Song",
-          "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
-        },
-        {
-          "name": "Fat Nwigwe",
-          "url": "https://open.spotify.com/artist/6vKEwTQ0TVz0aJoobvLG1Y"
-        },
-        {
-          "name": "The Cavemen.",
-          "url": "https://open.spotify.com/artist/1cnBVQulaNSvbind6A0dVD"
-        }
-      ],
-      "duration_ms": 154000,
-      "name": "WHAT LOVERS DO",
-      "url": "https://open.spotify.com/track/01FJTTSRharY3U5JUzzgkj"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "INFINITY SONG",
         "url": "https://open.spotify.com/album/3Soghp3FR1HNqmHjQktQT4"
       },
@@ -220,9 +204,25 @@
           "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
         }
       ],
-      "duration_ms": 164000,
-      "name": "One Foot Out",
-      "url": "https://open.spotify.com/track/6vN17zWkoRVfruu9JjUQox"
+      "duration_ms": 177466,
+      "name": "Sayonara",
+      "url": "https://open.spotify.com/track/3W2yA6zPsnPWgPs4mg1qB2"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Metamorphosis Complete",
+        "url": "https://open.spotify.com/album/0mfdTcr1Y7vlMSXDpKAZ2G"
+      },
+      "artists": [
+        {
+          "name": "Infinity Song",
+          "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
+        }
+      ],
+      "duration_ms": 182105,
+      "name": "I Want You Back",
+      "url": "https://open.spotify.com/track/3wk5UPZ5cVFD6rBpQsFQyD"
     },
     {
       "added_at": null,
@@ -263,22 +263,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Metamorphosis Complete",
-        "url": "https://open.spotify.com/album/0mfdTcr1Y7vlMSXDpKAZ2G"
-      },
-      "artists": [
-        {
-          "name": "Infinity Song",
-          "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
-        }
-      ],
-      "duration_ms": 182105,
-      "name": "I Want You Back",
-      "url": "https://open.spotify.com/track/3wk5UPZ5cVFD6rBpQsFQyD"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "INFINITY SONG",
         "url": "https://open.spotify.com/album/3Soghp3FR1HNqmHjQktQT4"
       },
@@ -288,9 +272,25 @@
           "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
         }
       ],
-      "duration_ms": 226600,
-      "name": "Stranger Danger",
-      "url": "https://open.spotify.com/track/3B4Bt4Ygb8TfosDDfE9Cdu"
+      "duration_ms": 164000,
+      "name": "One Foot Out",
+      "url": "https://open.spotify.com/track/6vN17zWkoRVfruu9JjUQox"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Metamorphosis Complete",
+        "url": "https://open.spotify.com/album/0mfdTcr1Y7vlMSXDpKAZ2G"
+      },
+      "artists": [
+        {
+          "name": "Infinity Song",
+          "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
+        }
+      ],
+      "duration_ms": 234691,
+      "name": "The Sunshine",
+      "url": "https://open.spotify.com/track/6iefEnldbME0ecUsWYgbgC"
     },
     {
       "added_at": null,
@@ -331,22 +331,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Metamorphosis Complete",
-        "url": "https://open.spotify.com/album/0mfdTcr1Y7vlMSXDpKAZ2G"
-      },
-      "artists": [
-        {
-          "name": "Infinity Song",
-          "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
-        }
-      ],
-      "duration_ms": 234691,
-      "name": "The Sunshine",
-      "url": "https://open.spotify.com/track/6iefEnldbME0ecUsWYgbgC"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "INFINITY SONG",
         "url": "https://open.spotify.com/album/3Soghp3FR1HNqmHjQktQT4"
       },
@@ -356,9 +340,9 @@
           "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
         }
       ],
-      "duration_ms": 259000,
-      "name": "Running Away",
-      "url": "https://open.spotify.com/track/2CLaCt1UjX7Xv1wxHad7ng"
+      "duration_ms": 226600,
+      "name": "Stranger Danger",
+      "url": "https://open.spotify.com/track/3B4Bt4Ygb8TfosDDfE9Cdu"
     },
     {
       "added_at": null,
@@ -424,9 +408,9 @@
           "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
         }
       ],
-      "duration_ms": 188800,
-      "name": "Deja Vu",
-      "url": "https://open.spotify.com/track/3EZYDNYoR4FjqSQB5gwkDk"
+      "duration_ms": 259000,
+      "name": "Running Away",
+      "url": "https://open.spotify.com/track/2CLaCt1UjX7Xv1wxHad7ng"
     },
     {
       "added_at": null,
@@ -479,6 +463,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "INFINITY SONG",
+        "url": "https://open.spotify.com/album/3Soghp3FR1HNqmHjQktQT4"
+      },
+      "artists": [
+        {
+          "name": "Infinity Song",
+          "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
+        }
+      ],
+      "duration_ms": 188800,
+      "name": "Deja Vu",
+      "url": "https://open.spotify.com/track/3EZYDNYoR4FjqSQB5gwkDk"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Mad Love",
         "url": "https://open.spotify.com/album/5qmLJG8mG05p5R9Gu2ckGn"
       },
@@ -515,22 +515,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mad Love (Deluxe)",
-        "url": "https://open.spotify.com/album/3lJ4EW6gMM4tUXgt6fXnAS"
-      },
-      "artists": [
-        {
-          "name": "Infinity Song",
-          "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
-        }
-      ],
-      "duration_ms": 234649,
-      "name": "Mr. Pessimistic",
-      "url": "https://open.spotify.com/track/2qhgNcJsn5eqPaO0YOgWyG"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Metamorphosis Complete",
         "url": "https://open.spotify.com/album/0mfdTcr1Y7vlMSXDpKAZ2G"
       },
@@ -543,6 +527,22 @@
       "duration_ms": 200551,
       "name": "More Beautiful",
       "url": "https://open.spotify.com/track/3ZPG1HLi5JCidWkB0eCJEQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mad Love (Deluxe)",
+        "url": "https://open.spotify.com/album/3lJ4EW6gMM4tUXgt6fXnAS"
+      },
+      "artists": [
+        {
+          "name": "Infinity Song",
+          "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
+        }
+      ],
+      "duration_ms": 234649,
+      "name": "Mr. Pessimistic",
+      "url": "https://open.spotify.com/track/2qhgNcJsn5eqPaO0YOgWyG"
     },
     {
       "added_at": null,
@@ -583,6 +583,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Hater's Anthem (Sped Up)",
+        "url": "https://open.spotify.com/album/7Jm3OI7cJLCCn22qe43lw9"
+      },
+      "artists": [
+        {
+          "name": "Infinity Song",
+          "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
+        }
+      ],
+      "duration_ms": 155971,
+      "name": "Hater's Anthem - Sped Up",
+      "url": "https://open.spotify.com/track/7IfFgAh3A3mUBgbo6Lx2Rk"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Mad Love (Deluxe)",
         "url": "https://open.spotify.com/album/3lJ4EW6gMM4tUXgt6fXnAS"
       },
@@ -603,22 +619,6 @@
       "duration_ms": 185786,
       "name": "Mad Love Remix ft. Tobe Nwigwe, Rapsody - Remix",
       "url": "https://open.spotify.com/track/57aYK12Z6JuvqXg3n16683"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Hater's Anthem (Sped Up)",
-        "url": "https://open.spotify.com/album/7Jm3OI7cJLCCn22qe43lw9"
-      },
-      "artists": [
-        {
-          "name": "Infinity Song",
-          "url": "https://open.spotify.com/artist/2PZThLYBW7XtcYVzQms8oM"
-        }
-      ],
-      "duration_ms": 155971,
-      "name": "Hater's Anthem - Sped Up",
-      "url": "https://open.spotify.com/track/7IfFgAh3A3mUBgbo6Lx2Rk"
     },
     {
       "added_at": null,

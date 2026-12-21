@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ntWKaOqGAp.md) - [plain]
 
 > 日本ロックシーンの話題曲をひとつのプレイリストに。The biggest Japanese rock hits right now\. Cover: 羊文学 Hitsujibungaku
 
-[Spotify](https://open.spotify.com/user/spotify) - 272,883 likes - 100 songs - 6 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 272,869 likes - 100 songs - 6 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ntWKaOqGAp.md) - [plain]
 | 19 | [TRICK STAR](https://open.spotify.com/track/4Pt00G3XrrhXOxXCUvhBKX) | [go!go!vanillas](https://open.spotify.com/artist/0aqPTOZlKG6ltJHv7BNlsm) | [TRICK STAR](https://open.spotify.com/album/5OjXQWEixp2wKn6XvfcOfM) | 4:22 |
 | 20 | [ちっちゃな無敵](https://open.spotify.com/track/1ZWQky47aln8hsZzSK6u9e) | [SPITZ](https://open.spotify.com/artist/5kjGRHClVacSyllOUqU1S0) | [kettle](https://open.spotify.com/album/6NWKcj82F5EDqqxNh4J68Z) | 3:48 |
 | 21 | [花束 サンボマスターとアイナ・ジ・エンド](https://open.spotify.com/track/2lgnjzDcEXnvLog0f1isrx) | [Sambomaster](https://open.spotify.com/artist/5ydDSP9qSxEOlHWnpbblFB), [AiNA THE END](https://open.spotify.com/artist/5k7KS34gxQbzdQaXWSOVKC) | [花束 サンボマスターとアイナ・ジ・エンド](https://open.spotify.com/album/3Uzrmh2zIXrYUtcLDsLHNS) | 5:35 |
-| 22 | [SATISFIED?? \- feat\. Awich & Aske](https://open.spotify.com/track/3f8RjT0uYIvpm1QWkIOohi) | [Paledusk](https://open.spotify.com/artist/2GWuBfYdmPB91krBNQavHa), [Awich](https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5), [Shimizu Eisuke](https://open.spotify.com/artist/2E1EqsTx4PIY1eezC953Bd) | [SATISFIED?? \(feat\. Awich & Aske\)](https://open.spotify.com/album/0bMWCdYBWWjjmb8G5sipYU) | 3:55 |
+| 22 | [SATISFIED?? \- feat\. Awich & Aske](https://open.spotify.com/track/3f8RjT0uYIvpm1QWkIOohi) | [Paledusk](https://open.spotify.com/artist/2GWuBfYdmPB91krBNQavHa), [Awich](https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5), [Age Factory](https://open.spotify.com/artist/7pgRyTH4nTH4KoruoGuAQo) | [SATISFIED?? \(feat\. Awich & Aske\)](https://open.spotify.com/album/0bMWCdYBWWjjmb8G5sipYU) | 3:55 |
 | 23 | [friends](https://open.spotify.com/track/0GmoaRUMIFYGZB8o6e1aox) | [SATOH](https://open.spotify.com/artist/5JHlNfEowjO3TBglD42vAi) | [Friends](https://open.spotify.com/album/0h41zQoFKXDnDNmOp3mBs2) | 2:32 |
 | 24 | [パイナップル](https://open.spotify.com/track/60p5CERWpAwFiNDKwU63ZC) | [shukatsuclub](https://open.spotify.com/artist/3R2FK3WS1nBCJuaerq98Ra) | [現代ロックバンド化学](https://open.spotify.com/album/7u7Y58r44WeK9lR6SeBXz7) | 3:41 |
 | 25 | [共犯](https://open.spotify.com/track/5P3Nmg0jSYfrSKoYonTGan) | [Mrs\. GREEN APPLE](https://open.spotify.com/artist/4QvgGvpgzgyUOo8Yp8LDm9) | [POPS](https://open.spotify.com/album/6P9uFbVs2E1DlQwBZufJ5g) | 3:51 |

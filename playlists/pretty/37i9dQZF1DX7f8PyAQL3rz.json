@@ -1,6 +1,6 @@
 {
   "description": "deixa elaaa, deixa ela dan\u00e7ar \ud83c\udde7\ud83c\uddf7 \ud83c\uddef\ud83c\uddf2",
-  "num_followers": 1420943,
+  "num_followers": 1420866,
   "original_name": "creme",
   "owner": {
     "name": "Spotify",
@@ -1167,30 +1167,6 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
-        "name": "Quebrando as Regras",
-        "url": "https://open.spotify.com/album/7r9F7849Lhb82n8GBQ1iMI"
-      },
-      "artists": [
-        {
-          "name": "DJ GHP",
-          "url": "https://open.spotify.com/artist/57Sr5qqqbks2nPwsK0ZYA9"
-        },
-        {
-          "name": "Danzo",
-          "url": "https://open.spotify.com/artist/5ZyT4ZJtpQdihQ7MTMTluE"
-        },
-        {
-          "name": "Boaventura",
-          "url": "https://open.spotify.com/artist/0HNv7LfoPFCBtfdeiFIXPe"
-        }
-      ],
-      "duration_ms": 162535,
-      "name": "Quebrando as Regras",
-      "url": "https://open.spotify.com/track/3QFjFQAm6t944ntU7lE2ZW"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
         "name": "TODAS AS VEZES",
         "url": "https://open.spotify.com/album/1eZ8D2Mvu6w4yn0Pf8KqZo"
       },
@@ -1211,6 +1187,30 @@
       "duration_ms": 170476,
       "name": "TODAS AS VEZES",
       "url": "https://open.spotify.com/track/5zIZ8Z1ENlQZFPxTvq7gQy"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
+        "name": "Quebrando as Regras",
+        "url": "https://open.spotify.com/album/7r9F7849Lhb82n8GBQ1iMI"
+      },
+      "artists": [
+        {
+          "name": "DJ GHP",
+          "url": "https://open.spotify.com/artist/57Sr5qqqbks2nPwsK0ZYA9"
+        },
+        {
+          "name": "Danzo",
+          "url": "https://open.spotify.com/artist/5ZyT4ZJtpQdihQ7MTMTluE"
+        },
+        {
+          "name": "Boaventura",
+          "url": "https://open.spotify.com/artist/0HNv7LfoPFCBtfdeiFIXPe"
+        }
+      ],
+      "duration_ms": 162535,
+      "name": "Quebrando as Regras",
+      "url": "https://open.spotify.com/track/3QFjFQAm6t944ntU7lE2ZW"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -1343,34 +1343,6 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
-        "name": "BAILA IGUAL VINI",
-        "url": "https://open.spotify.com/album/2dq5BaKXGJDum1p169N8vM"
-      },
-      "artists": [
-        {
-          "name": "Arthurzim",
-          "url": "https://open.spotify.com/artist/60chcKrdgEA7TZbi4fWVri"
-        },
-        {
-          "name": "3X",
-          "url": "https://open.spotify.com/artist/46VTErrP5GnZwq602AEVLp"
-        },
-        {
-          "name": "OLIE",
-          "url": "https://open.spotify.com/artist/3lhjMeQAJL0YU6Hc4MGPTl"
-        },
-        {
-          "name": "JHXW",
-          "url": "https://open.spotify.com/artist/6DsMACWhJ5AgWLkZA2f5BV"
-        }
-      ],
-      "duration_ms": 160718,
-      "name": "BAILA IGUAL VINI",
-      "url": "https://open.spotify.com/track/4GNQdhAwDz6Qv1Wa8Lx6zH"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
         "name": "Escolhas",
         "url": "https://open.spotify.com/album/1a6S7FW7Qh1xBYVsXEH34S"
       },
@@ -1399,6 +1371,34 @@
       "duration_ms": 181079,
       "name": "Escolhas",
       "url": "https://open.spotify.com/track/1Mr9eFlc36B0geFXvVvNEA"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
+        "name": "BAILA IGUAL VINI",
+        "url": "https://open.spotify.com/album/2dq5BaKXGJDum1p169N8vM"
+      },
+      "artists": [
+        {
+          "name": "Arthurzim",
+          "url": "https://open.spotify.com/artist/60chcKrdgEA7TZbi4fWVri"
+        },
+        {
+          "name": "3X",
+          "url": "https://open.spotify.com/artist/46VTErrP5GnZwq602AEVLp"
+        },
+        {
+          "name": "OLIE",
+          "url": "https://open.spotify.com/artist/3lhjMeQAJL0YU6Hc4MGPTl"
+        },
+        {
+          "name": "JHXW",
+          "url": "https://open.spotify.com/artist/6DsMACWhJ5AgWLkZA2f5BV"
+        }
+      ],
+      "duration_ms": 160718,
+      "name": "BAILA IGUAL VINI",
+      "url": "https://open.spotify.com/track/4GNQdhAwDz6Qv1Wa8Lx6zH"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -1523,26 +1523,6 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
-        "name": "Vida de Artista",
-        "url": "https://open.spotify.com/album/3vCjRSz8OpybU8LVogPjlI"
-      },
-      "artists": [
-        {
-          "name": "Vinta",
-          "url": "https://open.spotify.com/artist/5xcDWx5ijKmZyxlgbtcK0C"
-        },
-        {
-          "name": "Lil Paul",
-          "url": "https://open.spotify.com/artist/34hDRGnxDke2duRqJeuQ8p"
-        }
-      ],
-      "duration_ms": 147709,
-      "name": "Vida de Artista",
-      "url": "https://open.spotify.com/track/2w42bB8uvyi59WwBnxEza0"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
         "name": "ME LIGA TALVEZ",
         "url": "https://open.spotify.com/album/3ZBKZUecCRlDvjZfm2qD37"
       },
@@ -1571,6 +1551,26 @@
       "duration_ms": 246281,
       "name": "ME LIGA TALVEZ",
       "url": "https://open.spotify.com/track/4Drxhk99UAGU6HTWNhOw9M"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
+        "name": "Vida de Artista",
+        "url": "https://open.spotify.com/album/3vCjRSz8OpybU8LVogPjlI"
+      },
+      "artists": [
+        {
+          "name": "Vinta",
+          "url": "https://open.spotify.com/artist/5xcDWx5ijKmZyxlgbtcK0C"
+        },
+        {
+          "name": "Lil Paul",
+          "url": "https://open.spotify.com/artist/34hDRGnxDke2duRqJeuQ8p"
+        }
+      ],
+      "duration_ms": 147709,
+      "name": "Vida de Artista",
+      "url": "https://open.spotify.com/track/2w42bB8uvyi59WwBnxEza0"
     },
     {
       "added_at": "2026-12-11 03:01:49",

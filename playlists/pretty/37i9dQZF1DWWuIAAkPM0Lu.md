@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 
 > Endelig fredag, og endelig ny musik bl.a\. med andreas odbjerg & Søren Torpegaard Lund, dreng&piger og mange flere!!!
 
-[Spotify](https://open.spotify.com/user/spotify) - 130,888 likes - 48 songs - 2 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 130,884 likes - 48 songs - 2 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 | 37 | [Test Us](https://open.spotify.com/track/6evT7rbqpZvhT9mCOdEfl7) | [Silva Bumpa](https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf), [Kepler.](https://open.spotify.com/artist/4yGWhPE8bcrYShFXg6iCxV) | [Test Us](https://open.spotify.com/album/3wtHhtb6JvifR0bQSfemot) | 2:57 |
 | 38 | [Sunrise](https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs) | [Swimming Paul](https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s) | [Sunrise](https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY) | 3:35 |
 | 39 | [Pick Up The Phone](https://open.spotify.com/track/2T52ny8eiUtP5Pxz2kFqJa) | [jahanam](https://open.spotify.com/artist/0dFS2JcZHhNxg3bxjvHXXa) | [Born 2 Fuck EP](https://open.spotify.com/album/3iGBiGLAt3tFWPKbtn5LFo) | 3:55 |
-| 40 | [ICY \(TAKE IT OFF\) \- + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) \[+ Blusher\]](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
+| 40 | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
 | 41 | [GIRL FUCK THAT](https://open.spotify.com/track/0XAmhwkC74faoKyXOU7X3g) | [MASIV](https://open.spotify.com/artist/65f4aEVM0VBaWO3uxlx5hm), [Alice Ai](https://open.spotify.com/artist/3Pst9XlmCk0NKGGy3kVvvP) | [GIRL FUCK THAT](https://open.spotify.com/album/3F1GAPfCsAc2h5MnKlnFI7) | 3:15 |
 | 42 | [The Prince of Stockholm](https://open.spotify.com/track/4aKDECAJb3HjhRjPHFtTGf) | [Tengil](https://open.spotify.com/artist/5xoEhh8lF3uEl45Q7fqBWK) | [The Prince of Stockholm](https://open.spotify.com/album/7eW1wLXu6QDH5Q1xH8z1KR) | 2:49 |
 | 43 | [it's friday](https://open.spotify.com/track/2ZZ4R4dNMXw4yxc1klHeWX) | [Lil & Poe](https://open.spotify.com/artist/3WTQEukh0PaEvD7FCx8zch) | [it's friday](https://open.spotify.com/album/4z5NNGUAXwYRj5s5FPVIFo) | 2:18 |

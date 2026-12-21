@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2VXwwgu0PzV.md) - [plain]
 
 > Music for when you've got your Jesus on and your swag up \. Cover: yoyo michael
 
-[Spotify](https://open.spotify.com/user/spotify) - 90,981 likes - 105 songs - 6 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 91,015 likes - 105 songs - 6 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

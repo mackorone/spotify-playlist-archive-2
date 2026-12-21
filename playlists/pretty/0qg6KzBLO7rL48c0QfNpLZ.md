@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0qg6KzBLO7rL48c0QfNpLZ.md) - [plain]
 
 > The Best Background Winter Chill House Chillout Music to listen to while Work, Chilling, Sleeping, Sleep, Work Focus, Relax, Relaxing Music, Lounge, Home, Bed, Calm Chillout Music, Bedroom 🌃
 
-[Intact Records](https://open.spotify.com/user/31lz25atk5q6vg7birxgadlagw7q) - 106,121 likes - 139 songs - 6 hr 32 min
+[Intact Records](https://open.spotify.com/user/31lz25atk5q6vg7birxgadlagw7q) - 106,118 likes - 139 songs - 6 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -142,10 +142,10 @@ pretty - [cumulative](/playlists/cumulative/0qg6KzBLO7rL48c0QfNpLZ.md) - [plain]
 | 132 | [Back To You](https://open.spotify.com/track/2u55jYKM1ABf1gowucOPEJ) | [ZYRS](https://open.spotify.com/artist/5NiAPSRIyDQ5HtUpvwz4yX), [2FarAway](https://open.spotify.com/artist/0m0DFcA4Bg5HemIW0vQ4U3) | [Back To You](https://open.spotify.com/album/3PlRq4JCgzjRHLClgtLiTv) | 2:54 |
 | 133 | [Over Me](https://open.spotify.com/track/5WzVwbWsptciD9ZzxRS2OB) | [linequat](https://open.spotify.com/artist/49PsUQX8IbmpwcTWHG9OWy) | [Over Me](https://open.spotify.com/album/7Byuapp6gKX87gGMNf0dkM) | 2:17 |
 | 134 | [Every Car Crash](https://open.spotify.com/track/0hzjfxRDn3HiZQhgfQdFpp) | [Graham Elson](https://open.spotify.com/artist/5STNspBgAisiRQ6gdlWHy7) | [Every Car Crash](https://open.spotify.com/album/7ylZcuLtiUNuUoTVDdIs6z) | 3:00 |
-| 135 | [In This Moment](https://open.spotify.com/track/0CGfuIDb3A4mqbGbfhWuDV) | [Thomas Farnon](https://open.spotify.com/artist/21toYB9udeC6Zdi9fJL0wu) | [In This Moment](https://open.spotify.com/album/0s1YsssrFp5zcwNmtwaoKq) | 3:35 |
-| 136 | [Burning the House Down to Kill a Rat \- Genjer\-Genjer](https://open.spotify.com/track/0Lew9L6Y1HKcUVB9FDkNig) | [Polly Side](https://open.spotify.com/artist/0oS6TA5NSgpEUSiePNjXyF) | [Burning the House Down to Kill a Rat \(Genjer\-Genjer\)](https://open.spotify.com/album/7Fo4p9onLfZovSl4RqF4AM) | 3:44 |
-| 137 | [Everything Comes Everything Goes](https://open.spotify.com/track/1kAt6wtFotWCbiSwdNBxy2) | [Sound vs Silence](https://open.spotify.com/artist/0RXn4GE18ZYUPMpwzKM9R9), [Sharad Hirjee](https://open.spotify.com/artist/4L2IMe3mzhFC1SZQ6vMdug) | [Everything Comes Everything Goes](https://open.spotify.com/album/1RJBTUHbsM4JOPvlKnPk6L) | 4:11 |
-| 138 | [Lev Shalem \(Whole Heart\)](https://open.spotify.com/track/3Uxn83se5lLWid39JxKfQ0) | [David’s Line](https://open.spotify.com/artist/50qGLQ7BAiJ8ZqzRQudgin) | [Lev Shalem \(Whole Heart\)](https://open.spotify.com/album/3fNGs9yaaWsXuWZePpyXqn) | 3:52 |
-| 139 | [BLUE SNOWFLAKE](https://open.spotify.com/track/3xpQUaS5brtdLQIJLnQRZi) | [SENSITIVE BEING](https://open.spotify.com/artist/7KM22Ryt03yNfDEwU17wDk) | [BLUE SNOWFLAKE](https://open.spotify.com/album/6y4v1W6FeJhNPOjYtC2hXu) | 4:40 |
+| 135 | [Everything Comes Everything Goes](https://open.spotify.com/track/1kAt6wtFotWCbiSwdNBxy2) | [Sound vs Silence](https://open.spotify.com/artist/0RXn4GE18ZYUPMpwzKM9R9), [Sharad Hirjee](https://open.spotify.com/artist/4L2IMe3mzhFC1SZQ6vMdug) | [Everything Comes Everything Goes](https://open.spotify.com/album/1RJBTUHbsM4JOPvlKnPk6L) | 4:11 |
+| 136 | [Lev Shalem \(Whole Heart\)](https://open.spotify.com/track/3Uxn83se5lLWid39JxKfQ0) | [David’s Line](https://open.spotify.com/artist/50qGLQ7BAiJ8ZqzRQudgin) | [Lev Shalem \(Whole Heart\)](https://open.spotify.com/album/3fNGs9yaaWsXuWZePpyXqn) | 3:52 |
+| 137 | [BLUE SNOWFLAKE](https://open.spotify.com/track/3xpQUaS5brtdLQIJLnQRZi) | [SENSITIVE BEING](https://open.spotify.com/artist/7KM22Ryt03yNfDEwU17wDk) | [BLUE SNOWFLAKE](https://open.spotify.com/album/6y4v1W6FeJhNPOjYtC2hXu) | 4:40 |
+| 138 | [In This Moment](https://open.spotify.com/track/0CGfuIDb3A4mqbGbfhWuDV) | [Thomas Farnon](https://open.spotify.com/artist/21toYB9udeC6Zdi9fJL0wu) | [In This Moment](https://open.spotify.com/album/0s1YsssrFp5zcwNmtwaoKq) | 3:35 |
+| 139 | [Burning the House Down to Kill a Rat \- Genjer\-Genjer](https://open.spotify.com/track/0Lew9L6Y1HKcUVB9FDkNig) | [Polly Side](https://open.spotify.com/artist/0oS6TA5NSgpEUSiePNjXyF) | [Burning the House Down to Kill a Rat \(Genjer\-Genjer\)](https://open.spotify.com/album/7Fo4p9onLfZovSl4RqF4AM) | 3:44 |
 
-Snapshot ID: `AAAs228JsCSN8/La/hqz9nyVJXnqmbLg`
+Snapshot ID: `AAAs3f8jp7WjXjy3nWxoMfu2fNczIPD+`

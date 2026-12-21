@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1WNcEb.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 66,130 likes - 50 songs - 4 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 66,126 likes - 50 songs - 4 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1WNcEb.md) - [plain]
 | 49 | [O Milagre Sou Eu + Deus Está Me Ensinando \(Ao Vivo\)](https://open.spotify.com/track/4JzWqicCz6Qhw3HrVVpLp4) | [Eyshila](https://open.spotify.com/artist/3mbX6eftyC0S5l17m31ZSW) | [O Milagre Sou Eu + Deus Está Me Ensinando \(Ao Vivo\)](https://open.spotify.com/album/4zLHJvlN2JAmKaGg9JEx5l) | 6:33 |
 | 50 | [É Assim Que Eu Quero Te Adorar + Som de um Coração \(Ao Vivo\)](https://open.spotify.com/track/2ydWTetNwvbuXhEDG0yq3V) | [Eyshila](https://open.spotify.com/artist/3mbX6eftyC0S5l17m31ZSW) | [É Assim Que Eu Quero Te Adorar \(Ao Vivo\)](https://open.spotify.com/album/61wOcR7NX5iu1OfYb6V5Rf) | 6:46 |
 
-Snapshot ID: `ayR3gAAAAACcH8ZXhdMyvKuzhyClBMOe`
+Snapshot ID: `ayXJAAAAAAANUPC3rYeTWPPrsFTTTeRm`

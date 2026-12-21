@@ -2,19 +2,19 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXddoYHYnHJ9N.md) - [plain]
 
 ### [Hot Hits Magyarország](https://open.spotify.com/playlist/37i9dQZF1DXddoYHYnHJ9N)
 
-> Az 50 legnépszerűbb dal Magyarországon\. Cover: Szilver
+> Az 50 legnépszerűbb dal Magyarországon\. Cover: Manuel
 
-[Spotify](https://open.spotify.com/user/spotify) - 98,640 likes - 50 songs - 2 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 98,638 likes - 50 songs - 2 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [KABARÉ](https://open.spotify.com/track/6bPbceAs749ikEF9MmtRdu) | [Szilver](https://open.spotify.com/artist/4XsRVYfQgld2414XL85ApN), [Bruno X Spacc](https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv) | [KABARÉ](https://open.spotify.com/album/6aN42QXkHdrpE5iIhxBnG6) | 2:07 |
-| 2 | [rosalinda](https://open.spotify.com/track/6ekULaCgefmHPYd5CMV3BX) | [ByeAlex és a Slepp](https://open.spotify.com/artist/2dmFGufs1lJpgKnb5NyPNS), [Spacc](https://open.spotify.com/artist/2WBiF2qLBQQGRYGvDtYSBM) | [rosalinda](https://open.spotify.com/album/0flv4t88dzWunJLTHkYVze) | 3:10 |
-| 3 | [Hot TopiCC](https://open.spotify.com/track/2LA1yTfQ7uINr0H6NlLj21) | [KKevin](https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5), [VINI](https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV) | [Hot TopiCC](https://open.spotify.com/album/4VNEn3gZzMabqeO4ka4PiV) | 3:06 |
-| 4 | [Padka](https://open.spotify.com/track/1Rz9TZqm5nPfSNDvjGKzhi) | [T\. Danny](https://open.spotify.com/artist/3RDALl5RyRDHPryF1uyWwG) | [Padka](https://open.spotify.com/album/7o0mFLb3L30GmkByJzIcNc) | 4:22 |
-| 5 | [CIA](https://open.spotify.com/track/2uWdrP4brpE5wYmoOb7NzV) | [Marics Peti](https://open.spotify.com/artist/3AL01X7ic44uuE4xsMVPbp), [KKevin](https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5), [DZSINDZSER](https://open.spotify.com/artist/21KbSlLTB46SibVsHzOMp7) | [FUEGO](https://open.spotify.com/album/12kqycJcuxD5hnRsCiBhjG) | 3:00 |
-| 6 | [Rasta G \| Froppi](https://open.spotify.com/track/6JpvtvcPddlXSJLrt4UJOH) | [VINI](https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV) | [Rasta G \| Froppi](https://open.spotify.com/album/6KmokbMuq9K3DWotNKN6ko) | 1:55 |
-| 7 | [Celica](https://open.spotify.com/track/41QGkp0Rk4OcAC7TMkCc2d) | [Manuel](https://open.spotify.com/artist/1O4dvMoyQSIClCii6DSai8) | [Celica](https://open.spotify.com/album/5hypQFrTvhfRH7kJRwsj0R) | 2:53 |
+| 1 | [Celica](https://open.spotify.com/track/41QGkp0Rk4OcAC7TMkCc2d) | [Manuel](https://open.spotify.com/artist/1O4dvMoyQSIClCii6DSai8) | [Celica](https://open.spotify.com/album/5hypQFrTvhfRH7kJRwsj0R) | 2:53 |
+| 2 | [KABARÉ](https://open.spotify.com/track/6bPbceAs749ikEF9MmtRdu) | [Szilver](https://open.spotify.com/artist/4XsRVYfQgld2414XL85ApN), [Bruno X Spacc](https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv) | [KABARÉ](https://open.spotify.com/album/6aN42QXkHdrpE5iIhxBnG6) | 2:07 |
+| 3 | [rosalinda](https://open.spotify.com/track/6ekULaCgefmHPYd5CMV3BX) | [ByeAlex és a Slepp](https://open.spotify.com/artist/2dmFGufs1lJpgKnb5NyPNS), [Spacc](https://open.spotify.com/artist/2WBiF2qLBQQGRYGvDtYSBM) | [rosalinda](https://open.spotify.com/album/0flv4t88dzWunJLTHkYVze) | 3:10 |
+| 4 | [Hot TopiCC](https://open.spotify.com/track/2LA1yTfQ7uINr0H6NlLj21) | [KKevin](https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5), [VINI](https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV) | [Hot TopiCC](https://open.spotify.com/album/4VNEn3gZzMabqeO4ka4PiV) | 3:06 |
+| 5 | [Padka](https://open.spotify.com/track/1Rz9TZqm5nPfSNDvjGKzhi) | [T\. Danny](https://open.spotify.com/artist/3RDALl5RyRDHPryF1uyWwG) | [Padka](https://open.spotify.com/album/7o0mFLb3L30GmkByJzIcNc) | 4:22 |
+| 6 | [CIA](https://open.spotify.com/track/2uWdrP4brpE5wYmoOb7NzV) | [Marics Peti](https://open.spotify.com/artist/3AL01X7ic44uuE4xsMVPbp), [KKevin](https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5), [DZSINDZSER](https://open.spotify.com/artist/21KbSlLTB46SibVsHzOMp7) | [FUEGO](https://open.spotify.com/album/12kqycJcuxD5hnRsCiBhjG) | 3:00 |
+| 7 | [Rasta G \| Froppi](https://open.spotify.com/track/6JpvtvcPddlXSJLrt4UJOH) | [VINI](https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV) | [Rasta G \| Froppi](https://open.spotify.com/album/6KmokbMuq9K3DWotNKN6ko) | 1:55 |
 | 8 | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & the Lizard Wizard\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1), [King Gizzard & The Lizard Wizard](https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn) | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & the Lizard Wizard\) \[From GTAVI: Original Score\]](https://open.spotify.com/album/1V8Qu6CwkBfYucnCWxynq8) | 3:44 |
 | 9 | [SOHA NE FÉLJ](https://open.spotify.com/track/6KRBZkYk0Fs9z3laJTu7pu) | [Moriones](https://open.spotify.com/artist/5Y82XghASZwxaZGe7tJVUJ) | [SOHA NE FÉLJ](https://open.spotify.com/album/0mJmJObPfIwLFII0ufOtHu) | 3:32 |
 | 10 | [SUV 2](https://open.spotify.com/track/7aucJQT8Lnx7WvSMyP0N75) | [DESH](https://open.spotify.com/artist/4dqqy9z09htrVsRiJpoQmw), [Young Fly](https://open.spotify.com/artist/0zmW213tzA7NFv6ESRso7N) | [SUV 2](https://open.spotify.com/album/019iGK5CLJmrwQ5rDND2Th) | 2:19 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXddoYHYnHJ9N.md) - [plain]
 | 49 | [RENDŐR BÁCSI, KÉREM](https://open.spotify.com/track/3RrdbFM2AF1fT9dK70mMRP) | [VZS](https://open.spotify.com/artist/0x57YRyWq4ke3e1Sd9E7SV) | [RENDŐR BÁCSI, KÉREM](https://open.spotify.com/album/185LSkdiE5rEJb0gpDFK3b) | 2:54 |
 | 50 | [BE VAGYOK ZÁRVA](https://open.spotify.com/track/7ovp4mzdzQJHTrRiTyaaAY) | [Beton.Hofi](https://open.spotify.com/artist/5x9gQC3VztdH5mQO5EEi9y) | [BE VAGYOK ZÁRVA](https://open.spotify.com/album/7EUW3MZBp2wgcUQYuPnHb5) | 2:11 |
 
-Snapshot ID: `AAAAAGg4PJ+nLNRerSjIR1mgpmSA7/f4`
+Snapshot ID: `AAAAAA1pZcln/13o5YE66NscKWY6oF1Y`

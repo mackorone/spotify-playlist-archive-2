@@ -4,7 +4,7 @@
 
 > Cutting\-edge dance music emerging from Japan.
 
-104 songs - 7 hr 22 min
+105 songs - 7 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -54,6 +54,7 @@
 | [IYKYK](https://open.spotify.com/track/2lkhdnz6pWlErZuRLnBXTt) | [XG](https://open.spotify.com/artist/0LOK81e9H5lr61HlGGHqwA) | [IYKYK](https://open.spotify.com/album/7wdkikXCR5G3KhzffeTMCL) | 3:00 | 2025-10-24 |  |
 | [Keep us in the loop](https://open.spotify.com/track/6O5GLEknWy44xP432YP2Ex) | [AmPm](https://open.spotify.com/artist/5Xcbv83o11Ez2XPHa1n8Pf) | [Keep us in the loop](https://open.spotify.com/album/4iphPY2yjE09hS7vDryfmU) | 3:15 | 2026-03-25 | 2026-06-11 |
 | [KICK IT OUT \-PAS TASTA remix](https://open.spotify.com/track/0iGtbhZcf7jbXJXNEAJ8G1) | [BOOM BOOM SATELLITES](https://open.spotify.com/artist/0vCGPbugjEi38T41ZHny1o), [PAS TASTA](https://open.spotify.com/artist/38XISC5BMSTkAuKwniV2AS) | [KICK IT OUT \-PAS TASTA remix](https://open.spotify.com/album/51Fezl7Bk0BrbEPdPdvt91) | 3:50 | 2026-10-20 |  |
+| [KICK IT OUT \-Risa Taniguchi remix](https://open.spotify.com/track/2WSASb74LgzZBGKIoMjY2d) | [BOOM BOOM SATELLITES](https://open.spotify.com/artist/0vCGPbugjEi38T41ZHny1o), [Risa Taniguchi](https://open.spotify.com/artist/44HyyC4bGo2Z30zoaaeTxy) | [KICK IT OUT \-Risa Taniguchi remix](https://open.spotify.com/album/2u9bMrmqtJcYmEyG3PRqdW) | 5:43 | 2026-11-15 |  |
 | [KURU KURU HARAJUKU](https://open.spotify.com/track/0J4rHdjYkIRCVn6DvEg7aD) | [Kyary Pamyu Pamyu](https://open.spotify.com/artist/7Gh6fW49xfXLP8DTWaLVJP) | [KURU KURU HARAJUKU](https://open.spotify.com/album/72Rq4jmmzkQ4db2CgliNvP) | 4:17 | 2025-10-24 |  |
 | [Let Me Take You](https://open.spotify.com/track/3mZvGN3AEPqe62Kxl8MfDO) | [Sloppy Disk](https://open.spotify.com/artist/5IEl2TsgM9jO0kkapS5RtB), [KM](https://open.spotify.com/artist/2Nz5XwOa02deTyyS2vw5Wa), [TJO](https://open.spotify.com/artist/1VMMPq9feNkGKD1MUDsdXN) | [Let Me Take You](https://open.spotify.com/album/1wOXDQrX0hEdmgi6o6m1lf) | 3:49 | 2025-10-24 | 2026-04-02 |
 | [Let's go](https://open.spotify.com/track/4uaI8J5stgjiOi8Tmq4o9U) | [DONGURIZU](https://open.spotify.com/artist/1K4Acb9dvEU10jF5pGfJ3v) | [DONGRHYTHM](https://open.spotify.com/album/5o8ATHooApz4U9coWaM8Cw) | 2:26 | 2025-10-24 |  |
@@ -76,7 +77,7 @@
 | [PYFPDD](https://open.spotify.com/track/6sJbKZbCcDvF4udMdtf9uE) | [Shinichi Osawa](https://open.spotify.com/artist/0s9KIyjWtFcsRdKtMECxFp) | [PYFPDD](https://open.spotify.com/album/7CikTOp0SBBM2x2AWdBEhw) | 3:41 | 2026-03-25 |  |
 | [Quiet Town of Tokyo](https://open.spotify.com/track/0kb67RaD8MDgyRNKgLJaFu) | [Shinichiro Yokota](https://open.spotify.com/artist/37CyZqs6qCIOn5nj7L04bV) | [Shinichiro Yokota Presents Do It Again and Again](https://open.spotify.com/album/6mZgfFzwF7kWToQgcUh9me) | 6:06 | 2025-10-24 |  |
 | [Reason](https://open.spotify.com/track/2O9NEC7T5nwhxdRdkoQOcq) | [andrew](https://open.spotify.com/artist/2LMkCtzEvQYGAhXvXiwGCr), [Stupid Kozo](https://open.spotify.com/artist/3f012UB1Piib4r7kKfixDF) | [Reason EP](https://open.spotify.com/album/1DQJ48DnUMiPiVagQWlgbP) | 6:25 | 2026-01-09 | 2026-02-26 |
-| [RESONATE](https://open.spotify.com/track/1mdRxbIa2bhGhx62PWxHK5) | [Surya Hearts](https://open.spotify.com/artist/5aCk9NvlEoOf1t18LKItin) | [RESONATE](https://open.spotify.com/album/2n6Qa6luOJMhzPIE30XmDR) | 2:55 | 2025-11-07 |  |
+| [RESONATE](https://open.spotify.com/track/1mdRxbIa2bhGhx62PWxHK5) | [Surya Hearts](https://open.spotify.com/artist/5aCk9NvlEoOf1t18LKItin) | [RESONATE](https://open.spotify.com/album/2n6Qa6luOJMhzPIE30XmDR) | 2:55 | 2025-11-07 | 2026-12-21 |
 | [Right Now](https://open.spotify.com/track/5mobDbNXNDmjAa0vfiAbB4) | [DJ ADHD](https://open.spotify.com/artist/7hOtK8fa4BkYO3CvLMpZCo), [Carpainter](https://open.spotify.com/artist/5ac1qjsr4dSDWsfYY6YvBa) | [Right Now](https://open.spotify.com/album/5ou0IPh4SoYYIY6WDaP4iP) | 4:00 | 2025-10-24 | 2025-11-11 |
 | [Routine](https://open.spotify.com/track/7Ft2WruIDTob1A8X4WCT5V) | [KZA \(Force Of Nature\)](https://open.spotify.com/artist/59BQ7tm1rb3WDlkEIVRwAs) | [Dig And Edit](https://open.spotify.com/album/6dlg67iT0UFkeCGlK7nsw2) | 6:29 | 2025-11-07 | 2025-12-03 |
 | [Runaway](https://open.spotify.com/track/6zNBvp9OUE2fZuVxrpf8eq) | [kyo](https://open.spotify.com/artist/5XuszT4jnhlxZeWZbEPues), [Conducta](https://open.spotify.com/artist/1lMcg4Y7nW5hHgIVsN9Shn) | [SAVEDATA](https://open.spotify.com/album/62zULLXBqyEjHwKY60cmWE) | 5:50 | 2025-10-24 | 2025-11-13 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX71VcjjnyaBQ.md) - [plain]
 
 > Soft jazz for slow mornings, first coffee, and the quiet before the day starts.
 
-[Spotify](https://open.spotify.com/user/spotify) - 449,551 likes - 75 songs - 5 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 449,554 likes - 75 songs - 5 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,11 +25,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX71VcjjnyaBQ.md) - [plain]
 | 15 | [In Your Own Sweet Way \- March 16, 1956 Version / Remastered 2026](https://open.spotify.com/track/7M4Z7u7wzsOsXDfACgDuo8) | [Miles Davis](https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4) | [Miles '56 \(Remastered 2026\)](https://open.spotify.com/album/6KvVLCTGdHboeAN4PGBiAU) | 4:34 |
 | 16 | [End Of Summer](https://open.spotify.com/track/5Awwc8XXZPub32TbLWyOPp) | [Espen Eriksen Trio](https://open.spotify.com/artist/57BkYLMXOYqJ7KHFhd1VST) | [End of Summer](https://open.spotify.com/album/2LleX2N1IzAe93C0qpBxuZ) | 3:55 |
 | 17 | [Nothing Happens Here](https://open.spotify.com/track/2sdeVQEoohNkfZFrVsoYkc) | [Julian Lage](https://open.spotify.com/artist/2TSuAchdgVzsAa9wDK1IeT) | [Nothing Happens Here](https://open.spotify.com/album/1b1WrvvhpxD794cnkbes4K) | 4:14 |
-| 18 | [Glade](https://open.spotify.com/track/3KGpKf2fo1UM661ptimvoD) | [Fergus McCreadie](https://open.spotify.com/artist/5Yb1aFMX9xNtjFVDSdt2ZL) | [Forest Floor](https://open.spotify.com/album/7obbpxRcY0VOg5M7fzXwUi) | 5:42 |
-| 19 | [Abiyoyo](https://open.spotify.com/track/4uu7myvstHcybO1E2SJOi5) | [Johnathan Blake](https://open.spotify.com/artist/5FzOdzC3xUlGuFNNOQ4Xms) | [Homeward Bound](https://open.spotify.com/album/567r4Wqu7u5g1G7Jj3qpBj) | 3:24 |
+| 18 | [Abiyoyo](https://open.spotify.com/track/4uu7myvstHcybO1E2SJOi5) | [Johnathan Blake](https://open.spotify.com/artist/5FzOdzC3xUlGuFNNOQ4Xms) | [Homeward Bound](https://open.spotify.com/album/567r4Wqu7u5g1G7Jj3qpBj) | 3:24 |
+| 19 | [Glade](https://open.spotify.com/track/3KGpKf2fo1UM661ptimvoD) | [Fergus McCreadie](https://open.spotify.com/artist/5Yb1aFMX9xNtjFVDSdt2ZL) | [Forest Floor](https://open.spotify.com/album/7obbpxRcY0VOg5M7fzXwUi) | 5:42 |
 | 20 | [Son binocle](https://open.spotify.com/track/5B3DbHWAony8uv56c8EdQZ) | [Cyrus Chestnut](https://open.spotify.com/artist/319U6LVt3j3iT9oAEzrpRO) | [Kaleidoscope](https://open.spotify.com/album/2rSm26o6ns4fvS9achkJ2b) | 4:04 |
-| 21 | [I Can't Believe That You're In Love With Me](https://open.spotify.com/track/16E8ixGkRe8jgOFRnV3sAb) | [Stan Getz](https://open.spotify.com/artist/0FMucZsEnCxs5pqBjHjIc8) | [Stan Getz In Stockholm](https://open.spotify.com/album/40L2TDzoeqXSTaNEIRJs0z) | 5:17 |
-| 22 | [Solace](https://open.spotify.com/track/6O7Eyfs27MbNCaoEDwGLqp) | [New Fossils](https://open.spotify.com/artist/1xLmn6aIyH3jxg8lX7L9Zm) | [II](https://open.spotify.com/album/1TQcJ46fVdGcVoG5kTXe0W) | 2:51 |
+| 21 | [Solace](https://open.spotify.com/track/6O7Eyfs27MbNCaoEDwGLqp) | [New Fossils](https://open.spotify.com/artist/1xLmn6aIyH3jxg8lX7L9Zm) | [II](https://open.spotify.com/album/1TQcJ46fVdGcVoG5kTXe0W) | 2:51 |
+| 22 | [I Can't Believe That You're In Love With Me](https://open.spotify.com/track/16E8ixGkRe8jgOFRnV3sAb) | [Stan Getz](https://open.spotify.com/artist/0FMucZsEnCxs5pqBjHjIc8) | [Stan Getz In Stockholm](https://open.spotify.com/album/40L2TDzoeqXSTaNEIRJs0z) | 5:17 |
 | 23 | [Softly As In A Morning Sunrise](https://open.spotify.com/track/6BnDMyRz4KY8g9SoWlUfjq) | [Wynton Kelly](https://open.spotify.com/artist/5ncBRFyyylFng7kQJaRXN0) | [Kelly Blue \(Keepnews Collection\)](https://open.spotify.com/album/0mgUrEyxaymxq5hCKqNQ9B) | 6:33 |
 | 24 | [Memories](https://open.spotify.com/track/2uLa2EKuWZ62AsBUE1TNi6) | [Emil Brandqvist](https://open.spotify.com/artist/5u17bcLy3Geti3XAx7gSr8), [Emil Brandqvist Trio](https://open.spotify.com/artist/6i6sHi3KJ6rgqxmbBaFDoG), [Maija Kauhanen](https://open.spotify.com/artist/4IfPb99Q6EIAGqE1w9Gw4q) | [Memories](https://open.spotify.com/album/3AOFyozta3QSEfa7T9supv) | 6:06 |
 | 25 | [When I Fell for You](https://open.spotify.com/track/5o7zflAK8LxDYuqpSDmwhM) | [David Hazeltine](https://open.spotify.com/artist/5mQGacj97PLCoX9YOEGf0Q) | [When I Fell for You](https://open.spotify.com/album/6v6O5lQqx8E3PqENPC7hAk) | 5:22 |
@@ -71,8 +71,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX71VcjjnyaBQ.md) - [plain]
 | 61 | [Somewhere over the Rainbow](https://open.spotify.com/track/6WaLMmbnmG1T2HWm5hwKOU) | [Carsten Dahl](https://open.spotify.com/artist/4CSBqdnCyXayFaZR10Pvda), [Lennart Ginman](https://open.spotify.com/artist/2s2DJXB8q7ahN97T2gAeKX), [Thomas Blachman](https://open.spotify.com/artist/2HJEk3ULU54nb5csZV35Aw) | [The Velvet Blues](https://open.spotify.com/album/3Td7ptaHioLJ3THpiRvZ4l) | 4:36 |
 | 62 | [Magnificent Obsession](https://open.spotify.com/track/4Gfnne1v2RGIP25l9iRoqA) | [James Danderfer](https://open.spotify.com/artist/44anuMB8yJSeJOqar2rohI) | [Magnificent Obsessions](https://open.spotify.com/album/5tVzhpeExCbo70TttE5lfC) | 5:13 |
 | 63 | [Jakob’s Happy Song](https://open.spotify.com/track/1w8AuoB6mjP8MsnHRoDSkW) | [Simon Westman Trio](https://open.spotify.com/artist/1OI2vi6Bdxr69cjnFWCMTw) | [Stay a While](https://open.spotify.com/album/4PTUyl0wF1Nw0Dfisf3bjE) | 5:32 |
-| 64 | [Santa Fe Peanut Co.](https://open.spotify.com/track/4bc7tN8lGDAxpMRSkbipPs) | [Shane Sato](https://open.spotify.com/artist/7A4XdB4WDsaYZzOySUSwhj), [Joy Guerrilla](https://open.spotify.com/artist/1wKZCBliNvp21MffTj35TE) | [Wavelength](https://open.spotify.com/album/014eKfZ7OMIMIU4ut3gfvG) | 2:32 |
-| 65 | [Between the Devil and the Deep Blue Sea](https://open.spotify.com/track/1fXd0MroYdkzvLUOER0mjb) | [Charles Chen](https://open.spotify.com/artist/0y3jAU26eNmcPsCAPx2pgY) | [Between the Devil and the Deep Blue Sea](https://open.spotify.com/album/4y51ZqDyTLyAOxP3C0Idlw) | 4:52 |
+| 64 | [Between the Devil and the Deep Blue Sea](https://open.spotify.com/track/1fXd0MroYdkzvLUOER0mjb) | [Charles Chen](https://open.spotify.com/artist/0y3jAU26eNmcPsCAPx2pgY) | [Between the Devil and the Deep Blue Sea](https://open.spotify.com/album/4y51ZqDyTLyAOxP3C0Idlw) | 4:52 |
+| 65 | [Santa Fe Peanut Co.](https://open.spotify.com/track/4bc7tN8lGDAxpMRSkbipPs) | [Shane Sato](https://open.spotify.com/artist/7A4XdB4WDsaYZzOySUSwhj), [Joy Guerrilla](https://open.spotify.com/artist/1wKZCBliNvp21MffTj35TE) | [Wavelength](https://open.spotify.com/album/014eKfZ7OMIMIU4ut3gfvG) | 2:32 |
 | 66 | [Love is Here to Stay](https://open.spotify.com/track/6Qo4EBgX0OiqF0IwcYLG3u) | [Anders Mogensen](https://open.spotify.com/artist/6WPu073KUfyLXE41VEW9Ik) | [Love is Here to Stay](https://open.spotify.com/album/2efrZonDqIQIthIzmDzUJs) | 4:50 |
 | 67 | [Hopeful Morning](https://open.spotify.com/track/2PwVmRP7Hq2ZYjbaJugFWD) | [Matt Carmichael](https://open.spotify.com/artist/1U7veIfQdOj6xbmc6mWLd0) | [Where Will the River Flow](https://open.spotify.com/album/56PNaRZ8pHy1jsxQt7nQQf) | 5:34 |
 | 68 | [First Day](https://open.spotify.com/track/4PeEDqQxyNQQDE5Zs7DC2s) | [James Kitchman](https://open.spotify.com/artist/53tiP49hLQv8D4a47sNLhW), [Bruno Heinen](https://open.spotify.com/artist/3ho0Fv00t64fgBVDl9Zgi7), [Tom McCredie](https://open.spotify.com/artist/5w5Nkr21IYe3eIaaIUcO2s), [Shane Forbes](https://open.spotify.com/artist/72uaHN9nH6VQvVaKoN62KB) | [First Quartet](https://open.spotify.com/album/0KpteW5dC4xgy87G1VnZLZ) | 4:50 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX71VcjjnyaBQ.md) - [plain]
 | 74 | [central park west](https://open.spotify.com/track/1RzZ52eCHTUA9VkIJMMcO3) | [Joel Ross](https://open.spotify.com/artist/5OSxNS2UGq8dW38T57o78l) | [central park west](https://open.spotify.com/album/4jR1pj36uwbnOKxBphdmEG) | 4:28 |
 | 75 | [Baltimore](https://open.spotify.com/track/1UjY15XsU2SYyaHflOxknJ) | [Joshua Redman](https://open.spotify.com/artist/3uaHfXYx9Fh4HjqMbrWn5S) | [Baltimore](https://open.spotify.com/album/67WZ5gXP82Q1d0XpnE6qZQ) | 5:37 |
 
-Snapshot ID: `AAAAAEl7bYF04W6mAl8RE2iUf+sKyJN1`
+Snapshot ID: `AAAAAMd0mp+rikEGeeciUy6ay5kbpWfr`

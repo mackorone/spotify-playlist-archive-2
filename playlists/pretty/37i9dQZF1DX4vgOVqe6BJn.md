@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 
 > The official soundtrack for EA SPORTS FC 27.
 
-[Spotify](https://open.spotify.com/user/spotify) - 437,456 likes - 107 songs - 5 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 437,440 likes - 107 songs - 5 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,8 +37,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 27 | [NAIL \(feat\. Lolo Zouaï\)](https://open.spotify.com/track/2VdbARHQxe2Oo0PRlXpg4I) | [Yves](https://open.spotify.com/artist/6AkddQqEu75QRbsCo12zce), [Lolo Zouaï](https://open.spotify.com/artist/2qDIR2WlcW3llkGqJWg9VJ) | [NAIL](https://open.spotify.com/album/6wXgjwwY1YLZhAQupPi3m4) | 2:42 |
 | 28 | [Dead Company](https://open.spotify.com/track/01oyX4Sq1w6ZpgeOUHdqsJ) | [Royal Blood](https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15) | [Dead Company](https://open.spotify.com/album/76Ef0MsA8Z7bhBlCQsowir) | 3:19 |
 | 29 | [BELIEVE ME](https://open.spotify.com/track/38t3ahuVbB02NP7sMBMbaj) | [BSEARL](https://open.spotify.com/artist/3e3riRnIankd5kcDNvsZFi), [CA$PAR](https://open.spotify.com/artist/5QlHGPrtXeYq5YtSCpxy87) | [NO MORE PAIN X+</3](https://open.spotify.com/album/3Ocyx25wLtXqmRkpRLGeAr) | 4:37 |
-| 30 | [I Love Life \(feat\. RANI\)](https://open.spotify.com/track/79pT7sUpGnVQqjvlwM9sq8) | [Bakermat](https://open.spotify.com/artist/3MyFDtqB80WZvbtCZRsekM), [RANI](https://open.spotify.com/artist/3SYnDj7btg9gFY7ps8m5d5) | [I Love Life \(feat\. RANI\)](https://open.spotify.com/album/33cQtUeuBcXsUHoWuRoDlO) | 2:36 |
-| 31 | [Dreaming Alone](https://open.spotify.com/track/5treW7XuiAbiHfNwNpnYHP) | [Dreamhouse](https://open.spotify.com/artist/6ED5ZJe6kFfK2Q1vMkDkg2) | [Dreaming Alone](https://open.spotify.com/album/5FG03fYagxoMeS2vMZ8U4W) | 3:35 |
+| 30 | [Dreaming Alone](https://open.spotify.com/track/5treW7XuiAbiHfNwNpnYHP) | [Dreamhouse](https://open.spotify.com/artist/6ED5ZJe6kFfK2Q1vMkDkg2) | [Dreaming Alone](https://open.spotify.com/album/5FG03fYagxoMeS2vMZ8U4W) | 3:35 |
+| 31 | [I Love Life \(feat\. RANI\)](https://open.spotify.com/track/79pT7sUpGnVQqjvlwM9sq8) | [Bakermat](https://open.spotify.com/artist/3MyFDtqB80WZvbtCZRsekM), [RANI](https://open.spotify.com/artist/3SYnDj7btg9gFY7ps8m5d5) | [I Love Life \(feat\. RANI\)](https://open.spotify.com/album/33cQtUeuBcXsUHoWuRoDlO) | 2:36 |
 | 32 | [Your Eyes](https://open.spotify.com/track/5Rl4ZuhIf3cNBRVx5zQJLc) | [Small Town Kid](https://open.spotify.com/artist/4nC9NdTdz3haKyiZfUMxql) | [Your Eyes](https://open.spotify.com/album/2orewSiRAYqOUHZmE4afvz) | 2:28 |
 | 33 | [Trocitos De Madera](https://open.spotify.com/track/1x1DggLKpWW1RCHZ1du5FP) | [La Yegros](https://open.spotify.com/artist/4TkLUhcEmk9Wod6RcEVAi7) | [Viene De Mi](https://open.spotify.com/album/1KNxX4OodpFzWuFTqscdgT) | 4:35 |
 | 34 | [particule](https://open.spotify.com/track/6HWAQ1RfNaP1fpKw4l4AoS) | [miki](https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6) | [particule](https://open.spotify.com/album/2KMjA471yV4sjCUzIZYPYM) | 2:59 |
@@ -49,8 +49,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 39 | [dramatique](https://open.spotify.com/track/1Gw998U4FMej6nuOxAbjn6) | [arøne](https://open.spotify.com/artist/4azuvIO6w5uQmthX95jfL8) | [DRAMA](https://open.spotify.com/album/39ZEVXaHtMaTuxWOUJXbiH) | 2:01 |
 | 40 | [Husband](https://open.spotify.com/track/1cCSwhGE10BeDaze8r7HOD) | [Blossoms](https://open.spotify.com/artist/22RISwgVJyZu9lpqAcv1F5) | [Husband](https://open.spotify.com/album/2ynVj3JyhimFKz40GVQ3Xo) | 3:56 |
 | 41 | [What You Want \- Fcukers Remix](https://open.spotify.com/track/0vDEDfoMO57db8lb60xE2s) | [Angèle](https://open.spotify.com/artist/3QVolfxko2UyCOtexhVTli), [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO), [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N) | [What You Want \(Fcukers Remix\)](https://open.spotify.com/album/6pTEOWVGMpx8keqO9xRhDC) | 3:22 |
-| 42 | [Alyse](https://open.spotify.com/track/3KJ9LSGMl7vTZ1lHIP2CBZ) | [Shygirl](https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy) | [Alyse](https://open.spotify.com/album/3S4XqwT4tjFW1f6R1kmlo3) | 3:51 |
-| 43 | [Avalanche](https://open.spotify.com/track/58ypfg7I2GmsgoXyqkGwTs) | [Grace Ives](https://open.spotify.com/artist/4TZieE5978SbTInJswaay2) | [Girlfriend](https://open.spotify.com/album/5vQw01aNO9psubvwEU8eO4) | 3:12 |
+| 42 | [Avalanche](https://open.spotify.com/track/58ypfg7I2GmsgoXyqkGwTs) | [Grace Ives](https://open.spotify.com/artist/4TZieE5978SbTInJswaay2) | [Girlfriend](https://open.spotify.com/album/5vQw01aNO9psubvwEU8eO4) | 3:12 |
+| 43 | [Alyse](https://open.spotify.com/track/3KJ9LSGMl7vTZ1lHIP2CBZ) | [Shygirl](https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy) | [Alyse](https://open.spotify.com/album/3S4XqwT4tjFW1f6R1kmlo3) | 3:51 |
 | 44 | [FITNESS FIRST](https://open.spotify.com/track/64FZ6XLObgyJwDQWkVU07k) | [NOTION](https://open.spotify.com/artist/1uRVM0wBdtyEuU582EeKJM), [Slew](https://open.spotify.com/artist/0kkFzERMQHK5WcWnACLby3) | [FITNESS FIRST](https://open.spotify.com/album/62FuCq483syEgtWTFD03zP) | 2:45 |
 | 45 | [APRENDER A AMAR](https://open.spotify.com/track/3IIwWeUz1DEKHfY01uej6N) | [NATHY PELUSO](https://open.spotify.com/artist/3VHAySZQPlfGlNLslzXYpN) | [GRASA](https://open.spotify.com/album/2ab0PTJ5OG7I6YfSqpDFZv) | 1:39 |
 | 46 | [Autopilot](https://open.spotify.com/track/2HB0CSmHzShtuZzvvo7FC2) | [alexsucks](https://open.spotify.com/artist/0zmxCsd8aIJHfNC95gdT2i) | [Autopilot](https://open.spotify.com/album/4Clo73J4CkcN63demIeZ2F) | 2:46 |
@@ -65,8 +65,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 55 | [Can't Feel It](https://open.spotify.com/track/4moWJefMHCuUPCpwKAqI7A) | [Chalk](https://open.spotify.com/artist/3qa9pv6B0dmiBVETLQOCpi) | [Crystalpunk](https://open.spotify.com/album/7r3eIQLhtzJmQObC4GuUac) | 3:37 |
 | 56 | [Vertical](https://open.spotify.com/track/0ecQazzKkndVD8Ry9Orp9Q) | [Nia Archives](https://open.spotify.com/artist/7BMR0fwtEvzGtK4rNGdoiQ) | [Vertical](https://open.spotify.com/album/5yE2axVMkK3AwGrAT7W1L3) | 2:36 |
 | 57 | [23](https://open.spotify.com/track/7yBH2DRYZ5zsklX5nseXzK) | [Lime Garden](https://open.spotify.com/artist/5GA6j57yIPCBrWk1lTvF9o) | [Maybe Not Tonight](https://open.spotify.com/album/7EO4tVModdOi5Xh3m7uEzC) | 2:48 |
-| 58 | [Cancel Me \(I’m Tired\)](https://open.spotify.com/track/5cYKa4Cowu3Xl6qD2Mh2e6) | [Fat Dog](https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe) | [Cancel Me \(I'm Tired\)](https://open.spotify.com/album/3zy6TbZpMq8qDwEtJfVTvi) | 3:42 |
-| 59 | [UN DÍA NUEVO \(FUEGO\)](https://open.spotify.com/track/4d58HIXc7hNxYOCZrqsLpK) | [Amigo de Artistas](https://open.spotify.com/artist/7j6lJVKmCFlcXtfMDf57gP), [godie.](https://open.spotify.com/artist/5VWqDJQziNeUjSkOCzweGH), [V.I.C](https://open.spotify.com/artist/74CA7WjisOioFzIoREi20s) | [UN DÍA NUEVO \(FUEGO\)](https://open.spotify.com/album/7jY6TxiqsreKO8znOxzHAR) | 2:28 |
+| 58 | [UN DÍA NUEVO \(FUEGO\)](https://open.spotify.com/track/4d58HIXc7hNxYOCZrqsLpK) | [Amigo de Artistas](https://open.spotify.com/artist/7j6lJVKmCFlcXtfMDf57gP), [godie.](https://open.spotify.com/artist/5VWqDJQziNeUjSkOCzweGH), [V.I.C](https://open.spotify.com/artist/74CA7WjisOioFzIoREi20s) | [UN DÍA NUEVO \(FUEGO\)](https://open.spotify.com/album/7jY6TxiqsreKO8znOxzHAR) | 2:28 |
+| 59 | [Cancel Me \(I’m Tired\)](https://open.spotify.com/track/5cYKa4Cowu3Xl6qD2Mh2e6) | [Fat Dog](https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe) | [Cancel Me \(I'm Tired\)](https://open.spotify.com/album/3zy6TbZpMq8qDwEtJfVTvi) | 3:42 |
 | 60 | [Adieu Clémence](https://open.spotify.com/track/1p2Majs5PEH4xKLn0T1HNC) | [Tao](https://open.spotify.com/artist/3X7X2ZNgwC4TkAUTDLAV9h) | [Adieu Clémence](https://open.spotify.com/album/4RCesufe1n18aubuTf3Led) | 3:00 |
 | 61 | [Platinum](https://open.spotify.com/track/7ErBuIxiS0pW775JYs8kFA) | [Cobrah](https://open.spotify.com/artist/1AHswQqsDNmu1xaE8KpBne) | [Torn](https://open.spotify.com/album/7Cdd128AeI1AD6oqE8uVVp) | 2:42 |
 | 62 | [FIGURE IT OUT](https://open.spotify.com/track/0ZNcMmQFfId5YbrwbGEcN1) | [ZEP](https://open.spotify.com/artist/72OZwUYL9lvmwBvvsstpIV) | [FIGURE IT OUT](https://open.spotify.com/album/4jCKsyJs8tskfcov8TnhPC) | 2:15 |

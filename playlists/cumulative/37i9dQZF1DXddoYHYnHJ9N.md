@@ -2,7 +2,7 @@
 
 ### [Hot Hits Magyarország](https://open.spotify.com/playlist/37i9dQZF1DXddoYHYnHJ9N)
 
-> Az 50 legnépszerűbb dal Magyarországon\. Cover: Szilver
+> Az 50 legnépszerűbb dal Magyarországon\. Cover: Manuel
 
 286 songs - 14 hr 6 min
 

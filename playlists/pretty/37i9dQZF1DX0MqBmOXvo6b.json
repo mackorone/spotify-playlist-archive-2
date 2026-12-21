@@ -1,6 +1,6 @@
 {
   "description": "Conc\u00e9ntrate al m\u00e1ximo, sin distracciones.",
-  "num_followers": 442831,
+  "num_followers": 442827,
   "original_name": "Concentraci\u00f3n Perfecta",
   "owner": {
     "name": "Spotify",
@@ -171,22 +171,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Evening Star",
-        "url": "https://open.spotify.com/album/096g5y9CPefSvUd9EhzL65"
-      },
-      "artists": [
-        {
-          "name": "Ron Adelaar",
-          "url": "https://open.spotify.com/artist/09L72oOms1QBoALUSLqx8u"
-        }
-      ],
-      "duration_ms": 128724,
-      "name": "Evening Star",
-      "url": "https://open.spotify.com/track/5HbLcDxxjtJ0800p6RjoeH"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Autumn Sky",
         "url": "https://open.spotify.com/album/4M3iJjlUckhmZi2HZLfWAT"
       },
@@ -199,6 +183,22 @@
       "duration_ms": 158723,
       "name": "Autumn Sky",
       "url": "https://open.spotify.com/track/7yQvxdXqotBSRCAYOIOGVt"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Evening Star",
+        "url": "https://open.spotify.com/album/096g5y9CPefSvUd9EhzL65"
+      },
+      "artists": [
+        {
+          "name": "Ron Adelaar",
+          "url": "https://open.spotify.com/artist/09L72oOms1QBoALUSLqx8u"
+        }
+      ],
+      "duration_ms": 128724,
+      "name": "Evening Star",
+      "url": "https://open.spotify.com/track/5HbLcDxxjtJ0800p6RjoeH"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -315,22 +315,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Lonely Lights",
-        "url": "https://open.spotify.com/album/7zERRdz6JnH1qndyc2KExU"
-      },
-      "artists": [
-        {
-          "name": "Into the Harmonies",
-          "url": "https://open.spotify.com/artist/0h9mxC7EOuxD8SzNMiqZ2h"
-        }
-      ],
-      "duration_ms": 155040,
-      "name": "Lonely Lights",
-      "url": "https://open.spotify.com/track/06W2idQQI9nToYkue7MSVw"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "The Heart Remembers",
         "url": "https://open.spotify.com/album/328whVCkslvYFWvreH7BAJ"
       },
@@ -343,6 +327,22 @@
       "duration_ms": 153681,
       "name": "The Heart Remembers",
       "url": "https://open.spotify.com/track/0yLqLsRqfODfUMYyUbOnqb"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Lonely Lights",
+        "url": "https://open.spotify.com/album/7zERRdz6JnH1qndyc2KExU"
+      },
+      "artists": [
+        {
+          "name": "Into the Harmonies",
+          "url": "https://open.spotify.com/artist/0h9mxC7EOuxD8SzNMiqZ2h"
+        }
+      ],
+      "duration_ms": 155040,
+      "name": "Lonely Lights",
+      "url": "https://open.spotify.com/track/06W2idQQI9nToYkue7MSVw"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -363,8 +363,8 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Truth Within",
-        "url": "https://open.spotify.com/album/0LW4Hr1eiR2BodmRD9iDev"
+        "name": "Still Learning",
+        "url": "https://open.spotify.com/album/1Mffxx3WlFQtHRdWQWBG2F"
       },
       "artists": [
         {
@@ -372,25 +372,9 @@
           "url": "https://open.spotify.com/artist/6Ei452Lp70QGEgTKGcAqUw"
         }
       ],
-      "duration_ms": 141993,
-      "name": "Truth Within",
-      "url": "https://open.spotify.com/track/3mRO22aXY2HAdEVFluFrXI"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
-        "name": "Water",
-        "url": "https://open.spotify.com/album/49YyZgXdyepJ30xVYIqOiV"
-      },
-      "artists": [
-        {
-          "name": "Myles Dale",
-          "url": "https://open.spotify.com/artist/3Q7czp0WDDlH4Z1Zt8yWKG"
-        }
-      ],
-      "duration_ms": 145602,
-      "name": "Water",
-      "url": "https://open.spotify.com/track/1RYyyfkC5oiqpAubtkc6k2"
+      "duration_ms": 142102,
+      "name": "Still Learning",
+      "url": "https://open.spotify.com/track/26w3iwMrx0lGz6z0GxRrag"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -411,6 +395,22 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
+        "name": "Water",
+        "url": "https://open.spotify.com/album/49YyZgXdyepJ30xVYIqOiV"
+      },
+      "artists": [
+        {
+          "name": "Myles Dale",
+          "url": "https://open.spotify.com/artist/3Q7czp0WDDlH4Z1Zt8yWKG"
+        }
+      ],
+      "duration_ms": 145602,
+      "name": "Water",
+      "url": "https://open.spotify.com/track/1RYyyfkC5oiqpAubtkc6k2"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
         "name": "The light is there",
         "url": "https://open.spotify.com/album/4sLCogCSRNefB8zbmhcEj2"
       },
@@ -423,6 +423,38 @@
       "duration_ms": 123724,
       "name": "The light is there",
       "url": "https://open.spotify.com/track/1aHkqLrb44WJtIxXxz93qp"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Hiraeth",
+        "url": "https://open.spotify.com/album/0X7oAZw91zTDeDYBo8csfR"
+      },
+      "artists": [
+        {
+          "name": "Friedrich Hahn",
+          "url": "https://open.spotify.com/artist/6RTZD5u0Respn5hQRVBB1C"
+        }
+      ],
+      "duration_ms": 147370,
+      "name": "Hiraeth",
+      "url": "https://open.spotify.com/track/7Bu7bhBR0ZzJYV6rXy2WBE"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Truth Within",
+        "url": "https://open.spotify.com/album/0LW4Hr1eiR2BodmRD9iDev"
+      },
+      "artists": [
+        {
+          "name": "Adri\u00e1n \u00dalfur",
+          "url": "https://open.spotify.com/artist/6Ei452Lp70QGEgTKGcAqUw"
+        }
+      ],
+      "duration_ms": 141993,
+      "name": "Truth Within",
+      "url": "https://open.spotify.com/track/3mRO22aXY2HAdEVFluFrXI"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -443,22 +475,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Still Learning",
-        "url": "https://open.spotify.com/album/1Mffxx3WlFQtHRdWQWBG2F"
-      },
-      "artists": [
-        {
-          "name": "Adri\u00e1n \u00dalfur",
-          "url": "https://open.spotify.com/artist/6Ei452Lp70QGEgTKGcAqUw"
-        }
-      ],
-      "duration_ms": 142102,
-      "name": "Still Learning",
-      "url": "https://open.spotify.com/track/26w3iwMrx0lGz6z0GxRrag"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Aperetif",
         "url": "https://open.spotify.com/album/441Vp8czTgLjVLFPPZxHxP"
       },
@@ -471,22 +487,6 @@
       "duration_ms": 153378,
       "name": "Aperetif",
       "url": "https://open.spotify.com/track/0gTbCfoGn1ZHru7ZfBk0x3"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
-        "name": "Hiraeth",
-        "url": "https://open.spotify.com/album/0X7oAZw91zTDeDYBo8csfR"
-      },
-      "artists": [
-        {
-          "name": "Friedrich Hahn",
-          "url": "https://open.spotify.com/artist/6RTZD5u0Respn5hQRVBB1C"
-        }
-      ],
-      "duration_ms": 147370,
-      "name": "Hiraeth",
-      "url": "https://open.spotify.com/track/7Bu7bhBR0ZzJYV6rXy2WBE"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -843,22 +843,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Rowan",
-        "url": "https://open.spotify.com/album/2hhg6pdR80dNaSL421A7sw"
-      },
-      "artists": [
-        {
-          "name": "Ben Moldau",
-          "url": "https://open.spotify.com/artist/5juEtUD0Fb07yd0VwhSsiA"
-        }
-      ],
-      "duration_ms": 168333,
-      "name": "Rowan",
-      "url": "https://open.spotify.com/track/2Kc5LcEp1QG3tCTI4Bi21n"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Tales of This",
         "url": "https://open.spotify.com/album/3cbLSK4KRqfOYi918vET66"
       },
@@ -871,6 +855,22 @@
       "duration_ms": 136867,
       "name": "Tales of This",
       "url": "https://open.spotify.com/track/75jwRyL9mbp1kMoYiCWoS2"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Rowan",
+        "url": "https://open.spotify.com/album/2hhg6pdR80dNaSL421A7sw"
+      },
+      "artists": [
+        {
+          "name": "Ben Moldau",
+          "url": "https://open.spotify.com/artist/5juEtUD0Fb07yd0VwhSsiA"
+        }
+      ],
+      "duration_ms": 168333,
+      "name": "Rowan",
+      "url": "https://open.spotify.com/track/2Kc5LcEp1QG3tCTI4Bi21n"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -907,22 +907,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "The Only One",
-        "url": "https://open.spotify.com/album/3PMbgWveWWvXDqNl8h8v4m"
-      },
-      "artists": [
-        {
-          "name": "Aron E. Ross",
-          "url": "https://open.spotify.com/artist/0Wq7T2ANEDOqznTzl82hu4"
-        }
-      ],
-      "duration_ms": 176137,
-      "name": "The Only One",
-      "url": "https://open.spotify.com/track/6ffWLQVoGsJyXeqkgXSAIg"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Slowly \u6162\u6162\u5730",
         "url": "https://open.spotify.com/album/5gQPws4thKwNUF73TcUGIx"
       },
@@ -939,18 +923,18 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Fleur De Vie",
-        "url": "https://open.spotify.com/album/2OfATe9Y1JiETaENiHb6o9"
+        "name": "The Only One",
+        "url": "https://open.spotify.com/album/3PMbgWveWWvXDqNl8h8v4m"
       },
       "artists": [
         {
-          "name": "Jonas Bergsson",
-          "url": "https://open.spotify.com/artist/46L8889dejsvPsDQIUMlvZ"
+          "name": "Aron E. Ross",
+          "url": "https://open.spotify.com/artist/0Wq7T2ANEDOqznTzl82hu4"
         }
       ],
-      "duration_ms": 176717,
-      "name": "Fleur De Vie",
-      "url": "https://open.spotify.com/track/3XI8tZp7AGsBwtl3x3jJQ9"
+      "duration_ms": 176137,
+      "name": "The Only One",
+      "url": "https://open.spotify.com/track/6ffWLQVoGsJyXeqkgXSAIg"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -967,6 +951,22 @@
       "duration_ms": 163072,
       "name": "Warm Embrace",
       "url": "https://open.spotify.com/track/6vmSs1vZTUYACBCW7udcnp"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Fleur De Vie",
+        "url": "https://open.spotify.com/album/2OfATe9Y1JiETaENiHb6o9"
+      },
+      "artists": [
+        {
+          "name": "Jonas Bergsson",
+          "url": "https://open.spotify.com/artist/46L8889dejsvPsDQIUMlvZ"
+        }
+      ],
+      "duration_ms": 176717,
+      "name": "Fleur De Vie",
+      "url": "https://open.spotify.com/track/3XI8tZp7AGsBwtl3x3jJQ9"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -1371,22 +1371,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "haverdal",
-        "url": "https://open.spotify.com/album/5ONeHMUpDcjoL9rPwc2pZY"
-      },
-      "artists": [
-        {
-          "name": "rein\u00eb",
-          "url": "https://open.spotify.com/artist/4KMRoxw1UPjNsfY53yIfYR"
-        }
-      ],
-      "duration_ms": 153750,
-      "name": "haverdal",
-      "url": "https://open.spotify.com/track/0yCNW5tD9V7PlAzGtByxiQ"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "D\u00e9lise",
         "url": "https://open.spotify.com/album/52Wm8XO82x6UKyAmIVQIDQ"
       },
@@ -1403,18 +1387,18 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Campania",
-        "url": "https://open.spotify.com/album/10Ol0BRzxel4NoqxFSJgC8"
+        "name": "haverdal",
+        "url": "https://open.spotify.com/album/5ONeHMUpDcjoL9rPwc2pZY"
       },
       "artists": [
         {
-          "name": "Gilded Reverie",
-          "url": "https://open.spotify.com/artist/293KvG5a4tl3xjpUsnXjym"
+          "name": "rein\u00eb",
+          "url": "https://open.spotify.com/artist/4KMRoxw1UPjNsfY53yIfYR"
         }
       ],
-      "duration_ms": 141014,
-      "name": "Campania",
-      "url": "https://open.spotify.com/track/2Nf6J9vOtyzP4gX6xBvLv9"
+      "duration_ms": 153750,
+      "name": "haverdal",
+      "url": "https://open.spotify.com/track/0yCNW5tD9V7PlAzGtByxiQ"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -1431,6 +1415,22 @@
       "duration_ms": 180830,
       "name": "Armonia",
       "url": "https://open.spotify.com/track/7twgqnezfkPggDImVdAdfT"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Campania",
+        "url": "https://open.spotify.com/album/10Ol0BRzxel4NoqxFSJgC8"
+      },
+      "artists": [
+        {
+          "name": "Gilded Reverie",
+          "url": "https://open.spotify.com/artist/293KvG5a4tl3xjpUsnXjym"
+        }
+      ],
+      "duration_ms": 141014,
+      "name": "Campania",
+      "url": "https://open.spotify.com/track/2Nf6J9vOtyzP4gX6xBvLv9"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -1659,22 +1659,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Affection",
-        "url": "https://open.spotify.com/album/13FzOtSVQw5IaMhGabmVhR"
-      },
-      "artists": [
-        {
-          "name": "Robert Gafforelli",
-          "url": "https://open.spotify.com/artist/16yfPw6Pf0UdDBX05HqCa7"
-        }
-      ],
-      "duration_ms": 207219,
-      "name": "Affection",
-      "url": "https://open.spotify.com/track/3C9XQnp8aNwSoyPhf1by3z"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Villa Cortese",
         "url": "https://open.spotify.com/album/0Q9SFuITF91V41glxx88Dn"
       },
@@ -1687,6 +1671,22 @@
       "duration_ms": 159466,
       "name": "Villa Cortese",
       "url": "https://open.spotify.com/track/0XBYGS44lCaxUKtrjJEWtu"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Affection",
+        "url": "https://open.spotify.com/album/13FzOtSVQw5IaMhGabmVhR"
+      },
+      "artists": [
+        {
+          "name": "Robert Gafforelli",
+          "url": "https://open.spotify.com/artist/16yfPw6Pf0UdDBX05HqCa7"
+        }
+      ],
+      "duration_ms": 207219,
+      "name": "Affection",
+      "url": "https://open.spotify.com/track/3C9XQnp8aNwSoyPhf1by3z"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -1739,22 +1739,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Morning Light",
-        "url": "https://open.spotify.com/album/4sTkIu2zQegGH1eC9SPXxg"
-      },
-      "artists": [
-        {
-          "name": "Kyo Himura",
-          "url": "https://open.spotify.com/artist/3zJyClRhsSeHXs3PAHMRC1"
-        }
-      ],
-      "duration_ms": 146073,
-      "name": "Morning Light",
-      "url": "https://open.spotify.com/track/7yTxnKpCWKf4aquBYtkFJ7"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Open Window",
         "url": "https://open.spotify.com/album/3YiONYPqiN8RuWTgGY3wBE"
       },
@@ -1783,6 +1767,22 @@
       "duration_ms": 179281,
       "name": "Emanate",
       "url": "https://open.spotify.com/track/0X4e6EoRi8NyVoCsJIbYz8"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Morning Light",
+        "url": "https://open.spotify.com/album/4sTkIu2zQegGH1eC9SPXxg"
+      },
+      "artists": [
+        {
+          "name": "Kyo Himura",
+          "url": "https://open.spotify.com/artist/3zJyClRhsSeHXs3PAHMRC1"
+        }
+      ],
+      "duration_ms": 146073,
+      "name": "Morning Light",
+      "url": "https://open.spotify.com/track/7yTxnKpCWKf4aquBYtkFJ7"
     },
     {
       "added_at": "2026-12-18 04:00:14",

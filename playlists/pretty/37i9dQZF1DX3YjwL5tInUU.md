@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3YjwL5tInUU.md) - [plain]
 
 > Your own corner of the Marvel universe\. A mix made just for you from music across Marvel history\. Avengers: Doomsday, in theaters soon.
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,619 likes - 50 songs - 3 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,989 likes - 50 songs - 3 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

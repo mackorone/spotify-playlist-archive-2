@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 
 > Your personalized GTA Vice City radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 12,074 likes - 102 songs - 7 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 12,128 likes - 102 songs - 7 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -64,8 +64,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 54 | [One For The Treble](https://open.spotify.com/track/3HFpIE0mkChmdZGaMo98sH) | [Davy DMX](https://open.spotify.com/artist/2IsmDumTniT9BP7qyozDCC) | [F\-F\-F\-Fresh](https://open.spotify.com/album/3eqGEBpvsLfPXzc5UMQksR) | 6:30 |
 | 55 | [Yo Te Miré](https://open.spotify.com/track/2HQYXzjhfMMRYtxxXZwYkv) | [Tres Apenas como eso](https://open.spotify.com/artist/5dUFeFFUZctMRJDgfXFhzN) | [Grand Theft Auto: Vice City \- Music from Radio Espantoso \(Original Video Game Soundtrack\)](https://open.spotify.com/album/4t2lsdCpSPZ8rZtRUI2zrH) | 3:26 |
 | 56 | [Me And You Baby \(Picao Y Tostao\)](https://open.spotify.com/track/0Vw22NGjP5PNjtCPF4rFfj) | [Mongo Santamaria](https://open.spotify.com/artist/2oVwztjpHpJlAvlVVuqVa0) | [Santa Maria](https://open.spotify.com/album/56NcwwYbbySvrAC1f2IOQk) | 4:59 |
-| 57 | [Latin Flute](https://open.spotify.com/track/0jyIdeuziEtMenGqChgOVV) | [Deodato](https://open.spotify.com/artist/0hE3uA2w3guHeKvuc7BpRr) | [Deodato 2](https://open.spotify.com/album/1bPnmiDMO0NwZIEZ7zwptC) | 4:47 |
-| 58 | [The Message \(Re\-Recorded\)](https://open.spotify.com/track/2kAm4eFWdFzzNnEDqJWvhs) | [Grandmaster Flash & The Furious Five](https://open.spotify.com/artist/5hQCwevTf03u1rECrRMeop) | [101 '80s Hits \- New Wave, Old School Hip Hop, Hair Metal, Pop & Rock](https://open.spotify.com/album/3GEXZ6g3tSqMRxzcSwKrU5) | 4:24 |
+| 57 | [The Message \(Re\-Recorded\)](https://open.spotify.com/track/2kAm4eFWdFzzNnEDqJWvhs) | [Grandmaster Flash & The Furious Five](https://open.spotify.com/artist/5hQCwevTf03u1rECrRMeop) | [101 '80s Hits \- New Wave, Old School Hip Hop, Hair Metal, Pop & Rock](https://open.spotify.com/album/3GEXZ6g3tSqMRxzcSwKrU5) | 4:24 |
+| 58 | [Latin Flute](https://open.spotify.com/track/0jyIdeuziEtMenGqChgOVV) | [Deodato](https://open.spotify.com/artist/0hE3uA2w3guHeKvuc7BpRr) | [Deodato 2](https://open.spotify.com/album/1bPnmiDMO0NwZIEZ7zwptC) | 4:47 |
 | 59 | [Madhouse](https://open.spotify.com/track/0nwfvskzarf7h3ZkXz1bH8) | [Anthrax](https://open.spotify.com/artist/3JysSUOyfVs1UQ0UaESheP) | [Madhouse: The Very Best Of Anthrax](https://open.spotify.com/album/4bEDy6q9D9o3yBrWD1rDl5) | 4:18 |
 | 60 | [Maracaibo Oriental](https://open.spotify.com/track/5tY7jEthVDFHoy7ddyzil7) | [Beny Moré](https://open.spotify.com/artist/1Sp47peMTI9na8FTY4yHJw) | [Me Gusta Mas El Son \-The Originals](https://open.spotify.com/album/6PEVxbSCjvxd4Eu6YqWXmY) | 3:07 |
 | 61 | [The Smurf](https://open.spotify.com/track/6SfkKjkuHqxdDcOhDfIr2T) | [Tyrone Brunson](https://open.spotify.com/artist/2iOW6LuBHr1Qzb9gtu6ZMn) | [Sticky Situation \(Expanded\)](https://open.spotify.com/album/3xkIqTjIIytRAA3IZYM4ts) | 6:14 |
@@ -86,8 +86,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 76 | [Call Me](https://open.spotify.com/track/6BFGGMB7hkqCtFBLIYjEHJ) | [Go West](https://open.spotify.com/artist/7bKupnlF7XOfR1En3K8oAL) | [Go West](https://open.spotify.com/album/6IPJyrp8KxuuhMNCynoE1y) | 4:12 |
 | 77 | [Love Missile F1\-11](https://open.spotify.com/track/4MUNIBQHE5y6DuR6qJmmoR) | [Sigue Sigue Sputnik](https://open.spotify.com/artist/6GKVXdXGEOPzpilArcqBun) | [21st Century Boys \- The Best Of](https://open.spotify.com/album/2NNBmrcif63TBTxLkbWP30) | 3:44 |
 | 78 | [Yankee Rose](https://open.spotify.com/track/1whhjVuf71BeMzVuWeJkGZ) | [David Lee Roth](https://open.spotify.com/artist/0KyCXNSa7ZMb5LydfKbLG3) | [Rhino Hi\-Five: David Lee Roth](https://open.spotify.com/album/5AlzNFQSRMs3iAnjfSQvi0) | 3:54 |
-| 79 | [Hyperactive!](https://open.spotify.com/track/4saaODYMt6sFe5ErHGX7rk) | [Thomas Dolby](https://open.spotify.com/artist/2Uz58cSxlJgefDaSikxYQ7) | [Retrospectacle \- The Best Of Thomas Dolby](https://open.spotify.com/album/3ajWsun4JhB2GmKXWzVVj9) | 4:09 |
-| 80 | [Run To You](https://open.spotify.com/track/1WR1ulnniI6u3hlrSsa4DF) | [Bryan Adams](https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc) | [So Far So Good](https://open.spotify.com/album/6zhLaH1Yu5T1eQzD9S2icq) | 3:53 |
+| 79 | [Run To You](https://open.spotify.com/track/1WR1ulnniI6u3hlrSsa4DF) | [Bryan Adams](https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc) | [So Far So Good](https://open.spotify.com/album/6zhLaH1Yu5T1eQzD9S2icq) | 3:53 |
+| 80 | [Hyperactive!](https://open.spotify.com/track/4saaODYMt6sFe5ErHGX7rk) | [Thomas Dolby](https://open.spotify.com/artist/2Uz58cSxlJgefDaSikxYQ7) | [Retrospectacle \- The Best Of Thomas Dolby](https://open.spotify.com/album/3ajWsun4JhB2GmKXWzVVj9) | 4:09 |
 | 81 | [Cars](https://open.spotify.com/track/3CKLPDN1AIOYa7QPpy6oDH) | [Gary Numan](https://open.spotify.com/artist/5KQMtyPE8DCQNUzoNqlEsE) | [Premier Hits](https://open.spotify.com/album/26Q132EhFDzrSjpYhmMQph) | 3:55 |
 | 82 | [Behind The Groove](https://open.spotify.com/track/40HZQ2AKfJUiCoUjljYuBQ) | [Teena Marie](https://open.spotify.com/artist/61UT1Zj9dFgPAjZfwnsqsb) | [20th Century Masters: The Millennium Collection: Best of Teena Marie](https://open.spotify.com/album/7rBP3Z4FX95gFPTXgs4MMo) | 6:02 |
 | 83 | [Crockett's Theme](https://open.spotify.com/track/60CuOm5ftcPLJ6fwK44o9a) | [Jan Hammer](https://open.spotify.com/artist/50zRydJXfkLzGIOj9mITfy) | [Escape From Television](https://open.spotify.com/album/4VXfAG3xDFDkt6OEuBHLqK) | 3:31 |
@@ -104,8 +104,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 94 | [Two Tribes](https://open.spotify.com/track/7LoYetkzNkYMY9P6nB3POn) | [Frankie Goes To Hollywood](https://open.spotify.com/artist/1mZu3rO7qSD09GdDpePHhY) | [Welcome To The Pleasuredome](https://open.spotify.com/album/1MCV75JceAADVkn5oMhr2i) | 3:28 |
 | 95 | [Get It Girl](https://open.spotify.com/track/25r4UlV3tgDm2THEADmVz2) | [2 LIVE CREW](https://open.spotify.com/artist/58Dx4HPzeOO3dbpD9YYEes) | [2 Live Is What We Are](https://open.spotify.com/album/4xg0oeZUQ2s16xfc3UoYV2) | 3:54 |
 | 96 | [2 Minutes To Midnight](https://open.spotify.com/track/4fEhYC3SxSyMuRCF7Q74Bh) | [Iron Maiden](https://open.spotify.com/artist/6mdiAmATAx73kdxrNrnlao) | [Powerslave](https://open.spotify.com/album/6fCrI1VSvmjt5ncxsQUjzb) | 5:59 |
-| 97 | [Al\-Naafiysh \(The Soul\)](https://open.spotify.com/track/0aJlTQ8bEPdlj2b8Wsgp9O) | [Hashim](https://open.spotify.com/artist/6AWyFSk8mBekuHeotBV1Jx) | [Past Present Future \(Continuous DJ Mix By Baby Anne\)](https://open.spotify.com/album/4UhMMswfnOmw5aIwsuCUqs) | 4:54 |
-| 98 | [Rock Box](https://open.spotify.com/track/06OGUEWXVLCpv8KjNKNwHn) | [Run–D.M.C.](https://open.spotify.com/artist/3CQIn7N5CuRDP8wEI7FiDA) | [Ultimate Run Dmc](https://open.spotify.com/album/2Cly7tOvZObQhoO0IGQ2X0) | 5:30 |
+| 97 | [Rock Box](https://open.spotify.com/track/06OGUEWXVLCpv8KjNKNwHn) | [Run–D.M.C.](https://open.spotify.com/artist/3CQIn7N5CuRDP8wEI7FiDA) | [Ultimate Run Dmc](https://open.spotify.com/album/2Cly7tOvZObQhoO0IGQ2X0) | 5:30 |
+| 98 | [Al\-Naafiysh \(The Soul\)](https://open.spotify.com/track/0aJlTQ8bEPdlj2b8Wsgp9O) | [Hashim](https://open.spotify.com/artist/6AWyFSk8mBekuHeotBV1Jx) | [Past Present Future \(Continuous DJ Mix By Baby Anne\)](https://open.spotify.com/album/4UhMMswfnOmw5aIwsuCUqs) | 4:54 |
 | 99 | [Bassline](https://open.spotify.com/track/7LkFXCm3ppBwkf2IyQdw9W) | [Mantronix](https://open.spotify.com/artist/0grZF2s6ADKiTGwf8EVZEY) | [ALBUM THE](https://open.spotify.com/album/6kXB5fV9aoFb98Big55s1b) | 5:24 |
 | 100 | [Get Down Saturday Night](https://open.spotify.com/track/53nJu4yu1d2RAlktuPHnKq) | [Oliver Cheatham](https://open.spotify.com/artist/25MNkA39C5jjxApUl812ic) | [Party Night, Vol\. 1](https://open.spotify.com/album/2VyIue13DduTqi1DuXxphr) | 6:11 |
 | 101 | [Act Like You Know](https://open.spotify.com/track/057OXepOd9iu0BcPsA3ufX) | [Fat Larry's Band](https://open.spotify.com/artist/0DapOnrmvQGwToOmgk6Fz8) | [Breakin Out](https://open.spotify.com/album/6hqL5anxKEoaXiPSZkezut) | 0:48 |

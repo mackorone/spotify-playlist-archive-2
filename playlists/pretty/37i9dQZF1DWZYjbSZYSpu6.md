@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZYjbSZYSpu6.md) - [plain]
 
 > Ready for some sweet harmony or explosive combination of your favourite couple or troublemakers\. \(Cover: LEECHANGSUB\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 390,692 likes - 50 songs - 2 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 390,641 likes - 50 songs - 2 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -55,8 +55,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZYjbSZYSpu6.md) - [plain]
 | 45 | [Never Meant to Be](https://open.spotify.com/track/7BstEf1Z8koda0WPrba16o) | [GIRIBOY](https://open.spotify.com/artist/2MtHuR0W2idZdF7x4wddqq), [Heize](https://open.spotify.com/artist/5dCvSnVduaFleCnyy98JMo) | [Never Meant to Be](https://open.spotify.com/album/1nBFDAOYEVroVcwNv9ETvn) | 2:59 |
 | 46 | [Open Your Eyes](https://open.spotify.com/track/1FIJa50mYmz220xeJi8YXy) | [JAEHEE](https://open.spotify.com/artist/1j0jr8bVdKMXcLsxwHZn1P), [YUHA](https://open.spotify.com/artist/7me9iyo3I2a21n5N93Eoey) | [Teenieping: Legend of the Whale Heartstone Special, Pt\. 1 \(Original Soundtrack\)](https://open.spotify.com/album/22zTuvEyfwSfaJjTddc9ur) | 3:18 |
 | 47 | [I Wanna Be](https://open.spotify.com/track/7Bd6h5KwA4ASCXCSoWIS3i) | [KEY](https://open.spotify.com/artist/6XXKPxRX2WWPPtfodzpc2v), [SOYEON](https://open.spotify.com/artist/6Xg22wJOAcnvPUfk5WvODH) | [I Wanna Be \- The 1st Album Repackage](https://open.spotify.com/album/2QDzBw32zlyvFtfeRCoSFH) | 3:13 |
-| 48 | [Rain Drops \(Feat\. Chodan of QWER\)](https://open.spotify.com/track/0mJ95hBlmJ7FOdPDTBs7RD) | [Mad Clown](https://open.spotify.com/artist/0dX6tgZKWpamoFHFuXFhwd), [Chodan \(QWER\)](https://open.spotify.com/artist/2QKtHEMLWgiXDE2tivddkc) | [Rain Drops \(Feat\. Chodan of QWER\)](https://open.spotify.com/album/1iXiGFFMTl4uirqoakd53U) | 3:03 |
-| 49 | [Layin' Low \(feat\. Jooyoung\)](https://open.spotify.com/track/1B2vkECYhw0XEcyOexAq6e) | [HYOLYN](https://open.spotify.com/artist/78sJswwVn4P8aEhkF4K6fQ), [Jooyoung](https://open.spotify.com/artist/1vct46rBqLNRbE9wCibXUH) | [Layin' Low \(feat\. Jooyoung\)](https://open.spotify.com/album/6wPJh6aQa1SoplBJcDPlZW) | 3:08 |
+| 48 | [Layin' Low \(feat\. Jooyoung\)](https://open.spotify.com/track/1B2vkECYhw0XEcyOexAq6e) | [HYOLYN](https://open.spotify.com/artist/78sJswwVn4P8aEhkF4K6fQ), [Jooyoung](https://open.spotify.com/artist/1vct46rBqLNRbE9wCibXUH) | [Layin' Low \(feat\. Jooyoung\)](https://open.spotify.com/album/6wPJh6aQa1SoplBJcDPlZW) | 3:08 |
+| 49 | [Rain Drops \(Feat\. Chodan of QWER\)](https://open.spotify.com/track/0mJ95hBlmJ7FOdPDTBs7RD) | [Mad Clown](https://open.spotify.com/artist/0dX6tgZKWpamoFHFuXFhwd), [Chodan \(QWER\)](https://open.spotify.com/artist/2QKtHEMLWgiXDE2tivddkc) | [Rain Drops \(Feat\. Chodan of QWER\)](https://open.spotify.com/album/1iXiGFFMTl4uirqoakd53U) | 3:03 |
 | 50 | [I Love You \(Feat\. Heize\)](https://open.spotify.com/track/7vrsDBF7KdjpyEVVt3cVz0) | [dress](https://open.spotify.com/artist/72b1XZ6SmDRgHEOB7ypw9z), [Heize](https://open.spotify.com/artist/5dCvSnVduaFleCnyy98JMo) | [Story](https://open.spotify.com/album/1fOdKUMMSU0vMrcl8z8jGq) | 2:53 |
 
 Snapshot ID: `AAAAAKs6Q3VNTJyobE/gJu93XeDW26tb`

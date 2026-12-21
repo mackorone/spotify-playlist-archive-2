@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1m1kAx.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,247 likes - 50 songs - 3 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,248 likes - 50 songs - 3 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1m1kAx.md) - [plain]
 | 49 | [Open My Way](https://open.spotify.com/track/5bUa5idn7lGYFMad13Q4FO) | [Kelly Hansome](https://open.spotify.com/artist/4dqnFiVNU2LiZj2S3KkKdW), [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp) | [Open My Way](https://open.spotify.com/album/5PiIvOPKpG2mFKykk1rgRl) | 3:53 |
 | 50 | [4 Instance Again](https://open.spotify.com/track/0oguIbsC4AKImMzYls6Z9s) | [Kelly Hansome](https://open.spotify.com/artist/4dqnFiVNU2LiZj2S3KkKdW), [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [Sound Sultan](https://open.spotify.com/artist/3ncebjXyf0NwYMutzK2DNg) | [Power of 1 \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1is5ZmVGuKjnS2gw3TarCG) | 4:42 |
 
-Snapshot ID: `ayR3gAAAAADJnBheSk3qQw28SDEfzXIw`
+Snapshot ID: `ayXJAAAAAABpYghLq+ZboDgEhNTtYm7F`

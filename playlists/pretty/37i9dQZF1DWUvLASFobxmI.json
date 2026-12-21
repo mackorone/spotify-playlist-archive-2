@@ -1,6 +1,6 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as.Los Chavalitos, Joss Favela en portada.",
-  "num_followers": 533175,
+  "num_followers": 533183,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
@@ -363,18 +363,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Disco Duro",
-        "url": "https://open.spotify.com/album/5mcdCvSBMJEYFqAfMqTpkg"
+        "name": "Vuelve (Remix)",
+        "url": "https://open.spotify.com/album/3QVxBhdz0c6MAaurRdOwbm"
       },
       "artists": [
         {
-          "name": "Grupo Marca Registrada",
-          "url": "https://open.spotify.com/artist/1gW6pz5n1aK249L0GvfQCC"
+          "name": "Emmanuel Cortes",
+          "url": "https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox"
+        },
+        {
+          "name": "Grupo Firme",
+          "url": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
         }
       ],
-      "duration_ms": 244960,
-      "name": "Ya No Me Llames Amor",
-      "url": "https://open.spotify.com/track/6284xcGBkAZIvqUjYACp5x"
+      "duration_ms": 189184,
+      "name": "Vuelve - Remix",
+      "url": "https://open.spotify.com/track/2xZbR9IGwJ0s07mIJA3MhE"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -395,22 +399,18 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Vuelve (Remix)",
-        "url": "https://open.spotify.com/album/3QVxBhdz0c6MAaurRdOwbm"
+        "name": "Disco Duro",
+        "url": "https://open.spotify.com/album/5mcdCvSBMJEYFqAfMqTpkg"
       },
       "artists": [
         {
-          "name": "Emmanuel Cortes",
-          "url": "https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox"
-        },
-        {
-          "name": "Grupo Firme",
-          "url": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
+          "name": "Grupo Marca Registrada",
+          "url": "https://open.spotify.com/artist/1gW6pz5n1aK249L0GvfQCC"
         }
       ],
-      "duration_ms": 189184,
-      "name": "Vuelve - Remix",
-      "url": "https://open.spotify.com/track/2xZbR9IGwJ0s07mIJA3MhE"
+      "duration_ms": 244960,
+      "name": "Ya No Me Llames Amor",
+      "url": "https://open.spotify.com/track/6284xcGBkAZIvqUjYACp5x"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -471,30 +471,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "La Cazadora",
-        "url": "https://open.spotify.com/album/03jIAWMrRp5Bra8pIMdzK1"
-      },
-      "artists": [
-        {
-          "name": "Luis R Conriquez",
-          "url": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8"
-        },
-        {
-          "name": "Joel De La P",
-          "url": "https://open.spotify.com/artist/4qDRNT8ldCfCjSp9lBzYC5"
-        },
-        {
-          "name": "Grupo Aztteca",
-          "url": "https://open.spotify.com/artist/38HFrt2a7X2wCIBJMuVuDS"
-        }
-      ],
-      "duration_ms": 191481,
-      "name": "La Cazadora",
-      "url": "https://open.spotify.com/track/5CJSOx4mGZk5jIoCv1QjR6"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "En La Sand\u00eda",
         "url": "https://open.spotify.com/album/6GYiYhHSE15ELc2lumPjJd"
       },
@@ -515,6 +491,30 @@
       "duration_ms": 149162,
       "name": "En La Sand\u00eda",
       "url": "https://open.spotify.com/track/6Q84T0vLrUdYtkaDwwTwA6"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "La Cazadora",
+        "url": "https://open.spotify.com/album/03jIAWMrRp5Bra8pIMdzK1"
+      },
+      "artists": [
+        {
+          "name": "Luis R Conriquez",
+          "url": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8"
+        },
+        {
+          "name": "Joel De La P",
+          "url": "https://open.spotify.com/artist/4qDRNT8ldCfCjSp9lBzYC5"
+        },
+        {
+          "name": "Grupo Aztteca",
+          "url": "https://open.spotify.com/artist/38HFrt2a7X2wCIBJMuVuDS"
+        }
+      ],
+      "duration_ms": 191481,
+      "name": "La Cazadora",
+      "url": "https://open.spotify.com/track/5CJSOx4mGZk5jIoCv1QjR6"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -639,18 +639,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Ex de Verdad",
-        "url": "https://open.spotify.com/album/4hD0pkPksY2fzoBCWcQrG3"
+        "name": "Bien Positivo",
+        "url": "https://open.spotify.com/album/22n1PzVQeJfjouj4bkU9YG"
       },
       "artists": [
         {
-          "name": "La Receta",
-          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
+          "name": "Grupo Primer Grado",
+          "url": "https://open.spotify.com/artist/3eRCLeO8w7xvvg1o39acC7"
+        },
+        {
+          "name": "Linea M",
+          "url": "https://open.spotify.com/artist/0HwIz0sUkYsV0nFuKfC2V3"
         }
       ],
-      "duration_ms": 187722,
-      "name": "Ex de Verdad",
-      "url": "https://open.spotify.com/track/1lumdrQ8SWVfnHwrWLaSHw"
+      "duration_ms": 153586,
+      "name": "Bien Positivo",
+      "url": "https://open.spotify.com/track/3fT487dNhFYz3kzgfW5n1Z"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -675,18 +679,18 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "TE XHINGASTE",
-        "url": "https://open.spotify.com/album/3vI6LH7OsXUxS2HeDV2MeO"
+        "name": "Ex de Verdad",
+        "url": "https://open.spotify.com/album/4hD0pkPksY2fzoBCWcQrG3"
       },
       "artists": [
         {
-          "name": "Los Hnos Rodriguez",
-          "url": "https://open.spotify.com/artist/4pLBsWSdyApz2k5JtPnmGU"
+          "name": "La Receta",
+          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
         }
       ],
-      "duration_ms": 161009,
-      "name": "TE XHINGASTE",
-      "url": "https://open.spotify.com/track/0QGYBNSlfn8mM5dWhaiuju"
+      "duration_ms": 187722,
+      "name": "Ex de Verdad",
+      "url": "https://open.spotify.com/track/1lumdrQ8SWVfnHwrWLaSHw"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -707,22 +711,18 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Bien Positivo",
-        "url": "https://open.spotify.com/album/22n1PzVQeJfjouj4bkU9YG"
+        "name": "TE XHINGASTE",
+        "url": "https://open.spotify.com/album/3vI6LH7OsXUxS2HeDV2MeO"
       },
       "artists": [
         {
-          "name": "Grupo Primer Grado",
-          "url": "https://open.spotify.com/artist/3eRCLeO8w7xvvg1o39acC7"
-        },
-        {
-          "name": "Linea M",
-          "url": "https://open.spotify.com/artist/0HwIz0sUkYsV0nFuKfC2V3"
+          "name": "Los Hnos Rodriguez",
+          "url": "https://open.spotify.com/artist/4pLBsWSdyApz2k5JtPnmGU"
         }
       ],
-      "duration_ms": 153586,
-      "name": "Bien Positivo",
-      "url": "https://open.spotify.com/track/3fT487dNhFYz3kzgfW5n1Z"
+      "duration_ms": 161009,
+      "name": "TE XHINGASTE",
+      "url": "https://open.spotify.com/track/0QGYBNSlfn8mM5dWhaiuju"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -775,26 +775,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Caf\u00e9 de Talega",
-        "url": "https://open.spotify.com/album/5zvZtNxJfzOWPQlKocUgPp"
-      },
-      "artists": [
-        {
-          "name": "Superiores de Nuevo Leon",
-          "url": "https://open.spotify.com/artist/2SET3aaOFm3cLiDGw3xyPv"
-        },
-        {
-          "name": "El Fantasma",
-          "url": "https://open.spotify.com/artist/0my6Pg4I28dVcZLSpAkqhv"
-        }
-      ],
-      "duration_ms": 180052,
-      "name": "Caf\u00e9 de Talega",
-      "url": "https://open.spotify.com/track/4Z0AdTuipXmOGr3fTHeyOW"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Que Te Vas (En Vivo)",
         "url": "https://open.spotify.com/album/6N8asR6tJrNnLcQhcrO3J6"
       },
@@ -811,6 +791,26 @@
       "duration_ms": 216812,
       "name": "Que Te Vas - En Vivo",
       "url": "https://open.spotify.com/track/65BDsvfQ4rthtxlO07sm47"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Caf\u00e9 de Talega",
+        "url": "https://open.spotify.com/album/5zvZtNxJfzOWPQlKocUgPp"
+      },
+      "artists": [
+        {
+          "name": "Superiores de Nuevo Leon",
+          "url": "https://open.spotify.com/artist/2SET3aaOFm3cLiDGw3xyPv"
+        },
+        {
+          "name": "El Fantasma",
+          "url": "https://open.spotify.com/artist/0my6Pg4I28dVcZLSpAkqhv"
+        }
+      ],
+      "duration_ms": 180052,
+      "name": "Caf\u00e9 de Talega",
+      "url": "https://open.spotify.com/track/4Z0AdTuipXmOGr3fTHeyOW"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -847,6 +847,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Clean Hats",
+        "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
+      },
+      "artists": [
+        {
+          "name": "Grupo Exclusivo",
+          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
+        }
+      ],
+      "duration_ms": 257927,
+      "name": "Clean Hats",
+      "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Ya Estuvo Bueno",
         "url": "https://open.spotify.com/album/7pztHDjdl3wvjhjpBebAob"
       },
@@ -879,22 +895,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Clean Hats",
-        "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
-      },
-      "artists": [
-        {
-          "name": "Grupo Exclusivo",
-          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
-        }
-      ],
-      "duration_ms": 257927,
-      "name": "Clean Hats",
-      "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Tras del Dolor",
         "url": "https://open.spotify.com/album/3lITpzSz4nIoLvn5oK0wLQ"
       },
@@ -907,22 +907,6 @@
       "duration_ms": 254717,
       "name": "Tras del Dolor",
       "url": "https://open.spotify.com/track/5MhzgiRcnmK2ihDfJUx7IK"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Desde El Ensayo Vol.1",
-        "url": "https://open.spotify.com/album/020HUblc2diWXTsCKgPrBn"
-      },
-      "artists": [
-        {
-          "name": "Grupo Recluta",
-          "url": "https://open.spotify.com/artist/2Dlvgi70UoJJicfKgoW5Vo"
-        }
-      ],
-      "duration_ms": 182917,
-      "name": "Desv\u00e9late conmigo",
-      "url": "https://open.spotify.com/track/0OjdgenD6rcxEt7quScAyc"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -943,18 +927,18 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Me Consulto El Padrino",
-        "url": "https://open.spotify.com/album/2osy2NXRGldVelrNmv0GcH"
+        "name": "Desde El Ensayo Vol.1",
+        "url": "https://open.spotify.com/album/020HUblc2diWXTsCKgPrBn"
       },
       "artists": [
         {
-          "name": "Grupo Primer Grado",
-          "url": "https://open.spotify.com/artist/3eRCLeO8w7xvvg1o39acC7"
+          "name": "Grupo Recluta",
+          "url": "https://open.spotify.com/artist/2Dlvgi70UoJJicfKgoW5Vo"
         }
       ],
-      "duration_ms": 175034,
-      "name": "Me Consulto El Padrino",
-      "url": "https://open.spotify.com/track/0iKoe405X8gV7p2dht5s9D"
+      "duration_ms": 182917,
+      "name": "Desv\u00e9late conmigo",
+      "url": "https://open.spotify.com/track/0OjdgenD6rcxEt7quScAyc"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -975,6 +959,22 @@
       "duration_ms": 163909,
       "name": "DR. STRANGE",
       "url": "https://open.spotify.com/track/5SINT50A0nx7NiFbMDcvW8"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Me Consulto El Padrino",
+        "url": "https://open.spotify.com/album/2osy2NXRGldVelrNmv0GcH"
+      },
+      "artists": [
+        {
+          "name": "Grupo Primer Grado",
+          "url": "https://open.spotify.com/artist/3eRCLeO8w7xvvg1o39acC7"
+        }
+      ],
+      "duration_ms": 175034,
+      "name": "Me Consulto El Padrino",
+      "url": "https://open.spotify.com/track/0iKoe405X8gV7p2dht5s9D"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1095,6 +1095,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "PELIBLACK",
+        "url": "https://open.spotify.com/album/0Ytf6G19OsC3e8PQWtkRwN"
+      },
+      "artists": [
+        {
+          "name": "Los Juniors de La Monta\u00f1a",
+          "url": "https://open.spotify.com/artist/304T5qiPITdwBthiURWORg"
+        }
+      ],
+      "duration_ms": 113824,
+      "name": "PELIBLACK",
+      "url": "https://open.spotify.com/track/3Sm7LzlMDOR19M9IH6zibS"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Amigazo",
         "url": "https://open.spotify.com/album/3FyNmXbA6lwv7fYqVX9y30"
       },
@@ -1111,22 +1127,6 @@
       "duration_ms": 156361,
       "name": "Amigazo",
       "url": "https://open.spotify.com/track/693i3LEysJ9hk15mlFODy0"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "PELIBLACK",
-        "url": "https://open.spotify.com/album/0Ytf6G19OsC3e8PQWtkRwN"
-      },
-      "artists": [
-        {
-          "name": "Los Juniors de La Monta\u00f1a",
-          "url": "https://open.spotify.com/artist/304T5qiPITdwBthiURWORg"
-        }
-      ],
-      "duration_ms": 113824,
-      "name": "PELIBLACK",
-      "url": "https://open.spotify.com/track/3Sm7LzlMDOR19M9IH6zibS"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1167,6 +1167,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Rosa",
+        "url": "https://open.spotify.com/album/20wsrMJZ1Smo40DTbzgGDU"
+      },
+      "artists": [
+        {
+          "name": "Conjunto Rienda Real",
+          "url": "https://open.spotify.com/artist/5N3AyFVEE8vJa7AZEl7nD3"
+        }
+      ],
+      "duration_ms": 178176,
+      "name": "Rosa",
+      "url": "https://open.spotify.com/track/2ajrqUiKcLiIfHS1amp1UZ"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Nueva Era (Edici\u00f3n Deluxe)",
         "url": "https://open.spotify.com/album/2HvAKgbSwdtaaUfkfGNi5V"
       },
@@ -1199,22 +1215,6 @@
       "duration_ms": 205583,
       "name": "Rosas Blancas",
       "url": "https://open.spotify.com/track/4xnKUESYwcugJSEGgZ6sPv"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Rosa",
-        "url": "https://open.spotify.com/album/20wsrMJZ1Smo40DTbzgGDU"
-      },
-      "artists": [
-        {
-          "name": "Conjunto Rienda Real",
-          "url": "https://open.spotify.com/artist/5N3AyFVEE8vJa7AZEl7nD3"
-        }
-      ],
-      "duration_ms": 178176,
-      "name": "Rosa",
-      "url": "https://open.spotify.com/track/2ajrqUiKcLiIfHS1amp1UZ"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1303,22 +1303,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Morena",
-        "url": "https://open.spotify.com/album/2WXsvMiFncj9BhHYno6o37"
-      },
-      "artists": [
-        {
-          "name": "La Pocima Norte\u00f1a",
-          "url": "https://open.spotify.com/artist/0R03Yxwm5XGODyeMHO0eXj"
-        }
-      ],
-      "duration_ms": 173139,
-      "name": "Morena",
-      "url": "https://open.spotify.com/track/2xod9rBzAKPNUlrg0qivru"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Todo Que Ver",
         "url": "https://open.spotify.com/album/1KpxgjaggPGNYyqVhDJ58e"
       },
@@ -1331,6 +1315,22 @@
       "duration_ms": 174753,
       "name": "Todo Que Ver",
       "url": "https://open.spotify.com/track/1cM3NABxmtqxQWHA8N8d0S"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Morena",
+        "url": "https://open.spotify.com/album/2WXsvMiFncj9BhHYno6o37"
+      },
+      "artists": [
+        {
+          "name": "La Pocima Norte\u00f1a",
+          "url": "https://open.spotify.com/artist/0R03Yxwm5XGODyeMHO0eXj"
+        }
+      ],
+      "duration_ms": 173139,
+      "name": "Morena",
+      "url": "https://open.spotify.com/track/2xod9rBzAKPNUlrg0qivru"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1451,6 +1451,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Corridos En Vivo Fiesta Privada Vol 2",
+        "url": "https://open.spotify.com/album/4zk1ll7jJETuVITNkZTffP"
+      },
+      "artists": [
+        {
+          "name": "Grupo Exclusivo",
+          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
+        }
+      ],
+      "duration_ms": 212618,
+      "name": "El Sapo",
+      "url": "https://open.spotify.com/track/13WvgzaoACBTlCvW3aNkTQ"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "La Troca Del Mo\u00f1o Negro",
         "url": "https://open.spotify.com/album/713u3gA9Tbki9Ym7ma50JT"
       },
@@ -1499,22 +1515,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Corridos En Vivo Fiesta Privada Vol 2",
-        "url": "https://open.spotify.com/album/4zk1ll7jJETuVITNkZTffP"
-      },
-      "artists": [
-        {
-          "name": "Grupo Exclusivo",
-          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
-        }
-      ],
-      "duration_ms": 212618,
-      "name": "El Sapo",
-      "url": "https://open.spotify.com/track/13WvgzaoACBTlCvW3aNkTQ"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Un Oso en el Bosque (En Vivo)",
         "url": "https://open.spotify.com/album/4PgSo75CzLsgZ96XHvUNul"
       },
@@ -1547,6 +1547,22 @@
       "duration_ms": 170000,
       "name": "Chivaton",
       "url": "https://open.spotify.com/track/11va64JymU3mHA4UhFQ5ZK"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Desde El Patio Western Club Sesi\u00f3n 3",
+        "url": "https://open.spotify.com/album/1wUTw7zZx4sNQ12NfH7Dux"
+      },
+      "artists": [
+        {
+          "name": "Roberto Luna",
+          "url": "https://open.spotify.com/artist/6kZjHPAvakMaTGRK1w5pZP"
+        }
+      ],
+      "duration_ms": 170769,
+      "name": "Arrullo De Estrellas",
+      "url": "https://open.spotify.com/track/6Q7eJAf0kiOv1rVY7R5eI8"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1587,22 +1603,6 @@
       "duration_ms": 204321,
       "name": "Noche Perfecta",
       "url": "https://open.spotify.com/track/66g9ZeqWCbpcFfv1B2W6of"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Desde El Patio Western Club Sesi\u00f3n 3",
-        "url": "https://open.spotify.com/album/1wUTw7zZx4sNQ12NfH7Dux"
-      },
-      "artists": [
-        {
-          "name": "Roberto Luna",
-          "url": "https://open.spotify.com/artist/6kZjHPAvakMaTGRK1w5pZP"
-        }
-      ],
-      "duration_ms": 170769,
-      "name": "Arrullo De Estrellas",
-      "url": "https://open.spotify.com/track/6Q7eJAf0kiOv1rVY7R5eI8"
     },
     {
       "added_at": "2026-12-18 06:00:21",

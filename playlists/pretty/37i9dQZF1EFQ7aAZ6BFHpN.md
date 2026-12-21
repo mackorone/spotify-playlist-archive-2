@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ7aAZ6BFHpN.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/6f8N8qe1L2qiB0f5U0sCp7">George Gershwin</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 677 likes - 218 songs - 15 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 676 likes - 218 songs - 15 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -210,8 +210,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ7aAZ6BFHpN.md) - [plain]
 | 200 | [A Corner of Heaven with You](https://open.spotify.com/track/224N7d1XLDBbBgOZ6QmyBv) | [Earl Okin](https://open.spotify.com/artist/5NVqliGdTXQoIfOTTzAKxk) | [Songs from a Basement](https://open.spotify.com/album/4quNKedgvcKb3yepHw9OgS) | 3:54 |
 | 201 | [I'm a poached egg](https://open.spotify.com/track/2P4P55eCP2eBTYfQl6ncwk) | [Cassandra Charlick](https://open.spotify.com/artist/6vT9kqySnFplqB0FMkVfwQ), [The Southwest Quintet](https://open.spotify.com/artist/5vrQ57YwqhAsjelse0KMIg) | [Caves Road](https://open.spotify.com/album/5E9MILTdZtgxrLj8Lu9vgK) | 3:02 |
 | 202 | [Just Supposing](https://open.spotify.com/track/6xiBjih1c1K1OI7juHhqNO) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4), [Buddy DeSylva](https://open.spotify.com/artist/07L8aAoj6eO0Q0sqJAX1am), [Philip Chaffin](https://open.spotify.com/artist/4Y52j2FlUUCfcOa5WuX31W), [Sara Jean Ford](https://open.spotify.com/artist/623OjNkhQw1xarNCQZqiO3) | [Sweet Little Devil: World Premiere Recording](https://open.spotify.com/album/3OTTawPGr9Gk4wxT1vk6x3) | 2:51 |
-| 203 | [Sumartid](https://open.spotify.com/track/7n69jT21lZMfG0n4AcSebs) | [Gerd Michaelsen](https://open.spotify.com/artist/03Xqh5fw9mUwbR28LAQNNr) | [Stille Ballade](https://open.spotify.com/album/0hc2dN14KACxyXx2hQImjs) | 4:28 |
-| 204 | [You Started It](https://open.spotify.com/track/4eNA2fvVW2rZQiU4whUHoo) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4), [Frederick Hodges](https://open.spotify.com/artist/7Ag8IpdEfkvkjbKhytoiFv) | [Do It Again: Frederick Hodges Plays the Music of George Gershwin](https://open.spotify.com/album/3nvK08h8vItkdLdlrYwGdt) | 4:37 |
+| 203 | [You Started It](https://open.spotify.com/track/4eNA2fvVW2rZQiU4whUHoo) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4), [Frederick Hodges](https://open.spotify.com/artist/7Ag8IpdEfkvkjbKhytoiFv) | [Do It Again: Frederick Hodges Plays the Music of George Gershwin](https://open.spotify.com/album/3nvK08h8vItkdLdlrYwGdt) | 4:37 |
+| 204 | [Sumartid](https://open.spotify.com/track/7n69jT21lZMfG0n4AcSebs) | [Gerd Michaelsen](https://open.spotify.com/artist/03Xqh5fw9mUwbR28LAQNNr) | [Stille Ballade](https://open.spotify.com/album/0hc2dN14KACxyXx2hQImjs) | 4:28 |
 | 205 | [Finale \(Porgy and Bess\)](https://open.spotify.com/track/5Pv5lGFzlGHaeKroCi45f7) | [Studio Group](https://open.spotify.com/artist/5CZ7oUAqi1RHO1hO5AJ6GH), [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4), [Ira Gershwin](https://open.spotify.com/artist/6Yd6jR0AcWlI8JjJ954IDV) | [30 Classic Showtunes to Celebrate Broadway's Biggest Night 2012](https://open.spotify.com/album/0fkBxWaM4ybajThH17L6MF) | 1:27 |
 | 206 | [Oh, Dere's Somebody Knockin' at De Do'](https://open.spotify.com/track/2s5T5OHJ7SCfJmc0NsRTKT) | [The Jim Cullum Jazz Band](https://open.spotify.com/artist/47J5WaX99txUSA3HllJX8o), [William Warfield](https://open.spotify.com/artist/3ekAh1h6a6S7Vyr2fKIuyv), [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4) | [Porgy and Bess \(Live\)](https://open.spotify.com/album/1Xloo31QaOLvXmsxeegMNn) | 3:22 |
 | 207 | [Oh, De Lawd Shake De Heavens](https://open.spotify.com/track/3Tjwq0zQPJRtjXLDLdaF4U) | [The Jim Cullum Jazz Band](https://open.spotify.com/artist/47J5WaX99txUSA3HllJX8o), [William Warfield](https://open.spotify.com/artist/3ekAh1h6a6S7Vyr2fKIuyv), [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4) | [Porgy and Bess \(Live\)](https://open.spotify.com/album/1Xloo31QaOLvXmsxeegMNn) | 2:02 |
@@ -227,4 +227,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ7aAZ6BFHpN.md) - [plain]
 | 217 | [Oh Heav'nly Father \(Made Popular By "Porgy And Bess"\) \[Karaoke Version\]](https://open.spotify.com/track/3K3YY1Nv14j7rmOyLGyeoG) | [Party Tyme Karaoke](https://open.spotify.com/artist/3JoDcjZtpq0ccldFgYmeAB) | [Party Tyme Karaoke \- Show Tunes 9](https://open.spotify.com/album/4bq7fw1nhLQwJpvZzo0ayY) | 1:47 |
 | 218 | [Porgy and Bess Pt\. 1: Mornin', Lawyer, Looking for Somebody?...](https://open.spotify.com/track/7wF4JJbUQpMiWcoZBp8hGM) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [Milestones of Jazz Legends \- Duke Ellington and the His Vocalists, Vol\. 5](https://open.spotify.com/album/1602dgfqYNYgL15Sd2cd2h) | 4:23 |
 
-Snapshot ID: `Ack0dAAAAAAIKuUTWoOx+4oD3tzUsswZ`
+Snapshot ID: `Ack2GAAAAAC2sTQQsOVA0A+ca7s2yNuy`

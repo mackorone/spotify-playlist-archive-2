@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 1285452,
+  "num_followers": 1285455,
   "original_name": "This Is U2",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAABbSAZau6z6T1+Roxie9/jZ",
+  "snapshot_id": "ayXJAAAAAAA5i2pRmCBM20IJ2vWobRgM",
   "tracks": [
     {
       "added_at": null,
@@ -396,9 +396,9 @@
           "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
         }
       ],
-      "duration_ms": 220646,
-      "name": "Superficiality",
-      "url": "https://open.spotify.com/track/7JqgyNofzvF65OyjKIqTI3"
+      "duration_ms": 155648,
+      "name": "Silencio",
+      "url": "https://open.spotify.com/track/57PkKmrnugOUZ0bKGaiT8i"
     },
     {
       "added_at": null,
@@ -460,9 +460,9 @@
           "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
         }
       ],
-      "duration_ms": 155648,
-      "name": "Silencio",
-      "url": "https://open.spotify.com/track/57PkKmrnugOUZ0bKGaiT8i"
+      "duration_ms": 220646,
+      "name": "Superficiality",
+      "url": "https://open.spotify.com/track/7JqgyNofzvF65OyjKIqTI3"
     },
     {
       "added_at": null,
@@ -539,22 +539,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Boy (Deluxe Edition Remastered)",
-        "url": "https://open.spotify.com/album/4YCjEFs1aDmcilTMbqMwjY"
-      },
-      "artists": [
-        {
-          "name": "U2",
-          "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
-        }
-      ],
-      "duration_ms": 217386,
-      "name": "I Will Follow - Remastered 2008",
-      "url": "https://open.spotify.com/track/0T702y9ndzZTnPq1bqiAM2"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Joshua Tree",
         "url": "https://open.spotify.com/album/5vBZRYu2GLA65nfxBvG1a7"
       },
@@ -567,6 +551,22 @@
       "duration_ms": 176600,
       "name": "In God's Country - Remastered 2007",
       "url": "https://open.spotify.com/track/1jNWu1c5ilLHUHT0DhLOQB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Boy (Deluxe Edition Remastered)",
+        "url": "https://open.spotify.com/album/4YCjEFs1aDmcilTMbqMwjY"
+      },
+      "artists": [
+        {
+          "name": "U2",
+          "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
+        }
+      ],
+      "duration_ms": 217386,
+      "name": "I Will Follow - Remastered 2008",
+      "url": "https://open.spotify.com/track/0T702y9ndzZTnPq1bqiAM2"
     },
     {
       "added_at": null,
@@ -603,22 +603,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Songs Of Experience (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/6S9YaGXnmRe8tWJ0e457HP"
-      },
-      "artists": [
-        {
-          "name": "U2",
-          "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
-        }
-      ],
-      "duration_ms": 227173,
-      "name": "Ordinary Love - Extraordinary Mix",
-      "url": "https://open.spotify.com/track/5K8cyMKcnG4rx5ocW3u7OW"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Joshua Tree",
         "url": "https://open.spotify.com/album/5vBZRYu2GLA65nfxBvG1a7"
       },
@@ -631,6 +615,22 @@
       "duration_ms": 257186,
       "name": "Running To Stand Still - Remastered 2007",
       "url": "https://open.spotify.com/track/741AUHHkjuWe9wSNIhmApn"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Songs Of Experience (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/6S9YaGXnmRe8tWJ0e457HP"
+      },
+      "artists": [
+        {
+          "name": "U2",
+          "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
+        }
+      ],
+      "duration_ms": 227173,
+      "name": "Ordinary Love - Extraordinary Mix",
+      "url": "https://open.spotify.com/track/5K8cyMKcnG4rx5ocW3u7OW"
     },
     {
       "added_at": null,
@@ -667,22 +667,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "All That You Can't Leave Behind",
-        "url": "https://open.spotify.com/album/7a5U0GPoAvT3gvEY66FRuN"
-      },
-      "artists": [
-        {
-          "name": "U2",
-          "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
-        }
-      ],
-      "duration_ms": 264333,
-      "name": "Kite",
-      "url": "https://open.spotify.com/track/4Wjaa3vx2BiLGF01AZMlHb"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Joshua Tree",
         "url": "https://open.spotify.com/album/5vBZRYu2GLA65nfxBvG1a7"
       },
@@ -695,6 +679,22 @@
       "duration_ms": 292866,
       "name": "Red Hill Mining Town - Remastered 2007",
       "url": "https://open.spotify.com/track/4gE5Z3sOcWYyR0SezjvAj5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "All That You Can't Leave Behind",
+        "url": "https://open.spotify.com/album/7a5U0GPoAvT3gvEY66FRuN"
+      },
+      "artists": [
+        {
+          "name": "U2",
+          "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
+        }
+      ],
+      "duration_ms": 264333,
+      "name": "Kite",
+      "url": "https://open.spotify.com/track/4Wjaa3vx2BiLGF01AZMlHb"
     },
     {
       "added_at": null,

@@ -1,12 +1,12 @@
 {
   "description": "Your weekly update of the most played tracks right now - Global.",
-  "num_followers": 1883329,
+  "num_followers": 1883305,
   "original_name": "Top Songs - Global",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
       "added_at": "2026-12-18 18:15:16",
@@ -387,8 +387,8 @@
     {
       "added_at": "2026-12-18 18:15:16",
       "album": {
-        "name": "Christmas Hits",
-        "url": "https://open.spotify.com/album/0XJZ6V6mCjennH5mOjbk8T"
+        "name": "The Christmas Song",
+        "url": "https://open.spotify.com/album/6k51H67R2UQKO3obc8N8cE"
       },
       "artists": [
         {
@@ -396,9 +396,9 @@
           "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
         }
       ],
-      "duration_ms": 192160,
-      "name": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-      "url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw"
+      "duration_ms": 192150,
+      "name": "The Christmas Song (Merry Christmas To You)",
+      "url": "https://open.spotify.com/track/6LKD8vAApYGpDBBXRgXBsO"
     },
     {
       "added_at": "2026-12-18 18:15:16",

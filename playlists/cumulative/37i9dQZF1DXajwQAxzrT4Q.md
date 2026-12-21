@@ -4,7 +4,7 @@
 
 > Bounce to the Brick City sound\. From New Jersey to the world\. Cover: DJ Sliink
 
-345 songs - 13 hr 53 min
+346 songs - 13 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -119,7 +119,7 @@
 | [For You](https://open.spotify.com/track/39Bldk4gCwPsUQmJTfV3EP) | [LilC4](https://open.spotify.com/artist/7pWlsOONCcf8KRBQkmBC3W) | [XENOWRLD](https://open.spotify.com/album/1oSdTnkmNC9nUsDANQONPd) | 1:58 | 2022-02-11 | 2022-12-31 |
 | [For You \- DJ Taj Jersey Mix](https://open.spotify.com/track/0EWOt9lZ1yvpGCWTeIjwsp) | [IV JAY](https://open.spotify.com/artist/0S63sOasTLdgPXIycsCsMX), [DJ Taj](https://open.spotify.com/artist/0QOP5VL6UOJIz4GlbWL3rk) | [5th Element Jersey Club Remixes](https://open.spotify.com/album/3RWldjbDfsE9DUalUXLACQ) | 2:01 | 2022-02-11 | 2022-09-02 |
 | [Forever \(My Neck My Back\)](https://open.spotify.com/track/3UE44fCE2XnriPm0PJxbxV) | [Tricks](https://open.spotify.com/artist/4rB77iwq0xxEWn1Di6ihxT), [Iamsbf](https://open.spotify.com/artist/21vmR8ceieOHaiCvuwlLpI), [DJ Smallz 732](https://open.spotify.com/artist/6GrHfxMFCXCdIhN9DrAxjK) | [Forever \(My Neck My Back\)](https://open.spotify.com/album/6kICHSCg7E6DNSWB6uQuyy) | 2:37 | 2022-12-30 | 2023-01-06 |
-| [Freaky](https://open.spotify.com/track/0ny7hXvXLyabtm0lnG26tI) | [BreezyLYN](https://open.spotify.com/artist/2Yt4zPxa9X6hQeIUieQiEq) | [Hood Mona Lisa](https://open.spotify.com/album/2jYJnqma1UFlZz8OqTrsar) | 1:48 | 2024-03-29 |  |
+| [Freaky](https://open.spotify.com/track/0ny7hXvXLyabtm0lnG26tI) | [BreezyLYN](https://open.spotify.com/artist/2Yt4zPxa9X6hQeIUieQiEq) | [Hood Mona Lisa](https://open.spotify.com/album/2jYJnqma1UFlZz8OqTrsar) | 1:48 | 2024-03-29 | 2026-12-21 |
 | [Free Me](https://open.spotify.com/track/6icjYa5MypaFUEmRx7P1uK) | [YK ACE](https://open.spotify.com/artist/1UnCAUGx1MRYmpiH0vCgCx) | [Jersey Vs The World](https://open.spotify.com/album/3R2D8w6ZlGzNTgJlUOFdfP) | 2:50 | 2022-04-01 | 2022-12-31 |
 | [Frenemy](https://open.spotify.com/track/36JU2F6S5OKepGuUEAEHAk) | [JOHANTHEFIRST](https://open.spotify.com/artist/1MhtJBogvxUIF2IQZE9Heo), [Trezzor](https://open.spotify.com/artist/3I0cSHZQ2VssQitVtZsPGh) | [Frenemy](https://open.spotify.com/album/6rJkCFhaX0fhEQ8giu0TO5) | 3:12 | 2022-12-30 | 2023-01-06 |
 | [Fuck It up Challenge](https://open.spotify.com/track/0v2POEELhkbrIWVVrLKXft) | [DJ Telly Tellz](https://open.spotify.com/artist/6ifY5vVp7V2s5orUSQufNM) | [Jersey Khan](https://open.spotify.com/album/5WA4Jt72UF7MclAaCZBFXu) | 1:35 | 2022-02-11 | 2022-07-29 |
@@ -166,6 +166,7 @@
 | [Imma Bounce It](https://open.spotify.com/track/2cKjkMNv4VRvL6kC77OTP7) | [DJ Jayhood](https://open.spotify.com/artist/7s0NPSWJQJOS4TNhENy85G), [Lila Simone](https://open.spotify.com/artist/2pQyFVF2MBx5bb2MmWZSXv) | [Holla At Me Like, Vol\. 2](https://open.spotify.com/album/0Wfl2JP1WIs2Bp0Rmc5ZsW) | 2:43 | 2022-02-11 | 2022-07-29 |
 | [In Lavonnah We Trust](https://open.spotify.com/track/0OU6IIg55B0t3GEl3eGWpN) | [Dj L\-Banga](https://open.spotify.com/artist/5CRIOUlKKUQpcdHXgv91dK), [DopeGrlBaby](https://open.spotify.com/artist/5v8wqAY6LGOMBeO9m62bqk) | [In Lavonnah We Trust](https://open.spotify.com/album/3VA3bcBKuI7Pnww08U4AP9) | 1:16 | 2022-02-11 | 2022-07-29 |
 | [In The Night \(feat\. Bandmanrill\)](https://open.spotify.com/track/7rOyc2gkZkWgT2g4LIbqTD) | [DJ Sliink](https://open.spotify.com/artist/0t9dGS12PMZmiJiZa9vpyk), [SAFE](https://open.spotify.com/artist/3bnpcWBcvlfq4hPFJjNPbz), [Defiant Presents](https://open.spotify.com/artist/6kOvJAZH29zNIKqPLOEC65), [Bandmanrill](https://open.spotify.com/artist/2SyMN1PdSuQpZgrYXrkai1) | [In The Night \(feat\. Bandmanrill\)](https://open.spotify.com/album/7azk253Tycfnk5vQKbiWTM) | 3:32 | 2023-08-18 | 2024-10-24 |
+| [Jenny](https://open.spotify.com/track/03F6m35zbhKUxb3vUT7DVF) | [WMC](https://open.spotify.com/artist/25FYbZvWszO4herQMw51zh) | [Jenny](https://open.spotify.com/album/02LUtn16TzIHdMItj8K9f9) | 2:26 | 2026-07-24 |  |
 | [Jersey](https://open.spotify.com/track/0bzAIaIHmILyOOiP0nQGMj) | [Baby Tate](https://open.spotify.com/artist/3IJ21966TwNZI24MwZHMu4) | [Jersey](https://open.spotify.com/album/38S4qMNg1di0obDNZaq8Ma) | 2:51 | 2023-09-01 |  |
 | [Jersey](https://open.spotify.com/track/7MyhIzwqpwfetObvzcTbkm) | [DJ Sliink](https://open.spotify.com/artist/0t9dGS12PMZmiJiZa9vpyk), [DJ Jayhood](https://open.spotify.com/artist/7s0NPSWJQJOS4TNhENy85G) | [Jersey](https://open.spotify.com/album/5EnJvSStUdPIIARqHW0LAG) | 2:23 | 2022-02-11 | 2022-07-28 |
 | [Jersey Anniversary](https://open.spotify.com/track/4dNU2ZPVNFv5kDGee25DSU) | [KiaBHN](https://open.spotify.com/artist/6qEQN3nqhzCkT8tFvlmPLk), [Tony! Toni! Toné!](https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW), [DJ BigO](https://open.spotify.com/artist/2Cy1KpNWiTxaVCwDgz0jRD), [Vivid The Producer](https://open.spotify.com/artist/00NSEb3Siwey1RGnfGayah), [DJ Sliink](https://open.spotify.com/artist/0t9dGS12PMZmiJiZa9vpyk) | [Gratitude](https://open.spotify.com/album/6YH27S9buQftksi0FRgh0f) | 3:12 | 2022-07-08 |  |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 932490,
+  "num_followers": 932732,
   "original_name": "This Is Fuerza Regida",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAAADX/4/sYsBgexCc/jYhwK4",
+  "snapshot_id": "ayXJAAAAAADoJklrQ8u45+Fp0NyxHjyL",
   "tracks": [
     {
       "added_at": null,
@@ -931,18 +931,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pisteando Con La Regida, Vol. 4",
-        "url": "https://open.spotify.com/album/46usMaMchiqRsPqLEVrriB"
+        "name": "MIJA NO TE ASUSTES",
+        "url": "https://open.spotify.com/album/34OOEmWpj7OnO5kCfal1MO"
       },
       "artists": [
+        {
+          "name": "Clave Especial",
+          "url": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
+        },
         {
           "name": "Fuerza Regida",
           "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
         }
       ],
-      "duration_ms": 216713,
-      "name": "El Pr\u00f3ximo Viernes",
-      "url": "https://open.spotify.com/track/260mos9GwmraGSVrE2plES"
+      "duration_ms": 136000,
+      "name": "NO PASA NADA",
+      "url": "https://open.spotify.com/track/0rgWNj1202eIYRRDxNLm2y"
     }
   ],
   "unique_name": "This Is Fuerza Regida",

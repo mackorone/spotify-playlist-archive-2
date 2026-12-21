@@ -1,6 +1,6 @@
 {
   "description": "Ou\u00e7a as novidades e grandes louvores Pentecostais. Foto: Sara Evelyn",
-  "num_followers": 213892,
+  "num_followers": 213896,
   "original_name": "Louvores Pentecostais",
   "owner": {
     "name": "Spotify",
@@ -543,22 +543,6 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
-        "name": "Deus Realiza Sonhos",
-        "url": "https://open.spotify.com/album/1MfOrRnrObyxnSchOAfcyN"
-      },
-      "artists": [
-        {
-          "name": "Ant\u00f4nia Gomes",
-          "url": "https://open.spotify.com/artist/6xeuvoHDP4RdrmqzPP8Coe"
-        }
-      ],
-      "duration_ms": 345416,
-      "name": "Deus Realiza Sonhos",
-      "url": "https://open.spotify.com/track/4l0uNo61OKaZCyvkTSDSOW"
-    },
-    {
-      "added_at": "2026-12-18 04:00:47",
-      "album": {
         "name": "Deus Vai Agir (Ao Vivo)",
         "url": "https://open.spotify.com/album/7yARppxr1hG93yPKWIfgsA"
       },
@@ -571,26 +555,6 @@
       "duration_ms": 234093,
       "name": "Deus Vai Agir (Ao Vivo)",
       "url": "https://open.spotify.com/track/5vSTBOJukCTLSoQK5hkx2o"
-    },
-    {
-      "added_at": "2026-12-18 04:00:47",
-      "album": {
-        "name": "Como N\u00e3o Te Adorar (Ao Vivo)",
-        "url": "https://open.spotify.com/album/4uYjlQQM5rZiobFQS8tXM3"
-      },
-      "artists": [
-        {
-          "name": "Kellen Byanca",
-          "url": "https://open.spotify.com/artist/0aCN6JIKoXyhkzyL3LaCpI"
-        },
-        {
-          "name": "Todah Music",
-          "url": "https://open.spotify.com/artist/1A5kGvmKIVtX7NhcbtTZJY"
-        }
-      ],
-      "duration_ms": 380409,
-      "name": "Como N\u00e3o Te Adorar - Ao Vivo",
-      "url": "https://open.spotify.com/track/0Wd7GcT9YDAKddGR2nz72n"
     },
     {
       "added_at": "2026-12-18 04:00:47",
@@ -615,18 +579,38 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
-        "name": "Como Flecha (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3wYNlda0UpHxAXaYgtBRdd"
+        "name": "Como N\u00e3o Te Adorar (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4uYjlQQM5rZiobFQS8tXM3"
       },
       "artists": [
         {
-          "name": "Carol Braga",
-          "url": "https://open.spotify.com/artist/62tR4thbBmrAuprUoUVgGA"
+          "name": "Kellen Byanca",
+          "url": "https://open.spotify.com/artist/0aCN6JIKoXyhkzyL3LaCpI"
+        },
+        {
+          "name": "Todah Music",
+          "url": "https://open.spotify.com/artist/1A5kGvmKIVtX7NhcbtTZJY"
         }
       ],
-      "duration_ms": 356403,
-      "name": "Como Flecha - Ao Vivo",
-      "url": "https://open.spotify.com/track/7gx4F5VziZlb1u8YG6syc6"
+      "duration_ms": 380409,
+      "name": "Como N\u00e3o Te Adorar - Ao Vivo",
+      "url": "https://open.spotify.com/track/0Wd7GcT9YDAKddGR2nz72n"
+    },
+    {
+      "added_at": "2026-12-18 04:00:47",
+      "album": {
+        "name": "Deus Realiza Sonhos",
+        "url": "https://open.spotify.com/album/1MfOrRnrObyxnSchOAfcyN"
+      },
+      "artists": [
+        {
+          "name": "Ant\u00f4nia Gomes",
+          "url": "https://open.spotify.com/artist/6xeuvoHDP4RdrmqzPP8Coe"
+        }
+      ],
+      "duration_ms": 345416,
+      "name": "Deus Realiza Sonhos",
+      "url": "https://open.spotify.com/track/4l0uNo61OKaZCyvkTSDSOW"
     },
     {
       "added_at": "2026-12-18 04:00:47",
@@ -647,6 +631,22 @@
       "duration_ms": 235973,
       "name": "H\u00e1 um Deus no C\u00e9u (Ao Vivo)",
       "url": "https://open.spotify.com/track/2nHSRcZHW6L75pAWfPNOHn"
+    },
+    {
+      "added_at": "2026-12-18 04:00:47",
+      "album": {
+        "name": "Como Flecha (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3wYNlda0UpHxAXaYgtBRdd"
+      },
+      "artists": [
+        {
+          "name": "Carol Braga",
+          "url": "https://open.spotify.com/artist/62tR4thbBmrAuprUoUVgGA"
+        }
+      ],
+      "duration_ms": 356403,
+      "name": "Como Flecha - Ao Vivo",
+      "url": "https://open.spotify.com/track/7gx4F5VziZlb1u8YG6syc6"
     },
     {
       "added_at": "2026-12-18 04:00:47",
@@ -883,6 +883,22 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
+        "name": "Jesus Voltar\u00e1",
+        "url": "https://open.spotify.com/album/33IYZiBre2fcfD2AMmIKKy"
+      },
+      "artists": [
+        {
+          "name": "Elaine Martins",
+          "url": "https://open.spotify.com/artist/4rVAT3ktBeOdexcKic0mC8"
+        }
+      ],
+      "duration_ms": 264146,
+      "name": "Jesus Voltar\u00e1",
+      "url": "https://open.spotify.com/track/7DnX7ZMlvAuWOUDwGrmt98"
+    },
+    {
+      "added_at": "2026-12-18 04:00:47",
+      "album": {
         "name": "Na Mesa do Rei (43 Anos Louvor Eterno) [Ao Vivo]",
         "url": "https://open.spotify.com/album/44qgToIXG9M2x54KsX2Pco"
       },
@@ -927,22 +943,6 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
-        "name": "Jesus Voltar\u00e1",
-        "url": "https://open.spotify.com/album/33IYZiBre2fcfD2AMmIKKy"
-      },
-      "artists": [
-        {
-          "name": "Elaine Martins",
-          "url": "https://open.spotify.com/artist/4rVAT3ktBeOdexcKic0mC8"
-        }
-      ],
-      "duration_ms": 264146,
-      "name": "Jesus Voltar\u00e1",
-      "url": "https://open.spotify.com/track/7DnX7ZMlvAuWOUDwGrmt98"
-    },
-    {
-      "added_at": "2026-12-18 04:00:47",
-      "album": {
         "name": "Passar pela Moenda (Ao Vivo)",
         "url": "https://open.spotify.com/album/5VBDvmOHpGQKK2voUeMcwc"
       },
@@ -971,6 +971,26 @@
       "duration_ms": 282000,
       "name": "Existe Um Deus",
       "url": "https://open.spotify.com/track/3PzPF5JZsGSYfhegiexh2i"
+    },
+    {
+      "added_at": "2026-12-18 04:00:47",
+      "album": {
+        "name": "Emanuelles Ao Vivo",
+        "url": "https://open.spotify.com/album/2MwiiyqhsCe0tua7hswknE"
+      },
+      "artists": [
+        {
+          "name": "Emanuelles",
+          "url": "https://open.spotify.com/artist/4vA2shoyNOoU8Lf6ssq4Ap"
+        },
+        {
+          "name": "Soraya Moraes",
+          "url": "https://open.spotify.com/artist/0IPQAIkLxcVSsxlTPPn3Bp"
+        }
+      ],
+      "duration_ms": 164132,
+      "name": "O Carpinteiro - Ao Vivo",
+      "url": "https://open.spotify.com/track/75b3tYyV1Fwym8mz8iQyTY"
     },
     {
       "added_at": "2026-12-18 04:00:47",
@@ -1135,6 +1155,26 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
+        "name": "Mesmo Sendo Deus (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3QxOHFCDkfctdeOp0S6S56"
+      },
+      "artists": [
+        {
+          "name": "Anderson Freire",
+          "url": "https://open.spotify.com/artist/1HxtfSGL8pWUwAyVgpbU5B"
+        },
+        {
+          "name": "Eli Soares",
+          "url": "https://open.spotify.com/artist/5zblJYkCzvB51Jh29FB07V"
+        }
+      ],
+      "duration_ms": 303240,
+      "name": "Mesmo Sendo Deus (Ao Vivo)",
+      "url": "https://open.spotify.com/track/2oM1o88i9GSxnc3CYt6B0R"
+    },
+    {
+      "added_at": "2026-12-18 04:00:47",
+      "album": {
         "name": "Basta uma Palavra",
         "url": "https://open.spotify.com/album/1GDrhQp5Q0xL0GrmNPPeCN"
       },
@@ -1191,6 +1231,22 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
+        "name": "Gerando Intimidade",
+        "url": "https://open.spotify.com/album/4v13qGktdhfiSc5dF1OUZ6"
+      },
+      "artists": [
+        {
+          "name": "Jana de Paula",
+          "url": "https://open.spotify.com/artist/3Lr6AuHiJDlxtvz42oAL3K"
+        }
+      ],
+      "duration_ms": 254754,
+      "name": "Gerando Intimidade",
+      "url": "https://open.spotify.com/track/2kJBqrsKRKeG6W3FH5azRU"
+    },
+    {
+      "added_at": "2026-12-18 04:00:47",
+      "album": {
         "name": "Pra Gl\u00f3ria do Senhor (Ao Vivo)",
         "url": "https://open.spotify.com/album/1qXobFa9nGR7Sou8XyMuwQ"
       },
@@ -1207,22 +1263,6 @@
       "duration_ms": 461540,
       "name": "Pra Gl\u00f3ria do Senhor - Ao Vivo",
       "url": "https://open.spotify.com/track/5RaE44KT6BlZAcQv5qyXmr"
-    },
-    {
-      "added_at": "2026-12-18 04:00:47",
-      "album": {
-        "name": "Gerando Intimidade",
-        "url": "https://open.spotify.com/album/4v13qGktdhfiSc5dF1OUZ6"
-      },
-      "artists": [
-        {
-          "name": "Jana de Paula",
-          "url": "https://open.spotify.com/artist/3Lr6AuHiJDlxtvz42oAL3K"
-        }
-      ],
-      "duration_ms": 254754,
-      "name": "Gerando Intimidade",
-      "url": "https://open.spotify.com/track/2kJBqrsKRKeG6W3FH5azRU"
     },
     {
       "added_at": "2026-12-18 04:00:47",
@@ -1279,26 +1319,6 @@
       "duration_ms": 268960,
       "name": "Porta Aberta Por Deus (Ao Vivo)",
       "url": "https://open.spotify.com/track/4vtHOQxQAC6tAKXvqTtSCZ"
-    },
-    {
-      "added_at": "2026-12-18 04:00:47",
-      "album": {
-        "name": "Emanuelles Ao Vivo",
-        "url": "https://open.spotify.com/album/2MwiiyqhsCe0tua7hswknE"
-      },
-      "artists": [
-        {
-          "name": "Emanuelles",
-          "url": "https://open.spotify.com/artist/4vA2shoyNOoU8Lf6ssq4Ap"
-        },
-        {
-          "name": "Soraya Moraes",
-          "url": "https://open.spotify.com/artist/0IPQAIkLxcVSsxlTPPn3Bp"
-        }
-      ],
-      "duration_ms": 164132,
-      "name": "O Carpinteiro - Ao Vivo",
-      "url": "https://open.spotify.com/track/75b3tYyV1Fwym8mz8iQyTY"
     },
     {
       "added_at": "2026-12-18 04:00:47",
@@ -1455,26 +1475,6 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
-        "name": "Mesmo Sendo Deus (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3QxOHFCDkfctdeOp0S6S56"
-      },
-      "artists": [
-        {
-          "name": "Anderson Freire",
-          "url": "https://open.spotify.com/artist/1HxtfSGL8pWUwAyVgpbU5B"
-        },
-        {
-          "name": "Eli Soares",
-          "url": "https://open.spotify.com/artist/5zblJYkCzvB51Jh29FB07V"
-        }
-      ],
-      "duration_ms": 303240,
-      "name": "Mesmo Sendo Deus (Ao Vivo)",
-      "url": "https://open.spotify.com/track/2oM1o88i9GSxnc3CYt6B0R"
-    },
-    {
-      "added_at": "2026-12-18 04:00:47",
-      "album": {
         "name": "Hebreus 1 (Ao Vivo)",
         "url": "https://open.spotify.com/album/2iaC0zdDp1yuYAPUBWBjtv"
       },
@@ -1499,26 +1499,6 @@
     {
       "added_at": "2026-12-18 04:00:47",
       "album": {
-        "name": "Improv\u00e1vel",
-        "url": "https://open.spotify.com/album/4PdlxBC3NjyjF7pCqKody9"
-      },
-      "artists": [
-        {
-          "name": "Mara Souza",
-          "url": "https://open.spotify.com/artist/4bw52hHES9kCJ1T0ILDxPw"
-        },
-        {
-          "name": "Louvor Eterno",
-          "url": "https://open.spotify.com/artist/2vLe8zH15xtqw8jKRmmKAw"
-        }
-      ],
-      "duration_ms": 240554,
-      "name": "Improv\u00e1vel - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/4Cl4SYJFpHYLN3pByHskVo"
-    },
-    {
-      "added_at": "2026-12-18 04:00:47",
-      "album": {
         "name": "Momento Solene - Vol 1 (Ao Vivo)",
         "url": "https://open.spotify.com/album/2lJ8G5FVkvDpKCd2Xi5OTD"
       },
@@ -1539,6 +1519,26 @@
       "duration_ms": 510489,
       "name": "\u00c1guas Purificadoras - Ao Vivo",
       "url": "https://open.spotify.com/track/1MFs9xeuKZlp74cV7OmeSu"
+    },
+    {
+      "added_at": "2026-12-18 04:00:47",
+      "album": {
+        "name": "Improv\u00e1vel",
+        "url": "https://open.spotify.com/album/4PdlxBC3NjyjF7pCqKody9"
+      },
+      "artists": [
+        {
+          "name": "Mara Souza",
+          "url": "https://open.spotify.com/artist/4bw52hHES9kCJ1T0ILDxPw"
+        },
+        {
+          "name": "Louvor Eterno",
+          "url": "https://open.spotify.com/artist/2vLe8zH15xtqw8jKRmmKAw"
+        }
+      ],
+      "duration_ms": 240554,
+      "name": "Improv\u00e1vel - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/4Cl4SYJFpHYLN3pByHskVo"
     },
     {
       "added_at": "2026-12-18 04:00:47",

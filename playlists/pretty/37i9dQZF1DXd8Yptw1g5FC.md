@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 
 > CRUSH, EDIS ve haftanın en iyi çıkışları!
 
-[Spotify](https://open.spotify.com/user/spotify) - 332,799 likes - 143 songs - 7 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 332,797 likes - 143 songs - 7 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

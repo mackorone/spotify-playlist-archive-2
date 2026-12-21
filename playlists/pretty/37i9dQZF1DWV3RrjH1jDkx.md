@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 
 > Endelig fredag og ny musikk fra bl.a\. Ruben, Jimi Somewhere og mange flere 🔎
 
-[Spotify](https://open.spotify.com/user/spotify) - 204,761 likes - 48 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 204,755 likes - 48 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 | 36 | [Test Us](https://open.spotify.com/track/6evT7rbqpZvhT9mCOdEfl7) | [Silva Bumpa](https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf), [Kepler.](https://open.spotify.com/artist/4yGWhPE8bcrYShFXg6iCxV) | [Test Us](https://open.spotify.com/album/3wtHhtb6JvifR0bQSfemot) | 2:57 |
 | 37 | [Sunrise](https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs) | [Swimming Paul](https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s) | [Sunrise](https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY) | 3:35 |
 | 38 | [Pick Up The Phone](https://open.spotify.com/track/2T52ny8eiUtP5Pxz2kFqJa) | [jahanam](https://open.spotify.com/artist/0dFS2JcZHhNxg3bxjvHXXa) | [Born 2 Fuck EP](https://open.spotify.com/album/3iGBiGLAt3tFWPKbtn5LFo) | 3:55 |
-| 39 | [ICY \(TAKE IT OFF\) \- + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) \[+ Blusher\]](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
+| 39 | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
 | 40 | [Gimme That Shit Hard](https://open.spotify.com/track/2Ohskq0R4SmM7PgF3o2BwO) | [David Guetta](https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai), [Seth Hills](https://open.spotify.com/artist/5nFt7a5Du2MkdAr1KniXh7) | [Gimme That Shit Hard](https://open.spotify.com/album/5tT6Kizc91isLspJ4qH5Ql) | 2:39 |
 | 41 | [The Prince of Stockholm](https://open.spotify.com/track/4aKDECAJb3HjhRjPHFtTGf) | [Tengil](https://open.spotify.com/artist/5xoEhh8lF3uEl45Q7fqBWK) | [The Prince of Stockholm](https://open.spotify.com/album/7eW1wLXu6QDH5Q1xH8z1KR) | 2:49 |
 | 42 | [Shining For Me](https://open.spotify.com/track/6FWLZw9kIMPjKZOebEjthk) | [TOOMANYLEFTHANDS](https://open.spotify.com/artist/5tCPpDoXfTKy5yTongtDAT), [Heliograph](https://open.spotify.com/artist/1FEutGSizDVYrOB6C8TQXu) | [Shining For Me](https://open.spotify.com/album/0rZRSUOaTUAh2RHGB2qrI6) | 4:09 |

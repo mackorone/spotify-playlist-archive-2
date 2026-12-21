@@ -4342,7 +4342,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 128571,
       "name": "Daalu",
       "url": "https://open.spotify.com/track/2NhSUbUGQVpju7qqd3AgyL"
@@ -24864,6 +24864,28 @@
       "duration_ms": 198115,
       "name": "You Thought of Me",
       "url": "https://open.spotify.com/track/1PWjLU214MmESMxzI9rMPI"
+    },
+    {
+      "album": {
+        "name": "You're So Good",
+        "url": "https://open.spotify.com/album/734oykLqnOWAvWsIcuRUzd"
+      },
+      "artists": [
+        {
+          "name": "Shofarband",
+          "url": "https://open.spotify.com/artist/5SQke12fP5vvpAv4krgAwJ"
+        },
+        {
+          "name": "Sarah-Ann van der Merwe",
+          "url": "https://open.spotify.com/artist/6VNJo5fTOdQ1dnSxHCbV36"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262962,
+      "name": "You're So Good",
+      "url": "https://open.spotify.com/track/6CwyOCOhe50bAOhVz8Fu8o"
     },
     {
       "album": {

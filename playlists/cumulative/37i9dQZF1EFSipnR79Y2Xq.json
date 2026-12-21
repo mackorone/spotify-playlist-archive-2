@@ -2710,10 +2710,28 @@
       ],
       "date_added": "2026-08-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-21",
       "duration_ms": 172166,
       "name": "TODO EL A\u00d1O",
       "url": "https://open.spotify.com/track/1GytzpMnPGFXdZgUL1XAEq"
+    },
+    {
+      "album": {
+        "name": "ARCHIVOS",
+        "url": "https://open.spotify.com/album/7Afx0fBg25YENAGXAIPHPB"
+      },
+      "artists": [
+        {
+          "name": "Marca MP",
+          "url": "https://open.spotify.com/artist/44mEtidu0VdRkIqO4IbkNa"
+        }
+      ],
+      "date_added": "2026-12-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172166,
+      "name": "TODO EL A\u00d1O",
+      "url": "https://open.spotify.com/track/71P5S7Er0wVbJlqcS2mb0r"
     },
     {
       "album": {

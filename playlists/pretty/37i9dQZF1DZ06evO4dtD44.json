@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 64481,
+  "num_followers": 64483,
   "original_name": "This Is Jo\u00e3o Gilberto",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAADsGQ4R1WguCyBRPjrOe2Sx",
+  "snapshot_id": "ayXJAAAAAADEe6gY2Ji905ok4V1C4wD4",
   "tracks": [
     {
       "added_at": null,
@@ -720,9 +720,9 @@
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
         }
       ],
-      "duration_ms": 150857,
-      "name": "O Barquinho",
-      "url": "https://open.spotify.com/track/6Ik8XZNTmccrLsDAntx9iO"
+      "duration_ms": 171546,
+      "name": "Coisa Mais Linda",
+      "url": "https://open.spotify.com/track/2EQXKBGTaFU29HLIiL7FCj"
     },
     {
       "added_at": null,
@@ -743,22 +743,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Jo\u00e3o Gilberto",
-        "url": "https://open.spotify.com/album/5rFhRJLR6CDPSxwSPTONA4"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 225071,
-      "name": "Falsa Baiana",
-      "url": "https://open.spotify.com/track/7nis0pALSkz4Tai1hJilet"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "In Tokyo",
         "url": "https://open.spotify.com/album/3h9Gwb6SajuppTujI3Rxlf"
       },
@@ -775,6 +759,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Jo\u00e3o Gilberto",
+        "url": "https://open.spotify.com/album/5rFhRJLR6CDPSxwSPTONA4"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "duration_ms": 225071,
+      "name": "Falsa Baiana",
+      "url": "https://open.spotify.com/track/7nis0pALSkz4Tai1hJilet"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "O Mito (Digital Edition)",
         "url": "https://open.spotify.com/album/3ndWeWYOu0nzSgREN9mScv"
       },
@@ -784,9 +784,9 @@
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
         }
       ],
-      "duration_ms": 171546,
-      "name": "Coisa Mais Linda",
-      "url": "https://open.spotify.com/track/2EQXKBGTaFU29HLIiL7FCj"
+      "duration_ms": 150857,
+      "name": "O Barquinho",
+      "url": "https://open.spotify.com/track/6Ik8XZNTmccrLsDAntx9iO"
     },
     {
       "added_at": null,
@@ -879,8 +879,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Getz/Gilberto #2",
-        "url": "https://open.spotify.com/album/0Hh0eLbuqqDxYSCpy7i4Jx"
+        "name": "Getz / Gilberto \u201876",
+        "url": "https://open.spotify.com/album/6N2glPSb8ojSxzvGM0h8t8"
       },
       "artists": [
         {
@@ -892,9 +892,9 @@
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
         }
       ],
-      "duration_ms": 171253,
-      "name": "Um Abraco No Bonfa - Live At Carnegie Hall/1964",
-      "url": "https://open.spotify.com/track/7liJC6YxpvOly4zq6X5JJg"
+      "duration_ms": 345851,
+      "name": "Aguas de Mar\u00e7o",
+      "url": "https://open.spotify.com/track/7yJUX5pmBnJ53YCGkJWLHN"
     },
     {
       "added_at": null,
@@ -915,8 +915,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Getz / Gilberto \u201876",
-        "url": "https://open.spotify.com/album/6N2glPSb8ojSxzvGM0h8t8"
+        "name": "Getz/Gilberto #2",
+        "url": "https://open.spotify.com/album/0Hh0eLbuqqDxYSCpy7i4Jx"
       },
       "artists": [
         {
@@ -928,9 +928,9 @@
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
         }
       ],
-      "duration_ms": 345851,
-      "name": "Aguas de Mar\u00e7o",
-      "url": "https://open.spotify.com/track/7yJUX5pmBnJ53YCGkJWLHN"
+      "duration_ms": 171253,
+      "name": "Um Abraco No Bonfa - Live At Carnegie Hall/1964",
+      "url": "https://open.spotify.com/track/7liJC6YxpvOly4zq6X5JJg"
     }
   ],
   "unique_name": "This Is Jo\u00e3o Gilberto",

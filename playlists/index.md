@@ -8807,7 +8807,7 @@
 - [ff keihard janken](/playlists/pretty/37i9dQZF1DWSsPOGuds90p.md)
 - [fine jazz](/playlists/pretty/37i9dQZF1DX4Ce7C9uKaHy.md)
 - [floating](/playlists/pretty/37i9dQZF1DXdEZt3tTR001.md)
-- [folk & primavera](/playlists/pretty/37i9dQZF1DX6LVkNunXMAU.md)
+- [folk & verano](/playlists/pretty/37i9dQZF1DX6LVkNunXMAU.md)
 - [foodora dinner playlist](/playlists/pretty/4lgseztVwmKQ8MNETPVIny.md)
 - [forever young Playlist Spotify](/playlists/pretty/5e6Fh9M8H5B7CAoqHFa3yu.md)
 - [fuzzed](/playlists/pretty/37i9dQZF1DWY6oYT5CwNJX.md)

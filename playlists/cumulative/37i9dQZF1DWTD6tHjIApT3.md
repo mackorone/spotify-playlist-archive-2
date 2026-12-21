@@ -4,7 +4,7 @@
 
 > 日本の女性アーティストの歌を特集。A Collection of Songs by Japanese Women Vocalists\.  cover: AI
 
-3,968 songs - 10 day 12 hr 23 min
+3,969 songs - 10 day 12 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2322,6 +2322,7 @@
 | [あの夜](https://open.spotify.com/track/113hfJdoaYNSXOirJXPF60) | [Sato](https://open.spotify.com/artist/42olGDHZaEPtRmxwEZPY31) | [あの夜](https://open.spotify.com/album/3qHs4UsUYXLzOUdq10Kahp) | 4:23 | 2024-04-09 | 2024-04-24 |
 | [あの娘](https://open.spotify.com/track/0wd46LOdyxOQF4fBwnsJNo) | [Shizuka Kudo](https://open.spotify.com/artist/7sU5H7XSVz0GC1RyM7jY2W) | [Love Paradox](https://open.spotify.com/album/5u81Hhvq1FTwtM8MnIR4kr) | 3:45 | 2025-07-08 | 2025-07-16 |
 | [あの笑み \(feat\. ano\)](https://open.spotify.com/track/3ZV2Ikfk9eGJbPZLqLjgQy) | [AAAMYYY](https://open.spotify.com/artist/5YCsKCBbhMHBKBh2MllF5d), [ano](https://open.spotify.com/artist/7Il739Q5W4yJUYC3hfnX6z) | [あの笑み \(feat\. ano\)](https://open.spotify.com/album/1QuHCYOQRcHOfCROj1FrkV) | 4:50 | 2022-06-21 | 2022-06-29 |
+| [あの頃死んでしまわなくてよかった](https://open.spotify.com/track/2L4zA7lGIdYKieirCAD1PK) | [ReoNa](https://open.spotify.com/artist/2SIBY7Jwq1kYng12Zguo3C) | [あの頃死んでしまわなくてよかった](https://open.spotify.com/album/64owHG8ImfQYjVDmcUgBAT) | 4:14 | 2026-12-15 |  |
 | [あまのじゃくヒーロー](https://open.spotify.com/track/7AFG8jESXpvCPo8BM8N9cT) | [Sangatsu no Phantasia](https://open.spotify.com/artist/5WmX340gDNLIAyUcg4MzWN) | [あまのじゃくヒーロー](https://open.spotify.com/album/7jKdFjmbk6BJ98V0yiqEK3) | 3:55 | 2025-12-02 | 2026-01-15 |
 | [あやふや](https://open.spotify.com/track/1UvCeSlHieprSfrjlREJdS) | [ロクデナシ](https://open.spotify.com/artist/4kpQdAU7yPjqtiJsFcBTBb) | [あやふや](https://open.spotify.com/album/5fDfPVGJ6uv8AwIV1F3jCU) | 3:40 | 2024-02-06 | 2024-05-12 |
 | [ありがとうさよなら](https://open.spotify.com/track/6vTPnDeVmVmY2EtdLc8oVV) | [XinU](https://open.spotify.com/artist/6oSrOOypJcKXWe5OnGO2yw) | [ありがとうさよなら](https://open.spotify.com/album/4xLbLXEWLW3uHwqOZTCbDw) | 2:45 | 2022-05-31 | 2022-07-05 |
@@ -3089,7 +3090,7 @@
 | [今を抱きしめて](https://open.spotify.com/track/3ZF2nGBsBYnAJylIEGslbZ) | [satomoka](https://open.spotify.com/artist/0yFTQM79Y12E6J6aOPRoZg) | [今を抱きしめて](https://open.spotify.com/album/5Pna8aXR0HdRtjqrevSumt) | 4:42 | 2025-11-04 | 2025-11-19 |
 | [今夜はHearty Party \(feat\. ひかり\)](https://open.spotify.com/track/38lA3pwmZVRNQ9OTeYv6ec) | [Tokimeki Records](https://open.spotify.com/artist/73vrL9RiKlSaQFo2izavC1), [ひかり](https://open.spotify.com/artist/7FqXFvzwNYVhW12u5O3yUc) | [今夜はHearty Party \(feat\. ひかり\)](https://open.spotify.com/album/3PQ48cj9CeKNdkOZthBeDt) | 4:52 | 2024-11-19 | 2024-12-11 |
 | [今日だけは思い出していい?](https://open.spotify.com/track/5objh7fI7Hl6Tw5oKOI1e1) | [Kaho Takada](https://open.spotify.com/artist/2naxjb1Tw8wasBjrc35Svj) | [今日だけは思い出していい?](https://open.spotify.com/album/5Fg4XX1oVtcblY2i2lvRha) | 3:17 | 2022-06-21 | 2022-07-26 |
-| [今日という日を](https://open.spotify.com/track/2iZFyqTZpXgh6mZFxvHtgS) | [Uru](https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k) | [今日という日を](https://open.spotify.com/album/4BAoQY8BW3PTfjVUeH1Pfw) | 4:37 | 2026-02-11 |  |
+| [今日という日を](https://open.spotify.com/track/2iZFyqTZpXgh6mZFxvHtgS) | [Uru](https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k) | [今日という日を](https://open.spotify.com/album/4BAoQY8BW3PTfjVUeH1Pfw) | 4:37 | 2026-02-11 | 2026-12-21 |
 | [今日の日はさようなら](https://open.spotify.com/track/4HsVLYW6FZbr20ZXZR61Wz) | [Little Glee Monster](https://open.spotify.com/artist/2N19kPGlqKY8GiyE4DkAtp) | [今日の日はさようなら](https://open.spotify.com/album/5mcAElDTPz2VjJiorse1Z8) | 2:18 | 2024-03-26 | 2024-04-10 |
 | [今生の喜](https://open.spotify.com/track/71dBOO3g27m1HPqA7bV7CP) | [Tina Moon](https://open.spotify.com/artist/3I1vLdkE4jPKqsbzkOQOIQ) | [今生の喜](https://open.spotify.com/album/2GUaWPSbCAaEDTGBvjHBW8) | 4:08 | 2023-10-31 | 2023-11-08 |
 | [令和Lady恋愛賛歌](https://open.spotify.com/track/3O6MkX4eUxdNcxGZRZ2y4H) | [Mitsuki Takahata](https://open.spotify.com/artist/6n21y1MVxkEBZnezjLGiXk) | [令和Lady恋愛賛歌](https://open.spotify.com/album/4vb0ONbzwvZBg4RedryIkn) | 2:45 | 2026-08-25 | 2026-10-16 |

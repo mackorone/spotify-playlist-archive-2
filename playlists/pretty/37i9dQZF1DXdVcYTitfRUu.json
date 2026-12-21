@@ -1,6 +1,6 @@
 {
   "description": "\uac10\uc131 \uac00\ub4dd\ud55c \ub178\ub798\uc640 \ud568\uaed8 \ubd80\ub4dc\ub7fd\uac8c \ud578\ub4e4\uc744 \ub3cc\ub824\ubcf4\uc138\uc694.",
-  "num_followers": 17208,
+  "num_followers": 17207,
   "original_name": "\ub4dc\ub77c\uc774\ube59 \uac10\uc131+ (K-Pop Emotional Driving)",
   "owner": {
     "name": "Spotify",
@@ -251,22 +251,6 @@
     {
       "added_at": "2026-09-22 13:42:59",
       "album": {
-        "name": "The Ballads",
-        "url": "https://open.spotify.com/album/0qkUj6ue5MHiAFO52gi2ac"
-      },
-      "artists": [
-        {
-          "name": "Sung Si Kyung",
-          "url": "https://open.spotify.com/artist/7jFUYMpMUBDL4JQtMZ5ilc"
-        }
-      ],
-      "duration_ms": 279266,
-      "name": "\uac70\ub9ac\uc5d0\uc11c",
-      "url": "https://open.spotify.com/track/1J0NAemu98Bg5y39sqqfMI"
-    },
-    {
-      "added_at": "2026-09-22 13:42:59",
-      "album": {
         "name": "When it snows(Feat.Heize)",
         "url": "https://open.spotify.com/album/1d2YKQ02RQA97EyrB55ZcK"
       },
@@ -283,6 +267,22 @@
       "duration_ms": 232026,
       "name": "When it snows(Feat.Heize)",
       "url": "https://open.spotify.com/track/2vA5M8uXee4amGQajyUMFR"
+    },
+    {
+      "added_at": "2026-09-22 13:42:59",
+      "album": {
+        "name": "The Ballads",
+        "url": "https://open.spotify.com/album/0qkUj6ue5MHiAFO52gi2ac"
+      },
+      "artists": [
+        {
+          "name": "Sung Si Kyung",
+          "url": "https://open.spotify.com/artist/7jFUYMpMUBDL4JQtMZ5ilc"
+        }
+      ],
+      "duration_ms": 279266,
+      "name": "\uac70\ub9ac\uc5d0\uc11c",
+      "url": "https://open.spotify.com/track/1J0NAemu98Bg5y39sqqfMI"
     },
     {
       "added_at": "2026-09-22 13:42:59",
@@ -755,6 +755,26 @@
     {
       "added_at": "2026-09-22 13:42:59",
       "album": {
+        "name": "Hopeless Romantic",
+        "url": "https://open.spotify.com/album/1EVvzyt33kcS37UOcQIhYS"
+      },
+      "artists": [
+        {
+          "name": "BIG Naughty",
+          "url": "https://open.spotify.com/artist/7cEaNXXTHx3LokbjUUyHal"
+        },
+        {
+          "name": "LEE SUHYUN",
+          "url": "https://open.spotify.com/artist/6zfPiJgoaqNPHsW3fsUlBN"
+        }
+      ],
+      "duration_ms": 235920,
+      "name": "Hopeless Romantic (Feat. LEE SUHYUN)",
+      "url": "https://open.spotify.com/track/0LY4jOJChwNOYUp2dTNEss"
+    },
+    {
+      "added_at": "2026-09-22 13:42:59",
+      "album": {
         "name": "Breaking Through",
         "url": "https://open.spotify.com/album/21uBDpJNMAs8iQEC9JkY0j"
       },
@@ -775,26 +795,6 @@
       "duration_ms": 252800,
       "name": "Breaking Through",
       "url": "https://open.spotify.com/track/02jSnbMfNzX1aLR7HPyvpH"
-    },
-    {
-      "added_at": "2026-09-22 13:42:59",
-      "album": {
-        "name": "Hopeless Romantic",
-        "url": "https://open.spotify.com/album/1EVvzyt33kcS37UOcQIhYS"
-      },
-      "artists": [
-        {
-          "name": "BIG Naughty",
-          "url": "https://open.spotify.com/artist/7cEaNXXTHx3LokbjUUyHal"
-        },
-        {
-          "name": "LEE SUHYUN",
-          "url": "https://open.spotify.com/artist/6zfPiJgoaqNPHsW3fsUlBN"
-        }
-      ],
-      "duration_ms": 235920,
-      "name": "Hopeless Romantic (Feat. LEE SUHYUN)",
-      "url": "https://open.spotify.com/track/0LY4jOJChwNOYUp2dTNEss"
     },
     {
       "added_at": "2026-09-22 13:42:59",
@@ -1115,22 +1115,6 @@
     {
       "added_at": "2026-09-22 13:42:59",
       "album": {
-        "name": "Spring Breeze, Again (Original Soundtrack from WANNA ONE GO : Back to Base)",
-        "url": "https://open.spotify.com/album/0K5oVVrkQKMOm5NhM8fwNg"
-      },
-      "artists": [
-        {
-          "name": "Wanna One",
-          "url": "https://open.spotify.com/artist/2CvaqAMMsX576VBehaJ0Wx"
-        }
-      ],
-      "duration_ms": 218000,
-      "name": "Spring Breeze, Again",
-      "url": "https://open.spotify.com/track/5Kbuqu5de3JY22BLNJBLco"
-    },
-    {
-      "added_at": "2026-09-22 13:42:59",
-      "album": {
         "name": "Dial Your Number",
         "url": "https://open.spotify.com/album/6tsig8yLsCng3ZGcQcmK3g"
       },
@@ -1147,18 +1131,18 @@
     {
       "added_at": "2026-09-22 13:42:59",
       "album": {
-        "name": "Close your eyes",
-        "url": "https://open.spotify.com/album/12FsexEoPEO3u7tlxkGOpr"
+        "name": "Spring Breeze, Again (Original Soundtrack from WANNA ONE GO : Back to Base)",
+        "url": "https://open.spotify.com/album/0K5oVVrkQKMOm5NhM8fwNg"
       },
       "artists": [
         {
-          "name": "DK",
-          "url": "https://open.spotify.com/artist/4l7mkcB0cZgIQrcd2AsQI3"
+          "name": "Wanna One",
+          "url": "https://open.spotify.com/artist/2CvaqAMMsX576VBehaJ0Wx"
         }
       ],
-      "duration_ms": 338000,
-      "name": "Close your eyes",
-      "url": "https://open.spotify.com/track/61SL7nU5uvGgm9fdfM48mY"
+      "duration_ms": 218000,
+      "name": "Spring Breeze, Again",
+      "url": "https://open.spotify.com/track/5Kbuqu5de3JY22BLNJBLco"
     },
     {
       "added_at": "2026-09-22 13:42:59",
@@ -1179,22 +1163,6 @@
     {
       "added_at": "2026-09-22 13:42:59",
       "album": {
-        "name": "Falling Slowly",
-        "url": "https://open.spotify.com/album/4lG2OGvs8iKdosM1ehaZ4s"
-      },
-      "artists": [
-        {
-          "name": "DAESUNG",
-          "url": "https://open.spotify.com/artist/1OQxmfKN9UG5C7nr4MkasO"
-        }
-      ],
-      "duration_ms": 237480,
-      "name": "Falling Slowly",
-      "url": "https://open.spotify.com/track/7efGmCE7FPDKmwyWnbcU0p"
-    },
-    {
-      "added_at": "2026-09-22 13:42:59",
-      "album": {
         "name": "Season Note",
         "url": "https://open.spotify.com/album/3JEa8UjDYS2nxdM8X7ShOM"
       },
@@ -1207,6 +1175,38 @@
       "duration_ms": 209306,
       "name": "Fanfare",
       "url": "https://open.spotify.com/track/0HnOuV8mqOxAhxT6Z2BVco"
+    },
+    {
+      "added_at": "2026-09-22 13:42:59",
+      "album": {
+        "name": "Close your eyes",
+        "url": "https://open.spotify.com/album/12FsexEoPEO3u7tlxkGOpr"
+      },
+      "artists": [
+        {
+          "name": "DK",
+          "url": "https://open.spotify.com/artist/4l7mkcB0cZgIQrcd2AsQI3"
+        }
+      ],
+      "duration_ms": 338000,
+      "name": "Close your eyes",
+      "url": "https://open.spotify.com/track/61SL7nU5uvGgm9fdfM48mY"
+    },
+    {
+      "added_at": "2026-09-22 13:42:59",
+      "album": {
+        "name": "Falling Slowly",
+        "url": "https://open.spotify.com/album/4lG2OGvs8iKdosM1ehaZ4s"
+      },
+      "artists": [
+        {
+          "name": "DAESUNG",
+          "url": "https://open.spotify.com/artist/1OQxmfKN9UG5C7nr4MkasO"
+        }
+      ],
+      "duration_ms": 237480,
+      "name": "Falling Slowly",
+      "url": "https://open.spotify.com/track/7efGmCE7FPDKmwyWnbcU0p"
     },
     {
       "added_at": "2026-09-22 13:42:59",
@@ -1315,18 +1315,18 @@
     {
       "added_at": "2026-09-22 13:42:59",
       "album": {
-        "name": "TR.EE",
-        "url": "https://open.spotify.com/album/2yrZF5spBs5ltr8LIe2nJA"
+        "name": "Fox Rain (The Moon during the Day)",
+        "url": "https://open.spotify.com/album/5RwN6UVJ0GaiOs92avu3hM"
       },
       "artists": [
         {
-          "name": "JAY B",
-          "url": "https://open.spotify.com/artist/3IjHX8KZKoeq3X4QgXxqbT"
+          "name": "CHUU",
+          "url": "https://open.spotify.com/artist/1q86WVZhETqii5kKjEwYuB"
         }
       ],
-      "duration_ms": 191000,
-      "name": "Layback",
-      "url": "https://open.spotify.com/track/6svaR3ZzkDtHv0a2EHhOY7"
+      "duration_ms": 241586,
+      "name": "Fox Rain (The Moon during the Day)",
+      "url": "https://open.spotify.com/track/1uNH9a0QFOFZsPUU7B2oxz"
     }
   ],
   "unique_name": "\ub4dc\ub77c\uc774\ube59 \uac10\uc131+ (K-Pop Emotional Driving)",

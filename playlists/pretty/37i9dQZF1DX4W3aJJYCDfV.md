@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 
 > Brand new music from Silva Bumpa ft\. Kepler, Rex Orange County, Sinead Harnett, Fred again.\. and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,040,607 likes - 85 songs - 4 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,040,546 likes - 85 songs - 4 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 35 | [STRANGER THAN HEAVEN](https://open.spotify.com/track/0qNIgz7eXvu5kKBDxjBqFw) | [Snoop Dogg](https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG), [Tori Kelly](https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr), [Satoshi Fujihara](https://open.spotify.com/artist/7hAm1vHUQJI1ymDy8bNkCM), [Ado](https://open.spotify.com/artist/6mEQK9m2krja6X1cfsAjfl) | [STRANGER THAN HEAVEN](https://open.spotify.com/album/5UDCUG3ADIithNd84M96sn) | 3:51 |
 | 36 | [Allergic To Myself](https://open.spotify.com/track/2ODwgq8eRwYbmzHHCoZgZo) | [Palaye Royale](https://open.spotify.com/artist/0hAd6zwEgt9ILuMDY1prcI) | [Allergic To Myself](https://open.spotify.com/album/1sBbQlR531VeQ926QszLnG) | 2:43 |
 | 37 | [One Time](https://open.spotify.com/track/5LoJeQkQNLjHKXDm8N6L1z) | [Jedz](https://open.spotify.com/artist/7GrDIhO2PSEwombCXlX3vh), [A1 Hunna](https://open.spotify.com/artist/6I8Dp0MnGILIEfBjrl9YvM) | [One Time](https://open.spotify.com/album/20KgLZ5WH8GbIqgC17W1ZY) | 2:27 |
-| 38 | [ICY \(TAKE IT OFF\) \- + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) \[+ Blusher\]](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
+| 38 | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
 | 39 | [Lilac](https://open.spotify.com/track/5mXopcnHb94sJ1cAs4UVZp) | [Tommy Farrow](https://open.spotify.com/artist/48PJbNNOaXy5gbHGHlar5T) | [Lilac](https://open.spotify.com/album/4i2EwMc3HVpNzflAkaEiXa) | 3:58 |
 | 40 | [Von & Durk](https://open.spotify.com/track/3RnTyKRjFLAE37aXiGt1ga) | [Kershy](https://open.spotify.com/artist/77Tc0hIFLMbm5Nk9l4EHKO) | [Von & Durk](https://open.spotify.com/album/7qbyvvqamYhlD8hBlsXZcZ) | 2:38 |
 | 41 | [Darling There's Another Me](https://open.spotify.com/track/5oFha7qrlyy6QEV1c77VLG) | [Natalie Imbruglia](https://open.spotify.com/artist/0dlOr0VIysztGWvU1dpjmP) | [Algorithm \(Deluxe\)](https://open.spotify.com/album/3aNvkltAeSZwj1ohmGyg1V) | 3:18 |

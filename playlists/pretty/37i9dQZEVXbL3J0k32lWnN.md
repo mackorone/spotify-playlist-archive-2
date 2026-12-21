@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbL3J0k32lWnN.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Denmark.
 
-[Spotify](https://open.spotify.com/user/spotify) - 247,916 likes - 50 songs - 2 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 247,909 likes - 50 songs - 2 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbL3J0k32lWnN.md) - [plain]
 | 9 | [Der' Noget I December](https://open.spotify.com/track/0wm3wOmYpTILjqyHzDDJIp) | [Rasmus Seebach](https://open.spotify.com/artist/0yqCOSZ1i0c49UUbE8AzbQ) | [Verden Ka' Vente](https://open.spotify.com/album/4HUawJHoVJpBSAU0HcBjNU) | 3:35 |
 | 10 | [Kongespil \- Tinka og Kongespillet](https://open.spotify.com/track/0nQBmwUprs4LYyhECw44LH) | [Hjalmer](https://open.spotify.com/artist/0thQkzSyTo4l3zbpibZznQ) | [Midt I En Drøm Eller Noget Der Ligner](https://open.spotify.com/album/0Ac80GpaaAu8pUGfjO6Swb) | 2:50 |
 | 11 | [Driving Home for Christmas \- 2019 Remaster](https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R) | [Chris Rea](https://open.spotify.com/artist/5KEG7G8LDYlHgFDqZyEEs2) | [Dancing with Strangers \(Deluxe Edition, 2019 Remaster\)](https://open.spotify.com/album/5tR0alqUd1KMW37vPnsOC4) | 4:01 |
-| 12 | [Mistletoe](https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | [Under The Mistletoe \(Deluxe Edition\)](https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p) | 3:02 |
+| 12 | [Mistletoe](https://open.spotify.com/track/54K9GOVJqIaDZNXLnnxiKc) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | [Under The Mistletoe](https://open.spotify.com/album/3cr4Xgz8nnfp7iYbVqwzzH) | 3:02 |
 | 13 | [Lille Store Verden](https://open.spotify.com/track/4ZmaxcxpEmzZgsMZPRdLIG) | [Rasmus Seebach](https://open.spotify.com/artist/0yqCOSZ1i0c49UUbE8AzbQ) | [Verden Ka' Vente](https://open.spotify.com/album/4HUawJHoVJpBSAU0HcBjNU) | 3:28 |
 | 14 | [Let Love Be Love](https://open.spotify.com/track/6PTn6uJPekoEtfikiudUv7) | [S.O.A.P.](https://open.spotify.com/artist/4tc5xhcuEtiRizloAL4wZI), [Christina](https://open.spotify.com/artist/5huUF1XazRSvkFuuJxMjj4), [Remee](https://open.spotify.com/artist/28vrsWsuA3zulqCB8paIrN), [Juice](https://open.spotify.com/artist/6MvVFJb6iebegaT6FLxEAF) | [Let Love Be Love](https://open.spotify.com/album/5NFrrfohVwnOGXmJ83tlOv) | 4:54 |
 | 15 | [Jingle Bell Rock](https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya) | [Bobby Helms](https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC) | [Jingle Bell Rock/Captain Santa Claus \(And His Reindeer Space Patrol\)](https://open.spotify.com/album/3wivyOdotHWZ9dcuXMjPKT) | 2:10 |
@@ -31,7 +31,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbL3J0k32lWnN.md) - [plain]
 | 21 | [It's the Most Wonderful Time of the Year](https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN) | [Andy Williams](https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9) | [The Andy Williams Christmas Album](https://open.spotify.com/album/4dcJHxlOJwtyypL7sx1qch) | 2:32 |
 | 22 | [My Only Wish \(This Year\)](https://open.spotify.com/track/0YWUHZPJVg4iujddsJDwhM) | [Britney Spears](https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4) | [My Only Wish \(This Year\)](https://open.spotify.com/album/3Hocp9QorapDRHSyZ1AOVL) | 4:15 |
 | 23 | [Let It Snow! Let It Snow! Let It Snow!](https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9) | [A Winter Romance](https://open.spotify.com/album/5I48ENiZiaZZSOpec6PdS5) | 1:57 |
-| 24 | [Underneath the Tree](https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6) | 3:49 |
+| 24 | [Underneath the Tree](https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ) | 3:49 |
 | 25 | [Når Sneen Falder](https://open.spotify.com/track/2jW0MuNkctmqajdnoNZvyg) | [Thomas Helmig](https://open.spotify.com/artist/2ytaRjGwyS3veZwsmr0SPj), [Søs Fenger](https://open.spotify.com/artist/5TRVLzyHn2sEJsu1fwbv5S) | [Når Sneen Falder](https://open.spotify.com/album/33JmHahHVIbTiosKLN5QSm) | 4:21 |
 | 26 | [Guld Jul](https://open.spotify.com/track/2rui6bCZAz3yJ7YFQeyWMq) | [Gulddreng](https://open.spotify.com/artist/1twDsBPbUYeljharVfF6Lf) | [Guld Jul](https://open.spotify.com/album/66Nh0wS7H4CDsz5FdUSLIg) | 3:47 |
 | 27 | [Jul På Vesterbro](https://open.spotify.com/track/20oNCyFVv55xDpXGIw0QEs) | [Anders Matthesen](https://open.spotify.com/artist/7ywx4levGzk6v90WXQToXe) | [Jul På Vesterbro](https://open.spotify.com/album/2164xFQmRLyfnHxqKoFPj5) | 4:26 |
@@ -54,9 +54,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbL3J0k32lWnN.md) - [plain]
 | 44 | [Jul i Angora](https://open.spotify.com/track/4LTUBsLeIn8qcopkFwhwK9) | [Drengene Fra Angora](https://open.spotify.com/artist/14Yvg4O01WlpP3Jm2AP6oI) | [Drengene fra Angora](https://open.spotify.com/album/3j5ZmMOvu5P8YmWLCST4fk) | 3:59 |
 | 45 | [København \(feat\. Murro\)](https://open.spotify.com/track/2cNLu4Sl3TXi5A2p9lQclf) | [Ukendt Kunstner](https://open.spotify.com/artist/1d5Y2zrhRQ6R0plv652L67), [Murro](https://open.spotify.com/artist/6lOGpCMR3CX1VByifzXl07) | [København \(feat\. Murro\)](https://open.spotify.com/album/2PBxyJbjxaTPvaTIMHaQP6) | 4:38 |
 | 46 | [Hey Mor](https://open.spotify.com/track/0WWgeQQ4sklycJK1lR6fmB) | [Joey Moe](https://open.spotify.com/artist/0XuMowqsbFr0TmhOHfmWuc) | [Vintertid](https://open.spotify.com/album/7Mxhdn7huwlRomQPuh0hFH) | 3:07 |
-| 47 | [Julefeber](https://open.spotify.com/track/07q8J1HMwIfSO6TrPaZHWd) | [Oh Land](https://open.spotify.com/artist/46CuxapoPjUfIOiXdNq7qM) | [Julefeber](https://open.spotify.com/album/6MDY6h8rVoFbOwaFNvaLeq) | 3:26 |
+| 47 | [Julefeber](https://open.spotify.com/track/0Q7nzEj102gwTkql3azU8p) | [Oh Land](https://open.spotify.com/artist/46CuxapoPjUfIOiXdNq7qM) | [Julefeber](https://open.spotify.com/album/5E2eGqW0ehrhvxFAqEtu0o) | 3:26 |
 | 48 | [Merry Christmas](https://open.spotify.com/track/6hRRoMkDbP71W5qP2EuLGH) | [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V), [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [+\-=÷× \(Tour Collection: Live\)](https://open.spotify.com/album/06Frlgl1cZOIKxNVSYrxTO) | 3:28 |
 | 49 | [Rockin' Around The Christmas Tree](https://open.spotify.com/track/5gpImN0eqlucE3a3r121SF) | [Mel & Kim](https://open.spotify.com/artist/5XnIjshjqYVE2eDVgSt9Ro) | [Rockin' Around The Christmas Tree](https://open.spotify.com/album/73V5nh5BvwqITIDTz3PSzU) | 3:43 |
 | 50 | [Step Into Christmas \- Remastered 1995](https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [Goodbye Yellow Brick Road \(40th Anniversary Celebration / Super Deluxe\)](https://open.spotify.com/album/5u5AXYtYIxnIs4S7K3xHAN) | 4:32 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

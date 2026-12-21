@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Los \u00e9xitos de banda que necesitas! Luis Alfonso Partida El Yaki \ud83d\udcf8",
-  "num_followers": 1296679,
+  "num_followers": 1296687,
   "original_name": "Banda 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACHuRzovhJRjYx/EGMZiC/b2BBc/",
+  "snapshot_id": "AAAAAEFew8mmnLFkzWhryH3Gi6DF+9fA",
   "tracks": [
     {
       "added_at": "2026-12-12 00:09:08",
@@ -263,22 +263,18 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Camaron con Pulpo",
-        "url": "https://open.spotify.com/album/6hJcfgrzpYGSRM4yAxzPj4"
+        "name": "Cuando Nos Encerramos",
+        "url": "https://open.spotify.com/album/5DXFQt4XBYxq3JdtixRwcI"
       },
       "artists": [
         {
-          "name": "El Rabbanito",
-          "url": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
-        },
-        {
-          "name": "El Fantasma",
-          "url": "https://open.spotify.com/artist/0my6Pg4I28dVcZLSpAkqhv"
+          "name": "La Adictiva",
+          "url": "https://open.spotify.com/artist/49EE6lVLgU8sp7dFgPshgM"
         }
       ],
-      "duration_ms": 154186,
-      "name": "Camaron con Pulpo",
-      "url": "https://open.spotify.com/track/5RLYmkKVbc40Sckd9G0w2i"
+      "duration_ms": 181373,
+      "name": "Cuando Nos Encerramos",
+      "url": "https://open.spotify.com/track/28OiDy5BzmMTXkpgXIAOG9"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -303,18 +299,22 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Cuando Nos Encerramos",
-        "url": "https://open.spotify.com/album/5DXFQt4XBYxq3JdtixRwcI"
+        "name": "Camaron con Pulpo",
+        "url": "https://open.spotify.com/album/6hJcfgrzpYGSRM4yAxzPj4"
       },
       "artists": [
         {
-          "name": "La Adictiva",
-          "url": "https://open.spotify.com/artist/49EE6lVLgU8sp7dFgPshgM"
+          "name": "El Rabbanito",
+          "url": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
+        },
+        {
+          "name": "El Fantasma",
+          "url": "https://open.spotify.com/artist/0my6Pg4I28dVcZLSpAkqhv"
         }
       ],
-      "duration_ms": 181373,
-      "name": "Cuando Nos Encerramos",
-      "url": "https://open.spotify.com/track/28OiDy5BzmMTXkpgXIAOG9"
+      "duration_ms": 154186,
+      "name": "Camaron con Pulpo",
+      "url": "https://open.spotify.com/track/5RLYmkKVbc40Sckd9G0w2i"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -403,26 +403,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Correteando El Sue\u00f1o",
-        "url": "https://open.spotify.com/album/5GxNxe1N2Adw3t40WKb9sv"
-      },
-      "artists": [
-        {
-          "name": "Calibre 50",
-          "url": "https://open.spotify.com/artist/4jogXSSvlyMkODGSZ2wc2P"
-        },
-        {
-          "name": "El Coyote Y Su Banda Tierra Santa",
-          "url": "https://open.spotify.com/artist/7sQ3Q6yYyg0SdpEezJN8UT"
-        }
-      ],
-      "duration_ms": 170856,
-      "name": "Correteando El Sue\u00f1o",
-      "url": "https://open.spotify.com/track/3p35HhV0nqCaIsZKRC7uqB"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "Aprend\u00ed La Lecci\u00f3n",
         "url": "https://open.spotify.com/album/2gKLdULUWctb0JSPkZofpI"
       },
@@ -439,6 +419,26 @@
       "duration_ms": 178808,
       "name": "Aprend\u00ed La Lecci\u00f3n",
       "url": "https://open.spotify.com/track/5jfkYc3IyXwbtFnIpB9una"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Correteando El Sue\u00f1o",
+        "url": "https://open.spotify.com/album/5GxNxe1N2Adw3t40WKb9sv"
+      },
+      "artists": [
+        {
+          "name": "Calibre 50",
+          "url": "https://open.spotify.com/artist/4jogXSSvlyMkODGSZ2wc2P"
+        },
+        {
+          "name": "El Coyote Y Su Banda Tierra Santa",
+          "url": "https://open.spotify.com/artist/7sQ3Q6yYyg0SdpEezJN8UT"
+        }
+      ],
+      "duration_ms": 170856,
+      "name": "Correteando El Sue\u00f1o",
+      "url": "https://open.spotify.com/track/3p35HhV0nqCaIsZKRC7uqB"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -759,22 +759,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Galer\u00eda",
-        "url": "https://open.spotify.com/album/6SiDH7inMg7FqxsVVM9Grq"
-      },
-      "artists": [
-        {
-          "name": "Banda Tierra Sagrada",
-          "url": "https://open.spotify.com/artist/0v7JYEoQOQbzNNESKwxmzT"
-        }
-      ],
-      "duration_ms": 272544,
-      "name": "La Cosa No Es Por Ahi",
-      "url": "https://open.spotify.com/track/7g0JgF6XF6wfP4c0ZNl7g3"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "Volumen 42",
         "url": "https://open.spotify.com/album/3ANpi9g8pHYq3TuvD93uGW"
       },
@@ -791,6 +775,22 @@
       "duration_ms": 161938,
       "name": "Volumen 42",
       "url": "https://open.spotify.com/track/1KMHVSUyJofqIbt2HWT6qE"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Galer\u00eda",
+        "url": "https://open.spotify.com/album/6SiDH7inMg7FqxsVVM9Grq"
+      },
+      "artists": [
+        {
+          "name": "Banda Tierra Sagrada",
+          "url": "https://open.spotify.com/artist/0v7JYEoQOQbzNNESKwxmzT"
+        }
+      ],
+      "duration_ms": 272544,
+      "name": "La Cosa No Es Por Ahi",
+      "url": "https://open.spotify.com/track/7g0JgF6XF6wfP4c0ZNl7g3"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -847,22 +847,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Mi Morena",
-        "url": "https://open.spotify.com/album/7gAnJPwG7mHk6OFpO4Ppfc"
-      },
-      "artists": [
-        {
-          "name": "R\u00e9gulo Caro",
-          "url": "https://open.spotify.com/artist/0YRwUbRxrawmnBdixwJi5W"
-        }
-      ],
-      "duration_ms": 184285,
-      "name": "Mi Morena",
-      "url": "https://open.spotify.com/track/2iw2ZHKD2QRerzWvn3D2jm"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "Por Salud Mental (Deluxe)",
         "url": "https://open.spotify.com/album/2fwxl4SdfkEKQ2vqog4CLM"
       },
@@ -875,6 +859,22 @@
       "duration_ms": 156973,
       "name": "Por Qu\u00e9 Me Cre\u00edste",
       "url": "https://open.spotify.com/track/0NDGniyOhZzTzGTvLFf6WU"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Mi Morena",
+        "url": "https://open.spotify.com/album/7gAnJPwG7mHk6OFpO4Ppfc"
+      },
+      "artists": [
+        {
+          "name": "R\u00e9gulo Caro",
+          "url": "https://open.spotify.com/artist/0YRwUbRxrawmnBdixwJi5W"
+        }
+      ],
+      "duration_ms": 184285,
+      "name": "Mi Morena",
+      "url": "https://open.spotify.com/track/2iw2ZHKD2QRerzWvn3D2jm"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -967,8 +967,8 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Puras Pa Pistear Con La Clave De Oro",
-        "url": "https://open.spotify.com/album/59kZC16MCEVPCmF4SGBcgi"
+        "name": "Ahorita No",
+        "url": "https://open.spotify.com/album/4Nx5wEqETGizgDjmzhk3ET"
       },
       "artists": [
         {
@@ -976,9 +976,9 @@
           "url": "https://open.spotify.com/artist/6bm1UoKkIt1nyd4oBr0I0J"
         }
       ],
-      "duration_ms": 202666,
-      "name": "El Cholo",
-      "url": "https://open.spotify.com/track/4htxL7Hm8JhzHf2ZFXijRR"
+      "duration_ms": 175925,
+      "name": "Ahorita No",
+      "url": "https://open.spotify.com/track/290x0tNmVqBlnlfrlky8fz"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1019,6 +1019,22 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
+        "name": "El Mentecato",
+        "url": "https://open.spotify.com/album/7rszyGkJC8ZIu1Rk0JqD84"
+      },
+      "artists": [
+        {
+          "name": "Kanales",
+          "url": "https://open.spotify.com/artist/6tV9ApzzUMjXsFNHpgZmvA"
+        }
+      ],
+      "duration_ms": 160560,
+      "name": "El Mentecato",
+      "url": "https://open.spotify.com/track/32BdLx75D0ktRkpHDTHfD2"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
         "name": "Pa' Los Presentes",
         "url": "https://open.spotify.com/album/2NFftFb9VOyMGxyf5lvA2L"
       },
@@ -1039,24 +1055,8 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "El Mentecato",
-        "url": "https://open.spotify.com/album/7rszyGkJC8ZIu1Rk0JqD84"
-      },
-      "artists": [
-        {
-          "name": "Kanales",
-          "url": "https://open.spotify.com/artist/6tV9ApzzUMjXsFNHpgZmvA"
-        }
-      ],
-      "duration_ms": 160560,
-      "name": "El Mentecato",
-      "url": "https://open.spotify.com/track/32BdLx75D0ktRkpHDTHfD2"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "Ahorita No",
-        "url": "https://open.spotify.com/album/4Nx5wEqETGizgDjmzhk3ET"
+        "name": "Puras Pa Pistear Con La Clave De Oro",
+        "url": "https://open.spotify.com/album/59kZC16MCEVPCmF4SGBcgi"
       },
       "artists": [
         {
@@ -1064,9 +1064,9 @@
           "url": "https://open.spotify.com/artist/6bm1UoKkIt1nyd4oBr0I0J"
         }
       ],
-      "duration_ms": 175925,
-      "name": "Ahorita No",
-      "url": "https://open.spotify.com/track/290x0tNmVqBlnlfrlky8fz"
+      "duration_ms": 202666,
+      "name": "El Cholo",
+      "url": "https://open.spotify.com/track/4htxL7Hm8JhzHf2ZFXijRR"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1103,22 +1103,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Rancheras Bonitas",
-        "url": "https://open.spotify.com/album/0599pjWZ13cqNGkv3dqqiy"
-      },
-      "artists": [
-        {
-          "name": "La Explosiva Banda de Maza",
-          "url": "https://open.spotify.com/artist/2KgVCSjwMY3lqnXElXFqTR"
-        }
-      ],
-      "duration_ms": 212865,
-      "name": "Dos Hojas Sin Rumbo, Un Rinconcito en el Cielo",
-      "url": "https://open.spotify.com/track/4CjU0R47evoWzIhuXq1aw5"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "Ya Se Muri\u00f3",
         "url": "https://open.spotify.com/album/5llKBTyQq7WOAuqbEr2IAJ"
       },
@@ -1135,6 +1119,22 @@
       "duration_ms": 235091,
       "name": "Ya Se Muri\u00f3",
       "url": "https://open.spotify.com/track/6VEg4MhQufQOIVJVbiMGVm"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Rancheras Bonitas",
+        "url": "https://open.spotify.com/album/0599pjWZ13cqNGkv3dqqiy"
+      },
+      "artists": [
+        {
+          "name": "La Explosiva Banda de Maza",
+          "url": "https://open.spotify.com/artist/2KgVCSjwMY3lqnXElXFqTR"
+        }
+      ],
+      "duration_ms": 212865,
+      "name": "Dos Hojas Sin Rumbo, Un Rinconcito en el Cielo",
+      "url": "https://open.spotify.com/track/4CjU0R47evoWzIhuXq1aw5"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1287,18 +1287,18 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Al Diablo Mi Orgullo",
-        "url": "https://open.spotify.com/album/4aIB5TQdP45dtNFjhw1leO"
+        "name": "Que Nadie Sepa Mi Sufrir",
+        "url": "https://open.spotify.com/album/384a4ev8c7I0fGqW6VMmtU"
       },
       "artists": [
         {
-          "name": "Banda Machos",
-          "url": "https://open.spotify.com/artist/7MyUjj79oHy7I8RocrtzZ2"
+          "name": "Majo Aguilar",
+          "url": "https://open.spotify.com/artist/77WEAaYIiO4SbK5IU9pWZP"
         }
       ],
-      "duration_ms": 176604,
-      "name": "Al Diablo Mi Orgullo",
-      "url": "https://open.spotify.com/track/7o5HPiI0uUeEoKBbqZAyn9"
+      "duration_ms": 254973,
+      "name": "Que Nadie Sepa Mi Sufrir",
+      "url": "https://open.spotify.com/track/1eAgunk8m2L5OCujomTDfj"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1319,18 +1319,18 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Que Nadie Sepa Mi Sufrir",
-        "url": "https://open.spotify.com/album/384a4ev8c7I0fGqW6VMmtU"
+        "name": "Al Diablo Mi Orgullo",
+        "url": "https://open.spotify.com/album/4aIB5TQdP45dtNFjhw1leO"
       },
       "artists": [
         {
-          "name": "Majo Aguilar",
-          "url": "https://open.spotify.com/artist/77WEAaYIiO4SbK5IU9pWZP"
+          "name": "Banda Machos",
+          "url": "https://open.spotify.com/artist/7MyUjj79oHy7I8RocrtzZ2"
         }
       ],
-      "duration_ms": 254973,
-      "name": "Que Nadie Sepa Mi Sufrir",
-      "url": "https://open.spotify.com/track/1eAgunk8m2L5OCujomTDfj"
+      "duration_ms": 176604,
+      "name": "Al Diablo Mi Orgullo",
+      "url": "https://open.spotify.com/track/7o5HPiI0uUeEoKBbqZAyn9"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1435,22 +1435,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "\u00bfY Qu\u00e9 Creen?",
-        "url": "https://open.spotify.com/album/77EGKu0NGf5aZOeWZoNLou"
-      },
-      "artists": [
-        {
-          "name": "El Bebeto",
-          "url": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W"
-        }
-      ],
-      "duration_ms": 179705,
-      "name": "\u00bfY Qu\u00e9 Creen?",
-      "url": "https://open.spotify.com/track/4Rh03mcGdtsRZxizPAYUGE"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "Se Alquila Un Borracho",
         "url": "https://open.spotify.com/album/6vUpynaVlNRZE0VksDkdDH"
       },
@@ -1463,6 +1447,22 @@
       "duration_ms": 234771,
       "name": "Se Alquila Un Borracho",
       "url": "https://open.spotify.com/track/152lLev3LvXuyprG2OCwzm"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "\u00bfY Qu\u00e9 Creen?",
+        "url": "https://open.spotify.com/album/77EGKu0NGf5aZOeWZoNLou"
+      },
+      "artists": [
+        {
+          "name": "El Bebeto",
+          "url": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W"
+        }
+      ],
+      "duration_ms": 179705,
+      "name": "\u00bfY Qu\u00e9 Creen?",
+      "url": "https://open.spotify.com/track/4Rh03mcGdtsRZxizPAYUGE"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1555,6 +1555,22 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
+        "name": "ME DERRITO (Banda)",
+        "url": "https://open.spotify.com/album/7AEiXR1mHD5u2NPXlYeG2w"
+      },
+      "artists": [
+        {
+          "name": "El Chapo De Sinaloa",
+          "url": "https://open.spotify.com/artist/59Ih0XIAzMXq7Yf9ny3u5t"
+        }
+      ],
+      "duration_ms": 179000,
+      "name": "ME DERRITO - Banda",
+      "url": "https://open.spotify.com/track/2F5gUfjibEnuztDSFoRYgR"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
         "name": "Ya Se Acab\u00f3",
         "url": "https://open.spotify.com/album/6WcUmiYRpqhlP0l3Nq83sw"
       },
@@ -1599,22 +1615,6 @@
       "duration_ms": 155905,
       "name": "Lo Que Merec\u00eda",
       "url": "https://open.spotify.com/track/6XBxLzlqudsPmmeasqi8EM"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "ME DERRITO (Banda)",
-        "url": "https://open.spotify.com/album/7AEiXR1mHD5u2NPXlYeG2w"
-      },
-      "artists": [
-        {
-          "name": "El Chapo De Sinaloa",
-          "url": "https://open.spotify.com/artist/59Ih0XIAzMXq7Yf9ny3u5t"
-        }
-      ],
-      "duration_ms": 179000,
-      "name": "ME DERRITO - Banda",
-      "url": "https://open.spotify.com/track/2F5gUfjibEnuztDSFoRYgR"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1683,22 +1683,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "El Corrido De Zacatecas",
-        "url": "https://open.spotify.com/album/77Ly1dS1mi8GS1SIUz3ckO"
-      },
-      "artists": [
-        {
-          "name": "Banda Autentica de Jerez",
-          "url": "https://open.spotify.com/artist/29SQzMRQAidCYw2l9vIGE1"
-        }
-      ],
-      "duration_ms": 174892,
-      "name": "El Corrido De Zacatecas",
-      "url": "https://open.spotify.com/track/0eS7olHK2jMzJXHMRJ9whx"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "La Historia",
         "url": "https://open.spotify.com/album/627lsi0ts4XWNOO4DprjEL"
       },
@@ -1719,18 +1703,18 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Sones Y Caballos (En Vivo)",
-        "url": "https://open.spotify.com/album/4IaBBesdQqQlel5hGHGz8j"
+        "name": "El Corrido De Zacatecas",
+        "url": "https://open.spotify.com/album/77Ly1dS1mi8GS1SIUz3ckO"
       },
       "artists": [
         {
-          "name": "Banda Carnaval",
-          "url": "https://open.spotify.com/artist/6LOvxDn71T0wWhCDNcXcUj"
+          "name": "Banda Autentica de Jerez",
+          "url": "https://open.spotify.com/artist/29SQzMRQAidCYw2l9vIGE1"
         }
       ],
-      "duration_ms": 202199,
-      "name": "Los Amores De Julia - En Vivo",
-      "url": "https://open.spotify.com/track/1WfsEweuDGT4bp7H4LlC6n"
+      "duration_ms": 174892,
+      "name": "El Corrido De Zacatecas",
+      "url": "https://open.spotify.com/track/0eS7olHK2jMzJXHMRJ9whx"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1747,6 +1731,22 @@
       "duration_ms": 188971,
       "name": "Finales Tristes",
       "url": "https://open.spotify.com/track/7M0lqNg2xxcq1FWCWwRqJQ"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Sones Y Caballos (En Vivo)",
+        "url": "https://open.spotify.com/album/4IaBBesdQqQlel5hGHGz8j"
+      },
+      "artists": [
+        {
+          "name": "Banda Carnaval",
+          "url": "https://open.spotify.com/artist/6LOvxDn71T0wWhCDNcXcUj"
+        }
+      ],
+      "duration_ms": 202199,
+      "name": "Los Amores De Julia - En Vivo",
+      "url": "https://open.spotify.com/track/1WfsEweuDGT4bp7H4LlC6n"
     },
     {
       "added_at": "2026-12-12 00:09:08",

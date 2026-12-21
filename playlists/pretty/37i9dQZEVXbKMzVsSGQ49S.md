@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKMzVsSGQ49S.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Iceland.
 
-[Spotify](https://open.spotify.com/user/spotify) - 43,755 likes - 50 songs - 2 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 43,756 likes - 50 songs - 2 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKMzVsSGQ49S.md) - [plain]
 | 36 | [Driving Home for Christmas \- 2019 Remaster](https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R) | [Chris Rea](https://open.spotify.com/artist/5KEG7G8LDYlHgFDqZyEEs2) | [Dancing with Strangers \(Deluxe Edition, 2019 Remaster\)](https://open.spotify.com/album/5tR0alqUd1KMW37vPnsOC4) | 4:01 |
 | 37 | [Notalegt](https://open.spotify.com/track/53ywovHUPjkpnwDMMBGZVt) | [Sigurður Guðmundsson](https://open.spotify.com/artist/0j0YjzQLf57Dc9tpehBDdU), [Sigríður Thorlacius](https://open.spotify.com/artist/0T04PagPKSdhG73hgOMgy1) | [Það eru jól](https://open.spotify.com/album/6hOSgHo9DzJ2fmENDP6hUW) | 4:01 |
 | 38 | [Þú og ég og jól](https://open.spotify.com/track/6e8Xoi6vqYLQWvFZKUyILQ) | [Svala](https://open.spotify.com/artist/2rd4gPVTRgvoI6H4xZiNZH) | [Jólagestir Björgvins 3](https://open.spotify.com/album/34SIgtEznTsXwLtBBA6hRK) | 4:04 |
-| 39 | [Holly Jolly Christmas](https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas \(Deluxe 10th Anniversary Edition\)](https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt) | 2:01 |
+| 39 | [Holly Jolly Christmas](https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas](https://open.spotify.com/album/3CKVXhODttZebJAzjUs2un) | 1:59 |
 | 40 | [Hátíðarskap \(feat\. RAKEL\)](https://open.spotify.com/track/2HQDa49gllQy6LKHSn4Ej0) | [LÓN](https://open.spotify.com/artist/2vBlRBcTmCYA9wwF6maE3i), [RAKEL](https://open.spotify.com/artist/5TTXO1acO5ZuuUCsZ0MXJl) | [Fimm mínútur í jól](https://open.spotify.com/album/208Bmg32tseHn3bqzEDm8n) | 3:37 |
 | 41 | [Dvel ég í draumahöll](https://open.spotify.com/track/3ovhC4v5a73S0afcOHhnu2) | [Hafdís Huld](https://open.spotify.com/artist/1tNJibl39hvCIVSnGaiwx5) | [Vögguvísur](https://open.spotify.com/album/2YfZ5os3DmJV9HMNX1TO6l) | 1:48 |
 | 42 | [Eitt lítið jólalag](https://open.spotify.com/track/675lRaSVfxNG6Iyo3YNE2c) | [Birgitta Haukdal](https://open.spotify.com/artist/1O3sO8IS9U6jkX4AdEza4A) | [Komdu um jólin](https://open.spotify.com/album/3iJixDJYLkG6jxwkgVlajk) | 2:02 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKMzVsSGQ49S.md) - [plain]
 | 49 | [Er líða fer að jólum](https://open.spotify.com/track/0hb5n6SAAPqRr97Jwa4Fw7) | [Ragnar Bjarnason](https://open.spotify.com/artist/7wEKXvipNQLX3moiynhxXq) | [Í hátíðarskapi](https://open.spotify.com/album/4tUiEk5pgFp3IWMlvEikxu) | 3:19 |
 | 50 | [Jólastundin](https://open.spotify.com/track/2Xd7DvPBuv5tmpeG2ttxYk) | [Stuðkompaníið](https://open.spotify.com/artist/3YGM4VIDzK3XhMfd9acCXC) | [2xtólf](https://open.spotify.com/album/5xiyaa7xidhaKUs6YDayv1) | 3:46 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

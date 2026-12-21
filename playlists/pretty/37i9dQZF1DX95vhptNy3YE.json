@@ -1,6 +1,6 @@
 {
   "description": "Diggo e mais artistas da cultura preta brasileira, puxando o bonde pra geral ganhar o mund\u00e3o.",
-  "num_followers": 441294,
+  "num_followers": 441282,
   "original_name": "AMPLIFIKA",
   "owner": {
     "name": "Spotify",
@@ -691,6 +691,34 @@
     {
       "added_at": "2026-12-11 03:01:36",
       "album": {
+        "name": "Me Deixa Dan\u00e7ar",
+        "url": "https://open.spotify.com/album/4uZ5vN5LCCMZxxU3193aga"
+      },
+      "artists": [
+        {
+          "name": "Duquesa",
+          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
+        },
+        {
+          "name": "Go Dassisti",
+          "url": "https://open.spotify.com/artist/6dHnnLJitCxdFTt9QmSQ8G"
+        },
+        {
+          "name": "DJ Cozy",
+          "url": "https://open.spotify.com/artist/5BOdodqtMRKYUiHpa27C4G"
+        },
+        {
+          "name": "Paullo Balla",
+          "url": "https://open.spotify.com/artist/0SKMVEN72ddn8vUDuxc7BM"
+        }
+      ],
+      "duration_ms": 140782,
+      "name": "Me Deixa Dan\u00e7ar",
+      "url": "https://open.spotify.com/track/10b5KxX4KZ8ghA2Fp9csCL"
+    },
+    {
+      "added_at": "2026-12-11 03:01:36",
+      "album": {
         "name": "Sem Sentimento",
         "url": "https://open.spotify.com/album/6cKl9wlnEI5KTwdBtW3FwG"
       },
@@ -723,34 +751,6 @@
       "duration_ms": 132244,
       "name": "Sem Sentimento",
       "url": "https://open.spotify.com/track/37J7T56pGfgnQQMlAqdrGt"
-    },
-    {
-      "added_at": "2026-12-11 03:01:36",
-      "album": {
-        "name": "Me Deixa Dan\u00e7ar",
-        "url": "https://open.spotify.com/album/4uZ5vN5LCCMZxxU3193aga"
-      },
-      "artists": [
-        {
-          "name": "Duquesa",
-          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
-        },
-        {
-          "name": "Go Dassisti",
-          "url": "https://open.spotify.com/artist/6dHnnLJitCxdFTt9QmSQ8G"
-        },
-        {
-          "name": "DJ Cozy",
-          "url": "https://open.spotify.com/artist/5BOdodqtMRKYUiHpa27C4G"
-        },
-        {
-          "name": "Paullo Balla",
-          "url": "https://open.spotify.com/artist/0SKMVEN72ddn8vUDuxc7BM"
-        }
-      ],
-      "duration_ms": 140782,
-      "name": "Me Deixa Dan\u00e7ar",
-      "url": "https://open.spotify.com/track/10b5KxX4KZ8ghA2Fp9csCL"
     },
     {
       "added_at": "2026-12-11 03:01:36",
@@ -827,26 +827,6 @@
     {
       "added_at": "2026-12-11 03:01:36",
       "album": {
-        "name": "ZAZA",
-        "url": "https://open.spotify.com/album/4wUsPVUyVmpw52IqkWfClM"
-      },
-      "artists": [
-        {
-          "name": "IZA",
-          "url": "https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes"
-        },
-        {
-          "name": "Rafa Chagas",
-          "url": "https://open.spotify.com/artist/5E6d0spG1AuXwfawbh02i9"
-        }
-      ],
-      "duration_ms": 244500,
-      "name": "Vis\u00e3o",
-      "url": "https://open.spotify.com/track/6g9JV5MY93ZaUd8n9kxxL4"
-    },
-    {
-      "added_at": "2026-12-11 03:01:36",
-      "album": {
         "name": "Os Pagodes Que a Gente Gosta, Vol. 3 (Pt. 1) [Ao Vivo]",
         "url": "https://open.spotify.com/album/4oi2zmGerpieJeZQoBgNUc"
       },
@@ -863,6 +843,26 @@
       "duration_ms": 221739,
       "name": "Playlist / Combinado - Ao Vivo",
       "url": "https://open.spotify.com/track/35SQSBJadIMuzgY5fXDpUP"
+    },
+    {
+      "added_at": "2026-12-11 03:01:36",
+      "album": {
+        "name": "ZAZA",
+        "url": "https://open.spotify.com/album/4wUsPVUyVmpw52IqkWfClM"
+      },
+      "artists": [
+        {
+          "name": "IZA",
+          "url": "https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes"
+        },
+        {
+          "name": "Rafa Chagas",
+          "url": "https://open.spotify.com/artist/5E6d0spG1AuXwfawbh02i9"
+        }
+      ],
+      "duration_ms": 244500,
+      "name": "Vis\u00e3o",
+      "url": "https://open.spotify.com/track/6g9JV5MY93ZaUd8n9kxxL4"
     },
     {
       "added_at": "2026-12-11 03:01:36",
@@ -1167,26 +1167,26 @@
     {
       "added_at": "2026-12-11 03:01:36",
       "album": {
-        "name": "O Come\u00e7o de Algo Novo",
-        "url": "https://open.spotify.com/album/0v78d5gyOHWhxexMv0QEwf"
+        "name": "PORNOGRAFIA AUDITIVA",
+        "url": "https://open.spotify.com/album/0nRwEFPONzItt3VjqLzq2Q"
       },
       "artists": [
         {
-          "name": "Afrodite Bxd",
-          "url": "https://open.spotify.com/artist/6yofdBnMvY2T1pjLwlN6i5"
+          "name": "Bia Soull",
+          "url": "https://open.spotify.com/artist/0VYAyZttWMdlpWDl07itbd"
         },
         {
-          "name": "Duquesa",
-          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
+          "name": "WES",
+          "url": "https://open.spotify.com/artist/6424uJS5kZLTGL0pAW7e3J"
         },
         {
-          "name": "Taleko",
-          "url": "https://open.spotify.com/artist/1YMyvUKZLJeBYhN9nmJhyz"
+          "name": "Paulo DK",
+          "url": "https://open.spotify.com/artist/2Myk2DtqukZ93luvEncLEE"
         }
       ],
-      "duration_ms": 176000,
-      "name": "Ding Dong",
-      "url": "https://open.spotify.com/track/769Gi21VgDNZY3jsS6gJnP"
+      "duration_ms": 124000,
+      "name": "Malandro TouchScreen",
+      "url": "https://open.spotify.com/track/5weTYPqLyxPP2zqzoLWep3"
     }
   ],
   "unique_name": "AMPLIFIKA",

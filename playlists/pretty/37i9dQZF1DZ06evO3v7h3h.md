@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3v7h3h.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,602 likes - 50 songs - 3 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,599 likes - 50 songs - 3 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3v7h3h.md) - [plain]
 | 49 | [Um Tom de Azul](https://open.spotify.com/track/7iob0Rybbkh8xdrqLxs8wD) | [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH), [Péricles](https://open.spotify.com/artist/6gEzJZrbm0F4ihvE9iXR9z) | [Portal](https://open.spotify.com/album/6N08e31kV1LFzuBJ7UIzZx) | 4:21 |
 | 50 | [Não Pise nas Flores](https://open.spotify.com/track/1tyJ5UNxG7yGrJD7hfPdKL) | [Madre Beatz](https://open.spotify.com/artist/4GU1CeOF51IJbREWohSNBj), [Iza Sabino](https://open.spotify.com/artist/3bgFgu57tkJSn1ONpK9Gs3), [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH) | [Travessia](https://open.spotify.com/album/6qQjD2vtenrz1gQVUxDXjW) | 2:57 |
 
-Snapshot ID: `ayR3gAAAAAA6Z6emxONHqYRXZ+WtCGm3`
+Snapshot ID: `ayXJAAAAAADQL/hX9K/NTQO3R+sdJH8v`

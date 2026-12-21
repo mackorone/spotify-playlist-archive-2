@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11otjJ7crqp.md) - [plain]
 
 > All this week's best new pop releases\. Cover: Lucy Blue
 
-[Spotify](https://open.spotify.com/user/spotify) - 363,771 likes - 149 songs - 7 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 363,831 likes - 149 songs - 7 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11otjJ7crqp.md) - [plain]
 | 4 | [Cigarette Daydreams](https://open.spotify.com/track/6vG2jwdsDUIg3S0jxSYrG5) | [colby!](https://open.spotify.com/artist/7hIwzGVyJCBJqYust8VyDl) | [Cigarette Daydreams](https://open.spotify.com/album/2SzuXWVRNbWxMWIOOiVMNi) | 3:29 |
 | 5 | [Obvious](https://open.spotify.com/track/4qAamqiWiVgytULtdLaoGL) | [Isaac Levi](https://open.spotify.com/artist/4g75VELuqAmS29Xhlu7ZFC) | [Obvious](https://open.spotify.com/album/6soJ7Du51wA2xzQ93UPDK1) | 3:04 |
 | 6 | [17,50](https://open.spotify.com/track/6uhp0aGhbvKQ5RqvYsOHCg) | [Petra](https://open.spotify.com/artist/2TY5w00pKl0LDL4VGdzaHd) | [17,50](https://open.spotify.com/album/3IiK5Ji0oV2knEou44ZxAC) | 2:00 |
-| 7 | [ICY \(TAKE IT OFF\) \- + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) \[+ Blusher\]](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
+| 7 | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
 | 8 | [everything everywhere all at once \- jigitz edit](https://open.spotify.com/track/14A8UJlv7HWxH16qIBizHs) | [Charlotte Plank](https://open.spotify.com/artist/4U5QErgn94wZGw1rJz01BO), [jigitz](https://open.spotify.com/artist/7sfn5Z6ItzDkOF9cYzxWPZ) | [everything everywhere all at once \(jigitz edit\)](https://open.spotify.com/album/0iosq81u1tdeFn92tIapkh) | 3:17 |
 | 9 | [Irreplaceable](https://open.spotify.com/track/1Ln7VgLhVT1Tze8N3MwHxy) | [Stray Kids](https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE) | [SKZ\-REPLAY 2026 Pt.2](https://open.spotify.com/album/2ay9eYq6jeYv76mGoyw7gA) | 3:07 |
 | 10 | [Noah...It's Over!](https://open.spotify.com/track/1eSiHrcLGQIu47H3WM5x66) | [Morgan St\. Jean](https://open.spotify.com/artist/4kAyoGhVlC6PFg0FvMqmFB) | [Noah...It's Over!](https://open.spotify.com/album/6o2aJmB3ZZI5wP30UVFvEF) | 3:04 |

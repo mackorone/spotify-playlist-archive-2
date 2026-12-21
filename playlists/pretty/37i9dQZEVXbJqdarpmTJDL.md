@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbJqdarpmTJDL.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Greece.
 
-[Spotify](https://open.spotify.com/user/spotify) - 150,404 likes - 50 songs - 2 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 150,408 likes - 50 songs - 2 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbJqdarpmTJDL.md) - [plain]
 | 49 | [BABALU](https://open.spotify.com/track/2XOxeGWwahnUGe8KyCBEii) | [Merko](https://open.spotify.com/artist/3NBuryo6MsorZpU4VRpHOJ), [Arab](https://open.spotify.com/artist/3h3WR8UDyRk15U74xAXE7a), [Strat](https://open.spotify.com/artist/48h12D3cJbqfn1ReVL9qbw), [Spize](https://open.spotify.com/artist/35k7GJlhaFK7qHpOJ1JWbm), [BeTaf Beats](https://open.spotify.com/artist/5qDpS8QhKjNRZ6aRrcpY1Z), [Sanko](https://open.spotify.com/artist/0ijA6WxysUZ8vZQL7JkUfx) | [BABALU](https://open.spotify.com/album/2T4aIbOhhyYCZThZCKkHPs) | 3:33 |
 | 50 | [GANGSTA DISEASE](https://open.spotify.com/track/2FIGnKgt5VujpQuTm5VB9o) | [Ivan Greko](https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV), [Destiny](https://open.spotify.com/artist/00EuEpMzi9sEgwVRxuPBky) | [GANGSTA DISEASE](https://open.spotify.com/album/4cpZqrJjFSGFDOO645siZZ) | 2:13 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

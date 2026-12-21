@@ -2,7 +2,7 @@
 
 ### [Renee Cassar Radio](https://open.spotify.com/playlist/37i9dQZF1E4BblKgmiu0DK)
 
-> With Eileen Noise, Sarah Thomson Oficial, Lilith Krüger and more
+> With Eileen Noise, Die Mannequin, Mia Morris and more
 
 877 songs - 1 day 23 hr 47 min
 

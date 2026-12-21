@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFH7Z8OPnYDC4.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/1pTbqkP3uq7DV5ytFGYR8N">Richard Rodgers \(of Rodgers & Hammerstein\)</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 721 likes - 334 songs - 19 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 720 likes - 334 songs - 19 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -242,8 +242,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFH7Z8OPnYDC4.md) - [plain]
 | 232 | [Overture](https://open.spotify.com/track/6NfeKNghDMuxZh8whNbSJ5) | [Salvatore Dell'Isola](https://open.spotify.com/artist/1cCKEpMcRmdSbAejTgPgP3), [Bobby Van](https://open.spotify.com/artist/55JmnmLzPPJZETa5zAJC3H), [Arabian Nights Pit Orchestra](https://open.spotify.com/artist/1P51sv08RYMvJ6urPqb3Gd), [On Your Toes Pit Orchestra](https://open.spotify.com/artist/1ckNPt4TZku3X2BRmEbRMn) | [On Your Toes \(Broadway Revival Cast 1954\)](https://open.spotify.com/album/6GksNchKf0tOhhHIQT7RSa) | 4:18 |
 | 233 | [Light On Their Feet](https://open.spotify.com/track/7A3OubU9DLaR0chrVBQBi4) | [Scott Irby\-Ranniar](https://open.spotify.com/artist/1W90Na0WyqYkbQkKiBvrPV), [Richard Rodgers](https://open.spotify.com/artist/4IbAZwt75dpehMOgcC3GnP), [Lorenz Hart](https://open.spotify.com/artist/0cbeImgBvjk8dtBiGln2UC) | [Babes In Arms \(1999 New York Cast Recording\)](https://open.spotify.com/album/0DxFBhHAYsBw7COR11gBG1) | 2:21 |
 | 234 | [How Sad](https://open.spotify.com/track/1mRBrmEId8KVSQ6VlPWU3S) | [Richard Kiley](https://open.spotify.com/artist/29l80PEg44YRkDbCK0U5OB) | [No Strings \(Original Broadway Cast Recording\)](https://open.spotify.com/album/7rQ4Pl2ZPoBwluuOWiEPwn) | 2:35 |
-| 235 | [Nothing But You](https://open.spotify.com/track/0xUs23Mi82LctvF6CG4KCs) | [Judy Garland](https://open.spotify.com/artist/0hItVPjwJLVZrFqOyIsxPf), [Griffith & Godwin](https://open.spotify.com/artist/4ZDLkmZM3ikuz4rty2rhAY) | [The Complete Decca Masters \(Plus\)](https://open.spotify.com/album/1FB5UJKvWTEVyFBAbHwIP0) | 2:50 |
-| 236 | [I Feel At Home With You](https://open.spotify.com/track/3VXvtRPbJzx9rzmCdamzJJ) | [Barbara Lea](https://open.spotify.com/artist/1RGY1nsqztib8sHRudl5dH) | [Barbara Lea](https://open.spotify.com/album/43I5NU50WU2aRXUDr4FTWV) | 2:34 |
+| 235 | [I Feel At Home With You](https://open.spotify.com/track/3VXvtRPbJzx9rzmCdamzJJ) | [Barbara Lea](https://open.spotify.com/artist/1RGY1nsqztib8sHRudl5dH) | [Barbara Lea](https://open.spotify.com/album/43I5NU50WU2aRXUDr4FTWV) | 2:34 |
+| 236 | [Nothing But You](https://open.spotify.com/track/0xUs23Mi82LctvF6CG4KCs) | [Judy Garland](https://open.spotify.com/artist/0hItVPjwJLVZrFqOyIsxPf), [Griffith & Godwin](https://open.spotify.com/artist/4ZDLkmZM3ikuz4rty2rhAY) | [The Complete Decca Masters \(Plus\)](https://open.spotify.com/album/1FB5UJKvWTEVyFBAbHwIP0) | 2:50 |
 | 237 | [Perhaps](https://open.spotify.com/track/0eEDhK6Ufu0jISnWRxmACv) | [Joni James](https://open.spotify.com/artist/0hiq5HixjjN3gtSXLZmnBw) | [Essential Masters](https://open.spotify.com/album/48cLhsV1BbBBCXC4sPmpOG) | 2:39 |
 | 238 | [The Shortest Day Of The Year](https://open.spotify.com/track/7epz5of6riyJWdK6hMQBtw) | [Malcolm Gets](https://open.spotify.com/artist/4j0BEjh7PckU3efYXd1wUG), [Richard Rodgers](https://open.spotify.com/artist/4IbAZwt75dpehMOgcC3GnP), [Lorenz Hart](https://open.spotify.com/artist/0cbeImgBvjk8dtBiGln2UC) | [The Boys From Syracuse: A Musical Comedy Sensation \(1997 Original New York Recording\)](https://open.spotify.com/album/6pbEFAchBRfN5AoZNd4nyp) | 2:40 |
 | 239 | [Overture](https://open.spotify.com/track/0m2TMyxtTunXwnXVkWz8pG) | [Lorenz Hart](https://open.spotify.com/artist/0cbeImgBvjk8dtBiGln2UC) | [Éxitos de "Lorenz Hart"](https://open.spotify.com/album/1ovxnp3ttC8H0EhQ61q39J) | 3:38 |
@@ -343,4 +343,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFH7Z8OPnYDC4.md) - [plain]
 | 333 | [Revelation](https://open.spotify.com/track/7eGf0QpxsG6Emm0QoS332z) | [Lionel Newman](https://open.spotify.com/artist/2MBYO70OYRtFMIsocitWxt), [His Orchestra](https://open.spotify.com/artist/6lXiGaWjISZnER53ZJe6QO) | [The View from Pompey's Head \(Music from the Original 1955 Motion Picture Soundtrack\)](https://open.spotify.com/album/1ANQab0F7gyz4Pu9SM0QBk) | 1:31 |
 | 334 | [She Could Shake the Maracas](https://open.spotify.com/track/4pJIB4iNu8GeqjGOwZRxmw) | [George Abbott](https://open.spotify.com/artist/4pNU6xIv6pHseJVwo9Bis1) | [Too Many Girls](https://open.spotify.com/album/035x7wyVllNXrldHkXE67P) | 2:15 |
 
-Snapshot ID: `Ack0dAAAAABilO9es6fGpJPiMxgqDhPA`
+Snapshot ID: `Ack2GAAAAAAKws1bIRg2k9R3xCKJwBpg`

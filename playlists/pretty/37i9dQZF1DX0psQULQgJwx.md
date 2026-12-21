@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0psQULQgJwx.md) - [plain]
 
 > Relaxing sounds for a pampering spa experience
 
-[Spotify](https://open.spotify.com/user/spotify) - 224,957 likes - 170 songs - 7 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 224,967 likes - 170 songs - 7 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -179,4 +179,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0psQULQgJwx.md) - [plain]
 | 169 | [Temple of Infinite Light](https://open.spotify.com/track/7jaDIZBFuyfACUUPMjP4Nj) | [Antropen](https://open.spotify.com/artist/1OVCqnXfyaaW9GRzlRnW4T) | [Temple of Infinite Light](https://open.spotify.com/album/0k8VGq6qAHzEk2DfCEBQs0) | 2:50 |
 | 170 | [Soulful](https://open.spotify.com/track/2JGwdGQjQN3fmpjmuyZekd) | [La Luce](https://open.spotify.com/artist/3GgQUiR9rcJjnnColZJFTz) | [Soulful](https://open.spotify.com/album/3D4g9Z3kQK5Tneeo67C2YS) | 2:43 |
 
-Snapshot ID: `AAAAAA638fUS0UKkQchXXS42uNLFaw30`
+Snapshot ID: `AAAAAAVm5Kt4FkkkUNVcBJ9ugnBgFWpr`

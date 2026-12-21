@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1j7cqB.md) - [plain]
 | 49 | [Artemis Goddess of the Hunt \- From "Percy Jackson and the Olympians: Season 3"](https://open.spotify.com/track/7JVEPsBjpO8hHDfvfTj0TI) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Dayna Ambrosio](https://open.spotify.com/artist/4nU4BMUknF88tKeK92wehY) | [Artemis Goddess of the Hunt \(From "Percy Jackson and the Olympians: Season 3"\)](https://open.spotify.com/album/2zd82JLwzmD6gy1xDa3GtY) | 3:02 |
 | 50 | [The Summoning \(feat\. Raya Yarbrough\)](https://open.spotify.com/track/1xnNYxFwlKOkZRRrGvc9Xq) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Raya Yarbrough](https://open.spotify.com/artist/0REVpmwvmt8Mc9rHPJTsV2) | [Outlander: Season 1, Vol\. 2 \(Original Television Soundtrack\)](https://open.spotify.com/album/2tYOFTmwwQydlHFksksO87) | 3:21 |
 
-Snapshot ID: `ayR3gAAAAACkl/6LsdNrV/c7ggCx1nzz`
+Snapshot ID: `ayXJAAAAAACIwP+FRnKRqgwb5rB8X8tB`

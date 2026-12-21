@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd2wJvXxyJb8.md) - [plain]
 
 > as gigas da net
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,653,236 likes - 59 songs - 3 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,653,298 likes - 59 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd2wJvXxyJb8.md) - [plain]
 | 9 | [Aproveita Que Eu Tô Brigado \- Ao Vivo](https://open.spotify.com/track/6bpIrlJ06Fb6amL5M9djmi) | [NATTAN](https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT), [Zé Vaqueiro](https://open.spotify.com/artist/5K8Rmjmf4RZFffz94EmBRt) | [Paredão do Nattan \(Ao Vivo Em Fortaleza\)](https://open.spotify.com/album/42CsFg3kxKccXG5YONxcaS) | 2:36 |
 | 10 | [Saudade Eterna](https://open.spotify.com/track/6kZZFWQjIVjFQ1y3ENmOZ7) | [Ana Liz](https://open.spotify.com/artist/3IGD9W9i4JwkWkGSRH6tND), [Ana Castela](https://open.spotify.com/artist/2CKOmarVWvWqkNWUatHCex) | [Saudade Eterna](https://open.spotify.com/album/4Gi43tAAg8ox8tS61JlJZt) | 2:52 |
 | 11 | [Pós \- Ao Vivo](https://open.spotify.com/track/1uDn0nbzeGPVw97jp7SvzR) | [Felipe e Rodrigo](https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F) | [Pós \(Ao Vivo\)](https://open.spotify.com/album/6fu2Vky35ZXLoGDzdUcHjv) | 2:55 |
-| 12 | [Dois Lados](https://open.spotify.com/track/2ljKrvT1QAagYrPChI87YB) | [Davi Motta](https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5), [DLIMA7](https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr) | [Dois Lados](https://open.spotify.com/album/3nnzlDZUdbp8Kdkh3NQSIR) | 2:41 |
+| 12 | [Dois Lados \- Remix](https://open.spotify.com/track/2ljKrvT1QAagYrPChI87YB) | [Davi Motta](https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5), [Luan Pereira](https://open.spotify.com/artist/5kVgcCdPbeUwxBqWxi2Ktl), [DLIMA7](https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr) | [Dois Lados \(Remix\)](https://open.spotify.com/album/3nnzlDZUdbp8Kdkh3NQSIR) | 2:43 |
 | 13 | [O Que Eu Faço Amanhã \- Ao Vivo](https://open.spotify.com/track/2RholJSxEimfDpUMw8bd5E) | [Ferrugem](https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2) | [Legado: Ferrugem Canta Alcione \(Ao Vivo\)](https://open.spotify.com/album/0JfuzmxgSrX1cJjoNd4bUd) | 5:07 |
 | 14 | [Peão Todo Tatuado](https://open.spotify.com/track/1wrA9K1P177mkPNt9BB2OZ) | [Jeninho](https://open.spotify.com/artist/6MV2UXdX8Pqy25rI7dl6os), [Mariana Fagundes](https://open.spotify.com/artist/63yBOaK3N1kG2g1M5ZxBox) | [Peão Todo Tatuado](https://open.spotify.com/album/1K4G4HwbkRTxwhlEOy9HWL) | 2:13 |
 | 15 | [Ta Pedindo Toma](https://open.spotify.com/track/5GAAx9l33gDaECUMPcEP7y) | [MC Leozinho ZS](https://open.spotify.com/artist/6VyttZwyEMGBl90oGdKCB8), [MC Murilo MT](https://open.spotify.com/artist/0KelBuBLAY4mPbrEdNtzlP), [Mc DR](https://open.spotify.com/artist/02RhvXTIhg46MyWF8yN6GG), [DJ JHOW BEATS](https://open.spotify.com/artist/4CpxOMOqIfPQmEet9UnWhe), [MC RN do Capão](https://open.spotify.com/artist/0ktgQZv6VIj48TP9VupyFB), [Mc Pelourinho](https://open.spotify.com/artist/7xjBn5rLzBR2MsY3SN5odx) | [Na Contramão](https://open.spotify.com/album/0zMJoB9PzAqOu3ejesaxnM) | 4:36 |

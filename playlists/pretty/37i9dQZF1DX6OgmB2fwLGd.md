@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6OgmB2fwLGd.md) - [plain]
 
 > laoshi\_\[remix\]\_hyper\_sleaze.electro\_glitch \_\[FINAL\]\_\[REAL\]\_\_coverartist.helenagao
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,364,866 likes - 71 songs - 3 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,364,819 likes - 71 songs - 3 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

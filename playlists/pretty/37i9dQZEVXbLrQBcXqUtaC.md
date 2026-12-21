@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLrQBcXqUtaC.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Saudi Arabia.
 
-[Spotify](https://open.spotify.com/user/spotify) - 12,012 likes - 50 songs - 3 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 12,015 likes - 50 songs - 3 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLrQBcXqUtaC.md) - [plain]
 | 28 | [the cure](https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H) | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG) | [you seem pretty sad for a girl so in love](https://open.spotify.com/album/3WZZF72ihlKPZBS4zSsNHl) | 4:57 |
 | 29 | [ارجع علينا](https://open.spotify.com/track/20IgyjZCkaLFXqXERnN5tq) | [علي حاتم](https://open.spotify.com/artist/4MlczWxXyrZvwEP7W2nOin) | [ارجع علينا](https://open.spotify.com/album/0VUDEMAiaWZMowQASWSktF) | 4:47 |
 | 30 | [Habibi Howa](https://open.spotify.com/track/3rWC89eFiYAC5enhaRLZ5X) | [Mahmoud Al Turky](https://open.spotify.com/artist/1GVRoyErxhZGdvmOKGO7W7) | [Habibi Howa](https://open.spotify.com/album/6CFZmeFJVAuc3Bc1rEVJb9) | 4:55 |
-| 31 | [Join Me In Death](https://open.spotify.com/track/089jl361OtZ6VpYvhgPiTS) | [HIM](https://open.spotify.com/artist/74aLweE8FHHf4yN5TWv1GM) | [Razorblade Romance \(Deluxe Remastered Edition\)](https://open.spotify.com/album/7tRL0nif9woiO3r7iLl3iD) | 3:36 |
+| 31 | [Join Me In Death \- Strongroom Mix](https://open.spotify.com/track/3M19tMWNijQ9UCQdXS6Ill) | [HIM](https://open.spotify.com/artist/74aLweE8FHHf4yN5TWv1GM) | [Uneasy Listening Vol\. 1 & 2](https://open.spotify.com/album/7IADiGrAIAjrzBPxScLGC2) | 3:38 |
 | 32 | [ميت اني](https://open.spotify.com/track/3MyX3ndru7RTKvLkMZJJeJ) | [Sabah Mahmod](https://open.spotify.com/artist/6DPTJXd1omQ1oTiR1Vy9CZ) | [ميت اني](https://open.spotify.com/album/2RH0Lx9crTxiY0iEVaZ5sk) | 4:06 |
 | 33 | [Shotta's.](https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3) | [Season 25](https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat) | [Shotta's.](https://open.spotify.com/album/1XUTYkp36yxfOmOaNlbxiE) | 2:22 |
 | 34 | [Apocalypse](https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet) | [Cigarettes After Sex](https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj) | [Cigarettes After Sex](https://open.spotify.com/album/5chTLnnxlxQVAgEv6YbEBe) | 4:50 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLrQBcXqUtaC.md) - [plain]
 | 49 | [No One Noticed](https://open.spotify.com/track/3siwsiaEoU4Kuuc9WKMUy5) | [The Marías](https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx) | [Submarine](https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG) | 3:56 |
 | 50 | [Ma Tehzni](https://open.spotify.com/track/3x2r8tugIvSjRFJB77zlLf) | [Aseel Hameem](https://open.spotify.com/artist/10bqdRYq6Ha83UeU77iXAo), [Ali Hameem](https://open.spotify.com/artist/35R2jud0TLnHj3jRJDXNM1) | [Ma Tehzni](https://open.spotify.com/album/43btwgw8Yn6c5CwmJuXali) | 3:41 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

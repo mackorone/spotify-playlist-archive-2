@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 
 > Sempre aggiornata 😈 Con nuovi brani di G\. Mineiro, Salmo, VillaBanks e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,480 likes - 114 songs - 5 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,483 likes - 114 songs - 5 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

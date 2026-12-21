@@ -4,7 +4,7 @@
 
 > 
 
-3,322 songs - 7 day 2 hr 30 min
+3,324 songs - 7 day 2 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1178,6 +1178,7 @@
 | [GETDOWN!](https://open.spotify.com/track/4DhQudUXtcs2PIKoY1cvp9) | [Sanctuary](https://open.spotify.com/artist/4Jz2XNJkFwCCMe01IcGzbZ) | [GETDOWN!](https://open.spotify.com/album/6lh6djHKZHmzHQSLhyr1mn) | 2:29 | 2025-10-18 |  |
 | [Gettin' Closer](https://open.spotify.com/track/5Ry1AhNidSmaN2b8W9BYfs) | [Elite Enemy](https://open.spotify.com/artist/0RRQCcx8rN61uQ7iM2TETB), [LunaKorpz](https://open.spotify.com/artist/2OSIL8pcABTROov8XT74z1) | [Gettin' Closer](https://open.spotify.com/album/7gZq5j4jHYkzwcUDP2PisR) | 2:43 | 2024-02-02 |  |
 | [Getting Low](https://open.spotify.com/track/3KR77oc3CROePZ43PFy0UL) | [Maintrex](https://open.spotify.com/artist/2pyKNQZFjG1WbOSpORBcMo), [Kroefoe](https://open.spotify.com/artist/6wwyX4O6DpmoKjj333NCRP), [Darkside Unleashed](https://open.spotify.com/artist/0L6VAL1gjaX0qWC3MD8OVl) | [Getting Low](https://open.spotify.com/album/5xuVbh8I5LHjz98ca2mq1w) | 2:53 | 2025-02-07 |  |
+| [GFI](https://open.spotify.com/track/4R5m3ht4fz0NGpWbXF7poz) | [Dual Damage](https://open.spotify.com/artist/05bETZtzSdUI5fconFIKRX) | [Built 2 Break \(Deluxe Album\)](https://open.spotify.com/album/1HvBvjVAF58V2IzCVvyFPO) | 2:36 | 2026-12-21 |  |
 | [Ghetto](https://open.spotify.com/track/3skfaZHRLloYrpCF6z0nKM) | [Sghenny](https://open.spotify.com/artist/4ciy3r7f8nrBKoLZsJ6oVY) | [Galacticus](https://open.spotify.com/album/5EJEiLItbTtFM6JNrhlZxi) | 2:26 | 2023-10-19 |  |
 | [Ghetto Bass](https://open.spotify.com/track/1pWi8h7181YBrF7s9pzR1u) | [Bloodlust](https://open.spotify.com/artist/1vDMUXdbIJHTSC8ZAf2Zqp), [Killshot](https://open.spotify.com/artist/2m5uCiZcpQ50tXsJrThFoM), [Unresolved](https://open.spotify.com/artist/6glAHKAPvBPUQ4HQcYXxpr) | [Ghetto Bass](https://open.spotify.com/album/5fwv7ld64Fr6EP8lCMe7RZ) | 3:31 | 2022-09-06 |  |
 | [Ghetto Funk](https://open.spotify.com/track/7fy7HVR6pRpQ8BikeInaRH) | [Barber](https://open.spotify.com/artist/55yd56lRrN815OEFUOrC1W) | [Ghetto Funk](https://open.spotify.com/album/4UlYPt7UwiewMZQy3Bqbvc) | 3:07 | 2023-08-11 |  |
@@ -2386,6 +2387,7 @@
 | [Raw Resurgence \- Official Supremacy 2023 Anthem](https://open.spotify.com/track/54WsAt5kYg8GPi9s85yPuQ) | [Rebelion](https://open.spotify.com/artist/5JcSyYpBdqCmjJyVlKh7Yg), [Nolz](https://open.spotify.com/artist/6kudMw2A0xOBJHpW8VNaDA) | [Raw Resurgence \(Official Supremacy 2023 Anthem\)](https://open.spotify.com/album/2Q5gYixfKgOf7kokByz6TN) | 5:20 | 2023-09-11 |  |
 | [Razor Riot](https://open.spotify.com/track/6eGiwwNdCGXXlAmrbhEx0U) | [Barber](https://open.spotify.com/artist/55yd56lRrN815OEFUOrC1W) | [Razor Riot](https://open.spotify.com/album/1Q1VSkevRgLYgcX2rjf0In) | 2:18 | 2026-09-30 |  |
 | [Razor Sharp](https://open.spotify.com/track/6okoHCURGa76fuiOg2ZQdc) | [Elite Enemy](https://open.spotify.com/artist/0RRQCcx8rN61uQ7iM2TETB), [Vandalize](https://open.spotify.com/artist/6pnAG02HRVbi072SkSkrox) | [Razor Sharp](https://open.spotify.com/album/30jwMDwofmuKGz98mWWvyD) | 2:57 | 2026-03-12 |  |
+| [RAZORBLADE](https://open.spotify.com/track/2EJqJeQ3o19AVek3gmtva0) | [Invaderz](https://open.spotify.com/artist/1eKL2T8Hy0bjjjLWlxGQrD), [EQUAL2](https://open.spotify.com/artist/3gghhafHb61InwF1vnntja) | [RAZORBLADE](https://open.spotify.com/album/5YJu0jWu7t3GP4c5nG7Ef2) | 2:39 | 2026-12-21 |  |
 | [Ready 4 War](https://open.spotify.com/track/5NjDbPkYPZaj4uVn3SwDhX) | [DRS](https://open.spotify.com/artist/3ipAwQsSahvSht3Bb8SpLs), [Furyan](https://open.spotify.com/artist/7KAMvC5fpPMWUgZYu3mEYJ), [Madsin](https://open.spotify.com/artist/32PugX56xGoO6rUWgvzNSz) | [Ready 4 War](https://open.spotify.com/album/0qamcDUWNqmtZALJITnFCR) | 3:18 | 2023-09-06 |  |
 | [Ready For It](https://open.spotify.com/track/3MGTpnhmgUQ3UGQrKGTdOp) | [X\-Cursion](https://open.spotify.com/artist/4ihqnGOCry0RFLnGuP6Wcz) | [Ready For It](https://open.spotify.com/album/1yOLpXWXNBujcGx93E8S4S) | 3:37 | 2025-01-10 |  |
 | [Ready For War](https://open.spotify.com/track/1PyFsHpOOx4Obm0MJjMhy3) | [Redhot](https://open.spotify.com/artist/3YnnRFY9QQ9F91WEnvTILG), [MJU](https://open.spotify.com/artist/67mfEI3l2eiyhmTPHf4YcY), [Ph4ntam](https://open.spotify.com/artist/3qkucYaLgbbkDbLRRsz7F8) | [Ready For War](https://open.spotify.com/album/7Jyw5zH77cQGK4sICs5WA9) | 3:07 | 2025-09-26 |  |

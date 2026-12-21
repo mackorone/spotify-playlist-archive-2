@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbJWuzDrTxbKS.md) - [plain]
 | 49 | [Zvaniņš skan](https://open.spotify.com/track/3soGpfgx6HxraJLWDuiL94) | [Lauris Reiniks](https://open.spotify.com/artist/1yGNovmRGFnbVA4TFOxmDt), [Knīpas un Knauķi](https://open.spotify.com/artist/1wfapfurhBQJIFlXyfSEvY) | [Lauris Reiniks Ziemassvētkos](https://open.spotify.com/album/2OVmWF0B6ED6oawhB5yG0t) | 2:54 |
 | 50 | [Raķešu Zinātne](https://open.spotify.com/track/3IZUwm8nYtVN6zqw9fa9W4) | [Fiņķis](https://open.spotify.com/artist/6jAmGa0ssb0T7yCsDCvMvk), [Patrisha](https://open.spotify.com/artist/7shMk1uQMXeODDEGmbC8IL) | [Raķešu Zinātne](https://open.spotify.com/album/612UnblsUD7GRWTbLlPwlU) | 3:26 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

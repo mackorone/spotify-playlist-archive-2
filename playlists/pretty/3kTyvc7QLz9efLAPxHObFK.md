@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 
 > 
 
-[Jesseka](https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6) - 18 likes - 3,313 songs - 7 day 1 hr 58 min
+[Jesseka](https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6) - 18 likes - 3,315 songs - 7 day 2 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3321,5 +3321,7 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 | 3311 | [Up To No Good](https://open.spotify.com/track/4kECnm9sXBOLuCywEdn1dL) | [Restricted](https://open.spotify.com/artist/7mx6iGwPF157vXwYcl1DQ3) | [Up To No Good](https://open.spotify.com/album/57F2EG7zGl0CErYkGBjeYP) | 4:06 |
 | 3312 | [HARD MUSIC](https://open.spotify.com/track/6Hp1vfjEodmIgZsTyBiEiy) | [Cardination](https://open.spotify.com/artist/4toQz3bR47E3eTqP8PssZm), [Mortis](https://open.spotify.com/artist/3tajJBYnLR0spUlPS2NhnM) | [HARD MUSIC](https://open.spotify.com/album/5QjoSGftO9v3yM0SL5458K) | 2:07 |
 | 3313 | [I Just Died In Your Arms](https://open.spotify.com/track/6z8JADaaOyc6c4P1YVSyLl) | [Unproven](https://open.spotify.com/artist/5WPHwuzXyFyIheuZKM42lI) | [I Just Died In Your Arms](https://open.spotify.com/album/42Nf2nwWr18ojzJ0PHb6rY) | 3:02 |
+| 3314 | [RAZORBLADE](https://open.spotify.com/track/2EJqJeQ3o19AVek3gmtva0) | [Invaderz](https://open.spotify.com/artist/1eKL2T8Hy0bjjjLWlxGQrD), [EQUAL2](https://open.spotify.com/artist/3gghhafHb61InwF1vnntja) | [RAZORBLADE](https://open.spotify.com/album/5YJu0jWu7t3GP4c5nG7Ef2) | 2:39 |
+| 3315 | [GFI](https://open.spotify.com/track/4R5m3ht4fz0NGpWbXF7poz) | [Dual Damage](https://open.spotify.com/artist/05bETZtzSdUI5fconFIKRX) | [Built 2 Break \(Deluxe Album\)](https://open.spotify.com/album/1HvBvjVAF58V2IzCVvyFPO) | 2:36 |
 
-Snapshot ID: `AAANalG2zFolowDQ9XUsxnoYsfrN5XYx`
+Snapshot ID: `AAANbIFN30oVSu6GgoqRQstAAJyfeSSj`

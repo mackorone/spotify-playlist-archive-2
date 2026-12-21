@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbNfM2w2mq1B8.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Bulgaria.
 
-[Spotify](https://open.spotify.com/user/spotify) - 20,536 likes - 50 songs - 2 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 20,538 likes - 50 songs - 2 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbNfM2w2mq1B8.md) - [plain]
 | 49 | [Момче без сърце](https://open.spotify.com/track/751kslplg7iAx3bD98pZgs) | [Galin](https://open.spotify.com/artist/5amPFw5XVlNzP7uSKBXtai) | [Момче без сърце](https://open.spotify.com/album/0QhobJTe9QmWeatBHl6c71) | 4:01 |
 | 50 | [Mezhdu nas](https://open.spotify.com/track/17heWk1oi0qx7sdPsQQSWC) | [Galin](https://open.spotify.com/artist/5amPFw5XVlNzP7uSKBXtai), [Ani Hoang](https://open.spotify.com/artist/26d0A70Fzkh2jvHSRjQULz), [Kristiana](https://open.spotify.com/artist/2nTdiezsve9faqcdXVjW2a) | [Mezhdu nas](https://open.spotify.com/album/2ZQKAw9j6pOXSaz8YVFtxv) | 4:45 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

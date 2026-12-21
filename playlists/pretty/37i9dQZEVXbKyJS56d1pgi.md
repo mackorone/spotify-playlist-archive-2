@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKyJS56d1pgi.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Portugal.
 
-[Spotify](https://open.spotify.com/user/spotify) - 223,983 likes - 50 songs - 2 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 223,978 likes - 50 songs - 2 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKyJS56d1pgi.md) - [plain]
 | 25 | [Jingle Bell Rock](https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya) | [Bobby Helms](https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC) | [Jingle Bell Rock/Captain Santa Claus \(And His Reindeer Space Patrol\)](https://open.spotify.com/album/3wivyOdotHWZ9dcuXMjPKT) | 2:10 |
 | 26 | [Mariposa](https://open.spotify.com/track/5WVPSLObsRboOHfDaDetr5) | [Plutonio](https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G) | [VENDETTA: Veni, Vidi, Vici](https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs) | 3:41 |
 | 27 | [Ta Pedindo Toma](https://open.spotify.com/track/5GAAx9l33gDaECUMPcEP7y) | [MC Leozinho ZS](https://open.spotify.com/artist/6VyttZwyEMGBl90oGdKCB8), [MC Murilo MT](https://open.spotify.com/artist/0KelBuBLAY4mPbrEdNtzlP), [Mc DR](https://open.spotify.com/artist/02RhvXTIhg46MyWF8yN6GG), [DJ JHOW BEATS](https://open.spotify.com/artist/4CpxOMOqIfPQmEet9UnWhe), [MC RN do Capão](https://open.spotify.com/artist/0ktgQZv6VIj48TP9VupyFB), [Mc Pelourinho](https://open.spotify.com/artist/7xjBn5rLzBR2MsY3SN5odx) | [Na Contramão](https://open.spotify.com/album/0zMJoB9PzAqOu3ejesaxnM) | 4:36 |
-| 28 | [Underneath the Tree](https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6) | 3:49 |
+| 28 | [Underneath the Tree](https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ) | 3:49 |
 | 29 | [VÍCIOS](https://open.spotify.com/track/4VmjNuq8Ux0VGWEn9SajwY) | [Chico da Tina](https://open.spotify.com/artist/7xDYCf4fsGxHBp8Blo9D94) | [VÍCIOS](https://open.spotify.com/album/1mIlESlfdl2mhi9lLy4xm9) | 2:34 |
 | 30 | [Interestelar](https://open.spotify.com/track/12j1Mq9Of1xfONYvGzhayD) | [Plutonio](https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G) | [Carta de Alforria](https://open.spotify.com/album/6i3SrOREpyMOAs6771y7tm) | 3:08 |
 | 31 | [Cavalo De Troia](https://open.spotify.com/track/6vICzp7gTewurjaRV5ubNW) | [Plutonio](https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G) | [VENDETTA: Veni, Vidi, Vici](https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs) | 3:09 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKyJS56d1pgi.md) - [plain]
 | 49 | [Dominicana](https://open.spotify.com/track/7CGZzzDvRoQUoiUp8WtLJk) | [Plutonio](https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G) | [VENDETTA: Veni, Vidi, Vici](https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs) | 2:49 |
 | 50 | [BDSM](https://open.spotify.com/track/2fgvhhgLdIcBB3vRaVko1A) | [Plutonio](https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G) | [VENDETTA: Veni, Vidi, Vici](https://open.spotify.com/album/7ndEiAxUhF1Q9LXk5dQyMs) | 3:30 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

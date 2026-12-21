@@ -1,6 +1,6 @@
 {
   "description": "Cutting-edge dance music emerging from Japan.",
-  "num_followers": 36812,
+  "num_followers": 36824,
   "original_name": "Tokyo Club Beat",
   "owner": {
     "name": "Spotify",
@@ -223,22 +223,6 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "Luminous Alluvium",
-        "url": "https://open.spotify.com/album/4k2hvItPqB4GDRV5ulFwde"
-      },
-      "artists": [
-        {
-          "name": "Stones Taro",
-          "url": "https://open.spotify.com/artist/2lVqmVhV77js7wdmzUVdyB"
-        }
-      ],
-      "duration_ms": 345000,
-      "name": "Verdant Rush",
-      "url": "https://open.spotify.com/track/1XgXsobCO4aKMOpFtNwPcK"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
         "name": "Attracted to you",
         "url": "https://open.spotify.com/album/30ZNvOTFgeEcXI2oMq4N9z"
       },
@@ -259,6 +243,22 @@
       "duration_ms": 162711,
       "name": "Attracted to you",
       "url": "https://open.spotify.com/track/0Bb9a95zKTFs7E6ecyDYea"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
+        "name": "Luminous Alluvium",
+        "url": "https://open.spotify.com/album/4k2hvItPqB4GDRV5ulFwde"
+      },
+      "artists": [
+        {
+          "name": "Stones Taro",
+          "url": "https://open.spotify.com/artist/2lVqmVhV77js7wdmzUVdyB"
+        }
+      ],
+      "duration_ms": 345000,
+      "name": "Verdant Rush",
+      "url": "https://open.spotify.com/track/1XgXsobCO4aKMOpFtNwPcK"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -331,22 +331,6 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "ZAMBIENT",
-        "url": "https://open.spotify.com/album/0NcaumRmEsh0CVU6yGptCg"
-      },
-      "artists": [
-        {
-          "name": "TOWA TEI",
-          "url": "https://open.spotify.com/artist/5FLbE1s9bnHwJhmngtVXpD"
-        }
-      ],
-      "duration_ms": 213793,
-      "name": "TOUCH",
-      "url": "https://open.spotify.com/track/7nz1Skh9UvcfcG1vvoAwyY"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
         "name": "TRASHURE",
         "url": "https://open.spotify.com/album/2YDyOI32WjvZLSaFlOfn1U"
       },
@@ -359,6 +343,22 @@
       "duration_ms": 161300,
       "name": "TRASHURE",
       "url": "https://open.spotify.com/track/0x9hcN9M7tZL8VipEkh6b4"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
+        "name": "ZAMBIENT",
+        "url": "https://open.spotify.com/album/0NcaumRmEsh0CVU6yGptCg"
+      },
+      "artists": [
+        {
+          "name": "TOWA TEI",
+          "url": "https://open.spotify.com/artist/5FLbE1s9bnHwJhmngtVXpD"
+        }
+      ],
+      "duration_ms": 213793,
+      "name": "TOUCH",
+      "url": "https://open.spotify.com/track/7nz1Skh9UvcfcG1vvoAwyY"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -487,22 +487,6 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "DONGRHYTHM",
-        "url": "https://open.spotify.com/album/5o8ATHooApz4U9coWaM8Cw"
-      },
-      "artists": [
-        {
-          "name": "DONGURIZU",
-          "url": "https://open.spotify.com/artist/1K4Acb9dvEU10jF5pGfJ3v"
-        }
-      ],
-      "duration_ms": 146867,
-      "name": "Let's go",
-      "url": "https://open.spotify.com/track/4uaI8J5stgjiOi8Tmq4o9U"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
         "name": "PYFPDD",
         "url": "https://open.spotify.com/album/7CikTOp0SBBM2x2AWdBEhw"
       },
@@ -519,18 +503,18 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "me\u30fb\u611b\u30fb\u30e9\u30fbsun\u30fb\u866b",
-        "url": "https://open.spotify.com/album/24EfgEw5TZSjpDFruH1ncL"
+        "name": "DONGRHYTHM",
+        "url": "https://open.spotify.com/album/5o8ATHooApz4U9coWaM8Cw"
       },
       "artists": [
         {
-          "name": "\u30c6\u30af\u30ce\u30dd\u30c3\u30d7\u30fb\u6709\u6a5f\u30fb\u30b7\u30f3\u30bb\u30b5\u30a4\u30b6\u30fc\u3061\u3083\u3093",
-          "url": "https://open.spotify.com/artist/5BWGgPJAAcuOiFmitBvlFe"
+          "name": "DONGURIZU",
+          "url": "https://open.spotify.com/artist/1K4Acb9dvEU10jF5pGfJ3v"
         }
       ],
-      "duration_ms": 159700,
-      "name": "me\u30fb\u611b\u30fb\u30e9\u30fbsun\u30fb\u866b",
-      "url": "https://open.spotify.com/track/22WnGkB0uYyJ3zincc220Y"
+      "duration_ms": 146867,
+      "name": "Let's go",
+      "url": "https://open.spotify.com/track/4uaI8J5stgjiOi8Tmq4o9U"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -547,6 +531,22 @@
       "duration_ms": 212000,
       "name": "Sounds Good",
       "url": "https://open.spotify.com/track/4S8RV91Hrlwl835t0372QU"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
+        "name": "me\u30fb\u611b\u30fb\u30e9\u30fbsun\u30fb\u866b",
+        "url": "https://open.spotify.com/album/24EfgEw5TZSjpDFruH1ncL"
+      },
+      "artists": [
+        {
+          "name": "\u30c6\u30af\u30ce\u30dd\u30c3\u30d7\u30fb\u6709\u6a5f\u30fb\u30b7\u30f3\u30bb\u30b5\u30a4\u30b6\u30fc\u3061\u3083\u3093",
+          "url": "https://open.spotify.com/artist/5BWGgPJAAcuOiFmitBvlFe"
+        }
+      ],
+      "duration_ms": 159700,
+      "name": "me\u30fb\u611b\u30fb\u30e9\u30fbsun\u30fb\u866b",
+      "url": "https://open.spotify.com/track/22WnGkB0uYyJ3zincc220Y"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -575,22 +575,6 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "DONGURI ZOO",
-        "url": "https://open.spotify.com/album/6oyRi1OJMpPhUtvNGd3zNL"
-      },
-      "artists": [
-        {
-          "name": "DONGURIZU",
-          "url": "https://open.spotify.com/artist/1K4Acb9dvEU10jF5pGfJ3v"
-        }
-      ],
-      "duration_ms": 139384,
-      "name": "GORILLA",
-      "url": "https://open.spotify.com/track/1mCOIZ9bgvXOC0PDsTzqE2"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
         "name": "techwav_1",
         "url": "https://open.spotify.com/album/17VEZBZOKvVQTz2hJQodMD"
       },
@@ -607,6 +591,38 @@
       "duration_ms": 247826,
       "name": "techwav_1",
       "url": "https://open.spotify.com/track/4Hz35kw6JW0X1CgRekqZya"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
+        "name": "DONGURI ZOO",
+        "url": "https://open.spotify.com/album/6oyRi1OJMpPhUtvNGd3zNL"
+      },
+      "artists": [
+        {
+          "name": "DONGURIZU",
+          "url": "https://open.spotify.com/artist/1K4Acb9dvEU10jF5pGfJ3v"
+        }
+      ],
+      "duration_ms": 139384,
+      "name": "GORILLA",
+      "url": "https://open.spotify.com/track/1mCOIZ9bgvXOC0PDsTzqE2"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
+        "name": "Miyanosawa",
+        "url": "https://open.spotify.com/album/1kogXGRFKVpkbRZE6lLmOu"
+      },
+      "artists": [
+        {
+          "name": "Qrion",
+          "url": "https://open.spotify.com/artist/0bGDTQ78MVgI5Snqo9KJZw"
+        }
+      ],
+      "duration_ms": 208972,
+      "name": "Miyanosawa",
+      "url": "https://open.spotify.com/track/25NyrNbtdNc2G9NE2werEN"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -631,22 +647,6 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "Miyanosawa",
-        "url": "https://open.spotify.com/album/1kogXGRFKVpkbRZE6lLmOu"
-      },
-      "artists": [
-        {
-          "name": "Qrion",
-          "url": "https://open.spotify.com/artist/0bGDTQ78MVgI5Snqo9KJZw"
-        }
-      ],
-      "duration_ms": 208972,
-      "name": "Miyanosawa",
-      "url": "https://open.spotify.com/track/25NyrNbtdNc2G9NE2werEN"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
         "name": "Combo",
         "url": "https://open.spotify.com/album/5eaHo9LLVecDGNJllbtD3v"
       },
@@ -659,22 +659,6 @@
       "duration_ms": 166613,
       "name": "Combo",
       "url": "https://open.spotify.com/track/5FNEDonyKbKbnPgqLuS1Tl"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
-        "name": "Love Flutter",
-        "url": "https://open.spotify.com/album/7Fnt5RXowlmGbfdnWtjj2z"
-      },
-      "artists": [
-        {
-          "name": "\u30d1\u30bd\u30b3\u30f3\u97f3\u697d\u30af\u30e9\u30d6",
-          "url": "https://open.spotify.com/artist/5FiN9o11xTdr071qwSHyye"
-        }
-      ],
-      "duration_ms": 243626,
-      "name": "Fabric",
-      "url": "https://open.spotify.com/track/2SFQD2ZQ6NVrn7zKTy3Fsp"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -707,6 +691,22 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
+        "name": "Love Flutter",
+        "url": "https://open.spotify.com/album/7Fnt5RXowlmGbfdnWtjj2z"
+      },
+      "artists": [
+        {
+          "name": "\u30d1\u30bd\u30b3\u30f3\u97f3\u697d\u30af\u30e9\u30d6",
+          "url": "https://open.spotify.com/artist/5FiN9o11xTdr071qwSHyye"
+        }
+      ],
+      "duration_ms": 243626,
+      "name": "Fabric",
+      "url": "https://open.spotify.com/track/2SFQD2ZQ6NVrn7zKTy3Fsp"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
         "name": "Life, Dream, Love",
         "url": "https://open.spotify.com/album/0qUWCYFJilaDox1l7PAF8P"
       },
@@ -735,22 +735,6 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "higher",
-        "url": "https://open.spotify.com/album/6GdriEV8mveuABwOOiVERK"
-      },
-      "artists": [
-        {
-          "name": "LAUSBUB",
-          "url": "https://open.spotify.com/artist/1nK2FcujOkjFDDAr1EMo2M"
-        }
-      ],
-      "duration_ms": 214733,
-      "name": "higher",
-      "url": "https://open.spotify.com/track/1w7bubiEhXQJXzlK3luqnh"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
         "name": "In Your Arms",
         "url": "https://open.spotify.com/album/2IFMTH7WeuwFkA69GrPYe9"
       },
@@ -763,6 +747,22 @@
       "duration_ms": 192760,
       "name": "In Your Arms",
       "url": "https://open.spotify.com/track/5QQCo78CIPxUwGRePzLra0"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
+        "name": "higher",
+        "url": "https://open.spotify.com/album/6GdriEV8mveuABwOOiVERK"
+      },
+      "artists": [
+        {
+          "name": "LAUSBUB",
+          "url": "https://open.spotify.com/artist/1nK2FcujOkjFDDAr1EMo2M"
+        }
+      ],
+      "duration_ms": 214733,
+      "name": "higher",
+      "url": "https://open.spotify.com/track/1w7bubiEhXQJXzlK3luqnh"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -839,18 +839,18 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "RESONATE",
-        "url": "https://open.spotify.com/album/2n6Qa6luOJMhzPIE30XmDR"
+        "name": "ROMP",
+        "url": "https://open.spotify.com/album/1aVH41SAin716xpep2O53d"
       },
       "artists": [
         {
-          "name": "Surya Hearts",
-          "url": "https://open.spotify.com/artist/5aCk9NvlEoOf1t18LKItin"
+          "name": "LAUSBUB",
+          "url": "https://open.spotify.com/artist/1nK2FcujOkjFDDAr1EMo2M"
         }
       ],
-      "duration_ms": 175200,
-      "name": "RESONATE",
-      "url": "https://open.spotify.com/track/1mdRxbIa2bhGhx62PWxHK5"
+      "duration_ms": 259333,
+      "name": "I SYNC",
+      "url": "https://open.spotify.com/track/51aSWkFg6MHg2ciLjcnFRw"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -871,18 +871,22 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "ROMP",
-        "url": "https://open.spotify.com/album/1aVH41SAin716xpep2O53d"
+        "name": "KICK IT OUT -Risa Taniguchi remix",
+        "url": "https://open.spotify.com/album/2u9bMrmqtJcYmEyG3PRqdW"
       },
       "artists": [
         {
-          "name": "LAUSBUB",
-          "url": "https://open.spotify.com/artist/1nK2FcujOkjFDDAr1EMo2M"
+          "name": "BOOM BOOM SATELLITES",
+          "url": "https://open.spotify.com/artist/0vCGPbugjEi38T41ZHny1o"
+        },
+        {
+          "name": "Risa Taniguchi",
+          "url": "https://open.spotify.com/artist/44HyyC4bGo2Z30zoaaeTxy"
         }
       ],
-      "duration_ms": 259333,
-      "name": "I SYNC",
-      "url": "https://open.spotify.com/track/51aSWkFg6MHg2ciLjcnFRw"
+      "duration_ms": 343311,
+      "name": "KICK IT OUT -Risa Taniguchi remix",
+      "url": "https://open.spotify.com/track/2WSASb74LgzZBGKIoMjY2d"
     },
     {
       "added_at": "2026-11-15 14:04:15",

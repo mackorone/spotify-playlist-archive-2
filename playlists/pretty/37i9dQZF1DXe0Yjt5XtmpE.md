@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe0Yjt5XtmpE.md) - [plain]
 
 > All hail Halloween’s newly anointed queen: the Obsession star’s surprising, spot\-on soundtrack for your spookiest night yet\. By Inde Navarrette.
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,939 likes - 37 songs - 2 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,987 likes - 37 songs - 2 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

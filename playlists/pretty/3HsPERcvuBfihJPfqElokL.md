@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3HsPERcvuBfihJPfqElokL.md) - [plain]
 
 > New Synthwave, Retrowave &amp; Chillwave releases selected by Synthbuster\. Fresh discoveries, independent artists and new music added regularly\. Submit your track → https:&\#x2F;&\#x2F;sbmt.to&\#x2F;synthbuster
 
-[Synthbuster](https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i) - 4,226 likes - 116 songs - 7 hr 3 min
+[Synthbuster](https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i) - 4,228 likes - 116 songs - 7 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

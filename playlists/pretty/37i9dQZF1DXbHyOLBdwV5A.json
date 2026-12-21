@@ -1,6 +1,6 @@
 {
   "description": "A palavra do Senhor pra voc\u00ea dan\u00e7ar.",
-  "num_followers": 134828,
+  "num_followers": 134829,
   "original_name": "Balada Gospel",
   "owner": {
     "name": "Spotify",
@@ -1059,30 +1059,6 @@
     {
       "added_at": "2026-05-08 03:01:30",
       "album": {
-        "name": "Ruja o Le\u00e3o - M\u00cbDNA Remix",
-        "url": "https://open.spotify.com/album/2y1JMWrYZJJjlC8ngZLtBq"
-      },
-      "artists": [
-        {
-          "name": "M\u00cbDNA",
-          "url": "https://open.spotify.com/artist/4hcSDzKhjTPU244SMBRPzd"
-        },
-        {
-          "name": "Isaias Saad",
-          "url": "https://open.spotify.com/artist/1THj0JI7zld7YDsWERcSUz"
-        },
-        {
-          "name": "N\u00edvea Soares",
-          "url": "https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk"
-        }
-      ],
-      "duration_ms": 168411,
-      "name": "Ruja o Le\u00e3o - M\u00cbDNA - Remix",
-      "url": "https://open.spotify.com/track/4K1qJEJk8YHjwGMzBg5JxD"
-    },
-    {
-      "added_at": "2026-05-08 03:01:30",
-      "album": {
         "name": "Balada do Senhor (Remixes)",
         "url": "https://open.spotify.com/album/3qN9BR6Mv6kjTj1RvvMJ3N"
       },
@@ -1103,6 +1079,30 @@
       "duration_ms": 178663,
       "name": "Balada do Senhor (Slap House Gospel)",
       "url": "https://open.spotify.com/track/6qK8RrdvUSBKWoBjgAqyoV"
+    },
+    {
+      "added_at": "2026-05-08 03:01:30",
+      "album": {
+        "name": "Ruja o Le\u00e3o - M\u00cbDNA Remix",
+        "url": "https://open.spotify.com/album/2y1JMWrYZJJjlC8ngZLtBq"
+      },
+      "artists": [
+        {
+          "name": "M\u00cbDNA",
+          "url": "https://open.spotify.com/artist/4hcSDzKhjTPU244SMBRPzd"
+        },
+        {
+          "name": "Isaias Saad",
+          "url": "https://open.spotify.com/artist/1THj0JI7zld7YDsWERcSUz"
+        },
+        {
+          "name": "N\u00edvea Soares",
+          "url": "https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk"
+        }
+      ],
+      "duration_ms": 168411,
+      "name": "Ruja o Le\u00e3o - M\u00cbDNA - Remix",
+      "url": "https://open.spotify.com/track/4K1qJEJk8YHjwGMzBg5JxD"
     },
     {
       "added_at": "2026-05-08 03:01:30",

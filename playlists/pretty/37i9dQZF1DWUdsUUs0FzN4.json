@@ -747,22 +747,6 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "bicho eterno",
-        "url": "https://open.spotify.com/album/2N2cnMRLJn5fqHgOSd78V2"
-      },
-      "artists": [
-        {
-          "name": "Jose Alatorre",
-          "url": "https://open.spotify.com/artist/2elQouERAEbISjxoAO3cPy"
-        }
-      ],
-      "duration_ms": 148030,
-      "name": "bicho eterno",
-      "url": "https://open.spotify.com/track/5LRGIa3wHjMH7Bjzcf1GRg"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
         "name": "R\u00d8Z \u2013 Spotify Sessions",
         "url": "https://open.spotify.com/album/00KpVHcDHe6LV4sPlPOvgA"
       },
@@ -779,6 +763,22 @@
       "duration_ms": 293166,
       "name": "CORA DE HIELO (feat. Natt Calma) \u2013 Spotify Sessions",
       "url": "https://open.spotify.com/track/75AL7s9h64TNHPNhfficbw"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
+        "name": "bicho eterno",
+        "url": "https://open.spotify.com/album/2N2cnMRLJn5fqHgOSd78V2"
+      },
+      "artists": [
+        {
+          "name": "Jose Alatorre",
+          "url": "https://open.spotify.com/artist/2elQouERAEbISjxoAO3cPy"
+        }
+      ],
+      "duration_ms": 148030,
+      "name": "bicho eterno",
+      "url": "https://open.spotify.com/track/5LRGIa3wHjMH7Bjzcf1GRg"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -843,22 +843,6 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "a la mala",
-        "url": "https://open.spotify.com/album/4PnJTmGrmFhaYg63JOzv9F"
-      },
-      "artists": [
-        {
-          "name": "Bb trickz",
-          "url": "https://open.spotify.com/artist/5QS9NAK4AgJPTcRe472pZA"
-        }
-      ],
-      "duration_ms": 91288,
-      "name": "a la mala",
-      "url": "https://open.spotify.com/track/2flvnswo47TtOS8hwm9juy"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
         "name": "ma\u00f1ana, temprano",
         "url": "https://open.spotify.com/album/6Y2sfEJBZbqrHTKtRB0Bmi"
       },
@@ -875,6 +859,22 @@
       "duration_ms": 211225,
       "name": "No veo bien",
       "url": "https://open.spotify.com/track/4ikQtfAnZn5SP3w2FjxQ4k"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
+        "name": "a la mala",
+        "url": "https://open.spotify.com/album/4PnJTmGrmFhaYg63JOzv9F"
+      },
+      "artists": [
+        {
+          "name": "Bb trickz",
+          "url": "https://open.spotify.com/artist/5QS9NAK4AgJPTcRe472pZA"
+        }
+      ],
+      "duration_ms": 91288,
+      "name": "a la mala",
+      "url": "https://open.spotify.com/track/2flvnswo47TtOS8hwm9juy"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -899,26 +899,6 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "agora sii",
-        "url": "https://open.spotify.com/album/3pKXD2pQijx2ZKeVVXRfQ3"
-      },
-      "artists": [
-        {
-          "name": "Dinamarca",
-          "url": "https://open.spotify.com/artist/4YFGNIynoM4Kq6f4VcZ7SX"
-        },
-        {
-          "name": "emmi",
-          "url": "https://open.spotify.com/artist/4uKazpOzJICJZ1MU1wwLfC"
-        }
-      ],
-      "duration_ms": 92470,
-      "name": "agora sii",
-      "url": "https://open.spotify.com/track/29FeMQD1iBUXZ7ZpmLSRXM"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
         "name": "Pupilas",
         "url": "https://open.spotify.com/album/4o5oja6EsezIFPdwfZhV2e"
       },
@@ -935,6 +915,26 @@
       "duration_ms": 192300,
       "name": "Pupilas",
       "url": "https://open.spotify.com/track/2qJqelZWIDkwYbNhJeSYFg"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
+        "name": "agora sii",
+        "url": "https://open.spotify.com/album/3pKXD2pQijx2ZKeVVXRfQ3"
+      },
+      "artists": [
+        {
+          "name": "Dinamarca",
+          "url": "https://open.spotify.com/artist/4YFGNIynoM4Kq6f4VcZ7SX"
+        },
+        {
+          "name": "emmi",
+          "url": "https://open.spotify.com/artist/4uKazpOzJICJZ1MU1wwLfC"
+        }
+      ],
+      "duration_ms": 92470,
+      "name": "agora sii",
+      "url": "https://open.spotify.com/track/29FeMQD1iBUXZ7ZpmLSRXM"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -1183,18 +1183,26 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "So what we get drunk? (Extended Version)",
-        "url": "https://open.spotify.com/album/2fDTcmDkz4D0LAzbUNdeCy"
+        "name": "Bby pretty<3",
+        "url": "https://open.spotify.com/album/5YNNNwW2ntJ3W3ZpHS1i0W"
       },
       "artists": [
         {
-          "name": "FLVCKKA",
-          "url": "https://open.spotify.com/artist/12fZoiFXBSs7aVMxGKQgBN"
+          "name": "Tzunami",
+          "url": "https://open.spotify.com/artist/2cBbmcVOi87IB5bpl05Hv8"
+        },
+        {
+          "name": "FOKIU NIKO",
+          "url": "https://open.spotify.com/artist/5PGdFFYYzVLdLWRvCenPQf"
+        },
+        {
+          "name": "GSAD",
+          "url": "https://open.spotify.com/artist/0wems5sdSoLUkGUwzkaB7q"
         }
       ],
-      "duration_ms": 424615,
-      "name": "So what we get drunk? - Extended Version",
-      "url": "https://open.spotify.com/track/7zFPAd3w2ca2QD8syuo7D5"
+      "duration_ms": 161797,
+      "name": "Bby pretty<3",
+      "url": "https://open.spotify.com/track/5WXclrDJHt0gu8KmxNIA9G"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -1219,26 +1227,18 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "Bby pretty<3",
-        "url": "https://open.spotify.com/album/5YNNNwW2ntJ3W3ZpHS1i0W"
+        "name": "So what we get drunk? (Extended Version)",
+        "url": "https://open.spotify.com/album/2fDTcmDkz4D0LAzbUNdeCy"
       },
       "artists": [
         {
-          "name": "Tzunami",
-          "url": "https://open.spotify.com/artist/2cBbmcVOi87IB5bpl05Hv8"
-        },
-        {
-          "name": "FOKIU NIKO",
-          "url": "https://open.spotify.com/artist/5PGdFFYYzVLdLWRvCenPQf"
-        },
-        {
-          "name": "GSAD",
-          "url": "https://open.spotify.com/artist/0wems5sdSoLUkGUwzkaB7q"
+          "name": "FLVCKKA",
+          "url": "https://open.spotify.com/artist/12fZoiFXBSs7aVMxGKQgBN"
         }
       ],
-      "duration_ms": 161797,
-      "name": "Bby pretty<3",
-      "url": "https://open.spotify.com/track/5WXclrDJHt0gu8KmxNIA9G"
+      "duration_ms": 424615,
+      "name": "So what we get drunk? - Extended Version",
+      "url": "https://open.spotify.com/track/7zFPAd3w2ca2QD8syuo7D5"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -1371,34 +1371,6 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "RULETEO",
-        "url": "https://open.spotify.com/album/5XXD422rYEMorwZuOH16hv"
-      },
-      "artists": [
-        {
-          "name": "Elilluminari",
-          "url": "https://open.spotify.com/artist/0BHo5QBLAjH32hoe4xHGYq"
-        },
-        {
-          "name": "Rubens Vibes",
-          "url": "https://open.spotify.com/artist/5cAU2ypVyYjkMVBg7K7YTP"
-        },
-        {
-          "name": "Millonario",
-          "url": "https://open.spotify.com/artist/2N2aJ1SXQxMkhHD8C6fhYD"
-        },
-        {
-          "name": "DELATORRE",
-          "url": "https://open.spotify.com/artist/1uzTzhWHHXv3IM4tovnjKT"
-        }
-      ],
-      "duration_ms": 216666,
-      "name": "RULETEO",
-      "url": "https://open.spotify.com/track/3nye2qe6Ymz6M4iiFlHYp1"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
         "name": "ai nostalgia",
         "url": "https://open.spotify.com/album/1lzvc6Q7bjThtfFjP4J5PE"
       },
@@ -1435,22 +1407,30 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "Ni\u00f1a Bien (SLS-007)",
-        "url": "https://open.spotify.com/album/7dKqAaRmVVghVq4iqSOnYa"
+        "name": "RULETEO",
+        "url": "https://open.spotify.com/album/5XXD422rYEMorwZuOH16hv"
       },
       "artists": [
         {
-          "name": "Sheeno",
-          "url": "https://open.spotify.com/artist/6f6NTISF0XjjlUxEmdXizO"
+          "name": "Elilluminari",
+          "url": "https://open.spotify.com/artist/0BHo5QBLAjH32hoe4xHGYq"
         },
         {
-          "name": "Grupo Marca Registrada",
-          "url": "https://open.spotify.com/artist/1gW6pz5n1aK249L0GvfQCC"
+          "name": "Rubens Vibes",
+          "url": "https://open.spotify.com/artist/5cAU2ypVyYjkMVBg7K7YTP"
+        },
+        {
+          "name": "Millonario",
+          "url": "https://open.spotify.com/artist/2N2aJ1SXQxMkhHD8C6fhYD"
+        },
+        {
+          "name": "DELATORRE",
+          "url": "https://open.spotify.com/artist/1uzTzhWHHXv3IM4tovnjKT"
         }
       ],
-      "duration_ms": 133100,
-      "name": "Ni\u00f1a Bien (SLS-007)",
-      "url": "https://open.spotify.com/track/7yt5TPj7jGPs09iITMzAuw"
+      "duration_ms": 216666,
+      "name": "RULETEO",
+      "url": "https://open.spotify.com/track/3nye2qe6Ymz6M4iiFlHYp1"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -1471,6 +1451,26 @@
       "duration_ms": 156764,
       "name": "mineminemine",
       "url": "https://open.spotify.com/track/5LspgGqZ9jI2JNSfTShgoL"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
+        "name": "Ni\u00f1a Bien (SLS-007)",
+        "url": "https://open.spotify.com/album/7dKqAaRmVVghVq4iqSOnYa"
+      },
+      "artists": [
+        {
+          "name": "Sheeno",
+          "url": "https://open.spotify.com/artist/6f6NTISF0XjjlUxEmdXizO"
+        },
+        {
+          "name": "Grupo Marca Registrada",
+          "url": "https://open.spotify.com/artist/1gW6pz5n1aK249L0GvfQCC"
+        }
+      ],
+      "duration_ms": 133100,
+      "name": "Ni\u00f1a Bien (SLS-007)",
+      "url": "https://open.spotify.com/track/7yt5TPj7jGPs09iITMzAuw"
     },
     {
       "added_at": "2026-12-11 02:50:40",

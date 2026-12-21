@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbMnz8KIWsvf9.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Thailand.
 
-[Spotify](https://open.spotify.com/user/spotify) - 189,055 likes - 50 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 189,064 likes - 50 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbMnz8KIWsvf9.md) - [plain]
 | 25 | [ถ้าเจอกันอีกครั้ง](https://open.spotify.com/track/03NqlCLVasMHXfdqw8dBEL) | [K6Y](https://open.spotify.com/artist/0QxCgzdTynqgvj1OWRllYt), [BLVCKHEART](https://open.spotify.com/artist/3Ld1g6LjfR2ILDB6SD8aJV), [2T FLOW](https://open.spotify.com/artist/1ymRpNPlxJRVT00kmJk8AZ) | [ถ้าเจอกันอีกครั้ง](https://open.spotify.com/album/7LcYxSXWNqvrIzYGliK0Nk) | 4:37 |
 | 26 | [รักให้เธอได้รู้ \(Proof.\)](https://open.spotify.com/track/0jmSojJLnjiQpGGM3HHlYS) | [PUN](https://open.spotify.com/artist/6HEMZkIMQAPnd36iLsUlTx) | [รักให้เธอได้รู้ \(Proof.\)](https://open.spotify.com/album/0UEgkWQcEQ9pvIHUpuxbmH) | 3:22 |
 | 27 | [PLEASE](https://open.spotify.com/track/3Ohb6hLc9rdw63nq8NMC17) | [atom chanakan](https://open.spotify.com/artist/2iLCiSxdwUMDEfqyfkuLEw) | [CYANTIST](https://open.spotify.com/album/5bN3mBhK6SmCvYzWo83ar6) | 4:44 |
-| 28 | [Kryptonite](https://open.spotify.com/track/5Sjh897ZdtbjuCdPWirjI9) | [PUN](https://open.spotify.com/artist/6HEMZkIMQAPnd36iLsUlTx) | [Kryptonite](https://open.spotify.com/album/0T5efuqRjy0wuUeuxYj4Ru) | 5:10 |
+| 28 | [KRYPTONITE](https://open.spotify.com/track/28UzaoYUjL3iCaDhXFXk9M) | [PUN](https://open.spotify.com/artist/6HEMZkIMQAPnd36iLsUlTx) | [KRYPTONITE](https://open.spotify.com/album/6yXcMROtQzQJyECmQnuHW3) | 5:10 |
 | 29 | [Event](https://open.spotify.com/track/69R76jmCfq3wz7A7N3E5Js) | [Season Five](https://open.spotify.com/artist/2DWxd6CkiJVMnTqSbtd56H) | [GOLDEN ERA](https://open.spotify.com/album/4v3oj8RzhjuN5xRbpZLrEf) | 3:20 |
 | 30 | [HPNY](https://open.spotify.com/track/4lLjvJe6oxDIL2VJjWWwf7) | [PUN](https://open.spotify.com/artist/6HEMZkIMQAPnd36iLsUlTx) | [HPNY](https://open.spotify.com/album/7BgmebGsX4EtbM0rsEnZn3) | 3:20 |
 | 31 | [ดีใจที่ตรงนั้นไม่ใช่เรา](https://open.spotify.com/track/7rPAFVsc1sbEwL8gz1JWiY) | [Only Monday](https://open.spotify.com/artist/2zByTMDKM5g76Kbz4huf0A) | [ดีใจที่ตรงนั้นไม่ใช่เรา](https://open.spotify.com/album/4RZlePF5nPnV08HVBJmQgg) | 5:23 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbMnz8KIWsvf9.md) - [plain]
 | 49 | [ที่คั่นหนังสือ \(Sometimes\)](https://open.spotify.com/track/6vn8nzgxByxZDKLmIKYAkn) | [BOWKYLION](https://open.spotify.com/artist/2SWWw5uB9cO5m7zJQZqwmr), [NONT TANONT](https://open.spotify.com/artist/6chmC6o0wvACYVGTITw3Pz) | [ที่คั่นหนังสือ \(Sometimes\)](https://open.spotify.com/album/72FCpxbPsPNrvmHwMm1ByP) | 4:52 |
 | 50 | [ความทรงจำ](https://open.spotify.com/track/24VfUtHxbkCrscWC00toom) | [Musketeers](https://open.spotify.com/artist/0OjRa6r1EIPF5RZPy1SGz9) | [Left Right And Something](https://open.spotify.com/album/3GPJ0Z4IvhB948RrCGIoPj) | 4:18 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

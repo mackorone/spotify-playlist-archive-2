@@ -1,6 +1,6 @@
 {
   "description": "The best new and classic South African Rock. Cover: Vreemd",
-  "num_followers": 29077,
+  "num_followers": 29078,
   "original_name": "SA Rock ",
   "owner": {
     "name": "Spotify",
@@ -269,38 +269,6 @@
       "url": "https://open.spotify.com/track/3wxY93aaiHl4NAkPN2QgYy"
     },
     {
-      "added_at": "2026-10-08 22:02:27",
-      "album": {
-        "name": "not your wife",
-        "url": "https://open.spotify.com/album/5AjiZWW1elqJecfnCKMKUA"
-      },
-      "artists": [
-        {
-          "name": "Coasters",
-          "url": "https://open.spotify.com/artist/4VjyjBUcEwwx4xqtU359Ep"
-        }
-      ],
-      "duration_ms": 225116,
-      "name": "not your wife",
-      "url": "https://open.spotify.com/track/6vahp1JzG4nrgq7Acb2QLC"
-    },
-    {
-      "added_at": "2026-12-10 22:00:26",
-      "album": {
-        "name": "DORP OPFOK",
-        "url": "https://open.spotify.com/album/1SxAhHPUSuPMbVwsCVeb7T"
-      },
-      "artists": [
-        {
-          "name": "Bloumoord",
-          "url": "https://open.spotify.com/artist/0BKNk93PhvcdLj5Jgtttaa"
-        }
-      ],
-      "duration_ms": 159704,
-      "name": "DORP OPFOK",
-      "url": "https://open.spotify.com/track/4LjLQRfvGD5PP4RDOuKHdw"
-    },
-    {
       "added_at": "2026-08-27 22:01:29",
       "album": {
         "name": "Ryk Met Tyd",
@@ -319,6 +287,38 @@
       "duration_ms": 148999,
       "name": "Ryk Met Tyd",
       "url": "https://open.spotify.com/track/2LhwiVyryaBgqfUSbYNlZZ"
+    },
+    {
+      "added_at": "2026-12-10 22:00:26",
+      "album": {
+        "name": "DORP OPFOK",
+        "url": "https://open.spotify.com/album/1SxAhHPUSuPMbVwsCVeb7T"
+      },
+      "artists": [
+        {
+          "name": "Bloumoord",
+          "url": "https://open.spotify.com/artist/0BKNk93PhvcdLj5Jgtttaa"
+        }
+      ],
+      "duration_ms": 159704,
+      "name": "DORP OPFOK",
+      "url": "https://open.spotify.com/track/4LjLQRfvGD5PP4RDOuKHdw"
+    },
+    {
+      "added_at": "2026-10-08 22:02:27",
+      "album": {
+        "name": "not your wife",
+        "url": "https://open.spotify.com/album/5AjiZWW1elqJecfnCKMKUA"
+      },
+      "artists": [
+        {
+          "name": "Coasters",
+          "url": "https://open.spotify.com/artist/4VjyjBUcEwwx4xqtU359Ep"
+        }
+      ],
+      "duration_ms": 225116,
+      "name": "not your wife",
+      "url": "https://open.spotify.com/track/6vahp1JzG4nrgq7Acb2QLC"
     },
     {
       "added_at": "2026-12-03 22:00:16",

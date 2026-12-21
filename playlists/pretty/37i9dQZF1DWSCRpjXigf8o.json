@@ -1,6 +1,6 @@
 {
   "description": "\u723d\u3084\u304b\u306a1\u65e5\u3092\u3001\u30b9\u30ed\u30fc\u301c\u30df\u30c3\u30c9\u30c6\u30f3\u30dd\u306a\u97f3\u697d\u3068\u5171\u306b\u5fc3\u5730\u3088\u304f\u30b9\u30bf\u30fc\u30c8\u3057\u307e\u305b\u3093\u304b\uff1f\uff1f",
-  "num_followers": 88498,
+  "num_followers": 88493,
   "original_name": "Mid Tempo Magic",
   "owner": {
     "name": "Spotify",
@@ -531,22 +531,6 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "New To You",
-        "url": "https://open.spotify.com/album/1EOchl5nhZjBbYYGPAK2Cq"
-      },
-      "artists": [
-        {
-          "name": "Duncan Laurence",
-          "url": "https://open.spotify.com/artist/3klZnJvYGIbWritVwQD434"
-        }
-      ],
-      "duration_ms": 151378,
-      "name": "New To You",
-      "url": "https://open.spotify.com/track/5bpWWMmId1gEjiw5l0fF4r"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
         "name": "Kelly",
         "url": "https://open.spotify.com/album/05y25pwHlCDzV03IBfJs7c"
       },
@@ -563,18 +547,18 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "skin&skin",
-        "url": "https://open.spotify.com/album/4bVJDY7C2qddGv5STUxGw0"
+        "name": "New To You",
+        "url": "https://open.spotify.com/album/1EOchl5nhZjBbYYGPAK2Cq"
       },
       "artists": [
         {
-          "name": "Orca",
-          "url": "https://open.spotify.com/artist/3c2nSvBJwDuvmxFBKlc854"
+          "name": "Duncan Laurence",
+          "url": "https://open.spotify.com/artist/3klZnJvYGIbWritVwQD434"
         }
       ],
-      "duration_ms": 217861,
-      "name": "skin&skin",
-      "url": "https://open.spotify.com/track/2bciYPaUeA8MhwRUjbad6L"
+      "duration_ms": 151378,
+      "name": "New To You",
+      "url": "https://open.spotify.com/track/5bpWWMmId1gEjiw5l0fF4r"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -591,6 +575,22 @@
       "duration_ms": 201992,
       "name": "The Hardest Thing",
       "url": "https://open.spotify.com/track/5ScaryMl0YslsJnBAb9CpD"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "skin&skin",
+        "url": "https://open.spotify.com/album/4bVJDY7C2qddGv5STUxGw0"
+      },
+      "artists": [
+        {
+          "name": "Orca",
+          "url": "https://open.spotify.com/artist/3c2nSvBJwDuvmxFBKlc854"
+        }
+      ],
+      "duration_ms": 217861,
+      "name": "skin&skin",
+      "url": "https://open.spotify.com/track/2bciYPaUeA8MhwRUjbad6L"
     },
     {
       "added_at": "2026-02-19 15:16:11",
@@ -795,22 +795,6 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Halfway to Yours",
-        "url": "https://open.spotify.com/album/0UIM7Iu3U54YuLLqUSC4Pe"
-      },
-      "artists": [
-        {
-          "name": "Jet Vesper",
-          "url": "https://open.spotify.com/artist/7dDrxUbMYVOPZ81c5ofzb2"
-        }
-      ],
-      "duration_ms": 170230,
-      "name": "Halfway to Yours",
-      "url": "https://open.spotify.com/track/6OuK7YDWoE8SVAR1DhrQEq"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
         "name": "Someplace Sometime Somehow",
         "url": "https://open.spotify.com/album/3dNOkKRc9HdtAfHfeVKhQ0"
       },
@@ -823,6 +807,22 @@
       "duration_ms": 182118,
       "name": "Someplace Sometime Somehow",
       "url": "https://open.spotify.com/track/5XPm9MaJ9hlcfXURHANyIT"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Halfway to Yours",
+        "url": "https://open.spotify.com/album/0UIM7Iu3U54YuLLqUSC4Pe"
+      },
+      "artists": [
+        {
+          "name": "Jet Vesper",
+          "url": "https://open.spotify.com/artist/7dDrxUbMYVOPZ81c5ofzb2"
+        }
+      ],
+      "duration_ms": 170230,
+      "name": "Halfway to Yours",
+      "url": "https://open.spotify.com/track/6OuK7YDWoE8SVAR1DhrQEq"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -1205,22 +1205,6 @@
       "url": "https://open.spotify.com/track/1PmHzy1AebjGRue4hYVkpM"
     },
     {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "Sleeping",
-        "url": "https://open.spotify.com/album/3MaY7jwsacEjRQDw8sG98V"
-      },
-      "artists": [
-        {
-          "name": "Fenne Lily",
-          "url": "https://open.spotify.com/artist/7iPH2BRBF9wKa6ljxvdext"
-        }
-      ],
-      "duration_ms": 212391,
-      "name": "Sleeping",
-      "url": "https://open.spotify.com/track/7IqurzUAAiSkZtH0CmO04u"
-    },
-    {
       "added_at": "2026-05-14 15:00:30",
       "album": {
         "name": "6 Years",
@@ -1235,6 +1219,22 @@
       "duration_ms": 162920,
       "name": "6 Years",
       "url": "https://open.spotify.com/track/6092TzQMKn8WgJuHHsy84h"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Sleeping",
+        "url": "https://open.spotify.com/album/3MaY7jwsacEjRQDw8sG98V"
+      },
+      "artists": [
+        {
+          "name": "Fenne Lily",
+          "url": "https://open.spotify.com/artist/7iPH2BRBF9wKa6ljxvdext"
+        }
+      ],
+      "duration_ms": 212391,
+      "name": "Sleeping",
+      "url": "https://open.spotify.com/track/7IqurzUAAiSkZtH0CmO04u"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -1369,6 +1369,22 @@
       "url": "https://open.spotify.com/track/6IpniKTQXAEjc2erLByfo2"
     },
     {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "\u3074\u304b\u3074\u304b",
+        "url": "https://open.spotify.com/album/0fgbGNoJ8eIHzQoTOo6jnG"
+      },
+      "artists": [
+        {
+          "name": "\u5ca9\u5d0e\u6843\u5b50",
+          "url": "https://open.spotify.com/artist/0Yb6qJAprge68CFUcfIYu6"
+        }
+      ],
+      "duration_ms": 346750,
+      "name": "\u5357\u306e\u5cf6",
+      "url": "https://open.spotify.com/track/5lSvpFZXL4ExGDW8nceUKe"
+    },
+    {
       "added_at": "2026-02-19 15:16:11",
       "album": {
         "name": "covent garden",
@@ -1399,22 +1415,6 @@
       "duration_ms": 209774,
       "name": "a plumber",
       "url": "https://open.spotify.com/track/7ICFekB0XzNPiqlVV9b6fI"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "\u3074\u304b\u3074\u304b",
-        "url": "https://open.spotify.com/album/0fgbGNoJ8eIHzQoTOo6jnG"
-      },
-      "artists": [
-        {
-          "name": "\u5ca9\u5d0e\u6843\u5b50",
-          "url": "https://open.spotify.com/artist/0Yb6qJAprge68CFUcfIYu6"
-        }
-      ],
-      "duration_ms": 346750,
-      "name": "\u5357\u306e\u5cf6",
-      "url": "https://open.spotify.com/track/5lSvpFZXL4ExGDW8nceUKe"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -1451,6 +1451,22 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
+        "name": "Reelin",
+        "url": "https://open.spotify.com/album/62Jnh12nK2w9rKee5BYNwE"
+      },
+      "artists": [
+        {
+          "name": "Squirrel Flower",
+          "url": "https://open.spotify.com/artist/7bI1v9NGBBhq8iGfytctni"
+        }
+      ],
+      "duration_ms": 162240,
+      "name": "Reelin",
+      "url": "https://open.spotify.com/track/2IUAGDffoWoasAGUPu5sM5"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
         "name": "One Life To Give",
         "url": "https://open.spotify.com/album/1DnpAElpk83B3mKAoiZSmE"
       },
@@ -1467,18 +1483,18 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Reelin",
-        "url": "https://open.spotify.com/album/62Jnh12nK2w9rKee5BYNwE"
+        "name": "\u307f\u3064\u3051\u3066",
+        "url": "https://open.spotify.com/album/5kGAoOVloG8h5ehmahSmfY"
       },
       "artists": [
         {
-          "name": "Squirrel Flower",
-          "url": "https://open.spotify.com/artist/7bI1v9NGBBhq8iGfytctni"
+          "name": "KUCHIRORO",
+          "url": "https://open.spotify.com/artist/13ABeGOEjgDMOp8rAAg1lA"
         }
       ],
-      "duration_ms": 162240,
-      "name": "Reelin",
-      "url": "https://open.spotify.com/track/2IUAGDffoWoasAGUPu5sM5"
+      "duration_ms": 302926,
+      "name": "\u307f\u3064\u3051\u3066",
+      "url": "https://open.spotify.com/track/0EyZLrDtxRQ9ffAfxlvBVq"
     },
     {
       "added_at": "2026-02-19 15:16:11",
@@ -1499,22 +1515,6 @@
       "duration_ms": 206030,
       "name": "Bloom feat. KIKI",
       "url": "https://open.spotify.com/track/6BsLjqplB626oHZbQvSndr"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "\u307f\u3064\u3051\u3066",
-        "url": "https://open.spotify.com/album/5kGAoOVloG8h5ehmahSmfY"
-      },
-      "artists": [
-        {
-          "name": "KUCHIRORO",
-          "url": "https://open.spotify.com/artist/13ABeGOEjgDMOp8rAAg1lA"
-        }
-      ],
-      "duration_ms": 302926,
-      "name": "\u307f\u3064\u3051\u3066",
-      "url": "https://open.spotify.com/track/0EyZLrDtxRQ9ffAfxlvBVq"
     },
     {
       "added_at": "2026-02-19 15:16:11",
@@ -1597,30 +1597,6 @@
       "url": "https://open.spotify.com/track/6uR1l4gP8KtnXF8fI1FqqI"
     },
     {
-      "added_at": "2026-02-19 15:16:11",
-      "album": {
-        "name": "Connection",
-        "url": "https://open.spotify.com/album/3iFigjuA451SneLjONrGiK"
-      },
-      "artists": [
-        {
-          "name": "Night Tempo",
-          "url": "https://open.spotify.com/artist/76B4kqqCUdVdAo9AG5LNWF"
-        },
-        {
-          "name": "\u7af9\u5185\u7f8e\u5ba5",
-          "url": "https://open.spotify.com/artist/5PxUfN01MCRFIw7Quz8VZ7"
-        },
-        {
-          "name": "MIYUMIYU",
-          "url": "https://open.spotify.com/artist/5lZiZQ5xaxp94Z9naAVKmg"
-        }
-      ],
-      "duration_ms": 191000,
-      "name": "Sweet Lies (feat. Miyu Takeuchi)",
-      "url": "https://open.spotify.com/track/7G1A0oCpYCpOiXe05VyNBy"
-    },
-    {
       "added_at": "2026-11-06 10:13:47",
       "album": {
         "name": "Flower Bed",
@@ -1643,6 +1619,30 @@
       "duration_ms": 124000,
       "name": "Flower Bed",
       "url": "https://open.spotify.com/track/6HKWGoqX4XBH2UOY5xJVZE"
+    },
+    {
+      "added_at": "2026-02-19 15:16:11",
+      "album": {
+        "name": "Connection",
+        "url": "https://open.spotify.com/album/3iFigjuA451SneLjONrGiK"
+      },
+      "artists": [
+        {
+          "name": "Night Tempo",
+          "url": "https://open.spotify.com/artist/76B4kqqCUdVdAo9AG5LNWF"
+        },
+        {
+          "name": "\u7af9\u5185\u7f8e\u5ba5",
+          "url": "https://open.spotify.com/artist/5PxUfN01MCRFIw7Quz8VZ7"
+        },
+        {
+          "name": "MIYUMIYU",
+          "url": "https://open.spotify.com/artist/5lZiZQ5xaxp94Z9naAVKmg"
+        }
+      ],
+      "duration_ms": 191000,
+      "name": "Sweet Lies (feat. Miyu Takeuchi)",
+      "url": "https://open.spotify.com/track/7G1A0oCpYCpOiXe05VyNBy"
     },
     {
       "added_at": "2026-02-19 15:16:11",

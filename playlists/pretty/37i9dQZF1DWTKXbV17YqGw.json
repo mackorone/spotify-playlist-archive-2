@@ -1,12 +1,12 @@
 {
   "description": "2026 Detty December anthems selected by Spotify editors. \nCover: TxC",
-  "num_followers": 38727,
+  "num_followers": 38790,
   "original_name": "Songs of Detty December 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALKipm7lo45w/WTGz6PjFbnOFYZS",
+  "snapshot_id": "AAAAACcJmFZnqXVC3UHDWZooqGaRwK49",
   "tracks": [
     {
       "added_at": "2026-12-14 00:01:30",
@@ -103,6 +103,22 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
+        "name": "Me Gan Gan",
+        "url": "https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0"
+      },
+      "artists": [
+        {
+          "name": "EF Moon",
+          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
+        }
+      ],
+      "duration_ms": 141762,
+      "name": "Me Gan Gan",
+      "url": "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ"
+    },
+    {
+      "added_at": "2026-12-14 00:01:30",
+      "album": {
         "name": "Kakalika",
         "url": "https://open.spotify.com/album/2cb3UP2H7uVkZv1a2sLasK"
       },
@@ -139,22 +155,6 @@
       "duration_ms": 166150,
       "name": "B4 B4 (with Mayorkun & FOLA)",
       "url": "https://open.spotify.com/track/37BTNKEaW6aUvsKH3O2UUt"
-    },
-    {
-      "added_at": "2026-12-14 00:01:30",
-      "album": {
-        "name": "Me Gan Gan",
-        "url": "https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0"
-      },
-      "artists": [
-        {
-          "name": "EF Moon",
-          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
-        }
-      ],
-      "duration_ms": 141762,
-      "name": "Me Gan Gan",
-      "url": "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ"
     },
     {
       "added_at": "2026-12-14 00:01:30",

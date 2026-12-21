@@ -1,8 +1,8 @@
 [pretty](/playlists/pretty/37i9dQZF1DX6LVkNunXMAU.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DX6LVkNunXMAU) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DX6LVkNunXMAU)
 
-### [folk & primavera](https://open.spotify.com/playlist/37i9dQZF1DX6LVkNunXMAU)
+### [folk & verano](https://open.spotify.com/playlist/37i9dQZF1DX6LVkNunXMAU)
 
-> Folk latino de estación\. Foto: Josearmen
+> Folk latino de estación\. Foto: Micaela Basadoni
 
 447 songs - 1 day 0 hr 34 min
 

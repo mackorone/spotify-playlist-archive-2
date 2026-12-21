@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 210733,
+  "num_followers": 210730,
   "original_name": "This Is Macklemore",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAAC7Wx134O5lwqW9T5JbQZwe",
+  "snapshot_id": "ayXJAAAAAAAxq7dSAOwKF9RWuyq7vT6o",
   "tracks": [
     {
       "added_at": null,
@@ -847,6 +847,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Wednesday Morning",
+        "url": "https://open.spotify.com/album/49wNLtuTxXQtzmDV4rsmNp"
+      },
+      "artists": [
+        {
+          "name": "Macklemore",
+          "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
+        }
+      ],
+      "duration_ms": 235409,
+      "name": "Wednesday Morning",
+      "url": "https://open.spotify.com/track/5Kuw0zF0A3nOSgwu8XLBsY"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Lesser Oceans",
         "url": "https://open.spotify.com/album/3BHWgxELnhUxh6O3MnNKTp"
       },
@@ -867,22 +883,6 @@
       "duration_ms": 235557,
       "name": "Arrows (feat. Macklemore & Ryan Lewis)",
       "url": "https://open.spotify.com/track/6nTqAwkbh7I2ij0N52dxiw"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Wednesday Morning",
-        "url": "https://open.spotify.com/album/49wNLtuTxXQtzmDV4rsmNp"
-      },
-      "artists": [
-        {
-          "name": "Macklemore",
-          "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
-        }
-      ],
-      "duration_ms": 235409,
-      "name": "Wednesday Morning",
-      "url": "https://open.spotify.com/track/5Kuw0zF0A3nOSgwu8XLBsY"
     },
     {
       "added_at": null,

@@ -547,22 +547,6 @@
     {
       "added_at": "2018-12-11 21:48:39",
       "album": {
-        "name": "Imperial Recordings Best Of",
-        "url": "https://open.spotify.com/album/6v5e6P19VdYAy73GGjRDBV"
-      },
-      "artists": [
-        {
-          "name": "Jos\u00e9 Gonz\u00e1lez",
-          "url": "https://open.spotify.com/artist/6xrCU6zdcSTsG2hLrojpmI"
-        }
-      ],
-      "duration_ms": 160240,
-      "name": "Heartbeats",
-      "url": "https://open.spotify.com/track/7BzhqmRj3iOZXqMHqiifHr"
-    },
-    {
-      "added_at": "2018-12-11 21:48:39",
-      "album": {
         "name": "Berlin EP",
         "url": "https://open.spotify.com/album/2d90pcby1VFHjXUGYJNBJc"
       },
@@ -575,6 +559,22 @@
       "duration_ms": 170551,
       "name": "Berlin",
       "url": "https://open.spotify.com/track/123W7snVRuONLwn2uMdJB3"
+    },
+    {
+      "added_at": "2018-12-11 21:48:39",
+      "album": {
+        "name": "Imperial Recordings Best Of",
+        "url": "https://open.spotify.com/album/6v5e6P19VdYAy73GGjRDBV"
+      },
+      "artists": [
+        {
+          "name": "Jos\u00e9 Gonz\u00e1lez",
+          "url": "https://open.spotify.com/artist/6xrCU6zdcSTsG2hLrojpmI"
+        }
+      ],
+      "duration_ms": 160240,
+      "name": "Heartbeats",
+      "url": "https://open.spotify.com/track/7BzhqmRj3iOZXqMHqiifHr"
     },
     {
       "added_at": "2018-12-11 21:48:39",
@@ -1019,22 +1019,6 @@
     {
       "added_at": "2018-12-11 21:48:39",
       "album": {
-        "name": "This Old Dog",
-        "url": "https://open.spotify.com/album/6x0MXL27N8nDhL0Xm4V73p"
-      },
-      "artists": [
-        {
-          "name": "Mac DeMarco",
-          "url": "https://open.spotify.com/artist/3Sz7ZnJQBIHsXLUSo0OQtM"
-        }
-      ],
-      "duration_ms": 150546,
-      "name": "This Old Dog",
-      "url": "https://open.spotify.com/track/1hPZt6ih3ZEiU5Xv7iHGeF"
-    },
-    {
-      "added_at": "2018-12-11 21:48:39",
-      "album": {
         "name": "Harlem River",
         "url": "https://open.spotify.com/album/0DP6oSVu75inYj3jJ7tvLR"
       },
@@ -1047,6 +1031,22 @@
       "duration_ms": 340934,
       "name": "Wild Side (Oh the Places You'll Go)",
       "url": "https://open.spotify.com/track/1mxXTUlRQQnjjFT9h0Dt0p"
+    },
+    {
+      "added_at": "2018-12-11 21:48:39",
+      "album": {
+        "name": "This Old Dog",
+        "url": "https://open.spotify.com/album/6x0MXL27N8nDhL0Xm4V73p"
+      },
+      "artists": [
+        {
+          "name": "Mac DeMarco",
+          "url": "https://open.spotify.com/artist/3Sz7ZnJQBIHsXLUSo0OQtM"
+        }
+      ],
+      "duration_ms": 150546,
+      "name": "This Old Dog",
+      "url": "https://open.spotify.com/track/1hPZt6ih3ZEiU5Xv7iHGeF"
     },
     {
       "added_at": "2018-12-11 21:48:39",

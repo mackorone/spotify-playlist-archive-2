@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2ByiTJ.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 15,918 likes - 50 songs - 3 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 15,917 likes - 50 songs - 3 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2ByiTJ.md) - [plain]
 | 49 | [Cartas Vivas \(Ao Vivo\)](https://open.spotify.com/track/0cbFt604EkPvV6yVTPiqSX) | [Elaine Martins](https://open.spotify.com/artist/4rVAT3ktBeOdexcKic0mC8) | [Cartas Vivas \(Ao Vivo\)](https://open.spotify.com/album/54bciXCQVKqtS5QKOlydMI) | 3:40 |
 | 50 | [O Senhor Vai à Frente \(Ao Vivo\)](https://open.spotify.com/track/4RowkHkyTNOhIWxDrNwZ60) | [Elaine Martins](https://open.spotify.com/artist/4rVAT3ktBeOdexcKic0mC8) | [O Senhor Vai à Frente \(Ao Vivo\)](https://open.spotify.com/album/6WQVikR3Yr91nqO3UQvfXR) | 3:39 |
 
-Snapshot ID: `ayR3gAAAAAB4uC/aCfuws+M/jR5GOOe3`
+Snapshot ID: `ayXJAAAAAAClfP4gwTOK6ohD+J7jur2Q`

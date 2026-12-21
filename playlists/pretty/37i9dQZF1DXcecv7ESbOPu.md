@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 
 > Äntligen fredag och ny musik från Deki Alem, GULEED och DJ Seinfeld med flera\. Happy New Music Friday!
 
-[Spotify](https://open.spotify.com/user/spotify) - 237,175 likes - 50 songs - 2 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 237,171 likes - 50 songs - 2 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 | 37 | [Puzzles](https://open.spotify.com/track/13xDYoz0REgS33fBPMmu1b) | [Mat Eclair](https://open.spotify.com/artist/42lEg1ppWhuHrBKLKdVdSa) | [Puzzles](https://open.spotify.com/album/6wnjgZjce45NgkTInghhW3) | 3:29 |
 | 38 | [SOM PÅ FILM](https://open.spotify.com/track/23ArZx0DTKMsBKrAWwHG3N) | [Bara Deg](https://open.spotify.com/artist/3hukpGP9B6yJrtpH1anFER) | [SOM PÅ FILM](https://open.spotify.com/album/144cgf91NcGt9NnTZRBobk) | 3:43 |
 | 39 | [Darling There's Another Me](https://open.spotify.com/track/5oFha7qrlyy6QEV1c77VLG) | [Natalie Imbruglia](https://open.spotify.com/artist/0dlOr0VIysztGWvU1dpjmP) | [Algorithm \(Deluxe\)](https://open.spotify.com/album/3aNvkltAeSZwj1ohmGyg1V) | 3:18 |
-| 40 | [ICY \(TAKE IT OFF\) \- + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) \[+ Blusher\]](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
+| 40 | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo) | [Robert Baxter](https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j), [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [ICY \(TAKE IT OFF\) + Blusher](https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng) | 2:45 |
 | 41 | [it's friday](https://open.spotify.com/track/2ZZ4R4dNMXw4yxc1klHeWX) | [Lil & Poe](https://open.spotify.com/artist/3WTQEukh0PaEvD7FCx8zch) | [it's friday](https://open.spotify.com/album/4z5NNGUAXwYRj5s5FPVIFo) | 2:18 |
 | 42 | [Cigarette Daydreams](https://open.spotify.com/track/6vG2jwdsDUIg3S0jxSYrG5) | [colby!](https://open.spotify.com/artist/7hIwzGVyJCBJqYust8VyDl) | [Cigarette Daydreams](https://open.spotify.com/album/2SzuXWVRNbWxMWIOOiVMNi) | 3:29 |
 | 43 | [connect\-the\-dots](https://open.spotify.com/track/6yVGVCcx31GDLgUeTJWkQT) | [sweepy](https://open.spotify.com/artist/4lHXCZWKKjkCN5IOO6Hl3P), [Scraby](https://open.spotify.com/artist/3BgpK7ZHEWz7oX8376ngNL) | [connect\-the\-dots](https://open.spotify.com/album/5NfQGAmdrsIikMfTUSE76P) | 2:18 |

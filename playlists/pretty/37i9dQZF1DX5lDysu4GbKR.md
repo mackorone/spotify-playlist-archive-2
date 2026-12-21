@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5lDysu4GbKR.md) - [plain]
 
 > Stripped back vibes\. Cover: Kehlani
 
-[Spotify](https://open.spotify.com/user/spotify) - 610,381 likes - 177 songs - 9 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 610,364 likes - 177 songs - 9 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

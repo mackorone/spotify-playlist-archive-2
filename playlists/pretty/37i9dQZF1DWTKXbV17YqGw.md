@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTKXbV17YqGw.md) - [plain]
 
 > 2026 Detty December anthems selected by Spotify editors\. <br/>Cover: TxC
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,727 likes - 50 songs - 2 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 38,790 likes - 50 songs - 2 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,9 +12,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTKXbV17YqGw.md) - [plain]
 | 2 | [If You Like](https://open.spotify.com/track/6d4YQtaZ7M4WwoYiTC2U06) | [BNXN](https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x) | [Still In Charge](https://open.spotify.com/album/0NlUfh4P7iyypIcxYd0GiD) | 2:42 |
 | 3 | [Gratitude](https://open.spotify.com/track/7hiRlw64LXcHpGAVJ6eUzv) | [Asake](https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg) | [M$NEY](https://open.spotify.com/album/07iqzVICrgPFOpXem6MEpU) | 2:49 |
 | 4 | [INFERNO](https://open.spotify.com/track/3FCIOA44iYIDsjDNeXthc1) | [Peruzzi](https://open.spotify.com/artist/5ywjxFhmhHGQBsK3DundNf), [Zlatan](https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep), [Shoday](https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW) | [INFERNO](https://open.spotify.com/album/4oVtp47IW7IyevJL95hdf8) | 2:31 |
-| 5 | [Kakalika](https://open.spotify.com/track/1p5F0slR5AF49EDX5o125x) | [DopeNation](https://open.spotify.com/artist/25vbw2Uw68Ny6ae7tekmky) | [Kakalika](https://open.spotify.com/album/2cb3UP2H7uVkZv1a2sLasK) | 3:01 |
-| 6 | [B4 B4 \(with Mayorkun & FOLA\)](https://open.spotify.com/track/37BTNKEaW6aUvsKH3O2UUt) | [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh), [Mayorkun](https://open.spotify.com/artist/3DNCUaKdMZcMVJIS7yTskd), [FOLA](https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z) | [Oriadé](https://open.spotify.com/album/43hCvloofcUeEmpK6RFldz) | 2:46 |
-| 7 | [Me Gan Gan](https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ) | [EF Moon](https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9) | [Me Gan Gan](https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0) | 2:21 |
+| 5 | [Me Gan Gan](https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ) | [EF Moon](https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9) | [Me Gan Gan](https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0) | 2:21 |
+| 6 | [Kakalika](https://open.spotify.com/track/1p5F0slR5AF49EDX5o125x) | [DopeNation](https://open.spotify.com/artist/25vbw2Uw68Ny6ae7tekmky) | [Kakalika](https://open.spotify.com/album/2cb3UP2H7uVkZv1a2sLasK) | 3:01 |
+| 7 | [B4 B4 \(with Mayorkun & FOLA\)](https://open.spotify.com/track/37BTNKEaW6aUvsKH3O2UUt) | [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh), [Mayorkun](https://open.spotify.com/artist/3DNCUaKdMZcMVJIS7yTskd), [FOLA](https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z) | [Oriadé](https://open.spotify.com/album/43hCvloofcUeEmpK6RFldz) | 2:46 |
 | 8 | [Forgiveness](https://open.spotify.com/track/5u4rozuOBse9MgrAzGspQy) | [Asake](https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg) | [M$NEY](https://open.spotify.com/album/07iqzVICrgPFOpXem6MEpU) | 2:38 |
 | 9 | [Back Outside](https://open.spotify.com/track/5WTj1jVzufTuSzFMyjy60M) | [BNXN](https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x), [Sarz](https://open.spotify.com/artist/408vMm7y1227ASq7GmWygZ) | [Back Outside](https://open.spotify.com/album/267RcozdqaQbY90DqurUBZ) | 3:31 |
 | 10 | [waf](https://open.spotify.com/track/7KnCGA0gIxaBlLcqzcqwVZ) | [FOLA](https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z) | [9](https://open.spotify.com/album/1fHRY61FCATcIMjN0DPtdm) | 2:41 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTKXbV17YqGw.md) - [plain]
 | 49 | [Tse Monate \(feat\. Focalistic, Uncool MC, Angekebabuye Mc & Ricky Lenyora\)](https://open.spotify.com/track/3482G6eXLoT5TOcOI9Qy5G) | [Diamond Platnumz](https://open.spotify.com/artist/3cAisWS37sGCCtRgWfvrod), [Xduppy](https://open.spotify.com/artist/5QsdUm4JfKqNnFEplkhV1i), [DJ Maphorisa](https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi), [Focalistic](https://open.spotify.com/artist/2GJMSZ7M3D0KyyKRhYgWju), [Uncool MC](https://open.spotify.com/artist/6t3c6bpXVLzQGiKf00urM1), [Angekebabuye Mc](https://open.spotify.com/artist/43bzhXRLYpIEutFybHmm6H), [Ricky Lenyora](https://open.spotify.com/artist/2yS4gQUMlSvFIVZRLySfCZ) | [Tse Monate \(feat\. Focalistic, Uncool MC, Angekebabuye Mc & Ricky Lenyora\)](https://open.spotify.com/album/1FDBM8hHrf1koro9PDNyfd) | 6:02 |
 | 50 | [Kuwe](https://open.spotify.com/track/1P8y4ffsAzWLcrXRedRsgb) | [Dlala Thukzin](https://open.spotify.com/artist/5kmceQl1Y7lveTVbcy5ycD), [Jnr SA](https://open.spotify.com/artist/4z55shVorhhVNDP21Zojku), [Sino Msolo](https://open.spotify.com/artist/5zvuXUYTvZczhbPG9HZRYI) | [Ember](https://open.spotify.com/album/2U1BImeRjdMnMk22tdDVjd) | 7:05 |
 
-Snapshot ID: `AAAAALKipm7lo45w/WTGz6PjFbnOFYZS`
+Snapshot ID: `AAAAACcJmFZnqXVC3UHDWZooqGaRwK49`

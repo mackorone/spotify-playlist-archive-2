@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 183730,
+  "num_followers": 183731,
   "original_name": "This Is Grateful Dead",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAAAHT7Ui/ElGqG1GGIHLVmc+",
+  "snapshot_id": "ayXJAAAAAAAax3lZeOeQBRqEvlx4PGJf",
   "tracks": [
     {
       "added_at": null,
@@ -395,22 +395,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Terrapin Station (2014 Remaster)",
-        "url": "https://open.spotify.com/album/0WVDqz6ty88sjpbfvMqF98"
-      },
-      "artists": [
-        {
-          "name": "Grateful Dead",
-          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
-        }
-      ],
-      "duration_ms": 336578,
-      "name": "Estimated Prophet - 2014 Remaster",
-      "url": "https://open.spotify.com/track/3DI8C3OSwuXd8E947MWiSi"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Reckoning (Live)",
         "url": "https://open.spotify.com/album/1T7YIthjEvwsxbUHZ7NdBD"
       },
@@ -423,6 +407,22 @@
       "duration_ms": 231280,
       "name": "Dark Hollow - Live",
       "url": "https://open.spotify.com/track/5SWDIe8j5vhBZZkU11Cmjj"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Terrapin Station (2014 Remaster)",
+        "url": "https://open.spotify.com/album/0WVDqz6ty88sjpbfvMqF98"
+      },
+      "artists": [
+        {
+          "name": "Grateful Dead",
+          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
+        }
+      ],
+      "duration_ms": 336578,
+      "name": "Estimated Prophet - 2014 Remaster",
+      "url": "https://open.spotify.com/track/3DI8C3OSwuXd8E947MWiSi"
     },
     {
       "added_at": null,
@@ -603,22 +603,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Aoxomoxoa (2013 Remaster)",
-        "url": "https://open.spotify.com/album/2IZe9ttqeMqwkv3dRXJRkd"
-      },
-      "artists": [
-        {
-          "name": "Grateful Dead",
-          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
-        }
-      ],
-      "duration_ms": 267506,
-      "name": "St. Stephen - 2013 Remaster",
-      "url": "https://open.spotify.com/track/1Hd5JgVdf45pyZJiUyIe9w"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Merriweather 6/30/85 (Live)",
         "url": "https://open.spotify.com/album/0IfSmvlOPU5y4FYaRXVFNn"
       },
@@ -631,6 +615,22 @@
       "duration_ms": 251500,
       "name": "Big Railroad Blues - Live at Merriweather Post Pavilion, Columbia, MD, 6/30/1985",
       "url": "https://open.spotify.com/track/4SJ4n0n3Rq2lWFv3JvfYpj"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Aoxomoxoa (2013 Remaster)",
+        "url": "https://open.spotify.com/album/2IZe9ttqeMqwkv3dRXJRkd"
+      },
+      "artists": [
+        {
+          "name": "Grateful Dead",
+          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
+        }
+      ],
+      "duration_ms": 267506,
+      "name": "St. Stephen - 2013 Remaster",
+      "url": "https://open.spotify.com/track/1Hd5JgVdf45pyZJiUyIe9w"
     },
     {
       "added_at": null,
@@ -667,22 +667,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Grateful Dead (Skull & Roses) [Live]",
-        "url": "https://open.spotify.com/album/0ObxRAQTpVO1u7bT3VxrIN"
-      },
-      "artists": [
-        {
-          "name": "Grateful Dead",
-          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
-        }
-      ],
-      "duration_ms": 511306,
-      "name": "Wharf Rat - Live at Fillmore East, New York, NY, April 26, 1971",
-      "url": "https://open.spotify.com/track/0JKWRYAxDyWqS14WmtLFOf"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Merriweather 6/30/85 (Live)",
         "url": "https://open.spotify.com/album/0IfSmvlOPU5y4FYaRXVFNn"
       },
@@ -695,6 +679,22 @@
       "duration_ms": 277933,
       "name": "Keep On Growing - Live at Merriweather Post Pavilion, Columbia, MD, 6/30/1985",
       "url": "https://open.spotify.com/track/6gVXbdpPlzU6VMcH3Wbi7a"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Grateful Dead (Skull & Roses) [Live]",
+        "url": "https://open.spotify.com/album/0ObxRAQTpVO1u7bT3VxrIN"
+      },
+      "artists": [
+        {
+          "name": "Grateful Dead",
+          "url": "https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT"
+        }
+      ],
+      "duration_ms": 511306,
+      "name": "Wharf Rat - Live at Fillmore East, New York, NY, April 26, 1971",
+      "url": "https://open.spotify.com/track/0JKWRYAxDyWqS14WmtLFOf"
     },
     {
       "added_at": null,

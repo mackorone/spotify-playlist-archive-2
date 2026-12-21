@@ -4,7 +4,7 @@
 
 > African Praise music taking you all the way up!
 
-1,204 songs - 3 day 8 hr 38 min
+1,205 songs - 3 day 8 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -215,7 +215,7 @@
 | [CSOG \(Certified Son Of God\)](https://open.spotify.com/track/2pFzTy71AG4kL2jizsLgjv) | [Dj Horphuray](https://open.spotify.com/artist/0VQxKhG5uvT0gIDqAuyl4L), [Saelem](https://open.spotify.com/artist/78bIYHmB39w825leFgF6Wb) | [CSOG \(Certified Son Of God\)](https://open.spotify.com/album/5DHiGpJ3EWO9JNCWiim9ts) | 2:34 | 2025-01-31 | 2025-02-28 |
 | [CSOG \- AFRO HOUSE](https://open.spotify.com/track/5v0lSvi13T2pTS0o97GiGQ) | [Dj Horphuray](https://open.spotify.com/artist/0VQxKhG5uvT0gIDqAuyl4L) | [CSOG \(AFRO HOUSE\)](https://open.spotify.com/album/7vkJAxSPZ8hApgiPX1QuWH) | 2:25 | 2025-08-01 | 2025-09-12 |
 | [CSOG \- Remix](https://open.spotify.com/track/6dJPR3YpMSplOS0EnEKuEq) | [Dj Horphuray](https://open.spotify.com/artist/0VQxKhG5uvT0gIDqAuyl4L), [Zinny D'more](https://open.spotify.com/artist/6Ryr0ua2vnXgl6UHnwSfyX), [Saelem](https://open.spotify.com/artist/78bIYHmB39w825leFgF6Wb) | [CSOG \(Remix\)](https://open.spotify.com/album/7yXOieKaqnHHqbzbY7Mvxe) | 2:36 | 2025-07-18 | 2025-08-22 |
-| [Daalu](https://open.spotify.com/track/2NhSUbUGQVpju7qqd3AgyL) | [Kole Light](https://open.spotify.com/artist/7eskjtqf8pezcuh4oCfhui) | [Daalu](https://open.spotify.com/album/0Upe7zeNvsi2k3YhZR8GKG) | 2:08 | 2026-11-13 |  |
+| [Daalu](https://open.spotify.com/track/2NhSUbUGQVpju7qqd3AgyL) | [Kole Light](https://open.spotify.com/artist/7eskjtqf8pezcuh4oCfhui) | [Daalu](https://open.spotify.com/album/0Upe7zeNvsi2k3YhZR8GKG) | 2:08 | 2026-11-13 | 2026-12-21 |
 | [Daddy](https://open.spotify.com/track/1aL6Hva1YkMxBcaH3QOcpV) | [Stanley Ifenna](https://open.spotify.com/artist/65aQElIwxRydi0DXqclTJA), [Brave Dyakkoh](https://open.spotify.com/artist/0mPUxo9RlPxbssjTPg46KI) | [Daddy](https://open.spotify.com/album/0En8BSDOyVVVhQXWjuKvJn) | 2:59 | 2025-12-26 | 2026-02-06 |
 | [Daddy Daddy](https://open.spotify.com/track/4DPK7ei1j8yglj2trKZKRt) | [Amichael Genre](https://open.spotify.com/artist/7H7H3UJWKu4ZG4skm9R8MW), [Sound Of Salem](https://open.spotify.com/artist/4wXOaCc4CN80m9xcjkmL6I) | [Daddy Daddy](https://open.spotify.com/album/0kS3UiWkW6JLRdsrm3FoAm) | 3:00 | 2026-10-16 |  |
 | [Daddy Wey Dey Pamper \(Gbedu Version\)](https://open.spotify.com/track/2RWZmHPIBFt3JKONel59uK) | [Moses Bliss](https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH), [Prinx Emmanuel](https://open.spotify.com/artist/4HzpHfHz3EznjI4icnTvRz) | [Daddy Wey Dey Pamper \(Gbedu Version\)](https://open.spotify.com/album/7qX3BuzNizGmk2hkwRxuq1) | 3:28 | 2023-07-14 | 2025-02-28 |
@@ -1197,6 +1197,7 @@
 | [You Hold My Hand](https://open.spotify.com/track/2PgS6xqCCMwskRXngkqzoX) | [DJ Ernesty](https://open.spotify.com/artist/0MGWyvcy2uXq5lVdATxcuj), [Stonelo](https://open.spotify.com/artist/6gj2OYv2QQsyICck6amPRL) | [You Hold My Hand](https://open.spotify.com/album/7wnlAbSh8n1KPtEiFprhnP) | 3:04 | 2025-03-07 | 2025-06-06 |
 | [You Raise Me Up](https://open.spotify.com/track/2NDUaoJ9h3mTXrAucL0Vv3) | [Mpilo West](https://open.spotify.com/artist/5qSASw5aGWOfyHnZrVR8cf), [Deepkid RSA](https://open.spotify.com/artist/1nxzAYhUMCE6o3uRwAxzw3), [Momo RSA](https://open.spotify.com/artist/1xkXXWRbLxrqpevGE7eHI5) | [PHEZULU](https://open.spotify.com/album/1dO3Y6U400UZbTTatRpxiy) | 3:32 | 2026-04-10 | 2026-04-21 |
 | [You Thought of Me](https://open.spotify.com/track/1PWjLU214MmESMxzI9rMPI) | [Tres Dei](https://open.spotify.com/artist/0QxXcWpb9kKHHbx10pIVcC) | [You Thought of Me](https://open.spotify.com/album/1CbIESMkBJPirkBmOTudGB) | 3:18 | 2025-07-25 | 2026-05-22 |
+| [You're So Good](https://open.spotify.com/track/6CwyOCOhe50bAOhVz8Fu8o) | [Shofarband](https://open.spotify.com/artist/5SQke12fP5vvpAv4krgAwJ), [Sarah\-Ann van der Merwe](https://open.spotify.com/artist/6VNJo5fTOdQ1dnSxHCbV36) | [You're So Good](https://open.spotify.com/album/734oykLqnOWAvWsIcuRUzd) | 4:22 | 2026-12-04 |  |
 | [Your Face](https://open.spotify.com/track/2D30APayldrwbX1mKTPoT4) | [Stanley Ifenna](https://open.spotify.com/artist/65aQElIwxRydi0DXqclTJA), [Light Fred](https://open.spotify.com/artist/4sUoajVY7od9hVhw0yBcOT) | [Your Face](https://open.spotify.com/album/7mWTUF7NUe0fgiPQBk27t6) | 2:38 | 2025-09-26 | 2025-10-03 |
 | [Your Glory](https://open.spotify.com/track/0lAnctDmOeu8ZxNzOyvhR9) | [Killa](https://open.spotify.com/artist/1gGUO8gYL0YWzyOKFCYegd), [Lemmae](https://open.spotify.com/artist/2NSkKwQhl7TqY6f9Cvq5qg) | [Your Glory](https://open.spotify.com/album/4FrCB3GRyEV3oMzYTCsxq0) | 3:12 | 2024-12-06 | 2025-02-28 |
 | [Your Lead](https://open.spotify.com/track/0dfFm85NRrRj8XchR4nqEW) | [Marizu](https://open.spotify.com/artist/4rwolwLHj97rPwbhyNSeU9), [TKE3](https://open.spotify.com/artist/0t3vIkZ0lGE9vg88edFFci) | [Your Lead](https://open.spotify.com/album/5azCVHO1QJp8hBcixAVWGc) | 2:22 | 2026-03-20 | 2026-04-17 |

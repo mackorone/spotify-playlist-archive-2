@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKIVTPX9a2Sb.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Slovakia.
 
-[Spotify](https://open.spotify.com/user/spotify) - 22,106 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 22,103 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,10 +17,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKIVTPX9a2Sb.md) - [plain]
 | 7 | [Každý deň budú vraj Vianoce](https://open.spotify.com/track/6dlkr04x93THYt2Cklv91b) | [Lojzo](https://open.spotify.com/artist/0F2Rp11bhMEtedfjoMh90L) | [Lojzo IV](https://open.spotify.com/album/2Lw7vRoNDLaRrMC13DzkUn) | 4:27 |
 | 8 | [Feliz Navidad](https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972) | [José Feliciano](https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF) | [Feliz Navidad](https://open.spotify.com/album/3No96PtEFyRfX1oELmZTPu) | 3:01 |
 | 9 | [Santa Tell Me](https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [Santa Tell Me](https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97) | 3:24 |
-| 10 | [Najkrajšie Vianoce](https://open.spotify.com/track/6FNtYbye5zc3u15hex7H5V) | [I.M.T\. Smile](https://open.spotify.com/artist/5RWHGrgwCmIrv1EJlYGIIl) | [hiSTORY](https://open.spotify.com/album/45GYZLb0L7kl8Fiwq7Gblh) | 3:03 |
-| 11 | [Underneath the Tree](https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ) | 3:49 |
+| 10 | [Najkrajšie Vianoce](https://open.spotify.com/track/632hMi2OO8jgqK0QqHJRmO) | [I.M.T\. Smile](https://open.spotify.com/artist/5RWHGrgwCmIrv1EJlYGIIl) | [Najkrajšie Vianoce](https://open.spotify.com/album/3BLv0cIkSw2IBq2A12dmja) | 3:03 |
+| 11 | [Underneath the Tree](https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6) | 3:49 |
 | 12 | [Let It Snow! Let It Snow! Let It Snow!](https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg) | [Dean Martin](https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9) | [A Winter Romance](https://open.spotify.com/album/5I48ENiZiaZZSOpec6PdS5) | 1:57 |
-| 13 | [Holly Jolly Christmas](https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas](https://open.spotify.com/album/3CKVXhODttZebJAzjUs2un) | 1:59 |
+| 13 | [Holly Jolly Christmas](https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas \(Deluxe 10th Anniversary Edition\)](https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt) | 2:01 |
 | 14 | [Piráti na jachtách](https://open.spotify.com/track/71Ojukv3JFat5iZ597nBcH) | [Separ](https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO), [Raphael](https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe), [Grimaso](https://open.spotify.com/artist/3xipichqzgEr9gx0zmvP3P) | [MONARCHIA](https://open.spotify.com/album/349f5kHtJNM2Ljynzi8fte) | 2:10 |
 | 15 | [Happy Xmas \(War Is Over\) \- Remastered 2010](https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b) | [John Lennon](https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H), [Yoko Ono](https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ) | [Signature Box](https://open.spotify.com/album/555NIhJIQ4XoS5N7VglF0v) | 3:34 |
 | 16 | [Půlnoční](https://open.spotify.com/track/2I1KRqVkVq6H9uJyTqYBll) | [Václav Neckář](https://open.spotify.com/artist/2pexGBYCYZadfQvlrmvjGt), [Jan Neckář](https://open.spotify.com/artist/5z3F9hYU4AcEhQXIi8tWgb) | [Dobrý časy](https://open.spotify.com/album/1xGLKfWSfwlmQO4WbgvvOY) | 5:03 |
@@ -40,7 +40,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKIVTPX9a2Sb.md) - [plain]
 | 30 | [Vianoce, Vianoce](https://open.spotify.com/track/6GmgR0XfTXi47dzDchXH5i) | [Peter Nagy](https://open.spotify.com/artist/7nIVQDS2Apw7yagohjImhl), [Jano Bocko](https://open.spotify.com/artist/5okr9525nfsk9Lu6gWTK0z) | [Peter Nagy A Deti \- Vyber](https://open.spotify.com/album/5afHF5C0fKDfm9FGBwni0h) | 3:49 |
 | 31 | [Carol of the Bells \(From "Home Alone" Soundtrack\)](https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI) | [John Williams](https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb) | [Home Alone \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3rDo7fQDUwJ6qmxwP5yQsY) | 1:25 |
 | 32 | [Move It](https://open.spotify.com/track/32E0jqQtzwZLeihNOyq473) | [Danior](https://open.spotify.com/artist/24h0R60ekkrC3dDH3J7R5H), [Tunisino](https://open.spotify.com/artist/4esVZA9CifXSS49Yzy5FUO) | [Move It](https://open.spotify.com/album/6Rx3TiJMR1p1YeNiQMejjx) | 2:05 |
-| 33 | [Mistletoe](https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | [Under The Mistletoe \(Deluxe Edition\)](https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p) | 3:02 |
+| 33 | [Mistletoe](https://open.spotify.com/track/54K9GOVJqIaDZNXLnnxiKc) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | [Under The Mistletoe](https://open.spotify.com/album/3cr4Xgz8nnfp7iYbVqwzzH) | 3:02 |
 | 34 | [teď nebo nikdy](https://open.spotify.com/track/0ySASfIHtl663vyHARh74j) | [P T K](https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz), [Viktor Sheen](https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i) | [čím víc toho mám tím dál od domova jsem](https://open.spotify.com/album/4ZIl7dQcPnPu5z4QrWoSQD) | 2:45 |
 | 35 | [Ruže](https://open.spotify.com/track/3rrviuiB1FruypU8Cc7yQv) | [WEN](https://open.spotify.com/artist/4521qGQWk4pQU8lvGgjNUx), [Nuri](https://open.spotify.com/artist/3dzcCOztEhWYgB5msEXMKC), [Luca Brassi10x](https://open.spotify.com/artist/33ngpBQcfq53FgLhpBDt8i), [Samey](https://open.spotify.com/artist/0p0V7LW8i3S22J7xErqdmt) | [Ruže](https://open.spotify.com/album/780jGwtiblN8nQwSBpe4nw) | 3:03 |
 | 36 | [Zub za zub](https://open.spotify.com/track/2CPkBjKdmuhiSInYPqIVDZ) | [Raphael](https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe), [Separ](https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO), [Die For](https://open.spotify.com/artist/6QKN1h8qbajwsrm2XHZldC) | [Zub za zub](https://open.spotify.com/album/3wbWpJrAKp2bm6RWbAVJJB) | 4:00 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKIVTPX9a2Sb.md) - [plain]
 | 49 | [Cas Sviecok](https://open.spotify.com/track/3TzZIqZlG6C8J2MpvB51YT) | [Robo Opatovsky](https://open.spotify.com/artist/19Y9kfsVkKLLIVRvhDMdTa), [Jana Kirschner](https://open.spotify.com/artist/3sakSn9xHMLlqQxOnQ57fB) | [Vianocny Album](https://open.spotify.com/album/2mKHtUUs91QKJAJoN3BT9N) | 3:31 |
 | 50 | [Skořápky Ořechů](https://open.spotify.com/track/4NfGzMq1lwoePQU2Gu91qi) | [Marie Rottrova](https://open.spotify.com/artist/1IXRME5YVY4xH9UtTejakx) | [12× Marie Rottrová](https://open.spotify.com/album/63Fj05GaggEGiWWRB3XeSq) | 3:29 |
 
-Snapshot ID: `Mrr08AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MrtXYAAAAAAAAAAAAAAAAAAAAAAAAGVu`

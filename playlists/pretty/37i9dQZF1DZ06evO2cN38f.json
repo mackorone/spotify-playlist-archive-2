@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 15315,
+  "num_followers": 15311,
   "original_name": "This Is Rochelle Jordan",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayR3gAAAAACUjR+pOUHa41aiAFET3BNS",
+  "snapshot_id": "ayXJAAAAAACLrhu3He+uf75ibxreVyGc",
   "tracks": [
     {
       "added_at": null,
@@ -336,9 +336,9 @@
           "url": "https://open.spotify.com/artist/3MM3uKNdJbvefUael12dl3"
         }
       ],
-      "duration_ms": 249429,
-      "name": "Sum",
-      "url": "https://open.spotify.com/track/3MIVJlKGcLfYNLso4pp6dn"
+      "duration_ms": 240099,
+      "name": "Never Enough",
+      "url": "https://open.spotify.com/track/2lmBzqE0LWxlzfazwJxggj"
     },
     {
       "added_at": null,
@@ -404,9 +404,9 @@
           "url": "https://open.spotify.com/artist/3MM3uKNdJbvefUael12dl3"
         }
       ],
-      "duration_ms": 240099,
-      "name": "Never Enough",
-      "url": "https://open.spotify.com/track/2lmBzqE0LWxlzfazwJxggj"
+      "duration_ms": 249429,
+      "name": "Sum",
+      "url": "https://open.spotify.com/track/3MIVJlKGcLfYNLso4pp6dn"
     },
     {
       "added_at": null,
@@ -627,26 +627,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "DREAMZ COME TRUE",
-        "url": "https://open.spotify.com/album/5RNcA6ZV7lznodJcCEhfWA"
-      },
-      "artists": [
-        {
-          "name": "JIMMY EDGAR",
-          "url": "https://open.spotify.com/artist/3qIRQKST5KCIIKWgmPTY2M"
-        },
-        {
-          "name": "Rochelle Jordan",
-          "url": "https://open.spotify.com/artist/3MM3uKNdJbvefUael12dl3"
-        }
-      ],
-      "duration_ms": 224027,
-      "name": "DREAMZ COME TRUE",
-      "url": "https://open.spotify.com/track/3YLRi0SXcPwB6c2Dy3gmey"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Voices",
         "url": "https://open.spotify.com/album/06rUXmPBsO3uXbfYGHcmcm"
       },
@@ -663,6 +643,26 @@
       "duration_ms": 222344,
       "name": "Slow",
       "url": "https://open.spotify.com/track/19F8OeoZrLMg1O2X3KwyE4"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "DREAMZ COME TRUE",
+        "url": "https://open.spotify.com/album/5RNcA6ZV7lznodJcCEhfWA"
+      },
+      "artists": [
+        {
+          "name": "JIMMY EDGAR",
+          "url": "https://open.spotify.com/artist/3qIRQKST5KCIIKWgmPTY2M"
+        },
+        {
+          "name": "Rochelle Jordan",
+          "url": "https://open.spotify.com/artist/3MM3uKNdJbvefUael12dl3"
+        }
+      ],
+      "duration_ms": 224027,
+      "name": "DREAMZ COME TRUE",
+      "url": "https://open.spotify.com/track/3YLRi0SXcPwB6c2Dy3gmey"
     },
     {
       "added_at": null,

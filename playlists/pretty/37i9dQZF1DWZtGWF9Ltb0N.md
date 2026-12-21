@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZtGWF9Ltb0N.md) - [plain]
 
 > Floor shattering bass and dark soundscapes ♣️
 
-[Spotify](https://open.spotify.com/user/spotify) - 399,588 likes - 150 songs - 7 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 399,602 likes - 150 songs - 7 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZtGWF9Ltb0N.md) - [plain]
 | 149 | [Danger](https://open.spotify.com/track/0qFATOBCvb02tv7IzHKtEG) | [Slang Dogs](https://open.spotify.com/artist/53ZFs1OvVgCZVEVymMqnYj) | [Danger](https://open.spotify.com/album/1MXJEsVQtmzFWmGOUP067a) | 3:50 |
 | 150 | [Pulse](https://open.spotify.com/track/5g7gJzOgSt8iujy6DORM50) | [LYNY](https://open.spotify.com/artist/7xqIp1044Z2vd9v9ZphjLa), [FLY](https://open.spotify.com/artist/5uzvRvcTtbA3JqZxglgTda) | [Pulse](https://open.spotify.com/album/78tirUQlTQeqiZpTyXdXkO) | 2:27 |
 
-Snapshot ID: `AAAAAH1xqR5OmDvVzEC25TtXaBFpxopk`
+Snapshot ID: `AAAAAFbsNYd4sMlsnI4zhkCoq/v3b4wn`

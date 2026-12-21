@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFA0CfcznYLLB.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/3QX3YzE51B2iuT5ol1U6BC">Murda Beatz</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 12,838 likes - 321 songs - 16 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 12,839 likes - 321 songs - 16 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -319,8 +319,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFA0CfcznYLLB.md) - [plain]
 | 309 | [Pop Off \(feat\. Offset\)](https://open.spotify.com/track/5omj6Otu394SjlcWe8OZrU) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [Offset](https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 2:03 |
 | 310 | [Please](https://open.spotify.com/track/0cjzcacNsOaYrGQzrFsALs) | [Jay Whiss](https://open.spotify.com/artist/6VjhXIUhvRNYB3Oplrv03R) | [Peace Of Mind](https://open.spotify.com/album/6flW5TSFgPg4ffDtzf2SxR) | 4:12 |
 | 311 | [Roller Coasters \(feat\. 24Hrs\)](https://open.spotify.com/track/6tRJg1RVmzcHRnLbANjyuc) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [24hrs](https://open.spotify.com/artist/4isewEHTP7Az2QheDdBQ6J) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 2:36 |
-| 312 | [Slow Motion](https://open.spotify.com/track/0VpjFw2T54lOc8PC4uEhxk) | [ASM Bopster](https://open.spotify.com/artist/3bqMC7DfAQr0ZbC7R8htLz) | [Sir CEO](https://open.spotify.com/album/4xYZJKqkjGcg7Od5GFalnx) | 1:50 |
-| 313 | [Drop Out \(feat\. Jimmy Prime\)](https://open.spotify.com/track/0qeoC4louCVDEzH6BGRx03) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [Jimmy Prime](https://open.spotify.com/artist/4FtU90cHXNvErDdCM5ibqi) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 3:12 |
+| 312 | [Drop Out \(feat\. Jimmy Prime\)](https://open.spotify.com/track/0qeoC4louCVDEzH6BGRx03) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [Jimmy Prime](https://open.spotify.com/artist/4FtU90cHXNvErDdCM5ibqi) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 3:12 |
+| 313 | [Slow Motion](https://open.spotify.com/track/0VpjFw2T54lOc8PC4uEhxk) | [ASM Bopster](https://open.spotify.com/artist/3bqMC7DfAQr0ZbC7R8htLz) | [Sir CEO](https://open.spotify.com/album/4xYZJKqkjGcg7Od5GFalnx) | 1:50 |
 | 314 | [Back Track](https://open.spotify.com/track/5wEwf7ynu8UTpreoKDhwHb) | [Jay Whiss](https://open.spotify.com/artist/6VjhXIUhvRNYB3Oplrv03R) | [Peace Of Mind](https://open.spotify.com/album/6flW5TSFgPg4ffDtzf2SxR) | 3:07 |
 | 315 | [Girls Night Out](https://open.spotify.com/track/3QVPm887eEzTxr7kZWD3Hd) | [LAWSON](https://open.spotify.com/artist/4pMJdsAzstHSaoZnTgvSsV) | [God Don't Call Twice.\. Vol 1](https://open.spotify.com/album/39hIUtvfwljVcsro6s00Kx) | 2:51 |
 | 316 | [Prescription Drugs](https://open.spotify.com/track/4eG9Tp5czw2Iw2HhNyA6AY) | [MazziOmerta](https://open.spotify.com/artist/7FpZCuK4UTz5VlOc79pkE1) | [Pain 2 Profit](https://open.spotify.com/album/07lZNxBwEKY6Aj9XLDK3i9) | 2:49 |
@@ -330,4 +330,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFA0CfcznYLLB.md) - [plain]
 | 320 | [City Girls](https://open.spotify.com/track/3eGXiQ0xwjzu5B4bdxE14e) | [Todd Beasley](https://open.spotify.com/artist/4udSYVL9DLYtvOHnNYNN5R) | [City Girls](https://open.spotify.com/album/0zb9WXHVd14zSKmDjZwcmi) | 3:29 |
 | 321 | [Intro](https://open.spotify.com/track/0KOQyCvzxbEiiORyTOx1Hn) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 0:22 |
 
-Snapshot ID: `Ack0dAAAAACs+F6T5H/sVlW5OqZlauwb`
+Snapshot ID: `Ack2GAAAAAA0QZ8N3F2BaM9XRKJKLhRh`
