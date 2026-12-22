@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUQru3jd69v5.md) - [plain]
 
 > LUCIA in cover della playlist con il futuro del rap italiano 📈
 
-[Spotify](https://open.spotify.com/user/spotify) - 228,110 likes - 78 songs - 3 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 228,096 likes - 78 songs - 3 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -87,4 +87,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUQru3jd69v5.md) - [plain]
 | 77 | [UNPLAYABLE](https://open.spotify.com/track/3DXsHePY5OToh8mzLAOj0X) | [foocus](https://open.spotify.com/artist/1XYpSPrrhDCaqMWhRBOuk8) | [UNPLAYABLE](https://open.spotify.com/album/68XPRdAs72tWPBXXjvJb4z) | 2:37 |
 | 78 | [PANAMA \(feat\. Kay Carter, JeFlako\)](https://open.spotify.com/track/4oymubzfMHgrG0pIRnnMvw) | [TY1](https://open.spotify.com/artist/2DWRgncNMnTfwDiKSI0VoP), [Kay Carter](https://open.spotify.com/artist/2BNwQheYZuwzWMDTzLz8Qn), [JeFlako](https://open.spotify.com/artist/0NhX00coFrax6WepHWrbt9) | [JUNKIE MUSIK](https://open.spotify.com/album/0LAqmRqZ6qLcI21wWcGE5l) | 2:32 |
 
-Snapshot ID: `AAAAAEZjQJbmmRfjlJX1tG9qek7uqwbd`
+Snapshot ID: `AAAAALtBaICo4JjBAyqF/7edqTCLMa3X`

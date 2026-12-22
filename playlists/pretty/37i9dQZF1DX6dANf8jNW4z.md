@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6dANf8jNW4z.md) - [plain]
 | 74 | [Amigos](https://open.spotify.com/track/1csIB6Nb9dV5a0OXVMaGtV) | [lola eme](https://open.spotify.com/artist/0qqMozry1YMpKz8fVgozBe) | [Amigos](https://open.spotify.com/album/29FFknuLvkha8ac7UtiGK1) | 2:51 |
 | 75 | [no tot va de tu](https://open.spotify.com/track/6TFkVwcilCITkuO9I67CnN) | [Tura Sala](https://open.spotify.com/artist/6ToRxr9Rri0tJpgKO2a3Kc) | [Pilot \(o\) Automàtic \(o\)](https://open.spotify.com/album/4CZ4fSX2PbBKWFdyUJMFtY) | 3:22 |
 
-Snapshot ID: `AAAAAHuxRjIsDlrtNIR2BYsuV6mFoTtD`
+Snapshot ID: `AAAAAEMI4abUCskjAZZUAz+R2PQH/vTe`

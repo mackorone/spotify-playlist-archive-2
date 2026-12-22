@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Sube el volumen y disfruta del pop m\u00e1s fresh! AQROSS & Pablito Pesadilla en portada \u2728",
-  "num_followers": 96917,
+  "num_followers": 96916,
   "original_name": "Oye Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANxvdbIc6PHRx6tm/RlBZuqMQndV",
+  "snapshot_id": "AAAAALqRWVB1HxRCItrFNBt6tl41sQ7s",
   "tracks": [
     {
       "added_at": "2026-12-18 06:00:18",
@@ -479,6 +479,22 @@
     {
       "added_at": "2026-12-18 06:00:18",
       "album": {
+        "name": "La Espina",
+        "url": "https://open.spotify.com/album/1PxKetu6nc5xn1XtktKOLf"
+      },
+      "artists": [
+        {
+          "name": "Daniela Spalla",
+          "url": "https://open.spotify.com/artist/2VSRhqonKsL7KRAIk8SMmt"
+        }
+      ],
+      "duration_ms": 206662,
+      "name": "La Espina",
+      "url": "https://open.spotify.com/track/0707sTVDEe4EjiNOlz9gO4"
+    },
+    {
+      "added_at": "2026-12-18 06:00:18",
+      "album": {
         "name": "Soy Luna: Volver a rodar (Banda Sonora Original)",
         "url": "https://open.spotify.com/album/6glYGr5mPdY0m1vt9mzNuO"
       },
@@ -507,22 +523,6 @@
       "duration_ms": 165500,
       "name": "Jet",
       "url": "https://open.spotify.com/track/48k8Aqk90ytRKbhaRCPcc5"
-    },
-    {
-      "added_at": "2026-12-18 06:00:18",
-      "album": {
-        "name": "La Espina",
-        "url": "https://open.spotify.com/album/1PxKetu6nc5xn1XtktKOLf"
-      },
-      "artists": [
-        {
-          "name": "Daniela Spalla",
-          "url": "https://open.spotify.com/artist/2VSRhqonKsL7KRAIk8SMmt"
-        }
-      ],
-      "duration_ms": 206662,
-      "name": "La Espina",
-      "url": "https://open.spotify.com/track/0707sTVDEe4EjiNOlz9gO4"
     },
     {
       "added_at": "2026-12-18 06:00:18",
@@ -583,22 +583,6 @@
     {
       "added_at": "2026-12-18 06:00:18",
       "album": {
-        "name": "Luna",
-        "url": "https://open.spotify.com/album/4NSnbADexvBDh4shBebFh2"
-      },
-      "artists": [
-        {
-          "name": "DAAZ",
-          "url": "https://open.spotify.com/artist/3EmNguRllf32GJRqIKnD0C"
-        }
-      ],
-      "duration_ms": 172765,
-      "name": "Luna",
-      "url": "https://open.spotify.com/track/5cgeK14YrMX2ftrxhsvbp1"
-    },
-    {
-      "added_at": "2026-12-18 06:00:18",
-      "album": {
         "name": "Lejos de la Ciudad (Con Los \u00c1ngeles Azules)",
         "url": "https://open.spotify.com/album/2UW6dBX7GAFrN2dnr0KWAX"
       },
@@ -635,6 +619,22 @@
       "duration_ms": 187900,
       "name": "Foto",
       "url": "https://open.spotify.com/track/6ZQsGCCmLN7mMdxvuDkVg4"
+    },
+    {
+      "added_at": "2026-12-18 06:00:18",
+      "album": {
+        "name": "Luna",
+        "url": "https://open.spotify.com/album/4NSnbADexvBDh4shBebFh2"
+      },
+      "artists": [
+        {
+          "name": "DAAZ",
+          "url": "https://open.spotify.com/artist/3EmNguRllf32GJRqIKnD0C"
+        }
+      ],
+      "duration_ms": 172765,
+      "name": "Luna",
+      "url": "https://open.spotify.com/track/5cgeK14YrMX2ftrxhsvbp1"
     },
     {
       "added_at": "2026-12-18 06:00:18",
@@ -727,22 +727,6 @@
     {
       "added_at": "2026-12-18 06:00:18",
       "album": {
-        "name": "superpoder",
-        "url": "https://open.spotify.com/album/6s3I8KSBKb6xUoD1iXPUVT"
-      },
-      "artists": [
-        {
-          "name": "Lasso",
-          "url": "https://open.spotify.com/artist/3SCOuAxngTC1yGjKMcIPEd"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "superpoder",
-      "url": "https://open.spotify.com/track/10SXiR9AtTFANGX45NJeSL"
-    },
-    {
-      "added_at": "2026-12-18 06:00:18",
-      "album": {
         "name": "Tu Falta De Querer",
         "url": "https://open.spotify.com/album/1LmPvZc8SPVeQRyiOcOdxW"
       },
@@ -755,6 +739,22 @@
       "duration_ms": 193684,
       "name": "Tu Falta De Querer",
       "url": "https://open.spotify.com/track/6AKvMFodvPaTWlbLExloiO"
+    },
+    {
+      "added_at": "2026-12-18 06:00:18",
+      "album": {
+        "name": "superpoder",
+        "url": "https://open.spotify.com/album/6s3I8KSBKb6xUoD1iXPUVT"
+      },
+      "artists": [
+        {
+          "name": "Lasso",
+          "url": "https://open.spotify.com/artist/3SCOuAxngTC1yGjKMcIPEd"
+        }
+      ],
+      "duration_ms": 190000,
+      "name": "superpoder",
+      "url": "https://open.spotify.com/track/10SXiR9AtTFANGX45NJeSL"
     },
     {
       "added_at": "2026-12-18 06:00:18",
@@ -899,26 +899,6 @@
     {
       "added_at": "2026-12-18 06:00:18",
       "album": {
-        "name": "La Pista",
-        "url": "https://open.spotify.com/album/0vXg9Gnv5HPXLAKBF9ajil"
-      },
-      "artists": [
-        {
-          "name": "Juliana",
-          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
-        },
-        {
-          "name": "LAGOS",
-          "url": "https://open.spotify.com/artist/7uQ1D2NNHs5cUL3CLKRbia"
-        }
-      ],
-      "duration_ms": 170454,
-      "name": "Manhattan",
-      "url": "https://open.spotify.com/track/4JR4YPpC6Zcxf1bVy43mPD"
-    },
-    {
-      "added_at": "2026-12-18 06:00:18",
-      "album": {
         "name": "ME GUSTAS",
         "url": "https://open.spotify.com/album/5jIg0e9fNST7OiNBs51F4F"
       },
@@ -935,6 +915,26 @@
       "duration_ms": 149175,
       "name": "ME GUSTAS",
       "url": "https://open.spotify.com/track/2TGLbRnoKlVEgxVjurrKdU"
+    },
+    {
+      "added_at": "2026-12-18 06:00:18",
+      "album": {
+        "name": "La Pista",
+        "url": "https://open.spotify.com/album/0vXg9Gnv5HPXLAKBF9ajil"
+      },
+      "artists": [
+        {
+          "name": "Juliana",
+          "url": "https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY"
+        },
+        {
+          "name": "LAGOS",
+          "url": "https://open.spotify.com/artist/7uQ1D2NNHs5cUL3CLKRbia"
+        }
+      ],
+      "duration_ms": 170454,
+      "name": "Manhattan",
+      "url": "https://open.spotify.com/track/4JR4YPpC6Zcxf1bVy43mPD"
     },
     {
       "added_at": "2026-12-18 06:00:18",
@@ -1167,18 +1167,18 @@
     {
       "added_at": "2026-12-18 06:00:18",
       "album": {
-        "name": "Mil A\u00f1os Luz",
-        "url": "https://open.spotify.com/album/6uir6VliMqpzFyufG3XAPo"
+        "name": "Te Quise Olvidar",
+        "url": "https://open.spotify.com/album/09SDAIQkIyKpiu6Xxhz15Z"
       },
       "artists": [
         {
-          "name": "Matisse",
-          "url": "https://open.spotify.com/artist/77aLk6J8ofnVxa1eXK9jiU"
+          "name": "Carlos Baute",
+          "url": "https://open.spotify.com/artist/3smfreCkyJt7bShaTYpG77"
         }
       ],
-      "duration_ms": 252060,
-      "name": "Mil A\u00f1os Luz",
-      "url": "https://open.spotify.com/track/5BkQhPFhDit08E2j3wl62Z"
+      "duration_ms": 180579,
+      "name": "Te Quise Olvidar",
+      "url": "https://open.spotify.com/track/3NbPrMf270QCOadEcrQCeJ"
     },
     {
       "added_at": "2026-12-18 06:00:18",
@@ -1207,6 +1207,22 @@
     {
       "added_at": "2026-12-18 06:00:18",
       "album": {
+        "name": "Mil A\u00f1os Luz",
+        "url": "https://open.spotify.com/album/6uir6VliMqpzFyufG3XAPo"
+      },
+      "artists": [
+        {
+          "name": "Matisse",
+          "url": "https://open.spotify.com/artist/77aLk6J8ofnVxa1eXK9jiU"
+        }
+      ],
+      "duration_ms": 252060,
+      "name": "Mil A\u00f1os Luz",
+      "url": "https://open.spotify.com/track/5BkQhPFhDit08E2j3wl62Z"
+    },
+    {
+      "added_at": "2026-12-18 06:00:18",
+      "album": {
         "name": "Te Quise Olvidar",
         "url": "https://open.spotify.com/album/0tVto7ebEG3SiaBEi5aacZ"
       },
@@ -1223,18 +1239,18 @@
     {
       "added_at": "2026-12-18 06:00:18",
       "album": {
-        "name": "Te Quise Olvidar",
-        "url": "https://open.spotify.com/album/09SDAIQkIyKpiu6Xxhz15Z"
+        "name": "Buena Suerte",
+        "url": "https://open.spotify.com/album/6dwuC30rOqzj7dIIZpMENi"
       },
       "artists": [
         {
-          "name": "Carlos Baute",
-          "url": "https://open.spotify.com/artist/3smfreCkyJt7bShaTYpG77"
+          "name": "ALMAS",
+          "url": "https://open.spotify.com/artist/4CB2DwqLVhw2YENG9hyjGC"
         }
       ],
-      "duration_ms": 180579,
-      "name": "Te Quise Olvidar",
-      "url": "https://open.spotify.com/track/3NbPrMf270QCOadEcrQCeJ"
+      "duration_ms": 163676,
+      "name": "Buena Suerte",
+      "url": "https://open.spotify.com/track/5mFhtA76jRmMgruoKlkQkv"
     },
     {
       "added_at": "2026-12-18 06:00:18",
@@ -1251,26 +1267,6 @@
       "duration_ms": 280733,
       "name": "Mismo Equipo",
       "url": "https://open.spotify.com/track/6mhPIHBGJC5Np4iVpN4qfD"
-    },
-    {
-      "added_at": "2026-12-18 06:00:18",
-      "album": {
-        "name": "Bella Nostalgia",
-        "url": "https://open.spotify.com/album/4FsRaHd01kqakhGWZ0zygK"
-      },
-      "artists": [
-        {
-          "name": "Matisse",
-          "url": "https://open.spotify.com/artist/77aLk6J8ofnVxa1eXK9jiU"
-        },
-        {
-          "name": "Pedro Cap\u00f3",
-          "url": "https://open.spotify.com/artist/4QVBYiagIaa6ZGSPMbybpy"
-        }
-      ],
-      "duration_ms": 210181,
-      "name": "Mantra",
-      "url": "https://open.spotify.com/track/4NoDlGcDYyRuAWdZPR9COL"
     }
   ],
   "unique_name": "Oye Pop",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbnrdlr0pB7Y.md) - [plain]
 
 > Piezas acústicas que te ayudarán a enfocarte.
 
-[Spotify](https://open.spotify.com/user/spotify) - 43,191 likes - 89 songs - 4 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 43,192 likes - 89 songs - 4 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -98,4 +98,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbnrdlr0pB7Y.md) - [plain]
 | 88 | [Para Cuando Regreses](https://open.spotify.com/track/13JDYHDfbUFLPY21iar4QL) | [Los Tres Mariquitas](https://open.spotify.com/artist/1RpMXfKJ5wgJufPr4TPcQf) | [Para Cuando Regreses](https://open.spotify.com/album/5sZFIfqMD3QHiEudxMV7Aw) | 2:20 |
 | 89 | [Andando A Tu Lado](https://open.spotify.com/track/32CK4JLguMsOoTD4zXjrPm) | [Las Perlas Negras](https://open.spotify.com/artist/26U6qpVYdrQQNMUPyblVPp) | [Andando A Tu Lado](https://open.spotify.com/album/6zHcw5fNDePnJnYZWE1Fpm) | 3:11 |
 
-Snapshot ID: `AAAAAD3FtBQ9wmS6xdTPBCbl2BO267A3`
+Snapshot ID: `AAAAACykBrm6dvanx5aIL8xvdQsSsF9E`

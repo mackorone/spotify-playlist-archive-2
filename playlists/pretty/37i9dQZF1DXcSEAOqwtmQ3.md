@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcSEAOqwtmQ3.md) - [plain]
 
 > The songs soundtracking the best years
 
-[Spotify](https://open.spotify.com/user/spotify) - 89,637 likes - 50 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 89,710 likes - 50 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Mad Over You](https://open.spotify.com/track/1jloWdvMh9nwHUu3mag8CL) | [Runtown](https://open.spotify.com/artist/6mMtnxEQkYoY5FfJIQ9Rhb) | [Mad Over You](https://open.spotify.com/album/1BeDVLt8DTIIN3jSLK5V78) | 3:36 |
-| 2 | [Iskaba](https://open.spotify.com/track/1GuLgNKd4lrI1vugkxMCAX) | [Wande Coal](https://open.spotify.com/artist/1fYVmAFB7sC7eDoF3mJXla), [DJ Tunez](https://open.spotify.com/artist/64oW4P0vsDhlorOxZKQi6a) | [Iskaba](https://open.spotify.com/album/0Xv3hpglXQQXDw1927aJvu) | 3:44 |
-| 3 | [Drogba \(Joanna\)](https://open.spotify.com/track/55Onv3xbnjms6xPzPOrJo1) | [Afro B](https://open.spotify.com/artist/7oMRcCu0OYSCtCyS3P37iC) | [Afrowave 2](https://open.spotify.com/album/6cYoh6lBH4p6wbK4lP2x0R) | 3:19 |
+| 2 | [Drogba \(Joanna\)](https://open.spotify.com/track/55Onv3xbnjms6xPzPOrJo1) | [Afro B](https://open.spotify.com/artist/7oMRcCu0OYSCtCyS3P37iC) | [Afrowave 2](https://open.spotify.com/album/6cYoh6lBH4p6wbK4lP2x0R) | 3:19 |
+| 3 | [Iskaba](https://open.spotify.com/track/1GuLgNKd4lrI1vugkxMCAX) | [Wande Coal](https://open.spotify.com/artist/1fYVmAFB7sC7eDoF3mJXla), [DJ Tunez](https://open.spotify.com/artist/64oW4P0vsDhlorOxZKQi6a) | [Iskaba](https://open.spotify.com/album/0Xv3hpglXQQXDw1927aJvu) | 3:44 |
 | 4 | [Energy \(Stay Far Away\)](https://open.spotify.com/track/11RIJRbBfyLlJut96itSFd) | [Skepta](https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN), [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp) | [Energy \(Stay Far Away\)](https://open.spotify.com/album/6c2FMAZeFKi8pui6dlZqXB) | 3:19 |
 | 5 | [Kupe Dance](https://open.spotify.com/track/58s4zxPmTrkY4qVjn8OcJm) | [A\-Star](https://open.spotify.com/artist/1fPa3fXJDNiSCfF9U8uvaT) | [Kupe Dance](https://open.spotify.com/album/5xQhoOov9NYBWMIZAO6nVW) | 3:04 |
 | 6 | [For Life](https://open.spotify.com/track/2RCf3uUVix6XzRU0Z8quJs) | [Runtown](https://open.spotify.com/artist/6mMtnxEQkYoY5FfJIQ9Rhb) | [For Life](https://open.spotify.com/album/5ZtEBap6LPZNOookZvvFbJ) | 3:49 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcSEAOqwtmQ3.md) - [plain]
 | 49 | [Soft Work](https://open.spotify.com/track/4V4iOjpWebbWHS5eycyeTn) | [Falz](https://open.spotify.com/artist/2s187JqHC9kipPLBLWXubl) | [Stories That Touch](https://open.spotify.com/album/5V4Mel3NQSGXJkBtAUzZUe) | 3:25 |
 | 50 | [Issa Goal](https://open.spotify.com/track/6PeDYFqR0COrg3IeHajh4F) | [Naira Marley](https://open.spotify.com/artist/5DfaMudUwkoz6TAPYifqkJ), [Lil Kesh](https://open.spotify.com/artist/38XiDu0kK3Z5jdHUDqBzNT), [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr) | [Issa Goal](https://open.spotify.com/album/5KBQm2cd0OVCCkOc23wQ4E) | 3:36 |
 
-Snapshot ID: `AAAAADMugBD4AbAaQavIYu9aF8WMggtx`
+Snapshot ID: `AAAAALDWGLp8I/3TIX9F69tii03ww0US`

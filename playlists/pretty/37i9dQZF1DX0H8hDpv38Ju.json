@@ -1,12 +1,12 @@
 {
   "description": "Get down and jam out to these throwback '80s R&B and soul tunes!",
-  "num_followers": 876807,
+  "num_followers": 876840,
   "original_name": "\u201980s Jam Session",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACf7CqKFgLCvNe/lZdfNl4AgP2vh",
+  "snapshot_id": "AAAAAL2Kk7xFHRO3prqlVJle5S5pXxJ5",
   "tracks": [
     {
       "added_at": "2021-04-01 19:37:56",
@@ -223,22 +223,6 @@
     {
       "added_at": "2021-04-01 19:37:56",
       "album": {
-        "name": "I Feel for You",
-        "url": "https://open.spotify.com/album/08yanJqA75TPyDowCXvvPU"
-      },
-      "artists": [
-        {
-          "name": "Chaka Khan",
-          "url": "https://open.spotify.com/artist/6mQfAAqZGBzIfrmlZCeaYT"
-        }
-      ],
-      "duration_ms": 343400,
-      "name": "I Feel for You",
-      "url": "https://open.spotify.com/track/5yR9u8QiOt8hJaddv32oo7"
-    },
-    {
-      "added_at": "2021-04-01 19:37:56",
-      "album": {
         "name": "The Gap Band IV",
         "url": "https://open.spotify.com/album/3pJ0uie1bu662cOCCu5cfG"
       },
@@ -251,6 +235,22 @@
       "duration_ms": 312906,
       "name": "You Dropped A Bomb On Me",
       "url": "https://open.spotify.com/track/1VKPiQJnV15flF5B3zeocD"
+    },
+    {
+      "added_at": "2021-04-01 19:37:56",
+      "album": {
+        "name": "I Feel for You",
+        "url": "https://open.spotify.com/album/08yanJqA75TPyDowCXvvPU"
+      },
+      "artists": [
+        {
+          "name": "Chaka Khan",
+          "url": "https://open.spotify.com/artist/6mQfAAqZGBzIfrmlZCeaYT"
+        }
+      ],
+      "duration_ms": 343400,
+      "name": "I Feel for You",
+      "url": "https://open.spotify.com/track/5yR9u8QiOt8hJaddv32oo7"
     },
     {
       "added_at": "2021-07-01 19:39:13",
@@ -403,22 +403,6 @@
     {
       "added_at": "2021-04-01 19:37:56",
       "album": {
-        "name": "Ice Cream Castle",
-        "url": "https://open.spotify.com/album/6U9fEF6ZUIDM8M03JNB9I4"
-      },
-      "artists": [
-        {
-          "name": "The Time",
-          "url": "https://open.spotify.com/artist/1EgGVV9cmmlLEsFlunjmvv"
-        }
-      ],
-      "duration_ms": 333360,
-      "name": "Jungle Love",
-      "url": "https://open.spotify.com/track/0QUpBXTOdB4JJyTGFN6dH1"
-    },
-    {
-      "added_at": "2021-04-01 19:37:56",
-      "album": {
         "name": "Love Come Down: The Best of Evelyn \"Champagne\" King",
         "url": "https://open.spotify.com/album/3o75BuQvN7lw4nzrAd8MPz"
       },
@@ -431,6 +415,22 @@
       "duration_ms": 364946,
       "name": "Love Come Down",
       "url": "https://open.spotify.com/track/0Of5lCNEqh62twRkQIOLuK"
+    },
+    {
+      "added_at": "2021-04-01 19:37:56",
+      "album": {
+        "name": "Ice Cream Castle",
+        "url": "https://open.spotify.com/album/6U9fEF6ZUIDM8M03JNB9I4"
+      },
+      "artists": [
+        {
+          "name": "The Time",
+          "url": "https://open.spotify.com/artist/1EgGVV9cmmlLEsFlunjmvv"
+        }
+      ],
+      "duration_ms": 333360,
+      "name": "Jungle Love",
+      "url": "https://open.spotify.com/track/0QUpBXTOdB4JJyTGFN6dH1"
     },
     {
       "added_at": "2021-04-01 19:37:56",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1MT1Ubz4wvO.md) - [plain]
 
 > Todas las semanas los nuevos lanzamientos de rock en español 📸 kor!
 
-[Spotify](https://open.spotify.com/user/spotify) - 461,900 likes - 50 songs - 3 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 461,863 likes - 50 songs - 3 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1MT1Ubz4wvO.md) - [plain]
 | 49 | [Mis crímenes](https://open.spotify.com/track/6q3gTtSDe43RDWOIc30LeR) | [Ruïnosa y las Strippers de Rahola](https://open.spotify.com/artist/6JcoLHQLRlm12My6cACmlT) | [Mis crímenes](https://open.spotify.com/album/3UippZsVfwTpsFHljXqkOw) | 4:07 |
 | 50 | [Peaky Flaite](https://open.spotify.com/track/5rJasdNnEFxs1LR5RGsUGG) | [Hermanos Ilabaca](https://open.spotify.com/artist/0PyhxG9e14b5UvwUH0X3Qd) | [PEAKYFLAITE](https://open.spotify.com/album/5o26NC8DWJpsNaSeX2n61S) | 5:35 |
 
-Snapshot ID: `AAAAAHrAmd8aFAC8WSSt5cqcxpPfxTqY`
+Snapshot ID: `AAAAABv9giA5s6/snRlyNr/B9MDpfhHI`

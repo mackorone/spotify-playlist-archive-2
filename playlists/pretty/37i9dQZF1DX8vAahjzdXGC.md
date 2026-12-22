@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 
 > Rilisan baru pekan ini dari Last Child, Rex Orange County, Melly Goeslaw, Arash Buana, Keshya Valerie, Stray Kids, dan masih banyak lagi dari dalam dan mancanegara.
 
-[Spotify](https://open.spotify.com/user/spotify) - 255,223 likes - 78 songs - 4 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 255,209 likes - 78 songs - 4 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -87,4 +87,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 | 77 | [Relung Hangat Lara](https://open.spotify.com/track/1Q4xq8s8841rPPnTooplFK) | [Rafli Pradanto](https://open.spotify.com/artist/0izdWpzfkXzgI7IZqpj1xX) | [Relung Hangat Lara](https://open.spotify.com/album/75d12LrXYbRZaIoBl0obra) | 4:38 |
 | 78 | [Six Weeks](https://open.spotify.com/track/5cQ0RaUU2aluQ8jBFt2s4t) | [The Grogans](https://open.spotify.com/artist/3LiQA7CeDBEpoWI0TNBJgv) | [Six Weeks](https://open.spotify.com/album/1KUmTEO76V5rU11kFoQshN) | 2:32 |
 
-Snapshot ID: `AAAAAIfsshZ9PWHvzA44iwJO2vDksUWQ`
+Snapshot ID: `AAAAAJA3DotFU+hjXNAp9BghtlYSq8d8`

@@ -4,7 +4,7 @@
 
 > 50 Hits in einer Playlist! Cover: Chapo102
 
-452 songs - 21 hr 37 min
+453 songs - 21 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -16,7 +16,8 @@
 | [25grad](https://open.spotify.com/track/5UCcH62PMCio1kiV14zcEU) | [01099](https://open.spotify.com/artist/3Z3aTg9PwJ37e8xeO0aUC9), [Gustav](https://open.spotify.com/artist/2WmxTCUVOyGsqn4GA7VxuC), [Kasi](https://open.spotify.com/artist/49jnuRVkvqT093caXQnJBw), [antonius](https://open.spotify.com/artist/5w3u2cHM1H7URZVsLiCxqi) | [25grad](https://open.spotify.com/album/5wWy3JKVtp8E70RHHWtjjc) | 1:50 | 2025-05-13 | 2025-06-11 |
 | [3 Uhr Nachts](https://open.spotify.com/track/3UYxIENAasKz3LVwOnTeLX) | [Nina Chuba](https://open.spotify.com/artist/2kS9NyuATpYwjeB93h24H5) | [3 Uhr Nachts](https://open.spotify.com/album/7jNfteIpvg0fWLB3HVJu2a) | 2:11 | 2025-09-05 | 2026-02-18 |
 | [30 mal am Tag](https://open.spotify.com/track/7qDxU1TuxrCBTWs0FrRQj8) | [Aymen](https://open.spotify.com/artist/28TqrmNSPiKo5w3WVb3A3N), [SIRA](https://open.spotify.com/artist/2HIP5sNZWkrPgSBWRk8XpA) | [30 mal am Tag](https://open.spotify.com/album/7c5AP8EY2Ra1ufcizYCfVb) | 2:31 | 2025-07-29 | 2025-09-17 |
-| [365](https://open.spotify.com/track/2puYoLAcArVFbFUceFYlYX) | [Sampagne](https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS) | [365](https://open.spotify.com/album/3JCoyTgwaB67uFXXDZKiDD) | 2:05 | 2026-11-17 |  |
+| [365](https://open.spotify.com/track/45AD9GnnvhA74swBx9CGDc) | [Sampagne](https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS) | [365](https://open.spotify.com/album/0idqs9Rip0la26gR9q2ZZb) | 2:05 | 2026-12-21 |  |
+| [365](https://open.spotify.com/track/2puYoLAcArVFbFUceFYlYX) | [Sampagne](https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS) | [365](https://open.spotify.com/album/3JCoyTgwaB67uFXXDZKiDD) | 2:05 | 2026-11-17 | 2026-12-22 |
 | [4X4](https://open.spotify.com/track/6s8WSX1MxNThrot8ThI6fG) | [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY) | [4X4](https://open.spotify.com/album/5HAxzyUfyay8NElNaehsNe) | 3:10 | 2025-01-28 | 2025-02-12 |
 | [A Bar Song \(Tipsy\)](https://open.spotify.com/track/2FQrifJ1N335Ljm3TjTVVf) | [Shaboozey](https://open.spotify.com/artist/3y2cIKLjiOlp1Np37WiUdH) | [A Bar Song \(Tipsy\)](https://open.spotify.com/album/6egBeCLeGITzGSo5VyRjwZ) | 2:51 | 2024-09-10 | 2024-10-09 |
 | [Abenteuerland](https://open.spotify.com/track/189vFQyTAhpSCsI07yjQVq) | [FiNCH](https://open.spotify.com/artist/1ZyqnbV7Brg5LgyS4EZCUD), [SDP](https://open.spotify.com/artist/1EfwyuCzDQpCslZc8C9gkG), [Phil The Beat](https://open.spotify.com/artist/35pKZ36ma78w8aE467fRO9) | [Abenteuerland](https://open.spotify.com/album/3quzSBWWSsSon0G4MZE29v) | 2:59 | 2024-09-10 | 2024-10-09 |

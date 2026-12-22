@@ -1,12 +1,12 @@
 {
   "description": "You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now. \ud83e\udea9\ud83d\udd7a\ud83c\udffd",
-  "num_followers": 242665,
+  "num_followers": 242686,
   "original_name": "Christian Dance",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAK7wpze9v9pRelBd7p3v/isWtyMR",
+  "snapshot_id": "AAAAAOIb/mTm8Cj7zTaNH6T/t9kCCkF5",
   "tracks": [
     {
       "added_at": "2026-12-18 05:00:31",
@@ -847,6 +847,22 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
+        "name": "crown",
+        "url": "https://open.spotify.com/album/25Gl0AEBTyVcLQsTaoQ6rP"
+      },
+      "artists": [
+        {
+          "name": "Sarah Nathali\u00e9",
+          "url": "https://open.spotify.com/artist/1O8Ex2yuddkMknV0uM2oni"
+        }
+      ],
+      "duration_ms": 203500,
+      "name": "crown",
+      "url": "https://open.spotify.com/track/0kMKX9UfFMvZLC9jW6Zt9d"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
         "name": "Your Love Never Fails",
         "url": "https://open.spotify.com/album/3JjSVPr5nvJhIfQj6TF5TY"
       },
@@ -883,18 +899,26 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "crown",
-        "url": "https://open.spotify.com/album/25Gl0AEBTyVcLQsTaoQ6rP"
+        "name": "Worthy",
+        "url": "https://open.spotify.com/album/0mEevGKejWZoxMBfUxCWPA"
       },
       "artists": [
         {
-          "name": "Sarah Nathali\u00e9",
-          "url": "https://open.spotify.com/artist/1O8Ex2yuddkMknV0uM2oni"
+          "name": "Roberto Rosso",
+          "url": "https://open.spotify.com/artist/1j4W3yOBthwGj4wWrGPtfA"
+        },
+        {
+          "name": "Bassanova",
+          "url": "https://open.spotify.com/artist/5kp1x9uVSXexU4UX2EI1vh"
+        },
+        {
+          "name": "CrossXCrown",
+          "url": "https://open.spotify.com/artist/0FMmPk6eTbVJ9olWN7hVaD"
         }
       ],
-      "duration_ms": 203500,
-      "name": "crown",
-      "url": "https://open.spotify.com/track/0kMKX9UfFMvZLC9jW6Zt9d"
+      "duration_ms": 233617,
+      "name": "Worthy",
+      "url": "https://open.spotify.com/track/79jc0351izWDJTdRSBYA3d"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -923,30 +947,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Worthy",
-        "url": "https://open.spotify.com/album/0mEevGKejWZoxMBfUxCWPA"
-      },
-      "artists": [
-        {
-          "name": "Roberto Rosso",
-          "url": "https://open.spotify.com/artist/1j4W3yOBthwGj4wWrGPtfA"
-        },
-        {
-          "name": "Bassanova",
-          "url": "https://open.spotify.com/artist/5kp1x9uVSXexU4UX2EI1vh"
-        },
-        {
-          "name": "CrossXCrown",
-          "url": "https://open.spotify.com/artist/0FMmPk6eTbVJ9olWN7hVaD"
-        }
-      ],
-      "duration_ms": 233617,
-      "name": "Worthy",
-      "url": "https://open.spotify.com/track/79jc0351izWDJTdRSBYA3d"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "Perfect Duet",
         "url": "https://open.spotify.com/album/64AXj367n2UZH9EnM6UrFZ"
       },
@@ -963,22 +963,6 @@
       "duration_ms": 219418,
       "name": "Perfect Duet",
       "url": "https://open.spotify.com/track/48nX2Gq9giUd0yVZZZSsga"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
-        "name": "GOD's GOT WIFI",
-        "url": "https://open.spotify.com/album/2YxITqH5L9BukMHWYHipPs"
-      },
-      "artists": [
-        {
-          "name": "Lj the Messenger",
-          "url": "https://open.spotify.com/artist/1wxZ1Mv6pAQbaqh30Nq6hB"
-        }
-      ],
-      "duration_ms": 128360,
-      "name": "camera roll.wav",
-      "url": "https://open.spotify.com/track/1QT2OnickucvSGyQ6SlUas"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1003,22 +987,18 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Praise (Reyer Remix)",
-        "url": "https://open.spotify.com/album/7zXw7h3RkosuphJ9pKO3ov"
+        "name": "GOD's GOT WIFI",
+        "url": "https://open.spotify.com/album/2YxITqH5L9BukMHWYHipPs"
       },
       "artists": [
         {
-          "name": "Reyer",
-          "url": "https://open.spotify.com/artist/54UJV3OPkBfR4V92nsYs1Z"
-        },
-        {
-          "name": "JIMMY ROCK",
-          "url": "https://open.spotify.com/artist/6YN7TGi4ZlsAy38fZVPvkN"
+          "name": "Lj the Messenger",
+          "url": "https://open.spotify.com/artist/1wxZ1Mv6pAQbaqh30Nq6hB"
         }
       ],
-      "duration_ms": 160955,
-      "name": "Praise - Reyer Remix",
-      "url": "https://open.spotify.com/track/6lYmKR5FeAasPAvNuDGhd1"
+      "duration_ms": 128360,
+      "name": "camera roll.wav",
+      "url": "https://open.spotify.com/track/1QT2OnickucvSGyQ6SlUas"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1039,6 +1019,26 @@
       "duration_ms": 211653,
       "name": "everywhere",
       "url": "https://open.spotify.com/track/5jykaHK1zVpmiJV6UGGYMV"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Praise (Reyer Remix)",
+        "url": "https://open.spotify.com/album/7zXw7h3RkosuphJ9pKO3ov"
+      },
+      "artists": [
+        {
+          "name": "Reyer",
+          "url": "https://open.spotify.com/artist/54UJV3OPkBfR4V92nsYs1Z"
+        },
+        {
+          "name": "JIMMY ROCK",
+          "url": "https://open.spotify.com/artist/6YN7TGi4ZlsAy38fZVPvkN"
+        }
+      ],
+      "duration_ms": 160955,
+      "name": "Praise - Reyer Remix",
+      "url": "https://open.spotify.com/track/6lYmKR5FeAasPAvNuDGhd1"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1091,26 +1091,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Clap Your Hands",
-        "url": "https://open.spotify.com/album/3IT3LZi1fS0j7oZfLAb62x"
-      },
-      "artists": [
-        {
-          "name": "Reyer",
-          "url": "https://open.spotify.com/artist/54UJV3OPkBfR4V92nsYs1Z"
-        },
-        {
-          "name": "Retain",
-          "url": "https://open.spotify.com/artist/5SwavZEv1VevR29sNLYTbF"
-        }
-      ],
-      "duration_ms": 131844,
-      "name": "Clap Your Hands",
-      "url": "https://open.spotify.com/track/7LbB5QIhrengXTgW4eE7Hm"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "What Freedom Feels Like",
         "url": "https://open.spotify.com/album/35sAGBJKAd11NRY4QqYUXF"
       },
@@ -1127,6 +1107,26 @@
       "duration_ms": 166911,
       "name": "What Freedom Feels Like",
       "url": "https://open.spotify.com/track/3A1UybUdTZOf0RSRqKBc8I"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Clap Your Hands",
+        "url": "https://open.spotify.com/album/3IT3LZi1fS0j7oZfLAb62x"
+      },
+      "artists": [
+        {
+          "name": "Reyer",
+          "url": "https://open.spotify.com/artist/54UJV3OPkBfR4V92nsYs1Z"
+        },
+        {
+          "name": "Retain",
+          "url": "https://open.spotify.com/artist/5SwavZEv1VevR29sNLYTbF"
+        }
+      ],
+      "duration_ms": 131844,
+      "name": "Clap Your Hands",
+      "url": "https://open.spotify.com/track/7LbB5QIhrengXTgW4eE7Hm"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1303,26 +1303,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Energy (EchoStorms Remix)",
-        "url": "https://open.spotify.com/album/1kRddLhejNCrVFcpci3UsX"
-      },
-      "artists": [
-        {
-          "name": "LZ7",
-          "url": "https://open.spotify.com/artist/0OaQ5i3Ufxi4Vx5mWUNgWW"
-        },
-        {
-          "name": "EchoStorms",
-          "url": "https://open.spotify.com/artist/6buVxxQZC5V3NzSUjFOM8A"
-        }
-      ],
-      "duration_ms": 173333,
-      "name": "Energy - EchoStorms Remix",
-      "url": "https://open.spotify.com/track/6GhjGsYPSglelleu3kIFmt"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "ELIJAH LEVEL EP",
         "url": "https://open.spotify.com/album/42HqbTzC7Rw2L05IBUnJPy"
       },
@@ -1339,6 +1319,26 @@
       "duration_ms": 175238,
       "name": "Elijah Level EDM",
       "url": "https://open.spotify.com/track/4ea0T3YrxaKA7q15n6JrCH"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Energy (EchoStorms Remix)",
+        "url": "https://open.spotify.com/album/1kRddLhejNCrVFcpci3UsX"
+      },
+      "artists": [
+        {
+          "name": "LZ7",
+          "url": "https://open.spotify.com/artist/0OaQ5i3Ufxi4Vx5mWUNgWW"
+        },
+        {
+          "name": "EchoStorms",
+          "url": "https://open.spotify.com/artist/6buVxxQZC5V3NzSUjFOM8A"
+        }
+      ],
+      "duration_ms": 173333,
+      "name": "Energy - EchoStorms Remix",
+      "url": "https://open.spotify.com/track/6GhjGsYPSglelleu3kIFmt"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1459,6 +1459,22 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
+        "name": "Set Me Free",
+        "url": "https://open.spotify.com/album/7IOvT8ETGfgnVZz8Nu2qDX"
+      },
+      "artists": [
+        {
+          "name": "Kislaw",
+          "url": "https://open.spotify.com/artist/3TyDnNCINpwLxJiRbT6uuh"
+        }
+      ],
+      "duration_ms": 182120,
+      "name": "Set Me Free",
+      "url": "https://open.spotify.com/track/4aYgVf36gWXIXuCMANtqVm"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
         "name": "Save Me (Illingworth Remix)",
         "url": "https://open.spotify.com/album/2sQfKLbAINkecLodd0ixrY"
       },
@@ -1499,22 +1515,6 @@
       "duration_ms": 174193,
       "name": "Lifting Me Up",
       "url": "https://open.spotify.com/track/2fMmN8oXhD0IVRXPhOdId2"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
-        "name": "Set Me Free",
-        "url": "https://open.spotify.com/album/7IOvT8ETGfgnVZz8Nu2qDX"
-      },
-      "artists": [
-        {
-          "name": "Kislaw",
-          "url": "https://open.spotify.com/artist/3TyDnNCINpwLxJiRbT6uuh"
-        }
-      ],
-      "duration_ms": 182120,
-      "name": "Set Me Free",
-      "url": "https://open.spotify.com/track/4aYgVf36gWXIXuCMANtqVm"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1643,22 +1643,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Manna (Vitor Maia Remix)",
-        "url": "https://open.spotify.com/album/0ZxexyeUO63s5K36sFLpfT"
-      },
-      "artists": [
-        {
-          "name": "URBAN YOUTH WORSHIP",
-          "url": "https://open.spotify.com/artist/62IHdCijCn8dCCYtMPP17u"
-        }
-      ],
-      "duration_ms": 196000,
-      "name": "Manna - Vitor Maia Remix",
-      "url": "https://open.spotify.com/track/3fuK4Qx3dDzJvDEsWHTOPs"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "Fall on Me (House Remix)",
         "url": "https://open.spotify.com/album/2HQQLzKrlKy0T6Z9VGciS7"
       },
@@ -1679,18 +1663,18 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Seen",
-        "url": "https://open.spotify.com/album/10wcPx1WEMKA7ch9MY1cxn"
+        "name": "Manna (Vitor Maia Remix)",
+        "url": "https://open.spotify.com/album/0ZxexyeUO63s5K36sFLpfT"
       },
       "artists": [
         {
-          "name": "WE ARE ONE",
-          "url": "https://open.spotify.com/artist/3c45wqHSEIsm43MNvb5Ifd"
+          "name": "URBAN YOUTH WORSHIP",
+          "url": "https://open.spotify.com/artist/62IHdCijCn8dCCYtMPP17u"
         }
       ],
-      "duration_ms": 216513,
-      "name": "Seen",
-      "url": "https://open.spotify.com/track/389KvTzmyE1B7lSQfzva9n"
+      "duration_ms": 196000,
+      "name": "Manna - Vitor Maia Remix",
+      "url": "https://open.spotify.com/track/3fuK4Qx3dDzJvDEsWHTOPs"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1711,6 +1695,22 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
+        "name": "Seen",
+        "url": "https://open.spotify.com/album/10wcPx1WEMKA7ch9MY1cxn"
+      },
+      "artists": [
+        {
+          "name": "WE ARE ONE",
+          "url": "https://open.spotify.com/artist/3c45wqHSEIsm43MNvb5Ifd"
+        }
+      ],
+      "duration_ms": 216513,
+      "name": "Seen",
+      "url": "https://open.spotify.com/track/389KvTzmyE1B7lSQfzva9n"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
         "name": "HOLY",
         "url": "https://open.spotify.com/album/4f4tqDPM23OYNrYO0sUBuR"
       },
@@ -1723,26 +1723,6 @@
       "duration_ms": 181671,
       "name": "HOLY",
       "url": "https://open.spotify.com/track/5h4hjkImb5c9ewpOiZIkU6"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
-        "name": "Medicine",
-        "url": "https://open.spotify.com/album/1N1WyvdhOBKsKgqwPGBMRk"
-      },
-      "artists": [
-        {
-          "name": "Civilized Creature",
-          "url": "https://open.spotify.com/artist/3EVrJVoKTnzDkXhjtHC907"
-        },
-        {
-          "name": "Christian Singleton",
-          "url": "https://open.spotify.com/artist/5KGTTFuyg5XfMMep5hTokE"
-        }
-      ],
-      "duration_ms": 178764,
-      "name": "Medicine",
-      "url": "https://open.spotify.com/track/55kS26xTTdBhQyMVbIlOHW"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1763,6 +1743,26 @@
       "duration_ms": 174720,
       "name": "Better Off (Ok Evan Remix)",
       "url": "https://open.spotify.com/track/1ybhxQzinBAIKAVKMeLDUG"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Medicine",
+        "url": "https://open.spotify.com/album/1N1WyvdhOBKsKgqwPGBMRk"
+      },
+      "artists": [
+        {
+          "name": "Civilized Creature",
+          "url": "https://open.spotify.com/artist/3EVrJVoKTnzDkXhjtHC907"
+        },
+        {
+          "name": "Christian Singleton",
+          "url": "https://open.spotify.com/artist/5KGTTFuyg5XfMMep5hTokE"
+        }
+      ],
+      "duration_ms": 178764,
+      "name": "Medicine",
+      "url": "https://open.spotify.com/track/55kS26xTTdBhQyMVbIlOHW"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1835,22 +1835,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Miracles (Church Mix)",
-        "url": "https://open.spotify.com/album/6jwPGICefQUEFkJ9FdbrWT"
-      },
-      "artists": [
-        {
-          "name": "CeCe Rogers",
-          "url": "https://open.spotify.com/artist/2hNpOiBBvdArEJy7ACY4O1"
-        }
-      ],
-      "duration_ms": 334439,
-      "name": "Miracles - Church Mix",
-      "url": "https://open.spotify.com/track/5XROQQHpGmUBhTlvBxoWdE"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "Floating (okay.benny Remix)",
         "url": "https://open.spotify.com/album/2QZFMjox9FivLNCWd2UNPU"
       },
@@ -1891,6 +1875,22 @@
       "duration_ms": 171467,
       "name": "Praise",
       "url": "https://open.spotify.com/track/6RUgbYZv69Kd28d5UO76pK"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Miracles (Church Mix)",
+        "url": "https://open.spotify.com/album/6jwPGICefQUEFkJ9FdbrWT"
+      },
+      "artists": [
+        {
+          "name": "CeCe Rogers",
+          "url": "https://open.spotify.com/artist/2hNpOiBBvdArEJy7ACY4O1"
+        }
+      ],
+      "duration_ms": 334439,
+      "name": "Miracles - Church Mix",
+      "url": "https://open.spotify.com/track/5XROQQHpGmUBhTlvBxoWdE"
     },
     {
       "added_at": "2026-12-18 05:00:31",

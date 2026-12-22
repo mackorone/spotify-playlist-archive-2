@@ -2717,6 +2717,36 @@
     },
     {
       "album": {
+        "name": "Celebrate Christmas (with Me)",
+        "url": "https://open.spotify.com/album/755nZWs7IqlBO9DMohnaH6"
+      },
+      "artists": [
+        {
+          "name": "Joe Iconis & Family",
+          "url": "https://open.spotify.com/artist/2NgfjL4pYrw1ILdHeSjPI5"
+        },
+        {
+          "name": "Matt Hinkley",
+          "url": "https://open.spotify.com/artist/4qKwrNwuEvyctGvoADenEb"
+        },
+        {
+          "name": "Jason SweetTooth Williams",
+          "url": "https://open.spotify.com/artist/5299P8HYL84YY1360YVLTE"
+        },
+        {
+          "name": "Lance Rubin",
+          "url": "https://open.spotify.com/artist/7HugDOw5T73bT0dvygXvy4"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184021,
+      "name": "Celebrate Christmas (with Me)",
+      "url": "https://open.spotify.com/track/2sjjTOOzDsWJ92pzP42NUH"
+    },
+    {
+      "album": {
         "name": "Celebrate Me Home",
         "url": "https://open.spotify.com/album/4Zt3jkBQHa5gMiZL95xbaB"
       },

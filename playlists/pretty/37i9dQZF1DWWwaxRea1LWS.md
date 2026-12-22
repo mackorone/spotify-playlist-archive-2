@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWwaxRea1LWS.md) - [plain]
 
 > \#SpotifyTBT is gearing up for the Holidays with these 00s seasonal favorites\. Cover: Destiny's Child
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,250,624 likes - 40 songs - 2 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,250,547 likes - 40 songs - 2 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWwaxRea1LWS.md) - [plain]
 | 39 | [Green Christmas](https://open.spotify.com/track/0xtyIr5esM9HOx172N035o) | [Barenaked Ladies](https://open.spotify.com/artist/0dEvJpkqhrcn64d3oI8v79) | [Barenaked For The Holidays](https://open.spotify.com/album/6IRBJEl3iDCSTwATVsQfzX) | 2:34 |
 | 40 | [Angels We Have Heard on High](https://open.spotify.com/track/4V5xv7JZ1wwYgmnZC4oMQD) | [Sixpence None The Richer](https://open.spotify.com/artist/0lJlKQvuM2Sd9DPPyUXcHg) | [The Dawn of Grace](https://open.spotify.com/album/0CbSQU8yGOmjhhSaIYssQk) | 4:15 |
 
-Snapshot ID: `AAAAAMrBfHIJMwRS7KLBcfQOIgRkHrub`
+Snapshot ID: `AAAAANBen5YHXOL9AxCCa8dmTBfdzjIP`

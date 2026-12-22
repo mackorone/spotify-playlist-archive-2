@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 
 > The best new electronic music\. Cover: KAS:ST
 
-[Spotify](https://open.spotify.com/user/spotify) - 763,014 likes - 89 songs - 6 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 763,073 likes - 89 songs - 6 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -98,4 +98,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 | 88 | [No Rush](https://open.spotify.com/track/0Al4f6tAzshRkxgRw2vkSC) | [Matthias Meyer](https://open.spotify.com/artist/6bWakzaLHaNewLTdhJHPQb), [Ece Ekren](https://open.spotify.com/artist/5JHUwpqLokH0pcvBIkh819) | [No Rush](https://open.spotify.com/album/5hvp0PjCgL8hv1Gioer78c) | 5:48 |
 | 89 | [Trancer \- 2026 Remaster](https://open.spotify.com/track/3dndeeod2usZLPLPUj69wO) | [Four Tet](https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh) | [Ringer LP](https://open.spotify.com/album/0v1lxTxsUvONYVB0ZMer4m) | 4:53 |
 
-Snapshot ID: `AAAAAG5JmAaYVInBwi/EyqRs8YuhmpSz`
+Snapshot ID: `AAAAAJ5rWIzR7znxIRiHNlowUHLAgRop`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lrV3kHM4eB.md) - [plain]
 
 > Heroes assemble\. Ignite the Battle\. The official music from Marvel Rivals.
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,205 likes - 52 songs - 1 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,228 likes - 52 songs - 1 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -61,4 +61,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lrV3kHM4eB.md) - [plain]
 | 51 | [Voyage to Astonish](https://open.spotify.com/track/4aOx4Ni4amtBdJWGvAeWnI) | [NetEase Sound Team](https://open.spotify.com/artist/6FxQ5MhYy66HAdhDmhSv3m) | [MARVEL Rivals: Galactic Tunes Vol\. 2 \(Original Video Game Soundtrack\)](https://open.spotify.com/album/5NbExStJilMIhbL3gfiE7M) | 1:08 |
 | 52 | [The Crossroads of the World](https://open.spotify.com/track/7yaup3iNTF2XLWTf4NZGPk) | [NetEase Sound Team](https://open.spotify.com/artist/6FxQ5MhYy66HAdhDmhSv3m) | [MARVEL Rivals: Galactic Tunes Vol\. 2 \(Original Video Game Soundtrack\)](https://open.spotify.com/album/5NbExStJilMIhbL3gfiE7M) | 1:10 |
 
-Snapshot ID: `AAAAAHZZW8G6r973qQLiSl7Uj26qMaDa`
+Snapshot ID: `AAAAACIJAxw2c+cNDzwFhbcmzLPvYpgZ`

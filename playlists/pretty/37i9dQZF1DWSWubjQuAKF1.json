@@ -1,12 +1,12 @@
 {
   "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Julia Rocka",
-  "num_followers": 26915,
+  "num_followers": 26914,
   "original_name": "up next",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKTh5wuMe68gpTBFk21EufU5S4Cv",
+  "snapshot_id": "AAAAABuc2lm36iVuhTUb3mlltXAFohdA",
   "tracks": [
     {
       "added_at": "2026-12-17 23:01:30",
@@ -259,18 +259,22 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "liminal?",
-        "url": "https://open.spotify.com/album/19sZSR3N2gmjYAvYC0i04O"
+        "name": "Ksi\u0119ga \u017bywio\u0142\u00f3w",
+        "url": "https://open.spotify.com/album/4S1xRdbttN4GYwgJSfEhD2"
       },
       "artists": [
         {
-          "name": "bartek turski",
-          "url": "https://open.spotify.com/artist/5HArWtrcYhpxplTtZ848wR"
+          "name": "Wiktoria Kida",
+          "url": "https://open.spotify.com/artist/6EuekoOKebcHJWIqHuBK0H"
+        },
+        {
+          "name": "Ksi\u0119ga \u017bywio\u0142\u00f3w",
+          "url": "https://open.spotify.com/artist/1TqYSOMq3DVt2cUERdU4v5"
         }
       ],
-      "duration_ms": 159999,
-      "name": "liminal?",
-      "url": "https://open.spotify.com/track/3vmGvIxO2H1fIGyq4Q5pbR"
+      "duration_ms": 166153,
+      "name": "Oceany",
+      "url": "https://open.spotify.com/track/4lzFGh4DOthegbONkaJ09l"
     },
     {
       "added_at": "2026-12-17 23:01:30",
@@ -291,22 +295,18 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "Ksi\u0119ga \u017bywio\u0142\u00f3w",
-        "url": "https://open.spotify.com/album/4S1xRdbttN4GYwgJSfEhD2"
+        "name": "liminal?",
+        "url": "https://open.spotify.com/album/19sZSR3N2gmjYAvYC0i04O"
       },
       "artists": [
         {
-          "name": "Wiktoria Kida",
-          "url": "https://open.spotify.com/artist/6EuekoOKebcHJWIqHuBK0H"
-        },
-        {
-          "name": "Ksi\u0119ga \u017bywio\u0142\u00f3w",
-          "url": "https://open.spotify.com/artist/1TqYSOMq3DVt2cUERdU4v5"
+          "name": "bartek turski",
+          "url": "https://open.spotify.com/artist/5HArWtrcYhpxplTtZ848wR"
         }
       ],
-      "duration_ms": 166153,
-      "name": "Oceany",
-      "url": "https://open.spotify.com/track/4lzFGh4DOthegbONkaJ09l"
+      "duration_ms": 159999,
+      "name": "liminal?",
+      "url": "https://open.spotify.com/track/3vmGvIxO2H1fIGyq4Q5pbR"
     },
     {
       "added_at": "2026-12-17 23:01:30",
@@ -363,22 +363,6 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "DESZCZOWE DNI",
-        "url": "https://open.spotify.com/album/2pf5ReLVqOuttfhzAr4g4j"
-      },
-      "artists": [
-        {
-          "name": "FANKA",
-          "url": "https://open.spotify.com/artist/5wUmzMcZxXPMi2qpddL0wg"
-        }
-      ],
-      "duration_ms": 170769,
-      "name": "DESZCZOWE DNI",
-      "url": "https://open.spotify.com/track/0orsG9bSOEiG0EDB6ujAEU"
-    },
-    {
-      "added_at": "2026-12-17 23:01:30",
-      "album": {
         "name": "Trzeba si\u0119\u2026",
         "url": "https://open.spotify.com/album/1r31qlAanq0JBgetG8AwAG"
       },
@@ -391,6 +375,22 @@
       "duration_ms": 147160,
       "name": "Trzeba si\u0119\u2026",
       "url": "https://open.spotify.com/track/5wMlCo2XL79uedaRppRVxt"
+    },
+    {
+      "added_at": "2026-12-17 23:01:30",
+      "album": {
+        "name": "DESZCZOWE DNI",
+        "url": "https://open.spotify.com/album/2pf5ReLVqOuttfhzAr4g4j"
+      },
+      "artists": [
+        {
+          "name": "FANKA",
+          "url": "https://open.spotify.com/artist/5wUmzMcZxXPMi2qpddL0wg"
+        }
+      ],
+      "duration_ms": 170769,
+      "name": "DESZCZOWE DNI",
+      "url": "https://open.spotify.com/track/0orsG9bSOEiG0EDB6ujAEU"
     },
     {
       "added_at": "2026-12-17 23:01:30",
@@ -527,6 +527,22 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
+        "name": "GirlZ",
+        "url": "https://open.spotify.com/album/7g1GYkFRAx0ma0GTewe6F9"
+      },
+      "artists": [
+        {
+          "name": "GirlZ",
+          "url": "https://open.spotify.com/artist/43wtvko5zeW4a9FIu7T6Ms"
+        }
+      ],
+      "duration_ms": 140160,
+      "name": "Takie \u017cycie",
+      "url": "https://open.spotify.com/track/7DOKxuKCqe0xqCzWHDVOuh"
+    },
+    {
+      "added_at": "2026-12-17 23:01:30",
+      "album": {
         "name": "luvvv<3",
         "url": "https://open.spotify.com/album/4hGf7Tx2EYgdb4wzDI9oay"
       },
@@ -575,18 +591,18 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "GirlZ",
-        "url": "https://open.spotify.com/album/7g1GYkFRAx0ma0GTewe6F9"
+        "name": "nie wierz\u0119 w bajki",
+        "url": "https://open.spotify.com/album/39NlvHsshHtXzDw0CO9IQw"
       },
       "artists": [
         {
-          "name": "GirlZ",
-          "url": "https://open.spotify.com/artist/43wtvko5zeW4a9FIu7T6Ms"
+          "name": "Qncicka",
+          "url": "https://open.spotify.com/artist/5xnomfZ4gxl88B5hJixOHZ"
         }
       ],
-      "duration_ms": 140160,
-      "name": "Takie \u017cycie",
-      "url": "https://open.spotify.com/track/7DOKxuKCqe0xqCzWHDVOuh"
+      "duration_ms": 192679,
+      "name": "nie wierz\u0119 w bajki",
+      "url": "https://open.spotify.com/track/70O3LWBo7cvQ0Qx8CcyhrE"
     },
     {
       "added_at": "2026-12-17 23:01:30",
@@ -603,22 +619,6 @@
       "duration_ms": 152210,
       "name": "Mo\u017cemy to przespa\u0107",
       "url": "https://open.spotify.com/track/4K2cge69YD9mkpqqqn0Z5W"
-    },
-    {
-      "added_at": "2026-12-17 23:01:30",
-      "album": {
-        "name": "nie wierz\u0119 w bajki",
-        "url": "https://open.spotify.com/album/39NlvHsshHtXzDw0CO9IQw"
-      },
-      "artists": [
-        {
-          "name": "Qncicka",
-          "url": "https://open.spotify.com/artist/5xnomfZ4gxl88B5hJixOHZ"
-        }
-      ],
-      "duration_ms": 192679,
-      "name": "nie wierz\u0119 w bajki",
-      "url": "https://open.spotify.com/track/70O3LWBo7cvQ0Qx8CcyhrE"
     },
     {
       "added_at": "2026-12-17 23:01:30",
@@ -703,22 +703,6 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "A2",
-        "url": "https://open.spotify.com/album/1j4NyStUaoif2pPqvC7NYB"
-      },
-      "artists": [
-        {
-          "name": "Carla Fernandes",
-          "url": "https://open.spotify.com/artist/2PowY1osU1K9Qa8d1fn0PF"
-        }
-      ],
-      "duration_ms": 195000,
-      "name": "A2",
-      "url": "https://open.spotify.com/track/2Rp3DxWW6buNBK55yJGlDa"
-    },
-    {
-      "added_at": "2026-12-17 23:01:30",
-      "album": {
         "name": "Nie m\u00f3wcie mi jak mam kocha\u0107",
         "url": "https://open.spotify.com/album/6lgDBd3oRzkmCAqP5zAqJK"
       },
@@ -731,6 +715,22 @@
       "duration_ms": 174243,
       "name": "Nie m\u00f3wcie mi jak mam kocha\u0107",
       "url": "https://open.spotify.com/track/0d75CV33jqW9Bgv4ZGyw3v"
+    },
+    {
+      "added_at": "2026-12-17 23:01:30",
+      "album": {
+        "name": "A2",
+        "url": "https://open.spotify.com/album/1j4NyStUaoif2pPqvC7NYB"
+      },
+      "artists": [
+        {
+          "name": "Carla Fernandes",
+          "url": "https://open.spotify.com/artist/2PowY1osU1K9Qa8d1fn0PF"
+        }
+      ],
+      "duration_ms": 195000,
+      "name": "A2",
+      "url": "https://open.spotify.com/track/2Rp3DxWW6buNBK55yJGlDa"
     },
     {
       "added_at": "2026-12-17 23:01:30",
@@ -787,22 +787,6 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
-        "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
-        "url": "https://open.spotify.com/album/79Ei0b2LJYNQ1py2VxFqSk"
-      },
-      "artists": [
-        {
-          "name": "dezydery",
-          "url": "https://open.spotify.com/artist/0fdWtNx0iazarVEaQ30VEE"
-        }
-      ],
-      "duration_ms": 173926,
-      "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
-      "url": "https://open.spotify.com/track/2P5bFUdYdTZq13FIRbqdzo"
-    },
-    {
-      "added_at": "2026-12-17 23:01:30",
-      "album": {
         "name": "__21__",
         "url": "https://open.spotify.com/album/1b4qo22PIVnuxnD3BwjLQh"
       },
@@ -815,6 +799,22 @@
       "duration_ms": 143200,
       "name": "__21__",
       "url": "https://open.spotify.com/track/6vP6lWqFnY2Mp6GqQKrddI"
+    },
+    {
+      "added_at": "2026-12-17 23:01:30",
+      "album": {
+        "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
+        "url": "https://open.spotify.com/album/79Ei0b2LJYNQ1py2VxFqSk"
+      },
+      "artists": [
+        {
+          "name": "dezydery",
+          "url": "https://open.spotify.com/artist/0fdWtNx0iazarVEaQ30VEE"
+        }
+      ],
+      "duration_ms": 173926,
+      "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
+      "url": "https://open.spotify.com/track/2P5bFUdYdTZq13FIRbqdzo"
     },
     {
       "added_at": "2026-12-17 23:01:30",
@@ -879,6 +879,22 @@
     {
       "added_at": "2026-12-17 23:01:30",
       "album": {
+        "name": "Wstyd",
+        "url": "https://open.spotify.com/album/7Fs7hjoEFWmLaSqfemFRGf"
+      },
+      "artists": [
+        {
+          "name": "Sandra Reizer",
+          "url": "https://open.spotify.com/artist/0yTmOzQtdJ0sRxikIoMpug"
+        }
+      ],
+      "duration_ms": 200744,
+      "name": "Wstyd",
+      "url": "https://open.spotify.com/track/73CcaTt22wXawN59Zr9Kcy"
+    },
+    {
+      "added_at": "2026-12-17 23:01:30",
+      "album": {
         "name": "Away",
         "url": "https://open.spotify.com/album/1Po0QBhBPS3stIPt6GylQ0"
       },
@@ -895,22 +911,6 @@
       "duration_ms": 133333,
       "name": "Away",
       "url": "https://open.spotify.com/track/2v3Xu59V4lqBZvYvL5a8fb"
-    },
-    {
-      "added_at": "2026-12-17 23:01:30",
-      "album": {
-        "name": "Wstyd",
-        "url": "https://open.spotify.com/album/7Fs7hjoEFWmLaSqfemFRGf"
-      },
-      "artists": [
-        {
-          "name": "Sandra Reizer",
-          "url": "https://open.spotify.com/artist/0yTmOzQtdJ0sRxikIoMpug"
-        }
-      ],
-      "duration_ms": 200744,
-      "name": "Wstyd",
-      "url": "https://open.spotify.com/track/73CcaTt22wXawN59Zr9Kcy"
     },
     {
       "added_at": "2026-12-17 23:01:30",

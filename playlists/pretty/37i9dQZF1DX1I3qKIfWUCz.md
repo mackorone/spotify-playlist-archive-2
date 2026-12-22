@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1I3qKIfWUCz.md) - [plain]
 
 > Our editors’ picks for this year's best\-kept pop secrets\. Cover: Wasia Project
 
-[Spotify](https://open.spotify.com/user/spotify) - 47,378 likes - 50 songs - 2 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 47,397 likes - 50 songs - 2 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1I3qKIfWUCz.md) - [plain]
 | 49 | [all in](https://open.spotify.com/track/4W5XTCtji4ew31hQm0p9Zf) | [pami](https://open.spotify.com/artist/4cC1AQC0SUwmemy2FHBST8) | [all in](https://open.spotify.com/album/1fLw3tbWVz3Zk0k80C7uaj) | 3:46 |
 | 50 | [Serial Kisser](https://open.spotify.com/track/2K79ffX6GcR0tBZxoI4EbV) | [Devon Cole](https://open.spotify.com/artist/1VFt2HpmFG8Ufq6SDCoZe4) | [Serial Kisser](https://open.spotify.com/album/5x1z8RCrWqNetyPSiLrUxB) | 2:46 |
 
-Snapshot ID: `AAAAAKhE0+DcRjs2N4Ba8krq0MQw1als`
+Snapshot ID: `AAAAACwTl7vagMa30LeWBsrEjSs9zBxB`

@@ -1,12 +1,12 @@
 {
   "description": "Discover the latest Korean classical & new age music! (Cover: Denis Sungho) \ucd5c\uc2e0 \ud55c\uad6d \ud074\ub798\uc2dd\uacfc \ub274\uc5d0\uc774\uc9c0 \ud2b8\ub799\ub4e4\uc744 \ub9cc\ub098\ubcf4\uc138\uc694!",
-  "num_followers": 6017,
+  "num_followers": 6020,
   "original_name": "Classics Korea",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPr934oKHSqkAcZKXZdyHDuxvDvs",
+  "snapshot_id": "AAAAABpyHS5NT0aGIeBWwo/sdNAjZhKR",
   "tracks": [
     {
       "added_at": "2026-12-17 05:38:44",
@@ -435,22 +435,22 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "The Handel Project: Handel-Suites & Brahms-Variations",
-        "url": "https://open.spotify.com/album/2CXQ8RsgMPr1QeuNQP0ArE"
+        "name": "Ravel: The Complete Solo Piano Works",
+        "url": "https://open.spotify.com/album/2I4Npa3S0lc14yerFPlLOj"
       },
       "artists": [
         {
-          "name": "George Frideric Handel",
-          "url": "https://open.spotify.com/artist/1QL7yTHrdahRMpvNtn6rI2"
+          "name": "Maurice Ravel",
+          "url": "https://open.spotify.com/artist/17hR0sYHpx7VYTMRfFUOmY"
         },
         {
           "name": "Seong-Jin Cho",
           "url": "https://open.spotify.com/artist/1p0J5PXJQMVqk5uVV4T1ja"
         }
       ],
-      "duration_ms": 156160,
-      "name": "Suite No. 7 in B-Flat Major, HWV 440: III. Sarabande",
-      "url": "https://open.spotify.com/track/3wEz4LwtG1Wdi8qppCukdL"
+      "duration_ms": 119626,
+      "name": "\u00c0 la mani\u00e8re de Chabrier, M. 63/2",
+      "url": "https://open.spotify.com/track/0PVWsdWXzvm2vqgefuwBSd"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -491,22 +491,22 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "Ravel: The Complete Solo Piano Works",
-        "url": "https://open.spotify.com/album/2I4Npa3S0lc14yerFPlLOj"
+        "name": "The Handel Project: Handel-Suites & Brahms-Variations",
+        "url": "https://open.spotify.com/album/2CXQ8RsgMPr1QeuNQP0ArE"
       },
       "artists": [
         {
-          "name": "Maurice Ravel",
-          "url": "https://open.spotify.com/artist/17hR0sYHpx7VYTMRfFUOmY"
+          "name": "George Frideric Handel",
+          "url": "https://open.spotify.com/artist/1QL7yTHrdahRMpvNtn6rI2"
         },
         {
           "name": "Seong-Jin Cho",
           "url": "https://open.spotify.com/artist/1p0J5PXJQMVqk5uVV4T1ja"
         }
       ],
-      "duration_ms": 119626,
-      "name": "\u00c0 la mani\u00e8re de Chabrier, M. 63/2",
-      "url": "https://open.spotify.com/track/0PVWsdWXzvm2vqgefuwBSd"
+      "duration_ms": 156160,
+      "name": "Suite No. 7 in B-Flat Major, HWV 440: III. Sarabande",
+      "url": "https://open.spotify.com/track/3wEz4LwtG1Wdi8qppCukdL"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -927,26 +927,6 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "Red Flavor (Orchestra Version) - SM STATION",
-        "url": "https://open.spotify.com/album/6Fxc4F5iiG8YisFZ8gOwMY"
-      },
-      "artists": [
-        {
-          "name": "Seoul Philharmonic Orchestra",
-          "url": "https://open.spotify.com/artist/4jeL1MqtTmuyNb04ZuzGR7"
-        },
-        {
-          "name": "Inyoung Park",
-          "url": "https://open.spotify.com/artist/5dLUk1Gy9zRizXEPFUUf04"
-        }
-      ],
-      "duration_ms": 201093,
-      "name": "Red Flavor - Orchestra Version",
-      "url": "https://open.spotify.com/track/6ISvENhyKPxx13XWfzrKSp"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
         "name": "Liszt",
         "url": "https://open.spotify.com/album/1g7DvLBKh0JPu7A7j10KF6"
       },
@@ -963,6 +943,26 @@
       "duration_ms": 237146,
       "name": "Liebeslied \"Widmung\", S. 566 (After Schumann, Op. 25/1)",
       "url": "https://open.spotify.com/track/3l3vkxPKru1XSRv101vQIq"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
+        "name": "Red Flavor (Orchestra Version) - SM STATION",
+        "url": "https://open.spotify.com/album/6Fxc4F5iiG8YisFZ8gOwMY"
+      },
+      "artists": [
+        {
+          "name": "Seoul Philharmonic Orchestra",
+          "url": "https://open.spotify.com/artist/4jeL1MqtTmuyNb04ZuzGR7"
+        },
+        {
+          "name": "Inyoung Park",
+          "url": "https://open.spotify.com/artist/5dLUk1Gy9zRizXEPFUUf04"
+        }
+      ],
+      "duration_ms": 201093,
+      "name": "Red Flavor - Orchestra Version",
+      "url": "https://open.spotify.com/track/6ISvENhyKPxx13XWfzrKSp"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1191,22 +1191,6 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "2022 Winter SMTOWN : SMCU PALACE",
-        "url": "https://open.spotify.com/album/1HwnXJfZx8N8qDfzwUbxcw"
-      },
-      "artists": [
-        {
-          "name": "SM Classics TOWN Orchestra",
-          "url": "https://open.spotify.com/artist/5uv1gQAOE14WiuRMvqfesF"
-        }
-      ],
-      "duration_ms": 129440,
-      "name": "Welcome To SMCU PALACE",
-      "url": "https://open.spotify.com/track/3EyZKeSteCNatEQuVlkm9a"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
         "name": "It's okay (Orchestra Version) - SM CLASSICS X ARTIST",
         "url": "https://open.spotify.com/album/0WRvNg8dwyvCP0UKgyaNCg"
       },
@@ -1223,6 +1207,22 @@
       "duration_ms": 280687,
       "name": "It's okay - Orchestra Version",
       "url": "https://open.spotify.com/track/6YLTwDwqYnHrAK5h8PMbSL"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
+        "name": "2022 Winter SMTOWN : SMCU PALACE",
+        "url": "https://open.spotify.com/album/1HwnXJfZx8N8qDfzwUbxcw"
+      },
+      "artists": [
+        {
+          "name": "SM Classics TOWN Orchestra",
+          "url": "https://open.spotify.com/artist/5uv1gQAOE14WiuRMvqfesF"
+        }
+      ],
+      "duration_ms": 129440,
+      "name": "Welcome To SMCU PALACE",
+      "url": "https://open.spotify.com/track/3EyZKeSteCNatEQuVlkm9a"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1295,22 +1295,6 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "Hello Future (Orchestra Version)",
-        "url": "https://open.spotify.com/album/64wbFWrfJGu8mxeB64nr1X"
-      },
-      "artists": [
-        {
-          "name": "SM Classics TOWN Orchestra",
-          "url": "https://open.spotify.com/artist/5uv1gQAOE14WiuRMvqfesF"
-        }
-      ],
-      "duration_ms": 265120,
-      "name": "Hello Future - Orchestra Version",
-      "url": "https://open.spotify.com/track/5OEMZULG7kkUTuh6WAgVm4"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
         "name": "Growl (Orchestra Version)",
         "url": "https://open.spotify.com/album/65qB92gNunjYGnLsfJ6cXR"
       },
@@ -1323,6 +1307,22 @@
       "duration_ms": 244918,
       "name": "Growl - Orchestra Version",
       "url": "https://open.spotify.com/track/11xLAKc6AdEsSbosVOpRUk"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
+        "name": "Make A Wish (Birthday Song) (Orchestra Version)",
+        "url": "https://open.spotify.com/album/0fOonLfWvfoOYNaaVJyIp8"
+      },
+      "artists": [
+        {
+          "name": "SM Classics TOWN Orchestra",
+          "url": "https://open.spotify.com/artist/5uv1gQAOE14WiuRMvqfesF"
+        }
+      ],
+      "duration_ms": 273346,
+      "name": "Make A Wish (Birthday Song) - Orchestra Version",
+      "url": "https://open.spotify.com/track/384VlAWxIQjjxoulQz0P54"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1371,38 +1371,6 @@
       "duration_ms": 173880,
       "name": "Die Zauberfl\u00f6te, K.620 / Act 2: \"Der H\u00f6lle Rache kocht in meinem Herzen\"",
       "url": "https://open.spotify.com/track/1LS8z44ljIsRXJCDcIKVsg"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
-        "name": "MOONLIGHT",
-        "url": "https://open.spotify.com/album/15nHJiMLYYFDgfryUskaAY"
-      },
-      "artists": [
-        {
-          "name": "Danny Koo",
-          "url": "https://open.spotify.com/artist/4M76P0tK97Ia9zTOz8wWOn"
-        }
-      ],
-      "duration_ms": 179000,
-      "name": "Twilight Waltz",
-      "url": "https://open.spotify.com/track/7psQSIK06QI8ijSG56AmpI"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
-        "name": "Make A Wish (Birthday Song) (Orchestra Version)",
-        "url": "https://open.spotify.com/album/0fOonLfWvfoOYNaaVJyIp8"
-      },
-      "artists": [
-        {
-          "name": "SM Classics TOWN Orchestra",
-          "url": "https://open.spotify.com/artist/5uv1gQAOE14WiuRMvqfesF"
-        }
-      ],
-      "duration_ms": 273346,
-      "name": "Make A Wish (Birthday Song) - Orchestra Version",
-      "url": "https://open.spotify.com/track/384VlAWxIQjjxoulQz0P54"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1491,6 +1459,38 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
+        "name": "MOONLIGHT",
+        "url": "https://open.spotify.com/album/15nHJiMLYYFDgfryUskaAY"
+      },
+      "artists": [
+        {
+          "name": "Danny Koo",
+          "url": "https://open.spotify.com/artist/4M76P0tK97Ia9zTOz8wWOn"
+        }
+      ],
+      "duration_ms": 179000,
+      "name": "Twilight Waltz",
+      "url": "https://open.spotify.com/track/7psQSIK06QI8ijSG56AmpI"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
+        "name": "Hello Future (Orchestra Version)",
+        "url": "https://open.spotify.com/album/64wbFWrfJGu8mxeB64nr1X"
+      },
+      "artists": [
+        {
+          "name": "SM Classics TOWN Orchestra",
+          "url": "https://open.spotify.com/artist/5uv1gQAOE14WiuRMvqfesF"
+        }
+      ],
+      "duration_ms": 265120,
+      "name": "Hello Future - Orchestra Version",
+      "url": "https://open.spotify.com/track/5OEMZULG7kkUTuh6WAgVm4"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
         "name": "ISLAND",
         "url": "https://open.spotify.com/album/1P23X6A8ovWM89GeBOjxzT"
       },
@@ -1547,22 +1547,6 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "Sherlock (Clue + Note) [Orchestra Version]",
-        "url": "https://open.spotify.com/album/2fg7HdPCDSHdbZRXzh70RE"
-      },
-      "artists": [
-        {
-          "name": "SM Classics TOWN Orchestra",
-          "url": "https://open.spotify.com/artist/5uv1gQAOE14WiuRMvqfesF"
-        }
-      ],
-      "duration_ms": 260325,
-      "name": "Sherlock (Clue + Note) - Orchestra Version",
-      "url": "https://open.spotify.com/track/73rDAj6Wl1JBgaKsr2qHlA"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
         "name": "Live in Stradium",
         "url": "https://open.spotify.com/album/3OqvH7dyzquIUVdcPLgR4h"
       },
@@ -1575,6 +1559,22 @@
       "duration_ms": 1681968,
       "name": "Live in Stradium 1",
       "url": "https://open.spotify.com/track/5lRo9JjGxSJ2LI80OswoTA"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
+        "name": "Sherlock (Clue + Note) [Orchestra Version]",
+        "url": "https://open.spotify.com/album/2fg7HdPCDSHdbZRXzh70RE"
+      },
+      "artists": [
+        {
+          "name": "SM Classics TOWN Orchestra",
+          "url": "https://open.spotify.com/artist/5uv1gQAOE14WiuRMvqfesF"
+        }
+      ],
+      "duration_ms": 260325,
+      "name": "Sherlock (Clue + Note) - Orchestra Version",
+      "url": "https://open.spotify.com/track/73rDAj6Wl1JBgaKsr2qHlA"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1599,22 +1599,6 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "Flying South",
-        "url": "https://open.spotify.com/album/263SvLsJSUV0bFoKiz5geA"
-      },
-      "artists": [
-        {
-          "name": "Suwon Yim",
-          "url": "https://open.spotify.com/artist/3RRrPqeIvcA2z56DKl0wku"
-        }
-      ],
-      "duration_ms": 124000,
-      "name": "Flying South",
-      "url": "https://open.spotify.com/track/4hpnq10ROHvRMgCPVqWn8w"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
         "name": "Sicut cervus",
         "url": "https://open.spotify.com/album/0lQA3TCqKg2DrnNcxirf9y"
       },
@@ -1631,18 +1615,18 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "Our Beloved BoA #5 - SM STATION",
-        "url": "https://open.spotify.com/album/2qCFU2r5sHsVlffK3mclJs"
+        "name": "Flying South",
+        "url": "https://open.spotify.com/album/263SvLsJSUV0bFoKiz5geA"
       },
       "artists": [
         {
-          "name": "SM Classics TOWN Orchestra",
-          "url": "https://open.spotify.com/artist/5uv1gQAOE14WiuRMvqfesF"
+          "name": "Suwon Yim",
+          "url": "https://open.spotify.com/artist/3RRrPqeIvcA2z56DKl0wku"
         }
       ],
-      "duration_ms": 269013,
-      "name": "Tree - Orchestra Version",
-      "url": "https://open.spotify.com/track/4Jd92aiHEfyHSf8IGlO9Ay"
+      "duration_ms": 124000,
+      "name": "Flying South",
+      "url": "https://open.spotify.com/track/4hpnq10ROHvRMgCPVqWn8w"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1659,6 +1643,22 @@
       "duration_ms": 261186,
       "name": "How Beautiful",
       "url": "https://open.spotify.com/track/6kaeKCOLi6vfsewk7HQBeS"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
+        "name": "Our Beloved BoA #5 - SM STATION",
+        "url": "https://open.spotify.com/album/2qCFU2r5sHsVlffK3mclJs"
+      },
+      "artists": [
+        {
+          "name": "SM Classics TOWN Orchestra",
+          "url": "https://open.spotify.com/artist/5uv1gQAOE14WiuRMvqfesF"
+        }
+      ],
+      "duration_ms": 269013,
+      "name": "Tree - Orchestra Version",
+      "url": "https://open.spotify.com/track/4Jd92aiHEfyHSf8IGlO9Ay"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1715,6 +1715,22 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
+        "name": "In Love",
+        "url": "https://open.spotify.com/album/6O8SJIDG9wHel9n1yT9AT9"
+      },
+      "artists": [
+        {
+          "name": "Sumi Jo",
+          "url": "https://open.spotify.com/artist/2QJJHCdkMmlbff1beZnAz6"
+        }
+      ],
+      "duration_ms": 157946,
+      "name": "In Love",
+      "url": "https://open.spotify.com/track/5sCjHL8W4IwCIwAegbL1x8"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
         "name": "Enrique Granados \u2013 Goyescas",
         "url": "https://open.spotify.com/album/75PVaNZ1N9kSQ085p5ABAs"
       },
@@ -1731,22 +1747,6 @@
       "duration_ms": 412120,
       "name": "Goyescas (Suite): No. 4, Quejas o la maja y el ruise\u00f1or",
       "url": "https://open.spotify.com/track/6OHAz2t0UYmbMVvLQBQK9O"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
-        "name": "In Love",
-        "url": "https://open.spotify.com/album/6O8SJIDG9wHel9n1yT9AT9"
-      },
-      "artists": [
-        {
-          "name": "Sumi Jo",
-          "url": "https://open.spotify.com/artist/2QJJHCdkMmlbff1beZnAz6"
-        }
-      ],
-      "duration_ms": 157946,
-      "name": "In Love",
-      "url": "https://open.spotify.com/track/5sCjHL8W4IwCIwAegbL1x8"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1879,22 +1879,6 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "FLOWER",
-        "url": "https://open.spotify.com/album/4KJnsMyfh7POyObWxf932i"
-      },
-      "artists": [
-        {
-          "name": "YOONHAN",
-          "url": "https://open.spotify.com/artist/5uJNKjOGqmV02sT1ArP5qb"
-        }
-      ],
-      "duration_ms": 216333,
-      "name": "Magnolia",
-      "url": "https://open.spotify.com/track/3ohdGaN55v20ZmO9pIvkty"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
         "name": "Remembering That Time",
         "url": "https://open.spotify.com/album/4t169pzs8XwsLblqQ1Pfhy"
       },
@@ -1911,6 +1895,22 @@
       "duration_ms": 267986,
       "name": "Remembering That Time",
       "url": "https://open.spotify.com/track/7x9ycPYAFFqQ8o2AnBO9Kb"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
+        "name": "FLOWER",
+        "url": "https://open.spotify.com/album/4KJnsMyfh7POyObWxf932i"
+      },
+      "artists": [
+        {
+          "name": "YOONHAN",
+          "url": "https://open.spotify.com/artist/5uJNKjOGqmV02sT1ArP5qb"
+        }
+      ],
+      "duration_ms": 216333,
+      "name": "Magnolia",
+      "url": "https://open.spotify.com/track/3ohdGaN55v20ZmO9pIvkty"
     },
     {
       "added_at": "2026-12-17 05:38:44",
@@ -1967,22 +1967,6 @@
     {
       "added_at": "2026-12-17 05:38:44",
       "album": {
-        "name": "FLOWER",
-        "url": "https://open.spotify.com/album/4KJnsMyfh7POyObWxf932i"
-      },
-      "artists": [
-        {
-          "name": "YOONHAN",
-          "url": "https://open.spotify.com/artist/5uJNKjOGqmV02sT1ArP5qb"
-        }
-      ],
-      "duration_ms": 232000,
-      "name": "Camellia",
-      "url": "https://open.spotify.com/track/777FLvGcK65H7Ljf4K3PNl"
-    },
-    {
-      "added_at": "2026-12-17 05:38:44",
-      "album": {
         "name": "Dear Forest",
         "url": "https://open.spotify.com/album/1UZRA9X3koYXeUFskB6we3"
       },
@@ -1995,6 +1979,22 @@
       "duration_ms": 195283,
       "name": "When We Meet Again",
       "url": "https://open.spotify.com/track/4OahKkWYPduOcSB8PrBdvl"
+    },
+    {
+      "added_at": "2026-12-17 05:38:44",
+      "album": {
+        "name": "FLOWER",
+        "url": "https://open.spotify.com/album/4KJnsMyfh7POyObWxf932i"
+      },
+      "artists": [
+        {
+          "name": "YOONHAN",
+          "url": "https://open.spotify.com/artist/5uJNKjOGqmV02sT1ArP5qb"
+        }
+      ],
+      "duration_ms": 232000,
+      "name": "Camellia",
+      "url": "https://open.spotify.com/track/777FLvGcK65H7Ljf4K3PNl"
     },
     {
       "added_at": "2026-12-17 05:38:44",

@@ -3623,6 +3623,24 @@
     },
     {
       "album": {
+        "name": "Club De Oro",
+        "url": "https://open.spotify.com/album/0x56Jweg1a0cModILr2dh9"
+      },
+      "artists": [
+        {
+          "name": "Los Vaguens",
+          "url": "https://open.spotify.com/artist/0cE1FRPmspxRadK6z3zQb2"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180500,
+      "name": "California",
+      "url": "https://open.spotify.com/track/2a0l8BH7TWGzWI0o0HzMFG"
+    },
+    {
+      "album": {
         "name": "Call You",
         "url": "https://open.spotify.com/album/6BLprWEdTrg3Y06qibVA8T"
       },
@@ -3714,7 +3732,7 @@
       ],
       "date_added": "2025-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 173858,
       "name": "capaz (merengueton)",
       "url": "https://open.spotify.com/track/2dd3G3ZqEcG2cNS1tp3oEk"
@@ -4982,8 +5000,8 @@
           "url": "https://open.spotify.com/artist/5JMJt80HJWR1e4hMw63Z5t"
         },
         {
-          "name": "D'Hermanos",
-          "url": "https://open.spotify.com/artist/6BETDiuELRC7NH8NzfETE7"
+          "name": "D' Hermanos",
+          "url": "https://open.spotify.com/artist/1JbXoQor81khgriMDeOXEJ"
         }
       ],
       "date_added": "2026-12-20",
@@ -6038,7 +6056,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 190553,
       "name": "Di Que S\u00ed",
       "url": "https://open.spotify.com/track/3J6d00TsKXTJV9zSJwEOd9"
@@ -7276,7 +7294,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 235760,
       "name": "El Tel\u00e9fono",
       "url": "https://open.spotify.com/track/6viC2tfK0mf86pcqxIoUOG"
@@ -10756,7 +10774,7 @@
       ],
       "date_added": "2021-10-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 242573,
       "name": "LA CANCI\u00d3N",
       "url": "https://open.spotify.com/track/0fea68AdmYNygeTGI4RC18"
@@ -15796,7 +15814,7 @@
       ],
       "date_added": "2026-08-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 221601,
       "name": "OJITOS ROJOS",
       "url": "https://open.spotify.com/track/5X7ICocxhlxRiLRgr7wdJj"

@@ -1,12 +1,12 @@
 {
   "description": "Amapiano tracks to fuel your beast mode!",
-  "num_followers": 110372,
+  "num_followers": 110449,
   "original_name": "Beast Mode Amapiano",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADAuRr0nUOTQbu8JejhTgybhErgv",
+  "snapshot_id": "AAAAACySzpJ7Ta/dPk2k5eLaY5NriDOS",
   "tracks": [
     {
       "added_at": "2026-12-04 09:19:24",
@@ -1287,6 +1287,22 @@
     {
       "added_at": "2026-12-04 09:19:24",
       "album": {
+        "name": "Baby Boy 2 Reloaded",
+        "url": "https://open.spotify.com/album/1yWI355GWrXToRiwrP6osF"
+      },
+      "artists": [
+        {
+          "name": "Vigro Deep",
+          "url": "https://open.spotify.com/artist/2mF7ygWz9oyJ3L6ZPWlZVH"
+        }
+      ],
+      "duration_ms": 447648,
+      "name": "Bundle of Joy",
+      "url": "https://open.spotify.com/track/63HL27uW6RXQq0vjL8XZIe"
+    },
+    {
+      "added_at": "2026-12-04 09:19:24",
+      "album": {
         "name": "Pelo Tse Thata (feat. DJ Maphorisa)",
         "url": "https://open.spotify.com/album/49Q8RG3DoTw58SuAZP2jSG"
       },
@@ -1315,22 +1331,6 @@
       "duration_ms": 372168,
       "name": "Pelo Tse Thata (feat. DJ Maphorisa)",
       "url": "https://open.spotify.com/track/740a5PyydGEN0fDTNPwRQ7"
-    },
-    {
-      "added_at": "2026-12-04 09:19:24",
-      "album": {
-        "name": "Baby Boy 2 Reloaded",
-        "url": "https://open.spotify.com/album/1yWI355GWrXToRiwrP6osF"
-      },
-      "artists": [
-        {
-          "name": "Vigro Deep",
-          "url": "https://open.spotify.com/artist/2mF7ygWz9oyJ3L6ZPWlZVH"
-        }
-      ],
-      "duration_ms": 447648,
-      "name": "Bundle of Joy",
-      "url": "https://open.spotify.com/track/63HL27uW6RXQq0vjL8XZIe"
     },
     {
       "added_at": "2026-12-04 09:19:24",

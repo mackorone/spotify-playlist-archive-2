@@ -6257,6 +6257,24 @@
     },
     {
       "album": {
+        "name": "NAAR JE HUIS",
+        "url": "https://open.spotify.com/album/0HnDSbvRW7hyeploMtZnHe"
+      },
+      "artists": [
+        {
+          "name": "Burleson",
+          "url": "https://open.spotify.com/artist/2LrUyWIbWXIs6rruqS8rw8"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140800,
+      "name": "NAAR JE HUIS",
+      "url": "https://open.spotify.com/track/763HZoepBERQ9fKNgM7heM"
+    },
+    {
+      "album": {
         "name": "Nan Zetwal",
         "url": "https://open.spotify.com/album/3U8xmG2QiMzmgrJ3l5w8zZ"
       },
@@ -10684,7 +10702,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 152977,
       "name": "ZOEKEN",
       "url": "https://open.spotify.com/track/0JyGC69NK2rOeIhISqqMsQ"

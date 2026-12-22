@@ -2,9 +2,9 @@
 
 ### [Liever Hollands](https://open.spotify.com/playlist/37i9dQZF1DX3fVDvRBemdr)
 
-> De nieuwste Hollands & Volkspop\. Cover: Rene Froger & Tino Martin
+> De nieuwste Hollands & Volkspop\. Cover: Daymian van Os
 
-915 songs - 1 day 19 hr 41 min
+916 songs - 1 day 19 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -362,6 +362,7 @@
 | [Huisje Aan De Amstel](https://open.spotify.com/track/4VdawoYdoZ2IxVb4jRKd7b) | [Donny Ponsen](https://open.spotify.com/artist/2QCOjdjvz66HWNnDIcLv4N) | [Huisje Aan De Amstel](https://open.spotify.com/album/0UpeBakCZYzowuuHfRr551) | 2:41 | 2026-04-09 | 2026-07-10 |
 | [Hypnose](https://open.spotify.com/track/7ATMIrDLDbASh2lscHksUd) | [Ray Benjamin](https://open.spotify.com/artist/0VwHX0pPR8qRDo2xHpTXCJ) | [Hypnose](https://open.spotify.com/album/5Z1NBukAhJkZiMbXj6kjcz) | 2:40 | 2026-06-18 | 2026-10-02 |
 | [Hé Jij](https://open.spotify.com/track/6J8i09HsgwXGKVpbJa0UlM) | [Charelle](https://open.spotify.com/artist/4Jipfp3lXzbLWtJrzVPJqG) | [Hé Jij](https://open.spotify.com/album/6yp4xRj2PFBWu6UmAZq1fp) | 3:36 | 2026-11-26 |  |
+| [Hé Jij](https://open.spotify.com/track/1wIojALWEyI0LTnb6aC4lC) | [Henk Dissel](https://open.spotify.com/artist/1xD7SAwt2tLdg9wGPbCkO2) | [Hé Jij](https://open.spotify.com/album/5kH65zbqQr8ok9EKf5CAjy) | 2:50 | 2026-12-21 |  |
 | [Hé Kom Maar Op](https://open.spotify.com/track/1dGawRtvZwrsV9lqXIPzb7) | [Sam Vanvelthoven](https://open.spotify.com/artist/2Mze1uCoA2mhf5yGoCBO64) | [Hé Kom Maar Op](https://open.spotify.com/album/7lsoBXhIYtiPA78OCsP0uV) | 2:41 | 2026-06-04 | 2026-08-14 |
 | [Ideale Schoonzoon](https://open.spotify.com/track/5wRcs5uMy4M2bxNJib8DNH) | [Bram Bongers](https://open.spotify.com/artist/1vsZqaXmk54eViu1kA8FHi) | [Ideale Schoonzoon](https://open.spotify.com/album/7M9hXXISKB2fFkfGwlY35N) | 3:07 | 2026-03-26 | 2026-06-19 |
 | [Iedere Traan](https://open.spotify.com/track/7JA43P5JrAf0H9VBvcXrEb) | [Derymie Ypey](https://open.spotify.com/artist/4dgAFOMbEdeVh9Ls5I4k3J) | [Iedere Traan](https://open.spotify.com/album/6uG2SOTyfYl9b1tAmXshyu) | 2:50 | 2026-04-16 | 2026-06-12 |
@@ -414,7 +415,7 @@
 | [Ik Red Me Wel!](https://open.spotify.com/track/0pC5LjrwyFE54NWd6tSnx2) | [Charelle](https://open.spotify.com/artist/4Jipfp3lXzbLWtJrzVPJqG) | [Ik Red Me Wel!](https://open.spotify.com/album/3atu19R7DPog7y5meKTjnr) | 2:30 | 2026-07-16 | 2026-11-13 |
 | [Ik Rot Op Naar Spanje](https://open.spotify.com/track/68ApfWwxzGgqBDKjOwjLuE) | [Jeffrey Kuipers](https://open.spotify.com/artist/3VW8sZ0BxGjRtexeVDGQXH) | [Ik Rot Op Naar Spanje](https://open.spotify.com/album/5o7lXonw9bmDbOKFiRSEdg) | 2:47 | 2026-09-10 | 2026-11-20 |
 | [Ik Slaap In De Kroeg](https://open.spotify.com/track/5RYECSo6TvaqRBJNFhaP9z) | [Maxim Froger](https://open.spotify.com/artist/1DBS9sxZ31hPIcJmdH16te), [Billy Dans](https://open.spotify.com/artist/1eCYPvT9MAbK5htIBYQ4dW) | [Ik Slaap In De Kroeg](https://open.spotify.com/album/6IxtRIGc7QskgH0O6o2EoT) | 2:31 | 2024-06-13 | 2024-10-25 |
-| [Ik Slaap Wel Op De Bank](https://open.spotify.com/track/71I0SqzE5WUm1oIvqE0Ab0) | [Jeffrey Leunenberg](https://open.spotify.com/artist/3ovpmWdzEO3rkAWdEanDht) | [Ik Slaap Wel Op De Bank](https://open.spotify.com/album/5hxi08D70MDgLgcOUnH0cJ) | 2:30 | 2026-09-24 |  |
+| [Ik Slaap Wel Op De Bank](https://open.spotify.com/track/71I0SqzE5WUm1oIvqE0Ab0) | [Jeffrey Leunenberg](https://open.spotify.com/artist/3ovpmWdzEO3rkAWdEanDht) | [Ik Slaap Wel Op De Bank](https://open.spotify.com/album/5hxi08D70MDgLgcOUnH0cJ) | 2:30 | 2026-09-24 | 2026-12-22 |
 | [Ik Spaar Geen Centen](https://open.spotify.com/track/6h6hSyEABJubJdCn7Y8hEE) | [Mart Hoogkamer](https://open.spotify.com/artist/6jhluGyF1XVIlfPol7oXqa) | [Ik Spaar Geen Centen](https://open.spotify.com/album/1zKEr4hhGjFSaeXeO450RS) | 2:46 | 2024-09-12 | 2025-02-21 |
 | [Ik Val Op Jou](https://open.spotify.com/track/58lpaSBbbJMXkOAx2ZKRIQ) | [Noud Noutze](https://open.spotify.com/artist/7MtugczetdH9KOFFSNnix1) | [Ik Val Op Jou](https://open.spotify.com/album/42xNKCTqw0xTudmkIrnPG2) | 2:37 | 2025-01-06 | 2025-04-18 |
 | [Ik wacht op jou](https://open.spotify.com/track/4YcfFwDlneJoTvSC1v2HMI) | [Jeffrey Lake](https://open.spotify.com/artist/3mQHrWl5C7GlT27Ad6rdW3), [Shirma Rouse](https://open.spotify.com/artist/1vNl797vEfGx0JnC1eFoH0) | [Ik wacht op jou](https://open.spotify.com/album/4iw7F23zKBVUQkxVdENIdz) | 3:05 | 2026-02-05 | 2026-02-27 |

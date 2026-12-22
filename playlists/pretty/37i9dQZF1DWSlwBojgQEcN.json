@@ -1,12 +1,12 @@
 {
   "description": "Songs to soundtrack your love story, from butterflies and first kisses to bittersweet memories and everything in between.",
-  "num_followers": 1548032,
+  "num_followers": 1547866,
   "original_name": "Acoustic Love",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHhT6DsqAIrZUTGQvgOejqQ7WbWc",
+  "snapshot_id": "AAAAAHVVi0Ay4yBhpYo83kAE55nxWnIO",
   "tracks": [
     {
       "added_at": "2025-06-26 15:53:58",
@@ -871,6 +871,26 @@
     {
       "added_at": "2025-06-26 15:53:58",
       "album": {
+        "name": "Love You Anyway [Feat. Sammy Rae & The Friends]",
+        "url": "https://open.spotify.com/album/4pGdjWWFkaIWX7f6RxrX0t"
+      },
+      "artists": [
+        {
+          "name": "Devon Gilfillian",
+          "url": "https://open.spotify.com/artist/5cbak2U6nZWXDYiG72E3lH"
+        },
+        {
+          "name": "Sammy Rae & The Friends",
+          "url": "https://open.spotify.com/artist/3lFDsTyYNPQc8WzJExnQWn"
+        }
+      ],
+      "duration_ms": 238298,
+      "name": "Love You Anyway [Feat. Sammy Rae & The Friends]",
+      "url": "https://open.spotify.com/track/3wSMril9YOcKdoeAuPLNH3"
+    },
+    {
+      "added_at": "2025-06-26 15:53:58",
+      "album": {
         "name": "Eastmountainsouth",
         "url": "https://open.spotify.com/album/5koo8CoRJwXO8sfemLf5Gp"
       },
@@ -903,22 +923,18 @@
     {
       "added_at": "2025-06-26 15:53:58",
       "album": {
-        "name": "Love You Anyway [Feat. Sammy Rae & The Friends]",
-        "url": "https://open.spotify.com/album/4pGdjWWFkaIWX7f6RxrX0t"
+        "name": "Colony of Bees",
+        "url": "https://open.spotify.com/album/22ydepp9MkmGOVOG89v9DU"
       },
       "artists": [
         {
-          "name": "Devon Gilfillian",
-          "url": "https://open.spotify.com/artist/5cbak2U6nZWXDYiG72E3lH"
-        },
-        {
-          "name": "Sammy Rae & The Friends",
-          "url": "https://open.spotify.com/artist/3lFDsTyYNPQc8WzJExnQWn"
+          "name": "Beta Radio",
+          "url": "https://open.spotify.com/artist/0syIRg9MPSpJIC0QCPUaHB"
         }
       ],
-      "duration_ms": 238298,
-      "name": "Love You Anyway [Feat. Sammy Rae & The Friends]",
-      "url": "https://open.spotify.com/track/3wSMril9YOcKdoeAuPLNH3"
+      "duration_ms": 186000,
+      "name": "White Fawn",
+      "url": "https://open.spotify.com/track/5fvLVlM1doZORDxGVBZlkD"
     },
     {
       "added_at": "2025-06-26 15:53:58",
@@ -935,22 +951,6 @@
       "duration_ms": 292953,
       "name": "Hearts",
       "url": "https://open.spotify.com/track/5E8MFkrcyd9w621kmLhDFO"
-    },
-    {
-      "added_at": "2025-06-26 15:53:58",
-      "album": {
-        "name": "Colony of Bees",
-        "url": "https://open.spotify.com/album/22ydepp9MkmGOVOG89v9DU"
-      },
-      "artists": [
-        {
-          "name": "Beta Radio",
-          "url": "https://open.spotify.com/artist/0syIRg9MPSpJIC0QCPUaHB"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "White Fawn",
-      "url": "https://open.spotify.com/track/5fvLVlM1doZORDxGVBZlkD"
     },
     {
       "added_at": "2025-06-26 15:53:58",
@@ -1527,22 +1527,6 @@
     {
       "added_at": "2025-06-26 15:53:58",
       "album": {
-        "name": "Schema - EP",
-        "url": "https://open.spotify.com/album/0HvUhXafSupf8Iee6UBimo"
-      },
-      "artists": [
-        {
-          "name": "Lee Henke",
-          "url": "https://open.spotify.com/artist/0LWZC1UccfSpUQvkRPXf7T"
-        }
-      ],
-      "duration_ms": 251173,
-      "name": "Care for Me",
-      "url": "https://open.spotify.com/track/2ZyWQzcTlpZhKZluJL9TgE"
-    },
-    {
-      "added_at": "2025-06-26 15:53:58",
-      "album": {
         "name": "Remember Roses",
         "url": "https://open.spotify.com/album/2Dpk21DBj28JDsfpkrPj5Z"
       },
@@ -1555,6 +1539,22 @@
       "duration_ms": 171680,
       "name": "In Good Times",
       "url": "https://open.spotify.com/track/3gCZCyMbMK0jHCRDQfpKrX"
+    },
+    {
+      "added_at": "2025-06-26 15:53:58",
+      "album": {
+        "name": "Schema - EP",
+        "url": "https://open.spotify.com/album/0HvUhXafSupf8Iee6UBimo"
+      },
+      "artists": [
+        {
+          "name": "Lee Henke",
+          "url": "https://open.spotify.com/artist/0LWZC1UccfSpUQvkRPXf7T"
+        }
+      ],
+      "duration_ms": 251173,
+      "name": "Care for Me",
+      "url": "https://open.spotify.com/track/2ZyWQzcTlpZhKZluJL9TgE"
     },
     {
       "added_at": "2025-06-26 15:53:58",
@@ -1607,22 +1607,6 @@
     {
       "added_at": "2025-06-26 15:53:58",
       "album": {
-        "name": "EP",
-        "url": "https://open.spotify.com/album/64NIyNjVtVFBy23uL5PV87"
-      },
-      "artists": [
-        {
-          "name": "Anna Barnett",
-          "url": "https://open.spotify.com/artist/2ah0mxguVUG73HhXLiOP8O"
-        }
-      ],
-      "duration_ms": 357584,
-      "name": "The Future",
-      "url": "https://open.spotify.com/track/2OVqYcvadhEjes5Rql8vvt"
-    },
-    {
-      "added_at": "2025-06-26 15:53:58",
-      "album": {
         "name": "Belong Together",
         "url": "https://open.spotify.com/album/1RaDxuGnsIuuGR3lHukOPI"
       },
@@ -1635,6 +1619,22 @@
       "duration_ms": 148317,
       "name": "Belong Together",
       "url": "https://open.spotify.com/track/4JGtRHnWyaNq7FIOZoBdPe"
+    },
+    {
+      "added_at": "2025-06-26 15:53:58",
+      "album": {
+        "name": "EP",
+        "url": "https://open.spotify.com/album/64NIyNjVtVFBy23uL5PV87"
+      },
+      "artists": [
+        {
+          "name": "Anna Barnett",
+          "url": "https://open.spotify.com/artist/2ah0mxguVUG73HhXLiOP8O"
+        }
+      ],
+      "duration_ms": 357584,
+      "name": "The Future",
+      "url": "https://open.spotify.com/track/2OVqYcvadhEjes5Rql8vvt"
     },
     {
       "added_at": "2025-06-26 15:53:58",

@@ -1,12 +1,12 @@
 {
   "description": "De la musique qu\u00e9b\u00e9coise pour tous les go\u00fbts.  Photo: dee holt",
-  "num_followers": 70819,
+  "num_followers": 70818,
   "original_name": "Qu\u00e9b\u00e9cois Contemporain",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHWAfVH5MJ7mTXIYS/hzfN9HSFhA",
+  "snapshot_id": "AAAAAKzmmzP4HHdencG8BDvs9dweDVff",
   "tracks": [
     {
       "added_at": "2026-12-18 05:02:11",
@@ -879,22 +879,6 @@
     {
       "added_at": "2026-12-18 05:02:11",
       "album": {
-        "name": "Black Cloud",
-        "url": "https://open.spotify.com/album/2D0ndfrBJoVA45FnDQC7cS"
-      },
-      "artists": [
-        {
-          "name": "Matt Holubowski",
-          "url": "https://open.spotify.com/artist/384YLF1kNQk9Ccl8pn7BSO"
-        }
-      ],
-      "duration_ms": 269653,
-      "name": "Black Cloud",
-      "url": "https://open.spotify.com/track/7jta9IhHuBzggV5khD9o4v"
-    },
-    {
-      "added_at": "2026-12-18 05:02:11",
-      "album": {
         "name": "Super bien!",
         "url": "https://open.spotify.com/album/77W5QOajnFZoldYWtIqq7I"
       },
@@ -907,38 +891,6 @@
       "duration_ms": 215288,
       "name": "Super bien!",
       "url": "https://open.spotify.com/track/3t2ya5ED1KFuHVmpn0o5Az"
-    },
-    {
-      "added_at": "2026-12-18 05:02:11",
-      "album": {
-        "name": "Magan\u00e9",
-        "url": "https://open.spotify.com/album/5PBlB7kpvAKPcyXPJ7uQvH"
-      },
-      "artists": [
-        {
-          "name": "Orange Lessard",
-          "url": "https://open.spotify.com/artist/4Y7Z6989C1MbKYFpCVtvC6"
-        }
-      ],
-      "duration_ms": 123305,
-      "name": "Magan\u00e9",
-      "url": "https://open.spotify.com/track/4I5xQzIE8Bm2OJ9MOST2Gr"
-    },
-    {
-      "added_at": "2026-12-18 05:02:11",
-      "album": {
-        "name": "Le mauvais temps",
-        "url": "https://open.spotify.com/album/5UHSXhOFwu9rDBuQ1VbkuD"
-      },
-      "artists": [
-        {
-          "name": "Marianne Beaulieu",
-          "url": "https://open.spotify.com/artist/7dqQORpq3dlRfhgMIO58uV"
-        }
-      ],
-      "duration_ms": 223906,
-      "name": "Le mauvais temps",
-      "url": "https://open.spotify.com/track/2kTHBL6bH995EHEjBFuh3a"
     },
     {
       "added_at": "2026-12-18 05:02:11",
@@ -959,6 +911,54 @@
       "duration_ms": 152266,
       "name": "Carolane",
       "url": "https://open.spotify.com/track/6CuhMhEsK1Z4ZwfyROjtpk"
+    },
+    {
+      "added_at": "2026-12-18 05:02:11",
+      "album": {
+        "name": "Magan\u00e9",
+        "url": "https://open.spotify.com/album/5PBlB7kpvAKPcyXPJ7uQvH"
+      },
+      "artists": [
+        {
+          "name": "Orange Lessard",
+          "url": "https://open.spotify.com/artist/4Y7Z6989C1MbKYFpCVtvC6"
+        }
+      ],
+      "duration_ms": 123305,
+      "name": "Magan\u00e9",
+      "url": "https://open.spotify.com/track/4I5xQzIE8Bm2OJ9MOST2Gr"
+    },
+    {
+      "added_at": "2026-12-18 05:02:11",
+      "album": {
+        "name": "Black Cloud",
+        "url": "https://open.spotify.com/album/2D0ndfrBJoVA45FnDQC7cS"
+      },
+      "artists": [
+        {
+          "name": "Matt Holubowski",
+          "url": "https://open.spotify.com/artist/384YLF1kNQk9Ccl8pn7BSO"
+        }
+      ],
+      "duration_ms": 269653,
+      "name": "Black Cloud",
+      "url": "https://open.spotify.com/track/7jta9IhHuBzggV5khD9o4v"
+    },
+    {
+      "added_at": "2026-12-18 05:02:11",
+      "album": {
+        "name": "Le mauvais temps",
+        "url": "https://open.spotify.com/album/5UHSXhOFwu9rDBuQ1VbkuD"
+      },
+      "artists": [
+        {
+          "name": "Marianne Beaulieu",
+          "url": "https://open.spotify.com/artist/7dqQORpq3dlRfhgMIO58uV"
+        }
+      ],
+      "duration_ms": 223906,
+      "name": "Le mauvais temps",
+      "url": "https://open.spotify.com/track/2kTHBL6bH995EHEjBFuh3a"
     },
     {
       "added_at": "2026-12-18 05:02:11",
@@ -1011,6 +1011,22 @@
     {
       "added_at": "2026-12-18 05:02:11",
       "album": {
+        "name": "Th\u00e9rapie familiale",
+        "url": "https://open.spotify.com/album/6Zyk9bFpLUpN1jStniPbyx"
+      },
+      "artists": [
+        {
+          "name": "Philippe Tremblay",
+          "url": "https://open.spotify.com/artist/1nqrEgQ7FWkBe0WqdJxrZ0"
+        }
+      ],
+      "duration_ms": 171000,
+      "name": "Th\u00e9rapie familiale",
+      "url": "https://open.spotify.com/track/5HEhWmYNC8gojywaZSc8S9"
+    },
+    {
+      "added_at": "2026-12-18 05:02:11",
+      "album": {
         "name": "Your Name",
         "url": "https://open.spotify.com/album/7c2k7DMQJAIYHjswxdkgsH"
       },
@@ -1023,22 +1039,6 @@
       "duration_ms": 192746,
       "name": "Your Name",
       "url": "https://open.spotify.com/track/4loIbVnRg7dZ7bOFEMrHk1"
-    },
-    {
-      "added_at": "2026-12-18 05:02:11",
-      "album": {
-        "name": "\u00c7a veut rien saou\u00e8re",
-        "url": "https://open.spotify.com/album/3rbzg7lJGKjfszf8hbu5IL"
-      },
-      "artists": [
-        {
-          "name": "Salebarbes",
-          "url": "https://open.spotify.com/artist/2k67IAknAbf9ShxGNRU2wB"
-        }
-      ],
-      "duration_ms": 159000,
-      "name": "\u00c7a veut toute aou\u00e8re",
-      "url": "https://open.spotify.com/track/6b7hOe2dM38hy46WDGFVaw"
     },
     {
       "added_at": "2026-12-18 05:02:11",
@@ -1059,18 +1059,18 @@
     {
       "added_at": "2026-12-18 05:02:11",
       "album": {
-        "name": "Th\u00e9rapie familiale",
-        "url": "https://open.spotify.com/album/6Zyk9bFpLUpN1jStniPbyx"
+        "name": "\u00c7a veut rien saou\u00e8re",
+        "url": "https://open.spotify.com/album/3rbzg7lJGKjfszf8hbu5IL"
       },
       "artists": [
         {
-          "name": "Philippe Tremblay",
-          "url": "https://open.spotify.com/artist/1nqrEgQ7FWkBe0WqdJxrZ0"
+          "name": "Salebarbes",
+          "url": "https://open.spotify.com/artist/2k67IAknAbf9ShxGNRU2wB"
         }
       ],
-      "duration_ms": 171000,
-      "name": "Th\u00e9rapie familiale",
-      "url": "https://open.spotify.com/track/5HEhWmYNC8gojywaZSc8S9"
+      "duration_ms": 159000,
+      "name": "\u00c7a veut toute aou\u00e8re",
+      "url": "https://open.spotify.com/track/6b7hOe2dM38hy46WDGFVaw"
     },
     {
       "added_at": "2026-12-18 05:02:11",
@@ -1159,22 +1159,6 @@
     {
       "added_at": "2026-12-18 05:02:11",
       "album": {
-        "name": "Reflexiones",
-        "url": "https://open.spotify.com/album/2oxeurp6jOwxCXGlNhTmeA"
-      },
-      "artists": [
-        {
-          "name": "Gabriella Olivo",
-          "url": "https://open.spotify.com/artist/16TtQYVADdkb4Ay75wCVhO"
-        }
-      ],
-      "duration_ms": 209280,
-      "name": "Me doy cuenta",
-      "url": "https://open.spotify.com/track/6TWVvpKrhxDsTV9jrQaZXy"
-    },
-    {
-      "added_at": "2026-12-18 05:02:11",
-      "album": {
         "name": "Soleil m\u00e2ch\u00e9 (Deluxe)",
         "url": "https://open.spotify.com/album/7IGfOCio5mpupVMo6isDVp"
       },
@@ -1195,6 +1179,22 @@
     {
       "added_at": "2026-12-18 05:02:11",
       "album": {
+        "name": "Reflexiones",
+        "url": "https://open.spotify.com/album/2oxeurp6jOwxCXGlNhTmeA"
+      },
+      "artists": [
+        {
+          "name": "Gabriella Olivo",
+          "url": "https://open.spotify.com/artist/16TtQYVADdkb4Ay75wCVhO"
+        }
+      ],
+      "duration_ms": 209280,
+      "name": "Me doy cuenta",
+      "url": "https://open.spotify.com/track/6TWVvpKrhxDsTV9jrQaZXy"
+    },
+    {
+      "added_at": "2026-12-18 05:02:11",
+      "album": {
         "name": "J\u2019\u00c9CRIS LES PROBL\u00c8MES QU\u2019ON EST EN TRAIN DE LAISSER \u00c0 NOS ENFANTS",
         "url": "https://open.spotify.com/album/3LL6RAPzfh8HwSYu8Xbgvv"
       },
@@ -1207,22 +1207,6 @@
       "duration_ms": 138666,
       "name": "tout ce qui m'arrive",
       "url": "https://open.spotify.com/track/3j2RLn7aiBYVW6j5zXtG1l"
-    },
-    {
-      "added_at": "2026-12-18 05:02:11",
-      "album": {
-        "name": "Sous-bois",
-        "url": "https://open.spotify.com/album/53kSoH8auDnrL91XJsWXiC"
-      },
-      "artists": [
-        {
-          "name": "Nicolas G\u00e9mus",
-          "url": "https://open.spotify.com/artist/26G3zw1ksovIyzq8pYRjXj"
-        }
-      ],
-      "duration_ms": 242053,
-      "name": "Cendres",
-      "url": "https://open.spotify.com/track/4yLkTYwLbvvqm6p4stPKz1"
     },
     {
       "added_at": "2026-12-18 05:02:11",
@@ -1243,6 +1227,22 @@
       "duration_ms": 170065,
       "name": "Astronaute - Deluxe",
       "url": "https://open.spotify.com/track/56DBXuNndPOxNfVYmX7mew"
+    },
+    {
+      "added_at": "2026-12-18 05:02:11",
+      "album": {
+        "name": "Sous-bois",
+        "url": "https://open.spotify.com/album/53kSoH8auDnrL91XJsWXiC"
+      },
+      "artists": [
+        {
+          "name": "Nicolas G\u00e9mus",
+          "url": "https://open.spotify.com/artist/26G3zw1ksovIyzq8pYRjXj"
+        }
+      ],
+      "duration_ms": 242053,
+      "name": "Cendres",
+      "url": "https://open.spotify.com/track/4yLkTYwLbvvqm6p4stPKz1"
     },
     {
       "added_at": "2026-12-18 05:02:11",

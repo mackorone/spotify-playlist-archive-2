@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Lvxss1qTW2.md) - [plain]
 
 > The future hits of today\. Up Next: Scottyolorin
 
-[Spotify](https://open.spotify.com/user/spotify) - 127,120 likes - 82 songs - 3 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 127,196 likes - 82 songs - 3 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -91,4 +91,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Lvxss1qTW2.md) - [plain]
 | 81 | [63](https://open.spotify.com/track/6Toccoku3ugDA7e0JcKWuz) | [Evado](https://open.spotify.com/artist/3Fxgn8HF9tsKFtHaOVBqIt) | [63](https://open.spotify.com/album/061mecSKU6Z31nZujYUQaO) | 3:45 |
 | 82 | [Drown](https://open.spotify.com/track/5E5bLHiNsdt4G8sGuY8r2k) | [Morravey](https://open.spotify.com/artist/7CIv1IE8oNZQwpeQGHDofV) | [Little Miss Sunshine](https://open.spotify.com/album/7EYTEeaHaO8361CgGRNK7f) | 2:34 |
 
-Snapshot ID: `AAAAANb9cqJ6SdK95QEE4S53BXsYybAJ`
+Snapshot ID: `AAAAAFlMOYcoH3q7wITg3F4kQ6lnQAVJ`

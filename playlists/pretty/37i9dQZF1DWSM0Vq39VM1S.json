@@ -1,12 +1,12 @@
 {
   "description": "C'est parti pour une bonne journ\u00e9e.",
-  "num_followers": 387921,
+  "num_followers": 387894,
   "original_name": "R\u00e9veil en douceur",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIh90wQlZ2NCZczkOsGkvIQWrGln",
+  "snapshot_id": "AAAAAKhyN6s7L5X1j5Rd6JB9/O18iX+c",
   "tracks": [
     {
       "added_at": "2026-12-18 11:56:15",
@@ -415,22 +415,6 @@
     {
       "added_at": "2026-12-18 11:56:15",
       "album": {
-        "name": "After the First Kiss",
-        "url": "https://open.spotify.com/album/1Cvw7CEYBIp4ptnA3UzDxO"
-      },
-      "artists": [
-        {
-          "name": "Faye Webster",
-          "url": "https://open.spotify.com/artist/5szilpXHcwOqnyKLqGco5j"
-        }
-      ],
-      "duration_ms": 214756,
-      "name": "After the First Kiss",
-      "url": "https://open.spotify.com/track/5bPwGutk2BKA46R4hQuZZ0"
-    },
-    {
-      "added_at": "2026-12-18 11:56:15",
-      "album": {
         "name": "Satin Psicodelic",
         "url": "https://open.spotify.com/album/1HRzxvSMJSc6sNHrU2JA1W"
       },
@@ -443,6 +427,22 @@
       "duration_ms": 324130,
       "name": "Mornin Dew",
       "url": "https://open.spotify.com/track/6bxtai04eVsvV7IZGqOXMy"
+    },
+    {
+      "added_at": "2026-12-18 11:56:15",
+      "album": {
+        "name": "After the First Kiss",
+        "url": "https://open.spotify.com/album/1Cvw7CEYBIp4ptnA3UzDxO"
+      },
+      "artists": [
+        {
+          "name": "Faye Webster",
+          "url": "https://open.spotify.com/artist/5szilpXHcwOqnyKLqGco5j"
+        }
+      ],
+      "duration_ms": 214756,
+      "name": "After the First Kiss",
+      "url": "https://open.spotify.com/track/5bPwGutk2BKA46R4hQuZZ0"
     },
     {
       "added_at": "2026-12-18 11:56:15",
@@ -615,6 +615,22 @@
     {
       "added_at": "2026-12-18 11:56:15",
       "album": {
+        "name": "world in colour",
+        "url": "https://open.spotify.com/album/4lFCl7TMMa72OdcRfKRRu8"
+      },
+      "artists": [
+        {
+          "name": "Vancouver Sleep Clinic",
+          "url": "https://open.spotify.com/artist/77BznF1Dr1k5KyEZ6Nn3jB"
+        }
+      ],
+      "duration_ms": 181375,
+      "name": "world in colour",
+      "url": "https://open.spotify.com/track/55OcBDAg6BGKvBOmLBQjD3"
+    },
+    {
+      "added_at": "2026-12-18 11:56:15",
+      "album": {
         "name": "Unforgivable Things",
         "url": "https://open.spotify.com/album/2Q268vFBrWzAj28Hv7vtgC"
       },
@@ -651,26 +667,6 @@
     {
       "added_at": "2026-12-18 11:56:15",
       "album": {
-        "name": "Some Birds Don't Fly",
-        "url": "https://open.spotify.com/album/28GN4GapBzVeGu3fcYOTRo"
-      },
-      "artists": [
-        {
-          "name": "Gotts Street Park",
-          "url": "https://open.spotify.com/artist/2hwy5DELim1AxB1sHPqn4y"
-        },
-        {
-          "name": "Matt Maltese",
-          "url": "https://open.spotify.com/artist/12j6dJrPXanCBwY599pZxf"
-        }
-      ],
-      "duration_ms": 206480,
-      "name": "Some Birds Don't Fly",
-      "url": "https://open.spotify.com/track/3zUh0LEFrPjlnKUm3krD8C"
-    },
-    {
-      "added_at": "2026-12-18 11:56:15",
-      "album": {
         "name": "Disarray",
         "url": "https://open.spotify.com/album/5PnRdsovy10n2k5l4J6KqW"
       },
@@ -699,6 +695,26 @@
       "duration_ms": 285026,
       "name": "Forever",
       "url": "https://open.spotify.com/track/6F67iZ1PGel8iMkLipvTIY"
+    },
+    {
+      "added_at": "2026-12-18 11:56:15",
+      "album": {
+        "name": "Some Birds Don't Fly",
+        "url": "https://open.spotify.com/album/28GN4GapBzVeGu3fcYOTRo"
+      },
+      "artists": [
+        {
+          "name": "Gotts Street Park",
+          "url": "https://open.spotify.com/artist/2hwy5DELim1AxB1sHPqn4y"
+        },
+        {
+          "name": "Matt Maltese",
+          "url": "https://open.spotify.com/artist/12j6dJrPXanCBwY599pZxf"
+        }
+      ],
+      "duration_ms": 206480,
+      "name": "Some Birds Don't Fly",
+      "url": "https://open.spotify.com/track/3zUh0LEFrPjlnKUm3krD8C"
     },
     {
       "added_at": "2026-12-18 11:56:15",
@@ -739,22 +755,6 @@
     {
       "added_at": "2026-12-18 11:56:15",
       "album": {
-        "name": "world in colour",
-        "url": "https://open.spotify.com/album/4lFCl7TMMa72OdcRfKRRu8"
-      },
-      "artists": [
-        {
-          "name": "Vancouver Sleep Clinic",
-          "url": "https://open.spotify.com/artist/77BznF1Dr1k5KyEZ6Nn3jB"
-        }
-      ],
-      "duration_ms": 181375,
-      "name": "world in colour",
-      "url": "https://open.spotify.com/track/55OcBDAg6BGKvBOmLBQjD3"
-    },
-    {
-      "added_at": "2026-12-18 11:56:15",
-      "album": {
         "name": "Horsepower For The Streets (Deluxe Version)",
         "url": "https://open.spotify.com/album/7b2eQ7mqxXZDq5GqF6agfP"
       },
@@ -787,22 +787,6 @@
     {
       "added_at": "2026-12-18 11:56:15",
       "album": {
-        "name": "Old Man",
-        "url": "https://open.spotify.com/album/7kAoW0zL7wkpCrkMk1lFP5"
-      },
-      "artists": [
-        {
-          "name": "Tom Misch",
-          "url": "https://open.spotify.com/artist/1uiEZYehlNivdK3iQyAbye"
-        }
-      ],
-      "duration_ms": 207242,
-      "name": "Old Man",
-      "url": "https://open.spotify.com/track/5KjR1RHch1sHoG7kr5Aazg"
-    },
-    {
-      "added_at": "2026-12-18 11:56:15",
-      "album": {
         "name": "Coming Home",
         "url": "https://open.spotify.com/album/39JRixi3qOjhXvEWjvigfT"
       },
@@ -815,6 +799,22 @@
       "duration_ms": 218962,
       "name": "Coming Home",
       "url": "https://open.spotify.com/track/4XMjBid32yY7UsphrpJevX"
+    },
+    {
+      "added_at": "2026-12-18 11:56:15",
+      "album": {
+        "name": "Old Man",
+        "url": "https://open.spotify.com/album/7kAoW0zL7wkpCrkMk1lFP5"
+      },
+      "artists": [
+        {
+          "name": "Tom Misch",
+          "url": "https://open.spotify.com/artist/1uiEZYehlNivdK3iQyAbye"
+        }
+      ],
+      "duration_ms": 207242,
+      "name": "Old Man",
+      "url": "https://open.spotify.com/track/5KjR1RHch1sHoG7kr5Aazg"
     },
     {
       "added_at": "2026-12-18 11:56:15",
@@ -871,22 +871,6 @@
     {
       "added_at": "2026-12-18 11:56:15",
       "album": {
-        "name": "Una lunghissima ombra",
-        "url": "https://open.spotify.com/album/53VuM2XxkSpzalMQqmM7Jb"
-      },
-      "artists": [
-        {
-          "name": "Andrea Laszlo De Simone",
-          "url": "https://open.spotify.com/artist/2InNZR52CaeutuA8BjbfSh"
-        }
-      ],
-      "duration_ms": 389173,
-      "name": "Ricordo tattile",
-      "url": "https://open.spotify.com/track/3Gk1uoZYoQ3dq3UqCEHdDC"
-    },
-    {
-      "added_at": "2026-12-18 11:56:15",
-      "album": {
         "name": "Your Woman",
         "url": "https://open.spotify.com/album/63f4ACjDE8ucRFZgnglWOm"
       },
@@ -899,6 +883,22 @@
       "duration_ms": 228586,
       "name": "Your Woman",
       "url": "https://open.spotify.com/track/1PJEzOSG67yPOarjKAlvg6"
+    },
+    {
+      "added_at": "2026-12-18 11:56:15",
+      "album": {
+        "name": "Una lunghissima ombra",
+        "url": "https://open.spotify.com/album/53VuM2XxkSpzalMQqmM7Jb"
+      },
+      "artists": [
+        {
+          "name": "Andrea Laszlo De Simone",
+          "url": "https://open.spotify.com/artist/2InNZR52CaeutuA8BjbfSh"
+        }
+      ],
+      "duration_ms": 389173,
+      "name": "Ricordo tattile",
+      "url": "https://open.spotify.com/track/3Gk1uoZYoQ3dq3UqCEHdDC"
     },
     {
       "added_at": "2026-12-18 11:56:15",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZZbpkxU5t9L.md) - [plain]
 
 > いま話題のバイラルヒット曲をまとめてチェック。Cover: JYT
 
-[Spotify](https://open.spotify.com/user/spotify) - 230,485 likes - 60 songs - 4 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 230,478 likes - 60 songs - 4 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,29 +30,29 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZZbpkxU5t9L.md) - [plain]
 | 20 | [fragile](https://open.spotify.com/track/0mRm9OJxlTf7XNd1uT6BR5) | [Every Little Thing](https://open.spotify.com/artist/7dZHl3ZmH21XpCwvcMlnml) | [4 FORCE](https://open.spotify.com/album/6zXCBkn2CFYfEHjOK0F4Hf) | 4:49 |
 | 21 | [Celebrate](https://open.spotify.com/track/4cZM1Y6OnC7GfJ5J0kYOrr) | [KO1KEYZ](https://open.spotify.com/artist/7EuQkJNmjEkhV4TdeHNFEc) | [Celebrate](https://open.spotify.com/album/6OM5MrFfHlFGwavK0Fo3M7) | 2:32 |
 | 22 | [バディーズ](https://open.spotify.com/track/4UtXKlLiT9lJfdVa6UVFnZ) | [SixTONES](https://open.spotify.com/artist/7dhueqtbx2NVq1leXyqaNl) | [バディーズ](https://open.spotify.com/album/56eP6c78fcXlYvoLzccC3E) | 3:11 |
-| 23 | [なんてね](https://open.spotify.com/track/7zPNqoaHUQ4Xd6WaBOoYP1) | [川崎鷹也](https://open.spotify.com/artist/3BjFX1nExMNHvSaoLd1I1k) | [なんてね](https://open.spotify.com/album/2mnbHXetNND3hoFLjf1B8T) | 4:26 |
-| 24 | [Jolly Jolly](https://open.spotify.com/track/5C3OJhlC659A24jzd0yH42) | [NiziU](https://open.spotify.com/artist/3z8diLlUCkN1j9N9ZdnfBJ) | [Jolly Jolly](https://open.spotify.com/album/1BCsnVSn1spfEdYxmxiiBN) | 3:46 |
-| 25 | [ベイビー・アイラブユー](https://open.spotify.com/track/5bk7biCg9BmqOKSlTHMccP) | [TEE](https://open.spotify.com/artist/6ZAdWEKyVHu0ZMm5X3sajN) | [Kido I Raku](https://open.spotify.com/album/3OBnw7JOSfratpukvARqTB) | 5:05 |
-| 26 | [I wonder](https://open.spotify.com/track/0voOaunLYYqPHrsgXbFVlW) | [Da\-iCE](https://open.spotify.com/artist/71UIOLnsacxQHlU55TvfiH) | [MUSi\-aM](https://open.spotify.com/album/5T7DFjBp74VsO5eHFT3Kie) | 2:38 |
-| 27 | [silent](https://open.spotify.com/track/7LsVUX6kePVHSohmWmAwaO) | [SEKAI NO OWARI](https://open.spotify.com/artist/7HwzlRPa9Ad0I8rK0FPzzK) | [scent of memory](https://open.spotify.com/album/4itk7c0pByLsMzpwsajyW3) | 5:10 |
-| 28 | [R.Y.U.S.E.I.](https://open.spotify.com/track/2AVA9gTyJsZaan4PcsNHSn) | [J SOUL BROTHERS III](https://open.spotify.com/artist/1g51NlHKUXlgfvGP22m0uD) | [PLANET SEVEN](https://open.spotify.com/album/46OXLqw0s53wLDK2o22EhG) | 5:25 |
-| 29 | [WISH](https://open.spotify.com/track/0YAo0rv3XiJBAV1vZa46zo) | [ARASHI](https://open.spotify.com/artist/1XYuC1vxinTjHCNd5clB8C) | [ARASHIC](https://open.spotify.com/album/5K9FNnBANXD60gDbbzYDDv) | 4:27 |
-| 30 | [オレンジジュース](https://open.spotify.com/track/1RVXtdz4sxa4C3s6L7kw8d) | [Aimyon](https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6) | [オレンジジュース](https://open.spotify.com/album/2eB4lkc8seLXqUAYaqy6DH) | 3:28 |
-| 31 | [冬がはじまるよ](https://open.spotify.com/track/3l7GLaE6NRaPJHMcy4rYRD) | [Noriyuki Makihara](https://open.spotify.com/artist/3vVDusnDA0LcPH3NvZpoyM) | [君は僕の宝物](https://open.spotify.com/album/3a5aKQqcG1rTAUcs3qYFda) | 3:50 |
-| 32 | [雪の華](https://open.spotify.com/track/0TtmU91JvncvFvZq0KGbM1) | [Mika Nakashima](https://open.spotify.com/artist/3D73KNJRMbV45N59E8IN0F) | [はじめての中島美嘉](https://open.spotify.com/album/68H2u5DhjvAbu1vgpGfW8S) | 5:39 |
-| 33 | [ちょ待って \(feat\. Sad Kid Yaz\)](https://open.spotify.com/track/50ydtmRVfOEeDPKCjemcSR) | [Filix王](https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC), [Sad Kid Yaz](https://open.spotify.com/artist/7Am297zPt54tqwtsLQWRXs) | [大雪](https://open.spotify.com/album/1EblRHiFWn9VUO3AXmCOxs) | 2:03 |
-| 34 | [Bigger Than Big](https://open.spotify.com/track/1XmzBwsvwNjyhUMySqw29A) | [Awich](https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5), [Kohjiya](https://open.spotify.com/artist/1jn7KGhS5f79E6efpgukdK), [T\-Pablow](https://open.spotify.com/artist/0wygiZev26irRopIBGuoTR) | [Bigger Than Big](https://open.spotify.com/album/55fMaXOdSPIJtgtcEEjJbg) | 2:50 |
-| 35 | [KISS N TELL](https://open.spotify.com/track/3rBuvPQL8wiW5fBXKflqyN) | [aespa](https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE) | [KISS N TELL \(☆Taku Takahashi Remix\)](https://open.spotify.com/album/7fCaNxPQDrIPzt7sfXPMZH) | 2:46 |
-| 36 | [スノードーム](https://open.spotify.com/track/2J6OxzzZFRaZsSI7MOjjKH) | [UVERworld](https://open.spotify.com/artist/6m14xgA0m3w92UM7ujJgky) | [スノードーム](https://open.spotify.com/album/59CmIq7sMl5CcUFbltKcRV) | 4:29 |
-| 37 | [墨田区 SUMMER NIGHT](https://open.spotify.com/track/1lFYzhFI9x7wzNWW4YGmLT) | [Miraidempa](https://open.spotify.com/artist/45EuZYASyeJ7F8It1PxO54) | [墨田区 SUMMER NIGHT](https://open.spotify.com/album/6fXfSiwvnRQqbdHuDIcHpf) | 2:23 |
-| 38 | [Afterglow](https://open.spotify.com/track/78GpE0KvSLNpGGQT6j0PrF) | [Ryosuke Yamada](https://open.spotify.com/artist/5fc4bs6XESpstwZCLCKA4q), [JEONGHAN](https://open.spotify.com/artist/6KDLlQYeeqUe5OQ2JrdNzF) | [Afterglow](https://open.spotify.com/album/1ukxfx8q6PaSva1DI4UmPZ) | 3:52 |
-| 39 | [Next To Ya](https://open.spotify.com/track/2NfQEDwfAj7u40UYcIF9tk) | [chotokkyu](https://open.spotify.com/artist/0udR1QMfgT37SQnL1QClTU) | [エトランス・フィーバー](https://open.spotify.com/album/5bFmpxKqHCiNEvzKbPvefN) | 3:32 |
-| 40 | [篩](https://open.spotify.com/track/4zMuc05commIBbNMwjXHdF) | [TAKARA](https://open.spotify.com/artist/1jud6e6wDZvCfqWeAcEZk0) | [篩](https://open.spotify.com/album/2PoseKHG4GYgX9qYGtu9gn) | 2:51 |
-| 41 | [Underneath the Tree](https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ) | 3:49 |
-| 42 | [寒い夜だから・・・](https://open.spotify.com/track/721Lir416rbup9y0BGTDLk) | [TRF](https://open.spotify.com/artist/74UwkYjA5WAPyrTYFO3mW9) | [TRF 15th Anniversary BEST \- MEMORIES \-](https://open.spotify.com/album/4HP7diHmPqKm20Jn0LVrVR) | 5:08 |
-| 43 | [鬼ヶ島](https://open.spotify.com/track/43EeCJAnw8N3iDOlWdqAa3) | [Bialystocks](https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe) | [Savanna](https://open.spotify.com/album/4GUCeqWjy7QLi0H5JmR2MC) | 4:23 |
-| 44 | [三日月](https://open.spotify.com/track/5SDVaYU4nfaIV0rNSlWSCa) | [ayaka](https://open.spotify.com/artist/22FsmLO3ZyvgWBy5QbfcQi) | [First Message](https://open.spotify.com/album/4kKWJldQVEEeXIBIStjReI) | 4:39 |
-| 45 | [DEMON'S SHOT](https://open.spotify.com/track/6NDdZaUIXJfto2riSCDQcQ) | [Aiobahn +81](https://open.spotify.com/artist/3Uyka21MjsQuDzxoOFgizr), [DEMONDICE](https://open.spotify.com/artist/4IUqCINWiy7WQ6LrkhBmdt) | [DEMON'S SHOT](https://open.spotify.com/album/2wdIBhWASWShjvCm9uzili) | 4:15 |
+| 23 | [Venus \-RAPSTAR 2026\-](https://open.spotify.com/track/1xtYsjjdDG3NiyOdZZEff3) | [MADEINBEN10](https://open.spotify.com/artist/0k1GMH23HmiT7ffgRs8kkX) | [RAPSTAR 2026 RAPSTAR CAMP](https://open.spotify.com/album/6uG9VZCGbHpO6n1GVcHs5f) | 1:48 |
+| 24 | [なんてね](https://open.spotify.com/track/7zPNqoaHUQ4Xd6WaBOoYP1) | [川崎鷹也](https://open.spotify.com/artist/3BjFX1nExMNHvSaoLd1I1k) | [なんてね](https://open.spotify.com/album/2mnbHXetNND3hoFLjf1B8T) | 4:26 |
+| 25 | [Jolly Jolly](https://open.spotify.com/track/5C3OJhlC659A24jzd0yH42) | [NiziU](https://open.spotify.com/artist/3z8diLlUCkN1j9N9ZdnfBJ) | [Jolly Jolly](https://open.spotify.com/album/1BCsnVSn1spfEdYxmxiiBN) | 3:46 |
+| 26 | [ベイビー・アイラブユー](https://open.spotify.com/track/5bk7biCg9BmqOKSlTHMccP) | [TEE](https://open.spotify.com/artist/6ZAdWEKyVHu0ZMm5X3sajN) | [Kido I Raku](https://open.spotify.com/album/3OBnw7JOSfratpukvARqTB) | 5:05 |
+| 27 | [I wonder](https://open.spotify.com/track/0voOaunLYYqPHrsgXbFVlW) | [Da\-iCE](https://open.spotify.com/artist/71UIOLnsacxQHlU55TvfiH) | [MUSi\-aM](https://open.spotify.com/album/5T7DFjBp74VsO5eHFT3Kie) | 2:38 |
+| 28 | [silent](https://open.spotify.com/track/7LsVUX6kePVHSohmWmAwaO) | [SEKAI NO OWARI](https://open.spotify.com/artist/7HwzlRPa9Ad0I8rK0FPzzK) | [scent of memory](https://open.spotify.com/album/4itk7c0pByLsMzpwsajyW3) | 5:10 |
+| 29 | [R.Y.U.S.E.I.](https://open.spotify.com/track/2AVA9gTyJsZaan4PcsNHSn) | [J SOUL BROTHERS III](https://open.spotify.com/artist/1g51NlHKUXlgfvGP22m0uD) | [PLANET SEVEN](https://open.spotify.com/album/46OXLqw0s53wLDK2o22EhG) | 5:25 |
+| 30 | [WISH](https://open.spotify.com/track/0YAo0rv3XiJBAV1vZa46zo) | [ARASHI](https://open.spotify.com/artist/1XYuC1vxinTjHCNd5clB8C) | [ARASHIC](https://open.spotify.com/album/5K9FNnBANXD60gDbbzYDDv) | 4:27 |
+| 31 | [オレンジジュース](https://open.spotify.com/track/1RVXtdz4sxa4C3s6L7kw8d) | [Aimyon](https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6) | [オレンジジュース](https://open.spotify.com/album/2eB4lkc8seLXqUAYaqy6DH) | 3:28 |
+| 32 | [冬がはじまるよ](https://open.spotify.com/track/3l7GLaE6NRaPJHMcy4rYRD) | [Noriyuki Makihara](https://open.spotify.com/artist/3vVDusnDA0LcPH3NvZpoyM) | [君は僕の宝物](https://open.spotify.com/album/3a5aKQqcG1rTAUcs3qYFda) | 3:50 |
+| 33 | [雪の華](https://open.spotify.com/track/0TtmU91JvncvFvZq0KGbM1) | [Mika Nakashima](https://open.spotify.com/artist/3D73KNJRMbV45N59E8IN0F) | [はじめての中島美嘉](https://open.spotify.com/album/68H2u5DhjvAbu1vgpGfW8S) | 5:39 |
+| 34 | [ちょ待って \(feat\. Sad Kid Yaz\)](https://open.spotify.com/track/50ydtmRVfOEeDPKCjemcSR) | [Filix王](https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC), [Sad Kid Yaz](https://open.spotify.com/artist/7Am297zPt54tqwtsLQWRXs) | [大雪](https://open.spotify.com/album/1EblRHiFWn9VUO3AXmCOxs) | 2:03 |
+| 35 | [Bigger Than Big](https://open.spotify.com/track/1XmzBwsvwNjyhUMySqw29A) | [Awich](https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5), [Kohjiya](https://open.spotify.com/artist/1jn7KGhS5f79E6efpgukdK), [T\-Pablow](https://open.spotify.com/artist/0wygiZev26irRopIBGuoTR) | [Bigger Than Big](https://open.spotify.com/album/55fMaXOdSPIJtgtcEEjJbg) | 2:50 |
+| 36 | [KISS N TELL](https://open.spotify.com/track/3rBuvPQL8wiW5fBXKflqyN) | [aespa](https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE) | [KISS N TELL \(☆Taku Takahashi Remix\)](https://open.spotify.com/album/7fCaNxPQDrIPzt7sfXPMZH) | 2:46 |
+| 37 | [スノードーム](https://open.spotify.com/track/2J6OxzzZFRaZsSI7MOjjKH) | [UVERworld](https://open.spotify.com/artist/6m14xgA0m3w92UM7ujJgky) | [スノードーム](https://open.spotify.com/album/59CmIq7sMl5CcUFbltKcRV) | 4:29 |
+| 38 | [墨田区 SUMMER NIGHT](https://open.spotify.com/track/1lFYzhFI9x7wzNWW4YGmLT) | [Miraidempa](https://open.spotify.com/artist/45EuZYASyeJ7F8It1PxO54) | [墨田区 SUMMER NIGHT](https://open.spotify.com/album/6fXfSiwvnRQqbdHuDIcHpf) | 2:23 |
+| 39 | [Afterglow](https://open.spotify.com/track/78GpE0KvSLNpGGQT6j0PrF) | [Ryosuke Yamada](https://open.spotify.com/artist/5fc4bs6XESpstwZCLCKA4q), [JEONGHAN](https://open.spotify.com/artist/6KDLlQYeeqUe5OQ2JrdNzF) | [Afterglow](https://open.spotify.com/album/1ukxfx8q6PaSva1DI4UmPZ) | 3:52 |
+| 40 | [Next To Ya](https://open.spotify.com/track/2NfQEDwfAj7u40UYcIF9tk) | [chotokkyu](https://open.spotify.com/artist/0udR1QMfgT37SQnL1QClTU) | [エトランス・フィーバー](https://open.spotify.com/album/5bFmpxKqHCiNEvzKbPvefN) | 3:32 |
+| 41 | [篩](https://open.spotify.com/track/4zMuc05commIBbNMwjXHdF) | [TAKARA](https://open.spotify.com/artist/1jud6e6wDZvCfqWeAcEZk0) | [篩](https://open.spotify.com/album/2PoseKHG4GYgX9qYGtu9gn) | 2:51 |
+| 42 | [Underneath the Tree](https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ) | 3:49 |
+| 43 | [寒い夜だから・・・](https://open.spotify.com/track/721Lir416rbup9y0BGTDLk) | [TRF](https://open.spotify.com/artist/74UwkYjA5WAPyrTYFO3mW9) | [TRF 15th Anniversary BEST \- MEMORIES \-](https://open.spotify.com/album/4HP7diHmPqKm20Jn0LVrVR) | 5:08 |
+| 44 | [鬼ヶ島](https://open.spotify.com/track/43EeCJAnw8N3iDOlWdqAa3) | [Bialystocks](https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe) | [Savanna](https://open.spotify.com/album/4GUCeqWjy7QLi0H5JmR2MC) | 4:23 |
+| 45 | [三日月](https://open.spotify.com/track/5SDVaYU4nfaIV0rNSlWSCa) | [ayaka](https://open.spotify.com/artist/22FsmLO3ZyvgWBy5QbfcQi) | [First Message](https://open.spotify.com/album/4kKWJldQVEEeXIBIStjReI) | 4:39 |
 | 46 | [会社、辞めます。 \- Japanese ver.](https://open.spotify.com/track/0OVGAVLW9sZ8Vp82lOwCn5) | [SOYEON](https://open.spotify.com/artist/6Xg22wJOAcnvPUfk5WvODH) | [会社、辞めます。 \(Japanese ver.\)](https://open.spotify.com/album/6R69cNeRpONZrmJhzvs14f) | 3:32 |
 | 47 | [PARTY TIME](https://open.spotify.com/track/0sxvbW8iIaPoRp1GGJJo6D) | [CUTIE STREET](https://open.spotify.com/artist/3PLCOySHJ9zwED5yZvDtPZ) | [CUTIE LAND](https://open.spotify.com/album/5mfB4KtMZuFAQ3eMojAuFw) | 2:58 |
 | 48 | [Slow & Easy](https://open.spotify.com/track/4b5oBON2DgamONUxvP4JyQ) | [HIRAIDAI](https://open.spotify.com/artist/7JthQ6zwNzfxRfIEjp6wUs) | [Slow & Easy](https://open.spotify.com/album/0LLMweYMQL9FSdHortnpx8) | 3:35 |
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZZbpkxU5t9L.md) - [plain]
 | 59 | [すてきなホリデイ \- 2026 Remaster](https://open.spotify.com/track/0my49TRSPCya66jsYUGAc1) | [Mariya Takeuchi](https://open.spotify.com/artist/3WwGRA2o4Ux1RRMYaYDh7N) | [Bon Appétit! \(2026 Edition; 2026 Remaster\)](https://open.spotify.com/album/1FFMi0OqHdWqne6JgWpjqV) | 4:37 |
 | 60 | [楓](https://open.spotify.com/track/0b7IBgZjedM53ufZV4f4CL) | [SPITZ](https://open.spotify.com/artist/5kjGRHClVacSyllOUqU1S0) | [フェイクファー](https://open.spotify.com/album/5ZBM9scaALwFaVODbGmPMc) | 5:25 |
 
-Snapshot ID: `AAAAAMvy5D1mQSMpBE3NUeT7bDbVaEXd`
+Snapshot ID: `AAAAAGni8vcIgzkrgDagdBSb/o4bNA2t`

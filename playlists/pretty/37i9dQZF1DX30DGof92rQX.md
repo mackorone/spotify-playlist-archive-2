@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30DGof92rQX.md) - [plain]
 
 > Latest Pakistani pop releases\. Like this? Listen to the Pop hits in <a href="https://open.spotify.com/playlist/37i9dQZF1DWZj47aylvVUN?si=3569b01a867d4b2b"> Pakistani Pop</a>\. Cover \- Hania Aamir
 
-[Spotify](https://open.spotify.com/user/spotify) - 23,271 likes - 123 songs - 6 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 23,301 likes - 123 songs - 6 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -132,4 +132,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30DGof92rQX.md) - [plain]
 | 122 | [Aao Naa](https://open.spotify.com/track/62xwyfS8PkMT2gNm7B7PJH) | [Sajjal Zee](https://open.spotify.com/artist/7eHxcO6Pl6PQMXXwLSeI1E) | [Aao Naa](https://open.spotify.com/album/4qfPwU4CXAjZV9RP2S9blS) | 3:02 |
 | 123 | [Safarnama](https://open.spotify.com/track/3biLaInk6jObVctUjcgrcQ) | [AUR](https://open.spotify.com/artist/2cjQTf2J5yCaNY8qHpW855) | [Safarnama](https://open.spotify.com/album/7btWv7FKrWEUqnT98g3ITC) | 3:43 |
 
-Snapshot ID: `AAAAAINXedmO7Oy6tumEANmRcloihDZ+`
+Snapshot ID: `AAAAADxkNnXMp7UXElk+qfgwDzaUl7ln`

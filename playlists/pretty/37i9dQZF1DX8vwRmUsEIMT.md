@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vwRmUsEIMT.md) - [plain]
 
 > All the new music you need to hear right now\. Cover: Don Toliver
 
-[Spotify](https://open.spotify.com/user/spotify) - 614,092 likes - 80 songs - 4 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 614,077 likes - 80 songs - 4 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vwRmUsEIMT.md) - [plain]
 | 79 | [Torn \(feat\. Dolly Parton\)](https://open.spotify.com/track/28voksbZPIhS2dJV6iLS1h) | [U2](https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ), [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Carnaval De Luz](https://open.spotify.com/album/07Q9bUJarYrFjhxofoenM0) | 4:30 |
 | 80 | [Everybody's Leaving](https://open.spotify.com/track/5ijSQwNVtyHAOZmaZuypAI) | [December 10](https://open.spotify.com/artist/3QvfzWcCo67s7bhOYEz5Tr) | [Everybody's Leaving](https://open.spotify.com/album/2V6eJLWNrqr0VVhZeWJSaq) | 3:00 |
 
-Snapshot ID: `AAAAANRuxRI2iUMM9hvIjHpLvzspRD79`
+Snapshot ID: `AAAAADfOZsGKj/6GfJuoCLhgt3U3EJUF`

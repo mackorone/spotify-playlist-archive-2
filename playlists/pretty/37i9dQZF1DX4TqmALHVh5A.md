@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4TqmALHVh5A.md) - [plain]
 
 > La scène française branchée sur courant alternatif\. Photo: St Graal.
 
-[Spotify](https://open.spotify.com/user/spotify) - 119,880 likes - 50 songs - 2 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 119,885 likes - 50 songs - 2 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4TqmALHVh5A.md) - [plain]
 | 49 | [Amour cowboy](https://open.spotify.com/track/50a2na7jfYRMMaTk27H00T) | [Elle en été](https://open.spotify.com/artist/3clftljp65DnlVlGRRneEW) | [qui es\-tu \(pour de vrai\) ?](https://open.spotify.com/album/5Rd8KY6vAN3iVuf2yvJJPN) | 2:27 |
 | 50 | [les avis](https://open.spotify.com/track/5onrNrMHrx84uZOFQzjzun) | [Spider ZED](https://open.spotify.com/artist/4kAzmAcboZ0F6bCCb4jj8I) | [les avis](https://open.spotify.com/album/5cYDpMZoijhv5qiknimyvi) | 1:58 |
 
-Snapshot ID: `AAAAAOVNe4WyZmCfQC5jRM+pl4HCFRZo`
+Snapshot ID: `AAAAAKBwTjghj2ZXCDrBy2aCmSzka50T`

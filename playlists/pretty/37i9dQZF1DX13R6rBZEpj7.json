@@ -1,12 +1,12 @@
 {
   "description": "Turn up the volume for some filthy bassline! ",
-  "num_followers": 289488,
+  "num_followers": 289500,
   "original_name": "Bassline Bangers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAM8bgxVJKNdotnVNXZSXrqLwXHj3",
+  "snapshot_id": "AAAAAKXKviqDZxQzrOg4j2ok74/iBxj9",
   "tracks": [
     {
       "added_at": "2026-11-05 13:22:27",
@@ -119,38 +119,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "We Want Bass",
-        "url": "https://open.spotify.com/album/4aXFpQRlFuW6bE8Fyq5ML7"
-      },
-      "artists": [
-        {
-          "name": "Dizzee Rascal",
-          "url": "https://open.spotify.com/artist/0gusqTJKxtU1UTmNRMHZcv"
-        }
-      ],
-      "duration_ms": 154525,
-      "name": "Foxtrot Oscar",
-      "url": "https://open.spotify.com/track/1BgZyTf26WaeUMeDtBspC2"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
-        "name": "What U Need",
-        "url": "https://open.spotify.com/album/5opMegHPg0ZOeidEbGngm3"
-      },
-      "artists": [
-        {
-          "name": "Dizzee Rascal",
-          "url": "https://open.spotify.com/artist/0gusqTJKxtU1UTmNRMHZcv"
-        }
-      ],
-      "duration_ms": 152000,
-      "name": "What U Need",
-      "url": "https://open.spotify.com/track/0QPTbN7pEoV44fdRhrDfBp"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "Kiss",
         "url": "https://open.spotify.com/album/0LaIuYL7mFn8DoECEnacBM"
       },
@@ -171,6 +139,22 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
+        "name": "What U Need",
+        "url": "https://open.spotify.com/album/5opMegHPg0ZOeidEbGngm3"
+      },
+      "artists": [
+        {
+          "name": "Dizzee Rascal",
+          "url": "https://open.spotify.com/artist/0gusqTJKxtU1UTmNRMHZcv"
+        }
+      ],
+      "duration_ms": 152000,
+      "name": "What U Need",
+      "url": "https://open.spotify.com/track/0QPTbN7pEoV44fdRhrDfBp"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
         "name": "Breaka Breaka",
         "url": "https://open.spotify.com/album/09OOjJikUHGZZ0nULvH3Vp"
       },
@@ -187,26 +171,6 @@
       "duration_ms": 218823,
       "name": "Breaka Breaka",
       "url": "https://open.spotify.com/track/3q2bl0SmrWfeQVr8a0ngzg"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
-        "name": "Send It",
-        "url": "https://open.spotify.com/album/2HVAcvYkOAxaM5Oj37ce9H"
-      },
-      "artists": [
-        {
-          "name": "TS7",
-          "url": "https://open.spotify.com/artist/4EV6hgVc6KD0SFOIJJLFki"
-        },
-        {
-          "name": "K Dot",
-          "url": "https://open.spotify.com/artist/76jXqVvxWJNHFGF5DDkVjb"
-        }
-      ],
-      "duration_ms": 112941,
-      "name": "Send It",
-      "url": "https://open.spotify.com/track/3H2PlQre363vbV1rFMWDri"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -247,22 +211,22 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "About You",
-        "url": "https://open.spotify.com/album/0t2P1TFNF68buz6bGglrSX"
+        "name": "Send It",
+        "url": "https://open.spotify.com/album/2HVAcvYkOAxaM5Oj37ce9H"
       },
       "artists": [
         {
-          "name": "Cru2",
-          "url": "https://open.spotify.com/artist/6uvHjbvYhxT5K481Ph53H1"
+          "name": "TS7",
+          "url": "https://open.spotify.com/artist/4EV6hgVc6KD0SFOIJJLFki"
         },
         {
-          "name": "Mikey B",
-          "url": "https://open.spotify.com/artist/5WVfrnCWJYHvQEUIc1ViWy"
+          "name": "K Dot",
+          "url": "https://open.spotify.com/artist/76jXqVvxWJNHFGF5DDkVjb"
         }
       ],
-      "duration_ms": 221142,
-      "name": "About You",
-      "url": "https://open.spotify.com/track/0xOIKJvWjFF6dO27qS1Mij"
+      "duration_ms": 112941,
+      "name": "Send It",
+      "url": "https://open.spotify.com/track/3H2PlQre363vbV1rFMWDri"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -283,6 +247,42 @@
       "duration_ms": 139392,
       "name": "Talk That Talk",
       "url": "https://open.spotify.com/track/7goNyEd2JCqUkc402Z9VEL"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "About You",
+        "url": "https://open.spotify.com/album/0t2P1TFNF68buz6bGglrSX"
+      },
+      "artists": [
+        {
+          "name": "Cru2",
+          "url": "https://open.spotify.com/artist/6uvHjbvYhxT5K481Ph53H1"
+        },
+        {
+          "name": "Mikey B",
+          "url": "https://open.spotify.com/artist/5WVfrnCWJYHvQEUIc1ViWy"
+        }
+      ],
+      "duration_ms": 221142,
+      "name": "About You",
+      "url": "https://open.spotify.com/track/0xOIKJvWjFF6dO27qS1Mij"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "We Want Bass",
+        "url": "https://open.spotify.com/album/4aXFpQRlFuW6bE8Fyq5ML7"
+      },
+      "artists": [
+        {
+          "name": "Dizzee Rascal",
+          "url": "https://open.spotify.com/artist/0gusqTJKxtU1UTmNRMHZcv"
+        }
+      ],
+      "duration_ms": 154525,
+      "name": "Foxtrot Oscar",
+      "url": "https://open.spotify.com/track/1BgZyTf26WaeUMeDtBspC2"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -419,26 +419,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "No Scrubs",
-        "url": "https://open.spotify.com/album/3vwy4dHvWHDHU74ntg7uNk"
-      },
-      "artists": [
-        {
-          "name": "Alex Kirsch",
-          "url": "https://open.spotify.com/artist/2ig7zZb5EHflZxLxiDEDMh"
-        },
-        {
-          "name": "Samira",
-          "url": "https://open.spotify.com/artist/0QmyeiU8zjcckReXT6sjuT"
-        }
-      ],
-      "duration_ms": 122142,
-      "name": "No Scrubs",
-      "url": "https://open.spotify.com/track/7CeLkGulKy70BsPIfduFF3"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "I Wanna Feel",
         "url": "https://open.spotify.com/album/21JGUmeznYAUfMYEzcmehG"
       },
@@ -459,6 +439,26 @@
       "duration_ms": 124137,
       "name": "I Wanna Feel",
       "url": "https://open.spotify.com/track/12ZH1XMqc7f9bGbVKawv47"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "No Scrubs",
+        "url": "https://open.spotify.com/album/3vwy4dHvWHDHU74ntg7uNk"
+      },
+      "artists": [
+        {
+          "name": "Alex Kirsch",
+          "url": "https://open.spotify.com/artist/2ig7zZb5EHflZxLxiDEDMh"
+        },
+        {
+          "name": "Samira",
+          "url": "https://open.spotify.com/artist/0QmyeiU8zjcckReXT6sjuT"
+        }
+      ],
+      "duration_ms": 122142,
+      "name": "No Scrubs",
+      "url": "https://open.spotify.com/track/7CeLkGulKy70BsPIfduFF3"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -743,26 +743,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "Badboy Sound",
-        "url": "https://open.spotify.com/album/171953icTQTYTDPCeSeHvM"
-      },
-      "artists": [
-        {
-          "name": "Window Kid",
-          "url": "https://open.spotify.com/artist/0Gt5eU7AuKfotkBLgjyg9p"
-        },
-        {
-          "name": "Sir Spyro",
-          "url": "https://open.spotify.com/artist/620OB54yrIruI9dcHX41zT"
-        }
-      ],
-      "duration_ms": 138673,
-      "name": "Badboy Sound",
-      "url": "https://open.spotify.com/track/7sT8kWuG2No88ltkdHnSjC"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "The Things That We Should Say",
         "url": "https://open.spotify.com/album/5hKTOpcOjDIuADjCPGDtTv"
       },
@@ -779,6 +759,26 @@
       "duration_ms": 128394,
       "name": "The Things That We Should Say",
       "url": "https://open.spotify.com/track/0Oxp5ffTLYpazt1SehzCx6"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "Badboy Sound",
+        "url": "https://open.spotify.com/album/171953icTQTYTDPCeSeHvM"
+      },
+      "artists": [
+        {
+          "name": "Window Kid",
+          "url": "https://open.spotify.com/artist/0Gt5eU7AuKfotkBLgjyg9p"
+        },
+        {
+          "name": "Sir Spyro",
+          "url": "https://open.spotify.com/artist/620OB54yrIruI9dcHX41zT"
+        }
+      ],
+      "duration_ms": 138673,
+      "name": "Badboy Sound",
+      "url": "https://open.spotify.com/track/7sT8kWuG2No88ltkdHnSjC"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -987,6 +987,26 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
+        "name": "Big Truck",
+        "url": "https://open.spotify.com/album/090rtFIJpMnIczAXQWlHmi"
+      },
+      "artists": [
+        {
+          "name": "SIDEQUEST",
+          "url": "https://open.spotify.com/artist/3ke2GnEqLKvhIYrtaRY24x"
+        },
+        {
+          "name": "J Fado",
+          "url": "https://open.spotify.com/artist/4cy8rq83cl4eKpRWRK9hyM"
+        }
+      ],
+      "duration_ms": 111428,
+      "name": "Big Truck",
+      "url": "https://open.spotify.com/track/7l5BqPuW0i8ZTqfTgH5oxn"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
         "name": "Sorry I'm Like This",
         "url": "https://open.spotify.com/album/5JXnm6iu35ZAR9mjswrILS"
       },
@@ -1007,26 +1027,6 @@
       "duration_ms": 172904,
       "name": "Sorry I'm Like This",
       "url": "https://open.spotify.com/track/4F3aBBLzNf56Yx23TZFfgJ"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
-        "name": "Big Truck",
-        "url": "https://open.spotify.com/album/090rtFIJpMnIczAXQWlHmi"
-      },
-      "artists": [
-        {
-          "name": "SIDEQUEST",
-          "url": "https://open.spotify.com/artist/3ke2GnEqLKvhIYrtaRY24x"
-        },
-        {
-          "name": "J Fado",
-          "url": "https://open.spotify.com/artist/4cy8rq83cl4eKpRWRK9hyM"
-        }
-      ],
-      "duration_ms": 111428,
-      "name": "Big Truck",
-      "url": "https://open.spotify.com/track/7l5BqPuW0i8ZTqfTgH5oxn"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -1067,6 +1067,22 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
+        "name": "It Wasn't Me",
+        "url": "https://open.spotify.com/album/1qQhcoBUWE0fxcpV3H0sck"
+      },
+      "artists": [
+        {
+          "name": "Mike Jasom",
+          "url": "https://open.spotify.com/artist/4NkFX8DIlWt8ZFL8CsdPGB"
+        }
+      ],
+      "duration_ms": 134673,
+      "name": "It Wasn't Me",
+      "url": "https://open.spotify.com/track/0e0HSHdFdrzGV4wkTiPUv3"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
         "name": "Rewind Crew",
         "url": "https://open.spotify.com/album/2gfHvl5pbe42rnIlWvIkJk"
       },
@@ -1083,22 +1099,6 @@
       "duration_ms": 165666,
       "name": "Rewind Crew",
       "url": "https://open.spotify.com/track/02rITP8XxNNuy9fVenZnnm"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
-        "name": "It Wasn't Me",
-        "url": "https://open.spotify.com/album/1qQhcoBUWE0fxcpV3H0sck"
-      },
-      "artists": [
-        {
-          "name": "Mike Jasom",
-          "url": "https://open.spotify.com/artist/4NkFX8DIlWt8ZFL8CsdPGB"
-        }
-      ],
-      "duration_ms": 134673,
-      "name": "It Wasn't Me",
-      "url": "https://open.spotify.com/track/0e0HSHdFdrzGV4wkTiPUv3"
     },
     {
       "added_at": "2026-11-05 13:22:27",

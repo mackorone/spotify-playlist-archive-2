@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSFDWzEZlALC.md) - [plain]
 
 > Indie, Pop und Rap mit deutschen Texten\. Cover: Paula Engels
 
-[Spotify](https://open.spotify.com/user/spotify) - 458,851 likes - 75 songs - 3 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 458,813 likes - 75 songs - 3 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSFDWzEZlALC.md) - [plain]
 | 74 | [vergiss uns nicht](https://open.spotify.com/track/0YI9kkHzOOLr01JU8GzePi) | [rosmarin](https://open.spotify.com/artist/1uvUgsd70vqSzaF4bl3kZK) | [BRANCHENÜBLICHE QUALITÄT EP](https://open.spotify.com/album/4LW0XW1KF3Oeao8LAwfSfk) | 2:54 |
 | 75 | [KÖNIGIN IM DRECK](https://open.spotify.com/track/6NsY9IUMJ6Fzix2hNpOGFe) | [CARLI](https://open.spotify.com/artist/669JFUZgZaJ9uuBT7cGpU6) | [KÖNIGIN IM DRECK](https://open.spotify.com/album/3J8egVrPw4TjpgfpuQVPJA) | 2:31 |
 
-Snapshot ID: `AAAAAIXeIl/MpvmbV7fSCAKi2HwiZrJ/`
+Snapshot ID: `AAAAABeTCwN7QgUBB7lxwuVui0NFWBxF`

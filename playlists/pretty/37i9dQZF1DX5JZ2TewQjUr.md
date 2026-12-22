@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5JZ2TewQjUr.md) - [plain]
 
 > 香港獨立樂隊及音樂人新浪潮集合晒喺度！記得聽真啲！Cover:   COPAK
 
-[Spotify](https://open.spotify.com/user/spotify) - 14,916 likes - 100 songs - 5 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 14,920 likes - 100 songs - 5 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5JZ2TewQjUr.md) - [plain]
 | 99 | [Hold on, hold on](https://open.spotify.com/track/1TbP7GUO4DdTDHW9VWXEuH) | [Joya](https://open.spotify.com/artist/0eVN99QzrUY98uCiqa3vcu) | [Hold on, hold on](https://open.spotify.com/album/4UEyLVnQfG243jzNbsqJGu) | 2:37 |
 | 100 | [無人駕駛](https://open.spotify.com/track/6kLR7ccSLODqsOIdTUhNmE) | [Arches](https://open.spotify.com/artist/5ngnmnu2W3UT2C1SEMkIqR) | [4](https://open.spotify.com/album/1tZS4OOoBZbwcJ6WU0fUex) | 3:26 |
 
-Snapshot ID: `AAAAAIYHRilXO2myot/yCyr+y39xP2yx`
+Snapshot ID: `AAAAAEB7SOaNMu29N7FqMQDwXtfhI6pP`

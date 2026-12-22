@@ -1,12 +1,12 @@
 {
   "description": "\u200bBoogie along to doo-wop's greatest hits.",
-  "num_followers": 252560,
+  "num_followers": 252591,
   "original_name": "Doo-Wop Dee Doo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJTmZHaNSyKteqTzuQtLlQzjXO0F",
+  "snapshot_id": "AAAAACYRJam9gju25NAxROHrs8WQh/4U",
   "tracks": [
     {
       "added_at": "2024-07-14 11:36:52",
@@ -143,8 +143,8 @@
     {
       "added_at": "2024-07-14 11:36:52",
       "album": {
-        "name": "There's A Riot Goin' On: The Coasters On Atco",
-        "url": "https://open.spotify.com/album/1oi6aLPgSAwv3352Jtmjku"
+        "name": "The Coasters",
+        "url": "https://open.spotify.com/album/3HRX7bzilG4zT8CZ6KTdtO"
       },
       "artists": [
         {
@@ -152,9 +152,9 @@
           "url": "https://open.spotify.com/artist/3QZKZBEmr54lAVI5XvmjnM"
         }
       ],
-      "duration_ms": 141306,
-      "name": "Charlie Brown - 2007 Remaster Stereo Single Version; Remastered",
-      "url": "https://open.spotify.com/track/6t83zAQg9Efca1u1DPL930"
+      "duration_ms": 159493,
+      "name": "Searchin'",
+      "url": "https://open.spotify.com/track/5DCqNn752dBJbjM6LEtQJU"
     },
     {
       "added_at": "2024-07-14 11:36:52",
@@ -223,8 +223,8 @@
     {
       "added_at": "2024-07-14 11:36:52",
       "album": {
-        "name": "The Coasters",
-        "url": "https://open.spotify.com/album/3HRX7bzilG4zT8CZ6KTdtO"
+        "name": "There's A Riot Goin' On: The Coasters On Atco",
+        "url": "https://open.spotify.com/album/1oi6aLPgSAwv3352Jtmjku"
       },
       "artists": [
         {
@@ -232,9 +232,9 @@
           "url": "https://open.spotify.com/artist/3QZKZBEmr54lAVI5XvmjnM"
         }
       ],
-      "duration_ms": 159493,
-      "name": "Searchin'",
-      "url": "https://open.spotify.com/track/5DCqNn752dBJbjM6LEtQJU"
+      "duration_ms": 141306,
+      "name": "Charlie Brown - 2007 Remaster Stereo Single Version; Remastered",
+      "url": "https://open.spotify.com/track/6t83zAQg9Efca1u1DPL930"
     },
     {
       "added_at": "2024-07-14 11:36:52",
@@ -423,6 +423,22 @@
     {
       "added_at": "2024-07-14 11:36:52",
       "album": {
+        "name": "The Hollywood Flames",
+        "url": "https://open.spotify.com/album/6ezr8YCNogJhJv0ggSRtET"
+      },
+      "artists": [
+        {
+          "name": "The Hollywood Flames",
+          "url": "https://open.spotify.com/artist/121nZKKBmAkL8NKaXY0rkC"
+        }
+      ],
+      "duration_ms": 136333,
+      "name": "Buzz, Buzz, Buzz",
+      "url": "https://open.spotify.com/track/1rhkJsynQ42VnaJanPmNwg"
+    },
+    {
+      "added_at": "2024-07-14 11:36:52",
+      "album": {
         "name": "Dirty Dancing: Anniversary Edition",
         "url": "https://open.spotify.com/album/3LRhyjBARwKrCp28rmcmAM"
       },
@@ -451,22 +467,6 @@
       "duration_ms": 152200,
       "name": "Heartaches",
       "url": "https://open.spotify.com/track/3BfRMHhQlhDJYaiULVPgvS"
-    },
-    {
-      "added_at": "2024-07-14 11:36:52",
-      "album": {
-        "name": "The Hollywood Flames",
-        "url": "https://open.spotify.com/album/6ezr8YCNogJhJv0ggSRtET"
-      },
-      "artists": [
-        {
-          "name": "The Hollywood Flames",
-          "url": "https://open.spotify.com/artist/121nZKKBmAkL8NKaXY0rkC"
-        }
-      ],
-      "duration_ms": 136333,
-      "name": "Buzz, Buzz, Buzz",
-      "url": "https://open.spotify.com/track/1rhkJsynQ42VnaJanPmNwg"
     },
     {
       "added_at": "2024-07-14 11:36:52",
@@ -503,6 +503,22 @@
     {
       "added_at": "2024-07-14 11:36:52",
       "album": {
+        "name": "The Best Of The Penguins",
+        "url": "https://open.spotify.com/album/22MQotgEOE29gE6YnhN4Ox"
+      },
+      "artists": [
+        {
+          "name": "The Penguins",
+          "url": "https://open.spotify.com/artist/6lOk7hCr8x3O9vHwylXyHR"
+        }
+      ],
+      "duration_ms": 106760,
+      "name": "Hey Senorita",
+      "url": "https://open.spotify.com/track/4Glf7Hbi4w2PQ1cdTSZ7Hc"
+    },
+    {
+      "added_at": "2024-07-14 11:36:52",
+      "album": {
         "name": "Del Vikings Doo Wop",
         "url": "https://open.spotify.com/album/0GalVuWWpgt6JrmEb8MwLa"
       },
@@ -531,22 +547,6 @@
       "duration_ms": 136771,
       "name": "Blue Moon",
       "url": "https://open.spotify.com/track/2CghtwfbA6zkqfxRlSsSJG"
-    },
-    {
-      "added_at": "2024-07-14 11:36:52",
-      "album": {
-        "name": "The Best Of The Penguins",
-        "url": "https://open.spotify.com/album/22MQotgEOE29gE6YnhN4Ox"
-      },
-      "artists": [
-        {
-          "name": "The Penguins",
-          "url": "https://open.spotify.com/artist/6lOk7hCr8x3O9vHwylXyHR"
-        }
-      ],
-      "duration_ms": 106760,
-      "name": "Hey Senorita",
-      "url": "https://open.spotify.com/track/4Glf7Hbi4w2PQ1cdTSZ7Hc"
     },
     {
       "added_at": "2024-07-14 11:36:52",

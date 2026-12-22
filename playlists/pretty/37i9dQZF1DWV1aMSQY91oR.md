@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV1aMSQY91oR.md) - [plain]
 
 > The latest in hip\-hop, refreshed weekly\. Cover: Jeezy
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,669 likes - 50 songs - 2 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,681 likes - 50 songs - 2 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV1aMSQY91oR.md) - [plain]
 | 49 | [Dicaprio](https://open.spotify.com/track/7zHA4HF6Iibtg3pS6iW9R5) | [AR Paisley](https://open.spotify.com/artist/4CqzwlyoNSvoGeMk7NiMhd), [Jay Trak](https://open.spotify.com/artist/47SaOSOqcrxSJNZUuqpLuu) | [Dicaprio](https://open.spotify.com/album/78uc5qjrf0LN6tkIvWPSkq) | 2:04 |
 | 50 | [Gangster Bxtch \(feat\. Sexyy Red & DaBaby\)](https://open.spotify.com/track/76LNmuTJYLvGzOprNlCanJ) | [Additup](https://open.spotify.com/artist/5BDu190EjVP5kdjDQ34VMH), [Sexyy Red](https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A), [DaBaby](https://open.spotify.com/artist/4r63FhuTkUYltbVAg5TQnk) | [Gangster Bxtch \(feat\. Sexyy Red & DaBaby\)](https://open.spotify.com/album/79ZJ0orSP1nFQosJf6G3fJ) | 3:36 |
 
-Snapshot ID: `AAAAAHLiWXaSig6tdQ+SYESSrBLA4iXv`
+Snapshot ID: `AAAAAE0jCp8od7Ohsm0XkpH8gKWYv75Y`

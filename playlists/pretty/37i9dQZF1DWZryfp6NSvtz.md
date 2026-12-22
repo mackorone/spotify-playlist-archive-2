@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 
 > The best new rock & alternative tracks every week\. Cover: mercury
 
-[Spotify](https://open.spotify.com/user/spotify) - 959,929 likes - 199 songs - 11 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 959,930 likes - 199 songs - 11 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -208,4 +208,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 | 198 | [up from the edge \- ACT III : The Falling Action](https://open.spotify.com/track/2QbfHj71oTubbHyXgffkcv) | [eleventwelfth](https://open.spotify.com/artist/2obLLc4blv37GYbFwqyE3t) | [ACT III \- arises / up from the edge](https://open.spotify.com/album/2FmYQEXWnslTSM6PAaqMfL) | 3:47 |
 | 199 | [Mostly Dramatic](https://open.spotify.com/track/5BQY3ykajui3JvUcRnYEOb) | [Wavves](https://open.spotify.com/artist/6bUJpbekaIlq2fT5FMV2mQ), [Prison Affair](https://open.spotify.com/artist/7zsy26T28IR0WxwVRZ9Aai) | [Mostly Dramatic](https://open.spotify.com/album/5dLWYeU0BWvXBPly6XkIbJ) | 3:33 |
 
-Snapshot ID: `AAAAAFUT5OyPUWLdSBf+6nK8MVPAJnNJ`
+Snapshot ID: `AAAAAAiN6IY0peKp+CBPCmr3Pos86MAs`

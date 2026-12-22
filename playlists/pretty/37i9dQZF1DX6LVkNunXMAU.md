@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6LVkNunXMAU.md) - [plain]
 
 > Folk latino de estación\. Foto: Micaela Basadoni
 
-[Spotify](https://open.spotify.com/user/spotify) - 62,734 likes - 100 songs - 5 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 62,747 likes - 100 songs - 5 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6LVkNunXMAU.md) - [plain]
 | 99 | [La Noche](https://open.spotify.com/track/4eBA8wah1TmOzGopQ9noDD) | [Zara Colombo](https://open.spotify.com/artist/0UieFG2dymbbVECj27mBcx) | [La Noche](https://open.spotify.com/album/6HssPH2u6AiyyR8QmUhQSL) | 3:11 |
 | 100 | [Joaquín](https://open.spotify.com/track/06ozBa4YGaxnw7NMmUlGW8) | [Sofía Campos](https://open.spotify.com/artist/2CDQX14Dm9L7YAyJKfLOe5), [Alejandro y Maria Laura](https://open.spotify.com/artist/3jAurSJUGt2LY7V417BF0u) | [Minha Beleza](https://open.spotify.com/album/6purF8IsIgyRwChzroRE95) | 2:31 |
 
-Snapshot ID: `AAAAADAPc8ZsyKIPgJHfuIAdqJ+FPMXl`
+Snapshot ID: `AAAAAMV9DbeJYsJJRZSAShgHnxi/epT9`

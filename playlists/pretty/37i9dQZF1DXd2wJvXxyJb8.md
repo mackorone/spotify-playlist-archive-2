@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd2wJvXxyJb8.md) - [plain]
 
 > as gigas da net
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,653,298 likes - 59 songs - 3 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,653,547 likes - 59 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -68,4 +68,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd2wJvXxyJb8.md) - [plain]
 | 58 | [SEQUÊNCIA FEITICEIRA](https://open.spotify.com/track/4Lwm0XFseZ09OBdmUJlcYp) | [PEDRO SAMPAIO](https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1), [Mc Gw](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2), [Mc Jhey](https://open.spotify.com/artist/34giN3qeTOdgDSJIdtIMdm), [Mc Rodrigo do CN](https://open.spotify.com/artist/54bV1pHNm5h5EcEgMis1RC), [MC Nito](https://open.spotify.com/artist/0EOOwVUWdPElrXOJyKOiBw) | [SEQUÊNCIA FEITICEIRA](https://open.spotify.com/album/1PUmgnEGrn78cJ6g0O6jry) | 2:09 |
 | 59 | [Me Apaixonei Nessa Morena](https://open.spotify.com/track/7xcDd2JxnJtO87QQr8uY0O) | [Natanzinho Lima](https://open.spotify.com/artist/0Il5vC8lqunSFNav4mMLxU), [Mc Tato](https://open.spotify.com/artist/7lc98VPDdogFv3eLfCX7sq), [Gabb MC](https://open.spotify.com/artist/5qyPbwqvOEp7FvR1EeTQQ2) | [Me Apaixonei Nessa Morena](https://open.spotify.com/album/1a7oLVsqFB25CEvqn3sZyU) | 2:51 |
 
-Snapshot ID: `AAAAADc1Sdrzvp/3OhoIU+TJ0vqyRXII`
+Snapshot ID: `AAAAAEkRQRDeJmvoh1SJJisfpAIWhkgS`

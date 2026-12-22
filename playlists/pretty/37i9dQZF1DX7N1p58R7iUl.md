@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7N1p58R7iUl.md) - [plain]
 
 > Listen to <a href="spotify:artist:3dE92yGWcrboP1kC5SWyqu">Todd Terry</a>'s favorite tracks\. Updated regularly\. More track IDs <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 66,734 likes - 50 songs - 2 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 66,753 likes - 50 songs - 2 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7N1p58R7iUl.md) - [plain]
 | 49 | [That Girl \(feat\. Julz Romell\)](https://open.spotify.com/track/26NIdvq84Xr466gKTnwUX1) | [Billie\-Jean Blackett](https://open.spotify.com/artist/7DWh212YUZY1gdBsXDgMBe), [Julz Romell](https://open.spotify.com/artist/2JzjEnrJUhRngV0Zt35lX8) | [That Girl \(feat\. Julz Romell\)](https://open.spotify.com/album/0ftJeDt2MZ9P7HmEBm1Lyy) | 5:24 |
 | 50 | [Whiskey Blues \(Todd Terry's Fire Mix\)](https://open.spotify.com/track/62gSC2uQd05K975csRk8RG) | [Shyfrin Alliance](https://open.spotify.com/artist/1CO30ZGs7QaqrP3KKdMzaj), [Todd Terry](https://open.spotify.com/artist/3dE92yGWcrboP1kC5SWyqu) | [Whiskey Blues \(Todd Terry's Fire Mix\)](https://open.spotify.com/album/5kv4WjmhHNF8RCNwfNoCbS) | 2:54 |
 
-Snapshot ID: `AAAAAJDnzcqtgMuHAW5QDwiQFPSOvHO3`
+Snapshot ID: `AAAAAEenYny9btgqlakkwF5OCTA5piNn`

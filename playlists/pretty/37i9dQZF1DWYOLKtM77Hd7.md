@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYOLKtM77Hd7.md) - [plain]
 
 > 'Tis the season to enjoy these classic Christmas songs for the whole family.
 
-[Spotify](https://open.spotify.com/user/spotify) - 383,356 likes - 68 songs - 3 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 384,720 likes - 68 songs - 3 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,4 +77,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYOLKtM77Hd7.md) - [plain]
 | 67 | [Deck The Hall \- Remastered 1999](https://open.spotify.com/track/6AIwxfDjCkkdlRt2Avn7cE) | [Nat King Cole](https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7) | [The Christmas Song](https://open.spotify.com/album/6XodQl1BPzs13GY61iXQv7) | 1:09 |
 | 68 | [We Wish You A Merry Christmas](https://open.spotify.com/track/6h3MR7BSXsxUgypreO85Mp) | [John Denver](https://open.spotify.com/artist/7EK1bQADBoqbYXnT4Cqv9w) | [A Christmas Together \- John Denver & The Muppets](https://open.spotify.com/album/0ybUMi0SERu1UqtTivSSFb) | 1:05 |
 
-Snapshot ID: `AAAAAAHm89/FDJDWGacqOR/YMlTr3inI`
+Snapshot ID: `AAAAAHVVDnI3J9M++gDCkNOmv0ySkH9+`

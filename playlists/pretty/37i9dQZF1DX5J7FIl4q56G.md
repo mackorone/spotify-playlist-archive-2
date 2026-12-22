@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 
 > The best new tracks in metal, hard rock, and all things heavy\. Cover: Kim Dracula
 
-[Spotify](https://open.spotify.com/user/spotify) - 813,256 likes - 150 songs - 9 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 813,330 likes - 150 songs - 9 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 | 149 | [Antarabhūt Prakṛiti](https://open.spotify.com/track/6ZtDQpSlnhSYwM5hIa4FdX) | [Infant Annihilator](https://open.spotify.com/artist/6eSSPyqys0J4j0kdi3hFrR) | [The Tale of The SPICE Begins...](https://open.spotify.com/album/6NYiTLpNnP3QFIcguqOAt2) | 6:27 |
 | 150 | [Supernova](https://open.spotify.com/track/0pYkaH8njdmlNFsnQOsKS7) | [Rise Of The Northstar](https://open.spotify.com/artist/5vDfbSPkurKQxpVVXALJ4K) | [Supernova](https://open.spotify.com/album/6JwFLBHuu9kqWlotUuroql) | 3:09 |
 
-Snapshot ID: `AAAAAFiB7O9zjNci3sfgfVUnOrn2uH5p`
+Snapshot ID: `AAAAAAqupkS/b6qlIi/mdDL350HmdW2N`

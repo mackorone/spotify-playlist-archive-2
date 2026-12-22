@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWmsWPbM2pKT.md) - [plain]
 
 > Obscure, dreamy and nostalgic synth sounds from all over the world.
 
-[Spotify](https://open.spotify.com/user/spotify) - 493,545 likes - 50 songs - 2 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 493,623 likes - 50 songs - 2 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -57,6 +57,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWmsWPbM2pKT.md) - [plain]
 | 47 | [Glory](https://open.spotify.com/track/2wyJJdRfduBBlajANLriZX) | [Cold Cave](https://open.spotify.com/artist/1ssulsHf3JrWakLxa8yFad) | [Glory](https://open.spotify.com/album/69qLInN32cz1MR7iIukpej) | 5:19 |
 | 48 | [level7 \(demo\)](https://open.spotify.com/track/4MANod8oMUPPAm4wokn5AV) | [OSAKA](https://open.spotify.com/artist/5soAIOjDZMDEn1VxZEbVA4) | [level7 \(demo\)](https://open.spotify.com/album/4YNQmLQeAIJT7G2KZ7Pc9Z) | 1:31 |
 | 49 | [Faceless](https://open.spotify.com/track/66MOYDHKNj8iu8FafNJIOc) | [RudyWade](https://open.spotify.com/artist/5wPHD9nWphKcikUhKUzIdY), [Dré Tamashī](https://open.spotify.com/artist/1gIQdQrJBoDYIMuRWVD4GC) | [Faceless](https://open.spotify.com/album/4HJRvSf9ZqpPZ0P1yw3Lcj) | 2:40 |
-| 50 | [Seven Fictions](https://open.spotify.com/track/6GJgGuAdln6Uvhra8cHUUG) | [TRAITRS](https://open.spotify.com/artist/3r7VhSKMedZrOa3zCD3e7X) | [POSSESSOR](https://open.spotify.com/album/27XN923cYSZUo1Rsqu6La5) | 4:25 |
+| 50 | [Easy](https://open.spotify.com/track/47i8p3nhMLK0HDlOUVwJku) | [Nite](https://open.spotify.com/artist/2tXXoTykabsZNETr1Sr1zC) | [NITE](https://open.spotify.com/album/17JLn0AZ13uzp8t8W3UZs5) | 3:46 |
 
-Snapshot ID: `AAAAAGRUpRlVV9ai+RyGlAjnxpyv2z45`
+Snapshot ID: `AAAAAIlJnkxUF52WmYCkyaOtlB4v2vXH`

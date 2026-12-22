@@ -2,17 +2,17 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 
 ### [Lorem](https://open.spotify.com/playlist/37i9dQZF1DXdwmD5Q7Gxah)
 
-> sometimes i can be evil without even trying..\. sometimes i'm tryin\. cover: Faye Wong <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack here\~</a>
+> cover: Faye Wong <a href="https://loremandfriends.substack.com/p/26\-year\-end\-reflections\-from\-junior"> !!!!!!last substack of 2026 here!!!!!</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,184,484 likes - 159 songs - 9 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,184,720 likes - 159 songs - 9 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [special](https://open.spotify.com/track/4R64RFmQTmzbxIvPeApeQ3) | [Ella Woolsey](https://open.spotify.com/artist/6ZA874uHCLTNsLGKVUdbB9) | [special](https://open.spotify.com/album/1BMBKtNzFZVRAcFv65Qsuo) | 2:43 |
-| 2 | [That's Life](https://open.spotify.com/track/1RlQcYsgqSGqkK93oCbw8o) | [Jadu Heart](https://open.spotify.com/artist/7vjRpVXoecwKTEsrb9iscj) | [That's Life](https://open.spotify.com/album/1pvVs7sTy07vO5LfYDGU55) | 3:51 |
-| 3 | [New York baby](https://open.spotify.com/track/4TcagcYHZvgTdXdvpSRU84) | [Eilish Constance](https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj) | [New York baby](https://open.spotify.com/album/7Gl5YcBu20g2ZS0Qkl1RQP) | 2:22 |
-| 4 | [It Is What It Is](https://open.spotify.com/track/6c6t6DiEZweXRf7v0C8e6h) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE) | [Babylon](https://open.spotify.com/album/4L3rNOGiNwXAVy7q1drV8s) | 4:18 |
-| 5 | [不無非](https://open.spotify.com/track/1GpPvnWbKUWAGxrNaJ3kDs) | [Faye Wong](https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp) | [是名王菲](https://open.spotify.com/album/6Kn6EW0c75Og1hkaN86Mxy) | 4:01 |
+| 1 | [That's Life](https://open.spotify.com/track/1RlQcYsgqSGqkK93oCbw8o) | [Jadu Heart](https://open.spotify.com/artist/7vjRpVXoecwKTEsrb9iscj) | [That's Life](https://open.spotify.com/album/1pvVs7sTy07vO5LfYDGU55) | 3:51 |
+| 2 | [special](https://open.spotify.com/track/4R64RFmQTmzbxIvPeApeQ3) | [Ella Woolsey](https://open.spotify.com/artist/6ZA874uHCLTNsLGKVUdbB9) | [special](https://open.spotify.com/album/1BMBKtNzFZVRAcFv65Qsuo) | 2:43 |
+| 3 | [不無非](https://open.spotify.com/track/1GpPvnWbKUWAGxrNaJ3kDs) | [Faye Wong](https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp) | [是名王菲](https://open.spotify.com/album/6Kn6EW0c75Og1hkaN86Mxy) | 4:01 |
+| 4 | [New York baby](https://open.spotify.com/track/4TcagcYHZvgTdXdvpSRU84) | [Eilish Constance](https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj) | [New York baby](https://open.spotify.com/album/7Gl5YcBu20g2ZS0Qkl1RQP) | 2:22 |
+| 5 | [It Is What It Is](https://open.spotify.com/track/6c6t6DiEZweXRf7v0C8e6h) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE) | [Babylon](https://open.spotify.com/album/4L3rNOGiNwXAVy7q1drV8s) | 4:18 |
 | 6 | [Feel The Real](https://open.spotify.com/track/7GmGfqqQl9PlZ7IXxwG1qt) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO), [Rogê](https://open.spotify.com/artist/2qLU3VUpp3uV2Oyf786FC3), [Beck](https://open.spotify.com/artist/3vbKDsSS70ZX9D2OcvbZmS) | [Ö.2](https://open.spotify.com/album/5IiKbGIQXNpyGyODDwUb0l) | 4:03 |
 | 7 | [Not Likely](https://open.spotify.com/track/1eJ2ADk4tZPXpS4cVXoY2k) | [Alana Markel](https://open.spotify.com/artist/6PC5HPcQCXiidE2DKTAwoY) | [Not Likely](https://open.spotify.com/album/4tzPkWNXFukd4VVJgeb32X) | 2:34 |
 | 8 | [CROSSWALK](https://open.spotify.com/track/0C4FuozkM5gh0DL8uvHDpD) | [sierra soldier](https://open.spotify.com/artist/1PDh4WdSUoCqg66v74iDv8) | [CROSSWALK](https://open.spotify.com/album/2FSLwgmn0rnwRinuFzZEZF) | 2:50 |
@@ -168,4 +168,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 | 158 | [Eternal Summer](https://open.spotify.com/track/6IRzBP4gVoV4D2zHmocoWy) | [The Strokes](https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V) | [The New Abnormal](https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN) | 6:15 |
 | 159 | [closing day](https://open.spotify.com/track/1KLeZg9uoUd0PxCeJUOm6Q) | [lustr](https://open.spotify.com/artist/58hki6fDZRnymwgCSwmwNY), [Babe Dylan](https://open.spotify.com/artist/0xd16ai4mtpBCnoaAHCw1a) | [closing day](https://open.spotify.com/album/6A5HhjrEuaDOBVzQu7ZwD6) | 2:10 |
 
-Snapshot ID: `AAAAAH0QIf4abuCYam4yfkBUkBsKMc4N`
+Snapshot ID: `AAAAAA4yVUTZmXhTQnUM21dWkLpuyXQ7`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX905zIRtblN3.md) - [plain]
 
 > ¡Las más placosas y llegadoras de nuestra música! Al millón con Edgar Barrera, Keityn, Grupo Frontera y Grupo Firme
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,867,128 likes - 50 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,867,406 likes - 50 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX905zIRtblN3.md) - [plain]
 | 49 | [Pero Esta Vez Llore](https://open.spotify.com/track/1HLVA86qyMw9DMUFc8IW1k) | [Torrente](https://open.spotify.com/artist/5ZVx6Kk09abRMkgfzh650x) | [Pero Esta Vez Llore](https://open.spotify.com/album/7zlyZ8FwOgjw0nyKCZdH9u) | 3:18 |
 | 50 | [Café de Talega](https://open.spotify.com/track/4Z0AdTuipXmOGr3fTHeyOW) | [Superiores de Nuevo Leon](https://open.spotify.com/artist/2SET3aaOFm3cLiDGw3xyPv), [El Fantasma](https://open.spotify.com/artist/0my6Pg4I28dVcZLSpAkqhv) | [Café de Talega](https://open.spotify.com/album/5zvZtNxJfzOWPQlKocUgPp) | 3:00 |
 
-Snapshot ID: `AAAAAGEHaUz8N3YQCnqohjT3TQM6zhWS`
+Snapshot ID: `AAAAAOR9s/App1BKQ+bZwH5kurZd0cuE`

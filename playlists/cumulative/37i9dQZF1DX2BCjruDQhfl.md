@@ -4,7 +4,7 @@
 
 > Tracks voor de juiste vibe\. Cover: Dior & Dylisa
 
-521 songs - 1 day 0 hr 1 min
+522 songs - 1 day 0 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -312,6 +312,7 @@
 | [My Boo \(feat\. Kaya Imani\)](https://open.spotify.com/track/0h3Apt2jHZ2e29emFrqQ18) | [Dior](https://open.spotify.com/artist/5aR7M98Z0H5SzbGOIfkIQt), [Kaya Imani](https://open.spotify.com/artist/1vGqIJlfH4QS0KQzrKU8tw) | [My Boo \(feat\. Kaya Imani\)](https://open.spotify.com/album/7AmTGKsC6PLwiCSbbTDcyx) | 2:43 | 2026-04-09 | 2026-09-05 |
 | [My Life](https://open.spotify.com/track/0B7kAhSMO9iR18kgy400F5) | [Roxy Rosa](https://open.spotify.com/artist/6q7SnYRWQncKrWYoZj4ILg) | [My Life](https://open.spotify.com/album/4yqZcI4ZeX3utV8w5Cq4Xh) | 2:37 | 2026-01-22 | 2026-02-13 |
 | [m’n type](https://open.spotify.com/track/4byfxBnrwirWzHHwAt58IB) | [kans](https://open.spotify.com/artist/5giLuovJmGDbdWieMDoLyr) | [deims deims deims](https://open.spotify.com/album/64zsgXDZSBYGtlJjeOkwNH) | 2:24 | 2025-10-30 | 2026-04-24 |
+| [NAAR JE HUIS](https://open.spotify.com/track/763HZoepBERQ9fKNgM7heM) | [Burleson](https://open.spotify.com/artist/2LrUyWIbWXIs6rruqS8rw8) | [NAAR JE HUIS](https://open.spotify.com/album/0HnDSbvRW7hyeploMtZnHe) | 2:20 | 2026-12-21 |  |
 | [Nan Zetwal](https://open.spotify.com/track/2pj8Zu8Qe2osPJ7GjcEvDF) | [DJ OSIS](https://open.spotify.com/artist/4qRPgXJz2zYa4Rg5DDyjgO), [Saint Ronil](https://open.spotify.com/artist/1cnBbwuD3CUvOf981TFR34) | [Nan Zetwal](https://open.spotify.com/album/3U8xmG2QiMzmgrJ3l5w8zZ) | 2:38 | 2026-02-06 | 2026-05-16 |
 | [Nancy](https://open.spotify.com/track/19WlgAuWYFPrmTng8GXn4B) | [Amadi Blue](https://open.spotify.com/artist/7vxkFc87aF2xfUZGjxX2If), [Slim Kofi](https://open.spotify.com/artist/5pHHQo1zsnAkbnIhEKuMU6) | [Nancy](https://open.spotify.com/album/6R2ANqH5MSsYueMl6T2O0J) | 2:23 | 2025-09-26 | 2026-01-15 |
 | [nari](https://open.spotify.com/track/4t8pC46YO3f9mP8PMhHsJw) | [KATNUF](https://open.spotify.com/artist/4xDh11zptvPADSQxvbiClo) | [49](https://open.spotify.com/album/7k7sdwAHlpqWW9fmxmn6w6) | 2:19 | 2026-09-04 | 2026-12-03 |
@@ -526,7 +527,7 @@
 | [ZAAZAA \- Pearl Ramos & Janice Fierce Remix](https://open.spotify.com/track/5m4czfHsS163trYnoCGV7F) | [Frenna](https://open.spotify.com/artist/6m1LYS5NQonxjOcQFPQOb5), [Janice Fierce](https://open.spotify.com/artist/1XawxWRplTvDLEK8TzgWbJ), [Pearl Ramos](https://open.spotify.com/artist/4L8v7LCc2BtljMWBEvSgCh) | [ZAAZAA \(REMIX PACK\)](https://open.spotify.com/album/0irrVpBU2ZWacOQjR0CbBr) | 2:34 | 2025-09-20 | 2025-10-03 |
 | [Zo Special](https://open.spotify.com/track/6817A0akmUfk23M1CDHY0E) | [Gio](https://open.spotify.com/artist/6EYEbuEhF2WMVU47iUJNBS), [Keizer](https://open.spotify.com/artist/2CiOpBO55td0YHJVZYT2KW) | [Zo Special](https://open.spotify.com/album/1bvxTG0cqRo7khTw6HCuNt) | 2:49 | 2026-10-15 | 2026-11-20 |
 | [Zoek In Een Vrouw](https://open.spotify.com/track/7LlzLVhDEoVe39XnfFRj9v) | [Gio](https://open.spotify.com/artist/6EYEbuEhF2WMVU47iUJNBS), [FJ](https://open.spotify.com/artist/78tcT7iDWCsXTEt4m4Ko49) | [Zoek In Een Vrouw](https://open.spotify.com/album/0l1cw0iIRxhrRFVJGXsE7o) | 2:54 | 2026-01-29 | 2026-02-07 |
-| [ZOEKEN](https://open.spotify.com/track/0JyGC69NK2rOeIhISqqMsQ) | [SOUNDPLUG](https://open.spotify.com/artist/3V27gyl5V5dvei7a0U8zuX), [Burleson](https://open.spotify.com/artist/2LrUyWIbWXIs6rruqS8rw8), [Dertay](https://open.spotify.com/artist/5xSXFYJ9xBDUBxF5VUKDZR) | [ZOEKEN](https://open.spotify.com/album/4QF5dkxw3mZOPk6IYv4oMV) | 2:32 | 2026-09-04 |  |
+| [ZOEKEN](https://open.spotify.com/track/0JyGC69NK2rOeIhISqqMsQ) | [SOUNDPLUG](https://open.spotify.com/artist/3V27gyl5V5dvei7a0U8zuX), [Burleson](https://open.spotify.com/artist/2LrUyWIbWXIs6rruqS8rw8), [Dertay](https://open.spotify.com/artist/5xSXFYJ9xBDUBxF5VUKDZR) | [ZOEKEN](https://open.spotify.com/album/4QF5dkxw3mZOPk6IYv4oMV) | 2:32 | 2026-09-04 | 2026-12-22 |
 | [Zomerblousje](https://open.spotify.com/track/29nZWbihJC0l6ijK7sJFkb) | [ADF Antje](https://open.spotify.com/artist/0CKK7htZL4Vhg1OycK8FFP), [Carel](https://open.spotify.com/artist/5qbldCiZAkn2KfwyUfithX) | [Zomerblousje](https://open.spotify.com/album/1djXceTDm9c0k2MDP4nTTv) | 1:57 | 2026-08-10 | 2026-12-18 |
 | [Zonder Bedoeling](https://open.spotify.com/track/1TLmpC3FLXAxgP73mfUdJG) | [Nathan](https://open.spotify.com/artist/4BOkPqfWOHtk5TLVyILCg3) | [Zonder Bedoeling](https://open.spotify.com/album/0ZZp5SO2RUwSxNismoKVIl) | 2:12 | 2025-08-26 | 2026-01-23 |
 

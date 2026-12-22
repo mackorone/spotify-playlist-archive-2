@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4arVIN5Cg4U.md) - [plain]
 
 > Get your bassface on with these classic Dubstep tracks.
 
-[Spotify](https://open.spotify.com/user/spotify) - 270,572 likes - 40 songs - 3 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 270,607 likes - 40 songs - 3 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -26,9 +26,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4arVIN5Cg4U.md) - [plain]
 | 16 | [Centipede](https://open.spotify.com/track/0u2AIKDVafHwCFQ9LDnqxH) | [Knife Party](https://open.spotify.com/artist/2DuJi13MWHjRHrqRUwk8vH) | [Rage Valley](https://open.spotify.com/album/2KZKR8bLDZPUxOE6JhTh4X) | 4:06 |
 | 17 | [I Need Air \(feat\. Angela Hunte\)](https://open.spotify.com/track/5je1EimWTwYw2p8XVym99q) | [Magnetic Man](https://open.spotify.com/artist/40ttEBZPhAHbXH6aUg4GkL), [Angela Hunte](https://open.spotify.com/artist/7rEqtNYXSDePQHdZNiLN6L) | [Magnetic Man](https://open.spotify.com/album/1xlyG4VH7qEx1tNVXDtcmr) | 4:16 |
 | 18 | [Heartbeat \- Chase & Status We Just Bought A Guitar Mix](https://open.spotify.com/track/1B7w5yG3cOgP7G3VgVUHKD) | [Nneka](https://open.spotify.com/artist/0VX4MyYhvKRtU1AZUVGLUZ), [Chase & Status](https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq) | [Heartbeat](https://open.spotify.com/album/5D3UJO1mvuPvYRlvYnCFku) | 3:57 |
-| 19 | [Still Getting It](https://open.spotify.com/track/0LeGeKymBOKaofgQOZXeSo) | [Foreign Beggars](https://open.spotify.com/artist/0sQ1wgSdRpoysgsa1VnI4G), [Skrillex](https://open.spotify.com/artist/5he5w2lnU9x7JFhnwcekXX) | [The Harder They Fall EP](https://open.spotify.com/album/5s7KcxWTWcGbGehe52aga6) | 4:00 |
+| 19 | [Perfect Stranger \(feat\. Magnetic Man\)](https://open.spotify.com/track/6ZqBQWfrmYqk5F9yi9S36O) | [Katy B](https://open.spotify.com/artist/5EUdiv20t58GCS09VMKk7M), [Magnetic Man](https://open.spotify.com/artist/40ttEBZPhAHbXH6aUg4GkL) | [On A Mission](https://open.spotify.com/album/6KV9kNSuC1mmzrXKx6p6vV) | 3:13 |
 | 20 | [Doomsday](https://open.spotify.com/track/2C8YrzMqdi6HgijBREcFAk) | [NERO](https://open.spotify.com/artist/4uRYpUQZrNrY5t8tAv3XrD) | [Welcome Reality](https://open.spotify.com/album/6GazPcWYAUnvB83tXIbs97) | 4:11 |
-| 21 | [Perfect Stranger \(feat\. Magnetic Man\)](https://open.spotify.com/track/6ZqBQWfrmYqk5F9yi9S36O) | [Katy B](https://open.spotify.com/artist/5EUdiv20t58GCS09VMKk7M), [Magnetic Man](https://open.spotify.com/artist/40ttEBZPhAHbXH6aUg4GkL) | [On A Mission](https://open.spotify.com/album/6KV9kNSuC1mmzrXKx6p6vV) | 3:13 |
+| 21 | [Still Getting It](https://open.spotify.com/track/0LeGeKymBOKaofgQOZXeSo) | [Foreign Beggars](https://open.spotify.com/artist/0sQ1wgSdRpoysgsa1VnI4G), [Skrillex](https://open.spotify.com/artist/5he5w2lnU9x7JFhnwcekXX) | [The Harder They Fall EP](https://open.spotify.com/album/5s7KcxWTWcGbGehe52aga6) | 4:00 |
 | 22 | [Stone Cold](https://open.spotify.com/track/0pmWk0ydV1DiN1XGNMFlw8) | [groove chronicles](https://open.spotify.com/artist/52ra5pt8grwDXQaE2AO5on) | [Stonecold / Hold On](https://open.spotify.com/album/1Jx6rUWeiMeIodcvTI76RN) | 5:37 |
 | 23 | [Intensive Snare feat\. Skepta \- Original Mix](https://open.spotify.com/track/5iNvnrGvOV6J17eUUc0skt) | [Plastician](https://open.spotify.com/artist/6p41GgJajkf3W2YXAzL8xC), [Skepta](https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN) | [Beg To Differ](https://open.spotify.com/album/1c6CUNYkv0uxnnJdZneWBT) | 3:44 |
 | 24 | [Changes](https://open.spotify.com/track/4QeJJXqKtMDFYMWhcvwdMU) | [Mala](https://open.spotify.com/artist/0QTEYauMG3DrAVPXCYMseu) | [Forgive / Changes](https://open.spotify.com/album/7rtkA3xcICf9NWuRxcJVy4) | 6:50 |
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4arVIN5Cg4U.md) - [plain]
 | 39 | [Pretty Bright Light](https://open.spotify.com/track/2sJlDr8V10DYpnxra6tWkR) | [RSD](https://open.spotify.com/artist/5z8Vn9xoYJ3OXi6VSfohzF) | [Corner Dub \(Blue & Red Mix\) / Pretty Bright Light](https://open.spotify.com/album/1ZLzAQlEXAIMNAhhYzq0jI) | 5:10 |
 | 40 | [The Knowledge](https://open.spotify.com/track/1BjCQM4rGB8muspU65nK72) | [Toasty](https://open.spotify.com/artist/5xD3piymhCUyYezMeJX2h5) | [The Knowledge](https://open.spotify.com/album/7osClkZir38QpfXpEB570p) | 5:06 |
 
-Snapshot ID: `AAAAALFz9mNeeMKHabJerImynfiZQ3N5`
+Snapshot ID: `AAAAADA+LCdyuVXuU+6e5gywlNpCf1ID`

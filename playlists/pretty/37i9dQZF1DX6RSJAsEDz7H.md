@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6RSJAsEDz7H.md) - [plain]
 
 > Listen to all the music from <a href="spotify:webview:editorial\-gta\-vi">Grand Theft Auto VI</a> and more, out NOW!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,288,734 likes - 88 songs - 5 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,295,617 likes - 88 songs - 5 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -97,4 +97,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6RSJAsEDz7H.md) - [plain]
 | 87 | [Eighty Eight Comet](https://open.spotify.com/track/5z0gGwiNYKISAHquuSPvgM) | [Overmono](https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3) | [Grand Theft Auto VI: The Album \(Deluxe Edition\)](https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs) | 2:46 |
 | 88 | [Child Support](https://open.spotify.com/track/1i4AdS3vkcL1qfWP51RHFu) | [Zenglen](https://open.spotify.com/artist/2yxotUcQyVGm6LGYfPW8Mj) | [5 Etwal](https://open.spotify.com/album/6oi3dqGLurce5Cl1vL6rwV) | 5:03 |
 
-Snapshot ID: `AAAAAAq7JR6F00mT0U2pwEX6lRwbj9G8`
+Snapshot ID: `AAAAAK2D7JstunKBbISwY2dw7Y/ARGrn`

@@ -1,12 +1,12 @@
 {
   "description": "The composers and musicians bending genres, redefining rules, and bringing classical music into the 21st century.",
-  "num_followers": 256203,
+  "num_followers": 256244,
   "original_name": "Not Quite Classical",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADCg936Y8mK5ldbulxrA/xN2oIDI",
+  "snapshot_id": "AAAAAFsh4ODb+Sbn+cH8ykNdI1aCnFah",
   "tracks": [
     {
       "added_at": "2026-12-18 04:00:10",
@@ -331,6 +331,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "Elva",
+        "url": "https://open.spotify.com/album/7hdlF6vtbKZROuiJE99zKs"
+      },
+      "artists": [
+        {
+          "name": "Doug Kaufman",
+          "url": "https://open.spotify.com/artist/3Z9VXDrGAFUoyvXvI0aFbZ"
+        }
+      ],
+      "duration_ms": 176062,
+      "name": "The Garden",
+      "url": "https://open.spotify.com/track/1QwnjxsFzruTTCbuuKQdnH"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "Echoes",
         "url": "https://open.spotify.com/album/1b9j5iCjAHD8pW3ymNIQtR"
       },
@@ -347,22 +363,6 @@
       "duration_ms": 249947,
       "name": "11 Dimensions",
       "url": "https://open.spotify.com/track/7cTVvjLlJrEgIg7z2N8fbf"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Elva",
-        "url": "https://open.spotify.com/album/7hdlF6vtbKZROuiJE99zKs"
-      },
-      "artists": [
-        {
-          "name": "Doug Kaufman",
-          "url": "https://open.spotify.com/artist/3Z9VXDrGAFUoyvXvI0aFbZ"
-        }
-      ],
-      "duration_ms": 176062,
-      "name": "The Garden",
-      "url": "https://open.spotify.com/track/1QwnjxsFzruTTCbuuKQdnH"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -791,6 +791,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "Letting Go",
+        "url": "https://open.spotify.com/album/52drnTv2Acfw2rv1y3lfVX"
+      },
+      "artists": [
+        {
+          "name": "Josh Kramer",
+          "url": "https://open.spotify.com/artist/2stOL2fH4SxcTNg7RXo9AG"
+        }
+      ],
+      "duration_ms": 205625,
+      "name": "Letting Go",
+      "url": "https://open.spotify.com/track/2q1n8PgOnPj9hIu6muIPXC"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "Haar over Hamnavoe (Bill Ryder-Jones Rework)",
         "url": "https://open.spotify.com/album/20ek3LDlmNsbU44XmMP6cb"
       },
@@ -811,22 +827,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Letting Go",
-        "url": "https://open.spotify.com/album/52drnTv2Acfw2rv1y3lfVX"
-      },
-      "artists": [
-        {
-          "name": "Josh Kramer",
-          "url": "https://open.spotify.com/artist/2stOL2fH4SxcTNg7RXo9AG"
-        }
-      ],
-      "duration_ms": 205625,
-      "name": "Letting Go",
-      "url": "https://open.spotify.com/track/2q1n8PgOnPj9hIu6muIPXC"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "End Light",
         "url": "https://open.spotify.com/album/7EkD1GLCI8ej6vDVRTkSsu"
       },
@@ -839,6 +839,22 @@
       "duration_ms": 224760,
       "name": "End Light",
       "url": "https://open.spotify.com/track/75Bhu6J2tdEWUnJbrUsWvI"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "And I Alone",
+        "url": "https://open.spotify.com/album/2Eyga05AJcKX51SOjUCUfV"
+      },
+      "artists": [
+        {
+          "name": "Snorri Hallgr\u00edmsson",
+          "url": "https://open.spotify.com/artist/0cz823HlK1N6jNAIztyYHs"
+        }
+      ],
+      "duration_ms": 175000,
+      "name": "And I Alone",
+      "url": "https://open.spotify.com/track/3cISlJElRfvRzINv5DOcVC"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -859,18 +875,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "And I Alone",
-        "url": "https://open.spotify.com/album/2Eyga05AJcKX51SOjUCUfV"
+        "name": "BEAUTY",
+        "url": "https://open.spotify.com/album/0fiZ2Xco7Xj7ghO0Ts1wwS"
       },
       "artists": [
         {
-          "name": "Snorri Hallgr\u00edmsson",
-          "url": "https://open.spotify.com/artist/0cz823HlK1N6jNAIztyYHs"
+          "name": "Takiaya Reed",
+          "url": "https://open.spotify.com/artist/7kWvvSsMTfTdSpZxBSMcbE"
+        },
+        {
+          "name": "Divide And Dissolve",
+          "url": "https://open.spotify.com/artist/4YmPo9Zke9OYNmV5WW7CMS"
         }
       ],
-      "duration_ms": 175000,
-      "name": "And I Alone",
-      "url": "https://open.spotify.com/track/3cISlJElRfvRzINv5DOcVC"
+      "duration_ms": 324520,
+      "name": "BEAUTY",
+      "url": "https://open.spotify.com/track/5z9XktYwxAuwvFlMGDSoSO"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -895,54 +915,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Thrive",
-        "url": "https://open.spotify.com/album/67VF7jEe2ivz5kMPyXgI4T"
-      },
-      "artists": [
-        {
-          "name": "RIOPY",
-          "url": "https://open.spotify.com/artist/4ytDz3A9nHcVMjEbdNSKzA"
-        }
-      ],
-      "duration_ms": 137213,
-      "name": "Memory of Water",
-      "url": "https://open.spotify.com/track/6VUXskL75b1kqK3hIHegWW"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Blossom",
-        "url": "https://open.spotify.com/album/3tWkevxZNDag39cJiS2H91"
-      },
-      "artists": [
-        {
-          "name": "Roary",
-          "url": "https://open.spotify.com/artist/1RLZPXW7wtkg92bfPZMKWd"
-        }
-      ],
-      "duration_ms": 264689,
-      "name": "Blossom",
-      "url": "https://open.spotify.com/track/4aevsaCgjZ3MkXO5ctc0Km"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Luminescence EP",
-        "url": "https://open.spotify.com/album/3bSrrXgxrcKRs5fVfi8IiY"
-      },
-      "artists": [
-        {
-          "name": "Jessie Marcella",
-          "url": "https://open.spotify.com/artist/6BWY7ghwnw3YP1Mx21PJfb"
-        }
-      ],
-      "duration_ms": 208000,
-      "name": "Blush",
-      "url": "https://open.spotify.com/track/21Xax3xNWXhRMtgiQa1PKM"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Edge",
         "url": "https://open.spotify.com/album/22ln4GiwU9eqCQgj6rlHJL"
       },
@@ -963,22 +935,50 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "BEAUTY",
-        "url": "https://open.spotify.com/album/0fiZ2Xco7Xj7ghO0Ts1wwS"
+        "name": "Blossom",
+        "url": "https://open.spotify.com/album/3tWkevxZNDag39cJiS2H91"
       },
       "artists": [
         {
-          "name": "Takiaya Reed",
-          "url": "https://open.spotify.com/artist/7kWvvSsMTfTdSpZxBSMcbE"
-        },
-        {
-          "name": "Divide And Dissolve",
-          "url": "https://open.spotify.com/artist/4YmPo9Zke9OYNmV5WW7CMS"
+          "name": "Roary",
+          "url": "https://open.spotify.com/artist/1RLZPXW7wtkg92bfPZMKWd"
         }
       ],
-      "duration_ms": 324520,
-      "name": "BEAUTY",
-      "url": "https://open.spotify.com/track/5z9XktYwxAuwvFlMGDSoSO"
+      "duration_ms": 264689,
+      "name": "Blossom",
+      "url": "https://open.spotify.com/track/4aevsaCgjZ3MkXO5ctc0Km"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Thrive",
+        "url": "https://open.spotify.com/album/67VF7jEe2ivz5kMPyXgI4T"
+      },
+      "artists": [
+        {
+          "name": "RIOPY",
+          "url": "https://open.spotify.com/artist/4ytDz3A9nHcVMjEbdNSKzA"
+        }
+      ],
+      "duration_ms": 137213,
+      "name": "Memory of Water",
+      "url": "https://open.spotify.com/track/6VUXskL75b1kqK3hIHegWW"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Luminescence EP",
+        "url": "https://open.spotify.com/album/3bSrrXgxrcKRs5fVfi8IiY"
+      },
+      "artists": [
+        {
+          "name": "Jessie Marcella",
+          "url": "https://open.spotify.com/artist/6BWY7ghwnw3YP1Mx21PJfb"
+        }
+      ],
+      "duration_ms": 208000,
+      "name": "Blush",
+      "url": "https://open.spotify.com/track/21Xax3xNWXhRMtgiQa1PKM"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -1047,22 +1047,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Waterfelt",
-        "url": "https://open.spotify.com/album/6H5PZmSZzvTXLlt07qzNZk"
-      },
-      "artists": [
-        {
-          "name": "Joel Christian Goffin",
-          "url": "https://open.spotify.com/artist/658h552Ad4Rs9s9jwcWVuF"
-        }
-      ],
-      "duration_ms": 223326,
-      "name": "Waterfelt",
-      "url": "https://open.spotify.com/track/0lWBHo6UlkykeDpwAiwOv4"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Beginnings",
         "url": "https://open.spotify.com/album/6KOwv2I3BWLqaiEvjdtKOp"
       },
@@ -1079,6 +1063,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "Waterfelt",
+        "url": "https://open.spotify.com/album/6H5PZmSZzvTXLlt07qzNZk"
+      },
+      "artists": [
+        {
+          "name": "Joel Christian Goffin",
+          "url": "https://open.spotify.com/artist/658h552Ad4Rs9s9jwcWVuF"
+        }
+      ],
+      "duration_ms": 223326,
+      "name": "Waterfelt",
+      "url": "https://open.spotify.com/track/0lWBHo6UlkykeDpwAiwOv4"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "Dragon in Harmony",
         "url": "https://open.spotify.com/album/7BiKEf58x9WCD7ysIWCLYC"
       },
@@ -1091,26 +1091,6 @@
       "duration_ms": 342941,
       "name": "Clair de lune",
       "url": "https://open.spotify.com/track/1dsRMrt0UNCB4egmlSI12Z"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Always With You",
-        "url": "https://open.spotify.com/album/6yWYaXO5FfwY1NMjC7bRYI"
-      },
-      "artists": [
-        {
-          "name": "The Field Tapes",
-          "url": "https://open.spotify.com/artist/4LeF3SUf7hytyGQJoLJbym"
-        },
-        {
-          "name": "Diamond Note",
-          "url": "https://open.spotify.com/artist/0x4uyhukabmnOqixAWsICd"
-        }
-      ],
-      "duration_ms": 216619,
-      "name": "Always With You",
-      "url": "https://open.spotify.com/track/0dw2EEX075EVNNQGyUxdz0"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -1135,6 +1115,26 @@
       "duration_ms": 220000,
       "name": "Circle 26 - Tom Ashbrook Rework",
       "url": "https://open.spotify.com/track/3NTa2ksoxoP9ocYf6j7z38"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Always With You",
+        "url": "https://open.spotify.com/album/6yWYaXO5FfwY1NMjC7bRYI"
+      },
+      "artists": [
+        {
+          "name": "The Field Tapes",
+          "url": "https://open.spotify.com/artist/4LeF3SUf7hytyGQJoLJbym"
+        },
+        {
+          "name": "Diamond Note",
+          "url": "https://open.spotify.com/artist/0x4uyhukabmnOqixAWsICd"
+        }
+      ],
+      "duration_ms": 216619,
+      "name": "Always With You",
+      "url": "https://open.spotify.com/track/0dw2EEX075EVNNQGyUxdz0"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -1375,6 +1375,26 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "I Tried (After Cello Suite No. 2 in D Minor, BWV 1008: I. Pr\u00e9lude)",
+        "url": "https://open.spotify.com/album/5q7SZidCFru1eS8dkwGgeg"
+      },
+      "artists": [
+        {
+          "name": "Anastasia Kobekina",
+          "url": "https://open.spotify.com/artist/3gyMSbylsDuJor2dpGQ96m"
+        },
+        {
+          "name": "Ringdown",
+          "url": "https://open.spotify.com/artist/6vR1u0IOYcK4Iz028kw5Q1"
+        }
+      ],
+      "duration_ms": 346181,
+      "name": "I Tried (After Cello Suite No. 2 in D Minor, BWV 1008: I. Pr\u00e9lude)",
+      "url": "https://open.spotify.com/track/6OccbB8hMKWSnEDHpnOz3K"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "A Tiny Ripple That Becomes A Giant Wave",
         "url": "https://open.spotify.com/album/2Bek2tLtyxT0wxwVxi4BU2"
       },
@@ -1407,22 +1427,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "I Tried (After Cello Suite No. 2 in D Minor, BWV 1008: I. Pr\u00e9lude)",
-        "url": "https://open.spotify.com/album/5q7SZidCFru1eS8dkwGgeg"
+        "name": "Ashridge",
+        "url": "https://open.spotify.com/album/2ZZxlTm8ZbxNLZusFLh7q7"
       },
       "artists": [
         {
-          "name": "Anastasia Kobekina",
-          "url": "https://open.spotify.com/artist/3gyMSbylsDuJor2dpGQ96m"
+          "name": "Alexandra Hamilton-Ayres",
+          "url": "https://open.spotify.com/artist/6o0pKKljrn7GYEZTQPFwKp"
         },
         {
-          "name": "Ringdown",
-          "url": "https://open.spotify.com/artist/6vR1u0IOYcK4Iz028kw5Q1"
+          "name": "Mara Simpson",
+          "url": "https://open.spotify.com/artist/1qn02YVZeKMegZimHpELHH"
         }
       ],
-      "duration_ms": 346181,
-      "name": "I Tried (After Cello Suite No. 2 in D Minor, BWV 1008: I. Pr\u00e9lude)",
-      "url": "https://open.spotify.com/track/6OccbB8hMKWSnEDHpnOz3K"
+      "duration_ms": 249855,
+      "name": "Ashridge",
+      "url": "https://open.spotify.com/track/4hfeJIlxJ4KvAcGbILSqml"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -1443,26 +1463,6 @@
       "duration_ms": 340023,
       "name": "Star of the County Down - Matt Robertson Ambient Mix",
       "url": "https://open.spotify.com/track/6a14yJ4N2r2DFMyAA849gr"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Ashridge",
-        "url": "https://open.spotify.com/album/2ZZxlTm8ZbxNLZusFLh7q7"
-      },
-      "artists": [
-        {
-          "name": "Alexandra Hamilton-Ayres",
-          "url": "https://open.spotify.com/artist/6o0pKKljrn7GYEZTQPFwKp"
-        },
-        {
-          "name": "Mara Simpson",
-          "url": "https://open.spotify.com/artist/1qn02YVZeKMegZimHpELHH"
-        }
-      ],
-      "duration_ms": 249855,
-      "name": "Ashridge",
-      "url": "https://open.spotify.com/track/4hfeJIlxJ4KvAcGbILSqml"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -1527,6 +1527,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "instead",
+        "url": "https://open.spotify.com/album/3yquYFDUSDni0ZADpSkKyi"
+      },
+      "artists": [
+        {
+          "name": "Lara Somogyi",
+          "url": "https://open.spotify.com/artist/4vFvy7t3jlzAYrNYjW8uDo"
+        }
+      ],
+      "duration_ms": 211448,
+      "name": "instead",
+      "url": "https://open.spotify.com/track/3GTPunixb7sqIF3D20TrvQ"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "Myfanwy (Matt Robertson Ambient Mix)",
         "url": "https://open.spotify.com/album/4Q0ZB1THID7YteRQSEfH4p"
       },
@@ -1543,22 +1559,6 @@
       "duration_ms": 243818,
       "name": "Myfanwy - Matt Robertson Ambient Mix",
       "url": "https://open.spotify.com/track/0eVZZGq7eM6VlkRJSeSmY5"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Nouveau-N\u00e9",
-        "url": "https://open.spotify.com/album/0MytabDicwJ6x5x8xU2mqm"
-      },
-      "artists": [
-        {
-          "name": "Phoria",
-          "url": "https://open.spotify.com/artist/0HDxlFsXwyrpufs4YgTNMm"
-        }
-      ],
-      "duration_ms": 200862,
-      "name": "Nouveau-N\u00e9 (Re-Imagined)",
-      "url": "https://open.spotify.com/track/1sk2K7lpkZgAbTRjF07HhK"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -1583,18 +1583,18 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "instead",
-        "url": "https://open.spotify.com/album/3yquYFDUSDni0ZADpSkKyi"
+        "name": "Nouveau-N\u00e9",
+        "url": "https://open.spotify.com/album/0MytabDicwJ6x5x8xU2mqm"
       },
       "artists": [
         {
-          "name": "Lara Somogyi",
-          "url": "https://open.spotify.com/artist/4vFvy7t3jlzAYrNYjW8uDo"
+          "name": "Phoria",
+          "url": "https://open.spotify.com/artist/0HDxlFsXwyrpufs4YgTNMm"
         }
       ],
-      "duration_ms": 211448,
-      "name": "instead",
-      "url": "https://open.spotify.com/track/3GTPunixb7sqIF3D20TrvQ"
+      "duration_ms": 200862,
+      "name": "Nouveau-N\u00e9 (Re-Imagined)",
+      "url": "https://open.spotify.com/track/1sk2K7lpkZgAbTRjF07HhK"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -1647,22 +1647,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "The True Meaning Of Forever",
-        "url": "https://open.spotify.com/album/3reUPH5qmw9PJ3HwQyA0ED"
-      },
-      "artists": [
-        {
-          "name": "Gabr\u00edel \u00d3lafs",
-          "url": "https://open.spotify.com/artist/1vYrIm6O7VtBGszIWe75mB"
-        }
-      ],
-      "duration_ms": 173927,
-      "name": "Coda",
-      "url": "https://open.spotify.com/track/64JOnjcWwrS4y1i5RsZb4o"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "refuge",
         "url": "https://open.spotify.com/album/1vOX4iRyIwBIe1RDYmbHD0"
       },
@@ -1683,6 +1667,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "The True Meaning Of Forever",
+        "url": "https://open.spotify.com/album/3reUPH5qmw9PJ3HwQyA0ED"
+      },
+      "artists": [
+        {
+          "name": "Gabr\u00edel \u00d3lafs",
+          "url": "https://open.spotify.com/artist/1vYrIm6O7VtBGszIWe75mB"
+        }
+      ],
+      "duration_ms": 173927,
+      "name": "Coda",
+      "url": "https://open.spotify.com/track/64JOnjcWwrS4y1i5RsZb4o"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "Dear, Utopia (Jameson Nathan Jones Rework)",
         "url": "https://open.spotify.com/album/25noccA6V1reADvLJZUKb6"
       },
@@ -1699,46 +1699,6 @@
       "duration_ms": 221960,
       "name": "Dear, Utopia - Jameson Nathan Jones Rework",
       "url": "https://open.spotify.com/track/4DDtvtAqHwTchhBthZIPcO"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Circle 23 (Slow Meadow Rework)",
-        "url": "https://open.spotify.com/album/66rfRw6aDTgOeSTT8xfN6J"
-      },
-      "artists": [
-        {
-          "name": "Robot Koch",
-          "url": "https://open.spotify.com/artist/47V6nyjOrUR98qv6gkYssI"
-        },
-        {
-          "name": "Foam and Sand",
-          "url": "https://open.spotify.com/artist/1auVJGxP1B7a0GYbD6G6dd"
-        },
-        {
-          "name": "Slow Meadow",
-          "url": "https://open.spotify.com/artist/1X93CiijNCFQa4o17hLwI3"
-        }
-      ],
-      "duration_ms": 323855,
-      "name": "Circle 23 - Slow Meadow Rework",
-      "url": "https://open.spotify.com/track/6Rk40KBJsfnmmQbg3R35VY"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Avant-derni\u00e8res pens\u00e9es: I. Idylle [Snorri Hallgr\u00edmsson Rework (FRAGMENTS / Erik Satie)]",
-        "url": "https://open.spotify.com/album/1arRxLkgqEqmKAFodhjgCv"
-      },
-      "artists": [
-        {
-          "name": "Snorri Hallgr\u00edmsson",
-          "url": "https://open.spotify.com/artist/0cz823HlK1N6jNAIztyYHs"
-        }
-      ],
-      "duration_ms": 236520,
-      "name": "Avant-derni\u00e8res pens\u00e9es: I. Idylle - Snorri Hallgr\u00edmsson Rework (FRAGMENTS / Erik Satie)",
-      "url": "https://open.spotify.com/track/3q8PlM3EcBu5ab6CFrIbTe"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -1767,6 +1727,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "Avant-derni\u00e8res pens\u00e9es: I. Idylle [Snorri Hallgr\u00edmsson Rework (FRAGMENTS / Erik Satie)]",
+        "url": "https://open.spotify.com/album/1arRxLkgqEqmKAFodhjgCv"
+      },
+      "artists": [
+        {
+          "name": "Snorri Hallgr\u00edmsson",
+          "url": "https://open.spotify.com/artist/0cz823HlK1N6jNAIztyYHs"
+        }
+      ],
+      "duration_ms": 236520,
+      "name": "Avant-derni\u00e8res pens\u00e9es: I. Idylle - Snorri Hallgr\u00edmsson Rework (FRAGMENTS / Erik Satie)",
+      "url": "https://open.spotify.com/track/3q8PlM3EcBu5ab6CFrIbTe"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "hundred00",
         "url": "https://open.spotify.com/album/0kBZkLsisJMS1n2WgbGo4C"
       },
@@ -1779,6 +1755,30 @@
       "duration_ms": 289210,
       "name": "hundred00",
       "url": "https://open.spotify.com/track/0QWKituzXIFotLHfRFyGJG"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Circle 23 (Slow Meadow Rework)",
+        "url": "https://open.spotify.com/album/66rfRw6aDTgOeSTT8xfN6J"
+      },
+      "artists": [
+        {
+          "name": "Robot Koch",
+          "url": "https://open.spotify.com/artist/47V6nyjOrUR98qv6gkYssI"
+        },
+        {
+          "name": "Foam and Sand",
+          "url": "https://open.spotify.com/artist/1auVJGxP1B7a0GYbD6G6dd"
+        },
+        {
+          "name": "Slow Meadow",
+          "url": "https://open.spotify.com/artist/1X93CiijNCFQa4o17hLwI3"
+        }
+      ],
+      "duration_ms": 323855,
+      "name": "Circle 23 - Slow Meadow Rework",
+      "url": "https://open.spotify.com/track/6Rk40KBJsfnmmQbg3R35VY"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -1847,22 +1847,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "acceptances",
-        "url": "https://open.spotify.com/album/6LRafypd0VdYQ6uuFIxzxJ"
-      },
-      "artists": [
-        {
-          "name": "Lara Somogyi",
-          "url": "https://open.spotify.com/artist/4vFvy7t3jlzAYrNYjW8uDo"
-        }
-      ],
-      "duration_ms": 198901,
-      "name": "acceptances",
-      "url": "https://open.spotify.com/track/49LE9nTYsPzk0ImQ26mZjD"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Impression, Skyline",
         "url": "https://open.spotify.com/album/53AXZR0XL1gMBU08OoumdL"
       },
@@ -1875,6 +1859,22 @@
       "duration_ms": 221408,
       "name": "Impression, Skyline",
       "url": "https://open.spotify.com/track/3F4unb6FxZuMV78D3t3Yb9"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "acceptances",
+        "url": "https://open.spotify.com/album/6LRafypd0VdYQ6uuFIxzxJ"
+      },
+      "artists": [
+        {
+          "name": "Lara Somogyi",
+          "url": "https://open.spotify.com/artist/4vFvy7t3jlzAYrNYjW8uDo"
+        }
+      ],
+      "duration_ms": 198901,
+      "name": "acceptances",
+      "url": "https://open.spotify.com/track/49LE9nTYsPzk0ImQ26mZjD"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -1923,6 +1923,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "Adrift",
+        "url": "https://open.spotify.com/album/5P7Ya8ZFwgDwvHjHyKmfZO"
+      },
+      "artists": [
+        {
+          "name": "Jacob M\u00fchlrad",
+          "url": "https://open.spotify.com/artist/0P9g1ss8CfLwU62fzm8Ldf"
+        }
+      ],
+      "duration_ms": 219000,
+      "name": "Adrift",
+      "url": "https://open.spotify.com/track/27tGyDDI8wCogLgQahP16g"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "Night: Music for Sleep",
         "url": "https://open.spotify.com/album/3bYDulJBIeZkqxE1sQZB0u"
       },
@@ -1939,22 +1955,6 @@
       "duration_ms": 272000,
       "name": "Creek",
       "url": "https://open.spotify.com/track/1c01mV4QTj3L6ovgnEYvyL"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Adrift",
-        "url": "https://open.spotify.com/album/5P7Ya8ZFwgDwvHjHyKmfZO"
-      },
-      "artists": [
-        {
-          "name": "Jacob M\u00fchlrad",
-          "url": "https://open.spotify.com/artist/0P9g1ss8CfLwU62fzm8Ldf"
-        }
-      ],
-      "duration_ms": 219000,
-      "name": "Adrift",
-      "url": "https://open.spotify.com/track/27tGyDDI8wCogLgQahP16g"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -2063,22 +2063,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Beautifully Lost Mind",
-        "url": "https://open.spotify.com/album/6cJ8PbiC1cNSV3RXFPKd52"
-      },
-      "artists": [
-        {
-          "name": "John Hayes",
-          "url": "https://open.spotify.com/artist/7o2FMy3ZI4GssMyY8ELHGt"
-        }
-      ],
-      "duration_ms": 175530,
-      "name": "Beautifully Lost Mind",
-      "url": "https://open.spotify.com/track/2afflyT076IFG1lyLWb9T6"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Sonic Wires (Deluxe Edition)",
         "url": "https://open.spotify.com/album/0pMZFRuGak18nT0FamCEhp"
       },
@@ -2111,6 +2095,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "Beautifully Lost Mind",
+        "url": "https://open.spotify.com/album/6cJ8PbiC1cNSV3RXFPKd52"
+      },
+      "artists": [
+        {
+          "name": "John Hayes",
+          "url": "https://open.spotify.com/artist/7o2FMy3ZI4GssMyY8ELHGt"
+        }
+      ],
+      "duration_ms": 175530,
+      "name": "Beautifully Lost Mind",
+      "url": "https://open.spotify.com/track/2afflyT076IFG1lyLWb9T6"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "Next Winter",
         "url": "https://open.spotify.com/album/6ZWxDNKRbwvPHa8quQNf9P"
       },
@@ -2127,18 +2127,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Elusive Scent",
-        "url": "https://open.spotify.com/album/2YmL8ONiVXVJVXWL3ovQLk"
+        "name": "saudade (feat. Ardie Son)",
+        "url": "https://open.spotify.com/album/2Fra3qAyV4EHYX72KtA4QV"
       },
       "artists": [
         {
-          "name": "Mattia Vlad Morleo",
-          "url": "https://open.spotify.com/artist/2VBeBMU2ZBdmqnsBZ45CXE"
+          "name": "BARTH.",
+          "url": "https://open.spotify.com/artist/6oM4pj0cViaM9uaplSkKAl"
+        },
+        {
+          "name": "Ardie Son",
+          "url": "https://open.spotify.com/artist/35p89koMONEWydy9cbaWzm"
         }
       ],
-      "duration_ms": 228855,
-      "name": "Elusive Scent",
-      "url": "https://open.spotify.com/track/2Xo1zM2lm9wfuaRL9vHOzk"
+      "duration_ms": 247893,
+      "name": "saudade (feat. Ardie Son)",
+      "url": "https://open.spotify.com/track/6hspR2b0ADBqIDTUHrfvDA"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -2167,22 +2171,18 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "saudade (feat. Ardie Son)",
-        "url": "https://open.spotify.com/album/2Fra3qAyV4EHYX72KtA4QV"
+        "name": "Elusive Scent",
+        "url": "https://open.spotify.com/album/2YmL8ONiVXVJVXWL3ovQLk"
       },
       "artists": [
         {
-          "name": "BARTH.",
-          "url": "https://open.spotify.com/artist/6oM4pj0cViaM9uaplSkKAl"
-        },
-        {
-          "name": "Ardie Son",
-          "url": "https://open.spotify.com/artist/35p89koMONEWydy9cbaWzm"
+          "name": "Mattia Vlad Morleo",
+          "url": "https://open.spotify.com/artist/2VBeBMU2ZBdmqnsBZ45CXE"
         }
       ],
-      "duration_ms": 247893,
-      "name": "saudade (feat. Ardie Son)",
-      "url": "https://open.spotify.com/track/6hspR2b0ADBqIDTUHrfvDA"
+      "duration_ms": 228855,
+      "name": "Elusive Scent",
+      "url": "https://open.spotify.com/track/2Xo1zM2lm9wfuaRL9vHOzk"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -2243,26 +2243,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "ok (Dustin O'Halloran Rework) (feat. Dustin O'Halloran)",
-        "url": "https://open.spotify.com/album/5MZ8acAjqGSHJSzZEPeQny"
-      },
-      "artists": [
-        {
-          "name": "Hugar",
-          "url": "https://open.spotify.com/artist/0bdJp8l3a1uJRKe2YaAcE9"
-        },
-        {
-          "name": "Dustin O'Halloran",
-          "url": "https://open.spotify.com/artist/6UEYawMcp2M4JFoXVOtZEq"
-        }
-      ],
-      "duration_ms": 307840,
-      "name": "ok (Dustin O'Halloran Rework) (feat. Dustin O'Halloran)",
-      "url": "https://open.spotify.com/track/487hpT0HXTGIpyQXvrVzSg"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Pieces of Wood: III",
         "url": "https://open.spotify.com/album/3DTH6RyTH4Radg7XaDsEEB"
       },
@@ -2287,6 +2267,26 @@
       "duration_ms": 168333,
       "name": "Pieces of Wood: III",
       "url": "https://open.spotify.com/track/4s07pjALnom4zRAA500c4s"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "ok (Dustin O'Halloran Rework) (feat. Dustin O'Halloran)",
+        "url": "https://open.spotify.com/album/5MZ8acAjqGSHJSzZEPeQny"
+      },
+      "artists": [
+        {
+          "name": "Hugar",
+          "url": "https://open.spotify.com/artist/0bdJp8l3a1uJRKe2YaAcE9"
+        },
+        {
+          "name": "Dustin O'Halloran",
+          "url": "https://open.spotify.com/artist/6UEYawMcp2M4JFoXVOtZEq"
+        }
+      ],
+      "duration_ms": 307840,
+      "name": "ok (Dustin O'Halloran Rework) (feat. Dustin O'Halloran)",
+      "url": "https://open.spotify.com/track/487hpT0HXTGIpyQXvrVzSg"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -2347,30 +2347,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "is this really it?",
-        "url": "https://open.spotify.com/album/0iAe8b0UeOxLbQHsippL5M"
-      },
-      "artists": [
-        {
-          "name": "The Field Tapes",
-          "url": "https://open.spotify.com/artist/4LeF3SUf7hytyGQJoLJbym"
-        },
-        {
-          "name": "Jon Notar",
-          "url": "https://open.spotify.com/artist/2aSK4r8PyFKBM5a5zwZ2qX"
-        },
-        {
-          "name": "Async Ross",
-          "url": "https://open.spotify.com/artist/7yePXFsl8Y7GORfnIGlbFS"
-        }
-      ],
-      "duration_ms": 172716,
-      "name": "is this really it?",
-      "url": "https://open.spotify.com/track/2A8n9X3Jvw2oh7DH8OozPu"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Town of Widows (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/56Wl1Ce2jRBfFQjrwKBMTx"
       },
@@ -2407,6 +2383,30 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "is this really it?",
+        "url": "https://open.spotify.com/album/0iAe8b0UeOxLbQHsippL5M"
+      },
+      "artists": [
+        {
+          "name": "The Field Tapes",
+          "url": "https://open.spotify.com/artist/4LeF3SUf7hytyGQJoLJbym"
+        },
+        {
+          "name": "Jon Notar",
+          "url": "https://open.spotify.com/artist/2aSK4r8PyFKBM5a5zwZ2qX"
+        },
+        {
+          "name": "Async Ross",
+          "url": "https://open.spotify.com/artist/7yePXFsl8Y7GORfnIGlbFS"
+        }
+      ],
+      "duration_ms": 172716,
+      "name": "is this really it?",
+      "url": "https://open.spotify.com/track/2A8n9X3Jvw2oh7DH8OozPu"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "s\u00e9r\u00e9nades",
         "url": "https://open.spotify.com/album/1f9rbU8V20zuspGqNZC3dq"
       },
@@ -2439,22 +2439,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Arabesque",
-        "url": "https://open.spotify.com/album/2u8jIYNrBc5obxvbXlAIYx"
-      },
-      "artists": [
-        {
-          "name": "Jeremy Cullen",
-          "url": "https://open.spotify.com/artist/2TsxwRkZkXZN3fvJoCOjwE"
-        }
-      ],
-      "duration_ms": 123656,
-      "name": "Arabesque",
-      "url": "https://open.spotify.com/track/4u1fQ9pvtLh1XDlivrHrPJ"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Hammer Frenzy",
         "url": "https://open.spotify.com/album/5mDz8VNJjXX3AYt24WfHLl"
       },
@@ -2467,70 +2451,6 @@
       "duration_ms": 229623,
       "name": "Hammer Frenzy - Edit",
       "url": "https://open.spotify.com/track/6Tb8TuoH4H0jueYjnmbMSV"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "LYR",
-        "url": "https://open.spotify.com/album/3NW0fyZvNtvLdBrK5VKf9H"
-      },
-      "artists": [
-        {
-          "name": "Aeden Azora",
-          "url": "https://open.spotify.com/artist/1i8TmQk2llivVppXakTAiX"
-        }
-      ],
-      "duration_ms": 180250,
-      "name": "LYR",
-      "url": "https://open.spotify.com/track/4FlZu9Bx7vUsqtMI9XIwDK"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Upstream Dream",
-        "url": "https://open.spotify.com/album/1srML4m8W67DuWLV3zAgRN"
-      },
-      "artists": [
-        {
-          "name": "Slow Meadow",
-          "url": "https://open.spotify.com/artist/1X93CiijNCFQa4o17hLwI3"
-        }
-      ],
-      "duration_ms": 256005,
-      "name": "Upstream Dream",
-      "url": "https://open.spotify.com/track/36nGeAgQbzIgtvhTbOAA0S"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Surface (Music from the Original TV Series)",
-        "url": "https://open.spotify.com/album/0DZZLQvXZzgurc5wWFgAst"
-      },
-      "artists": [
-        {
-          "name": "\u00d3lafur Arnalds",
-          "url": "https://open.spotify.com/artist/7E3BRXV9ZbCt5lQTCXMTia"
-        }
-      ],
-      "duration_ms": 148432,
-      "name": "Surfaced - From \"Surface\"",
-      "url": "https://open.spotify.com/track/6yidnXvq5fN4ULkgk8FOIU"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Le jardin f\u00e9erique (From Ma m\u00e8re l'oye, Ballet, M. 62) [Recomposed]",
-        "url": "https://open.spotify.com/album/6QN72tgiljZIC66nDKwrRv"
-      },
-      "artists": [
-        {
-          "name": "Victor Le Masne",
-          "url": "https://open.spotify.com/artist/73HYvBYbBoXKmDEzsM27RI"
-        }
-      ],
-      "duration_ms": 278960,
-      "name": "Le jardin f\u00e9erique (From Ma m\u00e8re l'oye, Ballet, M. 62) - Recomposed",
-      "url": "https://open.spotify.com/track/63h3n9SifgFlsVBNWtokB3"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -2555,6 +2475,86 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "Arabesque",
+        "url": "https://open.spotify.com/album/2u8jIYNrBc5obxvbXlAIYx"
+      },
+      "artists": [
+        {
+          "name": "Jeremy Cullen",
+          "url": "https://open.spotify.com/artist/2TsxwRkZkXZN3fvJoCOjwE"
+        }
+      ],
+      "duration_ms": 123656,
+      "name": "Arabesque",
+      "url": "https://open.spotify.com/track/4u1fQ9pvtLh1XDlivrHrPJ"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "LYR",
+        "url": "https://open.spotify.com/album/3NW0fyZvNtvLdBrK5VKf9H"
+      },
+      "artists": [
+        {
+          "name": "Aeden Azora",
+          "url": "https://open.spotify.com/artist/1i8TmQk2llivVppXakTAiX"
+        }
+      ],
+      "duration_ms": 180250,
+      "name": "LYR",
+      "url": "https://open.spotify.com/track/4FlZu9Bx7vUsqtMI9XIwDK"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Surface (Music from the Original TV Series)",
+        "url": "https://open.spotify.com/album/0DZZLQvXZzgurc5wWFgAst"
+      },
+      "artists": [
+        {
+          "name": "\u00d3lafur Arnalds",
+          "url": "https://open.spotify.com/artist/7E3BRXV9ZbCt5lQTCXMTia"
+        }
+      ],
+      "duration_ms": 148432,
+      "name": "Surfaced - From \"Surface\"",
+      "url": "https://open.spotify.com/track/6yidnXvq5fN4ULkgk8FOIU"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Upstream Dream",
+        "url": "https://open.spotify.com/album/1srML4m8W67DuWLV3zAgRN"
+      },
+      "artists": [
+        {
+          "name": "Slow Meadow",
+          "url": "https://open.spotify.com/artist/1X93CiijNCFQa4o17hLwI3"
+        }
+      ],
+      "duration_ms": 256005,
+      "name": "Upstream Dream",
+      "url": "https://open.spotify.com/track/36nGeAgQbzIgtvhTbOAA0S"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Le jardin f\u00e9erique (From Ma m\u00e8re l'oye, Ballet, M. 62) [Recomposed]",
+        "url": "https://open.spotify.com/album/6QN72tgiljZIC66nDKwrRv"
+      },
+      "artists": [
+        {
+          "name": "Victor Le Masne",
+          "url": "https://open.spotify.com/artist/73HYvBYbBoXKmDEzsM27RI"
+        }
+      ],
+      "duration_ms": 278960,
+      "name": "Le jardin f\u00e9erique (From Ma m\u00e8re l'oye, Ballet, M. 62) - Recomposed",
+      "url": "https://open.spotify.com/track/63h3n9SifgFlsVBNWtokB3"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "Challenger Deep",
         "url": "https://open.spotify.com/album/7HoOXfzZT5pz1tj0cvDMZh"
       },
@@ -2567,6 +2567,22 @@
       "duration_ms": 324386,
       "name": "Challenger Deep",
       "url": "https://open.spotify.com/track/6zmc9vc2ysz51WRNloT4v8"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Acqua",
+        "url": "https://open.spotify.com/album/5pAXkSh3qiXv1FS3qtRNLk"
+      },
+      "artists": [
+        {
+          "name": "Fabrizio Paterlini",
+          "url": "https://open.spotify.com/artist/0jrFMgW018F1XVnLtCXOKi"
+        }
+      ],
+      "duration_ms": 196000,
+      "name": "The Space Between",
+      "url": "https://open.spotify.com/track/0xqi0Jr0zJuo7wT0mHSvle"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -2611,22 +2627,6 @@
       "duration_ms": 257314,
       "name": "Circle 31",
       "url": "https://open.spotify.com/track/4OqYtePk55zkJqHnbCo6AZ"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Acqua",
-        "url": "https://open.spotify.com/album/5pAXkSh3qiXv1FS3qtRNLk"
-      },
-      "artists": [
-        {
-          "name": "Fabrizio Paterlini",
-          "url": "https://open.spotify.com/artist/0jrFMgW018F1XVnLtCXOKi"
-        }
-      ],
-      "duration_ms": 196000,
-      "name": "The Space Between",
-      "url": "https://open.spotify.com/track/0xqi0Jr0zJuo7wT0mHSvle"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -2727,22 +2727,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Gl\u00fchw\u00fcrmchen (Piano Vision)",
-        "url": "https://open.spotify.com/album/1QuZ4mXB5Ya01m9KQwRvxn"
-      },
-      "artists": [
-        {
-          "name": "Stimming x Lambert",
-          "url": "https://open.spotify.com/artist/1TTO5SuWJWgnOOGMdwVvD5"
-        }
-      ],
-      "duration_ms": 147000,
-      "name": "Gl\u00fchw\u00fcrmchen (Piano Vision)",
-      "url": "https://open.spotify.com/track/6UonjQJl4bd6V9D6ukyPkk"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Dialogues",
         "url": "https://open.spotify.com/album/2PkwLM9JNzXPVwQxyizrZC"
       },
@@ -2759,6 +2743,22 @@
       "duration_ms": 234293,
       "name": "Reconnaissance Without End",
       "url": "https://open.spotify.com/track/7JIFJgMkEHvrasSXjoHBie"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Gl\u00fchw\u00fcrmchen (Piano Vision)",
+        "url": "https://open.spotify.com/album/1QuZ4mXB5Ya01m9KQwRvxn"
+      },
+      "artists": [
+        {
+          "name": "Stimming x Lambert",
+          "url": "https://open.spotify.com/artist/1TTO5SuWJWgnOOGMdwVvD5"
+        }
+      ],
+      "duration_ms": 147000,
+      "name": "Gl\u00fchw\u00fcrmchen (Piano Vision)",
+      "url": "https://open.spotify.com/track/6UonjQJl4bd6V9D6ukyPkk"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -2835,22 +2835,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "To Ourselves",
-        "url": "https://open.spotify.com/album/4etqTS2Mu9WRjjaWvWJBFA"
-      },
-      "artists": [
-        {
-          "name": "Jon Notar",
-          "url": "https://open.spotify.com/artist/2aSK4r8PyFKBM5a5zwZ2qX"
-        }
-      ],
-      "duration_ms": 268983,
-      "name": "To Ourselves",
-      "url": "https://open.spotify.com/track/4K1LYV02moMXdlsp63IxI8"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Slow Movements",
         "url": "https://open.spotify.com/album/1LNKPZxgIyoiFy92HgCR60"
       },
@@ -2863,6 +2847,22 @@
       "duration_ms": 349247,
       "name": "Movement Three",
       "url": "https://open.spotify.com/track/1KumVKho3oL0uRIKLvLtvu"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "To Ourselves",
+        "url": "https://open.spotify.com/album/4etqTS2Mu9WRjjaWvWJBFA"
+      },
+      "artists": [
+        {
+          "name": "Jon Notar",
+          "url": "https://open.spotify.com/artist/2aSK4r8PyFKBM5a5zwZ2qX"
+        }
+      ],
+      "duration_ms": 268983,
+      "name": "To Ourselves",
+      "url": "https://open.spotify.com/track/4K1LYV02moMXdlsp63IxI8"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -2983,22 +2983,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Euphoria Denied",
-        "url": "https://open.spotify.com/album/1dSwxclslxGIOmDkUBjBqQ"
-      },
-      "artists": [
-        {
-          "name": "P\u00eatr Aleks\u00e4nder",
-          "url": "https://open.spotify.com/artist/6NXrsSyjmxtUrYh3kaAexZ"
-        }
-      ],
-      "duration_ms": 187400,
-      "name": "Euphoria Denied",
-      "url": "https://open.spotify.com/track/3x1sl7uY24NqU71gY2HQGd"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "With Silence (Mvt. 3) [Pt. 4 \u201csunwards turn\u201d]",
         "url": "https://open.spotify.com/album/1WvZUNXljxrrL9cd106AmT"
       },
@@ -3011,6 +2995,22 @@
       "duration_ms": 265665,
       "name": "With Silence (Mvt. 3) - Pt. 4 \u201csunwards turn\u201d",
       "url": "https://open.spotify.com/track/3Gv2xGhuQLNd4PKOlza4eA"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Euphoria Denied",
+        "url": "https://open.spotify.com/album/1dSwxclslxGIOmDkUBjBqQ"
+      },
+      "artists": [
+        {
+          "name": "P\u00eatr Aleks\u00e4nder",
+          "url": "https://open.spotify.com/artist/6NXrsSyjmxtUrYh3kaAexZ"
+        }
+      ],
+      "duration_ms": 187400,
+      "name": "Euphoria Denied",
+      "url": "https://open.spotify.com/track/3x1sl7uY24NqU71gY2HQGd"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -3191,6 +3191,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "Substance",
+        "url": "https://open.spotify.com/album/4cMXo684wjVRAFYuPrpmPY"
+      },
+      "artists": [
+        {
+          "name": "Leon den Engelsen",
+          "url": "https://open.spotify.com/artist/0SoSwLhB42eDxhzzy5CU3Y"
+        }
+      ],
+      "duration_ms": 301000,
+      "name": "Awakening",
+      "url": "https://open.spotify.com/track/3I1U6Aq0fRFembW4qLKXEi"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "You Left (Rework)",
         "url": "https://open.spotify.com/album/6rPYMh0qE5ttuerWbgy46Y"
       },
@@ -3215,22 +3231,6 @@
       "duration_ms": 157448,
       "name": "You Left (Rework)",
       "url": "https://open.spotify.com/track/5nZqiC7vtJxSHZcL6TdiVi"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Substance",
-        "url": "https://open.spotify.com/album/4cMXo684wjVRAFYuPrpmPY"
-      },
-      "artists": [
-        {
-          "name": "Leon den Engelsen",
-          "url": "https://open.spotify.com/artist/0SoSwLhB42eDxhzzy5CU3Y"
-        }
-      ],
-      "duration_ms": 301000,
-      "name": "Awakening",
-      "url": "https://open.spotify.com/track/3I1U6Aq0fRFembW4qLKXEi"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -3275,26 +3275,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Moonmoons",
-        "url": "https://open.spotify.com/album/4l0pLKfnM97kFLPuiY5WUl"
-      },
-      "artists": [
-        {
-          "name": "Anna Meredith",
-          "url": "https://open.spotify.com/artist/5zDUidkda0GoYHu2vMr3G2"
-        },
-        {
-          "name": "Matthew Barley",
-          "url": "https://open.spotify.com/artist/7H3B421x5YuTEeO0hLH7nd"
-        }
-      ],
-      "duration_ms": 258000,
-      "name": "Moonmoons",
-      "url": "https://open.spotify.com/track/4TspfEJNuFpudxZvaIbyKs"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Moulin",
         "url": "https://open.spotify.com/album/2w8tCHkXejPK2UXxuYz3bi"
       },
@@ -3323,6 +3303,26 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
+        "name": "Moonmoons",
+        "url": "https://open.spotify.com/album/4l0pLKfnM97kFLPuiY5WUl"
+      },
+      "artists": [
+        {
+          "name": "Anna Meredith",
+          "url": "https://open.spotify.com/artist/5zDUidkda0GoYHu2vMr3G2"
+        },
+        {
+          "name": "Matthew Barley",
+          "url": "https://open.spotify.com/artist/7H3B421x5YuTEeO0hLH7nd"
+        }
+      ],
+      "duration_ms": 258000,
+      "name": "Moonmoons",
+      "url": "https://open.spotify.com/track/4TspfEJNuFpudxZvaIbyKs"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
         "name": "Systems: The London Underground (Late Evening)",
         "url": "https://open.spotify.com/album/09Bfyy8MiraNABmyzS9XP4"
       },
@@ -3335,26 +3335,6 @@
       "duration_ms": 184000,
       "name": "Systems: The London Underground (Late Evening)",
       "url": "https://open.spotify.com/track/00LGN0mMCWxs8NHqSfL7kl"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Vernacular: Jlin, David Longstreth, Philip Glass",
-        "url": "https://open.spotify.com/album/0baf5ab40M7yJL1FZtKBI7"
-      },
-      "artists": [
-        {
-          "name": "Third Coast Percussion",
-          "url": "https://open.spotify.com/artist/7aQZO27ByZmD9uWUgA1lJA"
-        },
-        {
-          "name": "Jlin",
-          "url": "https://open.spotify.com/artist/23QKqAkKwti9zBiac6RFBA"
-        }
-      ],
-      "duration_ms": 287160,
-      "name": "Premonition",
-      "url": "https://open.spotify.com/track/5KyZ8b2p8tlogS1jFd9bcI"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -3379,6 +3359,54 @@
       "duration_ms": 178927,
       "name": "Forest Mystique (Woodland Passage)",
       "url": "https://open.spotify.com/track/2fh5QC6JG70vALfIA9ltUC"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Vernacular: Jlin, David Longstreth, Philip Glass",
+        "url": "https://open.spotify.com/album/0baf5ab40M7yJL1FZtKBI7"
+      },
+      "artists": [
+        {
+          "name": "Third Coast Percussion",
+          "url": "https://open.spotify.com/artist/7aQZO27ByZmD9uWUgA1lJA"
+        },
+        {
+          "name": "Jlin",
+          "url": "https://open.spotify.com/artist/23QKqAkKwti9zBiac6RFBA"
+        }
+      ],
+      "duration_ms": 287160,
+      "name": "Premonition",
+      "url": "https://open.spotify.com/track/5KyZ8b2p8tlogS1jFd9bcI"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Ladino Songs: No. 5, A la una yo naci",
+        "url": "https://open.spotify.com/album/7FtzXD2q0Y2RvjxNYK1TLa"
+      },
+      "artists": [
+        {
+          "name": "Traditional",
+          "url": "https://open.spotify.com/artist/1U5zgr455OGyIkLNXvDdrf"
+        },
+        {
+          "name": "Jonathan Keren",
+          "url": "https://open.spotify.com/artist/24reoS88FmaFAKtoP9hv1A"
+        },
+        {
+          "name": "Avi Avital",
+          "url": "https://open.spotify.com/artist/3NbuyRJml6VdSfpDFC5a7b"
+        },
+        {
+          "name": "Between Worlds",
+          "url": "https://open.spotify.com/artist/6nW6ZkSU4yLN7G6iGJbBnS"
+        }
+      ],
+      "duration_ms": 82533,
+      "name": "Ladino Songs: No. 5, A la una yo naci",
+      "url": "https://open.spotify.com/track/6xOtx4wHxisvxw7SCeMzd7"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -3419,34 +3447,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Ladino Songs: No. 5, A la una yo naci",
-        "url": "https://open.spotify.com/album/7FtzXD2q0Y2RvjxNYK1TLa"
-      },
-      "artists": [
-        {
-          "name": "Traditional",
-          "url": "https://open.spotify.com/artist/1U5zgr455OGyIkLNXvDdrf"
-        },
-        {
-          "name": "Jonathan Keren",
-          "url": "https://open.spotify.com/artist/24reoS88FmaFAKtoP9hv1A"
-        },
-        {
-          "name": "Avi Avital",
-          "url": "https://open.spotify.com/artist/3NbuyRJml6VdSfpDFC5a7b"
-        },
-        {
-          "name": "Between Worlds",
-          "url": "https://open.spotify.com/artist/6nW6ZkSU4yLN7G6iGJbBnS"
-        }
-      ],
-      "duration_ms": 82533,
-      "name": "Ladino Songs: No. 5, A la una yo naci",
-      "url": "https://open.spotify.com/track/6xOtx4wHxisvxw7SCeMzd7"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Land",
         "url": "https://open.spotify.com/album/2xbGlIjbjxZUmLt9ShLCh2"
       },
@@ -3463,26 +3463,6 @@
       "duration_ms": 214200,
       "name": "Land",
       "url": "https://open.spotify.com/track/7qEcI9JpmtOhs6yE2lil7a"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
-        "name": "Reimagined",
-        "url": "https://open.spotify.com/album/1XgDG95zDSUeKDV2XB6pwO"
-      },
-      "artists": [
-        {
-          "name": "Library Tapes",
-          "url": "https://open.spotify.com/artist/2ojlS7imGFiZ8A8tXXGEt7"
-        },
-        {
-          "name": "Shivre",
-          "url": "https://open.spotify.com/artist/11rjUc9TJEkGoYg4mjers1"
-        }
-      ],
-      "duration_ms": 143924,
-      "name": "Reimagined",
-      "url": "https://open.spotify.com/track/3U5OsSVGeZo3C5QUEbEiMP"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -3523,22 +3503,22 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Ae Fond Kiss",
-        "url": "https://open.spotify.com/album/2jwLmcOympsOwp9ai4PuEx"
+        "name": "Reimagined",
+        "url": "https://open.spotify.com/album/1XgDG95zDSUeKDV2XB6pwO"
       },
       "artists": [
         {
-          "name": "Trad. arr. Mhairi Hall",
-          "url": "https://open.spotify.com/artist/3kcnHRIJVuqGHete5dwvkL"
+          "name": "Library Tapes",
+          "url": "https://open.spotify.com/artist/2ojlS7imGFiZ8A8tXXGEt7"
         },
         {
-          "name": "Mhairi Hall",
-          "url": "https://open.spotify.com/artist/7rUCuF3Bcy29nwnnX1xAuf"
+          "name": "Shivre",
+          "url": "https://open.spotify.com/artist/11rjUc9TJEkGoYg4mjers1"
         }
       ],
-      "duration_ms": 219570,
-      "name": "Ae Fond Kiss",
-      "url": "https://open.spotify.com/track/38mXFnlp9LSFKx7wZcnsJF"
+      "duration_ms": 143924,
+      "name": "Reimagined",
+      "url": "https://open.spotify.com/track/3U5OsSVGeZo3C5QUEbEiMP"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -3555,6 +3535,26 @@
       "duration_ms": 157524,
       "name": "Enough",
       "url": "https://open.spotify.com/track/0sY2m9IXMNzsSH4hygKX2S"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Ae Fond Kiss",
+        "url": "https://open.spotify.com/album/2jwLmcOympsOwp9ai4PuEx"
+      },
+      "artists": [
+        {
+          "name": "Trad. arr. Mhairi Hall",
+          "url": "https://open.spotify.com/artist/3kcnHRIJVuqGHete5dwvkL"
+        },
+        {
+          "name": "Mhairi Hall",
+          "url": "https://open.spotify.com/artist/7rUCuF3Bcy29nwnnX1xAuf"
+        }
+      ],
+      "duration_ms": 219570,
+      "name": "Ae Fond Kiss",
+      "url": "https://open.spotify.com/track/38mXFnlp9LSFKx7wZcnsJF"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -3615,22 +3615,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Fantasia Opening",
-        "url": "https://open.spotify.com/album/5RW9pH0BR7dPyPNaa2O9yX"
-      },
-      "artists": [
-        {
-          "name": "P\u00eatr Aleks\u00e4nder",
-          "url": "https://open.spotify.com/artist/6NXrsSyjmxtUrYh3kaAexZ"
-        }
-      ],
-      "duration_ms": 226746,
-      "name": "Fantasia Opening",
-      "url": "https://open.spotify.com/track/2OMUMfeWT6ilTcVcet56n3"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Remade",
         "url": "https://open.spotify.com/album/0DtfsDa2sbNfOhtRjCbh3B"
       },
@@ -3643,6 +3627,22 @@
       "duration_ms": 134882,
       "name": "Remade",
       "url": "https://open.spotify.com/track/4zKRkXNiKMDHMAm6p36e6Y"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Fantasia Opening",
+        "url": "https://open.spotify.com/album/5RW9pH0BR7dPyPNaa2O9yX"
+      },
+      "artists": [
+        {
+          "name": "P\u00eatr Aleks\u00e4nder",
+          "url": "https://open.spotify.com/artist/6NXrsSyjmxtUrYh3kaAexZ"
+        }
+      ],
+      "duration_ms": 226746,
+      "name": "Fantasia Opening",
+      "url": "https://open.spotify.com/track/2OMUMfeWT6ilTcVcet56n3"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -3695,22 +3695,6 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "Music For Growing Flowers",
-        "url": "https://open.spotify.com/album/0L51mBkDmhgzIUvRtogtGw"
-      },
-      "artists": [
-        {
-          "name": "Erland Cooper",
-          "url": "https://open.spotify.com/artist/636k3cBTCgdZfXzCj7Cuaa"
-        }
-      ],
-      "duration_ms": 334506,
-      "name": "Music For Growing Flowers - Pt. 4",
-      "url": "https://open.spotify.com/track/0iMFw7AbmYbQS1KwdeFHgW"
-    },
-    {
-      "added_at": "2026-12-18 04:00:10",
-      "album": {
         "name": "Still / Sound \u2014 piano reworks",
         "url": "https://open.spotify.com/album/5KmLU0k60tDKnEhgRAqG2N"
       },
@@ -3727,6 +3711,22 @@
       "duration_ms": 291000,
       "name": "Still / Sound \u2013 piano reworks",
       "url": "https://open.spotify.com/track/1n6ouOiQpRXaWVTeDOGxDW"
+    },
+    {
+      "added_at": "2026-12-18 04:00:10",
+      "album": {
+        "name": "Music For Growing Flowers",
+        "url": "https://open.spotify.com/album/0L51mBkDmhgzIUvRtogtGw"
+      },
+      "artists": [
+        {
+          "name": "Erland Cooper",
+          "url": "https://open.spotify.com/artist/636k3cBTCgdZfXzCj7Cuaa"
+        }
+      ],
+      "duration_ms": 334506,
+      "name": "Music For Growing Flowers - Pt. 4",
+      "url": "https://open.spotify.com/track/0iMFw7AbmYbQS1KwdeFHgW"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -4255,8 +4255,8 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "The Darkest Descent",
-        "url": "https://open.spotify.com/album/7L1yrZdw2FYUx3HkThnjDz"
+        "name": "D\u2019un vieux Jardin (Snorri Hallgr\u00edmsson Rework)",
+        "url": "https://open.spotify.com/album/1YBOBT8Wx97zDPoES5W0ku"
       },
       "artists": [
         {
@@ -4264,9 +4264,9 @@
           "url": "https://open.spotify.com/artist/0cz823HlK1N6jNAIztyYHs"
         }
       ],
-      "duration_ms": 276000,
-      "name": "The Darkest Descent - Edit",
-      "url": "https://open.spotify.com/track/1bYqDhtK08QT3f0CjHqgwi"
+      "duration_ms": 215030,
+      "name": "D\u2019un vieux Jardin (Snorri Hallgr\u00edmsson Rework)",
+      "url": "https://open.spotify.com/track/6LGkEuLVrk8LJbuO5Ys5En"
     },
     {
       "added_at": "2026-12-18 04:00:10",
@@ -4323,8 +4323,8 @@
     {
       "added_at": "2026-12-18 04:00:10",
       "album": {
-        "name": "D\u2019un vieux Jardin (Snorri Hallgr\u00edmsson Rework)",
-        "url": "https://open.spotify.com/album/1YBOBT8Wx97zDPoES5W0ku"
+        "name": "The Darkest Descent",
+        "url": "https://open.spotify.com/album/7L1yrZdw2FYUx3HkThnjDz"
       },
       "artists": [
         {
@@ -4332,9 +4332,9 @@
           "url": "https://open.spotify.com/artist/0cz823HlK1N6jNAIztyYHs"
         }
       ],
-      "duration_ms": 215030,
-      "name": "D\u2019un vieux Jardin (Snorri Hallgr\u00edmsson Rework)",
-      "url": "https://open.spotify.com/track/6LGkEuLVrk8LJbuO5Ys5En"
+      "duration_ms": 276000,
+      "name": "The Darkest Descent - Edit",
+      "url": "https://open.spotify.com/track/1bYqDhtK08QT3f0CjHqgwi"
     },
     {
       "added_at": "2026-12-18 04:00:10",

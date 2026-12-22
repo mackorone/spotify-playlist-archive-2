@@ -1,12 +1,12 @@
 {
   "description": "\u5bd2\u3044\u51ac\u306f\u5fc3\u3092\u6696\u3081\u308b\u30cf\u30fc\u30c8\u30d5\u30eb\u306a\u697d\u66f2\u3092\u304a\u4f9b\u306b\u3002\u3042\u306a\u305f\u306e\u65e5\u3005\u306b\u97f3\u697d\u3092\u3002",
-  "num_followers": 27952,
+  "num_followers": 27972,
   "original_name": "\u51ac\u306e\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPeebJOU54aWGpG0s7VNCDL1B5qv",
+  "snapshot_id": "AAAAAEQEBA5RII4vZVO0MyUfDgPcKjBJ",
   "tracks": [
     {
       "added_at": "2025-10-23 13:55:51",
@@ -73,22 +73,6 @@
       "url": "https://open.spotify.com/track/6hlYmR30RGaHIz4UlVOG2U"
     },
     {
-      "added_at": "2025-10-23 13:55:51",
-      "album": {
-        "name": "Superfly",
-        "url": "https://open.spotify.com/album/15oB8OFgucQsUUIdafLHAw"
-      },
-      "artists": [
-        {
-          "name": "Superfly",
-          "url": "https://open.spotify.com/artist/5M8AXrOifBT8elkLKbGPQZ"
-        }
-      ],
-      "duration_ms": 295600,
-      "name": "\u611b\u3092\u3053\u3081\u3066\u82b1\u675f\u3092",
-      "url": "https://open.spotify.com/track/7CmWXD3w1xOO53AAO4LRVQ"
-    },
-    {
       "added_at": "2026-12-08 15:00:34",
       "album": {
         "name": "\u544a\u767d",
@@ -103,6 +87,22 @@
       "duration_ms": 217176,
       "name": "\u544a\u767d",
       "url": "https://open.spotify.com/track/5oqqAXPyGPmDJvAhE2YRNg"
+    },
+    {
+      "added_at": "2025-10-23 13:55:51",
+      "album": {
+        "name": "Superfly",
+        "url": "https://open.spotify.com/album/15oB8OFgucQsUUIdafLHAw"
+      },
+      "artists": [
+        {
+          "name": "Superfly",
+          "url": "https://open.spotify.com/artist/5M8AXrOifBT8elkLKbGPQZ"
+        }
+      ],
+      "duration_ms": 295600,
+      "name": "\u611b\u3092\u3053\u3081\u3066\u82b1\u675f\u3092",
+      "url": "https://open.spotify.com/track/7CmWXD3w1xOO53AAO4LRVQ"
     },
     {
       "added_at": "2025-10-23 13:55:51",
@@ -383,18 +383,18 @@
     {
       "added_at": "2025-10-23 13:55:51",
       "album": {
-        "name": "\u30ab\u30d6\u30c8\u30e0\u30b7",
-        "url": "https://open.spotify.com/album/435g2ph49cnQXxyUbFbYTJ"
+        "name": "Super Best Records -15th Celebration-",
+        "url": "https://open.spotify.com/album/6HDgwZwj73QuaWubxCFyE8"
       },
       "artists": [
         {
-          "name": "aiko",
-          "url": "https://open.spotify.com/artist/6TDMbiQCWeMClsMr9ORLRK"
+          "name": "MISIA",
+          "url": "https://open.spotify.com/artist/3uyDATzOGjbGCts7v2eszk"
         }
       ],
-      "duration_ms": 313066,
-      "name": "\u30ab\u30d6\u30c8\u30e0\u30b7",
-      "url": "https://open.spotify.com/track/2Os0vzke5CakbU3dkSHckx"
+      "duration_ms": 420920,
+      "name": "Everything",
+      "url": "https://open.spotify.com/track/6bkJ4p6uSKmSnKxYpmB4aG"
     },
     {
       "added_at": "2026-12-08 15:00:34",
@@ -415,18 +415,18 @@
     {
       "added_at": "2025-10-23 13:55:51",
       "album": {
-        "name": "Super Best Records -15th Celebration-",
-        "url": "https://open.spotify.com/album/6HDgwZwj73QuaWubxCFyE8"
+        "name": "\u30ab\u30d6\u30c8\u30e0\u30b7",
+        "url": "https://open.spotify.com/album/435g2ph49cnQXxyUbFbYTJ"
       },
       "artists": [
         {
-          "name": "MISIA",
-          "url": "https://open.spotify.com/artist/3uyDATzOGjbGCts7v2eszk"
+          "name": "aiko",
+          "url": "https://open.spotify.com/artist/6TDMbiQCWeMClsMr9ORLRK"
         }
       ],
-      "duration_ms": 420920,
-      "name": "Everything",
-      "url": "https://open.spotify.com/track/6bkJ4p6uSKmSnKxYpmB4aG"
+      "duration_ms": 313066,
+      "name": "\u30ab\u30d6\u30c8\u30e0\u30b7",
+      "url": "https://open.spotify.com/track/2Os0vzke5CakbU3dkSHckx"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -447,22 +447,6 @@
     {
       "added_at": "2025-10-23 13:55:51",
       "album": {
-        "name": "\u547d\u306e\u5225\u540d",
-        "url": "https://open.spotify.com/album/2brqJgfQPZcLwbFAGn8Y3I"
-      },
-      "artists": [
-        {
-          "name": "\u4e2d\u5cf6\u307f\u3086\u304d",
-          "url": "https://open.spotify.com/artist/0caDIM0rTovLDe5UdFvK1t"
-        }
-      ],
-      "duration_ms": 307400,
-      "name": "\u7cf8",
-      "url": "https://open.spotify.com/track/06m8KKTa6rAYJ5I6l2gZgS"
-    },
-    {
-      "added_at": "2025-10-23 13:55:51",
-      "album": {
         "name": "Expressions",
         "url": "https://open.spotify.com/album/5mWaVGsfJhuHPOharCmGjU"
       },
@@ -475,6 +459,22 @@
       "duration_ms": 277426,
       "name": "\u3059\u3066\u304d\u306a\u30db\u30ea\u30c7\u30a4",
       "url": "https://open.spotify.com/track/42KsMmJ8sbWrfy6WMNWySo"
+    },
+    {
+      "added_at": "2025-10-23 13:55:51",
+      "album": {
+        "name": "\u547d\u306e\u5225\u540d",
+        "url": "https://open.spotify.com/album/2brqJgfQPZcLwbFAGn8Y3I"
+      },
+      "artists": [
+        {
+          "name": "\u4e2d\u5cf6\u307f\u3086\u304d",
+          "url": "https://open.spotify.com/artist/0caDIM0rTovLDe5UdFvK1t"
+        }
+      ],
+      "duration_ms": 307400,
+      "name": "\u7cf8",
+      "url": "https://open.spotify.com/track/06m8KKTa6rAYJ5I6l2gZgS"
     },
     {
       "added_at": "2026-12-08 15:00:34",
@@ -495,22 +495,6 @@
     {
       "added_at": "2025-10-23 13:55:51",
       "album": {
-        "name": "Tree",
-        "url": "https://open.spotify.com/album/1NF6OvO7LcY8f7m5rVxU1T"
-      },
-      "artists": [
-        {
-          "name": "SEKAI NO OWARI",
-          "url": "https://open.spotify.com/artist/7HwzlRPa9Ad0I8rK0FPzzK"
-        }
-      ],
-      "duration_ms": 298040,
-      "name": "\u708e\u3068\u68ee\u306e\u30ab\u30fc\u30cb\u30d0\u30eb",
-      "url": "https://open.spotify.com/track/5kDz0Wrx0UpaVRttDZ4KtI"
-    },
-    {
-      "added_at": "2025-10-23 13:55:51",
-      "album": {
         "name": "\u7a32\u57a3\u6f64\u4e0025\u5468\u5e74\u30d9\u30b9\u30c8 Rainy Voice",
         "url": "https://open.spotify.com/album/0dcJjG6zEoEJsaj90vM9Of"
       },
@@ -523,6 +507,22 @@
       "duration_ms": 269626,
       "name": "\u30af\u30ea\u30b9\u30de\u30b9\u30ad\u30e3\u30ed\u30eb\u306e\u9803\u306b\u306f",
       "url": "https://open.spotify.com/track/41d7uC7xV3u82wMN0TOoGy"
+    },
+    {
+      "added_at": "2025-10-23 13:55:51",
+      "album": {
+        "name": "Tree",
+        "url": "https://open.spotify.com/album/1NF6OvO7LcY8f7m5rVxU1T"
+      },
+      "artists": [
+        {
+          "name": "SEKAI NO OWARI",
+          "url": "https://open.spotify.com/artist/7HwzlRPa9Ad0I8rK0FPzzK"
+        }
+      ],
+      "duration_ms": 298040,
+      "name": "\u708e\u3068\u68ee\u306e\u30ab\u30fc\u30cb\u30d0\u30eb",
+      "url": "https://open.spotify.com/track/5kDz0Wrx0UpaVRttDZ4KtI"
     },
     {
       "added_at": "2025-10-23 13:55:51",
@@ -573,6 +573,22 @@
       "url": "https://open.spotify.com/track/0PvuVoqa1IHCnTrNnltS70"
     },
     {
+      "added_at": "2025-10-23 13:55:51",
+      "album": {
+        "name": "WINTER SONG",
+        "url": "https://open.spotify.com/album/2gABzfAzxn46TpxOlj9sqf"
+      },
+      "artists": [
+        {
+          "name": "DREAMS COME TRUE",
+          "url": "https://open.spotify.com/artist/2mJOGcLR3aCHkM1uAF93or"
+        }
+      ],
+      "duration_ms": 285533,
+      "name": "WINTER SONG (\u201c\u96ea\u306e\u30af\u30ea\u30b9\u30de\u30b9\u201d WORLDWIDE VERSION)",
+      "url": "https://open.spotify.com/track/3fY7C8e4gZ5RfcN4GB2yDJ"
+    },
+    {
       "added_at": "2025-10-24 07:45:46",
       "album": {
         "name": "\u541b\u304c\u597d\u304d",
@@ -603,22 +619,6 @@
       "duration_ms": 367306,
       "name": "\u9732",
       "url": "https://open.spotify.com/track/24dFX0UYYObDzUrY9Mdnqm"
-    },
-    {
-      "added_at": "2025-10-23 13:55:51",
-      "album": {
-        "name": "WINTER SONG",
-        "url": "https://open.spotify.com/album/2gABzfAzxn46TpxOlj9sqf"
-      },
-      "artists": [
-        {
-          "name": "DREAMS COME TRUE",
-          "url": "https://open.spotify.com/artist/2mJOGcLR3aCHkM1uAF93or"
-        }
-      ],
-      "duration_ms": 285533,
-      "name": "WINTER SONG (\u201c\u96ea\u306e\u30af\u30ea\u30b9\u30de\u30b9\u201d WORLDWIDE VERSION)",
-      "url": "https://open.spotify.com/track/3fY7C8e4gZ5RfcN4GB2yDJ"
     },
     {
       "added_at": "2025-03-11 22:40:18",
@@ -669,22 +669,6 @@
       "url": "https://open.spotify.com/track/5osxC77ZVAIXIE5Q3DMUuu"
     },
     {
-      "added_at": "2025-03-11 22:40:18",
-      "album": {
-        "name": "NO SIDE",
-        "url": "https://open.spotify.com/album/3z6QdFABuvxLLcijOYtdEK"
-      },
-      "artists": [
-        {
-          "name": "Yumi Matsutoya",
-          "url": "https://open.spotify.com/artist/1LQQtqc1vQ1neUgZrjYlEU"
-        }
-      ],
-      "duration_ms": 273661,
-      "name": "BLIZZARD",
-      "url": "https://open.spotify.com/track/4LenGg9GdYwfXSKOfTkin6"
-    },
-    {
       "added_at": "2025-10-24 07:45:46",
       "album": {
         "name": "\u96ea\u306e\u83ef",
@@ -699,6 +683,22 @@
       "duration_ms": 341933,
       "name": "\u96ea\u306e\u83ef",
       "url": "https://open.spotify.com/track/0SI0Te2JQTMe05NEmNbje6"
+    },
+    {
+      "added_at": "2025-03-11 22:40:18",
+      "album": {
+        "name": "NO SIDE",
+        "url": "https://open.spotify.com/album/3z6QdFABuvxLLcijOYtdEK"
+      },
+      "artists": [
+        {
+          "name": "Yumi Matsutoya",
+          "url": "https://open.spotify.com/artist/1LQQtqc1vQ1neUgZrjYlEU"
+        }
+      ],
+      "duration_ms": 273661,
+      "name": "BLIZZARD",
+      "url": "https://open.spotify.com/track/4LenGg9GdYwfXSKOfTkin6"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -885,6 +885,22 @@
       "url": "https://open.spotify.com/track/0GuBOCqUMUj3McwN3buStC"
     },
     {
+      "added_at": "2025-10-24 07:45:46",
+      "album": {
+        "name": "come again",
+        "url": "https://open.spotify.com/album/3F2tl8EfQSECkcoGc4304e"
+      },
+      "artists": [
+        {
+          "name": "m-flo",
+          "url": "https://open.spotify.com/artist/4UhiMIdxKqQxmzdE9nYe6O"
+        }
+      ],
+      "duration_ms": 354433,
+      "name": "come again",
+      "url": "https://open.spotify.com/track/3doATATHVivzB3EJqZS1eG"
+    },
+    {
       "added_at": "2025-10-23 13:55:51",
       "album": {
         "name": "\u6708\u306b\u5420\u3048\u308b",
@@ -915,22 +931,6 @@
       "duration_ms": 204264,
       "name": "City Love City Love City Love",
       "url": "https://open.spotify.com/track/1iggXYj6rRrHjPG12bmQPj"
-    },
-    {
-      "added_at": "2025-10-24 07:45:46",
-      "album": {
-        "name": "come again",
-        "url": "https://open.spotify.com/album/3F2tl8EfQSECkcoGc4304e"
-      },
-      "artists": [
-        {
-          "name": "m-flo",
-          "url": "https://open.spotify.com/artist/4UhiMIdxKqQxmzdE9nYe6O"
-        }
-      ],
-      "duration_ms": 354433,
-      "name": "come again",
-      "url": "https://open.spotify.com/track/3doATATHVivzB3EJqZS1eG"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -1177,22 +1177,6 @@
       "url": "https://open.spotify.com/track/0BeXv4ZE6h6duxdKCblrat"
     },
     {
-      "added_at": "2025-12-05 00:27:18",
-      "album": {
-        "name": "Underneath the Lights",
-        "url": "https://open.spotify.com/album/1Ooh0rrEUtMuFq0bNTpJf5"
-      },
-      "artists": [
-        {
-          "name": "THE CHARM PARK",
-          "url": "https://open.spotify.com/artist/2QKf9jr434G3Mo8Hr9npPb"
-        }
-      ],
-      "duration_ms": 236551,
-      "name": "Underneath the Lights",
-      "url": "https://open.spotify.com/track/2NOeS29mW1tNJ9oEuw0njn"
-    },
-    {
       "added_at": "2025-10-23 13:55:51",
       "album": {
         "name": "\u30cf\u30d4\u30cd\u30b9EP",
@@ -1209,6 +1193,22 @@
       "url": "https://open.spotify.com/track/13ndjn8Ro8ytUJQJfNVYz4"
     },
     {
+      "added_at": "2025-12-05 00:27:18",
+      "album": {
+        "name": "Underneath the Lights",
+        "url": "https://open.spotify.com/album/1Ooh0rrEUtMuFq0bNTpJf5"
+      },
+      "artists": [
+        {
+          "name": "THE CHARM PARK",
+          "url": "https://open.spotify.com/artist/2QKf9jr434G3Mo8Hr9npPb"
+        }
+      ],
+      "duration_ms": 236551,
+      "name": "Underneath the Lights",
+      "url": "https://open.spotify.com/track/2NOeS29mW1tNJ9oEuw0njn"
+    },
+    {
       "added_at": "2026-12-08 15:00:34",
       "album": {
         "name": "\u62b1\u304d\u3057\u3081\u305f\u3044",
@@ -1223,6 +1223,22 @@
       "duration_ms": 243693,
       "name": "\u62b1\u304d\u3057\u3081\u305f\u3044",
       "url": "https://open.spotify.com/track/1TLlxqCFCXqt1rCDmHLgQI"
+    },
+    {
+      "added_at": "2025-12-05 00:27:18",
+      "album": {
+        "name": "shiro",
+        "url": "https://open.spotify.com/album/6hrv5WgeX3p6ZAOibTowfS"
+      },
+      "artists": [
+        {
+          "name": "Offo tokyo",
+          "url": "https://open.spotify.com/artist/24dGzgKTwpUdb4cGdnFj7y"
+        }
+      ],
+      "duration_ms": 221900,
+      "name": "shiro",
+      "url": "https://open.spotify.com/track/13B7xIMV9eLj9xWO4EJF6r"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -1255,22 +1271,6 @@
       "duration_ms": 281866,
       "name": "\u305a\u3063\u3068\u771f\u3063\u767d",
       "url": "https://open.spotify.com/track/7rmTAskbYKD86i3UYMqqq4"
-    },
-    {
-      "added_at": "2025-12-05 00:27:18",
-      "album": {
-        "name": "shiro",
-        "url": "https://open.spotify.com/album/6hrv5WgeX3p6ZAOibTowfS"
-      },
-      "artists": [
-        {
-          "name": "Offo tokyo",
-          "url": "https://open.spotify.com/artist/24dGzgKTwpUdb4cGdnFj7y"
-        }
-      ],
-      "duration_ms": 221900,
-      "name": "shiro",
-      "url": "https://open.spotify.com/track/13B7xIMV9eLj9xWO4EJF6r"
     },
     {
       "added_at": "2026-12-08 15:00:34",
@@ -1329,22 +1329,6 @@
       "url": "https://open.spotify.com/track/2SvT9uyXLyEmTC38fJBv7p"
     },
     {
-      "added_at": "2025-10-24 07:45:46",
-      "album": {
-        "name": "Ken Hirai 10th Anniversary Complete Single Collection '95-'05 \u6b4c\u30d0\u30ab",
-        "url": "https://open.spotify.com/album/6XLXlr6vKDBxkpgkBKF502"
-      },
-      "artists": [
-        {
-          "name": "Ken Hirai",
-          "url": "https://open.spotify.com/artist/6jIhEiXcCAyBsuEI7qZ9vc"
-        }
-      ],
-      "duration_ms": 339773,
-      "name": "even if",
-      "url": "https://open.spotify.com/track/6rKel5kmQN62IKewLUPBze"
-    },
-    {
       "added_at": "2025-03-11 22:40:18",
       "album": {
         "name": "Present",
@@ -1359,6 +1343,22 @@
       "duration_ms": 178700,
       "name": "Present",
       "url": "https://open.spotify.com/track/6haW837EW4wauotPmhUVAM"
+    },
+    {
+      "added_at": "2025-10-24 07:45:46",
+      "album": {
+        "name": "Ken Hirai 10th Anniversary Complete Single Collection '95-'05 \u6b4c\u30d0\u30ab",
+        "url": "https://open.spotify.com/album/6XLXlr6vKDBxkpgkBKF502"
+      },
+      "artists": [
+        {
+          "name": "Ken Hirai",
+          "url": "https://open.spotify.com/artist/6jIhEiXcCAyBsuEI7qZ9vc"
+        }
+      ],
+      "duration_ms": 339773,
+      "name": "even if",
+      "url": "https://open.spotify.com/track/6rKel5kmQN62IKewLUPBze"
     },
     {
       "added_at": "2025-03-11 22:40:18",
@@ -1411,22 +1411,6 @@
     {
       "added_at": "2025-10-24 07:45:46",
       "album": {
-        "name": "Susanna",
-        "url": "https://open.spotify.com/album/5v4vMuGxzlM24kZUrSTdBF"
-      },
-      "artists": [
-        {
-          "name": "Kan Sano",
-          "url": "https://open.spotify.com/artist/5b3ZFm6P1lpZIASMDnBDs9"
-        }
-      ],
-      "duration_ms": 195106,
-      "name": "On My Way Home",
-      "url": "https://open.spotify.com/track/1Cpa7bqFRqG5YHQz98X8yx"
-    },
-    {
-      "added_at": "2025-10-24 07:45:46",
-      "album": {
         "name": "FEVER",
         "url": "https://open.spotify.com/album/1vxnMxxHXdOtL6wYnpZGdm"
       },
@@ -1439,6 +1423,22 @@
       "duration_ms": 246840,
       "name": "\u3075\u308c\u3042\u3046\u3060\u3051\u3067 \u301cAlways with you\u301c",
       "url": "https://open.spotify.com/track/0mxAShonBvdqpCTlZ1Amvu"
+    },
+    {
+      "added_at": "2025-10-24 07:45:46",
+      "album": {
+        "name": "Susanna",
+        "url": "https://open.spotify.com/album/5v4vMuGxzlM24kZUrSTdBF"
+      },
+      "artists": [
+        {
+          "name": "Kan Sano",
+          "url": "https://open.spotify.com/artist/5b3ZFm6P1lpZIASMDnBDs9"
+        }
+      ],
+      "duration_ms": 195106,
+      "name": "On My Way Home",
+      "url": "https://open.spotify.com/track/1Cpa7bqFRqG5YHQz98X8yx"
     },
     {
       "added_at": "2025-12-24 00:34:11",
@@ -1507,6 +1507,22 @@
     {
       "added_at": "2026-12-08 15:00:34",
       "album": {
+        "name": "XX",
+        "url": "https://open.spotify.com/album/4uZMTz15lKzt40cGnoPjNc"
+      },
+      "artists": [
+        {
+          "name": "Kaela Kimura",
+          "url": "https://open.spotify.com/artist/56Eer6ASRcE4aJHJwejTuN"
+        }
+      ],
+      "duration_ms": 290920,
+      "name": "A winter fairy is melting a snowman (Strings ver.)",
+      "url": "https://open.spotify.com/track/6K57udxEiMLouqxQsaFeWV"
+    },
+    {
+      "added_at": "2026-12-08 15:00:34",
+      "album": {
         "name": "WHITE BREATH feat. Shunsk\u00e9 G & The Peas",
         "url": "https://open.spotify.com/album/2DaJ4QSVrwJ4NXNVXkt21M"
       },
@@ -1523,22 +1539,6 @@
       "duration_ms": 260100,
       "name": "WHITE BREATH feat. Shunsk\u00e9 G & The Peas",
       "url": "https://open.spotify.com/track/7fT1j8h1tdqRgq7JzDwv1o"
-    },
-    {
-      "added_at": "2026-12-08 15:00:34",
-      "album": {
-        "name": "XX",
-        "url": "https://open.spotify.com/album/4uZMTz15lKzt40cGnoPjNc"
-      },
-      "artists": [
-        {
-          "name": "Kaela Kimura",
-          "url": "https://open.spotify.com/artist/56Eer6ASRcE4aJHJwejTuN"
-        }
-      ],
-      "duration_ms": 290920,
-      "name": "A winter fairy is melting a snowman (Strings ver.)",
-      "url": "https://open.spotify.com/track/6K57udxEiMLouqxQsaFeWV"
     },
     {
       "added_at": "2026-12-08 15:00:34",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4FcAKI5Nhzq.md) - [plain]
 
 > Future K\-Pop hits! \(Cover: WAYF BOYS\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 881,029 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 881,048 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4FcAKI5Nhzq.md) - [plain]
 | 49 | [Vitamin ME](https://open.spotify.com/track/70RQYCjVacuJgeYAmU2sXd) | [fromis\_9](https://open.spotify.com/artist/24nUVBIlCGi4twz4nYxJum) | [Glow ME](https://open.spotify.com/album/5TavW70ILrvXyPabrm5z29) | 3:10 |
 | 50 | [Don’t Wake Me Up!](https://open.spotify.com/track/68ql8vGJN8bYP3Rl7s0l9P) | [WONHO](https://open.spotify.com/artist/6pC3vnUgNVITdYMMXefi6D) | [CORE](https://open.spotify.com/album/6XZd7IKsChPf2rKHg2IYS5) | 2:37 |
 
-Snapshot ID: `AAAAAILDS0rurJhr//RI/2NId28gulHa`
+Snapshot ID: `AAAAAKsh939G8UaoJ4rt9Ega9NlD44KD`

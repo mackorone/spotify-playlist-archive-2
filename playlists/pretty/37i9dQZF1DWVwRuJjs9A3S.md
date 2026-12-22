@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVwRuJjs9A3S.md) - [plain]
 
 > Det senaste och bästa från världen av indie\. Cover: Isak Benjamin & Johanna Söderberg
 
-[Spotify](https://open.spotify.com/user/spotify) - 115,611 likes - 199 songs - 11 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 115,603 likes - 199 songs - 11 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -208,4 +208,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVwRuJjs9A3S.md) - [plain]
 | 198 | [Errr](https://open.spotify.com/track/4ecSUTrx8xrIlwprm8bhwU) | [A Good Year](https://open.spotify.com/artist/30F8R1qAerw8VvYtRGGg0j), [Suisse air](https://open.spotify.com/artist/3aYP9prAwAH0eNSR4zMiZl) | [Errr](https://open.spotify.com/album/2y0oCsmZNt5cm9mxUvABFm) | 3:02 |
 | 199 | [I'd love to be a star](https://open.spotify.com/track/1iSXI8IPkPMxtITODa0mTg) | [Mercedess](https://open.spotify.com/artist/487LWNWQyTG52kpmID4tTm) | [I'd love to be a star, but I'm tired as fuck](https://open.spotify.com/album/1eBcNO07bb58jDOx4UJ9oi) | 3:35 |
 
-Snapshot ID: `AAAAAKU/cpMqgdiIky4x9Myx5cryOHAc`
+Snapshot ID: `AAAAAACfgiErHXYQqpJo54Z668nc82v3`

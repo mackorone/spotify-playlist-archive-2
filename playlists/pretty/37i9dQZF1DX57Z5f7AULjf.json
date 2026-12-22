@@ -1,12 +1,12 @@
 {
   "description": "we outside all summer 2026!",
-  "num_followers": 11115,
+  "num_followers": 11117,
   "original_name": "We Outside!",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHkp67Ihs5nb2meBtQmNCeRpL+cx",
+  "snapshot_id": "AAAAAPHXdFA1laCa9o6IsS3/GK6EBWKx",
   "tracks": [
     {
       "added_at": "2024-05-16 21:55:50",
@@ -897,28 +897,24 @@
       "url": "https://open.spotify.com/track/3yKgOMlm0LFpm9T2AhGWJJ"
     },
     {
-      "added_at": "2024-05-16 21:55:50",
+      "added_at": "2025-07-11 07:49:15",
       "album": {
-        "name": "Larger Than Life",
-        "url": "https://open.spotify.com/album/26rTTXIEtEeSTan28AiLaV"
+        "name": "Dlow Curry",
+        "url": "https://open.spotify.com/album/2KtiNduXFIrpZG2nQuboD4"
       },
       "artists": [
         {
-          "name": "Brent Faiyaz",
-          "url": "https://open.spotify.com/artist/3tlXnStJ1fFhdScmQeLpuG"
+          "name": "BossMan Dlow",
+          "url": "https://open.spotify.com/artist/23xFbA9rYgRX8mreqysWPc"
         },
         {
-          "name": "N3WYRKLA",
-          "url": "https://open.spotify.com/artist/1GMy1NJjIXk6bejCuYdLT9"
-        },
-        {
-          "name": "A$AP Rocky",
-          "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca"
+          "name": "French Montana",
+          "url": "https://open.spotify.com/artist/6vXTefBL93Dj5IqAWq6OTv"
         }
       ],
-      "duration_ms": 202841,
-      "name": "Outside All Night (feat. A$AP Rocky & N3WYRKLA)",
-      "url": "https://open.spotify.com/track/1dbar1XukTbn7FQzQTqDQK"
+      "duration_ms": 180064,
+      "name": "Mo Chicken (feat. French Montana)",
+      "url": "https://open.spotify.com/track/5pSpNlqyYsSjdVKdrxvgHn"
     }
   ],
   "unique_name": "We Outside!",

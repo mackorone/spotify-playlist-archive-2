@@ -1,12 +1,12 @@
 {
   "description": "Softer kinda <a href=\"spotify:genre:edm_dance\">dance</a>.",
-  "num_followers": 4005251,
+  "num_followers": 4005066,
   "original_name": "Chill Tracks",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAP2G/+f8trjwbLXqq97RGOg8OBtw",
+  "snapshot_id": "AAAAAAasdm7QyrIO9fiwr2QdM1/W4DO5",
   "tracks": [
     {
       "added_at": "2026-12-18 05:00:33",
@@ -159,6 +159,26 @@
     {
       "added_at": "2026-12-18 05:00:33",
       "album": {
+        "name": "WIDE AWAKE",
+        "url": "https://open.spotify.com/album/1cuYuhlcRa6TomHkICwTL6"
+      },
+      "artists": [
+        {
+          "name": "me n \u00fc",
+          "url": "https://open.spotify.com/artist/1hqo0TnaWxL6jVm0wdzi9f"
+        },
+        {
+          "name": "Sandro Cavazza",
+          "url": "https://open.spotify.com/artist/5JYo7gm2dkyLLlWHjxS7Dy"
+        }
+      ],
+      "duration_ms": 186666,
+      "name": "WIDE AWAKE",
+      "url": "https://open.spotify.com/track/4YX65szuyA3cu2EGMdIrRo"
+    },
+    {
+      "added_at": "2026-12-18 05:00:33",
+      "album": {
         "name": "Be The One",
         "url": "https://open.spotify.com/album/4qnDtActtsWu2i8VH9wkmE"
       },
@@ -179,26 +199,6 @@
       "duration_ms": 205975,
       "name": "Be The One",
       "url": "https://open.spotify.com/track/4gDKviRLkpZowZhcnRPqqE"
-    },
-    {
-      "added_at": "2026-12-18 05:00:33",
-      "album": {
-        "name": "WIDE AWAKE",
-        "url": "https://open.spotify.com/album/1cuYuhlcRa6TomHkICwTL6"
-      },
-      "artists": [
-        {
-          "name": "me n \u00fc",
-          "url": "https://open.spotify.com/artist/1hqo0TnaWxL6jVm0wdzi9f"
-        },
-        {
-          "name": "Sandro Cavazza",
-          "url": "https://open.spotify.com/artist/5JYo7gm2dkyLLlWHjxS7Dy"
-        }
-      ],
-      "duration_ms": 186666,
-      "name": "WIDE AWAKE",
-      "url": "https://open.spotify.com/track/4YX65szuyA3cu2EGMdIrRo"
     },
     {
       "added_at": "2026-12-18 05:00:33",
@@ -439,6 +439,22 @@
     {
       "added_at": "2026-12-18 05:00:33",
       "album": {
+        "name": "Light Up",
+        "url": "https://open.spotify.com/album/5xlRYoi2vvP2dai6GHJvg1"
+      },
+      "artists": [
+        {
+          "name": "Elderbrook",
+          "url": "https://open.spotify.com/artist/2vf4pRsEY6LpL5tKmqWb64"
+        }
+      ],
+      "duration_ms": 184942,
+      "name": "Light Up - Edit",
+      "url": "https://open.spotify.com/track/2RUHqCbOYgFjTsImIRClDJ"
+    },
+    {
+      "added_at": "2026-12-18 05:00:33",
+      "album": {
         "name": "Manhattan",
         "url": "https://open.spotify.com/album/08aHhaSaB4nkfoQ9Md0k7m"
       },
@@ -475,22 +491,6 @@
       "duration_ms": 274090,
       "name": "Stay For Love",
       "url": "https://open.spotify.com/track/4jVuZjOuBL2yj4R3fgeBAf"
-    },
-    {
-      "added_at": "2026-12-18 05:00:33",
-      "album": {
-        "name": "Light Up",
-        "url": "https://open.spotify.com/album/5xlRYoi2vvP2dai6GHJvg1"
-      },
-      "artists": [
-        {
-          "name": "Elderbrook",
-          "url": "https://open.spotify.com/artist/2vf4pRsEY6LpL5tKmqWb64"
-        }
-      ],
-      "duration_ms": 184942,
-      "name": "Light Up - Edit",
-      "url": "https://open.spotify.com/track/2RUHqCbOYgFjTsImIRClDJ"
     },
     {
       "added_at": "2026-12-18 05:00:33",
@@ -659,26 +659,6 @@
     {
       "added_at": "2026-12-18 05:00:33",
       "album": {
-        "name": "Midnight Sun",
-        "url": "https://open.spotify.com/album/7rsuL0QKTG0jAceR17H1uZ"
-      },
-      "artists": [
-        {
-          "name": "Jan Blomqvist",
-          "url": "https://open.spotify.com/artist/5wMlMjOLeJfS5DfxqGfm83"
-        },
-        {
-          "name": "Natascha Polk\u00e9",
-          "url": "https://open.spotify.com/artist/5FLN3H4PiuUQMmFzGmcQ96"
-        }
-      ],
-      "duration_ms": 204039,
-      "name": "Midnight Sun",
-      "url": "https://open.spotify.com/track/5H5wa2EQJyOkR0ghHZDcNI"
-    },
-    {
-      "added_at": "2026-12-18 05:00:33",
-      "album": {
         "name": "Caught Up In The Fire",
         "url": "https://open.spotify.com/album/6stjuO04Rw5O2xqog9u8dA"
       },
@@ -695,6 +675,26 @@
       "duration_ms": 223538,
       "name": "Caught Up In The Fire",
       "url": "https://open.spotify.com/track/1cskXAWztObojI6r2j60Al"
+    },
+    {
+      "added_at": "2026-12-18 05:00:33",
+      "album": {
+        "name": "Midnight Sun",
+        "url": "https://open.spotify.com/album/7rsuL0QKTG0jAceR17H1uZ"
+      },
+      "artists": [
+        {
+          "name": "Jan Blomqvist",
+          "url": "https://open.spotify.com/artist/5wMlMjOLeJfS5DfxqGfm83"
+        },
+        {
+          "name": "Natascha Polk\u00e9",
+          "url": "https://open.spotify.com/artist/5FLN3H4PiuUQMmFzGmcQ96"
+        }
+      ],
+      "duration_ms": 204039,
+      "name": "Midnight Sun",
+      "url": "https://open.spotify.com/track/5H5wa2EQJyOkR0ghHZDcNI"
     },
     {
       "added_at": "2026-12-18 05:00:33",
@@ -947,22 +947,6 @@
     {
       "added_at": "2026-12-18 05:00:33",
       "album": {
-        "name": "Beside",
-        "url": "https://open.spotify.com/album/07na3RrGfdLvYmwUfZ0AFb"
-      },
-      "artists": [
-        {
-          "name": "Marsh",
-          "url": "https://open.spotify.com/artist/1eucLGnPT27tdEh6MU29wp"
-        }
-      ],
-      "duration_ms": 258466,
-      "name": "Beside",
-      "url": "https://open.spotify.com/track/41T4Os1PgIAAWWGYS9FziQ"
-    },
-    {
-      "added_at": "2026-12-18 05:00:33",
-      "album": {
         "name": "Blue",
         "url": "https://open.spotify.com/album/66nEONspKcrUL2BiKo0U4t"
       },
@@ -979,6 +963,22 @@
       "duration_ms": 200637,
       "name": "When You're Gone",
       "url": "https://open.spotify.com/track/1CfsBC96b0vxey9aVAkQlg"
+    },
+    {
+      "added_at": "2026-12-18 05:00:33",
+      "album": {
+        "name": "Beside",
+        "url": "https://open.spotify.com/album/07na3RrGfdLvYmwUfZ0AFb"
+      },
+      "artists": [
+        {
+          "name": "Marsh",
+          "url": "https://open.spotify.com/artist/1eucLGnPT27tdEh6MU29wp"
+        }
+      ],
+      "duration_ms": 258466,
+      "name": "Beside",
+      "url": "https://open.spotify.com/track/41T4Os1PgIAAWWGYS9FziQ"
     },
     {
       "added_at": "2026-12-18 05:00:33",
@@ -1083,6 +1083,22 @@
     {
       "added_at": "2026-12-18 05:00:33",
       "album": {
+        "name": "Venus Dance",
+        "url": "https://open.spotify.com/album/7xkOfuKuR4Lm3Z5i5azYW4"
+      },
+      "artists": [
+        {
+          "name": "Chris Luno",
+          "url": "https://open.spotify.com/artist/2fttFhhXMsCbJgf9KqSGcq"
+        }
+      ],
+      "duration_ms": 186169,
+      "name": "Venus Dance",
+      "url": "https://open.spotify.com/track/26pJyddM8RTyTQdscNVocC"
+    },
+    {
+      "added_at": "2026-12-18 05:00:33",
+      "album": {
         "name": "Body",
         "url": "https://open.spotify.com/album/3TWWMgB3Jro6ei4vSBFwEa"
       },
@@ -1115,22 +1131,6 @@
       "duration_ms": 228880,
       "name": "Fever",
       "url": "https://open.spotify.com/track/0v5cEbbd2EYqE9XPlTUZ2Y"
-    },
-    {
-      "added_at": "2026-12-18 05:00:33",
-      "album": {
-        "name": "Venus Dance",
-        "url": "https://open.spotify.com/album/7xkOfuKuR4Lm3Z5i5azYW4"
-      },
-      "artists": [
-        {
-          "name": "Chris Luno",
-          "url": "https://open.spotify.com/artist/2fttFhhXMsCbJgf9KqSGcq"
-        }
-      ],
-      "duration_ms": 186169,
-      "name": "Venus Dance",
-      "url": "https://open.spotify.com/track/26pJyddM8RTyTQdscNVocC"
     },
     {
       "added_at": "2026-12-18 05:00:33",
@@ -1427,26 +1427,6 @@
     {
       "added_at": "2026-12-18 05:00:33",
       "album": {
-        "name": "Sand",
-        "url": "https://open.spotify.com/album/3L9lCGNvkCwtcSDPs0u00i"
-      },
-      "artists": [
-        {
-          "name": "GoldFish",
-          "url": "https://open.spotify.com/artist/0uRdK8gy7fXJGRywrlmPM7"
-        },
-        {
-          "name": "Waterm\u00e4t",
-          "url": "https://open.spotify.com/artist/4a9sClW4YpYQE5jUMAWx5W"
-        }
-      ],
-      "duration_ms": 226595,
-      "name": "Sand",
-      "url": "https://open.spotify.com/track/3sUeymnLUYDxqUcCQa1yxt"
-    },
-    {
-      "added_at": "2026-12-18 05:00:33",
-      "album": {
         "name": "Hiding / Shallow Water",
         "url": "https://open.spotify.com/album/5MnHelNE4WCTWIMFV6x2jD"
       },
@@ -1467,6 +1447,26 @@
     {
       "added_at": "2026-12-18 05:00:33",
       "album": {
+        "name": "Sand",
+        "url": "https://open.spotify.com/album/3L9lCGNvkCwtcSDPs0u00i"
+      },
+      "artists": [
+        {
+          "name": "GoldFish",
+          "url": "https://open.spotify.com/artist/0uRdK8gy7fXJGRywrlmPM7"
+        },
+        {
+          "name": "Waterm\u00e4t",
+          "url": "https://open.spotify.com/artist/4a9sClW4YpYQE5jUMAWx5W"
+        }
+      ],
+      "duration_ms": 226595,
+      "name": "Sand",
+      "url": "https://open.spotify.com/track/3sUeymnLUYDxqUcCQa1yxt"
+    },
+    {
+      "added_at": "2026-12-18 05:00:33",
+      "album": {
         "name": "Next To You",
         "url": "https://open.spotify.com/album/6M6bP82QvaUCx7AanqLBub"
       },
@@ -1479,6 +1479,46 @@
       "duration_ms": 203572,
       "name": "Next To You",
       "url": "https://open.spotify.com/track/0Zo0QQMAV1zsImiaol6pI7"
+    },
+    {
+      "added_at": "2026-12-18 05:00:33",
+      "album": {
+        "name": "How Will I Know?",
+        "url": "https://open.spotify.com/album/5EXB5oYUClbbNjqWbMb3N0"
+      },
+      "artists": [
+        {
+          "name": "Eric Luttrell",
+          "url": "https://open.spotify.com/artist/4EOyJnoiiOJ4vuNhSBArB2"
+        },
+        {
+          "name": "LeyeT",
+          "url": "https://open.spotify.com/artist/1qo3qvulyeKNNWjFCPXwwb"
+        }
+      ],
+      "duration_ms": 252693,
+      "name": "How Will I Know?",
+      "url": "https://open.spotify.com/track/0jgvWGiQSdnjsK74KyIAEa"
+    },
+    {
+      "added_at": "2026-12-18 05:00:33",
+      "album": {
+        "name": "NAKED",
+        "url": "https://open.spotify.com/album/70Hbe2Xp1PgnfkPEkK07L5"
+      },
+      "artists": [
+        {
+          "name": "NTO",
+          "url": "https://open.spotify.com/artist/7ry8L53T4oJtSIogGYuioq"
+        },
+        {
+          "name": "Sinego",
+          "url": "https://open.spotify.com/artist/3UlAQex8nw3vquHcmY8fpb"
+        }
+      ],
+      "duration_ms": 185714,
+      "name": "Viento",
+      "url": "https://open.spotify.com/track/6ARNHLoAsHe4Xv1TTKQaYG"
     },
     {
       "added_at": "2026-12-18 05:00:33",
@@ -1507,42 +1547,18 @@
     {
       "added_at": "2026-12-18 05:00:33",
       "album": {
-        "name": "NAKED",
-        "url": "https://open.spotify.com/album/70Hbe2Xp1PgnfkPEkK07L5"
+        "name": "All Is Right",
+        "url": "https://open.spotify.com/album/6HdiXCbG1eU2Y6SDyXsRE4"
       },
       "artists": [
         {
-          "name": "NTO",
-          "url": "https://open.spotify.com/artist/7ry8L53T4oJtSIogGYuioq"
-        },
-        {
-          "name": "Sinego",
-          "url": "https://open.spotify.com/artist/3UlAQex8nw3vquHcmY8fpb"
+          "name": "Thysma",
+          "url": "https://open.spotify.com/artist/38rkVgCX1c5TUzFNRwfexd"
         }
       ],
-      "duration_ms": 185714,
-      "name": "Viento",
-      "url": "https://open.spotify.com/track/6ARNHLoAsHe4Xv1TTKQaYG"
-    },
-    {
-      "added_at": "2026-12-18 05:00:33",
-      "album": {
-        "name": "How Will I Know?",
-        "url": "https://open.spotify.com/album/5EXB5oYUClbbNjqWbMb3N0"
-      },
-      "artists": [
-        {
-          "name": "Eric Luttrell",
-          "url": "https://open.spotify.com/artist/4EOyJnoiiOJ4vuNhSBArB2"
-        },
-        {
-          "name": "LeyeT",
-          "url": "https://open.spotify.com/artist/1qo3qvulyeKNNWjFCPXwwb"
-        }
-      ],
-      "duration_ms": 252693,
-      "name": "How Will I Know?",
-      "url": "https://open.spotify.com/track/0jgvWGiQSdnjsK74KyIAEa"
+      "duration_ms": 210500,
+      "name": "All Is Right",
+      "url": "https://open.spotify.com/track/1rsJB19a3FfYdLKK2mjMfU"
     },
     {
       "added_at": "2026-12-18 05:00:33",
@@ -1559,22 +1575,6 @@
       "duration_ms": 172631,
       "name": "Electric Soul",
       "url": "https://open.spotify.com/track/2DDgjp1fChi6UvQzNxtgUw"
-    },
-    {
-      "added_at": "2026-12-18 05:00:33",
-      "album": {
-        "name": "All Is Right",
-        "url": "https://open.spotify.com/album/6HdiXCbG1eU2Y6SDyXsRE4"
-      },
-      "artists": [
-        {
-          "name": "Thysma",
-          "url": "https://open.spotify.com/artist/38rkVgCX1c5TUzFNRwfexd"
-        }
-      ],
-      "duration_ms": 210500,
-      "name": "All Is Right",
-      "url": "https://open.spotify.com/track/1rsJB19a3FfYdLKK2mjMfU"
     },
     {
       "added_at": "2026-12-18 05:00:33",
@@ -1639,6 +1639,22 @@
     {
       "added_at": "2026-12-18 05:00:33",
       "album": {
+        "name": "Rekt (pt II)",
+        "url": "https://open.spotify.com/album/0KkWFqxwCP3ojP1cfEuFvH"
+      },
+      "artists": [
+        {
+          "name": "TEED",
+          "url": "https://open.spotify.com/artist/0g3NiCRhEv7M4SEDMrpItN"
+        }
+      ],
+      "duration_ms": 278219,
+      "name": "Rekt (pt II)",
+      "url": "https://open.spotify.com/track/4sD7fsY8PnlHr9UZPSltxI"
+    },
+    {
+      "added_at": "2026-12-18 05:00:33",
+      "album": {
         "name": "If You Wait",
         "url": "https://open.spotify.com/album/579DycpcdiWLPAPJp6HaTo"
       },
@@ -1655,22 +1671,6 @@
       "duration_ms": 211249,
       "name": "If You Wait",
       "url": "https://open.spotify.com/track/7h3EvRbj33NM41bSvQtm4B"
-    },
-    {
-      "added_at": "2026-12-18 05:00:33",
-      "album": {
-        "name": "Rekt (pt II)",
-        "url": "https://open.spotify.com/album/0KkWFqxwCP3ojP1cfEuFvH"
-      },
-      "artists": [
-        {
-          "name": "TEED",
-          "url": "https://open.spotify.com/artist/0g3NiCRhEv7M4SEDMrpItN"
-        }
-      ],
-      "duration_ms": 278219,
-      "name": "Rekt (pt II)",
-      "url": "https://open.spotify.com/track/4sD7fsY8PnlHr9UZPSltxI"
     },
     {
       "added_at": "2026-12-18 05:00:33",
@@ -1715,26 +1715,6 @@
     {
       "added_at": "2026-12-18 05:00:33",
       "album": {
-        "name": "Closer",
-        "url": "https://open.spotify.com/album/1v9r2LPHOtzLHGq0qp6mlA"
-      },
-      "artists": [
-        {
-          "name": "Christian L\u00f6ffler",
-          "url": "https://open.spotify.com/artist/3tSvlEzeDnVbQJBTkIA6nO"
-        },
-        {
-          "name": "Shallou",
-          "url": "https://open.spotify.com/artist/7C3Cbtr2PkH2l4tOGhtCsk"
-        }
-      ],
-      "duration_ms": 258409,
-      "name": "Closer",
-      "url": "https://open.spotify.com/track/25s9f4TrrZZzZTYjA8NE19"
-    },
-    {
-      "added_at": "2026-12-18 05:00:33",
-      "album": {
         "name": "Burning Up",
         "url": "https://open.spotify.com/album/6wGU0EkcUsdGDTmh9Sri86"
       },
@@ -1751,6 +1731,26 @@
       "duration_ms": 237172,
       "name": "Burning Up",
       "url": "https://open.spotify.com/track/4LJ0y24EWNaEgAfAOLXCHM"
+    },
+    {
+      "added_at": "2026-12-18 05:00:33",
+      "album": {
+        "name": "Closer",
+        "url": "https://open.spotify.com/album/1v9r2LPHOtzLHGq0qp6mlA"
+      },
+      "artists": [
+        {
+          "name": "Christian L\u00f6ffler",
+          "url": "https://open.spotify.com/artist/3tSvlEzeDnVbQJBTkIA6nO"
+        },
+        {
+          "name": "Shallou",
+          "url": "https://open.spotify.com/artist/7C3Cbtr2PkH2l4tOGhtCsk"
+        }
+      ],
+      "duration_ms": 258409,
+      "name": "Closer",
+      "url": "https://open.spotify.com/track/25s9f4TrrZZzZTYjA8NE19"
     },
     {
       "added_at": "2026-12-18 05:00:33",
@@ -1847,26 +1847,6 @@
     {
       "added_at": "2026-12-18 05:00:33",
       "album": {
-        "name": "Just Noise Pt. II",
-        "url": "https://open.spotify.com/album/6NL7SkrK3auwVEvuISvSaV"
-      },
-      "artists": [
-        {
-          "name": "Rinzen",
-          "url": "https://open.spotify.com/artist/0kYFb6blNbeBAHaQqyURgI"
-        },
-        {
-          "name": "Ae:ther",
-          "url": "https://open.spotify.com/artist/2Va4TMOAXwdFAcakAUNSsV"
-        }
-      ],
-      "duration_ms": 266189,
-      "name": "Pangea",
-      "url": "https://open.spotify.com/track/3zeST3OUSGo90oZBQzIuNm"
-    },
-    {
-      "added_at": "2026-12-18 05:00:33",
-      "album": {
         "name": "LOVE",
         "url": "https://open.spotify.com/album/3XzF1AVLmTtSA9exleQY0V"
       },
@@ -1895,6 +1875,26 @@
       "duration_ms": 257608,
       "name": "My Reflection",
       "url": "https://open.spotify.com/track/2wUOPi5t2EsSXguK0Gnkht"
+    },
+    {
+      "added_at": "2026-12-18 05:00:33",
+      "album": {
+        "name": "Just Noise Pt. II",
+        "url": "https://open.spotify.com/album/6NL7SkrK3auwVEvuISvSaV"
+      },
+      "artists": [
+        {
+          "name": "Rinzen",
+          "url": "https://open.spotify.com/artist/0kYFb6blNbeBAHaQqyURgI"
+        },
+        {
+          "name": "Ae:ther",
+          "url": "https://open.spotify.com/artist/2Va4TMOAXwdFAcakAUNSsV"
+        }
+      ],
+      "duration_ms": 266189,
+      "name": "Pangea",
+      "url": "https://open.spotify.com/track/3zeST3OUSGo90oZBQzIuNm"
     },
     {
       "added_at": "2026-12-18 05:00:33",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaqIZ7YXxc6o.md) - [plain]
 
 > Your weekly dose of new dance\. Cover: Swimming Paul
 
-[Spotify](https://open.spotify.com/user/spotify) - 148,834 likes - 100 songs - 5 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 148,832 likes - 100 songs - 5 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaqIZ7YXxc6o.md) - [plain]
 | 99 | [Out of Sight, Out of Mind](https://open.spotify.com/track/2Ox1sFQQbiMwKsBpJ1mD3q) | [Odd Mob](https://open.spotify.com/artist/4qLwtWhlhyAoQ4S9mSrDW9), [SCRIPT](https://open.spotify.com/artist/4CvDmoy5yE6L4hdBOHg1sz), [Goodboys](https://open.spotify.com/artist/2nm38smINjms1LtczR0Cei) | [Odd Boys](https://open.spotify.com/album/47ZpXLo0p0STns7KYExPeJ) | 3:03 |
 | 100 | [Tell Your Friends You Love Them](https://open.spotify.com/track/4yYjB1TE1zkGZQnHqp49aQ) | [Soul Wun](https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp) | [Kaleidoscope](https://open.spotify.com/album/2a4KB3BrGlfUXNmOQbHPpM) | 2:13 |
 
-Snapshot ID: `AAAAADm+gXlMc9nLs2UiC7z5H932doQT`
+Snapshot ID: `AAAAABmJWe/B8mjro/cmRCZ4EoiDEpGQ`

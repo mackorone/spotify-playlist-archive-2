@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTw1ORfckhDu.md) - [plain]
 
 > 💯 Suomi.
 
-[Spotify](https://open.spotify.com/user/spotify) - 118,501 likes - 99 songs - 4 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 118,483 likes - 99 songs - 4 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTw1ORfckhDu.md) - [plain]
 | 98 | [10!](https://open.spotify.com/track/5wGpuoijb2FQHzk4AQeBw0) | [keiju](https://open.spotify.com/artist/78Q5OnbgoyHMj5aHlGljK5), [MOMO](https://open.spotify.com/artist/5rTVXZeHuD0wYlEfNU53Qq) | [PIIKA](https://open.spotify.com/album/7uQXB9fAq0FLImsAIjjuKH) | 2:28 |
 | 99 | [Eilinen](https://open.spotify.com/track/0aHcABXSM7RSlBCqo1xZ5m) | [Isac Elliot](https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D), [Ares](https://open.spotify.com/artist/1iRlPYW9AnnyLTPfy53Mj9) | [Eilinen](https://open.spotify.com/album/6WkkWAkmMiUVyTnP5HlZw5) | 3:00 |
 
-Snapshot ID: `AAAAACsKVFvUinMOFFhLkQi/jImO/QFB`
+Snapshot ID: `AAAAAOlwbt2061xGVBDcodDbrycGsbGz`

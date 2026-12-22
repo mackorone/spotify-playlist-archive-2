@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdcb8m3Nt9YW.md) - [plain]
 
 > Puras piezas para destapar un bote, elegidas por Los Dos Carnales.
 
-[Spotify](https://open.spotify.com/user/spotify) - 396,952 likes - 25 songs - 1 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 396,994 likes - 25 songs - 1 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,4 +34,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdcb8m3Nt9YW.md) - [plain]
 | 24 | [La Birria de Estela](https://open.spotify.com/track/6JHJY5geN9qhsHP7otLWfL) | [GERARDO DIAZ Y SU GERARQUIA](https://open.spotify.com/artist/2gLxI7MomgJVmIADX9RZUp) | [La Birria de Estela](https://open.spotify.com/album/0d2fAxdVEZRSEOJ4J6ZHbq) | 2:56 |
 | 25 | [Yo Soy Rico](https://open.spotify.com/track/6ueysvoc0nj7piSJXEJGJx) | [Los Dos Carnales](https://open.spotify.com/artist/25UNJbwGZSQKvz5cPLWlv3) | [Corridos Pa' la Historia](https://open.spotify.com/album/325vQ2EMFZ2pHMMq96xHqh) | 2:35 |
 
-Snapshot ID: `AAAAAPsFXFCmNaySq84Smnbr80Fl76Yn`
+Snapshot ID: `AAAAAPOEeRUSwVfPJhegQHbdpQuSbl3M`

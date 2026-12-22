@@ -1363,6 +1363,24 @@
     },
     {
       "album": {
+        "name": "Chega de saudade by Jo\u00e3o Gilberto",
+        "url": "https://open.spotify.com/album/0qiXOkJRFqDLFppLNobKPG"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 81200,
+      "name": "Lobo Bobo",
+      "url": "https://open.spotify.com/track/1wQmTn8KjbQtx2blKjyprZ"
+    },
+    {
+      "album": {
         "name": "Coisa Mais Linda",
         "url": "https://open.spotify.com/album/5BMFtsnspzFaIevSlyNaeX"
       },
@@ -2140,7 +2158,7 @@
       ],
       "date_added": "2026-02-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 308166,
       "name": "\u00c9 preciso Perdoar",
       "url": "https://open.spotify.com/track/2O6G533UXYJmbkrhzmt7OC"

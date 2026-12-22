@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 
 > Discover new christian and gospel music\. Cover: Moses Akoh
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,571 likes - 100 songs - 8 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,590 likes - 100 songs - 8 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 | 99 | [Niwe](https://open.spotify.com/track/6nDaMbeanrAJHZyjUy1TGZ) | [Thomas Deril](https://open.spotify.com/artist/6h3IDfwIKBMPyEcRYL2aOm), [Min Favour](https://open.spotify.com/artist/6pVEZiEgSDOjJv8WKaSRUl) | [Hello Tomorrow](https://open.spotify.com/album/64evbAiFpQwYeodpvIiZp3) | 4:32 |
 | 100 | [My December Blessing](https://open.spotify.com/track/1deSnVHRea29KlCF0JfT4f) | [Jessy karson](https://open.spotify.com/artist/5VCnHviToDLretvOgZ7PIO) | [My December Blessing](https://open.spotify.com/album/1gJNaCo5sLBYT7Swfl1REj) | 2:29 |
 
-Snapshot ID: `AAAAAMSvs3tdMEw+lnPkhnBOOi9rOkRA`
+Snapshot ID: `AAAAAOg73XgHZWMYN2YtQzvtyMJXbNVx`

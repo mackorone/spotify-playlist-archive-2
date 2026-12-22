@@ -1,12 +1,12 @@
 {
   "description": "Les meilleurs airs d'autoroute.",
-  "num_followers": 190240,
+  "num_followers": 190246,
   "original_name": "Bleu Blanc Route",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKhqhcthx0w/Ac7Xo+q7wzj3lnZi",
+  "snapshot_id": "AAAAAPaNNz+TrawRyjlKgHVL89AZEZXv",
   "tracks": [
     {
       "added_at": "2026-04-17 09:45:18",
@@ -755,6 +755,22 @@
     {
       "added_at": "2026-04-17 09:45:18",
       "album": {
+        "name": "Sur La Route De Memphis",
+        "url": "https://open.spotify.com/album/53SYGh9begSjMAyh0MgpLJ"
+      },
+      "artists": [
+        {
+          "name": "Eddy Mitchell",
+          "url": "https://open.spotify.com/artist/4KBk9hwqFYtGS3DlZJiCsQ"
+        }
+      ],
+      "duration_ms": 173933,
+      "name": "Sur la route de Memphis",
+      "url": "https://open.spotify.com/track/6NQ1iVoOqcYKDdsrkLi1PK"
+    },
+    {
+      "added_at": "2026-04-17 09:45:18",
+      "album": {
         "name": "De l'amour le mieux",
         "url": "https://open.spotify.com/album/4eSOb60jr7Q9nKQbLZXhCD"
       },
@@ -783,22 +799,6 @@
       "duration_ms": 265333,
       "name": "La ballade de Jim",
       "url": "https://open.spotify.com/track/4lI8A7xmuQqGDj28dzelH4"
-    },
-    {
-      "added_at": "2026-04-17 09:45:18",
-      "album": {
-        "name": "Sur La Route De Memphis",
-        "url": "https://open.spotify.com/album/53SYGh9begSjMAyh0MgpLJ"
-      },
-      "artists": [
-        {
-          "name": "Eddy Mitchell",
-          "url": "https://open.spotify.com/artist/4KBk9hwqFYtGS3DlZJiCsQ"
-        }
-      ],
-      "duration_ms": 173933,
-      "name": "Sur la route de Memphis",
-      "url": "https://open.spotify.com/track/6NQ1iVoOqcYKDdsrkLi1PK"
     },
     {
       "added_at": "2026-04-17 09:45:18",
@@ -967,22 +967,6 @@
     {
       "added_at": "2026-04-17 09:45:18",
       "album": {
-        "name": "Jenifer",
-        "url": "https://open.spotify.com/album/73RETPwGf1IsowLIA7yfJD"
-      },
-      "artists": [
-        {
-          "name": "Jenifer",
-          "url": "https://open.spotify.com/artist/7p0bICJNx2HM4jS28qexvv"
-        }
-      ],
-      "duration_ms": 219266,
-      "name": "Au soleil",
-      "url": "https://open.spotify.com/track/3J7L4214bjQfnry4dKjZZt"
-    },
-    {
-      "added_at": "2026-04-17 09:45:18",
-      "album": {
         "name": "Regagner Les Plaines",
         "url": "https://open.spotify.com/album/0fVZHjs0eok4mX37u85MlN"
       },
@@ -995,6 +979,22 @@
       "duration_ms": 178133,
       "name": "Le lion est mort ce soir",
       "url": "https://open.spotify.com/track/0hUMKXGkWnvv7VP25otgMM"
+    },
+    {
+      "added_at": "2026-04-17 09:45:18",
+      "album": {
+        "name": "Jenifer",
+        "url": "https://open.spotify.com/album/73RETPwGf1IsowLIA7yfJD"
+      },
+      "artists": [
+        {
+          "name": "Jenifer",
+          "url": "https://open.spotify.com/artist/7p0bICJNx2HM4jS28qexvv"
+        }
+      ],
+      "duration_ms": 219266,
+      "name": "Au soleil",
+      "url": "https://open.spotify.com/track/3J7L4214bjQfnry4dKjZZt"
     }
   ],
   "unique_name": "Bleu Blanc Route",

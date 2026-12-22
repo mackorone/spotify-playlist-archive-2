@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcF6B6QPhFDv.md) - [plain]
 
 > Rock never dies\. It's alive with South Arcade.
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,118,402 likes - 85 songs - 4 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,117,984 likes - 85 songs - 4 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcF6B6QPhFDv.md) - [plain]
 | 84 | [Sundial](https://open.spotify.com/track/78ueIcsp0xxMpPHP1d9pQH) | [wakelee](https://open.spotify.com/artist/3AWGvay19E8Q9CIqy7zii6) | [Under Construction Forever](https://open.spotify.com/album/2njmow8kVfBytRC2cUAAkv) | 1:59 |
 | 85 | [Backseat](https://open.spotify.com/track/31KsU3qjA8eQ5Kh9YQ9Cqt) | [breakkaway](https://open.spotify.com/artist/5z5HaEaQY18oRwCuIXf826) | [It all feels the same from afar](https://open.spotify.com/album/0Wj5EYtvHmqW0OC8gKtoVC) | 2:14 |
 
-Snapshot ID: `AAAAANHet0LTF8UHDBttESmGwGwJOvV/`
+Snapshot ID: `AAAAAGtxdgkgvqB+0ISU2etSEpGaA0RB`

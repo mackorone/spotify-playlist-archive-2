@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbj3m6LiQbmy.md) - [plain]
 
 > Musica dalla comunità LGBQTIA+ 🇮🇹  Birthh in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,572 likes - 60 songs - 3 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,573 likes - 60 songs - 3 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbj3m6LiQbmy.md) - [plain]
 | 59 | [Guilty Pleasure](https://open.spotify.com/track/4PfEKbg8CrOOBimaK6OElN) | [Alo](https://open.spotify.com/artist/1hPkkQRvcVFnvB3Zo29UyF) | [OMO](https://open.spotify.com/album/4EyclYuGLRysghH6JVQ8D9) | 2:19 |
 | 60 | [Young Forever](https://open.spotify.com/track/0eU6ogqTZmNiARD4PGNaJo) | [Giolì & Assia](https://open.spotify.com/artist/6mM9a86Nrw0y7f9MaJGbpU) | [Young Forever](https://open.spotify.com/album/0GIZIsdYluq59vJolVAOfc) | 3:50 |
 
-Snapshot ID: `AAAAAD286pGL9DSrX2lEv8Fkxe06e2Yy`
+Snapshot ID: `AAAAAHs0RqZPgh/tScQJ+24/mG2KY7qh`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTIykNHRogOx.md) - [plain]
 
 > Les  meilleures nouveautés de la chanson française avec Noor.
 
-[Spotify](https://open.spotify.com/user/spotify) - 444,482 likes - 50 songs - 2 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 444,463 likes - 50 songs - 2 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTIykNHRogOx.md) - [plain]
 | 49 | [Il faut que tu m'attendes](https://open.spotify.com/track/1m2gwUIMW2EtbqgmUhn9jo) | [Johnny Jane](https://open.spotify.com/artist/5ZtagJrNULymltW3pEbfhr) | [Il faut que tu m'attendes](https://open.spotify.com/album/5gYAmd2Y2Q9xaFiYZASJ3E) | 3:06 |
 | 50 | [La nouvelle vie](https://open.spotify.com/track/1NzhIPjideyZm4idjBHkaY) | [Flavien Berger](https://open.spotify.com/artist/5PyU5aVBI66v0pkCIvEJfu) | [La nouvelle vie](https://open.spotify.com/album/50cl3pRU5PT2OHogfFtAmu) | 4:48 |
 
-Snapshot ID: `AAAAAIvA+Pns1Tlmpa6namZm55R7Bk7M`
+Snapshot ID: `AAAAAKnMfDsRAaJ11PrpIDYYj8Y06XBi`

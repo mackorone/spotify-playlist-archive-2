@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 
 > Uutta musaa tarjoilevat Hussa, ÄmbÖ, BLANKS, Glayden..\. ja moni muu  🎶
 
-[Spotify](https://open.spotify.com/user/spotify) - 109,291 likes - 48 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 109,274 likes - 48 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -57,4 +57,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 | 47 | [My mess](https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2) | [Lucy Blue](https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo) | [My mess](https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj) | 2:56 |
 | 48 | [Two Suits](https://open.spotify.com/track/14s7DwPRn0sdmBYGDcEBHF) | [Helsinski](https://open.spotify.com/artist/6mnIr43eD1Xpw9BAy6WdcI) | [Two Suits](https://open.spotify.com/album/3eRBzT9xpvDL23X5qj22WD) | 3:09 |
 
-Snapshot ID: `AAAAAPaqoTgDOndA8Cyn87GiHBuym9xW`
+Snapshot ID: `AAAAADV/fGxWgFpFR78IspMgnvzfk1oL`

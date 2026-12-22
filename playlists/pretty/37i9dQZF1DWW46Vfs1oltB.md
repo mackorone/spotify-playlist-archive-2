@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW46Vfs1oltB.md) - [plain]
 
 > New & Hottest K\-Hip Hop is here\. \(Cover: Sik\-K, Lil Moshpit\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 765,079 likes - 91 songs - 4 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 765,025 likes - 91 songs - 4 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -100,4 +100,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW46Vfs1oltB.md) - [plain]
 | 90 | [Stuck \(Feat\. Yerin Baek\)](https://open.spotify.com/track/2gdhV5aSdF3L5pfp7SEPRx) | [Coogie](https://open.spotify.com/artist/0IznZPMUyaPGdqfP4oqBja), [Yerin Baek](https://open.spotify.com/artist/6dhfy4ByARPJdPtMyrUYJK) | [Stuck \(Feat\. Yerin Baek\)](https://open.spotify.com/album/1WBrel8w5536mVdYNnmQko) | 2:48 |
 | 91 | [Naughty Talk + VANCOUVER FLOW](https://open.spotify.com/track/599L9ptR3PXQq6Dzn9uLP0) | [ksmartboi](https://open.spotify.com/artist/6iBjPtCEGarFwpdJUc39P9), [GGM Kimbo](https://open.spotify.com/artist/6bOmh7MQ7xtlCFE6YTFMak), [Rich Iggy](https://open.spotify.com/artist/0NTtQahShERuGuakUaydEe) | [Naughty Talk + VANCOUVER FLOW](https://open.spotify.com/album/0nZSiJolySzDbSbON7Wpy3) | 3:42 |
 
-Snapshot ID: `AAAAADBe0iykchBzzSDv1T1WUysKE+bo`
+Snapshot ID: `AAAAALXdazVaETbVVEedtxWRFqLRNcKA`

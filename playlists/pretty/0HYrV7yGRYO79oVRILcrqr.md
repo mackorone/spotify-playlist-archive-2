@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,087 likes - 216 songs - 13 hr 43 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,091 likes - 223 songs - 14 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -224,5 +224,12 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 214 | [Calling It](https://open.spotify.com/track/3uf93XVZgiFAIzWMjCu0nI) | [Tigerbread](https://open.spotify.com/artist/5oTbd0X9ObZ85Zs0cTApfW) | [10 Hours of Snooker](https://open.spotify.com/album/1qHCC6L8oLHDJH0AwuwYO3) | 4:31 |
 | 215 | [What's It Like to Be Free](https://open.spotify.com/track/64Y1ueFwl3HN72YtlzZHFf) | [Steven Luke](https://open.spotify.com/artist/0qobGcpriZgcybhS24cc8f) | [Night Full of Dreams](https://open.spotify.com/album/1VKiZPptGJp6rgox28phC4) | 3:35 |
 | 216 | [Halt](https://open.spotify.com/track/3zQU0snsvN8VD4jmHhdlYq) | [Sweet Baby Jakey](https://open.spotify.com/artist/7lqBx5CrVELwG1NEgnjceT) | [Freddy and the Red Forest](https://open.spotify.com/album/1Owxgfryv00gvbOMhhxn3M) | 2:06 |
+| 217 | [LIVE THROUGH IT ALL](https://open.spotify.com/track/6Ig0WQ2LvRH8x5Tsgt1KTa) | [Andrécio Salles](https://open.spotify.com/artist/1pTxQFyDFMKAsPT8tiPUX4) | [LIVE THROUGH IT ALL](https://open.spotify.com/album/1CrgpgONY6xIJOMDR1wn1v) | 4:16 |
+| 218 | [2 Zer0s](https://open.spotify.com/track/6lGTOo9EJf97TrtyqLHznF) | [Yixin Hai](https://open.spotify.com/artist/5zUK9kw9llOX2JPlMXOThg) | [Formation](https://open.spotify.com/album/38romOk0wPoIASYKBe7RAz) | 2:27 |
+| 219 | [The Nightnoon Hotel](https://open.spotify.com/track/29MGzfJ2pjg6rJvAZeL1Us) | [Neil Levin](https://open.spotify.com/artist/0eWaSqQSt5kMRaqNp7Joa1) | [The Nightnoon](https://open.spotify.com/album/7If2KcoDUxcJt4ttzwhOLm) | 2:35 |
+| 220 | [Never Say Never](https://open.spotify.com/track/2G0JpQBO8HMDNpcICAaPg3) | [Karyttah](https://open.spotify.com/artist/17QfBgyjtw9q54wXpTkXKu) | [New Age: The Age of Karyttah](https://open.spotify.com/album/2vjajlHIgc0ihbc6RP3Ri8) | 3:37 |
+| 221 | [S.Hit](https://open.spotify.com/track/3Rgz7FiU8yIixIv525EvaK) | [VARTA74](https://open.spotify.com/artist/1WLPGXeBf0LMnggYMRVaJQ) | [S.Hit](https://open.spotify.com/album/0PmxpbcARm9c7MDZOZvZTN) | 3:53 |
+| 222 | [Mia Meraviglia](https://open.spotify.com/track/1AYgYPD4Fcghqw6fKOhfqn) | [Soul Shadow](https://open.spotify.com/artist/2eFLOgdscHu39EZAqcCMmr) | [Frammenti Del Quadro Finale](https://open.spotify.com/album/08zIYXWvUba0NRCWMqEbPh) | 4:03 |
+| 223 | [The One](https://open.spotify.com/track/2qLCplSUAR2p1mrl94YHl9) | [The Curious](https://open.spotify.com/artist/5MyslklFLWjL8eumu3VLUx) | [BEGIN](https://open.spotify.com/album/4Ojimm3vaetG1P4bt8TqPh) | 3:04 |
 
-Snapshot ID: `AAAN+XoUVrD1AM2vSqEcc/uczs79IEqS`
+Snapshot ID: `AAAOAMMbSEpCPwKm2K2UG7MDYf4m6p5U`

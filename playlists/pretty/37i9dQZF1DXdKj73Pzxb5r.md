@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdKj73Pzxb5r.md) - [plain]
 
 > Rilisan mutakhir dari para musisi arus pinggir tanah air\. Cover: Secret Meadow
 
-[Spotify](https://open.spotify.com/user/spotify) - 35,773 likes - 99 songs - 6 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,772 likes - 99 songs - 6 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdKj73Pzxb5r.md) - [plain]
 | 98 | [Strangest Thing](https://open.spotify.com/track/2xJirPz5nrfgLM6NTenL0a) | [Elephant Kind](https://open.spotify.com/artist/4xerUCsurnILh4KpC5FVWX) | [Strangest Thing](https://open.spotify.com/album/4KhLjeU0e23xMbcHBmxb4H) | 3:52 |
 | 99 | [Monopolar](https://open.spotify.com/track/7FsylnthYpfFkOnFj8xBT5) | [Strange Fruit](https://open.spotify.com/artist/2rxlzU062cVwq4yA0LFQGy) | [Monopolar](https://open.spotify.com/album/2xIr4lTHFOX24DssyuvO0R) | 5:21 |
 
-Snapshot ID: `AAAAAOuecBmFHVDDDeKlv4NcpRNbnQ9c`
+Snapshot ID: `AAAAABabZ2ooNej9i0OaWDnY+tq22z+G`

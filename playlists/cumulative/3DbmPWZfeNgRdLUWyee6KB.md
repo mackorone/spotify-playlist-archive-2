@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,826 songs - 4 day 10 hr 52 min
+1,830 songs - 4 day 11 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -798,6 +798,7 @@
 | [Keep the Fire Burning](https://open.spotify.com/track/56ng0MPvNTSK3mddL5FlrE) | [Muhammad Al Ansar](https://open.spotify.com/artist/3HtyWRj2bx54q3FmqbvOnT) | [Keep the Fire Burning](https://open.spotify.com/album/00mnbYhnjSqhJnagbfQMvu) | 5:02 | 2026-09-07 | 2026-10-03 |
 | [Keep Ya Head Up](https://open.spotify.com/track/1y8VIFmWviYhZkTc3lgktb) | [T\-WINNN](https://open.spotify.com/artist/5DgJEIByQ2L0y5Nmzw4zq0), [Crisisbeatzz](https://open.spotify.com/artist/4477MF4pLmodsnC5bLBM4x) | [Keep Ya Head Up](https://open.spotify.com/album/50J4ReZnLGOakOMXfpFpJs) | 4:58 | 2026-05-22 | 2026-07-03 |
 | [Kick It Up!](https://open.spotify.com/track/2bfz9V3I3qeS4LPpH69M0i) | [Surrounded by Spiders](https://open.spotify.com/artist/2Sr0bSlexNwK35NfqoaVIb) | [Kick It Up!](https://open.spotify.com/album/0WRK6ZmshiLHNN24ulWCqR) | 3:19 | 2025-10-23 | 2025-12-21 |
+| [KIMBIA FREE](https://open.spotify.com/track/4Oq3UwrfcyOYqCj8TFv1H6) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb), [001 BEST](https://open.spotify.com/artist/6TRNSImrwuzqY01nZHXiSn) | [KIMBIA FREE](https://open.spotify.com/album/79eGJ5OTfKDAFuRllmR3Bg) | 3:13 | 2026-12-21 |  |
 | [King Of My Soul](https://open.spotify.com/track/5JcfggaYvguzdOOY2qzxZJ) | [Myastina](https://open.spotify.com/artist/21PeFB5FzDLwG262iRvJLE) | [King Of My Soul](https://open.spotify.com/album/3k5qIWauXLlk4Wpl5laNOE) | 3:22 | 2026-06-02 | 2026-07-03 |
 | [Kiss Me Before I Die](https://open.spotify.com/track/24PYfS3e4mGu9J1qRYQJNb) | [DJ Connery](https://open.spotify.com/artist/4hqpFbarG3QRQHWu5PE1au) | [Kiss Me Before I Die](https://open.spotify.com/album/6WK2lmzQryOU4r2YyI82Hg) | 4:13 | 2025-11-04 | 2026-10-23 |
 | [know u](https://open.spotify.com/track/0FdlZcn2Km4fiiWfnmr9tP) | [only tears](https://open.spotify.com/artist/6AaJR9N3Z2Ot4HGNdM4rlM) | [know u](https://open.spotify.com/album/0HtiFYZGeXmRTURgRf6vJK) | 4:14 | 2026-07-23 | 2026-08-30 |
@@ -864,6 +865,7 @@
 | [Let Me Help](https://open.spotify.com/track/1APBPxPO2Tw3N94ucbRDbb) | [Raging Depths](https://open.spotify.com/artist/4Lkiay1vShJkvVFAWHQbQX) | [Act 1 \(Chapter One\)](https://open.spotify.com/album/12DeMW5vKAI69NylXQGKvD) | 3:59 | 2025-12-30 | 2026-02-03 |
 | [Let the Rain Come](https://open.spotify.com/track/43kTcQuBEWFSRQGhkG4M0l) | [Bob Salmieri](https://open.spotify.com/artist/13WVJToFNF7CLqefdFdoqa), [Mediterranean Jazz Project](https://open.spotify.com/artist/2igMKABeT1z573MU6j9fXT), [Gianluca Urbano](https://open.spotify.com/artist/7bqtO6GVyE8cx9hWVsjnZG), [Massimiliano De Lucia](https://open.spotify.com/artist/0sXIcrA8yfLCqZQYC2MtIc) | [Let the Rain Come](https://open.spotify.com/album/5cc5gH0NgM181Q9QmIfz3k) | 3:30 | 2024-05-09 | 2025-12-28 |
 | [Letztes Mal](https://open.spotify.com/track/3M7JJAH6wpOThabddshinm) | [Oliver](https://open.spotify.com/artist/78p3BQNxLeOiovq6kIYrNB) | [Letztes Mal](https://open.spotify.com/album/4V2uDyIWbazHmx4WQ2oRhE) | 2:20 | 2026-11-10 | 2026-12-04 |
+| [Liebst du mich](https://open.spotify.com/track/6MB6EHqvHDPhqKBgmpPDaX) | [K3Ø](https://open.spotify.com/artist/45bezWABMpll8ZGL5ScmAU) | [Liebst du mich](https://open.spotify.com/album/21l3jfmJ9oyRUXiN0Hzmhw) | 3:48 | 2026-12-21 |  |
 | [Lies](https://open.spotify.com/track/4N2VPDlslneJM4CTJ4RB8F) | [Rogue](https://open.spotify.com/artist/64161WbeOZvWb8N5RmxgFQ), [Avaraj](https://open.spotify.com/artist/6LTM1sXyyToaTPdm4B4WDC) | [Lies](https://open.spotify.com/album/61dRlxe6WZMawt4aadyzaq) | 3:50 | 2026-03-02 | 2026-03-25 |
 | [Life in the Circus](https://open.spotify.com/track/1B3cRaaxyHuPFVMDWEwycW) | [Wilson Getchell](https://open.spotify.com/artist/5vVgsLGU7Y7zwfVrZo2yN3) | [Life in the Circus](https://open.spotify.com/album/145iEKhU3xtA4AwcXCEBwL) | 2:18 | 2025-09-19 | 2025-11-29 |
 | [Life Raft](https://open.spotify.com/track/17h5XLwUoxCmzx0NglQfuZ) | [Olivia Holmes](https://open.spotify.com/artist/7JD2fSNMfnrLBxA3t8OF6c) | [Life Raft](https://open.spotify.com/album/0GSLHaHeA3D8bnz81VDTbt) | 5:19 | 2026-05-13 | 2026-07-03 |
@@ -1141,6 +1143,7 @@
 | [Open Range\_Master](https://open.spotify.com/track/5Mq4CqaYwa7znm7NQF4aou) | [Тульженко Евгений](https://open.spotify.com/artist/5Hxn6e8uErpJw2IxVsKGen) | [Open Range\_Master](https://open.spotify.com/album/2xMilzQcvvXXvGZxjACcTU) | 2:11 | 2026-05-06 | 2026-06-05 |
 | [Open Road](https://open.spotify.com/track/4qmM0P0zPzuk02vS0zwzVL) | [Melaku](https://open.spotify.com/artist/0pg8optqAPmdNYyiksFIJs) | [Open Road](https://open.spotify.com/album/2NaqfH12sP2B48uo1GyOUT) | 3:05 | 2026-03-10 | 2026-04-12 |
 | [Oración](https://open.spotify.com/track/4U1IuXpV9IQaLJ5tOObnpG) | [Ziara](https://open.spotify.com/artist/0obWSB8D1Q4TnshJIvXW4p) | [Oración](https://open.spotify.com/album/42PcjhcW1EaV2V2rX2CpND) | 2:39 | 2026-01-30 | 2026-02-28 |
+| [OTRA VIDA](https://open.spotify.com/track/1rC1WQGKA8GAbHAuIs3Ewj) | [Paz Aguado](https://open.spotify.com/artist/2gcStVZEhytMWknRl11cPJ) | [Exquisito azul](https://open.spotify.com/album/1fwCq4o9JlsEiaOvJDA5Y0) | 4:49 | 2026-12-21 |  |
 | [Oublier](https://open.spotify.com/track/28Bf8mE8vljd4yiyObmc6o) | [Al 29](https://open.spotify.com/artist/0LebYgYvKDz6SzsFyoeWxs) | [Oublier](https://open.spotify.com/album/4sWS2GpOMkXIYFNxVaBwen) | 3:44 | 2026-04-14 | 2026-05-14 |
 | [Our Lady Sanctuary](https://open.spotify.com/track/7GQ0PEFA3ZMTV5xn3Az7WX) | [Claude.ink](https://open.spotify.com/artist/1IbT88ZSG7qOieJEjrdfU2) | [Hermit](https://open.spotify.com/album/1XC0EQs1kvFxon3FFlsmYt) | 4:00 | 2026-03-21 | 2026-04-22 |
 | [Our Love](https://open.spotify.com/track/1W3rQrOQ0XIvl8rocKzKrm) | [Storm](https://open.spotify.com/artist/54xkUQxKSduHJ1BBJuoMdv) | [Our Love](https://open.spotify.com/album/6ILB3gI3zCsFBX5oAePHcF) | 3:13 | 2026-10-22 | 2026-12-04 |
@@ -1258,6 +1261,7 @@
 | [Red You Won](https://open.spotify.com/track/4M7wHmIr1xdXFk31hCSA4h) | [Matteo Madafferi](https://open.spotify.com/artist/1fJOfwAeepTyvkLwDHYxWk), [The Ties](https://open.spotify.com/artist/0FDzh7qELH2RqY2ljueSkY) | [Red You Won](https://open.spotify.com/album/1bcUPRa02FzUOyRQEY0vSg) | 3:31 | 2026-12-02 |  |
 | [Reflections](https://open.spotify.com/track/4dWzEmytzQ8wyZ4yq5zCcB) | [Amanda Jean](https://open.spotify.com/artist/6O3ew5mruts7AzkJPT39og) | [Reflections](https://open.spotify.com/album/3Czus5DPB4YVhJV6JFtOOC) | 3:26 | 2026-02-15 | 2026-03-15 |
 | [Regen](https://open.spotify.com/track/1SBrhQrbIOaINrCehji9DL) | [Emy´s Puppenlieder](https://open.spotify.com/artist/4Rw58yycqhNe93iyZGRfVs) | [Regen](https://open.spotify.com/album/6MilnacN6UYdly8hMdbfC5) | 2:47 | 2026-11-07 | 2026-12-04 |
+| [Rembobine\-moi](https://open.spotify.com/track/6XOiJXHkMn4t49jawvNUSW) | [Milou M](https://open.spotify.com/artist/0ny6L0NpxUE2pqhOU7dKuz) | [Rembobine\-moi](https://open.spotify.com/album/3bvIjj3tkCWLFrMH32COmi) | 4:30 | 2026-12-21 |  |
 | [Remember](https://open.spotify.com/track/0u424XgnRabyvutUeLRNkz) | [Marc Ocram](https://open.spotify.com/artist/6nIiuaM9vwePMOtklXfagK) | [Remember](https://open.spotify.com/album/6RqaoM6HWeQ3cNgPTX3HAE) | 6:08 | 2026-05-27 | 2026-07-03 |
 | [Remember My Name](https://open.spotify.com/track/31rGnAQ0alrv4NxeGwsBwl) | [Milagro Acustico](https://open.spotify.com/artist/3DGNC89jMak25ZrNzdfnjs), [Marwan Samer](https://open.spotify.com/artist/3epY0zg2YiO3c3g2T7NtvO) | [Remember My Name](https://open.spotify.com/album/0lOse5KKDimfExTph5fhLX) | 6:44 | 2025-09-25 | 2026-01-15 |
 | [Remergence IS \(Remember Yourself\)](https://open.spotify.com/track/5HKlb9liOYTfBQpNvopPXr) | [Scientists Of Spright](https://open.spotify.com/artist/2QBaWdsPg8yEN7IBH4NhQJ) | [Remergence IS \(Remember Yourself\)](https://open.spotify.com/album/4TmNT7cOQp07A0rLtsgpoL) | 4:00 | 2026-03-30 | 2026-05-03 |

@@ -1,12 +1,12 @@
 {
   "description": "it's just one of those days w/ Holidays in United States",
-  "num_followers": 88491,
+  "num_followers": 88512,
   "original_name": "emo right now",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACg4EiYZ/PBaOsWpTezcFjNxWl47",
+  "snapshot_id": "AAAAAJ4O5V8B0K6sTKUMX0ROi+ptQ7u+",
   "tracks": [
     {
       "added_at": "2026-12-15 21:14:28",
@@ -563,22 +563,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "analysis paralysis",
-        "url": "https://open.spotify.com/album/2jzXbszHtup7moVaOEbjU4"
-      },
-      "artists": [
-        {
-          "name": "Four Year Strong",
-          "url": "https://open.spotify.com/artist/0qqxspZOkbN00bu6DaRIrn"
-        }
-      ],
-      "duration_ms": 218346,
-      "name": "maybe it's me",
-      "url": "https://open.spotify.com/track/3IQ6lvRicxZpI3AhQaGPI5"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "July, December",
         "url": "https://open.spotify.com/album/6czdZb41UZqY7bP7IGEGpq"
       },
@@ -591,6 +575,22 @@
       "duration_ms": 226500,
       "name": "My Chair",
       "url": "https://open.spotify.com/track/3fb9f1lEBgOBE8rQcl5V44"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "analysis paralysis",
+        "url": "https://open.spotify.com/album/2jzXbszHtup7moVaOEbjU4"
+      },
+      "artists": [
+        {
+          "name": "Four Year Strong",
+          "url": "https://open.spotify.com/artist/0qqxspZOkbN00bu6DaRIrn"
+        }
+      ],
+      "duration_ms": 218346,
+      "name": "maybe it's me",
+      "url": "https://open.spotify.com/track/3IQ6lvRicxZpI3AhQaGPI5"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -739,22 +739,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "Esteban Flores",
-        "url": "https://open.spotify.com/album/2FXxV895d9eOptfxtZsidl"
-      },
-      "artists": [
-        {
-          "name": "Slow Joy",
-          "url": "https://open.spotify.com/artist/5p119sPXEyp2exxbpInGqL"
-        }
-      ],
-      "duration_ms": 190373,
-      "name": "Best of Me",
-      "url": "https://open.spotify.com/track/7MTxtfO118TI2mEVvajOAR"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "BLISS",
         "url": "https://open.spotify.com/album/1pJwxjT7wAcMaDa62sKHJ9"
       },
@@ -767,6 +751,22 @@
       "duration_ms": 180020,
       "name": "Pretty",
       "url": "https://open.spotify.com/track/3ukA6PpqkEgQIJqXiNsOJp"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "Esteban Flores",
+        "url": "https://open.spotify.com/album/2FXxV895d9eOptfxtZsidl"
+      },
+      "artists": [
+        {
+          "name": "Slow Joy",
+          "url": "https://open.spotify.com/artist/5p119sPXEyp2exxbpInGqL"
+        }
+      ],
+      "duration_ms": 190373,
+      "name": "Best of Me",
+      "url": "https://open.spotify.com/track/7MTxtfO118TI2mEVvajOAR"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -787,22 +787,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "Hotwire Trip Switch",
-        "url": "https://open.spotify.com/album/5z68AQ3ZBayUARBTox2qk1"
-      },
-      "artists": [
-        {
-          "name": "Prince Daddy & the Hyena",
-          "url": "https://open.spotify.com/artist/3EYgeLZ0vtVHKkUL26Eu49"
-        }
-      ],
-      "duration_ms": 121182,
-      "name": "24-03-04_Birthday_B4",
-      "url": "https://open.spotify.com/track/47EzUBmFHiOMOKI4iPexxJ"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "Stressed Out",
         "url": "https://open.spotify.com/album/2YG4p63IcJhVJgnkwEdq2u"
       },
@@ -815,6 +799,22 @@
       "duration_ms": 188533,
       "name": "Stressed Out",
       "url": "https://open.spotify.com/track/2Y6HzhgSjYWeTO61VSHpl5"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "Hotwire Trip Switch",
+        "url": "https://open.spotify.com/album/5z68AQ3ZBayUARBTox2qk1"
+      },
+      "artists": [
+        {
+          "name": "Prince Daddy & the Hyena",
+          "url": "https://open.spotify.com/artist/3EYgeLZ0vtVHKkUL26Eu49"
+        }
+      ],
+      "duration_ms": 121182,
+      "name": "24-03-04_Birthday_B4",
+      "url": "https://open.spotify.com/track/47EzUBmFHiOMOKI4iPexxJ"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -851,6 +851,22 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
+        "name": "Daniel Loves Mandy Forever",
+        "url": "https://open.spotify.com/album/6iNqx69oidA8qAjImlrjMX"
+      },
+      "artists": [
+        {
+          "name": "Growing Pains",
+          "url": "https://open.spotify.com/artist/7gs3Tf4aBE9fD2bS9TzoGc"
+        }
+      ],
+      "duration_ms": 196746,
+      "name": "Daniel Loves Mandy Forever",
+      "url": "https://open.spotify.com/track/1HpEUcqxVojx9Ih64XnqJL"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
         "name": "Medina Ohio",
         "url": "https://open.spotify.com/album/5Tz7YUNbcQr7F5KUxequvN"
       },
@@ -879,22 +895,6 @@
       "duration_ms": 283986,
       "name": "Glass",
       "url": "https://open.spotify.com/track/5M7liVdPj4B9X0ZJncErme"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
-        "name": "Daniel Loves Mandy Forever",
-        "url": "https://open.spotify.com/album/6iNqx69oidA8qAjImlrjMX"
-      },
-      "artists": [
-        {
-          "name": "Growing Pains",
-          "url": "https://open.spotify.com/artist/7gs3Tf4aBE9fD2bS9TzoGc"
-        }
-      ],
-      "duration_ms": 196746,
-      "name": "Daniel Loves Mandy Forever",
-      "url": "https://open.spotify.com/track/1HpEUcqxVojx9Ih64XnqJL"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1091,22 +1091,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "Rearrange My Mind",
-        "url": "https://open.spotify.com/album/58WYQfF84BzVY18WH2TTbn"
-      },
-      "artists": [
-        {
-          "name": "Alien Boy",
-          "url": "https://open.spotify.com/artist/65vqyT3OjG2zvb3cO1s44j"
-        }
-      ],
-      "duration_ms": 249899,
-      "name": "Now Yr Calling Me Baby",
-      "url": "https://open.spotify.com/track/6nOrl4RgyvPCaF6ZWiNx4V"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "Taking Inventory Of A Frozen Lake",
         "url": "https://open.spotify.com/album/0UvHCTESDa8zKUFDIDsW8u"
       },
@@ -1119,6 +1103,22 @@
       "duration_ms": 257084,
       "name": "Taking Inventory Of A Frozen Lake",
       "url": "https://open.spotify.com/track/6qEhqLzsiYzipyTdOR0YKe"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "Rearrange My Mind",
+        "url": "https://open.spotify.com/album/58WYQfF84BzVY18WH2TTbn"
+      },
+      "artists": [
+        {
+          "name": "Alien Boy",
+          "url": "https://open.spotify.com/artist/65vqyT3OjG2zvb3cO1s44j"
+        }
+      ],
+      "duration_ms": 249899,
+      "name": "Now Yr Calling Me Baby",
+      "url": "https://open.spotify.com/track/6nOrl4RgyvPCaF6ZWiNx4V"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1303,22 +1303,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "The Refrigerator",
-        "url": "https://open.spotify.com/album/6BJcPDec1HjMQ0H3WyWckR"
-      },
-      "artists": [
-        {
-          "name": "Remember Sports",
-          "url": "https://open.spotify.com/artist/2DftUzexejBW6l00wmnMoc"
-        }
-      ],
-      "duration_ms": 226158,
-      "name": "Selfish",
-      "url": "https://open.spotify.com/track/6fm6TUCKTUw2woqtALN3NX"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "Laughing Without Smiling / Spit",
         "url": "https://open.spotify.com/album/2NTIGT0nFhPfmcUQD8jl8t"
       },
@@ -1331,6 +1315,22 @@
       "duration_ms": 172941,
       "name": "Laughing Without Smiling",
       "url": "https://open.spotify.com/track/1aevZeUMDU4aA81noL1HlP"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "The Refrigerator",
+        "url": "https://open.spotify.com/album/6BJcPDec1HjMQ0H3WyWckR"
+      },
+      "artists": [
+        {
+          "name": "Remember Sports",
+          "url": "https://open.spotify.com/artist/2DftUzexejBW6l00wmnMoc"
+        }
+      ],
+      "duration_ms": 226158,
+      "name": "Selfish",
+      "url": "https://open.spotify.com/track/6fm6TUCKTUw2woqtALN3NX"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1435,22 +1435,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "Nobody\u2019s",
-        "url": "https://open.spotify.com/album/46e2HEQghpFuXNVHTNz6hT"
-      },
-      "artists": [
-        {
-          "name": "Touch\u00e9 Amor\u00e9",
-          "url": "https://open.spotify.com/artist/16QCJENzcdhwka9bTKYMVB"
-        }
-      ],
-      "duration_ms": 135897,
-      "name": "Nobody\u2019s",
-      "url": "https://open.spotify.com/track/609A6oa4P6iD0YY8cxNeMU"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "D.R.E.A.M. (Depression Ruins Everything Around Me)",
         "url": "https://open.spotify.com/album/0Fx8RE2nenb0q2EPGpPMWm"
       },
@@ -1463,6 +1447,22 @@
       "duration_ms": 207933,
       "name": "D.R.E.A.M. (Depression Ruins Everything Around Me)",
       "url": "https://open.spotify.com/track/4PIdO6b98egzf3nTFDWjRI"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "Nobody\u2019s",
+        "url": "https://open.spotify.com/album/46e2HEQghpFuXNVHTNz6hT"
+      },
+      "artists": [
+        {
+          "name": "Touch\u00e9 Amor\u00e9",
+          "url": "https://open.spotify.com/artist/16QCJENzcdhwka9bTKYMVB"
+        }
+      ],
+      "duration_ms": 135897,
+      "name": "Nobody\u2019s",
+      "url": "https://open.spotify.com/track/609A6oa4P6iD0YY8cxNeMU"
     },
     {
       "added_at": "2026-12-15 21:14:28",
@@ -1531,22 +1531,6 @@
     {
       "added_at": "2026-12-15 21:14:28",
       "album": {
-        "name": "Trying Not to Have a Thought",
-        "url": "https://open.spotify.com/album/5Xds05MFFB6SRaLKfceXRM"
-      },
-      "artists": [
-        {
-          "name": "Algernon Cadwallader",
-          "url": "https://open.spotify.com/artist/1BfYXNfaB5HBwHn4gxnEQE"
-        }
-      ],
-      "duration_ms": 249304,
-      "name": "noitanitsarcorP",
-      "url": "https://open.spotify.com/track/24U4cuI8vasIg7v3Ci6oEd"
-    },
-    {
-      "added_at": "2026-12-15 21:14:28",
-      "album": {
         "name": "losing color",
         "url": "https://open.spotify.com/album/2IVl8x8CX1g8SprMwKk7KF"
       },
@@ -1559,6 +1543,22 @@
       "duration_ms": 173133,
       "name": "losing color",
       "url": "https://open.spotify.com/track/33XrcSHayHIeASunOekfvw"
+    },
+    {
+      "added_at": "2026-12-15 21:14:28",
+      "album": {
+        "name": "Trying Not to Have a Thought",
+        "url": "https://open.spotify.com/album/5Xds05MFFB6SRaLKfceXRM"
+      },
+      "artists": [
+        {
+          "name": "Algernon Cadwallader",
+          "url": "https://open.spotify.com/artist/1BfYXNfaB5HBwHn4gxnEQE"
+        }
+      ],
+      "duration_ms": 249304,
+      "name": "noitanitsarcorP",
+      "url": "https://open.spotify.com/track/24U4cuI8vasIg7v3Ci6oEd"
     },
     {
       "added_at": "2026-12-15 21:14:28",

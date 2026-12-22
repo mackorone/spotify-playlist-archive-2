@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5MhNl4N25uD.md) - [plain]
 
 > Landmark works of queer literature that broke barriers.
 
-[Spotify](https://open.spotify.com/user/spotify) - 109 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 110 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAAJc3474lX5/Ry3t+Gmr+6V+irvEg`
+Snapshot ID: `AAAAAKLK3wvLmbdS7QwxU5QjZpdk7kRz`

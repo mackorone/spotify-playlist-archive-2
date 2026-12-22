@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXEZONYtiyqo.md) - [plain]
 
 > Cele mai noi hituri pop românești\. Cover: Minelli, Florian Rus
 
-[Spotify](https://open.spotify.com/user/spotify) - 66,508 likes - 50 songs - 2 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 66,507 likes - 50 songs - 2 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXEZONYtiyqo.md) - [plain]
 | 49 | [Nu se va mai repeta](https://open.spotify.com/track/0zIvHxLp2tmLqIX9cMNdfP) | [Amna](https://open.spotify.com/artist/4yjYHvJbZFQ7sESuV9t3uQ) | [Nu se va mai repeta](https://open.spotify.com/album/7Bltzdl6RsiHdcXt96e7DY) | 2:36 |
 | 50 | [Ca Orice Femeie](https://open.spotify.com/track/31weQKR9JQtlo60AMAXwsX) | [ADDA](https://open.spotify.com/artist/1lYjAYTw1QBVxIwVrZ1eTy), [Connect\-R](https://open.spotify.com/artist/1omKDrKCcMD79tfK8Vb2Hr) | [Ca Orice Femeie](https://open.spotify.com/album/7fKSURIU8Rr4RIfwlLxFOe) | 3:05 |
 
-Snapshot ID: `AAAAAJSik4jNJc/uwXOlmJUhm3iEDtk3`
+Snapshot ID: `AAAAAFJ6S2jTppVv6+9Q5wa6Z9PYAtuz`

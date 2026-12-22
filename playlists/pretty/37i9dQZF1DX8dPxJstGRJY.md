@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8dPxJstGRJY.md) - [plain]
 
 > Pop classics and show tunes, sung by legendary classical voices\. Cover: Andrea Bocelli
 
-[Spotify](https://open.spotify.com/user/spotify) - 439,739 likes - 88 songs - 5 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 439,842 likes - 88 songs - 5 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8dPxJstGRJY.md) - [plain]
 | 48 | [The Lark's Last Song \(Liebesträume, S\. 541: No\. 3, Oh Lieb, so lang du lieben kannst\) \[Arr\. for Choir by Josh Madine\]](https://open.spotify.com/track/7aIDPYP4bWgRXfnw1YQCQt) | [Libera](https://open.spotify.com/artist/235C4ktJ2aGIyqaBlXyg7e) | [Dream](https://open.spotify.com/album/095QDJfBThZnsxe0AQqCPC) | 3:41 |
 | 49 | [Hero](https://open.spotify.com/track/6o9bPZq7uryo2bgq1lJaDm) | [Mark Vincent](https://open.spotify.com/artist/0pSg4jDXGzhiXGQaodiA90) | [In the Eyes of a Child](https://open.spotify.com/album/7tBSzCp4dIFyCA51NE4sr7) | 4:12 |
 | 50 | [Somewhere Over The Rainbow](https://open.spotify.com/track/1wgUTAbPQkblN0nykDueMI) | [Plácido Domingo](https://open.spotify.com/artist/4pU3BpenOZFEBzORx2YBJW) | [Because You're Mine](https://open.spotify.com/album/58fpQPkrpLYmBjkf5vLvGB) | 4:03 |
-| 51 | [Pure Imagination \(From "Willy Wonka and the Chocolate Factory"\)](https://open.spotify.com/track/7JWkH4SIGCnaoLNy3Ya5fN) | [Marie Oppert](https://open.spotify.com/artist/0nD1zi5UVaFVLjdGEsRwS5), [Orchestre National de Lille](https://open.spotify.com/artist/4tf4qUbwCkHR28VYqcpaUf), [Nicholas Skilbeck](https://open.spotify.com/artist/57KQ4df1fxIfuWtvqT0duh) | [Enchantée](https://open.spotify.com/album/6Au7erVWzChOurV7EFawHO) | 4:12 |
+| 51 | [Pure Imagination \(From "Willy Wonka and the Chocolate Factory"\)](https://open.spotify.com/track/7JWkH4SIGCnaoLNy3Ya5fN) | [Marie Oppert](https://open.spotify.com/artist/4ebnQwxGmX8eA7wumljZV7), [Orchestre National de Lille](https://open.spotify.com/artist/4tf4qUbwCkHR28VYqcpaUf), [Nicholas Skilbeck](https://open.spotify.com/artist/57KQ4df1fxIfuWtvqT0duh) | [Enchantée](https://open.spotify.com/album/6Au7erVWzChOurV7EFawHO) | 4:12 |
 | 52 | [Parisian Lovers](https://open.spotify.com/track/5uMNEYJedK8eOYcoyzJlMj) | [Joel Sunny](https://open.spotify.com/artist/4WC54JUV6ewZOuz8Cl2Cym) | [Parisian Lovers](https://open.spotify.com/album/6U0gvl6aazi28oY4wTE9nr) | 2:42 |
 | 53 | [Emmanuele](https://open.spotify.com/track/53H03MbGUchFex0NCgvDfV) | [Abel Selaocoe](https://open.spotify.com/artist/44LUiqh2zLIWA4UPdPmvWU), [Manchester Collective](https://open.spotify.com/artist/3lKEPxsPZ93hB82heiqzvQ), [Fred Thomas](https://open.spotify.com/artist/2cMHrbqpNV9o2nWfi2uypr), [Alan Keary](https://open.spotify.com/artist/6KuGCMBdiLwGRWZE9xAmVe), [Sidiki Dembele](https://open.spotify.com/artist/7wrsYyNdxtOj6XOUv4bx2H), [Dudù Kouate](https://open.spotify.com/artist/0Xo3oN2nAmlPHaMBePP96w) | [Emmanuele](https://open.spotify.com/album/51ioIkdx1PrT6qxBrntonT) | 4:49 |
 | 54 | [First Sight](https://open.spotify.com/track/4NtRkpweTUxkKHvl0odbgD) | [Joel Sunny](https://open.spotify.com/artist/4WC54JUV6ewZOuz8Cl2Cym) | [First Sight](https://open.spotify.com/album/52gS5j43amMiH4c3mzWoie) | 2:42 |
@@ -97,4 +97,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8dPxJstGRJY.md) - [plain]
 | 87 | [Beau Soir \- Voice](https://open.spotify.com/track/0gikrP8DY96Q6Xo08bIYWL) | [Claude Debussy](https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP), [Barbra Streisand](https://open.spotify.com/artist/7jmTilWYlKOuavFfmQAcu6), [Claus Ogerman](https://open.spotify.com/artist/3lZyF2ZG6fZLQvxgJU0y5r) | [Classical Barbra \(Re\-Mastered\)](https://open.spotify.com/album/2oO80GRPrKiWzAiOoXg3xp) | 2:41 |
 | 88 | [These Are Special Times](https://open.spotify.com/track/7nmumY8ELmqBhXPCF9IBBc) | [Diane Warren](https://open.spotify.com/artist/3A2jfQOLgo5rV4GYFHbEA2), [Jonathan Antoine](https://open.spotify.com/artist/2oYXPOHsXljvSD7jDatP22), [Royal Philharmonic Orchestra](https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1) | [These Are The Special Times \(Momenti Splendidi\)](https://open.spotify.com/album/2PG4FagRQNckeShV5upT71) | 4:08 |
 
-Snapshot ID: `AAAAADRGbT4IuDkw0I292pKbWZV8hbcE`
+Snapshot ID: `AAAAAFQkUZ76FX0+jNFK99+NyPQcK06l`

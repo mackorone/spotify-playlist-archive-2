@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,629 songs - 13 day 2 hr 56 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,630 songs - 13 day 3 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5637,5 +5637,6 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5627 | [L'Anima Non Muore](https://open.spotify.com/track/0ZlC7ojq2BadKL5iVHHW8o) | [Ghery DJ](https://open.spotify.com/artist/4ctaN43l6SdbHJf3whZlo6) | [L'Anima Non Muore](https://open.spotify.com/album/6WFCjOFRuORWUayKR4l3yq) | 4:04 |
 | 5628 | [Tropical Chill](https://open.spotify.com/track/19OCnUvRm496xFgedwIVjn) | [Mistika Vibz](https://open.spotify.com/artist/0fCofM5jiVA9qVGYQIZpAe) | [Tropical Chill](https://open.spotify.com/album/1sNzdTmG41ddkmTkqbqbVH) | 2:48 |
 | 5629 | [Bandido](https://open.spotify.com/track/1hIMoIq7VlQzu5Uomk3Khy) | [Mala Fama G](https://open.spotify.com/artist/6CmxGetOUMaZvdL2QQeLRY), [EL TIO ZETTA](https://open.spotify.com/artist/52prEhuq9zDgQht8UfCLe0) | [Bandido](https://open.spotify.com/album/5WUvYWNx8c8XghVtoKGf7R) | 2:44 |
+| 5630 | [Little Red Riding Hood](https://open.spotify.com/track/6ECWlwPCsO0rlDMFSiCT3r) | [Apex89](https://open.spotify.com/artist/0jdPGIACeHmp89qaOUEsWZ) | [Little Red Riding Hood](https://open.spotify.com/album/4MckZH8GMyLCyZrkoRoMsR) | 4:29 |
 
-Snapshot ID: `AAALY9l+ig8X6RHxfDeIOh7gTD67JtD7`
+Snapshot ID: `AAALZNHiGrAQ9n+hEi+Z0ETuoDNB3Rab`

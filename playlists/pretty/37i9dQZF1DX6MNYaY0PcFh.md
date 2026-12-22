@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6MNYaY0PcFh.md) - [plain]
 
 > The new wave of Garage \- an evolution of the classic UK dancefloor sound\. Cover: Interplanetary Criminal
 
-[Spotify](https://open.spotify.com/user/spotify) - 112,220 likes - 70 songs - 3 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 112,235 likes - 70 songs - 3 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -42,10 +42,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6MNYaY0PcFh.md) - [plain]
 | 32 | [hold tight](https://open.spotify.com/track/2gZpDSPgPs0N41CAtErXWz) | [Oppidan](https://open.spotify.com/artist/338p7qzZTDJSHJzSjIZMFK), [camoufly](https://open.spotify.com/artist/6ZmJg6NCjGmRgC2GEI86pQ) | [hold tight](https://open.spotify.com/album/4kUwLZkwyuhrcibGvmto12) | 2:28 |
 | 33 | [Empty Eyes](https://open.spotify.com/track/0dURBqJ57Tpd0919VKRltm) | [bullet tooth](https://open.spotify.com/artist/4KWIkeAdOJfvUgXSq0bEWC), [Milion](https://open.spotify.com/artist/2BpTIA4LzHkN2CO8VbCuxe) | [Empty Eyes](https://open.spotify.com/album/3F8ITp8qdcmfnwduX3hBge) | 3:08 |
 | 34 | [Dip 'N Run](https://open.spotify.com/track/2zHUOTwJlXpxKc75z8owsh) | [Burt Cope](https://open.spotify.com/artist/4zA0baLXvrcMcAVsUlOKcs), [JayaHadADream](https://open.spotify.com/artist/1Zr6I0quVpqoCSTs6TRCpo) | [Dip 'N Run](https://open.spotify.com/album/7pFS3N0CZO5HKXcG9w1yeI) | 2:51 |
-| 35 | [Long Goodbye](https://open.spotify.com/track/0Xl9DRIQFa3PinMxQu4b7t) | [MPH](https://open.spotify.com/artist/62SCu33InHVq97VaWw3eof), [Nathan Nicholson](https://open.spotify.com/artist/4q8SjmBr5X7DUmVvrnNrsd) | [Long Goodbye](https://open.spotify.com/album/2nMTpO7M30ejb2XkIWotGX) | 3:34 |
-| 36 | [Koi Si](https://open.spotify.com/track/0xy2uyNdYhF6lI9ipDkiIA) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [ance.](https://open.spotify.com/artist/5gARTVXOrWKJrKoTdJ9TKk) | [P ★ K I](https://open.spotify.com/album/2y1prRtwVuujlCVYcbcwEg) | 3:28 |
-| 37 | [About To Go Down](https://open.spotify.com/track/5t8vXd0wAZJZAADeEsnki1) | [AC Slater](https://open.spotify.com/artist/6EqFMCnVGBRNmwPlk2f3Uc), [Lemtom](https://open.spotify.com/artist/2B9xp0rpwFz5TON2ZSSKEF) | [About To Go Down](https://open.spotify.com/album/38lTTPvjLiqOAteI6qiqdg) | 3:50 |
-| 38 | [Lola](https://open.spotify.com/track/3ctfB7Ia2EONVLQOpMCkRt) | [Interplanetary Criminal](https://open.spotify.com/artist/6uJ51uV5rYzu1MJkC4CceI) | [Lola](https://open.spotify.com/album/6l1M4X2wod3t8TRskGOtYH) | 3:08 |
+| 35 | [Koi Si](https://open.spotify.com/track/0xy2uyNdYhF6lI9ipDkiIA) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [ance.](https://open.spotify.com/artist/5gARTVXOrWKJrKoTdJ9TKk) | [P ★ K I](https://open.spotify.com/album/2y1prRtwVuujlCVYcbcwEg) | 3:28 |
+| 36 | [Long Goodbye](https://open.spotify.com/track/0Xl9DRIQFa3PinMxQu4b7t) | [MPH](https://open.spotify.com/artist/62SCu33InHVq97VaWw3eof), [Nathan Nicholson](https://open.spotify.com/artist/4q8SjmBr5X7DUmVvrnNrsd) | [Long Goodbye](https://open.spotify.com/album/2nMTpO7M30ejb2XkIWotGX) | 3:34 |
+| 37 | [Lola](https://open.spotify.com/track/3ctfB7Ia2EONVLQOpMCkRt) | [Interplanetary Criminal](https://open.spotify.com/artist/6uJ51uV5rYzu1MJkC4CceI) | [Lola](https://open.spotify.com/album/6l1M4X2wod3t8TRskGOtYH) | 3:08 |
+| 38 | [About To Go Down](https://open.spotify.com/track/5t8vXd0wAZJZAADeEsnki1) | [AC Slater](https://open.spotify.com/artist/6EqFMCnVGBRNmwPlk2f3Uc), [Lemtom](https://open.spotify.com/artist/2B9xp0rpwFz5TON2ZSSKEF) | [About To Go Down](https://open.spotify.com/album/38lTTPvjLiqOAteI6qiqdg) | 3:50 |
 | 39 | [Left 2 Right](https://open.spotify.com/track/1OIOYPtDyOQgIMauAPzTdP) | [ASHLEY](https://open.spotify.com/artist/7M8bXhbLycgcemcr95A1yx) | [Left 2 Right](https://open.spotify.com/album/7v1W3n2gwiWgPlN9xtFdeQ) | 2:14 |
 | 40 | [Solar Sea](https://open.spotify.com/track/1IzjaYTVY1Fm0vmiYabxkQ) | [Diffrent](https://open.spotify.com/artist/7mycnkT3eOskxxGbN9skkV) | [Solar Sea](https://open.spotify.com/album/34vo6aYqyItPIUHNMp65iQ) | 2:11 |
 | 41 | [Curaçao Blue](https://open.spotify.com/track/5e45o43SZT4j9JGCWmzY8j) | [Drinks On Me](https://open.spotify.com/artist/1cIz2h3ERs72r60yw78Deu) | [Curaçao Blue](https://open.spotify.com/album/5col3FZw0PX9Kcjrkp7UzR) | 3:05 |
@@ -53,8 +53,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6MNYaY0PcFh.md) - [plain]
 | 43 | [Super High](https://open.spotify.com/track/3UiyKjrGdNhnP1jbSf4JZH) | [Swimming Paul](https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s), [EV](https://open.spotify.com/artist/1qOueWotu6CIb1GMoib2GX) | [Super High](https://open.spotify.com/album/0G55G4W6Nyy2smxthRaWrv) | 3:14 |
 | 44 | [Call My Name](https://open.spotify.com/track/5BMp1aNFeeB7plDvckBCpX) | [Y U QT](https://open.spotify.com/artist/0tpkcjoMduNpT0FnpNYZiV), [Jem Cooke](https://open.spotify.com/artist/0AkL5tzM3UsDlWak9E0OwH) | [Call My Name](https://open.spotify.com/album/1pcpxVLP53k84K3b8eKEMP) | 2:34 |
 | 45 | [Learning By The Morning](https://open.spotify.com/track/1k2XPQ8AZcQtLsT4wiiIlf) | [India Shan](https://open.spotify.com/artist/5U7ed4eqjReC376kSJKfs8) | [Learning By The Morning](https://open.spotify.com/album/4pxgX6fkvQcNT03ZMsGSc6) | 2:42 |
-| 46 | [Right Before My Eyes](https://open.spotify.com/track/0wqlrGYS9APVK8H7ELMsRv) | [JKAY](https://open.spotify.com/artist/5FUk0Dg9iGOJHvf6oHECcO) | [Right Before My Eyes](https://open.spotify.com/album/4pQEJPHRmbnR31a6jL2KJf) | 2:12 |
-| 47 | [Still Sincere](https://open.spotify.com/track/5fWkhoVosVf0sRlGS4P9y5) | [MJ Cole](https://open.spotify.com/artist/49GY4uPAwdlk5lSGtfKWYl), [PinkPantheress](https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t) | [Still Sincere](https://open.spotify.com/album/2vQKtinvpcN8m5kwk8yU0d) | 3:08 |
+| 46 | [Still Sincere](https://open.spotify.com/track/5fWkhoVosVf0sRlGS4P9y5) | [MJ Cole](https://open.spotify.com/artist/49GY4uPAwdlk5lSGtfKWYl), [PinkPantheress](https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t) | [Still Sincere](https://open.spotify.com/album/2vQKtinvpcN8m5kwk8yU0d) | 3:08 |
+| 47 | [Right Before My Eyes](https://open.spotify.com/track/0wqlrGYS9APVK8H7ELMsRv) | [JKAY](https://open.spotify.com/artist/5FUk0Dg9iGOJHvf6oHECcO) | [Right Before My Eyes](https://open.spotify.com/album/4pQEJPHRmbnR31a6jL2KJf) | 2:12 |
 | 48 | [Fino](https://open.spotify.com/track/4KjEoeioaLszOZuzqmP9RA) | [Desmond](https://open.spotify.com/artist/28Zwkol38hAQJpW6YKetuY), [Dréya Mac](https://open.spotify.com/artist/03AVZyE7WnmLY4rTL1s0RP) | [Fino](https://open.spotify.com/album/55aF7PhVRfncm0eRNLzxrr) | 2:40 |
 | 49 | [Talking Nonsense](https://open.spotify.com/track/0UzqPZC6D8DAuuX11XPRwV) | [Soul Mass Transit System](https://open.spotify.com/artist/3mzdCW5WsS0kjHkG9neoGC) | [Talking Nonsense](https://open.spotify.com/album/4kzIIARfEc7NdB7U0evxBy) | 5:39 |
 | 50 | [SMOOTH](https://open.spotify.com/track/4OizxOdBbiKXPFAHTVb8vp) | [Ben Gerrans](https://open.spotify.com/artist/6RBIwzXCWcZJwfNTSHPZ5Z) | [SMOOTH](https://open.spotify.com/album/2iaDVU4Xd8caSSlFJVgJbV) | 3:24 |
@@ -77,6 +77,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6MNYaY0PcFh.md) - [plain]
 | 67 | [HEAT](https://open.spotify.com/track/1jvHQylqiVICZOI611ajbF) | [BVNQUET](https://open.spotify.com/artist/3kS6ce97k6g4h7V1OdlMxv) | [HEAT](https://open.spotify.com/album/0HxpHBOPOaL2fZfHUUZvLy) | 2:16 |
 | 68 | [share your problems](https://open.spotify.com/track/1KmSmtAu27oiJCK7okhMWt) | [Flourish](https://open.spotify.com/artist/5FyEVZanhJH5rwTLxKrmJ7), [Gareth Donkin](https://open.spotify.com/artist/05G52WX5mk1SgWBoMJDKbN) | [share your problems](https://open.spotify.com/album/6eCuPWrlArY5WKr5pdDJaS) | 3:10 |
 | 69 | [Pingers](https://open.spotify.com/track/4NnHBVMaaNLXJ9oZKGK08k) | [Eliza Rose](https://open.spotify.com/artist/4XC335ouK6pXyq4QiIb8bP), [CASISDEAD](https://open.spotify.com/artist/0n7CYdHaJm01NFXRhwbbKs) | [Pingers](https://open.spotify.com/album/48Gg8EbVBCsBpQAgfHl7ek) | 3:13 |
-| 70 | [Gotta Have It](https://open.spotify.com/track/3uRbDTbV1cux3narst5tIh) | [Faster Horses](https://open.spotify.com/artist/3LpHT7su9Y4DLfV6NCfZKZ), [Mass Medium](https://open.spotify.com/artist/4XpxlgcEnxaBDaAO7V1XvH) | [Gotta Have It](https://open.spotify.com/album/5gxDE36TyHAZ0Dv8V7SAqJ) | 3:03 |
+| 70 | [WARNING](https://open.spotify.com/track/5coJwd09YfDIbyQdr99dyN) | [FUZION](https://open.spotify.com/artist/6Onz7lRkfK9vCyZDEKoFmB), [MAMI](https://open.spotify.com/artist/0HbvIwq1mKjgFSVo6j5HSk) | [WARNING](https://open.spotify.com/album/3EQzXa98IJwsQGTqpZyhnO) | 2:18 |
 
-Snapshot ID: `AAAAAIrwaZvKoVwv0ZCPLKmDEa3VvBWY`
+Snapshot ID: `AAAAADV1DgDb4tfDRGBpdwQe++P2EDDV`

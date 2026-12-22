@@ -1,12 +1,12 @@
 {
   "description": "New indie from black artists driving the current. Cover: Love Spells",
-  "num_followers": 58385,
+  "num_followers": 58386,
   "original_name": "Indie Frequency",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKTm47kS7zksTsKyZvXGLRcgIeWr",
+  "snapshot_id": "AAAAAHaNqM6+DodoJAMvA/cjdClce8Y3",
   "tracks": [
     {
       "added_at": "2026-11-23 22:34:53",
@@ -371,22 +371,6 @@
     {
       "added_at": "2026-11-23 22:34:53",
       "album": {
-        "name": "Curse",
-        "url": "https://open.spotify.com/album/5zjmQnfdkjBMU0VIZCFisr"
-      },
-      "artists": [
-        {
-          "name": "Hannah Jadagu",
-          "url": "https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj"
-        }
-      ],
-      "duration_ms": 203946,
-      "name": "Curse",
-      "url": "https://open.spotify.com/track/7pQId23MVVM18bOPZ7v9qH"
-    },
-    {
-      "added_at": "2026-11-23 22:34:53",
-      "album": {
         "name": "Lovesweet",
         "url": "https://open.spotify.com/album/6N28jc2uCBf2mswIramLRa"
       },
@@ -399,6 +383,22 @@
       "duration_ms": 194149,
       "name": "cranberry",
       "url": "https://open.spotify.com/track/6NXm804iftHe3VKuKHSH4O"
+    },
+    {
+      "added_at": "2026-11-23 22:34:53",
+      "album": {
+        "name": "Curse",
+        "url": "https://open.spotify.com/album/5zjmQnfdkjBMU0VIZCFisr"
+      },
+      "artists": [
+        {
+          "name": "Hannah Jadagu",
+          "url": "https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj"
+        }
+      ],
+      "duration_ms": 203946,
+      "name": "Curse",
+      "url": "https://open.spotify.com/track/7pQId23MVVM18bOPZ7v9qH"
     },
     {
       "added_at": "2026-11-23 22:34:53",
@@ -483,22 +483,6 @@
     {
       "added_at": "2026-11-23 22:34:53",
       "album": {
-        "name": "kitchen",
-        "url": "https://open.spotify.com/album/6pLG9prpIghOVmrerREsbl"
-      },
-      "artists": [
-        {
-          "name": "camille blackman",
-          "url": "https://open.spotify.com/artist/5jswcyyCL6uoFlF9TaEtHc"
-        }
-      ],
-      "duration_ms": 190176,
-      "name": "kitchen",
-      "url": "https://open.spotify.com/track/0WF786uDPhd2bp1z0Vnhml"
-    },
-    {
-      "added_at": "2026-11-23 22:34:53",
-      "album": {
         "name": "Anyone In Love",
         "url": "https://open.spotify.com/album/2XWTgpZp4up1zFIIUApP3G"
       },
@@ -511,6 +495,22 @@
       "duration_ms": 186990,
       "name": "Anyone In Love",
       "url": "https://open.spotify.com/track/5fjaHwIsvJKxkhODCYY0EB"
+    },
+    {
+      "added_at": "2026-11-23 22:34:53",
+      "album": {
+        "name": "kitchen",
+        "url": "https://open.spotify.com/album/6pLG9prpIghOVmrerREsbl"
+      },
+      "artists": [
+        {
+          "name": "camille blackman",
+          "url": "https://open.spotify.com/artist/5jswcyyCL6uoFlF9TaEtHc"
+        }
+      ],
+      "duration_ms": 190176,
+      "name": "kitchen",
+      "url": "https://open.spotify.com/track/0WF786uDPhd2bp1z0Vnhml"
     },
     {
       "added_at": "2026-11-23 22:34:53",
@@ -655,22 +655,6 @@
     {
       "added_at": "2026-11-23 22:34:53",
       "album": {
-        "name": "Savior",
-        "url": "https://open.spotify.com/album/4sWbxFwZ7NQny0AnkmzkBW"
-      },
-      "artists": [
-        {
-          "name": "Foushe\u00e9",
-          "url": "https://open.spotify.com/artist/6trIghKwHRUyxwvm66HLHH"
-        }
-      ],
-      "duration_ms": 161529,
-      "name": "Savior",
-      "url": "https://open.spotify.com/track/5A6FYlGCZUl8G8twvSdUZP"
-    },
-    {
-      "added_at": "2026-11-23 22:34:53",
-      "album": {
         "name": "Sweetie",
         "url": "https://open.spotify.com/album/0vDhIEFfkP8uURlzIdBi36"
       },
@@ -687,6 +671,22 @@
     {
       "added_at": "2026-11-23 22:34:53",
       "album": {
+        "name": "Savior",
+        "url": "https://open.spotify.com/album/4sWbxFwZ7NQny0AnkmzkBW"
+      },
+      "artists": [
+        {
+          "name": "Foushe\u00e9",
+          "url": "https://open.spotify.com/artist/6trIghKwHRUyxwvm66HLHH"
+        }
+      ],
+      "duration_ms": 161529,
+      "name": "Savior",
+      "url": "https://open.spotify.com/track/5A6FYlGCZUl8G8twvSdUZP"
+    },
+    {
+      "added_at": "2026-11-23 22:34:53",
+      "album": {
         "name": "hey there [i have a compulsive complex]",
         "url": "https://open.spotify.com/album/4hJczqZb7VUIigRIp8utjA"
       },
@@ -699,6 +699,22 @@
       "duration_ms": 173570,
       "name": "hey there [i have a compulsive complex]",
       "url": "https://open.spotify.com/track/21z8SSZUf7OQ9h4Is0yAZS"
+    },
+    {
+      "added_at": "2026-11-23 22:34:53",
+      "album": {
+        "name": "Real Romantic",
+        "url": "https://open.spotify.com/album/4b0HlCAovUS1y9xqZlI1wm"
+      },
+      "artists": [
+        {
+          "name": "Zsela",
+          "url": "https://open.spotify.com/artist/7IYuY1VszmoEUu4o3tNgC6"
+        }
+      ],
+      "duration_ms": 205351,
+      "name": "Real Romantic",
+      "url": "https://open.spotify.com/track/1AGPMjKvvfkCl7Ins9088G"
     },
     {
       "added_at": "2026-11-23 22:34:53",
@@ -731,22 +747,6 @@
       "duration_ms": 122916,
       "name": "Fantasy",
       "url": "https://open.spotify.com/track/2HhoZOgFf80u5wqErSXBil"
-    },
-    {
-      "added_at": "2026-11-23 22:34:53",
-      "album": {
-        "name": "Real Romantic",
-        "url": "https://open.spotify.com/album/4b0HlCAovUS1y9xqZlI1wm"
-      },
-      "artists": [
-        {
-          "name": "Zsela",
-          "url": "https://open.spotify.com/artist/7IYuY1VszmoEUu4o3tNgC6"
-        }
-      ],
-      "duration_ms": 205351,
-      "name": "Real Romantic",
-      "url": "https://open.spotify.com/track/1AGPMjKvvfkCl7Ins9088G"
     },
     {
       "added_at": "2026-11-23 22:34:53",

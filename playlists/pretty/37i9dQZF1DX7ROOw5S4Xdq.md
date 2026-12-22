@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ROOw5S4Xdq.md) - [plain]
 
 > Ouça os últimos lançamentos da música Cristã\. Foto: Aline Barros
 
-[Spotify](https://open.spotify.com/user/spotify) - 387,478 likes - 50 songs - 4 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 387,498 likes - 50 songs - 4 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ROOw5S4Xdq.md) - [plain]
 | 49 | [Maranata](https://open.spotify.com/track/0Ri0t6Wd82xlTeT4zR99ZM) | [Guga Lima](https://open.spotify.com/artist/1ka6wX3NsVwVGw1AaHSus5) | [Maranata](https://open.spotify.com/album/48rlbeceVOcoolNaIGfpk9) | 5:24 |
 | 50 | [Só Espero em Deus](https://open.spotify.com/track/3lzJOJgvGycZl2nYCPvU3R) | [Denis Sant Ana](https://open.spotify.com/artist/6fxcVpsJBruOpRAsNv7DAq) | [Só Espero em Deus](https://open.spotify.com/album/18OaSfpX7JSLwgZFmoj3xA) | 3:59 |
 
-Snapshot ID: `AAAAAEEa4pC5ZQFk2jYbrlcngzpNZ9Y3`
+Snapshot ID: `AAAAAEh4C6vjiShDrAJLBo8sp7CaOFbl`

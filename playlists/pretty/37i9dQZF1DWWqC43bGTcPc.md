@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqC43bGTcPc.md) - [plain]
 
 > 最新最 HITO 的華語流行歌曲就在這！Cover: A\-Lin
 
-[Spotify](https://open.spotify.com/user/spotify) - 513,645 likes - 50 songs - 3 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 513,669 likes - 50 songs - 3 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqC43bGTcPc.md) - [plain]
 | 49 | [求放過](https://open.spotify.com/track/3t8xBJWtT4rsY5UXCdG5xB) | [Nine Chen](https://open.spotify.com/artist/4MMQmzYiUiuD8VwjrJu3v6) | [求放過](https://open.spotify.com/album/5CGYvdVrZSsgEXnVePjcxY) | 1:41 |
 | 50 | [微醺的愛 \- 影集《微醺大飯店1980s》插曲](https://open.spotify.com/track/6QoPFe7jvqMF2tTHBFNPsH) | [Joanna Wang](https://open.spotify.com/artist/1km0aro5NJuoX5dE0Mub5C) | [微醺的愛 \(影集《微醺大飯店1980s》插曲\)](https://open.spotify.com/album/56xhRnJNjl16fCxkCuSERi) | 3:04 |
 
-Snapshot ID: `AAAAAB9P7grREUb94lBZOATSNO/XtrFb`
+Snapshot ID: `AAAAALON21aH+rHhuUzXVDdsCH/Prkhe`

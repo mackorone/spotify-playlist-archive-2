@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayXJAAAAAADIc0UFQdwJqafuCxQjJiwW",
+  "snapshot_id": "aycagAAAAADSGTOXK17DL2K5m4BmTC+7",
   "tracks": [
     {
       "added_at": null,
@@ -64,13 +64,13 @@
           "url": "https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC"
         },
         {
-          "name": "Quavo",
-          "url": "https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5"
+          "name": "Offset",
+          "url": "https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW"
         }
       ],
-      "duration_ms": 96117,
-      "name": "I Just (feat. Quavo)",
-      "url": "https://open.spotify.com/track/5qIGM1uXfltFvP2uwL1QPo"
+      "duration_ms": 174616,
+      "name": "Growth (feat. Offset)",
+      "url": "https://open.spotify.com/track/5plS0rpfzabzQJWFqFBeT2"
     },
     {
       "added_at": null,
@@ -148,13 +148,13 @@
           "url": "https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC"
         },
         {
-          "name": "Offset",
-          "url": "https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW"
+          "name": "Quavo",
+          "url": "https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5"
         }
       ],
-      "duration_ms": 174616,
-      "name": "Growth (feat. Offset)",
-      "url": "https://open.spotify.com/track/5plS0rpfzabzQJWFqFBeT2"
+      "duration_ms": 96117,
+      "name": "I Just (feat. Quavo)",
+      "url": "https://open.spotify.com/track/5qIGM1uXfltFvP2uwL1QPo"
     },
     {
       "added_at": null,
@@ -416,13 +416,37 @@
           "url": "https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC"
         },
         {
-          "name": "Smoke Dawg",
-          "url": "https://open.spotify.com/artist/7k6kjJwn24BmBPoBpoepcd"
+          "name": "24hrs",
+          "url": "https://open.spotify.com/artist/4isewEHTP7Az2QheDdBQ6J"
         }
       ],
-      "duration_ms": 131870,
-      "name": "Hunnids (feat. Smoke Dawg)",
-      "url": "https://open.spotify.com/track/4FSIopNEfolIbDJuZ6FHh7"
+      "duration_ms": 156521,
+      "name": "Roller Coasters (feat. 24Hrs)",
+      "url": "https://open.spotify.com/track/6tRJg1RVmzcHRnLbANjyuc"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Banana Split (with YNW Melly feat. Lil Durk)",
+        "url": "https://open.spotify.com/album/3QWBKAttGO0ONYIcsDHBW4"
+      },
+      "artists": [
+        {
+          "name": "Murda Beatz",
+          "url": "https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC"
+        },
+        {
+          "name": "YNW Melly",
+          "url": "https://open.spotify.com/artist/1cNDP5yjU5vjeR8qMf4grg"
+        },
+        {
+          "name": "Lil Durk",
+          "url": "https://open.spotify.com/artist/3hcs9uc56yIGFCSy9leWe7"
+        }
+      ],
+      "duration_ms": 192968,
+      "name": "Banana Split (with YNW Melly feat. Lil Durk)",
+      "url": "https://open.spotify.com/track/57Lw4YmOvpighLOnwqiuKr"
     },
     {
       "added_at": null,
@@ -459,30 +483,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Banana Split (with YNW Melly feat. Lil Durk)",
-        "url": "https://open.spotify.com/album/3QWBKAttGO0ONYIcsDHBW4"
-      },
-      "artists": [
-        {
-          "name": "Murda Beatz",
-          "url": "https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC"
-        },
-        {
-          "name": "YNW Melly",
-          "url": "https://open.spotify.com/artist/1cNDP5yjU5vjeR8qMf4grg"
-        },
-        {
-          "name": "Lil Durk",
-          "url": "https://open.spotify.com/artist/3hcs9uc56yIGFCSy9leWe7"
-        }
-      ],
-      "duration_ms": 192968,
-      "name": "Banana Split (with YNW Melly feat. Lil Durk)",
-      "url": "https://open.spotify.com/track/57Lw4YmOvpighLOnwqiuKr"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Memory Lane 2",
         "url": "https://open.spotify.com/album/53UEhZvzn3wSJQlhZKY4Cd"
       },
@@ -512,13 +512,13 @@
           "url": "https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC"
         },
         {
-          "name": "24hrs",
-          "url": "https://open.spotify.com/artist/4isewEHTP7Az2QheDdBQ6J"
+          "name": "Jay Whiss",
+          "url": "https://open.spotify.com/artist/6VjhXIUhvRNYB3Oplrv03R"
         }
       ],
-      "duration_ms": 156521,
-      "name": "Roller Coasters (feat. 24Hrs)",
-      "url": "https://open.spotify.com/track/6tRJg1RVmzcHRnLbANjyuc"
+      "duration_ms": 160078,
+      "name": "Brown Money (feat. Jay Whiss)",
+      "url": "https://open.spotify.com/track/0R2ljeLXGliNVjU2ccM9sG"
     },
     {
       "added_at": null,

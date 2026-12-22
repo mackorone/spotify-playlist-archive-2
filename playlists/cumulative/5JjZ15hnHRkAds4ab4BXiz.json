@@ -2553,6 +2553,24 @@
     },
     {
       "album": {
+        "name": "Ginkgo",
+        "url": "https://open.spotify.com/album/1YO3Eb228rrhTC0gKgGxSW"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188417,
+      "name": "Chapel of Salt",
+      "url": "https://open.spotify.com/track/3j5KrZaaNOdHRydQ8w4Ck8"
+    },
+    {
+      "album": {
         "name": "A Journey to the Heart of Matter (Remastered 2022)",
         "url": "https://open.spotify.com/album/5SAaWiWlLmKeLtB7hGGPTU"
       },
@@ -4113,6 +4131,24 @@
     },
     {
       "album": {
+        "name": "Failed at Math(s)",
+        "url": "https://open.spotify.com/album/5ghU4gMU2Pznh7UHkkVbxu"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160263,
+      "name": "Failed at Math(s)",
+      "url": "https://open.spotify.com/track/5BDTOnL5fyPP6ZOtQeAna2"
+    },
+    {
+      "album": {
         "name": "The Bends",
         "url": "https://open.spotify.com/album/35UJLpClj5EDrhpNIi4DFg"
       },
@@ -4369,6 +4405,24 @@
     },
     {
       "album": {
+        "name": "Failed at Math(s)",
+        "url": "https://open.spotify.com/album/5ghU4gMU2Pznh7UHkkVbxu"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137052,
+      "name": "Find it (A Song)",
+      "url": "https://open.spotify.com/track/0jN9EKEeSJQf9dycUDHmFU"
+    },
+    {
+      "album": {
         "name": "Ocean Eyes",
         "url": "https://open.spotify.com/album/3vf65wfk1EEjVhy6BjENsS"
       },
@@ -4460,6 +4514,24 @@
       "duration_ms": 401727,
       "name": "Flexorcist",
       "url": "https://open.spotify.com/track/5pvE5kSCPnrUSzDIFXPuLV"
+    },
+    {
+      "album": {
+        "name": "Ginkgo",
+        "url": "https://open.spotify.com/album/1YO3Eb228rrhTC0gKgGxSW"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251034,
+      "name": "Florida",
+      "url": "https://open.spotify.com/track/74dDnzEw1fYcVgbYXmN4dG"
     },
     {
       "album": {
@@ -4841,6 +4913,24 @@
     },
     {
       "album": {
+        "name": "Ginkgo",
+        "url": "https://open.spotify.com/album/7jnqB6h2Ctvm2dpT91oyRR"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157394,
+      "name": "Ginkgo",
+      "url": "https://open.spotify.com/track/5Llgqw2pQm2JEdi67VuayP"
+    },
+    {
+      "album": {
         "name": "Hatful of Hollow",
         "url": "https://open.spotify.com/album/1j57Q5ntVi7crpibb0h4sv"
       },
@@ -5122,10 +5212,28 @@
       ],
       "date_added": "2026-05-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 67125,
       "name": "Gwen Everest",
       "url": "https://open.spotify.com/track/4KSRikZmMElVS5QzIkgeFj"
+    },
+    {
+      "album": {
+        "name": "Failed at Math(s)",
+        "url": "https://open.spotify.com/album/5ghU4gMU2Pznh7UHkkVbxu"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184765,
+      "name": "Gwen Everest",
+      "url": "https://open.spotify.com/track/37L6YJw4QwEEKnhrZmOHg2"
     },
     {
       "album": {
@@ -5696,6 +5804,24 @@
       "duration_ms": 149208,
       "name": "Homie",
       "url": "https://open.spotify.com/track/4VFW5JhRDRu8t1gHsM82rY"
+    },
+    {
+      "album": {
+        "name": "Ginkgo",
+        "url": "https://open.spotify.com/album/1YO3Eb228rrhTC0gKgGxSW"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194969,
+      "name": "Honeycomb",
+      "url": "https://open.spotify.com/track/1xa88NVLoFLcKTdmBEj1f2"
     },
     {
       "album": {
@@ -6625,6 +6751,24 @@
     },
     {
       "album": {
+        "name": "The Death Of",
+        "url": "https://open.spotify.com/album/6sticlYUeKb8XiXF1ixIny"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 338041,
+      "name": "Infinite Pieces",
+      "url": "https://open.spotify.com/track/458N8raMPLrDRUId0eZ1fv"
+    },
+    {
+      "album": {
         "name": "Infinity Repeating (2013 Demo) [feat. Julian Casablancas+The Voidz]",
         "url": "https://open.spotify.com/album/3YcIVKVDqiVvPobsotuhgx"
       },
@@ -6648,6 +6792,24 @@
       "duration_ms": 239213,
       "name": "Infinity Repeating (2013 Demo) [feat. Julian Casablancas+The Voidz]",
       "url": "https://open.spotify.com/track/6rMuHJjLnEQpBuc0TSkeFv"
+    },
+    {
+      "album": {
+        "name": "Ginkgo",
+        "url": "https://open.spotify.com/album/1YO3Eb228rrhTC0gKgGxSW"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164566,
+      "name": "Innocent",
+      "url": "https://open.spotify.com/track/1x8HbQYxRZOGccBDsCje5z"
     },
     {
       "album": {
@@ -7819,6 +7981,24 @@
     },
     {
       "album": {
+        "name": "Ginkgo",
+        "url": "https://open.spotify.com/album/1YO3Eb228rrhTC0gKgGxSW"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187661,
+      "name": "Lifestyle Trainers",
+      "url": "https://open.spotify.com/track/4XE1WNvCdNRCMZDNYeice2"
+    },
+    {
+      "album": {
         "name": "Silent Alarm",
         "url": "https://open.spotify.com/album/0urhQCsjpczjC8zbTMtd8t"
       },
@@ -7834,6 +8014,24 @@
       "duration_ms": 260973,
       "name": "Like Eating Glass",
       "url": "https://open.spotify.com/track/0K3Xm2MeSXKbvydIJfTpuN"
+    },
+    {
+      "album": {
+        "name": "Everybody Else Is Doing It, So Why Can't We? (Super Deluxe)",
+        "url": "https://open.spotify.com/album/11t5u8CpcC89l1zgqdqF5Z"
+      },
+      "artists": [
+        {
+          "name": "The Cranberries",
+          "url": "https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 274773,
+      "name": "Linger",
+      "url": "https://open.spotify.com/track/3he87w7hOpYfXistBZVPza"
     },
     {
       "album": {
@@ -8107,6 +8305,24 @@
     },
     {
       "album": {
+        "name": "OK Computer",
+        "url": "https://open.spotify.com/album/6dVIqQ8qmQ5GBnJ9shOYGE"
+      },
+      "artists": [
+        {
+          "name": "Radiohead",
+          "url": "https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258813,
+      "name": "Lucky",
+      "url": "https://open.spotify.com/track/14xj58ZexBaEaHARb11Cqs"
+    },
+    {
+      "album": {
         "name": "Phrazes For The Young",
         "url": "https://open.spotify.com/album/6IN7WBkcwRA1o87hVFaCa3"
       },
@@ -8122,6 +8338,24 @@
       "duration_ms": 342533,
       "name": "Ludlow St.",
       "url": "https://open.spotify.com/track/0kxQTfplg7tjX5aOCrGDns"
+    },
+    {
+      "album": {
+        "name": "Karma Police",
+        "url": "https://open.spotify.com/album/4jRXvY6sq0s4otFU4pAWoV"
+      },
+      "artists": [
+        {
+          "name": "Radiohead",
+          "url": "https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149026,
+      "name": "Lull",
+      "url": "https://open.spotify.com/track/4XfDY8Tkmvxai8NClY51Nc"
     },
     {
       "album": {
@@ -8161,6 +8395,24 @@
     },
     {
       "album": {
+        "name": "Machine Gun Drum",
+        "url": "https://open.spotify.com/album/3FUJ7ReamDN3zTiwK38dve"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182912,
+      "name": "Machine Gun Drum",
+      "url": "https://open.spotify.com/track/0UcOdOLIRPYuGi4kWPdckI"
+    },
+    {
+      "album": {
         "name": "Angles",
         "url": "https://open.spotify.com/album/6Jx4cGhWHewTcfKDJKguBQ"
       },
@@ -8176,6 +8428,24 @@
       "duration_ms": 209626,
       "name": "Machu Picchu",
       "url": "https://open.spotify.com/track/6mVD1SfTvlFAPVi7txFL5H"
+    },
+    {
+      "album": {
+        "name": "Ginkgo",
+        "url": "https://open.spotify.com/album/1YO3Eb228rrhTC0gKgGxSW"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238845,
+      "name": "Mac\u2019s Omelette",
+      "url": "https://open.spotify.com/track/76cublIM8MdirqrOPVaoET"
     },
     {
       "album": {
@@ -9285,6 +9555,24 @@
     },
     {
       "album": {
+        "name": "Weezer",
+        "url": "https://open.spotify.com/album/3hcrTu8zeynChXDOJt3lX2"
+      },
+      "artists": [
+        {
+          "name": "Weezer",
+          "url": "https://open.spotify.com/artist/3jOstUTkEu2JkjvRdBA5Gu"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185160,
+      "name": "No One Else",
+      "url": "https://open.spotify.com/track/5E5C1JqfyS8I1chhAfyqJI"
+    },
+    {
+      "album": {
         "name": "Last Dance",
         "url": "https://open.spotify.com/album/5aoKDISzBJuz6nNvL4p8Yk"
       },
@@ -9613,6 +9901,24 @@
     },
     {
       "album": {
+        "name": "The Nextwave Sessions",
+        "url": "https://open.spotify.com/album/7dN12PgmTyMSxiD9Rz1U11"
+      },
+      "artists": [
+        {
+          "name": "Bloc Party",
+          "url": "https://open.spotify.com/artist/3MM8mtgFzaEJsqbjZBSsHJ"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224576,
+      "name": "Obscene",
+      "url": "https://open.spotify.com/track/1MccI9SLpcIyHL5gLqK8mj"
+    },
+    {
+      "album": {
         "name": "Wishful Thinking (At Its Best)",
         "url": "https://open.spotify.com/album/3s8ye09tTmZjV0qbT9bloP"
       },
@@ -9883,6 +10189,24 @@
     },
     {
       "album": {
+        "name": "Remain in Light (Deluxe Version)",
+        "url": "https://open.spotify.com/album/3AQgdwMNCiN7awXch5fAaG"
+      },
+      "artists": [
+        {
+          "name": "Talking Heads",
+          "url": "https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259906,
+      "name": "Once in a Lifetime - 2005 Remaster",
+      "url": "https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k"
+    },
+    {
+      "album": {
         "name": "MM...FOOD",
         "url": "https://open.spotify.com/album/1UcS2nqUhxrZjrBZ3tHk2N"
       },
@@ -9898,6 +10222,28 @@
       "duration_ms": 258586,
       "name": "One Beer",
       "url": "https://open.spotify.com/track/4BnrGx9tWNF8aiXl1UhDBa"
+    },
+    {
+      "album": {
+        "name": "One Car Hits Another",
+        "url": "https://open.spotify.com/album/52M9CYJhNksfE3v5RTRxlL"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        },
+        {
+          "name": "Mei Semones",
+          "url": "https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189500,
+      "name": "One Car Hits Another",
+      "url": "https://open.spotify.com/track/2eCTdjEiWw5d1BH1GCvotP"
     },
     {
       "album": {
@@ -10639,6 +10985,24 @@
     },
     {
       "album": {
+        "name": "Failed at Math(s)",
+        "url": "https://open.spotify.com/album/5ghU4gMU2Pznh7UHkkVbxu"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222105,
+      "name": "Portraits",
+      "url": "https://open.spotify.com/track/6yrA30f88TPaiDmZ72hesc"
+    },
+    {
+      "album": {
         "name": "Silent Alarm",
         "url": "https://open.spotify.com/album/0urhQCsjpczjC8zbTMtd8t"
       },
@@ -11255,6 +11619,24 @@
     },
     {
       "album": {
+        "name": "Ginkgo",
+        "url": "https://open.spotify.com/album/1YO3Eb228rrhTC0gKgGxSW"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199349,
+      "name": "Rise and Fall",
+      "url": "https://open.spotify.com/track/0HgunSW4jUqKeHJAYldl5g"
+    },
+    {
+      "album": {
         "name": "Phrazes For The Young",
         "url": "https://open.spotify.com/album/6IN7WBkcwRA1o87hVFaCa3"
       },
@@ -11583,6 +11965,24 @@
     },
     {
       "album": {
+        "name": "Weezer",
+        "url": "https://open.spotify.com/album/3hcrTu8zeynChXDOJt3lX2"
+      },
+      "artists": [
+        {
+          "name": "Weezer",
+          "url": "https://open.spotify.com/artist/3jOstUTkEu2JkjvRdBA5Gu"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258853,
+      "name": "Say It Ain't So",
+      "url": "https://open.spotify.com/track/56MEbUIvvfEEkLIl51wxGD"
+    },
+    {
+      "album": {
         "name": "scars",
         "url": "https://open.spotify.com/album/3nVunTBVbJO5fiCP6YlhuB"
       },
@@ -11844,6 +12244,24 @@
       "duration_ms": 162240,
       "name": "Sheila Take a Bow - 2011 Remaster",
       "url": "https://open.spotify.com/track/6Te9dWPvMfjPAOFDQDVt0b"
+    },
+    {
+      "album": {
+        "name": "Ginkgo",
+        "url": "https://open.spotify.com/album/1YO3Eb228rrhTC0gKgGxSW"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133747,
+      "name": "Shelled and Cooked",
+      "url": "https://open.spotify.com/track/458TRC1ocFwGX5ZCWzbsYM"
     },
     {
       "album": {
@@ -12899,6 +13317,24 @@
     },
     {
       "album": {
+        "name": "Ginkgo",
+        "url": "https://open.spotify.com/album/1YO3Eb228rrhTC0gKgGxSW"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167063,
+      "name": "Subtitles",
+      "url": "https://open.spotify.com/track/4q5dpXmE3L3n9P7Dug4X6g"
+    },
+    {
+      "album": {
         "name": "The Smiths",
         "url": "https://open.spotify.com/album/6cI1XoZsOhkyrCwtuI70CN"
       },
@@ -13120,7 +13556,7 @@
       ],
       "date_added": "2024-04-04",
       "date_added_asterisk": false,
-      "date_removed": "2024-05-09",
+      "date_removed": null,
       "duration_ms": 186213,
       "name": "Surf Wax America",
       "url": "https://open.spotify.com/track/66lOK2cibjxleS7ASx6mPv"
@@ -15765,6 +16201,24 @@
     },
     {
       "album": {
+        "name": "Born To Die (Deluxe Version)",
+        "url": "https://open.spotify.com/album/2GGstjn2lepcltXd21I24t"
+      },
+      "artists": [
+        {
+          "name": "Lana Del Rey",
+          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281946,
+      "name": "Video Games",
+      "url": "https://open.spotify.com/track/33HucJaMg7OBQLqmaVx58p"
+    },
+    {
+      "album": {
         "name": "In Rainbows",
         "url": "https://open.spotify.com/album/5vkqYmiPBYLaalcmjujWxK"
       },
@@ -15780,6 +16234,24 @@
       "duration_ms": 279634,
       "name": "Videotape",
       "url": "https://open.spotify.com/track/4T1iiabe7G0UjWQJCY6NE2"
+    },
+    {
+      "album": {
+        "name": "Ginkgo",
+        "url": "https://open.spotify.com/album/1YO3Eb228rrhTC0gKgGxSW"
+      },
+      "artists": [
+        {
+          "name": "Panchiko",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135275,
+      "name": "Vinegar",
+      "url": "https://open.spotify.com/track/4N5WsTHpBHGL2IzMocvg7T"
     },
     {
       "album": {

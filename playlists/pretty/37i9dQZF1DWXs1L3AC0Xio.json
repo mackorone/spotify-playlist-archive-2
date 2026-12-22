@@ -1,12 +1,12 @@
 {
   "description": "lighters up.",
-  "num_followers": 828035,
+  "num_followers": 828079,
   "original_name": "Rock Ballads",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHi2OFzSQhwT0ffbmebdpjStT1zd",
+  "snapshot_id": "AAAAAJqzkx0pWm+zybzXdx3iAnBFOC4D",
   "tracks": [
     {
       "added_at": "2026-11-13 15:33:44",
@@ -955,22 +955,6 @@
     {
       "added_at": "2026-11-13 15:33:44",
       "album": {
-        "name": "Angels Cry",
-        "url": "https://open.spotify.com/album/0d2Els0A5zzfPMqY6TkqmS"
-      },
-      "artists": [
-        {
-          "name": "ANGRA",
-          "url": "https://open.spotify.com/artist/7IAXZaLTb6nkJr8RmVPn5y"
-        }
-      ],
-      "duration_ms": 279733,
-      "name": "Wuthering Heights",
-      "url": "https://open.spotify.com/track/14ILPmvz8SimpiISsCB58J"
-    },
-    {
-      "added_at": "2026-11-13 15:33:44",
-      "album": {
         "name": "Why Me? Why Not. (Deluxe Edition)",
         "url": "https://open.spotify.com/album/6iInyjotj1rYpx3vbX0MxX"
       },
@@ -983,6 +967,22 @@
       "duration_ms": 213677,
       "name": "Once",
       "url": "https://open.spotify.com/track/34fv3psKQOOwWZBRxoIF4I"
+    },
+    {
+      "added_at": "2026-11-13 15:33:44",
+      "album": {
+        "name": "Angels Cry",
+        "url": "https://open.spotify.com/album/0d2Els0A5zzfPMqY6TkqmS"
+      },
+      "artists": [
+        {
+          "name": "ANGRA",
+          "url": "https://open.spotify.com/artist/7IAXZaLTb6nkJr8RmVPn5y"
+        }
+      ],
+      "duration_ms": 279733,
+      "name": "Wuthering Heights",
+      "url": "https://open.spotify.com/track/14ILPmvz8SimpiISsCB58J"
     },
     {
       "added_at": "2026-11-13 15:33:44",
@@ -1211,18 +1211,22 @@
     {
       "added_at": "2026-11-13 15:33:44",
       "album": {
-        "name": "AfterLife",
-        "url": "https://open.spotify.com/album/2xO5zlCGNyap7Jx1ED3HgG"
+        "name": "I\u2019m a Mess (with YUNGBLUD)",
+        "url": "https://open.spotify.com/album/7kpLyQOiE4j9bNCZhKvWBr"
       },
       "artists": [
         {
-          "name": "Five Finger Death Punch",
-          "url": "https://open.spotify.com/artist/5t28BP42x2axFnqOOMg3CM"
+          "name": "Avril Lavigne",
+          "url": "https://open.spotify.com/artist/0p4nmQO2msCgU4IF37Wi3j"
+        },
+        {
+          "name": "YUNGBLUD",
+          "url": "https://open.spotify.com/artist/6Ad91Jof8Niiw0lGLLi3NW"
         }
       ],
-      "duration_ms": 209976,
-      "name": "Times Like These",
-      "url": "https://open.spotify.com/track/6bo13cPb5M0B6LhQEl0A3E"
+      "duration_ms": 187793,
+      "name": "I\u2019m a Mess (with YUNGBLUD)",
+      "url": "https://open.spotify.com/track/1yvArCvZLTHiawRdWKSAWj"
     }
   ],
   "unique_name": "Rock Ballads",

@@ -1,12 +1,12 @@
 {
   "description": "A ponerse a tono con los mejores cumbiones. Foto: Coraz\u00f3n Serrano, Maria Becerra",
-  "num_followers": 137619,
+  "num_followers": 137642,
   "original_name": "Cumbias de Oro",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANb4ZyG9MxzNihIuqWFKWJa2smJ5",
+  "snapshot_id": "AAAAAFsF700FXbOvdbwTj3IkGkY1By65",
   "tracks": [
     {
       "added_at": "2026-12-11 05:02:38",
@@ -599,6 +599,22 @@
     {
       "added_at": "2026-12-11 05:02:38",
       "album": {
+        "name": "Cumbia",
+        "url": "https://open.spotify.com/album/4pw5CUedCL8T3kDSTRTDeU"
+      },
+      "artists": [
+        {
+          "name": "Bareto",
+          "url": "https://open.spotify.com/artist/5piEbDj9Q4qiZvNO8Gktv7"
+        }
+      ],
+      "duration_ms": 300930,
+      "name": "Mujer Hilandera",
+      "url": "https://open.spotify.com/track/0JbR3UC5ZLQATxFrJXIkgu"
+    },
+    {
+      "added_at": "2026-12-11 05:02:38",
+      "album": {
         "name": "The World Meets Los Mirlos",
         "url": "https://open.spotify.com/album/0WDu5tUg69jIZRrIy9dsLx"
       },
@@ -615,22 +631,6 @@
       "duration_ms": 185051,
       "name": "De Jueves a Jueves",
       "url": "https://open.spotify.com/track/69eH4RW7DqhhOo1zhlGwRG"
-    },
-    {
-      "added_at": "2026-12-11 05:02:38",
-      "album": {
-        "name": "Cumbia",
-        "url": "https://open.spotify.com/album/4pw5CUedCL8T3kDSTRTDeU"
-      },
-      "artists": [
-        {
-          "name": "Bareto",
-          "url": "https://open.spotify.com/artist/5piEbDj9Q4qiZvNO8Gktv7"
-        }
-      ],
-      "duration_ms": 300930,
-      "name": "Mujer Hilandera",
-      "url": "https://open.spotify.com/track/0JbR3UC5ZLQATxFrJXIkgu"
     },
     {
       "added_at": "2026-12-11 05:02:38",

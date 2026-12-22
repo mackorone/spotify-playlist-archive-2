@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7XNgsy4UFju.md) - [plain]
 
 > The Best Indie Tracks of the Moment w/ Helena Deland
 
-[Spotify](https://open.spotify.com/user/spotify) - 161,243 likes - 100 songs - 5 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 161,242 likes - 100 songs - 5 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7XNgsy4UFju.md) - [plain]
 | 99 | [Chokehold](https://open.spotify.com/track/7jQxbk2thKFe0PzgjKLE2J) | [Natek](https://open.spotify.com/artist/7fkpO0QrLpyYAhCr7jKpSh) | [In search of ocean](https://open.spotify.com/album/6AUU4IBSYYS4Sx2TcY8tJd) | 3:45 |
 | 100 | [Making Time](https://open.spotify.com/track/2ugaCgUAfAzzIC7XyHJW9m) | [Nick Ward](https://open.spotify.com/artist/1JjlFdZ1LKxyQ8moqDOmS9) | [Making Time](https://open.spotify.com/album/79TB7PuEJjs4lMKR2b1Zwd) | 3:28 |
 
-Snapshot ID: `AAAAAJIvbzHXIlJMvtkMXdoEIiajMUcp`
+Snapshot ID: `AAAAAOhICg1N2kG7VWQiOLAcJgV4oYKf`

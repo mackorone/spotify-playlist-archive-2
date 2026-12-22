@@ -2,21 +2,21 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd3AhRYJnfcl.md) - [plain]
 
 ### [التوب](https://open.spotify.com/playlist/37i9dQZF1DXd3AhRYJnfcl)
 
-> أفضل الأغاني المصرية الآن من قلب مصر إلى العالم🔥🔝\. الغلاف: الماس
+> أفضل الأغاني المصرية الآن من قلب مصر إلى العالم🔥🔝\. الغلاف: بهاء سلطان
 
-[Spotify](https://open.spotify.com/user/spotify) - 483,055 likes - 50 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 483,216 likes - 50 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Sa3at](https://open.spotify.com/track/726AxmjvUXbflo5YUrxIsg) | [Almas](https://open.spotify.com/artist/3HctDes7HXVEnK9uuejru0) | [Sa3at](https://open.spotify.com/album/3eZV1k6PRIiWWwuhk0yTeK) | 4:06 |
-| 2 | [Merayt El Hob](https://open.spotify.com/track/5EpEEaHLB2vPYQzP1oSlfr) | [Tamer Ashour](https://open.spotify.com/artist/5rCq30EbJ3DfZPKybGZj8F) | [Merayt El Hob](https://open.spotify.com/album/1yMgg1hKgdEGV7J1Hyt4RN) | 4:03 |
-| 3 | [لو تعرف](https://open.spotify.com/track/77ZOB2eqNN47xcnNQ08Fws) | [Ramy Sabry](https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc) | [القمر](https://open.spotify.com/album/5RdwG4WQd1R7t6gABF6v2b) | 3:23 |
-| 4 | [EL BADLA WEL FOSTAN](https://open.spotify.com/track/2xYITR2JakEl8VxnQQ0Th8) | [abulhawa](https://open.spotify.com/artist/6tRlI9czT4r9FOqR2KknHQ) | [EL BADLA WEL FOSTAN](https://open.spotify.com/album/56r3tZ6lin6O7ngwBcO4hO) | 2:55 |
-| 5 | [El Alb Mat](https://open.spotify.com/track/7qOqrKgoWVntdBPJGF8Fxc) | [Houda](https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH) | [El Alb Mat](https://open.spotify.com/album/0ujtOcl7FVd8ATlgAQrHXW) | 3:48 |
-| 6 | [Mafeesh Shabahak](https://open.spotify.com/track/0L3I8dfHlrwvB6ECIROnaf) | [Hamza Namira](https://open.spotify.com/artist/2N72bJ8IYB4KZmKmxz5Xkk) | [Rohi Feeha](https://open.spotify.com/album/6TckgvZkNFBF3DzCXnKP3a) | 3:11 |
-| 7 | [El Hazz](https://open.spotify.com/track/2rc9bqGbOob4s0wcPUWK6b) | [Wegz](https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q) | [AQAREB \(Deluxe Edition\)](https://open.spotify.com/album/1cL9P0veCWYrehihlmOvF0) | 2:43 |
-| 8 | [Ma Tlaenash](https://open.spotify.com/track/4v45WEriBh2zHJKVj62syO) | [Elissa](https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR) | [Elissar](https://open.spotify.com/album/57L8zq0yxYJYgocJX7Y3kh) | 4:05 |
-| 9 | [Law Khayef](https://open.spotify.com/track/7gOtWJHThMDq7gLYTbMAOa) | [Haifa Wehbe](https://open.spotify.com/artist/05ai8foZsZwk0cni0IOuNj), [Al Nather](https://open.spotify.com/artist/5qvrUMJ8oO3BswrQO3w0hl) | [Law Khayef](https://open.spotify.com/album/5hMdszshrK5CGpYaDtMyhb) | 3:53 |
+| 1 | [ما تنسانيش](https://open.spotify.com/track/2eKAuHwIJDboVJC8iZ8p4f) | [Bahaa Sultan](https://open.spotify.com/artist/2KJgliIl1dMyeOMyCcnYv7) | [ما تنسانيش](https://open.spotify.com/album/6rpPjWk0UtzBRpgQLlBF2n) | 4:19 |
+| 2 | [Sa3at](https://open.spotify.com/track/726AxmjvUXbflo5YUrxIsg) | [Almas](https://open.spotify.com/artist/3HctDes7HXVEnK9uuejru0) | [Sa3at](https://open.spotify.com/album/3eZV1k6PRIiWWwuhk0yTeK) | 4:06 |
+| 3 | [EL BADLA WEL FOSTAN](https://open.spotify.com/track/2xYITR2JakEl8VxnQQ0Th8) | [abulhawa](https://open.spotify.com/artist/6tRlI9czT4r9FOqR2KknHQ) | [EL BADLA WEL FOSTAN](https://open.spotify.com/album/56r3tZ6lin6O7ngwBcO4hO) | 2:55 |
+| 4 | [Mafeesh Shabahak](https://open.spotify.com/track/0L3I8dfHlrwvB6ECIROnaf) | [Hamza Namira](https://open.spotify.com/artist/2N72bJ8IYB4KZmKmxz5Xkk) | [Rohi Feeha](https://open.spotify.com/album/6TckgvZkNFBF3DzCXnKP3a) | 3:11 |
+| 5 | [لو تعرف](https://open.spotify.com/track/77ZOB2eqNN47xcnNQ08Fws) | [Ramy Sabry](https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc) | [القمر](https://open.spotify.com/album/5RdwG4WQd1R7t6gABF6v2b) | 3:23 |
+| 6 | [Merayt El Hob](https://open.spotify.com/track/5EpEEaHLB2vPYQzP1oSlfr) | [Tamer Ashour](https://open.spotify.com/artist/5rCq30EbJ3DfZPKybGZj8F) | [Merayt El Hob](https://open.spotify.com/album/1yMgg1hKgdEGV7J1Hyt4RN) | 4:03 |
+| 7 | [El Alb Mat](https://open.spotify.com/track/7qOqrKgoWVntdBPJGF8Fxc) | [Houda](https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH) | [El Alb Mat](https://open.spotify.com/album/0ujtOcl7FVd8ATlgAQrHXW) | 3:48 |
+| 8 | [El Hazz](https://open.spotify.com/track/2rc9bqGbOob4s0wcPUWK6b) | [Wegz](https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q) | [AQAREB \(Deluxe Edition\)](https://open.spotify.com/album/1cL9P0veCWYrehihlmOvF0) | 2:43 |
+| 9 | [Ma Tlaenash](https://open.spotify.com/track/4v45WEriBh2zHJKVj62syO) | [Elissa](https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR) | [Elissar](https://open.spotify.com/album/57L8zq0yxYJYgocJX7Y3kh) | 4:05 |
 | 10 | [Ela Olele](https://open.spotify.com/track/1dbKnH4KAS7RTMUbaFkn8q) | [Mohamed Hamaki](https://open.spotify.com/artist/6bb9VI1PpPTEmdgcgjTppX) | [Ela Olele](https://open.spotify.com/album/2S1FPToDJoC0ewkTcxnflc) | 3:56 |
 | 11 | [Tayeh Fel Amaken](https://open.spotify.com/track/3DWEmKglQcWrxnABIUd36d) | [Nabil](https://open.spotify.com/artist/4Rl8onVZp4QFiYARW298WD) | [Tayeh Fel Amaken](https://open.spotify.com/album/3jagFWx4p0C3rav6lkHZ32) | 3:49 |
 | 12 | [Shoft Kalam](https://open.spotify.com/track/2HtFhMMHqwdobOT1DQC0Iu) | [Marwan Pablo](https://open.spotify.com/artist/56chSp36PsMhpQvUn1kdR3), [Lege\-Cy](https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9), [HatemBas](https://open.spotify.com/artist/5kapqwWcLC1LL2xjaxEwJU) | [Shoft Kalam](https://open.spotify.com/album/1swHEm5aUSHiK5tGm8ToHX) | 3:29 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd3AhRYJnfcl.md) - [plain]
 | 49 | [حبيبي وابن حبيبي \- من مسلسل كامل العدد ++](https://open.spotify.com/track/5OcVGQFVNvHt25O5ko22tF) | [Mahmoud El Esseily](https://open.spotify.com/artist/7MGFOSQK8O3im8YslR3DLB) | [حبيبي وابن حبيبي \(من مسلسل كامل العدد ++\)](https://open.spotify.com/album/67zii02wzTY1Zq4ExpGAUy) | 3:16 |
 | 50 | [لا أبالي](https://open.spotify.com/track/61GQ8j8SU63HhNGlGuLg8X) | [Mahmoud El Esseily](https://open.spotify.com/artist/7MGFOSQK8O3im8YslR3DLB), [Muslim](https://open.spotify.com/artist/2jOaCmspCCEhX27gTNSxnD) | [لا أبالي](https://open.spotify.com/album/5GXQ90huKrqo2SNjDpJcAz) | 2:54 |
 
-Snapshot ID: `AAAAAC0Hi50zJGuCet1NXWkmZ7sQs4Ba`
+Snapshot ID: `AAAAALsE3AUndkaSbTRchtDq3imRCmbg`

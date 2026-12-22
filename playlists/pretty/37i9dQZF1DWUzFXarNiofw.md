@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 
 ### [R&B Weekly](https://open.spotify.com/playlist/37i9dQZF1DWUzFXarNiofw)
 
-> The newest r&b drops, every week\. Cover: Ty Dolla $ign
+> The newest r&b drops, every week\. Cover: Ty Dolla $ign, Joyce Wrice and Keith Turner
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,120,937 likes - 250 songs - 13 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,120,922 likes - 250 songs - 13 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -61,7 +61,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 | 51 | [where it was \(things i’ve said\)](https://open.spotify.com/track/1jJumXg87HUfdbSR5EZU8u) | [Pino](https://open.spotify.com/artist/58DUKFTIbamsxqTHfoofpu) | [where it was \(things i’ve said\)](https://open.spotify.com/album/2h62ARe8q36OR04vEjaEwP) | 3:29 |
 | 52 | [Streets](https://open.spotify.com/track/0tstERDWBAEap6x1jxPxj8) | [Gabzy](https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62) | [Streets](https://open.spotify.com/album/16Mon1MOi3S0oHV0vY2sso) | 2:31 |
 | 53 | [Fat Ma \(Remix\)](https://open.spotify.com/track/5YuPeLFw6aOT7FTSrLvlRW) | [Qui](https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396), [Zae France](https://open.spotify.com/artist/7jun6jJ4LOAQfx5gSs6mJX) | [Fat Ma \(Remix\)](https://open.spotify.com/album/6irRWgF6CbiFI12hggJnzU) | 2:37 |
-| 54 | [You Do \- Radio Edit](https://open.spotify.com/track/41Eo0RlSRyLEEW53IpiAl9) | [Eric Benét](https://open.spotify.com/artist/1kjO72M26jZkv0aaGxJaov) | [You Do](https://open.spotify.com/album/5f9fTcAYH8M5yTDFq0eigw) | 3:49 |
+| 54 | [You Do \- Radio Edit](https://open.spotify.com/track/41Eo0RlSRyLEEW53IpiAl9) | [Eric Benét](https://open.spotify.com/artist/1kjO72M26jZkv0aaGxJaov) | [You Do](https://open.spotify.com/album/5f9fTcAYH8M5yTDFq0eigw) | 3:48 |
 | 55 | [ACCIDENTALLY](https://open.spotify.com/track/5WOsygRG52VuDzCaSGZV5e) | [Adanna Duru](https://open.spotify.com/artist/3Ov1o1t4WuiZfVcU7rXG90) | [ACCIDENTALLY](https://open.spotify.com/album/5RpKdsXAqTFQ0A5IffdGDU) | 2:04 |
 | 56 | [For Life](https://open.spotify.com/track/592W4aPrbdFz6ed7PxRKn4) | [Lizzie Berchie](https://open.spotify.com/artist/4ZdG27oG6K31RhN9XKHt7m) | [Tender Is The Fall](https://open.spotify.com/album/6IyBBhhhwu0jSJdywVofgc) | 3:07 |
 | 57 | [The Feeling](https://open.spotify.com/track/7nHAVAuIu4JsXuCZzEtq2B) | [Debbie](https://open.spotify.com/artist/36qFUmqGdV8FYYhXIDhc17) | [The Feeling](https://open.spotify.com/album/5pPVMYybLGpJIEsEKRTHlI) | 3:39 |
@@ -259,4 +259,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 | 249 | [Lately](https://open.spotify.com/track/6e08Yav3ncOR1K15J2vh6y) | [Full Crate](https://open.spotify.com/artist/0JeTRYMH7FoBiMcLXg1n8g), [Samoht](https://open.spotify.com/artist/25uXu4OnYB9IH9GI6OgxsK) | [Lately](https://open.spotify.com/album/52ZWpYHV5E01jofVuxyRs0) | 3:12 |
 | 250 | [Star \- Remix](https://open.spotify.com/track/0HNzOFkUksahKE5MBQplDG) | [Children of Zeus](https://open.spotify.com/artist/2UZjIISzcezFJLo0ngik2Z) | [Star \(Remix\)](https://open.spotify.com/album/2QTxYcicU7Sk3QOC2jZSAk) | 3:23 |
 
-Snapshot ID: `AAAAAFW/AXbljn1YUDlxC90Qt5zOV3X7`
+Snapshot ID: `AAAAAIr0gSqvuo8x0fwbpJ1zUHwmEez6`

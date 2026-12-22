@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9c7yCloFHHL.md) - [plain]
 
 > The newest in Ambient music and the sounds it explores beyond\. <br/>On the cover: Christopher Willits
 
-[Spotify](https://open.spotify.com/user/spotify) - 288,771 likes - 100 songs - 7 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 288,808 likes - 100 songs - 7 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9c7yCloFHHL.md) - [plain]
 | 99 | [Edge Conditions](https://open.spotify.com/track/3cw8y00NHortEi81W05LuY) | [Jeremiah Chiu](https://open.spotify.com/artist/1RpHbIW5eeEBs693nyrhSa), [Marquis Hill](https://open.spotify.com/artist/5QI54xb4Ovm8DwDkmmHbez), [Patrick Shiroishi](https://open.spotify.com/artist/2lHGXQLY8KwPpuxBRsINR2), [Resavoir](https://open.spotify.com/artist/4Sl3fpSDeo9cMb3ouKm0rV) | [Edge Conditions](https://open.spotify.com/album/40vbO3d4HIrO84F9ypWwdD) | 4:25 |
 | 100 | [今日が限りなく青いなら](https://open.spotify.com/track/3vcNFtEkNwRrHMbgxAUaiB) | [Exportion](https://open.spotify.com/artist/0brCtEXtI0eniWvODW8s2q) | [今日が限りなく青いなら](https://open.spotify.com/album/0WrzqqgyZgCq2GfOwyhjww) | 6:40 |
 
-Snapshot ID: `AAAAAB8BxUizqIjvSp7YIY4UNSNBrz9k`
+Snapshot ID: `AAAAAIIVrqLXHbUyv0XgWIY9iLGvilgj`

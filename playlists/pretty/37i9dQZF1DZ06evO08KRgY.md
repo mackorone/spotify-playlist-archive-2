@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 205,713 likes - 50 songs - 3 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 205,731 likes - 50 songs - 3 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,12 +40,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 30 | [Anyone Out There \- 2010 Remaster](https://open.spotify.com/track/51WQtx6CKwDZOHvUnU7R17) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 4:02 |
 | 31 | [My Own Way \- 2009 Remaster](https://open.spotify.com/track/3rbIgWZMXLqOdqpY7XuzVz) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 4:50 |
 | 32 | [Out Of My Mind](https://open.spotify.com/track/3tqzVARAmDQHVFBWgAI4jN) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Medazzaland](https://open.spotify.com/album/45nhj07rdso2hymy6daiJW) | 4:20 |
-| 33 | [Friends of Mine \- 2010 Remaster](https://open.spotify.com/track/0Mqmt2ZTBRwcwKHDqFR6lw) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 5:43 |
-| 34 | [The Seventh Stranger \- 2010 Remaster](https://open.spotify.com/track/5GAs1mmMCZKrGXxLuxOVUL) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 5:24 |
+| 33 | [The Seventh Stranger \- 2010 Remaster](https://open.spotify.com/track/5GAs1mmMCZKrGXxLuxOVUL) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 5:24 |
+| 34 | [Friends of Mine \- 2010 Remaster](https://open.spotify.com/track/0Mqmt2ZTBRwcwKHDqFR6lw) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 5:43 |
 | 35 | [Love Voodoo](https://open.spotify.com/track/3RI7hSJl6R0AJ1F2iYZqyB) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran](https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T) | 4:58 |
 | 36 | [GIVE IT ALL UP \(feat\. Tove Lo\)](https://open.spotify.com/track/413QqGPLAKATGfeFCpk1h5) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Tove Lo](https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK) | [FUTURE PAST](https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A) | 5:07 |
-| 37 | [Sound of Thunder \- 2010 Remaster](https://open.spotify.com/track/4tSaraTrAALgDPzdapeOcK) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 4:07 |
-| 38 | [All She Wants Is \- Single Mix; 2010 Remaster](https://open.spotify.com/track/32IulEFzo5otPbDLWTCvYh) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:28 |
+| 37 | [All She Wants Is \- Single Mix; 2010 Remaster](https://open.spotify.com/track/32IulEFzo5otPbDLWTCvYh) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:28 |
+| 38 | [Sound of Thunder \- 2010 Remaster](https://open.spotify.com/track/4tSaraTrAALgDPzdapeOcK) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 4:07 |
 | 39 | [American Science \- 2010 Remaster](https://open.spotify.com/track/2FSDvemGQBdZEJFlG4iSUg) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Notorious \(Deluxe Edition\)](https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC) | 4:43 |
 | 40 | [Perfect Day](https://open.spotify.com/track/0sRzDwpSHxPDhpB9yKlTaq) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 3:50 |
 | 41 | [Too Much Information](https://open.spotify.com/track/3DMO3orHyVwheG0Adbg8Ox) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran](https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T) | 4:55 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 49 | [Shadows on Your Side \- 2010 Remaster](https://open.spotify.com/track/6LcGils4AoSADB9HVmGTJs) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 4:03 |
 | 50 | [EVIL WOMAN](https://open.spotify.com/track/0o4Ae6GviyhijtaJzRGCQa) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [DANSE MACABRE: DE LUXE](https://open.spotify.com/album/0rddUhlCa9avclUuCD3GPA) | 3:50 |
 
-Snapshot ID: `ayXJAAAAAABHONUGTw+tEwzt05xS1qBy`
+Snapshot ID: `aycagAAAAAAAJwi1nrq21FIc0U0p42Dz`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWcE1aizqeXI.md) - [plain]
 
 > <a href="spotify:artist:0t9dGS12PMZmiJiZa9vpyk">DJ Sliink</a>'s favorite tracks\. Updated regularly\. Curated by DJ Sliink\. More track IDs <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 31,768 likes - 50 songs - 2 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 31,786 likes - 50 songs - 2 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWcE1aizqeXI.md) - [plain]
 | 49 | [Ghettotech General](https://open.spotify.com/track/4XovLlDkYy2w1T6ZziLCuD) | [JMT](https://open.spotify.com/artist/5cdkfjJpGUdalXd9LsQEu9) | [GHETTOTECH GENERAL: DOOMSDAY](https://open.spotify.com/album/574HjB7TNCcV5wTJP9CQny) | 2:25 |
 | 50 | [Electric Stew \(We Can Get Down\) \- DJ Scratch Remix](https://open.spotify.com/track/4y3CKFYGCdwijIQYb3TFey) | [DJ Scratch](https://open.spotify.com/artist/4vBBOm1tR7WToK4DZmDZAd), [Nathan Haines](https://open.spotify.com/artist/0nswuaAPTwnY9EBFPExHYy) | [The Pivot](https://open.spotify.com/album/5h5NoFGoDVNhaCh6qKB7W4) | 5:23 |
 
-Snapshot ID: `AAAAAOWA5aVB/xNSFzLfWWOf/SCSqCjq`
+Snapshot ID: `AAAAALhR/3fqP2TonS77j4Gjjaz4oBK7`

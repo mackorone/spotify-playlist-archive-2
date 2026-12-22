@@ -1,12 +1,12 @@
 {
   "description": "Today's Texas country featuring trending tracks and classic hits from Lonestar State icons and rising stars. Cover: Willie Nelson",
-  "num_followers": 292654,
+  "num_followers": 292651,
   "original_name": "Heart Of Texas",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABgRRxIK8ujWPOo/KCtxf1bYaoCE",
+  "snapshot_id": "AAAAAKLHV3QarM5+Pk1kmr0MMv+5p6dE",
   "tracks": [
     {
       "added_at": "2026-10-23 02:50:18",
@@ -1199,26 +1199,18 @@
     {
       "added_at": "2026-10-23 02:50:18",
       "album": {
-        "name": "In His Arms",
-        "url": "https://open.spotify.com/album/6scCDinSi95lzxNqEW6kpV"
+        "name": "Beer, Bait and Ammo",
+        "url": "https://open.spotify.com/album/7eM2NVyKYavESvxkNxrE8T"
       },
       "artists": [
         {
-          "name": "Jack Ingram",
-          "url": "https://open.spotify.com/artist/7HNEfHmDlFofG6YnMt8G7N"
-        },
-        {
-          "name": "Miranda Lambert",
-          "url": "https://open.spotify.com/artist/66lH4jAE7pqPlOlzUKbwA0"
-        },
-        {
-          "name": "Jon Randall",
-          "url": "https://open.spotify.com/artist/696mMRImtIkeOH1cZtwUgX"
+          "name": "Kevin Fowler",
+          "url": "https://open.spotify.com/artist/6NKQIkHTjxD5Ovj6znGV1n"
         }
       ],
-      "duration_ms": 150182,
-      "name": "In His Arms",
-      "url": "https://open.spotify.com/track/221KYcs5zXX4ew6f8mumse"
+      "duration_ms": 315924,
+      "name": "Beer, Bait and Ammo",
+      "url": "https://open.spotify.com/track/7irS1d9sepVtxIrGQKc0Vy"
     },
     {
       "added_at": "2026-10-23 02:50:18",
@@ -1239,18 +1231,26 @@
     {
       "added_at": "2026-10-23 02:50:18",
       "album": {
-        "name": "Beer, Bait and Ammo",
-        "url": "https://open.spotify.com/album/7eM2NVyKYavESvxkNxrE8T"
+        "name": "In His Arms",
+        "url": "https://open.spotify.com/album/6scCDinSi95lzxNqEW6kpV"
       },
       "artists": [
         {
-          "name": "Kevin Fowler",
-          "url": "https://open.spotify.com/artist/6NKQIkHTjxD5Ovj6znGV1n"
+          "name": "Jack Ingram",
+          "url": "https://open.spotify.com/artist/7HNEfHmDlFofG6YnMt8G7N"
+        },
+        {
+          "name": "Miranda Lambert",
+          "url": "https://open.spotify.com/artist/66lH4jAE7pqPlOlzUKbwA0"
+        },
+        {
+          "name": "Jon Randall",
+          "url": "https://open.spotify.com/artist/696mMRImtIkeOH1cZtwUgX"
         }
       ],
-      "duration_ms": 315924,
-      "name": "Beer, Bait and Ammo",
-      "url": "https://open.spotify.com/track/7irS1d9sepVtxIrGQKc0Vy"
+      "duration_ms": 150182,
+      "name": "In His Arms",
+      "url": "https://open.spotify.com/track/221KYcs5zXX4ew6f8mumse"
     },
     {
       "added_at": "2026-10-23 02:50:18",

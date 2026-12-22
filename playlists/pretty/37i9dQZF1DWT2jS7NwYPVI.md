@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2jS7NwYPVI.md) - [plain]
 
 > your cheat sheet for all that's on the rise in alt/rock\. Cover: Awning
 
-[Spotify](https://open.spotify.com/user/spotify) - 475,957 likes - 200 songs - 11 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 475,974 likes - 200 songs - 11 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2jS7NwYPVI.md) - [plain]
 | 199 | [Living Hell](https://open.spotify.com/track/48c7OG5qnI46q1GkspLrXv) | [The Paradox](https://open.spotify.com/artist/6GhcI55xfZf5vqmmNqYzxW) | [Proceed With Caution](https://open.spotify.com/album/468Onsk0BAN3KorH6PrBfR) | 2:33 |
 | 200 | [Backseat](https://open.spotify.com/track/31KsU3qjA8eQ5Kh9YQ9Cqt) | [breakkaway](https://open.spotify.com/artist/5z5HaEaQY18oRwCuIXf826) | [It all feels the same from afar](https://open.spotify.com/album/0Wj5EYtvHmqW0OC8gKtoVC) | 2:14 |
 
-Snapshot ID: `AAAAAHQvkMBA14TgtWnTNLHu+g12ASgc`
+Snapshot ID: `AAAAAMIzRmnisB374JsG8FSHVCS2wYBi`

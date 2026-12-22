@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdfI4CvtktqF.md) - [plain]
 
 > ฟังและดูเอ็มวีเพลงไทยฮิตที่นี่เลย ดูเอ็มวีได้สำหรับผู้ใช้งานแบบพรีเมี่ยม\. ศิลปิน: Bodyslam
 
-[Spotify](https://open.spotify.com/user/spotify) - 8,250 likes - 50 songs - 3 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 8,251 likes - 50 songs - 3 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdfI4CvtktqF.md) - [plain]
 | 49 | [ฝากไว้ให้ Kiss \(feat\. BLVCKHEART\)](https://open.spotify.com/track/4psph4gNDqUnGvBSq6UwwE) | [JayQ](https://open.spotify.com/artist/5SLXYrzObBv7IrLzo4I4S6), [BLVCKHEART](https://open.spotify.com/artist/3Ld1g6LjfR2ILDB6SD8aJV) | [ฝากไว้ให้ Kiss \(feat\. BLVCKHEART\)](https://open.spotify.com/album/47Ym1CxnLXUN40au3otFsv) | 2:00 |
 | 50 | [เผื่อวันไหนเธอจะกลับมา](https://open.spotify.com/track/43eS61ezviPc61XDu6tRYR) | [guncharlie](https://open.spotify.com/artist/1qveov8f3HXFhDIWtFO5tG) | [เผื่อวันไหนเธอจะกลับมา](https://open.spotify.com/album/3TssDAhHAEuj5IIoLjLJ5U) | 3:59 |
 
-Snapshot ID: `AAAAAAwYP4sTvQSdqfBLGWCKU2mqx/PD`
+Snapshot ID: `AAAAABuRW5vxuRxW+A6cXsdzPwN9ftul`

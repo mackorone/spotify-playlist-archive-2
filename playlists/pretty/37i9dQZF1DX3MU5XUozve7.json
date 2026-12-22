@@ -1,12 +1,12 @@
 {
   "description": "A mix of new and classic melodic punk songs.",
-  "num_followers": 1119278,
+  "num_followers": 1119311,
   "original_name": "Skatepark Punks",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOTyUQvb62e2/9dW4feE5rBBNFY0",
+  "snapshot_id": "AAAAAHzDxFNrjZb4oQYw2J2Kf34AYsKn",
   "tracks": [
     {
       "added_at": "2022-07-26 16:46:12",
@@ -1247,22 +1247,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "The Record",
-        "url": "https://open.spotify.com/album/5n0IOSvGqBJf92LorDWvRE"
-      },
-      "artists": [
-        {
-          "name": "Fear",
-          "url": "https://open.spotify.com/artist/0hPU1czS0JdstuT8VRtBPS"
-        }
-      ],
-      "duration_ms": 125040,
-      "name": "I Love Livin' in the City",
-      "url": "https://open.spotify.com/track/0qHt7KGw9LPm4Ms4qUZlSd"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "Street Dogs (Deluxe Edition)",
         "url": "https://open.spotify.com/album/5MTaJz4tetHALsZ86ghDbC"
       },
@@ -1275,6 +1259,22 @@
       "duration_ms": 154960,
       "name": "Punk Rock And Roll",
       "url": "https://open.spotify.com/track/2bwvIrD9qzR39vHHvYDasm"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "The Record",
+        "url": "https://open.spotify.com/album/5n0IOSvGqBJf92LorDWvRE"
+      },
+      "artists": [
+        {
+          "name": "Fear",
+          "url": "https://open.spotify.com/artist/0hPU1czS0JdstuT8VRtBPS"
+        }
+      ],
+      "duration_ms": 125040,
+      "name": "I Love Livin' in the City",
+      "url": "https://open.spotify.com/track/0qHt7KGw9LPm4Ms4qUZlSd"
     },
     {
       "added_at": "2022-07-26 16:46:12",
@@ -1327,22 +1327,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "State Of Discontent",
-        "url": "https://open.spotify.com/album/38d0nvXUkE55M9vozj9XSS"
-      },
-      "artists": [
-        {
-          "name": "The Unseen",
-          "url": "https://open.spotify.com/artist/6xEMoIJbN8zgmMpv6Nzt5Z"
-        }
-      ],
-      "duration_ms": 171375,
-      "name": "Scream Out",
-      "url": "https://open.spotify.com/track/78MLd7i4qcG2nknFGRdjjZ"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "hollywood sucks//",
         "url": "https://open.spotify.com/album/6EIefsY4fYzZZTGdrEEoH1"
       },
@@ -1359,6 +1343,22 @@
       "duration_ms": 153040,
       "name": "hollywood sucks//",
       "url": "https://open.spotify.com/track/1OGVFkHHzgupyil0N386Q5"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "State Of Discontent",
+        "url": "https://open.spotify.com/album/38d0nvXUkE55M9vozj9XSS"
+      },
+      "artists": [
+        {
+          "name": "The Unseen",
+          "url": "https://open.spotify.com/artist/6xEMoIJbN8zgmMpv6Nzt5Z"
+        }
+      ],
+      "duration_ms": 171375,
+      "name": "Scream Out",
+      "url": "https://open.spotify.com/track/78MLd7i4qcG2nknFGRdjjZ"
     },
     {
       "added_at": "2022-07-26 16:46:12",

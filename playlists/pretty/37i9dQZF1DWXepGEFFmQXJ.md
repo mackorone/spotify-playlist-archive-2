@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXepGEFFmQXJ.md) - [plain]
 
 > The cream of today's country crop\. Cover: Hudson Westbrook
 
-[Spotify](https://open.spotify.com/user/spotify) - 433,984 likes - 50 songs - 2 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 433,988 likes - 50 songs - 2 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXepGEFFmQXJ.md) - [plain]
 | 49 | [FGL \(Me & You\)](https://open.spotify.com/track/7B7lMt2P8jkwxmZZKhSjMf) | [Max Jackson](https://open.spotify.com/artist/6uxoiISyynknybWW6SQrTe) | [FGL \(Me & You\)](https://open.spotify.com/album/0GKGHkfcyWsmrwnSesbXqd) | 3:19 |
 | 50 | [EVERYTHING ALL WORKS OUT](https://open.spotify.com/track/177yVU3d0fwG3MoFOj1zUi) | [Hayley Jensen](https://open.spotify.com/artist/2pYmedjA9VyTosPNO3OaTi) | [EVERYTHING ALL WORKS OUT](https://open.spotify.com/album/6AOBDOHgsrJh3wElQ66a3s) | 2:59 |
 
-Snapshot ID: `AAAAAHO7UIZqZbzxo4RdzPWczDXDt23y`
+Snapshot ID: `AAAAAKy8QoLzev8R0IzGsO7V16QY8BEo`

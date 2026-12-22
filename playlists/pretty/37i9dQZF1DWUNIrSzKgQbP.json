@@ -1,12 +1,12 @@
 {
   "description": "Snowy days, cozy nights. ",
-  "num_followers": 1615884,
+  "num_followers": 1615735,
   "original_name": "Winter Acoustic",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAANn23zfQKsti4t79tYHZPx7Km/7",
+  "snapshot_id": "AAAAAPBLU1qEmrxoKbR3lZAZphbQR9YJ",
   "tracks": [
     {
       "added_at": "2026-12-17 21:58:03",
@@ -235,22 +235,6 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
-        "name": "Angel",
-        "url": "https://open.spotify.com/album/6mQC4efviywahzfwgLvye0"
-      },
-      "artists": [
-        {
-          "name": "Lizzy McAlpine",
-          "url": "https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS"
-        }
-      ],
-      "duration_ms": 224595,
-      "name": "The light in the painting",
-      "url": "https://open.spotify.com/track/5CNeLuqeU7GiY4OFhwiDBf"
-    },
-    {
-      "added_at": "2026-12-17 21:58:03",
-      "album": {
         "name": "Blue",
         "url": "https://open.spotify.com/album/1vz94WpXDVYIEGja8cjFNa"
       },
@@ -263,6 +247,22 @@
       "duration_ms": 245040,
       "name": "River",
       "url": "https://open.spotify.com/track/0DAmSYQW9kq9gQNDI002KP"
+    },
+    {
+      "added_at": "2026-12-17 21:58:03",
+      "album": {
+        "name": "Angel",
+        "url": "https://open.spotify.com/album/6mQC4efviywahzfwgLvye0"
+      },
+      "artists": [
+        {
+          "name": "Lizzy McAlpine",
+          "url": "https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS"
+        }
+      ],
+      "duration_ms": 224595,
+      "name": "The light in the painting",
+      "url": "https://open.spotify.com/track/5CNeLuqeU7GiY4OFhwiDBf"
     },
     {
       "added_at": "2026-12-17 21:58:03",
@@ -315,6 +315,22 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
+        "name": "Grip Your Fist, I'm Heaven Bound",
+        "url": "https://open.spotify.com/album/6kb777ggEqdZEN2J80USnD"
+      },
+      "artists": [
+        {
+          "name": "Racing Mount Pleasant",
+          "url": "https://open.spotify.com/artist/5zaSiNpGxS2lOvZTIZiOQX"
+        }
+      ],
+      "duration_ms": 342546,
+      "name": "Do You Think I'm Pretty",
+      "url": "https://open.spotify.com/track/4CbNiKt4MugG8a7eWnRID4"
+    },
+    {
+      "added_at": "2026-12-17 21:58:03",
+      "album": {
         "name": "The Hunger Games: Sunrise on the Reaping - The Album",
         "url": "https://open.spotify.com/album/1XVsmx5SwHTXEowtD5T22L"
       },
@@ -331,22 +347,6 @@
       "duration_ms": 187592,
       "name": "The Wheel",
       "url": "https://open.spotify.com/track/6aBeFc8vZxFDd1ZCPyfIX6"
-    },
-    {
-      "added_at": "2026-12-17 21:58:03",
-      "album": {
-        "name": "Grip Your Fist, I'm Heaven Bound",
-        "url": "https://open.spotify.com/album/6kb777ggEqdZEN2J80USnD"
-      },
-      "artists": [
-        {
-          "name": "Racing Mount Pleasant",
-          "url": "https://open.spotify.com/artist/5zaSiNpGxS2lOvZTIZiOQX"
-        }
-      ],
-      "duration_ms": 342546,
-      "name": "Do You Think I'm Pretty",
-      "url": "https://open.spotify.com/track/4CbNiKt4MugG8a7eWnRID4"
     },
     {
       "added_at": "2026-12-17 21:58:03",
@@ -479,22 +479,6 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
-        "name": "Songs for the Neighbors",
-        "url": "https://open.spotify.com/album/6drgGahgE4NaaS0Keermyj"
-      },
-      "artists": [
-        {
-          "name": "Hans Williams",
-          "url": "https://open.spotify.com/artist/3SEkDN2vusR7CIyehzfJaj"
-        }
-      ],
-      "duration_ms": 301722,
-      "name": "Marie\u2019s Moon",
-      "url": "https://open.spotify.com/track/4OwzXLDrnKABHXh7xPxGFS"
-    },
-    {
-      "added_at": "2026-12-17 21:58:03",
-      "album": {
         "name": "instrumentals",
         "url": "https://open.spotify.com/album/71q46YDkSq6uXS5WJy4WMk"
       },
@@ -507,6 +491,22 @@
       "duration_ms": 1272830,
       "name": "music for indigo",
       "url": "https://open.spotify.com/track/1OzuAHfmr8Vg3eVvEbAR0p"
+    },
+    {
+      "added_at": "2026-12-17 21:58:03",
+      "album": {
+        "name": "Songs for the Neighbors",
+        "url": "https://open.spotify.com/album/6drgGahgE4NaaS0Keermyj"
+      },
+      "artists": [
+        {
+          "name": "Hans Williams",
+          "url": "https://open.spotify.com/artist/3SEkDN2vusR7CIyehzfJaj"
+        }
+      ],
+      "duration_ms": 301722,
+      "name": "Marie\u2019s Moon",
+      "url": "https://open.spotify.com/track/4OwzXLDrnKABHXh7xPxGFS"
     },
     {
       "added_at": "2026-12-17 21:58:03",
@@ -611,18 +611,18 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
-        "name": "Follow The Light",
-        "url": "https://open.spotify.com/album/5VHfVW8PISNYyVG9Hb4G2Y"
+        "name": "Jessica Pratt",
+        "url": "https://open.spotify.com/album/0iO91QmtRa5h2wRZ0CNAzS"
       },
       "artists": [
         {
-          "name": "June McDoom",
-          "url": "https://open.spotify.com/artist/01dkMVgxs4d9pNMIOgyXVV"
+          "name": "Jessica Pratt",
+          "url": "https://open.spotify.com/artist/5KTykbPcDB4GYS49jcHbWh"
         }
       ],
-      "duration_ms": 179106,
-      "name": "Human Angel",
-      "url": "https://open.spotify.com/track/61zz94XBPkkIpKTH29QsmO"
+      "duration_ms": 250880,
+      "name": "Bushel Hyde",
+      "url": "https://open.spotify.com/track/5JlTE3LEsYAXzEIwShI7CI"
     },
     {
       "added_at": "2026-12-17 21:58:03",
@@ -643,18 +643,18 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
-        "name": "Jessica Pratt",
-        "url": "https://open.spotify.com/album/0iO91QmtRa5h2wRZ0CNAzS"
+        "name": "Follow The Light",
+        "url": "https://open.spotify.com/album/5VHfVW8PISNYyVG9Hb4G2Y"
       },
       "artists": [
         {
-          "name": "Jessica Pratt",
-          "url": "https://open.spotify.com/artist/5KTykbPcDB4GYS49jcHbWh"
+          "name": "June McDoom",
+          "url": "https://open.spotify.com/artist/01dkMVgxs4d9pNMIOgyXVV"
         }
       ],
-      "duration_ms": 250880,
-      "name": "Bushel Hyde",
-      "url": "https://open.spotify.com/track/5JlTE3LEsYAXzEIwShI7CI"
+      "duration_ms": 179106,
+      "name": "Human Angel",
+      "url": "https://open.spotify.com/track/61zz94XBPkkIpKTH29QsmO"
     },
     {
       "added_at": "2026-12-17 21:58:03",
@@ -847,22 +847,6 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
-        "name": "Martha Sways (Spotify Singles)",
-        "url": "https://open.spotify.com/album/3Gb20a0lgpweeO3k98i2vg"
-      },
-      "artists": [
-        {
-          "name": "Hudson Freeman",
-          "url": "https://open.spotify.com/artist/6k3W2iGuRZrhUnfVZOMQo8"
-        }
-      ],
-      "duration_ms": 296192,
-      "name": "Martha Sways - Spotify Singles",
-      "url": "https://open.spotify.com/track/0o96BRVCx7wR4NtUHsvbCN"
-    },
-    {
-      "added_at": "2026-12-17 21:58:03",
-      "album": {
         "name": "Soon",
         "url": "https://open.spotify.com/album/1W36Jjr72SQIm10A30s6PO"
       },
@@ -875,6 +859,22 @@
       "duration_ms": 98813,
       "name": "Come Home",
       "url": "https://open.spotify.com/track/6YaSusV0ZmlA3Dn8TFbOPS"
+    },
+    {
+      "added_at": "2026-12-17 21:58:03",
+      "album": {
+        "name": "Martha Sways (Spotify Singles)",
+        "url": "https://open.spotify.com/album/3Gb20a0lgpweeO3k98i2vg"
+      },
+      "artists": [
+        {
+          "name": "Hudson Freeman",
+          "url": "https://open.spotify.com/artist/6k3W2iGuRZrhUnfVZOMQo8"
+        }
+      ],
+      "duration_ms": 296192,
+      "name": "Martha Sways - Spotify Singles",
+      "url": "https://open.spotify.com/track/0o96BRVCx7wR4NtUHsvbCN"
     },
     {
       "added_at": "2026-12-17 21:58:03",
@@ -991,22 +991,6 @@
     {
       "added_at": "2026-12-17 21:58:03",
       "album": {
-        "name": "In Bloom",
-        "url": "https://open.spotify.com/album/1RQPYudY9t7nbM6P1dg5kd"
-      },
-      "artists": [
-        {
-          "name": "Andrea Bejar",
-          "url": "https://open.spotify.com/artist/5l3g6Xp8KQE4prw9hk6rQ8"
-        }
-      ],
-      "duration_ms": 207676,
-      "name": "Petrichor",
-      "url": "https://open.spotify.com/track/48e8AZCwMYcQ50VS5IdwaQ"
-    },
-    {
-      "added_at": "2026-12-17 21:58:03",
-      "album": {
         "name": "George",
         "url": "https://open.spotify.com/album/7Gu7iOp9SqzKlQBMFTh0ca"
       },
@@ -1019,6 +1003,22 @@
       "duration_ms": 176200,
       "name": "Nostalgia Act",
       "url": "https://open.spotify.com/track/5WPMjCQevB5k2Yq5sZUCwE"
+    },
+    {
+      "added_at": "2026-12-17 21:58:03",
+      "album": {
+        "name": "In Bloom",
+        "url": "https://open.spotify.com/album/1RQPYudY9t7nbM6P1dg5kd"
+      },
+      "artists": [
+        {
+          "name": "Andrea Bejar",
+          "url": "https://open.spotify.com/artist/5l3g6Xp8KQE4prw9hk6rQ8"
+        }
+      ],
+      "duration_ms": 207676,
+      "name": "Petrichor",
+      "url": "https://open.spotify.com/track/48e8AZCwMYcQ50VS5IdwaQ"
     },
     {
       "added_at": "2026-12-17 21:58:03",

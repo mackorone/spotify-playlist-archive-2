@@ -6,8 +6,168 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHjGlEhH/eFKHbsI38bZokJUgYhR",
+  "snapshot_id": "AAAAAJHCfCFxE9q5GjCXF9a1UOGxeUxp",
   "tracks": [
+    {
+      "added_at": "2026-12-21 11:33:05",
+      "album": {
+        "name": "Querido P\u00eccaro",
+        "url": "https://open.spotify.com/album/6ARmhjqBizRxdXqVWgVgQZ"
+      },
+      "artists": [
+        {
+          "name": "Querido P\u00eccaro",
+          "url": "https://open.spotify.com/show/6ARmhjqBizRxdXqVWgVgQZ"
+        }
+      ],
+      "duration_ms": 1712611,
+      "name": "El poder de Fleabag, La bola negra y leer las im\u00e1genes con Pepa Blanes | QP 2X09",
+      "url": "https://open.spotify.com/episode/0IsekvQJ6g13qUDVi844rm"
+    },
+    {
+      "added_at": "2026-12-21 11:33:05",
+      "album": {
+        "name": "Ahora me entero",
+        "url": "https://open.spotify.com/album/1KOIc2AOrYJMsYn56kWiZg"
+      },
+      "artists": [
+        {
+          "name": "Ahora me entero",
+          "url": "https://open.spotify.com/show/1KOIc2AOrYJMsYn56kWiZg"
+        }
+      ],
+      "duration_ms": 5807125,
+      "name": "Nac\u00ed en la SECTA de las Doce Tribus: 19 a\u00f1os atrapado y aislado del mundo",
+      "url": "https://open.spotify.com/episode/07aSJ9ed3oGR2oMufxpGPF"
+    },
+    {
+      "added_at": "2026-12-21 11:33:05",
+      "album": {
+        "name": "Terapia de Parejas",
+        "url": "https://open.spotify.com/album/6V7gzGJwYsHg4uJOCPM7C1"
+      },
+      "artists": [
+        {
+          "name": "Terapia de Parejas",
+          "url": "https://open.spotify.com/show/6V7gzGJwYsHg4uJOCPM7C1"
+        }
+      ],
+      "duration_ms": 6285130,
+      "name": "Terapia de Parejas - 914 - Historias de SUEGRAS T\u00d3XICAS",
+      "url": "https://open.spotify.com/episode/6is1YRNzpds0npDZeYtK7H"
+    },
+    {
+      "added_at": "2026-12-21 11:33:05",
+      "album": {
+        "name": "Chronically Online",
+        "url": "https://open.spotify.com/album/6YJ5u4yr0YLStYDWRMSZHB"
+      },
+      "artists": [
+        {
+          "name": "Chronically Online",
+          "url": "https://open.spotify.com/show/6YJ5u4yr0YLStYDWRMSZHB"
+        }
+      ],
+      "duration_ms": 2849575,
+      "name": " El DIVORCIO que paraliz\u00f3 internet: KIM KARDASHIAN y KANYE WEST \u2013 01x28 Chronically Online",
+      "url": "https://open.spotify.com/episode/3avejMyObEMohXfzjPluKM"
+    },
+    {
+      "added_at": "2026-12-21 11:33:05",
+      "album": {
+        "name": "Pareja in Crime",
+        "url": "https://open.spotify.com/album/5kZoxoTKOrVIB5oM5Wgp9w"
+      },
+      "artists": [
+        {
+          "name": "Pareja in Crime",
+          "url": "https://open.spotify.com/show/5kZoxoTKOrVIB5oM5Wgp9w"
+        }
+      ],
+      "duration_ms": 2357824,
+      "name": "Caso 53 - Sheila Barrero: Una bufanda sin due\u00f1o (Asturias, 2004)",
+      "url": "https://open.spotify.com/episode/7wcbGHDqERmGCFpTJQ9gSi"
+    },
+    {
+      "added_at": "2026-12-21 11:33:05",
+      "album": {
+        "name": "Querido P\u00eccaro",
+        "url": "https://open.spotify.com/album/6ARmhjqBizRxdXqVWgVgQZ"
+      },
+      "artists": [
+        {
+          "name": "Querido P\u00eccaro",
+          "url": "https://open.spotify.com/show/6ARmhjqBizRxdXqVWgVgQZ"
+        }
+      ],
+      "duration_ms": 1840297,
+      "name": "La vida adulta, tener un pasado en internet y falsos escenarios con La Prados | QP 2X10",
+      "url": "https://open.spotify.com/episode/2Wqld9EFhmeIJtATEYA6wK"
+    },
+    {
+      "added_at": "2026-12-21 11:33:05",
+      "album": {
+        "name": "Ahora me entero",
+        "url": "https://open.spotify.com/album/1KOIc2AOrYJMsYn56kWiZg"
+      },
+      "artists": [
+        {
+          "name": "Ahora me entero",
+          "url": "https://open.spotify.com/show/1KOIc2AOrYJMsYn56kWiZg"
+        }
+      ],
+      "duration_ms": 4542720,
+      "name": "Fui subdirectora del OPUS DEI: as\u00ed captan y controlan por dentro",
+      "url": "https://open.spotify.com/episode/2P1hJDllqO5NT8EJo0Bxgi"
+    },
+    {
+      "added_at": "2026-12-21 11:33:05",
+      "album": {
+        "name": "Terapia de Parejas",
+        "url": "https://open.spotify.com/album/6V7gzGJwYsHg4uJOCPM7C1"
+      },
+      "artists": [
+        {
+          "name": "Terapia de Parejas",
+          "url": "https://open.spotify.com/show/6V7gzGJwYsHg4uJOCPM7C1"
+        }
+      ],
+      "duration_ms": 7415291,
+      "name": "Terapia de Parejas - 915 - Historias LOCAS de familias NORMALES",
+      "url": "https://open.spotify.com/episode/3RPKGqXfWOYeJmkEoUbYn8"
+    },
+    {
+      "added_at": "2026-12-21 11:33:05",
+      "album": {
+        "name": "Chronically Online",
+        "url": "https://open.spotify.com/album/6YJ5u4yr0YLStYDWRMSZHB"
+      },
+      "artists": [
+        {
+          "name": "Chronically Online",
+          "url": "https://open.spotify.com/show/6YJ5u4yr0YLStYDWRMSZHB"
+        }
+      ],
+      "duration_ms": 3353100,
+      "name": "\u00bfC\u00f3mo convirti\u00f3 TAYLOR SWIFT SU PEOR momento en su MAYOR \u00c9XITO? \u2013 01x27 Chronically Online",
+      "url": "https://open.spotify.com/episode/3pZPzELUDPsrFeDZd3nM2m"
+    },
+    {
+      "added_at": "2026-12-21 11:33:05",
+      "album": {
+        "name": "Pareja in Crime",
+        "url": "https://open.spotify.com/album/5kZoxoTKOrVIB5oM5Wgp9w"
+      },
+      "artists": [
+        {
+          "name": "Pareja in Crime",
+          "url": "https://open.spotify.com/show/5kZoxoTKOrVIB5oM5Wgp9w"
+        }
+      ],
+      "duration_ms": 3165802,
+      "name": "Caso 52 - El Caso JonBen\u00e9t Ramsey: El misterio de los $118.000 (Boulder, 1996)",
+      "url": "https://open.spotify.com/episode/7DK9kpGiH8UTb9mrjGaxPF"
+    },
     {
       "added_at": "2026-11-23 08:51:45",
       "album": {

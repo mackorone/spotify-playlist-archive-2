@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4JAvHpjipBk.md) - [plain]
 
 > New music from Ty Dolla $ign, Carrie Okay, Jeezy, Uncle Waffles and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,662,195 likes - 100 songs - 5 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,661,806 likes - 100 songs - 5 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4JAvHpjipBk.md) - [plain]
 | 99 | [不無非](https://open.spotify.com/track/1GpPvnWbKUWAGxrNaJ3kDs) | [Faye Wong](https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp) | [是名王菲](https://open.spotify.com/album/6Kn6EW0c75Og1hkaN86Mxy) | 4:01 |
 | 100 | [Take Me Back \(My Night of Glory\)](https://open.spotify.com/track/4BSnEZmhXs5msUblKwM8sN) | [Randy Newman](https://open.spotify.com/artist/3HQyFCFFfJO3KKBlUfZsyW) | [Take Me Back \(My Night of Glory\)](https://open.spotify.com/album/794a7IV9PmJrMklX0gBWeL) | 2:40 |
 
-Snapshot ID: `AAAAAGiDlFqXwBZA9JaZs9gaKGxZCJrA`
+Snapshot ID: `AAAAAHwEF1Lnu6catKNqEfiysBqLhccb`

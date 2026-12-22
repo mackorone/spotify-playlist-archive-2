@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0z1epx5KTtS.md) - [plain]
 
 > The best of Coupé Décalé and Biama from the continent to Paris\. Photo : Agato
 
-[Spotify](https://open.spotify.com/user/spotify) - 145,032 likes - 40 songs - 2 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 145,089 likes - 40 songs - 2 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0z1epx5KTtS.md) - [plain]
 | 39 | [David Fofana](https://open.spotify.com/track/1sYgGGP9aOTpoWjZOJAeyC) | [Debordo Leekunfa](https://open.spotify.com/artist/5FifERNGZjGW4axWwm0Q8f) | [David Fofana](https://open.spotify.com/album/4hICyNZfHx1LgA1QmRbdsp) | 3:17 |
 | 40 | [OMPUP](https://open.spotify.com/track/4hpJebPFK6wogLTC4MzJQT) | [Shado Chris](https://open.spotify.com/artist/1Cy58GZRk3TYmX0pb6pExg), [Didi B](https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4) | [OMPUP](https://open.spotify.com/album/7tEDFdqTJTVI1fZi9x54rM) | 3:25 |
 
-Snapshot ID: `AAAAAGWChLQylGPgFIYTrgtBzjVlTehb`
+Snapshot ID: `AAAAAPNSKFIiQ6VAtCFD09FmvS7dprg1`

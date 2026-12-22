@@ -2,9 +2,9 @@
 
 ### [The Rock List](https://open.spotify.com/playlist/37i9dQZF1DX4DZAVUAwHMT)
 
-> The UK's biggest rock playlist\. Cover: Carrie Okay
+> The UK's biggest rock playlist\. Cover: Gallows
 
-1,655 songs - 3 day 21 hr 41 min
+1,656 songs - 3 day 21 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -276,6 +276,7 @@
 | [Chain Reactions](https://open.spotify.com/track/4UejYXB2uDM2Aw6bZUG6IM) | [Dream State](https://open.spotify.com/artist/3PPxT6AXgPvvajfvP1LQtw) | [Untethered](https://open.spotify.com/album/5w7LosrCdnBUoQJnCavlY3) | 3:51 | 2023-02-03 | 2023-04-21 |
 | [Champagne Taste](https://open.spotify.com/track/7gR5CpDbUBfOs75WDcGZof) | [Sunflower Bean](https://open.spotify.com/artist/1xVcjJ5YsYOClO2Unt3Rm8) | [Champagne Taste](https://open.spotify.com/album/1vhvjKCn21JSqJnh03lFf2) | 3:12 | 2025-01-31 | 2025-03-14 |
 | [Change](https://open.spotify.com/track/4jAKnQfdSCC0CILVGtr1nC) | [bby](https://open.spotify.com/artist/04PoYcw0Zcevr7MQC0kzUM) | [Change](https://open.spotify.com/album/4NkwHEXLQ1eTEo0NY9r6hy) | 5:25 | 2026-07-16 | 2026-07-31 |
+| [CHAOS](https://open.spotify.com/track/4RSVuWQOWSvi2NDnFBExYg) | [Gallows](https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu) | [CHAOS & ROT](https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs) | 3:11 | 2026-12-21 |  |
 | [Cheers](https://open.spotify.com/track/2bPm2KgdHwttB2ZRdL0jdZ) | [Skunk Anansie](https://open.spotify.com/artist/5HlXA01kcjssYDT7EoqUJF) | [Cheers](https://open.spotify.com/album/34r9RSSfxVG5pDXbfcuE8u) | 3:26 | 2025-02-28 | 2025-05-16 |
 | [Cherophobe](https://open.spotify.com/track/5N2s4ZcU9sAuEHlnOMGzny) | [The Royston Club](https://open.spotify.com/artist/5N5jf98OOEf3uAIJpi1deD) | [Cherophobe](https://open.spotify.com/album/628bjj2XYcW0GISs7ei2fC) | 4:16 | 2023-04-13 | 2023-06-02 |
 | [Cherry](https://open.spotify.com/track/6arjfkXcKsLhvEtb9gKLc1) | [King Princess](https://open.spotify.com/artist/6beUvFUlKliUYJdLOXNj9C) | [Cherry](https://open.spotify.com/album/0Lav96JqaZmqMCbryXUPgE) | 2:08 | 2025-10-16 | 2026-04-14 |
@@ -581,7 +582,7 @@
 | [Goldmine](https://open.spotify.com/track/7JpyHk0znA1e34QCpjIoB4) | [chokecherry](https://open.spotify.com/artist/6FO0bkcJ4D8MJ1REvBRhNT) | [Goldmine](https://open.spotify.com/album/2pl1uOqfOXcw4tWAYq3klH) | 3:34 | 2025-07-17 | 2025-10-03 |
 | [Gone](https://open.spotify.com/track/22ojMFNGAc4oBfA6272edB) | [Pillow Queens](https://open.spotify.com/artist/7BDvurihyagH0uSPNDJX7d) | [Gone](https://open.spotify.com/album/0ETC5QumiirwSYNqwXFvey) | 3:06 | 2024-01-26 | 2024-03-22 |
 | [Gone West](https://open.spotify.com/track/6wO0FMzk3BWBBJKSJYFHFf) | [Sam Akpro](https://open.spotify.com/artist/0gs6n0OYGwA7j4L4HHqKV2) | [Evenfall](https://open.spotify.com/album/69uVEeoptmNxZJnPUdAeKb) | 2:58 | 2025-03-28 | 2025-07-18 |
-| [Good Dream \(White Horse\)](https://open.spotify.com/track/48wlrTZ5TSvTnp6hV9y5UG) | [Peter McPoland](https://open.spotify.com/artist/23E65IfLBGQv0FBrMwCcG2) | [Good Dream \(White Horse\)](https://open.spotify.com/album/2CvKnPhfwWXz8FQ2nWdN3F) | 4:19 | 2026-11-27 |  |
+| [Good Dream \(White Horse\)](https://open.spotify.com/track/48wlrTZ5TSvTnp6hV9y5UG) | [Peter McPoland](https://open.spotify.com/artist/23E65IfLBGQv0FBrMwCcG2) | [Good Dream \(White Horse\)](https://open.spotify.com/album/2CvKnPhfwWXz8FQ2nWdN3F) | 4:19 | 2026-11-27 | 2026-12-22 |
 | [GOOD ENEMY](https://open.spotify.com/track/1dkVl41242u0eGODPvjd0l) | [PVRIS](https://open.spotify.com/artist/6oFs3qk4VepIVFdoD4jmsy) | [GOOD ENEMY](https://open.spotify.com/album/3A5aAGLhHkQZFJsk4FsvAg) | 2:10 | 2023-03-30 | 2023-07-28 |
 | [Good Fortune](https://open.spotify.com/track/1wlzx2qdBH3SESjGCmScVE) | [Citizen](https://open.spotify.com/artist/0znuUIjvP0LXEslfaq0Nor) | [Good Fortune](https://open.spotify.com/album/2NSRxoaGY9dxPJ0f3Rpelk) | 3:07 | 2026-08-06 | 2026-10-16 |
 | [Good Time](https://open.spotify.com/track/5HuLnaRoHZTcgu2GMAbLGJ) | [Cage The Elephant](https://open.spotify.com/artist/26T3LtbuGT1Fu9m0eRq5X3) | [Good Time](https://open.spotify.com/album/0OnblvmyOmNIlMGL6rxLWx) | 3:06 | 2024-04-05 | 2024-05-03 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUwDCgX0o26D.md) - [plain]
 
 > 全台最紅西洋歌單！熱門盡在此！Cover:  Rex Orange County
 
-[Spotify](https://open.spotify.com/user/spotify) - 80,032 likes - 50 songs - 2 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 80,029 likes - 50 songs - 2 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUwDCgX0o26D.md) - [plain]
 | 49 | [On Me](https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86) | [USHER](https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj) | [On Me](https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM) | 3:56 |
 | 50 | [Favor](https://open.spotify.com/track/0aPzjD5yzdjz1simTm9mdL) | [Gigi Perez](https://open.spotify.com/artist/1iCnM8foFssWlPRLfAbIwo), [The Hunger Games](https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF) | [The Hunger Games: Sunrise on the Reaping \- The Album](https://open.spotify.com/album/1XVsmx5SwHTXEowtD5T22L) | 5:35 |
 
-Snapshot ID: `AAAAABWKyYoAN1o403zijQEnaRZdIR8r`
+Snapshot ID: `AAAAANmOj2n3lcad9liY+rh88X3xtTPY`

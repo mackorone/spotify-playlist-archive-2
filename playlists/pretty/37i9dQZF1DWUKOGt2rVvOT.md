@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUKOGt2rVvOT.md) - [plain]
 
 > 最新華語 MV 一次收好，現在就看起來！Cover: 我是機車少女 I'mdifficult
 
-[Spotify](https://open.spotify.com/user/spotify) - 140,738 likes - 75 songs - 4 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 140,728 likes - 75 songs - 4 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUKOGt2rVvOT.md) - [plain]
 | 74 | [scuba diving](https://open.spotify.com/track/4vHtTlW8yvweqJxTvJwtsf) | [Quanzo](https://open.spotify.com/artist/2xZ5jDLM2DzHd0UoeIquZn) | [scuba diving](https://open.spotify.com/album/45njOQWwSZh6mIPQ4nx5NT) | 2:04 |
 | 75 | [101](https://open.spotify.com/track/6ceN4yL9T8Nt4Chw7VZE6h) | [U:NUS](https://open.spotify.com/artist/5MU3mwZkyvAeTD2vEMs6dZ) | [U:NFOLD](https://open.spotify.com/album/17c9mW5MqLtBQudtLXgsya) | 3:04 |
 
-Snapshot ID: `AAAAABcxsOuB26o3POuH6puw54A/CpkE`
+Snapshot ID: `AAAAAK+8djkEIcWlWOL5sjjdWOAOwyGt`

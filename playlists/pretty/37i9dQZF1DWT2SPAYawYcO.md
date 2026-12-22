@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 
 > Brand new music from The Grogans, Corella, Obongyjar, Ayra Starr, The Chainsmokers + more
 
-[Spotify](https://open.spotify.com/user/spotify) - 464,474 likes - 51 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 464,454 likes - 51 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -60,4 +60,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 | 50 | [Dancin in the Street](https://open.spotify.com/track/2rH21QlKAXJAEFGpBMz5TI) | [Little Fritter](https://open.spotify.com/artist/4SV6cezgr2EYpAUV7j8ABo) | [In My Bones](https://open.spotify.com/album/1VOh66GT7AeHyPJZbEV8yW) | 4:45 |
 | 51 | [不無非](https://open.spotify.com/track/1GpPvnWbKUWAGxrNaJ3kDs) | [Faye Wong](https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp) | [是名王菲](https://open.spotify.com/album/6Kn6EW0c75Og1hkaN86Mxy) | 4:01 |
 
-Snapshot ID: `AAAAAEaVc0aR4wy7gr9rtIis7TlMqVkY`
+Snapshot ID: `AAAAALO7+WzckTEJOE25IF9/O11PoevE`

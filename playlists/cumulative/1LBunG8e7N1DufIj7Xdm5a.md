@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,585 songs - 13 day 0 hr 37 min
+5,586 songs - 13 day 0 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2776,6 +2776,7 @@
 | [Listen To Your Heart](https://open.spotify.com/track/3aHblYThEnf34amYr6DYcG) | [Kas Legacy](https://open.spotify.com/artist/7G4AzoHOZgRnNqjjWi3dRC) | [Your Heart Is Music](https://open.spotify.com/album/6ldCXh696ckVuNNfNcEiRF) | 4:16 | 2025-08-26 | 2026-11-21 |
 | [Literary Mind](https://open.spotify.com/track/0wRNNJAPWNwVQGLrhO2gTU) | [SPRINTS](https://open.spotify.com/artist/27nD8P491xX8UzG3j01eIY) | [Literary Mind](https://open.spotify.com/album/4tnoZzUQRZot1crTTIUVzi) | 4:55 | 2025-11-05 |  |
 | [Little Girl \(John's Demo\)](https://open.spotify.com/track/2zUPjC10VzbCbylhkDpnxN) | [The Beatles](https://open.spotify.com/artist/3WrFJ7ztbogyGnTHbHJFl2) | [Rubber Soul \(Super Deluxe\)](https://open.spotify.com/album/3ICK3lBLOuStuhttDJOtnq) | 2:17 | 2026-10-18 |  |
+| [Little Red Riding Hood](https://open.spotify.com/track/6ECWlwPCsO0rlDMFSiCT3r) | [Apex89](https://open.spotify.com/artist/0jdPGIACeHmp89qaOUEsWZ) | [Little Red Riding Hood](https://open.spotify.com/album/4MckZH8GMyLCyZrkoRoMsR) | 4:29 | 2026-12-21 |  |
 | [Live & Direct](https://open.spotify.com/track/1AFB8RNDYOavAYKqAQoZFR) | [glaive](https://open.spotify.com/artist/4cJKDGSv4Dz9QycXYmo565), [kurtains](https://open.spotify.com/artist/7b2FbxYmnpGMPqDe04QmyP) | [Live & Direct](https://open.spotify.com/album/6cyktdv1fqQlrqwS6X0os1) | 1:47 | 2025-07-28 |  |
 | [Live Every Moment](https://open.spotify.com/track/3nasoFBaxTutqBvfAzthvi) | [Routi](https://open.spotify.com/artist/0B3uouY3r7w7uJLIcORpIX) | [Live Every Moment](https://open.spotify.com/album/4gk0nPkIeJEEPNzNpPFroK) | 2:43 | 2025-10-04 |  |
 | [Live Wire](https://open.spotify.com/track/3BQnonu1WOj56rdhP1tsfn) | [Sugarcane Hangover](https://open.spotify.com/artist/4apvzNrF5euN4Sy6oTgBZ3) | [Live Wire](https://open.spotify.com/album/6mgC0fBpMXX0U9B25CE6gd) | 3:27 | 2026-09-13 |  |

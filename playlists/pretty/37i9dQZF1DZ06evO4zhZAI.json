@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 154072,
+  "num_followers": 154084,
   "original_name": "This Is Erykah Badu",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayXJAAAAAADWd9oopUuoaX5ikZaIBews",
+  "snapshot_id": "aycagAAAAABqJp0i+qeCj5UAhchoPtn7",
   "tracks": [
     {
       "added_at": null,
@@ -551,22 +551,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Go! Common Classics",
-        "url": "https://open.spotify.com/album/2IGKisSgNle7264UoY57vO"
+        "name": "Chant Down Babylon",
+        "url": "https://open.spotify.com/album/4hV6TxaUkzEi4wUN6Fd0s7"
       },
       "artists": [
         {
-          "name": "Erykah Badu",
-          "url": "https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX"
+          "name": "Bob Marley",
+          "url": "https://open.spotify.com/artist/6BH2lormtpjy3X9DyrGHVj"
         },
         {
-          "name": "Common",
-          "url": "https://open.spotify.com/artist/2GHclqNVjqGuiE5mA7BEoc"
+          "name": "Erykah Badu",
+          "url": "https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX"
         }
       ],
-      "duration_ms": 337573,
-      "name": "Love Of My Life (An Ode To Hip Hop) - Longer Album Version",
-      "url": "https://open.spotify.com/track/0ieS2bue78yadTdPiyzsaO"
+      "duration_ms": 291733,
+      "name": "No More Trouble",
+      "url": "https://open.spotify.com/track/6zi8kGpTadjpsLCO4jvMsH"
     },
     {
       "added_at": null,
@@ -595,22 +595,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Chant Down Babylon",
-        "url": "https://open.spotify.com/album/4hV6TxaUkzEi4wUN6Fd0s7"
+        "name": "Go! Common Classics",
+        "url": "https://open.spotify.com/album/2IGKisSgNle7264UoY57vO"
       },
       "artists": [
         {
-          "name": "Bob Marley",
-          "url": "https://open.spotify.com/artist/6BH2lormtpjy3X9DyrGHVj"
-        },
-        {
           "name": "Erykah Badu",
           "url": "https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX"
+        },
+        {
+          "name": "Common",
+          "url": "https://open.spotify.com/artist/2GHclqNVjqGuiE5mA7BEoc"
         }
       ],
-      "duration_ms": 291733,
-      "name": "No More Trouble",
-      "url": "https://open.spotify.com/track/6zi8kGpTadjpsLCO4jvMsH"
+      "duration_ms": 337573,
+      "name": "Love Of My Life (An Ode To Hip Hop) - Longer Album Version",
+      "url": "https://open.spotify.com/track/0ieS2bue78yadTdPiyzsaO"
     },
     {
       "added_at": null,

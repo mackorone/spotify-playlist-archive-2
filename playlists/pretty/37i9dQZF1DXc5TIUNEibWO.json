@@ -1,12 +1,12 @@
 {
   "description": "Ghanaian Highlife Classics",
-  "num_followers": 11441,
+  "num_followers": 11459,
   "original_name": " Ghana Highlife Party",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAB8+LzYjo9m/S7LMJ0Mw+esDYG/O",
+  "snapshot_id": "AAAAAC4JeJZ4aVRSTqcUlYkeDGnPxpTd",
   "tracks": [
     {
       "added_at": "2026-02-20 08:28:52",
@@ -603,22 +603,6 @@
     {
       "added_at": "2026-02-20 08:28:52",
       "album": {
-        "name": "My Sweetheart",
-        "url": "https://open.spotify.com/album/7iL0RAeJ5oGgkThuw1I7AJ"
-      },
-      "artists": [
-        {
-          "name": "K. K. Kabobo",
-          "url": "https://open.spotify.com/artist/3F6YqDrWOs7y5rhLhfh0eq"
-        }
-      ],
-      "duration_ms": 322063,
-      "name": "Onyame Ehu Wo",
-      "url": "https://open.spotify.com/track/6aE85LSDkZkJ8h0WDDoMhI"
-    },
-    {
-      "added_at": "2026-02-20 08:28:52",
-      "album": {
         "name": "Rhythm On The Radio - Oval Records Singles 1974-1987",
         "url": "https://open.spotify.com/album/1vivpy5tk8QQoXgI4EdUU6"
       },
@@ -631,6 +615,22 @@
       "duration_ms": 334906,
       "name": "Duke",
       "url": "https://open.spotify.com/track/2AKpEK6ru5xDwAcIAAFX4h"
+    },
+    {
+      "added_at": "2026-02-20 08:28:52",
+      "album": {
+        "name": "My Sweetheart",
+        "url": "https://open.spotify.com/album/7iL0RAeJ5oGgkThuw1I7AJ"
+      },
+      "artists": [
+        {
+          "name": "K. K. Kabobo",
+          "url": "https://open.spotify.com/artist/3F6YqDrWOs7y5rhLhfh0eq"
+        }
+      ],
+      "duration_ms": 322063,
+      "name": "Onyame Ehu Wo",
+      "url": "https://open.spotify.com/track/6aE85LSDkZkJ8h0WDDoMhI"
     },
     {
       "added_at": "2026-02-20 08:28:52",
@@ -703,6 +703,22 @@
     {
       "added_at": "2026-02-20 08:28:52",
       "album": {
+        "name": "The Best of Nana Fynn (2LOCK) Volume One",
+        "url": "https://open.spotify.com/album/3dfvPdfSku0X2slgY2FDwv"
+      },
+      "artists": [
+        {
+          "name": "2LOCK",
+          "url": "https://open.spotify.com/artist/6MVtDnspjgV35FvthrP9Gn"
+        }
+      ],
+      "duration_ms": 295334,
+      "name": "Odo Handkerchief",
+      "url": "https://open.spotify.com/track/519FtZ3naaHROhiSTYoz0H"
+    },
+    {
+      "added_at": "2026-02-20 08:28:52",
+      "album": {
         "name": "Twa Me Ke Ke",
         "url": "https://open.spotify.com/album/18lUsdGaHx5lUeYsZ99snM"
       },
@@ -719,22 +735,6 @@
       "duration_ms": 331133,
       "name": "Sherry",
       "url": "https://open.spotify.com/track/0Lal2wxOG7u95l7hz6TYxO"
-    },
-    {
-      "added_at": "2026-02-20 08:28:52",
-      "album": {
-        "name": "The Best of Nana Fynn (2LOCK) Volume One",
-        "url": "https://open.spotify.com/album/3dfvPdfSku0X2slgY2FDwv"
-      },
-      "artists": [
-        {
-          "name": "2LOCK",
-          "url": "https://open.spotify.com/artist/6MVtDnspjgV35FvthrP9Gn"
-        }
-      ],
-      "duration_ms": 295334,
-      "name": "Odo Handkerchief",
-      "url": "https://open.spotify.com/track/519FtZ3naaHROhiSTYoz0H"
     },
     {
       "added_at": "2026-02-20 08:28:52",
@@ -787,22 +787,6 @@
     {
       "added_at": "2026-02-20 08:28:52",
       "album": {
-        "name": "Fa Idi Bidim",
-        "url": "https://open.spotify.com/album/0MKTh5bBvdiUexxG8o4ilW"
-      },
-      "artists": [
-        {
-          "name": "Tommy Wiredu & Frank Mensa",
-          "url": "https://open.spotify.com/artist/6sq9gJEKndPlGG3uHdDdy7"
-        }
-      ],
-      "duration_ms": 330840,
-      "name": "Fa Odo Bodum",
-      "url": "https://open.spotify.com/track/4RS82IcbqvPB8RqBWPZAJO"
-    },
-    {
-      "added_at": "2026-02-20 08:28:52",
-      "album": {
         "name": "The Best of Nana Fynn (2LOCK) Volume One",
         "url": "https://open.spotify.com/album/3dfvPdfSku0X2slgY2FDwv"
       },
@@ -815,6 +799,22 @@
       "duration_ms": 333879,
       "name": "Menkoaa",
       "url": "https://open.spotify.com/track/7CPWYXyEHbELJCsa2rLp8n"
+    },
+    {
+      "added_at": "2026-02-20 08:28:52",
+      "album": {
+        "name": "Fa Idi Bidim",
+        "url": "https://open.spotify.com/album/0MKTh5bBvdiUexxG8o4ilW"
+      },
+      "artists": [
+        {
+          "name": "Tommy Wiredu & Frank Mensa",
+          "url": "https://open.spotify.com/artist/6sq9gJEKndPlGG3uHdDdy7"
+        }
+      ],
+      "duration_ms": 330840,
+      "name": "Fa Odo Bodum",
+      "url": "https://open.spotify.com/track/4RS82IcbqvPB8RqBWPZAJO"
     },
     {
       "added_at": "2026-02-20 08:28:52",

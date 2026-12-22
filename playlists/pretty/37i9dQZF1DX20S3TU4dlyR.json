@@ -1,12 +1,12 @@
 {
   "description": "Este es el Reggae, al sur del continente americano. Foto: FMK & Los Cafres",
-  "num_followers": 77865,
+  "num_followers": 77867,
   "original_name": "Reggae al Sur",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALz9yVVvyf7YVY5e51aQzvhOAbbd",
+  "snapshot_id": "AAAAAD0jGJwCqNyp6BRfmbEiH988IjIg",
   "tracks": [
     {
       "added_at": "2026-12-11 03:00:43",
@@ -867,6 +867,22 @@
     {
       "added_at": "2026-12-11 03:00:43",
       "album": {
+        "name": "Negro",
+        "url": "https://open.spotify.com/album/0yw1Sq70Su7ZCEJV8jv9HY"
+      },
+      "artists": [
+        {
+          "name": "El Natty Combo",
+          "url": "https://open.spotify.com/artist/4fH7GgndN1PBmd6S3Ux5W9"
+        }
+      ],
+      "duration_ms": 265216,
+      "name": "Este Mundo",
+      "url": "https://open.spotify.com/track/6WK2LH6KzIN9guZDQgoFxo"
+    },
+    {
+      "added_at": "2026-12-11 03:00:43",
+      "album": {
         "name": "Mundo de Cristal",
         "url": "https://open.spotify.com/album/1XpK1Zt3D6SLvFafcrlqGL"
       },
@@ -883,22 +899,6 @@
       "duration_ms": 210000,
       "name": "Mundo de Cristal",
       "url": "https://open.spotify.com/track/7MnI59X5e5oV3LqM0EjZ8d"
-    },
-    {
-      "added_at": "2026-12-11 03:00:43",
-      "album": {
-        "name": "Negro",
-        "url": "https://open.spotify.com/album/0yw1Sq70Su7ZCEJV8jv9HY"
-      },
-      "artists": [
-        {
-          "name": "El Natty Combo",
-          "url": "https://open.spotify.com/artist/4fH7GgndN1PBmd6S3Ux5W9"
-        }
-      ],
-      "duration_ms": 265216,
-      "name": "Este Mundo",
-      "url": "https://open.spotify.com/track/6WK2LH6KzIN9guZDQgoFxo"
     },
     {
       "added_at": "2026-12-11 03:00:43",
@@ -1347,6 +1347,22 @@
     {
       "added_at": "2026-12-11 03:00:43",
       "album": {
+        "name": "Liberaci\u00f3n",
+        "url": "https://open.spotify.com/album/6f4GpIJ3krZEEVCxGNQLi1"
+      },
+      "artists": [
+        {
+          "name": "Slow Burnin\u00b4",
+          "url": "https://open.spotify.com/artist/5oASUTlwuH3OXP0hRx52IV"
+        }
+      ],
+      "duration_ms": 171013,
+      "name": "Nada Que Me Venga Mal",
+      "url": "https://open.spotify.com/track/3mCh5KP0yBG8j3ZKN32HBo"
+    },
+    {
+      "added_at": "2026-12-11 03:00:43",
+      "album": {
         "name": "Vuela Alto",
         "url": "https://open.spotify.com/album/4mMY9nRV4r91O5yt3j7i44"
       },
@@ -1375,22 +1391,6 @@
       "duration_ms": 263144,
       "name": "Tenia Tanto Para Darte",
       "url": "https://open.spotify.com/track/5qrhqH8hLTSKD7kWBBPLSb"
-    },
-    {
-      "added_at": "2026-12-11 03:00:43",
-      "album": {
-        "name": "Liberaci\u00f3n",
-        "url": "https://open.spotify.com/album/6f4GpIJ3krZEEVCxGNQLi1"
-      },
-      "artists": [
-        {
-          "name": "Slow Burnin\u00b4",
-          "url": "https://open.spotify.com/artist/5oASUTlwuH3OXP0hRx52IV"
-        }
-      ],
-      "duration_ms": 171013,
-      "name": "Nada Que Me Venga Mal",
-      "url": "https://open.spotify.com/track/3mCh5KP0yBG8j3ZKN32HBo"
     },
     {
       "added_at": "2026-12-11 03:00:43",
@@ -1427,6 +1427,22 @@
     {
       "added_at": "2026-12-11 03:00:43",
       "album": {
+        "name": "Arriba",
+        "url": "https://open.spotify.com/album/6Zqog9Lev55brNFT25qM4L"
+      },
+      "artists": [
+        {
+          "name": "Fidel Nadal",
+          "url": "https://open.spotify.com/artist/7l2wptrNdI4wEHxTlWa6SS"
+        }
+      ],
+      "duration_ms": 222421,
+      "name": "Arriba",
+      "url": "https://open.spotify.com/track/4fuHpNw6f7LtUWdKAkaHhS"
+    },
+    {
+      "added_at": "2026-12-11 03:00:43",
+      "album": {
         "name": "Tippy I Meets Nonpalidece \u2022 Hecho en Jamaica DuB (feat. Tippy I-Grade)",
         "url": "https://open.spotify.com/album/53qaELz2GflEOBS2PUxcPs"
       },
@@ -1451,22 +1467,6 @@
       "duration_ms": 280839,
       "name": "Revoluci\u00f3n DuB (feat. Tippy I-Grade, Micah Shemaiah & Sly Dunbar)",
       "url": "https://open.spotify.com/track/4jMKxILEpy6gf0SD3Xzsts"
-    },
-    {
-      "added_at": "2026-12-11 03:00:43",
-      "album": {
-        "name": "Arriba",
-        "url": "https://open.spotify.com/album/6Zqog9Lev55brNFT25qM4L"
-      },
-      "artists": [
-        {
-          "name": "Fidel Nadal",
-          "url": "https://open.spotify.com/artist/7l2wptrNdI4wEHxTlWa6SS"
-        }
-      ],
-      "duration_ms": 222421,
-      "name": "Arriba",
-      "url": "https://open.spotify.com/track/4fuHpNw6f7LtUWdKAkaHhS"
     },
     {
       "added_at": "2026-12-11 03:00:43",
@@ -1527,22 +1527,6 @@
     {
       "added_at": "2026-12-11 03:00:43",
       "album": {
-        "name": "Cool and Calm",
-        "url": "https://open.spotify.com/album/1SrHyPTxUtvtrVd2vHJ24U"
-      },
-      "artists": [
-        {
-          "name": "Tiano Bless",
-          "url": "https://open.spotify.com/artist/35B3K7HUycrePapFhO8X5v"
-        }
-      ],
-      "duration_ms": 178085,
-      "name": "Cool and Calm",
-      "url": "https://open.spotify.com/track/4b99UsjZul6cpWAHRfAqnq"
-    },
-    {
-      "added_at": "2026-12-11 03:00:43",
-      "album": {
         "name": "As\u00ed Se Vive Feliz",
         "url": "https://open.spotify.com/album/5fGENcbYnHf0qXhJTUvGOQ"
       },
@@ -1559,6 +1543,22 @@
       "duration_ms": 199000,
       "name": "As\u00ed Se Vive Feliz",
       "url": "https://open.spotify.com/track/1KuBGjOWwsSvpUoIOpND2z"
+    },
+    {
+      "added_at": "2026-12-11 03:00:43",
+      "album": {
+        "name": "Cool and Calm",
+        "url": "https://open.spotify.com/album/1SrHyPTxUtvtrVd2vHJ24U"
+      },
+      "artists": [
+        {
+          "name": "Tiano Bless",
+          "url": "https://open.spotify.com/artist/35B3K7HUycrePapFhO8X5v"
+        }
+      ],
+      "duration_ms": 178085,
+      "name": "Cool and Calm",
+      "url": "https://open.spotify.com/track/4b99UsjZul6cpWAHRfAqnq"
     },
     {
       "added_at": "2026-12-11 03:00:43",

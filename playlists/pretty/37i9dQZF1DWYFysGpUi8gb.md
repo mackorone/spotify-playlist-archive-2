@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYFysGpUi8gb.md) - [plain]
 
 > unearthing music that makes life feel interesting, featuring evelyn gray
 
-[Spotify](https://open.spotify.com/user/spotify) - 401,762 likes - 80 songs - 5 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 401,734 likes - 80 songs - 5 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYFysGpUi8gb.md) - [plain]
 | 79 | [Through Your Teeth](https://open.spotify.com/track/3FFhttNjsxIJUeRhhpxqr3) | [The Slow Country](https://open.spotify.com/artist/5kD1IXOvV30AavIW5so1tA) | [Through Your Teeth](https://open.spotify.com/album/5y2wfIn7yq5zZKg4D8IG25) | 5:40 |
 | 80 | [Marina](https://open.spotify.com/track/2FVcKnDZFvkqiTmHgbp20p) | [Ugly \(UK\)](https://open.spotify.com/artist/5V1vRp27m0PLepQehI2tnf) | [Marina](https://open.spotify.com/album/5fKoEJLEQGcSXrPxW3ST53) | 3:25 |
 
-Snapshot ID: `AAAAAGKY352McwPHQuTO1B97WUq1nPEL`
+Snapshot ID: `AAAAAHO4sL5dvYCc7k0oRIlW66VgoKmO`

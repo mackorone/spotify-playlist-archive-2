@@ -22957,6 +22957,24 @@
     },
     {
       "album": {
+        "name": "In God We Trust (Gospel Revival)",
+        "url": "https://open.spotify.com/album/76N0QQdE1YDfX23wGEUsep"
+      },
+      "artists": [
+        {
+          "name": "The Mark & Freddy Band",
+          "url": "https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190000,
+      "name": "In God We Trust - Gospel Revival",
+      "url": "https://open.spotify.com/track/1u5ojM8gMmWPhjoOZXPZeV"
+    },
+    {
+      "album": {
         "name": "IN GOD WE TRUST (LIVE AT THE PUB)",
         "url": "https://open.spotify.com/album/77j256f57vrwl92wdOReui"
       },

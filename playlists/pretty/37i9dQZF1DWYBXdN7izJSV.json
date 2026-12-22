@@ -1,12 +1,12 @@
 {
   "description": "Classic cuts from the alternative country music scene. Cover: Uncle Tupelo",
-  "num_followers": 117631,
+  "num_followers": 117636,
   "original_name": "Alt Country Classics",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAVHQSX3RZDaRBoVNDAdLEhP2UAg",
+  "snapshot_id": "AAAAAPzLuQRMNTpE8hvu57AzNWgPKnCi",
   "tracks": [
     {
       "added_at": "2026-06-19 04:01:42",
@@ -503,22 +503,6 @@
     {
       "added_at": "2026-06-19 04:01:42",
       "album": {
-        "name": "Car Wheels On A Gravel Road",
-        "url": "https://open.spotify.com/album/3iC6dJobZulVXp0F4Bojig"
-      },
-      "artists": [
-        {
-          "name": "Lucinda Williams",
-          "url": "https://open.spotify.com/artist/60ht0hWRy1yjUDfNsLuHuP"
-        }
-      ],
-      "duration_ms": 208733,
-      "name": "Can't Let Go",
-      "url": "https://open.spotify.com/track/0kyM6MaS573Gt9Yna1rsqd"
-    },
-    {
-      "added_at": "2026-06-19 04:01:42",
-      "album": {
         "name": "Crusades Of The Restless Knights",
         "url": "https://open.spotify.com/album/1WyEuAoHbMBPvyr7bi3EgU"
       },
@@ -535,18 +519,18 @@
     {
       "added_at": "2026-06-19 04:01:42",
       "album": {
-        "name": "Fox Confessor Brings The Flood (Bonus Track Version)",
-        "url": "https://open.spotify.com/album/5yIiFmVkza1N3ddMtftxIZ"
+        "name": "Car Wheels On A Gravel Road",
+        "url": "https://open.spotify.com/album/3iC6dJobZulVXp0F4Bojig"
       },
       "artists": [
         {
-          "name": "Neko Case",
-          "url": "https://open.spotify.com/artist/4Cedjq5BQL3MhapRvDpFED"
+          "name": "Lucinda Williams",
+          "url": "https://open.spotify.com/artist/60ht0hWRy1yjUDfNsLuHuP"
         }
       ],
-      "duration_ms": 316506,
-      "name": "Star Witness",
-      "url": "https://open.spotify.com/track/17fWdcSAhLc6559youmLap"
+      "duration_ms": 208733,
+      "name": "Can't Let Go",
+      "url": "https://open.spotify.com/track/0kyM6MaS573Gt9Yna1rsqd"
     },
     {
       "added_at": "2026-06-19 04:01:42",
@@ -563,6 +547,22 @@
       "duration_ms": 189506,
       "name": "Blue",
       "url": "https://open.spotify.com/track/5cDfI3KOa64zbuUgD6a4hG"
+    },
+    {
+      "added_at": "2026-06-19 04:01:42",
+      "album": {
+        "name": "Fox Confessor Brings The Flood (Bonus Track Version)",
+        "url": "https://open.spotify.com/album/5yIiFmVkza1N3ddMtftxIZ"
+      },
+      "artists": [
+        {
+          "name": "Neko Case",
+          "url": "https://open.spotify.com/artist/4Cedjq5BQL3MhapRvDpFED"
+        }
+      ],
+      "duration_ms": 316506,
+      "name": "Star Witness",
+      "url": "https://open.spotify.com/track/17fWdcSAhLc6559youmLap"
     },
     {
       "added_at": "2026-06-19 04:01:42",
@@ -615,22 +615,6 @@
     {
       "added_at": "2026-06-19 04:01:42",
       "album": {
-        "name": "Trace (Remastered)",
-        "url": "https://open.spotify.com/album/1SV1Fh8rLes7MeTYTXznKd"
-      },
-      "artists": [
-        {
-          "name": "Son Volt",
-          "url": "https://open.spotify.com/artist/7AhDVqsNA5q46WKsRPXvoe"
-        }
-      ],
-      "duration_ms": 179520,
-      "name": "Windfall - 2015 Remaster",
-      "url": "https://open.spotify.com/track/52iyhfd6jgU2wYB8QIYs6t"
-    },
-    {
-      "added_at": "2026-06-19 04:01:42",
-      "album": {
         "name": "Car Wheels On A Gravel Road",
         "url": "https://open.spotify.com/album/3iC6dJobZulVXp0F4Bojig"
       },
@@ -643,6 +627,22 @@
       "duration_ms": 284560,
       "name": "Car Wheels On A Gravel Road",
       "url": "https://open.spotify.com/track/5rUqENE7bmNffBbZDhVBty"
+    },
+    {
+      "added_at": "2026-06-19 04:01:42",
+      "album": {
+        "name": "Trace (Remastered)",
+        "url": "https://open.spotify.com/album/1SV1Fh8rLes7MeTYTXznKd"
+      },
+      "artists": [
+        {
+          "name": "Son Volt",
+          "url": "https://open.spotify.com/artist/7AhDVqsNA5q46WKsRPXvoe"
+        }
+      ],
+      "duration_ms": 179520,
+      "name": "Windfall - 2015 Remaster",
+      "url": "https://open.spotify.com/track/52iyhfd6jgU2wYB8QIYs6t"
     },
     {
       "added_at": "2026-06-19 04:01:42",
@@ -1135,22 +1135,6 @@
     {
       "added_at": "2026-06-19 04:01:42",
       "album": {
-        "name": "Good to Be",
-        "url": "https://open.spotify.com/album/3g1s5N9mNDd8ZV2GlOJ8NX"
-      },
-      "artists": [
-        {
-          "name": "Backyard Tire Fire",
-          "url": "https://open.spotify.com/artist/3OvUCYn1LXlIffYy9HSxT0"
-        }
-      ],
-      "duration_ms": 246920,
-      "name": "Brady",
-      "url": "https://open.spotify.com/track/42FrunKt2Ad5bDW2fVrRIj"
-    },
-    {
-      "added_at": "2026-06-19 04:01:42",
-      "album": {
         "name": "This Is BR549",
         "url": "https://open.spotify.com/album/4E1URWpVQFzwRlCokb2mc0"
       },
@@ -1163,6 +1147,22 @@
       "duration_ms": 233293,
       "name": "Too Lazy To Work, Too Nervous To Steal",
       "url": "https://open.spotify.com/track/0kkBKoElWdLJKlEHt4nM58"
+    },
+    {
+      "added_at": "2026-06-19 04:01:42",
+      "album": {
+        "name": "Good to Be",
+        "url": "https://open.spotify.com/album/3g1s5N9mNDd8ZV2GlOJ8NX"
+      },
+      "artists": [
+        {
+          "name": "Backyard Tire Fire",
+          "url": "https://open.spotify.com/artist/3OvUCYn1LXlIffYy9HSxT0"
+        }
+      ],
+      "duration_ms": 246920,
+      "name": "Brady",
+      "url": "https://open.spotify.com/track/42FrunKt2Ad5bDW2fVrRIj"
     },
     {
       "added_at": "2026-06-19 04:01:42",

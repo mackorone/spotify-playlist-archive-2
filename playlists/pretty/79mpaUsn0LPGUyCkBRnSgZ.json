@@ -6,7 +6,7 @@
     "name": "Zack Amiton",
     "url": "https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt"
   },
-  "snapshot_id": "AAAKK8Kf94wKj6usUDZm2stRhPxbltQ/",
+  "snapshot_id": "AAAKLpm+lwOlBl9sWTQnkWOhPj0ucoJY",
   "tracks": [
     {
       "added_at": "2021-08-26 23:11:19",
@@ -13821,6 +13821,22 @@
       "url": "https://open.spotify.com/track/0jtSFAf3BJP0QX0VJU1Luo"
     },
     {
+      "added_at": "2026-12-22 03:00:10",
+      "album": {
+        "name": "Role Model Hermit",
+        "url": "https://open.spotify.com/album/0r5nmjIvD8FmcgWsILF1Eh"
+      },
+      "artists": [
+        {
+          "name": "mary in the junkyard",
+          "url": "https://open.spotify.com/artist/48Kc3HRodbvm5ropMf9B6M"
+        }
+      ],
+      "duration_ms": 161613,
+      "name": "Mantra III",
+      "url": "https://open.spotify.com/track/6mRHnFm6wSWFSTceuOqIUk"
+    },
+    {
       "added_at": "2026-12-21 00:19:25",
       "album": {
         "name": "QWERTY III",
@@ -13835,6 +13851,22 @@
       "duration_ms": 90472,
       "name": "YOU??? HUH???",
       "url": "https://open.spotify.com/track/5UFH47V3aJPsEtSBmcNkUz"
+    },
+    {
+      "added_at": "2026-12-22 03:00:39",
+      "album": {
+        "name": "Eye of the Storm",
+        "url": "https://open.spotify.com/album/77VQ2I9lStc8xdvLCra1RE"
+      },
+      "artists": [
+        {
+          "name": "Georgia Harmer",
+          "url": "https://open.spotify.com/artist/3I7KBuz60UYfMzBbPcqrU4"
+        }
+      ],
+      "duration_ms": 234420,
+      "name": "Can We Be Still",
+      "url": "https://open.spotify.com/track/53IL2k0wbwp3da8ZkePiJ9"
     }
   ],
   "unique_name": "Zacklog",

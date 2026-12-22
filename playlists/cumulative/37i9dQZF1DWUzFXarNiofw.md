@@ -2,7 +2,7 @@
 
 ### [R&B Weekly](https://open.spotify.com/playlist/37i9dQZF1DWUzFXarNiofw)
 
-> The newest r&b drops, every week\. Cover: Ty Dolla $ign
+> The newest r&b drops, every week\. Cover: Ty Dolla $ign, Joyce Wrice and Keith Turner
 
 6,586 songs - 14 day 7 hr 52 min
 
@@ -6530,7 +6530,7 @@
 | [YOU CAN ALWAYS COME BACK HOME](https://open.spotify.com/track/1XCWAofU9kAmdHda2dJpbj) | [Jon Keith](https://open.spotify.com/artist/0PUc1lwaZpPJaMr0v4Gdvo), [Chance the Rapper](https://open.spotify.com/artist/1anyVhU62p31KFi8MEzkbf) | [YOU CAN ALWAYS COME BACK HOME](https://open.spotify.com/album/2ZKYQ4pgjZ87oMJBhdDV1Q) | 3:51 | 2026-07-31 | 2026-09-12 |
 | [You Can't Hurt Me Anymore](https://open.spotify.com/track/4mQduoCFyrgEV8wkx56Bem) | [The War And Treaty](https://open.spotify.com/artist/6HhV0jtMMK5HYnYgG0xgtz) | [The Story of Michael and Tanya](https://open.spotify.com/album/4DsL4fp1EBMXavK10WxBkl) | 3:50 | 2026-06-19 | 2026-08-01 |
 | [You Deserve It](https://open.spotify.com/track/2w4FxX6z2jsDpwhuWCIdZO) | [Leo Waters](https://open.spotify.com/artist/3ZIvVs9CoUB4YkYTwG36eX) | [You Deserve It](https://open.spotify.com/album/5cdgdZp9t0cBVvn3IVq5Rm) | 2:35 | 2025-04-25 | 2025-06-07 |
-| [You Do \- Radio Edit](https://open.spotify.com/track/41Eo0RlSRyLEEW53IpiAl9) | [Eric Benét](https://open.spotify.com/artist/1kjO72M26jZkv0aaGxJaov) | [You Do](https://open.spotify.com/album/5f9fTcAYH8M5yTDFq0eigw) | 3:49 | 2026-12-04 |  |
+| [You Do \- Radio Edit](https://open.spotify.com/track/41Eo0RlSRyLEEW53IpiAl9) | [Eric Benét](https://open.spotify.com/artist/1kjO72M26jZkv0aaGxJaov) | [You Do](https://open.spotify.com/album/5f9fTcAYH8M5yTDFq0eigw) | 3:48 | 2026-12-04 |  |
 | [You Do You](https://open.spotify.com/track/0pQFEpe9ey17dMPEvAlVDR) | [Gordon](https://open.spotify.com/artist/67YpieTZ3kCV2MjVCYGE6g) | [It Was Fun While It Lasted](https://open.spotify.com/album/2LHPKf1JxTI2lDa7vrNyIU) | 1:36 | 2025-06-27 | 2025-09-06 |
 | [You Don't Call Me](https://open.spotify.com/track/1t7bjA1KnsOmxIbvfi7WMc) | [PxRRY](https://open.spotify.com/artist/0PsWfG0oEt3Oz7Vlur7pkE), [JON VINYL](https://open.spotify.com/artist/6PvScqSJuICxvoA3UDYPmu), [Tone Stith](https://open.spotify.com/artist/756t7CBmWLNYsshVtS6P44) | [You Don't Call Me](https://open.spotify.com/album/3RlJ4V1jScGEXcwajF3BkM) | 2:27 | 2024-03-01 | 2024-05-04 |
 | [You Don't Care](https://open.spotify.com/track/6ZjFypZ0iYpF5JFfzFt5KR) | [Rich](https://open.spotify.com/artist/4us6IzRDlOknDIdzAFe1uQ) | [Ms\. Jackson / You Don't Care](https://open.spotify.com/album/6YtdlrAYogVDrgGN97yCAi) | 3:06 | 2023-07-14 | 2023-08-19 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 
 > The BEST new music every Friday, by INDIE EDITORS Cover: Helena Deland
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,285,208 likes - 201 songs - 11 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,285,177 likes - 201 songs - 11 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -210,4 +210,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 | 200 | [baritone](https://open.spotify.com/track/7xaHr05cylW5ivQAMslLlu) | [Sjowgren](https://open.spotify.com/artist/32Ko3nL0210QAt14S3Rs4Y) | [baritone](https://open.spotify.com/album/1FMsp9EcBAvuNbvu1Qn1t3) | 2:40 |
 | 201 | [Lost In The Night](https://open.spotify.com/track/1PxXhbDslbSNzO1SvqzQ4o) | [Dead Man's Bones](https://open.spotify.com/artist/66uU7VPJQ8eC06LAZyqYYk) | [Lost In The Night](https://open.spotify.com/album/3nt3G4RFOSqdGTTA60VMrg) | 5:00 |
 
-Snapshot ID: `AAAAAKla2oE26slCKRLkjmsbx22GUBZx`
+Snapshot ID: `AAAAAL2SVDnyDVhhQCb0mOAj29bP9Fle`

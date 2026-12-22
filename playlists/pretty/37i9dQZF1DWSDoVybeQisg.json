@@ -1,12 +1,12 @@
 {
   "description": "Expand your mind with these psychedelic rock treasures. Cover: The Doors",
-  "num_followers": 1269026,
+  "num_followers": 1269063,
   "original_name": "Psychedelic Rock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAK/YfoMwCUuUr1eoZpNoo6yFxe3B",
+  "snapshot_id": "AAAAAB5wUd8037ry9l+V5W64Dmr6jmSj",
   "tracks": [
     {
       "added_at": "2024-07-12 17:17:21",
@@ -467,22 +467,6 @@
     {
       "added_at": "2024-07-12 17:17:21",
       "album": {
-        "name": "Experience Hendrix: The Best Of Jimi Hendrix",
-        "url": "https://open.spotify.com/album/2vfiwvlxOBNBohRXfvlMtY"
-      },
-      "artists": [
-        {
-          "name": "Jimi Hendrix",
-          "url": "https://open.spotify.com/artist/776Uo845nYHJpNaStv1Ds4"
-        }
-      ],
-      "duration_ms": 312426,
-      "name": "Voodoo Child (Slight Return)",
-      "url": "https://open.spotify.com/track/6d3I7THB2bONUkxOo1DvmZ"
-    },
-    {
-      "added_at": "2024-07-12 17:17:21",
-      "album": {
         "name": "Surrealistic Pillow",
         "url": "https://open.spotify.com/album/6lPb7Eoon6QPbscWbMsk6a"
       },
@@ -495,6 +479,22 @@
       "duration_ms": 315040,
       "name": "Comin' Back to Me",
       "url": "https://open.spotify.com/track/0TBntp6t4oS6UXjxikO5n7"
+    },
+    {
+      "added_at": "2024-07-12 17:17:21",
+      "album": {
+        "name": "Experience Hendrix: The Best Of Jimi Hendrix",
+        "url": "https://open.spotify.com/album/2vfiwvlxOBNBohRXfvlMtY"
+      },
+      "artists": [
+        {
+          "name": "Jimi Hendrix",
+          "url": "https://open.spotify.com/artist/776Uo845nYHJpNaStv1Ds4"
+        }
+      ],
+      "duration_ms": 312426,
+      "name": "Voodoo Child (Slight Return)",
+      "url": "https://open.spotify.com/track/6d3I7THB2bONUkxOo1DvmZ"
     },
     {
       "added_at": "2024-07-12 17:17:21",
@@ -659,18 +659,18 @@
     {
       "added_at": "2024-07-12 17:17:21",
       "album": {
-        "name": "Psychedelic Drugstore - Remastered",
-        "url": "https://open.spotify.com/album/6TrlKpZSlcw3qzdHc42QzP"
+        "name": "The Madcap Laughs",
+        "url": "https://open.spotify.com/album/2sKUa8zDgmnn1pHzIou05r"
       },
       "artists": [
         {
-          "name": "Aguaturbia",
-          "url": "https://open.spotify.com/artist/1GGnADQvJeAIqtrjWc0CFc"
+          "name": "Syd Barrett",
+          "url": "https://open.spotify.com/artist/6Lt3HS8R2v8Q4G7ZkUWa8R"
         }
       ],
-      "duration_ms": 341786,
-      "name": "Heartbreaker",
-      "url": "https://open.spotify.com/track/1kjCyBnjlxZxZv9RNlXBbd"
+      "duration_ms": 302733,
+      "name": "Terrapin",
+      "url": "https://open.spotify.com/track/07QZXkXxtkjlm1GPxfH4gt"
     },
     {
       "added_at": "2024-07-12 17:17:21",
@@ -691,18 +691,18 @@
     {
       "added_at": "2024-07-12 17:17:21",
       "album": {
-        "name": "The Madcap Laughs",
-        "url": "https://open.spotify.com/album/2sKUa8zDgmnn1pHzIou05r"
+        "name": "Psychedelic Drugstore - Remastered",
+        "url": "https://open.spotify.com/album/6TrlKpZSlcw3qzdHc42QzP"
       },
       "artists": [
         {
-          "name": "Syd Barrett",
-          "url": "https://open.spotify.com/artist/6Lt3HS8R2v8Q4G7ZkUWa8R"
+          "name": "Aguaturbia",
+          "url": "https://open.spotify.com/artist/1GGnADQvJeAIqtrjWc0CFc"
         }
       ],
-      "duration_ms": 302733,
-      "name": "Terrapin",
-      "url": "https://open.spotify.com/track/07QZXkXxtkjlm1GPxfH4gt"
+      "duration_ms": 341786,
+      "name": "Heartbreaker",
+      "url": "https://open.spotify.com/track/1kjCyBnjlxZxZv9RNlXBbd"
     },
     {
       "added_at": "2024-07-12 17:17:21",

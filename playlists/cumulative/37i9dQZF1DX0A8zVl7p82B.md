@@ -4,7 +4,7 @@
 
 > All the best in new and classic Christmas Pop! Cover: Ariana Grande
 
-320 songs - 17 hr 34 min
+323 songs - 17 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -30,6 +30,7 @@
 | [Blue Christmas](https://open.spotify.com/track/38fhq0EiSzlIwv20tHNGss) | [Tiger La Flor](https://open.spotify.com/artist/5rWU8Vm32I8BJtPtrY5JC7) | [Blue Christmas](https://open.spotify.com/album/3DRGhm9rkjANo94CxrhsMc) | 2:30 | 2025-11-07 |  |
 | [Butter \(Holiday Remix\)](https://open.spotify.com/track/3IA9LkBEVhJDOxOnh1nf8a) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [Butter \(Holiday Remix\)](https://open.spotify.com/album/4cmHvSMDrSRe2sLodew8sV) | 2:41 | 2021-12-24 | 2022-10-26 |
 | [buy me presents](https://open.spotify.com/track/3Cz6MZdwncB4qasyRPen4S) | [Sabrina Carpenter](https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B) | [fruitcake](https://open.spotify.com/album/7EisdwWcodpmHxgpGVE5Pg) | 2:57 | 2024-11-12 | 2025-09-06 |
+| [Calico Christmas](https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO) | [Lana Del Rey](https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa) | [Calico Christmas](https://open.spotify.com/album/2f7JhEmEf2GbjY4DFHYz04) | 4:17 | 2026-12-21 |  |
 | [Can You See \- Spotify Singles \- Holiday, Recorded at Spotify Studios NYC](https://open.spotify.com/track/6lIob2DRkcnjrymZN1QqU7) | [Fifth Harmony](https://open.spotify.com/artist/1l8Fu6IkuTP0U5QetQJ5Xt) | [Can You See \(Spotify Singles \- Holiday, Recorded at Spotify Studios NYC\)](https://open.spotify.com/album/5a4CYbT8UXzcHfYDhW5aOy) | 4:02 | 2021-12-24 | 2022-11-12 |
 | [canal street](https://open.spotify.com/track/0KtV18BLmyIOYHCSISmVl9) | [sombr](https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S) | [I Barely Know Her](https://open.spotify.com/album/7mvXPtV4jvA1hp5Wx2FAJA) | 5:02 | 2025-11-07 |  |
 | [Candy Cane Kisses](https://open.spotify.com/track/0BZQBuRR8NN4NweUyw68Vj) | [Lyn Lapid](https://open.spotify.com/artist/4pfy05cNNTacuOQ6SiSu4v) | [XMAS 01](https://open.spotify.com/album/3StuIrKZYryr4ZICoWRqqc) | 2:13 | 2023-11-06 | 2025-09-06 |
@@ -43,6 +44,7 @@
 | [Christmas All Over Again](https://open.spotify.com/track/30SNjazZhzunhAWCjhdyyD) | [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [A Very Special Christmas 2](https://open.spotify.com/album/2GNgVTfKQEKi4k5RMjoQkM) | 4:14 | 2021-12-24 | 2022-11-12 |
 | [Christmas All Over Again](https://open.spotify.com/track/1Bp6G88oEaskTIu0KNkF8o) | [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [Four Christmases](https://open.spotify.com/album/7mBYONx7aIDvzevYOfsXJT) | 4:15 | 2021-12-24 | 2022-07-29 |
 | [Christmas Bells](https://open.spotify.com/track/5XpNyWYhthe92tlmkOXqwI) | [James Arthur](https://open.spotify.com/artist/4IWBUUAFIplrNtaOHcJPRM) | [Christmas Bells](https://open.spotify.com/album/1dXRKuoD1gJpa4ZQp0zN46) | 4:06 | 2021-12-24 | 2022-10-26 |
+| [Christmas Came Early](https://open.spotify.com/track/391cyQGBom3dN2oCqE5r62) | [LISA](https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT) | [Christmas Came Early](https://open.spotify.com/album/5Cp8pA9m4lapsiK4F06vPZ) | 2:55 | 2026-12-21 |  |
 | [Christmas Cookies](https://open.spotify.com/track/17WiZpPdtx4UaeUXjQOoDz) | [Emmi Elliott](https://open.spotify.com/artist/62oCSE7lShkspceh6yof92) | [Christmas Cookies](https://open.spotify.com/album/3PmCeRDgRz4NGmwLFAliJN) | 2:26 | 2021-12-24 | 2022-10-26 |
 | [Christmas Cookies](https://open.spotify.com/track/1Pf8HqG2oRr05iDuEdFrIE) | [Emmi Elliott](https://open.spotify.com/artist/62oCSE7lShkspceh6yof92) | [Christmas Cookies](https://open.spotify.com/album/655pemf9pmpdFHY4vkJTay) | 2:26 | 2021-12-24 | 2022-07-29 |
 | [Christmas Coupon](https://open.spotify.com/track/2MIismV15maA5SGddbYxiM) | [Meghan Trainor](https://open.spotify.com/artist/6JL8zeS1NmiOftqZTRgdTz) | [A Very Trainor Christmas \(Deluxe\)](https://open.spotify.com/album/7kaFsOsRsco4FP5y9Cx0Yf) | 3:12 | 2021-12-24 | 2022-10-26 |
@@ -291,6 +293,7 @@
 | [The Lighthouse Keeper](https://open.spotify.com/track/2WUVQQAsWvScEdBVilRYaR) | [Sam Smith](https://open.spotify.com/artist/2wY79sveU1sp5g7SokKOiI) | [The Lighthouse Keeper](https://open.spotify.com/album/30Nf68hbXjDvoacY0K5fFB) | 4:07 | 2021-12-24 | 2022-10-26 |
 | [This Christmas](https://open.spotify.com/track/32h59T8q2SonUPJ006lyXt) | [Christina Aguilera](https://open.spotify.com/artist/1l7ZsJRRS8wlW3WfJfPfNS) | [My Kind Of Christmas](https://open.spotify.com/album/0EmIJRj74RImuDbGJh4iOu) | 4:01 | 2021-12-24 | 2022-11-12 |
 | [This Christmas](https://open.spotify.com/track/2Gu7uiGb7ZDOQ1O9jZJQEH) | [John Legend](https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t) | [A Legendary Christmas](https://open.spotify.com/album/67vlDQxXPo2JKnZ5e6tHKY) | 3:03 | 2024-11-12 |  |
+| [This Christmas](https://open.spotify.com/track/055Yy76UP5HAgTt8X0GN1C) | [JYT](https://open.spotify.com/artist/1xL72kHj5mvMJyFKLj0rg4) | [This Christmas](https://open.spotify.com/album/3Q4jNlgdeUPFrKAQFeDrgM) | 3:06 | 2026-12-21 |  |
 | [This Christmas](https://open.spotify.com/track/69ICDnEzZqopqoQ7LG2e2u) | [Tyler Shaw](https://open.spotify.com/artist/3jERgGiTwNAPxNmDasAb31) | [This Christmas](https://open.spotify.com/album/1NWj1i8hK3e08JDDrKkVLL) | 2:27 | 2022-11-11 | 2024-11-13 |
 | [This Christmas \- Spotify Singles Holiday](https://open.spotify.com/track/1CalzG9Lg4X5Y1njQPeQf8) | [Nao](https://open.spotify.com/artist/7aFTOGFDEqDtJUCziLVsVC) | [Spotify Singles \- Holiday](https://open.spotify.com/album/5iWUd0pLqgRWZpMULl71TN) | 3:08 | 2021-12-24 | 2022-10-26 |
 | [Under The Mistletoe](https://open.spotify.com/track/2K4XbdyLxi9jhqVQeyUKRK) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX), [Brett Eldredge](https://open.spotify.com/artist/0qSX3s5pJnAlSsgsCne8Cz), [Atlantic Holiday](https://open.spotify.com/artist/5D9NYfOaGxFKCalJIeia1N) | [Under The Mistletoe](https://open.spotify.com/album/2nndXLmS4C16yX7UJBWW2U) | 3:45 | 2021-12-24 | 2022-10-26 |

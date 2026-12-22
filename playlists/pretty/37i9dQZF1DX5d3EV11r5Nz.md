@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5d3EV11r5Nz.md) - [plain]
 
 > Lord, have mercy\. ☦️
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,660 likes - 85 songs - 5 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,785 likes - 85 songs - 5 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5d3EV11r5Nz.md) - [plain]
 | 84 | [Alleluia...Troparion "Behold the Bridegroom" \- Byzantine Chant](https://open.spotify.com/track/5CLDZpfRv5NQxi1bvu4Pmn) | [Archangel Voices](https://open.spotify.com/artist/45C4ss19w1IvozVqdYf4Ob) | [Lamentations: Orthodox Chants of Holy Week](https://open.spotify.com/album/14oxLN5a50iKnJNWwVoy0T) | 2:45 |
 | 85 | [The Dismissal \(Znammeny Chant\)](https://open.spotify.com/track/0mrmLZ0R00SLFpcjmsSiDf) | [St\. Symeon Orthodox Church Octet](https://open.spotify.com/artist/77rHMprwUfL0P6KubeEDtT) | [The Hours of Pascha](https://open.spotify.com/album/3aKLNCogCBKdtMOlS9n8UN) | 0:59 |
 
-Snapshot ID: `AAAAAB4YZVC21HU0Mo3hrmZioJqigC2Y`
+Snapshot ID: `AAAAABi7ogZ1Vb0M0he9zjX1TqQV7KTn`

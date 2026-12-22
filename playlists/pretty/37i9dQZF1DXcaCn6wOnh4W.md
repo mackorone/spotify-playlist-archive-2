@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 
 > Your personalized GTA Vice City radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 12,128 likes - 102 songs - 7 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 12,365 likes - 102 songs - 7 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,15 +79,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 69 | [Kids In America](https://open.spotify.com/track/0q4xWbV08szzUpGPhVsrcD) | [Kim Wilde](https://open.spotify.com/artist/73a6pNH4YtLNgDbPQwXveo) | [The Very Best Of Kim Wilde](https://open.spotify.com/album/0W8AprzSATgTr5urju5yYz) | 3:24 |
 | 70 | [99 Luftballons](https://open.spotify.com/track/6HA97v4wEGQ5TUClRM0XLc) | [Nena](https://open.spotify.com/artist/6Tz0QRoe083BcOo2YbG9lV) | [99 Luftballons](https://open.spotify.com/album/0V8ETNFjMiaCoG45ZPWsUs) | 3:53 |
 | 71 | [Raining Blood](https://open.spotify.com/track/01Mpj13vURSO3cCLprPt5T) | [Slayer](https://open.spotify.com/artist/1IQ2e1buppatiN1bxUVkrk) | [Reign In Blood](https://open.spotify.com/album/2DumvqHl78bNXuvU9kQfPN) | 4:14 |
-| 72 | [She Sells Sanctuary](https://open.spotify.com/track/66glXjjFvlS5r1gDUK4ugq) | [The Cult](https://open.spotify.com/artist/49DW3KvkyjHO35mK1JnSyS) | [Pure Cult](https://open.spotify.com/album/34rzRePuHmHNXxYEAge4E9) | 4:12 |
-| 73 | [Working for the Weekend](https://open.spotify.com/track/2HdQsJeDUPfMHjZNaKmSkO) | [Loverboy](https://open.spotify.com/artist/2CLVPk9FcywjClBcTvWPkT) | [Get Lucky](https://open.spotify.com/album/1njQSbWn2T8aagWSBmXilD) | 3:41 |
+| 72 | [Working for the Weekend](https://open.spotify.com/track/2HdQsJeDUPfMHjZNaKmSkO) | [Loverboy](https://open.spotify.com/artist/2CLVPk9FcywjClBcTvWPkT) | [Get Lucky](https://open.spotify.com/album/1njQSbWn2T8aagWSBmXilD) | 3:41 |
+| 73 | [She Sells Sanctuary](https://open.spotify.com/track/66glXjjFvlS5r1gDUK4ugq) | [The Cult](https://open.spotify.com/artist/49DW3KvkyjHO35mK1JnSyS) | [Pure Cult](https://open.spotify.com/album/34rzRePuHmHNXxYEAge4E9) | 4:12 |
 | 74 | [I Wanna Rock \(Remastered Album Version\)](https://open.spotify.com/track/7zLC4HAY11GvvKsZHNrkAp) | [Twisted Sister](https://open.spotify.com/artist/7b85ve82Sh36a3UAx74wut) | [Stay Hungry \[Deluxe 25th Anniversary Edition\]](https://open.spotify.com/album/2BNYEcFVte2IUpzuPOTnoS) | 3:03 |
 | 75 | [Dance Hall Days](https://open.spotify.com/track/3OM0cHwmJv6ZpsCgrEzXPh) | [Wang Chung](https://open.spotify.com/artist/6Zh3xrWlA0SA9Fsfj9AVwm) | [Points On The Curve](https://open.spotify.com/album/6wQeGifpm00UoeHmI8uSB1) | 4:00 |
 | 76 | [Call Me](https://open.spotify.com/track/6BFGGMB7hkqCtFBLIYjEHJ) | [Go West](https://open.spotify.com/artist/7bKupnlF7XOfR1En3K8oAL) | [Go West](https://open.spotify.com/album/6IPJyrp8KxuuhMNCynoE1y) | 4:12 |
 | 77 | [Love Missile F1\-11](https://open.spotify.com/track/4MUNIBQHE5y6DuR6qJmmoR) | [Sigue Sigue Sputnik](https://open.spotify.com/artist/6GKVXdXGEOPzpilArcqBun) | [21st Century Boys \- The Best Of](https://open.spotify.com/album/2NNBmrcif63TBTxLkbWP30) | 3:44 |
 | 78 | [Yankee Rose](https://open.spotify.com/track/1whhjVuf71BeMzVuWeJkGZ) | [David Lee Roth](https://open.spotify.com/artist/0KyCXNSa7ZMb5LydfKbLG3) | [Rhino Hi\-Five: David Lee Roth](https://open.spotify.com/album/5AlzNFQSRMs3iAnjfSQvi0) | 3:54 |
-| 79 | [Run To You](https://open.spotify.com/track/1WR1ulnniI6u3hlrSsa4DF) | [Bryan Adams](https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc) | [So Far So Good](https://open.spotify.com/album/6zhLaH1Yu5T1eQzD9S2icq) | 3:53 |
-| 80 | [Hyperactive!](https://open.spotify.com/track/4saaODYMt6sFe5ErHGX7rk) | [Thomas Dolby](https://open.spotify.com/artist/2Uz58cSxlJgefDaSikxYQ7) | [Retrospectacle \- The Best Of Thomas Dolby](https://open.spotify.com/album/3ajWsun4JhB2GmKXWzVVj9) | 4:09 |
+| 79 | [Hyperactive!](https://open.spotify.com/track/4saaODYMt6sFe5ErHGX7rk) | [Thomas Dolby](https://open.spotify.com/artist/2Uz58cSxlJgefDaSikxYQ7) | [Retrospectacle \- The Best Of Thomas Dolby](https://open.spotify.com/album/3ajWsun4JhB2GmKXWzVVj9) | 4:09 |
+| 80 | [Run To You](https://open.spotify.com/track/1WR1ulnniI6u3hlrSsa4DF) | [Bryan Adams](https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc) | [So Far So Good](https://open.spotify.com/album/6zhLaH1Yu5T1eQzD9S2icq) | 3:53 |
 | 81 | [Cars](https://open.spotify.com/track/3CKLPDN1AIOYa7QPpy6oDH) | [Gary Numan](https://open.spotify.com/artist/5KQMtyPE8DCQNUzoNqlEsE) | [Premier Hits](https://open.spotify.com/album/26Q132EhFDzrSjpYhmMQph) | 3:55 |
 | 82 | [Behind The Groove](https://open.spotify.com/track/40HZQ2AKfJUiCoUjljYuBQ) | [Teena Marie](https://open.spotify.com/artist/61UT1Zj9dFgPAjZfwnsqsb) | [20th Century Masters: The Millennium Collection: Best of Teena Marie](https://open.spotify.com/album/7rBP3Z4FX95gFPTXgs4MMo) | 6:02 |
 | 83 | [Crockett's Theme](https://open.spotify.com/track/60CuOm5ftcPLJ6fwK44o9a) | [Jan Hammer](https://open.spotify.com/artist/50zRydJXfkLzGIOj9mITfy) | [Escape From Television](https://open.spotify.com/album/4VXfAG3xDFDkt6OEuBHLqK) | 3:31 |
@@ -104,11 +104,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 94 | [Two Tribes](https://open.spotify.com/track/7LoYetkzNkYMY9P6nB3POn) | [Frankie Goes To Hollywood](https://open.spotify.com/artist/1mZu3rO7qSD09GdDpePHhY) | [Welcome To The Pleasuredome](https://open.spotify.com/album/1MCV75JceAADVkn5oMhr2i) | 3:28 |
 | 95 | [Get It Girl](https://open.spotify.com/track/25r4UlV3tgDm2THEADmVz2) | [2 LIVE CREW](https://open.spotify.com/artist/58Dx4HPzeOO3dbpD9YYEes) | [2 Live Is What We Are](https://open.spotify.com/album/4xg0oeZUQ2s16xfc3UoYV2) | 3:54 |
 | 96 | [2 Minutes To Midnight](https://open.spotify.com/track/4fEhYC3SxSyMuRCF7Q74Bh) | [Iron Maiden](https://open.spotify.com/artist/6mdiAmATAx73kdxrNrnlao) | [Powerslave](https://open.spotify.com/album/6fCrI1VSvmjt5ncxsQUjzb) | 5:59 |
-| 97 | [Rock Box](https://open.spotify.com/track/06OGUEWXVLCpv8KjNKNwHn) | [Run–D.M.C.](https://open.spotify.com/artist/3CQIn7N5CuRDP8wEI7FiDA) | [Ultimate Run Dmc](https://open.spotify.com/album/2Cly7tOvZObQhoO0IGQ2X0) | 5:30 |
-| 98 | [Al\-Naafiysh \(The Soul\)](https://open.spotify.com/track/0aJlTQ8bEPdlj2b8Wsgp9O) | [Hashim](https://open.spotify.com/artist/6AWyFSk8mBekuHeotBV1Jx) | [Past Present Future \(Continuous DJ Mix By Baby Anne\)](https://open.spotify.com/album/4UhMMswfnOmw5aIwsuCUqs) | 4:54 |
+| 97 | [Al\-Naafiysh \(The Soul\)](https://open.spotify.com/track/0aJlTQ8bEPdlj2b8Wsgp9O) | [Hashim](https://open.spotify.com/artist/6AWyFSk8mBekuHeotBV1Jx) | [Past Present Future \(Continuous DJ Mix By Baby Anne\)](https://open.spotify.com/album/4UhMMswfnOmw5aIwsuCUqs) | 4:54 |
+| 98 | [Rock Box](https://open.spotify.com/track/06OGUEWXVLCpv8KjNKNwHn) | [Run–D.M.C.](https://open.spotify.com/artist/3CQIn7N5CuRDP8wEI7FiDA) | [Ultimate Run Dmc](https://open.spotify.com/album/2Cly7tOvZObQhoO0IGQ2X0) | 5:30 |
 | 99 | [Bassline](https://open.spotify.com/track/7LkFXCm3ppBwkf2IyQdw9W) | [Mantronix](https://open.spotify.com/artist/0grZF2s6ADKiTGwf8EVZEY) | [ALBUM THE](https://open.spotify.com/album/6kXB5fV9aoFb98Big55s1b) | 5:24 |
 | 100 | [Get Down Saturday Night](https://open.spotify.com/track/53nJu4yu1d2RAlktuPHnKq) | [Oliver Cheatham](https://open.spotify.com/artist/25MNkA39C5jjxApUl812ic) | [Party Night, Vol\. 1](https://open.spotify.com/album/2VyIue13DduTqi1DuXxphr) | 6:11 |
 | 101 | [Act Like You Know](https://open.spotify.com/track/057OXepOd9iu0BcPsA3ufX) | [Fat Larry's Band](https://open.spotify.com/artist/0DapOnrmvQGwToOmgk6Fz8) | [Breakin Out](https://open.spotify.com/album/6hqL5anxKEoaXiPSZkezut) | 0:48 |
 | 102 | [A Gozar Con Mi Combo](https://open.spotify.com/track/1Jrz51wVnENgdwmJw9qWv2) | [Cachao](https://open.spotify.com/artist/1Qa5p9ajnRIvq7bfsdtzqQ) | [Master Sessions Volume I](https://open.spotify.com/album/0YOruYXLt4ZpouDf9aOFHf) | 6:18 |
 
-Snapshot ID: `AAAAANc173xn3yoG5SUX0f97vxdSkqCi`
+Snapshot ID: `AAAAAJMdL0veHYQRekkVklAvbDYTFESQ`

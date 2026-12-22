@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPfZnc3p1Al+iixEp54ksUrTX3Lg",
+  "snapshot_id": "AAAAADPA/dllzrDlAqO+/eZoedCvkReb",
   "tracks": [
     {
       "added_at": null,
@@ -39,50 +39,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Self Aware",
-        "url": "https://open.spotify.com/album/7Cdqksm4yTfiq0EfKPa86M"
-      },
-      "artists": [
-        {
-          "name": "Temper City",
-          "url": "https://open.spotify.com/artist/5mHUmlJWkcoOk1NbjfrXWz"
-        }
-      ],
-      "duration_ms": 180740,
-      "name": "Self Aware",
-      "url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Akale",
-        "url": "https://open.spotify.com/album/2LQhZkamcL2YklCE2W9PdB"
-      },
-      "artists": [
-        {
-          "name": "Nevin Thomas",
-          "url": "https://open.spotify.com/artist/29t7mv5S6lSSOlVhPAFP2y"
-        },
-        {
-          "name": "Akhil Jifroom",
-          "url": "https://open.spotify.com/artist/75plEvjt52hf70SHFUfEQs"
-        },
-        {
-          "name": "Deepu Antony",
-          "url": "https://open.spotify.com/artist/1j4dHqdR16uFyGMyb3ecpT"
-        },
-        {
-          "name": "Irine ann",
-          "url": "https://open.spotify.com/artist/2cE6hK8CmfY2pnh7f3w00h"
-        }
-      ],
-      "duration_ms": 174315,
-      "name": "Akale",
-      "url": "https://open.spotify.com/track/7sNZfck5oFf1Rt1e8MCVIa"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "In Between Dreams",
         "url": "https://open.spotify.com/album/2B9q4KPjOEYu885Keo9dfX"
       },
@@ -99,18 +55,70 @@
     {
       "added_at": null,
       "album": {
-        "name": "Cleopatra",
-        "url": "https://open.spotify.com/album/26HAAGfOhnc0CqqcHoaQGD"
+        "name": "Sunday Holiday (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3zGoA8h9fFC49spg82FrK1"
       },
       "artists": [
         {
-          "name": "The Lumineers",
-          "url": "https://open.spotify.com/artist/16oZKvXb6WkQlVAjwo2Wbg"
+          "name": "Deepak Dev",
+          "url": "https://open.spotify.com/artist/5xLhn0Pjced0oiBuLUISr3"
+        },
+        {
+          "name": "Arvind Venugopal",
+          "url": "https://open.spotify.com/artist/3HVwgnV1o8772u3BtdhcHF"
+        },
+        {
+          "name": "Aparna Balamurali",
+          "url": "https://open.spotify.com/artist/6943ivF7xl25qWq9DzGZCR"
+        },
+        {
+          "name": "Jis Joy",
+          "url": "https://open.spotify.com/artist/7FHotFfqrNZqZUI12BphiT"
         }
       ],
-      "duration_ms": 160097,
-      "name": "Ophelia",
-      "url": "https://open.spotify.com/track/14AyWf6y7KlWWLfAjdKMKI"
+      "duration_ms": 266102,
+      "name": "Mazha Paadum",
+      "url": "https://open.spotify.com/track/7dI3nM7YEzr214pYfZgei4"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Make It Happen (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/5RbJ1jOe7KFVfbB5GOLhUT"
+      },
+      "artists": [
+        {
+          "name": "John Splithoff",
+          "url": "https://open.spotify.com/artist/7A2x4Urpc4VKF1pb7qnNqD"
+        }
+      ],
+      "duration_ms": 269626,
+      "name": "Raye",
+      "url": "https://open.spotify.com/track/1HCscV7IBGyxnaPh2jShMP"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Secret Lovers",
+        "url": "https://open.spotify.com/album/3Rl3G0o2hJjwV6nf4LbeHp"
+      },
+      "artists": [
+        {
+          "name": "Portugal Sunset",
+          "url": "https://open.spotify.com/artist/0VYkVtNVpg4A825DoAqgXF"
+        },
+        {
+          "name": "ODBLU",
+          "url": "https://open.spotify.com/artist/6AmNTXPYTR90WlrDRFLa02"
+        },
+        {
+          "name": "Brunette Drive",
+          "url": "https://open.spotify.com/artist/0mUntOdsZg21k8143AH9N3"
+        }
+      ],
+      "duration_ms": 117628,
+      "name": "Secret Lovers",
+      "url": "https://open.spotify.com/track/3znf2iImqF3EZ2w5LQLhL5"
     },
     {
       "added_at": null,
@@ -131,138 +139,78 @@
     {
       "added_at": null,
       "album": {
-        "name": "Godha (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3x9o4Eay2ciLKwncRQga8H"
+        "name": "Groove Therapy",
+        "url": "https://open.spotify.com/album/3xSvgav5fUUTKYFTLk9gMb"
       },
       "artists": [
         {
-          "name": "Shaan Rahman",
-          "url": "https://open.spotify.com/artist/42k1aOQmLqy5YQmqJ2zq8s"
-        },
-        {
-          "name": "Gowry Lekshmi",
-          "url": "https://open.spotify.com/artist/4Te1MOr4Y7E4lMvaeuyEjR"
-        },
-        {
-          "name": "Manu Manjith",
-          "url": "https://open.spotify.com/artist/2Ac7n5L5b7LMXonUHZRrWy"
+          "name": "Magnus Ferrell",
+          "url": "https://open.spotify.com/artist/5CljSCTqoS1Yu0tNJZJcKe"
         }
       ],
-      "duration_ms": 267876,
-      "name": "Aaro Nenjil",
-      "url": "https://open.spotify.com/track/3pV7GR1Diat03TAXGTDaXB"
+      "duration_ms": 156329,
+      "name": "Asleep Talking",
+      "url": "https://open.spotify.com/track/5dBXBY5CsYxEjC20ewA9EU"
     },
     {
       "added_at": null,
       "album": {
-        "name": "2018 (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3J2gTFZt1B5DITYXVXCEes"
+        "name": "Some Mad Hope",
+        "url": "https://open.spotify.com/album/45A2E1YR00sPSwxJw5d3qu"
       },
       "artists": [
         {
-          "name": "Nobin Paul",
-          "url": "https://open.spotify.com/artist/1IePb1XERqYnAqO9dWi2pf"
+          "name": "Matt Nathanson",
+          "url": "https://open.spotify.com/artist/4NGiEU3Pkd8ASRyQR30jcA"
+        }
+      ],
+      "duration_ms": 215173,
+      "name": "Come On Get Higher",
+      "url": "https://open.spotify.com/track/38YgZVHPWOWsKrsCXz6JyP"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Bethlehem Kudumba Unit (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5csusQmmo7K6fZmv2GmB0j"
+      },
+      "artists": [
+        {
+          "name": "Vishnu Vijay",
+          "url": "https://open.spotify.com/artist/2einniD11Dbvrwy5nWmn4p"
         },
         {
-          "name": "Joe Paul",
-          "url": "https://open.spotify.com/artist/2d87Ln0p2Bjipl9mzvlA2t"
+          "name": "Vinayak Sasikumar",
+          "url": "https://open.spotify.com/artist/51jfCC7m2rTGPDz06E2nvS"
         },
         {
           "name": "K. S. Harisankar",
           "url": "https://open.spotify.com/artist/4JXqxFqi9dxlsiXKZhKvzB"
-        }
-      ],
-      "duration_ms": 195513,
-      "name": "Venmegham - From \"2018\"",
-      "url": "https://open.spotify.com/track/1GcMVclJHbwwbGC6zBc2bJ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Vettom (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0Wchlrq7cvwXheaqgZVE9f"
-      },
-      "artists": [
-        {
-          "name": "Berny-Ignatius",
-          "url": "https://open.spotify.com/artist/425d9RrGSCIqwS6KV5rk1W"
         },
         {
-          "name": "M. G. Sreekumar",
-          "url": "https://open.spotify.com/artist/3wjaprBWmoSJn4KP9tgkxt"
-        },
-        {
-          "name": "Beeyar Prasad",
-          "url": "https://open.spotify.com/artist/4AyvoDyIONYzXeja6BRoQZ"
+          "name": "Poornima Kannan",
+          "url": "https://open.spotify.com/artist/2qqvEAKc5lcAjraG7dSCSm"
         }
       ],
-      "duration_ms": 259919,
-      "name": "Mazhathullikal - Version, 1",
-      "url": "https://open.spotify.com/track/2uRo33fBwWmnQAjFW2ukoK"
+      "duration_ms": 202843,
+      "name": "Varnajaalam",
+      "url": "https://open.spotify.com/track/05DrVgNaGTNehl0ra8g4M9"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Drops Of Jupiter",
-        "url": "https://open.spotify.com/album/6j6Zgm7vzAZegr48UppFVT"
+        "name": "Oh yeah?",
+        "url": "https://open.spotify.com/album/289GZwycrFReuNB706obBx"
       },
       "artists": [
         {
-          "name": "Train",
-          "url": "https://open.spotify.com/artist/3FUY2gzHeIiaesXtOAdB7A"
+          "name": "Steve Lacy",
+          "url": "https://open.spotify.com/artist/57vWImR43h4CaDao012Ofp"
         }
       ],
-      "duration_ms": 259933,
-      "name": "Drops of Jupiter (Tell Me)",
-      "url": "https://open.spotify.com/track/2hKdd3qO7cWr2Jo0Bcs0MA"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Helios",
-        "url": "https://open.spotify.com/album/4vm2WW6lqSlOjnrKkx0O3V"
-      },
-      "artists": [
-        {
-          "name": "A-Wall",
-          "url": "https://open.spotify.com/artist/56OjNTX2bkrdGcB0staUOV"
-        }
-      ],
-      "duration_ms": 224520,
-      "name": "Loverboy",
-      "url": "https://open.spotify.com/track/6BjDS1tNSBjposp5j9a3g4"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Linger / Heading For The Door (Sirius XM Session)",
-        "url": "https://open.spotify.com/album/2THNAoibV6yyuZcvaU9U5x"
-      },
-      "artists": [
-        {
-          "name": "Royel Otis",
-          "url": "https://open.spotify.com/artist/5b5bt4mZQpJMoCRbiQ7diH"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "Linger - SiriusXM Session",
-      "url": "https://open.spotify.com/track/2dono2Koz7DEvGwxUsmMLq"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Continuum",
-        "url": "https://open.spotify.com/album/2gR5VChCr7aKQ2Ybk6vpf3"
-      },
-      "artists": [
-        {
-          "name": "John Mayer",
-          "url": "https://open.spotify.com/artist/0hEurMDQu99nJRq8pTxO14"
-        }
-      ],
-      "duration_ms": 200573,
-      "name": "Waiting On the World to Change",
-      "url": "https://open.spotify.com/track/1lRmQ9D6oNYiuCXdGlKCs0"
+      "duration_ms": 170584,
+      "name": "oh yeah?",
+      "url": "https://open.spotify.com/track/22NHkFYbgxB2Zirj29Gbp8"
     },
     {
       "added_at": null,
@@ -283,122 +231,90 @@
     {
       "added_at": null,
       "album": {
-        "name": "Perfect Man",
-        "url": "https://open.spotify.com/album/1Oa19Clqi3niOnlDvz0v2F"
+        "name": "Pattam Pole (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1jyizIVZr5SLzMm5yKzE1E"
       },
       "artists": [
         {
-          "name": "Teddy Swims",
-          "url": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
-        }
-      ],
-      "duration_ms": 213690,
-      "name": "Perfect Man",
-      "url": "https://open.spotify.com/track/6Gf8utzDFG6eImqetkF0Px"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Pendulum (Expanded Edition)",
-        "url": "https://open.spotify.com/album/372cMadhAGlNuDnc8TssqF"
-      },
-      "artists": [
-        {
-          "name": "Creedence Clearwater Revival",
-          "url": "https://open.spotify.com/artist/3IYUhFvPQItj6xySrBmZkd"
-        }
-      ],
-      "duration_ms": 160133,
-      "name": "Have You Ever Seen The Rain",
-      "url": "https://open.spotify.com/track/2LawezPeJhN4AWuSB0GtAU"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Hey There Delilah (ft. L\u00d8L\u00d8)",
-        "url": "https://open.spotify.com/album/6yVtMd0swv4uJMgc9nC8hK"
-      },
-      "artists": [
-        {
-          "name": "Plain White T's",
-          "url": "https://open.spotify.com/artist/1g1yxsNVPhMUl9GrMjEb2o"
+          "name": "M. Jayachandran",
+          "url": "https://open.spotify.com/artist/67ra8R8hw9NkDyBaJBS2j6"
         },
-        {
-          "name": "L\u00d8L\u00d8",
-          "url": "https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0"
-        }
-      ],
-      "duration_ms": 232048,
-      "name": "Hey There Delilah (ft. L\u00d8L\u00d8)",
-      "url": "https://open.spotify.com/track/0FxTehUyzBC0cVGt3Fd0NJ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Mudhugauv",
-        "url": "https://open.spotify.com/album/1OvPYRHs7pRRBhU1tqdSTd"
-      },
-      "artists": [
         {
           "name": "Haricharan",
           "url": "https://open.spotify.com/artist/1QvyquqkuuwUzdszyoKIy4"
+        },
+        {
+          "name": "Mridula Warrier",
+          "url": "https://open.spotify.com/artist/6XtMSGKU7YkkK8Y9ENfHeh"
+        },
+        {
+          "name": "Santhosh Varma",
+          "url": "https://open.spotify.com/artist/57muzX4Ow2NbBL4nOa5bvp"
         }
       ],
-      "duration_ms": 295537,
-      "name": "Thoominnal",
-      "url": "https://open.spotify.com/track/6Mk3Saz6OCmOVCvwwAP89S"
+      "duration_ms": 291991,
+      "name": "Mazhaye Thoomazhaye",
+      "url": "https://open.spotify.com/track/28vMvTr88sI6XQgGgFHJ8r"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Jeevana",
-        "url": "https://open.spotify.com/album/1ncwCLpCIkwqE8BQ6tz4WI"
+        "name": "Easy Does It",
+        "url": "https://open.spotify.com/album/2EZsexfZ6Rys7I7ZB3sxIz"
       },
       "artists": [
         {
-          "name": "Swathy Manu",
-          "url": "https://open.spotify.com/artist/3CH8QjibeHbkVF9fC7TnQX"
-        },
-        {
-          "name": "Vijin Cholakkal",
-          "url": "https://open.spotify.com/artist/2WMJeAIHB2egsPOHpOTb9s"
-        },
-        {
-          "name": "K. S. Harisankar",
-          "url": "https://open.spotify.com/artist/4JXqxFqi9dxlsiXKZhKvzB"
-        },
-        {
-          "name": "Shinitha Sijith",
-          "url": "https://open.spotify.com/artist/1ZSLkRlthEnfnK09Be4sg3"
+          "name": "GoldFord",
+          "url": "https://open.spotify.com/artist/4I2QW85rkIhCRRZt1kuBqS"
         }
       ],
-      "duration_ms": 259213,
-      "name": "Jeevana",
-      "url": "https://open.spotify.com/track/7e76tfLZK1jI4ZjsRA6Bjp"
+      "duration_ms": 247648,
+      "name": "Easy Does It",
+      "url": "https://open.spotify.com/track/70v1ILapgu1QnTlOyKGrJr"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Mayaanadhi (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0SGeHOVlTkVR9asfHM194p"
+        "name": "Bachelor Party (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/0C8kdqLmhNn433zkBAmPxc"
       },
       "artists": [
         {
-          "name": "Rex Vijayan",
-          "url": "https://open.spotify.com/artist/0LbVwcfU9ifwvdgDPLgOxZ"
+          "name": "Rahul Raj",
+          "url": "https://open.spotify.com/artist/4kbWDG96QZ2HkyVl9l1EmL"
         },
         {
-          "name": "Shahabaz Aman",
-          "url": "https://open.spotify.com/artist/0ef7C50MIK4GSqlk2WnOGk"
+          "name": "Shreya Ghoshal",
+          "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
         },
         {
-          "name": "Anwar Ali",
-          "url": "https://open.spotify.com/artist/6ccDjsU6h03TcrKOvBeiu2"
+          "name": "Nikhil Mathew",
+          "url": "https://open.spotify.com/artist/3sExEGzTr5aOXXnxu7JJx7"
+        },
+        {
+          "name": "Rafeeq Ahamed",
+          "url": "https://open.spotify.com/artist/0XeydqmCIhwtjgY4NA8821"
         }
       ],
-      "duration_ms": 262000,
-      "name": "Mayaanadhi",
-      "url": "https://open.spotify.com/track/19LxpRXweNslcQX0r0HB3C"
+      "duration_ms": 261043,
+      "name": "Kaarmukilil",
+      "url": "https://open.spotify.com/track/7uuHrYna4GJlHIhHFllNAU"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Raye (Stripped)",
+        "url": "https://open.spotify.com/album/43VAoFtqLVkM3Nr0ISkm4t"
+      },
+      "artists": [
+        {
+          "name": "John Splithoff",
+          "url": "https://open.spotify.com/artist/7A2x4Urpc4VKF1pb7qnNqD"
+        }
+      ],
+      "duration_ms": 264000,
+      "name": "Raye - Stripped",
+      "url": "https://open.spotify.com/track/1yzK6x0R0nzyGwmrAKiXqY"
     },
     {
       "added_at": null,
@@ -431,186 +347,314 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ohm Shanthi Oshaana (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0BDiUn2Hxac9orinntjcLo"
+        "name": "Waking Up (2026 Remastered)",
+        "url": "https://open.spotify.com/album/20xFTZ9Qgzt2w2h2K1xYz2"
       },
       "artists": [
         {
-          "name": "Rinu Razak",
-          "url": "https://open.spotify.com/artist/50D213xbjsM2PiMW9Fq10H"
+          "name": "OneRepublic",
+          "url": "https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ"
         }
       ],
-      "duration_ms": 191489,
-      "name": "Mounam Chorum Neram",
-      "url": "https://open.spotify.com/track/27e6xvRx9CiwEaHSwhQq64"
+      "duration_ms": 224693,
+      "name": "Secrets - 2026 Remastered",
+      "url": "https://open.spotify.com/track/7jMHa752w5Wvpe3PzC1zJD"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Night Drive Malayalam",
-        "url": "https://open.spotify.com/album/5kPkNriE6s82jwM0w7wKM6"
+        "name": "Awaara (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/0UKhCWkRL6X4Kwbjz8Pf0q"
       },
       "artists": [
         {
-          "name": "Sachin Warrier",
-          "url": "https://open.spotify.com/artist/7wkeZcQtvDAeGvrTQO2hfK"
+          "name": "Yuvan Shankar Raja",
+          "url": "https://open.spotify.com/artist/6AiX12wXdXFoGJ2vk8zBjy"
         },
         {
-          "name": "Ashwin Gopakumar",
-          "url": "https://open.spotify.com/artist/1hpyyRiZdBInZdL1l1FURg"
-        },
-        {
-          "name": "Sneha Warrier",
-          "url": "https://open.spotify.com/artist/06M8p7KH71tTy4t9A5L3qS"
-        },
-        {
-          "name": "Anu Elizabeth Jose",
-          "url": "https://open.spotify.com/artist/1anNgJEsUGKrS0i7P7Ck8c"
-        }
-      ],
-      "duration_ms": 261949,
-      "name": "Payye Veesum (From ''Aanandam'')",
-      "url": "https://open.spotify.com/track/01zU6vLg7eJ6KaNZ53Ovcj"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Hasee Toh Phasee (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3PxXJhlxSQkj8JO7IXy0FE"
-      },
-      "artists": [
-        {
-          "name": "Vishal-Shekhar",
-          "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
-        },
-        {
-          "name": "Sanam Puri",
-          "url": "https://open.spotify.com/artist/5kiKQJrz4BT7vFWVECAmHH"
-        },
-        {
-          "name": "Shipra Goyal",
-          "url": "https://open.spotify.com/artist/7gOZcXPfLtLbFgUyHGV7cZ"
-        }
-      ],
-      "duration_ms": 303640,
-      "name": "Ishq Bulaava",
-      "url": "https://open.spotify.com/track/1fkjRQA8wXPPyxqYLbxuqy"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Saguni (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5lEelRcinx1FP50bEOmV14"
-      },
-      "artists": [
-        {
-          "name": "Sonu Nigam",
-          "url": "https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2"
-        },
-        {
-          "name": "G. V. Prakash",
-          "url": "https://open.spotify.com/artist/5VVN3xZw1i2qihfITZlvCZ"
+          "name": "Rahul Nambiar",
+          "url": "https://open.spotify.com/artist/5a2WF7juQ5oilpZCqikRtP"
         },
         {
           "name": "Saindhavi",
           "url": "https://open.spotify.com/artist/6rEXjeIJ0wL6BFdo8CRcit"
+        },
+        {
+          "name": "Vennelakanti",
+          "url": "https://open.spotify.com/artist/2BJEnjcz5E2JuIdpwSXwwQ"
         }
       ],
-      "duration_ms": 330080,
-      "name": "Manasellam Mazhaiye",
-      "url": "https://open.spotify.com/track/730CeTdi1IQ4lWy89DISnx"
+      "duration_ms": 266773,
+      "name": "Arere Vaanaa",
+      "url": "https://open.spotify.com/track/62UqZv8jJwfXpKENrnk8OJ"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Diamond Necklace (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/1pES9gV0PaUXVRCqKp8BBc"
+        "name": "Kaadhal En Kaviye (From \"Salmon 3D - Tamil\")",
+        "url": "https://open.spotify.com/album/4DdGD0L3UrmJnsw5Vr9VbR"
       },
       "artists": [
         {
-          "name": "Vidyasagar",
-          "url": "https://open.spotify.com/artist/5TB837uKG65w8Jnz5D0bS5"
+          "name": "Sid Sriram",
+          "url": "https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN"
         },
         {
-          "name": "Nivas",
-          "url": "https://open.spotify.com/artist/4xhaMczwBV4FBeTAxr6I7O"
+          "name": "Sreejith Edavana",
+          "url": "https://open.spotify.com/artist/1m9rpvDVv7rftegCQDIESg"
         },
         {
-          "name": "Rafeeq Ahamed",
-          "url": "https://open.spotify.com/artist/0XeydqmCIhwtjgY4NA8821"
+          "name": "Navin Kannan",
+          "url": "https://open.spotify.com/artist/3wVQcIbAURstU5Yhxc5K8C"
         }
       ],
-      "duration_ms": 254119,
-      "name": "Nilaamalare",
-      "url": "https://open.spotify.com/track/3KHZLNuUkmV6m7KgJbHxFv"
+      "duration_ms": 280000,
+      "name": "Kaadhal En Kaviye (From \"Salmon 3D - Tamil\")",
+      "url": "https://open.spotify.com/track/5GWsajZGR8H7iOj8ufhLFB"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Evergreen Malayalam Love Anthems",
-        "url": "https://open.spotify.com/album/6aUAaDGfOGGnCOQQTFfFDp"
+        "name": "Bethlehem Kudumba Unit (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5csusQmmo7K6fZmv2GmB0j"
       },
       "artists": [
         {
-          "name": "Deepak Dev",
-          "url": "https://open.spotify.com/artist/5xLhn0Pjced0oiBuLUISr3"
+          "name": "Vishnu Vijay",
+          "url": "https://open.spotify.com/artist/2einniD11Dbvrwy5nWmn4p"
         },
         {
-          "name": "Shankar Mahadevan",
-          "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a"
+          "name": "Suhail Koya",
+          "url": "https://open.spotify.com/artist/1d3zWx1pD19ZF60KcVUPYv"
         },
+        {
+          "name": "Aparna Harikumar",
+          "url": "https://open.spotify.com/artist/7LNUzNqFRlLgmF05m4yyXK"
+        },
+        {
+          "name": "K. S. Harisankar",
+          "url": "https://open.spotify.com/artist/4JXqxFqi9dxlsiXKZhKvzB"
+        }
+      ],
+      "duration_ms": 198625,
+      "name": "Indrajaalam",
+      "url": "https://open.spotify.com/track/1rHmKDd73MhOXm4xzFSOBd"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "June (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/0zXpy2AS7crC9i1W03SHmT"
+      },
+      "artists": [
+        {
+          "name": "Ifthi",
+          "url": "https://open.spotify.com/artist/1dr6zhUavALTWCV9gIY4qV"
+        },
+        {
+          "name": "Vinayak Sasikumar",
+          "url": "https://open.spotify.com/artist/51jfCC7m2rTGPDz06E2nvS"
+        },
+        {
+          "name": "Sooraj Santhosh",
+          "url": "https://open.spotify.com/artist/66PGnr0hE7ZIcWir6IwitB"
+        },
+        {
+          "name": "Anne Amie",
+          "url": "https://open.spotify.com/artist/00PnAePD5EyBOROxnfX68x"
+        }
+      ],
+      "duration_ms": 303585,
+      "name": "Adyam Thammil",
+      "url": "https://open.spotify.com/track/5Ye5VX2e1B61Bx5GwZYPNd"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Aaro Nee Aaro (From \"Urumi\")",
+        "url": "https://open.spotify.com/album/1WtXHHSZw4znxNLuIURgmd"
+      },
+      "artists": [
         {
           "name": "Shweta Mohan",
           "url": "https://open.spotify.com/artist/1rdQOMFFtoskDXXUVjiGo9"
+        },
+        {
+          "name": "K. J. Yesudas",
+          "url": "https://open.spotify.com/artist/2wPsNCwhEGb0KvChZ5DD52"
+        },
+        {
+          "name": "Deepak Dev",
+          "url": "https://open.spotify.com/artist/5xLhn0Pjced0oiBuLUISr3"
         },
         {
           "name": "Kaithapram",
           "url": "https://open.spotify.com/artist/755XJ9EAGeezpOuX87TlbF"
         }
       ],
-      "duration_ms": 305400,
-      "name": "Sayyaave (From ''Christian Brothers'')",
-      "url": "https://open.spotify.com/track/2vw0XURInCMur80XzYDRCV"
+      "duration_ms": 379787,
+      "name": "Aaro Nee Aaro (From \"Urumi\")",
+      "url": "https://open.spotify.com/track/0I4P8Ugxrl3gLxJpun4sX3"
     },
     {
       "added_at": null,
       "album": {
-        "name": "The Script",
-        "url": "https://open.spotify.com/album/1r5J0N6Ep181K0i8YuTYgO"
+        "name": "Neram (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5zEO7lQavgGnCcrQthxujb"
       },
       "artists": [
         {
-          "name": "The Script",
-          "url": "https://open.spotify.com/artist/3AQRLZ9PuTAozP28Skbq8V"
+          "name": "Rajesh Murugesan",
+          "url": "https://open.spotify.com/artist/0dbzsYBJZ4XZUcrgts3kWf"
+        },
+        {
+          "name": "Sachin Warrier",
+          "url": "https://open.spotify.com/artist/7wkeZcQtvDAeGvrTQO2hfK"
         }
       ],
-      "duration_ms": 261426,
-      "name": "Breakeven",
-      "url": "https://open.spotify.com/track/285hMzLhJwHVLe9QT9qilk"
+      "duration_ms": 280760,
+      "name": "Vaathil Melle",
+      "url": "https://open.spotify.com/track/0WGZNNJzKRZJrRr7aasepC"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Ezra",
-        "url": "https://open.spotify.com/album/3JqHtKZG9rGWsmZdWhbFbR"
+        "name": "Kannodu (Live)",
+        "url": "https://open.spotify.com/album/1C1whckbFcGGOUqzySzALK"
       },
       "artists": [
+        {
+          "name": "Job Kurian",
+          "url": "https://open.spotify.com/artist/4rJY6amSC7TWtV9oifBnrS"
+        },
+        {
+          "name": "Mridula Warrier",
+          "url": "https://open.spotify.com/artist/6XtMSGKU7YkkK8Y9ENfHeh"
+        }
+      ],
+      "duration_ms": 217777,
+      "name": "Kannodu - Live",
+      "url": "https://open.spotify.com/track/5daE0LYn2yQquJ9BUTma2f"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Valentines Day Special Vol 1",
+        "url": "https://open.spotify.com/album/0Wd16lDjigxtuFvHGJbWGn"
+      },
+      "artists": [
+        {
+          "name": "Chinmayi",
+          "url": "https://open.spotify.com/artist/5UJ2sHO2ELrgW6aXeRLTQQ"
+        },
         {
           "name": "Haricharan",
           "url": "https://open.spotify.com/artist/1QvyquqkuuwUzdszyoKIy4"
-        },
-        {
-          "name": "Rahul Raj",
-          "url": "https://open.spotify.com/artist/4kbWDG96QZ2HkyVl9l1EmL"
-        },
-        {
-          "name": "B.K. Harinarayanan",
-          "url": "https://open.spotify.com/artist/2NwWBme8V5okH9vQWrNxAV"
         }
       ],
-      "duration_ms": 256078,
-      "name": "Lailakame",
-      "url": "https://open.spotify.com/track/6sdFD2tvkP5Pd93y33qaQg"
+      "duration_ms": 275399,
+      "name": "Neeyen Vennila (From \"Cousins\")",
+      "url": "https://open.spotify.com/track/213ThLVDCjXLGaizjE6Ydo"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mayaanadhi (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/0SGeHOVlTkVR9asfHM194p"
+      },
+      "artists": [
+        {
+          "name": "Rex Vijayan",
+          "url": "https://open.spotify.com/artist/0LbVwcfU9ifwvdgDPLgOxZ"
+        },
+        {
+          "name": "Shahabaz Aman",
+          "url": "https://open.spotify.com/artist/0ef7C50MIK4GSqlk2WnOGk"
+        },
+        {
+          "name": "Anwar Ali",
+          "url": "https://open.spotify.com/artist/6ccDjsU6h03TcrKOvBeiu2"
+        }
+      ],
+      "duration_ms": 262000,
+      "name": "Mayaanadhi",
+      "url": "https://open.spotify.com/track/19LxpRXweNslcQX0r0HB3C"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Helios",
+        "url": "https://open.spotify.com/album/4vm2WW6lqSlOjnrKkx0O3V"
+      },
+      "artists": [
+        {
+          "name": "A-Wall",
+          "url": "https://open.spotify.com/artist/56OjNTX2bkrdGcB0staUOV"
+        }
+      ],
+      "duration_ms": 224520,
+      "name": "Loverboy",
+      "url": "https://open.spotify.com/track/6BjDS1tNSBjposp5j9a3g4"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Make It Happen (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/5RbJ1jOe7KFVfbB5GOLhUT"
+      },
+      "artists": [
+        {
+          "name": "John Splithoff",
+          "url": "https://open.spotify.com/artist/7A2x4Urpc4VKF1pb7qnNqD"
+        }
+      ],
+      "duration_ms": 216776,
+      "name": "Sing to You - Acoustic",
+      "url": "https://open.spotify.com/track/1pVz7AJO2UZd5ouOhoIlhS"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Paiya (Deluxe Edition) [Original Motion Picture Soundtrack]",
+        "url": "https://open.spotify.com/album/6nsiNsRfpWSQ9dR9zrZK4r"
+      },
+      "artists": [
+        {
+          "name": "Yuvan Shankar Raja",
+          "url": "https://open.spotify.com/artist/6AiX12wXdXFoGJ2vk8zBjy"
+        },
+        {
+          "name": "Rahul Nambiar",
+          "url": "https://open.spotify.com/artist/5a2WF7juQ5oilpZCqikRtP"
+        },
+        {
+          "name": "Saindhavi",
+          "url": "https://open.spotify.com/artist/6rEXjeIJ0wL6BFdo8CRcit"
+        },
+        {
+          "name": "Na.Muthukumar",
+          "url": "https://open.spotify.com/artist/3xRtandQusLOaCPqLJ0ia2"
+        }
+      ],
+      "duration_ms": 267120,
+      "name": "Adada Mazhaida",
+      "url": "https://open.spotify.com/track/1wVKhymlMQB1mwVmp2KgAn"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "You Make Me Feel Like Dancing",
+        "url": "https://open.spotify.com/album/09K9mKYOaczMsIWFHc6ywI"
+      },
+      "artists": [
+        {
+          "name": "Sam James",
+          "url": "https://open.spotify.com/artist/22PU1TSXSiqGGk4mSVMxYj"
+        }
+      ],
+      "duration_ms": 140914,
+      "name": "You Make Me Feel Like Dancing",
+      "url": "https://open.spotify.com/track/4v3PQiM30Er0PNxHWSGI4L"
     },
     {
       "added_at": null,
@@ -639,50 +683,54 @@
     {
       "added_at": null,
       "album": {
-        "name": "Some Mad Hope",
-        "url": "https://open.spotify.com/album/45A2E1YR00sPSwxJw5d3qu"
+        "name": "Maradona (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/4ofLMJdht02T6MNeXwT8zw"
       },
       "artists": [
         {
-          "name": "Matt Nathanson",
-          "url": "https://open.spotify.com/artist/4NGiEU3Pkd8ASRyQR30jcA"
+          "name": "Sushin Shyam",
+          "url": "https://open.spotify.com/artist/1qFp8zDvsXyCsC5dqz8X4S"
+        },
+        {
+          "name": "Neha S. Nair",
+          "url": "https://open.spotify.com/artist/1Ixc8hKrbw01MHtuP6SNUH"
+        },
+        {
+          "name": "Vinayak Sasikumar",
+          "url": "https://open.spotify.com/artist/51jfCC7m2rTGPDz06E2nvS"
         }
       ],
-      "duration_ms": 215173,
-      "name": "Come On Get Higher",
-      "url": "https://open.spotify.com/track/38YgZVHPWOWsKrsCXz6JyP"
+      "duration_ms": 228484,
+      "name": "Nilapakshi Happy Version",
+      "url": "https://open.spotify.com/track/6GuUpRsSJAhdkwWGoW9Kfx"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Hits Of Najim Arshad",
-        "url": "https://open.spotify.com/album/2xPIlnovIZcmAQH9ttuJvV"
+        "name": "Vijay Superum Pournamiyum (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/6h2qb38TdocuQ2wRqLPnsR"
       },
       "artists": [
         {
-          "name": "Najim Arshad",
-          "url": "https://open.spotify.com/artist/4v0D49goEdstHHCMMlbpt1"
-        }
-      ],
-      "duration_ms": 194584,
-      "name": "Kanavukalil (from \"Philips & The Monkey Pen\")",
-      "url": "https://open.spotify.com/track/5TPqA5Ro6Dw4meQy60euxp"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Neighborhood",
-        "url": "https://open.spotify.com/album/2czw39c3tnWgHqTh5IXRiA"
-      },
-      "artists": [
+          "name": "Prince George",
+          "url": "https://open.spotify.com/artist/3Xh6eQ2RZtdSvsbpLHFKu0"
+        },
         {
-          "name": "Scott Helman",
-          "url": "https://open.spotify.com/artist/2LgklPXmvWVOQfzPVkuChg"
+          "name": "Vijay Yesudas",
+          "url": "https://open.spotify.com/artist/0aUQnP4HhUQXcurZl9GJIA"
+        },
+        {
+          "name": "Shweta Mohan",
+          "url": "https://open.spotify.com/artist/1rdQOMFFtoskDXXUVjiGo9"
+        },
+        {
+          "name": "Jis Joy",
+          "url": "https://open.spotify.com/artist/7FHotFfqrNZqZUI12BphiT"
         }
       ],
-      "duration_ms": 235784,
-      "name": "The Neighborhood",
-      "url": "https://open.spotify.com/track/6Qp9lGCDdiASYObxtvyhC6"
+      "duration_ms": 218610,
+      "name": "Etho Mazhayil",
+      "url": "https://open.spotify.com/track/2JFbo509zqV4yJOX0WYJ0Q"
     },
     {
       "added_at": null,
@@ -707,90 +755,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Make It Happen (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/5RbJ1jOe7KFVfbB5GOLhUT"
+        "name": "Philips & The Monkey Pen",
+        "url": "https://open.spotify.com/album/7bhjYCx6yderYbObM12UZ7"
       },
       "artists": [
         {
-          "name": "John Splithoff",
-          "url": "https://open.spotify.com/artist/7A2x4Urpc4VKF1pb7qnNqD"
+          "name": "Neha Venugopal",
+          "url": "https://open.spotify.com/artist/5UN71z4zK3sryzvO1aLUWz"
         }
       ],
-      "duration_ms": 269626,
-      "name": "Raye",
-      "url": "https://open.spotify.com/track/1HCscV7IBGyxnaPh2jShMP"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Alone In Iz World",
-        "url": "https://open.spotify.com/album/4aM85igbrBcoRZVt7L11Zn"
-      },
-      "artists": [
-        {
-          "name": "Israel Kamakawiwo'ole",
-          "url": "https://open.spotify.com/artist/4ogvuDRerGhZfSf7TtzHlr"
-        }
-      ],
-      "duration_ms": 211933,
-      "name": "Over the Rainbow",
-      "url": "https://open.spotify.com/track/3oQomOPRNQ5NVFUmLJHbAV"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Kinavu Kondu (From \"Sudani from Nigeria\")",
-        "url": "https://open.spotify.com/album/1Bxqjv1YL4gSUA4XIYQQNx"
-      },
-      "artists": [
-        {
-          "name": "Rex Vijayan",
-          "url": "https://open.spotify.com/artist/0LbVwcfU9ifwvdgDPLgOxZ"
-        },
-        {
-          "name": "Imam Majboor",
-          "url": "https://open.spotify.com/artist/13LVlmMKM93b4a4ndrqJkw"
-        }
-      ],
-      "duration_ms": 256475,
-      "name": "Kinavu Kondu - From \"Sudani from Nigeria\"",
-      "url": "https://open.spotify.com/track/3pkS51szEkyV95IzjXzDbV"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Cocktail",
-        "url": "https://open.spotify.com/album/5PBx55q0J0OJibdnmrZ8hJ"
-      },
-      "artists": [
-        {
-          "name": "Vijay Yesudas",
-          "url": "https://open.spotify.com/artist/0aUQnP4HhUQXcurZl9GJIA"
-        },
-        {
-          "name": "Thulasi Yatheendran",
-          "url": "https://open.spotify.com/artist/3QCUJLeanvia03CncmolLY"
-        }
-      ],
-      "duration_ms": 328514,
-      "name": "Neeyam Thanalinu (Duet)",
-      "url": "https://open.spotify.com/track/3bUYljqi8D8QXa1DrnXiNH"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Cheers to the Fall",
-        "url": "https://open.spotify.com/album/6Blubl1glavmervPJa3QVs"
-      },
-      "artists": [
-        {
-          "name": "Andra Day",
-          "url": "https://open.spotify.com/artist/1c4rxrxy8eDLvMVL1DTiBe"
-        }
-      ],
-      "duration_ms": 253342,
-      "name": "Rise Up",
-      "url": "https://open.spotify.com/track/0tV8pOpiNsKqUys0ilUcXz"
+      "duration_ms": 244871,
+      "name": "En Kanimalare -Female (From \"Philips & The Monkey Pen\")",
+      "url": "https://open.spotify.com/track/3bErmazUgVGTJPWrbQjgXf"
     },
     {
       "added_at": null,
@@ -819,210 +795,282 @@
     {
       "added_at": null,
       "album": {
-        "name": "Nee Himamazhayayi (From \"Edakkad Battalion 06\") (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/4K0Xf9Cz0LgNq7e3WiOgpt"
+        "name": "Sana - Aaro Nee (From \"Think Specials\")",
+        "url": "https://open.spotify.com/album/77I3U74J8dFJ2T3H1eWCsH"
       },
       "artists": [
         {
-          "name": "Kailas",
-          "url": "https://open.spotify.com/artist/2y67yyQYTtfZsXMP6CmZ61"
+          "name": "Sharan Rajamohanan",
+          "url": "https://open.spotify.com/artist/1T7PhOdpNZ3sOUM7r6Qqkt"
         },
         {
-          "name": "B.K. Harinarayanan",
-          "url": "https://open.spotify.com/artist/2NwWBme8V5okH9vQWrNxAV"
+          "name": "Anand Sankar",
+          "url": "https://open.spotify.com/artist/5a6vjcYewFeGYRnHLVF23k"
+        }
+      ],
+      "duration_ms": 229565,
+      "name": "Sana - Aaro Nee - From \"Think Specials\"",
+      "url": "https://open.spotify.com/track/3sFi34K2RKSTqEFLQ7HVLl"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sedaka's Back",
+        "url": "https://open.spotify.com/album/3Y87sSDrqKGaBbuJJ688Tt"
+      },
+      "artists": [
+        {
+          "name": "Neil Sedaka",
+          "url": "https://open.spotify.com/artist/5N6GwJzOcOY5kv8p0NjhYL"
+        }
+      ],
+      "duration_ms": 173706,
+      "name": "Laughter In The Rain",
+      "url": "https://open.spotify.com/track/3BB9X2iano4KjZY1u9Kc12"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "kinda",
+        "url": "https://open.spotify.com/album/42jFcn7WDz3hkdkEUUQaM7"
+      },
+      "artists": [
+        {
+          "name": "LANY",
+          "url": "https://open.spotify.com/artist/49tQo2QULno7gxHutgccqF"
+        }
+      ],
+      "duration_ms": 185922,
+      "name": "pink skies",
+      "url": "https://open.spotify.com/track/6BZ6pl5bczDc3cMF1kBaOy"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Expression Queen Trisha",
+        "url": "https://open.spotify.com/album/5QnrY0J2XNF0HtiMVihQOd"
+      },
+      "artists": [
+        {
+          "name": "K. S. Chithra",
+          "url": "https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH"
         },
         {
-          "name": "K. S. Harisankar",
-          "url": "https://open.spotify.com/artist/4JXqxFqi9dxlsiXKZhKvzB"
+          "name": "Raqeeb Alam",
+          "url": "https://open.spotify.com/artist/510EnwpC7W7qijFHEicQ9N"
+        }
+      ],
+      "duration_ms": 332578,
+      "name": "Nuvvasthanante",
+      "url": "https://open.spotify.com/track/3W7k0En89rd0nvOieGPmHF"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mizhiyil (From \"Mayaanadhi\")",
+        "url": "https://open.spotify.com/album/3I22ZBWqS5XR2Ii9SjUa8L"
+      },
+      "artists": [
+        {
+          "name": "Rex Vijayan",
+          "url": "https://open.spotify.com/artist/0LbVwcfU9ifwvdgDPLgOxZ"
         },
         {
-          "name": "Nithya Mammen",
-          "url": "https://open.spotify.com/artist/2owqnucVjlA9rzjTti9B0P"
-        }
-      ],
-      "duration_ms": 304684,
-      "name": "Nee Himamazhayayi (From \"Edakkad Battalion 06\") - Original Motion Picture Soundtrack",
-      "url": "https://open.spotify.com/track/5Q5FBOiQKXuh3Tm1CmDvCy"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Think I'm in Love",
-        "url": "https://open.spotify.com/album/1pBwNKwoohrgvuOTeQLPJh"
-      },
-      "artists": [
-        {
-          "name": "Alex Lambert",
-          "url": "https://open.spotify.com/artist/6iQBhWmcQcl9s4w1hL5lnN"
-        }
-      ],
-      "duration_ms": 181276,
-      "name": "Think I'm in Love",
-      "url": "https://open.spotify.com/track/3xeC425dYUQNIlT6LeyUn7"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Monsoon Rhapsody",
-        "url": "https://open.spotify.com/album/7qmQ5iYgxZ3oB6f7hygRla"
-      },
-      "artists": [
-        {
-          "name": "Unni Menon",
-          "url": "https://open.spotify.com/artist/1EYD74wB45dOQXt27hh144"
-        }
-      ],
-      "duration_ms": 255997,
-      "name": "Mazhaneer Thullikal (Male) (from \"Beautiful (Malayalam Film)\")",
-      "url": "https://open.spotify.com/track/2Zjv5MQK3gds2FRT4sWM9h"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Maragatha Naanayam (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/2ZD93IwA101GrvSLMwG3Sj"
-      },
-      "artists": [
-        {
-          "name": "Dhibu Ninan Thomas",
-          "url": "https://open.spotify.com/artist/1QHr8p3h0ayWLaaYK0X6bi"
+          "name": "Shahabaz Aman",
+          "url": "https://open.spotify.com/artist/0ef7C50MIK4GSqlk2WnOGk"
         },
         {
-          "name": "Pradeep Kumar",
-          "url": "https://open.spotify.com/artist/15ClyGUe5g2vllncIC4tp6"
+          "name": "Anwar Ali",
+          "url": "https://open.spotify.com/artist/6ccDjsU6h03TcrKOvBeiu2"
         }
       ],
-      "duration_ms": 276250,
-      "name": "Nee Kavithaigala",
-      "url": "https://open.spotify.com/track/6R0FwF48PO2BrdZpLeWi42"
+      "duration_ms": 238067,
+      "name": "Mizhiyil",
+      "url": "https://open.spotify.com/track/0NeuppGn6Ch953utOU1cGl"
     },
     {
       "added_at": null,
       "album": {
-        "name": "I Can See Clearly Now",
-        "url": "https://open.spotify.com/album/2ZdUVurLZBrEphCLzX7MdU"
+        "name": "Naan Ee",
+        "url": "https://open.spotify.com/album/07IjYukV2UJtIAaGfHK3gm"
       },
       "artists": [
         {
-          "name": "Johnny Nash",
-          "url": "https://open.spotify.com/artist/0nAVvgfE9yI4DwvMiYwk8a"
-        }
-      ],
-      "duration_ms": 164733,
-      "name": "I Can See Clearly Now - Edit",
-      "url": "https://open.spotify.com/track/0DcrhZ12WcCqruCs8ibXSf"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "I've Tried Everything But Therapy (Part 2)",
-        "url": "https://open.spotify.com/album/6kvSdLjli85tMwW4jlCN0o"
-      },
-      "artists": [
-        {
-          "name": "Teddy Swims",
-          "url": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
-        }
-      ],
-      "duration_ms": 159068,
-      "name": "She Loves the Rain",
-      "url": "https://open.spotify.com/track/6n6IzBGcMZA1p1zMln7n9x"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Varsham",
-        "url": "https://open.spotify.com/album/2uzqFkMiIqehWSDfbpWfbW"
-      },
-      "artists": [
-        {
-          "name": "Devi Sri Prasad",
-          "url": "https://open.spotify.com/artist/5sSzCxHtgL82pYDvx2QyEU"
+          "name": "Karthik",
+          "url": "https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD"
         },
         {
-          "name": "S.P. Charan",
-          "url": "https://open.spotify.com/artist/1BIAyVQxDuYrMqZ8H1Faja"
-        },
-        {
-          "name": "Sumangaly",
-          "url": "https://open.spotify.com/artist/0WpkyIAATl5W540KCSEUwX"
-        },
-        {
-          "name": "Sirivennela Seetharama Sastry",
-          "url": "https://open.spotify.com/artist/6AgipdEVghvFGPxilhdrBO"
+          "name": "G Sahithi",
+          "url": "https://open.spotify.com/artist/15u4xrCOabOxWo1Yq0OXmu"
         }
       ],
-      "duration_ms": 319993,
-      "name": "Mellaga",
-      "url": "https://open.spotify.com/track/4F0uq09fKad99msF2x3BQm"
+      "duration_ms": 188940,
+      "name": "Veesum Velichathile",
+      "url": "https://open.spotify.com/track/5qk7iSLXxy8a5pRa4WgABg"
     },
     {
       "added_at": null,
       "album": {
-        "name": "sometime",
-        "url": "https://open.spotify.com/album/6j41NWZfQO5EIAgcl8EcCn"
+        "name": "Chennai Express",
+        "url": "https://open.spotify.com/album/7H9Da8ttAlM41X9wKDr9X2"
       },
       "artists": [
         {
-          "name": "Jiwon",
-          "url": "https://open.spotify.com/artist/4LyqJpHI1a45aZHIkVRBSQ"
+          "name": "Vishal-Shekhar",
+          "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
+        },
+        {
+          "name": "Amitabh Bhattacharya",
+          "url": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
+        },
+        {
+          "name": "Anusha Mani",
+          "url": "https://open.spotify.com/artist/03yzClwzHK7M7wiQMQixry"
         }
       ],
-      "duration_ms": 182009,
-      "name": "sometime",
-      "url": "https://open.spotify.com/track/5I4TwMP9M9yPkMvJ8fBdet"
+      "duration_ms": 252963,
+      "name": "Tera Rastaa Chhodoon Na",
+      "url": "https://open.spotify.com/track/3zm4wlfbYW9p4mzK8rMIB8"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Premam",
-        "url": "https://open.spotify.com/album/5gkkfFiedjuYeCM0v4IlZu"
+        "name": "3 (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3KxiTZwnVuot6XVWRqh4PZ"
       },
       "artists": [
+        {
+          "name": "Anirudh Ravichander",
+          "url": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
+        },
         {
           "name": "Vijay Yesudas",
           "url": "https://open.spotify.com/artist/0aUQnP4HhUQXcurZl9GJIA"
         },
         {
-          "name": "Rajesh Murugesan",
-          "url": "https://open.spotify.com/artist/0dbzsYBJZ4XZUcrgts3kWf"
+          "name": "Shweta Mohan",
+          "url": "https://open.spotify.com/artist/1rdQOMFFtoskDXXUVjiGo9"
         },
         {
-          "name": "Shabareesh Varma",
-          "url": "https://open.spotify.com/artist/7hSF5IJpSsH6PVSrqJfqki"
+          "name": "Dhanush",
+          "url": "https://open.spotify.com/artist/2F3KtUVtrt2GLjcl6pB4cz"
         }
       ],
-      "duration_ms": 316419,
-      "name": "Malare",
-      "url": "https://open.spotify.com/track/4Hvf9xIeJWp5p9FkJerQhN"
+      "duration_ms": 264506,
+      "name": "Nee Paartha Vizhigal - The Touch of Love",
+      "url": "https://open.spotify.com/track/0xttqqTj7ZAGyVkfOYxQ4F"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Sunday Holiday (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3zGoA8h9fFC49spg82FrK1"
+        "name": "The Hardest Part (feat. Leon Bridges)",
+        "url": "https://open.spotify.com/album/74vEZ35YylZD5SAxjLDsZz"
       },
       "artists": [
         {
-          "name": "Deepak Dev",
-          "url": "https://open.spotify.com/artist/5xLhn0Pjced0oiBuLUISr3"
+          "name": "Olivia Dean",
+          "url": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
         },
         {
-          "name": "Arvind Venugopal",
-          "url": "https://open.spotify.com/artist/3HVwgnV1o8772u3BtdhcHF"
-        },
-        {
-          "name": "Aparna Balamurali",
-          "url": "https://open.spotify.com/artist/6943ivF7xl25qWq9DzGZCR"
-        },
-        {
-          "name": "Jis Joy",
-          "url": "https://open.spotify.com/artist/7FHotFfqrNZqZUI12BphiT"
+          "name": "Leon Bridges",
+          "url": "https://open.spotify.com/artist/3qnGvpP8Yth1AqSBMqON5x"
         }
       ],
-      "duration_ms": 266102,
-      "name": "Mazha Paadum",
-      "url": "https://open.spotify.com/track/7dI3nM7YEzr214pYfZgei4"
+      "duration_ms": 176048,
+      "name": "The Hardest Part (feat. Leon Bridges)",
+      "url": "https://open.spotify.com/track/1fXALB3kb14ngMRGNdV5wD"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Search for Everything",
+        "url": "https://open.spotify.com/album/0jZFu2tihRJ65iYAo0oOtP"
+      },
+      "artists": [
+        {
+          "name": "John Mayer",
+          "url": "https://open.spotify.com/artist/0hEurMDQu99nJRq8pTxO14"
+        }
+      ],
+      "duration_ms": 212320,
+      "name": "Love on the Weekend",
+      "url": "https://open.spotify.com/track/0oiCeOPwm4zhwfyIpAE37y"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mudhugauv",
+        "url": "https://open.spotify.com/album/1OvPYRHs7pRRBhU1tqdSTd"
+      },
+      "artists": [
+        {
+          "name": "Haricharan",
+          "url": "https://open.spotify.com/artist/1QvyquqkuuwUzdszyoKIy4"
+        }
+      ],
+      "duration_ms": 295537,
+      "name": "Thoominnal",
+      "url": "https://open.spotify.com/track/6Mk3Saz6OCmOVCvwwAP89S"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Diamond Necklace (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1pES9gV0PaUXVRCqKp8BBc"
+      },
+      "artists": [
+        {
+          "name": "Vidyasagar",
+          "url": "https://open.spotify.com/artist/5TB837uKG65w8Jnz5D0bS5"
+        },
+        {
+          "name": "Nivas",
+          "url": "https://open.spotify.com/artist/4xhaMczwBV4FBeTAxr6I7O"
+        },
+        {
+          "name": "Rafeeq Ahamed",
+          "url": "https://open.spotify.com/artist/0XeydqmCIhwtjgY4NA8821"
+        }
+      ],
+      "duration_ms": 254119,
+      "name": "Nilaamalare",
+      "url": "https://open.spotify.com/track/3KHZLNuUkmV6m7KgJbHxFv"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ambili (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/22v9N3FlD4SDIIy7fSFhal"
+      },
+      "artists": [
+        {
+          "name": "Sooraj Santhosh",
+          "url": "https://open.spotify.com/artist/66PGnr0hE7ZIcWir6IwitB"
+        },
+        {
+          "name": "Madhuvanthi Narayan",
+          "url": "https://open.spotify.com/artist/2uKITbMInpFKYeI9ll9fv8"
+        }
+      ],
+      "duration_ms": 360938,
+      "name": "Aaraadhike",
+      "url": "https://open.spotify.com/track/7nHQjVpEncX7NEdA2G6kU1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "It Won't Be Soon Before Long (International Version)",
+        "url": "https://open.spotify.com/album/2RUHJZ3raiIDsR3yX4JXf5"
+      },
+      "artists": [
+        {
+          "name": "Maroon 5",
+          "url": "https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP"
+        }
+      ],
+      "duration_ms": 231173,
+      "name": "Won't Go Home Without You",
+      "url": "https://open.spotify.com/track/6WEBwvsmpaoGxka0tSh5a7"
     }
   ],
   "unique_name": "Feel Good Rainy Day Mix",

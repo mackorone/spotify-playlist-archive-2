@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8jpyvTAre41.md) - [plain]
 
 > The best rock songs of the moment\. Cover: Carrie Okay
 
-[Spotify](https://open.spotify.com/user/spotify) - 191,361 likes - 150 songs - 8 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 191,351 likes - 150 songs - 8 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8jpyvTAre41.md) - [plain]
 | 149 | [Blue Hour](https://open.spotify.com/track/4JUoaZy1Sd3orFRVwgoZDz) | [One Step Closer](https://open.spotify.com/artist/4yGs9CrVnCHJ96553ySxFb) | [Blue Hour / Was It Ever Enough?](https://open.spotify.com/album/4GqwQcU4dp17pPDB7vgF6r) | 3:38 |
 | 150 | [Wish Upon You](https://open.spotify.com/track/5S6Lu1hiwmipUZZV4g9n1Z) | [Florence Road](https://open.spotify.com/artist/0zzKEeF2bAVKrWeKc9CyJV) | [Wish Upon You](https://open.spotify.com/album/1jB0LeWCN64fYmjJe2cW1V) | 4:37 |
 
-Snapshot ID: `AAAAANTFcNXM7XX8vxivnI7goE7MTYoV`
+Snapshot ID: `AAAAAKYwO3etqpMNLeC8GpeudBDdCrE2`

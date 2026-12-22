@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2LoIIQLAhdb.md) - [plain]
 
 > Le R&B français, nouvelle ère\. Photo : Ronisia
 
-[Spotify](https://open.spotify.com/user/spotify) - 203,945 likes - 40 songs - 1 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 203,953 likes - 40 songs - 1 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2LoIIQLAhdb.md) - [plain]
 | 39 | [Dans les rues de Paris](https://open.spotify.com/track/330rWgt9m06Xo2PDLlMX1V) | [Sonny Rave](https://open.spotify.com/artist/2oz0IgsR0xKABrapfXcEwy) | [Dans les rues de Paris](https://open.spotify.com/album/5PteuiSHtb6Kb0fLEj1mEz) | 2:03 |
 | 40 | [C’est mort](https://open.spotify.com/track/1remAC4k41aLt0iq9Te9Zr) | [ÉNAÉ](https://open.spotify.com/artist/41qDq9RL1JUO3WfBT1vjLM) | [C’est mort](https://open.spotify.com/album/1BaMeOjXezykOMbDicjS8S) | 3:12 |
 
-Snapshot ID: `AAAAAMb3qVVKsI3nXEiKt9JgsoNcHBqS`
+Snapshot ID: `AAAAAFjvdXUH3iNYrnUNFkHyHwcWM0Rd`

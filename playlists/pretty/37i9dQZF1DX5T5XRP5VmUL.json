@@ -1,12 +1,12 @@
 {
   "description": "Get in the holiday spirit with these festive essentials \u2728\u2744\ufe0f",
-  "num_followers": 150948,
+  "num_followers": 150991,
   "original_name": "Christmastime",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAE4+49BoB5Hhld4jjVQRPiNSBpRm",
+  "snapshot_id": "AAAAAFvUkHtmkgpQ24B3hR7aGgSFP661",
   "tracks": [
     {
       "added_at": "2026-12-14 16:28:32",
@@ -947,22 +947,6 @@
     {
       "added_at": "2026-12-14 16:28:32",
       "album": {
-        "name": "Everyday Is Christmas (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
-      },
-      "artists": [
-        {
-          "name": "Sia",
-          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
-        }
-      ],
-      "duration_ms": 206539,
-      "name": "Santa's Coming for Us",
-      "url": "https://open.spotify.com/track/1N1ZpYUJc9fwrqk53FGgWv"
-    },
-    {
-      "added_at": "2026-12-14 16:28:32",
-      "album": {
         "name": "A Winter Romance",
         "url": "https://open.spotify.com/album/5I48ENiZiaZZSOpec6PdS5"
       },
@@ -975,6 +959,22 @@
       "duration_ms": 135760,
       "name": "Rudolph The Red-Nosed Reindeer",
       "url": "https://open.spotify.com/track/2L9QLAhrvtP4EYg1lY0Tnw"
+    },
+    {
+      "added_at": "2026-12-14 16:28:32",
+      "album": {
+        "name": "Everyday Is Christmas (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
+      },
+      "artists": [
+        {
+          "name": "Sia",
+          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+        }
+      ],
+      "duration_ms": 206539,
+      "name": "Santa's Coming for Us",
+      "url": "https://open.spotify.com/track/1N1ZpYUJc9fwrqk53FGgWv"
     },
     {
       "added_at": "2026-12-14 16:28:32",
@@ -1343,22 +1343,6 @@
     {
       "added_at": "2026-12-14 16:28:32",
       "album": {
-        "name": "Abbey Road (Remastered 2009)",
-        "url": "https://open.spotify.com/album/0ETFjACtuP2ADo6LFhL6HN"
-      },
-      "artists": [
-        {
-          "name": "The Beatles",
-          "url": "https://open.spotify.com/artist/3WrFJ7ztbogyGnTHbHJFl2"
-        }
-      ],
-      "duration_ms": 91760,
-      "name": "Golden Slumbers - Remastered 2009",
-      "url": "https://open.spotify.com/track/01SfTM5nfCou5gQL70r6gs"
-    },
-    {
-      "added_at": "2026-12-14 16:28:32",
-      "album": {
         "name": "Maybe This Christmas",
         "url": "https://open.spotify.com/album/1qf65cYlsoY4AcGXW5a2k6"
       },
@@ -1379,18 +1363,34 @@
     {
       "added_at": "2026-12-14 16:28:32",
       "album": {
-        "name": "Glow (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/1MRT2V3JLYB6fL2TLJy2Rd"
+        "name": "Abbey Road (Remastered 2009)",
+        "url": "https://open.spotify.com/album/0ETFjACtuP2ADo6LFhL6HN"
       },
       "artists": [
         {
-          "name": "Brett Eldredge",
-          "url": "https://open.spotify.com/artist/0qSX3s5pJnAlSsgsCne8Cz"
+          "name": "The Beatles",
+          "url": "https://open.spotify.com/artist/3WrFJ7ztbogyGnTHbHJFl2"
         }
       ],
-      "duration_ms": 142840,
-      "name": "A Holly Jolly Christmas",
-      "url": "https://open.spotify.com/track/1GpPsjjd4D1jsteGYpGGIN"
+      "duration_ms": 91760,
+      "name": "Golden Slumbers - Remastered 2009",
+      "url": "https://open.spotify.com/track/01SfTM5nfCou5gQL70r6gs"
+    },
+    {
+      "added_at": "2026-12-14 16:28:32",
+      "album": {
+        "name": "Goodbye",
+        "url": "https://open.spotify.com/album/1ANKUQ8iU1mnN3jpGXFiT1"
+      },
+      "artists": [
+        {
+          "name": "Spice Girls",
+          "url": "https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF"
+        }
+      ],
+      "duration_ms": 257933,
+      "name": "Christmas Wrapping",
+      "url": "https://open.spotify.com/track/1O2ymfIOPUz7RLzjDCnCWv"
     },
     {
       "added_at": "2026-12-14 16:28:32",
@@ -1411,18 +1411,18 @@
     {
       "added_at": "2026-12-14 16:28:32",
       "album": {
-        "name": "Goodbye",
-        "url": "https://open.spotify.com/album/1ANKUQ8iU1mnN3jpGXFiT1"
+        "name": "Glow (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/1MRT2V3JLYB6fL2TLJy2Rd"
       },
       "artists": [
         {
-          "name": "Spice Girls",
-          "url": "https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF"
+          "name": "Brett Eldredge",
+          "url": "https://open.spotify.com/artist/0qSX3s5pJnAlSsgsCne8Cz"
         }
       ],
-      "duration_ms": 257933,
-      "name": "Christmas Wrapping",
-      "url": "https://open.spotify.com/track/1O2ymfIOPUz7RLzjDCnCWv"
+      "duration_ms": 142840,
+      "name": "A Holly Jolly Christmas",
+      "url": "https://open.spotify.com/track/1GpPsjjd4D1jsteGYpGGIN"
     },
     {
       "added_at": "2026-12-14 16:28:32",

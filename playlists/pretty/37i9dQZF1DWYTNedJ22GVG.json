@@ -1,12 +1,12 @@
 {
   "description": "Tinsel! Lights! Yelling! These family-friendly Christmas songs will get the party started.",
-  "num_followers": 207910,
+  "num_followers": 209240,
   "original_name": "Family Christmas Party",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGXCFQgPo3Bk2tcm23ts9a52l12D",
+  "snapshot_id": "AAAAAHc0xIMJWHMPEoiL4oRrA6ydbEOx",
   "tracks": [
     {
       "added_at": "2026-12-18 17:45:58",
@@ -307,6 +307,22 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
+        "name": "It Feels Like Christmas (Spotify Singles Holiday)",
+        "url": "https://open.spotify.com/album/00rjYYXmDIrf2SlTBU2vCn"
+      },
+      "artists": [
+        {
+          "name": "Fall Out Boy",
+          "url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX"
+        }
+      ],
+      "duration_ms": 134795,
+      "name": "It Feels Like Christmas (Spotify Singles Holiday)",
+      "url": "https://open.spotify.com/track/34sUWOEjFKrj8Rzk1HHicq"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
         "name": "Frozen (Original Motion Picture Soundtrack / Deluxe Edition)",
         "url": "https://open.spotify.com/album/7lZs5r4oQV2nutddffLrg0"
       },
@@ -323,22 +339,6 @@
       "duration_ms": 223840,
       "name": "Let It Go - From \"Frozen\"/Soundtrack Version",
       "url": "https://open.spotify.com/track/0qcr5FMsEO85NAQjrlDRKo"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
-        "name": "It Feels Like Christmas (Spotify Singles Holiday)",
-        "url": "https://open.spotify.com/album/00rjYYXmDIrf2SlTBU2vCn"
-      },
-      "artists": [
-        {
-          "name": "Fall Out Boy",
-          "url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX"
-        }
-      ],
-      "duration_ms": 134795,
-      "name": "It Feels Like Christmas (Spotify Singles Holiday)",
-      "url": "https://open.spotify.com/track/34sUWOEjFKrj8Rzk1HHicq"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -555,22 +555,6 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
-        "name": "Dr. Seuss' How The Grinch Stole Christmas",
-        "url": "https://open.spotify.com/album/3eWFPHtloHTw9Ilod4Ivi6"
-      },
-      "artists": [
-        {
-          "name": "Jim Carrey",
-          "url": "https://open.spotify.com/artist/30MCPVWV1iZrs2gxciRRk4"
-        }
-      ],
-      "duration_ms": 151533,
-      "name": "You're A Mean One Mr. Grinch - From \"Dr. Seuss' How The Grinch Stole Christmas\" Soundtrack",
-      "url": "https://open.spotify.com/track/2KNt0BWMJwB8uEqus75mRB"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
         "name": "Goodbye",
         "url": "https://open.spotify.com/album/1ANKUQ8iU1mnN3jpGXFiT1"
       },
@@ -583,6 +567,22 @@
       "duration_ms": 257933,
       "name": "Christmas Wrapping",
       "url": "https://open.spotify.com/track/1O2ymfIOPUz7RLzjDCnCWv"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
+        "name": "Dr. Seuss' How The Grinch Stole Christmas",
+        "url": "https://open.spotify.com/album/3eWFPHtloHTw9Ilod4Ivi6"
+      },
+      "artists": [
+        {
+          "name": "Jim Carrey",
+          "url": "https://open.spotify.com/artist/30MCPVWV1iZrs2gxciRRk4"
+        }
+      ],
+      "duration_ms": 151533,
+      "name": "You're A Mean One Mr. Grinch - From \"Dr. Seuss' How The Grinch Stole Christmas\" Soundtrack",
+      "url": "https://open.spotify.com/track/2KNt0BWMJwB8uEqus75mRB"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -639,22 +639,6 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
-        "name": "You For Christmas",
-        "url": "https://open.spotify.com/album/30Kw3uH0UKxEllvLTZuE4q"
-      },
-      "artists": [
-        {
-          "name": "Kelly Clarkson",
-          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
-        }
-      ],
-      "duration_ms": 174004,
-      "name": "You For Christmas",
-      "url": "https://open.spotify.com/track/0JnT4HGgwKZspTP55W7EaN"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
         "name": "Winter Dream",
         "url": "https://open.spotify.com/album/6X9LXmmicLDCTWLkZfMJnA"
       },
@@ -667,6 +651,22 @@
       "duration_ms": 179386,
       "name": "Winter Dream",
       "url": "https://open.spotify.com/track/2b974EnbtM8L5L9cR4daoA"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
+        "name": "You For Christmas",
+        "url": "https://open.spotify.com/album/30Kw3uH0UKxEllvLTZuE4q"
+      },
+      "artists": [
+        {
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "duration_ms": 174004,
+      "name": "You For Christmas",
+      "url": "https://open.spotify.com/track/0JnT4HGgwKZspTP55W7EaN"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -723,22 +723,6 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
-        "name": "Wrapped In Red",
-        "url": "https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6"
-      },
-      "artists": [
-        {
-          "name": "Kelly Clarkson",
-          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
-        }
-      ],
-      "duration_ms": 169084,
-      "name": "My Favorite Things",
-      "url": "https://open.spotify.com/track/3DzYn4QDEQcyLMD1DQTbYw"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
         "name": "A Very Kacey Christmas",
         "url": "https://open.spotify.com/album/7sIB15nu0Rp1vR8wXnTx3a"
       },
@@ -751,6 +735,22 @@
       "duration_ms": 179973,
       "name": "Have Yourself A Merry Little Christmas",
       "url": "https://open.spotify.com/track/7us9KL6g1bLBAoUSVu7Qzb"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
+        "name": "Wrapped In Red",
+        "url": "https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6"
+      },
+      "artists": [
+        {
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "duration_ms": 169084,
+      "name": "My Favorite Things",
+      "url": "https://open.spotify.com/track/3DzYn4QDEQcyLMD1DQTbYw"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -807,22 +807,6 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
-        "name": "We Need Christmas",
-        "url": "https://open.spotify.com/album/4hAvijE0G2RXBn7zvBUUvo"
-      },
-      "artists": [
-        {
-          "name": "Maddie & Tae",
-          "url": "https://open.spotify.com/artist/34bhyY8jfKez7uKakMfy4y"
-        }
-      ],
-      "duration_ms": 140160,
-      "name": "Holly Jolly Christmas",
-      "url": "https://open.spotify.com/track/3J0gUsBf8rRdHYQDKqYC7Q"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
         "name": "A Very Kacey Christmas",
         "url": "https://open.spotify.com/album/7sIB15nu0Rp1vR8wXnTx3a"
       },
@@ -835,6 +819,22 @@
       "duration_ms": 201373,
       "name": "Feliz Navidad",
       "url": "https://open.spotify.com/track/7DNB4gBzWIe8Pwml3hGHbH"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
+        "name": "We Need Christmas",
+        "url": "https://open.spotify.com/album/4hAvijE0G2RXBn7zvBUUvo"
+      },
+      "artists": [
+        {
+          "name": "Maddie & Tae",
+          "url": "https://open.spotify.com/artist/34bhyY8jfKez7uKakMfy4y"
+        }
+      ],
+      "duration_ms": 140160,
+      "name": "Holly Jolly Christmas",
+      "url": "https://open.spotify.com/track/3J0gUsBf8rRdHYQDKqYC7Q"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -955,6 +955,22 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
+        "name": "Man With The Bag",
+        "url": "https://open.spotify.com/album/12VFW6qpEFjwKbMphXZpQG"
+      },
+      "artists": [
+        {
+          "name": "Jessie J",
+          "url": "https://open.spotify.com/artist/2gsggkzM5R49q6jpPvazou"
+        }
+      ],
+      "duration_ms": 161973,
+      "name": "Man With The Bag",
+      "url": "https://open.spotify.com/track/3E1DLz9jCFpvtQp9u9kKnH"
+    },
+    {
+      "added_at": "2026-12-18 17:45:58",
+      "album": {
         "name": "JoJo's Rockin' Christmas",
         "url": "https://open.spotify.com/album/1L4qCanv9PeHCXgRlYQbeN"
       },
@@ -971,18 +987,18 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
-        "name": "Man With The Bag",
-        "url": "https://open.spotify.com/album/12VFW6qpEFjwKbMphXZpQG"
+        "name": "Elf Pets: A Fox Cub's Christmas Tale (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/59acbHHOQxoMVo31NZbIju"
       },
       "artists": [
         {
-          "name": "Jessie J",
-          "url": "https://open.spotify.com/artist/2gsggkzM5R49q6jpPvazou"
+          "name": "The Elf on the Shelf",
+          "url": "https://open.spotify.com/artist/4dddVkEyk0OPdjFsvGhgBq"
         }
       ],
-      "duration_ms": 161973,
-      "name": "Man With The Bag",
-      "url": "https://open.spotify.com/track/3E1DLz9jCFpvtQp9u9kKnH"
+      "duration_ms": 123946,
+      "name": "Christmas Is Here",
+      "url": "https://open.spotify.com/track/4yAEAiud4ZJ9fgBsx5yGzT"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -1011,22 +1027,6 @@
       "duration_ms": 122320,
       "name": "Feliz Navidad (with The Simpsons)",
       "url": "https://open.spotify.com/track/4xBS1p60I9p8TxbBVcTrOQ"
-    },
-    {
-      "added_at": "2026-12-18 17:45:58",
-      "album": {
-        "name": "Elf Pets: A Fox Cub's Christmas Tale (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/59acbHHOQxoMVo31NZbIju"
-      },
-      "artists": [
-        {
-          "name": "The Elf on the Shelf",
-          "url": "https://open.spotify.com/artist/4dddVkEyk0OPdjFsvGhgBq"
-        }
-      ],
-      "duration_ms": 123946,
-      "name": "Christmas Is Here",
-      "url": "https://open.spotify.com/track/4yAEAiud4ZJ9fgBsx5yGzT"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -1119,22 +1119,22 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
-        "name": "Christmas Wishes",
-        "url": "https://open.spotify.com/album/2PPk3TptgPXwwo2qhRP7lI"
+        "name": "Still Home For The Holidays",
+        "url": "https://open.spotify.com/album/7FAqu4DgE3XkBzq8ub8dBv"
       },
       "artists": [
         {
-          "name": "Idina Menzel",
-          "url": "https://open.spotify.com/artist/73Np75Wv2tju61Eo9Zw4IR"
+          "name": "Pink Sweat$",
+          "url": "https://open.spotify.com/artist/1W7FNibLa0O0b572tB2w7t"
         },
         {
-          "name": "Michael Bubl\u00e9",
-          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+          "name": "Donny Hathaway",
+          "url": "https://open.spotify.com/artist/0HU0U9kdXEHZVxUNbuQe8S"
         }
       ],
-      "duration_ms": 166146,
-      "name": "Baby It's Cold Outside (with Michael Bubl\u00e9)",
-      "url": "https://open.spotify.com/track/7gtf27x5BZ183iSHMIlyV8"
+      "duration_ms": 181365,
+      "name": "This Christmas [from Still Home For The Holidays (An R&B Christmas Album)]",
+      "url": "https://open.spotify.com/track/2qyscWonOE3DcCWSxCQMHO"
     },
     {
       "added_at": "2026-12-18 17:45:58",
@@ -1155,22 +1155,22 @@
     {
       "added_at": "2026-12-18 17:45:58",
       "album": {
-        "name": "Still Home For The Holidays",
-        "url": "https://open.spotify.com/album/7FAqu4DgE3XkBzq8ub8dBv"
+        "name": "Christmas Wishes",
+        "url": "https://open.spotify.com/album/2PPk3TptgPXwwo2qhRP7lI"
       },
       "artists": [
         {
-          "name": "Pink Sweat$",
-          "url": "https://open.spotify.com/artist/1W7FNibLa0O0b572tB2w7t"
+          "name": "Idina Menzel",
+          "url": "https://open.spotify.com/artist/73Np75Wv2tju61Eo9Zw4IR"
         },
         {
-          "name": "Donny Hathaway",
-          "url": "https://open.spotify.com/artist/0HU0U9kdXEHZVxUNbuQe8S"
+          "name": "Michael Bubl\u00e9",
+          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
         }
       ],
-      "duration_ms": 181365,
-      "name": "This Christmas [from Still Home For The Holidays (An R&B Christmas Album)]",
-      "url": "https://open.spotify.com/track/2qyscWonOE3DcCWSxCQMHO"
+      "duration_ms": 166146,
+      "name": "Baby It's Cold Outside (with Michael Bubl\u00e9)",
+      "url": "https://open.spotify.com/track/7gtf27x5BZ183iSHMIlyV8"
     },
     {
       "added_at": "2026-12-18 17:45:58",

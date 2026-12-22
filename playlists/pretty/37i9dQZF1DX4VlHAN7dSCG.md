@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 
 > 硬地主流都在開花！Cover: deca joins
 
-[Spotify](https://open.spotify.com/user/spotify) - 20,670 likes - 65 songs - 4 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 20,680 likes - 65 songs - 4 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 | 64 | [自然組](https://open.spotify.com/track/5psomM9eMGIuWxEbzUANBw) | [STACO](https://open.spotify.com/artist/2zztZu8VnEsHm25yTJfof9) | [自然組](https://open.spotify.com/album/2C7RY5poDAV6YFiksVAwlH) | 3:18 |
 | 65 | [The March](https://open.spotify.com/track/6KydUqN346lqqY2nBx7y6j) | [連亞喆](https://open.spotify.com/artist/429U9T2kTbizvwpXBclX33) | [And Another Lake](https://open.spotify.com/album/3uAGGDNAvWsGTf9G4KHId9) | 3:52 |
 
-Snapshot ID: `AAAAALtD5cSMO0z5cswXtn57ed+60cLd`
+Snapshot ID: `AAAAADbmHho5cjnnXsL4g1F37xInjbwz`

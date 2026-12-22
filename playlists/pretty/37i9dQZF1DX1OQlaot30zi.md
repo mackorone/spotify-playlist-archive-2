@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 
 > Sempre aggiornata 😈 Con nuovi brani di G\. Mineiro, Salmo, VillaBanks e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,483 likes - 114 songs - 5 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,483 likes - 114 songs - 4 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 | 4 | [SCP\-096](https://open.spotify.com/track/06zanuq934DONEwB6maLbH) | [Giovane Drago](https://open.spotify.com/artist/5LYEbvNUxagnuPZiYao6zg) | [SCP\-096](https://open.spotify.com/album/6yCe98sTLwXHajdfihB1bZ) | 2:01 |
 | 5 | [Top Del Top](https://open.spotify.com/track/0qHODwJTQimFY0CPNlneBA) | [DECE](https://open.spotify.com/artist/2HKtgBTmN62XHz06cIZiOZ), [Baby Gang](https://open.spotify.com/artist/3LvwPiJQJ0da0GurKMToV0) | [Top Del Top](https://open.spotify.com/album/2vagqVukJTaK7TP9HtYf28) | 2:46 |
 | 6 | [Rondini di Luglio](https://open.spotify.com/track/2PchMte4xsofn0OxILojCG) | [Pepe](https://open.spotify.com/artist/0J9n6t3JoIJDwPFHBsdPZH) | [Rondini di Luglio](https://open.spotify.com/album/3EqZBTZYonXCu5oi3H9nsF) | 2:32 |
-| 7 | [VOLERE È POTERE](https://open.spotify.com/track/3hTiDRvOHqD94Gq8BteLzG) | [IvanBi](https://open.spotify.com/artist/0bmPz6WAJMsuDLY5QtSYtg) | [VOLERE È POTERE](https://open.spotify.com/album/7civjiWPEVVNLQzz0EfoBx) | 3:08 |
+| 7 | [VOLERE È POTERE](https://open.spotify.com/track/3hTiDRvOHqD94Gq8BteLzG) | [IvanBi](https://open.spotify.com/artist/0bmPz6WAJMsuDLY5QtSYtg) | [VOLERE È POTERE](https://open.spotify.com/album/7civjiWPEVVNLQzz0EfoBx) | 2:39 |
 | 8 | [GENITORI \(feat\. Tony Boy, Artie 5ive, Kid Yugi\)](https://open.spotify.com/track/1cbYqyNuwTrzjcRfLr8mNo) | [Night Skinny](https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h), [Tony Boy](https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk), [Artie 5ive](https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF), [Kid Yugi](https://open.spotify.com/artist/0EUR8jz8L936AEbV2Spkca) | [SILK ROAD](https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4) | 3:32 |
 | 9 | [Formidabile \(feat\. Massimo Pericolo\)](https://open.spotify.com/track/2q4s2l8OS6bfVyq0kCQGgl) | [Nabi](https://open.spotify.com/artist/5CqlDzj8DSqsklkXuTYfSd), [Massimo Pericolo](https://open.spotify.com/artist/1El4YQA8oCXX7ynFSxRTFq) | [LIVIDI](https://open.spotify.com/album/5RJs4L88hm2dwHHcQk2Gbg) | 2:39 |
 | 10 | [LA CURA \(con Salmo\)](https://open.spotify.com/track/3Hdjfw2BGiS7TfrZ2KJSfI) | [Pitta](https://open.spotify.com/artist/33KV7opyVMdhw1rHHckMDT), [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW) | [LA CURA \(con Salmo\)](https://open.spotify.com/album/5aQT9mSDBsk7Pu3FbzrZ53) | 3:14 |
@@ -123,4 +123,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 | 113 | [Politicamente scorretto](https://open.spotify.com/track/2txUoqBMPMvZTr2G8EO9Y8) | [Spender](https://open.spotify.com/artist/1F5Nly0FV6dIoFNWPYTHMb) | [Politicamente scorretto](https://open.spotify.com/album/14AIz8jtzJO08e9XYQoco1) | 2:10 |
 | 114 | [LA D È MUTA](https://open.spotify.com/track/4JQ2bpa6gyJ785WbFuQoZL) | [Lory G](https://open.spotify.com/artist/67tVbMvYcF1OlbyEUpjYs3), [Sum M](https://open.spotify.com/artist/7BIs2dy9J4quveTbB3Yu3t) | [LA D È MUTA](https://open.spotify.com/album/0GXVhwLsVpA13NwcMV5U8A) | 1:49 |
 
-Snapshot ID: `AAAAAMMFq8krEe7VZ5rdoFHpnE6T/qSB`
+Snapshot ID: `AAAAAHjbB/V81vmote5k5KVSsOr+mJGn`

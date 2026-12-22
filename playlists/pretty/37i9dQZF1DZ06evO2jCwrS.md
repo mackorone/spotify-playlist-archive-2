@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2jCwrS.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 268,043 likes - 50 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 268,527 likes - 50 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2jCwrS.md) - [plain]
 | 49 | [Convince Me Otherwise \(with H.E.R.\)](https://open.spotify.com/track/7DVassGvnqQRSfVSVPxtpV) | [Maroon 5](https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP), [H.E.R.](https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os) | [JORDI \(Deluxe\)](https://open.spotify.com/album/1pCA38N6MkLlthXtAOvZTU) | 3:07 |
 | 50 | [Thursday \(feat\. H.E.R.\)](https://open.spotify.com/track/1ymEwygMMg5JwVAnh3C7yY) | [Jess Glynne](https://open.spotify.com/artist/4ScCswdRlyA23odg9thgIO), [H.E.R.](https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os) | [Thursday \(feat\. H.E.R.\)](https://open.spotify.com/album/7mMYaKtE7tAZ1XXTkQGoZk) | 3:36 |
 
-Snapshot ID: `ayXJAAAAAAA4Xw6Mg6L/ZfJkZ8RJiERS`
+Snapshot ID: `aycagAAAAADl47y/Qu4bDrXvzosHhMId`

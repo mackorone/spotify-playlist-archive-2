@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,347 likes - 169 songs - 10 hr 5 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,346 likes - 173 songs - 10 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -177,5 +177,9 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 167 | [Zehar](https://open.spotify.com/track/347WFeAvQC1CpbqOA9HbM1) | [Vishal Pandey](https://open.spotify.com/artist/1773bemalg3BJ6NrVyn4En) | [Zehar](https://open.spotify.com/album/7wCdhmt2oyz4szfEYDGGgO) | 4:05 |
 | 168 | [¿qué pasó? \(con lo que te decías\)](https://open.spotify.com/track/728lDtBcyoZ9YWKtrZQ7RQ) | [Mati Badillo](https://open.spotify.com/artist/3gKuifolT6mgQ0Tm8ZwISi) | [¿qué pasó? \(con lo que te decías\)](https://open.spotify.com/album/5wJAsvGSSN0ABZ0ITKyJ5E) | 2:51 |
 | 169 | [Out of My Mind](https://open.spotify.com/track/5aCoGafNwrt4Yie562V53L) | [Sammy Czutrin](https://open.spotify.com/artist/140i1cnayfu0dilEwNlJ5P) | [Out of My Mind](https://open.spotify.com/album/4axxN4gfQtgTirsJLUjbUo) | 3:02 |
+| 170 | [Rembobine\-moi](https://open.spotify.com/track/6XOiJXHkMn4t49jawvNUSW) | [Milou M](https://open.spotify.com/artist/0ny6L0NpxUE2pqhOU7dKuz) | [Rembobine\-moi](https://open.spotify.com/album/3bvIjj3tkCWLFrMH32COmi) | 4:30 |
+| 171 | [Liebst du mich](https://open.spotify.com/track/6MB6EHqvHDPhqKBgmpPDaX) | [K3Ø](https://open.spotify.com/artist/45bezWABMpll8ZGL5ScmAU) | [Liebst du mich](https://open.spotify.com/album/21l3jfmJ9oyRUXiN0Hzmhw) | 3:48 |
+| 172 | [KIMBIA FREE](https://open.spotify.com/track/4Oq3UwrfcyOYqCj8TFv1H6) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb), [001 BEST](https://open.spotify.com/artist/6TRNSImrwuzqY01nZHXiSn) | [KIMBIA FREE](https://open.spotify.com/album/79eGJ5OTfKDAFuRllmR3Bg) | 3:13 |
+| 173 | [OTRA VIDA](https://open.spotify.com/track/1rC1WQGKA8GAbHAuIs3Ewj) | [Paz Aguado](https://open.spotify.com/artist/2gcStVZEhytMWknRl11cPJ) | [Exquisito azul](https://open.spotify.com/album/1fwCq4o9JlsEiaOvJDA5Y0) | 4:49 |
 
-Snapshot ID: `AAAaibG1XYwI7C73F2usPFybgx61XX8K`
+Snapshot ID: `AAAajSRvIMRgZC755iWR56hoGy41tGmr`

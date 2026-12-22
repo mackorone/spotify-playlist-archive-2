@@ -1,12 +1,12 @@
 {
   "description": "The original chill instrumental beats playlist.",
-  "num_followers": 2239968,
+  "num_followers": 2239928,
   "original_name": "Jazz Vibes",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAO3IYS07mw3SXAfNDXz856Rt0FUl",
+  "snapshot_id": "AAAAAPXV0hd1jzgWGWE6rEYfaNp8AEKC",
   "tracks": [
     {
       "added_at": "2026-12-18 04:00:27",
@@ -207,26 +207,6 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "Hand / Kanji",
-        "url": "https://open.spotify.com/album/4oPxZTV0GELOEb6v8ElLtj"
-      },
-      "artists": [
-        {
-          "name": "Gabb.",
-          "url": "https://open.spotify.com/artist/5CaP1iRqgYmjt1t9WSFHYG"
-        },
-        {
-          "name": "\u00d8NEMOR3",
-          "url": "https://open.spotify.com/artist/75XUnXCiMd1YMHwBvAIfnn"
-        }
-      ],
-      "duration_ms": 133770,
-      "name": "Hand",
-      "url": "https://open.spotify.com/track/4glF0mDJfHRguZYXgKoCoX"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
         "name": "Vacation",
         "url": "https://open.spotify.com/album/4i5rDSpvSx1n3ZQITeVmEU"
       },
@@ -243,6 +223,26 @@
       "duration_ms": 102077,
       "name": "Vacation",
       "url": "https://open.spotify.com/track/0NGkpWYvNF7GOdp5k0wGW5"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
+        "name": "Hand / Kanji",
+        "url": "https://open.spotify.com/album/4oPxZTV0GELOEb6v8ElLtj"
+      },
+      "artists": [
+        {
+          "name": "Gabb.",
+          "url": "https://open.spotify.com/artist/5CaP1iRqgYmjt1t9WSFHYG"
+        },
+        {
+          "name": "\u00d8NEMOR3",
+          "url": "https://open.spotify.com/artist/75XUnXCiMd1YMHwBvAIfnn"
+        }
+      ],
+      "duration_ms": 133770,
+      "name": "Hand",
+      "url": "https://open.spotify.com/track/4glF0mDJfHRguZYXgKoCoX"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -303,6 +303,30 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
+        "name": "Green Soju",
+        "url": "https://open.spotify.com/album/0bhdYL3ErDclyErpII52fu"
+      },
+      "artists": [
+        {
+          "name": "Langston",
+          "url": "https://open.spotify.com/artist/4PT0WPDrchM47JRRojzjhA"
+        },
+        {
+          "name": "Hicks",
+          "url": "https://open.spotify.com/artist/7o25rnG6F8ccCGxmyGY5mV"
+        },
+        {
+          "name": "ARISU",
+          "url": "https://open.spotify.com/artist/2jqODWgHJI8JDjZOyf7Xy4"
+        }
+      ],
+      "duration_ms": 124235,
+      "name": "Green Soju",
+      "url": "https://open.spotify.com/track/0KFQ697GYrwEscuMJ8oO9V"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
         "name": "Backhouse Bounce",
         "url": "https://open.spotify.com/album/5W1PsgMdkj7ADcw4BRafl6"
       },
@@ -331,30 +355,6 @@
       "duration_ms": 137647,
       "name": "solid",
       "url": "https://open.spotify.com/track/3OTTrRBwf6h7Inr8bs6bxV"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
-        "name": "Green Soju",
-        "url": "https://open.spotify.com/album/0bhdYL3ErDclyErpII52fu"
-      },
-      "artists": [
-        {
-          "name": "Langston",
-          "url": "https://open.spotify.com/artist/4PT0WPDrchM47JRRojzjhA"
-        },
-        {
-          "name": "Hicks",
-          "url": "https://open.spotify.com/artist/7o25rnG6F8ccCGxmyGY5mV"
-        },
-        {
-          "name": "ARISU",
-          "url": "https://open.spotify.com/artist/2jqODWgHJI8JDjZOyf7Xy4"
-        }
-      ],
-      "duration_ms": 124235,
-      "name": "Green Soju",
-      "url": "https://open.spotify.com/track/0KFQ697GYrwEscuMJ8oO9V"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -579,22 +579,6 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "Tune Out",
-        "url": "https://open.spotify.com/album/0qsd2kNplwL6h8eSXw5cRv"
-      },
-      "artists": [
-        {
-          "name": "Nuncc",
-          "url": "https://open.spotify.com/artist/2boLOio6iQ5rnScySM67q8"
-        }
-      ],
-      "duration_ms": 106046,
-      "name": "Tune Out",
-      "url": "https://open.spotify.com/track/3vlGZdvAzGBgss1hpiXRqc"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
         "name": "Polaroids",
         "url": "https://open.spotify.com/album/6Z4oxIV8uRTX3IIEeZsWWp"
       },
@@ -611,6 +595,22 @@
       "duration_ms": 138352,
       "name": "Polaroids",
       "url": "https://open.spotify.com/track/7kedyO9WGXcrvpRATAX0C8"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
+        "name": "Tune Out",
+        "url": "https://open.spotify.com/album/0qsd2kNplwL6h8eSXw5cRv"
+      },
+      "artists": [
+        {
+          "name": "Nuncc",
+          "url": "https://open.spotify.com/artist/2boLOio6iQ5rnScySM67q8"
+        }
+      ],
+      "duration_ms": 106046,
+      "name": "Tune Out",
+      "url": "https://open.spotify.com/track/3vlGZdvAzGBgss1hpiXRqc"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -679,22 +679,18 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "Views",
-        "url": "https://open.spotify.com/album/4R8Vz6szozsXUipPIUhrDO"
+        "name": "forever young",
+        "url": "https://open.spotify.com/album/5Ro05hqhrwveC5mQh7NV2B"
       },
       "artists": [
         {
-          "name": "Lotus Beats",
-          "url": "https://open.spotify.com/artist/667RkTKDzJP6Hi3viSrkWI"
-        },
-        {
-          "name": "Two Scents",
-          "url": "https://open.spotify.com/artist/7sRau6OFIdLc2jMdzZRt81"
+          "name": "Mozzie",
+          "url": "https://open.spotify.com/artist/10gjx964A7V2fWnMZXTiy4"
         }
       ],
-      "duration_ms": 101538,
-      "name": "Views",
-      "url": "https://open.spotify.com/track/5fXTFdLOni8XLNHMTcmgUz"
+      "duration_ms": 130975,
+      "name": "forever young",
+      "url": "https://open.spotify.com/track/6PzW5YVC9XaIeUxNw7g2KU"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -715,18 +711,22 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "forever young",
-        "url": "https://open.spotify.com/album/5Ro05hqhrwveC5mQh7NV2B"
+        "name": "Views",
+        "url": "https://open.spotify.com/album/4R8Vz6szozsXUipPIUhrDO"
       },
       "artists": [
         {
-          "name": "Mozzie",
-          "url": "https://open.spotify.com/artist/10gjx964A7V2fWnMZXTiy4"
+          "name": "Lotus Beats",
+          "url": "https://open.spotify.com/artist/667RkTKDzJP6Hi3viSrkWI"
+        },
+        {
+          "name": "Two Scents",
+          "url": "https://open.spotify.com/artist/7sRau6OFIdLc2jMdzZRt81"
         }
       ],
-      "duration_ms": 130975,
-      "name": "forever young",
-      "url": "https://open.spotify.com/track/6PzW5YVC9XaIeUxNw7g2KU"
+      "duration_ms": 101538,
+      "name": "Views",
+      "url": "https://open.spotify.com/track/5fXTFdLOni8XLNHMTcmgUz"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -991,42 +991,6 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "Nothing Urgent",
-        "url": "https://open.spotify.com/album/1bm9GjlV1av0KQxVK1s34t"
-      },
-      "artists": [
-        {
-          "name": "Bomshi",
-          "url": "https://open.spotify.com/artist/6s7sxozM3KaMc1b6MKjAWz"
-        },
-        {
-          "name": "Lemon Kids",
-          "url": "https://open.spotify.com/artist/5AUN0NmzPlINdLMmzCjvI6"
-        }
-      ],
-      "duration_ms": 109367,
-      "name": "Nothing Urgent",
-      "url": "https://open.spotify.com/track/4VBUqkWYku6xAh6UuPNJDi"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
-        "name": "Messing Around",
-        "url": "https://open.spotify.com/album/3AHY3aDG3jE41PyMKU3ucG"
-      },
-      "artists": [
-        {
-          "name": "Gabb.",
-          "url": "https://open.spotify.com/artist/5CaP1iRqgYmjt1t9WSFHYG"
-        }
-      ],
-      "duration_ms": 105000,
-      "name": "Messing Around",
-      "url": "https://open.spotify.com/track/489OiHYbTILQSOAYcskBKB"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
         "name": "Blue Skies",
         "url": "https://open.spotify.com/album/4NF6j0UpqxnbooPCltEehL"
       },
@@ -1047,6 +1011,42 @@
       "duration_ms": 109756,
       "name": "Blue Skies",
       "url": "https://open.spotify.com/track/1ULVlnExqXN3JGy3gTuRv1"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
+        "name": "Messing Around",
+        "url": "https://open.spotify.com/album/3AHY3aDG3jE41PyMKU3ucG"
+      },
+      "artists": [
+        {
+          "name": "Gabb.",
+          "url": "https://open.spotify.com/artist/5CaP1iRqgYmjt1t9WSFHYG"
+        }
+      ],
+      "duration_ms": 105000,
+      "name": "Messing Around",
+      "url": "https://open.spotify.com/track/489OiHYbTILQSOAYcskBKB"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
+        "name": "Nothing Urgent",
+        "url": "https://open.spotify.com/album/1bm9GjlV1av0KQxVK1s34t"
+      },
+      "artists": [
+        {
+          "name": "Bomshi",
+          "url": "https://open.spotify.com/artist/6s7sxozM3KaMc1b6MKjAWz"
+        },
+        {
+          "name": "Lemon Kids",
+          "url": "https://open.spotify.com/artist/5AUN0NmzPlINdLMmzCjvI6"
+        }
+      ],
+      "duration_ms": 109367,
+      "name": "Nothing Urgent",
+      "url": "https://open.spotify.com/track/4VBUqkWYku6xAh6UuPNJDi"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -1199,22 +1199,6 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "Pages",
-        "url": "https://open.spotify.com/album/3rW69ZSJiMLCzEK3CM5CWk"
-      },
-      "artists": [
-        {
-          "name": "Sling Dilly",
-          "url": "https://open.spotify.com/artist/6dY8i34qqvAmPgYeOzHTO9"
-        }
-      ],
-      "duration_ms": 118441,
-      "name": "Pages",
-      "url": "https://open.spotify.com/track/7IDRN9WL35dfsZTiIaCd17"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
         "name": "Refined Resonance",
         "url": "https://open.spotify.com/album/6r5UHbQFtQJGQGMYjVtQ3y"
       },
@@ -1263,6 +1247,22 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
+        "name": "Pages",
+        "url": "https://open.spotify.com/album/3rW69ZSJiMLCzEK3CM5CWk"
+      },
+      "artists": [
+        {
+          "name": "Sling Dilly",
+          "url": "https://open.spotify.com/artist/6dY8i34qqvAmPgYeOzHTO9"
+        }
+      ],
+      "duration_ms": 118441,
+      "name": "Pages",
+      "url": "https://open.spotify.com/track/7IDRN9WL35dfsZTiIaCd17"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
         "name": "afternoon espresso",
         "url": "https://open.spotify.com/album/0pMqi7Py6c4wsB7eKH7FUx"
       },
@@ -1283,26 +1283,6 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "Feels Like Home",
-        "url": "https://open.spotify.com/album/2f7pevpH8LUkHCSTRdUh1D"
-      },
-      "artists": [
-        {
-          "name": "OMMI",
-          "url": "https://open.spotify.com/artist/75GHk4deBRJlGhw6TehRuR"
-        },
-        {
-          "name": "Korey Wade",
-          "url": "https://open.spotify.com/artist/5EMhnsc8XoFAR7Cpb8TjPv"
-        }
-      ],
-      "duration_ms": 114394,
-      "name": "Feels Like Home",
-      "url": "https://open.spotify.com/track/7Bcs07Br3nImaiqs5kXcpP"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
         "name": "Downstream, Vol. 1",
         "url": "https://open.spotify.com/album/3inAj1PFj9hOa6dcN3nUEg"
       },
@@ -1319,6 +1299,26 @@
       "duration_ms": 137931,
       "name": "Mal\u00e6la",
       "url": "https://open.spotify.com/track/7xfWIh2yjHDmkomIO7uiAH"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
+        "name": "Feels Like Home",
+        "url": "https://open.spotify.com/album/2f7pevpH8LUkHCSTRdUh1D"
+      },
+      "artists": [
+        {
+          "name": "OMMI",
+          "url": "https://open.spotify.com/artist/75GHk4deBRJlGhw6TehRuR"
+        },
+        {
+          "name": "Korey Wade",
+          "url": "https://open.spotify.com/artist/5EMhnsc8XoFAR7Cpb8TjPv"
+        }
+      ],
+      "duration_ms": 114394,
+      "name": "Feels Like Home",
+      "url": "https://open.spotify.com/track/7Bcs07Br3nImaiqs5kXcpP"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -1515,26 +1515,6 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "uptown bounce",
-        "url": "https://open.spotify.com/album/4EPT6yymdmsG74gMASvMay"
-      },
-      "artists": [
-        {
-          "name": "skrn",
-          "url": "https://open.spotify.com/artist/1k29Ytv2zKdGrYGadr9etJ"
-        },
-        {
-          "name": "igory",
-          "url": "https://open.spotify.com/artist/1TPZvujEmCbb9Yw7QwoTH9"
-        }
-      ],
-      "duration_ms": 115200,
-      "name": "uptown bounce",
-      "url": "https://open.spotify.com/track/3AYYvbr2RlkCbzmzxnpdmG"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
         "name": "Sunset Swing",
         "url": "https://open.spotify.com/album/1p7KQAEIcYZnSENQWlR86K"
       },
@@ -1551,6 +1531,26 @@
       "duration_ms": 118518,
       "name": "Sunset Swing",
       "url": "https://open.spotify.com/track/2utmdKRN7HVbwJKXij1OSy"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
+        "name": "uptown bounce",
+        "url": "https://open.spotify.com/album/4EPT6yymdmsG74gMASvMay"
+      },
+      "artists": [
+        {
+          "name": "skrn",
+          "url": "https://open.spotify.com/artist/1k29Ytv2zKdGrYGadr9etJ"
+        },
+        {
+          "name": "igory",
+          "url": "https://open.spotify.com/artist/1TPZvujEmCbb9Yw7QwoTH9"
+        }
+      ],
+      "duration_ms": 115200,
+      "name": "uptown bounce",
+      "url": "https://open.spotify.com/track/3AYYvbr2RlkCbzmzxnpdmG"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -1615,22 +1615,6 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "Targa",
-        "url": "https://open.spotify.com/album/7IDya817iVQjLTTjM13wRE"
-      },
-      "artists": [
-        {
-          "name": "Sandy Mental",
-          "url": "https://open.spotify.com/artist/1TIM4mSeLlFajoWxR0GDK3"
-        }
-      ],
-      "duration_ms": 124024,
-      "name": "Targa",
-      "url": "https://open.spotify.com/track/7DRk4leuSMGMAWzG7hNvxb"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
         "name": "Late Checkout",
         "url": "https://open.spotify.com/album/5aMfr04C4kb4ao4QSKXBb5"
       },
@@ -1647,6 +1631,22 @@
       "duration_ms": 123243,
       "name": "Late Checkout",
       "url": "https://open.spotify.com/track/0kpn2pR2KG3Q9Fw4osl1oA"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
+        "name": "Targa",
+        "url": "https://open.spotify.com/album/7IDya817iVQjLTTjM13wRE"
+      },
+      "artists": [
+        {
+          "name": "Sandy Mental",
+          "url": "https://open.spotify.com/artist/1TIM4mSeLlFajoWxR0GDK3"
+        }
+      ],
+      "duration_ms": 124024,
+      "name": "Targa",
+      "url": "https://open.spotify.com/track/7DRk4leuSMGMAWzG7hNvxb"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -1671,6 +1671,22 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
+        "name": "Saturation",
+        "url": "https://open.spotify.com/album/6ZCLJjW91gMovmTIlMP11q"
+      },
+      "artists": [
+        {
+          "name": "Zmeyev",
+          "url": "https://open.spotify.com/artist/3VXe7BcibISROhxRdPuRNL"
+        }
+      ],
+      "duration_ms": 128780,
+      "name": "Saturation",
+      "url": "https://open.spotify.com/track/3XPzNjBgrHTWu7svD4gEpv"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
         "name": "Mango",
         "url": "https://open.spotify.com/album/2NJkxkYgTqiaCUvmbN6bXH"
       },
@@ -1687,18 +1703,22 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "Saturation",
-        "url": "https://open.spotify.com/album/6ZCLJjW91gMovmTIlMP11q"
+        "name": "Room Full Of Strangers",
+        "url": "https://open.spotify.com/album/4RCf3hLts6cQc0SJvOHrL1"
       },
       "artists": [
         {
-          "name": "Zmeyev",
-          "url": "https://open.spotify.com/artist/3VXe7BcibISROhxRdPuRNL"
+          "name": "Sebastian Kamae",
+          "url": "https://open.spotify.com/artist/7GsvnIE0bUBu6WZXO3ryJe"
+        },
+        {
+          "name": "Mindr",
+          "url": "https://open.spotify.com/artist/7AObJiF0vqNNnysunp45om"
         }
       ],
-      "duration_ms": 128780,
-      "name": "Saturation",
-      "url": "https://open.spotify.com/track/3XPzNjBgrHTWu7svD4gEpv"
+      "duration_ms": 166666,
+      "name": "Room Full Of Strangers",
+      "url": "https://open.spotify.com/track/7AIcgEYt0iZbYfHj12CAYa"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -1723,26 +1743,6 @@
       "duration_ms": 140487,
       "name": "In Time",
       "url": "https://open.spotify.com/track/0H69sRjYmMXDyRGJWrcFtt"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
-        "name": "Room Full Of Strangers",
-        "url": "https://open.spotify.com/album/4RCf3hLts6cQc0SJvOHrL1"
-      },
-      "artists": [
-        {
-          "name": "Sebastian Kamae",
-          "url": "https://open.spotify.com/artist/7GsvnIE0bUBu6WZXO3ryJe"
-        },
-        {
-          "name": "Mindr",
-          "url": "https://open.spotify.com/artist/7AObJiF0vqNNnysunp45om"
-        }
-      ],
-      "duration_ms": 166666,
-      "name": "Room Full Of Strangers",
-      "url": "https://open.spotify.com/track/7AIcgEYt0iZbYfHj12CAYa"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -1895,6 +1895,26 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
+        "name": "Jube Jubes",
+        "url": "https://open.spotify.com/album/5KwfnhuBlxA2b39O0EXtuX"
+      },
+      "artists": [
+        {
+          "name": "Berezy",
+          "url": "https://open.spotify.com/artist/3XrRt4tc8xQk7ANDbJjZsv"
+        },
+        {
+          "name": "Fred Paci",
+          "url": "https://open.spotify.com/artist/24snO5m4Z01DjKf5gtl14T"
+        }
+      ],
+      "duration_ms": 122790,
+      "name": "Jube Jubes",
+      "url": "https://open.spotify.com/track/4LE0jVz1halkccHG4xkwUA"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
         "name": "Savannah",
         "url": "https://open.spotify.com/album/5MQ0PciNRWLSWqMjf7NEQT"
       },
@@ -1911,26 +1931,6 @@
       "duration_ms": 144000,
       "name": "Savannah",
       "url": "https://open.spotify.com/track/45xiWM2hYRu64mOk0LilQM"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
-        "name": "Lo Que Queda",
-        "url": "https://open.spotify.com/album/3djr31EpN79WlmnWgGjxXB"
-      },
-      "artists": [
-        {
-          "name": "Fed Nance",
-          "url": "https://open.spotify.com/artist/2aeZ4vysvCWfhqaHHLWzdm"
-        },
-        {
-          "name": "Donkeychote",
-          "url": "https://open.spotify.com/artist/3qPSdWkG9474zgjbxYwncU"
-        }
-      ],
-      "duration_ms": 129655,
-      "name": "Lo Que Queda",
-      "url": "https://open.spotify.com/track/2O5U7PvbZI0zgwZwbI7rCr"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -1959,22 +1959,22 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "Jube Jubes",
-        "url": "https://open.spotify.com/album/5KwfnhuBlxA2b39O0EXtuX"
+        "name": "Lo Que Queda",
+        "url": "https://open.spotify.com/album/3djr31EpN79WlmnWgGjxXB"
       },
       "artists": [
         {
-          "name": "Berezy",
-          "url": "https://open.spotify.com/artist/3XrRt4tc8xQk7ANDbJjZsv"
+          "name": "Fed Nance",
+          "url": "https://open.spotify.com/artist/2aeZ4vysvCWfhqaHHLWzdm"
         },
         {
-          "name": "Fred Paci",
-          "url": "https://open.spotify.com/artist/24snO5m4Z01DjKf5gtl14T"
+          "name": "Donkeychote",
+          "url": "https://open.spotify.com/artist/3qPSdWkG9474zgjbxYwncU"
         }
       ],
-      "duration_ms": 122790,
-      "name": "Jube Jubes",
-      "url": "https://open.spotify.com/track/4LE0jVz1halkccHG4xkwUA"
+      "duration_ms": 129655,
+      "name": "Lo Que Queda",
+      "url": "https://open.spotify.com/track/2O5U7PvbZI0zgwZwbI7rCr"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -2147,6 +2147,26 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
+        "name": "Aphantasia",
+        "url": "https://open.spotify.com/album/0axfdB30DW7gMPtpNEf3wq"
+      },
+      "artists": [
+        {
+          "name": "Jam'addict",
+          "url": "https://open.spotify.com/artist/0VzXnkUTwKDYznbgEvn3Ca"
+        },
+        {
+          "name": "WOOLFSON",
+          "url": "https://open.spotify.com/artist/3tsW6A76gKQtr7ktu5v50d"
+        }
+      ],
+      "duration_ms": 134666,
+      "name": "Aphantasia",
+      "url": "https://open.spotify.com/track/0PO1WL7FNtoAa28OPKwZDu"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
         "name": "flight mode",
         "url": "https://open.spotify.com/album/0lKjHkAyfyouC1hLwUq4Cn"
       },
@@ -2163,22 +2183,6 @@
       "duration_ms": 106000,
       "name": "flight mode",
       "url": "https://open.spotify.com/track/0dWVhN39VMnSGh0xiCKggR"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
-        "name": "Circles",
-        "url": "https://open.spotify.com/album/17RFON2HvXvsbEGroJaTCk"
-      },
-      "artists": [
-        {
-          "name": "Bobby Dreamz BIG",
-          "url": "https://open.spotify.com/artist/3WEutW4SLc7V9PiKTDM7bD"
-        }
-      ],
-      "duration_ms": 140999,
-      "name": "Circles",
-      "url": "https://open.spotify.com/track/7osLEiFzARpgls8IHNzrAQ"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -2203,22 +2207,18 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "Aphantasia",
-        "url": "https://open.spotify.com/album/0axfdB30DW7gMPtpNEf3wq"
+        "name": "Circles",
+        "url": "https://open.spotify.com/album/17RFON2HvXvsbEGroJaTCk"
       },
       "artists": [
         {
-          "name": "Jam'addict",
-          "url": "https://open.spotify.com/artist/0VzXnkUTwKDYznbgEvn3Ca"
-        },
-        {
-          "name": "WOOLFSON",
-          "url": "https://open.spotify.com/artist/3tsW6A76gKQtr7ktu5v50d"
+          "name": "Bobby Dreamz BIG",
+          "url": "https://open.spotify.com/artist/3WEutW4SLc7V9PiKTDM7bD"
         }
       ],
-      "duration_ms": 134666,
-      "name": "Aphantasia",
-      "url": "https://open.spotify.com/track/0PO1WL7FNtoAa28OPKwZDu"
+      "duration_ms": 140999,
+      "name": "Circles",
+      "url": "https://open.spotify.com/track/7osLEiFzARpgls8IHNzrAQ"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -2731,26 +2731,6 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "Falling",
-        "url": "https://open.spotify.com/album/62j9Fc6c7vRxlTz7XqZ4IX"
-      },
-      "artists": [
-        {
-          "name": "DLJ",
-          "url": "https://open.spotify.com/artist/3chQixmxhv9UmwQc8aBApA"
-        },
-        {
-          "name": "Shoganai",
-          "url": "https://open.spotify.com/artist/2ye57fswWGmqTjYVUNxH9X"
-        }
-      ],
-      "duration_ms": 171891,
-      "name": "Falling",
-      "url": "https://open.spotify.com/track/5BPXniaky0hg1XzJAB1OyN"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
         "name": "Pure",
         "url": "https://open.spotify.com/album/0Wyc3pK7pDoW9tc8wSCqDH"
       },
@@ -2767,6 +2747,26 @@
       "duration_ms": 133718,
       "name": "Pure",
       "url": "https://open.spotify.com/track/6dIlXRB3txc1pvAnAvR3KN"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
+        "name": "Falling",
+        "url": "https://open.spotify.com/album/62j9Fc6c7vRxlTz7XqZ4IX"
+      },
+      "artists": [
+        {
+          "name": "DLJ",
+          "url": "https://open.spotify.com/artist/3chQixmxhv9UmwQc8aBApA"
+        },
+        {
+          "name": "Shoganai",
+          "url": "https://open.spotify.com/artist/2ye57fswWGmqTjYVUNxH9X"
+        }
+      ],
+      "duration_ms": 171891,
+      "name": "Falling",
+      "url": "https://open.spotify.com/track/5BPXniaky0hg1XzJAB1OyN"
     },
     {
       "added_at": "2026-12-18 04:00:27",
@@ -3191,26 +3191,6 @@
     {
       "added_at": "2026-12-18 04:00:27",
       "album": {
-        "name": "Eyes Closed",
-        "url": "https://open.spotify.com/album/0thdFPy1sf2iLHQCcvcRui"
-      },
-      "artists": [
-        {
-          "name": "Leo Motta",
-          "url": "https://open.spotify.com/artist/6ugB87XnwqEwHL5s6ovPAP"
-        },
-        {
-          "name": "Toti Cisneros",
-          "url": "https://open.spotify.com/artist/2RzBTtaoFmXDvt5vP8lPYf"
-        }
-      ],
-      "duration_ms": 130533,
-      "name": "Eyes Closed",
-      "url": "https://open.spotify.com/track/0e7Zh5sczPvNV40Y9f5ujU"
-    },
-    {
-      "added_at": "2026-12-18 04:00:27",
-      "album": {
         "name": "Higher State",
         "url": "https://open.spotify.com/album/0ihih10J5dcsV8UYKkAJCf"
       },
@@ -3227,6 +3207,26 @@
       "duration_ms": 122117,
       "name": "Higher State",
       "url": "https://open.spotify.com/track/4nlHVwkSu1eVLEMgJPigPt"
+    },
+    {
+      "added_at": "2026-12-18 04:00:27",
+      "album": {
+        "name": "Eyes Closed",
+        "url": "https://open.spotify.com/album/0thdFPy1sf2iLHQCcvcRui"
+      },
+      "artists": [
+        {
+          "name": "Leo Motta",
+          "url": "https://open.spotify.com/artist/6ugB87XnwqEwHL5s6ovPAP"
+        },
+        {
+          "name": "Toti Cisneros",
+          "url": "https://open.spotify.com/artist/2RzBTtaoFmXDvt5vP8lPYf"
+        }
+      ],
+      "duration_ms": 130533,
+      "name": "Eyes Closed",
+      "url": "https://open.spotify.com/track/0e7Zh5sczPvNV40Y9f5ujU"
     },
     {
       "added_at": "2026-12-18 04:00:27",

@@ -1,12 +1,12 @@
 {
   "description": "bailando en el antro con Karol G y La Obsesi\u00f3n Factory hasta el amanecer ",
-  "num_followers": 24850,
+  "num_followers": 24851,
   "original_name": "luz negra",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADHydRAbjnxuQrfKwBu8sAgo8nlB",
+  "snapshot_id": "AAAAANY0Ny8ksjVpKrtyagfXzsRDIyxi",
   "tracks": [
     {
       "added_at": "2026-12-11 02:50:40",
@@ -615,6 +615,22 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
+        "name": "(((REXX)))",
+        "url": "https://open.spotify.com/album/4a4gi4zJPboFcefHJZwYBw"
+      },
+      "artists": [
+        {
+          "name": "legallyrxx",
+          "url": "https://open.spotify.com/artist/4CairTbnNW5l8GxiRIzsZ3"
+        }
+      ],
+      "duration_ms": 148709,
+      "name": "ESTO TAMBIEN ES REGGAETON MEXA",
+      "url": "https://open.spotify.com/track/033wAL9AOf65vhGhLIq9uP"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
         "name": "B\u00e9same",
         "url": "https://open.spotify.com/album/2cHAkos7LRbFde5mSLKh75"
       },
@@ -631,22 +647,6 @@
       "duration_ms": 163344,
       "name": "B\u00e9same",
       "url": "https://open.spotify.com/track/1pRygbXXVJDGKeWHBdT9TE"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
-        "name": "(((REXX)))",
-        "url": "https://open.spotify.com/album/4a4gi4zJPboFcefHJZwYBw"
-      },
-      "artists": [
-        {
-          "name": "legallyrxx",
-          "url": "https://open.spotify.com/artist/4CairTbnNW5l8GxiRIzsZ3"
-        }
-      ],
-      "duration_ms": 148709,
-      "name": "ESTO TAMBIEN ES REGGAETON MEXA",
-      "url": "https://open.spotify.com/track/033wAL9AOf65vhGhLIq9uP"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -803,26 +803,6 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "ITALO MIXTAPE VOL. 3",
-        "url": "https://open.spotify.com/album/2LHWy7BA83xWm1kePTdiMK"
-      },
-      "artists": [
-        {
-          "name": "F\u00e9lix Vestre",
-          "url": "https://open.spotify.com/artist/5G6MDceucqUd5LBH2wOlpb"
-        },
-        {
-          "name": "Slow Jamz",
-          "url": "https://open.spotify.com/artist/5OxY89csMbfechtyR7EX4o"
-        }
-      ],
-      "duration_ms": 167462,
-      "name": "AMNESIA",
-      "url": "https://open.spotify.com/track/1ymc98fp75ggtCsQ74uYoT"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
         "name": "Mi Droga",
         "url": "https://open.spotify.com/album/5RE7nniZDKaiF1WYMcaeiv"
       },
@@ -839,6 +819,26 @@
       "duration_ms": 195389,
       "name": "Magia",
       "url": "https://open.spotify.com/track/6bbTjLQR2TmEApXj8QYhl8"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
+        "name": "ITALO MIXTAPE VOL. 3",
+        "url": "https://open.spotify.com/album/2LHWy7BA83xWm1kePTdiMK"
+      },
+      "artists": [
+        {
+          "name": "F\u00e9lix Vestre",
+          "url": "https://open.spotify.com/artist/5G6MDceucqUd5LBH2wOlpb"
+        },
+        {
+          "name": "Slow Jamz",
+          "url": "https://open.spotify.com/artist/5OxY89csMbfechtyR7EX4o"
+        }
+      ],
+      "duration_ms": 167462,
+      "name": "AMNESIA",
+      "url": "https://open.spotify.com/track/1ymc98fp75ggtCsQ74uYoT"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -975,6 +975,26 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
+        "name": "Jenni Rivera",
+        "url": "https://open.spotify.com/album/3TxgKrJOzELj9jp06lytkm"
+      },
+      "artists": [
+        {
+          "name": "FLVCKKA",
+          "url": "https://open.spotify.com/artist/12fZoiFXBSs7aVMxGKQgBN"
+        },
+        {
+          "name": "Fhany Santin",
+          "url": "https://open.spotify.com/artist/7pymJP5fuOGdIIJ4RbtG9h"
+        }
+      ],
+      "duration_ms": 156466,
+      "name": "Jenni Rivera",
+      "url": "https://open.spotify.com/track/5iyLTZ1YvtSYMdHsrwzuA3"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
         "name": "Loco Contigo",
         "url": "https://open.spotify.com/album/6K1zeBOnzT2Yl20rY0vVvp"
       },
@@ -995,26 +1015,6 @@
       "duration_ms": 168687,
       "name": "Loco Contigo",
       "url": "https://open.spotify.com/track/1jStUvWUJi2tSbWzZ2IjcS"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
-        "name": "Jenni Rivera",
-        "url": "https://open.spotify.com/album/3TxgKrJOzELj9jp06lytkm"
-      },
-      "artists": [
-        {
-          "name": "FLVCKKA",
-          "url": "https://open.spotify.com/artist/12fZoiFXBSs7aVMxGKQgBN"
-        },
-        {
-          "name": "Fhany Santin",
-          "url": "https://open.spotify.com/artist/7pymJP5fuOGdIIJ4RbtG9h"
-        }
-      ],
-      "duration_ms": 156466,
-      "name": "Jenni Rivera",
-      "url": "https://open.spotify.com/track/5iyLTZ1YvtSYMdHsrwzuA3"
     },
     {
       "added_at": "2026-12-11 02:50:40",
@@ -1270,6 +1270,10 @@
         {
           "name": "FaceBrooklyn",
           "url": "https://open.spotify.com/artist/0HGYhpDqId26b8YElUubo8"
+        },
+        {
+          "name": "paopao",
+          "url": "https://open.spotify.com/artist/5AS4y4rlmbUYDCdg35qmI9"
         }
       ],
       "duration_ms": 171533,
@@ -1407,34 +1411,6 @@
     {
       "added_at": "2026-12-11 02:50:40",
       "album": {
-        "name": "RULETEO",
-        "url": "https://open.spotify.com/album/5XXD422rYEMorwZuOH16hv"
-      },
-      "artists": [
-        {
-          "name": "Elilluminari",
-          "url": "https://open.spotify.com/artist/0BHo5QBLAjH32hoe4xHGYq"
-        },
-        {
-          "name": "Rubens Vibes",
-          "url": "https://open.spotify.com/artist/5cAU2ypVyYjkMVBg7K7YTP"
-        },
-        {
-          "name": "Millonario",
-          "url": "https://open.spotify.com/artist/2N2aJ1SXQxMkhHD8C6fhYD"
-        },
-        {
-          "name": "DELATORRE",
-          "url": "https://open.spotify.com/artist/1uzTzhWHHXv3IM4tovnjKT"
-        }
-      ],
-      "duration_ms": 216666,
-      "name": "RULETEO",
-      "url": "https://open.spotify.com/track/3nye2qe6Ymz6M4iiFlHYp1"
-    },
-    {
-      "added_at": "2026-12-11 02:50:40",
-      "album": {
         "name": "mineminemine",
         "url": "https://open.spotify.com/album/3iFsdYgFIewy4fXDv3D1YD"
       },
@@ -1495,6 +1471,34 @@
       "duration_ms": 145161,
       "name": "250cc",
       "url": "https://open.spotify.com/track/0Ywh0NH8bmPTQFvQZ9G5yU"
+    },
+    {
+      "added_at": "2026-12-11 02:50:40",
+      "album": {
+        "name": "RULETEO",
+        "url": "https://open.spotify.com/album/5XXD422rYEMorwZuOH16hv"
+      },
+      "artists": [
+        {
+          "name": "Elilluminari",
+          "url": "https://open.spotify.com/artist/0BHo5QBLAjH32hoe4xHGYq"
+        },
+        {
+          "name": "Rubens Vibes",
+          "url": "https://open.spotify.com/artist/5cAU2ypVyYjkMVBg7K7YTP"
+        },
+        {
+          "name": "Millonario",
+          "url": "https://open.spotify.com/artist/2N2aJ1SXQxMkhHD8C6fhYD"
+        },
+        {
+          "name": "DELATORRE",
+          "url": "https://open.spotify.com/artist/1uzTzhWHHXv3IM4tovnjKT"
+        }
+      ],
+      "duration_ms": 216666,
+      "name": "RULETEO",
+      "url": "https://open.spotify.com/track/3nye2qe6Ymz6M4iiFlHYp1"
     },
     {
       "added_at": "2026-12-11 02:50:40",

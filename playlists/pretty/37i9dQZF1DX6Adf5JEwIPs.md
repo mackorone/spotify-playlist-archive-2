@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6Adf5JEwIPs.md) - [plain]
 
 > Lo más nuevo de la Música Mexicana\. Cover: LOS DOS DE TAMAULIPAS 📸
 
-[Spotify](https://open.spotify.com/user/spotify) - 730,973 likes - 51 songs - 2 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 730,966 likes - 51 songs - 2 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -60,4 +60,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6Adf5JEwIPs.md) - [plain]
 | 50 | [Latin Lover](https://open.spotify.com/track/3cQiGYbRrgcIOlvKWf1gDa) | [Oslin Romero](https://open.spotify.com/artist/2pkYxUhqoVQqVb9pgOnXwD) | [Latin Lover](https://open.spotify.com/album/3zgocCMBDa0hbaAJFHr3l0) | 2:23 |
 | 51 | [Beso Eterno](https://open.spotify.com/track/7uEkXyAvQcGQmfE0D3a5Iy) | [JayVee](https://open.spotify.com/artist/2RM8HLUVVyOQxfPsypYkaC) | [Beso Eterno](https://open.spotify.com/album/6kyyADeh00aAYPibulJkJ1) | 3:21 |
 
-Snapshot ID: `AAAAAHzC9rfnd/yOgbTYA4eVbkWGzoPY`
+Snapshot ID: `AAAAAFOq7yJ9BKW9J5jnPKhC86qvQgyR`

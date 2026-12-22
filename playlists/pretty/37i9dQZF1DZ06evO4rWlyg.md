@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4rWlyg.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 158,264 likes - 50 songs - 3 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 158,302 likes - 50 songs - 3 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -43,20 +43,20 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4rWlyg.md) - [plain]
 | 33 | [Scary](https://open.spotify.com/track/2O5D1JQwfukgpqTmDmROER) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Bachelorette](https://open.spotify.com/album/39Fb88UfdYfcWayWsMgfmb) | 2:37 |
 | 34 | [Undo](https://open.spotify.com/track/4HuzulSsDeFqvq3e84ZIrI) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Vespertine](https://open.spotify.com/album/7sScYIMy44GyOll7TpWcak) | 5:38 |
 | 35 | [All Neon Like](https://open.spotify.com/track/4PbYKPKq2hpDXV3YckN5tW) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Homogenic](https://open.spotify.com/album/0h19Ty9F2Ma8pKkRdx17UT) | 5:53 |
-| 36 | [Vertebræ by Vertebræ \- Live at Harpa Hall, Reykjavík](https://open.spotify.com/track/3uYVJZvFfCRGxnYNFkfPN0) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [The Hamrahlíð Choir](https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS) | [Björk Orkestral with the Hamrahlíð Choir \(Live at Harpa Hall, Reykjavík\)](https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g) | 4:46 |
+| 36 | [Pleasure Is All Mine \- Live at Harpa Hall, Reykjavík](https://open.spotify.com/track/6clKjChhj6ig6Anq2rFXff) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [The Hamrahlíð Choir](https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS) | [Björk Orkestral with the Hamrahlíð Choir \(Live at Harpa Hall, Reykjavík\)](https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g) | 3:54 |
 | 37 | [I’ve Seen It All](https://open.spotify.com/track/47GoneztCss0TMaTQfl4Sv) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Selma Songs](https://open.spotify.com/album/28zkgsBzWmhEAQfuZF5M2S) | 5:29 |
 | 38 | [History Of Touches](https://open.spotify.com/track/4Ljm5JMrUZp88Uxq6qioOH) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Vulnicura](https://open.spotify.com/album/3OEeigyzeq8B1KexshYRwC) | 3:00 |
 | 39 | [Crystalline](https://open.spotify.com/track/3PfdVg6wGFvUYdGrrUJNQ0) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Biophilia \(Deluxe Edition\)](https://open.spotify.com/album/062TYNQMITUlaz9CiTfLxn) | 5:08 |
-| 40 | [Pleasure Is All Mine \- Live at Harpa Hall, Reykjavík](https://open.spotify.com/track/6clKjChhj6ig6Anq2rFXff) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [The Hamrahlíð Choir](https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS) | [Björk Orkestral with the Hamrahlíð Choir \(Live at Harpa Hall, Reykjavík\)](https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g) | 3:54 |
+| 40 | [Vertebræ by Vertebræ \- Live at Harpa Hall, Reykjavík](https://open.spotify.com/track/3uYVJZvFfCRGxnYNFkfPN0) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [The Hamrahlíð Choir](https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS) | [Björk Orkestral with the Hamrahlíð Choir \(Live at Harpa Hall, Reykjavík\)](https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g) | 4:46 |
 | 41 | [Batabid](https://open.spotify.com/track/4mMqCZWbXNqY3xkJfjta0g) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Pagan Poetry](https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ) | 2:26 |
 | 42 | [Oceania](https://open.spotify.com/track/7rE0T7wX1omYDAj2LU7f1z) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Medúlla](https://open.spotify.com/album/1OBctVHKbHrQ2t5oCeHNtN) | 3:24 |
 | 43 | [Lionsong](https://open.spotify.com/track/4R6JvOtTKJ1WZURbedVknL) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Vulnicura](https://open.spotify.com/album/3OEeigyzeq8B1KexshYRwC) | 6:08 |
 | 44 | [Cosmogony \- Live at Harpa Hall, Reykjavík](https://open.spotify.com/track/2YOBKsuI9BgY8muGQNP5rY) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [The Hamrahlíð Choir](https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS) | [Björk Orkestral with the Hamrahlíð Choir \(Live at Harpa Hall, Reykjavík\)](https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g) | 4:51 |
-| 45 | [Atopos](https://open.spotify.com/track/3EdZdybDWDlGC0KumeGrqc) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [Kasimyn](https://open.spotify.com/artist/2q51gH6fgmHILYSIfsVkU5) | [Fossora](https://open.spotify.com/album/6ZY51GqMbhN0Xlc91bNGX9) | 4:46 |
-| 46 | [Domestica](https://open.spotify.com/track/45r7XddgDSbaWuG7J1N9rf) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Pagan Poetry](https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ) | 3:25 |
-| 47 | [It's In Our Hands](https://open.spotify.com/track/4ees9PXZMGc8kd7yICKHfG) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [It's In Our Hands, Vol\. 1](https://open.spotify.com/album/7IvjcEpEvLFyKHdVitHznU) | 4:17 |
+| 45 | [Domestica](https://open.spotify.com/track/45r7XddgDSbaWuG7J1N9rf) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Pagan Poetry](https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ) | 3:25 |
+| 46 | [Atopos](https://open.spotify.com/track/3EdZdybDWDlGC0KumeGrqc) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [Kasimyn](https://open.spotify.com/artist/2q51gH6fgmHILYSIfsVkU5) | [Fossora](https://open.spotify.com/album/6ZY51GqMbhN0Xlc91bNGX9) | 4:46 |
+| 47 | [Triumph Of A Heart](https://open.spotify.com/track/2xMjSaJTUcwlv6lKQGTb5g) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Medúlla](https://open.spotify.com/album/1OBctVHKbHrQ2t5oCeHNtN) | 4:04 |
 | 48 | [Who Is It \- Live at Harpa Hall, Reykjavík](https://open.spotify.com/track/17SI7hS6Tm7hFdUBfN5HVI) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [The Hamrahlíð Choir](https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS) | [Björk Orkestral with the Hamrahlíð Choir \(Live at Harpa Hall, Reykjavík\)](https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g) | 3:38 |
-| 49 | [Triumph Of A Heart](https://open.spotify.com/track/2xMjSaJTUcwlv6lKQGTb5g) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Medúlla](https://open.spotify.com/album/1OBctVHKbHrQ2t5oCeHNtN) | 4:04 |
-| 50 | [Blissing Me](https://open.spotify.com/track/7FViqcH4AgoFG1JbzGk9HC) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [Arca](https://open.spotify.com/artist/4SQdUpG4f7UbkJG3cJ2Iyj) | [Utopia](https://open.spotify.com/album/0lCGnNzATPLJ0esTn8FrNs) | 5:05 |
+| 49 | [It's In Our Hands](https://open.spotify.com/track/4ees9PXZMGc8kd7yICKHfG) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [It's In Our Hands, Vol\. 1](https://open.spotify.com/album/7IvjcEpEvLFyKHdVitHznU) | 4:17 |
+| 50 | [End Titles / Play Dead \- Original Film Mix](https://open.spotify.com/track/3xP7U9zbgEddlUjylmHZDM) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA), [David Arnold](https://open.spotify.com/artist/0mCdmt2O8dd8jJWv7m24EE) | [Play Dead](https://open.spotify.com/album/7204VGDwNIF4yKgUChWE2R) | 3:52 |
 
-Snapshot ID: `ayXJAAAAAADlc7p8eeuXUtGbQSKJtKh2`
+Snapshot ID: `aycagAAAAAB560jkxM9CNpI/aTQdcfhW`

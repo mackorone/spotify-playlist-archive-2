@@ -448,7 +448,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 173088,
       "name": "An Turas Dhachaigh",
       "url": "https://open.spotify.com/track/0NpR7mcf2SNRR9bRc0EtkY"
@@ -2033,6 +2033,24 @@
     },
     {
       "album": {
+        "name": "Late to the Party",
+        "url": "https://open.spotify.com/album/4GHfunOdQ9FMwzaMN9Hn5k"
+      },
+      "artists": [
+        {
+          "name": "JP O'Grady",
+          "url": "https://open.spotify.com/artist/2MNgLXbhja9W7EUYoXmK4l"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159000,
+      "name": "Count the Planes",
+      "url": "https://open.spotify.com/track/6g9FqF5SKdac7ooSPlxwhU"
+    },
+    {
+      "album": {
         "name": "Get My Good Side",
         "url": "https://open.spotify.com/album/2ssdXflV2D83zpRBXy3Wnn"
       },
@@ -2730,7 +2748,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 331858,
       "name": "Duct Taped to a Flag Pole",
       "url": "https://open.spotify.com/track/2BifBYcHECHuBrEyCVFUiy"
@@ -4186,6 +4204,42 @@
       "duration_ms": 135666,
       "name": "I Love To Boogie (From \"Billy Elliot\")",
       "url": "https://open.spotify.com/track/2yCXjCr32mfkJ4JPxQ35dz"
+    },
+    {
+      "album": {
+        "name": "Late to the Party",
+        "url": "https://open.spotify.com/album/4GHfunOdQ9FMwzaMN9Hn5k"
+      },
+      "artists": [
+        {
+          "name": "JP O'Grady",
+          "url": "https://open.spotify.com/artist/2MNgLXbhja9W7EUYoXmK4l"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195000,
+      "name": "I'm A Mess",
+      "url": "https://open.spotify.com/track/0qSngDr35blPoVpp7E80KG"
+    },
+    {
+      "album": {
+        "name": "I'm A Mess",
+        "url": "https://open.spotify.com/album/79nSJAvmREM3HIthch1Ym3"
+      },
+      "artists": [
+        {
+          "name": "JP O'Grady",
+          "url": "https://open.spotify.com/artist/2MNgLXbhja9W7EUYoXmK4l"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195000,
+      "name": "I'm A Mess",
+      "url": "https://open.spotify.com/track/3gVE5pspF0LQBjM5sBtEfJ"
     },
     {
       "album": {
@@ -5724,7 +5778,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 228309,
       "name": "Moon & Stars",
       "url": "https://open.spotify.com/track/6eCoREWLXNaBWoRQaDrhrf"
@@ -8628,7 +8682,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 143787,
       "name": "Thirst Trap",
       "url": "https://open.spotify.com/track/4pwWKDbJPcepEZfKyuJLmu"
@@ -9260,6 +9314,24 @@
       "duration_ms": 220000,
       "name": "Wisdom Teeth",
       "url": "https://open.spotify.com/track/0FIqTNitA2adXzOlJLts3o"
+    },
+    {
+      "album": {
+        "name": "Late to the Party",
+        "url": "https://open.spotify.com/album/4GHfunOdQ9FMwzaMN9Hn5k"
+      },
+      "artists": [
+        {
+          "name": "JP O'Grady",
+          "url": "https://open.spotify.com/artist/2MNgLXbhja9W7EUYoXmK4l"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149000,
+      "name": "World\u2019s Most Embarrassing Guy",
+      "url": "https://open.spotify.com/track/3aApd20Hm2c9lj3ZMWMSdj"
     },
     {
       "album": {

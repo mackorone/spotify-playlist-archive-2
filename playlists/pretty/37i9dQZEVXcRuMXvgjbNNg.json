@@ -6,81 +6,13 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ax930AAAAAAYRijD1tgrao/IU54+CS9j",
+  "snapshot_id": "ayiyUAAAAABJqzf0MVArZR6RoKtvxfDo",
   "tracks": [
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "Finch In The Pantry",
-        "url": "https://open.spotify.com/album/3M5uRiRwNqLa7I33FD4X9f"
-      },
-      "artists": [
-        {
-          "name": "The Arcadian Wild",
-          "url": "https://open.spotify.com/artist/4tHZV2ZowPkzOvX4eG1inY"
-        }
-      ],
-      "duration_ms": 288561,
-      "name": "The Graduate",
-      "url": "https://open.spotify.com/track/1o15MyIHWbOkFnMG2RgFVq"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "Dear Wormwood",
-        "url": "https://open.spotify.com/album/6wYIs564dOi2lOT9bGYPLK"
-      },
-      "artists": [
-        {
-          "name": "The Oh Hellos",
-          "url": "https://open.spotify.com/artist/3Fe3pszR2t4TOBVz41B1WR"
-        }
-      ],
-      "duration_ms": 282338,
-      "name": "Caesar",
-      "url": "https://open.spotify.com/track/73wzaFd4Ugynao3FoeMd4W"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "The Kite",
-        "url": "https://open.spotify.com/album/59kBwQzOvCYHLEkLsaBbaf"
-      },
-      "artists": [
-        {
-          "name": "Luisa Marion",
-          "url": "https://open.spotify.com/artist/3m2JMbwYgxHsgGHo3Ifdie"
-        },
-        {
-          "name": "Noah Floersch",
-          "url": "https://open.spotify.com/artist/6fU24B4K9kWmFt5WTwwsLF"
-        }
-      ],
-      "duration_ms": 235500,
-      "name": "The Kite",
-      "url": "https://open.spotify.com/track/1laA7sneiflkNQVkI34f1y"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "Tales from Lily Pad Lane",
-        "url": "https://open.spotify.com/album/1DqU5BzJFihtzcW9bAE8zn"
-      },
-      "artists": [
-        {
-          "name": "Alan Gogoll",
-          "url": "https://open.spotify.com/artist/7MOxmVjcx5HWoEu9pBWXT3"
-        }
-      ],
-      "duration_ms": 114153,
-      "name": "Bursting with Life",
-      "url": "https://open.spotify.com/track/0rik0W59z0UjIMofmziTfE"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "Wonder",
-        "url": "https://open.spotify.com/album/7rU9r7PjW9ND21uSIHfWlV"
+        "name": "Spring Healing",
+        "url": "https://open.spotify.com/album/1o7DyvQtyOF9vmQ2vlKI0c"
       },
       "artists": [
         {
@@ -88,148 +20,76 @@
           "url": "https://open.spotify.com/artist/3CBHXhdUqx63xJe4C4vzNg"
         }
       ],
-      "duration_ms": 126958,
-      "name": "Signals",
-      "url": "https://open.spotify.com/track/6Fh7BHkj583MjQF7CqOh51"
+      "duration_ms": 123714,
+      "name": "April Showers",
+      "url": "https://open.spotify.com/track/7elKmHo0rpVSkiN3nvmjLI"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "Into The Sun",
-        "url": "https://open.spotify.com/album/4lg2RTkwNCha1x26KPCSPk"
+        "name": "The Kite (Campfire Session) [Live]",
+        "url": "https://open.spotify.com/album/2YkpvPQNXi3UAfVeItGtDo"
       },
       "artists": [
         {
-          "name": "Lord Huron",
-          "url": "https://open.spotify.com/artist/6ltzsmQQbmdoHHbLZ4ZN25"
+          "name": "Luisa Marion",
+          "url": "https://open.spotify.com/artist/3m2JMbwYgxHsgGHo3Ifdie"
         }
       ],
-      "duration_ms": 291144,
-      "name": "We Went Wild",
-      "url": "https://open.spotify.com/track/5GehAgVVrQfFddWsHP3elU"
+      "duration_ms": 223685,
+      "name": "The Kite (Campfire Session) [Live]",
+      "url": "https://open.spotify.com/track/3mz3mYAGWsDv5sQGSpWHot"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "In The Open Volume One",
-        "url": "https://open.spotify.com/album/3O4rFtBkRoRj6fluFhe3Xt"
+        "name": "Welcome",
+        "url": "https://open.spotify.com/album/0diSQW7E7oX750ztxS9fdy"
       },
       "artists": [
         {
-          "name": "Young the Giant",
-          "url": "https://open.spotify.com/artist/4j56EQDQu5XnL7R3E9iFJT"
+          "name": "The Arcadian Wild",
+          "url": "https://open.spotify.com/artist/4tHZV2ZowPkzOvX4eG1inY"
         }
       ],
-      "duration_ms": 199937,
-      "name": "Bitter Fruit (In The Open)",
-      "url": "https://open.spotify.com/track/62v5GiGaMWmNCfX7KYm6D5"
+      "duration_ms": 240432,
+      "name": "G\u00e0rradh Seileach",
+      "url": "https://open.spotify.com/track/0afOwa7fUpVS76TQjzgnqe"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "Persona",
-        "url": "https://open.spotify.com/album/5jPS8sVcP89icU78a5XHNt"
+        "name": "Gregory Alan Isakov with the Colorado Symphony",
+        "url": "https://open.spotify.com/album/6fXCZozPfQBH8nrpZjaY6W"
       },
       "artists": [
         {
-          "name": "half\u2022alive",
-          "url": "https://open.spotify.com/artist/7sOR7gk6XUlGnxj3p9F54k"
-        },
-        {
-          "name": "Kacy Hill",
-          "url": "https://open.spotify.com/artist/4dYQmk5ma04mZ1KJ9KkAQK"
+          "name": "Gregory Alan Isakov",
+          "url": "https://open.spotify.com/artist/5sXaGoRLSpd7VeyZrLkKwt"
         }
       ],
-      "duration_ms": 237953,
-      "name": "Long Drive",
-      "url": "https://open.spotify.com/track/0EQGK1zt0KwWtb85zHAZo8"
+      "duration_ms": 369413,
+      "name": "The Stable Song",
+      "url": "https://open.spotify.com/track/2c78oUybrylUrT96i65PuH"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "in like a lion, out like a lamb",
-        "url": "https://open.spotify.com/album/51BgZScdKPD5thsUFQFUhv"
+        "name": "Cinnamon Squirrel",
+        "url": "https://open.spotify.com/album/6GHkqhFo0sEWkIvvzFyAkf"
       },
       "artists": [
         {
-          "name": "jed and the valentine",
-          "url": "https://open.spotify.com/artist/7H4OVhyKr2lE5XWyLJa6Gs"
+          "name": "Alan Gogoll",
+          "url": "https://open.spotify.com/artist/7MOxmVjcx5HWoEu9pBWXT3"
         }
       ],
-      "duration_ms": 234247,
-      "name": "spring song",
-      "url": "https://open.spotify.com/track/2eto4VL7SDDrlIxpWGghb7"
+      "duration_ms": 124944,
+      "name": "Daffodil Symphony",
+      "url": "https://open.spotify.com/track/1RVmNavuguMHyqZe2cpU1K"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "Meditations",
-        "url": "https://open.spotify.com/album/19SzhIssFZJ5pPHmZuJOWK"
-      },
-      "artists": [
-        {
-          "name": "Cory Wong",
-          "url": "https://open.spotify.com/artist/6xt9sJmmyYwWkJv8A6ssiU"
-        },
-        {
-          "name": "Jon Batiste",
-          "url": "https://open.spotify.com/artist/0eRbECAGCLLiTyVXPBRexU"
-        }
-      ],
-      "duration_ms": 307473,
-      "name": "Home",
-      "url": "https://open.spotify.com/track/2OTeU0j9uY5aHUMuKXon9y"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "Morning Mist",
-        "url": "https://open.spotify.com/album/02suNwT3aDcFaeGXKITYsE"
-      },
-      "artists": [
-        {
-          "name": "Staffan Carl\u00e9n",
-          "url": "https://open.spotify.com/artist/1KBpWE9XJDISBwQ0PKkf0g"
-        }
-      ],
-      "duration_ms": 164374,
-      "name": "Morning Mist",
-      "url": "https://open.spotify.com/track/5JDeiHJc7HR4xh0wzWVhv4"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "Flood",
-        "url": "https://open.spotify.com/album/3TstA7Or7ds5kL4bNWvRok"
-      },
-      "artists": [
-        {
-          "name": "Hippo Campus",
-          "url": "https://open.spotify.com/artist/1btWGBz4Uu1HozTwb2Lm8A"
-        }
-      ],
-      "duration_ms": 218453,
-      "name": "Prayer Man",
-      "url": "https://open.spotify.com/track/5bwX27BYWQDeUj5qVCTGc6"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "OCTOPATH TRAVELER Original Soundtrack",
-        "url": "https://open.spotify.com/album/7CY5mNBTBbHs1a4apdKCq6"
-      },
-      "artists": [
-        {
-          "name": "Yasunori Nishiki",
-          "url": "https://open.spotify.com/artist/0Ph31fnwwrbxz5d7mEE1Zv"
-        }
-      ],
-      "duration_ms": 262600,
-      "name": "The Highlands",
-      "url": "https://open.spotify.com/track/1F2cmLKlCI2aenKOF6jmLn"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
         "name": "Fleet Foxes",
         "url": "https://open.spotify.com/album/5GRnydamKvIeG46dycID6v"
@@ -240,111 +100,99 @@
           "url": "https://open.spotify.com/artist/4EVpmkEwrLYEg6jIsiPMIb"
         }
       ],
-      "duration_ms": 212253,
-      "name": "Quiet Houses",
-      "url": "https://open.spotify.com/track/4r92wg5khzEKYB4SZ8s82H"
+      "duration_ms": 265773,
+      "name": "Blue Ridge Mountains",
+      "url": "https://open.spotify.com/track/7bzzC7QIfflM9eEj2aqaYX"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "Sapphire",
-        "url": "https://open.spotify.com/album/2iFBSQfsqfEb1JAu18bp7g"
+        "name": "The Canals",
+        "url": "https://open.spotify.com/album/3I34yc2Gi6q7hfQxgbVfuu"
       },
       "artists": [
         {
-          "name": "Murray Ashdown",
-          "url": "https://open.spotify.com/artist/0hCGXvbZjU15FfIf2qvCrr"
+          "name": "Forget Brennan",
+          "url": "https://open.spotify.com/artist/07enpplJRRCC6jWkISdfSx"
+        },
+        {
+          "name": "Lorren Chiodo",
+          "url": "https://open.spotify.com/artist/2xXgfbwKrWZWfuJlfobsls"
         }
       ],
-      "duration_ms": 142627,
-      "name": "Sapphire",
-      "url": "https://open.spotify.com/track/16W0cPiVHsTO7a8IZRYyX7"
+      "duration_ms": 242337,
+      "name": "The Canals (Studio)",
+      "url": "https://open.spotify.com/track/3ToJXtLAQWFt6JpmBXclWO"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "Citrona",
-        "url": "https://open.spotify.com/album/7iTm9yZznLHb1GBOVm5IB1"
+        "name": "Through the Deep, Dark Valley",
+        "url": "https://open.spotify.com/album/26kBAsDf3wwT8pzlBB9M0R"
       },
       "artists": [
         {
-          "name": "flipturn",
-          "url": "https://open.spotify.com/artist/7FKTg75ADVMZgY3P9ZMRtH"
+          "name": "The Oh Hellos",
+          "url": "https://open.spotify.com/artist/3Fe3pszR2t4TOBVz41B1WR"
         }
       ],
-      "duration_ms": 133175,
-      "name": "Fletcher",
-      "url": "https://open.spotify.com/track/4kiOoB3NVLKrs61jTNieAr"
+      "duration_ms": 264657,
+      "name": "I Was Wrong",
+      "url": "https://open.spotify.com/track/7IELjXkHi1XnQoGcCWDZMD"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "hemenway",
-        "url": "https://open.spotify.com/album/3XYVUrEuG1qHAlwAtKypTR"
+        "name": "Currently",
+        "url": "https://open.spotify.com/album/7FExo9F3MH50LlSqF3pWsg"
       },
       "artists": [
         {
-          "name": "Tiny Habits",
-          "url": "https://open.spotify.com/artist/2QYdqWGgRorVkA8cJMMdrn"
+          "name": "Scottish Fish",
+          "url": "https://open.spotify.com/artist/4yEPmP3liGrXmdlxo6XWHv"
         }
       ],
-      "duration_ms": 175789,
-      "name": "hemenway",
-      "url": "https://open.spotify.com/track/0xGtDIhYMXjIWCOJxbztYs"
+      "duration_ms": 412200,
+      "name": "Zoe's / 3x",
+      "url": "https://open.spotify.com/track/0ZIvKNuqrLlxKM5eatNbIe"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "Daylight",
-        "url": "https://open.spotify.com/album/25FCSqSYzlRpz7IqsOEW0W"
+        "name": "A Knight of the Seven Kingdoms: Season 1 (Soundtrack from the HBO\u00ae Original Series)",
+        "url": "https://open.spotify.com/album/5ZSl0Zs50JtWrf5BmDTRvi"
       },
       "artists": [
         {
-          "name": "Nylonwings",
-          "url": "https://open.spotify.com/artist/2FLK3ubX0vLLfbU5ViuJTN"
+          "name": "Dan Romer",
+          "url": "https://open.spotify.com/artist/5ppJZFMF0gAfrHfZTGuHe4"
         }
       ],
-      "duration_ms": 140480,
-      "name": "Daylight",
-      "url": "https://open.spotify.com/track/6xZYrBBmk4y3HGZTsxJ4tQ"
+      "duration_ms": 146466,
+      "name": "The Luck Is Ours Alone",
+      "url": "https://open.spotify.com/track/6tOVckormMj6KEHvWtGD0M"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "Garden State",
-        "url": "https://open.spotify.com/album/6apU0ZY1IW3GdKD1IsYkP3"
+        "name": "aubades",
+        "url": "https://open.spotify.com/album/5QkK4w2gdXZUMoqpKNP5bo"
       },
       "artists": [
         {
-          "name": "Jeremy Zucker",
-          "url": "https://open.spotify.com/artist/3gIRvgZssIb9aiirIg0nI3"
+          "name": "Jean-Michel Blais",
+          "url": "https://open.spotify.com/artist/2uHlq6ERoXk8dqRZmq2OEr"
         }
       ],
-      "duration_ms": 231000,
-      "name": "letting go",
-      "url": "https://open.spotify.com/track/5ZsOB8r2lhgEVQmSfA29nz"
+      "duration_ms": 277853,
+      "name": "amour",
+      "url": "https://open.spotify.com/track/47kA4ykK0Rlwjf8oV2HMo7"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "Nowhere",
-        "url": "https://open.spotify.com/album/3Yl6iLaSNTi4E0yilc1YHk"
-      },
-      "artists": [
-        {
-          "name": "Axel Fl\u00f3vent",
-          "url": "https://open.spotify.com/artist/6jn7W8NuX94FWZyeGlyCaJ"
-        }
-      ],
-      "duration_ms": 210924,
-      "name": "Forest Fires",
-      "url": "https://open.spotify.com/track/59dTFVllmk7yO6Py8kQPgl"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "Taropatch",
-        "url": "https://open.spotify.com/album/1Ln7dM0b6pBMNM0y9mWba4"
+        "name": "Borrowdale",
+        "url": "https://open.spotify.com/album/2BggVMmiWy3ByxEeZCbk3X"
       },
       "artists": [
         {
@@ -352,157 +200,301 @@
           "url": "https://open.spotify.com/artist/1TNiz4tR70en7oaBGZ2L9M"
         }
       ],
-      "duration_ms": 140337,
-      "name": "Taropatch",
-      "url": "https://open.spotify.com/track/0ErjqfaOnvtazpI7ryjBcl"
+      "duration_ms": 130056,
+      "name": "Borrowdale",
+      "url": "https://open.spotify.com/track/7zhhccjWKq5bwRVTmpPfe1"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "Soldier, Poet, King",
-        "url": "https://open.spotify.com/album/2C5LC1KTQwD5MtSNV2ntrP"
+        "name": "Deep River",
+        "url": "https://open.spotify.com/album/6ItgQbLIN88pUVuWYl1HOx"
       },
       "artists": [
         {
-          "name": "Ethan Hibbs",
-          "url": "https://open.spotify.com/artist/68HDLnp9oeBFmkT6trhkza"
+          "name": "The Folks",
+          "url": "https://open.spotify.com/artist/3mM6ZdeLHADTkMfjXDAPhg"
         }
       ],
-      "duration_ms": 148597,
-      "name": "Soldier, Poet, King",
-      "url": "https://open.spotify.com/track/471lFCELgZLwg7boZUUVej"
+      "duration_ms": 192000,
+      "name": "Deep River",
+      "url": "https://open.spotify.com/track/3SyayjrjpFttLklA9KAkLx"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "Palia (Original Soundtrack)",
-        "url": "https://open.spotify.com/album/7GAFfYy6vmuPYueYU3J5rw"
+        "name": "Homecoming",
+        "url": "https://open.spotify.com/album/5rH49W1xF9o8i0ebxkVsDt"
       },
       "artists": [
         {
-          "name": "Steffen Schmidt",
-          "url": "https://open.spotify.com/artist/0XoYzZyRpIUQHsG4BF5aBS"
+          "name": "Tom Anello",
+          "url": "https://open.spotify.com/artist/4vk7AwwGqVSHkpMeZOyxmM"
         }
       ],
-      "duration_ms": 245973,
-      "name": "The Creation",
-      "url": "https://open.spotify.com/track/2P7YnVJyRx9ZRUnXG91LLP"
+      "duration_ms": 204637,
+      "name": "Reverie Atlantic",
+      "url": "https://open.spotify.com/track/0JseN6WpdFfynZkH34fWdH"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "Until I Live",
-        "url": "https://open.spotify.com/album/3jAv03KSnYYVHIEYn77fm5"
+        "name": "RUSHMERE",
+        "url": "https://open.spotify.com/album/15oPzWZQmZyyrsJt4st3U4"
       },
       "artists": [
         {
-          "name": "The National Parks",
-          "url": "https://open.spotify.com/artist/2JMtxA2S9SNUlqBlkDtXm6"
+          "name": "Mumford & Sons",
+          "url": "https://open.spotify.com/artist/3gd8FJtBJtkRxdfbTu19U2"
         }
       ],
-      "duration_ms": 216653,
-      "name": "You Are Gold",
-      "url": "https://open.spotify.com/track/4ZnEY01lDD6wkuzAUPppx3"
+      "duration_ms": 184586,
+      "name": "Monochrome",
+      "url": "https://open.spotify.com/track/18JwWfUtt1pEF5o6eBTcm0"
     },
     {
-      "added_at": "2026-12-14 05:00:00",
+      "added_at": "2026-12-21 05:00:00",
       "album": {
-        "name": "Open Fields",
-        "url": "https://open.spotify.com/album/1IfnpujaNJg9p3KyysasWP"
+        "name": "The Music of EPCOT",
+        "url": "https://open.spotify.com/album/4gJYiyg6czbM00sdzbc8r2"
       },
       "artists": [
         {
-          "name": "Adrien de la Salle",
-          "url": "https://open.spotify.com/artist/24qlcGFRlSIGVpvWmWkCFN"
+          "name": "Pinar Toprak",
+          "url": "https://open.spotify.com/artist/7z1L55q63jRGHqqS3xcGgl"
+        }
+      ],
+      "duration_ms": 196986,
+      "name": "EPCOT Suite - From \"Arrival Plaza\"",
+      "url": "https://open.spotify.com/track/5wwTYTvbtRmD916xipBL6Z"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "The Bluegrass Sessions: Tales From The Acoustic Planet, Vol. 2",
+        "url": "https://open.spotify.com/album/34rQGJXHlECil6fZUIHm7q"
+      },
+      "artists": [
+        {
+          "name": "B\u00e9la Fleck",
+          "url": "https://open.spotify.com/artist/2ka8z2lwkcp13fG8Wyv3xU"
+        }
+      ],
+      "duration_ms": 222733,
+      "name": "The over Grown Waltz",
+      "url": "https://open.spotify.com/track/2PCJXFuZdJ5pAYvUSRnGyW"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "Apollo EP",
+        "url": "https://open.spotify.com/album/2MyL8boDt6oLbNwko8poPQ"
+      },
+      "artists": [
+        {
+          "name": "Chessboxer",
+          "url": "https://open.spotify.com/artist/7M6RbP2krwdFSjgzXnHp3b"
+        }
+      ],
+      "duration_ms": 255213,
+      "name": "Calon Lan",
+      "url": "https://open.spotify.com/track/46rTa2aNbVMfTzaMo3vL0h"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "Catskill",
+        "url": "https://open.spotify.com/album/2WMYySmGGfUlRsyqBBkW6a"
+      },
+      "artists": [
+        {
+          "name": "The Field Tapes",
+          "url": "https://open.spotify.com/artist/4LeF3SUf7hytyGQJoLJbym"
+        }
+      ],
+      "duration_ms": 112124,
+      "name": "Catskill",
+      "url": "https://open.spotify.com/track/1bg5Z9WulBD1qRSaj7ijQ1"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "Finally Home",
+        "url": "https://open.spotify.com/album/4Ow8NkpM5h11Bs4gx5NGRi"
+      },
+      "artists": [
+        {
+          "name": "Etienne Broitman",
+          "url": "https://open.spotify.com/artist/2eCm6mMUVwGVQDJ0nJPv54"
+        }
+      ],
+      "duration_ms": 210937,
+      "name": "Finally Home",
+      "url": "https://open.spotify.com/track/4SS7WJ9S8dyAHmcItwej5z"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "Avalon",
+        "url": "https://open.spotify.com/album/5eBtOfvGFQ7mr3iTCjz9rc"
+      },
+      "artists": [
+        {
+          "name": "Julian Lage & Chris Eldridge",
+          "url": "https://open.spotify.com/artist/0TRdPkXMabkeuB8JautkEf"
+        }
+      ],
+      "duration_ms": 204000,
+      "name": "Butter and Eggs",
+      "url": "https://open.spotify.com/track/3nzR3HstMuDgZfgfApOGrU"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "Frieren: Beyond Journey's End: Season 2 (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/7yrHm8E9uGZ5HnafkC9ujU"
+      },
+      "artists": [
+        {
+          "name": "Evan Call",
+          "url": "https://open.spotify.com/artist/0nMGbTpPx4b3h5fMG9CpWJ"
+        }
+      ],
+      "duration_ms": 139920,
+      "name": "Walk the Good Path",
+      "url": "https://open.spotify.com/track/6AhIhuINoKgqDz6H0WSrJc"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "Off the Beaten Track",
+        "url": "https://open.spotify.com/album/6qdGEQq4jRcbiQNCYbDIng"
+      },
+      "artists": [
+        {
+          "name": "The Bare Bones",
+          "url": "https://open.spotify.com/artist/2NKYLVOD0HH7O1anuALOBU"
+        }
+      ],
+      "duration_ms": 153036,
+      "name": "Off the Beaten Track",
+      "url": "https://open.spotify.com/track/6PuSX5noKK2DeqCxX4NhbG"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "Headland",
+        "url": "https://open.spotify.com/album/6ijqGiTIeOrOo7ruuknMyD"
+      },
+      "artists": [
+        {
+          "name": "Kalos",
+          "url": "https://open.spotify.com/artist/0CioUOzMbjFqtlaTcj1Dcn"
+        }
+      ],
+      "duration_ms": 211640,
+      "name": "Allen Water",
+      "url": "https://open.spotify.com/track/6LYxGYzWJM0CfbwtXfIJ5n"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "I Blomstertid",
+        "url": "https://open.spotify.com/album/4tvdL8uzjualif8HIlf6ab"
+      },
+      "artists": [
+        {
+          "name": "Erik Reno",
+          "url": "https://open.spotify.com/artist/4QL7rtAbYIAQ3sIsffoIz0"
+        }
+      ],
+      "duration_ms": 199204,
+      "name": "I Blomstertid",
+      "url": "https://open.spotify.com/track/3kclS24SfhIIqoof9pMFhj"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "Lonesome Dreams (Bonus Track Version)",
+        "url": "https://open.spotify.com/album/4YRpE1Scu5m6nCDdHZZP2M"
+      },
+      "artists": [
+        {
+          "name": "Lord Huron",
+          "url": "https://open.spotify.com/artist/6ltzsmQQbmdoHHbLZ4ZN25"
+        }
+      ],
+      "duration_ms": 299360,
+      "name": "In The Wind",
+      "url": "https://open.spotify.com/track/1mCLOw6uVMgKymwVoLIy9Z"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "How Did We Get Here?",
+        "url": "https://open.spotify.com/album/2MJmRQlpArrubmRP9sMYDC"
+      },
+      "artists": [
+        {
+          "name": "The Figs",
+          "url": "https://open.spotify.com/artist/0guOtxDAwFFEGGCxrbW5KF"
+        }
+      ],
+      "duration_ms": 331022,
+      "name": "Canary Bird",
+      "url": "https://open.spotify.com/track/5MV8PgnfGBAJakijw447DU"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "Songs of the Sunrise Fox",
+        "url": "https://open.spotify.com/album/2qSn76iUNZIrQQYpeeW54n"
+      },
+      "artists": [
+        {
+          "name": "Andy Thorn",
+          "url": "https://open.spotify.com/artist/5iWv1fphzUp9NGSNBDK713"
+        }
+      ],
+      "duration_ms": 140240,
+      "name": "Aesop Mountain (Solo)",
+      "url": "https://open.spotify.com/track/6ph7ylir7IDhWhxiXSLbzu"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "Tenboom",
+        "url": "https://open.spotify.com/album/2cVOSmXfC0wZBoj7TmpZl7"
+      },
+      "artists": [
+        {
+          "name": "Penny and Sparrow",
+          "url": "https://open.spotify.com/artist/65o6y7GtoXzchyiJB3r9Ur"
+        }
+      ],
+      "duration_ms": 226533,
+      "name": "Brothers",
+      "url": "https://open.spotify.com/track/3i9tuE2ltSIY3tmKhcoJB5"
+    },
+    {
+      "added_at": "2026-12-21 05:00:00",
+      "album": {
+        "name": "Utah",
+        "url": "https://open.spotify.com/album/038WJZVb376eYjxTo2H4ef"
+      },
+      "artists": [
+        {
+          "name": "Arbour Season",
+          "url": "https://open.spotify.com/artist/4XudVJyOISrXMkNvNFlysV"
         },
         {
-          "name": "Francois Mathian",
-          "url": "https://open.spotify.com/artist/4193s4Szb8oYEv2pZ8lgSX"
+          "name": "The Riverside",
+          "url": "https://open.spotify.com/artist/3mftSIJRvH13hEBXdiV06X"
         }
       ],
-      "duration_ms": 261609,
-      "name": "Open Fields",
-      "url": "https://open.spotify.com/track/6l0FhdyFpIEc7JTvfZEfP3"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "Daylight",
-        "url": "https://open.spotify.com/album/20pY9EnEZVp4jTtFPQU9aN"
-      },
-      "artists": [
-        {
-          "name": "Jordy Searcy",
-          "url": "https://open.spotify.com/artist/0AV5z1x1RoOGeJWeJzziDz"
-        }
-      ],
-      "duration_ms": 182453,
-      "name": "Molly",
-      "url": "https://open.spotify.com/track/1pWtAcvon6ktbh7Q0syo8d"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "Project Hail Mary (Original Motion Picture Score)",
-        "url": "https://open.spotify.com/album/47Kmv7voPLipz2zbyD8v84"
-      },
-      "artists": [
-        {
-          "name": "Daniel Pemberton",
-          "url": "https://open.spotify.com/artist/7LbEDjJKrmWoMcN3OpaNnR"
-        }
-      ],
-      "duration_ms": 213333,
-      "name": "The Message - from \"Project Hail Mary\"",
-      "url": "https://open.spotify.com/track/4lahc0vPseD0pJWPSEAtan"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "Lavender Days",
-        "url": "https://open.spotify.com/album/1aLLp8a4xaFFTc1nIN5b7u"
-      },
-      "artists": [
-        {
-          "name": "Caamp",
-          "url": "https://open.spotify.com/artist/0wyMPXGfOuQzNR54ujR9Ix"
-        }
-      ],
-      "duration_ms": 218346,
-      "name": "Light",
-      "url": "https://open.spotify.com/track/66OTp3wJcnUDU2rkih1dOc"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "Go Farther In Lightness",
-        "url": "https://open.spotify.com/album/0leVOEw8L2TnAfLGwkFnab"
-      },
-      "artists": [
-        {
-          "name": "Gang of Youths",
-          "url": "https://open.spotify.com/artist/142YBUGmLWCJigFLzgguf8"
-        }
-      ],
-      "duration_ms": 231386,
-      "name": "Le symbolique",
-      "url": "https://open.spotify.com/track/3WLnF0VmtTa0HJM3YgOeYc"
-    },
-    {
-      "added_at": "2026-12-14 05:00:00",
-      "album": {
-        "name": "Lion's Den",
-        "url": "https://open.spotify.com/album/3j3lKIWIoQozFm1UHJ6mUf"
-      },
-      "artists": [
-        {
-          "name": "Little Chief",
-          "url": "https://open.spotify.com/artist/5oYrefc0gr24yRUMCDBZkB"
-        }
-      ],
-      "duration_ms": 296796,
-      "name": "Mountain Song",
-      "url": "https://open.spotify.com/track/2ZsKcXPYFPMF9RIh12XLCh"
+      "duration_ms": 204480,
+      "name": "Utah",
+      "url": "https://open.spotify.com/track/2vgjTxLr66RNzhCWPp3Zm9"
     }
   ],
   "unique_name": "Discover Weekly (@mackorone)",

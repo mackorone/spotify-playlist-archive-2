@@ -1,12 +1,12 @@
 {
   "description": "Le plus chauds d'Afrique Francophone. Cover: Lamoula$",
-  "num_followers": 21049,
+  "num_followers": 21061,
   "original_name": "Francophone.wav",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAERKxUbXzPRFRYgbHyhCw2gzG3Wa",
+  "snapshot_id": "AAAAAOG/UkbnDE7U/JFd355xD/UrGsAm",
   "tracks": [
     {
       "added_at": "2026-12-18 00:01:53",
@@ -71,34 +71,6 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
-        "name": "Franchement !",
-        "url": "https://open.spotify.com/album/5q9kubDULXW158U4tk7eXD"
-      },
-      "artists": [
-        {
-          "name": "TRIANGLE DES BERMUDES",
-          "url": "https://open.spotify.com/artist/3HmSuQk0VaGhv9hX22h10J"
-        },
-        {
-          "name": "MC YOSHI",
-          "url": "https://open.spotify.com/artist/33zatJq0MdffoK8tEpWVFu"
-        },
-        {
-          "name": "Mauvais djo",
-          "url": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
-        },
-        {
-          "name": "Kokosvoice",
-          "url": "https://open.spotify.com/artist/2z7DJIoCCkzCqCjBhKXzHB"
-        }
-      ],
-      "duration_ms": 155189,
-      "name": "Charger",
-      "url": "https://open.spotify.com/track/1mvzvLW9nFujgS2VNKnToJ"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
         "name": "Hello",
         "url": "https://open.spotify.com/album/6gYV3JBdpOv1WAT92zGTfw"
       },
@@ -127,6 +99,34 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
+        "name": "Franchement !",
+        "url": "https://open.spotify.com/album/5q9kubDULXW158U4tk7eXD"
+      },
+      "artists": [
+        {
+          "name": "TRIANGLE DES BERMUDES",
+          "url": "https://open.spotify.com/artist/3HmSuQk0VaGhv9hX22h10J"
+        },
+        {
+          "name": "MC YOSHI",
+          "url": "https://open.spotify.com/artist/33zatJq0MdffoK8tEpWVFu"
+        },
+        {
+          "name": "Mauvais djo",
+          "url": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+        },
+        {
+          "name": "Kokosvoice",
+          "url": "https://open.spotify.com/artist/2z7DJIoCCkzCqCjBhKXzHB"
+        }
+      ],
+      "duration_ms": 155189,
+      "name": "Charger",
+      "url": "https://open.spotify.com/track/1mvzvLW9nFujgS2VNKnToJ"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
         "name": "Fleur froide",
         "url": "https://open.spotify.com/album/7xZ9nd2ZAoEUDVd0R96yEU"
       },
@@ -139,6 +139,22 @@
       "duration_ms": 212013,
       "name": "N'y pense plus",
       "url": "https://open.spotify.com/track/3qe7VcbqjYNvFwhP0sFItH"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
+        "name": "4 Kamp\u00e9",
+        "url": "https://open.spotify.com/album/7ns1gjXstFSrBTFe81id88"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e9 Dw\u00e8t Fil\u00e9",
+          "url": "https://open.spotify.com/artist/26zgIfFyTCImkHAp5gwKW8"
+        }
+      ],
+      "duration_ms": 214971,
+      "name": "4 Kamp\u00e9",
+      "url": "https://open.spotify.com/track/7dzuYJwwtNnfcptmbD58aJ"
     },
     {
       "added_at": "2026-12-18 00:01:53",
@@ -163,18 +179,22 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
-        "name": "4 Kamp\u00e9",
-        "url": "https://open.spotify.com/album/7ns1gjXstFSrBTFe81id88"
+        "name": "Focus Mentalit\u00e9",
+        "url": "https://open.spotify.com/album/0oKmtG3WXIGBMeuumkTMkA"
       },
       "artists": [
         {
-          "name": "Jo\u00e9 Dw\u00e8t Fil\u00e9",
-          "url": "https://open.spotify.com/artist/26zgIfFyTCImkHAp5gwKW8"
+          "name": "KeBlack",
+          "url": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+        },
+        {
+          "name": "Guy2Bezbar",
+          "url": "https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh"
         }
       ],
-      "duration_ms": 214971,
-      "name": "4 Kamp\u00e9",
-      "url": "https://open.spotify.com/track/7dzuYJwwtNnfcptmbD58aJ"
+      "duration_ms": 156676,
+      "name": "Melrose Place",
+      "url": "https://open.spotify.com/track/3SBBYSbzkLvx96bKzneYsF"
     },
     {
       "added_at": "2026-12-18 00:01:53",
@@ -207,26 +227,6 @@
       "duration_ms": 177666,
       "name": "Balek",
       "url": "https://open.spotify.com/track/6FyIByL10DzsD0xMKsa4hL"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
-        "name": "Focus Mentalit\u00e9",
-        "url": "https://open.spotify.com/album/0oKmtG3WXIGBMeuumkTMkA"
-      },
-      "artists": [
-        {
-          "name": "KeBlack",
-          "url": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
-        },
-        {
-          "name": "Guy2Bezbar",
-          "url": "https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh"
-        }
-      ],
-      "duration_ms": 156676,
-      "name": "Melrose Place",
-      "url": "https://open.spotify.com/track/3SBBYSbzkLvx96bKzneYsF"
     },
     {
       "added_at": "2026-12-18 00:01:53",
@@ -575,22 +575,6 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
-        "name": "MOOD3 (Glish)",
-        "url": "https://open.spotify.com/album/1WnYvTAoJM8BfXj4DpLCYR"
-      },
-      "artists": [
-        {
-          "name": "Franglish",
-          "url": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
-        }
-      ],
-      "duration_ms": 183865,
-      "name": "Trop parler",
-      "url": "https://open.spotify.com/track/3S1BOUUpxzHoSddKKsrg5z"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
         "name": "WAWA",
         "url": "https://open.spotify.com/album/2HS79kHfpCK7PG1scD5agg"
       },
@@ -607,6 +591,22 @@
       "duration_ms": 160000,
       "name": "WAWA",
       "url": "https://open.spotify.com/track/462ovsCRTaqwyt2o35h8aM"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
+        "name": "MOOD3 (Glish)",
+        "url": "https://open.spotify.com/album/1WnYvTAoJM8BfXj4DpLCYR"
+      },
+      "artists": [
+        {
+          "name": "Franglish",
+          "url": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
+        }
+      ],
+      "duration_ms": 183865,
+      "name": "Trop parler",
+      "url": "https://open.spotify.com/track/3S1BOUUpxzHoSddKKsrg5z"
     },
     {
       "added_at": "2026-12-18 00:01:53",
@@ -699,26 +699,6 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
-        "name": "Oriad\u00e9",
-        "url": "https://open.spotify.com/album/43hCvloofcUeEmpK6RFldz"
-      },
-      "artists": [
-        {
-          "name": "Davido",
-          "url": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
-        },
-        {
-          "name": "Aya Nakamura",
-          "url": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
-        }
-      ],
-      "duration_ms": 148292,
-      "name": "Yaya (feat. Aya Nakamura)",
-      "url": "https://open.spotify.com/track/7epR1NCOGkOtJBZtp5Vicl"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
         "name": "TAPER POTO",
         "url": "https://open.spotify.com/album/3Fn4cFnKup5vNFRNyif87c"
       },
@@ -735,6 +715,26 @@
       "duration_ms": 161293,
       "name": "TAPER POTO",
       "url": "https://open.spotify.com/track/5CLdYQozg5y1GFPnC7vaNc"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
+        "name": "Oriad\u00e9",
+        "url": "https://open.spotify.com/album/43hCvloofcUeEmpK6RFldz"
+      },
+      "artists": [
+        {
+          "name": "Davido",
+          "url": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
+        },
+        {
+          "name": "Aya Nakamura",
+          "url": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
+        }
+      ],
+      "duration_ms": 148292,
+      "name": "Yaya (feat. Aya Nakamura)",
+      "url": "https://open.spotify.com/track/7epR1NCOGkOtJBZtp5Vicl"
     },
     {
       "added_at": "2026-12-18 00:01:53",
@@ -907,6 +907,22 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
+        "name": "DM",
+        "url": "https://open.spotify.com/album/0HIfBTjs8M1Lr13flE5XFe"
+      },
+      "artists": [
+        {
+          "name": "VJ",
+          "url": "https://open.spotify.com/artist/5MDNhC2R2lHAGrUg0ztgao"
+        }
+      ],
+      "duration_ms": 183000,
+      "name": "Kaay Waay",
+      "url": "https://open.spotify.com/track/6dmL9EuLQB6tHsn9IAVg6b"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
         "name": "JURU",
         "url": "https://open.spotify.com/album/3W720O23MZOYE6UCI45HGE"
       },
@@ -923,22 +939,6 @@
       "duration_ms": 188574,
       "name": "JURU",
       "url": "https://open.spotify.com/track/1DlhldwsjrMJozbJsjk6cK"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
-        "name": "DM",
-        "url": "https://open.spotify.com/album/0HIfBTjs8M1Lr13flE5XFe"
-      },
-      "artists": [
-        {
-          "name": "VJ",
-          "url": "https://open.spotify.com/artist/5MDNhC2R2lHAGrUg0ztgao"
-        }
-      ],
-      "duration_ms": 183000,
-      "name": "Kaay Waay",
-      "url": "https://open.spotify.com/track/6dmL9EuLQB6tHsn9IAVg6b"
     },
     {
       "added_at": "2026-12-18 00:01:53",
@@ -1283,22 +1283,6 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
-        "name": "Mauvais Djo",
-        "url": "https://open.spotify.com/album/7lIt0vOwXo4jQgRGaS7xKH"
-      },
-      "artists": [
-        {
-          "name": "Fior 2 Bior",
-          "url": "https://open.spotify.com/artist/1Aa3gpwuQeWHXUkjCa6BrL"
-        }
-      ],
-      "duration_ms": 144025,
-      "name": "Mauvais Djo",
-      "url": "https://open.spotify.com/track/7AmfXdfiKwP75MDSkbGEWQ"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
         "name": "Tchaga",
         "url": "https://open.spotify.com/album/26cXNBeZr6PMp14c4gWo9v"
       },
@@ -1311,6 +1295,22 @@
       "duration_ms": 151034,
       "name": "Tchaga",
       "url": "https://open.spotify.com/track/6uHOemfDIfQDJFkOHRLnyt"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
+        "name": "Mauvais Djo",
+        "url": "https://open.spotify.com/album/7lIt0vOwXo4jQgRGaS7xKH"
+      },
+      "artists": [
+        {
+          "name": "Fior 2 Bior",
+          "url": "https://open.spotify.com/artist/1Aa3gpwuQeWHXUkjCa6BrL"
+        }
+      ],
+      "duration_ms": 144025,
+      "name": "Mauvais Djo",
+      "url": "https://open.spotify.com/track/7AmfXdfiKwP75MDSkbGEWQ"
     },
     {
       "added_at": "2026-12-18 00:01:53",
@@ -1351,22 +1351,6 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
-        "name": "Champagne",
-        "url": "https://open.spotify.com/album/3SMcEleyk37pji0boeVbSg"
-      },
-      "artists": [
-        {
-          "name": "RJ Kanierra",
-          "url": "https://open.spotify.com/artist/3bUA7po6oFl7sVyq6ukrlx"
-        }
-      ],
-      "duration_ms": 214777,
-      "name": "Champagne",
-      "url": "https://open.spotify.com/track/02KQ3XZFUwq7B02nPS71fG"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
         "name": "Week-end",
         "url": "https://open.spotify.com/album/7u0t6yU5fKiQGCwEk7lHtx"
       },
@@ -1383,6 +1367,22 @@
       "duration_ms": 146734,
       "name": "Week-end",
       "url": "https://open.spotify.com/track/5Rlw2V7CpUzuDQqnXwIqYe"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
+        "name": "Champagne",
+        "url": "https://open.spotify.com/album/3SMcEleyk37pji0boeVbSg"
+      },
+      "artists": [
+        {
+          "name": "RJ Kanierra",
+          "url": "https://open.spotify.com/artist/3bUA7po6oFl7sVyq6ukrlx"
+        }
+      ],
+      "duration_ms": 214777,
+      "name": "Champagne",
+      "url": "https://open.spotify.com/track/02KQ3XZFUwq7B02nPS71fG"
     },
     {
       "added_at": "2026-12-18 00:01:53",
@@ -1475,6 +1475,26 @@
     {
       "added_at": "2026-12-18 00:01:53",
       "album": {
+        "name": "Nazaland",
+        "url": "https://open.spotify.com/album/2dJqPlx5FueJnUL6O1AYFc"
+      },
+      "artists": [
+        {
+          "name": "Naza",
+          "url": "https://open.spotify.com/artist/7xNYY1Zkb1vks5m9ATlJok"
+        },
+        {
+          "name": "Tiakola",
+          "url": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+        }
+      ],
+      "duration_ms": 173266,
+      "name": "Une histoire",
+      "url": "https://open.spotify.com/track/3QPaMmRNvuAKYH9yMmmzLt"
+    },
+    {
+      "added_at": "2026-12-18 00:01:53",
+      "album": {
         "name": "Ololo",
         "url": "https://open.spotify.com/album/37MGKojMxN5l8hiJSIc5JR"
       },
@@ -1495,26 +1515,6 @@
       "duration_ms": 174297,
       "name": "Ololo",
       "url": "https://open.spotify.com/track/60MmRAvElnYsbDv7fF4Lg3"
-    },
-    {
-      "added_at": "2026-12-18 00:01:53",
-      "album": {
-        "name": "Nazaland",
-        "url": "https://open.spotify.com/album/2dJqPlx5FueJnUL6O1AYFc"
-      },
-      "artists": [
-        {
-          "name": "Naza",
-          "url": "https://open.spotify.com/artist/7xNYY1Zkb1vks5m9ATlJok"
-        },
-        {
-          "name": "Tiakola",
-          "url": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
-        }
-      ],
-      "duration_ms": 173266,
-      "name": "Une histoire",
-      "url": "https://open.spotify.com/track/3QPaMmRNvuAKYH9yMmmzLt"
     },
     {
       "added_at": "2026-12-18 00:01:53",

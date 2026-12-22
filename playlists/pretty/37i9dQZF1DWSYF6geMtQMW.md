@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSYF6geMtQMW.md) - [plain]
 
 > הפלייליסט הכי גדול בישראל, עם השירים הכי חמים של היום ומחר\. קאבר: מור
 
-[Spotify](https://open.spotify.com/user/spotify) - 206,770 likes - 50 songs - 2 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 206,796 likes - 50 songs - 2 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSYF6geMtQMW.md) - [plain]
 | 49 | [לב לבן](https://open.spotify.com/track/6MG1IJFvf8OoZRRUTFMEAa) | [Shuli Rand](https://open.spotify.com/artist/7CgBEyXbjOjFX3HiysHtXN) | [לב לבן](https://open.spotify.com/album/1pnTnL2hmSg8xd5tOrbyEk) | 3:04 |
 | 50 | [סוד הנעורים](https://open.spotify.com/track/3IGeTg6zodZUVUNHp7bfmk) | [young buta](https://open.spotify.com/artist/7eDcihyzgwCbWXFRJFc0MB) | [סוד הנעורים](https://open.spotify.com/album/5a7PsyCayvzgpsgfS614Ay) | 3:03 |
 
-Snapshot ID: `AAAAAOeHiG7rWADxqezCs0ijxidfyiQJ`
+Snapshot ID: `AAAAACR97NAStrJLt5p0RA1h2jrJJ0cB`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZhHP4V8F4YE.md) - [plain]
 
 > All the vibes, enjoyment and future hits right here
 
-[Spotify](https://open.spotify.com/user/spotify) - 148,366 likes - 65 songs - 4 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 148,509 likes - 65 songs - 4 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZhHP4V8F4YE.md) - [plain]
 | 64 | [Ubaba wakho](https://open.spotify.com/track/5BFIZaRppuY4C160LkItjL) | [Mzukulu](https://open.spotify.com/artist/2cvAWNKeSNVAfSZqAQIIS3), [Naledi Aphiwe](https://open.spotify.com/artist/6zInR2bva7iaRKxeB5AjqN) | [Ubaba wakho](https://open.spotify.com/album/1z9xwLDpsc4ZNN8muN1ZUR) | 4:57 |
 | 65 | [Ingelosi](https://open.spotify.com/track/5qSybdMXaG929mNHzLfrKC) | [Skopoloti](https://open.spotify.com/artist/0121YCqriy1eZhzFjZFCjg), [Malebuli](https://open.spotify.com/artist/4s71T1xXbURAEiIiRs8psm) | [Ingelosi](https://open.spotify.com/album/6HPO6q4PQx0w08zJYFkBWZ) | 4:03 |
 
-Snapshot ID: `AAAAACDMxlZtvVwgebtO5W1GU+ZmE6dq`
+Snapshot ID: `AAAAADM9oT4QZVrEnMnnvdMVFB93vUgc`

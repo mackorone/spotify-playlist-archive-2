@@ -8,7 +8,7 @@
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
-| [A Gentleman's Excuse Me](https://open.spotify.com/track/4iP8ucwdavRZLeimIcwuGS) | [Fish](https://open.spotify.com/artist/6bQfVk5fSJSp3JtGiQZGNI) | [Vigil In A Wilderness Of Mirrors](https://open.spotify.com/album/70qBd7KXLGPc0kHbn3sxC8) | 4:19 | 2012-05-07 |  |
+| [A Gentleman's Excuse Me](https://open.spotify.com/track/4iP8ucwdavRZLeimIcwuGS) | [Fish](https://open.spotify.com/artist/7bDZVOIWLtoMPtT0u906Hr) | [Vigil In A Wilderness Of Mirrors](https://open.spotify.com/album/70qBd7KXLGPc0kHbn3sxC8) | 4:19 | 2012-05-07 |  |
 | [Abigail](https://open.spotify.com/track/6HX5g4uxy1dBn6O6b8rkt9) | [King Diamond](https://open.spotify.com/artist/5i0ph60TnwTlIGrOZAmcZa) | [The Heart of Roadrunner Records](https://open.spotify.com/album/2E0suLcy0lvq0SJXWyWO2l) | 4:50 | 2012-05-07 |  |
 | [Ace Of Spades](https://open.spotify.com/track/47FyQCd3TYLrZ9TU6MPaWK) | [Motörhead](https://open.spotify.com/artist/1DFr97A9HnbV3SKTJFu62M) | [Ace Of Spades \(Reissue \- Expanded Bonus Track Edition\)](https://open.spotify.com/album/46a9whRz5DF0PC97HrZrqz) | 2:46 | 2012-05-07 |  |
 | [Ain't Fit To Live Here](https://open.spotify.com/track/6vbGPbM1ftta2xZ2fFe1kJ) | [Graveyard](https://open.spotify.com/artist/0hU5urLse5h1Z0b4zQkovL) | [Hisingen Blues](https://open.spotify.com/album/7bS3MdGsupyp9ZM8W08sZ9) | 3:05 | 2012-05-07 |  |

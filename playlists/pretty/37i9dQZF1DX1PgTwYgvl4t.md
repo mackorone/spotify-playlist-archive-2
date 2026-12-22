@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1PgTwYgvl4t.md) - [plain]
 
 > Get served with the best Nigerian worship songs\. Cover: Kaestrings
 
-[Spotify](https://open.spotify.com/user/spotify) - 138,933 likes - 100 songs - 15 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 139,041 likes - 100 songs - 15 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1PgTwYgvl4t.md) - [plain]
 | 99 | [Call Me One Hundred \(Spontaneous Worship\)](https://open.spotify.com/track/1mdSVLXx0KjDlVrJ5DP3QJ) | [Tomi Favored](https://open.spotify.com/artist/3ioczYyxauJe6sFCd300bZ), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [Call Me One Hundred \(Spontaneous Worship\)](https://open.spotify.com/album/3Q2FGSIvPi8PMdqgNMfsTP) | 3:08 |
 | 100 | [GRACE BROUGHT ME](https://open.spotify.com/track/0O50xj1xKcpegzwD3Ikqn7) | [TheWorshipper EPG](https://open.spotify.com/artist/43XHvBQtirLrlrFaIsSwli) | [GRACE BROUGHT ME](https://open.spotify.com/album/4FcRs4OaoI32rvzOAjEPIE) | 5:48 |
 
-Snapshot ID: `AAAAAPPttNlvSI34WtPegRCILXYy7ota`
+Snapshot ID: `AAAAAAm6oZMGvuewRK116jbDvckeoy5Y`

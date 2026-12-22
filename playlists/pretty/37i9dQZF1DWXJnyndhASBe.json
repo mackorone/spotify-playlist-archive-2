@@ -1,15 +1,55 @@
 {
   "description": "Najwi\u0119ksze rapowe kawa\u0142ki w tej chwili. Cover: Pezet, Sok\u00f3\u0142",
-  "num_followers": 572228,
+  "num_followers": 572218,
   "original_name": "RAP GENERACJA",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAG1ph3Tstmb7XUAzR5cqKMXaP3lm",
+  "snapshot_id": "AAAAAIjCPfpjG5DtHlFK6THbRtFkGpGt",
   "tracks": [
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
+      "album": {
+        "name": "Lost Media",
+        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
+      },
+      "artists": [
+        {
+          "name": "Young Multi",
+          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
+        },
+        {
+          "name": "Bedoes 2115",
+          "url": "https://open.spotify.com/artist/0LX2VNf5w4iOHW1yyIqb74"
+        }
+      ],
+      "duration_ms": 186461,
+      "name": "Gourmet",
+      "url": "https://open.spotify.com/track/08Cb8VJTZTpE8Me8mn3tcu"
+    },
+    {
+      "added_at": "2026-12-21 15:41:10",
+      "album": {
+        "name": "RIOTT",
+        "url": "https://open.spotify.com/album/7KN9JNFNdqFcKUbFxBzxKM"
+      },
+      "artists": [
+        {
+          "name": "Otsochodzi",
+          "url": "https://open.spotify.com/artist/4zvO09rVUIVTeALhs6xLoB"
+        },
+        {
+          "name": "lohleq",
+          "url": "https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "NIENAWIDZ\u0118 WARSZAWY",
+      "url": "https://open.spotify.com/track/0dx4T3AnNFqEw2f64UK60y"
+    },
+    {
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Trzeci dzie\u0144",
         "url": "https://open.spotify.com/album/3nVlqcarPtZIndeESMj8eo"
@@ -37,7 +77,7 @@
       "url": "https://open.spotify.com/track/55kig6mJ7Yjd3XXPpXPoCu"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "ZA KA\u017bDYM RA2EM",
         "url": "https://open.spotify.com/album/0iCigoQ7ouq3U8IqmxKmQc"
@@ -65,27 +105,7 @@
       "url": "https://open.spotify.com/track/4ZK57Y0nD0NFj2P8n7g2oQ"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
-      "album": {
-        "name": "RIOTT",
-        "url": "https://open.spotify.com/album/7KN9JNFNdqFcKUbFxBzxKM"
-      },
-      "artists": [
-        {
-          "name": "Otsochodzi",
-          "url": "https://open.spotify.com/artist/4zvO09rVUIVTeALhs6xLoB"
-        },
-        {
-          "name": "lohleq",
-          "url": "https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "NIENAWIDZ\u0118 WARSZAWY",
-      "url": "https://open.spotify.com/track/0dx4T3AnNFqEw2f64UK60y"
-    },
-    {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "GATSBY",
         "url": "https://open.spotify.com/album/0eWB225L9LczrWgDL9dgdJ"
@@ -105,27 +125,7 @@
       "url": "https://open.spotify.com/track/65tPzQrFJ5evMlv274MXKU"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
-      "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
-      },
-      "artists": [
-        {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
-        },
-        {
-          "name": "Bedoes 2115",
-          "url": "https://open.spotify.com/artist/0LX2VNf5w4iOHW1yyIqb74"
-        }
-      ],
-      "duration_ms": 186461,
-      "name": "Gourmet",
-      "url": "https://open.spotify.com/track/08Cb8VJTZTpE8Me8mn3tcu"
-    },
-    {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "patrz mi w oczy",
         "url": "https://open.spotify.com/album/6Xqlbu6CRPsD7wqCWfZVrB"
@@ -145,23 +145,51 @@
       "url": "https://open.spotify.com/track/5TAKizAe7e555t0c4kYAkZ"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
-        "name": "SEZON\u00d3WKA",
-        "url": "https://open.spotify.com/album/5hOQX5wRyMV6kg7zSXOVsH"
+        "name": "WSZYSTKO GUCCI",
+        "url": "https://open.spotify.com/album/3JImV3KQ3zGulbr7xS38he"
       },
       "artists": [
         {
-          "name": "Jan-Rapowanie",
-          "url": "https://open.spotify.com/artist/43yekIowVCHkR6TGGg9gSp"
+          "name": "White 2115",
+          "url": "https://open.spotify.com/artist/4nPxrGG7k7aEKmNLsfX4cd"
+        },
+        {
+          "name": "PMBTZ",
+          "url": "https://open.spotify.com/artist/4fcXi70KndQt7IIKn9327O"
         }
       ],
-      "duration_ms": 175199,
-      "name": "SEZON\u00d3WKA",
-      "url": "https://open.spotify.com/track/54tH72KzT9rtjHQNtoJj0r"
+      "duration_ms": 179154,
+      "name": "WSZYSTKO GUCCI",
+      "url": "https://open.spotify.com/track/0Gc6Kjj627jdQtgNIOPlDK"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
+      "album": {
+        "name": "LNL (LUBLIN NIE LONDON)",
+        "url": "https://open.spotify.com/album/5YwL48Bl3Th1sCdb5oNn0O"
+      },
+      "artists": [
+        {
+          "name": "Liniassty",
+          "url": "https://open.spotify.com/artist/2EgRk87QEcBDk76zVS8D7H"
+        },
+        {
+          "name": "OG ENZO",
+          "url": "https://open.spotify.com/artist/4NvUzGnIZ4z0sSD4bnX3zi"
+        },
+        {
+          "name": "THE OUTLAWZ",
+          "url": "https://open.spotify.com/artist/3YKwT1I2rQEDgFsAg3AcNO"
+        }
+      ],
+      "duration_ms": 146395,
+      "name": "LNL (LUBLIN NIE LONDON)",
+      "url": "https://open.spotify.com/track/4yq8VItMXFeWiIcg1XvqNj"
+    },
+    {
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "PESO",
         "url": "https://open.spotify.com/album/5Yq9qPkI7v3RUffZWCNqZM"
@@ -185,43 +213,23 @@
       "url": "https://open.spotify.com/track/6QtmiGOaSN4WoQ8lz5D4Rj"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
-        "name": "WSZYSTKO GUCCI",
-        "url": "https://open.spotify.com/album/3JImV3KQ3zGulbr7xS38he"
+        "name": "SEZON\u00d3WKA",
+        "url": "https://open.spotify.com/album/5hOQX5wRyMV6kg7zSXOVsH"
       },
       "artists": [
         {
-          "name": "White 2115",
-          "url": "https://open.spotify.com/artist/4nPxrGG7k7aEKmNLsfX4cd"
-        },
-        {
-          "name": "PMBTZ",
-          "url": "https://open.spotify.com/artist/4fcXi70KndQt7IIKn9327O"
+          "name": "Jan-Rapowanie",
+          "url": "https://open.spotify.com/artist/43yekIowVCHkR6TGGg9gSp"
         }
       ],
-      "duration_ms": 179154,
-      "name": "WSZYSTKO GUCCI",
-      "url": "https://open.spotify.com/track/0Gc6Kjj627jdQtgNIOPlDK"
+      "duration_ms": 175199,
+      "name": "SEZON\u00d3WKA",
+      "url": "https://open.spotify.com/track/54tH72KzT9rtjHQNtoJj0r"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
-      "album": {
-        "name": "Hania",
-        "url": "https://open.spotify.com/album/2my30oMwPHxYIDYYFylwhw"
-      },
-      "artists": [
-        {
-          "name": "Bia\u0142as",
-          "url": "https://open.spotify.com/artist/2ufQfSFDFXfMS7MEMzdGZE"
-        }
-      ],
-      "duration_ms": 125779,
-      "name": "Hania",
-      "url": "https://open.spotify.com/track/76hVjRGBFKvWuGjFeiCJDA"
-    },
-    {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "MEGAN FOX",
         "url": "https://open.spotify.com/album/47wWVRNlRGc1VqbOvie7We"
@@ -245,23 +253,7 @@
       "url": "https://open.spotify.com/track/2Ip97var8w0vjX18hJ2wnS"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
-      "album": {
-        "name": "VVV",
-        "url": "https://open.spotify.com/album/6lbUEmqKYzM9y3dsHRx7jD"
-      },
-      "artists": [
-        {
-          "name": "javier",
-          "url": "https://open.spotify.com/artist/7cLA1cTY8dCn9Kb8r8JdKY"
-        }
-      ],
-      "duration_ms": 158986,
-      "name": "VENI VIDI VICI",
-      "url": "https://open.spotify.com/track/1s43Ku54lJeaxBmwHUVBMb"
-    },
-    {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "NO COMPETITION",
         "url": "https://open.spotify.com/album/1DYqZL9iHzjOHSew41vCnk"
@@ -281,7 +273,7 @@
       "url": "https://open.spotify.com/track/14UwnRa77ODWZdrTwHj3Rw"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "OMG",
         "url": "https://open.spotify.com/album/6K8VcKwZfiMC2dYQoQXR0q"
@@ -305,7 +297,23 @@
       "url": "https://open.spotify.com/track/7ehmRiRvZVlGrauaFxRIJY"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
+      "album": {
+        "name": "Hania",
+        "url": "https://open.spotify.com/album/2my30oMwPHxYIDYYFylwhw"
+      },
+      "artists": [
+        {
+          "name": "Bia\u0142as",
+          "url": "https://open.spotify.com/artist/2ufQfSFDFXfMS7MEMzdGZE"
+        }
+      ],
+      "duration_ms": 125779,
+      "name": "Hania",
+      "url": "https://open.spotify.com/track/76hVjRGBFKvWuGjFeiCJDA"
+    },
+    {
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Lost Media",
         "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
@@ -325,7 +333,7 @@
       "url": "https://open.spotify.com/track/2AAW99H3pWkq5WkPuGKiT2"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "JEZU CHRYSTE KUBI",
         "url": "https://open.spotify.com/album/7zL2CHSVPxPpviqfJaL8wu"
@@ -357,7 +365,23 @@
       "url": "https://open.spotify.com/track/3otQrfJgd2ncNj3s36XzTX"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
+      "album": {
+        "name": "VVV",
+        "url": "https://open.spotify.com/album/6lbUEmqKYzM9y3dsHRx7jD"
+      },
+      "artists": [
+        {
+          "name": "javier",
+          "url": "https://open.spotify.com/artist/7cLA1cTY8dCn9Kb8r8JdKY"
+        }
+      ],
+      "duration_ms": 158986,
+      "name": "VENI VIDI VICI",
+      "url": "https://open.spotify.com/track/1s43Ku54lJeaxBmwHUVBMb"
+    },
+    {
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Mami",
         "url": "https://open.spotify.com/album/1xa9mbJzckuBf0qkel53lX"
@@ -385,7 +409,7 @@
       "url": "https://open.spotify.com/track/1xG1EfiLnu8cMfEVVpMWpY"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "WI\u0118CEJ NIEBA",
         "url": "https://open.spotify.com/album/4aIheOtXr99P8hkvUKb5nQ"
@@ -409,7 +433,7 @@
       "url": "https://open.spotify.com/track/1oI0ZAXcbp2cNC9elQqMQJ"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "HOTEL PARADISE",
         "url": "https://open.spotify.com/album/0wcOAMSbXg9b6hABoXqAxY"
@@ -437,7 +461,7 @@
       "url": "https://open.spotify.com/track/0vsNLSmDECMRBFhPXSQ5gZ"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "JEST OKEJ!",
         "url": "https://open.spotify.com/album/5JL123DqOTeSah9ypTqLgl"
@@ -461,7 +485,7 @@
       "url": "https://open.spotify.com/track/27pKDA186YU3RaSvDITxNk"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Baller",
         "url": "https://open.spotify.com/album/2CSuwGT9n8adcF3UbG0pZC"
@@ -481,7 +505,7 @@
       "url": "https://open.spotify.com/track/4vjNk4jC66azDJIx2fUbAN"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "RIOTT",
         "url": "https://open.spotify.com/album/7KN9JNFNdqFcKUbFxBzxKM"
@@ -505,7 +529,7 @@
       "url": "https://open.spotify.com/track/7vgdIhRP5Fg8vIt86ymkpW"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Chanel",
         "url": "https://open.spotify.com/album/7CA6GRXsJWRLu1lDBGST1Q"
@@ -525,27 +549,7 @@
       "url": "https://open.spotify.com/track/5BNs2O14nGZ0tTc4khAJoa"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
-      "album": {
-        "name": "EXTAZZA (DELUXE)",
-        "url": "https://open.spotify.com/album/2sEGOOfsYT5uX3e90UPjUz"
-      },
-      "artists": [
-        {
-          "name": "Waima",
-          "url": "https://open.spotify.com/artist/1gfxO9EsNea8tyDzrHexdp"
-        },
-        {
-          "name": "krvchy",
-          "url": "https://open.spotify.com/artist/6qcwTqb6gTXBCQ97Avu4Xt"
-        }
-      ],
-      "duration_ms": 126477,
-      "name": "CO ICH BOLI",
-      "url": "https://open.spotify.com/track/52265vNvzghNTqMtuqoFX1"
-    },
-    {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "TROFEA",
         "url": "https://open.spotify.com/album/7BhiNoG5gYP2sWYMDAiQRS"
@@ -565,7 +569,7 @@
       "url": "https://open.spotify.com/track/2dwCMsJ90AyXEtqP8iYh7G"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "GDZIE SI\u0118 PODZIA\u0141 TEN CA\u0141Y S\u0336A\u0336Y\u03361\u03360\u0336?",
         "url": "https://open.spotify.com/album/38diootTZBjGiGGJ9RvfrM"
@@ -581,7 +585,7 @@
       "url": "https://open.spotify.com/track/5KclbrJjTJtLRmDzqxgeVd"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Plan B",
         "url": "https://open.spotify.com/album/5ecJS5eNY2SQZnzSOg4jwh"
@@ -613,7 +617,7 @@
       "url": "https://open.spotify.com/track/2S6sxBlNqbxjsGMcSV8wqT"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Boom Boom",
         "url": "https://open.spotify.com/album/4dmn8mfACFVdoJNZYnE79y"
@@ -633,7 +637,7 @@
       "url": "https://open.spotify.com/track/0UqUjMZQAj7yNNksRpChDz"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "DWIE BLONDYNKI",
         "url": "https://open.spotify.com/album/3Y9b8MEqhA8FNWjFmhBDOS"
@@ -649,7 +653,7 @@
       "url": "https://open.spotify.com/track/22Ajy0HO1peG94CE3KNDuj"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Poeta Patus",
         "url": "https://open.spotify.com/album/12zyS3xEitijhz9w99Kf4b"
@@ -673,7 +677,7 @@
       "url": "https://open.spotify.com/track/5B5hlYpN13280Xyp3Aniar"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Lost Media",
         "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
@@ -693,7 +697,27 @@
       "url": "https://open.spotify.com/track/7hO6df5phqj8eLNqL0ecid"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
+      "album": {
+        "name": "EXTAZZA (DELUXE)",
+        "url": "https://open.spotify.com/album/2sEGOOfsYT5uX3e90UPjUz"
+      },
+      "artists": [
+        {
+          "name": "Waima",
+          "url": "https://open.spotify.com/artist/1gfxO9EsNea8tyDzrHexdp"
+        },
+        {
+          "name": "krvchy",
+          "url": "https://open.spotify.com/artist/6qcwTqb6gTXBCQ97Avu4Xt"
+        }
+      ],
+      "duration_ms": 126477,
+      "name": "CO ICH BOLI",
+      "url": "https://open.spotify.com/track/52265vNvzghNTqMtuqoFX1"
+    },
+    {
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "RIP MACIAS",
         "url": "https://open.spotify.com/album/4jTQ8v2SLXsfzOPgdqvY5X"
@@ -713,7 +737,7 @@
       "url": "https://open.spotify.com/track/0VpDb6gdokdRohEpMnzVrl"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "3K (KRESKA KROPKA KRESKA)",
         "url": "https://open.spotify.com/album/7FgN5MyOxa4M2VPALL8qZz"
@@ -737,7 +761,7 @@
       "url": "https://open.spotify.com/track/4nJ4Hf9q8YPlGjpAP4CfwH"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Mimosa",
         "url": "https://open.spotify.com/album/7076VhukMjM3FRqRDAO9mU"
@@ -765,7 +789,31 @@
       "url": "https://open.spotify.com/track/4Z5K6cZkHGZ0TQYP6IFFPw"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
+      "album": {
+        "name": "BlackBerry",
+        "url": "https://open.spotify.com/album/142yDSp7y0ZbR7VQ842Eow"
+      },
+      "artists": [
+        {
+          "name": "Hellfield",
+          "url": "https://open.spotify.com/artist/0PN0H94fqF9G9FiJrw1R3Q"
+        },
+        {
+          "name": "Sentino",
+          "url": "https://open.spotify.com/artist/6DAQjwwMGZ9QgqHhIkU7H0"
+        },
+        {
+          "name": "CrackHouse",
+          "url": "https://open.spotify.com/artist/0VUlwZP3CE5Nfjz1fYJxVr"
+        }
+      ],
+      "duration_ms": 162413,
+      "name": "BlackBerry",
+      "url": "https://open.spotify.com/track/4rPKT728WStQ2m7w2neh97"
+    },
+    {
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "WAVY (LEJ MI BBY)",
         "url": "https://open.spotify.com/album/6UUzOkUBG6vo53AqXtP1Sr"
@@ -801,31 +849,7 @@
       "url": "https://open.spotify.com/track/1lUC7pxqOBCTD3noJ75UGo"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
-      "album": {
-        "name": "BlackBerry",
-        "url": "https://open.spotify.com/album/142yDSp7y0ZbR7VQ842Eow"
-      },
-      "artists": [
-        {
-          "name": "Hellfield",
-          "url": "https://open.spotify.com/artist/0PN0H94fqF9G9FiJrw1R3Q"
-        },
-        {
-          "name": "Sentino",
-          "url": "https://open.spotify.com/artist/6DAQjwwMGZ9QgqHhIkU7H0"
-        },
-        {
-          "name": "CrackHouse",
-          "url": "https://open.spotify.com/artist/0VUlwZP3CE5Nfjz1fYJxVr"
-        }
-      ],
-      "duration_ms": 162413,
-      "name": "BlackBerry",
-      "url": "https://open.spotify.com/track/4rPKT728WStQ2m7w2neh97"
-    },
-    {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Ty masz",
         "url": "https://open.spotify.com/album/1Js6zQtqdvpmoDEpvfuxiN"
@@ -849,7 +873,27 @@
       "url": "https://open.spotify.com/track/4fQAVxaVQhkK8nyNZoPpeY"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
+      "album": {
+        "name": "BLUEPRINT",
+        "url": "https://open.spotify.com/album/3yicFMcjxT9VPawzGoDKhG"
+      },
+      "artists": [
+        {
+          "name": "wane",
+          "url": "https://open.spotify.com/artist/3KL9m4NwBRDjBEcybcgfyh"
+        },
+        {
+          "name": "Fimiguerrero",
+          "url": "https://open.spotify.com/artist/4M5b70A8aORXdyJVjRJ8du"
+        }
+      ],
+      "duration_ms": 192049,
+      "name": "Core",
+      "url": "https://open.spotify.com/track/203piYNP9d01xhnkAWNXst"
+    },
+    {
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Problemy Luksusowe",
         "url": "https://open.spotify.com/album/2euR8FZtBN3SoG7cKLjteR"
@@ -877,7 +921,7 @@
       "url": "https://open.spotify.com/track/479F40pJyepzAudshOgQxI"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Zimowy Gda\u0144sk",
         "url": "https://open.spotify.com/album/14RrXgwKcnGlQM1g5FKWHw"
@@ -893,7 +937,7 @@
       "url": "https://open.spotify.com/track/440q1Tg7jVikYJryQHbYfv"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "SWITCH",
         "url": "https://open.spotify.com/album/4ANK180SzIINBFSEPWX1Fs"
@@ -909,7 +953,7 @@
       "url": "https://open.spotify.com/track/7zVgGrg626Yl9jnV5o4FG5"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "DELI SUPREME",
         "url": "https://open.spotify.com/album/2iyTvhDOMGcBDx7Klstyio"
@@ -925,7 +969,7 @@
       "url": "https://open.spotify.com/track/7mFj66qVnjoZUXkyPljGj8"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "RMB (Ring My Bell) [Polish Remix]",
         "url": "https://open.spotify.com/album/4KJse0mCl8eubruetOozS7"
@@ -945,7 +989,7 @@
       "url": "https://open.spotify.com/track/5Sbl11TuP03A330L2wb3we"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "LEJ MI BBY",
         "url": "https://open.spotify.com/album/3P9SN0gylidOlOgOYxfZlA"
@@ -969,7 +1013,7 @@
       "url": "https://open.spotify.com/track/0ABCQ80ojrEfE5b8JLKm4j"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "STRAIGHT OUTTA CRACKHOUSE",
         "url": "https://open.spotify.com/album/0CnRdkRsL51kz0ehoB0tBV"
@@ -1005,7 +1049,7 @@
       "url": "https://open.spotify.com/track/5HaL8rp6TjGBFrUazj5NjV"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "CYRK",
         "url": "https://open.spotify.com/album/4TJI9SIZlf2LvsxhZfkcqh"
@@ -1025,7 +1069,7 @@
       "url": "https://open.spotify.com/track/3vunhj6tMfUHfyydWqUOTm"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "SZACUNEK i WDZI\u0118CZNO\u015a\u0106 (Freestyle)",
         "url": "https://open.spotify.com/album/0Ti5fbhvwFjmPV3TSyuPWo"
@@ -1045,7 +1089,7 @@
       "url": "https://open.spotify.com/track/0izB300KJQwQPXY0NKDG32"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "Sopot",
         "url": "https://open.spotify.com/album/7Fbz7ophVJlDqzORlzwCYo"
@@ -1069,27 +1113,7 @@
       "url": "https://open.spotify.com/track/7oz7dVuCTxppywszxv9gol"
     },
     {
-      "added_at": "2026-12-17 23:01:25",
-      "album": {
-        "name": "BLUEPRINT",
-        "url": "https://open.spotify.com/album/3yicFMcjxT9VPawzGoDKhG"
-      },
-      "artists": [
-        {
-          "name": "wane",
-          "url": "https://open.spotify.com/artist/3KL9m4NwBRDjBEcybcgfyh"
-        },
-        {
-          "name": "Fimiguerrero",
-          "url": "https://open.spotify.com/artist/4M5b70A8aORXdyJVjRJ8du"
-        }
-      ],
-      "duration_ms": 192049,
-      "name": "Core",
-      "url": "https://open.spotify.com/track/203piYNP9d01xhnkAWNXst"
-    },
-    {
-      "added_at": "2026-12-17 23:01:25",
+      "added_at": "2026-12-21 15:41:10",
       "album": {
         "name": "BLUEPRINT",
         "url": "https://open.spotify.com/album/3yicFMcjxT9VPawzGoDKhG"
@@ -1103,30 +1127,6 @@
       "duration_ms": 146018,
       "name": "Dom",
       "url": "https://open.spotify.com/track/3Lxr86TMVB6os3baoF8cmL"
-    },
-    {
-      "added_at": "2026-12-17 23:01:25",
-      "album": {
-        "name": "S\u0142odka Patuska",
-        "url": "https://open.spotify.com/album/5hzPzdqlkAbYI2nhwntmji"
-      },
-      "artists": [
-        {
-          "name": "Oliwka Brazil",
-          "url": "https://open.spotify.com/artist/7HhC70MoKQYjd2lnF5Znhs"
-        },
-        {
-          "name": "Lolisia",
-          "url": "https://open.spotify.com/artist/3btR1txqF8bSJzAPcSISpO"
-        },
-        {
-          "name": "CUZCO$",
-          "url": "https://open.spotify.com/artist/5YX5w3ApI8if9LJHhh8tei"
-        }
-      ],
-      "duration_ms": 135724,
-      "name": "Z Pazurem",
-      "url": "https://open.spotify.com/track/6vvbnQmllp5HvOwi6rAFs1"
     }
   ],
   "unique_name": "RAP GENERACJA",

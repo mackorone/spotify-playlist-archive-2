@@ -4,7 +4,7 @@
 
 > Die Playlist, die dich fühlt\. Cover: FINNEAS
 
-3,854 songs - 7 day 10 hr 57 min
+3,855 songs - 7 day 10 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -82,7 +82,8 @@
 | [300 km/h](https://open.spotify.com/track/4NIwHn0docLQ10awxwIFeb) | [ELA](https://open.spotify.com/artist/4L3QRSecSDcMsyJ6AuDcqb), [Whitey](https://open.spotify.com/artist/31HMcpiwcEdIUpPOQuqQfW) | [300 km/h](https://open.spotify.com/album/4SKwut5PImmyywL3IqRxJS) | 2:40 | 2023-07-27 | 2023-08-08 |
 | [305](https://open.spotify.com/track/494f07w2ArJNlkwnWWZViK) | [Jordan Adetunji](https://open.spotify.com/artist/0jPHHnU8GUWEF7rwPE9osY), [Bryson Tiller](https://open.spotify.com/artist/2EMAnMvWE2eb56ToJVfCWs) | [A Jaguar's Dream](https://open.spotify.com/album/0nhSn0jmZlFvdPrz7vr2UP) | 2:33 | 2025-01-23 | 2025-03-28 |
 | [360](https://open.spotify.com/track/4w2GLmK2wnioVnb5CPQeex) | [Charli xcx](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5) | [BRAT](https://open.spotify.com/album/2lIZef4lzdvZkiiCzvPKj7) | 2:13 | 2026-03-12 | 2026-05-08 |
-| [365](https://open.spotify.com/track/2puYoLAcArVFbFUceFYlYX) | [Sampagne](https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS) | [365](https://open.spotify.com/album/3JCoyTgwaB67uFXXDZKiDD) | 2:05 | 2026-11-16 |  |
+| [365](https://open.spotify.com/track/45AD9GnnvhA74swBx9CGDc) | [Sampagne](https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS) | [365](https://open.spotify.com/album/0idqs9Rip0la26gR9q2ZZb) | 2:05 | 2026-12-21 |  |
+| [365](https://open.spotify.com/track/2puYoLAcArVFbFUceFYlYX) | [Sampagne](https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS) | [365](https://open.spotify.com/album/3JCoyTgwaB67uFXXDZKiDD) | 2:05 | 2026-11-16 | 2026-12-22 |
 | [36Grad](https://open.spotify.com/track/5gDzYP14jAqWR4ckuFTVBu) | [2raumwohnung](https://open.spotify.com/artist/6BHpFo1cbGCGLWh28wa43x) | [36Grad](https://open.spotify.com/album/74P4cfmDHCAiOaplqaFMBy) | 3:50 | 2022-07-25 | 2022-08-02 |
 | [36°](https://open.spotify.com/track/06ZEKu5THYBHTfLnXMZzHW) | [Zsá Zsá](https://open.spotify.com/artist/2tV5iP4TyDyLFU9WmfXMLZ), [Replay Okay](https://open.spotify.com/artist/2pWTB3Q2GjoZpznmktG6uC) | [36°](https://open.spotify.com/album/7lZmQlArcVUJ1c0kxynfpu) | 2:12 | 2025-08-28 | 2025-10-24 |
 | [36°C](https://open.spotify.com/track/5IpyN23pbujzW3eMzIfPcL) | [Vince](https://open.spotify.com/artist/1xMPDJvoiQdje0jZ88uqzV) | [36°C](https://open.spotify.com/album/640HnQfReS1Y3DBts3jPAh) | 2:21 | 2024-07-26 | 2024-08-23 |

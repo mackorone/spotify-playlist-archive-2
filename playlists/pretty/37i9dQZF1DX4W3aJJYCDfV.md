@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 
 > Brand new music from Silva Bumpa ft\. Kepler, Rex Orange County, Sinead Harnett, Fred again.\. and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,040,546 likes - 85 songs - 4 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,040,439 likes - 85 songs - 4 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 84 | [The Party](https://open.spotify.com/track/6sitdFEwtjUg8YXow0g9aZ) | [Butters](https://open.spotify.com/artist/2bJsNg3FLooqOymiRx2F1e) | [The Party](https://open.spotify.com/album/1Vl7Oz6n55ojX4Pg2iXoXy) | 3:12 |
 | 85 | [Bella](https://open.spotify.com/track/4KVibPgv7I8K3bW98KQ3SG) | [Heaven Sent](https://open.spotify.com/artist/2qJoEuEmzPXQOZ6pef9D97) | [Bella](https://open.spotify.com/album/5lTGYXKfacb8xGNX44Zhlk) | 3:55 |
 
-Snapshot ID: `AAAAAA4JaIR4Mz/tjQyleaeQ3TTGadxl`
+Snapshot ID: `AAAAAJ9MyW8fpU8ictz6oBw1ODkdWrNj`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6MUrG3NBYtM.md) - [plain]
 
 > De beste indie tracks van nu\. Cover: Phoebe Bridgers
 
-[Spotify](https://open.spotify.com/user/spotify) - 104,507 likes - 50 songs - 3 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 104,501 likes - 50 songs - 3 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6MUrG3NBYtM.md) - [plain]
 | 49 | [Bought Me A Guitar](https://open.spotify.com/track/3mwXFDexulamzIvUqnnDcy) | [Naaz](https://open.spotify.com/artist/736HGQRGr9rjG4VmmSpkz8) | [The Sky Knows I Exist](https://open.spotify.com/album/1ttJZ747kyYB8pUg7LTJiO) | 3:23 |
 | 50 | [Find My!](https://open.spotify.com/track/047e0SSWyaduEaaj7FypTC) | [Min Taka](https://open.spotify.com/artist/1IXhBghuEWlU4soJjaV5gH), [Airport Crush](https://open.spotify.com/artist/5lyMit8lYJyuhoDmrK6913) | [Find My!](https://open.spotify.com/album/0ED8kAtCHP2zNCx3LVore7) | 3:22 |
 
-Snapshot ID: `AAAAAJSS7TsDvRayQnAF/enDocvOdjz9`
+Snapshot ID: `AAAAABzMNDgtcX6Hzf4UU/JaSQqnHajl`

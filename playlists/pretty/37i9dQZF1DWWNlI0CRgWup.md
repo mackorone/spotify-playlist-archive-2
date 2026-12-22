@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWNlI0CRgWup.md) - [plain]
 
 > Découvrez les nouveautés des artistes RADAR France\. Photo : Supremnova
 
-[Spotify](https://open.spotify.com/user/spotify) - 105,516 likes - 77 songs - 3 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 105,510 likes - 77 songs - 3 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -86,4 +86,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWNlI0CRgWup.md) - [plain]
 | 76 | [Animal](https://open.spotify.com/track/37bZGx53B90Kv0ftpFDbDZ) | [Philippine](https://open.spotify.com/artist/0jm6JzrAGaSgKY02PI2k4E) | [Animal](https://open.spotify.com/album/6w4q80Ee7fek6jc4FmOh7t) | 4:12 |
 | 77 | [Zone à risque](https://open.spotify.com/track/3Nd1BWcbtnXkL0knv1bBic) | [Yuzmv](https://open.spotify.com/artist/1cYA2rnKwpVYe9iVH3Djjm) | [Avant Brouillon 4](https://open.spotify.com/album/3dYmGWiIKajsdsTLBVCsgf) | 3:13 |
 
-Snapshot ID: `AAAAAPYwqTNgo4CKSRIGwGg3WpyfuBZ2`
+Snapshot ID: `AAAAAL4yH6Uj3CqLmPHhPbzcRAoVNOGA`

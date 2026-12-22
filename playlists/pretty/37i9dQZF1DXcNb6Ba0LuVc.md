@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcNb6Ba0LuVc.md) - [plain]
 
 > Uplifting instrumental beats to brighten your day.
 
-[Spotify](https://open.spotify.com/user/spotify) - 347,303 likes - 105 songs - 3 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 347,384 likes - 105 songs - 3 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -114,4 +114,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcNb6Ba0LuVc.md) - [plain]
 | 104 | [Worn Out](https://open.spotify.com/track/3L4lHBy6v9QPDyep6H7lFm) | [Donkeychote](https://open.spotify.com/artist/3qPSdWkG9474zgjbxYwncU), [Cutecake](https://open.spotify.com/artist/4siWS58eyzzQFTp3XJYKin) | [Worn Out](https://open.spotify.com/album/5dyGbWLIxKFomU8pJGL4V8) | 1:43 |
 | 105 | [Like Water](https://open.spotify.com/track/6H1OU7JVRSNaZXrVU6JQnt) | [Herr Kaschke](https://open.spotify.com/artist/2dGqSVZSyxJpLWtWRkm7Ba) | [Like Water](https://open.spotify.com/album/3vruSZimL0mCbGfQcGaAfz) | 2:21 |
 
-Snapshot ID: `AAAAABWVsrQhp0HmsBPYlTVWcDreAZaZ`
+Snapshot ID: `AAAAAJrYus2V2BiEpzW/uo/MOsbGW44C`

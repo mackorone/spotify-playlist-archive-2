@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7sD2LU79ZzQ.md) - [plain]
 
 > Lagu\-lagu terkini yang sedang beranjak menjadi hit\. Cover: Astrid
 
-[Spotify](https://open.spotify.com/user/spotify) - 153,945 likes - 100 songs - 6 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 153,958 likes - 100 songs - 6 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7sD2LU79ZzQ.md) - [plain]
 | 99 | [Jarimu](https://open.spotify.com/track/4nS24JIpCnbo917pagEyCG) | [Anggi Marito](https://open.spotify.com/artist/1JvbNeV9zG9Sew1JyaWsyx) | [Jarimu](https://open.spotify.com/album/3ipbQJCQhRJrRFYxubiYmV) | 3:42 |
 | 100 | [Siapa Aku Sebenarnya?](https://open.spotify.com/track/7BFfiTpxxbtNiGjoqCyuuf) | [Celyna Grace](https://open.spotify.com/artist/7ofzlcvCaN0u5naaoIiPKi) | [Siapa Aku Sebenarnya?](https://open.spotify.com/album/0j4RMnYFaNNHrAnWg5Q4Zq) | 4:14 |
 
-Snapshot ID: `AAAAAKvbHsriINz3Zsx5v5ByIwX50Z2R`
+Snapshot ID: `AAAAAOR6X52ebUnbEAkNL5I08q0NaTLP`

@@ -1,12 +1,12 @@
 {
   "description": "for the late nights",
-  "num_followers": 20981,
+  "num_followers": 20980,
   "original_name": "the night bus",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIaypqsyx5FEPucbl0TnimI7IOv8",
+  "snapshot_id": "AAAAAC6FBbDURIHVe4w4b2U3Nay99l7L",
   "tracks": [
     {
       "added_at": "2025-08-07 15:52:15",
@@ -291,22 +291,6 @@
     {
       "added_at": "2025-08-07 15:52:15",
       "album": {
-        "name": "Champagne Problems",
-        "url": "https://open.spotify.com/album/3SVAsjIqaP3EwqAEiTJXjF"
-      },
-      "artists": [
-        {
-          "name": "ENNY",
-          "url": "https://open.spotify.com/artist/3qEnCAnX23lvoxZYtBiPgL"
-        }
-      ],
-      "duration_ms": 142941,
-      "name": "Champagne Problems",
-      "url": "https://open.spotify.com/track/7pfx2xxO3rAQPVUIdQYwtM"
-    },
-    {
-      "added_at": "2025-08-07 15:52:15",
-      "album": {
         "name": "Life's a Bitch, I Just Need an Early Night",
         "url": "https://open.spotify.com/album/6nAyU48Mf6cWrZlM6nLUpS"
       },
@@ -331,18 +315,18 @@
     {
       "added_at": "2025-08-07 15:52:15",
       "album": {
-        "name": "Naked",
-        "url": "https://open.spotify.com/album/23M9G26uSJJO3yFGoW8a9t"
+        "name": "Champagne Problems",
+        "url": "https://open.spotify.com/album/3SVAsjIqaP3EwqAEiTJXjF"
       },
       "artists": [
         {
-          "name": "Louis Culture",
-          "url": "https://open.spotify.com/artist/7k6jdEkR8FoKdOi0iW4VkR"
+          "name": "ENNY",
+          "url": "https://open.spotify.com/artist/3qEnCAnX23lvoxZYtBiPgL"
         }
       ],
-      "duration_ms": 162986,
-      "name": "Naked",
-      "url": "https://open.spotify.com/track/7ctAXhngA8Kmt6pgaDcphf"
+      "duration_ms": 142941,
+      "name": "Champagne Problems",
+      "url": "https://open.spotify.com/track/7pfx2xxO3rAQPVUIdQYwtM"
     },
     {
       "added_at": "2025-08-07 15:52:15",
@@ -363,6 +347,22 @@
       "duration_ms": 208995,
       "name": "with u.",
       "url": "https://open.spotify.com/track/1Ny8RoE9nPqyM3xfMjwR81"
+    },
+    {
+      "added_at": "2025-08-07 15:52:15",
+      "album": {
+        "name": "Naked",
+        "url": "https://open.spotify.com/album/23M9G26uSJJO3yFGoW8a9t"
+      },
+      "artists": [
+        {
+          "name": "Louis Culture",
+          "url": "https://open.spotify.com/artist/7k6jdEkR8FoKdOi0iW4VkR"
+        }
+      ],
+      "duration_ms": 162986,
+      "name": "Naked",
+      "url": "https://open.spotify.com/track/7ctAXhngA8Kmt6pgaDcphf"
     },
     {
       "added_at": "2025-08-07 15:52:15",
@@ -879,22 +879,6 @@
     {
       "added_at": "2025-08-07 15:52:15",
       "album": {
-        "name": "old place",
-        "url": "https://open.spotify.com/album/0qhRp8kqjoIolrs3ic469T"
-      },
-      "artists": [
-        {
-          "name": "Jim Legxacy",
-          "url": "https://open.spotify.com/artist/7IrBqZo6diq3hV3GpUhrs2"
-        }
-      ],
-      "duration_ms": 98340,
-      "name": "old place",
-      "url": "https://open.spotify.com/track/4Jh96C8DDxAJFCrECbFvxP"
-    },
-    {
-      "added_at": "2025-08-07 15:52:15",
-      "album": {
         "name": "Jet Plane 5000",
         "url": "https://open.spotify.com/album/3noTnaZZqXuflfPKDokgfJ"
       },
@@ -915,6 +899,22 @@
       "duration_ms": 164000,
       "name": "Jet Plane 5000",
       "url": "https://open.spotify.com/track/0YOVGM1hQKI3ulmWFxBYSO"
+    },
+    {
+      "added_at": "2025-08-07 15:52:15",
+      "album": {
+        "name": "old place",
+        "url": "https://open.spotify.com/album/0qhRp8kqjoIolrs3ic469T"
+      },
+      "artists": [
+        {
+          "name": "Jim Legxacy",
+          "url": "https://open.spotify.com/artist/7IrBqZo6diq3hV3GpUhrs2"
+        }
+      ],
+      "duration_ms": 98340,
+      "name": "old place",
+      "url": "https://open.spotify.com/track/4Jh96C8DDxAJFCrECbFvxP"
     },
     {
       "added_at": "2025-08-07 15:52:15",
@@ -1003,6 +1003,22 @@
     {
       "added_at": "2025-08-07 15:52:15",
       "album": {
+        "name": "No Place for Patience, Vol. 3",
+        "url": "https://open.spotify.com/album/2f00nWEhHTMrVChhzz0T4l"
+      },
+      "artists": [
+        {
+          "name": "Biig Piig",
+          "url": "https://open.spotify.com/artist/4GoD5FJCgC0lbzde7ly44M"
+        }
+      ],
+      "duration_ms": 162120,
+      "name": "Pingu",
+      "url": "https://open.spotify.com/track/6CQd0kMTyZXpnLdgT43vhd"
+    },
+    {
+      "added_at": "2025-08-07 15:52:15",
+      "album": {
         "name": "City",
         "url": "https://open.spotify.com/album/2MFa5EfzAbigqFo4GlHvqr"
       },
@@ -1055,22 +1071,6 @@
     {
       "added_at": "2025-08-07 15:52:15",
       "album": {
-        "name": "No Place for Patience, Vol. 3",
-        "url": "https://open.spotify.com/album/2f00nWEhHTMrVChhzz0T4l"
-      },
-      "artists": [
-        {
-          "name": "Biig Piig",
-          "url": "https://open.spotify.com/artist/4GoD5FJCgC0lbzde7ly44M"
-        }
-      ],
-      "duration_ms": 162120,
-      "name": "Pingu",
-      "url": "https://open.spotify.com/track/6CQd0kMTyZXpnLdgT43vhd"
-    },
-    {
-      "added_at": "2025-08-07 15:52:15",
-      "album": {
         "name": "money",
         "url": "https://open.spotify.com/album/0bz7KBDpiGvM5eY8dz5xAS"
       },
@@ -1107,22 +1107,6 @@
     {
       "added_at": "2025-08-07 15:52:15",
       "album": {
-        "name": "Can't Love",
-        "url": "https://open.spotify.com/album/20zbJ6AZx33mF7Hox03DfR"
-      },
-      "artists": [
-        {
-          "name": "Bea Maher",
-          "url": "https://open.spotify.com/artist/4Hln8VI3ChXqUHyHGrLgkf"
-        }
-      ],
-      "duration_ms": 219281,
-      "name": "Can't Love",
-      "url": "https://open.spotify.com/track/3kIPQeBuU1Tie6SddVzyFi"
-    },
-    {
-      "added_at": "2025-08-07 15:52:15",
-      "album": {
         "name": "Trouble Sleeping",
         "url": "https://open.spotify.com/album/1RAYi3l2RC6gpbp0gMVVb7"
       },
@@ -1139,18 +1123,18 @@
     {
       "added_at": "2025-08-07 15:52:15",
       "album": {
-        "name": "The Way/A While Now",
-        "url": "https://open.spotify.com/album/0oNzjicO5Ygztg07WOKh1s"
+        "name": "Can't Love",
+        "url": "https://open.spotify.com/album/20zbJ6AZx33mF7Hox03DfR"
       },
       "artists": [
         {
-          "name": "dexter in the newsagent",
-          "url": "https://open.spotify.com/artist/3bAdh9KH0kxlwrfz7Uh5Aa"
+          "name": "Bea Maher",
+          "url": "https://open.spotify.com/artist/4Hln8VI3ChXqUHyHGrLgkf"
         }
       ],
-      "duration_ms": 121359,
-      "name": "A While Now",
-      "url": "https://open.spotify.com/track/7IoaHWlY2nd7OQl79TVxoM"
+      "duration_ms": 219281,
+      "name": "Can't Love",
+      "url": "https://open.spotify.com/track/3kIPQeBuU1Tie6SddVzyFi"
     },
     {
       "added_at": "2025-08-07 15:52:15",
@@ -1167,6 +1151,22 @@
       "duration_ms": 219433,
       "name": "KIWI",
       "url": "https://open.spotify.com/track/0dgzCsOCKDVFxCIHRb8z14"
+    },
+    {
+      "added_at": "2025-08-07 15:52:15",
+      "album": {
+        "name": "The Way/A While Now",
+        "url": "https://open.spotify.com/album/0oNzjicO5Ygztg07WOKh1s"
+      },
+      "artists": [
+        {
+          "name": "dexter in the newsagent",
+          "url": "https://open.spotify.com/artist/3bAdh9KH0kxlwrfz7Uh5Aa"
+        }
+      ],
+      "duration_ms": 121359,
+      "name": "A While Now",
+      "url": "https://open.spotify.com/track/7IoaHWlY2nd7OQl79TVxoM"
     },
     {
       "added_at": "2025-08-07 15:52:15",
@@ -1415,6 +1415,22 @@
     {
       "added_at": "2025-08-07 15:52:15",
       "album": {
+        "name": "Be My Friend",
+        "url": "https://open.spotify.com/album/3qYZIoemyV20j52tqzzCQt"
+      },
+      "artists": [
+        {
+          "name": "Sol Paradise",
+          "url": "https://open.spotify.com/artist/5PihhSgYPtIRL4I0spglII"
+        }
+      ],
+      "duration_ms": 207759,
+      "name": "Be My Friend",
+      "url": "https://open.spotify.com/track/016H24eTEQ04lmhskkGAQX"
+    },
+    {
+      "added_at": "2025-08-07 15:52:15",
+      "album": {
         "name": "26% MIXTAPE",
         "url": "https://open.spotify.com/album/0MMw4QzAkhbNbtOX3hsApi"
       },
@@ -1431,22 +1447,6 @@
       "duration_ms": 188368,
       "name": "Ride 2 Nowhere",
       "url": "https://open.spotify.com/track/4eRHpTaioNYFDEmtv94iZJ"
-    },
-    {
-      "added_at": "2025-08-07 15:52:15",
-      "album": {
-        "name": "Be My Friend",
-        "url": "https://open.spotify.com/album/3qYZIoemyV20j52tqzzCQt"
-      },
-      "artists": [
-        {
-          "name": "Sol Paradise",
-          "url": "https://open.spotify.com/artist/5PihhSgYPtIRL4I0spglII"
-        }
-      ],
-      "duration_ms": 207759,
-      "name": "Be My Friend",
-      "url": "https://open.spotify.com/track/016H24eTEQ04lmhskkGAQX"
     },
     {
       "added_at": "2025-08-07 15:52:15",
@@ -1723,22 +1723,6 @@
     {
       "added_at": "2025-08-07 15:52:15",
       "album": {
-        "name": "Took My Heart",
-        "url": "https://open.spotify.com/album/4uhayZ7yExOD4Cq3QZ1yi8"
-      },
-      "artists": [
-        {
-          "name": "00ab",
-          "url": "https://open.spotify.com/artist/0LWbBMbzVxCHLe3tebI4Yo"
-        }
-      ],
-      "duration_ms": 172500,
-      "name": "Took My Heart",
-      "url": "https://open.spotify.com/track/2vvvuTHoXC7NssfRG2RQXI"
-    },
-    {
-      "added_at": "2025-08-07 15:52:15",
-      "album": {
         "name": "Helicopter",
         "url": "https://open.spotify.com/album/797Abj1cvYKD5cgdArm4CX"
       },
@@ -1755,18 +1739,18 @@
     {
       "added_at": "2025-08-07 15:52:15",
       "album": {
-        "name": "iwtwbaigwap",
-        "url": "https://open.spotify.com/album/01qWaldD9EFvYQ2s8sqomL"
+        "name": "Took My Heart",
+        "url": "https://open.spotify.com/album/4uhayZ7yExOD4Cq3QZ1yi8"
       },
       "artists": [
         {
-          "name": "Leo Chavez",
-          "url": "https://open.spotify.com/artist/6npO5NDb1R8inkVKOF67Xv"
+          "name": "00ab",
+          "url": "https://open.spotify.com/artist/0LWbBMbzVxCHLe3tebI4Yo"
         }
       ],
-      "duration_ms": 235374,
-      "name": "iwtwbaigwap",
-      "url": "https://open.spotify.com/track/3lUc5HxGOxHH4muIZSeOp6"
+      "duration_ms": 172500,
+      "name": "Took My Heart",
+      "url": "https://open.spotify.com/track/2vvvuTHoXC7NssfRG2RQXI"
     },
     {
       "added_at": "2025-08-07 15:52:15",
@@ -1795,34 +1779,50 @@
     {
       "added_at": "2025-08-07 15:52:15",
       "album": {
-        "name": "Extinction",
-        "url": "https://open.spotify.com/album/74yG8sHvJqr50AQaVW2l04"
+        "name": "iwtwbaigwap",
+        "url": "https://open.spotify.com/album/01qWaldD9EFvYQ2s8sqomL"
       },
       "artists": [
         {
-          "name": "Sofia Grant",
-          "url": "https://open.spotify.com/artist/00k1APrXylDwP3HInytxvI"
+          "name": "Leo Chavez",
+          "url": "https://open.spotify.com/artist/6npO5NDb1R8inkVKOF67Xv"
         }
       ],
-      "duration_ms": 291349,
-      "name": "Extinction",
-      "url": "https://open.spotify.com/track/0Y7VFF8nJCvHegOTNRmQ8r"
+      "duration_ms": 235374,
+      "name": "iwtwbaigwap",
+      "url": "https://open.spotify.com/track/3lUc5HxGOxHH4muIZSeOp6"
     },
     {
       "added_at": "2025-08-07 15:52:15",
       "album": {
-        "name": "Breaking Free",
-        "url": "https://open.spotify.com/album/3MboLhQvNWH4KRQwcqKsGa"
+        "name": "Out of Style",
+        "url": "https://open.spotify.com/album/4GWriL3zDCxyzpD2ZIpBjC"
       },
       "artists": [
         {
-          "name": "Sop\u00eb",
-          "url": "https://open.spotify.com/artist/5diPI995kqlDFSFirYLZHB"
+          "name": "Holly Munro",
+          "url": "https://open.spotify.com/artist/2n9jieS7R5I7zRVKoYTziq"
         }
       ],
-      "duration_ms": 172396,
-      "name": "Breaking Free",
-      "url": "https://open.spotify.com/track/0cZ4BShI8IHnRD6XUIt3WA"
+      "duration_ms": 164000,
+      "name": "Out of Style",
+      "url": "https://open.spotify.com/track/1yYHHDEniESPk9iNFr5nyR"
+    },
+    {
+      "added_at": "2025-08-07 15:52:15",
+      "album": {
+        "name": "A Lot",
+        "url": "https://open.spotify.com/album/4gqebsvvLe0YDGpgArclZ0"
+      },
+      "artists": [
+        {
+          "name": "0RACL3",
+          "url": "https://open.spotify.com/artist/5ngejTpnC2HYvbgLwXSmNc"
+        }
+      ],
+      "duration_ms": 167507,
+      "name": "A Lot",
+      "url": "https://open.spotify.com/track/1KKoEoTZOJT0M6urH5eNip"
     }
   ],
   "unique_name": "the night bus",

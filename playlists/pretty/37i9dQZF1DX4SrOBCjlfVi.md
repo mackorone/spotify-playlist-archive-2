@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 
 > All the New Joints featuring Jeezy, Youngboy Never Broke Again, Loe Shimmy and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 400,495 likes - 59 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 400,538 likes - 59 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -68,4 +68,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 | 58 | [Loyalty](https://open.spotify.com/track/35bBmVBLQw3dTeCZoPyXrT) | [ThfGbaby](https://open.spotify.com/artist/0EhqI1CEsCFOzVjNQjif85) | [Trouble Musik](https://open.spotify.com/album/3OJoKavn57UWaAeG6N4O0y) | 2:19 |
 | 59 | [I'M THE FANATIC](https://open.spotify.com/track/76qKYyOq6UROuTDABsew8H) | [Ronshach](https://open.spotify.com/artist/0EINQs1jKxovMVKKEmg3q4) | [I'M THE FANATIC](https://open.spotify.com/album/6mHQuGGxqBUNAo11N4bt4s) | 2:19 |
 
-Snapshot ID: `AAAAAO5mN0MAGdLpya4ypikJxhslUU53`
+Snapshot ID: `AAAAAGV0uMkSk1rQIPTdND9A0JK3Aaj8`

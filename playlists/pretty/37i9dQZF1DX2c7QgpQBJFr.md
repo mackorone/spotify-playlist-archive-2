@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2c7QgpQBJFr.md) - [plain]
 
 > la nuova scena pop 🇮🇹 @gabriele in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 15,869 likes - 100 songs - 4 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 15,871 likes - 100 songs - 4 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2c7QgpQBJFr.md) - [plain]
 | 99 | [Ci terrà uniti il mare](https://open.spotify.com/track/4X7RDVOSw7qhEmyanVt708) | [Rossana De Pace](https://open.spotify.com/artist/5gkWD5byGyu98HtrFUOTz2) | [Diatomee](https://open.spotify.com/album/0yiACrzCfRen3oZcT1r7VV) | 3:46 |
 | 100 | [SIAMO IN TANTI](https://open.spotify.com/track/364ibCiSbnQT8qUfUf1zI4) | [Emma Nolde](https://open.spotify.com/artist/5Ti3nqsUZsSrsk3qcOADjK) | [SIAMO IN TANTI](https://open.spotify.com/album/3CJKiitPJKBKnqTUVGAt1M) | 3:14 |
 
-Snapshot ID: `AAAAAMpVSfldjJ6oBTJxG4D+YmZkvERb`
+Snapshot ID: `AAAAAKkykL+OWqQIonM8LaZ+4LGPOD0n`

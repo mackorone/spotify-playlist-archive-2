@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6EQe4DjJNfI.md) - [plain]
 
 > O R&B com tempero e gostinho brasileiro para você ouvir\. Foto: Yan Cloud, Ryan Fidelis
 
-[Spotify](https://open.spotify.com/user/spotify) - 192,471 likes - 75 songs - 4 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 192,486 likes - 75 songs - 4 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6EQe4DjJNfI.md) - [plain]
 | 74 | [Sai do Meu Radar](https://open.spotify.com/track/61WGwmVFM49KAuiMXxg6J9) | [KAMACHO](https://open.spotify.com/artist/4w0n2oYb0ZEuvlHa1Mnxci), [JnrBeats](https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt) | [Sai do Meu Radar](https://open.spotify.com/album/7tX672I4UzjyBqHobgZ8CF) | 2:25 |
 | 75 | [Rosa Maria](https://open.spotify.com/track/2dtqWQf6ye7d1k5bHxjJQI) | [Ryan Fidelis](https://open.spotify.com/artist/4rkTUIMEwnwtVEXFZDqFjm) | [Rosa Maria](https://open.spotify.com/album/1j3O7ndLOJazzQmfKh6FdT) | 3:52 |
 
-Snapshot ID: `AAAAALOKXl0FbxBQsIjN8hL+YoBcXoNJ`
+Snapshot ID: `AAAAAG8EpWDwgDUNvnuxG7Qze8aA0UaI`

@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0ED2cn.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 20,911 likes - 27 songs - 1 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 20,914 likes - 27 songs - 1 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Tenshi Ni Furetayo!](https://open.spotify.com/track/6zFOC4552JDO6UqzjDxkCw) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 4:41 |
 | 2 | [No, Thank You ! \- From "K \- On !!"](https://open.spotify.com/track/1xkOdZVDeRwM1Mo2c38EKl) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [No, Thank You ! \(From "K\-ON!!"\) \[Standard Edition\]](https://open.spotify.com/album/5Ffh9g3HHuFz7FVJSU8db1) | 4:17 |
-| 3 | [Listen !! \- From "K \- On !!"](https://open.spotify.com/track/10TVG1L09KrPBFQDXk9Wta) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Listen!! \(From "K\-ON!!"\) \[Standard Edition\]](https://open.spotify.com/album/1lEAF1meUXsVmwL9rToTCH) | 3:47 |
-| 4 | [ふわふわ時間](https://open.spotify.com/track/0gi2oJwsf3oECSSc5vsTbw) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム](https://open.spotify.com/album/6i1kiWuIfcjnbVUDOlndos) | 3:56 |
+| 3 | [ふわふわ時間](https://open.spotify.com/track/0gi2oJwsf3oECSSc5vsTbw) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム](https://open.spotify.com/album/6i1kiWuIfcjnbVUDOlndos) | 3:56 |
+| 4 | [Listen !! \- From "K \- On !!"](https://open.spotify.com/track/10TVG1L09KrPBFQDXk9Wta) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Listen!! \(From "K\-ON!!"\) \[Standard Edition\]](https://open.spotify.com/album/1lEAF1meUXsVmwL9rToTCH) | 3:47 |
 | 5 | [U&I](https://open.spotify.com/track/5A0d3GnBCF8x4WJgvJhhgO) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 4:35 |
 | 6 | [Singing !](https://open.spotify.com/track/0KY5u0to6yfXcKVmpPekYe) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Singing ! \(Standard Edition\)](https://open.spotify.com/album/5iquB2OdwoxklXGmbv0LIv) | 3:54 |
 | 7 | [Go ! Go ! Maniac \- From "K \- On !!](https://open.spotify.com/track/3rRkxwpRyCXMBVycFCnzET) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Go! Go! Maniac \(From "K\-ON!!\) \[Standard Edition\]](https://open.spotify.com/album/5maHQuODMLzWj5rduyZjjR) | 4:11 |
@@ -32,8 +32,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0ED2cn.md) - [plain]
 | 22 | [Cagayake!GIRLS \- ライブイベント ～レッツゴー!～Ver.](https://open.spotify.com/track/4oPR1gqBKNcuYLzZBDJvq3) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん! ライブイベント ～レッツゴー!～』LIVE CD! \(通常盤\)](https://open.spotify.com/album/3FXCJbzebkCQu6BLYHoZyH) | 4:12 |
 | 23 | [桜が丘女子高等学校校歌 \- Rock Ver.](https://open.spotify.com/track/1BJ0ctpDcUMJBsNeBYoFAa) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [ぴゅあぴゅあはーと](https://open.spotify.com/album/5ecy3BDnBzMj47g3NOzXhI) | 2:57 |
 | 24 | [五月雨20ラブ \- 映画「けいおん!」Mix](https://open.spotify.com/track/6x6kCtn66lNhc0jSZ5cBy6) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/2qnSDrKiyLozqddkjXlYgC) | 4:04 |
-| 25 | [ごはんはおかず\(映画「けいおん!」Mix\)](https://open.spotify.com/track/7I09aPsWkBK4ncYG33iR4D) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/695pi7Np9dqibVEKaM9HOM) | 3:55 |
-| 26 | [Don't say "lazy" \- ライブイベント ～Come with Me!!～Ver.](https://open.spotify.com/track/2MVeZDzLZlGiPr0Pjb473w) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん!! ライブイベント ～Come with Me!!～』LIVE CD! \(通常盤\)](https://open.spotify.com/album/1eVIJS2Q3MOmFAf4UMRHQi) | 4:49 |
+| 25 | [Don't say "lazy" \- ライブイベント ～Come with Me!!～Ver.](https://open.spotify.com/track/2MVeZDzLZlGiPr0Pjb473w) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん!! ライブイベント ～Come with Me!!～』LIVE CD! \(通常盤\)](https://open.spotify.com/album/1eVIJS2Q3MOmFAf4UMRHQi) | 4:49 |
+| 26 | [ごはんはおかず\(映画「けいおん!」Mix\)](https://open.spotify.com/track/7I09aPsWkBK4ncYG33iR4D) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/695pi7Np9dqibVEKaM9HOM) | 3:55 |
 | 27 | [天使にふれたよ!\(映画「けいおん!」Mix\)](https://open.spotify.com/track/5CPv0D79Fp8xLQ4CVyU0mM) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/695pi7Np9dqibVEKaM9HOM) | 4:39 |
 
-Snapshot ID: `ayXJAAAAAAAHNvEIPWjJKT+btdIGx7gS`
+Snapshot ID: `aycagAAAAADBbuj5BMNXzge8UtTp45W7`

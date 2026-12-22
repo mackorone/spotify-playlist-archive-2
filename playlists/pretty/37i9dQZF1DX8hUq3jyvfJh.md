@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hUq3jyvfJh.md) - [plain]
 
 > Mulheres que marcaram o ano de 2026 na música \- pelas nossas editoras\. Ouça no volume máximo!
 
-[Spotify](https://open.spotify.com/user/spotify) - 196,013 likes - 50 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 196,005 likes - 50 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,8 +44,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hUq3jyvfJh.md) - [plain]
 | 34 | [Jurerê \(Volta pro Teu Dengo\)](https://open.spotify.com/track/3g3Ae1LiAPOjGDhh8oAd0o) | [Manu](https://open.spotify.com/artist/0CdnnCbbKD4oIzBmxi2o7r) | [Cachaça e Paredão, Vol\. 1](https://open.spotify.com/album/6mB4QDkNr8JBKVMnFdElsT) | 2:31 |
 | 35 | [Melhores Estranhos \- Ao Vivo](https://open.spotify.com/track/1Rngrk3mdzbRluwOPVsu6V) | [Cristinas](https://open.spotify.com/artist/7DmKgIhj9hUClv6a1iF4Q3) | [NOSSOS PASSOS \- Parte 1 \(Ao Vivo\)](https://open.spotify.com/album/5Golc35kmWHhYJo2Q8MKQ0) | 2:54 |
 | 36 | [Abelha Rainha](https://open.spotify.com/track/2hls78NLsCkgmAkq2UoH3u) | [Claudia Leitte](https://open.spotify.com/artist/2OjoIDVPQKT9B7loZbPEfp) | [REIMAGINÁRIO](https://open.spotify.com/album/23jlk5jfOi5avX1JVZWF5v) | 2:56 |
-| 37 | [SALTO 15](https://open.spotify.com/track/1CKmBQZ078Lup2kKAKVC14) | [BUDAH](https://open.spotify.com/artist/08zSkHjCY3ypH4gdBVHWgO), [IZA](https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes) | [FREQUÊNCIA LUNAR](https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR) | 2:49 |
-| 38 | [Milimetricamente](https://open.spotify.com/track/3ft54zejZ2blYytvFuXqbH) | [Luana Maia](https://open.spotify.com/artist/4Q5AZ3aMWXTKNb1JULAqr6), [DJ Caio Santos](https://open.spotify.com/artist/2mL8DEeGlhWuFI0BawEili) | [Milimetricamente](https://open.spotify.com/album/2bLC72Tw2KnX4TtZzjGdjP) | 2:02 |
+| 37 | [Milimetricamente](https://open.spotify.com/track/3ft54zejZ2blYytvFuXqbH) | [Luana Maia](https://open.spotify.com/artist/4Q5AZ3aMWXTKNb1JULAqr6), [DJ Caio Santos](https://open.spotify.com/artist/2mL8DEeGlhWuFI0BawEili) | [Milimetricamente](https://open.spotify.com/album/2bLC72Tw2KnX4TtZzjGdjP) | 2:02 |
+| 38 | [SALTO 15](https://open.spotify.com/track/1CKmBQZ078Lup2kKAKVC14) | [BUDAH](https://open.spotify.com/artist/08zSkHjCY3ypH4gdBVHWgO), [IZA](https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes) | [FREQUÊNCIA LUNAR](https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR) | 2:49 |
 | 39 | [Feitiço](https://open.spotify.com/track/29wwUpwmxfcQEg8hWyQIvd) | [Mariana Volker](https://open.spotify.com/artist/0L8NDdn0V7vaqvUyibKLmq), [Rachel Reis](https://open.spotify.com/artist/12i4XNuGj3mOnIsmeyw1HR) | [Feitiço](https://open.spotify.com/album/3GRJF0oBM0ZPUgdoAyCjtJ) | 3:16 |
 | 40 | [Será Tarde Demais](https://open.spotify.com/track/2n7AWpAXJauJKLejzW4uxo) | [Simone Morena](https://open.spotify.com/artist/6ZLrr7ThUgVtMaIZRAhK9R) | [Brega da Morena 2.0](https://open.spotify.com/album/07OtuzvT4alF2W8E8KLlab) | 3:25 |
 | 41 | [ELA GOSTA DE MENINA](https://open.spotify.com/track/2Iaj6B6CmvrCDa3fhYOs1K) | [Melly](https://open.spotify.com/artist/7a7n9ka0Mnevq19mOU8tcW), [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb) | [MAIS FORTE QUE A DÚVIDA](https://open.spotify.com/album/58sTH0BWLuWoc2R0vtjL1n) | 2:27 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hUq3jyvfJh.md) - [plain]
 | 49 | [Foca em mim \- Spotify Singles](https://open.spotify.com/track/3H6MZFtzwidLB7bKKaDZe7) | [Ciça](https://open.spotify.com/artist/0lUYB8xnN8wbO41njBbep4), [Bruce Slim Beats](https://open.spotify.com/artist/51SpeGvzKVZIxsQ13K37CD) | [Foca em mim \- Spotify Singles](https://open.spotify.com/album/4Use2gMU5KB1uVS2Ejl6XN) | 2:11 |
 | 50 | [Coisa De Pele \- Ao Vivo](https://open.spotify.com/track/3jiiKkspnb3OVLKPxocjwE) | [LUDMILLA](https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi) | [Fragmentos – A Experiência \(Ao Vivo\)](https://open.spotify.com/album/3vYeDMqdfmPRURnvr2dEM7) | 3:33 |
 
-Snapshot ID: `AAAAAIEZltrch0TForjZVFiQndZ6DScW`
+Snapshot ID: `AAAAAGf7gr2uORYd3Vbt8hCgjv9X2NvU`

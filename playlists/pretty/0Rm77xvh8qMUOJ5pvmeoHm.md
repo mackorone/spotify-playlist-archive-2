@@ -1,10 +1,10 @@
 pretty - [cumulative](/playlists/cumulative/0Rm77xvh8qMUOJ5pvmeoHm.md) - [plain](/playlists/plain/0Rm77xvh8qMUOJ5pvmeoHm) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/0Rm77xvh8qMUOJ5pvmeoHm)
 
-### [Party Bangers 2026 🎉 Recession Pop Vibes](https://open.spotify.com/playlist/0Rm77xvh8qMUOJ5pvmeoHm)
+### [Party Bangers 2027 🎉 Recession Pop Vibes](https://open.spotify.com/playlist/0Rm77xvh8qMUOJ5pvmeoHm)
 
 > Celebrate with these recession pop &amp; hip\-hop party tracks everyone knows and loves!
 
-[Topsify](https://open.spotify.com/user/topsify) - 154,726 likes - 150 songs - 8 hr 16 min
+[Topsify](https://open.spotify.com/user/topsify) - 154,708 likes - 150 songs - 8 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/0Rm77xvh8qMUOJ5pvmeoHm.md) - [plain]
 | 149 | [Material Girl](https://open.spotify.com/track/7bkyXSi4GtVfD7itZRUR3e) | [Madonna](https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW) | [Like a Virgin](https://open.spotify.com/album/2IU9ftOgyRL2caQGWK1jjX) | 4:00 |
 | 150 | [Call Me Maybe](https://open.spotify.com/track/3TGRqZ0a2l1LRblBkJoaDx) | [Carly Rae Jepsen](https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju) | [Kiss \(Deluxe\)](https://open.spotify.com/album/29blfJv8AddJrjuG3DpE13) | 3:13 |
 
-Snapshot ID: `AAAJBLkYpzsn9R9oYmVqGdhLDmq0tveZ`
+Snapshot ID: `AAAJBSnTXGYaKG1yv6aw4mDK0BxSQhbi`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX93dxiCI0yn1.md) - [plain]
 
 > 【視聴者投票は12月20日\(日\)0:00から12月21日\(月\)23:59まで】ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を毎週更新。 マイライブラリに保存して毎週チェックしよう。
 
-[Spotify](https://open.spotify.com/user/spotify) - 33,283 likes - 132 songs - 6 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 33,799 likes - 132 songs - 6 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -141,4 +141,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX93dxiCI0yn1.md) - [plain]
 | 131 | [japanese](https://open.spotify.com/track/3GkTpWHIlz19hXKfyTC2U0) | [Creepy Nuts](https://open.spotify.com/artist/0pWR7TsFhvSCnbmHDjWgrE) | [LEGION](https://open.spotify.com/album/5lnXktiHS3ays84EqOYAVw) | 2:46 |
 | 132 | [0<<freestyle](https://open.spotify.com/track/26c7xXMVglXCYSSkLClXhd) | [Merry](https://open.spotify.com/artist/4DKfTzjYeuqPd68iQxESOs) | [Under The Baybridge](https://open.spotify.com/album/7u64Ay7OfplNIEPikIj19d) | 2:46 |
 
-Snapshot ID: `AAAAAKLEwrOlROltXP+PCxdOdCSKkHj7`
+Snapshot ID: `AAAAAGo1PtAAoaoIaXrGEX8t9gAjy4zM`

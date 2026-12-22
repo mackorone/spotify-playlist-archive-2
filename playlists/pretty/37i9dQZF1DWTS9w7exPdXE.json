@@ -1,12 +1,12 @@
 {
   "description": "Nederpop en Volkspop meezingers.",
-  "num_followers": 177418,
+  "num_followers": 177470,
   "original_name": "Hollandse Meezingers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGaJEaAE/EXx9YcbTudAOXQD8fQ/",
+  "snapshot_id": "AAAAAEqvVRf4FzQH69wsL6Y/r3o2etgP",
   "tracks": [
     {
       "added_at": "2026-09-24 22:08:52",
@@ -915,22 +915,6 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
-        "name": "Esmeralda",
-        "url": "https://open.spotify.com/album/5DZAYDrzrs63D6CigorZef"
-      },
-      "artists": [
-        {
-          "name": "Justen de Wildt",
-          "url": "https://open.spotify.com/artist/3z2daXDBOR0uFDF3TB788X"
-        }
-      ],
-      "duration_ms": 151875,
-      "name": "Esmeralda",
-      "url": "https://open.spotify.com/track/04I59pMKCdNbLlSIJNAExH"
-    },
-    {
-      "added_at": "2026-09-24 22:08:52",
-      "album": {
         "name": "De Jonge Jaren van Doe Maar - 50 jaar Nederpop",
         "url": "https://open.spotify.com/album/2B9dyhwM3qcaQZJc1xKnXu"
       },
@@ -943,6 +927,22 @@
       "duration_ms": 200891,
       "name": "Sinds 1 Dag Of 2 (32 Jaar)",
       "url": "https://open.spotify.com/track/3IbkWFHKCQp1Y7oLjeQgGv"
+    },
+    {
+      "added_at": "2026-09-24 22:08:52",
+      "album": {
+        "name": "Esmeralda",
+        "url": "https://open.spotify.com/album/5DZAYDrzrs63D6CigorZef"
+      },
+      "artists": [
+        {
+          "name": "Justen de Wildt",
+          "url": "https://open.spotify.com/artist/3z2daXDBOR0uFDF3TB788X"
+        }
+      ],
+      "duration_ms": 151875,
+      "name": "Esmeralda",
+      "url": "https://open.spotify.com/track/04I59pMKCdNbLlSIJNAExH"
     },
     {
       "added_at": "2026-09-24 22:08:52",
@@ -1527,6 +1527,22 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
+        "name": "Spijt Is Voor Later",
+        "url": "https://open.spotify.com/album/6BkGw2ZJrcHzZkxGzdKFGT"
+      },
+      "artists": [
+        {
+          "name": "Martin Morero",
+          "url": "https://open.spotify.com/artist/2ZfQk5ZacjDAu5FkpFihF3"
+        }
+      ],
+      "duration_ms": 164573,
+      "name": "Spijt Is Voor Later",
+      "url": "https://open.spotify.com/track/2QwAzwjpruvSZ83t7wlZVD"
+    },
+    {
+      "added_at": "2026-09-24 22:08:52",
+      "album": {
         "name": "Vluchtstrook",
         "url": "https://open.spotify.com/album/5u2mz0xejDfoNdOqbZaDDm"
       },
@@ -1551,34 +1567,18 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
-        "name": "Spijt Is Voor Later",
-        "url": "https://open.spotify.com/album/6BkGw2ZJrcHzZkxGzdKFGT"
+        "name": "Zo Ben Ik Mezelf",
+        "url": "https://open.spotify.com/album/37M4B2oUYoh6Rnwf7MQe4q"
       },
       "artists": [
         {
-          "name": "Martin Morero",
-          "url": "https://open.spotify.com/artist/2ZfQk5ZacjDAu5FkpFihF3"
+          "name": "Frans Duijts",
+          "url": "https://open.spotify.com/artist/3VVxpV5qfkhLkLZjXB274t"
         }
       ],
-      "duration_ms": 164573,
-      "name": "Spijt Is Voor Later",
-      "url": "https://open.spotify.com/track/2QwAzwjpruvSZ83t7wlZVD"
-    },
-    {
-      "added_at": "2026-09-24 22:08:52",
-      "album": {
-        "name": "Leef",
-        "url": "https://open.spotify.com/album/6lTrzzgpV4zOaEhtYgclKm"
-      },
-      "artists": [
-        {
-          "name": "Andr\u00e9 Hazes Jr.",
-          "url": "https://open.spotify.com/artist/5l2Xy4aUoJDRSpsYHyOumD"
-        }
-      ],
-      "duration_ms": 217902,
-      "name": "Leef",
-      "url": "https://open.spotify.com/track/4lBkLeU6LNgWzfbWPGm1c9"
+      "duration_ms": 219560,
+      "name": "Jij Denkt Maar Dat Je Alles Mag Van Mij",
+      "url": "https://open.spotify.com/track/1kETZmApc3IVzTLC4b886n"
     },
     {
       "added_at": "2026-09-24 22:08:52",
@@ -1599,6 +1599,22 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
+        "name": "Leef",
+        "url": "https://open.spotify.com/album/6lTrzzgpV4zOaEhtYgclKm"
+      },
+      "artists": [
+        {
+          "name": "Andr\u00e9 Hazes Jr.",
+          "url": "https://open.spotify.com/artist/5l2Xy4aUoJDRSpsYHyOumD"
+        }
+      ],
+      "duration_ms": 217902,
+      "name": "Leef",
+      "url": "https://open.spotify.com/track/4lBkLeU6LNgWzfbWPGm1c9"
+    },
+    {
+      "added_at": "2026-09-24 22:08:52",
+      "album": {
         "name": "Zin In Jou",
         "url": "https://open.spotify.com/album/7aXYp8I5tUYGUSKzLKFJ37"
       },
@@ -1611,22 +1627,6 @@
       "duration_ms": 238167,
       "name": "Zin In Jou",
       "url": "https://open.spotify.com/track/0wUmqryk6MdL2k5yDVGnk8"
-    },
-    {
-      "added_at": "2026-09-24 22:08:52",
-      "album": {
-        "name": "Zo Ben Ik Mezelf",
-        "url": "https://open.spotify.com/album/37M4B2oUYoh6Rnwf7MQe4q"
-      },
-      "artists": [
-        {
-          "name": "Frans Duijts",
-          "url": "https://open.spotify.com/artist/3VVxpV5qfkhLkLZjXB274t"
-        }
-      ],
-      "duration_ms": 219560,
-      "name": "Jij Denkt Maar Dat Je Alles Mag Van Mij",
-      "url": "https://open.spotify.com/track/1kETZmApc3IVzTLC4b886n"
     },
     {
       "added_at": "2026-09-24 22:08:52",
@@ -1683,6 +1683,22 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
+        "name": "M'n Favoriet",
+        "url": "https://open.spotify.com/album/5yrMBJuyJ4LO0RLqt3QctX"
+      },
+      "artists": [
+        {
+          "name": "Raymon Hermans",
+          "url": "https://open.spotify.com/artist/0mFtfR6rQJcpNSmBAoXAyo"
+        }
+      ],
+      "duration_ms": 197272,
+      "name": "M'n Favoriet",
+      "url": "https://open.spotify.com/track/7bGbWjCRBpbzJrqoDo5y1b"
+    },
+    {
+      "added_at": "2026-09-24 22:08:52",
+      "album": {
         "name": "Alleen Met Jou",
         "url": "https://open.spotify.com/album/7HgRghVOzefgyXloz5HUmq"
       },
@@ -1703,18 +1719,18 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
-        "name": "M'n Favoriet",
-        "url": "https://open.spotify.com/album/5yrMBJuyJ4LO0RLqt3QctX"
+        "name": "Hallo",
+        "url": "https://open.spotify.com/album/4K6Rcm7dBmWNsHclnRWQO1"
       },
       "artists": [
         {
-          "name": "Raymon Hermans",
-          "url": "https://open.spotify.com/artist/0mFtfR6rQJcpNSmBAoXAyo"
+          "name": "Antoon",
+          "url": "https://open.spotify.com/artist/5sBoNBXFMzoZjgHLbQueeG"
         }
       ],
-      "duration_ms": 197272,
-      "name": "M'n Favoriet",
-      "url": "https://open.spotify.com/track/7bGbWjCRBpbzJrqoDo5y1b"
+      "duration_ms": 132274,
+      "name": "Hallo",
+      "url": "https://open.spotify.com/track/7GwNDFyxvpHAd4l1IfUDmr"
     },
     {
       "added_at": "2026-09-24 22:08:52",
@@ -1731,34 +1747,6 @@
       "duration_ms": 206400,
       "name": "Kali - Kali",
       "url": "https://open.spotify.com/track/4eyGhxR256IUS9BQbuGEGb"
-    },
-    {
-      "added_at": "2026-09-24 22:08:52",
-      "album": {
-        "name": "Zomer In M'n Bol (feat. Andr\u00e9 Hazes)",
-        "url": "https://open.spotify.com/album/6nULDYcDGqhpZ4P9vksgD5"
-      },
-      "artists": [
-        {
-          "name": "Kris Kross Amsterdam",
-          "url": "https://open.spotify.com/artist/4LcUpNlXFEleaLlelmkv2R"
-        },
-        {
-          "name": "Donnie",
-          "url": "https://open.spotify.com/artist/2ylIKKdMukkuprCgY4ZDFE"
-        },
-        {
-          "name": "Tino Martin",
-          "url": "https://open.spotify.com/artist/0iVHnv2bQN5iee8J6iCVO4"
-        },
-        {
-          "name": "Andre Hazes",
-          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
-        }
-      ],
-      "duration_ms": 152285,
-      "name": "Zomer In M'n Bol (feat. Andr\u00e9 Hazes)",
-      "url": "https://open.spotify.com/track/5VlY1Th1IgoNCLutkFfUVu"
     }
   ],
   "unique_name": "Hollandse Meezingers",

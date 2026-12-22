@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 182982,
+  "num_followers": 183003,
   "original_name": "This Is 3 Doors Down",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayXJAAAAAABbqATqSxjqXXqPobN1YpFj",
+  "snapshot_id": "aycagAAAAACznGBsHYruhMlGmxQK4WKr",
   "tracks": [
     {
       "added_at": null,
@@ -483,8 +483,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "3 Doors Down",
-        "url": "https://open.spotify.com/album/0e2vlZj9wAALaxr5Bhxvw8"
+        "name": "The Greatest Hits",
+        "url": "https://open.spotify.com/album/22S5arZONb8LdaURbpzpDR"
       },
       "artists": [
         {
@@ -492,9 +492,9 @@
           "url": "https://open.spotify.com/artist/2RTUTCvo6onsAnheUk3aL9"
         }
       ],
-      "duration_ms": 227800,
-      "name": "Pages",
-      "url": "https://open.spotify.com/track/2w2xtP7ALshpK7foQnra0q"
+      "duration_ms": 176346,
+      "name": "One Light",
+      "url": "https://open.spotify.com/track/6sIYRzeM8ke76g4zudDJF1"
     },
     {
       "added_at": null,
@@ -547,8 +547,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Greatest Hits",
-        "url": "https://open.spotify.com/album/22S5arZONb8LdaURbpzpDR"
+        "name": "3 Doors Down",
+        "url": "https://open.spotify.com/album/0e2vlZj9wAALaxr5Bhxvw8"
       },
       "artists": [
         {
@@ -556,9 +556,9 @@
           "url": "https://open.spotify.com/artist/2RTUTCvo6onsAnheUk3aL9"
         }
       ],
-      "duration_ms": 176346,
-      "name": "One Light",
-      "url": "https://open.spotify.com/track/6sIYRzeM8ke76g4zudDJF1"
+      "duration_ms": 227800,
+      "name": "Pages",
+      "url": "https://open.spotify.com/track/2w2xtP7ALshpK7foQnra0q"
     },
     {
       "added_at": null,

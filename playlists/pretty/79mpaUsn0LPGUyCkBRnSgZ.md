@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 
 > albums i plan to listen to eventually
 
-[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 827 songs - 2 day 5 hr 34 min
+[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 829 songs - 2 day 5 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -834,6 +834,8 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 | 824 | [Walk On \- 2016 Remaster](https://open.spotify.com/track/1MF5iQOhiz11mhehiqjPMN) | [Neil Young](https://open.spotify.com/artist/6v8FB84lnmJs434UJf2Mrm) | [On the Beach](https://open.spotify.com/album/3w5Hok05AFjCLy269xXM7e) | 2:42 |
 | 825 | [BLUE LAGOON](https://open.spotify.com/track/2jakPMgOW0ULAZ1BXGjAja) | [Masayoshi Takanaka](https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d) | [Hunpluged](https://open.spotify.com/album/57XwUR66RBKqgIcQCffHfI) | 6:00 |
 | 826 | [無常](https://open.spotify.com/track/0jtSFAf3BJP0QX0VJU1Luo) | [Faye Wong](https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp) | [浮躁](https://open.spotify.com/album/0PjUemJfxRF4GTwVHJ6Dml) | 2:36 |
-| 827 | [YOU??? HUH???](https://open.spotify.com/track/5UFH47V3aJPsEtSBmcNkUz) | [Saya Gray](https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl) | [QWERTY III](https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY) | 1:30 |
+| 827 | [Mantra III](https://open.spotify.com/track/6mRHnFm6wSWFSTceuOqIUk) | [mary in the junkyard](https://open.spotify.com/artist/48Kc3HRodbvm5ropMf9B6M) | [Role Model Hermit](https://open.spotify.com/album/0r5nmjIvD8FmcgWsILF1Eh) | 2:41 |
+| 828 | [YOU??? HUH???](https://open.spotify.com/track/5UFH47V3aJPsEtSBmcNkUz) | [Saya Gray](https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl) | [QWERTY III](https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY) | 1:30 |
+| 829 | [Can We Be Still](https://open.spotify.com/track/53IL2k0wbwp3da8ZkePiJ9) | [Georgia Harmer](https://open.spotify.com/artist/3I7KBuz60UYfMzBbPcqrU4) | [Eye of the Storm](https://open.spotify.com/album/77VQ2I9lStc8xdvLCra1RE) | 3:54 |
 
-Snapshot ID: `AAAKK8Kf94wKj6usUDZm2stRhPxbltQ/`
+Snapshot ID: `AAAKLpm+lwOlBl9sWTQnkWOhPj0ucoJY`

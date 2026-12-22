@@ -1,12 +1,12 @@
 {
   "description": "This is Singeli. High energy dance music echoing throughout the streets of Tanzania. Cover: Dayoo",
-  "num_followers": 13639,
+  "num_followers": 13668,
   "original_name": "Singeli Sounds",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHSwI/kqmc6+h9UJq+ErKDbPiAkU",
+  "snapshot_id": "AAAAACtW+BAF7kK2aXkusluGocRACdZO",
   "tracks": [
     {
       "added_at": "2026-12-11 14:44:12",
@@ -683,22 +683,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Pita Huku",
-        "url": "https://open.spotify.com/album/5Xhex3yr9HCNsFZ6ctCjPR"
-      },
-      "artists": [
-        {
-          "name": "Dulla Makabila",
-          "url": "https://open.spotify.com/artist/1rVjPBFl9JlzgEO5P0RL8u"
-        }
-      ],
-      "duration_ms": 296727,
-      "name": "Pita Huku",
-      "url": "https://open.spotify.com/track/6MPh88mAFUWCoAMZhNx8JU"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "Tisheti Yangu",
         "url": "https://open.spotify.com/album/6sZB5jceGSqVR78JEoRiBy"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 220807,
       "name": "Tisheti Yangu",
       "url": "https://open.spotify.com/track/1WaC2LufvvoGNDCZ75Ozej"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Pita Huku",
+        "url": "https://open.spotify.com/album/5Xhex3yr9HCNsFZ6ctCjPR"
+      },
+      "artists": [
+        {
+          "name": "Dulla Makabila",
+          "url": "https://open.spotify.com/artist/1rVjPBFl9JlzgEO5P0RL8u"
+        }
+      ],
+      "duration_ms": 296727,
+      "name": "Pita Huku",
+      "url": "https://open.spotify.com/track/6MPh88mAFUWCoAMZhNx8JU"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -771,26 +771,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Tumeuona",
-        "url": "https://open.spotify.com/album/5VlX8ImZMnhGCj5FAKg7Sn"
-      },
-      "artists": [
-        {
-          "name": "Mzee wa Bwax",
-          "url": "https://open.spotify.com/artist/15gV1NHna8kwzsNzmXaRU9"
-        },
-        {
-          "name": "D Voice",
-          "url": "https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm"
-        }
-      ],
-      "duration_ms": 221666,
-      "name": "Tumeuona",
-      "url": "https://open.spotify.com/track/3JK53Y1G5pQiv3Boxyew0Q"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "Kuachana Shingapi (Remix)",
         "url": "https://open.spotify.com/album/2w2aOS4rDsCVtYfYqKHwU1"
       },
@@ -815,6 +795,26 @@
       "duration_ms": 248764,
       "name": "Kuachana Shingapi (Remix)",
       "url": "https://open.spotify.com/track/1KR0tYJgXooNjySfDOtPVH"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Tumeuona",
+        "url": "https://open.spotify.com/album/5VlX8ImZMnhGCj5FAKg7Sn"
+      },
+      "artists": [
+        {
+          "name": "Mzee wa Bwax",
+          "url": "https://open.spotify.com/artist/15gV1NHna8kwzsNzmXaRU9"
+        },
+        {
+          "name": "D Voice",
+          "url": "https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm"
+        }
+      ],
+      "duration_ms": 221666,
+      "name": "Tumeuona",
+      "url": "https://open.spotify.com/track/3JK53Y1G5pQiv3Boxyew0Q"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -875,26 +875,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Shemeji Yako",
-        "url": "https://open.spotify.com/album/6Sxcp9nwJnY6qvC2lJJSNs"
-      },
-      "artists": [
-        {
-          "name": "Mzee wa Bwax",
-          "url": "https://open.spotify.com/artist/15gV1NHna8kwzsNzmXaRU9"
-        },
-        {
-          "name": "Mbosso",
-          "url": "https://open.spotify.com/artist/2aD5NzVGvpZmoMKu07M6Sa"
-        }
-      ],
-      "duration_ms": 256350,
-      "name": "Shemeji Yako",
-      "url": "https://open.spotify.com/track/6h9NKoZ0O1WZlQRhC2euXa"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "Bado Sijasikia",
         "url": "https://open.spotify.com/album/4cFvZCi3FmUhX82PuG6Ewy"
       },
@@ -915,6 +895,26 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
+        "name": "Shemeji Yako",
+        "url": "https://open.spotify.com/album/6Sxcp9nwJnY6qvC2lJJSNs"
+      },
+      "artists": [
+        {
+          "name": "Mzee wa Bwax",
+          "url": "https://open.spotify.com/artist/15gV1NHna8kwzsNzmXaRU9"
+        },
+        {
+          "name": "Mbosso",
+          "url": "https://open.spotify.com/artist/2aD5NzVGvpZmoMKu07M6Sa"
+        }
+      ],
+      "duration_ms": 256350,
+      "name": "Shemeji Yako",
+      "url": "https://open.spotify.com/track/6h9NKoZ0O1WZlQRhC2euXa"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
         "name": "Matunzo",
         "url": "https://open.spotify.com/album/1pYwEft8Z5WFQFofED3Waj"
       },
@@ -927,58 +927,6 @@
       "duration_ms": 183903,
       "name": "Matunzo",
       "url": "https://open.spotify.com/track/4yGA9XnyM67FVaSmVq0ENG"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Dua",
-        "url": "https://open.spotify.com/album/3zr0XmzcH06k2mejKtW2A7"
-      },
-      "artists": [
-        {
-          "name": "Dulla Makabila",
-          "url": "https://open.spotify.com/artist/1rVjPBFl9JlzgEO5P0RL8u"
-        }
-      ],
-      "duration_ms": 282984,
-      "name": "Dua",
-      "url": "https://open.spotify.com/track/5CZXDKVNmd2NGJtrtuhnT1"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "HASSANI",
-        "url": "https://open.spotify.com/album/0gJNgqvpEbrfybrkpQyBhW"
-      },
-      "artists": [
-        {
-          "name": "Meja Kunta",
-          "url": "https://open.spotify.com/artist/3yvoOWoxvT5Pq5OHc2Mjku"
-        }
-      ],
-      "duration_ms": 153740,
-      "name": "HASSANI",
-      "url": "https://open.spotify.com/track/6CQlALBnuYZ91sv1qgefak"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Nampakia Mkongo",
-        "url": "https://open.spotify.com/album/3A347rTOQ2qQBTyXjwrtmX"
-      },
-      "artists": [
-        {
-          "name": "Mzee wa Bwax",
-          "url": "https://open.spotify.com/artist/15gV1NHna8kwzsNzmXaRU9"
-        },
-        {
-          "name": "Elisha",
-          "url": "https://open.spotify.com/artist/0vD3qMkifEYNEcUx85ahdA"
-        }
-      ],
-      "duration_ms": 199847,
-      "name": "Nampakia Mkongo",
-      "url": "https://open.spotify.com/track/4JMUGR4012eENHnulffTeN"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -999,6 +947,58 @@
       "duration_ms": 314493,
       "name": "Penzi Jipya",
       "url": "https://open.spotify.com/track/06n62HV6RIhYiZHkjVvjwc"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "HASSANI",
+        "url": "https://open.spotify.com/album/0gJNgqvpEbrfybrkpQyBhW"
+      },
+      "artists": [
+        {
+          "name": "Meja Kunta",
+          "url": "https://open.spotify.com/artist/3yvoOWoxvT5Pq5OHc2Mjku"
+        }
+      ],
+      "duration_ms": 153740,
+      "name": "HASSANI",
+      "url": "https://open.spotify.com/track/6CQlALBnuYZ91sv1qgefak"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Dua",
+        "url": "https://open.spotify.com/album/3zr0XmzcH06k2mejKtW2A7"
+      },
+      "artists": [
+        {
+          "name": "Dulla Makabila",
+          "url": "https://open.spotify.com/artist/1rVjPBFl9JlzgEO5P0RL8u"
+        }
+      ],
+      "duration_ms": 282984,
+      "name": "Dua",
+      "url": "https://open.spotify.com/track/5CZXDKVNmd2NGJtrtuhnT1"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Nampakia Mkongo",
+        "url": "https://open.spotify.com/album/3A347rTOQ2qQBTyXjwrtmX"
+      },
+      "artists": [
+        {
+          "name": "Mzee wa Bwax",
+          "url": "https://open.spotify.com/artist/15gV1NHna8kwzsNzmXaRU9"
+        },
+        {
+          "name": "Elisha",
+          "url": "https://open.spotify.com/artist/0vD3qMkifEYNEcUx85ahdA"
+        }
+      ],
+      "duration_ms": 199847,
+      "name": "Nampakia Mkongo",
+      "url": "https://open.spotify.com/track/4JMUGR4012eENHnulffTeN"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1039,22 +1039,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Wanijue",
-        "url": "https://open.spotify.com/album/7s4bUuBdyYqiYv2SWZR0MD"
-      },
-      "artists": [
-        {
-          "name": "Micky Singer",
-          "url": "https://open.spotify.com/artist/4g0gCO59QKK7Sdt8M97eUG"
-        }
-      ],
-      "duration_ms": 194366,
-      "name": "Wanijue",
-      "url": "https://open.spotify.com/track/0FWT88DvL90Ld82YF74iRO"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "Twende",
         "url": "https://open.spotify.com/album/24H1AVBF6gLoAljBGn3LgU"
       },
@@ -1087,6 +1071,22 @@
       "duration_ms": 308654,
       "name": "Kamaliza (feat. Sholo Mwamba)",
       "url": "https://open.spotify.com/track/34qqd0XRPpY9BcNbtocCRp"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Wanijue",
+        "url": "https://open.spotify.com/album/7s4bUuBdyYqiYv2SWZR0MD"
+      },
+      "artists": [
+        {
+          "name": "Micky Singer",
+          "url": "https://open.spotify.com/artist/4g0gCO59QKK7Sdt8M97eUG"
+        }
+      ],
+      "duration_ms": 194366,
+      "name": "Wanijue",
+      "url": "https://open.spotify.com/track/0FWT88DvL90Ld82YF74iRO"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1127,26 +1127,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Umekopwa",
-        "url": "https://open.spotify.com/album/2Kp8OjPf5MXnFVwddqNy8X"
-      },
-      "artists": [
-        {
-          "name": "MABANTU",
-          "url": "https://open.spotify.com/artist/41d5wDbsNkjpFaRI7jUHl8"
-        },
-        {
-          "name": "D Voice",
-          "url": "https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm"
-        }
-      ],
-      "duration_ms": 283884,
-      "name": "Umekopwa",
-      "url": "https://open.spotify.com/track/2n7tGYrsfxxMTfdUFpaokG"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "Nalimwaga",
         "url": "https://open.spotify.com/album/4fj0mCIiFzHQxMRqVcrf97"
       },
@@ -1163,42 +1143,6 @@
       "duration_ms": 224906,
       "name": "Nalimwaga",
       "url": "https://open.spotify.com/track/604PZOHyzFTv8ySybcmGox"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Nikizipata",
-        "url": "https://open.spotify.com/album/6zk14RHkGJfDvxWw1rtuy4"
-      },
-      "artists": [
-        {
-          "name": "Dulla Makabila",
-          "url": "https://open.spotify.com/artist/1rVjPBFl9JlzgEO5P0RL8u"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "Nikizipata",
-      "url": "https://open.spotify.com/track/5Q2aW3Deb1Kis2JdodvlCa"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Sina",
-        "url": "https://open.spotify.com/album/4Mbf8XSzcpQCck4Qzu2Awu"
-      },
-      "artists": [
-        {
-          "name": "Malkia Karen",
-          "url": "https://open.spotify.com/artist/7b06gok59Tl7xADRHWKpnr"
-        },
-        {
-          "name": "Meja Kunta",
-          "url": "https://open.spotify.com/artist/3yvoOWoxvT5Pq5OHc2Mjku"
-        }
-      ],
-      "duration_ms": 298358,
-      "name": "Sina",
-      "url": "https://open.spotify.com/track/3nuVeMmA0MqApgbpDDz58n"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1223,6 +1167,62 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
+        "name": "Sina",
+        "url": "https://open.spotify.com/album/4Mbf8XSzcpQCck4Qzu2Awu"
+      },
+      "artists": [
+        {
+          "name": "Malkia Karen",
+          "url": "https://open.spotify.com/artist/7b06gok59Tl7xADRHWKpnr"
+        },
+        {
+          "name": "Meja Kunta",
+          "url": "https://open.spotify.com/artist/3yvoOWoxvT5Pq5OHc2Mjku"
+        }
+      ],
+      "duration_ms": 298358,
+      "name": "Sina",
+      "url": "https://open.spotify.com/track/3nuVeMmA0MqApgbpDDz58n"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Umekopwa",
+        "url": "https://open.spotify.com/album/2Kp8OjPf5MXnFVwddqNy8X"
+      },
+      "artists": [
+        {
+          "name": "MABANTU",
+          "url": "https://open.spotify.com/artist/41d5wDbsNkjpFaRI7jUHl8"
+        },
+        {
+          "name": "D Voice",
+          "url": "https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm"
+        }
+      ],
+      "duration_ms": 283884,
+      "name": "Umekopwa",
+      "url": "https://open.spotify.com/track/2n7tGYrsfxxMTfdUFpaokG"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Nikizipata",
+        "url": "https://open.spotify.com/album/6zk14RHkGJfDvxWw1rtuy4"
+      },
+      "artists": [
+        {
+          "name": "Dulla Makabila",
+          "url": "https://open.spotify.com/artist/1rVjPBFl9JlzgEO5P0RL8u"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "Nikizipata",
+      "url": "https://open.spotify.com/track/5Q2aW3Deb1Kis2JdodvlCa"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
         "name": "Singeli Icon",
         "url": "https://open.spotify.com/album/0Wp4zaVQ2ldZ37HIJRK7jX"
       },
@@ -1235,6 +1235,22 @@
       "duration_ms": 177386,
       "name": "Ilikua Kidogo",
       "url": "https://open.spotify.com/track/0Pf5sXX0CAZfKtFd69S9a5"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Kidebe",
+        "url": "https://open.spotify.com/album/00BTUj6BAwItvzUw2kkdlh"
+      },
+      "artists": [
+        {
+          "name": "Dogo Janja",
+          "url": "https://open.spotify.com/artist/4Pd6QUnR8VFVlv6adtfQNS"
+        }
+      ],
+      "duration_ms": 219408,
+      "name": "Kidebe",
+      "url": "https://open.spotify.com/track/1CdAMU6k42a5ZpcsnK46a7"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1275,22 +1291,6 @@
       "duration_ms": 147204,
       "name": "Singeli Funk",
       "url": "https://open.spotify.com/track/2haTkqqkP8dtKRXsRQ8Rk4"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Kidebe",
-        "url": "https://open.spotify.com/album/00BTUj6BAwItvzUw2kkdlh"
-      },
-      "artists": [
-        {
-          "name": "Dogo Janja",
-          "url": "https://open.spotify.com/artist/4Pd6QUnR8VFVlv6adtfQNS"
-        }
-      ],
-      "duration_ms": 219408,
-      "name": "Kidebe",
-      "url": "https://open.spotify.com/track/1CdAMU6k42a5ZpcsnK46a7"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1355,6 +1355,22 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
+        "name": "Sina Stress",
+        "url": "https://open.spotify.com/album/1DyB7VAnucHcgmI7NW0m1L"
+      },
+      "artists": [
+        {
+          "name": "Tamimu",
+          "url": "https://open.spotify.com/artist/1tjcmVIRIiOUmnE9Yu4L1k"
+        }
+      ],
+      "duration_ms": 229920,
+      "name": "Sina Stress",
+      "url": "https://open.spotify.com/track/0jpdYcuUxhEi0psxc8db3W"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
         "name": "BELIEVE",
         "url": "https://open.spotify.com/album/0XampDY52VBFjRFWxuJOOB"
       },
@@ -1367,26 +1383,6 @@
       "duration_ms": 101009,
       "name": "BELIEVE",
       "url": "https://open.spotify.com/track/1uUsDhq9xqnpH97Hb6BmAi"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
-        "name": "Jiangalie",
-        "url": "https://open.spotify.com/album/13ANj5VXI99symiSXYggqI"
-      },
-      "artists": [
-        {
-          "name": "Nay Wa Mitego",
-          "url": "https://open.spotify.com/artist/3P97oGJM0vr8VZEz1HX1aq"
-        },
-        {
-          "name": "D Voice",
-          "url": "https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm"
-        }
-      ],
-      "duration_ms": 229944,
-      "name": "Jiangalie",
-      "url": "https://open.spotify.com/track/70MUSJin8YD1Yt3MY6lh6Q"
     },
     {
       "added_at": "2026-12-11 14:44:12",
@@ -1419,22 +1415,6 @@
     {
       "added_at": "2026-12-11 14:44:12",
       "album": {
-        "name": "Sina Stress",
-        "url": "https://open.spotify.com/album/1DyB7VAnucHcgmI7NW0m1L"
-      },
-      "artists": [
-        {
-          "name": "Tamimu",
-          "url": "https://open.spotify.com/artist/1tjcmVIRIiOUmnE9Yu4L1k"
-        }
-      ],
-      "duration_ms": 229920,
-      "name": "Sina Stress",
-      "url": "https://open.spotify.com/track/0jpdYcuUxhEi0psxc8db3W"
-    },
-    {
-      "added_at": "2026-12-11 14:44:12",
-      "album": {
         "name": "Chura",
         "url": "https://open.spotify.com/album/42IUnXUa8lue5w3cMQn4Zm"
       },
@@ -1447,6 +1427,26 @@
       "duration_ms": 272933,
       "name": "Chura",
       "url": "https://open.spotify.com/track/5NsYl2TsHcS8C68i9hiO7g"
+    },
+    {
+      "added_at": "2026-12-11 14:44:12",
+      "album": {
+        "name": "Jiangalie",
+        "url": "https://open.spotify.com/album/13ANj5VXI99symiSXYggqI"
+      },
+      "artists": [
+        {
+          "name": "Nay Wa Mitego",
+          "url": "https://open.spotify.com/artist/3P97oGJM0vr8VZEz1HX1aq"
+        },
+        {
+          "name": "D Voice",
+          "url": "https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm"
+        }
+      ],
+      "duration_ms": 229944,
+      "name": "Jiangalie",
+      "url": "https://open.spotify.com/track/70MUSJin8YD1Yt3MY6lh6Q"
     },
     {
       "added_at": "2026-12-11 14:44:12",

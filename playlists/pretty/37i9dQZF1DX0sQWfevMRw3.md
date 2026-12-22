@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0sQWfevMRw3.md) - [plain]
 
 > 🇳🇴🤝🇸🇪
 
-[Spotify](https://open.spotify.com/user/spotify) - 490,562 likes - 144 songs - 5 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 490,524 likes - 144 songs - 5 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -153,4 +153,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0sQWfevMRw3.md) - [plain]
 | 143 | [Ängel](https://open.spotify.com/track/5J0hCDqpB5I9VHeJA0QvVZ) | [Prilla Generalen](https://open.spotify.com/artist/6tTI20dSq7pg481D7Mkcak) | [Ängel](https://open.spotify.com/album/1XzZWlJliZ1EICOfatbc4w) | 2:29 |
 | 144 | [Sluta.](https://open.spotify.com/track/7dFdNSV05JBZu71mEDAdnx) | [Ringnes\-Ronny](https://open.spotify.com/artist/4TNb6OInXahdseLnzAY1eL) | [Sluta.](https://open.spotify.com/album/4oT81ZodJJHe60BECu9o0P) | 2:30 |
 
-Snapshot ID: `AAAAAF3WJACKxcKfM73DgsemX40Aor4q`
+Snapshot ID: `AAAAAAF5ZrsxDYqeRYnpeF0TTrzrY1Ao`

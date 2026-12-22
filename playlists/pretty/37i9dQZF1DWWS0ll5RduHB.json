@@ -1,12 +1,12 @@
 {
   "description": "\u97f3\u697d\u3092\u30dd\u30b1\u30c3\u30c8\u306b\u8a70\u3081\u3066\u6563\u6b69\u306b\u51fa\u304b\u3051\u3088\u3046\u3002\u304d\u3063\u3068\u65b0\u3057\u3044\u666f\u8272\u304c\u898b\u3048\u3066\u304f\u308b\u306f\u305a\u3002",
-  "num_followers": 51295,
+  "num_followers": 51299,
   "original_name": "Happy Stroll - \u97f3\u697d\u3068\u6563\u6b69 - ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPtcHgegQ51DP1Y4veE/8EriEDXr",
+  "snapshot_id": "AAAAADeHUF5IWhRdulATSKdxO1YJ12Ho",
   "tracks": [
     {
       "added_at": "2026-06-25 15:19:37",
@@ -227,22 +227,6 @@
     {
       "added_at": "2026-12-11 03:20:54",
       "album": {
-        "name": "East Houston Tapes",
-        "url": "https://open.spotify.com/album/0mDy6JlxU2s7hImnrXtnj0"
-      },
-      "artists": [
-        {
-          "name": "Mark Ambor",
-          "url": "https://open.spotify.com/artist/11p2E654TTU8e0nZWBR4AL"
-        }
-      ],
-      "duration_ms": 150109,
-      "name": "Everyone's Invited",
-      "url": "https://open.spotify.com/track/2haRBhKu8xM9fpV9CboS0w"
-    },
-    {
-      "added_at": "2026-12-11 03:20:54",
-      "album": {
         "name": "Intentions",
         "url": "https://open.spotify.com/album/6wun2ov3Z9XcB7m5QTvtQC"
       },
@@ -255,6 +239,22 @@
       "duration_ms": 216922,
       "name": "Intentions",
       "url": "https://open.spotify.com/track/1xRYcOjkWUT0p9juSMqjcG"
+    },
+    {
+      "added_at": "2026-12-11 03:20:54",
+      "album": {
+        "name": "East Houston Tapes",
+        "url": "https://open.spotify.com/album/0mDy6JlxU2s7hImnrXtnj0"
+      },
+      "artists": [
+        {
+          "name": "Mark Ambor",
+          "url": "https://open.spotify.com/artist/11p2E654TTU8e0nZWBR4AL"
+        }
+      ],
+      "duration_ms": 150109,
+      "name": "Everyone's Invited",
+      "url": "https://open.spotify.com/track/2haRBhKu8xM9fpV9CboS0w"
     },
     {
       "added_at": "2026-04-17 03:49:21",
@@ -469,22 +469,6 @@
       "url": "https://open.spotify.com/track/3bblDd2pNGaTSWGOT6lf3y"
     },
     {
-      "added_at": "2026-10-20 15:00:08",
-      "album": {
-        "name": "Kismet",
-        "url": "https://open.spotify.com/album/1GeE95CLSgFa5r3I5a7Q50"
-      },
-      "artists": [
-        {
-          "name": "Matilda Mann",
-          "url": "https://open.spotify.com/artist/76oY04bOzECod3aGVTDtzu"
-        }
-      ],
-      "duration_ms": 206333,
-      "name": "Chain Reaction",
-      "url": "https://open.spotify.com/track/02kiA7m6xx7F7KC1ukLpTq"
-    },
-    {
       "added_at": "2026-12-11 03:20:54",
       "album": {
         "name": "South On 35",
@@ -503,6 +487,22 @@
       "duration_ms": 219123,
       "name": "South On 35",
       "url": "https://open.spotify.com/track/6is9aaGhntwg9dJFADbojE"
+    },
+    {
+      "added_at": "2026-10-20 15:00:08",
+      "album": {
+        "name": "Kismet",
+        "url": "https://open.spotify.com/album/1GeE95CLSgFa5r3I5a7Q50"
+      },
+      "artists": [
+        {
+          "name": "Matilda Mann",
+          "url": "https://open.spotify.com/artist/76oY04bOzECod3aGVTDtzu"
+        }
+      ],
+      "duration_ms": 206333,
+      "name": "Chain Reaction",
+      "url": "https://open.spotify.com/track/02kiA7m6xx7F7KC1ukLpTq"
     },
     {
       "added_at": "2026-04-17 03:49:21",
@@ -575,6 +575,22 @@
     {
       "added_at": "2026-10-20 15:00:08",
       "album": {
+        "name": "Pursuit of Anything",
+        "url": "https://open.spotify.com/album/0NLI9IZhkXdAd39HJeo76c"
+      },
+      "artists": [
+        {
+          "name": "Vacations",
+          "url": "https://open.spotify.com/artist/0U7iI0Dk4Ojvi17nZboNO4"
+        }
+      ],
+      "duration_ms": 264000,
+      "name": "Lucky, Forever",
+      "url": "https://open.spotify.com/track/79zGDuB16RwJPPI5Vegmqa"
+    },
+    {
+      "added_at": "2026-10-20 15:00:08",
+      "album": {
         "name": "Grandma Song",
         "url": "https://open.spotify.com/album/48eCxWORHd5e5rKLtU5b7I"
       },
@@ -603,22 +619,6 @@
       "duration_ms": 255264,
       "name": "Everybody",
       "url": "https://open.spotify.com/track/1j50eB9Nbhyl1dvnuFPNj2"
-    },
-    {
-      "added_at": "2026-10-20 15:00:08",
-      "album": {
-        "name": "Pursuit of Anything",
-        "url": "https://open.spotify.com/album/0NLI9IZhkXdAd39HJeo76c"
-      },
-      "artists": [
-        {
-          "name": "Vacations",
-          "url": "https://open.spotify.com/artist/0U7iI0Dk4Ojvi17nZboNO4"
-        }
-      ],
-      "duration_ms": 264000,
-      "name": "Lucky, Forever",
-      "url": "https://open.spotify.com/track/79zGDuB16RwJPPI5Vegmqa"
     },
     {
       "added_at": "2026-11-06 09:34:56",
@@ -655,22 +655,6 @@
     {
       "added_at": "2026-10-20 15:00:08",
       "album": {
-        "name": "Songs From The Wedding Cake",
-        "url": "https://open.spotify.com/album/50t0TEz7Owjimd7bakSpkg"
-      },
-      "artists": [
-        {
-          "name": "Blossoms",
-          "url": "https://open.spotify.com/artist/22RISwgVJyZu9lpqAcv1F5"
-        }
-      ],
-      "duration_ms": 245720,
-      "name": "The Kardashians",
-      "url": "https://open.spotify.com/track/7JlbrqQVlHh8rnaTlAzy9j"
-    },
-    {
-      "added_at": "2026-10-20 15:00:08",
-      "album": {
         "name": "close to you",
         "url": "https://open.spotify.com/album/11tfftWLFm6rPm63YlgfrD"
       },
@@ -687,6 +671,22 @@
       "duration_ms": 211961,
       "name": "close to you",
       "url": "https://open.spotify.com/track/62EGzcAgn5m00LbligcAMY"
+    },
+    {
+      "added_at": "2026-10-20 15:00:08",
+      "album": {
+        "name": "Songs From The Wedding Cake",
+        "url": "https://open.spotify.com/album/50t0TEz7Owjimd7bakSpkg"
+      },
+      "artists": [
+        {
+          "name": "Blossoms",
+          "url": "https://open.spotify.com/artist/22RISwgVJyZu9lpqAcv1F5"
+        }
+      ],
+      "duration_ms": 245720,
+      "name": "The Kardashians",
+      "url": "https://open.spotify.com/track/7JlbrqQVlHh8rnaTlAzy9j"
     },
     {
       "added_at": "2026-11-06 09:34:56",
@@ -1009,22 +1009,6 @@
       "url": "https://open.spotify.com/track/3MgmGCYPqMIh8RVhlHmYRf"
     },
     {
-      "added_at": "2026-12-11 03:20:54",
-      "album": {
-        "name": "QWERTY III",
-        "url": "https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY"
-      },
-      "artists": [
-        {
-          "name": "Saya Gray",
-          "url": "https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl"
-        }
-      ],
-      "duration_ms": 159618,
-      "name": "FERAL CHILD ;-0",
-      "url": "https://open.spotify.com/track/3piymdCmCYONn6VT8mOjlW"
-    },
-    {
       "added_at": "2026-10-20 15:00:08",
       "album": {
         "name": "Feel Forever",
@@ -1041,20 +1025,20 @@
       "url": "https://open.spotify.com/track/3OopdCgZYh1N0idjbXs18b"
     },
     {
-      "added_at": "2026-11-06 09:34:56",
+      "added_at": "2026-12-11 03:20:54",
       "album": {
-        "name": "When the Night Feels My Song",
-        "url": "https://open.spotify.com/album/4mDdGsHvEBu0rQKsJo5VA1"
+        "name": "QWERTY III",
+        "url": "https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY"
       },
       "artists": [
         {
-          "name": "Luminati Suns",
-          "url": "https://open.spotify.com/artist/3L3LFvtOjqaNkOvZDIFnW0"
+          "name": "Saya Gray",
+          "url": "https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl"
         }
       ],
-      "duration_ms": 150943,
-      "name": "When the Night Feels My Song",
-      "url": "https://open.spotify.com/track/2QAfvEXiEihVL1VGt2NrRS"
+      "duration_ms": 159618,
+      "name": "FERAL CHILD ;-0",
+      "url": "https://open.spotify.com/track/3piymdCmCYONn6VT8mOjlW"
     },
     {
       "added_at": "2026-12-11 03:20:54",
@@ -1071,6 +1055,22 @@
       "duration_ms": 236388,
       "name": "OIKAZE",
       "url": "https://open.spotify.com/track/6P7R9CmduvF8Wl0Vn5vrkP"
+    },
+    {
+      "added_at": "2026-11-06 09:34:56",
+      "album": {
+        "name": "When the Night Feels My Song",
+        "url": "https://open.spotify.com/album/4mDdGsHvEBu0rQKsJo5VA1"
+      },
+      "artists": [
+        {
+          "name": "Luminati Suns",
+          "url": "https://open.spotify.com/artist/3L3LFvtOjqaNkOvZDIFnW0"
+        }
+      ],
+      "duration_ms": 150943,
+      "name": "When the Night Feels My Song",
+      "url": "https://open.spotify.com/track/2QAfvEXiEihVL1VGt2NrRS"
     },
     {
       "added_at": "2026-12-11 03:20:54",

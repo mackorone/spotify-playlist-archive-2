@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 
 > 洋楽を中心に今週の新曲をチェック。Stray Kids, The Chainsmokers,  Mega Shinnosuke and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 177,004 likes - 63 songs - 3 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 177,006 likes - 63 songs - 3 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 | 18 | [DAYBREAK](https://open.spotify.com/track/62nN5Zw6mUl12I0t4ZKcWG) | [Baby DONT Cry](https://open.spotify.com/artist/0dXoF2Q2WnVrhRT26SJNvs) | [DAYBREAK](https://open.spotify.com/album/5WktL7jR1bJmwMQDoQT9CX) | 2:07 |
 | 19 | [Kawaii or Die \(feat\. 7\)](https://open.spotify.com/track/2SkwLxcOcLZpIy6FvzDW64) | [IFE](https://open.spotify.com/artist/5kOyuyCpavgMRLO2XIDSS5), [7](https://open.spotify.com/artist/2ZC0XLLz6C3oWZUTUdRIwn) | [Kawaii or Die \(feat\. 7\)](https://open.spotify.com/album/0NUlyoHG6S1NtXB6q7sGF6) | 3:02 |
 | 20 | [ファー \(feat\. Reichi\)](https://open.spotify.com/track/0yOM1qI214yI23wlKQMn0o) | [Filix王](https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC), [Reichi](https://open.spotify.com/artist/5BQWK2wChHTnJKqmgR9D3D) | [大雪](https://open.spotify.com/album/1EblRHiFWn9VUO3AXmCOxs) | 2:18 |
-| 21 | [かなりラブい \- VEZEL Remix](https://open.spotify.com/track/6T6msuwKIbClE77VGGNJTP) | [oops cool](https://open.spotify.com/artist/5epXDj2q72gFFwYCejPVPE), [Taro Ishida](https://open.spotify.com/artist/1nvWvHHNSq13HJqwgsrnUZ) | [かなりラブい \(VEZEL Remix\)](https://open.spotify.com/album/6YX9r3wqWVgB4Zv8Gv5UZb) | 3:22 |
+| 21 | [かなりラブい \- VEZEL Remix](https://open.spotify.com/track/6T6msuwKIbClE77VGGNJTP) | [oops cool](https://open.spotify.com/artist/5epXDj2q72gFFwYCejPVPE) | [かなりラブい \(VEZEL Remix\)](https://open.spotify.com/album/6YX9r3wqWVgB4Zv8Gv5UZb) | 3:22 |
 | 22 | [Eat \(feat\. valknee\)](https://open.spotify.com/track/5BNkwtGOGR6NCLPvVZ7Mp9) | [CHAMELEON LIME WHOOPIEPIE](https://open.spotify.com/artist/1uP5mPkWII7Tcxp7xtqPmj), [valknee](https://open.spotify.com/artist/5XOjyFVFORvz5wwievXJNn) | [Eat \(feat\. valknee\)](https://open.spotify.com/album/5XqYOieHuil5uSSBS2XOgl) | 4:38 |
 | 23 | [XOXO](https://open.spotify.com/track/3wPCnAgIyrks8PgsSPCSnS) | [DEAN](https://open.spotify.com/artist/3eCd0TZrBPm2n9cDG6yWfF), [Tabber](https://open.spotify.com/artist/4CYjITN8Au3K5CWFeex7fU), [Rad Museum](https://open.spotify.com/artist/6UdKtISMXYKSR8jcgtFePo) | [2:22](https://open.spotify.com/album/2EwmSywCxM6yrxRXkdqrOX) | 4:04 |
 | 24 | [Showstoppa](https://open.spotify.com/track/7ucXMGK1diTOEZgxTLA7s5) | [Peach Tree Rascals](https://open.spotify.com/artist/0imE3buPhAowREqCrr4CYe) | [Showstoppa](https://open.spotify.com/album/6gYE7QZVYNUNCvEUcouWrB) | 2:34 |
@@ -72,4 +72,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 | 62 | [不無非](https://open.spotify.com/track/1GpPvnWbKUWAGxrNaJ3kDs) | [Faye Wong](https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp) | [是名王菲](https://open.spotify.com/album/6Kn6EW0c75Og1hkaN86Mxy) | 4:01 |
 | 63 | [Eiderdown](https://open.spotify.com/track/4PE4bBUTYLDizatOzAO3qa) | [Gary Burton](https://open.spotify.com/artist/4iovNkf44dsELmo3E7XSKX), [Makoto Ozone](https://open.spotify.com/artist/7Gv9weyLTeDrDjABqHnged) | [Eiderdown](https://open.spotify.com/album/1D0knm5K5h4eEAYO9Obrq6) | 6:34 |
 
-Snapshot ID: `AAAAAMmRI6sS/2rnW4UkGO1AIdWxyGpS`
+Snapshot ID: `AAAAAByfO1p/y5dkGomVL9Y+Mf0YI/r7`

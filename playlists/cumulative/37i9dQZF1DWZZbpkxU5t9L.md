@@ -4,7 +4,7 @@
 
 > いま話題のバイラルヒット曲をまとめてチェック。Cover: JYT
 
-5,832 songs - 14 day 7 hr 23 min
+5,833 songs - 14 day 7 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -795,7 +795,7 @@
 | [Delusion:All](https://open.spotify.com/track/61f3iPQRIe0I6CSj7qJdi3) | [ONE OK ROCK](https://open.spotify.com/artist/7k73EtZwoPs516ZxE72KsO) | [Delusion:All](https://open.spotify.com/album/5z4TVXmLIziKpgUEbtHr61) | 3:04 | 2024-07-12 | 2024-11-16 |
 | [DELUSIONAL](https://open.spotify.com/track/1eGgMQyOubLxfZjbROuAR4) | [Kesha](https://open.spotify.com/artist/6LqNN22kT3074XbTVUrhzX) | [DELUSIONAL](https://open.spotify.com/album/75eL9BXjGoyQGFZQ8gWeZe) | 3:15 | 2024-11-29 | 2024-12-07 |
 | [Demon](https://open.spotify.com/track/0zZ7wK7JjXXLKd38i2M0zh) | [Kaneee](https://open.spotify.com/artist/0W87Hy5tKKzDfphqAfbf09), [ZOT on the WAVE](https://open.spotify.com/artist/0qMwn0A1NkYRIo8jyOMygH) | [Demon](https://open.spotify.com/album/4m0qYtUPfTAPtCitvg1Bz1) | 2:54 | 2023-11-03 | 2023-11-11 |
-| [DEMON'S SHOT](https://open.spotify.com/track/6NDdZaUIXJfto2riSCDQcQ) | [Aiobahn +81](https://open.spotify.com/artist/3Uyka21MjsQuDzxoOFgizr), [DEMONDICE](https://open.spotify.com/artist/4IUqCINWiy7WQ6LrkhBmdt) | [DEMON'S SHOT](https://open.spotify.com/album/2wdIBhWASWShjvCm9uzili) | 4:15 | 2026-10-02 |  |
+| [DEMON'S SHOT](https://open.spotify.com/track/6NDdZaUIXJfto2riSCDQcQ) | [Aiobahn +81](https://open.spotify.com/artist/3Uyka21MjsQuDzxoOFgizr), [DEMONDICE](https://open.spotify.com/artist/4IUqCINWiy7WQ6LrkhBmdt) | [DEMON'S SHOT](https://open.spotify.com/album/2wdIBhWASWShjvCm9uzili) | 4:15 | 2026-10-02 | 2026-12-22 |
 | [Demons](https://open.spotify.com/track/1xemKSmCnH59ze3KX5wwgH) | [Doja Cat](https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5) | [Demons](https://open.spotify.com/album/7iduRgQGVmm0Thy4v734Py) | 3:15 | 2023-09-01 | 2023-09-16 |
 | [Demons](https://open.spotify.com/track/30oEeJE3bxNMODjscH9Scl) | [ENHYPEN](https://open.spotify.com/artist/5t5FqBwTcgKTaWmfEbwQY9) | [Demons \[The Seasons: Cantabile of Park Bo Gum\]](https://open.spotify.com/album/5azuOkskQCiqXx7SYiHsMa) | 2:56 | 2025-06-20 | 2025-06-28 |
 | [DENIAL IS A RIVER](https://open.spotify.com/track/1eTaznNW4Xxtx9za2SMTXB) | [Doechii](https://open.spotify.com/artist/4E2rKHVDssGJm2SCDOMMJB) | [Alligator Bites Never Heal](https://open.spotify.com/album/60UzB8mOCMpc7xkuJE6Bwc) | 2:39 | 2025-01-17 | 2025-01-25 |
@@ -3665,6 +3665,7 @@
 | [VEIL](https://open.spotify.com/track/64WBKjgS8Cr9SZDM4E1XOV) | [初星学園](https://open.spotify.com/artist/4C9binD0PqNg8nLD93FQpr), [GUCCHO](https://open.spotify.com/artist/70I9k695tmTJUJY33RJX6P), [Dubscribe](https://open.spotify.com/artist/2jQWqQ0Z06KiQnysJHn5Mq), [秦谷美鈴](https://open.spotify.com/artist/5LstC2QpqVuvrJZn2obzlx) | [VEIL](https://open.spotify.com/album/5PwaNzTaYRxAzc2OzVlwjt) | 3:37 | 2026-05-08 | 2026-06-13 |
 | [Venus](https://open.spotify.com/track/5A6AfI5wfTAY7xnxu1PSUq) | [JO1](https://open.spotify.com/artist/2koP6FEfIEVk4l2Fe6jFhu) | [EQUINOX \(Special Edition\)](https://open.spotify.com/album/5a3C5LKYVvfZGNxfNuT5Qa) | 3:18 | 2023-09-29 | 2023-10-14 |
 | [Venus](https://open.spotify.com/track/75Gf5iCg80EQyCVlYHfomy) | [JO1](https://open.spotify.com/artist/2koP6FEfIEVk4l2Fe6jFhu) | [Venus](https://open.spotify.com/album/4uioHJRgMZ7HNyoG26nCbr) | 3:18 | 2023-09-22 | 2023-09-30 |
+| [Venus \-RAPSTAR 2026\-](https://open.spotify.com/track/1xtYsjjdDG3NiyOdZZEff3) | [MADEINBEN10](https://open.spotify.com/artist/0k1GMH23HmiT7ffgRs8kkX) | [RAPSTAR 2026 RAPSTAR CAMP](https://open.spotify.com/album/6uG9VZCGbHpO6n1GVcHs5f) | 1:48 | 2026-12-22 |  |
 | [Venus Flytrap feat\. Chiaki Sato](https://open.spotify.com/track/1YXrGKtu8iNnBl1tL6EvdH) | [haruno](https://open.spotify.com/artist/0e38gC4yKt5f26icSfhP5u), [CHIAKI SATO](https://open.spotify.com/artist/7fD1pCIsnPsUt6mHizHGnt) | [Venus Flytrap feat\. Chiaki Sato](https://open.spotify.com/album/0RjeR3PLe9fCu7G3bQh96v) | 3:45 | 2023-02-17 | 2023-03-04 |
 | [Veranda feat\. Kanano Senritsu](https://open.spotify.com/track/4eQy3KR6AwncK3adZNJVV3) | [yangskinny](https://open.spotify.com/artist/3VVMRDGpbQR2SK9nHX3DW5), [戦慄かなの](https://open.spotify.com/artist/54gCiGV7c68le0eU5pIRup) | [Veranda feat\. Kanano Senritsu](https://open.spotify.com/album/34sAFOo66Y8VNbSDVBr8U8) | 3:28 | 2024-02-23 | 2024-04-06 |
 | [Vermillion](https://open.spotify.com/track/1Q2dGkVlUJE0xkEXOKpnb3) | [sumika](https://open.spotify.com/artist/0ySFZq3Wd0SQUyJUzmJAeb) | [Vermillion](https://open.spotify.com/album/1CF73F9aHSHGO47ZYqypVu) | 3:33 | 2025-02-21 | 2025-03-01 |

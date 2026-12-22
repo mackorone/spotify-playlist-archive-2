@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALTyGt+A07uMBv4khtVuGMOgFb2/",
+  "snapshot_id": "AAAAAHi4BBrwaTVEYMoc4VXWEhUedqHQ",
   "tracks": [
     {
       "added_at": "2026-12-11 11:53:30",
@@ -619,6 +619,26 @@
     {
       "added_at": "2026-12-11 11:53:30",
       "album": {
+        "name": "12000 lune",
+        "url": "https://open.spotify.com/album/6FAodIEfgmPYI0sL3KEWHQ"
+      },
+      "artists": [
+        {
+          "name": "Gianfranco Reverberi",
+          "url": "https://open.spotify.com/artist/0LDkZ7eiExUAygRAbJEzdq"
+        },
+        {
+          "name": "Lucio Dalla",
+          "url": "https://open.spotify.com/artist/25MkkfEousyfp2eyh38FUl"
+        }
+      ],
+      "duration_ms": 141226,
+      "name": "Pafff.. bum!",
+      "url": "https://open.spotify.com/track/3rIyt8qnPDXR8GRaWeiVtX"
+    },
+    {
+      "added_at": "2026-12-11 11:53:30",
+      "album": {
         "name": "Fotografie",
         "url": "https://open.spotify.com/album/0VUxmTTE6ka4B6iw56kufZ"
       },
@@ -647,26 +667,6 @@
       "duration_ms": 229523,
       "name": "Innamoratissimo",
       "url": "https://open.spotify.com/track/6zFbHceSJ23viD2FKoXS06"
-    },
-    {
-      "added_at": "2026-12-11 11:53:30",
-      "album": {
-        "name": "12000 lune",
-        "url": "https://open.spotify.com/album/6FAodIEfgmPYI0sL3KEWHQ"
-      },
-      "artists": [
-        {
-          "name": "Gianfranco Reverberi",
-          "url": "https://open.spotify.com/artist/0LDkZ7eiExUAygRAbJEzdq"
-        },
-        {
-          "name": "Lucio Dalla",
-          "url": "https://open.spotify.com/artist/25MkkfEousyfp2eyh38FUl"
-        }
-      ],
-      "duration_ms": 141226,
-      "name": "Pafff.. bum!",
-      "url": "https://open.spotify.com/track/3rIyt8qnPDXR8GRaWeiVtX"
     },
     {
       "added_at": "2026-12-11 11:53:30",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4xMHov.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 63,407 likes - 50 songs - 5 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 63,406 likes - 50 songs - 5 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,17 +46,17 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4xMHov.md) - [plain]
 | 36 | [Não Temerei Jamais \- Ao Vivo](https://open.spotify.com/track/6Sdrwq8zngkVO1ChdJeZhu) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk), [Marcela Tais](https://open.spotify.com/artist/5gkNoT08CuWtH3NOwrdvrt) | [Abre os Selos \(Ao Vivo\)](https://open.spotify.com/album/07v04MgOyAk8ydF6OlKF4q) | 5:52 |
 | 37 | [Alvo Mais Que a Neve](https://open.spotify.com/track/0715W8VVrXKZ0AEGvh0NV0) | [David Quinlan](https://open.spotify.com/artist/71FkOGkNoEpRQAAmV9CP73), [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Alvo Mais Que a Neve](https://open.spotify.com/album/2rjke7YMI8dwuldfIgrvAz) | 5:49 |
 | 38 | [Dependo de Ti \(feat\. Nívea Soares\)](https://open.spotify.com/track/7bqeh0EIv7fDvYu4zMhBBI) | [Paulo Cesar Baruk](https://open.spotify.com/artist/0GQKmEguhkY8DCzH4NdJvD), [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Entre](https://open.spotify.com/album/6gWnEyxGbCL9WuTyyyCWDh) | 4:39 |
-| 39 | [Meu Maior Amor \- Ao Vivo](https://open.spotify.com/track/447U3YczGxze6rB1tAcARb) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Glória E Honra \(Ao Vivo\)](https://open.spotify.com/album/3eFvsvNCI4tgilQJs1uIHl) | 4:51 |
+| 39 | [Em Tua Presença \- Ao Vivo](https://open.spotify.com/track/5dVJKhH37X59z49GwroBA1) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Glória E Honra \(Ao Vivo\)](https://open.spotify.com/album/3eFvsvNCI4tgilQJs1uIHl) | 13:10 |
 | 40 | [Medley Coração Igual ao Teu \- Ao Vivo](https://open.spotify.com/track/2PjEd6B3RbNNNAfmtVmbAr) | [Diante do Trono](https://open.spotify.com/artist/4AeWCU2yUgVFbqKmOezL75), [Ana Paula Valadão](https://open.spotify.com/artist/28rjo4eRvpmLW0EsCIy6FW), [André Valadão](https://open.spotify.com/artist/7FKlLr5X7LGFMIR7UfDfDq), [Helena Tannure](https://open.spotify.com/artist/39KjnIg0klnFqQwuYenYnn), [Mariana Valadão](https://open.spotify.com/artist/4ABs1DvG7IqLjBpYvOQedm), [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Memórias do Coração \- Vol\. 2 \(Ao Vivo\)](https://open.spotify.com/album/66g2KoRXmiPxTUBEcoUi5d) | 7:17 |
 | 41 | [Tu És Bom \- Ao Vivo](https://open.spotify.com/track/3jD3glgtQJZhaZxXuDieIA) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Vem \(Ao Vivo\)](https://open.spotify.com/album/6n2hi8eE4YQ9fs9vkZm5Io) | 8:59 |
 | 42 | [O Leão E A Igreja \(feat\. Nívea Soares\) \- Ao Vivo](https://open.spotify.com/track/1WGYEaDlxW9BTSFVCi664Z) | [Preto no Branco](https://open.spotify.com/artist/0JC6R3kbXUHe5QrxqzFwom), [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Preto no Branco 3 \(Ao Vivo\)](https://open.spotify.com/album/4HJ3j7O253RnPyu43mIicT) | 4:27 |
-| 43 | [Em Tua Presença \- Ao Vivo](https://open.spotify.com/track/5dVJKhH37X59z49GwroBA1) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Glória E Honra \(Ao Vivo\)](https://open.spotify.com/album/3eFvsvNCI4tgilQJs1uIHl) | 13:10 |
+| 43 | [Meu Maior Amor \- Ao Vivo](https://open.spotify.com/track/447U3YczGxze6rB1tAcARb) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Glória E Honra \(Ao Vivo\)](https://open.spotify.com/album/3eFvsvNCI4tgilQJs1uIHl) | 4:51 |
 | 44 | [Os Que Esperam \- Ao Vivo](https://open.spotify.com/track/6C3XExGcdUuQSV7wf2L8Fp) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Reino de Justiça \(Ao Vivo\)](https://open.spotify.com/album/01lDWwLeB7DIPzikVrVo3L) | 4:25 |
 | 45 | [Não Mais Escravos](https://open.spotify.com/track/1NcLt9cbRZucEn7SIsiM5w) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Não Mais Escravos](https://open.spotify.com/album/4v2n3HajSC7pzqKRs9UW5F) | 6:47 |
 | 46 | [Nossas Mãos Te Exaltarão](https://open.spotify.com/track/3hSSQgao46g2QfGpIZutkU) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Nossas Mãos Te Exaltarão](https://open.spotify.com/album/1kkvUahrxuRBRu7MshHShM) | 8:09 |
-| 47 | [Acende o Fogo / Eu Me Prostro \- Ao Vivo](https://open.spotify.com/track/6nEYSqKKS2TpQtjR6ZGwMK) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Acende o Fogo / Eu Me Prostro \(Ao Vivo\)](https://open.spotify.com/album/6eas3ZN0grIi7CZG1PcCpC) | 8:28 |
-| 48 | [Ousado Amor](https://open.spotify.com/track/0J3kUqeJ8rhQL5bYEOnsHQ) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Ousado Amor](https://open.spotify.com/album/1QIa4JiZIn84v5TNYPp5bJ) | 13:46 |
+| 47 | [Ousado Amor](https://open.spotify.com/track/0J3kUqeJ8rhQL5bYEOnsHQ) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Ousado Amor](https://open.spotify.com/album/1QIa4JiZIn84v5TNYPp5bJ) | 13:46 |
+| 48 | [Acende o Fogo / Eu Me Prostro \- Ao Vivo](https://open.spotify.com/track/6nEYSqKKS2TpQtjR6ZGwMK) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Acende o Fogo / Eu Me Prostro \(Ao Vivo\)](https://open.spotify.com/album/6eas3ZN0grIi7CZG1PcCpC) | 8:28 |
 | 49 | [Me Esvaziar \- Ao Vivo](https://open.spotify.com/track/2p31lPUPnC08mDEIB5Z0QX) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Nívea Soares 10 Anos \(Ao Vivo\)](https://open.spotify.com/album/7Dv3wSLoeMvQRq5WNfzT6y) | 6:57 |
 | 50 | [Enche Este Lugar \- Ao Vivo em Curitiba](https://open.spotify.com/track/4rhzNUHKdJrPztV2edciTB) | [David Quinlan](https://open.spotify.com/artist/71FkOGkNoEpRQAAmV9CP73), [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Fogo e Glória \(Ao Vivo em Curitiba\)](https://open.spotify.com/album/2OdyYrKg4KABWavlgvm0Qq) | 14:57 |
 
-Snapshot ID: `ayXJAAAAAABfJNL3w4OPexvcB/0yfN/l`
+Snapshot ID: `aycagAAAAACdHZSN48jjkE4PW6CnQJ4e`

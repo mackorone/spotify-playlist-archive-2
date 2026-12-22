@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZk2SPZ3bugX.md) - [plain]
 | 59 | [Heavenly Sea](https://open.spotify.com/track/2Dypv6hOMF9aooaL4Vg47V) | [Girls of the Internet](https://open.spotify.com/artist/5tGmvKTFVL9bGZTxtvopHE), [EVA](https://open.spotify.com/artist/0v6LuGKJtBASsQuJVSf0K0) | [Heavenly Sea](https://open.spotify.com/album/7e4HuwUijm4aFa721ixfBU) | 3:13 |
 | 60 | [L'intranquillité](https://open.spotify.com/track/5wlP1eAUgaETs3u2VlrU1z) | [Kazy Lambist](https://open.spotify.com/artist/41Ue54Vb6iWx2dcdRCM6oH), [Lulu Gainsbourg](https://open.spotify.com/artist/5W38lYXVLIEfyTFBQKTfmX), [Jowee Omicil](https://open.spotify.com/artist/0uLoiIx5FHquutLKMM93bY) | [L'intranquillité](https://open.spotify.com/album/5HHMb6ROHLzBF3MnrzoVxQ) | 4:20 |
 
-Snapshot ID: `AAAAAE9ARqF/WKMxIY6iao2Vz4jjQLrZ`
+Snapshot ID: `AAAAAIFIq0UbGUBOU3AdiukuNwzN4ppg`

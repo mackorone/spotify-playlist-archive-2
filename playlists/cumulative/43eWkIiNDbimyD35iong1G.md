@@ -1,8 +1,8 @@
 [pretty](/playlists/pretty/43eWkIiNDbimyD35iong1G.md) - cumulative - [plain](/playlists/plain/43eWkIiNDbimyD35iong1G) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/43eWkIiNDbimyD35iong1G)
 
-### [Wedding Songs 2026](https://open.spotify.com/playlist/43eWkIiNDbimyD35iong1G)
+### [Wedding Songs 2027](https://open.spotify.com/playlist/43eWkIiNDbimyD35iong1G)
 
-> The best wedding songs for your first dance, walking down the aisle &amp; reception party\. Romantic acoustic vibes, love classics &amp; sing\-along dance hits featuring Bruno Mars, Ed Sheeran, John Legend, and more\. Updated weekly for 2026/2027 weddings.
+> The best wedding songs for your first dance, walking down the aisle &amp; reception party\. Romantic acoustic vibes, love classics &amp; sing\-along dance hits featuring Bruno Mars, Ed Sheeran, John Legend, and more\. Updated weekly for 2027 weddings.
 
 287 songs - 17 hr 12 min
 

@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0TrWIhtmeqJ.md) - [plain]
 | 59 | [Fake Friends](https://open.spotify.com/track/413pM0wBJH35B542tx3Q8l) | [Feng](https://open.spotify.com/artist/278vNvolx8H3sQJ2hgOMnh) | [Fake Friends](https://open.spotify.com/album/2eZbf51oMa3TKOcx2n3bMu) | 1:43 |
 | 60 | [Last Night Was Lit](https://open.spotify.com/track/7sHZwBLJR4dUrdOwQ0yl0N) | [JD Cliffe](https://open.spotify.com/artist/0GFUO56kQQG2kF4jQqw5De) | [Last Night Was Lit](https://open.spotify.com/album/3Rdq9N6na1Oa3mRN9QSwTE) | 1:47 |
 
-Snapshot ID: `AAAAAPv/PJ1T2LYs9qLy+0WmaiDWHS5V`
+Snapshot ID: `AAAAAKn50saT4sY9G7r2vhscM5udwmzK`

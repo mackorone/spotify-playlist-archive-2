@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzw50tzi795.md) - [plain]
 
 > เพลงไทยฮิตล่าสุด ฟังได้ที่นี่เลย! ศิลปิน: fellow fellow, Kakagoesbackhome
 
-[Spotify](https://open.spotify.com/user/spotify) - 494,640 likes - 50 songs - 3 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 494,646 likes - 50 songs - 3 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzw50tzi795.md) - [plain]
 | 49 | [กลางมหาสมุทร](https://open.spotify.com/track/0MkfrwAd9W9MOVRiEpjpvA) | [เล็ก รัชเมศฐ์](https://open.spotify.com/artist/4zqN3dav6iuwb2djzhhtSz) | [กลางมหาสมุทร](https://open.spotify.com/album/24KlGswQvpqvsgBYOzLZOE) | 3:50 |
 | 50 | [มาเฟียบ้านนอก](https://open.spotify.com/track/4dd6gy6OI2WRGHl8MERcJb) | [บุ๊ค ศุภกาญจน์](https://open.spotify.com/artist/4OkoS4sDi4DJUkJICZ85gX) | [มาเฟียบ้านนอก](https://open.spotify.com/album/44TeGl4pymTIPSdD6gmktS) | 4:52 |
 
-Snapshot ID: `AAAAAPgEGTlriX5nqVsJJUQT/gj/enC7`
+Snapshot ID: `AAAAAPulvSrxpsu9nUf9pyjFPkyNI3vW`

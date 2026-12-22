@@ -1,12 +1,12 @@
 {
   "description": "Melt into the Atmospheric Calm with these mellow beats and ambient tones.",
-  "num_followers": 728050,
+  "num_followers": 728011,
   "original_name": "Atmospheric Calm",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJngDHhW6mNgTaubevEvUIGhAL6S",
+  "snapshot_id": "AAAAAMbI8acokdBmTedfdCcMfX91UKHk",
   "tracks": [
     {
       "added_at": "2026-10-05 14:49:23",
@@ -363,22 +363,6 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "Dusk",
-        "url": "https://open.spotify.com/album/27qSG3KXFQyhIf1SWRHa8W"
-      },
-      "artists": [
-        {
-          "name": "salotto",
-          "url": "https://open.spotify.com/artist/6jcvuFljZSBPN4yKVY4LbE"
-        }
-      ],
-      "duration_ms": 183000,
-      "name": "Dusk",
-      "url": "https://open.spotify.com/track/1MPDncDf3d7CkFaqDvUDPW"
-    },
-    {
-      "added_at": "2026-10-05 14:49:23",
-      "album": {
         "name": "Each And Every One Of Us",
         "url": "https://open.spotify.com/album/0WUsUaFl6iJr3O0dAHT5l6"
       },
@@ -391,6 +375,22 @@
       "duration_ms": 244000,
       "name": "Each And Every One Of Us",
       "url": "https://open.spotify.com/track/3yAkMJkc2Kzn6FCjaMIokZ"
+    },
+    {
+      "added_at": "2026-10-05 14:49:23",
+      "album": {
+        "name": "Dusk",
+        "url": "https://open.spotify.com/album/27qSG3KXFQyhIf1SWRHa8W"
+      },
+      "artists": [
+        {
+          "name": "salotto",
+          "url": "https://open.spotify.com/artist/6jcvuFljZSBPN4yKVY4LbE"
+        }
+      ],
+      "duration_ms": 183000,
+      "name": "Dusk",
+      "url": "https://open.spotify.com/track/1MPDncDf3d7CkFaqDvUDPW"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -635,22 +635,6 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "Lone Lights",
-        "url": "https://open.spotify.com/album/6h2gZlVBiXYTYPgN9NF6I9"
-      },
-      "artists": [
-        {
-          "name": "Blue Saga",
-          "url": "https://open.spotify.com/artist/3EUYJ46gohBhdmS96WqsbF"
-        }
-      ],
-      "duration_ms": 240119,
-      "name": "Lone Lights",
-      "url": "https://open.spotify.com/track/0nxDy6ZzAAlwnHAzxLTd6r"
-    },
-    {
-      "added_at": "2026-10-05 14:49:23",
-      "album": {
         "name": "Nocturnal Nightfall",
         "url": "https://open.spotify.com/album/6dcfydLEI0dTbVhNyTlgQK"
       },
@@ -663,22 +647,6 @@
       "duration_ms": 175135,
       "name": "Nocturnal Nightfall",
       "url": "https://open.spotify.com/track/3u527JesGt5g5hpFHgsRkF"
-    },
-    {
-      "added_at": "2026-10-05 14:49:23",
-      "album": {
-        "name": "Linguistics",
-        "url": "https://open.spotify.com/album/5WcMB1nuISvmGnGPlaA3Zy"
-      },
-      "artists": [
-        {
-          "name": "Iminum",
-          "url": "https://open.spotify.com/artist/1xjezEibBtcDRYjpMxXOQX"
-        }
-      ],
-      "duration_ms": 161380,
-      "name": "Linguistics",
-      "url": "https://open.spotify.com/track/0egoChqEqVuED1YORjkImf"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -699,18 +667,34 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "Sidetracks",
-        "url": "https://open.spotify.com/album/7Ay05HbI8ewJ0adwCkdUNd"
+        "name": "Lone Lights",
+        "url": "https://open.spotify.com/album/6h2gZlVBiXYTYPgN9NF6I9"
       },
       "artists": [
         {
-          "name": "DEX 1200",
-          "url": "https://open.spotify.com/artist/2roONpdgmZHRTpr1IFNw0d"
+          "name": "Blue Saga",
+          "url": "https://open.spotify.com/artist/3EUYJ46gohBhdmS96WqsbF"
         }
       ],
-      "duration_ms": 141094,
-      "name": "Sidetracks",
-      "url": "https://open.spotify.com/track/1GPr85QnsaNmTswc9yZDdv"
+      "duration_ms": 240119,
+      "name": "Lone Lights",
+      "url": "https://open.spotify.com/track/0nxDy6ZzAAlwnHAzxLTd6r"
+    },
+    {
+      "added_at": "2026-10-05 14:49:23",
+      "album": {
+        "name": "Linguistics",
+        "url": "https://open.spotify.com/album/5WcMB1nuISvmGnGPlaA3Zy"
+      },
+      "artists": [
+        {
+          "name": "Iminum",
+          "url": "https://open.spotify.com/artist/1xjezEibBtcDRYjpMxXOQX"
+        }
+      ],
+      "duration_ms": 161380,
+      "name": "Linguistics",
+      "url": "https://open.spotify.com/track/0egoChqEqVuED1YORjkImf"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -727,6 +711,22 @@
       "duration_ms": 132170,
       "name": "Porcelain I",
       "url": "https://open.spotify.com/track/5GEyjX4ZG60P1agLRJNJnE"
+    },
+    {
+      "added_at": "2026-10-05 14:49:23",
+      "album": {
+        "name": "Sidetracks",
+        "url": "https://open.spotify.com/album/7Ay05HbI8ewJ0adwCkdUNd"
+      },
+      "artists": [
+        {
+          "name": "DEX 1200",
+          "url": "https://open.spotify.com/artist/2roONpdgmZHRTpr1IFNw0d"
+        }
+      ],
+      "duration_ms": 141094,
+      "name": "Sidetracks",
+      "url": "https://open.spotify.com/track/1GPr85QnsaNmTswc9yZDdv"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -795,22 +795,6 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "Beautiful Design",
-        "url": "https://open.spotify.com/album/49owziR1u29dhr8009A3ey"
-      },
-      "artists": [
-        {
-          "name": "dream index",
-          "url": "https://open.spotify.com/artist/4qQhnABlGWb6DvXyTI4bTN"
-        }
-      ],
-      "duration_ms": 198367,
-      "name": "Beautiful Design",
-      "url": "https://open.spotify.com/track/1Vnqd9ySFHFnXUuOeflQqr"
-    },
-    {
-      "added_at": "2026-10-05 14:49:23",
-      "album": {
         "name": "Mimosa",
         "url": "https://open.spotify.com/album/4vGqznDBnofJ4df0QUM0Tb"
       },
@@ -823,6 +807,22 @@
       "duration_ms": 142000,
       "name": "Mimosa",
       "url": "https://open.spotify.com/track/2oW7OUvAO37WFMAgbcK8in"
+    },
+    {
+      "added_at": "2026-10-05 14:49:23",
+      "album": {
+        "name": "Beautiful Design",
+        "url": "https://open.spotify.com/album/49owziR1u29dhr8009A3ey"
+      },
+      "artists": [
+        {
+          "name": "dream index",
+          "url": "https://open.spotify.com/artist/4qQhnABlGWb6DvXyTI4bTN"
+        }
+      ],
+      "duration_ms": 198367,
+      "name": "Beautiful Design",
+      "url": "https://open.spotify.com/track/1Vnqd9ySFHFnXUuOeflQqr"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -859,6 +859,22 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
+        "name": "Among The Stars",
+        "url": "https://open.spotify.com/album/6AtGi9oQpMuRBp43ugdxr4"
+      },
+      "artists": [
+        {
+          "name": "Onni",
+          "url": "https://open.spotify.com/artist/7A0mACsqOhqMaeKYJfQkbx"
+        }
+      ],
+      "duration_ms": 178285,
+      "name": "Among The Stars",
+      "url": "https://open.spotify.com/track/7axkIOMIOCYECef9H6HbTs"
+    },
+    {
+      "added_at": "2026-10-05 14:49:23",
+      "album": {
         "name": "Last Ember",
         "url": "https://open.spotify.com/album/36rW0fuSj7V7ey7sqmQWD7"
       },
@@ -875,22 +891,6 @@
       "duration_ms": 195386,
       "name": "Last Ember",
       "url": "https://open.spotify.com/track/4ELU8m2fTXeIxH0nRjrqdV"
-    },
-    {
-      "added_at": "2026-10-05 14:49:23",
-      "album": {
-        "name": "Among The Stars",
-        "url": "https://open.spotify.com/album/6AtGi9oQpMuRBp43ugdxr4"
-      },
-      "artists": [
-        {
-          "name": "Onni",
-          "url": "https://open.spotify.com/artist/7A0mACsqOhqMaeKYJfQkbx"
-        }
-      ],
-      "duration_ms": 178285,
-      "name": "Among The Stars",
-      "url": "https://open.spotify.com/track/7axkIOMIOCYECef9H6HbTs"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -1119,22 +1119,6 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "The Flow in Us",
-        "url": "https://open.spotify.com/album/7BH8ExlisgrjJRSYYKdwlj"
-      },
-      "artists": [
-        {
-          "name": "AuraLoom",
-          "url": "https://open.spotify.com/artist/2ZYVbc2WImD0mJNivdjZPV"
-        }
-      ],
-      "duration_ms": 174923,
-      "name": "The Flow in Us",
-      "url": "https://open.spotify.com/track/1BYFtfMHwRzYG5mxyPVZUH"
-    },
-    {
-      "added_at": "2026-10-05 14:49:23",
-      "album": {
         "name": "Quantum Habitat (Simulation Build)",
         "url": "https://open.spotify.com/album/6EnASmAfIBfMqf4y5BFk6J"
       },
@@ -1147,6 +1131,22 @@
       "duration_ms": 171271,
       "name": "Quantum Habitat (Simulation Build)",
       "url": "https://open.spotify.com/track/06rgpRIQacP0C66oCChp7B"
+    },
+    {
+      "added_at": "2026-10-05 14:49:23",
+      "album": {
+        "name": "The Flow in Us",
+        "url": "https://open.spotify.com/album/7BH8ExlisgrjJRSYYKdwlj"
+      },
+      "artists": [
+        {
+          "name": "AuraLoom",
+          "url": "https://open.spotify.com/artist/2ZYVbc2WImD0mJNivdjZPV"
+        }
+      ],
+      "duration_ms": 174923,
+      "name": "The Flow in Us",
+      "url": "https://open.spotify.com/track/1BYFtfMHwRzYG5mxyPVZUH"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -1183,22 +1183,6 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "Drifting",
-        "url": "https://open.spotify.com/album/0lKdWwszYHyXO4a2FlMx72"
-      },
-      "artists": [
-        {
-          "name": "Altered Echoes",
-          "url": "https://open.spotify.com/artist/3wUAuh9pHdfvZuw5y7VE1f"
-        }
-      ],
-      "duration_ms": 131999,
-      "name": "Drifting",
-      "url": "https://open.spotify.com/track/4MlqWksk8j8qQJLuOar00p"
-    },
-    {
-      "added_at": "2026-10-05 14:49:23",
-      "album": {
         "name": "Freefall",
         "url": "https://open.spotify.com/album/1WhbMi2QmuyL7phaa3DTcL"
       },
@@ -1211,6 +1195,22 @@
       "duration_ms": 235454,
       "name": "Freefall",
       "url": "https://open.spotify.com/track/1ujbFpWro9LW6OprUiX8zr"
+    },
+    {
+      "added_at": "2026-10-05 14:49:23",
+      "album": {
+        "name": "Drifting",
+        "url": "https://open.spotify.com/album/0lKdWwszYHyXO4a2FlMx72"
+      },
+      "artists": [
+        {
+          "name": "Altered Echoes",
+          "url": "https://open.spotify.com/artist/3wUAuh9pHdfvZuw5y7VE1f"
+        }
+      ],
+      "duration_ms": 131999,
+      "name": "Drifting",
+      "url": "https://open.spotify.com/track/4MlqWksk8j8qQJLuOar00p"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -1235,22 +1235,6 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "Particles",
-        "url": "https://open.spotify.com/album/21vIAABl8Nm4lrGnnuXZSB"
-      },
-      "artists": [
-        {
-          "name": "Van Dither",
-          "url": "https://open.spotify.com/artist/2BnOFmd294SrDZVsTTjdbc"
-        }
-      ],
-      "duration_ms": 156300,
-      "name": "Particles",
-      "url": "https://open.spotify.com/track/2bErr0pVjRE7CDCCUCLEj0"
-    },
-    {
-      "added_at": "2026-10-05 14:49:23",
-      "album": {
         "name": "With The Motions (Dream House)",
         "url": "https://open.spotify.com/album/5wSqncubBlBKqiwhD4JABh"
       },
@@ -1263,6 +1247,22 @@
       "duration_ms": 191000,
       "name": "With The Motions",
       "url": "https://open.spotify.com/track/3CUdK7G9Io6fFlu60KRkLu"
+    },
+    {
+      "added_at": "2026-10-05 14:49:23",
+      "album": {
+        "name": "Particles",
+        "url": "https://open.spotify.com/album/21vIAABl8Nm4lrGnnuXZSB"
+      },
+      "artists": [
+        {
+          "name": "Van Dither",
+          "url": "https://open.spotify.com/artist/2BnOFmd294SrDZVsTTjdbc"
+        }
+      ],
+      "duration_ms": 156300,
+      "name": "Particles",
+      "url": "https://open.spotify.com/track/2bErr0pVjRE7CDCCUCLEj0"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -1439,38 +1439,6 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "Spacious",
-        "url": "https://open.spotify.com/album/73UsIWyBQGrYZcHotyd38o"
-      },
-      "artists": [
-        {
-          "name": "Formosum",
-          "url": "https://open.spotify.com/artist/6gUjwPjUglXmRujj4oasbD"
-        }
-      ],
-      "duration_ms": 185550,
-      "name": "Spacious",
-      "url": "https://open.spotify.com/track/1ywCxqOPBMIi73PCkZkuJi"
-    },
-    {
-      "added_at": "2026-10-05 14:49:23",
-      "album": {
-        "name": "Astralis Novum",
-        "url": "https://open.spotify.com/album/6h6QS75JA46a42bwkiMKKq"
-      },
-      "artists": [
-        {
-          "name": "Ephermal Nights",
-          "url": "https://open.spotify.com/artist/4MAkMNGGrVdSVVhNKLZGeV"
-        }
-      ],
-      "duration_ms": 192084,
-      "name": "Astralis Novum",
-      "url": "https://open.spotify.com/track/473rxPBgRjE8JZAfCWPoQy"
-    },
-    {
-      "added_at": "2026-10-05 14:49:23",
-      "album": {
         "name": "Brush the Dust & Lantern Lights",
         "url": "https://open.spotify.com/album/0eGEob2VqeMUJ6WOPhBGIY"
       },
@@ -1487,6 +1455,22 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
+        "name": "Spacious",
+        "url": "https://open.spotify.com/album/73UsIWyBQGrYZcHotyd38o"
+      },
+      "artists": [
+        {
+          "name": "Formosum",
+          "url": "https://open.spotify.com/artist/6gUjwPjUglXmRujj4oasbD"
+        }
+      ],
+      "duration_ms": 185550,
+      "name": "Spacious",
+      "url": "https://open.spotify.com/track/1ywCxqOPBMIi73PCkZkuJi"
+    },
+    {
+      "added_at": "2026-10-05 14:49:23",
+      "album": {
         "name": "Dancing In My Dreams",
         "url": "https://open.spotify.com/album/29qcsRC2UteeNJ6qFWvmIK"
       },
@@ -1499,6 +1483,22 @@
       "duration_ms": 188499,
       "name": "Dancing In",
       "url": "https://open.spotify.com/track/72yToKzlUefPZOmYFd18Ai"
+    },
+    {
+      "added_at": "2026-10-05 14:49:23",
+      "album": {
+        "name": "Astralis Novum",
+        "url": "https://open.spotify.com/album/6h6QS75JA46a42bwkiMKKq"
+      },
+      "artists": [
+        {
+          "name": "Ephermal Nights",
+          "url": "https://open.spotify.com/artist/4MAkMNGGrVdSVVhNKLZGeV"
+        }
+      ],
+      "duration_ms": 192084,
+      "name": "Astralis Novum",
+      "url": "https://open.spotify.com/track/473rxPBgRjE8JZAfCWPoQy"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -1551,22 +1551,6 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "What is left",
-        "url": "https://open.spotify.com/album/0VJkU8QT6RsS8gXsMMKZua"
-      },
-      "artists": [
-        {
-          "name": "Estra Blue",
-          "url": "https://open.spotify.com/artist/2RAV1xltflSfWELSJuAB1S"
-        }
-      ],
-      "duration_ms": 152380,
-      "name": "What is left",
-      "url": "https://open.spotify.com/track/2hT6zO1ypm884utAj6e2jX"
-    },
-    {
-      "added_at": "2026-10-05 14:49:23",
-      "album": {
         "name": "Whispers Of Tomorrow",
         "url": "https://open.spotify.com/album/6RkA2N5iox9JCHEVWxkhWu"
       },
@@ -1579,6 +1563,22 @@
       "duration_ms": 173273,
       "name": "Whispers Of Tomorrow",
       "url": "https://open.spotify.com/track/6gTHikNHtALWpLA4RKwpj1"
+    },
+    {
+      "added_at": "2026-10-05 14:49:23",
+      "album": {
+        "name": "What is left",
+        "url": "https://open.spotify.com/album/0VJkU8QT6RsS8gXsMMKZua"
+      },
+      "artists": [
+        {
+          "name": "Estra Blue",
+          "url": "https://open.spotify.com/artist/2RAV1xltflSfWELSJuAB1S"
+        }
+      ],
+      "duration_ms": 152380,
+      "name": "What is left",
+      "url": "https://open.spotify.com/track/2hT6zO1ypm884utAj6e2jX"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -1599,22 +1599,6 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "Swept Away",
-        "url": "https://open.spotify.com/album/6wgYwidPuval4o3MqeEpj0"
-      },
-      "artists": [
-        {
-          "name": "Anas discors",
-          "url": "https://open.spotify.com/artist/1btt73BhuA2lFZD05peAWD"
-        }
-      ],
-      "duration_ms": 189637,
-      "name": "Swept Away",
-      "url": "https://open.spotify.com/track/4CoI3DqVYCDGZIEY7ukEnU"
-    },
-    {
-      "added_at": "2026-10-05 14:49:23",
-      "album": {
         "name": "Relic",
         "url": "https://open.spotify.com/album/5vjyNIDjEBv4QQGCzySxnf"
       },
@@ -1631,18 +1615,18 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "Clouds EP",
-        "url": "https://open.spotify.com/album/0FqYLntyZVm3JHjOe9Zrtu"
+        "name": "Swept Away",
+        "url": "https://open.spotify.com/album/6wgYwidPuval4o3MqeEpj0"
       },
       "artists": [
         {
-          "name": "Dreamsome",
-          "url": "https://open.spotify.com/artist/1dqmMwqD6ylzixREHMaZyB"
+          "name": "Anas discors",
+          "url": "https://open.spotify.com/artist/1btt73BhuA2lFZD05peAWD"
         }
       ],
-      "duration_ms": 198773,
-      "name": "stratus dream",
-      "url": "https://open.spotify.com/track/1vXEcyQCc2LFnJD6hImYdx"
+      "duration_ms": 189637,
+      "name": "Swept Away",
+      "url": "https://open.spotify.com/track/4CoI3DqVYCDGZIEY7ukEnU"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -1663,18 +1647,18 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "clarity",
-        "url": "https://open.spotify.com/album/3ILTfPyxwlmaeIfltPeHmN"
+        "name": "Clouds EP",
+        "url": "https://open.spotify.com/album/0FqYLntyZVm3JHjOe9Zrtu"
       },
       "artists": [
         {
-          "name": "Mountain Explorer",
-          "url": "https://open.spotify.com/artist/0ZRFQvqH13ouWGPIR0ulSF"
+          "name": "Dreamsome",
+          "url": "https://open.spotify.com/artist/1dqmMwqD6ylzixREHMaZyB"
         }
       ],
-      "duration_ms": 192000,
-      "name": "clarity",
-      "url": "https://open.spotify.com/track/6Foa0catgRYzWrHvpXKgEn"
+      "duration_ms": 198773,
+      "name": "stratus dream",
+      "url": "https://open.spotify.com/track/1vXEcyQCc2LFnJD6hImYdx"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -1691,6 +1675,22 @@
       "duration_ms": 171428,
       "name": "Nightbound",
       "url": "https://open.spotify.com/track/1SlLJlJxsiOxevF3vKLOfX"
+    },
+    {
+      "added_at": "2026-10-05 14:49:23",
+      "album": {
+        "name": "clarity",
+        "url": "https://open.spotify.com/album/3ILTfPyxwlmaeIfltPeHmN"
+      },
+      "artists": [
+        {
+          "name": "Mountain Explorer",
+          "url": "https://open.spotify.com/artist/0ZRFQvqH13ouWGPIR0ulSF"
+        }
+      ],
+      "duration_ms": 192000,
+      "name": "clarity",
+      "url": "https://open.spotify.com/track/6Foa0catgRYzWrHvpXKgEn"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -1727,18 +1727,18 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "Cordium",
-        "url": "https://open.spotify.com/album/3e2AjDN08jKM6SuuTLO2nI"
+        "name": "Thusly",
+        "url": "https://open.spotify.com/album/3uH4cAZiO98X169bVDwEEO"
       },
       "artists": [
         {
-          "name": "Devon Hayes",
-          "url": "https://open.spotify.com/artist/3KdbxMFJCUu7a9rIwRA51W"
+          "name": "Riley Power",
+          "url": "https://open.spotify.com/artist/16li8cbi4fTA6Fyztk1Bz1"
         }
       ],
-      "duration_ms": 164993,
-      "name": "Cordium",
-      "url": "https://open.spotify.com/track/5LZoHuzv06Y3xBID5GWy76"
+      "duration_ms": 196029,
+      "name": "Thusly",
+      "url": "https://open.spotify.com/track/48F6iXWHoSdCYPAuhEYNKZ"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -1759,18 +1759,18 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "Thusly",
-        "url": "https://open.spotify.com/album/3uH4cAZiO98X169bVDwEEO"
+        "name": "Cordium",
+        "url": "https://open.spotify.com/album/3e2AjDN08jKM6SuuTLO2nI"
       },
       "artists": [
         {
-          "name": "Riley Power",
-          "url": "https://open.spotify.com/artist/16li8cbi4fTA6Fyztk1Bz1"
+          "name": "Devon Hayes",
+          "url": "https://open.spotify.com/artist/3KdbxMFJCUu7a9rIwRA51W"
         }
       ],
-      "duration_ms": 196029,
-      "name": "Thusly",
-      "url": "https://open.spotify.com/track/48F6iXWHoSdCYPAuhEYNKZ"
+      "duration_ms": 164993,
+      "name": "Cordium",
+      "url": "https://open.spotify.com/track/5LZoHuzv06Y3xBID5GWy76"
     },
     {
       "added_at": "2026-10-05 14:49:23",
@@ -1927,18 +1927,18 @@
     {
       "added_at": "2026-10-05 14:49:23",
       "album": {
-        "name": "Reminiscence",
-        "url": "https://open.spotify.com/album/1ybONgzvwlgmkE7bvDs7eW"
+        "name": "Katharsis",
+        "url": "https://open.spotify.com/album/6dzDDjTSjYu0t5GkIa4Ku2"
       },
       "artists": [
         {
-          "name": "Grayson Elliot",
-          "url": "https://open.spotify.com/artist/5LJngFHFC75o9xgGpxkGFw"
+          "name": "WIDE HORIZON",
+          "url": "https://open.spotify.com/artist/5EEy0pxsYQurmMjiSXB9g0"
         }
       ],
-      "duration_ms": 110294,
-      "name": "Reminiscence",
-      "url": "https://open.spotify.com/track/1kK3j6QZfESvMlzF1LDNRA"
+      "duration_ms": 169250,
+      "name": "Katharsis",
+      "url": "https://open.spotify.com/track/2EDKmd2QEyMLOrAFv8L3AT"
     },
     {
       "added_at": "2026-10-05 14:49:23",

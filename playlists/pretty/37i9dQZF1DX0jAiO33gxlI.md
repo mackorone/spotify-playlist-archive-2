@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0jAiO33gxlI.md) - [plain]
 
 > Os lançamentos e melhores sons do rap nacional\. Foto: Sotam
 
-[Spotify](https://open.spotify.com/user/spotify) - 225,949 likes - 75 songs - 3 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 225,941 likes - 75 songs - 3 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0jAiO33gxlI.md) - [plain]
 | 74 | [Oração](https://open.spotify.com/track/28v0s2zfFBIvSqDUngbNXu) | [Samuel Lumin](https://open.spotify.com/artist/3VIGZmYUG2JADxqdGer6Hu), [Vertigo](https://open.spotify.com/artist/7CSCYgC7CofoVB57eCeI5j), [IKNOWFELIPE](https://open.spotify.com/artist/5xzQYtT0fWhece4hSaf1Pk) | [Oração](https://open.spotify.com/album/2bnKp12w3Ehdk6yrtNj41j) | 2:09 |
 | 75 | [Eu Reagi!](https://open.spotify.com/track/1cKFBJ1Zc0Cvhl1qFn5SA3) | [Madre Beatz](https://open.spotify.com/artist/4GU1CeOF51IJbREWohSNBj), [Iza Sabino](https://open.spotify.com/artist/3bgFgu57tkJSn1ONpK9Gs3), [Áurea Semiseria](https://open.spotify.com/artist/79ZAZiRVZscNhWmqN5HBHg), [Cris SNJ](https://open.spotify.com/artist/69qkC8x2DGT4yjuwXNFQPf) | [Eu Reagi!](https://open.spotify.com/album/2vLbsJ3xh0CglQz4CUpgyZ) | 2:27 |
 
-Snapshot ID: `AAAAAM57CVnDZINo8v9dE1BfV+AGPcmJ`
+Snapshot ID: `AAAAADrqwRE6m4nJGcS3S5hYQr8u7udw`

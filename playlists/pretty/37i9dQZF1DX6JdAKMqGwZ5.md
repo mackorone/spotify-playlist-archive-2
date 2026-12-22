@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6JdAKMqGwZ5.md) - [plain]
 
 > Las mejores novedades emergentes del mundo indie, cada viernes\. Foto: Alba Morena.
 
-[Spotify](https://open.spotify.com/user/spotify) - 199,722 likes - 120 songs - 6 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 199,707 likes - 120 songs - 6 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -129,4 +129,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6JdAKMqGwZ5.md) - [plain]
 | 119 | [Ritual \(feat\. María Peláe\)](https://open.spotify.com/track/1RkDImFLfi7v3adbX2ZmjP) | [Colectivo Panamera](https://open.spotify.com/artist/7aFW3s8aXxis0oiGyOM3Yw), [María Peláe](https://open.spotify.com/artist/1b6ctmaHGrw89ZUmm0nGXq) | [Ritual \(feat\. María Peláe\)](https://open.spotify.com/album/1GtUY7mk4tGEznySMHMUit) | 3:07 |
 | 120 | [CANTANDO EN EL COCHE](https://open.spotify.com/track/2YuGbqvfI8zJ5AuwFQFftM) | [HORROCRUX](https://open.spotify.com/artist/1voKh33KLw9EzZHBms3NzW), ["inaudible"](https://open.spotify.com/artist/3wkEyhrkeEDhNGfxrzEsTN) | [CANTANDO EN EL COCHE](https://open.spotify.com/album/0lgvz0qgUR7J0LsbzpkR4j) | 2:56 |
 
-Snapshot ID: `AAAAADLORQZmWN1kVaI8gm5FlW3GJe/8`
+Snapshot ID: `AAAAAFt6N7GeldR01aPKNtqJAQfZH0/5`

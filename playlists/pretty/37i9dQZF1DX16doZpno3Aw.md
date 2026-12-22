@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX16doZpno3Aw.md) - [plain]
 
 > all the best instrumentals & sounds from the internet  ∼ 🫀
 
-[Spotify](https://open.spotify.com/user/spotify) - 140,336 likes - 124 songs - 6 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 140,547 likes - 124 songs - 6 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -133,4 +133,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX16doZpno3Aw.md) - [plain]
 | 123 | [Open up](https://open.spotify.com/track/732AeYEiilADr0WSHFV9of) | [Charli xcx](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5) | [Wuthering Heights](https://open.spotify.com/album/4oniyB3TRFhjglVSqVgy9e) | 1:26 |
 | 124 | [Angelpoise](https://open.spotify.com/track/166zClVf5F2M9yX0etaDXR) | [Thatone](https://open.spotify.com/artist/4gYp1H6SThmNR4aMAYVOpM) | [Angelpoise](https://open.spotify.com/album/1y3ZtigWhu0CpWEAxNBD4v) | 3:12 |
 
-Snapshot ID: `AAAAAL+ztGAHvznMqX5mhaL7zaM6ukUb`
+Snapshot ID: `AAAAAPim9n61OLiILD5T7ItaphTp1pUK`

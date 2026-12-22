@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4KVW02Geer9.md) - [plain]
 
 > クロスオーバー・ジャズの先駆者、更に次世代のシーンの最先端に立つアーティストの曲を、まとめてお届けします。Cover: SMTK
 
-[Spotify](https://open.spotify.com/user/spotify) - 65,292 likes - 133 songs - 9 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 65,284 likes - 133 songs - 9 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -142,4 +142,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4KVW02Geer9.md) - [plain]
 | 132 | [Finding Ways](https://open.spotify.com/track/0AfHjDkvsE4aCDIg2wZsBa) | [Out Of/Into](https://open.spotify.com/artist/59COS6dQZSpIn9uz7BPgVT), [Gerald Clayton](https://open.spotify.com/artist/5mYw31MXiGnqTMliAcl7m8), [Immanuel Wilkins](https://open.spotify.com/artist/5szMuuBbDzULkagWIfI5LG), [Joel Ross](https://open.spotify.com/artist/5OSxNS2UGq8dW38T57o78l), [Kendrick Scott](https://open.spotify.com/artist/3xidVCWg60r8Wdm6g9VCux), [Matt Brewer](https://open.spotify.com/artist/2lbkXLlMyaHxra7bczgRqU) | [Motion II](https://open.spotify.com/album/32sjyqbMI1JdpJoKXOuWVk) | 4:40 |
 | 133 | [Lifetones \- Vocal Version feat\. Asheber](https://open.spotify.com/track/25w5gn0TiUNWxvkBFyBV3P) | [Joe Armon\-Jones](https://open.spotify.com/artist/5mUcc8OOP4RuzrupeGYwW5), [Asheber](https://open.spotify.com/artist/6jHU62NQ2ooWor2Oc0nAEw) | [Lifetones \(Vocal Version feat\. Asheber\)](https://open.spotify.com/album/74PcPypFj9k4vXFClPYUuH) | 7:19 |
 
-Snapshot ID: `AAAAAIAiSTkPnjSah5WlkCifPDp/pB3R`
+Snapshot ID: `AAAAAF5bupigRkBF7xURlcGqtj5admtA`

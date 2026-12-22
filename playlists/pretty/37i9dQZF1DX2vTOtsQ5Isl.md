@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2vTOtsQ5Isl.md) - [plain]
 
 > Gorące nowości i przeboje od światowych gwiazd muzyki pop\. Cover: Ashe
 
-[Spotify](https://open.spotify.com/user/spotify) - 216,367 likes - 70 songs - 3 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 216,608 likes - 70 songs - 3 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2vTOtsQ5Isl.md) - [plain]
 | 69 | [internet $tar \(from GTAVI: The Album\)](https://open.spotify.com/track/6ya0K744orwEHLdgA64rZl) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [internet $tar \(from GTAVI: The Album\)](https://open.spotify.com/album/6AHqGQazScOxa2AcjFNjKL) | 3:25 |
 | 70 | [nekromantik!](https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [WOR$T GIRL IN AMERICA / wor$t man in america](https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA) | 3:12 |
 
-Snapshot ID: `AAAAALNkJJXwLeIx8ZnBwTDD40aaX56k`
+Snapshot ID: `AAAAAE1a86CRcCWSrEEzMi683gkoSipS`

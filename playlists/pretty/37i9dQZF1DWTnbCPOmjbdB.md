@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTnbCPOmjbdB.md) - [plain]
 
 > Najlepsze polskie piosenki na czasie\. Cover: Polka
 
-[Spotify](https://open.spotify.com/user/spotify) - 269,594 likes - 70 songs - 3 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 269,599 likes - 70 songs - 3 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTnbCPOmjbdB.md) - [plain]
 | 69 | [Oceany](https://open.spotify.com/track/4lzFGh4DOthegbONkaJ09l) | [Wiktoria Kida](https://open.spotify.com/artist/6EuekoOKebcHJWIqHuBK0H), [Księga Żywiołów](https://open.spotify.com/artist/1TqYSOMq3DVt2cUERdU4v5) | [Księga Żywiołów](https://open.spotify.com/album/4S1xRdbttN4GYwgJSfEhD2) | 2:46 |
 | 70 | [CHODZI MI TYLKO O CIEBIE](https://open.spotify.com/track/6f89ZxMH2GG7Z4vDPLWFUL) | [Sara James](https://open.spotify.com/artist/6flsK6BZEkCqoz4t3M4oeV) | [CHODZI MI TYLKO O CIEBIE](https://open.spotify.com/album/2kS2LS2LwiWToXKmWl2TBp) | 3:12 |
 
-Snapshot ID: `AAAAAACP2JmQ+WigQDbWKecrd7F0B53u`
+Snapshot ID: `AAAAAGsVGhUQNHM17QI+hwmMQZX7/Nnx`

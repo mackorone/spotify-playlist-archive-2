@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYCIYGXn56uz.md) - [plain]
 
 > solo le tracce con l'aura migliore 👾 Don Pero in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 454,664 likes - 99 songs - 4 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 454,639 likes - 99 songs - 4 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYCIYGXn56uz.md) - [plain]
 | 98 | [SENZ'ALLEGRIA](https://open.spotify.com/track/2hbrk0CNaGmQNZWlFhkTZg) | [Gaia](https://open.spotify.com/artist/3AVx3OBPIk4pJQllAXoVs1) | [SENZ'ALLEGRIA](https://open.spotify.com/album/77oDrvHHBmNUZFW9xvwSM2) | 3:30 |
 | 99 | [LENTIGGINI](https://open.spotify.com/track/1YXR6Fvqz6rRnZYStqVHNJ) | [SETTEMBRE](https://open.spotify.com/artist/3NYjsnTwQg5ukSulmf8JY2) | [LENTIGGINI](https://open.spotify.com/album/6aeOCggQb28q7vHm6hp0Ug) | 2:59 |
 
-Snapshot ID: `AAAAAOi6dEJh9ktK8Iv1m4GMmvUzjszt`
+Snapshot ID: `AAAAAMgtL5J+jk+VSElX+HTduHJdsVV9`

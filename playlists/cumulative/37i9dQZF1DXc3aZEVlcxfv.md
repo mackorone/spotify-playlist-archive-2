@@ -4,7 +4,7 @@
 
 > If you're blessed!
 
-719 songs - 2 day 0 hr 48 min
+720 songs - 2 day 0 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -92,7 +92,7 @@
 | [Brand New](https://open.spotify.com/track/4WCBSb5NDE838b3ipKbJ0K) | [Baron Jay](https://open.spotify.com/artist/3I92MLYQY4V30w9jXnKhbv), [Clinton Flames](https://open.spotify.com/artist/3LEYSk47eQzeiwihi4f1Ye), [Mairos](https://open.spotify.com/artist/6magWqKDY1pnK2maOgtH6s) | [Brand New](https://open.spotify.com/album/2fjjqAlBO9REDateIMizaX) | 3:01 | 2025-09-12 | 2026-02-06 |
 | [Brand New](https://open.spotify.com/track/79BAu1gF05YP9UlYusl1ha) | [Dr\. Prinz](https://open.spotify.com/artist/2vfO5rYj2XlUvUchSO1GOq), [Paul Chisom](https://open.spotify.com/artist/3EuZi8lRLkF7cQnI1hb2MV) | [Grateful \- EP](https://open.spotify.com/album/15yMBEqqkIPWHLlj92hSle) | 2:52 | 2024-10-25 | 2025-03-21 |
 | [Brand New](https://open.spotify.com/track/0Rdeo8okBZiBc6MV6Jv98j) | [Nuelzo](https://open.spotify.com/artist/6CPuXxiR9CqQ0d2irmAlnR), [KIMAH](https://open.spotify.com/artist/3A3j7JESpmqIZQNz4C7GRn), [SOD MUSIQ](https://open.spotify.com/artist/7mnFt3PI9H2cGgHDLROJHY) | [Brand New](https://open.spotify.com/album/0EKBkpWSi4KEtWPzfI9pGO) | 2:24 | 2026-03-20 | 2026-04-21 |
-| [Breakthrough](https://open.spotify.com/track/2IKGA1CxxaDvYkdowBCvbN) | [Noël Mio](https://open.spotify.com/artist/7JzZd8sCTmIpJW62zNS0ta) | [Breakthrough](https://open.spotify.com/album/5Uubczhxq1GTQqGbz6SivQ) | 3:00 | 2026-06-26 |  |
+| [Breakthrough](https://open.spotify.com/track/2IKGA1CxxaDvYkdowBCvbN) | [Noël Mio](https://open.spotify.com/artist/7JzZd8sCTmIpJW62zNS0ta) | [Breakthrough](https://open.spotify.com/album/5Uubczhxq1GTQqGbz6SivQ) | 3:00 | 2026-06-26 | 2026-12-22 |
 | [C'est La Vie](https://open.spotify.com/track/1cmeBydmtajcUdCctwXCNC) | [BELIVAS](https://open.spotify.com/artist/6upU4ND688RA6rchdIyIqB), [SEYHGA](https://open.spotify.com/artist/6nDYfLpJkJKMVjn9M12Zws) | [C'est La Vie](https://open.spotify.com/album/6V1tnNQpbCAKx9iNYGJgEO) | 2:20 | 2026-03-06 | 2026-03-20 |
 | [Call Me One Hundred \(Spontaneous Worship\)](https://open.spotify.com/track/1mdSVLXx0KjDlVrJ5DP3QJ) | [Tomi Favored](https://open.spotify.com/artist/3ioczYyxauJe6sFCd300bZ), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [Call Me One Hundred \(Spontaneous Worship\)](https://open.spotify.com/album/3Q2FGSIvPi8PMdqgNMfsTP) | 3:08 | 2026-10-16 | 2026-11-12 |
 | [Call the Father](https://open.spotify.com/track/7anRj0ePN0dHzPNyzlsu14) | [Reblah](https://open.spotify.com/artist/7EHtFdWeBK26GJ5lKt02SV), [Monaze](https://open.spotify.com/artist/7JNHDlrPW4GTk61apyMASG), [Minister Taf](https://open.spotify.com/artist/1ezk4wCEQQTUDbmBVo2Wm2) | [Call the Father](https://open.spotify.com/album/6Ord6iPTK4z4hpGpYoTWjq) | 2:35 | 2025-01-24 | 2025-02-28 |
@@ -401,6 +401,7 @@
 | [Loke Loke ll \- Remix](https://open.spotify.com/track/7wFq1DimymmbI4xOwB4RA3) | [Fido Cleff](https://open.spotify.com/artist/0FOiZm6cMypJMnOEScNFZr), [Winter Amadin](https://open.spotify.com/artist/0Lg4taC1hwg9FMfyPiwuBH), [Emmanuel Olorunwa Komolafe](https://open.spotify.com/artist/3R4BH0c2c5rJWzDGTjXSx1) | [Loke Loke ll \(Remix\)](https://open.spotify.com/album/4VSZR2kWytkOmefKILXPvS) | 2:31 | 2025-11-21 | 2026-02-20 |
 | [Look Now](https://open.spotify.com/track/6R21beENKQeGyOvBEVvx3A) | [SONOJ ONOJA](https://open.spotify.com/artist/6zHRpFSVzYf53NzQ74UCpM) | [Look Now](https://open.spotify.com/album/7cUJRu8sMzoVZutp79QNQt) | 4:59 | 2025-10-10 | 2026-03-22 |
 | [Lord I Love You](https://open.spotify.com/track/3ir79Qy8MqA19ryKuNwUJM) | [Protek Illasheva](https://open.spotify.com/artist/5E8DCdcnM0P7tHQP9CjXcP), [Soweto Gospel Choir](https://open.spotify.com/artist/6mMaqfhEcPjrR2FEKWVpOl), [Psalmos](https://open.spotify.com/artist/2G5QxlJm0UTmeALPvIlzk3) | [Cat.a.lyst](https://open.spotify.com/album/1uvDAcJh1YJqpdz6qEEpAw) | 4:33 | 2025-10-31 | 2026-01-15 |
+| [LORD I'M GRATEFUL](https://open.spotify.com/track/6dXTX3YiPjOs4LdM0tj9Or) | [Joepraize](https://open.spotify.com/artist/36zaJBikfrPslhG3cYnv8s) | [Gratitude](https://open.spotify.com/album/4zN1xpWCXUKETpWoAjiAzJ) | 5:04 | 2026-12-11 |  |
 | [Lord Reign in Me](https://open.spotify.com/track/6veNqszPsxhmzKdjyeOyw8) | [Watershed Worship](https://open.spotify.com/artist/6ylTf1eWq7u2VNgnY3bj9w) | [Audience of One](https://open.spotify.com/album/7lloLTbXisV6ZJjheZLQDZ) | 1:56 | 2024-09-27 | 2025-03-07 |
 | [Lost](https://open.spotify.com/track/0eFv5lJ5Xz0OQCz2UYgn6O) | [Sal Ly](https://open.spotify.com/artist/0FozbkkgjGS40HDmqhC5WZ), [Jessé Alcantara](https://open.spotify.com/artist/5T7DnnHhIPE3aaftSLRJ0X) | [Lost](https://open.spotify.com/album/1Dnq18X4JFd1Vp7l7X1rQ5) | 3:25 | 2026-03-06 | 2026-05-17 |
 | [LOUD](https://open.spotify.com/track/3jhKmcPfx0TAexrvNCCiMG) | [Same OG](https://open.spotify.com/artist/76h9OBfmrRBZI5R4PA3r6i), [David Nkennor](https://open.spotify.com/artist/4IunI41jLkKQaKyb3dYESN), [Henrisoul](https://open.spotify.com/artist/29nYQAtysT9en4qYsRuNTL) | [HEALING STREAMS](https://open.spotify.com/album/36XyxwnJyp6iq1qf27XcDz) | 4:26 | 2026-05-15 | 2026-06-19 |

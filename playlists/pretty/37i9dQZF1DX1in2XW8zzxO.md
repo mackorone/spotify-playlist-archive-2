@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1in2XW8zzxO.md) - [plain]
 
 > Amapiano tracks to fuel your beast mode!
 
-[Spotify](https://open.spotify.com/user/spotify) - 110,372 likes - 50 songs - 4 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 110,449 likes - 50 songs - 4 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,9 +54,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1in2XW8zzxO.md) - [plain]
 | 44 | [Sweety My Loving \(feat\. Ndibo Ndibs & Djy Zan SA\)](https://open.spotify.com/track/42C3ZqhZ08eCsIOwmW3xZJ) | [Mellow & Sleazy](https://open.spotify.com/artist/5MJ5f1XKD9yu7aWfG8OGjz), [Tman Xpress](https://open.spotify.com/artist/6Wqpl1YTjgy5TiTluzFzjx), [Ndibo Ndibs](https://open.spotify.com/artist/6rEdZVv3UyRT6jibugZN9x), [Djy Zan SA](https://open.spotify.com/artist/6G8cF1dY05cxy99pzEdGya) | [Sweety My Loving \(feat\. Ndibo Ndibs & Djy Zan SA\)](https://open.spotify.com/album/24HHO3WJUHveNkQF5gfOmL) | 7:38 |
 | 45 | [Drink\-O\-Pop](https://open.spotify.com/track/7G50M27U1DQ9IJf4y4L61g) | [Loony Q](https://open.spotify.com/artist/63k6MOZctLy9IFJqdYgKDv), [Sos MusiQ](https://open.spotify.com/artist/01IeD8XjPWkv8XZMi5HmXC) | [Drink\-O\-Pop](https://open.spotify.com/album/2octQVXEdmlYa5K5FeTsSQ) | 5:39 |
 | 46 | [Skontiri](https://open.spotify.com/track/4po57qphS5dHDitAV2JSML) | [Malumz on Decks](https://open.spotify.com/artist/3tMHi8yJjkGraZofrKOKGS) | [Skontiri](https://open.spotify.com/album/5o4Kwy9FcyEqqdNHJX1Iml) | 5:51 |
-| 47 | [Pelo Tse Thata \(feat\. DJ Maphorisa\)](https://open.spotify.com/track/740a5PyydGEN0fDTNPwRQ7) | [Pabi Cooper](https://open.spotify.com/artist/6EG9v86LsCoq5HS4Jj1zCQ), [Boohle](https://open.spotify.com/artist/6fHE8xZBCxzwer9DIbOmv4), [Focalistic](https://open.spotify.com/artist/2GJMSZ7M3D0KyyKRhYgWju), [Mulest Vankay](https://open.spotify.com/artist/3xqiosg5nLMwVd8w3lO5li), [DJ Maphorisa](https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi) | [Pelo Tse Thata \(feat\. DJ Maphorisa\)](https://open.spotify.com/album/49Q8RG3DoTw58SuAZP2jSG) | 6:12 |
-| 48 | [Bundle of Joy](https://open.spotify.com/track/63HL27uW6RXQq0vjL8XZIe) | [Vigro Deep](https://open.spotify.com/artist/2mF7ygWz9oyJ3L6ZPWlZVH) | [Baby Boy 2 Reloaded](https://open.spotify.com/album/1yWI355GWrXToRiwrP6osF) | 7:27 |
+| 47 | [Bundle of Joy](https://open.spotify.com/track/63HL27uW6RXQq0vjL8XZIe) | [Vigro Deep](https://open.spotify.com/artist/2mF7ygWz9oyJ3L6ZPWlZVH) | [Baby Boy 2 Reloaded](https://open.spotify.com/album/1yWI355GWrXToRiwrP6osF) | 7:27 |
+| 48 | [Pelo Tse Thata \(feat\. DJ Maphorisa\)](https://open.spotify.com/track/740a5PyydGEN0fDTNPwRQ7) | [Pabi Cooper](https://open.spotify.com/artist/6EG9v86LsCoq5HS4Jj1zCQ), [Boohle](https://open.spotify.com/artist/6fHE8xZBCxzwer9DIbOmv4), [Focalistic](https://open.spotify.com/artist/2GJMSZ7M3D0KyyKRhYgWju), [Mulest Vankay](https://open.spotify.com/artist/3xqiosg5nLMwVd8w3lO5li), [DJ Maphorisa](https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi) | [Pelo Tse Thata \(feat\. DJ Maphorisa\)](https://open.spotify.com/album/49Q8RG3DoTw58SuAZP2jSG) | 6:12 |
 | 49 | [Wadi wave from Ghana](https://open.spotify.com/track/6VV3PMcOUXksNX7RYN5yp1) | [Myztro](https://open.spotify.com/artist/6egY1uh8HjHy6TrD0qmQNN), [Sia\_TheBee](https://open.spotify.com/artist/67251zPa3CwjUPl7tZAmtB), [Shaunmusiq](https://open.spotify.com/artist/1rz8BeoVHWRTcj2253dM85), [BigBaller\_Ceo](https://open.spotify.com/artist/4lQGYXmayFYVFeZYEU8zla), [Dimphowadiwave](https://open.spotify.com/artist/7duqTrU4Kh1fwu9spt3W19) | [TSAKO PITORI](https://open.spotify.com/album/3HD2SIKgXESHomVKjLA5LH) | 3:40 |
 | 50 | [Yonke \(feat\. CowBoii & Felo Le Tee\)](https://open.spotify.com/track/4RKNBtV6DdrR4jCGA7PxRK) | [Keynote](https://open.spotify.com/artist/5it8lnSTlpMfnKnrMrfZzE), [CowBoii](https://open.spotify.com/artist/5n0o0t9wgg6uzHqfVd2Yr1), [Felo Le Tee](https://open.spotify.com/artist/6k8odn7NzzTT4K3NBNtsfV) | [Sgubhu sa Note](https://open.spotify.com/album/7HWAwQSJiZF8Jw4okK8niy) | 6:19 |
 
-Snapshot ID: `AAAAADAuRr0nUOTQbu8JejhTgybhErgv`
+Snapshot ID: `AAAAACySzpJ7Ta/dPk2k5eLaY5NriDOS`

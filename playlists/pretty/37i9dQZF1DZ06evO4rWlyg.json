@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 158264,
+  "num_followers": 158302,
   "original_name": "This Is Bj\u00f6rk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayXJAAAAAADlc7p8eeuXUtGbQSKJtKh2",
+  "snapshot_id": "aycagAAAAAB560jkxM9CNpI/aTQdcfhW",
   "tracks": [
     {
       "added_at": null,
@@ -624,9 +624,9 @@
           "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 286503,
-      "name": "Vertebr\u00e6 by Vertebr\u00e6 - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/3uYVJZvFfCRGxnYNFkfPN0"
+      "duration_ms": 234876,
+      "name": "Pleasure Is All Mine - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/6clKjChhj6ig6Anq2rFXff"
     },
     {
       "added_at": null,
@@ -692,9 +692,9 @@
           "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 234876,
-      "name": "Pleasure Is All Mine - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/6clKjChhj6ig6Anq2rFXff"
+      "duration_ms": 286503,
+      "name": "Vertebr\u00e6 by Vertebr\u00e6 - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/3uYVJZvFfCRGxnYNFkfPN0"
     },
     {
       "added_at": null,
@@ -767,6 +767,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Pagan Poetry",
+        "url": "https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 205506,
+      "name": "Domestica",
+      "url": "https://open.spotify.com/track/45r7XddgDSbaWuG7J1N9rf"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Fossora",
         "url": "https://open.spotify.com/album/6ZY51GqMbhN0Xlc91bNGX9"
       },
@@ -787,8 +803,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pagan Poetry",
-        "url": "https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ"
+        "name": "Med\u00falla",
+        "url": "https://open.spotify.com/album/1OBctVHKbHrQ2t5oCeHNtN"
       },
       "artists": [
         {
@@ -796,25 +812,9 @@
           "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
         }
       ],
-      "duration_ms": 205506,
-      "name": "Domestica",
-      "url": "https://open.spotify.com/track/45r7XddgDSbaWuG7J1N9rf"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "It's In Our Hands, Vol. 1",
-        "url": "https://open.spotify.com/album/7IvjcEpEvLFyKHdVitHznU"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 257519,
-      "name": "It's In Our Hands",
-      "url": "https://open.spotify.com/track/4ees9PXZMGc8kd7yICKHfG"
+      "duration_ms": 244213,
+      "name": "Triumph Of A Heart",
+      "url": "https://open.spotify.com/track/2xMjSaJTUcwlv6lKQGTb5g"
     },
     {
       "added_at": null,
@@ -839,8 +839,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Med\u00falla",
-        "url": "https://open.spotify.com/album/1OBctVHKbHrQ2t5oCeHNtN"
+        "name": "It's In Our Hands, Vol. 1",
+        "url": "https://open.spotify.com/album/7IvjcEpEvLFyKHdVitHznU"
       },
       "artists": [
         {
@@ -848,15 +848,15 @@
           "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
         }
       ],
-      "duration_ms": 244213,
-      "name": "Triumph Of A Heart",
-      "url": "https://open.spotify.com/track/2xMjSaJTUcwlv6lKQGTb5g"
+      "duration_ms": 257519,
+      "name": "It's In Our Hands",
+      "url": "https://open.spotify.com/track/4ees9PXZMGc8kd7yICKHfG"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Utopia",
-        "url": "https://open.spotify.com/album/0lCGnNzATPLJ0esTn8FrNs"
+        "name": "Play Dead",
+        "url": "https://open.spotify.com/album/7204VGDwNIF4yKgUChWE2R"
       },
       "artists": [
         {
@@ -864,13 +864,13 @@
           "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
         },
         {
-          "name": "Arca",
-          "url": "https://open.spotify.com/artist/4SQdUpG4f7UbkJG3cJ2Iyj"
+          "name": "David Arnold",
+          "url": "https://open.spotify.com/artist/0mCdmt2O8dd8jJWv7m24EE"
         }
       ],
-      "duration_ms": 305703,
-      "name": "Blissing Me",
-      "url": "https://open.spotify.com/track/7FViqcH4AgoFG1JbzGk9HC"
+      "duration_ms": 232706,
+      "name": "End Titles / Play Dead - Original Film Mix",
+      "url": "https://open.spotify.com/track/3xP7U9zbgEddlUjylmHZDM"
     }
   ],
   "unique_name": "This Is Bj\u00f6rk",

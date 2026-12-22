@@ -1,12 +1,12 @@
 {
   "description": "'Tis the season! All new holiday releases. Cover: LISA",
-  "num_followers": 289017,
+  "num_followers": 289565,
   "original_name": "New Music Holiday",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABgtWCXctdcn0YNbmCCV2RaGJufs",
+  "snapshot_id": "AAAAANG11FIpMBcz1dh/g2jVv+kPob5V",
   "tracks": [
     {
       "added_at": "2026-12-04 05:01:38",
@@ -527,6 +527,34 @@
       "duration_ms": 213206,
       "name": "Last Christmas",
       "url": "https://open.spotify.com/track/6nRzUXop9fvRTNnYyYxGhi"
+    },
+    {
+      "added_at": "2026-12-21 16:54:57",
+      "album": {
+        "name": "Celebrate Christmas (with Me)",
+        "url": "https://open.spotify.com/album/755nZWs7IqlBO9DMohnaH6"
+      },
+      "artists": [
+        {
+          "name": "Joe Iconis & Family",
+          "url": "https://open.spotify.com/artist/2NgfjL4pYrw1ILdHeSjPI5"
+        },
+        {
+          "name": "Matt Hinkley",
+          "url": "https://open.spotify.com/artist/4qKwrNwuEvyctGvoADenEb"
+        },
+        {
+          "name": "Jason SweetTooth Williams",
+          "url": "https://open.spotify.com/artist/5299P8HYL84YY1360YVLTE"
+        },
+        {
+          "name": "Lance Rubin",
+          "url": "https://open.spotify.com/artist/7HugDOw5T73bT0dvygXvy4"
+        }
+      ],
+      "duration_ms": 184021,
+      "name": "Celebrate Christmas (with Me)",
+      "url": "https://open.spotify.com/track/2sjjTOOzDsWJ92pzP42NUH"
     },
     {
       "added_at": "2026-12-04 05:01:38",

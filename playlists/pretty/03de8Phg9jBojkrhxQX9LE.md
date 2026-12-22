@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/03de8Phg9jBojkrhxQX9LE.md) - [plain]
 
 > New music picks every Friday from your friends at Brownies &amp; Lemonade
 
-[Brownies & Lemonade](https://open.spotify.com/user/browniesandlemonade) - 22,277 likes - 136 songs - 7 hr 41 min
+[Brownies & Lemonade](https://open.spotify.com/user/browniesandlemonade) - 22,275 likes - 136 songs - 7 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Play The Villain](https://open.spotify.com/track/6UASze6KGnPfCLVZlUza8F) | [Apashe](https://open.spotify.com/artist/1fd3fmwlhrDl2U5wbbPQYN), [Todiefor](https://open.spotify.com/artist/55SWeOUhlJHrkcuih5J2pQ), [Warlord Colossus](https://open.spotify.com/artist/5gYimn2wODaiKOTFJlzVnn) | [Play The Villain](https://open.spotify.com/album/5zbF6LOytwDM3rvCVq61VN) | 2:15 |
-| 2 | [Move for Me \- Whethan Remix](https://open.spotify.com/track/0KCPmAW5Z97w2QbFI2hpdN) | [Kaskade](https://open.spotify.com/artist/6TQj5BFPooTa08A7pk8AQ1), [deadmau5](https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx), [Whethan](https://open.spotify.com/artist/0vqJkZ0RpLZixt3lTmD8vP), [Ethan Snoreck](https://open.spotify.com/artist/7zwenc6huvZa6PeDCZX3z2) | [Move for Me \(Whethan Remix\)](https://open.spotify.com/album/7woOnk2xHYJvq9tLfUON3z) | 3:17 |
+| 2 | [Move for Me \- Whethan Remix](https://open.spotify.com/track/0KCPmAW5Z97w2QbFI2hpdN) | [Kaskade](https://open.spotify.com/artist/6TQj5BFPooTa08A7pk8AQ1), [deadmau5](https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx), [Whethan](https://open.spotify.com/artist/0vqJkZ0RpLZixt3lTmD8vP) | [Move for Me \(Whethan Remix\)](https://open.spotify.com/album/7woOnk2xHYJvq9tLfUON3z) | 3:17 |
 | 3 | [wayUP](https://open.spotify.com/track/5HhtrW1eKn3A74exnewSn3) | [FrostTop](https://open.spotify.com/artist/6T9vLiLn2HpWHNaaEajGB4), [RemK](https://open.spotify.com/artist/4IVi10Tw5s4iwiPUvh6DcF) | [wayUP](https://open.spotify.com/album/3OM1O1T3gadCDsHzbzfAyD) | 2:41 |
 | 4 | [Lights Burn \(Sidhu tour version\)](https://open.spotify.com/track/2C3HCPAXbuPo7j6c1GgKBu) | [Fred again..](https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe), [Sidhu Moose Wala](https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ), [Steel Banglez](https://open.spotify.com/artist/6k970rXaWAWVfWMjqWtFNI) | [Lights Burn \(Sidhu tour version\)](https://open.spotify.com/album/3oZhG6iJieK9bOxHuxU4va) | 3:01 |
 | 5 | [Low](https://open.spotify.com/track/2Gf30Xpl6TTUKsnayvYjqn) | [K Motionz](https://open.spotify.com/artist/6QYdXToMo4XHnG1AnEVZYJ) | [Low](https://open.spotify.com/album/1zSDutYJrrpCu0cEeXGTjz) | 4:17 |

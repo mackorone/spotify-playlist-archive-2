@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZCOSaet9tpB.md) - [plain]
 
 > Nigeria's hottest tracks\. Cover: Peruzzi, Zlatan and Shoday
 
-[Spotify](https://open.spotify.com/user/spotify) - 376,979 likes - 52 songs - 2 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 377,214 likes - 52 songs - 2 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -61,4 +61,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZCOSaet9tpB.md) - [plain]
 | 51 | [Fast Fast](https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW) | [Zinoleesky](https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g), [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [Euphoria](https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW) | 2:26 |
 | 52 | [Voices](https://open.spotify.com/track/5nfw69fImr6s2nrwoWRTsb) | [Zinoleesky](https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g) | [Euphoria](https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW) | 2:35 |
 
-Snapshot ID: `AAAAAM4WGp6s5bMlhgQ5uet2e1b350Jb`
+Snapshot ID: `AAAAAOG8+bKCCcMxYU0WDL/V+5FxJ3je`

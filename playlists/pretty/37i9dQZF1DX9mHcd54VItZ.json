@@ -1,12 +1,12 @@
 {
   "description": "The best new and classic South African Rock. Cover: Vreemd",
-  "num_followers": 29078,
+  "num_followers": 29081,
   "original_name": "SA Rock ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADKcClXT8E10MfBEGqVaNuRbuy/Y",
+  "snapshot_id": "AAAAAKjZAMrmbN50NnE6FeaJTHrFEHUY",
   "tracks": [
     {
       "added_at": "2026-12-10 22:00:26",
@@ -617,20 +617,20 @@
       "url": "https://open.spotify.com/track/271svPyW4FFl01FgHOzLQE"
     },
     {
-      "added_at": "2026-08-27 22:01:29",
+      "added_at": "2026-09-24 22:01:39",
       "album": {
-        "name": "Nagmerries (Bye Bye Baby)",
-        "url": "https://open.spotify.com/album/5yoF31BDX5GJeFY9v7TaPF"
+        "name": "Sweef",
+        "url": "https://open.spotify.com/album/3CWmDxbp2dPy8L0YV4wEw1"
       },
       "artists": [
         {
-          "name": "Francois van Coke",
-          "url": "https://open.spotify.com/artist/7pJtnZQLPJmqzVfdIz7eFF"
+          "name": "GSTRiNG",
+          "url": "https://open.spotify.com/artist/7x8i7WdBTZtFV2VbvIoDM5"
         }
       ],
-      "duration_ms": 172985,
-      "name": "Nagmerries (Bye Bye Baby)",
-      "url": "https://open.spotify.com/track/4poZabWtPpWp5CL2r3rbxg"
+      "duration_ms": 205032,
+      "name": "Sweef",
+      "url": "https://open.spotify.com/track/67HdShOHVANbkpkYkAAk24"
     },
     {
       "added_at": "2026-12-03 22:00:16",
@@ -649,20 +649,20 @@
       "url": "https://open.spotify.com/track/13xa30KT5OsWNeUlBpeEhK"
     },
     {
-      "added_at": "2026-09-24 22:01:39",
+      "added_at": "2026-08-27 22:01:29",
       "album": {
-        "name": "Sweef",
-        "url": "https://open.spotify.com/album/3CWmDxbp2dPy8L0YV4wEw1"
+        "name": "Nagmerries (Bye Bye Baby)",
+        "url": "https://open.spotify.com/album/5yoF31BDX5GJeFY9v7TaPF"
       },
       "artists": [
         {
-          "name": "GSTRiNG",
-          "url": "https://open.spotify.com/artist/7x8i7WdBTZtFV2VbvIoDM5"
+          "name": "Francois van Coke",
+          "url": "https://open.spotify.com/artist/7pJtnZQLPJmqzVfdIz7eFF"
         }
       ],
-      "duration_ms": 205032,
-      "name": "Sweef",
-      "url": "https://open.spotify.com/track/67HdShOHVANbkpkYkAAk24"
+      "duration_ms": 172985,
+      "name": "Nagmerries (Bye Bye Baby)",
+      "url": "https://open.spotify.com/track/4poZabWtPpWp5CL2r3rbxg"
     },
     {
       "added_at": "2026-12-03 22:00:16",

@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADdQz1XcQQx6h2OUhYgZSsfly8bW",
+  "snapshot_id": "AAAAAFq75+xx8x1YbUwFXBi8rZqw/6Gq",
   "tracks": [
     {
       "added_at": "2026-12-07 11:24:07",
@@ -255,22 +255,18 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "Ur\u00f8rlig (feat. Karoline Mousing)",
-        "url": "https://open.spotify.com/album/6qDSXjURvSBcvVzWpIg2SX"
+        "name": "F\u00f8r du siger farvel",
+        "url": "https://open.spotify.com/album/0fdDLy5cZ6jo4Tznlibbby"
       },
       "artists": [
         {
-          "name": "Dos Santos",
-          "url": "https://open.spotify.com/artist/5MCNh315T9Mi2yQTD4bYkn"
-        },
-        {
-          "name": "Karoline Mousing",
-          "url": "https://open.spotify.com/artist/0BqpiQJEK4jycSLmjLN6z0"
+          "name": "Loui Henderson",
+          "url": "https://open.spotify.com/artist/6rkkXp7EUJhyE9K4jDFuc0"
         }
       ],
-      "duration_ms": 152714,
-      "name": "Ur\u00f8rlig (feat. Karoline Mousing)",
-      "url": "https://open.spotify.com/track/5uUkQmXHGBp4Epl9pwv8fp"
+      "duration_ms": 185719,
+      "name": "F\u00f8r du siger farvel",
+      "url": "https://open.spotify.com/track/4jiTmYrDMu2B8DH2Np3o2e"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -291,18 +287,22 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "F\u00f8r du siger farvel",
-        "url": "https://open.spotify.com/album/0fdDLy5cZ6jo4Tznlibbby"
+        "name": "Ur\u00f8rlig (feat. Karoline Mousing)",
+        "url": "https://open.spotify.com/album/6qDSXjURvSBcvVzWpIg2SX"
       },
       "artists": [
         {
-          "name": "Loui Henderson",
-          "url": "https://open.spotify.com/artist/6rkkXp7EUJhyE9K4jDFuc0"
+          "name": "Dos Santos",
+          "url": "https://open.spotify.com/artist/5MCNh315T9Mi2yQTD4bYkn"
+        },
+        {
+          "name": "Karoline Mousing",
+          "url": "https://open.spotify.com/artist/0BqpiQJEK4jycSLmjLN6z0"
         }
       ],
-      "duration_ms": 185719,
-      "name": "F\u00f8r du siger farvel",
-      "url": "https://open.spotify.com/track/4jiTmYrDMu2B8DH2Np3o2e"
+      "duration_ms": 152714,
+      "name": "Ur\u00f8rlig (feat. Karoline Mousing)",
+      "url": "https://open.spotify.com/track/5uUkQmXHGBp4Epl9pwv8fp"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -475,22 +475,6 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "Mig Og Min Mund",
-        "url": "https://open.spotify.com/album/08AZxKNYc8cCbqYpBDqi3Q"
-      },
-      "artists": [
-        {
-          "name": "APHACA",
-          "url": "https://open.spotify.com/artist/5Ppbc55kNdjvxP8Tw2P8S9"
-        }
-      ],
-      "duration_ms": 159539,
-      "name": "Mig Og Min Mund",
-      "url": "https://open.spotify.com/track/6zJFMDkfoTGtCW9mUZurqn"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
         "name": "Mandag Til Fredag",
         "url": "https://open.spotify.com/album/4RXOrQQ1XUGZkn4klKcIem"
       },
@@ -503,6 +487,22 @@
       "duration_ms": 197397,
       "name": "Mandag Til Fredag",
       "url": "https://open.spotify.com/track/2LA30t2wNFyjgvbyms415y"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "Mig Og Min Mund",
+        "url": "https://open.spotify.com/album/08AZxKNYc8cCbqYpBDqi3Q"
+      },
+      "artists": [
+        {
+          "name": "APHACA",
+          "url": "https://open.spotify.com/artist/5Ppbc55kNdjvxP8Tw2P8S9"
+        }
+      ],
+      "duration_ms": 159539,
+      "name": "Mig Og Min Mund",
+      "url": "https://open.spotify.com/track/6zJFMDkfoTGtCW9mUZurqn"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -575,22 +575,6 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "Sometimes I rush",
-        "url": "https://open.spotify.com/album/3LtB97AUyz7oC3mYTVLo4B"
-      },
-      "artists": [
-        {
-          "name": "Fine",
-          "url": "https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5"
-        }
-      ],
-      "duration_ms": 90867,
-      "name": "Sometimes I rush",
-      "url": "https://open.spotify.com/track/4gSItxVqOlJXeD2Oi2X9GJ"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
         "name": "Tag Mig Som Jeg Er",
         "url": "https://open.spotify.com/album/5cgv7qdPVxJS9jN50kr3nH"
       },
@@ -603,6 +587,22 @@
       "duration_ms": 195748,
       "name": "Tag Mig Som Jeg Er",
       "url": "https://open.spotify.com/track/7aSvvFYDuR8fCurPx6hqwl"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "Sometimes I rush",
+        "url": "https://open.spotify.com/album/3LtB97AUyz7oC3mYTVLo4B"
+      },
+      "artists": [
+        {
+          "name": "Fine",
+          "url": "https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5"
+        }
+      ],
+      "duration_ms": 90867,
+      "name": "Sometimes I rush",
+      "url": "https://open.spotify.com/track/4gSItxVqOlJXeD2Oi2X9GJ"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -639,6 +639,22 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
+        "name": "S\u00f8vnl\u00f8s",
+        "url": "https://open.spotify.com/album/7DmRBNaNbulvvaYJnKPoiN"
+      },
+      "artists": [
+        {
+          "name": "Fri\u00f0a Saiya",
+          "url": "https://open.spotify.com/artist/6IiXrasPoQjldn8FF3N7Mm"
+        }
+      ],
+      "duration_ms": 149304,
+      "name": "S\u00f8vnl\u00f8s",
+      "url": "https://open.spotify.com/track/5Yl5GYYL1r9BYQMJCR0rMN"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
         "name": "Ring, n\u00e5r du har tid",
         "url": "https://open.spotify.com/album/4YkLjRt3x0ppUXeI9yIWyy"
       },
@@ -667,22 +683,6 @@
       "duration_ms": 394340,
       "name": "Ring, n\u00e5r du har tid",
       "url": "https://open.spotify.com/track/5Ptfc4dFINCiNvxh8gbGI4"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
-        "name": "S\u00f8vnl\u00f8s",
-        "url": "https://open.spotify.com/album/7DmRBNaNbulvvaYJnKPoiN"
-      },
-      "artists": [
-        {
-          "name": "Fri\u00f0a Saiya",
-          "url": "https://open.spotify.com/artist/6IiXrasPoQjldn8FF3N7Mm"
-        }
-      ],
-      "duration_ms": 149304,
-      "name": "S\u00f8vnl\u00f8s",
-      "url": "https://open.spotify.com/track/5Yl5GYYL1r9BYQMJCR0rMN"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -903,22 +903,6 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "Alt hvad jeg vil",
-        "url": "https://open.spotify.com/album/1TqxFYrfpBc3OYJTPatQhF"
-      },
-      "artists": [
-        {
-          "name": "Von Quar",
-          "url": "https://open.spotify.com/artist/5B7f5pkLEMpnY20go77xX3"
-        }
-      ],
-      "duration_ms": 224980,
-      "name": "Alt hvad jeg vil",
-      "url": "https://open.spotify.com/track/7LXkZBJYXjXIYCV9sUpNNk"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
         "name": "Det, Man Vander, Vokser",
         "url": "https://open.spotify.com/album/6E6WiXDFMhMxLO4FjAdH6r"
       },
@@ -935,6 +919,22 @@
       "duration_ms": 171614,
       "name": "Solrig Altan",
       "url": "https://open.spotify.com/track/5t9Zq4DT9FtqXOqB5Vl4bI"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "Alt hvad jeg vil",
+        "url": "https://open.spotify.com/album/1TqxFYrfpBc3OYJTPatQhF"
+      },
+      "artists": [
+        {
+          "name": "Von Quar",
+          "url": "https://open.spotify.com/artist/5B7f5pkLEMpnY20go77xX3"
+        }
+      ],
+      "duration_ms": 224980,
+      "name": "Alt hvad jeg vil",
+      "url": "https://open.spotify.com/track/7LXkZBJYXjXIYCV9sUpNNk"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -959,22 +959,6 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "En Stor Lykkelig Familie",
-        "url": "https://open.spotify.com/album/2EwuPoBKkcHDwIx6xTH4Vh"
-      },
-      "artists": [
-        {
-          "name": "Mathias Ranch",
-          "url": "https://open.spotify.com/artist/1mWocDhzyzvNZJD0T2poQ8"
-        }
-      ],
-      "duration_ms": 195777,
-      "name": "En Stor Lykkelig Familie",
-      "url": "https://open.spotify.com/track/4djG0CzBPUSugXvokqz3mr"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
         "name": "S\u00e6tter Alt P\u00e5 Spil",
         "url": "https://open.spotify.com/album/6ZnTQdsr38N6WkW7O98ZDA"
       },
@@ -991,18 +975,18 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
-        "name": "August",
-        "url": "https://open.spotify.com/album/3pPCyjrhrxAO7PC4JI2STb"
+        "name": "En Stor Lykkelig Familie",
+        "url": "https://open.spotify.com/album/2EwuPoBKkcHDwIx6xTH4Vh"
       },
       "artists": [
         {
-          "name": "August H\u00f8yen",
-          "url": "https://open.spotify.com/artist/3nvGdNkcrq1IYHgJBw28Nm"
+          "name": "Mathias Ranch",
+          "url": "https://open.spotify.com/artist/1mWocDhzyzvNZJD0T2poQ8"
         }
       ],
-      "duration_ms": 195988,
-      "name": "Hvad Med Mig",
-      "url": "https://open.spotify.com/track/7vdrHqdOQ7TuZSngyiIiTx"
+      "duration_ms": 195777,
+      "name": "En Stor Lykkelig Familie",
+      "url": "https://open.spotify.com/track/4djG0CzBPUSugXvokqz3mr"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -1023,6 +1007,22 @@
       "duration_ms": 168469,
       "name": "Jeg h\u00e5ber (feat. Mekdes)",
       "url": "https://open.spotify.com/track/7grS76cFWGhWDnlkA9DkxO"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
+        "name": "August",
+        "url": "https://open.spotify.com/album/3pPCyjrhrxAO7PC4JI2STb"
+      },
+      "artists": [
+        {
+          "name": "August H\u00f8yen",
+          "url": "https://open.spotify.com/artist/3nvGdNkcrq1IYHgJBw28Nm"
+        }
+      ],
+      "duration_ms": 195988,
+      "name": "Hvad Med Mig",
+      "url": "https://open.spotify.com/track/7vdrHqdOQ7TuZSngyiIiTx"
     },
     {
       "added_at": "2026-12-07 11:24:07",
@@ -1127,6 +1127,22 @@
     {
       "added_at": "2026-12-07 11:24:07",
       "album": {
+        "name": "Heliumtanker",
+        "url": "https://open.spotify.com/album/5Aa18monSfhQj9wVnkI9Br"
+      },
+      "artists": [
+        {
+          "name": "Marcus.wav",
+          "url": "https://open.spotify.com/artist/2IwoU1JvxmNCdD1i69FmKr"
+        }
+      ],
+      "duration_ms": 164000,
+      "name": "Heliumtanker",
+      "url": "https://open.spotify.com/track/2bm8pFI3ZPsZxRpxgBr85D"
+    },
+    {
+      "added_at": "2026-12-07 11:24:07",
+      "album": {
         "name": "Barn Af Venedig",
         "url": "https://open.spotify.com/album/7md2UVqllUni4xa7373rXi"
       },
@@ -1155,22 +1171,6 @@
       "duration_ms": 179200,
       "name": "T\u00e6nker Du P\u00e5 Mig?",
       "url": "https://open.spotify.com/track/5IC0GWUBVd52Q4EkTciuet"
-    },
-    {
-      "added_at": "2026-12-07 11:24:07",
-      "album": {
-        "name": "Heliumtanker",
-        "url": "https://open.spotify.com/album/5Aa18monSfhQj9wVnkI9Br"
-      },
-      "artists": [
-        {
-          "name": "Marcus.wav",
-          "url": "https://open.spotify.com/artist/2IwoU1JvxmNCdD1i69FmKr"
-        }
-      ],
-      "duration_ms": 164000,
-      "name": "Heliumtanker",
-      "url": "https://open.spotify.com/track/2bm8pFI3ZPsZxRpxgBr85D"
     },
     {
       "added_at": "2026-12-07 11:24:07",

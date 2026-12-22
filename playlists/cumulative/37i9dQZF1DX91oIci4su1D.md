@@ -4,7 +4,7 @@
 
 > 🫧 when everything lifts to a higher state 🫧 Armin Van Buuren in cover
 
-1,424 songs - 3 day 12 hr 51 min
+1,425 songs - 3 day 12 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1026,6 +1026,7 @@
 | [Riverside](https://open.spotify.com/track/3GQ0DStEyr87WqgpZ0vNw2) | [John O'Callaghan](https://open.spotify.com/artist/6H2JQ8igAAa5UBr2u496mb) | [Riverside](https://open.spotify.com/album/6wts2eujrZVvoR8GiXVJW2) | 3:52 | 2023-09-08 | 2025-03-22 |
 | [Road To Nowhere](https://open.spotify.com/track/35BmsYzLgajLCrvMxJqlA4) | [Jaytech](https://open.spotify.com/artist/5mpJ1Z8BYEOG0rrdO4a2nG) | [Galactic EP](https://open.spotify.com/album/2NDUH8BaU7LGifaMCt8NUV) | 4:12 | 2021-12-17 | 2022-04-02 |
 | [Rocket Surgery](https://open.spotify.com/track/1a8k7S9KHEkwSTq5O3dCC9) | [Robert Nickson](https://open.spotify.com/artist/0dMK3g7XAApwIpLTyE7mqJ) | [Rocket Surgery](https://open.spotify.com/album/0453U2KtXxgGHTr6Qa8hZz) | 3:40 | 2022-10-28 | 2023-06-10 |
+| [Ronconoise](https://open.spotify.com/track/7E0vPThcTDFWezekdHAhVs) | [Alessandra Roncone](https://open.spotify.com/artist/7tGyfFJ7b1VYAeQISUoz6p), [Indecent Noise](https://open.spotify.com/artist/6g3WgXMkGuNv3fKtXvz6wA) | [Ronconoise](https://open.spotify.com/album/4ZDEV0BGGvJ1Q01twBkUHb) | 3:22 | 2026-12-17 |  |
 | [Rude Place](https://open.spotify.com/track/3jaCvMRb5sDRzZsNy6Xm3l) | [Tomcraft](https://open.spotify.com/artist/2E4lzxgBnCEqLawsXeRKWp) | [Rude Place](https://open.spotify.com/album/63pizMS8BZrBvtxMhpbHPX) | 3:09 | 2024-03-15 | 2024-07-13 |
 | [Rule the World](https://open.spotify.com/track/40CYx4lfcMUF1TgYCm55MO) | [Laura van Dam](https://open.spotify.com/artist/6gmecOfbzCBnKd3OGkCQuz), [P.O.U](https://open.spotify.com/artist/04vxVTBTwAFFbMFl1cvcZs), [Jamie Lee Harrison](https://open.spotify.com/artist/7oREWyPlq9Cmova78N4rgQ) | [Rule the World](https://open.spotify.com/album/3N0uGCbg8muyC5hHbl1NOi) | 3:29 | 2024-12-06 | 2026-07-03 |
 | [Run & Hide](https://open.spotify.com/track/4FiHdM1KtAJVE7CaZxnSK1) | [Marco V](https://open.spotify.com/artist/24xpaWFyBOwoB8lBBolWzv) | [Run & Hide](https://open.spotify.com/album/5yGEKyr9VIbc3NgwtZaSUL) | 3:18 | 2022-04-22 | 2022-06-11 |
@@ -1097,7 +1098,7 @@
 | [Slowmotion VII](https://open.spotify.com/track/1nEecV1N4v3XEO0ZhJDBaB) | [Solarstone](https://open.spotify.com/artist/1PfOXooPSLQhOTNZGrXM90), [Orkidea](https://open.spotify.com/artist/0aXrPFaq0OZY0Iv87lEWR7) | [Slowmotion VII](https://open.spotify.com/album/3JOviGmE4oDOT7bzoZxYKG) | 4:22 | 2026-05-29 | 2026-06-23 |
 | [So High](https://open.spotify.com/track/67SAX00LcC9MYNSVwEnGpZ) | [Farius](https://open.spotify.com/artist/76hZkywgIhbcrNft5bToXZ) | [So High](https://open.spotify.com/album/705VLLvTncBsuwwNpIdUo1) | 4:12 | 2024-06-21 | 2024-08-31 |
 | [Sober \- David Rust Remix](https://open.spotify.com/track/6glKu8bYu3zhm7GjtoZbR4) | [Ben Nicky](https://open.spotify.com/artist/3Bd1phrOZJuCev9U0bzdtA), [Hix](https://open.spotify.com/artist/5aPDZDLHc63XbN7YbLdTIO), [Tori Smith](https://open.spotify.com/artist/2cmtBSw2XFP9YGc4m20gwU), [David Rust](https://open.spotify.com/artist/31PQANabd071TUYth7bG5n) | [Sober \(David Rust Remix\)](https://open.spotify.com/album/51mCvmRkmW9OAoX6epxb4M) | 3:12 | 2025-08-08 | 2025-10-18 |
-| [Solar](https://open.spotify.com/track/3oKC8jnaFOkFOn6OchJBHu) | [Abstract Vision](https://open.spotify.com/artist/38ll04WO5aX23GmDvdneOr) | [Future Sound EP Vol\. 31](https://open.spotify.com/album/1sVkCAjGOB6RbFAUaOlbXh) | 2:57 | 2026-12-17 |  |
+| [Solar](https://open.spotify.com/track/3oKC8jnaFOkFOn6OchJBHu) | [Abstract Vision](https://open.spotify.com/artist/38ll04WO5aX23GmDvdneOr) | [Future Sound EP Vol\. 31](https://open.spotify.com/album/1sVkCAjGOB6RbFAUaOlbXh) | 2:57 | 2026-12-17 | 2026-12-22 |
 | [Solar Express](https://open.spotify.com/track/6ttxvrDLx2B9v38AFZt9aE) | [Richard Durand](https://open.spotify.com/artist/7wne8sUhTAJdIsnuO4GjnR) | [Solar Express](https://open.spotify.com/album/3XrL5H1EgXKnRsGcn38Z34) | 3:57 | 2023-06-23 | 2024-07-13 |
 | [Solarcoaster \- SUPERSTRINGS Emotional Rollercoaster Remix](https://open.spotify.com/track/6WJbxDswVnU6S8efA3lfmp) | [Solarstone](https://open.spotify.com/artist/1PfOXooPSLQhOTNZGrXM90), [SUPERSTRINGS](https://open.spotify.com/artist/0WDwBVGmUjf7eJUKDpecYz) | [Solarcoaster \(SUPERSTRINGS Emotional Rollercoaster Remix\)](https://open.spotify.com/album/5GoGsAfSr2SwzL4bddRJzQ) | 3:18 | 2026-07-23 | 2026-09-04 |
 | [solo \- KETTAMA remix](https://open.spotify.com/track/2cmtyqW7yIflk6OEQDH2G6) | [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4), [Fred again..](https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe), [Blanco](https://open.spotify.com/artist/5FxsPS1K61fHEVB3FNZw6Y) | [solo \(KETTAMA remix\)](https://open.spotify.com/album/1P3t63miBEpa4OqlIipdSB) | 4:20 | 2026-06-23 |  |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9mHcd54VItZ.md) - [plain]
 
 > The best new and classic South African Rock\. Cover: Vreemd
 
-[Spotify](https://open.spotify.com/user/spotify) - 29,078 likes - 50 songs - 2 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 29,081 likes - 50 songs - 2 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,9 +44,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9mHcd54VItZ.md) - [plain]
 | 34 | [By Jou](https://open.spotify.com/track/4C8xraIkYwd4Iq1Na4jx6q) | [Zaan Sonnekus](https://open.spotify.com/artist/1QsjWZGFjaIYKyvxaQUJuR) | [By Jou](https://open.spotify.com/album/3WBPVjsyDeQabBrLz4c0gi) | 3:20 |
 | 35 | [Too Bad](https://open.spotify.com/track/61BxF64i3cWiV3qNIxdndA) | [VlaMaste](https://open.spotify.com/artist/6rN6GjRQQ1Zhi6XjcBtQp7) | [Too Bad](https://open.spotify.com/album/1VX5hKU3Mbn75FtvDFhoFv) | 3:10 |
 | 36 | [Aktuele Sake](https://open.spotify.com/track/271svPyW4FFl01FgHOzLQE) | [Kaart Blaansje](https://open.spotify.com/artist/7eKE04GW2tJo88RDcw7sP9) | [Aktuele Sake](https://open.spotify.com/album/2kBUh3RgH0sVTTyAzN0VXT) | 4:58 |
-| 37 | [Nagmerries \(Bye Bye Baby\)](https://open.spotify.com/track/4poZabWtPpWp5CL2r3rbxg) | [Francois van Coke](https://open.spotify.com/artist/7pJtnZQLPJmqzVfdIz7eFF) | [Nagmerries \(Bye Bye Baby\)](https://open.spotify.com/album/5yoF31BDX5GJeFY9v7TaPF) | 2:52 |
+| 37 | [Sweef](https://open.spotify.com/track/67HdShOHVANbkpkYkAAk24) | [GSTRiNG](https://open.spotify.com/artist/7x8i7WdBTZtFV2VbvIoDM5) | [Sweef](https://open.spotify.com/album/3CWmDxbp2dPy8L0YV4wEw1) | 3:25 |
 | 38 | [Verwag](https://open.spotify.com/track/13xa30KT5OsWNeUlBpeEhK) | [Tot Stilstand](https://open.spotify.com/artist/7DLmVHAVKRMGZuA1KEk11S) | [Verwag](https://open.spotify.com/album/1Joq6pbiJBQh0OwsqDiXdI) | 3:22 |
-| 39 | [Sweef](https://open.spotify.com/track/67HdShOHVANbkpkYkAAk24) | [GSTRiNG](https://open.spotify.com/artist/7x8i7WdBTZtFV2VbvIoDM5) | [Sweef](https://open.spotify.com/album/3CWmDxbp2dPy8L0YV4wEw1) | 3:25 |
+| 39 | [Nagmerries \(Bye Bye Baby\)](https://open.spotify.com/track/4poZabWtPpWp5CL2r3rbxg) | [Francois van Coke](https://open.spotify.com/artist/7pJtnZQLPJmqzVfdIz7eFF) | [Nagmerries \(Bye Bye Baby\)](https://open.spotify.com/album/5yoF31BDX5GJeFY9v7TaPF) | 2:52 |
 | 40 | [Kruispad](https://open.spotify.com/track/16WvxcWwG3Op0hIclKRLrO) | [RAAF](https://open.spotify.com/artist/66vg0qEPZEfpw4hZcrzsGi) | [Kruispad](https://open.spotify.com/album/4AcQbCsXHEqxN8DdevvjbS) | 6:11 |
 | 41 | [Die Reënmasjien](https://open.spotify.com/track/15zECs6Gbi1MFSKdxEUZ1F) | [Spoegwolf](https://open.spotify.com/artist/6o4TnAxiqaQfZMLl55NFdn) | [Kleiner](https://open.spotify.com/album/1LYVEZzgNtSpZKK4k4xOnS) | 3:13 |
 | 42 | [Sorry Oom](https://open.spotify.com/track/6EqZOxqlK1SKiZsPqdUM6e) | [Zaan Sonnekus](https://open.spotify.com/artist/1QsjWZGFjaIYKyvxaQUJuR) | [Sorry Oom](https://open.spotify.com/album/5Onmk1Xqtm9KufnrToxAeH) | 2:32 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9mHcd54VItZ.md) - [plain]
 | 49 | [Pose](https://open.spotify.com/track/1EEZ2F8L9dwVhWIgRtRsp2) | [Blush](https://open.spotify.com/artist/3KUgWcAo6tBZwJPGMpgn1F) | [Pose](https://open.spotify.com/album/4dnXR7WoTbMXPs8vt03NkY) | 3:22 |
 | 50 | [Pikkewynstraat](https://open.spotify.com/track/6kHnBVq4migU2NmT7JUVPI) | [Zoé](https://open.spotify.com/artist/2J1JhQzNtZ3RURghA5aF65) | [Pikkewynstraat](https://open.spotify.com/album/3qP7RP6ZB8dG83L3FjLAv0) | 3:00 |
 
-Snapshot ID: `AAAAADKcClXT8E10MfBEGqVaNuRbuy/Y`
+Snapshot ID: `AAAAAKjZAMrmbN50NnE6FeaJTHrFEHUY`

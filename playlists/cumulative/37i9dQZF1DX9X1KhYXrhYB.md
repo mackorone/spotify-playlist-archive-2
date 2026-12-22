@@ -4,7 +4,7 @@
 
 > Secrets will be spilled\. Listen to the music from Yellowjackets, now streaming on Paramount+.
 
-157 songs - 10 hr 14 min
+162 songs - 10 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -148,11 +148,15 @@
 | [The World I Know](https://open.spotify.com/track/1HSVpIU0XU1WuwiBLBWAZd) | [Collective Soul](https://open.spotify.com/artist/4e5V1Q2dKCzbLVMQ8qbTn6) | [Collective Soul](https://open.spotify.com/album/6zGQoUd5QQ65xMx5OycFgE) | 4:15 | 2023-05-26 |  |
 | [These Are Days](https://open.spotify.com/track/786h4kDeZiX5nYvOwA3wtE) | [10,000 Maniacs](https://open.spotify.com/artist/0MBIKH9DjtBkv8O3nS6szj) | [Our Time in Eden](https://open.spotify.com/album/0jtmYtkmyrMDpo7M2FTzZ2) | 3:39 | 2023-05-26 |  |
 | [This Is How We Do It](https://open.spotify.com/track/6uQKuonTU8VKBz5SHZuQXD) | [Montell Jordan](https://open.spotify.com/artist/0iVrCROxeyon7MZUW3MfzT), [Wino](https://open.spotify.com/artist/2UEm3mXEPGyxeWQJYc8WSx) | [This Is How We Do It](https://open.spotify.com/album/4GZFWGyRE8SfRw8wEu3WoL) | 3:58 | 2023-05-26 |  |
+| [Till It All Comes Burning Down \(Original Song From The TV Series Yellowjackets\)](https://open.spotify.com/track/0gAOGwOu9QTPM0B0emUf3R) | [Craig Wedren](https://open.spotify.com/artist/4GPehFTPUP3j8J8ULlpqWh), [Anna Waronker](https://open.spotify.com/artist/4TAV6oFZ5ARdlybbpFAFri) | [Till It All Comes Burning Down \(Original Song From The TV Series Yellowjackets\)](https://open.spotify.com/album/17a74p0lNaF9aKke70DeK9) | 2:59 | 2026-12-21 |  |
 | [Today](https://open.spotify.com/track/1XPta4VLT78HQnVFd1hlsK) | [The Smashing Pumpkins](https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i) | [\(Rotten Apples\) The Smashing Pumpkins Greatest Hits](https://open.spotify.com/album/1cUnNrx2TxvrpwPRtvpGwn) | 3:22 | 2023-05-26 |  |
+| [Truly Madly Deeply](https://open.spotify.com/track/2ntpyUU3itxHWcJnOJmVic) | [Savage Garden](https://open.spotify.com/artist/3NRFinRTEqUCfaTTZmk8ek) | [Savage Garden \(Original Version\)](https://open.spotify.com/album/0980NRxcxOXllQhJQ8iPu4) | 4:36 | 2026-12-21 |  |
 | [Uninvited](https://open.spotify.com/track/7c1iI6dwdCpHGYT8DGEfab) | [Alanis Morissette](https://open.spotify.com/artist/6ogn9necmbUdCppmNnGOdi) | [The Collection \(Standard Edition\)](https://open.spotify.com/album/4N7LuZYpstQrtcHIoOKzqg) | 4:36 | 2023-05-26 |  |
 | [Vienna](https://open.spotify.com/track/3cbLm923IeoVDOMEPOfosc) | [Ultravox](https://open.spotify.com/artist/3iUjRVvYCsMfz7tuAQtBDI) | [The Collection](https://open.spotify.com/album/5CoUCJmVlRuGJUKjx8Zh4T) | 4:38 | 2023-05-26 |  |
 | [Virtual Insanity](https://open.spotify.com/track/24SUWisv2lYQiB3bVpE1sn) | [Jamiroquai](https://open.spotify.com/artist/6J7biCazzYhU3gM9j1wfid) | [Pop Music: The Modern Era 1976\-1999](https://open.spotify.com/album/0Jh7XIEQrNQAXm7a6hbJ1h) | 3:47 | 2025-02-14 |  |
+| [Walkin' On The Sun](https://open.spotify.com/track/5kE47kpoZ7qs0jNQbqWOvU) | [Smash Mouth](https://open.spotify.com/artist/2iEvnFsWxR0Syqu2JNopAd) | [Walkin' On The Sun](https://open.spotify.com/album/7CaTN2gKvpkiNWT0Urwl5x) | 3:24 | 2026-12-21 |  |
 | [Wandering Star](https://open.spotify.com/track/7h14W1uQK7sjpVI1oVTobt) | [Portishead](https://open.spotify.com/artist/6liAMWkVf5LH7YR9yfFy1Y) | [Dummy](https://open.spotify.com/album/3539EbNgIdEDGBKkUf4wno) | 4:53 | 2026-11-27 |  |
+| [Waterfalls](https://open.spotify.com/track/6qspW4YKycviDFjHBOaqUY) | [TLC](https://open.spotify.com/artist/0TImkz4nPqjegtVSMZnMRq) | [Crazysexycool](https://open.spotify.com/album/5eg56dCpFn32neJak2vk0f) | 4:39 | 2026-12-21 |  |
 | [What If...](https://open.spotify.com/track/3qZgd4HWXOdAabUK4OCQTf) | [Dore Soul](https://open.spotify.com/artist/75MOaB7tN9qveuE1xtpqdm) | [The New Shit](https://open.spotify.com/album/4xPqDWxiHDO75FrTko7CIP) | 3:39 | 2023-05-26 |  |
 | [What's Up?](https://open.spotify.com/track/0jWgAnTrNZmOGmqgvHhZEm) | [4 Non Blondes](https://open.spotify.com/artist/0Je74SitssvJg1w4Ra2EK7) | [Bigger, Better, Faster, More !](https://open.spotify.com/album/2P8M5eo4zWFD0JJtH4D0iA) | 4:55 | 2023-05-26 |  |
 | [When I Go Walking](https://open.spotify.com/track/598xDgAdZrcgGl8enCL9Qi) | [Popecoke](https://open.spotify.com/artist/7eymBgyW6fYpsZbDWonk2k) | [Popecoke](https://open.spotify.com/album/1Gnb0IRbTRUVVTL2ybfucV) | 2:03 | 2023-05-26 |  |
@@ -163,6 +167,7 @@
 | [Won’t Waste a Day](https://open.spotify.com/track/3dUo2qhuZx03K02Jnv3SKV) | [James Donald Davies](https://open.spotify.com/artist/1VbN7BZ3ZZgjrANSvVvTmE), [Martin Jackson](https://open.spotify.com/artist/6mi6nkoO97luQdYIoRYzf0) | [Psychedelic Pop 2](https://open.spotify.com/album/3zLkJUCVZR7bvEBkmextsF) | 2:52 | 2023-05-26 |  |
 | [Your Good Girl's Gonna Go Bad](https://open.spotify.com/track/4pWTSkhzqCGHycPO51SBDY) | [Tammy Wynette](https://open.spotify.com/artist/1LFKKuzn302wp15dYH28id) | [Tears Of Fire: The 25th Anniversary Collection](https://open.spotify.com/album/4yyvXQaZrk45jH6tzvGPwg) | 2:01 | 2025-04-14 |  |
 | [Your Woman](https://open.spotify.com/track/4ACxa9buEUnOdYEoPcnMpi) | [White Town](https://open.spotify.com/artist/1MPcILKoMCJym9KscdYxuM) | [Women In Technology](https://open.spotify.com/album/3Xp1KG3G31VGZgV8JpMSX6) | 4:19 | 2023-05-26 |  |
+| [Youth Gone Wild](https://open.spotify.com/track/37Vzad7uGm0I9zJIFXlT4b) | [Skid Row](https://open.spotify.com/artist/4opTS86dN9uO313J9CE8xg) | [Skid Row](https://open.spotify.com/album/0L5J7BLU1AKDuSewTMpw7E) | 3:18 | 2026-12-21 |  |
 | [YSFP](https://open.spotify.com/track/0r66FLyffYcEnGTgchbMqS) | [Red Ribbon](https://open.spotify.com/artist/3GmA6wWF7cBW2aX69u699R) | [Red Ribbon](https://open.spotify.com/album/1HQzSsA461ER3UJY9GIZvd) | 4:13 | 2025-04-14 |  |
 | [Zombie](https://open.spotify.com/track/7EZC6E7UjZe63f1jRmkWxt) | [The Cranberries](https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9) | [No Need To Argue \(The Complete Sessions 1994\-1995\)](https://open.spotify.com/album/1Bwo9JkbVwxGyvtQNMRK21) | 5:06 | 2023-05-26 |  |
 

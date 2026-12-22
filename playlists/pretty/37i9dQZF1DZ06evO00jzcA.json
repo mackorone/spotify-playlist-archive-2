@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 488913,
+  "num_followers": 488953,
   "original_name": "This Is KISS",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayXJAAAAAAB23Eh40e3hwqf2Vs8McchP",
+  "snapshot_id": "aycagAAAAADST98H2n6x3WpFcom3vmgz",
   "tracks": [
     {
       "added_at": null,
@@ -239,22 +239,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Creatures Of The Night (40th Anniversary / Super Deluxe)",
-        "url": "https://open.spotify.com/album/5jK7ZZGXUBfttfclUNUmnS"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 254613,
-      "name": "I Love It Loud - 2022 Remastered",
-      "url": "https://open.spotify.com/track/600p5yFQWKHxqEvejm6GfN"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Rock And Roll Over (2026 Remaster)",
         "url": "https://open.spotify.com/album/48O0VOhpk7h4vH7Qg4OjJJ"
       },
@@ -267,6 +251,22 @@
       "duration_ms": 216360,
       "name": "Hard Luck Woman - 2026 Remaster",
       "url": "https://open.spotify.com/track/42zp17fHak07BbO2OuE9Cm"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Creatures Of The Night (40th Anniversary / Super Deluxe)",
+        "url": "https://open.spotify.com/album/5jK7ZZGXUBfttfclUNUmnS"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 254613,
+      "name": "I Love It Loud - 2022 Remastered",
+      "url": "https://open.spotify.com/track/600p5yFQWKHxqEvejm6GfN"
     },
     {
       "added_at": null,
@@ -287,22 +287,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Asylum",
-        "url": "https://open.spotify.com/album/0WDUDVt1ZYTJX8KPwH3ast"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 235933,
-      "name": "Tears Are Falling",
-      "url": "https://open.spotify.com/track/1hxt3chzYLAzS4NmSSi5A3"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Destroyer",
         "url": "https://open.spotify.com/album/59plsPcJYFlSA5ImekNQJ0"
       },
@@ -315,6 +299,22 @@
       "duration_ms": 169026,
       "name": "Shout It Out Loud",
       "url": "https://open.spotify.com/track/3qyHjQ1zTLvPeA99CP3K9N"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Asylum",
+        "url": "https://open.spotify.com/album/0WDUDVt1ZYTJX8KPwH3ast"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 235933,
+      "name": "Tears Are Falling",
+      "url": "https://open.spotify.com/track/1hxt3chzYLAzS4NmSSi5A3"
     },
     {
       "added_at": null,
@@ -440,9 +440,9 @@
           "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
         }
       ],
-      "duration_ms": 240493,
-      "name": "Domino",
-      "url": "https://open.spotify.com/track/7IGNqVaujuSXS3t9QBby3n"
+      "duration_ms": 279066,
+      "name": "Every Time I Look At You",
+      "url": "https://open.spotify.com/track/0ute0e8bY0FmSEIqDfhrBJ"
     },
     {
       "added_at": null,
@@ -504,9 +504,9 @@
           "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
         }
       ],
-      "duration_ms": 279066,
-      "name": "Every Time I Look At You",
-      "url": "https://open.spotify.com/track/0ute0e8bY0FmSEIqDfhrBJ"
+      "duration_ms": 240493,
+      "name": "Domino",
+      "url": "https://open.spotify.com/track/7IGNqVaujuSXS3t9QBby3n"
     },
     {
       "added_at": null,
@@ -687,22 +687,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Creatures Of The Night",
-        "url": "https://open.spotify.com/album/5fMNBSecex43kyvmPIkxqW"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 243866,
-      "name": "Creatures Of The Night - 2022 Remastered",
-      "url": "https://open.spotify.com/track/0pd7tyhNtTKOySAvbDDbVV"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Lick It Up",
         "url": "https://open.spotify.com/album/0dD1SMOKBDV1qBadcovw30"
       },
@@ -715,6 +699,22 @@
       "duration_ms": 274573,
       "name": "All Hell's Breakin' Loose",
       "url": "https://open.spotify.com/track/5YbJw4lz5qmYCQgmykL9YF"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Creatures Of The Night",
+        "url": "https://open.spotify.com/album/5fMNBSecex43kyvmPIkxqW"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 243866,
+      "name": "Creatures Of The Night - 2022 Remastered",
+      "url": "https://open.spotify.com/track/0pd7tyhNtTKOySAvbDDbVV"
     },
     {
       "added_at": null,
@@ -735,22 +735,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Rock And Roll Over (2026 Remaster)",
-        "url": "https://open.spotify.com/album/48O0VOhpk7h4vH7Qg4OjJJ"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 185506,
-      "name": "I Want You - 2026 Remaster",
-      "url": "https://open.spotify.com/track/2B34zap6PCxHxPbS4vaje6"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "MTV Unplugged",
         "url": "https://open.spotify.com/album/5rf66ReWkobYT88G0Ky52y"
       },
@@ -763,6 +747,22 @@
       "duration_ms": 207600,
       "name": "Goin' Blind - Live From MTV Unplugged/1995",
       "url": "https://open.spotify.com/track/0iX0reYVBCXyLfPg6zgyP9"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Rock And Roll Over (2026 Remaster)",
+        "url": "https://open.spotify.com/album/48O0VOhpk7h4vH7Qg4OjJJ"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 185506,
+      "name": "I Want You - 2026 Remaster",
+      "url": "https://open.spotify.com/track/2B34zap6PCxHxPbS4vaje6"
     },
     {
       "added_at": null,
@@ -803,8 +803,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Smashes, Thrashes & Hits",
-        "url": "https://open.spotify.com/album/3Lh4LR8zXHUAq1ntllcx7u"
+        "name": "MTV Unplugged",
+        "url": "https://open.spotify.com/album/5rf66ReWkobYT88G0Ky52y"
       },
       "artists": [
         {
@@ -812,9 +812,9 @@
           "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
         }
       ],
-      "duration_ms": 229391,
-      "name": "Let's Put The X In Sex",
-      "url": "https://open.spotify.com/track/7AgwwwfBOVFieVbEkouUeY"
+      "duration_ms": 175013,
+      "name": "Beth - Live From MTV Unplugged/1995",
+      "url": "https://open.spotify.com/track/5cPISbao7sZ27Cxj3la7lT"
     }
   ],
   "unique_name": "This Is KISS",

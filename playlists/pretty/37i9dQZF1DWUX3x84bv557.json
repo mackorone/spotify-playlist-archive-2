@@ -1,12 +1,12 @@
 {
   "description": "Frisse Nederlandse pop. Cover: Brace",
-  "num_followers": 245692,
+  "num_followers": 245678,
   "original_name": "Je Moerstaal",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANnTDprtISDqnLXi7sJE6qoKq74H",
+  "snapshot_id": "AAAAAA4YPHH3sk6tKpc3L+VXxPqmMeI0",
   "tracks": [
     {
       "added_at": "2026-12-17 23:01:41",
@@ -87,22 +87,6 @@
     {
       "added_at": "2026-12-17 23:01:41",
       "album": {
-        "name": "Vliegen Naar De Maan",
-        "url": "https://open.spotify.com/album/5xxspvcCCR0odGiBWpjx3V"
-      },
-      "artists": [
-        {
-          "name": "Max Bolhuis",
-          "url": "https://open.spotify.com/artist/0s350tLzNbk3Vj7rwZHXSI"
-        }
-      ],
-      "duration_ms": 151698,
-      "name": "Vliegen Naar De Maan",
-      "url": "https://open.spotify.com/track/3UseszUqw1BuIYN9pEH4vX"
-    },
-    {
-      "added_at": "2026-12-17 23:01:41",
-      "album": {
         "name": "Blijf Bij Mij",
         "url": "https://open.spotify.com/album/6I03uyttbMLbqNygx2QRYv"
       },
@@ -171,22 +155,6 @@
     {
       "added_at": "2026-12-17 23:01:41",
       "album": {
-        "name": "Pixels",
-        "url": "https://open.spotify.com/album/4zNayCFqsADZZnZ23un8AO"
-      },
-      "artists": [
-        {
-          "name": "Lien",
-          "url": "https://open.spotify.com/artist/6KkwDJQvbq31soCAxaOOuW"
-        }
-      ],
-      "duration_ms": 178656,
-      "name": "Pixels",
-      "url": "https://open.spotify.com/track/49R4NFzCA6D10nx4fqdv68"
-    },
-    {
-      "added_at": "2026-12-17 23:01:41",
-      "album": {
         "name": "Dat Ik Je Zie",
         "url": "https://open.spotify.com/album/7E6x182kA3x2OYMWYQ6KZS"
       },
@@ -203,38 +171,6 @@
       "duration_ms": 160236,
       "name": "Dat Ik Je Zie",
       "url": "https://open.spotify.com/track/64vwRYnUDKYLFMyeioYbgc"
-    },
-    {
-      "added_at": "2026-12-17 23:01:41",
-      "album": {
-        "name": "Kleine onmacht",
-        "url": "https://open.spotify.com/album/3wpc3KvXGEIr42rhBxMR5j"
-      },
-      "artists": [
-        {
-          "name": "Paskal Jakobsen",
-          "url": "https://open.spotify.com/artist/22shUi37uDfZmZQ8H6YuWr"
-        }
-      ],
-      "duration_ms": 220309,
-      "name": "Een plekje voor jou",
-      "url": "https://open.spotify.com/track/5XuqYG9dlFW5FibNXXOoLD"
-    },
-    {
-      "added_at": "2026-12-17 23:01:41",
-      "album": {
-        "name": "Vreemdeling",
-        "url": "https://open.spotify.com/album/0a2Z6Ld3hkaS1UuddZLZzN"
-      },
-      "artists": [
-        {
-          "name": "Nick Kruit",
-          "url": "https://open.spotify.com/artist/1mgurMrzrP5f9Z9q3UwJVl"
-        }
-      ],
-      "duration_ms": 166304,
-      "name": "Vreemdeling",
-      "url": "https://open.spotify.com/track/0lH9AlZr9ICpcL1ABwEGAS"
     },
     {
       "added_at": "2026-12-17 23:01:41",
@@ -299,22 +235,6 @@
     {
       "added_at": "2026-12-17 23:01:41",
       "album": {
-        "name": "Wachten op Gedoe (DELUXE)",
-        "url": "https://open.spotify.com/album/4HKYb5q687dzsPVXmPZR79"
-      },
-      "artists": [
-        {
-          "name": "Pommelien Thijs",
-          "url": "https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b"
-        }
-      ],
-      "duration_ms": 219480,
-      "name": "Blauwdruk",
-      "url": "https://open.spotify.com/track/1rsoDbDMs5xmTYEPSSj8lO"
-    },
-    {
-      "added_at": "2026-12-17 23:01:41",
-      "album": {
         "name": "Dromen In Blauw",
         "url": "https://open.spotify.com/album/0ShIebiswEZeg16I1mX2WN"
       },
@@ -327,6 +247,86 @@
       "duration_ms": 181687,
       "name": "Een Laatste Dans",
       "url": "https://open.spotify.com/track/5PJuE9ArAHb5kwavASpbcP"
+    },
+    {
+      "added_at": "2026-12-17 23:01:41",
+      "album": {
+        "name": "Vliegen Naar De Maan",
+        "url": "https://open.spotify.com/album/5xxspvcCCR0odGiBWpjx3V"
+      },
+      "artists": [
+        {
+          "name": "Max Bolhuis",
+          "url": "https://open.spotify.com/artist/0s350tLzNbk3Vj7rwZHXSI"
+        }
+      ],
+      "duration_ms": 151698,
+      "name": "Vliegen Naar De Maan",
+      "url": "https://open.spotify.com/track/3UseszUqw1BuIYN9pEH4vX"
+    },
+    {
+      "added_at": "2026-12-17 23:01:41",
+      "album": {
+        "name": "Pixels",
+        "url": "https://open.spotify.com/album/4zNayCFqsADZZnZ23un8AO"
+      },
+      "artists": [
+        {
+          "name": "Lien",
+          "url": "https://open.spotify.com/artist/6KkwDJQvbq31soCAxaOOuW"
+        }
+      ],
+      "duration_ms": 178656,
+      "name": "Pixels",
+      "url": "https://open.spotify.com/track/49R4NFzCA6D10nx4fqdv68"
+    },
+    {
+      "added_at": "2026-12-17 23:01:41",
+      "album": {
+        "name": "Kleine onmacht",
+        "url": "https://open.spotify.com/album/3wpc3KvXGEIr42rhBxMR5j"
+      },
+      "artists": [
+        {
+          "name": "Paskal Jakobsen",
+          "url": "https://open.spotify.com/artist/22shUi37uDfZmZQ8H6YuWr"
+        }
+      ],
+      "duration_ms": 220309,
+      "name": "Een plekje voor jou",
+      "url": "https://open.spotify.com/track/5XuqYG9dlFW5FibNXXOoLD"
+    },
+    {
+      "added_at": "2026-12-17 23:01:41",
+      "album": {
+        "name": "Vreemdeling",
+        "url": "https://open.spotify.com/album/0a2Z6Ld3hkaS1UuddZLZzN"
+      },
+      "artists": [
+        {
+          "name": "Nick Kruit",
+          "url": "https://open.spotify.com/artist/1mgurMrzrP5f9Z9q3UwJVl"
+        }
+      ],
+      "duration_ms": 166304,
+      "name": "Vreemdeling",
+      "url": "https://open.spotify.com/track/0lH9AlZr9ICpcL1ABwEGAS"
+    },
+    {
+      "added_at": "2026-12-17 23:01:41",
+      "album": {
+        "name": "Wachten op Gedoe (DELUXE)",
+        "url": "https://open.spotify.com/album/4HKYb5q687dzsPVXmPZR79"
+      },
+      "artists": [
+        {
+          "name": "Pommelien Thijs",
+          "url": "https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b"
+        }
+      ],
+      "duration_ms": 219480,
+      "name": "Blauwdruk",
+      "url": "https://open.spotify.com/track/1rsoDbDMs5xmTYEPSSj8lO"
     },
     {
       "added_at": "2026-12-17 23:01:41",

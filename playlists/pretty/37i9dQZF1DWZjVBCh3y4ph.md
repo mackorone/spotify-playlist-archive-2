@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZjVBCh3y4ph.md) - [plain]
 
 > Les hits zouk & kompa du moment\. Photo : DJ Kawest x Oswald
 
-[Spotify](https://open.spotify.com/user/spotify) - 98,250 likes - 40 songs - 2 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 98,263 likes - 40 songs - 2 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZjVBCh3y4ph.md) - [plain]
 | 39 | [Pa Ni Lajan](https://open.spotify.com/track/6BEL8Yhsr8MJANOsB827X0) | [Loïc Emboulé](https://open.spotify.com/artist/7BLv95GIAewL8GOsIM8qN4) | [Pa Ni Lajan](https://open.spotify.com/album/1G59mGYoqvDV9xYHnWsrOn) | 3:01 |
 | 40 | [FAUX](https://open.spotify.com/track/1ULhSwnzy5WqsaKmfxiBYm) | [Dj Luka](https://open.spotify.com/artist/6vC48LzZzD1DDzMUjedooF), [Algéric](https://open.spotify.com/artist/6V788FEftK2VvhtleSaPwY) | [FAUX](https://open.spotify.com/album/7fXkJSsEuZloanl8DH0ngn) | 3:12 |
 
-Snapshot ID: `AAAAAGe5x5lP2VfRMLR0JLmxcRh3O9KJ`
+Snapshot ID: `AAAAAFxyjOtTyMjNjzH7zAr6nCRDejrE`

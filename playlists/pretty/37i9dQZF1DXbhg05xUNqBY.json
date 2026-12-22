@@ -1,12 +1,12 @@
 {
   "description": "Let go and let God.",
-  "num_followers": 344638,
+  "num_followers": 344620,
   "original_name": "Be Still",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAARcY33XfkE5zIimADsa3fGsKNKG",
+  "snapshot_id": "AAAAAN8w3yDg15YXDtxKZdH+VeX9UaRc",
   "tracks": [
     {
       "added_at": "2026-12-07 12:00:19",
@@ -467,6 +467,22 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
+        "name": "Forty One",
+        "url": "https://open.spotify.com/album/4CyKRwvYNl98G8TtHCHWNV"
+      },
+      "artists": [
+        {
+          "name": "Samantha Ebert",
+          "url": "https://open.spotify.com/artist/0ETOPq7bpPG7rxYsV0MEzu"
+        }
+      ],
+      "duration_ms": 231504,
+      "name": "Forty One",
+      "url": "https://open.spotify.com/track/19ZQem15tyNYl8H4M40Th6"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
         "name": "Help Me Try (Acoustic Versions)",
         "url": "https://open.spotify.com/album/4uXsPyBoc9uEWxNNZUtMoJ"
       },
@@ -487,34 +503,18 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Forty One",
-        "url": "https://open.spotify.com/album/4CyKRwvYNl98G8TtHCHWNV"
+        "name": "God Has Done",
+        "url": "https://open.spotify.com/album/1ziaEKFSpubNis50aiMcrg"
       },
       "artists": [
         {
-          "name": "Samantha Ebert",
-          "url": "https://open.spotify.com/artist/0ETOPq7bpPG7rxYsV0MEzu"
+          "name": "Victor Thompson",
+          "url": "https://open.spotify.com/artist/5c0lDrNyT2RnFhujZpPIas"
         }
       ],
-      "duration_ms": 231504,
-      "name": "Forty One",
-      "url": "https://open.spotify.com/track/19ZQem15tyNYl8H4M40Th6"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
-        "name": "hallelujah, here i come",
-        "url": "https://open.spotify.com/album/48KJG4SV3GuU5Yq5R5hdZg"
-      },
-      "artists": [
-        {
-          "name": "sxxnt.",
-          "url": "https://open.spotify.com/artist/4T0c560DVGr1cAtE3reOP1"
-        }
-      ],
-      "duration_ms": 120416,
-      "name": "hallelujah, here i come",
-      "url": "https://open.spotify.com/track/43i6vsYy7pXUfl5c1d2ZG1"
+      "duration_ms": 179817,
+      "name": "God Has Done",
+      "url": "https://open.spotify.com/track/3k3Ax0x2M9OJGLOEtix5YB"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -539,18 +539,18 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "God Has Done",
-        "url": "https://open.spotify.com/album/1ziaEKFSpubNis50aiMcrg"
+        "name": "hallelujah, here i come",
+        "url": "https://open.spotify.com/album/48KJG4SV3GuU5Yq5R5hdZg"
       },
       "artists": [
         {
-          "name": "Victor Thompson",
-          "url": "https://open.spotify.com/artist/5c0lDrNyT2RnFhujZpPIas"
+          "name": "sxxnt.",
+          "url": "https://open.spotify.com/artist/4T0c560DVGr1cAtE3reOP1"
         }
       ],
-      "duration_ms": 179817,
-      "name": "God Has Done",
-      "url": "https://open.spotify.com/track/3k3Ax0x2M9OJGLOEtix5YB"
+      "duration_ms": 120416,
+      "name": "hallelujah, here i come",
+      "url": "https://open.spotify.com/track/43i6vsYy7pXUfl5c1d2ZG1"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -759,22 +759,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "You Prepare the Fire",
-        "url": "https://open.spotify.com/album/2QIQ0XXpJnwbfJ8OvlPABZ"
-      },
-      "artists": [
-        {
-          "name": "Zach Webb",
-          "url": "https://open.spotify.com/artist/7xY48N1Fs8R9DDKcUrevke"
-        }
-      ],
-      "duration_ms": 320908,
-      "name": "You Prepare the Fire",
-      "url": "https://open.spotify.com/track/726NUsPYYDXOG4TmkTpRpl"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Run To The Father",
         "url": "https://open.spotify.com/album/7DqousG33n8shoDydATEbl"
       },
@@ -791,6 +775,22 @@
       "duration_ms": 121133,
       "name": "Run To The Father",
       "url": "https://open.spotify.com/track/5QI270syTKgCLiUCdQ1KT3"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "You Prepare the Fire",
+        "url": "https://open.spotify.com/album/2QIQ0XXpJnwbfJ8OvlPABZ"
+      },
+      "artists": [
+        {
+          "name": "Zach Webb",
+          "url": "https://open.spotify.com/artist/7xY48N1Fs8R9DDKcUrevke"
+        }
+      ],
+      "duration_ms": 320908,
+      "name": "You Prepare the Fire",
+      "url": "https://open.spotify.com/track/726NUsPYYDXOG4TmkTpRpl"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -827,22 +827,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Seasons",
-        "url": "https://open.spotify.com/album/0kx2b0TYDAj9oA9JVi8jdN"
-      },
-      "artists": [
-        {
-          "name": "Ri-An",
-          "url": "https://open.spotify.com/artist/0q8s2UD3GPKFfYuXWbvRVo"
-        }
-      ],
-      "duration_ms": 181119,
-      "name": "Seasons",
-      "url": "https://open.spotify.com/track/2yfww2fXM4qCZVUSw6iSQ8"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "All Blessing",
         "url": "https://open.spotify.com/album/0gmV0YaQmCDasG9wmMgqpG"
       },
@@ -855,6 +839,22 @@
       "duration_ms": 256190,
       "name": "All Blessing",
       "url": "https://open.spotify.com/track/77akNBdUgVyOW1ECLt94BX"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "Seasons",
+        "url": "https://open.spotify.com/album/0kx2b0TYDAj9oA9JVi8jdN"
+      },
+      "artists": [
+        {
+          "name": "Ri-An",
+          "url": "https://open.spotify.com/artist/0q8s2UD3GPKFfYuXWbvRVo"
+        }
+      ],
+      "duration_ms": 181119,
+      "name": "Seasons",
+      "url": "https://open.spotify.com/track/2yfww2fXM4qCZVUSw6iSQ8"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1111,22 +1111,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "All I Truly Know",
-        "url": "https://open.spotify.com/album/3uG7sSj5QiHYKTnv6oUhV3"
-      },
-      "artists": [
-        {
-          "name": "Seth Carpenter",
-          "url": "https://open.spotify.com/artist/2jveyjr93fq4ZFgIjG4vFt"
-        }
-      ],
-      "duration_ms": 210857,
-      "name": "All I Truly Know",
-      "url": "https://open.spotify.com/track/6h0AC9XW1XI89240ONvx7D"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Slow Burn (Take Your Time)",
         "url": "https://open.spotify.com/album/6fIdUctKitYtODWnVbg2Dg"
       },
@@ -1139,6 +1123,22 @@
       "duration_ms": 183205,
       "name": "Slow Burn (Take Your Time)",
       "url": "https://open.spotify.com/track/1g67bntsFM2MrXyz9u5Ken"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "All I Truly Know",
+        "url": "https://open.spotify.com/album/3uG7sSj5QiHYKTnv6oUhV3"
+      },
+      "artists": [
+        {
+          "name": "Seth Carpenter",
+          "url": "https://open.spotify.com/artist/2jveyjr93fq4ZFgIjG4vFt"
+        }
+      ],
+      "duration_ms": 210857,
+      "name": "All I Truly Know",
+      "url": "https://open.spotify.com/track/6h0AC9XW1XI89240ONvx7D"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1187,22 +1187,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Worthy Of It All (Acoustic)",
-        "url": "https://open.spotify.com/album/7GkuUosjNEYpWWtUa3fq1s"
-      },
-      "artists": [
-        {
-          "name": "Will Morrison",
-          "url": "https://open.spotify.com/artist/34VjmhQP0q93vBQ8eganjB"
-        }
-      ],
-      "duration_ms": 268285,
-      "name": "Worthy Of It All - Acoustic",
-      "url": "https://open.spotify.com/track/0yC6Kov4I5J5tEDuph73HW"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Old & Grey",
         "url": "https://open.spotify.com/album/1pDZ8YEQvFT6TLSB94S2tq"
       },
@@ -1223,22 +1207,18 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "i love You",
-        "url": "https://open.spotify.com/album/67GpvgOPbnO9MA0emsa4RI"
+        "name": "Worthy Of It All (Acoustic)",
+        "url": "https://open.spotify.com/album/7GkuUosjNEYpWWtUa3fq1s"
       },
       "artists": [
         {
-          "name": "Matt Crocker",
-          "url": "https://open.spotify.com/artist/6vGCQS2VmikoQOsXgFN3Ec"
-        },
-        {
-          "name": "Olivia Stern",
-          "url": "https://open.spotify.com/artist/5GeifitYBWf3gKATcWeJlu"
+          "name": "Will Morrison",
+          "url": "https://open.spotify.com/artist/34VjmhQP0q93vBQ8eganjB"
         }
       ],
-      "duration_ms": 188463,
-      "name": "i love You",
-      "url": "https://open.spotify.com/track/6FNPc4wx2qyz3AGrJKepNO"
+      "duration_ms": 268285,
+      "name": "Worthy Of It All - Acoustic",
+      "url": "https://open.spotify.com/track/0yC6Kov4I5J5tEDuph73HW"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1271,18 +1251,22 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Delight",
-        "url": "https://open.spotify.com/album/4LlazaBbAkS2AjWXKV8DPW"
+        "name": "i love You",
+        "url": "https://open.spotify.com/album/67GpvgOPbnO9MA0emsa4RI"
       },
       "artists": [
         {
-          "name": "Seth Carpenter",
-          "url": "https://open.spotify.com/artist/2jveyjr93fq4ZFgIjG4vFt"
+          "name": "Matt Crocker",
+          "url": "https://open.spotify.com/artist/6vGCQS2VmikoQOsXgFN3Ec"
+        },
+        {
+          "name": "Olivia Stern",
+          "url": "https://open.spotify.com/artist/5GeifitYBWf3gKATcWeJlu"
         }
       ],
-      "duration_ms": 242391,
-      "name": "Delight",
-      "url": "https://open.spotify.com/track/0fv3Yqa69AM2RiP1eW5ibI"
+      "duration_ms": 188463,
+      "name": "i love You",
+      "url": "https://open.spotify.com/track/6FNPc4wx2qyz3AGrJKepNO"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1299,6 +1283,22 @@
       "duration_ms": 185750,
       "name": "Ninety One",
       "url": "https://open.spotify.com/track/6uOabM8DJSKHYmARmcndcd"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "Delight",
+        "url": "https://open.spotify.com/album/4LlazaBbAkS2AjWXKV8DPW"
+      },
+      "artists": [
+        {
+          "name": "Seth Carpenter",
+          "url": "https://open.spotify.com/artist/2jveyjr93fq4ZFgIjG4vFt"
+        }
+      ],
+      "duration_ms": 242391,
+      "name": "Delight",
+      "url": "https://open.spotify.com/track/0fv3Yqa69AM2RiP1eW5ibI"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1355,6 +1355,22 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
+        "name": "I Need Thee Every Hour (Acoustic)",
+        "url": "https://open.spotify.com/album/6fwjTAu1UROpHZaSp0A7zv"
+      },
+      "artists": [
+        {
+          "name": "Addy Prado",
+          "url": "https://open.spotify.com/artist/4nPUSsFJGi3Wo1nKFJjAIq"
+        }
+      ],
+      "duration_ms": 212333,
+      "name": "I Need Thee Every Hour - Acoustic",
+      "url": "https://open.spotify.com/track/4Mphq7dBVv80dCDsg5Oz6Q"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
         "name": "In The Meantime",
         "url": "https://open.spotify.com/album/6LN3NNAUTMT2s0fIzcGuu0"
       },
@@ -1371,22 +1387,6 @@
       "duration_ms": 293475,
       "name": "Out Of My Head",
       "url": "https://open.spotify.com/track/3eRawQl6CXLQY13nq98Pzb"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
-        "name": "I Need Thee Every Hour (Acoustic)",
-        "url": "https://open.spotify.com/album/6fwjTAu1UROpHZaSp0A7zv"
-      },
-      "artists": [
-        {
-          "name": "Addy Prado",
-          "url": "https://open.spotify.com/artist/4nPUSsFJGi3Wo1nKFJjAIq"
-        }
-      ],
-      "duration_ms": 212333,
-      "name": "I Need Thee Every Hour - Acoustic",
-      "url": "https://open.spotify.com/track/4Mphq7dBVv80dCDsg5Oz6Q"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1455,22 +1455,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Trust In God (Tis So Sweet)",
-        "url": "https://open.spotify.com/album/5qhHKCqgZycfGUT7zN3rMa"
-      },
-      "artists": [
-        {
-          "name": "Michael Bethany",
-          "url": "https://open.spotify.com/artist/6leYBoSGoXZllPhCTjKtQe"
-        }
-      ],
-      "duration_ms": 603806,
-      "name": "Trust In God (Tis So Sweet)",
-      "url": "https://open.spotify.com/track/41DQ16fiWPk9SgoZekdMey"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Who Else (Acoustic Worship)",
         "url": "https://open.spotify.com/album/5AIOqbo6WaxiDnt8lT9XAO"
       },
@@ -1483,6 +1467,22 @@
       "duration_ms": 243529,
       "name": "Who Else - Acoustic Worship",
       "url": "https://open.spotify.com/track/4bh7WRedFebCSJOxyIqgKU"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "Trust In God (Tis So Sweet)",
+        "url": "https://open.spotify.com/album/5qhHKCqgZycfGUT7zN3rMa"
+      },
+      "artists": [
+        {
+          "name": "Michael Bethany",
+          "url": "https://open.spotify.com/artist/6leYBoSGoXZllPhCTjKtQe"
+        }
+      ],
+      "duration_ms": 603806,
+      "name": "Trust In God (Tis So Sweet)",
+      "url": "https://open.spotify.com/track/41DQ16fiWPk9SgoZekdMey"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1579,6 +1579,22 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
+        "name": "for the home",
+        "url": "https://open.spotify.com/album/4d3MKmCcXevRfQAi5oXP4p"
+      },
+      "artists": [
+        {
+          "name": "Bella Taylor Smith",
+          "url": "https://open.spotify.com/artist/5KZN09Gq54DniaMMM7rKCQ"
+        }
+      ],
+      "duration_ms": 198040,
+      "name": "hallelujah",
+      "url": "https://open.spotify.com/track/3vsYgby2Yc0JgFA2y8zx4N"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
         "name": "MATIN: Home",
         "url": "https://open.spotify.com/album/0Qucx2hDKwy57AZ7Wtj5Th"
       },
@@ -1615,38 +1631,18 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "for the home",
-        "url": "https://open.spotify.com/album/4d3MKmCcXevRfQAi5oXP4p"
+        "name": "interlude",
+        "url": "https://open.spotify.com/album/0K6FztVsZTLKNFpMWSKhGP"
       },
       "artists": [
         {
-          "name": "Bella Taylor Smith",
-          "url": "https://open.spotify.com/artist/5KZN09Gq54DniaMMM7rKCQ"
+          "name": "Matt Crocker",
+          "url": "https://open.spotify.com/artist/6vGCQS2VmikoQOsXgFN3Ec"
         }
       ],
-      "duration_ms": 198040,
-      "name": "hallelujah",
-      "url": "https://open.spotify.com/track/3vsYgby2Yc0JgFA2y8zx4N"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
-        "name": "My Song Is Love Unknown",
-        "url": "https://open.spotify.com/album/0eQPYUP8lB3QRpwLRhgJVW"
-      },
-      "artists": [
-        {
-          "name": "Keith & Kristyn Getty",
-          "url": "https://open.spotify.com/artist/0I4Bk2s2BUJyykCwtxx8Xx"
-        },
-        {
-          "name": "Joanne Hogg",
-          "url": "https://open.spotify.com/artist/6fmnOGZiqQhRBrg77N3aMq"
-        }
-      ],
-      "duration_ms": 276517,
-      "name": "My Song Is Love Unknown",
-      "url": "https://open.spotify.com/track/7xydKW5YAzo8aXIHnWaxJ2"
+      "duration_ms": 322813,
+      "name": "it all belongs to You",
+      "url": "https://open.spotify.com/track/0pU4KIzOKxwIsy00R9zkrI"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1667,18 +1663,22 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "interlude",
-        "url": "https://open.spotify.com/album/0K6FztVsZTLKNFpMWSKhGP"
+        "name": "My Song Is Love Unknown",
+        "url": "https://open.spotify.com/album/0eQPYUP8lB3QRpwLRhgJVW"
       },
       "artists": [
         {
-          "name": "Matt Crocker",
-          "url": "https://open.spotify.com/artist/6vGCQS2VmikoQOsXgFN3Ec"
+          "name": "Keith & Kristyn Getty",
+          "url": "https://open.spotify.com/artist/0I4Bk2s2BUJyykCwtxx8Xx"
+        },
+        {
+          "name": "Joanne Hogg",
+          "url": "https://open.spotify.com/artist/6fmnOGZiqQhRBrg77N3aMq"
         }
       ],
-      "duration_ms": 322813,
-      "name": "it all belongs to You",
-      "url": "https://open.spotify.com/track/0pU4KIzOKxwIsy00R9zkrI"
+      "duration_ms": 276517,
+      "name": "My Song Is Love Unknown",
+      "url": "https://open.spotify.com/track/7xydKW5YAzo8aXIHnWaxJ2"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -1879,6 +1879,22 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
+        "name": "Faithful (To The End)",
+        "url": "https://open.spotify.com/album/0C7WzdyLTAtRyJ7ZNS3Bqp"
+      },
+      "artists": [
+        {
+          "name": "MUCH MORE",
+          "url": "https://open.spotify.com/artist/0B1cF1eekag30vXyt0YWMs"
+        }
+      ],
+      "duration_ms": 190133,
+      "name": "Faithful (To The End)",
+      "url": "https://open.spotify.com/track/6bp5xcAS8GhJA3ndU1L4xE"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
         "name": "Paid In Full",
         "url": "https://open.spotify.com/album/5bLWRryc0BsUHEb5zqdedz"
       },
@@ -1895,22 +1911,6 @@
       "duration_ms": 178923,
       "name": "Paid In Full",
       "url": "https://open.spotify.com/track/7xTXWNqYLMdltritiBjsu1"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
-        "name": "Faithful (To The End)",
-        "url": "https://open.spotify.com/album/0C7WzdyLTAtRyJ7ZNS3Bqp"
-      },
-      "artists": [
-        {
-          "name": "MUCH MORE",
-          "url": "https://open.spotify.com/artist/0B1cF1eekag30vXyt0YWMs"
-        }
-      ],
-      "duration_ms": 190133,
-      "name": "Faithful (To The End)",
-      "url": "https://open.spotify.com/track/6bp5xcAS8GhJA3ndU1L4xE"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2479,18 +2479,22 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Where You Found Me",
-        "url": "https://open.spotify.com/album/5Ek7IXlnZTsHTHmC8kTxt7"
+        "name": "You Put My Mind at Ease",
+        "url": "https://open.spotify.com/album/0ZcUYUHN4M9zbvSgNIdh4i"
       },
       "artists": [
         {
-          "name": "Seth Carpenter",
-          "url": "https://open.spotify.com/artist/2jveyjr93fq4ZFgIjG4vFt"
+          "name": "Brandon Pak",
+          "url": "https://open.spotify.com/artist/1Q8jZl7si5wjHdPxNIG6Zi"
+        },
+        {
+          "name": "Ashley Hess",
+          "url": "https://open.spotify.com/artist/4s2GYqPWIthqzV5805rY6N"
         }
       ],
-      "duration_ms": 320580,
-      "name": "Seen What I Have Seen",
-      "url": "https://open.spotify.com/track/0ICgAlYUYUr0snPhO4LwfK"
+      "duration_ms": 216155,
+      "name": "You Put My Mind at Ease",
+      "url": "https://open.spotify.com/track/5EjFqeH8AtSN2HGMXNXcTR"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2511,22 +2515,18 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "You Put My Mind at Ease",
-        "url": "https://open.spotify.com/album/0ZcUYUHN4M9zbvSgNIdh4i"
+        "name": "Where You Found Me",
+        "url": "https://open.spotify.com/album/5Ek7IXlnZTsHTHmC8kTxt7"
       },
       "artists": [
         {
-          "name": "Brandon Pak",
-          "url": "https://open.spotify.com/artist/1Q8jZl7si5wjHdPxNIG6Zi"
-        },
-        {
-          "name": "Ashley Hess",
-          "url": "https://open.spotify.com/artist/4s2GYqPWIthqzV5805rY6N"
+          "name": "Seth Carpenter",
+          "url": "https://open.spotify.com/artist/2jveyjr93fq4ZFgIjG4vFt"
         }
       ],
-      "duration_ms": 216155,
-      "name": "You Put My Mind at Ease",
-      "url": "https://open.spotify.com/track/5EjFqeH8AtSN2HGMXNXcTR"
+      "duration_ms": 320580,
+      "name": "Seen What I Have Seen",
+      "url": "https://open.spotify.com/track/0ICgAlYUYUr0snPhO4LwfK"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2567,22 +2567,6 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "for ordinary life",
-        "url": "https://open.spotify.com/album/3ANgbrOsS13CsrEyqVU4VZ"
-      },
-      "artists": [
-        {
-          "name": "Destiny Barber",
-          "url": "https://open.spotify.com/artist/7FlCSmiwJj4nzXSq4VWdkq"
-        }
-      ],
-      "duration_ms": 159114,
-      "name": "time",
-      "url": "https://open.spotify.com/track/1DG2t1GISCkpTrgj0imoYk"
-    },
-    {
-      "added_at": "2026-12-07 12:00:19",
-      "album": {
         "name": "Wonderful, Wonderful Lord (Ps 139)",
         "url": "https://open.spotify.com/album/7HlFT26e1ltW5gxfGBGwgp"
       },
@@ -2603,18 +2587,18 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "Like Everybody Else",
-        "url": "https://open.spotify.com/album/6ZeGqLGUopeVokA6dQQUVK"
+        "name": "for ordinary life",
+        "url": "https://open.spotify.com/album/3ANgbrOsS13CsrEyqVU4VZ"
       },
       "artists": [
         {
-          "name": "Sam Wilson",
-          "url": "https://open.spotify.com/artist/1xMJN0U9b27oxBXc4KYhP5"
+          "name": "Destiny Barber",
+          "url": "https://open.spotify.com/artist/7FlCSmiwJj4nzXSq4VWdkq"
         }
       ],
-      "duration_ms": 192500,
-      "name": "Like Everybody Else",
-      "url": "https://open.spotify.com/track/2aOAMQcIW3tiPNomNPsuZy"
+      "duration_ms": 159114,
+      "name": "time",
+      "url": "https://open.spotify.com/track/1DG2t1GISCkpTrgj0imoYk"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2651,18 +2635,18 @@
     {
       "added_at": "2026-12-07 12:00:19",
       "album": {
-        "name": "saturday",
-        "url": "https://open.spotify.com/album/0UaGwKMT19eb7ai6Y1KAZs"
+        "name": "Like Everybody Else",
+        "url": "https://open.spotify.com/album/6ZeGqLGUopeVokA6dQQUVK"
       },
       "artists": [
         {
-          "name": "Destiny Barber",
-          "url": "https://open.spotify.com/artist/7FlCSmiwJj4nzXSq4VWdkq"
+          "name": "Sam Wilson",
+          "url": "https://open.spotify.com/artist/1xMJN0U9b27oxBXc4KYhP5"
         }
       ],
-      "duration_ms": 210684,
-      "name": "saturday",
-      "url": "https://open.spotify.com/track/6lXrSyrS4HVSCafgBLh79j"
+      "duration_ms": 192500,
+      "name": "Like Everybody Else",
+      "url": "https://open.spotify.com/track/2aOAMQcIW3tiPNomNPsuZy"
     },
     {
       "added_at": "2026-12-07 12:00:19",
@@ -2679,6 +2663,22 @@
       "duration_ms": 154213,
       "name": "God I'm Just Grateful",
       "url": "https://open.spotify.com/track/4UzaGrTkBWWbcyv41YMeCi"
+    },
+    {
+      "added_at": "2026-12-07 12:00:19",
+      "album": {
+        "name": "saturday",
+        "url": "https://open.spotify.com/album/0UaGwKMT19eb7ai6Y1KAZs"
+      },
+      "artists": [
+        {
+          "name": "Destiny Barber",
+          "url": "https://open.spotify.com/artist/7FlCSmiwJj4nzXSq4VWdkq"
+        }
+      ],
+      "duration_ms": 210684,
+      "name": "saturday",
+      "url": "https://open.spotify.com/track/6lXrSyrS4HVSCafgBLh79j"
     }
   ],
   "unique_name": "Be Still",

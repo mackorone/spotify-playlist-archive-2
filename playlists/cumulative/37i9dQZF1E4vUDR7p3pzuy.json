@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Whispergun, Vampire Moon, Hendrix and more",
+  "description": "With Whispergun, photophor, The Poor Toms and more",
   "name": "DePitcha Radio",
   "tracks": [
     {
@@ -362,7 +362,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 233593,
       "name": "A Losing Game",
       "url": "https://open.spotify.com/track/70mskpsQT8jFD8RfGMKtax"
@@ -1378,7 +1378,7 @@
       ],
       "date_added": "2026-01-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 262000,
       "name": "Ancestral Cry",
       "url": "https://open.spotify.com/track/5wOv3JGrgCa9aPFe8iIHlK"
@@ -1848,7 +1848,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 262153,
       "name": "At The Masquerade",
       "url": "https://open.spotify.com/track/0sr0VzfuAOK7tIXHJX0c1A"
@@ -2378,7 +2378,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 320306,
       "name": "Beating Still",
       "url": "https://open.spotify.com/track/2oHA87PZ4nRb60nynlfvYc"
@@ -2414,7 +2414,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 252524,
       "name": "Before I Fade",
       "url": "https://open.spotify.com/track/7DMIwhsSi8ob12iIKpwwne"
@@ -2490,7 +2490,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 197162,
       "name": "Belladonna (This Is How You Die)",
       "url": "https://open.spotify.com/track/3aFjFZEmtjkXToERLZInvC"
@@ -7820,7 +7820,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 226153,
       "name": "Easy - Duet",
       "url": "https://open.spotify.com/track/0EGqLaZUTrbxIn5G8pVoLx"
@@ -10334,7 +10334,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 272640,
       "name": "Get It On (Bang a Gong)",
       "url": "https://open.spotify.com/track/4oVcSTGHxuamxoEndZ6uHH"
@@ -10836,7 +10836,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 209000,
       "name": "Gravity",
       "url": "https://open.spotify.com/track/1FnfhSjNXkQa2qmRSirPjC"
@@ -12039,6 +12039,28 @@
     },
     {
       "album": {
+        "name": "Vitamina Psicod\u00e9lica",
+        "url": "https://open.spotify.com/album/4VH8gblhk9ftQDVMD9PL7Z"
+      },
+      "artists": [
+        {
+          "name": "Vitamina",
+          "url": "https://open.spotify.com/artist/7ethrCxHTlwUOVTvs5M3vx"
+        },
+        {
+          "name": "Freddy Larrosa",
+          "url": "https://open.spotify.com/artist/5RRrbrbDUUsC07OLay9aNp"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180868,
+      "name": "I Am Free",
+      "url": "https://open.spotify.com/track/56CO5YAltYGT4AfYbZXyPj"
+    },
+    {
+      "album": {
         "name": "I Am Obsessed",
         "url": "https://open.spotify.com/album/3h3st9zgM3t7tPqmeZZzCz"
       },
@@ -12400,7 +12422,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-02-04",
+      "date_removed": null,
       "duration_ms": 201600,
       "name": "I Never Had The Chance - Instrumental",
       "url": "https://open.spotify.com/track/1u5nNIXufOky5fASaMu81b"
@@ -13028,7 +13050,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 282000,
       "name": "In The Rose Garden",
       "url": "https://open.spotify.com/track/5TFKIzXIiQEqzUdQrNY7AN"
@@ -15078,7 +15100,7 @@
       ],
       "date_added": "2026-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 340000,
       "name": "Life Whisper & New Life - Reprise",
       "url": "https://open.spotify.com/track/6FhnVWokFfKBvsW33H5HCA"
@@ -15168,7 +15190,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 283784,
       "name": "Light the Match & Burn the World (And Burn It All Again)",
       "url": "https://open.spotify.com/track/5XoaADjwx8EBqQGRCPkcQh"
@@ -15226,6 +15248,24 @@
       "duration_ms": 148000,
       "name": "Lights Out",
       "url": "https://open.spotify.com/track/0WxMCIhAMjWaoCp81b57An"
+    },
+    {
+      "album": {
+        "name": "Like Saints",
+        "url": "https://open.spotify.com/album/6L14czbfD6ERbt4QYiAJHJ"
+      },
+      "artists": [
+        {
+          "name": "INLEGION",
+          "url": "https://open.spotify.com/artist/3uTISJ4t9NgYeNipenoFxY"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255783,
+      "name": "Like Saints",
+      "url": "https://open.spotify.com/track/4CJY4Nm8BDC9B02h3WqLcT"
     },
     {
       "album": {
@@ -15810,7 +15850,7 @@
       ],
       "date_added": "2026-04-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-15",
+      "date_removed": null,
       "duration_ms": 235853,
       "name": "Lucifer\u2019s Song",
       "url": "https://open.spotify.com/track/3nTpIsF9hZUx5oOFdbCepS"
@@ -17598,7 +17638,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 258018,
       "name": "Never Forever",
       "url": "https://open.spotify.com/track/5sYFVlCzUjhWzCzJmaJXI9"
@@ -17754,7 +17794,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 171500,
       "name": "Night/Day",
       "url": "https://open.spotify.com/track/0zLfDNmSw2hCe7V5nsiC7Z"
@@ -18530,7 +18570,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 209972,
       "name": "Once Upon A Time",
       "url": "https://open.spotify.com/track/53Fqyrn8cYQyJBiq6lW7Uc"
@@ -18800,7 +18840,7 @@
       ],
       "date_added": "2026-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 250716,
       "name": "Ouroboros (Mantra)",
       "url": "https://open.spotify.com/track/36t76n0ALy7C7fydd3Yfpk"
@@ -19723,6 +19763,24 @@
     },
     {
       "album": {
+        "name": "9.9.99 9 Uhr",
+        "url": "https://open.spotify.com/album/1Kqo3aDVbvQBgdhi4fJwMj"
+      },
+      "artists": [
+        {
+          "name": "And One",
+          "url": "https://open.spotify.com/artist/6OAueBADydAjR5lP5NqTvv"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 265186,
+      "name": "Pray",
+      "url": "https://open.spotify.com/track/51a6YhyRN598Gf0m9ekmR2"
+    },
+    {
+      "album": {
         "name": "Tempus Fugit",
         "url": "https://open.spotify.com/album/5qJc7VVBgjSdNM3FwxwFeR"
       },
@@ -19994,7 +20052,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 262000,
       "name": "Purge",
       "url": "https://open.spotify.com/track/1j3kTBYf5bp6YiaBL5xkXj"
@@ -20102,7 +20160,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 252455,
       "name": "Raging Sun",
       "url": "https://open.spotify.com/track/4sAtiFV6hA29xgGTxLpNt1"
@@ -20838,7 +20896,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 284548,
       "name": "Rorschach Rotorbabe",
       "url": "https://open.spotify.com/track/6oZvalL5v3elCyzvDC5WND"
@@ -21412,6 +21470,24 @@
       "duration_ms": 145008,
       "name": "Satin Melody For You",
       "url": "https://open.spotify.com/track/7lQdkgP7E60hs0HGeqtQCX"
+    },
+    {
+      "album": {
+        "name": "Disorder",
+        "url": "https://open.spotify.com/album/1URHTvjKP5q9FKKUYdOVMi"
+      },
+      "artists": [
+        {
+          "name": "Neuroticfish",
+          "url": "https://open.spotify.com/artist/1nAFTfHqP2WGCKJDKH5yqx"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 257989,
+      "name": "Satisfaction",
+      "url": "https://open.spotify.com/track/6iLZW5q1ZXqNWGEhq18Cs2"
     },
     {
       "album": {
@@ -25168,7 +25244,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 192000,
       "name": "The Answers",
       "url": "https://open.spotify.com/track/25Cd0bLNJTVkIlbwP57EgS"
@@ -25796,7 +25872,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 202916,
       "name": "The Holy Man",
       "url": "https://open.spotify.com/track/6TcOii3BvUQGUcjMCDYfvt"
@@ -28209,6 +28285,24 @@
     },
     {
       "album": {
+        "name": "Dreaming Apes",
+        "url": "https://open.spotify.com/album/6suxRFGzSjhGGDcH8iWmN8"
+      },
+      "artists": [
+        {
+          "name": "Wolfsheim",
+          "url": "https://open.spotify.com/artist/5kviXqIJ7Rv4BGSSsoCRxn"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233226,
+      "name": "Upstairs",
+      "url": "https://open.spotify.com/track/16LUuRXPspOAR4RGjl9yLx"
+    },
+    {
+      "album": {
         "name": "AB Positive",
         "url": "https://open.spotify.com/album/2dMKvqeX8YYpthCIXWtr3B"
       },
@@ -29543,6 +29637,24 @@
     },
     {
       "album": {
+        "name": "Disorder",
+        "url": "https://open.spotify.com/album/1URHTvjKP5q9FKKUYdOVMi"
+      },
+      "artists": [
+        {
+          "name": "Neuroticfish",
+          "url": "https://open.spotify.com/artist/1nAFTfHqP2WGCKJDKH5yqx"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 252000,
+      "name": "When In Rome",
+      "url": "https://open.spotify.com/track/6mJ2q5BnH6xC6PPSRSJaSe"
+    },
+    {
+      "album": {
         "name": "From the Attic",
         "url": "https://open.spotify.com/album/4ACY9Xt2bEMrjkQal9Z7HE"
       },
@@ -30388,7 +30500,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 190146,
       "name": "You are in my vision",
       "url": "https://open.spotify.com/track/5IDISsfG1jNZ98Du5f8VuP"

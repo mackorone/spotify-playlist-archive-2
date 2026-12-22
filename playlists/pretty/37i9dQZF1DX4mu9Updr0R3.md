@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4mu9Updr0R3.md) - [plain]
 
 > Hell hath no fury like these women.
 
-[Spotify](https://open.spotify.com/user/spotify) - 277 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 278 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAADj8V7DzCKPX/iNqvOnxRmaNzy62`
+Snapshot ID: `AAAAAIeHDddxPquzl2lRamVZ8S8sa7LU`

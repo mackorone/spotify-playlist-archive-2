@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3AqNtukWhcT.md) - [plain]
 
 > Soft and soothing beats for all your yoga practices.
 
-[Spotify](https://open.spotify.com/user/spotify) - 234,717 likes - 63 songs - 2 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 234,733 likes - 63 songs - 2 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -72,4 +72,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3AqNtukWhcT.md) - [plain]
 | 62 | [street rain](https://open.spotify.com/track/47RU7lNBcOnk900RR9170z) | [haywrd](https://open.spotify.com/artist/4jiNvORz8mylbBeFZqVGVT) | [street rain](https://open.spotify.com/album/0sXcIsldD8soezHecjCRlW) | 2:41 |
 | 63 | [waiting](https://open.spotify.com/track/7iAlZZgYO4U0gYmnFVtcK9) | [Beats on 21st](https://open.spotify.com/artist/2VBUiCVWzqYXz3VdzHQMG5) | [waiting](https://open.spotify.com/album/2Qg6SoFuHEG12iG39eumXz) | 1:48 |
 
-Snapshot ID: `AAAAANqseCQLLcbM+PLPcUwY2v0nvY+h`
+Snapshot ID: `AAAAAC9FyW2UsKoBeKSASlONNc4u1IIP`

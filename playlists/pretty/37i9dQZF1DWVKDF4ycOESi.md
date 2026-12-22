@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 
 > Nuovi brani di Michele Bravi e Arisa, Madame, The Kolors, G\. Mineiro, Salmo e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 372,343 likes - 76 songs - 3 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 372,318 likes - 76 songs - 3 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 | 26 | [SERIE A](https://open.spotify.com/track/4WdJMZQjwv77BFvOx4cfSa) | [Néza](https://open.spotify.com/artist/6cE2WyjXwngsJynb3uk1WO) | [SERIE A](https://open.spotify.com/album/1ep7cEz2cGNUdOkrWFUqrL) | 3:09 |
 | 27 | [SCP\-096](https://open.spotify.com/track/06zanuq934DONEwB6maLbH) | [Giovane Drago](https://open.spotify.com/artist/5LYEbvNUxagnuPZiYao6zg) | [SCP\-096](https://open.spotify.com/album/6yCe98sTLwXHajdfihB1bZ) | 2:01 |
 | 28 | [Rondini di Luglio](https://open.spotify.com/track/2PchMte4xsofn0OxILojCG) | [Pepe](https://open.spotify.com/artist/0J9n6t3JoIJDwPFHBsdPZH) | [Rondini di Luglio](https://open.spotify.com/album/3EqZBTZYonXCu5oi3H9nsF) | 2:32 |
-| 29 | [VOLERE È POTERE](https://open.spotify.com/track/3hTiDRvOHqD94Gq8BteLzG) | [IvanBi](https://open.spotify.com/artist/0bmPz6WAJMsuDLY5QtSYtg) | [VOLERE È POTERE](https://open.spotify.com/album/7civjiWPEVVNLQzz0EfoBx) | 3:08 |
+| 29 | [VOLERE È POTERE](https://open.spotify.com/track/3hTiDRvOHqD94Gq8BteLzG) | [IvanBi](https://open.spotify.com/artist/0bmPz6WAJMsuDLY5QtSYtg) | [VOLERE È POTERE](https://open.spotify.com/album/7civjiWPEVVNLQzz0EfoBx) | 2:39 |
 | 30 | [Brutalismo Sovietico](https://open.spotify.com/track/6zafL7GURS0e9CtqsATk14) | [Tonno](https://open.spotify.com/artist/2bB6iVsARQK2KQiurz1nM7) | [Brutalismo Sovietico](https://open.spotify.com/album/6Vuwpr0fRRgAzAiqcnDX75) | 2:45 |
 | 31 | [Serotonina Amica Mia](https://open.spotify.com/track/11TLZRXILMxYinOvqNNwFD) | [SELMI](https://open.spotify.com/artist/52ckPP690n7mGS4jQIDbys) | [Serotonina Amica Mia](https://open.spotify.com/album/0EEJ4GQ1SjSUg8VDEhTboD) | 2:31 |
 | 32 | [La mia XXXmas song](https://open.spotify.com/track/10UP2NBuPvO9mkQ5A5T0on) | [Martina May](https://open.spotify.com/artist/1nEZxArpiNayoK02nNzJxR), [Nico Kyni](https://open.spotify.com/artist/6aYBFUW1FFuC7TH2qwhuc9) | [La mia XXXmas song](https://open.spotify.com/album/0QLsVdlanDZATID9ElCtp1) | 3:31 |
@@ -85,4 +85,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 | 75 | [Un fiore che non muore](https://open.spotify.com/track/0crErH11GLCHoNWJMvnFwZ) | [Moregrè](https://open.spotify.com/artist/2fw5erjUYoGPxwKhOnELAm) | [Un fiore che non muore](https://open.spotify.com/album/6YJ4HUAucCcsIXvKGHsfWl) | 4:43 |
 | 76 | [Bar \- Discothèque](https://open.spotify.com/track/6Zs1xuvwVQAm4xcTTzh5cH) | [Lasael](https://open.spotify.com/artist/2zS67qAnOQTSFCiG6cDOZH) | [Bar \- Discothèque](https://open.spotify.com/album/2ZAQfLIj6V3RJVIKAAydE1) | 3:41 |
 
-Snapshot ID: `AAAAALuN3oXbwDNNVEymHToYVAlFzc3X`
+Snapshot ID: `AAAAAHK2plR3xCNkthiZJMHn4a5JCKn9`

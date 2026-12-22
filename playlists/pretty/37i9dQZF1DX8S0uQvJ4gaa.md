@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8S0uQvJ4gaa.md) - [plain]
 
 > Break them in, wear them out\. Cover: Kane Brown
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,348,376 likes - 100 songs - 5 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,348,324 likes - 100 songs - 5 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8S0uQvJ4gaa.md) - [plain]
 | 99 | [Keepin' Caroline](https://open.spotify.com/track/0v2IipgZ031Lja4HUbUA9j) | [Briley King](https://open.spotify.com/artist/4UwsufbUC2DUrErjxW3XU6) | [Huswife](https://open.spotify.com/album/4FPMaszrA2tTPkEMuQmpwt) | 3:48 |
 | 100 | [Playin It Cool](https://open.spotify.com/track/5nq38CwAntBAffMWgRQztp) | [Tyler Hubbard](https://open.spotify.com/artist/3BEV5FcxOtkQJ7lLRKMh3V) | [Playin It Cool](https://open.spotify.com/album/0MP4msEVMyuEjiHgyc4PvC) | 2:49 |
 
-Snapshot ID: `AAAAAMYsiCJEFtIPMj3SothtsgFlugjI`
+Snapshot ID: `AAAAADvk7YF01HMiNWSTqIQrC6a8Iv4x`

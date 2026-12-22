@@ -2,7 +2,7 @@
 
 ### [Lorem](https://open.spotify.com/playlist/37i9dQZF1DXdwmD5Q7Gxah)
 
-> sometimes i can be evil without even trying..\. sometimes i'm tryin\. cover: Faye Wong <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack here\~</a>
+> cover: Faye Wong <a href="https://loremandfriends.substack.com/p/26\-year\-end\-reflections\-from\-junior"> !!!!!!last substack of 2026 here!!!!!</a>
 
 4,131 songs - 9 day 10 hr 48 min
 

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5IOhx43PGIa.md) - [plain]
 
 > Illuminating Asian artists everywhere\. <br/>Cover: Rina Sawayama
 
-[Spotify](https://open.spotify.com/user/spotify) - 363,345 likes - 100 songs - 5 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 363,328 likes - 100 songs - 5 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5IOhx43PGIa.md) - [plain]
 | 99 | [Universe](https://open.spotify.com/track/4KKsAcemcx5qBNVrxpaIGq) | [hongjoin](https://open.spotify.com/artist/2zDF6PeSxBlLKma4IMAlLu) | [CLOCKWORK](https://open.spotify.com/album/5ge6f3ZhfoBJTGx3jgvviu) | 3:47 |
 | 100 | [Tweak](https://open.spotify.com/track/3BuaksAZoXoIr8NoxAsIOO) | [GIRLSET](https://open.spotify.com/artist/3D2TVeexyIXOtc8F4qEZ6P) | [Tweak](https://open.spotify.com/album/0VeiKxNxcCRrzgNHuhyMXu) | 2:28 |
 
-Snapshot ID: `AAAAABRqZehNmfA5oe2LRgRHsZrqmusZ`
+Snapshot ID: `AAAAABlnTKOv5LAspbhC284+tz1+kc1a`

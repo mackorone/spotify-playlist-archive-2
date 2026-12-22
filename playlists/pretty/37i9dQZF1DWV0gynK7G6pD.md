@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV0gynK7G6pD.md) - [plain]
 
 > Updated every Friday with the very best classical new releases\. Cover:  Louis Philippson
 
-[Spotify](https://open.spotify.com/user/spotify) - 761,202 likes - 75 songs - 4 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 761,199 likes - 75 songs - 4 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV0gynK7G6pD.md) - [plain]
 | 74 | [Deux Légendes, S\. 175: No\. 2, St\. François de Paule marchant sur les flots](https://open.spotify.com/track/4N7871YJtfud7h3ySa99Wo) | [Franz Liszt](https://open.spotify.com/artist/1385hLNbrnbCJGokfH2ac2), [Alexandra Kaptein](https://open.spotify.com/artist/6hO8ctqtTHlT1gIhSnJuM3) | [Deux Légendes, S\. 175: No\. 2, St\. François de Paule marchant sur les flots](https://open.spotify.com/album/55ZLVnkXHDg0gzrVGzUba0) | 8:13 |
 | 75 | [6 Sonatas for Recorder and Basso Continuo, Op\. 1 Sonata No\. 3 in E minor III\. Grave](https://open.spotify.com/track/7kU7jG2WqOLafhqZQtPSRB) | [Johann Ernst Galliard](https://open.spotify.com/artist/6S9aDgGY7gWSA5iS64XOHC), [Heidi Fardell](https://open.spotify.com/artist/2NI5YazXHDaS5KOCmrk0QY), [Poppy Walshaw](https://open.spotify.com/artist/1emShMD6JW1Vl7SbIa1jSh), [Lynda Sayce](https://open.spotify.com/artist/1b7yUJP0Dqye953qfxa4MH), [Robin Bigwood](https://open.spotify.com/artist/1Yw8vf1yTzkLfrbaOtnljP) | [GALLIARD: III\. Grave from Sonata No\. 1 for Recorder and Basso Continuo in E minor, Op\. 1](https://open.spotify.com/album/15OIDEzyAi3TzvDPZjLbRx) | 1:42 |
 
-Snapshot ID: `AAAAAAneODKfQKROLvGrCJgq3h8x95HW`
+Snapshot ID: `AAAAAKQ0TwOFqbWS9teQhFZIvcCdIz/g`

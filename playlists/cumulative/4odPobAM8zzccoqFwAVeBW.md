@@ -4,7 +4,7 @@
 
 > Check out our latest Cargo digital distributed tracks! Updated weekly
 
-1,252 songs - 3 day 21 hr 54 min
+1,254 songs - 3 day 21 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -173,6 +173,7 @@
 | [Celestia Organum](https://open.spotify.com/track/2MSY5BEIB9tzg1nBc9F7tk) | [Laura Cannell](https://open.spotify.com/artist/6vu845nbe3HOXDNYhMmZSq) | [Celestia Organum](https://open.spotify.com/album/5pT8Zc8CDnrMohV0VRWkrg) | 5:26 | 2026-11-20 |  |
 | [Chamber Of Dub](https://open.spotify.com/track/2SzOnqE5uVwOG7tR4oLrFz) | [Badawi](https://open.spotify.com/artist/0foKk7wAe6zmt9GI6iSHyI) | [Bedouin Sound Clash \(30th Anniversary Remaster\)](https://open.spotify.com/album/5cyyMqxWFwbD2FrxMAzReP) | 2:06 | 2026-02-27 | 2026-03-24 |
 | [Change Your Mind](https://open.spotify.com/track/6NwVjiav8RJ9neOE5sfqRI) | [Dirty Beau](https://open.spotify.com/artist/15oHVmIiMlj0GPW1WqNKrh) | [Change Your Mind](https://open.spotify.com/album/6EaCp33ND1bqvXYxwtWabF) | 4:14 | 2026-02-20 | 2026-03-24 |
+| [CHAOS](https://open.spotify.com/track/4RSVuWQOWSvi2NDnFBExYg) | [Gallows](https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu) | [CHAOS & ROT](https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs) | 3:11 | 2026-12-21 |  |
 | [Chaos and Order](https://open.spotify.com/track/0g0YabqGiyFlde4gtedNJT) | [B E N N](https://open.spotify.com/artist/5mdL6HD58VA7I20wk6qNWp), [Ying](https://open.spotify.com/artist/7zuM412QimQ9xPmv8ZOYXf) | [Chaos and Order](https://open.spotify.com/album/3JRUfFb82WFh8xvmoKYMjG) | 3:17 | 2025-11-28 | 2026-02-07 |
 | [Chaos and Order](https://open.spotify.com/track/2CfjhDjtGcie3DuteAQOP0) | [B E N N](https://open.spotify.com/artist/5mdL6HD58VA7I20wk6qNWp), [Ying](https://open.spotify.com/artist/7zuM412QimQ9xPmv8ZOYXf) | [Chaos and Order](https://open.spotify.com/album/7BGyUlYUd3mmnZkeP24qS0) | 3:17 | 2025-12-12 | 2026-02-07 |
 | [Chaosmosis](https://open.spotify.com/track/6w5EhMONFzd90QfCLMcyVA) | [Speaker Music](https://open.spotify.com/artist/1H0aWZUg7aOHQmo5h09xso) | [Synoptic Audio](https://open.spotify.com/album/66yTd9FrhbN4v6GBtSxvWc) | 6:14 | 2026-07-10 | 2026-08-22 |
@@ -858,6 +859,7 @@
 | [Rose Of Sharon](https://open.spotify.com/track/4S6oFLqEBcCmDRot7hjQER) | [Tucker Zimmerman](https://open.spotify.com/artist/6c3XGRQEI4x3hvu19S2X09) | [Rose Of Sharon](https://open.spotify.com/album/711zIJhXnjBJt8uov3DfEI) | 2:24 | 2026-04-17 | 2026-05-16 |
 | [Rosemary](https://open.spotify.com/track/54lpA7CMX4JhrvHPY1kJ2j) | [Perch](https://open.spotify.com/artist/7sMc3T2kk1WCtFB2lYK6pD) | [Rural Measures](https://open.spotify.com/album/0cxC2DGA3JX6KBqGSDHqeJ) | 3:05 | 2026-06-25 | 2026-08-22 |
 | [Roses on the Esplanade](https://open.spotify.com/track/5vgVhd4VaaU7i3K59tCy0O) | [Stone Anthem](https://open.spotify.com/artist/7nhWh1LfBBqLDbRv3y7wWM) | [Roses on the Esplanade](https://open.spotify.com/album/4ZUYQcoJNsGmkJhqAYTI0P) | 3:45 | 2026-04-10 | 2026-05-02 |
+| [ROT](https://open.spotify.com/track/33dLXlcwZqmYNxNZ7fRFm3) | [Gallows](https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu) | [CHAOS & ROT](https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs) | 1:18 | 2026-12-21 |  |
 | [Rotten Fruit](https://open.spotify.com/track/1ktXksDhrZ242fQKKoNzA2) | [Meryl Streek](https://open.spotify.com/artist/5oQoqOBnUfgaBNlkoYwBmd), [Steve Ignorant](https://open.spotify.com/artist/6j2TgxYyBUVwhFg7fYaDEY) | [Rotten Fruit](https://open.spotify.com/album/1KGjEV77qLnisBTfq5ywzU) | 3:28 | 2026-06-05 | 2026-07-25 |
 | [Rough Rider](https://open.spotify.com/track/7CaCffZR6BAlfuVOIi770Q) | [DRIFT.](https://open.spotify.com/artist/70cGeOjh1oxWfJZlMckLIz) | [Violence For Your Furs](https://open.spotify.com/album/6er5o4gHnjXbelJNGNFqYf) | 4:39 | 2026-09-18 | 2026-10-31 |
 | [Rowans](https://open.spotify.com/track/2tdAWohRh5jkJvXZtg6ZgD) | [Sister Ray Davies](https://open.spotify.com/artist/50KJjmnYuU4x8h6sXIyQM1) | [Rowans](https://open.spotify.com/album/5PCPi4yUIDaXAuhOoe59aa) | 3:15 | 2025-09-19 | 2025-10-17 |

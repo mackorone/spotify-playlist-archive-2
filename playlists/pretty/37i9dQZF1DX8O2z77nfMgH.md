@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 
 > Lo nuevo de toda Iberoamérica\. Foto: Feid, Alvaro Diaz
 
-[Spotify](https://open.spotify.com/user/spotify) - 822,643 likes - 62 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 822,554 likes - 62 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -71,4 +71,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 61 | [Y Si Vuelves](https://open.spotify.com/track/3tqAl4dwpQaLXWavs9rNvC) | [Johan Sanabria](https://open.spotify.com/artist/1K3jKSzJRcwgOMJBgMxqdn) | [Y Si Vuelves](https://open.spotify.com/album/4LFMA5QM4a7tO6Ta1GfNLJ) | 2:21 |
 | 62 | [kanelita kafÉ](https://open.spotify.com/track/3lEvFHncX7F3cK5I1cK79T) | [MAKKENZIE](https://open.spotify.com/artist/0IseeeAVefGRffCnAkMYPH) | [ENERGIA del SUNSET](https://open.spotify.com/album/4BI2wCkIvoA10JlnuYwezc) | 2:41 |
 
-Snapshot ID: `AAAAABFMYZJMIWJE79EGs5mzIEr1uCND`
+Snapshot ID: `AAAAAD39X729EbqQXk9BcqYr4MLlvq0n`

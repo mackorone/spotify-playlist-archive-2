@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcvmeS1jhCQv.md) - [plain]
 
 > The best new Irish music in one place\. Cover: Amble
 
-[Spotify](https://open.spotify.com/user/spotify) - 122,372 likes - 81 songs - 4 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 122,387 likes - 81 songs - 4 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -90,4 +90,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcvmeS1jhCQv.md) - [plain]
 | 80 | [The Cost Of Loving](https://open.spotify.com/track/7h3jvBrNLSEXvPpqFWXvi9) | [Bradley Marshall](https://open.spotify.com/artist/41l2yNxDG4VydqE4lvbm1y) | [The Cost Of Loving](https://open.spotify.com/album/1HE3nq1Qwyan1ZHIdHCBPH) | 3:58 |
 | 81 | [eleanor](https://open.spotify.com/track/3IiOZ9DA56vcMNP6sJFyNo) | [Kynsy](https://open.spotify.com/artist/1GUxDXleGCxG9ibsZjASo6) | [eleanor](https://open.spotify.com/album/46VdUaFTrzGL3xJcze4Nmp) | 4:04 |
 
-Snapshot ID: `AAAAABnpD0qQTGZ9UR1tEBklsTXrKhe4`
+Snapshot ID: `AAAAAJ4leOn7u9IaTVZvlzt0d91uzvmG`

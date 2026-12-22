@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVqJMsgEN0F4.md) - [plain]
 
 > Justice along with the hottest alternative songs right now.
 
-[Spotify](https://open.spotify.com/user/spotify) - 635,380 likes - 80 songs - 4 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 635,433 likes - 80 songs - 4 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVqJMsgEN0F4.md) - [plain]
 | 79 | [God Will Control The Werewolves](https://open.spotify.com/track/63hixy83eOlSRb4JFnmnpg) | [The Flaming Lips](https://open.spotify.com/artist/16eRpMNXSQ15wuJoeqguaB) | [God Will Control The Werewolves](https://open.spotify.com/album/5lLQpUdXL0WMzygm6OqSXf) | 4:21 |
 | 80 | [Billy Came Back](https://open.spotify.com/track/4llSkj7K4ekT5wzcLKd4C5) | [This Is Lorelei](https://open.spotify.com/artist/0GmYGGZZIU8vHbI0bAXZun) | [Billy Came Back](https://open.spotify.com/album/5PWPGFNrbIuXQoLcI8FsAe) | 3:09 |
 
-Snapshot ID: `AAAAAGdXam8PH4AZUx2K8tDptfPbahBE`
+Snapshot ID: `AAAAAIEk33nUKURw211UU1ju8b5DjXkd`

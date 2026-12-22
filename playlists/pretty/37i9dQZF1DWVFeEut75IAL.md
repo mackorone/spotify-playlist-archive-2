@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVFeEut75IAL.md) - [plain]
 
 > The most calming classical music.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,362,234 likes - 143 songs - 9 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,362,551 likes - 143 songs - 9 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -152,4 +152,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVFeEut75IAL.md) - [plain]
 | 142 | [Suite compostelana: II\. Coral](https://open.spotify.com/track/1FbAQqtKHiQhLbz5Yodjbf) | [Federico Mompou](https://open.spotify.com/artist/25OpIkirunuJjVw6TgTV9M), [Krzysztof Meisinger](https://open.spotify.com/artist/43JBMYEGjtG25QfTpngBWM) | [Mystique](https://open.spotify.com/album/25nuEAVTtDUOSLcYmuZQkx) | 3:28 |
 | 143 | [Piano Concerto In A Minor, Op.16: 2\. Adagio \- Live](https://open.spotify.com/track/1tnxups7Vr7wKjwCtzfhT8) | [Edvard Grieg](https://open.spotify.com/artist/5ihY290YPGc3aY2xTyx7Gy), [Alice Sara Ott](https://open.spotify.com/artist/0d6alfZHUx3xoRnPjkTL7Q), [Bavarian Radio Symphony Orchestra](https://open.spotify.com/artist/74gWOpgM97HU3Mn8A8d0Vm), [Esa\-Pekka Salonen](https://open.spotify.com/artist/3ilNZUdmNZ2nUcuAOIpsQl) | [Wonderland \- Edvard Grieg: Piano Concerto, Lyric Pieces](https://open.spotify.com/album/2HmIxrr7jXKF9cQf2OE84u) | 6:38 |
 
-Snapshot ID: `AAAAAL3v9z2r5cwDSx62dm8d1TN5lLXv`
+Snapshot ID: `AAAAAPXIboCPQX2jfJvZV2S8aZjiwCcP`

@@ -4,7 +4,7 @@
 
 > This playlist features gospel songs from Africa and beyond aimed at bringing you up close with the Lord\. Cover:  Mercy Chinwo
 
-918 songs - 3 day 10 hr 13 min
+919 songs - 3 day 10 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -373,6 +373,7 @@
 | [I Know A God](https://open.spotify.com/track/4nQbDeYVl8Vb04PQhSxZpk) | [I\-fee Sound](https://open.spotify.com/artist/2KksbUKNi1zlUA3f2YEilP) | [I Know A God](https://open.spotify.com/album/61fQxNA5nP4PPxjzBWGzdA) | 2:57 | 2026-07-24 |  |
 | [I lift my hands](https://open.spotify.com/track/3SKmshHmlHegeCJ32YbOew) | [Neken Chuwang](https://open.spotify.com/artist/6oeGlZWUfeCsScmxOZUxcA), [S.O.N Music](https://open.spotify.com/artist/4nEEmsqor0MO2UiIjw1P8T) | [I lift my hands](https://open.spotify.com/album/7LZgH3MtVto7zUznSkxomE) | 2:21 | 2025-08-22 | 2025-09-14 |
 | [I Live \- Live](https://open.spotify.com/track/122j35m29xC1Xbd8vTKvJP) | [Ada Ehi](https://open.spotify.com/artist/27aJyju2K5sLLiCgZKemnt) | [I Live](https://open.spotify.com/album/0cZteUtrDx3uIeTOVvVI8E) | 9:20 | 2026-02-13 | 2026-07-22 |
+| [I NO FORGET](https://open.spotify.com/track/6vhpXXG5KH1eYPgJAv6zNr) | [Oba Reengy](https://open.spotify.com/artist/2p8Rrwmp4CLigLFsClVDVC), [Oludemi](https://open.spotify.com/artist/25ZyjnErx4Eb84RLxQg7WS) | [Funmilayo](https://open.spotify.com/album/3DnZLPZaD6758UA2Yjim9k) | 2:36 | 2026-11-27 |  |
 | [I Praise You](https://open.spotify.com/track/3nS3Ftk7rYR8YdWMOscr6E) | [O'Tims](https://open.spotify.com/artist/7hpVW1ZJA24iE7j4PYl7zD), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [I Praise You](https://open.spotify.com/album/7GhfXdzDRQt4jgAlu6RAYI) | 8:24 | 2025-07-11 | 2025-09-12 |
 | [I Pray](https://open.spotify.com/track/18sXWlWwcfdxDDxgZq3sUj) | [Jesse Frohling](https://open.spotify.com/artist/4oxPN6AWEBO80UaVutGUdY), [Eliza King](https://open.spotify.com/artist/3b3oceAq7kCrQBmrsWOtMa) | [I Pray](https://open.spotify.com/album/0JhI4lsVwhpUFdpiwjdY3m) | 3:41 | 2025-05-30 | 2025-10-03 |
 | [I Pray](https://open.spotify.com/track/3C5SLOcwE5hfBMVgolgJAK) | [Victor Thompson](https://open.spotify.com/artist/5c0lDrNyT2RnFhujZpPIas) | [ROOTED](https://open.spotify.com/album/52HK0MKJgUQsNM5sKCtS7s) | 1:43 | 2025-04-18 | 2025-05-09 |
@@ -692,7 +693,7 @@
 | [Rescue](https://open.spotify.com/track/7r9kOxiNDnkAg5QKqtyjVk) | [Lauren Daigle](https://open.spotify.com/artist/40LHVA5BTQp9RxHOQ9JPYj) | [Look Up Child](https://open.spotify.com/album/6pmoTLfsPpn0wisT3YFJSN) | 3:35 | 2023-09-15 | 2024-03-16 |
 | [Revival Is Calling](https://open.spotify.com/track/2OEAgnFxoKXHygiVELBKBW) | [Macwealth & The Seraphs](https://open.spotify.com/artist/7t4MkN7ebYzrUZGJMGY3Bb), [Ebuka Songs](https://open.spotify.com/artist/1voWj2pMS3ApzUroyIcHXM) | [Revival Is Calling](https://open.spotify.com/album/7tKsDCPcpySdghtiT148TK) | 8:58 | 2026-01-30 | 2026-03-22 |
 | [Right On Time](https://open.spotify.com/track/1uF7QsPxujjCj8u65dgrl9) | [K3ndrick](https://open.spotify.com/artist/0ULEmCfIKnFCdZfZsTmxG5), [Oba Reengy](https://open.spotify.com/artist/2p8Rrwmp4CLigLFsClVDVC) | [Since No\. 11](https://open.spotify.com/album/6z12CVRJweLfcMg25JZxXP) | 2:47 | 2024-03-15 | 2024-07-23 |
-| [Righteous One](https://open.spotify.com/track/0Mhpqg33CpDyzCkhZjSNC8) | [Victoria Asi](https://open.spotify.com/artist/2sVPdxLNh2OmgkiNih3LeB), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [Righteous One](https://open.spotify.com/album/2cWbIMnEVzMfzlz6M8a1Jv) | 5:17 | 2026-10-16 |  |
+| [Righteous One](https://open.spotify.com/track/0Mhpqg33CpDyzCkhZjSNC8) | [Victoria Asi](https://open.spotify.com/artist/2sVPdxLNh2OmgkiNih3LeB), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [Righteous One](https://open.spotify.com/album/2cWbIMnEVzMfzlz6M8a1Jv) | 5:17 | 2026-10-16 | 2026-12-22 |
 | [Rise Again](https://open.spotify.com/track/4QslrJv6HTxAvbVuGbGAzD) | [Noël Mio](https://open.spotify.com/artist/7JzZd8sCTmIpJW62zNS0ta) | [Rise Again](https://open.spotify.com/album/4Jz256xiPaijzGdNvMS7V8) | 2:33 | 2025-07-18 | 2025-09-22 |
 | [Rise Again](https://open.spotify.com/track/22hwQsNi8ZXbldgBnRGdXm) | [yoyo michael](https://open.spotify.com/artist/2UJIApZoVW4enFYjW39Tfv), [nedrich](https://open.spotify.com/artist/4sB1pk30amMaMVQhAkxACL) | [Rise Again](https://open.spotify.com/album/5FrJflz2EWkq9f03XQEx5D) | 3:43 | 2026-12-11 |  |
 | [Rise Up \(Lazarus\)](https://open.spotify.com/track/04LAy5aSyniUfX6sXnjsF5) | [Anthem Worship](https://open.spotify.com/artist/71LGmy4toAaXKJP7IK8xvG), [Remnant House](https://open.spotify.com/artist/0oCYQlLFMypU2RxjCRvpgR), [Mass Anthem](https://open.spotify.com/artist/0KVR8D2dx5Td8ONhNZRLkM) | [Rise Up \(Lazarus\)](https://open.spotify.com/album/03vhlBbQj9TOuyVVSv0D3J) | 2:45 | 2024-06-14 | 2024-07-12 |

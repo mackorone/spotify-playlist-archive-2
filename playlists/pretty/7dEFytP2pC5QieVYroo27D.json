@@ -1,12 +1,12 @@
 {
-  "description": "Driving synths, punchy beats and memorable melodies. Synthpop with energy and character from emerging artists. Submit your track \u2192 sbmt.to&#x2F;synthbuster",
-  "num_followers": 2323,
+  "description": "Driving synths, punchy beats and melodies that move you. Emotional, danceable synthpop with energy and character from emerging artists. Submit your track \u2192 sbmt.to&#x2F;synthbuster",
+  "num_followers": 2324,
   "original_name": "Synthpop Emerging Artists",
   "owner": {
     "name": "Synthbuster",
     "url": "https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i"
   },
-  "snapshot_id": "AAAQS10PWyIpet29XGBEoKB6bQyeULc+",
+  "snapshot_id": "AAAQT/rEkHYE/ag2qDFwyHghoAtT/PvK",
   "tracks": [
     {
       "added_at": "2026-10-05 21:32:30",
@@ -57,38 +57,6 @@
       "url": "https://open.spotify.com/track/0q8HLYYWzJaht75bPepoP8"
     },
     {
-      "added_at": "2026-12-20 13:38:22",
-      "album": {
-        "name": "Zweisamkeit",
-        "url": "https://open.spotify.com/album/25Rf7Lyc5u6ph2Nw6zBugN"
-      },
-      "artists": [
-        {
-          "name": "Heute leider nicht",
-          "url": "https://open.spotify.com/artist/5QBER5ANH34w93RuIcgMWc"
-        }
-      ],
-      "duration_ms": 193360,
-      "name": "Zweisamkeit",
-      "url": "https://open.spotify.com/track/19ZrOOwC3Fj9Ao6iFf5n4y"
-    },
-    {
-      "added_at": "2026-12-07 21:35:50",
-      "album": {
-        "name": "Asteroid",
-        "url": "https://open.spotify.com/album/1L8hDSoeVU7jKzIikxwDcj"
-      },
-      "artists": [
-        {
-          "name": "Tim Wakes",
-          "url": "https://open.spotify.com/artist/5JHAKuTKZw3QfhAkFL7yyS"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "Asteroid",
-      "url": "https://open.spotify.com/track/2VsyPluX0gVzGHFCOSkicx"
-    },
-    {
       "added_at": "2026-10-14 21:01:31",
       "album": {
         "name": "It Didn't Matter",
@@ -127,6 +95,22 @@
       "duration_ms": 262325,
       "name": "With You (Watching Clouds)",
       "url": "https://open.spotify.com/track/58rSq3GUrHL6Vcg4ExmH2k"
+    },
+    {
+      "added_at": "2026-12-07 21:35:50",
+      "album": {
+        "name": "Asteroid",
+        "url": "https://open.spotify.com/album/1L8hDSoeVU7jKzIikxwDcj"
+      },
+      "artists": [
+        {
+          "name": "Tim Wakes",
+          "url": "https://open.spotify.com/artist/5JHAKuTKZw3QfhAkFL7yyS"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "Asteroid",
+      "url": "https://open.spotify.com/track/2VsyPluX0gVzGHFCOSkicx"
     },
     {
       "added_at": "2026-11-26 18:02:20",
@@ -243,6 +227,22 @@
       "duration_ms": 189157,
       "name": "With You",
       "url": "https://open.spotify.com/track/2I5ZYIT8Gcqawjv4PmQE8R"
+    },
+    {
+      "added_at": "2026-12-20 13:38:22",
+      "album": {
+        "name": "Zweisamkeit",
+        "url": "https://open.spotify.com/album/25Rf7Lyc5u6ph2Nw6zBugN"
+      },
+      "artists": [
+        {
+          "name": "Heute leider nicht",
+          "url": "https://open.spotify.com/artist/5QBER5ANH34w93RuIcgMWc"
+        }
+      ],
+      "duration_ms": 193360,
+      "name": "Zweisamkeit",
+      "url": "https://open.spotify.com/track/19ZrOOwC3Fj9Ao6iFf5n4y"
     },
     {
       "added_at": "2026-12-06 21:58:49",

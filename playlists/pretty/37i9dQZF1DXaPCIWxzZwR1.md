@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPCIWxzZwR1.md) - [plain]
 
 > next gen pop<br/>Cover: Avery Cochrane
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,252,291 likes - 100 songs - 5 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,252,242 likes - 100 songs - 5 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPCIWxzZwR1.md) - [plain]
 | 99 | [London Tonight](https://open.spotify.com/track/0e04OZxrOF4VrDPFRPfXcO) | [Mercer](https://open.spotify.com/artist/3SWER2Np3pHA03J0MDHnV7) | [London Tonight](https://open.spotify.com/album/47M0OMLQ5G5AFgwqkKXDUf) | 3:25 |
 | 100 | [I Always Say I'm Leaving](https://open.spotify.com/track/5cKe5uG14ySc9DNb15np2J) | [Olivia O'Brien](https://open.spotify.com/artist/1QRj3hoop9Mv5VvHQkwPEp) | [I Always Say I'm Leaving](https://open.spotify.com/album/0aZebDyIBg7ijFZXJAs1tG) | 3:55 |
 
-Snapshot ID: `AAAAAJWRh0nczj0u3LvB2jFTRx7Nd63l`
+Snapshot ID: `AAAAADa43LF86DWN1P4LHLvkROgtTfrF`

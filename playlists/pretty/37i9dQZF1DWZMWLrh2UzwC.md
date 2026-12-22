@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 
 > New music from Faye Wong, Stray Kids,  and more! Back on 8th January 2027\. Happy Holidays!
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,534 likes - 85 songs - 5 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 76,520 likes - 85 songs - 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 | 84 | [一家團圓福滿屋](https://open.spotify.com/track/1ww8ydsuFtWJuRo7zCqAVs) | [Kopi林国伟](https://open.spotify.com/artist/21nvofwjdiBhGHN9aC419f), [Kopi妈妈](https://open.spotify.com/artist/0TW8WfEpnK8Yp5H6tDRIjV), [Olivia 张家霓](https://open.spotify.com/artist/6A3lAp6LRbhXCFLHnT1NZC) | [一家團圓福滿屋](https://open.spotify.com/album/6uWbRpWsaugRVF5TEHwomB) | 4:39 |
 | 85 | [Money 来来来](https://open.spotify.com/track/7jCDkNU15v9mcMqDnEo369) | [BenRanAway](https://open.spotify.com/artist/7482iudISAsUAS02gNypDp), [TypicalBen](https://open.spotify.com/artist/6nNe3vjeohKK7kDvxODLwc), [Randy Toh](https://open.spotify.com/artist/53bF0rWzFtNhNyztxU3F2D), [Miss Hippo](https://open.spotify.com/artist/78FzXdxq8gXKA4OJDfwwJp), [Hippolaogong](https://open.spotify.com/artist/4rvmQ5ej6wCScYmFMUrCf3) | [Money 来来来](https://open.spotify.com/album/35dhaqQT4b62mHi2NSpOHg) | 2:43 |
 
-Snapshot ID: `AAAAAO8sqkQ86qyJ504rrKs/0bZaQFqE`
+Snapshot ID: `AAAAAC8auKzYC/TS8Lsy+emxrQPYEmaS`

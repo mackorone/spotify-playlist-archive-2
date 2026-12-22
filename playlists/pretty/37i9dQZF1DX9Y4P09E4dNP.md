@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9Y4P09E4dNP.md) - [plain]
 
 > The big Hip\-Life hits rn\. Cover: Sarkodie
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,225 likes - 71 songs - 3 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,242 likes - 71 songs - 3 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -80,4 +80,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9Y4P09E4dNP.md) - [plain]
 | 70 | [See Money](https://open.spotify.com/track/1EKQklJxa1RRqpZa84dPBg) | [Kuami Eugene](https://open.spotify.com/artist/0GGKrcPOlBkmBzQDf2Ogkl), [AlorG](https://open.spotify.com/artist/3XVsxJ7cSnDnHtssbKiIPb) | [See Money](https://open.spotify.com/album/5I9d8yszYAyniwGUdrFCIo) | 2:40 |
 | 71 | [Speak](https://open.spotify.com/track/4XC9UfqbR62OauedPdMiSH) | [Gyakie](https://open.spotify.com/artist/1zO1FWFxxNUCqUuGATxZQZ) | [Speak](https://open.spotify.com/album/3Vmrr3643mlR3hTBlJ9NtT) | 2:40 |
 
-Snapshot ID: `AAAAANqHIf731h1eKqUDbiMdNEpejYk7`
+Snapshot ID: `AAAAABUXA2bulcxyuzBsu80l7oJ+uyDc`

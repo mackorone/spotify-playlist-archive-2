@@ -4,11 +4,12 @@
 
 > Bright, melodic and uplifting synthwave inspired by the golden era of the early 2010s\. Expect nostalgic 80s vibes, emotional melodies and feel\-good energy\. Inspired by artists like Mitch Murder, FM\-84 and Futurecop!\. Perfect for sunset drives, neon nights and positive retro moods.
 
-52 songs - 3 hr 18 min
+53 songs - 3 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [A Night In Częstochowa](https://open.spotify.com/track/5nrWEMG9vEZOZKTFX6x58g) | [Seimuc](https://open.spotify.com/artist/1kQxwXIPOIZKYCZbwIw4Pz) | [The Fool's Game](https://open.spotify.com/album/2JduwHaz43GJDiHgWDky79) | 3:36 | 2026-04-02 |  |
+| [A synth for Christmas](https://open.spotify.com/track/5PKyAWHa5fcxl7jEL4XSmq) | [Trackstorm](https://open.spotify.com/artist/29L3W44q7pd0UOtfgAmCtd) | [A synth for Christmas](https://open.spotify.com/album/3JNFQ2awEXhvD9Swt9RJed) | 2:16 | 2026-12-21 |  |
 | [After School](https://open.spotify.com/track/1f3fjR5rJFA8PcNQ1wTPt2) | [Mercury 82](https://open.spotify.com/artist/5uY4nMNPXGsSgKZHDMCTaB) | [Teenage Dream](https://open.spotify.com/album/5rAwDIPXQo0575m00N4AKd) | 2:43 | 2026-04-17 |  |
 | [Another Summer Fling](https://open.spotify.com/track/33IK0mU6OJR2kWFqNProwt) | [CYON](https://open.spotify.com/artist/4SzR3lXioa926CxCdKiMJ0) | [Another Summer Fling](https://open.spotify.com/album/7jaYZedbDR2MKoLUr6PXdz) | 3:56 | 2026-11-27 |  |
 | [Astoria](https://open.spotify.com/track/5wjoNJYZLXN0Z239yibh4T) | [Killer Haze](https://open.spotify.com/artist/2p56a3CnL3bkAVnSaEdhsk) | [Killer Haze](https://open.spotify.com/album/4TpaFBqBkzzru8H0a95LCh) | 3:18 | 2026-10-09 |  |
@@ -26,7 +27,7 @@
 | [Fever](https://open.spotify.com/track/7is88y1Wemf90hAUZyqhrR) | [Lübro](https://open.spotify.com/artist/60rJjO7JU6kPQsa8o2zhML) | [Classified Nostalgia](https://open.spotify.com/album/0NwTsTX7gJdEcfg6dlb55N) | 3:49 | 2026-04-02 |  |
 | [Giving Up On You](https://open.spotify.com/track/7rCHoOP101vhJE6y86pMjz) | [Valley Lights](https://open.spotify.com/artist/6NhElqTkbGmmiEFXUmXo9i) | [Giving Up On You](https://open.spotify.com/album/42HJWFsI0aKl710co9nBZc) | 4:28 | 2026-05-20 |  |
 | [Gliding](https://open.spotify.com/track/4I8HX9qGJZjZfBBsl03cnh) | [Polar Baron](https://open.spotify.com/artist/498ofTX2WGSFiQNSfTJGLN) | [Spot's in Love](https://open.spotify.com/album/6PiB4TQzBGfRD9C7ssXx1R) | 3:11 | 2026-04-01 |  |
-| [Golden Hour](https://open.spotify.com/track/5a9QNdC0R4fEpJckbNiEBa) | [LGN](https://open.spotify.com/artist/3oA6ZqoZXJBUtLkTCUkNRG) | [Golden Hour](https://open.spotify.com/album/4aJy2f1dRlZ6yEDefaPNdU) | 3:03 | 2026-06-28 |  |
+| [Golden Hour](https://open.spotify.com/track/5a9QNdC0R4fEpJckbNiEBa) | [LGN](https://open.spotify.com/artist/3oA6ZqoZXJBUtLkTCUkNRG) | [Golden Hour](https://open.spotify.com/album/4aJy2f1dRlZ6yEDefaPNdU) | 3:03 | 2026-06-28 | 2026-12-22 |
 | [Heartbeat](https://open.spotify.com/track/16R8hbfvHNdvDHj5jPUyGb) | [Mercury 82](https://open.spotify.com/artist/5uY4nMNPXGsSgKZHDMCTaB) | [Teenage Dream](https://open.spotify.com/album/5rAwDIPXQo0575m00N4AKd) | 3:28 | 2026-04-17 |  |
 | [Heavenly Ray](https://open.spotify.com/track/2rOyqjzM5HepoBWCVF84fC) | [Chekarino](https://open.spotify.com/artist/49wsBIuCA6R1zraCEYGVdX) | [Heavenly Ray](https://open.spotify.com/album/17pWYmszIeuDe9BlTKdFA5) | 2:45 | 2026-03-25 |  |
 | [Homecoming](https://open.spotify.com/track/5KYOFyj0m85jqzsSyZGBjJ) | [Supermoon](https://open.spotify.com/artist/2CnaKouHPjVFxcvlteSBDy) | [Homecoming](https://open.spotify.com/album/6G6CDe7wzVUHJIxxl3Y1ZS) | 4:03 | 2026-04-02 |  |
@@ -39,7 +40,7 @@
 | [Magic](https://open.spotify.com/track/6CRQ5l0JsU35hBNkz3vfcb) | [FM Attack](https://open.spotify.com/artist/6nPggL1KGOD5Ba0yK0cxmb), [KRISTINE](https://open.spotify.com/artist/5MveLSSy2uJw20qq12EQ94) | [Deja Vu](https://open.spotify.com/album/53Po4dVcxQNnuthrmnbubR) | 4:35 | 2026-04-02 |  |
 | [Memories](https://open.spotify.com/track/1oSb6oRn0VoJfilUbpigiV) | [Synthbuster](https://open.spotify.com/artist/7LMD5usbr7L9Gla1lthUSl) | [Memories](https://open.spotify.com/album/7M1ZTeL454YDdpqCCd3Cby) | 3:55 | 2026-04-01 |  |
 | [New Tomorrow](https://open.spotify.com/track/5QYlmR9WamVNeOWBdKcOTu) | [Miami Nights 1984](https://open.spotify.com/artist/18iQQOuyGlHunPVzmoLY20) | [Turbulence](https://open.spotify.com/album/1sjg3emGXcOFStmqIUvFeU) | 5:10 | 2026-04-02 |  |
-| [On The Wings Of The Solar Storm](https://open.spotify.com/track/4D69SpRfpkhtp779TAz1ZX) | [UAP](https://open.spotify.com/artist/1fEqRExfCuTtAfM8md9Phf) | [On The Wings Of The Solar Storm](https://open.spotify.com/album/28muQPIChfw1Gd7Qc15e2I) | 3:54 | 2026-05-08 |  |
+| [On The Wings Of The Solar Storm](https://open.spotify.com/track/4D69SpRfpkhtp779TAz1ZX) | [UAP](https://open.spotify.com/artist/1fEqRExfCuTtAfM8md9Phf) | [On The Wings Of The Solar Storm](https://open.spotify.com/album/28muQPIChfw1Gd7Qc15e2I) | 3:54 | 2026-05-08 | 2026-12-22 |
 | [One Hundred Miles](https://open.spotify.com/track/1pccGZoVZvi3cNUKsNVRoQ) | [Perfect Female Type](https://open.spotify.com/artist/3W2pvs7iAetqKTONN27uFa) | [One Hundred Miles](https://open.spotify.com/album/0Zc3Iq8e1RppsKsqsKEEnM) | 3:31 | 2026-04-02 |  |
 | [Paper Heart](https://open.spotify.com/track/3gRo6Q8fhPGGoJ0bvb4loQ) | [Grainy Sun](https://open.spotify.com/artist/6u7bDqKO3xex01wjVxaH0d) | [Paper Heart EP](https://open.spotify.com/album/4HBTwk8IPJimdM2tOvBjnE) | 3:30 | 2026-04-01 |  |
 | [Parallel Dreams](https://open.spotify.com/track/4NEAKgEOxY5P10gP35hWOK) | [Skylane Drive](https://open.spotify.com/artist/6qfLqXdTPnpXVYRMgW8y2S) | [Midnight Vice](https://open.spotify.com/album/4OY2urquzBoRcVG89qqoXL) | 4:02 | 2026-04-09 |  |
@@ -52,7 +53,7 @@
 | [Sunset Drive](https://open.spotify.com/track/5Qv01e7Lm96nnFajGt5vSt) | [Interstellar Noise](https://open.spotify.com/artist/3h9YFTlhixNcQHPWYrGXOT) | [Sunset Drive](https://open.spotify.com/album/47aYbKFfolQqXWoSVUXsYC) | 3:26 | 2026-06-05 |  |
 | [Super Heavy](https://open.spotify.com/track/7a1R8pGQq8IvMHHKVTsC16) | [Spheniscus](https://open.spotify.com/artist/5KS2OiK3YfrPef8UtIE3OC) | [Super Heavy](https://open.spotify.com/album/5wq3nAsDHnp152f6EwK5aM) | 2:35 | 2026-06-15 |  |
 | [Thank You, Greyboi](https://open.spotify.com/track/0ihJrILoijF6vTqSq1WCPq) | [Neon Aero](https://open.spotify.com/artist/2cwE0Ulo4HipQNS8dYRD6J) | [Space Angels](https://open.spotify.com/album/1iT3xzOAfO2PW7pbEMM7fM) | 3:07 | 2026-04-13 |  |
-| [This Could Be Love?](https://open.spotify.com/track/5RDhz8s8b6zA5IcVpmK8Dc) | [Leroy Santiago](https://open.spotify.com/artist/26PWej2ydiZuo4fKMUInsb) | [This Could Be Love?](https://open.spotify.com/album/2Yag7P1YUKZDQKwPScBzbS) | 3:17 | 2026-05-06 |  |
+| [This Could Be Love?](https://open.spotify.com/track/5RDhz8s8b6zA5IcVpmK8Dc) | [Leroy Santiago](https://open.spotify.com/artist/26PWej2ydiZuo4fKMUInsb) | [This Could Be Love?](https://open.spotify.com/album/2Yag7P1YUKZDQKwPScBzbS) | 3:17 | 2026-05-06 | 2026-12-22 |
 | [Those Times](https://open.spotify.com/track/1CXrVoPxeFb7jWgp5oQSAO) | [AWITW](https://open.spotify.com/artist/6FCsiGlQ06DlR5FE6skY6U) | [Coastal Cruisin'](https://open.spotify.com/album/5NMtP9Z0VQa1ZaYv7VRlCE) | 4:12 | 2026-04-02 |  |
 | [Tiffani](https://open.spotify.com/track/7FOFlxoR5fkJQSEFTP6IID) | [Analog '82](https://open.spotify.com/artist/5GeUKJfppVEuBwvXPhesUm) | [Youthtopia](https://open.spotify.com/album/6onc97wzNuUpuGaj4foBbc) | 3:46 | 2026-04-01 |  |
 | [Utopia](https://open.spotify.com/track/3L5xXiy1FQXPvbtKKkBpVX) | [Tiki Taka](https://open.spotify.com/artist/3luhzXDfGBkK1Ocg0WaNuC), [Nhyx](https://open.spotify.com/artist/15hYbx7vg01TZFFgipPAHm), [Pavillonn Sides](https://open.spotify.com/artist/4qDtAbMyAzXfWpdjPH2g31) | [Diskoteka](https://open.spotify.com/album/18KPDTMQQK0erU6xkhJOKP) | 1:55 | 2026-11-22 |  |

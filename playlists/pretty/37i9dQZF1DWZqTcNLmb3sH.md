@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZqTcNLmb3sH.md) - [plain]
 
 > Check out the latest hits from Sandalwood!<br/>Cover : Anna from Mexico
 
-[Spotify](https://open.spotify.com/user/spotify) - 77,486 likes - 100 songs - 5 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 77,505 likes - 100 songs - 5 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZqTcNLmb3sH.md) - [plain]
 | 99 | [Lavalavike \(From "PARTNER"\)](https://open.spotify.com/track/23q3LTssZyS2ejL9BbUNue) | [Nakul Abhyankar](https://open.spotify.com/artist/45dUPHFa2AoC4lqFTcPmiD), [Kaviraj](https://open.spotify.com/artist/4QGaxjeQKdSWgWzzwUa1tM), [Karthik](https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD), [Ramya Abhyankar](https://open.spotify.com/artist/4YbZOWepERv4Ezd1U0gbLH) | [Lavalavike \(From "PARTNER"\)](https://open.spotify.com/album/6Yvq4vLSxmBiKfccEDGJhT) | 4:43 |
 | 100 | [Madhurege Hodanu Madhava \(From "Bhavantara"\)](https://open.spotify.com/track/2sL3n6ZxCDTHX2hiC0r98M) | [Karthik Sharma](https://open.spotify.com/artist/45JXXAdCDLHkC0iJuscBJe), [H\. S\. Venkateshamurthy](https://open.spotify.com/artist/6XZy3KJ4aJwXBceA8TaI7P), [Aishwarya Rangarajan](https://open.spotify.com/artist/3qVTevOjwQnsH1AcCsp0jO) | [Madhurege Hodanu Madhava \(From "Bhavantara"\)](https://open.spotify.com/album/6Y19JbBW2U97ZDUXbqYIph) | 3:06 |
 
-Snapshot ID: `AAAAAOtPXs4EaUnyNnQMzAG2r/oziq5G`
+Snapshot ID: `AAAAALqGDXzlNIwbMlogPwcI7IT/mudc`

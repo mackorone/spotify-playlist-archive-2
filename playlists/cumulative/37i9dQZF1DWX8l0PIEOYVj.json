@@ -15864,7 +15864,7 @@
       ],
       "date_added": "2025-08-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 201096,
       "name": "Sky Is Falling",
       "url": "https://open.spotify.com/track/1TF9HH8OwLGLUhX6BBImZb"
@@ -17278,7 +17278,7 @@
       ],
       "date_added": "2025-05-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 226451,
       "name": "Symptoms (feat. Luma)",
       "url": "https://open.spotify.com/track/07sDxcYttYRG8I89MHgCEw"
@@ -17436,7 +17436,7 @@
       ],
       "date_added": "2024-11-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 218557,
       "name": "Taste of Your Tongue",
       "url": "https://open.spotify.com/track/2FutQIWvLmm9BG55Hmr4cR"
@@ -17574,6 +17574,28 @@
       "duration_ms": 260571,
       "name": "That look in your eyes",
       "url": "https://open.spotify.com/track/65X6KiZLP20fTSyYFkYjSB"
+    },
+    {
+      "album": {
+        "name": "Innerlight",
+        "url": "https://open.spotify.com/album/0s69HaU9oEi8J84NbeccWJ"
+      },
+      "artists": [
+        {
+          "name": "Steller",
+          "url": "https://open.spotify.com/artist/7fNu9x4iV166BQmQQKOmXl"
+        },
+        {
+          "name": "Dani King",
+          "url": "https://open.spotify.com/artist/3IoL23eRnUfAwnOTsbTLVp"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237568,
+      "name": "The Butterfly",
+      "url": "https://open.spotify.com/track/50NQMUxi97a9Az9S36zOAm"
     },
     {
       "album": {

@@ -1,12 +1,12 @@
 {
   "description": "Os padres e nomes que movem multid\u00f5es pelo pa\u00eds. Foto: Ramon e Rafael",
-  "num_followers": 384135,
+  "num_followers": 384145,
   "original_name": "M\u00fasica Cat\u00f3lica ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAN2ZaYBYO4ac7fMg+pDhwLQEhIHI",
+  "snapshot_id": "AAAAAMVP3JGXHu71GCuWC1BQLVBcm7N9",
   "tracks": [
     {
       "added_at": "2026-12-18 03:00:21",
@@ -331,6 +331,22 @@
     {
       "added_at": "2026-12-18 03:00:21",
       "album": {
+        "name": "General\u00edssima (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0SJ4FOVzLDG4xbIyXLvtXN"
+      },
+      "artists": [
+        {
+          "name": "Irm\u00e3 Kelly Patr\u00edcia",
+          "url": "https://open.spotify.com/artist/59QxXQdSzooggAKxCzWprV"
+        }
+      ],
+      "duration_ms": 325483,
+      "name": "General\u00edssima - Ao Vivo",
+      "url": "https://open.spotify.com/track/4h1LQR2ZG1ekR3WswzQFgI"
+    },
+    {
+      "added_at": "2026-12-18 03:00:21",
+      "album": {
         "name": "UM - Origem",
         "url": "https://open.spotify.com/album/4eowyg64oQCHdhDM8GF5c0"
       },
@@ -359,18 +375,18 @@
     {
       "added_at": "2026-12-18 03:00:21",
       "album": {
-        "name": "General\u00edssima (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0SJ4FOVzLDG4xbIyXLvtXN"
+        "name": "Eu Descansarei",
+        "url": "https://open.spotify.com/album/1IAT7y3IzCd9qLl8xHILuZ"
       },
       "artists": [
         {
-          "name": "Irm\u00e3 Kelly Patr\u00edcia",
-          "url": "https://open.spotify.com/artist/59QxXQdSzooggAKxCzWprV"
+          "name": "Padre F\u00e1bio De Melo",
+          "url": "https://open.spotify.com/artist/72G62rG7kmq4GFOzyjJV4q"
         }
       ],
-      "duration_ms": 325483,
-      "name": "General\u00edssima - Ao Vivo",
-      "url": "https://open.spotify.com/track/4h1LQR2ZG1ekR3WswzQFgI"
+      "duration_ms": 378461,
+      "name": "Eu Descansarei",
+      "url": "https://open.spotify.com/track/6vdp0WC4KPTSYMAg6bcBi0"
     },
     {
       "added_at": "2026-12-18 03:00:21",
@@ -395,22 +411,6 @@
     {
       "added_at": "2026-12-18 03:00:21",
       "album": {
-        "name": "Ora\u00e7\u00e3o De S\u00e3o Francisco",
-        "url": "https://open.spotify.com/album/3xUOd5fORtOZ9FoGm4UbRI"
-      },
-      "artists": [
-        {
-          "name": "TIAGO IORC",
-          "url": "https://open.spotify.com/artist/4iWkwAVzssjb8XgxdoOL6M"
-        }
-      ],
-      "duration_ms": 232021,
-      "name": "Ora\u00e7\u00e3o De S\u00e3o Francisco",
-      "url": "https://open.spotify.com/track/3dtnRL4N4yEZTfOXCb722D"
-    },
-    {
-      "added_at": "2026-12-18 03:00:21",
-      "album": {
         "name": "Gba Stage, Vol. 4",
         "url": "https://open.spotify.com/album/65FKnbmtBigHdsqLZx9L4f"
       },
@@ -431,18 +431,18 @@
     {
       "added_at": "2026-12-18 03:00:21",
       "album": {
-        "name": "Eu Descansarei",
-        "url": "https://open.spotify.com/album/1IAT7y3IzCd9qLl8xHILuZ"
+        "name": "Ora\u00e7\u00e3o De S\u00e3o Francisco",
+        "url": "https://open.spotify.com/album/3xUOd5fORtOZ9FoGm4UbRI"
       },
       "artists": [
         {
-          "name": "Padre F\u00e1bio De Melo",
-          "url": "https://open.spotify.com/artist/72G62rG7kmq4GFOzyjJV4q"
+          "name": "TIAGO IORC",
+          "url": "https://open.spotify.com/artist/4iWkwAVzssjb8XgxdoOL6M"
         }
       ],
-      "duration_ms": 378461,
-      "name": "Eu Descansarei",
-      "url": "https://open.spotify.com/track/6vdp0WC4KPTSYMAg6bcBi0"
+      "duration_ms": 232021,
+      "name": "Ora\u00e7\u00e3o De S\u00e3o Francisco",
+      "url": "https://open.spotify.com/track/3dtnRL4N4yEZTfOXCb722D"
     },
     {
       "added_at": "2026-12-18 03:00:21",
@@ -1051,6 +1051,26 @@
     {
       "added_at": "2026-12-18 03:00:21",
       "album": {
+        "name": "AdoraRei",
+        "url": "https://open.spotify.com/album/4474ohdSZaXm49zJB2nu5a"
+      },
+      "artists": [
+        {
+          "name": "Claudia Leitte",
+          "url": "https://open.spotify.com/artist/2OjoIDVPQKT9B7loZbPEfp"
+        },
+        {
+          "name": "Padre F\u00e1bio De Melo",
+          "url": "https://open.spotify.com/artist/72G62rG7kmq4GFOzyjJV4q"
+        }
+      ],
+      "duration_ms": 211129,
+      "name": "AdoraRei",
+      "url": "https://open.spotify.com/track/5wOFXsEIarC2ehfVBm4qCk"
+    },
+    {
+      "added_at": "2026-12-18 03:00:21",
+      "album": {
         "name": "Caminho no Deserto",
         "url": "https://open.spotify.com/album/4Rmz9cYlU6cAzs4pPLSktr"
       },
@@ -1131,26 +1151,6 @@
     {
       "added_at": "2026-12-18 03:00:21",
       "album": {
-        "name": "AdoraRei",
-        "url": "https://open.spotify.com/album/4474ohdSZaXm49zJB2nu5a"
-      },
-      "artists": [
-        {
-          "name": "Claudia Leitte",
-          "url": "https://open.spotify.com/artist/2OjoIDVPQKT9B7loZbPEfp"
-        },
-        {
-          "name": "Padre F\u00e1bio De Melo",
-          "url": "https://open.spotify.com/artist/72G62rG7kmq4GFOzyjJV4q"
-        }
-      ],
-      "duration_ms": 211129,
-      "name": "AdoraRei",
-      "url": "https://open.spotify.com/track/5wOFXsEIarC2ehfVBm4qCk"
-    },
-    {
-      "added_at": "2026-12-18 03:00:21",
-      "album": {
         "name": "M\u00e3e, Me Defende do Mal",
         "url": "https://open.spotify.com/album/5B1AJ6eP1KI2BBy4qZLP2K"
       },
@@ -1167,26 +1167,6 @@
       "duration_ms": 300184,
       "name": "M\u00e3e, Me Defende do Mal",
       "url": "https://open.spotify.com/track/6rTctPkzfFketYUeht2DNl"
-    },
-    {
-      "added_at": "2026-12-18 03:00:21",
-      "album": {
-        "name": "Ora\u00e7\u00e3o pela Paz",
-        "url": "https://open.spotify.com/album/1uPyGym4lIjS2hOTYR0Gt1"
-      },
-      "artists": [
-        {
-          "name": "Padre Diogo Albuquerque",
-          "url": "https://open.spotify.com/artist/0qDsevmatzNXsSGjnN0g7b"
-        },
-        {
-          "name": "GBA Stage",
-          "url": "https://open.spotify.com/artist/6s7YSVBs6f9Asf9UZydQ4s"
-        }
-      ],
-      "duration_ms": 221476,
-      "name": "Ora\u00e7\u00e3o pela Paz",
-      "url": "https://open.spotify.com/track/2iM87kL2SSVUoRD5v0Gp6M"
     },
     {
       "added_at": "2026-12-18 03:00:21",
@@ -1211,6 +1191,26 @@
       "duration_ms": 254964,
       "name": "Minha Voca\u00e7\u00e3o",
       "url": "https://open.spotify.com/track/2bb2BDNQXu3VJeuporvpoO"
+    },
+    {
+      "added_at": "2026-12-18 03:00:21",
+      "album": {
+        "name": "Ora\u00e7\u00e3o pela Paz",
+        "url": "https://open.spotify.com/album/1uPyGym4lIjS2hOTYR0Gt1"
+      },
+      "artists": [
+        {
+          "name": "Padre Diogo Albuquerque",
+          "url": "https://open.spotify.com/artist/0qDsevmatzNXsSGjnN0g7b"
+        },
+        {
+          "name": "GBA Stage",
+          "url": "https://open.spotify.com/artist/6s7YSVBs6f9Asf9UZydQ4s"
+        }
+      ],
+      "duration_ms": 221476,
+      "name": "Ora\u00e7\u00e3o pela Paz",
+      "url": "https://open.spotify.com/track/2iM87kL2SSVUoRD5v0Gp6M"
     },
     {
       "added_at": "2026-12-18 03:00:21",

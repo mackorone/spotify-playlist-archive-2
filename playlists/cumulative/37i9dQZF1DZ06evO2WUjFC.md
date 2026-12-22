@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-184 songs - 10 hr 4 min
+185 songs - 10 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -129,9 +129,10 @@
 | [Mañana Dios Dirá](https://open.spotify.com/track/3qhRSwff1wlO9Ihd95tYP9) | [Ayudantes del Rancho](https://open.spotify.com/artist/5Mps52nzzy3mXMFzzai1JM), [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [Mañana Dios Dirá](https://open.spotify.com/album/14N6OcoSlMHWsSI8Txg12H) | 2:09 | 2026-05-10 |  |
 | [Me Gusta Tener De a Dos \(Live\)](https://open.spotify.com/track/0m0GnKmfUFDWz84D7h9ogx) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [Live, Rancho Style](https://open.spotify.com/album/7qt84cnhuRfW5dbufqY2RA) | 4:37 | 2024-01-29 | 2026-08-25 |
 | [Mentiras](https://open.spotify.com/track/2A1O05xCTx3gzPVqTfV1cP) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV), [Neto Bernal](https://open.spotify.com/artist/0X8PwlFMDK85fIadwq3cA5) | [Mariachi Tumbado](https://open.spotify.com/album/2sbXCLAfQ1cE5DBgyp3idU) | 2:51 | 2024-01-29 | 2025-02-16 |
-| [Mi Ranchito \(En Vivo\)](https://open.spotify.com/track/5ILd4zLafaVVp4VtbAIMIB) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV), [Los Llegadores](https://open.spotify.com/artist/2lhN8TPwOos3I4qeGuc9B2), [Conjunto Amenaza](https://open.spotify.com/artist/3uGV2MQUIGC13cRbP6oCJs) | [Mi Ranchito \(En Vivo\)](https://open.spotify.com/album/1CCEw0IApi1xVQ43G6ufvf) | 4:41 | 2024-01-29 |  |
+| [Mi Ranchito \(En Vivo\)](https://open.spotify.com/track/5ILd4zLafaVVp4VtbAIMIB) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV), [Los Llegadores](https://open.spotify.com/artist/2lhN8TPwOos3I4qeGuc9B2), [Conjunto Amenaza](https://open.spotify.com/artist/3uGV2MQUIGC13cRbP6oCJs) | [Mi Ranchito \(En Vivo\)](https://open.spotify.com/album/1CCEw0IApi1xVQ43G6ufvf) | 4:41 | 2024-01-29 | 2026-12-22 |
 | [MI TIEMPO ES YA](https://open.spotify.com/track/3LXRN5pz0PAy4KL042chGz) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [12:34](https://open.spotify.com/album/7GhNtRAUiODAMJQyl8fa6b) | 2:39 | 2024-01-29 | 2025-01-22 |
 | [MIENTRAS VIVA \- En Vivo](https://open.spotify.com/track/3K50Dqm0LzWQZKhpr4BovV) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV), [Los Kortez De Sinaloa](https://open.spotify.com/artist/7EvFqmaY1UeFqI9ZM03HST) | [EN VIVO DESDE EL VALLE](https://open.spotify.com/album/0NzRPrgHKt6Av8Pap9H5hW) | 2:46 | 2025-03-05 | 2025-04-06 |
+| [Mil Horas](https://open.spotify.com/track/7CQYmLeZv6AKltt2POSsiu) | [El De Las R's](https://open.spotify.com/artist/6LRccuxVVYoqRQif85sG9j), [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [Puros Cover’$ \(En Vivo\)](https://open.spotify.com/album/75409nYo2TjuZVX9R9ZIUB) | 3:19 | 2026-12-22 |  |
 | [MORENITA DE OJOS NEGROS \- En Vivo](https://open.spotify.com/track/2PaUAO8aWudhEgmRgbWkMd) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV), [Los Allegados](https://open.spotify.com/artist/7MZBmhd6drb9VL0CLRntt8) | [MORENITA DE OJOS NEGROS \(En Vivo\)](https://open.spotify.com/album/0iBtSzfx0uSe7FUlFEAvfM) | 3:50 | 2025-02-23 | 2025-04-22 |
 | [MORENITA DE OJOS NEGROS \- En Vivo](https://open.spotify.com/track/3HRyn76JxRbwrLi8CeBwVr) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV), [Los Allegados](https://open.spotify.com/artist/7MZBmhd6drb9VL0CLRntt8) | [EN VIVO DESDE EL VALLE](https://open.spotify.com/album/3aAkifKjqkWLM7Tw4Ndq4b) | 3:50 | 2026-12-06 |  |
 | [Morritas \- En Vivo](https://open.spotify.com/track/4FBCqhGaioQzi8MC8Z8IWa) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [CON LA COCHI \[VOL II \(EN VIVO\)\]](https://open.spotify.com/album/3WmaC3AjtOKrypdTmgOYqx) | 3:39 | 2025-01-12 |  |

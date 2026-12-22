@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVwCJAcVMsnT.md) - [plain]
 
 > Timeless classics meet bold new stories from Black novelists across generations.
 
-[Spotify](https://open.spotify.com/user/spotify) - 856 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 857 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAAB6O/x14Y/EO6k2gjwHKPo3EQprE`
+Snapshot ID: `AAAAADzsPFjnaej69ZmfGu/pdzRqeORw`

@@ -505,6 +505,24 @@
     },
     {
       "album": {
+        "name": "A New Age",
+        "url": "https://open.spotify.com/album/71OH3OheFsjX8TvAqgb7x5"
+      },
+      "artists": [
+        {
+          "name": "Mainframe",
+          "url": "https://open.spotify.com/artist/4na6IsJcVRGDg0uZnY6Q9N"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201968,
+      "name": "A New Age",
+      "url": "https://open.spotify.com/track/0QqzGjzyEsSy2I4pEFPR7F"
+    },
+    {
+      "album": {
         "name": "A New World",
         "url": "https://open.spotify.com/album/3hzvWmTuc7tbnC5hxTzjaq"
       },
@@ -1612,6 +1630,28 @@
       "duration_ms": 195000,
       "name": "Alternate Identity",
       "url": "https://open.spotify.com/track/2q1pC7BEokX7owoPOKnr7A"
+    },
+    {
+      "album": {
+        "name": "Always Us",
+        "url": "https://open.spotify.com/album/5rTmU2rgO5hllPNDKWUALC"
+      },
+      "artists": [
+        {
+          "name": "Noiseshock",
+          "url": "https://open.spotify.com/artist/6XQaPTFTDqEKve9UJIKXBI"
+        },
+        {
+          "name": "Sylence",
+          "url": "https://open.spotify.com/artist/0H6s1CbpvyZpA3hmZmuDxh"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187200,
+      "name": "Always Us",
+      "url": "https://open.spotify.com/track/7rY6mEl9w26weNqbcN0OJZ"
     },
     {
       "album": {
@@ -3523,6 +3563,32 @@
     },
     {
       "album": {
+        "name": "Bastards",
+        "url": "https://open.spotify.com/album/223N3ztwx1MA8zIuQXnSnr"
+      },
+      "artists": [
+        {
+          "name": "The Straikerz",
+          "url": "https://open.spotify.com/artist/23YqfnxHhNcTMAkU4hxl1l"
+        },
+        {
+          "name": "Detailed",
+          "url": "https://open.spotify.com/artist/4iqEVZEav7vIiv1HStr6Gx"
+        },
+        {
+          "name": "Damaxy",
+          "url": "https://open.spotify.com/artist/7iH754eigCrs80sQ08MFAx"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148503,
+      "name": "Bastards",
+      "url": "https://open.spotify.com/track/0qoSzvb48pNnd7V8W44wQ4"
+    },
+    {
+      "album": {
         "name": "Battlefield",
         "url": "https://open.spotify.com/album/5GSLv4dJrExZmK9tvAaeXf"
       },
@@ -3870,6 +3936,24 @@
       "duration_ms": 198987,
       "name": "Belgian Chocolate",
       "url": "https://open.spotify.com/track/3Pb3OxDBGl30aDlOCFNO90"
+    },
+    {
+      "album": {
+        "name": "Believe",
+        "url": "https://open.spotify.com/album/6n1namopqxohyaAycbtuta"
+      },
+      "artists": [
+        {
+          "name": "Dual Damage",
+          "url": "https://open.spotify.com/artist/05bETZtzSdUI5fconFIKRX"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108804,
+      "name": "Believe",
+      "url": "https://open.spotify.com/track/6aLZ59hkLHLJSlzG0ISzO5"
     },
     {
       "album": {
@@ -6132,7 +6216,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 142838,
       "name": "Brokko Maken - ALL STARS REMIX",
       "url": "https://open.spotify.com/track/2UjmGQwN33OvbqEgtYp8yH"
@@ -8676,7 +8760,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 150207,
       "name": "CULT",
       "url": "https://open.spotify.com/track/5kYTbLuiJ0frgDmT0Jk37f"
@@ -10404,6 +10488,32 @@
       "duration_ms": 163657,
       "name": "Divinity",
       "url": "https://open.spotify.com/track/4F3y5Fl4jSMdmXxuceTEhI"
+    },
+    {
+      "album": {
+        "name": "Divinity",
+        "url": "https://open.spotify.com/album/6ewahrwV7BiSW9jwIes1jg"
+      },
+      "artists": [
+        {
+          "name": "RAM\u00d8N",
+          "url": "https://open.spotify.com/artist/3wGq6ADKJWJOBfHw0kzytT"
+        },
+        {
+          "name": "NUGGET",
+          "url": "https://open.spotify.com/artist/5i20gyD81PU5HvEkDKz3zf"
+        },
+        {
+          "name": "Malignance",
+          "url": "https://open.spotify.com/artist/5SkaISTdbwOhbcOukrQEDT"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202912,
+      "name": "Divinity",
+      "url": "https://open.spotify.com/track/1VPJ2qAWkyJv4ibOEIRulJ"
     },
     {
       "album": {
@@ -13420,7 +13530,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 193548,
       "name": "Fall Behind - DXCADE Edit",
       "url": "https://open.spotify.com/track/1pv3DfA03Ydl98BCvp0l23"
@@ -14004,7 +14114,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 144800,
       "name": "Feel The Motion",
       "url": "https://open.spotify.com/track/4PNJMI9k0L3e7kmgLEbVyB"
@@ -14633,6 +14743,28 @@
     },
     {
       "album": {
+        "name": "Fire & Ice (Winterbeats 2027 Anthem)",
+        "url": "https://open.spotify.com/album/1CD6UcnGc3MrL2JakEhf3h"
+      },
+      "artists": [
+        {
+          "name": "Jordiz",
+          "url": "https://open.spotify.com/artist/5xUW4ugFxRJtCe7RLIdKvV"
+        },
+        {
+          "name": "Anthony Vegas",
+          "url": "https://open.spotify.com/artist/2PiI613N49OGe39kyZSZPm"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219200,
+      "name": "Fire & Ice (Winterbeats 2027 Anthem)",
+      "url": "https://open.spotify.com/track/2nD0bwycEDahNFmCNvLIJY"
+    },
+    {
+      "album": {
         "name": "Fire In Me",
         "url": "https://open.spotify.com/album/7d3zRbvb4eOEjUT625n6cc"
       },
@@ -14662,7 +14794,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 135000,
       "name": "Fire In My Veins",
       "url": "https://open.spotify.com/track/11OJy48Iy1LhoKBdfz2HXX"
@@ -23122,7 +23254,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 170322,
       "name": "LADY",
       "url": "https://open.spotify.com/track/0mSuWXKdC11T6NnQX8JEja"
@@ -24519,6 +24651,32 @@
     },
     {
       "album": {
+        "name": "Linge Culum",
+        "url": "https://open.spotify.com/album/6L6s2QwtUbunJ5LVlRbKB5"
+      },
+      "artists": [
+        {
+          "name": "Serzo",
+          "url": "https://open.spotify.com/artist/3OhUveXjN6gDbNt7ygN8z6"
+        },
+        {
+          "name": "Cryex",
+          "url": "https://open.spotify.com/artist/5NkT0VLTEXldi82KVVnG1b"
+        },
+        {
+          "name": "D-Charged",
+          "url": "https://open.spotify.com/artist/6bPXSfsHFvyltUwfqUrrLy"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181503,
+      "name": "Linge Culum",
+      "url": "https://open.spotify.com/track/3M7eriaIwY0wBtHyS0Ulwv"
+    },
+    {
+      "album": {
         "name": "Lion's Heart",
         "url": "https://open.spotify.com/album/5YrDIHw8feVe5Te27ch9Mr"
       },
@@ -25058,6 +25216,24 @@
       "duration_ms": 156580,
       "name": "Lose Control (CTRL)",
       "url": "https://open.spotify.com/track/2kiClNOTehkH5oA9Ivhk6q"
+    },
+    {
+      "album": {
+        "name": "Lose Control (Rock It)",
+        "url": "https://open.spotify.com/album/3tL3gMcLANha31PqrmoSUw"
+      },
+      "artists": [
+        {
+          "name": "Resensed",
+          "url": "https://open.spotify.com/artist/630YbN3MWwgBS7ZS2KIwHv"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171160,
+      "name": "Lose Control (Rock It)",
+      "url": "https://open.spotify.com/track/6zFVyd89PgWtaLe5jRa9yV"
     },
     {
       "album": {
@@ -30397,6 +30573,32 @@
     },
     {
       "album": {
+        "name": "On & On",
+        "url": "https://open.spotify.com/album/6YE5xpCIaDsZ62gYxRJTlG"
+      },
+      "artists": [
+        {
+          "name": "Revizion",
+          "url": "https://open.spotify.com/artist/0lTYNo03gjOgtN5X59uuL9"
+        },
+        {
+          "name": "Essive",
+          "url": "https://open.spotify.com/artist/25TBqmvVSSbVDLitBiEUs0"
+        },
+        {
+          "name": "Dirty Workz",
+          "url": "https://open.spotify.com/artist/02oW60rlHXuLMBiODd6nob"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180972,
+      "name": "On & On",
+      "url": "https://open.spotify.com/track/4lLCYQ7UuxjOLhpEqT9kLZ"
+    },
+    {
+      "album": {
         "name": "ON A MISSION",
         "url": "https://open.spotify.com/album/5S5cjnfzyAJLVncgqJ2ySB"
       },
@@ -30554,7 +30756,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 157041,
       "name": "On The Beat",
       "url": "https://open.spotify.com/track/4ELUHkDJpJPXfoXqYxkpTz"
@@ -31854,7 +32056,7 @@
       ],
       "date_added": "2026-09-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 214500,
       "name": "PARADISE DENIED",
       "url": "https://open.spotify.com/track/1kojNRCJH9Ox2FuZiNvZCK"
@@ -34536,7 +34738,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 204000,
       "name": "Recover The Archive (Hard Bass 2026 Anthem)",
       "url": "https://open.spotify.com/track/2Dok2JW5nG985jLkdK2eft"
@@ -34946,7 +35148,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 130500,
       "name": "RELOAD",
       "url": "https://open.spotify.com/track/1lAV8Q42X6iBw87te7wKRj"
@@ -44055,6 +44257,24 @@
     },
     {
       "album": {
+        "name": "Thunder",
+        "url": "https://open.spotify.com/album/0RBDIrqAQZTEGML70UMFYP"
+      },
+      "artists": [
+        {
+          "name": "Unresolved",
+          "url": "https://open.spotify.com/artist/6glAHKAPvBPUQ4HQcYXxpr"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243992,
+      "name": "Thunder",
+      "url": "https://open.spotify.com/track/16GYgiNL1CXFL3BHXBD7h0"
+    },
+    {
+      "album": {
         "name": "Thunderbolt (Outsiders Remix)",
         "url": "https://open.spotify.com/album/2VIle6GvNBwToC8zX2aDZL"
       },
@@ -45564,7 +45784,7 @@
       ],
       "date_added": "2026-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 199500,
       "name": "Uncharted",
       "url": "https://open.spotify.com/track/1qgTW66iA9gIaOBxZSAMZg"
@@ -48656,6 +48876,32 @@
       "duration_ms": 218463,
       "name": "where do we go now",
       "url": "https://open.spotify.com/track/63G5gD4ckQgYkuoYbs2Vhh"
+    },
+    {
+      "album": {
+        "name": "WHERE HAVE YOU BEEN",
+        "url": "https://open.spotify.com/album/218uRK7n3QxQijz8IHYK3U"
+      },
+      "artists": [
+        {
+          "name": "4444 OF A KIND",
+          "url": "https://open.spotify.com/artist/69aOmjpvxqUDUaZUvuw6Di"
+        },
+        {
+          "name": "D-Block & S-te-Fan",
+          "url": "https://open.spotify.com/artist/6L7a6wPGpvLtTwOsMLnF1z"
+        },
+        {
+          "name": "Sub Zero Project",
+          "url": "https://open.spotify.com/artist/4f0OXMMSxr0r8Ztx6CdpAl"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187354,
+      "name": "WHERE HAVE YOU BEEN",
+      "url": "https://open.spotify.com/track/3yie5pXLlSz83nLcsFzcOz"
     },
     {
       "album": {

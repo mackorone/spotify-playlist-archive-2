@@ -3095,6 +3095,24 @@
     },
     {
       "album": {
+        "name": "CHAOS & ROT",
+        "url": "https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs"
+      },
+      "artists": [
+        {
+          "name": "Gallows",
+          "url": "https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191171,
+      "name": "CHAOS",
+      "url": "https://open.spotify.com/track/4RSVuWQOWSvi2NDnFBExYg"
+    },
+    {
+      "album": {
         "name": "Chaos and Order",
         "url": "https://open.spotify.com/album/3JRUfFb82WFh8xvmoKYMjG"
       },
@@ -16010,6 +16028,24 @@
       "duration_ms": 225952,
       "name": "Roses on the Esplanade",
       "url": "https://open.spotify.com/track/5vgVhd4VaaU7i3K59tCy0O"
+    },
+    {
+      "album": {
+        "name": "CHAOS & ROT",
+        "url": "https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs"
+      },
+      "artists": [
+        {
+          "name": "Gallows",
+          "url": "https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 78906,
+      "name": "ROT",
+      "url": "https://open.spotify.com/track/33dLXlcwZqmYNxNZ7fRFm3"
     },
     {
       "album": {

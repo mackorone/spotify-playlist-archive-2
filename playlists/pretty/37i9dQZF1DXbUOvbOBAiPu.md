@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 
 > New music from Loïc Nottet, Dressed Like Boys, Pegassi,  Issah & John Fraser and more  ...
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,469 likes - 70 songs - 3 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,463 likes - 70 songs - 3 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 | 19 | [You & I](https://open.spotify.com/track/6QfpcBFWbbRXC80jjkn8G8) | [NIVIRO](https://open.spotify.com/artist/2nsCjA4fEasmnlOK0wXU7T) | [You & I](https://open.spotify.com/album/2KXyB4U8cdp9PsNWaiD2yz) | 2:41 |
 | 20 | [Home Sweet Home](https://open.spotify.com/track/6gcqwC8kmIoldDkXKq50VN) | [Josua Peter](https://open.spotify.com/artist/1cOAQlxoO4hLqaCHeJEDFt) | [Home Sweet Home](https://open.spotify.com/album/4sIETImKTeeke5YZ7dbdNL) | 3:41 |
 | 21 | [Natty Wine](https://open.spotify.com/track/305ZoeYiAdqi3IuAdxQthp) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl) | 3:01 |
-| 22 | [GOYARD \#2](https://open.spotify.com/track/0aFSPJJwCcaeos4mDltarQ) | [BNG](https://open.spotify.com/artist/5XSTy1419FMYBBfyw6Tum3), [AMIN](https://open.spotify.com/artist/0CA8jbz5CnyVRLR807BskD), [Lin's](https://open.spotify.com/artist/4RzyRJEYiCd5oO9VakznZ8), [Barksdale](https://open.spotify.com/artist/6UZnDYGMOJgsSwuJAnBuxh) | [GOYARD \#2](https://open.spotify.com/album/0xEtN8Dp0FiH1wOGSARBR2) | 4:08 |
+| 22 | [Goyard \#2](https://open.spotify.com/track/0aFSPJJwCcaeos4mDltarQ) | [BNG](https://open.spotify.com/artist/5XSTy1419FMYBBfyw6Tum3), [AMIN](https://open.spotify.com/artist/0CA8jbz5CnyVRLR807BskD), [Lin's](https://open.spotify.com/artist/4RzyRJEYiCd5oO9VakznZ8), [Barksdale](https://open.spotify.com/artist/6UZnDYGMOJgsSwuJAnBuxh) | [Goyard \#2](https://open.spotify.com/album/0xEtN8Dp0FiH1wOGSARBR2) | 4:08 |
 | 23 | [Thunder](https://open.spotify.com/track/4CzdiB4OwHZvz1YAbgA2Af) | [Junior Jack](https://open.spotify.com/artist/583EYzsIVCz1HsEKZbuJ1k), [Pat BDS](https://open.spotify.com/artist/1PorUXjtqZ1f5J9jhwwzR4) | [Thunder](https://open.spotify.com/album/2q5Gf8mWHkvikExlhuFh6i) | 9:32 |
 | 24 | [Comme Toi](https://open.spotify.com/track/5bnXIPpI9I38cyuL88dK8G) | [Josman](https://open.spotify.com/artist/6dbdXbyAWk2qx8Qttw0knR) | [MEMENTO MORI](https://open.spotify.com/album/3NlZGo3Ax47ll6qWzj9CsC) | 3:45 |
 | 25 | [Lilac \- DWIG's tasty twisted thank you mood](https://open.spotify.com/track/5dhSwID6Trb6MvqSxYffew) | [Stavroz](https://open.spotify.com/artist/7su1fG75ZwXHA6ei9Zcy7T), [DWIG](https://open.spotify.com/artist/13ZYzKJHN4B7o3zqxr54wn) | [Lilac \(DWIG's tasty twisted thank you mood\)](https://open.spotify.com/album/2szFdcceeCXn2XPfHetEfE) | 5:34 |
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 | 69 | [VOLTA LOGO](https://open.spotify.com/track/6HbPNv8IK3PrljJWRzkc9H) | [Pabllo Vittar](https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV) | [VOLTA LOGO](https://open.spotify.com/album/7BEihdgbM2qHzxSdKcbHu3) | 2:52 |
 | 70 | [BADDIE \(with Skillibeng & Ice Beats Slide\)](https://open.spotify.com/track/28d0MATLzjwtSStTzNyQs5) | [Uncle Waffles](https://open.spotify.com/artist/68McnNC9twEtiynOAJRRgZ), [Skillibeng](https://open.spotify.com/artist/5FkUhnHQ0KC63549LHHtst), [Ice Beats Slide](https://open.spotify.com/artist/6ynMrlCLJfmijr0XFdtvH5) | [BADDIE \(with Skillibeng & Ice Beats Slide\)](https://open.spotify.com/album/2IQF79040dRn5M47DmYu3u) | 4:06 |
 
-Snapshot ID: `AAAAAP7CDxLckw2RZIbMWRKZ5G7Erg66`
+Snapshot ID: `AAAAAEOxP6z7Hr4YLJFzYMRkbZvN+KUX`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYW0wKwdPj2g.md) - [plain]
 
 > In the mood for live Christian and Gospel music? This is the one\. Cover: Kaestrings
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,740 likes - 100 songs - 14 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,800 likes - 100 songs - 14 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYW0wKwdPj2g.md) - [plain]
 | 99 | [Your True Friend \(Jesus\) \- Live](https://open.spotify.com/track/4du4cTGn30RQcy9sY1Lc9J) | [Busi Sibiya](https://open.spotify.com/artist/4Socq1uqmPOvJoneN5NiFe), [JUDAH NEW CREATION WORSHIP](https://open.spotify.com/artist/6lNCI2cLHPAbegQ785hXM3), [Nhlanhla Dube](https://open.spotify.com/artist/0VitabDkwg7dAXWkoZXbtW) | [Your True Friend \(Jesus\) \[Live\]](https://open.spotify.com/album/1pKK8Kl2Gz6TogHhtsFuKV) | 6:34 |
 | 100 | [Eternal One \- Live](https://open.spotify.com/track/6jqT3TemHaETEE2RSd5Uli) | [Fiyin Adeniyi](https://open.spotify.com/artist/7b4BZkj7cS5gokEOCrNuN0) | [Eternal One \(Live\)](https://open.spotify.com/album/6KEk43A39RqPoXRoy2O7PL) | 5:33 |
 
-Snapshot ID: `AAAAAP0/susz9tMy6jtuQg+ce2qPxkzo`
+Snapshot ID: `AAAAAOj6w0BSPEGw2II/yj6b4dcFG4g2`

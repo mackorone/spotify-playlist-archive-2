@@ -1,12 +1,12 @@
 {
   "description": "Con todo el sentimiento ranchero desde el coraz\u00f3n de la Tierra Caliente. La Dinast\u00eda de Tuzantla Michoac\u00e1n en portada. ",
-  "num_followers": 100269,
+  "num_followers": 100300,
   "original_name": "Tierra Caliente",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEyVwADqu7mEXokX3ro530DD0XQy",
+  "snapshot_id": "AAAAAEpRtOAu35JQITr5IM5f0l7Y5Zs9",
   "tracks": [
     {
       "added_at": "2026-11-13 06:00:52",
@@ -563,22 +563,6 @@
     {
       "added_at": "2026-11-13 06:00:52",
       "album": {
-        "name": "Por Ti Me Mato",
-        "url": "https://open.spotify.com/album/6HVw5b6iTjMEGvjohuIHSF"
-      },
-      "artists": [
-        {
-          "name": "Grupo El Bueno",
-          "url": "https://open.spotify.com/artist/2MdBGTkBZjy9Oa0JbxhJ9f"
-        }
-      ],
-      "duration_ms": 179626,
-      "name": "Cien Vidas",
-      "url": "https://open.spotify.com/track/0D79ID7bLGiIeFRwIRj9O9"
-    },
-    {
-      "added_at": "2026-11-13 06:00:52",
-      "album": {
         "name": "Los De Tierra Caliente (En Vivo)",
         "url": "https://open.spotify.com/album/0o72ypAIEh2XtM7SYzrNfL"
       },
@@ -595,6 +579,22 @@
       "duration_ms": 394587,
       "name": "Libro Abierto / Qu\u00e9 Se Te Olvid\u00f3 - En Vivo",
       "url": "https://open.spotify.com/track/34NAjxnPJNAH05H6FvA39S"
+    },
+    {
+      "added_at": "2026-11-13 06:00:52",
+      "album": {
+        "name": "Por Ti Me Mato",
+        "url": "https://open.spotify.com/album/6HVw5b6iTjMEGvjohuIHSF"
+      },
+      "artists": [
+        {
+          "name": "Grupo El Bueno",
+          "url": "https://open.spotify.com/artist/2MdBGTkBZjy9Oa0JbxhJ9f"
+        }
+      ],
+      "duration_ms": 179626,
+      "name": "Cien Vidas",
+      "url": "https://open.spotify.com/track/0D79ID7bLGiIeFRwIRj9O9"
     },
     {
       "added_at": "2026-11-13 06:00:52",
@@ -631,22 +631,6 @@
     {
       "added_at": "2026-11-13 06:00:52",
       "album": {
-        "name": "Corazon Michoacano",
-        "url": "https://open.spotify.com/album/56dGWZj0MsID0YPwuXkdhS"
-      },
-      "artists": [
-        {
-          "name": "La Nobleza De Aguililla",
-          "url": "https://open.spotify.com/artist/5cNCUu9R7rlzsDPHQFKCdg"
-        }
-      ],
-      "duration_ms": 183413,
-      "name": "Con Mentiras No",
-      "url": "https://open.spotify.com/track/0iGA2tFV2f5yjiHRijk9cL"
-    },
-    {
-      "added_at": "2026-11-13 06:00:52",
-      "album": {
         "name": "No Traigo 45",
         "url": "https://open.spotify.com/album/2mk0NunPByPvLKOppGX6Ut"
       },
@@ -659,6 +643,22 @@
       "duration_ms": 181202,
       "name": "No Traigo 45",
       "url": "https://open.spotify.com/track/49s3cWrgxpuH3gLPi8Pnrl"
+    },
+    {
+      "added_at": "2026-11-13 06:00:52",
+      "album": {
+        "name": "Corazon Michoacano",
+        "url": "https://open.spotify.com/album/56dGWZj0MsID0YPwuXkdhS"
+      },
+      "artists": [
+        {
+          "name": "La Nobleza De Aguililla",
+          "url": "https://open.spotify.com/artist/5cNCUu9R7rlzsDPHQFKCdg"
+        }
+      ],
+      "duration_ms": 183413,
+      "name": "Con Mentiras No",
+      "url": "https://open.spotify.com/track/0iGA2tFV2f5yjiHRijk9cL"
     },
     {
       "added_at": "2026-11-13 06:00:52",
@@ -1187,22 +1187,6 @@
     {
       "added_at": "2026-11-13 06:00:52",
       "album": {
-        "name": "Mal Amor",
-        "url": "https://open.spotify.com/album/68SwveWQ8tqtqrPW85wkmn"
-      },
-      "artists": [
-        {
-          "name": "Los Huaches De Tierra Caliente",
-          "url": "https://open.spotify.com/artist/4rEZfTTpxjsnEo49OeCqum"
-        }
-      ],
-      "duration_ms": 168120,
-      "name": "Mal Amor",
-      "url": "https://open.spotify.com/track/5BmUMTv5l6pIOath6BcMpV"
-    },
-    {
-      "added_at": "2026-11-13 06:00:52",
-      "album": {
         "name": "El Potosino y El Cocho",
         "url": "https://open.spotify.com/album/6Fmej7TWDGwwtQG3fFHYg5"
       },
@@ -1215,6 +1199,22 @@
       "duration_ms": 200936,
       "name": "El Potosino y El Cocho",
       "url": "https://open.spotify.com/track/627QWPTPkNwbOwso8RnBem"
+    },
+    {
+      "added_at": "2026-11-13 06:00:52",
+      "album": {
+        "name": "Mal Amor",
+        "url": "https://open.spotify.com/album/68SwveWQ8tqtqrPW85wkmn"
+      },
+      "artists": [
+        {
+          "name": "Los Huaches De Tierra Caliente",
+          "url": "https://open.spotify.com/artist/4rEZfTTpxjsnEo49OeCqum"
+        }
+      ],
+      "duration_ms": 168120,
+      "name": "Mal Amor",
+      "url": "https://open.spotify.com/track/5BmUMTv5l6pIOath6BcMpV"
     },
     {
       "added_at": "2026-11-13 06:00:52",

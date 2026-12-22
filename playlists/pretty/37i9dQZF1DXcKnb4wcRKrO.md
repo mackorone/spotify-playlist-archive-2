@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcKnb4wcRKrO.md) - [plain]
 
 > Golden hour, apéritif, cozy time, beach wind\-down🍹 jazzy vibes & relaxed house beats
 
-[Spotify](https://open.spotify.com/user/spotify) - 131,302 likes - 175 songs - 7 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 131,365 likes - 175 songs - 7 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -184,4 +184,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcKnb4wcRKrO.md) - [plain]
 | 174 | [silkysmooth](https://open.spotify.com/track/2x4o4WaPZRtdkWiJoZ5yYK) | [Landayn](https://open.spotify.com/artist/13ptCL2mD06c4wcdwj1SaA) | [silkysmooth](https://open.spotify.com/album/2pGNKhitHKrBI8JH37iiL7) | 2:41 |
 | 175 | [Burgundy](https://open.spotify.com/track/5rUIJwknE8Aj28bIcdrFW0) | [house red](https://open.spotify.com/artist/6SheSUxv8x6bB5Dn8lIWlp), [muscato](https://open.spotify.com/artist/1F6tBDXjLyv3jmoonckbvR) | [Burgundy](https://open.spotify.com/album/1stsanxIcY2DJEnzH02vEc) | 2:23 |
 
-Snapshot ID: `AAAAAOzehMGa1W0BpBCtMG7UbDGOcSYx`
+Snapshot ID: `AAAAACcyd6/CYhTHnt2vAUJh5Du2L4Hd`

@@ -1,12 +1,12 @@
 {
   "description": "New and trending dance hits released by Spinnin' Records and its sublabels. For more new Dance, click <a href=\"https://open.spotify.com/playlist/7FspvXYqFgcUdxn479q2pr?si=b45626bb4f804244\">here</a>. Cover: MORTEN",
-  "num_followers": 117343,
+  "num_followers": 117338,
   "original_name": "Spinnin' Records Brand New",
   "owner": {
     "name": "Spinnin\u2019 Records",
     "url": "https://open.spotify.com/user/spinninrecordsofficial"
   },
-  "snapshot_id": "AAAiRz78fnvWN0l9aDKr2vLAqBUF0G2/",
+  "snapshot_id": "AAAiTs08pgsPECcnUfXDSVzN5g/QG0iZ",
   "tracks": [
     {
       "added_at": "2026-12-10 23:23:38",
@@ -47,6 +47,38 @@
       "duration_ms": 128571,
       "name": "Go",
       "url": "https://open.spotify.com/track/7bkI3MM58E0Dh6twT6SWU0"
+    },
+    {
+      "added_at": "2026-12-21 22:35:34",
+      "album": {
+        "name": "Change Me",
+        "url": "https://open.spotify.com/album/7jTq8kQY2NkSPXtIKVe1Vk"
+      },
+      "artists": [
+        {
+          "name": "Saje Carter",
+          "url": "https://open.spotify.com/artist/7qzfs7RyxELLG6E3u6gcoO"
+        }
+      ],
+      "duration_ms": 131879,
+      "name": "Change Me",
+      "url": "https://open.spotify.com/track/0oACVIgeMEzgHVe8UVAolc"
+    },
+    {
+      "added_at": "2026-12-21 22:31:26",
+      "album": {
+        "name": "Detroit and Square's Mod (Radio Edit)",
+        "url": "https://open.spotify.com/album/2uc2aDR6XlF1gNpsxLwoZG"
+      },
+      "artists": [
+        {
+          "name": "VIILLAR",
+          "url": "https://open.spotify.com/artist/1GZRt2bvDgRLDDaserPYTG"
+        }
+      ],
+      "duration_ms": 216774,
+      "name": "Detroit and Square's Mod - Radio Edit",
+      "url": "https://open.spotify.com/track/03L6P2LBZL1g86jBsNRiAp"
     },
     {
       "added_at": "2026-12-18 09:02:18",
@@ -277,6 +309,26 @@
       "url": "https://open.spotify.com/track/0dzUHHAq5OotCEmIbm4l7a"
     },
     {
+      "added_at": "2026-12-21 22:28:06",
+      "album": {
+        "name": "Say Yes to Heaven",
+        "url": "https://open.spotify.com/album/6G6MS5GZpWYA4euzkL6pNl"
+      },
+      "artists": [
+        {
+          "name": "Fbeatz",
+          "url": "https://open.spotify.com/artist/4KYZBMMQ4DDDa9dkIOczwW"
+        },
+        {
+          "name": "The Second Voice",
+          "url": "https://open.spotify.com/artist/62DJxMVn5UY5avf5dOvg30"
+        }
+      ],
+      "duration_ms": 158754,
+      "name": "Say Yes to Heaven",
+      "url": "https://open.spotify.com/track/0inwllk2vGkX5c3Ob4C67H"
+    },
+    {
       "added_at": "2026-10-15 22:00:04",
       "album": {
         "name": "SAVIOUR",
@@ -468,8 +520,8 @@
       },
       "artists": [
         {
-          "name": "Joey London Style",
-          "url": "https://open.spotify.com/artist/64GSxyOhYgXzaQs30QFi9i"
+          "name": "Joey London",
+          "url": "https://open.spotify.com/artist/4SgxNhLW8rh1G70DN8v45Z"
         },
         {
           "name": "Pheelo",

@@ -1,12 +1,12 @@
 {
   "description": "The official soundtrack for EA SPORTS FC 27.",
-  "num_followers": 437440,
+  "num_followers": 437395,
   "original_name": "EA SPORTS FC 27 Official Soundtrack",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPopkNXyKIpTOIYB0NgbjRRbd+XS",
+  "snapshot_id": "AAAAAJmgigWDg75m0xm+vDTpqyQ57XaN",
   "tracks": [
     {
       "added_at": "2026-09-25 16:48:56",
@@ -415,6 +415,22 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
+        "name": "DOLCE",
+        "url": "https://open.spotify.com/album/0QJKGRAF89Fcgw2ho6oW6A"
+      },
+      "artists": [
+        {
+          "name": "Cazzu",
+          "url": "https://open.spotify.com/artist/6w3SkAHYPsQ1bxV7VDlG5y"
+        }
+      ],
+      "duration_ms": 201057,
+      "name": "DOLCE",
+      "url": "https://open.spotify.com/track/4Y8aEVWS9Wtc63EkEACjS4"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
         "name": "Colors Collide",
         "url": "https://open.spotify.com/album/6LBcn5Cx8AEo0dBHy8cGRb"
       },
@@ -431,22 +447,6 @@
       "duration_ms": 215170,
       "name": "Colors Collide",
       "url": "https://open.spotify.com/track/5pj1lxRJRonuzTu8DfsbUz"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
-        "name": "DOLCE",
-        "url": "https://open.spotify.com/album/0QJKGRAF89Fcgw2ho6oW6A"
-      },
-      "artists": [
-        {
-          "name": "Cazzu",
-          "url": "https://open.spotify.com/artist/6w3SkAHYPsQ1bxV7VDlG5y"
-        }
-      ],
-      "duration_ms": 201057,
-      "name": "DOLCE",
-      "url": "https://open.spotify.com/track/4Y8aEVWS9Wtc63EkEACjS4"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -711,6 +711,22 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
+        "name": "Girlfriend",
+        "url": "https://open.spotify.com/album/5vQw01aNO9psubvwEU8eO4"
+      },
+      "artists": [
+        {
+          "name": "Grace Ives",
+          "url": "https://open.spotify.com/artist/4TZieE5978SbTInJswaay2"
+        }
+      ],
+      "duration_ms": 192546,
+      "name": "Avalanche",
+      "url": "https://open.spotify.com/track/58ypfg7I2GmsgoXyqkGwTs"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
         "name": "What You Want (Fcukers Remix)",
         "url": "https://open.spotify.com/album/6pTEOWVGMpx8keqO9xRhDC"
       },
@@ -731,22 +747,6 @@
       "duration_ms": 202773,
       "name": "What You Want - Fcukers Remix",
       "url": "https://open.spotify.com/track/0vDEDfoMO57db8lb60xE2s"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
-        "name": "Girlfriend",
-        "url": "https://open.spotify.com/album/5vQw01aNO9psubvwEU8eO4"
-      },
-      "artists": [
-        {
-          "name": "Grace Ives",
-          "url": "https://open.spotify.com/artist/4TZieE5978SbTInJswaay2"
-        }
-      ],
-      "duration_ms": 192546,
-      "name": "Avalanche",
-      "url": "https://open.spotify.com/track/58ypfg7I2GmsgoXyqkGwTs"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -983,22 +983,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Vertical",
-        "url": "https://open.spotify.com/album/5yE2axVMkK3AwGrAT7W1L3"
-      },
-      "artists": [
-        {
-          "name": "Nia Archives",
-          "url": "https://open.spotify.com/artist/7BMR0fwtEvzGtK4rNGdoiQ"
-        }
-      ],
-      "duration_ms": 156041,
-      "name": "Vertical",
-      "url": "https://open.spotify.com/track/0ecQazzKkndVD8Ry9Orp9Q"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Maybe Not Tonight",
         "url": "https://open.spotify.com/album/7EO4tVModdOi5Xh3m7uEzC"
       },
@@ -1011,6 +995,22 @@
       "duration_ms": 168456,
       "name": "23",
       "url": "https://open.spotify.com/track/7yBH2DRYZ5zsklX5nseXzK"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "Vertical",
+        "url": "https://open.spotify.com/album/5yE2axVMkK3AwGrAT7W1L3"
+      },
+      "artists": [
+        {
+          "name": "Nia Archives",
+          "url": "https://open.spotify.com/artist/7BMR0fwtEvzGtK4rNGdoiQ"
+        }
+      ],
+      "duration_ms": 156041,
+      "name": "Vertical",
+      "url": "https://open.spotify.com/track/0ecQazzKkndVD8Ry9Orp9Q"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1171,22 +1171,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "The Rush",
-        "url": "https://open.spotify.com/album/4vtQe8MwFPVpAGnHDsUHKZ"
-      },
-      "artists": [
-        {
-          "name": "Paul Prier",
-          "url": "https://open.spotify.com/artist/5FAoLXLkCfaQDBDGeZbBtX"
-        }
-      ],
-      "duration_ms": 273956,
-      "name": "The Rush",
-      "url": "https://open.spotify.com/track/6x5d2Q0jtdnQLy45AHK8Q5"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Moon And Back",
         "url": "https://open.spotify.com/album/0dOt8bZuT1r9sqOxBiEoyx"
       },
@@ -1203,6 +1187,22 @@
       "duration_ms": 204000,
       "name": "Moon And Back",
       "url": "https://open.spotify.com/track/1oWgxKqMRdTEMna4ny7Sls"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "The Rush",
+        "url": "https://open.spotify.com/album/4vtQe8MwFPVpAGnHDsUHKZ"
+      },
+      "artists": [
+        {
+          "name": "Paul Prier",
+          "url": "https://open.spotify.com/artist/5FAoLXLkCfaQDBDGeZbBtX"
+        }
+      ],
+      "duration_ms": 273956,
+      "name": "The Rush",
+      "url": "https://open.spotify.com/track/6x5d2Q0jtdnQLy45AHK8Q5"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1287,30 +1287,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "This World Of Mine",
-        "url": "https://open.spotify.com/album/67qqzqcaVGJ0FBAkfy6J38"
-      },
-      "artists": [
-        {
-          "name": "Bluprint",
-          "url": "https://open.spotify.com/artist/4wCBSh6bVNDGxOfnem1F5Z"
-        },
-        {
-          "name": "Confz",
-          "url": "https://open.spotify.com/artist/0rDKqHGVAr2uveD7FEyVCE"
-        },
-        {
-          "name": "Hayley May",
-          "url": "https://open.spotify.com/artist/1WcwbtAnG5HWNbPPK84ued"
-        }
-      ],
-      "duration_ms": 186691,
-      "name": "This World Of Mine",
-      "url": "https://open.spotify.com/track/6bttpK4KFgtKwCfQ8oIaWQ"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "WAY UP",
         "url": "https://open.spotify.com/album/47FynGHTV7VUYqAGfnZm9q"
       },
@@ -1331,6 +1307,30 @@
       "duration_ms": 141217,
       "name": "WAY UP",
       "url": "https://open.spotify.com/track/3nbk007nugb1fDPq4TAvst"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "This World Of Mine",
+        "url": "https://open.spotify.com/album/67qqzqcaVGJ0FBAkfy6J38"
+      },
+      "artists": [
+        {
+          "name": "Bluprint",
+          "url": "https://open.spotify.com/artist/4wCBSh6bVNDGxOfnem1F5Z"
+        },
+        {
+          "name": "Confz",
+          "url": "https://open.spotify.com/artist/0rDKqHGVAr2uveD7FEyVCE"
+        },
+        {
+          "name": "Hayley May",
+          "url": "https://open.spotify.com/artist/1WcwbtAnG5HWNbPPK84ued"
+        }
+      ],
+      "duration_ms": 186691,
+      "name": "This World Of Mine",
+      "url": "https://open.spotify.com/track/6bttpK4KFgtKwCfQ8oIaWQ"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1623,22 +1623,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "\u00e7a fait pas mal",
-        "url": "https://open.spotify.com/album/7MhZ8SB166albaIb1qnqRc"
-      },
-      "artists": [
-        {
-          "name": "Squeezie",
-          "url": "https://open.spotify.com/artist/0xECfhlRzRRIIe2Co5HX6n"
-        }
-      ],
-      "duration_ms": 156533,
-      "name": "\u00e7a fait pas mal",
-      "url": "https://open.spotify.com/track/2KjU7FiqbBPWyFoCEIFVMt"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "NAFIDA",
         "url": "https://open.spotify.com/album/2y09iaCtieD2Aj1lsEpKvs"
       },
@@ -1655,6 +1639,22 @@
       "duration_ms": 161260,
       "name": "BLOOM",
       "url": "https://open.spotify.com/track/2UjL9PumdAIde8LDN9iwJD"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "\u00e7a fait pas mal",
+        "url": "https://open.spotify.com/album/7MhZ8SB166albaIb1qnqRc"
+      },
+      "artists": [
+        {
+          "name": "Squeezie",
+          "url": "https://open.spotify.com/artist/0xECfhlRzRRIIe2Co5HX6n"
+        }
+      ],
+      "duration_ms": 156533,
+      "name": "\u00e7a fait pas mal",
+      "url": "https://open.spotify.com/track/2KjU7FiqbBPWyFoCEIFVMt"
     },
     {
       "added_at": "2026-09-25 16:48:56",

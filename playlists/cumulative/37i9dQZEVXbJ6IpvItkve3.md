@@ -4,7 +4,7 @@
 
 > Your daily update of the most played tracks right now \- Israel.
 
-1,538 songs - 3 day 14 hr 51 min
+1,539 songs - 3 day 14 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -566,6 +566,7 @@
 | [the cure](https://open.spotify.com/track/4EoJ151oQ5jY48z4RhSE96) | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG) | [the cure](https://open.spotify.com/album/6zme2NwcaBxbn3mWOcMY8y) | 4:57 | 2026-05-23 | 2026-05-26 |
 | [the cure](https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H) | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG) | [you seem pretty sad for a girl so in love](https://open.spotify.com/album/3WZZF72ihlKPZBS4zSsNHl) | 4:57 | 2026-06-13 | 2026-06-18 |
 | [The Emptiness Machine](https://open.spotify.com/track/2PnlsTsOTLE5jnBnNe2K0A) | [Linkin Park](https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz) | [The Emptiness Machine](https://open.spotify.com/album/6W0Gabv5f3ugnckc6YgfJQ) | 3:10 | 2024-09-12 | 2024-09-19 |
+| [The End Of The World \- From “Avengers: Doomsday”](https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [The End Of The World \(From “Avengers: Doomsday”\)](https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs) | 2:50 | 2026-12-21 |  |
 | [The Fate of Ophelia](https://open.spotify.com/track/0VZvLbADBSQbwFfmvsNl6E) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | [The Life of a Showgirl \(Track by Track Version\)](https://open.spotify.com/album/5HyZy1hYpNTiCLRRy4PeNc) | 3:46 | 2025-10-08 | 2025-10-10 |
 | [The Fate of Ophelia](https://open.spotify.com/track/1dosSsKwYF7hoQA2kuu6wI) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | [The Life of a Showgirl \(Track by Track Version\)](https://open.spotify.com/album/4tFsJC9jQ0Qjj7HSExhAdm) | 3:46 | 2025-10-09 | 2025-10-12 |
 | [The Fate of Ophelia](https://open.spotify.com/track/31TXxq8gfgYyrYClnYY48m) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | [The Life of a Showgirl](https://open.spotify.com/album/1W57oNaAkGObOQKBTxg4e9) | 3:46 | 2025-10-04 | 2025-10-06 |
@@ -670,7 +671,7 @@
 | [אהבה ראשונה](https://open.spotify.com/track/6JPlSTk7mpboMx3VRxiFTC) | [נדב חנציס](https://open.spotify.com/artist/4ZXLucEFePscKcgUlD0Sf9) | [שירים בפתקים](https://open.spotify.com/album/3W7rpLDKrMVpNR0UwINLb2) | 3:01 | 2026-02-10 |  |
 | [אהבות ליום אחד](https://open.spotify.com/track/5N9I2p1Z9K4hi6Rs6FmgNF) | [Noam Bettan](https://open.spotify.com/artist/0RzO7EUuiJ1urqHiJecPdn) | [מעל המים](https://open.spotify.com/album/6Q3omzaKTo5xT39LJqUEfb) | 3:05 | 2026-01-25 | 2026-01-27 |
 | [אהבת אותי](https://open.spotify.com/track/1hPyp13B8rWWxAduMcPsdM) | [Tuna](https://open.spotify.com/artist/17pbOSPIn3lmY0vHhOlKGL), [Ravid Plotnik](https://open.spotify.com/artist/2JQK9mzxqKz16lSgICHDTx) | [רובים ותלתלים](https://open.spotify.com/album/2IUqqrHhooIUMDoSHvSknW) | 2:44 | 2025-05-31 | 2025-07-20 |
-| [אהבת השם](https://open.spotify.com/track/0rNhXjwIf1748jqeHo3n6z) | [בן צור](https://open.spotify.com/artist/13Bny64Z0lG2BQFHhrMTPb) | [חלק א' \- הוויה](https://open.spotify.com/album/4fZUiRvlUJrLzW9WNvocrV) | 2:15 | 2026-02-25 | 2026-12-20 |
+| [אהבת השם](https://open.spotify.com/track/0rNhXjwIf1748jqeHo3n6z) | [בן צור](https://open.spotify.com/artist/13Bny64Z0lG2BQFHhrMTPb) | [חלק א' \- הוויה](https://open.spotify.com/album/4fZUiRvlUJrLzW9WNvocrV) | 2:15 | 2026-02-25 |  |
 | [אהבת חיי](https://open.spotify.com/track/4T87Z2bkvgdLI9sECWYF7i) | [חנן בן ארי](https://open.spotify.com/artist/343YYaA5MSjiZZ5cGyTr4u) | [אהבת חיי](https://open.spotify.com/album/74pNigP1FQzmaxpCt5cOxq) | 3:27 | 2025-12-06 | 2025-12-12 |
 | [אהבת חיי](https://open.spotify.com/track/0A1D1YYzOJjpqUTImCkIgA) | [רואי אדם](https://open.spotify.com/artist/0UaHRQkfX3cJ90fsXYvjjG) | [אהבת חיי](https://open.spotify.com/album/6MCx3UTuwxqibfwN5QCtrf) | 3:01 | 2026-02-13 |  |
 | [אהובי](https://open.spotify.com/track/1FbTqrNXhdbrqyCfwQQ4yb) | [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [MOR 4FM](https://open.spotify.com/album/0l8TkW3OM88I8OpzkdA4f1) | 3:19 | 2026-01-02 | 2026-03-15 |
@@ -1081,7 +1082,7 @@
 | [לא נרגע](https://open.spotify.com/track/3u2kyAe7mj38p6ETztE5mP) | [Avihai Hollender](https://open.spotify.com/artist/7xdmWLAYEUMdYhgoYMZge1) | [לא נרגע](https://open.spotify.com/album/4ORqv9AlK35BYbO9SZTMSF) | 3:17 | 2023-01-13 | 2023-01-16 |
 | [לא קונה אותי](https://open.spotify.com/track/5Ix2aNOllVyb7gsyu8aQag) | [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [MOR 6FM](https://open.spotify.com/album/3rpO1L7WvEFCrt1StiqaEy) | 2:55 | 2026-06-02 |  |
 | [לא קונה אותי / כל העיר יודעת \- Live](https://open.spotify.com/track/6wHzsXtcX4vVSV91pd4vdD) | [Itay Levi](https://open.spotify.com/artist/6VdxGMRiiFQhI8F0FkuQZg), [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [לא קונה אותי / כל העיר יודעת \(Live\)](https://open.spotify.com/album/2DifUQ3LOZIxKlRgR8PvUE) | 4:51 | 2026-10-31 | 2026-11-24 |
-| [לא שבת ולא שלום](https://open.spotify.com/track/5W8FripY28nqThH37zmSHn) | [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [MOR 6FM](https://open.spotify.com/album/3rpO1L7WvEFCrt1StiqaEy) | 3:33 | 2026-08-16 |  |
+| [לא שבת ולא שלום](https://open.spotify.com/track/5W8FripY28nqThH37zmSHn) | [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [MOR 6FM](https://open.spotify.com/album/3rpO1L7WvEFCrt1StiqaEy) | 3:33 | 2026-08-16 | 2026-12-22 |
 | [לא שומעת \(Prod\. by Triangle\)](https://open.spotify.com/track/6CbXdfNyGnHf8hxFR5cAxD) | [Agam Buhbut](https://open.spotify.com/artist/3JPKPnzWJGjccn8SnjwA5i) | [לא שומעת \(Prod\. by Triangle\)](https://open.spotify.com/album/3nxNC2KSRt306Go8ELMh87) | 2:53 | 2023-03-29 | 2023-04-12 |
 | [לא שם](https://open.spotify.com/track/0yr0G0YFJcfsU38nP2OUCT) | [Osher Cohen](https://open.spotify.com/artist/2LUB7PhWK2j2obgSTeD3GN) | [Life Lately](https://open.spotify.com/album/3TEETsW2tjzuqXArpb53sz) | 4:13 | 2026-02-17 | 2026-05-13 |
 | [לא תיקח לי את האושר](https://open.spotify.com/track/6O06JhXqGKnz3fGa0v7vyC) | [אודיה](https://open.spotify.com/artist/28jEBK1RysfSUBHFofFflA) | [השם יעזור](https://open.spotify.com/album/5tuYABXBjwZ5aUYQHmXzNk) | 3:31 | 2026-05-18 | 2026-06-05 |
@@ -1213,7 +1214,7 @@
 | [מלודי](https://open.spotify.com/track/0hdDyhwaJpNW5nsJC3qYPe) | [פאר טסי](https://open.spotify.com/artist/24HI9hevLjIQtj7xp2CeHs) | [רדיו שטח 2](https://open.spotify.com/album/1PWujNSVmbVLoY0CbewwWq) | 3:27 | 2024-05-31 | 2025-06-01 |
 | [מלוך](https://open.spotify.com/track/4Zm64H7mbeqRdvLzlsEZmR) | [Ishay Ribo](https://open.spotify.com/artist/3VTm1513t2LL1mSKzzyQuj) | [אלול תשע״ט](https://open.spotify.com/album/3UW2gKQja0vDRfYA7wEGiM) | 3:27 | 2023-09-25 | 2026-09-23 |
 | [מלך אחד לעולם](https://open.spotify.com/track/3EIpvMJo4sqVVqDQx9H4Zj) | [נדב חנציס](https://open.spotify.com/artist/4ZXLucEFePscKcgUlD0Sf9) | [מלך אחד לעולם](https://open.spotify.com/album/1V9zayUbMb8n3XQvR81efN) | 3:01 | 2025-09-12 | 2025-09-21 |
-| [מלכת הדור](https://open.spotify.com/track/3U1voPJN8NBSR96Ry0WJiF) | [Omer Adam](https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL) | [תסמינים של פרידה](https://open.spotify.com/album/5zW2JPL3VdVwRwntUZ0F43) | 3:03 | 2025-06-11 |  |
+| [מלכת הדור](https://open.spotify.com/track/3U1voPJN8NBSR96Ry0WJiF) | [Omer Adam](https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL) | [תסמינים של פרידה](https://open.spotify.com/album/5zW2JPL3VdVwRwntUZ0F43) | 3:03 | 2025-06-11 | 2026-12-22 |
 | [מלכת הקרח](https://open.spotify.com/track/7jIQI2hhTqgBB7xga5jTWA) | [נתנאל דהאן](https://open.spotify.com/artist/6ES4mvTqKEqvAORGsS4wsn) | [מלכת הקרח](https://open.spotify.com/album/1VsMiIJPGALAj3lqbH8J6M) | 2:35 | 2025-07-28 | 2025-10-20 |
 | [מלכת הרחבה](https://open.spotify.com/track/1Dus0KytptzGZvzfAnTcfG) | [Ran Danker](https://open.spotify.com/artist/7hD6dkjWHapWVwkI6bjDFo) | [מלכת הרחבה](https://open.spotify.com/album/0YS5kzUC2bBxlsfeMSVQGz) | 3:12 | 2022-08-24 | 2022-10-16 |
 | [ממי את יודעת איך](https://open.spotify.com/track/0igXa4xOZowEJUNPhUbPwr) | [Tuna](https://open.spotify.com/artist/17pbOSPIn3lmY0vHhOlKGL), [Sima Noon](https://open.spotify.com/artist/2DMdTMjbXXHnlhsnJ9UJyz) | [רובים ותלתלים](https://open.spotify.com/album/2IUqqrHhooIUMDoSHvSknW) | 2:45 | 2025-05-31 | 2025-06-17 |

@@ -1,12 +1,12 @@
 {
   "description": "Racikan akustik dalam secangkir kopi. ",
-  "num_followers": 553567,
+  "num_followers": 553524,
   "original_name": "Kopikustik",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIxY/CF0SHHDi9DnTGZDf6Ue+MFv",
+  "snapshot_id": "AAAAAAWZNyDFoL3WXqF4KeuBsA97x+br",
   "tracks": [
     {
       "added_at": "2026-02-27 14:15:13",
@@ -1071,22 +1071,6 @@
     {
       "added_at": "2026-02-27 14:15:13",
       "album": {
-        "name": "Sekilas Info",
-        "url": "https://open.spotify.com/album/4TwZfsV3Rrj1XMbqMkTfxh"
-      },
-      "artists": [
-        {
-          "name": "Jason Ranti",
-          "url": "https://open.spotify.com/artist/06x5hKHmGzMggWmRK833nv"
-        }
-      ],
-      "duration_ms": 350626,
-      "name": "Lagunya Begini, Nadanya Begitu",
-      "url": "https://open.spotify.com/track/4YVBE2CDqxtNRGTPEMOQet"
-    },
-    {
-      "added_at": "2026-02-27 14:15:13",
-      "album": {
         "name": "Cerita Hati",
         "url": "https://open.spotify.com/album/74KKP8YG7HPH76kvbaOLks"
       },
@@ -1099,6 +1083,22 @@
       "duration_ms": 213530,
       "name": "Kau",
       "url": "https://open.spotify.com/track/1u85IxfmAJodCwTsFXwdGq"
+    },
+    {
+      "added_at": "2026-02-27 14:15:13",
+      "album": {
+        "name": "Sekilas Info",
+        "url": "https://open.spotify.com/album/4TwZfsV3Rrj1XMbqMkTfxh"
+      },
+      "artists": [
+        {
+          "name": "Jason Ranti",
+          "url": "https://open.spotify.com/artist/06x5hKHmGzMggWmRK833nv"
+        }
+      ],
+      "duration_ms": 350626,
+      "name": "Lagunya Begini, Nadanya Begitu",
+      "url": "https://open.spotify.com/track/4YVBE2CDqxtNRGTPEMOQet"
     },
     {
       "added_at": "2026-02-27 14:15:13",

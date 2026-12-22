@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 232701,
+  "num_followers": 232685,
   "original_name": "This Is Danna Paola",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayXJAAAAAADHtgwDdBNX4oteg5UeMh8E",
+  "snapshot_id": "aycagAAAAADcThO6zjn0HiYDEztoQOrP",
   "tracks": [
     {
       "added_at": null,
@@ -55,6 +55,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Latino Hits 2024",
+        "url": "https://open.spotify.com/album/3DB9RMSI9mvwZ50yTMKdVT"
+      },
+      "artists": [
+        {
+          "name": "Sof\u00eda Reyes",
+          "url": "https://open.spotify.com/artist/0haZhu4fFKt0Ag94kZDiz2"
+        },
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "duration_ms": 149589,
+      "name": "tqum",
+      "url": "https://open.spotify.com/track/3TQzwGfw73310RvuqBLEYb"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Mientras Me Enamoras",
         "url": "https://open.spotify.com/album/1dM6TuQuv0TRWLHbooLxTn"
       },
@@ -75,22 +95,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Latino Hits 2024",
-        "url": "https://open.spotify.com/album/3DB9RMSI9mvwZ50yTMKdVT"
+        "name": "Los D\u00fao - Colecci\u00f3n Completa",
+        "url": "https://open.spotify.com/album/3dVLM0RBBR4pVLkl0Dh6Dr"
       },
       "artists": [
         {
-          "name": "Sof\u00eda Reyes",
-          "url": "https://open.spotify.com/artist/0haZhu4fFKt0Ag94kZDiz2"
+          "name": "Juan Gabriel",
+          "url": "https://open.spotify.com/artist/2MRBDr0crHWE5JwPceFncq"
         },
         {
           "name": "Danna Paola",
           "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
         }
       ],
-      "duration_ms": 149589,
-      "name": "tqum",
-      "url": "https://open.spotify.com/track/3TQzwGfw73310RvuqBLEYb"
+      "duration_ms": 299066,
+      "name": "De M\u00ed Enam\u00f3rate",
+      "url": "https://open.spotify.com/track/6y4LoOGFtztZhLHZm2KgjF"
     },
     {
       "added_at": null,
@@ -115,26 +135,6 @@
       "duration_ms": 153109,
       "name": "Mexico",
       "url": "https://open.spotify.com/track/1hgXogcqTeq5Ht1tn36460"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Los D\u00fao - Colecci\u00f3n Completa",
-        "url": "https://open.spotify.com/album/3dVLM0RBBR4pVLkl0Dh6Dr"
-      },
-      "artists": [
-        {
-          "name": "Juan Gabriel",
-          "url": "https://open.spotify.com/artist/2MRBDr0crHWE5JwPceFncq"
-        },
-        {
-          "name": "Danna Paola",
-          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        }
-      ],
-      "duration_ms": 299066,
-      "name": "De M\u00ed Enam\u00f3rate",
-      "url": "https://open.spotify.com/track/6y4LoOGFtztZhLHZm2KgjF"
     },
     {
       "added_at": null,

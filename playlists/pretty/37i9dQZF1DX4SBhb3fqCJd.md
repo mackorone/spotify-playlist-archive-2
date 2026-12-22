@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SBhb3fqCJd.md) - [plain]
 
 > Where R&B lives\. Cover: Jai'len Josey
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,974,040 likes - 50 songs - 2 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,973,568 likes - 50 songs - 2 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SBhb3fqCJd.md) - [plain]
 | 49 | [ANGEL](https://open.spotify.com/track/2pNmCsSJpuQ4ZCEy4IKTF4) | [Laila!](https://open.spotify.com/artist/7tHTnyrdTNM152slc8aQ3t), [Teezo Touchdown](https://open.spotify.com/artist/0fGcIStdT1OpFFhOC7Wp36) | [We'll Never Be This Young Again](https://open.spotify.com/album/3v1zzxtldIl3XhCsTBk2wU) | 3:59 |
 | 50 | [Waiting Room \(feat\. Jordan Ward\)](https://open.spotify.com/track/3gS6Nh0LNlKsMblEzVNt3l) | [Jenevieve](https://open.spotify.com/artist/0dUYLC7DLjeS8gIh8cz2Pq), [Jordan Ward](https://open.spotify.com/artist/3DGlTwdM5Dim9XQipb3jMf) | [Waiting Room \(feat\. Jordan Ward\)](https://open.spotify.com/album/2vZiDHDvCpRC5VoC3mxNkK) | 3:21 |
 
-Snapshot ID: `AAAAAAklU3ySgHOPVv8QLrClDw25u3hN`
+Snapshot ID: `AAAAAAx5PPL0MzYE0KPPRoIqpM0PZz/j`

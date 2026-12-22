@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX34s4fg4Zx3Z.md) - [plain]
 
 > Những 🎶  mới mẻ từ các nghệ sĩ có thể bạn chưa biết, được các biên tập Spotify chọn lựa bằng cả trái tim\. Ảnh bìa: Mina Young\. Thiết kế: Isu Kim
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,524 likes - 50 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,526 likes - 50 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX34s4fg4Zx3Z.md) - [plain]
 | 49 | [ngoại lệ hay ngoài lề](https://open.spotify.com/track/3jvqLyX4Qb1JBuk7DzCtBP) | [RUBY](https://open.spotify.com/artist/5Fg3NkUmDX4hskkekhDzYe) | [ngoại lệ hay ngoài lề](https://open.spotify.com/album/4hHxhXqY5g5rrgGnu2NPQi) | 3:47 |
 | 50 | [MOBEATCAI](https://open.spotify.com/track/6AGuKbA12bfcGweiCt5wkz) | [Trịnh Khả Phiêu](https://open.spotify.com/artist/3cD7Ua1nX0ABWzH0VrV5ot), [LostlnSpace](https://open.spotify.com/artist/0mWkrLPvZdcTsU3VczWIHh) | [MOBEATCAI](https://open.spotify.com/album/0BSkLLSRuQR4PpSyTsu6j3) | 3:25 |
 
-Snapshot ID: `AAAAAEihMPvRjQHAj/7wIYyijNW8Dk+I`
+Snapshot ID: `AAAAAB8tqDCj5HVRHPuugzLyDqmYjnf+`

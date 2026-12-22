@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZvuOKNcLsjv.md) - [plain]
 
 > 注目の国内外ネクスト・ヒットをいち早くお届け。 cover: The Chainsmokers
 
-[Spotify](https://open.spotify.com/user/spotify) - 48,989 likes - 60 songs - 3 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 48,984 likes - 60 songs - 3 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZvuOKNcLsjv.md) - [plain]
 | 59 | [In Your Eyes](https://open.spotify.com/track/0NIIKZEed0nXPz4lHnMaZg) | [Alesso](https://open.spotify.com/artist/4AVFqumd2ogHFlRbKIjp1t), [OneRepublic](https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ) | [In Your Eyes](https://open.spotify.com/album/09Hf2GLhclN92AvNgf3cBa) | 3:36 |
 | 60 | [BLACK KITTY](https://open.spotify.com/track/4viES4dhSYzWW3TftQV6Aj) | [CANDY TUNE](https://open.spotify.com/artist/4Yq4M6kdQTjkPBOp7aPJrA) | [CANDY TUNE SOLO BOX](https://open.spotify.com/album/4InIjgJNfZw4pK3ELFDRxL) | 2:52 |
 
-Snapshot ID: `AAAAAJ9oaNn9gUA3EQVYud94R3N45+uS`
+Snapshot ID: `AAAAANqZKXRjvwJBmgjiwMZLILILICuA`

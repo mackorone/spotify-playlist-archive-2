@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0GM7eS316so.md) - [plain]
 
 > Loosen up your soul for 2027\. Mixed by Spotify Editors.
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,583 likes - 70 songs - 5 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,620 likes - 70 songs - 5 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0GM7eS316so.md) - [plain]
 | 69 | [Meditation \(feat\. Jazmine Sullivan & KAYTRANADA\)](https://open.spotify.com/track/7jaYiqwCFQDdtxfQaSzZuM) | [GoldLink](https://open.spotify.com/artist/5XenQ7XfcvQdfIbpLEFaKQ), [Jazmine Sullivan](https://open.spotify.com/artist/7gSjFKpVmDgC2MMsnN8CYq), [KAYTRANADA](https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu) | [At What Cost](https://open.spotify.com/album/18JrBX1QkpnUSJF3oxX6RX) | 4:18 |
 | 70 | [Soft Spot](https://open.spotify.com/track/7hzCFObo32SwcmdZORufUr) | [JMSN](https://open.spotify.com/artist/6HCkJzbswOIc7Qc5TJ1n5l) | [Soft Spot](https://open.spotify.com/album/4FoVguHBPLyfzczV8PMDCg) | 4:22 |
 
-Snapshot ID: `AAAAAIrsPRe7royruuBDz2w1dLTtCLOO`
+Snapshot ID: `AAAAAJuAdWAvBZcr7ipfbG2ixxJ3S48X`

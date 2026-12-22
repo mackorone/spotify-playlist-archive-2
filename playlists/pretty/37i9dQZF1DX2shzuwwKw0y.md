@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2shzuwwKw0y.md) - [plain]
 
 > Del rancho a la ciudad, las historias que pocos se atreven a contar\. Cover: Luis R Conriquez y Oswaldo\_NR
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,417,031 likes - 80 songs - 3 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,416,874 likes - 80 songs - 3 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2shzuwwKw0y.md) - [plain]
 | 79 | [Cheers](https://open.spotify.com/track/3Yog7KA5IteljJITMJZwSn) | [El Rabbanito](https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z), [Codiciado](https://open.spotify.com/artist/0IoWUuXfqpkfpxBRzthHU4) | [La Formula](https://open.spotify.com/album/44P5j9NbwEeTTJSCd8xOcd) | 2:51 |
 | 80 | [Maleantes](https://open.spotify.com/track/0gRACGbcwLG73b3oEHgzuS) | [Linea Personal](https://open.spotify.com/artist/5Bb18koIu6bYuvZWzYKkLJ), [Grupo En Califas](https://open.spotify.com/artist/2XD1avUsri0Gkf2IMX65wg), [Anthony VZ](https://open.spotify.com/artist/0PLXSnBmO0woxJmEBu2VXy) | [Maleantes](https://open.spotify.com/album/6ugPXa6O2KWYQgKAD0sEHo) | 2:53 |
 
-Snapshot ID: `AAAAAKmQVyDwPatVCChQmGAZR8Bi2MAD`
+Snapshot ID: `AAAAADEBr6AYDBvcXrpLdoQUDrl5rPLL`

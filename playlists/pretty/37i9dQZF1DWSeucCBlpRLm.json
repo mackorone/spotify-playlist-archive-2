@@ -1,12 +1,12 @@
 {
   "description": "Kickstart your Diwali party with these bangers.",
-  "num_followers": 105089,
+  "num_followers": 105136,
   "original_name": "Diwali Party",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGO63kp6HeFsx332VFbGRHehVX0m",
+  "snapshot_id": "AAAAAHavogllTjhplMlIM0iz7XsnhcDw",
   "tracks": [
     {
       "added_at": "2026-10-23 09:38:03",
@@ -871,6 +871,30 @@
     {
       "added_at": "2026-10-23 09:38:03",
       "album": {
+        "name": "Bang Bang (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/52gSIQvhLN9EeGNtHJELEu"
+      },
+      "artists": [
+        {
+          "name": "Benny Dayal",
+          "url": "https://open.spotify.com/artist/61if35zz1W11GejEkxTLEQ"
+        },
+        {
+          "name": "Neeti Mohan",
+          "url": "https://open.spotify.com/artist/3ZxZ03fj3tXBZHZWzvaLSM"
+        },
+        {
+          "name": "Vishal-Shekhar",
+          "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
+        }
+      ],
+      "duration_ms": 320000,
+      "name": "Bang Bang",
+      "url": "https://open.spotify.com/track/464gxyow4GJ7Wuz3cHrdBB"
+    },
+    {
+      "added_at": "2026-10-23 09:38:03",
+      "album": {
         "name": "Dishoom",
         "url": "https://open.spotify.com/album/6DtMXD2zJumu3R2e54OVKT"
       },
@@ -899,30 +923,6 @@
       "duration_ms": 238994,
       "name": "Sau Tarah Ke",
       "url": "https://open.spotify.com/track/54SQet8YMttOgTqDNGcGpe"
-    },
-    {
-      "added_at": "2026-10-23 09:38:03",
-      "album": {
-        "name": "Bang Bang (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/52gSIQvhLN9EeGNtHJELEu"
-      },
-      "artists": [
-        {
-          "name": "Benny Dayal",
-          "url": "https://open.spotify.com/artist/61if35zz1W11GejEkxTLEQ"
-        },
-        {
-          "name": "Neeti Mohan",
-          "url": "https://open.spotify.com/artist/3ZxZ03fj3tXBZHZWzvaLSM"
-        },
-        {
-          "name": "Vishal-Shekhar",
-          "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
-        }
-      ],
-      "duration_ms": 320000,
-      "name": "Bang Bang",
-      "url": "https://open.spotify.com/track/464gxyow4GJ7Wuz3cHrdBB"
     },
     {
       "added_at": "2026-10-23 09:38:03",

@@ -1,12 +1,12 @@
 {
   "description": "De grondleggers van de Nederlandse Hip-hop game",
-  "num_followers": 68441,
+  "num_followers": 68446,
   "original_name": "Grondleggers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJPQ8z5ftT/zxr8Qm4lLOj9HJNPC",
+  "snapshot_id": "AAAAAB0qItDCSIiestI3CAkEYJuk7GA1",
   "tracks": [
     {
       "added_at": "2024-09-09 11:56:35",
@@ -255,22 +255,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Vossig",
-        "url": "https://open.spotify.com/album/6uA7RHsJLbT3IS5cWkRmJe"
-      },
-      "artists": [
-        {
-          "name": "Adje",
-          "url": "https://open.spotify.com/artist/5erZiBCKPxe9FaTiXHO00m"
-        }
-      ],
-      "duration_ms": 117786,
-      "name": "Hele Meneer",
-      "url": "https://open.spotify.com/track/7AbTXC2v7zuDE5lxthGQg5"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Tijdmachine",
         "url": "https://open.spotify.com/album/2Jaf7GiTd149xp5NiYRh0c"
       },
@@ -287,6 +271,22 @@
       "duration_ms": 209120,
       "name": "Tijdmachine - Edit",
       "url": "https://open.spotify.com/track/5HKJl9V8QDMflGBH0jFS85"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Vossig",
+        "url": "https://open.spotify.com/album/6uA7RHsJLbT3IS5cWkRmJe"
+      },
+      "artists": [
+        {
+          "name": "Adje",
+          "url": "https://open.spotify.com/artist/5erZiBCKPxe9FaTiXHO00m"
+        }
+      ],
+      "duration_ms": 117786,
+      "name": "Hele Meneer",
+      "url": "https://open.spotify.com/track/7AbTXC2v7zuDE5lxthGQg5"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -323,22 +323,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Fresku",
-        "url": "https://open.spotify.com/album/0VPK9rRn6KeNwwFpKY6cnW"
-      },
-      "artists": [
-        {
-          "name": "Fresku",
-          "url": "https://open.spotify.com/artist/5m1cLmgZIfEYPLejhLFR10"
-        }
-      ],
-      "duration_ms": 315893,
-      "name": "Twijfel",
-      "url": "https://open.spotify.com/track/2lT07B7yj0XFXdmeZJup7C"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Hefvermogen",
         "url": "https://open.spotify.com/album/5lIlBVUJNuUxaBCNmHGL2P"
       },
@@ -351,6 +335,22 @@
       "duration_ms": 115000,
       "name": "Feunen",
       "url": "https://open.spotify.com/track/2kJI2Vf1LEGNy4r6ZQFyvG"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Fresku",
+        "url": "https://open.spotify.com/album/0VPK9rRn6KeNwwFpKY6cnW"
+      },
+      "artists": [
+        {
+          "name": "Fresku",
+          "url": "https://open.spotify.com/artist/5m1cLmgZIfEYPLejhLFR10"
+        }
+      ],
+      "duration_ms": 315893,
+      "name": "Twijfel",
+      "url": "https://open.spotify.com/track/2lT07B7yj0XFXdmeZJup7C"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -899,30 +899,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Nederlands Grootste Nachtmerrie",
-        "url": "https://open.spotify.com/album/47ARpHxuUxPJvAR7EjiOgD"
-      },
-      "artists": [
-        {
-          "name": "Salah Edin",
-          "url": "https://open.spotify.com/artist/61NnMiAXGKbPGObTEwcssj"
-        },
-        {
-          "name": "Stickz",
-          "url": "https://open.spotify.com/artist/4XElpHwKLubHxfXQwWyyEY"
-        },
-        {
-          "name": "Kempi",
-          "url": "https://open.spotify.com/artist/0FWWBkIJD4tvlDzB4O8XT7"
-        }
-      ],
-      "duration_ms": 383813,
-      "name": "Op De Straat - Bonus Track",
-      "url": "https://open.spotify.com/track/41pk4rQlDeoLtLhZetgz5s"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "Alleen Maar Nette Mensen",
         "url": "https://open.spotify.com/album/2Ys1FuzId7YHRQfO60WpOj"
       },
@@ -959,6 +935,30 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
+        "name": "Nederlands Grootste Nachtmerrie",
+        "url": "https://open.spotify.com/album/47ARpHxuUxPJvAR7EjiOgD"
+      },
+      "artists": [
+        {
+          "name": "Salah Edin",
+          "url": "https://open.spotify.com/artist/61NnMiAXGKbPGObTEwcssj"
+        },
+        {
+          "name": "Stickz",
+          "url": "https://open.spotify.com/artist/4XElpHwKLubHxfXQwWyyEY"
+        },
+        {
+          "name": "Kempi",
+          "url": "https://open.spotify.com/artist/0FWWBkIJD4tvlDzB4O8XT7"
+        }
+      ],
+      "duration_ms": 383813,
+      "name": "Op De Straat - Bonus Track",
+      "url": "https://open.spotify.com/track/41pk4rQlDeoLtLhZetgz5s"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
         "name": "Tussen Licht En Lucht",
         "url": "https://open.spotify.com/album/3aG1Mxyg15uksW77hASpvu"
       },
@@ -975,22 +975,6 @@
       "duration_ms": 314080,
       "name": "Wind Waait",
       "url": "https://open.spotify.com/track/0csgY0KzPTHJeZJJhQdIk1"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
-        "name": "Bliksemschicht",
-        "url": "https://open.spotify.com/album/3kJhgVpVWpAEneIvKGTOLp"
-      },
-      "artists": [
-        {
-          "name": "Zwart Licht",
-          "url": "https://open.spotify.com/artist/0w8HhtFVgF0tqeiFGFRaiZ"
-        }
-      ],
-      "duration_ms": 259240,
-      "name": "Vanaf Nu/Rauwe Hop",
-      "url": "https://open.spotify.com/track/4QflCpkH3K3A64KYiZS2df"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -1015,6 +999,22 @@
       "duration_ms": 315826,
       "name": "Duivelszoon",
       "url": "https://open.spotify.com/track/11Vj2tq58GOIOdML7Tp7Kh"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Bliksemschicht",
+        "url": "https://open.spotify.com/album/3kJhgVpVWpAEneIvKGTOLp"
+      },
+      "artists": [
+        {
+          "name": "Zwart Licht",
+          "url": "https://open.spotify.com/artist/0w8HhtFVgF0tqeiFGFRaiZ"
+        }
+      ],
+      "duration_ms": 259240,
+      "name": "Vanaf Nu/Rauwe Hop",
+      "url": "https://open.spotify.com/track/4QflCpkH3K3A64KYiZS2df"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -1187,6 +1187,22 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
+        "name": "De Avonturen...",
+        "url": "https://open.spotify.com/album/4PlYyqqB9F9IHUriGNk4eX"
+      },
+      "artists": [
+        {
+          "name": "Extince",
+          "url": "https://open.spotify.com/artist/1VcWBBXrRinwtVyU7oSsc5"
+        }
+      ],
+      "duration_ms": 203609,
+      "name": "Spraakwater Lest De Dorst!",
+      "url": "https://open.spotify.com/track/7MUsnvsHlBUruKYjT0TPZT"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
         "name": "Buitenwesten",
         "url": "https://open.spotify.com/album/2hVxejRtyWEtdiAUbCtw57"
       },
@@ -1203,22 +1219,6 @@
       "duration_ms": 246240,
       "name": "Buitenwesten",
       "url": "https://open.spotify.com/track/6AIp4pG2ngu3CV8K69B40E"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
-        "name": "De Avonturen...",
-        "url": "https://open.spotify.com/album/4PlYyqqB9F9IHUriGNk4eX"
-      },
-      "artists": [
-        {
-          "name": "Extince",
-          "url": "https://open.spotify.com/artist/1VcWBBXrRinwtVyU7oSsc5"
-        }
-      ],
-      "duration_ms": 203609,
-      "name": "Spraakwater Lest De Dorst!",
-      "url": "https://open.spotify.com/track/7MUsnvsHlBUruKYjT0TPZT"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -1287,22 +1287,6 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
-        "name": "Professioneel Chillen",
-        "url": "https://open.spotify.com/album/0b8uErqyyk7vY1KgtX3Veg"
-      },
-      "artists": [
-        {
-          "name": "D.A.C.",
-          "url": "https://open.spotify.com/artist/50NcB2kii1VKEbtZcHg0q1"
-        }
-      ],
-      "duration_ms": 348093,
-      "name": "Doorhalen",
-      "url": "https://open.spotify.com/track/4KxNh4U7UFEIzmzwvpZxUe"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
         "name": "In Kleur",
         "url": "https://open.spotify.com/album/4ihEfLKv4RGrqb3xBhclSQ"
       },
@@ -1319,6 +1303,22 @@
     {
       "added_at": "2024-09-09 11:56:35",
       "album": {
+        "name": "Professioneel Chillen",
+        "url": "https://open.spotify.com/album/0b8uErqyyk7vY1KgtX3Veg"
+      },
+      "artists": [
+        {
+          "name": "D.A.C.",
+          "url": "https://open.spotify.com/artist/50NcB2kii1VKEbtZcHg0q1"
+        }
+      ],
+      "duration_ms": 348093,
+      "name": "Doorhalen",
+      "url": "https://open.spotify.com/track/4KxNh4U7UFEIzmzwvpZxUe"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
         "name": "Tussen Licht En Lucht",
         "url": "https://open.spotify.com/album/3aG1Mxyg15uksW77hASpvu"
       },
@@ -1331,42 +1331,6 @@
       "duration_ms": 188533,
       "name": "Hotel Beschaving",
       "url": "https://open.spotify.com/track/5FVstDdvVcNcj3tguuFo1Z"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
-        "name": "Boulimia",
-        "url": "https://open.spotify.com/album/1aIaaBADEDECJDFlhzyKXV"
-      },
-      "artists": [
-        {
-          "name": "Kraantje Pappie",
-          "url": "https://open.spotify.com/artist/5yDkaiPTFbHGWCMXAEBt5Q"
-        }
-      ],
-      "duration_ms": 180360,
-      "name": "Arbeidersklasse",
-      "url": "https://open.spotify.com/track/1Jh20M0XvpKmMogn6lVtXd"
-    },
-    {
-      "added_at": "2024-09-09 11:56:35",
-      "album": {
-        "name": "Bliksemschicht",
-        "url": "https://open.spotify.com/album/3kJhgVpVWpAEneIvKGTOLp"
-      },
-      "artists": [
-        {
-          "name": "Zwart Licht",
-          "url": "https://open.spotify.com/artist/0w8HhtFVgF0tqeiFGFRaiZ"
-        },
-        {
-          "name": "Leeroy",
-          "url": "https://open.spotify.com/artist/5XOot0LfXGuSWgTmolsDzn"
-        }
-      ],
-      "duration_ms": 201013,
-      "name": "Back Up Staat Klaar",
-      "url": "https://open.spotify.com/track/3njjwzzYrCrjDkOOv1udM3"
     },
     {
       "added_at": "2024-09-09 11:56:35",
@@ -1391,6 +1355,42 @@
       "duration_ms": 260213,
       "name": "Time Flies",
       "url": "https://open.spotify.com/track/5qJJKhaHibXUk4XsdyPHuL"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Bliksemschicht",
+        "url": "https://open.spotify.com/album/3kJhgVpVWpAEneIvKGTOLp"
+      },
+      "artists": [
+        {
+          "name": "Zwart Licht",
+          "url": "https://open.spotify.com/artist/0w8HhtFVgF0tqeiFGFRaiZ"
+        },
+        {
+          "name": "Leeroy",
+          "url": "https://open.spotify.com/artist/5XOot0LfXGuSWgTmolsDzn"
+        }
+      ],
+      "duration_ms": 201013,
+      "name": "Back Up Staat Klaar",
+      "url": "https://open.spotify.com/track/3njjwzzYrCrjDkOOv1udM3"
+    },
+    {
+      "added_at": "2024-09-09 11:56:35",
+      "album": {
+        "name": "Boulimia",
+        "url": "https://open.spotify.com/album/1aIaaBADEDECJDFlhzyKXV"
+      },
+      "artists": [
+        {
+          "name": "Kraantje Pappie",
+          "url": "https://open.spotify.com/artist/5yDkaiPTFbHGWCMXAEBt5Q"
+        }
+      ],
+      "duration_ms": 180360,
+      "name": "Arbeidersklasse",
+      "url": "https://open.spotify.com/track/1Jh20M0XvpKmMogn6lVtXd"
     },
     {
       "added_at": "2024-09-09 11:56:35",

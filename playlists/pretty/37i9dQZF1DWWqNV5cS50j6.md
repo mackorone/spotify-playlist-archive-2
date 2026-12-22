@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqNV5cS50j6.md) - [plain]
 
 > Alternative indie music etc\. Cover: nowhere else to be
 
-[Spotify](https://open.spotify.com/user/spotify) - 733,282 likes - 102 songs - 5 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 733,292 likes - 102 songs - 5 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -111,4 +111,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqNV5cS50j6.md) - [plain]
 | 101 | [I Missed You More](https://open.spotify.com/track/5U09Tvgshbkk0zhSGLKmOi) | [Ryan Hemsworth](https://open.spotify.com/artist/2CgysNw5B7rFNRtRjQbPZ9), [Nana Lourdes](https://open.spotify.com/artist/3LEjiFgpLbT1F0UgOE9qbg) | [I Missed You More](https://open.spotify.com/album/7xJz7wzcUPAc3hOBgjpbhF) | 2:41 |
 | 102 | [playing field](https://open.spotify.com/track/3ZiLgOMfnct7PvKOE8LBbZ) | [Souly Had](https://open.spotify.com/artist/20WmX0l9JgOpehDOAXY6iO) | [playing field](https://open.spotify.com/album/4YRi7JwpwmtRVw0VvgWfUB) | 2:32 |
 
-Snapshot ID: `AAAAAABZpjxNn0Is3LarjW2OfhW917F0`
+Snapshot ID: `AAAAANhCUutwrvWsJtWHThum8tScuf8j`

@@ -4,7 +4,7 @@
 
 > Obama&\#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list\. \(2026, 2024 &amp; 2023 + bonus tracks\) Enjoy!
 
-6,825 songs - 15 day 22 hr 6 min
+6,826 songs - 15 day 22 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2965,6 +2965,7 @@
 | [In my Bubble](https://open.spotify.com/track/1HmlL9d1NLEhE2eVhdzHZE) | [Zula Music](https://open.spotify.com/artist/4Iclx1dm3utRgczYDuj7f3), [alexis the artless](https://open.spotify.com/artist/3rbXwZNbInkthgafZv0QAu) | [First Step](https://open.spotify.com/album/33rpvpKbxMQvdJXIslaVkp) | 2:46 | 2021-08-07 | 2021-08-22 |
 | [In My Dreams](https://open.spotify.com/track/10pblZYCHnup5M0zM2snrg) | [Michelle Daly](https://open.spotify.com/artist/6KfAtKDYoA9ZZMGeliH6nO) | [In My Dreams](https://open.spotify.com/album/2QkB8Elq5YSThFT1J1nVXi) | 3:59 | 2021-01-23 | 2021-02-06 |
 | [In My Eyes](https://open.spotify.com/track/1ViodcBBaydlpEyTEp0Vg0) | [BEAUnz](https://open.spotify.com/artist/6yuinqRdFTHYK3AEbl0mem), [4OUR](https://open.spotify.com/artist/0c7PcAPTchBBqXFo38duwA) | [In My Eyes](https://open.spotify.com/album/2igR0RYX8vIP9jf79JaxZi) | 2:44 | 2025-07-29 | 2025-09-03 |
+| [In My Head](https://open.spotify.com/track/50rPgnXX9Zk4la9SlBzYte) | [Carbon City Lights](https://open.spotify.com/artist/1RG0enTyg19JWAHGz3s48u) | [In My Head](https://open.spotify.com/album/0hGVPzJuyjYHe0J5rbltYA) | 3:38 | 2026-12-21 |  |
 | [In My Mind \- MTG Version](https://open.spotify.com/track/5PqQytdOfwMgTNaW0PYmGS) | [BRUSA FUNK](https://open.spotify.com/artist/7IPrZUWtDis3EyfaiBrsv8), [Kiara](https://open.spotify.com/artist/0G1m31QkEn4Ro6Wn7WXKAo), [Dj Pett](https://open.spotify.com/artist/2Op28qo04FKSoRzEpOFXtw) | [In My Mind \- MTG Version](https://open.spotify.com/album/7CroeLoNDgHxveZLoOTIY8) | 1:32 | 2024-09-07 | 2024-09-18 |
 | [In My Ride](https://open.spotify.com/track/3BWy8KO1TKEm96TZdKVa2g) | [PrettiBoiRoq](https://open.spotify.com/artist/623mwUcajbhT7NQvhk8VgM) | [In My Ride](https://open.spotify.com/album/4zkaJ75rVfapfrtEw2gjE9) | 3:14 | 2024-12-20 | 2025-01-01 |
 | [In My Skin](https://open.spotify.com/track/6qeGwJflBqtahnbl0ECUrt) | [IHF](https://open.spotify.com/artist/34P1IGH1mIqdaVkfRuTebV) | [In My Skin](https://open.spotify.com/album/7MB8mz4D2XJGhlsMHJlP3U) | 3:25 | 2021-05-14 | 2021-05-30 |

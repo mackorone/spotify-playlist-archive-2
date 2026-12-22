@@ -2156,7 +2156,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 130632,
       "name": "I Am Who I Am (feat. G Herbo)",
       "url": "https://open.spotify.com/track/6P09dkOxVOMIrvnNBpmHho"
@@ -5682,6 +5682,24 @@
       "duration_ms": 208695,
       "name": "Why Would I (feat. G Herbo) - Extended",
       "url": "https://open.spotify.com/track/6egdly2Q01O5EGDWcO3IQ4"
+    },
+    {
+      "album": {
+        "name": "Still Swervin",
+        "url": "https://open.spotify.com/album/08W0deZEdYpRqGZuFIw8WV"
+      },
+      "artists": [
+        {
+          "name": "G Herbo",
+          "url": "https://open.spotify.com/artist/5QdEbQJ3ylBnc3gsIASAT5"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148239,
+      "name": "Wilt Chamberlin",
+      "url": "https://open.spotify.com/track/2nRiAQCJlk7qnQTSYRtzuG"
     },
     {
       "album": {

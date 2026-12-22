@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZRdj6RqDDMm.md) - [plain]
 
 > Just wanna Praise the Lord and chill\. Here is a perfect one! Cover: Sal Ly
 
-[Spotify](https://open.spotify.com/user/spotify) - 63,179 likes - 100 songs - 7 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 63,220 likes - 100 songs - 7 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZRdj6RqDDMm.md) - [plain]
 | 99 | [Live in Grace](https://open.spotify.com/track/0WMJSqbahnxEYQazQHkgBQ) | [TBabz](https://open.spotify.com/artist/2EmUjaYdA6kGxwZXzAGq7V), [Still Blessed Music](https://open.spotify.com/artist/3QLVocBmoPCZGWar970isd) | [Live in Grace](https://open.spotify.com/album/5wWnUflM97jNk12necqXJT) | 3:00 |
 | 100 | [Your Will](https://open.spotify.com/track/34pLFLezYPMW7axIVsfjfu) | [Gideon MOG](https://open.spotify.com/artist/0tHJJtTUpS1MyDCVAeMiO6), [Tony Richie](https://open.spotify.com/artist/3rWOkbS2stonIeXCFKZ9wm) | [Your Will](https://open.spotify.com/album/48g53LbM893Ch2U9YPszyj) | 3:06 |
 
-Snapshot ID: `AAAAAIBQSI3/P3a8E/esuixYc2wdw7zf`
+Snapshot ID: `AAAAAEJJwwAYveoXDCrhY9prtzhBMM4g`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVHkDVXyDP0L.md) - [plain]
 
 > New and local indie noise\. Cover: Wild Honey
 
-[Spotify](https://open.spotify.com/user/spotify) - 60,669 likes - 100 songs - 5 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 60,663 likes - 100 songs - 5 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVHkDVXyDP0L.md) - [plain]
 | 99 | [It Takes Two](https://open.spotify.com/track/6L951VdYHOg9WsI9PJkuET) | [EGOISM](https://open.spotify.com/artist/6bTkIQfvR8nlRCHLAvbfOD) | [It Takes Two](https://open.spotify.com/album/12Av9iw2xQGA4HPtPQXH6m) | 3:43 |
 | 100 | [Waiting Here](https://open.spotify.com/track/0LfPJPafD132KA05RKYB1p) | [Peach Fuzz](https://open.spotify.com/artist/4wyHNbOxItcTYVwQmDt0bV) | [Waiting Here](https://open.spotify.com/album/3Fl94flXAImm0zay4AaTTs) | 3:15 |
 
-Snapshot ID: `AAAAAPUdSruR62E/d32l7XV94jWcWF84`
+Snapshot ID: `AAAAAOFT7kE1u1jAVOUKsWGpdRJQtb2h`

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 11501,
+  "num_followers": 11502,
   "original_name": "This Is Jai Wolf",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayXJAAAAAADbU7tcGRMLw4cBUftVRgMG",
+  "snapshot_id": "aycagAAAAADhw0ZBQ9hzF+tPx0mCExNT",
   "tracks": [
     {
       "added_at": null,
@@ -223,26 +223,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Like It's Over (feat. MNDR)",
-        "url": "https://open.spotify.com/album/0AlKy3sPB5cW1txjQd59Og"
-      },
-      "artists": [
-        {
-          "name": "Jai Wolf",
-          "url": "https://open.spotify.com/artist/24V5UY0nChKpnb1TBPJhCw"
-        },
-        {
-          "name": "MNDR",
-          "url": "https://open.spotify.com/artist/7gQNLR8mykA1KjGClbPYHe"
-        }
-      ],
-      "duration_ms": 318000,
-      "name": "Like It's Over (feat. MNDR)",
-      "url": "https://open.spotify.com/track/2VihLG9zh4I60e6VzSPqS6"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Bad Habit",
         "url": "https://open.spotify.com/album/4xYP4WbxY4JViO6OLYjCbK"
       },
@@ -259,6 +239,26 @@
       "duration_ms": 154285,
       "name": "Bad Habit",
       "url": "https://open.spotify.com/track/0ZL0LiEdUas8eiMlhBWMh9"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Like It's Over (feat. MNDR)",
+        "url": "https://open.spotify.com/album/0AlKy3sPB5cW1txjQd59Og"
+      },
+      "artists": [
+        {
+          "name": "Jai Wolf",
+          "url": "https://open.spotify.com/artist/24V5UY0nChKpnb1TBPJhCw"
+        },
+        {
+          "name": "MNDR",
+          "url": "https://open.spotify.com/artist/7gQNLR8mykA1KjGClbPYHe"
+        }
+      ],
+      "duration_ms": 318000,
+      "name": "Like It's Over (feat. MNDR)",
+      "url": "https://open.spotify.com/track/2VihLG9zh4I60e6VzSPqS6"
     },
     {
       "added_at": null,

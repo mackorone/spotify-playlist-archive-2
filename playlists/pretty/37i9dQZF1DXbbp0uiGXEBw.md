@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbbp0uiGXEBw.md) - [plain]
 | 49 | [TÌNH TAN](https://open.spotify.com/track/07b1x3vD5fbLUuVWUCrmH0) | [MAIQUINN](https://open.spotify.com/artist/1ahlgMVhWA7BuUq755IoGZ) | [TÌNH TAN](https://open.spotify.com/album/0HgneEdIWACSD3h3NYecf2) | 4:01 |
 | 50 | [Thầy Dùi](https://open.spotify.com/track/3GNRzMvOoYa5B6zNrCflIy) | [Hoàng Thùy Linh](https://open.spotify.com/artist/0r63ReVRjxrS4ATbLrdcrL) | [Thầy Dùi](https://open.spotify.com/album/4xsY1xvMaeILGo4Hkrxyaj) | 2:48 |
 
-Snapshot ID: `AAAAACRrN3p1Ijz8++lkYNnTD1UJCXkH`
+Snapshot ID: `AAAAAD88ikY8XbX/LQDBD+PGBasvDhv/`

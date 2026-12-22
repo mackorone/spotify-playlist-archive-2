@@ -1,12 +1,12 @@
 {
   "description": "Alaba al Se\u0144or con estas canciones cl\u00e1sicas! Foto: Marcos Witt",
-  "num_followers": 528647,
+  "num_followers": 528709,
   "original_name": "Cl\u00e1sicos Cristianos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIYTw/x7gvtAVr186YgZ5bM4HF0k",
+  "snapshot_id": "AAAAALSmngr5EnycxPUm8lVCoUofk7sY",
   "tracks": [
     {
       "added_at": "2026-12-07 12:00:23",
@@ -771,6 +771,22 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
+        "name": "Laberinto",
+        "url": "https://open.spotify.com/album/14rxyyOhgm9hgYnxSk74eE"
+      },
+      "artists": [
+        {
+          "name": "Veinte Veinte",
+          "url": "https://open.spotify.com/artist/0Yu8Y1leAD10YLyRhWnqwf"
+        }
+      ],
+      "duration_ms": 271178,
+      "name": "Cara a Cara",
+      "url": "https://open.spotify.com/track/2Z7IlhEqve1X8EvD7AIzWy"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
         "name": "No Lo Has Visto A\u00fan",
         "url": "https://open.spotify.com/album/30BsuKRAa8cxAsVkghAbFK"
       },
@@ -787,22 +803,6 @@
       "duration_ms": 245163,
       "name": "No Lo Has Visto A\u00fan",
       "url": "https://open.spotify.com/track/4C7cPjGcerqjg0cy9hW33k"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Laberinto",
-        "url": "https://open.spotify.com/album/14rxyyOhgm9hgYnxSk74eE"
-      },
-      "artists": [
-        {
-          "name": "Veinte Veinte",
-          "url": "https://open.spotify.com/artist/0Yu8Y1leAD10YLyRhWnqwf"
-        }
-      ],
-      "duration_ms": 271178,
-      "name": "Cara a Cara",
-      "url": "https://open.spotify.com/track/2Z7IlhEqve1X8EvD7AIzWy"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1635,18 +1635,22 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "25 Concierto Conmemorativo",
-        "url": "https://open.spotify.com/album/05f8DnleuhszCNSDe2YGCW"
+        "name": "ResplanDC",
+        "url": "https://open.spotify.com/album/5qP3FrkV5QQb5qwZiFBFQx"
       },
       "artists": [
         {
-          "name": "Marcos Witt",
-          "url": "https://open.spotify.com/artist/4x7kxyIgzgtrHYDQ8SCzo2"
+          "name": "Visi\u00f3n Juvenil",
+          "url": "https://open.spotify.com/artist/1GTB46jRUYDiEatOzZQt1r"
+        },
+        {
+          "name": "Marcela Gandara",
+          "url": "https://open.spotify.com/artist/2zF0KCQEt1O4Z9fWVUVi4T"
         }
       ],
-      "duration_ms": 222466,
-      "name": "Yo te busco",
-      "url": "https://open.spotify.com/track/7imETws52ZomXq75WfgUdY"
+      "duration_ms": 408026,
+      "name": "Vine a Adorarte (feat. Marcela G\u00e2ndara)",
+      "url": "https://open.spotify.com/track/6MB7lTUlKuJi8WBSa5V7FR"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1663,6 +1667,22 @@
       "duration_ms": 284238,
       "name": "El Rey Te Mand\u00f3 Llamar",
       "url": "https://open.spotify.com/track/4yot6gJqaEvD5A8bLUjbn2"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "25 Concierto Conmemorativo",
+        "url": "https://open.spotify.com/album/05f8DnleuhszCNSDe2YGCW"
+      },
+      "artists": [
+        {
+          "name": "Marcos Witt",
+          "url": "https://open.spotify.com/artist/4x7kxyIgzgtrHYDQ8SCzo2"
+        }
+      ],
+      "duration_ms": 222466,
+      "name": "Yo te busco",
+      "url": "https://open.spotify.com/track/7imETws52ZomXq75WfgUdY"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1723,22 +1743,18 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "ResplanDC",
-        "url": "https://open.spotify.com/album/5qP3FrkV5QQb5qwZiFBFQx"
+        "name": "Sin Ti",
+        "url": "https://open.spotify.com/album/74TJfLPvOdH3Pn04Vt7jjH"
       },
       "artists": [
         {
-          "name": "Visi\u00f3n Juvenil",
-          "url": "https://open.spotify.com/artist/1GTB46jRUYDiEatOzZQt1r"
-        },
-        {
-          "name": "Marcela Gandara",
-          "url": "https://open.spotify.com/artist/2zF0KCQEt1O4Z9fWVUVi4T"
+          "name": "Alex Zurdo",
+          "url": "https://open.spotify.com/artist/0WI8OfWCRvK4nGHmKfFQmd"
         }
       ],
-      "duration_ms": 408026,
-      "name": "Vine a Adorarte (feat. Marcela G\u00e2ndara)",
-      "url": "https://open.spotify.com/track/6MB7lTUlKuJi8WBSa5V7FR"
+      "duration_ms": 264800,
+      "name": "Sin Ti",
+      "url": "https://open.spotify.com/track/08PHbleBCzVQqiHeLi3631"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1787,22 +1803,6 @@
       "duration_ms": 465335,
       "name": "De Lo M\u00e1s Profundo",
       "url": "https://open.spotify.com/track/4ldw8AP89yMbSrbJviQxBb"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Jes\u00fas en el Centro (En Vivo)",
-        "url": "https://open.spotify.com/album/4vBRmMYDBILOKwtIeXm9EK"
-      },
-      "artists": [
-        {
-          "name": "Israel & New Breed",
-          "url": "https://open.spotify.com/artist/77HU1Zb1VDIFvWKteJii0E"
-        }
-      ],
-      "duration_ms": 402626,
-      "name": "Jesus En El Centro - Live",
-      "url": "https://open.spotify.com/track/1Nrx8iiWCJWxn6OrVuREz3"
     }
   ],
   "unique_name": "Cl\u00e1sicos Cristianos",

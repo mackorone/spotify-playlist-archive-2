@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX20N6YlBoCpF.md) - [plain]
 
 > Al die nuutste Afrikaanse musiek met Tasha, GSTRiNG, Henru, Hushpuppy en meer!
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,301 likes - 80 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,300 likes - 80 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX20N6YlBoCpF.md) - [plain]
 | 79 | [Die Reënmasjien](https://open.spotify.com/track/15zECs6Gbi1MFSKdxEUZ1F) | [Spoegwolf](https://open.spotify.com/artist/6o4TnAxiqaQfZMLl55NFdn) | [Kleiner](https://open.spotify.com/album/1LYVEZzgNtSpZKK4k4xOnS) | 3:13 |
 | 80 | [Slegte Dag Om 'n Dop Te Wees](https://open.spotify.com/track/0vJOipQhGr4o3yyO7JKu9n) | [Marno van der Merwe](https://open.spotify.com/artist/4UCQCvz4wTboXTeYxfyvhR) | [Slegte Dag Om 'n Dop Te Wees](https://open.spotify.com/album/30KrtRcTpqp1BWGyT1G4Xs) | 2:47 |
 
-Snapshot ID: `AAAAAAE8OW6huGm+5gtuHCcw6V3k8hAH`
+Snapshot ID: `AAAAAOp7w9rHdjfxPfp0sahOpZqGA1jq`

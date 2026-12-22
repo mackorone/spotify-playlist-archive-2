@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWb1L5n1gkOJ.md) - [plain]
 
 > Gentle, soft Ambient music for focus and concentration.
 
-[Spotify](https://open.spotify.com/user/spotify) - 127,539 likes - 150 songs - 6 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 127,568 likes - 150 songs - 6 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWb1L5n1gkOJ.md) - [plain]
 | 149 | [Silhouettes](https://open.spotify.com/track/5vwa0rGlhnSWQwEGedVGHg) | [Hevios](https://open.spotify.com/artist/2UeG11XTCrSKxGnAK4peeL) | [Silhouettes](https://open.spotify.com/album/1yO03EdjFNGYjRUSrNcBYy) | 2:46 |
 | 150 | [Changing Colors](https://open.spotify.com/track/0m5L3BRb1HtOxHVrBqxwYQ) | [Niebla Valley](https://open.spotify.com/artist/5eGdL4dsdzRs93HIWxtn5I) | [Changing Colors](https://open.spotify.com/album/7qIE5GdXlfEUvGgOWn1MOK) | 2:56 |
 
-Snapshot ID: `AAAAAHmlSvqBHcos5chj4tvy/b4vyKrm`
+Snapshot ID: `AAAAABjn/0OiWQjIuQkIoJgh+c4Pzhve`

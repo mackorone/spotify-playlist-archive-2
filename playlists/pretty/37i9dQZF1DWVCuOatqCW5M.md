@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVCuOatqCW5M.md) - [plain]
 
 > Latest music from Taylor Jones, Sunidhi Chauhan, Aditya Rikhari and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 104,093 likes - 50 songs - 2 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 104,114 likes - 50 songs - 2 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVCuOatqCW5M.md) - [plain]
 | 49 | [Sahra](https://open.spotify.com/track/3AxnGEHWcrONXdkVjrOnEc) | [Gajendra Verma](https://open.spotify.com/artist/1yzgJmZf5CxtFfGfRFm4Si), [Jivitesh Kharbanda](https://open.spotify.com/artist/6xRm13Ry0rDXAZyspU8Rue) | [Sahra](https://open.spotify.com/album/5ZCntNxtpg6LPbRJOceLVs) | 2:58 |
 | 50 | [Dilruba Dilnasheen](https://open.spotify.com/track/3ZhV3K4tmdYofyLKPS5KqF) | [Rito Riba](https://open.spotify.com/artist/63QHbwCDdJ50C72D4ojeo1), [Siddhant Kaushal](https://open.spotify.com/artist/18Y28RRuXPliKAa253retJ) | [Dilfek](https://open.spotify.com/album/255lUMVCDU6Y9FtI7GmHMf) | 2:53 |
 
-Snapshot ID: `AAAAAJfI5/sMRD4JzNOjhQEe8t9kFaiw`
+Snapshot ID: `AAAAAEeaN19hGe4iCumBUuKwIQjUyTe2`

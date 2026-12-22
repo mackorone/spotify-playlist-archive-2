@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 
 > The weather is cooler out! It's time to slow down and get cozy as you listen to these songs of faith and encouragement!
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,690 likes - 50 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,694 likes - 50 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 | 49 | [Make My Life a Letter](https://open.spotify.com/track/169Lpda7bRxVDEx9Q8TXQo) | [Joshua's Giants](https://open.spotify.com/artist/6ULNzmxY00PU4YfT3ZZp7T), [Haydon](https://open.spotify.com/artist/5EBqNSGqpUzEF4CTH1T4EW) | [Make My Life a Letter](https://open.spotify.com/album/4joZUbtWuCNEvwvXN6RdaX) | 3:01 |
 | 50 | [What Does It Look Like](https://open.spotify.com/track/4yTwZMQRCNSJGnHA1E0YYU) | [Christian Singleton](https://open.spotify.com/artist/5KGTTFuyg5XfMMep5hTokE) | [Sometimes](https://open.spotify.com/album/0OP6EXNM6ffaHVVPw8TEok) | 3:53 |
 
-Snapshot ID: `AAAAAE9+sLoqDiCMxAQJIbi7FKud5jGA`
+Snapshot ID: `AAAAAGwJ+2VpoDH7a5Fqs2Wt48uTTpW6`

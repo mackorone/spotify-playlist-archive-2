@@ -1,13 +1,29 @@
 {
-  "description": "sometimes i can be evil without even trying... sometimes i'm tryin. cover: Faye Wong <a href=\"https://loremandfriends.substack.com/p/sincerely-and-always-forever\"> plus ~new substack here~</a>   ",
-  "num_followers": 1184484,
+  "description": "cover: Faye Wong <a href=\"https://loremandfriends.substack.com/p/26-year-end-reflections-from-junior\"> !!!!!!last substack of 2026 here!!!!!</a>   ",
+  "num_followers": 1184720,
   "original_name": "Lorem",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAH0QIf4abuCYam4yfkBUkBsKMc4N",
+  "snapshot_id": "AAAAAA4yVUTZmXhTQnUM21dWkLpuyXQ7",
   "tracks": [
+    {
+      "added_at": "2026-12-18 17:33:03",
+      "album": {
+        "name": "That's Life",
+        "url": "https://open.spotify.com/album/1pvVs7sTy07vO5LfYDGU55"
+      },
+      "artists": [
+        {
+          "name": "Jadu Heart",
+          "url": "https://open.spotify.com/artist/7vjRpVXoecwKTEsrb9iscj"
+        }
+      ],
+      "duration_ms": 231525,
+      "name": "That's Life",
+      "url": "https://open.spotify.com/track/1RlQcYsgqSGqkK93oCbw8o"
+    },
     {
       "added_at": "2026-12-18 04:47:20",
       "album": {
@@ -25,20 +41,20 @@
       "url": "https://open.spotify.com/track/4R64RFmQTmzbxIvPeApeQ3"
     },
     {
-      "added_at": "2026-12-18 17:33:03",
+      "added_at": "2026-12-18 04:47:20",
       "album": {
-        "name": "That's Life",
-        "url": "https://open.spotify.com/album/1pvVs7sTy07vO5LfYDGU55"
+        "name": "\u662f\u540d\u738b\u83f2",
+        "url": "https://open.spotify.com/album/6Kn6EW0c75Og1hkaN86Mxy"
       },
       "artists": [
         {
-          "name": "Jadu Heart",
-          "url": "https://open.spotify.com/artist/7vjRpVXoecwKTEsrb9iscj"
+          "name": "Faye Wong",
+          "url": "https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp"
         }
       ],
-      "duration_ms": 231525,
-      "name": "That's Life",
-      "url": "https://open.spotify.com/track/1RlQcYsgqSGqkK93oCbw8o"
+      "duration_ms": 241563,
+      "name": "\u4e0d\u7121\u975e",
+      "url": "https://open.spotify.com/track/1GpPvnWbKUWAGxrNaJ3kDs"
     },
     {
       "added_at": "2026-12-11 05:01:27",
@@ -71,22 +87,6 @@
       "duration_ms": 258060,
       "name": "It Is What It Is",
       "url": "https://open.spotify.com/track/6c6t6DiEZweXRf7v0C8e6h"
-    },
-    {
-      "added_at": "2026-12-18 04:47:20",
-      "album": {
-        "name": "\u662f\u540d\u738b\u83f2",
-        "url": "https://open.spotify.com/album/6Kn6EW0c75Og1hkaN86Mxy"
-      },
-      "artists": [
-        {
-          "name": "Faye Wong",
-          "url": "https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp"
-        }
-      ],
-      "duration_ms": 241563,
-      "name": "\u4e0d\u7121\u975e",
-      "url": "https://open.spotify.com/track/1GpPvnWbKUWAGxrNaJ3kDs"
     },
     {
       "added_at": "2026-12-18 04:47:20",

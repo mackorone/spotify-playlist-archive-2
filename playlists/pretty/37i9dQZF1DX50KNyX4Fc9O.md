@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX50KNyX4Fc9O.md) - [plain]
 
 > Keep your finger on the pulse of pop\. Cover: Boy & Bear, Boo Seeka
 
-[Spotify](https://open.spotify.com/user/spotify) - 129,341 likes - 100 songs - 5 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 129,326 likes - 100 songs - 5 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX50KNyX4Fc9O.md) - [plain]
 | 99 | [Prettier With Your Mask Off](https://open.spotify.com/track/08qqfNWBxd8t5C136mMJNX) | [Jade LeMac](https://open.spotify.com/artist/4JnJjqxsTp8E5rZsyITf63) | [Prettier With Your Mask Off](https://open.spotify.com/album/3Mae5OxTfWGeTt2qR7CT8r) | 3:54 |
 | 100 | [expectations \(feat\. Chappell Roan\)](https://open.spotify.com/track/3XmwAZpIMNpTJy8faw3ajD) | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG), [Chappell Roan](https://open.spotify.com/artist/7GlBOeep6PqTfFi59PTUUN) | [expectations \(feat\. Chappell Roan\)](https://open.spotify.com/album/1q9LM9xC5ebSY216u31FOx) | 3:43 |
 
-Snapshot ID: `AAAAAITMeGvA5WHNMXhGIQwqXtmfDbvu`
+Snapshot ID: `AAAAACXDMCllgWvDMzFCzs6ALEMFb97T`

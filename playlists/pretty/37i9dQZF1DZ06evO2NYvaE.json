@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 56871,
+  "num_followers": 56891,
   "original_name": "This Is Spiritbox",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayXJAAAAAAD+p9B52N7gGIYvvxjRIs+Y",
+  "snapshot_id": "aycagAAAAACT6LV9Ce3tz+llBuauHHZ6",
   "tracks": [
     {
       "added_at": null,
@@ -374,11 +374,15 @@
         {
           "name": "Spiritbox",
           "url": "https://open.spotify.com/artist/4MzJMcHQBl9SIYSjwWn8QW"
+        },
+        {
+          "name": "Sam Carter",
+          "url": "https://open.spotify.com/artist/1uPi1JTam729B87k1h5q0o"
         }
       ],
-      "duration_ms": 219280,
-      "name": "Secret Garden",
-      "url": "https://open.spotify.com/track/0OzpSEZ5rwwAu1JC2zRAvb"
+      "duration_ms": 198067,
+      "name": "Yellowjacket - feat. Sam Carter",
+      "url": "https://open.spotify.com/track/3zQy3N1K8Mk5QknfFuVGNc"
     },
     {
       "added_at": null,
@@ -632,9 +636,9 @@
           "url": "https://open.spotify.com/artist/4MzJMcHQBl9SIYSjwWn8QW"
         }
       ],
-      "duration_ms": 280556,
-      "name": "The Mara Effect, Pt. 1",
-      "url": "https://open.spotify.com/track/0nSs7VI50BrQv7StFpHiIf"
+      "duration_ms": 338513,
+      "name": "The Mara Effect, Pt. 3",
+      "url": "https://open.spotify.com/track/0bkviQ95BYne6DqG8AWhiw"
     },
     {
       "added_at": null,
@@ -664,9 +668,9 @@
           "url": "https://open.spotify.com/artist/4MzJMcHQBl9SIYSjwWn8QW"
         }
       ],
-      "duration_ms": 338513,
-      "name": "The Mara Effect, Pt. 3",
-      "url": "https://open.spotify.com/track/0bkviQ95BYne6DqG8AWhiw"
+      "duration_ms": 280556,
+      "name": "The Mara Effect, Pt. 1",
+      "url": "https://open.spotify.com/track/0nSs7VI50BrQv7StFpHiIf"
     },
     {
       "added_at": null,

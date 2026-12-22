@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 
 > The best new songs of the month, handpicked by Spotify editors\. Cover: Julien Baker
 
-[Spotify](https://open.spotify.com/user/spotify) - 126,299 likes - 51 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 126,272 likes - 51 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -60,4 +60,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 | 50 | [One Thing \(Promise Me\)](https://open.spotify.com/track/31ZkPP2g1v2ZxIRFh0jbYx) | [Simone Ayers](https://open.spotify.com/artist/5jAWj0flMZexzp2nTuZchV) | [However Perceived](https://open.spotify.com/album/4JCI5siJmDrb8yXrhddjMg) | 2:38 |
 | 51 | [The Wheel](https://open.spotify.com/track/6aBeFc8vZxFDd1ZCPyfIX6) | [Lizzy McAlpine](https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS), [The Hunger Games](https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF) | [The Hunger Games: Sunrise on the Reaping \- The Album](https://open.spotify.com/album/1XVsmx5SwHTXEowtD5T22L) | 3:07 |
 
-Snapshot ID: `AAAAADml7LBBZ/+sVgp51Qb9lRjqfU8j`
+Snapshot ID: `AAAAAFW8L/hZXY8CLM8ObX/D0KLZhb5o`

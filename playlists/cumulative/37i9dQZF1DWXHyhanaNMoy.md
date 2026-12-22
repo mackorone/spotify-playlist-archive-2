@@ -4,7 +4,7 @@
 
 > Motion & good vibes! Cover: Dopebwoy
 
-1,961 songs - 3 day 14 hr 18 min
+1,962 songs - 3 day 14 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -24,6 +24,7 @@
 | [20 Zomers](https://open.spotify.com/track/1bS3c0MdHTOdwzwIbqUZxc) | [De Jeugd Van Tegenwoordig](https://open.spotify.com/artist/1u7uShzlA1tXJeox3jMFPq) | [20 Zomers](https://open.spotify.com/album/0si1iaKqsA65OXeL83UAK8) | 2:54 | 2025-07-03 | 2025-07-11 |
 | [2:30](https://open.spotify.com/track/6upXA8xqJ5heoVw4nd5Zvs) | [Asake](https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg) | [2:30](https://open.spotify.com/album/7ASPbaFgWYjGlYIIOewA2L) | 2:18 | 2023-04-06 | 2023-04-14 |
 | [3/4 Dingen](https://open.spotify.com/track/5Fh809xDN3K5u4N2Q31R2O) | [Equalz](https://open.spotify.com/artist/57RYqNhEvaNiafuP1X73GS) | [3/4 Dingen](https://open.spotify.com/album/2bYn8s51z0MRydOjxHe65d) | 2:27 | 2023-01-26 | 2023-04-20 |
+| [4](https://open.spotify.com/track/0TwQx4EjJbI0WCmnP8n4HO) | [Mauvais djo](https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9) | [4](https://open.spotify.com/album/5nVnAPXT2kZrNZbA86IWXu) | 2:20 | 2026-12-21 |  |
 | [4 Kampé II](https://open.spotify.com/track/5VceXjXeBMGOHC04rjpyC7) | [Joé Dwèt Filé](https://open.spotify.com/artist/26zgIfFyTCImkHAp5gwKW8), [Burna Boy](https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa) | [4 Kampé II](https://open.spotify.com/album/28EA7dYeDclWlULlTN3sbC) | 3:31 | 2025-03-27 | 2025-04-05 |
 | [4 Muñecas](https://open.spotify.com/track/5nTcXB7EJtBtj0fP1nvl9Q) | [Jones Suave](https://open.spotify.com/artist/0lui1pVpLAap3nxrMXmFwo), [El Lider](https://open.spotify.com/artist/4e2q8btT3KY7t4txFTgSTh), [Nachi](https://open.spotify.com/artist/2aDZeI9zEmqym6h4ubLzID) | [4 Muñecas](https://open.spotify.com/album/4w35bILrP6ggasUu11H6Fn) | 2:22 | 2025-04-24 | 2025-06-20 |
 | [42](https://open.spotify.com/track/1xHHbz3YLEbqAuQFkM9Zcg) | [Aya Nakamura](https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg) | [42](https://open.spotify.com/album/18JyTvFLFrwZowo7rw9wO2) | 2:55 | 2024-06-20 | 2024-09-20 |
@@ -236,7 +237,7 @@
 | [Betâh](https://open.spotify.com/track/7zjEIHBKlOHhCoPAC6DkNY) | [Mensa](https://open.spotify.com/artist/70SvhGqakpocD7GxVYnnBC), [Young Ellens](https://open.spotify.com/artist/0SuC1Z51R9kleDO1pj3Gub), [SRNO](https://open.spotify.com/artist/0Kwf0zcciIFGLCKiqNcO6Q), [Life of Pappa](https://open.spotify.com/artist/3R0Z0nWk9tciPqONkKhgSU) | [Betâh](https://open.spotify.com/album/6GyXfAtbFjJg2LlgYhfqfD) | 2:04 | 2026-03-05 | 2026-04-03 |
 | [Bewijsdrang](https://open.spotify.com/track/3KfIrIgWIoKePRXo5Z5ei3) | [Frsh](https://open.spotify.com/artist/19CxlXaWOlZh2pqZrJlHxN) | [Bewijsdrang](https://open.spotify.com/album/0z3y0N05VG9UuoQoLT70DS) | 2:14 | 2024-11-14 | 2025-03-28 |
 | [Bichota Como Karol](https://open.spotify.com/track/5EiZLrriVg19FiUbvs9JxP) | [KILATE TESLA](https://open.spotify.com/artist/3aO2Q4cXKGxsh87bX4Oavo) | [Bichota Como Karol](https://open.spotify.com/album/6JvgaCBT2esXokN4vwvwX5) | 2:45 | 2025-05-29 | 2025-06-27 |
-| [Bichote](https://open.spotify.com/track/6S1w1u1J8fldyPXuje4AGw) | [Anuel AA](https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66) | [Real Hasta La Muerte II](https://open.spotify.com/album/4Gqg391dMB9BA7pPW331Ag) | 3:20 | 2026-11-26 |  |
+| [Bichote](https://open.spotify.com/track/6S1w1u1J8fldyPXuje4AGw) | [Anuel AA](https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66) | [Real Hasta La Muerte II](https://open.spotify.com/album/4Gqg391dMB9BA7pPW331Ag) | 3:20 | 2026-11-26 | 2026-12-22 |
 | [Big 7](https://open.spotify.com/track/1OgoyOlrMJFqjE1eqQiCUc) | [Burna Boy](https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa) | [Big 7](https://open.spotify.com/album/75AHV3X6Pcy1aHJZabAwib) | 2:23 | 2023-07-30 | 2023-09-01 |
 | [Big Bagz](https://open.spotify.com/track/0DosqamwEIvAafvNuLxOyr) | [Kleine John](https://open.spotify.com/artist/7bTUZU8QavxiW0GtvEVP0M), [Chavanté](https://open.spotify.com/artist/46hfNL2Bni5Ux8hCDMAjIN) | [Big Bagz](https://open.spotify.com/album/4ya2ijFksJxY4bJdgnIOzF) | 2:39 | 2025-12-11 | 2026-01-16 |
 | [Big Man Ting](https://open.spotify.com/track/5ulIfOLr3pg4EDuVmF96RD) | [RBDjan](https://open.spotify.com/artist/1W4O1UxWetSz00CiAu01zf), [Kempi](https://open.spotify.com/artist/0FWWBkIJD4tvlDzB4O8XT7), [Puri](https://open.spotify.com/artist/3ADyFy1orEwODaiHmRRMQp) | [Kleine Jongens Worden Groot](https://open.spotify.com/album/24z2HWc8t4yya3nP4yEBaC) | 2:32 | 2022-11-10 | 2022-11-26 |

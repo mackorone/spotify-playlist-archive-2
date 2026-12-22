@@ -1,13 +1,117 @@
 {
   "description": "FurryRadio.com, furry music for furs, by furs.",
-  "num_followers": 1364,
+  "num_followers": 1368,
   "original_name": "FURRY RADIO",
   "owner": {
     "name": "Zunkz",
     "url": "https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya"
   },
-  "snapshot_id": "AAAGnGr1d9pthYYDvcYZ1Hk7oVyQ2b0w",
+  "snapshot_id": "AAAGtDkBuuf9n9uSY0dO5rxb3cy0+//F",
   "tracks": [
+    {
+      "added_at": "2026-12-21 23:57:09",
+      "album": {
+        "name": "roots",
+        "url": "https://open.spotify.com/album/3CfZ1cEQTU4SxJTA2lm3U5"
+      },
+      "artists": [
+        {
+          "name": "lillybug",
+          "url": "https://open.spotify.com/artist/4E2TcTjE4vNGZ8eNtMzQ7U"
+        }
+      ],
+      "duration_ms": 255384,
+      "name": "roots",
+      "url": "https://open.spotify.com/track/5TzBch1n0o6r7Ww0Swt5Ew"
+    },
+    {
+      "added_at": "2026-12-21 19:23:06",
+      "album": {
+        "name": "Prince of Light",
+        "url": "https://open.spotify.com/album/3lueYwmRdXYUaULkBiKAbI"
+      },
+      "artists": [
+        {
+          "name": "Jaylaflame",
+          "url": "https://open.spotify.com/artist/5UdUCGK24WtRFRcXyzxN6U"
+        }
+      ],
+      "duration_ms": 123441,
+      "name": "MAK 2",
+      "url": "https://open.spotify.com/track/5RoYMcCBm05AhFo5yCDu0Y"
+    },
+    {
+      "added_at": "2026-12-21 19:22:41",
+      "album": {
+        "name": "Prince of Light",
+        "url": "https://open.spotify.com/album/3lueYwmRdXYUaULkBiKAbI"
+      },
+      "artists": [
+        {
+          "name": "Jaylaflame",
+          "url": "https://open.spotify.com/artist/5UdUCGK24WtRFRcXyzxN6U"
+        }
+      ],
+      "duration_ms": 130663,
+      "name": "soul barking",
+      "url": "https://open.spotify.com/track/1sCxdx3VqI38DOnjV3rUuG"
+    },
+    {
+      "added_at": "2026-12-21 19:22:41",
+      "album": {
+        "name": "Prince of Light",
+        "url": "https://open.spotify.com/album/3lueYwmRdXYUaULkBiKAbI"
+      },
+      "artists": [
+        {
+          "name": "Jaylaflame",
+          "url": "https://open.spotify.com/artist/5UdUCGK24WtRFRcXyzxN6U"
+        },
+        {
+          "name": "ghostsocial",
+          "url": "https://open.spotify.com/artist/6ex1miCpb3Krg4TYoG4yAN"
+        }
+      ],
+      "duration_ms": 120853,
+      "name": "bleed4U!",
+      "url": "https://open.spotify.com/track/3RuJ2AuahRIqgbdFMg1hff"
+    },
+    {
+      "added_at": "2026-12-21 19:22:41",
+      "album": {
+        "name": "Prince of Light",
+        "url": "https://open.spotify.com/album/3lueYwmRdXYUaULkBiKAbI"
+      },
+      "artists": [
+        {
+          "name": "Jaylaflame",
+          "url": "https://open.spotify.com/artist/5UdUCGK24WtRFRcXyzxN6U"
+        },
+        {
+          "name": "Shwabadi",
+          "url": "https://open.spotify.com/artist/7CCLirH6tIf750hgYn1Y4X"
+        }
+      ],
+      "duration_ms": 179200,
+      "name": "PTSU",
+      "url": "https://open.spotify.com/track/4057j0MGR7sOO2rW2Jhy30"
+    },
+    {
+      "added_at": "2026-12-21 19:22:41",
+      "album": {
+        "name": "Prince of Light",
+        "url": "https://open.spotify.com/album/3lueYwmRdXYUaULkBiKAbI"
+      },
+      "artists": [
+        {
+          "name": "Jaylaflame",
+          "url": "https://open.spotify.com/artist/5UdUCGK24WtRFRcXyzxN6U"
+        }
+      ],
+      "duration_ms": 123428,
+      "name": "so easy",
+      "url": "https://open.spotify.com/track/53hxm0izOrho4RydGI8NRT"
+    },
     {
       "added_at": "2026-03-05 04:42:47",
       "album": {
@@ -7555,22 +7659,6 @@
       "duration_ms": 83954,
       "name": "Sahabat Terbaik Sedunia",
       "url": "https://open.spotify.com/track/0CvIcRCHW5WJaiCd8jteNN"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "The General's Dogs",
-        "url": "https://open.spotify.com/album/6LfxDLa7ytzXxtGu9iaDp5"
-      },
-      "artists": [
-        {
-          "name": "Exit Mouse",
-          "url": "https://open.spotify.com/artist/3Ogz8kpK4hhGhHfSPVY7ER"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "The General's Dogs",
-      "url": "https://open.spotify.com/track/60Agi3R9ZYvncE1aNgOuAX"
     },
     {
       "added_at": "2026-03-05 04:42:47",

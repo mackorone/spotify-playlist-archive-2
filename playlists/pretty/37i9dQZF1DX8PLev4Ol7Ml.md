@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8PLev4Ol7Ml.md) - [plain]
 
 > 日本独自のポップカルチャー=アイドル。"楽曲推し"でお届けします。Cover: 超特急
 
-[Spotify](https://open.spotify.com/user/spotify) - 33,027 likes - 50 songs - 3 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 33,032 likes - 50 songs - 3 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8PLev4Ol7Ml.md) - [plain]
 | 49 | [Special♡Spell](https://open.spotify.com/track/4Y6xEXSOXACz4OBgxz0jYC) | [きゅるりんってしてみて](https://open.spotify.com/artist/1tIFdPigPQapjr9pOEDP7d) | [Secret Heaven](https://open.spotify.com/album/4KaqTENqcUU0beN5ZlTse8) | 2:57 |
 | 50 | [笑止千万](https://open.spotify.com/track/0olRDaowKA8cq7zeugqySr) | [BEYOOOOONDS](https://open.spotify.com/artist/2Hxb1aGp1z04ynyk3TjMPm) | [笑止千万](https://open.spotify.com/album/455OivS2hpS8Vm3cEwfZSm) | 3:48 |
 
-Snapshot ID: `AAAAAH6F79ncw3dk5R4/vEicxZpQ15am`
+Snapshot ID: `AAAAAJDHI+fJ0xA4eg7u8GRBbtImk0cw`

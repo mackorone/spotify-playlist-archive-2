@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 
 > Nousussa olevat hitit\. 🌪️
 
-[Spotify](https://open.spotify.com/user/spotify) - 58,986 likes - 50 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 58,976 likes - 50 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -47,8 +47,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 | 37 | [Lapsuudensankari](https://open.spotify.com/track/16KLqW6EqlPiGliBO1IdfY) | [KAUKUA](https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ) | [Lapsuudensankari](https://open.spotify.com/album/3cLY8rCIQiFvmHnOqEZIGn) | 2:35 |
 | 38 | [DJ sai mut rakastumaan](https://open.spotify.com/track/244CFRXiL4LZQinQkq8d83) | [AB](https://open.spotify.com/artist/76sQrG5TTCfEKDqFhc2zWm), [Karri Koira](https://open.spotify.com/artist/1sQJfOZnTxWUPFb2wjgba5) | [DJ sai mut rakastumaan](https://open.spotify.com/album/68tBwtHbYvRQXMGHydJRtL) | 2:54 |
 | 39 | [Ei rakastuta ikinä](https://open.spotify.com/track/2dTtoCWrVhb8qDXcbavZ7J) | [Diya](https://open.spotify.com/artist/7aVx10WNIKLScTvZm7oNk5), [Ella Herold](https://open.spotify.com/artist/7sokmrbjchlLzeqcOrX9aM) | [Ei rakastuta ikinä](https://open.spotify.com/album/4PPaurLOAgdSJY08vbRQgn) | 2:54 |
-| 40 | [Titanic](https://open.spotify.com/track/1FZloK8NDphVeFWLEJ7VAp) | [Vilma Alina](https://open.spotify.com/artist/5zmBbgxO5dvb4sbsX6dL19) | [Titanic](https://open.spotify.com/album/3AjDKPnkWPHIlhquwRUfTW) | 3:09 |
-| 41 | [Gelateria](https://open.spotify.com/track/2RnKbPVJTJrDRebaACQoZi) | [KAJ](https://open.spotify.com/artist/4blbIMKwfzTxHGvN0Est1t) | [Gelateria](https://open.spotify.com/album/31PDbVme9KzuIZ4mXJnbAq) | 3:08 |
+| 40 | [Gelateria](https://open.spotify.com/track/2RnKbPVJTJrDRebaACQoZi) | [KAJ](https://open.spotify.com/artist/4blbIMKwfzTxHGvN0Est1t) | [Gelateria](https://open.spotify.com/album/31PDbVme9KzuIZ4mXJnbAq) | 3:08 |
+| 41 | [Titanic](https://open.spotify.com/track/1FZloK8NDphVeFWLEJ7VAp) | [Vilma Alina](https://open.spotify.com/artist/5zmBbgxO5dvb4sbsX6dL19) | [Titanic](https://open.spotify.com/album/3AjDKPnkWPHIlhquwRUfTW) | 3:09 |
 | 42 | [Dancing Alone](https://open.spotify.com/track/7lcOwbhhqpVRqudzulstWt) | [Kiara Nelson](https://open.spotify.com/artist/1OtLLpkbo3xLGlPUQV4YHa) | [Dancing Alone](https://open.spotify.com/album/4iTpD1smBxizFvBs13HTzI) | 2:16 |
 | 43 | [en tunne](https://open.spotify.com/track/6d3Wi6MvD5bxaPJajXBiZt) | [Ella Herold](https://open.spotify.com/artist/7sokmrbjchlLzeqcOrX9aM) | [en tunne](https://open.spotify.com/album/6cDfwvDCGoGFCPRb5A4FHb) | 3:01 |
 | 44 | [Mielikuvitusta](https://open.spotify.com/track/5FhFbwrMFYU7WkWdkenPvR) | [Aali](https://open.spotify.com/artist/64o4iINH5TMOoQEsZsMSLf) | [Mielikuvitusta](https://open.spotify.com/album/0VMhBfd8rNpddav5BRBY4F) | 3:56 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 | 49 | [Mä en oo sun äiti](https://open.spotify.com/track/6HARhsjs6YGymmboAl9q6C) | [Raama](https://open.spotify.com/artist/20kmSFD8zNsPmiKMfGgIWb) | [Mä en oo sun äiti](https://open.spotify.com/album/6iwcrOKv774e5wmuK9YCpz) | 2:36 |
 | 50 | [HULIGAANI \(feat\. Trebla\)](https://open.spotify.com/track/5rofcEhyrWzr3TOAjMLhGN) | [Diogi](https://open.spotify.com/artist/7irUub9i4hf8MO0hwUaxUM), [Trebla](https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE) | [HULIGAANI \(feat\. Trebla\)](https://open.spotify.com/album/6RhZBIyjMVOKzBpdHHId1Z) | 3:02 |
 
-Snapshot ID: `AAAAAAXv3Nx1VrpJN5DOugyQALUF7RqI`
+Snapshot ID: `AAAAAGCl5nxaIaKlxYyl8EL4j+MzzOb5`

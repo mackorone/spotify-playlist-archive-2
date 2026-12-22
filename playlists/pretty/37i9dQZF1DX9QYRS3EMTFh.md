@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9QYRS3EMTFh.md) - [plain]
 
 > Les hits dancehall, shatta, bouyon & dembow du moment\. Photo : Blaiz Fayah x Jok'air
 
-[Spotify](https://open.spotify.com/user/spotify) - 258,640 likes - 50 songs - 2 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 258,637 likes - 50 songs - 2 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9QYRS3EMTFh.md) - [plain]
 | 49 | [Jack Daniel's](https://open.spotify.com/track/1GgrO8TRJo2jJPnYs0LVZC) | [Black\-T](https://open.spotify.com/artist/1nFZ21xwCakE48rU514Ao6), [T\-Matt](https://open.spotify.com/artist/4TBNXLrjYTkQKZ88FFU2cm), [Dj Bob](https://open.spotify.com/artist/0z1wvKVGi6CfS3SI7BfN5f), [DJ PHIL](https://open.spotify.com/artist/2Yc5AMLoJadf2uqow6ex9G) | [Jack Daniel's](https://open.spotify.com/album/7Eo7Y94yf8dtQCproJa4TR) | 2:14 |
 | 50 | [Mamie](https://open.spotify.com/track/7rQ2oM7BVDAPaTQgiXhQ2g) | [LIANKY](https://open.spotify.com/artist/7sFXoYRHKDhA5YvYvjM6HU) | [Mamie](https://open.spotify.com/album/3FxtSc65QFqATTFxC1RHB1) | 3:24 |
 
-Snapshot ID: `AAAAAAw6k2rcqLj5APr2myNqYK4vEN7e`
+Snapshot ID: `AAAAAHPZM0ji8PGKdznPLxZ0LgyIOJwS`

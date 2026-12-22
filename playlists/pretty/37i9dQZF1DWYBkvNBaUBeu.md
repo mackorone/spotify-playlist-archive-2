@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBkvNBaUBeu.md) - [plain]
 
 > Future hits in the Philippines! Cover: JYT
 
-[Spotify](https://open.spotify.com/user/spotify) - 202,759 likes - 85 songs - 4 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 202,748 likes - 85 songs - 4 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBkvNBaUBeu.md) - [plain]
 | 84 | [My Guy \(with Jacob Lusk\)](https://open.spotify.com/track/7foNDytOErUly5pbxUgN88) | [Sam Smith](https://open.spotify.com/artist/2wY79sveU1sp5g7SokKOiI), [Jacob Lusk](https://open.spotify.com/artist/6dm2qCTCfqv1fqrow7UOcj) | [My Guy \(with Jacob Lusk\)](https://open.spotify.com/album/6DqkILIFo3b3ysqBWoYLZt) | 4:00 |
 | 85 | [Saturday Night](https://open.spotify.com/track/5kaXbTDNmB14gIqDrI0sVX) | [Ravyn Lenae](https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz) | [Saturday Night](https://open.spotify.com/album/7LtJ3HtPW9fPLqd9nraw6J) | 3:37 |
 
-Snapshot ID: `AAAAAPOnluDM08qY64+CYEAxThlzxm9g`
+Snapshot ID: `AAAAAMk8TL5nGk35OuJA9Yc93qLAfaKz`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8f5qTGj8FYl.md) - [plain]
 
 > When the funk is too funky for words to keep up\. Cover: Cory Wong
 
-[Spotify](https://open.spotify.com/user/spotify) - 394,164 likes - 150 songs - 10 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 394,174 likes - 150 songs - 10 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -128,7 +128,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8f5qTGj8FYl.md) - [plain]
 | 118 | [Prime \(Electric Kiss\)](https://open.spotify.com/track/2LdeIrenmyRV7zYpLzyfgE) | [Family Company](https://open.spotify.com/artist/68TMIdW3csuFrzKleLKrM0) | [contributions \(Side B\)](https://open.spotify.com/album/1SQOJ3Biss7BCXmhQQhmok) | 3:04 |
 | 119 | [Wishbone \- Deluxe Edition Bonus Track](https://open.spotify.com/track/6kElTefmRx2J8nYe84vWRj) | [The Bamboos](https://open.spotify.com/artist/1QVWN3ebl1dVgVbMgQPG8K) | [Hard Up \(Deluxe Version\)](https://open.spotify.com/album/0SGSbCsHJrgkaUe2FiR8Tp) | 3:21 |
 | 120 | [Funky Greens](https://open.spotify.com/track/2LmgXH9uTwVVTCVaUWj9V7) | [Patrick Bradley](https://open.spotify.com/artist/6z9nWRXEPunshulSa2lwck) | [Intangible](https://open.spotify.com/album/5dluPd7QfBUGLS83XIAZFd) | 4:08 |
-| 121 | [Saturday Morning](https://open.spotify.com/track/72KvdSoiLLrbTmeuh8wNsw) | [Funkwrench Blues](https://open.spotify.com/artist/1HefbPVFSMuXvPsE9EL1fs), [David D.R\. Robbins](https://open.spotify.com/artist/6djNiYf7SqY2NMGCG7zTyc) | [Saturday Morning](https://open.spotify.com/album/74ICzRbSJUOgMZ773OrEud) | 2:29 |
+| 121 | [Saturday Morning](https://open.spotify.com/track/72KvdSoiLLrbTmeuh8wNsw) | [Funkwrench Blues](https://open.spotify.com/artist/1HefbPVFSMuXvPsE9EL1fs), [David D.R\. Robbins](https://open.spotify.com/artist/7MUbwQRJszk12Bwslzl6L2) | [Saturday Morning](https://open.spotify.com/album/74ICzRbSJUOgMZ773OrEud) | 2:29 |
 | 122 | [Do You Wanna Get Down](https://open.spotify.com/track/51b2OImNAWqPyuMwVmrtSi) | [The Soul Snatchers](https://open.spotify.com/artist/7DssAVUkBP2JAMLRvfrg20) | [Scratch My Itch](https://open.spotify.com/album/0ryKBMqYvKYEL5Cu3PJKuw) | 3:59 |
 | 123 | [Boardwalk](https://open.spotify.com/track/3J80Xk9JJgygAlTWmaWEQA) | [The Sure Fire Soul Ensemble](https://open.spotify.com/artist/5vdTwIo9GoUu8IVLyJavsZ) | [Boardwalk](https://open.spotify.com/album/7mlPg2FJZbUWhn4ghRXaIn) | 4:04 |
 | 124 | [Penny Loafers](https://open.spotify.com/track/4TagapVZq18WJ30H7G561q) | [The Du\-Rites](https://open.spotify.com/artist/2Rui2r6tT4fRIuxZ5vVIpw) | [Penny Loafers](https://open.spotify.com/album/0lrVztiUElJCEscL1HDLVO) | 2:43 |
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8f5qTGj8FYl.md) - [plain]
 | 149 | [Ethiopian Airlines](https://open.spotify.com/track/2RxQC6uIqDJanickJntvG9) | [Whatitdo Archive Group](https://open.spotify.com/artist/0unbh6hstakLyzQ09UezhO) | [The Black Stone Affair](https://open.spotify.com/album/5EFN2PLtgFkIuPPZBhKfuE) | 4:00 |
 | 150 | [Goliath](https://open.spotify.com/track/3xGsGKZtO9igxUGjC6SFcv) | [Monophonics](https://open.spotify.com/artist/6LXZac7iBIZgnNrywTkQRw) | [Into The Infrasounds](https://open.spotify.com/album/73HHKGxaTm3f0GognR7hBv) | 5:03 |
 
-Snapshot ID: `AAAAABUVMZ+ErnLwejc+VxWt3Zknc7yv`
+Snapshot ID: `AAAAAAwIXY7262O/DzKqNqTFMhoiNrmX`

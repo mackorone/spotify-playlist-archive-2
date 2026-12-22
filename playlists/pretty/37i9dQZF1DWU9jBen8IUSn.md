@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU9jBen8IUSn.md) - [plain]
 
 > The human\-made masterpieces that shaped Luca Guadagnino’s Artificial\.  Check out <a href="spotify:genre:0JQ5IMCbQBLz83ugJwU5zb">past mixtapes here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 148,418 likes - 34 songs - 3 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 148,402 likes - 34 songs - 3 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -43,4 +43,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU9jBen8IUSn.md) - [plain]
 | 33 | [Salvation](https://open.spotify.com/track/6wvbNs3tvIxbze0b1aB4cn) | [Ryuichi Sakamoto](https://open.spotify.com/artist/1tcgfoMTT1szjUeaikxRjA) | [Discord](https://open.spotify.com/album/3PqSZXehaDjCUlpznmY9jG) | 13:35 |
 | 34 | [Brutalizer](https://open.spotify.com/track/6f908qwkUbTaAcN9ITSlpn) | [Trent Reznor and Atticus Ross](https://open.spotify.com/artist/6cadOIa5DTh6a5mGo5r4bh) | [Challengers \(Original Score\)](https://open.spotify.com/album/2NHhf3qtcoVPDEb03G8RFv) | 3:01 |
 
-Snapshot ID: `AAAAAJaWeM1/eZXEZJRtw592mcbr3jpc`
+Snapshot ID: `AAAAAOrO0R/LrYniT1SbYBVbwiYQltJ4`

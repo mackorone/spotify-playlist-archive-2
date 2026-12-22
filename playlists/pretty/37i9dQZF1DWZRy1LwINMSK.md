@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZRy1LwINMSK.md) - [plain]
 
 > La casa del trap chileno al mando de Standly
 
-[Spotify](https://open.spotify.com/user/spotify) - 131,345 likes - 101 songs - 4 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 131,347 likes - 101 songs - 4 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZRy1LwINMSK.md) - [plain]
 | 100 | [2021](https://open.spotify.com/track/4yAPbMMlSmypwzCpfnNKKG) | [STRANGEHUMAN](https://open.spotify.com/artist/0MlQeZCQnaFSGv9gRiE1rD) | [2021](https://open.spotify.com/album/70lFJqnCUsprGx53iqnAVZ) | 1:59 |
 | 101 | [Nexus](https://open.spotify.com/track/7zXQyhKHyNb2vKXESgZxSK) | [Harry Nach](https://open.spotify.com/artist/0NnUMWDCDi1snuMja6IdxH) | [Nexus](https://open.spotify.com/album/2HDdAJMEazPGuWs32sJWYq) | 2:25 |
 
-Snapshot ID: `AAAAACCtrq+4CIhDnkXPLX4a8mF9xys4`
+Snapshot ID: `AAAAAHdiHy8Ny+j9CAmVdzhcaE5msuRc`

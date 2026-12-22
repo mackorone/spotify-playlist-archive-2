@@ -4,7 +4,7 @@
 
 > Naye Indie gaano ka khazana, featuring UKato, Kimeraa, Samad Khan, Rishabh Sharma and other exciting artists.
 
-1,723 songs - 3 day 22 hr 57 min
+1,724 songs - 3 day 22 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -536,6 +536,7 @@
 | [Gunjaayish Hai](https://open.spotify.com/track/3ibAyrfDw0S3kTZ8MfxCFm) | [Ankur Tewari](https://open.spotify.com/artist/1ciT67XXpG2HOVsLQjKdv6) | [Akela](https://open.spotify.com/album/2UtPYtrj2QPpvFV4PPwSCw) | 3:30 | 2023-08-04 | 2023-09-02 |
 | [Gustakh Dil](https://open.spotify.com/track/02XrFnvCmBUZEY1MkfuGJ7) | [Vibhuti Sharma](https://open.spotify.com/artist/3qlog2b7fkFJvNIA8ZmrAm), [Aman Sharma](https://open.spotify.com/artist/2jGsUaf3nyfgiIukPeX200) | [Gustakh Dil](https://open.spotify.com/album/6gyWtT1mzXqFrURC7KjILt) | 3:04 | 2025-11-21 | 2026-02-07 |
 | [Guzarish](https://open.spotify.com/track/4dE5eNG3DVTvIZMy4pY4Jr) | [citimall](https://open.spotify.com/artist/0wnr36mC2ENfSqlGhgAxqU) | [Guzarish](https://open.spotify.com/album/6xRVOiJUIWwWFuUoUfAkQV) | 3:13 | 2023-08-04 | 2023-08-25 |
+| [Guzarish](https://open.spotify.com/track/3HEWecHBE1GJITSeZ7uGni) | [Eden's Echo](https://open.spotify.com/artist/6QGcgVC3LDSc23W8THAWtd) | [Guzarish](https://open.spotify.com/album/1hclM4FR3N7mEZUg5n8smg) | 2:44 | 2026-12-18 |  |
 | [Guzarne Lage](https://open.spotify.com/track/3WVgDA2Iap6piKzyL02HVf) | [Vibhor Parashar](https://open.spotify.com/artist/6q2TUP4nBtVhI7wyRwKXxu), [Arjit Srivastava](https://open.spotify.com/artist/1F3D5Gc6MToIAQoFOtYKkz), [Akarshit](https://open.spotify.com/artist/07xkHRmslprK6AAOjeGvZh) | [Guzarne Lage](https://open.spotify.com/album/2gHGcy1Y4q1vQMEXfshHOL) | 3:31 | 2026-07-10 | 2026-09-26 |
 | [haadsa/ moujza](https://open.spotify.com/track/3OCrjbOTuInqermYo2abcu) | [Keshuv Huria](https://open.spotify.com/artist/43uO9cJvNgdhonRDXdRjsa), [Shruti Prakash](https://open.spotify.com/artist/4wTxusmB0eB08npurjqk5T) | [haadsa/ moujza](https://open.spotify.com/album/7HQFjlB75Jy6t5m24scWnt) | 2:41 | 2024-03-01 | 2024-04-06 |
 | [Haal](https://open.spotify.com/track/4i6EqR8KjEGq0lLxlyAFNZ) | [Ayaan Lall](https://open.spotify.com/artist/34v7tI5LqY4XZ58HpfHanB) | [Haal](https://open.spotify.com/album/6zL73j73QW8wdpf5zVgved) | 2:32 | 2024-07-12 | 2024-08-24 |
@@ -1299,7 +1300,7 @@
 | [Rozana](https://open.spotify.com/track/1C2V2Y06UX5V0UQfTWmmcc) | [Sahil](https://open.spotify.com/artist/0VTeniNQkQ4cezeg8IFwF9), [Harshvardhan Gadhvi](https://open.spotify.com/artist/4vqHtxsxPXsEQEwkE7QzeC), [Raghav Meattle](https://open.spotify.com/artist/7lTlD9L3QhfOH13Z0n1ibN), [Alok Ranjan Srivastava](https://open.spotify.com/artist/5DexCXOx7knvTPNU8KBYep) | [Rozana](https://open.spotify.com/album/60oSlQMsD8VdJLgv8UiVvi) | 2:44 | 2024-11-22 | 2025-03-08 |
 | [Ruby](https://open.spotify.com/track/2xDtfzoDn1oWQ7i7vZdEbq) | [Saahel](https://open.spotify.com/artist/7st82DZof2QDfmIZPTgr7r) | [Ruby](https://open.spotify.com/album/11E0gGOFicB9F3MkPBNYLh) | 2:56 | 2023-06-16 | 2023-07-22 |
 | [Ruk Jao Na](https://open.spotify.com/track/5sHDaGpQrQ1gjLvrWMP3do) | [Naina Bhan](https://open.spotify.com/artist/2X1izvnRGC5iNHuAQ0SNTY) | [Ruk Jao Na](https://open.spotify.com/album/65zp1tp2uYeQ0ehieJhyHx) | 3:49 | 2025-02-21 | 2025-03-01 |
-| [Rukhe Rahe](https://open.spotify.com/track/610ETwnT3WmkLlNBGVuqHb) | [Somo](https://open.spotify.com/artist/5pWZnW7sp77EYl6xAAtfHY), [Eskay](https://open.spotify.com/artist/6hL33HOCFIMmF7XqRqv2S6), [Anahita Singh](https://open.spotify.com/artist/7B4wEMhnaj4Q0JRGxpAtgm) | [Rukhe Rahe](https://open.spotify.com/album/70kisIidkBzFjVjMlu4CK2) | 2:32 | 2026-12-18 |  |
+| [Rukhe Rahe](https://open.spotify.com/track/610ETwnT3WmkLlNBGVuqHb) | [Somo](https://open.spotify.com/artist/5pWZnW7sp77EYl6xAAtfHY), [Eskay](https://open.spotify.com/artist/6hL33HOCFIMmF7XqRqv2S6), [Anahita Singh](https://open.spotify.com/artist/7B4wEMhnaj4Q0JRGxpAtgm) | [Rukhe Rahe](https://open.spotify.com/album/70kisIidkBzFjVjMlu4CK2) | 2:32 | 2026-12-18 | 2026-12-22 |
 | [Rukna Nahin Hai](https://open.spotify.com/track/3zIZTlSNeoFxR2JJh2Sc7a) | [Akash Kaushal](https://open.spotify.com/artist/3DzwTairO8yX0Ik8OT0T84) | [Rukna Nahin Hai](https://open.spotify.com/album/2goUDAwuzqAXk3CJgo7io8) | 4:03 | 2025-10-10 | 2026-01-15 |
 | [Ruko Na](https://open.spotify.com/track/1CZCN97RosXXOVicZzG4yY) | [Madhubanti Bagchi](https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h), [Avinash Chouhan](https://open.spotify.com/artist/0uwbmn6SWX4kujbrDTnjaj) | [Ruko Na](https://open.spotify.com/album/1WfBql1CYo4QBP28RoxS3v) | 3:45 | 2023-07-14 | 2023-08-19 |
 | [Rulaayein](https://open.spotify.com/track/5Z34TnGs69fcYACMEABG1u) | [Sugat Dhanvijay](https://open.spotify.com/artist/7Fg1T3kPu33XZxKbOvjx5h), [Jay Yadav](https://open.spotify.com/artist/7Dmy2CJ1gFIdUHpxw6IUDB) | [Rulaayein](https://open.spotify.com/album/1sy6uFBZBMFoyUTsdZ2wEC) | 3:03 | 2023-10-20 | 2023-11-25 |

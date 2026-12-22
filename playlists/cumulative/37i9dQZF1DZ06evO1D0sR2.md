@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-203 songs - 22 hr 10 min
+204 songs - 22 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -207,9 +207,10 @@
 | [You Won't Change \(Yahweh the Same\) \[feat\. Tamela Hairston & Mav City Gospel Choir\]](https://open.spotify.com/track/6EDEtIW0M7sN5MtBmblyaa) | [JJ Hairston](https://open.spotify.com/artist/2PiKaajF8T1X6KGgvYlxOD), [Tamela Hairston](https://open.spotify.com/artist/6W3CeiSrBA9A0xGjzPCdUX), [Mav City Gospel Choir](https://open.spotify.com/artist/4h77nHXzQBpUySMOwo5UgD) | [Believe Again](https://open.spotify.com/album/7DDxwCayMIDdPj1eFeqVNa) | 7:00 | 2023-04-02 | 2025-01-29 |
 | [You're Everything](https://open.spotify.com/track/5CFQAQIW5fCgkJYnstgDsL) | [JJ Hairston](https://open.spotify.com/artist/2PiKaajF8T1X6KGgvYlxOD), [Naomi Raine](https://open.spotify.com/artist/4rc8nzClXj7sUjvsHVg6AD), [Melissa Bethea](https://open.spotify.com/artist/5ZNL1Clv5oR6hDVEVGSSrg) | [Not Holding Back](https://open.spotify.com/album/4xYwMKxTffmhIZwJKLsMlR) | 12:17 | 2023-04-02 | 2024-01-08 |
 | [You're Everything](https://open.spotify.com/track/6eF1yPvD0BgmiXQlucDM8Q) | [JJ Hairston](https://open.spotify.com/artist/2PiKaajF8T1X6KGgvYlxOD), [Naomi Raine](https://open.spotify.com/artist/4rc8nzClXj7sUjvsHVg6AD), [Melissa Bethea](https://open.spotify.com/artist/5ZNL1Clv5oR6hDVEVGSSrg) | [Not Holding Back](https://open.spotify.com/album/2seg4b0qgYJiVhbecjdHhk) | 12:17 | 2024-01-09 | 2025-12-11 |
+| [You're Gonna Live \- Live](https://open.spotify.com/track/01arZi0RBF7re6ZnHgEhRP) | [JJ Hairston](https://open.spotify.com/artist/2PiKaajF8T1X6KGgvYlxOD), [David Wilford](https://open.spotify.com/artist/4FCFuoO71C9UjF3czc4Blt) | [Not Holding Back \(Live\)](https://open.spotify.com/album/64eXiDC5roTz8KwjO7zweS) | 14:37 | 2026-12-22 |  |
 | [You're Mighty](https://open.spotify.com/track/2iu23cl3KuYbtInOzUaWef) | [JJ Hairston](https://open.spotify.com/artist/2PiKaajF8T1X6KGgvYlxOD) | [I See Victory](https://open.spotify.com/album/48zrTwziXCA85DJLJ8n0OR) | 5:45 | 2024-01-05 |  |
 | [You're Mighty](https://open.spotify.com/track/3xqErYzXJ9EstpZNe8EhTW) | [JJ Hairston](https://open.spotify.com/artist/2PiKaajF8T1X6KGgvYlxOD) | [I See Victory](https://open.spotify.com/album/4BRPb4QlYTndXSoCuEsEBl) | 5:45 | 2023-04-02 | 2024-01-06 |
 | [You’re Gonna LIVE](https://open.spotify.com/track/29wC09RMefUcRKoaWolP9q) | [JJ Hairston](https://open.spotify.com/artist/2PiKaajF8T1X6KGgvYlxOD), [David Wilford](https://open.spotify.com/artist/4FCFuoO71C9UjF3czc4Blt) | [Not Holding Back](https://open.spotify.com/album/4xYwMKxTffmhIZwJKLsMlR) | 14:37 | 2023-04-02 | 2024-01-08 |
-| [You’re Gonna LIVE](https://open.spotify.com/track/2ljGA4yquXH5LGXgvLvu9c) | [JJ Hairston](https://open.spotify.com/artist/2PiKaajF8T1X6KGgvYlxOD), [David Wilford](https://open.spotify.com/artist/4FCFuoO71C9UjF3czc4Blt) | [Not Holding Back](https://open.spotify.com/album/2seg4b0qgYJiVhbecjdHhk) | 14:37 | 2024-01-07 |  |
+| [You’re Gonna LIVE](https://open.spotify.com/track/2ljGA4yquXH5LGXgvLvu9c) | [JJ Hairston](https://open.spotify.com/artist/2PiKaajF8T1X6KGgvYlxOD), [David Wilford](https://open.spotify.com/artist/4FCFuoO71C9UjF3czc4Blt) | [Not Holding Back](https://open.spotify.com/album/2seg4b0qgYJiVhbecjdHhk) | 14:37 | 2024-01-07 | 2026-12-22 |
 
 \*This playlist was first scraped on 2023-04-03. Prior content cannot be recovered.

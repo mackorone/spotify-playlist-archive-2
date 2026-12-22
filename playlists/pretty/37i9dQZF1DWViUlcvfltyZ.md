@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWViUlcvfltyZ.md) - [plain]
 
 > Rock, indie e punk dall'Italia 🎸clauscalmo in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 82,970 likes - 100 songs - 6 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 82,959 likes - 100 songs - 6 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWViUlcvfltyZ.md) - [plain]
 | 99 | [L’origine del mondo](https://open.spotify.com/track/0XhfenptJR3eodAeW4Nqtv) | [Roshelle](https://open.spotify.com/artist/05OYdU3diEpNYjaAHNaZTt) | [L'origine del mondo](https://open.spotify.com/album/1SnzZ3Cp7DMFhWh9l7AelQ) | 3:03 |
 | 100 | [Pista nera](https://open.spotify.com/track/4DZ2RDJhKKRjFmJiI3ddka) | [Post Nebbia](https://open.spotify.com/artist/0BdiTIT0f1quCjphcLrwKZ) | [Pista Nera](https://open.spotify.com/album/7dgA2BZvQiG6n4Y4L0upP3) | 3:27 |
 
-Snapshot ID: `AAAAANpMiJ33CDdt+nkD46MDr9wJOPIU`
+Snapshot ID: `AAAAAMEFVufPhTfEv2EGpPKt+B/kcTXl`

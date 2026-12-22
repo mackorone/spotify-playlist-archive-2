@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 
 > Die heißesten neuen Dance Tracks in einer Playlist\. Cover: BENNETT
 
-[Spotify](https://open.spotify.com/user/spotify) - 352,601 likes - 61 songs - 3 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 352,600 likes - 61 songs - 3 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -70,4 +70,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 | 60 | [Who I Was](https://open.spotify.com/track/7s9x06TyZsOmLCnp6jYi3m) | [NOTMYTYPE](https://open.spotify.com/artist/7hjdOgAfEdNYBGViGyy28U) | [Who I Was](https://open.spotify.com/album/6YVx3Ow64YBCFVLjh57JQz) | 4:18 |
 | 61 | [Chaos](https://open.spotify.com/track/5EAo8KfFZEf1RugjDMd4TR) | [Kristian Llov](https://open.spotify.com/artist/5I8TkdfxJsKIEGhGQSBmyc), [Ennoia](https://open.spotify.com/artist/4w5cYbyqRYgHfGfsV0J1T8) | [Chaos](https://open.spotify.com/album/10CplzynzbVhsiG1LCOMnX) | 3:26 |
 
-Snapshot ID: `AAAAADj+IQx4JW+48AKytuabqbQQyFTp`
+Snapshot ID: `AAAAAH/IIJ64TMj+jGnuSaJiYQ5etVw+`

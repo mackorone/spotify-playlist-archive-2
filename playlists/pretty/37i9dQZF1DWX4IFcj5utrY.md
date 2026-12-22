@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX4IFcj5utrY.md) - [plain]
 
 > The best dance hits in Africa\. Cover: uMngomezulu
 
-[Spotify](https://open.spotify.com/user/spotify) - 123,214 likes - 60 songs - 5 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 123,245 likes - 60 songs - 5 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX4IFcj5utrY.md) - [plain]
 | 59 | [Ngithathiwe](https://open.spotify.com/track/7nFewePsCT0FJpIfKkVZsP) | [Zee Nxumalo](https://open.spotify.com/artist/5m5lgddffBHA2pv0m5E2Ro), [Funky Qla](https://open.spotify.com/artist/1raznef8uIDK0SAlPabb86), [Dlala Thukzin](https://open.spotify.com/artist/5kmceQl1Y7lveTVbcy5ycD) | [Izinja Zam: Vol\. I](https://open.spotify.com/album/0HQLuYklJlPPnAH4Fk3IsH) | 5:41 |
 | 60 | [Khethile](https://open.spotify.com/track/4v8WbXi1doI5lRV6fko2Yq) | [Muzi](https://open.spotify.com/artist/4fd3n8zcAmsG2up1QWDNj5), [Msaki](https://open.spotify.com/artist/5Oj5jQ98vsoHeIGqCS9Dfq) | [Electric Zululand](https://open.spotify.com/album/1w7SHy1Zu84K4jFRHV8bmr) | 5:22 |
 
-Snapshot ID: `AAAAAEIYCqKm/NkRt4HXUTB/98BBsEtS`
+Snapshot ID: `AAAAAOELzbUNrGL1IfGD2AFlYHjNBl8y`

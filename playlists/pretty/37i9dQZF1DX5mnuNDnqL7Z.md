@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5mnuNDnqL7Z.md) - [plain]
 
 > Who run the world? Cover: Lucy Blue
 
-[Spotify](https://open.spotify.com/user/spotify) - 54,825 likes - 100 songs - 5 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 54,836 likes - 100 songs - 5 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5mnuNDnqL7Z.md) - [plain]
 | 99 | [Curtains](https://open.spotify.com/track/3kILm8G5dGyE4pUAYUF0le) | [LOVA](https://open.spotify.com/artist/1l2NYhptmHjo64MDOcej1x) | [Alvilde](https://open.spotify.com/album/03IebqmFblCZNbiHxUOm3F) | 3:00 |
 | 100 | [Survival](https://open.spotify.com/track/2PEr5UBQqLCtEXH64zInV0) | [Skye Newman](https://open.spotify.com/artist/4UoEzpWZrFWvlGYOzTEn1M) | [Survival](https://open.spotify.com/album/2YnK3g9CH18njRleef6mNT) | 3:14 |
 
-Snapshot ID: `AAAAAB4l/+wfFoQzwh+/p0LHybKZe4QF`
+Snapshot ID: `AAAAAAAhaZ5XeFud5Ai+/xzLr8BJeU9b`

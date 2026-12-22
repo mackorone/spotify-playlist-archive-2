@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX34KNiFQJNVm.md) - [plain]
 
 > Os lançamentos dessa semana incluem Teto, Anitta, Racionais MC's, Felipe e Rodrigo e muito mais!
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,324,525 likes - 65 songs - 3 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,324,388 likes - 65 songs - 3 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX34KNiFQJNVm.md) - [plain]
 | 64 | [Bluetooth](https://open.spotify.com/track/5aGhn214PdmdPU3zQes9cG) | [Serginho Peixe](https://open.spotify.com/artist/0jDOvl1QpCj8cTERpNlfwX), [Príncipe](https://open.spotify.com/artist/2OCUMvnRrx5qIbjSwl8Tph) | [Bluetooth](https://open.spotify.com/album/2JayKHSt6Eny2XBYbbCmeW) | 2:34 |
 | 65 | [Último áudio](https://open.spotify.com/track/0loT5lRLUUCL6dDNHzuApR) | [Grupo Desejos](https://open.spotify.com/artist/1fwvYnFxg97vm3XqUxc8PM) | [Último áudio](https://open.spotify.com/album/5SlvzAlMHX0buaxf6joL2O) | 2:59 |
 
-Snapshot ID: `AAAAAM+wxQkIR0cTmpiCqdFEbu9pNOCz`
+Snapshot ID: `AAAAABysTj5ZFCb/2d+iuXv8JQO3Jl3R`

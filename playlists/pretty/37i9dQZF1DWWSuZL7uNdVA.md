@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWSuZL7uNdVA.md) - [plain]
 
 > Muse au top des meilleurs morceaux rock du moment.
 
-[Spotify](https://open.spotify.com/user/spotify) - 547,370 likes - 50 songs - 3 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 547,353 likes - 50 songs - 3 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWSuZL7uNdVA.md) - [plain]
 | 49 | [I Wanna Feel It](https://open.spotify.com/track/3lv27sssTcP6EY9FoaEQ7R) | [Caesaria](https://open.spotify.com/artist/3GWHmhaBl7Lx4hygni7di3) | [I Wanna Feel It](https://open.spotify.com/album/1W537HncmvWKSR0ZgFWdrm) | 2:44 |
 | 50 | [The Very End Of Every Me](https://open.spotify.com/track/092haWXl39ubw4lE6gwrub) | [Last Train](https://open.spotify.com/artist/4S47feOS2ATuhc7Ao5ilfG), [LANDMVRKS](https://open.spotify.com/artist/6G43CiunIxMwb2tQ12vNP6) | [The Very End Of Every Me](https://open.spotify.com/album/5rcqa7Zuqvn28cPcITcMra) | 3:46 |
 
-Snapshot ID: `AAAAAAWIxzZvW2nRRLTvY7dPXefeqVlA`
+Snapshot ID: `AAAAAJ0cWaDhYOhawegVh+We0dQEeTrM`

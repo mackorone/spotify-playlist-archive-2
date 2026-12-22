@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4GvZwYIK2wufyM07xfjefo.md) - [plain]
 
 > KARENTレーベルで配信中の楽曲の中から、お家でのんびり聴きたい癒し系ボカロ曲を選曲。毎週更新。
 
-[KARENT official](https://open.spotify.com/user/9inet8qxlhk6sqmpad4tg3gjd) - 271 likes - 40 songs - 2 hr 25 min
+[KARENT official](https://open.spotify.com/user/9inet8qxlhk6sqmpad4tg3gjd) - 271 likes - 39 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -43,10 +43,9 @@ pretty - [cumulative](/playlists/cumulative/4GvZwYIK2wufyM07xfjefo.md) - [plain]
 | 33 | [歌を忘れた鳥なので \(feat\. 初音ミク\)](https://open.spotify.com/track/4bhDZqwSU1F1gZSJlBTmcr) | [Mushi\-P](https://open.spotify.com/artist/2GxUkhqYVibWFE5biWc3V0), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [MIKU MIKU MIKU](https://open.spotify.com/album/2QaJtRDouGFcxfL58VRh25) | 3:19 |
 | 34 | [溺死して死ね \(feat\. ついなちゃん\)](https://open.spotify.com/track/60ERgP2Q5JMiEkKp0VBPsr) | [いのうつはSA](https://open.spotify.com/artist/2Zii5BFEZYyQzexIXWgUbs), [ついなちゃん](https://open.spotify.com/artist/3vPcT3CImfoL2ix3MbcsZ2) | [溺死して死ね](https://open.spotify.com/album/6uit36cXtVVJhzH3B5ersG) | 3:44 |
 | 35 | [Shelley \(you are\) \(feat\. 初音ミク\)](https://open.spotify.com/track/4sFgkAIAg5VcqvWZbLnuZl) | [167（いろなP）](https://open.spotify.com/artist/0lyrA6P61gibhmZiw971zw), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [Shelley \(you are\)](https://open.spotify.com/album/3y0kZvTwHxd4GFQIo3U3nr) | 4:28 |
-| 36 | [Altered Days](https://open.spotify.com/track/3KTPoW9aEvKDwAmdy9F28i) | [Mwk](https://open.spotify.com/artist/5VOCdksdWE53nxsxTEynVB), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [Altered Days](https://open.spotify.com/album/0ppSWjKJW2ZSybgzyanrEY) | 2:44 |
-| 37 | [ドラマ \(feat\. MEIKO\)](https://open.spotify.com/track/42Jxwjr3vnokHwUnYzmHPS) | [manika](https://open.spotify.com/artist/6MSuLdFLJP3xe4WsYVHRdy), [MEIKO](https://open.spotify.com/artist/2IkmuwBBKvBWsJjzyUsvhp) | [b\(ROAD\)cast](https://open.spotify.com/album/6HY8VfdLW6PKsyGtmchGnC) | 3:19 |
-| 38 | [生命の舞踏、終わりの引火点 \(feat\. Bennett Fantasia\)](https://open.spotify.com/track/4yuS1nUo6GoQJcowzmsIxC) | [SLAVE.V\-V\-R](https://open.spotify.com/artist/1onKSSP12ag3LqViv4sBzR), [Bennett Fantasia](https://open.spotify.com/artist/7nyW4eyyG9O8SVs8xatxcx) | [生命の舞踏、終わりの引火点](https://open.spotify.com/album/3kzEfqTa1fe5RS0RLJbYkA) | 3:27 |
-| 39 | [青夏のテイルロード \(feat\. 初音ミク\)](https://open.spotify.com/track/3vNE1k6tbz1DyUlZ40gci3) | [吉田ヨシユキ](https://open.spotify.com/artist/485Om6PyJZx5lQa5sQP89O), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [青夏のテイルロード](https://open.spotify.com/album/7MB4ViAm5llttw8iELk9xm) | 3:52 |
-| 40 | [月ト太陽ノ秘術 \- アイディアル・アルスマグナ \(feat\. 琴葉 茜・葵\)](https://open.spotify.com/track/1KjqR1v6KYbZxD41Fq3EkR) | [アイディアル・アイデアル](https://open.spotify.com/artist/5sDFlz8cy1QdvOmYNkprgH), [琴葉　茜](https://open.spotify.com/artist/0q8FDP8Ii6MbdOKRyTgJJC), [琴葉　葵](https://open.spotify.com/artist/56I8rai9kRhACIAJW9lQ8D) | [アイディアル・アルスマグナ \- Alchemy and Chemistry](https://open.spotify.com/album/1VHb4tMBG2sdHaUzFfhqqf) | 3:54 |
+| 36 | [波長すらも鮮明ね！ \(feat\. 初音ミク\)](https://open.spotify.com/track/6f7o10m4jAxCMMw6evGNLo) | [長谷川迷子](https://open.spotify.com/artist/3n9k8n1br27BZGGUayRqXM), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [みにくいおとなになりました](https://open.spotify.com/album/5ukYz2snRYKDW2SnpuljHt) | 2:56 |
+| 37 | [クリスマスがくるまでに](https://open.spotify.com/track/5mTf9UB91ASfVm5UtUhTzX) | [LELELEP](https://open.spotify.com/artist/7hrjvOBGbgVQCyfwwU1392) | [ラクガキノート](https://open.spotify.com/album/1HMpGWUPUuK0aGQu4KWy2q) | 5:49 |
+| 38 | [エデンズゲート \(feat\. 初音ミク\)](https://open.spotify.com/track/4lhUmvVCVWwUWFYDpAvbVK) | [打打だいず](https://open.spotify.com/artist/2rNu4i6ukIVzYbNJ2Rh6Dd), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [ラストライト・ステラ](https://open.spotify.com/album/5yRKh9nN5oyyk2JOnQCr4Y) | 2:00 |
+| 39 | [クリスマスが恋しい！ \(feat\. 初音ミク\)](https://open.spotify.com/track/3VnXQsb5P7Tb5qM9bjFbAl) | [ごーぶす](https://open.spotify.com/artist/5lKriRq41PGgbrOzMyAInY), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [とぅえるぶすきー！](https://open.spotify.com/album/5RvNiFiI7DIes3toZ14tvX) | 3:41 |
 
-Snapshot ID: `AAAIGuf+nbfcGqAoHmzP5vPIGrdSGAaK`
+Snapshot ID: `AAAII78rjuUDtauFG5bkX8zX13WO6jgN`

@@ -1,12 +1,12 @@
 {
   "description": "Henrique & Juliano e os artistas mais ouvidos no Brasil em 2026.",
-  "num_followers": 229776,
+  "num_followers": 229849,
   "original_name": "Top Artistas Brasil 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIKmJ5waHMtCbNZRMcChqIqQieOr",
+  "snapshot_id": "AAAAAMyf5LKjBQ6qBLbSL+RI6+z20HeZ",
   "tracks": [
     {
       "added_at": "2026-12-02 12:17:50",
@@ -284,20 +284,16 @@
           "url": "https://open.spotify.com/artist/5s27i7oqhNWIcE4HeoVdq0"
         },
         {
-          "name": "Mc Neg\u00e3o Original",
-          "url": "https://open.spotify.com/artist/4LHTgACY32k94VDjenF0nP"
-        },
-        {
-          "name": "MC Ryan SP",
-          "url": "https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY"
+          "name": "MC Meno K",
+          "url": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
         },
         {
           "name": "Mc Dena",
           "url": "https://open.spotify.com/artist/4J2dAJV1pnSqZIXUhN9615"
         },
         {
-          "name": "MC Meno K",
-          "url": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
+          "name": "Aaron Modesto",
+          "url": "https://open.spotify.com/artist/48yaM25WLHmQZXx5NN3DYH"
         },
         {
           "name": "Brenninho VJ",
@@ -312,10 +308,6 @@
           "url": "https://open.spotify.com/artist/27azwwkxutWL1BWMkgNIh0"
         },
         {
-          "name": "Aaron Modesto",
-          "url": "https://open.spotify.com/artist/48yaM25WLHmQZXx5NN3DYH"
-        },
-        {
           "name": "DJ Glenner",
           "url": "https://open.spotify.com/artist/6XX6KGpomRDPmGGm7bofCK"
         },
@@ -326,6 +318,14 @@
         {
           "name": "DJ Menor PR",
           "url": "https://open.spotify.com/artist/6dGVV3sQ1UpurvUsxob4hu"
+        },
+        {
+          "name": "Mc Neg\u00e3o Original",
+          "url": "https://open.spotify.com/artist/4LHTgACY32k94VDjenF0nP"
+        },
+        {
+          "name": "MC Ryan SP",
+          "url": "https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY"
         }
       ],
       "duration_ms": 526153,

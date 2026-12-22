@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1WhyP6stXXl.md) - [plain]
 
 > Neues aus der Welt des Pop\. Cover: BANNERS
 
-[Spotify](https://open.spotify.com/user/spotify) - 509,750 likes - 90 songs - 4 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 509,704 likes - 90 songs - 4 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1WhyP6stXXl.md) - [plain]
 | 89 | [Prayer Song](https://open.spotify.com/track/3u55gckgeQmGKjWnQCXq8G) | [Cosma Joy](https://open.spotify.com/artist/2AqDA65BH1X8DI4LsFqiEJ) | [Prayer Song](https://open.spotify.com/album/6XbUpYa8HANaMD2kVIjaUH) | 4:46 |
 | 90 | [Remote Control](https://open.spotify.com/track/5MAa4suys2YASzXidVgImO) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Big Believer](https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq) | 3:19 |
 
-Snapshot ID: `AAAAAAGDBuMxNz+q+gPLKZUzL1bDykWt`
+Snapshot ID: `AAAAAObSrEOzotG95HQRMJRuCD/vRESN`

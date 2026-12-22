@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 34119,
+  "num_followers": 34118,
   "original_name": "This Is Glen Hansard",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayXJAAAAAACk0IsDkcYfIaTqAY0P7VQb",
+  "snapshot_id": "aycagAAAAABOywphr4jHR+anpFRlH2Gu",
   "tracks": [
     {
       "added_at": null,
@@ -427,26 +427,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Strict Joy (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/7iqI8yPfkZSzDXYrwXgWvX"
+        "name": "For the Birds",
+        "url": "https://open.spotify.com/album/2NRW4KJ2HxFS57Dg6nVTHl"
       },
       "artists": [
         {
-          "name": "The Swell Season",
-          "url": "https://open.spotify.com/artist/2buJppisWV2GWWBWgkK074"
+          "name": "The Frames",
+          "url": "https://open.spotify.com/artist/6lyku6lhbB3tLc3Dghs5CM"
         },
         {
           "name": "Glen Hansard",
           "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
-        },
-        {
-          "name": "Mark\u00e9ta Irglov\u00e1",
-          "url": "https://open.spotify.com/artist/4SklVMGMsWTq7cJd9MixUx"
         }
       ],
-      "duration_ms": 213853,
-      "name": "In These Arms",
-      "url": "https://open.spotify.com/track/1qHB7ObGoYmYEVall8JZIq"
+      "duration_ms": 191520,
+      "name": "Lay Me Down",
+      "url": "https://open.spotify.com/track/2grwAOEFS0Z6eLAysVimSn"
     },
     {
       "added_at": null,
@@ -479,26 +475,6 @@
       "duration_ms": 166773,
       "name": "Leave",
       "url": "https://open.spotify.com/track/6nh6zDSvONACUF6M2st4iH"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "For the Birds",
-        "url": "https://open.spotify.com/album/2NRW4KJ2HxFS57Dg6nVTHl"
-      },
-      "artists": [
-        {
-          "name": "The Frames",
-          "url": "https://open.spotify.com/artist/6lyku6lhbB3tLc3Dghs5CM"
-        },
-        {
-          "name": "Glen Hansard",
-          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
-        }
-      ],
-      "duration_ms": 191520,
-      "name": "Lay Me Down",
-      "url": "https://open.spotify.com/track/2grwAOEFS0Z6eLAysVimSn"
     },
     {
       "added_at": null,
@@ -623,22 +599,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "20th Century Paddy - The Songs of Shane MacGowan",
-        "url": "https://open.spotify.com/album/4GKYuJJCj2MGPMSoGPqfIv"
+        "name": "Strict Joy (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/7iqI8yPfkZSzDXYrwXgWvX"
       },
       "artists": [
+        {
+          "name": "The Swell Season",
+          "url": "https://open.spotify.com/artist/2buJppisWV2GWWBWgkK074"
+        },
         {
           "name": "Glen Hansard",
           "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
         },
         {
-          "name": "Shane MacGowan",
-          "url": "https://open.spotify.com/artist/68lZHeroea1NAuEDsfBUjv"
+          "name": "Mark\u00e9ta Irglov\u00e1",
+          "url": "https://open.spotify.com/artist/4SklVMGMsWTq7cJd9MixUx"
         }
       ],
-      "duration_ms": 164023,
-      "name": "Bottle of Smoke",
-      "url": "https://open.spotify.com/track/2b2yj9EikqWkKDsvOdrnC8"
+      "duration_ms": 213853,
+      "name": "In These Arms",
+      "url": "https://open.spotify.com/track/1qHB7ObGoYmYEVall8JZIq"
     },
     {
       "added_at": null,
@@ -675,26 +655,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Forward",
-        "url": "https://open.spotify.com/album/57mnXn8AGiqH6eulFq5fTQ"
+        "name": "20th Century Paddy - The Songs of Shane MacGowan",
+        "url": "https://open.spotify.com/album/4GKYuJJCj2MGPMSoGPqfIv"
       },
       "artists": [
-        {
-          "name": "The Swell Season",
-          "url": "https://open.spotify.com/artist/2buJppisWV2GWWBWgkK074"
-        },
         {
           "name": "Glen Hansard",
           "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
         },
         {
-          "name": "Mark\u00e9ta Irglov\u00e1",
-          "url": "https://open.spotify.com/artist/4SklVMGMsWTq7cJd9MixUx"
+          "name": "Shane MacGowan",
+          "url": "https://open.spotify.com/artist/68lZHeroea1NAuEDsfBUjv"
         }
       ],
-      "duration_ms": 221613,
-      "name": "People We Used To Be",
-      "url": "https://open.spotify.com/track/24QW6luUG1CJEd0k7r5hhO"
+      "duration_ms": 164023,
+      "name": "Bottle of Smoke",
+      "url": "https://open.spotify.com/track/2b2yj9EikqWkKDsvOdrnC8"
     },
     {
       "added_at": null,
@@ -735,6 +711,30 @@
     {
       "added_at": null,
       "album": {
+        "name": "Forward",
+        "url": "https://open.spotify.com/album/57mnXn8AGiqH6eulFq5fTQ"
+      },
+      "artists": [
+        {
+          "name": "The Swell Season",
+          "url": "https://open.spotify.com/artist/2buJppisWV2GWWBWgkK074"
+        },
+        {
+          "name": "Glen Hansard",
+          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
+        },
+        {
+          "name": "Mark\u00e9ta Irglov\u00e1",
+          "url": "https://open.spotify.com/artist/4SklVMGMsWTq7cJd9MixUx"
+        }
+      ],
+      "duration_ms": 221613,
+      "name": "People We Used To Be",
+      "url": "https://open.spotify.com/track/24QW6luUG1CJEd0k7r5hhO"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Ukulele Songs",
         "url": "https://open.spotify.com/album/1tcn5JXZJC0xVAFIE3iZat"
       },
@@ -767,30 +767,6 @@
       "duration_ms": 380095,
       "name": "Fitzcarraldo (Funkhaus Version)",
       "url": "https://open.spotify.com/track/5bgNDhKnTLFedQFTClTMx7"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Swell Season",
-        "url": "https://open.spotify.com/album/21FlPPRXTywONIRkB4g6Mb"
-      },
-      "artists": [
-        {
-          "name": "The Swell Season",
-          "url": "https://open.spotify.com/artist/2buJppisWV2GWWBWgkK074"
-        },
-        {
-          "name": "Glen Hansard",
-          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
-        },
-        {
-          "name": "Mark\u00e9ta Irglov\u00e1",
-          "url": "https://open.spotify.com/artist/4SklVMGMsWTq7cJd9MixUx"
-        }
-      ],
-      "duration_ms": 218960,
-      "name": "Sleeping",
-      "url": "https://open.spotify.com/track/6ctbCp3KtBLpHVNZgjBU3i"
     },
     {
       "added_at": null,
@@ -835,6 +811,30 @@
       "duration_ms": 307185,
       "name": "The Answer Is Yes",
       "url": "https://open.spotify.com/track/5q27RB8LAAH6iNmmXdqczc"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Swell Season",
+        "url": "https://open.spotify.com/album/21FlPPRXTywONIRkB4g6Mb"
+      },
+      "artists": [
+        {
+          "name": "The Swell Season",
+          "url": "https://open.spotify.com/artist/2buJppisWV2GWWBWgkK074"
+        },
+        {
+          "name": "Glen Hansard",
+          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
+        },
+        {
+          "name": "Mark\u00e9ta Irglov\u00e1",
+          "url": "https://open.spotify.com/artist/4SklVMGMsWTq7cJd9MixUx"
+        }
+      ],
+      "duration_ms": 218960,
+      "name": "Sleeping",
+      "url": "https://open.spotify.com/track/6ctbCp3KtBLpHVNZgjBU3i"
     },
     {
       "added_at": null,

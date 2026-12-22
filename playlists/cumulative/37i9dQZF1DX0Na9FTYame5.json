@@ -300,6 +300,24 @@
     {
       "album": {
         "name": "365",
+        "url": "https://open.spotify.com/album/0idqs9Rip0la26gR9q2ZZb"
+      },
+      "artists": [
+        {
+          "name": "Sampagne",
+          "url": "https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125358,
+      "name": "365",
+      "url": "https://open.spotify.com/track/45AD9GnnvhA74swBx9CGDc"
+    },
+    {
+      "album": {
+        "name": "365",
         "url": "https://open.spotify.com/album/3JCoyTgwaB67uFXXDZKiDD"
       },
       "artists": [
@@ -310,7 +328,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 125490,
       "name": "365",
       "url": "https://open.spotify.com/track/2puYoLAcArVFbFUceFYlYX"
@@ -2738,7 +2756,7 @@
       ],
       "date_added": "2025-01-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 191450,
       "name": "Gesegnet",
       "url": "https://open.spotify.com/track/0fvFSGvEAPDDMfweKvDJVa"
@@ -2898,6 +2916,28 @@
       "duration_ms": 153367,
       "name": "gl\u00fccklich ohne dich",
       "url": "https://open.spotify.com/track/64eMg1XPRTKjtoW6ohdN6S"
+    },
+    {
+      "album": {
+        "name": "gotham",
+        "url": "https://open.spotify.com/album/2DR1A6xf0FIe9wxKeafmrJ"
+      },
+      "artists": [
+        {
+          "name": "Boondawg",
+          "url": "https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz"
+        },
+        {
+          "name": "Apsilon",
+          "url": "https://open.spotify.com/artist/6JqtADDgBVPjLBRFwqjuFm"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190055,
+      "name": "gotham",
+      "url": "https://open.spotify.com/track/4HLvky0LxceFTM5FYmrwAd"
     },
     {
       "album": {
@@ -3114,6 +3154,28 @@
       "duration_ms": 155555,
       "name": "HAUS MIT BOOT",
       "url": "https://open.spotify.com/track/5LhlFA9WBKwAVWHd6bdpsQ"
+    },
+    {
+      "album": {
+        "name": "Haus ohne Fenster",
+        "url": "https://open.spotify.com/album/21VuiD0dpausGxTZP6oEvD"
+      },
+      "artists": [
+        {
+          "name": "Mucco",
+          "url": "https://open.spotify.com/artist/0AfMiUTAbsDPQSCXmBva4y"
+        },
+        {
+          "name": "Niyas",
+          "url": "https://open.spotify.com/artist/3vsudk9aA5Cx5JHEqpNY6k"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201030,
+      "name": "Haus ohne Fenster",
+      "url": "https://open.spotify.com/track/2K8L2sCt1mUqFLA6CkitDz"
     },
     {
       "album": {
@@ -3478,7 +3540,7 @@
       ],
       "date_added": "2024-06-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 192964,
       "name": "Ich hass dich",
       "url": "https://open.spotify.com/track/5CGPOGyyF3XvyQwyqlJH0P"
@@ -4228,6 +4290,24 @@
       "duration_ms": 145000,
       "name": "LEERER MAGEN",
       "url": "https://open.spotify.com/track/00XmE56Q9wZ6ztUrCRYW4D"
+    },
+    {
+      "album": {
+        "name": "Porzellan - THE CLASSIC",
+        "url": "https://open.spotify.com/album/4kk1IBurutgOjNQeL37LTN"
+      },
+      "artists": [
+        {
+          "name": "Kontra K",
+          "url": "https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185734,
+      "name": "Leerer Stuhl",
+      "url": "https://open.spotify.com/track/1tfs8RCK3PhRyzsY2bI5VV"
     },
     {
       "album": {
@@ -5648,7 +5728,7 @@
       ],
       "date_added": "2024-06-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 197618,
       "name": "nie wieder normal",
       "url": "https://open.spotify.com/track/5exlcLrnyW9DEmLCjke1Wv"
@@ -5938,6 +6018,24 @@
       "duration_ms": 175218,
       "name": "OHNE DICH",
       "url": "https://open.spotify.com/track/7x0s3muKqhVtxqXpk9RhvR"
+    },
+    {
+      "album": {
+        "name": "Ohne Licht",
+        "url": "https://open.spotify.com/album/48vgkjuSgU6UMW8ymIUty3"
+      },
+      "artists": [
+        {
+          "name": "Kane",
+          "url": "https://open.spotify.com/artist/7g8mQetiw4nzFyy0i9RTvf"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207373,
+      "name": "Ohne Licht",
+      "url": "https://open.spotify.com/track/7FebpHlZvsdLKQDxInLvax"
     },
     {
       "album": {
@@ -8048,7 +8146,7 @@
       ],
       "date_added": "2024-06-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 151704,
       "name": "Was du nicht siehst (feat. ela.)",
       "url": "https://open.spotify.com/track/76j4GsRzhvUVfucELTpiS2"
@@ -8248,6 +8346,24 @@
       "duration_ms": 172857,
       "name": "wegen dir.",
       "url": "https://open.spotify.com/track/0V9tCM5tGcNicWoytK8D5o"
+    },
+    {
+      "album": {
+        "name": "weil ich anders bin.",
+        "url": "https://open.spotify.com/album/6RMgcaXIefYgHJnOLb9pKr"
+      },
+      "artists": [
+        {
+          "name": "IBRA",
+          "url": "https://open.spotify.com/artist/7cuo0m2sTg2Pc65nc6vZTb"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168000,
+      "name": "weil ich anders bin.",
+      "url": "https://open.spotify.com/track/6VavgDFoWOUnOoytNKxfPj"
     },
     {
       "album": {
@@ -8488,7 +8604,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 172436,
       "name": "wie du liebst",
       "url": "https://open.spotify.com/track/4bydS9c1vpLXjyg79TOyb4"

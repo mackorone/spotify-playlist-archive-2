@@ -1,12 +1,12 @@
 {
   "description": "Loksins New Music Friday! N\u00fd t\u00f3nlist fr\u00e1 Jimi Somewhere, FKA Twigs og m\u00f6rgum fleirum!",
-  "num_followers": 9742,
+  "num_followers": 9741,
   "original_name": "New Music Friday Iceland",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFxmbQnbWxKKMDoFwkw8ocxjhrv3",
+  "snapshot_id": "AAAAACXfNWoq9gJi0dldf3gEmd9ezhQJ",
   "tracks": [
     {
       "added_at": "2026-12-18 00:00:39",
@@ -391,22 +391,6 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
-        "name": "okay",
-        "url": "https://open.spotify.com/album/3koiP6ZAFd5Fuep9EzSmUk"
-      },
-      "artists": [
-        {
-          "name": "bob junior",
-          "url": "https://open.spotify.com/artist/2fug6DU1q1uRkPG9L7r2Ne"
-        }
-      ],
-      "duration_ms": 195000,
-      "name": "okay",
-      "url": "https://open.spotify.com/track/5PWupsICUaCz49CYJquFf7"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
         "name": "louisiana",
         "url": "https://open.spotify.com/album/0KhR693kaYz1sAcSPaBYhy"
       },
@@ -419,6 +403,22 @@
       "duration_ms": 198960,
       "name": "louisiana",
       "url": "https://open.spotify.com/track/7nLNNHwgaSu1fbGpkOSc7n"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
+        "name": "okay",
+        "url": "https://open.spotify.com/album/3koiP6ZAFd5Fuep9EzSmUk"
+      },
+      "artists": [
+        {
+          "name": "bob junior",
+          "url": "https://open.spotify.com/artist/2fug6DU1q1uRkPG9L7r2Ne"
+        }
+      ],
+      "duration_ms": 195000,
+      "name": "okay",
+      "url": "https://open.spotify.com/track/5PWupsICUaCz49CYJquFf7"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -491,22 +491,6 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
-        "name": "Puzzles",
-        "url": "https://open.spotify.com/album/6wnjgZjce45NgkTInghhW3"
-      },
-      "artists": [
-        {
-          "name": "Mat Eclair",
-          "url": "https://open.spotify.com/artist/42lEg1ppWhuHrBKLKdVdSa"
-        }
-      ],
-      "duration_ms": 209552,
-      "name": "Puzzles",
-      "url": "https://open.spotify.com/track/13xDYoz0REgS33fBPMmu1b"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
         "name": "Shining For Me",
         "url": "https://open.spotify.com/album/0rZRSUOaTUAh2RHGB2qrI6"
       },
@@ -523,6 +507,38 @@
       "duration_ms": 249756,
       "name": "Shining For Me",
       "url": "https://open.spotify.com/track/6FWLZw9kIMPjKZOebEjthk"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
+        "name": "Puzzles",
+        "url": "https://open.spotify.com/album/6wnjgZjce45NgkTInghhW3"
+      },
+      "artists": [
+        {
+          "name": "Mat Eclair",
+          "url": "https://open.spotify.com/artist/42lEg1ppWhuHrBKLKdVdSa"
+        }
+      ],
+      "duration_ms": 209552,
+      "name": "Puzzles",
+      "url": "https://open.spotify.com/track/13xDYoz0REgS33fBPMmu1b"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
+        "name": "Cell Therapy",
+        "url": "https://open.spotify.com/album/3dTW8jjosdYErbwLcqSulV"
+      },
+      "artists": [
+        {
+          "name": "SKAI",
+          "url": "https://open.spotify.com/artist/2g7geQWdr5NIudJUYYFycd"
+        }
+      ],
+      "duration_ms": 131341,
+      "name": "Cell Therapy",
+      "url": "https://open.spotify.com/track/1mPVi7xec0Ce5i4KiRe91s"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -563,22 +579,6 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
-        "name": "Cell Therapy",
-        "url": "https://open.spotify.com/album/3dTW8jjosdYErbwLcqSulV"
-      },
-      "artists": [
-        {
-          "name": "SKAI",
-          "url": "https://open.spotify.com/artist/2g7geQWdr5NIudJUYYFycd"
-        }
-      ],
-      "duration_ms": 131341,
-      "name": "Cell Therapy",
-      "url": "https://open.spotify.com/track/1mPVi7xec0Ce5i4KiRe91s"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
         "name": "Loose Clue",
         "url": "https://open.spotify.com/album/5AnzECJe6fPTxm4L5G9xNQ"
       },
@@ -611,22 +611,6 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
-        "name": "FML",
-        "url": "https://open.spotify.com/album/1gkgiZwRgBSVZMOXJj6JWW"
-      },
-      "artists": [
-        {
-          "name": "Suite Simone",
-          "url": "https://open.spotify.com/artist/5ohS7JrlDJKvWFDG9diyip"
-        }
-      ],
-      "duration_ms": 206250,
-      "name": "Night Vision",
-      "url": "https://open.spotify.com/track/1uIozSgKKD2OUhL86jDHuV"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
         "name": "Good Luck",
         "url": "https://open.spotify.com/album/1bzdBrY24TQ2HLmFN9xwLo"
       },
@@ -639,6 +623,22 @@
       "duration_ms": 188773,
       "name": "Good Luck",
       "url": "https://open.spotify.com/track/598vqdNuZdPrqiUu4q7hPc"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
+        "name": "FML",
+        "url": "https://open.spotify.com/album/1gkgiZwRgBSVZMOXJj6JWW"
+      },
+      "artists": [
+        {
+          "name": "Suite Simone",
+          "url": "https://open.spotify.com/artist/5ohS7JrlDJKvWFDG9diyip"
+        }
+      ],
+      "duration_ms": 206250,
+      "name": "Night Vision",
+      "url": "https://open.spotify.com/track/1uIozSgKKD2OUhL86jDHuV"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -731,22 +731,6 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
-        "name": "Disconnection",
-        "url": "https://open.spotify.com/album/2lMKyxwQ0bV4pPRzM4Nn51"
-      },
-      "artists": [
-        {
-          "name": "Find Alex",
-          "url": "https://open.spotify.com/artist/3YnBrLWdkN6grQ9lXc17fH"
-        }
-      ],
-      "duration_ms": 151169,
-      "name": "Dreaming again",
-      "url": "https://open.spotify.com/track/7rYoJzEBxyuhKsmrdCJe3y"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
         "name": "she's my guardian",
         "url": "https://open.spotify.com/album/0lz2RqPA2eUwiEmsBTYGoI"
       },
@@ -759,6 +743,22 @@
       "duration_ms": 120000,
       "name": "she's my guardian",
       "url": "https://open.spotify.com/track/3OJKlSrLTEFEDqSN8eE6QX"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
+        "name": "Disconnection",
+        "url": "https://open.spotify.com/album/2lMKyxwQ0bV4pPRzM4Nn51"
+      },
+      "artists": [
+        {
+          "name": "Find Alex",
+          "url": "https://open.spotify.com/artist/3YnBrLWdkN6grQ9lXc17fH"
+        }
+      ],
+      "duration_ms": 151169,
+      "name": "Dreaming again",
+      "url": "https://open.spotify.com/track/7rYoJzEBxyuhKsmrdCJe3y"
     },
     {
       "added_at": "2026-12-18 00:00:39",

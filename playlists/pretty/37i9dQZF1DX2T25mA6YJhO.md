@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2T25mA6YJhO.md) - [plain]
 
 > Súbete a la nueva ola del rock español\. Foto: Tiburona.
 
-[Spotify](https://open.spotify.com/user/spotify) - 37,183 likes - 100 songs - 5 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 37,187 likes - 100 songs - 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2T25mA6YJhO.md) - [plain]
 | 99 | [Toda la paciencia del mundo](https://open.spotify.com/track/2NbsoxJJsa1gKT65u2j6Lv) | [El Gavira](https://open.spotify.com/artist/1UvQwGhNMpOK3fqW1kBW8s) | [Toda la paciencia del mundo](https://open.spotify.com/album/03HWvWYSLNd46DbwLhm2Bc) | 2:28 |
 | 100 | [Ser Horrible](https://open.spotify.com/track/4iWXZwVJD54AzlXRz5mpVN) | [Medio Roto](https://open.spotify.com/artist/5o4rM7x3iOFqK72HvTEeeW) | [Ser Horrible](https://open.spotify.com/album/47vRW9dtHohTy9RznteFY4) | 2:52 |
 
-Snapshot ID: `AAAAAJfsCUL5UiscYysi4lyd/2RNJFCn`
+Snapshot ID: `AAAAALXLwayTOLd8ROVzjJAMk166TVQh`

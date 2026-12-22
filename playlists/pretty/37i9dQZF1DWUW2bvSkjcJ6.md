@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 
 > Neue Musik von SYML, Haftbefehl, LACAZETTE, Juju, David Guetta, Anna Grey & vielen mehr!
 
-[Spotify](https://open.spotify.com/user/spotify) - 940,492 likes - 61 songs - 2 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 940,415 likes - 61 songs - 2 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -70,4 +70,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 | 60 | [jingle bells](https://open.spotify.com/track/2dFE55iHkiqExpjBtk6lHC) | [cherice](https://open.spotify.com/artist/3hdHRmL8PsniFkBS3WwuA7) | [jingle bells](https://open.spotify.com/album/2NsR1CmSLTcOr0ZwirNNCd) | 2:20 |
 | 61 | [Weiter](https://open.spotify.com/track/3skJTS0pnSir4Wakxu0l9v) | [Roland Kaiser](https://open.spotify.com/artist/1uphmI1bErhHslREq9QusL) | [Weiter](https://open.spotify.com/album/2SjVfbqNFczP95DWBRaIFa) | 3:41 |
 
-Snapshot ID: `AAAAAGoYZuAe3liogjQ0+305vtI+zSVD`
+Snapshot ID: `AAAAAL2yZWnWtnMSDuw4ZASwPnzHGke5`

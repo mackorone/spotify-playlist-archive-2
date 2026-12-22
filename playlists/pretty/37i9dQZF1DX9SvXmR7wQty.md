@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9SvXmR7wQty.md) - [plain]
 
 > Du neuf, du bon, du  <a href="https://open.spotify.com/genre/0JQ5DAqbMKFAH7OEQjCEex">franco</a> !  avec Lost, GIMS,  Mauvais Djo, Mandyspie, Gabriel Fredette, et plus!
 
-[Spotify](https://open.spotify.com/user/spotify) - 48,311 likes - 99 songs - 4 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 48,314 likes - 99 songs - 4 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9SvXmR7wQty.md) - [plain]
 | 98 | [À La Revoyure](https://open.spotify.com/track/6szRsohbV5f489Xxhrv4kj) | [ParkaOne](https://open.spotify.com/artist/6vHtNJymKX2y8CVkmRPI7Y), [EENO T](https://open.spotify.com/artist/08jQuClxNvIbhUMWitSx8K), [Le Gicko](https://open.spotify.com/artist/6oR4H8kuK9CcynDnU6YF0W), [Gamin](https://open.spotify.com/artist/6o4hvG0GnZv6xBtAgqfKGy) | [Souffle Plein, Second Souffle](https://open.spotify.com/album/1yl412U6INC2ZeA7cAYkCO) | 3:32 |
 | 99 | [Loco](https://open.spotify.com/track/7b9DNp2ZOhdHk3D0vPm0jy) | [M!ND](https://open.spotify.com/artist/2GwMkWYrEUIY9jaY57EMXE) | [Simplicité](https://open.spotify.com/album/63yOwbTpx3cfqOfznzdSzD) | 2:14 |
 
-Snapshot ID: `AAAAAKYpk9/K4bWzLLEYbAGAsdXJiYJZ`
+Snapshot ID: `AAAAAHhp4jsx4s2q7AQdWANq1xpPVvdR`

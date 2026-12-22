@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZFZauB74Yho.md) - [plain]
 
 > The latest releases from bluegrass and string bands alike\. Cover: Britney Haas
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,073 likes - 100 songs - 5 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,071 likes - 100 songs - 5 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZFZauB74Yho.md) - [plain]
 | 99 | [Burn the Other End](https://open.spotify.com/track/7urOsD8qQUQdCsG85XTo7f) | [Billy Strings](https://open.spotify.com/artist/1ZN1c1qWEGZNX1pGeKCPpf) | [Burn the Other End](https://open.spotify.com/album/79zAUIumzYPW7LQJLpbubq) | 4:39 |
 | 100 | [Little Delilah](https://open.spotify.com/track/1VBQ9R8fU6bFtO28JHisq8) | [Mike Mitchell](https://open.spotify.com/artist/6ycwdPrYURJSt1itMpTcGp) | [Little Delilah](https://open.spotify.com/album/1BOLtw81hoA3kn0hB7dxqM) | 2:55 |
 
-Snapshot ID: `AAAAAEe8lHK8SIDl/qGz6MjfkE+8ssAm`
+Snapshot ID: `AAAAACMbCfdaZezT7R3yXMAXajgYQ6xL`

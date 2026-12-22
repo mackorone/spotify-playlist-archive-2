@@ -1,12 +1,12 @@
 {
   "description": "Beste Nederlandstalige songs uit de 00's. Cover: Guus Meeuwis",
-  "num_followers": 53646,
+  "num_followers": 53653,
   "original_name": "00's Nederlandstalig",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANg6mrqFLQnjr9y6LuHe9GoiNfYQ",
+  "snapshot_id": "AAAAALkAeqKMlto9hDmGPWvd/RX1Nq/p",
   "tracks": [
     {
       "added_at": "2020-02-10 14:27:21",
@@ -579,22 +579,18 @@
     {
       "added_at": "2020-02-10 14:27:21",
       "album": {
-        "name": "Het Land Van",
-        "url": "https://open.spotify.com/album/6T95R8cncgESOF3Kxb45iF"
+        "name": "De Stilte Voorbij",
+        "url": "https://open.spotify.com/album/1aUGHhcpj1sfNQlcsd0UL2"
       },
       "artists": [
         {
-          "name": "Lange Frans",
-          "url": "https://open.spotify.com/artist/5I2d294l90n7EMWVNUZczE"
-        },
-        {
-          "name": "Baas B",
-          "url": "https://open.spotify.com/artist/2UYP8NXUoN2bFx7sylWQ14"
+          "name": "Abel",
+          "url": "https://open.spotify.com/artist/4jZgb7ktwlvOA56nlmbaFH"
         }
       ],
-      "duration_ms": 262728,
-      "name": "Het Land Van - Live",
-      "url": "https://open.spotify.com/track/2l8NsdEw2CS0vvd773OXLT"
+      "duration_ms": 189986,
+      "name": "Onderweg",
+      "url": "https://open.spotify.com/track/1EtcyegB7JLkAwwqiPyeJ6"
     },
     {
       "added_at": "2020-02-10 14:27:21",
@@ -615,6 +611,26 @@
     {
       "added_at": "2020-02-10 14:27:21",
       "album": {
+        "name": "Het Land Van",
+        "url": "https://open.spotify.com/album/6T95R8cncgESOF3Kxb45iF"
+      },
+      "artists": [
+        {
+          "name": "Lange Frans",
+          "url": "https://open.spotify.com/artist/5I2d294l90n7EMWVNUZczE"
+        },
+        {
+          "name": "Baas B",
+          "url": "https://open.spotify.com/artist/2UYP8NXUoN2bFx7sylWQ14"
+        }
+      ],
+      "duration_ms": 262728,
+      "name": "Het Land Van - Live",
+      "url": "https://open.spotify.com/track/2l8NsdEw2CS0vvd773OXLT"
+    },
+    {
+      "added_at": "2020-02-10 14:27:21",
+      "album": {
         "name": "Vandaag",
         "url": "https://open.spotify.com/album/61Hj7eJ70YRLYd8XOMCVHt"
       },
@@ -627,22 +643,6 @@
       "duration_ms": 211853,
       "name": "Pak Maar M'n Hand",
       "url": "https://open.spotify.com/track/3jw3qNLVrfLgLodYh0I7id"
-    },
-    {
-      "added_at": "2020-02-10 14:27:21",
-      "album": {
-        "name": "De Stilte Voorbij",
-        "url": "https://open.spotify.com/album/1aUGHhcpj1sfNQlcsd0UL2"
-      },
-      "artists": [
-        {
-          "name": "Abel",
-          "url": "https://open.spotify.com/artist/4jZgb7ktwlvOA56nlmbaFH"
-        }
-      ],
-      "duration_ms": 189986,
-      "name": "Onderweg",
-      "url": "https://open.spotify.com/track/1EtcyegB7JLkAwwqiPyeJ6"
     },
     {
       "added_at": "2020-02-10 14:27:21",
@@ -699,22 +699,6 @@
     {
       "added_at": "2020-02-10 14:27:21",
       "album": {
-        "name": "Vandaag",
-        "url": "https://open.spotify.com/album/61Hj7eJ70YRLYd8XOMCVHt"
-      },
-      "artists": [
-        {
-          "name": "Nick & Simon",
-          "url": "https://open.spotify.com/artist/3jBNLmJDEBWEoidTT7l1Jn"
-        }
-      ],
-      "duration_ms": 159866,
-      "name": "Rosanne",
-      "url": "https://open.spotify.com/track/3uVStmfnvh0lT4ispLGvt5"
-    },
-    {
-      "added_at": "2020-02-10 14:27:21",
-      "album": {
         "name": "Allennig II",
         "url": "https://open.spotify.com/album/2bhzeZwCHPwmJZm13SgiYS"
       },
@@ -727,6 +711,22 @@
       "duration_ms": 208160,
       "name": "Hier Kom Ik Weg",
       "url": "https://open.spotify.com/track/3tuMKNEdIbv43UEM5eYa7f"
+    },
+    {
+      "added_at": "2020-02-10 14:27:21",
+      "album": {
+        "name": "Vandaag",
+        "url": "https://open.spotify.com/album/61Hj7eJ70YRLYd8XOMCVHt"
+      },
+      "artists": [
+        {
+          "name": "Nick & Simon",
+          "url": "https://open.spotify.com/artist/3jBNLmJDEBWEoidTT7l1Jn"
+        }
+      ],
+      "duration_ms": 159866,
+      "name": "Rosanne",
+      "url": "https://open.spotify.com/track/3uVStmfnvh0lT4ispLGvt5"
     },
     {
       "added_at": "2020-02-10 14:27:21",
@@ -779,22 +779,6 @@
     {
       "added_at": "2020-02-10 14:27:21",
       "album": {
-        "name": "Herinneringen Het Beste van Nick & Simon Top 100",
-        "url": "https://open.spotify.com/album/3OCPo87VO0wfOXVclPdujA"
-      },
-      "artists": [
-        {
-          "name": "Nick & Simon",
-          "url": "https://open.spotify.com/artist/3jBNLmJDEBWEoidTT7l1Jn"
-        }
-      ],
-      "duration_ms": 201320,
-      "name": "Lippen Op De Mijne",
-      "url": "https://open.spotify.com/track/37bPbfNTNziZ7OyV0BShpO"
-    },
-    {
-      "added_at": "2020-02-10 14:27:21",
-      "album": {
         "name": "Lange Nachten, Korte Dagen",
         "url": "https://open.spotify.com/album/5zGatNPECcHQZyLwSLEFDN"
       },
@@ -811,6 +795,22 @@
       "duration_ms": 223533,
       "name": "Slaap Lekker (Fantastig Toch)",
       "url": "https://open.spotify.com/track/0zVNMXvvuzVCHWAO4qU0rC"
+    },
+    {
+      "added_at": "2020-02-10 14:27:21",
+      "album": {
+        "name": "Herinneringen Het Beste van Nick & Simon Top 100",
+        "url": "https://open.spotify.com/album/3OCPo87VO0wfOXVclPdujA"
+      },
+      "artists": [
+        {
+          "name": "Nick & Simon",
+          "url": "https://open.spotify.com/artist/3jBNLmJDEBWEoidTT7l1Jn"
+        }
+      ],
+      "duration_ms": 201320,
+      "name": "Lippen Op De Mijne",
+      "url": "https://open.spotify.com/track/37bPbfNTNziZ7OyV0BShpO"
     },
     {
       "added_at": "2020-02-10 14:27:21",

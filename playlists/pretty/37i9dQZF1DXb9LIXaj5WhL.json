@@ -1,12 +1,12 @@
 {
   "description": "90s acoustics, mellow hits, and classic unplugged versions.",
-  "num_followers": 2443685,
+  "num_followers": 2443647,
   "original_name": "90s Acoustic",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADq9ctAt3CTQliLVDrNGQ8VVA5hQ",
+  "snapshot_id": "AAAAAFPLOzB0sj/wymby983Kc4tvhdLF",
   "tracks": [
     {
       "added_at": "2024-07-05 21:46:01",
@@ -1099,22 +1099,6 @@
     {
       "added_at": "2024-07-05 21:46:01",
       "album": {
-        "name": "Pieces Of You",
-        "url": "https://open.spotify.com/album/6t0qVXx77kMCVyxHejzJsP"
-      },
-      "artists": [
-        {
-          "name": "Jewel",
-          "url": "https://open.spotify.com/artist/6FbDoZnMBTdhhhLuJBOOqP"
-        }
-      ],
-      "duration_ms": 254480,
-      "name": "You Were Meant For Me",
-      "url": "https://open.spotify.com/track/6kBU9uWqar0Fw2Ws0he11A"
-    },
-    {
-      "added_at": "2024-07-05 21:46:01",
-      "album": {
         "name": "Urban Hymns",
         "url": "https://open.spotify.com/album/2okCg9scHue9GNELoB8U9g"
       },
@@ -1127,6 +1111,22 @@
       "duration_ms": 358426,
       "name": "Bitter Sweet Symphony",
       "url": "https://open.spotify.com/track/5yEPxDjbbzUzyauGtnmVEC"
+    },
+    {
+      "added_at": "2024-07-05 21:46:01",
+      "album": {
+        "name": "Pieces Of You",
+        "url": "https://open.spotify.com/album/6t0qVXx77kMCVyxHejzJsP"
+      },
+      "artists": [
+        {
+          "name": "Jewel",
+          "url": "https://open.spotify.com/artist/6FbDoZnMBTdhhhLuJBOOqP"
+        }
+      ],
+      "duration_ms": 254480,
+      "name": "You Were Meant For Me",
+      "url": "https://open.spotify.com/track/6kBU9uWqar0Fw2Ws0he11A"
     },
     {
       "added_at": "2024-07-05 21:46:01",
@@ -1179,22 +1179,6 @@
     {
       "added_at": "2024-07-05 21:46:01",
       "album": {
-        "name": "Pieces Of You",
-        "url": "https://open.spotify.com/album/6t0qVXx77kMCVyxHejzJsP"
-      },
-      "artists": [
-        {
-          "name": "Jewel",
-          "url": "https://open.spotify.com/artist/6FbDoZnMBTdhhhLuJBOOqP"
-        }
-      ],
-      "duration_ms": 340666,
-      "name": "Foolish Games",
-      "url": "https://open.spotify.com/track/6Ee5Y6kCdlZfoFhyR8xPVt"
-    },
-    {
-      "added_at": "2024-07-05 21:46:01",
-      "album": {
         "name": "Death To The Pixies",
         "url": "https://open.spotify.com/album/718KJ6VFOdcqCFCWykJKoG"
       },
@@ -1207,6 +1191,22 @@
       "duration_ms": 231666,
       "name": "Where Is My Mind?",
       "url": "https://open.spotify.com/track/5BP0oaQ1VhuaznT77CBXQp"
+    },
+    {
+      "added_at": "2024-07-05 21:46:01",
+      "album": {
+        "name": "Pieces Of You",
+        "url": "https://open.spotify.com/album/6t0qVXx77kMCVyxHejzJsP"
+      },
+      "artists": [
+        {
+          "name": "Jewel",
+          "url": "https://open.spotify.com/artist/6FbDoZnMBTdhhhLuJBOOqP"
+        }
+      ],
+      "duration_ms": 340666,
+      "name": "Foolish Games",
+      "url": "https://open.spotify.com/track/6Ee5Y6kCdlZfoFhyR8xPVt"
     }
   ],
   "unique_name": "90s Acoustic",

@@ -4,7 +4,7 @@
 
 > They got next and now\. Cover: <a href="spotify:artist:7oHPIc7BYAIUhYFF6hSggI">Belly Gang Kushington<br/><br/></a>
 
-1,428 songs - 2 day 17 hr 39 min
+1,430 songs - 2 day 17 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -338,7 +338,7 @@
 | [CYCLOPS](https://open.spotify.com/track/78ndblGlkOiMHUrrWPgBoL) | [Amindi](https://open.spotify.com/artist/1xQIR56DxgWYZPUvOLRIua) | [C BOTH SIDES](https://open.spotify.com/album/4L0umpEJcMerCrqZmzbhHc) | 2:09 | 2022-08-19 | 2022-12-31 |
 | [D.R.O\. \(Da Real One\)](https://open.spotify.com/track/6D2Fpwvd9qpPZBDbsIH9pe) | [Big\-A Prado](https://open.spotify.com/artist/7BGsGpmb0T0PgnVIaTcYMM) | [D.R.O\. \(Da Real One\)](https://open.spotify.com/album/5pLjQD8KZCoEnRVtWN2MIC) | 2:17 | 2023-10-25 | 2023-11-01 |
 | [D.W.U](https://open.spotify.com/track/32buoNCy1O0p5DuzinySGT) | [RM47](https://open.spotify.com/artist/5HPjPH8s4bbWJ42q818LGL), [MAAD](https://open.spotify.com/artist/01XujQ0Nax028Ufr2jl7vd), [Raleigh](https://open.spotify.com/artist/4wj7NpN3vew4FXcbYF7m2C) | [CYBER](https://open.spotify.com/album/38YdHNIzl4zIjoLHs03LRG) | 2:39 | 2025-08-15 | 2026-11-14 |
-| [DA 1](https://open.spotify.com/track/7dyQZrijCi5WC6yD3yPk2C) | [Tezzus](https://open.spotify.com/artist/3YQEnGNd8ooVyyhjnuwQIm), [Young Thug](https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn), [RJMrLA](https://open.spotify.com/artist/6kQWPGBItT0oMCHZy3M9DN), [MOMMA](https://open.spotify.com/artist/4m7lAq9BRispwTj5kuCFLl) | [MØMMA BØYZ](https://open.spotify.com/album/7afXIL5BD0P5lvYeWdNKfm) | 2:53 | 2026-11-13 |  |
+| [DA 1](https://open.spotify.com/track/7dyQZrijCi5WC6yD3yPk2C) | [Tezzus](https://open.spotify.com/artist/3YQEnGNd8ooVyyhjnuwQIm), [Young Thug](https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn), [RJMrLA](https://open.spotify.com/artist/6kQWPGBItT0oMCHZy3M9DN), [MOMMA](https://open.spotify.com/artist/4m7lAq9BRispwTj5kuCFLl) | [MØMMA BØYZ](https://open.spotify.com/album/7afXIL5BD0P5lvYeWdNKfm) | 2:53 | 2026-11-13 | 2026-12-22 |
 | [Da Backseat](https://open.spotify.com/track/2kswUNFbjxbgBKlrSQPpdy) | [Dee Mula](https://open.spotify.com/artist/3vMbThcZsIGHUmGb5YtFoY) | [Da Backseat](https://open.spotify.com/album/21bOnDN2ndvT4TFD6xLCat) | 2:53 | 2025-10-17 | 2025-11-08 |
 | [Da Fuck](https://open.spotify.com/track/2PAj0RWVzQolTHLDEgpj4b) | [DonMonique](https://open.spotify.com/artist/2QcGQ2p4IU6Nyyg3gden98) | [Da Fuck](https://open.spotify.com/album/7lx5kDxQL1V4Rxa20nSYEB) | 2:22 | 2023-02-24 | 2023-08-26 |
 | [Damn Gloves](https://open.spotify.com/track/7qJXfY2YuKeAc4y8CdWJPq) | [serpentwithfeet](https://open.spotify.com/artist/1O9iHQjrVuiAYOJFCBeFSl), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Yanga YaYa](https://open.spotify.com/artist/6khlvGagBlNVPYIknFCPeJ) | [Damn Gloves](https://open.spotify.com/album/5LtEbfT8ouvd9qLBVhLMv2) | 2:31 | 2023-10-31 | 2024-01-13 |
@@ -833,6 +833,7 @@
 | [Mrs Lonely](https://open.spotify.com/track/2i4ytaPgdc78B7TP16Wzjc) | [Bugzy Malone](https://open.spotify.com/artist/4Dokdwa3WB7ilQ2c2qvIBL) | [Mrs Lonely](https://open.spotify.com/album/3Qzw5DoS3nIbVK7fOqTPGo) | 3:18 | 2023-08-25 | 2023-11-30 |
 | [Munch \(Feelin’ U\)](https://open.spotify.com/track/1jOgJN75btuUONIdf57vHz) | [Ice Spice](https://open.spotify.com/artist/3LZZPxNDGDFVSIPqf4JuEf) | [Munch \(Feelin’ U\)](https://open.spotify.com/album/0LgFPcU3P2HLGUtBQTBBpv) | 1:44 | 2022-09-09 | 2023-01-21 |
 | [MUNYUN](https://open.spotify.com/track/2zkJC3uk9TlZbWy1I7E8J3) | [22Daboat](https://open.spotify.com/artist/1zR4EmFIHz7l7k7itugztS) | [MUNYUN](https://open.spotify.com/album/46cY5ZGg04J0yKjlAJuNRJ) | 2:25 | 2025-01-02 | 2025-01-11 |
+| [Murda Bend](https://open.spotify.com/track/5TF2lc59nHMCrIDaACcrQo) | [jhonniedamnd](https://open.spotify.com/artist/7qWZ7Mw71hkXKztqoEy727) | [The Day Hell Broke Loose](https://open.spotify.com/album/3w1wdrwxbyD4i75KyQrIrh) | 2:29 | 2026-12-21 |  |
 | [MUTT](https://open.spotify.com/track/2uvE4L5ZsYKpv8hbK4TIOt) | [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [MUTT](https://open.spotify.com/album/0SzoksypeognxYJJOJEYip) | 3:12 | 2024-11-08 | 2026-11-14 |
 | [My Ability](https://open.spotify.com/track/3nppDJiBDPiawKKuvDpE5R) | [Lady Donli](https://open.spotify.com/artist/5joHzVrVQzu41KFBlZQDvG) | [My Ability](https://open.spotify.com/album/4ksFUZlag8pQV82WLLxivc) | 3:19 | 2023-06-24 | 2023-07-29 |
 | [My Darling](https://open.spotify.com/track/7mdvPu1ZAOIgMzr3sfpAqk) | [Chella](https://open.spotify.com/artist/3Idn4rRQLKL7cDHbaWx3GI) | [My Darling](https://open.spotify.com/album/5UOf3gDg4dnNBBaLi9qTK9) | 2:26 | 2025-05-23 | 2026-03-14 |
@@ -1291,6 +1292,7 @@
 | [Trim](https://open.spotify.com/track/7rdHxPQimXkOcmUmsfGhxY) | [YUNG ALPO](https://open.spotify.com/artist/3bVzJ22xWylhbx0kUtefze) | [Trim](https://open.spotify.com/album/2oLtKEcuXiyWnsuHIUlNTF) | 2:37 | 2025-11-07 | 2025-12-13 |
 | [Trip Out](https://open.spotify.com/track/6LoUsD9kt5nnNfQc5I2Bbr) | [T99zy](https://open.spotify.com/artist/2iOv2a8p88ODjRF2Xoeuwk) | [Trip Out](https://open.spotify.com/album/3u77E0mB5uBqZvbqmjo72X) | 1:59 | 2024-11-15 | 2025-03-13 |
 | [TRIPPIN](https://open.spotify.com/track/7LRxsdzPgpbu4EYVbqo2A6) | [Sturdyyoungin](https://open.spotify.com/artist/2DnJs9S5S7DWOyE2zK2fNs), [Ohthatsmizz](https://open.spotify.com/artist/77zq5iaCosWolNf1IRdTjJ), [ZEDDY WILL](https://open.spotify.com/artist/1alf4P7GDe5aNpALBzWIGf) | [TRIPPIN](https://open.spotify.com/album/5HcOiZtNwL6AMrMdw0qJ8Q) | 2:05 | 2025-01-24 | 2026-11-14 |
+| [Trouble Musik](https://open.spotify.com/track/0LVdStFr6S6XTWkNvVAlfA) | [ThfGbaby](https://open.spotify.com/artist/0EhqI1CEsCFOzVjNQjif85) | [Trouble Musik](https://open.spotify.com/album/3OJoKavn57UWaAeG6N4O0y) | 2:24 | 2026-12-21 |  |
 | [True Colors \(Spotify Singles\)](https://open.spotify.com/track/2GSzaHXWxiHCo0pk0uOOpE) | [Madison Rose](https://open.spotify.com/artist/4XgL05GiIZGJev3EwBnbsE) | [True Colors \(Spotify Singles\)](https://open.spotify.com/album/2XqYU9p7ACtpHfsOfW0I6q) | 3:20 | 2023-06-24 | 2023-07-29 |
 | [Truth or Dare](https://open.spotify.com/track/1whAXVGN8AdfrnoXNIXfJf) | [Tyla](https://open.spotify.com/artist/3SozjO3Lat463tQICI9LcE) | [TYLA](https://open.spotify.com/album/6cWVXZCgpDJhvFOqB6o0DP) | 3:10 | 2024-01-12 | 2024-03-16 |
 | [Try Hard](https://open.spotify.com/track/1Y0WL6KqYm78Fn8eIlStyR) | [Idontknowjeffery](https://open.spotify.com/artist/7Fx7ZCiOsh5eVpFuK25VD6), [Denaro Love](https://open.spotify.com/artist/3UQ4t7zbgnxHGuNuuVlewc) | [Try Hard](https://open.spotify.com/album/0HEoy02ph3KqkAg5OW5iIH) | 2:28 | 2022-05-27 | 2022-09-17 |

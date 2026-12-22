@@ -4,7 +4,7 @@
 
 > The NEW radio! Huge playlist to brighten long days, from all genres\. Shuffle it! New music added daily :\) www.aradio.stream
 
-3,084 songs - 7 day 3 hr 21 min
+3,086 songs - 7 day 3 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1240,6 +1240,7 @@
 | [Hunger](https://open.spotify.com/track/30gH1hVNtbDul3wXf18kbF) | [BURN ME NOT](https://open.spotify.com/artist/1e0ks3Ln9ScnYnoi7z0yYG) | [Hunger](https://open.spotify.com/album/5cex6lep7HqWqvMYoo8I8O) | 4:00 | 2026-11-18 | 2026-12-19 |
 | [Hunger of Hadar](https://open.spotify.com/track/7udj4TuaQohHpmu6hmtVuw) | [Crush](https://open.spotify.com/artist/5yvFvBNNtlQLLiV6QZOreL) | [Hunger of Hadar](https://open.spotify.com/album/1Mw1I3H1UWrSD2N7eL9tBV) | 4:40 | 2026-02-16 | 2026-03-07 |
 | [Hungry For The Prize \- Edit](https://open.spotify.com/track/1CH36VOisDb0vdW3Q8XBxI) | [KEELEY](https://open.spotify.com/artist/5H98N76pS5eRu8bWuh2ric) | [Hungry For The Prize \(Edit\)](https://open.spotify.com/album/5C7g4RQ8nKPHu3tFZBB86G) | 4:08 | 2026-01-24 | 2026-02-12 |
+| [HUSK](https://open.spotify.com/track/4F0FakqBivEut4nU3nNjvx) | [Dolos The Demon](https://open.spotify.com/artist/1KMGezWpK7t9zqC96C6fuC) | [HUSK](https://open.spotify.com/album/6ouoogCL2cjovEUxkYcnaf) | 3:05 | 2026-12-21 |  |
 | [Hyefty](https://open.spotify.com/track/4AXce6ZSQp0PHCJEltvLYw) | [Atomsmasher](https://open.spotify.com/artist/44bw8TH1kwutvPxZar4bzv) | [Hyefty](https://open.spotify.com/album/2RUriRLMbjbrQHPMOvExC1) | 2:51 | 2026-10-30 | 2026-11-30 |
 | [Hypnosis](https://open.spotify.com/track/1efcDwYnZJ4GI6ez9Rpvf3) | [Feedback Freud](https://open.spotify.com/artist/0MVz1QGdVFsdxJhGpRwWJp) | [Hypnosis](https://open.spotify.com/album/5b55saEOgc7AoeNMvxQZks) | 4:08 | 2026-03-16 | 2026-04-17 |
 | [I am alone again](https://open.spotify.com/track/1QXmCsed9NThwEo4LfO4ap) | [VaterSon](https://open.spotify.com/artist/3NqBT0IASKLOBA3yjWh7kl) | [I am alone again](https://open.spotify.com/album/41gZMc73PNDxdohhyP2uNn) | 2:59 | 2026-03-08 | 2026-07-18 |
@@ -1492,7 +1493,7 @@
 | [Leave It Alone](https://open.spotify.com/track/27OKnwNAIECE9qXdRNYrUf) | [The Blacktop Rollers](https://open.spotify.com/artist/4jPLQSN3XtV4R8d0jRMJXq) | [Leave It Alone](https://open.spotify.com/album/0dpwzAxuIWjYWL329Z47Rl) | 3:49 | 2025-12-29 | 2026-01-22 |
 | [Leaving For The Summer](https://open.spotify.com/track/2si1Z5vk1qKPBOddYakSYX) | [White Star Line](https://open.spotify.com/artist/3qDMmbHoQIpMvNuOzyazsh) | [Leaving For The Summer](https://open.spotify.com/album/1OL4HB5Fkd0U78TehJXbZA) | 3:52 | 2025-11-16 | 2025-12-10 |
 | [Leaving My Kingdom](https://open.spotify.com/track/1tABf8T4sQVgPZBmmNZ2j9) | [Just Saying JS](https://open.spotify.com/artist/5I6nDpkFdIfv0JQwiR29XL) | [Leaving My Kingdom](https://open.spotify.com/album/3RbxgquClEta1jkWqeZGOW) | 3:34 | 2026-04-29 | 2026-05-22 |
-| [Left for Dead](https://open.spotify.com/track/18gnxjdFpBFYZv4CuIL2Rm) | [The Del\-Chronics](https://open.spotify.com/artist/0bjnKHikkRyAAgvazRDbiX) | [Left for Dead](https://open.spotify.com/album/0pFfKDauzmo1E8oWs2VjxZ) | 2:48 | 2026-11-21 |  |
+| [Left for Dead](https://open.spotify.com/track/18gnxjdFpBFYZv4CuIL2Rm) | [The Del\-Chronics](https://open.spotify.com/artist/0bjnKHikkRyAAgvazRDbiX) | [Left for Dead](https://open.spotify.com/album/0pFfKDauzmo1E8oWs2VjxZ) | 2:48 | 2026-11-21 | 2026-12-22 |
 | [LEGACY](https://open.spotify.com/track/1f1FyrCDwtLWOwrsouJrS7) | [Ashe B](https://open.spotify.com/artist/3HgtNDjt6RduA1udWp3sbQ) | [LEGACY](https://open.spotify.com/album/6QVGvi9ltKtk9qMNyhCmoV) | 3:15 | 2025-12-03 | 2025-12-24 |
 | [Lemonade](https://open.spotify.com/track/4zK6PQO09IMl3ARqdoWVhK) | [37L](https://open.spotify.com/artist/5MR7bZeoNaArfoAjmCkqzW) | [We Need To Talk](https://open.spotify.com/album/6QDJu1VD2aquhiL57kSX4P) | 4:58 | 2026-03-20 | 2026-04-17 |
 | [LEONAS.mp3](https://open.spotify.com/track/0TUzvQqUa1CZ9TS0M6N8f5) | [Kibbutz Paradiso](https://open.spotify.com/artist/21vbXHIW0qY3qchdDPmAmB) | [LEONAS.mp3](https://open.spotify.com/album/6BMxEkMvvYThnzh9hq1ORc) | 4:03 | 2026-01-24 | 2026-02-12 |
@@ -1978,6 +1979,7 @@
 | [Pathway To Pleasure](https://open.spotify.com/track/12y8NUUeROeSdeiCJo0jO2) | [Portrait Generation](https://open.spotify.com/artist/5CFXzbHRbVvzJdVYFWbIkO) | [Side Effects](https://open.spotify.com/album/0PYPQIoliDiwaudhnR101y) | 3:42 | 2026-11-12 | 2026-12-13 |
 | [Patience](https://open.spotify.com/track/4YFCb4CTjfRJ7oLZ9KYL5w) | [ACORAH](https://open.spotify.com/artist/09fJQHzzsp8Q3RrGyB86zs) | [Patience](https://open.spotify.com/album/0k3NxZeSwzilNQRiYjcpTI) | 2:22 | 2026-04-20 | 2026-05-22 |
 | [Paul Atreides](https://open.spotify.com/track/3LaTvGNrUWF2mGodcJLORt) | [Sun Spoiler](https://open.spotify.com/artist/6pW8KV09KcQOrT2CigJCCU) | [Paul Atreides](https://open.spotify.com/album/7amhtBo6zbALjAJwBELx7s) | 1:23 | 2026-12-18 |  |
+| [Paul Ska](https://open.spotify.com/track/0lLuER4BRbvnTvhtOzrVkS) | [Rusty Jaz Motorfunk](https://open.spotify.com/artist/1c5blDTt2OKHT2JR8ZT9hj) | [Paul Ska](https://open.spotify.com/album/5crZX8UW7seSu7t7OjnzsC) | 3:33 | 2026-12-21 |  |
 | [Paura di sentire](https://open.spotify.com/track/4v4cLoMwC1GTWUh8u01c7v) | [Laceffi](https://open.spotify.com/artist/4tCskG5yteqi7OmjXC6N26) | [Paura di sentire](https://open.spotify.com/album/6o14CLj7nrqaFrBEsN1alf) | 3:44 | 2026-10-16 | 2026-11-16 |
 | [Pawned Melody](https://open.spotify.com/track/2ds7E6cBtrgMk08bMYYWnb) | [Will Percs](https://open.spotify.com/artist/2epSjcquBzfuHGTfDVtv2J) | [Fund my beach style.](https://open.spotify.com/album/3M3CkdB03Z9R5S1zxmVyCW) | 2:16 | 2025-10-31 | 2025-12-10 |
 | [Pax Humana](https://open.spotify.com/track/2iHUrVOFcdmWHWQPsmZBP2) | [CDNQB](https://open.spotify.com/artist/4mxs1oQOptOg4nYDR2jBCs) | [pax humana](https://open.spotify.com/album/40O2KEfwrwod1JhxxYbeyC) | 3:05 | 2026-08-06 |  |

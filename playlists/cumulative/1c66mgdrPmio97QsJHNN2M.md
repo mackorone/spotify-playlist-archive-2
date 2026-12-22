@@ -4,7 +4,7 @@
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-3,498 songs - 7 day 15 hr 44 min
+3,503 songs - 7 day 15 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -83,6 +83,7 @@
 | [aether](https://open.spotify.com/track/6NT61rT6sPQUElSxlU9sN2) | [dee](https://open.spotify.com/artist/3OMiHcMmeIg0IPkiAPMuKL) | [found](https://open.spotify.com/album/3gWbx9o6GRm4sm10vnsNgc) | 3:04 | 2026-12-11 |  |
 | [After Hour \(Still Lit\)](https://open.spotify.com/track/2386wldclBm6n61BXlrU4K) | [Loudpack Palmz](https://open.spotify.com/artist/2BOWZqAzl5nR2jM3Dtvnpc) | [After Hour \(Still Lit\)](https://open.spotify.com/album/6t5dvDF5Qx9l28t2UQsIcd) | 1:58 | 2026-10-04 | 2026-11-08 |
 | [After Midnight](https://open.spotify.com/track/0YmKGqy2SZZS6SNIVdUvTK) | [Chris Ceee](https://open.spotify.com/artist/3xvbsexUenyFLSigMZ42fq) | [After Midnight](https://open.spotify.com/album/03qwOgeCy28NyQQaN4jSkV) | 3:07 | 2026-02-06 | 2026-03-10 |
+| [AFTER PARTY](https://open.spotify.com/track/0E6FYVRNmqio88kMYnMRvs) | [Leonnard Lowiz](https://open.spotify.com/artist/7sGqkc5ZU9FvWNJiNfjd6x) | [SOFT ADDICTION](https://open.spotify.com/album/3jmzJJzbFAEURK72kJRUHv) | 2:59 | 2026-12-21 |  |
 | [After The Drop](https://open.spotify.com/track/5wkDbLLyUUDhX5JNM2a5rd) | [Veyra Nova](https://open.spotify.com/artist/2fcGVMYQeo7Ubl2c9Agl9O) | [EDM 2026](https://open.spotify.com/album/5sOs1eZgNvXFugGlYnMRYw) | 3:29 | 2026-12-17 |  |
 | [After The Fire](https://open.spotify.com/track/5rs0bqfMQKxJbizYiDHeRh) | [luizday](https://open.spotify.com/artist/1Pp6JUjIdcuyy49ZMUGJh5) | [After The Fire](https://open.spotify.com/album/1Pr3PW22wuuDXFY30vx5h4) | 2:59 | 2026-06-17 | 2026-07-19 |
 | [After the Fire](https://open.spotify.com/track/7nEH0mWFUp6JanvTPml3VY) | [Reminiscence](https://open.spotify.com/artist/2Mcl7mXh5xTr0cD3vmI0l0) | [After the Fire](https://open.spotify.com/album/3mJpKuRA7ifJ1tfRwEVdn9) | 2:35 | 2026-03-28 | 2026-04-30 |
@@ -1363,6 +1364,7 @@
 | [I Close my eyes](https://open.spotify.com/track/0saMh0OdVr2tZ5bTREG2Jh) | [Poriante](https://open.spotify.com/artist/7LfX6bPj6SkRoVuCcRFdbG) | [I Close my eyes](https://open.spotify.com/album/0LSHa4rHA3brHClNVR7lmX) | 3:15 | 2025-11-10 | 2025-12-11 |
 | [i could be](https://open.spotify.com/track/08zHZVyQukEyCmR0t1izmv) | [Kiana Makay](https://open.spotify.com/artist/0LV72MsR60o4GcE9B3Kk2v) | [i could be](https://open.spotify.com/album/2YaClPKWVpmoKB4kCjgrIJ) | 3:29 | 2026-08-25 | 2026-09-26 |
 | [I Decide](https://open.spotify.com/track/743dIJEYnaA7A4qLgdmdNt) | [Mila Rose](https://open.spotify.com/artist/3pMpKhDqqnNx6UCbAOwOhp) | [I Decide](https://open.spotify.com/album/1txIRDkTgVcxr1pSJFVQvu) | 3:10 | 2025-12-10 | 2026-01-15 |
+| [I DON'T CARE](https://open.spotify.com/track/2No1aJqdzeRg1yE3iPXroN) | [ILEKTRA](https://open.spotify.com/artist/1KSXF3RslyOfUJzkaxb6o1) | [I DON'T CARE](https://open.spotify.com/album/11Tba578BN6i1dWLaWYdaC) | 3:19 | 2026-12-21 |  |
 | [I Don't Care](https://open.spotify.com/track/0Z8QGT9qviYx2Q0AUqzkEL) | [Tifa BTK](https://open.spotify.com/artist/6ydx0uLrdd2cOpmUisre7j) | [I Don't Care](https://open.spotify.com/album/4JG1nUpg4RJ5eY3Gr854Gv) | 2:48 | 2026-04-10 | 2026-05-12 |
 | [I Don't Give a \*\*\*](https://open.spotify.com/track/01z8G09UJDYhio8R8O9XEj) | [MrRay](https://open.spotify.com/artist/47KcCSlSzrN7OI7VxA3Wit) | [I Don't Give a \*\*\*](https://open.spotify.com/album/6IDixiFGLEOnWPUkrJZ2Sj) | 4:05 | 2026-05-21 | 2026-06-23 |
 | [I Don't Give It to Anyone](https://open.spotify.com/track/1E6fgzKi8kDYaopHM5xCuo) | [Belarussische Nemesis](https://open.spotify.com/artist/5nxRg1RR7NWteTLSIHzQQR) | [You Came for the Jam](https://open.spotify.com/album/4nw2ZRqxfoQKEgUOfBDipA) | 3:20 | 2026-11-08 | 2026-12-13 |
@@ -2607,6 +2609,7 @@
 | [Shore](https://open.spotify.com/track/7APVFRanbYN3p12ykiERSs) | [Purple Microdot](https://open.spotify.com/artist/7a8uvG9bm2pkf2BeVpJiB4), [Enlia](https://open.spotify.com/artist/4pGE3dPAL7rlSvoBgTw91S) | [Shore](https://open.spotify.com/album/4xqU6Iymdrx74JdjCoPfPg) | 3:02 | 2026-11-01 | 2026-12-04 |
 | [SHOTGUN](https://open.spotify.com/track/01vs4VpLPLEDjc8Ww12wGC) | [zekiizo](https://open.spotify.com/artist/7003qGlAcoxjUJVbCiv77b) | [SHOTGUN](https://open.spotify.com/album/2sxFd3ySHkfN3RcNUwFmCY) | 2:38 | 2026-06-17 | 2026-07-19 |
 | [Should I have said hello](https://open.spotify.com/track/76S02LgBBCBwEiY8lH2AZT) | [NYROS RAY](https://open.spotify.com/artist/04yVrTH59bbO6VJXQvpdZv) | [Should I have said hello](https://open.spotify.com/album/33LXVslfjxyguGWpsuj71f) | 2:48 | 2026-04-20 | 2026-05-22 |
+| [show me u bleed \(obsessed\)](https://open.spotify.com/track/0TKjahi6v0XRfMFBYpHbtW) | [Michael Averona](https://open.spotify.com/artist/59qUGriNaY8GgOXwa8u43M) | [show me u bleed \(obsessed\)](https://open.spotify.com/album/3rnvi0wLngUnF0yexwp1xJ) | 1:56 | 2026-12-21 |  |
 | [Show Us The Proof](https://open.spotify.com/track/19qSIphQwrsPx6gQPj0fjC) | [Alex Hutchinson](https://open.spotify.com/artist/0qzOSbk3s9TNXYp3ZsKI5c) | [Persistent Existence](https://open.spotify.com/album/6sdncwEaWhuyXZMPZAkh8C) | 3:09 | 2026-07-19 | 2026-08-25 |
 | [Show You What I Mean](https://open.spotify.com/track/0truxB74xekwROU3dakNcw) | [Reincke](https://open.spotify.com/artist/5cNBDKS4FOXalmodtfyTZa) | [Show You What I Mean](https://open.spotify.com/album/2u23Vq8ijGAJJUUAstQqgU) | 2:22 | 2026-04-11 | 2026-05-14 |
 | [Shy](https://open.spotify.com/track/5xnBpt6vhqcPaQgFPG2kbo) | [Jennifer Foster](https://open.spotify.com/artist/23CbYFymkUfLkR5AqGS3yV) | [Shy](https://open.spotify.com/album/7hwYe2lLKCab3UlWyVryXj) | 3:23 | 2026-02-28 | 2026-04-01 |
@@ -2884,6 +2887,7 @@
 | [Tell me one lie](https://open.spotify.com/track/0ORTLQuCws4mH2mCOKBjF6) | [7Tempest](https://open.spotify.com/artist/7hJ4fd8QJZz4WmqK1SyeiP) | [Tell me one lie](https://open.spotify.com/album/6av29vVO3OwQUtmxy0ipeh) | 1:15 | 2026-04-16 | 2026-05-18 |
 | [Tell Me Why](https://open.spotify.com/track/14xVr1mTSAwFY22RgIEzkb) | [Brandon Bing](https://open.spotify.com/artist/3iZ4FWTAjIRDhQI9El9dlR) | [Tell Me Why](https://open.spotify.com/album/02QFtQGt2W4dzCWCaIvQJ7) | 3:21 | 2026-04-17 | 2026-10-04 |
 | [Temporary Cities \- Acoustic Room Session](https://open.spotify.com/track/3Ttzuxvi6O82n3ZfJFc3MO) | [Low Tide Atlas](https://open.spotify.com/artist/0hFNBhlmkKX8QrJgQFcXdC) | [Temporary Cities Remixes](https://open.spotify.com/album/3sEA2MEowIThWeWz3K59Ck) | 3:01 | 2025-12-01 | 2026-01-04 |
+| [Temporary Heaven](https://open.spotify.com/track/2n8Rd83xngUnooMLQzTmER) | [Jake Romano](https://open.spotify.com/artist/16IQneQcTx4paIHSwFIUbV) | [Temporary Heaven](https://open.spotify.com/album/0TwHSR3IbLlPyPd59L0yhg) | 3:33 | 2026-12-21 |  |
 | [Temptation](https://open.spotify.com/track/2o99YF6Ug1peDgmYPRlr3P) | [Me & Melancholy](https://open.spotify.com/artist/6ZZZwGgM356RFi7YH7uSOs) | [Under Cover, Pt\. 3](https://open.spotify.com/album/4RhlmbXjpiqYw8bFwIJGTG) | 4:14 | 2026-11-06 | 2026-12-08 |
 | [Temptation](https://open.spotify.com/track/0LmgaXgy7hmxX5Vm3tBvKJ) | [TayyM](https://open.spotify.com/artist/3OugmZPVuJoizDaLPgDorn) | [Simple Survival](https://open.spotify.com/album/6h1FdhL8IudsPeZZdP2SUQ) | 3:46 | 2025-11-14 | 2025-12-15 |
 | [Ten Years Later](https://open.spotify.com/track/14JWcVFEn5m7HlDPQP78d5) | [Lexand](https://open.spotify.com/artist/55PCKX3UrrK7LIgR1eOYB7) | [Ten Years Later](https://open.spotify.com/album/5OOKfUwlsTDh6AnYSMx5i2) | 2:34 | 2026-02-03 | 2026-03-06 |
@@ -3231,6 +3235,7 @@
 | [WAITING](https://open.spotify.com/track/5ye9ksJ0I3fjOv5oRskAYz) | [BRADLEY](https://open.spotify.com/artist/7FTHkjnUKEfp1zZi5WN1rX) | [WAITING](https://open.spotify.com/album/6QyF6hrVnWByHSaXDRT7Ll) | 2:20 | 2025-12-13 | 2026-01-15 |
 | [Waiting for June](https://open.spotify.com/track/5nT7ddPojfIRkO0f42MfZD) | [Harry Lines](https://open.spotify.com/artist/5KyxjRNY9KXOm0MkoPMmue) | [Waiting for June](https://open.spotify.com/album/42jUGAeQWAqDnMG7fNrND7) | 3:43 | 2026-03-06 | 2026-04-07 |
 | [Waiting in The Snow](https://open.spotify.com/track/6p0ffFaaHVyAKt5Yerstmh) | [Puri](https://open.spotify.com/artist/66Fil4hOah2YFjf7HRBRGz) | [Waiting in The Snow](https://open.spotify.com/album/20pzxvjk4civknERvH3xl8) | 2:35 | 2026-12-07 |  |
+| [Wake Me To Dance](https://open.spotify.com/track/4KTMko2Udm6Whezdnz4xyh) | [Marvin J Hits](https://open.spotify.com/artist/140WNa7Z9clG6MSCAXsmME) | [Wake Me To Dance](https://open.spotify.com/album/5F2Bd0eEPIdB7JDm41TyQa) | 2:27 | 2026-12-21 |  |
 | [Walk Alone](https://open.spotify.com/track/4rLezRjfenAa8H53fCs3px) | [Miss\. Savage](https://open.spotify.com/artist/31eTZ6PCjBag8AzpowMq0H), [SECRET](https://open.spotify.com/artist/1VtwZaDVhc2NcowcojfeKs) | [Walk Alone](https://open.spotify.com/album/76aqX68USWYflryQRIGt4F) | 3:28 | 2026-03-19 | 2026-04-20 |
 | [Walking](https://open.spotify.com/track/7zxmi2jmTMKXBlyxyv9sqN) | [TORSEN](https://open.spotify.com/artist/6Te1X0fBMJ1ioYzpgcgytk) | [Walking](https://open.spotify.com/album/1hjrJGrt5ND4SUlXcThwlR) | 2:41 | 2025-12-08 | 2026-01-15 |
 | [Walking a Wire](https://open.spotify.com/track/0DNXuf1n2DDVipLfvZ9oXN) | [Of Titans and Men](https://open.spotify.com/artist/7eCtNRHtwr5dZclVL5czVu) | [Walking a Wire](https://open.spotify.com/album/1YoCAYE9hnp8hY1gZhAbm5) | 3:26 | 2026-05-29 | 2026-07-01 |

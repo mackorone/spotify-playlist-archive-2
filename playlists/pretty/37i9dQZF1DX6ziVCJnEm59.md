@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ziVCJnEm59.md) - [plain]
 
 > Curl up in your favorite spot with some sweet, mellow tunes...
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,986,196 likes - 150 songs - 8 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,985,905 likes - 150 songs - 8 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ziVCJnEm59.md) - [plain]
 | 149 | [Ballad Of A Young Troubadour](https://open.spotify.com/track/0nZm9HH33QdfU5X7JZrXNi) | [Julian Taylor](https://open.spotify.com/artist/35k2toFgs8gru6GMPChzo6) | [Ballad Of A Young Troubadour](https://open.spotify.com/album/4mInZ5YQh5oKrrqlG4X21E) | 5:36 |
 | 150 | [Bluebird](https://open.spotify.com/track/1dQP1xt8HIAUnrawUfJqKB) | [Jamestown Revival](https://open.spotify.com/artist/4w1ZBtHF0HxrGqQdB7i1it) | [A Field Guide to Loneliness](https://open.spotify.com/album/3tYVipKiW1SAN6Kokx8Cdd) | 3:05 |
 
-Snapshot ID: `AAAAAIwnx4HafWC9wevf0lUJDJUH2gn7`
+Snapshot ID: `AAAAAGW0slvWubx2q44ZKfi5ODx4ORfH`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3sUqRygj0gf.md) - [plain]
 
 > Warm acoustic covers of your favourite Christmas songs to get cozy, shop, wrap, cook or study to🎄🎁
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,649 likes - 49 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,685 likes - 49 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,19 +23,19 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3sUqRygj0gf.md) - [plain]
 | 13 | [A Marshmallow World](https://open.spotify.com/track/6pB2kCDyRizqjFAtw4B8Bp) | [Clementine Duo](https://open.spotify.com/artist/4s6YWKUwngB7oxE6CPWsW2) | [Christmas Vol\. 3](https://open.spotify.com/album/2hdVR9dhg6UmbY5Dk6qzGT) | 2:25 |
 | 14 | [Merry Christmas Everyone \(Snow Is Falling\) \- Acoustic Cover](https://open.spotify.com/track/26YCOq8RYz8Qsx75rWa3kZ) | [Emily Hall](https://open.spotify.com/artist/4RbjejrQkdyJK5XUyvnSDU) | [Acoustic Christmas 2020 \- Xmas Chill Acustic](https://open.spotify.com/album/54KyGOuJWHAWGKUHQHJLUJ) | 2:14 |
 | 15 | [have yourself a merry little christmas](https://open.spotify.com/track/6Ivm9TotXcJtAsSbTTU2RZ) | [Gracie Schram](https://open.spotify.com/artist/3TOUW1MYPgYX13UXBm552d) | [have yourself a merry little christmas](https://open.spotify.com/album/4sdZfDb229xiMDU4oLlqTl) | 3:54 |
-| 16 | [Do They Know It's Christmas](https://open.spotify.com/track/0Mlv2PQsXoSGzBVb06UYM3) | [The Local Bros.](https://open.spotify.com/artist/2eArGWvPUKX6H63vH4w0bZ) | [Do They Know It's Christmas](https://open.spotify.com/album/2QRW3nUC5J3Fd3aaZ4KkpZ) | 2:54 |
-| 17 | [My Grown\-Up Christmas List \- Acoustic](https://open.spotify.com/track/7ssaj3OghFAI8gMvTRbdak) | [Dan Berk](https://open.spotify.com/artist/2kfmnXYxa9yh0RkUBPjSwZ) | [My Grown\-Up Christmas List \(Acoustic\)](https://open.spotify.com/album/7DZUNrDWRLi5FF9Vf2qD7V) | 3:30 |
-| 18 | [It's the Holiday Season](https://open.spotify.com/track/1bgd7mWTXuT2DRWvU9QfXO) | [Kelsey Hodge](https://open.spotify.com/artist/2zUiqmTRqR78NYrM2QuNLE) | [It's the Holiday Season](https://open.spotify.com/album/0nsxpYaQkE4WuR5BIN4dZC) | 2:46 |
-| 19 | [A Child Is Born](https://open.spotify.com/track/3uQ9spsKSa7yNW1tLRGQ4Q) | [Midtown Players](https://open.spotify.com/artist/1GRABQUFydUxNHGumW35mO) | [A Child Is Born](https://open.spotify.com/album/6y4XRViVif4hk4ZYzN75fB) | 2:46 |
-| 20 | [Where Are You Christmas](https://open.spotify.com/track/4Scdu8OfiVukJrULMZkuzZ) | [Cinema Sessions](https://open.spotify.com/artist/7lhCySmCIsq2J7JeNm7RWO) | [Mistletoe](https://open.spotify.com/album/0xEZWNEhKaDHa9zE5L6FGw) | 2:56 |
-| 21 | [Maybe This Christmas](https://open.spotify.com/track/2IVAb8cpiiv4CSSdfyWITW) | [Nightjewels](https://open.spotify.com/artist/6KVQ8BAUSzjs1hobrOPsbf) | [Maybe This Christmas](https://open.spotify.com/album/1HbufX8DCL5dNm7aZ2B1fl) | 2:03 |
-| 22 | [It's Christmas Once Again](https://open.spotify.com/track/3i3tBI9VHoQTU7SpTCvIKa) | [Los Types](https://open.spotify.com/artist/1LhKDFwRnbRBPCc3BfA68N) | [It's Christmas Once Again](https://open.spotify.com/album/3sBWTdjo4daMRXYjFGll31) | 3:00 |
-| 23 | [the holly & the ivy / auld lang syne](https://open.spotify.com/track/4HhjADXiJjP3514TU1jJ5r) | [Gracie Schram](https://open.spotify.com/artist/3TOUW1MYPgYX13UXBm552d) | [the holly & the ivy / auld lang syne](https://open.spotify.com/album/3BIX6o5wrs2QaslFp8mMJv) | 2:54 |
-| 24 | [Silver Bells](https://open.spotify.com/track/1DGVKHvSovt0RxmUbM3FTL) | [Lúc](https://open.spotify.com/artist/0C7P4ox94jj7mYQnjwO7nX) | [Silver Bells](https://open.spotify.com/album/78N8S8sfJLT4kMDkzftwTi) | 3:12 |
-| 25 | [Blue Christmas](https://open.spotify.com/track/4LoYVomBj9x4eO3vPuq5wZ) | [Iris Faye](https://open.spotify.com/artist/37Q5rp3LYMmuM5JOTjFcL4) | [Blue Christmas](https://open.spotify.com/album/5Ex45Qpq67TW07vw1fCN2b) | 2:31 |
-| 26 | [It's Not Christmas 'Til You Come Home \- Recorded At Spotify Studios NYC](https://open.spotify.com/track/0aijIRae74jztKui03amME) | [Norah Jones](https://open.spotify.com/artist/2Kx7MNY7cI1ENniW7vT30N) | [Spotify Singles \- Holiday](https://open.spotify.com/album/1fvTKUXus2Arl9o7lQDZEU) | 3:12 |
-| 27 | [white christmas](https://open.spotify.com/track/26ivtKYwzmHuUAsQvDx7hh) | [Gracie Schram](https://open.spotify.com/artist/3TOUW1MYPgYX13UXBm552d) | [white christmas](https://open.spotify.com/album/1Xw5gJEsHUa1uEVirBA09O) | 2:14 |
-| 28 | [O Christmas Tree \- Acoustic](https://open.spotify.com/track/1KS9XTm3LUIBPHWMfwUdp5) | [Hannah's Yard](https://open.spotify.com/artist/08qkAEn1wetskAwcPrcOPf) | [O Christmas Tree \(Acoustic\)](https://open.spotify.com/album/6RoLTReIYJe8IS45SfCkt5) | 3:01 |
+| 16 | [My Grown\-Up Christmas List \- Acoustic](https://open.spotify.com/track/7ssaj3OghFAI8gMvTRbdak) | [Dan Berk](https://open.spotify.com/artist/2kfmnXYxa9yh0RkUBPjSwZ) | [My Grown\-Up Christmas List \(Acoustic\)](https://open.spotify.com/album/7DZUNrDWRLi5FF9Vf2qD7V) | 3:30 |
+| 17 | [It's the Holiday Season](https://open.spotify.com/track/1bgd7mWTXuT2DRWvU9QfXO) | [Kelsey Hodge](https://open.spotify.com/artist/2zUiqmTRqR78NYrM2QuNLE) | [It's the Holiday Season](https://open.spotify.com/album/0nsxpYaQkE4WuR5BIN4dZC) | 2:46 |
+| 18 | [Where Are You Christmas](https://open.spotify.com/track/4Scdu8OfiVukJrULMZkuzZ) | [Cinema Sessions](https://open.spotify.com/artist/7lhCySmCIsq2J7JeNm7RWO) | [Mistletoe](https://open.spotify.com/album/0xEZWNEhKaDHa9zE5L6FGw) | 2:56 |
+| 19 | [Maybe This Christmas](https://open.spotify.com/track/2IVAb8cpiiv4CSSdfyWITW) | [Nightjewels](https://open.spotify.com/artist/6KVQ8BAUSzjs1hobrOPsbf) | [Maybe This Christmas](https://open.spotify.com/album/1HbufX8DCL5dNm7aZ2B1fl) | 2:03 |
+| 20 | [It's Christmas Once Again](https://open.spotify.com/track/3i3tBI9VHoQTU7SpTCvIKa) | [Los Types](https://open.spotify.com/artist/1LhKDFwRnbRBPCc3BfA68N) | [It's Christmas Once Again](https://open.spotify.com/album/3sBWTdjo4daMRXYjFGll31) | 3:00 |
+| 21 | [the holly & the ivy / auld lang syne](https://open.spotify.com/track/4HhjADXiJjP3514TU1jJ5r) | [Gracie Schram](https://open.spotify.com/artist/3TOUW1MYPgYX13UXBm552d) | [the holly & the ivy / auld lang syne](https://open.spotify.com/album/3BIX6o5wrs2QaslFp8mMJv) | 2:54 |
+| 22 | [Silver Bells](https://open.spotify.com/track/1DGVKHvSovt0RxmUbM3FTL) | [Lúc](https://open.spotify.com/artist/0C7P4ox94jj7mYQnjwO7nX) | [Silver Bells](https://open.spotify.com/album/78N8S8sfJLT4kMDkzftwTi) | 3:12 |
+| 23 | [Blue Christmas](https://open.spotify.com/track/4LoYVomBj9x4eO3vPuq5wZ) | [Iris Faye](https://open.spotify.com/artist/37Q5rp3LYMmuM5JOTjFcL4) | [Blue Christmas](https://open.spotify.com/album/5Ex45Qpq67TW07vw1fCN2b) | 2:31 |
+| 24 | [Do They Know It's Christmas](https://open.spotify.com/track/0Mlv2PQsXoSGzBVb06UYM3) | [The Local Bros.](https://open.spotify.com/artist/2eArGWvPUKX6H63vH4w0bZ) | [Do They Know It's Christmas](https://open.spotify.com/album/2QRW3nUC5J3Fd3aaZ4KkpZ) | 2:54 |
+| 25 | [It's Not Christmas 'Til You Come Home \- Recorded At Spotify Studios NYC](https://open.spotify.com/track/0aijIRae74jztKui03amME) | [Norah Jones](https://open.spotify.com/artist/2Kx7MNY7cI1ENniW7vT30N) | [Spotify Singles \- Holiday](https://open.spotify.com/album/1fvTKUXus2Arl9o7lQDZEU) | 3:12 |
+| 26 | [white christmas](https://open.spotify.com/track/26ivtKYwzmHuUAsQvDx7hh) | [Gracie Schram](https://open.spotify.com/artist/3TOUW1MYPgYX13UXBm552d) | [white christmas](https://open.spotify.com/album/1Xw5gJEsHUa1uEVirBA09O) | 2:14 |
+| 27 | [O Christmas Tree \- Acoustic](https://open.spotify.com/track/1KS9XTm3LUIBPHWMfwUdp5) | [Hannah's Yard](https://open.spotify.com/artist/08qkAEn1wetskAwcPrcOPf) | [O Christmas Tree \(Acoustic\)](https://open.spotify.com/album/6RoLTReIYJe8IS45SfCkt5) | 3:01 |
+| 28 | [A Child Is Born](https://open.spotify.com/track/3uQ9spsKSa7yNW1tLRGQ4Q) | [Midtown Players](https://open.spotify.com/artist/1GRABQUFydUxNHGumW35mO) | [A Child Is Born](https://open.spotify.com/album/6y4XRViVif4hk4ZYzN75fB) | 2:46 |
 | 29 | [Last Christmas](https://open.spotify.com/track/6bTev95WovVYs0JbQ8I6Vi) | [Clementine Duo](https://open.spotify.com/artist/4s6YWKUwngB7oxE6CPWsW2) | [Christmas Vol.2](https://open.spotify.com/album/70IoCLSMLnzQ5gaeABJ1qB) | 3:21 |
 | 30 | [Frosty](https://open.spotify.com/track/3zQ1sEr7c5fo16jROROwuP) | [Bebe Stockwell](https://open.spotify.com/artist/2KPSR6XA83w8XYrwWekhA9) | [Frosty](https://open.spotify.com/album/5D4U9V0OiEJdhjBsywmCiI) | 3:16 |
 | 31 | [Christmas Always Finds Me \- Acoustic](https://open.spotify.com/track/2Sod5LQvNcsXc1zjSnlOAT) | [Mateo Oxley](https://open.spotify.com/artist/1BJ81QRILzVFcTt8fmqN9r) | [Christmas Always Finds Me \(Acoustic\)](https://open.spotify.com/album/5ue2joXJpbxq5V1tvzqTpJ) | 3:04 |
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3sUqRygj0gf.md) - [plain]
 | 48 | [God Rest Ye Merry Gentlemen](https://open.spotify.com/track/6k4ay4fFySwUAIbfHnT4FK) | [Mark Jacobsen](https://open.spotify.com/artist/5KxXsQXx6s5DeW4oUaiqBR) | [God Rest Ye Merry Gentlemen](https://open.spotify.com/album/1nfSsAZndSGQM4pMXV5qEV) | 2:55 |
 | 49 | [Twelve Days Of Christmas](https://open.spotify.com/track/67BkXkBDWcPVWVNkBGiFvA) | [The Rose Thorns](https://open.spotify.com/artist/74vreNdorDoDuid4Jgmy7p) | [Twelve Days Of Christmas](https://open.spotify.com/album/2Y40iENowik3TeGiUpXQSI) | 3:28 |
 
-Snapshot ID: `AAAAAKCzXW4a16p1dgmc+UNFlXfdM+be`
+Snapshot ID: `AAAAAILevEMT8O9aDuy/4AHGRSCB3HXL`

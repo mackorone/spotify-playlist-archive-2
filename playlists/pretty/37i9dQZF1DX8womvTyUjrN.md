@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8womvTyUjrN.md) - [plain]
 
 > The new wave of Latin pop 🌊 Cover: GALE
 
-[Spotify](https://open.spotify.com/user/spotify) - 293,060 likes - 50 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 293,025 likes - 50 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8womvTyUjrN.md) - [plain]
 | 49 | [uno+1](https://open.spotify.com/track/2e7mniXzvypKTn9e0jaeVs) | [Alleh](https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p) | [uno+1](https://open.spotify.com/album/32MsSrsPuTTYwJz5fZcu6e) | 2:50 |
 | 50 | [TA TE TI](https://open.spotify.com/track/4QHSNccFDmGBseFy2mFeDw) | [Ramma](https://open.spotify.com/artist/7b0pdDyPV9f9hyDXAhk4Sg) | [TA TE TI](https://open.spotify.com/album/4TFCAMAtiNAFdynRGvl9v8) | 2:24 |
 
-Snapshot ID: `AAAAAMz9JCulM+7htvpzNQdSjB90ZcF8`
+Snapshot ID: `AAAAACIGHpQi70efA82dL0RtwVYus2fV`

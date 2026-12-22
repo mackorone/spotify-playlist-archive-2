@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7WzJOLQGqZp.md) - [plain]
 
 > The best music videos in Black music\. Cover: Shenseea and Skillibeng
 
-[Spotify](https://open.spotify.com/user/spotify) - 555 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 560 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7WzJOLQGqZp.md) - [plain]
 | 49 | [Mantra](https://open.spotify.com/track/6FRKbLeBePLS0KTZqhVMgR) | [Shygirl](https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy) | [Mantra](https://open.spotify.com/album/3y2isq1rsZQLsjXSjIwFBL) | 3:05 |
 | 50 | [Stateside](https://open.spotify.com/track/7rtdCHpgzfz5uAVmHE8bAz) | [PinkPantheress](https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t) | [Stateside](https://open.spotify.com/album/4gl5NtA40O5iTPY2jWLEmr) | 2:50 |
 
-Snapshot ID: `AAAAAHp1DpkBKjHbCszuaHqvUcXykvnc`
+Snapshot ID: `AAAAAFV3fSCtjVq4Fn8P/BZZSzQvJ8Kk`

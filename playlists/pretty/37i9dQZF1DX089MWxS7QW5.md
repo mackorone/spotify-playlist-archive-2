@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX089MWxS7QW5.md) - [plain]
 
 > 한국 R&B\. New & fresh K\-R&B\. \(Cover: Chan\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,830 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,841 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX089MWxS7QW5.md) - [plain]
 | 49 | [Midnight Ticket](https://open.spotify.com/track/2NFmPwBMaz8YZCgKPWrDxl) | [JUN\. K](https://open.spotify.com/artist/4m69UKabjuuaoayREZud9h) | [Midnight Ticket](https://open.spotify.com/album/0O9zhaov1WSacUxOBEGnIf) | 2:47 |
 | 50 | [Ride](https://open.spotify.com/track/7m0d2VGyeW8PAOyxLtpNFl) | [Bernard Park](https://open.spotify.com/artist/53Yqe3arWNbYQCw4kk1Qmv) | [Ride](https://open.spotify.com/album/7pV6P73J62U7oD0wuyr4BE) | 2:33 |
 
-Snapshot ID: `AAAAALEUwM81WlbXuiVqLiOW1EKm5rgC`
+Snapshot ID: `AAAAAEXJ20g9Dy5GL0hfU3oBMWG2j2tx`

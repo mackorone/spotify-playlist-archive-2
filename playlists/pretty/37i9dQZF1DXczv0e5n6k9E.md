@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 
 > Η ελληνική ραπ σκηνή στα καλύτερά της\. Εξώφυλλο: Ivan Greko
 
-[Spotify](https://open.spotify.com/user/spotify) - 73,684 likes - 60 songs - 2 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 73,677 likes - 60 songs - 2 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 | 59 | [RIDE OR DIE](https://open.spotify.com/track/7gfUHGfZif96Z5gIvp7NLQ) | [YungKapa](https://open.spotify.com/artist/23iVXbj5uK4e3MtRQLNPdG), [Corteo](https://open.spotify.com/artist/7vHwSdqnwKnxJiMHFr0Edd) | [ME VS ALL](https://open.spotify.com/album/3OpiJ2ASmjeb9tlfFpYU6r) | 2:32 |
 | 60 | [Cucaracha](https://open.spotify.com/track/4Zi63Pv68gTxju8RaphVVt) | [ATC Coco](https://open.spotify.com/artist/4t0acKz54CB6uUA1PeB5wq), [ATC Nico](https://open.spotify.com/artist/1uENJBsvFjDUv7OrH3DaKR), [Seaside](https://open.spotify.com/artist/37j45bXWiOUD9Z1LpNvGe5) | [Cucaracha](https://open.spotify.com/album/64TDirhi18pBuPYHeCmeDA) | 2:47 |
 
-Snapshot ID: `AAAAAF77ZnccJZ81zQHJzHzpYqeY27V7`
+Snapshot ID: `AAAAAMpUr6OuV2sJYOX9wb5T9zDK7iLC`

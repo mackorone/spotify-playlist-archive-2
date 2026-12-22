@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSluGMsH1R9r.md) - [plain]
 
 > Calm piano music for enhanced concentration.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,454,120 likes - 131 songs - 5 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,454,467 likes - 131 songs - 5 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -33,8 +33,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSluGMsH1R9r.md) - [plain]
 | 23 | [Lost in your light](https://open.spotify.com/track/03WCxjmI3kGMf4UPMVcFHp) | [Anton Lindholm](https://open.spotify.com/artist/3ZuH0PIvMsQwFwr76OrdnP) | [Lost in your light](https://open.spotify.com/album/4OGR54PPjoNCX3HzqXfYNa) | 2:30 |
 | 24 | [Into the Unknown](https://open.spotify.com/track/58fzqWnRTNaQsUM8pVeyoY) | [Mont Eval](https://open.spotify.com/artist/0QRraRSvyFyBeQLp44amC4) | [Into the Unknown](https://open.spotify.com/album/4LEyZZo2zNN9kmBiaQSKiR) | 2:52 |
 | 25 | [Golden Hour](https://open.spotify.com/track/1bVd2VtJpXWVOMDYnathl2) | [Henry Flower](https://open.spotify.com/artist/297mB3xOXz7lxYcIY6Ur5E) | [Golden Hour](https://open.spotify.com/album/4qtTth2FVrTn0vOxyMHd64) | 2:21 |
-| 26 | [In Green](https://open.spotify.com/track/65X0IiKlzsco1zlM18opk6) | [J\. Alke](https://open.spotify.com/artist/2JeRW0SGODyCsx0pYAjxSC) | [In Green](https://open.spotify.com/album/0ron8ZEWZaCkrL3cg4H0VE) | 2:34 |
-| 27 | [Diagonale](https://open.spotify.com/track/4wvnWWm0GsFob44I6O1JDj) | [Nikolai Durnev](https://open.spotify.com/artist/4cD1yNikUyhG6Fl3PqlgpW) | [Diagonale](https://open.spotify.com/album/07Qg4mGVzEyKengdDbQ7xz) | 2:29 |
+| 26 | [Diagonale](https://open.spotify.com/track/4wvnWWm0GsFob44I6O1JDj) | [Nikolai Durnev](https://open.spotify.com/artist/4cD1yNikUyhG6Fl3PqlgpW) | [Diagonale](https://open.spotify.com/album/07Qg4mGVzEyKengdDbQ7xz) | 2:29 |
+| 27 | [In Green](https://open.spotify.com/track/65X0IiKlzsco1zlM18opk6) | [J\. Alke](https://open.spotify.com/artist/2JeRW0SGODyCsx0pYAjxSC) | [In Green](https://open.spotify.com/album/0ron8ZEWZaCkrL3cg4H0VE) | 2:34 |
 | 28 | [The Relaxing Gem](https://open.spotify.com/track/5REKUW4QDSYOIeL68o5bUH) | [ZenithEcho](https://open.spotify.com/artist/6kr9ZNAP53oR0jWVt7LJwD) | [The Relaxing Gem](https://open.spotify.com/album/6LM72L5zfSMbFq0LtG3HRs) | 1:58 |
 | 29 | [There Is Light](https://open.spotify.com/track/4ZdgNKRy8OJcuUEAfErHfZ) | [Malmkvist](https://open.spotify.com/artist/1Po25zG3Yrda2a6il6VH8l) | [There Is Light](https://open.spotify.com/album/6AcZrFuuDEO6AJAOTNM6Jg) | 2:58 |
 | 30 | [Home Beyond The Stars](https://open.spotify.com/track/2pwAMyYNW1jLjgnGXRSpzR) | [Isidorus](https://open.spotify.com/artist/1XvelV0uWSMLWWE5VQHbOO) | [Home Beyond The Stars](https://open.spotify.com/album/1EkZf87J7ga4GSU5sT9eX1) | 2:21 |
@@ -54,8 +54,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSluGMsH1R9r.md) - [plain]
 | 44 | [Little Boy](https://open.spotify.com/track/4ugfH6l185E6ahXiWQdmdD) | [Haru Kitamura](https://open.spotify.com/artist/6qjQ8iKIjHkc6x5wodNJiD) | [Little Boy](https://open.spotify.com/album/22j6ckEXQqatndRT7AFLYT) | 2:02 |
 | 45 | [Amenable](https://open.spotify.com/track/45hCCandEc5IGL5p6rUy7g) | [Valter Soll](https://open.spotify.com/artist/1gD9cydWC0yCBMG8Bn6tau) | [Amenable](https://open.spotify.com/album/7lTPmvctkCtwVtMyJZtPaw) | 2:54 |
 | 46 | [Quiet Steps](https://open.spotify.com/track/7hYeMmEdabacQXrhNvnJJK) | [Mírabilis](https://open.spotify.com/artist/11nkqtBGx6kKdNeaT2hQYD) | [Quiet Steps](https://open.spotify.com/album/5MvMdWhiBnZj815YxnQvqP) | 2:46 |
-| 47 | [The Opening](https://open.spotify.com/track/5usmLdjDelMj2inEm5MmAP) | [Móret Labino](https://open.spotify.com/artist/61wHphM5UzG9uBBXJ3aynP) | [The Opening](https://open.spotify.com/album/0bsAKVLQlW0IpVYZtOmCxb) | 2:20 |
-| 48 | [Tales of This](https://open.spotify.com/track/75jwRyL9mbp1kMoYiCWoS2) | [Andrea Azzola](https://open.spotify.com/artist/0HPaw3WHFtKOTqUko3e8Nx) | [Tales of This](https://open.spotify.com/album/3cbLSK4KRqfOYi918vET66) | 2:16 |
+| 47 | [Tales of This](https://open.spotify.com/track/75jwRyL9mbp1kMoYiCWoS2) | [Andrea Azzola](https://open.spotify.com/artist/0HPaw3WHFtKOTqUko3e8Nx) | [Tales of This](https://open.spotify.com/album/3cbLSK4KRqfOYi918vET66) | 2:16 |
+| 48 | [The Opening](https://open.spotify.com/track/5usmLdjDelMj2inEm5MmAP) | [Móret Labino](https://open.spotify.com/artist/61wHphM5UzG9uBBXJ3aynP) | [The Opening](https://open.spotify.com/album/0bsAKVLQlW0IpVYZtOmCxb) | 2:20 |
 | 49 | [Rowan](https://open.spotify.com/track/2Kc5LcEp1QG3tCTI4Bi21n) | [Ben Moldau](https://open.spotify.com/artist/5juEtUD0Fb07yd0VwhSsiA) | [Rowan](https://open.spotify.com/album/2hhg6pdR80dNaSL421A7sw) | 2:48 |
 | 50 | [The Seventh Wave](https://open.spotify.com/track/4rRjQydi87TheoZVntdiER) | [Colias Fieldii](https://open.spotify.com/artist/2Y77at6ifgThnn4eR1xp4v) | [The Seventh Wave](https://open.spotify.com/album/2fuIB47RUiieeW834wdide) | 2:08 |
 | 51 | [A Fresh Start](https://open.spotify.com/track/2jlX4uHv42kpI4RrkjF9LK) | [Roger Swift](https://open.spotify.com/artist/7LFWOpUVxbAkCBMVycZT5k) | [A Fresh Start](https://open.spotify.com/album/0HfJtkvuSY9WjsWE6wm5c2) | 2:38 |
@@ -66,9 +66,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSluGMsH1R9r.md) - [plain]
 | 56 | [Motian](https://open.spotify.com/track/5lmgIDksEoi9vVf0jzcaTs) | [Linior](https://open.spotify.com/artist/6IBrNzuYAMMWiTAg3xJRgw) | [Motian](https://open.spotify.com/album/3TYbUe8YQXclwpn5JZ4xIs) | 2:44 |
 | 57 | [Prati](https://open.spotify.com/track/7rXBrWGuXfc64IG5gD7Kee) | [Carluccio](https://open.spotify.com/artist/06bxyT4bXPZaKsInaJ75UL) | [Prati](https://open.spotify.com/album/0Z9iN9qKmgZe3c5RemXZBU) | 2:25 |
 | 58 | [Nocté](https://open.spotify.com/track/0o83HI5x861cqRsFcRT3U7) | [Van Kahloo](https://open.spotify.com/artist/2We8E0eZ1LBJexjxeMFzCn) | [Nocté](https://open.spotify.com/album/6c93p8mX7rQtckEI2waoYK) | 2:21 |
-| 59 | [Remember those quiet evenings](https://open.spotify.com/track/6K6xmEal7cYw4UaWr5W88w) | [Ivan Blois](https://open.spotify.com/artist/4dH20BbKaKVPBfwfmvUfZp) | [Remember those quiet evenings](https://open.spotify.com/album/7CWDWm6UhHaEvXvNbSxzjl) | 2:36 |
-| 60 | [Forever Yours](https://open.spotify.com/track/2Fa4HWhnE7oiWdiHnjv3aD) | [Lyvia Northman](https://open.spotify.com/artist/5UlShaxI9lS8FdpD4esXvh) | [Forever Yours](https://open.spotify.com/album/373hZdOKeVNCwLsi7VZRJN) | 2:22 |
-| 61 | [Deep Blue](https://open.spotify.com/track/2qmKMYVvHxOQqW0GbMr5VR) | [Ambrosiae](https://open.spotify.com/artist/0WtC6Sw0FEuccTgMXoYQPm) | [Deep Blue](https://open.spotify.com/album/6BYs44BM5V0a4neWaQ5u1l) | 2:37 |
+| 59 | [Deep Blue](https://open.spotify.com/track/2qmKMYVvHxOQqW0GbMr5VR) | [Ambrosiae](https://open.spotify.com/artist/0WtC6Sw0FEuccTgMXoYQPm) | [Deep Blue](https://open.spotify.com/album/6BYs44BM5V0a4neWaQ5u1l) | 2:37 |
+| 60 | [Remember those quiet evenings](https://open.spotify.com/track/6K6xmEal7cYw4UaWr5W88w) | [Ivan Blois](https://open.spotify.com/artist/4dH20BbKaKVPBfwfmvUfZp) | [Remember those quiet evenings](https://open.spotify.com/album/7CWDWm6UhHaEvXvNbSxzjl) | 2:36 |
+| 61 | [Forever Yours](https://open.spotify.com/track/2Fa4HWhnE7oiWdiHnjv3aD) | [Lyvia Northman](https://open.spotify.com/artist/5UlShaxI9lS8FdpD4esXvh) | [Forever Yours](https://open.spotify.com/album/373hZdOKeVNCwLsi7VZRJN) | 2:22 |
 | 62 | [Como Nights](https://open.spotify.com/track/38LK6J6rTadvqkZ2cdYlyc) | [Marcello Fiorenza](https://open.spotify.com/artist/4tkBlLUThSYUXx9MuDyD5G) | [Como Nights](https://open.spotify.com/album/3bZKW7ymUplTt1CDlyfg9F) | 2:30 |
 | 63 | [Secret Meadow](https://open.spotify.com/track/0CtYYa8anV9WcP4R7WEP6c) | [Cole Neumann](https://open.spotify.com/artist/74auvTTfi03X3mGsJxUqEi) | [Secret Meadow](https://open.spotify.com/album/3vqbinG3yAqZhYdCuq9eKM) | 2:27 |
 | 64 | [Murano](https://open.spotify.com/track/5tI8I6kgeIodtuD1V8ILSj) | [Afon Aéron](https://open.spotify.com/artist/4gpaQ0BoaJDQ4tCyUMNS0k) | [Murano](https://open.spotify.com/album/64NZxa9YtUVAVq8rVdTQte) | 2:37 |
@@ -103,8 +103,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSluGMsH1R9r.md) - [plain]
 | 93 | [Sogni di Positano](https://open.spotify.com/track/3tRkhS5byc7Dt4zjwliaWY) | [Nascondiglio](https://open.spotify.com/artist/6ySvmMDgTOV3XTT6sgIovK) | [Sogni di Positano](https://open.spotify.com/album/3mdlYi31wx0txhBSKaSP6x) | 3:27 |
 | 94 | [A passing season](https://open.spotify.com/track/0kcNgvxO5miMzPqkFYoeqK) | [Rowan Guthrie](https://open.spotify.com/artist/5UZOjfjGjEFQ5v3HGf02YG) | [A passing season](https://open.spotify.com/album/7uFAhV4JjbE5B7xgvxYTx7) | 2:55 |
 | 95 | [Veiled Memory](https://open.spotify.com/track/56owYDwyHyN0211FP8X9UD) | [Herman Schirmer](https://open.spotify.com/artist/3jyv8lrOBakKhajNDnxoJm) | [Veiled Memory](https://open.spotify.com/album/5uaz6CNRu055gCdLSJVLEt) | 2:15 |
-| 96 | [The Magic of a Piano](https://open.spotify.com/track/4SoEeTO3O27bm7cLctCCvm) | [Pederosa Calafiori](https://open.spotify.com/artist/7rSGVYwxF7D59f76uaLaFq) | [The Magic of a Piano](https://open.spotify.com/album/4DLMZCohmGP5phlxICGyiG) | 2:47 |
-| 97 | [Villa Cortese](https://open.spotify.com/track/0XBYGS44lCaxUKtrjJEWtu) | [Livia Marcella](https://open.spotify.com/artist/3KwM0iGMCIBr2BJbDB8RQq) | [Villa Cortese](https://open.spotify.com/album/0Q9SFuITF91V41glxx88Dn) | 2:39 |
+| 96 | [Villa Cortese](https://open.spotify.com/track/0XBYGS44lCaxUKtrjJEWtu) | [Livia Marcella](https://open.spotify.com/artist/3KwM0iGMCIBr2BJbDB8RQq) | [Villa Cortese](https://open.spotify.com/album/0Q9SFuITF91V41glxx88Dn) | 2:39 |
+| 97 | [The Magic of a Piano](https://open.spotify.com/track/4SoEeTO3O27bm7cLctCCvm) | [Pederosa Calafiori](https://open.spotify.com/artist/7rSGVYwxF7D59f76uaLaFq) | [The Magic of a Piano](https://open.spotify.com/album/4DLMZCohmGP5phlxICGyiG) | 2:47 |
 | 98 | [Affection](https://open.spotify.com/track/3C9XQnp8aNwSoyPhf1by3z) | [Robert Gafforelli](https://open.spotify.com/artist/16yfPw6Pf0UdDBX05HqCa7) | [Affection](https://open.spotify.com/album/13FzOtSVQw5IaMhGabmVhR) | 3:27 |
 | 99 | [Within Reach](https://open.spotify.com/track/22WL29LGZvVsIYC64cP1ai) | [Waqar Jachin](https://open.spotify.com/artist/2JrcIKr4EduwMg6DJdvnKu) | [Within Reach](https://open.spotify.com/album/0tu8xdyVBnJLHC1irTvhog) | 2:33 |
 | 100 | [Caluna](https://open.spotify.com/track/4YT5ttzgRx4171gCPf0kxM) | [Henry Diamante](https://open.spotify.com/artist/3bBg4n36HaffB9ZolP3pl7) | [Caluna](https://open.spotify.com/album/0EN5rl3uMWuiR5fD3iQrLw) | 2:11 |
@@ -127,9 +127,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSluGMsH1R9r.md) - [plain]
 | 117 | [Small Hours](https://open.spotify.com/track/0ufl3DpZB0jiYq052nszys) | [Anselm Grey](https://open.spotify.com/artist/2I4PIUpe16abRASGdiUai6) | [Small Hours](https://open.spotify.com/album/48Kf6oJWXH4U0HeAaPj6lR) | 3:02 |
 | 118 | [Over Quiet Water](https://open.spotify.com/track/3YiPKS1QLD6Tfnu267SjTv) | [B\. Isidor](https://open.spotify.com/artist/1TlpCopNm1IpA2d8mADVzy) | [Over Quiet Water](https://open.spotify.com/album/2uq2Cn4Bd5fmboZYmvaeYv) | 2:40 |
 | 119 | [In Passing](https://open.spotify.com/track/7LDM3Cc7OXWjeG9TgflyGn) | [Wisteria Forte](https://open.spotify.com/artist/4nmmbn9wBP9XK9QPjTZUvW) | [In Passing](https://open.spotify.com/album/0qjys17O7yhsYvSEnu1FWF) | 2:11 |
-| 120 | [Sunlight On Her Cheek](https://open.spotify.com/track/4bQfsF4r3GDqwhQk96vOze) | [Poets Heart](https://open.spotify.com/artist/3KmMTvlK6DdRGizAt8qrnG) | [Sunlight On Her Cheek](https://open.spotify.com/album/7ckysMAWOxctsoyMwhV51l) | 2:23 |
-| 121 | [Moonlight Image \(Reimagined\)](https://open.spotify.com/track/7Dk26pOdc4uWRdWnmn4gGF) | [Marcel Gara](https://open.spotify.com/artist/4HSuTVTF1uUhvrCdTDlHKM) | [Moonlight Image \(Reimagined\)](https://open.spotify.com/album/7DrsabqxuycaKjjEwBPRzV) | 2:18 |
-| 122 | [Ochre](https://open.spotify.com/track/1ok2qdsya4XD3WVu788K8F) | [Rupert Campanello](https://open.spotify.com/artist/73hYWj5hPBY80Q3pkaoQIe) | [Ochre](https://open.spotify.com/album/4vawgQ8IYqsZmoXWitakxq) | 1:54 |
+| 120 | [Ochre](https://open.spotify.com/track/1ok2qdsya4XD3WVu788K8F) | [Rupert Campanello](https://open.spotify.com/artist/73hYWj5hPBY80Q3pkaoQIe) | [Ochre](https://open.spotify.com/album/4vawgQ8IYqsZmoXWitakxq) | 1:54 |
+| 121 | [Sunlight On Her Cheek](https://open.spotify.com/track/4bQfsF4r3GDqwhQk96vOze) | [Poets Heart](https://open.spotify.com/artist/3KmMTvlK6DdRGizAt8qrnG) | [Sunlight On Her Cheek](https://open.spotify.com/album/7ckysMAWOxctsoyMwhV51l) | 2:23 |
+| 122 | [Moonlight Image \(Reimagined\)](https://open.spotify.com/track/7Dk26pOdc4uWRdWnmn4gGF) | [Marcel Gara](https://open.spotify.com/artist/4HSuTVTF1uUhvrCdTDlHKM) | [Moonlight Image \(Reimagined\)](https://open.spotify.com/album/7DrsabqxuycaKjjEwBPRzV) | 2:18 |
 | 123 | [Tonbridge Tea](https://open.spotify.com/track/3mVo8Nrpb9jaymezfBSdnw) | [JS Casa](https://open.spotify.com/artist/6Y8NoOdl0Z6s2nu8EuNKhQ) | [Tonbridge Tea](https://open.spotify.com/album/57hSOx0IzlYsBMYcjweycj) | 2:35 |
 | 124 | [Overseas](https://open.spotify.com/track/0JUMYfwgrUdd5GtAGtQiAu) | [Alix Claude](https://open.spotify.com/artist/2IxTniy4sAptAfXe0WgwLD) | [Overseas](https://open.spotify.com/album/69fZyItEkoker9n2FNey1x) | 1:51 |
 | 125 | [Where Ice Thins](https://open.spotify.com/track/3scTfvjIPRRhxOPZxpUkSQ) | [Oliver Dunham](https://open.spotify.com/artist/6RMFEePcAbs3CC6qvi44QL) | [Where Ice Thins](https://open.spotify.com/album/58O8yWslkKDOOTPxe81a8z) | 2:20 |
@@ -140,4 +140,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSluGMsH1R9r.md) - [plain]
 | 130 | [Morning Haze](https://open.spotify.com/track/4n2gsOvsJWJHT27FZ1HAHb) | [Pacífico](https://open.spotify.com/artist/4AFuGqcgd6uJgd6UoP8J33) | [Morning Haze](https://open.spotify.com/album/10Md6ojUxXMNXqJMdqEURy) | 3:38 |
 | 131 | [Strimma](https://open.spotify.com/track/6hvia61VSRDGapzTphDgQD) | [Christian Peterson\-Bergling](https://open.spotify.com/artist/0jXPRVmiApahArJiibipfH) | [Strimma](https://open.spotify.com/album/5wcTrU4i8koQf6YUNXYwq3) | 2:18 |
 
-Snapshot ID: `AAAAAG/R/lQEnMi6vjIHyJXZV/rELwwc`
+Snapshot ID: `AAAAAEfoIIMJ2Dv4NOa0mYH8SIPWDFcF`

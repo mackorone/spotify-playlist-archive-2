@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-135 songs - 6 hr 38 min
+136 songs - 6 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -84,7 +84,8 @@
 | [La Moneda Vueltas Dio](https://open.spotify.com/track/0HdwsDCUpvVm0f9mPvGaRk) | [El de La Guitarra](https://open.spotify.com/artist/0LIyZkH7LLbsA9T4YwUnEk) | [Instinto](https://open.spotify.com/album/7KlLuBZiwOzCTL7Q3J26cq) | 3:29 | 2022-07-26 | 2022-08-10 |
 | [La Moneda Vueltas Dio](https://open.spotify.com/track/7aMuodDbZvgLOPk3zRReqJ) | [El de La Guitarra](https://open.spotify.com/artist/0LIyZkH7LLbsA9T4YwUnEk) | [Instinto](https://open.spotify.com/album/47wc9jfJLLeaWQUPzKVFk1) | 3:29 | 2022-08-09 | 2023-09-26 |
 | [La Noche Anterior](https://open.spotify.com/track/0eDNOhglSxYP2r4jelyE1a) | [El de La Guitarra](https://open.spotify.com/artist/0LIyZkH7LLbsA9T4YwUnEk) | [La Noche Anterior](https://open.spotify.com/album/1fz4sp1j66qf159oNik9zv) | 3:33 | 2022-06-01 | 2023-06-06 |
-| [LABIOS ROTOS](https://open.spotify.com/track/6yUIpUMJb6Ew1SHb5ycbGh) | [El de La Guitarra](https://open.spotify.com/artist/0LIyZkH7LLbsA9T4YwUnEk) | [Labios Rotos](https://open.spotify.com/album/7AQQMKs1Cv77tjOkeRIjsx) | 3:20 | 2026-12-04 |  |
+| [LABIOS ROTOS](https://open.spotify.com/track/0p5iJhKhOliNqatV1sawuL) | [El de La Guitarra](https://open.spotify.com/artist/0LIyZkH7LLbsA9T4YwUnEk) | [BY EDLG \(Vol\. 1\)](https://open.spotify.com/album/1NRSGuYYmsCLCJ0rnHd9nw) | 3:20 | 2026-12-22 |  |
+| [LABIOS ROTOS](https://open.spotify.com/track/6yUIpUMJb6Ew1SHb5ycbGh) | [El de La Guitarra](https://open.spotify.com/artist/0LIyZkH7LLbsA9T4YwUnEk) | [Labios Rotos](https://open.spotify.com/album/7AQQMKs1Cv77tjOkeRIjsx) | 3:20 | 2026-12-04 | 2026-12-22 |
 | [LENTES LV](https://open.spotify.com/track/5ArRI9Pc9u42Zwiz4oKMBK) | [El de La Guitarra](https://open.spotify.com/artist/0LIyZkH7LLbsA9T4YwUnEk) | [LENTES LV](https://open.spotify.com/album/2jVrGYAzQEi2N5gI1ekfoh) | 2:35 | 2026-03-25 |  |
 | [LLAMA POR FAVOR](https://open.spotify.com/track/2nWpG0Yb5Wx8GPM0j3nHQd) | [El de La Guitarra](https://open.spotify.com/artist/0LIyZkH7LLbsA9T4YwUnEk) | [BY EDLG \(Vol\. 1\)](https://open.spotify.com/album/1NRSGuYYmsCLCJ0rnHd9nw) | 3:08 | 2026-12-20 |  |
 | [Lo Que Me Distingue](https://open.spotify.com/track/2evqVdCxI2wKa5G0fjnEgB) | [El de La Guitarra](https://open.spotify.com/artist/0LIyZkH7LLbsA9T4YwUnEk) | [Lo Prometido Es Deuda Vol.2](https://open.spotify.com/album/4lPJVD5JmytPu0jnJAU7PS) | 3:16 | 2022-06-01 |  |

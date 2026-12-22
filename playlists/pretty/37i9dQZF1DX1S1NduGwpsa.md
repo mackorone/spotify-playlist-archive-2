@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1S1NduGwpsa.md) - [plain]
 
 > The best jazz new releases\. Cover: Jasmine Myra
 
-[Spotify](https://open.spotify.com/user/spotify) - 171,206 likes - 60 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 171,222 likes - 60 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1S1NduGwpsa.md) - [plain]
 | 59 | [Memory Bomb \(feat\. Walter Smith III, Flanafi, Shibo\)](https://open.spotify.com/track/3d9j2wiKls3PpfRlFCQliw) | [Kiefer](https://open.spotify.com/artist/5lDtfHPqWN6MG9tFywnW8J), [Walter Smith III](https://open.spotify.com/artist/26XwWqwNq8FMgZEKqqdU9b), [Flanafi](https://open.spotify.com/artist/2fJlM9auuKkUvBgcZ1RY6d), [Shibo](https://open.spotify.com/artist/73BkLU3tOvi55IkQXWGFFy) | [Memory Bomb](https://open.spotify.com/album/617gOMW4LhxYZi5BE6s4B1) | 3:50 |
 | 60 | [Make it happen.](https://open.spotify.com/track/3hJPYF19ISp9ct7I2fiU5j) | [Bolden.](https://open.spotify.com/artist/4CxK8Xr9IqYUzhTLhdSfp5) | [Make it happen.](https://open.spotify.com/album/36ECaKImuhB7t2nUbjjyDj) | 1:44 |
 
-Snapshot ID: `AAAAAFbK2e+TiEZimLJexVKDLG5LMszJ`
+Snapshot ID: `AAAAADWPw9YYsZ2koTXLVtCFBj9sNmrb`

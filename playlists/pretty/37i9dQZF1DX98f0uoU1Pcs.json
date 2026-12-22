@@ -1,12 +1,12 @@
 {
   "description": "a experimental mix of rock, punk, alt & indie. Cover: YHWH Nailgun",
-  "num_followers": 294788,
+  "num_followers": 294782,
   "original_name": "Noisy",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFOpTSMUY4UTZo1YdJYg3VhqoMLL",
+  "snapshot_id": "AAAAALLDDtxE/7ucjNhw9rcCEa45a3Jz",
   "tracks": [
     {
       "added_at": "2026-07-17 17:28:38",
@@ -571,22 +571,6 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Frozen Charlotte",
-        "url": "https://open.spotify.com/album/0VV4lddlDaShTgEzohQ7Jj"
-      },
-      "artists": [
-        {
-          "name": "Jack White",
-          "url": "https://open.spotify.com/artist/4FZ3j1oH43e7cukCALsCwf"
-        }
-      ],
-      "duration_ms": 203696,
-      "name": "You\u2019ll Never Fix Me",
-      "url": "https://open.spotify.com/track/3CDNh6dWpYjSgOeykhT71M"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
         "name": "The Radiator",
         "url": "https://open.spotify.com/album/7ualbLUCW7009ZpbnOgNCW"
       },
@@ -599,6 +583,22 @@
       "duration_ms": 218073,
       "name": "The Radiator",
       "url": "https://open.spotify.com/track/10K97XTdPbgqXeQT8Lptzw"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
+        "name": "Frozen Charlotte",
+        "url": "https://open.spotify.com/album/0VV4lddlDaShTgEzohQ7Jj"
+      },
+      "artists": [
+        {
+          "name": "Jack White",
+          "url": "https://open.spotify.com/artist/4FZ3j1oH43e7cukCALsCwf"
+        }
+      ],
+      "duration_ms": 203696,
+      "name": "You\u2019ll Never Fix Me",
+      "url": "https://open.spotify.com/track/3CDNh6dWpYjSgOeykhT71M"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -907,22 +907,6 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Switch Up",
-        "url": "https://open.spotify.com/album/3zjyEgzxDUFRaWdCTM5vZU"
-      },
-      "artists": [
-        {
-          "name": "Mike D",
-          "url": "https://open.spotify.com/artist/1Um2jYfcrBnrDlqvW2KGw8"
-        }
-      ],
-      "duration_ms": 215375,
-      "name": "Switch Up",
-      "url": "https://open.spotify.com/track/1FHSvpvNWmJcpDcmsxrtbH"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
         "name": "Something Worth Waiting For",
         "url": "https://open.spotify.com/album/188WRkngMxrMTVmeWKp3yG"
       },
@@ -939,18 +923,18 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "GUTS",
-        "url": "https://open.spotify.com/album/3EnqXvVQeRaxsBEQf15U7z"
+        "name": "Switch Up",
+        "url": "https://open.spotify.com/album/3zjyEgzxDUFRaWdCTM5vZU"
       },
       "artists": [
         {
-          "name": "cleopatrick",
-          "url": "https://open.spotify.com/artist/6VTvaLJ9arNmKi8e1ekOwW"
+          "name": "Mike D",
+          "url": "https://open.spotify.com/artist/1Um2jYfcrBnrDlqvW2KGw8"
         }
       ],
-      "duration_ms": 201236,
-      "name": "GUTS",
-      "url": "https://open.spotify.com/track/4RjDr8lV9QTdsYTeBKc9Pq"
+      "duration_ms": 215375,
+      "name": "Switch Up",
+      "url": "https://open.spotify.com/track/1FHSvpvNWmJcpDcmsxrtbH"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -967,6 +951,22 @@
       "duration_ms": 227537,
       "name": "Body Meat",
       "url": "https://open.spotify.com/track/2FRsz2oqynIBu2FBk8M3FJ"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
+        "name": "GUTS",
+        "url": "https://open.spotify.com/album/3EnqXvVQeRaxsBEQf15U7z"
+      },
+      "artists": [
+        {
+          "name": "cleopatrick",
+          "url": "https://open.spotify.com/artist/6VTvaLJ9arNmKi8e1ekOwW"
+        }
+      ],
+      "duration_ms": 201236,
+      "name": "GUTS",
+      "url": "https://open.spotify.com/track/4RjDr8lV9QTdsYTeBKc9Pq"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1067,18 +1067,18 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Party Lines",
-        "url": "https://open.spotify.com/album/3QaE8o1uk2xnqm3iSSYtno"
+        "name": "Echoes",
+        "url": "https://open.spotify.com/album/0IB09v85OkHqvsjKABzKwt"
       },
       "artists": [
         {
-          "name": "Gurriers",
-          "url": "https://open.spotify.com/artist/0bPAi2zCrxUrPBREWdetZ5"
+          "name": "Sorry",
+          "url": "https://open.spotify.com/artist/5eUda4BaWhUQWWJiP1ml5v"
         }
       ],
-      "duration_ms": 179110,
-      "name": "Party Lines",
-      "url": "https://open.spotify.com/track/2JbBTCHydjRliSvqMrZkhp"
+      "duration_ms": 221412,
+      "name": "Echoes",
+      "url": "https://open.spotify.com/track/1mVOpAtz7FjGNHvAYYqkVi"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1115,18 +1115,18 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Echoes",
-        "url": "https://open.spotify.com/album/0IB09v85OkHqvsjKABzKwt"
+        "name": "Party Lines",
+        "url": "https://open.spotify.com/album/3QaE8o1uk2xnqm3iSSYtno"
       },
       "artists": [
         {
-          "name": "Sorry",
-          "url": "https://open.spotify.com/artist/5eUda4BaWhUQWWJiP1ml5v"
+          "name": "Gurriers",
+          "url": "https://open.spotify.com/artist/0bPAi2zCrxUrPBREWdetZ5"
         }
       ],
-      "duration_ms": 221412,
-      "name": "Echoes",
-      "url": "https://open.spotify.com/track/1mVOpAtz7FjGNHvAYYqkVi"
+      "duration_ms": 179110,
+      "name": "Party Lines",
+      "url": "https://open.spotify.com/track/2JbBTCHydjRliSvqMrZkhp"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1147,22 +1147,6 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Skint",
-        "url": "https://open.spotify.com/album/1Z2THAqBZWpdytE1YncuYc"
-      },
-      "artists": [
-        {
-          "name": "The Dead Bolts",
-          "url": "https://open.spotify.com/artist/3dV5tGTAVKea7D3ifjjy5K"
-        }
-      ],
-      "duration_ms": 222196,
-      "name": "Skint",
-      "url": "https://open.spotify.com/track/6zJd1NMRlhYQjqp3wioiiW"
-    },
-    {
-      "added_at": "2026-07-17 17:28:38",
-      "album": {
         "name": "Everything I Wanted",
         "url": "https://open.spotify.com/album/0CuBAVMISMqiGvaApkyhL2"
       },
@@ -1179,18 +1163,18 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Fundraiser",
-        "url": "https://open.spotify.com/album/41zdUDQTzzWa0lxjCvDxID"
+        "name": "Skint",
+        "url": "https://open.spotify.com/album/1Z2THAqBZWpdytE1YncuYc"
       },
       "artists": [
         {
-          "name": "bar italia",
-          "url": "https://open.spotify.com/artist/6tYmTHApvspl6KAgTfHjAY"
+          "name": "The Dead Bolts",
+          "url": "https://open.spotify.com/artist/3dV5tGTAVKea7D3ifjjy5K"
         }
       ],
-      "duration_ms": 219305,
-      "name": "Fundraiser",
-      "url": "https://open.spotify.com/track/31n4AvZ46fNJl6QHgVCKL9"
+      "duration_ms": 222196,
+      "name": "Skint",
+      "url": "https://open.spotify.com/track/6zJd1NMRlhYQjqp3wioiiW"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1207,6 +1191,22 @@
       "duration_ms": 146817,
       "name": "POST EMPIRE",
       "url": "https://open.spotify.com/track/505e1WJcfyORbth99IeXY8"
+    },
+    {
+      "added_at": "2026-07-17 17:28:38",
+      "album": {
+        "name": "Fundraiser",
+        "url": "https://open.spotify.com/album/41zdUDQTzzWa0lxjCvDxID"
+      },
+      "artists": [
+        {
+          "name": "bar italia",
+          "url": "https://open.spotify.com/artist/6tYmTHApvspl6KAgTfHjAY"
+        }
+      ],
+      "duration_ms": 219305,
+      "name": "Fundraiser",
+      "url": "https://open.spotify.com/track/31n4AvZ46fNJl6QHgVCKL9"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1531,18 +1531,18 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Worst Kept Secret",
-        "url": "https://open.spotify.com/album/0vooFeuwJvhHSWVGAJHnrj"
+        "name": "Public Luxury",
+        "url": "https://open.spotify.com/album/32DybyKniPSttPHjnW3E0B"
       },
       "artists": [
         {
-          "name": "Kid Kapichi",
-          "url": "https://open.spotify.com/artist/2iwVdN0Geaw5Sn2Abeh9fB"
+          "name": "Downtown Boys",
+          "url": "https://open.spotify.com/artist/7l8uFATeRemkWEA8Gn15YC"
         }
       ],
-      "duration_ms": 258200,
-      "name": "Worst Kept Secret",
-      "url": "https://open.spotify.com/track/6R5QSwgDHQ3PymVA8EQitD"
+      "duration_ms": 217468,
+      "name": "No Me Jodas",
+      "url": "https://open.spotify.com/track/7mAca6nVgGRj0RfXStjghu"
     },
     {
       "added_at": "2026-07-17 17:28:38",
@@ -1563,18 +1563,18 @@
     {
       "added_at": "2026-07-17 17:28:38",
       "album": {
-        "name": "Public Luxury",
-        "url": "https://open.spotify.com/album/32DybyKniPSttPHjnW3E0B"
+        "name": "Worst Kept Secret",
+        "url": "https://open.spotify.com/album/0vooFeuwJvhHSWVGAJHnrj"
       },
       "artists": [
         {
-          "name": "Downtown Boys",
-          "url": "https://open.spotify.com/artist/7l8uFATeRemkWEA8Gn15YC"
+          "name": "Kid Kapichi",
+          "url": "https://open.spotify.com/artist/2iwVdN0Geaw5Sn2Abeh9fB"
         }
       ],
-      "duration_ms": 217468,
-      "name": "No Me Jodas",
-      "url": "https://open.spotify.com/track/7mAca6nVgGRj0RfXStjghu"
+      "duration_ms": 258200,
+      "name": "Worst Kept Secret",
+      "url": "https://open.spotify.com/track/6R5QSwgDHQ3PymVA8EQitD"
     },
     {
       "added_at": "2026-07-17 17:28:38",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe5W6diBL5N4.md) - [plain]
 
 > Enjoy the freshest K\-Pop new releases \(Cover: DEAN\) \(국내 최신곡을 플레이리스트로 만나보세요!\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 366,252 likes - 133 songs - 7 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 366,241 likes - 133 songs - 7 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -142,4 +142,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe5W6diBL5N4.md) - [plain]
 | 132 | [GiiiRIP](https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq) | [BIGBANG](https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX) | [GiiiRIP](https://open.spotify.com/album/4569jF2yYaWMvXuj3dDvFD) | 2:44 |
 | 133 | [BABY ANGEL](https://open.spotify.com/track/7JXoLRWkHwObCvM7jpPcjL) | [NAYEON](https://open.spotify.com/artist/1VwDG9aBflQupaFNjUru9A) | [NA\-sty](https://open.spotify.com/album/51rRu095tBKzJNUCZJRhTF) | 2:15 |
 
-Snapshot ID: `AAAAAMJCcLIrmG6Irj8uHU4b0k1l8s2x`
+Snapshot ID: `AAAAADhUPzX+FYl11841dn0/yafbU/F8`

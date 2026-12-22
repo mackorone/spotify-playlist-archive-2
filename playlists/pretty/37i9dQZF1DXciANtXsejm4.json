@@ -1,12 +1,12 @@
 {
   "description": "El ritmo cumbiero que te mueve el coraz\u00f3n. \nFoto: Leo Mattioli.",
-  "num_followers": 362369,
+  "num_followers": 362443,
   "original_name": "Cumbia Santafesina",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAE4JtOpsV9oHnTD3WDToJdhxtuh+",
+  "snapshot_id": "AAAAAP6ZqVxjCkJqxZOYsoV/ecFTAxCx",
   "tracks": [
     {
       "added_at": "2026-07-20 18:12:10",
@@ -483,22 +483,18 @@
     {
       "added_at": "2026-07-20 18:12:10",
       "album": {
-        "name": "A Pura Sangre",
-        "url": "https://open.spotify.com/album/6aK9E9vV53gVuZjzF2wnWz"
+        "name": "Mujer Que Mal Me Pagas",
+        "url": "https://open.spotify.com/album/3OScm1nKAb2EMUKI1n8Bj6"
       },
       "artists": [
         {
-          "name": "Sergio Torres y Los Due\u00f1os Del Swing",
-          "url": "https://open.spotify.com/artist/61wjkDrxSXXH1yUOczhJmT"
-        },
-        {
-          "name": "Sergio Torres",
-          "url": "https://open.spotify.com/artist/42duZ4KIXcWBEobTPLzHzg"
+          "name": "Los Palmeras",
+          "url": "https://open.spotify.com/artist/2Htm0q72SjGSmsy8EOIhRG"
         }
       ],
-      "duration_ms": 294093,
-      "name": "Si Tu No Estas",
-      "url": "https://open.spotify.com/track/6cZ1wwLjxLgLqLlX6zuVkl"
+      "duration_ms": 218720,
+      "name": "Mujer Que Mal Me Pagas",
+      "url": "https://open.spotify.com/track/3AkjGkz4mT0fvOLMSUlCyV"
     },
     {
       "added_at": "2026-07-20 18:12:10",
@@ -519,18 +515,22 @@
     {
       "added_at": "2026-07-20 18:12:10",
       "album": {
-        "name": "Mujer Que Mal Me Pagas",
-        "url": "https://open.spotify.com/album/3OScm1nKAb2EMUKI1n8Bj6"
+        "name": "A Pura Sangre",
+        "url": "https://open.spotify.com/album/6aK9E9vV53gVuZjzF2wnWz"
       },
       "artists": [
         {
-          "name": "Los Palmeras",
-          "url": "https://open.spotify.com/artist/2Htm0q72SjGSmsy8EOIhRG"
+          "name": "Sergio Torres y Los Due\u00f1os Del Swing",
+          "url": "https://open.spotify.com/artist/61wjkDrxSXXH1yUOczhJmT"
+        },
+        {
+          "name": "Sergio Torres",
+          "url": "https://open.spotify.com/artist/42duZ4KIXcWBEobTPLzHzg"
         }
       ],
-      "duration_ms": 218720,
-      "name": "Mujer Que Mal Me Pagas",
-      "url": "https://open.spotify.com/track/3AkjGkz4mT0fvOLMSUlCyV"
+      "duration_ms": 294093,
+      "name": "Si Tu No Estas",
+      "url": "https://open.spotify.com/track/6cZ1wwLjxLgLqLlX6zuVkl"
     },
     {
       "added_at": "2026-07-20 18:12:10",
@@ -587,6 +587,22 @@
     {
       "added_at": "2026-07-20 18:12:10",
       "album": {
+        "name": "Exitos de oro",
+        "url": "https://open.spotify.com/album/4SY5abPA0owDzgSlhDxCkf"
+      },
+      "artists": [
+        {
+          "name": "Los Leales",
+          "url": "https://open.spotify.com/artist/4MZwXbwveoO6NyBAZPbYZv"
+        }
+      ],
+      "duration_ms": 176786,
+      "name": "Un Velero Llamado Libertad",
+      "url": "https://open.spotify.com/track/6KHBf0ZrN0y5T6mlxuTbRW"
+    },
+    {
+      "added_at": "2026-07-20 18:12:10",
+      "album": {
         "name": "A Pura Sangre",
         "url": "https://open.spotify.com/album/6aK9E9vV53gVuZjzF2wnWz"
       },
@@ -603,22 +619,6 @@
       "duration_ms": 218373,
       "name": "Tu C\u00f3mo Est\u00e1s",
       "url": "https://open.spotify.com/track/3ys4ck9oSE5NvxGdvVVKXx"
-    },
-    {
-      "added_at": "2026-07-20 18:12:10",
-      "album": {
-        "name": "Exitos de oro",
-        "url": "https://open.spotify.com/album/4SY5abPA0owDzgSlhDxCkf"
-      },
-      "artists": [
-        {
-          "name": "Los Leales",
-          "url": "https://open.spotify.com/artist/4MZwXbwveoO6NyBAZPbYZv"
-        }
-      ],
-      "duration_ms": 176786,
-      "name": "Un Velero Llamado Libertad",
-      "url": "https://open.spotify.com/track/6KHBf0ZrN0y5T6mlxuTbRW"
     },
     {
       "added_at": "2026-07-20 18:12:10",
@@ -679,22 +679,6 @@
     {
       "added_at": "2026-07-20 18:12:10",
       "album": {
-        "name": "Grupo Trinidad y Sus Cantantes",
-        "url": "https://open.spotify.com/album/561huq2PdxoEwR2L7NYMw3"
-      },
-      "artists": [
-        {
-          "name": "Grupo Trinidad",
-          "url": "https://open.spotify.com/artist/4Frz1l5pFsgAYeUhAskAcZ"
-        }
-      ],
-      "duration_ms": 457826,
-      "name": "Pechos Calientes / Mojada por Dentro / El No Va a Venir / Voy a Morir Dentro Tuyo",
-      "url": "https://open.spotify.com/track/4wvQj6T8Ut1oixkIr7r0S3"
-    },
-    {
-      "added_at": "2026-07-20 18:12:10",
-      "album": {
         "name": "Exitos de oro",
         "url": "https://open.spotify.com/album/4SY5abPA0owDzgSlhDxCkf"
       },
@@ -707,6 +691,22 @@
       "duration_ms": 186986,
       "name": "Vuelve Mi Amor",
       "url": "https://open.spotify.com/track/1YQExirdEk4Xh525kr4SHW"
+    },
+    {
+      "added_at": "2026-07-20 18:12:10",
+      "album": {
+        "name": "Grupo Trinidad y Sus Cantantes",
+        "url": "https://open.spotify.com/album/561huq2PdxoEwR2L7NYMw3"
+      },
+      "artists": [
+        {
+          "name": "Grupo Trinidad",
+          "url": "https://open.spotify.com/artist/4Frz1l5pFsgAYeUhAskAcZ"
+        }
+      ],
+      "duration_ms": 457826,
+      "name": "Pechos Calientes / Mojada por Dentro / El No Va a Venir / Voy a Morir Dentro Tuyo",
+      "url": "https://open.spotify.com/track/4wvQj6T8Ut1oixkIr7r0S3"
     },
     {
       "added_at": "2026-07-20 18:12:10",
@@ -763,22 +763,6 @@
     {
       "added_at": "2026-07-20 18:12:10",
       "album": {
-        "name": "Matala",
-        "url": "https://open.spotify.com/album/5GXPAzBUue89g3wL2p8CGT"
-      },
-      "artists": [
-        {
-          "name": "Habana Combo",
-          "url": "https://open.spotify.com/artist/7zpSH2chjM380vMwQTEOaq"
-        }
-      ],
-      "duration_ms": 275186,
-      "name": "Estas en el Recuerdo / Matala",
-      "url": "https://open.spotify.com/track/2mMdfb5n1V9pA6f2cJPAKN"
-    },
-    {
-      "added_at": "2026-07-20 18:12:10",
-      "album": {
         "name": "Exitos de oro",
         "url": "https://open.spotify.com/album/4SY5abPA0owDzgSlhDxCkf"
       },
@@ -791,6 +775,22 @@
       "duration_ms": 204000,
       "name": "Una Calle Nos Separa",
       "url": "https://open.spotify.com/track/4qYjpBTZvr6AWlmbUzd224"
+    },
+    {
+      "added_at": "2026-07-20 18:12:10",
+      "album": {
+        "name": "Matala",
+        "url": "https://open.spotify.com/album/5GXPAzBUue89g3wL2p8CGT"
+      },
+      "artists": [
+        {
+          "name": "Habana Combo",
+          "url": "https://open.spotify.com/artist/7zpSH2chjM380vMwQTEOaq"
+        }
+      ],
+      "duration_ms": 275186,
+      "name": "Estas en el Recuerdo / Matala",
+      "url": "https://open.spotify.com/track/2mMdfb5n1V9pA6f2cJPAKN"
     },
     {
       "added_at": "2026-07-20 18:12:10",
@@ -995,22 +995,6 @@
     {
       "added_at": "2026-07-20 18:12:10",
       "album": {
-        "name": "Dime Quien",
-        "url": "https://open.spotify.com/album/5JGEI3LM5WuF2EIbSS4JQw"
-      },
-      "artists": [
-        {
-          "name": "La San Francisco",
-          "url": "https://open.spotify.com/artist/5PjBUzYkEvqbzBw5HtEAEr"
-        }
-      ],
-      "duration_ms": 163800,
-      "name": "Dime Quien",
-      "url": "https://open.spotify.com/track/7AKR1lkC72e7oD722zkKbz"
-    },
-    {
-      "added_at": "2026-07-20 18:12:10",
-      "album": {
         "name": "Enganchado Homenaje a Leo Mattioli (Padres e Hijos)",
         "url": "https://open.spotify.com/album/2zy5hs0VuLBjYwpVo5Pq7Y"
       },
@@ -1027,6 +1011,22 @@
       "duration_ms": 311456,
       "name": "Enganchado Homenaje a Leo Mattioli - Cada vez te quiero m\u00e1s - Te llevo dentro de mi - Despu\u00e9s de ti - Te tengo que olvidar",
       "url": "https://open.spotify.com/track/4TLBCFkqq1OPNd3USWzL9y"
+    },
+    {
+      "added_at": "2026-07-20 18:12:10",
+      "album": {
+        "name": "Dime Quien",
+        "url": "https://open.spotify.com/album/5JGEI3LM5WuF2EIbSS4JQw"
+      },
+      "artists": [
+        {
+          "name": "La San Francisco",
+          "url": "https://open.spotify.com/artist/5PjBUzYkEvqbzBw5HtEAEr"
+        }
+      ],
+      "duration_ms": 163800,
+      "name": "Dime Quien",
+      "url": "https://open.spotify.com/track/7AKR1lkC72e7oD722zkKbz"
     },
     {
       "added_at": "2026-07-20 18:12:10",
@@ -1083,22 +1083,6 @@
     {
       "added_at": "2026-07-20 18:12:10",
       "album": {
-        "name": "Un x100to",
-        "url": "https://open.spotify.com/album/4SKmMNd4CTjfgWLX3YpJJe"
-      },
-      "artists": [
-        {
-          "name": "La San Francisco",
-          "url": "https://open.spotify.com/artist/5PjBUzYkEvqbzBw5HtEAEr"
-        }
-      ],
-      "duration_ms": 204296,
-      "name": "Unx100to",
-      "url": "https://open.spotify.com/track/7kr36sySH1DHmWxII9fGou"
-    },
-    {
-      "added_at": "2026-07-20 18:12:10",
-      "album": {
         "name": "Cumbia Viva Sesion #13 Walter Encina",
         "url": "https://open.spotify.com/album/2aPJEbhBwr52NO4yLre2pd"
       },
@@ -1115,6 +1099,22 @@
       "duration_ms": 112762,
       "name": "El dolor de tu presencia",
       "url": "https://open.spotify.com/track/4byhAA0TOe5OdWxXVPyh9l"
+    },
+    {
+      "added_at": "2026-07-20 18:12:10",
+      "album": {
+        "name": "Un x100to",
+        "url": "https://open.spotify.com/album/4SKmMNd4CTjfgWLX3YpJJe"
+      },
+      "artists": [
+        {
+          "name": "La San Francisco",
+          "url": "https://open.spotify.com/artist/5PjBUzYkEvqbzBw5HtEAEr"
+        }
+      ],
+      "duration_ms": 204296,
+      "name": "Unx100to",
+      "url": "https://open.spotify.com/track/7kr36sySH1DHmWxII9fGou"
     },
     {
       "added_at": "2026-07-20 18:12:10",
@@ -1167,22 +1167,6 @@
     {
       "added_at": "2026-07-20 18:12:10",
       "album": {
-        "name": "Dos Veces",
-        "url": "https://open.spotify.com/album/1r06JQ4uRLVdKcTwpTlNgc"
-      },
-      "artists": [
-        {
-          "name": "La San Francisco",
-          "url": "https://open.spotify.com/artist/5PjBUzYkEvqbzBw5HtEAEr"
-        }
-      ],
-      "duration_ms": 209097,
-      "name": "Dos Veces",
-      "url": "https://open.spotify.com/track/0UG7McSo7BCbyWiAqeggFD"
-    },
-    {
-      "added_at": "2026-07-20 18:12:10",
-      "album": {
         "name": "Cumbia Viva Sesion #13 Walter Encina",
         "url": "https://open.spotify.com/album/2aPJEbhBwr52NO4yLre2pd"
       },
@@ -1199,6 +1183,22 @@
       "duration_ms": 96800,
       "name": "Dudas",
       "url": "https://open.spotify.com/track/3YHqpfq0Kd9zyF3qPFQxpO"
+    },
+    {
+      "added_at": "2026-07-20 18:12:10",
+      "album": {
+        "name": "Dos Veces",
+        "url": "https://open.spotify.com/album/1r06JQ4uRLVdKcTwpTlNgc"
+      },
+      "artists": [
+        {
+          "name": "La San Francisco",
+          "url": "https://open.spotify.com/artist/5PjBUzYkEvqbzBw5HtEAEr"
+        }
+      ],
+      "duration_ms": 209097,
+      "name": "Dos Veces",
+      "url": "https://open.spotify.com/track/0UG7McSo7BCbyWiAqeggFD"
     },
     {
       "added_at": "2026-07-20 18:12:10",
@@ -1255,22 +1255,6 @@
     {
       "added_at": "2026-07-20 18:12:10",
       "album": {
-        "name": "El Aguante Contin\u00faa...En Concierto (En Vivo)",
-        "url": "https://open.spotify.com/album/7f4w3g6dY0MSm557kPNW0a"
-      },
-      "artists": [
-        {
-          "name": "Mario Pereyra y Su Banda",
-          "url": "https://open.spotify.com/artist/6xihzJv7xtLyRc420HlM0y"
-        }
-      ],
-      "duration_ms": 137786,
-      "name": "Hasta el Sol de Hoy - En Vivo",
-      "url": "https://open.spotify.com/track/6BbXZba7DJhKqgk6F1Dswy"
-    },
-    {
-      "added_at": "2026-07-20 18:12:10",
-      "album": {
         "name": "Cumbia Viva Sesion #13 Walter Encina",
         "url": "https://open.spotify.com/album/2aPJEbhBwr52NO4yLre2pd"
       },
@@ -1307,6 +1291,22 @@
     {
       "added_at": "2026-07-20 18:12:10",
       "album": {
+        "name": "El Aguante Contin\u00faa...En Concierto (En Vivo)",
+        "url": "https://open.spotify.com/album/7f4w3g6dY0MSm557kPNW0a"
+      },
+      "artists": [
+        {
+          "name": "Mario Pereyra y Su Banda",
+          "url": "https://open.spotify.com/artist/6xihzJv7xtLyRc420HlM0y"
+        }
+      ],
+      "duration_ms": 137786,
+      "name": "Hasta el Sol de Hoy - En Vivo",
+      "url": "https://open.spotify.com/track/6BbXZba7DJhKqgk6F1Dswy"
+    },
+    {
+      "added_at": "2026-07-20 18:12:10",
+      "album": {
         "name": "Los M\u00e1s Grandes \u00c9xitos",
         "url": "https://open.spotify.com/album/4Eh3Fgofkkc7xpMyKFZYQA"
       },
@@ -1339,22 +1339,6 @@
     {
       "added_at": "2026-07-20 18:12:10",
       "album": {
-        "name": "Solo",
-        "url": "https://open.spotify.com/album/3KHwSLop7v3T5egeuXjL9n"
-      },
-      "artists": [
-        {
-          "name": "Mario Luis",
-          "url": "https://open.spotify.com/artist/13KeE3TnUrYh367HJu0sMx"
-        }
-      ],
-      "duration_ms": 196414,
-      "name": "Voy a Olvidarme de M\u00ed",
-      "url": "https://open.spotify.com/track/2YCQpCXM0ebgdFLql30VDh"
-    },
-    {
-      "added_at": "2026-07-20 18:12:10",
-      "album": {
         "name": "Cumbia Viva Sesion #13 Walter Encina",
         "url": "https://open.spotify.com/album/2aPJEbhBwr52NO4yLre2pd"
       },
@@ -1371,6 +1355,22 @@
       "duration_ms": 87640,
       "name": "No me di cuenta",
       "url": "https://open.spotify.com/track/3fvwqDyUm3A4mDQ1Q2SoZn"
+    },
+    {
+      "added_at": "2026-07-20 18:12:10",
+      "album": {
+        "name": "No se va",
+        "url": "https://open.spotify.com/album/63V74xuPVLpdnvo2PYWvb0"
+      },
+      "artists": [
+        {
+          "name": "Coty Hern\u00e1ndez",
+          "url": "https://open.spotify.com/artist/6yX2GzaudljEEBKfMZpOXE"
+        }
+      ],
+      "duration_ms": 258937,
+      "name": "No se va",
+      "url": "https://open.spotify.com/track/26PMjLpk76BS1bCKAfz4iG"
     }
   ],
   "unique_name": "Cumbia Santafesina",

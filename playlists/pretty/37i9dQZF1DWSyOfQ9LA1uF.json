@@ -1,12 +1,12 @@
 {
   "description": "Bedroom bootlegs and electroclash gems. Cover: MGMT",
-  "num_followers": 82114,
+  "num_followers": 82118,
   "original_name": "Bloghouse",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMksDd1AJMB8EdmsaEU7C6glwEIE",
+  "snapshot_id": "AAAAABBXaxDYyvHr9XGgZ2ls8Qwh2r5z",
   "tracks": [
     {
       "added_at": "2024-08-08 18:53:25",
@@ -743,6 +743,22 @@
     {
       "added_at": "2024-08-08 18:53:25",
       "album": {
+        "name": "II",
+        "url": "https://open.spotify.com/album/2wBocslSoTkKR57uvqkdhf"
+      },
+      "artists": [
+        {
+          "name": "Knightlife",
+          "url": "https://open.spotify.com/artist/5NteBfpzjcVerc1OK9XelJ"
+        }
+      ],
+      "duration_ms": 257613,
+      "name": "Discotirso",
+      "url": "https://open.spotify.com/track/2wPFKEHst1xNzoOa9qvN3B"
+    },
+    {
+      "added_at": "2024-08-08 18:53:25",
+      "album": {
         "name": "Hands: Bonus Disc",
         "url": "https://open.spotify.com/album/7yxVBOqeXa8cIFwPLsxS7c"
       },
@@ -759,22 +775,6 @@
       "duration_ms": 386149,
       "name": "Stuck On Repeat - Fake Blood Mix",
       "url": "https://open.spotify.com/track/24y567q7DSKBwTPIkooH2K"
-    },
-    {
-      "added_at": "2024-08-08 18:53:25",
-      "album": {
-        "name": "II",
-        "url": "https://open.spotify.com/album/2wBocslSoTkKR57uvqkdhf"
-      },
-      "artists": [
-        {
-          "name": "Knightlife",
-          "url": "https://open.spotify.com/artist/5NteBfpzjcVerc1OK9XelJ"
-        }
-      ],
-      "duration_ms": 257613,
-      "name": "Discotirso",
-      "url": "https://open.spotify.com/track/2wPFKEHst1xNzoOa9qvN3B"
     },
     {
       "added_at": "2024-08-08 18:53:25",
@@ -867,6 +867,22 @@
     {
       "added_at": "2024-08-08 18:53:25",
       "album": {
+        "name": "Next of Kin - EP",
+        "url": "https://open.spotify.com/album/5Sexq80a1kkKBPsjwaPh2y"
+      },
+      "artists": [
+        {
+          "name": "Surkin",
+          "url": "https://open.spotify.com/artist/1XqqyIQYMonHgllb1uysL3"
+        }
+      ],
+      "duration_ms": 300386,
+      "name": "White Knight Two",
+      "url": "https://open.spotify.com/track/0VJT2RyHs2joPJhd64CWhZ"
+    },
+    {
+      "added_at": "2024-08-08 18:53:25",
+      "album": {
         "name": "Dudun-Dun Remixes",
         "url": "https://open.spotify.com/album/3sZT4abziQKpGIxRPPzmFt"
       },
@@ -883,22 +899,6 @@
       "duration_ms": 312386,
       "name": "Dudun-Dun - MSTRKRFT Remix",
       "url": "https://open.spotify.com/track/722dkNkvj99Pm9f3ch4IJQ"
-    },
-    {
-      "added_at": "2024-08-08 18:53:25",
-      "album": {
-        "name": "Next of Kin - EP",
-        "url": "https://open.spotify.com/album/5Sexq80a1kkKBPsjwaPh2y"
-      },
-      "artists": [
-        {
-          "name": "Surkin",
-          "url": "https://open.spotify.com/artist/1XqqyIQYMonHgllb1uysL3"
-        }
-      ],
-      "duration_ms": 300386,
-      "name": "White Knight Two",
-      "url": "https://open.spotify.com/track/0VJT2RyHs2joPJhd64CWhZ"
     },
     {
       "added_at": "2024-08-08 18:53:25",
@@ -1323,18 +1323,18 @@
     {
       "added_at": "2024-08-08 18:53:25",
       "album": {
-        "name": "Mosaik",
-        "url": "https://open.spotify.com/album/5joNe9uuYWY9GjJlpASff2"
+        "name": "Cansei De Ser Sexy",
+        "url": "https://open.spotify.com/album/6IiKo8hbnqheYfEHaEmHoz"
       },
       "artists": [
         {
-          "name": "Siriusmo",
-          "url": "https://open.spotify.com/artist/22680B8sUdq6bL6nQaJfwg"
+          "name": "CSS",
+          "url": "https://open.spotify.com/artist/2K13AVg3bFpHSxDM1vJ0qA"
         }
       ],
-      "duration_ms": 247826,
-      "name": "Nights Off",
-      "url": "https://open.spotify.com/track/3UubSlnwOhvZQq4lyCzTJG"
+      "duration_ms": 187026,
+      "name": "Music Is My Hot, Hot Sex",
+      "url": "https://open.spotify.com/track/6M2iIzUzlea2yZROhTlxDl"
     }
   ],
   "unique_name": "Bloghouse",

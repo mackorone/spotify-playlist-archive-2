@@ -4,7 +4,7 @@
 
 > The hottest out the South\. Cover: Jeezy
 
-3,084 songs - 5 day 23 hr 9 min
+3,085 songs - 5 day 23 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1793,6 +1793,7 @@
 | [Mundo](https://open.spotify.com/track/4sNclT17s1pL7R3n9XBMqg) | [BashfortheWorld](https://open.spotify.com/artist/2304Hcgi7OV6YL5Omhx6A4) | [Mundo](https://open.spotify.com/album/5zxtWXOO9F7DhU1iwOgWN8) | 2:33 | 2023-06-30 | 2023-07-15 |
 | [Munyun](https://open.spotify.com/track/76nPNtQqzXWeKUZuOLdtWJ) | [Bankroll Ni](https://open.spotify.com/artist/6557ikOFsjiDmV7gjHYuiD) | [Throw Aways](https://open.spotify.com/album/6eBzOnSReb75Fg0sXMhXJG) | 2:24 | 2026-10-23 | 2026-11-20 |
 | [Murda](https://open.spotify.com/track/3orAdhaGP0RhjMN3f8B8Im) | [Lil Yachty](https://open.spotify.com/artist/6icQOAFXDZKsumw3YXyusw) | [Murda](https://open.spotify.com/album/61HXHoLc5tFcNufvi62ESk) | 2:01 | 2025-06-06 | 2025-06-28 |
+| [Murda Bend](https://open.spotify.com/track/5TF2lc59nHMCrIDaACcrQo) | [jhonniedamnd](https://open.spotify.com/artist/7qWZ7Mw71hkXKztqoEy727) | [The Day Hell Broke Loose](https://open.spotify.com/album/3w1wdrwxbyD4i75KyQrIrh) | 2:29 | 2026-12-21 |  |
 | [Murda Dance](https://open.spotify.com/track/6ihxjAERDSNmdJ4f0rWula) | [Loe Shimmy](https://open.spotify.com/artist/6UIpxj5ggLdOebFVCOxVax) | [Murda Dance](https://open.spotify.com/album/56hosLfEyOTiEhsaAZyyWV) | 2:12 | 2023-11-17 | 2023-12-02 |
 | [MURDER](https://open.spotify.com/track/11MIbPR5dJcq8CXKI7ArIT) | [Duke Deuce](https://open.spotify.com/artist/24zj84GShUIcBQYq6VpOYW) | [MURDER](https://open.spotify.com/album/2eFBnPVOjFSjm0Vi7qCGEn) | 3:02 | 2024-02-09 | 2024-02-17 |
 | [Murder & Millions](https://open.spotify.com/track/27RWVlCet2iZlGciBETorw) | [Key Glock](https://open.spotify.com/artist/0RESbWvOMyua0yuyVrztJ5) | [Murder & Millions](https://open.spotify.com/album/5Rkqhaapzmtrpv09cdAHWg) | 2:30 | 2023-10-20 | 2024-03-16 |

@@ -1,12 +1,12 @@
 {
   "description": "The best new indie music, indie folk &amp; rock discoveries. Fresh songs for your daily chill, focus and road trips. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists. Updated daily with new releases \u2014 hit save to stay tuned!",
-  "num_followers": 1347,
+  "num_followers": 1346,
   "original_name": "New Indie Music",
   "owner": {
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAaibG1XYwI7C73F2usPFybgx61XX8K",
+  "snapshot_id": "AAAajSRvIMRgZC755iWR56hoGy41tGmr",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -2779,6 +2779,74 @@
       "duration_ms": 182309,
       "name": "Out of My Mind",
       "url": "https://open.spotify.com/track/5aCoGafNwrt4Yie562V53L"
+    },
+    {
+      "added_at": "2026-12-21 13:50:54",
+      "album": {
+        "name": "Rembobine-moi",
+        "url": "https://open.spotify.com/album/3bvIjj3tkCWLFrMH32COmi"
+      },
+      "artists": [
+        {
+          "name": "Milou M",
+          "url": "https://open.spotify.com/artist/0ny6L0NpxUE2pqhOU7dKuz"
+        }
+      ],
+      "duration_ms": 270408,
+      "name": "Rembobine-moi",
+      "url": "https://open.spotify.com/track/6XOiJXHkMn4t49jawvNUSW"
+    },
+    {
+      "added_at": "2026-12-21 13:51:07",
+      "album": {
+        "name": "Liebst du mich",
+        "url": "https://open.spotify.com/album/21l3jfmJ9oyRUXiN0Hzmhw"
+      },
+      "artists": [
+        {
+          "name": "K3\u00d8",
+          "url": "https://open.spotify.com/artist/45bezWABMpll8ZGL5ScmAU"
+        }
+      ],
+      "duration_ms": 228000,
+      "name": "Liebst du mich",
+      "url": "https://open.spotify.com/track/6MB6EHqvHDPhqKBgmpPDaX"
+    },
+    {
+      "added_at": "2026-12-21 13:51:13",
+      "album": {
+        "name": "KIMBIA FREE",
+        "url": "https://open.spotify.com/album/79eGJ5OTfKDAFuRllmR3Bg"
+      },
+      "artists": [
+        {
+          "name": "Prova MI",
+          "url": "https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb"
+        },
+        {
+          "name": "001 BEST",
+          "url": "https://open.spotify.com/artist/6TRNSImrwuzqY01nZHXiSn"
+        }
+      ],
+      "duration_ms": 193095,
+      "name": "KIMBIA FREE",
+      "url": "https://open.spotify.com/track/4Oq3UwrfcyOYqCj8TFv1H6"
+    },
+    {
+      "added_at": "2026-12-21 13:51:15",
+      "album": {
+        "name": "Exquisito azul",
+        "url": "https://open.spotify.com/album/1fwCq4o9JlsEiaOvJDA5Y0"
+      },
+      "artists": [
+        {
+          "name": "Paz Aguado",
+          "url": "https://open.spotify.com/artist/2gcStVZEhytMWknRl11cPJ"
+        }
+      ],
+      "duration_ms": 289000,
+      "name": "OTRA VIDA",
+      "url": "https://open.spotify.com/track/1rC1WQGKA8GAbHAuIs3Ewj"
     }
   ],
   "unique_name": "New Indie Music",

@@ -4,7 +4,7 @@
 
 > albums i plan to listen to eventually
 
-1,308 songs - 3 day 12 hr 27 min
+1,310 songs - 3 day 12 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -200,6 +200,7 @@
 | [Cactus People](https://open.spotify.com/track/50G4xuYM2BW4Z16N7ZHlPV) | [Mega Bog](https://open.spotify.com/artist/0zodxoaogKBIOzB0c0zFUO) | [End of Everything](https://open.spotify.com/album/0WXRuxDKpoZgbBeEsD2Umx) | 3:30 | 2025-09-09 |  |
 | [Cahokia](https://open.spotify.com/track/781baBciZsHt75pVTbpqoC) | [Greg Freeman](https://open.spotify.com/artist/7naOvlP3zuvwVn7hiSeGwJ) | [All Set The Bone](https://open.spotify.com/album/2uTMERh6Ta40fBW2aKTjtQ) | 4:32 | 2026-12-02 |  |
 | [Campaign For A Better Weekend](https://open.spotify.com/track/4uhzzCL0TORCcuKEVtUCO7) | [Bomb the Music Industry!](https://open.spotify.com/artist/7mmU5GuOoyxoBAgOZkSVj7) | [Vacation](https://open.spotify.com/album/2JSyzRorOlJzUS4FqWkaBt) | 4:54 | 2024-01-17 |  |
+| [Can We Be Still](https://open.spotify.com/track/53IL2k0wbwp3da8ZkePiJ9) | [Georgia Harmer](https://open.spotify.com/artist/3I7KBuz60UYfMzBbPcqrU4) | [Eye of the Storm](https://open.spotify.com/album/77VQ2I9lStc8xdvLCra1RE) | 3:54 | 2026-12-22 |  |
 | [Can't Face Another One](https://open.spotify.com/track/30NYedLY0oYNxAHne8NePL) | [Nation of Language](https://open.spotify.com/artist/5JWBow4ywgKNQ5HBxY8hcz) | [Dance Called Memory](https://open.spotify.com/album/2fNPTFiU2sCY9m6tv3Ucqa) | 3:52 | 2026-07-05 |  |
 | [Can't Get Enough \- 2015 Remaster](https://open.spotify.com/track/51pAliCZ3Mm7jiqgk12O5R) | [Bad Company](https://open.spotify.com/artist/5AEG63ajney2BoDXi0Vb84) | [Bad Company \(Remastered\)](https://open.spotify.com/album/5VknaZWiywvQJMpPOfB6tA) | 4:16 | 2022-05-18 |  |
 | [Can't Stand It](https://open.spotify.com/track/1QBbFLiBCOElhEJVhsMNcl) | [Wilco](https://open.spotify.com/artist/2QoU3awHVdcHS8LrZEKvSM) | [Summerteeth](https://open.spotify.com/album/1JpaFJzzcsiulO6MdIcQdK) | 3:46 | 2023-04-19 | 2023-07-19 |
@@ -696,6 +697,7 @@
 | [Manhattan](https://open.spotify.com/track/0dYTYyBD0j1neoklCctt1s) | [Jerskin Fendrix](https://open.spotify.com/artist/42ktBPs67SvwvkWZDtn6TW) | [Winterreise](https://open.spotify.com/album/23tjIW6fzlYMWfc55QHSAs) | 7:26 | 2024-03-25 | 2024-06-10 |
 | [Manifesto](https://open.spotify.com/track/5i2859ZJXGPOzDwdZSOMiH) | [Roxy Music](https://open.spotify.com/artist/3fhOTtm0LBJ3Ojn4hIljLo) | [Manifesto](https://open.spotify.com/album/1LDD2nUQ17tm1WMchsevtp) | 5:29 | 2026-04-17 |  |
 | [Manning Fireworks](https://open.spotify.com/track/6Ge9RrMoV65nlpjQ5YJOut) | [MJ Lenderman](https://open.spotify.com/artist/4tK6Z8fK7Sc9133byjPGIT) | [Manning Fireworks](https://open.spotify.com/album/1bKiiYGt1fzm9YMlTnUqpN) | 2:59 | 2024-09-09 | 2025-01-04 |
+| [Mantra III](https://open.spotify.com/track/6mRHnFm6wSWFSTceuOqIUk) | [mary in the junkyard](https://open.spotify.com/artist/48Kc3HRodbvm5ropMf9B6M) | [Role Model Hermit](https://open.spotify.com/album/0r5nmjIvD8FmcgWsILF1Eh) | 2:41 | 2026-12-22 |  |
 | [Marathon](https://open.spotify.com/track/6puUGAjOIgcyfrHsXX7KcE) | [Brittle Brian](https://open.spotify.com/artist/4CfYfkJD8Q8ct0nAi0S83z) | [Biodiesel](https://open.spotify.com/album/2pcbZi4lBGfNGhkCbiqnY3) | 2:58 | 2026-12-12 |  |
 | [Marching Bands of Manhattan](https://open.spotify.com/track/7xBWYN1Dzciatr34K6sfDh) | [Death Cab for Cutie](https://open.spotify.com/artist/0YrtvWJMgSdVrk3SfNjTbx) | [Plans](https://open.spotify.com/album/1NFGnxmeIEBakre4DvLaJq) | 4:12 | 2025-03-29 | 2025-06-22 |
 | [Margaret vs\. Pauline](https://open.spotify.com/track/7zp9Uj66my5wUpdH1FTfy9) | [Neko Case](https://open.spotify.com/artist/4Cedjq5BQL3MhapRvDpFED) | [Fox Confessor Brings The Flood \(Bonus Track Version\)](https://open.spotify.com/album/5yIiFmVkza1N3ddMtftxIZ) | 2:52 | 2023-02-21 | 2023-12-14 |

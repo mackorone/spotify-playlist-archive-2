@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWjGdmeTyeJ6.md) - [plain]
 
 > The best new music from independent artists and labels\.  Featuring Sasha Cee\. Curated with love by human Spotify editors.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,231,777 likes - 100 songs - 5 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,231,790 likes - 100 songs - 5 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWjGdmeTyeJ6.md) - [plain]
 | 99 | [Pero Me Dañaste](https://open.spotify.com/track/1qKXwfvMYIxFFl8RPCjXoQ) | [Ilusion Eterno](https://open.spotify.com/artist/3GEugx6A35ghkZEGQhliaK) | [Pero Me Dañaste](https://open.spotify.com/album/6QBAPBBqfkK02HsaQEhskQ) | 3:34 |
 | 100 | [I'm Good](https://open.spotify.com/track/1jJvJjndEogv7O2S1UEuKg) | [SparkTheGreat](https://open.spotify.com/artist/4NEPpfhGHRKdtUXEAIXgDK), [2KYAYO](https://open.spotify.com/artist/1eW5lktdyuTB8UC097KGx0) | [I'm Good](https://open.spotify.com/album/43wfJTnTFhn80iIqcn0Sf2) | 2:18 |
 
-Snapshot ID: `AAAAAMFVDzuo1dBx6VHyYlZItnvvRch2`
+Snapshot ID: `AAAAAItfixK4TVwyWOPlyinW94Uw7uWy`

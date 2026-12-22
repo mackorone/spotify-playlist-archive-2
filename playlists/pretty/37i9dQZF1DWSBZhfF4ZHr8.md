@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSBZhfF4ZHr8.md) - [plain]
 
 > Les meilleures nouveautés de la variété française avec Adèle Castillon.
 
-[Spotify](https://open.spotify.com/user/spotify) - 286,794 likes - 50 songs - 2 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 286,763 likes - 50 songs - 2 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSBZhfF4ZHr8.md) - [plain]
 | 49 | [Dimanche en décembre](https://open.spotify.com/track/45ZVxPo14m0Wzw69l37bDh) | [Ouidad](https://open.spotify.com/artist/7lPt4PyRpBvznm3LDZW1El) | [CHAOS](https://open.spotify.com/album/5gCwnZCt5IhnOWWbzULhQj) | 2:27 |
 | 50 | [Bisou magique](https://open.spotify.com/track/6BBGX70MXyvULQBYe5p5Cn) | [Paolo.](https://open.spotify.com/artist/1UrkKlrHZfYlz4vhXeDRF4) | [DERNIÈRE ESCALE](https://open.spotify.com/album/0KbIZnpS4dbACzYpusGP96) | 3:00 |
 
-Snapshot ID: `AAAAACBz28La7roD9EVYSU1KqDs/wuFy`
+Snapshot ID: `AAAAAHB5Bri1+jQEfAhnJaXN53IQcaod`

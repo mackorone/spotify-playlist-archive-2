@@ -1,12 +1,12 @@
 {
   "description": "Timeless & classic Arabic songs. Cover: Warda",
-  "num_followers": 131864,
+  "num_followers": 131956,
   "original_name": "Arabic Classics",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACvYv1H7BjfFOycVlmx/Jlf1ibjt",
+  "snapshot_id": "AAAAAKzqLojvIlwOhC/GueSqpnuAObPm",
   "tracks": [
     {
       "added_at": "2025-09-15 06:53:21",
@@ -387,18 +387,18 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Master of Andalusian Folklore: Traditional Syrian Songs",
-        "url": "https://open.spotify.com/album/3vnpDLv3yONaJBcs3Du2HN"
+        "name": "Ana Moush Kafer",
+        "url": "https://open.spotify.com/album/4A3pPnIVNk84KqJODnLu7N"
       },
       "artists": [
         {
-          "name": "Sabah Fakhri",
-          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
+          "name": "Ziad Rahbani",
+          "url": "https://open.spotify.com/artist/56F07EgoDt7uxzQUb6HZnT"
         }
       ],
-      "duration_ms": 160413,
-      "name": "Ya Tera Tiri",
-      "url": "https://open.spotify.com/track/2jhP3W3ihZZ5VqBtYWtAoJ"
+      "duration_ms": 303666,
+      "name": "Ana Moush Kafer - 2008 Remastered",
+      "url": "https://open.spotify.com/track/6BE0jeBho94oFSeF3a3nmP"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -419,18 +419,18 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Ana Moush Kafer",
-        "url": "https://open.spotify.com/album/4A3pPnIVNk84KqJODnLu7N"
+        "name": "Master of Andalusian Folklore: Traditional Syrian Songs",
+        "url": "https://open.spotify.com/album/3vnpDLv3yONaJBcs3Du2HN"
       },
       "artists": [
         {
-          "name": "Ziad Rahbani",
-          "url": "https://open.spotify.com/artist/56F07EgoDt7uxzQUb6HZnT"
+          "name": "Sabah Fakhri",
+          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
         }
       ],
-      "duration_ms": 303666,
-      "name": "Ana Moush Kafer - 2008 Remastered",
-      "url": "https://open.spotify.com/track/6BE0jeBho94oFSeF3a3nmP"
+      "duration_ms": 160413,
+      "name": "Ya Tera Tiri",
+      "url": "https://open.spotify.com/track/2jhP3W3ihZZ5VqBtYWtAoJ"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -983,26 +983,18 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "King of Al Houwara, Vol. 5",
-        "url": "https://open.spotify.com/album/5yI95WEND0I52ephQ6SqjV"
+        "name": "Rawae'a Sabah Fakhri",
+        "url": "https://open.spotify.com/album/4ApaCr7XP2xblaNjyh34Tg"
       },
       "artists": [
         {
-          "name": "Alain Merheb",
-          "url": "https://open.spotify.com/artist/5E5MDX191b6nQbOpwA3k8I"
-        },
-        {
-          "name": "Boutros Nasrallah",
-          "url": "https://open.spotify.com/artist/7HtC5YxMSK0cKRPRC8X1Jk"
-        },
-        {
-          "name": "Folklore",
-          "url": "https://open.spotify.com/artist/5ZKwyrw4LcRI7FI0Wuqw0G"
+          "name": "Sabah Fakhri",
+          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
         }
       ],
-      "duration_ms": 424840,
-      "name": "Houwaret El Abraj",
-      "url": "https://open.spotify.com/track/3LGlf7bezYOiE0M63Nr1up"
+      "duration_ms": 374026,
+      "name": "Fouq annakhl",
+      "url": "https://open.spotify.com/track/5TLnM9z7xmVMf8ZTrZmz6n"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -1047,18 +1039,26 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Rawae'a Sabah Fakhri",
-        "url": "https://open.spotify.com/album/4ApaCr7XP2xblaNjyh34Tg"
+        "name": "King of Al Houwara, Vol. 5",
+        "url": "https://open.spotify.com/album/5yI95WEND0I52ephQ6SqjV"
       },
       "artists": [
         {
-          "name": "Sabah Fakhri",
-          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
+          "name": "Alain Merheb",
+          "url": "https://open.spotify.com/artist/5E5MDX191b6nQbOpwA3k8I"
+        },
+        {
+          "name": "Boutros Nasrallah",
+          "url": "https://open.spotify.com/artist/7HtC5YxMSK0cKRPRC8X1Jk"
+        },
+        {
+          "name": "Folklore",
+          "url": "https://open.spotify.com/artist/5ZKwyrw4LcRI7FI0Wuqw0G"
         }
       ],
-      "duration_ms": 374026,
-      "name": "Fouq annakhl",
-      "url": "https://open.spotify.com/track/5TLnM9z7xmVMf8ZTrZmz6n"
+      "duration_ms": 424840,
+      "name": "Houwaret El Abraj",
+      "url": "https://open.spotify.com/track/3LGlf7bezYOiE0M63Nr1up"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -1167,26 +1167,6 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "The Best of Azar Habib",
-        "url": "https://open.spotify.com/album/75K9b6RIaQDITEOuVvZULV"
-      },
-      "artists": [
-        {
-          "name": "Azar Habib",
-          "url": "https://open.spotify.com/artist/1WFcnIsCqBkVYOjqNtZ5xX"
-        },
-        {
-          "name": "Youness Al Eben",
-          "url": "https://open.spotify.com/artist/7B998bAW7QS8Oij1onMYLe"
-        }
-      ],
-      "duration_ms": 329280,
-      "name": "Etuel Omrak 2",
-      "url": "https://open.spotify.com/track/6kLj4NqXvD9vraba7ZXSZY"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
         "name": "Best of Salwa El Katrib, Vol. 1",
         "url": "https://open.spotify.com/album/7kMpg8lI54ZigyqKCxkvYQ"
       },
@@ -1203,6 +1183,26 @@
       "duration_ms": 187026,
       "name": "Ya Miyet Halla",
       "url": "https://open.spotify.com/track/3gJrHg4YpvfsaNkIlW1YMM"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
+        "name": "The Best of Azar Habib",
+        "url": "https://open.spotify.com/album/75K9b6RIaQDITEOuVvZULV"
+      },
+      "artists": [
+        {
+          "name": "Azar Habib",
+          "url": "https://open.spotify.com/artist/1WFcnIsCqBkVYOjqNtZ5xX"
+        },
+        {
+          "name": "Youness Al Eben",
+          "url": "https://open.spotify.com/artist/7B998bAW7QS8Oij1onMYLe"
+        }
+      ],
+      "duration_ms": 329280,
+      "name": "Etuel Omrak 2",
+      "url": "https://open.spotify.com/track/6kLj4NqXvD9vraba7ZXSZY"
     },
     {
       "added_at": "2025-09-15 06:53:21",

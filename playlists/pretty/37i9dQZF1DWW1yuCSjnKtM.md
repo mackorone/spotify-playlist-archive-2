@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW1yuCSjnKtM.md) - [plain]
 
 > Just remember ALL CAPS when you spell the man name...
 
-[Spotify](https://open.spotify.com/user/spotify) - 221,061 likes - 60 songs - 3 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 221,046 likes - 60 songs - 3 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW1yuCSjnKtM.md) - [plain]
 | 59 | [HOW TO SAVE A LIFE](https://open.spotify.com/track/10GIpT7gdfHaiJNCJ98Q1S) | [Sam Tompkins](https://open.spotify.com/artist/04uu8U3I1h26Fp2NBkPTRZ) | [HOW TO SAVE A LIFE](https://open.spotify.com/album/3Brt0TZSCu5y43Pd3Jdb0a) | 3:19 |
 | 60 | [iloveitiloveitiloveit](https://open.spotify.com/track/4ek0oGBCJal4Gxz8zEnMjn) | [Bella Kay](https://open.spotify.com/artist/4Z8MrrKMBHMPa8d04Ivur8) | [My Reckless Abandon](https://open.spotify.com/album/3Es4jQPv1emwM2zP1ZisIM) | 3:03 |
 
-Snapshot ID: `AAAAACYcOrh4TwplPUE/34XCYGmrMVhj`
+Snapshot ID: `AAAAAC2Uo8K9sECVKp56KxDE67JiTyoH`

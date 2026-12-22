@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/2fEpJ8cYYNOZXDpwysSpHg">Natania</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-163 songs - 7 hr 39 min
+164 songs - 7 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -92,6 +92,7 @@
 | [King Of The Jungle](https://open.spotify.com/track/4wIf7JumiBvOO6ovqXd1oZ) | [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX), [David Arkwright](https://open.spotify.com/artist/6tycTl3BdncKN9ubgueSeu) | [King Of The Jungle](https://open.spotify.com/album/1johgvxYoiec7sJ2fJfAkb) | 2:40 | 2025-12-19 |  |
 | [King Of The Jungle](https://open.spotify.com/track/7wEOwZ7aB7AmVaUysX4vXF) | [Natania Lalwani](https://open.spotify.com/artist/5Wqy1LMnrr4jeVl0F1ITvW), [David Arkwright](https://open.spotify.com/artist/6tycTl3BdncKN9ubgueSeu) | [King Of The Jungle](https://open.spotify.com/album/5sWsG2Z675inKrJTuVq2nS) | 2:40 | 2025-07-03 | 2025-12-20 |
 | [Know It All](https://open.spotify.com/track/3Cz2bZfizFW0U8cx6t1wvh) | [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX) | [Know It All](https://open.spotify.com/album/7LNpTOGheoilpLN4ZwfLEU) | 4:23 | 2025-07-03 |  |
+| [Know My Name](https://open.spotify.com/track/3s2YCL5LHLzXWbw7ezQru3) | [True Damage](https://open.spotify.com/artist/7xX15v6ahAkcT14kHfB9wB), [League of Legends](https://open.spotify.com/artist/47mIJdHORyRerp4os813jD), [Sofía Reyes](https://open.spotify.com/artist/0haZhu4fFKt0Ag94kZDiz2), [VIC MENSA](https://open.spotify.com/artist/27w1NoOLMX7tJMYqcetPyG), [Coco Jones](https://open.spotify.com/artist/4DHLoiIqFYYFjH09WduvFd), [SOYEON](https://open.spotify.com/artist/6Xg22wJOAcnvPUfk5WvODH), [i\-dle](https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx) | [Know My Name](https://open.spotify.com/album/5CfKcRzU4j7AyZ5CwyJ2Ut) | 3:32 | 2026-12-21 |  |
 | [Lemonade](https://open.spotify.com/track/4Wu9oOCp1ITsfpEAqC83bQ) | [Jesse McCartney](https://open.spotify.com/artist/2Hjj68yyUPiC0HKEOigcEp) | [New Stage](https://open.spotify.com/album/29ZHoZziuOvmkSArdiUXAw) | 3:02 | 2025-07-03 |  |
 | [Let's Go](https://open.spotify.com/track/6IHFvyAoX5nOOYXM4UgJw4) | [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX) | [Pick It Up](https://open.spotify.com/album/4zdZUbWtKovFIko0m2n5bq) | 2:27 | 2025-07-03 |  |
 | [Liar For A Living \- from the Smurfs Movie Soundtrack](https://open.spotify.com/track/0Oj1231mF3nq7ASDiH2q6g) | [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX) | [Smurfs Movie Soundtrack \(Music From & Inspired By\)](https://open.spotify.com/album/1WWC30whzWg114IF0EEcRx) | 3:29 | 2025-07-17 |  |

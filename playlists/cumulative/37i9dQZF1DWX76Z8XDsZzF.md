@@ -4,7 +4,7 @@
 
 > Sit back, and chill with Bollywood's easygoing hits\. Cover \- Param Sundari
 
-117 songs - 8 hr 30 min
+118 songs - 8 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -101,6 +101,7 @@
 | [Tera Hoke Rahoon](https://open.spotify.com/track/3ZCImUbs20HkhYkCoU6cNy) | [Arijit Singh](https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw) | [Behen Hogi Teri \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3dWNNb4rCVaGFO897I1OGH) | 3:24 | 2026-02-25 |  |
 | [Tera Mera Rishta \- Original Version](https://open.spotify.com/track/23T4WcVkvuaAEOgXr848i1) | [Pritam](https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU), [Mustafa Zahid](https://open.spotify.com/artist/71oGOxg5ez52Hh1Ye41A98), [Sayeed Quadri](https://open.spotify.com/artist/2pGRniGOJSOvYoK3dGaBb8) | [Awarapan \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7a7eM4QH71vqwvga5NrgiD) | 5:47 | 2026-07-20 |  |
 | [Tera Mera Saath \(From "Do Deewane Seher Mein"\)](https://open.spotify.com/track/2NjlLOzv5XzDkmrMWgtTpI) | [TUSHAR JOSHI](https://open.spotify.com/artist/324yz9K4ufBcGkcgUhTiHH), [Sumedha Karmahe](https://open.spotify.com/artist/4MEdY6uFLSNWHq4kKrDx4j), [White Noise Collectives](https://open.spotify.com/artist/73vvjIbxF9MP8VZG3tthUC), [Priya Saraiya](https://open.spotify.com/artist/6q29t5RuXxlBuqIZsOMQss) | [Tera Mera Saath \(From "Do Deewane Seher Mein"\)](https://open.spotify.com/album/6hPtuQSdhlfxJCkjdP4HRM) | 4:02 | 2026-01-29 | 2026-03-20 |
+| [Tere Bina Piya](https://open.spotify.com/track/5uqcDtk8jX86C1KPWuyMxx) | [Sachin\-Jigar](https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO), [Sonu Nigam](https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2), [Shreya Ghoshal](https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy), [Priya Saraiya](https://open.spotify.com/artist/6q29t5RuXxlBuqIZsOMQss) | [KING](https://open.spotify.com/album/4jwlRm5FNPIfTehYDvu1si) | 3:56 | 2026-12-21 |  |
 | [Tere Ishk Mein \(From "Tere Ishk Mein"\)](https://open.spotify.com/track/39aHB0LHPLDZNwVhMf3DNH) | [A.R\. Rahman](https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG), [Arijit Singh](https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw), [Irshad Kamil](https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP) | [Tere Ishk Mein \(From "Tere Ishk Mein"\)](https://open.spotify.com/album/3abedjI3sFEqUI7hNu0yzF) | 5:50 | 2025-10-18 | 2025-12-18 |
 | [Teri Jhuki Nazar](https://open.spotify.com/track/3beYHVCFKzbdNjJqjKeYpM) | [Pritam](https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU), [Shafqat Amanat Ali](https://open.spotify.com/artist/5SuRAj1A9FEHj5NxS86YAm), [Sayeed Quadri](https://open.spotify.com/artist/2pGRniGOJSOvYoK3dGaBb8) | [Murder 3 \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/59mJQyT1wOf5irSqfJNI43) | 4:39 | 2025-10-15 |  |
 | [Thodi Der](https://open.spotify.com/track/5h4HUJcttHP0EuMLLdfXyO) | [Farhan Saeed](https://open.spotify.com/artist/1W67L8OH9z7C3b9YJJbVYq), [Shreya Ghoshal](https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy), [Kumaar](https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk) | [Half Girlfriend \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6MJDmQZ0BDR3pw6m2oFc03) | 4:56 | 2025-10-15 |  |

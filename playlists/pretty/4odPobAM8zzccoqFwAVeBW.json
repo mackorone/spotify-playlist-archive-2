@@ -6,8 +6,40 @@
     "name": "Cargo Independent Distribution",
     "url": "https://open.spotify.com/user/cargorecords"
   },
-  "snapshot_id": "AABPiEQbbJ4EqWPJmfMGMBq0DygnGaPN",
+  "snapshot_id": "AABPi3rkq1fpXvoWE1pX2MOXeykOHegO",
   "tracks": [
+    {
+      "added_at": "2026-12-21 16:00:56",
+      "album": {
+        "name": "CHAOS & ROT",
+        "url": "https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs"
+      },
+      "artists": [
+        {
+          "name": "Gallows",
+          "url": "https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu"
+        }
+      ],
+      "duration_ms": 191171,
+      "name": "CHAOS",
+      "url": "https://open.spotify.com/track/4RSVuWQOWSvi2NDnFBExYg"
+    },
+    {
+      "added_at": "2026-12-21 16:00:59",
+      "album": {
+        "name": "CHAOS & ROT",
+        "url": "https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs"
+      },
+      "artists": [
+        {
+          "name": "Gallows",
+          "url": "https://open.spotify.com/artist/0LpwbxbT8dPiqUnul4ngzu"
+        }
+      ],
+      "duration_ms": 78906,
+      "name": "ROT",
+      "url": "https://open.spotify.com/track/33dLXlcwZqmYNxNZ7fRFm3"
+    },
     {
       "added_at": "2026-12-11 11:26:54",
       "album": {

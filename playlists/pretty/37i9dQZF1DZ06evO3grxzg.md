@@ -4,16 +4,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3grxzg.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 232,701 likes - 50 songs - 2 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 232,685 likes - 50 songs - 2 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Santería](https://open.spotify.com/track/6h3e3vc3bzGqAtEPV7vh2s) | [Lola Indigo](https://open.spotify.com/artist/3bvfu2KAve4lPHrhEFDZna), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB), [Denise Rosenthal](https://open.spotify.com/artist/73SBwOgH6mrS09OyFHdR62) | [Akelarre \(Edición Especial\)](https://open.spotify.com/album/1P0QSEfymaBrUl1h0uDcx0) | 3:04 |
 | 2 | [Paranoia](https://open.spotify.com/track/3fteNuQG0KtROKx1Egd5NT) | [Steve Aoki](https://open.spotify.com/artist/77AiFEVeAVj2ORpC85QVJs), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [HiROQUEST 2: Double Helix](https://open.spotify.com/album/4pkSnhESY9LSZUk1n0pLTT) | 3:00 |
-| 3 | [Mientras Me Enamoras](https://open.spotify.com/track/3PzZNV9AANQ1VFs80IHOEx) | [Lalo Brito](https://open.spotify.com/artist/4OZ9NCfN5GczACLIYvDCz7), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Mientras Me Enamoras](https://open.spotify.com/album/1dM6TuQuv0TRWLHbooLxTn) | 3:29 |
-| 4 | [tqum](https://open.spotify.com/track/3TQzwGfw73310RvuqBLEYb) | [Sofía Reyes](https://open.spotify.com/artist/0haZhu4fFKt0Ag94kZDiz2), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Latino Hits 2024](https://open.spotify.com/album/3DB9RMSI9mvwZ50yTMKdVT) | 2:29 |
-| 5 | [Mexico](https://open.spotify.com/track/1hgXogcqTeq5Ht1tn36460) | [Dimitri Vegas & Like Mike](https://open.spotify.com/artist/73jBynjsVtofjRpdpRAJGk), [Ne\-Yo](https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Mexico](https://open.spotify.com/album/05fpdfFa3XDb7gA5X822JO) | 2:33 |
-| 6 | [De Mí Enamórate](https://open.spotify.com/track/6y4LoOGFtztZhLHZm2KgjF) | [Juan Gabriel](https://open.spotify.com/artist/2MRBDr0crHWE5JwPceFncq), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Los Dúo \- Colección Completa](https://open.spotify.com/album/3dVLM0RBBR4pVLkl0Dh6Dr) | 4:59 |
+| 3 | [tqum](https://open.spotify.com/track/3TQzwGfw73310RvuqBLEYb) | [Sofía Reyes](https://open.spotify.com/artist/0haZhu4fFKt0Ag94kZDiz2), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Latino Hits 2024](https://open.spotify.com/album/3DB9RMSI9mvwZ50yTMKdVT) | 2:29 |
+| 4 | [Mientras Me Enamoras](https://open.spotify.com/track/3PzZNV9AANQ1VFs80IHOEx) | [Lalo Brito](https://open.spotify.com/artist/4OZ9NCfN5GczACLIYvDCz7), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Mientras Me Enamoras](https://open.spotify.com/album/1dM6TuQuv0TRWLHbooLxTn) | 3:29 |
+| 5 | [De Mí Enamórate](https://open.spotify.com/track/6y4LoOGFtztZhLHZm2KgjF) | [Juan Gabriel](https://open.spotify.com/artist/2MRBDr0crHWE5JwPceFncq), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Los Dúo \- Colección Completa](https://open.spotify.com/album/3dVLM0RBBR4pVLkl0Dh6Dr) | 4:59 |
+| 6 | [Mexico](https://open.spotify.com/track/1hgXogcqTeq5Ht1tn36460) | [Dimitri Vegas & Like Mike](https://open.spotify.com/artist/73jBynjsVtofjRpdpRAJGk), [Ne\-Yo](https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Mexico](https://open.spotify.com/album/05fpdfFa3XDb7gA5X822JO) | 2:33 |
 | 7 | [Si Tu Vuelas \- Hadal Ahbek \[Alok Remix\]](https://open.spotify.com/track/5I9V9CKa0czqhqiySv8L0S) | [Issam Alnajjar](https://open.spotify.com/artist/6dO0RkhFhjMwLtLQqNgL8r), [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Fresh Finds Hits](https://open.spotify.com/album/2gtSd14b8h4A6M0llkdG87) | 3:17 |
 | 8 | [tqum \- Remix](https://open.spotify.com/track/3bZkRGbE7hvtfnlXpsxQLz) | [Sofía Reyes](https://open.spotify.com/artist/0haZhu4fFKt0Ag94kZDiz2), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB), [Kim Petras](https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J) | [La Música y las Mujeres](https://open.spotify.com/album/74SChGBL5GpfKvYggjW7I5) | 2:29 |
 | 9 | [AQYNE](https://open.spotify.com/track/1died6rm8iDFQEIdzDvfap) | [Aitana](https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25), [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Pop Latino Buenísimo](https://open.spotify.com/album/5pq52qRxMcHTYJDDeihwtg) | 3:01 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3grxzg.md) - [plain]
 | 49 | [Sola](https://open.spotify.com/track/0deRqPZ00M95Wum7f4M8gU) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Latidos de Pop Vol\. 1](https://open.spotify.com/album/2DDP0nJfEIbLwBaBwAPT5S) | 3:05 |
 | 50 | [So Good](https://open.spotify.com/track/5Q92txQVY1xiu5bJwB6nAG) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Poder Popero](https://open.spotify.com/album/0woZjVb3RBVq7e58Q2DEz7) | 2:59 |
 
-Snapshot ID: `ayXJAAAAAADHtgwDdBNX4oteg5UeMh8E`
+Snapshot ID: `aycagAAAAADcThO6zjn0HiYDEztoQOrP`

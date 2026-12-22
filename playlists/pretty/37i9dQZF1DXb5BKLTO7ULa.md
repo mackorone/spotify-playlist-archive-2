@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 
 > Nieuw: Issah & Jonna Fraser, Sarah Julia, Josua Peter, Franky Rizardo, Langa en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 303,108 likes - 68 songs - 3 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 303,089 likes - 68 songs - 3 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,4 +77,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 | 67 | [Froukje](https://open.spotify.com/track/2Hcw828mzjZUNOHo6jlO0m) | [Djeezie](https://open.spotify.com/artist/4y2MHpVxytZQM5ubvO1kml) | [Froukje](https://open.spotify.com/album/6fte1lfpObVpTqPpqNSbDT) | 2:48 |
 | 68 | [Time Will Tell](https://open.spotify.com/track/4IVQx1gExLSNffXeawY15R) | [Brintex Collective](https://open.spotify.com/artist/5jS72nZgNklECz7m1Lj7zR) | [Time Will Tell](https://open.spotify.com/album/2s0UQWOl62KDh1IEQac1kT) | 4:26 |
 
-Snapshot ID: `AAAAAKThwQ/s9sc3ENiIYuZ4Uf0PezvF`
+Snapshot ID: `AAAAALHoP8h74l1X/shO6hHjySxgeGTi`

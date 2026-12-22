@@ -6,23 +6,39 @@
     "name": "newfoundsound",
     "url": "https://open.spotify.com/user/newfoundsound"
   },
-  "snapshot_id": "AACIPoKjLlYnTU9nf0TN3JsQNeqJjsyh",
+  "snapshot_id": "AACIUyPg/UfPRc6DVk6ynCFYCtRRxCPh",
   "tracks": [
     {
-      "added_at": "2026-11-27 10:20:31",
+      "added_at": "2026-12-21 13:08:06",
       "album": {
-        "name": "Crimson Theory",
-        "url": "https://open.spotify.com/album/3oQhZkRbKHruc99DFUKjHy"
+        "name": "I'm A Mess",
+        "url": "https://open.spotify.com/album/79nSJAvmREM3HIthch1Ym3"
       },
       "artists": [
         {
-          "name": "Ellijai",
-          "url": "https://open.spotify.com/artist/5Co53lS8iBu9ZaH8S0yOoR"
+          "name": "JP O'Grady",
+          "url": "https://open.spotify.com/artist/2MNgLXbhja9W7EUYoXmK4l"
         }
       ],
-      "duration_ms": 219066,
-      "name": "Crimson Theory",
-      "url": "https://open.spotify.com/track/1tqe8F4fSbr2wKkgXccOUw"
+      "duration_ms": 195000,
+      "name": "I'm A Mess",
+      "url": "https://open.spotify.com/track/3gVE5pspF0LQBjM5sBtEfJ"
+    },
+    {
+      "added_at": "2026-12-18 16:54:36",
+      "album": {
+        "name": "Knots",
+        "url": "https://open.spotify.com/album/76Ks2tYsoCSgiREFPDBIj6"
+      },
+      "artists": [
+        {
+          "name": "Tom Collins",
+          "url": "https://open.spotify.com/artist/1xNta7Lpbfs5kxVyCpMvgl"
+        }
+      ],
+      "duration_ms": 225000,
+      "name": "Knots",
+      "url": "https://open.spotify.com/track/7oHt8WR8dnkMjqZkUbyGT3"
     },
     {
       "added_at": "2026-11-27 11:54:20",
@@ -55,6 +71,38 @@
       "duration_ms": 206240,
       "name": "Whispers From The Wind",
       "url": "https://open.spotify.com/track/4UK0A6G7oSJlcodWF1B2gy"
+    },
+    {
+      "added_at": "2026-12-21 13:07:41",
+      "album": {
+        "name": "Late to the Party",
+        "url": "https://open.spotify.com/album/4GHfunOdQ9FMwzaMN9Hn5k"
+      },
+      "artists": [
+        {
+          "name": "JP O'Grady",
+          "url": "https://open.spotify.com/artist/2MNgLXbhja9W7EUYoXmK4l"
+        }
+      ],
+      "duration_ms": 149000,
+      "name": "World\u2019s Most Embarrassing Guy",
+      "url": "https://open.spotify.com/track/3aApd20Hm2c9lj3ZMWMSdj"
+    },
+    {
+      "added_at": "2026-11-27 10:20:31",
+      "album": {
+        "name": "Crimson Theory",
+        "url": "https://open.spotify.com/album/3oQhZkRbKHruc99DFUKjHy"
+      },
+      "artists": [
+        {
+          "name": "Ellijai",
+          "url": "https://open.spotify.com/artist/5Co53lS8iBu9ZaH8S0yOoR"
+        }
+      ],
+      "duration_ms": 219066,
+      "name": "Crimson Theory",
+      "url": "https://open.spotify.com/track/1tqe8F4fSbr2wKkgXccOUw"
     },
     {
       "added_at": "2026-11-27 11:56:03",
@@ -105,6 +153,22 @@
       "url": "https://open.spotify.com/track/0OJp43IkiUW6tZj033bMhu"
     },
     {
+      "added_at": "2026-12-21 13:07:47",
+      "album": {
+        "name": "Late to the Party",
+        "url": "https://open.spotify.com/album/4GHfunOdQ9FMwzaMN9Hn5k"
+      },
+      "artists": [
+        {
+          "name": "JP O'Grady",
+          "url": "https://open.spotify.com/artist/2MNgLXbhja9W7EUYoXmK4l"
+        }
+      ],
+      "duration_ms": 159000,
+      "name": "Count the Planes",
+      "url": "https://open.spotify.com/track/6g9FqF5SKdac7ooSPlxwhU"
+    },
+    {
       "added_at": "2026-11-27 11:53:35",
       "album": {
         "name": "Scars",
@@ -137,6 +201,22 @@
       "url": "https://open.spotify.com/track/1tqe8F4fSbr2wKkgXccOUw"
     },
     {
+      "added_at": "2026-12-18 16:59:04",
+      "album": {
+        "name": "Knots",
+        "url": "https://open.spotify.com/album/76Ks2tYsoCSgiREFPDBIj6"
+      },
+      "artists": [
+        {
+          "name": "Tom Collins",
+          "url": "https://open.spotify.com/artist/1xNta7Lpbfs5kxVyCpMvgl"
+        }
+      ],
+      "duration_ms": 225000,
+      "name": "Knots",
+      "url": "https://open.spotify.com/track/7oHt8WR8dnkMjqZkUbyGT3"
+    },
+    {
       "added_at": "2026-12-01 11:26:49",
       "album": {
         "name": "Nothing Better To Do",
@@ -155,6 +235,22 @@
       "duration_ms": 186586,
       "name": "Nothing Better To Do",
       "url": "https://open.spotify.com/track/66urjX0fRApm7uAbnyx1ct"
+    },
+    {
+      "added_at": "2026-12-21 13:07:52",
+      "album": {
+        "name": "Late to the Party",
+        "url": "https://open.spotify.com/album/4GHfunOdQ9FMwzaMN9Hn5k"
+      },
+      "artists": [
+        {
+          "name": "JP O'Grady",
+          "url": "https://open.spotify.com/artist/2MNgLXbhja9W7EUYoXmK4l"
+        }
+      ],
+      "duration_ms": 195000,
+      "name": "I'm A Mess",
+      "url": "https://open.spotify.com/track/0qSngDr35blPoVpp7E80KG"
     },
     {
       "added_at": "2026-11-27 10:21:18",
@@ -203,6 +299,38 @@
       "duration_ms": 176997,
       "name": "The Smoker",
       "url": "https://open.spotify.com/track/0ePN9EE9gZuGvN6D5nKGCK"
+    },
+    {
+      "added_at": "2026-12-18 16:58:50",
+      "album": {
+        "name": "Knots",
+        "url": "https://open.spotify.com/album/76Ks2tYsoCSgiREFPDBIj6"
+      },
+      "artists": [
+        {
+          "name": "Tom Collins",
+          "url": "https://open.spotify.com/artist/1xNta7Lpbfs5kxVyCpMvgl"
+        }
+      ],
+      "duration_ms": 225000,
+      "name": "Knots",
+      "url": "https://open.spotify.com/track/7oHt8WR8dnkMjqZkUbyGT3"
+    },
+    {
+      "added_at": "2026-12-21 13:07:59",
+      "album": {
+        "name": "I'm A Mess",
+        "url": "https://open.spotify.com/album/79nSJAvmREM3HIthch1Ym3"
+      },
+      "artists": [
+        {
+          "name": "JP O'Grady",
+          "url": "https://open.spotify.com/artist/2MNgLXbhja9W7EUYoXmK4l"
+        }
+      ],
+      "duration_ms": 195000,
+      "name": "I'm A Mess",
+      "url": "https://open.spotify.com/track/3gVE5pspF0LQBjM5sBtEfJ"
     },
     {
       "added_at": "2026-11-27 11:54:35",
@@ -283,6 +411,22 @@
       "duration_ms": 175096,
       "name": "Seashell",
       "url": "https://open.spotify.com/track/4c0ODPfABAsAxhtWbIVKQQ"
+    },
+    {
+      "added_at": "2026-12-21 13:07:36",
+      "album": {
+        "name": "I'm A Mess",
+        "url": "https://open.spotify.com/album/79nSJAvmREM3HIthch1Ym3"
+      },
+      "artists": [
+        {
+          "name": "JP O'Grady",
+          "url": "https://open.spotify.com/artist/2MNgLXbhja9W7EUYoXmK4l"
+        }
+      ],
+      "duration_ms": 195000,
+      "name": "I'm A Mess",
+      "url": "https://open.spotify.com/track/3gVE5pspF0LQBjM5sBtEfJ"
     },
     {
       "added_at": "2026-11-27 11:55:38",
@@ -1523,118 +1667,6 @@
       "duration_ms": 219066,
       "name": "Crimson Theory",
       "url": "https://open.spotify.com/track/1tqe8F4fSbr2wKkgXccOUw"
-    },
-    {
-      "added_at": "2026-12-06 11:52:41",
-      "album": {
-        "name": "Subjected To A Partying",
-        "url": "https://open.spotify.com/album/5NWUez4WL4R0p2as5gu5nB"
-      },
-      "artists": [
-        {
-          "name": "Party Cannon",
-          "url": "https://open.spotify.com/artist/5Oz5WX5xkESHBH5I4Wp09C"
-        }
-      ],
-      "duration_ms": 143787,
-      "name": "Thirst Trap",
-      "url": "https://open.spotify.com/track/4pwWKDbJPcepEZfKyuJLmu"
-    },
-    {
-      "added_at": "2026-12-06 12:29:28",
-      "album": {
-        "name": "Partied in Half",
-        "url": "https://open.spotify.com/album/3wuQ7lNppeiwAfgyiv20x4"
-      },
-      "artists": [
-        {
-          "name": "Party Cannon",
-          "url": "https://open.spotify.com/artist/5Oz5WX5xkESHBH5I4Wp09C"
-        }
-      ],
-      "duration_ms": 331858,
-      "name": "Duct Taped to a Flag Pole",
-      "url": "https://open.spotify.com/track/2BifBYcHECHuBrEyCVFUiy"
-    },
-    {
-      "added_at": "2026-12-14 11:22:22",
-      "album": {
-        "name": "An Turas Dhachaigh",
-        "url": "https://open.spotify.com/album/76FnZXybvCGIGL9YQwl19e"
-      },
-      "artists": [
-        {
-          "name": "Josie Duncan",
-          "url": "https://open.spotify.com/artist/37YlEmaL9YkB5UiIvH1MPv"
-        }
-      ],
-      "duration_ms": 173088,
-      "name": "An Turas Dhachaigh",
-      "url": "https://open.spotify.com/track/0NpR7mcf2SNRR9bRc0EtkY"
-    },
-    {
-      "added_at": "2026-12-14 11:22:29",
-      "album": {
-        "name": "Moon & Stars",
-        "url": "https://open.spotify.com/album/5N8FgegPgYsQjbGEbtO0Lq"
-      },
-      "artists": [
-        {
-          "name": "Josie Duncan",
-          "url": "https://open.spotify.com/artist/37YlEmaL9YkB5UiIvH1MPv"
-        }
-      ],
-      "duration_ms": 228309,
-      "name": "Moon & Stars",
-      "url": "https://open.spotify.com/track/6eCoREWLXNaBWoRQaDrhrf"
-    },
-    {
-      "added_at": "2026-12-18 16:54:36",
-      "album": {
-        "name": "Knots",
-        "url": "https://open.spotify.com/album/76Ks2tYsoCSgiREFPDBIj6"
-      },
-      "artists": [
-        {
-          "name": "Tom Collins",
-          "url": "https://open.spotify.com/artist/1xNta7Lpbfs5kxVyCpMvgl"
-        }
-      ],
-      "duration_ms": 225000,
-      "name": "Knots",
-      "url": "https://open.spotify.com/track/7oHt8WR8dnkMjqZkUbyGT3"
-    },
-    {
-      "added_at": "2026-12-18 16:58:50",
-      "album": {
-        "name": "Knots",
-        "url": "https://open.spotify.com/album/76Ks2tYsoCSgiREFPDBIj6"
-      },
-      "artists": [
-        {
-          "name": "Tom Collins",
-          "url": "https://open.spotify.com/artist/1xNta7Lpbfs5kxVyCpMvgl"
-        }
-      ],
-      "duration_ms": 225000,
-      "name": "Knots",
-      "url": "https://open.spotify.com/track/7oHt8WR8dnkMjqZkUbyGT3"
-    },
-    {
-      "added_at": "2026-12-18 16:59:04",
-      "album": {
-        "name": "Knots",
-        "url": "https://open.spotify.com/album/76Ks2tYsoCSgiREFPDBIj6"
-      },
-      "artists": [
-        {
-          "name": "Tom Collins",
-          "url": "https://open.spotify.com/artist/1xNta7Lpbfs5kxVyCpMvgl"
-        }
-      ],
-      "duration_ms": 225000,
-      "name": "Knots",
-      "url": "https://open.spotify.com/track/7oHt8WR8dnkMjqZkUbyGT3"
     }
   ],
   "unique_name": "Off Axis Tours . com",

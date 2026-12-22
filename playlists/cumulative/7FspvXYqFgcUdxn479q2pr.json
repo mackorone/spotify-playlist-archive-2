@@ -4261,6 +4261,24 @@
     },
     {
       "album": {
+        "name": "Change Me",
+        "url": "https://open.spotify.com/album/7jTq8kQY2NkSPXtIKVe1Vk"
+      },
+      "artists": [
+        {
+          "name": "Saje Carter",
+          "url": "https://open.spotify.com/artist/7qzfs7RyxELLG6E3u6gcoO"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131879,
+      "name": "Change Me",
+      "url": "https://open.spotify.com/track/0oACVIgeMEzgHVe8UVAolc"
+    },
+    {
+      "album": {
         "name": "Changes",
         "url": "https://open.spotify.com/album/1gJLdjFptxsVUHp6PuCZoC"
       },
@@ -5856,6 +5874,24 @@
       "duration_ms": 163382,
       "name": "Destiny",
       "url": "https://open.spotify.com/track/6erhyCSVFBPOsQ0P2gX6I8"
+    },
+    {
+      "album": {
+        "name": "Detroit and Square's Mod (Radio Edit)",
+        "url": "https://open.spotify.com/album/2uc2aDR6XlF1gNpsxLwoZG"
+      },
+      "artists": [
+        {
+          "name": "VIILLAR",
+          "url": "https://open.spotify.com/artist/1GZRt2bvDgRLDDaserPYTG"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216774,
+      "name": "Detroit and Square's Mod - Radio Edit",
+      "url": "https://open.spotify.com/track/03L6P2LBZL1g86jBsNRiAp"
     },
     {
       "album": {
@@ -17966,8 +18002,8 @@
       },
       "artists": [
         {
-          "name": "Joey London Style",
-          "url": "https://open.spotify.com/artist/64GSxyOhYgXzaQs30QFi9i"
+          "name": "Joey London",
+          "url": "https://open.spotify.com/artist/4SgxNhLW8rh1G70DN8v45Z"
         },
         {
           "name": "Pheelo",
@@ -21502,6 +21538,28 @@
       "duration_ms": 156973,
       "name": "Say My Name",
       "url": "https://open.spotify.com/track/4tIMdH3mXwtdNheYrm6lah"
+    },
+    {
+      "album": {
+        "name": "Say Yes to Heaven",
+        "url": "https://open.spotify.com/album/6G6MS5GZpWYA4euzkL6pNl"
+      },
+      "artists": [
+        {
+          "name": "Fbeatz",
+          "url": "https://open.spotify.com/artist/4KYZBMMQ4DDDa9dkIOczwW"
+        },
+        {
+          "name": "The Second Voice",
+          "url": "https://open.spotify.com/artist/62DJxMVn5UY5avf5dOvg30"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158754,
+      "name": "Say Yes to Heaven",
+      "url": "https://open.spotify.com/track/0inwllk2vGkX5c3Ob4C67H"
     },
     {
       "album": {

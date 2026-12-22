@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3UWlNiixH0j.md) - [plain]
 
 > 日本のインディー・サウンドを特集。The freshest indie sounds from Japan\. cover: HOME
 
-[Spotify](https://open.spotify.com/user/spotify) - 72,549 likes - 100 songs - 6 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 72,556 likes - 100 songs - 6 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3UWlNiixH0j.md) - [plain]
 | 99 | [Boy](https://open.spotify.com/track/3eFUpyUIWFMSQ3RvUpxZXu) | [Rol3ert](https://open.spotify.com/artist/3fJfvyieATQfDE47J42H2E) | [Boy](https://open.spotify.com/album/78wMwOnARAhRxBv7Q37XOl) | 3:06 |
 | 100 | [光 \(チーナver.\)](https://open.spotify.com/track/1TUemOgsaVOVFewRtuinaf) | [Chi\-na](https://open.spotify.com/artist/7kcoK7L9I6Q1pvi4d7mv7f) | [ちいさな光](https://open.spotify.com/album/4dfM5wreaNTYbqMfLZBN4r) | 4:16 |
 
-Snapshot ID: `AAAAADurdq9eK4yuhs/fKR1NUtehWMsu`
+Snapshot ID: `AAAAABGX4OcTbXds82gEmczLYOM28bNM`

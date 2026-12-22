@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hcTuUCeYxa.md) - [plain]
 
 > Die besten Neuheiten von Alt\-Pop bis Indie\-Rock\. Cover: Dressed Like Boys
 
-[Spotify](https://open.spotify.com/user/spotify) - 177,966 likes - 89 songs - 5 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 177,961 likes - 89 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -98,4 +98,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hcTuUCeYxa.md) - [plain]
 | 88 | [Whole Life](https://open.spotify.com/track/42h8a36oajv2baQaBkEbtM) | [Helena Deland](https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0) | [Whole Life](https://open.spotify.com/album/474Lymr5Z6E2vlCAcazKLv) | 2:18 |
 | 89 | [4 it burns you](https://open.spotify.com/track/11C2bUgViCi7rOYZlraAUI) | [nowhere else to be](https://open.spotify.com/artist/5NfvuQIqXTZotSdszPEpHw) | [4 it burns you](https://open.spotify.com/album/4oMo5BmTVnPYytZWe9eQ6c) | 3:35 |
 
-Snapshot ID: `AAAAAMs8j1C1iX4kDyqwKPilvKutWFJS`
+Snapshot ID: `AAAAAKLb8GBvl1g+cdt+BXElo12z1puO`

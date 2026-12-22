@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82GYcclJ3Ug.md) - [plain]
 
 > No rules\. No boundaries\. The best new alternative tracks\. Cover: Carrie Okay
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,243,938 likes - 174 songs - 10 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,243,949 likes - 174 songs - 10 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -183,4 +183,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82GYcclJ3Ug.md) - [plain]
 | 173 | [Covergirl](https://open.spotify.com/track/00i9FK4EX5YRmgGe9WRtKj) | [Wishy](https://open.spotify.com/artist/1TkiNxDsrc0PgIWBrATCbe) | [Nature's Pill](https://open.spotify.com/album/2VeCYcmbUk083SQ6QZykQM) | 4:17 |
 | 174 | [If You Turn Back Now \- Live at Carnegie Hall](https://open.spotify.com/track/0v0BMYE3RHQI8vANQRCGd6) | [Cameron Winter](https://open.spotify.com/artist/0kGweFvHWUfh6oLnookVeO) | [Live at Carnegie Hall](https://open.spotify.com/album/5FjFRlo7diqzHNpVz5wJCt) | 5:37 |
 
-Snapshot ID: `AAAAAIuO6VI+TqpvaxJ+1b0P2cr4yPzT`
+Snapshot ID: `AAAAABqsqxNA0pUoRGh2MT07ZOzgi3kc`

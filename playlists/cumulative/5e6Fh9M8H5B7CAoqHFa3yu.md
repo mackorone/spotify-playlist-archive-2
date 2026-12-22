@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,974 songs - 7 day 5 hr 13 min
+2,975 songs - 7 day 5 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1210,6 +1210,7 @@
 | [IN GOD WE TRUST](https://open.spotify.com/track/0fOafjKzaAIRZjOK5iH3DH) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/4FtDkB5eblzfzYj5Dh50dK) | 2:54 | 2025-12-01 |  |
 | [IN GOD WE TRUST](https://open.spotify.com/track/0mNViFMVG6L82P5zJWmigB) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [IN GOD WE TRUST](https://open.spotify.com/album/697qVBURDfcGevJPk1iX4C) | 2:54 | 2025-10-19 |  |
 | [In God We Trust](https://open.spotify.com/track/7dRuiBjT0mWylJglVZTjlc) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 2:54 | 2026-12-05 |  |
+| [In God We Trust \- Gospel Revival](https://open.spotify.com/track/1u5ojM8gMmWPhjoOZXPZeV) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [In God We Trust \(Gospel Revival\)](https://open.spotify.com/album/76N0QQdE1YDfX23wGEUsep) | 3:10 | 2026-12-21 |  |
 | [IN GOD WE TRUST \- LIVE AT THE PUB](https://open.spotify.com/track/3fPYkl1AZEKb3YiynvTm0I) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [IN GOD WE TRUST \(LIVE AT THE PUB\)](https://open.spotify.com/album/77j256f57vrwl92wdOReui) | 2:58 | 2026-03-15 |  |
 | [In Love with Righteousness](https://open.spotify.com/track/3TFoU8fk2V3GZc644J3Boy) | [Muflon Dub Soundsystem](https://open.spotify.com/artist/2Ezu1DrYA7N80DduUwUnE1), [Queen Merry](https://open.spotify.com/artist/2VZH0NsBu8jaZWiQThdgyI) | [In Love with Righteousness \(2005\-2014 Best Dubs Compilation\)](https://open.spotify.com/album/0yCEH2qbynKuAzXt7x3Yzp) | 4:38 | 2024-05-01 |  |
 | [In Meinem Kopf](https://open.spotify.com/track/7vWpn4gVEGFl3MwOUEVWoB) | [N2E](https://open.spotify.com/artist/03zPTdtQkZYMZ4YKhaaEX2) | [In Meinem Kopf](https://open.spotify.com/album/1aExyxKkDRNaTeP3k0c6m0) | 4:50 | 2026-07-28 |  |

@@ -1,12 +1,12 @@
 {
   "description": "Dale play y que la m\u00fasica te acompa\u00f1e  \ud83d\udcf8 Silvestre Y La Naranja",
-  "num_followers": 349021,
+  "num_followers": 349011,
   "original_name": "Radio Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMEfZB3i3yC96thc5dQwD81okq/N",
+  "snapshot_id": "AAAAACb4Ja+rO3Z07ffr4C52LUyQSZL+",
   "tracks": [
     {
       "added_at": "2026-12-11 03:00:43",
@@ -635,6 +635,22 @@
     {
       "added_at": "2026-12-11 03:00:43",
       "album": {
+        "name": "LA NENA DE ARGENTINA",
+        "url": "https://open.spotify.com/album/55onwkSIEu5gEXdiJ6ssFG"
+      },
+      "artists": [
+        {
+          "name": "Maria Becerra",
+          "url": "https://open.spotify.com/artist/1DxLCyH42yaHKGK3cl5bvG"
+        }
+      ],
+      "duration_ms": 192703,
+      "name": "DESAFIANDO EL DESTINO",
+      "url": "https://open.spotify.com/track/4rBQxFVwTnf99p818azSon"
+    },
+    {
+      "added_at": "2026-12-11 03:00:43",
+      "album": {
         "name": "Amapolas (Remix)",
         "url": "https://open.spotify.com/album/1vgLiqD7LfGkuymUPdAB2U"
       },
@@ -651,22 +667,6 @@
       "duration_ms": 267338,
       "name": "Amapolas - Remix",
       "url": "https://open.spotify.com/track/44QxiGlmeSpF8boud04Rkc"
-    },
-    {
-      "added_at": "2026-12-11 03:00:43",
-      "album": {
-        "name": "LA NENA DE ARGENTINA",
-        "url": "https://open.spotify.com/album/55onwkSIEu5gEXdiJ6ssFG"
-      },
-      "artists": [
-        {
-          "name": "Maria Becerra",
-          "url": "https://open.spotify.com/artist/1DxLCyH42yaHKGK3cl5bvG"
-        }
-      ],
-      "duration_ms": 192703,
-      "name": "DESAFIANDO EL DESTINO",
-      "url": "https://open.spotify.com/track/4rBQxFVwTnf99p818azSon"
     },
     {
       "added_at": "2026-12-11 03:00:43",
@@ -735,26 +735,6 @@
     {
       "added_at": "2026-12-11 03:00:43",
       "album": {
-        "name": "Prisma",
-        "url": "https://open.spotify.com/album/3p9YnUYZyns6PGxTbKeLFq"
-      },
-      "artists": [
-        {
-          "name": "Beret",
-          "url": "https://open.spotify.com/artist/0ZHPrnImGh4re3TbSNkoZl"
-        },
-        {
-          "name": "Sof\u00eda Reyes",
-          "url": "https://open.spotify.com/artist/0haZhu4fFKt0Ag94kZDiz2"
-        }
-      ],
-      "duration_ms": 232655,
-      "name": "Lo siento (feat. Sof\u00eda Reyes)",
-      "url": "https://open.spotify.com/track/6mvhi5xZsGJeWyf1uyiW0r"
-    },
-    {
-      "added_at": "2026-12-11 03:00:43",
-      "album": {
         "name": "Canci\u00f3n Bonita",
         "url": "https://open.spotify.com/album/0MykRhKNiatX85K4bCHL8U"
       },
@@ -771,6 +751,26 @@
       "duration_ms": 169559,
       "name": "Canci\u00f3n Bonita",
       "url": "https://open.spotify.com/track/5iF33sXejXwfTuidVHMll0"
+    },
+    {
+      "added_at": "2026-12-11 03:00:43",
+      "album": {
+        "name": "Prisma",
+        "url": "https://open.spotify.com/album/3p9YnUYZyns6PGxTbKeLFq"
+      },
+      "artists": [
+        {
+          "name": "Beret",
+          "url": "https://open.spotify.com/artist/0ZHPrnImGh4re3TbSNkoZl"
+        },
+        {
+          "name": "Sof\u00eda Reyes",
+          "url": "https://open.spotify.com/artist/0haZhu4fFKt0Ag94kZDiz2"
+        }
+      ],
+      "duration_ms": 232655,
+      "name": "Lo siento (feat. Sof\u00eda Reyes)",
+      "url": "https://open.spotify.com/track/6mvhi5xZsGJeWyf1uyiW0r"
     },
     {
       "added_at": "2026-12-11 03:00:43",
@@ -1403,26 +1403,6 @@
     {
       "added_at": "2026-12-11 03:00:43",
       "album": {
-        "name": "Morirme con vos",
-        "url": "https://open.spotify.com/album/3A8EQyuP4PHYsjBNEt6KAE"
-      },
-      "artists": [
-        {
-          "name": "Koino Yokan",
-          "url": "https://open.spotify.com/artist/31kgZWvoPhxDcTKgVbgi3J"
-        },
-        {
-          "name": "Cruzando El Charco",
-          "url": "https://open.spotify.com/artist/4STEdt6oH8RopaxpfWrO5Z"
-        }
-      ],
-      "duration_ms": 207735,
-      "name": "Morirme con vos",
-      "url": "https://open.spotify.com/track/68TQC7YHkhh0Vx2beqgvpu"
-    },
-    {
-      "added_at": "2026-12-11 03:00:43",
-      "album": {
         "name": "Baloncito Viejo",
         "url": "https://open.spotify.com/album/6pXlVFGw6ydQu6aOCEUHDe"
       },
@@ -1439,6 +1419,26 @@
       "duration_ms": 170862,
       "name": "Baloncito Viejo",
       "url": "https://open.spotify.com/track/1PGoOrdBQyahALB6Vu7HMN"
+    },
+    {
+      "added_at": "2026-12-11 03:00:43",
+      "album": {
+        "name": "Morirme con vos",
+        "url": "https://open.spotify.com/album/3A8EQyuP4PHYsjBNEt6KAE"
+      },
+      "artists": [
+        {
+          "name": "Koino Yokan",
+          "url": "https://open.spotify.com/artist/31kgZWvoPhxDcTKgVbgi3J"
+        },
+        {
+          "name": "Cruzando El Charco",
+          "url": "https://open.spotify.com/artist/4STEdt6oH8RopaxpfWrO5Z"
+        }
+      ],
+      "duration_ms": 207735,
+      "name": "Morirme con vos",
+      "url": "https://open.spotify.com/track/68TQC7YHkhh0Vx2beqgvpu"
     },
     {
       "added_at": "2026-12-11 03:00:43",
@@ -1815,6 +1815,22 @@
     {
       "added_at": "2026-12-11 03:00:43",
       "album": {
+        "name": "El Problema Del Amor",
+        "url": "https://open.spotify.com/album/4dPOxioDl5QyoOukaPtgDv"
+      },
+      "artists": [
+        {
+          "name": "Tan Bionica",
+          "url": "https://open.spotify.com/artist/37MCoi4pcUf9EKsPXeuCqU"
+        }
+      ],
+      "duration_ms": 220240,
+      "name": "El Problema Del Amor",
+      "url": "https://open.spotify.com/track/7yWTrC2PBucZfyt8EJ3v17"
+    },
+    {
+      "added_at": "2026-12-11 03:00:43",
+      "album": {
         "name": "La despedida",
         "url": "https://open.spotify.com/album/2a3Fn5kNzTeir9wOQPzrc5"
       },
@@ -1831,22 +1847,6 @@
       "duration_ms": 214928,
       "name": "La despedida",
       "url": "https://open.spotify.com/track/6MkJVM8XCjoBBJzmnDZY8y"
-    },
-    {
-      "added_at": "2026-12-11 03:00:43",
-      "album": {
-        "name": "SABOR TROPICAL",
-        "url": "https://open.spotify.com/album/4EwPZMPAol6owdlZlwvomg"
-      },
-      "artists": [
-        {
-          "name": "TOBIKA",
-          "url": "https://open.spotify.com/artist/2aJA34lnMLsr3deynZN9I5"
-        }
-      ],
-      "duration_ms": 135000,
-      "name": "SABOR TROPICAL",
-      "url": "https://open.spotify.com/track/3GHiyB261wDZ0idCCyPMGw"
     }
   ],
   "unique_name": "Radio Pop",

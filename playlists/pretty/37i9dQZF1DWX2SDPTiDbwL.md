@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX2SDPTiDbwL.md) - [plain]
 
 > El precioso sonido de la guitarra flamenca, perfecto para evadirte.
 
-[Spotify](https://open.spotify.com/user/spotify) - 52,482 likes - 77 songs - 4 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 52,487 likes - 77 songs - 4 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -86,4 +86,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX2SDPTiDbwL.md) - [plain]
 | 76 | [The Endless Dance](https://open.spotify.com/track/5PjuqD0vCX5GhDX0POF1td) | [Jason Carter](https://open.spotify.com/artist/3i8UqBUlpr6tMmD71XPjS1) | [Carter, Jason: Contemporary Spanish Guitar](https://open.spotify.com/album/0haIe7968D1EoweMZC4qrv) | 9:02 |
 | 77 | [Rumba Tumba](https://open.spotify.com/track/2uPQvR5WBOI22Wj2gwwiT5) | [Govi](https://open.spotify.com/artist/72RlKNzcCZkmb20K5dDwOB) | [Andalusian Nights](https://open.spotify.com/album/2wv00wNnDlQ7y1hF27QERq) | 6:12 |
 
-Snapshot ID: `AAAAAKiePDpN3GTGLsJ/7NTlDDbszjDO`
+Snapshot ID: `AAAAAPwYoy6MhJl74IKMVXChYobGhlh+`

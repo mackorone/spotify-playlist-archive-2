@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 
 > The best new Christmas tracks of all Christian, Gospel, Worship & Inspirational music genres! Cover: Kirk Franklin
 
-[Spotify](https://open.spotify.com/user/spotify) - 379,869 likes - 182 songs - 11 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 380,103 likes - 182 songs - 11 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -191,4 +191,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 | 181 | [Go Tell It On The Mountain](https://open.spotify.com/track/2ymu2s7R2zrLvulm3pCb1K) | [RED Hands](https://open.spotify.com/artist/71NpTPgQYCxTExcd2n6UT4) | [Go Tell It On The Mountain](https://open.spotify.com/album/6U0evaoCMhk2gsaA3BxCiL) | 5:23 |
 | 182 | [Have Yourself a Merry Little Christmas](https://open.spotify.com/track/4CY7nKvfckFRnWRzSeMbdp) | [Kylie Odetta](https://open.spotify.com/artist/2meUQKRm9yos5hbsWl9TRq), [Steven Galloway](https://open.spotify.com/artist/76l7a6vAKAEugVy6ZlG3lJ), [Kmo](https://open.spotify.com/artist/4x6EerCYqfV4TAEaE386ly) | [Have Yourself a Merry Little Christmas](https://open.spotify.com/album/1y5VyfXvdE1IRNKhMByOCE) | 4:23 |
 
-Snapshot ID: `AAAAADzcmkAUrWhvRtvr+dzttvy9u2mb`
+Snapshot ID: `AAAAAOHHwz565NbgUdvvUueu0XSpWPUk`

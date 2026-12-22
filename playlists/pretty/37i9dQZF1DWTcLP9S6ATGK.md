@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcLP9S6ATGK.md) - [plain]
 
 > Menemani akhir pekanmu dengan lagu\-lagu terbaru\. Cover: Melly Goeslaw
 
-[Spotify](https://open.spotify.com/user/spotify) - 167,190 likes - 100 songs - 6 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 167,172 likes - 100 songs - 6 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcLP9S6ATGK.md) - [plain]
 | 99 | [Ayah](https://open.spotify.com/track/1PWxYFLoRym2VMPGn4bXpm) | [Hezky Jo](https://open.spotify.com/artist/1FO1Zgj1ozLtN503tCsRtJ) | [Ayah](https://open.spotify.com/album/3yeNDTjzmmaFnEPh7FemIq) | 3:46 |
 | 100 | [Putusin Aja](https://open.spotify.com/track/6uiBcahMpECxGnWDK5Jc9q) | [Bunga Citra Lestari](https://open.spotify.com/artist/30qVSJGhPhrZLKG0H9DMA9) | [Putusin Aja](https://open.spotify.com/album/7FaF0U1a03iRkejqtGn3gV) | 3:59 |
 
-Snapshot ID: `AAAAALfBm9uPZQrQ04kLqXrUVgPpEpzY`
+Snapshot ID: `AAAAACOoslN5/vFV02P6uo2zjMjWwZij`

@@ -4,15 +4,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8E3bYEzXAcD.md) - [plain]
 
 > "Omringd door muizen om motors en al die vieze ratten\. Voor die hele kleine prijs is hij niet meer je makker." \- Casperr
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,624 likes - 40 songs - 1 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 38,633 likes - 40 songs - 1 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Amsterdam](https://open.spotify.com/track/4mT6EUGTxsDFeU7JsrEAMe) | [Casperr](https://open.spotify.com/artist/1EzhBak6CiANVqE0lLeRwr) | [Amsterdam](https://open.spotify.com/album/42Jds6fgTPgWsamoagtEMi) | 2:30 |
-| 2 | [Ambtenaar](https://open.spotify.com/track/2L4Wvkk9gwX6zpXtFr0jSx) | [KLEPPER](https://open.spotify.com/artist/76iMU8XC2lppYq8q05j8I6) | [Ambtenaar](https://open.spotify.com/album/3fljTm2csQRHjARDIIurRl) | 2:28 |
-| 3 | [Prada](https://open.spotify.com/track/0kOM96pwJtRFJKP4WPARZD) | [Boufi](https://open.spotify.com/artist/2MdgZ3w54OVxWs8C0wdBFK) | [Prada](https://open.spotify.com/album/4emQwPNc2X8LQBOFspxfmf) | 2:00 |
-| 4 | [Yolo](https://open.spotify.com/track/3nwPqKLNPaPmEu3KLEdzpH) | [JoeyAK](https://open.spotify.com/artist/4iCzh7b2cLbHVsPOwhr8W0), [KA](https://open.spotify.com/artist/7DpYMZzVNrjqw1geHziUEd) | [Most Hated](https://open.spotify.com/album/0A9Tl2UXFxbCwMMcFoNN8g) | 3:24 |
-| 5 | [Mindstate](https://open.spotify.com/track/78HCSQ2KlsdqCndWif7ruc) | [OYSTER](https://open.spotify.com/artist/5vxYgsUqkYuqL5nLzwnKsk) | [Mindstate](https://open.spotify.com/album/12HwaZ3fJXfdOUS23IWxnY) | 2:25 |
+| 2 | [Mindstate](https://open.spotify.com/track/78HCSQ2KlsdqCndWif7ruc) | [OYSTER](https://open.spotify.com/artist/5vxYgsUqkYuqL5nLzwnKsk) | [Mindstate](https://open.spotify.com/album/12HwaZ3fJXfdOUS23IWxnY) | 2:25 |
+| 3 | [Ambtenaar](https://open.spotify.com/track/2L4Wvkk9gwX6zpXtFr0jSx) | [KLEPPER](https://open.spotify.com/artist/76iMU8XC2lppYq8q05j8I6) | [Ambtenaar](https://open.spotify.com/album/3fljTm2csQRHjARDIIurRl) | 2:28 |
+| 4 | [Prada](https://open.spotify.com/track/0kOM96pwJtRFJKP4WPARZD) | [Boufi](https://open.spotify.com/artist/2MdgZ3w54OVxWs8C0wdBFK) | [Prada](https://open.spotify.com/album/4emQwPNc2X8LQBOFspxfmf) | 2:00 |
+| 5 | [Yolo](https://open.spotify.com/track/3nwPqKLNPaPmEu3KLEdzpH) | [JoeyAK](https://open.spotify.com/artist/4iCzh7b2cLbHVsPOwhr8W0), [KA](https://open.spotify.com/artist/7DpYMZzVNrjqw1geHziUEd) | [Most Hated](https://open.spotify.com/album/0A9Tl2UXFxbCwMMcFoNN8g) | 3:24 |
 | 6 | [METEN & WEGEN](https://open.spotify.com/track/28bjLDVYB7Eu7S1zDYEBTY) | [Mula](https://open.spotify.com/artist/6zEaCvF0CqEHs7kFyBkLHi), [IliassOpDeBeat](https://open.spotify.com/artist/7jlzu3WivGk7tszA2QUSxw) | [DOMUS](https://open.spotify.com/album/17bPG03ez6fQfwvMH2wYGP) | 2:52 |
 | 7 | [HIM](https://open.spotify.com/track/627sj6Bfg5Rj7FJ4adNbiP) | [Djaga Djaga](https://open.spotify.com/artist/4mg1S6eUvRL9IZKzEShYB8) | [HIM](https://open.spotify.com/album/020TjvXnBbxagFg6Ifir01) | 2:32 |
 | 8 | [Risico\`s](https://open.spotify.com/track/7KkJ9DdRsDHRisUplHfpVC) | [KLEPPER](https://open.spotify.com/artist/76iMU8XC2lppYq8q05j8I6) | [Risico\`s](https://open.spotify.com/album/6X9cyveAhtYDgord9U3glt) | 2:34 |
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8E3bYEzXAcD.md) - [plain]
 | 39 | [Noord Africano](https://open.spotify.com/track/0l1sQbnwbLIWzGcSVAgmPO) | [3robi](https://open.spotify.com/artist/51MxI9mWmRMPLK9eNlyQ7o), [Simba La Rue](https://open.spotify.com/artist/2PEMswqQspTSsAltdeF5kO), [YassineBeats](https://open.spotify.com/artist/1sBuaNJSSSQgG1cseKY7Hk) | [Noord Africano](https://open.spotify.com/album/0QlNKFqSnmpdzcuqBYY4x0) | 2:47 |
 | 40 | [Gerechtigheid](https://open.spotify.com/track/1IswIiRshxMSGMWGEdsOuw) | [JayKoppig](https://open.spotify.com/artist/6uQiTAaIF0UBTED52UMcZp) | [Gerechtigheid](https://open.spotify.com/album/3FZgUvklx7yGLJO4GfPtBs) | 3:26 |
 
-Snapshot ID: `AAAAAMg4MoL0iXcyFfgnOiJrmlFB50LL`
+Snapshot ID: `AAAAAI0oWXRCNDEcbF8Q1ZkHadHxhGNz`

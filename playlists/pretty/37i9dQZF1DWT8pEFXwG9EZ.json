@@ -1,12 +1,12 @@
 {
   "description": "Jazz soundtracks and Jazz songs from the movies.",
-  "num_followers": 198012,
+  "num_followers": 198046,
   "original_name": "Jazz Soundtracks",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEdbSqcdHhyAN6bX44BCt58C0YJC",
+  "snapshot_id": "AAAAALcQG1ST2Lp9yFi82ZBOO/z3kKe/",
   "tracks": [
     {
       "added_at": "2025-12-11 09:06:36",
@@ -167,22 +167,6 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "COWBOY BEBOP (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/1XoE7ZirQ3gjxq8HIzTJU9"
-      },
-      "artists": [
-        {
-          "name": "SEATBELTS",
-          "url": "https://open.spotify.com/artist/3U3zr5PCRa9ty74uN46iBa"
-        }
-      ],
-      "duration_ms": 210333,
-      "name": "Tank!",
-      "url": "https://open.spotify.com/track/2Wi5ubKr8zSk8L3CLemyS4"
-    },
-    {
-      "added_at": "2025-12-11 09:06:36",
-      "album": {
         "name": "Texas Chatter",
         "url": "https://open.spotify.com/album/6tBVZNKIPLGcp09IQK7oyz"
       },
@@ -195,6 +179,22 @@
       "duration_ms": 205773,
       "name": "It's Been a Long, Long Time",
       "url": "https://open.spotify.com/track/4rfh0qEv1HdKRXWiRXfzWF"
+    },
+    {
+      "added_at": "2025-12-11 09:06:36",
+      "album": {
+        "name": "COWBOY BEBOP (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1XoE7ZirQ3gjxq8HIzTJU9"
+      },
+      "artists": [
+        {
+          "name": "SEATBELTS",
+          "url": "https://open.spotify.com/artist/3U3zr5PCRa9ty74uN46iBa"
+        }
+      ],
+      "duration_ms": 210333,
+      "name": "Tank!",
+      "url": "https://open.spotify.com/track/2Wi5ubKr8zSk8L3CLemyS4"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -963,22 +963,6 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "Knives Out (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5SjrBY5Dguvw7UYDIC9Fut"
-      },
-      "artists": [
-        {
-          "name": "Nathan Johnson",
-          "url": "https://open.spotify.com/artist/0zWHBQv6knnmZSovIvl6b1"
-        }
-      ],
-      "duration_ms": 107034,
-      "name": "The Thrombey Family Theme",
-      "url": "https://open.spotify.com/track/0Enx3TsvhCkP3Ip1XU6PoO"
-    },
-    {
-      "added_at": "2025-12-11 09:06:36",
-      "album": {
         "name": "Alfie",
         "url": "https://open.spotify.com/album/5vU75tE3FqpzFnbCXZuRE5"
       },
@@ -991,6 +975,22 @@
       "duration_ms": 584760,
       "name": "Alfie's Theme - From \"Alfie\" Score",
       "url": "https://open.spotify.com/track/0LITSYvjbQzgcumESz6Z7l"
+    },
+    {
+      "added_at": "2025-12-11 09:06:36",
+      "album": {
+        "name": "Knives Out (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5SjrBY5Dguvw7UYDIC9Fut"
+      },
+      "artists": [
+        {
+          "name": "Nathan Johnson",
+          "url": "https://open.spotify.com/artist/0zWHBQv6knnmZSovIvl6b1"
+        }
+      ],
+      "duration_ms": 107034,
+      "name": "The Thrombey Family Theme",
+      "url": "https://open.spotify.com/track/0Enx3TsvhCkP3Ip1XU6PoO"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -1235,6 +1235,22 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
+        "name": "Staccato (Original Johnny Staccato Score)",
+        "url": "https://open.spotify.com/album/17LZljnfdBUuuOg2pG9Upd"
+      },
+      "artists": [
+        {
+          "name": "Elmer Bernstein",
+          "url": "https://open.spotify.com/artist/7sXdMnZeR5MsLKToZKpR2c"
+        }
+      ],
+      "duration_ms": 179893,
+      "name": "Thinking Of Baby - From \"Johnny Staccato\" Score / Remastered",
+      "url": "https://open.spotify.com/track/2GUMzPC3dGdOPfltAC8ELG"
+    },
+    {
+      "added_at": "2025-12-11 09:06:36",
+      "album": {
         "name": "Sylvie's Love (Amazon Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/6RCViO44ZdN4fB9BlV7oIj"
       },
@@ -1267,22 +1283,6 @@
       "duration_ms": 188413,
       "name": "Everybody Loves My Baby",
       "url": "https://open.spotify.com/track/2NpdxuGinBCNmnYUivUxlc"
-    },
-    {
-      "added_at": "2025-12-11 09:06:36",
-      "album": {
-        "name": "Staccato (Original Johnny Staccato Score)",
-        "url": "https://open.spotify.com/album/17LZljnfdBUuuOg2pG9Upd"
-      },
-      "artists": [
-        {
-          "name": "Elmer Bernstein",
-          "url": "https://open.spotify.com/artist/7sXdMnZeR5MsLKToZKpR2c"
-        }
-      ],
-      "duration_ms": 179893,
-      "name": "Thinking Of Baby - From \"Johnny Staccato\" Score / Remastered",
-      "url": "https://open.spotify.com/track/2GUMzPC3dGdOPfltAC8ELG"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -1495,22 +1495,18 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "Amarcord (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/6OeChQ1Mo9fFrcIu2pMmGy"
+        "name": "Rounders (Music From The Miramax Motion Picture)",
+        "url": "https://open.spotify.com/album/4m5HdYzqg4BMsdijJ8azjt"
       },
       "artists": [
         {
-          "name": "Nino Rota",
-          "url": "https://open.spotify.com/artist/0RYyGExpy57GLGa1GtFoVo"
-        },
-        {
-          "name": "Carlo Savina",
-          "url": "https://open.spotify.com/artist/0JPH3a8DUy38JvZsdhmEnC"
+          "name": "Christopher Young",
+          "url": "https://open.spotify.com/artist/1FMXF1g4Fz2MWDTogFj9EC"
         }
       ],
-      "duration_ms": 127786,
-      "name": "Amarcord",
-      "url": "https://open.spotify.com/track/7wjJIZiFfH8o2nBANoz4IG"
+      "duration_ms": 170560,
+      "name": "Brass Brazilians",
+      "url": "https://open.spotify.com/track/75Dg910bcWUB6ZimH4OrDn"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -1531,18 +1527,22 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "Rounders (Music From The Miramax Motion Picture)",
-        "url": "https://open.spotify.com/album/4m5HdYzqg4BMsdijJ8azjt"
+        "name": "Amarcord (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/6OeChQ1Mo9fFrcIu2pMmGy"
       },
       "artists": [
         {
-          "name": "Christopher Young",
-          "url": "https://open.spotify.com/artist/1FMXF1g4Fz2MWDTogFj9EC"
+          "name": "Nino Rota",
+          "url": "https://open.spotify.com/artist/0RYyGExpy57GLGa1GtFoVo"
+        },
+        {
+          "name": "Carlo Savina",
+          "url": "https://open.spotify.com/artist/0JPH3a8DUy38JvZsdhmEnC"
         }
       ],
-      "duration_ms": 170560,
-      "name": "Brass Brazilians",
-      "url": "https://open.spotify.com/track/75Dg910bcWUB6ZimH4OrDn"
+      "duration_ms": 127786,
+      "name": "Amarcord",
+      "url": "https://open.spotify.com/track/7wjJIZiFfH8o2nBANoz4IG"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -1659,22 +1659,6 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "La Dolce Vita (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3P5PfBUzns5mWcz25C6OkB"
-      },
-      "artists": [
-        {
-          "name": "Nino Rota",
-          "url": "https://open.spotify.com/artist/0RYyGExpy57GLGa1GtFoVo"
-        }
-      ],
-      "duration_ms": 186666,
-      "name": "La Dolce Vita / La Bella Malinconica",
-      "url": "https://open.spotify.com/track/3GRGACEHWI4cYbJvoIp5gD"
-    },
-    {
-      "added_at": "2025-12-11 09:06:36",
-      "album": {
         "name": "Johnny Cool (Original Movie Soundtrack)",
         "url": "https://open.spotify.com/album/12vD766oDQd8CVJmivrfMw"
       },
@@ -1687,6 +1671,22 @@
       "duration_ms": 198034,
       "name": "Green Tables Blues",
       "url": "https://open.spotify.com/track/4Jsugzy5b9QZdSlOpCjrIl"
+    },
+    {
+      "added_at": "2025-12-11 09:06:36",
+      "album": {
+        "name": "La Dolce Vita (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3P5PfBUzns5mWcz25C6OkB"
+      },
+      "artists": [
+        {
+          "name": "Nino Rota",
+          "url": "https://open.spotify.com/artist/0RYyGExpy57GLGa1GtFoVo"
+        }
+      ],
+      "duration_ms": 186666,
+      "name": "La Dolce Vita / La Bella Malinconica",
+      "url": "https://open.spotify.com/track/3GRGACEHWI4cYbJvoIp5gD"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -1747,22 +1747,6 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "La Dolce Vita (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3P5PfBUzns5mWcz25C6OkB"
-      },
-      "artists": [
-        {
-          "name": "Nino Rota",
-          "url": "https://open.spotify.com/artist/0RYyGExpy57GLGa1GtFoVo"
-        }
-      ],
-      "duration_ms": 344226,
-      "name": "Blues / La Dolce Vita Dei Nobili",
-      "url": "https://open.spotify.com/track/4dAgq2HqkS12HnPvudkDPW"
-    },
-    {
-      "added_at": "2025-12-11 09:06:36",
-      "album": {
         "name": "Chico & Rita",
         "url": "https://open.spotify.com/album/75jbEORN0z55vVY3ZGgpkB"
       },
@@ -1779,6 +1763,22 @@
       "duration_ms": 76773,
       "name": "Sabor a M\u00ed",
       "url": "https://open.spotify.com/track/2iLxmg8G5tCx52JtnbQOke"
+    },
+    {
+      "added_at": "2025-12-11 09:06:36",
+      "album": {
+        "name": "La Dolce Vita (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3P5PfBUzns5mWcz25C6OkB"
+      },
+      "artists": [
+        {
+          "name": "Nino Rota",
+          "url": "https://open.spotify.com/artist/0RYyGExpy57GLGa1GtFoVo"
+        }
+      ],
+      "duration_ms": 344226,
+      "name": "Blues / La Dolce Vita Dei Nobili",
+      "url": "https://open.spotify.com/track/4dAgq2HqkS12HnPvudkDPW"
     },
     {
       "added_at": "2025-12-11 09:06:36",

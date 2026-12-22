@@ -2,26 +2,26 @@ pretty - [cumulative](/playlists/cumulative/7dEFytP2pC5QieVYroo27D.md) - [plain]
 
 ### [Synthpop Emerging Artists](https://open.spotify.com/playlist/7dEFytP2pC5QieVYroo27D)
 
-> Driving synths, punchy beats and memorable melodies\. Synthpop with energy and character from emerging artists\. Submit your track → sbmt.to&\#x2F;synthbuster
+> Driving synths, punchy beats and melodies that move you\. Emotional, danceable synthpop with energy and character from emerging artists\. Submit your track → sbmt.to&\#x2F;synthbuster
 
-[Synthbuster](https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i) - 2,323 likes - 89 songs - 5 hr 16 min
+[Synthbuster](https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i) - 2,324 likes - 89 songs - 5 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [La Cinématique](https://open.spotify.com/track/7etIvtckmAsQaR63L6pke7) | [La Cinématique](https://open.spotify.com/artist/3LurPngRvQ5vQHlqpF8Wx2) | [La Cinématique](https://open.spotify.com/album/6KBAxEevtwUKk4RzpXpQWY) | 2:58 |
 | 2 | [COLD SCENE](https://open.spotify.com/track/4yaFLzH34c8XIFGNT7fo7P) | [Gaouta](https://open.spotify.com/artist/3RUBLerJk2uVVOQJtCimat) | [COLD SCENE](https://open.spotify.com/album/5YYox7ONLJ7h2hWWfFO87W) | 2:11 |
 | 3 | [More Than Love](https://open.spotify.com/track/0q8HLYYWzJaht75bPepoP8) | [Past Day](https://open.spotify.com/artist/2mxowI0Z2cKNUDvI4otdW5) | [Last Year in Asia](https://open.spotify.com/album/48CIE7XBpFMKhq90KuvCWS) | 2:22 |
-| 4 | [Zweisamkeit](https://open.spotify.com/track/19ZrOOwC3Fj9Ao6iFf5n4y) | [Heute leider nicht](https://open.spotify.com/artist/5QBER5ANH34w93RuIcgMWc) | [Zweisamkeit](https://open.spotify.com/album/25Rf7Lyc5u6ph2Nw6zBugN) | 3:13 |
-| 5 | [Asteroid](https://open.spotify.com/track/2VsyPluX0gVzGHFCOSkicx) | [Tim Wakes](https://open.spotify.com/artist/5JHAKuTKZw3QfhAkFL7yyS) | [Asteroid](https://open.spotify.com/album/1L8hDSoeVU7jKzIikxwDcj) | 3:06 |
-| 6 | [It Didn't Matter](https://open.spotify.com/track/10kxTiNUTo4nlEbH1EzoX1) | [The Drums](https://open.spotify.com/artist/0p5axeJsbtTCXBrRVoKjwu), [Mareux](https://open.spotify.com/artist/7riQPkkGZBnTh9ve5qIhYo) | [It Didn't Matter](https://open.spotify.com/album/3nHipi4hMVyH4Z3VUB6bW5) | 3:37 |
-| 7 | [With You \(Watching Clouds\)](https://open.spotify.com/track/58rSq3GUrHL6Vcg4ExmH2k) | [DFA](https://open.spotify.com/artist/6IsMRd3EkgnxEpAfNS1DZZ), [Cirah](https://open.spotify.com/artist/45hgNoDLYEN1luQ5DSNZ2Y) | [With You \(Watching Clouds\)](https://open.spotify.com/album/7htiGPCaljeQjexr5iYy0w) | 4:22 |
-| 8 | [Survival Crimes \(For Money\)](https://open.spotify.com/track/6ipLywWuRaoKdGYc3CtwIz) | [Still Years](https://open.spotify.com/artist/6MmW4j5xp1NsACIcdztyGE) | [There Are Dreams I Can't Sleep Off](https://open.spotify.com/album/7iUSdcWCPRlQXbALxSnzh8) | 4:04 |
-| 9 | [Ghost](https://open.spotify.com/track/1N5Sy8Tis70Dh4MtbqeSJk) | [Balduvian Bears](https://open.spotify.com/artist/3dqKVOPmzsGi6qdEOxaGP9) | [Ghost / Lamentations](https://open.spotify.com/album/07DWyXCOV9LojRctuymHmh) | 3:19 |
-| 10 | [Peripeteia Baby](https://open.spotify.com/track/0wcUth8OzY8isKnLwUUsCm) | [Still Years](https://open.spotify.com/artist/6MmW4j5xp1NsACIcdztyGE) | [There Are Dreams I Can't Sleep Off](https://open.spotify.com/album/7iUSdcWCPRlQXbALxSnzh8) | 3:33 |
-| 11 | [I STARTED A FIRE \- Anthony Spells Remix](https://open.spotify.com/track/5dX1UaSCkxr4QCIx8dE7Ss) | [The Slashes](https://open.spotify.com/artist/5zsp4Ssqi2d4miMU9sbYmN), [Anthony Spells](https://open.spotify.com/artist/3bth7ZGPFD9MnrZ7CdBMHV) | [I STARTED A FIRE \(Anthony Spells Remix\)](https://open.spotify.com/album/5TqzwwYqEFrjY9tnZgyd0S) | 2:25 |
-| 12 | [Silver](https://open.spotify.com/track/1qm94I5uypkuni6YljHMBA) | [Cade Cameron](https://open.spotify.com/artist/6uYTnFIBqZEgmnKmH1Z0bH) | [Silver](https://open.spotify.com/album/0HTdb7k8tIjs34Z4RfMp0Y) | 1:41 |
-| 13 | [Book Of Revelation](https://open.spotify.com/track/5KPOGL5mu1ydZawHz0diGf) | [The Drums](https://open.spotify.com/artist/0p5axeJsbtTCXBrRVoKjwu) | [Portamento](https://open.spotify.com/album/4I7uuSfSkHKJjrr1vpu4mi) | 3:30 |
-| 14 | [With You](https://open.spotify.com/track/2I5ZYIT8Gcqawjv4PmQE8R) | [Lily Tonico](https://open.spotify.com/artist/1NlhXQsqiNzYu4va3nxq4b) | [With You](https://open.spotify.com/album/3tF0h62Uz22pNCa8X6vTTt) | 3:09 |
+| 4 | [It Didn't Matter](https://open.spotify.com/track/10kxTiNUTo4nlEbH1EzoX1) | [The Drums](https://open.spotify.com/artist/0p5axeJsbtTCXBrRVoKjwu), [Mareux](https://open.spotify.com/artist/7riQPkkGZBnTh9ve5qIhYo) | [It Didn't Matter](https://open.spotify.com/album/3nHipi4hMVyH4Z3VUB6bW5) | 3:37 |
+| 5 | [With You \(Watching Clouds\)](https://open.spotify.com/track/58rSq3GUrHL6Vcg4ExmH2k) | [DFA](https://open.spotify.com/artist/6IsMRd3EkgnxEpAfNS1DZZ), [Cirah](https://open.spotify.com/artist/45hgNoDLYEN1luQ5DSNZ2Y) | [With You \(Watching Clouds\)](https://open.spotify.com/album/7htiGPCaljeQjexr5iYy0w) | 4:22 |
+| 6 | [Asteroid](https://open.spotify.com/track/2VsyPluX0gVzGHFCOSkicx) | [Tim Wakes](https://open.spotify.com/artist/5JHAKuTKZw3QfhAkFL7yyS) | [Asteroid](https://open.spotify.com/album/1L8hDSoeVU7jKzIikxwDcj) | 3:06 |
+| 7 | [Survival Crimes \(For Money\)](https://open.spotify.com/track/6ipLywWuRaoKdGYc3CtwIz) | [Still Years](https://open.spotify.com/artist/6MmW4j5xp1NsACIcdztyGE) | [There Are Dreams I Can't Sleep Off](https://open.spotify.com/album/7iUSdcWCPRlQXbALxSnzh8) | 4:04 |
+| 8 | [Ghost](https://open.spotify.com/track/1N5Sy8Tis70Dh4MtbqeSJk) | [Balduvian Bears](https://open.spotify.com/artist/3dqKVOPmzsGi6qdEOxaGP9) | [Ghost / Lamentations](https://open.spotify.com/album/07DWyXCOV9LojRctuymHmh) | 3:19 |
+| 9 | [Peripeteia Baby](https://open.spotify.com/track/0wcUth8OzY8isKnLwUUsCm) | [Still Years](https://open.spotify.com/artist/6MmW4j5xp1NsACIcdztyGE) | [There Are Dreams I Can't Sleep Off](https://open.spotify.com/album/7iUSdcWCPRlQXbALxSnzh8) | 3:33 |
+| 10 | [I STARTED A FIRE \- Anthony Spells Remix](https://open.spotify.com/track/5dX1UaSCkxr4QCIx8dE7Ss) | [The Slashes](https://open.spotify.com/artist/5zsp4Ssqi2d4miMU9sbYmN), [Anthony Spells](https://open.spotify.com/artist/3bth7ZGPFD9MnrZ7CdBMHV) | [I STARTED A FIRE \(Anthony Spells Remix\)](https://open.spotify.com/album/5TqzwwYqEFrjY9tnZgyd0S) | 2:25 |
+| 11 | [Silver](https://open.spotify.com/track/1qm94I5uypkuni6YljHMBA) | [Cade Cameron](https://open.spotify.com/artist/6uYTnFIBqZEgmnKmH1Z0bH) | [Silver](https://open.spotify.com/album/0HTdb7k8tIjs34Z4RfMp0Y) | 1:41 |
+| 12 | [Book Of Revelation](https://open.spotify.com/track/5KPOGL5mu1ydZawHz0diGf) | [The Drums](https://open.spotify.com/artist/0p5axeJsbtTCXBrRVoKjwu) | [Portamento](https://open.spotify.com/album/4I7uuSfSkHKJjrr1vpu4mi) | 3:30 |
+| 13 | [With You](https://open.spotify.com/track/2I5ZYIT8Gcqawjv4PmQE8R) | [Lily Tonico](https://open.spotify.com/artist/1NlhXQsqiNzYu4va3nxq4b) | [With You](https://open.spotify.com/album/3tF0h62Uz22pNCa8X6vTTt) | 3:09 |
+| 14 | [Zweisamkeit](https://open.spotify.com/track/19ZrOOwC3Fj9Ao6iFf5n4y) | [Heute leider nicht](https://open.spotify.com/artist/5QBER5ANH34w93RuIcgMWc) | [Zweisamkeit](https://open.spotify.com/album/25Rf7Lyc5u6ph2Nw6zBugN) | 3:13 |
 | 15 | [CHiPS](https://open.spotify.com/track/1SB9HjOJymVFxTbpUXAsq5) | [LeeZeth](https://open.spotify.com/artist/0ESOzsmYbZ0yh8ssMBrEMQ) | [CHiPS](https://open.spotify.com/album/2PHTJfNeV5sBiY2Le5Vm62) | 3:46 |
 | 16 | [Path](https://open.spotify.com/track/6SSUTKFys9tD0ucdvOJZw3) | [Late Riser](https://open.spotify.com/artist/3CaJFJllMWfOWPEA1Vpmgs) | [Path](https://open.spotify.com/album/0bh1m2N9ttUNhCP8Y5xmmg) | 4:09 |
 | 17 | [The day is done](https://open.spotify.com/track/4ecwKdEsp5xr1c7ix86Mzu) | [Mccx](https://open.spotify.com/artist/5BTo39hDCBmismBMRyBI13), [Estezi](https://open.spotify.com/artist/2i0EZVs3ySCqENg6ZRmYf3) | [The day is done](https://open.spotify.com/album/4wmVYd0a7sdglCaMh2CXeG) | 3:04 |
@@ -98,4 +98,4 @@ pretty - [cumulative](/playlists/cumulative/7dEFytP2pC5QieVYroo27D.md) - [plain]
 | 88 | [Retreat](https://open.spotify.com/track/7BYLHNsELZBRah2fdcsbh6) | [Opium](https://open.spotify.com/artist/1qM1zcpro734SqLRiv6i0O) | [Foolish Dreamer](https://open.spotify.com/album/2uor6KUp69HmmbUOPh50Im) | 3:52 |
 | 89 | [Second Breakfast](https://open.spotify.com/track/3tAXRuWDcFFdtKH2D6X5L8) | [Ethan Carlson](https://open.spotify.com/artist/6eYYOke02fek1iKsLdXpmN) | [Second Breakfast](https://open.spotify.com/album/3Oj1O5FcLw6ni3mkleCoYQ) | 3:21 |
 
-Snapshot ID: `AAAQS10PWyIpet29XGBEoKB6bQyeULc+`
+Snapshot ID: `AAAQT/rEkHYE/ag2qDFwyHghoAtT/PvK`

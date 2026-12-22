@@ -1,12 +1,12 @@
 {
   "description": "in your lush & lazy era \ud83e\udeb7 cozy beats, comfy self-care vibes",
-  "num_followers": 1145790,
+  "num_followers": 1145736,
   "original_name": "slow living",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACPfLioLFIJFbFuu89O3xCHMtg6n",
+  "snapshot_id": "AAAAAOlGEp2yix2ysdo+VQId7UkvK9r2",
   "tracks": [
     {
       "added_at": "2026-12-18 04:00:45",
@@ -395,22 +395,6 @@
     {
       "added_at": "2026-12-18 04:00:45",
       "album": {
-        "name": "when it is gone",
-        "url": "https://open.spotify.com/album/29I8NfLlSHlmMZ61GXaDEU"
-      },
-      "artists": [
-        {
-          "name": "Kichiro",
-          "url": "https://open.spotify.com/artist/4QDcFcZSlbHAgSXzkRqDjo"
-        }
-      ],
-      "duration_ms": 125901,
-      "name": "when it is gone",
-      "url": "https://open.spotify.com/track/0zF8x6GLmKw9Qg5L8ydvAG"
-    },
-    {
-      "added_at": "2026-12-18 04:00:45",
-      "album": {
         "name": "4:40 Am",
         "url": "https://open.spotify.com/album/3wLlEK9Hfynb0tnMzhUm0D"
       },
@@ -423,6 +407,22 @@
       "duration_ms": 112846,
       "name": "4:40 Am",
       "url": "https://open.spotify.com/track/2v0GqtA4G9tGqx13rtDs4h"
+    },
+    {
+      "added_at": "2026-12-18 04:00:45",
+      "album": {
+        "name": "when it is gone",
+        "url": "https://open.spotify.com/album/29I8NfLlSHlmMZ61GXaDEU"
+      },
+      "artists": [
+        {
+          "name": "Kichiro",
+          "url": "https://open.spotify.com/artist/4QDcFcZSlbHAgSXzkRqDjo"
+        }
+      ],
+      "duration_ms": 125901,
+      "name": "when it is gone",
+      "url": "https://open.spotify.com/track/0zF8x6GLmKw9Qg5L8ydvAG"
     },
     {
       "added_at": "2026-12-18 04:00:45",
@@ -751,22 +751,6 @@
     {
       "added_at": "2026-12-18 04:00:45",
       "album": {
-        "name": "Five",
-        "url": "https://open.spotify.com/album/5I9bGprKarAioPswkOAkjG"
-      },
-      "artists": [
-        {
-          "name": "Spring Bingo",
-          "url": "https://open.spotify.com/artist/6nKx4Rzt8UvlMs3zEiwMif"
-        }
-      ],
-      "duration_ms": 155769,
-      "name": "Five",
-      "url": "https://open.spotify.com/track/512iuZfygeaybuoakIeXiN"
-    },
-    {
-      "added_at": "2026-12-18 04:00:45",
-      "album": {
         "name": "Drifting",
         "url": "https://open.spotify.com/album/0ti1e5rTEzrzxqR5lXftEg"
       },
@@ -787,6 +771,22 @@
       "duration_ms": 129156,
       "name": "Drifting",
       "url": "https://open.spotify.com/track/0CCvZTfKcwHvC1oiNqfxrJ"
+    },
+    {
+      "added_at": "2026-12-18 04:00:45",
+      "album": {
+        "name": "Five",
+        "url": "https://open.spotify.com/album/5I9bGprKarAioPswkOAkjG"
+      },
+      "artists": [
+        {
+          "name": "Spring Bingo",
+          "url": "https://open.spotify.com/artist/6nKx4Rzt8UvlMs3zEiwMif"
+        }
+      ],
+      "duration_ms": 155769,
+      "name": "Five",
+      "url": "https://open.spotify.com/track/512iuZfygeaybuoakIeXiN"
     },
     {
       "added_at": "2026-12-18 04:00:45",
@@ -895,22 +895,6 @@
     {
       "added_at": "2026-12-18 04:00:45",
       "album": {
-        "name": "Old Friends",
-        "url": "https://open.spotify.com/album/7MgEFOHLuO16karUWsZ19V"
-      },
-      "artists": [
-        {
-          "name": "Oroshi",
-          "url": "https://open.spotify.com/artist/3gqs8fHrmLkMfjT5BI1bNh"
-        }
-      ],
-      "duration_ms": 153362,
-      "name": "Old Friends",
-      "url": "https://open.spotify.com/track/4ipco4orDngfmTXSaiBm4x"
-    },
-    {
-      "added_at": "2026-12-18 04:00:45",
-      "album": {
         "name": "fade away",
         "url": "https://open.spotify.com/album/1LRFjk3omdHtJWDDTvGv3O"
       },
@@ -923,6 +907,22 @@
       "duration_ms": 120000,
       "name": "fade away",
       "url": "https://open.spotify.com/track/7tocYBvlgpXqbsQcwJa6yo"
+    },
+    {
+      "added_at": "2026-12-18 04:00:45",
+      "album": {
+        "name": "Old Friends",
+        "url": "https://open.spotify.com/album/7MgEFOHLuO16karUWsZ19V"
+      },
+      "artists": [
+        {
+          "name": "Oroshi",
+          "url": "https://open.spotify.com/artist/3gqs8fHrmLkMfjT5BI1bNh"
+        }
+      ],
+      "duration_ms": 153362,
+      "name": "Old Friends",
+      "url": "https://open.spotify.com/track/4ipco4orDngfmTXSaiBm4x"
     },
     {
       "added_at": "2026-12-18 04:00:45",
@@ -1023,22 +1023,6 @@
     {
       "added_at": "2026-12-18 04:00:45",
       "album": {
-        "name": "Umbrella",
-        "url": "https://open.spotify.com/album/3ATlgaIBgAPLH2inuQTQfm"
-      },
-      "artists": [
-        {
-          "name": "Blue Bag",
-          "url": "https://open.spotify.com/artist/4rtwUGOQwVUZGAlQYh02ar"
-        }
-      ],
-      "duration_ms": 134285,
-      "name": "Umbrella",
-      "url": "https://open.spotify.com/track/2JR33EjWBcMNr8JCxVOUQe"
-    },
-    {
-      "added_at": "2026-12-18 04:00:45",
-      "album": {
         "name": "cloudycalm",
         "url": "https://open.spotify.com/album/5pZmI3bAl2J4izs9gtNnPi"
       },
@@ -1051,6 +1035,22 @@
       "duration_ms": 137552,
       "name": "cloudycalm",
       "url": "https://open.spotify.com/track/0JJfO3qTZdcNuuOgwuzke9"
+    },
+    {
+      "added_at": "2026-12-18 04:00:45",
+      "album": {
+        "name": "Umbrella",
+        "url": "https://open.spotify.com/album/3ATlgaIBgAPLH2inuQTQfm"
+      },
+      "artists": [
+        {
+          "name": "Blue Bag",
+          "url": "https://open.spotify.com/artist/4rtwUGOQwVUZGAlQYh02ar"
+        }
+      ],
+      "duration_ms": 134285,
+      "name": "Umbrella",
+      "url": "https://open.spotify.com/track/2JR33EjWBcMNr8JCxVOUQe"
     },
     {
       "added_at": "2026-12-18 04:00:45",
@@ -1235,22 +1235,6 @@
     {
       "added_at": "2026-12-18 04:00:45",
       "album": {
-        "name": "Tides",
-        "url": "https://open.spotify.com/album/1NxYLj6RTZnHkQKV5fWyqP"
-      },
-      "artists": [
-        {
-          "name": "amies",
-          "url": "https://open.spotify.com/artist/2zNmlxTlRfyMAAifd2f71Q"
-        }
-      ],
-      "duration_ms": 178285,
-      "name": "Tides",
-      "url": "https://open.spotify.com/track/0xrkPuae5lIueefzWzo54Q"
-    },
-    {
-      "added_at": "2026-12-18 04:00:45",
-      "album": {
         "name": "Escape",
         "url": "https://open.spotify.com/album/2z9VbBhqV4YexR3UX6tAeJ"
       },
@@ -1263,6 +1247,22 @@
       "duration_ms": 150857,
       "name": "Escape",
       "url": "https://open.spotify.com/track/6vF4LLcHVYeWAKNV7JT7VV"
+    },
+    {
+      "added_at": "2026-12-18 04:00:45",
+      "album": {
+        "name": "Tides",
+        "url": "https://open.spotify.com/album/1NxYLj6RTZnHkQKV5fWyqP"
+      },
+      "artists": [
+        {
+          "name": "amies",
+          "url": "https://open.spotify.com/artist/2zNmlxTlRfyMAAifd2f71Q"
+        }
+      ],
+      "duration_ms": 178285,
+      "name": "Tides",
+      "url": "https://open.spotify.com/track/0xrkPuae5lIueefzWzo54Q"
     },
     {
       "added_at": "2026-12-18 04:00:45",
@@ -1559,18 +1559,18 @@
     {
       "added_at": "2026-12-18 04:00:45",
       "album": {
-        "name": "no stress",
-        "url": "https://open.spotify.com/album/00IcnpcG1Kqt7RhCRUlwiy"
+        "name": "Isiah",
+        "url": "https://open.spotify.com/album/1ggc6pcvji5xQkEbZKuwnK"
       },
       "artists": [
         {
-          "name": "chill.farm",
-          "url": "https://open.spotify.com/artist/4tPOKN9ZM2sn8f6F0cRVmF"
+          "name": "Dream Web",
+          "url": "https://open.spotify.com/artist/0xhiRy2F05NVIpB4GKReES"
         }
       ],
-      "duration_ms": 141374,
-      "name": "no stress",
-      "url": "https://open.spotify.com/track/0lYQNQEUcPIIpiAo00x58l"
+      "duration_ms": 158273,
+      "name": "Isiah",
+      "url": "https://open.spotify.com/track/4gvMukwB7duTnNiZCEojuc"
     },
     {
       "added_at": "2026-12-18 04:00:45",
@@ -1595,6 +1595,22 @@
     {
       "added_at": "2026-12-18 04:00:45",
       "album": {
+        "name": "no stress",
+        "url": "https://open.spotify.com/album/00IcnpcG1Kqt7RhCRUlwiy"
+      },
+      "artists": [
+        {
+          "name": "chill.farm",
+          "url": "https://open.spotify.com/artist/4tPOKN9ZM2sn8f6F0cRVmF"
+        }
+      ],
+      "duration_ms": 141374,
+      "name": "no stress",
+      "url": "https://open.spotify.com/track/0lYQNQEUcPIIpiAo00x58l"
+    },
+    {
+      "added_at": "2026-12-18 04:00:45",
+      "album": {
         "name": "water lilies",
         "url": "https://open.spotify.com/album/41XOp27eS7fKll2GmovmwO"
       },
@@ -1607,22 +1623,6 @@
       "duration_ms": 137100,
       "name": "water lilies",
       "url": "https://open.spotify.com/track/5TFof48dUyUk0BqpxWO6uw"
-    },
-    {
-      "added_at": "2026-12-18 04:00:45",
-      "album": {
-        "name": "Isiah",
-        "url": "https://open.spotify.com/album/1ggc6pcvji5xQkEbZKuwnK"
-      },
-      "artists": [
-        {
-          "name": "Dream Web",
-          "url": "https://open.spotify.com/artist/0xhiRy2F05NVIpB4GKReES"
-        }
-      ],
-      "duration_ms": 158273,
-      "name": "Isiah",
-      "url": "https://open.spotify.com/track/4gvMukwB7duTnNiZCEojuc"
     },
     {
       "added_at": "2026-12-18 04:00:45",
@@ -1647,22 +1647,6 @@
     {
       "added_at": "2026-12-18 04:00:45",
       "album": {
-        "name": "Warm Mug",
-        "url": "https://open.spotify.com/album/4KFuIhOeomePZyJW2wmyBX"
-      },
-      "artists": [
-        {
-          "name": "Lawrence Dor",
-          "url": "https://open.spotify.com/artist/4jDRoLRaGCgYu9XplUNEMC"
-        }
-      ],
-      "duration_ms": 194375,
-      "name": "Warm Mug",
-      "url": "https://open.spotify.com/track/0wU1dFdc0yZkJUMxwZoWuv"
-    },
-    {
-      "added_at": "2026-12-18 04:00:45",
-      "album": {
         "name": "Pisa",
         "url": "https://open.spotify.com/album/5z1vV0FxJ7UNcmHp4aRVfj"
       },
@@ -1675,22 +1659,6 @@
       "duration_ms": 145600,
       "name": "Pisa",
       "url": "https://open.spotify.com/track/46atmNl6nPzZuj6qAzBgpi"
-    },
-    {
-      "added_at": "2026-12-18 04:00:45",
-      "album": {
-        "name": "Tatami Haze",
-        "url": "https://open.spotify.com/album/0pYnAXfltl17tTyWkgw1dT"
-      },
-      "artists": [
-        {
-          "name": "Cloudroom",
-          "url": "https://open.spotify.com/artist/6x4p39bu2ObskR6pMFFh6Z"
-        }
-      ],
-      "duration_ms": 124153,
-      "name": "Tatami Haze",
-      "url": "https://open.spotify.com/track/6RfGndOkpLnGlV0JNEqAPE"
     },
     {
       "added_at": "2026-12-18 04:00:45",
@@ -1715,6 +1683,22 @@
     {
       "added_at": "2026-12-18 04:00:45",
       "album": {
+        "name": "Tatami Haze",
+        "url": "https://open.spotify.com/album/0pYnAXfltl17tTyWkgw1dT"
+      },
+      "artists": [
+        {
+          "name": "Cloudroom",
+          "url": "https://open.spotify.com/artist/6x4p39bu2ObskR6pMFFh6Z"
+        }
+      ],
+      "duration_ms": 124153,
+      "name": "Tatami Haze",
+      "url": "https://open.spotify.com/track/6RfGndOkpLnGlV0JNEqAPE"
+    },
+    {
+      "added_at": "2026-12-18 04:00:45",
+      "album": {
         "name": "take me to nowhere",
         "url": "https://open.spotify.com/album/1gNobdqJ8AzDZDYiw0vTfs"
       },
@@ -1731,6 +1715,22 @@
       "duration_ms": 97587,
       "name": "take me to nowhere",
       "url": "https://open.spotify.com/track/0jF2RMGrau0IA7eCX2iKy3"
+    },
+    {
+      "added_at": "2026-12-18 04:00:45",
+      "album": {
+        "name": "Warm Mug",
+        "url": "https://open.spotify.com/album/4KFuIhOeomePZyJW2wmyBX"
+      },
+      "artists": [
+        {
+          "name": "Lawrence Dor",
+          "url": "https://open.spotify.com/artist/4jDRoLRaGCgYu9XplUNEMC"
+        }
+      ],
+      "duration_ms": 194375,
+      "name": "Warm Mug",
+      "url": "https://open.spotify.com/track/0wU1dFdc0yZkJUMxwZoWuv"
     },
     {
       "added_at": "2026-12-18 04:00:45",
@@ -2139,22 +2139,6 @@
     {
       "added_at": "2026-12-18 04:00:45",
       "album": {
-        "name": "desolate thoughts",
-        "url": "https://open.spotify.com/album/7edKGHSJt3xjbFudBJ3yYA"
-      },
-      "artists": [
-        {
-          "name": "haywrd",
-          "url": "https://open.spotify.com/artist/4jiNvORz8mylbBeFZqVGVT"
-        }
-      ],
-      "duration_ms": 164675,
-      "name": "desolate thoughts",
-      "url": "https://open.spotify.com/track/5UTA2RsJzamlzcQ2D31tot"
-    },
-    {
-      "added_at": "2026-12-18 04:00:45",
-      "album": {
         "name": "Ordinary Days",
         "url": "https://open.spotify.com/album/32b2pTFvnjpEoj7FmJ5pkm"
       },
@@ -2167,6 +2151,22 @@
       "duration_ms": 130875,
       "name": "Ordinary Days",
       "url": "https://open.spotify.com/track/7zl5XvRAlqNUA86mhdWIHK"
+    },
+    {
+      "added_at": "2026-12-18 04:00:45",
+      "album": {
+        "name": "desolate thoughts",
+        "url": "https://open.spotify.com/album/7edKGHSJt3xjbFudBJ3yYA"
+      },
+      "artists": [
+        {
+          "name": "haywrd",
+          "url": "https://open.spotify.com/artist/4jiNvORz8mylbBeFZqVGVT"
+        }
+      ],
+      "duration_ms": 164675,
+      "name": "desolate thoughts",
+      "url": "https://open.spotify.com/track/5UTA2RsJzamlzcQ2D31tot"
     }
   ],
   "unique_name": "slow living",

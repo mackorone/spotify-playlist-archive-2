@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWViKwLyOBsJF.md) - [plain]
 
 > Traditional Christmas songs for a classic festive feeling.
 
-[Spotify](https://open.spotify.com/user/spotify) - 100,204 likes - 65 songs - 2 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 101,093 likes - 65 songs - 2 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWViKwLyOBsJF.md) - [plain]
 | 64 | [Let It Snow! Let It Snow! Let It Snow!](https://open.spotify.com/track/3vII7JHrjJvO03qPNVCPxS) | [Philip Grass](https://open.spotify.com/artist/1P6oBwSLIpnKBsIObVaIj1) | [Let It Snow! Let It Snow! Let It Snow!](https://open.spotify.com/album/2V6sj7alIbQBEcUtea5dsF) | 2:43 |
 | 65 | [Coventry Carol](https://open.spotify.com/track/6wjdQUvDqBtrHUoqeI9ehb) | [David Nevue](https://open.spotify.com/artist/7zbq3gjHu4JAiMV7dWbUdv) | [O Come Emmanuel](https://open.spotify.com/album/3yOqSiDRYHeoe8B3bH4bUT) | 4:05 |
 
-Snapshot ID: `AAAAAB6twxu/a0JxEZ6VuynYMPieWRJH`
+Snapshot ID: `AAAAALrO7+P8WdUOVea3cQHSktSZo0Dv`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8f6LHxMjnzD.md) - [plain]
 
 > If it's buzzing, it's here\. The hottest new songs of the week\. Cover: Elle Coves
 
-[Spotify](https://open.spotify.com/user/spotify) - 921,614 likes - 40 songs - 2 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 921,585 likes - 40 songs - 2 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8f6LHxMjnzD.md) - [plain]
 | 39 | [LISTEN TO MY VOICE \(feat\. Omah Lay & Victony\)](https://open.spotify.com/track/6oPxzXNPMY7VjNbYLVkMLZ) | [Tempoe](https://open.spotify.com/artist/1X7glgDhqNq1qn0Qv9g3K4), [OMAH LAY](https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO), [Victony](https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG) | [LISTEN TO MY VOICE \(feat\. Omah Lay & Victony\)](https://open.spotify.com/album/6ecQBe2kLkPzBgLeb4UBlW) | 2:45 |
 | 40 | [Get Ready](https://open.spotify.com/track/64aSNVyt0La1Z527pLPvu9) | [Busta Rhymes](https://open.spotify.com/artist/1YfEcTuGvBQ8xSD1f53UnK), [J Dilla](https://open.spotify.com/artist/0IVcLMMbm05VIjnzPkGCyp), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq) | [DILLAGENCE II \(DELUXE\)](https://open.spotify.com/album/6LA8vtCWAxyB7hkpGxTYGq) | 4:22 |
 
-Snapshot ID: `AAAAAENt8/QnuwVel1F3eLtd7MjDy2yb`
+Snapshot ID: `AAAAAKxNG2D0EJptEZRIpLOzk/CoCiU2`

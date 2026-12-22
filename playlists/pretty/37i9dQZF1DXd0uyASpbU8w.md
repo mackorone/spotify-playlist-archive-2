@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 
 > New music from Uncle Waffles, Mellow & Sleazy, Obongjayar, Sinéad Harnett and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 203,553 likes - 55 songs - 4 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 203,662 likes - 55 songs - 4 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -64,4 +64,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 | 54 | [AMADIMONI](https://open.spotify.com/track/7EoysVFULVcPX9ZHUx2QVV) | [Khuthuza](https://open.spotify.com/artist/0OPeZ6oxm2MldHasnoBTpM), [Jikijiki](https://open.spotify.com/artist/5BOQOjq6T5TORcwEO53Tmy) | [AMADIMONI](https://open.spotify.com/album/631HNjnwTUxQlwiFxc9A9r) | 4:19 |
 | 55 | [Bopha \(feat\. Slyzza Rsa\)](https://open.spotify.com/track/7GNENh72uwnal745LLSVRP) | [Mdeshkayro](https://open.spotify.com/artist/2lIjcEyKmYOFm92ewg11o8), [Brodie.Bro](https://open.spotify.com/artist/6Bihlnnu6mcDgw7wEBjwB7), [Slyzza Rsa](https://open.spotify.com/artist/61w0RQ0wzRDoEocR0IR4v2) | [Hito \(Style Sama China\)](https://open.spotify.com/album/4zlrroGFiPooDqYBaTyLed) | 6:47 |
 
-Snapshot ID: `AAAAAJSP/oNc8emMakB3afEWz/SjhfXX`
+Snapshot ID: `AAAAAKOlQq9zJLTOydvjfPkCu69BYHvo`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZTevReS5evR.md) - [plain]
 
 > I really wish your real name is my last name 🤡
 
-[Spotify](https://open.spotify.com/user/spotify) - 434,916 likes - 95 songs - 5 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 434,910 likes - 95 songs - 5 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -104,4 +104,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZTevReS5evR.md) - [plain]
 | 94 | [BENCI KANGEN KAMU](https://open.spotify.com/track/5NoGTEb3dBGGEZrOHulFZK) | [Rombongan Bodonk Koplo](https://open.spotify.com/artist/4lMaxyOo5D7cOWzv2wiRZs) | [BENCI KANGEN KAMU](https://open.spotify.com/album/6FeGGLZvUPIvVO15O0kDV0) | 3:25 |
 | 95 | [Semesta](https://open.spotify.com/track/7BMJc5ZALrkYLjI5XmjVfk) | [Kenriz](https://open.spotify.com/artist/0KNqyNkuttIabEfX3lSUuT) | [Semesta](https://open.spotify.com/album/7DIuyyWBJwaqFwVUJGxTfL) | 3:30 |
 
-Snapshot ID: `AAAAAA4KxA4JBWrHeIcDaQ3ihYhf7Pks`
+Snapshot ID: `AAAAAGSquNp6YchaNVPHYjlm2MCCzYp5`

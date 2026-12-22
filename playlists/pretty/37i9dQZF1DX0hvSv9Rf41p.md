@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0hvSv9Rf41p.md) - [plain]
 
 > All things <a href="spotify:genre:0JQ5DAqbMKFCuT8GwyTHgN">bass</a> 🚀🚀 featuring St\. Mary
 
-[Spotify](https://open.spotify.com/user/spotify) - 996,025 likes - 100 songs - 5 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 996,039 likes - 100 songs - 5 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0hvSv9Rf41p.md) - [plain]
 | 99 | [HARD IN DA PAINT](https://open.spotify.com/track/3CL5yUXDzK8YXCdMC8HWhr) | [HOL!](https://open.spotify.com/artist/75YeSAKC6xPhgkjnltCmGB), [Waka Flocka Flame](https://open.spotify.com/artist/6f4XkbvYlXMH0QgVRzW0sM) | [HARD IN DA PAINT](https://open.spotify.com/album/3OFU7rvRXLRudveTssJIWI) | 3:15 |
 | 100 | [Section](https://open.spotify.com/track/13IFfr6kVUSLb19xnQjMk6) | [LYNY](https://open.spotify.com/artist/7xqIp1044Z2vd9v9ZphjLa) | [Section](https://open.spotify.com/album/6jeJlGyVdlYlckrkCou7dT) | 2:54 |
 
-Snapshot ID: `AAAAAHGvp2rkTFZySgF80Y+01VNMv+yG`
+Snapshot ID: `AAAAAJwkIeIJRJsr+m/LjACGgytbtaLm`

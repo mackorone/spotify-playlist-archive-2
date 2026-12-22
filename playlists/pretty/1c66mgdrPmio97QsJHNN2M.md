@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,360 likes - 235 songs - 12 hr 41 min
+[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,361 likes - 240 songs - 12 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -243,5 +243,10 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 | 233 | [CHRISTMAS IS CANCELLED \- Acoustic Version](https://open.spotify.com/track/6ifR9pSry3CkZHNabKlynX) | [DXYRA](https://open.spotify.com/artist/3vYUZvkQgdXC40jjIxuYLa) | [CHRISTMAS IS CANCELLED \(Acoustic Version\)](https://open.spotify.com/album/3IlsYafsYNZQc2t4VAgl6B) | 3:14 |
 | 234 | [HUSK](https://open.spotify.com/track/4F0FakqBivEut4nU3nNjvx) | [Dolos The Demon](https://open.spotify.com/artist/1KMGezWpK7t9zqC96C6fuC) | [HUSK](https://open.spotify.com/album/6ouoogCL2cjovEUxkYcnaf) | 3:05 |
 | 235 | [COVEN](https://open.spotify.com/track/62KusaDvGIziTrPVeHil6f) | [Mortez](https://open.spotify.com/artist/6npXU5IGPCYAvLWhETbJNa) | [COVEN](https://open.spotify.com/album/7wl23CByASdPLbqsK5fUGW) | 2:49 |
+| 236 | [I DON'T CARE](https://open.spotify.com/track/2No1aJqdzeRg1yE3iPXroN) | [ILEKTRA](https://open.spotify.com/artist/1KSXF3RslyOfUJzkaxb6o1) | [I DON'T CARE](https://open.spotify.com/album/11Tba578BN6i1dWLaWYdaC) | 3:19 |
+| 237 | [show me u bleed \(obsessed\)](https://open.spotify.com/track/0TKjahi6v0XRfMFBYpHbtW) | [Michael Averona](https://open.spotify.com/artist/59qUGriNaY8GgOXwa8u43M) | [show me u bleed \(obsessed\)](https://open.spotify.com/album/3rnvi0wLngUnF0yexwp1xJ) | 1:56 |
+| 238 | [AFTER PARTY](https://open.spotify.com/track/0E6FYVRNmqio88kMYnMRvs) | [Leonnard Lowiz](https://open.spotify.com/artist/7sGqkc5ZU9FvWNJiNfjd6x) | [SOFT ADDICTION](https://open.spotify.com/album/3jmzJJzbFAEURK72kJRUHv) | 2:59 |
+| 239 | [Temporary Heaven](https://open.spotify.com/track/2n8Rd83xngUnooMLQzTmER) | [Jake Romano](https://open.spotify.com/artist/16IQneQcTx4paIHSwFIUbV) | [Temporary Heaven](https://open.spotify.com/album/0TwHSR3IbLlPyPd59L0yhg) | 3:33 |
+| 240 | [Wake Me To Dance](https://open.spotify.com/track/4KTMko2Udm6Whezdnz4xyh) | [Marvin J Hits](https://open.spotify.com/artist/140WNa7Z9clG6MSCAXsmME) | [Wake Me To Dance](https://open.spotify.com/album/5F2Bd0eEPIdB7JDm41TyQa) | 2:27 |
 
-Snapshot ID: `AAA/EX4DiGCkAR902DMoJc5BZUMa9o9I`
+Snapshot ID: `AAA/FtjTaSl0IbLmRVitcTZ9MNQRo1Ur`

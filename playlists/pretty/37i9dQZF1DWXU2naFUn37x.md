@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXU2naFUn37x.md) - [plain]
 
 > Zio Skinny in cover della playlist dello street rap italiano ⛓️
 
-[Spotify](https://open.spotify.com/user/spotify) - 916,776 likes - 55 songs - 2 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 916,743 likes - 55 songs - 2 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXU2naFUn37x.md) - [plain]
 | 32 | [Babyface](https://open.spotify.com/track/5LN0gLSxSEaigog3VjCci3) | [Shiva](https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS), [Kid Yugi](https://open.spotify.com/artist/0EUR8jz8L936AEbV2Spkca) | [Vangelo](https://open.spotify.com/album/2gqFeF2xx9zMEwUWRc5UK4) | 2:57 |
 | 33 | [CAM'RON](https://open.spotify.com/track/7DNavOeiGXwW78vmFOhQbn) | [Rasty Kilo](https://open.spotify.com/artist/0W7yEx7tCUH0FGMHB3DUL8), [Kid Yugi](https://open.spotify.com/artist/0EUR8jz8L936AEbV2Spkca) | [PACCHI VOL.2 : WINTER IS COMING](https://open.spotify.com/album/0RUZU4F7cqd7Hk3fyNVSCe) | 2:51 |
 | 34 | [PUGNO DI FERRO \(Red Bull 64 Bars\)](https://open.spotify.com/track/1ZBUgZQjNcn367VktdxdAB) | [Artie 5ive](https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF) | [PUGNO DI FERRO \(Red Bull 64 Bars\)](https://open.spotify.com/album/4MlSAvlzXNBHfLCyCQS2i6) | 3:11 |
-| 35 | [VOLERE È POTERE](https://open.spotify.com/track/3hTiDRvOHqD94Gq8BteLzG) | [IvanBi](https://open.spotify.com/artist/0bmPz6WAJMsuDLY5QtSYtg) | [VOLERE È POTERE](https://open.spotify.com/album/7civjiWPEVVNLQzz0EfoBx) | 3:08 |
+| 35 | [VOLERE È POTERE](https://open.spotify.com/track/3hTiDRvOHqD94Gq8BteLzG) | [IvanBi](https://open.spotify.com/artist/0bmPz6WAJMsuDLY5QtSYtg) | [VOLERE È POTERE](https://open.spotify.com/album/7civjiWPEVVNLQzz0EfoBx) | 2:39 |
 | 36 | [Armato \(feat\. Kid Yugi\)](https://open.spotify.com/track/6fgLw0VwPmQtjSmvfCVC6u) | [Nerissima Serpe](https://open.spotify.com/artist/08ppjXEpROUgrG1X0DEquB), [Kid Yugi](https://open.spotify.com/artist/0EUR8jz8L936AEbV2Spkca), [Fritu](https://open.spotify.com/artist/4PYZsCk6AeRr8VjtJ7z1RF) | [Nerissima](https://open.spotify.com/album/4aVP5OanDJz1dXGV1Y0TER) | 3:25 |
 | 37 | [FLACO G \- Vibe2Vibe \#001](https://open.spotify.com/track/2WlncbdF2UY2yfPZ4WHfzG) | [Blssd](https://open.spotify.com/artist/1lG5HZN4p1f0SBCRzmZXr0), [Flaco G](https://open.spotify.com/artist/7uQjkmip3qpclXt7hJ6EI9) | [FLACO G \- Vibe2Vibe \#001](https://open.spotify.com/album/4Q64tCrTP6I0Js0WmANMmp) | 2:24 |
 | 38 | [Ballando Con Il Diavolo](https://open.spotify.com/track/2Pt6Q52oJN3BLV7t9MDbcZ) | [Nabi](https://open.spotify.com/artist/5CqlDzj8DSqsklkXuTYfSd) | [LIVIDI](https://open.spotify.com/album/5RJs4L88hm2dwHHcQk2Gbg) | 3:01 |
@@ -64,4 +64,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXU2naFUn37x.md) - [plain]
 | 54 | [Nevicare](https://open.spotify.com/track/2PqIY9tvGpXTSOS7M9m7ie) | [Don Said](https://open.spotify.com/artist/2I5bwg7ZUD8JiM12xMMGYO) | [Nevicare](https://open.spotify.com/album/3WakXDh7bEwO42ETKBaicv) | 2:02 |
 | 55 | [SOGNI INFRANTI](https://open.spotify.com/track/5tkgeYyUrkbLMPbxEjE6Ks) | [Neima Ezza](https://open.spotify.com/artist/754BUADwzMYecBgOoBaetK) | [SOGNI INFRANTI](https://open.spotify.com/album/7mN2dALUi2RAkJPqpEBkNj) | 2:38 |
 
-Snapshot ID: `AAAAAH/74opwXGPbxZnxuaKyHsozbNHd`
+Snapshot ID: `AAAAADFOAW2YUkW8smxYhdl+FMRGnFEU`

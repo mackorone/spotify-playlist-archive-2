@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3oRZ26ZzwxF.md) - [plain]
 
 > Le meilleur du rap africain francophone\. Photo : Ameka Zrai
 
-[Spotify](https://open.spotify.com/user/spotify) - 82,262 likes - 50 songs - 2 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 82,333 likes - 50 songs - 2 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3oRZ26ZzwxF.md) - [plain]
 | 49 | [Plan de Dieu](https://open.spotify.com/track/0n43Rn3jqG3KjRNTzpKRE9) | [Jordy Escobar](https://open.spotify.com/artist/7y8rRFHnMzwKqKxgyLwJIb), [Shapat](https://open.spotify.com/artist/3cO0IAr6lPRQYMkYXO6STP) | [MAFIOSO VIBES](https://open.spotify.com/album/4XOQU1HZplHwXM78ZTRwyk) | 3:24 |
 | 50 | [Debout](https://open.spotify.com/track/1qDz3gXfENP69rhKKaM8Fc) | [Kill B Psycatra](https://open.spotify.com/artist/0TgVB8vHRFwo5uhZYFwfRH), [Lucasdu237](https://open.spotify.com/artist/69Lfohj1CqaLTxqFVEWMcl), [Willy Wallas](https://open.spotify.com/artist/5Y2ZxwT6skaSDBUyteBCL1) | [Debout](https://open.spotify.com/album/7iat6cyK8i6N8p2bgO1XxJ) | 2:51 |
 
-Snapshot ID: `AAAAAA/DQS0TLmtGJ+NFNaBhkK0hBISz`
+Snapshot ID: `AAAAACh1ltKWpCjgfW6xf1fR1m4q6vz7`

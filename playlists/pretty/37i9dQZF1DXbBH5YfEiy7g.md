@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBH5YfEiy7g.md) - [plain]
 
 > Praise and Worship your way with the best South African Gospel music\.  Cover: Benjamin Dube
 
-[Spotify](https://open.spotify.com/user/spotify) - 81,803 likes - 100 songs - 11 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 81,848 likes - 100 songs - 11 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBH5YfEiy7g.md) - [plain]
 | 99 | [Khayelihle](https://open.spotify.com/track/0XDmPceB9B22SNUINpuR3n) | [Lebo Elle Tisane](https://open.spotify.com/artist/5OjmAYpmIb99cv5HC7Rwkt) | [Khayelihle](https://open.spotify.com/album/1dcJCQIga32bMdppXdE44D) | 9:41 |
 | 100 | [Umkhokheli](https://open.spotify.com/track/7xQLANRgLVasueYMsiXIQk) | [Ayanda Shange](https://open.spotify.com/artist/5hWWGQ8MLMy4yG0PeitZyJ) | [Ayanda Shange \(Live At Jaspa Studio\)](https://open.spotify.com/album/1oYjueEXQeFU3eH8oCgfYC) | 7:50 |
 
-Snapshot ID: `AAAAAMUPYj/dtWd/TPJcQv/jEUp6rX2V`
+Snapshot ID: `AAAAAMBlaV67oYywaVXUnM5rImmzndHg`

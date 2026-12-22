@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWv6MSZULLBi.md) - [plain]
 
 > A laid\-back trip in the folk scene\. Cover: Helena Deland
 
-[Spotify](https://open.spotify.com/user/spotify) - 165,319 likes - 156 songs - 9 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 165,317 likes - 156 songs - 9 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -165,4 +165,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWv6MSZULLBi.md) - [plain]
 | 155 | [Never Held One](https://open.spotify.com/track/2Bi9giuRwJmZ5NCFKbYxwT) | [Fleeland](https://open.spotify.com/artist/4Vkm5pdNrllKnkuHN5ifw4) | [Never Held One](https://open.spotify.com/album/3vmzoxUtE1ziqS4cwjTge9) | 4:16 |
 | 156 | [Failing](https://open.spotify.com/track/0PKHYet02oTemQgvuOJIbM) | [Mama's Broke](https://open.spotify.com/artist/18kqY0obPXyo3oXtuzrS7k) | [Reunion](https://open.spotify.com/album/2KyMG09etsajx1TN01qVnF) | 3:13 |
 
-Snapshot ID: `AAAAAHf8Y6LvyJZSQ6n2xrMk0lBuIYZS`
+Snapshot ID: `AAAAAKL4tKDJwfs2cCNOtn3PI6kSlIUx`

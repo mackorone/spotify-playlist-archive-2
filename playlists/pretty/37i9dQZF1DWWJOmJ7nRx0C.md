@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWJOmJ7nRx0C.md) - [plain]
 
 > Rock songs you need to know\. Turn it  ⬆️ Cover: Fall Out Boy
 
-[Spotify](https://open.spotify.com/user/spotify) - 949,193 likes - 100 songs - 6 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 949,151 likes - 100 songs - 6 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWJOmJ7nRx0C.md) - [plain]
 | 99 | [To Whom It May Concern](https://open.spotify.com/track/5RnRyDM0I6IGh09cGIAZFh) | [A Perfect Circle](https://open.spotify.com/artist/4DFhHyjvGYa9wxdHUjtDkc) | [To Whom It May Concern](https://open.spotify.com/album/5BPkjNSFiYFf07MQLi8Y9W) | 3:52 |
 | 100 | [Make It Out](https://open.spotify.com/track/4AheSnVw03Gilc49ArDskT) | [Showing Teeth](https://open.spotify.com/artist/6NmmsGOQdDqyXlNVA6uGWv) | [A Fate Worse Than Loneliness](https://open.spotify.com/album/05Le7pf7KPD3PzN060P8KM) | 3:29 |
 
-Snapshot ID: `AAAAABmqosSINrWOi8O4r3PhEgQILobH`
+Snapshot ID: `AAAAAEdPP4b8UPr0R09q87bxRL3oDS0F`

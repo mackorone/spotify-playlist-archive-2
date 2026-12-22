@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZQGZ7yvpH00.md) - [plain]
 
 > guitarras agüitadas pa' cantarle al amor y al desamor 💔🙁 Linea Personal en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 968,091 likes - 60 songs - 3 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 968,043 likes - 60 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZQGZ7yvpH00.md) - [plain]
 | 59 | [Mirar La Luna](https://open.spotify.com/track/09fQPypTWpF3lsNj6zp74o) | [Gabito Ballesteros](https://open.spotify.com/artist/6Sbl0NT50roqWvy746MfVf) | [Mirar La Luna](https://open.spotify.com/album/5LyIL8ZVFNfJMReUfVgCNS) | 3:06 |
 | 60 | [En Donde Estaras](https://open.spotify.com/track/3WkQQZeiq4pOd1uPvB60wg) | [Pandemia 702](https://open.spotify.com/artist/7mBia2BQu7KJR4tIOnJeQM) | [SUEÑOS](https://open.spotify.com/album/09JTInfq4uGtGCdLuEqM2r) | 3:02 |
 
-Snapshot ID: `AAAAANwsalWObO3VPi3Aei5ym2nVvLwc`
+Snapshot ID: `AAAAAAJH2IFB6TtmtKaE4COyEQcw3upM`

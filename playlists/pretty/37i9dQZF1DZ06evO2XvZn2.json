@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayXJAAAAAACRC8GXIqfm9PG2F12aiyyN",
+  "snapshot_id": "aycagAAAAACyDR96DiW5Q508FqVIN5KQ",
   "tracks": [
     {
       "added_at": null,
@@ -750,11 +750,15 @@
         {
           "name": "Club 57 Cast",
           "url": "https://open.spotify.com/artist/3AIpmOank8hTcYB0ZJQvAr"
+        },
+        {
+          "name": "Riccardo Frascari",
+          "url": "https://open.spotify.com/artist/0Bn3IBeAqidIrY3pURxJ76"
         }
       ],
-      "duration_ms": 137676,
-      "name": "El Tiempo Corre al Rev\u00e9s",
-      "url": "https://open.spotify.com/track/53TqzbSwNKz3TQVyxGAAC7"
+      "duration_ms": 238633,
+      "name": "Te Regalo la Luna (feat. Riccardo Frascari)",
+      "url": "https://open.spotify.com/track/239h0qzB0MAgDJwVD27j1C"
     },
     {
       "added_at": null,

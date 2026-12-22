@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3SHrJsyCVuc.md) - [plain]
 
 > A new world of alternative noise\. Cover: Awning
 
-[Spotify](https://open.spotify.com/user/spotify) - 21,923 likes - 75 songs - 4 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 21,932 likes - 75 songs - 4 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3SHrJsyCVuc.md) - [plain]
 | 74 | [Bunny](https://open.spotify.com/track/7gey52oeBPQdZvvycxijaY) | [Half/Angel](https://open.spotify.com/artist/37vKRv7TfLattsUjatE4Sx) | [Bunny](https://open.spotify.com/album/4mfVL4HFXerm8dfQKDmK76) | 3:53 |
 | 75 | [Sprinkler](https://open.spotify.com/track/1VP90IeNBq6gGOTntOrS08) | [The Genevieves](https://open.spotify.com/artist/0OZboGse6PkB47XXWqfPzm) | [Sprinkler](https://open.spotify.com/album/6bOxKtlEuxsqUU91RZeVGe) | 3:27 |
 
-Snapshot ID: `AAAAACjAzqZN9pFzmZTgTs/RxGktftCn`
+Snapshot ID: `AAAAAPIQ1Y1N5u1/VwjBcf+O5AOunvKO`

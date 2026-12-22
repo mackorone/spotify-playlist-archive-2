@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 
 > CRUSH, EDIS ve haftanın en iyi çıkışları!
 
-[Spotify](https://open.spotify.com/user/spotify) - 332,797 likes - 143 songs - 7 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 332,844 likes - 143 songs - 7 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -152,4 +152,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 | 142 | [Hiç Anlamadığım](https://open.spotify.com/track/7E0HyEmxAUKtkfbKhqWqig) | [raHun](https://open.spotify.com/artist/5e6KZs1jGMHtx4ZAbFkbdJ) | [Hiç Anlamadığım](https://open.spotify.com/album/20vn119v3GQoIdWNlCFfqv) | 2:00 |
 | 143 | [Entropi](https://open.spotify.com/track/6KUViSIY1oPp6g3XLt1SOX) | [İpek Keşkek](https://open.spotify.com/artist/4em3RV7tJwhPiYjiA7EAFs) | [Entropi](https://open.spotify.com/album/34TIc9QM5IeEDDuqjG8Xse) | 1:48 |
 
-Snapshot ID: `AAAAAI606PeaZlKdupJyEux4WJGzb/P+`
+Snapshot ID: `AAAAAOXezDgUy4A8zha7KkbKxonAplBX`

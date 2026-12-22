@@ -21805,6 +21805,28 @@
     },
     {
       "album": {
+        "name": "Ronconoise",
+        "url": "https://open.spotify.com/album/4ZDEV0BGGvJ1Q01twBkUHb"
+      },
+      "artists": [
+        {
+          "name": "Alessandra Roncone",
+          "url": "https://open.spotify.com/artist/7tGyfFJ7b1VYAeQISUoz6p"
+        },
+        {
+          "name": "Indecent Noise",
+          "url": "https://open.spotify.com/artist/6g3WgXMkGuNv3fKtXvz6wA"
+        }
+      ],
+      "date_added": "2026-12-17",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202500,
+      "name": "Ronconoise",
+      "url": "https://open.spotify.com/track/7E0vPThcTDFWezekdHAhVs"
+    },
+    {
+      "album": {
         "name": "Rude Place",
         "url": "https://open.spotify.com/album/63pizMS8BZrBvtxMhpbHPX"
       },
@@ -23382,7 +23404,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 177782,
       "name": "Solar",
       "url": "https://open.spotify.com/track/3oKC8jnaFOkFOn6OchJBHu"

@@ -4,14 +4,14 @@
 
 > The essential tracks, all in one playlist.
 
-102 songs - 3 hr 41 min
+103 songs - 3 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [A Miracle](https://open.spotify.com/track/1DZ0LpGSzkzwHhFVzpUftB) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Verity \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3h7o3OEjUgp7yBZ0xZEIu2) | 2:03 | 2026-10-04 |  |
 | [A New Home \(From "Lion" Soundtrack\)](https://open.spotify.com/track/3lgvtS5J3tIJqSzLokgKlv) | [Dustin O'Halloran](https://open.spotify.com/artist/6UEYawMcp2M4JFoXVOtZEq), [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Lion \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6UtJtWa2IqLnRYHRPIhaNC) | 1:54 | 2026-10-03 |  |
 | [Arrival \(From "Lion" Soundtrack\)](https://open.spotify.com/track/0UKPx1cawzkUsMhX1lvpYt) | [Dustin O'Halloran](https://open.spotify.com/artist/6UEYawMcp2M4JFoXVOtZEq), [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Lion \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6UtJtWa2IqLnRYHRPIhaNC) | 4:26 | 2026-10-03 |  |
-| [Back To Work](https://open.spotify.com/track/7pQuSk4KJwc8sw9XNc7hxC) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Pressure \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3OJkX1hyiTh2A8mB0b3Y9K) | 1:01 | 2026-10-03 |  |
+| [Back To Work](https://open.spotify.com/track/7pQuSk4KJwc8sw9XNc7hxC) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Pressure \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3OJkX1hyiTh2A8mB0b3Y9K) | 1:01 | 2026-10-03 | 2026-12-22 |
 | [Becoming A Writer](https://open.spotify.com/track/2GzRdYqCp9veAePsCo2URG) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Verity \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3h7o3OEjUgp7yBZ0xZEIu2) | 2:52 | 2026-10-10 | 2026-11-30 |
 | [Bomb Crater](https://open.spotify.com/track/5Gxag8dA7NCfE3ubfesHsP) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [All Quiet On The Western Front \(Soundtrack from the Netflix Film\)](https://open.spotify.com/album/3lOnEZT1TjZojoAdaDGQa4) | 3:39 | 2026-10-13 |  |
 | [Buried & Found](https://open.spotify.com/track/6Bvz5uq01LsxrkdcvmnPRn) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [All Quiet On The Western Front \(Soundtrack from the Netflix Film\)](https://open.spotify.com/album/3lOnEZT1TjZojoAdaDGQa4) | 2:51 | 2026-10-03 | 2026-10-06 |
@@ -75,7 +75,8 @@
 | [Pinwheel](https://open.spotify.com/track/0eXnsjDlKOIBDXDNva3PrO) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [The Day of the Jackal \(Original Series Soundtrack\)](https://open.spotify.com/album/3vL64pvJNeuy8Zsz9YVxv8) | 2:23 | 2026-10-03 |  |
 | [Place For A Miracle](https://open.spotify.com/track/2tPYxRrFMpPsAQMvqc4FxO) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [The Uprising \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3IOtkRLNMQvNKURniV5yi6) | 1:10 | 2026-10-03 | 2026-10-25 |
 | [Prayer](https://open.spotify.com/track/1UWqnymbM1e8dBPMFkJfM8) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Conclave \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/450n3LTCuhmCsuUJiSo66N) | 0:44 | 2026-10-07 |  |
-| [Prenup Is Ironclad](https://open.spotify.com/track/11VCDchhOfqu5sB5uApFye) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [A House Of Dynamite \(Soundtrack from the Netflix Film\)](https://open.spotify.com/album/1hUQ6j8EMIi4LZ4WjZtnmm) | 0:55 | 2026-12-20 |  |
+| [Prenup Is Ironclad](https://open.spotify.com/track/11VCDchhOfqu5sB5uApFye) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [A House Of Dynamite \(Soundtrack from the Netflix Film\)](https://open.spotify.com/album/1hUQ6j8EMIi4LZ4WjZtnmm) | 0:55 | 2026-12-20 | 2026-12-22 |
+| [Pressure Ending Credits](https://open.spotify.com/track/0YNkLF5HG1vk3NUE0NKetN) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Pressure \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3OJkX1hyiTh2A8mB0b3Y9K) | 6:22 | 2026-12-22 |  |
 | [Pretty No More](https://open.spotify.com/track/3qOVDZdAQJqg86GaxExpsq) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Clayface \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3bz8ZlzTN77QCgjjDopO3M) | 2:47 | 2026-11-01 | 2026-12-11 |
 | [Rebirth](https://open.spotify.com/track/2N4K2S8fIRE6dljPK43cCc) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Clayface \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3bz8ZlzTN77QCgjjDopO3M) | 1:30 | 2026-10-28 |  |
 | [Remains](https://open.spotify.com/track/3jgJdyQg66mgV5jPSJMHYq) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [All Quiet On The Western Front \(Soundtrack from the Netflix Film\)](https://open.spotify.com/album/3lOnEZT1TjZojoAdaDGQa4) | 2:58 | 2026-10-03 |  |

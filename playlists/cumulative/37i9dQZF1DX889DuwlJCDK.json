@@ -2695,6 +2695,24 @@
     },
     {
       "album": {
+        "name": "City Lights",
+        "url": "https://open.spotify.com/album/3QM7lk1YAI10zJNrv1mfkQ"
+      },
+      "artists": [
+        {
+          "name": "\u3089\u305d\u3093\u3076\u308b",
+          "url": "https://open.spotify.com/artist/7b5qmQwKzZMoSDpRDvpU6j"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198233,
+      "name": "City Lights",
+      "url": "https://open.spotify.com/track/5ydJSSgj2A3ccGQvpmMYsw"
+    },
+    {
+      "album": {
         "name": "city rats",
         "url": "https://open.spotify.com/album/7lJfCTI69i5G2uJtCOIweL"
       },
@@ -34312,7 +34330,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-22",
       "duration_ms": 299058,
       "name": "\u7121\u8272\u900f\u660e",
       "url": "https://open.spotify.com/track/52mevZT4vj64bJHZcAPLdX"

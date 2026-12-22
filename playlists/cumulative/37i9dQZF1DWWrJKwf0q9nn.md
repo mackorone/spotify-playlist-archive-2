@@ -4,7 +4,7 @@
 
 > Wekelijkse update! Cover: Franky Rizardo
 
-1,767 songs - 3 day 18 hr 3 min
+1,768 songs - 3 day 18 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1633,6 +1633,7 @@
 | [Under My Skin](https://open.spotify.com/track/5ECbvtOhtlZr0rMS2k5SNX) | [The Rocketman](https://open.spotify.com/artist/6ArtT03Hv9H55Y3EVa7d2V), [Hannah Laing](https://open.spotify.com/artist/1QEd635szhierW6gzRiS1o), [FELYN](https://open.spotify.com/artist/0szTDpZPGXwM1fJpgaJkhF) | [Under My Skin](https://open.spotify.com/album/3S1j9UHWLks59ypFnB1xWc) | 2:57 | 2026-10-15 | 2026-11-27 |
 | [Under The Moon](https://open.spotify.com/track/0ZRpqwRp0RV7JdAKn9wbKi) | [Midnight In Amsterdam](https://open.spotify.com/artist/2kx8meuAg8MoyX0rJNh7Hg), [Sebastian Wibe](https://open.spotify.com/artist/2isGeJMHIqJZuuQ8MPh5sO) | [Under The Moon](https://open.spotify.com/album/1XN7RhwapsGrghU4SrHoaZ) | 3:10 | 2026-04-16 | 2026-05-29 |
 | [Under The Sun](https://open.spotify.com/track/2svXQ5tvzWsITZcDbFJXMg) | [El Khatib](https://open.spotify.com/artist/4JPMPLzlLruCet2AyqfB9y) | [Under The Sun](https://open.spotify.com/album/56b7SrwrHbESd9l2xPnUYU) | 3:10 | 2026-06-25 | 2026-08-15 |
+| [UNETHICAL \- Anyma Remix](https://open.spotify.com/track/7ApaN6zx2NHYWE6eTwgjS1) | [Faouzia](https://open.spotify.com/artist/5NhgsV7qPWHZqYEMKzbYvo), [Anyma](https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN) | [UNETHICAL \(Anyma Remix\)](https://open.spotify.com/album/5nnqj7NjW9pW5PGe0uGY5J) | 3:28 | 2026-12-21 |  |
 | [Unfaithful](https://open.spotify.com/track/342is2Mbd5vqTD5HADpRz8) | [Blasterjaxx](https://open.spotify.com/artist/37awA8DFCAnCCL7aqYbDnD) | [Unfaithful](https://open.spotify.com/album/2orEzHWfrAyY4u2SthixnV) | 3:51 | 2026-01-08 | 2026-01-20 |
 | [Unite The Universe](https://open.spotify.com/track/73JbM4XuiGONBHUDr5dyLN) | [Lilly Palmer](https://open.spotify.com/artist/4h8IEOdrg60WM5XGyNOCVU), [Caroline Roxy](https://open.spotify.com/artist/65E2g1HICX11fDBessVxkW) | [Unite The Universe](https://open.spotify.com/album/4be2NzItVejEGhjgrwiJ9p) | 2:23 | 2026-10-01 | 2026-10-30 |
 | [Unjust](https://open.spotify.com/track/7qHc4dGw5Bnfaa6RkGOFu0) | [Francis Mercier](https://open.spotify.com/artist/44qAhQu52dYKcHOFQd3esf), [Madmix](https://open.spotify.com/artist/33CPdnBb3lDoa1adNWa6Zt), [Toshi](https://open.spotify.com/artist/2bIg95CGHmriFZX7MsnFRK) | [Unjust](https://open.spotify.com/album/4TkMSfIK0rOsSoAgRJOifr) | 3:47 | 2026-02-19 | 2026-02-27 |

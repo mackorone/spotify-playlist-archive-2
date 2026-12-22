@@ -4,7 +4,7 @@
 
 > 'Tis the season! All new holiday releases\. Cover: LISA
 
-1,289 songs - 2 day 21 hr 0 min
+1,290 songs - 2 day 21 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -150,6 +150,7 @@
 | [Carol Of The Bells](https://open.spotify.com/track/1PNR79ktAPOVaruu9ckVrp) | [Safri Duo](https://open.spotify.com/artist/2UOx6w3eHpPKc3RBnNV3Rl) | [XMAS](https://open.spotify.com/album/55JHtihI5bIXq3G3S6EKSk) | 2:39 | 2025-11-07 | 2026-10-15 |
 | [Carol Of The Bells \- Spotify Singles Holiday](https://open.spotify.com/track/1jFBoVvIFAVglcAJTZpoG8) | [Ashnikko](https://open.spotify.com/artist/3PyJHH2wyfQK3WZrk9rpmP) | [Carol Of The Bells \(Spotify Singles Holiday\)](https://open.spotify.com/album/4cvOEpiN4d4YMwM4eB9NvY) | 1:42 | 2021-12-24 | 2022-11-12 |
 | [Catching A Snowflake](https://open.spotify.com/track/24BJ8F1Cd7JWIrbR7yYP89) | [Rosie Darling](https://open.spotify.com/artist/6kDXH8d9LugUAsHIozzDAI) | [Catching A Snowflake](https://open.spotify.com/album/4tJCOvQp5PCBEwydY5Ri9y) | 3:16 | 2025-11-07 | 2026-10-15 |
+| [Celebrate Christmas \(with Me\)](https://open.spotify.com/track/2sjjTOOzDsWJ92pzP42NUH) | [Joe Iconis & Family](https://open.spotify.com/artist/2NgfjL4pYrw1ILdHeSjPI5), [Matt Hinkley](https://open.spotify.com/artist/4qKwrNwuEvyctGvoADenEb), [Jason SweetTooth Williams](https://open.spotify.com/artist/5299P8HYL84YY1360YVLTE), [Lance Rubin](https://open.spotify.com/artist/7HugDOw5T73bT0dvygXvy4) | [Celebrate Christmas \(with Me\)](https://open.spotify.com/album/755nZWs7IqlBO9DMohnaH6) | 3:04 | 2026-12-21 |  |
 | [Celebrate Me Home](https://open.spotify.com/track/4rVUzCFmxDor43ORzBKHcx) | [Lizzy McAlpine](https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS) | [Celebrate Me Home](https://open.spotify.com/album/4Zt3jkBQHa5gMiZL95xbaB) | 3:53 | 2025-11-28 | 2026-11-06 |
 | [Celebrate Me Home](https://open.spotify.com/track/2LhahAutVL3V699VgMXCtt) | [Valerie Broussard](https://open.spotify.com/artist/6eVWXmKBW7Iltub01D9R1c) | [Celebrate Me Home](https://open.spotify.com/album/1fsiBtajbtdtyPECZyxDal) | 4:01 | 2025-11-28 | 2026-10-24 |
 | [Celebrate The Holidays](https://open.spotify.com/track/0QS3rxG2TQmDtnO9SCzfUa) | [Daniel Powter](https://open.spotify.com/artist/7xTcuBOIAAIGDOSvwYFPzk) | [Celebrate The Holidays](https://open.spotify.com/album/16kSVARandvnfbJdbtQG6b) | 2:22 | 2025-10-17 | 2026-10-15 |

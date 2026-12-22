@@ -1,12 +1,12 @@
 {
   "description": "Bright, melodic and uplifting synthwave inspired by the golden era of the early 2010s. Expect nostalgic 80s vibes, emotional melodies and feel-good energy. Inspired by artists like Mitch Murder, FM-84 and Futurecop!. Perfect for sunset drives, neon nights and positive retro moods.",
-  "num_followers": 2051,
+  "num_followers": 2057,
   "original_name": "Neon Dreams: Uplifting Synthwave \u2728",
   "owner": {
     "name": "Synthbuster",
     "url": "https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i"
   },
-  "snapshot_id": "AAABcG0VlcLEg9Zd2zk9vtaqaU/rx4fz",
+  "snapshot_id": "AAABd35J/ZdabBf0aDqlXsenZ2A2lmNz",
   "tracks": [
     {
       "added_at": "2026-03-25 22:18:19",
@@ -87,6 +87,22 @@
       "duration_ms": 192857,
       "name": "Shy Flirt",
       "url": "https://open.spotify.com/track/1sHBEbh9JcCLNG5gr1P7mw"
+    },
+    {
+      "added_at": "2026-12-21 21:29:26",
+      "album": {
+        "name": "A synth for Christmas",
+        "url": "https://open.spotify.com/album/3JNFQ2awEXhvD9Swt9RJed"
+      },
+      "artists": [
+        {
+          "name": "Trackstorm",
+          "url": "https://open.spotify.com/artist/29L3W44q7pd0UOtfgAmCtd"
+        }
+      ],
+      "duration_ms": 136421,
+      "name": "A synth for Christmas",
+      "url": "https://open.spotify.com/track/5PKyAWHa5fcxl7jEL4XSmq"
     },
     {
       "added_at": "2026-03-25 22:18:02",
@@ -811,54 +827,6 @@
       "duration_ms": 217383,
       "name": "Between Time",
       "url": "https://open.spotify.com/track/0f5OAJmUZ0IdEEoCFkDHw2"
-    },
-    {
-      "added_at": "2026-05-06 19:38:35",
-      "album": {
-        "name": "This Could Be Love?",
-        "url": "https://open.spotify.com/album/2Yag7P1YUKZDQKwPScBzbS"
-      },
-      "artists": [
-        {
-          "name": "Leroy Santiago",
-          "url": "https://open.spotify.com/artist/26PWej2ydiZuo4fKMUInsb"
-        }
-      ],
-      "duration_ms": 197684,
-      "name": "This Could Be Love?",
-      "url": "https://open.spotify.com/track/5RDhz8s8b6zA5IcVpmK8Dc"
-    },
-    {
-      "added_at": "2026-06-28 11:16:16",
-      "album": {
-        "name": "Golden Hour",
-        "url": "https://open.spotify.com/album/4aJy2f1dRlZ6yEDefaPNdU"
-      },
-      "artists": [
-        {
-          "name": "LGN",
-          "url": "https://open.spotify.com/artist/3oA6ZqoZXJBUtLkTCUkNRG"
-        }
-      ],
-      "duration_ms": 183428,
-      "name": "Golden Hour",
-      "url": "https://open.spotify.com/track/5a9QNdC0R4fEpJckbNiEBa"
-    },
-    {
-      "added_at": "2026-05-08 21:53:28",
-      "album": {
-        "name": "On The Wings Of The Solar Storm",
-        "url": "https://open.spotify.com/album/28muQPIChfw1Gd7Qc15e2I"
-      },
-      "artists": [
-        {
-          "name": "UAP",
-          "url": "https://open.spotify.com/artist/1fEqRExfCuTtAfM8md9Phf"
-        }
-      ],
-      "duration_ms": 234500,
-      "name": "On The Wings Of The Solar Storm",
-      "url": "https://open.spotify.com/track/4D69SpRfpkhtp779TAz1ZX"
     }
   ],
   "unique_name": "Neon Dreams: Uplifting Synthwave \u2728",

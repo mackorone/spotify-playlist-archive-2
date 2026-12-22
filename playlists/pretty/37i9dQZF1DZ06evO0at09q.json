@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "ayXJAAAAAACd6LYcoZV3pvFWQL48m3FS",
+  "snapshot_id": "aycagAAAAADC15pNqs565AGmygWvj7ru",
   "tracks": [
     {
       "added_at": null,
@@ -231,22 +231,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Therapy",
-        "url": "https://open.spotify.com/album/1KhopIaV113en6vdzKxWGZ"
-      },
-      "artists": [
-        {
-          "name": "Qlank",
-          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
-        }
-      ],
-      "duration_ms": 240000,
-      "name": "Therapy",
-      "url": "https://open.spotify.com/track/7Cpc4zbO1DShE6eikGETd9"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Gangsta",
         "url": "https://open.spotify.com/album/7wXmtCcUK7pPN85xhDpD8I"
       },
@@ -259,6 +243,22 @@
       "duration_ms": 200597,
       "name": "No Gimmicks",
       "url": "https://open.spotify.com/track/2hecjnCqO2jLYYgJR96kbN"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Therapy",
+        "url": "https://open.spotify.com/album/1KhopIaV113en6vdzKxWGZ"
+      },
+      "artists": [
+        {
+          "name": "Qlank",
+          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
+        }
+      ],
+      "duration_ms": 240000,
+      "name": "Therapy",
+      "url": "https://open.spotify.com/track/7Cpc4zbO1DShE6eikGETd9"
     },
     {
       "added_at": null,
@@ -371,22 +371,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The 5th",
-        "url": "https://open.spotify.com/album/5P2JVO5pl0ZC4yUQU28ZOa"
-      },
-      "artists": [
-        {
-          "name": "Qlank",
-          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
-        }
-      ],
-      "duration_ms": 149291,
-      "name": "The 5th",
-      "url": "https://open.spotify.com/track/3YM8KRCeNSoucF8eDC8VZm"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Therapy EP",
         "url": "https://open.spotify.com/album/0FUzCN0xgPAaKTPHfcjEtV"
       },
@@ -399,6 +383,22 @@
       "duration_ms": 195000,
       "name": "Get Low",
       "url": "https://open.spotify.com/track/5QeuvZEosJt6D2IksBb2uZ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The 5th",
+        "url": "https://open.spotify.com/album/5P2JVO5pl0ZC4yUQU28ZOa"
+      },
+      "artists": [
+        {
+          "name": "Qlank",
+          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
+        }
+      ],
+      "duration_ms": 149291,
+      "name": "The 5th",
+      "url": "https://open.spotify.com/track/3YM8KRCeNSoucF8eDC8VZm"
     },
     {
       "added_at": null,
@@ -539,22 +539,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "New Times EP",
-        "url": "https://open.spotify.com/album/4eRgsarMzUN0FQX1FWzwl0"
-      },
-      "artists": [
-        {
-          "name": "Qlank",
-          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
-        }
-      ],
-      "duration_ms": 247741,
-      "name": "Fun",
-      "url": "https://open.spotify.com/track/4VmfbjrplnW6qK1cmmHFGN"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "See It Through",
         "url": "https://open.spotify.com/album/4dmB32HMdTmKtpTkPwjayA"
       },
@@ -575,8 +559,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Gangsta",
-        "url": "https://open.spotify.com/album/7wXmtCcUK7pPN85xhDpD8I"
+        "name": "New Times EP",
+        "url": "https://open.spotify.com/album/4eRgsarMzUN0FQX1FWzwl0"
       },
       "artists": [
         {
@@ -584,9 +568,9 @@
           "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
         }
       ],
-      "duration_ms": 210580,
-      "name": "Heavyweight",
-      "url": "https://open.spotify.com/track/3vondgvK9ICpb9WG17DPnT"
+      "duration_ms": 247741,
+      "name": "Fun",
+      "url": "https://open.spotify.com/track/4VmfbjrplnW6qK1cmmHFGN"
     },
     {
       "added_at": null,
@@ -611,8 +595,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Alien",
-        "url": "https://open.spotify.com/album/7rsCAGnLldVpyhXYbLWTSa"
+        "name": "Gangsta",
+        "url": "https://open.spotify.com/album/7wXmtCcUK7pPN85xhDpD8I"
       },
       "artists": [
         {
@@ -620,9 +604,9 @@
           "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
         }
       ],
-      "duration_ms": 230400,
-      "name": "Ohh",
-      "url": "https://open.spotify.com/track/7oiS5Rx9iAmdFNsIoo6Oeh"
+      "duration_ms": 210580,
+      "name": "Heavyweight",
+      "url": "https://open.spotify.com/track/3vondgvK9ICpb9WG17DPnT"
     },
     {
       "added_at": null,
@@ -643,6 +627,38 @@
       "duration_ms": 166875,
       "name": "Movement",
       "url": "https://open.spotify.com/track/1T9DXPyT430MYJwFbyykZf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Workshop",
+        "url": "https://open.spotify.com/album/7C4EF6v2yK5XRigNC8D8fC"
+      },
+      "artists": [
+        {
+          "name": "Qlank",
+          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
+        }
+      ],
+      "duration_ms": 303750,
+      "name": "The Count",
+      "url": "https://open.spotify.com/track/7jxOB6F6JyAdlGDG9JdJoE"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Alien",
+        "url": "https://open.spotify.com/album/7rsCAGnLldVpyhXYbLWTSa"
+      },
+      "artists": [
+        {
+          "name": "Qlank",
+          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
+        }
+      ],
+      "duration_ms": 230400,
+      "name": "Ohh",
+      "url": "https://open.spotify.com/track/7oiS5Rx9iAmdFNsIoo6Oeh"
     },
     {
       "added_at": null,
@@ -683,22 +699,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Workshop",
-        "url": "https://open.spotify.com/album/7C4EF6v2yK5XRigNC8D8fC"
-      },
-      "artists": [
-        {
-          "name": "Qlank",
-          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
-        }
-      ],
-      "duration_ms": 303750,
-      "name": "The Count",
-      "url": "https://open.spotify.com/track/7jxOB6F6JyAdlGDG9JdJoE"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Hands",
         "url": "https://open.spotify.com/album/4fijuFWgx8cBcwl5AC8Wsi"
       },
@@ -715,6 +715,42 @@
       "duration_ms": 230476,
       "name": "Hands - Original Mix",
       "url": "https://open.spotify.com/track/6LBY5xiRjfloS40kRhhBz8"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "All Night",
+        "url": "https://open.spotify.com/album/6pqnK4wrfwhbEpGF5hI9Sv"
+      },
+      "artists": [
+        {
+          "name": "Qlank",
+          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
+        }
+      ],
+      "duration_ms": 215625,
+      "name": "All Night",
+      "url": "https://open.spotify.com/track/2xG03uf9J5pevBAviqxRjk"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Dance Again",
+        "url": "https://open.spotify.com/album/2U9dJGCEwVPQ10Mv48XTi6"
+      },
+      "artists": [
+        {
+          "name": "Qlank",
+          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
+        },
+        {
+          "name": "Kage",
+          "url": "https://open.spotify.com/artist/6ehv7BnQkNEh7Hqd8rRcot"
+        }
+      ],
+      "duration_ms": 234400,
+      "name": "Don't Stop",
+      "url": "https://open.spotify.com/track/3SJNXg8LaOLTbIbSXofFcM"
     },
     {
       "added_at": null,
@@ -743,8 +779,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "All Night",
-        "url": "https://open.spotify.com/album/6pqnK4wrfwhbEpGF5hI9Sv"
+        "name": "Alien",
+        "url": "https://open.spotify.com/album/7rsCAGnLldVpyhXYbLWTSa"
       },
       "artists": [
         {
@@ -752,9 +788,9 @@
           "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
         }
       ],
-      "duration_ms": 215625,
-      "name": "All Night",
-      "url": "https://open.spotify.com/track/2xG03uf9J5pevBAviqxRjk"
+      "duration_ms": 249600,
+      "name": "Alien",
+      "url": "https://open.spotify.com/track/41Y3AarQVkAq87Q4OEL34A"
     },
     {
       "added_at": null,
@@ -775,26 +811,6 @@
       "duration_ms": 230400,
       "name": "B2TF (feat. JC Stormz)",
       "url": "https://open.spotify.com/track/7bp6FEBpMRPS3Iak0hjA8c"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Dance Again",
-        "url": "https://open.spotify.com/album/2U9dJGCEwVPQ10Mv48XTi6"
-      },
-      "artists": [
-        {
-          "name": "Qlank",
-          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
-        },
-        {
-          "name": "Kage",
-          "url": "https://open.spotify.com/artist/6ehv7BnQkNEh7Hqd8rRcot"
-        }
-      ],
-      "duration_ms": 234400,
-      "name": "Don't Stop",
-      "url": "https://open.spotify.com/track/3SJNXg8LaOLTbIbSXofFcM"
     },
     {
       "added_at": null,
@@ -831,42 +847,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Alien",
-        "url": "https://open.spotify.com/album/7rsCAGnLldVpyhXYbLWTSa"
-      },
-      "artists": [
-        {
-          "name": "Qlank",
-          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
-        }
-      ],
-      "duration_ms": 249600,
-      "name": "Alien",
-      "url": "https://open.spotify.com/track/41Y3AarQVkAq87Q4OEL34A"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Boss EP",
-        "url": "https://open.spotify.com/album/3ntS4eh1rFf6YpmfwYyRQ6"
-      },
-      "artists": [
-        {
-          "name": "Capozzi",
-          "url": "https://open.spotify.com/artist/1cNpMm9NSchdIe9RdGA1MC"
-        },
-        {
-          "name": "Qlank",
-          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
-        }
-      ],
-      "duration_ms": 232320,
-      "name": "I Want Your Love",
-      "url": "https://open.spotify.com/track/5gtBHjBPfN3x7XAhtmIsDP"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Workshop",
         "url": "https://open.spotify.com/album/7C4EF6v2yK5XRigNC8D8fC"
       },
@@ -883,6 +863,42 @@
     {
       "added_at": null,
       "album": {
+        "name": "All Talk",
+        "url": "https://open.spotify.com/album/0rs1UsgxCAo1cuUQ79OQDU"
+      },
+      "artists": [
+        {
+          "name": "Qlank",
+          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
+        },
+        {
+          "name": "Isenberg",
+          "url": "https://open.spotify.com/artist/753xxcDfgqoyWJTs55HCal"
+        }
+      ],
+      "duration_ms": 256976,
+      "name": "All Talk",
+      "url": "https://open.spotify.com/track/2syDBxdUUcHtPjNSl1WRLS"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Alien",
+        "url": "https://open.spotify.com/album/7rsCAGnLldVpyhXYbLWTSa"
+      },
+      "artists": [
+        {
+          "name": "Qlank",
+          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
+        }
+      ],
+      "duration_ms": 247741,
+      "name": "Issues",
+      "url": "https://open.spotify.com/track/6PtSpfhNRiutpXoGeINIfn"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Weird Times",
         "url": "https://open.spotify.com/album/0017tXr04i2yUFverqdgEc"
       },
@@ -895,22 +911,6 @@
       "duration_ms": 261120,
       "name": "Dip",
       "url": "https://open.spotify.com/track/3PGf14hxHUHQR38Yqxd80m"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Machine EP",
-        "url": "https://open.spotify.com/album/3GphtxLMyfK9FDcxoh8c53"
-      },
-      "artists": [
-        {
-          "name": "Qlank",
-          "url": "https://open.spotify.com/artist/0oQ4s2gqzSvD7G1t97kO2y"
-        }
-      ],
-      "duration_ms": 233280,
-      "name": "Jack's House",
-      "url": "https://open.spotify.com/track/2dr4JgwrPI9BVuuBsRzO5v"
     }
   ],
   "unique_name": "This Is Qlank",

@@ -1,12 +1,12 @@
 {
   "description": "La playlist qui sent le sapin pis la joie!",
-  "num_followers": 64627,
+  "num_followers": 64703,
   "original_name": "No\u00ebl, No\u00ebl, No\u00ebl",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAE4uHICvKb4SF2dRxOGDlo4eNL/Z",
+  "snapshot_id": "AAAAAEHnbj/Oquq7v5L+NB8Js9TKWXCs",
   "tracks": [
     {
       "added_at": "2026-12-11 05:02:25",
@@ -191,22 +191,6 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "Santa Baby",
-        "url": "https://open.spotify.com/album/3CreiqJnwLy65rMoLv2bPT"
-      },
-      "artists": [
-        {
-          "name": "La Zarra",
-          "url": "https://open.spotify.com/artist/0NkmvuSD5Pm8zucjwIpChS"
-        }
-      ],
-      "duration_ms": 208806,
-      "name": "Santa Baby",
-      "url": "https://open.spotify.com/track/4rAwprLoQULEVb1UrGx9dW"
-    },
-    {
-      "added_at": "2026-12-11 05:02:25",
-      "album": {
         "name": "Joyeux No\u00ebl",
         "url": "https://open.spotify.com/album/2OlKZ24ZW2kOwZz4Xd3zio"
       },
@@ -219,6 +203,22 @@
       "duration_ms": 136533,
       "name": "Fa La La",
       "url": "https://open.spotify.com/track/7CjvhcsLdCtR1CtLTLLd0f"
+    },
+    {
+      "added_at": "2026-12-11 05:02:25",
+      "album": {
+        "name": "Santa Baby",
+        "url": "https://open.spotify.com/album/3CreiqJnwLy65rMoLv2bPT"
+      },
+      "artists": [
+        {
+          "name": "La Zarra",
+          "url": "https://open.spotify.com/artist/0NkmvuSD5Pm8zucjwIpChS"
+        }
+      ],
+      "duration_ms": 208806,
+      "name": "Santa Baby",
+      "url": "https://open.spotify.com/track/4rAwprLoQULEVb1UrGx9dW"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -575,18 +575,18 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "No\u00ebl sans faim",
-        "url": "https://open.spotify.com/album/3aoqwVv7tuZpUlrvo1oZ5b"
+        "name": "Chansons hivernales",
+        "url": "https://open.spotify.com/album/67fhTNeQ9ahmPPJaAGS3WJ"
       },
       "artists": [
         {
-          "name": "Patrick Norman",
-          "url": "https://open.spotify.com/artist/3eGAOzOuxjhxwi9MeQ7knd"
+          "name": "Pierre Lapointe",
+          "url": "https://open.spotify.com/artist/6zmMGBnFE2DCkAxaCVULRP"
         }
       ],
-      "duration_ms": 206226,
-      "name": "Bonjour, No\u00ebl!",
-      "url": "https://open.spotify.com/track/4LkwLFS4dwvFxU06IUFMbY"
+      "duration_ms": 221293,
+      "name": "Maman, Papa",
+      "url": "https://open.spotify.com/track/5SfR5iR5KLfWIyRxDa99ns"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -607,18 +607,18 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "Chansons hivernales",
-        "url": "https://open.spotify.com/album/67fhTNeQ9ahmPPJaAGS3WJ"
+        "name": "No\u00ebl sans faim",
+        "url": "https://open.spotify.com/album/3aoqwVv7tuZpUlrvo1oZ5b"
       },
       "artists": [
         {
-          "name": "Pierre Lapointe",
-          "url": "https://open.spotify.com/artist/6zmMGBnFE2DCkAxaCVULRP"
+          "name": "Patrick Norman",
+          "url": "https://open.spotify.com/artist/3eGAOzOuxjhxwi9MeQ7knd"
         }
       ],
-      "duration_ms": 221293,
-      "name": "Maman, Papa",
-      "url": "https://open.spotify.com/track/5SfR5iR5KLfWIyRxDa99ns"
+      "duration_ms": 206226,
+      "name": "Bonjour, No\u00ebl!",
+      "url": "https://open.spotify.com/track/4LkwLFS4dwvFxU06IUFMbY"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -659,18 +659,18 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "Minuit",
-        "url": "https://open.spotify.com/album/6eDELS5HayAn9hW6vQt8QI"
+        "name": "Ma liste de No\u00ebl",
+        "url": "https://open.spotify.com/album/6JPuGeaY5nZQ6bCvwtg7hT"
       },
       "artists": [
         {
-          "name": "Eli Rose",
-          "url": "https://open.spotify.com/artist/6RBs2gBQlEgSAITbC9wB6h"
+          "name": "M\u00e9lissa B\u00e9dard",
+          "url": "https://open.spotify.com/artist/3fmI1VNKHDRTVOJdd70ghk"
         }
       ],
-      "duration_ms": 171960,
-      "name": "Minuit",
-      "url": "https://open.spotify.com/track/2blIgt4vJfPXuWp4axbSd1"
+      "duration_ms": 158573,
+      "name": "Joie dans le monde",
+      "url": "https://open.spotify.com/track/1biyfmYffp1k90JwirelVl"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -691,18 +691,18 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "Ma liste de No\u00ebl",
-        "url": "https://open.spotify.com/album/6JPuGeaY5nZQ6bCvwtg7hT"
+        "name": "Minuit",
+        "url": "https://open.spotify.com/album/6eDELS5HayAn9hW6vQt8QI"
       },
       "artists": [
         {
-          "name": "M\u00e9lissa B\u00e9dard",
-          "url": "https://open.spotify.com/artist/3fmI1VNKHDRTVOJdd70ghk"
+          "name": "Eli Rose",
+          "url": "https://open.spotify.com/artist/6RBs2gBQlEgSAITbC9wB6h"
         }
       ],
-      "duration_ms": 158573,
-      "name": "Joie dans le monde",
-      "url": "https://open.spotify.com/track/1biyfmYffp1k90JwirelVl"
+      "duration_ms": 171960,
+      "name": "Minuit",
+      "url": "https://open.spotify.com/track/2blIgt4vJfPXuWp4axbSd1"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1223,22 +1223,6 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "Chansons hivernales",
-        "url": "https://open.spotify.com/album/67fhTNeQ9ahmPPJaAGS3WJ"
-      },
-      "artists": [
-        {
-          "name": "Pierre Lapointe",
-          "url": "https://open.spotify.com/artist/6zmMGBnFE2DCkAxaCVULRP"
-        }
-      ],
-      "duration_ms": 255013,
-      "name": "Le premier No\u00ebl de Jules",
-      "url": "https://open.spotify.com/track/39oytpbeOyFiepAlTLONEP"
-    },
-    {
-      "added_at": "2026-12-11 05:02:25",
-      "album": {
         "name": "Le ciel \u00e9tait blanc / Ribbons",
         "url": "https://open.spotify.com/album/4eAw0GsaNZm3bGfgUUvzi1"
       },
@@ -1271,6 +1255,22 @@
       "duration_ms": 203692,
       "name": "No\u00ebl ne veut rien dire sans toi",
       "url": "https://open.spotify.com/track/6B9P8QWO4rSIxDUiuQigQI"
+    },
+    {
+      "added_at": "2026-12-11 05:02:25",
+      "album": {
+        "name": "Chansons hivernales",
+        "url": "https://open.spotify.com/album/67fhTNeQ9ahmPPJaAGS3WJ"
+      },
+      "artists": [
+        {
+          "name": "Pierre Lapointe",
+          "url": "https://open.spotify.com/artist/6zmMGBnFE2DCkAxaCVULRP"
+        }
+      ],
+      "duration_ms": 255013,
+      "name": "Le premier No\u00ebl de Jules",
+      "url": "https://open.spotify.com/track/39oytpbeOyFiepAlTLONEP"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1311,26 +1311,6 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "Chansons hivernales",
-        "url": "https://open.spotify.com/album/67fhTNeQ9ahmPPJaAGS3WJ"
-      },
-      "artists": [
-        {
-          "name": "Pierre Lapointe",
-          "url": "https://open.spotify.com/artist/6zmMGBnFE2DCkAxaCVULRP"
-        },
-        {
-          "name": "Melissa Laveaux",
-          "url": "https://open.spotify.com/artist/5Vby8ALwGN41v2nXpu2TSO"
-        }
-      ],
-      "duration_ms": 208880,
-      "name": "No\u00ebl Lougawou",
-      "url": "https://open.spotify.com/track/6YzwtfjuqeSM6fEqExcaNi"
-    },
-    {
-      "added_at": "2026-12-11 05:02:25",
-      "album": {
         "name": "No\u00ebl en famille",
         "url": "https://open.spotify.com/album/1ErcaPRj2K89GSZNkPymj8"
       },
@@ -1355,22 +1335,6 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "Encore",
-        "url": "https://open.spotify.com/album/5c5JnPyf5XJtCiyQeHJKGj"
-      },
-      "artists": [
-        {
-          "name": "Brigitte",
-          "url": "https://open.spotify.com/artist/3pwoLiEbkKB4c4Vj9Mzypk"
-        }
-      ],
-      "duration_ms": 146426,
-      "name": "No\u00ebl blanc",
-      "url": "https://open.spotify.com/track/0Ic4nb89C5IH81E6KecKpW"
-    },
-    {
-      "added_at": "2026-12-11 05:02:25",
-      "album": {
         "name": "Jusqu'\u00e0 No\u00ebl (feat. Gabrielle Shonk)",
         "url": "https://open.spotify.com/album/1m0KMWTElAIQPcQVXErqn3"
       },
@@ -1391,6 +1355,42 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
+        "name": "Chansons hivernales",
+        "url": "https://open.spotify.com/album/67fhTNeQ9ahmPPJaAGS3WJ"
+      },
+      "artists": [
+        {
+          "name": "Pierre Lapointe",
+          "url": "https://open.spotify.com/artist/6zmMGBnFE2DCkAxaCVULRP"
+        },
+        {
+          "name": "Melissa Laveaux",
+          "url": "https://open.spotify.com/artist/5Vby8ALwGN41v2nXpu2TSO"
+        }
+      ],
+      "duration_ms": 208880,
+      "name": "No\u00ebl Lougawou",
+      "url": "https://open.spotify.com/track/6YzwtfjuqeSM6fEqExcaNi"
+    },
+    {
+      "added_at": "2026-12-11 05:02:25",
+      "album": {
+        "name": "Encore",
+        "url": "https://open.spotify.com/album/5c5JnPyf5XJtCiyQeHJKGj"
+      },
+      "artists": [
+        {
+          "name": "Brigitte",
+          "url": "https://open.spotify.com/artist/3pwoLiEbkKB4c4Vj9Mzypk"
+        }
+      ],
+      "duration_ms": 146426,
+      "name": "No\u00ebl blanc",
+      "url": "https://open.spotify.com/track/0Ic4nb89C5IH81E6KecKpW"
+    },
+    {
+      "added_at": "2026-12-11 05:02:25",
+      "album": {
         "name": "No\u00ebl nouvelet, vol. 1",
         "url": "https://open.spotify.com/album/5Ol8RKxDYKvzSbFRzUIyQk"
       },
@@ -1403,6 +1403,38 @@
       "duration_ms": 195169,
       "name": "No\u00ebl nouvelet",
       "url": "https://open.spotify.com/track/1m2WeRzmCIGW5gAOdGAElF"
+    },
+    {
+      "added_at": "2026-12-11 05:02:25",
+      "album": {
+        "name": "No\u00ebl dans l'pickup",
+        "url": "https://open.spotify.com/album/3odZ9FVJAzvXhGZdUIRZOw"
+      },
+      "artists": [
+        {
+          "name": "Jace",
+          "url": "https://open.spotify.com/artist/7KCD5IGwoH8rY19DZnOHpO"
+        }
+      ],
+      "duration_ms": 157453,
+      "name": "No\u00ebl dans l'pickup",
+      "url": "https://open.spotify.com/track/3DoyS4KuQeqpKnJHZm1WRw"
+    },
+    {
+      "added_at": "2026-12-11 05:02:25",
+      "album": {
+        "name": "Voil\u00e0 le P\u00e8re No\u00ebl Boogie",
+        "url": "https://open.spotify.com/album/3PBEWDjry4JccomCBvAO1S"
+      },
+      "artists": [
+        {
+          "name": "Gregory Charles",
+          "url": "https://open.spotify.com/artist/5oZRVKPoEK2rVLYDv3ohoi"
+        }
+      ],
+      "duration_ms": 191906,
+      "name": "Voil\u00e0 le P\u00e8re No\u00ebl Boogie",
+      "url": "https://open.spotify.com/track/3u2cX2OGfAmLVT5UI2TqD5"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1423,18 +1455,18 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "No\u00ebl dans l'pickup",
-        "url": "https://open.spotify.com/album/3odZ9FVJAzvXhGZdUIRZOw"
+        "name": "No\u00ebl, c\u2019est l\u2019amour",
+        "url": "https://open.spotify.com/album/6PO5IuWzxOJwEEb0ycOBte"
       },
       "artists": [
         {
-          "name": "Jace",
-          "url": "https://open.spotify.com/artist/7KCD5IGwoH8rY19DZnOHpO"
+          "name": "Jill Barber",
+          "url": "https://open.spotify.com/artist/0Geq9Y20DjOlUjvmFZtzGx"
         }
       ],
-      "duration_ms": 157453,
-      "name": "No\u00ebl dans l'pickup",
-      "url": "https://open.spotify.com/track/3DoyS4KuQeqpKnJHZm1WRw"
+      "duration_ms": 215333,
+      "name": "No\u00ebl, c\u2019est l\u2019amour",
+      "url": "https://open.spotify.com/track/6yvZnqn9lpSDIiiM86cvSd"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1471,34 +1503,18 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "No\u00ebl, c\u2019est l\u2019amour",
-        "url": "https://open.spotify.com/album/6PO5IuWzxOJwEEb0ycOBte"
+        "name": "Le sentier de neige",
+        "url": "https://open.spotify.com/album/4QGxruZqttbCF5SLzE4mNt"
       },
       "artists": [
         {
-          "name": "Jill Barber",
-          "url": "https://open.spotify.com/artist/0Geq9Y20DjOlUjvmFZtzGx"
+          "name": "Delphine V\u00e9ronneau",
+          "url": "https://open.spotify.com/artist/2uSyMf7N5CXactSyux2TlH"
         }
       ],
-      "duration_ms": 215333,
-      "name": "No\u00ebl, c\u2019est l\u2019amour",
-      "url": "https://open.spotify.com/track/6yvZnqn9lpSDIiiM86cvSd"
-    },
-    {
-      "added_at": "2026-12-11 05:02:25",
-      "album": {
-        "name": "Voil\u00e0 le P\u00e8re No\u00ebl Boogie",
-        "url": "https://open.spotify.com/album/3PBEWDjry4JccomCBvAO1S"
-      },
-      "artists": [
-        {
-          "name": "Gregory Charles",
-          "url": "https://open.spotify.com/artist/5oZRVKPoEK2rVLYDv3ohoi"
-        }
-      ],
-      "duration_ms": 191906,
-      "name": "Voil\u00e0 le P\u00e8re No\u00ebl Boogie",
-      "url": "https://open.spotify.com/track/3u2cX2OGfAmLVT5UI2TqD5"
+      "duration_ms": 116096,
+      "name": "Le sentier de neige",
+      "url": "https://open.spotify.com/track/52BbNyeqxJCOfcvaItbPkq"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1515,22 +1531,6 @@
       "duration_ms": 215440,
       "name": "Ton chandail de No\u00ebl",
       "url": "https://open.spotify.com/track/4QeYg9ev7grCrFrJR4k7VO"
-    },
-    {
-      "added_at": "2026-12-11 05:02:25",
-      "album": {
-        "name": "Le sentier de neige",
-        "url": "https://open.spotify.com/album/4QGxruZqttbCF5SLzE4mNt"
-      },
-      "artists": [
-        {
-          "name": "Delphine V\u00e9ronneau",
-          "url": "https://open.spotify.com/artist/2uSyMf7N5CXactSyux2TlH"
-        }
-      ],
-      "duration_ms": 116096,
-      "name": "Le sentier de neige",
-      "url": "https://open.spotify.com/track/52BbNyeqxJCOfcvaItbPkq"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1635,22 +1635,18 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "La liste de No\u00ebl",
-        "url": "https://open.spotify.com/album/2ASFaE4IJyBMyXxd0BQ2By"
+        "name": "\u00c0 soir c'est No\u00ebl",
+        "url": "https://open.spotify.com/album/14PccyfM5layefTF0yAB1z"
       },
       "artists": [
         {
-          "name": "Damoizeaux",
-          "url": "https://open.spotify.com/artist/06XE6owWsrgqBiLd9nGej9"
-        },
-        {
-          "name": "VoxA4",
-          "url": "https://open.spotify.com/artist/4t3amHinUf5SzX1XfPuLIs"
+          "name": "Marc Picard",
+          "url": "https://open.spotify.com/artist/2cCnSvJofd7JKMNgKVeXou"
         }
       ],
-      "duration_ms": 239287,
-      "name": "Lettre \u00e0 Papa No\u00ebl",
-      "url": "https://open.spotify.com/track/1uireIIloJlNEjY9YqMWf6"
+      "duration_ms": 143408,
+      "name": "\u00c0 soir c'est No\u00ebl",
+      "url": "https://open.spotify.com/track/30Zg9WuiTalyM3wmwiqs1J"
     },
     {
       "added_at": "2026-12-11 05:02:25",
@@ -1687,18 +1683,22 @@
     {
       "added_at": "2026-12-11 05:02:25",
       "album": {
-        "name": "\u00c0 soir c'est No\u00ebl",
-        "url": "https://open.spotify.com/album/14PccyfM5layefTF0yAB1z"
+        "name": "La liste de No\u00ebl",
+        "url": "https://open.spotify.com/album/2ASFaE4IJyBMyXxd0BQ2By"
       },
       "artists": [
         {
-          "name": "Marc Picard",
-          "url": "https://open.spotify.com/artist/2cCnSvJofd7JKMNgKVeXou"
+          "name": "Damoizeaux",
+          "url": "https://open.spotify.com/artist/06XE6owWsrgqBiLd9nGej9"
+        },
+        {
+          "name": "VoxA4",
+          "url": "https://open.spotify.com/artist/4t3amHinUf5SzX1XfPuLIs"
         }
       ],
-      "duration_ms": 143408,
-      "name": "\u00c0 soir c'est No\u00ebl",
-      "url": "https://open.spotify.com/track/30Zg9WuiTalyM3wmwiqs1J"
+      "duration_ms": 239287,
+      "name": "Lettre \u00e0 Papa No\u00ebl",
+      "url": "https://open.spotify.com/track/1uireIIloJlNEjY9YqMWf6"
     }
   ],
   "unique_name": "No\u00ebl, No\u00ebl, No\u00ebl",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX79XZx3Ijh6O.md) - [plain]
 
 > Найліпша музика від українських артистів\-початківців\. Обкладинка: Снохода
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,547 likes - 50 songs - 2 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,549 likes - 50 songs - 2 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX79XZx3Ijh6O.md) - [plain]
 | 49 | [TRY IT](https://open.spotify.com/track/2TIrFLBLASnUpzoWSklW0c) | [CLEOTHEIA](https://open.spotify.com/artist/2Xa1n61S07bv8sMFMypFmN) | [TRY IT](https://open.spotify.com/album/1vJ2um2I4RzUB8nz4GR9HT) | 2:45 |
 | 50 | [здатність бути тут](https://open.spotify.com/track/6PGFhn3NTw1jcfngN2gbuN) | [сліпток](https://open.spotify.com/artist/56M3mfXvDAZ8eYzHfM6lu0) | [здатність бути тут](https://open.spotify.com/album/4JDFP7a7kgZCX0sM8zjyNi) | 1:32 |
 
-Snapshot ID: `AAAAAIQ+22i4A4Eu7VYK5O2EWesalOwk`
+Snapshot ID: `AAAAABVMvIfylzM5hwpDCaeTTBNBvSIm`

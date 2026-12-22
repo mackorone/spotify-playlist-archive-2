@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 
 > Ya saben que van a cenar esta navidad? Wicked Outside, Victor Mendivil en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,269,793 likes - 57 songs - 3 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,270,025 likes - 57 songs - 3 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -66,4 +66,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 | 56 | [Corrido del Común](https://open.spotify.com/track/3ZPAAKdkbqfDBQsbUZiOi0) | [Gallo Armado](https://open.spotify.com/artist/2QktjVtUENC6NeK8iAYKpc) | [Corrido del Común](https://open.spotify.com/album/1HIZ5x84rhUMDnlZyIkwXO) | 3:05 |
 | 57 | [Palabras en un bar](https://open.spotify.com/track/2iZiUeuJiuiay0DSaoRsmA) | [Marion Raw](https://open.spotify.com/artist/1BRIIX1uolmIQV9PrcedGj) | [Palabras en un bar](https://open.spotify.com/album/5B4JV5ASY4SJQMYEnwkTbp) | 5:42 |
 
-Snapshot ID: `AAAAAEbcskHXlpuTm2P9RWovpLlGzaDY`
+Snapshot ID: `AAAAAN7QKuTAub242cMvr3i2cjEKTfAQ`

@@ -1,12 +1,12 @@
 {
   "description": " casaco de pele \u2705 cabelo sempre na estica \u2705 // Afrodite Bxd",
-  "num_followers": 104645,
+  "num_followers": 104653,
   "original_name": "Baby Hair",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAK3md/Vp5jfZhCcWW3L2I58QddYn",
+  "snapshot_id": "AAAAAGljnyvWALXSOHRGaakiZuWnmdcK",
   "tracks": [
     {
       "added_at": "2026-12-11 03:01:50",
@@ -763,30 +763,6 @@
     {
       "added_at": "2026-12-11 03:01:50",
       "album": {
-        "name": "O bonde t\u00e1 no levan",
-        "url": "https://open.spotify.com/album/5F2qrQxUooZmfbCKcBJTA7"
-      },
-      "artists": [
-        {
-          "name": "LAI$ROSA",
-          "url": "https://open.spotify.com/artist/74sURGnGYZ0MsuL61biTCw"
-        },
-        {
-          "name": "MC KTRINE",
-          "url": "https://open.spotify.com/artist/5OYUyB5akCjyfKq9TDn283"
-        },
-        {
-          "name": "Agostinhx",
-          "url": "https://open.spotify.com/artist/42KlXyEj8tt6vVyxQjpLaL"
-        }
-      ],
-      "duration_ms": 145511,
-      "name": "O bonde t\u00e1 no levan",
-      "url": "https://open.spotify.com/track/2Y60PGvtTVa0SXUw5vrQpv"
-    },
-    {
-      "added_at": "2026-12-11 03:01:50",
-      "album": {
         "name": "As Meninas da Minha Gangue",
         "url": "https://open.spotify.com/album/15teUUGEK5MQXba3hhOm4S"
       },
@@ -811,26 +787,26 @@
     {
       "added_at": "2026-12-11 03:01:50",
       "album": {
-        "name": "O OURO",
-        "url": "https://open.spotify.com/album/6Z2zqrGvbVqHhQEKdUbUOs"
+        "name": "O bonde t\u00e1 no levan",
+        "url": "https://open.spotify.com/album/5F2qrQxUooZmfbCKcBJTA7"
       },
       "artists": [
         {
-          "name": "Mylena Drague",
-          "url": "https://open.spotify.com/artist/1ODMXHrfQ2k5trZl4HqM4d"
+          "name": "LAI$ROSA",
+          "url": "https://open.spotify.com/artist/74sURGnGYZ0MsuL61biTCw"
         },
         {
-          "name": "Luzk",
-          "url": "https://open.spotify.com/artist/330Q01SQBu9PZkCwmsELsy"
+          "name": "MC KTRINE",
+          "url": "https://open.spotify.com/artist/5OYUyB5akCjyfKq9TDn283"
         },
         {
-          "name": "Damarcus",
-          "url": "https://open.spotify.com/artist/1wv6AJd7XarhSVOIxRhWnc"
+          "name": "Agostinhx",
+          "url": "https://open.spotify.com/artist/42KlXyEj8tt6vVyxQjpLaL"
         }
       ],
-      "duration_ms": 152470,
-      "name": "O OURO",
-      "url": "https://open.spotify.com/track/0XiCLdW2aLwm6LcyHvirWq"
+      "duration_ms": 145511,
+      "name": "O bonde t\u00e1 no levan",
+      "url": "https://open.spotify.com/track/2Y60PGvtTVa0SXUw5vrQpv"
     },
     {
       "added_at": "2026-12-11 03:01:50",
@@ -851,6 +827,30 @@
       "duration_ms": 126185,
       "name": "Vinho e Sushi",
       "url": "https://open.spotify.com/track/5m6jyw6GLzw9Bpdhgv24PT"
+    },
+    {
+      "added_at": "2026-12-11 03:01:50",
+      "album": {
+        "name": "O OURO",
+        "url": "https://open.spotify.com/album/6Z2zqrGvbVqHhQEKdUbUOs"
+      },
+      "artists": [
+        {
+          "name": "Mylena Drague",
+          "url": "https://open.spotify.com/artist/1ODMXHrfQ2k5trZl4HqM4d"
+        },
+        {
+          "name": "Luzk",
+          "url": "https://open.spotify.com/artist/330Q01SQBu9PZkCwmsELsy"
+        },
+        {
+          "name": "Damarcus",
+          "url": "https://open.spotify.com/artist/1wv6AJd7XarhSVOIxRhWnc"
+        }
+      ],
+      "duration_ms": 152470,
+      "name": "O OURO",
+      "url": "https://open.spotify.com/track/0XiCLdW2aLwm6LcyHvirWq"
     },
     {
       "added_at": "2026-12-11 03:01:50",

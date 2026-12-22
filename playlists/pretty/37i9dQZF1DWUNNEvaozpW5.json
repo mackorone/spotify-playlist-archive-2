@@ -1,12 +1,12 @@
 {
   "description": "Lo mejor del rock de aqu\u00ed, como Ultraligera.",
-  "num_followers": 621569,
+  "num_followers": 621601,
   "original_name": "Rock Espa\u00f1ol",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABsFShgasB0OtzMkRBAEnGYkntqy",
+  "snapshot_id": "AAAAAIffJ6yF4eLDumyIc9jmwFf3oj/W",
   "tracks": [
     {
       "added_at": "2026-12-10 23:01:13",
@@ -631,22 +631,6 @@
     {
       "added_at": "2026-12-10 23:01:13",
       "album": {
-        "name": "Negociando gasolina",
-        "url": "https://open.spotify.com/album/1hCwejZJomHEdOP7sZmGUR"
-      },
-      "artists": [
-        {
-          "name": "La Fuga",
-          "url": "https://open.spotify.com/artist/5YyScSZOuBHpoFhGvHFedc"
-        }
-      ],
-      "duration_ms": 208839,
-      "name": "Buscando en la basura",
-      "url": "https://open.spotify.com/track/46Yp4JsZIh8ceg5WBqW1ZB"
-    },
-    {
-      "added_at": "2026-12-10 23:01:13",
-      "album": {
         "name": "COWBOYS DE LA A3",
         "url": "https://open.spotify.com/album/0VgV2hz9fHoJBLKbqtj9cn"
       },
@@ -659,6 +643,22 @@
       "duration_ms": 229876,
       "name": "Los Perros",
       "url": "https://open.spotify.com/track/15zPjWfZ6eUFMaL4aD5Gp8"
+    },
+    {
+      "added_at": "2026-12-10 23:01:13",
+      "album": {
+        "name": "Negociando gasolina",
+        "url": "https://open.spotify.com/album/1hCwejZJomHEdOP7sZmGUR"
+      },
+      "artists": [
+        {
+          "name": "La Fuga",
+          "url": "https://open.spotify.com/artist/5YyScSZOuBHpoFhGvHFedc"
+        }
+      ],
+      "duration_ms": 208839,
+      "name": "Buscando en la basura",
+      "url": "https://open.spotify.com/track/46Yp4JsZIh8ceg5WBqW1ZB"
     },
     {
       "added_at": "2026-12-10 23:01:13",
@@ -1379,22 +1379,6 @@
     {
       "added_at": "2026-12-10 23:01:13",
       "album": {
-        "name": "Dej\u00e9moslo Como Estaba",
-        "url": "https://open.spotify.com/album/5DdqS1tEM2HzExhj0fXK1G"
-      },
-      "artists": [
-        {
-          "name": "Alcal\u00e1 Norte",
-          "url": "https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR"
-        }
-      ],
-      "duration_ms": 207400,
-      "name": "Campos De Golf",
-      "url": "https://open.spotify.com/track/2POzBe7i64yZF0ngCST3MG"
-    },
-    {
-      "added_at": "2026-12-10 23:01:13",
-      "album": {
         "name": "Un Encuentro",
         "url": "https://open.spotify.com/album/3OQX2EwYNN3FVKuUVLkVOL"
       },
@@ -1407,6 +1391,22 @@
       "duration_ms": 263506,
       "name": "Tu frialdad",
       "url": "https://open.spotify.com/track/2A3WfAbX9KHMQhewdpUiok"
+    },
+    {
+      "added_at": "2026-12-10 23:01:13",
+      "album": {
+        "name": "Dej\u00e9moslo Como Estaba",
+        "url": "https://open.spotify.com/album/5DdqS1tEM2HzExhj0fXK1G"
+      },
+      "artists": [
+        {
+          "name": "Alcal\u00e1 Norte",
+          "url": "https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR"
+        }
+      ],
+      "duration_ms": 207400,
+      "name": "Campos De Golf",
+      "url": "https://open.spotify.com/track/2POzBe7i64yZF0ngCST3MG"
     },
     {
       "added_at": "2026-12-10 23:01:13",
@@ -1771,22 +1771,6 @@
     {
       "added_at": "2026-12-10 23:01:13",
       "album": {
-        "name": "SOY VIEJO PERO PUNKY",
-        "url": "https://open.spotify.com/album/0KCgDxIIkoAXOffX6D4A2Q"
-      },
-      "artists": [
-        {
-          "name": "Celtas Cortos",
-          "url": "https://open.spotify.com/artist/3hIPQBm8PBt8B5aahP6cVP"
-        }
-      ],
-      "duration_ms": 241608,
-      "name": "SOY VIEJO PERO PUNKY",
-      "url": "https://open.spotify.com/track/5UWWf8qAyPJYh9eDczJiPE"
-    },
-    {
-      "added_at": "2026-12-10 23:01:13",
-      "album": {
         "name": "Los C\u00f3mplices de Mr. Bond",
         "url": "https://open.spotify.com/album/01yIOu6LMpDIlQR8cQZa0b"
       },
@@ -1803,6 +1787,22 @@
       "duration_ms": 241904,
       "name": "Quiero un Camino (feat. Coti)",
       "url": "https://open.spotify.com/track/6fr8KHXuTCNJxqA232FIIu"
+    },
+    {
+      "added_at": "2026-12-10 23:01:13",
+      "album": {
+        "name": "SOY VIEJO PERO PUNKY",
+        "url": "https://open.spotify.com/album/0KCgDxIIkoAXOffX6D4A2Q"
+      },
+      "artists": [
+        {
+          "name": "Celtas Cortos",
+          "url": "https://open.spotify.com/artist/3hIPQBm8PBt8B5aahP6cVP"
+        }
+      ],
+      "duration_ms": 241608,
+      "name": "SOY VIEJO PERO PUNKY",
+      "url": "https://open.spotify.com/track/5UWWf8qAyPJYh9eDczJiPE"
     },
     {
       "added_at": "2026-12-10 23:01:13",

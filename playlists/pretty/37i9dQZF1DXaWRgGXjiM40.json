@@ -1,12 +1,12 @@
 {
   "description": "Uma sele\u00e7\u00e3o sertaneja para voc\u00ea curtir a sua paix\u00e3o sem limites.",
-  "num_followers": 942374,
+  "num_followers": 942331,
   "original_name": "Paix\u00e3o Bandida",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOgD1F2hlSebkRKKSAwYTDrA+AYx",
+  "snapshot_id": "AAAAAPtJOiiMSiuTZgSechzuW4VSGqJT",
   "tracks": [
     {
       "added_at": "2026-12-18 03:00:11",
@@ -163,6 +163,22 @@
     {
       "added_at": "2026-12-18 03:00:11",
       "album": {
+        "name": "Cantos Da Casa (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3kIZDe54B7J0XISVkCsysa"
+      },
+      "artists": [
+        {
+          "name": "Lauana Prado",
+          "url": "https://open.spotify.com/artist/6TYimByryGphZCtwYopH0y"
+        }
+      ],
+      "duration_ms": 157259,
+      "name": "Trem Lindo - Ao Vivo",
+      "url": "https://open.spotify.com/track/4ey6lA7gjGLhfnp2lOjAhw"
+    },
+    {
+      "added_at": "2026-12-18 03:00:11",
+      "album": {
         "name": "Tem Moda Pra Tudo (Ao Vivo)",
         "url": "https://open.spotify.com/album/43Z8iIpoxaCrr27KILZJzs"
       },
@@ -179,22 +195,6 @@
       "duration_ms": 224001,
       "name": "Quarta Cadeira - Ao Vivo",
       "url": "https://open.spotify.com/track/5q0NlM6Pm8Pp3orq7zGiRn"
-    },
-    {
-      "added_at": "2026-12-18 03:00:11",
-      "album": {
-        "name": "Cantos Da Casa (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3kIZDe54B7J0XISVkCsysa"
-      },
-      "artists": [
-        {
-          "name": "Lauana Prado",
-          "url": "https://open.spotify.com/artist/6TYimByryGphZCtwYopH0y"
-        }
-      ],
-      "duration_ms": 157259,
-      "name": "Trem Lindo - Ao Vivo",
-      "url": "https://open.spotify.com/track/4ey6lA7gjGLhfnp2lOjAhw"
     },
     {
       "added_at": "2026-12-18 03:00:11",
@@ -247,26 +247,6 @@
     {
       "added_at": "2026-12-18 03:00:11",
       "album": {
-        "name": "Tem Moda Pra Tudo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/43Z8iIpoxaCrr27KILZJzs"
-      },
-      "artists": [
-        {
-          "name": "Matheus & Kauan",
-          "url": "https://open.spotify.com/artist/2Z0lRIqr997lIUiPtrpKCr"
-        },
-        {
-          "name": "Mar\u00edlia Mendon\u00e7a",
-          "url": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
-        }
-      ],
-      "duration_ms": 189059,
-      "name": "Vou Ter Que Superar - Ao Vivo",
-      "url": "https://open.spotify.com/track/6sRLrSetyIwIKhW1eMlUNP"
-    },
-    {
-      "added_at": "2026-12-18 03:00:11",
-      "album": {
         "name": "Len\u00e7ol Dobrado",
         "url": "https://open.spotify.com/album/39vanCalSWRrvIEOWdyxPY"
       },
@@ -283,6 +263,26 @@
       "duration_ms": 179164,
       "name": "Len\u00e7ol Dobrado",
       "url": "https://open.spotify.com/track/72xB2J9ZeBl0Rzxq2XmzdY"
+    },
+    {
+      "added_at": "2026-12-18 03:00:11",
+      "album": {
+        "name": "Tem Moda Pra Tudo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/43Z8iIpoxaCrr27KILZJzs"
+      },
+      "artists": [
+        {
+          "name": "Matheus & Kauan",
+          "url": "https://open.spotify.com/artist/2Z0lRIqr997lIUiPtrpKCr"
+        },
+        {
+          "name": "Mar\u00edlia Mendon\u00e7a",
+          "url": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
+        }
+      ],
+      "duration_ms": 189059,
+      "name": "Vou Ter Que Superar - Ao Vivo",
+      "url": "https://open.spotify.com/track/6sRLrSetyIwIKhW1eMlUNP"
     },
     {
       "added_at": "2026-12-18 03:00:11",
@@ -335,6 +335,22 @@
     {
       "added_at": "2026-12-18 03:00:11",
       "album": {
+        "name": "Realidade (Ao Vivo Em Manaus)",
+        "url": "https://open.spotify.com/album/5EOY7EuE83D9oSeT9eR9ry"
+      },
+      "artists": [
+        {
+          "name": "Mar\u00edlia Mendon\u00e7a",
+          "url": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
+        }
+      ],
+      "duration_ms": 202066,
+      "name": "De Quem \u00c9 a Culpa? - Ao Vivo",
+      "url": "https://open.spotify.com/track/4YhPcVIxIAJrLhFVPGbJkE"
+    },
+    {
+      "added_at": "2026-12-18 03:00:11",
+      "album": {
         "name": "N\u00e1rnia",
         "url": "https://open.spotify.com/album/7euZX5kvIZjHs8BkHkqRrU"
       },
@@ -351,22 +367,6 @@
       "duration_ms": 187153,
       "name": "N\u00e1rnia - Ao Vivo",
       "url": "https://open.spotify.com/track/40OYPA2hNTttrCZwaYWeV7"
-    },
-    {
-      "added_at": "2026-12-18 03:00:11",
-      "album": {
-        "name": "Realidade (Ao Vivo Em Manaus)",
-        "url": "https://open.spotify.com/album/5EOY7EuE83D9oSeT9eR9ry"
-      },
-      "artists": [
-        {
-          "name": "Mar\u00edlia Mendon\u00e7a",
-          "url": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
-        }
-      ],
-      "duration_ms": 202066,
-      "name": "De Quem \u00c9 a Culpa? - Ao Vivo",
-      "url": "https://open.spotify.com/track/4YhPcVIxIAJrLhFVPGbJkE"
     },
     {
       "added_at": "2026-12-18 03:00:11",
@@ -495,22 +495,6 @@
     {
       "added_at": "2026-12-18 03:00:11",
       "album": {
-        "name": "Maiores de 18 (Deluxe)",
-        "url": "https://open.spotify.com/album/2TxIcNyOiiABHDkkehMkjx"
-      },
-      "artists": [
-        {
-          "name": "Marcos & Belutti",
-          "url": "https://open.spotify.com/artist/0NsJZ5PMjqghGDuMzY7CuT"
-        }
-      ],
-      "duration_ms": 142442,
-      "name": "Do Que Seria Eu",
-      "url": "https://open.spotify.com/track/47OsX0o2CHtC28dmeuMn5X"
-    },
-    {
-      "added_at": "2026-12-18 03:00:11",
-      "album": {
         "name": "Todos Os Cantos, Vol. 3 (Ao Vivo)",
         "url": "https://open.spotify.com/album/0q1sCNFTFPy66A2zeK8qh5"
       },
@@ -523,6 +507,22 @@
       "duration_ms": 147748,
       "name": "Supera - Ao Vivo",
       "url": "https://open.spotify.com/track/3GmJxfnUDrIs1iCfKUELFz"
+    },
+    {
+      "added_at": "2026-12-18 03:00:11",
+      "album": {
+        "name": "Maiores de 18 (Deluxe)",
+        "url": "https://open.spotify.com/album/2TxIcNyOiiABHDkkehMkjx"
+      },
+      "artists": [
+        {
+          "name": "Marcos & Belutti",
+          "url": "https://open.spotify.com/artist/0NsJZ5PMjqghGDuMzY7CuT"
+        }
+      ],
+      "duration_ms": 142442,
+      "name": "Do Que Seria Eu",
+      "url": "https://open.spotify.com/track/47OsX0o2CHtC28dmeuMn5X"
     },
     {
       "added_at": "2026-12-18 03:00:11",
@@ -579,6 +579,22 @@
     {
       "added_at": "2026-12-18 03:00:11",
       "album": {
+        "name": "Graveto (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5LC5xnORMHtfcwDMI5cC2V"
+      },
+      "artists": [
+        {
+          "name": "Mar\u00edlia Mendon\u00e7a",
+          "url": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
+        }
+      ],
+      "duration_ms": 170877,
+      "name": "Graveto - Ao Vivo",
+      "url": "https://open.spotify.com/track/3tc8Z4lGzOIwmIVftsxO6o"
+    },
+    {
+      "added_at": "2026-12-18 03:00:11",
+      "album": {
         "name": "Live-M\u00f3vel (Ao Vivo)",
         "url": "https://open.spotify.com/album/4ypgnFdLUnA00qg9a6Z1k2"
       },
@@ -595,22 +611,6 @@
       "duration_ms": 181512,
       "name": "Vingan\u00e7a - Ao Vivo",
       "url": "https://open.spotify.com/track/7KdcbYcVF8LkQeQcTYOixJ"
-    },
-    {
-      "added_at": "2026-12-18 03:00:11",
-      "album": {
-        "name": "Graveto (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5LC5xnORMHtfcwDMI5cC2V"
-      },
-      "artists": [
-        {
-          "name": "Mar\u00edlia Mendon\u00e7a",
-          "url": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
-        }
-      ],
-      "duration_ms": 170877,
-      "name": "Graveto - Ao Vivo",
-      "url": "https://open.spotify.com/track/3tc8Z4lGzOIwmIVftsxO6o"
     },
     {
       "added_at": "2026-12-18 03:00:11",
@@ -667,22 +667,6 @@
     {
       "added_at": "2026-12-18 03:00:11",
       "album": {
-        "name": "VIVA (Ao Vivo)",
-        "url": "https://open.spotify.com/album/1n4L6uxvbs8n1hnXI2WOTR"
-      },
-      "artists": [
-        {
-          "name": "Luan Santana",
-          "url": "https://open.spotify.com/artist/3qvcCP2J0fWi0m0uQDUf6r"
-        }
-      ],
-      "duration_ms": 249846,
-      "name": "\u00e1gua com a\u00e7\u00facar - ao vivo",
-      "url": "https://open.spotify.com/track/6nI98wtHOJAYSASq22TCYu"
-    },
-    {
-      "added_at": "2026-12-18 03:00:11",
-      "album": {
         "name": "Facas (Ao Vivo)",
         "url": "https://open.spotify.com/album/0t4odyaTT5r6RJ7L2CjR8q"
       },
@@ -703,38 +687,18 @@
     {
       "added_at": "2026-12-18 03:00:11",
       "album": {
-        "name": "Princesa (Ao Vivo)",
-        "url": "https://open.spotify.com/album/1oigWQMt92MvWGBMmjcUIH"
+        "name": "VIVA (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1n4L6uxvbs8n1hnXI2WOTR"
       },
       "artists": [
         {
-          "name": "Gustavo Mioto",
-          "url": "https://open.spotify.com/artist/1X6ORK7IekgmyjV6IFPszP"
-        },
-        {
-          "name": "Ana Castela",
-          "url": "https://open.spotify.com/artist/2CKOmarVWvWqkNWUatHCex"
+          "name": "Luan Santana",
+          "url": "https://open.spotify.com/artist/3qvcCP2J0fWi0m0uQDUf6r"
         }
       ],
-      "duration_ms": 208917,
-      "name": "Princesa - Ao Vivo",
-      "url": "https://open.spotify.com/track/5agC5wI07VVfe5dQfXmud8"
-    },
-    {
-      "added_at": "2026-12-18 03:00:11",
-      "album": {
-        "name": "Na Praia 2 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6J8zN2iOjJzMwNJ6oI75dN"
-      },
-      "artists": [
-        {
-          "name": "Matheus & Kauan",
-          "url": "https://open.spotify.com/artist/2Z0lRIqr997lIUiPtrpKCr"
-        }
-      ],
-      "duration_ms": 192410,
-      "name": "Exclusividade - Ao Vivo",
-      "url": "https://open.spotify.com/track/2s5tpyIbG70M0E8QuLTffS"
+      "duration_ms": 249846,
+      "name": "\u00e1gua com a\u00e7\u00facar - ao vivo",
+      "url": "https://open.spotify.com/track/6nI98wtHOJAYSASq22TCYu"
     },
     {
       "added_at": "2026-12-18 03:00:11",
@@ -759,18 +723,38 @@
     {
       "added_at": "2026-12-18 03:00:11",
       "album": {
-        "name": "Ac\u00fastico (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3xCayP2LKZhZotGfzVT9Fx"
+        "name": "Na Praia 2 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6J8zN2iOjJzMwNJ6oI75dN"
       },
       "artists": [
         {
-          "name": "Luan Santana",
-          "url": "https://open.spotify.com/artist/3qvcCP2J0fWi0m0uQDUf6r"
+          "name": "Matheus & Kauan",
+          "url": "https://open.spotify.com/artist/2Z0lRIqr997lIUiPtrpKCr"
         }
       ],
-      "duration_ms": 243813,
-      "name": "Escreve A\u00ed - Ao Vivo",
-      "url": "https://open.spotify.com/track/69uKYDeTWn1wFssqP6OZjb"
+      "duration_ms": 192410,
+      "name": "Exclusividade - Ao Vivo",
+      "url": "https://open.spotify.com/track/2s5tpyIbG70M0E8QuLTffS"
+    },
+    {
+      "added_at": "2026-12-18 03:00:11",
+      "album": {
+        "name": "Princesa (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1oigWQMt92MvWGBMmjcUIH"
+      },
+      "artists": [
+        {
+          "name": "Gustavo Mioto",
+          "url": "https://open.spotify.com/artist/1X6ORK7IekgmyjV6IFPszP"
+        },
+        {
+          "name": "Ana Castela",
+          "url": "https://open.spotify.com/artist/2CKOmarVWvWqkNWUatHCex"
+        }
+      ],
+      "duration_ms": 208917,
+      "name": "Princesa - Ao Vivo",
+      "url": "https://open.spotify.com/track/5agC5wI07VVfe5dQfXmud8"
     },
     {
       "added_at": "2026-12-18 03:00:11",
@@ -791,18 +775,18 @@
     {
       "added_at": "2026-12-18 03:00:11",
       "album": {
-        "name": "Da Minha Casa Pra Sua (Ao Vivo)",
-        "url": "https://open.spotify.com/album/1l8SlujuKwMRpzoXwOAo8l"
+        "name": "Ac\u00fastico (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3xCayP2LKZhZotGfzVT9Fx"
       },
       "artists": [
         {
-          "name": "Guilherme & Benuto",
-          "url": "https://open.spotify.com/artist/6m6e7D2TnV0aYMllFFwMxu"
+          "name": "Luan Santana",
+          "url": "https://open.spotify.com/artist/3qvcCP2J0fWi0m0uQDUf6r"
         }
       ],
-      "duration_ms": 209578,
-      "name": "Flor e \u00c1gua - Ao Vivo",
-      "url": "https://open.spotify.com/track/0GdCNA2ugmaVJxywy2fl5f"
+      "duration_ms": 243813,
+      "name": "Escreve A\u00ed - Ao Vivo",
+      "url": "https://open.spotify.com/track/69uKYDeTWn1wFssqP6OZjb"
     },
     {
       "added_at": "2026-12-18 03:00:11",
@@ -827,22 +811,18 @@
     {
       "added_at": "2026-12-18 03:00:11",
       "album": {
-        "name": "Mural Dos Sonhos",
-        "url": "https://open.spotify.com/album/54Gtm2scFqiZ1OxO5MdMyn"
+        "name": "Da Minha Casa Pra Sua (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1l8SlujuKwMRpzoXwOAo8l"
       },
       "artists": [
         {
-          "name": "Matheus Vargas",
-          "url": "https://open.spotify.com/artist/61Y0yB7JKvkyHQ5g4Neirl"
-        },
-        {
-          "name": "Z\u00e9 Felipe",
-          "url": "https://open.spotify.com/artist/7cmuxPnXRJxwuYDHfbD8Eu"
+          "name": "Guilherme & Benuto",
+          "url": "https://open.spotify.com/artist/6m6e7D2TnV0aYMllFFwMxu"
         }
       ],
-      "duration_ms": 158122,
-      "name": "Mural Dos Sonhos",
-      "url": "https://open.spotify.com/track/1yEM9OQRmOzlidStpV7bsR"
+      "duration_ms": 209578,
+      "name": "Flor e \u00c1gua - Ao Vivo",
+      "url": "https://open.spotify.com/track/0GdCNA2ugmaVJxywy2fl5f"
     },
     {
       "added_at": "2026-12-18 03:00:11",
@@ -875,6 +855,26 @@
       "duration_ms": 157460,
       "name": "Mulher Maravilha - Ao Vivo",
       "url": "https://open.spotify.com/track/2cbMXc0P5s271VwZOUk1Gb"
+    },
+    {
+      "added_at": "2026-12-18 03:00:11",
+      "album": {
+        "name": "Mural Dos Sonhos",
+        "url": "https://open.spotify.com/album/54Gtm2scFqiZ1OxO5MdMyn"
+      },
+      "artists": [
+        {
+          "name": "Matheus Vargas",
+          "url": "https://open.spotify.com/artist/61Y0yB7JKvkyHQ5g4Neirl"
+        },
+        {
+          "name": "Z\u00e9 Felipe",
+          "url": "https://open.spotify.com/artist/7cmuxPnXRJxwuYDHfbD8Eu"
+        }
+      ],
+      "duration_ms": 158122,
+      "name": "Mural Dos Sonhos",
+      "url": "https://open.spotify.com/track/1yEM9OQRmOzlidStpV7bsR"
     }
   ],
   "unique_name": "Paix\u00e3o Bandida",

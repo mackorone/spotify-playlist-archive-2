@@ -4,7 +4,7 @@
 
 > Catch all the latest music from artists you follow, plus new singles picked for you\. Updates every Friday.
 
-3,940 songs - 10 day 7 hr 6 min
+3,941 songs - 10 day 7 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -3096,6 +3096,7 @@
 | [Stars](https://open.spotify.com/track/5BUgPNcEHO7reTb4iFe8Fc) | [Leo](https://open.spotify.com/artist/5KWOCu1saEHAhPiLKlOLIy) | [GREG](https://open.spotify.com/album/17wmp4SIWGg5rmTZjsWArZ) | 1:33 | 2024-10-04 | 2024-10-09 |
 | [Stars](https://open.spotify.com/track/4TpluNCju4d7QVaRQouPCg) | [Micah Thomas](https://open.spotify.com/artist/1ocNmvgQknyDwriWQq3OrO) | [Reveal](https://open.spotify.com/album/7g09Qn1ZsVdk4V8KusjWUn) | 3:46 | 2023-09-08 | 2023-09-23 |
 | [Stars Out](https://open.spotify.com/track/1mTHqHDmUHhAKmO9mRur4z) | [Chance the Rapper](https://open.spotify.com/artist/1anyVhU62p31KFi8MEzkbf) | [Stars Out](https://open.spotify.com/album/1uo4iofp5IAGr2GKVhvc2H) | 1:47 | 2024-06-28 | 2024-07-27 |
+| [Starting From Zero \(feat\. Michael McDonald\)](https://open.spotify.com/track/4aSJI008v2tY51cxHprCY9) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Michael McDonald](https://open.spotify.com/artist/24hJWbo98sH84tb0nkeaqy), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Grand Theft Auto VI: Original Score](https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF) | 3:10 | 2026-12-18 |  |
 | [Stay \- JR Radio Version](https://open.spotify.com/track/5RoHc9oCF9TNjmf6HwohY2) | [David Garfield](https://open.spotify.com/artist/3RPnyf7t9phTwwSzQgaZYb), [Lilliana De Los Reyes](https://open.spotify.com/artist/1DX1GXLfSp6njcWzDZSTRk), [George Benson](https://open.spotify.com/artist/4N8BwYTEC6XqykGvXXlmfv), [David Sanborn](https://open.spotify.com/artist/7vNcTk9TgKF0qDsS87nWGE) | [Stay](https://open.spotify.com/album/4SUZUsDERmGX6pUtDSBmEK) | 5:34 | 2023-04-28 | 2023-05-06 |
 | [Stay \- JR Version](https://open.spotify.com/track/1a7eacaVhQwDgibGLTDqsX) | [David Garfield](https://open.spotify.com/artist/3RPnyf7t9phTwwSzQgaZYb), [Lilliana De Los Reyes](https://open.spotify.com/artist/1DX1GXLfSp6njcWzDZSTRk), [George Benson](https://open.spotify.com/artist/4N8BwYTEC6XqykGvXXlmfv), [David Sanborn](https://open.spotify.com/artist/7vNcTk9TgKF0qDsS87nWGE) | [Stay](https://open.spotify.com/album/4SUZUsDERmGX6pUtDSBmEK) | 5:59 | 2023-04-28 | 2023-05-05 |
 | [Stay A Little Longer](https://open.spotify.com/track/07rPGAMTFCeRrpJjQXyrQ7) | [Joel Corry](https://open.spotify.com/artist/6DgP9otnZw5z6daOntINxp), [Galantis](https://open.spotify.com/artist/4sTQVOfp9vEMCemLw50sbu), [Izzy Bizu](https://open.spotify.com/artist/6b5YOgXIliAozdo49vUCJQ) | [Stay A Little Longer](https://open.spotify.com/album/79u6HQ838dC9MxAUkXHvS6) | 2:27 | 2025-11-07 | 2025-12-07 |
@@ -3608,7 +3609,7 @@
 | [Up From the Bottom](https://open.spotify.com/track/5IL3VPDy5siXiptYHF2aLS) | [Linkin Park](https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz) | [Up From the Bottom](https://open.spotify.com/album/0TwcWJHhsyi9J9va7VCmwm) | 3:03 | 2025-03-28 | 2025-04-05 |
 | [Up In Texas](https://open.spotify.com/track/3PLyczCBL8yy6p5aDzCPQl) | [Midland](https://open.spotify.com/artist/1DTZRmlVZBxx2wRQBtx6yi), [Clint Black](https://open.spotify.com/artist/3Ay15wt0QChT4Kapsuw5Jt) | [Stages](https://open.spotify.com/album/2QNByn9FQiPfOfqUQe4BzG) | 3:18 | 2026-06-12 | 2026-07-12 |
 | [Up on the Housetop](https://open.spotify.com/track/1z5GlN4nJElIMEBaiy9FyY) | [August Burns Red](https://open.spotify.com/artist/5p9CTsn5ueGU4oScNX1axu) | [Up on the Housetop](https://open.spotify.com/album/1X9qEFsBIondSzwmT2yPWn) | 2:50 | 2023-11-17 | 2023-12-17 |
-| [Up To No Good](https://open.spotify.com/track/4kECnm9sXBOLuCywEdn1dL) | [Restricted](https://open.spotify.com/artist/7mx6iGwPF157vXwYcl1DQ3) | [Up To No Good](https://open.spotify.com/album/57F2EG7zGl0CErYkGBjeYP) | 4:06 | 2026-12-18 |  |
+| [Up To No Good](https://open.spotify.com/track/4kECnm9sXBOLuCywEdn1dL) | [Restricted](https://open.spotify.com/artist/7mx6iGwPF157vXwYcl1DQ3) | [Up To No Good](https://open.spotify.com/album/57F2EG7zGl0CErYkGBjeYP) | 4:06 | 2026-12-18 | 2026-12-22 |
 | [Upperhand \- from CONTROL Resonant](https://open.spotify.com/track/0XGYP5Fe2wSj7zxNdLnXiD) | [Apocalyptica](https://open.spotify.com/artist/4Lm0pUvmisUHMdoky5ch2I), [Kalandra](https://open.spotify.com/artist/2N0vFuOoMtAQfBmhsRo24e), [CONTROL Resonant](https://open.spotify.com/artist/3eBiwUiMiQWhOpm4z8356l) | [Upperhand \(from CONTROL Resonant\)](https://open.spotify.com/album/5YIK1uqeTzFQMwVpM63XPb) | 4:09 | 2026-09-25 | 2026-10-18 |
 | [Upphaf](https://open.spotify.com/track/1QfeSgrrRMPiywQWiFDY7L) | [Amon Amarth](https://open.spotify.com/artist/3pulcT2wt7FEG10lQlqDJL) | [Upphaf](https://open.spotify.com/album/1Pi6Re7Laq42e5T7FvN847) | 4:32 | 2026-07-10 | 2026-08-02 |
 | [Upright Destined Mongol \- Live at Glastonbury](https://open.spotify.com/track/3BJdlHZDQbEKskhdn0pF7r) | [The HU](https://open.spotify.com/artist/0b2B3PwcYzQAhuJacmcYgc) | [The HU Live At Glastonbury](https://open.spotify.com/album/28ytxeelhWVunLrrNrAaUV) | 4:52 | 2024-06-07 | 2024-07-07 |

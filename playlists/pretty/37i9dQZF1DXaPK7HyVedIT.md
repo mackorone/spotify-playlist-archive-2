@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPK7HyVedIT.md) - [plain]
 
 > Eletrônico do momento para curtir onde estiver\. Foto: Breaking Beattz
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,158,834 likes - 85 songs - 4 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,158,680 likes - 85 songs - 4 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPK7HyVedIT.md) - [plain]
 | 84 | [Lose My Mind \- Radio Edit](https://open.spotify.com/track/3Dtx9ZKgLm4VNscg4gzG2p) | [Meca](https://open.spotify.com/artist/4BXrJLagIbiwWnfJMd1sKQ), [BAKKA \(BR\)](https://open.spotify.com/artist/5VQhfKlaFyzx7Kz1VEF2u8) | [Lose My Mind \(Radio Edit\)](https://open.spotify.com/album/6hIubPPddqcyTYvLHlo2xy) | 4:03 |
 | 85 | [LA CAPITAL](https://open.spotify.com/track/6x2xB49Oa6mjZMtdHZNhVv) | [Kastelo](https://open.spotify.com/artist/2KmU3cHtzAMUFFEQPHF8ON), [Mojjo](https://open.spotify.com/artist/6AVyGjQ7gNzSkGlBldHS1j), [Soucream](https://open.spotify.com/artist/52aOUaCckb2h6cjxsIr6LT), [Mc Talibã](https://open.spotify.com/artist/2DMQ1LeygTDGeyErwBwaeG) | [LA CAPITAL](https://open.spotify.com/album/7iWOWjHf1tuSl0iMauB8PA) | 3:01 |
 
-Snapshot ID: `AAAAAEdatslZXX0dPRRPfglOv+OlQN2V`
+Snapshot ID: `AAAAAJS5SEXau7LN7ij86VRA31P7E7KE`

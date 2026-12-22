@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWo6CepmjMNI.md) - [plain]
 
 > เพลงอินดี้ใหม่และดีที่อยากแนะนำ\. ศิลปิน: DUMB.RONG
 
-[Spotify](https://open.spotify.com/user/spotify) - 21,267 likes - 50 songs - 3 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 21,268 likes - 50 songs - 3 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWo6CepmjMNI.md) - [plain]
 | 49 | [boohoo \(จำไว้เลย\)](https://open.spotify.com/track/2iVVlPFUbce9jO8vk2E9m0) | [PLASUI PLASUI](https://open.spotify.com/artist/5sL9SQbnub24DHQ2gITtEX) | [boohoo \(จำไว้เลย\)](https://open.spotify.com/album/18jiO1Q8waxP9sSoDqSGAB) | 4:55 |
 | 50 | [ผ่านไปอีกปี \(Countdown\)](https://open.spotify.com/track/4mc4kWVaNuvTKhlfddw8vg) | [Plantpot](https://open.spotify.com/artist/5wdw7vic45pUX1PtuZ4x7R), [LAILIN](https://open.spotify.com/artist/28MWIedKniSIpOAit8n8kh) | [ผ่านไปอีกปี \(Countdown\)](https://open.spotify.com/album/68KPLlgh8Pj0MGrIVkG5O5) | 4:02 |
 
-Snapshot ID: `AAAAAJrWOZRUVnr3O9pty4a9wkTtzoRO`
+Snapshot ID: `AAAAAJYE+4TiEmEy8TaDgzUtAWOpKLLc`

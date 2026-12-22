@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBXtbGSCurj.md) - [plain]
 
 > O Trap brasileiro puro ouro, pra você garimpar lançamentos\. Foto: Borges
 
-[Spotify](https://open.spotify.com/user/spotify) - 607,390 likes - 75 songs - 3 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 607,349 likes - 75 songs - 3 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBXtbGSCurj.md) - [plain]
 | 74 | [Isso é Rio de Janeiro](https://open.spotify.com/track/4pcxU7ItI0DMvbzzuGCDa7) | [Meno Tody](https://open.spotify.com/artist/2mNP0EIVZICxF8NJ46SG0L), [Oruam](https://open.spotify.com/artist/4yGgbQJMq9orWypwqtdzYT) | [Isso é Rio de Janeiro](https://open.spotify.com/album/7guapBlp7zYExPexgE0RVt) | 2:31 |
 | 75 | [Vai pra cima](https://open.spotify.com/track/7I0uU3wE32OrvYykfkIk1q) | [Dfideliz](https://open.spotify.com/artist/0oNOkdVXXFaWC9tPb7Ol10), [Jé](https://open.spotify.com/artist/4xKfNBUXa00go8RU9TwwkI), [Trap Select](https://open.spotify.com/artist/1VlNGdzvBRtCDPi18GuX91) | [Vai ser sempre nós](https://open.spotify.com/album/6PDIBE83EvajobdAN8m3QF) | 3:04 |
 
-Snapshot ID: `AAAAAIgXv8w3Ln5ldZk4Zhudp3DLgyhH`
+Snapshot ID: `AAAAAFTzYcQiODJJJAtG8/l7MaxkVL9a`

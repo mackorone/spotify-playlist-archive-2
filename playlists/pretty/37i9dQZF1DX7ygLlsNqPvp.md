@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ygLlsNqPvp.md) - [plain]
 
 > The most intense local drill music firing up the continent\. Cover:  Kwesi Arthur
 
-[Spotify](https://open.spotify.com/user/spotify) - 44,381 likes - 61 songs - 3 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 44,418 likes - 61 songs - 3 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -70,4 +70,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ygLlsNqPvp.md) - [plain]
 | 60 | [PLENTY WAHALA](https://open.spotify.com/track/6Q8VMpuINAzI3CKcb0Mr3i) | [Xlimkid](https://open.spotify.com/artist/2R4dOeNFDtzHkuTXiydZ5c) | [PLENTY WAHALA](https://open.spotify.com/album/1Ao4ScnHoXMMo0SuH3AMfH) | 2:47 |
 | 61 | [Johnny Sins](https://open.spotify.com/track/28EH27O8dYIDLUeIkir7bE) | [GLOBALBOY COLLIN](https://open.spotify.com/artist/30N25ZmNiV3kSpIct7aHeL) | [GLO IS BAD](https://open.spotify.com/album/0yJhDNzRo4FmJgzHnDxBmD) | 2:15 |
 
-Snapshot ID: `AAAAAK7qYD9Efy5gXE7QoVgAOy9jf7Zk`
+Snapshot ID: `AAAAAD/vQEC65asc6CBAXyGZueFVzDWJ`

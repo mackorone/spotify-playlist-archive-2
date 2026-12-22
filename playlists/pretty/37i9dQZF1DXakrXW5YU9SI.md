@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXakrXW5YU9SI.md) - [plain]
 
 > Daj się otulić ciepłym brzmieniom ❄️☕
 
-[Spotify](https://open.spotify.com/user/spotify) - 347,334 likes - 60 songs - 3 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 347,328 likes - 60 songs - 3 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXakrXW5YU9SI.md) - [plain]
 | 59 | [kawa i papierosy](https://open.spotify.com/track/3KrzdqVHQIR0bvq0yLi9AX) | [Zalia](https://open.spotify.com/artist/3VKQYnCpM6ofG8QUmlnW6d), [Kacperczyk](https://open.spotify.com/artist/2XsHanVw1onfSpTECII15X) | [kawa i papierosy](https://open.spotify.com/album/3kTt9zWZAxdejy4eTbjIyY) | 3:08 |
 | 60 | [California](https://open.spotify.com/track/3meidwPTWoJ5SwszG5jm6S) | [Michael Kiwanuka](https://open.spotify.com/artist/0bzfPKdbXL5ezYW2z3UGQj) | [FUDGE](https://open.spotify.com/album/4Qy4QeE6QL941JsIyEVqF2) | 5:28 |
 
-Snapshot ID: `AAAAAMMmCcmjdh/mIxAvXbrz5SE6B6o5`
+Snapshot ID: `AAAAAPTzMzlSfR+qBTq4eq8cvBMUEcHB`

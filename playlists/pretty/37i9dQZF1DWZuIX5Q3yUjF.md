@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZuIX5Q3yUjF.md) - [plain]
 
 > iako in cover della playlist dell'R&B italiano 🫀
 
-[Spotify](https://open.spotify.com/user/spotify) - 17,211 likes - 100 songs - 4 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 17,227 likes - 100 songs - 4 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZuIX5Q3yUjF.md) - [plain]
 | 99 | [1 senso mio](https://open.spotify.com/track/0x2olj4DYz8BcnWYqkcpm9) | [Adri](https://open.spotify.com/artist/6y985VEM5UDacD7lG3Zq9C) | [1 senso mio](https://open.spotify.com/album/12S760HCPuVrW8DZDdmDOV) | 3:06 |
 | 100 | [Lupo Volkswagen](https://open.spotify.com/track/2KKBe1n19PkNbfhGg4DYIA) | [Coca Puma](https://open.spotify.com/artist/1ByonnOisC5Owt0tfsyzGc) | [Panorama Olivia](https://open.spotify.com/album/2hvDI1bWYpIxgMH9oFWl8t) | 3:05 |
 
-Snapshot ID: `AAAAAD9B6SE+X4ggRL9r7LiRwUXDYMK+`
+Snapshot ID: `AAAAAPdAxHSw8lU3Zd+LkdMPekVExqcd`

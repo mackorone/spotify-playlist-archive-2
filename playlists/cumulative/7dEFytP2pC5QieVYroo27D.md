@@ -2,7 +2,7 @@
 
 ### [Synthpop Emerging Artists](https://open.spotify.com/playlist/7dEFytP2pC5QieVYroo27D)
 
-> Driving synths, punchy beats and memorable melodies\. Synthpop with energy and character from emerging artists\. Submit your track → sbmt.to&\#x2F;synthbuster
+> Driving synths, punchy beats and melodies that move you\. Emotional, danceable synthpop with energy and character from emerging artists\. Submit your track → sbmt.to&\#x2F;synthbuster
 
 89 songs - 5 hr 16 min
 

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXwplEUR0E2h.md) - [plain]
 
 > ¡Los mejores sonidos urbanos desde la tierra del ritmo! En portada: Feid, Alvaro Diaz
 
-[Spotify](https://open.spotify.com/user/spotify) - 72,689 likes - 55 songs - 2 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 72,715 likes - 55 songs - 2 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -64,4 +64,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXwplEUR0E2h.md) - [plain]
 | 54 | [Garulleo](https://open.spotify.com/track/4jz89rmN7Kxejj1kDw4D8v) | [Perro Negro](https://open.spotify.com/artist/2rIeXiq0ji7G9VbW9eaBpN), [GeezyDee](https://open.spotify.com/artist/6LGGOg5XbaaB5cBo7HR61a) | [Garulleo](https://open.spotify.com/album/157ylY61L18AG0CQOzWsNW) | 2:43 |
 | 55 | [Dejarte Ir](https://open.spotify.com/track/16vfIvWt0Gw8z2Kj3CE3qt) | [Maisak](https://open.spotify.com/artist/6B1hSmaLdOvChinK2Z7gfi) | [Vallenatico pa la Disco](https://open.spotify.com/album/2NIdcHU9Bs37j9a7WHtUMH) | 2:36 |
 
-Snapshot ID: `AAAAAEFbNvP4BSaVK9tOYJRi149hBym9`
+Snapshot ID: `AAAAAMM0bDH5dzilhjIYFhvYZHQCrPu1`

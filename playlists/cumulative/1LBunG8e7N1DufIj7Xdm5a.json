@@ -50777,6 +50777,24 @@
     },
     {
       "album": {
+        "name": "Little Red Riding Hood",
+        "url": "https://open.spotify.com/album/4MckZH8GMyLCyZrkoRoMsR"
+      },
+      "artists": [
+        {
+          "name": "Apex89",
+          "url": "https://open.spotify.com/artist/0jdPGIACeHmp89qaOUEsWZ"
+        }
+      ],
+      "date_added": "2026-12-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 269760,
+      "name": "Little Red Riding Hood",
+      "url": "https://open.spotify.com/track/6ECWlwPCsO0rlDMFSiCT3r"
+    },
+    {
+      "album": {
         "name": "Live & Direct",
         "url": "https://open.spotify.com/album/6cyktdv1fqQlrqwS6X0os1"
       },

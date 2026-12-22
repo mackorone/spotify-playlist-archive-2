@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 
 > Endelig fredag og ny musikk fra bl.a\. Ruben, Jimi Somewhere og mange flere 🔎
 
-[Spotify](https://open.spotify.com/user/spotify) - 204,755 likes - 48 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 204,737 likes - 48 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -57,4 +57,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 | 47 | [Dreaming again](https://open.spotify.com/track/7rYoJzEBxyuhKsmrdCJe3y) | [Find Alex](https://open.spotify.com/artist/3YnBrLWdkN6grQ9lXc17fH) | [Disconnection](https://open.spotify.com/album/2lMKyxwQ0bV4pPRzM4Nn51) | 2:31 |
 | 48 | [she's my guardian](https://open.spotify.com/track/3OJKlSrLTEFEDqSN8eE6QX) | [neoprada](https://open.spotify.com/artist/5iKIkVjfnOuYZlj4zXJfkC) | [she's my guardian](https://open.spotify.com/album/0lz2RqPA2eUwiEmsBTYGoI) | 2:00 |
 
-Snapshot ID: `AAAAAFbwP2VEzL6RxHSUMOyPc+2pLuc/`
+Snapshot ID: `AAAAAIpgRoHhXJ30+E76I7IKzhsFoZwI`

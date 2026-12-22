@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7VfcxcuiL8Z.md) - [plain]
 
 > The best in new rock\. Cover: Crocodylus
 
-[Spotify](https://open.spotify.com/user/spotify) - 97,148 likes - 80 songs - 4 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 97,145 likes - 80 songs - 4 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7VfcxcuiL8Z.md) - [plain]
 | 79 | [Bad Aim](https://open.spotify.com/track/5QvDo7Q4jUaE4O8d07h4Us) | [Niis](https://open.spotify.com/artist/6USZzPyoOOFd3eusDLYt9X) | [Play Niis](https://open.spotify.com/album/229GwK7pxQ81okcU4phzEC) | 3:19 |
 | 80 | [Call It What You Want](https://open.spotify.com/track/46museEHuxvmYT16wjAEkD) | [Fat Dog](https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe) | [Call It What You Want](https://open.spotify.com/album/0uTweYClqGCcTGFnUoBme9) | 2:50 |
 
-Snapshot ID: `AAAAAC8ZNP/3vpGhIr16KW/uosLhZ+rf`
+Snapshot ID: `AAAAAN3e8MDTbJOZorPQ/gavdwDO68/0`

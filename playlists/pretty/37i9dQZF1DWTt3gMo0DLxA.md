@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTt3gMo0DLxA.md) - [plain]
 
 > Trending songs from Tollywood! <br/>Cover: Kaaka
 
-[Spotify](https://open.spotify.com/user/spotify) - 714,084 likes - 50 songs - 3 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 714,301 likes - 50 songs - 3 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTt3gMo0DLxA.md) - [plain]
 | 49 | [Manasu Maree](https://open.spotify.com/track/57xczqwxDF0HZsuPyVEJXa) | [Amit Trivedi](https://open.spotify.com/artist/7HCqGPJcQTyGJ2yqntbuyr), [Shashaa Tirupati](https://open.spotify.com/artist/12CpR4SNDzVIlDoPSeNFeW), [Yazin Nizar](https://open.spotify.com/artist/2pVurQy6iuWWx707gilSdX) | [V](https://open.spotify.com/album/47S3yMixAINohfHXD5vHfc) | 4:27 |
 | 50 | [Undiporaadhey](https://open.spotify.com/track/5ObA6QZNWSfwKcwjmVagqu) | [Radhan](https://open.spotify.com/artist/5FOhBMFQo0pDhvISlFmxdi), [Sid Sriram](https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN) | [Hushaaru](https://open.spotify.com/album/0BKMB5hTOzMIydGIzaspoa) | 2:53 |
 
-Snapshot ID: `AAAAAIsu+3JMG6CYrVeen1edXT+wE9zP`
+Snapshot ID: `AAAAAN2O+8ER8KUZhxf3d1U5w7YjnIgx`
