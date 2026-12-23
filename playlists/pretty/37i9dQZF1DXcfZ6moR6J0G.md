@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfZ6moR6J0G.md) - [plain]
 
 > John Otto, take 'em to the Matthews Bridge!
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,353,886 likes - 100 songs - 6 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,354,294 likes - 100 songs - 6 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -85,9 +85,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfZ6moR6J0G.md) - [plain]
 | 75 | [Price to Play](https://open.spotify.com/track/6WV1sNIE0gG9cIdQ27vuvI) | [Staind](https://open.spotify.com/artist/5KDIH2gF0VpelTqyQS7udb) | [14 Shades of Grey](https://open.spotify.com/album/6PntFOrFJdHpXE9xzjhkyR) | 3:35 |
 | 76 | [Sunday](https://open.spotify.com/track/3OUqz6I3Q8Kjz3PFeZA78e) | [Lo\-Pro](https://open.spotify.com/artist/3hjOsJlTGeQ9Ho5S6C3pbs) | [Lo\-Pro](https://open.spotify.com/album/4W9EVHlCopmUbCdMsOG63e) | 3:45 |
 | 77 | [Bleed](https://open.spotify.com/track/5dOA0yswTUbMiiPCTQfnsx) | [Soulfly](https://open.spotify.com/artist/6159IBm5gLPwG4BcJXseXc) | [Soulfly](https://open.spotify.com/album/5cAwcJxr5mVnuA7TLAYPTc) | 4:06 |
-| 78 | [Pitiful](https://open.spotify.com/track/1TTOAw90zzNWKnUgzzcvZW) | [Blindside](https://open.spotify.com/artist/0Uj2hge2fxypJ7f4ik6lpr) | [Silence](https://open.spotify.com/album/5QVIcWwkQXJ6vwbQDikZrl) | 3:12 |
+| 78 | [Calling](https://open.spotify.com/track/5OWHDcyCInbwVO0XXTIRj1) | [Taproot](https://open.spotify.com/artist/319rafipfKvd4cqaOwWIvA) | [Blue\-Sky Research \(U.S\. Version\)](https://open.spotify.com/album/0yf6tzIZPVtgozEkWhKsoO) | 3:52 |
 | 79 | [Giving In](https://open.spotify.com/track/1OGFtaUgHAQjtSk7mhDwr9) | [Adema](https://open.spotify.com/artist/3n4ersmDo55xV4fPSCKpXb) | [Adema](https://open.spotify.com/album/2px7Z3Hvmb846rH8JHIiJh) | 4:34 |
-| 80 | [Calling](https://open.spotify.com/track/5OWHDcyCInbwVO0XXTIRj1) | [Taproot](https://open.spotify.com/artist/319rafipfKvd4cqaOwWIvA) | [Blue\-Sky Research \(U.S\. Version\)](https://open.spotify.com/album/0yf6tzIZPVtgozEkWhKsoO) | 3:52 |
+| 80 | [Pitiful](https://open.spotify.com/track/1TTOAw90zzNWKnUgzzcvZW) | [Blindside](https://open.spotify.com/artist/0Uj2hge2fxypJ7f4ik6lpr) | [Silence](https://open.spotify.com/album/5QVIcWwkQXJ6vwbQDikZrl) | 3:12 |
 | 81 | [From This Day](https://open.spotify.com/track/2GQxHKJLYTDVQ5mtNhHD37) | [Machine Head](https://open.spotify.com/artist/0lVlNsuGaOr9vMHCZIAKMt) | [The Burning Red](https://open.spotify.com/album/3hOfgUH1xNzCeJgANjO5dA) | 3:56 |
 | 82 | [Drowning](https://open.spotify.com/track/6UI5070fXjclDkp1obCmFm) | [Crazy Town](https://open.spotify.com/artist/4iSKnRZAxkmqNok6tv10Se) | [Drowning](https://open.spotify.com/album/0XmL70HMqx3x1BezPYxogJ) | 3:18 |
 | 83 | [Breathless](https://open.spotify.com/track/6GmKS2TBRo53eLX9w0RhUM) | [Lifer](https://open.spotify.com/artist/09r5DbXTHzkULoLVWdAIMW) | [Lifer](https://open.spotify.com/album/61RMxopbyjCvWgon4QIoqF) | 4:42 |
@@ -103,8 +103,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfZ6moR6J0G.md) - [plain]
 | 93 | [Rope](https://open.spotify.com/track/4FdWtCYd8LyPAyQAIGnIPW) | [40 Below Summer](https://open.spotify.com/artist/68crB0FZHHJ4skP0JgMFKF) | [Invitation To The Dance \(PA Version\)](https://open.spotify.com/album/7mtd4Uz9RrBecHD6jaQWLb) | 4:20 |
 | 94 | [Poison Well](https://open.spotify.com/track/5RIMLniqK2OxqNOJe0Lbq8) | [Insolence](https://open.spotify.com/artist/65eTVXnYpGdtwMkKyYFvS6) | [Revolution](https://open.spotify.com/album/5LKWC9op5LBszMT8EN3cAv) | 3:29 |
 | 95 | [Biggest & the Best](https://open.spotify.com/track/51XrhhPlt1smLatJgcBrUb) | [Clawfinger](https://open.spotify.com/artist/1xE3snzm12GBK259IqEFlY) | [Clawfinger](https://open.spotify.com/album/2UcbjA0yIRk3OR5H7GKnGf) | 3:51 |
-| 96 | [New Wave](https://open.spotify.com/track/4AzGCoOKMsFx1ulnXNvtPm) | [Pleymo](https://open.spotify.com/artist/5prz4Rf3RVDOFpBWrtUfKC) | [Episode 2 : Medecine Cake](https://open.spotify.com/album/2BaqDJhXFhUtcYpfeXhGkq) | 3:31 |
-| 97 | [No Light](https://open.spotify.com/track/7besrAUl8Im2IRtzLBTZn5) | [3rd Strike](https://open.spotify.com/artist/6b4ifCxibAxMhh8PvGzZEU) | [Lost Angel](https://open.spotify.com/album/3rMqldZixv5XCjiIU5pDTU) | 4:09 |
+| 96 | [No Light](https://open.spotify.com/track/7besrAUl8Im2IRtzLBTZn5) | [3rd Strike](https://open.spotify.com/artist/6b4ifCxibAxMhh8PvGzZEU) | [Lost Angel](https://open.spotify.com/album/3rMqldZixv5XCjiIU5pDTU) | 4:09 |
+| 97 | [New Wave](https://open.spotify.com/track/4AzGCoOKMsFx1ulnXNvtPm) | [Pleymo](https://open.spotify.com/artist/5prz4Rf3RVDOFpBWrtUfKC) | [Episode 2 : Medecine Cake](https://open.spotify.com/album/2BaqDJhXFhUtcYpfeXhGkq) | 3:31 |
 | 98 | [Just Got Wicked](https://open.spotify.com/track/20QoUUjUE4MW8eWCSeUGhX) | [Cold](https://open.spotify.com/artist/0Gw3a3BkWLwsMLFbOBmo6Q) | [13 Ways To Bleed Onstage](https://open.spotify.com/album/3dOVfly8hXQAgNdiKnLiFn) | 4:01 |
 | 99 | [Killing Time](https://open.spotify.com/track/11C7OQWha9vWNTHgRPlUWP) | [\(Hed\) P.E.](https://open.spotify.com/artist/0xIChbcTsuYLueN1oEsX9v) | [Broke](https://open.spotify.com/album/0Q8abGTSZIQpMzCl4XObYN) | 3:53 |
 | 100 | [Take It Back](https://open.spotify.com/track/2VDZTavkzSG9f5dABa7bex) | [Snot](https://open.spotify.com/artist/6TnlohrPbZ8D0JvJp9S1t8), [Jonathan Davis](https://open.spotify.com/artist/1VW5tZ9pmSb2rG0GmSELwW) | [Strait Up](https://open.spotify.com/album/1goFw0cbXvSmDWKlGoBWVo) | 3:02 |

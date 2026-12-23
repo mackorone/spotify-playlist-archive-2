@@ -45,6 +45,24 @@
     },
     {
       "album": {
+        "name": "Riley Green EP",
+        "url": "https://open.spotify.com/album/1m6Vdvu3ttbD1rq0P6Ylvn"
+      },
+      "artists": [
+        {
+          "name": "Riley Green",
+          "url": "https://open.spotify.com/artist/2QMsj4XJ7ne2hojxt6v5eb"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 272330,
+      "name": "Almost",
+      "url": "https://open.spotify.com/track/1RxnO2bCj6YXBVKOIE5RLk"
+    },
+    {
+      "album": {
         "name": "Way Out Here",
         "url": "https://open.spotify.com/album/1iv2nD5tn753NFkDY79Tb7"
       },

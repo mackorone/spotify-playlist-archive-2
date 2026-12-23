@@ -1,6 +1,6 @@
 {
   "description": "Soaring soundscapes from the most epic Post-Rock artists.",
-  "num_followers": 130486,
+  "num_followers": 130510,
   "original_name": "Ambient Post-Rock",
   "owner": {
     "name": "Spotify",
@@ -339,22 +339,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Signals",
-        "url": "https://open.spotify.com/album/2bpCpF6l5TSdiK6tvlDTp8"
-      },
-      "artists": [
-        {
-          "name": "The Echelon Effect",
-          "url": "https://open.spotify.com/artist/20lGLFmdtadbUYmqzFRcA2"
-        }
-      ],
-      "duration_ms": 160465,
-      "name": "Goodbye Sierra",
-      "url": "https://open.spotify.com/track/6wpJHhMHSvyiPlnSpdNPSA"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Leaving Home",
         "url": "https://open.spotify.com/album/7iP6jNk2gT0aqwdvc5D3IB"
       },
@@ -367,6 +351,22 @@
       "duration_ms": 332704,
       "name": "Leaving Home",
       "url": "https://open.spotify.com/track/3kDyaL2JNysNRmJoQDHlHG"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Signals",
+        "url": "https://open.spotify.com/album/2bpCpF6l5TSdiK6tvlDTp8"
+      },
+      "artists": [
+        {
+          "name": "The Echelon Effect",
+          "url": "https://open.spotify.com/artist/20lGLFmdtadbUYmqzFRcA2"
+        }
+      ],
+      "duration_ms": 160465,
+      "name": "Goodbye Sierra",
+      "url": "https://open.spotify.com/track/6wpJHhMHSvyiPlnSpdNPSA"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -523,6 +523,22 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
+        "name": "Reanimation",
+        "url": "https://open.spotify.com/album/6L0fhAi5G9zXbmFelO96Zy"
+      },
+      "artists": [
+        {
+          "name": "Lights & Motion",
+          "url": "https://open.spotify.com/artist/3ff1CmU6qfTqRAmdrq8EEG"
+        }
+      ],
+      "duration_ms": 132472,
+      "name": "Requiem",
+      "url": "https://open.spotify.com/track/6M8tLLip6IdSyr8unJMFxP"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
         "name": "Parting the grass, I come upon you",
         "url": "https://open.spotify.com/album/7DdmCBlD3OiqaSNrEwta7T"
       },
@@ -539,18 +555,18 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Reanimation",
-        "url": "https://open.spotify.com/album/6L0fhAi5G9zXbmFelO96Zy"
+        "name": "Old Joy",
+        "url": "https://open.spotify.com/album/2CAW8tKG9OAJVqr0Ol48F1"
       },
       "artists": [
         {
-          "name": "Lights & Motion",
-          "url": "https://open.spotify.com/artist/3ff1CmU6qfTqRAmdrq8EEG"
+          "name": "Yo La Tengo",
+          "url": "https://open.spotify.com/artist/5hAhrnb0Ch4ODwWu4tsbpi"
         }
       ],
-      "duration_ms": 132472,
-      "name": "Requiem",
-      "url": "https://open.spotify.com/track/6M8tLLip6IdSyr8unJMFxP"
+      "duration_ms": 101337,
+      "name": "Path to Springs",
+      "url": "https://open.spotify.com/track/0vkhr3CIesnwAsZcNDG60b"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -575,22 +591,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Old Joy",
-        "url": "https://open.spotify.com/album/2CAW8tKG9OAJVqr0Ol48F1"
-      },
-      "artists": [
-        {
-          "name": "Yo La Tengo",
-          "url": "https://open.spotify.com/artist/5hAhrnb0Ch4ODwWu4tsbpi"
-        }
-      ],
-      "duration_ms": 101337,
-      "name": "Path to Springs",
-      "url": "https://open.spotify.com/track/0vkhr3CIesnwAsZcNDG60b"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Homebound",
         "url": "https://open.spotify.com/album/5DPNryeFPiGOjZBUGJvIiI"
       },
@@ -603,22 +603,6 @@
       "duration_ms": 152120,
       "name": "Homebound",
       "url": "https://open.spotify.com/track/3OcipTW9lV7WLaHXIdA93h"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
-        "name": "Sacrifice & Isolation",
-        "url": "https://open.spotify.com/album/42WlUy8Gv94fgPhtlnSPka"
-      },
-      "artists": [
-        {
-          "name": "Collapse Under The Empire",
-          "url": "https://open.spotify.com/artist/34OB6veglJfOx8CzSsu0XY"
-        }
-      ],
-      "duration_ms": 311555,
-      "name": "What the Heart Craves For",
-      "url": "https://open.spotify.com/track/0HRANjLImYOvlfNF9wG2cy"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -643,6 +627,22 @@
       "duration_ms": 260346,
       "name": "Total Perspective Vortex",
       "url": "https://open.spotify.com/track/32OKcAVCcfhDgojrd7ZMSI"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Sacrifice & Isolation",
+        "url": "https://open.spotify.com/album/42WlUy8Gv94fgPhtlnSPka"
+      },
+      "artists": [
+        {
+          "name": "Collapse Under The Empire",
+          "url": "https://open.spotify.com/artist/34OB6veglJfOx8CzSsu0XY"
+        }
+      ],
+      "duration_ms": 311555,
+      "name": "What the Heart Craves For",
+      "url": "https://open.spotify.com/track/0HRANjLImYOvlfNF9wG2cy"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -783,22 +783,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "The Last Mile",
-        "url": "https://open.spotify.com/album/0GhDClgSYa2wGGhDb2bkSF"
-      },
-      "artists": [
-        {
-          "name": "Tommi Arimo Ahonen",
-          "url": "https://open.spotify.com/artist/17I17BG9BVVwPsDILH5rkL"
-        }
-      ],
-      "duration_ms": 150129,
-      "name": "The Last Mile",
-      "url": "https://open.spotify.com/track/2yelkinCXd64Uoy70jnwQT"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Looking at the World Through a Window",
         "url": "https://open.spotify.com/album/5uSadjfUdEaWhB1zs4m3TQ"
       },
@@ -811,6 +795,22 @@
       "duration_ms": 385000,
       "name": "Looking at the World Through a Window",
       "url": "https://open.spotify.com/track/1bsSaYmy0vOUH8tux2hAYV"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "The Last Mile",
+        "url": "https://open.spotify.com/album/0GhDClgSYa2wGGhDb2bkSF"
+      },
+      "artists": [
+        {
+          "name": "Tommi Arimo Ahonen",
+          "url": "https://open.spotify.com/artist/17I17BG9BVVwPsDILH5rkL"
+        }
+      ],
+      "duration_ms": 150129,
+      "name": "The Last Mile",
+      "url": "https://open.spotify.com/track/2yelkinCXd64Uoy70jnwQT"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -847,22 +847,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "nothing is real, part XI",
-        "url": "https://open.spotify.com/album/09Z8BtKPBmpHhKoLzwCWvD"
-      },
-      "artists": [
-        {
-          "name": "my head is empty",
-          "url": "https://open.spotify.com/artist/7pxIYxdkx2675ZGKSAPBAy"
-        }
-      ],
-      "duration_ms": 187406,
-      "name": "i meet myself, again",
-      "url": "https://open.spotify.com/track/5OBR6IOU4nsn35cK6HThVr"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Things We Leave Behind",
         "url": "https://open.spotify.com/album/2zrQDqIJLQtqG0MS6YJkpl"
       },
@@ -875,6 +859,22 @@
       "duration_ms": 167909,
       "name": "Things We Leave Behind",
       "url": "https://open.spotify.com/track/2P0aYTKE36gztfQPXrXlOP"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "nothing is real, part XI",
+        "url": "https://open.spotify.com/album/09Z8BtKPBmpHhKoLzwCWvD"
+      },
+      "artists": [
+        {
+          "name": "my head is empty",
+          "url": "https://open.spotify.com/artist/7pxIYxdkx2675ZGKSAPBAy"
+        }
+      ],
+      "duration_ms": 187406,
+      "name": "i meet myself, again",
+      "url": "https://open.spotify.com/track/5OBR6IOU4nsn35cK6HThVr"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1183,22 +1183,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Dreamer",
-        "url": "https://open.spotify.com/album/1faB36WLHliVa6xqjzTtcu"
-      },
-      "artists": [
-        {
-          "name": "Pray for Sound",
-          "url": "https://open.spotify.com/artist/3pmb6EnakP15oTPwkUndJx"
-        }
-      ],
-      "duration_ms": 332293,
-      "name": "Sleeper",
-      "url": "https://open.spotify.com/track/6BaIyArPOHgL2tvLFJ2mws"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "kissing maggots",
         "url": "https://open.spotify.com/album/1Nc0BTwUDnr8OfzRTxkdYe"
       },
@@ -1211,6 +1195,22 @@
       "duration_ms": 230157,
       "name": "kissing maggots",
       "url": "https://open.spotify.com/track/7Lsj6QFCZsqoiutAoSxP8H"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Dreamer",
+        "url": "https://open.spotify.com/album/1faB36WLHliVa6xqjzTtcu"
+      },
+      "artists": [
+        {
+          "name": "Pray for Sound",
+          "url": "https://open.spotify.com/artist/3pmb6EnakP15oTPwkUndJx"
+        }
+      ],
+      "duration_ms": 332293,
+      "name": "Sleeper",
+      "url": "https://open.spotify.com/track/6BaIyArPOHgL2tvLFJ2mws"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1507,6 +1507,22 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
+        "name": "Songs to Disappear to",
+        "url": "https://open.spotify.com/album/3aLsCurarCN5BSpLQtz5uz"
+      },
+      "artists": [
+        {
+          "name": "McLarnan",
+          "url": "https://open.spotify.com/artist/0SQZ2Dcu8oLoNZs6Pwqrwt"
+        }
+      ],
+      "duration_ms": 257568,
+      "name": "Old Moon",
+      "url": "https://open.spotify.com/track/2nbmmiicbkivIF0olzk7JJ"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
         "name": "Pajama Avenue",
         "url": "https://open.spotify.com/album/3qAEUZXgpWwJSt9YxyAB7E"
       },
@@ -1519,22 +1535,6 @@
       "duration_ms": 232026,
       "name": "Back To Dangerous",
       "url": "https://open.spotify.com/track/60E5CKMclWgAFxcqKVz0rg"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
-        "name": "Barren",
-        "url": "https://open.spotify.com/album/1wLiK2y7Ahf0p4gzmY5oZN"
-      },
-      "artists": [
-        {
-          "name": "McLarnan",
-          "url": "https://open.spotify.com/artist/0SQZ2Dcu8oLoNZs6Pwqrwt"
-        }
-      ],
-      "duration_ms": 616188,
-      "name": "Barren",
-      "url": "https://open.spotify.com/track/7kzMC5fRkZQjjF5jeW02HE"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1555,6 +1555,22 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
+        "name": "The American Dollar",
+        "url": "https://open.spotify.com/album/3t9U8bBmsP58lh36ujoweF"
+      },
+      "artists": [
+        {
+          "name": "The American Dollar",
+          "url": "https://open.spotify.com/artist/5r4OqYJL7JrtZlffx7FJlb"
+        }
+      ],
+      "duration_ms": 199813,
+      "name": "Peterson",
+      "url": "https://open.spotify.com/track/7gfMja30N1mYv2P0RWRXyE"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
         "name": "Pearldiving",
         "url": "https://open.spotify.com/album/3qeHLQq8W62NOm4SH9Yya6"
       },
@@ -1567,6 +1583,22 @@
       "duration_ms": 152261,
       "name": "Les Amourettes",
       "url": "https://open.spotify.com/track/6eOmK8yn18IqGAHrNpXf9b"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Barren",
+        "url": "https://open.spotify.com/album/1wLiK2y7Ahf0p4gzmY5oZN"
+      },
+      "artists": [
+        {
+          "name": "McLarnan",
+          "url": "https://open.spotify.com/artist/0SQZ2Dcu8oLoNZs6Pwqrwt"
+        }
+      ],
+      "duration_ms": 616188,
+      "name": "Barren",
+      "url": "https://open.spotify.com/track/7kzMC5fRkZQjjF5jeW02HE"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1587,38 +1619,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "The American Dollar",
-        "url": "https://open.spotify.com/album/3t9U8bBmsP58lh36ujoweF"
-      },
-      "artists": [
-        {
-          "name": "The American Dollar",
-          "url": "https://open.spotify.com/artist/5r4OqYJL7JrtZlffx7FJlb"
-        }
-      ],
-      "duration_ms": 199813,
-      "name": "Peterson",
-      "url": "https://open.spotify.com/track/7gfMja30N1mYv2P0RWRXyE"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
-        "name": "Songs to Disappear to",
-        "url": "https://open.spotify.com/album/3aLsCurarCN5BSpLQtz5uz"
-      },
-      "artists": [
-        {
-          "name": "McLarnan",
-          "url": "https://open.spotify.com/artist/0SQZ2Dcu8oLoNZs6Pwqrwt"
-        }
-      ],
-      "duration_ms": 257568,
-      "name": "Old Moon",
-      "url": "https://open.spotify.com/track/2nbmmiicbkivIF0olzk7JJ"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Massive",
         "url": "https://open.spotify.com/album/1GgwPjS8K4SXSM1ysW86WB"
       },
@@ -1635,22 +1635,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Translucent",
-        "url": "https://open.spotify.com/album/1gp8VXsI71AekAP145JVeB"
-      },
-      "artists": [
-        {
-          "name": "The Choir",
-          "url": "https://open.spotify.com/artist/34ZMg5ojlqNAPlWyeYxqcu"
-        }
-      ],
-      "duration_ms": 366000,
-      "name": "Watching Feathers Float",
-      "url": "https://open.spotify.com/track/5pod4sYGbicg7UDiH6wO1g"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Hy-Brasil",
         "url": "https://open.spotify.com/album/4t9ezLYdrfdwL042DhSPVI"
       },
@@ -1663,6 +1647,22 @@
       "duration_ms": 235213,
       "name": "Abell 1835",
       "url": "https://open.spotify.com/track/7r2tHb7QeJVe04dV93tw26"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Translucent",
+        "url": "https://open.spotify.com/album/1gp8VXsI71AekAP145JVeB"
+      },
+      "artists": [
+        {
+          "name": "The Choir",
+          "url": "https://open.spotify.com/artist/34ZMg5ojlqNAPlWyeYxqcu"
+        }
+      ],
+      "duration_ms": 366000,
+      "name": "Watching Feathers Float",
+      "url": "https://open.spotify.com/track/5pod4sYGbicg7UDiH6wO1g"
     },
     {
       "added_at": "2026-12-10 22:38:22",

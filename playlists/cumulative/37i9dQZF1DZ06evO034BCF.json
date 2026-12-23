@@ -973,6 +973,32 @@
     },
     {
       "album": {
+        "name": "Mahler: Symphony No. 3",
+        "url": "https://open.spotify.com/album/3XOFx2A5iGm3L99jxWPexS"
+      },
+      "artists": [
+        {
+          "name": "Gustav Mahler",
+          "url": "https://open.spotify.com/artist/2ANtgfhQkKpsW6EYSDqldz"
+        },
+        {
+          "name": "Berliner Philharmoniker",
+          "url": "https://open.spotify.com/artist/6uRJnvQ3f8whVnmeoecv5Z"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 2014771,
+      "name": "Symphony No. 3 in D Minor, Erste Abteilung: I. Kr\u00e4ftig. Entschieden",
+      "url": "https://open.spotify.com/track/5CZVhuJJKFlmM9PjrAmLS9"
+    },
+    {
+      "album": {
         "name": "Dvo\u0159\u00e1k: Symphonies Nos. 7-9",
         "url": "https://open.spotify.com/album/6b7rzLJNjDot2WLtTyFQwt"
       },

@@ -2,9 +2,9 @@
 
 ### [hyp3r.wav](https://open.spotify.com/playlist/37i9dQZF1DX6OgmB2fwLGd)
 
-> laoshi\_\[remix\]\_hyper\_sleaze.electro\_glitch \_\[FINAL\]\_\[REAL\]\_\_coverartist.helenagao
+> FCvsKP\[SURPRISE\]\_hyper\_sleaze.electro\_glitch \_\[FINAL\]\_\[REAL\]\_\_coverartist.frostchildren\_kimpetras
 
-1,547 songs - 2 day 17 hr 11 min
+1,548 songs - 2 day 17 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -490,6 +490,7 @@
 | [Fisherrr](https://open.spotify.com/track/6ZRQuk5CXdHlLHAnE28GKD) | [Cash Cobain](https://open.spotify.com/artist/2R0CFyeMDiRbfkhkIMbyl1), [Bay Swag](https://open.spotify.com/artist/0ShmUyGC785pMDaRdP5Sap) | [Fisherrr](https://open.spotify.com/album/4stkWK5jMzF3Xhc2nWWeiI) | 3:56 | 2024-03-08 | 2025-03-14 |
 | [flash](https://open.spotify.com/track/46bUjfJt7SVePcWtBVKa7W) | [2hollis](https://open.spotify.com/artist/72NhFAGG5Pt91VbheJeEPG) | [star](https://open.spotify.com/album/1HjSoAhxhq4RtappX15Xt7) | 2:44 | 2025-04-18 | 2026-05-02 |
 | [Flash in the Pan](https://open.spotify.com/track/17fMbhXpvW2oexes5BXStq) | [Jane Remover](https://open.spotify.com/artist/2rLGlNI6htigNxx172qxLu) | [♡](https://open.spotify.com/album/2XeflvA0dNvjpX0vxukgiv) | 3:43 | 2026-01-30 | 2026-08-01 |
+| [Flaurrr](https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt) | [Frost Children](https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag), [Kim Petras](https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J) | [FC vs\. KP](https://open.spotify.com/album/6m5vPLwBuO1rk50E9f8DuG) | 2:44 | 2026-12-22 |  |
 | [Flawlëss \(feat\. Lil Uzi Vert\)](https://open.spotify.com/track/1a019wP7IdYLexwbmfZPm3) | [Yeat](https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx), [Lil Uzi Vert](https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz) | [Lyfë](https://open.spotify.com/album/6Xo2PDEoQKzCndIbks2kvu) | 2:56 | 2022-09-09 | 2023-02-10 |
 | [Flex](https://open.spotify.com/track/5cD0SQXZshc0DLmfVFaT8v) | [Piff Marti](https://open.spotify.com/artist/4yJPiziKjwvjKUnsnsOixM) | [Flex](https://open.spotify.com/album/7kyn9TqffJenfvItf0KqUY) | 2:27 | 2022-05-09 | 2022-10-15 |
 | [Flights](https://open.spotify.com/track/4ZbK9nc9EOYDCPtGhOCYQc) | [BandoPop](https://open.spotify.com/artist/3OMeFBBc6FX5Q55CxKVFjW), [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [Flights](https://open.spotify.com/album/1Fa22nkjCibBCB6PDNzojd) | 3:26 | 2022-01-28 | 2022-02-23 |

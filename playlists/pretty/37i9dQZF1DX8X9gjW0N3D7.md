@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8X9gjW0N3D7.md) - [plain]
 
 > De la musique québécoise pour tous les goûts\.  Photo: dee holt
 
-[Spotify](https://open.spotify.com/user/spotify) - 70,818 likes - 75 songs - 4 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 70,815 likes - 75 songs - 4 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -64,13 +64,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8X9gjW0N3D7.md) - [plain]
 | 54 | [Carolane](https://open.spotify.com/track/6CuhMhEsK1Z4ZwfyROjtpk) | [2Frères](https://open.spotify.com/artist/7hHwwhjG9V3HkHZoPsJB5Q), [Amay Laoni](https://open.spotify.com/artist/2d4upAuUXXLneWMHHloXSp) | [Origine](https://open.spotify.com/album/535GSp5DHaSo7EWWoj05j2) | 2:32 |
 | 55 | [Magané](https://open.spotify.com/track/4I5xQzIE8Bm2OJ9MOST2Gr) | [Orange Lessard](https://open.spotify.com/artist/4Y7Z6989C1MbKYFpCVtvC6) | [Magané](https://open.spotify.com/album/5PBlB7kpvAKPcyXPJ7uQvH) | 2:03 |
 | 56 | [Black Cloud](https://open.spotify.com/track/7jta9IhHuBzggV5khD9o4v) | [Matt Holubowski](https://open.spotify.com/artist/384YLF1kNQk9Ccl8pn7BSO) | [Black Cloud](https://open.spotify.com/album/2D0ndfrBJoVA45FnDQC7cS) | 4:29 |
-| 57 | [Le mauvais temps](https://open.spotify.com/track/2kTHBL6bH995EHEjBFuh3a) | [Marianne Beaulieu](https://open.spotify.com/artist/7dqQORpq3dlRfhgMIO58uV) | [Le mauvais temps](https://open.spotify.com/album/5UHSXhOFwu9rDBuQ1VbkuD) | 3:43 |
-| 58 | [OLI](https://open.spotify.com/track/4tnXRWJqHTAvaS8kJSNs24) | [GreenWoodz](https://open.spotify.com/artist/4unjY2cWa4org4JmrS0GES) | [Malgré la tempête \(Deluxe\)](https://open.spotify.com/album/2LKIx3NVFNyalSbbvp4VAi) | 3:19 |
+| 57 | [OLI](https://open.spotify.com/track/4tnXRWJqHTAvaS8kJSNs24) | [GreenWoodz](https://open.spotify.com/artist/4unjY2cWa4org4JmrS0GES) | [Malgré la tempête \(Deluxe\)](https://open.spotify.com/album/2LKIx3NVFNyalSbbvp4VAi) | 3:19 |
+| 58 | [Le mauvais temps](https://open.spotify.com/track/2kTHBL6bH995EHEjBFuh3a) | [Marianne Beaulieu](https://open.spotify.com/artist/7dqQORpq3dlRfhgMIO58uV) | [Le mauvais temps](https://open.spotify.com/album/5UHSXhOFwu9rDBuQ1VbkuD) | 3:43 |
 | 59 | [Oiseaux de Paradis](https://open.spotify.com/track/4vQjdtvs6U5j7qtm3be4ii) | [Lewis Dice](https://open.spotify.com/artist/1iaZQt5adyiD1DrDwYjCea) | [Oiseaux de Paradis](https://open.spotify.com/album/0AXDQPjo1lF6EqO2maXujt) | 2:04 |
 | 60 | [Toujours la roue](https://open.spotify.com/track/0u6PUG1Kj52GhSI1mcdJd1) | [Valois Fauteux](https://open.spotify.com/artist/3isJMJbCH8xMzvqF5QGQU7) | [Volume 1 : Origine](https://open.spotify.com/album/0Ca5FfdvP0jxsvbcOcYe2v) | 3:39 |
 | 61 | [Thérapie familiale](https://open.spotify.com/track/5HEhWmYNC8gojywaZSc8S9) | [Philippe Tremblay](https://open.spotify.com/artist/1nqrEgQ7FWkBe0WqdJxrZ0) | [Thérapie familiale](https://open.spotify.com/album/6Zyk9bFpLUpN1jStniPbyx) | 2:51 |
-| 62 | [Your Name](https://open.spotify.com/track/4loIbVnRg7dZ7bOFEMrHk1) | [Marianne Beaulieu](https://open.spotify.com/artist/7dqQORpq3dlRfhgMIO58uV) | [Your Name](https://open.spotify.com/album/7c2k7DMQJAIYHjswxdkgsH) | 3:12 |
-| 63 | [No One's Around](https://open.spotify.com/track/4dSRwB0X45UDREfoJyOJao) | [GreenWoodz](https://open.spotify.com/artist/4unjY2cWa4org4JmrS0GES) | [Malgré la tempête \(Deluxe\)](https://open.spotify.com/album/2Ohuhw6AZsxLD0PFiR2zfP) | 2:53 |
+| 62 | [No One's Around](https://open.spotify.com/track/4dSRwB0X45UDREfoJyOJao) | [GreenWoodz](https://open.spotify.com/artist/4unjY2cWa4org4JmrS0GES) | [Malgré la tempête \(Deluxe\)](https://open.spotify.com/album/2Ohuhw6AZsxLD0PFiR2zfP) | 2:53 |
+| 63 | [Your Name](https://open.spotify.com/track/4loIbVnRg7dZ7bOFEMrHk1) | [Marianne Beaulieu](https://open.spotify.com/artist/7dqQORpq3dlRfhgMIO58uV) | [Your Name](https://open.spotify.com/album/7c2k7DMQJAIYHjswxdkgsH) | 3:12 |
 | 64 | [Ça veut toute aouère](https://open.spotify.com/track/6b7hOe2dM38hy46WDGFVaw) | [Salebarbes](https://open.spotify.com/artist/2k67IAknAbf9ShxGNRU2wB) | [Ça veut rien saouère](https://open.spotify.com/album/3rbzg7lJGKjfszf8hbu5IL) | 2:39 |
 | 65 | [pauvre pomme](https://open.spotify.com/track/4W5Ny48E1oUxnYDRqurBPX) | [Etienne Dufresne](https://open.spotify.com/artist/1wVdxcnaMBJy3MII8nZalv) | [pauvre pomme](https://open.spotify.com/album/3ZTHNhGuk2adX1dIEQVxNv) | 3:57 |
 | 66 | [Ribbons \- Wolastoqey Version](https://open.spotify.com/track/60MYNfVgdePiteLrPgTq3P) | [Jeremy Dutcher](https://open.spotify.com/artist/0QisUuu0cbcoOod1lBVf0f) | [Ribbons \(Wolastoqey Version\)](https://open.spotify.com/album/4UHaB0vDIX9HHDZ2Q4B8cz) | 2:47 |

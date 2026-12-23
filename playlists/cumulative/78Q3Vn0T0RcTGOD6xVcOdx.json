@@ -1980,7 +1980,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 144953,
       "name": "DANGATA",
       "url": "https://open.spotify.com/track/4WQB95AKx7xcjCkB0BPV1j"
@@ -2312,7 +2312,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 183747,
       "name": "Do U?",
       "url": "https://open.spotify.com/track/6fmbiafun3V0Wrm8vbecUg"
@@ -3833,6 +3833,24 @@
     },
     {
       "album": {
+        "name": "Hold Me",
+        "url": "https://open.spotify.com/album/6byZ1Pp0rYlwTkauMqtkUM"
+      },
+      "artists": [
+        {
+          "name": "Hence.Ratchet",
+          "url": "https://open.spotify.com/artist/1RQphzOj5tPrYryBf5aiLN"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169639,
+      "name": "Hold Me",
+      "url": "https://open.spotify.com/track/1tP7S4eBs0OuEwVXGbFSrq"
+    },
+    {
+      "album": {
         "name": "Hold You",
         "url": "https://open.spotify.com/album/2EOJQyJful4ZJcrrrffKTN"
       },
@@ -4867,6 +4885,24 @@
     },
     {
       "album": {
+        "name": "Lit Up",
+        "url": "https://open.spotify.com/album/5Q37N2TUAXriFm9a9DYKdJ"
+      },
+      "artists": [
+        {
+          "name": "olivernorthAmerica",
+          "url": "https://open.spotify.com/artist/1mRWVbh6glTDUIlAmu8SZW"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138552,
+      "name": "Lit Up",
+      "url": "https://open.spotify.com/track/482Sdwiat84fs9fDidQPVG"
+    },
+    {
+      "album": {
         "name": "Lo Imposible",
         "url": "https://open.spotify.com/album/5CkYQlHQBcvuoKLH6RDICU"
       },
@@ -4914,7 +4950,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 146811,
       "name": "Logoligi (Sped up Version) - TikTok edit",
       "url": "https://open.spotify.com/track/3wWSLLXSHk2u2HxnNYUMvi"
@@ -5794,7 +5830,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 250619,
       "name": "Mimi Na Yesu",
       "url": "https://open.spotify.com/track/0Ww7EKEPRlin8x1bP6ABmA"
@@ -7623,6 +7659,24 @@
     },
     {
       "album": {
+        "name": "Same Hearts",
+        "url": "https://open.spotify.com/album/1whUcpoju07W7mem5aHqBQ"
+      },
+      "artists": [
+        {
+          "name": "GIUCA",
+          "url": "https://open.spotify.com/artist/2b96cZLLX1g9UKa9ivOUOh"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149334,
+      "name": "Same Hearts",
+      "url": "https://open.spotify.com/track/0F6DnOxKI46a889kEDbzpG"
+    },
+    {
+      "album": {
         "name": "Brindemos",
         "url": "https://open.spotify.com/album/1zGtMUE5QcI38k7MR5gJvi"
       },
@@ -8420,6 +8474,24 @@
       "duration_ms": 252639,
       "name": "Sync Matters",
       "url": "https://open.spotify.com/track/0Ntz8iMXhvpeNVXyACEIvA"
+    },
+    {
+      "album": {
+        "name": "SYNONYMZ",
+        "url": "https://open.spotify.com/album/0EuB0hs1i2bwD4D13gZiMT"
+      },
+      "artists": [
+        {
+          "name": "Lab",
+          "url": "https://open.spotify.com/artist/4tqwYzTGnf5gnnFKS8Evqh"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224833,
+      "name": "SYNONYMZ",
+      "url": "https://open.spotify.com/track/6NNfL0Zh41JbaEH9lfAzsO"
     },
     {
       "album": {

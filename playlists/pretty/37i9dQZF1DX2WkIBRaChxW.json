@@ -1,6 +1,6 @@
 {
   "description": "What's happening in r&b, right now \u2013 featuring USHER.",
-  "num_followers": 359144,
+  "num_followers": 359103,
   "original_name": "R&B Right Now",
   "owner": {
     "name": "Spotify",
@@ -27,7 +27,7 @@
     {
       "added_at": "2026-12-18 04:47:06",
       "album": {
-        "name": "EZ(MNY)",
+        "name": "EZMNY",
         "url": "https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0"
       },
       "artists": [
@@ -40,16 +40,16 @@
           "url": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
         },
         {
-          "name": "Joyce Wrice",
-          "url": "https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum"
-        },
-        {
           "name": "Keith Turner",
           "url": "https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh"
+        },
+        {
+          "name": "Joyce Wrice",
+          "url": "https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum"
         }
       ],
       "duration_ms": 151384,
-      "name": "EZ(MNY)",
+      "name": "EZMNY",
       "url": "https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L"
     },
     {

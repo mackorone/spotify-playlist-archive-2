@@ -4,7 +4,7 @@
 
 > Explore the current wave of VOCALOID culture\. Cover: Sheeno Mirin
 
-768 songs - 1 day 18 hr 32 min
+769 songs - 1 day 18 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -330,7 +330,7 @@
 | [アングレイデイズ](https://open.spotify.com/track/0D6nkihMwftoet1pTtxfV4) | [ツミキ](https://open.spotify.com/artist/7ctyyNnO9O2dDD8bHjkCAh) | [SAKKAC CRAFT](https://open.spotify.com/album/55Rv0QRBYFu3X1rlrxwExc) | 3:00 | 2022-06-14 | 2022-07-23 |
 | [アンタに言ってんの！](https://open.spotify.com/track/3KaZDoUNLRzLgVIfJKTxrH) | [ぴーなた](https://open.spotify.com/artist/3zPzQnEfIunvuYDX0iUJju), [重音テト](https://open.spotify.com/artist/7Al85ZdCo2ZoQiBghDSj7o) | [アンタに言ってんの！](https://open.spotify.com/album/2I38UN7Ws4f19n1pu0jHDN) | 2:13 | 2026-04-09 |  |
 | [アンチクロロベンゼン](https://open.spotify.com/track/10qTVl1hQbEtaG7C5Q2ZPg) | [Owata\-P](https://open.spotify.com/artist/3v36jh0tWiWqZwdBDUAgQP) | [ボーナス\\\(^o^\)/](https://open.spotify.com/album/2JvA2EhijU6V23sWTcgJjb) | 3:18 | 2022-06-09 | 2022-06-15 |
-| [アンチサイノウ](https://open.spotify.com/track/3KvJPexXqenDgcP6RKRPip) | [syudou](https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa) | [アンチサイノウ](https://open.spotify.com/album/2FSOUzN3hM7QtcjlbYKErN) | 3:18 | 2026-09-01 |  |
+| [アンチサイノウ](https://open.spotify.com/track/3KvJPexXqenDgcP6RKRPip) | [syudou](https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa) | [アンチサイノウ](https://open.spotify.com/album/2FSOUzN3hM7QtcjlbYKErN) | 3:18 | 2026-09-01 | 2026-12-23 |
 | [アンチジョーカー](https://open.spotify.com/track/74s77M1EYsZDjDiCGg5A8K) | [マイキP](https://open.spotify.com/artist/524nuNftJJIuQvPhkRl5Mp) | [アンチジョーカー](https://open.spotify.com/album/5GhivkEsjcmUmHIjxmYP88) | 4:00 | 2022-06-21 | 2022-07-23 |
 | [アンノウンフィルタ](https://open.spotify.com/track/74xLYeg88SbmN1XbhmNZBt) | [Nqsi](https://open.spotify.com/artist/2FZi0Xj9ERRmQAFRWlLGcS) | [アンノウンフィルタ](https://open.spotify.com/album/44xEQqloDnzaScjS6Bo6KM) | 2:12 | 2022-06-09 | 2022-07-23 |
 | [アンプランド・アポトーシス](https://open.spotify.com/track/2TwVplURaIUB1WoPeVjaLs) | [柊マグネタイト](https://open.spotify.com/artist/4kmKTxjchPXGEcnpiW8iTx) | [アンプランド・アポトーシス](https://open.spotify.com/album/1GhG2xOYhaBJkLdmpeK39Q) | 3:00 | 2022-06-30 | 2022-07-27 |
@@ -646,6 +646,7 @@
 | [好きって言って](https://open.spotify.com/track/3vCLTwRBF4kSgmO6T6OS2I) | [ちいたな](https://open.spotify.com/artist/2Ge3g79AyrNekwSaHTu2GF) | [アリアノート](https://open.spotify.com/album/3cRxEHd2WLiBOQqpAR0jlH) | 3:12 | 2022-06-21 | 2022-07-22 |
 | [好きな惣菜発表ドラゴン](https://open.spotify.com/track/0omT2Jx1rlw655mHfFBUDp) | [ンバヂ](https://open.spotify.com/artist/6r6gDI7wszeZamf00M6KMI) | [好きな惣菜発表ドラゴン](https://open.spotify.com/album/5WBYEMPIXd02oATjQDD9CU) | 2:02 | 2024-04-18 | 2025-02-28 |
 | [宇宙散歩](https://open.spotify.com/track/3I3A9V9uWlop9PYPM8LrlB) | [DECO\*27](https://open.spotify.com/artist/7kZTWx6cRLc0TSRPq1XBMP) | [宇宙散歩](https://open.spotify.com/album/4Ee6f3Ezn7Kgxpo0MJnWHi) | 2:36 | 2023-07-20 | 2023-08-25 |
+| [封印桃源郷](https://open.spotify.com/track/33igMhDwmIn5vIs8XFcXZg) | [柊マグネタイト](https://open.spotify.com/artist/4kmKTxjchPXGEcnpiW8iTx) | [旧世界レガシー](https://open.spotify.com/album/5a9tyAHyPxTpN7kbwcntnf) | 3:04 | 2026-12-22 |  |
 | [少女A](https://open.spotify.com/track/2Vqbs0uzYFRVcgsbFzlJ7T) | [Siinamota](https://open.spotify.com/artist/4qfQTMwNNuBKJ4rF9Lo4bD) | [生きる](https://open.spotify.com/album/3lGl6NSRdGA3awMzOhzkBk) | 3:41 | 2024-04-18 |  |
 | [少女レイ](https://open.spotify.com/track/6bxGVlcX900tLZiZl5mFOR) | [Mikito P](https://open.spotify.com/artist/0iu8aSfeRUY5aUTLpEDo52) | [DAISAN WAVE](https://open.spotify.com/album/1s65jj1INBw5EMo5pimB6i) | 4:54 | 2022-06-09 | 2024-04-19 |
 | [少女レイ \- Cover](https://open.spotify.com/track/6qFAkhsdKl31csYSxplpg2) | [nana](https://open.spotify.com/artist/7uzEQGrUAupBJK2j3uQsoC) | [nana J\-Pop Cover](https://open.spotify.com/album/4D94dXEgWxINWgU8LreExx) | 4:37 | 2022-06-09 | 2022-06-15 |

@@ -1,6 +1,6 @@
 {
   "description": "Nowe przeboje i ponadczasowe klasyki o  mi\u0142o\u015bci. Tylko po polsku.",
-  "num_followers": 77012,
+  "num_followers": 77015,
   "original_name": "Polskie hity o mi\u0142o\u015bci",
   "owner": {
     "name": "Spotify",
@@ -555,22 +555,6 @@
     {
       "added_at": "2025-10-16 09:34:51",
       "album": {
-        "name": "Zakryj (Deluxe)",
-        "url": "https://open.spotify.com/album/24dltoKXLEyuYs2XyzWA6T"
-      },
-      "artists": [
-        {
-          "name": "Sarsa",
-          "url": "https://open.spotify.com/artist/0lKCO7SCRiTCS4ZEU6l1zx"
-        }
-      ],
-      "duration_ms": 215266,
-      "name": "T\u0119skno Mi",
-      "url": "https://open.spotify.com/track/4GQ393HmZYv14Ol4N1keYf"
-    },
-    {
-      "added_at": "2025-10-16 09:34:51",
-      "album": {
         "name": "Milosc",
         "url": "https://open.spotify.com/album/6JMq8W8uo45Mpt3uMAoWcB"
       },
@@ -583,6 +567,22 @@
       "duration_ms": 195040,
       "name": "Peron",
       "url": "https://open.spotify.com/track/77eqkdC6DXRUIT09syzW5d"
+    },
+    {
+      "added_at": "2025-10-16 09:34:51",
+      "album": {
+        "name": "Zakryj (Deluxe)",
+        "url": "https://open.spotify.com/album/24dltoKXLEyuYs2XyzWA6T"
+      },
+      "artists": [
+        {
+          "name": "Sarsa",
+          "url": "https://open.spotify.com/artist/0lKCO7SCRiTCS4ZEU6l1zx"
+        }
+      ],
+      "duration_ms": 215266,
+      "name": "T\u0119skno Mi",
+      "url": "https://open.spotify.com/track/4GQ393HmZYv14Ol4N1keYf"
     },
     {
       "added_at": "2025-10-16 09:34:51",
@@ -823,22 +823,6 @@
     {
       "added_at": "2025-10-16 09:34:51",
       "album": {
-        "name": "Poganie! Kochaj i Obra\u017caj",
-        "url": "https://open.spotify.com/album/1atDsr4BvHEJE5C2YE2I8L"
-      },
-      "artists": [
-        {
-          "name": "R\u00f3\u017ce Europy",
-          "url": "https://open.spotify.com/artist/41sRkYTgCw2nfpLrdvii3l"
-        }
-      ],
-      "duration_ms": 369200,
-      "name": "Jedwab",
-      "url": "https://open.spotify.com/track/5RDEUTUghR62DSvrjWvLNn"
-    },
-    {
-      "added_at": "2025-10-16 09:34:51",
-      "album": {
         "name": "Szok 'N' Show",
         "url": "https://open.spotify.com/album/13Lel55hdHNJejfro8RJKH"
       },
@@ -851,6 +835,22 @@
       "duration_ms": 304666,
       "name": "Ostatni",
       "url": "https://open.spotify.com/track/4EbrkWbN93ZMN6bCiol0YX"
+    },
+    {
+      "added_at": "2025-10-16 09:34:51",
+      "album": {
+        "name": "Poganie! Kochaj i Obra\u017caj",
+        "url": "https://open.spotify.com/album/1atDsr4BvHEJE5C2YE2I8L"
+      },
+      "artists": [
+        {
+          "name": "R\u00f3\u017ce Europy",
+          "url": "https://open.spotify.com/artist/41sRkYTgCw2nfpLrdvii3l"
+        }
+      ],
+      "duration_ms": 369200,
+      "name": "Jedwab",
+      "url": "https://open.spotify.com/track/5RDEUTUghR62DSvrjWvLNn"
     },
     {
       "added_at": "2025-10-16 09:34:51",
@@ -907,6 +907,22 @@
     {
       "added_at": "2025-10-16 09:34:51",
       "album": {
+        "name": "Ksiega Urodzaju",
+        "url": "https://open.spotify.com/album/5OWhE19fiFeQLFY9mD0UQr"
+      },
+      "artists": [
+        {
+          "name": "Marcin Rozynek",
+          "url": "https://open.spotify.com/artist/0K0Sa7amVwCmQKz7ZHRRim"
+        }
+      ],
+      "duration_ms": 239600,
+      "name": "Silacz",
+      "url": "https://open.spotify.com/track/2anIL8mQb31ZlxLMEjwhG9"
+    },
+    {
+      "added_at": "2025-10-16 09:34:51",
+      "album": {
         "name": "Nie k\u0142am \u017ce mnie kochasz",
         "url": "https://open.spotify.com/album/4E8A1oe3EKWx8AFeFJ0Fz0"
       },
@@ -923,22 +939,6 @@
       "duration_ms": 186026,
       "name": "Nie k\u0142am \u017ce mnie kochasz",
       "url": "https://open.spotify.com/track/0Xj3MeniDBK33I1YZcqlqP"
-    },
-    {
-      "added_at": "2025-10-16 09:34:51",
-      "album": {
-        "name": "Ksiega Urodzaju",
-        "url": "https://open.spotify.com/album/5OWhE19fiFeQLFY9mD0UQr"
-      },
-      "artists": [
-        {
-          "name": "Marcin Rozynek",
-          "url": "https://open.spotify.com/artist/0K0Sa7amVwCmQKz7ZHRRim"
-        }
-      ],
-      "duration_ms": 239600,
-      "name": "Silacz",
-      "url": "https://open.spotify.com/track/2anIL8mQb31ZlxLMEjwhG9"
     },
     {
       "added_at": "2025-10-16 09:34:51",
@@ -1079,22 +1079,6 @@
     {
       "added_at": "2025-10-16 09:34:51",
       "album": {
-        "name": "Moje piosenki edycja zwykla",
-        "url": "https://open.spotify.com/album/4Wcm5yNUmX3UTH28KsZUtj"
-      },
-      "artists": [
-        {
-          "name": "Brodka",
-          "url": "https://open.spotify.com/artist/4D22jVMhvZgzvt8Hh9AcKY"
-        }
-      ],
-      "duration_ms": 203480,
-      "name": "Znam cie na pamiec",
-      "url": "https://open.spotify.com/track/4Wa9xLwIOdletdE8tBZKp5"
-    },
-    {
-      "added_at": "2025-10-16 09:34:51",
-      "album": {
         "name": "Kayah & Bregovic",
         "url": "https://open.spotify.com/album/20ewUNNrxkKjMgNd2Ax7lX"
       },
@@ -1111,6 +1095,22 @@
       "duration_ms": 271760,
       "name": "\u015apij Kochanie \u015apij",
       "url": "https://open.spotify.com/track/77ppwEoKPhNZx8h3Nskr7H"
+    },
+    {
+      "added_at": "2025-10-16 09:34:51",
+      "album": {
+        "name": "Moje piosenki edycja zwykla",
+        "url": "https://open.spotify.com/album/4Wcm5yNUmX3UTH28KsZUtj"
+      },
+      "artists": [
+        {
+          "name": "Brodka",
+          "url": "https://open.spotify.com/artist/4D22jVMhvZgzvt8Hh9AcKY"
+        }
+      ],
+      "duration_ms": 203480,
+      "name": "Znam cie na pamiec",
+      "url": "https://open.spotify.com/track/4Wa9xLwIOdletdE8tBZKp5"
     },
     {
       "added_at": "2025-10-16 09:34:51",
@@ -1219,22 +1219,6 @@
     {
       "added_at": "2025-10-16 09:34:51",
       "album": {
-        "name": "Bumerang",
-        "url": "https://open.spotify.com/album/1dXikLZ5jGqZ3y3dfR0ugt"
-      },
-      "artists": [
-        {
-          "name": "Kortez",
-          "url": "https://open.spotify.com/artist/6o7xoNMeAUgi1SVl9rHYNk"
-        }
-      ],
-      "duration_ms": 246771,
-      "name": "Zosta\u0144",
-      "url": "https://open.spotify.com/track/4Pslf0rV8BsQVYmXjdei37"
-    },
-    {
-      "added_at": "2025-10-16 09:34:51",
-      "album": {
         "name": "Tylko Mnie Kochaj",
         "url": "https://open.spotify.com/album/2oHewePut3hKygGxcCNaLR"
       },
@@ -1251,18 +1235,18 @@
     {
       "added_at": "2025-10-16 09:34:51",
       "album": {
-        "name": "Zapomnij Mi",
-        "url": "https://open.spotify.com/album/3II6EqtqCnYV5IPW0axuOn"
+        "name": "Bumerang",
+        "url": "https://open.spotify.com/album/1dXikLZ5jGqZ3y3dfR0ugt"
       },
       "artists": [
         {
-          "name": "Sarsa",
-          "url": "https://open.spotify.com/artist/0lKCO7SCRiTCS4ZEU6l1zx"
+          "name": "Kortez",
+          "url": "https://open.spotify.com/artist/6o7xoNMeAUgi1SVl9rHYNk"
         }
       ],
-      "duration_ms": 217186,
-      "name": "Zapomnij Mi",
-      "url": "https://open.spotify.com/track/5Dk03tfXBF8zYlJOUSaKe9"
+      "duration_ms": 246771,
+      "name": "Zosta\u0144",
+      "url": "https://open.spotify.com/track/4Pslf0rV8BsQVYmXjdei37"
     },
     {
       "added_at": "2025-10-16 09:34:51",
@@ -1283,6 +1267,22 @@
     {
       "added_at": "2025-10-16 09:34:51",
       "album": {
+        "name": "Zapomnij Mi",
+        "url": "https://open.spotify.com/album/3II6EqtqCnYV5IPW0axuOn"
+      },
+      "artists": [
+        {
+          "name": "Sarsa",
+          "url": "https://open.spotify.com/artist/0lKCO7SCRiTCS4ZEU6l1zx"
+        }
+      ],
+      "duration_ms": 217186,
+      "name": "Zapomnij Mi",
+      "url": "https://open.spotify.com/track/5Dk03tfXBF8zYlJOUSaKe9"
+    },
+    {
+      "added_at": "2025-10-16 09:34:51",
+      "album": {
         "name": "NATinterpretacje",
         "url": "https://open.spotify.com/album/6PojSY8WZEY6Pbr9eQmrtV"
       },
@@ -1299,18 +1299,18 @@
     {
       "added_at": "2025-10-16 09:34:51",
       "album": {
-        "name": "M\u00f3j dom",
-        "url": "https://open.spotify.com/album/6j3XzrGQ3yatMc9hqAM5DJ"
+        "name": "Zmienic Zdarzen Bieg. Platynowa Edycja",
+        "url": "https://open.spotify.com/album/1CX5ONPS6IHRRCtotQTNHp"
       },
       "artists": [
         {
-          "name": "Kortez",
-          "url": "https://open.spotify.com/artist/6o7xoNMeAUgi1SVl9rHYNk"
+          "name": "Bracia",
+          "url": "https://open.spotify.com/artist/0XO1bdk6Zlb2XVNwAmSmyZ"
         }
       ],
-      "duration_ms": 251540,
-      "name": "Dobry moment",
-      "url": "https://open.spotify.com/track/7KXirs6fb0RDI8Q4DK6naY"
+      "duration_ms": 207666,
+      "name": "Nad Przepascia",
+      "url": "https://open.spotify.com/track/47gQdrNAx9rRkdAZNTOq83"
     }
   ],
   "unique_name": "Polskie hity o mi\u0142o\u015bci",

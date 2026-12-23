@@ -1,6 +1,6 @@
 {
   "description": "2026 Detty December anthems selected by Spotify editors. \nCover: TxC",
-  "num_followers": 38930,
+  "num_followers": 38948,
   "original_name": "Songs of Detty December 2026",
   "owner": {
     "name": "Spotify",
@@ -79,6 +79,22 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
+        "name": "Me Gan Gan",
+        "url": "https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0"
+      },
+      "artists": [
+        {
+          "name": "EF Moon",
+          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
+        }
+      ],
+      "duration_ms": 141762,
+      "name": "Me Gan Gan",
+      "url": "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ"
+    },
+    {
+      "added_at": "2026-12-14 00:01:30",
+      "album": {
         "name": "INFERNO",
         "url": "https://open.spotify.com/album/4oVtp47IW7IyevJL95hdf8"
       },
@@ -99,22 +115,6 @@
       "duration_ms": 151456,
       "name": "INFERNO",
       "url": "https://open.spotify.com/track/3FCIOA44iYIDsjDNeXthc1"
-    },
-    {
-      "added_at": "2026-12-14 00:01:30",
-      "album": {
-        "name": "Me Gan Gan",
-        "url": "https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0"
-      },
-      "artists": [
-        {
-          "name": "EF Moon",
-          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
-        }
-      ],
-      "duration_ms": 141762,
-      "name": "Me Gan Gan",
-      "url": "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ"
     },
     {
       "added_at": "2026-12-14 00:01:30",
@@ -511,18 +511,18 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
-        "name": "Abefe (Begged To Be Loved)",
-        "url": "https://open.spotify.com/album/27J1nzokWAXP8MF5alIPuZ"
+        "name": "Olayemi",
+        "url": "https://open.spotify.com/album/4wIqqlZlsh8cTmyMT2qycY"
       },
       "artists": [
         {
-          "name": "Abefe",
-          "url": "https://open.spotify.com/artist/3I2EdUYrhKmG2ghjrSPojl"
+          "name": "Fido",
+          "url": "https://open.spotify.com/artist/5HmfRnwYc5vNyWxRfP9U74"
         }
       ],
-      "duration_ms": 175475,
-      "name": "Abefeholics",
-      "url": "https://open.spotify.com/track/5H1sQwWdyHYg9AKKeJuo0f"
+      "duration_ms": 188571,
+      "name": "Joy is Coming",
+      "url": "https://open.spotify.com/track/3XCB0kXFhGFgbZrfpAQGML"
     },
     {
       "added_at": "2026-12-14 00:01:30",
@@ -543,18 +543,18 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
-        "name": "Olayemi",
-        "url": "https://open.spotify.com/album/4wIqqlZlsh8cTmyMT2qycY"
+        "name": "Abefe (Begged To Be Loved)",
+        "url": "https://open.spotify.com/album/27J1nzokWAXP8MF5alIPuZ"
       },
       "artists": [
         {
-          "name": "Fido",
-          "url": "https://open.spotify.com/artist/5HmfRnwYc5vNyWxRfP9U74"
+          "name": "Abefe",
+          "url": "https://open.spotify.com/artist/3I2EdUYrhKmG2ghjrSPojl"
         }
       ],
-      "duration_ms": 188571,
-      "name": "Joy is Coming",
-      "url": "https://open.spotify.com/track/3XCB0kXFhGFgbZrfpAQGML"
+      "duration_ms": 175475,
+      "name": "Abefeholics",
+      "url": "https://open.spotify.com/track/5H1sQwWdyHYg9AKKeJuo0f"
     },
     {
       "added_at": "2026-12-14 00:01:30",
@@ -879,22 +879,6 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
-        "name": "Chai ya saa kumi",
-        "url": "https://open.spotify.com/album/1LYhRRdY35uJ9eRkb4A7lb"
-      },
-      "artists": [
-        {
-          "name": "Ywaya Tajiri",
-          "url": "https://open.spotify.com/artist/6wf9RfrBquBd6Galoe5oQE"
-        }
-      ],
-      "duration_ms": 239957,
-      "name": "Chai ya saa kumi",
-      "url": "https://open.spotify.com/track/0I8KGnBRFK4bNGJzS4dcPG"
-    },
-    {
-      "added_at": "2026-12-14 00:01:30",
-      "album": {
         "name": "Puul",
         "url": "https://open.spotify.com/album/7KKdwqiI0wG0pzpaDN7cTj"
       },
@@ -907,6 +891,22 @@
       "duration_ms": 172486,
       "name": "Puul",
       "url": "https://open.spotify.com/track/5JGGx9Lv5VqXSGsuiOtIfZ"
+    },
+    {
+      "added_at": "2026-12-14 00:01:30",
+      "album": {
+        "name": "Chai ya saa kumi",
+        "url": "https://open.spotify.com/album/1LYhRRdY35uJ9eRkb4A7lb"
+      },
+      "artists": [
+        {
+          "name": "Ywaya Tajiri",
+          "url": "https://open.spotify.com/artist/6wf9RfrBquBd6Galoe5oQE"
+        }
+      ],
+      "duration_ms": 239957,
+      "name": "Chai ya saa kumi",
+      "url": "https://open.spotify.com/track/0I8KGnBRFK4bNGJzS4dcPG"
     },
     {
       "added_at": "2026-12-14 00:01:30",

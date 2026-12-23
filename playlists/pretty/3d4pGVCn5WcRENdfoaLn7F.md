@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 
 > These are some independent alternative rock bands you need to hear\. Updated weekly.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 992 likes - 61 songs - 3 hr 29 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,006 likes - 66 songs - 3 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,5 +69,10 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 | 59 | [LOW LIFE ANTHEM \(9\-5\)](https://open.spotify.com/track/4H6xciB1N7fYeKproashRX) | [Crash Valentine](https://open.spotify.com/artist/0nBySb6p0rqQu4JNrSXUvw) | [LOW LIFE ANTHEM \(9\-5\)](https://open.spotify.com/album/3oUeeMsmsGPTSGgL7aRRuA) | 2:39 |
 | 60 | [VERTIGO](https://open.spotify.com/track/7CBkthUiHLZZpm3VulDYgT) | [JMOON](https://open.spotify.com/artist/6IVzGoMqJpspQIWmzFDsXL) | [VERTIGO](https://open.spotify.com/album/24OG8MIxPBMNMsDpG5qjBU) | 2:31 |
 | 61 | [All Girls Are The Same \- Cover Version](https://open.spotify.com/track/0CZbCAmLMWoFW2EKqyu8mv) | [Andrew Wilson](https://open.spotify.com/artist/7nJeosmDpSeqMG1gjzuRLk), [Joshua Castle](https://open.spotify.com/artist/6ymdWyI0XmEOfWmzIpZqim) | [All Girls Are The Same \(Cover Version\)](https://open.spotify.com/album/5NUi3Mpj2W7v3Wk4VutDGW) | 2:52 |
+| 62 | [Funeral Season](https://open.spotify.com/track/6T1f9aEXj3P7lp1Eb0YLdh) | [Resident Hero](https://open.spotify.com/artist/6ov0ZOdwUGfWOPPP1DhfzY) | [Funeral Season](https://open.spotify.com/album/7cgfaAq5RB7qSVxH1yAVJ9) | 3:44 |
+| 63 | [If I'm James Dean, You're Audrey Hepburn](https://open.spotify.com/track/5JoVGZVHWEw9YX29Q9qoR0) | [Andrew Wilson](https://open.spotify.com/artist/7nJeosmDpSeqMG1gjzuRLk) | [If I'm James Dean, You're Audrey Hepburn](https://open.spotify.com/album/5qMRcGq5Mi2sRpnS2QZMH3) | 3:56 |
+| 64 | [Brothers](https://open.spotify.com/track/0b9mXES9TJhiyl0yg6ehZC) | [Jake Olson](https://open.spotify.com/artist/146N4NNkdo3ZxnFcIihWZp) | [Blue Collar Prison](https://open.spotify.com/album/64c1RlMUyOBDGCb6FNKZpo) | 4:05 |
+| 65 | [Four Winds](https://open.spotify.com/track/0AMHkV0W3r1dmMxsr0zesY) | [Unquiet Nights](https://open.spotify.com/artist/5t9geVnj0iCBhJfdT3R2ot) | [Four Winds](https://open.spotify.com/album/44Hkn4LzhqhOJF4Cbro4pR) | 3:23 |
+| 66 | [No Lessons Learnt](https://open.spotify.com/track/4smRKiskaosix6PXMdQCD9) | [Ashstone](https://open.spotify.com/artist/47hrCicuIVVFh4Z7dVNNUG) | [Where There's Smoke](https://open.spotify.com/album/2ZlC8apelLVqrx0chMOIe0) | 2:41 |
 
-Snapshot ID: `AAAEQXIppNRtyLqAKOeOeIYbkoVzQ4qP`
+Snapshot ID: `AAAERqi1/dUHt/MdCiMz8wZGW3YtAzmI`

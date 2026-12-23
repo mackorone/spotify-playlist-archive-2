@@ -4,7 +4,7 @@
 
 > Feel\-good <a href="spotify:genre:edm\_dance">dance music</a>!
 
-568 songs - 1 day 5 hr 59 min
+569 songs - 1 day 6 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -145,7 +145,7 @@
 | [Everything’s Gonna Be Alright](https://open.spotify.com/track/21lbj2ezsvMg0XoeBL49bw) | [Mark Knight](https://open.spotify.com/artist/3h11MHQeCrcsUgRRijI1zL), [Beverley Knight](https://open.spotify.com/artist/30AzZL0valZQ62OIQiFWvk), [London Community Gospel Choir](https://open.spotify.com/artist/5DhdFUvQCHgY2F9mVL8uoz) | [Untold Business](https://open.spotify.com/album/186HTycU1jAk9PociChcpO) | 3:33 | 2023-01-06 | 2023-05-13 |
 | [Fancy Footwork](https://open.spotify.com/track/0BK6ACxpzK8nkWa3YKuunX) | [Chris Lorenzo](https://open.spotify.com/artist/7tm9Tuc70geXOOyKhtZHIj), [Chromeo](https://open.spotify.com/artist/2mV8aJphiSHYJf43DxL7Gt) | [Fancy Footwork](https://open.spotify.com/album/1alVbRjUS3mG2Uk2D6iflR) | 3:12 | 2026-11-13 |  |
 | [Feed The Fire \(feat\. Lucky Daye\)](https://open.spotify.com/track/0yU8ftsMI0LDMtee8TDsDR) | [SG Lewis](https://open.spotify.com/artist/0GG2cWaonE4JPrjcCCQ1EG), [Lucky Daye](https://open.spotify.com/artist/5Vuvs6Py2JRU7WiFDVsI7J) | [Feed The Fire \(feat\. Lucky Daye\)](https://open.spotify.com/album/0CttfgSuHvMSFKshmwa8vb) | 4:05 | 2021-12-03 | 2022-01-05 |
-| [Feel Good](https://open.spotify.com/track/4p7iocuzpoJgTLC1TLd2PZ) | [XANDRA](https://open.spotify.com/artist/0R7QDPXqFaQ9F0FdTZUeca) | [Feel Good](https://open.spotify.com/album/2yZDkDb0FqsCqnPJeKNDzO) | 2:34 | 2025-02-28 |  |
+| [Feel Good](https://open.spotify.com/track/4p7iocuzpoJgTLC1TLd2PZ) | [XANDRA](https://open.spotify.com/artist/0R7QDPXqFaQ9F0FdTZUeca) | [Feel Good](https://open.spotify.com/album/2yZDkDb0FqsCqnPJeKNDzO) | 2:34 | 2025-02-28 | 2026-12-23 |
 | [Feel It](https://open.spotify.com/track/51jBT10cge1QNFiDqwMLEa) | [RetroVision](https://open.spotify.com/artist/6heMlLFM6RDDHRz99uKMqS) | [Feel It](https://open.spotify.com/album/5Rod3CpQTrhwhfX1ljPaUo) | 2:57 | 2022-02-18 | 2022-11-12 |
 | [Feel It Again](https://open.spotify.com/track/67Oqmxf4EUPXHfMtvXGT1g) | [Seeb](https://open.spotify.com/artist/5iNrZmtVMtYev5M9yoWpEq), [Dan Caplen](https://open.spotify.com/artist/2U3FuHYvL3vhkbDAXm24Ep), [Svidden](https://open.spotify.com/artist/4TCxJvDPZD9i1P1CLPK9BG) | [Feel It Again](https://open.spotify.com/album/1UxTHYfvEcgI4VTBzfjYMc) | 3:07 | 2021-12-03 | 2022-01-08 |
 | [Feels](https://open.spotify.com/track/7eJholoRepkkrXmXmPTo4g) | [Wh0](https://open.spotify.com/artist/132Hhe61bhvXtkygENHZHA), [Just Aaron](https://open.spotify.com/artist/3P0enmC2QzJvz1alkJydUk), [Jinadu](https://open.spotify.com/artist/0o9k6CmDuy07gP28ov82wp) | [Feels EP](https://open.spotify.com/album/2SGuIvWlWhB2M7xKXbFm8F) | 3:57 | 2022-01-07 | 2023-12-02 |
@@ -323,6 +323,7 @@
 | [Midnight Rapture](https://open.spotify.com/track/2r2iXx5hvklZXkXKwVrqvU) | [Anabel Englund](https://open.spotify.com/artist/3ky8xBRraNNzxzXEw6Ga0c) | [Midnight Rapture](https://open.spotify.com/album/7z6gHzl8yGvJpzykjH7mBM) | 3:17 | 2024-03-22 | 2024-04-19 |
 | [Million Dollar Bill](https://open.spotify.com/track/33o5QF5ZEAllqV4jDnRYu7) | [Beyond Chicago](https://open.spotify.com/artist/1fU8WO9zbHN8ylxhoh9ix7), [Majestic](https://open.spotify.com/artist/6QMABvTzixnxzsLYyhqRxI), [Alex Mills](https://open.spotify.com/artist/6z9EDgWh3ZJZKIJI5Q71Cq) | [Million Dollar Bill](https://open.spotify.com/album/1vu51AVRSHyaS3D2GxzsF7) | 2:08 | 2023-07-28 | 2026-04-23 |
 | [Milo](https://open.spotify.com/track/1usrbjjrEiiiSh8zQXCeFi) | [Dave Winnel](https://open.spotify.com/artist/1K80Wcuuo13i28cVd68mxm) | [Armada Unites \(The Official Album\)](https://open.spotify.com/album/1hzCdej7lteL5VkrF7iaZt) | 3:41 | 2021-12-03 | 2022-01-08 |
+| [Mind Games](https://open.spotify.com/track/1FVCWmTtFO5XnPRUbsItQ7) | [Hitty](https://open.spotify.com/artist/5ihFvuv44N5h6eYxLyftBi) | [Mind Games](https://open.spotify.com/album/34b2LX8cNMWJmJcNbAs5ln) | 2:35 | 2026-12-11 |  |
 | [Mine 4 All Time](https://open.spotify.com/track/5NZRe5OEuXRxn9s5IfsIY2) | [GUDFELLA](https://open.spotify.com/artist/3KjZMSSy0BaCVdvL0VABRO) | [Mine 4 All Time](https://open.spotify.com/album/4bwpSdPkrRIUIcr2lpnlbv) | 3:00 | 2025-01-10 | 2026-04-01 |
 | [Money Money](https://open.spotify.com/track/6G5FowwtZDxaRO5jf3l9rV) | [Pink Flamingo Rhythm Revue](https://open.spotify.com/artist/6Mm5YKoIXU6lHig5U82KFp), [Purple Disco Machine](https://open.spotify.com/artist/2WBJQGf1bT1kxuoqziH5g4) | [Exotica](https://open.spotify.com/album/1gQVJuNTz3pu93tO8EM4Yr) | 3:30 | 2021-12-03 | 2025-03-15 |
 | [Moon Groove](https://open.spotify.com/track/0TAIIxetpsMUEPOHZkQO9J) | [Noizu](https://open.spotify.com/artist/3VRyybsQu0MDG0F2LBxnv7) | [Moon Groove](https://open.spotify.com/album/19OOCxedf9ejRmbGV83P5x) | 2:49 | 2023-07-14 | 2024-03-23 |

@@ -4,7 +4,7 @@
 
 > Bhangra is our pride, Bhangra is our culture\. Cover: Inderpal Moga, Intense, Jazzy B & Chani Nattan
 
-447 songs - 22 hr 53 min
+448 songs - 22 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -83,7 +83,7 @@
 | [Busy Getting Paid](https://open.spotify.com/track/6JQuDtJCyQcfVdtA0K8ivR) | [Ammy Virk](https://open.spotify.com/artist/2RlWC7XKizSOsZ8F3uGi59), [DIVINE](https://open.spotify.com/artist/4Ai0pGz6GhQavjzaRhPTvz) | [Busy Getting Paid](https://open.spotify.com/album/7cyE3wvdW2DEf6nUBmygBK) | 3:07 | 2023-07-26 | 2024-10-26 |
 | [C Walk](https://open.spotify.com/track/78SUtcXKU42oqnW105CUZS) | [Navaan Sandhu](https://open.spotify.com/artist/6PdJJhJWHFRtoERTQ8JGq1) | [Way Maker](https://open.spotify.com/album/3LgutfrQ1qA1wt09i9JpB0) | 2:45 | 2022-02-17 | 2025-06-21 |
 | [Camera](https://open.spotify.com/track/7EnLZ9X7ySjZQozi8RiHEb) | [Zafar](https://open.spotify.com/artist/27zc1MNtaVbjkqsk6bSDVP), [Sidhu Jajjal](https://open.spotify.com/artist/0rI2MT63XUDFkBUxuO745Q), [Black Virus](https://open.spotify.com/artist/3baDngVJ6Eof0PzTWf42lU) | [Camera](https://open.spotify.com/album/4tB7ATCLxFAUwS4XqpsefJ) | 3:03 | 2025-12-01 | 2026-01-30 |
-| [Candle Light](https://open.spotify.com/track/1w5Lsoj4LlUivk3993nzJ3) | [G\. Sidhu](https://open.spotify.com/artist/1cqZQSRjE8Bl0PABOkVU9c) | [Candle Light](https://open.spotify.com/album/6HvqpwaASSVKk6Mg4swVbn) | 2:38 | 2026-12-04 |  |
+| [Candle Light](https://open.spotify.com/track/1w5Lsoj4LlUivk3993nzJ3) | [G\. Sidhu](https://open.spotify.com/artist/1cqZQSRjE8Bl0PABOkVU9c) | [Candle Light](https://open.spotify.com/album/6HvqpwaASSVKk6Mg4swVbn) | 2:38 | 2026-12-04 | 2026-12-23 |
 | [Case](https://open.spotify.com/track/0TdWXMXyfTQ2qp5vvU9LID) | [Diljit Dosanjh](https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR), [Intense](https://open.spotify.com/artist/0OS0NZnK7TGIAWx8MkWNFN) | [Ghost](https://open.spotify.com/album/1d1FYLFpu2NITI6ilVaHDd) | 2:15 | 2023-11-17 | 2025-02-20 |
 | [Case](https://open.spotify.com/track/2irS0WFQGvi1aoJY9hUd6s) | [R Nait](https://open.spotify.com/artist/4buk1Dwc5ynSnOGVeMJOON), [Deepak Dhillon](https://open.spotify.com/artist/647Ivke8w05hNzKHs68ZSY) | [Case](https://open.spotify.com/album/6hcj3kDj61GfdHUpVqFVrl) | 3:49 | 2026-06-24 | 2026-08-30 |
 | [Cat Eyes](https://open.spotify.com/track/77lFXIyotgp3OC3HZWqDVK) | [Kulwinder Billa](https://open.spotify.com/artist/0CP2yDO5i5Q2G1fRj6C8JV), [Aman Hayer](https://open.spotify.com/artist/2BbbmzjRFPhzLWrLQxvlus), [G Dhaliwal](https://open.spotify.com/artist/3BrDeXeroHgkZRJAP11adZ) | [Cat Eyes](https://open.spotify.com/album/2erEOl2BzcUjdnDcrVdMlb) | 2:58 | 2025-08-02 | 2025-08-14 |
@@ -436,6 +436,7 @@
 | [Unfollow](https://open.spotify.com/track/06yD1YQajTZhCsBfLSrEXL) | [G\. Sidhu](https://open.spotify.com/artist/1cqZQSRjE8Bl0PABOkVU9c), [Intense](https://open.spotify.com/artist/0OS0NZnK7TGIAWx8MkWNFN) | [Members Only](https://open.spotify.com/album/1BUqgzWZeWCbMWJXb8L76Y) | 2:54 | 2023-09-01 | 2023-10-21 |
 | [Vaddi Galbaat](https://open.spotify.com/track/201pUEIPDVLtsmqf2O6QaR) | [Gur Sidhu](https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5), [Gurlez Akhtar](https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ) | [Vaddi Galbaat](https://open.spotify.com/album/4rfmwIjMsdG9QrCKpDYibW) | 3:34 | 2025-01-08 |  |
 | [Vail Purane](https://open.spotify.com/track/4zGZkBz95A6ati63S64Bkk) | [HUSTINDER](https://open.spotify.com/artist/2f3dFiQ7uWMFKrbxK8LbkX), [Jasmeen Akhtar](https://open.spotify.com/artist/26Nqjj62IAXWZJptGopt9C), [Desi Crew](https://open.spotify.com/artist/6lMIhndzcevFkVWSJnXPt2), [Zinda](https://open.spotify.com/artist/42MWErlqUcwg8Nc1w27Ter) | [Timeless](https://open.spotify.com/album/5qq6snxXXNJ73QSaUF9PLC) | 2:59 | 2025-08-26 |  |
+| [Vairi Thakge](https://open.spotify.com/track/2gKXpC5YMFyR8Qk5sG5SAI) | [Jot Sidhu](https://open.spotify.com/artist/0xB9crUsjjQxfsR2X7ikdF), [Jugnu](https://open.spotify.com/artist/15npeM86AY1blmqFunBx3C), [Dilmaan](https://open.spotify.com/artist/5iRP5VM9JGkM6aMQbbfkBK) | [Vairi Thakge](https://open.spotify.com/album/1EQfQacPLGryrq3AonFukG) | 2:31 | 2026-12-18 |  |
 | [Vekh Vekh](https://open.spotify.com/track/4S704cDbxjj5O6lIonYgeL) | [Jenny Johal](https://open.spotify.com/artist/7wM3DMc1NCh9sjDrUf3QOd), [Shaan & Verinder](https://open.spotify.com/artist/2uG6VR36Iw0g9AmrKRbdOa) | [Vekh Vekh](https://open.spotify.com/album/781bPmBq4Fwat19xjUlNNh) | 2:34 | 2023-10-20 | 2023-11-18 |
 | [Velly](https://open.spotify.com/track/7aHL9Rmjb55riIdxSSxUu9) | [NIJJAR](https://open.spotify.com/artist/4tnu4MuDLf51KcBOYvaB5W), [Deepak Dhillon](https://open.spotify.com/artist/647Ivke8w05hNzKHs68ZSY) | [Velly](https://open.spotify.com/album/3qbaI4GmRZWimFATOlgUyH) | 3:02 | 2025-01-31 |  |
 | [Vibe](https://open.spotify.com/track/44gJjTJwY4eba0jpNnrlld) | [Diljit Dosanjh](https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR) | [MoonChild Era](https://open.spotify.com/album/0zV96rKdfWliVHNBpAsd2b) | 2:35 | 2021-12-18 | 2025-03-19 |

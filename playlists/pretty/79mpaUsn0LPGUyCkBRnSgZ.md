@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 
 > albums i plan to listen to eventually
 
-[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 829 songs - 2 day 5 hr 40 min
+[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 832 songs - 2 day 5 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -837,5 +837,8 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 | 827 | [Mantra III](https://open.spotify.com/track/6mRHnFm6wSWFSTceuOqIUk) | [mary in the junkyard](https://open.spotify.com/artist/48Kc3HRodbvm5ropMf9B6M) | [Role Model Hermit](https://open.spotify.com/album/0r5nmjIvD8FmcgWsILF1Eh) | 2:41 |
 | 828 | [YOU??? HUH???](https://open.spotify.com/track/5UFH47V3aJPsEtSBmcNkUz) | [Saya Gray](https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl) | [QWERTY III](https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY) | 1:30 |
 | 829 | [Can We Be Still](https://open.spotify.com/track/53IL2k0wbwp3da8ZkePiJ9) | [Georgia Harmer](https://open.spotify.com/artist/3I7KBuz60UYfMzBbPcqrU4) | [Eye of the Storm](https://open.spotify.com/album/77VQ2I9lStc8xdvLCra1RE) | 3:54 |
+| 830 | [At Seventeen // werewolf with impulsive borderline personality disorder cracks logic to produce @ the instrument store // mUsIc\_wIlL\_Be\_mY\_PrOfEsSiOn](https://open.spotify.com/track/0IEz1XnqrToyvQ3tRAmoPz) | [friends&](https://open.spotify.com/artist/4KOymwZptTkgXMSg0veycG) | [folx \(abridged\)](https://open.spotify.com/album/5IppWFUBLgU8yaFNY8T9yS) | 2:20 |
+| 831 | [Rowan and Gabriella Present: The Femcels ft\. Explosions](https://open.spotify.com/track/5BdLC7rx26tXy53glMuVNv) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [I Have To Get Hotter](https://open.spotify.com/album/7EA0BJIxzjox8bBpMXSvqF) | 0:40 |
+| 832 | [Airforce](https://open.spotify.com/track/2IYmPvpzbZ18yNSajBHStB) | [Worldpeace DMT](https://open.spotify.com/artist/48Nf4afKn9nV8OqgnTP7dV) | [The Velvet Underground & Rowan](https://open.spotify.com/album/49DyveBbRwP91OrmnVosdf) | 1:59 |
 
-Snapshot ID: `AAAKLpm+lwOlBl9sWTQnkWOhPj0ucoJY`
+Snapshot ID: `AAAKMZefG/ModHHwsXzwaQxKa7kFCVww`

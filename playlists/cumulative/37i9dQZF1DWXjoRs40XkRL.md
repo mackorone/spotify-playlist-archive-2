@@ -4,7 +4,7 @@
 
 > Unwind to the best Indian classical sounds out there.
 
-446 songs - 1 day 16 hr 10 min
+447 songs - 1 day 16 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -39,6 +39,7 @@
 | [Ananda Nadamadum Tillai Sankara](https://open.spotify.com/track/6n0zRU7mAzwLyuvswZM4Zq) | [L\. Shankar](https://open.spotify.com/artist/5X75aYCKG5hS5yONW4IPRr), [Umayalpuram K\. Sivaraman](https://open.spotify.com/artist/6DeWClYw2sFmW2UMltys8Q), [Zakir Hussain](https://open.spotify.com/artist/6DDCjHWtL6jTl1B5wG8tF6), [V\. Lakshminarayana](https://open.spotify.com/artist/0WUMt5JqpkWXGk4O1NItFi) | [Who's To Know \- Indian Classical Music](https://open.spotify.com/album/3OMXlAb0CBDAq37LajekYQ) | 23:53 | 2025-01-06 |  |
 | [Angana Morey](https://open.spotify.com/track/46ww2w2OsgYCOWADmkLsbK) | [Shreya Ghoshal](https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy), [Soumyadeep Ghoshal](https://open.spotify.com/artist/7rBseLu4BdOoy20DP0KbPF) | [Angana Morey](https://open.spotify.com/album/6w3m6HEdSHvN8ce9LHG9tR) | 3:45 | 2022-05-17 | 2024-01-11 |
 | [Anjuman](https://open.spotify.com/track/53JrlbZ5lgYzorgMJyIqXf) | [Ronkini Gupta](https://open.spotify.com/artist/1cWzyBPa1R7sKifsDKhkz4) | [Anjuman](https://open.spotify.com/album/5dJp1acdUGaHX9D3x0eKxC) | 3:38 | 2022-05-17 | 2023-03-11 |
+| [Ascetic Milieus](https://open.spotify.com/track/3QL7uAwFOrL1gdXfFqtk0O) | [Know](https://open.spotify.com/artist/51qsZGszGUZvWIhargHyJV), [Santosh Nanduri](https://open.spotify.com/artist/5SqFfCIRYR4PPgD4zX3UQM), [Annada Prasanna Pattanaik](https://open.spotify.com/artist/18HQ2H5BsLUka3Xbtc8ayC) | [Ascetic Milieus](https://open.spotify.com/album/33LxI0j9x4Iif6nLbCXUpr) | 3:15 | 2026-12-15 |  |
 | [Ayo Re Piya](https://open.spotify.com/track/0cLgJkzeDuo6odNPMpGCvx) | [Srinath Nair](https://open.spotify.com/artist/3vkDnAk0pP3gPUuHTpIqBy) | [Ayo Re Piya](https://open.spotify.com/album/5GIlIfucq3g5gjnhUMoKBS) | 3:50 | 2024-05-28 | 2025-01-07 |
 | [Azad](https://open.spotify.com/track/3mDv3HRVNlPyJGLJvg8y8T) | [Bombay Bandook](https://open.spotify.com/artist/3VkYRrfqoEIhBfcHTvdYGs) | [Azad](https://open.spotify.com/album/6LGwxJSIMkEa0kWDzaBEOT) | 4:40 | 2022-05-17 | 2023-07-22 |
 | [Baadal](https://open.spotify.com/track/4NliS6MtHE2VJC3Pu495nv) | [Sanjith Hegde](https://open.spotify.com/artist/1plObTufEAfeL1hk8Qz24v) | [Baadal](https://open.spotify.com/album/6vbTqEOFjaiDJy6WdcpZkt) | 4:14 | 2023-08-03 | 2024-04-27 |
@@ -357,7 +358,7 @@
 | [Raina Na Biti Jaye](https://open.spotify.com/track/6Rqt5TMC21YcmXNuhL53P2) | [Riaan Tambat](https://open.spotify.com/artist/4tLuCIQP78tqCexwEMsgrs), [Chandana Bala Kalyan](https://open.spotify.com/artist/229U8W2owEe3012apvgbwb) | [Raina Na Biti Jaye](https://open.spotify.com/album/6coCzjKmAA5piWkHWEtetv) | 4:18 | 2023-02-21 | 2025-01-07 |
 | [Rang \- E\- Ishq](https://open.spotify.com/track/46RvRRRZdmCJLzZggkKzXu) | [Bong Connection India](https://open.spotify.com/artist/3XRETBx8uBfFWU2hAmhyq5), [Priyabrata Sharma](https://open.spotify.com/artist/2IKPJRIArwfJ193AJ1JmXU), [Samriddho Bandyopadhyay](https://open.spotify.com/artist/24vxqV2iAKldtmbXSCUYag) | [Rang \- E\- Ishq](https://open.spotify.com/album/6cvDgHU3f6oqaRR4mlJMcA) | 3:26 | 2025-11-03 | 2026-10-27 |
 | [Rang Darungi](https://open.spotify.com/track/4MfhrarwjjfTT5MlA8tsm2) | [Pamela Jain](https://open.spotify.com/artist/4BBdp811wrWrr1zk9dENUE) | [Rang Darungi](https://open.spotify.com/album/6FY0i2rc5WRpB2z3eZDeB2) | 4:31 | 2024-03-20 | 2025-01-07 |
-| [Rangi Saari](https://open.spotify.com/track/6eeGohvQ306B3TNUeSGaxQ) | [Avanti Patel](https://open.spotify.com/artist/4LPRI62WeBuYjw3MA4GTqf) | [Rangi Saari](https://open.spotify.com/album/4OO59v0mS6n4XPmypvb8gJ) | 3:45 | 2026-01-27 |  |
+| [Rangi Saari](https://open.spotify.com/track/6eeGohvQ306B3TNUeSGaxQ) | [Avanti Patel](https://open.spotify.com/artist/4LPRI62WeBuYjw3MA4GTqf) | [Rangi Saari](https://open.spotify.com/album/4OO59v0mS6n4XPmypvb8gJ) | 3:45 | 2026-01-27 | 2026-12-23 |
 | [Ranjhnaa](https://open.spotify.com/track/3lmGH67zH9xnmppBySuC2X) | [Shlok Chiplunkar](https://open.spotify.com/artist/6nJfc8VBAp8v30xEKDZfgR), [Aishwarya Anand](https://open.spotify.com/artist/0TSQQywcuIDd2T7fQ0oJ0U), [Jatin Devna](https://open.spotify.com/artist/0U05hikmO4LkZGkg6CumRp) | [Ranjhnaa](https://open.spotify.com/album/6NMhke7C0mrHKLqYPsZmnE) | 3:32 | 2023-04-21 | 2023-05-24 |
 | [Ras Batiya](https://open.spotify.com/track/2SdZ4JbsMSdOY67T9pIjkf) | [Imran Khan Sitar](https://open.spotify.com/artist/1UrxT8kr1FXLymiN3SWpEP) | [Song Craft Season 1](https://open.spotify.com/album/6cyCyVWsO3y369yadNqbmA) | 5:04 | 2024-02-23 | 2024-12-17 |
 | [Ras Ke Bhare](https://open.spotify.com/track/00Z4zBOh25NUzsUGffMrZS) | [Sona Mohapatra](https://open.spotify.com/artist/5bv6NvAYNuvd2Vq13nHdG3), [Sparsh Agrawal](https://open.spotify.com/artist/0HAi6wzZPabkO4T93W2b9U) | [Ras Ke Bhare](https://open.spotify.com/album/2zFQCsirZmXXl4qNNO55D9) | 3:53 | 2022-12-01 | 2024-03-09 |

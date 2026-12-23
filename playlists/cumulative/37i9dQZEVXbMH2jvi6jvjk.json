@@ -2030,7 +2030,7 @@
       ],
       "date_added": "2022-09-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 274026,
       "name": "All for You",
       "url": "https://open.spotify.com/track/3JyEmaZmPsuIvFivnwN22k"
@@ -2580,10 +2580,28 @@
       ],
       "date_added": "2026-04-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 299389,
       "name": "Ama Baffalo Nama Elephant",
       "url": "https://open.spotify.com/track/0CyUpyCXdfg3j3aeNefnvE"
+    },
+    {
+      "album": {
+        "name": "Number 10",
+        "url": "https://open.spotify.com/album/4gOEofThrZpLlmv1ma2lM8"
+      },
+      "artists": [
+        {
+          "name": "LIMIT NALA",
+          "url": "https://open.spotify.com/artist/0ysbLY7TUvj3AKV2W7ZCFY"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 299413,
+      "name": "Ama Baffalo Nama Elephant",
+      "url": "https://open.spotify.com/track/4UpZ20g0vLuU9cFMEae9hn"
     },
     {
       "album": {
@@ -10464,7 +10482,7 @@
       ],
       "date_added": "2024-02-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 297706,
       "name": "Can You Stand The Rain",
       "url": "https://open.spotify.com/track/1vbe9sh7U9vdMceAhitWr2"
@@ -23854,7 +23872,7 @@
       ],
       "date_added": "2026-08-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 276139,
       "name": "H\u2019s On The Table",
       "url": "https://open.spotify.com/track/5oAunHKYK1vPSAjpQDlyNC"
@@ -25412,7 +25430,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 296100,
       "name": "Imfene Yakho",
       "url": "https://open.spotify.com/track/6OZCjoMHM7V0xL0IJ87Fhl"
@@ -33256,7 +33274,7 @@
       ],
       "date_added": "2024-02-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 249093,
       "name": "Let Me Love You",
       "url": "https://open.spotify.com/track/5WphWTUIfRe7x8NZss79cY"
@@ -33274,7 +33292,7 @@
       ],
       "date_added": "2024-04-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 249120,
       "name": "Let Me Love You",
       "url": "https://open.spotify.com/track/7GaFYUqP2WdR4KTPk7cXoP"
@@ -37482,7 +37500,7 @@
       ],
       "date_added": "2025-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 535310,
       "name": "Methodist Medley",
       "url": "https://open.spotify.com/track/4iitLhHIPZIyTPt9HfsykG"
@@ -41736,7 +41754,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 268146,
       "name": "Ngisebenzel' ikhaya",
       "url": "https://open.spotify.com/track/5Uxp65KHIX36jpkuVJmDfA"
@@ -44806,10 +44824,32 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 285703,
       "name": "Owabulala uBaba",
       "url": "https://open.spotify.com/track/6ZKNLVaLpgtvADzjw90OpR"
+    },
+    {
+      "album": {
+        "name": "Owabulala uBaba (feat. Shenge Wasehlalankosi)",
+        "url": "https://open.spotify.com/album/0EeBrTvKndFAlTJs9F0vzk"
+      },
+      "artists": [
+        {
+          "name": "SIHAYO",
+          "url": "https://open.spotify.com/artist/04YRKHV66wdlYt3hQ92HRZ"
+        },
+        {
+          "name": "Shenge Wasehlalankosi",
+          "url": "https://open.spotify.com/artist/6OtlecLaA62XUdzRZDSeBz"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 285378,
+      "name": "Owabulala uBaba (feat. Shenge Wasehlalankosi)",
+      "url": "https://open.spotify.com/track/147kezfuJH8bfd5Yglt47q"
     },
     {
       "album": {
@@ -51078,7 +51118,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 286944,
       "name": "Seanamarena (feat. Prince Benza)",
       "url": "https://open.spotify.com/track/3Cwd4tkBaTbpqzuFGL8A3B"
@@ -56704,7 +56744,7 @@
       ],
       "date_added": "2021-06-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 195373,
       "name": "Sure Thing",
       "url": "https://open.spotify.com/track/0JXXNGljqupsJaZsgSbMZV"
@@ -57716,7 +57756,7 @@
       ],
       "date_added": "2025-10-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 346277,
       "name": "Thandolwethu",
       "url": "https://open.spotify.com/track/0aXocmdjaWdkbYZ2ToDpre"
@@ -60898,7 +60938,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 352706,
       "name": "Tsotsi",
       "url": "https://open.spotify.com/track/5p2wRZJBkyCcp2ISCB2XND"
@@ -61302,7 +61342,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 304448,
       "name": "uBhanyazile",
       "url": "https://open.spotify.com/track/2vAXhH6mBuKPD3hb0xHQne"
@@ -64120,6 +64160,24 @@
       "duration_ms": 265822,
       "name": "Uyinkinga owami",
       "url": "https://open.spotify.com/track/1qL9GLU2OhenfI0f3bf1Du"
+    },
+    {
+      "album": {
+        "name": "Uyinkinga owami",
+        "url": "https://open.spotify.com/album/4ZZAPR2ESJvkoO86dJSEZ8"
+      },
+      "artists": [
+        {
+          "name": "Smakahle",
+          "url": "https://open.spotify.com/artist/2NYeHiXrmHxWIyG5dO0xvu"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 265848,
+      "name": "Uyinkinga owami",
+      "url": "https://open.spotify.com/track/31dApWSU8DIH8lFw3lHbM8"
     },
     {
       "album": {

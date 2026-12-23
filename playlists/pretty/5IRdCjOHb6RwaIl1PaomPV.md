@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5IRdCjOHb6RwaIl1PaomPV.md) - [plain]
 
 > The latest tracks from Mad Decent\. Featuring new cuts from TDJ, The Deep, Erika de Casier &amp; more.
 
-[Mad Decent](https://open.spotify.com/user/maddecent) - 49,951 likes - 99 songs - 5 hr 3 min
+[Mad Decent](https://open.spotify.com/user/maddecent) - 49,950 likes - 99 songs - 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

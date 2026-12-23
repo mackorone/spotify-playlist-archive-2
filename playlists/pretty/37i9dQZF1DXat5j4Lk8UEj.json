@@ -1,6 +1,6 @@
 {
   "description": "A mix of electric roots rock and folk-infused alternative. Cover: Nathaniel Rateliff & The Night Sweats",
-  "num_followers": 469226,
+  "num_followers": 469208,
   "original_name": "Folk Rock Favorites",
   "owner": {
     "name": "Spotify",
@@ -547,22 +547,6 @@
     {
       "added_at": "2025-02-07 05:00:32",
       "album": {
-        "name": "Signs of Life",
-        "url": "https://open.spotify.com/album/4MOkPB90s3AsnbjNmGJ5x2"
-      },
-      "artists": [
-        {
-          "name": "Foy Vance",
-          "url": "https://open.spotify.com/artist/4bUqnkrDrb4f7rqmDR9yDu"
-        }
-      ],
-      "duration_ms": 300800,
-      "name": "Signs of Life",
-      "url": "https://open.spotify.com/track/15ZSEpaU6Q8YJLcld0hEqt"
-    },
-    {
-      "added_at": "2025-02-07 05:00:32",
-      "album": {
         "name": "Ever Since I Lost My Mind",
         "url": "https://open.spotify.com/album/07Lss95oyQ0H0UP5i87G0A"
       },
@@ -575,6 +559,22 @@
       "duration_ms": 266053,
       "name": "If I Was",
       "url": "https://open.spotify.com/track/5n6BdIWBSpkfjZ29JP7WzK"
+    },
+    {
+      "added_at": "2025-02-07 05:00:32",
+      "album": {
+        "name": "Signs of Life",
+        "url": "https://open.spotify.com/album/4MOkPB90s3AsnbjNmGJ5x2"
+      },
+      "artists": [
+        {
+          "name": "Foy Vance",
+          "url": "https://open.spotify.com/artist/4bUqnkrDrb4f7rqmDR9yDu"
+        }
+      ],
+      "duration_ms": 300800,
+      "name": "Signs of Life",
+      "url": "https://open.spotify.com/track/15ZSEpaU6Q8YJLcld0hEqt"
     },
     {
       "added_at": "2025-02-07 05:00:32",
@@ -979,22 +979,6 @@
     {
       "added_at": "2025-02-07 05:00:32",
       "album": {
-        "name": "River Wider",
-        "url": "https://open.spotify.com/album/4NBpqEDUdimWGmSu3q6zWD"
-      },
-      "artists": [
-        {
-          "name": "Tall Heights",
-          "url": "https://open.spotify.com/artist/1OVaGC0CDZaxjcPxclSNmp"
-        }
-      ],
-      "duration_ms": 195213,
-      "name": "River Wider",
-      "url": "https://open.spotify.com/track/3xuE0GvFWLgZIWZAa4PQwy"
-    },
-    {
-      "added_at": "2025-02-07 05:00:32",
-      "album": {
         "name": "Set the World on Fire",
         "url": "https://open.spotify.com/album/7C6GRyldUPFVCh4QfoqNiP"
       },
@@ -1007,6 +991,22 @@
       "duration_ms": 165531,
       "name": "Set the World on Fire",
       "url": "https://open.spotify.com/track/5mbcjmw6eqXlSSRHGxEjkG"
+    },
+    {
+      "added_at": "2025-02-07 05:00:32",
+      "album": {
+        "name": "River Wider",
+        "url": "https://open.spotify.com/album/4NBpqEDUdimWGmSu3q6zWD"
+      },
+      "artists": [
+        {
+          "name": "Tall Heights",
+          "url": "https://open.spotify.com/artist/1OVaGC0CDZaxjcPxclSNmp"
+        }
+      ],
+      "duration_ms": 195213,
+      "name": "River Wider",
+      "url": "https://open.spotify.com/track/3xuE0GvFWLgZIWZAa4PQwy"
     },
     {
       "added_at": "2025-02-07 05:00:32",
@@ -1043,22 +1043,6 @@
     {
       "added_at": "2025-02-07 05:00:32",
       "album": {
-        "name": "The Records Were Ours",
-        "url": "https://open.spotify.com/album/4BXUB780HfPgYfi9lerlR9"
-      },
-      "artists": [
-        {
-          "name": "Pierce Brothers",
-          "url": "https://open.spotify.com/artist/7vZrzoDeKFqcZ9JrDThOBB"
-        }
-      ],
-      "duration_ms": 185862,
-      "name": "The Records Were Ours",
-      "url": "https://open.spotify.com/track/4UdsKKXEUAFqufpanvpdsW"
-    },
-    {
-      "added_at": "2025-02-07 05:00:32",
-      "album": {
         "name": "Evergreen",
         "url": "https://open.spotify.com/album/00MHXpbaXylI2b4eQ5b5SB"
       },
@@ -1071,6 +1055,22 @@
       "duration_ms": 280826,
       "name": "Evergreen",
       "url": "https://open.spotify.com/track/0rDOZAwa5hpOIFvej2yBIU"
+    },
+    {
+      "added_at": "2025-02-07 05:00:32",
+      "album": {
+        "name": "The Records Were Ours",
+        "url": "https://open.spotify.com/album/4BXUB780HfPgYfi9lerlR9"
+      },
+      "artists": [
+        {
+          "name": "Pierce Brothers",
+          "url": "https://open.spotify.com/artist/7vZrzoDeKFqcZ9JrDThOBB"
+        }
+      ],
+      "duration_ms": 185862,
+      "name": "The Records Were Ours",
+      "url": "https://open.spotify.com/track/4UdsKKXEUAFqufpanvpdsW"
     },
     {
       "added_at": "2025-02-07 05:00:32",
@@ -1515,18 +1515,18 @@
     {
       "added_at": "2025-02-07 05:00:32",
       "album": {
-        "name": "Are We There",
-        "url": "https://open.spotify.com/album/0F1pMhF8Vy74nKkQeLBfrd"
+        "name": "Rearrange Us",
+        "url": "https://open.spotify.com/album/0JEbkW1a2Ws7P8vMflSPc9"
       },
       "artists": [
         {
-          "name": "Sharon Van Etten",
-          "url": "https://open.spotify.com/artist/2wJ4vsxWd7df7dRU4KcoDe"
+          "name": "Mt. Joy",
+          "url": "https://open.spotify.com/artist/69tiO1fG8VWduDl3ji2qhI"
         }
       ],
-      "duration_ms": 262520,
-      "name": "Every Time the Sun Comes Up",
-      "url": "https://open.spotify.com/track/38ydcsbayM4oX21Hhu84DT"
+      "duration_ms": 193186,
+      "name": "Strangers",
+      "url": "https://open.spotify.com/track/3wcluZHyfuTzIXHfwXVAIE"
     },
     {
       "added_at": "2025-02-07 05:00:32",
@@ -1547,18 +1547,18 @@
     {
       "added_at": "2025-02-07 05:00:32",
       "album": {
-        "name": "Rearrange Us",
-        "url": "https://open.spotify.com/album/0JEbkW1a2Ws7P8vMflSPc9"
+        "name": "Are We There",
+        "url": "https://open.spotify.com/album/0F1pMhF8Vy74nKkQeLBfrd"
       },
       "artists": [
         {
-          "name": "Mt. Joy",
-          "url": "https://open.spotify.com/artist/69tiO1fG8VWduDl3ji2qhI"
+          "name": "Sharon Van Etten",
+          "url": "https://open.spotify.com/artist/2wJ4vsxWd7df7dRU4KcoDe"
         }
       ],
-      "duration_ms": 193186,
-      "name": "Strangers",
-      "url": "https://open.spotify.com/track/3wcluZHyfuTzIXHfwXVAIE"
+      "duration_ms": 262520,
+      "name": "Every Time the Sun Comes Up",
+      "url": "https://open.spotify.com/track/38ydcsbayM4oX21Hhu84DT"
     },
     {
       "added_at": "2025-02-07 05:00:32",

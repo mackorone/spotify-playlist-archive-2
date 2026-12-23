@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4JAvHpjipBk.md) - [plain]
 
 > New music from Ty Dolla $ign, Carrie Okay, Jeezy, Uncle Waffles and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,661,806 likes - 100 songs - 5 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,661,466 likes - 100 songs - 5 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [EZ\(MNY\)](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh) | [EZ\(MNY\)](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
+| 1 | [EZMNY](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum) | [EZMNY](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
 | 2 | [Dogfight](https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl) | [Carrie Okay](https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT), [salem ilese](https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT), [Alna](https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f), [LØLØ](https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0) | [Dogfight](https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej) | 2:29 |
 | 3 | [Black N Blue](https://open.spotify.com/track/5J5OH0Fy6RR8XTPxyhJ3If) | [Jeezy](https://open.spotify.com/artist/4yBK75WVCQXej1p04GWqxH) | [Abominable](https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0) | 3:26 |
 | 4 | [DMX \- Olivia La Flaka 2](https://open.spotify.com/track/5c33mICcgyyVw6XlSYrmTT) | [Natanael Cano](https://open.spotify.com/artist/0elWFr7TW8piilVRYJUe4P), [Tito Double P](https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG), [Victor Mendivil](https://open.spotify.com/artist/5YqI7p8zYsOpKJtjxYdOce), [Ovi](https://open.spotify.com/artist/4o0NtnL2m0lzZmEdRas1qv) | [DMX \(Olivia La Flaka 2\)](https://open.spotify.com/album/0cjy845FAIc6kmhBXIsjJ3) | 4:45 |

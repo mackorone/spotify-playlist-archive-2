@@ -1,6 +1,6 @@
 {
   "description": "The ultimate golf companion playlist.",
-  "num_followers": 122546,
+  "num_followers": 122568,
   "original_name": "Let's Golf! \u26f3\ufe0f",
   "owner": {
     "name": "Spotify",
@@ -1427,6 +1427,22 @@
     {
       "added_at": "2026-04-06 20:58:42",
       "album": {
+        "name": "From The Album Of The Same Name",
+        "url": "https://open.spotify.com/album/2ECNvuuHKvd8x0Qy2737Rw"
+      },
+      "artists": [
+        {
+          "name": "Pilot",
+          "url": "https://open.spotify.com/artist/6PwcexHTG0qJWQQwp05Bpm"
+        }
+      ],
+      "duration_ms": 186333,
+      "name": "Magic",
+      "url": "https://open.spotify.com/track/500h8jAdr7LvzzXlm1qxtK"
+    },
+    {
+      "added_at": "2026-04-06 20:58:42",
+      "album": {
         "name": "From The Fires",
         "url": "https://open.spotify.com/album/6uSnHSIBGKUiW1uKQLYZ7w"
       },
@@ -1475,18 +1491,18 @@
     {
       "added_at": "2026-04-06 20:58:42",
       "album": {
-        "name": "From The Album Of The Same Name",
-        "url": "https://open.spotify.com/album/2ECNvuuHKvd8x0Qy2737Rw"
+        "name": "Pronounced' Leh-'Nerd 'Skin-'Nerd",
+        "url": "https://open.spotify.com/album/6DExt1eX4lflLacVjHHbOs"
       },
       "artists": [
         {
-          "name": "Pilot",
-          "url": "https://open.spotify.com/artist/6PwcexHTG0qJWQQwp05Bpm"
+          "name": "Lynyrd Skynyrd",
+          "url": "https://open.spotify.com/artist/4MVyzYMgTwdP7Z49wAZHx0"
         }
       ],
-      "duration_ms": 186333,
-      "name": "Magic",
-      "url": "https://open.spotify.com/track/500h8jAdr7LvzzXlm1qxtK"
+      "duration_ms": 267173,
+      "name": "Gimme Three Steps",
+      "url": "https://open.spotify.com/track/0x2wtJbtJrox3SDmnMj97x"
     },
     {
       "added_at": "2026-04-06 20:58:42",
@@ -1503,22 +1519,6 @@
       "duration_ms": 241226,
       "name": "Back Down South",
       "url": "https://open.spotify.com/track/6HfFLqjxyFJYx1V0olSKof"
-    },
-    {
-      "added_at": "2026-04-06 20:58:42",
-      "album": {
-        "name": "Pronounced' Leh-'Nerd 'Skin-'Nerd",
-        "url": "https://open.spotify.com/album/6DExt1eX4lflLacVjHHbOs"
-      },
-      "artists": [
-        {
-          "name": "Lynyrd Skynyrd",
-          "url": "https://open.spotify.com/artist/4MVyzYMgTwdP7Z49wAZHx0"
-        }
-      ],
-      "duration_ms": 267173,
-      "name": "Gimme Three Steps",
-      "url": "https://open.spotify.com/track/0x2wtJbtJrox3SDmnMj97x"
     },
     {
       "added_at": "2026-04-06 20:58:42",

@@ -296,7 +296,7 @@
       ],
       "date_added": "2025-10-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-27",
+      "date_removed": null,
       "duration_ms": 222533,
       "name": "Drivin' Me Wild",
       "url": "https://open.spotify.com/track/1UvHbGEsb66bPueCDFUgJS"
@@ -1200,6 +1200,28 @@
       "duration_ms": 246186,
       "name": "Shame for You",
       "url": "https://open.spotify.com/track/5sBoqgKousRCDQtVRYgtuC"
+    },
+    {
+      "album": {
+        "name": "Tarka & Friends: Life",
+        "url": "https://open.spotify.com/album/7fWXCdts1RhnnuTGesCTkR"
+      },
+      "artists": [
+        {
+          "name": "Lily Allen",
+          "url": "https://open.spotify.com/artist/13saZpZnCDWOI9D4IJhp1f"
+        },
+        {
+          "name": "Louis Eliot",
+          "url": "https://open.spotify.com/artist/5efbpwL7DNfOhy5AsIY1Vk"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195280,
+      "name": "Shelter You",
+      "url": "https://open.spotify.com/track/02qemUPWFK3Z6nor84Kfui"
     },
     {
       "album": {

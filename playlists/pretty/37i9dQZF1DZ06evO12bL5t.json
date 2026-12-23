@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 146840,
+  "num_followers": 146850,
   "original_name": "This Is Herencia de Patrones",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aycagAAAAAB28cF4yc8fZ0VT9S5aYqEi",
+  "snapshot_id": "ayhsAAAAAAB48KTrLTVCR87UUsjGk6vz",
   "tracks": [
     {
       "added_at": null,
@@ -831,26 +831,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Line Up",
-        "url": "https://open.spotify.com/album/4fnsl9gH6VlQNZi2tEszDU"
-      },
-      "artists": [
-        {
-          "name": "Grupo La Palma",
-          "url": "https://open.spotify.com/artist/72fFYDb78ITXU7qenHHFcQ"
-        },
-        {
-          "name": "Herencia de Patrones",
-          "url": "https://open.spotify.com/artist/1Q6SZxTvaE3HhslV0iXbI6"
-        }
-      ],
-      "duration_ms": 229227,
-      "name": "Asi Es Este Juego",
-      "url": "https://open.spotify.com/track/7BFfhLTWTZXpJB8R4aj6BF"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Los Ultimos Son Los Primeros",
         "url": "https://open.spotify.com/album/3drj9hFTaeneCFvq7yJKb4"
       },
@@ -867,6 +847,26 @@
       "duration_ms": 153384,
       "name": "No Me Preocupo Tanto",
       "url": "https://open.spotify.com/track/6ZCL1JXiW9kVGdz56lHWoB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Line Up",
+        "url": "https://open.spotify.com/album/4fnsl9gH6VlQNZi2tEszDU"
+      },
+      "artists": [
+        {
+          "name": "Grupo La Palma",
+          "url": "https://open.spotify.com/artist/72fFYDb78ITXU7qenHHFcQ"
+        },
+        {
+          "name": "Herencia de Patrones",
+          "url": "https://open.spotify.com/artist/1Q6SZxTvaE3HhslV0iXbI6"
+        }
+      ],
+      "duration_ms": 229227,
+      "name": "Asi Es Este Juego",
+      "url": "https://open.spotify.com/track/7BFfhLTWTZXpJB8R4aj6BF"
     },
     {
       "added_at": null,

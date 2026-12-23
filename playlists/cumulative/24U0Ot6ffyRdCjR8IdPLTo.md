@@ -4,7 +4,7 @@
 
 > 🎧 Focus Pop Study Grooves 🧠\. Unlock peak focus &amp; mental clarity with Chill Pop\. Perfect for ADHD, studying, exams &amp; deep work, providing sustained concentration\. Feat\. Miley, Olivia Rodrigo, beabadoobee &amp; rising indie pop\. Updated weekly\. Follow for a steady stream of focus\-boosting tunes
 
-441 songs - 1 day 0 hr 17 min
+442 songs - 1 day 0 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -264,6 +264,7 @@
 | [Nobody Does It Like You](https://open.spotify.com/track/0TkKfx51dQk1ca2TE17Z3R) | [Hannah Grae](https://open.spotify.com/artist/06vyPLBCJLDF8EGgQJEEhV) | [Nobody Does It Like You](https://open.spotify.com/album/1BtCxE61J2CFSvDc27ETVZ) | 3:04 | 2024-10-11 | 2026-07-11 |
 | [Noches IntimaXx](https://open.spotify.com/track/5ECbVbqSsshnGw6wPPNAQS) | [Jorge Milliano](https://open.spotify.com/artist/2h3ZcRa4CSTILfWC4RRgZJ), [Atlantic Chill](https://open.spotify.com/artist/0IgHIEE4S1p89l6xs28SlP) | [Noches IntimaXx](https://open.spotify.com/album/7eXs9Nt1zd979rPgQCBY8n) | 2:47 | 2021-12-06 | 2023-08-16 |
 | [Not Crying Anymore](https://open.spotify.com/track/79nJ8bVMVNET1k4Z9zVdBJ) | [Lulu Simon](https://open.spotify.com/artist/3Z5BbiIldlrLYBVVHKdhYa) | [Not Crying Anymore](https://open.spotify.com/album/4I9vVAYV94GpjUfhW7pFVp) | 3:57 | 2024-09-27 | 2025-02-18 |
+| [Not Over Yet \- slowed down piano mix](https://open.spotify.com/track/3MIBIDeWStBZi6RGAmuEqZ) | [Grace](https://open.spotify.com/artist/1DlbW0TOOja6uqR4CHAaeg), [Paul Oakenfold](https://open.spotify.com/artist/5MO2kbaGGA2a8kL4c9qqHq) | [Not Over Yet \(slowed down piano mix\)](https://open.spotify.com/album/7gMivCA73JQHvjsst6oLIn) | 3:11 | 2026-12-22 |  |
 | [Not Strong Enough](https://open.spotify.com/track/09DR0sHnQUhHOiSNttc1mv) | [boygenius](https://open.spotify.com/artist/1hLiboQ98IQWhpKeP9vRFw), [Julien Baker](https://open.spotify.com/artist/12zbUHbPHL5DGuJtiUfsip), [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG), [Lucy Dacus](https://open.spotify.com/artist/07D1Bjaof0NFlU32KXiqUP) | [the record](https://open.spotify.com/album/0e9GjrztzBw8oMC6n2CDeI) | 3:54 | 2024-01-19 | 2025-01-19 |
 | [Nothing's Really Over, Not With Anyone](https://open.spotify.com/track/58FryVfE2TK3vRu64yWkBY) | [Venus Anon](https://open.spotify.com/artist/7ku2IztgbUo8QcB87vKqRg) | [Catharsis](https://open.spotify.com/album/66gqu98OyVLm1yrfDKtdOm) | 2:22 | 2025-01-11 |  |
 | [NOW I'M ALONE \(feat\. Sofía Valdés\)](https://open.spotify.com/track/43YIg00RcAoXF4isZgqFh7) | [HONNE](https://open.spotify.com/artist/0Vw76uk7P8yVtTClWyOhac), [Sofía Valdés](https://open.spotify.com/artist/0caswMNVJ7vPNC1Z7NOeCT) | [PART 1: WWYD?](https://open.spotify.com/album/1BE6pGMVQh8wSnPp2hfGGs) | 3:44 | 2021-12-06 | 2023-08-16 |

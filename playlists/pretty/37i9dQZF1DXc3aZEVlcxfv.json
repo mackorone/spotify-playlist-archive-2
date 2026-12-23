@@ -1,6 +1,6 @@
 {
   "description": "If you're blessed!",
-  "num_followers": 22470,
+  "num_followers": 22473,
   "original_name": "Blessed",
   "owner": {
     "name": "Spotify",
@@ -409,20 +409,20 @@
       "url": "https://open.spotify.com/track/4cOdaT4uVp3xzVqF9l3Xx0"
     },
     {
-      "added_at": "2026-09-25 00:01:24",
+      "added_at": "2025-02-14 00:01:09",
       "album": {
-        "name": "MY GOD, YOU ARE GOOD",
-        "url": "https://open.spotify.com/album/4RpKKnWKpL4gCBQk0KG11B"
+        "name": "Future Now",
+        "url": "https://open.spotify.com/album/4vcO7GRBDd8zYwZEkzSLIJ"
       },
       "artists": [
         {
-          "name": "Mercy Chinwo",
-          "url": "https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp"
+          "name": "Ada Ehi",
+          "url": "https://open.spotify.com/artist/27aJyju2K5sLLiCgZKemnt"
         }
       ],
-      "duration_ms": 488149,
-      "name": "MY GOD, YOU ARE GOOD",
-      "url": "https://open.spotify.com/track/5Kipo6rCgdizoEKxyRvbST"
+      "duration_ms": 362553,
+      "name": "I Testify",
+      "url": "https://open.spotify.com/track/25WsThhuvxiv7i2G0qMv0h"
     },
     {
       "added_at": "2026-03-01 10:44:21",
@@ -449,20 +449,20 @@
       "url": "https://open.spotify.com/track/401mrYPv21Zs2USsU6bauy"
     },
     {
-      "added_at": "2025-02-14 00:01:09",
+      "added_at": "2026-09-25 00:01:24",
       "album": {
-        "name": "Future Now",
-        "url": "https://open.spotify.com/album/4vcO7GRBDd8zYwZEkzSLIJ"
+        "name": "MY GOD, YOU ARE GOOD",
+        "url": "https://open.spotify.com/album/4RpKKnWKpL4gCBQk0KG11B"
       },
       "artists": [
         {
-          "name": "Ada Ehi",
-          "url": "https://open.spotify.com/artist/27aJyju2K5sLLiCgZKemnt"
+          "name": "Mercy Chinwo",
+          "url": "https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp"
         }
       ],
-      "duration_ms": 362553,
-      "name": "I Testify",
-      "url": "https://open.spotify.com/track/25WsThhuvxiv7i2G0qMv0h"
+      "duration_ms": 488149,
+      "name": "MY GOD, YOU ARE GOOD",
+      "url": "https://open.spotify.com/track/5Kipo6rCgdizoEKxyRvbST"
     },
     {
       "added_at": "2026-05-08 00:01:38",
@@ -483,6 +483,22 @@
       "duration_ms": 264000,
       "name": "Count",
       "url": "https://open.spotify.com/track/66kiV6JV3eKNO9f1VlLevC"
+    },
+    {
+      "added_at": "2026-12-18 00:01:40",
+      "album": {
+        "name": "\u1e62'AY\u00c9 (Live)",
+        "url": "https://open.spotify.com/album/4ztPq8DCLQ5KuewXweTqyE"
+      },
+      "artists": [
+        {
+          "name": "Sola Allyson",
+          "url": "https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY"
+        }
+      ],
+      "duration_ms": 904000,
+      "name": "\u1e62'AY\u00c9 - Live",
+      "url": "https://open.spotify.com/track/38QQjBRAwjcAryOiL62Upk"
     },
     {
       "added_at": "2025-02-14 00:01:09",
@@ -515,22 +531,6 @@
       "duration_ms": 221743,
       "name": "With My Name",
       "url": "https://open.spotify.com/track/5WDbJHOq4PksAQVxQbWEQV"
-    },
-    {
-      "added_at": "2026-12-18 00:01:40",
-      "album": {
-        "name": "\u1e62'AY\u00c9 (Live)",
-        "url": "https://open.spotify.com/album/4ztPq8DCLQ5KuewXweTqyE"
-      },
-      "artists": [
-        {
-          "name": "Sola Allyson",
-          "url": "https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY"
-        }
-      ],
-      "duration_ms": 904000,
-      "name": "\u1e62'AY\u00c9 - Live",
-      "url": "https://open.spotify.com/track/38QQjBRAwjcAryOiL62Upk"
     },
     {
       "added_at": "2026-01-30 00:01:25",
@@ -567,6 +567,22 @@
       "duration_ms": 140769,
       "name": "Me & My Jesus",
       "url": "https://open.spotify.com/track/4JWi6Q3LSBu8r3hBaWnIKI"
+    },
+    {
+      "added_at": "2025-05-09 00:01:37",
+      "album": {
+        "name": "ZA",
+        "url": "https://open.spotify.com/album/7glx4kVsugS16QmJyouyhT"
+      },
+      "artists": [
+        {
+          "name": "Anendlessocean",
+          "url": "https://open.spotify.com/artist/43bV8yQzojEPet60WrZJau"
+        }
+      ],
+      "duration_ms": 161841,
+      "name": "ZA",
+      "url": "https://open.spotify.com/track/3Vh0hKMCEOip7tfy64Mg2z"
     },
     {
       "added_at": "2026-08-28 00:01:38",
@@ -627,22 +643,6 @@
       "duration_ms": 201766,
       "name": "Halle",
       "url": "https://open.spotify.com/track/636n7tssrg6jMzQa5NPijv"
-    },
-    {
-      "added_at": "2025-05-09 00:01:37",
-      "album": {
-        "name": "ZA",
-        "url": "https://open.spotify.com/album/7glx4kVsugS16QmJyouyhT"
-      },
-      "artists": [
-        {
-          "name": "Anendlessocean",
-          "url": "https://open.spotify.com/artist/43bV8yQzojEPet60WrZJau"
-        }
-      ],
-      "duration_ms": 161841,
-      "name": "ZA",
-      "url": "https://open.spotify.com/track/3Vh0hKMCEOip7tfy64Mg2z"
     },
     {
       "added_at": "2025-10-17 00:01:26",
@@ -709,6 +709,22 @@
       "url": "https://open.spotify.com/track/5Mvj01bwIhS4RYcCBgnmVQ"
     },
     {
+      "added_at": "2026-11-13 00:01:42",
+      "album": {
+        "name": "Ego Ole (Live)",
+        "url": "https://open.spotify.com/album/1lWEQZSMeiE4dFvpUE6NNZ"
+      },
+      "artists": [
+        {
+          "name": "Tkeyz",
+          "url": "https://open.spotify.com/artist/6MRNiMCUDv9mDmMcaXhjgI"
+        }
+      ],
+      "duration_ms": 537464,
+      "name": "Ego Ole",
+      "url": "https://open.spotify.com/track/0gPmTJ0QcBRa2aGO4jzsAm"
+    },
+    {
       "added_at": "2025-03-14 00:01:27",
       "album": {
         "name": "Your Love",
@@ -727,22 +743,6 @@
       "duration_ms": 233135,
       "name": "Your love",
       "url": "https://open.spotify.com/track/6sQq98ykctwIpq79syEt5x"
-    },
-    {
-      "added_at": "2026-11-13 00:01:42",
-      "album": {
-        "name": "Ego Ole (Live)",
-        "url": "https://open.spotify.com/album/1lWEQZSMeiE4dFvpUE6NNZ"
-      },
-      "artists": [
-        {
-          "name": "Tkeyz",
-          "url": "https://open.spotify.com/artist/6MRNiMCUDv9mDmMcaXhjgI"
-        }
-      ],
-      "duration_ms": 537464,
-      "name": "Ego Ole",
-      "url": "https://open.spotify.com/track/0gPmTJ0QcBRa2aGO4jzsAm"
     },
     {
       "added_at": "2026-11-06 00:02:01",
@@ -1017,20 +1017,20 @@
       "url": "https://open.spotify.com/track/4QHPE3bbVO88z8hVlezd0f"
     },
     {
-      "added_at": "2026-08-14 00:01:28",
+      "added_at": "2026-05-22 00:01:37",
       "album": {
-        "name": "My Story",
-        "url": "https://open.spotify.com/album/1ePDmulh8pFfS31M6mySiU"
+        "name": "ABBA FATHER (raw)",
+        "url": "https://open.spotify.com/album/68RAoLRRu8sKyakgEIDYia"
       },
       "artists": [
         {
-          "name": "Paul Tomisin",
-          "url": "https://open.spotify.com/artist/5lFNvgjjW0gug2hAG5RPrQ"
+          "name": "De Stanley Brothers",
+          "url": "https://open.spotify.com/artist/5QcpMCOrA4nVxileunNZD3"
         }
       ],
-      "duration_ms": 442538,
-      "name": "My Story",
-      "url": "https://open.spotify.com/track/7ewTmEmwPoxfKESz9kwciK"
+      "duration_ms": 68869,
+      "name": "ABBA FATHER - raw",
+      "url": "https://open.spotify.com/track/6fgmNr07tGMB2plXEuGf2k"
     },
     {
       "added_at": "2026-11-20 00:01:47",
@@ -1053,6 +1053,22 @@
       "url": "https://open.spotify.com/track/7zCdoLDBEmdgkrYc4rAkHY"
     },
     {
+      "added_at": "2026-08-14 00:01:28",
+      "album": {
+        "name": "My Story",
+        "url": "https://open.spotify.com/album/1ePDmulh8pFfS31M6mySiU"
+      },
+      "artists": [
+        {
+          "name": "Paul Tomisin",
+          "url": "https://open.spotify.com/artist/5lFNvgjjW0gug2hAG5RPrQ"
+        }
+      ],
+      "duration_ms": 442538,
+      "name": "My Story",
+      "url": "https://open.spotify.com/track/7ewTmEmwPoxfKESz9kwciK"
+    },
+    {
       "added_at": "2025-12-05 00:01:10",
       "album": {
         "name": "Upendo Overdose",
@@ -1071,6 +1087,22 @@
       "duration_ms": 218666,
       "name": "Upendo Overdose",
       "url": "https://open.spotify.com/track/4A5WBAFb9w2dNRI1nqxwyx"
+    },
+    {
+      "added_at": "2026-07-10 00:01:15",
+      "album": {
+        "name": "K'OSENI",
+        "url": "https://open.spotify.com/album/14GZ39xl38lVY7kyMquigq"
+      },
+      "artists": [
+        {
+          "name": "Teninlanimi",
+          "url": "https://open.spotify.com/artist/3v1jjJ9WiMfU0BO3IcsWBJ"
+        }
+      ],
+      "duration_ms": 187826,
+      "name": "K'OSENI",
+      "url": "https://open.spotify.com/track/2Nnj7poR9QgUPCP17r3PLP"
     },
     {
       "added_at": "2026-05-01 00:02:08",
@@ -1097,22 +1129,6 @@
       "url": "https://open.spotify.com/track/0xgqTe1zh9FZa1x8zpvs9H"
     },
     {
-      "added_at": "2026-05-22 00:01:37",
-      "album": {
-        "name": "ABBA FATHER (raw)",
-        "url": "https://open.spotify.com/album/68RAoLRRu8sKyakgEIDYia"
-      },
-      "artists": [
-        {
-          "name": "De Stanley Brothers",
-          "url": "https://open.spotify.com/artist/5QcpMCOrA4nVxileunNZD3"
-        }
-      ],
-      "duration_ms": 68869,
-      "name": "ABBA FATHER - raw",
-      "url": "https://open.spotify.com/track/6fgmNr07tGMB2plXEuGf2k"
-    },
-    {
       "added_at": "2025-02-14 00:01:09",
       "album": {
         "name": "My Lover (Live)",
@@ -1129,20 +1145,20 @@
       "url": "https://open.spotify.com/track/2GYMuD74LVwPQRz5KrFzid"
     },
     {
-      "added_at": "2026-07-10 00:01:15",
+      "added_at": "2026-11-06 00:02:01",
       "album": {
-        "name": "K'OSENI",
-        "url": "https://open.spotify.com/album/14GZ39xl38lVY7kyMquigq"
+        "name": "Awesome Odogwu",
+        "url": "https://open.spotify.com/album/3Q0g7cpzO4rvebRQISXvlj"
       },
       "artists": [
         {
-          "name": "Teninlanimi",
-          "url": "https://open.spotify.com/artist/3v1jjJ9WiMfU0BO3IcsWBJ"
+          "name": "Frank Edwards",
+          "url": "https://open.spotify.com/artist/5gOBGZay8Nt5orlQI8UDDg"
         }
       ],
-      "duration_ms": 187826,
-      "name": "K'OSENI",
-      "url": "https://open.spotify.com/track/2Nnj7poR9QgUPCP17r3PLP"
+      "duration_ms": 230637,
+      "name": "Awesome Odogwu",
+      "url": "https://open.spotify.com/track/2NEeaRmgR4mLNO3lKJNY1Y"
     },
     {
       "added_at": "2026-01-23 00:01:16",
@@ -1163,22 +1179,6 @@
       "duration_ms": 580500,
       "name": "ENOUGH FOR ME",
       "url": "https://open.spotify.com/track/3d0LYyvQwDKG3h4R7dCZW3"
-    },
-    {
-      "added_at": "2026-11-06 00:02:01",
-      "album": {
-        "name": "Awesome Odogwu",
-        "url": "https://open.spotify.com/album/3Q0g7cpzO4rvebRQISXvlj"
-      },
-      "artists": [
-        {
-          "name": "Frank Edwards",
-          "url": "https://open.spotify.com/artist/5gOBGZay8Nt5orlQI8UDDg"
-        }
-      ],
-      "duration_ms": 230637,
-      "name": "Awesome Odogwu",
-      "url": "https://open.spotify.com/track/2NEeaRmgR4mLNO3lKJNY1Y"
     },
     {
       "added_at": "2026-03-27 00:01:13",
@@ -1253,6 +1253,22 @@
       "url": "https://open.spotify.com/track/1xvCcVSNo7YrvJeDGMdk1D"
     },
     {
+      "added_at": "2026-10-02 00:01:17",
+      "album": {
+        "name": "Hollow of Your Hands",
+        "url": "https://open.spotify.com/album/1WxjNXWW9tcct8k9Z07GIK"
+      },
+      "artists": [
+        {
+          "name": "Moses Akoh",
+          "url": "https://open.spotify.com/artist/6mUEeS22r3xn9ksKKgENrT"
+        }
+      ],
+      "duration_ms": 277000,
+      "name": "Hollow of Your Hands",
+      "url": "https://open.spotify.com/track/0qNXioiAXhoRi5IuCBSRGN"
+    },
+    {
       "added_at": "2026-10-30 00:01:06",
       "album": {
         "name": "God's Got Me",
@@ -1271,22 +1287,6 @@
       "duration_ms": 186428,
       "name": "God's Got Me",
       "url": "https://open.spotify.com/track/2vUyR4TFdNJ70Ghhkzw5jY"
-    },
-    {
-      "added_at": "2026-10-02 00:01:17",
-      "album": {
-        "name": "Hollow of Your Hands",
-        "url": "https://open.spotify.com/album/1WxjNXWW9tcct8k9Z07GIK"
-      },
-      "artists": [
-        {
-          "name": "Moses Akoh",
-          "url": "https://open.spotify.com/artist/6mUEeS22r3xn9ksKKgENrT"
-        }
-      ],
-      "duration_ms": 277000,
-      "name": "Hollow of Your Hands",
-      "url": "https://open.spotify.com/track/0qNXioiAXhoRi5IuCBSRGN"
     },
     {
       "added_at": "2026-05-15 00:01:23",
@@ -1369,22 +1369,6 @@
       "url": "https://open.spotify.com/track/0bfUeaNE5MX8DfzZJeJke1"
     },
     {
-      "added_at": "2026-12-04 00:01:18",
-      "album": {
-        "name": "Jehovah-Melech (Saviour)",
-        "url": "https://open.spotify.com/album/0LnSwY4LIRPvuviqSXDgfl"
-      },
-      "artists": [
-        {
-          "name": "Uniteey",
-          "url": "https://open.spotify.com/artist/4tUY1rXQMqx0XM120mQB2E"
-        }
-      ],
-      "duration_ms": 194571,
-      "name": "Jehovah-Melech (Saviour)",
-      "url": "https://open.spotify.com/track/4hCALdCvXYQr5jmrCy9wGM"
-    },
-    {
       "added_at": "2026-12-11 00:01:59",
       "album": {
         "name": "Gratitude",
@@ -1399,6 +1383,22 @@
       "duration_ms": 304921,
       "name": "LORD I'M GRATEFUL",
       "url": "https://open.spotify.com/track/6dXTX3YiPjOs4LdM0tj9Or"
+    },
+    {
+      "added_at": "2026-12-04 00:01:18",
+      "album": {
+        "name": "Jehovah-Melech (Saviour)",
+        "url": "https://open.spotify.com/album/0LnSwY4LIRPvuviqSXDgfl"
+      },
+      "artists": [
+        {
+          "name": "Uniteey",
+          "url": "https://open.spotify.com/artist/4tUY1rXQMqx0XM120mQB2E"
+        }
+      ],
+      "duration_ms": 194571,
+      "name": "Jehovah-Melech (Saviour)",
+      "url": "https://open.spotify.com/track/4hCALdCvXYQr5jmrCy9wGM"
     },
     {
       "added_at": "2026-06-26 00:01:41",
@@ -1441,6 +1441,22 @@
       "url": "https://open.spotify.com/track/4oRAFhEZxc9j3uXjTxkgJC"
     },
     {
+      "added_at": "2026-07-24 00:01:56",
+      "album": {
+        "name": "AGABA",
+        "url": "https://open.spotify.com/album/4VfMu1gbyTQEBuqLgOLKLT"
+      },
+      "artists": [
+        {
+          "name": "Blessing Lopez",
+          "url": "https://open.spotify.com/artist/3311Wqrg5A5Zji9GUitIHd"
+        }
+      ],
+      "duration_ms": 163215,
+      "name": "AGABA",
+      "url": "https://open.spotify.com/track/2CljurYlwVbQ2qMtrY2Pys"
+    },
+    {
       "added_at": "2026-08-14 00:01:28",
       "album": {
         "name": "The Address",
@@ -1455,22 +1471,6 @@
       "duration_ms": 223966,
       "name": "Enough",
       "url": "https://open.spotify.com/track/1SPeUtWyImKQQ8LyeXEKI2"
-    },
-    {
-      "added_at": "2026-10-30 00:01:06",
-      "album": {
-        "name": "Dear Lord",
-        "url": "https://open.spotify.com/album/4szZZ2krox5Qs3XC0lca1r"
-      },
-      "artists": [
-        {
-          "name": "Adeyinka Alaseyori",
-          "url": "https://open.spotify.com/artist/47kN9Eik5yW2KPQciui9ob"
-        }
-      ],
-      "duration_ms": 532062,
-      "name": "Dear Lord",
-      "url": "https://open.spotify.com/track/1GypIZsEmGFqTbmUzkoEf4"
     },
     {
       "added_at": "2026-10-16 00:01:42",
@@ -1491,6 +1491,22 @@
       "duration_ms": 180036,
       "name": "Daddy Daddy",
       "url": "https://open.spotify.com/track/4DPK7ei1j8yglj2trKZKRt"
+    },
+    {
+      "added_at": "2026-10-30 00:01:06",
+      "album": {
+        "name": "Dear Lord",
+        "url": "https://open.spotify.com/album/4szZZ2krox5Qs3XC0lca1r"
+      },
+      "artists": [
+        {
+          "name": "Adeyinka Alaseyori",
+          "url": "https://open.spotify.com/artist/47kN9Eik5yW2KPQciui9ob"
+        }
+      ],
+      "duration_ms": 532062,
+      "name": "Dear Lord",
+      "url": "https://open.spotify.com/track/1GypIZsEmGFqTbmUzkoEf4"
     },
     {
       "added_at": "2026-10-30 00:01:06",
@@ -1531,26 +1547,6 @@
       "duration_ms": 174750,
       "name": "What A Life",
       "url": "https://open.spotify.com/track/4Qd1bY9uaOSL4e1IdLwYow"
-    },
-    {
-      "added_at": "2026-02-20 00:01:25",
-      "album": {
-        "name": "You Are There",
-        "url": "https://open.spotify.com/album/0rFk98XNaIJkoPATUDYCjm"
-      },
-      "artists": [
-        {
-          "name": "Yinka Okeleye",
-          "url": "https://open.spotify.com/artist/0QD66eLbMvlwcjQVUtKpo9"
-        },
-        {
-          "name": "Olamiji Rasheed",
-          "url": "https://open.spotify.com/artist/797ilaBFnTzTvavwB225LX"
-        }
-      ],
-      "duration_ms": 381970,
-      "name": "You Are There",
-      "url": "https://open.spotify.com/track/3EAHBjhFMwuIdAS5FodQTF"
     }
   ],
   "unique_name": "Blessed",

@@ -4,7 +4,7 @@
 
 > All the biggest House &amp; Tech House anthems of right now! Follow us on <a href="https://www.instagram.com/toolroomrecords/">Instagram</a>
 
-425 songs - 21 hr 54 min
+425 songs - 21 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -93,7 +93,7 @@
 | [Diamonds](https://open.spotify.com/track/0y5ZwoP0GHc24ZoP5wUY8o) | [LOVRA](https://open.spotify.com/artist/4fIPBdK4awAR1W14u3v1J5), [Merk \(ITA\)](https://open.spotify.com/artist/7la4AhxS3u92K30Zjg9cDz), [Luca Rezza](https://open.spotify.com/artist/5dJQQmKFxJoEovL4YqImlJ) | [Diamonds](https://open.spotify.com/album/2FXcamZoZvu3XIC7bKOyr0) | 2:53 | 2026-01-30 | 2026-06-20 |
 | [Diet Coke](https://open.spotify.com/track/2AJzSl2iYq7Thk2P535MwI) | [Fallon](https://open.spotify.com/artist/73LVVE6OYOwlXlIJAFNJdR) | [Diet Coke](https://open.spotify.com/album/0TPFuZo9pI9Fvbbx59wHUO) | 2:35 | 2025-10-10 | 2026-02-24 |
 | [Dior \(feat\. Chrystal\)](https://open.spotify.com/track/6PTgSuFz9JqQ1o0jTYOuvX) | [MK](https://open.spotify.com/artist/1yqxFtPHKcGcv6SXZNdyT9), [Chrystal](https://open.spotify.com/artist/5bQ3wFgekuIMIcWJuxkqLK) | [Dior \(feat\. Chrystal\)](https://open.spotify.com/album/2V6yQUv1W4BhCatOQUJkVf) | 2:49 | 2025-07-08 | 2026-01-24 |
-| [Dirty Grooving](https://open.spotify.com/track/22KyXsj6HPzy9VfY93OSr8) | [Julio Navas](https://open.spotify.com/artist/1xTuChuImQkqK7A0aGaZqr), [KPD](https://open.spotify.com/artist/0hfAYH44GGDMvBJ4uGp4u0) | [Dirty Grooving](https://open.spotify.com/album/22Cp4PwH8GYewCMpHtinVk) | 4:35 | 2026-12-18 |  |
+| [Dirty Grooving](https://open.spotify.com/track/22KyXsj6HPzy9VfY93OSr8) | [Julio Navas](https://open.spotify.com/artist/1xTuChuImQkqK7A0aGaZqr), [KPD](https://open.spotify.com/artist/0hfAYH44GGDMvBJ4uGp4u0) | [Dirty Grooving](https://open.spotify.com/album/22Cp4PwH8GYewCMpHtinVk) | 2:33 | 2026-12-18 |  |
 | [Disco Behaviour](https://open.spotify.com/track/2o8dGb8mPyM4ZIsHCZzqTd) | [Lewis John](https://open.spotify.com/artist/3iJcB05if5WPIGvjEaLORb) | [Disco Behaviour](https://open.spotify.com/album/2Vd8g2lvXtujfrdL2mGMza) | 2:39 | 2026-02-13 | 2026-07-18 |
 | [Disco Hammer](https://open.spotify.com/track/7yO6lROS1o8kPPQIYEUYIR) | [Devin Jetski](https://open.spotify.com/artist/5w3dP447XwNHLlWPQI2z3S), [PP Girlfriend](https://open.spotify.com/artist/7oCvOzta8p2njSr9An1NQb) | [Leaders Of The New School 2026 Vol\. 2](https://open.spotify.com/album/7N26ZVAKzJOM48xAqXa45V) | 3:20 | 2026-09-04 | 2026-11-28 |
 | [Discolo](https://open.spotify.com/track/6iJXGliSsbbKTecLKZcAfG) | [Angel Heredia](https://open.spotify.com/artist/6CQEcdCb4eIWDQPxCFfFRN) | [Discolo](https://open.spotify.com/album/3HUZU2vbHaFsGCFI2iLcQA) | 3:28 | 2026-08-21 |  |

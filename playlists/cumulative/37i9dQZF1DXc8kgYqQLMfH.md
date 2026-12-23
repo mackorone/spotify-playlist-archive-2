@@ -4,7 +4,7 @@
 
 > in your lush & lazy era 🪷 cozy beats, comfy self\-care vibes
 
-1,356 songs - 2 day 3 hr 53 min
+1,357 songs - 2 day 3 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -284,7 +284,7 @@
 | [Deep Blue](https://open.spotify.com/track/4N7vzUz5kg4emuU8py5PvZ) | [whiteglass](https://open.spotify.com/artist/6FrISpMCXqXSsCsqhTxnL2) | [Deep Blue](https://open.spotify.com/album/1dx8RWnHxRTuTa9LE3vROE) | 2:27 | 2023-03-16 | 2023-11-11 |
 | [Deep Breaths](https://open.spotify.com/track/24tCFs2DAT3Js3kBBalhb0) | [cxlt.](https://open.spotify.com/artist/1TFqjcoVis5TzVQxrHMSfA), [amies](https://open.spotify.com/artist/2zNmlxTlRfyMAAifd2f71Q) | [Deep Breaths](https://open.spotify.com/album/1tDzraOZEOGevw4RcTLrS0) | 3:02 | 2024-10-04 | 2025-01-11 |
 | [desert lake](https://open.spotify.com/track/2CNhdFBEzpNIDqkjBew6kN) | [lilibu](https://open.spotify.com/artist/2GAEdgtVHrKsjcHqwUFjpI) | [desert lake](https://open.spotify.com/album/3OAgQupxAFu4mj82cmUUWe) | 2:18 | 2026-05-07 |  |
-| [desolate thoughts](https://open.spotify.com/track/5UTA2RsJzamlzcQ2D31tot) | [haywrd](https://open.spotify.com/artist/4jiNvORz8mylbBeFZqVGVT) | [desolate thoughts](https://open.spotify.com/album/7edKGHSJt3xjbFudBJ3yYA) | 2:44 | 2026-12-11 |  |
+| [desolate thoughts](https://open.spotify.com/track/5UTA2RsJzamlzcQ2D31tot) | [haywrd](https://open.spotify.com/artist/4jiNvORz8mylbBeFZqVGVT) | [desolate thoughts](https://open.spotify.com/album/7edKGHSJt3xjbFudBJ3yYA) | 2:44 | 2026-12-11 | 2026-12-23 |
 | [Dew](https://open.spotify.com/track/6gbLL8NhpJ4PVTvII1MWp7) | [Indigo Songs](https://open.spotify.com/artist/2BWhKXeKs6nnuRF8Z7v7Mj) | [Dew](https://open.spotify.com/album/5KpuEUwL4XynImLdxGg8c4) | 2:19 | 2026-01-30 |  |
 | [Dewdrop Lemonade](https://open.spotify.com/track/4SKRNfT7WI73MJho3suqYl) | [Blackburri](https://open.spotify.com/artist/5FcsuAQwO56qMIZTFei6x1) | [Dewdrop Lemonade](https://open.spotify.com/album/1sn5fGZMA3XAEp7rSv9GMY) | 3:26 | 2021-11-10 | 2023-01-20 |
 | [Di Vibes](https://open.spotify.com/track/6IJnra0kE1vmJACs3i6ndb) | [Mixtus](https://open.spotify.com/artist/2iAb3BfKnswIVev8Z9BpR3) | [Di Vibes](https://open.spotify.com/album/1DBVUgN89KxsMi9bJ7qMFT) | 2:21 | 2021-11-10 | 2022-10-29 |
@@ -1264,6 +1264,7 @@
 | [Underwater](https://open.spotify.com/track/78lEAnMeOms1c1FXioIeeu) | [Hz.](https://open.spotify.com/artist/59HCGLavl7XxBSiAdB2L8j), [Epifania](https://open.spotify.com/artist/47OYz3d3DvnXpfaJ7i0z6b), [Funcc.](https://open.spotify.com/artist/3vAvHFXAMYvfj5AO2CoYyX) | [Underwater](https://open.spotify.com/album/12UhzmLUAd5IF165Hl3jSv) | 2:22 | 2021-11-10 | 2022-07-29 |
 | [Underwater Love](https://open.spotify.com/track/7arGIO8om7TdI0ymebjmk9) | [Mood Officer](https://open.spotify.com/artist/6juoGFVxluu8uqkpmugdF5), [Casual Chill](https://open.spotify.com/artist/2NDHujf9zYxhdC7RxXt4Jq) | [Underwater Love](https://open.spotify.com/album/3LFHHn0ktXn1rcd4Xtegtc) | 2:00 | 2022-10-28 | 2023-10-06 |
 | [Union Station](https://open.spotify.com/track/4sW9IMneuWCFGj3bZDbDcM) | [Calm Like Carl](https://open.spotify.com/artist/4yliz9yN6pHtswgNVEjiw0) | [Astor Place](https://open.spotify.com/album/71nfxEIhkcqhV2oI7o14Ha) | 2:06 | 2021-11-10 | 2023-03-02 |
+| [unpacked](https://open.spotify.com/track/0X9vno6tp3pIYzpcOJHks0) | [Breezonic](https://open.spotify.com/artist/6dcAuzmzyzfUfwRyT2CIXb) | [unpacked](https://open.spotify.com/album/1b0bolEi1MFDwZTLNXAJZI) | 2:14 | 2026-12-18 |  |
 | [untangled](https://open.spotify.com/track/6TVxYnAVr3jDo9J71rvVMF) | [bax iv](https://open.spotify.com/artist/0JZZhhFnYFY5c4mDXTgj42) | [untangled](https://open.spotify.com/album/1xJFH8xUQnW9immZFIDBvL) | 2:07 | 2025-08-20 |  |
 | [until we meet again](https://open.spotify.com/track/4WwnDyJgETzTG7tjHdlM27) | [LVTA](https://open.spotify.com/artist/3xoLUBE5kWiGDw1Dgp8Fcf) | [until we meet again](https://open.spotify.com/album/1uMajXkpkeVrHAwJd3DKTR) | 2:05 | 2023-12-08 | 2025-07-16 |
 | [Untold Desires](https://open.spotify.com/track/7iylZC6ZfsVSg36NlyXJay) | [Finera](https://open.spotify.com/artist/4qSQK3nJNme4sjc8r4qp4g) | [Untold Desires](https://open.spotify.com/album/1mfum6OJjEW0zuy7FYyIu1) | 3:11 | 2021-11-10 | 2022-08-19 |

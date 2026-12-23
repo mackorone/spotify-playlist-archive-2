@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 106573,
+  "num_followers": 106581,
   "original_name": "This Is Suzan & Freek",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aycagAAAAAD5w8narDfU0U1HDS9pKI2l",
+  "snapshot_id": "ayhsAAAAAACS74H+rDKCD8Lxr2zjO7M+",
   "tracks": [
     {
       "added_at": null,
@@ -100,9 +100,9 @@
           "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
         }
       ],
-      "duration_ms": 206938,
-      "name": "Vaders & Moeders",
-      "url": "https://open.spotify.com/track/77Q36rQQxPruhT2npadwgr"
+      "duration_ms": 130666,
+      "name": "Alleen",
+      "url": "https://open.spotify.com/track/1wUDxkCx1zJZLYz71Z5k9g"
     },
     {
       "added_at": null,
@@ -164,9 +164,9 @@
           "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
         }
       ],
-      "duration_ms": 130666,
-      "name": "Alleen",
-      "url": "https://open.spotify.com/track/1wUDxkCx1zJZLYz71Z5k9g"
+      "duration_ms": 206938,
+      "name": "Vaders & Moeders",
+      "url": "https://open.spotify.com/track/77Q36rQQxPruhT2npadwgr"
     },
     {
       "added_at": null,
@@ -252,9 +252,9 @@
           "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
         }
       ],
-      "duration_ms": 201903,
-      "name": "Dromen In Kleur",
-      "url": "https://open.spotify.com/track/2KqRs4eFBBo4xkZWbZhGPc"
+      "duration_ms": 146471,
+      "name": "Weg Van Jou",
+      "url": "https://open.spotify.com/track/5WvPd0VhOqp3Mmxua6PfCd"
     },
     {
       "added_at": null,
@@ -316,9 +316,9 @@
           "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
         }
       ],
-      "duration_ms": 146471,
-      "name": "Weg Van Jou",
-      "url": "https://open.spotify.com/track/5WvPd0VhOqp3Mmxua6PfCd"
+      "duration_ms": 201903,
+      "name": "Dromen In Kleur",
+      "url": "https://open.spotify.com/track/2KqRs4eFBBo4xkZWbZhGPc"
     },
     {
       "added_at": null,
@@ -487,22 +487,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Beste Zangers Seizoen 2020 (Suzan & Freek)",
-        "url": "https://open.spotify.com/album/1WN1OQhwJ4yOjZlVWgUxFo"
-      },
-      "artists": [
-        {
-          "name": "Suzan & Freek",
-          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
-        }
-      ],
-      "duration_ms": 203013,
-      "name": "De Helft Van Wat Je Doet",
-      "url": "https://open.spotify.com/track/7f2rMSEF8WLqcbd6tvwlH1"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Glass House Sessions",
         "url": "https://open.spotify.com/album/10d5ZDkdrat8nyLmUvcgYc"
       },
@@ -515,6 +499,22 @@
       "duration_ms": 191513,
       "name": "Altijd Wel Iemand",
       "url": "https://open.spotify.com/track/1wRIRVwfQS1rE99l0owSjc"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Beste Zangers Seizoen 2020 (Suzan & Freek)",
+        "url": "https://open.spotify.com/album/1WN1OQhwJ4yOjZlVWgUxFo"
+      },
+      "artists": [
+        {
+          "name": "Suzan & Freek",
+          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
+        }
+      ],
+      "duration_ms": 203013,
+      "name": "De Helft Van Wat Je Doet",
+      "url": "https://open.spotify.com/track/7f2rMSEF8WLqcbd6tvwlH1"
     },
     {
       "added_at": null,
@@ -551,22 +551,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Beste Zangers Seizoen 2020 (Suzan & Freek)",
-        "url": "https://open.spotify.com/album/1WN1OQhwJ4yOjZlVWgUxFo"
-      },
-      "artists": [
-        {
-          "name": "Suzan & Freek",
-          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
-        }
-      ],
-      "duration_ms": 211550,
-      "name": "'t Geeft Niet",
-      "url": "https://open.spotify.com/track/2kWjR4AwkP46dDV7WuEYEI"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Liefde Voor Muziek 2022",
         "url": "https://open.spotify.com/album/3sj3oTFpGrwbIVxNiUROZX"
       },
@@ -579,6 +563,22 @@
       "duration_ms": 213093,
       "name": "Dit Is Voor Jou - Uit Liefde Voor Muziek",
       "url": "https://open.spotify.com/track/2X8NkOztikX2ilO0QkeLvl"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Beste Zangers Seizoen 2020 (Suzan & Freek)",
+        "url": "https://open.spotify.com/album/1WN1OQhwJ4yOjZlVWgUxFo"
+      },
+      "artists": [
+        {
+          "name": "Suzan & Freek",
+          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
+        }
+      ],
+      "duration_ms": 211550,
+      "name": "'t Geeft Niet",
+      "url": "https://open.spotify.com/track/2kWjR4AwkP46dDV7WuEYEI"
     },
     {
       "added_at": null,
@@ -615,22 +615,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Beste Zangers Seizoen 2020 (Suzan & Freek)",
-        "url": "https://open.spotify.com/album/1WN1OQhwJ4yOjZlVWgUxFo"
-      },
-      "artists": [
-        {
-          "name": "Suzan & Freek",
-          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
-        }
-      ],
-      "duration_ms": 171237,
-      "name": "Straks Is Het Te Laat",
-      "url": "https://open.spotify.com/track/7EDgU3nwMkU9YesCHKz6Io"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Liefde Voor Muziek 2022",
         "url": "https://open.spotify.com/album/3sj3oTFpGrwbIVxNiUROZX"
       },
@@ -643,6 +627,22 @@
       "duration_ms": 198663,
       "name": "Genoten - Uit Liefde Voor Muziek",
       "url": "https://open.spotify.com/track/4Xcb21WNsntJfKAeyPTf3V"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Beste Zangers Seizoen 2020 (Suzan & Freek)",
+        "url": "https://open.spotify.com/album/1WN1OQhwJ4yOjZlVWgUxFo"
+      },
+      "artists": [
+        {
+          "name": "Suzan & Freek",
+          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
+        }
+      ],
+      "duration_ms": 171237,
+      "name": "Straks Is Het Te Laat",
+      "url": "https://open.spotify.com/track/7EDgU3nwMkU9YesCHKz6Io"
     },
     {
       "added_at": null,
@@ -679,6 +679,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Liefde Voor Muziek 2022",
+        "url": "https://open.spotify.com/album/3sj3oTFpGrwbIVxNiUROZX"
+      },
+      "artists": [
+        {
+          "name": "Suzan & Freek",
+          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
+        }
+      ],
+      "duration_ms": 162760,
+      "name": "Waarom - Uit Liefde Voor Muziek",
+      "url": "https://open.spotify.com/track/0BqpBJqJSuWOFfZG87qSYe"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Beste Zangers Seizoen 2020 (Suzan & Freek)",
         "url": "https://open.spotify.com/album/1WN1OQhwJ4yOjZlVWgUxFo"
       },
@@ -695,22 +711,6 @@
       "duration_ms": 218028,
       "name": "Lampedusa",
       "url": "https://open.spotify.com/track/6inAiQLdh6IVzBBrAGaO1I"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Liefde Voor Muziek 2022",
-        "url": "https://open.spotify.com/album/3sj3oTFpGrwbIVxNiUROZX"
-      },
-      "artists": [
-        {
-          "name": "Suzan & Freek",
-          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
-        }
-      ],
-      "duration_ms": 162760,
-      "name": "Waarom - Uit Liefde Voor Muziek",
-      "url": "https://open.spotify.com/track/0BqpBJqJSuWOFfZG87qSYe"
     },
     {
       "added_at": null,

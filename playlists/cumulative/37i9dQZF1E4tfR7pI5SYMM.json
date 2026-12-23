@@ -644,7 +644,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 189333,
       "name": "Ain't gonna happen",
       "url": "https://open.spotify.com/track/4rKjrEIH9GxPG3xoxSoFom"
@@ -860,7 +860,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 311931,
       "name": "Alla Vill Till Himlen",
       "url": "https://open.spotify.com/track/3cMHMxq4eQI28ZlqdrROZ6"
@@ -1192,7 +1192,7 @@
       ],
       "date_added": "2026-07-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 220000,
       "name": "Apache",
       "url": "https://open.spotify.com/track/4IgoUMRncx2KtiaZy9Iv4w"
@@ -1294,7 +1294,7 @@
       ],
       "date_added": "2026-09-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-21",
+      "date_removed": null,
       "duration_ms": 228150,
       "name": "Arvidsjaur",
       "url": "https://open.spotify.com/track/0Bziz2o8iBriC8mTfloP2C"
@@ -2984,7 +2984,7 @@
       ],
       "date_added": "2026-06-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 216756,
       "name": "Carry The Light",
       "url": "https://open.spotify.com/track/01QlANmhnuBGjN4ZzACMhR"
@@ -3186,6 +3186,24 @@
       "duration_ms": 306166,
       "name": "Chic Apocalypse",
       "url": "https://open.spotify.com/track/702VdZA9EvqueXT4a1OrvI"
+    },
+    {
+      "album": {
+        "name": "Chili",
+        "url": "https://open.spotify.com/album/4qCUdl5KPmde3u3LwdcZuq"
+      },
+      "artists": [
+        {
+          "name": "Flaatten",
+          "url": "https://open.spotify.com/artist/0QWM3t6WJY9tKLp0ClMF4C"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209142,
+      "name": "Chili",
+      "url": "https://open.spotify.com/track/7sSKJNXkU4Km8q3vp2wJJJ"
     },
     {
       "album": {
@@ -3560,7 +3578,7 @@
       ],
       "date_added": "2026-10-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 201996,
       "name": "Complaining",
       "url": "https://open.spotify.com/track/3GHf6JZCs41fBZXTrbWQzO"
@@ -4490,7 +4508,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 292500,
       "name": "Det \u00e4r fan inte b\u00e4ttre",
       "url": "https://open.spotify.com/track/2UevlKe2tuxzjYtrFpEo1y"
@@ -4840,7 +4858,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 198765,
       "name": "Do As I Do",
       "url": "https://open.spotify.com/track/2ZQKK2ivat6J4nK0xe6aMI"
@@ -4894,7 +4912,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 285400,
       "name": "Do What You Do",
       "url": "https://open.spotify.com/track/7pKmzz47bY2aINTsJWhix4"
@@ -4912,7 +4930,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 231808,
       "name": "Do You Remember",
       "url": "https://open.spotify.com/track/3Mkwbxqb9xDTSSBzEevOS5"
@@ -5330,7 +5348,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 212750,
       "name": "Drinks Up",
       "url": "https://open.spotify.com/track/4zO97e4gquvJirgcV32ahx"
@@ -7298,7 +7316,7 @@
       ],
       "date_added": "2026-10-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 287093,
       "name": "Freedom Train",
       "url": "https://open.spotify.com/track/0IVL6MQf06qVBawKCN6l39"
@@ -7388,7 +7406,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 139000,
       "name": "Fucka Det Opp",
       "url": "https://open.spotify.com/track/5iEGcUqLqIcAURV1rnqWIe"
@@ -7622,7 +7640,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 218806,
       "name": "Get Used to This",
       "url": "https://open.spotify.com/track/0smclYDAgpW35M0PjL73kw"
@@ -7738,7 +7756,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-21",
+      "date_removed": null,
       "duration_ms": 248451,
       "name": "Goddess",
       "url": "https://open.spotify.com/track/7unT6Ykkw38roexHf453ur"
@@ -8460,7 +8478,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 126226,
       "name": "Hey Now Honey - 2023 Remaster",
       "url": "https://open.spotify.com/track/1pD0KTRkta1feOk3tuDnNL"
@@ -9008,7 +9026,7 @@
       ],
       "date_added": "2026-10-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 204999,
       "name": "Hvis jeg f\u00e5r lov",
       "url": "https://open.spotify.com/track/0442X9eSmosvLUvC2hgL8V"
@@ -9376,7 +9394,7 @@
       ],
       "date_added": "2026-07-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-15",
+      "date_removed": null,
       "duration_ms": 189899,
       "name": "I wanna feel like an Animal",
       "url": "https://open.spotify.com/track/2pj1FkIeSO102FUof0vd7E"
@@ -9538,7 +9556,7 @@
       ],
       "date_added": "2026-12-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 252128,
       "name": "Idiot",
       "url": "https://open.spotify.com/track/0l5KxjsbRHfV0YweyeZf9T"
@@ -10028,7 +10046,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-30",
+      "date_removed": null,
       "duration_ms": 167285,
       "name": "Iron Line",
       "url": "https://open.spotify.com/track/4NVfZCQJskqECiopkrCFws"
@@ -10476,7 +10494,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 203936,
       "name": "Kanskje Litt Dumt at Det Kom Menneska",
       "url": "https://open.spotify.com/track/1okpt9RGM0DAizBMBCJzXZ"
@@ -11378,7 +11396,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 87251,
       "name": "Life In Prison",
       "url": "https://open.spotify.com/track/1fZgTjAaFx0KJRhbmtU09N"
@@ -12140,7 +12158,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 199578,
       "name": "Mamma Africa",
       "url": "https://open.spotify.com/track/6Xk6wl1An7cH9RRpKIBdr9"
@@ -12248,7 +12266,7 @@
       ],
       "date_added": "2026-08-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 227600,
       "name": "Mannen i speilet",
       "url": "https://open.spotify.com/track/2XMkSnJrJwg7NbkJaiYFXY"
@@ -12782,7 +12800,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 259527,
       "name": "Military Monarchie",
       "url": "https://open.spotify.com/track/2bBv4ME3mssMYzJgbshkLW"
@@ -14380,7 +14398,7 @@
       ],
       "date_added": "2026-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 273066,
       "name": "N\u00e6turs\u00f3l",
       "url": "https://open.spotify.com/track/1VcUv115fw1EekXOsdSEF8"
@@ -14612,6 +14630,24 @@
       "duration_ms": 246088,
       "name": "Old Heart Falls",
       "url": "https://open.spotify.com/track/2wruwMp8j02epUMpj6CKOA"
+    },
+    {
+      "album": {
+        "name": "Country Western",
+        "url": "https://open.spotify.com/album/7gQlfgtD9lt3g6RjwUFPxY"
+      },
+      "artists": [
+        {
+          "name": "Simone Vignini",
+          "url": "https://open.spotify.com/artist/2nJ85JfXrhJCBmEhkGlMaU"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 127714,
+      "name": "Old Shaggy Dog",
+      "url": "https://open.spotify.com/track/1FKA5kHqZ0RL8daeL2E3vB"
     },
     {
       "album": {
@@ -15768,7 +15804,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 218873,
       "name": "PO\u0141AMANE R\u0118CE",
       "url": "https://open.spotify.com/track/5Y0Sw7E7Ftw2YjqIs5VH1M"
@@ -16198,7 +16234,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 230357,
       "name": "Red",
       "url": "https://open.spotify.com/track/3wIZA8RgVwy8MCZ8FbbmjL"
@@ -16612,7 +16648,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 270360,
       "name": "Rosa mi Rosa.",
       "url": "https://open.spotify.com/track/5d9811g7OoYF2gM5Cpp728"
@@ -17726,7 +17762,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 158500,
       "name": "Small Hands",
       "url": "https://open.spotify.com/track/5n1HIK0ojoOtRt4uCvYfur"
@@ -18482,7 +18518,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 238000,
       "name": "Stikk Av",
       "url": "https://open.spotify.com/track/7lhF3iYxfrHxxWrsdLnNxE"
@@ -19120,7 +19156,7 @@
       ],
       "date_added": "2026-10-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 287413,
       "name": "Take Me for a While - Edition 2022",
       "url": "https://open.spotify.com/track/3nMqFVYcktz5ZVxa4clYb7"
@@ -22466,7 +22502,7 @@
       ],
       "date_added": "2026-01-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 286750,
       "name": "Vortex",
       "url": "https://open.spotify.com/track/4f2s8tjc9RB3yDkLnyWdbG"
@@ -23718,6 +23754,24 @@
       "duration_ms": 237576,
       "name": "You Know What!",
       "url": "https://open.spotify.com/track/6n9YgVTWnNEHXYyLpJ3TFJ"
+    },
+    {
+      "album": {
+        "name": "You Say Yes",
+        "url": "https://open.spotify.com/album/0YexB2VJ9HZGdO5EhyCZd0"
+      },
+      "artists": [
+        {
+          "name": "Armin F.",
+          "url": "https://open.spotify.com/artist/6J7s0zqShr52v68ASUClSm"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219295,
+      "name": "You Say Yes",
+      "url": "https://open.spotify.com/track/1FICm0MFe8flQ9BTwU0tul"
     },
     {
       "album": {

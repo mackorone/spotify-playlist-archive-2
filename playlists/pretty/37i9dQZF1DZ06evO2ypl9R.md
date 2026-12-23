@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2ypl9R.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,977 likes - 50 songs - 4 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,978 likes - 50 songs - 4 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,8 +13,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2ypl9R.md) - [plain]
 | 3 | [Dionne](https://open.spotify.com/track/3SocpdBxeWEwfvXrMrP9is) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Dionne / What Gets You High?](https://open.spotify.com/album/1YZPa1oZN6tpuPCt26V15H) | 4:16 |
 | 4 | [Eminesence \- Yoruba Soul Mix](https://open.spotify.com/track/33K98Xp6WFHwGO9gugW16F) | [Vince Watson](https://open.spotify.com/artist/2Y3cH3SUZL9XKfKD3novXt), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Eminesence \- The Mixes](https://open.spotify.com/album/2TXM8SqZdBwghajTbatSnc) | 5:46 |
 | 5 | [Envision \- Âme Remix](https://open.spotify.com/track/7IXVjnFnFsGQ21qBV3Uo1T) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY), [Âme](https://open.spotify.com/artist/5muFO8VqYRCRW13EkvX564) | [Envision Remixes](https://open.spotify.com/album/6h5GzvE8M453rbfa8NKjwK) | 9:16 |
-| 6 | [Crazy You](https://open.spotify.com/track/6rnJ7OaRmyLR0UjrRxB0Ul) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Rewind, Vol\. 5](https://open.spotify.com/album/2tojNsBrVyIrbujdDHnJZR) | 3:58 |
-| 7 | [Jus Anuda Groove \- Mixed](https://open.spotify.com/track/1ftQClf6GGSbJQFRQIngls) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [DJ\-Kicks: Dam Swindle](https://open.spotify.com/album/7oF01FA14u4pTaWzqEk0UI) | 1:48 |
+| 6 | [Jus Anuda Groove \- Mixed](https://open.spotify.com/track/1ftQClf6GGSbJQFRQIngls) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [DJ\-Kicks: Dam Swindle](https://open.spotify.com/album/7oF01FA14u4pTaWzqEk0UI) | 1:48 |
+| 7 | [Crazy You](https://open.spotify.com/track/6rnJ7OaRmyLR0UjrRxB0Ul) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Rewind, Vol\. 5](https://open.spotify.com/album/2tojNsBrVyIrbujdDHnJZR) | 3:58 |
 | 8 | [Black Woman Cry](https://open.spotify.com/track/29Sx0bBroYHeykh7xSNdmD) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Spectrum](https://open.spotify.com/album/4AlX0Yp66zFqstaHqFfJb5) | 8:34 |
 | 9 | [Tom's Bar](https://open.spotify.com/track/6etoe7269ZeOzKzVrVeJkL) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [MOSS](https://open.spotify.com/album/692Z1gSYO1nWLKgSNrw74p) | 4:10 |
 | 10 | [My Reflection](https://open.spotify.com/track/1vQstVQMpgM26zzHUyoDTA) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Elements Beyond](https://open.spotify.com/album/79pDy8vTsmo53S0hojCVDw) | 5:24 |
@@ -54,9 +54,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2ypl9R.md) - [plain]
 | 44 | [Sistagurl](https://open.spotify.com/track/6Uj6lckV30styenVEpFRmM) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Prism EP](https://open.spotify.com/album/4g4EPRLPyJClFMfvWf8Kby) | 5:40 |
 | 45 | [A Day Without U](https://open.spotify.com/track/5v5nbBMc1XDmIh2LML9HLA) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Pyrography](https://open.spotify.com/album/0PHAAYBLx48pTXnYe5EsKH) | 3:37 |
 | 46 | [Let's Invade the Amazon \- Yoruba Soul Mix](https://open.spotify.com/track/6hROPCDD7DlEZxkbNgwAvc) | [Casbah 73](https://open.spotify.com/artist/29lFQpdKkzFsFqdl3XRQ56), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Let's Invade the Amazon \(Yoruba Soul Mix\)](https://open.spotify.com/album/2zFcTO9Yd78diFJHqXE9DL) | 6:22 |
-| 47 | [Moon In Daylight](https://open.spotify.com/track/3GVlEZB6GERFuXtPCSC87j) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Basic Sketches For Beginners](https://open.spotify.com/album/52jbKRpd9w9aw47fKQckOF) | 6:56 |
-| 48 | [Cosmic Signs](https://open.spotify.com/track/5fmqznIjOJS050oRCHAUCw) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Dedication EP](https://open.spotify.com/album/0co2Fp51ywLHgX8sEl62qX) | 3:13 |
-| 49 | [Barking Tree's \(Lucan's Song\)](https://open.spotify.com/track/01uMGZ2zVBTUQ0vj1DY76f) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Peacock](https://open.spotify.com/album/0RIV2W7BAw6pswlV30MpAs) | 1:38 |
-| 50 | [Syrundipetty](https://open.spotify.com/track/1TCadeu1dkZ4kEnrHY2Ndn) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [The Quieter You Become, the More You Hear](https://open.spotify.com/album/4wbEw7e3nKisTnmXUaVGEO) | 3:42 |
+| 47 | [Cosmic Signs](https://open.spotify.com/track/5fmqznIjOJS050oRCHAUCw) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Dedication EP](https://open.spotify.com/album/0co2Fp51ywLHgX8sEl62qX) | 3:13 |
+| 48 | [Music For The Gods](https://open.spotify.com/track/60mWMUdenqnSjEqPVOpomd) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Aquarian Moon](https://open.spotify.com/album/7L9DbyxlXNlTwrtsVBTYuy) | 6:40 |
+| 49 | [Moon In Daylight](https://open.spotify.com/track/3GVlEZB6GERFuXtPCSC87j) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Basic Sketches For Beginners](https://open.spotify.com/album/52jbKRpd9w9aw47fKQckOF) | 6:56 |
+| 50 | [Barking Tree's \(Lucan's Song\)](https://open.spotify.com/track/01uMGZ2zVBTUQ0vj1DY76f) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Peacock](https://open.spotify.com/album/0RIV2W7BAw6pswlV30MpAs) | 1:38 |
 
-Snapshot ID: `aycagAAAAAAQjMKHj/42VKbU8NyncJkA`
+Snapshot ID: `ayhsAAAAAABuJkZz+vzOQeT29rdRvSlx`

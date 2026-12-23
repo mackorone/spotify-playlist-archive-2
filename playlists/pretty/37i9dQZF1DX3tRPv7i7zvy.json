@@ -1,6 +1,6 @@
 {
   "description": "We Outsideeeee!",
-  "num_followers": 24404,
+  "num_followers": 24435,
   "original_name": "Abonten ",
   "owner": {
     "name": "Spotify",
@@ -915,26 +915,6 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "Where Do We Go From Here",
-        "url": "https://open.spotify.com/album/0amZp5xPOzIaq0LqhhP5xD"
-      },
-      "artists": [
-        {
-          "name": "KiDi",
-          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
-        },
-        {
-          "name": "Sarkodie",
-          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
-        }
-      ],
-      "duration_ms": 143119,
-      "name": "IDK (with Sarkodie)",
-      "url": "https://open.spotify.com/track/1GHsOfL6Sx8NxKHSEbpVpr"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
         "name": "Aso II",
         "url": "https://open.spotify.com/album/4b5WPLK3aUss1Thmu6v6HQ"
       },
@@ -955,6 +935,26 @@
       "duration_ms": 266967,
       "name": "Aso II",
       "url": "https://open.spotify.com/track/2OAZTmQH3HwsVzDYeK3LDw"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
+        "name": "Where Do We Go From Here",
+        "url": "https://open.spotify.com/album/0amZp5xPOzIaq0LqhhP5xD"
+      },
+      "artists": [
+        {
+          "name": "KiDi",
+          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
+        },
+        {
+          "name": "Sarkodie",
+          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
+        }
+      ],
+      "duration_ms": 143119,
+      "name": "IDK (with Sarkodie)",
+      "url": "https://open.spotify.com/track/1GHsOfL6Sx8NxKHSEbpVpr"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -1015,6 +1015,22 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
+        "name": "TRAPEEZIUM",
+        "url": "https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD"
+      },
+      "artists": [
+        {
+          "name": "MANAMEPEE",
+          "url": "https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk"
+        }
+      ],
+      "duration_ms": 131094,
+      "name": "Aba Jane",
+      "url": "https://open.spotify.com/track/6Av0AzALj5GnUJvWqIlIWu"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
         "name": "See What We've Done",
         "url": "https://open.spotify.com/album/5joD3BWyBtdMgOWX0HfT42"
       },
@@ -1047,22 +1063,6 @@
       "duration_ms": 176000,
       "name": "Monica",
       "url": "https://open.spotify.com/track/5gL8d9dzG8wU4BYgJOGy0B"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
-        "name": "TRAPEEZIUM",
-        "url": "https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD"
-      },
-      "artists": [
-        {
-          "name": "MANAMEPEE",
-          "url": "https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk"
-        }
-      ],
-      "duration_ms": 131094,
-      "name": "Aba Jane",
-      "url": "https://open.spotify.com/track/6Av0AzALj5GnUJvWqIlIWu"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -1115,26 +1115,6 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "Antigua",
-        "url": "https://open.spotify.com/album/3iKbSXJNFlKqgAzzFxlEZN"
-      },
-      "artists": [
-        {
-          "name": "Sarkodie",
-          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
-        },
-        {
-          "name": "King Promise",
-          "url": "https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf"
-        }
-      ],
-      "duration_ms": 196192,
-      "name": "Antigua",
-      "url": "https://open.spotify.com/track/5ZCRfow7u1txLEVETJFvMk"
-    },
-    {
-      "added_at": "2026-12-09 14:13:27",
-      "album": {
         "name": "Sweet",
         "url": "https://open.spotify.com/album/4BA5Fi5KDPF710kQmsn78u"
       },
@@ -1151,6 +1131,26 @@
       "duration_ms": 173572,
       "name": "Sweet",
       "url": "https://open.spotify.com/track/5mRnNyJe2gVLmnwdTBgT2O"
+    },
+    {
+      "added_at": "2026-12-09 14:13:27",
+      "album": {
+        "name": "Antigua",
+        "url": "https://open.spotify.com/album/3iKbSXJNFlKqgAzzFxlEZN"
+      },
+      "artists": [
+        {
+          "name": "Sarkodie",
+          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
+        },
+        {
+          "name": "King Promise",
+          "url": "https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf"
+        }
+      ],
+      "duration_ms": 196192,
+      "name": "Antigua",
+      "url": "https://open.spotify.com/track/5ZCRfow7u1txLEVETJFvMk"
     },
     {
       "added_at": "2026-12-09 14:13:27",
@@ -1203,18 +1203,22 @@
     {
       "added_at": "2026-12-09 14:13:27",
       "album": {
-        "name": "We Deh Inside",
-        "url": "https://open.spotify.com/album/6J0SP2HLnih6IHlEPOutts"
+        "name": "Shame On Dem",
+        "url": "https://open.spotify.com/album/7e1ZpUgzebyWwuZNTx8Rb7"
       },
       "artists": [
+        {
+          "name": "Bankulli",
+          "url": "https://open.spotify.com/artist/5vaAZTnLCHp0garbEDlorS"
+        },
         {
           "name": "Shatta Wale",
           "url": "https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI"
         }
       ],
-      "duration_ms": 224026,
-      "name": "We Deh Inside",
-      "url": "https://open.spotify.com/track/1ggelQKWMb1pBGcbRm72iC"
+      "duration_ms": 190107,
+      "name": "Shame On Dem",
+      "url": "https://open.spotify.com/track/5sGTOKaF4RdSZQky9zQlJw"
     }
   ],
   "unique_name": "Abonten ",

@@ -186,7 +186,7 @@
       ],
       "date_added": "2026-08-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 217161,
       "name": "1990",
       "url": "https://open.spotify.com/track/5iSyPFZyJUh6Dedbg6Gpvq"
@@ -2337,6 +2337,24 @@
     },
     {
       "album": {
+        "name": "Balewala",
+        "url": "https://open.spotify.com/album/6t5GzhlvN724Ng52zRvZv6"
+      },
+      "artists": [
+        {
+          "name": "Loonie",
+          "url": "https://open.spotify.com/artist/552jNI1kUtB1FPRZFliQxc"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 311752,
+      "name": "Balewala",
+      "url": "https://open.spotify.com/track/5DsAYK3STPu8srYNX4SXfU"
+    },
+    {
+      "album": {
         "name": "Balisong (Transformed)",
         "url": "https://open.spotify.com/album/2e0sfb67QiHlZOjWVQ6Jmt"
       },
@@ -4112,7 +4130,7 @@
       ],
       "date_added": "2023-01-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 188976,
       "name": "City Girl",
       "url": "https://open.spotify.com/track/2vnd3JVvcLs2LxRFwC6mKu"
@@ -4246,7 +4264,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 250000,
       "name": "Co-Pilot",
       "url": "https://open.spotify.com/track/3q2Sp5xZP5nvBbmIQTxvYA"
@@ -7278,7 +7296,7 @@
       ],
       "date_added": "2025-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 303157,
       "name": "Gangsta Baby (feat. Baby G)",
       "url": "https://open.spotify.com/track/09xIqJ9tfDYHJvvBIbHgTB"
@@ -20644,6 +20662,28 @@
       "duration_ms": 196170,
       "name": "Tamed-Dashed",
       "url": "https://open.spotify.com/track/1zoyteFQmeUUqyOl2Xznpy"
+    },
+    {
+      "album": {
+        "name": "Ultrasound",
+        "url": "https://open.spotify.com/album/20Y13ur8JoRau2UH1WcVZO"
+      },
+      "artists": [
+        {
+          "name": "Loonie",
+          "url": "https://open.spotify.com/artist/552jNI1kUtB1FPRZFliQxc"
+        },
+        {
+          "name": "Quest",
+          "url": "https://open.spotify.com/artist/4N7VMCvYd9Reh5bJLnRVzY"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255386,
+      "name": "Tao Lang",
+      "url": "https://open.spotify.com/track/3rIsR2jKs5Tntk0621jFW8"
     },
     {
       "album": {

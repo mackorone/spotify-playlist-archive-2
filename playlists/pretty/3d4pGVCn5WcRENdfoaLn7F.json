@@ -1,12 +1,12 @@
 {
   "description": "These are some independent alternative rock bands you need to hear. Updated weekly.",
-  "num_followers": 992,
+  "num_followers": 1006,
   "original_name": "Unsigned Alternative Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAEQXIppNRtyLqAKOeOeIYbkoVzQ4qP",
+  "snapshot_id": "AAAERqi1/dUHt/MdCiMz8wZGW3YtAzmI",
   "tracks": [
     {
       "added_at": "2026-02-16 17:21:01",
@@ -999,6 +999,86 @@
       "duration_ms": 172290,
       "name": "All Girls Are The Same - Cover Version",
       "url": "https://open.spotify.com/track/0CZbCAmLMWoFW2EKqyu8mv"
+    },
+    {
+      "added_at": "2026-12-22 15:58:18",
+      "album": {
+        "name": "Funeral Season",
+        "url": "https://open.spotify.com/album/7cgfaAq5RB7qSVxH1yAVJ9"
+      },
+      "artists": [
+        {
+          "name": "Resident Hero",
+          "url": "https://open.spotify.com/artist/6ov0ZOdwUGfWOPPP1DhfzY"
+        }
+      ],
+      "duration_ms": 224072,
+      "name": "Funeral Season",
+      "url": "https://open.spotify.com/track/6T1f9aEXj3P7lp1Eb0YLdh"
+    },
+    {
+      "added_at": "2026-12-22 16:48:34",
+      "album": {
+        "name": "If I'm James Dean, You're Audrey Hepburn",
+        "url": "https://open.spotify.com/album/5qMRcGq5Mi2sRpnS2QZMH3"
+      },
+      "artists": [
+        {
+          "name": "Andrew Wilson",
+          "url": "https://open.spotify.com/artist/7nJeosmDpSeqMG1gjzuRLk"
+        }
+      ],
+      "duration_ms": 236406,
+      "name": "If I'm James Dean, You're Audrey Hepburn",
+      "url": "https://open.spotify.com/track/5JoVGZVHWEw9YX29Q9qoR0"
+    },
+    {
+      "added_at": "2026-12-22 20:47:44",
+      "album": {
+        "name": "Blue Collar Prison",
+        "url": "https://open.spotify.com/album/64c1RlMUyOBDGCb6FNKZpo"
+      },
+      "artists": [
+        {
+          "name": "Jake Olson",
+          "url": "https://open.spotify.com/artist/146N4NNkdo3ZxnFcIihWZp"
+        }
+      ],
+      "duration_ms": 245326,
+      "name": "Brothers",
+      "url": "https://open.spotify.com/track/0b9mXES9TJhiyl0yg6ehZC"
+    },
+    {
+      "added_at": "2026-12-22 21:00:56",
+      "album": {
+        "name": "Four Winds",
+        "url": "https://open.spotify.com/album/44Hkn4LzhqhOJF4Cbro4pR"
+      },
+      "artists": [
+        {
+          "name": "Unquiet Nights",
+          "url": "https://open.spotify.com/artist/5t9geVnj0iCBhJfdT3R2ot"
+        }
+      ],
+      "duration_ms": 203594,
+      "name": "Four Winds",
+      "url": "https://open.spotify.com/track/0AMHkV0W3r1dmMxsr0zesY"
+    },
+    {
+      "added_at": "2026-12-23 02:49:33",
+      "album": {
+        "name": "Where There's Smoke",
+        "url": "https://open.spotify.com/album/2ZlC8apelLVqrx0chMOIe0"
+      },
+      "artists": [
+        {
+          "name": "Ashstone",
+          "url": "https://open.spotify.com/artist/47hrCicuIVVFh4Z7dVNNUG"
+        }
+      ],
+      "duration_ms": 161904,
+      "name": "No Lessons Learnt",
+      "url": "https://open.spotify.com/track/4smRKiskaosix6PXMdQCD9"
     }
   ],
   "unique_name": "Unsigned Alternative Rock",

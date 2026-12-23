@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU8quswnFt3c.md) - [plain]
 
 > Best EQUAL tracks from 2026 as determined by our editors\. Cover: ADÉLA
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,016,346 likes - 50 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,016,265 likes - 50 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -38,8 +38,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU8quswnFt3c.md) - [plain]
 | 28 | [LET IT B](https://open.spotify.com/track/75W4r7XzGhlgSWSRbVO3oa) | [bambi](https://open.spotify.com/artist/5ic8bWWvZHWf0dDBi9ThNk) | [B](https://open.spotify.com/album/7is4lQft9LA35zqfkE6YQE) | 4:18 |
 | 29 | [Talk To Me, Zara](https://open.spotify.com/track/58bQU5JRk0sBMUMdRy7sjk) | [Robyn](https://open.spotify.com/artist/6UE7nl9mha6s8z0wFQFIZ2), [Zara Larsson](https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg) | [Talk To Me, Zara](https://open.spotify.com/album/5geHXgOaOjbB15V5Yx1bqM) | 3:13 |
 | 30 | [Morenito](https://open.spotify.com/track/2UgaIRtWxiEmRcv6MXhFVb) | [INNA](https://open.spotify.com/artist/2w9zwq3AktTeYYMuhMjju8) | [Morenito](https://open.spotify.com/album/4qMgq0Xnm9zk1uKr6YMyRF) | 2:15 |
-| 31 | [Qasam \| Coke Studio Nu.WAV](https://open.spotify.com/track/3NzuLGv6JWOQ8qo8DnLSOd) | [Shae Gill](https://open.spotify.com/artist/3bWIy9AUrQdiNeS62Bp3OP), [Afusic](https://open.spotify.com/artist/1pS0qiLG23HMMLFwsQALKx), [Abdullah Kasumbi](https://open.spotify.com/artist/0GlE0oxdKhuakcFHkeZ7fR) | [Qasam \| Coke Studio Nu.WAV](https://open.spotify.com/album/4q5WpIQxf8CdHmihsCJGmM) | 3:07 |
-| 32 | [Mix Poco Yo: Sé Que Te Amo / Tu Traición / Otra Ocupa Mi Lugar / Te He Prometido \- en vivo](https://open.spotify.com/track/7AE9JOamNaZySdhVR17STR) | [Corazón Serrano](https://open.spotify.com/artist/4UuICMmKQKNyCJfBg6lFFD) | [Camino a un Sueño 2025 \(En Vivo\)](https://open.spotify.com/album/2aauaeBkAWYx4ghDcjND3k) | 6:36 |
+| 31 | [Mix Poco Yo: Sé Que Te Amo / Tu Traición / Otra Ocupa Mi Lugar / Te He Prometido \- en vivo](https://open.spotify.com/track/7AE9JOamNaZySdhVR17STR) | [Corazón Serrano](https://open.spotify.com/artist/4UuICMmKQKNyCJfBg6lFFD) | [Camino a un Sueño 2025 \(En Vivo\)](https://open.spotify.com/album/2aauaeBkAWYx4ghDcjND3k) | 6:36 |
+| 32 | [Qasam \| Coke Studio Nu.WAV](https://open.spotify.com/track/3NzuLGv6JWOQ8qo8DnLSOd) | [Shae Gill](https://open.spotify.com/artist/3bWIy9AUrQdiNeS62Bp3OP), [Afusic](https://open.spotify.com/artist/1pS0qiLG23HMMLFwsQALKx), [Abdullah Kasumbi](https://open.spotify.com/artist/0GlE0oxdKhuakcFHkeZ7fR) | [Qasam \| Coke Studio Nu.WAV](https://open.spotify.com/album/4q5WpIQxf8CdHmihsCJGmM) | 3:07 |
 | 33 | [AIN’T U TIRED? \(with Muni Long\)](https://open.spotify.com/track/1HXdeaCEYL3zOdHA3E8Xio) | [Jessie Reyez](https://open.spotify.com/artist/3KedxarmBCyFBevnqQHy3P), [Muni Long](https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6) | [A LITTLE VENGEANCE](https://open.spotify.com/album/2Jue67msVNiM6BK6hnJG44) | 3:41 |
 | 34 | [After All](https://open.spotify.com/track/26UOQcB5QI7hzmSIz4ewol) | [Carly Rae Jepsen](https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju) | [Day and Night](https://open.spotify.com/album/1XWFzAYlF1ihMFPU4a9YQg) | 4:12 |
 | 35 | [Rehab \- Spotify Singles](https://open.spotify.com/track/2zohPykSNrLEahqVi3gKfu) | [badmómzjay](https://open.spotify.com/artist/7oWrEQO1d3klp0Qrfh7a5h) | [Rehab \- Spotify Singles](https://open.spotify.com/album/5ryoNuIzvgmHGm1mswYtq2) | 4:22 |

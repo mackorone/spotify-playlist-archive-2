@@ -5232,7 +5232,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 164675,
       "name": "desolate thoughts",
       "url": "https://open.spotify.com/track/5UTA2RsJzamlzcQ2D31tot"
@@ -23858,6 +23858,24 @@
       "duration_ms": 126315,
       "name": "Union Station",
       "url": "https://open.spotify.com/track/4sW9IMneuWCFGj3bZDbDcM"
+    },
+    {
+      "album": {
+        "name": "unpacked",
+        "url": "https://open.spotify.com/album/1b0bolEi1MFDwZTLNXAJZI"
+      },
+      "artists": [
+        {
+          "name": "Breezonic",
+          "url": "https://open.spotify.com/artist/6dcAuzmzyzfUfwRyT2CIXb"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134000,
+      "name": "unpacked",
+      "url": "https://open.spotify.com/track/0X9vno6tp3pIYzpcOJHks0"
     },
     {
       "album": {

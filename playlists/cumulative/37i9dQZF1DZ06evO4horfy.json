@@ -592,10 +592,28 @@
       ],
       "date_added": "2025-08-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 158298,
       "name": "Hallo Wereld",
       "url": "https://open.spotify.com/track/4nps5DJ3jFBnmmHHsh6tuo"
+    },
+    {
+      "album": {
+        "name": "Hallo Wereld (33)",
+        "url": "https://open.spotify.com/album/4i4KtcelvWU9twSS0Dv93e"
+      },
+      "artists": [
+        {
+          "name": "Kinderen voor Kinderen",
+          "url": "https://open.spotify.com/artist/7evlWm7RyagYqxSQN5E6UN"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158298,
+      "name": "Hallo Wereld",
+      "url": "https://open.spotify.com/track/7K5wgPDmx455sAUdwKjay0"
     },
     {
       "album": {

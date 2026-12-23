@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9Y4P09E4dNP.md) - [plain]
 
 > The big Hip\-Life hits rn\. Cover: Sarkodie
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,242 likes - 71 songs - 3 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,248 likes - 71 songs - 3 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

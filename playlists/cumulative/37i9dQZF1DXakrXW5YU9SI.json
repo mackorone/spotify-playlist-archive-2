@@ -1938,7 +1938,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-17",
+      "date_removed": null,
       "duration_ms": 184581,
       "name": "B\u0119d\u0119 tu na Ciebie czeka\u0107",
       "url": "https://open.spotify.com/track/7CKApXE4IObF2h8TyQ6Ibr"
@@ -3474,7 +3474,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 164822,
       "name": "daj mi znak",
       "url": "https://open.spotify.com/track/7qOAHK3XcMHz9YlSopJ107"
@@ -9890,7 +9890,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 173242,
       "name": "Lost In Blue",
       "url": "https://open.spotify.com/track/5wV7FCI2X3UuzXhvYZ21MX"
@@ -10874,7 +10874,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 166730,
       "name": "Mirafiori",
       "url": "https://open.spotify.com/track/2ypGq1U1VIrFZCdy1IBFz9"
@@ -11442,7 +11442,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 152290,
       "name": "Music All Over Her Body",
       "url": "https://open.spotify.com/track/0JzPFZVMfMw9BHRB0zGaIw"
@@ -12516,7 +12516,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 211441,
       "name": "nie masz serca",
       "url": "https://open.spotify.com/track/0yyXI2V2e3gq7KOCAepI5h"
@@ -13226,7 +13226,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 206522,
       "name": "N\u00f3w",
       "url": "https://open.spotify.com/track/1mVEhUXDZhsfxKNXFz1LdU"
@@ -13262,7 +13262,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 169891,
       "name": "ob\u0142oki",
       "url": "https://open.spotify.com/track/6D7uM8zuAYJ82Fwatw9rWA"
@@ -16158,7 +16158,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 192668,
       "name": "Ritual",
       "url": "https://open.spotify.com/track/6Bd87PKVxEe9hYWqymB4q8"
@@ -17139,6 +17139,24 @@
     },
     {
       "album": {
+        "name": "Smiling",
+        "url": "https://open.spotify.com/album/6AV5lW2LuzsrAoUPvqUvjM"
+      },
+      "artists": [
+        {
+          "name": "Oh Wonder",
+          "url": "https://open.spotify.com/artist/5cIc3SBFuBLVxJz58W2tU9"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174508,
+      "name": "Smiling",
+      "url": "https://open.spotify.com/track/24P5wPdaklcWAUOIlEjl7u"
+    },
+    {
+      "album": {
         "name": "Smutek lubi mnie",
         "url": "https://open.spotify.com/album/7LUwxH1BzrTcoKl9FLubdA"
       },
@@ -17522,6 +17540,24 @@
       "duration_ms": 232380,
       "name": "Stardust",
       "url": "https://open.spotify.com/track/4266h07udCdZ83jswW10IG"
+    },
+    {
+      "album": {
+        "name": "Sta\u015b Wokulski",
+        "url": "https://open.spotify.com/album/1x3ZEayN4vvzAAujwqqJBI"
+      },
+      "artists": [
+        {
+          "name": "marcycha",
+          "url": "https://open.spotify.com/artist/1ig2l9u4XDUWbQCBbrD7DS"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212006,
+      "name": "Sta\u015b Wokulski",
+      "url": "https://open.spotify.com/track/5Fc9MHWEwJe5vod7BWbPLD"
     },
     {
       "album": {
@@ -18672,7 +18708,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 172232,
       "name": "Temat rzeka",
       "url": "https://open.spotify.com/track/049HozdlI0I8QWtk3T8jRz"
@@ -21942,7 +21978,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 200610,
       "name": "Yeti",
       "url": "https://open.spotify.com/track/7DYO7Dj1RlPPnCpXpB5ynK"
@@ -22250,7 +22286,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 186534,
       "name": "Zabierz mnie do domu",
       "url": "https://open.spotify.com/track/16AmXZabAgRipdqcC8nKmb"

@@ -1,6 +1,6 @@
 {
   "description": "The new wave of alternative, genre-bending and creative afro fusion music: Zaylevelten",
-  "num_followers": 115221,
+  "num_followers": 115239,
   "original_name": "Alt\u00e9 Cruise",
   "owner": {
     "name": "Spotify",
@@ -343,22 +343,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "NOMADINHO: 4TH PRIME",
-        "url": "https://open.spotify.com/album/4S0TXxId60knMPsHNHgUt3"
-      },
-      "artists": [
-        {
-          "name": "Blaqbonez",
-          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
-        }
-      ],
-      "duration_ms": 135130,
-      "name": "MAZZA",
-      "url": "https://open.spotify.com/track/5phXjTerQ2YScEEVkN4ykO"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "By Me",
         "url": "https://open.spotify.com/album/71dEKqbnbyyQqx2o8aAtW9"
       },
@@ -383,18 +367,18 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "ZUKO!",
-        "url": "https://open.spotify.com/album/7ALh95O2ioQV7a3sW4L2CG"
+        "name": "NOMADINHO: 4TH PRIME",
+        "url": "https://open.spotify.com/album/4S0TXxId60knMPsHNHgUt3"
       },
       "artists": [
         {
-          "name": "Fireboy DML",
-          "url": "https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY"
+          "name": "Blaqbonez",
+          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
         }
       ],
-      "duration_ms": 157538,
-      "name": "LIGHT OF DAWN",
-      "url": "https://open.spotify.com/track/3hyOVd0pkY4GMkWU0SJxCZ"
+      "duration_ms": 135130,
+      "name": "MAZZA",
+      "url": "https://open.spotify.com/track/5phXjTerQ2YScEEVkN4ykO"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -419,6 +403,22 @@
       "duration_ms": 157794,
       "name": "WOE$KII",
       "url": "https://open.spotify.com/track/0n9bLhbejFfR54AehIevMU"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "ZUKO!",
+        "url": "https://open.spotify.com/album/7ALh95O2ioQV7a3sW4L2CG"
+      },
+      "artists": [
+        {
+          "name": "Fireboy DML",
+          "url": "https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY"
+        }
+      ],
+      "duration_ms": 157538,
+      "name": "LIGHT OF DAWN",
+      "url": "https://open.spotify.com/track/3hyOVd0pkY4GMkWU0SJxCZ"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -475,6 +475,22 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "OLORIN PACK",
+        "url": "https://open.spotify.com/album/4sWFA2NbXUPfbvuK3rjtiQ"
+      },
+      "artists": [
+        {
+          "name": "scottyolorin",
+          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
+        }
+      ],
+      "duration_ms": 114461,
+      "name": "DEELA",
+      "url": "https://open.spotify.com/track/5rsXxjz8FQ1SZMjj7QZiYG"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "Money (feat. Scottyolorin)",
         "url": "https://open.spotify.com/album/19LOy9jhWSbcmKU50Ql196"
       },
@@ -491,22 +507,6 @@
       "duration_ms": 157714,
       "name": "Money (feat. Scottyolorin)",
       "url": "https://open.spotify.com/track/5xHTQE15LbvdqtfNdBTIqF"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "OLORIN PACK",
-        "url": "https://open.spotify.com/album/4sWFA2NbXUPfbvuK3rjtiQ"
-      },
-      "artists": [
-        {
-          "name": "scottyolorin",
-          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
-        }
-      ],
-      "duration_ms": 114461,
-      "name": "DEELA",
-      "url": "https://open.spotify.com/track/5rsXxjz8FQ1SZMjj7QZiYG"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -575,6 +575,22 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "BALLER",
+        "url": "https://open.spotify.com/album/4bvkcz78SjbsxFuUEgEkHU"
+      },
+      "artists": [
+        {
+          "name": "scottyolorin",
+          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
+        }
+      ],
+      "duration_ms": 116751,
+      "name": "BALLER",
+      "url": "https://open.spotify.com/track/5UpTDiAmanLIQEWXxw1lnB"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "go too far",
         "url": "https://open.spotify.com/album/6Y8QBgXPiPq1LU0iIfeWco"
       },
@@ -599,22 +615,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "BALLER",
-        "url": "https://open.spotify.com/album/4bvkcz78SjbsxFuUEgEkHU"
-      },
-      "artists": [
-        {
-          "name": "scottyolorin",
-          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
-        }
-      ],
-      "duration_ms": 116751,
-      "name": "BALLER",
-      "url": "https://open.spotify.com/track/5UpTDiAmanLIQEWXxw1lnB"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "Hope Is A Heavy Thing",
         "url": "https://open.spotify.com/album/4q8V0cVboa6VtjCYoPHTm9"
       },
@@ -627,6 +627,22 @@
       "duration_ms": 205053,
       "name": "Easy Company",
       "url": "https://open.spotify.com/track/6En20OZbeLSvH97lc4q9bv"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "Swagstar",
+        "url": "https://open.spotify.com/album/02m9kBTURJaGfvmr1Z0rEV"
+      },
+      "artists": [
+        {
+          "name": "WAVE$TAR",
+          "url": "https://open.spotify.com/artist/35l6bXa97M4hhvQ3e058PZ"
+        }
+      ],
+      "duration_ms": 148002,
+      "name": "LEAN",
+      "url": "https://open.spotify.com/track/52Jqe5qtEbYvQqd1S2E0LL"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -647,22 +663,6 @@
       "duration_ms": 174915,
       "name": "Stay a Little Longer",
       "url": "https://open.spotify.com/track/5fYfkdAKlwSuEPxwkv7xep"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "Swagstar",
-        "url": "https://open.spotify.com/album/02m9kBTURJaGfvmr1Z0rEV"
-      },
-      "artists": [
-        {
-          "name": "WAVE$TAR",
-          "url": "https://open.spotify.com/artist/35l6bXa97M4hhvQ3e058PZ"
-        }
-      ],
-      "duration_ms": 148002,
-      "name": "LEAN",
-      "url": "https://open.spotify.com/track/52Jqe5qtEbYvQqd1S2E0LL"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -691,6 +691,22 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "Girl From The West",
+        "url": "https://open.spotify.com/album/4frT3p7rhaAyLgtRSIO2U2"
+      },
+      "artists": [
+        {
+          "name": "Solana",
+          "url": "https://open.spotify.com/artist/3l476od4bTSjScrR20hpjR"
+        }
+      ],
+      "duration_ms": 157419,
+      "name": "Don't Want",
+      "url": "https://open.spotify.com/track/1a4kuAuM9rMX49yalPL3at"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "Siesta (feat. Mavo)",
         "url": "https://open.spotify.com/album/3NzR0oTgMm3S56CvjyTHnq"
       },
@@ -711,18 +727,18 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "Girl From The West",
-        "url": "https://open.spotify.com/album/4frT3p7rhaAyLgtRSIO2U2"
+        "name": "Swagstar",
+        "url": "https://open.spotify.com/album/02m9kBTURJaGfvmr1Z0rEV"
       },
       "artists": [
         {
-          "name": "Solana",
-          "url": "https://open.spotify.com/artist/3l476od4bTSjScrR20hpjR"
+          "name": "WAVE$TAR",
+          "url": "https://open.spotify.com/artist/35l6bXa97M4hhvQ3e058PZ"
         }
       ],
-      "duration_ms": 157419,
-      "name": "Don't Want",
-      "url": "https://open.spotify.com/track/1a4kuAuM9rMX49yalPL3at"
+      "duration_ms": 151004,
+      "name": "RIC FLAIR DRIP",
+      "url": "https://open.spotify.com/track/0fCGLUYkP2mVb873CkCfCl"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -747,22 +763,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "Swagstar",
-        "url": "https://open.spotify.com/album/02m9kBTURJaGfvmr1Z0rEV"
-      },
-      "artists": [
-        {
-          "name": "WAVE$TAR",
-          "url": "https://open.spotify.com/artist/35l6bXa97M4hhvQ3e058PZ"
-        }
-      ],
-      "duration_ms": 151004,
-      "name": "RIC FLAIR DRIP",
-      "url": "https://open.spotify.com/track/0fCGLUYkP2mVb873CkCfCl"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "swagsonic",
         "url": "https://open.spotify.com/album/7F9SLZUJtPYfNMoTNT4XHu"
       },
@@ -775,26 +775,6 @@
       "duration_ms": 122226,
       "name": "swagsonic",
       "url": "https://open.spotify.com/track/7zDHXibZ29xCOGsJgMJ9C9"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "K.O.T.B - The Bomberman Chronicles",
-        "url": "https://open.spotify.com/album/0RMuFV5eRer749Ww20OP7w"
-      },
-      "artists": [
-        {
-          "name": "Cruel Santino",
-          "url": "https://open.spotify.com/artist/15GgEOJiFyjQm4tZ4D7qih"
-        },
-        {
-          "name": "Helena Gao",
-          "url": "https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h"
-        }
-      ],
-      "duration_ms": 147096,
-      "name": "Rolen (feat. Helena Gao)",
-      "url": "https://open.spotify.com/track/2Gipt0Zxq7hiWqrMykcnIL"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -819,6 +799,26 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "K.O.T.B - The Bomberman Chronicles",
+        "url": "https://open.spotify.com/album/0RMuFV5eRer749Ww20OP7w"
+      },
+      "artists": [
+        {
+          "name": "Cruel Santino",
+          "url": "https://open.spotify.com/artist/15GgEOJiFyjQm4tZ4D7qih"
+        },
+        {
+          "name": "Helena Gao",
+          "url": "https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h"
+        }
+      ],
+      "duration_ms": 147096,
+      "name": "Rolen (feat. Helena Gao)",
+      "url": "https://open.spotify.com/track/2Gipt0Zxq7hiWqrMykcnIL"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "2 l1t",
         "url": "https://open.spotify.com/album/4auxhB5qT1Wsp2CqYvV3E4"
       },
@@ -835,26 +835,6 @@
       "duration_ms": 117410,
       "name": "ar1gato 2 you",
       "url": "https://open.spotify.com/track/0F6r2VkKSiHn9i8p3tZJJS"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "DEM NVR SEE ++",
-        "url": "https://open.spotify.com/album/6yyjsSoDwe8f3lYkHPQ47A"
-      },
-      "artists": [
-        {
-          "name": "pa1n",
-          "url": "https://open.spotify.com/artist/6ywMMlco7Ew9bieZHPBGke"
-        },
-        {
-          "name": "Monochrome",
-          "url": "https://open.spotify.com/artist/5CuyARGesDksvuWHiMQdX2"
-        }
-      ],
-      "duration_ms": 139636,
-      "name": "DEM NVR SEE ++",
-      "url": "https://open.spotify.com/track/0eSuuR8RTkFtNOz1w5lNrV"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -879,6 +859,26 @@
       "duration_ms": 128673,
       "name": "Freak",
       "url": "https://open.spotify.com/track/7nyPBkEztBeLVcTJchEZvi"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "DEM NVR SEE ++",
+        "url": "https://open.spotify.com/album/6yyjsSoDwe8f3lYkHPQ47A"
+      },
+      "artists": [
+        {
+          "name": "pa1n",
+          "url": "https://open.spotify.com/artist/6ywMMlco7Ew9bieZHPBGke"
+        },
+        {
+          "name": "Monochrome",
+          "url": "https://open.spotify.com/artist/5CuyARGesDksvuWHiMQdX2"
+        }
+      ],
+      "duration_ms": 139636,
+      "name": "DEM NVR SEE ++",
+      "url": "https://open.spotify.com/track/0eSuuR8RTkFtNOz1w5lNrV"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1163,6 +1163,22 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "Isn't It Beautiful",
+        "url": "https://open.spotify.com/album/3PEaMD2ViMdFgjiSeLjcBK"
+      },
+      "artists": [
+        {
+          "name": "taves",
+          "url": "https://open.spotify.com/artist/0wrGpASMlUo7TK5v61ArjA"
+        }
+      ],
+      "duration_ms": 156997,
+      "name": "Isn't It Beautiful",
+      "url": "https://open.spotify.com/track/02OZQgVAKaV0HE52l1eF0Y"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "Sam Loco",
         "url": "https://open.spotify.com/album/7hxSqSEadUIaVI73BGpsOg"
       },
@@ -1179,22 +1195,6 @@
       "duration_ms": 122448,
       "name": "Sam Loco",
       "url": "https://open.spotify.com/track/76TYCrrpDwUmj8PpleVcey"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "Isn't It Beautiful",
-        "url": "https://open.spotify.com/album/3PEaMD2ViMdFgjiSeLjcBK"
-      },
-      "artists": [
-        {
-          "name": "taves",
-          "url": "https://open.spotify.com/artist/0wrGpASMlUo7TK5v61ArjA"
-        }
-      ],
-      "duration_ms": 156997,
-      "name": "Isn't It Beautiful",
-      "url": "https://open.spotify.com/track/02OZQgVAKaV0HE52l1eF0Y"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1251,38 +1251,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "\u00d4'sassin",
-        "url": "https://open.spotify.com/album/140Eql7bC0A0l8kDret5Tw"
-      },
-      "artists": [
-        {
-          "name": "Y\u00f4rkk",
-          "url": "https://open.spotify.com/artist/4KLrpPDaqivMxsrJ7X6byv"
-        }
-      ],
-      "duration_ms": 154111,
-      "name": "\u00d4'sassin",
-      "url": "https://open.spotify.com/track/0g06jpN64q2uNXwRT03qtz"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "HIGH AS HEAVEN",
-        "url": "https://open.spotify.com/album/0xu1eSPv6VjK6wAY8br6vu"
-      },
-      "artists": [
-        {
-          "name": "Internet Girl",
-          "url": "https://open.spotify.com/artist/2eVTKG3Z5bbKk2OWMIe3iL"
-        }
-      ],
-      "duration_ms": 198505,
-      "name": "HIGH AS HEAVEN",
-      "url": "https://open.spotify.com/track/69vAH1CuRcrLCZGrslEMEr"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "Understand Me",
         "url": "https://open.spotify.com/album/08wSUNoBVnufVVXiR0uXao"
       },
@@ -1303,22 +1271,18 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "Little Us",
-        "url": "https://open.spotify.com/album/2LV09CJsc3g7pf5IiODyB4"
+        "name": "\u00d4'sassin",
+        "url": "https://open.spotify.com/album/140Eql7bC0A0l8kDret5Tw"
       },
       "artists": [
         {
-          "name": "EKENE",
-          "url": "https://open.spotify.com/artist/5NXEmIklHmeCRL0b7pHWnP"
-        },
-        {
-          "name": "Braye",
-          "url": "https://open.spotify.com/artist/7wGQ0lfuBST1l3WyiJGVY0"
+          "name": "Y\u00f4rkk",
+          "url": "https://open.spotify.com/artist/4KLrpPDaqivMxsrJ7X6byv"
         }
       ],
-      "duration_ms": 172303,
-      "name": "Relations (feat. Braye)",
-      "url": "https://open.spotify.com/track/017OPL77HUwYyPONagEQ2E"
+      "duration_ms": 154111,
+      "name": "\u00d4'sassin",
+      "url": "https://open.spotify.com/track/0g06jpN64q2uNXwRT03qtz"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1347,22 +1311,38 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "Here They Come II",
-        "url": "https://open.spotify.com/album/49MuMZHqKMfILrUtUOfuFs"
+        "name": "Little Us",
+        "url": "https://open.spotify.com/album/2LV09CJsc3g7pf5IiODyB4"
       },
       "artists": [
         {
-          "name": "Taner\u00e9lle",
-          "url": "https://open.spotify.com/artist/1r1n66Rkx4fzNCIUQhS6OH"
+          "name": "EKENE",
+          "url": "https://open.spotify.com/artist/5NXEmIklHmeCRL0b7pHWnP"
         },
         {
-          "name": "MAUIM\u00d8ON",
-          "url": "https://open.spotify.com/artist/6YrLXeCHt4gjrGx6cLCd4b"
+          "name": "Braye",
+          "url": "https://open.spotify.com/artist/7wGQ0lfuBST1l3WyiJGVY0"
         }
       ],
-      "duration_ms": 187226,
-      "name": "Here They Come II",
-      "url": "https://open.spotify.com/track/6UKlx3FPcxDujf4r3MI4hT"
+      "duration_ms": 172303,
+      "name": "Relations (feat. Braye)",
+      "url": "https://open.spotify.com/track/017OPL77HUwYyPONagEQ2E"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "HIGH AS HEAVEN",
+        "url": "https://open.spotify.com/album/0xu1eSPv6VjK6wAY8br6vu"
+      },
+      "artists": [
+        {
+          "name": "Internet Girl",
+          "url": "https://open.spotify.com/artist/2eVTKG3Z5bbKk2OWMIe3iL"
+        }
+      ],
+      "duration_ms": 198505,
+      "name": "HIGH AS HEAVEN",
+      "url": "https://open.spotify.com/track/69vAH1CuRcrLCZGrslEMEr"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1383,6 +1363,26 @@
       "duration_ms": 178181,
       "name": "Waiting",
       "url": "https://open.spotify.com/track/48oiXoLzNSf7pvOax2jbr7"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "Here They Come II",
+        "url": "https://open.spotify.com/album/49MuMZHqKMfILrUtUOfuFs"
+      },
+      "artists": [
+        {
+          "name": "Taner\u00e9lle",
+          "url": "https://open.spotify.com/artist/1r1n66Rkx4fzNCIUQhS6OH"
+        },
+        {
+          "name": "MAUIM\u00d8ON",
+          "url": "https://open.spotify.com/artist/6YrLXeCHt4gjrGx6cLCd4b"
+        }
+      ],
+      "duration_ms": 187226,
+      "name": "Here They Come II",
+      "url": "https://open.spotify.com/track/6UKlx3FPcxDujf4r3MI4hT"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1459,6 +1459,26 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "tyla",
+        "url": "https://open.spotify.com/album/7ypQZocQ0GRlxeGs8z1oJk"
+      },
+      "artists": [
+        {
+          "name": "Mayordre",
+          "url": "https://open.spotify.com/artist/0AIHXBRjcweqHDS595ZM4T"
+        },
+        {
+          "name": "scottyolorin",
+          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
+        }
+      ],
+      "duration_ms": 147500,
+      "name": "tyla",
+      "url": "https://open.spotify.com/track/13lk0e1B4qsyWzZFaeX16x"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "CHASE",
         "url": "https://open.spotify.com/album/1cg0O9A1WBH5AtojamA5r0"
       },
@@ -1495,26 +1515,6 @@
       "duration_ms": 194307,
       "name": "Out The Mud",
       "url": "https://open.spotify.com/track/0ew3fsc3ljIZlb46OeTKJs"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "tyla",
-        "url": "https://open.spotify.com/album/7ypQZocQ0GRlxeGs8z1oJk"
-      },
-      "artists": [
-        {
-          "name": "Mayordre",
-          "url": "https://open.spotify.com/artist/0AIHXBRjcweqHDS595ZM4T"
-        },
-        {
-          "name": "scottyolorin",
-          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
-        }
-      ],
-      "duration_ms": 147500,
-      "name": "tyla",
-      "url": "https://open.spotify.com/track/13lk0e1B4qsyWzZFaeX16x"
     },
     {
       "added_at": "2026-12-11 00:01:36",

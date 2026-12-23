@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,975 songs - 7 day 5 hr 17 min
+2,977 songs - 7 day 5 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -768,6 +768,7 @@
 | [Empty Streets](https://open.spotify.com/track/58vNJXmharklZeHTgF94EC) | [Teezee](https://open.spotify.com/artist/7tOHddgqzhOY9lDz3NfL9D) | [Empty Streets](https://open.spotify.com/album/5HY8Nnt2HMPG4WkvCOFJts) | 2:27 | 2026-08-19 |  |
 | [Empty Throne](https://open.spotify.com/track/3UEk3j2pMcEqZylMLU02CY) | [J&J vocals](https://open.spotify.com/artist/6uHI6VGdtHbXFWY5STBSSr) | [Empty Throne](https://open.spotify.com/album/7DiX78iL5AVcU05Cos49A2) | 2:49 | 2025-06-23 |  |
 | [En Garde!](https://open.spotify.com/track/4TL8d01t2jh9CMhcWCh43C) | [Gato y Perro](https://open.spotify.com/artist/07cD6Ajjuy7dMC6mNr5CCi) | [En Garde!](https://open.spotify.com/album/4L8ghnDY247vJCGG3xI4dB) | 3:23 | 2026-05-09 |  |
+| [En Guerra](https://open.spotify.com/track/43bqyTD2JxE0D42332QCR6) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Quédate Aquí](https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v) | 2:06 | 2026-12-22 |  |
 | [En Guerra](https://open.spotify.com/track/6Eyta4yXq6azzW4IzoWE32) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [En Guerra](https://open.spotify.com/album/66n9P6EsMWyojsOWcyGwrM) | 2:06 | 2026-10-28 |  |
 | [En Las Buenas y en las malas](https://open.spotify.com/track/3LqXn1KRXCLQcXQuC2oj21) | [Dany.Love](https://open.spotify.com/artist/3U04HRDLdtNVBZnEE6Y3le) | [En Las Buenas y en las malas](https://open.spotify.com/album/0wviHdHw9IDyv8PR9PSWQv) | 2:52 | 2026-03-11 |  |
 | [En ti](https://open.spotify.com/track/5PIF9tnyyUOvzwEq9BNTge) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Esfera](https://open.spotify.com/album/4tOgRDthKfbLEK1PkLIt9R) | 4:11 | 2026-03-15 |  |
@@ -784,6 +785,7 @@
 | [Erre](https://open.spotify.com/track/6XiSGjgMN2XHI3oqSxDgW9) | [Proyecto VTK](https://open.spotify.com/artist/4Sjjd7GLD7xgroQkOg3Vxb) | [Erre](https://open.spotify.com/album/3NN7ahka8MpJVz4mnv1s1L) | 3:57 | 2025-07-20 |  |
 | [es el amor \(interludio\)](https://open.spotify.com/track/5eKOlVbQJpohZpmStrqAKB) | [patito pena](https://open.spotify.com/artist/1d64pDNrzyaJEK0yfuJI7x) | [retocado](https://open.spotify.com/album/4EOaiVuo5mqxLeftiPKpyJ) | 1:26 | 2025-09-13 |  |
 | [Es Inevitable \- Latin Version](https://open.spotify.com/track/2zj2SWesJDCoo8k2fRTZMa) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Es Inevitable](https://open.spotify.com/album/2JOR6WHs0j39Rh9VVttkzt) | 2:35 | 2026-09-11 |  |
+| [Es Inevitable \- Latin Version](https://open.spotify.com/track/65BcBjDvDna0fCTROo3tGA) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Es Inevitable \(Latin Version\)](https://open.spotify.com/album/2yun5hwZrmbeB3K2RAf0WP) | 2:35 | 2026-12-22 |  |
 | [Es ser](https://open.spotify.com/track/1zHN8roXBJPDgzyqbCf6Mw) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Puzzles](https://open.spotify.com/album/7e2bA6vx7HTLvrOtyFLChY) | 2:40 | 2026-03-15 |  |
 | [Escuchar al Corazón](https://open.spotify.com/track/7fiS9EXmshmwnJooHo8EBM) | [Leyna y Estos Otros](https://open.spotify.com/artist/4mVrxEe5cktiKKhmvBEAVu) | [Escuchar al Corazón](https://open.spotify.com/album/2BTRNrdxtTxAJBXSoWEn2J) | 4:22 | 2026-05-26 |  |
 | [Ese 50 por Ciento de Tí](https://open.spotify.com/track/3zd6Dwc501K5MpMsGHfXkh) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Ese 50 por Ciento de Tí](https://open.spotify.com/album/47apSpjxWLbQqeo0xZqfFQ) | 3:23 | 2026-04-10 |  |
@@ -1581,7 +1583,7 @@
 | [Maweni Beach](https://open.spotify.com/track/20UqsbhbDwYPzgugBvdFYI) | [Amina Zawadi](https://open.spotify.com/artist/4klT5T78Zj8Kaq0XDP6d6i) | [Maweni Beach](https://open.spotify.com/album/2fwEE4BofUmXMem9fHDV1r) | 2:19 | 2026-09-04 |  |
 | [May It Be](https://open.spotify.com/track/1wIQ2Nm0raqOapHK4bCD3J) | [Enya](https://open.spotify.com/artist/6uothxMWeLWIhsGeF7cyo4) | [May It Be](https://open.spotify.com/album/6o6RblnNPtSpuIdv5p2cZe) | 3:31 | 2023-03-15 |  |
 | [Maybe I](https://open.spotify.com/track/05aSqaoNdnrRSqU0ld1VcX) | [UNICK STAR](https://open.spotify.com/artist/2TfAtK1FEbbyKIx1jwJrKL) | [Maybe I](https://open.spotify.com/album/6XQci72te4yZnxA4GK7XpP) | 2:33 | 2025-06-24 |  |
-| [Me Partes el Alma](https://open.spotify.com/track/4hiEnddFwCsFT2ZMmHd4Vw) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Me Partes el Alma](https://open.spotify.com/album/36A4gGmNg8qcTEbeb78iJ5) | 3:02 | 2026-08-21 |  |
+| [Me Partes el Alma](https://open.spotify.com/track/4hiEnddFwCsFT2ZMmHd4Vw) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Me Partes el Alma](https://open.spotify.com/album/36A4gGmNg8qcTEbeb78iJ5) | 3:00 | 2026-08-21 |  |
 | [Me Quedo Contigo](https://open.spotify.com/track/1mgysJeEOX2MYA68RXE1Ar) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Me Partes el Alma](https://open.spotify.com/album/3qBfpsff5R19hJJ0G7jNBR) | 3:28 | 2026-08-22 |  |
 | [Me Quedo Contigo](https://open.spotify.com/track/6PKrkzDTrzaQBuFatwEgj5) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Me Quedo Contigo](https://open.spotify.com/album/0WLhPYXuf9cxGxxSEzgggi) | 3:28 | 2026-08-28 |  |
 | [Me Rindo](https://open.spotify.com/track/4T4Rx7ApdVoMyeteFglpJ1) | [Michael Todd Brown](https://open.spotify.com/artist/1UVbWulqbJhDEpYxvOmHJa), [Tuva Paloma](https://open.spotify.com/artist/6uYz66bkpyYpokipvgIRrT) | [Me Rindo](https://open.spotify.com/album/0saQU98ixtjrMD3M6EXQ73) | 5:46 | 2026-04-30 |  |
@@ -2324,7 +2326,7 @@
 | [Some Say Dub \(Don Fe Patreon Project\)](https://open.spotify.com/track/47QOpoBiyhHVvhv51BN6I7) | [Sub Conscious Dub](https://open.spotify.com/artist/2POBxX9p6HlWitXFbhWAEl) | [Sub Conscious Dub](https://open.spotify.com/album/2TLOcR3LqBt80Axm4VGggc) | 3:25 | 2024-05-01 |  |
 | [Somebody Say Something](https://open.spotify.com/track/2BOvecjMOdXsDBH8pOq6cU) | [Starmaps](https://open.spotify.com/artist/1rhDyazjXrkjEVlLyyBeaM) | [Somebody Say Something](https://open.spotify.com/album/6ycIRmlL0yU3SmIiojcMwM) | 4:18 | 2025-08-02 |  |
 | [Something New](https://open.spotify.com/track/7G9HfHhiTPYrvtu7hTRFJk) | [Monday's Monsoon](https://open.spotify.com/artist/5yfO3Tj32k9rS8xSddMnAg) | [Something New](https://open.spotify.com/album/5iVvaFMO6P1bQKWxRfWr8p) | 4:40 | 2026-09-28 |  |
-| [Sometimes](https://open.spotify.com/track/53AWwRIORkZEKeQgbYEEN9) | [VKY Emotion 237](https://open.spotify.com/artist/6h6qfGkgMnXehDGCKyF6Fj), [Aka Relli](https://open.spotify.com/artist/48Vao2QW3UDxRAA8zTMus7) | [Sometimes](https://open.spotify.com/album/3fdeMM8GUqyNNxsK8bmAbb) | 2:58 | 2026-11-09 |  |
+| [Sometimes](https://open.spotify.com/track/53AWwRIORkZEKeQgbYEEN9) | [VKY Emotion 237](https://open.spotify.com/artist/6h6qfGkgMnXehDGCKyF6Fj), [Aka Relli](https://open.spotify.com/artist/48Vao2QW3UDxRAA8zTMus7) | [Sometimes](https://open.spotify.com/album/3fdeMM8GUqyNNxsK8bmAbb) | 2:58 | 2026-11-09 | 2026-12-23 |
 | [Somewhere After Midnight](https://open.spotify.com/track/3MxokWkqpnzTgD7sqoUQBJ) | [Blue Bohemia](https://open.spotify.com/artist/6tPiRSOD4450Ll6p9ifeQC) | [Somewhere After Midnight](https://open.spotify.com/album/2y6L029qNPAopezjHbsRo0) | 3:16 | 2026-07-21 |  |
 | [Somewhere In My Life](https://open.spotify.com/track/2bzBviImqGjq1c7cI9sQIO) | [Jared Burris](https://open.spotify.com/artist/1E5h6hhhvLosMZ2rOELTiJ) | [Somewhere In My Life](https://open.spotify.com/album/5Acm8DpJD3LAqlLLz1YJdX) | 4:20 | 2025-08-19 |  |
 | [son](https://open.spotify.com/track/5OM9Wjmxfq5bHFrXsNtwYJ) | [Harmon](https://open.spotify.com/artist/5tBAhHbRM5eqxs963VJ4rC), [Takeoff Prod](https://open.spotify.com/artist/3TDdgh9R8V77E8z1MrOLWX), [Leo cont](https://open.spotify.com/artist/0UByIf7UhdjJKWl4CGm8eI), [Travis](https://open.spotify.com/artist/7kZvC6IAN4NPYhGqoQd95K) | [Abandoned Payphone Prayers](https://open.spotify.com/album/5Z2G3coccrXAdhazbNk0O1) | 2:12 | 2025-11-20 |  |

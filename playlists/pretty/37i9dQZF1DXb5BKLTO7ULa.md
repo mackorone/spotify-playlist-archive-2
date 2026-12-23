@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 
 > Nieuw: Issah & Jonna Fraser, Sarah Julia, Josua Peter, Franky Rizardo, Langa en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 303,089 likes - 68 songs - 3 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 303,062 likes - 68 songs - 3 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -68,7 +68,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 | 58 | [Let Me Back \(feat\. Kaleena Zanders\)](https://open.spotify.com/track/2azf0AFEbpNxZmyV7wR0rG) | [Collect 200](https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE), [Kaleena Zanders](https://open.spotify.com/artist/0Sz2jslaxjcw2VM5zYh2jK) | [Let Me Back \(feat\. Kaleena Zanders\)](https://open.spotify.com/album/375TzMeSS0X67WL3QjOHFq) | 3:20 |
 | 59 | [U & I](https://open.spotify.com/track/7eo41j7dIQhLHIn3NNEgZP) | [DJ Seinfeld](https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q) | [U & I](https://open.spotify.com/album/25pqVBr2l9TX991CVYhgIz) | 3:57 |
 | 60 | [Care Like That](https://open.spotify.com/track/0orqoodh0unM43AG5UUWNl) | [Conor Matthews](https://open.spotify.com/artist/5iWU68xnsNiacwbt1fYEcq) | [Care Like That](https://open.spotify.com/album/4PWDLrVcTrTly3GpWiBSBh) | 2:53 |
-| 61 | [EZ\(MNY\)](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh) | [EZ\(MNY\)](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
+| 61 | [EZMNY](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum) | [EZMNY](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
 | 62 | [How Do You Know](https://open.spotify.com/track/0g55aHuZdref5hQlXUOZEX) | [IDER](https://open.spotify.com/artist/2LOwKJMjuv7VsprtYaFzl0) | [How Do You Know](https://open.spotify.com/album/7fxhVj4tvjEE180UppMngu) | 3:53 |
 | 63 | [Allergic To Myself](https://open.spotify.com/track/2ODwgq8eRwYbmzHHCoZgZo) | [Palaye Royale](https://open.spotify.com/artist/0hAd6zwEgt9ILuMDY1prcI) | [Allergic To Myself](https://open.spotify.com/album/1sBbQlR531VeQ926QszLnG) | 2:43 |
 | 64 | [Mis met jou \(feat\. Yung Papitos, Babel ish, Kinoh & Divelorie\)](https://open.spotify.com/track/5F9usO6X8tkHtaOmM3Hija) | [Mercedes NoMerZ](https://open.spotify.com/artist/6pdwSpHoSnaDK6hYUsHv1z), [Kinoh](https://open.spotify.com/artist/2DL90GeChXppBBui74CXlp), [Yung Papitos](https://open.spotify.com/artist/6dhoaoXwevhtauSmhDNkyX), [Babel\-Ish](https://open.spotify.com/artist/1fVUzi8EF2oGNzPuP7g7EG), [Divelorie](https://open.spotify.com/artist/3iI157OtJ5kEgqRrVjSx1e) | [Mis met jou \(feat\. Yung Papitos, Babel ish, Kinoh & Divelorie\)](https://open.spotify.com/album/6xsFnGbUoMyjqLCcQsbuIn) | 2:21 |

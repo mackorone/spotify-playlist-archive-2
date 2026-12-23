@@ -149,8 +149,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFCDLlreQRnS3.md) - [plain]
 | 139 | [Can't Get Enough](https://open.spotify.com/track/3f8d8noW0QkAD63iCeEsQX) | [Fynn](https://open.spotify.com/artist/4xuvLbpdu8lDCLSnpZY45m), [Mari Cray](https://open.spotify.com/artist/5rKugNAtUbbN9vULgSBkp0) | [Can't Get Enough](https://open.spotify.com/album/0tlhRvdTPX6VEtERwuxuIE) | 3:02 |
 | 140 | [Rose Tinted Glass](https://open.spotify.com/track/0jn4mx9HMpXHVIFqrFLDA6) | [Haris](https://open.spotify.com/artist/6tE3YSDrBq015UZTxh9Zki) | [Violets From Lily](https://open.spotify.com/album/0H3C62RxEl93hRjZVKyODU) | 2:19 |
 | 141 | [Aftermath](https://open.spotify.com/track/1X2tQidf0mVVkxqDkPpizQ) | [Moli](https://open.spotify.com/artist/1UytzAp8ZnC60ZAMBROqW6) | [Aftermath](https://open.spotify.com/album/6BsjujyATgAPNk6yX7bUmI) | 4:11 |
-| 142 | [No Tears Left To Cry](https://open.spotify.com/track/3vk2CnW3F4ZCDlQT0D2DrR) | [Lalu](https://open.spotify.com/artist/3EeikbdxXtVV1PsTiXQbLs) | [No Tears Left To Cry](https://open.spotify.com/album/0HfM6K5msQ7kW7TUFDJ1C2) | 3:24 |
-| 143 | [Doing life with me](https://open.spotify.com/track/7E8WENVsfbfT64mDOgobSf) | [Moli](https://open.spotify.com/artist/1UytzAp8ZnC60ZAMBROqW6) | [Doing life with me](https://open.spotify.com/album/1BNY3OoXh655tejIRFYMKH) | 2:32 |
+| 142 | [Doing life with me](https://open.spotify.com/track/7E8WENVsfbfT64mDOgobSf) | [Moli](https://open.spotify.com/artist/1UytzAp8ZnC60ZAMBROqW6) | [Doing life with me](https://open.spotify.com/album/1BNY3OoXh655tejIRFYMKH) | 2:32 |
+| 143 | [No Tears Left To Cry](https://open.spotify.com/track/3vk2CnW3F4ZCDlQT0D2DrR) | [Lalu](https://open.spotify.com/artist/3EeikbdxXtVV1PsTiXQbLs) | [No Tears Left To Cry](https://open.spotify.com/album/0HfM6K5msQ7kW7TUFDJ1C2) | 3:24 |
 | 144 | [Details](https://open.spotify.com/track/614LE31TKBoN2y5sRspHyr) | [SVRCINA](https://open.spotify.com/artist/3wRt3iJpZDOg73CTUkfv5C) | [1200 Beats Per Minute](https://open.spotify.com/album/2MBuopPjLjPdM2eIsznKlm) | 3:21 |
 | 145 | [Touchdown](https://open.spotify.com/track/6mxyJwExRllxWVEYZJl3C8) | [Moli](https://open.spotify.com/artist/1UytzAp8ZnC60ZAMBROqW6) | [Préface](https://open.spotify.com/album/3rl3hmwkjUzD3S6CRnubvv) | 3:22 |
 | 146 | [Hold the Line](https://open.spotify.com/track/0qwgb18YE8VGKjmkclutuH) | [Moli](https://open.spotify.com/artist/1UytzAp8ZnC60ZAMBROqW6) | [Préface](https://open.spotify.com/album/3rl3hmwkjUzD3S6CRnubvv) | 4:15 |
@@ -158,4 +158,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFCDLlreQRnS3.md) - [plain]
 | 148 | [Let Me Go](https://open.spotify.com/track/0O7mRBcpMI336QFM2y4mI5) | [Mike Schmid](https://open.spotify.com/artist/0pnxrtBsRrvxeBTjHduofB) | [Midnight Revelator](https://open.spotify.com/album/2hZZwGD9YjvOterIIyyiUs) | 4:13 |
 | 149 | [Tell Me](https://open.spotify.com/track/5kVCnX3Den54b4GYGDkmsY) | [Girl Kills Boy](https://open.spotify.com/artist/3ZZu5TqCXwALsGqPFOueAP) | [The Early Years](https://open.spotify.com/album/1VH9q8s8Pb0yKtPmoYqIqB) | 4:11 |
 
-Snapshot ID: `Ack8OgAAAACCypo2O4jLXdhLNIb68H2N`
+Snapshot ID: `AclBngAAAABxy6tejYYr6oP5IJtWmRBj`

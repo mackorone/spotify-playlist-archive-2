@@ -1,13 +1,29 @@
 {
   "description": "Beyond titles, beyond genre. Cover: Serebii",
-  "num_followers": 196906,
+  "num_followers": 196894,
   "original_name": "UNTITLED",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABb+HA3mloBTYU4mq7mQiqBcr52f",
+  "snapshot_id": "AAAAAAGPFArQUCHd4pF+gqTL9ItDC9jM",
   "tracks": [
+    {
+      "added_at": "2026-12-22 18:11:09",
+      "album": {
+        "name": "UNTITLED (Courage)",
+        "url": "https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW"
+      },
+      "artists": [
+        {
+          "name": "SAULT",
+          "url": "https://open.spotify.com/artist/1uRxRKC7d9zwYGSRflTKDR"
+        }
+      ],
+      "duration_ms": 384313,
+      "name": "Courage",
+      "url": "https://open.spotify.com/track/12uRcGk486DW3ogTd0efyV"
+    },
     {
       "added_at": "2026-12-18 00:00:41",
       "album": {
@@ -43,6 +59,26 @@
       "duration_ms": 216053,
       "name": "Eternal",
       "url": "https://open.spotify.com/track/7e26IslZ17O3l39AkNNJ8Z"
+    },
+    {
+      "added_at": "2026-12-22 18:11:09",
+      "album": {
+        "name": "FC vs. KP",
+        "url": "https://open.spotify.com/album/6m5vPLwBuO1rk50E9f8DuG"
+      },
+      "artists": [
+        {
+          "name": "Frost Children",
+          "url": "https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag"
+        },
+        {
+          "name": "Kim Petras",
+          "url": "https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J"
+        }
+      ],
+      "duration_ms": 164307,
+      "name": "Flaurrr",
+      "url": "https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt"
     },
     {
       "added_at": "2026-12-18 00:00:41",
@@ -1215,6 +1251,22 @@
     {
       "added_at": "2026-12-18 00:00:41",
       "album": {
+        "name": "sometimes memory fails me sometimes",
+        "url": "https://open.spotify.com/album/6PhYPDKJaoSqLXXAABbg1K"
+      },
+      "artists": [
+        {
+          "name": "if i was a pony",
+          "url": "https://open.spotify.com/artist/3t3zwTenPUimx09zxB0hRA"
+        }
+      ],
+      "duration_ms": 196721,
+      "name": "sometimes memory fails me sometimes",
+      "url": "https://open.spotify.com/track/1jyRl8bzrzFVJMintuOrv2"
+    },
+    {
+      "added_at": "2026-12-18 00:00:41",
+      "album": {
         "name": "Swimming",
         "url": "https://open.spotify.com/album/4z8yhlcw6JOGNBWXkOIA7B"
       },
@@ -1311,142 +1363,6 @@
       "duration_ms": 196453,
       "name": "The Rot",
       "url": "https://open.spotify.com/track/0BXd8OZonjsjn6VelekrpD"
-    },
-    {
-      "added_at": "2026-12-18 00:00:41",
-      "album": {
-        "name": "Yes&No",
-        "url": "https://open.spotify.com/album/6P87mtnmwSPohs9JdgAWWN"
-      },
-      "artists": [
-        {
-          "name": "The Drums",
-          "url": "https://open.spotify.com/artist/0p5axeJsbtTCXBrRVoKjwu"
-        },
-        {
-          "name": "Ledbyher",
-          "url": "https://open.spotify.com/artist/4UDkTxtdr3HpZrDRu9727s"
-        }
-      ],
-      "duration_ms": 188000,
-      "name": "Yes&No",
-      "url": "https://open.spotify.com/track/4kg8yix9vYc7mM5iTr2Jym"
-    },
-    {
-      "added_at": "2026-12-18 00:00:41",
-      "album": {
-        "name": "Blackstar",
-        "url": "https://open.spotify.com/album/0eZCS0HQphhj78HVDYEV0v"
-      },
-      "artists": [
-        {
-          "name": "The Drums",
-          "url": "https://open.spotify.com/artist/0p5axeJsbtTCXBrRVoKjwu"
-        },
-        {
-          "name": "Genesis Owusu",
-          "url": "https://open.spotify.com/artist/1HvH97rzvCH6lfnLlgyfke"
-        }
-      ],
-      "duration_ms": 156000,
-      "name": "Blackstar",
-      "url": "https://open.spotify.com/track/3GbhZOGi7PIDNhtTlPHPk2"
-    },
-    {
-      "added_at": "2026-12-18 00:00:41",
-      "album": {
-        "name": "Neighbours",
-        "url": "https://open.spotify.com/album/351exNvx1yZW9ArvnV6pI2"
-      },
-      "artists": [
-        {
-          "name": "Ninush",
-          "url": "https://open.spotify.com/artist/1p5RlGU6wB8WuQc024cWB0"
-        }
-      ],
-      "duration_ms": 229940,
-      "name": "Neighbours",
-      "url": "https://open.spotify.com/track/5mq0kOJ9OnMvow00WA8LGw"
-    },
-    {
-      "added_at": "2026-12-18 00:00:41",
-      "album": {
-        "name": "Lights",
-        "url": "https://open.spotify.com/album/7fjdvyrAAPwqDoGEoW8Blr"
-      },
-      "artists": [
-        {
-          "name": "John Glacier",
-          "url": "https://open.spotify.com/artist/0FNfiTQCR5o3ounOlWzm1d"
-        }
-      ],
-      "duration_ms": 136511,
-      "name": "Lights",
-      "url": "https://open.spotify.com/track/1Va3leaBTjd9HUGNbuI97i"
-    },
-    {
-      "added_at": "2026-12-18 00:00:41",
-      "album": {
-        "name": "sometimes memory fails me sometimes",
-        "url": "https://open.spotify.com/album/6PhYPDKJaoSqLXXAABbg1K"
-      },
-      "artists": [
-        {
-          "name": "if i was a pony",
-          "url": "https://open.spotify.com/artist/3t3zwTenPUimx09zxB0hRA"
-        }
-      ],
-      "duration_ms": 196721,
-      "name": "sometimes memory fails me sometimes",
-      "url": "https://open.spotify.com/track/1jyRl8bzrzFVJMintuOrv2"
-    },
-    {
-      "added_at": "2026-12-18 00:00:41",
-      "album": {
-        "name": "Alyse",
-        "url": "https://open.spotify.com/album/3S4XqwT4tjFW1f6R1kmlo3"
-      },
-      "artists": [
-        {
-          "name": "Shygirl",
-          "url": "https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy"
-        }
-      ],
-      "duration_ms": 231477,
-      "name": "Alyse",
-      "url": "https://open.spotify.com/track/3KJ9LSGMl7vTZ1lHIP2CBZ"
-    },
-    {
-      "added_at": "2026-12-18 00:00:41",
-      "album": {
-        "name": "Chapter 4",
-        "url": "https://open.spotify.com/album/7iVISoawYt4py8izsqOdq7"
-      },
-      "artists": [
-        {
-          "name": "Imogen Heap",
-          "url": "https://open.spotify.com/artist/6Xb4ezwoAQC4516kI89nWz"
-        }
-      ],
-      "duration_ms": 197119,
-      "name": "Chapter 4",
-      "url": "https://open.spotify.com/track/7wsi6doEPUrUlFJYylmApv"
-    },
-    {
-      "added_at": "2026-12-18 00:00:41",
-      "album": {
-        "name": "And so it goes...",
-        "url": "https://open.spotify.com/album/2mSpwTBIVyUPFnGJ2yKME5"
-      },
-      "artists": [
-        {
-          "name": "Liana Flores",
-          "url": "https://open.spotify.com/artist/5zVu34ozw0BzXIcNHqkO0u"
-        }
-      ],
-      "duration_ms": 180913,
-      "name": "So mysterious",
-      "url": "https://open.spotify.com/track/6N1eCaZR3zb05tLtD09M2c"
     }
   ],
   "unique_name": "UNTITLED",

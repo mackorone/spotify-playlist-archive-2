@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 
 > The best new Christmas tracks of all Christian, Gospel, Worship & Inspirational music genres! Cover: Kirk Franklin
 
-[Spotify](https://open.spotify.com/user/spotify) - 380,103 likes - 182 songs - 11 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 380,368 likes - 182 songs - 11 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

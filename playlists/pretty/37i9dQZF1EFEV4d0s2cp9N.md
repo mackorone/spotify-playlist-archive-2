@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFEV4d0s2cp9N.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/56ZBiYuSM6W68EojT5WORo">Blush Davis</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 564 likes - 65 songs - 3 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 565 likes - 65 songs - 3 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFEV4d0s2cp9N.md) - [plain]
 | 64 | [Honeymoon](https://open.spotify.com/track/0O78RBMnOiXhyQv0J6HqDL) | [Blush Davis](https://open.spotify.com/artist/6miJWM5MVL1dqJeQ9cPFYE) | [Honeymoon](https://open.spotify.com/album/316eT0x9ZHbngf8whKom2z) | 2:55 |
 | 65 | [Twisted Heart](https://open.spotify.com/track/0XBZOhS88pujsPJX1NfDEE) | [Blush Davis](https://open.spotify.com/artist/6miJWM5MVL1dqJeQ9cPFYE) | [Twisted Heart](https://open.spotify.com/album/2Wr9U1QGmFWz4oa4MbYAo2) | 3:20 |
 
-Snapshot ID: `Ack8MAAAAABTn+9KaOoOrhU6oIeyBhBB`
+Snapshot ID: `AclBlAAAAACHTKs82qKw8+5fmZ7jDH8+`

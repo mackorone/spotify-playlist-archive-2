@@ -1,6 +1,6 @@
 {
   "description": "Las favoritas de diciembre 2026. Cover: Hamilton & Sech",
-  "num_followers": 1532640,
+  "num_followers": 1532415,
   "original_name": "Lo mejor del mes",
   "owner": {
     "name": "Spotify",
@@ -31,26 +31,6 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
-        "name": "Real Hasta La Muerte II",
-        "url": "https://open.spotify.com/album/4Gqg391dMB9BA7pPW331Ag"
-      },
-      "artists": [
-        {
-          "name": "Anuel AA",
-          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-        },
-        {
-          "name": "Ovy On The Drums",
-          "url": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
-        }
-      ],
-      "duration_ms": 217731,
-      "name": "Neblina",
-      "url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
         "name": "ATRAVESAO",
         "url": "https://open.spotify.com/album/0N2N0fNmfFL9PGIL67ziRw"
       },
@@ -67,6 +47,26 @@
       "duration_ms": 180000,
       "name": "ATRAVESAO",
       "url": "https://open.spotify.com/track/6U7pLc5fR5ksO2Ljl7Bgjo"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
+        "name": "Real Hasta La Muerte II",
+        "url": "https://open.spotify.com/album/4Gqg391dMB9BA7pPW331Ag"
+      },
+      "artists": [
+        {
+          "name": "Anuel AA",
+          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+        },
+        {
+          "name": "Ovy On The Drums",
+          "url": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
+        }
+      ],
+      "duration_ms": 217731,
+      "name": "Neblina",
+      "url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -239,22 +239,6 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
-        "name": "carita linda ;)",
-        "url": "https://open.spotify.com/album/3al9PBD5XqE5XWYPfySKdx"
-      },
-      "artists": [
-        {
-          "name": "Alleh",
-          "url": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
-        }
-      ],
-      "duration_ms": 210281,
-      "name": "carita linda ;)",
-      "url": "https://open.spotify.com/track/64N5BvavEYBpPoUXglzTQL"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
         "name": "altafarra_remix",
         "url": "https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX"
       },
@@ -271,6 +255,22 @@
       "duration_ms": 158264,
       "name": "altafarra_remix",
       "url": "https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
+        "name": "carita linda ;)",
+        "url": "https://open.spotify.com/album/3al9PBD5XqE5XWYPfySKdx"
+      },
+      "artists": [
+        {
+          "name": "Alleh",
+          "url": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
+        }
+      ],
+      "duration_ms": 210281,
+      "name": "carita linda ;)",
+      "url": "https://open.spotify.com/track/64N5BvavEYBpPoUXglzTQL"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -339,22 +339,6 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
-        "name": "CUANDO SEA GRANDE",
-        "url": "https://open.spotify.com/album/6bE9tPrOzoWDfLt6A9JLtK"
-      },
-      "artists": [
-        {
-          "name": "Alleh",
-          "url": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
-        }
-      ],
-      "duration_ms": 155972,
-      "name": "Monalisa",
-      "url": "https://open.spotify.com/track/6v2DAJjJHUZzpMRyweCS6W"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
         "name": "Departamento",
         "url": "https://open.spotify.com/album/540pquD3B2fmai9xx25RII"
       },
@@ -367,6 +351,22 @@
       "duration_ms": 284533,
       "name": "Departamento",
       "url": "https://open.spotify.com/track/7bFKJ91RTq6wcZJMK1LQRa"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
+        "name": "CUANDO SEA GRANDE",
+        "url": "https://open.spotify.com/album/6bE9tPrOzoWDfLt6A9JLtK"
+      },
+      "artists": [
+        {
+          "name": "Alleh",
+          "url": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
+        }
+      ],
+      "duration_ms": 155972,
+      "name": "Monalisa",
+      "url": "https://open.spotify.com/track/6v2DAJjJHUZzpMRyweCS6W"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -391,22 +391,6 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
-        "name": "El Hueso",
-        "url": "https://open.spotify.com/album/6sxeIWSvy8JBemcPyy0JXM"
-      },
-      "artists": [
-        {
-          "name": "Ralphie Choo",
-          "url": "https://open.spotify.com/artist/5qjnPRE33rMgYAxIjGUrI7"
-        }
-      ],
-      "duration_ms": 143301,
-      "name": "El Hueso",
-      "url": "https://open.spotify.com/track/1Dr7IM4yoNwvucqW1KOAbk"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
         "name": "Loco x Volver (Versi\u00f3n Salsa)",
         "url": "https://open.spotify.com/album/32tISTcmNxTT3iMHlnZls2"
       },
@@ -423,6 +407,22 @@
       "duration_ms": 213825,
       "name": "Loco x Volver - Versi\u00f3n Salsa",
       "url": "https://open.spotify.com/track/0mgL9pctMdfsBfaGyRJjqJ"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
+        "name": "El Hueso",
+        "url": "https://open.spotify.com/album/6sxeIWSvy8JBemcPyy0JXM"
+      },
+      "artists": [
+        {
+          "name": "Ralphie Choo",
+          "url": "https://open.spotify.com/artist/5qjnPRE33rMgYAxIjGUrI7"
+        }
+      ],
+      "duration_ms": 143301,
+      "name": "El Hueso",
+      "url": "https://open.spotify.com/track/1Dr7IM4yoNwvucqW1KOAbk"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -463,26 +463,6 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
-        "name": "Arroz Con Huevo",
-        "url": "https://open.spotify.com/album/6St9xkTNpy0z5je7gXGMts"
-      },
-      "artists": [
-        {
-          "name": "Hamilton",
-          "url": "https://open.spotify.com/artist/2Gke7HMz6MgNWSX71pBMyX"
-        },
-        {
-          "name": "Sech",
-          "url": "https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht"
-        }
-      ],
-      "duration_ms": 165333,
-      "name": "Arroz Con Huevo",
-      "url": "https://open.spotify.com/track/5GjViexqfPyAJOQlhOZoTR"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
         "name": "CHIMBIAR",
         "url": "https://open.spotify.com/album/1IrxyNc8Gl6YblSQ8l542c"
       },
@@ -503,6 +483,26 @@
       "duration_ms": 195866,
       "name": "CHIMBIAR",
       "url": "https://open.spotify.com/track/2lIXeV7rgzDaOoXTHfDtI1"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
+        "name": "Arroz Con Huevo",
+        "url": "https://open.spotify.com/album/6St9xkTNpy0z5je7gXGMts"
+      },
+      "artists": [
+        {
+          "name": "Hamilton",
+          "url": "https://open.spotify.com/artist/2Gke7HMz6MgNWSX71pBMyX"
+        },
+        {
+          "name": "Sech",
+          "url": "https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht"
+        }
+      ],
+      "duration_ms": 165333,
+      "name": "Arroz Con Huevo",
+      "url": "https://open.spotify.com/track/5GjViexqfPyAJOQlhOZoTR"
     },
     {
       "added_at": "2026-12-11 05:01:28",
@@ -847,22 +847,6 @@
     {
       "added_at": "2026-12-11 05:01:28",
       "album": {
-        "name": "HEELS",
-        "url": "https://open.spotify.com/album/71rtTy8h2jolJcjzvHw87S"
-      },
-      "artists": [
-        {
-          "name": "fidoisblue",
-          "url": "https://open.spotify.com/artist/2IEpSetcwTdjlktsTRlBjI"
-        }
-      ],
-      "duration_ms": 151532,
-      "name": "HEELS",
-      "url": "https://open.spotify.com/track/6cpKM8UHziDY4mbOEZFTZ2"
-    },
-    {
-      "added_at": "2026-12-11 05:01:28",
-      "album": {
         "name": "SOLA",
         "url": "https://open.spotify.com/album/0kKFdO3gQ06hlKRg7VqcpX"
       },
@@ -879,6 +863,22 @@
       "duration_ms": 229411,
       "name": "SOLA",
       "url": "https://open.spotify.com/track/1ESjyYMfswTA6YJ1wqvrfr"
+    },
+    {
+      "added_at": "2026-12-11 05:01:28",
+      "album": {
+        "name": "HEELS",
+        "url": "https://open.spotify.com/album/71rtTy8h2jolJcjzvHw87S"
+      },
+      "artists": [
+        {
+          "name": "fidoisblue",
+          "url": "https://open.spotify.com/artist/2IEpSetcwTdjlktsTRlBjI"
+        }
+      ],
+      "duration_ms": 151532,
+      "name": "HEELS",
+      "url": "https://open.spotify.com/track/6cpKM8UHziDY4mbOEZFTZ2"
     },
     {
       "added_at": "2026-12-11 05:01:28",

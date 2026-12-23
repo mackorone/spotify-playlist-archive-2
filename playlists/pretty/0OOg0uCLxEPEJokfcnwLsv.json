@@ -1,12 +1,12 @@
 {
   "description": "These are some independent rock bands you need to hear.",
-  "num_followers": 1557,
+  "num_followers": 1574,
   "original_name": "Unsigned Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAHkpSvyh0coMsNbcdlL72QtvWSF+zP",
+  "snapshot_id": "AAAHmd9gP7i5AF2M5L/YyEtLWnuMCfh9",
   "tracks": [
     {
       "added_at": "2026-08-18 04:07:14",
@@ -987,6 +987,118 @@
       "duration_ms": 288386,
       "name": "This Is Your Captain Speaking",
       "url": "https://open.spotify.com/track/1bnSTeasf6UMJJlTuvPYVS"
+    },
+    {
+      "added_at": "2026-12-22 15:58:08",
+      "album": {
+        "name": "Funeral Season",
+        "url": "https://open.spotify.com/album/7cgfaAq5RB7qSVxH1yAVJ9"
+      },
+      "artists": [
+        {
+          "name": "Resident Hero",
+          "url": "https://open.spotify.com/artist/6ov0ZOdwUGfWOPPP1DhfzY"
+        }
+      ],
+      "duration_ms": 224072,
+      "name": "Funeral Season",
+      "url": "https://open.spotify.com/track/6T1f9aEXj3P7lp1Eb0YLdh"
+    },
+    {
+      "added_at": "2026-12-22 16:42:32",
+      "album": {
+        "name": "Sweet Sour",
+        "url": "https://open.spotify.com/album/0rhJwbD0Udrox4hhKKuJWn"
+      },
+      "artists": [
+        {
+          "name": "Sweet Sour",
+          "url": "https://open.spotify.com/artist/5RLenuGDTW8z6Ob01K9wDe"
+        }
+      ],
+      "duration_ms": 309184,
+      "name": "Fantasy",
+      "url": "https://open.spotify.com/track/0irRywActm3fP6HnIC7zPf"
+    },
+    {
+      "added_at": "2026-12-22 16:46:27",
+      "album": {
+        "name": "Waiting for a Rockstar",
+        "url": "https://open.spotify.com/album/2gSUgbDDC4rEWEzyKEdxh4"
+      },
+      "artists": [
+        {
+          "name": "Devilfire",
+          "url": "https://open.spotify.com/artist/4NzMsvQzasrFhegc5P5zLn"
+        }
+      ],
+      "duration_ms": 249800,
+      "name": "Waiting for a Rockstar",
+      "url": "https://open.spotify.com/track/3WDWz3lXj9GAxf9g5nQujM"
+    },
+    {
+      "added_at": "2026-12-22 17:01:18",
+      "album": {
+        "name": "If I'm James Dean, You're Audrey Hepburn",
+        "url": "https://open.spotify.com/album/5qMRcGq5Mi2sRpnS2QZMH3"
+      },
+      "artists": [
+        {
+          "name": "Andrew Wilson",
+          "url": "https://open.spotify.com/artist/7nJeosmDpSeqMG1gjzuRLk"
+        }
+      ],
+      "duration_ms": 236406,
+      "name": "If I'm James Dean, You're Audrey Hepburn",
+      "url": "https://open.spotify.com/track/5JoVGZVHWEw9YX29Q9qoR0"
+    },
+    {
+      "added_at": "2026-12-22 20:40:40",
+      "album": {
+        "name": "Come with Me",
+        "url": "https://open.spotify.com/album/6VM2nJTl1Kb1VvpzVDVp9m"
+      },
+      "artists": [
+        {
+          "name": "The Ant & Ang Band",
+          "url": "https://open.spotify.com/artist/2TeYentCIfHwvfVlrWla8A"
+        }
+      ],
+      "duration_ms": 202812,
+      "name": "Come with Me",
+      "url": "https://open.spotify.com/track/731oGkmNnG4rSXaPQ5LbIc"
+    },
+    {
+      "added_at": "2026-12-22 21:00:45",
+      "album": {
+        "name": "Four Winds",
+        "url": "https://open.spotify.com/album/44Hkn4LzhqhOJF4Cbro4pR"
+      },
+      "artists": [
+        {
+          "name": "Unquiet Nights",
+          "url": "https://open.spotify.com/artist/5t9geVnj0iCBhJfdT3R2ot"
+        }
+      ],
+      "duration_ms": 203594,
+      "name": "Four Winds",
+      "url": "https://open.spotify.com/track/0AMHkV0W3r1dmMxsr0zesY"
+    },
+    {
+      "added_at": "2026-12-23 02:43:26",
+      "album": {
+        "name": "Emotion",
+        "url": "https://open.spotify.com/album/7J82pWQhx5awohpz3HMmOF"
+      },
+      "artists": [
+        {
+          "name": "Silverbird",
+          "url": "https://open.spotify.com/artist/035EbN0ZDZgyxcR2nzZUvW"
+        }
+      ],
+      "duration_ms": 285234,
+      "name": "Emotion",
+      "url": "https://open.spotify.com/track/2Pjas2Cs3He6bpQjo7nBoP"
     }
   ],
   "unique_name": "Unsigned Rock",

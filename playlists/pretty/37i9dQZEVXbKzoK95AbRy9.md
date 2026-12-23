@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKzoK95AbRy9.md) - [plain]
 
 > Your weekly update of the most played tracks right now \- Brazil.
 
-[Spotify](https://open.spotify.com/user/spotify) - 250,126 likes - 50 songs - 3 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 250,174 likes - 50 songs - 3 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKzoK95AbRy9.md) - [plain]
 | 49 | [Contagem Regressiva 2](https://open.spotify.com/track/20XfYXeABLuSrsZvmDG4Ef) | [Mc IG](https://open.spotify.com/artist/2q9wk5fkeU2C9CgCKdh4AN), [MC Ryan SP](https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY), [MC Jvila](https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO), [MC Meno K](https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK), [Dj TC](https://open.spotify.com/artist/5b5iPEtmmilqQQJ673Va4s), [MUC4](https://open.spotify.com/artist/45tpYMlsyruhEpOVf6rE8M), [Mc Lele JP](https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY), [Menó Prodígio](https://open.spotify.com/artist/1CH99bkFw0BvyhuBfDzaNh) | [Contagem Regressiva 2](https://open.spotify.com/album/5FY7oa5PBdo17l1AJ7O8MF) | 7:06 |
 | 50 | [Lembrança Boa](https://open.spotify.com/track/34Kc1t0lNHHH0OYIvFCWFh) | [Pedro e Benicio](https://open.spotify.com/artist/6fh11OgZMuzObXNUf4AEOr) | [Louca de Saudade](https://open.spotify.com/album/3F9jUoykqtz4OelTXFd2N5) | 2:13 |
 
-Snapshot ID: `MrzCqAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `Mr4IcAAAAAAAAAAAAAAAAAAAAAAAAGVu`

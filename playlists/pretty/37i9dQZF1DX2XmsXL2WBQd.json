@@ -1,6 +1,6 @@
 {
   "description": "Anthems from the early days of recorded rap music.",
-  "num_followers": 460422,
+  "num_followers": 460449,
   "original_name": "I Love My '80s Hip-Hop",
   "owner": {
     "name": "Spotify",
@@ -623,22 +623,6 @@
     {
       "added_at": "2024-06-28 10:06:16",
       "album": {
-        "name": "Hip Hop Be Bop",
-        "url": "https://open.spotify.com/album/0A9mRheQlMXT1A125XYgpg"
-      },
-      "artists": [
-        {
-          "name": "Man Parrish",
-          "url": "https://open.spotify.com/artist/2HKVO06HXqGmQxZJ8xIqgr"
-        }
-      ],
-      "duration_ms": 336173,
-      "name": "Hip Hop Be Bop (Original Version)",
-      "url": "https://open.spotify.com/track/21NALHsloDI31T781jDMFw"
-    },
-    {
-      "added_at": "2024-06-28 10:06:16",
-      "album": {
         "name": "Criminal Minded (Deluxe)",
         "url": "https://open.spotify.com/album/3PkWTXolCR9RkJrKiAsf55"
       },
@@ -651,6 +635,22 @@
       "duration_ms": 308558,
       "name": "South Bronx",
       "url": "https://open.spotify.com/track/6JMIaVMbh5emijDiBODgit"
+    },
+    {
+      "added_at": "2024-06-28 10:06:16",
+      "album": {
+        "name": "Hip Hop Be Bop",
+        "url": "https://open.spotify.com/album/0A9mRheQlMXT1A125XYgpg"
+      },
+      "artists": [
+        {
+          "name": "Man Parrish",
+          "url": "https://open.spotify.com/artist/2HKVO06HXqGmQxZJ8xIqgr"
+        }
+      ],
+      "duration_ms": 336173,
+      "name": "Hip Hop Be Bop (Original Version)",
+      "url": "https://open.spotify.com/track/21NALHsloDI31T781jDMFw"
     },
     {
       "added_at": "2024-06-28 10:06:16",
@@ -799,22 +799,6 @@
     {
       "added_at": "2024-06-28 10:06:16",
       "album": {
-        "name": "Schoolly D",
-        "url": "https://open.spotify.com/album/57LWYtFS2xn5pIDHLqjatU"
-      },
-      "artists": [
-        {
-          "name": "Schoolly D",
-          "url": "https://open.spotify.com/artist/63NXL9k1RkJYcQ5MkUETLL"
-        }
-      ],
-      "duration_ms": 388906,
-      "name": "P.S.K. 'What Does It Mean'?",
-      "url": "https://open.spotify.com/track/3StKzbpR9dRZB8epDx4KDW"
-    },
-    {
-      "added_at": "2024-06-28 10:06:16",
-      "album": {
         "name": "Mass Appeal: The Best Of Gang Starr (Explicit)",
         "url": "https://open.spotify.com/album/6nGPSCWlm9qQN1xfER6yJR"
       },
@@ -831,18 +815,18 @@
     {
       "added_at": "2024-06-28 10:06:16",
       "album": {
-        "name": "Kool Moe Dee",
-        "url": "https://open.spotify.com/album/2gDDmbIsGzPKdHERy8ozIt"
+        "name": "Schoolly D",
+        "url": "https://open.spotify.com/album/57LWYtFS2xn5pIDHLqjatU"
       },
       "artists": [
         {
-          "name": "Kool Moe Dee",
-          "url": "https://open.spotify.com/artist/2RE8NwNxsOyuNZDD0jRxHP"
+          "name": "Schoolly D",
+          "url": "https://open.spotify.com/artist/63NXL9k1RkJYcQ5MkUETLL"
         }
       ],
-      "duration_ms": 333786,
-      "name": "Go See the Doctor",
-      "url": "https://open.spotify.com/track/60z5ezmI1iL3s2pPEct4wh"
+      "duration_ms": 388906,
+      "name": "P.S.K. 'What Does It Mean'?",
+      "url": "https://open.spotify.com/track/3StKzbpR9dRZB8epDx4KDW"
     },
     {
       "added_at": "2024-06-28 10:06:16",
@@ -859,6 +843,22 @@
       "duration_ms": 244213,
       "name": "The Breaks",
       "url": "https://open.spotify.com/track/4Tr756ILIER3QrujKqVKcc"
+    },
+    {
+      "added_at": "2024-06-28 10:06:16",
+      "album": {
+        "name": "Kool Moe Dee",
+        "url": "https://open.spotify.com/album/2gDDmbIsGzPKdHERy8ozIt"
+      },
+      "artists": [
+        {
+          "name": "Kool Moe Dee",
+          "url": "https://open.spotify.com/artist/2RE8NwNxsOyuNZDD0jRxHP"
+        }
+      ],
+      "duration_ms": 333786,
+      "name": "Go See the Doctor",
+      "url": "https://open.spotify.com/track/60z5ezmI1iL3s2pPEct4wh"
     },
     {
       "added_at": "2024-06-28 10:06:16",
@@ -1067,6 +1067,22 @@
     {
       "added_at": "2024-06-28 10:06:16",
       "album": {
+        "name": "The Best Is Yet To Come",
+        "url": "https://open.spotify.com/album/4cj641XM0e3LcGSTWr2oEV"
+      },
+      "artists": [
+        {
+          "name": "Shannon",
+          "url": "https://open.spotify.com/artist/2O8QAJmRrwkFXq2aWZnHYB"
+        }
+      ],
+      "duration_ms": 216000,
+      "name": "Let The Music Play",
+      "url": "https://open.spotify.com/track/4d8Bqtm7ODdQLFXxPSuK64"
+    },
+    {
+      "added_at": "2024-06-28 10:06:16",
+      "album": {
         "name": "The Best Of N.W.A: The Strength Of Street Knowledge",
         "url": "https://open.spotify.com/album/1RcZMUVcZrMxf1shgPN4o0"
       },
@@ -1115,22 +1131,6 @@
       "duration_ms": 430013,
       "name": "The Message - Extended Version",
       "url": "https://open.spotify.com/track/5isA9icHWl2651hvfr1EOV"
-    },
-    {
-      "added_at": "2024-06-28 10:06:16",
-      "album": {
-        "name": "The Best Is Yet To Come",
-        "url": "https://open.spotify.com/album/4cj641XM0e3LcGSTWr2oEV"
-      },
-      "artists": [
-        {
-          "name": "Shannon",
-          "url": "https://open.spotify.com/artist/2O8QAJmRrwkFXq2aWZnHYB"
-        }
-      ],
-      "duration_ms": 216000,
-      "name": "Let The Music Play",
-      "url": "https://open.spotify.com/track/4d8Bqtm7ODdQLFXxPSuK64"
     },
     {
       "added_at": "2024-06-28 10:06:16",

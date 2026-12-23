@@ -1,6 +1,6 @@
 {
   "description": "Tracks crediting NATURE support its conservation.",
-  "num_followers": 16530,
+  "num_followers": 16533,
   "original_name": "feat. NATURE",
   "owner": {
     "name": "Spotify",
@@ -739,26 +739,6 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Reflection 444 Hz (feat. NATURE & Maejor)",
-        "url": "https://open.spotify.com/album/5flZDN0LSVKTiNsW2NAC0p"
-      },
-      "artists": [
-        {
-          "name": "Maejor",
-          "url": "https://open.spotify.com/artist/3XcCT5MPlQPWFTJyzXbfuX"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 174545,
-      "name": "Reflection 444 Hz (feat. NATURE & Maejor) - Remastered",
-      "url": "https://open.spotify.com/track/7jfuWAS6owKNJBvs8ncHBx"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
         "name": "The River and the Sea Monster (feat. NATURE)",
         "url": "https://open.spotify.com/album/2y0QixJxSnnyuMJMCgTHtH"
       },
@@ -775,6 +755,26 @@
       "duration_ms": 413613,
       "name": "The River and the Sea Monster (feat. NATURE)",
       "url": "https://open.spotify.com/track/700of47YXxOgYspt3wjqbg"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "Reflection 444 Hz (feat. NATURE & Maejor)",
+        "url": "https://open.spotify.com/album/5flZDN0LSVKTiNsW2NAC0p"
+      },
+      "artists": [
+        {
+          "name": "Maejor",
+          "url": "https://open.spotify.com/artist/3XcCT5MPlQPWFTJyzXbfuX"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 174545,
+      "name": "Reflection 444 Hz (feat. NATURE & Maejor) - Remastered",
+      "url": "https://open.spotify.com/track/7jfuWAS6owKNJBvs8ncHBx"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -933,28 +933,44 @@
       "url": "https://open.spotify.com/track/6b4uNZTuGEcjCDTYFE58nf"
     },
     {
-      "added_at": "2026-02-05 08:45:41",
+      "added_at": "2026-04-21 10:00:28",
       "album": {
-        "name": "LETE AMBO - All We Need (feat. NATURE)",
-        "url": "https://open.spotify.com/album/0OOupp3cXfV1RI6PR7ZFGk"
+        "name": "Rain across the Earth",
+        "url": "https://open.spotify.com/album/0VdS5nTzOnwB5pltjqQhKx"
       },
       "artists": [
         {
-          "name": "Mads Langer",
-          "url": "https://open.spotify.com/artist/028xhPwqtWva4J0MkFHY2x"
-        },
-        {
-          "name": "JJ PAULO",
-          "url": "https://open.spotify.com/artist/6qz66TzT4aoNkudjDofqfm"
+          "name": "Raf21",
+          "url": "https://open.spotify.com/artist/5fzZ93Y7teAEqppKqLAlR8"
         },
         {
           "name": "NATURE",
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         }
       ],
-      "duration_ms": 226285,
-      "name": "LETE AMBO - All We Need (feat. NATURE)",
-      "url": "https://open.spotify.com/track/1bizefHeXZNNsBv3ucLbQc"
+      "duration_ms": 176093,
+      "name": "Rain across the Earth",
+      "url": "https://open.spotify.com/track/5zWbuxWPjOoG5selkjxuBA"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "Kata Matin (feat. NATURE)",
+        "url": "https://open.spotify.com/album/6MDinpspaeLTAN3nVRIKkj"
+      },
+      "artists": [
+        {
+          "name": "Blinky Bill",
+          "url": "https://open.spotify.com/artist/3knnBcRO5nzDS1GOFhU1ba"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 254867,
+      "name": "Kata Matin (feat. NATURE)",
+      "url": "https://open.spotify.com/track/0yq1LOKzXinaEaFWk4N9S0"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -979,22 +995,26 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Kata Matin (feat. NATURE)",
-        "url": "https://open.spotify.com/album/6MDinpspaeLTAN3nVRIKkj"
+        "name": "LETE AMBO - All We Need (feat. NATURE)",
+        "url": "https://open.spotify.com/album/0OOupp3cXfV1RI6PR7ZFGk"
       },
       "artists": [
         {
-          "name": "Blinky Bill",
-          "url": "https://open.spotify.com/artist/3knnBcRO5nzDS1GOFhU1ba"
+          "name": "Mads Langer",
+          "url": "https://open.spotify.com/artist/028xhPwqtWva4J0MkFHY2x"
+        },
+        {
+          "name": "JJ PAULO",
+          "url": "https://open.spotify.com/artist/6qz66TzT4aoNkudjDofqfm"
         },
         {
           "name": "NATURE",
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         }
       ],
-      "duration_ms": 254867,
-      "name": "Kata Matin (feat. NATURE)",
-      "url": "https://open.spotify.com/track/0yq1LOKzXinaEaFWk4N9S0"
+      "duration_ms": 226285,
+      "name": "LETE AMBO - All We Need (feat. NATURE)",
+      "url": "https://open.spotify.com/track/1bizefHeXZNNsBv3ucLbQc"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1047,50 +1067,6 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Pending (feat. NATURE)",
-        "url": "https://open.spotify.com/album/7nMnJbOpcPuQdP2rIRvWaC"
-      },
-      "artists": [
-        {
-          "name": "Ben Lukas Boysen",
-          "url": "https://open.spotify.com/artist/0lYoJnsYMVaAitj1pZVqER"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        },
-        {
-          "name": "Anne M\u00fcller",
-          "url": "https://open.spotify.com/artist/5sn5Gi5tH5ozpL8C3Y1uWl"
-        }
-      ],
-      "duration_ms": 342400,
-      "name": "Pending (feat. NATURE)",
-      "url": "https://open.spotify.com/track/02CH0iKD7ME2F2pqOqiEaR"
-    },
-    {
-      "added_at": "2026-04-21 10:00:28",
-      "album": {
-        "name": "Rain across the Earth",
-        "url": "https://open.spotify.com/album/0VdS5nTzOnwB5pltjqQhKx"
-      },
-      "artists": [
-        {
-          "name": "Raf21",
-          "url": "https://open.spotify.com/artist/5fzZ93Y7teAEqppKqLAlR8"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 176093,
-      "name": "Rain across the Earth",
-      "url": "https://open.spotify.com/track/5zWbuxWPjOoG5selkjxuBA"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
         "name": "Air - Reimagined (feat. NATURE and Kat Pither)",
         "url": "https://open.spotify.com/album/5qYnWj7Q31jHiF0jAeLqa3"
       },
@@ -1113,116 +1089,28 @@
       "url": "https://open.spotify.com/track/25K6NrCTRpxgRYgKHHQ4n3"
     },
     {
-      "added_at": "2026-04-21 10:00:28",
-      "album": {
-        "name": "A Shared Pulse",
-        "url": "https://open.spotify.com/album/3zRf7QZeQV2QWFb7kUZP6F"
-      },
-      "artists": [
-        {
-          "name": "Komofuyu",
-          "url": "https://open.spotify.com/artist/6SACoYPIkePjLlBe8DQVDH"
-        },
-        {
-          "name": "Halo Healing",
-          "url": "https://open.spotify.com/artist/5gvolaoSHOe7HqTPkdVoNk"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 144000,
-      "name": "Birds Creek",
-      "url": "https://open.spotify.com/track/3mNT5C9NJRKT6LhkU9YDXb"
-    },
-    {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Lesser Spotted (feat. NATURE)",
-        "url": "https://open.spotify.com/album/3MN0OGSZUjsetEhOHlDdX8"
+        "name": "Pending (feat. NATURE)",
+        "url": "https://open.spotify.com/album/7nMnJbOpcPuQdP2rIRvWaC"
       },
       "artists": [
         {
-          "name": "I. JORDAN",
-          "url": "https://open.spotify.com/artist/5RMLpCv3ic2KtGnqJ7eMG4"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 202122,
-      "name": "Lesser Spotted (feat. NATURE)",
-      "url": "https://open.spotify.com/track/0KP19nnFanB8K2h8bQp1Yv"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
-        "name": "Koth Biro (feat. NATURE)",
-        "url": "https://open.spotify.com/album/4xaTZKFTLjP5GaGLX4ZEO3"
-      },
-      "artists": [
-        {
-          "name": "Phila Dlozi",
-          "url": "https://open.spotify.com/artist/6Gvhwr7PyROJRjb54EY71v"
+          "name": "Ben Lukas Boysen",
+          "url": "https://open.spotify.com/artist/0lYoJnsYMVaAitj1pZVqER"
         },
         {
           "name": "NATURE",
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         },
         {
-          "name": "Fancy Fingers",
-          "url": "https://open.spotify.com/artist/6GKFK8rXiyBshmwi6CMm0y"
+          "name": "Anne M\u00fcller",
+          "url": "https://open.spotify.com/artist/5sn5Gi5tH5ozpL8C3Y1uWl"
         }
       ],
-      "duration_ms": 374634,
-      "name": "Koth Biro (feat. NATURE)",
-      "url": "https://open.spotify.com/track/0Qhrpf41orOWGIS0Fzayqs"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
-        "name": "Metropolis (feat. NATURE)",
-        "url": "https://open.spotify.com/album/56LyWTBEzesbge7fz95sTi"
-      },
-      "artists": [
-        {
-          "name": "KAM-BU",
-          "url": "https://open.spotify.com/artist/2FIE0at8itKGQVx1vfQ7JF"
-        },
-        {
-          "name": "Jakwob",
-          "url": "https://open.spotify.com/artist/4S5yXnFzWvHu16wfuDjjfM"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 291461,
-      "name": "Metropolis (feat. NATURE)",
-      "url": "https://open.spotify.com/track/2eisqIatF58br1F2BA6b3N"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
-        "name": "Shelter Me (feat. NATURE)",
-        "url": "https://open.spotify.com/album/1nI0Jl5fJmAT3Ouzdujft6"
-      },
-      "artists": [
-        {
-          "name": "Jenny Sturgeon",
-          "url": "https://open.spotify.com/artist/1bzktbHrIylEk8EpIbywZJ"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 254975,
-      "name": "Shelter Me (feat. NATURE)",
-      "url": "https://open.spotify.com/track/00TdCnlbgAGIJE3rWqP1hU"
+      "duration_ms": 342400,
+      "name": "Pending (feat. NATURE)",
+      "url": "https://open.spotify.com/track/02CH0iKD7ME2F2pqOqiEaR"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1253,6 +1141,30 @@
       "url": "https://open.spotify.com/track/2X64uhBr2j5YkaVh99xsxC"
     },
     {
+      "added_at": "2026-04-21 10:00:28",
+      "album": {
+        "name": "A Shared Pulse",
+        "url": "https://open.spotify.com/album/3zRf7QZeQV2QWFb7kUZP6F"
+      },
+      "artists": [
+        {
+          "name": "Komofuyu",
+          "url": "https://open.spotify.com/artist/6SACoYPIkePjLlBe8DQVDH"
+        },
+        {
+          "name": "Halo Healing",
+          "url": "https://open.spotify.com/artist/5gvolaoSHOe7HqTPkdVoNk"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 144000,
+      "name": "Birds Creek",
+      "url": "https://open.spotify.com/track/3mNT5C9NJRKT6LhkU9YDXb"
+    },
+    {
       "added_at": "2026-02-05 08:45:41",
       "album": {
         "name": "In Purpose (feat. NATURE)",
@@ -1275,26 +1187,6 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Dew (feat. NATURE)",
-        "url": "https://open.spotify.com/album/7lXQ19myGmHdIPBVaoeDJo"
-      },
-      "artists": [
-        {
-          "name": "NEBULAH",
-          "url": "https://open.spotify.com/artist/3VsBG9lxz1YW1CK0hGGcmf"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 257250,
-      "name": "Dew (feat. NATURE)",
-      "url": "https://open.spotify.com/track/2Juto9OSTiDPiGaVpWuQEn"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
         "name": "What In The World (feat. NATURE)",
         "url": "https://open.spotify.com/album/4TS8s49jue6a2xcmGk9ejN"
       },
@@ -1311,6 +1203,114 @@
       "duration_ms": 198911,
       "name": "What In The World (feat. NATURE)",
       "url": "https://open.spotify.com/track/6SQTv4pqlFzbofosQGAX69"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "Shelter Me (feat. NATURE)",
+        "url": "https://open.spotify.com/album/1nI0Jl5fJmAT3Ouzdujft6"
+      },
+      "artists": [
+        {
+          "name": "Jenny Sturgeon",
+          "url": "https://open.spotify.com/artist/1bzktbHrIylEk8EpIbywZJ"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 254975,
+      "name": "Shelter Me (feat. NATURE)",
+      "url": "https://open.spotify.com/track/00TdCnlbgAGIJE3rWqP1hU"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "Koth Biro (feat. NATURE)",
+        "url": "https://open.spotify.com/album/4xaTZKFTLjP5GaGLX4ZEO3"
+      },
+      "artists": [
+        {
+          "name": "Phila Dlozi",
+          "url": "https://open.spotify.com/artist/6Gvhwr7PyROJRjb54EY71v"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        },
+        {
+          "name": "Fancy Fingers",
+          "url": "https://open.spotify.com/artist/6GKFK8rXiyBshmwi6CMm0y"
+        }
+      ],
+      "duration_ms": 374634,
+      "name": "Koth Biro (feat. NATURE)",
+      "url": "https://open.spotify.com/track/0Qhrpf41orOWGIS0Fzayqs"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "Lesser Spotted (feat. NATURE)",
+        "url": "https://open.spotify.com/album/3MN0OGSZUjsetEhOHlDdX8"
+      },
+      "artists": [
+        {
+          "name": "I. JORDAN",
+          "url": "https://open.spotify.com/artist/5RMLpCv3ic2KtGnqJ7eMG4"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 202122,
+      "name": "Lesser Spotted (feat. NATURE)",
+      "url": "https://open.spotify.com/track/0KP19nnFanB8K2h8bQp1Yv"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "Metropolis (feat. NATURE)",
+        "url": "https://open.spotify.com/album/56LyWTBEzesbge7fz95sTi"
+      },
+      "artists": [
+        {
+          "name": "KAM-BU",
+          "url": "https://open.spotify.com/artist/2FIE0at8itKGQVx1vfQ7JF"
+        },
+        {
+          "name": "Jakwob",
+          "url": "https://open.spotify.com/artist/4S5yXnFzWvHu16wfuDjjfM"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 291461,
+      "name": "Metropolis (feat. NATURE)",
+      "url": "https://open.spotify.com/track/2eisqIatF58br1F2BA6b3N"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "Dew (feat. NATURE)",
+        "url": "https://open.spotify.com/album/7lXQ19myGmHdIPBVaoeDJo"
+      },
+      "artists": [
+        {
+          "name": "NEBULAH",
+          "url": "https://open.spotify.com/artist/3VsBG9lxz1YW1CK0hGGcmf"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 257250,
+      "name": "Dew (feat. NATURE)",
+      "url": "https://open.spotify.com/track/2Juto9OSTiDPiGaVpWuQEn"
     },
     {
       "added_at": "2026-06-08 00:27:39",
@@ -1339,26 +1339,6 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "DON'T ASK DON'T ANSWER (feat. NATURE)",
-        "url": "https://open.spotify.com/album/5IHpH7DE5YWsqhL93aBGv7"
-      },
-      "artists": [
-        {
-          "name": "Lady Donli",
-          "url": "https://open.spotify.com/artist/5joHzVrVQzu41KFBlZQDvG"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 157241,
-      "name": "DON'T ASK DON'T ANSWER (feat. NATURE)",
-      "url": "https://open.spotify.com/track/3OKpzbpU6pfvBq5SIVLbVb"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
         "name": "Wale Nze Mbong (feat. NATURE)",
         "url": "https://open.spotify.com/album/3vBkdTiLc7K3ukaltgS4EQ"
       },
@@ -1379,6 +1359,26 @@
       "duration_ms": 220000,
       "name": "Wale Nze Mbong (feat. NATURE)",
       "url": "https://open.spotify.com/track/66Cbh5T7nJ6pP6urJNospJ"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "DON'T ASK DON'T ANSWER (feat. NATURE)",
+        "url": "https://open.spotify.com/album/5IHpH7DE5YWsqhL93aBGv7"
+      },
+      "artists": [
+        {
+          "name": "Lady Donli",
+          "url": "https://open.spotify.com/artist/5joHzVrVQzu41KFBlZQDvG"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 157241,
+      "name": "DON'T ASK DON'T ANSWER (feat. NATURE)",
+      "url": "https://open.spotify.com/track/3OKpzbpU6pfvBq5SIVLbVb"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1781,7 +1781,7 @@
       "url": "https://open.spotify.com/track/5NvFdae8idGVQPSdVg2rJm"
     },
     {
-      "added_at": "2026-02-05 08:45:41",
+      "added_at": "2026-04-21 10:00:28",
       "album": {
         "name": "Passerine",
         "url": "https://open.spotify.com/album/33o9VUfULBRNX4dAeFLD69"
@@ -1796,17 +1796,17 @@
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         },
         {
-          "name": "Sam Lee",
-          "url": "https://open.spotify.com/artist/3W9jGHrOdrrv01cVtRhZa7"
-        },
-        {
           "name": "Anna Phoebe",
           "url": "https://open.spotify.com/artist/1838KFlgy3zBrQOqiwagod"
+        },
+        {
+          "name": "Sam Lee",
+          "url": "https://open.spotify.com/artist/3W9jGHrOdrrv01cVtRhZa7"
         }
       ],
-      "duration_ms": 214546,
-      "name": "Philomel",
-      "url": "https://open.spotify.com/track/6Xf9xCtsSgwWAJ31gmYmS9"
+      "duration_ms": 298720,
+      "name": "Nightingale",
+      "url": "https://open.spotify.com/track/3PEKolpJBZNKo1zMROP0pV"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1913,7 +1913,7 @@
       "url": "https://open.spotify.com/track/0WzoCNIiEUEHi4IfVifu1Y"
     },
     {
-      "added_at": "2026-04-21 10:00:28",
+      "added_at": "2026-02-05 08:45:41",
       "album": {
         "name": "Passerine",
         "url": "https://open.spotify.com/album/33o9VUfULBRNX4dAeFLD69"
@@ -1928,17 +1928,17 @@
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         },
         {
-          "name": "Anna Phoebe",
-          "url": "https://open.spotify.com/artist/1838KFlgy3zBrQOqiwagod"
-        },
-        {
           "name": "Sam Lee",
           "url": "https://open.spotify.com/artist/3W9jGHrOdrrv01cVtRhZa7"
+        },
+        {
+          "name": "Anna Phoebe",
+          "url": "https://open.spotify.com/artist/1838KFlgy3zBrQOqiwagod"
         }
       ],
-      "duration_ms": 298720,
-      "name": "Nightingale",
-      "url": "https://open.spotify.com/track/3PEKolpJBZNKo1zMROP0pV"
+      "duration_ms": 214546,
+      "name": "Philomel",
+      "url": "https://open.spotify.com/track/6Xf9xCtsSgwWAJ31gmYmS9"
     },
     {
       "added_at": "2026-02-05 08:45:41",

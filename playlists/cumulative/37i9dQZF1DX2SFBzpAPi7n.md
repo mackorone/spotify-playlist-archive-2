@@ -2,9 +2,9 @@
 
 ### [Cool K'IDs Rock](https://open.spotify.com/playlist/37i9dQZF1DX2SFBzpAPi7n)
 
-> K'ID = Korean ID\. Welcome to the K\-Rock anthem! \(Cover: HYANG\) \(핫한 국내 록 음악을 만나보세요!\)
+> K'ID = Korean ID\. Welcome to the K\-Rock anthem! \(Cover: Band Nah \(나상현씨밴드\)\) \(핫한 국내 록 음악을 만나보세요!\)
 
-1,243 songs - 3 day 3 hr 41 min
+1,244 songs - 3 day 3 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -649,7 +649,7 @@
 | [Mayfly](https://open.spotify.com/track/1wOpjD9audwpeOYg5JFhAo) | [HANRORO](https://open.spotify.com/artist/5wVJpXzuKV6Xj7Yhsf2uYx) | [Mayfly](https://open.spotify.com/album/4Zk04mU6yWGluTvNw4VCPt) | 4:02 | 2023-12-26 | 2024-05-10 |
 | [MAZE](https://open.spotify.com/track/63Ql1n8s6z9lVrYoNpqua3) | [JAEHA](https://open.spotify.com/artist/4CF0QZtzsHDYdTHqipMGdh) | [MAZE](https://open.spotify.com/album/019FSyx4qK3Fx3rRUnrmEf) | 2:59 | 2026-02-13 | 2026-02-20 |
 | [MAZE](https://open.spotify.com/track/32ymN2NGUziy15w5IyGLwR) | [ONEWE](https://open.spotify.com/artist/4D9foUQxTrsS0w2BeyCD16) | [MAZE : AD ASTRA](https://open.spotify.com/album/1HJg0IRDm3caBaOplYye5U) | 4:09 | 2025-10-10 | 2025-10-15 |
-| [ME TO ME](https://open.spotify.com/track/42phTAWCm4B5lkPgJgw1v4) | [HYANG](https://open.spotify.com/artist/5xanslixmcB3gc8ggXWtnE) | [An Anthology Of No One In Particular](https://open.spotify.com/album/5QtiDA1kCtgAUOvLnA0dom) | 4:28 | 2026-12-18 |  |
+| [ME TO ME](https://open.spotify.com/track/42phTAWCm4B5lkPgJgw1v4) | [HYANG](https://open.spotify.com/artist/5xanslixmcB3gc8ggXWtnE) | [An Anthology Of No One In Particular](https://open.spotify.com/album/5QtiDA1kCtgAUOvLnA0dom) | 4:28 | 2026-12-18 | 2026-12-23 |
 | [Me, the Protagonist \(Feat\. Love X Stereo\)](https://open.spotify.com/track/7EqTBT6pT9Dr76qjji90I3) | [Tearliner](https://open.spotify.com/artist/0pLH4lklRk1JmFIkW5A7Si), [Love X Stereo](https://open.spotify.com/artist/0hesR67JPhgE5JX6q61Ltp) | [Summer Strike, Pt\. 7 \(Original Soundtrack\)](https://open.spotify.com/album/6t9MI2qmx8P65y39TftTcp) | 3:40 | 2022-12-22 | 2023-01-11 |
 | [Megamind](https://open.spotify.com/track/0nbFfGsI841xVr2woT8YTB) | [jisokuryClub](https://open.spotify.com/artist/4CIo3JKWdZi41ZKLlSjlyO) | [Amateur Hunting Squad](https://open.spotify.com/album/1Se3NMCm7LMts4q5BrVAbL) | 4:52 | 2025-10-14 | 2025-10-22 |
 | [melon](https://open.spotify.com/track/4anw7njgXqWoNABbWwAbEO) | [cotoba](https://open.spotify.com/artist/5KOhn3Gjbd4DUavli5No5f) | [Since the World is About to End](https://open.spotify.com/album/0ACwMoxFMS9lTsuWcRs4WB) | 5:02 | 2022-04-12 | 2022-07-10 |
@@ -1052,6 +1052,7 @@
 | [There Was No One Left](https://open.spotify.com/track/0qzDOoGh8TywjSv88jUDrI) | [roku](https://open.spotify.com/artist/5cx5VCArG91qvnydhP3Zfl) | [Good News](https://open.spotify.com/album/587W3JingOxqIqGI0FAQvZ) | 4:10 | 2026-02-12 | 2026-02-27 |
 | [Thirty Winds](https://open.spotify.com/track/4cLzacU5UURBgc3VfTm9Us) | [YB](https://open.spotify.com/artist/1rpgxJZxZMLnFNc1Jmyov5) | [YB Mastered 3.1 LIVE](https://open.spotify.com/album/0lxbJh4Nd4AQyvB2zz3DTb) | 5:12 | 2026-04-17 | 2026-04-28 |
 | [This is Beta Testing](https://open.spotify.com/track/5QeEwW9YF2VMaWJ5hjkKOo) | [Crystal Tea](https://open.spotify.com/artist/3tLTzUmenYSz1FS9ijEUuX) | [This is Beta Testing](https://open.spotify.com/album/4bf0FX0qrw3lYJETWgIdi5) | 4:39 | 2024-04-30 | 2024-05-10 |
+| [Through the Night](https://open.spotify.com/track/2NwWLtUYVoBMpC91ItDbiN) | [Band Nah](https://open.spotify.com/artist/5td0g0Owd8ZYu7SVb6f9xh) | [Through the Night](https://open.spotify.com/album/237ebmhhhMIRJiJut4dsT7) | 3:14 | 2026-12-22 |  |
 | [Through the Tunnel](https://open.spotify.com/track/0yuCGyf9UYFjoxQuJqJTm3) | [The Yangbans](https://open.spotify.com/artist/2YnwThp48Nrhtf7JIBCpbu) | [Through the Tunnel](https://open.spotify.com/album/1AGVQTchxNPR1BCLzK83CI) | 4:48 | 2022-04-22 | 2022-07-29 |
 | [THUNDERSTORM](https://open.spotify.com/track/0O0NPdO8h33Ozg0Nek9qCx) | [FTISLAND](https://open.spotify.com/artist/6KhH771vq2X2Aom91nNzpZ) | [THUNDERSTORM](https://open.spotify.com/album/2f4hAw0CgoiPWhlSd26dZF) | 3:06 | 2025-07-23 | 2025-08-01 |
 | [Thursday Taco Man](https://open.spotify.com/track/4VZioVdtvf3NTW9YDZKJMw) | [DORI](https://open.spotify.com/artist/5n32uEk7HdSYRqZbiSyj13) | [Thursday Taco Man](https://open.spotify.com/album/5jMXKuGYikxGM8wpFARRL2) | 3:02 | 2024-09-26 | 2024-12-14 |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 160192,
+  "num_followers": 160259,
   "original_name": "This Is Phoebe Bridgers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aycagAAAAAD1oroURVHMRnNdDK5MJI81",
+  "snapshot_id": "ayhsAAAAAAAY+VFbfiDKrUTBth0H6ilZ",
   "tracks": [
     {
       "added_at": null,
@@ -568,9 +568,9 @@
           "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
         }
       ],
-      "duration_ms": 32884,
-      "name": "dammit bobby",
-      "url": "https://open.spotify.com/track/2Y1JmSmNoUOOIpBgZ6krtW"
+      "duration_ms": 49990,
+      "name": "the outro",
+      "url": "https://open.spotify.com/track/2Ye3zV4LGvhql6XiilrEER"
     },
     {
       "added_at": null,
@@ -640,9 +640,9 @@
           "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
         }
       ],
-      "duration_ms": 49990,
-      "name": "the outro",
-      "url": "https://open.spotify.com/track/2Ye3zV4LGvhql6XiilrEER"
+      "duration_ms": 32884,
+      "name": "dammit bobby",
+      "url": "https://open.spotify.com/track/2Y1JmSmNoUOOIpBgZ6krtW"
     },
     {
       "added_at": null,
@@ -788,9 +788,9 @@
           "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
         }
       ],
-      "duration_ms": 184524,
-      "name": "Kyoto",
-      "url": "https://open.spotify.com/track/4vjvx7Zxkb4AltGcZ0BBvI"
+      "duration_ms": 271266,
+      "name": "Halloween",
+      "url": "https://open.spotify.com/track/2GDxR0ZGYqDQUElSQxBiNS"
     },
     {
       "added_at": null,
@@ -804,9 +804,9 @@
           "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
         }
       ],
-      "duration_ms": 271266,
-      "name": "Halloween",
-      "url": "https://open.spotify.com/track/2GDxR0ZGYqDQUElSQxBiNS"
+      "duration_ms": 184524,
+      "name": "Kyoto",
+      "url": "https://open.spotify.com/track/4vjvx7Zxkb4AltGcZ0BBvI"
     }
   ],
   "unique_name": "This Is Phoebe Bridgers",

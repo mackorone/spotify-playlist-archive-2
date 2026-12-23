@@ -1,6 +1,6 @@
 {
   "description": "essa \u00e9 s\u00f3 pra quem vive no 2.0x\n",
-  "num_followers": 82544,
+  "num_followers": 82537,
   "original_name": "speed BR",
   "owner": {
     "name": "Spotify",
@@ -819,6 +819,22 @@
     {
       "added_at": "2024-07-08 19:10:57",
       "album": {
+        "name": "Me Deixei Levar",
+        "url": "https://open.spotify.com/album/2Buy6we9bBklwZmo9nrNBc"
+      },
+      "artists": [
+        {
+          "name": "7Seven",
+          "url": "https://open.spotify.com/artist/2p5u1gM4gSvT7rM6zbjfV1"
+        }
+      ],
+      "duration_ms": 96082,
+      "name": "Me Deixei Levar - Speed",
+      "url": "https://open.spotify.com/track/1R2tR76ixjc4upkRz5LDNh"
+    },
+    {
+      "added_at": "2024-07-08 19:10:57",
+      "album": {
         "name": "Tipo Naldo",
         "url": "https://open.spotify.com/album/02ZI31XkyjAi7w9zANAUMQ"
       },
@@ -835,22 +851,6 @@
       "duration_ms": 138754,
       "name": "Tipo Naldo - Speed Up",
       "url": "https://open.spotify.com/track/2qtBBIFce6oCciYrb84Mgh"
-    },
-    {
-      "added_at": "2024-07-08 19:10:57",
-      "album": {
-        "name": "Me Deixei Levar",
-        "url": "https://open.spotify.com/album/2Buy6we9bBklwZmo9nrNBc"
-      },
-      "artists": [
-        {
-          "name": "7Seven",
-          "url": "https://open.spotify.com/artist/2p5u1gM4gSvT7rM6zbjfV1"
-        }
-      ],
-      "duration_ms": 96082,
-      "name": "Me Deixei Levar - Speed",
-      "url": "https://open.spotify.com/track/1R2tR76ixjc4upkRz5LDNh"
     },
     {
       "added_at": "2024-07-08 19:10:57",
@@ -907,30 +907,6 @@
     {
       "added_at": "2024-07-08 19:10:57",
       "album": {
-        "name": "Imprevisto \u2013 Speed",
-        "url": "https://open.spotify.com/album/7iU3KlCks9lXfrbTUu36ot"
-      },
-      "artists": [
-        {
-          "name": "Yago Oproprio",
-          "url": "https://open.spotify.com/artist/7HoPy2YmahCCaYaFSFq497"
-        },
-        {
-          "name": "Skeeter Beats",
-          "url": "https://open.spotify.com/artist/42xf1iqSOZluDWJ8RW2B9H"
-        },
-        {
-          "name": "R\u00f4 Rosa",
-          "url": "https://open.spotify.com/artist/5Et1UarIEfiHvErAJSer9B"
-        }
-      ],
-      "duration_ms": 118666,
-      "name": "Imprevisto \u2013 Speed",
-      "url": "https://open.spotify.com/track/2mgnSTCwWvi61c12eYVGdy"
-    },
-    {
-      "added_at": "2024-07-08 19:10:57",
-      "album": {
         "name": "Mas Existe um Lugar (speed)",
         "url": "https://open.spotify.com/album/6JHtorRl390LLDA8QjKm7w"
       },
@@ -955,6 +931,46 @@
     {
       "added_at": "2024-07-08 19:10:57",
       "album": {
+        "name": "Imprevisto \u2013 Speed",
+        "url": "https://open.spotify.com/album/7iU3KlCks9lXfrbTUu36ot"
+      },
+      "artists": [
+        {
+          "name": "Yago Oproprio",
+          "url": "https://open.spotify.com/artist/7HoPy2YmahCCaYaFSFq497"
+        },
+        {
+          "name": "Skeeter Beats",
+          "url": "https://open.spotify.com/artist/42xf1iqSOZluDWJ8RW2B9H"
+        },
+        {
+          "name": "R\u00f4 Rosa",
+          "url": "https://open.spotify.com/artist/5Et1UarIEfiHvErAJSer9B"
+        }
+      ],
+      "duration_ms": 118666,
+      "name": "Imprevisto \u2013 Speed",
+      "url": "https://open.spotify.com/track/2mgnSTCwWvi61c12eYVGdy"
+    },
+    {
+      "added_at": "2024-07-08 19:10:57",
+      "album": {
+        "name": "N\u00e3o Fosse T\u00e3o Tarde (Speed)",
+        "url": "https://open.spotify.com/album/2sLiC8147QVvg2iOgxPz1u"
+      },
+      "artists": [
+        {
+          "name": "Lou Garcia",
+          "url": "https://open.spotify.com/artist/7l8ESevPECrqChwl3Bf7ov"
+        }
+      ],
+      "duration_ms": 166305,
+      "name": "N\u00e3o Fosse T\u00e3o Tarde (Speed)",
+      "url": "https://open.spotify.com/track/1qfezHfM1Fvuu9KCZ72NB7"
+    },
+    {
+      "added_at": "2024-07-08 19:10:57",
+      "album": {
         "name": "F* F* M* - No Beat S\u00c9RIE GOLD",
         "url": "https://open.spotify.com/album/3NMKPK8rfEoipLRik4fqwi"
       },
@@ -967,6 +983,30 @@
       "duration_ms": 176538,
       "name": "F* F* M* - No Beat S\u00c9RIE GOLD",
       "url": "https://open.spotify.com/track/0s8402HaaJsq8IyzDFS7Cm"
+    },
+    {
+      "added_at": "2024-07-08 19:10:57",
+      "album": {
+        "name": "TANTA COISA PRA ACONTECER DE NOVO, PRA MIM TANTO FAZ",
+        "url": "https://open.spotify.com/album/4ZZFHTy6rCdrnbqCoEd0B7"
+      },
+      "artists": [
+        {
+          "name": "Funk S\u00c9RIE GOLD",
+          "url": "https://open.spotify.com/artist/1IaKgxqkPHO3AZxeKi1n5n"
+        },
+        {
+          "name": "ARTHUR DE AFC",
+          "url": "https://open.spotify.com/artist/187YBR2vRDJhfZ2AddqoBb"
+        },
+        {
+          "name": "Dj LD da Favelinha",
+          "url": "https://open.spotify.com/artist/2fwT8MEPRpyAnwFw7DSyb7"
+        }
+      ],
+      "duration_ms": 136615,
+      "name": "TANTA COISA PRA ACONTECER DE NOVO, PRA MIM TANTO FAZ",
+      "url": "https://open.spotify.com/track/43qgbgEvGQKI8PofVgFFbH"
     },
     {
       "added_at": "2024-07-08 19:10:57",
@@ -999,46 +1039,6 @@
       "duration_ms": 159937,
       "name": "Put0 & Cheiroso (Speed Plug)",
       "url": "https://open.spotify.com/track/4A8qiMlkmXJDo9D8G3coYr"
-    },
-    {
-      "added_at": "2024-07-08 19:10:57",
-      "album": {
-        "name": "TANTA COISA PRA ACONTECER DE NOVO, PRA MIM TANTO FAZ",
-        "url": "https://open.spotify.com/album/4ZZFHTy6rCdrnbqCoEd0B7"
-      },
-      "artists": [
-        {
-          "name": "Funk S\u00c9RIE GOLD",
-          "url": "https://open.spotify.com/artist/1IaKgxqkPHO3AZxeKi1n5n"
-        },
-        {
-          "name": "ARTHUR DE AFC",
-          "url": "https://open.spotify.com/artist/187YBR2vRDJhfZ2AddqoBb"
-        },
-        {
-          "name": "Dj LD da Favelinha",
-          "url": "https://open.spotify.com/artist/2fwT8MEPRpyAnwFw7DSyb7"
-        }
-      ],
-      "duration_ms": 136615,
-      "name": "TANTA COISA PRA ACONTECER DE NOVO, PRA MIM TANTO FAZ",
-      "url": "https://open.spotify.com/track/43qgbgEvGQKI8PofVgFFbH"
-    },
-    {
-      "added_at": "2024-07-08 19:10:57",
-      "album": {
-        "name": "N\u00e3o Fosse T\u00e3o Tarde (Speed)",
-        "url": "https://open.spotify.com/album/2sLiC8147QVvg2iOgxPz1u"
-      },
-      "artists": [
-        {
-          "name": "Lou Garcia",
-          "url": "https://open.spotify.com/artist/7l8ESevPECrqChwl3Bf7ov"
-        }
-      ],
-      "duration_ms": 166305,
-      "name": "N\u00e3o Fosse T\u00e3o Tarde (Speed)",
-      "url": "https://open.spotify.com/track/1qfezHfM1Fvuu9KCZ72NB7"
     },
     {
       "added_at": "2024-07-08 19:10:57",

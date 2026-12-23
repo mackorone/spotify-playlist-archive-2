@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,091 likes - 223 songs - 14 hr 7 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,090 likes - 234 songs - 14 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -231,5 +231,16 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 221 | [S.Hit](https://open.spotify.com/track/3Rgz7FiU8yIixIv525EvaK) | [VARTA74](https://open.spotify.com/artist/1WLPGXeBf0LMnggYMRVaJQ) | [S.Hit](https://open.spotify.com/album/0PmxpbcARm9c7MDZOZvZTN) | 3:53 |
 | 222 | [Mia Meraviglia](https://open.spotify.com/track/1AYgYPD4Fcghqw6fKOhfqn) | [Soul Shadow](https://open.spotify.com/artist/2eFLOgdscHu39EZAqcCMmr) | [Frammenti Del Quadro Finale](https://open.spotify.com/album/08zIYXWvUba0NRCWMqEbPh) | 4:03 |
 | 223 | [The One](https://open.spotify.com/track/2qLCplSUAR2p1mrl94YHl9) | [The Curious](https://open.spotify.com/artist/5MyslklFLWjL8eumu3VLUx) | [BEGIN](https://open.spotify.com/album/4Ojimm3vaetG1P4bt8TqPh) | 3:04 |
+| 224 | [The Limit](https://open.spotify.com/track/36Q0dJNooeKwU1GtaFaGE0) | [Neil Levin](https://open.spotify.com/artist/0eWaSqQSt5kMRaqNp7Joa1) | [The Nightnoon](https://open.spotify.com/album/7If2KcoDUxcJt4ttzwhOLm) | 3:10 |
+| 225 | [Call Me Analog Man](https://open.spotify.com/track/074z66XaJTzquWW6gDQ2r0) | [The Bluesmaker](https://open.spotify.com/artist/3qwZO8GIxVVhYo5bRk6gS5) | [Call Me Analog Man](https://open.spotify.com/album/3PYQFpV8gNVxTQspYWg2H9) | 4:43 |
+| 226 | [Серебро Господа](https://open.spotify.com/track/34iardpmmzaVUOTF3bubpJ) | [100летов](https://open.spotify.com/artist/6lfzfw6xsO9Gk9HBKecgpc) | [Серебро Господа](https://open.spotify.com/album/4sACFRClHcHog31ERaJvmb) | 6:02 |
+| 227 | [Yalvarış](https://open.spotify.com/track/3sPVWZZtcoyvsNM8eylIud) | [NFO](https://open.spotify.com/artist/1TXsOVf00XwzHksRo8T67s) | [Yalvarış](https://open.spotify.com/album/0asXd1Txn7DcnMhAeafbyt) | 3:56 |
+| 228 | [Funeral Season](https://open.spotify.com/track/6T1f9aEXj3P7lp1Eb0YLdh) | [Resident Hero](https://open.spotify.com/artist/6ov0ZOdwUGfWOPPP1DhfzY) | [Funeral Season](https://open.spotify.com/album/7cgfaAq5RB7qSVxH1yAVJ9) | 3:44 |
+| 229 | [Sweet Dreamz](https://open.spotify.com/track/4uwQIUGXwhjzCMJTU52bBu) | [Michael Alan](https://open.spotify.com/artist/6hf4BUjh6hMSTgM6EYrncn) | [Distant Echo](https://open.spotify.com/album/2C5f96ykd2h5aX2e8UPniZ) | 4:02 |
+| 230 | [Toward a Promised Land](https://open.spotify.com/track/74zLuZzUxOqkxOaroXLTdN) | [Oracles of Happy](https://open.spotify.com/artist/1YvDp9DvAA1UTN3mQgfUkF) | [Trouble in Paradise](https://open.spotify.com/album/3lAWKIWHkuC3NEWe1FLv9R) | 3:34 |
+| 231 | [Bikers vs Bangers vs Bosses](https://open.spotify.com/track/4AeiJIbypDTBEk0C3BXPF2) | [The New Old](https://open.spotify.com/artist/0YPr7kEbKKF1wICVeL71tb) | [Bikers vs Bangers vs Bosses](https://open.spotify.com/album/7LxbkRUj94nxijIKrKeOxa) | 3:59 |
+| 232 | [War of Cowards](https://open.spotify.com/track/0cUo0X634X07kYtrREZs9w) | [The Hidden Jester](https://open.spotify.com/artist/4inPHWpBxcVwikYzuhQRrc) | [Eight Songs About Love & Hate](https://open.spotify.com/album/5irQ894eNxmWC6YHOXmTsy) | 4:06 |
+| 233 | [Yo Vencere](https://open.spotify.com/track/2Kzxcz7xMpjM3P2FASyEeS) | [Lily Suarez](https://open.spotify.com/artist/4n5pyBbmvQPxXYhWzOhobk) | [Cielo](https://open.spotify.com/album/3R8V2WU91dpsNiunvdFff1) | 3:26 |
+| 234 | [Cuánto](https://open.spotify.com/track/4Z1UvD3AAPBZuVsy3dWNXO) | [Proyecto Austero](https://open.spotify.com/artist/3BKSXPjZx4LSMToAoqQGEK) | [Latente](https://open.spotify.com/album/20uF286hrFDpPOUpndbRwX) | 4:07 |
 
-Snapshot ID: `AAAOAMMbSEpCPwKm2K2UG7MDYf4m6p5U`
+Snapshot ID: `AAAOC7jWK9IBA088xFL6HxyYwQ/SYehM`

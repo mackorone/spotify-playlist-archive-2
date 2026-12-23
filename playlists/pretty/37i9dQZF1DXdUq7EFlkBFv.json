@@ -1,6 +1,6 @@
 {
   "description": "Sophisticated palates only. Curated by: <a href=\"https://www.instagram.com/akademiks/\">DJ Akademiks</a>",
-  "num_followers": 26702,
+  "num_followers": 26703,
   "original_name": "DJ Akademiks' Taste",
   "owner": {
     "name": "Spotify",
@@ -367,26 +367,6 @@
     {
       "added_at": "2022-10-01 16:17:17",
       "album": {
-        "name": "In The Name Of Gee (Still Most Hated)",
-        "url": "https://open.spotify.com/album/18sKqGhmvXhfhgnzu3uj0T"
-      },
-      "artists": [
-        {
-          "name": "Fredo Bang",
-          "url": "https://open.spotify.com/artist/4yTmEo2clwWq2jwelvqgVv"
-        },
-        {
-          "name": "Lil Durk",
-          "url": "https://open.spotify.com/artist/3hcs9uc56yIGFCSy9leWe7"
-        }
-      ],
-      "duration_ms": 158427,
-      "name": "Top (Remix) feat. Lil Durk",
-      "url": "https://open.spotify.com/track/5S0QZGDvhgdED2WJGgxBKb"
-    },
-    {
-      "added_at": "2022-10-01 16:17:17",
-      "album": {
         "name": "King Of Killbranch",
         "url": "https://open.spotify.com/album/1NDrL1t8NNB233FRqbzzoK"
       },
@@ -403,6 +383,26 @@
       "duration_ms": 167190,
       "name": "Free Shiest Life (feat. Pooh Shiesty)",
       "url": "https://open.spotify.com/track/0OruY3ybpkoHM9qG9xXbK3"
+    },
+    {
+      "added_at": "2022-10-01 16:17:17",
+      "album": {
+        "name": "In The Name Of Gee (Still Most Hated)",
+        "url": "https://open.spotify.com/album/18sKqGhmvXhfhgnzu3uj0T"
+      },
+      "artists": [
+        {
+          "name": "Fredo Bang",
+          "url": "https://open.spotify.com/artist/4yTmEo2clwWq2jwelvqgVv"
+        },
+        {
+          "name": "Lil Durk",
+          "url": "https://open.spotify.com/artist/3hcs9uc56yIGFCSy9leWe7"
+        }
+      ],
+      "duration_ms": 158427,
+      "name": "Top (Remix) feat. Lil Durk",
+      "url": "https://open.spotify.com/track/5S0QZGDvhgdED2WJGgxBKb"
     },
     {
       "added_at": "2022-10-01 16:17:17",

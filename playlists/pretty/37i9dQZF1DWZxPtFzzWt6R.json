@@ -1,6 +1,6 @@
 {
   "description": "A palavra de Jesus embalada pelo ritmo sertanejo. Foto: Andr\u00e9 e Felipe",
-  "num_followers": 117157,
+  "num_followers": 117176,
   "original_name": "Sertanejo Religioso",
   "owner": {
     "name": "Spotify",
@@ -119,6 +119,22 @@
     {
       "added_at": "2026-12-11 03:01:43",
       "album": {
+        "name": "Minha Raiz (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3MJn59Q4FvSQjkZKV8ISe2"
+      },
+      "artists": [
+        {
+          "name": "Gislaine e Mylena",
+          "url": "https://open.spotify.com/artist/0JoSPTks4LpgpfOGvQbbGk"
+        }
+      ],
+      "duration_ms": 270133,
+      "name": "Minha Raiz (Ao Vivo)",
+      "url": "https://open.spotify.com/track/1t8nIeKS6NlRLIVmiOhSXE"
+    },
+    {
+      "added_at": "2026-12-11 03:01:43",
+      "album": {
         "name": "Contigo At\u00e9 o Fim",
         "url": "https://open.spotify.com/album/3hFoiaAjeOHgdTKfb3a9ye"
       },
@@ -135,22 +151,6 @@
       "duration_ms": 243714,
       "name": "Contigo At\u00e9 o Fim",
       "url": "https://open.spotify.com/track/5CnY4YdSh1u5Wj665Wbo7R"
-    },
-    {
-      "added_at": "2026-12-11 03:01:43",
-      "album": {
-        "name": "Minha Raiz (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3MJn59Q4FvSQjkZKV8ISe2"
-      },
-      "artists": [
-        {
-          "name": "Gislaine e Mylena",
-          "url": "https://open.spotify.com/artist/0JoSPTks4LpgpfOGvQbbGk"
-        }
-      ],
-      "duration_ms": 270133,
-      "name": "Minha Raiz (Ao Vivo)",
-      "url": "https://open.spotify.com/track/1t8nIeKS6NlRLIVmiOhSXE"
     },
     {
       "added_at": "2026-12-11 03:01:43",
@@ -275,6 +275,22 @@
     {
       "added_at": "2026-12-11 03:01:43",
       "album": {
+        "name": "Meu Barquinho",
+        "url": "https://open.spotify.com/album/3jpOEOizUzsvAkVNdmnF86"
+      },
+      "artists": [
+        {
+          "name": "Nani Azevedo",
+          "url": "https://open.spotify.com/artist/4cQ6a3aHARZkZb8ZwqwInF"
+        }
+      ],
+      "duration_ms": 195520,
+      "name": "Meu Barquinho - Ao Vivo",
+      "url": "https://open.spotify.com/track/3zE6VnZ7RuUNiftqoi51eg"
+    },
+    {
+      "added_at": "2026-12-11 03:01:43",
+      "album": {
         "name": "Um Lugar \u00e0 Mesa",
         "url": "https://open.spotify.com/album/0kf7qdQiYbMYscCt17cBW4"
       },
@@ -291,22 +307,6 @@
       "duration_ms": 240569,
       "name": "Um Lugar \u00e0 Mesa",
       "url": "https://open.spotify.com/track/3GzxRfmVOXIcnzpdeFsn1e"
-    },
-    {
-      "added_at": "2026-12-11 03:01:43",
-      "album": {
-        "name": "Meu Barquinho",
-        "url": "https://open.spotify.com/album/3jpOEOizUzsvAkVNdmnF86"
-      },
-      "artists": [
-        {
-          "name": "Nani Azevedo",
-          "url": "https://open.spotify.com/artist/4cQ6a3aHARZkZb8ZwqwInF"
-        }
-      ],
-      "duration_ms": 195520,
-      "name": "Meu Barquinho - Ao Vivo",
-      "url": "https://open.spotify.com/track/3zE6VnZ7RuUNiftqoi51eg"
     },
     {
       "added_at": "2026-12-11 03:01:43",

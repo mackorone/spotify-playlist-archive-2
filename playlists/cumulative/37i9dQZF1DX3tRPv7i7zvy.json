@@ -3011,6 +3011,28 @@
     },
     {
       "album": {
+        "name": "Shame On Dem",
+        "url": "https://open.spotify.com/album/7e1ZpUgzebyWwuZNTx8Rb7"
+      },
+      "artists": [
+        {
+          "name": "Bankulli",
+          "url": "https://open.spotify.com/artist/5vaAZTnLCHp0garbEDlorS"
+        },
+        {
+          "name": "Shatta Wale",
+          "url": "https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190107,
+      "name": "Shame On Dem",
+      "url": "https://open.spotify.com/track/5sGTOKaF4RdSZQky9zQlJw"
+    },
+    {
+      "album": {
         "name": "Shoday Kilode",
         "url": "https://open.spotify.com/album/3aeIvHjzG9IxWaqRZVGWXF"
       },
@@ -3534,7 +3556,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 224026,
       "name": "We Deh Inside",
       "url": "https://open.spotify.com/track/1ggelQKWMb1pBGcbRm72iC"

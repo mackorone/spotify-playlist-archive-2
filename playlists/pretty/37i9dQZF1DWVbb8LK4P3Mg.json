@@ -1,6 +1,6 @@
 {
   "description": "Enjoy the wonderful holiday season with K-Pop! (Cover: george)",
-  "num_followers": 156386,
+  "num_followers": 156576,
   "original_name": "Christmas K-Pop (\ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \ucf00\uc774\ud31d)",
   "owner": {
     "name": "Spotify",
@@ -407,18 +407,18 @@
     {
       "added_at": "2026-12-21 08:18:32",
       "album": {
-        "name": "My Wish",
-        "url": "https://open.spotify.com/album/0tIeLjFQLgpqM7pF51mdV5"
+        "name": "Pop (Holiday Ver.)",
+        "url": "https://open.spotify.com/album/05BNuc4A3prhYgZYraj3xZ"
       },
       "artists": [
         {
-          "name": "D.O.",
-          "url": "https://open.spotify.com/artist/2CQZr2RPZmrcvDnaod1ldC"
+          "name": "ILLIT",
+          "url": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
         }
       ],
-      "duration_ms": 203000,
-      "name": "My Wish",
-      "url": "https://open.spotify.com/track/4LgK2koJ7xIcYuldfCRm9t"
+      "duration_ms": 134436,
+      "name": "Pop - Holiday Ver.",
+      "url": "https://open.spotify.com/track/6Yc60XEdR0NLjPKQ8oAkaw"
     },
     {
       "added_at": "2026-12-21 08:18:32",
@@ -443,6 +443,22 @@
     {
       "added_at": "2026-12-21 08:18:32",
       "album": {
+        "name": "My Wish",
+        "url": "https://open.spotify.com/album/0tIeLjFQLgpqM7pF51mdV5"
+      },
+      "artists": [
+        {
+          "name": "D.O.",
+          "url": "https://open.spotify.com/artist/2CQZr2RPZmrcvDnaod1ldC"
+        }
+      ],
+      "duration_ms": 203000,
+      "name": "My Wish",
+      "url": "https://open.spotify.com/track/4LgK2koJ7xIcYuldfCRm9t"
+    },
+    {
+      "added_at": "2026-12-21 08:18:32",
+      "album": {
         "name": "The Guest",
         "url": "https://open.spotify.com/album/3gDByEehSHvWgCty03mraC"
       },
@@ -455,22 +471,6 @@
       "duration_ms": 215786,
       "name": "The Guest",
       "url": "https://open.spotify.com/track/3lwjZ4yjJ5sxN50J0LtQwi"
-    },
-    {
-      "added_at": "2026-12-21 08:18:32",
-      "album": {
-        "name": "Pop (Holiday Ver.)",
-        "url": "https://open.spotify.com/album/05BNuc4A3prhYgZYraj3xZ"
-      },
-      "artists": [
-        {
-          "name": "ILLIT",
-          "url": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
-        }
-      ],
-      "duration_ms": 134436,
-      "name": "Pop - Holiday Ver.",
-      "url": "https://open.spotify.com/track/6Yc60XEdR0NLjPKQ8oAkaw"
     },
     {
       "added_at": "2026-12-21 08:18:32",
@@ -527,22 +527,6 @@
     {
       "added_at": "2026-12-21 08:18:32",
       "album": {
-        "name": "I Want You (Remix)",
-        "url": "https://open.spotify.com/album/4BfFjn3XSrWCAQCphLGmzy"
-      },
-      "artists": [
-        {
-          "name": "ENHYPEN",
-          "url": "https://open.spotify.com/artist/5t5FqBwTcgKTaWmfEbwQY9"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "I Want You - Holiday Ver.",
-      "url": "https://open.spotify.com/track/5itM9dEGtQSyR3tzm6HCqX"
-    },
-    {
-      "added_at": "2026-12-21 08:18:32",
-      "album": {
         "name": "Amusement Park",
         "url": "https://open.spotify.com/album/1azcqabc4kDgRNMWFA02wZ"
       },
@@ -559,18 +543,18 @@
     {
       "added_at": "2026-12-21 08:18:32",
       "album": {
-        "name": "White",
-        "url": "https://open.spotify.com/album/2kHbfJSatQE5KAglEKS4dA"
+        "name": "I Want You (Remix)",
+        "url": "https://open.spotify.com/album/4BfFjn3XSrWCAQCphLGmzy"
       },
       "artists": [
         {
-          "name": "Paul Kim",
-          "url": "https://open.spotify.com/artist/4qRXrzUmdy3p33lgvJEzdv"
+          "name": "ENHYPEN",
+          "url": "https://open.spotify.com/artist/5t5FqBwTcgKTaWmfEbwQY9"
         }
       ],
-      "duration_ms": 236026,
-      "name": "White",
-      "url": "https://open.spotify.com/track/3x2WPJdU4Rl2UOgYZyTJje"
+      "duration_ms": 186000,
+      "name": "I Want You - Holiday Ver.",
+      "url": "https://open.spotify.com/track/5itM9dEGtQSyR3tzm6HCqX"
     },
     {
       "added_at": "2026-12-21 08:18:32",
@@ -603,6 +587,22 @@
       "duration_ms": 225306,
       "name": "Because It's Christmas",
       "url": "https://open.spotify.com/track/1oWe4At8PLglBRAeQVcglM"
+    },
+    {
+      "added_at": "2026-12-21 08:18:32",
+      "album": {
+        "name": "White",
+        "url": "https://open.spotify.com/album/2kHbfJSatQE5KAglEKS4dA"
+      },
+      "artists": [
+        {
+          "name": "Paul Kim",
+          "url": "https://open.spotify.com/artist/4qRXrzUmdy3p33lgvJEzdv"
+        }
+      ],
+      "duration_ms": 236026,
+      "name": "White",
+      "url": "https://open.spotify.com/track/3x2WPJdU4Rl2UOgYZyTJje"
     },
     {
       "added_at": "2026-12-21 08:18:32",
@@ -855,6 +855,22 @@
     {
       "added_at": "2026-12-21 08:18:32",
       "album": {
+        "name": "Everyday Christmas",
+        "url": "https://open.spotify.com/album/4tG1cwsF9tq2ieqVSVo3h2"
+      },
+      "artists": [
+        {
+          "name": "DAVICHI",
+          "url": "https://open.spotify.com/artist/4z6yrDz5GfKXkeQZjOaZdq"
+        }
+      ],
+      "duration_ms": 188493,
+      "name": "Everyday Christmas",
+      "url": "https://open.spotify.com/track/3jImLeLoNu74fDyftw2Wuc"
+    },
+    {
+      "added_at": "2026-12-21 08:18:32",
+      "album": {
         "name": "SHOW ME THE MONEY 11 Episode 3",
         "url": "https://open.spotify.com/album/5LsGOvNXMG46qugdghRGRF"
       },
@@ -875,22 +891,6 @@
       "duration_ms": 234839,
       "name": "EYE (Feat. BIG Naughty, JUSTHIS) (Prod. R.Tee)",
       "url": "https://open.spotify.com/track/20JkEhlKCrKtzORT5qDdWE"
-    },
-    {
-      "added_at": "2026-12-21 08:18:32",
-      "album": {
-        "name": "Everyday Christmas",
-        "url": "https://open.spotify.com/album/4tG1cwsF9tq2ieqVSVo3h2"
-      },
-      "artists": [
-        {
-          "name": "DAVICHI",
-          "url": "https://open.spotify.com/artist/4z6yrDz5GfKXkeQZjOaZdq"
-        }
-      ],
-      "duration_ms": 188493,
-      "name": "Everyday Christmas",
-      "url": "https://open.spotify.com/track/3jImLeLoNu74fDyftw2Wuc"
     },
     {
       "added_at": "2026-12-21 08:18:32",
@@ -1215,22 +1215,6 @@
     {
       "added_at": "2026-12-21 08:18:32",
       "album": {
-        "name": "\ud654\uc774\ud2b8 (White)",
-        "url": "https://open.spotify.com/album/6XC2Ye4NSWrU3jD78gle0g"
-      },
-      "artists": [
-        {
-          "name": "ISEGYE IDOL",
-          "url": "https://open.spotify.com/artist/08OoIISROuIG0Hw8pVhYE6"
-        }
-      ],
-      "duration_ms": 195000,
-      "name": "\ud654\uc774\ud2b8 (White)",
-      "url": "https://open.spotify.com/track/7mM9TUk0UaqMegqgc3H4y9"
-    },
-    {
-      "added_at": "2026-12-21 08:18:32",
-      "album": {
         "name": "merry merry",
         "url": "https://open.spotify.com/album/0u4kQYJsfOrpnew817qr5q"
       },
@@ -1243,6 +1227,22 @@
       "duration_ms": 165693,
       "name": "merry merry",
       "url": "https://open.spotify.com/track/2kGIo9vbpdBnRnOJlPAtNb"
+    },
+    {
+      "added_at": "2026-12-21 08:18:32",
+      "album": {
+        "name": "\ud654\uc774\ud2b8 (White)",
+        "url": "https://open.spotify.com/album/6XC2Ye4NSWrU3jD78gle0g"
+      },
+      "artists": [
+        {
+          "name": "ISEGYE IDOL",
+          "url": "https://open.spotify.com/artist/08OoIISROuIG0Hw8pVhYE6"
+        }
+      ],
+      "duration_ms": 195000,
+      "name": "\ud654\uc774\ud2b8 (White)",
+      "url": "https://open.spotify.com/track/7mM9TUk0UaqMegqgc3H4y9"
     },
     {
       "added_at": "2026-12-21 08:18:32",
@@ -1359,22 +1359,6 @@
     {
       "added_at": "2026-12-21 08:18:32",
       "album": {
-        "name": "PINK CHRISTMAS",
-        "url": "https://open.spotify.com/album/2dKFIjEOW7xpBbr7DUtn6Z"
-      },
-      "artists": [
-        {
-          "name": "Apink",
-          "url": "https://open.spotify.com/artist/2uWcrwgWmZcQc3IPBs3tfU"
-        }
-      ],
-      "duration_ms": 194866,
-      "name": "PINK CHRISTMAS",
-      "url": "https://open.spotify.com/track/4BU2J7VTrm2TvzaYUX7GXb"
-    },
-    {
-      "added_at": "2026-12-21 08:18:32",
-      "album": {
         "name": "My Winter Trip",
         "url": "https://open.spotify.com/album/4VVH0BD7z9Cs4iORPbZ2Ci"
       },
@@ -1387,6 +1371,22 @@
       "duration_ms": 251617,
       "name": "My Winter Trip",
       "url": "https://open.spotify.com/track/1SDRgU2C81CcOhaOvTOBCk"
+    },
+    {
+      "added_at": "2026-12-21 08:18:32",
+      "album": {
+        "name": "PINK CHRISTMAS",
+        "url": "https://open.spotify.com/album/2dKFIjEOW7xpBbr7DUtn6Z"
+      },
+      "artists": [
+        {
+          "name": "Apink",
+          "url": "https://open.spotify.com/artist/2uWcrwgWmZcQc3IPBs3tfU"
+        }
+      ],
+      "duration_ms": 194866,
+      "name": "PINK CHRISTMAS",
+      "url": "https://open.spotify.com/track/4BU2J7VTrm2TvzaYUX7GXb"
     },
     {
       "added_at": "2026-12-21 08:18:32",
@@ -1412,7 +1412,7 @@
       },
       "artists": [
         {
-          "name": "Meenoi",
+          "name": "MEENOI",
           "url": "https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH"
         },
         {
@@ -1539,6 +1539,22 @@
     {
       "added_at": "2026-12-21 08:18:32",
       "album": {
+        "name": "This is our Christmas",
+        "url": "https://open.spotify.com/album/3ADSwkFOeDnuQDctZUJkDp"
+      },
+      "artists": [
+        {
+          "name": "Forestella",
+          "url": "https://open.spotify.com/artist/4Phfy4o60wGqoPQFl5oCP8"
+        }
+      ],
+      "duration_ms": 283461,
+      "name": "This is our Christmas",
+      "url": "https://open.spotify.com/track/6JCcs5VOFi0o2w674bDLjN"
+    },
+    {
+      "added_at": "2026-12-21 08:18:32",
+      "album": {
         "name": "Wonderland",
         "url": "https://open.spotify.com/album/0hmv23u8MKRqcKXvwWUePW"
       },
@@ -1583,22 +1599,6 @@
       "duration_ms": 234421,
       "name": "Merry Messy Christmas (with SUNMI)",
       "url": "https://open.spotify.com/track/7jylDQsPVI9ZrTausfLkeu"
-    },
-    {
-      "added_at": "2026-12-21 08:18:32",
-      "album": {
-        "name": "This is our Christmas",
-        "url": "https://open.spotify.com/album/3ADSwkFOeDnuQDctZUJkDp"
-      },
-      "artists": [
-        {
-          "name": "Forestella",
-          "url": "https://open.spotify.com/artist/4Phfy4o60wGqoPQFl5oCP8"
-        }
-      ],
-      "duration_ms": 283461,
-      "name": "This is our Christmas",
-      "url": "https://open.spotify.com/track/6JCcs5VOFi0o2w674bDLjN"
     },
     {
       "added_at": "2026-12-21 08:18:32",
@@ -1751,18 +1751,18 @@
     {
       "added_at": "2026-12-21 08:18:32",
       "album": {
-        "name": "The Present",
-        "url": "https://open.spotify.com/album/5ZHr2d9elKGljFZiKN5H9j"
+        "name": "Christmas, With Love",
+        "url": "https://open.spotify.com/album/1YZ1BoTxkTIu5xi1DdDE0S"
       },
       "artists": [
         {
-          "name": "Moon Byul",
-          "url": "https://open.spotify.com/artist/1eTft3tXynrKdo6XD7QHLL"
+          "name": "Heo Hoy Kyung",
+          "url": "https://open.spotify.com/artist/5z8B2oTjiZbpbMB6rAfPGl"
         }
       ],
-      "duration_ms": 240200,
-      "name": "A miracle 3days ago",
-      "url": "https://open.spotify.com/track/5qKVSthaAAitawItqZjJpI"
+      "duration_ms": 200291,
+      "name": "With Me, With U",
+      "url": "https://open.spotify.com/track/5qTKQpvzWgNHHWO8o0UcRT"
     },
     {
       "added_at": "2026-12-21 08:18:32",
@@ -1783,18 +1783,18 @@
     {
       "added_at": "2026-12-21 08:18:32",
       "album": {
-        "name": "Christmas, With Love",
-        "url": "https://open.spotify.com/album/1YZ1BoTxkTIu5xi1DdDE0S"
+        "name": "The Present",
+        "url": "https://open.spotify.com/album/5ZHr2d9elKGljFZiKN5H9j"
       },
       "artists": [
         {
-          "name": "Heo Hoy Kyung",
-          "url": "https://open.spotify.com/artist/5z8B2oTjiZbpbMB6rAfPGl"
+          "name": "Moon Byul",
+          "url": "https://open.spotify.com/artist/1eTft3tXynrKdo6XD7QHLL"
         }
       ],
-      "duration_ms": 200291,
-      "name": "With Me, With U",
-      "url": "https://open.spotify.com/track/5qTKQpvzWgNHHWO8o0UcRT"
+      "duration_ms": 240200,
+      "name": "A miracle 3days ago",
+      "url": "https://open.spotify.com/track/5qKVSthaAAitawItqZjJpI"
     }
   ],
   "unique_name": "Christmas K-Pop (\ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \ucf00\uc774\ud31d)",

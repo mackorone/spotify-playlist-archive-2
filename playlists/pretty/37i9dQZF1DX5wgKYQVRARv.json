@@ -1,6 +1,6 @@
 {
   "description": "New and recent favorites of Progressive Metal. Cover: Enslaved",
-  "num_followers": 572730,
+  "num_followers": 572735,
   "original_name": "Progressive Metal",
   "owner": {
     "name": "Spotify",
@@ -483,22 +483,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Onsra",
-        "url": "https://open.spotify.com/album/10U8LiPvSiWJJSh0wbAUAv"
-      },
-      "artists": [
-        {
-          "name": "Oceans Ate Alaska",
-          "url": "https://open.spotify.com/artist/48zUWAXpgEXfpttz23pCNQ"
-        }
-      ],
-      "duration_ms": 173000,
-      "name": "Onsra",
-      "url": "https://open.spotify.com/track/2hs76oH0fJ5Hbqc2LhoRFY"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Rift in Reality",
         "url": "https://open.spotify.com/album/4hXx7roeDOqjQO8CZ4CxjV"
       },
@@ -511,6 +495,22 @@
       "duration_ms": 235500,
       "name": "Voyagers",
       "url": "https://open.spotify.com/track/5nFY4SaXfaZa9ENHqGesgQ"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Onsra",
+        "url": "https://open.spotify.com/album/10U8LiPvSiWJJSh0wbAUAv"
+      },
+      "artists": [
+        {
+          "name": "Oceans Ate Alaska",
+          "url": "https://open.spotify.com/artist/48zUWAXpgEXfpttz23pCNQ"
+        }
+      ],
+      "duration_ms": 173000,
+      "name": "Onsra",
+      "url": "https://open.spotify.com/track/2hs76oH0fJ5Hbqc2LhoRFY"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -895,22 +895,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "The Blue Nowhere",
-        "url": "https://open.spotify.com/album/7qy9gnX5SXAeW9fO6pzwTh"
-      },
-      "artists": [
-        {
-          "name": "Between The Buried And Me",
-          "url": "https://open.spotify.com/artist/2JC4hZm1egeJDEolLsMwZ9"
-        }
-      ],
-      "duration_ms": 628453,
-      "name": "Absent Thereafter",
-      "url": "https://open.spotify.com/track/55nkp5SGyMMweXrAlbv4a9"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Trame Noire",
         "url": "https://open.spotify.com/album/4kGXM3pTwu8EmDFn9MqnTV"
       },
@@ -939,6 +923,22 @@
       "duration_ms": 492637,
       "name": "Forbidden Sanctuary",
       "url": "https://open.spotify.com/track/3Sw6fdbf4psr04Dn0VzArJ"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "The Blue Nowhere",
+        "url": "https://open.spotify.com/album/7qy9gnX5SXAeW9fO6pzwTh"
+      },
+      "artists": [
+        {
+          "name": "Between The Buried And Me",
+          "url": "https://open.spotify.com/artist/2JC4hZm1egeJDEolLsMwZ9"
+        }
+      ],
+      "duration_ms": 628453,
+      "name": "Absent Thereafter",
+      "url": "https://open.spotify.com/track/55nkp5SGyMMweXrAlbv4a9"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1107,6 +1107,22 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
+        "name": "A Dark Poem, Part II: Sanguis",
+        "url": "https://open.spotify.com/album/2GOYCUoz868WL0S3MR3iKZ"
+      },
+      "artists": [
+        {
+          "name": "Green Carnation",
+          "url": "https://open.spotify.com/artist/1ZaJhNBAhJ3HjPsWiB9sDc"
+        }
+      ],
+      "duration_ms": 545000,
+      "name": "Sanguis",
+      "url": "https://open.spotify.com/track/5ouq744En8GwES4t5FPBx6"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
         "name": "The Sleeping City",
         "url": "https://open.spotify.com/album/7udyKNcNdq5jZrw0lgubMs"
       },
@@ -1139,18 +1155,18 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "A Dark Poem, Part II: Sanguis",
-        "url": "https://open.spotify.com/album/2GOYCUoz868WL0S3MR3iKZ"
+        "name": "Stories to Forget",
+        "url": "https://open.spotify.com/album/7dx2PWJ9lSRMPflWwiTjYY"
       },
       "artists": [
         {
-          "name": "Green Carnation",
-          "url": "https://open.spotify.com/artist/1ZaJhNBAhJ3HjPsWiB9sDc"
+          "name": "Words Of Farewell",
+          "url": "https://open.spotify.com/artist/1tcrgTKBUpGVRGnPz4breO"
         }
       ],
-      "duration_ms": 545000,
-      "name": "Sanguis",
-      "url": "https://open.spotify.com/track/5ouq744En8GwES4t5FPBx6"
+      "duration_ms": 281187,
+      "name": "A Lesser King",
+      "url": "https://open.spotify.com/track/47QynH6AAUDiwxzQ8tnHcP"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1167,22 +1183,6 @@
       "duration_ms": 281973,
       "name": "Shorelines",
       "url": "https://open.spotify.com/track/0sez9ahsBLUMI3VNXtUJgq"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
-        "name": "Stories to Forget",
-        "url": "https://open.spotify.com/album/7dx2PWJ9lSRMPflWwiTjYY"
-      },
-      "artists": [
-        {
-          "name": "Words Of Farewell",
-          "url": "https://open.spotify.com/artist/1tcrgTKBUpGVRGnPz4breO"
-        }
-      ],
-      "duration_ms": 281187,
-      "name": "A Lesser King",
-      "url": "https://open.spotify.com/track/47QynH6AAUDiwxzQ8tnHcP"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1363,22 +1363,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Psychotic Banana",
-        "url": "https://open.spotify.com/album/1qDg0ds6zDDmYT7nCv9ccw"
-      },
-      "artists": [
-        {
-          "name": "Hand of Juno",
-          "url": "https://open.spotify.com/artist/2g8hgaQzyK2a6ZD5AOKArj"
-        }
-      ],
-      "duration_ms": 229442,
-      "name": "Hug My Death",
-      "url": "https://open.spotify.com/track/5farC9XCNm6mDJ341fgoFu"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Setting Fire To The Sky",
         "url": "https://open.spotify.com/album/5f1d3KSsXZedFCsjMOosaV"
       },
@@ -1395,18 +1379,18 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Paradise Lost",
-        "url": "https://open.spotify.com/album/0Kntofu4jRJmvBban1BWsO"
+        "name": "Psychotic Banana",
+        "url": "https://open.spotify.com/album/1qDg0ds6zDDmYT7nCv9ccw"
       },
       "artists": [
         {
-          "name": "Alterium",
-          "url": "https://open.spotify.com/artist/5oh1CpxnZIlp8WvW9769nV"
+          "name": "Hand of Juno",
+          "url": "https://open.spotify.com/artist/2g8hgaQzyK2a6ZD5AOKArj"
         }
       ],
-      "duration_ms": 406000,
-      "name": "Paradise Lost",
-      "url": "https://open.spotify.com/track/2cXaW4pdpDmtAqkAyWKcLx"
+      "duration_ms": 229442,
+      "name": "Hug My Death",
+      "url": "https://open.spotify.com/track/5farC9XCNm6mDJ341fgoFu"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1443,6 +1427,22 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
+        "name": "Paradise Lost",
+        "url": "https://open.spotify.com/album/0Kntofu4jRJmvBban1BWsO"
+      },
+      "artists": [
+        {
+          "name": "Alterium",
+          "url": "https://open.spotify.com/artist/5oh1CpxnZIlp8WvW9769nV"
+        }
+      ],
+      "duration_ms": 406000,
+      "name": "Paradise Lost",
+      "url": "https://open.spotify.com/track/2cXaW4pdpDmtAqkAyWKcLx"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
         "name": "Break My Lying Tongue",
         "url": "https://open.spotify.com/album/6c98Sbfq18dN7DYxxLIOUs"
       },
@@ -1459,22 +1459,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Falling",
-        "url": "https://open.spotify.com/album/1fXw2enARWsT5TnLyEOFn5"
-      },
-      "artists": [
-        {
-          "name": "BLACKSHAPE",
-          "url": "https://open.spotify.com/artist/5ioOCIkpBfV9Z8Zm5DP4vH"
-        }
-      ],
-      "duration_ms": 309448,
-      "name": "Falling",
-      "url": "https://open.spotify.com/track/4WJTFDW2Z1PY3H88uBB540"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Ophelia (feat. SHAOLIN G)",
         "url": "https://open.spotify.com/album/083FnaHDQgQbQ7VVwnH5nc"
       },
@@ -1487,6 +1471,22 @@
       "duration_ms": 288018,
       "name": "Ophelia - feat. SHAOLIN G",
       "url": "https://open.spotify.com/track/2JuOxFCEkOmq4QfzwaUauH"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Falling",
+        "url": "https://open.spotify.com/album/1fXw2enARWsT5TnLyEOFn5"
+      },
+      "artists": [
+        {
+          "name": "BLACKSHAPE",
+          "url": "https://open.spotify.com/artist/5ioOCIkpBfV9Z8Zm5DP4vH"
+        }
+      ],
+      "duration_ms": 309448,
+      "name": "Falling",
+      "url": "https://open.spotify.com/track/4WJTFDW2Z1PY3H88uBB540"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1523,6 +1523,22 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
+        "name": "+ kristallf\u00e5gel +",
+        "url": "https://open.spotify.com/album/3HfGHNagqAhlOcBTubVg3u"
+      },
+      "artists": [
+        {
+          "name": "Vildhjarta",
+          "url": "https://open.spotify.com/artist/0z4ODfFM8PGE0A9r0tZ75J"
+        }
+      ],
+      "duration_ms": 243366,
+      "name": "+ kristallf\u00e5gel +",
+      "url": "https://open.spotify.com/track/5x71gpk1LZjD92Vh5wwR97"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
         "name": "At The Edge Of Winter",
         "url": "https://open.spotify.com/album/0wrUCXTDj3AesrDJkbVAej"
       },
@@ -1543,22 +1559,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "+ kristallf\u00e5gel +",
-        "url": "https://open.spotify.com/album/3HfGHNagqAhlOcBTubVg3u"
-      },
-      "artists": [
-        {
-          "name": "Vildhjarta",
-          "url": "https://open.spotify.com/artist/0z4ODfFM8PGE0A9r0tZ75J"
-        }
-      ],
-      "duration_ms": 243366,
-      "name": "+ kristallf\u00e5gel +",
-      "url": "https://open.spotify.com/track/5x71gpk1LZjD92Vh5wwR97"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Phantom : : Phoenix",
         "url": "https://open.spotify.com/album/0ZfXr2Sw9LG2kvEGQibHW7"
       },
@@ -1571,6 +1571,22 @@
       "duration_ms": 216893,
       "name": "Elegant Illusion",
       "url": "https://open.spotify.com/track/6EcSc4FCBzQNOdpp0KtWBR"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Wars of Spirit // Wards of Light",
+        "url": "https://open.spotify.com/album/02NkDy6LFR02K0CEBNwqL9"
+      },
+      "artists": [
+        {
+          "name": "Dreadnought",
+          "url": "https://open.spotify.com/artist/1U01xfNaiw3TkOeyGKXwi1"
+        }
+      ],
+      "duration_ms": 278520,
+      "name": "Colors of Our Broken Hearts",
+      "url": "https://open.spotify.com/track/696OSYoH1ZSEMJnhz0VRar"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1607,22 +1623,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Wars of Spirit // Wards of Light",
-        "url": "https://open.spotify.com/album/02NkDy6LFR02K0CEBNwqL9"
-      },
-      "artists": [
-        {
-          "name": "Dreadnought",
-          "url": "https://open.spotify.com/artist/1U01xfNaiw3TkOeyGKXwi1"
-        }
-      ],
-      "duration_ms": 278520,
-      "name": "Colors of Our Broken Hearts",
-      "url": "https://open.spotify.com/track/696OSYoH1ZSEMJnhz0VRar"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Signal Fire",
         "url": "https://open.spotify.com/album/5aicoDUfebJ8VrpgH3vDHd"
       },
@@ -1655,22 +1655,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Winds of Time",
-        "url": "https://open.spotify.com/album/5fR2dtNeHgvBVawwNz1c0N"
-      },
-      "artists": [
-        {
-          "name": "Wings of Steel",
-          "url": "https://open.spotify.com/artist/0y43lCvntQtyFlhCABGb0T"
-        }
-      ],
-      "duration_ms": 640306,
-      "name": "Winds of Time",
-      "url": "https://open.spotify.com/track/7piaXNn95jDeesxcdLca7E"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Castle In The Sky",
         "url": "https://open.spotify.com/album/0kDBMVEXfjZu41hYyzJ9Bl"
       },
@@ -1699,6 +1683,22 @@
       "duration_ms": 395680,
       "name": "The Portal",
       "url": "https://open.spotify.com/track/6ZuM7o6mvG0BQvwrpY75Cg"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Winds of Time",
+        "url": "https://open.spotify.com/album/5fR2dtNeHgvBVawwNz1c0N"
+      },
+      "artists": [
+        {
+          "name": "Wings of Steel",
+          "url": "https://open.spotify.com/artist/0y43lCvntQtyFlhCABGb0T"
+        }
+      ],
+      "duration_ms": 640306,
+      "name": "Winds of Time",
+      "url": "https://open.spotify.com/track/7piaXNn95jDeesxcdLca7E"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1747,6 +1747,22 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
+        "name": "Insanium",
+        "url": "https://open.spotify.com/album/4BZUFFuZsZ5F4prX6GWOxv"
+      },
+      "artists": [
+        {
+          "name": "Whom Gods Destroy",
+          "url": "https://open.spotify.com/artist/6CPRNvNZxQq4thYYQVijUH"
+        }
+      ],
+      "duration_ms": 398720,
+      "name": "In the Name of War",
+      "url": "https://open.spotify.com/track/3fC5DH3Pu3DzCHlgtBUZVd"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
         "name": "Innocence Was Long Forgotten",
         "url": "https://open.spotify.com/album/59i8Qqzatwq6dKpHDsrjcU"
       },
@@ -1775,22 +1791,6 @@
       "duration_ms": 317333,
       "name": "The Trauma",
       "url": "https://open.spotify.com/track/1DoOPRw8kP5EZDHVz8BWpN"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
-        "name": "Insanium",
-        "url": "https://open.spotify.com/album/4BZUFFuZsZ5F4prX6GWOxv"
-      },
-      "artists": [
-        {
-          "name": "Whom Gods Destroy",
-          "url": "https://open.spotify.com/artist/6CPRNvNZxQq4thYYQVijUH"
-        }
-      ],
-      "duration_ms": 398720,
-      "name": "In the Name of War",
-      "url": "https://open.spotify.com/track/3fC5DH3Pu3DzCHlgtBUZVd"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1875,22 +1875,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Moon",
-        "url": "https://open.spotify.com/album/4J6S42detU6cSBoQC4VSQi"
-      },
-      "artists": [
-        {
-          "name": "Borknagar",
-          "url": "https://open.spotify.com/artist/0vxxsjcDy61x5zvrOqwHIL"
-        }
-      ],
-      "duration_ms": 351693,
-      "name": "Moon",
-      "url": "https://open.spotify.com/track/5EfUPk5w7hMuiYd5Aqr9eo"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "+ d\u00e4r skogen sjunger under evighetens granar + (instrumentaal)",
         "url": "https://open.spotify.com/album/62Q8NsEi1gxJrd1ZRwRAkM"
       },
@@ -1907,18 +1891,18 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Into the Light",
-        "url": "https://open.spotify.com/album/2jnmtzzMUJhgPmcYD62WVV"
+        "name": "Moon",
+        "url": "https://open.spotify.com/album/4J6S42detU6cSBoQC4VSQi"
       },
       "artists": [
         {
-          "name": "Myrath",
-          "url": "https://open.spotify.com/artist/72500XOYPw5e7OgFWuW2Gl"
+          "name": "Borknagar",
+          "url": "https://open.spotify.com/artist/0vxxsjcDy61x5zvrOqwHIL"
         }
       ],
-      "duration_ms": 295866,
-      "name": "Into the Light",
-      "url": "https://open.spotify.com/track/0i0XScjsRN92yj56FR2N7t"
+      "duration_ms": 351693,
+      "name": "Moon",
+      "url": "https://open.spotify.com/track/5EfUPk5w7hMuiYd5Aqr9eo"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1935,6 +1919,22 @@
       "duration_ms": 354666,
       "name": "Depressed Mode",
       "url": "https://open.spotify.com/track/26qP1rNOOIyzykzWJad4gO"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Into the Light",
+        "url": "https://open.spotify.com/album/2jnmtzzMUJhgPmcYD62WVV"
+      },
+      "artists": [
+        {
+          "name": "Myrath",
+          "url": "https://open.spotify.com/artist/72500XOYPw5e7OgFWuW2Gl"
+        }
+      ],
+      "duration_ms": 295866,
+      "name": "Into the Light",
+      "url": "https://open.spotify.com/track/0i0XScjsRN92yj56FR2N7t"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2099,22 +2099,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Overwhelming Love",
-        "url": "https://open.spotify.com/album/7AKhS9gGnRyTEh6gsdnXpn"
-      },
-      "artists": [
-        {
-          "name": "Lee McKinney",
-          "url": "https://open.spotify.com/artist/5CotvGkMRk09lfNGt4i7nn"
-        }
-      ],
-      "duration_ms": 224571,
-      "name": "Overwhelming Love",
-      "url": "https://open.spotify.com/track/4Debc38ny5Sz1kJ0X9SU8X"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Moral and Consequence",
         "url": "https://open.spotify.com/album/04miOpfHNxtzJXZ0KEywz0"
       },
@@ -2127,6 +2111,22 @@
       "duration_ms": 493223,
       "name": "Moral and Consequence",
       "url": "https://open.spotify.com/track/3cOfZRIrGGGnNdkndnmtEC"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Overwhelming Love",
+        "url": "https://open.spotify.com/album/7AKhS9gGnRyTEh6gsdnXpn"
+      },
+      "artists": [
+        {
+          "name": "Lee McKinney",
+          "url": "https://open.spotify.com/artist/5CotvGkMRk09lfNGt4i7nn"
+        }
+      ],
+      "duration_ms": 224571,
+      "name": "Overwhelming Love",
+      "url": "https://open.spotify.com/track/4Debc38ny5Sz1kJ0X9SU8X"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2199,22 +2199,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Piros kocsi, fekete \u00e9j",
-        "url": "https://open.spotify.com/album/0jLHOyvimhtp1UQEGfTF9z"
-      },
-      "artists": [
-        {
-          "name": "Thy Catafalque",
-          "url": "https://open.spotify.com/artist/4sgTqbA7htxYkRRJBPZIom"
-        }
-      ],
-      "duration_ms": 252237,
-      "name": "Piros kocsi, fekete \u00e9j",
-      "url": "https://open.spotify.com/track/5n4TEThz5HOTIohhi2PBr5"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "The Pyre",
         "url": "https://open.spotify.com/album/5sGI2AS7F4DH5N24RiYr5q"
       },
@@ -2227,6 +2211,22 @@
       "duration_ms": 1096346,
       "name": "The Pyre",
       "url": "https://open.spotify.com/track/1QPzDg5WQN90mpE32nIyr5"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Piros kocsi, fekete \u00e9j",
+        "url": "https://open.spotify.com/album/0jLHOyvimhtp1UQEGfTF9z"
+      },
+      "artists": [
+        {
+          "name": "Thy Catafalque",
+          "url": "https://open.spotify.com/artist/4sgTqbA7htxYkRRJBPZIom"
+        }
+      ],
+      "duration_ms": 252237,
+      "name": "Piros kocsi, fekete \u00e9j",
+      "url": "https://open.spotify.com/track/5n4TEThz5HOTIohhi2PBr5"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2303,22 +2303,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Hotel Sphinx",
-        "url": "https://open.spotify.com/album/4BhW8SgM0s7j5e4fG2nXVu"
-      },
-      "artists": [
-        {
-          "name": "Imperial Triumphant",
-          "url": "https://open.spotify.com/artist/5zvMklMSTgoGUS9Un5domO"
-        }
-      ],
-      "duration_ms": 289466,
-      "name": "Hotel Sphinx",
-      "url": "https://open.spotify.com/track/0I4KEXWHq6jgx2VC0yq2ut"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Spirit Corrosion",
         "url": "https://open.spotify.com/album/738zzIsYYGg5lcbiApHYXR"
       },
@@ -2335,6 +2319,22 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
+        "name": "Hotel Sphinx",
+        "url": "https://open.spotify.com/album/4BhW8SgM0s7j5e4fG2nXVu"
+      },
+      "artists": [
+        {
+          "name": "Imperial Triumphant",
+          "url": "https://open.spotify.com/artist/5zvMklMSTgoGUS9Un5domO"
+        }
+      ],
+      "duration_ms": 289466,
+      "name": "Hotel Sphinx",
+      "url": "https://open.spotify.com/track/0I4KEXWHq6jgx2VC0yq2ut"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
         "name": "Here We Are",
         "url": "https://open.spotify.com/album/6cytNSU09li8jXGtKezAHz"
       },
@@ -2347,22 +2347,6 @@
       "duration_ms": 214499,
       "name": "Here We Are",
       "url": "https://open.spotify.com/track/3oCwdUiyKIwp6SigQXoopU"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
-        "name": "Solastalgia",
-        "url": "https://open.spotify.com/album/2fNtxFbPJrspvkjaQprvVW"
-      },
-      "artists": [
-        {
-          "name": "The Old Dead Tree",
-          "url": "https://open.spotify.com/artist/1UztxAFwIMRgVVNdQ54iqg"
-        }
-      ],
-      "duration_ms": 230826,
-      "name": "Solastalgia",
-      "url": "https://open.spotify.com/track/5aLfxUY0wQFrNcSLdpr7DF"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2399,6 +2383,22 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
+        "name": "Solastalgia",
+        "url": "https://open.spotify.com/album/2fNtxFbPJrspvkjaQprvVW"
+      },
+      "artists": [
+        {
+          "name": "The Old Dead Tree",
+          "url": "https://open.spotify.com/artist/1UztxAFwIMRgVVNdQ54iqg"
+        }
+      ],
+      "duration_ms": 230826,
+      "name": "Solastalgia",
+      "url": "https://open.spotify.com/track/5aLfxUY0wQFrNcSLdpr7DF"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
         "name": "\u8607\u9192 II: Frailty",
         "url": "https://open.spotify.com/album/3Qqr84sZDMRNuDeIdqIbMH"
       },
@@ -2411,38 +2411,6 @@
       "duration_ms": 306145,
       "name": "\u6b6a\u6b6a\u5730\u611b yyds",
       "url": "https://open.spotify.com/track/4odk2tyUd9ffdGDofPqP93"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
-        "name": "In Devastation",
-        "url": "https://open.spotify.com/album/23Kv3ejTtYMiRmaEawBoVP"
-      },
-      "artists": [
-        {
-          "name": "Sinsaenum",
-          "url": "https://open.spotify.com/artist/4IC0vJuY4fw72mSBesfO5B"
-        }
-      ],
-      "duration_ms": 290769,
-      "name": "In Devastation",
-      "url": "https://open.spotify.com/track/3GxCZUgVRSH8SXz9UzItUH"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
-        "name": "The Lightest Straw",
-        "url": "https://open.spotify.com/album/1lz3eFVXKr5OSTLL6y7zeY"
-      },
-      "artists": [
-        {
-          "name": "The Old Dead Tree",
-          "url": "https://open.spotify.com/artist/1UztxAFwIMRgVVNdQ54iqg"
-        }
-      ],
-      "duration_ms": 272280,
-      "name": "The Lightest Straw",
-      "url": "https://open.spotify.com/track/71TSY68EmW1RUcdwgzp6NK"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2463,6 +2431,38 @@
       "duration_ms": 233805,
       "name": "Suneater",
       "url": "https://open.spotify.com/track/3LVSCbae4JCxYMqTr82PXF"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "In Devastation",
+        "url": "https://open.spotify.com/album/23Kv3ejTtYMiRmaEawBoVP"
+      },
+      "artists": [
+        {
+          "name": "Sinsaenum",
+          "url": "https://open.spotify.com/artist/4IC0vJuY4fw72mSBesfO5B"
+        }
+      ],
+      "duration_ms": 290769,
+      "name": "In Devastation",
+      "url": "https://open.spotify.com/track/3GxCZUgVRSH8SXz9UzItUH"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "The Unsacred",
+        "url": "https://open.spotify.com/album/0zumltyvXFArvzbJPGEhX1"
+      },
+      "artists": [
+        {
+          "name": "Unsolicited",
+          "url": "https://open.spotify.com/artist/43hhY2PI6aRfX5VYPiYOxO"
+        }
+      ],
+      "duration_ms": 236571,
+      "name": "The Unsacred",
+      "url": "https://open.spotify.com/track/6LnYFs4ADCxHIFyzKDUAYe"
     }
   ],
   "unique_name": "Progressive Metal",

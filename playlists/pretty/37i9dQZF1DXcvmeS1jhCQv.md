@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcvmeS1jhCQv.md) - [plain]
 
 > The best new Irish music in one place\. Cover: Amble
 
-[Spotify](https://open.spotify.com/user/spotify) - 122,387 likes - 81 songs - 4 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 122,404 likes - 81 songs - 4 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

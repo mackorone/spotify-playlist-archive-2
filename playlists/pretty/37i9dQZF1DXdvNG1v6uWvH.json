@@ -235,6 +235,22 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
+        "name": "Sunrise",
+        "url": "https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY"
+      },
+      "artists": [
+        {
+          "name": "Swimming Paul",
+          "url": "https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s"
+        }
+      ],
+      "duration_ms": 215086,
+      "name": "Sunrise",
+      "url": "https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
         "name": "\u00d6.2",
         "url": "https://open.spotify.com/album/5IiKbGIQXNpyGyODDwUb0l"
       },
@@ -255,22 +271,6 @@
       "duration_ms": 243093,
       "name": "Feel The Real",
       "url": "https://open.spotify.com/track/7GmGfqqQl9PlZ7IXxwG1qt"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "Sunrise",
-        "url": "https://open.spotify.com/album/6jn8nePVPmYbxM5PPytyFY"
-      },
-      "artists": [
-        {
-          "name": "Swimming Paul",
-          "url": "https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s"
-        }
-      ],
-      "duration_ms": 215086,
-      "name": "Sunrise",
-      "url": "https://open.spotify.com/track/6lwctys48QLlQ1ckXD9GDs"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -371,6 +371,22 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
+        "name": "louisiana",
+        "url": "https://open.spotify.com/album/0KhR693kaYz1sAcSPaBYhy"
+      },
+      "artists": [
+        {
+          "name": "wadiwasneverhere",
+          "url": "https://open.spotify.com/artist/0cg1dZt1fxg4ei0nXsrxNg"
+        }
+      ],
+      "duration_ms": 198960,
+      "name": "louisiana",
+      "url": "https://open.spotify.com/track/7nLNNHwgaSu1fbGpkOSc7n"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
         "name": "Take a Piece of Me (From Tunna Bl\u00e5 Linjen)",
         "url": "https://open.spotify.com/album/4VoIdJTWrmUfrRurG8GcYp"
       },
@@ -391,34 +407,22 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
-        "name": "louisiana",
-        "url": "https://open.spotify.com/album/0KhR693kaYz1sAcSPaBYhy"
+        "name": "ICY (TAKE IT OFF) + Blusher",
+        "url": "https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng"
       },
       "artists": [
         {
-          "name": "wadiwasneverhere",
-          "url": "https://open.spotify.com/artist/0cg1dZt1fxg4ei0nXsrxNg"
-        }
-      ],
-      "duration_ms": 198960,
-      "name": "louisiana",
-      "url": "https://open.spotify.com/track/7nLNNHwgaSu1fbGpkOSc7n"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "okay",
-        "url": "https://open.spotify.com/album/3koiP6ZAFd5Fuep9EzSmUk"
-      },
-      "artists": [
+          "name": "Robert Baxter",
+          "url": "https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j"
+        },
         {
-          "name": "bob junior",
-          "url": "https://open.spotify.com/artist/2fug6DU1q1uRkPG9L7r2Ne"
+          "name": "Blusher",
+          "url": "https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N"
         }
       ],
-      "duration_ms": 195000,
-      "name": "okay",
-      "url": "https://open.spotify.com/track/5PWupsICUaCz49CYJquFf7"
+      "duration_ms": 165802,
+      "name": "ICY (TAKE IT OFF) + Blusher",
+      "url": "https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -439,6 +443,22 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
+        "name": "okay",
+        "url": "https://open.spotify.com/album/3koiP6ZAFd5Fuep9EzSmUk"
+      },
+      "artists": [
+        {
+          "name": "bob junior",
+          "url": "https://open.spotify.com/artist/2fug6DU1q1uRkPG9L7r2Ne"
+        }
+      ],
+      "duration_ms": 195000,
+      "name": "okay",
+      "url": "https://open.spotify.com/track/5PWupsICUaCz49CYJquFf7"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
         "name": "Ny s\u00e5ng",
         "url": "https://open.spotify.com/album/1tHxXxX7HSxvpQhL5WN1tH"
       },
@@ -451,26 +471,6 @@
       "duration_ms": 196350,
       "name": "Ny s\u00e5ng",
       "url": "https://open.spotify.com/track/0rvCApYtGdKkf4NPSFiXv1"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "ICY (TAKE IT OFF) + Blusher",
-        "url": "https://open.spotify.com/album/4B9qe90MHChM4aQfbtCQng"
-      },
-      "artists": [
-        {
-          "name": "Robert Baxter",
-          "url": "https://open.spotify.com/artist/5VOw2lhSolJj6DgdrkN20j"
-        },
-        {
-          "name": "Blusher",
-          "url": "https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N"
-        }
-      ],
-      "duration_ms": 165802,
-      "name": "ICY (TAKE IT OFF) + Blusher",
-      "url": "https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -543,6 +543,22 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
+        "name": "Even The Sun",
+        "url": "https://open.spotify.com/album/2YSmIOTnbxFmJ3Ci2lFdOs"
+      },
+      "artists": [
+        {
+          "name": "The Quiet North",
+          "url": "https://open.spotify.com/artist/1LG2Nq2MqSiaN0aYKuH97Y"
+        }
+      ],
+      "duration_ms": 247342,
+      "name": "Even The Sun",
+      "url": "https://open.spotify.com/track/32Wslpv6ZqtCxWfy76S7jj"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
         "name": "I Still Care For You",
         "url": "https://open.spotify.com/album/72rDdWl6HYFmOIKUnIxf11"
       },
@@ -563,22 +579,6 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
-        "name": "Even The Sun",
-        "url": "https://open.spotify.com/album/2YSmIOTnbxFmJ3Ci2lFdOs"
-      },
-      "artists": [
-        {
-          "name": "The Quiet North",
-          "url": "https://open.spotify.com/artist/1LG2Nq2MqSiaN0aYKuH97Y"
-        }
-      ],
-      "duration_ms": 247342,
-      "name": "Even The Sun",
-      "url": "https://open.spotify.com/track/32Wslpv6ZqtCxWfy76S7jj"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
         "name": "Loose Clue",
         "url": "https://open.spotify.com/album/5AnzECJe6fPTxm4L5G9xNQ"
       },
@@ -591,22 +591,6 @@
       "duration_ms": 282697,
       "name": "Loose Clue",
       "url": "https://open.spotify.com/track/2ogowW9gsRjKJ5u6WBgrPa"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "what a waste of us",
-        "url": "https://open.spotify.com/album/2nYYDLH7A5pi0KSaLb5cw2"
-      },
-      "artists": [
-        {
-          "name": "Elsie Bay",
-          "url": "https://open.spotify.com/artist/4YpY98ig3QIOUX50xQ21GE"
-        }
-      ],
-      "duration_ms": 159282,
-      "name": "What A Waste",
-      "url": "https://open.spotify.com/track/3Ab2vwbD7XhJeLAgJRzk90"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -627,18 +611,34 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
-        "name": "FML",
-        "url": "https://open.spotify.com/album/1gkgiZwRgBSVZMOXJj6JWW"
+        "name": "what a waste of us",
+        "url": "https://open.spotify.com/album/2nYYDLH7A5pi0KSaLb5cw2"
       },
       "artists": [
         {
-          "name": "Suite Simone",
-          "url": "https://open.spotify.com/artist/5ohS7JrlDJKvWFDG9diyip"
+          "name": "Elsie Bay",
+          "url": "https://open.spotify.com/artist/4YpY98ig3QIOUX50xQ21GE"
         }
       ],
-      "duration_ms": 206250,
-      "name": "Night Vision",
-      "url": "https://open.spotify.com/track/1uIozSgKKD2OUhL86jDHuV"
+      "duration_ms": 159282,
+      "name": "What A Waste",
+      "url": "https://open.spotify.com/track/3Ab2vwbD7XhJeLAgJRzk90"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
+        "name": "Born 2 Fuck EP",
+        "url": "https://open.spotify.com/album/3iGBiGLAt3tFWPKbtn5LFo"
+      },
+      "artists": [
+        {
+          "name": "jahanam",
+          "url": "https://open.spotify.com/artist/0dFS2JcZHhNxg3bxjvHXXa"
+        }
+      ],
+      "duration_ms": 235791,
+      "name": "Pick Up The Phone",
+      "url": "https://open.spotify.com/track/2T52ny8eiUtP5Pxz2kFqJa"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -663,18 +663,18 @@
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {
-        "name": "Born 2 Fuck EP",
-        "url": "https://open.spotify.com/album/3iGBiGLAt3tFWPKbtn5LFo"
+        "name": "FML",
+        "url": "https://open.spotify.com/album/1gkgiZwRgBSVZMOXJj6JWW"
       },
       "artists": [
         {
-          "name": "jahanam",
-          "url": "https://open.spotify.com/artist/0dFS2JcZHhNxg3bxjvHXXa"
+          "name": "Suite Simone",
+          "url": "https://open.spotify.com/artist/5ohS7JrlDJKvWFDG9diyip"
         }
       ],
-      "duration_ms": 235791,
-      "name": "Pick Up The Phone",
-      "url": "https://open.spotify.com/track/2T52ny8eiUtP5Pxz2kFqJa"
+      "duration_ms": 206250,
+      "name": "Night Vision",
+      "url": "https://open.spotify.com/track/1uIozSgKKD2OUhL86jDHuV"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -691,6 +691,22 @@
       "duration_ms": 142791,
       "name": "GOLDEN",
       "url": "https://open.spotify.com/track/0us1xBgL8QhfVth23GZq5G"
+    },
+    {
+      "added_at": "2026-12-18 00:00:39",
+      "album": {
+        "name": "she's my guardian",
+        "url": "https://open.spotify.com/album/0lz2RqPA2eUwiEmsBTYGoI"
+      },
+      "artists": [
+        {
+          "name": "neoprada",
+          "url": "https://open.spotify.com/artist/5iKIkVjfnOuYZlj4zXJfkC"
+        }
+      ],
+      "duration_ms": 120000,
+      "name": "she's my guardian",
+      "url": "https://open.spotify.com/track/3OJKlSrLTEFEDqSN8eE6QX"
     },
     {
       "added_at": "2026-12-18 00:00:39",
@@ -727,22 +743,6 @@
       "duration_ms": 138750,
       "name": "connect-the-dots",
       "url": "https://open.spotify.com/track/6yVGVCcx31GDLgUeTJWkQT"
-    },
-    {
-      "added_at": "2026-12-18 00:00:39",
-      "album": {
-        "name": "she's my guardian",
-        "url": "https://open.spotify.com/album/0lz2RqPA2eUwiEmsBTYGoI"
-      },
-      "artists": [
-        {
-          "name": "neoprada",
-          "url": "https://open.spotify.com/artist/5iKIkVjfnOuYZlj4zXJfkC"
-        }
-      ],
-      "duration_ms": 120000,
-      "name": "she's my guardian",
-      "url": "https://open.spotify.com/track/3OJKlSrLTEFEDqSN8eE6QX"
     },
     {
       "added_at": "2026-12-18 00:00:39",

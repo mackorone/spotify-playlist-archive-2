@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 
 > New music from Faye Wong, Stray Kids,  and more! Back on 8th January 2027\. Happy Holidays!
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,520 likes - 85 songs - 5 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 76,513 likes - 85 songs - 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 | 21 | [Panasalanku](https://open.spotify.com/track/70sd2quUCTs6KKDsWFZvNH) | [Fanzi Ruji](https://open.spotify.com/artist/3Mufz8lCG0dhZKqLUdqDGp) | [Panasalanku](https://open.spotify.com/album/7dRO43opzBydoS0NdtbVDg) | 4:25 |
 | 22 | [春が灯り \- When Spring Glows](https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [春が灯り \- When Spring Glows](https://open.spotify.com/album/5UfGCgXzoPFzDMMTmPwDMs) | 3:24 |
 | 23 | [hate this city](https://open.spotify.com/track/17dAvJIP2mhOFrda7qpNxy) | [Rex Orange County](https://open.spotify.com/artist/7pbDxGE6nQSZVfiFdq9lOL) | [hate this city / goodbye to love](https://open.spotify.com/album/16f4kPye4DqVOV845G8cc8) | 3:26 |
-| 24 | [EZ\(MNY\)](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh) | [EZ\(MNY\)](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
+| 24 | [EZMNY](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum) | [EZMNY](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
 | 25 | [STRANGER THAN HEAVEN](https://open.spotify.com/track/0qNIgz7eXvu5kKBDxjBqFw) | [Snoop Dogg](https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG), [Tori Kelly](https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr), [Satoshi Fujihara](https://open.spotify.com/artist/7hAm1vHUQJI1ymDy8bNkCM), [Ado](https://open.spotify.com/artist/6mEQK9m2krja6X1cfsAjfl) | [STRANGER THAN HEAVEN](https://open.spotify.com/album/5UDCUG3ADIithNd84M96sn) | 3:51 |
 | 26 | [Something Good](https://open.spotify.com/track/0Y0ORZkcNj3bCdC7VPk9IP) | [Obongjayar](https://open.spotify.com/artist/6l7R1jntPahGxwJt7Tky8h), [Ayra Starr](https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq), [Children of Blood and Bone \(Original Motion Picture Soundtrack\)](https://open.spotify.com/artist/3MZ6lG1KXPRbhjCuAxGr0x) | [Something Good](https://open.spotify.com/album/5zCmbgr18xJ0S4bVGgAHRw) | 3:56 |
 | 27 | [Lean \- PUBG MOBILE 2026 THEME SONG](https://open.spotify.com/track/1u7I6Y3s3VSFQ7JdKw1Eh7) | [OneRepublic](https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ) | [Lean \(PUBG MOBILE 2026 THEME SONG\)](https://open.spotify.com/album/28j3vMUvQzKa69fJppJtXS) | 3:00 |

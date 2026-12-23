@@ -4,7 +4,7 @@
 
 > The home of Latin R&B ❤️ La casa del R&B Latino\. Cover: Dalex
 
-549 songs - 1 day 4 hr 26 min
+551 songs - 1 day 4 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -218,6 +218,7 @@
 | [Febrero Azul](https://open.spotify.com/track/11VHpYlyZsLhYfr66QUzPJ) | [Samantha Barrón](https://open.spotify.com/artist/0zfvfy9XlborSqXNRhi8Bk), [Rich Vagos](https://open.spotify.com/artist/1FCItwxfRieMGhR0eRxotU) | [Febrero Azul](https://open.spotify.com/album/1VrhwgwkE6jjjJcweMdSoY) | 3:34 | 2022-02-11 | 2022-09-07 |
 | [Fenix](https://open.spotify.com/track/54sKcWmfXD5XDv8dHe42h7) | [Digiannia](https://open.spotify.com/artist/7h4VlNeXe4xN4uRWnYn875) | [Fenix](https://open.spotify.com/album/3GXUV3l50OWhtZWlzILak5) | 3:28 | 2025-01-31 | 2025-09-27 |
 | [Fine 4Me](https://open.spotify.com/track/0f3admp88H8QV2ljYWczx9) | [Faus K](https://open.spotify.com/artist/4Dp9S8ukWAo7FOIloXG2mp), [Ivan Armesto](https://open.spotify.com/artist/2JCTGC05daU0leldfrJg0d) | [Fine 4Me](https://open.spotify.com/album/35BPFn1y5fQXlb1HaKh674) | 2:34 | 2026-08-07 |  |
+| [Foto](https://open.spotify.com/track/6ZQsGCCmLN7mMdxvuDkVg4) | [AQUIHAYAQUIHAY](https://open.spotify.com/artist/3zMBw1jxFritUP7Mpce68i), [Young Cister](https://open.spotify.com/artist/0Yg29FX1M4ayqjXs0ttZFq) | [Foto](https://open.spotify.com/album/2rZd758bDpou74Yp3kpDTM) | 3:07 | 2026-12-22 |  |
 | [Frío](https://open.spotify.com/track/2fw6liEffYRav3ORECpqvQ) | [Alex Rose](https://open.spotify.com/artist/2DspEsT7UXGKd2VaaedgG4) | [Frío](https://open.spotify.com/album/251ubhwCkD47ljB7FLK9DN) | 2:25 | 2023-06-16 |  |
 | [Frío](https://open.spotify.com/track/3J1nlJLXVzSVgVEYhR6zPY) | [Samantha Barrón](https://open.spotify.com/artist/0zfvfy9XlborSqXNRhi8Bk), [Noa Sainz](https://open.spotify.com/artist/3kN2uYBnEM2IqRxa69sxkr) | [Frío](https://open.spotify.com/album/0cBb2v72QQychZ8tuOyWCp) | 4:04 | 2023-05-12 |  |
 | [fue mejor \(feat\. SZA\)](https://open.spotify.com/track/1CrPPsibP3uTc3DSI5vQC5) | [Kali Uchis](https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP) | [fue mejor \(feat\. SZA\)](https://open.spotify.com/album/5h23sIlF1FvjdIdcJofXlI) | 3:50 | 2022-02-11 | 2022-03-05 |
@@ -308,7 +309,7 @@
 | [Martini](https://open.spotify.com/track/5tikPg9QkVfGtstjTUb5dB) | [Dei V](https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP) | [Martini](https://open.spotify.com/album/2e8SXv09hUT9mpkNPBRLhZ) | 2:44 | 2024-05-17 | 2025-10-18 |
 | [Mascarade \(feat\. Lous and The Yakuza\) \- Radio Edit](https://open.spotify.com/track/45qyXu23cbQYUqfovmA3Yv) | [YEИDRY](https://open.spotify.com/artist/3Lk9AWrpD4bminO5LwmBOw), [Lous and The Yakuza](https://open.spotify.com/artist/2HPiMwJktBXqakN0hnON2R) | [Mascarade \(feat\. Lous and The Yakuza\)](https://open.spotify.com/album/2YR8IS9wuFnWN8qIjXVmd2) | 2:35 | 2022-02-11 | 2022-03-05 |
 | [Mañana](https://open.spotify.com/track/6Rzk7iqpQRMZALiC9yr9Zr) | [Xadi](https://open.spotify.com/artist/3nTY0gzNvMAkUJeOp4MzEO), [Nina Cobham](https://open.spotify.com/artist/4ETeWE9SAfaNU7XQ1RB2wq) | [Mañana](https://open.spotify.com/album/1Bjt5bUlj6nPzsHulKTWpL) | 2:52 | 2022-02-11 | 2022-03-12 |
-| [Me Estoy Cayendo](https://open.spotify.com/track/2yxu4BakXW0UbMofqSZM2p) | [Rosa Lune](https://open.spotify.com/artist/5r1Q13MfRV4KetNM5jjsK2) | [Me Estoy Cayendo](https://open.spotify.com/album/0g956yBMXLRFMZXd0nmTib) | 2:10 | 2025-07-18 |  |
+| [Me Estoy Cayendo](https://open.spotify.com/track/2yxu4BakXW0UbMofqSZM2p) | [Rosa Lune](https://open.spotify.com/artist/5r1Q13MfRV4KetNM5jjsK2) | [Me Estoy Cayendo](https://open.spotify.com/album/0g956yBMXLRFMZXd0nmTib) | 2:10 | 2025-07-18 | 2026-12-23 |
 | [Me Hipnotizas](https://open.spotify.com/track/4nCTEteEhAkAGtk9rMSUUe) | [Dstance](https://open.spotify.com/artist/1NxTfbylQiyMQ8yOFxG3x2) | [Me Hipnotizas](https://open.spotify.com/album/3kf3Kvtes1T7ywPIn2oW30) | 2:35 | 2024-05-17 |  |
 | [Me Olvidé](https://open.spotify.com/track/7ffzz5DfxaPnGNCKu6f0II) | [Tiago PZK](https://open.spotify.com/artist/5Y3MV9DZ0d87NnVm56qSY1) | [Portales \(Deluxe Edition\)](https://open.spotify.com/album/4rncniiruMzTS8BTWHVEjU) | 2:43 | 2023-05-12 | 2024-05-18 |
 | [Me Olvidé De Los 2](https://open.spotify.com/track/02qcrVQ61nS94wWvLaiXGf) | [Rels B](https://open.spotify.com/artist/2IMZYfNi21MGqxopj9fWx8) | [LA ISLA LP](https://open.spotify.com/album/7kuJ6wtlijDEk2A71qG2q6) | 2:59 | 2022-05-20 | 2024-05-18 |
@@ -316,6 +317,7 @@
 | [ME QUEDO AKÍ](https://open.spotify.com/track/1Kgq3SDw0J2h7Njyb7R9I7) | [Pink Pablo](https://open.spotify.com/artist/6grKEGFYz5bqq0IQraQhsQ), [paopao](https://open.spotify.com/artist/5AS4y4rlmbUYDCdg35qmI9) | [ALL I DREAM](https://open.spotify.com/album/0GzGVVSRJdbkPQYQqjvH25) | 3:46 | 2025-07-18 |  |
 | [ME TENGO QUE IR](https://open.spotify.com/track/5AwdJhVYK64TDpfdRa1DyN) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla), [Kali Uchis](https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM) | [MAÑANA SERÁ BONITO \(BICHOTA SEASON\)](https://open.spotify.com/album/1f2q2JQ3GFwIrWch2JLC0u) | 4:36 | 2023-08-26 | 2025-10-18 |
 | [ME VERÁS CAER](https://open.spotify.com/track/45h1FZEzxTqErBkOyCrNFY) | [N4NO](https://open.spotify.com/artist/5DqmQVZ4gBQ7fQ4XcOfu1b), [Jesse Baez](https://open.spotify.com/artist/4rriNpL1lxpoysDDctWgl3) | [ME VERÁS CAER](https://open.spotify.com/album/34vQAKzZqfKBqp5jGzWfHx) | 3:50 | 2025-11-18 |  |
+| [Mejor Hotel](https://open.spotify.com/track/2sALZCytn8IqQK4eMvkNqH) | [Joaquin Medina](https://open.spotify.com/artist/6bpv92ES2Vcv2OKA3DAhgw), [Micro TDH](https://open.spotify.com/artist/1aWJsBQa67l72j1VT3D6Ow) | [Mejor Hotel](https://open.spotify.com/album/5Y0N4CEIj93qbJTiuhOcK2) | 3:15 | 2026-12-22 |  |
 | [MENTE DE AGUA](https://open.spotify.com/track/1sf7pnykFEJKQdQzjdV7aL) | [Priscila Félix](https://open.spotify.com/artist/4c5q2DE9662sfdf6DNTNbI), [Leiden](https://open.spotify.com/artist/6fvjP4AZ19ce4gwJSr5qnI) | [MENTE DE AGUA](https://open.spotify.com/album/3RI9UsS8XzaZCMwRIUmFAZ) | 3:39 | 2022-04-19 | 2022-05-05 |
 | [MI BB](https://open.spotify.com/track/6bmhecXBNupQjLC1QnvLxU) | [Lunay](https://open.spotify.com/artist/47MpMsUfWtgyIIBEFOr4FE), [Omar Courtz](https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc) | [MI BB](https://open.spotify.com/album/2Jr3nTZOyITGzoZJ98LODA) | 3:52 | 2026-08-19 |  |
 | [Mi Cama](https://open.spotify.com/track/3aCuRkhwq3gTII6b3WWESK) | [Iza](https://open.spotify.com/artist/6UEg14BmF105iMIZcz9Bw7) | [Mi Cama](https://open.spotify.com/album/4GqnDhhhYDasj34XJMIHrT) | 3:18 | 2022-02-11 | 2022-09-07 |

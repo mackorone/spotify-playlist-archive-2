@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUNIrSzKgQbP.md) - [plain]
 
 > Snowy days, cozy nights.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,615,735 likes - 75 songs - 5 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,615,571 likes - 75 songs - 5 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -62,8 +62,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUNIrSzKgQbP.md) - [plain]
 | 52 | [Come Home](https://open.spotify.com/track/6YaSusV0ZmlA3Dn8TFbOPS) | [Hana Stretton](https://open.spotify.com/artist/26MsHzLvNrTnU4QOKd9nXO) | [Soon](https://open.spotify.com/album/1W36Jjr72SQIm10A30s6PO) | 1:38 |
 | 53 | [Martha Sways \- Spotify Singles](https://open.spotify.com/track/0o96BRVCx7wR4NtUHsvbCN) | [Hudson Freeman](https://open.spotify.com/artist/6k3W2iGuRZrhUnfVZOMQo8) | [Martha Sways \(Spotify Singles\)](https://open.spotify.com/album/3Gb20a0lgpweeO3k98i2vg) | 4:56 |
 | 54 | [Cardigan Song](https://open.spotify.com/track/5PsGfCv1s5iEwEy27e2poj) | [Kikagaku Moyo](https://open.spotify.com/artist/0hrb5WRiNlj8vh3WnCgXFq) | [House in the Tall Grass](https://open.spotify.com/album/0A6hLzACLoB32gRz2UFTYu) | 4:49 |
-| 55 | [Debbie Darling](https://open.spotify.com/track/1T13ZqrqIEppYk5zEMh2Lc) | [Dora Jar](https://open.spotify.com/artist/4V30Q8ACPdJCcAmAYibfrH) | [No Way To Relax When You Are On Fire](https://open.spotify.com/album/50nvPOvceq4QENvfPhSEoC) | 3:48 |
-| 56 | [Everyone Around Me Dancing](https://open.spotify.com/track/6iAoohJqkZCOo6SdzkXyZI) | [Gia Margaret](https://open.spotify.com/artist/7fnMav7xXJwwjbyWbSjF4C) | [Singing](https://open.spotify.com/album/1h0ikRmxNYZFYR0s7xurzf) | 3:05 |
+| 55 | [Everyone Around Me Dancing](https://open.spotify.com/track/6iAoohJqkZCOo6SdzkXyZI) | [Gia Margaret](https://open.spotify.com/artist/7fnMav7xXJwwjbyWbSjF4C) | [Singing](https://open.spotify.com/album/1h0ikRmxNYZFYR0s7xurzf) | 3:05 |
+| 56 | [Debbie Darling](https://open.spotify.com/track/1T13ZqrqIEppYk5zEMh2Lc) | [Dora Jar](https://open.spotify.com/artist/4V30Q8ACPdJCcAmAYibfrH) | [No Way To Relax When You Are On Fire](https://open.spotify.com/album/50nvPOvceq4QENvfPhSEoC) | 3:48 |
 | 57 | [Salvation Army](https://open.spotify.com/track/2WKH12vONrIi0NWdUsPM5y) | [Harrison Whitford](https://open.spotify.com/artist/2KAaIurA00NK4IAnbC6nB8) | [Afraid of Nothing](https://open.spotify.com/album/6dx3PkUd6rUBC5CaVShL0N) | 3:48 |
 | 58 | [Happen](https://open.spotify.com/track/2fo5XVkVtd91WoSArcFemh) | [Nick Hakim](https://open.spotify.com/artist/1Goe2NezNnym45kco2xTk6) | [COMETA](https://open.spotify.com/album/0NV262RAj9h3a0DlLkJuYB) | 4:13 |
 | 59 | [Blue Moon](https://open.spotify.com/track/4t2wZalAQ4cbKKWTAcxct2) | [Bob Dylan](https://open.spotify.com/artist/74ASZWbe4lXaubB36ztrGX) | [Self Portrait](https://open.spotify.com/album/3bXEPGWxOplvbLwyasRSW3) | 2:27 |

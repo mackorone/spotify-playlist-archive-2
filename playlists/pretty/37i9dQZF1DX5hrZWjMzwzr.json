@@ -1,6 +1,6 @@
 {
   "description": "Nagrody rozdane! Pos\u0142uchaj zwyci\u0119zc\u00f3w i  nominowanych utwor\u00f3w w kategorii singiel roku. ",
-  "num_followers": 11549,
+  "num_followers": 11547,
   "original_name": "Popkillery 2026: Singiel Roku",
   "owner": {
     "name": "Spotify",
@@ -1235,26 +1235,6 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
-        "name": "ODRODZENIE",
-        "url": "https://open.spotify.com/album/1QspK6ZaAhtUUXu6uuABdY"
-      },
-      "artists": [
-        {
-          "name": "Asster",
-          "url": "https://open.spotify.com/artist/5PJKbcbs3gm5tdePNo2eZX"
-        },
-        {
-          "name": "lohleq",
-          "url": "https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF"
-        }
-      ],
-      "duration_ms": 159230,
-      "name": "ODRODZENIE",
-      "url": "https://open.spotify.com/track/3jnqxfEcLlOBfcqNmOAoWu"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
         "name": "3",
         "url": "https://open.spotify.com/album/22SiXjbw6WwEpXowkjl8zo"
       },
@@ -1271,6 +1251,26 @@
       "duration_ms": 200354,
       "name": "DAW",
       "url": "https://open.spotify.com/track/5P4uwcftTRTxywyscGVfHJ"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
+        "name": "ODRODZENIE",
+        "url": "https://open.spotify.com/album/1QspK6ZaAhtUUXu6uuABdY"
+      },
+      "artists": [
+        {
+          "name": "Asster",
+          "url": "https://open.spotify.com/artist/5PJKbcbs3gm5tdePNo2eZX"
+        },
+        {
+          "name": "lohleq",
+          "url": "https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF"
+        }
+      ],
+      "duration_ms": 159230,
+      "name": "ODRODZENIE",
+      "url": "https://open.spotify.com/track/3jnqxfEcLlOBfcqNmOAoWu"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -1655,34 +1655,6 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
-        "name": "\u017byje si\u0119 tylko raz",
-        "url": "https://open.spotify.com/album/6JnHnWVeVb0h1k8xkKBHPQ"
-      },
-      "artists": [
-        {
-          "name": "Numer Raz",
-          "url": "https://open.spotify.com/artist/7hEBNw2SURfYxssk0LPjND"
-        },
-        {
-          "name": "three.50",
-          "url": "https://open.spotify.com/artist/3rdLmqO0a3lfAM8FcVWkJG"
-        },
-        {
-          "name": "Bartek Kr\u00f3lik",
-          "url": "https://open.spotify.com/artist/4rE8hvv3ZvCVAyaxZVtmTT"
-        },
-        {
-          "name": "DJ Eprom",
-          "url": "https://open.spotify.com/artist/3Hmg6jjXn5TzGRwrsjGn80"
-        }
-      ],
-      "duration_ms": 222239,
-      "name": "Na zawsze",
-      "url": "https://open.spotify.com/track/7k4wAe0jcDhKoz5bZ3SqWp"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
         "name": "pid\u017cyn",
         "url": "https://open.spotify.com/album/3O8pJYogTnr6CpDNiem00f"
       },
@@ -1719,6 +1691,34 @@
       "duration_ms": 217496,
       "name": "Ej!",
       "url": "https://open.spotify.com/track/3OOAJSRpxGvqh2jSEx7SOK"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
+        "name": "\u017byje si\u0119 tylko raz",
+        "url": "https://open.spotify.com/album/6JnHnWVeVb0h1k8xkKBHPQ"
+      },
+      "artists": [
+        {
+          "name": "Numer Raz",
+          "url": "https://open.spotify.com/artist/7hEBNw2SURfYxssk0LPjND"
+        },
+        {
+          "name": "three.50",
+          "url": "https://open.spotify.com/artist/3rdLmqO0a3lfAM8FcVWkJG"
+        },
+        {
+          "name": "Bartek Kr\u00f3lik",
+          "url": "https://open.spotify.com/artist/4rE8hvv3ZvCVAyaxZVtmTT"
+        },
+        {
+          "name": "DJ Eprom",
+          "url": "https://open.spotify.com/artist/3Hmg6jjXn5TzGRwrsjGn80"
+        }
+      ],
+      "duration_ms": 222239,
+      "name": "Na zawsze",
+      "url": "https://open.spotify.com/track/7k4wAe0jcDhKoz5bZ3SqWp"
     },
     {
       "added_at": "2026-04-09 22:12:46",

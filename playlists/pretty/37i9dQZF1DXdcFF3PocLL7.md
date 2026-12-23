@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdcFF3PocLL7.md) - [plain]
 
 > Sophisticated palates only\. Curated by: Flau'jae
 
-[Spotify](https://open.spotify.com/user/spotify) - 915 likes - 50 songs - 2 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 922 likes - 50 songs - 2 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

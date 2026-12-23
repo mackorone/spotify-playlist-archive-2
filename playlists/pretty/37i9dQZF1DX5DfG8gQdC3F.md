@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 
 > The latest from Carrie Okay, The Chainsmokers, BLOND:ISH, Helena Deland, SonReal and Preston Pablo.
 
-[Spotify](https://open.spotify.com/user/spotify) - 599,523 likes - 100 songs - 5 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 599,464 likes - 100 songs - 5 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 | 2 | [The Middle](https://open.spotify.com/track/19ENwEDaZUKwYYvpSGwo19) | [The Chainsmokers](https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp), [Crankdat](https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb) | [Light Year](https://open.spotify.com/album/3PtsVImJvWzoEeaCZJA0r4) | 3:06 |
 | 3 | [glory \(new life\)](https://open.spotify.com/track/7MOAum6pbmcXmpRLKhOAOU) | [BLOND:ISH](https://open.spotify.com/artist/6zsJjoCtL1WByG0VsuFWzR) | [glory \(new life\)](https://open.spotify.com/album/5uhwkriswtlqf1QGcDq6mO) | 2:54 |
 | 4 | [Great Dreams](https://open.spotify.com/track/7o0F4YBNQlnbGChUWa1xyc) | [Helena Deland](https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0) | [Great Dreams](https://open.spotify.com/album/7vJPjU7BWmxEDX5NP21fXr) | 5:02 |
-| 5 | [EZ\(MNY\)](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh) | [EZ\(MNY\)](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
+| 5 | [EZMNY](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum) | [EZMNY](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
 | 6 | [Black N Blue](https://open.spotify.com/track/5J5OH0Fy6RR8XTPxyhJ3If) | [Jeezy](https://open.spotify.com/artist/4yBK75WVCQXej1p04GWqxH) | [Abominable](https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0) | 3:26 |
 | 7 | [DMX \- Olivia La Flaka 2](https://open.spotify.com/track/5c33mICcgyyVw6XlSYrmTT) | [Natanael Cano](https://open.spotify.com/artist/0elWFr7TW8piilVRYJUe4P), [Tito Double P](https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG), [Victor Mendivil](https://open.spotify.com/artist/5YqI7p8zYsOpKJtjxYdOce), [Ovi](https://open.spotify.com/artist/4o0NtnL2m0lzZmEdRas1qv) | [DMX \(Olivia La Flaka 2\)](https://open.spotify.com/album/0cjy845FAIc6kmhBXIsjJ3) | 4:45 |
 | 8 | [Dualingo](https://open.spotify.com/track/3GCA6V6wYrQYue9snyIAjR) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo), [Alvaro Diaz](https://open.spotify.com/artist/5J7rXWjtn5HzUkJ4Jet8Fr) | [EL GREEN PRINT: La Saga \(Disc 3\) \- BABYXXITA MOR](https://open.spotify.com/album/5qrg7rKD9n09QgK67qQWeg) | 2:48 |

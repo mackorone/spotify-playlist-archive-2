@@ -1,6 +1,6 @@
 {
   "description": "M\u00fasica navide\u00f1a para celebrar el nacimiento de nuestro Salvador. Portada: Israel & New Breed, Unified Sound, Adrienne Bailon-Houghton, Claudette Bailon, Diana Marie, Travy Joe, Aaron Moses, & Nate Diaz",
-  "num_followers": 41497,
+  "num_followers": 41525,
   "original_name": "Navidad Cristiana",
   "owner": {
     "name": "Spotify",
@@ -303,6 +303,54 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
+        "name": "Emanuel",
+        "url": "https://open.spotify.com/album/73zR2P52URGMr45AEdmrOx"
+      },
+      "artists": [
+        {
+          "name": "Comunidad Music",
+          "url": "https://open.spotify.com/artist/5qzNDbhaScIgGBcByNzJQd"
+        },
+        {
+          "name": "Catalina Casta\u00f1o",
+          "url": "https://open.spotify.com/artist/5aIHcTYriz799e51WJWY9o"
+        },
+        {
+          "name": "Samuel Arroyave",
+          "url": "https://open.spotify.com/artist/525KpcmXJz3NFfm6tXS7Cp"
+        },
+        {
+          "name": "Miguel Iba\u00f1ez",
+          "url": "https://open.spotify.com/artist/0TRZ28ZMERih7XbJXWBuqJ"
+        },
+        {
+          "name": "Juli Escobar",
+          "url": "https://open.spotify.com/artist/21npOZpMnSe5APSSlpuxtD"
+        }
+      ],
+      "duration_ms": 185639,
+      "name": "Tu Nombre Proclamamos",
+      "url": "https://open.spotify.com/track/5BUrqK615kFuGmhOFr4PX9"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Gozo De Navidad",
+        "url": "https://open.spotify.com/album/0AMKDAx3W4vdIO8h8030g8"
+      },
+      "artists": [
+        {
+          "name": "Free Worship",
+          "url": "https://open.spotify.com/artist/1isLgyF8G4bJdJzTrQPxV9"
+        }
+      ],
+      "duration_ms": 206536,
+      "name": "Gozo De Navidad",
+      "url": "https://open.spotify.com/track/0OgYkQUbi2MgaMGMGJPKUl"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
         "name": "Mujer Frente a la Cruz",
         "url": "https://open.spotify.com/album/5y5z8e3HEagRt9GjkIbs6d"
       },
@@ -315,6 +363,22 @@
       "duration_ms": 367773,
       "name": "Que Baje la Nube",
       "url": "https://open.spotify.com/track/2GmA6k2d3GtaymGaCt7Pt7"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Our Navidad",
+        "url": "https://open.spotify.com/album/6R48GS0xn4M00egWPd8zmO"
+      },
+      "artists": [
+        {
+          "name": "Free Worship",
+          "url": "https://open.spotify.com/artist/1isLgyF8G4bJdJzTrQPxV9"
+        }
+      ],
+      "duration_ms": 199373,
+      "name": "Gloria En Las Alturas",
+      "url": "https://open.spotify.com/track/3gGoORVKzvGvY7jtlNWnER"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -351,54 +415,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Our Navidad",
-        "url": "https://open.spotify.com/album/6R48GS0xn4M00egWPd8zmO"
-      },
-      "artists": [
-        {
-          "name": "Free Worship",
-          "url": "https://open.spotify.com/artist/1isLgyF8G4bJdJzTrQPxV9"
-        }
-      ],
-      "duration_ms": 199373,
-      "name": "Gloria En Las Alturas",
-      "url": "https://open.spotify.com/track/3gGoORVKzvGvY7jtlNWnER"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
-        "name": "Emanuel",
-        "url": "https://open.spotify.com/album/73zR2P52URGMr45AEdmrOx"
-      },
-      "artists": [
-        {
-          "name": "Comunidad Music",
-          "url": "https://open.spotify.com/artist/5qzNDbhaScIgGBcByNzJQd"
-        },
-        {
-          "name": "Catalina Casta\u00f1o",
-          "url": "https://open.spotify.com/artist/5aIHcTYriz799e51WJWY9o"
-        },
-        {
-          "name": "Samuel Arroyave",
-          "url": "https://open.spotify.com/artist/525KpcmXJz3NFfm6tXS7Cp"
-        },
-        {
-          "name": "Miguel Iba\u00f1ez",
-          "url": "https://open.spotify.com/artist/0TRZ28ZMERih7XbJXWBuqJ"
-        },
-        {
-          "name": "Juli Escobar",
-          "url": "https://open.spotify.com/artist/21npOZpMnSe5APSSlpuxtD"
-        }
-      ],
-      "duration_ms": 185639,
-      "name": "Tu Nombre Proclamamos",
-      "url": "https://open.spotify.com/track/5BUrqK615kFuGmhOFr4PX9"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "Lleg\u00f3 La Navidad",
         "url": "https://open.spotify.com/album/4LXwKVxOHR0uccOT25B2Hj"
       },
@@ -431,22 +447,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Naci\u00f3 en Mi Coraz\u00f3n",
-        "url": "https://open.spotify.com/album/4J20m0CLlK0XdEPmM0Dj18"
-      },
-      "artists": [
-        {
-          "name": "Julissa",
-          "url": "https://open.spotify.com/artist/6WCFOdK10oxg9dYaaIyeZu"
-        }
-      ],
-      "duration_ms": 215131,
-      "name": "Navidad Perfecta",
-      "url": "https://open.spotify.com/track/5uH67hbBevDIwon4GjIJiQ"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "Al Mundo Paz",
         "url": "https://open.spotify.com/album/0bR1uGlIcMjmEpvg3WVU9A"
       },
@@ -471,18 +471,18 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Gozo De Navidad",
-        "url": "https://open.spotify.com/album/0AMKDAx3W4vdIO8h8030g8"
+        "name": "Naci\u00f3 en Mi Coraz\u00f3n",
+        "url": "https://open.spotify.com/album/4J20m0CLlK0XdEPmM0Dj18"
       },
       "artists": [
         {
-          "name": "Free Worship",
-          "url": "https://open.spotify.com/artist/1isLgyF8G4bJdJzTrQPxV9"
+          "name": "Julissa",
+          "url": "https://open.spotify.com/artist/6WCFOdK10oxg9dYaaIyeZu"
         }
       ],
-      "duration_ms": 206536,
-      "name": "Gozo De Navidad",
-      "url": "https://open.spotify.com/track/0OgYkQUbi2MgaMGMGJPKUl"
+      "duration_ms": 215131,
+      "name": "Navidad Perfecta",
+      "url": "https://open.spotify.com/track/5uH67hbBevDIwon4GjIJiQ"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -591,26 +591,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Navidad de la Casa",
-        "url": "https://open.spotify.com/album/4bB4B7b3B7qQoHeAc8kBtH"
-      },
-      "artists": [
-        {
-          "name": "Daniel Vengo",
-          "url": "https://open.spotify.com/artist/3nZfp3ZXgYSYspFsZI6VAW"
-        },
-        {
-          "name": "Gilberto Daza",
-          "url": "https://open.spotify.com/artist/6pdXxGaaEGf7huw3C6fz6a"
-        }
-      ],
-      "duration_ms": 203109,
-      "name": "Lleg\u00f3 Navidad",
-      "url": "https://open.spotify.com/track/3AknclWyWPLqIyUEyLPmKi"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "Regres\u00e9 Para Navidad",
         "url": "https://open.spotify.com/album/2qN2d1GY33iX8F7g9HnRMe"
       },
@@ -631,6 +611,26 @@
       "duration_ms": 167000,
       "name": "Regres\u00e9 Para Navidad",
       "url": "https://open.spotify.com/track/1W8Qjx0T2Rk90sTflWnuiO"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Navidad de la Casa",
+        "url": "https://open.spotify.com/album/4bB4B7b3B7qQoHeAc8kBtH"
+      },
+      "artists": [
+        {
+          "name": "Daniel Vengo",
+          "url": "https://open.spotify.com/artist/3nZfp3ZXgYSYspFsZI6VAW"
+        },
+        {
+          "name": "Gilberto Daza",
+          "url": "https://open.spotify.com/artist/6pdXxGaaEGf7huw3C6fz6a"
+        }
+      ],
+      "duration_ms": 203109,
+      "name": "Lleg\u00f3 Navidad",
+      "url": "https://open.spotify.com/track/3AknclWyWPLqIyUEyLPmKi"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -759,6 +759,22 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
+        "name": "Navidad en familia",
+        "url": "https://open.spotify.com/album/49Egeo4qFDperUZBv9WWKU"
+      },
+      "artists": [
+        {
+          "name": "Mechi Ruiz Luque",
+          "url": "https://open.spotify.com/artist/5IJqEWoYsu84rZRNS8cwVw"
+        }
+      ],
+      "duration_ms": 248529,
+      "name": "Alegr\u00eda sincera",
+      "url": "https://open.spotify.com/track/3Dzo8frgwlvrtuTHgR9qZX"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
         "name": "Emmanuel (Radio Version)",
         "url": "https://open.spotify.com/album/0FNDIjl0hgxR1c1t9p4WYz"
       },
@@ -799,22 +815,6 @@
       "duration_ms": 166375,
       "name": "Ella Dijo S\u00ed",
       "url": "https://open.spotify.com/track/6m4U9w2dmzS6qqjYVhJCLA"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
-        "name": "Navidad en familia",
-        "url": "https://open.spotify.com/album/49Egeo4qFDperUZBv9WWKU"
-      },
-      "artists": [
-        {
-          "name": "Mechi Ruiz Luque",
-          "url": "https://open.spotify.com/artist/5IJqEWoYsu84rZRNS8cwVw"
-        }
-      ],
-      "duration_ms": 248529,
-      "name": "Alegr\u00eda sincera",
-      "url": "https://open.spotify.com/track/3Dzo8frgwlvrtuTHgR9qZX"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -943,22 +943,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Emanuel",
-        "url": "https://open.spotify.com/album/1xuNhRxoVHFRXRG8ZKNW45"
-      },
-      "artists": [
-        {
-          "name": "Lourdes Toledo",
-          "url": "https://open.spotify.com/artist/1l0tusoe8gcXNkoA5r5jA3"
-        }
-      ],
-      "duration_ms": 214853,
-      "name": "Desde Que Naci\u00f3",
-      "url": "https://open.spotify.com/track/0toi8eAeMiWlQNScNbYHDn"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "Navidad Con Gospa",
         "url": "https://open.spotify.com/album/2fZz4vPNGsMzyaAilfRJx6"
       },
@@ -971,6 +955,22 @@
       "duration_ms": 187204,
       "name": "Mi Burrito Sabanero",
       "url": "https://open.spotify.com/track/02fQRYfhJpd7yWd4HJgLHd"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Emanuel",
+        "url": "https://open.spotify.com/album/1xuNhRxoVHFRXRG8ZKNW45"
+      },
+      "artists": [
+        {
+          "name": "Lourdes Toledo",
+          "url": "https://open.spotify.com/artist/1l0tusoe8gcXNkoA5r5jA3"
+        }
+      ],
+      "duration_ms": 214853,
+      "name": "Desde Que Naci\u00f3",
+      "url": "https://open.spotify.com/track/0toi8eAeMiWlQNScNbYHDn"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1043,22 +1043,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "\u00a1O\u00edd los \u00c1ngeles Cantar!",
-        "url": "https://open.spotify.com/album/2vpjGb6ayY5c9i3UbTaSO1"
-      },
-      "artists": [
-        {
-          "name": "Alexander Acha",
-          "url": "https://open.spotify.com/artist/3JkgQ8Jjwt2mkeOsg5yhqh"
-        }
-      ],
-      "duration_ms": 253996,
-      "name": "\u00a1O\u00edd los \u00c1ngeles Cantar!",
-      "url": "https://open.spotify.com/track/07r3ztPMRvbNo51joKEwpx"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "La Raz\u00f3n de la Navidad",
         "url": "https://open.spotify.com/album/2SgY13w2yNZmBxRkQGNauW"
       },
@@ -1071,6 +1055,22 @@
       "duration_ms": 229753,
       "name": "La Raz\u00f3n de la Navidad",
       "url": "https://open.spotify.com/track/34D3QDpQMBzZ1mjqbIRszP"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "\u00a1O\u00edd los \u00c1ngeles Cantar!",
+        "url": "https://open.spotify.com/album/2vpjGb6ayY5c9i3UbTaSO1"
+      },
+      "artists": [
+        {
+          "name": "Alexander Acha",
+          "url": "https://open.spotify.com/artist/3JkgQ8Jjwt2mkeOsg5yhqh"
+        }
+      ],
+      "duration_ms": 253996,
+      "name": "\u00a1O\u00edd los \u00c1ngeles Cantar!",
+      "url": "https://open.spotify.com/track/07r3ztPMRvbNo51joKEwpx"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1459,22 +1459,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Lleg\u00f3 La Navidad",
-        "url": "https://open.spotify.com/album/03HjpU6ULasotU6tn5cU9B"
-      },
-      "artists": [
-        {
-          "name": "Keila Marin",
-          "url": "https://open.spotify.com/artist/1QSS1kD3lKJSfT453osaKB"
-        }
-      ],
-      "duration_ms": 205726,
-      "name": "Lleg\u00f3 La Navidad",
-      "url": "https://open.spotify.com/track/4xQ3rZVaiAI9z7f00IXxxR"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "La Promesa",
         "url": "https://open.spotify.com/album/7AyGwSDcRKPdiQFMC2Fbbr"
       },
@@ -1495,6 +1479,22 @@
       "duration_ms": 214068,
       "name": "La Promesa",
       "url": "https://open.spotify.com/track/7HDMZd8wP4rN7ldtoeUAXC"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Lleg\u00f3 La Navidad",
+        "url": "https://open.spotify.com/album/03HjpU6ULasotU6tn5cU9B"
+      },
+      "artists": [
+        {
+          "name": "Keila Marin",
+          "url": "https://open.spotify.com/artist/1QSS1kD3lKJSfT453osaKB"
+        }
+      ],
+      "duration_ms": 205726,
+      "name": "Lleg\u00f3 La Navidad",
+      "url": "https://open.spotify.com/track/4xQ3rZVaiAI9z7f00IXxxR"
     },
     {
       "added_at": "2026-12-07 12:00:17",

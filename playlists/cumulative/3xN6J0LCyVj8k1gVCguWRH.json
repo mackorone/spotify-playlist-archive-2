@@ -6388,7 +6388,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 219800,
       "name": "And in the End",
       "url": "https://open.spotify.com/track/3oubvR3f9oukAt8yZaCglo"
@@ -12316,7 +12316,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 244755,
       "name": "BEYOND",
       "url": "https://open.spotify.com/track/05NuBFNJrVsrxqZiQa5dCa"
@@ -12522,7 +12522,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 127894,
       "name": "BIG PLAYZ",
       "url": "https://open.spotify.com/track/6oijradG0FlLSRlhbux0Qn"
@@ -13548,7 +13548,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 199930,
       "name": "Bloom",
       "url": "https://open.spotify.com/track/2DKpxK5KGrC2m8GjfqkleU"
@@ -16562,7 +16562,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 238181,
       "name": "By Now",
       "url": "https://open.spotify.com/track/35GcXRyTntCaa26RvTWZ0J"
@@ -32980,7 +32980,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 185365,
       "name": "Eden for a Week",
       "url": "https://open.spotify.com/track/61dcdDikifeS5Yuhi2XrQa"
@@ -46815,6 +46815,24 @@
     },
     {
       "album": {
+        "name": "Hang On",
+        "url": "https://open.spotify.com/album/5qb7JdEK1TADjqBwyBsIqu"
+      },
+      "artists": [
+        {
+          "name": "Nancy Loeffler-Caro",
+          "url": "https://open.spotify.com/artist/2zOOUwWmLaDoSoGO13KhY4"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 239663,
+      "name": "Hang On",
+      "url": "https://open.spotify.com/track/7IgzDXuqo7GqzXgShtAsCu"
+    },
+    {
+      "album": {
         "name": "Hanoi (Kel-P Remix)",
         "url": "https://open.spotify.com/album/3SHUmkk3OJaTzc626hMfYD"
       },
@@ -47900,7 +47918,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 250009,
       "name": "Heartbeats",
       "url": "https://open.spotify.com/track/4lMv7jl4ADADZjYGG8fIUL"
@@ -48882,7 +48900,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 214000,
       "name": "Hey Joy",
       "url": "https://open.spotify.com/track/0ErNbcucmdfAEj7Owvy9vK"
@@ -61264,7 +61282,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 184085,
       "name": "La Pel\u00edcula",
       "url": "https://open.spotify.com/track/6jeVbUprLkB5ZqE5zENnmX"
@@ -61712,7 +61730,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 183866,
       "name": "Las Cosas Que Nunca Te He Dicho",
       "url": "https://open.spotify.com/track/12bF5MFEoX5uIl9COZJdJr"
@@ -62660,7 +62678,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 134548,
       "name": "Leave The Light On (Teeko Edit)",
       "url": "https://open.spotify.com/track/1iKiGzYiJQFqFtCpIQ3eoL"
@@ -62714,7 +62732,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 157714,
       "name": "Leave You Keh",
       "url": "https://open.spotify.com/track/7bQTj0Rq3NU1Yg5YH4utYu"
@@ -87493,6 +87511,24 @@
     },
     {
       "album": {
+        "name": "Prayer",
+        "url": "https://open.spotify.com/album/4Hb6RxpBDCId4fOsBPWNEN"
+      },
+      "artists": [
+        {
+          "name": "Leonardo Amor",
+          "url": "https://open.spotify.com/artist/1HCdftwMxovpAZcuSP0QRu"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181853,
+      "name": "Prayer",
+      "url": "https://open.spotify.com/track/42pkOEOiSr0MclEbYGSKg7"
+    },
+    {
+      "album": {
         "name": "Prayer for the Hour",
         "url": "https://open.spotify.com/album/7L1hL6eSTqRmlXVcVs4SLF"
       },
@@ -94800,7 +94836,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 205930,
       "name": "Sane To My Crazy",
       "url": "https://open.spotify.com/track/1HBKfQkjaBwaMq2iWqU3e4"
@@ -96934,7 +96970,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 170000,
       "name": "Se\u00f1ora Soledad",
       "url": "https://open.spotify.com/track/6j07RjUv60oXC1ghQ3A5An"
@@ -98662,7 +98698,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 275485,
       "name": "Sin Ti No Soy Nada",
       "url": "https://open.spotify.com/track/3uNix5mHdrT1ctVZnbH6TM"
@@ -106576,6 +106612,24 @@
       "duration_ms": 189333,
       "name": "SUPERNOVA",
       "url": "https://open.spotify.com/track/6bXFlkQzM5kBhUvdN3ytSH"
+    },
+    {
+      "album": {
+        "name": "Superpoder",
+        "url": "https://open.spotify.com/album/7nUA9WJfySCYuZKhfOi4OF"
+      },
+      "artists": [
+        {
+          "name": "Allanie Ortiz",
+          "url": "https://open.spotify.com/artist/64HFVxKR5jN6f4hjIz3V8C"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214500,
+      "name": "Superpoder",
+      "url": "https://open.spotify.com/track/6V7VRLEzk1usDQi3cs0s8v"
     },
     {
       "album": {
@@ -114864,7 +114918,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 198170,
       "name": "Too Late To Change",
       "url": "https://open.spotify.com/track/6W7uFOgVuz7yKE6s402YzI"
@@ -122846,7 +122900,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 177256,
       "name": "What I'm Looking For",
       "url": "https://open.spotify.com/track/4K7QaNeNynCdC4bbKRRXQK"
@@ -124568,7 +124622,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 169811,
       "name": "Whiplash",
       "url": "https://open.spotify.com/track/2LqvQKoz5BjsJFmxoPv7Vv"

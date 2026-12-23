@@ -1718,7 +1718,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 158974,
       "name": "Candle Light",
       "url": "https://open.spotify.com/track/1w5Lsoj4LlUivk3993nzJ3"
@@ -9846,6 +9846,32 @@
       "duration_ms": 179999,
       "name": "Vail Purane",
       "url": "https://open.spotify.com/track/4zGZkBz95A6ati63S64Bkk"
+    },
+    {
+      "album": {
+        "name": "Vairi Thakge",
+        "url": "https://open.spotify.com/album/1EQfQacPLGryrq3AonFukG"
+      },
+      "artists": [
+        {
+          "name": "Jot Sidhu",
+          "url": "https://open.spotify.com/artist/0xB9crUsjjQxfsR2X7ikdF"
+        },
+        {
+          "name": "Jugnu",
+          "url": "https://open.spotify.com/artist/15npeM86AY1blmqFunBx3C"
+        },
+        {
+          "name": "Dilmaan",
+          "url": "https://open.spotify.com/artist/5iRP5VM9JGkM6aMQbbfkBK"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151428,
+      "name": "Vairi Thakge",
+      "url": "https://open.spotify.com/track/2gKXpC5YMFyR8Qk5sG5SAI"
     },
     {
       "album": {

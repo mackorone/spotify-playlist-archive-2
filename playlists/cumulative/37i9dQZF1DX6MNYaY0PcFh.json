@@ -8645,6 +8645,28 @@
     },
     {
       "album": {
+        "name": "Sweat",
+        "url": "https://open.spotify.com/album/0mn3GiLSY9odWo7dicBQJP"
+      },
+      "artists": [
+        {
+          "name": "Desmond",
+          "url": "https://open.spotify.com/artist/28Zwkol38hAQJpW6YKetuY"
+        },
+        {
+          "name": "Pollena",
+          "url": "https://open.spotify.com/artist/6jLF65ZDRDiQCnTvs7O7CF"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173333,
+      "name": "Sweat",
+      "url": "https://open.spotify.com/track/06YIrynk6OgBvwZ9zNirCF"
+    },
+    {
+      "album": {
         "name": "Sweet",
         "url": "https://open.spotify.com/album/2IB3vKc68wV4wAnRRHFSOb"
       },
@@ -9760,7 +9782,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 138218,
       "name": "WARNING",
       "url": "https://open.spotify.com/track/5coJwd09YfDIbyQdr99dyN"

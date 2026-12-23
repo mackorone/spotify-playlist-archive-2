@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaGCh33lYU9t.md) - [plain]
 
 > The biggest festive anthems ❄️ Cover: Mariah Carey
 
-[Spotify](https://open.spotify.com/user/spotify) - 474,717 likes - 89 songs - 4 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 474,803 likes - 89 songs - 4 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -92,8 +92,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaGCh33lYU9t.md) - [plain]
 | 82 | [Santa Tell Me](https://open.spotify.com/track/1ADjWm8QNhgNV8yCNNgQ1T) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [Santa Tell Me](https://open.spotify.com/album/2Y42QS2bGi5NokHzjticau) | 3:24 |
 | 83 | [White Christmas](https://open.spotify.com/track/4buHBCFNm5WvttEDevaj9C) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas \(Deluxe Special Edition\)](https://open.spotify.com/album/53fJVD9LpBKEMqdAF7PW5K) | 3:24 |
 | 84 | [What I Want For Xmas](https://open.spotify.com/track/1uT3zADrkjeCfe41WN0yO4) | [Orba Squara](https://open.spotify.com/artist/4SzP9GTvwqU4FzL68ZJdMX) | [What I Want For Xmas](https://open.spotify.com/album/0lHiFF9V2Ey1AI13x5Sh3w) | 2:54 |
-| 85 | [Merry Xmas Everybody](https://open.spotify.com/track/35gOhzCr8ULXThNwjwkdWK) | [Slade](https://open.spotify.com/artist/10n5lhNDoSMUHWLlnST1yw) | [Cum On Feel the Hitz: The Best of Slade](https://open.spotify.com/album/4QwXjT4wUSmG6haKcopT4j) | 3:43 |
-| 86 | [I Believe in Father Christmas \- 2017 \- Remaster](https://open.spotify.com/track/3S912b5gdxMeZyGeNEgS0H) | [Greg Lake](https://open.spotify.com/artist/6Uw88LgaxdanDItfR0JyJ8) | [The Anthology: A Musical Journey](https://open.spotify.com/album/43VmZUbMrvwyENjNIDtsnr) | 3:33 |
+| 85 | [I Believe in Father Christmas \- 2017 \- Remaster](https://open.spotify.com/track/3S912b5gdxMeZyGeNEgS0H) | [Greg Lake](https://open.spotify.com/artist/6Uw88LgaxdanDItfR0JyJ8) | [The Anthology: A Musical Journey](https://open.spotify.com/album/43VmZUbMrvwyENjNIDtsnr) | 3:33 |
+| 86 | [Merry Xmas Everybody](https://open.spotify.com/track/35gOhzCr8ULXThNwjwkdWK) | [Slade](https://open.spotify.com/artist/10n5lhNDoSMUHWLlnST1yw) | [Cum On Feel the Hitz: The Best of Slade](https://open.spotify.com/album/4QwXjT4wUSmG6haKcopT4j) | 3:43 |
 | 87 | [Walking in the Air](https://open.spotify.com/track/1CIWyhjA0BPzl7BltBa5VG) | [Aled Jones](https://open.spotify.com/artist/1GeaYVIXCzBwEbjAvv0NYn) | [Christmas Songs Xmas Tunes Festive Favourites](https://open.spotify.com/album/6oSAtGbM0LE7jCc6ISVSi3) | 3:26 |
 | 88 | [I'll Be Home for Christmas](https://open.spotify.com/track/0EJGgmA2uxiasDM5DmDKL1) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas \(Deluxe Special Edition\)](https://open.spotify.com/album/7uVimUILdzSZG4KKKWToq0) | 4:24 |
 | 89 | [Merry Christmas Everyone](https://open.spotify.com/track/5C7nNvi4nFosUgix8BXlLj) | [Shakin' Stevens](https://open.spotify.com/artist/0wi4yTYlGtEnbGo4ltZTib) | [Hit Collection Edition](https://open.spotify.com/album/0ekM5cTYKpbcD1p9xMAuPI) | 3:43 |

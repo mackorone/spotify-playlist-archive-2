@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-07-23",
-  "description": "\u56fd\u5185\u5916\u306e\u69d8\u3005\u306a\u30b7\u30fc\u30f3\u3068\u5171\u9cf4\u3059\u308b\u65e5\u672c\u306e\u30e9\u30a6\u30c9\u30fb\u30ed\u30c3\u30af\u3092\u7279\u96c6\u3002/  Discover the intensity and emotion resonating through Japan\u2019s hard rock. Cover: Paledusk",
+  "description": "\u56fd\u5185\u5916\u306e\u69d8\u3005\u306a\u30b7\u30fc\u30f3\u3068\u5171\u9cf4\u3059\u308b\u65e5\u672c\u306e\u30e9\u30a6\u30c9\u30fb\u30ed\u30c3\u30af\u3092\u7279\u96c6\u3002/  Discover the intensity and emotion resonating through Japan\u2019s hard rock. Cover: MAN WITH A MISSION",
   "name": "Loud Rock Japan",
   "tracks": [
     {
@@ -1402,7 +1402,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 392866,
       "name": "Crystal of Tears",
       "url": "https://open.spotify.com/track/1dD1Gwp2xNIagHPQgIbQDs"
@@ -2298,6 +2298,24 @@
       "duration_ms": 234766,
       "name": "Firestarter",
       "url": "https://open.spotify.com/track/3PkVsdTPpvE1E9YpyNKybm"
+    },
+    {
+      "album": {
+        "name": "first death",
+        "url": "https://open.spotify.com/album/5j7G3KU13mvuyd6Y9rist2"
+      },
+      "artists": [
+        {
+          "name": "ano",
+          "url": "https://open.spotify.com/artist/7Il739Q5W4yJUYC3hfnX6z"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236386,
+      "name": "first death",
+      "url": "https://open.spotify.com/track/3qoJFHUZLpwI4DnMQ9ncAE"
     },
     {
       "album": {
@@ -3258,7 +3276,7 @@
       ],
       "date_added": "2024-04-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 278433,
       "name": "I'll be there",
       "url": "https://open.spotify.com/track/0lfcOko3BkbcOOQvIJVUG0"
@@ -7756,6 +7774,24 @@
       "duration_ms": 172458,
       "name": "True Self",
       "url": "https://open.spotify.com/track/3x0Uu5KT1NkYa07UpgbS6D"
+    },
+    {
+      "album": {
+        "name": "THE CIRCUS",
+        "url": "https://open.spotify.com/album/0J6HrgbBhe1GGqrkXXLPL6"
+      },
+      "artists": [
+        {
+          "name": "MAN WITH A MISSION",
+          "url": "https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 279000,
+      "name": "Turn The Tables",
+      "url": "https://open.spotify.com/track/3GjWTBz0tT46bljdzIU1Hb"
     },
     {
       "album": {

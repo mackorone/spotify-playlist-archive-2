@@ -1,6 +1,6 @@
 {
   "description": "Good vibes only! Aqu\u00ed solo hay buena vibra.",
-  "num_followers": 431123,
+  "num_followers": 431062,
   "original_name": "Buenas Vibras",
   "owner": {
     "name": "Spotify",
@@ -1547,6 +1547,22 @@
     {
       "added_at": "2026-12-15 00:01:18",
       "album": {
+        "name": "FORAJIDOS",
+        "url": "https://open.spotify.com/album/5oRQWG2GplLWiMA7I1rDzb"
+      },
+      "artists": [
+        {
+          "name": "3AM",
+          "url": "https://open.spotify.com/artist/1LU7BxbUvvuA4eNDdEO22D"
+        }
+      ],
+      "duration_ms": 156000,
+      "name": "COMO T\u00da",
+      "url": "https://open.spotify.com/track/0CvqywquA1KKut69KVSYF2"
+    },
+    {
+      "added_at": "2026-12-15 00:01:18",
+      "album": {
         "name": "Gringa Repartera",
         "url": "https://open.spotify.com/album/32PMfaSuQA6iMKmHWxlQEv"
       },
@@ -1567,22 +1583,6 @@
       "duration_ms": 192903,
       "name": "Gringa Repartera",
       "url": "https://open.spotify.com/track/6gwqBHNEJn2XYcDjAwCvsX"
-    },
-    {
-      "added_at": "2026-12-15 00:01:18",
-      "album": {
-        "name": "FORAJIDOS",
-        "url": "https://open.spotify.com/album/5oRQWG2GplLWiMA7I1rDzb"
-      },
-      "artists": [
-        {
-          "name": "3AM",
-          "url": "https://open.spotify.com/artist/1LU7BxbUvvuA4eNDdEO22D"
-        }
-      ],
-      "duration_ms": 156000,
-      "name": "COMO T\u00da",
-      "url": "https://open.spotify.com/track/0CvqywquA1KKut69KVSYF2"
     },
     {
       "added_at": "2026-12-15 00:01:18",

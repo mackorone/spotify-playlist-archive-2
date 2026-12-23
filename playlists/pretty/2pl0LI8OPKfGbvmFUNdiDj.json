@@ -1,12 +1,12 @@
 {
   "description": "Hand-picked songs by unsigned bands and independent artists. Updated Daily.",
-  "num_followers": 1451,
+  "num_followers": 1449,
   "original_name": "Fresh Sounds From The Underground: Discover Unsigned and Independent Emerging Artists",
   "owner": {
     "name": "pma4real",
     "url": "https://open.spotify.com/user/jasonwaroff"
   },
-  "snapshot_id": "AAAE2RNWh7u5DdpzMlrbvfoAzDqKZigU",
+  "snapshot_id": "AAAE2wYkaFdFr5x1w7HX3YiRltd+rtMG",
   "tracks": [
     {
       "added_at": "2026-06-05 18:13:27",
@@ -43,6 +43,26 @@
       "duration_ms": 169756,
       "name": "Dear Life",
       "url": "https://open.spotify.com/track/1FyM52HTIUHv7sZ8uhkNPN"
+    },
+    {
+      "added_at": "2026-12-22 15:35:13",
+      "album": {
+        "name": "Lying",
+        "url": "https://open.spotify.com/album/2BxTeJNVR1Ve3591Ax2OhF"
+      },
+      "artists": [
+        {
+          "name": "Padre T\u00f3xico",
+          "url": "https://open.spotify.com/artist/5uxLOvJty3MKT7ftXvmTkZ"
+        },
+        {
+          "name": "Skiii",
+          "url": "https://open.spotify.com/artist/0ZEcn782e3S6O9XgaSFHnU"
+        }
+      ],
+      "duration_ms": 144185,
+      "name": "Wake Me Up",
+      "url": "https://open.spotify.com/track/5QX6i5MDJ20xlLn3faJY4G"
     },
     {
       "added_at": "2026-05-21 13:43:31",

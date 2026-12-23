@@ -1,6 +1,6 @@
 {
   "description": "Wyzwania, cele, zadania, spotkania, dedlajny\u2026 ale najpierw kawa.",
-  "num_followers": 113061,
+  "num_followers": 113056,
   "original_name": "... ale najpierw kawa",
   "owner": {
     "name": "Spotify",
@@ -739,22 +739,6 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
-        "name": "A Jak",
-        "url": "https://open.spotify.com/album/79uqUDVizofi4IsC8tXNgw"
-      },
-      "artists": [
-        {
-          "name": "Jeremi Sikorski",
-          "url": "https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw"
-        }
-      ],
-      "duration_ms": 158783,
-      "name": "A Jak",
-      "url": "https://open.spotify.com/track/1IJIUgWX5Z4WTXz7S7CMB6"
-    },
-    {
-      "added_at": "2026-12-11 16:56:07",
-      "album": {
         "name": "CHODZI MI TYLKO O CIEBIE",
         "url": "https://open.spotify.com/album/2kS2LS2LwiWToXKmWl2TBp"
       },
@@ -767,6 +751,22 @@
       "duration_ms": 192000,
       "name": "CHODZI MI TYLKO O CIEBIE",
       "url": "https://open.spotify.com/track/6f89ZxMH2GG7Z4vDPLWFUL"
+    },
+    {
+      "added_at": "2026-12-11 16:56:07",
+      "album": {
+        "name": "A Jak",
+        "url": "https://open.spotify.com/album/79uqUDVizofi4IsC8tXNgw"
+      },
+      "artists": [
+        {
+          "name": "Jeremi Sikorski",
+          "url": "https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw"
+        }
+      ],
+      "duration_ms": 158783,
+      "name": "A Jak",
+      "url": "https://open.spotify.com/track/1IJIUgWX5Z4WTXz7S7CMB6"
     },
     {
       "added_at": "2026-12-11 16:56:07",

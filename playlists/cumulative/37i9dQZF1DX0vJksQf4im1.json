@@ -2751,7 +2751,7 @@
     },
     {
       "album": {
-        "name": "EZ(MNY)",
+        "name": "EZMNY",
         "url": "https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0"
       },
       "artists": [
@@ -2764,19 +2764,19 @@
           "url": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
         },
         {
-          "name": "Joyce Wrice",
-          "url": "https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum"
-        },
-        {
           "name": "Keith Turner",
           "url": "https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh"
+        },
+        {
+          "name": "Joyce Wrice",
+          "url": "https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum"
         }
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 151384,
-      "name": "EZ(MNY)",
+      "name": "EZMNY",
       "url": "https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L"
     },
     {

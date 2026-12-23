@@ -4,7 +4,7 @@
 
 > albums i plan to listen to eventually
 
-1,310 songs - 3 day 12 hr 33 min
+1,313 songs - 3 day 12 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -64,6 +64,7 @@
 | [Ain't That Easy](https://open.spotify.com/track/2yx7XX9v7M6yhm2fBG7K3E) | [D'Angelo](https://open.spotify.com/artist/336vr2M3Va0FjyvB55lJEd) | [Black Messiah](https://open.spotify.com/album/5Hfbag0SsHxafx1SySFSX6) | 4:49 | 2022-01-06 | 2024-08-03 |
 | [Air on a G String](https://open.spotify.com/track/5MV7OsDQMZGHDrdWnHim7O) | [Bassvictim](https://open.spotify.com/artist/7f8ydynRRnrJBqWxevKLcM) | [Basspunk](https://open.spotify.com/album/4Ru8u9idKX3t67U7xCf5QA) | 3:01 | 2026-04-16 |  |
 | [Airbag](https://open.spotify.com/track/7c378mlmubSu7NGkLFa4sN) | [Radiohead](https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb) | [OK Computer](https://open.spotify.com/album/6dVIqQ8qmQ5GBnJ9shOYGE) | 4:47 | 2022-01-11 | 2024-07-03 |
+| [Airforce](https://open.spotify.com/track/2IYmPvpzbZ18yNSajBHStB) | [Worldpeace DMT](https://open.spotify.com/artist/48Nf4afKn9nV8OqgnTP7dV) | [The Velvet Underground & Rowan](https://open.spotify.com/album/49DyveBbRwP91OrmnVosdf) | 1:59 | 2026-12-22 |  |
 | [Alagbon Close](https://open.spotify.com/track/4GSQCm1u2rjFAY5fa3jzqM) | [Fela Kuti](https://open.spotify.com/artist/5CG9X521RDFWCuAhlo6QoR) | [Alagbon Close](https://open.spotify.com/album/7ITClWSnPtE9Nvqy6F8vsy) | 17:01 | 2023-06-14 | 2023-07-09 |
 | [Albatross](https://open.spotify.com/track/60sDbx6WosEmzOy2EwdzkI) | [English Teacher](https://open.spotify.com/artist/5H9IFTRxSICj24uxO15ScU) | [This Could Be Texas](https://open.spotify.com/album/4gd3XcQ7dR37m8GimBfiYT) | 3:14 | 2024-08-19 | 2025-07-25 |
 | [Albatross](https://open.spotify.com/track/1RBDB3HoCxi0w605ZS8FsF) | [Public Image Ltd.](https://open.spotify.com/artist/70MMkLXtue3Edj3RJhJkYp) | [Second Edition](https://open.spotify.com/album/5votrp9PY49suw8xnXqyrm) | 10:38 | 2024-10-10 |  |
@@ -111,6 +112,7 @@
 | [Assata's Code](https://open.spotify.com/track/2aSkCiAqywd3LMmanvsYXi) | [Talib Kweli](https://open.spotify.com/artist/0lEssBAxQl2In4RpaB1C2Y), [Madlib](https://open.spotify.com/artist/5LhTec3c7dcqBvpLRWbMcf), [Diani](https://open.spotify.com/artist/4g4T0gCzryRmUOfYDgrvyD) | [Liberation 2](https://open.spotify.com/album/0zsoWKnMDhi7TgMMST7sYn) | 2:02 | 2024-04-14 |  |
 | [Astral Weeks \- 1999 Remaster](https://open.spotify.com/track/0vz4iTEfsp2lunsRJeMzjj) | [Van Morrison](https://open.spotify.com/artist/44NX2ffIYHr6D4n7RaZF7A) | [Astral Weeks](https://open.spotify.com/album/4pG3bKkbmReDt5QTDn3JDz) | 7:06 | 2022-07-31 | 2023-04-10 |
 | [At Least That's What You Said](https://open.spotify.com/track/263uAmDYMkK8pU07QAnBKe) | [Wilco](https://open.spotify.com/artist/2QoU3awHVdcHS8LrZEKvSM) | [A Ghost Is Born](https://open.spotify.com/album/1RCxMEn5jFeUWbof3vy8oC) | 5:31 | 2026-01-02 | 2026-05-14 |
+| [At Seventeen // werewolf with impulsive borderline personality disorder cracks logic to produce @ the instrument store // mUsIc\_wIlL\_Be\_mY\_PrOfEsSiOn](https://open.spotify.com/track/0IEz1XnqrToyvQ3tRAmoPz) | [friends&](https://open.spotify.com/artist/4KOymwZptTkgXMSg0veycG) | [folx \(abridged\)](https://open.spotify.com/album/5IppWFUBLgU8yaFNY8T9yS) | 2:20 | 2026-12-22 |  |
 | [ATTACKING VERTICAL](https://open.spotify.com/track/1zDPYoaXTejmNtSaOBbPOd) | [femtanyl](https://open.spotify.com/artist/53e9n1LucuH3guikmtv180) | [REACTOR](https://open.spotify.com/album/0EuXXwAyrzBp9FFicvBfsp) | 1:55 | 2025-08-28 | 2025-08-30 |
 | [Auctioneers](https://open.spotify.com/track/38OamTicvJLe8yYnO9E8uy) | [Mickey Hart](https://open.spotify.com/artist/4eh3NWjKDBI81nFl9uhWtU) | [RAMU](https://open.spotify.com/album/7IR0Hl68yWwXDJzTIQnwbn) | 2:41 | 2023-03-23 | 2023-07-09 |
 | [Avamunha](https://open.spotify.com/track/7LrWqc19oooxbYAGm4sLLC) | [Antropoceno](https://open.spotify.com/artist/6GCGVM8PNMDCsWAWiMbmlZ) | [No Ritmo da Terra](https://open.spotify.com/album/53D5gJmRULnIXeI6vFRahB) | 2:17 | 2026-05-08 |  |
@@ -944,6 +946,7 @@
 | [Romeo](https://open.spotify.com/track/0v7pt4A8PaXB95rwaNm1er) | [Xenia Rubinos](https://open.spotify.com/artist/17UUkxLWmRP5P47W5kwVVb) | [Black Terry Cat](https://open.spotify.com/album/7hpaJ75FV7MYcKER1px2Uv) | 0:23 | 2022-12-31 |  |
 | [Room Temperature](https://open.spotify.com/track/6TPTnROcnJQXuAyRDw2qfu) | [Faye Webster](https://open.spotify.com/artist/5szilpXHcwOqnyKLqGco5j) | [Atlanta Millionaires Club](https://open.spotify.com/album/7jXmmQ1gNTXHyTF7uvH4Tn) | 4:04 | 2024-01-16 | 2024-05-20 |
 | [Route 9 Falls](https://open.spotify.com/track/3W3pQ9x7vrash9u6HdJsmD) | [Geologist](https://open.spotify.com/artist/1OU3T32kZ15hIAUwqAjd2m), [D.S.](https://open.spotify.com/artist/2QvOUTt74YgZZ8yGX5zcth) | [A Shaw Deal](https://open.spotify.com/album/0LTgLf33O37dyR6FQX3kaP) | 4:06 | 2025-11-14 |  |
+| [Rowan and Gabriella Present: The Femcels ft\. Explosions](https://open.spotify.com/track/5BdLC7rx26tXy53glMuVNv) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [I Have To Get Hotter](https://open.spotify.com/album/7EA0BJIxzjox8bBpMXSvqF) | 0:40 | 2026-12-22 |  |
 | [Rubber Hand Grip](https://open.spotify.com/track/2Ux9OcbdSOULBQRgZah1cL) | [Roc Marciano](https://open.spotify.com/artist/5X0V59ipZnbvnubW0rQVri), [The Alchemist](https://open.spotify.com/artist/0eVyjRhzZKke2KFYTcDkeu) | [The Elephant Man's Bones](https://open.spotify.com/album/3Kkrsa5dgEgl2fYyO51EEf) | 3:29 | 2022-08-29 |  |
 | [Runner](https://open.spotify.com/track/1OwPxTeIwz4wxdvDSnysgm) | [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm) | [DECIDE](https://open.spotify.com/album/4JDXBZdRPId4devseaAOKH) | 4:18 | 2024-03-26 |  |
 | [Running Up That Hill \(A Deal With God\) \- 2018 Remaster](https://open.spotify.com/track/29d0nY7TzCoi22XBqDQkiP) | [Kate Bush](https://open.spotify.com/artist/1aSxMhuvixZ8h9dK9jIDwL) | [Hounds of Love \(2018 Remaster\)](https://open.spotify.com/album/3OYnManu1Nlxnw9OMng7BH) | 5:00 | 2022-03-17 |  |

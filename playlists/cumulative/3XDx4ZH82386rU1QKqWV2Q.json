@@ -315,6 +315,24 @@
     },
     {
       "album": {
+        "name": "a distant memory",
+        "url": "https://open.spotify.com/album/5PO6cSBZDSbsgwwL41Tcvz"
+      },
+      "artists": [
+        {
+          "name": "VYMVN",
+          "url": "https://open.spotify.com/artist/6x1eUD956FxAtUWADmudQW"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229528,
+      "name": "a distant memory",
+      "url": "https://open.spotify.com/track/5gn94XF5ydkK8kvLInhcWG"
+    },
+    {
+      "album": {
         "name": "A Hidden Message",
         "url": "https://open.spotify.com/album/6zy8IMJFCTGevZsLm80MSR"
       },
@@ -4188,7 +4206,7 @@
       ],
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-05",
+      "date_removed": null,
       "duration_ms": 196363,
       "name": "Don't Let Me Go",
       "url": "https://open.spotify.com/track/7qKkHYGRoI8VNxHE0f0oWQ"
@@ -5528,6 +5546,24 @@
       "duration_ms": 111714,
       "name": "Flexin",
       "url": "https://open.spotify.com/track/0COMr56mZCBqBVIo1QXl9b"
+    },
+    {
+      "album": {
+        "name": "Flight M25-16",
+        "url": "https://open.spotify.com/album/5OykagSfXV4bl6S1wf1ocD"
+      },
+      "artists": [
+        {
+          "name": "Synth World",
+          "url": "https://open.spotify.com/artist/3gsJy0xOPjaF4X6rp5MIRA"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 284578,
+      "name": "Flight M25-16",
+      "url": "https://open.spotify.com/track/2tPQgbHwsYkl2AdadbzN5e"
     },
     {
       "album": {
@@ -7011,6 +7047,24 @@
     },
     {
       "album": {
+        "name": "HIGH",
+        "url": "https://open.spotify.com/album/2KzOhs3vmBV7p3dn009dUF"
+      },
+      "artists": [
+        {
+          "name": "I AM ABLE",
+          "url": "https://open.spotify.com/artist/6Vw6Zq570sdqdA4xhHuaDG"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164102,
+      "name": "HIGH",
+      "url": "https://open.spotify.com/track/5ofKaMEeOrTB9yGC94jiYB"
+    },
+    {
+      "album": {
         "name": "VIOLATE",
         "url": "https://open.spotify.com/album/5xw5CMOetHxOffA9AYp3gP"
       },
@@ -7288,7 +7342,7 @@
       ],
       "date_added": "2026-03-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-01",
+      "date_removed": null,
       "duration_ms": 238285,
       "name": "HONOR",
       "url": "https://open.spotify.com/track/0ZXKC65eqjO85djlcZ8nEA"
@@ -7692,6 +7746,24 @@
       "duration_ms": 136421,
       "name": "Igris",
       "url": "https://open.spotify.com/track/0zeU3q7heGPIZQfcwx8Wnk"
+    },
+    {
+      "album": {
+        "name": "Im Goin In",
+        "url": "https://open.spotify.com/album/6SGQyKzeqiQNs9uKMC7DRN"
+      },
+      "artists": [
+        {
+          "name": "Chiqui",
+          "url": "https://open.spotify.com/artist/7rdYSvm81IWbYvFENPnxRc"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170736,
+      "name": "Im Goin In",
+      "url": "https://open.spotify.com/track/1ohX3V9g91HPRCrUaYdOOE"
     },
     {
       "album": {
@@ -10112,6 +10184,24 @@
       "duration_ms": 253118,
       "name": "Mi Amparo",
       "url": "https://open.spotify.com/track/0qdfs2RCouaZ1hu8kbeSeC"
+    },
+    {
+      "album": {
+        "name": "Miami",
+        "url": "https://open.spotify.com/album/7cuC3B8BA449TQZoiy3gqD"
+      },
+      "artists": [
+        {
+          "name": "Exoverse",
+          "url": "https://open.spotify.com/artist/2Cu7kmNLUk28u9OoczkFOq"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221698,
+      "name": "Miami",
+      "url": "https://open.spotify.com/track/1xha5gPXeLe1KFbJ54vZJs"
     },
     {
       "album": {
@@ -15142,6 +15232,24 @@
       "duration_ms": 177500,
       "name": "Synchronise",
       "url": "https://open.spotify.com/track/7D249reAzhquv1304u0fyN"
+    },
+    {
+      "album": {
+        "name": "SYSTEM FAILURE",
+        "url": "https://open.spotify.com/album/715czxgGy9wgBFcvJZj6M1"
+      },
+      "artists": [
+        {
+          "name": "BLAOW!",
+          "url": "https://open.spotify.com/artist/6TW9Zc8SDwtueBDeJf6TYY"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195428,
+      "name": "SYSTEM FAILURE",
+      "url": "https://open.spotify.com/track/7ngkpD0INzWLqqtOd5uUvb"
     },
     {
       "album": {

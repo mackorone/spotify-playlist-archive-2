@@ -1,6 +1,6 @@
 {
   "description": "From Annakili to Viduthalai - all the essential tracks of Isaignani!",
-  "num_followers": 111815,
+  "num_followers": 111817,
   "original_name": "Raaja Rules!",
   "owner": {
     "name": "Spotify",
@@ -271,26 +271,6 @@
     {
       "added_at": "2021-11-01 22:30:53",
       "album": {
-        "name": "Heyram (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5qhBG5YYYn9qeI6mDjeGii"
-      },
-      "artists": [
-        {
-          "name": "Hariharan",
-          "url": "https://open.spotify.com/artist/2NoJ7NuNs9nyj8Thoh1kbu"
-        },
-        {
-          "name": "Asha Bhosle",
-          "url": "https://open.spotify.com/artist/5as8A4G47Ohu9NSWs3Je8U"
-        }
-      ],
-      "duration_ms": 288000,
-      "name": "Nee Partha",
-      "url": "https://open.spotify.com/track/2Hf0Puh1w4HvTae2HSw6Hu"
-    },
-    {
-      "added_at": "2021-11-01 22:30:53",
-      "album": {
         "name": "Dharma Yuddham",
         "url": "https://open.spotify.com/album/6X627ysKKxwE41IRs77eqA"
       },
@@ -307,6 +287,26 @@
       "duration_ms": 277866,
       "name": "Aagaya Gangai",
       "url": "https://open.spotify.com/track/40wjCZ5O3zFufifZnFaC8R"
+    },
+    {
+      "added_at": "2021-11-01 22:30:53",
+      "album": {
+        "name": "Heyram (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5qhBG5YYYn9qeI6mDjeGii"
+      },
+      "artists": [
+        {
+          "name": "Hariharan",
+          "url": "https://open.spotify.com/artist/2NoJ7NuNs9nyj8Thoh1kbu"
+        },
+        {
+          "name": "Asha Bhosle",
+          "url": "https://open.spotify.com/artist/5as8A4G47Ohu9NSWs3Je8U"
+        }
+      ],
+      "duration_ms": 288000,
+      "name": "Nee Partha",
+      "url": "https://open.spotify.com/track/2Hf0Puh1w4HvTae2HSw6Hu"
     },
     {
       "added_at": "2021-11-01 22:30:53",
@@ -643,22 +643,18 @@
     {
       "added_at": "2021-11-01 22:30:53",
       "album": {
-        "name": "Alaigal Oyvatillai",
-        "url": "https://open.spotify.com/album/2cpLv2lXTNVrJBJDvQKNn8"
+        "name": "Ellame En Rasathan",
+        "url": "https://open.spotify.com/album/5t2sZXGhWES7W1WW08NVQ6"
       },
       "artists": [
         {
-          "name": "Sasi Rekha",
-          "url": "https://open.spotify.com/artist/2bwd4sVqESbvrVsTcQDkYI"
-        },
-        {
-          "name": "Ilaiyaraaja",
-          "url": "https://open.spotify.com/artist/3m49WVMU4zCkaVEKb8kFW7"
+          "name": "Vadivelu",
+          "url": "https://open.spotify.com/artist/4SlCFtxWUAnjCBqoq4zeS5"
         }
       ],
-      "duration_ms": 241373,
-      "name": "Viziyil Vizhundu",
-      "url": "https://open.spotify.com/track/1dckrQHKxqwZRo4gMlH3j0"
+      "duration_ms": 290986,
+      "name": "Ettanaa",
+      "url": "https://open.spotify.com/track/79mKPex0ciNzaiWaO32FxD"
     },
     {
       "added_at": "2021-11-01 22:30:53",
@@ -679,22 +675,6 @@
     {
       "added_at": "2021-11-01 22:30:53",
       "album": {
-        "name": "Ellame En Rasathan",
-        "url": "https://open.spotify.com/album/5t2sZXGhWES7W1WW08NVQ6"
-      },
-      "artists": [
-        {
-          "name": "Vadivelu",
-          "url": "https://open.spotify.com/artist/4SlCFtxWUAnjCBqoq4zeS5"
-        }
-      ],
-      "duration_ms": 290986,
-      "name": "Ettanaa",
-      "url": "https://open.spotify.com/track/79mKPex0ciNzaiWaO32FxD"
-    },
-    {
-      "added_at": "2021-11-01 22:30:53",
-      "album": {
         "name": "Bhadrakali",
         "url": "https://open.spotify.com/album/00O47qK3hv5A01S7NiJxYS"
       },
@@ -711,6 +691,26 @@
       "duration_ms": 283240,
       "name": "Kannan Oru",
       "url": "https://open.spotify.com/track/6zodeKMHzrHrggwF7nhNX1"
+    },
+    {
+      "added_at": "2021-11-01 22:30:53",
+      "album": {
+        "name": "Alaigal Oyvatillai",
+        "url": "https://open.spotify.com/album/2cpLv2lXTNVrJBJDvQKNn8"
+      },
+      "artists": [
+        {
+          "name": "Sasi Rekha",
+          "url": "https://open.spotify.com/artist/2bwd4sVqESbvrVsTcQDkYI"
+        },
+        {
+          "name": "Ilaiyaraaja",
+          "url": "https://open.spotify.com/artist/3m49WVMU4zCkaVEKb8kFW7"
+        }
+      ],
+      "duration_ms": 241373,
+      "name": "Viziyil Vizhundu",
+      "url": "https://open.spotify.com/track/1dckrQHKxqwZRo4gMlH3j0"
     },
     {
       "added_at": "2021-11-01 22:30:53",
@@ -1143,6 +1143,26 @@
     {
       "added_at": "2021-11-01 22:30:53",
       "album": {
+        "name": "Karakattakkaran (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/276dZIoxaHPWN0Sa38HyPG"
+      },
+      "artists": [
+        {
+          "name": "Mano",
+          "url": "https://open.spotify.com/artist/3NzhVoa20crNtp1p4zE8um"
+        },
+        {
+          "name": "K. S. Chithra",
+          "url": "https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH"
+        }
+      ],
+      "duration_ms": 272272,
+      "name": "Kudagu Malai",
+      "url": "https://open.spotify.com/track/4SddiwGbqImsLWMtscgp8g"
+    },
+    {
+      "added_at": "2021-11-01 22:30:53",
+      "album": {
         "name": "Vaidehi Kathirunthal (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/4a6YPb1fQA24m23yJTlFoe"
       },
@@ -1323,8 +1343,8 @@
     {
       "added_at": "2021-11-01 22:30:53",
       "album": {
-        "name": "Karakattakkaran (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/276dZIoxaHPWN0Sa38HyPG"
+        "name": "Chembaruthi",
+        "url": "https://open.spotify.com/album/5ztp5QLPlMZP4BSQt0kVUu"
       },
       "artists": [
         {
@@ -1332,13 +1352,13 @@
           "url": "https://open.spotify.com/artist/3NzhVoa20crNtp1p4zE8um"
         },
         {
-          "name": "K. S. Chithra",
-          "url": "https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH"
+          "name": "S. Janaki",
+          "url": "https://open.spotify.com/artist/5Xpg6PBSUOoho2lI9qLjiu"
         }
       ],
-      "duration_ms": 272272,
-      "name": "Kudagu Malai",
-      "url": "https://open.spotify.com/track/4SddiwGbqImsLWMtscgp8g"
+      "duration_ms": 302775,
+      "name": "Nila Kayum",
+      "url": "https://open.spotify.com/track/17i9gJP9iPpLIWgeBw7JpQ"
     },
     {
       "added_at": "2021-11-01 22:30:53",
@@ -1415,8 +1435,8 @@
     {
       "added_at": "2021-11-01 22:30:53",
       "album": {
-        "name": "Chembaruthi",
-        "url": "https://open.spotify.com/album/5ztp5QLPlMZP4BSQt0kVUu"
+        "name": "Nayagan (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/6tvR1AlRK1z0nw0o7XuRyl"
       },
       "artists": [
         {
@@ -1424,13 +1444,13 @@
           "url": "https://open.spotify.com/artist/3NzhVoa20crNtp1p4zE8um"
         },
         {
-          "name": "S. Janaki",
-          "url": "https://open.spotify.com/artist/5Xpg6PBSUOoho2lI9qLjiu"
+          "name": "K. S. Chithra",
+          "url": "https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH"
         }
       ],
-      "duration_ms": 302775,
-      "name": "Nila Kayum",
-      "url": "https://open.spotify.com/track/17i9gJP9iPpLIWgeBw7JpQ"
+      "duration_ms": 272272,
+      "name": "Nee Oru Kadhal Sangeetham",
+      "url": "https://open.spotify.com/track/4GPl8BuAnuYFh53THLWHl6"
     },
     {
       "added_at": "2021-11-01 22:30:53",
@@ -1511,22 +1531,18 @@
     {
       "added_at": "2021-11-01 22:30:53",
       "album": {
-        "name": "Nayagan (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/6tvR1AlRK1z0nw0o7XuRyl"
+        "name": "Vikram (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/2e0ISrWjj9fJZnAKV6S0o5"
       },
       "artists": [
         {
-          "name": "Mano",
-          "url": "https://open.spotify.com/artist/3NzhVoa20crNtp1p4zE8um"
-        },
-        {
-          "name": "K. S. Chithra",
-          "url": "https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH"
+          "name": "Kamal Haasan",
+          "url": "https://open.spotify.com/artist/5asJ8jtjk36r5PW5upyJm6"
         }
       ],
-      "duration_ms": 272272,
-      "name": "Nee Oru Kadhal Sangeetham",
-      "url": "https://open.spotify.com/track/4GPl8BuAnuYFh53THLWHl6"
+      "duration_ms": 254254,
+      "name": "Vikram Vikram",
+      "url": "https://open.spotify.com/track/6iUI6Hqb8AqWbE8KlpX5BS"
     },
     {
       "added_at": "2021-11-01 22:30:53",
@@ -1543,22 +1559,6 @@
       "duration_ms": 264803,
       "name": "Yedhedho Ennam Valarthen",
       "url": "https://open.spotify.com/track/0vi6Hw0TXPFuytrjd1HL7X"
-    },
-    {
-      "added_at": "2021-11-01 22:30:53",
-      "album": {
-        "name": "Vikram (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/2e0ISrWjj9fJZnAKV6S0o5"
-      },
-      "artists": [
-        {
-          "name": "Kamal Haasan",
-          "url": "https://open.spotify.com/artist/5asJ8jtjk36r5PW5upyJm6"
-        }
-      ],
-      "duration_ms": 254254,
-      "name": "Vikram Vikram",
-      "url": "https://open.spotify.com/track/6iUI6Hqb8AqWbE8KlpX5BS"
     },
     {
       "added_at": "2021-11-01 22:30:53",
@@ -1631,26 +1631,6 @@
     {
       "added_at": "2021-11-01 22:30:53",
       "album": {
-        "name": "Sakthivel (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3NJ0S5vBfJxkGvYRBhGvaZ"
-      },
-      "artists": [
-        {
-          "name": "Arunmozhi",
-          "url": "https://open.spotify.com/artist/3mCRya0mLtW9bljPonCX5f"
-        },
-        {
-          "name": "Swarnalatha",
-          "url": "https://open.spotify.com/artist/7N0SBLJFpCyQSsv4MfRJ5d"
-        }
-      ],
-      "duration_ms": 304400,
-      "name": "Malligai Mottu",
-      "url": "https://open.spotify.com/track/1NsfymKYTr0g5VFgyzGjqZ"
-    },
-    {
-      "added_at": "2021-11-01 22:30:53",
-      "album": {
         "name": "Devar Magan",
         "url": "https://open.spotify.com/album/5o3RgTQpbSjQeMvVlpXeU6"
       },
@@ -1667,6 +1647,26 @@
       "duration_ms": 209031,
       "name": "Inji Idupazhagi",
       "url": "https://open.spotify.com/track/4LSvEyv1uzh8i80fTeJ4GB"
+    },
+    {
+      "added_at": "2021-11-01 22:30:53",
+      "album": {
+        "name": "Sakthivel (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3NJ0S5vBfJxkGvYRBhGvaZ"
+      },
+      "artists": [
+        {
+          "name": "Arunmozhi",
+          "url": "https://open.spotify.com/artist/3mCRya0mLtW9bljPonCX5f"
+        },
+        {
+          "name": "Swarnalatha",
+          "url": "https://open.spotify.com/artist/7N0SBLJFpCyQSsv4MfRJ5d"
+        }
+      ],
+      "duration_ms": 304400,
+      "name": "Malligai Mottu",
+      "url": "https://open.spotify.com/track/1NsfymKYTr0g5VFgyzGjqZ"
     },
     {
       "added_at": "2021-11-01 22:30:53",
@@ -1723,6 +1723,22 @@
     {
       "added_at": "2021-11-01 22:30:53",
       "album": {
+        "name": "Apoorva Sagodharargal (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/4tXTIbf7lrJiqHrlZK31yL"
+      },
+      "artists": [
+        {
+          "name": "Kamal Haasan",
+          "url": "https://open.spotify.com/artist/5asJ8jtjk36r5PW5upyJm6"
+        }
+      ],
+      "duration_ms": 370803,
+      "name": "Raja Kaiya Vachchaa",
+      "url": "https://open.spotify.com/track/5fBqAKCOg562VCO65kPwZg"
+    },
+    {
+      "added_at": "2021-11-01 22:30:53",
+      "album": {
         "name": "Kummi Pattu",
         "url": "https://open.spotify.com/album/71g0liavxNz2srhPxLQZMQ"
       },
@@ -1739,22 +1755,6 @@
       "duration_ms": 302044,
       "name": "Adi Aasa Machan-Duet",
       "url": "https://open.spotify.com/track/43aX3xvtP1EWRIqT2FDoOu"
-    },
-    {
-      "added_at": "2021-11-01 22:30:53",
-      "album": {
-        "name": "Apoorva Sagodharargal (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/4tXTIbf7lrJiqHrlZK31yL"
-      },
-      "artists": [
-        {
-          "name": "Kamal Haasan",
-          "url": "https://open.spotify.com/artist/5asJ8jtjk36r5PW5upyJm6"
-        }
-      ],
-      "duration_ms": 370803,
-      "name": "Raja Kaiya Vachchaa",
-      "url": "https://open.spotify.com/track/5fBqAKCOg562VCO65kPwZg"
     },
     {
       "added_at": "2021-11-01 22:30:53",
@@ -1843,26 +1843,6 @@
     {
       "added_at": "2021-11-01 22:30:53",
       "album": {
-        "name": "Punnagai Mannan (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5K7oR20uqdI0UTffVwXsR6"
-      },
-      "artists": [
-        {
-          "name": "Vani Jairam",
-          "url": "https://open.spotify.com/artist/17Jj3Xia6crs4OatDEpuMR"
-        },
-        {
-          "name": "P. Jayachandran",
-          "url": "https://open.spotify.com/artist/2HujlDCi1ggnUSdfgipUxE"
-        }
-      ],
-      "duration_ms": 420284,
-      "name": "Kavithai Kelungal Karuvil",
-      "url": "https://open.spotify.com/track/7aIT2qjuakAjsiIxp4eVqP"
-    },
-    {
-      "added_at": "2021-11-01 22:30:53",
-      "album": {
         "name": "Michael Madana Kama Rajan (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/0szS55YRSZwrfNQrD1FoGs"
       },
@@ -1879,6 +1859,26 @@
       "duration_ms": 315010,
       "name": "Sundhari Neeyum Sundharan Njanum",
       "url": "https://open.spotify.com/track/2EFMxVVT7hykww7WqBnLEs"
+    },
+    {
+      "added_at": "2021-11-01 22:30:53",
+      "album": {
+        "name": "Punnagai Mannan (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5K7oR20uqdI0UTffVwXsR6"
+      },
+      "artists": [
+        {
+          "name": "Vani Jairam",
+          "url": "https://open.spotify.com/artist/17Jj3Xia6crs4OatDEpuMR"
+        },
+        {
+          "name": "P. Jayachandran",
+          "url": "https://open.spotify.com/artist/2HujlDCi1ggnUSdfgipUxE"
+        }
+      ],
+      "duration_ms": 420284,
+      "name": "Kavithai Kelungal Karuvil",
+      "url": "https://open.spotify.com/track/7aIT2qjuakAjsiIxp4eVqP"
     },
     {
       "added_at": "2021-11-01 22:30:53",
@@ -2608,33 +2608,29 @@
           "url": "https://open.spotify.com/artist/2wPsNCwhEGb0KvChZ5DD52"
         },
         {
-          "name": "S. Janaki",
-          "url": "https://open.spotify.com/artist/5Xpg6PBSUOoho2lI9qLjiu"
+          "name": "K. S. Chithra",
+          "url": "https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH"
         }
       ],
-      "duration_ms": 279849,
-      "name": "Thoongatha Vizhigal",
-      "url": "https://open.spotify.com/track/0HIs9UjvDVsL2gqlb6we5z"
+      "duration_ms": 278883,
+      "name": "Vaa Vaa Anbe Anbe",
+      "url": "https://open.spotify.com/track/3ADvodp8YSfwO5bVlEKCKT"
     },
     {
       "added_at": "2021-11-01 22:30:53",
       "album": {
-        "name": "Vettri Vizhaa (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/4B9wkh8i4A5AfLFIjsXhcP"
+        "name": "Agni Natchathiram (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1dIHkmJaWC5MBXzpHqZ9b3"
       },
       "artists": [
         {
           "name": "S. Janaki",
           "url": "https://open.spotify.com/artist/5Xpg6PBSUOoho2lI9qLjiu"
-        },
-        {
-          "name": "S. P. Balasubrahmanyam",
-          "url": "https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8"
         }
       ],
-      "duration_ms": 270346,
-      "name": "Thathom Talangu",
-      "url": "https://open.spotify.com/track/3UsMoi0KXL7EJ4U01cpQqp"
+      "duration_ms": 264359,
+      "name": "Oru Poonga Vanam",
+      "url": "https://open.spotify.com/track/5KbUwJAqOjiNw59xOjMz6Q"
     },
     {
       "added_at": "2022-03-29 06:20:24",
@@ -2708,29 +2704,33 @@
           "url": "https://open.spotify.com/artist/2wPsNCwhEGb0KvChZ5DD52"
         },
         {
-          "name": "K. S. Chithra",
-          "url": "https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH"
+          "name": "S. Janaki",
+          "url": "https://open.spotify.com/artist/5Xpg6PBSUOoho2lI9qLjiu"
         }
       ],
-      "duration_ms": 278883,
-      "name": "Vaa Vaa Anbe Anbe",
-      "url": "https://open.spotify.com/track/3ADvodp8YSfwO5bVlEKCKT"
+      "duration_ms": 279849,
+      "name": "Thoongatha Vizhigal",
+      "url": "https://open.spotify.com/track/0HIs9UjvDVsL2gqlb6we5z"
     },
     {
       "added_at": "2021-11-01 22:30:53",
       "album": {
-        "name": "Agni Natchathiram (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/1dIHkmJaWC5MBXzpHqZ9b3"
+        "name": "Vettri Vizhaa (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/4B9wkh8i4A5AfLFIjsXhcP"
       },
       "artists": [
         {
           "name": "S. Janaki",
           "url": "https://open.spotify.com/artist/5Xpg6PBSUOoho2lI9qLjiu"
+        },
+        {
+          "name": "S. P. Balasubrahmanyam",
+          "url": "https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8"
         }
       ],
-      "duration_ms": 264359,
-      "name": "Oru Poonga Vanam",
-      "url": "https://open.spotify.com/track/5KbUwJAqOjiNw59xOjMz6Q"
+      "duration_ms": 270346,
+      "name": "Thathom Talangu",
+      "url": "https://open.spotify.com/track/3UsMoi0KXL7EJ4U01cpQqp"
     },
     {
       "added_at": "2022-03-29 06:20:24",
@@ -2813,24 +2813,20 @@
       "url": "https://open.spotify.com/track/4iOJpwsMIbsuKLpsa8pTUq"
     },
     {
-      "added_at": "2022-03-29 06:20:24",
+      "added_at": "2021-11-01 22:30:53",
       "album": {
-        "name": "Aanandha Kummi (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/2W9Pl8tGp2vKFf6hAIgXiA"
+        "name": "Agni Natchathiram (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1dIHkmJaWC5MBXzpHqZ9b3"
       },
       "artists": [
         {
           "name": "S. Janaki",
           "url": "https://open.spotify.com/artist/5Xpg6PBSUOoho2lI9qLjiu"
-        },
-        {
-          "name": "S. P. Sailaja",
-          "url": "https://open.spotify.com/artist/0w1zspBrCXnMx8CcB1WR31"
         }
       ],
-      "duration_ms": 274860,
-      "name": "Oru Kili Uruguthu",
-      "url": "https://open.spotify.com/track/24Cl3MgSNdYnOSUBUZkRLY"
+      "duration_ms": 266997,
+      "name": "Roja Poo Adivanthathu",
+      "url": "https://open.spotify.com/track/1blB6xazIV1JDj1ch64Gq9"
     },
     {
       "added_at": "2021-11-01 22:30:53",

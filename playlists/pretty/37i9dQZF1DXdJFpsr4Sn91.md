@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 
 > Nousussa olevat hitit\. 🌪️
 
-[Spotify](https://open.spotify.com/user/spotify) - 58,976 likes - 50 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 58,964 likes - 50 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -41,9 +41,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 | 31 | [Ne varotti sust](https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF) | [jambo](https://open.spotify.com/artist/1fy2OEMI7TX9ayBKxErHK0) | [Ne varotti sust](https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK) | 2:57 |
 | 32 | [Mä nautin](https://open.spotify.com/track/2aDIZo4JlcfE4xzrEUhEzw) | [Senya](https://open.spotify.com/artist/49OC47dLyKYSl2EPaZLUaO) | [Mä nautin](https://open.spotify.com/album/6NdaH9R08mFvjSMscSJA0C) | 3:15 |
 | 33 | [summer's over](https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI) | [finnjävel](https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT) | [marras](https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst) | 3:27 |
-| 34 | [W](https://open.spotify.com/track/2vrAiDBNyQA040lLd9cs6z) | [Alina Burnet](https://open.spotify.com/artist/6pBVcV1vX0IUU9Rr1xtB2J) | [W](https://open.spotify.com/album/2kfSV0m5oSJe7N7FKlZIgs) | 2:15 |
-| 35 | [En ole terapeutti, mutta voin kuunnella \(feat\. Ida Paul\)](https://open.spotify.com/track/5VAsyawAir1oMpDVXhkoAg) | [Keko Salata](https://open.spotify.com/artist/18KcOgLds5SUgIpQIveiJN), [Ida Paul](https://open.spotify.com/artist/69pjn3Oxt0azUYEw9NE4S0) | [En ole terapeutti, mutta voin kuunnella \(feat\. Ida Paul\)](https://open.spotify.com/album/7thuRe8swBOBt3UEgV6gbZ) | 2:43 |
-| 36 | [BRATZIT](https://open.spotify.com/track/5vDouridCzcpAacDJWOabI) | [Victor Nordis](https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp), [S4RA](https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB) | [BRATZIT](https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC) | 2:21 |
+| 34 | [BRATZIT](https://open.spotify.com/track/5vDouridCzcpAacDJWOabI) | [Victor Nordis](https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp), [S4RA](https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB) | [BRATZIT](https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC) | 2:21 |
+| 35 | [W](https://open.spotify.com/track/2vrAiDBNyQA040lLd9cs6z) | [Alina Burnet](https://open.spotify.com/artist/6pBVcV1vX0IUU9Rr1xtB2J) | [W](https://open.spotify.com/album/2kfSV0m5oSJe7N7FKlZIgs) | 2:15 |
+| 36 | [En ole terapeutti, mutta voin kuunnella \(feat\. Ida Paul\)](https://open.spotify.com/track/5VAsyawAir1oMpDVXhkoAg) | [Keko Salata](https://open.spotify.com/artist/18KcOgLds5SUgIpQIveiJN), [Ida Paul](https://open.spotify.com/artist/69pjn3Oxt0azUYEw9NE4S0) | [En ole terapeutti, mutta voin kuunnella \(feat\. Ida Paul\)](https://open.spotify.com/album/7thuRe8swBOBt3UEgV6gbZ) | 2:43 |
 | 37 | [Lapsuudensankari](https://open.spotify.com/track/16KLqW6EqlPiGliBO1IdfY) | [KAUKUA](https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ) | [Lapsuudensankari](https://open.spotify.com/album/3cLY8rCIQiFvmHnOqEZIGn) | 2:35 |
 | 38 | [DJ sai mut rakastumaan](https://open.spotify.com/track/244CFRXiL4LZQinQkq8d83) | [AB](https://open.spotify.com/artist/76sQrG5TTCfEKDqFhc2zWm), [Karri Koira](https://open.spotify.com/artist/1sQJfOZnTxWUPFb2wjgba5) | [DJ sai mut rakastumaan](https://open.spotify.com/album/68tBwtHbYvRQXMGHydJRtL) | 2:54 |
 | 39 | [Ei rakastuta ikinä](https://open.spotify.com/track/2dTtoCWrVhb8qDXcbavZ7J) | [Diya](https://open.spotify.com/artist/7aVx10WNIKLScTvZm7oNk5), [Ella Herold](https://open.spotify.com/artist/7sokmrbjchlLzeqcOrX9aM) | [Ei rakastuta ikinä](https://open.spotify.com/album/4PPaurLOAgdSJY08vbRQgn) | 2:54 |

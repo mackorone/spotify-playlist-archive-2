@@ -1,6 +1,6 @@
 {
   "description": "The newest r&b drops, every week. Cover: Ty Dolla $ign, Joyce Wrice and Keith Turner",
-  "num_followers": 1120922,
+  "num_followers": 1120878,
   "original_name": "R&B Weekly",
   "owner": {
     "name": "Spotify",
@@ -11,7 +11,7 @@
     {
       "added_at": "2026-12-18 06:08:02",
       "album": {
-        "name": "EZ(MNY)",
+        "name": "EZMNY",
         "url": "https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0"
       },
       "artists": [
@@ -24,16 +24,16 @@
           "url": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
         },
         {
-          "name": "Joyce Wrice",
-          "url": "https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum"
-        },
-        {
           "name": "Keith Turner",
           "url": "https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh"
+        },
+        {
+          "name": "Joyce Wrice",
+          "url": "https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum"
         }
       ],
       "duration_ms": 151384,
-      "name": "EZ(MNY)",
+      "name": "EZMNY",
       "url": "https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L"
     },
     {

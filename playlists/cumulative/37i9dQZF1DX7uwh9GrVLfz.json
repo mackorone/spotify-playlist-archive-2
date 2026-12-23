@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-15",
-  "description": "The legendary classics meet the newest cutting edge. This is Japanese punk. / \u30ec\u30b8\u30a7\u30f3\u30c9\u3082\u65b0\u4e16\u4ee3\u3082\u4e00\u3064\u306e\u53eb\u3073\u306b\u3002\u9032\u5316\u3057\u7d9a\u3051\u308b\u65e5\u672c\u306e\u30d1\u30f3\u30af\u30fb\u30ed\u30c3\u30af\u3092\u7279\u96c6\u3002Cover: SpecialThanks",
+  "description": "This is Japanese punk. / \u9032\u5316\u3057\u7d9a\u3051\u308b\u65e5\u672c\u306e\u30d1\u30f3\u30af\u30fb\u30ed\u30c3\u30af\u3092\u7279\u96c6\u3002Cover: Sezko",
   "name": "Punk Japan",
   "tracks": [
     {
@@ -4245,6 +4245,24 @@
     },
     {
       "album": {
+        "name": "I Don't Care About Christmas (Anymore)",
+        "url": "https://open.spotify.com/album/7MzjIINRu0JR7Bn6dkDxaC"
+      },
+      "artists": [
+        {
+          "name": "KUZIRA",
+          "url": "https://open.spotify.com/artist/3BPlRvUsbJdNM0nM8wqmbV"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208212,
+      "name": "I Don't Care About Christmas (Anymore)",
+      "url": "https://open.spotify.com/track/5vlKQu7UcXnDTndinUniF5"
+    },
+    {
+      "album": {
         "name": "Space/Range",
         "url": "https://open.spotify.com/album/36k15NB2Ksjq811w7N55nX"
       },
@@ -5398,6 +5416,24 @@
       "duration_ms": 268312,
       "name": "Let's make music!",
       "url": "https://open.spotify.com/track/75dDuJ9YqoBuSpbiCUmdQA"
+    },
+    {
+      "album": {
+        "name": "Liar",
+        "url": "https://open.spotify.com/album/3yJ4Sz1SWvIlF0WijxUR7s"
+      },
+      "artists": [
+        {
+          "name": "Sezko",
+          "url": "https://open.spotify.com/artist/23nBdACF9zHkfIGpuTNshj"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169200,
+      "name": "Liar",
+      "url": "https://open.spotify.com/track/2Z8MhHrvVZrLYUuHLHjDDO"
     },
     {
       "album": {
@@ -10086,7 +10122,7 @@
       ],
       "date_added": "2025-07-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 139773,
       "name": "Suffer",
       "url": "https://open.spotify.com/track/3wBJ9ZwrL74MC4IjfUwrBb"
@@ -11388,7 +11424,7 @@
       ],
       "date_added": "2026-06-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 170204,
       "name": "Voodoo Go To Zoo",
       "url": "https://open.spotify.com/track/0psvBjhuemuy6XCJPiA5Zd"
@@ -13906,7 +13942,7 @@
       ],
       "date_added": "2022-05-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 260146,
       "name": "\u30d2\u30c8\u30ea\u30bb\u30ab\u30a4",
       "url": "https://open.spotify.com/track/5SmwhHaS2hK13aL6oDVZYD"
@@ -16178,6 +16214,24 @@
       "duration_ms": 129000,
       "name": "\u72ac\u755c\u751f",
       "url": "https://open.spotify.com/track/61BcQ7Am8RNvmeRs06vMM6"
+    },
+    {
+      "album": {
+        "name": "\u732b\u3068\u30b9\u30fc\u30b5\u30a4\u30c9",
+        "url": "https://open.spotify.com/album/6bQiqwwPimBbItDVv07QfC"
+      },
+      "artists": [
+        {
+          "name": "Junkie Machine",
+          "url": "https://open.spotify.com/artist/5BfF2YBB2XBuab84jOX7Sg"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244714,
+      "name": "\u732b\u3068\u30b9\u30fc\u30b5\u30a4\u30c9",
+      "url": "https://open.spotify.com/track/1eg9TUTA2ybWzgjUOYrBMC"
     },
     {
       "album": {

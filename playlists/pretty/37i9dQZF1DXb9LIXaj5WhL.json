@@ -1,6 +1,6 @@
 {
   "description": "90s acoustics, mellow hits, and classic unplugged versions.",
-  "num_followers": 2443647,
+  "num_followers": 2443620,
   "original_name": "90s Acoustic",
   "owner": {
     "name": "Spotify",
@@ -251,22 +251,6 @@
     {
       "added_at": "2024-07-05 21:46:01",
       "album": {
-        "name": "Third Eye Blind",
-        "url": "https://open.spotify.com/album/2gToC0XAblE9h3UZD6aAaQ"
-      },
-      "artists": [
-        {
-          "name": "Third Eye Blind",
-          "url": "https://open.spotify.com/artist/6TcnmlCSxihzWOQJ8k0rNS"
-        }
-      ],
-      "duration_ms": 253413,
-      "name": "How's It Going to Be",
-      "url": "https://open.spotify.com/track/3Uvx1TO0Kg5HgGPk58lHXv"
-    },
-    {
-      "added_at": "2024-07-05 21:46:01",
-      "album": {
         "name": "Grace",
         "url": "https://open.spotify.com/album/7yQtjAjhtNi76KRu05XWFS"
       },
@@ -279,6 +263,22 @@
       "duration_ms": 413813,
       "name": "Hallelujah",
       "url": "https://open.spotify.com/track/3pRaLNL3b8x5uBOcsgvdqM"
+    },
+    {
+      "added_at": "2024-07-05 21:46:01",
+      "album": {
+        "name": "Third Eye Blind",
+        "url": "https://open.spotify.com/album/2gToC0XAblE9h3UZD6aAaQ"
+      },
+      "artists": [
+        {
+          "name": "Third Eye Blind",
+          "url": "https://open.spotify.com/artist/6TcnmlCSxihzWOQJ8k0rNS"
+        }
+      ],
+      "duration_ms": 253413,
+      "name": "How's It Going to Be",
+      "url": "https://open.spotify.com/track/3Uvx1TO0Kg5HgGPk58lHXv"
     },
     {
       "added_at": "2024-07-05 21:46:01",
@@ -1115,22 +1115,6 @@
     {
       "added_at": "2024-07-05 21:46:01",
       "album": {
-        "name": "Pieces Of You",
-        "url": "https://open.spotify.com/album/6t0qVXx77kMCVyxHejzJsP"
-      },
-      "artists": [
-        {
-          "name": "Jewel",
-          "url": "https://open.spotify.com/artist/6FbDoZnMBTdhhhLuJBOOqP"
-        }
-      ],
-      "duration_ms": 254480,
-      "name": "You Were Meant For Me",
-      "url": "https://open.spotify.com/track/6kBU9uWqar0Fw2Ws0he11A"
-    },
-    {
-      "added_at": "2024-07-05 21:46:01",
-      "album": {
         "name": "Out Of Time (U.S. Version)",
         "url": "https://open.spotify.com/album/4v5hSLj6ClyLqj2nnaPbfD"
       },
@@ -1143,6 +1127,22 @@
       "duration_ms": 267733,
       "name": "Losing My Religion",
       "url": "https://open.spotify.com/track/74EV0g12ihUoOUXMprFpZB"
+    },
+    {
+      "added_at": "2024-07-05 21:46:01",
+      "album": {
+        "name": "Pieces Of You",
+        "url": "https://open.spotify.com/album/6t0qVXx77kMCVyxHejzJsP"
+      },
+      "artists": [
+        {
+          "name": "Jewel",
+          "url": "https://open.spotify.com/artist/6FbDoZnMBTdhhhLuJBOOqP"
+        }
+      ],
+      "duration_ms": 254480,
+      "name": "You Were Meant For Me",
+      "url": "https://open.spotify.com/track/6kBU9uWqar0Fw2Ws0he11A"
     },
     {
       "added_at": "2024-07-05 21:46:01",
@@ -1195,18 +1195,18 @@
     {
       "added_at": "2024-07-05 21:46:01",
       "album": {
-        "name": "Pieces Of You",
-        "url": "https://open.spotify.com/album/6t0qVXx77kMCVyxHejzJsP"
+        "name": "Whitey Ford Sings The Blues",
+        "url": "https://open.spotify.com/album/2Wbxdj9ABLszNA9xuGGQft"
       },
       "artists": [
         {
-          "name": "Jewel",
-          "url": "https://open.spotify.com/artist/6FbDoZnMBTdhhhLuJBOOqP"
+          "name": "Everlast",
+          "url": "https://open.spotify.com/artist/14ZxDAK6ITtZZqPdiWrvSn"
         }
       ],
-      "duration_ms": 340666,
-      "name": "Foolish Games",
-      "url": "https://open.spotify.com/track/6Ee5Y6kCdlZfoFhyR8xPVt"
+      "duration_ms": 303133,
+      "name": "What It's Like",
+      "url": "https://open.spotify.com/track/7pMVB2oz4Q4SlfTvvevNro"
     }
   ],
   "unique_name": "90s Acoustic",

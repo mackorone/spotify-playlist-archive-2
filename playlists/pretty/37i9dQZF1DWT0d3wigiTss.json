@@ -1,6 +1,6 @@
 {
   "description": "Adormecer ao som relaxante da chuva.",
-  "num_followers": 242160,
+  "num_followers": 242241,
   "original_name": "Chuva para Dormir",
   "owner": {
     "name": "Spotify",
@@ -267,22 +267,6 @@
     {
       "added_at": "2026-12-17 09:54:00",
       "album": {
-        "name": "As Good As It Gets",
-        "url": "https://open.spotify.com/album/2kKu6IrZjzphXAB19qUoOr"
-      },
-      "artists": [
-        {
-          "name": "Concrete Showers",
-          "url": "https://open.spotify.com/artist/5YQhqhDsViXtCSsVxVYuuM"
-        }
-      ],
-      "duration_ms": 130548,
-      "name": "Light Crispy Rain",
-      "url": "https://open.spotify.com/track/1F4kF3E6bFPJAuXjzWk9rl"
-    },
-    {
-      "added_at": "2026-12-17 09:54:00",
-      "album": {
         "name": "Drizzle Down",
         "url": "https://open.spotify.com/album/4IyIBXlsDileK31SIIQCnc"
       },
@@ -295,6 +279,22 @@
       "duration_ms": 131517,
       "name": "Cool Air & Rain",
       "url": "https://open.spotify.com/track/5mhS5BXqC8InFDFvmvH8WH"
+    },
+    {
+      "added_at": "2026-12-17 09:54:00",
+      "album": {
+        "name": "As Good As It Gets",
+        "url": "https://open.spotify.com/album/2kKu6IrZjzphXAB19qUoOr"
+      },
+      "artists": [
+        {
+          "name": "Concrete Showers",
+          "url": "https://open.spotify.com/artist/5YQhqhDsViXtCSsVxVYuuM"
+        }
+      ],
+      "duration_ms": 130548,
+      "name": "Light Crispy Rain",
+      "url": "https://open.spotify.com/track/1F4kF3E6bFPJAuXjzWk9rl"
     },
     {
       "added_at": "2026-12-17 09:54:00",
@@ -443,22 +443,6 @@
     {
       "added_at": "2026-12-17 09:54:00",
       "album": {
-        "name": "Hawaiian Rainforest",
-        "url": "https://open.spotify.com/album/7pIUkWpdvBoW5iMipGnmy1"
-      },
-      "artists": [
-        {
-          "name": "The Earth Song",
-          "url": "https://open.spotify.com/artist/03MbnQnCTCSiRWUbmEgo2r"
-        }
-      ],
-      "duration_ms": 201988,
-      "name": "Rain in Kauai",
-      "url": "https://open.spotify.com/track/4UItf0AQRicvJ34EqEcoAS"
-    },
-    {
-      "added_at": "2026-12-17 09:54:00",
-      "album": {
         "name": "Low Rain Environment",
         "url": "https://open.spotify.com/album/4oXBip5qKWf9xnpb9xtSic"
       },
@@ -471,6 +455,22 @@
       "duration_ms": 122810,
       "name": "Low Rain Environment",
       "url": "https://open.spotify.com/track/0KVR7j8hleyMeKrnGL1E4M"
+    },
+    {
+      "added_at": "2026-12-17 09:54:00",
+      "album": {
+        "name": "Hawaiian Rainforest",
+        "url": "https://open.spotify.com/album/7pIUkWpdvBoW5iMipGnmy1"
+      },
+      "artists": [
+        {
+          "name": "The Earth Song",
+          "url": "https://open.spotify.com/artist/03MbnQnCTCSiRWUbmEgo2r"
+        }
+      ],
+      "duration_ms": 201988,
+      "name": "Rain in Kauai",
+      "url": "https://open.spotify.com/track/4UItf0AQRicvJ34EqEcoAS"
     },
     {
       "added_at": "2026-12-17 09:54:00",
@@ -731,6 +731,22 @@
     {
       "added_at": "2026-12-17 09:54:00",
       "album": {
+        "name": "Lifting Air",
+        "url": "https://open.spotify.com/album/5LSCejKgU0qOmu0FWxquED"
+      },
+      "artists": [
+        {
+          "name": "Sleep Hunters",
+          "url": "https://open.spotify.com/artist/0qzu1LQb3R26XHQQWUDoNr"
+        }
+      ],
+      "duration_ms": 138205,
+      "name": "In The Spring",
+      "url": "https://open.spotify.com/track/5T8Nx9uWYe5uqGGUygt657"
+    },
+    {
+      "added_at": "2026-12-17 09:54:00",
+      "album": {
         "name": "Seasonal Forests",
         "url": "https://open.spotify.com/album/5rREZjyaZ07DvdorgEeOWb"
       },
@@ -759,22 +775,6 @@
       "duration_ms": 161983,
       "name": "Abstract Rain",
       "url": "https://open.spotify.com/track/2FPTU93d4laMXksmiJ9OR6"
-    },
-    {
-      "added_at": "2026-12-17 09:54:00",
-      "album": {
-        "name": "Lifting Air",
-        "url": "https://open.spotify.com/album/5LSCejKgU0qOmu0FWxquED"
-      },
-      "artists": [
-        {
-          "name": "Sleep Hunters",
-          "url": "https://open.spotify.com/artist/0qzu1LQb3R26XHQQWUDoNr"
-        }
-      ],
-      "duration_ms": 138205,
-      "name": "In The Spring",
-      "url": "https://open.spotify.com/track/5T8Nx9uWYe5uqGGUygt657"
     },
     {
       "added_at": "2026-12-17 09:54:00",
@@ -1147,22 +1147,6 @@
     {
       "added_at": "2026-12-17 09:54:00",
       "album": {
-        "name": "Rain in Spring",
-        "url": "https://open.spotify.com/album/2fe8KZKkPyGCvlH1uthPIh"
-      },
-      "artists": [
-        {
-          "name": "Weather and Nature Recordings",
-          "url": "https://open.spotify.com/artist/7zkEyvgDJYnVeTTsFaReKe"
-        }
-      ],
-      "duration_ms": 144000,
-      "name": "Rainy Stoop",
-      "url": "https://open.spotify.com/track/4ydNgtF9wusuw2CPFvofnH"
-    },
-    {
-      "added_at": "2026-12-17 09:54:00",
-      "album": {
         "name": "Rainy Day Zen: Relaxing Rain Soundscape",
         "url": "https://open.spotify.com/album/2CGrdBC5OnBoSbh886WuYH"
       },
@@ -1175,6 +1159,22 @@
       "duration_ms": 160480,
       "name": "Rainfall Oasis: Journey to Serenity",
       "url": "https://open.spotify.com/track/3yA4BEbG49OFuPHjrR4tbA"
+    },
+    {
+      "added_at": "2026-12-17 09:54:00",
+      "album": {
+        "name": "Rain in Spring",
+        "url": "https://open.spotify.com/album/2fe8KZKkPyGCvlH1uthPIh"
+      },
+      "artists": [
+        {
+          "name": "Weather and Nature Recordings",
+          "url": "https://open.spotify.com/artist/7zkEyvgDJYnVeTTsFaReKe"
+        }
+      ],
+      "duration_ms": 144000,
+      "name": "Rainy Stoop",
+      "url": "https://open.spotify.com/track/4ydNgtF9wusuw2CPFvofnH"
     },
     {
       "added_at": "2026-12-17 09:54:00",
@@ -1387,22 +1387,6 @@
     {
       "added_at": "2026-12-17 09:54:00",
       "album": {
-        "name": "Goddess Of Thunder",
-        "url": "https://open.spotify.com/album/750KlTBN4XouiJKskT0Jpz"
-      },
-      "artists": [
-        {
-          "name": "Creatress",
-          "url": "https://open.spotify.com/artist/6wwfROG3fnqz3jyGV3ngPQ"
-        }
-      ],
-      "duration_ms": 153250,
-      "name": "Goddess Of Thunder",
-      "url": "https://open.spotify.com/track/6U89RZ2OKLjoKaBm0GHJyd"
-    },
-    {
-      "added_at": "2026-12-17 09:54:00",
-      "album": {
         "name": "Infinite Rain Clouds",
         "url": "https://open.spotify.com/album/14YL0Xbet4gFMtMsAkjJNF"
       },
@@ -1419,18 +1403,18 @@
     {
       "added_at": "2026-12-17 09:54:00",
       "album": {
-        "name": "Downpours",
-        "url": "https://open.spotify.com/album/7kDKBp4JoWrM3Rkc37s1dK"
+        "name": "Goddess Of Thunder",
+        "url": "https://open.spotify.com/album/750KlTBN4XouiJKskT0Jpz"
       },
       "artists": [
         {
-          "name": "Oroshi",
-          "url": "https://open.spotify.com/artist/3gqs8fHrmLkMfjT5BI1bNh"
+          "name": "Creatress",
+          "url": "https://open.spotify.com/artist/6wwfROG3fnqz3jyGV3ngPQ"
         }
       ],
-      "duration_ms": 150000,
-      "name": "Under the rain",
-      "url": "https://open.spotify.com/track/11xruOZ75TACfdzIk7PzbD"
+      "duration_ms": 153250,
+      "name": "Goddess Of Thunder",
+      "url": "https://open.spotify.com/track/6U89RZ2OKLjoKaBm0GHJyd"
     },
     {
       "added_at": "2026-12-17 09:54:00",
@@ -1447,6 +1431,22 @@
       "duration_ms": 152000,
       "name": "Get Ur Rain On",
       "url": "https://open.spotify.com/track/1zKUJivfBXl4t8DeFC2058"
+    },
+    {
+      "added_at": "2026-12-17 09:54:00",
+      "album": {
+        "name": "Downpours",
+        "url": "https://open.spotify.com/album/7kDKBp4JoWrM3Rkc37s1dK"
+      },
+      "artists": [
+        {
+          "name": "Oroshi",
+          "url": "https://open.spotify.com/artist/3gqs8fHrmLkMfjT5BI1bNh"
+        }
+      ],
+      "duration_ms": 150000,
+      "name": "Under the rain",
+      "url": "https://open.spotify.com/track/11xruOZ75TACfdzIk7PzbD"
     },
     {
       "added_at": "2026-12-17 09:54:00",
@@ -1595,22 +1595,6 @@
     {
       "added_at": "2026-12-17 09:54:00",
       "album": {
-        "name": "Condensaci\u00f3n",
-        "url": "https://open.spotify.com/album/0zxSoYdvx6wKoJGPfbDlFe"
-      },
-      "artists": [
-        {
-          "name": "Ciclo del Agua",
-          "url": "https://open.spotify.com/artist/7jvfAbf9xdkVSlJx8XBbpJ"
-        }
-      ],
-      "duration_ms": 155120,
-      "name": "Corrientes",
-      "url": "https://open.spotify.com/track/6CsDarsSyGWH4OKJTLJKDU"
-    },
-    {
-      "added_at": "2026-12-17 09:54:00",
-      "album": {
         "name": "Rain Hive",
         "url": "https://open.spotify.com/album/5hAjWiqgkKLll4XWQ3n2Yx"
       },
@@ -1623,6 +1607,22 @@
       "duration_ms": 134489,
       "name": "Stormy Weather",
       "url": "https://open.spotify.com/track/3du4x4mjmzMZNXu5CFNkIE"
+    },
+    {
+      "added_at": "2026-12-17 09:54:00",
+      "album": {
+        "name": "Condensaci\u00f3n",
+        "url": "https://open.spotify.com/album/0zxSoYdvx6wKoJGPfbDlFe"
+      },
+      "artists": [
+        {
+          "name": "Ciclo del Agua",
+          "url": "https://open.spotify.com/artist/7jvfAbf9xdkVSlJx8XBbpJ"
+        }
+      ],
+      "duration_ms": 155120,
+      "name": "Corrientes",
+      "url": "https://open.spotify.com/track/6CsDarsSyGWH4OKJTLJKDU"
     },
     {
       "added_at": "2026-12-17 09:54:00",
@@ -1675,22 +1675,6 @@
     {
       "added_at": "2026-12-17 09:54:00",
       "album": {
-        "name": "En Sinton\u00eda",
-        "url": "https://open.spotify.com/album/3fnaCxg6msIv9Pmtv5haC3"
-      },
-      "artists": [
-        {
-          "name": "Radio Pluvialis",
-          "url": "https://open.spotify.com/artist/55ZWeI199GqB3xiSig23pa"
-        }
-      ],
-      "duration_ms": 146100,
-      "name": "Alcance",
-      "url": "https://open.spotify.com/track/5ztAcoTCCDKvkdGnAjqNM5"
-    },
-    {
-      "added_at": "2026-12-17 09:54:00",
-      "album": {
         "name": "Soft Rain Yoga Rain",
         "url": "https://open.spotify.com/album/77ylajNLXTih9sHLxs9cGo"
       },
@@ -1703,6 +1687,22 @@
       "duration_ms": 122431,
       "name": "Soft Rain",
       "url": "https://open.spotify.com/track/7uhhqbiteyUoklYOyVnxQM"
+    },
+    {
+      "added_at": "2026-12-17 09:54:00",
+      "album": {
+        "name": "En Sinton\u00eda",
+        "url": "https://open.spotify.com/album/3fnaCxg6msIv9Pmtv5haC3"
+      },
+      "artists": [
+        {
+          "name": "Radio Pluvialis",
+          "url": "https://open.spotify.com/artist/55ZWeI199GqB3xiSig23pa"
+        }
+      ],
+      "duration_ms": 146100,
+      "name": "Alcance",
+      "url": "https://open.spotify.com/track/5ztAcoTCCDKvkdGnAjqNM5"
     },
     {
       "added_at": "2026-12-17 09:54:00",
@@ -2091,22 +2091,6 @@
     {
       "added_at": "2026-12-17 09:54:00",
       "album": {
-        "name": "Ovader",
-        "url": "https://open.spotify.com/album/3FFVMgDTGRlZNPWqj3TGwq"
-      },
-      "artists": [
-        {
-          "name": "Berg & Sjo",
-          "url": "https://open.spotify.com/artist/5DaWXcbvLdip9ADHVSwVVt"
-        }
-      ],
-      "duration_ms": 154333,
-      "name": "Pouring Rain And Thunder",
-      "url": "https://open.spotify.com/track/6lZhsqlVmplDidqrUqCV8b"
-    },
-    {
-      "added_at": "2026-12-17 09:54:00",
-      "album": {
         "name": "Black Bolt",
         "url": "https://open.spotify.com/album/1Bl4BdJ6YARVfhoV0tqKfe"
       },
@@ -2119,6 +2103,22 @@
       "duration_ms": 120000,
       "name": "Black Bolt",
       "url": "https://open.spotify.com/track/0T4xlWzMyjoMW3GmiVzG07"
+    },
+    {
+      "added_at": "2026-12-17 09:54:00",
+      "album": {
+        "name": "Ovader",
+        "url": "https://open.spotify.com/album/3FFVMgDTGRlZNPWqj3TGwq"
+      },
+      "artists": [
+        {
+          "name": "Berg & Sjo",
+          "url": "https://open.spotify.com/artist/5DaWXcbvLdip9ADHVSwVVt"
+        }
+      ],
+      "duration_ms": 154333,
+      "name": "Pouring Rain And Thunder",
+      "url": "https://open.spotify.com/track/6lZhsqlVmplDidqrUqCV8b"
     },
     {
       "added_at": "2026-12-17 09:54:00",
@@ -2411,18 +2411,18 @@
     {
       "added_at": "2026-12-17 09:54:00",
       "album": {
-        "name": "Storms",
-        "url": "https://open.spotify.com/album/359lCAN0rNlyvJ39Chab0Y"
+        "name": "Thunderstorms",
+        "url": "https://open.spotify.com/album/5eGD83pjy0yp4ekJ6q5UNw"
       },
       "artists": [
         {
-          "name": "Weather Pass",
-          "url": "https://open.spotify.com/artist/2H3oeCocy2EKakpX7Es1T5"
+          "name": "Clam Pass",
+          "url": "https://open.spotify.com/artist/5tiC8V84vAB6FIDwSkGCF6"
         }
       ],
-      "duration_ms": 178000,
-      "name": "Light Rain - Distant Thunder",
-      "url": "https://open.spotify.com/track/3Cs5FEzThXXBVwavjW2DaX"
+      "duration_ms": 138457,
+      "name": "Skyfall And Thunder",
+      "url": "https://open.spotify.com/track/78Oreervde9fgGSIbr6ZOq"
     },
     {
       "added_at": "2026-12-17 09:54:00",
@@ -2443,18 +2443,18 @@
     {
       "added_at": "2026-12-17 09:54:00",
       "album": {
-        "name": "Thunderstorms",
-        "url": "https://open.spotify.com/album/5eGD83pjy0yp4ekJ6q5UNw"
+        "name": "Storms",
+        "url": "https://open.spotify.com/album/359lCAN0rNlyvJ39Chab0Y"
       },
       "artists": [
         {
-          "name": "Clam Pass",
-          "url": "https://open.spotify.com/artist/5tiC8V84vAB6FIDwSkGCF6"
+          "name": "Weather Pass",
+          "url": "https://open.spotify.com/artist/2H3oeCocy2EKakpX7Es1T5"
         }
       ],
-      "duration_ms": 138457,
-      "name": "Skyfall And Thunder",
-      "url": "https://open.spotify.com/track/78Oreervde9fgGSIbr6ZOq"
+      "duration_ms": 178000,
+      "name": "Light Rain - Distant Thunder",
+      "url": "https://open.spotify.com/track/3Cs5FEzThXXBVwavjW2DaX"
     },
     {
       "added_at": "2026-12-17 09:54:00",

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 74268,
+  "num_followers": 74298,
   "original_name": "This Is Silvana Estrada",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aycagAAAAAB+gb34Oj5cfhRLE2js40aN",
+  "snapshot_id": "ayhsAAAAAAD/ltnzqNx6NFaQn30xUCVV",
   "tracks": [
     {
       "added_at": null,
@@ -51,22 +51,6 @@
       "duration_ms": 181024,
       "name": "My One And Only Love (feat. Nat\u00e1lia Lafourcade & Silvana Estrada)",
       "url": "https://open.spotify.com/track/0ILCaNMr4s5CZdF1Km09Ln"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Como Un P\u00e1jaro",
-        "url": "https://open.spotify.com/album/2RpAWWOjVelOhj1VW39FSL"
-      },
-      "artists": [
-        {
-          "name": "Silvana Estrada",
-          "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
-        }
-      ],
-      "duration_ms": 210452,
-      "name": "Como Un P\u00e1jaro",
-      "url": "https://open.spotify.com/track/0F1OOqdNXZctaw0y4QVWJB"
     },
     {
       "added_at": null,
@@ -152,9 +136,9 @@
           "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
         }
       ],
-      "duration_ms": 130306,
-      "name": "Tregua",
-      "url": "https://open.spotify.com/track/0gxO1ztpMMOy7wOw9GNrmz"
+      "duration_ms": 210452,
+      "name": "Como Un P\u00e1jaro",
+      "url": "https://open.spotify.com/track/2qRiMr3Gy4Vz643Q6sNMx5"
     },
     {
       "added_at": null,
@@ -220,9 +204,9 @@
           "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
         }
       ],
-      "duration_ms": 277486,
-      "name": "Un Rayo De Luz",
-      "url": "https://open.spotify.com/track/4FglsPNvL4avF0MWJIeZm8"
+      "duration_ms": 130306,
+      "name": "Tregua",
+      "url": "https://open.spotify.com/track/0gxO1ztpMMOy7wOw9GNrmz"
     },
     {
       "added_at": null,
@@ -288,9 +272,9 @@
           "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
         }
       ],
-      "duration_ms": 269928,
-      "name": "El Alma M\u00eda",
-      "url": "https://open.spotify.com/track/5m2P2Etjjy6W1AHyzLXVSJ"
+      "duration_ms": 277486,
+      "name": "Un Rayo De Luz",
+      "url": "https://open.spotify.com/track/4FglsPNvL4avF0MWJIeZm8"
     },
     {
       "added_at": null,
@@ -356,9 +340,9 @@
           "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
         }
       ],
-      "duration_ms": 205767,
-      "name": "Lila Alel\u00ed",
-      "url": "https://open.spotify.com/track/2xGAVeckOuMklQdClxW7iP"
+      "duration_ms": 269928,
+      "name": "El Alma M\u00eda",
+      "url": "https://open.spotify.com/track/5m2P2Etjjy6W1AHyzLXVSJ"
     },
     {
       "added_at": null,
@@ -428,9 +412,9 @@
           "url": "https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7"
         }
       ],
-      "duration_ms": 214443,
-      "name": "Cada D\u00eda Te Extra\u00f1o Menos",
-      "url": "https://open.spotify.com/track/4T8i5In6BRejd70ekFFgi2"
+      "duration_ms": 205767,
+      "name": "Lila Alel\u00ed",
+      "url": "https://open.spotify.com/track/2xGAVeckOuMklQdClxW7iP"
     },
     {
       "added_at": null,

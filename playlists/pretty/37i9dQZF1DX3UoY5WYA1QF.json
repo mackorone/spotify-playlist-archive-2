@@ -1,6 +1,6 @@
 {
   "description": "Desde Juliantla, Guerrero, las inmortales del Rey del Jaripeo.",
-  "num_followers": 200481,
+  "num_followers": 200504,
   "original_name": "Cancionero Joan Sebastian",
   "owner": {
     "name": "Spotify",
@@ -711,22 +711,6 @@
     {
       "added_at": "2024-07-12 06:00:00",
       "album": {
-        "name": "Homenaje al Poeta Gracias Joan Sebastian",
-        "url": "https://open.spotify.com/album/6z37JarZO3f6O0hLmTZp6f"
-      },
-      "artists": [
-        {
-          "name": "Beto Y Sus Canarios",
-          "url": "https://open.spotify.com/artist/1Y4RbL9WTMzu0TTobNbNSv"
-        }
-      ],
-      "duration_ms": 181682,
-      "name": "El Ilegal",
-      "url": "https://open.spotify.com/track/43jcEGEx5ICgVx3PLWus1Y"
-    },
-    {
-      "added_at": "2024-07-12 06:00:00",
-      "album": {
         "name": "Dos Mundos Tradici\u00f3n",
         "url": "https://open.spotify.com/album/0iB7cMguWS4caKxufTEG2I"
       },
@@ -739,6 +723,22 @@
       "duration_ms": 186040,
       "name": "Nada De Ti",
       "url": "https://open.spotify.com/track/1iIIyMbWDfMLyufjX3N80U"
+    },
+    {
+      "added_at": "2024-07-12 06:00:00",
+      "album": {
+        "name": "Homenaje al Poeta Gracias Joan Sebastian",
+        "url": "https://open.spotify.com/album/6z37JarZO3f6O0hLmTZp6f"
+      },
+      "artists": [
+        {
+          "name": "Beto Y Sus Canarios",
+          "url": "https://open.spotify.com/artist/1Y4RbL9WTMzu0TTobNbNSv"
+        }
+      ],
+      "duration_ms": 181682,
+      "name": "El Ilegal",
+      "url": "https://open.spotify.com/track/43jcEGEx5ICgVx3PLWus1Y"
     },
     {
       "added_at": "2024-07-12 06:00:00",
@@ -791,22 +791,6 @@
     {
       "added_at": "2024-07-12 06:00:00",
       "album": {
-        "name": "Alberto V\u00e1zquez Interpreta A Joan Sebastian",
-        "url": "https://open.spotify.com/album/0Zyjce2YUDw3TG9ex2EblK"
-      },
-      "artists": [
-        {
-          "name": "Alberto Vazquez",
-          "url": "https://open.spotify.com/artist/3vYC7LFneIpmJRSgrYy6dc"
-        }
-      ],
-      "duration_ms": 202756,
-      "name": "Prisionero De La Ciudad",
-      "url": "https://open.spotify.com/track/65nHDfhLe607gawYa1m1Dx"
-    },
-    {
-      "added_at": "2024-07-12 06:00:00",
-      "album": {
         "name": "Dos Mundos Tradici\u00f3n",
         "url": "https://open.spotify.com/album/0iB7cMguWS4caKxufTEG2I"
       },
@@ -819,6 +803,22 @@
       "duration_ms": 205880,
       "name": "La Historia Que No",
       "url": "https://open.spotify.com/track/237HTVPRaOx5Q8Yo7Zyay4"
+    },
+    {
+      "added_at": "2024-07-12 06:00:00",
+      "album": {
+        "name": "Alberto V\u00e1zquez Interpreta A Joan Sebastian",
+        "url": "https://open.spotify.com/album/0Zyjce2YUDw3TG9ex2EblK"
+      },
+      "artists": [
+        {
+          "name": "Alberto Vazquez",
+          "url": "https://open.spotify.com/artist/3vYC7LFneIpmJRSgrYy6dc"
+        }
+      ],
+      "duration_ms": 202756,
+      "name": "Prisionero De La Ciudad",
+      "url": "https://open.spotify.com/track/65nHDfhLe607gawYa1m1Dx"
     },
     {
       "added_at": "2024-07-12 06:00:00",

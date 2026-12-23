@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11otjJ7crqp.md) - [plain]
 
 > All this week's best new pop releases\. Cover: Lucy Blue
 
-[Spotify](https://open.spotify.com/user/spotify) - 364,062 likes - 149 songs - 7 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 364,258 likes - 149 songs - 7 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

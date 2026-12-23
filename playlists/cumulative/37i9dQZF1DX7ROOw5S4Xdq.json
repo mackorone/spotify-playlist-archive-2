@@ -37949,6 +37949,24 @@
     },
     {
       "album": {
+        "name": "Me Ama (Ao vivo)",
+        "url": "https://open.spotify.com/album/1d9PXIFqkHbfCjh6JgdXxm"
+      },
+      "artists": [
+        {
+          "name": "Edu Bezerra",
+          "url": "https://open.spotify.com/artist/3tkNJdX9mtqYLie8bmysZw"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 475146,
+      "name": "Me Ama - Ao vivo",
+      "url": "https://open.spotify.com/track/7wXaUqb74SIS4x94FzCr41"
+    },
+    {
+      "album": {
         "name": "Me Ama (Ao Vivo)",
         "url": "https://open.spotify.com/album/0LKkSxPrmVIwjMcBILfwq0"
       },
@@ -37982,24 +38000,6 @@
       "duration_ms": 502498,
       "name": "Me Ama - Ao Vivo",
       "url": "https://open.spotify.com/track/3YyFZvHwJ3bU2NkFwz2HCt"
-    },
-    {
-      "album": {
-        "name": "Me Ama (Live)",
-        "url": "https://open.spotify.com/album/1d9PXIFqkHbfCjh6JgdXxm"
-      },
-      "artists": [
-        {
-          "name": "Edu Bezerra",
-          "url": "https://open.spotify.com/artist/3tkNJdX9mtqYLie8bmysZw"
-        }
-      ],
-      "date_added": "2026-12-18",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 475146,
-      "name": "Me Ama - Live",
-      "url": "https://open.spotify.com/track/7wXaUqb74SIS4x94FzCr41"
     },
     {
       "album": {

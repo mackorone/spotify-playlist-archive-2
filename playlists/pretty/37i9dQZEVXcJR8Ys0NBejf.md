@@ -39,4 +39,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXcJR8Ys0NBejf.md) - [plain]
 | 29 | [L8 CMMR](https://open.spotify.com/track/7CsnykSgYurE4xvC4bFLBm) | [Lily Allen](https://open.spotify.com/artist/13saZpZnCDWOI9D4IJhp1f) | [Sheezus](https://open.spotify.com/album/5Swr80WlTTC0PKExtoU4jU) | 3:24 |
 | 30 | [Cooler](https://open.spotify.com/track/5qgCGL1lwqx0aAkAVq0pFa) | [Icona Pop](https://open.spotify.com/artist/1VBflYyxBhnDc9uVib98rw) | [Ritual](https://open.spotify.com/album/48kNSC9VNag007n2cdI374) | 2:30 |
 
-Snapshot ID: `ax930AAAAAAYRijD1tgrao/IU54+CS9j`
+Snapshot ID: `ayiyUAAAAABJqzf0MVArZR6RoKtvxfDo`

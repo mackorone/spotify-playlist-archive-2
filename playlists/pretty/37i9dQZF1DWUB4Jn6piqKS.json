@@ -1,6 +1,6 @@
 {
   "description": "Stompers, floaters and floorshakers - these are the tracks that defined the Northern Soul movement.",
-  "num_followers": 153269,
+  "num_followers": 153293,
   "original_name": "Northern Soul Classics",
   "owner": {
     "name": "Spotify",
@@ -427,6 +427,22 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
+        "name": "Solo",
+        "url": "https://open.spotify.com/album/4Sr5ckiFddtONS3KewaXyb"
+      },
+      "artists": [
+        {
+          "name": "Frankie Valli",
+          "url": "https://open.spotify.com/artist/3CDKmzJu6uwEGnPLLZffpD"
+        }
+      ],
+      "duration_ms": 138906,
+      "name": "You're Ready Now",
+      "url": "https://open.spotify.com/track/7lk6vvcetCT6RcTndNpKj8"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
         "name": "Essential",
         "url": "https://open.spotify.com/album/6SCZSe06bdBdFE3T3ouLT8"
       },
@@ -555,22 +571,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "Solo",
-        "url": "https://open.spotify.com/album/4Sr5ckiFddtONS3KewaXyb"
-      },
-      "artists": [
-        {
-          "name": "Frankie Valli",
-          "url": "https://open.spotify.com/artist/3CDKmzJu6uwEGnPLLZffpD"
-        }
-      ],
-      "duration_ms": 138906,
-      "name": "You're Ready Now",
-      "url": "https://open.spotify.com/track/7lk6vvcetCT6RcTndNpKj8"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "Sunny",
         "url": "https://open.spotify.com/album/6pJkF95sYsVg3FJtTvTuEG"
       },
@@ -651,22 +651,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "The Northern Soul Story Vol.3: Blackpool Mecca",
-        "url": "https://open.spotify.com/album/5GuuWoBcMTtfbIZ8Fudik6"
-      },
-      "artists": [
-        {
-          "name": "Laura Greene",
-          "url": "https://open.spotify.com/artist/1b0erhYz7WbxMOCbyQJYwb"
-        }
-      ],
-      "duration_ms": 150520,
-      "name": "Moonlight Music and You",
-      "url": "https://open.spotify.com/track/162C3OWfP2OKiE4CqcLQdy"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "The Northern Soul Story Vol.1: The Twisted Wheel",
         "url": "https://open.spotify.com/album/4m7PZF4kH6K7JKOp2vlf3d"
       },
@@ -679,6 +663,22 @@
       "duration_ms": 158066,
       "name": "Soul Time - Single Version",
       "url": "https://open.spotify.com/track/3im4hrqpF3MW0uTtwuNHxZ"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "The Northern Soul Story Vol.3: Blackpool Mecca",
+        "url": "https://open.spotify.com/album/5GuuWoBcMTtfbIZ8Fudik6"
+      },
+      "artists": [
+        {
+          "name": "Laura Greene",
+          "url": "https://open.spotify.com/artist/1b0erhYz7WbxMOCbyQJYwb"
+        }
+      ],
+      "duration_ms": 150520,
+      "name": "Moonlight Music and You",
+      "url": "https://open.spotify.com/track/162C3OWfP2OKiE4CqcLQdy"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -955,22 +955,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "The Northern Soul Story Vol.3: Blackpool Mecca",
-        "url": "https://open.spotify.com/album/5GuuWoBcMTtfbIZ8Fudik6"
-      },
-      "artists": [
-        {
-          "name": "Lorraine Chandler",
-          "url": "https://open.spotify.com/artist/0tNm55o29GmXLI4J5QptKh"
-        }
-      ],
-      "duration_ms": 144013,
-      "name": "I Can't Hold On",
-      "url": "https://open.spotify.com/track/6iHL1iozNGVexinzZwacyj"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "After Hours The Collection: Northern Soul Masters",
         "url": "https://open.spotify.com/album/5iJaTFZeejbvdeDSpA65E5"
       },
@@ -983,6 +967,22 @@
       "duration_ms": 171933,
       "name": "My Love Is Getting Stronger",
       "url": "https://open.spotify.com/track/7kN2uACD2OngvXvTmHDzJ0"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "The Northern Soul Story Vol.3: Blackpool Mecca",
+        "url": "https://open.spotify.com/album/5GuuWoBcMTtfbIZ8Fudik6"
+      },
+      "artists": [
+        {
+          "name": "Lorraine Chandler",
+          "url": "https://open.spotify.com/artist/0tNm55o29GmXLI4J5QptKh"
+        }
+      ],
+      "duration_ms": 144013,
+      "name": "I Can't Hold On",
+      "url": "https://open.spotify.com/track/6iHL1iozNGVexinzZwacyj"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -1195,22 +1195,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "The Pure Sound Of The Purifys",
-        "url": "https://open.spotify.com/album/5kb8JoUSVy5itxArhE7kD3"
-      },
-      "artists": [
-        {
-          "name": "James & Bobby Purify",
-          "url": "https://open.spotify.com/artist/1qO2mRQM4zbksO586oM0W7"
-        }
-      ],
-      "duration_ms": 147798,
-      "name": "Let Love Come Between Us",
-      "url": "https://open.spotify.com/track/6b1ZEXdMikajKUfrLzgOwj"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "Soul Satisfaction",
         "url": "https://open.spotify.com/album/3WPeP1PIrkGLGnnUg2tuCe"
       },
@@ -1223,6 +1207,22 @@
       "duration_ms": 125800,
       "name": "I Surrender",
       "url": "https://open.spotify.com/track/4vwwhYgJU23tJPrBZiKL6U"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "The Pure Sound Of The Purifys",
+        "url": "https://open.spotify.com/album/5kb8JoUSVy5itxArhE7kD3"
+      },
+      "artists": [
+        {
+          "name": "James & Bobby Purify",
+          "url": "https://open.spotify.com/artist/1qO2mRQM4zbksO586oM0W7"
+        }
+      ],
+      "duration_ms": 147798,
+      "name": "Let Love Come Between Us",
+      "url": "https://open.spotify.com/track/6b1ZEXdMikajKUfrLzgOwj"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -1323,22 +1323,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "The Northern Soul Story Vol.4: Wigan Casino",
-        "url": "https://open.spotify.com/album/6PgTpu4A3QmoR79tNmk4Ml"
-      },
-      "artists": [
-        {
-          "name": "The Jades",
-          "url": "https://open.spotify.com/artist/35ygC5lMRprqOIHZbcjsK0"
-        }
-      ],
-      "duration_ms": 148920,
-      "name": "I'm Where It's At",
-      "url": "https://open.spotify.com/track/2ETtE2nroXLwviIrTkopbW"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "Northern Soul: The Collection",
         "url": "https://open.spotify.com/album/3uCwV0WZeLe6ElssasAInn"
       },
@@ -1351,6 +1335,22 @@
       "duration_ms": 121800,
       "name": "What Shall I Do",
       "url": "https://open.spotify.com/track/4vHlngqfKqieP4z48uSGoH"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "The Northern Soul Story Vol.4: Wigan Casino",
+        "url": "https://open.spotify.com/album/6PgTpu4A3QmoR79tNmk4Ml"
+      },
+      "artists": [
+        {
+          "name": "The Jades",
+          "url": "https://open.spotify.com/artist/35ygC5lMRprqOIHZbcjsK0"
+        }
+      ],
+      "duration_ms": 148920,
+      "name": "I'm Where It's At",
+      "url": "https://open.spotify.com/track/2ETtE2nroXLwviIrTkopbW"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -1515,22 +1515,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "Haynes Ultimate Guide to Northern Soul",
-        "url": "https://open.spotify.com/album/2YZ5MjpwfRaCd1hunGOZzH"
-      },
-      "artists": [
-        {
-          "name": "Lee David",
-          "url": "https://open.spotify.com/artist/7AZpPOy6ZtFoPS4hBxpZSQ"
-        }
-      ],
-      "duration_ms": 141746,
-      "name": "Temptation Is Calling My Name - Single Version",
-      "url": "https://open.spotify.com/track/6pOJd5tcIdae5RFprqyHHw"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "Northern Soul: The Collection",
         "url": "https://open.spotify.com/album/3uCwV0WZeLe6ElssasAInn"
       },
@@ -1543,6 +1527,22 @@
       "duration_ms": 139213,
       "name": "Afternoon of the Rhino",
       "url": "https://open.spotify.com/track/4rRPk5XhbwQBZANcPsRTiW"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "Haynes Ultimate Guide to Northern Soul",
+        "url": "https://open.spotify.com/album/2YZ5MjpwfRaCd1hunGOZzH"
+      },
+      "artists": [
+        {
+          "name": "Lee David",
+          "url": "https://open.spotify.com/artist/7AZpPOy6ZtFoPS4hBxpZSQ"
+        }
+      ],
+      "duration_ms": 141746,
+      "name": "Temptation Is Calling My Name - Single Version",
+      "url": "https://open.spotify.com/track/6pOJd5tcIdae5RFprqyHHw"
     },
     {
       "added_at": "2024-03-22 16:05:01",
@@ -1563,22 +1563,6 @@
     {
       "added_at": "2024-03-22 16:05:01",
       "album": {
-        "name": "Viva Soul",
-        "url": "https://open.spotify.com/album/4QFIv1WCGUe2n9ir61BLNB"
-      },
-      "artists": [
-        {
-          "name": "The Harvey Averne Dozen",
-          "url": "https://open.spotify.com/artist/1mck5dIwHpn9Roun7jD1lJ"
-        }
-      ],
-      "duration_ms": 157653,
-      "name": "Think It Over",
-      "url": "https://open.spotify.com/track/5yiVaLYpDFcOIq0Qkz1i61"
-    },
-    {
-      "added_at": "2024-03-22 16:05:01",
-      "album": {
         "name": "Uptown, Down South",
         "url": "https://open.spotify.com/album/5lYrlYsHIAMBOs7Q10e1bu"
       },
@@ -1591,6 +1575,22 @@
       "duration_ms": 135933,
       "name": "That's Loving You",
       "url": "https://open.spotify.com/track/29VOAxTNBfotCtsQKTufEz"
+    },
+    {
+      "added_at": "2024-03-22 16:05:01",
+      "album": {
+        "name": "Viva Soul",
+        "url": "https://open.spotify.com/album/4QFIv1WCGUe2n9ir61BLNB"
+      },
+      "artists": [
+        {
+          "name": "The Harvey Averne Dozen",
+          "url": "https://open.spotify.com/artist/1mck5dIwHpn9Roun7jD1lJ"
+        }
+      ],
+      "duration_ms": 157653,
+      "name": "Think It Over",
+      "url": "https://open.spotify.com/track/5yiVaLYpDFcOIq0Qkz1i61"
     },
     {
       "added_at": "2024-03-22 16:05:01",

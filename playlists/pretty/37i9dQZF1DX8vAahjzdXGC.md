@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 
 > Rilisan baru pekan ini dari Last Child, Rex Orange County, Melly Goeslaw, Arash Buana, Keshya Valerie, Stray Kids, dan masih banyak lagi dari dalam dan mancanegara.
 
-[Spotify](https://open.spotify.com/user/spotify) - 255,209 likes - 78 songs - 4 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 255,188 likes - 78 songs - 4 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 | 6 | [XOXO](https://open.spotify.com/track/3wPCnAgIyrks8PgsSPCSnS) | [DEAN](https://open.spotify.com/artist/3eCd0TZrBPm2n9cDG6yWfF), [Tabber](https://open.spotify.com/artist/4CYjITN8Au3K5CWFeex7fU), [Rad Museum](https://open.spotify.com/artist/6UdKtISMXYKSR8jcgtFePo) | [2:22](https://open.spotify.com/album/2EwmSywCxM6yrxRXkdqrOX) | 4:04 |
 | 7 | [Snowball](https://open.spotify.com/track/5V6mifJFHI5xr9Ywi9rg0f) | [N.Flying](https://open.spotify.com/artist/2ZmXexIJAD7PgABrj0qQRb) | [Winter Special Single 'Snowball'](https://open.spotify.com/album/7FUDqcLBA1GHLSGBFGnVHU) | 3:19 |
 | 8 | [春が灯り \- When Spring Glows](https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [春が灯り \- When Spring Glows](https://open.spotify.com/album/5UfGCgXzoPFzDMMTmPwDMs) | 3:24 |
-| 9 | [EZ\(MNY\)](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh) | [EZ\(MNY\)](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
+| 9 | [EZMNY](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum) | [EZMNY](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
 | 10 | [STRANGER THAN HEAVEN](https://open.spotify.com/track/0qNIgz7eXvu5kKBDxjBqFw) | [Snoop Dogg](https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG), [Tori Kelly](https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr), [Satoshi Fujihara](https://open.spotify.com/artist/7hAm1vHUQJI1ymDy8bNkCM), [Ado](https://open.spotify.com/artist/6mEQK9m2krja6X1cfsAjfl) | [STRANGER THAN HEAVEN](https://open.spotify.com/album/5UDCUG3ADIithNd84M96sn) | 3:51 |
 | 11 | [Berbaring dan Menangis](https://open.spotify.com/track/1E8NSFuObRZlHtHbHEg7o5) | [Adhitia Sofyan](https://open.spotify.com/artist/3UlOKNAlGyi7POSE9kyhfR) | [Berbaring dan Menangis](https://open.spotify.com/album/4RNmOViTJ7iYW1Ji1FwpPU) | 4:08 |
 | 12 | [Jadi Orang Baik](https://open.spotify.com/track/0SrMk8U7ItJ9ewbAIWuWou) | [Astrid](https://open.spotify.com/artist/6GxmlugWFw4hmhUQ5uP93l), [Arlan Djoewarsa](https://open.spotify.com/artist/6G14CxQoNyfldJIkd3pFjn) | [Jadi Orang Baik](https://open.spotify.com/album/6QqqIVdBuWvIHd769eb3Fy) | 3:02 |

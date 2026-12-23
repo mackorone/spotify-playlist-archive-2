@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX10JY0qJoWDu.md) - [plain]
 
 > Make the holiday magic with festive Disney classics and pop hits.
 
-[Spotify](https://open.spotify.com/user/spotify) - 213,811 likes - 91 songs - 4 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 213,965 likes - 91 songs - 4 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Do You Want to Build a Snowman? \- From "Frozen"/Soundtrack Version](https://open.spotify.com/track/2yi7HZrBOC4bMUSTcs4VK6) | [Kristen Bell](https://open.spotify.com/artist/2kHxkdiKCSnHMkhIgFBZaI), [Agatha Lee Monn](https://open.spotify.com/artist/6kHu5ICQRBZdsAHjAjQlmp), [Katie Lopez](https://open.spotify.com/artist/5Kkhk21siwbW3BfZUwpykJ), [Disney](https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO) | [Frozen \(Original Motion Picture Soundtrack / Deluxe Edition\)](https://open.spotify.com/album/7lZs5r4oQV2nutddffLrg0) | 3:26 |
 | 2 | [Winter Dream](https://open.spotify.com/track/2b974EnbtM8L5L9cR4daoA) | [Freya Skye](https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn) | [Winter Dream](https://open.spotify.com/album/6X9LXmmicLDCTWLkZfMJnA) | 2:59 |
 | 3 | [Rockin' Around the Christmas Tree](https://open.spotify.com/track/6R9qZhOAWrClF5KLPZn8Ht) | [Hannah Montana](https://open.spotify.com/artist/7nU4hB040gTmHm45YYMvqc), [Miley Cyrus as Hannah Montana](https://open.spotify.com/artist/3NkUVbGU8HjV9CqzfmtwMa) | [Disney Channel Holiday](https://open.spotify.com/album/1A7xeEQISORj0aNqjIdUdv) | 2:22 |
-| 4 | [Let it Snow, Let it Snow, Let it Snow](https://open.spotify.com/track/0TVNlaD7qwDybSNxVmXnlj) | [Isabella](https://open.spotify.com/artist/2EmRXI8KZXDepJZ5niFy3y) | [Phineas and Ferb Holiday Favorites](https://open.spotify.com/album/4LyKQilbZTx4SL1gXG3u8x) | 2:07 |
+| 4 | [Let it Snow, Let it Snow, Let it Snow](https://open.spotify.com/track/0TVNlaD7qwDybSNxVmXnlj) | [Isabella](https://open.spotify.com/artist/5SAPz7wqoTsqOXADDbKs5B) | [Phineas and Ferb Holiday Favorites](https://open.spotify.com/album/4LyKQilbZTx4SL1gXG3u8x) | 2:07 |
 | 5 | [Time](https://open.spotify.com/track/5Uq15K8NEFB6SDhnGvcxCj) | [Jonas Brothers](https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD), [Disney](https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO) | [A Very Jonas Christmas Movie \(Original Soundtrack\)](https://open.spotify.com/album/1IJDQOKfMGSDKy1St3nJVc) | 3:13 |
 | 6 | [Something in the Air](https://open.spotify.com/track/5Y2AijMWTlq5I7wgTvwHQq) | [Cast of High School Musical: The Musical: The Series](https://open.spotify.com/artist/1YWJ1WjMkBCB1X3QOJ1Wdn), [Disney](https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO) | [High School Musical: The Musical: The Series \(Original Soundtrack/Season 2\)](https://open.spotify.com/album/5j8ccf2ePPuzngz8j1xcVM) | 3:14 |
 | 7 | [Jingle Bells](https://open.spotify.com/track/4IHPfrNW1DhFKmAxC0XkAD) | [Mickey and the Gang](https://open.spotify.com/artist/314zuaSQxaFN1VAOL2IKR7) | [Disney's Family Christmas Collection](https://open.spotify.com/album/5zeGI3fFVGKZ8DBMC6vuQg) | 2:11 |

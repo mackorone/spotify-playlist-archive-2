@@ -648,7 +648,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 146551,
       "name": "ANIMAL",
       "url": "https://open.spotify.com/track/3U7iIHygNSOcjcL98KwHQg"
@@ -3778,6 +3778,24 @@
       "duration_ms": 198876,
       "name": "DANCING ALONE",
       "url": "https://open.spotify.com/track/6vN4qMlor4D2U7a7BzSQI5"
+    },
+    {
+      "album": {
+        "name": "DANG",
+        "url": "https://open.spotify.com/album/6AJ93FgnycX07JxowW6uw8"
+      },
+      "artists": [
+        {
+          "name": "Hyunjin",
+          "url": "https://open.spotify.com/artist/0ymFDpsRImjK673AGgFBcg"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176000,
+      "name": "DANG",
+      "url": "https://open.spotify.com/track/4y1ffsi5RxEdcCmuOSI07Z"
     },
     {
       "album": {
@@ -8116,7 +8134,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 189000,
       "name": "ICONIC HEART - Korean Version",
       "url": "https://open.spotify.com/track/2BLHTFy1rAtYwmm0uEFAuj"
@@ -17800,6 +17818,32 @@
       "duration_ms": 202000,
       "name": "XO, My Cyberlove",
       "url": "https://open.spotify.com/track/4fr8jAAeEw8CehOFoBdjqL"
+    },
+    {
+      "album": {
+        "name": "2:22",
+        "url": "https://open.spotify.com/album/2EwmSywCxM6yrxRXkdqrOX"
+      },
+      "artists": [
+        {
+          "name": "DEAN",
+          "url": "https://open.spotify.com/artist/3eCd0TZrBPm2n9cDG6yWfF"
+        },
+        {
+          "name": "Tabber",
+          "url": "https://open.spotify.com/artist/4CYjITN8Au3K5CWFeex7fU"
+        },
+        {
+          "name": "Rad Museum",
+          "url": "https://open.spotify.com/artist/6UdKtISMXYKSR8jcgtFePo"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244413,
+      "name": "XOXO",
+      "url": "https://open.spotify.com/track/3wPCnAgIyrks8PgsSPCSnS"
     },
     {
       "album": {

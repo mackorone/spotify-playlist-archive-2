@@ -232,7 +232,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 230611,
       "name": "EVIL WOMAN",
       "url": "https://open.spotify.com/track/0o4Ae6GviyhijtaJzRGCQa"
@@ -958,6 +958,24 @@
       "duration_ms": 331426,
       "name": "White Lines (Don't Do It) [feat. Melle Mel & Grandmaster Flash & The Furious Five]",
       "url": "https://open.spotify.com/track/6v3VwiYjFuSYe1pwXGkrOV"
+    },
+    {
+      "album": {
+        "name": "FUTURE PAST",
+        "url": "https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 319437,
+      "name": "WING",
+      "url": "https://open.spotify.com/track/1ho6oMAuDoJ6r0mopG360r"
     }
   ],
   "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO08KRgY"

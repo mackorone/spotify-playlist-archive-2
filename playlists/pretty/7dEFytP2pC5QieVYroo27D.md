@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/7dEFytP2pC5QieVYroo27D.md) - [plain]
 
 > Driving synths, punchy beats and melodies that move you\. Emotional, danceable synthpop with energy and character from emerging artists\. Submit your track → sbmt.to&\#x2F;synthbuster
 
-[Synthbuster](https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i) - 2,324 likes - 89 songs - 5 hr 16 min
+[Synthbuster](https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i) - 2,329 likes - 89 songs - 5 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-162 songs - 10 hr 43 min
+163 songs - 10 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -89,8 +89,9 @@
 | [HYPE ALIVE](https://open.spotify.com/track/1jsVXC1HPMtL6hYvOw96Ej) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Light Me Up](https://open.spotify.com/album/5APG9tmgTjocMcFYvzucxV) | 3:00 | 2026-03-27 |  |
 | [HYPE ALIVE](https://open.spotify.com/track/28L7x5dJ7BmMUkieFUdCep) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [光よ、僕に。](https://open.spotify.com/album/3Ai4Zc0mhEjrTS4pVOQ6U3) | 3:00 | 2026-02-27 | 2026-12-08 |
 | [illminate](https://open.spotify.com/track/349R0irYWJmHAMGUp4dGe9) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Luminous](https://open.spotify.com/album/3SxUa56iUcYT2tl1FbNSJg) | 4:13 | 2022-10-13 | 2026-12-14 |
-| [Innocent](https://open.spotify.com/track/1DrFX9e5AhkiuWY3RN9W9w) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Style](https://open.spotify.com/album/58lqvH4ZSvaj84l1XX6v3T) | 4:01 | 2026-12-18 |  |
+| [Innocent](https://open.spotify.com/track/1DrFX9e5AhkiuWY3RN9W9w) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Style](https://open.spotify.com/album/58lqvH4ZSvaj84l1XX6v3T) | 4:01 | 2026-12-18 | 2026-12-23 |
 | [INNOCENT](https://open.spotify.com/track/3feBsvcacgOruGJDwV2Ev6) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [STYLE](https://open.spotify.com/album/2QFDuTNbTa8HGukQx4e5bL) | 4:01 | 2022-06-16 | 2026-12-18 |
+| [INNOCENT](https://open.spotify.com/track/4MaXnvZ72Rs9aSCGzKw4Yc) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [STYLE](https://open.spotify.com/album/462auqVgXBRp8NdHBUse9n) | 4:01 | 2026-12-23 |  |
 | [Kimi no Tonaride](https://open.spotify.com/track/5JOlnOZsQ85xmKdM8knzxW) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Luminous](https://open.spotify.com/album/3SlioiErlNJUsysLFpoI5s) | 4:34 | 2026-11-17 |  |
 | [Kimi no Tonaride](https://open.spotify.com/track/6S1hf9077yCXY9T40wS1fM) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Luminous](https://open.spotify.com/album/3SfXj9tQ7sEH4uQNltc9Aa) | 4:34 | 2024-02-01 | 2026-11-02 |
 | [Kimi no Tonaride](https://open.spotify.com/track/38LULZ1VrM0u9p13WT7JlZ) | [Akari Kito](https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S) | [Kimi no Tonaride](https://open.spotify.com/album/23CWIjCLZrE3FfZbCRQ90A) | 4:34 | 2022-06-09 | 2024-02-02 |

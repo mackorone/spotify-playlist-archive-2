@@ -179,6 +179,24 @@
     },
     {
       "album": {
+        "name": "Miniatures 2 Edited By Morgan Fisher",
+        "url": "https://open.spotify.com/album/3tTluaKUQk3QZrq1jxn7ws"
+      },
+      "artists": [
+        {
+          "name": "Terry Riley",
+          "url": "https://open.spotify.com/artist/7DnLQaXsqcYkgm0nyDrB3r"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 64800,
+      "name": "A Dog Barks At Midnight",
+      "url": "https://open.spotify.com/track/0cFWPIXCtLzTkOzNbmltcU"
+    },
+    {
+      "album": {
         "name": "A Rainbow In Curved Air",
         "url": "https://open.spotify.com/album/6mJBD78Ohy7Ch8VVcniS10"
       },
@@ -618,7 +636,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 180869,
       "name": "Autodreamographical Tales (Arr. G. Riley for Chamber Ensemble): V. Zucchini",
       "url": "https://open.spotify.com/track/0pFI6lkfifYRHsJOgF4Wqv"
@@ -1680,7 +1698,7 @@
       ],
       "date_added": "2026-03-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 688000,
       "name": "Eastern Man",
       "url": "https://open.spotify.com/track/3Q7D0QzlUFi90KQBhSbqaQ"
@@ -2140,7 +2158,7 @@
       ],
       "date_added": "2026-08-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 174482,
       "name": "GIMME LIKKLE ONE DROP",
       "url": "https://open.spotify.com/track/3VUsvV12pqwrdqkpKooFS6"
@@ -2584,7 +2602,7 @@
       ],
       "date_added": "2025-02-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 1441491,
       "name": "Keyboard Study 2 - Remastered 2021",
       "url": "https://open.spotify.com/track/4XWnUL6GXESxt4rXxDEscJ"
@@ -2874,7 +2892,7 @@
       ],
       "date_added": "2022-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 276146,
       "name": "Llanto",
       "url": "https://open.spotify.com/track/0SI9mmwFW7NGuF2MCecQsu"
@@ -3108,7 +3126,7 @@
       ],
       "date_added": "2023-02-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 409133,
       "name": "Mongolian Winds",
       "url": "https://open.spotify.com/track/1wfGXIrX2G5phhvHdiMVdm"
@@ -3310,7 +3328,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 208573,
       "name": "Never Leave I",
       "url": "https://open.spotify.com/track/4ugg7r7tPt0TmuFSmYq7Yk"
@@ -4686,7 +4704,7 @@
       ],
       "date_added": "2023-03-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-21",
+      "date_removed": null,
       "duration_ms": 585933,
       "name": "The Harp of New Albion: IX. Circle of Wolves",
       "url": "https://open.spotify.com/track/0TckD7ISMjg0kZ9flglQcs"
@@ -5352,7 +5370,7 @@
       ],
       "date_added": "2023-02-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-23",
+      "date_removed": null,
       "duration_ms": 154746,
       "name": "Underworld Arising",
       "url": "https://open.spotify.com/track/6xQjvLDZyNjvoRzFDHeXnM"

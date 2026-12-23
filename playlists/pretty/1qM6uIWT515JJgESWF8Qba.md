@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1qM6uIWT515JJgESWF8Qba.md) - [plain]
 
 > It&\#x27;s 5 o&\#x27;clock somewhere and best believe there&\#x27;s a local band there ready to rock when the sun goes down.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 664 likes - 61 songs - 3 hr 58 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 663 likes - 62 songs - 4 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,5 +69,6 @@ pretty - [cumulative](/playlists/cumulative/1qM6uIWT515JJgESWF8Qba.md) - [plain]
 | 59 | [Temptation](https://open.spotify.com/track/7r0eg0nmwqvXdTUKekt1E4) | [Reckoned With](https://open.spotify.com/artist/2no5q2Qeob9MpKmn3eriJB) | [Temptation](https://open.spotify.com/album/5z74fnC5RK2Jnqa96MHrwe) | 5:17 |
 | 60 | [Mommy Issues](https://open.spotify.com/track/4kWupAt7IpR5MdP9RwAiqW) | [Triiiplesixxx](https://open.spotify.com/artist/55rQFsoNEHp3uIpF8mrhDI) | [Mommy Issues](https://open.spotify.com/album/55ZYJ16DJwAdur0TlrUmi4) | 2:54 |
 | 61 | [Resonant Actions](https://open.spotify.com/track/6Jn6NEwaLavYNtymOl9Y49) | [Louis Armato](https://open.spotify.com/artist/05gtbmJpuir1A6qAB0MmLV) | [Resonant Actions](https://open.spotify.com/album/1wZviJwYiEQgC6BdlKEhN5) | 3:39 |
+| 62 | [Colliding Into Space](https://open.spotify.com/track/367Pbr28bYyIGqWs93miSd) | [Andreas Gavlén](https://open.spotify.com/artist/3oyWiGnLb2la5YPtEZEeXL), [Burnt Log](https://open.spotify.com/artist/7q1PrhTwEgtU72kJ3g7qdC) | [Colliding Into Space](https://open.spotify.com/album/1lokk5aTuMMv3qwSCBsZLb) | 3:58 |
 
-Snapshot ID: `AAACevXrtFJnLW2VmI69K08/SY1YrNVA`
+Snapshot ID: `AAACe2yC8fIXOM8VuiHhSvzwcWMEyW2Z`

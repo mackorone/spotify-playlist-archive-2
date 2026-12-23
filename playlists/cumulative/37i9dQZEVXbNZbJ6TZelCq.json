@@ -2620,7 +2620,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 182307,
       "name": "Am si haz",
       "url": "https://open.spotify.com/track/7L8qjpSEkDItxrcjoJrUlj"
@@ -17976,7 +17976,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 224877,
       "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
       "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd"
@@ -21816,7 +21816,7 @@
       ],
       "date_added": "2021-12-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-21",
+      "date_removed": null,
       "duration_ms": 119786,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE"
@@ -21852,7 +21852,7 @@
       ],
       "date_added": "2025-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 121526,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
@@ -28620,7 +28620,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 266983,
       "name": "M-as Certa Iar Cu Tine",
       "url": "https://open.spotify.com/track/1krlXaWKv5ziuRuGsQXFMW"
@@ -29546,7 +29546,7 @@
       ],
       "date_added": "2026-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 210000,
       "name": "Mare Fumusete",
       "url": "https://open.spotify.com/track/1rKUFjNPwNHwtOspk0U8SH"
@@ -43670,7 +43670,7 @@
       ],
       "date_added": "2021-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 181266,
       "name": "Sleigh Ride",
       "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr"
@@ -45726,7 +45726,7 @@
       ],
       "date_added": "2023-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 246866,
       "name": "Sub Fereastra La Om Bun",
       "url": "https://open.spotify.com/track/7txb4BYsSxE9wZ2RxFucPy"
@@ -48968,6 +48968,24 @@
       "duration_ms": 217411,
       "name": "Toata lumea",
       "url": "https://open.spotify.com/track/7xMmO8qGy1EuXMvptQbdPK"
+    },
+    {
+      "album": {
+        "name": "Toata Viata Am Facut Bani Are Baiatul Vrajeala",
+        "url": "https://open.spotify.com/album/4l3KwA4Flb6EORPSvuJzTe"
+      },
+      "artists": [
+        {
+          "name": "Adryano Shykk Romania",
+          "url": "https://open.spotify.com/artist/68LmMtzESddprpA8i1NP4L"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161253,
+      "name": "Toata Viata Am Facut Bani Are Baiatul Vrajeala",
+      "url": "https://open.spotify.com/track/0Iu91AUTxd1QSwrxMndAwq"
     },
     {
       "album": {
@@ -54714,7 +54732,7 @@
       ],
       "date_added": "2022-05-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 247111,
       "name": "\u00cenapoi",
       "url": "https://open.spotify.com/track/4szVVLf2Rb7C7u0cSxK0qt"

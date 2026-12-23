@@ -1,6 +1,6 @@
 {
   "description": "En samling av de b\u00e4sta svenska l\u00e5tarna just nu. ",
-  "num_followers": 194002,
+  "num_followers": 193989,
   "original_name": "Made in Sweden",
   "owner": {
     "name": "Spotify",
@@ -239,26 +239,6 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "In Your Eyes",
-        "url": "https://open.spotify.com/album/09Hf2GLhclN92AvNgf3cBa"
-      },
-      "artists": [
-        {
-          "name": "Alesso",
-          "url": "https://open.spotify.com/artist/4AVFqumd2ogHFlRbKIjp1t"
-        },
-        {
-          "name": "OneRepublic",
-          "url": "https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ"
-        }
-      ],
-      "duration_ms": 216115,
-      "name": "In Your Eyes",
-      "url": "https://open.spotify.com/track/0NIIKZEed0nXPz4lHnMaZg"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
         "name": "Atom",
         "url": "https://open.spotify.com/album/2PH7ApIbAdLECzTi0iX5yB"
       },
@@ -275,6 +255,26 @@
       "duration_ms": 161500,
       "name": "Atom",
       "url": "https://open.spotify.com/track/24j5pHISv4r7Au45ueiZ8r"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "In Your Eyes",
+        "url": "https://open.spotify.com/album/09Hf2GLhclN92AvNgf3cBa"
+      },
+      "artists": [
+        {
+          "name": "Alesso",
+          "url": "https://open.spotify.com/artist/4AVFqumd2ogHFlRbKIjp1t"
+        },
+        {
+          "name": "OneRepublic",
+          "url": "https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ"
+        }
+      ],
+      "duration_ms": 216115,
+      "name": "In Your Eyes",
+      "url": "https://open.spotify.com/track/0NIIKZEed0nXPz4lHnMaZg"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -523,6 +523,22 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
+        "name": "For Your Eyes Only",
+        "url": "https://open.spotify.com/album/56Z4S9aA0fSNtcz3TIEMhX"
+      },
+      "artists": [
+        {
+          "name": "Astral Weeks",
+          "url": "https://open.spotify.com/artist/1hivL4fCqxeDzyReGyrIB3"
+        }
+      ],
+      "duration_ms": 177464,
+      "name": "For Your Eyes Only",
+      "url": "https://open.spotify.com/track/7uYLYKdG6hY688nDXDUnlq"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
         "name": "Highway to Heaven",
         "url": "https://open.spotify.com/album/4WXSyC7wKpLZ49I8Io73Hr"
       },
@@ -539,18 +555,18 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "For Your Eyes Only",
-        "url": "https://open.spotify.com/album/56Z4S9aA0fSNtcz3TIEMhX"
+        "name": "Stockholm",
+        "url": "https://open.spotify.com/album/3NNlYaqNHWxBhdKUJaPpcj"
       },
       "artists": [
         {
-          "name": "Astral Weeks",
-          "url": "https://open.spotify.com/artist/1hivL4fCqxeDzyReGyrIB3"
+          "name": "Isak Danielson",
+          "url": "https://open.spotify.com/artist/5ie2SvXgvXlTpyqkwLtSd7"
         }
       ],
-      "duration_ms": 177464,
-      "name": "For Your Eyes Only",
-      "url": "https://open.spotify.com/track/7uYLYKdG6hY688nDXDUnlq"
+      "duration_ms": 201342,
+      "name": "Stockholm",
+      "url": "https://open.spotify.com/track/6ey4WncmCwNDailvLTUZCm"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -595,18 +611,18 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "Stockholm",
-        "url": "https://open.spotify.com/album/3NNlYaqNHWxBhdKUJaPpcj"
+        "name": "Mirage",
+        "url": "https://open.spotify.com/album/15gJrLyeeKaxlJblYF1Yzl"
       },
       "artists": [
         {
-          "name": "Isak Danielson",
-          "url": "https://open.spotify.com/artist/5ie2SvXgvXlTpyqkwLtSd7"
+          "name": "Omar Rudberg",
+          "url": "https://open.spotify.com/artist/6uRXUjochRDA9d5Sq2tZZd"
         }
       ],
-      "duration_ms": 201342,
-      "name": "Stockholm",
-      "url": "https://open.spotify.com/track/6ey4WncmCwNDailvLTUZCm"
+      "duration_ms": 170231,
+      "name": "Mirage",
+      "url": "https://open.spotify.com/track/5MA0AMoM38Nx7tNZFdUYUA"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -623,22 +639,6 @@
       "duration_ms": 219642,
       "name": "D\u00f6den ut",
       "url": "https://open.spotify.com/track/7ELcAhaKTQc95IiXS2A742"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
-        "name": "Mirage",
-        "url": "https://open.spotify.com/album/15gJrLyeeKaxlJblYF1Yzl"
-      },
-      "artists": [
-        {
-          "name": "Omar Rudberg",
-          "url": "https://open.spotify.com/artist/6uRXUjochRDA9d5Sq2tZZd"
-        }
-      ],
-      "duration_ms": 170231,
-      "name": "Mirage",
-      "url": "https://open.spotify.com/track/5MA0AMoM38Nx7tNZFdUYUA"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -687,6 +687,22 @@
       "duration_ms": 183849,
       "name": "Gold",
       "url": "https://open.spotify.com/track/1uFpnwSAYRNEQkzoetbqXC"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "A World So Cold",
+        "url": "https://open.spotify.com/album/5FKNMvsrXL5G3YKpWbpdiY"
+      },
+      "artists": [
+        {
+          "name": "Smash Into Pieces",
+          "url": "https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq"
+        }
+      ],
+      "duration_ms": 211601,
+      "name": "A World So Cold",
+      "url": "https://open.spotify.com/track/6hT01vPTSs0QP1eJNo5ODu"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -783,22 +799,6 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "A World So Cold",
-        "url": "https://open.spotify.com/album/5FKNMvsrXL5G3YKpWbpdiY"
-      },
-      "artists": [
-        {
-          "name": "Smash Into Pieces",
-          "url": "https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq"
-        }
-      ],
-      "duration_ms": 211601,
-      "name": "A World So Cold",
-      "url": "https://open.spotify.com/track/6hT01vPTSs0QP1eJNo5ODu"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
         "name": "POPSTAR",
         "url": "https://open.spotify.com/album/5OoouTPW957KsljluBwi8a"
       },
@@ -811,6 +811,22 @@
       "duration_ms": 142000,
       "name": "POPSTAR",
       "url": "https://open.spotify.com/track/3ZXZQ66qgemq9bIXXlq5lp"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "Ett hj\u00e4rta utan adress",
+        "url": "https://open.spotify.com/album/3IJ5PO3fEF6zNActgpsMYO"
+      },
+      "artists": [
+        {
+          "name": "Adrian Mac\u00e9us",
+          "url": "https://open.spotify.com/artist/1znCudkO8pApRUyRijRN2g"
+        }
+      ],
+      "duration_ms": 196901,
+      "name": "H\u00e4lsa satan",
+      "url": "https://open.spotify.com/track/5ZooL3IGyiI12IPHI4JQyS"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -835,22 +851,6 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "Ett hj\u00e4rta utan adress",
-        "url": "https://open.spotify.com/album/3IJ5PO3fEF6zNActgpsMYO"
-      },
-      "artists": [
-        {
-          "name": "Adrian Mac\u00e9us",
-          "url": "https://open.spotify.com/artist/1znCudkO8pApRUyRijRN2g"
-        }
-      ],
-      "duration_ms": 196901,
-      "name": "H\u00e4lsa satan",
-      "url": "https://open.spotify.com/track/5ZooL3IGyiI12IPHI4JQyS"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
         "name": "Lonely by Another Name",
         "url": "https://open.spotify.com/album/7zGuV7WxIznZ5dxithXlvN"
       },
@@ -863,26 +863,6 @@
       "duration_ms": 184436,
       "name": "Lonely by Another Name",
       "url": "https://open.spotify.com/track/2QXjZJP4MBo3EnM8HK8lOP"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
-        "name": "Same Blood",
-        "url": "https://open.spotify.com/album/45xwIIDXGvK4grEK2CGhNn"
-      },
-      "artists": [
-        {
-          "name": "Emelie Trahan",
-          "url": "https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq"
-        },
-        {
-          "name": "The Hunger Games",
-          "url": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
-        }
-      ],
-      "duration_ms": 197938,
-      "name": "Same Blood - From The Hunger Games: Sunrise on the Reaping - The Album",
-      "url": "https://open.spotify.com/track/6u6Rhxik3oZ9GsCbXjuBxz"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -903,22 +883,38 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "Gul & Bl\u00e5",
-        "url": "https://open.spotify.com/album/4hJ8rC0GSt9kDREUjoTany"
+        "name": "Som ingen annan kan",
+        "url": "https://open.spotify.com/album/28rKqI5IIwC40zeIqBppSe"
       },
       "artists": [
         {
-          "name": "Simon Superti",
-          "url": "https://open.spotify.com/artist/6NEj7qdWpQXSeiST36X7ES"
-        },
-        {
-          "name": "Alba August",
-          "url": "https://open.spotify.com/artist/0254wvnQss59PncB9qm8qp"
+          "name": "SAAGA",
+          "url": "https://open.spotify.com/artist/70aXUBTaoJTK5U6eFgmG2J"
         }
       ],
-      "duration_ms": 233417,
-      "name": "Gul & Bl\u00e5",
-      "url": "https://open.spotify.com/track/7LvWt2SYsaj6p3e1ebSZzV"
+      "duration_ms": 163826,
+      "name": "Som ingen annan kan",
+      "url": "https://open.spotify.com/track/7t6tAw3LMtNyCjetSGfjWl"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "Same Blood",
+        "url": "https://open.spotify.com/album/45xwIIDXGvK4grEK2CGhNn"
+      },
+      "artists": [
+        {
+          "name": "Emelie Trahan",
+          "url": "https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq"
+        },
+        {
+          "name": "The Hunger Games",
+          "url": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
+        }
+      ],
+      "duration_ms": 197938,
+      "name": "Same Blood - From The Hunger Games: Sunrise on the Reaping - The Album",
+      "url": "https://open.spotify.com/track/6u6Rhxik3oZ9GsCbXjuBxz"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -955,18 +951,22 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "Som ingen annan kan",
-        "url": "https://open.spotify.com/album/28rKqI5IIwC40zeIqBppSe"
+        "name": "Gul & Bl\u00e5",
+        "url": "https://open.spotify.com/album/4hJ8rC0GSt9kDREUjoTany"
       },
       "artists": [
         {
-          "name": "SAAGA",
-          "url": "https://open.spotify.com/artist/70aXUBTaoJTK5U6eFgmG2J"
+          "name": "Simon Superti",
+          "url": "https://open.spotify.com/artist/6NEj7qdWpQXSeiST36X7ES"
+        },
+        {
+          "name": "Alba August",
+          "url": "https://open.spotify.com/artist/0254wvnQss59PncB9qm8qp"
         }
       ],
-      "duration_ms": 163826,
-      "name": "Som ingen annan kan",
-      "url": "https://open.spotify.com/track/7t6tAw3LMtNyCjetSGfjWl"
+      "duration_ms": 233417,
+      "name": "Gul & Bl\u00e5",
+      "url": "https://open.spotify.com/track/7LvWt2SYsaj6p3e1ebSZzV"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -987,22 +987,6 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "St\u00e5r under stj\u00e4rnor",
-        "url": "https://open.spotify.com/album/3o8pj1P2qZzDWYD4NviSTX"
-      },
-      "artists": [
-        {
-          "name": "Simon Superti",
-          "url": "https://open.spotify.com/artist/6NEj7qdWpQXSeiST36X7ES"
-        }
-      ],
-      "duration_ms": 267216,
-      "name": "St\u00e5r under stj\u00e4rnor",
-      "url": "https://open.spotify.com/track/5CsNSBL241fXvkibiuu9nq"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
         "name": "Musik f\u00f6r alla",
         "url": "https://open.spotify.com/album/5yuu4qCXp8PieAJgGAQKUz"
       },
@@ -1015,22 +999,6 @@
       "duration_ms": 195106,
       "name": "Musik f\u00f6r alla",
       "url": "https://open.spotify.com/track/1JBeE1pa5KUDXeQETRStSe"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
-        "name": "POWERBALLADER",
-        "url": "https://open.spotify.com/album/278kUvgRBmXIOjp0tOO8FE"
-      },
-      "artists": [
-        {
-          "name": "Newkid",
-          "url": "https://open.spotify.com/artist/5wXRHaEx8AvtUv0gyZHGf6"
-        }
-      ],
-      "duration_ms": 162918,
-      "name": "Farligaste",
-      "url": "https://open.spotify.com/track/3EMO5vkEN7sFkDUyKNaD1Y"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -1051,6 +1019,38 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
+        "name": "POWERBALLADER",
+        "url": "https://open.spotify.com/album/278kUvgRBmXIOjp0tOO8FE"
+      },
+      "artists": [
+        {
+          "name": "Newkid",
+          "url": "https://open.spotify.com/artist/5wXRHaEx8AvtUv0gyZHGf6"
+        }
+      ],
+      "duration_ms": 162918,
+      "name": "Farligaste",
+      "url": "https://open.spotify.com/track/3EMO5vkEN7sFkDUyKNaD1Y"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "St\u00e5r under stj\u00e4rnor",
+        "url": "https://open.spotify.com/album/3o8pj1P2qZzDWYD4NviSTX"
+      },
+      "artists": [
+        {
+          "name": "Simon Superti",
+          "url": "https://open.spotify.com/artist/6NEj7qdWpQXSeiST36X7ES"
+        }
+      ],
+      "duration_ms": 267216,
+      "name": "St\u00e5r under stj\u00e4rnor",
+      "url": "https://open.spotify.com/track/5CsNSBL241fXvkibiuu9nq"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
         "name": "Miracle",
         "url": "https://open.spotify.com/album/5WFkoeD18MlAtIPCPWULZa"
       },
@@ -1063,6 +1063,22 @@
       "duration_ms": 185787,
       "name": "Miracle",
       "url": "https://open.spotify.com/track/6wTYe0HC4MIpNpjuxX9R5E"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "Dennis jag saknar dig",
+        "url": "https://open.spotify.com/album/56gkINo3aP5VqYkl0cZM0R"
+      },
+      "artists": [
+        {
+          "name": "Korslagda",
+          "url": "https://open.spotify.com/artist/7uW0TRg4ie6mixKsuLEuAv"
+        }
+      ],
+      "duration_ms": 262899,
+      "name": "Dennis jag saknar dig",
+      "url": "https://open.spotify.com/track/1Zz3d9vrP4BW8EFebHOiqm"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -1091,22 +1107,6 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "Look At You",
-        "url": "https://open.spotify.com/album/3S2u5fv2cIUi8a3ByngJ5G"
-      },
-      "artists": [
-        {
-          "name": "Ellen Krauss",
-          "url": "https://open.spotify.com/artist/1hY6WSJRQy3FPTnmprOBVh"
-        }
-      ],
-      "duration_ms": 143502,
-      "name": "Look At You",
-      "url": "https://open.spotify.com/track/1cwsPU0nmZE7fllF580Xdt"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
         "name": "V\u00e4nner tittar inte s\u00e5 p\u00e5 varandra",
         "url": "https://open.spotify.com/album/0pTjP3KCy5PLkXblNIsKNb"
       },
@@ -1123,18 +1123,18 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "Dennis jag saknar dig",
-        "url": "https://open.spotify.com/album/56gkINo3aP5VqYkl0cZM0R"
+        "name": "Look At You",
+        "url": "https://open.spotify.com/album/3S2u5fv2cIUi8a3ByngJ5G"
       },
       "artists": [
         {
-          "name": "Korslagda",
-          "url": "https://open.spotify.com/artist/7uW0TRg4ie6mixKsuLEuAv"
+          "name": "Ellen Krauss",
+          "url": "https://open.spotify.com/artist/1hY6WSJRQy3FPTnmprOBVh"
         }
       ],
-      "duration_ms": 262899,
-      "name": "Dennis jag saknar dig",
-      "url": "https://open.spotify.com/track/1Zz3d9vrP4BW8EFebHOiqm"
+      "duration_ms": 143502,
+      "name": "Look At You",
+      "url": "https://open.spotify.com/track/1cwsPU0nmZE7fllF580Xdt"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -1187,22 +1187,6 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "I Roll My Eyes",
-        "url": "https://open.spotify.com/album/0B9aMMr8XBcTwyyKGVNXeG"
-      },
-      "artists": [
-        {
-          "name": "Ellen Krauss",
-          "url": "https://open.spotify.com/artist/1hY6WSJRQy3FPTnmprOBVh"
-        }
-      ],
-      "duration_ms": 171625,
-      "name": "I Roll My Eyes",
-      "url": "https://open.spotify.com/track/3MgmGCYPqMIh8RVhlHmYRf"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
         "name": "DNH",
         "url": "https://open.spotify.com/album/3tUeyucSQP4QdGyf02wKDN"
       },
@@ -1215,6 +1199,22 @@
       "duration_ms": 147600,
       "name": "DNH",
       "url": "https://open.spotify.com/track/1PGde5PALlkGdlPizKNDLo"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "I Roll My Eyes",
+        "url": "https://open.spotify.com/album/0B9aMMr8XBcTwyyKGVNXeG"
+      },
+      "artists": [
+        {
+          "name": "Ellen Krauss",
+          "url": "https://open.spotify.com/artist/1hY6WSJRQy3FPTnmprOBVh"
+        }
+      ],
+      "duration_ms": 171625,
+      "name": "I Roll My Eyes",
+      "url": "https://open.spotify.com/track/3MgmGCYPqMIh8RVhlHmYRf"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -1291,22 +1291,6 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "Arkadien",
-        "url": "https://open.spotify.com/album/2PGQIDyU2gv1Zlm51Huh8h"
-      },
-      "artists": [
-        {
-          "name": "Joakim Berg",
-          "url": "https://open.spotify.com/artist/5Z3qZD6rDNxloqapoa1QUC"
-        }
-      ],
-      "duration_ms": 234254,
-      "name": "Arkadien",
-      "url": "https://open.spotify.com/track/5x7C2GUAvBfd4s1P33dgRc"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
         "name": "C'mon be yourself",
         "url": "https://open.spotify.com/album/6ecp2YHACPwPDjeP56kLl3"
       },
@@ -1319,6 +1303,22 @@
       "duration_ms": 191720,
       "name": "C'mon be yourself",
       "url": "https://open.spotify.com/track/1MBoADj1QdVkvPelctx9b7"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "Arkadien",
+        "url": "https://open.spotify.com/album/2PGQIDyU2gv1Zlm51Huh8h"
+      },
+      "artists": [
+        {
+          "name": "Joakim Berg",
+          "url": "https://open.spotify.com/artist/5Z3qZD6rDNxloqapoa1QUC"
+        }
+      ],
+      "duration_ms": 234254,
+      "name": "Arkadien",
+      "url": "https://open.spotify.com/track/5x7C2GUAvBfd4s1P33dgRc"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -1355,22 +1355,6 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "Leva f\u00f6r alltid (Sveriges officiella VM-l\u00e5t 2026)",
-        "url": "https://open.spotify.com/album/4eBwT9tto4VD3x0wvI4hCg"
-      },
-      "artists": [
-        {
-          "name": "Thomas Stenstr\u00f6m",
-          "url": "https://open.spotify.com/artist/2DWNa2o3BbsIHeBq7Iu6E7"
-        }
-      ],
-      "duration_ms": 202640,
-      "name": "Leva f\u00f6r alltid - Sveriges officiella VM-l\u00e5t 2026",
-      "url": "https://open.spotify.com/track/29LodsetZFyeTG00AJUoJz"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
         "name": "Den b\u00e4sta tiden v\u00e4ntar p\u00e5 dig",
         "url": "https://open.spotify.com/album/4yJdG4tO1FbNtwCuslGTQ5"
       },
@@ -1383,6 +1367,22 @@
       "duration_ms": 186341,
       "name": "Den b\u00e4sta tiden v\u00e4ntar p\u00e5 dig",
       "url": "https://open.spotify.com/track/57ndpw7ws6dmXinpgXL9DA"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "Leva f\u00f6r alltid (Sveriges officiella VM-l\u00e5t 2026)",
+        "url": "https://open.spotify.com/album/4eBwT9tto4VD3x0wvI4hCg"
+      },
+      "artists": [
+        {
+          "name": "Thomas Stenstr\u00f6m",
+          "url": "https://open.spotify.com/artist/2DWNa2o3BbsIHeBq7Iu6E7"
+        }
+      ],
+      "duration_ms": 202640,
+      "name": "Leva f\u00f6r alltid - Sveriges officiella VM-l\u00e5t 2026",
+      "url": "https://open.spotify.com/track/29LodsetZFyeTG00AJUoJz"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -1403,22 +1403,6 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "120-s\u00e4ng",
-        "url": "https://open.spotify.com/album/5YPkGnfwd6g6CeoTGVVuCh"
-      },
-      "artists": [
-        {
-          "name": "Eah J\u00e9",
-          "url": "https://open.spotify.com/artist/01FFlOpQoTLXIBTp0p9MEc"
-        }
-      ],
-      "duration_ms": 224500,
-      "name": "120-s\u00e4ng",
-      "url": "https://open.spotify.com/track/7D3ZwUS3PsFtOIk5pifgvy"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
         "name": "Bar N\u00eemes - Primi",
         "url": "https://open.spotify.com/album/06AGXEqbJ1UENdFc72MHwt"
       },
@@ -1431,6 +1415,22 @@
       "duration_ms": 152564,
       "name": "En sida kvar",
       "url": "https://open.spotify.com/track/7owM8j72H8DL82iaeKWzfQ"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "120-s\u00e4ng",
+        "url": "https://open.spotify.com/album/5YPkGnfwd6g6CeoTGVVuCh"
+      },
+      "artists": [
+        {
+          "name": "Eah J\u00e9",
+          "url": "https://open.spotify.com/artist/01FFlOpQoTLXIBTp0p9MEc"
+        }
+      ],
+      "duration_ms": 224500,
+      "name": "120-s\u00e4ng",
+      "url": "https://open.spotify.com/track/7D3ZwUS3PsFtOIk5pifgvy"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -1499,22 +1499,6 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "Farsans Lilla Anneli",
-        "url": "https://open.spotify.com/album/5PLPDDZeVUpa2jSmcIE72B"
-      },
-      "artists": [
-        {
-          "name": "HOFFMAESTRO",
-          "url": "https://open.spotify.com/artist/6hL8IlB7tKuRiqChLyEJGr"
-        }
-      ],
-      "duration_ms": 180213,
-      "name": "Farsans Lilla Anneli",
-      "url": "https://open.spotify.com/track/4MqDDf2TgZQcJBjFIq8Iqd"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
         "name": "Ett knapptryck ifr\u00e5n",
         "url": "https://open.spotify.com/album/5qCEK3MPEB6xc3otauAuW7"
       },
@@ -1527,22 +1511,6 @@
       "duration_ms": 189600,
       "name": "Ett knapptryck ifr\u00e5n",
       "url": "https://open.spotify.com/track/2haNwOWjbb9G3CvwmZJy3w"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
-        "name": "Tryna make it in LA (Deluxe)",
-        "url": "https://open.spotify.com/album/6ELnL9vR5ufPGdqZIy67Zh"
-      },
-      "artists": [
-        {
-          "name": "Kerstin Ljungstr\u00f6m",
-          "url": "https://open.spotify.com/artist/5OoHiZhOXBrB73x6TixINe"
-        }
-      ],
-      "duration_ms": 217266,
-      "name": "Ett \u00e5r - Bonus Track",
-      "url": "https://open.spotify.com/track/4OJOZJLUnGun7f2qeIc7h7"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -1563,6 +1531,38 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
+        "name": "Farsans Lilla Anneli",
+        "url": "https://open.spotify.com/album/5PLPDDZeVUpa2jSmcIE72B"
+      },
+      "artists": [
+        {
+          "name": "HOFFMAESTRO",
+          "url": "https://open.spotify.com/artist/6hL8IlB7tKuRiqChLyEJGr"
+        }
+      ],
+      "duration_ms": 180213,
+      "name": "Farsans Lilla Anneli",
+      "url": "https://open.spotify.com/track/4MqDDf2TgZQcJBjFIq8Iqd"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "Tryna make it in LA (Deluxe)",
+        "url": "https://open.spotify.com/album/6ELnL9vR5ufPGdqZIy67Zh"
+      },
+      "artists": [
+        {
+          "name": "Kerstin Ljungstr\u00f6m",
+          "url": "https://open.spotify.com/artist/5OoHiZhOXBrB73x6TixINe"
+        }
+      ],
+      "duration_ms": 217266,
+      "name": "Ett \u00e5r - Bonus Track",
+      "url": "https://open.spotify.com/track/4OJOZJLUnGun7f2qeIc7h7"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
         "name": "Te Dua",
         "url": "https://open.spotify.com/album/3xMa4qt4EZrhR8H2y55Kke"
       },
@@ -1575,22 +1575,6 @@
       "duration_ms": 169297,
       "name": "Te Dua",
       "url": "https://open.spotify.com/track/0ZP0ORBePjiADojgQS0s4p"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
-        "name": "Ritual",
-        "url": "https://open.spotify.com/album/48kNSC9VNag007n2cdI374"
-      },
-      "artists": [
-        {
-          "name": "Icona Pop",
-          "url": "https://open.spotify.com/artist/1VBflYyxBhnDc9uVib98rw"
-        }
-      ],
-      "duration_ms": 204483,
-      "name": "Hurt",
-      "url": "https://open.spotify.com/track/4We6KzS94ZJk0a4zSH4b9o"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -1611,18 +1595,18 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "Fantiserar",
-        "url": "https://open.spotify.com/album/1I5rl1epHuk0wEahddMPfL"
+        "name": "Ritual",
+        "url": "https://open.spotify.com/album/48kNSC9VNag007n2cdI374"
       },
       "artists": [
         {
-          "name": "Eah J\u00e9",
-          "url": "https://open.spotify.com/artist/01FFlOpQoTLXIBTp0p9MEc"
+          "name": "Icona Pop",
+          "url": "https://open.spotify.com/artist/1VBflYyxBhnDc9uVib98rw"
         }
       ],
-      "duration_ms": 156724,
-      "name": "Fantiserar",
-      "url": "https://open.spotify.com/track/6Iacj2942oCDNmDrcr51nu"
+      "duration_ms": 204483,
+      "name": "Hurt",
+      "url": "https://open.spotify.com/track/4We6KzS94ZJk0a4zSH4b9o"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -1643,6 +1627,22 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
+        "name": "Fantiserar",
+        "url": "https://open.spotify.com/album/1I5rl1epHuk0wEahddMPfL"
+      },
+      "artists": [
+        {
+          "name": "Eah J\u00e9",
+          "url": "https://open.spotify.com/artist/01FFlOpQoTLXIBTp0p9MEc"
+        }
+      ],
+      "duration_ms": 156724,
+      "name": "Fantiserar",
+      "url": "https://open.spotify.com/track/6Iacj2942oCDNmDrcr51nu"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
         "name": "My Sadness Needs Your Full Attention (Part 1)",
         "url": "https://open.spotify.com/album/2kNqAUut2X0XLNHOOhlP04"
       },
@@ -1659,18 +1659,18 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "Tiden i min hand (Om 100 \u00e5r)",
-        "url": "https://open.spotify.com/album/0JoXr5oqVqlQuSbwErn0Kj"
+        "name": "Gjort Allting Igen",
+        "url": "https://open.spotify.com/album/4xkiGsURCn3aFmCSKULkGf"
       },
       "artists": [
         {
-          "name": "FILIPPA",
-          "url": "https://open.spotify.com/artist/41WN1nz3GcBqnMZEwJCViG"
+          "name": "Norlie & KKV",
+          "url": "https://open.spotify.com/artist/2u8P7EawurNYoIzRtr5Knk"
         }
       ],
-      "duration_ms": 181240,
-      "name": "Tiden i min hand (Om 100 \u00e5r)",
-      "url": "https://open.spotify.com/track/3wYzLu8teMxrY6GG2DE5Nj"
+      "duration_ms": 147112,
+      "name": "Gjort Allting Igen",
+      "url": "https://open.spotify.com/track/4iuBy5w5oKIaX6ihgX1CYd"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -1699,82 +1699,18 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "I thought this story wasn't about me",
-        "url": "https://open.spotify.com/album/2vrhyLpkOHQXewh8NMbmL2"
+        "name": "Tiden i min hand (Om 100 \u00e5r)",
+        "url": "https://open.spotify.com/album/0JoXr5oqVqlQuSbwErn0Kj"
       },
       "artists": [
         {
-          "name": "Tove Styrke",
-          "url": "https://open.spotify.com/artist/2QSPrJfYeRXaltEEiriXN9"
+          "name": "FILIPPA",
+          "url": "https://open.spotify.com/artist/41WN1nz3GcBqnMZEwJCViG"
         }
       ],
-      "duration_ms": 232625,
-      "name": "Look at me",
-      "url": "https://open.spotify.com/track/7K04ooT8CNK1ZPwiKa9XPo"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
-        "name": "Gjort Allting Igen",
-        "url": "https://open.spotify.com/album/4xkiGsURCn3aFmCSKULkGf"
-      },
-      "artists": [
-        {
-          "name": "Norlie & KKV",
-          "url": "https://open.spotify.com/artist/2u8P7EawurNYoIzRtr5Knk"
-        }
-      ],
-      "duration_ms": 147112,
-      "name": "Gjort Allting Igen",
-      "url": "https://open.spotify.com/track/4iuBy5w5oKIaX6ihgX1CYd"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
-        "name": "Rakt i kaklet",
-        "url": "https://open.spotify.com/album/63xIwF9Pt9Vd2IjhplezFU"
-      },
-      "artists": [
-        {
-          "name": "Simon Superti",
-          "url": "https://open.spotify.com/artist/6NEj7qdWpQXSeiST36X7ES"
-        }
-      ],
-      "duration_ms": 179517,
-      "name": "Rakt i kaklet",
-      "url": "https://open.spotify.com/track/3CJ6cEV4Z3YaNarSa4pOpp"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
-        "name": "Kontrollen & f\u00f6rlusten av den",
-        "url": "https://open.spotify.com/album/7JPUfsQrBO9S6Z6vY9PcI7"
-      },
-      "artists": [
-        {
-          "name": "Den svenska bj\u00f6rnstammen",
-          "url": "https://open.spotify.com/artist/0NyrvUybTePmsuED5vZi4G"
-        }
-      ],
-      "duration_ms": 183749,
-      "name": "Kontrollen & f\u00f6rlusten av den",
-      "url": "https://open.spotify.com/track/3N7nomr3lQ8x9GPMVYSbKf"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
-        "name": "Wait, Don't Go!",
-        "url": "https://open.spotify.com/album/6rxCdPdejAJKdGo3yOQiGC"
-      },
-      "artists": [
-        {
-          "name": "ORKID",
-          "url": "https://open.spotify.com/artist/2fTfS7krIHHUCF6dRQmbkG"
-        }
-      ],
-      "duration_ms": 151384,
-      "name": "Wait, Don't Go!",
-      "url": "https://open.spotify.com/track/3LuO0CKLTxVeOAXKymtidK"
+      "duration_ms": 181240,
+      "name": "Tiden i min hand (Om 100 \u00e5r)",
+      "url": "https://open.spotify.com/track/3wYzLu8teMxrY6GG2DE5Nj"
     },
     {
       "added_at": "2026-12-17 23:00:36",
@@ -1795,6 +1731,86 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
+        "name": "Kontrollen & f\u00f6rlusten av den",
+        "url": "https://open.spotify.com/album/7JPUfsQrBO9S6Z6vY9PcI7"
+      },
+      "artists": [
+        {
+          "name": "Den svenska bj\u00f6rnstammen",
+          "url": "https://open.spotify.com/artist/0NyrvUybTePmsuED5vZi4G"
+        }
+      ],
+      "duration_ms": 183749,
+      "name": "Kontrollen & f\u00f6rlusten av den",
+      "url": "https://open.spotify.com/track/3N7nomr3lQ8x9GPMVYSbKf"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "I thought this story wasn't about me",
+        "url": "https://open.spotify.com/album/2vrhyLpkOHQXewh8NMbmL2"
+      },
+      "artists": [
+        {
+          "name": "Tove Styrke",
+          "url": "https://open.spotify.com/artist/2QSPrJfYeRXaltEEiriXN9"
+        }
+      ],
+      "duration_ms": 232625,
+      "name": "Look at me",
+      "url": "https://open.spotify.com/track/7K04ooT8CNK1ZPwiKa9XPo"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "Rakt i kaklet",
+        "url": "https://open.spotify.com/album/63xIwF9Pt9Vd2IjhplezFU"
+      },
+      "artists": [
+        {
+          "name": "Simon Superti",
+          "url": "https://open.spotify.com/artist/6NEj7qdWpQXSeiST36X7ES"
+        }
+      ],
+      "duration_ms": 179517,
+      "name": "Rakt i kaklet",
+      "url": "https://open.spotify.com/track/3CJ6cEV4Z3YaNarSa4pOpp"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "Backdoor To Heaven / Pretty Toes",
+        "url": "https://open.spotify.com/album/5YG3KwkyZ2VKKYEnDnP1pM"
+      },
+      "artists": [
+        {
+          "name": "Deki Alem",
+          "url": "https://open.spotify.com/artist/2AK3F4tVjxYuqSGefozy52"
+        }
+      ],
+      "duration_ms": 139736,
+      "name": "Backdoor To Heaven",
+      "url": "https://open.spotify.com/track/1rQRaSO8J6zPgZZLcx8MeX"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
+        "name": "Wait, Don't Go!",
+        "url": "https://open.spotify.com/album/6rxCdPdejAJKdGo3yOQiGC"
+      },
+      "artists": [
+        {
+          "name": "ORKID",
+          "url": "https://open.spotify.com/artist/2fTfS7krIHHUCF6dRQmbkG"
+        }
+      ],
+      "duration_ms": 151384,
+      "name": "Wait, Don't Go!",
+      "url": "https://open.spotify.com/track/3LuO0CKLTxVeOAXKymtidK"
+    },
+    {
+      "added_at": "2026-12-17 23:00:36",
+      "album": {
         "name": "Himlen \u00e4r oskyldigt bl\u00e5",
         "url": "https://open.spotify.com/album/2YeDXQKCSMPg9H1j244Wwl"
       },
@@ -1811,42 +1827,18 @@
     {
       "added_at": "2026-12-17 23:00:36",
       "album": {
-        "name": "04046",
-        "url": "https://open.spotify.com/album/57uloIBYWxhan0hNkNgXe0"
+        "name": "Porslin - Live p\u00e5 Scandinavium",
+        "url": "https://open.spotify.com/album/0OE1IqBEnutC8piq2iACSf"
       },
       "artists": [
         {
-          "name": "Timbuktu",
-          "url": "https://open.spotify.com/artist/4bOG1sx3QHFbOUVLNmMpPe"
-        },
-        {
-          "name": "Knut\u20ac",
-          "url": "https://open.spotify.com/artist/7n3qgKSD6IGnbzODQWnGTa"
-        },
-        {
-          "name": "Viggo Nobis",
-          "url": "https://open.spotify.com/artist/3vE3OY3LIv4cbKmTVmCXxJ"
+          "name": "Miss Li",
+          "url": "https://open.spotify.com/artist/04HqRx07Bv9gh7rsrMTqs7"
         }
       ],
-      "duration_ms": 253121,
-      "name": "04046",
-      "url": "https://open.spotify.com/track/1nsdKj6ksxojKOHkIzUOLC"
-    },
-    {
-      "added_at": "2026-12-17 23:00:36",
-      "album": {
-        "name": "S\u00e5 l\u00e4tt",
-        "url": "https://open.spotify.com/album/69xPHVyPT1C0V6kvB00K9g"
-      },
-      "artists": [
-        {
-          "name": "Genom Natten",
-          "url": "https://open.spotify.com/artist/5UkGksYXrb5tn3IEjgVFb9"
-        }
-      ],
-      "duration_ms": 188448,
-      "name": "S\u00e5 l\u00e4tt",
-      "url": "https://open.spotify.com/track/0FTLZJk8x9qJrI7Dgwotr9"
+      "duration_ms": 255700,
+      "name": "Porslin - Live p\u00e5 Scandinavium",
+      "url": "https://open.spotify.com/track/0IPYlFnqmw3TfhN3FGdyiS"
     }
   ],
   "unique_name": "Made in Sweden",

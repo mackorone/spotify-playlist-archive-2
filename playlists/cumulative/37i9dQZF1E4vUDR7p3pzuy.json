@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Whispergun, photophor, The Poor Toms and more",
+  "description": "With Whispergun, Vampire Moon, photophor and more",
   "name": "DePitcha Radio",
   "tracks": [
     {
@@ -330,6 +330,24 @@
       "duration_ms": 205500,
       "name": "A Heart Cries",
       "url": "https://open.spotify.com/track/5RsvOuAAaoEzABnhi2dLcl"
+    },
+    {
+      "album": {
+        "name": "Some Things I've Loved",
+        "url": "https://open.spotify.com/album/3YGnrPC05hu6oX6OZGD5os"
+      },
+      "artists": [
+        {
+          "name": "G. Mike Jr.",
+          "url": "https://open.spotify.com/artist/47rSfD1KFa2YGBZ4ZaEWB4"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233549,
+      "name": "A Jack With One Eye - Radio Edit",
+      "url": "https://open.spotify.com/track/2Mg5ZcC0Es4R6bLvHSP5im"
     },
     {
       "album": {
@@ -1866,7 +1884,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 222911,
       "name": "Ati Your Funeral",
       "url": "https://open.spotify.com/track/4yTkDKlVjNHZOYi9uLhcsT"
@@ -2378,7 +2396,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 320306,
       "name": "Beating Still",
       "url": "https://open.spotify.com/track/2oHA87PZ4nRb60nynlfvYc"
@@ -2490,7 +2508,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 197162,
       "name": "Belladonna (This Is How You Die)",
       "url": "https://open.spotify.com/track/3aFjFZEmtjkXToERLZInvC"
@@ -3400,6 +3418,24 @@
       "duration_ms": 146493,
       "name": "Brainglow Nights",
       "url": "https://open.spotify.com/track/1H8R0IiVnfhidEmkd9Z94x"
+    },
+    {
+      "album": {
+        "name": "Brave The Cold",
+        "url": "https://open.spotify.com/album/3iuH6BCB3zACMZBFuVIdWu"
+      },
+      "artists": [
+        {
+          "name": "X-Ray Love",
+          "url": "https://open.spotify.com/artist/6Eyp0Ls7gZPORM8NefhIcP"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218546,
+      "name": "Brave The Cold",
+      "url": "https://open.spotify.com/track/2sVnTE0rieo29561ooXHYR"
     },
     {
       "album": {
@@ -4740,6 +4776,28 @@
       "duration_ms": 260077,
       "name": "City I",
       "url": "https://open.spotify.com/track/5ofKOeEs3Qz6odrvQNZAqd"
+    },
+    {
+      "album": {
+        "name": "Resurrection",
+        "url": "https://open.spotify.com/album/0FFpdPIvTWyIONdatOHaRr"
+      },
+      "artists": [
+        {
+          "name": "The Kentucky Vampires",
+          "url": "https://open.spotify.com/artist/4pDaeQGSiBVjORVjvwCDVP"
+        },
+        {
+          "name": "Gordon Young",
+          "url": "https://open.spotify.com/artist/5TxRbJKUnMdrNj8WQGw4dm"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178287,
+      "name": "Clara Anima Demo - Gordon Young Mix",
+      "url": "https://open.spotify.com/track/1DFLZjr4CwJ77AiqS75wFI"
     },
     {
       "album": {
@@ -6854,7 +6912,7 @@
       ],
       "date_added": "2026-06-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 346000,
       "name": "Destiny - Extended",
       "url": "https://open.spotify.com/track/3umS0zJJU7lyQ81TvqlzdI"
@@ -8563,6 +8621,24 @@
     },
     {
       "album": {
+        "name": "ABSOLUTE",
+        "url": "https://open.spotify.com/album/69sBCvMVz0GnAPFpbTbTYL"
+      },
+      "artists": [
+        {
+          "name": "Schonwald",
+          "url": "https://open.spotify.com/artist/7I5OdlxIi04kr13fxOZWIW"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251525,
+      "name": "Everything",
+      "url": "https://open.spotify.com/track/3odNrbdBd9qUQRiHPgMCOz"
+    },
+    {
+      "album": {
         "name": "Everything and Nothing",
         "url": "https://open.spotify.com/album/2R7Jq3K0Tq0DOC2xXN4Qap"
       },
@@ -9884,7 +9960,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 191442,
       "name": "Formydehal",
       "url": "https://open.spotify.com/track/6BuMH9KZBOEPIJ8aje8VaB"
@@ -12054,7 +12130,7 @@
       ],
       "date_added": "2026-12-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 180868,
       "name": "I Am Free",
       "url": "https://open.spotify.com/track/56CO5YAltYGT4AfYbZXyPj"
@@ -12224,6 +12300,24 @@
       "duration_ms": 387527,
       "name": "I Got It Bad",
       "url": "https://open.spotify.com/track/2vwG74jskPYPrZaKu24XAy"
+    },
+    {
+      "album": {
+        "name": "Stirrings",
+        "url": "https://open.spotify.com/album/3HzM9ySJiH1AT6TqcMlaTv"
+      },
+      "artists": [
+        {
+          "name": "I Have Failed",
+          "url": "https://open.spotify.com/artist/5hAcgxJXLVEPfOhPPep1IV"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238222,
+      "name": "I Have Lost Another Friend",
+      "url": "https://open.spotify.com/track/4GmvwfAW9tmnZK8nTXbRlv"
     },
     {
       "album": {
@@ -12520,7 +12614,7 @@
       ],
       "date_added": "2026-10-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 212343,
       "name": "I WALK AROUND ON HALLOWEEN (LOOKING FOR YOUR GHOST) - Radio Edit",
       "url": "https://open.spotify.com/track/0CEPIXPoBemKxIJv6Hhwcl"
@@ -15226,7 +15320,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 320038,
       "name": "Lights",
       "url": "https://open.spotify.com/track/0jBlKMuzrZJAytUd2IHRiE"
@@ -15850,7 +15944,7 @@
       ],
       "date_added": "2026-04-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 235853,
       "name": "Lucifer\u2019s Song",
       "url": "https://open.spotify.com/track/3nTpIsF9hZUx5oOFdbCepS"
@@ -17638,7 +17732,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 258018,
       "name": "Never Forever",
       "url": "https://open.spotify.com/track/5sYFVlCzUjhWzCzJmaJXI9"
@@ -17982,6 +18076,24 @@
       "duration_ms": 292800,
       "name": "No Music No Hope",
       "url": "https://open.spotify.com/track/3hDiwWQ2dAzYPq9rPRzvxF"
+    },
+    {
+      "album": {
+        "name": "Stirrings",
+        "url": "https://open.spotify.com/album/3HzM9ySJiH1AT6TqcMlaTv"
+      },
+      "artists": [
+        {
+          "name": "I Have Failed",
+          "url": "https://open.spotify.com/artist/5hAcgxJXLVEPfOhPPep1IV"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 295846,
+      "name": "No One Means Nothing",
+      "url": "https://open.spotify.com/track/5v4SwtUKEwtAKUkvz32Uzp"
     },
     {
       "album": {
@@ -18714,7 +18826,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 154008,
       "name": "Onyx Melange Stranded On The Coast",
       "url": "https://open.spotify.com/track/7dkXudKfSok9rSmaKemLZA"
@@ -19224,7 +19336,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 237551,
       "name": "PARADOX - Deak Ferance Remix",
       "url": "https://open.spotify.com/track/2HaY9keHdPdnmkGG5edM8A"
@@ -19774,7 +19886,7 @@
       ],
       "date_added": "2026-12-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 265186,
       "name": "Pray",
       "url": "https://open.spotify.com/track/51a6YhyRN598Gf0m9ekmR2"
@@ -20052,7 +20164,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 262000,
       "name": "Purge",
       "url": "https://open.spotify.com/track/1j3kTBYf5bp6YiaBL5xkXj"
@@ -20896,7 +21008,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 284548,
       "name": "Rorschach Rotorbabe",
       "url": "https://open.spotify.com/track/6oZvalL5v3elCyzvDC5WND"
@@ -21401,6 +21513,24 @@
     },
     {
       "album": {
+        "name": "Sand and Line",
+        "url": "https://open.spotify.com/album/0SNPrKMZw17fj88dncq9Rd"
+      },
+      "artists": [
+        {
+          "name": "Monica Richards",
+          "url": "https://open.spotify.com/artist/0VAjZRwjHiYpeYZHxrYME7"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248705,
+      "name": "Sand and Line",
+      "url": "https://open.spotify.com/track/0UjE5V24f782QtyM4vl2cK"
+    },
+    {
+      "album": {
         "name": "Sand Or Mortar",
         "url": "https://open.spotify.com/album/0a6oCiPspgu99bGyhkWP98"
       },
@@ -21484,7 +21614,7 @@
       ],
       "date_added": "2026-12-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 257989,
       "name": "Satisfaction",
       "url": "https://open.spotify.com/track/6iLZW5q1ZXqNWGEhq18Cs2"
@@ -25573,6 +25703,24 @@
     },
     {
       "album": {
+        "name": "The Aviary",
+        "url": "https://open.spotify.com/album/5XwTaG3WqotaCnItAsWIM4"
+      },
+      "artists": [
+        {
+          "name": "Black Swan Lane",
+          "url": "https://open.spotify.com/artist/4yTpcTQPkEjDWR0jhrlPin"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 306040,
+      "name": "The End Result",
+      "url": "https://open.spotify.com/track/7HAowiTHDujvsftUHKcLjz"
+    },
+    {
+      "album": {
         "name": "The Mirror Crack'd",
         "url": "https://open.spotify.com/album/1Eho67ThC99RfLCY30GRJP"
       },
@@ -25872,7 +26020,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 202916,
       "name": "The Holy Man",
       "url": "https://open.spotify.com/track/6TcOii3BvUQGUcjMCDYfvt"
@@ -26236,6 +26384,24 @@
       "duration_ms": 290880,
       "name": "The Plaice",
       "url": "https://open.spotify.com/track/599LQwbBwyZBCyn8GdwXvF"
+    },
+    {
+      "album": {
+        "name": "Stirrings",
+        "url": "https://open.spotify.com/album/3HzM9ySJiH1AT6TqcMlaTv"
+      },
+      "artists": [
+        {
+          "name": "I Have Failed",
+          "url": "https://open.spotify.com/artist/5hAcgxJXLVEPfOhPPep1IV"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249921,
+      "name": "The Rest",
+      "url": "https://open.spotify.com/track/1X2iJ7ZqMSuutbnhCc7LfT"
     },
     {
       "album": {
@@ -28072,7 +28238,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 266646,
       "name": "Under My Skin",
       "url": "https://open.spotify.com/track/5KYBf6L4mpJQkvSlAhUKsj"
@@ -28296,7 +28462,7 @@
       ],
       "date_added": "2026-12-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 233226,
       "name": "Upstairs",
       "url": "https://open.spotify.com/track/16LUuRXPspOAR4RGjl9yLx"
@@ -29253,6 +29419,24 @@
     },
     {
       "album": {
+        "name": "We Are the Ones",
+        "url": "https://open.spotify.com/album/7pOcHLMiBIIFI4D81DnQin"
+      },
+      "artists": [
+        {
+          "name": "The BlackAndRed",
+          "url": "https://open.spotify.com/artist/0hNIimNHGr0ZpCAfzp2gv3"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249768,
+      "name": "We Are the Ones",
+      "url": "https://open.spotify.com/track/2geGGerKeB6uPJKbAtvZrU"
+    },
+    {
+      "album": {
         "name": "Are \u2022 Sun? Light the Match & Burn the World",
         "url": "https://open.spotify.com/album/1AREeyYWJPtQJKE9cRcOKl"
       },
@@ -30042,7 +30226,7 @@
       ],
       "date_added": "2026-01-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 196171,
       "name": "Whomever You Need",
       "url": "https://open.spotify.com/track/3CSv43GAVspGJ281rrkb0M"
@@ -30500,7 +30684,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 190146,
       "name": "You are in my vision",
       "url": "https://open.spotify.com/track/5IDISsfG1jNZ98Du5f8VuP"
@@ -30716,7 +30900,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 158274,
       "name": "You\u2019ll Mistake the Dawn for Me",
       "url": "https://open.spotify.com/track/7CwJ7L29xlBS8ZuRHveGCc"

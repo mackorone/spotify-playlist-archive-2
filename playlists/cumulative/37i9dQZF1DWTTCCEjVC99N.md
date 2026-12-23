@@ -4,7 +4,7 @@
 
 > The biggest Arabic songs in the 2000's\. Cover: Nancy Ajram
 
-186 songs - 14 hr 32 min
+186 songs - 14 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@
 | [Ah Ya Aini](https://open.spotify.com/track/6V5xA92ndp9tGV5zdvIALP) | [Loai](https://open.spotify.com/artist/5OcZpV21cb8KFH7iTEnNwe) | [Ana Keda](https://open.spotify.com/album/5qW9f6PWnW4GD48vAVqPD2) | 4:32 | 2023-04-28 | 2023-06-26 |
 | [Ah Ya Aini Ya Leil \(Radio Edit\)](https://open.spotify.com/track/0dLk70DrxJj8vcjKnjh1GR) | [Loai](https://open.spotify.com/artist/5OcZpV21cb8KFH7iTEnNwe) | [Ana Keda](https://open.spotify.com/album/4Mb5BzRO2yegDi39yxjLmi) | 4:48 | 2021-12-06 | 2025-04-21 |
 | [Ah Ya Alby](https://open.spotify.com/track/7HT0g6P2sr8kypPzAFrg0n) | [Hakim](https://open.spotify.com/artist/1xCRJ0XrcQKEkjk50ILWbt) | [Tamni Aleek](https://open.spotify.com/album/0yvqd8VJNcQqT1z6OAQhDk) | 3:57 | 2021-12-06 |  |
+| [Ahla Donia](https://open.spotify.com/track/5SnZwtWr4RcHClLaQxO5q8) | [Elissa](https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR) | [Ahla Dounya](https://open.spotify.com/album/2lbMDIUyYAxZCGzqCFf2L3) | 4:17 | 2026-06-01 |  |
 | [Aiwa](https://open.spotify.com/track/7gAa16VY2PS2EjNw21Agfi) | [Darine](https://open.spotify.com/artist/7gYgOTEODPWgsUoEN7SOX9) | [Aiwa](https://open.spotify.com/album/2jul0O6rDywrSep6FMkdxM) | 3:11 | 2023-04-11 | 2025-04-21 |
 | [Ajmal Ihssas](https://open.spotify.com/track/2VHp98YYcFKrAy09IaiXN2) | [Elissa](https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR) | [Aayshalak](https://open.spotify.com/album/4iitDZmbi4tg9iCyUVkXY4) | 5:56 | 2021-12-06 |  |
 | [Akendni Maak](https://open.spotify.com/track/0yVxXWnrrQz0g8vrH7jcIj) | [Fadel Chaker](https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs) | [Allah We'Allam](https://open.spotify.com/album/6muIpUNhNmf5wF2kxKuBXt) | 5:13 | 2023-09-15 |  |
@@ -90,7 +91,6 @@
 | [Khallik Behalak](https://open.spotify.com/track/3x6eeSxs4I3WojBZF29MqW) | [Carole Samaha](https://open.spotify.com/artist/0CSSBwiYmYF569NxdQedQ3) | [Hodoudy El Sama](https://open.spotify.com/album/1J2MN9ZOWorZJegNnxLf8d) | 4:00 | 2021-12-06 | 2023-04-12 |
 | [Khetyar Al Akkaze](https://open.spotify.com/track/1Y98SreElMOdqOsrRws1G7) | [Fares Karam](https://open.spotify.com/artist/06LBSAoRYVLCzBU0HtlPW3) | [Yo' Borni](https://open.spotify.com/album/6AfoOjRZBJr5c4RMoWvF4c) | 3:31 | 2023-09-15 | 2025-07-01 |
 | [Khodnie Leek](https://open.spotify.com/track/2Q1y0ZgrJgzbTyvACOTS0S) | [Wael Kfoury](https://open.spotify.com/artist/09A6IffSw0t8L8sfuOCVws) | [Qarabe Laya](https://open.spotify.com/album/0uiLuHXwMxgA3P27LBmerO) | 4:42 | 2023-09-15 | 2025-07-01 |
-| [Kol Yuom Fe Omry](https://open.spotify.com/track/5SnZwtWr4RcHClLaQxO5q8) | [Elissa](https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR) | [Ahla Dounya](https://open.spotify.com/album/2lbMDIUyYAxZCGzqCFf2L3) | 5:22 | 2026-06-01 |  |
 | [La Li Leih](https://open.spotify.com/track/5hhDkl3N1QzsclG36yOBuK) | [Aline Khalaf](https://open.spotify.com/artist/0oclrFAehAHKcSC41QFabO) | [Best Of Aline Khalaf](https://open.spotify.com/album/5WqSrDBuoz8rpmrjLC0Kdv) | 4:10 | 2023-04-11 |  |
 | [Lail wa ra'ed wa reeh](https://open.spotify.com/track/3LYAlpFX0rhj6Qjk2XypDo) | [Wael Kfoury](https://open.spotify.com/artist/09A6IffSw0t8L8sfuOCVws) | [Wael Kafoury](https://open.spotify.com/album/4HDHX4mw0rAgcFEgcYWCSN) | 5:18 | 2021-12-06 | 2022-07-29 |
 | [Lail Wa Raed Wa Reeh](https://open.spotify.com/track/0J49Oq7Y8O4CSbdZeEVSBT) | [Wael Kfoury](https://open.spotify.com/artist/09A6IffSw0t8L8sfuOCVws) | [Shafouha Wsaroo Yegolou](https://open.spotify.com/album/6EXBTvB64hbk2R6jtFiaVu) | 5:15 | 2021-12-06 | 2023-02-01 |

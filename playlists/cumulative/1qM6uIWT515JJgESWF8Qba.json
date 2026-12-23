@@ -1151,6 +1151,28 @@
     },
     {
       "album": {
+        "name": "Colliding Into Space",
+        "url": "https://open.spotify.com/album/1lokk5aTuMMv3qwSCBsZLb"
+      },
+      "artists": [
+        {
+          "name": "Andreas Gavl\u00e9n",
+          "url": "https://open.spotify.com/artist/3oyWiGnLb2la5YPtEZEeXL"
+        },
+        {
+          "name": "Burnt Log",
+          "url": "https://open.spotify.com/artist/7q1PrhTwEgtU72kJ3g7qdC"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238384,
+      "name": "Colliding Into Space",
+      "url": "https://open.spotify.com/track/367Pbr28bYyIGqWs93miSd"
+    },
+    {
+      "album": {
         "name": "Come In For A Ride",
         "url": "https://open.spotify.com/album/0LQCVXXY3h4hzLBgcZl8SI"
       },

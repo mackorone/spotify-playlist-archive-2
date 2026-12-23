@@ -6,8 +6,104 @@
     "name": "KARENT official",
     "url": "https://open.spotify.com/user/9inet8qxlhk6sqmpad4tg3gjd"
   },
-  "snapshot_id": "AAAII78rjuUDtauFG5bkX8zX13WO6jgN",
+  "snapshot_id": "AAAIKeq6OF0l8pL5gkfbp8AYl6QbCpMS",
   "tracks": [
+    {
+      "added_at": "2026-12-22 06:59:56",
+      "album": {
+        "name": "\u307f\u306b\u304f\u3044\u304a\u3068\u306a\u306b\u306a\u308a\u307e\u3057\u305f",
+        "url": "https://open.spotify.com/album/5ukYz2snRYKDW2SnpuljHt"
+      },
+      "artists": [
+        {
+          "name": "\u9577\u8c37\u5ddd\u8ff7\u5b50",
+          "url": "https://open.spotify.com/artist/3n9k8n1br27BZGGUayRqXM"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "duration_ms": 176978,
+      "name": "\u6ce2\u9577\u3059\u3089\u3082\u9bae\u660e\u306d\uff01 (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/6f7o10m4jAxCMMw6evGNLo"
+    },
+    {
+      "added_at": "2026-12-22 07:00:25",
+      "album": {
+        "name": "\u30e9\u30af\u30ac\u30ad\u30ce\u30fc\u30c8",
+        "url": "https://open.spotify.com/album/1HMpGWUPUuK0aGQu4KWy2q"
+      },
+      "artists": [
+        {
+          "name": "LELELEP",
+          "url": "https://open.spotify.com/artist/7hrjvOBGbgVQCyfwwU1392"
+        }
+      ],
+      "duration_ms": 349820,
+      "name": "\u30af\u30ea\u30b9\u30de\u30b9\u304c\u304f\u308b\u307e\u3067\u306b",
+      "url": "https://open.spotify.com/track/5mTf9UB91ASfVm5UtUhTzX"
+    },
+    {
+      "added_at": "2026-12-22 07:00:42",
+      "album": {
+        "name": "\u30e9\u30b9\u30c8\u30e9\u30a4\u30c8\u30fb\u30b9\u30c6\u30e9",
+        "url": "https://open.spotify.com/album/5yRKh9nN5oyyk2JOnQCr4Y"
+      },
+      "artists": [
+        {
+          "name": "\u6253\u6253\u3060\u3044\u305a",
+          "url": "https://open.spotify.com/artist/2rNu4i6ukIVzYbNJ2Rh6Dd"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "duration_ms": 120062,
+      "name": "\u30a8\u30c7\u30f3\u30ba\u30b2\u30fc\u30c8 (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/4lhUmvVCVWwUWFYDpAvbVK"
+    },
+    {
+      "added_at": "2026-12-22 07:00:57",
+      "album": {
+        "name": "\u3068\u3045\u3048\u308b\u3076\u3059\u304d\u30fc\uff01",
+        "url": "https://open.spotify.com/album/5RvNiFiI7DIes3toZ14tvX"
+      },
+      "artists": [
+        {
+          "name": "\u3054\u30fc\u3076\u3059",
+          "url": "https://open.spotify.com/artist/5lKriRq41PGgbrOzMyAInY"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "duration_ms": 221659,
+      "name": "\u30af\u30ea\u30b9\u30de\u30b9\u304c\u604b\u3057\u3044\uff01 (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/3VnXQsb5P7Tb5qM9bjFbAl"
+    },
+    {
+      "added_at": "2026-12-22 07:01:12",
+      "album": {
+        "name": "Velvet Hunger",
+        "url": "https://open.spotify.com/album/6Mpnaf5SLbfKf64oQRfqXc"
+      },
+      "artists": [
+        {
+          "name": "\u306d\u3058\u5f0f",
+          "url": "https://open.spotify.com/artist/2WMWyRVZHCzEv713ZSdjAT"
+        },
+        {
+          "name": "GUMI",
+          "url": "https://open.spotify.com/artist/2XEx6N3gknSmtshM0PVuxu"
+        }
+      ],
+      "duration_ms": 177500,
+      "name": "\u611b\u3068\u98e2\u3048 (feat. GUMI)",
+      "url": "https://open.spotify.com/track/0ydXnwnnbEVHBp9bQCdpL2"
+    },
     {
       "added_at": "2026-12-15 07:46:54",
       "album": {
@@ -707,82 +803,6 @@
       "duration_ms": 268435,
       "name": "Shelley (you are) (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/4sFgkAIAg5VcqvWZbLnuZl"
-    },
-    {
-      "added_at": "2026-12-22 06:59:56",
-      "album": {
-        "name": "\u307f\u306b\u304f\u3044\u304a\u3068\u306a\u306b\u306a\u308a\u307e\u3057\u305f",
-        "url": "https://open.spotify.com/album/5ukYz2snRYKDW2SnpuljHt"
-      },
-      "artists": [
-        {
-          "name": "\u9577\u8c37\u5ddd\u8ff7\u5b50",
-          "url": "https://open.spotify.com/artist/3n9k8n1br27BZGGUayRqXM"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 176978,
-      "name": "\u6ce2\u9577\u3059\u3089\u3082\u9bae\u660e\u306d\uff01 (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/6f7o10m4jAxCMMw6evGNLo"
-    },
-    {
-      "added_at": "2026-12-22 07:00:25",
-      "album": {
-        "name": "\u30e9\u30af\u30ac\u30ad\u30ce\u30fc\u30c8",
-        "url": "https://open.spotify.com/album/1HMpGWUPUuK0aGQu4KWy2q"
-      },
-      "artists": [
-        {
-          "name": "LELELEP",
-          "url": "https://open.spotify.com/artist/7hrjvOBGbgVQCyfwwU1392"
-        }
-      ],
-      "duration_ms": 349820,
-      "name": "\u30af\u30ea\u30b9\u30de\u30b9\u304c\u304f\u308b\u307e\u3067\u306b",
-      "url": "https://open.spotify.com/track/5mTf9UB91ASfVm5UtUhTzX"
-    },
-    {
-      "added_at": "2026-12-22 07:00:42",
-      "album": {
-        "name": "\u30e9\u30b9\u30c8\u30e9\u30a4\u30c8\u30fb\u30b9\u30c6\u30e9",
-        "url": "https://open.spotify.com/album/5yRKh9nN5oyyk2JOnQCr4Y"
-      },
-      "artists": [
-        {
-          "name": "\u6253\u6253\u3060\u3044\u305a",
-          "url": "https://open.spotify.com/artist/2rNu4i6ukIVzYbNJ2Rh6Dd"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 120062,
-      "name": "\u30a8\u30c7\u30f3\u30ba\u30b2\u30fc\u30c8 (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/4lhUmvVCVWwUWFYDpAvbVK"
-    },
-    {
-      "added_at": "2026-12-22 07:00:57",
-      "album": {
-        "name": "\u3068\u3045\u3048\u308b\u3076\u3059\u304d\u30fc\uff01",
-        "url": "https://open.spotify.com/album/5RvNiFiI7DIes3toZ14tvX"
-      },
-      "artists": [
-        {
-          "name": "\u3054\u30fc\u3076\u3059",
-          "url": "https://open.spotify.com/artist/5lKriRq41PGgbrOzMyAInY"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 221659,
-      "name": "\u30af\u30ea\u30b9\u30de\u30b9\u304c\u604b\u3057\u3044\uff01 (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/3VnXQsb5P7Tb5qM9bjFbAl"
     }
   ],
   "unique_name": "KARENT\u30bb\u30ec\u30af\u30b7\u30e7\u30f3 Spending at Home",

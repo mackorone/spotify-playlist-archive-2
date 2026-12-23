@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYtDSKIiDhua.md) - [plain]
 
 > R&B and good vibe tracks for your current mood\. Cover: Celine Wanyi
 
-[Spotify](https://open.spotify.com/user/spotify) - 148,855 likes - 85 songs - 4 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 148,866 likes - 85 songs - 4 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYtDSKIiDhua.md) - [plain]
 | 4 | [So Good \(feat\. Kendrick Lamar\)](https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT) | [Jhené Aiko](https://open.spotify.com/artist/5ZS223C6JyBfXasXxrRqOk), [Kendrick Lamar](https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg) | [Westside Whimsy](https://open.spotify.com/album/3MG7Ev1JFfrwXKNCMxD5IK) | 3:57 |
 | 5 | [Things to Do](https://open.spotify.com/track/5xiZQGsS4D6mYbKHQeaKOc) | [Reggie the Leaf](https://open.spotify.com/artist/5FPAJUBwQYFvxfEoDlLXTP) | [Things to Do](https://open.spotify.com/album/7nG6QTJJNt0to1FP7vXEUL) | 3:42 |
 | 6 | [OUT OF MY MIND](https://open.spotify.com/track/4MXFcXnEb4JzG6h4vpiUWB) | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x), [Ye](https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq) | [OUT OF MY MIND](https://open.spotify.com/album/2AGYicRLaEgTE3eoe8CztA) | 1:46 |
-| 7 | [Not AI](https://open.spotify.com/track/4yWH1hD7p4ZqLu9lOeXU28) | [SIRUP](https://open.spotify.com/artist/1HzcHe0WFm4koBalCEOkVh), [ALYSA](https://open.spotify.com/artist/6K3Qe8W5ROhN5cdmaT2f6E), [A.G.O](https://open.spotify.com/artist/5SeNiJVjU56de5iLf0XbwK) | [Whereabouts?](https://open.spotify.com/album/4JicSvSDXId2undBIr2rGq) | 2:56 |
+| 7 | [Not AI](https://open.spotify.com/track/4yWH1hD7p4ZqLu9lOeXU28) | [SIRUP](https://open.spotify.com/artist/1HzcHe0WFm4koBalCEOkVh) | [Whereabouts?](https://open.spotify.com/album/4JicSvSDXId2undBIr2rGq) | 2:56 |
 | 8 | [this feeling](https://open.spotify.com/track/5Tf75FcsDCOEGvycOEJCuZ) | [brb.](https://open.spotify.com/artist/2XBiI8PjCnjJ3XKWtiKcvc) | [half/lives](https://open.spotify.com/album/4JHoOwyyYoboCF531xY6nr) | 3:06 |
 | 9 | [tell me what u came here for](https://open.spotify.com/track/7HUTlR9mMvMzsUaC6DGpSH) | [CLAUDIA](https://open.spotify.com/artist/2kUBwtoPkA9ZoJxcQUtL2P) | [Appetite](https://open.spotify.com/album/2FZovpMkbG4tUa03NphvGc) | 2:53 |
 | 10 | [Kamikazi](https://open.spotify.com/track/5NsWLe50IEKoV99IShQg86) | [D'Angelo](https://open.spotify.com/artist/336vr2M3Va0FjyvB55lJEd), [Slingbaum](https://open.spotify.com/artist/1PWbIqVLjvg2W4dU0LdMA2) | [Kamikazi](https://open.spotify.com/album/04YHw3mpkB0q9BHYT60Vxu) | 4:22 |

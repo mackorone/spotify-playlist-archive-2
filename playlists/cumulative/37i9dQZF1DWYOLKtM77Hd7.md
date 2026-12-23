@@ -4,7 +4,7 @@
 
 > 'Tis the season to enjoy these classic Christmas songs for the whole family.
 
-141 songs - 7 hr 18 min
+142 songs - 7 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -40,7 +40,8 @@
 | [Deck The Hall \- Remastered 1999](https://open.spotify.com/track/6AIwxfDjCkkdlRt2Avn7cE) | [Nat King Cole](https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7) | [The Christmas Song](https://open.spotify.com/album/6XodQl1BPzs13GY61iXQv7) | 1:09 | 2023-12-19 |  |
 | [Didn't I Get This Last Year?](https://open.spotify.com/track/0kPLIXhrliRxKHjCb6kxdP) | [Bob Rivers & Twisted Radio](https://open.spotify.com/artist/7LSj8VCfJkkw9FQkEnQZLc) | [Bob Rivers & Twisted Radio \- Twisted Christmas Boxed Set](https://open.spotify.com/album/1CqsDLEDJtZxKrKzAFNbz0) | 3:22 | 2022-11-23 | 2023-12-04 |
 | [Do They Know It's Christmas? \- 1984 Version](https://open.spotify.com/track/0247StOpd3AkeBQzANX4Zf) | [Band Aid](https://open.spotify.com/artist/35S20clEkkSNUo23ViaslZ) | [Do They Know It's Christmas?](https://open.spotify.com/album/0Q96oESySVI3gLFTkhttn5) | 3:42 | 2022-11-23 |  |
-| [Do You Hear What I Hear?](https://open.spotify.com/track/0nxApG0gArzMjH6pAH9N5Y) | [Josh Groban](https://open.spotify.com/artist/6cXMpsP9x0SH4kFfMyVezF), [The War And Treaty](https://open.spotify.com/artist/6HhV0jtMMK5HYnYgG0xgtz) | [Do You Hear What I Hear?](https://open.spotify.com/album/3X0LDbJES3VNrZBWw47p8Z) | 4:38 | 2024-12-06 |  |
+| [Do You Hear What I Hear?](https://open.spotify.com/track/0nxApG0gArzMjH6pAH9N5Y) | [Josh Groban](https://open.spotify.com/artist/6cXMpsP9x0SH4kFfMyVezF), [The War And Treaty](https://open.spotify.com/artist/6HhV0jtMMK5HYnYgG0xgtz) | [Do You Hear What I Hear?](https://open.spotify.com/album/3X0LDbJES3VNrZBWw47p8Z) | 4:38 | 2024-12-06 | 2026-12-23 |
+| [Do You Hear What I Hear?](https://open.spotify.com/track/6eAKh9frn6luPQUesv4uCF) | [Pentatonix](https://open.spotify.com/artist/26AHtbjWKiwYzsoGoUZq53), [Whitney Houston](https://open.spotify.com/artist/6XpaIBNiVzIetEPCWDvAFP) | [Do You Hear What I Hear?](https://open.spotify.com/album/1CemHS52SCDMHQ2JQ2kRdR) | 3:33 | 2026-12-22 |  |
 | [Dominick the Donkey \(The Italian Christmas Donkey\)](https://open.spotify.com/track/6W332S9Wbc6TOBlChnemKD) | [Lou Monte](https://open.spotify.com/artist/7dbKeVkihtOifdiu7f3rUg) | [Dominick the Donkey and Other Hits](https://open.spotify.com/album/3QfPlnKLvD9IQwVJhcp4Rj) | 2:30 | 2022-11-23 |  |
 | [Driving Home for Christmas \- Spotify Singles Holiday](https://open.spotify.com/track/2gciS7UJjv59l7608DFGNl) | [Dasha](https://open.spotify.com/artist/7Ez6lTtSMjMf2YSYpukP1I) | [Driving Home for Christmas \- Spotify Singles Holiday](https://open.spotify.com/album/0gmojjrEnKs0BoN1WnYh8x) | 2:46 | 2024-10-18 |  |
 | [Feliz Navidad](https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972) | [José Feliciano](https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF) | [Feliz Navidad](https://open.spotify.com/album/3No96PtEFyRfX1oELmZTPu) | 3:01 | 2022-11-23 |  |

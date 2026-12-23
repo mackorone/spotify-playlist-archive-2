@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 
 > This week's top new releases, including SYML, LACAZETTE, Juju, Lous and The Yakuza, Haftbefehl & many more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,698 likes - 72 songs - 3 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,694 likes - 72 songs - 3 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 | 24 | [Nikes](https://open.spotify.com/track/2IYswtPndjNCYVnutTd8vx) | [Elly](https://open.spotify.com/artist/5ESkKkvLe33xT9Jsr8GBDt) | [Nikes](https://open.spotify.com/album/1XnZWQedPXPEfYtBwkOc6R) | 2:29 |
 | 25 | [So So Def II](https://open.spotify.com/track/66230CQTVsamrfaKQpdC2q) | [Celo & Abdi](https://open.spotify.com/artist/48Fq6GV3S6on56TxSBu5NO), [Summer Cem](https://open.spotify.com/artist/3drqpTL4sQOckmAfF9i1wg), [Pajel](https://open.spotify.com/artist/1bpI6QDUqmfKmV0Tlhj0Jm) | [So So Def II](https://open.spotify.com/album/5EvbasjNfdJ4diAFdBePgq) | 3:04 |
 | 26 | [SKHATE \(feat\. LE CARIE\)](https://open.spotify.com/track/4XhDgD8Vk7cJzSis68sxDe) | [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW), [LE CARIE](https://open.spotify.com/artist/2A8udj5MEQyHsfVJjXmukj) | [LEBONSKI PARK LIVE26](https://open.spotify.com/album/2UhmpLupv46i5FrlOmbQO1) | 2:46 |
-| 27 | [EZ\(MNY\)](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh) | [EZ\(MNY\)](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
+| 27 | [EZMNY](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum) | [EZMNY](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
 | 28 | [Don't Fall In Love With Me](https://open.spotify.com/track/3Prz3sP2IFoKGxaRNGjj2Y) | [Pegassi](https://open.spotify.com/artist/2A4uiWrfuBpVFugyvxAt4c) | [Don't Fall In Love With Me](https://open.spotify.com/album/1DRX3NEklvvth6McCL10wv) | 2:40 |
 | 29 | [SPINE](https://open.spotify.com/track/0xBwbgQHxf0kjpF49CMWJ5) | [Blackout Problems](https://open.spotify.com/artist/22P5BkhcPUCtDGC9laXpDM) | [SPINE](https://open.spotify.com/album/6KVPo4LNS3rDLo4Hb6VZzT) | 4:05 |
 | 30 | [Say My Name](https://open.spotify.com/track/1Z3FYwZKsDCGul7Z04BtH3) | [ZIAN](https://open.spotify.com/artist/0YQgIcmKel8h48AYxofu4J) | [Say My Name](https://open.spotify.com/album/4ZKnmITWbJpFUHVp9vZ4VZ) | 2:50 |

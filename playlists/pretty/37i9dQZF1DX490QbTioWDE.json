@@ -1,6 +1,6 @@
 {
   "description": "Fuego y Pasi\u00f3n. Pasi\u00f3n Cordobesa, pasi\u00f3n Argentina. \nFoto: Luck Ra & DesaKTa2",
-  "num_followers": 870153,
+  "num_followers": 870050,
   "original_name": "100% Cuarteto",
   "owner": {
     "name": "Spotify",
@@ -667,6 +667,30 @@
     {
       "added_at": "2026-12-18 03:00:30",
       "album": {
+        "name": "Volv\u00ed",
+        "url": "https://open.spotify.com/album/1RM6dC0PwIo5rI06yfMZ5b"
+      },
+      "artists": [
+        {
+          "name": "The La Planta",
+          "url": "https://open.spotify.com/artist/4oZolC0sCwCAKqsNXfRlVS"
+        },
+        {
+          "name": "DesaKTa2",
+          "url": "https://open.spotify.com/artist/3UdkBrbQWdMoMPI4XATTC0"
+        },
+        {
+          "name": "Pushi",
+          "url": "https://open.spotify.com/artist/1l6UgL5G16tId4qoYH8qJn"
+        }
+      ],
+      "duration_ms": 170580,
+      "name": "Volv\u00ed",
+      "url": "https://open.spotify.com/track/1F4r99Fjx0gh3TlJPte2M3"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
         "name": "MYA LIVE P2: Coraz\u00f3n Guerrero",
         "url": "https://open.spotify.com/album/4abxB4hx5B9197BK6hAccz"
       },
@@ -691,30 +715,6 @@
       "duration_ms": 179876,
       "name": "MYA LIVE P2: Coraz\u00f3n Guerrero",
       "url": "https://open.spotify.com/track/4Rs4ijFlNvhJ2fuRFNCH9h"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
-        "name": "Volv\u00ed",
-        "url": "https://open.spotify.com/album/1RM6dC0PwIo5rI06yfMZ5b"
-      },
-      "artists": [
-        {
-          "name": "The La Planta",
-          "url": "https://open.spotify.com/artist/4oZolC0sCwCAKqsNXfRlVS"
-        },
-        {
-          "name": "DesaKTa2",
-          "url": "https://open.spotify.com/artist/3UdkBrbQWdMoMPI4XATTC0"
-        },
-        {
-          "name": "Pushi",
-          "url": "https://open.spotify.com/artist/1l6UgL5G16tId4qoYH8qJn"
-        }
-      ],
-      "duration_ms": 170580,
-      "name": "Volv\u00ed",
-      "url": "https://open.spotify.com/track/1F4r99Fjx0gh3TlJPte2M3"
     },
     {
       "added_at": "2026-12-18 03:00:30",
@@ -863,22 +863,6 @@
     {
       "added_at": "2026-12-18 03:00:30",
       "album": {
-        "name": "Ma\u00f1ana Que Haremos",
-        "url": "https://open.spotify.com/album/709I0pTBCuUBBrEHG7JBr3"
-      },
-      "artists": [
-        {
-          "name": "Simon Aguirre",
-          "url": "https://open.spotify.com/artist/3tkCQ0W9ITi32E2ddBdU0M"
-        }
-      ],
-      "duration_ms": 159786,
-      "name": "Ma\u00f1ana Que Haremos",
-      "url": "https://open.spotify.com/track/5iLvw1NWljLZKRfNiEAH1M"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
         "name": "Bien Ah\u00ed !",
         "url": "https://open.spotify.com/album/5Cx6T8n7Hk6m0hrdojXp6B"
       },
@@ -895,6 +879,38 @@
       "duration_ms": 331160,
       "name": "Ramito de violetas",
       "url": "https://open.spotify.com/track/4sVEoWwh0kjipzZ9UGvSz9"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
+        "name": "Ma\u00f1ana Que Haremos",
+        "url": "https://open.spotify.com/album/709I0pTBCuUBBrEHG7JBr3"
+      },
+      "artists": [
+        {
+          "name": "Simon Aguirre",
+          "url": "https://open.spotify.com/artist/3tkCQ0W9ITi32E2ddBdU0M"
+        }
+      ],
+      "duration_ms": 159786,
+      "name": "Ma\u00f1ana Que Haremos",
+      "url": "https://open.spotify.com/track/5iLvw1NWljLZKRfNiEAH1M"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
+        "name": "En la piel",
+        "url": "https://open.spotify.com/album/6atk3EZyEKZF03JBdTeRVQ"
+      },
+      "artists": [
+        {
+          "name": "Ulises Bueno",
+          "url": "https://open.spotify.com/artist/2UqRkW2wfEkZmyvKyTTv2W"
+        }
+      ],
+      "duration_ms": 310099,
+      "name": "Te hubieras ido antes - En Vivo",
+      "url": "https://open.spotify.com/track/0UFblMYjI2whiXqupAz4gF"
     },
     {
       "added_at": "2026-12-18 03:00:30",
@@ -919,22 +935,6 @@
     {
       "added_at": "2026-12-18 03:00:30",
       "album": {
-        "name": "En la piel",
-        "url": "https://open.spotify.com/album/6atk3EZyEKZF03JBdTeRVQ"
-      },
-      "artists": [
-        {
-          "name": "Ulises Bueno",
-          "url": "https://open.spotify.com/artist/2UqRkW2wfEkZmyvKyTTv2W"
-        }
-      ],
-      "duration_ms": 310099,
-      "name": "Te hubieras ido antes - En Vivo",
-      "url": "https://open.spotify.com/track/0UFblMYjI2whiXqupAz4gF"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
         "name": "\u00c9xitos de Oro",
         "url": "https://open.spotify.com/album/7xE1A1dVBXNaFG3mK8hOHK"
       },
@@ -947,22 +947,6 @@
       "duration_ms": 174869,
       "name": "Cuando Me Enamoro",
       "url": "https://open.spotify.com/track/03wQrSM0nV1WyPIgWvapG4"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
-        "name": "Usted Se Me Llev\u00f3 La Vida (En Vivo)",
-        "url": "https://open.spotify.com/album/5DqrX6BdgseTH9WlaAhp2p"
-      },
-      "artists": [
-        {
-          "name": "Simon Aguirre",
-          "url": "https://open.spotify.com/artist/3tkCQ0W9ITi32E2ddBdU0M"
-        }
-      ],
-      "duration_ms": 190421,
-      "name": "Usted Se Me Llev\u00f3 La Vida - En Vivo",
-      "url": "https://open.spotify.com/track/1rCsThCbAoSOYd6RRz0KX7"
     },
     {
       "added_at": "2026-12-18 03:00:30",
@@ -991,6 +975,22 @@
       "duration_ms": 138157,
       "name": "Te Extra\u00f1o",
       "url": "https://open.spotify.com/track/6HVFOLDz3S98RtIlNKNmFl"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
+        "name": "Usted Se Me Llev\u00f3 La Vida (En Vivo)",
+        "url": "https://open.spotify.com/album/5DqrX6BdgseTH9WlaAhp2p"
+      },
+      "artists": [
+        {
+          "name": "Simon Aguirre",
+          "url": "https://open.spotify.com/artist/3tkCQ0W9ITi32E2ddBdU0M"
+        }
+      ],
+      "duration_ms": 190421,
+      "name": "Usted Se Me Llev\u00f3 La Vida - En Vivo",
+      "url": "https://open.spotify.com/track/1rCsThCbAoSOYd6RRz0KX7"
     },
     {
       "added_at": "2026-12-18 03:00:30",
@@ -1035,22 +1035,6 @@
     {
       "added_at": "2026-12-18 03:00:30",
       "album": {
-        "name": "Te Suena?",
-        "url": "https://open.spotify.com/album/0Qz9FcH8lCWBbrZVYAiWQK"
-      },
-      "artists": [
-        {
-          "name": "Tru La La",
-          "url": "https://open.spotify.com/artist/1EsaxlwSz9CLqVRjZYnP3H"
-        }
-      ],
-      "duration_ms": 209453,
-      "name": "Mi Cama No Habla",
-      "url": "https://open.spotify.com/track/6wcnesWi7KJsghP4vP2fDb"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
         "name": "Tres D\u00edas (En Vivo)",
         "url": "https://open.spotify.com/album/6UlHWM6UOZrWzmE15k28hG"
       },
@@ -1067,6 +1051,22 @@
       "duration_ms": 159445,
       "name": "Tres D\u00edas - En Vivo",
       "url": "https://open.spotify.com/track/7AwlcICkSyG0AwNZ4AYbgP"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
+        "name": "Te Suena?",
+        "url": "https://open.spotify.com/album/0Qz9FcH8lCWBbrZVYAiWQK"
+      },
+      "artists": [
+        {
+          "name": "Tru La La",
+          "url": "https://open.spotify.com/artist/1EsaxlwSz9CLqVRjZYnP3H"
+        }
+      ],
+      "duration_ms": 209453,
+      "name": "Mi Cama No Habla",
+      "url": "https://open.spotify.com/track/6wcnesWi7KJsghP4vP2fDb"
     },
     {
       "added_at": "2026-12-18 03:00:30",
@@ -1131,26 +1131,6 @@
     {
       "added_at": "2026-12-18 03:00:30",
       "album": {
-        "name": "Si Me Disculpo Ahora",
-        "url": "https://open.spotify.com/album/3qTxPBzM8m1RQdvL4vEZOi"
-      },
-      "artists": [
-        {
-          "name": "Miranda!",
-          "url": "https://open.spotify.com/artist/2eEmsgWmUFMbtU7agJpnjY"
-        },
-        {
-          "name": "Luck Ra",
-          "url": "https://open.spotify.com/artist/4kcQWQDK0u9AftVSpdrAgk"
-        }
-      ],
-      "duration_ms": 120759,
-      "name": "Si Me Disculpo Ahora",
-      "url": "https://open.spotify.com/track/3O9U11gu6g9yzYaOta36fF"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
         "name": "Lo Que No Sabes Tu (En Vivo)",
         "url": "https://open.spotify.com/album/4xLMQMoW810qzcvhv9WkTt"
       },
@@ -1167,6 +1147,26 @@
       "duration_ms": 148181,
       "name": "Lo Que No Sabes Tu - En Vivo",
       "url": "https://open.spotify.com/track/6govm1nWdAJR1eTPZnH0hd"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
+        "name": "Si Me Disculpo Ahora",
+        "url": "https://open.spotify.com/album/3qTxPBzM8m1RQdvL4vEZOi"
+      },
+      "artists": [
+        {
+          "name": "Miranda!",
+          "url": "https://open.spotify.com/artist/2eEmsgWmUFMbtU7agJpnjY"
+        },
+        {
+          "name": "Luck Ra",
+          "url": "https://open.spotify.com/artist/4kcQWQDK0u9AftVSpdrAgk"
+        }
+      ],
+      "duration_ms": 120759,
+      "name": "Si Me Disculpo Ahora",
+      "url": "https://open.spotify.com/track/3O9U11gu6g9yzYaOta36fF"
     },
     {
       "added_at": "2026-12-18 03:00:30",
@@ -1223,6 +1223,22 @@
     {
       "added_at": "2026-12-18 03:00:30",
       "album": {
+        "name": "Tal Para Cual",
+        "url": "https://open.spotify.com/album/6gEwNqWEiYAWO5ownctwQv"
+      },
+      "artists": [
+        {
+          "name": "DesaKTa2",
+          "url": "https://open.spotify.com/artist/3UdkBrbQWdMoMPI4XATTC0"
+        }
+      ],
+      "duration_ms": 155990,
+      "name": "Tal Para Cual",
+      "url": "https://open.spotify.com/track/6GCDZ6Y0sk1D4pZBxQyfLf"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
         "name": "Si tu no vuelves / Tu misterioso alguien (En Vivo)",
         "url": "https://open.spotify.com/album/4Uny4FGxGwA9WBYCxwbTvO"
       },
@@ -1239,22 +1255,6 @@
       "duration_ms": 259604,
       "name": "Si tu no vuelves / Tu misterioso alguien - En Vivo",
       "url": "https://open.spotify.com/track/2dLOhL6DX6VR0ZLYiui5hb"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
-        "name": "Tal Para Cual",
-        "url": "https://open.spotify.com/album/6gEwNqWEiYAWO5ownctwQv"
-      },
-      "artists": [
-        {
-          "name": "DesaKTa2",
-          "url": "https://open.spotify.com/artist/3UdkBrbQWdMoMPI4XATTC0"
-        }
-      ],
-      "duration_ms": 155990,
-      "name": "Tal Para Cual",
-      "url": "https://open.spotify.com/track/6GCDZ6Y0sk1D4pZBxQyfLf"
     },
     {
       "added_at": "2026-12-18 03:00:30",
@@ -1319,26 +1319,6 @@
     {
       "added_at": "2026-12-18 03:00:30",
       "album": {
-        "name": "Bien Ah\u00ed !",
-        "url": "https://open.spotify.com/album/5Cx6T8n7Hk6m0hrdojXp6B"
-      },
-      "artists": [
-        {
-          "name": "La Mona Jimenez",
-          "url": "https://open.spotify.com/artist/64DFKvGarD5nmkfaIiiakf"
-        },
-        {
-          "name": "Sergio Oliva and Freddy Zavaley",
-          "url": "https://open.spotify.com/artist/3NJ2rCIzLmZpmB4RF1MbHC"
-        }
-      ],
-      "duration_ms": 193160,
-      "name": "Paloma loca",
-      "url": "https://open.spotify.com/track/2wumYxMsFw0jfceJYHiocH"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
         "name": "Si Esta Casa Hablara / Tu Misterioso Alguien (En Vivo)",
         "url": "https://open.spotify.com/album/118S7OqtZMQPnHpvFFB0xp"
       },
@@ -1355,6 +1335,26 @@
       "duration_ms": 219061,
       "name": "Si Esta Casa Hablara / Tu Misterioso Alguien - En Vivo",
       "url": "https://open.spotify.com/track/6jNl3MK9WF5HV2SivemFC5"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
+        "name": "Bien Ah\u00ed !",
+        "url": "https://open.spotify.com/album/5Cx6T8n7Hk6m0hrdojXp6B"
+      },
+      "artists": [
+        {
+          "name": "La Mona Jimenez",
+          "url": "https://open.spotify.com/artist/64DFKvGarD5nmkfaIiiakf"
+        },
+        {
+          "name": "Sergio Oliva and Freddy Zavaley",
+          "url": "https://open.spotify.com/artist/3NJ2rCIzLmZpmB4RF1MbHC"
+        }
+      ],
+      "duration_ms": 193160,
+      "name": "Paloma loca",
+      "url": "https://open.spotify.com/track/2wumYxMsFw0jfceJYHiocH"
     },
     {
       "added_at": "2026-12-18 03:00:30",
@@ -1411,6 +1411,22 @@
     {
       "added_at": "2026-12-18 03:00:30",
       "album": {
+        "name": "Luna",
+        "url": "https://open.spotify.com/album/7CY3qNCVgYSMgL0Wwjrdq3"
+      },
+      "artists": [
+        {
+          "name": "DesaKTa2",
+          "url": "https://open.spotify.com/artist/3UdkBrbQWdMoMPI4XATTC0"
+        }
+      ],
+      "duration_ms": 185844,
+      "name": "Luna",
+      "url": "https://open.spotify.com/track/0FKCceXl1539dva0c7cNVJ"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
         "name": "JEAN CARLOS / Zapada EN VIVO en UN POCO DE RUIDO !",
         "url": "https://open.spotify.com/album/070wbKrwxDkbnzpOZPUhGA"
       },
@@ -1431,22 +1447,6 @@
       "duration_ms": 138223,
       "name": "Qui\u00e9reme",
       "url": "https://open.spotify.com/track/2yjvkxCAwPhn2ujzhCOyve"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
-        "name": "Luna",
-        "url": "https://open.spotify.com/album/7CY3qNCVgYSMgL0Wwjrdq3"
-      },
-      "artists": [
-        {
-          "name": "DesaKTa2",
-          "url": "https://open.spotify.com/artist/3UdkBrbQWdMoMPI4XATTC0"
-        }
-      ],
-      "duration_ms": 185844,
-      "name": "Luna",
-      "url": "https://open.spotify.com/track/0FKCceXl1539dva0c7cNVJ"
     },
     {
       "added_at": "2026-12-18 03:00:30",
@@ -1515,6 +1515,22 @@
     {
       "added_at": "2026-12-18 03:00:30",
       "album": {
+        "name": "Ni Lo Pienses",
+        "url": "https://open.spotify.com/album/2sgpaLhrBRMD7k404Hcz3Y"
+      },
+      "artists": [
+        {
+          "name": "Banda Registrada",
+          "url": "https://open.spotify.com/artist/5b8ySdgbXw0H8TPKUse1QA"
+        }
+      ],
+      "duration_ms": 254053,
+      "name": "Usted Se Me Llevo la Vida",
+      "url": "https://open.spotify.com/track/3ajlYGiNWnpEEybhpylwrz"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
         "name": "BBY WOW (En Vivo)",
         "url": "https://open.spotify.com/album/3ZS0dV8uHqfym6kemwLPD3"
       },
@@ -1543,22 +1559,6 @@
       "duration_ms": 199296,
       "name": "Ay Amor",
       "url": "https://open.spotify.com/track/4pMpoj9TNQg9ZlfG3fE7W2"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
-        "name": "Ni Lo Pienses",
-        "url": "https://open.spotify.com/album/2sgpaLhrBRMD7k404Hcz3Y"
-      },
-      "artists": [
-        {
-          "name": "Banda Registrada",
-          "url": "https://open.spotify.com/artist/5b8ySdgbXw0H8TPKUse1QA"
-        }
-      ],
-      "duration_ms": 254053,
-      "name": "Usted Se Me Llevo la Vida",
-      "url": "https://open.spotify.com/track/3ajlYGiNWnpEEybhpylwrz"
     },
     {
       "added_at": "2026-12-18 03:00:30",
@@ -1603,26 +1603,6 @@
     {
       "added_at": "2026-12-18 03:00:30",
       "album": {
-        "name": "Aire",
-        "url": "https://open.spotify.com/album/2sefeLtydNUSk4OhEsYJLC"
-      },
-      "artists": [
-        {
-          "name": "La Mona Jimenez",
-          "url": "https://open.spotify.com/artist/64DFKvGarD5nmkfaIiiakf"
-        },
-        {
-          "name": "Abel Pintos",
-          "url": "https://open.spotify.com/artist/6HTUcOExehqydqa7C3usAa"
-        }
-      ],
-      "duration_ms": 236874,
-      "name": "Aire",
-      "url": "https://open.spotify.com/track/5tcI4HlRw4Z1fOtTOsf2qp"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
         "name": "Para Repetir - Versi\u00f3n Cuarteto (En Vivo)",
         "url": "https://open.spotify.com/album/4Cpk7cozrkgmCJ6EvbdxC8"
       },
@@ -1643,6 +1623,26 @@
       "duration_ms": 217262,
       "name": "Para Repetir - Versi\u00f3n Cuarteto - En Vivo",
       "url": "https://open.spotify.com/track/0zIPLZvJpHTYlH38u9lfSw"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
+        "name": "Aire",
+        "url": "https://open.spotify.com/album/2sefeLtydNUSk4OhEsYJLC"
+      },
+      "artists": [
+        {
+          "name": "La Mona Jimenez",
+          "url": "https://open.spotify.com/artist/64DFKvGarD5nmkfaIiiakf"
+        },
+        {
+          "name": "Abel Pintos",
+          "url": "https://open.spotify.com/artist/6HTUcOExehqydqa7C3usAa"
+        }
+      ],
+      "duration_ms": 236874,
+      "name": "Aire",
+      "url": "https://open.spotify.com/track/5tcI4HlRw4Z1fOtTOsf2qp"
     },
     {
       "added_at": "2026-12-18 03:00:30",
@@ -1711,22 +1711,6 @@
     {
       "added_at": "2026-12-18 03:00:30",
       "album": {
-        "name": "Libre al Fin",
-        "url": "https://open.spotify.com/album/5VJPNtW5mNlUN9J8QznTMb"
-      },
-      "artists": [
-        {
-          "name": "Walter Romero",
-          "url": "https://open.spotify.com/artist/1IdEyhu7jbsFcwnvUrdOad"
-        }
-      ],
-      "duration_ms": 246600,
-      "name": "Esperando",
-      "url": "https://open.spotify.com/track/7hMNLoHdTNEQhw22R0RpRF"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
         "name": "Que Ganas De No Verte Nunca M\u00e1s (En Vivo)",
         "url": "https://open.spotify.com/album/7EiH2AQ1XUYTekQYChiO77"
       },
@@ -1747,6 +1731,22 @@
       "duration_ms": 160010,
       "name": "Que Ganas De No Verte Nunca M\u00e1s - En Vivo",
       "url": "https://open.spotify.com/track/2DbId26BELztSnlKG5nUl8"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
+        "name": "Libre al Fin",
+        "url": "https://open.spotify.com/album/5VJPNtW5mNlUN9J8QznTMb"
+      },
+      "artists": [
+        {
+          "name": "Walter Romero",
+          "url": "https://open.spotify.com/artist/1IdEyhu7jbsFcwnvUrdOad"
+        }
+      ],
+      "duration_ms": 246600,
+      "name": "Esperando",
+      "url": "https://open.spotify.com/track/7hMNLoHdTNEQhw22R0RpRF"
     },
     {
       "added_at": "2026-12-18 03:00:30",
@@ -1807,22 +1807,6 @@
     {
       "added_at": "2026-12-18 03:00:30",
       "album": {
-        "name": "En El Gran Rex",
-        "url": "https://open.spotify.com/album/3DVFJUJGvxtgJ6GEP46npF"
-      },
-      "artists": [
-        {
-          "name": "La Barra",
-          "url": "https://open.spotify.com/artist/0QIeOzcA4xi1RMwXWPdl14"
-        }
-      ],
-      "duration_ms": 194920,
-      "name": "Un Mill\u00f3n de Rosas",
-      "url": "https://open.spotify.com/track/20lAf42k0iA7Ij5y4gQzZE"
-    },
-    {
-      "added_at": "2026-12-18 03:00:30",
-      "album": {
         "name": "Me Olvid\u00e9 Respirar (En Vivo)",
         "url": "https://open.spotify.com/album/0T9qAgRa6Q3qjHNk4wzuHE"
       },
@@ -1863,6 +1847,22 @@
       "duration_ms": 159215,
       "name": "Ladr\u00f3n",
       "url": "https://open.spotify.com/track/5gyT1xYFWyDWzEGDjicz5C"
+    },
+    {
+      "added_at": "2026-12-18 03:00:30",
+      "album": {
+        "name": "En El Gran Rex",
+        "url": "https://open.spotify.com/album/3DVFJUJGvxtgJ6GEP46npF"
+      },
+      "artists": [
+        {
+          "name": "La Barra",
+          "url": "https://open.spotify.com/artist/0QIeOzcA4xi1RMwXWPdl14"
+        }
+      ],
+      "duration_ms": 194920,
+      "name": "Un Mill\u00f3n de Rosas",
+      "url": "https://open.spotify.com/track/20lAf42k0iA7Ij5y4gQzZE"
     },
     {
       "added_at": "2026-12-18 03:00:30",

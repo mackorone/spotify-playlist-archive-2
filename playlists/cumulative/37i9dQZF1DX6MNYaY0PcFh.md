@@ -4,7 +4,7 @@
 
 > The new wave of Garage \- an evolution of the classic UK dancefloor sound\. Cover: Interplanetary Criminal
 
-495 songs - 1 day 3 hr 36 min
+496 songs - 1 day 3 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -424,6 +424,7 @@
 | [Sunshine](https://open.spotify.com/track/1B8tzEV6XHekvdaMi16puh) | [Higgo](https://open.spotify.com/artist/0f1qSxprIDtLaJfIaEJb64), [Lauren L'aimant](https://open.spotify.com/artist/2M2QzPADSybcVig2CBTcFJ) | [Sunshine](https://open.spotify.com/album/17VBDK2WkIgcOf97FdAAm8) | 2:48 | 2024-06-28 | 2025-05-31 |
 | [Supa Smoov \- Bumpa's Xtra Smoov Mix](https://open.spotify.com/track/3qcZkQELHhpYTMYWPM1BT7) | [Locky](https://open.spotify.com/artist/5ZwpRQ2GBK8tsd6x45Ngwa), [Luke Dean](https://open.spotify.com/artist/2BhXOZ96YbOdXz8F6HVUw4), [Silva Bumpa](https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf) | [Supa Smoov \(Bumpa's Xtra Smoov Mix\)](https://open.spotify.com/album/0S1uf6gfZYHzSjkhHcsSWf) | 2:43 | 2025-11-07 | 2026-11-21 |
 | [Super High](https://open.spotify.com/track/3UiyKjrGdNhnP1jbSf4JZH) | [Swimming Paul](https://open.spotify.com/artist/5rEwPEAHq2q1yW3wF4av5s), [EV](https://open.spotify.com/artist/1qOueWotu6CIb1GMoib2GX) | [Super High](https://open.spotify.com/album/0G55G4W6Nyy2smxthRaWrv) | 3:14 | 2026-02-20 |  |
+| [Sweat](https://open.spotify.com/track/06YIrynk6OgBvwZ9zNirCF) | [Desmond](https://open.spotify.com/artist/28Zwkol38hAQJpW6YKetuY), [Pollena](https://open.spotify.com/artist/6jLF65ZDRDiQCnTvs7O7CF) | [Sweat](https://open.spotify.com/album/0mn3GiLSY9odWo7dicBQJP) | 2:53 | 2026-11-27 |  |
 | [Sweet](https://open.spotify.com/track/6VGLkcRFlnt38lQIqa9xQC) | [Badger](https://open.spotify.com/artist/4mnrcwjD8rgFeOzvXmkcw3), [Chelcee Grimes](https://open.spotify.com/artist/1YQf1satVqyqSOp5FUvDKx) | [Sweet](https://open.spotify.com/album/2IB3vKc68wV4wAnRRHFSOb) | 2:20 | 2025-06-12 | 2025-08-29 |
 | [Swept Away](https://open.spotify.com/track/13epcBWtRTdyiBHhfdimrI) | [Hutcher](https://open.spotify.com/artist/2nwnPxZXwF9Mfaik9pQNXI), [Cecelia](https://open.spotify.com/artist/6LtDEad7bRcRxBKQoiFAlI) | [Swept Away](https://open.spotify.com/album/5OQWYahgccARpqqFBq0hr8) | 2:47 | 2026-01-16 | 2026-06-24 |
 | [Swings](https://open.spotify.com/track/51f0x0ish7roN0PUlCsAgY) | [KiLLOWEN](https://open.spotify.com/artist/1DjYfGxpROAacO07tajyAO) | [Swings](https://open.spotify.com/album/7Gmllttn0NtckSdTmsosYk) | 2:21 | 2025-08-15 | 2026-06-27 |
@@ -478,7 +479,7 @@
 | [Want Me](https://open.spotify.com/track/3F1dotxeflBfqdPRO2umZX) | [Skeptic](https://open.spotify.com/artist/1b3IrBNhhpCTXFoJDA8DfI), [Sophia Violet](https://open.spotify.com/artist/3IRC7BHlsmE57kbHaGSAsV) | [Want Me](https://open.spotify.com/album/6QhchIByTxiMVcBhjTctKJ) | 2:41 | 2024-03-15 | 2024-10-25 |
 | [Want Ur Love](https://open.spotify.com/track/1MrpMoc4dXAblkcH1jWx4d) | [J Wax](https://open.spotify.com/artist/32UMn8JWwIcnJp5P7G61UQ) | [Want Ur Love](https://open.spotify.com/album/4qyhkXx2HKvCbNUs76PSVu) | 3:48 | 2026-10-15 | 2026-11-23 |
 | [Warlord](https://open.spotify.com/track/4WOvLGtZgRTQX3aCx9btnJ) | [MPH](https://open.spotify.com/artist/62SCu33InHVq97VaWw3eof) | [Warlord](https://open.spotify.com/album/6tYSvopvMK6JbxwjGDwTSh) | 3:13 | 2026-09-24 |  |
-| [WARNING](https://open.spotify.com/track/5coJwd09YfDIbyQdr99dyN) | [FUZION](https://open.spotify.com/artist/6Onz7lRkfK9vCyZDEKoFmB), [MAMI](https://open.spotify.com/artist/0HbvIwq1mKjgFSVo6j5HSk) | [WARNING](https://open.spotify.com/album/3EQzXa98IJwsQGTqpZyhnO) | 2:18 | 2026-09-24 |  |
+| [WARNING](https://open.spotify.com/track/5coJwd09YfDIbyQdr99dyN) | [FUZION](https://open.spotify.com/artist/6Onz7lRkfK9vCyZDEKoFmB), [MAMI](https://open.spotify.com/artist/0HbvIwq1mKjgFSVo6j5HSk) | [WARNING](https://open.spotify.com/album/3EQzXa98IJwsQGTqpZyhnO) | 2:18 | 2026-09-24 | 2026-12-23 |
 | [WASTING TIME](https://open.spotify.com/track/5wrrrD16NokT83A7zONN2l) | [IN PARALLEL](https://open.spotify.com/artist/6xaiGRpXAB9JdoSy3gzw4H), [Baika](https://open.spotify.com/artist/2eS4YApdBBq5lPwh7hfj2l) | [WASTING TIME](https://open.spotify.com/album/7elPdVZxhx39jJ942o39uP) | 2:22 | 2025-05-08 | 2026-05-08 |
 | [Weapon](https://open.spotify.com/track/5YzbbmGGzUbL4Uc0a61uir) | [KURUPT FM](https://open.spotify.com/artist/0xGKzZ3narAei6wzYhMp1Q) | [GDWDMA](https://open.spotify.com/album/3DznN9CYfsUcIDqDJnszUq) | 3:01 | 2026-08-27 |  |
 | [Weekend](https://open.spotify.com/track/4fv1qeXHQA1gGoA7TKYm3g) | [Eliza Rose](https://open.spotify.com/artist/4XC335ouK6pXyq4QiIb8bP), [The Trip](https://open.spotify.com/artist/0wy1aZ1F0C9LYA49ol6QQW) | [Weekend](https://open.spotify.com/album/4kCI75IoniUlYK3l4tm7ND) | 3:16 | 2025-07-03 | 2026-05-08 |

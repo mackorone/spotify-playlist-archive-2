@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2UgsUIg75Vg.md) - [plain]
 
 > Chill r&b\. Cover: Don Toliver
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,361,113 likes - 250 songs - 13 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,361,073 likes - 250 songs - 13 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Company Pt\. 4 \(feat\. USHER\)](https://open.spotify.com/track/4eUqjzjXV8qkk3rnwwE2mL) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [USHER](https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 2:31 |
 | 2 | [Trophy](https://open.spotify.com/track/1I2QdqvSz7AeMPVZJheUcj) | [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Trophy](https://open.spotify.com/album/3GKB75ijlo1b33UVr809hQ) | 4:05 |
 | 3 | [Fly U Out](https://open.spotify.com/track/0J6kLqNvkt4IYOmyvOBiWA) | [Lucky Daye](https://open.spotify.com/artist/5Vuvs6Py2JRU7WiFDVsI7J), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [ALOUD!](https://open.spotify.com/album/4FDFTveKB14lSEgYJePS8D) | 3:14 |
-| 4 | [EZ\(MNY\)](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh) | [EZ\(MNY\)](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
+| 4 | [EZMNY](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum) | [EZMNY](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
 | 5 | [Yeeha](https://open.spotify.com/track/1POaAJ2xIIxPJPbrN72LyW) | [LAYA](https://open.spotify.com/artist/7JNff2HS8nrk3x0VZ5pT2X) | [Yeeha](https://open.spotify.com/album/42jVIJiwgF0PxX0mcJAFgB) | 3:59 |
 | 6 | [Yes \(feat\. Sevyn Streeter\)](https://open.spotify.com/track/7ypiSkTCbZwybdo3mgZUd9) | [Vedo](https://open.spotify.com/artist/3wVXTWabe3viT0jF7DfjOL), [Sevyn Streeter](https://open.spotify.com/artist/6If57j6e3TXXk0HiLcIZca) | [V](https://open.spotify.com/album/3vTncJBJSFkalBlJE0ne2Y) | 2:41 |
 | 7 | [Timeless](https://open.spotify.com/track/3BQes6FigrqLHU08KNtdG0) | [Snoh Aalegra](https://open.spotify.com/artist/1A9o3Ljt67pFZ89YtPPL5X) | [Legendary Love](https://open.spotify.com/album/74ExA1UleSA3kSC0TyNObv) | 3:40 |

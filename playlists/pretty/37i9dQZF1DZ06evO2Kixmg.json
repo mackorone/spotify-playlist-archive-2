@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 247033,
+  "num_followers": 247233,
   "original_name": "This Is Don Toliver",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aycagAAAAAAlX5LUaNsy4eZsJbmqKSCq",
+  "snapshot_id": "ayhsAAAAAAAnk2Y9Dha7QVq6q/WRo0ty",
   "tracks": [
     {
       "added_at": null,
@@ -198,15 +198,11 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        },
-        {
-          "name": "Roy Blair",
-          "url": "https://open.spotify.com/artist/6Sa4YbwEdGlfVSJMF1Lp67"
         }
       ],
-      "duration_ms": 135384,
-      "name": "CENTERSTAGE (feat. Roy Blair)",
-      "url": "https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"
+      "duration_ms": 172472,
+      "name": "DONCHELLA",
+      "url": "https://open.spotify.com/track/13fUM5NlTCRV5qjZpVsjBC"
     },
     {
       "added_at": null,
@@ -278,11 +274,15 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Roy Blair",
+          "url": "https://open.spotify.com/artist/6Sa4YbwEdGlfVSJMF1Lp67"
         }
       ],
-      "duration_ms": 172472,
-      "name": "DONCHELLA",
-      "url": "https://open.spotify.com/track/13fUM5NlTCRV5qjZpVsjBC"
+      "duration_ms": 135384,
+      "name": "CENTERSTAGE (feat. Roy Blair)",
+      "url": "https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"
     },
     {
       "added_at": null,

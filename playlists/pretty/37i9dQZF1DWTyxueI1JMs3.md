@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTyxueI1JMs3.md) - [plain]
 
 > Music from “A3!”, Japan’s top anime style mobile games.©Liber Entertainment Inc\. All Rights Reserved.
 
-[Spotify](https://open.spotify.com/user/spotify) - 40,861 likes - 50 songs - 3 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 40,859 likes - 50 songs - 3 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,9 +54,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTyxueI1JMs3.md) - [plain]
 | 44 | [月虹上のアリア](https://open.spotify.com/track/3Zg5gxoGnLvYzHZbpW4Ybm) | [雪白東\(CV:柿原徹也\)](https://open.spotify.com/artist/5jOsh9ZDyWonTu56jdXrlp) | [A3! Blooming WINTER EP](https://open.spotify.com/album/2k2gFUguLzu5KkUZXHgaiT) | 4:10 |
 | 45 | [思い出のねじ巻き](https://open.spotify.com/track/0LcL51OgUgzO9FJEoaIQKQ) | [ルーク\[皆木綴\(CV:西山宏太朗\)\]](https://open.spotify.com/artist/2QC5i44M5A0Iy9KnOwODTx), [S\[シトロン\(CV:五十嵐雅\)\]](https://open.spotify.com/artist/63h5zBujfEIfCx2y29jDkS) | [A3! Blooming SPRING EP](https://open.spotify.com/album/4WbMyqWOIQv8SEtTaRmZMb) | 4:12 |
 | 46 | [Keyword](https://open.spotify.com/track/67Fw7BYO1H3WPjcbHGG8eI) | [月岡紬\(CV:田丸篤志\)](https://open.spotify.com/artist/4VaShRsxkpIJRszVDJAXpt) | [A3! First WINTER EP](https://open.spotify.com/album/4oahcbvpn3vLFvp97Xk8lH) | 4:30 |
-| 47 | [はじまりはカルテット](https://open.spotify.com/track/0PE5JrAnm0ZKglOAPXJVqx) | [西園寺エニス\[シトロン\(CV:五十嵐雅\)\]](https://open.spotify.com/artist/5vTwSfY85PsdBXfG1Q1C5h), [向井庸太\[碓氷真澄\(CV:白井悠介\)\]](https://open.spotify.com/artist/7KbPsLxrEvnOvnkQfsUwdH) | [A3! BRIGHT SPRING EP](https://open.spotify.com/album/6WPHNqMJ57B8mRtieGbGwm) | 3:54 |
-| 48 | [BUZAMA](https://open.spotify.com/track/3d6wr2kLwOwhDXIWSLHl8i) | [風間銀二\[古市左京\(CV:帆世雄一\)\]](https://open.spotify.com/artist/6fEhmrBjmw2ykFBNewJgkL), [龍田謙\[兵頭十座\(CV:武内駿輔\)\]](https://open.spotify.com/artist/7KVKrsSzpHqKPm6FAJHtga) | [A3! Blooming AUTUMN EP](https://open.spotify.com/album/65f9bBqVmfy9fIfJUffUsb) | 4:54 |
-| 49 | [赤い髪のチェリーブロッサム](https://open.spotify.com/track/6MkPJtcypOtA5TEognX5gN) | [佐久間咲也\(CV:酒井広大\)](https://open.spotify.com/artist/6rPornlr337BSL4cfY3dTC) | [A3! First SPRING EP](https://open.spotify.com/album/3cucE119BiMAbKSLh0DE1M) | 4:47 |
+| 47 | [赤い髪のチェリーブロッサム](https://open.spotify.com/track/6MkPJtcypOtA5TEognX5gN) | [佐久間咲也\(CV:酒井広大\)](https://open.spotify.com/artist/6rPornlr337BSL4cfY3dTC) | [A3! First SPRING EP](https://open.spotify.com/album/3cucE119BiMAbKSLh0DE1M) | 4:47 |
+| 48 | [はじまりはカルテット](https://open.spotify.com/track/0PE5JrAnm0ZKglOAPXJVqx) | [西園寺エニス\[シトロン\(CV:五十嵐雅\)\]](https://open.spotify.com/artist/5vTwSfY85PsdBXfG1Q1C5h), [向井庸太\[碓氷真澄\(CV:白井悠介\)\]](https://open.spotify.com/artist/7KbPsLxrEvnOvnkQfsUwdH) | [A3! BRIGHT SPRING EP](https://open.spotify.com/album/6WPHNqMJ57B8mRtieGbGwm) | 3:54 |
+| 49 | [BUZAMA](https://open.spotify.com/track/3d6wr2kLwOwhDXIWSLHl8i) | [風間銀二\[古市左京\(CV:帆世雄一\)\]](https://open.spotify.com/artist/6fEhmrBjmw2ykFBNewJgkL), [龍田謙\[兵頭十座\(CV:武内駿輔\)\]](https://open.spotify.com/artist/7KVKrsSzpHqKPm6FAJHtga) | [A3! Blooming AUTUMN EP](https://open.spotify.com/album/65f9bBqVmfy9fIfJUffUsb) | 4:54 |
 | 50 | [The Contract](https://open.spotify.com/track/5IcQkN0mvtQSl8Txoky4WI) | [ルキフェル&マルク](https://open.spotify.com/artist/4uH0qemDJMBCm8XBC0h5fq), [月岡紬\(CV:田丸篤志\)](https://open.spotify.com/artist/4VaShRsxkpIJRszVDJAXpt), [七尾太一\(CV:濱健人\)](https://open.spotify.com/artist/6rjV7hrqfg15EH17MGttU1) | [A3! EVER LASTING LP](https://open.spotify.com/album/6FM2TzRFLqEvgjEvxJ6BcA) | 3:40 |
 
 Snapshot ID: `AAAAAMcgSArP5jb6zL/aM2EXN5xNyGsU`

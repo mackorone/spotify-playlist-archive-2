@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-52 songs - 3 hr 54 min
+53 songs - 3 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@
 | [Come Undone](https://open.spotify.com/track/0yfNXxlyXdmP0ue1iJijx1) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran](https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T) | 4:16 | 2026-11-29 |  |
 | [Do You Believe in Shame? \- 2010 Remaster](https://open.spotify.com/track/4umuMi2giGbdbVbsVZ5ADf) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:24 | 2026-11-29 |  |
 | [Electric Barbarella](https://open.spotify.com/track/3dPI9OO8tlRanZEd9OUORv) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Medazzaland](https://open.spotify.com/album/45nhj07rdso2hymy6daiJW) | 5:19 | 2026-11-29 | 2026-12-14 |
-| [EVIL WOMAN](https://open.spotify.com/track/0o4Ae6GviyhijtaJzRGCQa) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [DANSE MACABRE: DE LUXE](https://open.spotify.com/album/0rddUhlCa9avclUuCD3GPA) | 3:50 | 2026-11-29 |  |
+| [EVIL WOMAN](https://open.spotify.com/track/0o4Ae6GviyhijtaJzRGCQa) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [DANSE MACABRE: DE LUXE](https://open.spotify.com/album/0rddUhlCa9avclUuCD3GPA) | 3:50 | 2026-11-29 | 2026-12-23 |
 | [Free to Love](https://open.spotify.com/track/5qxVZ6IWFklcGwwq31j4oW) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Nile Rodgers](https://open.spotify.com/artist/3yDIp0kaq9EFKe07X1X2rz) | [Free to Love](https://open.spotify.com/album/1acqDrYCwHn33jS4mXl6he) | 3:05 | 2026-11-29 |  |
 | [Friends of Mine \- 2010 Remaster](https://open.spotify.com/track/0Mqmt2ZTBRwcwKHDqFR6lw) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 5:43 | 2026-11-29 |  |
 | [Girls on Film \- 2010 Remaster](https://open.spotify.com/track/4EFkvOhgAmlHEfDfvfSoh5) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 3:32 | 2026-11-29 |  |
@@ -60,5 +60,6 @@
 | [What Are the Chances?](https://open.spotify.com/track/5DhND1K80SygVUxb8Pu4Jy) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Paper Gods](https://open.spotify.com/album/2Pvbc55bvFduWqHUUWR0oP) | 4:55 | 2026-11-29 |  |
 | [What Happens Tomorrow](https://open.spotify.com/track/3qsVI5WHJNRvdS7XBXUEQj) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Astronaut](https://open.spotify.com/album/5O47KmqEB2QQHBpoNUstCD) | 4:04 | 2026-11-29 |  |
 | [White Lines \(Don't Do It\) \[feat\. Melle Mel & Grandmaster Flash & The Furious Five\]](https://open.spotify.com/track/6v3VwiYjFuSYe1pwXGkrOV) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Grandmaster Melle Mel](https://open.spotify.com/artist/0AWhixY9hX7LEPyPMjh4O0), [Grandmaster Flash](https://open.spotify.com/artist/1JfnADNz5yYEq3hrzlZHLk), [The Furious Five](https://open.spotify.com/artist/77iR4WkkEWMrhAw8lFFL2v) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 5:31 | 2026-11-29 |  |
+| [WING](https://open.spotify.com/track/1ho6oMAuDoJ6r0mopG360r) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [FUTURE PAST](https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A) | 5:19 | 2026-12-23 |  |
 
 \*This playlist was first scraped on 2026-11-29. Prior content cannot be recovered.

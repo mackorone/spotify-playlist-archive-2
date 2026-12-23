@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUTWeWJBDCc5.md) - [plain]
 
 > 스포티파이 코리아 에디터가 고른 한국의 장소와 일상, 그리고 그곳에 남은 기억을 담은 노래들.
 
-[Spotify](https://open.spotify.com/user/spotify) - 23,782 likes - 50 songs - 3 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 23,797 likes - 50 songs - 3 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUTWeWJBDCc5.md) - [plain]
 | 29 | [Life Goes On!](https://open.spotify.com/track/7lnPRRHeJDiKzJXPSUg5Nx) | [찰리빈웍스](https://open.spotify.com/artist/1aoo4BsnCKdH4feovaFNcF) | [Life Goes On!](https://open.spotify.com/album/74u78WlGSvnSpGTfjFOk6K) | 3:12 |
 | 30 | [GOSU](https://open.spotify.com/track/6Ywn6JiTTBkWJLzdzavbgH) | [RAKUNELAMA](https://open.spotify.com/artist/3Ocq06HEYTmXdyFFrn7vfQ) | [GOSU](https://open.spotify.com/album/0UGHGNf2hhIcNV2vxYIoMw) | 2:48 |
 | 31 | [Always Awake \- Bonus Track](https://open.spotify.com/track/6DcJLFmrrkwqhVOtIKr36u) | [Beenzino](https://open.spotify.com/artist/7IrDIIq3j04exsiF3Z7CPg) | [2 4 : 2 6](https://open.spotify.com/album/7eaR08LzRS8EOKXBWMzaqV) | 3:40 |
-| 32 | [Bus Stop](https://open.spotify.com/track/2X0Jlj1hP9q2xP5Lkd8sy4) | [Leellamarz](https://open.spotify.com/artist/79g2STpP2iV1xfgHuhrhX0), [Meenoi](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH) | [\[A\]](https://open.spotify.com/album/7EJPkVvOwB787PxrHCrrAE) | 3:01 |
+| 32 | [Bus Stop](https://open.spotify.com/track/2X0Jlj1hP9q2xP5Lkd8sy4) | [Leellamarz](https://open.spotify.com/artist/79g2STpP2iV1xfgHuhrhX0), [MEENOI](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH) | [\[A\]](https://open.spotify.com/album/7EJPkVvOwB787PxrHCrrAE) | 3:01 |
 | 33 | [Will We Be a Melody](https://open.spotify.com/track/5D4ZBKq21jlQW1HUIsg5UZ) | [Nerd Connection](https://open.spotify.com/artist/5WKUZJPvN1SScyggtPFShK) | [New Century Masterpiece Cinema](https://open.spotify.com/album/5KwPMypuECPYBPTNTxKfmy) | 4:58 |
 | 34 | [Seoul Station](https://open.spotify.com/track/6WrdxWqRY2VrXNp3dfxq8L) | [Meaningful Stone](https://open.spotify.com/artist/7EVlq3yUVHbHZZsaYSOcXt) | [To: Hana](https://open.spotify.com/album/2DrgbIxldbp8Tb8hsuwZP9) | 3:56 |
 | 35 | [너](https://open.spotify.com/track/4dR11SE6eYy2hUTC0TbHaW) | [SYSTEM SEOUL](https://open.spotify.com/artist/1YBOO3E40cq9VVNUHeQGDm), [ycs](https://open.spotify.com/artist/15Wmgj7GkO1EPXq9hZPnh6) | [SS\-POP 1](https://open.spotify.com/album/0YNxRyJMnNXOfysgawFE8B) | 3:13 |

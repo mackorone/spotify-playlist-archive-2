@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 
 > Brand new music from The Grogans, Corella, Obongyjar, Ayra Starr, The Chainsmokers + more
 
-[Spotify](https://open.spotify.com/user/spotify) - 464,454 likes - 51 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 464,414 likes - 51 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 | 28 | [Wanting You](https://open.spotify.com/track/2qI5CQUcDP4xulByOQ3vBK) | [Franky Rizardo](https://open.spotify.com/artist/2UgphhGSlC9QWgaZWUOCkl) | [Wanting You](https://open.spotify.com/album/1MmfQ2C6N3Kn8Qb2ZJoQNo) | 2:35 |
 | 29 | [My mess](https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2) | [Lucy Blue](https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo) | [My mess](https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj) | 2:56 |
 | 30 | [Overtime](https://open.spotify.com/track/5jiIxGE7qyWaBfsG1xaqaz) | [Caleb Hearn](https://open.spotify.com/artist/0EiNdCUwM4B5GkTInLAyuj) | [Overtime](https://open.spotify.com/album/0CyUu0zOd0bXPRCXQ6uVyn) | 3:36 |
-| 31 | [EZ\(MNY\)](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh) | [EZ\(MNY\)](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
+| 31 | [EZMNY](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum) | [EZMNY](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
 | 32 | [They Only Like You \(When You're Skinny\)](https://open.spotify.com/track/1rvqJZtoO97ohjb9565kOX) | [Kim Dracula](https://open.spotify.com/artist/526TMJFuJibm9j2p9td9Yp) | [They Only Like You \(When You're Skinny\)](https://open.spotify.com/album/3PvA1xkIkApOsYSut1Ibyg) | 3:48 |
 | 33 | [When I Was 3](https://open.spotify.com/track/3IsqyLg3wvk9mjtDdShLWP) | [A\. Swayze & The Ghosts](https://open.spotify.com/artist/6rbA09kzdZICoLg7sWbkGd) | [When I Was 3](https://open.spotify.com/album/2X9TYZFc5ki9PpcQ1F2NCx) | 3:34 |
 | 34 | [Holding Space](https://open.spotify.com/track/1NKnRyO5xHDDbkoTTzz83a) | [Rod Coote](https://open.spotify.com/artist/5xifoiBHJPatPhtG96G1ck) | [Holding Space](https://open.spotify.com/album/3n3H3HvaOJ8GaybTvhCIau) | 3:44 |

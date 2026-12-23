@@ -1,547 +1,919 @@
 {
-  "description": "Music from the nominees of the 83rd Golden Globe Awards. ",
-  "num_followers": 9267,
+  "description": "Music from the nominees of the 84th Golden Globe Awards. ",
+  "num_followers": 9268,
   "original_name": "Golden Globes Official Playlist",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIO4QUwpvXZc2cHOhBFqM6T2+SQB",
+  "snapshot_id": "AAAAAD3+A8LI5jY3vGHNWOr67itc8y2p",
   "tracks": [
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Wicked: For Good \u2013 The Soundtrack",
-        "url": "https://open.spotify.com/album/6pamCzTowX31m57z8dC1Sk"
+        "name": "I Knew It, I Knew You (From \"Toy Story 5\")",
+        "url": "https://open.spotify.com/album/3ZLIShtR6Fjs4nTWFpBUB6"
       },
       "artists": [
         {
-          "name": "Cynthia Erivo",
-          "url": "https://open.spotify.com/artist/46UMQ0cW8ToR8egkBRwAxZ"
+          "name": "Taylor Swift",
+          "url": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
+        }
+      ],
+      "duration_ms": 178186,
+      "name": "I Knew It, I Knew You - From \"Toy Story 5\"",
+      "url": "https://open.spotify.com/track/5uPaqMMt59KGrdKIitDRqa"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "La Nieve (Original song from the film La Bola Negra)",
+        "url": "https://open.spotify.com/album/6dvL5fF1fokV4nwgaw9j2i"
+      },
+      "artists": [
+        {
+          "name": "Guitarricadelafuente",
+          "url": "https://open.spotify.com/artist/0oBiYchunKTMDesVICwrvL"
+        }
+      ],
+      "duration_ms": 244197,
+      "name": "La Nieve - Original song from the film La Bola Negra",
+      "url": "https://open.spotify.com/track/6W4fSGsqNmyPTYo29rJ50z"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Wildwood: Original Motion Picture Soundtrack",
+        "url": "https://open.spotify.com/album/4QEB0kfFzFgXUX8AxH39De"
+      },
+      "artists": [
+        {
+          "name": "The Decemberists",
+          "url": "https://open.spotify.com/artist/7ITd48RbLVpUfheE7B86o2"
+        }
+      ],
+      "duration_ms": 264914,
+      "name": "The Better Part of Bravery",
+      "url": "https://open.spotify.com/track/56357G1n7U9Ukrudl6PkBf"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "This City May Have Chewed Me Up (But It Hasn't Spit Me Out) (From \"The Debut\")",
+        "url": "https://open.spotify.com/album/2jIR9l7uSuN1pbx8VYcoq8"
+      },
+      "artists": [
+        {
+          "name": "Nosy Neighbors",
+          "url": "https://open.spotify.com/artist/2JDAUeLx7MiOoxMBKLU2un"
         },
         {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+          "name": "Julianne Moore",
+          "url": "https://open.spotify.com/artist/3EfckbQgT7FlzG8pwAkbqd"
         }
       ],
-      "duration_ms": 377098,
-      "name": "For Good",
-      "url": "https://open.spotify.com/track/5shGj5OOnpmg4tQlFjyzZY"
+      "duration_ms": 190957,
+      "name": "This City May Have Chewed Me Up (But It Hasn't Spit Me Out) - From \"The Debut\"",
+      "url": "https://open.spotify.com/track/6YsucHPc94Ze7jkrbtKCD8"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
-        "url": "https://open.spotify.com/album/14JkAa6IiFaOh5s0nMyMU9"
+        "name": "The Odyssey (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/22A9rMK5gv0rQyW1yrhXZR"
       },
       "artists": [
         {
-          "name": "HUNTR/X",
-          "url": "https://open.spotify.com/artist/2yNNYQBChuox9A5Ka93BIn"
+          "name": "James Blake",
+          "url": "https://open.spotify.com/artist/53KwLdlmrlCelAZMaLVZqU"
         },
         {
-          "name": "EJAE",
-          "url": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
+          "name": "Travis Scott",
+          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
         },
         {
-          "name": "AUDREY NUNA",
-          "url": "https://open.spotify.com/artist/0Wwji82sLA0Hcvtuak3omb"
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        }
+      ],
+      "duration_ms": 326909,
+      "name": "When I\u2019m Home",
+      "url": "https://open.spotify.com/track/5nigMKgXqeNvaiqEBWwo9s"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Club Kid (Music From & Inspired by the Film)",
+        "url": "https://open.spotify.com/album/4zviaEC41HajSLNJ4ZInwa"
+      },
+      "artists": [
+        {
+          "name": "Nirosta Steel",
+          "url": "https://open.spotify.com/artist/6B6MO6Q4QoLGVq7Kf8vlGM"
+        }
+      ],
+      "duration_ms": 209955,
+      "name": "The Boy With a Smile - Nirosta Steel Version",
+      "url": "https://open.spotify.com/track/3cgFhAYEJg9vr91wXj1u0M"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Behemoth! (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/6T8pvVcwmkguMHYOM1Prxx"
+      },
+      "artists": [
+        {
+          "name": "The Behemoth! Collective",
+          "url": "https://open.spotify.com/artist/6HTXMXDCWGCb67hXXdRyFb"
         },
         {
-          "name": "REI AMI",
-          "url": "https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5"
+          "name": "Storefront Church",
+          "url": "https://open.spotify.com/artist/2hRQpaQds9ectgTszE5z7L"
         },
         {
-          "name": "KPop Demon Hunters Cast",
-          "url": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc"
+          "name": "Lukas Frank",
+          "url": "https://open.spotify.com/artist/6T2YlRc2t7OD08rSQ9cfl9"
         }
       ],
-      "duration_ms": 194607,
-      "name": "Golden",
-      "url": "https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS"
+      "duration_ms": 339146,
+      "name": "Your God Is Sleeping",
+      "url": "https://open.spotify.com/track/39XZZ7sTlVKb4GR6rN2v5l"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Zoo (From \"Zootopia 2\")",
-        "url": "https://open.spotify.com/album/2X68ehLzpobCu2ZHDFJVpa"
+        "name": "You Can See Everything (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/5ganODBC3oQquPyGiNv9bt"
       },
       "artists": [
         {
-          "name": "Disney",
-          "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO"
+          "name": "Ari Balouzian",
+          "url": "https://open.spotify.com/artist/6kdUkl8NnauhYXdHRTcieb"
+        }
+      ],
+      "duration_ms": 182560,
+      "name": "V8",
+      "url": "https://open.spotify.com/track/0NCqjdVRK5KqpUxwwvxUZg"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "The Saddest Song / Panphallic (from Artificial Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/7JmUWm3JR9RP6p3yAOEIJG"
+      },
+      "artists": [
+        {
+          "name": "Damon Albarn",
+          "url": "https://open.spotify.com/artist/0O98jlCaPzvsoei6U5jfEL"
+        }
+      ],
+      "duration_ms": 185316,
+      "name": "The Saddest Song (from Artificial Original Motion Picture Soundtrack)",
+      "url": "https://open.spotify.com/track/7v5fgk5mxz0B08VqEi4Eee"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Behemoth! (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/6T8pvVcwmkguMHYOM1Prxx"
+      },
+      "artists": [
+        {
+          "name": "The Behemoth! Collective",
+          "url": "https://open.spotify.com/artist/6HTXMXDCWGCb67hXXdRyFb"
         },
         {
-          "name": "Shakira",
-          "url": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+          "name": "James Newton Howard",
+          "url": "https://open.spotify.com/artist/2M4eNCvV3CJUswavkhAQg2"
         }
       ],
-      "duration_ms": 190822,
-      "name": "Zoo - From \"Zootopia 2\"",
-      "url": "https://open.spotify.com/track/7o9qVPLe7MI7XhdAS1PkrN"
+      "duration_ms": 110640,
+      "name": "Viv's Behemoth! - Vascular",
+      "url": "https://open.spotify.com/track/0utfXVcFtq6sCXp8ds68Op"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Sinners (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0zjAqh1Fr7XQWy1SlzGhMn"
+        "name": "The Odyssey (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/22A9rMK5gv0rQyW1yrhXZR"
       },
       "artists": [
         {
-          "name": "Miles Caton",
-          "url": "https://open.spotify.com/artist/0EEwD5PTnNLxUfAS22mErL"
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        }
+      ],
+      "duration_ms": 159258,
+      "name": "Sirens",
+      "url": "https://open.spotify.com/track/6i7olOxVWLxv9khPk8tvBO"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Project Hail Mary (Original Motion Picture Score)",
+        "url": "https://open.spotify.com/album/47Kmv7voPLipz2zbyD8v84"
+      },
+      "artists": [
+        {
+          "name": "Daniel Pemberton",
+          "url": "https://open.spotify.com/artist/7LbEDjJKrmWoMcN3OpaNnR"
+        }
+      ],
+      "duration_ms": 184186,
+      "name": "Amaze Amaze Amaze (Life on Erid) - from \"Project Hail Mary\"",
+      "url": "https://open.spotify.com/track/7hw7VMjvTVoF58kVgWeLNM"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "La Bola Negra: Deluxe Edition (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/0WWEdaENoiunByStJOK6GV"
+      },
+      "artists": [
+        {
+          "name": "Ra\u00fcl Refree",
+          "url": "https://open.spotify.com/artist/5TPIp7TiaJOVn2sZ4s4JDy"
         },
         {
-          "name": "Sinners Movie",
-          "url": "https://open.spotify.com/artist/0SBtkuQnoKrDFqsMNrFzhU"
+          "name": "Judeline",
+          "url": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
         }
       ],
-      "duration_ms": 314906,
-      "name": "I Lied to You",
-      "url": "https://open.spotify.com/track/0XfwXFXOI7oys9rsZ2sjrt"
+      "duration_ms": 61073,
+      "name": "Soldadito Espa\u00f1ol (La org\u00eda dorada)",
+      "url": "https://open.spotify.com/track/1Aqw7OUgD3Ke3XlcUIsQT1"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Avatar: Fire and Ash (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0GBCGznIeDr8yH18RRnfY2"
+        "name": "Dune: Part Three (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/7jNmgdUlhSbJd9GywXBWiq"
       },
       "artists": [
         {
-          "name": "Miley Cyrus",
-          "url": "https://open.spotify.com/artist/5YGY8feqx7naU7z4HrwZM6"
-        }
-      ],
-      "duration_ms": 201720,
-      "name": "Dream As One",
-      "url": "https://open.spotify.com/track/1vULfYJtt4JeE3DoCSqCPT"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "F1 The Album",
-        "url": "https://open.spotify.com/album/2HwRKkEp7jXbxXwcGyZYHK"
-      },
-      "artists": [
-        {
-          "name": "Tate McRae",
-          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
-        }
-      ],
-      "duration_ms": 142550,
-      "name": "Just Keep Watching",
-      "url": "https://open.spotify.com/track/2HbCo1YJTZyF8hD3eyFKPN"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Sweet Caroline",
-        "url": "https://open.spotify.com/album/6RfgcwsOUlWkGNAd6zjjYd"
-      },
-      "artists": [
-        {
-          "name": "Neil Diamond",
-          "url": "https://open.spotify.com/artist/7mEIug7XUlQHikrFxjTWes"
-        }
-      ],
-      "duration_ms": 203573,
-      "name": "Sweet Caroline",
-      "url": "https://open.spotify.com/track/62AuGbAkt8Ox2IrFFb8GKV"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "The Dead Dance",
-        "url": "https://open.spotify.com/album/1KdrtZn2AmuQPHKIr3h4e6"
-      },
-      "artists": [
-        {
-          "name": "Lady Gaga",
-          "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
-        }
-      ],
-      "duration_ms": 228518,
-      "name": "The Dead Dance",
-      "url": "https://open.spotify.com/track/3NFs3XUduzBfvc5Bx1gmzh"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Wicked: For Good \u2013 The Soundtrack",
-        "url": "https://open.spotify.com/album/6pamCzTowX31m57z8dC1Sk"
-      },
-      "artists": [
-        {
-          "name": "Cynthia Erivo",
-          "url": "https://open.spotify.com/artist/46UMQ0cW8ToR8egkBRwAxZ"
-        }
-      ],
-      "duration_ms": 231233,
-      "name": "No Place Like Home",
-      "url": "https://open.spotify.com/track/4ksMhBwCDJJEaAbuQKYXJz"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Springsteen: Deliver Me From Nowhere (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5lB2cA3xGhBlxRle2uKKXB"
-      },
-      "artists": [
-        {
-          "name": "Jeremy Allen White",
-          "url": "https://open.spotify.com/artist/02VqsexfI15ZQ7XjBujuNJ"
-        }
-      ],
-      "duration_ms": 151474,
-      "name": "I'm On Fire",
-      "url": "https://open.spotify.com/track/42q2WKbxRUmiAxW07d4DMx"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Third Album",
-        "url": "https://open.spotify.com/album/5d6X8oegJmu9XKn9UBAswG"
-      },
-      "artists": [
-        {
-          "name": "The Jackson 5",
-          "url": "https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW"
-        }
-      ],
-      "duration_ms": 152626,
-      "name": "Ready Or Not (Here I Come)",
-      "url": "https://open.spotify.com/track/3t6xRbqpzoMBICHGnZ305s"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "F1 The Album",
-        "url": "https://open.spotify.com/album/2HwRKkEp7jXbxXwcGyZYHK"
-      },
-      "artists": [
-        {
-          "name": "ROS\u00c9",
-          "url": "https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9"
-        }
-      ],
-      "duration_ms": 179055,
-      "name": "Messy",
-      "url": "https://open.spotify.com/track/1I8TmjlLd5e7cikLHmcZNk"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Nobody Wants This Season 2: The Soundtrack",
-        "url": "https://open.spotify.com/album/1XKT456HjHTeUw56O9HQEe"
-      },
-      "artists": [
-        {
-          "name": "GIV\u0112ON",
-          "url": "https://open.spotify.com/artist/4fxd5Ee7UefO4CUXgwJ7IP"
-        }
-      ],
-      "duration_ms": 222891,
-      "name": "Dancing in the Smoke",
-      "url": "https://open.spotify.com/track/1HJk9WXqONbsXqoEnboZ4p"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Wicked: For Good \u2013 The Soundtrack",
-        "url": "https://open.spotify.com/album/6pamCzTowX31m57z8dC1Sk"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 220500,
-      "name": "The Girl in the Bubble",
-      "url": "https://open.spotify.com/track/6Wxn79EwKPQvYerlctheGx"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
-        "url": "https://open.spotify.com/album/14JkAa6IiFaOh5s0nMyMU9"
-      },
-      "artists": [
-        {
-          "name": "Saja Boys",
-          "url": "https://open.spotify.com/artist/0BJ2EjOqcfgFvlZXNKrNbE"
+          "name": "Timoth\u00e9e Chalamet",
+          "url": "https://open.spotify.com/artist/6XowGYJnrtyso0fKDfK7xb"
         },
         {
-          "name": "Andrew Choi",
-          "url": "https://open.spotify.com/artist/7JBaynR7JFeniONqbnn1U4"
-        },
-        {
-          "name": "Neckwav",
-          "url": "https://open.spotify.com/artist/5bXNU0MAF2HSqyFPhYtscH"
-        },
-        {
-          "name": "Danny Chung",
-          "url": "https://open.spotify.com/artist/11pXvO7wYuzRWYONDOBd33"
-        },
-        {
-          "name": "KEVIN WOO",
-          "url": "https://open.spotify.com/artist/2RYonYiVhhzBz82UFXOvEN"
-        },
-        {
-          "name": "samUIL Lee",
-          "url": "https://open.spotify.com/artist/1eDupbD9kIx8UaZlzcBG5r"
-        },
-        {
-          "name": "KPop Demon Hunters Cast",
-          "url": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc"
+          "name": "Hans Zimmer",
+          "url": "https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ"
         }
       ],
-      "duration_ms": 150686,
-      "name": "Soda Pop",
-      "url": "https://open.spotify.com/track/02sy7FAs8dkDNYsHp4Ul3f"
+      "duration_ms": 153999,
+      "name": "Desert Chant - from \"Dune: Part Three\"",
+      "url": "https://open.spotify.com/track/4JeHJOO9oKEIXfGVHn5FeQ"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Sinners (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0zjAqh1Fr7XQWy1SlzGhMn"
+        "name": "Possible Love (Soundtrack from the Netflix Film)",
+        "url": "https://open.spotify.com/album/479oTc03pVJDyvtTTwAtje"
       },
       "artists": [
         {
-          "name": "Rod Wave",
-          "url": "https://open.spotify.com/artist/45TgXXqMDdF8BkjA83OM7z"
+          "name": "jung jaeil",
+          "url": "https://open.spotify.com/artist/34J5kKR5szbJ5fGK7f8HCU"
         }
       ],
-      "duration_ms": 188506,
-      "name": "Sinners",
-      "url": "https://open.spotify.com/track/4uP6LhmRMU7FayUlkMaDOZ"
+      "duration_ms": 253357,
+      "name": "Possible Love (\uac00\ub2a5\ud55c \uc0ac\ub791)",
+      "url": "https://open.spotify.com/track/0mD9tG1ghrmn6HZD88Tm5Z"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Train Dreams (Soundtrack from the Netflix Film)",
-        "url": "https://open.spotify.com/album/2g35MV8cZTjVJxZQR3ijBT"
+        "name": "Soudain (Original Score)",
+        "url": "https://open.spotify.com/album/4AbgjfdrJE9NFe717qbUeU"
       },
       "artists": [
         {
-          "name": "Nick Cave",
-          "url": "https://open.spotify.com/artist/1RM5gp0RFfjpJhCYFPB30p"
-        }
-      ],
-      "duration_ms": 262975,
-      "name": "Train Dreams",
-      "url": "https://open.spotify.com/track/0nmIUIFffbcqFop1CqcFeS"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Clothed by the Sun (from \"The Testament of Ann Lee\" Soundtrack)",
-        "url": "https://open.spotify.com/album/2wGqqAFwOrUQoERJcAzKO1"
-      },
-      "artists": [
-        {
-          "name": "Daniel Blumberg",
-          "url": "https://open.spotify.com/artist/4rpRk9AZxVdwOV5t8XEBDj"
+          "name": "Samuel Andreyev",
+          "url": "https://open.spotify.com/artist/5Z3rb1fNuluYYxdoHmtxpw"
         },
         {
-          "name": "Amanda Seyfried",
-          "url": "https://open.spotify.com/artist/5RZjpmuD14JKXvB8Ry1G1u"
-        }
-      ],
-      "duration_ms": 216466,
-      "name": "Clothed by the Sun",
-      "url": "https://open.spotify.com/track/0k9atG3tTG9HCHEKSgseLc"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Die neue Marlene",
-        "url": "https://open.spotify.com/album/5e9dSNaac07n9LOZ6SbDBm"
-      },
-      "artists": [
-        {
-          "name": "Marlene Dietrich",
-          "url": "https://open.spotify.com/artist/3UuPzfQMdGK40O8Rj9jqVM"
-        }
-      ],
-      "duration_ms": 217146,
-      "name": "Where Have All The Flowers Gone",
-      "url": "https://open.spotify.com/track/4gStDfxAW1S0oBEeCpT9WG"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Adolescence (Soundtrack from the Netflix Series)",
-        "url": "https://open.spotify.com/album/0HvbwMQL0F5q2gchEEciLa"
-      },
-      "artists": [
-        {
-          "name": "Aaron May",
-          "url": "https://open.spotify.com/artist/5xePrZnEOHnveUMqzDsNPu"
+          "name": "Ayako Okubo",
+          "url": "https://open.spotify.com/artist/7FoahSuG0EbGosgA3LpLqc"
         },
         {
-          "name": "David Ridley",
-          "url": "https://open.spotify.com/artist/053ZuMYAo6RyVOEcFbcZ1r"
+          "name": "Olivier Maurel",
+          "url": "https://open.spotify.com/artist/0W3x0HI4ioEYc3wmOM1RvV"
         }
       ],
-      "duration_ms": 158000,
-      "name": "Fragile (Sting Cover)",
-      "url": "https://open.spotify.com/track/6bXUgIlVo3Ofj5UmPCnl2g"
+      "duration_ms": 168493,
+      "name": "Soudain",
+      "url": "https://open.spotify.com/track/4wDT3p9utiqoOinH2oJB0h"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Severance: Season 2 (Apple TV+ Original Series Soundtrack)",
-        "url": "https://open.spotify.com/album/43VDjlJRYsUnpJB0qCJjQK"
+        "name": "Fjord (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/7DAGunQVzizxcYk3tvgtIX"
       },
       "artists": [
         {
-          "name": "Theodore Shapiro",
-          "url": "https://open.spotify.com/artist/6N1Kaz3CvRa9VLll5ahk9T"
+          "name": "Kaspar Kaae",
+          "url": "https://open.spotify.com/artist/67d6lwMd8Yy6dIsAfQUXsU"
+        }
+      ],
+      "duration_ms": 205480,
+      "name": "Jeg Begyndte At G\u00e5",
+      "url": "https://open.spotify.com/track/5USEkLpZ1xGgaXltk0b7qQ"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "The Debut (Original Score)",
+        "url": "https://open.spotify.com/album/2NVNNgeX03aNWF1snubcvd"
+      },
+      "artists": [
+        {
+          "name": "Emile Mosseri",
+          "url": "https://open.spotify.com/artist/0BNz24TKUn8Ov1ApFkLzA1"
+        }
+      ],
+      "duration_ms": 314000,
+      "name": "Monkey Blood - From \"The Debut\"",
+      "url": "https://open.spotify.com/track/7av3vYKeXQox0oaw1uASMC"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "I Play Rocky - Music From The Original Motion Picture",
+        "url": "https://open.spotify.com/album/7qXmmcEPnHbjgRnBoxcqiS"
+      },
+      "artists": [
+        {
+          "name": "Andrew Bird",
+          "url": "https://open.spotify.com/artist/4uSftVc3FPWe6RJuMZNEe9"
+        }
+      ],
+      "duration_ms": 388360,
+      "name": "Bloodless",
+      "url": "https://open.spotify.com/track/4Zl4hpKgcFqTxyepTI8AVS"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "The Invite (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/5chSQtPkGdn25bYTpeuaJh"
+      },
+      "artists": [
+        {
+          "name": "Devont\u00e9 Hynes",
+          "url": "https://open.spotify.com/artist/0M1ImWN3uInxUCZVIE9uxa"
+        }
+      ],
+      "duration_ms": 184893,
+      "name": "Contentious Environment",
+      "url": "https://open.spotify.com/track/4CZoDZlzR4HsuKanUNlv08"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Obsession (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/295aVJ1pcfkOGRMODulEYs"
+      },
+      "artists": [
+        {
+          "name": "Rock Burwell",
+          "url": "https://open.spotify.com/artist/54zR4Rx1DyqpoUgcNPyscl"
+        }
+      ],
+      "duration_ms": 124942,
+      "name": "Love is in the Air, Pt. 1",
+      "url": "https://open.spotify.com/track/77Aup1j7jR1zxWFQes0Kav"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Wild Horse Nine (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/4pcs5RhRpvGVOnuW2y2GZm"
+      },
+      "artists": [
+        {
+          "name": "Carter Burwell",
+          "url": "https://open.spotify.com/artist/0SbSDzM4X41hnlURed0fcV"
+        }
+      ],
+      "duration_ms": 75443,
+      "name": "Our First Big Heads - Sunset Surveillance",
+      "url": "https://open.spotify.com/track/5fLr1O3UFkjWqr2gAEst2X"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Project Hail Mary (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/2OHod0kFmGqb3RFgSeuGak"
+      },
+      "artists": [
+        {
+          "name": "Miriam Makeba",
+          "url": "https://open.spotify.com/artist/18RkLKfeoUgZflWv9os25W"
+        }
+      ],
+      "duration_ms": 181453,
+      "name": "Pata Pata",
+      "url": "https://open.spotify.com/track/3ee1W3Xt6sphAgNeuEoGo2"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "You Can See Everything (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/5ganODBC3oQquPyGiNv9bt"
+      },
+      "artists": [
+        {
+          "name": "Ari Balouzian",
+          "url": "https://open.spotify.com/artist/6kdUkl8NnauhYXdHRTcieb"
+        }
+      ],
+      "duration_ms": 100933,
+      "name": "Starlight",
+      "url": "https://open.spotify.com/track/4HwBvd6DomwqUkIXEBeIbx"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Backrooms (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/5gmDunUD5TWyLVHahk82E3"
+      },
+      "artists": [
+        {
+          "name": "Kane Parsons",
+          "url": "https://open.spotify.com/artist/2eIArDEhNI4cXrlkEBYmzl"
         },
         {
-          "name": "ODESZA",
-          "url": "https://open.spotify.com/artist/21mKp7DqtSNHhCAU2ugvUw"
+          "name": "Edo Van Breemen",
+          "url": "https://open.spotify.com/artist/0zK9hSpXpHSsOi0KcJZsPg"
         }
       ],
-      "duration_ms": 131000,
-      "name": "Entering Lumon (ODESZA Severance Remix)",
-      "url": "https://open.spotify.com/track/2xToDIuuYKkOhuDZGYxuIR"
+      "duration_ms": 344346,
+      "name": "Old Home Not Yet Built",
+      "url": "https://open.spotify.com/track/2OjM3T8lStujksYPh3EPUh"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Enlightenment (Main Title Theme) [from \"The White Lotus: Season 3\"]",
-        "url": "https://open.spotify.com/album/68Tez3SUB1FkgpwfoTpaLY"
+        "name": "Godzilla Minus Zero (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/6tg9Qofe4L213rZ9oiIftC"
       },
       "artists": [
         {
-          "name": "Cristobal Tapia De Veer",
-          "url": "https://open.spotify.com/artist/3uUcdriXzvaQapjo3a4DZR"
+          "name": "Naoki Sato",
+          "url": "https://open.spotify.com/artist/1hlpldRj6GZ2naD4XDqi80"
         }
       ],
-      "duration_ms": 106840,
-      "name": "Enlightenment (Main Title Theme) - from \"The White Lotus: Season 3\"",
-      "url": "https://open.spotify.com/track/2IGWD7cCtMJMfCBlXSIbz1"
+      "duration_ms": 329039,
+      "name": "Godzilla-0.0 Eclipse",
+      "url": "https://open.spotify.com/track/6p8Tl8qfinM16y9TGNwco1"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Hamnet (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0K3VFgeCSeUuQSGIftNUJn"
+        "name": "Obsession (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/295aVJ1pcfkOGRMODulEYs"
       },
       "artists": [
         {
-          "name": "Max Richter",
-          "url": "https://open.spotify.com/artist/2VZNmg4vCnew4Pavo8zDdW"
+          "name": "Rock Burwell",
+          "url": "https://open.spotify.com/artist/54zR4Rx1DyqpoUgcNPyscl"
+        }
+      ],
+      "duration_ms": 102050,
+      "name": "Obsession",
+      "url": "https://open.spotify.com/track/3W9SgAIbLjSPwgNJOFeZwp"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "The Odyssey (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/22A9rMK5gv0rQyW1yrhXZR"
+      },
+      "artists": [
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        }
+      ],
+      "duration_ms": 521461,
+      "name": "Odysseus",
+      "url": "https://open.spotify.com/track/4cNfcmyCGw53tOSOsRI3z8"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Spider-Man: Brand New Day (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3MnzMfSe5sSUh4Ha5EiXM6"
+      },
+      "artists": [
+        {
+          "name": "Michael Giacchino",
+          "url": "https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr"
+        }
+      ],
+      "duration_ms": 374066,
+      "name": "Suite New Day - from \"Spider-Man: Brand New Day\" Soundtrack",
+      "url": "https://open.spotify.com/track/2IE9mgjkkk7Lfj9wgzz8MT"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Michael: Songs From The Motion Picture",
+        "url": "https://open.spotify.com/album/0kb4kXcdvie8iLvwCECifU"
+      },
+      "artists": [
+        {
+          "name": "Michael Jackson",
+          "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
+        }
+      ],
+      "duration_ms": 313340,
+      "name": "Workin' Day and Night",
+      "url": "https://open.spotify.com/track/1Agb7eFxZreA5TdIjcbjHz"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Club Kid (Music From & Inspired by the Film)",
+        "url": "https://open.spotify.com/album/4zviaEC41HajSLNJ4ZInwa"
+      },
+      "artists": [
+        {
+          "name": "Brutalismus 3000",
+          "url": "https://open.spotify.com/artist/6LtXxYMIiKSy2EGHnz1f5j"
+        }
+      ],
+      "duration_ms": 171640,
+      "name": "Crusades",
+      "url": "https://open.spotify.com/track/2YNCLor27zBmRH9GTOwJXm"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Project Hail Mary (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/2OHod0kFmGqb3RFgSeuGak"
+      },
+      "artists": [
+        {
+          "name": "Mercedes Sosa",
+          "url": "https://open.spotify.com/artist/2HvyR5FsU37QMqVzIbGwl7"
+        }
+      ],
+      "duration_ms": 262720,
+      "name": "Gracias A La Vida",
+      "url": "https://open.spotify.com/track/0Y7LvRJWXhUDASLmiugH1z"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Teenage Sex and Death at Camp Miasma (Soundtrack Score Selections)",
+        "url": "https://open.spotify.com/album/4vV3soJyvhbQBNsCKgeq4R"
+      },
+      "artists": [
+        {
+          "name": "Alex G",
+          "url": "https://open.spotify.com/artist/6lcwlkAjBPSKnFBZjjZFJs"
         },
         {
-          "name": "Lorenz Dangel",
-          "url": "https://open.spotify.com/artist/0NRmJjd0MVItn17pbeWY6k"
+          "name": "Paul Buchanan",
+          "url": "https://open.spotify.com/artist/4c9NYYIAGKWqPDTkoVnGr7"
         }
       ],
-      "duration_ms": 396672,
-      "name": "Richter: On the Nature of Daylight",
-      "url": "https://open.spotify.com/track/4qRsmiPUydTKAhD6qkkacl"
+      "duration_ms": 245626,
+      "name": "Pain Is The Heart of Love",
+      "url": "https://open.spotify.com/track/6DjaOEu2rosbMbXpsHqgUz"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Elio (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0qnFzpxkcBRxeJfE6XS1Nq"
+        "name": "Minotaure (Bande originale du film)",
+        "url": "https://open.spotify.com/album/5qeBAtz2dB3xeeMvpxhTMD"
       },
       "artists": [
         {
-          "name": "Rob Simonsen",
-          "url": "https://open.spotify.com/artist/2ZeUaZT3s3NSbeV7OS094J"
+          "name": "Splean",
+          "url": "https://open.spotify.com/artist/6rdFMVoMSEN4GGX98u6QTj"
+        }
+      ],
+      "duration_ms": 202016,
+      "name": "Romance",
+      "url": "https://open.spotify.com/track/5bfkCTmCbG5oDwfIhRkna9"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Primetime (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/7ovDEJjPRNRow5sf7NXkvX"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        }
+      ],
+      "duration_ms": 211774,
+      "name": "On Video",
+      "url": "https://open.spotify.com/track/1QA6xgUEZ1BqOj2xuroM3N"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Ray Gunn (Soundtrack from the Netflix Film by Skydance Animation)",
+        "url": "https://open.spotify.com/album/46GaNkigFQDFLrp5vsti9J"
+      },
+      "artists": [
+        {
+          "name": "Scarlett Johansson",
+          "url": "https://open.spotify.com/artist/2KAaJOwfu8n93byx6YPRPa"
+        }
+      ],
+      "duration_ms": 240422,
+      "name": "Too Much To Ask",
+      "url": "https://open.spotify.com/track/0SHGfTagZzfUWzHo0lO6yW"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Wildwood: Original Motion Picture Soundtrack (Deluxe)",
+        "url": "https://open.spotify.com/album/2VAHitwXn3oDyu0pPvLxte"
+      },
+      "artists": [
+        {
+          "name": "Dario Marianelli",
+          "url": "https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg"
+        }
+      ],
+      "duration_ms": 157852,
+      "name": "The Impassable Wilderness",
+      "url": "https://open.spotify.com/track/303SbWUiPAv5mktTXxKiRt"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Toy Story 5 (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/6G2u8sy0sQvyALLoTTXkzn"
+      },
+      "artists": [
+        {
+          "name": "Randy Newman",
+          "url": "https://open.spotify.com/artist/3HQyFCFFfJO3KKBlUfZsyW"
+        }
+      ],
+      "duration_ms": 154360,
+      "name": "Buzzs",
+      "url": "https://open.spotify.com/track/2RnVrqDI2XZH65VswmgZrH"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Coyote vs. Acme (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1ODrkAE2RXDtAAfvOqkXz7"
+      },
+      "artists": [
+        {
+          "name": "Steven Price",
+          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
+        }
+      ],
+      "duration_ms": 57640,
+      "name": "1812 Overture",
+      "url": "https://open.spotify.com/track/5sIKllNm51dkJf2Grl17D1"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "The Drama (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/5xQPoCnzH9Nqf258UEszmE"
+      },
+      "artists": [
+        {
+          "name": "Daniel Pemberton",
+          "url": "https://open.spotify.com/artist/7LbEDjJKrmWoMcN3OpaNnR"
+        }
+      ],
+      "duration_ms": 71066,
+      "name": "The Drama",
+      "url": "https://open.spotify.com/track/6zcvOiu4aGjYL1J16VbCvh"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Digger (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3IuB2UZ4le2dBMroYF5L3U"
+      },
+      "artists": [
+        {
+          "name": "Cosmo Sheldrake",
+          "url": "https://open.spotify.com/artist/6hV6oxGLeLFw17DGjIPkYD"
+        }
+      ],
+      "duration_ms": 188426,
+      "name": "Avian Elegy",
+      "url": "https://open.spotify.com/track/2t0DOo6Tinx6rFWfUB0xUK"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "The Only Living Pickpocket in New York (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1c0WkQHmaclvNsOXuXZbEv"
+      },
+      "artists": [
+        {
+          "name": "Gary Lionelli",
+          "url": "https://open.spotify.com/artist/24iqotHcgFtCZ7fJT8dG0H"
+        }
+      ],
+      "duration_ms": 137889,
+      "name": "Back to the Bronx",
+      "url": "https://open.spotify.com/track/4orf4shs9S9KwQfS42p8Oq"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Elsinore (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1M8h2EtNGDCJDCb7VU2LF5"
+      },
+      "artists": [
+        {
+          "name": "Stefan Gregory",
+          "url": "https://open.spotify.com/artist/3Vr4XpuqASZ29HEYKI6TVQ"
+        }
+      ],
+      "duration_ms": 307853,
+      "name": "Call To Stage",
+      "url": "https://open.spotify.com/track/52pO0VVMSqFKE6hWAKyVps"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Wicker (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/66Lhi3wLs9wDMvgw22cTSj"
+      },
+      "artists": [
+        {
+          "name": "Anna Meredith",
+          "url": "https://open.spotify.com/artist/5zDUidkda0GoYHu2vMr3G2"
+        }
+      ],
+      "duration_ms": 186154,
+      "name": "Wicker Theme",
+      "url": "https://open.spotify.com/track/4mE1QYIoGWp31Tyq8l4b68"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Carrie (Prime Original Series Soundtrack)",
+        "url": "https://open.spotify.com/album/2YacK7RBiRqKZkIgYq96Qc"
+      },
+      "artists": [
+        {
+          "name": "The Newton Brothers",
+          "url": "https://open.spotify.com/artist/7dlJy6RJTqYprtHmWYBOv3"
+        }
+      ],
+      "duration_ms": 83750,
+      "name": "Shy Girl - Variation I",
+      "url": "https://open.spotify.com/track/1IQc4coVu5dPfZWouGAc3c"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "The Diplomat: Season 4 (Soundtrack from the Netflix Series)",
+        "url": "https://open.spotify.com/album/1SZmPTLyQqnP0KKILRM22Z"
+      },
+      "artists": [
+        {
+          "name": "Marcelo Zarvos",
+          "url": "https://open.spotify.com/artist/0qDZ7wym9Vg843lDKkzmoR"
+        }
+      ],
+      "duration_ms": 144346,
+      "name": "United We Stand",
+      "url": "https://open.spotify.com/track/5fY06kGuSwibkQeFPRnIPa"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Furious (Original Score)",
+        "url": "https://open.spotify.com/album/71tnDZoQ0kXoUCoi1NLBdp"
+      },
+      "artists": [
+        {
+          "name": "Ariel Marx",
+          "url": "https://open.spotify.com/artist/1Legop6AbLacZwD00LIEgq"
+        }
+      ],
+      "duration_ms": 164792,
+      "name": "Medusa",
+      "url": "https://open.spotify.com/track/48POAqxIuVfbbyIhHuHdpZ"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "A Knight of the Seven Kingdoms: Season 1 (Soundtrack from the HBO\u00ae Original Series)",
+        "url": "https://open.spotify.com/album/5ZSl0Zs50JtWrf5BmDTRvi"
+      },
+      "artists": [
+        {
+          "name": "Dan Romer",
+          "url": "https://open.spotify.com/artist/5ppJZFMF0gAfrHfZTGuHe4"
+        }
+      ],
+      "duration_ms": 137240,
+      "name": "Arrival in Ashford",
+      "url": "https://open.spotify.com/track/37YYdadIr6GKJ2n9fglkgt"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "The Pitt: Season 2 (Music from the Max Original Series)",
+        "url": "https://open.spotify.com/album/6VN0nIFXEyR3UxFKKBRrL3"
+      },
+      "artists": [
+        {
+          "name": "Gavin Brivik",
+          "url": "https://open.spotify.com/artist/1Bmvy1kf1fNMyGNWchCQXn"
+        }
+      ],
+      "duration_ms": 170089,
+      "name": "Fourth of July",
+      "url": "https://open.spotify.com/track/1y0Q1LhbyR6N6iwwZJpzPo"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Slow Horses: Seasons 3 & 4 (Apple TV+ Original Series Soundtrack)",
+        "url": "https://open.spotify.com/album/7jawrMy37TamBIwMtdcA4b"
+      },
+      "artists": [
+        {
+          "name": "Daniel Pemberton",
+          "url": "https://open.spotify.com/artist/7LbEDjJKrmWoMcN3OpaNnR"
+        },
+        {
+          "name": "Toydrum",
+          "url": "https://open.spotify.com/artist/2Ge3GDP9066h1TxaU5LuCF"
+        }
+      ],
+      "duration_ms": 83447,
+      "name": "Boxes, Slough House",
+      "url": "https://open.spotify.com/track/4JEbnmdZCgJeY5O3IrUKh6"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "The Bear: The Final Season (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/2TKh4q0A3I1Hb32k7BqszM"
+      },
+      "artists": [
+        {
+          "name": "Christian Lundberg",
+          "url": "https://open.spotify.com/artist/0jyB5RKHNuA4Wfkk8hhGQe"
+        }
+      ],
+      "duration_ms": 585599,
+      "name": "The Bear \"Finale\"",
+      "url": "https://open.spotify.com/track/7EgeMN45HJ8JkeyzxeohJT"
+    },
+    {
+      "added_at": "2026-12-22 16:53:36",
+      "album": {
+        "name": "Hacks: Seasons 2-5 (Original Series Soundtrack)",
+        "url": "https://open.spotify.com/album/6SCMaaxakgzykc4Ujjxg5x"
+      },
+      "artists": [
+        {
+          "name": "Carlos Rafael Rivera",
+          "url": "https://open.spotify.com/artist/3lh6JVXJU1mcXuI7ctT4gh"
+        },
+        {
+          "name": "David Stal",
+          "url": "https://open.spotify.com/artist/5GU98Lel6AXhTsoaSASYNX"
         }
       ],
       "duration_ms": 94160,
-      "name": "Elio",
-      "url": "https://open.spotify.com/track/5olLiqxzrEi3fcGiw9AMvR"
+      "name": "Ava Daniels",
+      "url": "https://open.spotify.com/track/1Vf3f7t0NcgmXv5ZY9kApM"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "One Battle After Another (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3CHjGTx0GVPEVb52RxM1IO"
+        "name": "Margo's Got Money Troubles (Apple Original Series Soundtrack)",
+        "url": "https://open.spotify.com/album/7hgwCtyJBrChfT9O7QKxK8"
       },
       "artists": [
         {
-          "name": "Jonny Greenwood",
-          "url": "https://open.spotify.com/artist/0z9s3P5vCzKcUBSxgBDyLU"
+          "name": "Nathan Micay",
+          "url": "https://open.spotify.com/artist/6U7MOIhacysUEnfJ41WfhC"
         }
       ],
-      "duration_ms": 189040,
-      "name": "One Battle After Another",
-      "url": "https://open.spotify.com/track/6EHDDNtnruYmF5Ft9OMacZ"
+      "duration_ms": 110882,
+      "name": "Spaceship Landing",
+      "url": "https://open.spotify.com/track/5ELIg6LWquPocxOeygbLW8"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Frankenstein (Soundtrack from the Netflix Film)",
-        "url": "https://open.spotify.com/album/4eoSVEJkBjiS3AhLWVMQpT"
-      },
-      "artists": [
-        {
-          "name": "Alexandre Desplat",
-          "url": "https://open.spotify.com/artist/71jzN72g8qWMCMkWC5p1Z0"
-        }
-      ],
-      "duration_ms": 195213,
-      "name": "Fire",
-      "url": "https://open.spotify.com/track/5dNdc7OYPwhOyiaKalcDW2"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "The Smashing Machine (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3LPmqGCKhFHS5Fw8WyaKY8"
-      },
-      "artists": [
-        {
-          "name": "Nala Sinephro",
-          "url": "https://open.spotify.com/artist/2h5syT5XdsQgKLq8Yn1klO"
-        }
-      ],
-      "duration_ms": 241691,
-      "name": "Grand Prix",
-      "url": "https://open.spotify.com/track/0MANz8JX5P50SdvkGWVVY6"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Little Am\u00e9lie or the Character of Rain (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/4P8jmiP427VI0raoBWpIKE"
-      },
-      "artists": [
-        {
-          "name": "Mari Fukuhara",
-          "url": "https://open.spotify.com/artist/0WntvXPeiiThELThljZLKa"
-        }
-      ],
-      "duration_ms": 178823,
-      "name": "Nishio-san",
-      "url": "https://open.spotify.com/track/0H8OKjLmunEXbGIsmx1GlR"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Blue Moon (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5ep5vaL5yz3XSgZCCTOXTj"
-      },
-      "artists": [
-        {
-          "name": "Graham Reynolds",
-          "url": "https://open.spotify.com/artist/6tMpMPtrimgQsbchahB2et"
-        }
-      ],
-      "duration_ms": 78314,
-      "name": "This Funny World",
-      "url": "https://open.spotify.com/track/0pbKvXylgjNJyRIqRMvPQv"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
         "name": "Only Murders in the Building: Season 5 (Original Score)",
         "url": "https://open.spotify.com/album/2MrITv6WiRUAKnfFMcLgWP"
@@ -557,120 +929,100 @@
       "url": "https://open.spotify.com/track/4ziy54MI0xcIdkZpvOfuMy"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "The Studio (Apple TV+ Original Series Soundtrack)",
-        "url": "https://open.spotify.com/album/2aB6bYXhJkEFWhwaRmVk5g"
+        "name": "Spider-Noir (Prime Original Series Soundtrack)",
+        "url": "https://open.spotify.com/album/12H2ZoNfvfd2njn519Tr4r"
       },
       "artists": [
         {
-          "name": "Antonio S\u00e1nchez",
-          "url": "https://open.spotify.com/artist/19KpCg8O15A2eZ416EyFdw"
+          "name": "KIRBY",
+          "url": "https://open.spotify.com/artist/5lcDGoJUr5WY5bCFAfYbCU"
         }
       ],
-      "duration_ms": 84333,
-      "name": "Temple of Cinema",
-      "url": "https://open.spotify.com/track/4G8OO6ycygOg96vu0wLt7Z"
+      "duration_ms": 167039,
+      "name": "Saving Grace - From the Prime Original Series Spider-Noir",
+      "url": "https://open.spotify.com/track/6PMlmHyzLWbsAWxQT0hSJZ"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "All Her Fault (Original Series Soundtrack)",
-        "url": "https://open.spotify.com/album/7eKfjFWCfsKbmlVzgBdiN8"
+        "name": "Widow's Bay (Apple Original Series Soundtrack)",
+        "url": "https://open.spotify.com/album/46BSzoOHKyg7R4c7TjqCo9"
       },
       "artists": [
         {
-          "name": "Jeff Beal",
-          "url": "https://open.spotify.com/artist/4J71DltC2dxSTBO9kq14zS"
+          "name": "David Fleming",
+          "url": "https://open.spotify.com/artist/5i0L6675x4W9WULHPA2Ks8"
         }
       ],
-      "duration_ms": 62042,
-      "name": "Milo's Theme",
-      "url": "https://open.spotify.com/track/4pFNX7oeYityqF6vYptPHH"
+      "duration_ms": 95201,
+      "name": "The Stone Room",
+      "url": "https://open.spotify.com/track/1H9VDT6atVQFzXMY7k2l0T"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Mission: Impossible - The Final Reckoning (Music from the Motion Picture)",
-        "url": "https://open.spotify.com/album/6BQaNMu6oyHLI539E226uc"
+        "name": "Bait (Music From & Inspired by the Original Series)",
+        "url": "https://open.spotify.com/album/03ZfkSBjBDBWbI5b7yjtzX"
       },
       "artists": [
         {
-          "name": "Max Aruj",
-          "url": "https://open.spotify.com/artist/7HXs8gSW7QhamzsxMqwU3j"
-        },
-        {
-          "name": "Alfie Godfrey",
-          "url": "https://open.spotify.com/artist/2EWj1EZDbZyvQK6X6owDsP"
+          "name": "Jorja Smith",
+          "url": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
         }
       ],
-      "duration_ms": 67243,
-      "name": "Main Titles - from Mission: Impossible - The Final Reckoning",
-      "url": "https://open.spotify.com/track/1PlK9cfplM4QP9ujaAzgEZ"
+      "duration_ms": 184000,
+      "name": "Price Of It All",
+      "url": "https://open.spotify.com/track/4qODTwB2ud3owjEVq4HNuX"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Black Mirror: Season 7 (Soundtrack from the Netflix Series)",
-        "url": "https://open.spotify.com/album/6NwJYMdAG8j7kvicBKFRKb"
+        "name": "BEEF Season 2 (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/0IGPn9tVgSJ8oUYox2OCZU"
       },
       "artists": [
         {
-          "name": "Lucinda Chua",
-          "url": "https://open.spotify.com/artist/3PaJIkKZtfopcZxWluQhzJ"
+          "name": "Finneas O'Connell",
+          "url": "https://open.spotify.com/artist/7hCuNVmOMT7ntattMgmL96"
         }
       ],
-      "duration_ms": 193715,
-      "name": "I Left The Earth",
-      "url": "https://open.spotify.com/track/0x1p8MqEGQZjkm9PQjdV8b"
+      "duration_ms": 171497,
+      "name": "Vicious Thoughts",
+      "url": "https://open.spotify.com/track/79sQVTgiQWyIZa0zaFCwGs"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "The Last of Us: Season 2 (Soundtrack from the HBO Original Series)",
-        "url": "https://open.spotify.com/album/6Wxzdufl0XfxujiYcW0NOv"
+        "name": "DTF St. Louis (Soundtrack from the HBO\u00ae Original Limited Series)",
+        "url": "https://open.spotify.com/album/0p5bcndbipZa7xF27QLmMc"
       },
       "artists": [
         {
-          "name": "Gustavo Santaolalla",
-          "url": "https://open.spotify.com/artist/4W3fa7tiXGVXl3KilbACqt"
+          "name": "Alex Wurman",
+          "url": "https://open.spotify.com/artist/4zzIJO16ddwVjGHpafzokr"
         }
       ],
-      "duration_ms": 67669,
-      "name": "The Last of Us",
-      "url": "https://open.spotify.com/track/0lkSfgpN6TTE4lFWCmtISi"
+      "duration_ms": 179160,
+      "name": "Swings",
+      "url": "https://open.spotify.com/track/6RxniGpu7ljMICtizuKEjw"
     },
     {
-      "added_at": "2025-12-12 21:16:26",
+      "added_at": "2026-12-22 16:53:36",
       "album": {
-        "name": "Jay Kelly (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5jWUOYVx3c4nejJmSsTB29"
+        "name": "East Of Eden (Soundtrack From The Netflix Series)",
+        "url": "https://open.spotify.com/album/0LbPJsVrXiffnlusQQzadr"
       },
       "artists": [
         {
-          "name": "Nicholas Britell",
-          "url": "https://open.spotify.com/artist/18oYqNtcLUHrqO7LfX7qni"
+          "name": "Laura Karpman",
+          "url": "https://open.spotify.com/artist/13eA4oLnDowghtVUqwSZSD"
         }
       ],
-      "duration_ms": 133240,
-      "name": "Jay Kelly Theme - Quintet - Single Version",
-      "url": "https://open.spotify.com/track/1rItGLvABVxB2d29j056yz"
-    },
-    {
-      "added_at": "2025-12-12 21:16:26",
-      "album": {
-        "name": "Andor: Season 2 - Vol. 1 (Episodes 1-3) [Original Score]",
-        "url": "https://open.spotify.com/album/1XlWQ3Nt6x7XlJis8t3EyW"
-      },
-      "artists": [
-        {
-          "name": "Brandon Roberts",
-          "url": "https://open.spotify.com/artist/7EDDArVp3EXwuDx8HUQrTo"
-        }
-      ],
-      "duration_ms": 177800,
-      "name": "Brasso",
-      "url": "https://open.spotify.com/track/3vh4p7WIEZ6T4HRbOBMUP6"
+      "duration_ms": 103640,
+      "name": "East Of Eden",
+      "url": "https://open.spotify.com/track/3kgFAeZ4LwcadPq4VWkcsf"
     }
   ],
   "unique_name": "Golden Globes Official Playlist",

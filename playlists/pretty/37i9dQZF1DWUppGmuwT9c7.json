@@ -1,12 +1,12 @@
 {
   "description": "De grootste hits uit de kroeg in \u00e9\u00e9n playlist.",
-  "num_followers": 298719,
+  "num_followers": 298727,
   "original_name": "Kroegenhits 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMWEFQpR5nJCAF+zSm6Iq3cK/ymT",
+  "snapshot_id": "AAAAAIvYCoAOjte8/Sou4zC+geql0Za7",
   "tracks": [
     {
       "added_at": "2026-12-17 23:01:33",
@@ -131,66 +131,6 @@
     {
       "added_at": "2026-12-17 23:01:33",
       "album": {
-        "name": "De Tent Moet Op Z'n Kop (NL Versie)",
-        "url": "https://open.spotify.com/album/4NBqEWNdp6HwnNymhFSYZJ"
-      },
-      "artists": [
-        {
-          "name": "Likke P\u00eahp",
-          "url": "https://open.spotify.com/artist/4aO9wZpEijSfCiaXZjR2ma"
-        }
-      ],
-      "duration_ms": 157613,
-      "name": "De Tent Moet Op Z'n Kop - NL Versie",
-      "url": "https://open.spotify.com/track/0mrH6rhI90NeoXXhI2xT6p"
-    },
-    {
-      "added_at": "2026-12-17 23:01:33",
-      "album": {
-        "name": "Vrienden Voor Altijd",
-        "url": "https://open.spotify.com/album/6HUkKUsSc7gvuyQ4yLjbhI"
-      },
-      "artists": [
-        {
-          "name": "Justen de Wildt",
-          "url": "https://open.spotify.com/artist/3z2daXDBOR0uFDF3TB788X"
-        },
-        {
-          "name": "Sven Versteeg",
-          "url": "https://open.spotify.com/artist/0NJI3CV8t7MIgRhC3Ov2vV"
-        },
-        {
-          "name": "Samantha Steenwijk",
-          "url": "https://open.spotify.com/artist/74KdLwJ1opjUx5tahaMZo8"
-        }
-      ],
-      "duration_ms": 167898,
-      "name": "Vrienden Voor Altijd",
-      "url": "https://open.spotify.com/track/3WmyRqkjV14uKcueq03IEV"
-    },
-    {
-      "added_at": "2026-12-17 23:01:33",
-      "album": {
-        "name": "Beste Zangers 2026 (Yves Berendse)",
-        "url": "https://open.spotify.com/album/6CJ85JVYkQcQJQXP8EDlR4"
-      },
-      "artists": [
-        {
-          "name": "Yves Berendse",
-          "url": "https://open.spotify.com/artist/7wGBPJk6sHwRCozFfhU09F"
-        },
-        {
-          "name": "Beste Zangers",
-          "url": "https://open.spotify.com/artist/5tOJq6eS9TQEya6rxFvfEa"
-        }
-      ],
-      "duration_ms": 213674,
-      "name": "Verlangen",
-      "url": "https://open.spotify.com/track/6MW23WuGP4AYIrKn2vA7oV"
-    },
-    {
-      "added_at": "2026-12-17 23:01:33",
-      "album": {
         "name": "Mo\u00ebt Dat Nou",
         "url": "https://open.spotify.com/album/7F5D4dM8ANyl1zY5V7knze"
       },
@@ -211,18 +151,18 @@
     {
       "added_at": "2026-12-17 23:01:33",
       "album": {
-        "name": "Loco",
-        "url": "https://open.spotify.com/album/6S3VVsDn0RCwIlSDRIT4uc"
+        "name": "De Tent Moet Op Z'n Kop (NL Versie)",
+        "url": "https://open.spotify.com/album/4NBqEWNdp6HwnNymhFSYZJ"
       },
       "artists": [
         {
-          "name": "Jeffrey Heesen",
-          "url": "https://open.spotify.com/artist/1kIanYuEXT2fojrZmrLLNp"
+          "name": "Likke P\u00eahp",
+          "url": "https://open.spotify.com/artist/4aO9wZpEijSfCiaXZjR2ma"
         }
       ],
-      "duration_ms": 153635,
-      "name": "Loco",
-      "url": "https://open.spotify.com/track/6VDELF4AaHeGlZujv8LaF8"
+      "duration_ms": 157613,
+      "name": "De Tent Moet Op Z'n Kop - NL Versie",
+      "url": "https://open.spotify.com/track/0mrH6rhI90NeoXXhI2xT6p"
     },
     {
       "added_at": "2026-12-17 23:01:33",
@@ -243,6 +183,22 @@
       "duration_ms": 209090,
       "name": "Blikkendag",
       "url": "https://open.spotify.com/track/3HcIbVeDYLg8u2DiqM4zuT"
+    },
+    {
+      "added_at": "2026-12-17 23:01:33",
+      "album": {
+        "name": "Loco",
+        "url": "https://open.spotify.com/album/6S3VVsDn0RCwIlSDRIT4uc"
+      },
+      "artists": [
+        {
+          "name": "Jeffrey Heesen",
+          "url": "https://open.spotify.com/artist/1kIanYuEXT2fojrZmrLLNp"
+        }
+      ],
+      "duration_ms": 153635,
+      "name": "Loco",
+      "url": "https://open.spotify.com/track/6VDELF4AaHeGlZujv8LaF8"
     },
     {
       "added_at": "2026-12-17 23:01:33",
@@ -359,6 +315,30 @@
       "duration_ms": 184800,
       "name": "Vuurwerk",
       "url": "https://open.spotify.com/track/5gFNiSyU6MJBcWU31ATJgh"
+    },
+    {
+      "added_at": "2026-12-17 23:01:33",
+      "album": {
+        "name": "Vrienden Voor Altijd",
+        "url": "https://open.spotify.com/album/6HUkKUsSc7gvuyQ4yLjbhI"
+      },
+      "artists": [
+        {
+          "name": "Justen de Wildt",
+          "url": "https://open.spotify.com/artist/3z2daXDBOR0uFDF3TB788X"
+        },
+        {
+          "name": "Sven Versteeg",
+          "url": "https://open.spotify.com/artist/0NJI3CV8t7MIgRhC3Ov2vV"
+        },
+        {
+          "name": "Samantha Steenwijk",
+          "url": "https://open.spotify.com/artist/74KdLwJ1opjUx5tahaMZo8"
+        }
+      ],
+      "duration_ms": 167898,
+      "name": "Vrienden Voor Altijd",
+      "url": "https://open.spotify.com/track/3WmyRqkjV14uKcueq03IEV"
     },
     {
       "added_at": "2026-12-17 23:01:33",
@@ -507,6 +487,26 @@
     {
       "added_at": "2026-12-17 23:01:33",
       "album": {
+        "name": "Beste Zangers 2026 (Yves Berendse)",
+        "url": "https://open.spotify.com/album/6CJ85JVYkQcQJQXP8EDlR4"
+      },
+      "artists": [
+        {
+          "name": "Yves Berendse",
+          "url": "https://open.spotify.com/artist/7wGBPJk6sHwRCozFfhU09F"
+        },
+        {
+          "name": "Beste Zangers",
+          "url": "https://open.spotify.com/artist/5tOJq6eS9TQEya6rxFvfEa"
+        }
+      ],
+      "duration_ms": 213674,
+      "name": "Verlangen",
+      "url": "https://open.spotify.com/track/6MW23WuGP4AYIrKn2vA7oV"
+    },
+    {
+      "added_at": "2026-12-17 23:01:33",
+      "album": {
         "name": "Tranquilo",
         "url": "https://open.spotify.com/album/30N0u0pWGa9VuPuWvMUjhA"
       },
@@ -543,22 +543,6 @@
       "duration_ms": 160516,
       "name": "Heb Je Even Voor Mij",
       "url": "https://open.spotify.com/track/7zj426hQlW3SG8wEuWZnHT"
-    },
-    {
-      "added_at": "2026-12-17 23:01:33",
-      "album": {
-        "name": "Onderweg",
-        "url": "https://open.spotify.com/album/2u5c3GvKrTaEoWAr9XmKSH"
-      },
-      "artists": [
-        {
-          "name": "Robert van Hemert",
-          "url": "https://open.spotify.com/artist/79TBgzOALTo3GOcKl1Rn8k"
-        }
-      ],
-      "duration_ms": 153947,
-      "name": "Onderweg",
-      "url": "https://open.spotify.com/track/1M2eFR96x0IwVDD2G6Gdns"
     },
     {
       "added_at": "2026-12-17 23:01:33",
@@ -951,6 +935,22 @@
       "duration_ms": 182618,
       "name": "Met Of Zonder Jou",
       "url": "https://open.spotify.com/track/6EkLMgBYvDlRnj2UOtG622"
+    },
+    {
+      "added_at": "2026-12-17 23:01:33",
+      "album": {
+        "name": "Onderweg",
+        "url": "https://open.spotify.com/album/2u5c3GvKrTaEoWAr9XmKSH"
+      },
+      "artists": [
+        {
+          "name": "Robert van Hemert",
+          "url": "https://open.spotify.com/artist/79TBgzOALTo3GOcKl1Rn8k"
+        }
+      ],
+      "duration_ms": 153947,
+      "name": "Onderweg",
+      "url": "https://open.spotify.com/track/1M2eFR96x0IwVDD2G6Gdns"
     },
     {
       "added_at": "2026-12-17 23:01:33",
@@ -2027,26 +2027,6 @@
     {
       "added_at": "2026-12-17 23:01:33",
       "album": {
-        "name": "Zij Is Van Mij",
-        "url": "https://open.spotify.com/album/42ySQUp33CT7jH0XTOVYPh"
-      },
-      "artists": [
-        {
-          "name": "Andr\u00e9 Hazes Jr.",
-          "url": "https://open.spotify.com/artist/5l2Xy4aUoJDRSpsYHyOumD"
-        },
-        {
-          "name": "Mart Hoogkamer",
-          "url": "https://open.spotify.com/artist/6jhluGyF1XVIlfPol7oXqa"
-        }
-      ],
-      "duration_ms": 145866,
-      "name": "Zij Is Van Mij",
-      "url": "https://open.spotify.com/track/5ElK7HPvWfRYOzz6F6ICId"
-    },
-    {
-      "added_at": "2026-12-17 23:01:33",
-      "album": {
         "name": "Samen (Incl. Bonus Tracks)",
         "url": "https://open.spotify.com/album/74AJDdmoZZgEhMdMGjXuk7"
       },
@@ -2207,6 +2187,26 @@
       "duration_ms": 201363,
       "name": "Van Goes Tot Purmerend",
       "url": "https://open.spotify.com/track/6dgkHkbtXg4mGwRPJiE1LV"
+    },
+    {
+      "added_at": "2026-12-17 23:01:33",
+      "album": {
+        "name": "Zij Is Van Mij",
+        "url": "https://open.spotify.com/album/42ySQUp33CT7jH0XTOVYPh"
+      },
+      "artists": [
+        {
+          "name": "Andr\u00e9 Hazes Jr.",
+          "url": "https://open.spotify.com/artist/5l2Xy4aUoJDRSpsYHyOumD"
+        },
+        {
+          "name": "Mart Hoogkamer",
+          "url": "https://open.spotify.com/artist/6jhluGyF1XVIlfPol7oXqa"
+        }
+      ],
+      "duration_ms": 145866,
+      "name": "Zij Is Van Mij",
+      "url": "https://open.spotify.com/track/5ElK7HPvWfRYOzz6F6ICId"
     }
   ],
   "unique_name": "Kroegenhits 2026",

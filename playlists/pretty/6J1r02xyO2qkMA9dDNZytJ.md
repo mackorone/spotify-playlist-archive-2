@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6J1r02xyO2qkMA9dDNZytJ.md) - [plain]
 
 > All the biggest House &amp; Tech House anthems of right now! Follow us on <a href="https://www.instagram.com/toolroomrecords/">Instagram</a>
 
-[Toolroom Records](https://open.spotify.com/user/1135439236) - 63,523 likes - 100 songs - 5 hr 16 min
+[Toolroom Records](https://open.spotify.com/user/1135439236) - 63,520 likes - 100 songs - 5 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ pretty - [cumulative](/playlists/cumulative/6J1r02xyO2qkMA9dDNZytJ.md) - [plain]
 | 20 | [Rule Number 1](https://open.spotify.com/track/4i6bM25r13Dd24kBaijT3y) | [Wade](https://open.spotify.com/artist/09iEIVQVBtTVjiuEdqqkIR), [Patrick Topping](https://open.spotify.com/artist/7yRimuQSC5Ks3T2Ts0iyZa) | [Rule Number 1](https://open.spotify.com/album/26D8BP64QXkvXel5mZGeN6) | 3:27 |
 | 21 | [All Night Long](https://open.spotify.com/track/7fM7uIPm6CDXDldV4waPwi) | [Glovibes](https://open.spotify.com/artist/4AQjaKIF0u9BtJo999LBbF), [Alex Ramos](https://open.spotify.com/artist/7pk5uHATc3jS48Nue9yO38), [James Hurr](https://open.spotify.com/artist/2g9i2kA0jUr6sfAT28l2vL) | [All Night Long](https://open.spotify.com/album/4sr6MG1QNLOSGKniEG5Vi0) | 2:29 |
 | 22 | [Come Get My Lovin](https://open.spotify.com/track/3UV2n3Qy3V0n6Y5yGPv5Vi) | [James Hurr](https://open.spotify.com/artist/2g9i2kA0jUr6sfAT28l2vL), [DJ Rae](https://open.spotify.com/artist/746LyYgFU6Gni4CMVPlFNa) | [Come Get My Lovin](https://open.spotify.com/album/5t6p68bT3SJuVX0wi04mNT) | 3:22 |
-| 23 | [Dirty Grooving](https://open.spotify.com/track/22KyXsj6HPzy9VfY93OSr8) | [Julio Navas](https://open.spotify.com/artist/1xTuChuImQkqK7A0aGaZqr), [KPD](https://open.spotify.com/artist/0hfAYH44GGDMvBJ4uGp4u0) | [Dirty Grooving](https://open.spotify.com/album/22Cp4PwH8GYewCMpHtinVk) | 4:35 |
+| 23 | [Dirty Grooving](https://open.spotify.com/track/22KyXsj6HPzy9VfY93OSr8) | [Julio Navas](https://open.spotify.com/artist/1xTuChuImQkqK7A0aGaZqr), [KPD](https://open.spotify.com/artist/0hfAYH44GGDMvBJ4uGp4u0) | [Dirty Grooving](https://open.spotify.com/album/22Cp4PwH8GYewCMpHtinVk) | 2:33 |
 | 24 | [Firecracker](https://open.spotify.com/track/29PW5e6DTW1urv1i9PQItw) | [Mellizos](https://open.spotify.com/artist/58aKkaiVZkoeZNeHTz36Gi) | [Firecracker](https://open.spotify.com/album/5qUVzw6i39iP4n7dyoBd8E) | 2:47 |
 | 25 | [Maya Maya](https://open.spotify.com/track/4ahy1fH6Wlcn3PIm2nMQNd) | [Tony Cortez](https://open.spotify.com/artist/0vJ1pIGHRduH7om9qJG73s) | [Maya Maya](https://open.spotify.com/album/08QaYLvssFrTSsMR0lGHId) | 3:14 |
 | 26 | [Signs \- Us Two Remix](https://open.spotify.com/track/1GCALTvlkERy2j5ljGKJ8s) | [Paul Woolford](https://open.spotify.com/artist/4CA8PTrbq1l5IgyvBA2JSV), [Secondcity](https://open.spotify.com/artist/2ew9JvyyuOGkhahuwdovDq), [RAHH](https://open.spotify.com/artist/1WR2sls6n0N1usqywvysnX), [Us Two](https://open.spotify.com/artist/4zTMBc60g05ykRN18LqIlN) | [Signs \(Us Two Remix\)](https://open.spotify.com/album/5VnoC9O0vcYimGXTzVPCWk) | 3:24 |

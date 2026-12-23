@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO24f0z5.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 93,497 likes - 50 songs - 3 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 93,498 likes - 50 songs - 3 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -26,11 +26,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO24f0z5.md) - [plain]
 | 16 | [Conquista](https://open.spotify.com/track/4uaoi4nSH1UyeYh8EdUmZS) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [Poder](https://open.spotify.com/album/0z1Ax60tr5FPRqhgoF025g) | 4:25 |
 | 17 | [Todo cuadra](https://open.spotify.com/track/5COh0vK5ecMdGYRoAvLglB) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [En alabanza y gracia](https://open.spotify.com/album/59icG6Ga7mI8aPorxoBEC5) | 3:32 |
 | 18 | [Irie](https://open.spotify.com/track/2lXWq2wdLB00gdjfERLj3z) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [Sanazion](https://open.spotify.com/album/33Q7YnZvnbbIA8f0frAwgn) | 3:15 |
-| 19 | [Seguire avanzando](https://open.spotify.com/track/6oeumymc7om48gCFEJE87S) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [Mas allá de la Zona](https://open.spotify.com/album/4IHM9TLc2zWpidWNG7zo4M) | 4:49 |
+| 19 | [Vivo feliz](https://open.spotify.com/track/5qDiPedceWwnWftLIAoCHN) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [Mas allá de la Zona](https://open.spotify.com/album/4IHM9TLc2zWpidWNG7zo4M) | 3:33 |
 | 20 | [Algo mejor](https://open.spotify.com/track/7yTjunOqR8Q0WUmevpTQBv) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [La Búsqueda](https://open.spotify.com/album/0DEcwrfWlmKUbUcjjCaObx) | 3:58 |
 | 21 | [Guerrero de Jah](https://open.spotify.com/track/4UpYWMyuwEf2V3nswTHdxJ) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [En alabanza y gracia](https://open.spotify.com/album/59icG6Ga7mI8aPorxoBEC5) | 4:07 |
 | 22 | [Somos R](https://open.spotify.com/track/3v9dv7i6G3qpAkR6dHUZg6) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [Sanazion](https://open.spotify.com/album/33Q7YnZvnbbIA8f0frAwgn) | 3:09 |
-| 23 | [Vivo feliz](https://open.spotify.com/track/5qDiPedceWwnWftLIAoCHN) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [Mas allá de la Zona](https://open.spotify.com/album/4IHM9TLc2zWpidWNG7zo4M) | 3:33 |
+| 23 | [Seguire avanzando](https://open.spotify.com/track/6oeumymc7om48gCFEJE87S) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [Mas allá de la Zona](https://open.spotify.com/album/4IHM9TLc2zWpidWNG7zo4M) | 4:49 |
 | 24 | [Sé](https://open.spotify.com/track/6mWYyoewes1J4fqX0TlZW4) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [Poder](https://open.spotify.com/album/0z1Ax60tr5FPRqhgoF025g) | 4:20 |
 | 25 | [Bendita](https://open.spotify.com/track/4N6NPzM6XO9iXaHf3X4CaY) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [En alabanza y gracia](https://open.spotify.com/album/59icG6Ga7mI8aPorxoBEC5) | 3:11 |
 | 26 | [Algún día aprenderé](https://open.spotify.com/track/0RLLyw31g5rGi7xnsLpgLZ) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [La Búsqueda](https://open.spotify.com/album/0DEcwrfWlmKUbUcjjCaObx) | 3:12 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO24f0z5.md) - [plain]
 | 49 | [Luces de la ciudad](https://open.spotify.com/track/2csEH050WHJQM6qXSxBlff) | [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2) | [Con Rastafari todo concuerda](https://open.spotify.com/album/24XqS2nRF5U2WUZ71GRLif) | 3:18 |
 | 50 | [One Drop](https://open.spotify.com/track/6ygWwUSHRVDbja6zpfMFNG) | [KLUB](https://open.spotify.com/artist/11NwV46MotnomZqyYxE2uY), [Zona Ganjah](https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2), [Hugo Lobo](https://open.spotify.com/artist/50UQHipbWWMFQiT6DZYvHN) | [One Drop](https://open.spotify.com/album/4guVvB3rBVdTjwb58DZfeh) | 3:58 |
 
-Snapshot ID: `aycagAAAAABRmX1LPFqq9yGjfTIoFQXd`
+Snapshot ID: `ayhsAAAAAABn2vx7RqQn3j0GZgh+jcKP`

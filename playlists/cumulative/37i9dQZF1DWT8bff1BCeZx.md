@@ -4,7 +4,7 @@
 
 > African Praise music taking you all the way up!
 
-1,205 songs - 3 day 8 hr 43 min
+1,206 songs - 3 day 8 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -215,7 +215,7 @@
 | [CSOG \(Certified Son Of God\)](https://open.spotify.com/track/2pFzTy71AG4kL2jizsLgjv) | [Dj Horphuray](https://open.spotify.com/artist/0VQxKhG5uvT0gIDqAuyl4L), [Saelem](https://open.spotify.com/artist/78bIYHmB39w825leFgF6Wb) | [CSOG \(Certified Son Of God\)](https://open.spotify.com/album/5DHiGpJ3EWO9JNCWiim9ts) | 2:34 | 2025-01-31 | 2025-02-28 |
 | [CSOG \- AFRO HOUSE](https://open.spotify.com/track/5v0lSvi13T2pTS0o97GiGQ) | [Dj Horphuray](https://open.spotify.com/artist/0VQxKhG5uvT0gIDqAuyl4L) | [CSOG \(AFRO HOUSE\)](https://open.spotify.com/album/7vkJAxSPZ8hApgiPX1QuWH) | 2:25 | 2025-08-01 | 2025-09-12 |
 | [CSOG \- Remix](https://open.spotify.com/track/6dJPR3YpMSplOS0EnEKuEq) | [Dj Horphuray](https://open.spotify.com/artist/0VQxKhG5uvT0gIDqAuyl4L), [Zinny D'more](https://open.spotify.com/artist/6Ryr0ua2vnXgl6UHnwSfyX), [Saelem](https://open.spotify.com/artist/78bIYHmB39w825leFgF6Wb) | [CSOG \(Remix\)](https://open.spotify.com/album/7yXOieKaqnHHqbzbY7Mvxe) | 2:36 | 2025-07-18 | 2025-08-22 |
-| [Daalu](https://open.spotify.com/track/2NhSUbUGQVpju7qqd3AgyL) | [Kole Light](https://open.spotify.com/artist/7eskjtqf8pezcuh4oCfhui) | [Daalu](https://open.spotify.com/album/0Upe7zeNvsi2k3YhZR8GKG) | 2:08 | 2026-11-13 |  |
+| [Daalu](https://open.spotify.com/track/2NhSUbUGQVpju7qqd3AgyL) | [Kole Light](https://open.spotify.com/artist/7eskjtqf8pezcuh4oCfhui) | [Daalu](https://open.spotify.com/album/0Upe7zeNvsi2k3YhZR8GKG) | 2:08 | 2026-11-13 | 2026-12-23 |
 | [Daddy](https://open.spotify.com/track/1aL6Hva1YkMxBcaH3QOcpV) | [Stanley Ifenna](https://open.spotify.com/artist/65aQElIwxRydi0DXqclTJA), [Brave Dyakkoh](https://open.spotify.com/artist/0mPUxo9RlPxbssjTPg46KI) | [Daddy](https://open.spotify.com/album/0En8BSDOyVVVhQXWjuKvJn) | 2:59 | 2025-12-26 | 2026-02-06 |
 | [Daddy Daddy](https://open.spotify.com/track/4DPK7ei1j8yglj2trKZKRt) | [Amichael Genre](https://open.spotify.com/artist/7H7H3UJWKu4ZG4skm9R8MW), [Sound Of Salem](https://open.spotify.com/artist/4wXOaCc4CN80m9xcjkmL6I) | [Daddy Daddy](https://open.spotify.com/album/0kS3UiWkW6JLRdsrm3FoAm) | 3:00 | 2026-10-16 |  |
 | [Daddy Wey Dey Pamper \(Gbedu Version\)](https://open.spotify.com/track/2RWZmHPIBFt3JKONel59uK) | [Moses Bliss](https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH), [Prinx Emmanuel](https://open.spotify.com/artist/4HzpHfHz3EznjI4icnTvRz) | [Daddy Wey Dey Pamper \(Gbedu Version\)](https://open.spotify.com/album/7qX3BuzNizGmk2hkwRxuq1) | 3:28 | 2023-07-14 | 2025-02-28 |
@@ -738,6 +738,7 @@
 | [No Dey Form / Focus On God / Oh My God](https://open.spotify.com/track/0dTaN8XQEn8jwnmJ2s68BI) | [Lily Perez](https://open.spotify.com/artist/4q1WSwssICii8AJOeFd5KD) | [No Dey Form / Focus On God / Oh My God](https://open.spotify.com/album/7D5uRaOYLkaZWEZCilvYqn) | 7:42 | 2024-11-15 | 2025-04-04 |
 | [No Greater Love](https://open.spotify.com/track/37raeQxIZHQOG4rQOJPbB8) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Joe L Barnes](https://open.spotify.com/artist/5nO7Yt0Jon48sqKR6VME4T) | [Young & Chosen](https://open.spotify.com/album/6brEcgs4ErYAGL7PxpxBF7) | 3:40 | 2024-08-23 | 2025-03-14 |
 | [No Holiday](https://open.spotify.com/track/6bxvTw0Yz1ZVfJYBViYRZl) | [K3ndrick](https://open.spotify.com/artist/0ULEmCfIKnFCdZfZsTmxG5) | [No Holiday](https://open.spotify.com/album/4W9RcH0poROY0B3fowCQHC) | 2:32 | 2025-02-07 | 2025-03-14 |
+| [No Limit](https://open.spotify.com/track/7mPQUotuockXEOjRel1j7R) | [Tomi Favored](https://open.spotify.com/artist/3ioczYyxauJe6sFCd300bZ), [Spirit of Prophecy](https://open.spotify.com/artist/47QqOqn5ySXFRyTezxJRBF) | [No Limit](https://open.spotify.com/album/3CxzvzflNL1bqFDI7PZs4h) | 3:41 | 2026-12-11 |  |
 | [No Man Dare](https://open.spotify.com/track/4sdffkRaBSsec5AARs5Vrd) | [KobbySalm](https://open.spotify.com/artist/0O4MEIc9HB5MiTfQX5eKNB) | [No Man Dare](https://open.spotify.com/album/7cgNPAL3Z467KaDRikPExt) | 3:01 | 2026-03-27 | 2026-05-15 |
 | [No Pressure](https://open.spotify.com/track/1BJgbTphIqyS2IDe5L8gPY) | [The membrane](https://open.spotify.com/artist/0XaFHkogeaW0EN4jeO0qI5) | [No Pressure](https://open.spotify.com/album/56zmZ77VgFYZ2iUMLpBnEA) | 2:45 | 2026-05-01 | 2026-10-27 |
 | [NO TURNING BACK](https://open.spotify.com/track/6PG6ax7e9yKzZ7whHsfWHJ) | [Gaise Baba](https://open.spotify.com/artist/5pFY8yo0PDefGs7laYnNwo) | [NO TURNING BACK](https://open.spotify.com/album/0EPrh1j8nCXxkBEcLSRyID) | 2:07 | 2024-08-16 | 2024-09-27 |

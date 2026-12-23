@@ -1,6 +1,6 @@
 {
   "description": "New music from Ty Dolla $ign, Carrie Okay, Jeezy, Uncle Waffles and more!",
-  "num_followers": 4661806,
+  "num_followers": 4661466,
   "original_name": "New Music Friday",
   "owner": {
     "name": "Spotify",
@@ -11,7 +11,7 @@
     {
       "added_at": "2026-12-18 05:01:35",
       "album": {
-        "name": "EZ(MNY)",
+        "name": "EZMNY",
         "url": "https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0"
       },
       "artists": [
@@ -24,16 +24,16 @@
           "url": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
         },
         {
-          "name": "Joyce Wrice",
-          "url": "https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum"
-        },
-        {
           "name": "Keith Turner",
           "url": "https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh"
+        },
+        {
+          "name": "Joyce Wrice",
+          "url": "https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum"
         }
       ],
       "duration_ms": 151384,
-      "name": "EZ(MNY)",
+      "name": "EZMNY",
       "url": "https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L"
     },
     {

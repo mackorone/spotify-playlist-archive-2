@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3MUQrfTBXMY.md) - [plain]
 
 > Headbangers of Bangladesh\. Cover : Shironamhin
 
-[Spotify](https://open.spotify.com/user/spotify) - 72,924 likes - 72 songs - 6 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 72,959 likes - 72 songs - 6 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

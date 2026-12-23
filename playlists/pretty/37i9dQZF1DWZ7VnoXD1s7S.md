@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ7VnoXD1s7S.md) - [plain]
 
 > Enter the backrooms\. Co\-curated by Kane Parsons.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,911,168 likes - 109 songs - 4 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,911,538 likes - 109 songs - 4 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ7VnoXD1s7S.md) - [plain]
 | 9 | [Icarus](https://open.spotify.com/track/6fxrqahb8DKiOzVJoGZPNk) | [Instupendo](https://open.spotify.com/artist/3ctnkEZGtVBTxS7IMin8nC) | [Icarus](https://open.spotify.com/album/45nzpbYkcytpiCLZTrm7Hi) | 3:12 |
 | 10 | [Heaven's Night](https://open.spotify.com/track/5WYvSzllUW7OvlGmqnL1gM) | [Akira Yamaoka](https://open.spotify.com/artist/6f7UIM59MQy6y0bJmQcRNe) | [SILENT HILL2 （Original Soundtrack）](https://open.spotify.com/album/5XjZ6xhbPbALPVGd5Zx0Cw) | 2:04 |
 | 11 | [Libet's delay](https://open.spotify.com/track/28aLJ4z7C2oNKl6jvxYxXR) | [The Caretaker](https://open.spotify.com/artist/2uQn9OFibYuvEMqMuH1zaP) | [An empty bliss beyond this World](https://open.spotify.com/album/0VDB8LxXpOS8qQeiab3LqG) | 3:26 |
-| 12 | [Self Esteem Fund](https://open.spotify.com/track/4kK5ztA8CBquu6qXEc3mns) | [Aperture Science Psychoacoustic Laboratories](https://open.spotify.com/artist/7d58WZ8qQHy2Sm5p52V2NP) | [Portal 2: Songs to Test By \(Original Game Soundtrack\) \[Collectors Edition\]](https://open.spotify.com/album/584Igcr5ixQUeE4rHIPN9c) | 3:30 |
+| 12 | [Self Esteem Fund](https://open.spotify.com/track/4kK5ztA8CBquu6qXEc3mns) | [Aperture Science Psychoacoustic Laboratories](https://open.spotify.com/artist/7d58WZ8qQHy2Sm5p52V2NP), [Valve](https://open.spotify.com/artist/16qqOddo0ydmympG5G2oPQ) | [Portal 2: Songs to Test By \(Original Game Soundtrack\) \[Collectors Edition\]](https://open.spotify.com/album/584Igcr5ixQUeE4rHIPN9c) | 3:30 |
 | 13 | [The Lobotomy](https://open.spotify.com/track/6U15XUlSWG6RGx4OhAHKHf) | [Maebi](https://open.spotify.com/artist/6tVxgFV9M1sqlTWUnQOhlu) | [The Lobotomy](https://open.spotify.com/album/3U9MYZmNOkSsfgz4OKxHOZ) | 1:07 |
 | 14 | [I'll Never Smile Again](https://open.spotify.com/track/2Pi0rY9FcbaecqO0AyhXbu) | [Tommy Dorsey](https://open.spotify.com/artist/4WoGga7UeRcmjD4ufif4nG), [Frank Sinatra](https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0), [The Pied Pipers](https://open.spotify.com/artist/5o8E07TcYqIefZpDejymAd) | [The Seventeen Number Ones](https://open.spotify.com/album/1HgqHVY48hdhuiacZky4nV) | 3:09 |
 | 15 | [Seraph I](https://open.spotify.com/track/7ooqvIdR5UcpyzYbtwksWH) | [How to Disappear Completely](https://open.spotify.com/artist/58PAYlZ9swIJ50dcMNSMaT) | [Seraphim](https://open.spotify.com/album/3vIZNnaV7973vNme1hPXbS) | 8:15 |

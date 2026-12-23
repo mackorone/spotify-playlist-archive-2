@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 
 > The best new tracks in metal, hard rock, and all things heavy\. Cover: Kim Dracula
 
-[Spotify](https://open.spotify.com/user/spotify) - 813,330 likes - 150 songs - 9 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 813,381 likes - 150 songs - 9 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 | 5 | [A World So Cold](https://open.spotify.com/track/6hT01vPTSs0QP1eJNo5ODu) | [Smash Into Pieces](https://open.spotify.com/artist/2vhrwzjf9H3icunkVFi9tq) | [A World So Cold](https://open.spotify.com/album/5FKNMvsrXL5G3YKpWbpdiY) | 3:31 |
 | 6 | [Rope Burn](https://open.spotify.com/track/2CzmEg0E4DIGDAoF0QbAPr) | [A Skylit Drive](https://open.spotify.com/artist/2HSp2S2KwxKE7sASl6bMR9) | [Rope Burn](https://open.spotify.com/album/28y6VkekmAGQMem0xCpCm3) | 3:08 |
 | 7 | [THE ILLUSION OF SAFETY](https://open.spotify.com/track/746soQ0H3gsdZGEdvPLnId) | [Static Path](https://open.spotify.com/artist/0gYTGmVbYCkrR9wSPrbWLn), [ONI INC.](https://open.spotify.com/artist/1dW38AxhFH7xZjV7o3p3l4), [WHOKILLEDXIX](https://open.spotify.com/artist/0RSogp4qeGu0ZM71JRTay3) | [THE ILLUSION OF SAFETY](https://open.spotify.com/album/3BFHHe0mO3WU8VhaHulRtx) | 2:53 |
-| 8 | [IL Tempo Gigante](https://open.spotify.com/track/7pzLQMUvoDVwrkfmML4gZO) | [Atena](https://open.spotify.com/artist/4W63tIuqeBb0IFT3dgtudf), [Bite Down](https://open.spotify.com/artist/4bolBYFxevUUgbkDcvNP80) | [IL Tempo Gigante](https://open.spotify.com/album/4ZViYw0UXoMk1KtgG62Ve1) | 2:24 |
+| 8 | [IL Tempo Gigante](https://open.spotify.com/track/7pzLQMUvoDVwrkfmML4gZO) | [Atena](https://open.spotify.com/artist/4W63tIuqeBb0IFT3dgtudf), [Bite Down](https://open.spotify.com/artist/0v6hSqiiT4b6n0sEVQY41l) | [IL Tempo Gigante](https://open.spotify.com/album/4ZViYw0UXoMk1KtgG62Ve1) | 2:24 |
 | 9 | [Break Me](https://open.spotify.com/track/6IfH40jFJHyNQzho72OQNn) | [VAELE](https://open.spotify.com/artist/1XLD4E99FKLOyk20YLtmqD), [Out Of Vision](https://open.spotify.com/artist/1SmSfOk3hocpRXSS4Azn58) | [Break Me](https://open.spotify.com/album/5w3cCsX3hzgUsBj9HsS4oC) | 3:06 |
 | 10 | [This Love You Breathe](https://open.spotify.com/track/7hg8cOIJ4Pd6nmJynAMoOk) | [Eyes Set To Kill](https://open.spotify.com/artist/7omnn7IRrrxdMwSwchVxNP) | [This Love You Breathe](https://open.spotify.com/album/7D2H0cDyz7kjYR22qhKVI3) | 6:29 |
 | 11 | [Vengeance Now](https://open.spotify.com/track/2SvwVKf5JKNLyXmpOwClH0) | [Primal Fear](https://open.spotify.com/artist/1yfiDL3YUEJlQCgb5Pun6g) | [Vengeance Now](https://open.spotify.com/album/3LHWgIgGxQbRDpIejiqqMZ) | 4:31 |

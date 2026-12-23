@@ -1,6 +1,6 @@
 {
   "description": "D\u00e9couvrez la programmation du BISE Festival 2026.",
-  "num_followers": 4184,
+  "num_followers": 4187,
   "original_name": "BISE Festival 2026",
   "owner": {
     "name": "Spotify",
@@ -555,22 +555,6 @@
     {
       "added_at": "2025-11-20 17:00:08",
       "album": {
-        "name": "Head Out",
-        "url": "https://open.spotify.com/album/5OtP813E52dTO5fiakbt87"
-      },
-      "artists": [
-        {
-          "name": "The Chainsaw Motel",
-          "url": "https://open.spotify.com/artist/4HsuHCwO2CpuP9V2YoNxvf"
-        }
-      ],
-      "duration_ms": 197264,
-      "name": "Head Out",
-      "url": "https://open.spotify.com/track/4R6Wr2BlePYCbdHuQL3527"
-    },
-    {
-      "added_at": "2025-11-20 17:00:08",
-      "album": {
         "name": "Luxury",
         "url": "https://open.spotify.com/album/5XTypqWsPdyGyE5DxYqkBv"
       },
@@ -583,6 +567,22 @@
       "duration_ms": 212618,
       "name": "Luxury",
       "url": "https://open.spotify.com/track/3MvNyNs6VkjzRE5Op135Vf"
+    },
+    {
+      "added_at": "2025-11-20 17:00:08",
+      "album": {
+        "name": "Head Out",
+        "url": "https://open.spotify.com/album/5OtP813E52dTO5fiakbt87"
+      },
+      "artists": [
+        {
+          "name": "The Chainsaw Motel",
+          "url": "https://open.spotify.com/artist/4HsuHCwO2CpuP9V2YoNxvf"
+        }
+      ],
+      "duration_ms": 197264,
+      "name": "Head Out",
+      "url": "https://open.spotify.com/track/4R6Wr2BlePYCbdHuQL3527"
     },
     {
       "added_at": "2025-11-20 17:00:08",
@@ -603,18 +603,18 @@
     {
       "added_at": "2025-11-20 17:00:08",
       "album": {
-        "name": "SAM",
-        "url": "https://open.spotify.com/album/3cEzNP6c8TRTjYNJ5Al3NZ"
+        "name": "Coma (Stripped Version)",
+        "url": "https://open.spotify.com/album/4c2vZPWSzlMCZtjYHOkS17"
       },
       "artists": [
         {
-          "name": "ARTICLE15",
-          "url": "https://open.spotify.com/artist/1alQDQ8WNBT4NQHFrjnvqx"
+          "name": "Benni",
+          "url": "https://open.spotify.com/artist/331VAK6qkIiNdWoE2BGFWq"
         }
       ],
-      "duration_ms": 290002,
-      "name": "SAM",
-      "url": "https://open.spotify.com/track/1F95Q6fI5kK6nhu35Cup9J"
+      "duration_ms": 198000,
+      "name": "Coma - Stripped Version",
+      "url": "https://open.spotify.com/track/2XnCicNih9wL1IQsq5nxOY"
     },
     {
       "added_at": "2025-11-20 17:00:08",
@@ -651,22 +651,6 @@
     {
       "added_at": "2025-11-20 17:00:08",
       "album": {
-        "name": "Coma (Stripped Version)",
-        "url": "https://open.spotify.com/album/4c2vZPWSzlMCZtjYHOkS17"
-      },
-      "artists": [
-        {
-          "name": "Benni",
-          "url": "https://open.spotify.com/artist/331VAK6qkIiNdWoE2BGFWq"
-        }
-      ],
-      "duration_ms": 198000,
-      "name": "Coma - Stripped Version",
-      "url": "https://open.spotify.com/track/2XnCicNih9wL1IQsq5nxOY"
-    },
-    {
-      "added_at": "2025-11-20 17:00:08",
-      "album": {
         "name": "INSURGENCIA",
         "url": "https://open.spotify.com/album/5i3UaYjZefcMK7mLyMOtXX"
       },
@@ -679,6 +663,22 @@
       "duration_ms": 132600,
       "name": "INSURGENCIA",
       "url": "https://open.spotify.com/track/2LEQxGKWXcr9reo0RMCppt"
+    },
+    {
+      "added_at": "2025-11-20 17:00:08",
+      "album": {
+        "name": "SAM",
+        "url": "https://open.spotify.com/album/3cEzNP6c8TRTjYNJ5Al3NZ"
+      },
+      "artists": [
+        {
+          "name": "ARTICLE15",
+          "url": "https://open.spotify.com/artist/1alQDQ8WNBT4NQHFrjnvqx"
+        }
+      ],
+      "duration_ms": 290002,
+      "name": "SAM",
+      "url": "https://open.spotify.com/track/1F95Q6fI5kK6nhu35Cup9J"
     },
     {
       "added_at": "2025-11-20 17:00:08",
@@ -699,8 +699,8 @@
     {
       "added_at": "2025-11-20 17:00:08",
       "album": {
-        "name": "COMA",
-        "url": "https://open.spotify.com/album/1qeLpimb9Q18h3h52kmAAy"
+        "name": "Tout change",
+        "url": "https://open.spotify.com/album/4RUoWFOmQ4QYlWbrkItg2I"
       },
       "artists": [
         {
@@ -708,9 +708,9 @@
           "url": "https://open.spotify.com/artist/6PDqYjhisgu14QnBRwZABx"
         }
       ],
-      "duration_ms": 181931,
-      "name": "COMA",
-      "url": "https://open.spotify.com/track/1OfsokshZ1UsTJJTqL1Gdc"
+      "duration_ms": 158122,
+      "name": "Changer",
+      "url": "https://open.spotify.com/track/3on1O6i9u6hlkWCDs0r4fZ"
     },
     {
       "added_at": "2025-11-20 17:00:08",
@@ -727,22 +727,6 @@
       "duration_ms": 209396,
       "name": "Down the Row",
       "url": "https://open.spotify.com/track/52VLrLioxys36RyG0Z6Dga"
-    },
-    {
-      "added_at": "2025-11-20 17:00:08",
-      "album": {
-        "name": "Roots (Extended)",
-        "url": "https://open.spotify.com/album/5gapoLe8lA9FaW9Gc1fvTY"
-      },
-      "artists": [
-        {
-          "name": "Woody",
-          "url": "https://open.spotify.com/artist/3oIExcjKPYb3gFv45jQmgK"
-        }
-      ],
-      "duration_ms": 176899,
-      "name": "Coming Home",
-      "url": "https://open.spotify.com/track/1e4C8204vxAYmszdhAG0KR"
     },
     {
       "added_at": "2025-11-20 17:00:08",
@@ -779,8 +763,24 @@
     {
       "added_at": "2025-11-20 17:00:08",
       "album": {
-        "name": "Tout change",
-        "url": "https://open.spotify.com/album/4RUoWFOmQ4QYlWbrkItg2I"
+        "name": "Roots (Extended)",
+        "url": "https://open.spotify.com/album/5gapoLe8lA9FaW9Gc1fvTY"
+      },
+      "artists": [
+        {
+          "name": "Woody",
+          "url": "https://open.spotify.com/artist/3oIExcjKPYb3gFv45jQmgK"
+        }
+      ],
+      "duration_ms": 176899,
+      "name": "Coming Home",
+      "url": "https://open.spotify.com/track/1e4C8204vxAYmszdhAG0KR"
+    },
+    {
+      "added_at": "2025-11-20 17:00:08",
+      "album": {
+        "name": "COMA",
+        "url": "https://open.spotify.com/album/1qeLpimb9Q18h3h52kmAAy"
       },
       "artists": [
         {
@@ -788,9 +788,9 @@
           "url": "https://open.spotify.com/artist/6PDqYjhisgu14QnBRwZABx"
         }
       ],
-      "duration_ms": 158122,
-      "name": "Changer",
-      "url": "https://open.spotify.com/track/3on1O6i9u6hlkWCDs0r4fZ"
+      "duration_ms": 181931,
+      "name": "COMA",
+      "url": "https://open.spotify.com/track/1OfsokshZ1UsTJJTqL1Gdc"
     },
     {
       "added_at": "2025-11-21 12:27:42",

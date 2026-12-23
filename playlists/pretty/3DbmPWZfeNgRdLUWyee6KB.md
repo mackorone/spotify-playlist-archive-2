@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,346 likes - 173 songs - 10 hr 22 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,348 likes - 181 songs - 10 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -181,5 +181,13 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 171 | [Liebst du mich](https://open.spotify.com/track/6MB6EHqvHDPhqKBgmpPDaX) | [K3Ø](https://open.spotify.com/artist/45bezWABMpll8ZGL5ScmAU) | [Liebst du mich](https://open.spotify.com/album/21l3jfmJ9oyRUXiN0Hzmhw) | 3:48 |
 | 172 | [KIMBIA FREE](https://open.spotify.com/track/4Oq3UwrfcyOYqCj8TFv1H6) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb), [001 BEST](https://open.spotify.com/artist/6TRNSImrwuzqY01nZHXiSn) | [KIMBIA FREE](https://open.spotify.com/album/79eGJ5OTfKDAFuRllmR3Bg) | 3:13 |
 | 173 | [OTRA VIDA](https://open.spotify.com/track/1rC1WQGKA8GAbHAuIs3Ewj) | [Paz Aguado](https://open.spotify.com/artist/2gcStVZEhytMWknRl11cPJ) | [Exquisito azul](https://open.spotify.com/album/1fwCq4o9JlsEiaOvJDA5Y0) | 4:49 |
+| 174 | [Be Yours](https://open.spotify.com/track/0ZfdAcF5Zfz4gcbIcCTGZn) | [ilzworld](https://open.spotify.com/artist/2I9yuzxB5QtGRHA5TJl0wh) | [Be Yours](https://open.spotify.com/album/12cDfkQvFUDgcQvPuMY15f) | 2:36 |
+| 175 | [Wet Dance](https://open.spotify.com/track/2JxSUrqhu9J3XW6EfO8txI) | [Bliss On The Stars](https://open.spotify.com/artist/6mVn8YjdSG1C5PxcksAeiU) | [Wet Dance](https://open.spotify.com/album/5fFjhapRleKPAL0EuPTwQN) | 3:12 |
+| 176 | [Rain comes down](https://open.spotify.com/track/735XS54ph7tnaTyUUSAlV1) | [Antichrist Underdogs](https://open.spotify.com/artist/3QGkVFnUpNAeF6UDHPvdWD) | [Rain comes down](https://open.spotify.com/album/40bnYk5g8vk2OqoJlvpcOI) | 3:07 |
+| 177 | [Motivação](https://open.spotify.com/track/68hQnaE2bb5Bfg4pmyhh9Y) | [Jouzebob](https://open.spotify.com/artist/7hVzOqcAslxXm7xWZa71fI) | [Motivação](https://open.spotify.com/album/29jlezknMb2VvivQ3IRYwh) | 3:33 |
+| 178 | [Dancing Through Time](https://open.spotify.com/track/4L4NRe67XKtEi4neYRzmnw) | [Crazy Trottles](https://open.spotify.com/artist/6N3TSJcbEEqiHeiv6qqFxz) | [Dancing Through Time](https://open.spotify.com/album/6Ftz8Adait2wGcf6V3uwmY) | 3:38 |
+| 179 | [Velvet Sky](https://open.spotify.com/track/0xIgta9Q5wBNZAr4adiyo6) | [Becker](https://open.spotify.com/artist/1JBAK5V2WNlY6lFqztPcbh) | [Velvet Sky](https://open.spotify.com/album/68IJnapBanCWmdMcGIVESn) | 3:33 |
+| 180 | [Somewhere in between](https://open.spotify.com/track/37qwNfrnx7Pv7JVxm2ocU0) | [DOXAN](https://open.spotify.com/artist/5X246ObvluQlKKfjS2nZVJ) | [Somewhere in between](https://open.spotify.com/album/7BHYhspXi5P4idm7tjy0ED) | 4:39 |
+| 181 | [Down Down Down](https://open.spotify.com/track/1bbiFnzswKPKqUH6tEJOFM) | [VKB Band](https://open.spotify.com/artist/4z5Gn36zfWAKYW3jut0Pop) | [Crooked Little Heart](https://open.spotify.com/album/0tUsvgpx9K1QlfUvEJOrbh) | 3:24 |
 
-Snapshot ID: `AAAajSRvIMRgZC755iWR56hoGy41tGmr`
+Snapshot ID: `AAAalXVVS4UvT2br8cGCZduMaVvP0vAo`

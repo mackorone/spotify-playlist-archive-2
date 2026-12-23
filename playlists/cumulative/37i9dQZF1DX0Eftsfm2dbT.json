@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-23",
-  "description": "\u30d2\u30c3\u30d7\u30db\u30c3\u30d7\u306e\u6700\u65b0\u30c8\u30ec\u30f3\u30c9\u3092\u3053\u3053\u3067\u30c1\u30a7\u30c3\u30af\uff01 Cover: Awich, Kohjiya, T-Pablow / \u6c34\u66dc\u66f4\u65b0\u3002\u30de\u30a4\u30e9\u30a4\u30d6\u30e9\u30ea\u306b\u4fdd\u5b58\u3057\u3066\u6bce\u9031\u30c1\u30a7\u30c3\u30af\u3057\u3088\u3046",
+  "description": "\u30d2\u30c3\u30d7\u30db\u30c3\u30d7\u306e\u6700\u65b0\u30c8\u30ec\u30f3\u30c9\u3092\u3053\u3053\u3067\u30c1\u30a7\u30c3\u30af\uff01 Cover: Pxrge Trxxxper, Masato Hayashi / \u6c34\u66dc\u66f4\u65b0\u3002\u30de\u30a4\u30e9\u30a4\u30d6\u30e9\u30ea\u306b\u4fdd\u5b58\u3057\u3066\u6bce\u9031\u30c1\u30a7\u30c3\u30af\u3057\u3088\u3046",
   "name": "+81 Connect: J-HipHop \u6700\u65b0\u6ce8\u76ee\u66f2",
   "tracks": [
     {
@@ -3691,6 +3691,24 @@
     },
     {
       "album": {
+        "name": "All I Need",
+        "url": "https://open.spotify.com/album/5l0Jqs3dfS87zTLSU6WBjF"
+      },
+      "artists": [
+        {
+          "name": "Litty",
+          "url": "https://open.spotify.com/artist/7bpKgZBJlORKsMKNMoGwc0"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130139,
+      "name": "All I Need",
+      "url": "https://open.spotify.com/track/4ct2etFyywolz7YDIPddGi"
+    },
+    {
+      "album": {
         "name": "03-",
         "url": "https://open.spotify.com/album/6UDMcdHADQNlasMhRyDejF"
       },
@@ -4474,6 +4492,28 @@
       "duration_ms": 130075,
       "name": "ARIENAI",
       "url": "https://open.spotify.com/track/3YVgwoX08j2QdBiazulBl8"
+    },
+    {
+      "album": {
+        "name": "Arigatosan (Remixes)",
+        "url": "https://open.spotify.com/album/4dBWnR7v7HPsLSXO0rPBjo"
+      },
+      "artists": [
+        {
+          "name": "FANI",
+          "url": "https://open.spotify.com/artist/7KsWPNNxVKsPuzFiFqipjL"
+        },
+        {
+          "name": "Miyauchi",
+          "url": "https://open.spotify.com/artist/3aj6QgNq3sqlvW2PvB3bCB"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 114718,
+      "name": "Arigatosan (feat. Miyauchi) - Miyauchi Remix",
+      "url": "https://open.spotify.com/track/1MMvV24DUwxEAhR8yQJsOE"
     },
     {
       "album": {
@@ -8497,6 +8537,28 @@
     },
     {
       "album": {
+        "name": "BLUE (feat. JAGGLA)",
+        "url": "https://open.spotify.com/album/6H47JqQRp4pPPqxWJTONkK"
+      },
+      "artists": [
+        {
+          "name": "13ELL",
+          "url": "https://open.spotify.com/artist/5QVAFVj5ujNUpjurU1wW9s"
+        },
+        {
+          "name": "Jaggla",
+          "url": "https://open.spotify.com/artist/5vQxfZgZ4AAEDZOMnfMa8N"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211277,
+      "name": "BLUE (feat. JAGGLA)",
+      "url": "https://open.spotify.com/track/28EuicQA4c1N42Axzadym4"
+    },
+    {
+      "album": {
         "name": "Blue Flame",
         "url": "https://open.spotify.com/album/6rkKXY6Pkx2PahR4hMPh3x"
       },
@@ -8742,7 +8804,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 163700,
       "name": "Bon Bre Blah",
       "url": "https://open.spotify.com/track/6ZzxMS8nQqojTeLyYGX2Vq"
@@ -8940,6 +9002,40 @@
       "duration_ms": 207272,
       "name": "BORRACHO (Prod.\u8d77\u4e00)",
       "url": "https://open.spotify.com/track/2HcEqca5s3DwZoH4RLXs5i"
+    },
+    {
+      "album": {
+        "name": "Boso Tenshi (feat. MUNCHtheWORLD) [Remix]",
+        "url": "https://open.spotify.com/album/0HDEL3KslNOtYLilgOQGz0"
+      },
+      "artists": [
+        {
+          "name": "Dress Marine",
+          "url": "https://open.spotify.com/artist/0xJmBBrz8aZsWts5g1x1Me"
+        },
+        {
+          "name": "Filix\u738b",
+          "url": "https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC"
+        },
+        {
+          "name": "TAKEKO420",
+          "url": "https://open.spotify.com/artist/2FtjPnppfeem0hu0wteHr0"
+        },
+        {
+          "name": "VEINTI4",
+          "url": "https://open.spotify.com/artist/4o7vyB4AfcMinZMlhs5zDw"
+        },
+        {
+          "name": "MUNCHtheWORLD",
+          "url": "https://open.spotify.com/artist/41rAeBhhOSnsZWmsHT2tha"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163038,
+      "name": "Boso Tenshi (feat. MUNCHtheWORLD) - Remix",
+      "url": "https://open.spotify.com/track/0Qfethfx8pwCuZp7HljFHj"
     },
     {
       "album": {
@@ -10186,7 +10282,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 148695,
       "name": "Calling U",
       "url": "https://open.spotify.com/track/2OcKuWUNUFaCX6PkpIMDdM"
@@ -10380,7 +10476,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 133272,
       "name": "cash (feat. Ludio)",
       "url": "https://open.spotify.com/track/6UeNriQLnxXqwobevRgecs"
@@ -12312,6 +12408,28 @@
       "duration_ms": 97096,
       "name": "Countdown",
       "url": "https://open.spotify.com/track/4yFV2DMJgaBFyYX1BG6omN"
+    },
+    {
+      "album": {
+        "name": "Tee Shyne presents \u88cfRAPSTAR 2026",
+        "url": "https://open.spotify.com/album/7oMpepZpP3th6R190dtChU"
+      },
+      "artists": [
+        {
+          "name": "Tee Shyne",
+          "url": "https://open.spotify.com/artist/6JoFDtRf2E5KztrcF2tTiZ"
+        },
+        {
+          "name": "will away",
+          "url": "https://open.spotify.com/artist/3Eb0QAEpwk7AcvcJH51E36"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131351,
+      "name": "Counter",
+      "url": "https://open.spotify.com/track/2XshMDcVbeXPfAeLGjeKTx"
     },
     {
       "album": {
@@ -21651,6 +21769,28 @@
     },
     {
       "album": {
+        "name": "MIND$",
+        "url": "https://open.spotify.com/album/0A8Vzkv4kASKDaGLZYf4ux"
+      },
+      "artists": [
+        {
+          "name": "Yamiboi To$",
+          "url": "https://open.spotify.com/artist/27MxRYUqOp5h0sY4T9u5es"
+        },
+        {
+          "name": "TAEYO",
+          "url": "https://open.spotify.com/artist/2nZaGgjgDDlxleFV47azlV"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164124,
+      "name": "go home (feat. TAEYO)",
+      "url": "https://open.spotify.com/track/6lGkSc9Nxqn981aBcNSpOy"
+    },
+    {
+      "album": {
         "name": "KROSS OVER",
         "url": "https://open.spotify.com/album/2CSxe39gilkW1raxzIV5He"
       },
@@ -22412,6 +22552,24 @@
       "duration_ms": 152571,
       "name": "Got This (feat. Dog Jiggy)",
       "url": "https://open.spotify.com/track/2XbWPcSolr0eKVGhlP2qLH"
+    },
+    {
+      "album": {
+        "name": "GOTTA BE ME",
+        "url": "https://open.spotify.com/album/2IGNvccCBx3E3DlUvN2z4l"
+      },
+      "artists": [
+        {
+          "name": "Esosa Vee",
+          "url": "https://open.spotify.com/artist/5kPHeikKvfVPeoJ9n1BgfN"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193170,
+      "name": "GOTTA BE ME",
+      "url": "https://open.spotify.com/track/34Bau0KPqLAG1g9OHtd64w"
     },
     {
       "album": {
@@ -23902,7 +24060,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 159026,
       "name": "High & Higer",
       "url": "https://open.spotify.com/track/2iXRKKMtOKmYUtluaweoWf"
@@ -24408,7 +24566,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 123797,
       "name": "hold on (feat. Sad Kid Yaz)",
       "url": "https://open.spotify.com/track/10MiK69xUhx7sWWRg2LP6L"
@@ -25566,7 +25724,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 91184,
       "name": "I got new Me -RAPSTAR 2026-",
       "url": "https://open.spotify.com/track/64vE3jDG1Bb15lEZE5pooT"
@@ -25976,7 +26134,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 98684,
       "name": "I'm Almond_Eye -RAPSTAR 2026-",
       "url": "https://open.spotify.com/track/26YjCu6gn6iNx2qX85a33T"
@@ -28072,7 +28230,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 149690,
       "name": "JET",
       "url": "https://open.spotify.com/track/1V6tZcutwYbrvHH2GxVdVI"
@@ -28264,7 +28422,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 144633,
       "name": "JOJO\u2605",
       "url": "https://open.spotify.com/track/5UVX4mLFAk9SmsSPszSCLp"
@@ -28388,7 +28546,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 220527,
       "name": "Judge ma Self - Remix",
       "url": "https://open.spotify.com/track/3MExfwCco7nI7mBYXhQjOR"
@@ -28414,6 +28572,32 @@
       "duration_ms": 155800,
       "name": "Juggin (feat. JuggrixhSentana)",
       "url": "https://open.spotify.com/track/0dWe0ElHM9gWdz1LJw2iNZ"
+    },
+    {
+      "album": {
+        "name": "JUICE",
+        "url": "https://open.spotify.com/album/23RdCgeRrvBACNdX8TZ4QL"
+      },
+      "artists": [
+        {
+          "name": "SUMMER SNOWMAN",
+          "url": "https://open.spotify.com/artist/2mKYPpaCdwd90HrdFllTQH"
+        },
+        {
+          "name": "EASTA",
+          "url": "https://open.spotify.com/artist/3M73iVLAP7NbB5ZrO0dlzO"
+        },
+        {
+          "name": "KVGGLV",
+          "url": "https://open.spotify.com/artist/5OHEsmlG3h8uYCTi08UktJ"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176695,
+      "name": "JUICE",
+      "url": "https://open.spotify.com/track/4eWnvG0Yb7oBGC6FPRm81M"
     },
     {
       "album": {
@@ -28814,7 +28998,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 110547,
       "name": "KAMISHIBAI -RAPSTAR 2026-",
       "url": "https://open.spotify.com/track/4YkTpCxRF5Soo2GyqCy7yW"
@@ -31314,7 +31498,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 160676,
       "name": "Let Tomorrow Be the Last",
       "url": "https://open.spotify.com/track/2q09VCoJxFNaXzOSQZ1UiY"
@@ -35309,6 +35493,28 @@
     },
     {
       "album": {
+        "name": "MERGE",
+        "url": "https://open.spotify.com/album/5rkFgV1lkcKUlmRsHts62r"
+      },
+      "artists": [
+        {
+          "name": "Slay4",
+          "url": "https://open.spotify.com/artist/5nB5QcOVvlHCTvoAuMpivc"
+        },
+        {
+          "name": "htrgnus",
+          "url": "https://open.spotify.com/artist/2qFYDDagrj7mIYy8Q1wMMj"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174188,
+      "name": "MISAKI",
+      "url": "https://open.spotify.com/track/0F22xNyRw5DMgMgxxdJ5A7"
+    },
+    {
+      "album": {
         "name": "misekake (feat. Daichi Yamamoto)",
         "url": "https://open.spotify.com/album/5OVyyHlMcNI9oMU8Ei219N"
       },
@@ -36480,7 +36686,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 103636,
       "name": "Motivate -RAPSTAR 2026-",
       "url": "https://open.spotify.com/track/7G59jXE1CVfbL3AkCtcHH2"
@@ -41601,6 +41807,36 @@
     },
     {
       "album": {
+        "name": "CHYOS II",
+        "url": "https://open.spotify.com/album/7kElHIceQVVqiJGCahKRjn"
+      },
+      "artists": [
+        {
+          "name": "Chouji",
+          "url": "https://open.spotify.com/artist/6leswF8mA8jGw7BXRU6yQu"
+        },
+        {
+          "name": "Yos-Mag",
+          "url": "https://open.spotify.com/artist/7rIcpy3fUmnh9wCB0ouiV8"
+        },
+        {
+          "name": "T.O.P.",
+          "url": "https://open.spotify.com/artist/3af2LWtgeANfcbGHEKSOln"
+        },
+        {
+          "name": "MuKuRo",
+          "url": "https://open.spotify.com/artist/7tTAJHjW4myAy5ivdgwhJc"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180526,
+      "name": "One for da Money (feat. T.O.P. & MuKuRo)",
+      "url": "https://open.spotify.com/track/1ZSiuPQP2AVQL0kdGTpswc"
+    },
+    {
+      "album": {
         "name": "VINNY",
         "url": "https://open.spotify.com/album/7vweI3qVBBFyAJ8mQ1I1nZ"
       },
@@ -42524,6 +42760,28 @@
       "duration_ms": 261226,
       "name": "P.O.P (feat. Lunv Loyal & MIKADO)",
       "url": "https://open.spotify.com/track/5BBdgcFkBHX29KmDhuZSgd"
+    },
+    {
+      "album": {
+        "name": "Page 2",
+        "url": "https://open.spotify.com/album/41vlq9CWdB4YA0FuZ2bqtC"
+      },
+      "artists": [
+        {
+          "name": "NENE",
+          "url": "https://open.spotify.com/artist/1uNnKxEFiPfhNAIPCvGRhG"
+        },
+        {
+          "name": "STUTS",
+          "url": "https://open.spotify.com/artist/0qC4CNzOUtgdmdVzRqCa1d"
+        }
+      ],
+      "date_added": "2026-12-22",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 342000,
+      "name": "Page 2",
+      "url": "https://open.spotify.com/track/0kUr38mDA6wQA287EMhLrx"
     },
     {
       "album": {
@@ -45734,7 +45992,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 111428,
       "name": "Reason to Live -RAPSTAR 2026-",
       "url": "https://open.spotify.com/track/3uW6FPOcKm3nsaLeKdkq6B"
@@ -53404,7 +53662,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 135000,
       "name": "SugarHigh",
       "url": "https://open.spotify.com/track/4GEblWAXsbfb5k9aBSgSzp"
@@ -58388,7 +58646,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 104772,
       "name": "Uhhmm -RAPSTAR 2026-",
       "url": "https://open.spotify.com/track/3IXy1f42Df6nZVlgiPIqY9"
@@ -58754,7 +59012,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 114166,
       "name": "UNSEEN -RAPSTAR 2026-",
       "url": "https://open.spotify.com/track/4p5HXsiL5vZj8HjLL3wC1s"
@@ -62154,7 +62412,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 95428,
       "name": "Wii Sports -RAPSTAR 2026-",
       "url": "https://open.spotify.com/track/6X9cInTKuNbulfU49nGKDa"
@@ -62896,7 +63154,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 103181,
       "name": "XXL -RAPSTAR 2026-",
       "url": "https://open.spotify.com/track/1YaxdLTflefpWJShn5YWw3"
@@ -64654,7 +64912,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 115833,
       "name": "\u3042\u3089\u304c\u3044 -RAPSTAR 2026-",
       "url": "https://open.spotify.com/track/7Eq3bvKPJFhEmba7Y28DNv"
@@ -65378,7 +65636,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 112087,
       "name": "\u306a\u3042 -RAPSTAR 2026-",
       "url": "https://open.spotify.com/track/2vsZNcKQvOQ5XsPvDChVNh"
@@ -66324,7 +66582,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 110547,
       "name": "\u30ab\u30c4\u4e3c -RAPSTAR 2026-",
       "url": "https://open.spotify.com/track/5kmCQb65MJWbqriB4zzXVn"
@@ -67204,7 +67462,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 207948,
       "name": "\u30d3\u30c3\u30c1 (feat. kZm)",
       "url": "https://open.spotify.com/track/42s0JwvwIIsqByDCGmRLFb"
@@ -68318,7 +68576,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 106370,
       "name": "\u4ffa\u306f\u30c0\u30a4\u30d1\u4e16\u4ee3",
       "url": "https://open.spotify.com/track/37C5iybu2GWpUpjE0WkbyV"

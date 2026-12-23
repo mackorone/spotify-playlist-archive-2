@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 15934,
+  "num_followers": 15936,
   "original_name": "This Is Tony! Toni! Ton\u00e9!",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aycagAAAAACoutO55tM62MOMbY8a3MUw",
+  "snapshot_id": "ayhsAAAAAAC3RIb+aRpayeStmWLVs/eI",
   "tracks": [
     {
       "added_at": null,
@@ -415,22 +415,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sons Of Soul",
-        "url": "https://open.spotify.com/album/55Blx1F1hOYdda222r7jyV"
-      },
-      "artists": [
-        {
-          "name": "Tony! Toni! Ton\u00e9!",
-          "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
-        }
-      ],
-      "duration_ms": 315826,
-      "name": "Leavin'",
-      "url": "https://open.spotify.com/track/0hUcwyaNHdR9961jFWrIoX"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Own Thang (feat. Tony! Toni! Ton\u00e9!)",
         "url": "https://open.spotify.com/album/4UZZzT8VtWr2WHafHraL4d"
       },
@@ -447,6 +431,22 @@
       "duration_ms": 236124,
       "name": "Own Thang (feat. Tony! Toni! Ton\u00e9!)",
       "url": "https://open.spotify.com/track/45EtM1eyhsJV6d7PPaBxsg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sons Of Soul",
+        "url": "https://open.spotify.com/album/55Blx1F1hOYdda222r7jyV"
+      },
+      "artists": [
+        {
+          "name": "Tony! Toni! Ton\u00e9!",
+          "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
+        }
+      ],
+      "duration_ms": 315826,
+      "name": "Leavin'",
+      "url": "https://open.spotify.com/track/0hUcwyaNHdR9961jFWrIoX"
     },
     {
       "added_at": null,
@@ -499,8 +499,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Poetic Justice: Music from the Motion Picture",
-        "url": "https://open.spotify.com/album/4cexzIEP1mkthBusUZZeB3"
+        "name": "It's a Beautiful Thing",
+        "url": "https://open.spotify.com/album/23WqQ1vWS6lI5NpqFO2G3m"
       },
       "artists": [
         {
@@ -508,9 +508,9 @@
           "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
         }
       ],
-      "duration_ms": 313093,
-      "name": "Waiting For You",
-      "url": "https://open.spotify.com/track/0B1u3npvHJrld0nW95xIwC"
+      "duration_ms": 257790,
+      "name": "It's a Beautiful Thing - Sly Mix",
+      "url": "https://open.spotify.com/track/5KfFIkuhL7setqTd9DbXDa"
     },
     {
       "added_at": null,
@@ -531,8 +531,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "It's a Beautiful Thing",
-        "url": "https://open.spotify.com/album/23WqQ1vWS6lI5NpqFO2G3m"
+        "name": "Poetic Justice: Music from the Motion Picture",
+        "url": "https://open.spotify.com/album/4cexzIEP1mkthBusUZZeB3"
       },
       "artists": [
         {
@@ -540,9 +540,9 @@
           "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
         }
       ],
-      "duration_ms": 257790,
-      "name": "It's a Beautiful Thing - Sly Mix",
-      "url": "https://open.spotify.com/track/5KfFIkuhL7setqTd9DbXDa"
+      "duration_ms": 313093,
+      "name": "Waiting For You",
+      "url": "https://open.spotify.com/track/0B1u3npvHJrld0nW95xIwC"
     },
     {
       "added_at": null,
@@ -664,9 +664,9 @@
           "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
         }
       ],
-      "duration_ms": 346226,
-      "name": "Pain",
-      "url": "https://open.spotify.com/track/1K9rkQbCTj7LE1ZuJr0Jns"
+      "duration_ms": 248840,
+      "name": "261.5",
+      "url": "https://open.spotify.com/track/2TuFN18dIqAYktKCUzMAMi"
     }
   ],
   "unique_name": "This Is Tony! Toni! Ton\u00e9!",

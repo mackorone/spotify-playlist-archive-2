@@ -4,7 +4,7 @@
 
 > KARENTレーベルで配信中の楽曲の中から、お家でのんびり聴きたい癒し系ボカロ曲を選曲。毎週更新。
 
-510 songs - 1 day 7 hr 53 min
+511 songs - 1 day 7 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -402,6 +402,7 @@
 | [忌怒哀落 \(feat\. 初音ミク\)](https://open.spotify.com/track/57OhJOsBowOjQEYwqOdNBo) | [海風太陽](https://open.spotify.com/artist/3C6YK9PmwFy9SGXTW3uC2i), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [四月解殉](https://open.spotify.com/album/0WnoVlZH1CcSP68rOt6TS2) | 3:27 | 2025-09-09 | 2025-11-19 |
 | [思考アンロック \(feat\. 初音ミク\)](https://open.spotify.com/track/3DvRvfPfmYCx2x7ipU1C3p) | [blues](https://open.spotify.com/artist/54PdgvWwOz1CRcFN9uYwz6) | [思考アンロック & 感情ハッキング](https://open.spotify.com/album/1EzJH8vela75nQPNhA5S1o) | 3:44 | 2025-11-18 | 2026-02-11 |
 | [恋と桜はモーメント。 \(feat\. 初音ミク\)](https://open.spotify.com/track/7xbdoxI9oCHNxJc9kH5VFG) | [佐藤原材料](https://open.spotify.com/artist/6XDQIrzjzBmRPZG988yhdI), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [恋と桜はモーメント。](https://open.spotify.com/album/0zWHqdIINmAtaNniCqYVmh) | 3:04 | 2026-04-07 | 2026-07-15 |
+| [愛と飢え \(feat\. GUMI\)](https://open.spotify.com/track/0ydXnwnnbEVHBp9bQCdpL2) | [ねじ式](https://open.spotify.com/artist/2WMWyRVZHCzEv713ZSdjAT), [GUMI](https://open.spotify.com/artist/2XEx6N3gknSmtshM0PVuxu) | [Velvet Hunger](https://open.spotify.com/album/6Mpnaf5SLbfKf64oQRfqXc) | 2:57 | 2026-12-22 |  |
 | [愛を知る \(feat\. 初音ミク\)](https://open.spotify.com/track/6C4Rg9EFQD7b1SrCAkkGnW) | [Marasy](https://open.spotify.com/artist/3Y2hPbg4GHOheV4Hc9lpXV), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [愛を知る](https://open.spotify.com/album/32FGjASBqmXzn1Lr3Rbyop) | 3:02 | 2026-11-24 |  |
 | [愛対する哀について \(feat\. 初音ミク\)](https://open.spotify.com/track/57mlIUKN4t9E3QrCU6tJUd) | [nogumi](https://open.spotify.com/artist/1JjUaqy0XWsW95PFEctSs8), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [愛対する哀について](https://open.spotify.com/album/0mFZKSAHCU9FYMrgH94uDQ) | 3:47 | 2024-07-23 | 2024-10-02 |
 | [感傷癖の神さま \(feat\. 初音ミク&MAYU\)](https://open.spotify.com/track/4BjPRPWzfGkky2jrgmjxxQ) | [Mushi\-P](https://open.spotify.com/artist/2GxUkhqYVibWFE5biWc3V0), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [感傷癖の神さま](https://open.spotify.com/album/2iKP4TBvc4M85LCfSXvOdE) | 4:19 | 2026-02-17 | 2026-04-29 |

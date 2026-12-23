@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2BezBRspddh.md) - [plain]
 
 > True blue poetry\. Let these Bollywood Ghazals take over your day.
 
-[Spotify](https://open.spotify.com/user/spotify) - 48,096 likes - 50 songs - 4 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 48,113 likes - 50 songs - 4 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2BezBRspddh.md) - [plain]
 | 9 | [In Ankhon Ki Masti](https://open.spotify.com/track/0gWDDSHXescfwtvkx6pYJQ) | [Asha Bhosle](https://open.spotify.com/artist/5as8A4G47Ohu9NSWs3Je8U) | [Umrao Jaan](https://open.spotify.com/album/287E82IXHXGCN742yboFbb) | 5:43 |
 | 10 | [Aye\-Dil\-E\-Nadan](https://open.spotify.com/track/0EG3HTklKQCIpM2IlGpOQ1) | [Lata Mangeshkar](https://open.spotify.com/artist/61JrslREXq98hurYL2hYoc) | [Razia Sultan](https://open.spotify.com/album/1gbXSugItahLJUkByxlCHw) | 5:39 |
 | 11 | [Huzur Is Kadar](https://open.spotify.com/track/23SMPpHKx2WoVSX7sSOwk9) | [Bhupinder Singh](https://open.spotify.com/artist/4FMGD43a8aLM0LRKXDSXne), [Suresh Wadkar](https://open.spotify.com/artist/0w4e7HVbqAHFPN6VkIlvhe), [R\. D\. Burman](https://open.spotify.com/artist/2JSYASbWU5Y0fVpts3Eq7g) | [Masoom](https://open.spotify.com/album/5Im41mOYI5crAdGK3Rzcn6) | 3:52 |
-| 12 | [Gulon Mein Rang Bhare](https://open.spotify.com/track/57TekJn37PJuZyHoVP1bgM) | [Arijit Singh](https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw) | [Haider \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3JjCJkHvXRX8s2PgwVMXuL) | 5:15 |
+| 12 | [Gulon Mein Rang Bhare](https://open.spotify.com/track/57TekJn37PJuZyHoVP1bgM) | [Arijit Singh](https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw) | [Haider \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3JjCJkHvXRX8s2PgwVMXuL) | 5:14 |
 | 13 | [Chanchal](https://open.spotify.com/track/5MjaZ7OpnHSJJJv00n9Pyh) | [Shor Police](https://open.spotify.com/artist/58Wsx9FbcjSM8a6kzLf03W), [Muheet Bharti](https://open.spotify.com/artist/0HXiaOEvokxAkvyMIq88jJ), [Siddhant Kaushal](https://open.spotify.com/artist/18Y28RRuXPliKAa253retJ) | [Dhoom Dhaam \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1zxdJPNSuRtHh5dGh1Upzd) | 3:09 |
 | 14 | [Tum Itna Jo Muskura Rahe Ho](https://open.spotify.com/track/6Jls8hMpkggufRfwiqrCj3) | [Jagjit Singh](https://open.spotify.com/artist/2ijWbN5KykTYiBoVmhzCTU) | [Arth](https://open.spotify.com/album/6utrHMHbAEnpbeV6ZdP3cj) | 5:21 |
 | 15 | [Do Naina Aur Ek Kahani](https://open.spotify.com/track/3YrqB1HFvUhXIw69i3SBnJ) | [Aarti Mukherji](https://open.spotify.com/artist/7FNgTuxh3LCWiozdKmUwRk), [R\. D\. Burman](https://open.spotify.com/artist/2JSYASbWU5Y0fVpts3Eq7g) | [Masoom](https://open.spotify.com/album/5Im41mOYI5crAdGK3Rzcn6) | 5:26 |

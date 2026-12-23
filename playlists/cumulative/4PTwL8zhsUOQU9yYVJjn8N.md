@@ -4,7 +4,7 @@
 
 > Includes instrumentals , collabs, ect blahblah balb yeah their other songs are on her soundcloud ! These r js all the song they made on spotify
 
-277 songs - 8 hr 52 min
+278 songs - 8 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -173,6 +173,7 @@
 | [loopy tastes good \- Instrumental](https://open.spotify.com/track/6gWzeTV0RIN3Z2l7SwRKL5) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [loopy tastes good](https://open.spotify.com/album/6FBcwU72dKp80rcB5P9NMc) | 1:14 | 2023-12-05 |  |
 | [LOSE LOSE LOSE](https://open.spotify.com/track/5pgw9c91m8MrdU2R7t0DAX) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [LOSE LOSE LOSE](https://open.spotify.com/album/4nT5Eq450S1xfQ37dpAGjP) | 1:28 | 2023-12-05 |  |
 | [LOSE LOSE LOSE \- Instrumental](https://open.spotify.com/track/2Oe5A9qBQrwRSqYlRRANBr) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [LOSE LOSE LOSE](https://open.spotify.com/album/4nT5Eq450S1xfQ37dpAGjP) | 1:28 | 2023-12-05 |  |
+| [lost in The Moment!!!](https://open.spotify.com/track/3hWFwUUzJfKDPXmftJOjHI) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [lost in The Moment!!!](https://open.spotify.com/album/5bOB6F46GPIgJ73jigYkfz) | 2:42 | 2026-12-22 |  |
 | [loving star](https://open.spotify.com/track/3vbTj9tt7EkV273SXXrcmA) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [kd 2016\-18 sc songs \(compilation\)](https://open.spotify.com/album/1OgQ6zQhHTQzvuzrtzxyoH) | 0:46 | 2026-01-22 |  |
 | [luv u FUREVR!!!](https://open.spotify.com/track/41VoSLujxqqwkKeZobMepl) | [SPARKLEWOLF RADIO](https://open.spotify.com/artist/1qIh3IaG7woULdhZ919jL0), [Kittydog](https://open.spotify.com/artist/2dWMzprBJEneePM7aWGsDv) | [luv u FUREVR!!!](https://open.spotify.com/album/3wanIvSKYzsw6Pf2fbQMo1) | 2:30 | 2024-04-11 |  |
 | [LUV3 SICK!!](https://open.spotify.com/track/2MJasRtiBZPIlQ6qzmsRPN) | [UrvTek](https://open.spotify.com/artist/3YRcEMe1SRTPBGYbiRtBGh), [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [LUV3 SICK!!](https://open.spotify.com/album/4oyYg9nbAUKndr8gsfqYj7) | 3:20 | 2025-04-24 |  |

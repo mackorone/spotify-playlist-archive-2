@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,557 likes - 61 songs - 3 hr 47 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,574 likes - 68 songs - 4 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,5 +69,12 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 59 | [All Girls Are The Same \- Cover Version](https://open.spotify.com/track/0CZbCAmLMWoFW2EKqyu8mv) | [Andrew Wilson](https://open.spotify.com/artist/7nJeosmDpSeqMG1gjzuRLk), [Joshua Castle](https://open.spotify.com/artist/6ymdWyI0XmEOfWmzIpZqim) | [All Girls Are The Same \(Cover Version\)](https://open.spotify.com/album/5NUi3Mpj2W7v3Wk4VutDGW) | 2:52 |
 | 60 | [Resonant Actions](https://open.spotify.com/track/6Jn6NEwaLavYNtymOl9Y49) | [Louis Armato](https://open.spotify.com/artist/05gtbmJpuir1A6qAB0MmLV) | [Resonant Actions](https://open.spotify.com/album/1wZviJwYiEQgC6BdlKEhN5) | 3:39 |
 | 61 | [This Is Your Captain Speaking](https://open.spotify.com/track/1bnSTeasf6UMJJlTuvPYVS) | [Harley Olivia](https://open.spotify.com/artist/0NUdYtWcipuS3w8k8w3hRo) | [Let Them Talk](https://open.spotify.com/album/0JY0B1B759q0QsKnOzmAsU) | 4:48 |
+| 62 | [Funeral Season](https://open.spotify.com/track/6T1f9aEXj3P7lp1Eb0YLdh) | [Resident Hero](https://open.spotify.com/artist/6ov0ZOdwUGfWOPPP1DhfzY) | [Funeral Season](https://open.spotify.com/album/7cgfaAq5RB7qSVxH1yAVJ9) | 3:44 |
+| 63 | [Fantasy](https://open.spotify.com/track/0irRywActm3fP6HnIC7zPf) | [Sweet Sour](https://open.spotify.com/artist/5RLenuGDTW8z6Ob01K9wDe) | [Sweet Sour](https://open.spotify.com/album/0rhJwbD0Udrox4hhKKuJWn) | 5:09 |
+| 64 | [Waiting for a Rockstar](https://open.spotify.com/track/3WDWz3lXj9GAxf9g5nQujM) | [Devilfire](https://open.spotify.com/artist/4NzMsvQzasrFhegc5P5zLn) | [Waiting for a Rockstar](https://open.spotify.com/album/2gSUgbDDC4rEWEzyKEdxh4) | 4:09 |
+| 65 | [If I'm James Dean, You're Audrey Hepburn](https://open.spotify.com/track/5JoVGZVHWEw9YX29Q9qoR0) | [Andrew Wilson](https://open.spotify.com/artist/7nJeosmDpSeqMG1gjzuRLk) | [If I'm James Dean, You're Audrey Hepburn](https://open.spotify.com/album/5qMRcGq5Mi2sRpnS2QZMH3) | 3:56 |
+| 66 | [Come with Me](https://open.spotify.com/track/731oGkmNnG4rSXaPQ5LbIc) | [The Ant & Ang Band](https://open.spotify.com/artist/2TeYentCIfHwvfVlrWla8A) | [Come with Me](https://open.spotify.com/album/6VM2nJTl1Kb1VvpzVDVp9m) | 3:22 |
+| 67 | [Four Winds](https://open.spotify.com/track/0AMHkV0W3r1dmMxsr0zesY) | [Unquiet Nights](https://open.spotify.com/artist/5t9geVnj0iCBhJfdT3R2ot) | [Four Winds](https://open.spotify.com/album/44Hkn4LzhqhOJF4Cbro4pR) | 3:23 |
+| 68 | [Emotion](https://open.spotify.com/track/2Pjas2Cs3He6bpQjo7nBoP) | [Silverbird](https://open.spotify.com/artist/035EbN0ZDZgyxcR2nzZUvW) | [Emotion](https://open.spotify.com/album/7J82pWQhx5awohpz3HMmOF) | 4:45 |
 
-Snapshot ID: `AAAHkpSvyh0coMsNbcdlL72QtvWSF+zP`
+Snapshot ID: `AAAHmd9gP7i5AF2M5L/YyEtLWnuMCfh9`

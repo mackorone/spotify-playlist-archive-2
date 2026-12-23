@@ -1,6 +1,6 @@
 {
   "description": "Get cozy and relax to these laid-back festive sounds.",
-  "num_followers": 145812,
+  "num_followers": 145889,
   "original_name": "Easy Christmas",
   "owner": {
     "name": "Spotify",
@@ -27,18 +27,18 @@
     {
       "added_at": "2025-12-22 16:18:07",
       "album": {
-        "name": "Merry Christmas, Please Don't Call",
-        "url": "https://open.spotify.com/album/4ngrC1or0nXFHjHdRDldhW"
+        "name": "Please Come Home for Christmas / Funky New Year (2013 Remaster)",
+        "url": "https://open.spotify.com/album/4QxtDUU3U7gCCyT9Lm3bg5"
       },
       "artists": [
         {
-          "name": "Bleachers",
-          "url": "https://open.spotify.com/artist/2eam0iDomRHGBypaDQLwWI"
+          "name": "Eagles",
+          "url": "https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL"
         }
       ],
-      "duration_ms": 202132,
-      "name": "Merry Christmas, Please Don't Call",
-      "url": "https://open.spotify.com/track/0UOG0zUn7t8m8QcxfzR7AH"
+      "duration_ms": 177440,
+      "name": "Please Come Home for Christmas - 2013 Remaster",
+      "url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC"
     },
     {
       "added_at": "2025-12-22 16:18:07",
@@ -59,18 +59,18 @@
     {
       "added_at": "2025-12-22 16:18:07",
       "album": {
-        "name": "Please Come Home for Christmas / Funky New Year (2013 Remaster)",
-        "url": "https://open.spotify.com/album/4QxtDUU3U7gCCyT9Lm3bg5"
+        "name": "Merry Christmas, Please Don't Call",
+        "url": "https://open.spotify.com/album/4ngrC1or0nXFHjHdRDldhW"
       },
       "artists": [
         {
-          "name": "Eagles",
-          "url": "https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL"
+          "name": "Bleachers",
+          "url": "https://open.spotify.com/artist/2eam0iDomRHGBypaDQLwWI"
         }
       ],
-      "duration_ms": 177440,
-      "name": "Please Come Home for Christmas - 2013 Remaster",
-      "url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC"
+      "duration_ms": 202132,
+      "name": "Merry Christmas, Please Don't Call",
+      "url": "https://open.spotify.com/track/0UOG0zUn7t8m8QcxfzR7AH"
     },
     {
       "added_at": "2025-12-22 16:18:07",
@@ -443,22 +443,6 @@
     {
       "added_at": "2025-12-22 16:18:07",
       "album": {
-        "name": "The Christmas Song",
-        "url": "https://open.spotify.com/album/2d3wa6DNw6HEdrKf6VmW4O"
-      },
-      "artists": [
-        {
-          "name": "Nat King Cole",
-          "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
-        }
-      ],
-      "duration_ms": 191640,
-      "name": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-      "url": "https://open.spotify.com/track/4cqLCCMzG6GQ9Bch2PBzFp"
-    },
-    {
-      "added_at": "2025-12-22 16:18:07",
-      "album": {
         "name": "Silent Night",
         "url": "https://open.spotify.com/album/2InCKrQ5NeFtanOHA46WAz"
       },
@@ -471,6 +455,22 @@
       "duration_ms": 225120,
       "name": "Silent Night",
       "url": "https://open.spotify.com/track/7xCJ4D6ka7bXhGbL4NsEEi"
+    },
+    {
+      "added_at": "2025-12-22 16:18:07",
+      "album": {
+        "name": "The Christmas Song",
+        "url": "https://open.spotify.com/album/2d3wa6DNw6HEdrKf6VmW4O"
+      },
+      "artists": [
+        {
+          "name": "Nat King Cole",
+          "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+        }
+      ],
+      "duration_ms": 191640,
+      "name": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "url": "https://open.spotify.com/track/4cqLCCMzG6GQ9Bch2PBzFp"
     },
     {
       "added_at": "2025-12-22 16:18:07",
@@ -939,6 +939,22 @@
     {
       "added_at": "2025-12-22 16:18:07",
       "album": {
+        "name": "Gold Rush Kid (Christmas Edition)",
+        "url": "https://open.spotify.com/album/5VhB98v1gr4krR7p4AxxF0"
+      },
+      "artists": [
+        {
+          "name": "George Ezra",
+          "url": "https://open.spotify.com/artist/2ysnwxxNtSgbb9t1m2Ur4j"
+        }
+      ],
+      "duration_ms": 180853,
+      "name": "Come On Home For Christmas",
+      "url": "https://open.spotify.com/track/62FXKOa8jpLmvUiZ6O3uda"
+    },
+    {
+      "added_at": "2025-12-22 16:18:07",
+      "album": {
         "name": "Give Love on Christmas Day (Piano Version) [Recorded Live at Spotify Studios NYC]",
         "url": "https://open.spotify.com/album/3oRUIETu6Lclw9xQdif183"
       },
@@ -967,22 +983,6 @@
       "duration_ms": 117000,
       "name": "Once In A Lifetime",
       "url": "https://open.spotify.com/track/4uPj7D8n8Kg8W39wilHtru"
-    },
-    {
-      "added_at": "2025-12-22 16:18:07",
-      "album": {
-        "name": "Gold Rush Kid (Christmas Edition)",
-        "url": "https://open.spotify.com/album/5VhB98v1gr4krR7p4AxxF0"
-      },
-      "artists": [
-        {
-          "name": "George Ezra",
-          "url": "https://open.spotify.com/artist/2ysnwxxNtSgbb9t1m2Ur4j"
-        }
-      ],
-      "duration_ms": 180853,
-      "name": "Come On Home For Christmas",
-      "url": "https://open.spotify.com/track/62FXKOa8jpLmvUiZ6O3uda"
     },
     {
       "added_at": "2025-12-22 16:18:07",
@@ -1179,22 +1179,6 @@
     {
       "added_at": "2025-12-22 16:18:07",
       "album": {
-        "name": "Have Yourself A Merry Little Christmas",
-        "url": "https://open.spotify.com/album/4jPnSXA5LhdzR8Cz9ZGa3D"
-      },
-      "artists": [
-        {
-          "name": "Becky Hill",
-          "url": "https://open.spotify.com/artist/4EPJlUEBy49EX1wuFOvtjK"
-        }
-      ],
-      "duration_ms": 144440,
-      "name": "Have Yourself A Merry Little Christmas",
-      "url": "https://open.spotify.com/track/5L8OxPOln5z2D1rfutPZy4"
-    },
-    {
-      "added_at": "2025-12-22 16:18:07",
-      "album": {
         "name": "At Christmas",
         "url": "https://open.spotify.com/album/5bGzbLRYva85dIc4BLgYp1"
       },
@@ -1207,6 +1191,22 @@
       "duration_ms": 142000,
       "name": "At Christmas",
       "url": "https://open.spotify.com/track/5GkvoGc6QBbPWc6VJEiJby"
+    },
+    {
+      "added_at": "2025-12-22 16:18:07",
+      "album": {
+        "name": "Have Yourself A Merry Little Christmas",
+        "url": "https://open.spotify.com/album/4jPnSXA5LhdzR8Cz9ZGa3D"
+      },
+      "artists": [
+        {
+          "name": "Becky Hill",
+          "url": "https://open.spotify.com/artist/4EPJlUEBy49EX1wuFOvtjK"
+        }
+      ],
+      "duration_ms": 144440,
+      "name": "Have Yourself A Merry Little Christmas",
+      "url": "https://open.spotify.com/track/5L8OxPOln5z2D1rfutPZy4"
     },
     {
       "added_at": "2025-12-22 16:18:07",
@@ -1243,22 +1243,6 @@
     {
       "added_at": "2025-12-22 16:18:07",
       "album": {
-        "name": "Man on the Moon",
-        "url": "https://open.spotify.com/album/7ChaTXG8VLVpzQnI2tzhJ2"
-      },
-      "artists": [
-        {
-          "name": "Gavin James",
-          "url": "https://open.spotify.com/artist/25tMQOrIU4LlUo6Sv8v5SE"
-        }
-      ],
-      "duration_ms": 171078,
-      "name": "Man on the Moon",
-      "url": "https://open.spotify.com/track/4fIR2Qocg33dhjEVrGWAlj"
-    },
-    {
-      "added_at": "2025-12-22 16:18:07",
-      "album": {
         "name": "The One (Christmas Version)",
         "url": "https://open.spotify.com/album/6l3XYPsZaXS9GQUr9RTgpV"
       },
@@ -1275,6 +1259,22 @@
       "duration_ms": 208853,
       "name": "The One - Christmas Version",
       "url": "https://open.spotify.com/track/1yrybKSmjixau95vLljPyP"
+    },
+    {
+      "added_at": "2025-12-22 16:18:07",
+      "album": {
+        "name": "Man on the Moon",
+        "url": "https://open.spotify.com/album/7ChaTXG8VLVpzQnI2tzhJ2"
+      },
+      "artists": [
+        {
+          "name": "Gavin James",
+          "url": "https://open.spotify.com/artist/25tMQOrIU4LlUo6Sv8v5SE"
+        }
+      ],
+      "duration_ms": 171078,
+      "name": "Man on the Moon",
+      "url": "https://open.spotify.com/track/4fIR2Qocg33dhjEVrGWAlj"
     },
     {
       "added_at": "2025-12-22 16:18:07",

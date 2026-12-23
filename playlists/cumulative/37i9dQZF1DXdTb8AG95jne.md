@@ -2,9 +2,9 @@
 
 ### [Indie Korea \(인디 코리아\)](https://open.spotify.com/playlist/37i9dQZF1DXdTb8AG95jne)
 
-> Let's fall into the K\-인디 tracks from Korea's thriving indie scene\. \(Cover: LEE MU JIN\)  \(최신곡을 포함한 국내 인디곡들을 만나보세요!\)
+> Let's fall into the K\-인디 tracks from Korea's thriving indie scene\. \(Cover: Jang Beom June\)  \(최신곡을 포함한 국내 인디곡들을 만나보세요!\)
 
-1,426 songs - 3 day 14 hr 28 min
+1,427 songs - 3 day 14 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -413,6 +413,7 @@
 | [Forest Child](https://open.spotify.com/track/3ZYA1mcWApBhykEVNKd7N4) | [Kimhwol](https://open.spotify.com/artist/0drtwnlS4Jp6tK06xTFhIq) | [Beautiful World](https://open.spotify.com/album/1AMe7at0N1uF600T7bV7c0) | 4:00 | 2024-09-19 | 2024-10-05 |
 | [forever](https://open.spotify.com/track/1zgGCWMf6OOh2IP7OmkI03) | [Love recipe](https://open.spotify.com/artist/5N3TjdglYn7FkcNU4Rcyzu) | [First time ..\. ing](https://open.spotify.com/album/5wtn5mvEtk7f1qDqQrE0Ax) | 3:50 | 2022-06-13 | 2022-06-19 |
 | [forevermore](https://open.spotify.com/track/293NQ732MJvaNPAWyhrCia) | [Sweden Laundry](https://open.spotify.com/artist/4saSwzwWZffYhoS1aFgncp) | [forevermore](https://open.spotify.com/album/6m164XNbKX32JztcdUpPYp) | 2:38 | 2026-01-21 | 2026-02-24 |
+| [Forget Me Not](https://open.spotify.com/track/51NyhLA2tYniB4OpFGXLtC) | [Jang Beom June](https://open.spotify.com/artist/529ZdRwFoSKtQ0LPwKxGiu) | [My Garden](https://open.spotify.com/album/1kWFqAbKasYKJXqSOxK9O9) | 3:25 | 2026-12-23 |  |
 | [Forget\-me\-not](https://open.spotify.com/track/2v6kKJwW5yBtEKOXTGa2nW) | [ROCOBERRY](https://open.spotify.com/artist/0Mt9IxntWHsf793bLZhQ9P) | [Forget\-me\-not](https://open.spotify.com/album/0xKTK2nfIJNp3pswdDArhF) | 3:57 | 2025-03-04 | 2025-04-11 |
 | [Fort \(feat\. So!YoON!\)](https://open.spotify.com/track/1qj9iKSLJ8MPHKcmn4B0YS) | [Kim Doeon](https://open.spotify.com/artist/0TGFTWpeT8b9vj6Fy7UaKg), [So!YoON!](https://open.spotify.com/artist/7H5EC2qaylGun66YeRrVHg) | [Fort \(feat\. So!YoON!\)](https://open.spotify.com/album/1jIH9KeCzSSnfge1KEtb45) | 3:12 | 2022-05-11 | 2022-05-18 |
 | [Fortune Teller \(feat\. Stella Jang\)](https://open.spotify.com/track/66216rH0JIcTsLCEDq2yeD) | [LambC](https://open.spotify.com/artist/0BpbTGO68X4wV2aLBzjnhL), [Stella Jang](https://open.spotify.com/artist/2Y9AUayH5pyZpVfkDYDfJV) | [I'll see you when I see you](https://open.spotify.com/album/0Tg70L8Bneo43Ml3chP19k) | 2:47 | 2021-12-21 | 2022-07-27 |

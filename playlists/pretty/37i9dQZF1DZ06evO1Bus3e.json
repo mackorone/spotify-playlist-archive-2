@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 12753,
+  "num_followers": 12751,
   "original_name": "This Is Arsenal Efectivo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aycagAAAAAALfUJqc9MODYTQlFaVMc4O",
+  "snapshot_id": "ayhsAAAAAADV06GQ7l0mImPfTGUCX9vk",
   "tracks": [
     {
       "added_at": null,
@@ -59,22 +59,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Trap Romantix",
-        "url": "https://open.spotify.com/album/2jmuc266tqytSFKpN3Kcq7"
+        "name": "ALGO LEVE EN VIVO",
+        "url": "https://open.spotify.com/album/36CJxvpWNOXJR6gOaRXqYh"
       },
       "artists": [
         {
-          "name": "Arsenal Efectivo",
-          "url": "https://open.spotify.com/artist/2MMXs21RASEwAmU7gRheQ0"
+          "name": "Omar Ruiz",
+          "url": "https://open.spotify.com/artist/2ylQO8qFEBINvkNNZGe4uC"
         },
         {
-          "name": "Kevin Ortiz",
-          "url": "https://open.spotify.com/artist/5Pb066owdc1LPXDf6Xs8Rm"
+          "name": "Arsenal Efectivo",
+          "url": "https://open.spotify.com/artist/2MMXs21RASEwAmU7gRheQ0"
         }
       ],
-      "duration_ms": 154867,
-      "name": "XIX",
-      "url": "https://open.spotify.com/track/2FzgBU1RKSl6yE4SPzVP6Y"
+      "duration_ms": 197929,
+      "name": "Vida Peligrosa (En Vivo)",
+      "url": "https://open.spotify.com/track/0yIcL5dw8vNA54bJNPvaiT"
     },
     {
       "added_at": null,
@@ -127,22 +127,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "ALGO LEVE EN VIVO",
-        "url": "https://open.spotify.com/album/36CJxvpWNOXJR6gOaRXqYh"
+        "name": "Trap Romantix",
+        "url": "https://open.spotify.com/album/2jmuc266tqytSFKpN3Kcq7"
       },
       "artists": [
         {
-          "name": "Omar Ruiz",
-          "url": "https://open.spotify.com/artist/2ylQO8qFEBINvkNNZGe4uC"
-        },
-        {
           "name": "Arsenal Efectivo",
           "url": "https://open.spotify.com/artist/2MMXs21RASEwAmU7gRheQ0"
+        },
+        {
+          "name": "Kevin Ortiz",
+          "url": "https://open.spotify.com/artist/5Pb066owdc1LPXDf6Xs8Rm"
         }
       ],
-      "duration_ms": 197929,
-      "name": "Vida Peligrosa (En Vivo)",
-      "url": "https://open.spotify.com/track/0yIcL5dw8vNA54bJNPvaiT"
+      "duration_ms": 154867,
+      "name": "XIX",
+      "url": "https://open.spotify.com/track/2FzgBU1RKSl6yE4SPzVP6Y"
     },
     {
       "added_at": null,
@@ -443,26 +443,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ya Coron\u00f3 La Vuelta",
-        "url": "https://open.spotify.com/album/7uqKY4vZdt0N6K0bUP9Qbg"
-      },
-      "artists": [
-        {
-          "name": "Josue",
-          "url": "https://open.spotify.com/artist/68czGBDG2AruZ6RMOwAXmc"
-        },
-        {
-          "name": "Arsenal Efectivo",
-          "url": "https://open.spotify.com/artist/2MMXs21RASEwAmU7gRheQ0"
-        }
-      ],
-      "duration_ms": 151536,
-      "name": "Ya Coron\u00f3 La Vuelta",
-      "url": "https://open.spotify.com/track/30ts9jAs2faKSvxAOb5FWg"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Gente Chaka",
         "url": "https://open.spotify.com/album/2hJu97YCvQwIfJgx2nWtjB"
       },
@@ -483,6 +463,26 @@
       "duration_ms": 212400,
       "name": "Gente Chaka",
       "url": "https://open.spotify.com/track/28qTpHSCXu4ATe4Lwjvhmf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ya Coron\u00f3 La Vuelta",
+        "url": "https://open.spotify.com/album/7uqKY4vZdt0N6K0bUP9Qbg"
+      },
+      "artists": [
+        {
+          "name": "Josue",
+          "url": "https://open.spotify.com/artist/68czGBDG2AruZ6RMOwAXmc"
+        },
+        {
+          "name": "Arsenal Efectivo",
+          "url": "https://open.spotify.com/artist/2MMXs21RASEwAmU7gRheQ0"
+        }
+      ],
+      "duration_ms": 151536,
+      "name": "Ya Coron\u00f3 La Vuelta",
+      "url": "https://open.spotify.com/track/30ts9jAs2faKSvxAOb5FWg"
     },
     {
       "added_at": null,

@@ -1,6 +1,6 @@
 {
   "description": "Feel good, high energy beats to keep you motivated for that every day workout!",
-  "num_followers": 145607,
+  "num_followers": 145614,
   "original_name": "Gym Beats",
   "owner": {
     "name": "Spotify",
@@ -979,6 +979,22 @@
     {
       "added_at": "2024-07-24 13:57:08",
       "album": {
+        "name": "Old Friend",
+        "url": "https://open.spotify.com/album/3EWFbpqL5iBAL9L7Zoydxj"
+      },
+      "artists": [
+        {
+          "name": "Elderbrook",
+          "url": "https://open.spotify.com/artist/2vf4pRsEY6LpL5tKmqWb64"
+        }
+      ],
+      "duration_ms": 199915,
+      "name": "Old Friend",
+      "url": "https://open.spotify.com/track/7l1NMHXBISVLarwGyfgmFP"
+    },
+    {
+      "added_at": "2024-07-24 13:57:08",
+      "album": {
         "name": "Twist in My Sobriety",
         "url": "https://open.spotify.com/album/1FhwuPzJ4JtlCRHqDlMmls"
       },
@@ -995,22 +1011,6 @@
       "duration_ms": 192396,
       "name": "Twist in My Sobriety - Sans Souci Remix Edit",
       "url": "https://open.spotify.com/track/3Y8JxJlJZ6GTjGcT7qac9b"
-    },
-    {
-      "added_at": "2024-07-24 13:57:08",
-      "album": {
-        "name": "Old Friend",
-        "url": "https://open.spotify.com/album/3EWFbpqL5iBAL9L7Zoydxj"
-      },
-      "artists": [
-        {
-          "name": "Elderbrook",
-          "url": "https://open.spotify.com/artist/2vf4pRsEY6LpL5tKmqWb64"
-        }
-      ],
-      "duration_ms": 199915,
-      "name": "Old Friend",
-      "url": "https://open.spotify.com/track/7l1NMHXBISVLarwGyfgmFP"
     },
     {
       "added_at": "2024-07-24 13:57:08",
@@ -1035,6 +1035,22 @@
     {
       "added_at": "2024-07-24 13:57:08",
       "album": {
+        "name": "Move",
+        "url": "https://open.spotify.com/album/1RhSZpacB3qtqujj4hgMeI"
+      },
+      "artists": [
+        {
+          "name": "TiMO ODV",
+          "url": "https://open.spotify.com/artist/5ekzQ0Zq1wSg7dDZHYKFLt"
+        }
+      ],
+      "duration_ms": 203220,
+      "name": "Move",
+      "url": "https://open.spotify.com/track/5uwCM3ggK3z2hV71R2gODy"
+    },
+    {
+      "added_at": "2024-07-24 13:57:08",
+      "album": {
         "name": "You Might Be (feat. Lils) [Remixes]",
         "url": "https://open.spotify.com/album/3hvxQMfoWHWwUM89pCaRZ5"
       },
@@ -1055,22 +1071,6 @@
       "duration_ms": 181663,
       "name": "You Might Be (feat. Lils) - GoldFish Remix",
       "url": "https://open.spotify.com/track/0JshnWfAOhnJiob29TL7XO"
-    },
-    {
-      "added_at": "2024-07-24 13:57:08",
-      "album": {
-        "name": "Move",
-        "url": "https://open.spotify.com/album/1RhSZpacB3qtqujj4hgMeI"
-      },
-      "artists": [
-        {
-          "name": "TiMO ODV",
-          "url": "https://open.spotify.com/artist/5ekzQ0Zq1wSg7dDZHYKFLt"
-        }
-      ],
-      "duration_ms": 203220,
-      "name": "Move",
-      "url": "https://open.spotify.com/track/5uwCM3ggK3z2hV71R2gODy"
     },
     {
       "added_at": "2024-07-24 13:57:08",

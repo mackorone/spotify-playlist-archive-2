@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWv6MSZULLBi.md) - [plain]
 
 > A laid\-back trip in the folk scene\. Cover: Helena Deland
 
-[Spotify](https://open.spotify.com/user/spotify) - 165,317 likes - 156 songs - 9 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 165,309 likes - 156 songs - 9 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

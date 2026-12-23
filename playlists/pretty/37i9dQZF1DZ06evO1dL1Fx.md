@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1dL1Fx.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,689 likes - 50 songs - 2 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,693 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,11 +19,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1dL1Fx.md) - [plain]
 | 9 | [January](https://open.spotify.com/track/4hAPJblcXnHnJgfkxncY9e) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G), [Kristian Kvalvaag](https://open.spotify.com/artist/2gWimrrYeCW2NMr5yE8Xvh) | [January](https://open.spotify.com/album/7F8W8iX7Vddunbq8P3LwYM) | 2:57 |
 | 10 | [Dawn](https://open.spotify.com/track/3IkF0kp8biS7hiURt6aqwL) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G), [12 Ensemble](https://open.spotify.com/artist/2em3FOAFG3NssO0tWItWuj), [Max Ruisi](https://open.spotify.com/artist/0UqhmCMWvq49fgnXpO4vZQ) | [Winter Songs](https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6) | 2:46 |
 | 11 | [The Ground](https://open.spotify.com/track/3CIyggPtQIvqyYPepZYNHs) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G), [Tenebrae](https://open.spotify.com/artist/0vUnn6Eje2O5yxEj35touD), [The Chamber Orchestra Of London](https://open.spotify.com/artist/2IS9rTtWwEfUEY4u3mecIT) | [Ola Gjeilo](https://open.spotify.com/album/4IOXEu8EgItKI8J9JDaEr4) | 3:38 |
-| 12 | [Summer](https://open.spotify.com/track/0Yhq08cXMbcH7tm89EIB2P) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [Seasons](https://open.spotify.com/album/5wXv0fuobRh6ZzrJvuHveh) | 2:45 |
-| 13 | [Before Dawn](https://open.spotify.com/track/5YZHOENY8KssNQObXoMPy3) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [Before Dawn](https://open.spotify.com/album/2Xt4Nhtd0VA6J1bUanRVj6) | 4:11 |
+| 12 | [Before Dawn](https://open.spotify.com/track/5YZHOENY8KssNQObXoMPy3) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [Before Dawn](https://open.spotify.com/album/2Xt4Nhtd0VA6J1bUanRVj6) | 4:11 |
+| 13 | [Summer](https://open.spotify.com/track/0Yhq08cXMbcH7tm89EIB2P) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [Seasons](https://open.spotify.com/album/5wXv0fuobRh6ZzrJvuHveh) | 2:45 |
 | 14 | [Across The Vast, Eternal Sky](https://open.spotify.com/track/3OUNB3V7H1XmiWqGoRHFwv) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G), [The Choir of Royal Holloway](https://open.spotify.com/artist/1vasMRKeTuE5wtYduxAETj), [12 Ensemble](https://open.spotify.com/artist/2em3FOAFG3NssO0tWItWuj) | [Winter Songs](https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6) | 4:38 |
-| 15 | [Sleepless](https://open.spotify.com/track/3IIboL1W5mfWjzPZenvCVe) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [Sleepless](https://open.spotify.com/album/2VPWAuIYIPe988tW6llpml) | 3:05 |
-| 16 | [Spring \- Ambient Mix](https://open.spotify.com/track/0dH7jBey84D2tcTtPfSq2b) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [Spring \(Ambient Mix\)](https://open.spotify.com/album/4gkjKuW0ijEkJZhokQCTJs) | 2:43 |
+| 15 | [Spring \- Ambient Mix](https://open.spotify.com/track/0dH7jBey84D2tcTtPfSq2b) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [Spring \(Ambient Mix\)](https://open.spotify.com/album/4gkjKuW0ijEkJZhokQCTJs) | 2:43 |
+| 16 | [Sleepless](https://open.spotify.com/track/3IIboL1W5mfWjzPZenvCVe) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [Sleepless](https://open.spotify.com/album/2VPWAuIYIPe988tW6llpml) | 3:05 |
 | 17 | [Ubi Caritas](https://open.spotify.com/track/5fQP3T652SI6zdDaEtgwOd) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G), [VOCES8](https://open.spotify.com/artist/32nW8kGbs65y8CSlIvREuc) | [Ola Gjeilo](https://open.spotify.com/album/4IOXEu8EgItKI8J9JDaEr4) | 5:22 |
 | 18 | [The Rose II](https://open.spotify.com/track/2WZFATvI3w5MAO7bLg5uD4) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G), [12 Ensemble](https://open.spotify.com/artist/2em3FOAFG3NssO0tWItWuj), [Max Ruisi](https://open.spotify.com/artist/0UqhmCMWvq49fgnXpO4vZQ) | [Winter Songs](https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6) | 3:25 |
 | 19 | [4am feeling](https://open.spotify.com/track/0hYaiWcaYmFx6Blaa6tGwn) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [4am feeling](https://open.spotify.com/album/6URUq1pOo7FVUTCIO2xkSk) | 3:00 |
@@ -57,6 +57,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1dL1Fx.md) - [plain]
 | 47 | [The Road: 4\. Hardangervidda II](https://open.spotify.com/track/70vSLDMuw53qW5fottjiyK) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G), [The Choir of Royal Holloway](https://open.spotify.com/artist/1vasMRKeTuE5wtYduxAETj), [Royal Philharmonic Orchestra](https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1), [Rupert Gough](https://open.spotify.com/artist/5hzVruo6hza65D4Xz1iJsG) | [Dreamweaver](https://open.spotify.com/album/0Rl8k1ma1GgJEQHZIskHGX) | 3:20 |
 | 48 | [Polar](https://open.spotify.com/track/640bM3EET87DtQqjccDh3g) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [Night](https://open.spotify.com/album/4SnP1l5d6u0i6NoSxi8PPy) | 3:00 |
 | 49 | [through a rainy window](https://open.spotify.com/track/4ZcVNRV2eGR1LZsueN8INB) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [ordinary moments](https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR) | 3:14 |
-| 50 | [Eternity](https://open.spotify.com/track/4pKubmh1HlmJByL5OeBmz1) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [DAWN](https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h) | 1:45 |
+| 50 | [Luminous Night](https://open.spotify.com/track/5Bc06izKiUTRgf92dxezwd) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G), [Tenebrae](https://open.spotify.com/artist/0vUnn6Eje2O5yxEj35touD), [Thomas Gould](https://open.spotify.com/artist/1Oc8xcaNIQngZs5Daw0zFk), [Ciaran McCabe](https://open.spotify.com/artist/21c1PU3FDMEteSVpYnuOYD), [Jon Thorne](https://open.spotify.com/artist/5zO7OYFWteJtQyg0iBKhyH), [Matthew Sharp](https://open.spotify.com/artist/0IivBy8bFH9oN4N5wWmGz7) | [Dark & Luminous Night](https://open.spotify.com/album/3P5ZlVHTAqWcQITq0SA7Y5) | 2:16 |
 
-Snapshot ID: `aycagAAAAAAgMPxHZLKs6uwWEBXyX1vq`
+Snapshot ID: `ayhsAAAAAADJOXUdI3Yw1BTggQjed9tt`

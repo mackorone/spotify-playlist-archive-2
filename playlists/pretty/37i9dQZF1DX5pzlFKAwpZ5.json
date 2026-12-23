@@ -1,6 +1,6 @@
 {
   "description": "The calming space of Japanese Ambient and Environmental music. ",
-  "num_followers": 182187,
+  "num_followers": 182260,
   "original_name": "Ambient Japan",
   "owner": {
     "name": "Spotify",
@@ -511,6 +511,22 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
+        "name": "\u30e2\u30fc\u30cb\u30f3\u30b0\u30fb\u30d4\u30af\u30c1\u30e3\u30fc",
+        "url": "https://open.spotify.com/album/0nwnSiW0Zeo2UnODZu1UNC"
+      },
+      "artists": [
+        {
+          "name": "Yoshio Chin Suzuki",
+          "url": "https://open.spotify.com/artist/6W8LyZnFvPHsiapMkFb1dD"
+        }
+      ],
+      "duration_ms": 306700,
+      "name": "\u30b6\u30fb\u30df\u30e9\u30fc\u30b8\u30e5",
+      "url": "https://open.spotify.com/track/1fvrnSlOdMqNTsRMzZZLSZ"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
         "name": "images on loan",
         "url": "https://open.spotify.com/album/1y3tpf16OEOfBkX3O3fDo0"
       },
@@ -531,22 +547,6 @@
       "duration_ms": 339893,
       "name": "images on loan",
       "url": "https://open.spotify.com/track/3cCwrAFdIQz8OcDRzGrHfO"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
-        "name": "\u30e2\u30fc\u30cb\u30f3\u30b0\u30fb\u30d4\u30af\u30c1\u30e3\u30fc",
-        "url": "https://open.spotify.com/album/0nwnSiW0Zeo2UnODZu1UNC"
-      },
-      "artists": [
-        {
-          "name": "Yoshio Chin Suzuki",
-          "url": "https://open.spotify.com/artist/6W8LyZnFvPHsiapMkFb1dD"
-        }
-      ],
-      "duration_ms": 306700,
-      "name": "\u30b6\u30fb\u30df\u30e9\u30fc\u30b8\u30e5",
-      "url": "https://open.spotify.com/track/1fvrnSlOdMqNTsRMzZZLSZ"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -619,6 +619,22 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
+        "name": "Crossroads",
+        "url": "https://open.spotify.com/album/2GRogOCyYN7C1UbXrZ1lO9"
+      },
+      "artists": [
+        {
+          "name": "Weatherson",
+          "url": "https://open.spotify.com/artist/3Yw7s4Nk9zXpmqgNvDZ1ky"
+        }
+      ],
+      "duration_ms": 264000,
+      "name": "Look At My Snowman",
+      "url": "https://open.spotify.com/track/4vHHYqYkDDuf8SZnraMjXV"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
         "name": "Log 22",
         "url": "https://open.spotify.com/album/5IaF1hHzkKd7QaR0rRcSxG"
       },
@@ -635,22 +651,6 @@
       "duration_ms": 170000,
       "name": "Log_20250527",
       "url": "https://open.spotify.com/track/35Y3MPX0bABnRdVHkPzLpj"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
-        "name": "Crossroads",
-        "url": "https://open.spotify.com/album/2GRogOCyYN7C1UbXrZ1lO9"
-      },
-      "artists": [
-        {
-          "name": "Weatherson",
-          "url": "https://open.spotify.com/artist/3Yw7s4Nk9zXpmqgNvDZ1ky"
-        }
-      ],
-      "duration_ms": 264000,
-      "name": "Look At My Snowman",
-      "url": "https://open.spotify.com/track/4vHHYqYkDDuf8SZnraMjXV"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -767,22 +767,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "Vanishing Footsteps in White",
-        "url": "https://open.spotify.com/album/7LCCwfwBLFbZ71JdGOcZkJ"
-      },
-      "artists": [
-        {
-          "name": "Haruhisa Tanaka",
-          "url": "https://open.spotify.com/artist/4ZTlbJ3KHGs7wuvdtouuIw"
-        }
-      ],
-      "duration_ms": 148413,
-      "name": "Vanishing Footsteps in White",
-      "url": "https://open.spotify.com/track/7lkPnzxbCOX9fPkSZlD2Sw"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "Holy",
         "url": "https://open.spotify.com/album/1lfZhvhyyBiKOctE1lKVMY"
       },
@@ -795,6 +779,22 @@
       "duration_ms": 192580,
       "name": "Simple",
       "url": "https://open.spotify.com/track/3NycsY2xkMtw46D7rlUs3v"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Hicari",
+        "url": "https://open.spotify.com/album/5N5zlunO6d2GMuQuUsEYCR"
+      },
+      "artists": [
+        {
+          "name": "Itoko Toma",
+          "url": "https://open.spotify.com/artist/3HvDJH01baTm3p6Wcqh7x7"
+        }
+      ],
+      "duration_ms": 114760,
+      "name": "Hicari",
+      "url": "https://open.spotify.com/track/5LoCraezdIDtyxCRIQdNLi"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -819,22 +819,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "Hicari",
-        "url": "https://open.spotify.com/album/5N5zlunO6d2GMuQuUsEYCR"
-      },
-      "artists": [
-        {
-          "name": "Itoko Toma",
-          "url": "https://open.spotify.com/artist/3HvDJH01baTm3p6Wcqh7x7"
-        }
-      ],
-      "duration_ms": 114760,
-      "name": "Hicari",
-      "url": "https://open.spotify.com/track/5LoCraezdIDtyxCRIQdNLi"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "Book of Life",
         "url": "https://open.spotify.com/album/7e65Zpmo09WHq49jHtx9rR"
       },
@@ -851,6 +835,22 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
+        "name": "Vanishing Footsteps in White",
+        "url": "https://open.spotify.com/album/7LCCwfwBLFbZ71JdGOcZkJ"
+      },
+      "artists": [
+        {
+          "name": "Haruhisa Tanaka",
+          "url": "https://open.spotify.com/artist/4ZTlbJ3KHGs7wuvdtouuIw"
+        }
+      ],
+      "duration_ms": 148413,
+      "name": "Vanishing Footsteps in White",
+      "url": "https://open.spotify.com/track/7lkPnzxbCOX9fPkSZlD2Sw"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
         "name": "Life After Life",
         "url": "https://open.spotify.com/album/7FCjw9Fl0Mlrsrx9yzasaJ"
       },
@@ -863,6 +863,22 @@
       "duration_ms": 232300,
       "name": "Hoshi no Jikan",
       "url": "https://open.spotify.com/track/6U2oocUrAiMp9F8k4Khaa3"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "memories of younger days (that never existed)",
+        "url": "https://open.spotify.com/album/2uOATtxzznGZMs7NXMsa8A"
+      },
+      "artists": [
+        {
+          "name": "Koshun Nakao",
+          "url": "https://open.spotify.com/artist/6VpDrxopEFg1YOqmXOdPyz"
+        }
+      ],
+      "duration_ms": 240000,
+      "name": "memories of younger days (that never existed)",
+      "url": "https://open.spotify.com/track/50BWDrzzg4I9KttMBUXoQN"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -887,22 +903,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "memories of younger days (that never existed)",
-        "url": "https://open.spotify.com/album/2uOATtxzznGZMs7NXMsa8A"
-      },
-      "artists": [
-        {
-          "name": "Koshun Nakao",
-          "url": "https://open.spotify.com/artist/6VpDrxopEFg1YOqmXOdPyz"
-        }
-      ],
-      "duration_ms": 240000,
-      "name": "memories of younger days (that never existed)",
-      "url": "https://open.spotify.com/track/50BWDrzzg4I9KttMBUXoQN"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "separated at birth",
         "url": "https://open.spotify.com/album/5N1rxL68D9q48lPfiseq0Q"
       },
@@ -919,6 +919,22 @@
       "duration_ms": 276000,
       "name": "\u30bd\u30d5\u30a1\u3067\u5922\u3092\u898b\u308b",
       "url": "https://open.spotify.com/track/3sY2TmsgA8e1dx5ZyCyJt0"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Ukatu",
+        "url": "https://open.spotify.com/album/0q439Ua2fXGsQj3ysOX0p1"
+      },
+      "artists": [
+        {
+          "name": "Michiru Aoyama",
+          "url": "https://open.spotify.com/artist/75cLQlfceOKJMop2LqS4Fu"
+        }
+      ],
+      "duration_ms": 153499,
+      "name": "orei",
+      "url": "https://open.spotify.com/track/2jq6SDNBxog4cBkAeElVjd"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -959,22 +975,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "Ukatu",
-        "url": "https://open.spotify.com/album/0q439Ua2fXGsQj3ysOX0p1"
-      },
-      "artists": [
-        {
-          "name": "Michiru Aoyama",
-          "url": "https://open.spotify.com/artist/75cLQlfceOKJMop2LqS4Fu"
-        }
-      ],
-      "duration_ms": 153499,
-      "name": "orei",
-      "url": "https://open.spotify.com/track/2jq6SDNBxog4cBkAeElVjd"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "AGATE",
         "url": "https://open.spotify.com/album/1aKgkW4UDBKdFxdHK3uYOc"
       },
@@ -987,6 +987,22 @@
       "duration_ms": 353000,
       "name": "HA\u014c",
       "url": "https://open.spotify.com/track/1eqGDIj6A7wEouPBIIJcsS"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Quietly Becoming Clear",
+        "url": "https://open.spotify.com/album/2KaoqQuKyiKKbnhgRSGNlN"
+      },
+      "artists": [
+        {
+          "name": "KENJI KIHARA",
+          "url": "https://open.spotify.com/artist/4JsGTBZYjVz58foTVKslRi"
+        }
+      ],
+      "duration_ms": 148500,
+      "name": "Quietly Becoming Clear",
+      "url": "https://open.spotify.com/track/2RQZrenY8m7XpxNV2Wkhr2"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -1019,58 +1035,6 @@
       "duration_ms": 285068,
       "name": "Westward",
       "url": "https://open.spotify.com/track/24ajN6XZ1FNb2UIfZWJljv"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
-        "name": "Quietly Becoming Clear",
-        "url": "https://open.spotify.com/album/2KaoqQuKyiKKbnhgRSGNlN"
-      },
-      "artists": [
-        {
-          "name": "KENJI KIHARA",
-          "url": "https://open.spotify.com/artist/4JsGTBZYjVz58foTVKslRi"
-        }
-      ],
-      "duration_ms": 148500,
-      "name": "Quietly Becoming Clear",
-      "url": "https://open.spotify.com/track/2RQZrenY8m7XpxNV2Wkhr2"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
-        "name": "Memoride 2",
-        "url": "https://open.spotify.com/album/4w9R8sopCqODkiYw6ZhdMz"
-      },
-      "artists": [
-        {
-          "name": "Cwondo",
-          "url": "https://open.spotify.com/artist/4lX2EFNI67U8lCqy83W64Z"
-        }
-      ],
-      "duration_ms": 98595,
-      "name": "Toki",
-      "url": "https://open.spotify.com/track/0ReWX0v7kFY6ZI50RYv1fU"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
-        "name": "Familial Tones",
-        "url": "https://open.spotify.com/album/1xFKbhp8x5fuK59GwdG8Rd"
-      },
-      "artists": [
-        {
-          "name": "Hollie Kenniff",
-          "url": "https://open.spotify.com/artist/5jz9oievmO3hrSV0XOxHHS"
-        },
-        {
-          "name": "Kazuma Okabayashi",
-          "url": "https://open.spotify.com/artist/5wERxGUf4rAPnGdfLDrewa"
-        }
-      ],
-      "duration_ms": 246518,
-      "name": "Familial Tones",
-      "url": "https://open.spotify.com/track/3qM7XZwkDp7pKZtaSJynZq"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -1111,6 +1075,42 @@
       "duration_ms": 256000,
       "name": "Sailing",
       "url": "https://open.spotify.com/track/2iH5SjBAHse4EaO69JbXLf"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Memoride 2",
+        "url": "https://open.spotify.com/album/4w9R8sopCqODkiYw6ZhdMz"
+      },
+      "artists": [
+        {
+          "name": "Cwondo",
+          "url": "https://open.spotify.com/artist/4lX2EFNI67U8lCqy83W64Z"
+        }
+      ],
+      "duration_ms": 98595,
+      "name": "Toki",
+      "url": "https://open.spotify.com/track/0ReWX0v7kFY6ZI50RYv1fU"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Familial Tones",
+        "url": "https://open.spotify.com/album/1xFKbhp8x5fuK59GwdG8Rd"
+      },
+      "artists": [
+        {
+          "name": "Hollie Kenniff",
+          "url": "https://open.spotify.com/artist/5jz9oievmO3hrSV0XOxHHS"
+        },
+        {
+          "name": "Kazuma Okabayashi",
+          "url": "https://open.spotify.com/artist/5wERxGUf4rAPnGdfLDrewa"
+        }
+      ],
+      "duration_ms": 246518,
+      "name": "Familial Tones",
+      "url": "https://open.spotify.com/track/3qM7XZwkDp7pKZtaSJynZq"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -1219,38 +1219,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "DANZINDAN-POJIDON (New Master Edition)",
-        "url": "https://open.spotify.com/album/5pOZiyJq4YQcTLkV3TyFjX"
-      },
-      "artists": [
-        {
-          "name": "INOYAMALAND",
-          "url": "https://open.spotify.com/artist/3nYCvyP4RxuKyEKygqxWHy"
-        }
-      ],
-      "duration_ms": 155533,
-      "name": "8\u30fb31",
-      "url": "https://open.spotify.com/track/5MBJ5sufk0wQdkmLMUmv5Q"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
-        "name": "Signal",
-        "url": "https://open.spotify.com/album/6Hyis4NZ5UUXohlXaB2ia6"
-      },
-      "artists": [
-        {
-          "name": "Koshun Nakao",
-          "url": "https://open.spotify.com/artist/6VpDrxopEFg1YOqmXOdPyz"
-        }
-      ],
-      "duration_ms": 244800,
-      "name": "Signal",
-      "url": "https://open.spotify.com/track/5CcPj0blox3jKcKagc3ljI"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "Mu",
         "url": "https://open.spotify.com/album/0cArAePIURFrsTkGfAF2FO"
       },
@@ -1279,6 +1247,38 @@
       "duration_ms": 515493,
       "name": "Still Sky",
       "url": "https://open.spotify.com/track/4O8E7XRXOp8TpqRUYsv0Q9"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "DANZINDAN-POJIDON (New Master Edition)",
+        "url": "https://open.spotify.com/album/5pOZiyJq4YQcTLkV3TyFjX"
+      },
+      "artists": [
+        {
+          "name": "INOYAMALAND",
+          "url": "https://open.spotify.com/artist/3nYCvyP4RxuKyEKygqxWHy"
+        }
+      ],
+      "duration_ms": 155533,
+      "name": "8\u30fb31",
+      "url": "https://open.spotify.com/track/5MBJ5sufk0wQdkmLMUmv5Q"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Signal",
+        "url": "https://open.spotify.com/album/6Hyis4NZ5UUXohlXaB2ia6"
+      },
+      "artists": [
+        {
+          "name": "Koshun Nakao",
+          "url": "https://open.spotify.com/artist/6VpDrxopEFg1YOqmXOdPyz"
+        }
+      ],
+      "duration_ms": 244800,
+      "name": "Signal",
+      "url": "https://open.spotify.com/track/5CcPj0blox3jKcKagc3ljI"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -1539,22 +1539,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "Electric Sheep for Sleep",
-        "url": "https://open.spotify.com/album/19heNMLzqgSObcS3c4QHVU"
-      },
-      "artists": [
-        {
-          "name": "Calm",
-          "url": "https://open.spotify.com/artist/2WQ75gaXBzFIIF54BDJXDv"
-        }
-      ],
-      "duration_ms": 1254000,
-      "name": "Electric Sheep for Sleep (Minimal Nature Mix)",
-      "url": "https://open.spotify.com/track/4kGHvymHtM04grLiFwDHIU"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "On the Motion of Fortune",
         "url": "https://open.spotify.com/album/5ZuAyNPLSVwjUHKaOoD7JZ"
       },
@@ -1567,6 +1551,22 @@
       "duration_ms": 426693,
       "name": "The Breath That Precedes Light",
       "url": "https://open.spotify.com/track/5I9csQLzfT16RQUYRr8Xr5"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Electric Sheep for Sleep",
+        "url": "https://open.spotify.com/album/19heNMLzqgSObcS3c4QHVU"
+      },
+      "artists": [
+        {
+          "name": "Calm",
+          "url": "https://open.spotify.com/artist/2WQ75gaXBzFIIF54BDJXDv"
+        }
+      ],
+      "duration_ms": 1254000,
+      "name": "Electric Sheep for Sleep (Minimal Nature Mix)",
+      "url": "https://open.spotify.com/track/4kGHvymHtM04grLiFwDHIU"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -1619,22 +1619,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "Meditate Tree",
-        "url": "https://open.spotify.com/album/07dwyiZBrQmoaQvOolbHI5"
-      },
-      "artists": [
-        {
-          "name": "KENJI KIHARA",
-          "url": "https://open.spotify.com/artist/4JsGTBZYjVz58foTVKslRi"
-        }
-      ],
-      "duration_ms": 169411,
-      "name": "Meditate Tree",
-      "url": "https://open.spotify.com/track/3UrXhetqxfROItPT6URWHb"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "Resonance Warfront",
         "url": "https://open.spotify.com/album/7tSDHpx85d1jquRuro8aQG"
       },
@@ -1647,6 +1631,22 @@
       "duration_ms": 266973,
       "name": "ORIGIN OF HUM",
       "url": "https://open.spotify.com/track/3dhASweBAUqoalCaROi97S"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Meditate Tree",
+        "url": "https://open.spotify.com/album/07dwyiZBrQmoaQvOolbHI5"
+      },
+      "artists": [
+        {
+          "name": "KENJI KIHARA",
+          "url": "https://open.spotify.com/artist/4JsGTBZYjVz58foTVKslRi"
+        }
+      ],
+      "duration_ms": 169411,
+      "name": "Meditate Tree",
+      "url": "https://open.spotify.com/track/3UrXhetqxfROItPT6URWHb"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -1671,22 +1671,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "\u9e7f\u306e\u56fd\u30aa\u30ea\u30b8\u30ca\u30eb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af",
-        "url": "https://open.spotify.com/album/46XuuEnSzH2DtKOPaYWYZM"
-      },
-      "artists": [
-        {
-          "name": "Marihiko Hara",
-          "url": "https://open.spotify.com/artist/16EpmlbvM3Zh46GMfxyunm"
-        }
-      ],
-      "duration_ms": 163506,
-      "name": "\u751f\u304d\u795e",
-      "url": "https://open.spotify.com/track/58ukcEr7H33hdjy4a6WMED"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "Oto No Wa: Selected Sounds of Japan 1988-2018",
         "url": "https://open.spotify.com/album/6u6zXpuGoDl7xJfUK49WVn"
       },
@@ -1699,6 +1683,22 @@
       "duration_ms": 351313,
       "name": "Sealed",
       "url": "https://open.spotify.com/track/3nagQKjvGa9hhVHGmFzFdC"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "\u9e7f\u306e\u56fd\u30aa\u30ea\u30b8\u30ca\u30eb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af",
+        "url": "https://open.spotify.com/album/46XuuEnSzH2DtKOPaYWYZM"
+      },
+      "artists": [
+        {
+          "name": "Marihiko Hara",
+          "url": "https://open.spotify.com/artist/16EpmlbvM3Zh46GMfxyunm"
+        }
+      ],
+      "duration_ms": 163506,
+      "name": "\u751f\u304d\u795e",
+      "url": "https://open.spotify.com/track/58ukcEr7H33hdjy4a6WMED"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -1735,6 +1735,22 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
+        "name": "World Standard II (2021 Remastered)",
+        "url": "https://open.spotify.com/album/5bfEOTKHIu0ECorUAIog9D"
+      },
+      "artists": [
+        {
+          "name": "\u30ef\u30fc\u30eb\u30c9\u30b9\u30bf\u30f3\u30c0\u30fc\u30c9",
+          "url": "https://open.spotify.com/artist/5RptDaZ5MAjH5IYykyt3DI"
+        }
+      ],
+      "duration_ms": 302906,
+      "name": "Celeste = Sky Blue",
+      "url": "https://open.spotify.com/track/77AxYrrtLw02YTBZvSvota"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
         "name": "After the Silence",
         "url": "https://open.spotify.com/album/6Vv3N7JnzTBBlwdxy3eb2E"
       },
@@ -1755,18 +1771,34 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "World Standard II (2021 Remastered)",
-        "url": "https://open.spotify.com/album/5bfEOTKHIu0ECorUAIog9D"
+        "name": "Book of Life",
+        "url": "https://open.spotify.com/album/7e65Zpmo09WHq49jHtx9rR"
       },
       "artists": [
         {
-          "name": "\u30ef\u30fc\u30eb\u30c9\u30b9\u30bf\u30f3\u30c0\u30fc\u30c9",
-          "url": "https://open.spotify.com/artist/5RptDaZ5MAjH5IYykyt3DI"
+          "name": "Masayoshi Fujita",
+          "url": "https://open.spotify.com/artist/6rp6bzwzVN7UtQVO6ld2vT"
         }
       ],
-      "duration_ms": 302906,
-      "name": "Celeste = Sky Blue",
-      "url": "https://open.spotify.com/track/77AxYrrtLw02YTBZvSvota"
+      "duration_ms": 264035,
+      "name": "It's Magical",
+      "url": "https://open.spotify.com/track/2x0KhigomZpvr9rGtCexgu"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Void XXII",
+        "url": "https://open.spotify.com/album/7kglN4QQK5KVbotPVHpkYQ"
+      },
+      "artists": [
+        {
+          "name": "Chihei Hatakeyama",
+          "url": "https://open.spotify.com/artist/4G1ZsxfEEztbE1VcnNInPg"
+        }
+      ],
+      "duration_ms": 316633,
+      "name": "A Light Snow",
+      "url": "https://open.spotify.com/track/2eEvzoLyLK6OVlegteDtiJ"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -1783,22 +1815,6 @@
       "duration_ms": 96000,
       "name": "BLUR",
       "url": "https://open.spotify.com/track/7sLkdm1CIDfTIFizosBODL"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
-        "name": "Book of Life",
-        "url": "https://open.spotify.com/album/7e65Zpmo09WHq49jHtx9rR"
-      },
-      "artists": [
-        {
-          "name": "Masayoshi Fujita",
-          "url": "https://open.spotify.com/artist/6rp6bzwzVN7UtQVO6ld2vT"
-        }
-      ],
-      "duration_ms": 264035,
-      "name": "It's Magical",
-      "url": "https://open.spotify.com/track/2x0KhigomZpvr9rGtCexgu"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -1835,22 +1851,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "Void XXII",
-        "url": "https://open.spotify.com/album/7kglN4QQK5KVbotPVHpkYQ"
-      },
-      "artists": [
-        {
-          "name": "Chihei Hatakeyama",
-          "url": "https://open.spotify.com/artist/4G1ZsxfEEztbE1VcnNInPg"
-        }
-      ],
-      "duration_ms": 316633,
-      "name": "A Light Snow",
-      "url": "https://open.spotify.com/track/2eEvzoLyLK6OVlegteDtiJ"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "My Story, The Buraku Story (An Original Soundtrack)",
         "url": "https://open.spotify.com/album/3xPYYJCZLvg3LpjK2xWVrP"
       },
@@ -1867,22 +1867,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "\u30e1\u30f3\u30bf\u30eb\u30c8\u30ec\u30fc\u30ca\u30fc\u304c\u3059\u3059\u3081\u308b\u4e0d\u5b89\u89e3\u6d88\u3001\u5b89\u7720\u30d2\u30fc\u30ea\u30f3\u30b0 \u301c\u81ea\u7136\u3068\u3064\u306a\u304c\u308b\u97f3\u697d\u301c",
-        "url": "https://open.spotify.com/album/2ybjutfqiEx8u3QZ5XfJ17"
-      },
-      "artists": [
-        {
-          "name": "CROIX HEALING",
-          "url": "https://open.spotify.com/artist/39HJmpxQWml7ofyV5jxluG"
-        }
-      ],
-      "duration_ms": 312272,
-      "name": "\u68ee\u306e\u3056\u308f\u3081\u304d",
-      "url": "https://open.spotify.com/track/13Qy7Tjeiwv8lHK6zI8Bpj"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "beyond the dunes",
         "url": "https://open.spotify.com/album/3keWVIaJXXrmXpzJY7kzhv"
       },
@@ -1895,6 +1879,22 @@
       "duration_ms": 181433,
       "name": "beyond the dunes",
       "url": "https://open.spotify.com/track/5d6dRRuxKldNHO2vbPzgME"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "\u30e1\u30f3\u30bf\u30eb\u30c8\u30ec\u30fc\u30ca\u30fc\u304c\u3059\u3059\u3081\u308b\u4e0d\u5b89\u89e3\u6d88\u3001\u5b89\u7720\u30d2\u30fc\u30ea\u30f3\u30b0 \u301c\u81ea\u7136\u3068\u3064\u306a\u304c\u308b\u97f3\u697d\u301c",
+        "url": "https://open.spotify.com/album/2ybjutfqiEx8u3QZ5XfJ17"
+      },
+      "artists": [
+        {
+          "name": "CROIX HEALING",
+          "url": "https://open.spotify.com/artist/39HJmpxQWml7ofyV5jxluG"
+        }
+      ],
+      "duration_ms": 312272,
+      "name": "\u68ee\u306e\u3056\u308f\u3081\u304d",
+      "url": "https://open.spotify.com/track/13Qy7Tjeiwv8lHK6zI8Bpj"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -1951,6 +1951,22 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
+        "name": "Depthscape",
+        "url": "https://open.spotify.com/album/2O9pHcHjZhM1ij6FsnXhDK"
+      },
+      "artists": [
+        {
+          "name": "iu takahashi",
+          "url": "https://open.spotify.com/artist/4UlECRY6JKXwdnZH6ESGuZ"
+        }
+      ],
+      "duration_ms": 616000,
+      "name": "Sen",
+      "url": "https://open.spotify.com/track/6Dx6G9i7t0OzSCRr6lUV7p"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
         "name": "June Love",
         "url": "https://open.spotify.com/album/6oRyG7AD7eUaZijBTBYkRO"
       },
@@ -1967,18 +1983,18 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "Depthscape",
-        "url": "https://open.spotify.com/album/2O9pHcHjZhM1ij6FsnXhDK"
+        "name": "ease",
+        "url": "https://open.spotify.com/album/2SIYEfjIPKkJ2NnfJg8ARL"
       },
       "artists": [
         {
-          "name": "iu takahashi",
-          "url": "https://open.spotify.com/artist/4UlECRY6JKXwdnZH6ESGuZ"
+          "name": "Seizan Ishigaki",
+          "url": "https://open.spotify.com/artist/2YVKRBTfIy4rKoqpwzkbO0"
         }
       ],
-      "duration_ms": 616000,
-      "name": "Sen",
-      "url": "https://open.spotify.com/track/6Dx6G9i7t0OzSCRr6lUV7p"
+      "duration_ms": 170242,
+      "name": "ease",
+      "url": "https://open.spotify.com/track/06pU69J6u4taE4LK9ku2vb"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -2047,22 +2063,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "Morning Mist",
-        "url": "https://open.spotify.com/album/6DSREoxamd9J97NEA1Gnsz"
-      },
-      "artists": [
-        {
-          "name": "Koji Ishikura",
-          "url": "https://open.spotify.com/artist/53sLrXzxyCQ8ODetySQpzV"
-        }
-      ],
-      "duration_ms": 146253,
-      "name": "Morning Mist",
-      "url": "https://open.spotify.com/track/6cZv571156wWIK7aipPFR3"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "calling (slowed + reverb)",
         "url": "https://open.spotify.com/album/4vFKA0J6HRON1Bl3SMKppg"
       },
@@ -2079,34 +2079,18 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "ease",
-        "url": "https://open.spotify.com/album/2SIYEfjIPKkJ2NnfJg8ARL"
+        "name": "Morning Mist",
+        "url": "https://open.spotify.com/album/6DSREoxamd9J97NEA1Gnsz"
       },
       "artists": [
         {
-          "name": "Seizan Ishigaki",
-          "url": "https://open.spotify.com/artist/2YVKRBTfIy4rKoqpwzkbO0"
+          "name": "Koji Ishikura",
+          "url": "https://open.spotify.com/artist/53sLrXzxyCQ8ODetySQpzV"
         }
       ],
-      "duration_ms": 170242,
-      "name": "ease",
-      "url": "https://open.spotify.com/track/06pU69J6u4taE4LK9ku2vb"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
-        "name": "quiet moment",
-        "url": "https://open.spotify.com/album/6rJbWaf04rla03SqsZaAWZ"
-      },
-      "artists": [
-        {
-          "name": "Masafumi Teruyama",
-          "url": "https://open.spotify.com/artist/7JvohrvesZBdTIDC2r1n7P"
-        }
-      ],
-      "duration_ms": 177120,
-      "name": "quiet moment",
-      "url": "https://open.spotify.com/track/6M28w58efsT5tJvp3ZJxfY"
+      "duration_ms": 146253,
+      "name": "Morning Mist",
+      "url": "https://open.spotify.com/track/6cZv571156wWIK7aipPFR3"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -2131,18 +2115,18 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "Planet",
-        "url": "https://open.spotify.com/album/1xoFs7J2CsodEOhBEUM3tE"
+        "name": "quiet moment",
+        "url": "https://open.spotify.com/album/6rJbWaf04rla03SqsZaAWZ"
       },
       "artists": [
         {
-          "name": "Oowets",
-          "url": "https://open.spotify.com/artist/69Sz50VcHwDhkDqqYawJDo"
+          "name": "Masafumi Teruyama",
+          "url": "https://open.spotify.com/artist/7JvohrvesZBdTIDC2r1n7P"
         }
       ],
-      "duration_ms": 205090,
-      "name": "Planet",
-      "url": "https://open.spotify.com/track/33gZGbCutucohDi5fkTUsq"
+      "duration_ms": 177120,
+      "name": "quiet moment",
+      "url": "https://open.spotify.com/track/6M28w58efsT5tJvp3ZJxfY"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -2159,6 +2143,22 @@
       "duration_ms": 195055,
       "name": "The Taste Blends in",
       "url": "https://open.spotify.com/track/08JSkuAqcWuqX2QHgCxcnG"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Planet",
+        "url": "https://open.spotify.com/album/1xoFs7J2CsodEOhBEUM3tE"
+      },
+      "artists": [
+        {
+          "name": "Oowets",
+          "url": "https://open.spotify.com/artist/69Sz50VcHwDhkDqqYawJDo"
+        }
+      ],
+      "duration_ms": 205090,
+      "name": "Planet",
+      "url": "https://open.spotify.com/track/33gZGbCutucohDi5fkTUsq"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -2195,38 +2195,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "Origami Rework",
-        "url": "https://open.spotify.com/album/6sb6CRPwYwl3HuHlJstQS3"
-      },
-      "artists": [
-        {
-          "name": "Haruhisa Tanaka",
-          "url": "https://open.spotify.com/artist/4ZTlbJ3KHGs7wuvdtouuIw"
-        }
-      ],
-      "duration_ms": 185800,
-      "name": "Origami Rework",
-      "url": "https://open.spotify.com/track/6O1SMGwmO1cfTaZQss2Th5"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
-        "name": "Portal to the Universe",
-        "url": "https://open.spotify.com/album/0Z6i2qoxkwZN8CObOHhVzG"
-      },
-      "artists": [
-        {
-          "name": "Masayoshi Fujita",
-          "url": "https://open.spotify.com/artist/6rp6bzwzVN7UtQVO6ld2vT"
-        }
-      ],
-      "duration_ms": 449745,
-      "name": "Portal to the Universe",
-      "url": "https://open.spotify.com/track/2W6TK3VDDnSEfBZ9hX631L"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "Stratum",
         "url": "https://open.spotify.com/album/1L8PEIE6EXJn1MUDHFpYVU"
       },
@@ -2239,6 +2207,22 @@
       "duration_ms": 152295,
       "name": "Stratum",
       "url": "https://open.spotify.com/track/4vvatPD7Puf1cAZDTCIPdR"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Origami Rework",
+        "url": "https://open.spotify.com/album/6sb6CRPwYwl3HuHlJstQS3"
+      },
+      "artists": [
+        {
+          "name": "Haruhisa Tanaka",
+          "url": "https://open.spotify.com/artist/4ZTlbJ3KHGs7wuvdtouuIw"
+        }
+      ],
+      "duration_ms": 185800,
+      "name": "Origami Rework",
+      "url": "https://open.spotify.com/track/6O1SMGwmO1cfTaZQss2Th5"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -2271,6 +2255,22 @@
       "duration_ms": 194000,
       "name": "light seeing 3-3",
       "url": "https://open.spotify.com/track/4g075PjQ7O0idXks99Z64A"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Portal to the Universe",
+        "url": "https://open.spotify.com/album/0Z6i2qoxkwZN8CObOHhVzG"
+      },
+      "artists": [
+        {
+          "name": "Masayoshi Fujita",
+          "url": "https://open.spotify.com/artist/6rp6bzwzVN7UtQVO6ld2vT"
+        }
+      ],
+      "duration_ms": 449745,
+      "name": "Portal to the Universe",
+      "url": "https://open.spotify.com/track/2W6TK3VDDnSEfBZ9hX631L"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -2323,22 +2323,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "Ley",
-        "url": "https://open.spotify.com/album/2PATaU6gBhiovCPZriSexq"
-      },
-      "artists": [
-        {
-          "name": "Yasutaka Okada",
-          "url": "https://open.spotify.com/artist/0zusZBbK9iV4XdhC77Ai8S"
-        }
-      ],
-      "duration_ms": 291818,
-      "name": "Ley",
-      "url": "https://open.spotify.com/track/6KY33JhZ06PP1gyuDdXGRM"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "blue hour",
         "url": "https://open.spotify.com/album/61c0a4Nr3QEbY2Gw1EJlEt"
       },
@@ -2351,6 +2335,22 @@
       "duration_ms": 166784,
       "name": "blue hour",
       "url": "https://open.spotify.com/track/6R1IuXVaMVytfMQz4bY0DQ"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "Ley",
+        "url": "https://open.spotify.com/album/2PATaU6gBhiovCPZriSexq"
+      },
+      "artists": [
+        {
+          "name": "Yasutaka Okada",
+          "url": "https://open.spotify.com/artist/0zusZBbK9iV4XdhC77Ai8S"
+        }
+      ],
+      "duration_ms": 291818,
+      "name": "Ley",
+      "url": "https://open.spotify.com/track/6KY33JhZ06PP1gyuDdXGRM"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -2371,22 +2371,6 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "Brilliant 2.0",
-        "url": "https://open.spotify.com/album/2d0UpDlqEib3e93cQF4l7R"
-      },
-      "artists": [
-        {
-          "name": "Haruhisa Tanaka",
-          "url": "https://open.spotify.com/artist/4ZTlbJ3KHGs7wuvdtouuIw"
-        }
-      ],
-      "duration_ms": 160346,
-      "name": "Brilliant 2.0",
-      "url": "https://open.spotify.com/track/59HdINjnHVrnyUPoPzfgzP"
-    },
-    {
-      "added_at": "2026-11-15 14:21:05",
-      "album": {
         "name": "splashes of ink / yours to give",
         "url": "https://open.spotify.com/album/5CnrS3T44HOFOF98wfncUj"
       },
@@ -2403,18 +2387,38 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "\u63fa\u8569\u3046\u65e5\u3005\u306b\u6ce2",
-        "url": "https://open.spotify.com/album/3u4Dh0WLlZKYQXhMha36us"
+        "name": "Brilliant 2.0",
+        "url": "https://open.spotify.com/album/2d0UpDlqEib3e93cQF4l7R"
       },
       "artists": [
         {
-          "name": "AYG",
-          "url": "https://open.spotify.com/artist/7w9gDceqJGG2K8XBAiDhZu"
+          "name": "Haruhisa Tanaka",
+          "url": "https://open.spotify.com/artist/4ZTlbJ3KHGs7wuvdtouuIw"
         }
       ],
-      "duration_ms": 264752,
-      "name": "\u63fa\u8569\u3046\u65e5\u3005\u306b\u6ce2",
-      "url": "https://open.spotify.com/track/4LZx2cXjhOyZwCZhFCJDpK"
+      "duration_ms": 160346,
+      "name": "Brilliant 2.0",
+      "url": "https://open.spotify.com/track/59HdINjnHVrnyUPoPzfgzP"
+    },
+    {
+      "added_at": "2026-11-15 14:21:05",
+      "album": {
+        "name": "northern wind",
+        "url": "https://open.spotify.com/album/4VtWQBNxhE2xkgiaznyrgD"
+      },
+      "artists": [
+        {
+          "name": "Seizan Ishigaki",
+          "url": "https://open.spotify.com/artist/2YVKRBTfIy4rKoqpwzkbO0"
+        },
+        {
+          "name": "Hideyuki Mochizuki",
+          "url": "https://open.spotify.com/artist/4gFTtS1ENHeqBDs5UtJvQv"
+        }
+      ],
+      "duration_ms": 179251,
+      "name": "les cinqui\u00e8me altern\u00e9es",
+      "url": "https://open.spotify.com/track/0QPPyF3YNaFcsAgr3TXm68"
     },
     {
       "added_at": "2026-11-15 14:21:05",
@@ -2455,22 +2459,18 @@
     {
       "added_at": "2026-11-15 14:21:05",
       "album": {
-        "name": "northern wind",
-        "url": "https://open.spotify.com/album/4VtWQBNxhE2xkgiaznyrgD"
+        "name": "\u63fa\u8569\u3046\u65e5\u3005\u306b\u6ce2",
+        "url": "https://open.spotify.com/album/3u4Dh0WLlZKYQXhMha36us"
       },
       "artists": [
         {
-          "name": "Seizan Ishigaki",
-          "url": "https://open.spotify.com/artist/2YVKRBTfIy4rKoqpwzkbO0"
-        },
-        {
-          "name": "Hideyuki Mochizuki",
-          "url": "https://open.spotify.com/artist/4gFTtS1ENHeqBDs5UtJvQv"
+          "name": "AYG",
+          "url": "https://open.spotify.com/artist/7w9gDceqJGG2K8XBAiDhZu"
         }
       ],
-      "duration_ms": 179251,
-      "name": "les cinqui\u00e8me altern\u00e9es",
-      "url": "https://open.spotify.com/track/0QPPyF3YNaFcsAgr3TXm68"
+      "duration_ms": 264752,
+      "name": "\u63fa\u8569\u3046\u65e5\u3005\u306b\u6ce2",
+      "url": "https://open.spotify.com/track/4LZx2cXjhOyZwCZhFCJDpK"
     },
     {
       "added_at": "2026-11-15 14:21:05",

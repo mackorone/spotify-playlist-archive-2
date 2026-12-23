@@ -1,6 +1,6 @@
 {
   "description": "Beste Nederlandstalige songs uit de 00's. Cover: Guus Meeuwis",
-  "num_followers": 53653,
+  "num_followers": 53666,
   "original_name": "00's Nederlandstalig",
   "owner": {
     "name": "Spotify",
@@ -263,22 +263,6 @@
     {
       "added_at": "2020-02-10 14:27:21",
       "album": {
-        "name": "Dicht bij jou",
-        "url": "https://open.spotify.com/album/4yy5Ku8m6RLG7T2oReQWIe"
-      },
-      "artists": [
-        {
-          "name": "Frans Bauer",
-          "url": "https://open.spotify.com/artist/0v4CvkMzWBQ1wZIMl2BqQW"
-        }
-      ],
-      "duration_ms": 198813,
-      "name": "Heb Je Even Voor Mij",
-      "url": "https://open.spotify.com/track/7B78M515588woNjQFBdGcJ"
-    },
-    {
-      "added_at": "2020-02-10 14:27:21",
-      "album": {
         "name": "Onvoorspelbaar",
         "url": "https://open.spotify.com/album/222CHh4D7v0n6vgyYOz67w"
       },
@@ -291,6 +275,22 @@
       "duration_ms": 268866,
       "name": "Hart Van Mijn Gevoel",
       "url": "https://open.spotify.com/track/75og56sR5lahWgyRyhag5w"
+    },
+    {
+      "added_at": "2020-02-10 14:27:21",
+      "album": {
+        "name": "Dicht bij jou",
+        "url": "https://open.spotify.com/album/4yy5Ku8m6RLG7T2oReQWIe"
+      },
+      "artists": [
+        {
+          "name": "Frans Bauer",
+          "url": "https://open.spotify.com/artist/0v4CvkMzWBQ1wZIMl2BqQW"
+        }
+      ],
+      "duration_ms": 198813,
+      "name": "Heb Je Even Voor Mij",
+      "url": "https://open.spotify.com/track/7B78M515588woNjQFBdGcJ"
     },
     {
       "added_at": "2020-02-10 14:27:21",
@@ -429,22 +429,6 @@
       "url": "https://open.spotify.com/track/3w0op8UIfndZVmTiQzo4z1"
     },
     {
-      "added_at": "2020-02-10 14:27:21",
-      "album": {
-        "name": "My Way - The Hits",
-        "url": "https://open.spotify.com/album/17byQ9D5BJbBWK6VT6BgGD"
-      },
-      "artists": [
-        {
-          "name": "Herman Brood",
-          "url": "https://open.spotify.com/artist/2wFgBXIgWwnxTU1UsgtGSq"
-        }
-      ],
-      "duration_ms": 283293,
-      "name": "My Way",
-      "url": "https://open.spotify.com/track/2PSAQqjeeDG3QKWv8Jaiz5"
-    },
-    {
       "added_at": "2021-11-22 15:25:46",
       "album": {
         "name": "Muzikanten Dansen Niet",
@@ -459,6 +443,22 @@
       "duration_ms": 199186,
       "name": "Dat Zou Mooi Zijn",
       "url": "https://open.spotify.com/track/0GkwHMM9VGkIf3d6mJqZdp"
+    },
+    {
+      "added_at": "2020-02-10 14:27:21",
+      "album": {
+        "name": "My Way - The Hits",
+        "url": "https://open.spotify.com/album/17byQ9D5BJbBWK6VT6BgGD"
+      },
+      "artists": [
+        {
+          "name": "Herman Brood",
+          "url": "https://open.spotify.com/artist/2wFgBXIgWwnxTU1UsgtGSq"
+        }
+      ],
+      "duration_ms": 283293,
+      "name": "My Way",
+      "url": "https://open.spotify.com/track/2PSAQqjeeDG3QKWv8Jaiz5"
     },
     {
       "added_at": "2020-02-10 14:27:21",
@@ -772,9 +772,9 @@
           "url": "https://open.spotify.com/artist/72qVrKXRp9GeFQOesj0Pmv"
         }
       ],
-      "duration_ms": 205653,
-      "name": "Tranen Gelachen",
-      "url": "https://open.spotify.com/track/31TZG9ivW7nWl14OWVoCak"
+      "duration_ms": 267320,
+      "name": "De Weg",
+      "url": "https://open.spotify.com/track/635SzX3i16N8h7Ry8pl8Re"
     },
     {
       "added_at": "2020-02-10 14:27:21",

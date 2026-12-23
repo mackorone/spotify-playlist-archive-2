@@ -4,7 +4,7 @@
 
 > J\-Rock acts who have broken the border and are making global impact\.   Cover: Yogee New Waves
 
-1,783 songs - 4 day 20 hr 3 min
+1,785 songs - 4 day 20 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -521,6 +521,7 @@
 | [Let's go down the street](https://open.spotify.com/track/4PwtVSYLSDfGLE2kLMOKgq) | [The Street Sliders](https://open.spotify.com/artist/43mXZl6wvWIa0ktQXFgTd6) | [The LEGEND](https://open.spotify.com/album/6tvgmGIg2Px1PAfpIWmMVR) | 4:18 | 2023-03-21 | 2023-03-23 |
 | [Let's go down the street](https://open.spotify.com/track/09AwmUuIDnRtpCMVqRXUM3) | [The Street Sliders](https://open.spotify.com/artist/43mXZl6wvWIa0ktQXFgTd6) | [On The Street Again \-The Street Sliders Tribute & Origin\- \(Origin\)](https://open.spotify.com/album/3vzmgpfnvNOmxiO7WYCaOM) | 4:20 | 2023-03-21 | 2023-04-20 |
 | [Let\-Me\-Ct](https://open.spotify.com/track/3ngtrhmGeRjWjjEciYZKZ2) | [aldo van eyck](https://open.spotify.com/artist/0f0NPoMq6pvtisxkGo9uJ0) | [Berlin/Brass / Let\-Me\-Ct](https://open.spotify.com/album/1UaA5Fo3QgFqpdmDKPwvtb) | 2:35 | 2026-02-17 | 2026-04-08 |
+| [Liar](https://open.spotify.com/track/2Z8MhHrvVZrLYUuHLHjDDO) | [Sezko](https://open.spotify.com/artist/23nBdACF9zHkfIGpuTNshj) | [Liar](https://open.spotify.com/album/3yJ4Sz1SWvIlF0WijxUR7s) | 2:49 | 2026-12-22 |  |
 | [Light and Darkness](https://open.spotify.com/track/0olkiWqNuL76Zul02kqS0o) | [BABYMETAL](https://open.spotify.com/artist/630wzNP2OL7fl4Xl0GnMWq) | [Light and Darkness](https://open.spotify.com/album/3WDhH38G6iRALKLUjM20VL) | 4:04 | 2023-02-23 | 2023-03-27 |
 | [Light and Darkness](https://open.spotify.com/track/12dYN0rS95O37qxZh3pOLV) | [BABYMETAL](https://open.spotify.com/artist/630wzNP2OL7fl4Xl0GnMWq) | [THE OTHER ONE](https://open.spotify.com/album/0gboAM5pPE6N4WBgCmq70t) | 4:04 | 2023-03-28 | 2023-08-18 |
 | [Light It Up](https://open.spotify.com/track/27H9AHFWDxMjxbUzIAzqwg) | [SiM](https://open.spotify.com/artist/2BM933ADIluGGrPBOhPgIt) | [Light It Up](https://open.spotify.com/album/0uAuIWSSbAmIxK4omHsljd) | 3:10 | 2022-09-08 | 2022-11-02 |
@@ -594,7 +595,7 @@
 | [mild days](https://open.spotify.com/track/4EG6dnqnMVABq5CQPUIOAJ) | [Hitsujibungaku](https://open.spotify.com/artist/6S8w5rLsEwjN21jQeRES0n) | [mild days](https://open.spotify.com/album/5GYDVu9X4VAMW3f4I4rdKd) | 3:08 | 2025-05-13 | 2025-10-01 |
 | [MIRACLE](https://open.spotify.com/track/23sOhYGOBDdnnpXJslCY34) | [THE DO DO DO's](https://open.spotify.com/artist/5yAxOqAbqowFFsPzxTB1U2) | [MIRACLE](https://open.spotify.com/album/3pdpwCNahSImEVesRZWdZJ) | 2:55 | 2026-02-17 | 2026-02-25 |
 | [Mirage](https://open.spotify.com/track/24B1pivOBr5KpJbwwIS05q) | [Cornelius](https://open.spotify.com/artist/2vJObElaIZWYDLpiXiJMo9) | [Dream in Dream](https://open.spotify.com/album/55pmZFcK0E5yTcAqvs26qX) | 4:27 | 2023-06-27 | 2023-07-12 |
-| [Miragem](https://open.spotify.com/track/7zVG6NZ0WbHa8lbNyUaiAu) | [SUGIZO](https://open.spotify.com/artist/6crEqOlFP6no2flmuas6P7), [松尾レミ](https://open.spotify.com/artist/7cetyEh2qBcnsM5qnDFajk) | [Miragem](https://open.spotify.com/album/0r1ileMiTdIDwhFi13yGPD) | 5:32 | 2026-12-15 |  |
+| [Miragem](https://open.spotify.com/track/7zVG6NZ0WbHa8lbNyUaiAu) | [SUGIZO](https://open.spotify.com/artist/6crEqOlFP6no2flmuas6P7), [松尾レミ](https://open.spotify.com/artist/7cetyEh2qBcnsM5qnDFajk) | [Miragem](https://open.spotify.com/album/0r1ileMiTdIDwhFi13yGPD) | 5:32 | 2026-12-15 | 2026-12-23 |
 | [Miraino Uta \- 2023 Master](https://open.spotify.com/track/4hx8WgEJQOIcXflbmK3xRW) | [Kazuya Yoshii](https://open.spotify.com/artist/4tgnOBWTNWUtp3uhUiLCkj) | [20](https://open.spotify.com/album/6SA5aeZwQ2hOrEOeTWUGj8) | 5:07 | 2023-09-12 | 2023-10-11 |
 | [Mirror Ball Disco!!!!!!!](https://open.spotify.com/track/4rtYwWF4uBk6Q8oXyRyc86) | [the telephones](https://open.spotify.com/artist/2wRKaUyXjAYRkelDUugZrQ) | [Mirror Ball Disco!!!!!!!](https://open.spotify.com/album/33inoNxMCsSgEI6V0zlrUY) | 3:07 | 2024-04-30 | 2024-05-29 |
 | [Mirror Mirror](https://open.spotify.com/track/38gysCdAsWQcOWWEC07Run) | [BABYMETAL](https://open.spotify.com/artist/630wzNP2OL7fl4Xl0GnMWq) | [THE OTHER ONE](https://open.spotify.com/album/0gboAM5pPE6N4WBgCmq70t) | 3:50 | 2023-03-23 | 2023-03-29 |
@@ -1005,6 +1006,7 @@
 | [Trrrrrrrrrrrrrrrrrrrue Lies](https://open.spotify.com/track/7cYeQLqaEOENOG7liSwfay) | [Ling tosite sigure](https://open.spotify.com/artist/00DuPiLri3mNomvvM3nZvU) | [Trrrrrrrrrrrrrrrrrrrue Lies](https://open.spotify.com/album/5MHdG9qpN0sAcNByz8CdEF) | 3:53 | 2024-07-30 | 2024-10-02 |
 | [Tsuki no Wan](https://open.spotify.com/track/29QmgPpVOUTZq8sQbobcku) | [sakanaction](https://open.spotify.com/artist/0hCWVMGGQnRVfDgmhwLIxq) | [Adapt](https://open.spotify.com/album/7BsOkR1qRPkQCDC0JZ4Oe4) | 4:10 | 2022-08-02 | 2023-05-10 |
 | [Tsuubee Koobee](https://open.spotify.com/track/7IYn5ahor1DF8VGGiags5N) | [Ulfuls](https://open.spotify.com/artist/6e9Wgn2800cCQcM0b4cNwt) | [Tsuubee Koobee](https://open.spotify.com/album/060jpYuWAErb2W5tBmtn0I) | 3:31 | 2022-10-18 | 2022-11-09 |
+| [Turn The Tables](https://open.spotify.com/track/3GjWTBz0tT46bljdzIU1Hb) | [MAN WITH A MISSION](https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ) | [THE CIRCUS](https://open.spotify.com/album/0J6HrgbBhe1GGqrkXXLPL6) | 4:39 | 2026-12-22 |  |
 | [Twilight Dance](https://open.spotify.com/track/7Ac59Y7c3ljeLyJQYiQufV) | [SHOW\-SKA](https://open.spotify.com/artist/7HHFBosCp3Dk045WaJPYwI), [GOW](https://open.spotify.com/artist/2bzaLDlrjCkdNlgiEmsIEV) | [TO THE INFINITY !!](https://open.spotify.com/album/7xl2EiHfvsnrvHFwsMHJNd) | 5:02 | 2023-10-10 | 2023-10-27 |
 | [TWILIGHT!!!](https://open.spotify.com/track/7rPEpMvt6O2Np1i7TFk3Hc) | [King Gnu](https://open.spotify.com/artist/6wxfx1yhyqjCPYwwxJktR2) | [TWILIGHT!!!](https://open.spotify.com/album/3KbovyECUFkQQFfUVvwkD6) | 3:37 | 2025-04-22 | 2026-07-16 |
 | [TWO PAIR](https://open.spotify.com/track/6eH2YDQSj7MIRLJK0atU4o) | [武藤昭平](https://open.spotify.com/artist/46IUkjzAgmkppFlKhQaVe1) | [TWO PAIR](https://open.spotify.com/album/1ZHotr51clL8WOsXRz8HIK) | 4:11 | 2024-02-13 | 2024-02-21 |
@@ -1715,7 +1717,7 @@
 | [証 \- A Spring Breath ver.](https://open.spotify.com/track/2NtwiDUuV1NlaS9oh7r1cN) | [flumpool](https://open.spotify.com/artist/5Kpt1mryjiwHa9goYPQG1o) | [A Spring Breath](https://open.spotify.com/album/1r4OmtQDqbrWo5llPSIWue) | 5:32 | 2022-05-31 | 2022-07-23 |
 | [語りなおし](https://open.spotify.com/track/2BiDrii9AnEtLj0UeB3vrb) | [岩見陸](https://open.spotify.com/artist/2sEyDjBOsN9NMvXBdlk7O7) | [語りなおし](https://open.spotify.com/album/4VOykdOJ5Cinyk3e2wZPKu) | 3:21 | 2026-03-24 | 2026-04-01 |
 | [誰我為](https://open.spotify.com/track/3vwgJifwUJHSy7BsvY6puE) | [TK from Ling tosite sigure](https://open.spotify.com/artist/3B9O5mYYw89fFXkwKh7jCS) | [誰我為](https://open.spotify.com/album/5De5i2XAiq6RXg8UxEZ9Qf) | 4:29 | 2024-05-07 | 2026-02-06 |
-| [諦めない](https://open.spotify.com/track/37ay8JYSk9bepQxLKAR3Ms) | [No Buses](https://open.spotify.com/artist/5Tj6sv1bYiB4PqvvXcTSr6) | [諦めない](https://open.spotify.com/album/2raXx9xbxq2wJoY83J3DfH) | 4:29 | 2026-12-15 |  |
+| [諦めない](https://open.spotify.com/track/37ay8JYSk9bepQxLKAR3Ms) | [No Buses](https://open.spotify.com/artist/5Tj6sv1bYiB4PqvvXcTSr6) | [諦めない](https://open.spotify.com/album/2raXx9xbxq2wJoY83J3DfH) | 4:29 | 2026-12-15 | 2026-12-23 |
 | [貸しっぱなしデスティニー](https://open.spotify.com/track/71xlmmNpMLE6tlnR8sWHdv) | [ano](https://open.spotify.com/artist/7Il739Q5W4yJUYC3hfnX6z) | [貸しっぱなしデスティニー/また帰ってきたケロッ！とマーチ](https://open.spotify.com/album/7khgjyRAoZsoOGC16CUDqJ) | 4:37 | 2026-06-02 | 2026-06-10 |
 | [賜物](https://open.spotify.com/track/4oYymXPo7QPsO3iZi4P0wv) | [RADWIMPS](https://open.spotify.com/artist/1EowJ1WwkMzkCkRomFhui7) | [賜物](https://open.spotify.com/album/014idPlrU5bRNXzJJTWdDF) | 4:49 | 2025-04-22 | 2026-02-18 |
 | [賜物 \- Orchestra Version](https://open.spotify.com/track/5w5JtQFhb54fIBY2E6FHKN) | [RADWIMPS](https://open.spotify.com/artist/1EowJ1WwkMzkCkRomFhui7) | [賜物 \(Orchestra Version\)](https://open.spotify.com/album/6nwyX3CchW7gSMBkyUa8eG) | 3:56 | 2025-09-30 | 2025-10-09 |

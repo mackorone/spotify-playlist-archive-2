@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-29",
-  "description": "With Yeat, Favo, Autumn! and more",
+  "description": "With Yeat, Cuo Zay, Favo and more",
   "name": "Taewitdak Radio",
   "tracks": [
     {
@@ -496,6 +496,32 @@
       "duration_ms": 157355,
       "name": "Bad Boy (with Young Thug)",
       "url": "https://open.spotify.com/track/43CIWpJaJHRcI4mUSjqgc2"
+    },
+    {
+      "album": {
+        "name": "i died, so now is my intro .",
+        "url": "https://open.spotify.com/album/5LrdgZuN0jvLWM6nhqnvAc"
+      },
+      "artists": [
+        {
+          "name": "brocky",
+          "url": "https://open.spotify.com/artist/6QY3OnmClVaEMdJfaqj3wY"
+        },
+        {
+          "name": "prod.4_head",
+          "url": "https://open.spotify.com/artist/7G124BZBzlIuKg9P95Al7p"
+        },
+        {
+          "name": "leverage",
+          "url": "https://open.spotify.com/artist/1goOSkhl4Wz9Zv6Ez7VHFw"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146653,
+      "name": "bag bag bag .",
+      "url": "https://open.spotify.com/track/0sH3NhK85sHNqqyulWCkjt"
     },
     {
       "album": {
@@ -3372,7 +3398,7 @@
       ],
       "date_added": "2025-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 108437,
       "name": "imposter",
       "url": "https://open.spotify.com/track/14DqYafHROsQH834bFBVbt"
@@ -5770,7 +5796,7 @@
       ],
       "date_added": "2026-05-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 141316,
       "name": "Rubbin Of The Pain x New Flesh",
       "url": "https://open.spotify.com/track/3bVaz8yj2aQfXnqqTTkm56"
@@ -7644,7 +7670,7 @@
       ],
       "date_added": "2025-11-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-22",
+      "date_removed": null,
       "duration_ms": 138814,
       "name": "Ya Ya",
       "url": "https://open.spotify.com/track/1zX4htZC4Xj60xoCM9RlX0"

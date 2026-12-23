@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYOLKtM77Hd7.md) - [plain]
 
 > 'Tis the season to enjoy these classic Christmas songs for the whole family.
 
-[Spotify](https://open.spotify.com/user/spotify) - 384,720 likes - 68 songs - 3 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 386,227 likes - 68 songs - 3 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,13 +18,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYOLKtM77Hd7.md) - [plain]
 | 8 | [Silent Night](https://open.spotify.com/track/36NhKGzYlB5kWuZ87WdOBV) | [The Temptations](https://open.spotify.com/artist/3RwQ26hR2tJtA8F9p2n7jG) | [Give Love At Christmas](https://open.spotify.com/album/1EVbBd8S7bwmogZX3y6GVp) | 6:04 |
 | 9 | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/46pF1zFimM582ss1PrMy68) | [Darlene Love](https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu) | [A Christmas Gift For You From Phil Spector](https://open.spotify.com/album/2kzkwgOFAtRsDsas5Hi0Qu) | 2:50 |
 | 10 | [Christmas All Over Again](https://open.spotify.com/track/30SNjazZhzunhAWCjhdyyD) | [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [A Very Special Christmas 2](https://open.spotify.com/album/2GNgVTfKQEKi4k5RMjoQkM) | 4:14 |
-| 11 | [White Christmas](https://open.spotify.com/track/6REo9jyRDwtxUitmDINr1T) | [Caylee Hammack](https://open.spotify.com/artist/1ok6sI97SuTRNc7Hjj7Uj9) | [White Christmas](https://open.spotify.com/album/2DqrIDtsMiWnpQj1nGEoaH) | 2:57 |
+| 11 | [Do You Hear What I Hear?](https://open.spotify.com/track/6eAKh9frn6luPQUesv4uCF) | [Pentatonix](https://open.spotify.com/artist/26AHtbjWKiwYzsoGoUZq53), [Whitney Houston](https://open.spotify.com/artist/6XpaIBNiVzIetEPCWDvAFP) | [Do You Hear What I Hear?](https://open.spotify.com/album/1CemHS52SCDMHQ2JQ2kRdR) | 3:33 |
 | 12 | [Christmas Wrapping](https://open.spotify.com/track/3nhzTOc939C4v4ecTEZTPl) | [The Waitresses](https://open.spotify.com/artist/57AKOY1SF1062tuVzgAPv8) | [The Best Of The Waitresses](https://open.spotify.com/album/5WBJTuam0c279awlGAfEaU) | 5:20 |
-| 13 | [Christmas Isn't Christmas](https://open.spotify.com/track/1OkSDa89hoBwhFIsItK9Pa) | [Michael Bolton](https://open.spotify.com/artist/6YHEMoNPbcheiWS2haGzkn), [Mickey Guyton](https://open.spotify.com/artist/6nfN5B7Jmi853SHa9106Hz) | [Christmas Time \(Special Edition\)](https://open.spotify.com/album/0ujJnLcLguStzmFCvGFQCa) | 3:12 |
-| 14 | [Do You Hear What I Hear?](https://open.spotify.com/track/0nxApG0gArzMjH6pAH9N5Y) | [Josh Groban](https://open.spotify.com/artist/6cXMpsP9x0SH4kFfMyVezF), [The War And Treaty](https://open.spotify.com/artist/6HhV0jtMMK5HYnYgG0xgtz) | [Do You Hear What I Hear?](https://open.spotify.com/album/3X0LDbJES3VNrZBWw47p8Z) | 4:38 |
+| 13 | [White Christmas](https://open.spotify.com/track/6REo9jyRDwtxUitmDINr1T) | [Caylee Hammack](https://open.spotify.com/artist/1ok6sI97SuTRNc7Hjj7Uj9) | [White Christmas](https://open.spotify.com/album/2DqrIDtsMiWnpQj1nGEoaH) | 2:57 |
+| 14 | [All Alone on Christmas](https://open.spotify.com/track/7kwAGjaoIvIEfL2poi9A1U) | [Darlene Love](https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu) | [Christmas \(Baby, Please Come Home\)](https://open.spotify.com/album/3miX7IkmfMBJhQejq5rsA6) | 4:09 |
 | 15 | [Rockin' Around the Christmas Tree](https://open.spotify.com/track/2O3v6UgFhJT1achAJ0aNSA) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [When Christmas Comes Around...](https://open.spotify.com/album/5sVFXIMrFRKBtDOexVlBBU) | 1:52 |
-| 16 | [take me home \(4 christmas\)](https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu) | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG) | [take me home \(4 christmas\)](https://open.spotify.com/album/50o3Wm98DQENFLiiX3zd5B) | 2:57 |
-| 17 | [All Alone on Christmas](https://open.spotify.com/track/7kwAGjaoIvIEfL2poi9A1U) | [Darlene Love](https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu) | [Christmas \(Baby, Please Come Home\)](https://open.spotify.com/album/3miX7IkmfMBJhQejq5rsA6) | 4:09 |
+| 16 | [Christmas Isn't Christmas](https://open.spotify.com/track/1OkSDa89hoBwhFIsItK9Pa) | [Michael Bolton](https://open.spotify.com/artist/6YHEMoNPbcheiWS2haGzkn), [Mickey Guyton](https://open.spotify.com/artist/6nfN5B7Jmi853SHa9106Hz) | [Christmas Time \(Special Edition\)](https://open.spotify.com/album/0ujJnLcLguStzmFCvGFQCa) | 3:12 |
+| 17 | [take me home \(4 christmas\)](https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu) | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG) | [take me home \(4 christmas\)](https://open.spotify.com/album/50o3Wm98DQENFLiiX3zd5B) | 2:57 |
 | 18 | [2000 Miles \- Spotify Singles Holiday](https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg) | [Freya Skye](https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn) | [2000 Miles \- Spotify Singles Holiday](https://open.spotify.com/album/4dEwGrcucC4SyfXviDQSlf) | 3:28 |
 | 19 | [Carol of the Bells \(From "Home Alone" Soundtrack\)](https://open.spotify.com/track/7a8FwfEPX4fPZjB8JytSWG) | [Mykola Dmytrovych Leontovych](https://open.spotify.com/artist/6lBN3Tzt61u8i9AJoAhKzF), [John Williams](https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb) | [Home Alone \- Soundtrack](https://open.spotify.com/album/2qjtiv4C6EHH9GKkWzzgxe) | 1:25 |
 | 20 | [All I Want for Christmas Is You](https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn) | [Mariah Carey](https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ) | [Merry Christmas](https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN) | 4:01 |
@@ -77,4 +77,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYOLKtM77Hd7.md) - [plain]
 | 67 | [Deck The Hall \- Remastered 1999](https://open.spotify.com/track/6AIwxfDjCkkdlRt2Avn7cE) | [Nat King Cole](https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7) | [The Christmas Song](https://open.spotify.com/album/6XodQl1BPzs13GY61iXQv7) | 1:09 |
 | 68 | [We Wish You A Merry Christmas](https://open.spotify.com/track/6h3MR7BSXsxUgypreO85Mp) | [John Denver](https://open.spotify.com/artist/7EK1bQADBoqbYXnT4Cqv9w) | [A Christmas Together \- John Denver & The Muppets](https://open.spotify.com/album/0ybUMi0SERu1UqtTivSSFb) | 1:05 |
 
-Snapshot ID: `AAAAAHVVDnI3J9M++gDCkNOmv0ySkH9+`
+Snapshot ID: `AAAAAHgYXx2jKKATyQsIo2o6iTSwolBn`

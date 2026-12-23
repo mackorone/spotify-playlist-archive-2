@@ -4,15 +4,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2Ldddduma5t.md) - [plain]
 
 > Check out the best new music videos from around the world\. Music videos only available on Premium.
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,586 likes - 40 songs - 2 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,607 likes - 40 songs - 2 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Senro](https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1) | [Mei Semones](https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR) | [Senro](https://open.spotify.com/album/4oyYLcyuJrw8TOamIvCqiH) | 5:08 |
-| 2 | [This One Is For All The Ravers](https://open.spotify.com/track/1qRHFWlvfMV3tTg0wIvF0d) | [KI/KI](https://open.spotify.com/artist/0UMs6dTf23FC2fHc40fXNS) | [This One Is For All The Ravers](https://open.spotify.com/album/4gOChFLoqZCPQDquDOVOlR) | 3:11 |
-| 3 | [On Me](https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86) | [USHER](https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj) | [On Me](https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM) | 3:56 |
-| 4 | [FLOREXER](https://open.spotify.com/track/3QF6MUJNpswKBkGtipsG2g) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo), [Silvestre Dangond](https://open.spotify.com/artist/3OcvS8PzSGYMBvLdzY6g3e) | [FLOREXER](https://open.spotify.com/album/5IXiLqaIlfDp5FBa2tWbSo) | 3:22 |
-| 5 | [Never Said Goodbye](https://open.spotify.com/track/1hss39sCbvyNYuW4Jlfw4w) | [Kameron Marlowe](https://open.spotify.com/artist/31n3CN1jSC5ALUJ9dwT8UI) | [Never Said Goodbye](https://open.spotify.com/album/4iDVLks3GHobJAYXuNb4ht) | 3:19 |
+| 2 | [Never Said Goodbye](https://open.spotify.com/track/1hss39sCbvyNYuW4Jlfw4w) | [Kameron Marlowe](https://open.spotify.com/artist/31n3CN1jSC5ALUJ9dwT8UI) | [Never Said Goodbye](https://open.spotify.com/album/4iDVLks3GHobJAYXuNb4ht) | 3:19 |
+| 3 | [This One Is For All The Ravers](https://open.spotify.com/track/1qRHFWlvfMV3tTg0wIvF0d) | [KI/KI](https://open.spotify.com/artist/0UMs6dTf23FC2fHc40fXNS) | [This One Is For All The Ravers](https://open.spotify.com/album/4gOChFLoqZCPQDquDOVOlR) | 3:11 |
+| 4 | [On Me](https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86) | [USHER](https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj) | [On Me](https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM) | 3:56 |
+| 5 | [FLOREXER](https://open.spotify.com/track/3QF6MUJNpswKBkGtipsG2g) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo), [Silvestre Dangond](https://open.spotify.com/artist/3OcvS8PzSGYMBvLdzY6g3e) | [FLOREXER](https://open.spotify.com/album/5IXiLqaIlfDp5FBa2tWbSo) | 3:22 |
 | 6 | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO) | [Imagine Dragons](https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q), [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx) | 3:14 |
 | 7 | [Gracias Pero No](https://open.spotify.com/track/7u6CR9CIvyrwQe8m5LWfe6) | [Carín León](https://open.spotify.com/artist/66ihevNkSYNzRAl44dx6jJ) | [Aquellos Vatos](https://open.spotify.com/album/3r3hRQz38eMI4hGIkrZRKy) | 4:24 |
 | 8 | [Supersonic!](https://open.spotify.com/track/0Za6voUYuSJRPbYXMjatHQ) | [Avery Cochrane](https://open.spotify.com/artist/2I0aPV0zqzG1LKhsMaKFDR) | [Supersonic!](https://open.spotify.com/album/5g7c6VuSNMq7WPs739AGT4) | 3:38 |
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2Ldddduma5t.md) - [plain]
 | 39 | [Half Alive \- From The Hunger Games: Sunrise on the Reaping \- The Album](https://open.spotify.com/track/1kz9S3PUFmvuApkUlbFV3e) | [Mckenna Grace](https://open.spotify.com/artist/1ZjXhESKpjsv31L7ykuJBE), [The Hunger Games](https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF) | [Half Alive](https://open.spotify.com/album/2RtwzCVjgLkIpVXyB67kct) | 4:01 |
 | 40 | [Sad Face \(feat\. Davido\)](https://open.spotify.com/track/52i9czkU3qXyxUNGitkahr) | [Sleepy Hallow](https://open.spotify.com/artist/6EPlBSH2RSiettczlz7ihV), [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh) | [STILL SLEEP ??](https://open.spotify.com/album/2Viod36wE7KWkL2FME0plW) | 2:36 |
 
-Snapshot ID: `AAAAACfKrU8iz8fwUaDjKwgLrJMh2O93`
+Snapshot ID: `AAAAAEx/Jm1DXbHJADINI/BF6fps6Eh4`

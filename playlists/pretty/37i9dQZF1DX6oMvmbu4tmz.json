@@ -1,6 +1,6 @@
 {
   "description": "De allerbeste songs van de 10's! Cover: Martin Garrix",
-  "num_followers": 54541,
+  "num_followers": 54545,
   "original_name": "10's Allerbeste",
   "owner": {
     "name": "Spotify",
@@ -175,22 +175,6 @@
     {
       "added_at": "2021-02-22 12:39:10",
       "album": {
-        "name": "A Head Full of Dreams",
-        "url": "https://open.spotify.com/album/3cfAM8b8KqJRoIzt3zLKqw"
-      },
-      "artists": [
-        {
-          "name": "Coldplay",
-          "url": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
-        }
-      ],
-      "duration_ms": 258266,
-      "name": "Hymn for the Weekend",
-      "url": "https://open.spotify.com/track/3RiPr603aXAoi4GHyXx0uy"
-    },
-    {
-      "added_at": "2021-02-22 12:39:10",
-      "album": {
         "name": "Hozier",
         "url": "https://open.spotify.com/album/0Uv83rRhY5QvHKkQoULRKk"
       },
@@ -203,6 +187,22 @@
       "duration_ms": 241688,
       "name": "Take Me To Church",
       "url": "https://open.spotify.com/track/3dYD57lRAUcMHufyqn9GcI"
+    },
+    {
+      "added_at": "2021-02-22 12:39:10",
+      "album": {
+        "name": "A Head Full of Dreams",
+        "url": "https://open.spotify.com/album/3cfAM8b8KqJRoIzt3zLKqw"
+      },
+      "artists": [
+        {
+          "name": "Coldplay",
+          "url": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
+        }
+      ],
+      "duration_ms": 258266,
+      "name": "Hymn for the Weekend",
+      "url": "https://open.spotify.com/track/3RiPr603aXAoi4GHyXx0uy"
     },
     {
       "added_at": "2021-02-22 12:39:10",
@@ -1555,22 +1555,6 @@
     {
       "added_at": "2021-02-22 12:39:10",
       "album": {
-        "name": "September Song",
-        "url": "https://open.spotify.com/album/4PtHrEv5SyIVsdbMKi6Vkg"
-      },
-      "artists": [
-        {
-          "name": "JP Cooper",
-          "url": "https://open.spotify.com/artist/4kYGAK2zu9EAomwj3hXkXy"
-        }
-      ],
-      "duration_ms": 220290,
-      "name": "September Song",
-      "url": "https://open.spotify.com/track/0FuTx2s3YH1ppmtiM6l0zI"
-    },
-    {
-      "added_at": "2021-02-22 12:39:10",
-      "album": {
         "name": "Solo Dance",
         "url": "https://open.spotify.com/album/3BcNHuKlAm57APDcwh7LJq"
       },
@@ -1583,6 +1567,22 @@
       "duration_ms": 174933,
       "name": "Solo Dance",
       "url": "https://open.spotify.com/track/6HUnnBwYZqcED1eQztxMBN"
+    },
+    {
+      "added_at": "2021-02-22 12:39:10",
+      "album": {
+        "name": "September Song",
+        "url": "https://open.spotify.com/album/4PtHrEv5SyIVsdbMKi6Vkg"
+      },
+      "artists": [
+        {
+          "name": "JP Cooper",
+          "url": "https://open.spotify.com/artist/4kYGAK2zu9EAomwj3hXkXy"
+        }
+      ],
+      "duration_ms": 220290,
+      "name": "September Song",
+      "url": "https://open.spotify.com/track/0FuTx2s3YH1ppmtiM6l0zI"
     },
     {
       "added_at": "2021-02-22 12:39:10",
@@ -1619,6 +1619,26 @@
     {
       "added_at": "2021-02-22 12:39:10",
       "album": {
+        "name": "Making Mirrors",
+        "url": "https://open.spotify.com/album/6ZoZzRBB86PzA3ay5IetcS"
+      },
+      "artists": [
+        {
+          "name": "Gotye",
+          "url": "https://open.spotify.com/artist/2AsusXITU8P25dlRNhcAbG"
+        },
+        {
+          "name": "Kimbra",
+          "url": "https://open.spotify.com/artist/6hk7Yq1DU9QcCCrz9uc0Ti"
+        }
+      ],
+      "duration_ms": 245755,
+      "name": "Somebody That I Used To Know",
+      "url": "https://open.spotify.com/track/6UxSmGD3Ys7BIpbUpSERBM"
+    },
+    {
+      "added_at": "2021-02-22 12:39:10",
+      "album": {
         "name": "The Singles Collection",
         "url": "https://open.spotify.com/album/2BPly0LvQzfKNfn9v4ShE8"
       },
@@ -1647,26 +1667,6 @@
       "duration_ms": 268466,
       "name": "Home",
       "url": "https://open.spotify.com/track/0ZUMBOzlwNXfVE4Z8lSrsd"
-    },
-    {
-      "added_at": "2021-02-22 12:39:10",
-      "album": {
-        "name": "Making Mirrors",
-        "url": "https://open.spotify.com/album/6ZoZzRBB86PzA3ay5IetcS"
-      },
-      "artists": [
-        {
-          "name": "Gotye",
-          "url": "https://open.spotify.com/artist/2AsusXITU8P25dlRNhcAbG"
-        },
-        {
-          "name": "Kimbra",
-          "url": "https://open.spotify.com/artist/6hk7Yq1DU9QcCCrz9uc0Ti"
-        }
-      ],
-      "duration_ms": 245755,
-      "name": "Somebody That I Used To Know",
-      "url": "https://open.spotify.com/track/6UxSmGD3Ys7BIpbUpSERBM"
     },
     {
       "added_at": "2021-02-22 12:39:10",

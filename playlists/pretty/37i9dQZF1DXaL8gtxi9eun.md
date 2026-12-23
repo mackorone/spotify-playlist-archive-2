@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaL8gtxi9eun.md) - [plain]
 
 > كل ما هو جديد في عالم البوب المصري\. الغلاف: ناصر
 
-[Spotify](https://open.spotify.com/user/spotify) - 285,156 likes - 99 songs - 5 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 285,152 likes - 99 songs - 5 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,10 +16,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaL8gtxi9eun.md) - [plain]
 | 6 | [يمكن](https://open.spotify.com/track/5Kodigi0NDLZliiwSR6TFb) | [Youssif Elashry](https://open.spotify.com/artist/4IMgqWorWJUqUlbULGdoBa) | [حقيقي](https://open.spotify.com/album/24qvbjZWNqQnTlgPcgno9L) | 2:16 |
 | 7 | [HAL?](https://open.spotify.com/track/4pfIQm9oSECYqMrbsW6DIT) | [Khaled Ali](https://open.spotify.com/artist/4usD9NgDPMmANZrcqBvgK1) | [HAL?](https://open.spotify.com/album/4OT4EwQyboXJgCwjsB4ujT) | 2:38 |
 | 8 | [Hodnen](https://open.spotify.com/track/7i3F3T4YMzwSE1FOIRnK82) | [Ahmed Basyoni](https://open.spotify.com/artist/2T6gqh96T1Cy8YfvzEPr49) | [Hodnen](https://open.spotify.com/album/5pBNwBYPJcudFFoYsWnYYP) | 2:42 |
-| 9 | [Meen Fina](https://open.spotify.com/track/6nHeGynVk8SXMxub1JQBTW) | [Amira Adeeb](https://open.spotify.com/artist/04JuXvm8MDLVe845QWe137), [nour](https://open.spotify.com/artist/3uHrAjYOHTFWu04dl0aYdo), [Mahib Sleat](https://open.spotify.com/artist/6MmPo4vru1QVS2uWhTQHT4) | [Meen Fina](https://open.spotify.com/album/6p5mV2mtBJqi0p0mezc6Vg) | 3:01 |
+| 9 | [Meen Fina](https://open.spotify.com/track/6nHeGynVk8SXMxub1JQBTW) | [Mahib Sleat](https://open.spotify.com/artist/6MmPo4vru1QVS2uWhTQHT4), [Amira Adeeb](https://open.spotify.com/artist/04JuXvm8MDLVe845QWe137), [nour](https://open.spotify.com/artist/3uHrAjYOHTFWu04dl0aYdo) | [Meen Fina](https://open.spotify.com/album/6p5mV2mtBJqi0p0mezc6Vg) | 3:01 |
 | 10 | [Sa3at](https://open.spotify.com/track/726AxmjvUXbflo5YUrxIsg) | [Almas](https://open.spotify.com/artist/3HctDes7HXVEnK9uuejru0) | [Sa3at](https://open.spotify.com/album/3eZV1k6PRIiWWwuhk0yTeK) | 4:06 |
 | 11 | [Hob Ya Hob](https://open.spotify.com/track/6ZVhK4UYjl37WRFA5ffjhZ) | [Haifa Wehbe](https://open.spotify.com/artist/05ai8foZsZwk0cni0IOuNj) | [Hob Ya Hob](https://open.spotify.com/album/4bfrOH0WqCJ0Y2aFaNxcXu) | 2:34 |
-| 12 | [Alby Alby \- قلبي قلبي](https://open.spotify.com/track/5P2ejuN6F3Y4ReO7vBJtjg) | [Mohamed Ramadan](https://open.spotify.com/artist/4CflzQprp6nZxKiv0t78tH), [Amr Mostafa](https://open.spotify.com/artist/6YZXwVnjrIIz9SlBd8l2Cg) | [Alby Alby \- قلبي قلبي](https://open.spotify.com/album/2WaTRdm1JyNQmXIYhQr4kE) | 3:39 |
+| 12 | [Albi Albi \- قلبي قلبي](https://open.spotify.com/track/5P2ejuN6F3Y4ReO7vBJtjg) | [Mohamed Ramadan](https://open.spotify.com/artist/4CflzQprp6nZxKiv0t78tH), [Amr Mostafa](https://open.spotify.com/artist/6YZXwVnjrIIz9SlBd8l2Cg) | [Albi Albi \- قلبي قلبي](https://open.spotify.com/album/2WaTRdm1JyNQmXIYhQr4kE) | 3:39 |
 | 13 | [Berahty](https://open.spotify.com/track/41yjeEIP624TB5JHOLO16N) | [Ahmed Bahaa](https://open.spotify.com/artist/0YYLDpbsExW7PI14mRJPfx) | [Anadol](https://open.spotify.com/album/2syo2FjrTPec166XKK72St) | 3:13 |
 | 14 | [أحلام ما تحققتش](https://open.spotify.com/track/4eX6jhQeLhbUR2tVu5h7hy) | [Maha Ftouni](https://open.spotify.com/artist/2alZWWB8btL8F9NCeoR1Xn) | [أحلام ما تحققتش](https://open.spotify.com/album/5ulb57VEcynop87Fgp6l7z) | 3:45 |
 | 15 | [Gat Saleema Ya Alby](https://open.spotify.com/track/5OiJk42CIxOwEenjDoMH07) | [Hamza Namira](https://open.spotify.com/artist/2N72bJ8IYB4KZmKmxz5Xkk) | [Rohi Feeha](https://open.spotify.com/album/6TckgvZkNFBF3DzCXnKP3a) | 2:53 |

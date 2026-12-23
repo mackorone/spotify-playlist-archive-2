@@ -1,6 +1,6 @@
 {
   "description": "Bhangra is our pride, Bhangra is our culture. Cover: Inderpal Moga, Intense, Jazzy B & Chani Nattan",
-  "num_followers": 249866,
+  "num_followers": 249855,
   "original_name": "Bhangra Bangers",
   "owner": {
     "name": "Spotify",
@@ -251,22 +251,6 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "Hostel",
-        "url": "https://open.spotify.com/album/3zVzALNXgXOJ29argKYXEa"
-      },
-      "artists": [
-        {
-          "name": "Sharry Mann",
-          "url": "https://open.spotify.com/artist/5azWSYXVoLKYKHlR5zNJ7i"
-        }
-      ],
-      "duration_ms": 322954,
-      "name": "Hostel",
-      "url": "https://open.spotify.com/track/2xQYaf0wcBb8PQeY39uRBS"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
         "name": "Agla Janam",
         "url": "https://open.spotify.com/album/1WwggnpxP7GOm9a9jmLDsQ"
       },
@@ -283,6 +267,22 @@
       "duration_ms": 293653,
       "name": "Agla Janam",
       "url": "https://open.spotify.com/track/2OqRYolf2zpJcoKjYt8muh"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
+        "name": "Hostel",
+        "url": "https://open.spotify.com/album/3zVzALNXgXOJ29argKYXEa"
+      },
+      "artists": [
+        {
+          "name": "Sharry Mann",
+          "url": "https://open.spotify.com/artist/5azWSYXVoLKYKHlR5zNJ7i"
+        }
+      ],
+      "duration_ms": 322954,
+      "name": "Hostel",
+      "url": "https://open.spotify.com/track/2xQYaf0wcBb8PQeY39uRBS"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -351,6 +351,22 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
+        "name": "Mitti Da Bawa",
+        "url": "https://open.spotify.com/album/0yrvrlpDvPM05MJQyVPKvW"
+      },
+      "artists": [
+        {
+          "name": "Ranjit Bawa",
+          "url": "https://open.spotify.com/artist/6pU5oz09VUYtnFTd4P1Mxn"
+        }
+      ],
+      "duration_ms": 184938,
+      "name": "Yaari Chandigarh Waliye",
+      "url": "https://open.spotify.com/track/2xzuUPOffYMIdOkOG7D0BI"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
         "name": "Wang Da Naap",
         "url": "https://open.spotify.com/album/5rN9PlTcL6fcYHZ25DXkTl"
       },
@@ -367,22 +383,6 @@
       "duration_ms": 158983,
       "name": "Wang Da Naap",
       "url": "https://open.spotify.com/track/5r7k55M31Q22AEJkF1GTyw"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
-        "name": "Mitti Da Bawa",
-        "url": "https://open.spotify.com/album/0yrvrlpDvPM05MJQyVPKvW"
-      },
-      "artists": [
-        {
-          "name": "Ranjit Bawa",
-          "url": "https://open.spotify.com/artist/6pU5oz09VUYtnFTd4P1Mxn"
-        }
-      ],
-      "duration_ms": 184938,
-      "name": "Yaari Chandigarh Waliye",
-      "url": "https://open.spotify.com/track/2xzuUPOffYMIdOkOG7D0BI"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -411,30 +411,26 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "Koka Mera",
-        "url": "https://open.spotify.com/album/26M9fHfjrR0Xldxm0cWCU9"
+        "name": "Halla Gulla",
+        "url": "https://open.spotify.com/album/4kN2YAdAUuDcPHxmNOd3oQ"
       },
       "artists": [
         {
-          "name": "Nawab",
-          "url": "https://open.spotify.com/artist/1fTMfqHcXtTa0G42Wu7qH5"
+          "name": "Harf Cheema",
+          "url": "https://open.spotify.com/artist/5LCotODBhURh2HRrDINp3A"
         },
         {
           "name": "Gurlez Akhtar",
           "url": "https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ"
         },
         {
-          "name": "Kulshan Sandhu",
-          "url": "https://open.spotify.com/artist/6kts6HRiH6lynXnCemu5ap"
-        },
-        {
-          "name": "Raana",
-          "url": "https://open.spotify.com/artist/02X18vXmHX18CZ7KCRVKWm"
+          "name": "Gaiphy",
+          "url": "https://open.spotify.com/artist/0skC3fyzwvZzjtrJ4iUP7B"
         }
       ],
-      "duration_ms": 182928,
-      "name": "Koka Mera",
-      "url": "https://open.spotify.com/track/7aUVOZUyPU8VbdRrqTKcjk"
+      "duration_ms": 167254,
+      "name": "Halla Gulla",
+      "url": "https://open.spotify.com/track/6VDZQV2ZhRSwtapy6860Rv"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -463,26 +459,30 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "Halla Gulla",
-        "url": "https://open.spotify.com/album/4kN2YAdAUuDcPHxmNOd3oQ"
+        "name": "Koka Mera",
+        "url": "https://open.spotify.com/album/26M9fHfjrR0Xldxm0cWCU9"
       },
       "artists": [
         {
-          "name": "Harf Cheema",
-          "url": "https://open.spotify.com/artist/5LCotODBhURh2HRrDINp3A"
+          "name": "Nawab",
+          "url": "https://open.spotify.com/artist/1fTMfqHcXtTa0G42Wu7qH5"
         },
         {
           "name": "Gurlez Akhtar",
           "url": "https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ"
         },
         {
-          "name": "Gaiphy",
-          "url": "https://open.spotify.com/artist/0skC3fyzwvZzjtrJ4iUP7B"
+          "name": "Kulshan Sandhu",
+          "url": "https://open.spotify.com/artist/6kts6HRiH6lynXnCemu5ap"
+        },
+        {
+          "name": "Raana",
+          "url": "https://open.spotify.com/artist/02X18vXmHX18CZ7KCRVKWm"
         }
       ],
-      "duration_ms": 167254,
-      "name": "Halla Gulla",
-      "url": "https://open.spotify.com/track/6VDZQV2ZhRSwtapy6860Rv"
+      "duration_ms": 182928,
+      "name": "Koka Mera",
+      "url": "https://open.spotify.com/track/7aUVOZUyPU8VbdRrqTKcjk"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -531,6 +531,30 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
+        "name": "Future Folk",
+        "url": "https://open.spotify.com/album/6ukTEfsBa5GIp9nOJQTLkw"
+      },
+      "artists": [
+        {
+          "name": "Harf Cheema",
+          "url": "https://open.spotify.com/artist/5LCotODBhURh2HRrDINp3A"
+        },
+        {
+          "name": "Sudesh Kumari",
+          "url": "https://open.spotify.com/artist/6ISgfsT7lr3JXu6RfOj46X"
+        },
+        {
+          "name": "Deep Jandu",
+          "url": "https://open.spotify.com/artist/2RJawMqX9ESxws2KMtHyP3"
+        }
+      ],
+      "duration_ms": 183149,
+      "name": "Defender",
+      "url": "https://open.spotify.com/track/695j3oqRL6a4o0oJR2rHS1"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
         "name": "I \"M\" Possible",
         "url": "https://open.spotify.com/album/1muIL8Oey6fZdc3VDHFh43"
       },
@@ -567,30 +591,6 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "Future Folk",
-        "url": "https://open.spotify.com/album/6ukTEfsBa5GIp9nOJQTLkw"
-      },
-      "artists": [
-        {
-          "name": "Harf Cheema",
-          "url": "https://open.spotify.com/artist/5LCotODBhURh2HRrDINp3A"
-        },
-        {
-          "name": "Sudesh Kumari",
-          "url": "https://open.spotify.com/artist/6ISgfsT7lr3JXu6RfOj46X"
-        },
-        {
-          "name": "Deep Jandu",
-          "url": "https://open.spotify.com/artist/2RJawMqX9ESxws2KMtHyP3"
-        }
-      ],
-      "duration_ms": 183149,
-      "name": "Defender",
-      "url": "https://open.spotify.com/track/695j3oqRL6a4o0oJR2rHS1"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
         "name": "Bipolar",
         "url": "https://open.spotify.com/album/6IZrIfElEDQWpR9B6yYjhp"
       },
@@ -611,6 +611,26 @@
       "duration_ms": 180000,
       "name": "Bodyguard",
       "url": "https://open.spotify.com/track/1bUG6NJpdU7kW3G4BVbAcq"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
+        "name": "KAREEB",
+        "url": "https://open.spotify.com/album/0QAgFyTDc54qWQcnRsSyap"
+      },
+      "artists": [
+        {
+          "name": "Shivjot",
+          "url": "https://open.spotify.com/artist/1CluO4PWr2z45POcQ92ZPs"
+        },
+        {
+          "name": "Sudesh Kumari",
+          "url": "https://open.spotify.com/artist/6ISgfsT7lr3JXu6RfOj46X"
+        }
+      ],
+      "duration_ms": 180970,
+      "name": "KAREEB",
+      "url": "https://open.spotify.com/track/684pfVLmrVEaDhdvLGvXK5"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -639,22 +659,22 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "KAREEB",
-        "url": "https://open.spotify.com/album/0QAgFyTDc54qWQcnRsSyap"
+        "name": "Lachi Wargi Naar",
+        "url": "https://open.spotify.com/album/4SCID0KlUOI1xuycGfGyrR"
       },
       "artists": [
         {
-          "name": "Shivjot",
-          "url": "https://open.spotify.com/artist/1CluO4PWr2z45POcQ92ZPs"
+          "name": "Deep Bajwa",
+          "url": "https://open.spotify.com/artist/13U2oRt6izgyRfuSBbeMTo"
         },
         {
-          "name": "Sudesh Kumari",
-          "url": "https://open.spotify.com/artist/6ISgfsT7lr3JXu6RfOj46X"
+          "name": "Gurlez Akhtar",
+          "url": "https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ"
         }
       ],
-      "duration_ms": 180970,
-      "name": "KAREEB",
-      "url": "https://open.spotify.com/track/684pfVLmrVEaDhdvLGvXK5"
+      "duration_ms": 217179,
+      "name": "Lachi Wargi Naar",
+      "url": "https://open.spotify.com/track/3YBuS789aDX08RbDv0FgGU"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -707,26 +727,6 @@
       "duration_ms": 176390,
       "name": "Jutti Jharh",
       "url": "https://open.spotify.com/track/2jEf6dXLaPI8yAZg7Vbeb4"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
-        "name": "Lachi Wargi Naar",
-        "url": "https://open.spotify.com/album/4SCID0KlUOI1xuycGfGyrR"
-      },
-      "artists": [
-        {
-          "name": "Deep Bajwa",
-          "url": "https://open.spotify.com/artist/13U2oRt6izgyRfuSBbeMTo"
-        },
-        {
-          "name": "Gurlez Akhtar",
-          "url": "https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ"
-        }
-      ],
-      "duration_ms": 217179,
-      "name": "Lachi Wargi Naar",
-      "url": "https://open.spotify.com/track/3YBuS789aDX08RbDv0FgGU"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -815,26 +815,6 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "Bipolar",
-        "url": "https://open.spotify.com/album/6IZrIfElEDQWpR9B6yYjhp"
-      },
-      "artists": [
-        {
-          "name": "Navaan Sandhu",
-          "url": "https://open.spotify.com/artist/6PdJJhJWHFRtoERTQ8JGq1"
-        },
-        {
-          "name": "Haakam",
-          "url": "https://open.spotify.com/artist/1gPdNRLkL8J1nZrck72moJ"
-        }
-      ],
-      "duration_ms": 167872,
-      "name": "Boozed Up",
-      "url": "https://open.spotify.com/track/1xDf9yVUKJ9P6OeEHvqAR2"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
         "name": "Mirza",
         "url": "https://open.spotify.com/album/5HeBs2T5VVqgVEHa53oZ01"
       },
@@ -851,6 +831,26 @@
       "duration_ms": 158312,
       "name": "Mirza",
       "url": "https://open.spotify.com/track/1h0ts09H1zEQFccguhMYR2"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
+        "name": "Bipolar",
+        "url": "https://open.spotify.com/album/6IZrIfElEDQWpR9B6yYjhp"
+      },
+      "artists": [
+        {
+          "name": "Navaan Sandhu",
+          "url": "https://open.spotify.com/artist/6PdJJhJWHFRtoERTQ8JGq1"
+        },
+        {
+          "name": "Haakam",
+          "url": "https://open.spotify.com/artist/1gPdNRLkL8J1nZrck72moJ"
+        }
+      ],
+      "duration_ms": 167872,
+      "name": "Boozed Up",
+      "url": "https://open.spotify.com/track/1xDf9yVUKJ9P6OeEHvqAR2"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -903,26 +903,6 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "Munda Inj Da Nahi",
-        "url": "https://open.spotify.com/album/64hOWWXcdDmcknzrlgH59u"
-      },
-      "artists": [
-        {
-          "name": "Surjit Bhullar",
-          "url": "https://open.spotify.com/artist/5NA7O4JSNzYDkpMyneLWiD"
-        },
-        {
-          "name": "Mista Baaz",
-          "url": "https://open.spotify.com/artist/4WfXu0xIHhthU5Jb5x3hRq"
-        }
-      ],
-      "duration_ms": 168888,
-      "name": "Munda Inj Da Nahi",
-      "url": "https://open.spotify.com/track/2tcqtUZtO8ObxtTVMP5hqf"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
         "name": "31,10",
         "url": "https://open.spotify.com/album/64DXvZLQn47dURuggDCeA5"
       },
@@ -939,6 +919,26 @@
       "duration_ms": 164210,
       "name": "31,10",
       "url": "https://open.spotify.com/track/6hCJYYohjT9FqR6WZh2ToL"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
+        "name": "Munda Inj Da Nahi",
+        "url": "https://open.spotify.com/album/64hOWWXcdDmcknzrlgH59u"
+      },
+      "artists": [
+        {
+          "name": "Surjit Bhullar",
+          "url": "https://open.spotify.com/artist/5NA7O4JSNzYDkpMyneLWiD"
+        },
+        {
+          "name": "Mista Baaz",
+          "url": "https://open.spotify.com/artist/4WfXu0xIHhthU5Jb5x3hRq"
+        }
+      ],
+      "duration_ms": 168888,
+      "name": "Munda Inj Da Nahi",
+      "url": "https://open.spotify.com/track/2tcqtUZtO8ObxtTVMP5hqf"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -999,6 +999,30 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
+        "name": "Graph",
+        "url": "https://open.spotify.com/album/5ahdDmuYBvzCYI2kCo2cS0"
+      },
+      "artists": [
+        {
+          "name": "Ranjit Bawa",
+          "url": "https://open.spotify.com/artist/6pU5oz09VUYtnFTd4P1Mxn"
+        },
+        {
+          "name": "Bunty Bains",
+          "url": "https://open.spotify.com/artist/4eHycMGKslAXJLcLO4F82x"
+        },
+        {
+          "name": "Desi Crew",
+          "url": "https://open.spotify.com/artist/6lMIhndzcevFkVWSJnXPt2"
+        }
+      ],
+      "duration_ms": 155121,
+      "name": "Graph",
+      "url": "https://open.spotify.com/track/6GcHqqvdC7W9j46h78hAgg"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
         "name": "Prapti",
         "url": "https://open.spotify.com/album/59sOvHVkj2wJi2BTVhNkqK"
       },
@@ -1023,30 +1047,6 @@
       "duration_ms": 154666,
       "name": "Prapti",
       "url": "https://open.spotify.com/track/0gEhZ4ulZhj0hd5FuFxokw"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
-        "name": "Graph",
-        "url": "https://open.spotify.com/album/5ahdDmuYBvzCYI2kCo2cS0"
-      },
-      "artists": [
-        {
-          "name": "Ranjit Bawa",
-          "url": "https://open.spotify.com/artist/6pU5oz09VUYtnFTd4P1Mxn"
-        },
-        {
-          "name": "Bunty Bains",
-          "url": "https://open.spotify.com/artist/4eHycMGKslAXJLcLO4F82x"
-        },
-        {
-          "name": "Desi Crew",
-          "url": "https://open.spotify.com/artist/6lMIhndzcevFkVWSJnXPt2"
-        }
-      ],
-      "duration_ms": 155121,
-      "name": "Graph",
-      "url": "https://open.spotify.com/track/6GcHqqvdC7W9j46h78hAgg"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -1087,6 +1087,26 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
+        "name": "ELECTION",
+        "url": "https://open.spotify.com/album/0QkM1Vu0ncfC527y9LcA2Z"
+      },
+      "artists": [
+        {
+          "name": "Shree Brar",
+          "url": "https://open.spotify.com/artist/5Dr08SCxyjTmDovDDRZCa2"
+        },
+        {
+          "name": "Gurlez Akhtar",
+          "url": "https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ"
+        }
+      ],
+      "duration_ms": 161999,
+      "name": "ELECTION",
+      "url": "https://open.spotify.com/track/2amSAHn7FeCCRq1xzVTY3M"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
         "name": "Young & Real",
         "url": "https://open.spotify.com/album/2777qaYFxZOhbBrF4qrl9R"
       },
@@ -1107,30 +1127,6 @@
       "duration_ms": 201818,
       "name": "Nabhe Di Bottal",
       "url": "https://open.spotify.com/track/5L02UgAKdA0icWvFs3WXVI"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
-        "name": "32 Dand",
-        "url": "https://open.spotify.com/album/167zp2W8XeoyZZg6z8EOkg"
-      },
-      "artists": [
-        {
-          "name": "SABBA",
-          "url": "https://open.spotify.com/artist/7tardcybPTgbQgPKAvydh8"
-        },
-        {
-          "name": "Gurlez Akhtar",
-          "url": "https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ"
-        },
-        {
-          "name": "Guri Nimana",
-          "url": "https://open.spotify.com/artist/6kuGpAbghR1QObbtmJQX3f"
-        }
-      ],
-      "duration_ms": 163887,
-      "name": "32 Dand",
-      "url": "https://open.spotify.com/track/1fbswZJRi9UJq35TJmtJ7c"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -1159,26 +1155,26 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "KABOOTRI",
-        "url": "https://open.spotify.com/album/5kNkYSJAd50R4Lgdi3ylOQ"
+        "name": "32 Dand",
+        "url": "https://open.spotify.com/album/167zp2W8XeoyZZg6z8EOkg"
       },
       "artists": [
         {
-          "name": "BK",
-          "url": "https://open.spotify.com/artist/3O96LSvlQrNeKpZ8FuZkEk"
+          "name": "SABBA",
+          "url": "https://open.spotify.com/artist/7tardcybPTgbQgPKAvydh8"
         },
         {
           "name": "Gurlez Akhtar",
           "url": "https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ"
         },
         {
-          "name": "Deep Jandu",
-          "url": "https://open.spotify.com/artist/2RJawMqX9ESxws2KMtHyP3"
+          "name": "Guri Nimana",
+          "url": "https://open.spotify.com/artist/6kuGpAbghR1QObbtmJQX3f"
         }
       ],
-      "duration_ms": 157637,
-      "name": "KABOOTRI",
-      "url": "https://open.spotify.com/track/6cSnAhU5whOzd6ZoOW2fVN"
+      "duration_ms": 163887,
+      "name": "32 Dand",
+      "url": "https://open.spotify.com/track/1fbswZJRi9UJq35TJmtJ7c"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -1207,6 +1203,30 @@
       "duration_ms": 164347,
       "name": "Bicep",
       "url": "https://open.spotify.com/track/2jRWVoOQDZJmXmUQJWnHqi"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
+        "name": "KABOOTRI",
+        "url": "https://open.spotify.com/album/5kNkYSJAd50R4Lgdi3ylOQ"
+      },
+      "artists": [
+        {
+          "name": "BK",
+          "url": "https://open.spotify.com/artist/3O96LSvlQrNeKpZ8FuZkEk"
+        },
+        {
+          "name": "Gurlez Akhtar",
+          "url": "https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ"
+        },
+        {
+          "name": "Deep Jandu",
+          "url": "https://open.spotify.com/artist/2RJawMqX9ESxws2KMtHyP3"
+        }
+      ],
+      "duration_ms": 157637,
+      "name": "KABOOTRI",
+      "url": "https://open.spotify.com/track/6cSnAhU5whOzd6ZoOW2fVN"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -1243,50 +1263,6 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "Jaadugar",
-        "url": "https://open.spotify.com/album/3eWBtoZp2c2skkiEuz4YSQ"
-      },
-      "artists": [
-        {
-          "name": "GKhan",
-          "url": "https://open.spotify.com/artist/3fxBst8oqDfPvHHrd9wEse"
-        },
-        {
-          "name": "Gulab Sidhu",
-          "url": "https://open.spotify.com/artist/0OytfiwNkc1KzXE4ImyjgW"
-        },
-        {
-          "name": "Savraj",
-          "url": "https://open.spotify.com/artist/2QO3W9e7MhaXQfCZuliJP9"
-        }
-      ],
-      "duration_ms": 193103,
-      "name": "Teesi",
-      "url": "https://open.spotify.com/track/6HBZnstI3gzT5gFvCHUkF0"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
-        "name": "ELECTION",
-        "url": "https://open.spotify.com/album/0QkM1Vu0ncfC527y9LcA2Z"
-      },
-      "artists": [
-        {
-          "name": "Shree Brar",
-          "url": "https://open.spotify.com/artist/5Dr08SCxyjTmDovDDRZCa2"
-        },
-        {
-          "name": "Gurlez Akhtar",
-          "url": "https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ"
-        }
-      ],
-      "duration_ms": 161999,
-      "name": "ELECTION",
-      "url": "https://open.spotify.com/track/2amSAHn7FeCCRq1xzVTY3M"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
         "name": "For the Culture",
         "url": "https://open.spotify.com/album/4UZt9EZUtOiLUcjdwgGfC3"
       },
@@ -1311,6 +1287,30 @@
       "duration_ms": 264625,
       "name": "For the Culture",
       "url": "https://open.spotify.com/track/4fYml97jAt3QbRj3odbfh2"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
+        "name": "Jaadugar",
+        "url": "https://open.spotify.com/album/3eWBtoZp2c2skkiEuz4YSQ"
+      },
+      "artists": [
+        {
+          "name": "GKhan",
+          "url": "https://open.spotify.com/artist/3fxBst8oqDfPvHHrd9wEse"
+        },
+        {
+          "name": "Gulab Sidhu",
+          "url": "https://open.spotify.com/artist/0OytfiwNkc1KzXE4ImyjgW"
+        },
+        {
+          "name": "Savraj",
+          "url": "https://open.spotify.com/artist/2QO3W9e7MhaXQfCZuliJP9"
+        }
+      ],
+      "duration_ms": 193103,
+      "name": "Teesi",
+      "url": "https://open.spotify.com/track/6HBZnstI3gzT5gFvCHUkF0"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -1379,6 +1379,22 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
+        "name": "Lala Lala",
+        "url": "https://open.spotify.com/album/7HnJnv2r43VyQKBAtWChVA"
+      },
+      "artists": [
+        {
+          "name": "SABBA",
+          "url": "https://open.spotify.com/artist/7tardcybPTgbQgPKAvydh8"
+        }
+      ],
+      "duration_ms": 156103,
+      "name": "Lala Lala",
+      "url": "https://open.spotify.com/track/54ZQ2j0hUi3pMyGAVCnswr"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
         "name": "Medicine",
         "url": "https://open.spotify.com/album/5bxIO37XtNj4k4PW5vMlUJ"
       },
@@ -1395,22 +1411,6 @@
       "duration_ms": 236000,
       "name": "Medicine",
       "url": "https://open.spotify.com/track/2QbFuHbPKNWgpqIFQYsUwS"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
-        "name": "Lala Lala",
-        "url": "https://open.spotify.com/album/7HnJnv2r43VyQKBAtWChVA"
-      },
-      "artists": [
-        {
-          "name": "SABBA",
-          "url": "https://open.spotify.com/artist/7tardcybPTgbQgPKAvydh8"
-        }
-      ],
-      "duration_ms": 156103,
-      "name": "Lala Lala",
-      "url": "https://open.spotify.com/track/54ZQ2j0hUi3pMyGAVCnswr"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -1475,6 +1475,26 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
+        "name": "Duniya",
+        "url": "https://open.spotify.com/album/285MvBlmV2ELiusPMpwepb"
+      },
+      "artists": [
+        {
+          "name": "Sikandar",
+          "url": "https://open.spotify.com/artist/5AdlGyzoCVQTEl48YZnkHp"
+        },
+        {
+          "name": "Gulab Sidhu",
+          "url": "https://open.spotify.com/artist/0OytfiwNkc1KzXE4ImyjgW"
+        }
+      ],
+      "duration_ms": 197927,
+      "name": "Duniya",
+      "url": "https://open.spotify.com/track/0bX401SlVTPxMzEYiluoWV"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
         "name": "Truckan Wale",
         "url": "https://open.spotify.com/album/0ZGgq6ThhhhbJhSVaL3kUx"
       },
@@ -1495,26 +1515,6 @@
       "duration_ms": 258984,
       "name": "Truckan Wale",
       "url": "https://open.spotify.com/track/7LtdzqwjhlIRBiI7FjBYmL"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
-        "name": "Duniya",
-        "url": "https://open.spotify.com/album/285MvBlmV2ELiusPMpwepb"
-      },
-      "artists": [
-        {
-          "name": "Sikandar",
-          "url": "https://open.spotify.com/artist/5AdlGyzoCVQTEl48YZnkHp"
-        },
-        {
-          "name": "Gulab Sidhu",
-          "url": "https://open.spotify.com/artist/0OytfiwNkc1KzXE4ImyjgW"
-        }
-      ],
-      "duration_ms": 197927,
-      "name": "Duniya",
-      "url": "https://open.spotify.com/track/0bX401SlVTPxMzEYiluoWV"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -1883,30 +1883,22 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "Mankirt Aulakh Vol. 1",
-        "url": "https://open.spotify.com/album/1LzjSBsrxFGlhHTjvTNtP8"
+        "name": "Bhadauria",
+        "url": "https://open.spotify.com/album/2l2IZm9oxJEOnzQRONl3h0"
       },
       "artists": [
         {
-          "name": "Mankirt Aulakh",
-          "url": "https://open.spotify.com/artist/3uHUKCspaCzAab9A3LlGAr"
+          "name": "HUSTINDER",
+          "url": "https://open.spotify.com/artist/2f3dFiQ7uWMFKrbxK8LbkX"
         },
         {
-          "name": "Avvy Sra",
-          "url": "https://open.spotify.com/artist/4qjiRRFcM4WZ0aJ3IHdWPN"
-        },
-        {
-          "name": "Preeta",
-          "url": "https://open.spotify.com/artist/2vReVSLJlBhhBjDfRTPXM8"
-        },
-        {
-          "name": "Jassi Lokha",
-          "url": "https://open.spotify.com/artist/7b3rjmmJDDL9bzJhLkdmdr"
+          "name": "Black Virus",
+          "url": "https://open.spotify.com/artist/3baDngVJ6Eof0PzTWf42lU"
         }
       ],
-      "duration_ms": 152093,
-      "name": "Khauf",
-      "url": "https://open.spotify.com/track/1siJv8irHMPacI36HR4TIG"
+      "duration_ms": 196744,
+      "name": "Step Bhull Gyi",
+      "url": "https://open.spotify.com/track/2wJdq8jS5hKKQHbPBjynQx"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -1931,22 +1923,30 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "Bhadauria",
-        "url": "https://open.spotify.com/album/2l2IZm9oxJEOnzQRONl3h0"
+        "name": "Mankirt Aulakh Vol. 1",
+        "url": "https://open.spotify.com/album/1LzjSBsrxFGlhHTjvTNtP8"
       },
       "artists": [
         {
-          "name": "HUSTINDER",
-          "url": "https://open.spotify.com/artist/2f3dFiQ7uWMFKrbxK8LbkX"
+          "name": "Mankirt Aulakh",
+          "url": "https://open.spotify.com/artist/3uHUKCspaCzAab9A3LlGAr"
         },
         {
-          "name": "Black Virus",
-          "url": "https://open.spotify.com/artist/3baDngVJ6Eof0PzTWf42lU"
+          "name": "Avvy Sra",
+          "url": "https://open.spotify.com/artist/4qjiRRFcM4WZ0aJ3IHdWPN"
+        },
+        {
+          "name": "Preeta",
+          "url": "https://open.spotify.com/artist/2vReVSLJlBhhBjDfRTPXM8"
+        },
+        {
+          "name": "Jassi Lokha",
+          "url": "https://open.spotify.com/artist/7b3rjmmJDDL9bzJhLkdmdr"
         }
       ],
-      "duration_ms": 196744,
-      "name": "Step Bhull Gyi",
-      "url": "https://open.spotify.com/track/2wJdq8jS5hKKQHbPBjynQx"
+      "duration_ms": 152093,
+      "name": "Khauf",
+      "url": "https://open.spotify.com/track/1siJv8irHMPacI36HR4TIG"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -1995,30 +1995,6 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "Desi Jatt (From \"Sanjog\")",
-        "url": "https://open.spotify.com/album/6AJxVGTdVpgNibp2rfrau7"
-      },
-      "artists": [
-        {
-          "name": "Ammy Virk",
-          "url": "https://open.spotify.com/artist/2RlWC7XKizSOsZ8F3uGi59"
-        },
-        {
-          "name": "Happy Raikoti",
-          "url": "https://open.spotify.com/artist/6q71Xu33Q9DBhLFSUCLMUM"
-        },
-        {
-          "name": "Jassie Gill",
-          "url": "https://open.spotify.com/artist/3xZnxcyeC0vVaJvEA9VqrA"
-        }
-      ],
-      "duration_ms": 144285,
-      "name": "Desi Jatt (From \"Sanjog\")",
-      "url": "https://open.spotify.com/track/0kszEPGREfRIC6vZxHNPRW"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
         "name": "Jail (From \"Gangland\")",
         "url": "https://open.spotify.com/album/1YpVPyz2gOi8IyALPVOLxY"
       },
@@ -2039,22 +2015,26 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "Hattrick",
-        "url": "https://open.spotify.com/album/3qjy2ASixumOpuSeU1JPLX"
+        "name": "Desi Jatt (From \"Sanjog\")",
+        "url": "https://open.spotify.com/album/6AJxVGTdVpgNibp2rfrau7"
       },
       "artists": [
         {
-          "name": "Amrit Maan",
-          "url": "https://open.spotify.com/artist/7GgAwYJnBBFT1WogNWf0oj"
+          "name": "Ammy Virk",
+          "url": "https://open.spotify.com/artist/2RlWC7XKizSOsZ8F3uGi59"
         },
         {
-          "name": "Desi Crew",
-          "url": "https://open.spotify.com/artist/6lMIhndzcevFkVWSJnXPt2"
+          "name": "Happy Raikoti",
+          "url": "https://open.spotify.com/artist/6q71Xu33Q9DBhLFSUCLMUM"
+        },
+        {
+          "name": "Jassie Gill",
+          "url": "https://open.spotify.com/artist/3xZnxcyeC0vVaJvEA9VqrA"
         }
       ],
-      "duration_ms": 151011,
-      "name": "Entry",
-      "url": "https://open.spotify.com/track/5pMWgXYwwDTlzBGoFXVEF6"
+      "duration_ms": 144285,
+      "name": "Desi Jatt (From \"Sanjog\")",
+      "url": "https://open.spotify.com/track/0kszEPGREfRIC6vZxHNPRW"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -2087,26 +2067,22 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
-        "name": "Farmhouse",
-        "url": "https://open.spotify.com/album/3pt2TFlHkZ7RPLX3sQuLvm"
+        "name": "Hattrick",
+        "url": "https://open.spotify.com/album/3qjy2ASixumOpuSeU1JPLX"
       },
       "artists": [
         {
-          "name": "Gulab Sidhu",
-          "url": "https://open.spotify.com/artist/0OytfiwNkc1KzXE4ImyjgW"
+          "name": "Amrit Maan",
+          "url": "https://open.spotify.com/artist/7GgAwYJnBBFT1WogNWf0oj"
         },
         {
-          "name": "Music Empire",
-          "url": "https://open.spotify.com/artist/4LqmswmlN0mAZs930MjGOt"
-        },
-        {
-          "name": "Sidhu Sarabjit",
-          "url": "https://open.spotify.com/artist/56A1SYMxgHpsnzKdp4nOgc"
+          "name": "Desi Crew",
+          "url": "https://open.spotify.com/artist/6lMIhndzcevFkVWSJnXPt2"
         }
       ],
-      "duration_ms": 233313,
-      "name": "Jitt Da Swad",
-      "url": "https://open.spotify.com/track/2QvDGjDnWnqPT3Yetnpr7v"
+      "duration_ms": 151011,
+      "name": "Entry",
+      "url": "https://open.spotify.com/track/5pMWgXYwwDTlzBGoFXVEF6"
     },
     {
       "added_at": "2026-12-18 10:52:44",
@@ -2139,6 +2115,54 @@
     {
       "added_at": "2026-12-18 10:52:44",
       "album": {
+        "name": "Vairi Thakge",
+        "url": "https://open.spotify.com/album/1EQfQacPLGryrq3AonFukG"
+      },
+      "artists": [
+        {
+          "name": "Jot Sidhu",
+          "url": "https://open.spotify.com/artist/0xB9crUsjjQxfsR2X7ikdF"
+        },
+        {
+          "name": "Jugnu",
+          "url": "https://open.spotify.com/artist/15npeM86AY1blmqFunBx3C"
+        },
+        {
+          "name": "Dilmaan",
+          "url": "https://open.spotify.com/artist/5iRP5VM9JGkM6aMQbbfkBK"
+        }
+      ],
+      "duration_ms": 151428,
+      "name": "Vairi Thakge",
+      "url": "https://open.spotify.com/track/2gKXpC5YMFyR8Qk5sG5SAI"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
+        "name": "Farmhouse",
+        "url": "https://open.spotify.com/album/3pt2TFlHkZ7RPLX3sQuLvm"
+      },
+      "artists": [
+        {
+          "name": "Gulab Sidhu",
+          "url": "https://open.spotify.com/artist/0OytfiwNkc1KzXE4ImyjgW"
+        },
+        {
+          "name": "Music Empire",
+          "url": "https://open.spotify.com/artist/4LqmswmlN0mAZs930MjGOt"
+        },
+        {
+          "name": "Sidhu Sarabjit",
+          "url": "https://open.spotify.com/artist/56A1SYMxgHpsnzKdp4nOgc"
+        }
+      ],
+      "duration_ms": 233313,
+      "name": "Jitt Da Swad",
+      "url": "https://open.spotify.com/track/2QvDGjDnWnqPT3Yetnpr7v"
+    },
+    {
+      "added_at": "2026-12-18 10:52:44",
+      "album": {
         "name": "Taseer",
         "url": "https://open.spotify.com/album/0JIuAPqkhqfYn3GFeQ5KMu"
       },
@@ -2151,22 +2175,6 @@
       "duration_ms": 162758,
       "name": "Taseer",
       "url": "https://open.spotify.com/track/6Av8FV73LpMQP4rPt8EhEu"
-    },
-    {
-      "added_at": "2026-12-18 10:52:44",
-      "album": {
-        "name": "Candle Light",
-        "url": "https://open.spotify.com/album/6HvqpwaASSVKk6Mg4swVbn"
-      },
-      "artists": [
-        {
-          "name": "G. Sidhu",
-          "url": "https://open.spotify.com/artist/1cqZQSRjE8Bl0PABOkVU9c"
-        }
-      ],
-      "duration_ms": 158974,
-      "name": "Candle Light",
-      "url": "https://open.spotify.com/track/1w5Lsoj4LlUivk3993nzJ3"
     }
   ],
   "unique_name": "Bhangra Bangers",

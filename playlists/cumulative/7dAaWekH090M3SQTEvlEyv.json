@@ -368,7 +368,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 209836,
       "name": "Mystery (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/24PjXpokVg3g5E6Fo9wNez"
@@ -680,7 +680,7 @@
       ],
       "date_added": "2025-08-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-07",
+      "date_removed": null,
       "duration_ms": 122482,
       "name": "\u3044\u307e\u3059\u3050\u8f2a\u5efb",
       "url": "https://open.spotify.com/track/2YZa7FpeKe423Wvme0yKNf"
@@ -1309,6 +1309,24 @@
     },
     {
       "album": {
+        "name": "\u3075\u308f\uff01\u3075\u308f\uff01\u30aa\u30e0\u30e9\u30a4\u30b9\uff01",
+        "url": "https://open.spotify.com/album/78FQgczGiEjufl55v1SMcY"
+      },
+      "artists": [
+        {
+          "name": "Shannon",
+          "url": "https://open.spotify.com/artist/1PKDFembgxdtHG207rsJSO"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225685,
+      "name": "\u3075\u308f\uff01\u3075\u308f\uff01\u30aa\u30e0\u30e9\u30a4\u30b9\uff01",
+      "url": "https://open.spotify.com/track/6jki1PdhPIYZzjDnPz7PFg"
+    },
+    {
+      "album": {
         "name": "\u3080 (\u88cf) [feat. \u91cd\u97f3\u30c6\u30c8 & \u8db3\u7acb\u30ec\u30a4]",
         "url": "https://open.spotify.com/album/6v7Nlaq28LvWRn3eCMyBXT"
       },
@@ -1562,6 +1580,28 @@
       "duration_ms": 209142,
       "name": "\u30a2\u30f4\u30a1\u30fc\u30c8",
       "url": "https://open.spotify.com/track/2DzCfvlMnSkXDN673Mrmt3"
+    },
+    {
+      "album": {
+        "name": "\u5408\u6210\u97f3\u58f0\u00d7HIPHOP",
+        "url": "https://open.spotify.com/album/3cDGHIkHDINGRZ5brRzbzE"
+      },
+      "artists": [
+        {
+          "name": "\u80cc\u9762\uff18\u56de\u5b99\u8fd4\u308a",
+          "url": "https://open.spotify.com/artist/4LO6GwYaVJHADlaQbdmYbZ"
+        },
+        {
+          "name": "d.j.\u30a1\u30cd\u30a4\u30ed",
+          "url": "https://open.spotify.com/artist/1q4NWoQtlnuc5kBVScALnR"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143000,
+      "name": "\u30a4\u30ba\u30e0",
+      "url": "https://open.spotify.com/track/7ovkbohtVvLa8yyixx2S0w"
     },
     {
       "album": {
@@ -2036,7 +2076,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 158293,
       "name": "\u30b8\u30a7\u30b9\u30c1\u30e3 (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/6DQ4T87fC8TrviHyYN47qG"
@@ -2342,7 +2382,7 @@
       ],
       "date_added": "2025-09-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 142588,
       "name": "\u30c6\u30c8\u30ea\u30b9",
       "url": "https://open.spotify.com/track/6LIpqsMbsfc8I7F0dsFXsv"
@@ -2432,7 +2472,7 @@
       ],
       "date_added": "2026-03-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-16",
+      "date_removed": null,
       "duration_ms": 201265,
       "name": "\u30c7\u30ed\u30b9\u30b5\u30f3\u30c8\u30b9",
       "url": "https://open.spotify.com/track/5W6i71A1a4cZL9bQ6CN4qv"
@@ -2820,7 +2860,7 @@
       ],
       "date_added": "2025-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 189884,
       "name": "\u30d5\u30a9\u30cb\u30a4",
       "url": "https://open.spotify.com/track/2UUwBDALzJuThY88Ro2lD2"
@@ -3696,7 +3736,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2025-11-27",
+      "date_removed": null,
       "duration_ms": 230000,
       "name": "\u30ed\u30a6\u30ef\u30fc",
       "url": "https://open.spotify.com/track/3eIGW5DUVP5zkGFXZSZQ6o"
@@ -4756,7 +4796,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 170695,
       "name": "\u72ed\u3081\u306e\u516c\u8ee2 (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/5LXGJgPj6WEXFymrwDks4V"
@@ -4894,7 +4934,7 @@
       ],
       "date_added": "2026-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-23",
       "duration_ms": 305704,
       "name": "\u7b49\u901f\u305f\u305f\u305f",
       "url": "https://open.spotify.com/track/184qLEzGbhMzYMPFgOc6w4"

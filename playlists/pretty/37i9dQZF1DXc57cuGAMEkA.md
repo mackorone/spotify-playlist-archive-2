@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 
 > 洋楽を中心に今週の新曲をチェック。Stray Kids, The Chainsmokers,  Mega Shinnosuke and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 177,006 likes - 63 songs - 3 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 176,998 likes - 63 songs - 3 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 | 5 | [オレンジジュース](https://open.spotify.com/track/1RVXtdz4sxa4C3s6L7kw8d) | [Aimyon](https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6) | [オレンジジュース](https://open.spotify.com/album/2eB4lkc8seLXqUAYaqy6DH) | 3:28 |
 | 6 | [Oh My Friend](https://open.spotify.com/track/1YyaBPuHZdNHDM457Ktthh) | [Mega Shinnosuke](https://open.spotify.com/artist/72owWXEwmyfKq3ajrajPAN) | [Oh My Friend](https://open.spotify.com/album/1xf3CGnCg49SOs3eB66LVh) | 3:44 |
 | 7 | [ルミナス \- Luminous <Spotify BLUE? It's Okay Ver.>](https://open.spotify.com/track/0CBWBhvhSPCcAzDAaFVfUU) | [AiNA THE END](https://open.spotify.com/artist/5k7KS34gxQbzdQaXWSOVKC) | [粧し込んだ日にかぎって / ルミナス \- Luminous <Spotify BLUE? It's Okay Ver.>](https://open.spotify.com/album/0xJOPuRzGNA8v0V0Xgz88H) | 4:28 |
-| 8 | [EZ\(MNY\)](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh) | [EZ\(MNY\)](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
+| 8 | [EZMNY](https://open.spotify.com/track/1WNavBsDtX3SrXKcuWvx4L) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Keith Turner](https://open.spotify.com/artist/438yboVhqZFEStk5fljvfh), [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum) | [EZMNY](https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0) | 2:31 |
 | 9 | [Something Good](https://open.spotify.com/track/0Y0ORZkcNj3bCdC7VPk9IP) | [Obongjayar](https://open.spotify.com/artist/6l7R1jntPahGxwJt7Tky8h), [Ayra Starr](https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq), [Children of Blood and Bone \(Original Motion Picture Soundtrack\)](https://open.spotify.com/artist/3MZ6lG1KXPRbhjCuAxGr0x) | [Something Good](https://open.spotify.com/album/5zCmbgr18xJ0S4bVGgAHRw) | 3:56 |
 | 10 | [Bigger Than Big](https://open.spotify.com/track/6C33IuIYWA4cFalYyUcjpp) | [Awich](https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5), [Kohjiya](https://open.spotify.com/artist/1jn7KGhS5f79E6efpgukdK), [T\-Pablow](https://open.spotify.com/artist/0wygiZev26irRopIBGuoTR) | [Bigger Than Big](https://open.spotify.com/album/492wzGpdeiflu4IFgjBMWR) | 2:50 |
 | 11 | [DOPAMINE \(feat\. Masato Hayashi\)](https://open.spotify.com/track/6yVbldUhOETUchPJ57ZBH5) | [Pxrge Trxxxper](https://open.spotify.com/artist/4IxdeBhAksJLxEMRzvdWie), [Masato Hayashi](https://open.spotify.com/artist/5j7m1n3HAdmbJoYMizwzk2) | [DOPAMINE \(feat\. Masato Hayashi\)](https://open.spotify.com/album/6o9UIJ8vhtEHxTXZZkrnPu) | 3:06 |

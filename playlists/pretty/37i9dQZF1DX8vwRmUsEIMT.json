@@ -1,13 +1,29 @@
 {
   "description": "All the new music you need to hear right now. Cover: Don Toliver",
-  "num_followers": 614077,
+  "num_followers": 614059,
   "original_name": "All New All Now",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADfOZsGKj/6GfJuoCLhgt3U3EJUF",
+  "snapshot_id": "AAAAADYYyJzTQb7U1T/yC3JjXTgYQzfQ",
   "tracks": [
+    {
+      "added_at": "2026-12-22 18:06:24",
+      "album": {
+        "name": "UNTITLED (Courage)",
+        "url": "https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW"
+      },
+      "artists": [
+        {
+          "name": "SAULT",
+          "url": "https://open.spotify.com/artist/1uRxRKC7d9zwYGSRflTKDR"
+        }
+      ],
+      "duration_ms": 384313,
+      "name": "Courage",
+      "url": "https://open.spotify.com/track/12uRcGk486DW3ogTd0efyV"
+    },
     {
       "added_at": "2026-12-18 00:00:39",
       "album": {

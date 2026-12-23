@@ -439,6 +439,32 @@
     },
     {
       "album": {
+        "name": "Roja (Tamil)",
+        "url": "https://open.spotify.com/album/1CfGCFiwkTcAVOJFOeDS6M"
+      },
+      "artists": [
+        {
+          "name": "Harini",
+          "url": "https://open.spotify.com/artist/41BeeC5hYqvtGkM79RYvN4"
+        },
+        {
+          "name": "A.R. Rahman",
+          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
+        },
+        {
+          "name": "Vairamuthu",
+          "url": "https://open.spotify.com/artist/1hFqbxc2MxieBIU4MqIEWm"
+        }
+      ],
+      "date_added": "2026-09-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 295706,
+      "name": "Chinna Chinna Asai",
+      "url": "https://open.spotify.com/track/330ALr1xfwFGwOXBE3Tnvf"
+    },
+    {
+      "album": {
         "name": "Roja",
         "url": "https://open.spotify.com/album/1yhVLCFqvjIAARRbzbhY30"
       },
@@ -480,32 +506,6 @@
       "duration_ms": 293076,
       "name": "Chinna Chinna Asai",
       "url": "https://open.spotify.com/track/301uYgwDevsSCzCBW6t7JC"
-    },
-    {
-      "album": {
-        "name": "Roja (Tamil)",
-        "url": "https://open.spotify.com/album/1CfGCFiwkTcAVOJFOeDS6M"
-      },
-      "artists": [
-        {
-          "name": "Minmini",
-          "url": "https://open.spotify.com/artist/22hTOnub1VZYjuQultOi4Q"
-        },
-        {
-          "name": "A.R. Rahman",
-          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
-        },
-        {
-          "name": "Vairamuthu",
-          "url": "https://open.spotify.com/artist/1hFqbxc2MxieBIU4MqIEWm"
-        }
-      ],
-      "date_added": "2026-09-09",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 295706,
-      "name": "Chinna Chinna Asai",
-      "url": "https://open.spotify.com/track/330ALr1xfwFGwOXBE3Tnvf"
     },
     {
       "album": {

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 64491,
+  "num_followers": 64495,
   "original_name": "This Is Jo\u00e3o Gilberto",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aycagAAAAACDBBMXwcGG3/a+nNWIEnnx",
+  "snapshot_id": "ayhsAAAAAACGswYy/ZTz7sOmXC7EzuDx",
   "tracks": [
     {
       "added_at": null,
@@ -655,26 +655,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Brazil",
-        "url": "https://open.spotify.com/album/1glghqZ5sKn4ByRkcvRMN3"
+        "name": "In Tokyo",
+        "url": "https://open.spotify.com/album/3h9Gwb6SajuppTujI3Rxlf"
       },
       "artists": [
         {
           "name": "Jo\u00e3o Gilberto",
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        },
-        {
-          "name": "Caetano Veloso",
-          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
-        },
-        {
-          "name": "Gilberto Gil",
-          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
         }
       ],
-      "duration_ms": 76293,
-      "name": "Cordeiro de Nan\u00e3",
-      "url": "https://open.spotify.com/track/29f0XkKhDlKSfRtzl48JO3"
+      "duration_ms": 269853,
+      "name": "Isto Aqu\u00ed O Que \u00c9",
+      "url": "https://open.spotify.com/track/4aq5Pfvd1CRZPpK5OKz7GW"
     },
     {
       "added_at": null,
@@ -695,18 +687,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "In Tokyo",
-        "url": "https://open.spotify.com/album/3h9Gwb6SajuppTujI3Rxlf"
+        "name": "Brazil",
+        "url": "https://open.spotify.com/album/1glghqZ5sKn4ByRkcvRMN3"
       },
       "artists": [
         {
           "name": "Jo\u00e3o Gilberto",
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        },
+        {
+          "name": "Caetano Veloso",
+          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
+        },
+        {
+          "name": "Gilberto Gil",
+          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
         }
       ],
-      "duration_ms": 269853,
-      "name": "Isto Aqu\u00ed O Que \u00c9",
-      "url": "https://open.spotify.com/track/4aq5Pfvd1CRZPpK5OKz7GW"
+      "duration_ms": 76293,
+      "name": "Cordeiro de Nan\u00e3",
+      "url": "https://open.spotify.com/track/29f0XkKhDlKSfRtzl48JO3"
     },
     {
       "added_at": null,
@@ -879,26 +879,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Getz/Gilberto #2",
-        "url": "https://open.spotify.com/album/0Hh0eLbuqqDxYSCpy7i4Jx"
-      },
-      "artists": [
-        {
-          "name": "Stan Getz",
-          "url": "https://open.spotify.com/artist/0FMucZsEnCxs5pqBjHjIc8"
-        },
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 171253,
-      "name": "Um Abraco No Bonfa - Live At Carnegie Hall/1964",
-      "url": "https://open.spotify.com/track/7liJC6YxpvOly4zq6X5JJg"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Getz / Gilberto \u201876",
         "url": "https://open.spotify.com/album/6N2glPSb8ojSxzvGM0h8t8"
       },
@@ -915,6 +895,26 @@
       "duration_ms": 345851,
       "name": "Aguas de Mar\u00e7o",
       "url": "https://open.spotify.com/track/7yJUX5pmBnJ53YCGkJWLHN"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Getz/Gilberto #2",
+        "url": "https://open.spotify.com/album/0Hh0eLbuqqDxYSCpy7i4Jx"
+      },
+      "artists": [
+        {
+          "name": "Stan Getz",
+          "url": "https://open.spotify.com/artist/0FMucZsEnCxs5pqBjHjIc8"
+        },
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "duration_ms": 171253,
+      "name": "Um Abraco No Bonfa - Live At Carnegie Hall/1964",
+      "url": "https://open.spotify.com/track/7liJC6YxpvOly4zq6X5JJg"
     },
     {
       "added_at": null,

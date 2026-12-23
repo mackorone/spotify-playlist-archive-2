@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1S3Roy5fPEnChF8lNGIsbz.md) - [plain]
 
 > Delta classics, electric blues and new players carrying the sound forward\. Instagram: https:&\#x2F;&\#x2F;www.instagram.com&\#x2F;glitchandgoldmusic&\#x2F; \| Magazine: https:&\#x2F;&\#x2F;glitchandgold.com
 
-[Glitch&Gold](https://open.spotify.com/user/31jnz6gb3osfynb3qtvugfnc6syq) - 961 likes - 64 songs - 4 hr 5 min
+[Glitch&Gold](https://open.spotify.com/user/31jnz6gb3osfynb3qtvugfnc6syq) - 959 likes - 64 songs - 4 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

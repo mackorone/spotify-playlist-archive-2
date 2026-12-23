@@ -1,6 +1,6 @@
 {
   "description": "Sweet afro melodies. Cover: Boj",
-  "num_followers": 269043,
+  "num_followers": 269040,
   "original_name": "Ginja",
   "owner": {
     "name": "Spotify",
@@ -807,22 +807,6 @@
     {
       "added_at": "2026-12-18 00:01:51",
       "album": {
-        "name": "Money Lingo",
-        "url": "https://open.spotify.com/album/32FoDV663F5kdRb1ct0hKM"
-      },
-      "artists": [
-        {
-          "name": "Lojay",
-          "url": "https://open.spotify.com/artist/3ONGmday8YN8AkbsRk01iL"
-        }
-      ],
-      "duration_ms": 159757,
-      "name": "Money Lingo",
-      "url": "https://open.spotify.com/track/6D8hcXxA3Eyu3JWKXwjEbh"
-    },
-    {
-      "added_at": "2026-12-18 00:01:51",
-      "album": {
         "name": "Pretty Nun",
         "url": "https://open.spotify.com/album/1veGoY6KzA20jq35UD5kdB"
       },
@@ -835,6 +819,22 @@
       "duration_ms": 211304,
       "name": "Pretty Nun",
       "url": "https://open.spotify.com/track/6TX6IMV1PAlpSlrmVFurNA"
+    },
+    {
+      "added_at": "2026-12-18 00:01:51",
+      "album": {
+        "name": "Money Lingo",
+        "url": "https://open.spotify.com/album/32FoDV663F5kdRb1ct0hKM"
+      },
+      "artists": [
+        {
+          "name": "Lojay",
+          "url": "https://open.spotify.com/artist/3ONGmday8YN8AkbsRk01iL"
+        }
+      ],
+      "duration_ms": 159757,
+      "name": "Money Lingo",
+      "url": "https://open.spotify.com/track/6D8hcXxA3Eyu3JWKXwjEbh"
     },
     {
       "added_at": "2026-12-18 00:01:51",
@@ -1039,22 +1039,6 @@
     {
       "added_at": "2026-12-18 00:01:51",
       "album": {
-        "name": "Julie",
-        "url": "https://open.spotify.com/album/77AHedVp8CXClI0vfI0gu2"
-      },
-      "artists": [
-        {
-          "name": "Kunmie",
-          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
-        }
-      ],
-      "duration_ms": 178000,
-      "name": "Julie",
-      "url": "https://open.spotify.com/track/3YUXWidbrFVf2NiIWz6j70"
-    },
-    {
-      "added_at": "2026-12-18 00:01:51",
-      "album": {
         "name": "Love is a Verb",
         "url": "https://open.spotify.com/album/0cxwmw5x7po2wWrluZO6jn"
       },
@@ -1067,6 +1051,22 @@
       "duration_ms": 158400,
       "name": "Are You Okay",
       "url": "https://open.spotify.com/track/6mAAOe2kEzYeSGJXYxhEXF"
+    },
+    {
+      "added_at": "2026-12-18 00:01:51",
+      "album": {
+        "name": "Julie",
+        "url": "https://open.spotify.com/album/77AHedVp8CXClI0vfI0gu2"
+      },
+      "artists": [
+        {
+          "name": "Kunmie",
+          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
+        }
+      ],
+      "duration_ms": 178000,
+      "name": "Julie",
+      "url": "https://open.spotify.com/track/3YUXWidbrFVf2NiIWz6j70"
     },
     {
       "added_at": "2026-12-18 00:01:51",
@@ -1107,34 +1107,18 @@
     {
       "added_at": "2026-12-18 00:01:51",
       "album": {
-        "name": "KOWOPE",
-        "url": "https://open.spotify.com/album/2L1fGehxU3KbiqKaPgKoAN"
+        "name": "LOTHARIO",
+        "url": "https://open.spotify.com/album/12uwo37wj6jfulOyeEBoC1"
       },
       "artists": [
         {
-          "name": "Wande Coal",
-          "url": "https://open.spotify.com/artist/1fYVmAFB7sC7eDoF3mJXla"
+          "name": "Bayanni",
+          "url": "https://open.spotify.com/artist/6FbCERtE2CKqEWihHMYjcG"
         }
       ],
-      "duration_ms": 229811,
-      "name": "KOWOPE",
-      "url": "https://open.spotify.com/track/5mMkcsSWFnSzFsh9RF9NPO"
-    },
-    {
-      "added_at": "2026-12-18 00:01:51",
-      "album": {
-        "name": "22",
-        "url": "https://open.spotify.com/album/2wRyRUAyi7cr8XITcisnKb"
-      },
-      "artists": [
-        {
-          "name": "Kunmie",
-          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
-        }
-      ],
-      "duration_ms": 184000,
-      "name": "22",
-      "url": "https://open.spotify.com/track/2Fg70yKdr8dfFTxxV5E3vU"
+      "duration_ms": 156666,
+      "name": "Too Many",
+      "url": "https://open.spotify.com/track/4K2gYCSzMVgGxr34K224V9"
     },
     {
       "added_at": "2026-12-18 00:01:51",
@@ -1155,34 +1139,34 @@
     {
       "added_at": "2026-12-18 00:01:51",
       "album": {
-        "name": "LOTHARIO",
-        "url": "https://open.spotify.com/album/12uwo37wj6jfulOyeEBoC1"
+        "name": "22",
+        "url": "https://open.spotify.com/album/2wRyRUAyi7cr8XITcisnKb"
       },
       "artists": [
         {
-          "name": "Bayanni",
-          "url": "https://open.spotify.com/artist/6FbCERtE2CKqEWihHMYjcG"
+          "name": "Kunmie",
+          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
         }
       ],
-      "duration_ms": 156666,
-      "name": "Too Many",
-      "url": "https://open.spotify.com/track/4K2gYCSzMVgGxr34K224V9"
+      "duration_ms": 184000,
+      "name": "22",
+      "url": "https://open.spotify.com/track/2Fg70yKdr8dfFTxxV5E3vU"
     },
     {
       "added_at": "2026-12-18 00:01:51",
       "album": {
-        "name": "Never",
-        "url": "https://open.spotify.com/album/2INhruz6kN5GiYUHnrAbpm"
+        "name": "KOWOPE",
+        "url": "https://open.spotify.com/album/2L1fGehxU3KbiqKaPgKoAN"
       },
       "artists": [
         {
-          "name": "Timaya",
-          "url": "https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC"
+          "name": "Wande Coal",
+          "url": "https://open.spotify.com/artist/1fYVmAFB7sC7eDoF3mJXla"
         }
       ],
-      "duration_ms": 146592,
-      "name": "Never",
-      "url": "https://open.spotify.com/track/1EsdgUoBXIp72WvMSd3F9g"
+      "duration_ms": 229811,
+      "name": "KOWOPE",
+      "url": "https://open.spotify.com/track/5mMkcsSWFnSzFsh9RF9NPO"
     },
     {
       "added_at": "2026-12-18 00:01:51",
@@ -1203,6 +1187,22 @@
       "duration_ms": 144444,
       "name": "Mamiwater",
       "url": "https://open.spotify.com/track/66OgffrXNmtyiY5Q5V9AEs"
+    },
+    {
+      "added_at": "2026-12-18 00:01:51",
+      "album": {
+        "name": "Never",
+        "url": "https://open.spotify.com/album/2INhruz6kN5GiYUHnrAbpm"
+      },
+      "artists": [
+        {
+          "name": "Timaya",
+          "url": "https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC"
+        }
+      ],
+      "duration_ms": 146592,
+      "name": "Never",
+      "url": "https://open.spotify.com/track/1EsdgUoBXIp72WvMSd3F9g"
     },
     {
       "added_at": "2026-12-18 00:01:51",
@@ -1319,18 +1319,22 @@
     {
       "added_at": "2026-12-18 00:01:51",
       "album": {
-        "name": "DISTANCE",
-        "url": "https://open.spotify.com/album/3DKZQZ18DoO9d78SVEa3WK"
+        "name": "A1 (feat. Kizz Daniel)",
+        "url": "https://open.spotify.com/album/5Z5Uwng7e3a0sdvzX4oMdB"
       },
       "artists": [
         {
-          "name": "Libianca",
-          "url": "https://open.spotify.com/artist/7kjSuFGKhLm8b5qXoMhRkJ"
+          "name": "Shoday",
+          "url": "https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW"
+        },
+        {
+          "name": "Kizz Daniel",
+          "url": "https://open.spotify.com/artist/1X6cBGnXpEpN7CmflLKmLV"
         }
       ],
-      "duration_ms": 132480,
-      "name": "DISTANCE",
-      "url": "https://open.spotify.com/track/3N0U4QtIj3mtQEta7u8Cyv"
+      "duration_ms": 131526,
+      "name": "A1 (feat. Kizz Daniel)",
+      "url": "https://open.spotify.com/track/3kBjs166DWzq9vvxKgRtlw"
     },
     {
       "added_at": "2026-12-18 00:01:51",
@@ -1355,26 +1359,6 @@
     {
       "added_at": "2026-12-18 00:01:51",
       "album": {
-        "name": "A1 (feat. Kizz Daniel)",
-        "url": "https://open.spotify.com/album/5Z5Uwng7e3a0sdvzX4oMdB"
-      },
-      "artists": [
-        {
-          "name": "Shoday",
-          "url": "https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW"
-        },
-        {
-          "name": "Kizz Daniel",
-          "url": "https://open.spotify.com/artist/1X6cBGnXpEpN7CmflLKmLV"
-        }
-      ],
-      "duration_ms": 131526,
-      "name": "A1 (feat. Kizz Daniel)",
-      "url": "https://open.spotify.com/track/3kBjs166DWzq9vvxKgRtlw"
-    },
-    {
-      "added_at": "2026-12-18 00:01:51",
-      "album": {
         "name": "Catapult",
         "url": "https://open.spotify.com/album/3wggJeCAlQiFbx7LK7bHOb"
       },
@@ -1391,6 +1375,22 @@
       "duration_ms": 208000,
       "name": "Catapult",
       "url": "https://open.spotify.com/track/1oWzy39dcfQk7NdRFwaN7Q"
+    },
+    {
+      "added_at": "2026-12-18 00:01:51",
+      "album": {
+        "name": "DISTANCE",
+        "url": "https://open.spotify.com/album/3DKZQZ18DoO9d78SVEa3WK"
+      },
+      "artists": [
+        {
+          "name": "Libianca",
+          "url": "https://open.spotify.com/artist/7kjSuFGKhLm8b5qXoMhRkJ"
+        }
+      ],
+      "duration_ms": 132480,
+      "name": "DISTANCE",
+      "url": "https://open.spotify.com/track/3N0U4QtIj3mtQEta7u8Cyv"
     },
     {
       "added_at": "2026-12-18 00:01:51",

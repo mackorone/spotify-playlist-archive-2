@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 205,731 likes - 50 songs - 3 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 205,742 likes - 50 songs - 3 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,10 +35,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 25 | [What Happens Tomorrow](https://open.spotify.com/track/3qsVI5WHJNRvdS7XBXUEQj) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Astronaut](https://open.spotify.com/album/5O47KmqEB2QQHBpoNUstCD) | 4:04 |
 | 26 | [Skin Trade \- 2010 Remaster](https://open.spotify.com/track/0sEP94eLdxXmK0XyuGeB8f) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Notorious \(Deluxe Edition\)](https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC) | 5:56 |
 | 27 | [Do You Believe in Shame? \- 2010 Remaster](https://open.spotify.com/track/4umuMi2giGbdbVbsVZ5ADf) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:24 |
-| 28 | [Hold Back the Rain \- 2009 Remaster](https://open.spotify.com/track/25fQaP5GWQXhqHeLkcdPzO) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 4:00 |
+| 28 | [My Own Way \- 2009 Remaster](https://open.spotify.com/track/3rbIgWZMXLqOdqpY7XuzVz) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 4:50 |
 | 29 | [\(Reach Up For The\) Sunrise](https://open.spotify.com/track/2eia98Mfphqj2RqIJYaFUV) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Astronaut](https://open.spotify.com/album/5O47KmqEB2QQHBpoNUstCD) | 3:25 |
 | 30 | [Anyone Out There \- 2010 Remaster](https://open.spotify.com/track/51WQtx6CKwDZOHvUnU7R17) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 4:02 |
-| 31 | [My Own Way \- 2009 Remaster](https://open.spotify.com/track/3rbIgWZMXLqOdqpY7XuzVz) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 4:50 |
+| 31 | [Hold Back the Rain \- 2009 Remaster](https://open.spotify.com/track/25fQaP5GWQXhqHeLkcdPzO) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 4:00 |
 | 32 | [Out Of My Mind](https://open.spotify.com/track/3tqzVARAmDQHVFBWgAI4jN) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Medazzaland](https://open.spotify.com/album/45nhj07rdso2hymy6daiJW) | 4:20 |
 | 33 | [The Seventh Stranger \- 2010 Remaster](https://open.spotify.com/track/5GAs1mmMCZKrGXxLuxOVUL) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 5:24 |
 | 34 | [Friends of Mine \- 2010 Remaster](https://open.spotify.com/track/0Mqmt2ZTBRwcwKHDqFR6lw) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 5:43 |
@@ -50,13 +50,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 40 | [Perfect Day](https://open.spotify.com/track/0sRzDwpSHxPDhpB9yKlTaq) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 3:50 |
 | 41 | [Too Much Information](https://open.spotify.com/track/3DMO3orHyVwheG0Adbg8Ox) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran](https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T) | 4:55 |
 | 42 | [Violence of Summer \(Love's Taking Over\)](https://open.spotify.com/track/7dH1uyeLjl0OHWjaJ1GC5k) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Liberty](https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7) | 4:22 |
-| 43 | [I Don't Want Your Love \- Shep Pettibone Mix; 2010 Remaster](https://open.spotify.com/track/14EAufx3zDJvNi4jyrLlCQ) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 3:52 |
-| 44 | [ALL OF YOU](https://open.spotify.com/track/6S4HtlwwMGeBHpMJf7EqXL) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [FUTURE PAST](https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A) | 4:05 |
+| 43 | [ALL OF YOU](https://open.spotify.com/track/6S4HtlwwMGeBHpMJf7EqXL) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [FUTURE PAST](https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A) | 4:05 |
+| 44 | [I Don't Want Your Love \- Shep Pettibone Mix; 2010 Remaster](https://open.spotify.com/track/14EAufx3zDJvNi4jyrLlCQ) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 3:52 |
 | 45 | [What Are the Chances?](https://open.spotify.com/track/5DhND1K80SygVUxb8Pu4Jy) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Paper Gods](https://open.spotify.com/album/2Pvbc55bvFduWqHUUWR0oP) | 4:55 |
 | 46 | [Free to Love](https://open.spotify.com/track/5qxVZ6IWFklcGwwq31j4oW) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Nile Rodgers](https://open.spotify.com/artist/3yDIp0kaq9EFKe07X1X2rz) | [Free to Love](https://open.spotify.com/album/1acqDrYCwHn33jS4mXl6he) | 3:05 |
 | 47 | [White Lines \(Don't Do It\) \[feat\. Melle Mel & Grandmaster Flash & The Furious Five\]](https://open.spotify.com/track/6v3VwiYjFuSYe1pwXGkrOV) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Grandmaster Melle Mel](https://open.spotify.com/artist/0AWhixY9hX7LEPyPMjh4O0), [Grandmaster Flash](https://open.spotify.com/artist/1JfnADNz5yYEq3hrzlZHLk), [The Furious Five](https://open.spotify.com/artist/77iR4WkkEWMrhAw8lFFL2v) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 5:31 |
 | 48 | [BLACK MOONLIGHT](https://open.spotify.com/track/4NaR2d7KJd0q9l73nf33yS) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [DANSE MACABRE](https://open.spotify.com/album/0KisxbRkcWcpSLtjioptif) | 3:06 |
 | 49 | [Shadows on Your Side \- 2010 Remaster](https://open.spotify.com/track/6LcGils4AoSADB9HVmGTJs) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 4:03 |
-| 50 | [EVIL WOMAN](https://open.spotify.com/track/0o4Ae6GviyhijtaJzRGCQa) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [DANSE MACABRE: DE LUXE](https://open.spotify.com/album/0rddUhlCa9avclUuCD3GPA) | 3:50 |
+| 50 | [WING](https://open.spotify.com/track/1ho6oMAuDoJ6r0mopG360r) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [FUTURE PAST](https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A) | 5:19 |
 
-Snapshot ID: `aycagAAAAAAAJwi1nrq21FIc0U0p42Dz`
+Snapshot ID: `ayhsAAAAAAB9YIWkiFprq0ZC5aOmAPey`

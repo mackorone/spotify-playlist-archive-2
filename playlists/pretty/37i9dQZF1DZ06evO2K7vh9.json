@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 103471,
+  "num_followers": 103477,
   "original_name": "This Is Lil Tecca",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aycagAAAAAAeXoRD17EjmMH0kjmXVFMd",
+  "snapshot_id": "ayhsAAAAAAB7BVoPhdhyPeg01y2WN9cB",
   "tracks": [
     {
       "added_at": null,
@@ -719,18 +719,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Blessing",
-        "url": "https://open.spotify.com/album/7hjZI0A6hrUjbZFZsnVGlT"
+        "name": "Trap Thug Family",
+        "url": "https://open.spotify.com/album/2T5uqtLfuewixOOInuc6vC"
       },
       "artists": [
+        {
+          "name": "Trap Thug Family",
+          "url": "https://open.spotify.com/artist/5vaLtyVwbTErZSLqVRCd9b"
+        },
         {
           "name": "Lil Tecca",
           "url": "https://open.spotify.com/artist/4Ga1P7PMIsmqEZqhYZQgDo"
         }
       ],
-      "duration_ms": 144594,
-      "name": "Blessing",
-      "url": "https://open.spotify.com/track/6DswwzQlABrNoqjNydtvuX"
+      "duration_ms": 126093,
+      "name": "Love No Thot (feat. Lil Tecca)",
+      "url": "https://open.spotify.com/track/10axzwbqRSkv4n56GmjmPH"
     },
     {
       "added_at": null,
@@ -751,22 +755,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Trap Thug Family",
-        "url": "https://open.spotify.com/album/2T5uqtLfuewixOOInuc6vC"
+        "name": "Blessing",
+        "url": "https://open.spotify.com/album/7hjZI0A6hrUjbZFZsnVGlT"
       },
       "artists": [
-        {
-          "name": "Trap Thug Family",
-          "url": "https://open.spotify.com/artist/5vaLtyVwbTErZSLqVRCd9b"
-        },
         {
           "name": "Lil Tecca",
           "url": "https://open.spotify.com/artist/4Ga1P7PMIsmqEZqhYZQgDo"
         }
       ],
-      "duration_ms": 126093,
-      "name": "Love No Thot (feat. Lil Tecca)",
-      "url": "https://open.spotify.com/track/10axzwbqRSkv4n56GmjmPH"
+      "duration_ms": 144594,
+      "name": "Blessing",
+      "url": "https://open.spotify.com/track/6DswwzQlABrNoqjNydtvuX"
     },
     {
       "added_at": null,

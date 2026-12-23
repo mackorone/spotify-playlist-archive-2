@@ -1,6 +1,6 @@
 {
   "description": "Kick back and relax with a collection of eclectic and unexpected reimaginings. Cover:  Joy Oladokun",
-  "num_followers": 526970,
+  "num_followers": 526986,
   "original_name": "Chill Covers",
   "owner": {
     "name": "Spotify",
@@ -1595,6 +1595,22 @@
     {
       "added_at": "2022-03-22 14:40:29",
       "album": {
+        "name": "Torn",
+        "url": "https://open.spotify.com/album/00loS4Xy7s2oRHhisLGLXm"
+      },
+      "artists": [
+        {
+          "name": "James TW",
+          "url": "https://open.spotify.com/artist/0B3N0ZINFWvizfa8bKiz4v"
+        }
+      ],
+      "duration_ms": 196333,
+      "name": "Torn",
+      "url": "https://open.spotify.com/track/3Uu8nwa9xA9bxCur5g3oJU"
+    },
+    {
+      "added_at": "2022-03-22 14:40:29",
+      "album": {
         "name": "In My Life",
         "url": "https://open.spotify.com/album/2bW3haSRmwMkq1UBXArTuX"
       },
@@ -1639,22 +1655,6 @@
       "duration_ms": 199386,
       "name": "Addicted To Love",
       "url": "https://open.spotify.com/track/5Z9qwpdBdEEF9h4yl3p8Ns"
-    },
-    {
-      "added_at": "2022-03-22 14:40:29",
-      "album": {
-        "name": "Piano Salt",
-        "url": "https://open.spotify.com/album/7sUZiGol5Ihy11am0fSCip"
-      },
-      "artists": [
-        {
-          "name": "Angie McMahon",
-          "url": "https://open.spotify.com/artist/574ERIqzZ5yZU9JhIf3Ysf"
-        }
-      ],
-      "duration_ms": 346073,
-      "name": "The River (piano)",
-      "url": "https://open.spotify.com/track/7g4zaojGnOpreicaQ5Ixvh"
     }
   ],
   "unique_name": "Chill Covers",

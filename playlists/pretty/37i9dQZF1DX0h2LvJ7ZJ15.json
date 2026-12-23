@@ -1,6 +1,6 @@
 {
   "description": "slowed, reverbed, chopped and screwed.",
-  "num_followers": 1679719,
+  "num_followers": 1679916,
   "original_name": "slowed and reverbed",
   "owner": {
     "name": "Spotify",
@@ -807,6 +807,22 @@
     {
       "added_at": "2026-08-04 14:05:45",
       "album": {
+        "name": "3:15 (OG, Slowed Down + Reverb, Sped Up)",
+        "url": "https://open.spotify.com/album/1RZQkYI9bib46kpfH9qSZV"
+      },
+      "artists": [
+        {
+          "name": "Russ",
+          "url": "https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS"
+        }
+      ],
+      "duration_ms": 195428,
+      "name": "3:15 - Slowed Down + Reverb",
+      "url": "https://open.spotify.com/track/4ooAEchlO6o6WL301WqIkP"
+    },
+    {
+      "added_at": "2026-08-04 14:05:45",
+      "album": {
         "name": "Wrap Me In Plastic",
         "url": "https://open.spotify.com/album/3Igr361QL5Kd2pMs0ywmf6"
       },
@@ -839,22 +855,6 @@
       "duration_ms": 289536,
       "name": "Where's My Love - Slowed",
       "url": "https://open.spotify.com/track/7gCMZGYUvujTe4OF64uvN3"
-    },
-    {
-      "added_at": "2026-08-04 14:05:45",
-      "album": {
-        "name": "3:15 (OG, Slowed Down + Reverb, Sped Up)",
-        "url": "https://open.spotify.com/album/1RZQkYI9bib46kpfH9qSZV"
-      },
-      "artists": [
-        {
-          "name": "Russ",
-          "url": "https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS"
-        }
-      ],
-      "duration_ms": 195428,
-      "name": "3:15 - Slowed Down + Reverb",
-      "url": "https://open.spotify.com/track/4ooAEchlO6o6WL301WqIkP"
     },
     {
       "added_at": "2026-08-04 14:05:45",

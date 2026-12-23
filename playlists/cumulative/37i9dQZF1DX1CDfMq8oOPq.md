@@ -4,7 +4,7 @@
 
 > casaco de pele ✅ cabelo sempre na estica ✅ // Afrodite Bxd
 
-414 songs - 19 hr 17 min
+415 songs - 19 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -234,7 +234,7 @@
 | [Mira Certeira](https://open.spotify.com/track/7yGz3U1uwTOKn5AT3BoW4T) | [Luana Maia](https://open.spotify.com/artist/4Q5AZ3aMWXTKNb1JULAqr6), [Beatriz Denaro](https://open.spotify.com/artist/08dLjh5rmk0p3o562zICJ6), [DJ Yago](https://open.spotify.com/artist/4tdmp3YXtKZU6mk91K9yJb) | [Mira Certeira](https://open.spotify.com/album/5xJL7PsThey7cljPF8sol1) | 2:29 | 2026-04-13 | 2026-04-28 |
 | [mlk me esquece](https://open.spotify.com/track/5KpOnRvxuYU18AQ0HVoQg8) | [A$HP](https://open.spotify.com/artist/5oxgCTOTWnVbCyOXmDEZD9) | [mlk me esquece](https://open.spotify.com/album/5IFvarnHQmfiqGQxhVhxnb) | 1:53 | 2024-03-29 | 2024-04-19 |
 | [Mob](https://open.spotify.com/track/4Lj7Jipbh9Z4QqGJvcIpuN) | [Fenda](https://open.spotify.com/artist/2MOzAmZ3VnuQuUYD1slLSq), [Coyote Beatz](https://open.spotify.com/artist/2PhFsxtwCQLS3e9SJwDN3j) | [Púrpura](https://open.spotify.com/album/0cdIIZgZt1izXSmjPL045h) | 3:39 | 2022-07-08 | 2023-08-05 |
-| [Modo Baddie](https://open.spotify.com/track/7isp5grJjeQEPcLS9vblVx) | [Emilly Guedes](https://open.spotify.com/artist/08UYtcjRd8osOzRZTwtmmr), [Xizoh](https://open.spotify.com/artist/0NjUbCAKnxMxMYT6adoRdI) | [Modo Baddie](https://open.spotify.com/album/2uCQhK9I8RdKFu8UT31pLb) | 2:03 | 2026-09-11 |  |
+| [Modo Baddie](https://open.spotify.com/track/7isp5grJjeQEPcLS9vblVx) | [Emilly Guedes](https://open.spotify.com/artist/08UYtcjRd8osOzRZTwtmmr), [Xizoh](https://open.spotify.com/artist/0NjUbCAKnxMxMYT6adoRdI) | [Modo Baddie](https://open.spotify.com/album/2uCQhK9I8RdKFu8UT31pLb) | 2:03 | 2026-09-11 | 2026-12-23 |
 | [Molinha](https://open.spotify.com/track/4l9eU058jn4MM9EEBA4hIo) | [BIA DOXUM](https://open.spotify.com/artist/0XcasoDbYz9h2IedxeXKaV) | [ÀTÚNWA](https://open.spotify.com/album/05F9ReKiKZ3SVxNpmQd0qL) | 4:14 | 2022-03-11 | 2023-01-21 |
 | [Monopólio Das Gostosas](https://open.spotify.com/track/5pQtycrKv2IxXx0RXIvB8H) | [Jenario Mc](https://open.spotify.com/artist/7w1dLBV1NMYCUd1DvugYOa), [Abaddie](https://open.spotify.com/artist/6SoMTtBXy46Mcv5o98xdv3) | [Monopólio Das Gostosas](https://open.spotify.com/album/2TH5NCqrndKoDlp9V2E9hW) | 3:09 | 2026-08-13 |  |
 | [Morango no Gin](https://open.spotify.com/track/64AaCofmb0AqrN7vWuXO5c) | [Barona](https://open.spotify.com/artist/26STitvgUGkBvAG0obuDQn), [Mu540](https://open.spotify.com/artist/13yQqjPy4Esq0Ru3R1fipU) | [Morango no Gin](https://open.spotify.com/album/6nkJrMukU7V3XXfVKLujjA) | 2:29 | 2022-06-17 | 2023-08-26 |
@@ -415,6 +415,7 @@
 | [Vinhedo](https://open.spotify.com/track/3Jk2PrmUEspv0c8HcWPqia) | [Kadri](https://open.spotify.com/artist/080IizDi2wwWfkw1zPdBZz), [Rap Box](https://open.spotify.com/artist/5FEcNzwbLj2pvhgZFojYAp) | [Vinhedo](https://open.spotify.com/album/1O8M18t6aiWpNNsQsKx2gh) | 3:02 | 2022-11-11 | 2023-04-09 |
 | [Vinho e Sushi](https://open.spotify.com/track/5m6jyw6GLzw9Bpdhgv24PT) | [Afrodite Bxd](https://open.spotify.com/artist/6yofdBnMvY2T1pjLwlN6i5), [DJ 2F](https://open.spotify.com/artist/3tkq9ZnBaejLPLRpg8kGET) | [O Começo de Algo Novo](https://open.spotify.com/album/0v78d5gyOHWhxexMv0QEwf) | 2:06 | 2026-11-23 |  |
 | [Vish](https://open.spotify.com/track/6hQ5cvIg7XRqG1zMRqx9o2) | [gabss](https://open.spotify.com/artist/50eJSWy0PG43JLWFkIXR4E), [MC KTRINE](https://open.spotify.com/artist/5OYUyB5akCjyfKq9TDn283), [Vinni OG Beats](https://open.spotify.com/artist/68mX2E0DwXVeyVSE9SHht2) | [Vish](https://open.spotify.com/album/67JUKKWnQ4AjhafRqeICT9) | 2:44 | 2024-05-03 | 2024-05-11 |
+| [Visão Noturna](https://open.spotify.com/track/5z3ulUceT4Y5BJN7ypCBJP) | [Freeda](https://open.spotify.com/artist/4rlGEW33pML5GlqS4lsWyp) | [Visão Noturna](https://open.spotify.com/album/3zg6ame6oCagxVXjPbR0lv) | 2:04 | 2026-12-22 |  |
 | [Você Parece Com Vergonha](https://open.spotify.com/track/5r4pDmk3fENDZCc06xrHsJ) | [AJULIACOSTA](https://open.spotify.com/artist/0eHkGhhUyp3LZdtZjaA8gd) | [Você Parece Com Vergonha](https://open.spotify.com/album/3dNBEUQg3uKKvpoCNEwicy) | 3:03 | 2024-07-12 | 2025-11-15 |
 | [Vou Atrás](https://open.spotify.com/track/5Q5VE9VJtiroXsLxTQWOGM) | [Malía](https://open.spotify.com/artist/06Ta0NqRjBW6qubwdyeb9u) | [Som Da Minha Casa](https://open.spotify.com/album/7baL0IZSoNpKjn5aNykKhc) | 2:26 | 2023-12-15 | 2024-01-20 |
 | [Who Cares?](https://open.spotify.com/track/2KgRLOrzPKSy4ur5DPqzt3) | [Debbys](https://open.spotify.com/artist/1u77sNbUjAaku0o9mcpi6z), [grenier spinz](https://open.spotify.com/artist/0NScuC0UGxFvZ76OlHPIWJ) | [Who Cares?](https://open.spotify.com/album/5RSm9jbk6T7IiTzJWqsjtn) | 1:54 | 2023-08-04 | 2023-08-19 |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 48306,
+  "num_followers": 48327,
   "original_name": "This Is Codiciado",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aycagAAAAAA/CrOIMfSqRwQkZDmlzFQA",
+  "snapshot_id": "ayhsAAAAAADmol3w8jPI6hYTrm+NSfh5",
   "tracks": [
     {
       "added_at": null,
@@ -615,6 +615,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Bragados Y Migajeros En Vivo, Vol. 1",
+        "url": "https://open.spotify.com/album/3fT2kN1p1WmWVyWM7LBItS"
+      },
+      "artists": [
+        {
+          "name": "Codiciado",
+          "url": "https://open.spotify.com/artist/0IoWUuXfqpkfpxBRzthHU4"
+        }
+      ],
+      "duration_ms": 216211,
+      "name": "Lo Intentamos - En Vivo",
+      "url": "https://open.spotify.com/track/4lC28bmC4xyKevPBlAHK3y"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "PISTEANDO DESDE LOS ANGELES (En Vivo)",
         "url": "https://open.spotify.com/album/3QbPa15debwncYYRMvb1hL"
       },
@@ -631,6 +647,22 @@
       "duration_ms": 242928,
       "name": "AMOR LIMOSNERO - En Vivo desde Los \u00c1ngeles",
       "url": "https://open.spotify.com/track/2YJP21RyT4UKKocPJQJGku"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "As\u00ed Es La Vida",
+        "url": "https://open.spotify.com/album/0TWwVA2SLE68qEemMfl9NC"
+      },
+      "artists": [
+        {
+          "name": "Codiciado",
+          "url": "https://open.spotify.com/artist/0IoWUuXfqpkfpxBRzthHU4"
+        }
+      ],
+      "duration_ms": 225818,
+      "name": "Cinco Celulares",
+      "url": "https://open.spotify.com/track/40KkKXHkNTgKg2zn1FINi2"
     },
     {
       "added_at": null,
@@ -655,22 +687,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "As\u00ed Es La Vida",
-        "url": "https://open.spotify.com/album/0TWwVA2SLE68qEemMfl9NC"
-      },
-      "artists": [
-        {
-          "name": "Codiciado",
-          "url": "https://open.spotify.com/artist/0IoWUuXfqpkfpxBRzthHU4"
-        }
-      ],
-      "duration_ms": 225818,
-      "name": "Cinco Celulares",
-      "url": "https://open.spotify.com/track/40KkKXHkNTgKg2zn1FINi2"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Bragados Y Migajeros En Vivo, Vol. 1",
         "url": "https://open.spotify.com/album/3fT2kN1p1WmWVyWM7LBItS"
       },
@@ -678,11 +694,15 @@
         {
           "name": "Codiciado",
           "url": "https://open.spotify.com/artist/0IoWUuXfqpkfpxBRzthHU4"
+        },
+        {
+          "name": "Saul El Jaguar Alarc\u00f3n",
+          "url": "https://open.spotify.com/artist/4zDxqX7DmkPcNfXkrPuYro"
         }
       ],
-      "duration_ms": 216211,
-      "name": "Lo Intentamos - En Vivo",
-      "url": "https://open.spotify.com/track/4lC28bmC4xyKevPBlAHK3y"
+      "duration_ms": 238252,
+      "name": "La Luna - En Vivo",
+      "url": "https://open.spotify.com/track/2zhOEDCrSEICoMZxRhsqos"
     },
     {
       "added_at": null,
@@ -748,13 +768,13 @@
           "url": "https://open.spotify.com/artist/0IoWUuXfqpkfpxBRzthHU4"
         },
         {
-          "name": "Saul El Jaguar Alarc\u00f3n",
-          "url": "https://open.spotify.com/artist/4zDxqX7DmkPcNfXkrPuYro"
+          "name": "Los Nuevos Rebeldes",
+          "url": "https://open.spotify.com/artist/3OFZZxPrO2uYjDVglqTwEr"
         }
       ],
-      "duration_ms": 238252,
-      "name": "La Luna - En Vivo",
-      "url": "https://open.spotify.com/track/2zhOEDCrSEICoMZxRhsqos"
+      "duration_ms": 187448,
+      "name": "Estuve Con Otra - En Vivo",
+      "url": "https://open.spotify.com/track/2j1L8Qd4HqOyIVq2fYWIKN"
     },
     {
       "added_at": null,
@@ -827,26 +847,6 @@
       "duration_ms": 178500,
       "name": "Mexican Flan",
       "url": "https://open.spotify.com/track/5EnoBLm3M7rN7XWQ1nfhXv"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Bragados Y Migajeros En Vivo, Vol. 1",
-        "url": "https://open.spotify.com/album/3fT2kN1p1WmWVyWM7LBItS"
-      },
-      "artists": [
-        {
-          "name": "Codiciado",
-          "url": "https://open.spotify.com/artist/0IoWUuXfqpkfpxBRzthHU4"
-        },
-        {
-          "name": "Los Nuevos Rebeldes",
-          "url": "https://open.spotify.com/artist/3OFZZxPrO2uYjDVglqTwEr"
-        }
-      ],
-      "duration_ms": 187448,
-      "name": "Estuve Con Otra - En Vivo",
-      "url": "https://open.spotify.com/track/2j1L8Qd4HqOyIVq2fYWIKN"
     },
     {
       "added_at": null,

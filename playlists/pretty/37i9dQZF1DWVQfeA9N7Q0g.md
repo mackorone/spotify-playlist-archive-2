@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVQfeA9N7Q0g.md) - [plain]
 
 > I nomi di quest'anno sono fuori e non ci resta altro che aspettare la Settimana Santa 🙂‍↕️💐
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,211,988 likes - 58 songs - 3 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,211,897 likes - 58 songs - 3 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
