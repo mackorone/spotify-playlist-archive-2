@@ -715,6 +715,24 @@
     },
     {
       "album": {
+        "name": "Break the Walls",
+        "url": "https://open.spotify.com/album/1r8zL7koKiba4nWkhZAOjW"
+      },
+      "artists": [
+        {
+          "name": "Eyewonder",
+          "url": "https://open.spotify.com/artist/382fgUv3X5FVJYa4tlBHsu"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189521,
+      "name": "Break the Walls",
+      "url": "https://open.spotify.com/track/5fM2U7gWzsjwNkGC8r1bS5"
+    },
+    {
+      "album": {
         "name": "Break These Chains",
         "url": "https://open.spotify.com/album/5x59iPEINkuzJY35NV7hbf"
       },

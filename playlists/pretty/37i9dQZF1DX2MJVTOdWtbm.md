@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2MJVTOdWtbm.md) - [plain]
 
 > The home of Latin R&B ❤️ La casa del R&B Latino\. Cover: Dalex
 
-[Spotify](https://open.spotify.com/user/spotify) - 173,136 likes - 151 songs - 7 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 173,146 likes - 151 songs - 7 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVOrABrZKBq.md) - [plain]
 
 > Les nouveautés rap franco sans frontières\. Photo: White\-B
 
-[Spotify](https://open.spotify.com/user/spotify) - 25,782 likes - 100 songs - 4 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 25,794 likes - 100 songs - 4 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -78,16 +78,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVOrABrZKBq.md) - [plain]
 | 68 | [Chanel](https://open.spotify.com/track/0jyGEBJvHMxZhoI8768SIz) | [L2B](https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM) | [FAST LIFE](https://open.spotify.com/album/6veJjIj238yfsTg137hv4C) | 2:20 |
 | 69 | [Belvedere](https://open.spotify.com/track/5HjHYoZgZCeNvxG0IgmSNE) | [Bello&Dallas](https://open.spotify.com/artist/2zW6nGPGBEaGNENvqaw9lo) | [Belvedere](https://open.spotify.com/album/5YnbCL9UKWTNZXrISGZV8h) | 2:03 |
 | 70 | [Original](https://open.spotify.com/track/109zXHAHalUdn5mNwVQEWR) | [Yuzmv](https://open.spotify.com/artist/1cYA2rnKwpVYe9iVH3Djjm) | [Original](https://open.spotify.com/album/48Hg4ayoKyRWVgjhc3yhE1) | 2:24 |
-| 71 | [Nowhere 2](https://open.spotify.com/track/2zpcE21SuB8FsuwcYZMArD) | [Bouss](https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq) | [Nowhere 2](https://open.spotify.com/album/3i136AqIrEBCxxlmNletJB) | 2:59 |
-| 72 | [À tes côtés](https://open.spotify.com/track/27MfyUGrOwMG6BIofE63N3) | [Djadja & Dinaz](https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v) | [À tes côtés](https://open.spotify.com/album/1TnTcUJwKAquK4VFysI4YA) | 2:27 |
-| 73 | [Lululemon](https://open.spotify.com/track/4NUbhcdKi2nfq6RUUgKyWV) | [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Lululemon](https://open.spotify.com/album/2Apc6tczxlwREDpRKW7q1P) | 2:51 |
-| 74 | [AVEC MOI](https://open.spotify.com/track/2ZxulKXVUpatqUe0quNMtP) | [RnBoi](https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc), [Nono La Grinta](https://open.spotify.com/artist/4P2HohWBtvSxxwabNDdYXN) | [AVEC MOI](https://open.spotify.com/album/3mT7JQV1sTV81SKPxkq0OA) | 3:02 |
+| 71 | [À tes côtés](https://open.spotify.com/track/27MfyUGrOwMG6BIofE63N3) | [Djadja & Dinaz](https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v) | [À tes côtés](https://open.spotify.com/album/1TnTcUJwKAquK4VFysI4YA) | 2:27 |
+| 72 | [Nowhere 2](https://open.spotify.com/track/2zpcE21SuB8FsuwcYZMArD) | [Bouss](https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq) | [Nowhere 2](https://open.spotify.com/album/3i136AqIrEBCxxlmNletJB) | 2:59 |
+| 73 | [AVEC MOI](https://open.spotify.com/track/2ZxulKXVUpatqUe0quNMtP) | [RnBoi](https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc), [Nono La Grinta](https://open.spotify.com/artist/4P2HohWBtvSxxwabNDdYXN) | [AVEC MOI](https://open.spotify.com/album/3mT7JQV1sTV81SKPxkq0OA) | 3:02 |
+| 74 | [Lululemon](https://open.spotify.com/track/4NUbhcdKi2nfq6RUUgKyWV) | [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Lululemon](https://open.spotify.com/album/2Apc6tczxlwREDpRKW7q1P) | 2:51 |
 | 75 | [FRENCH CONNEXION, Pt.3](https://open.spotify.com/track/2O4oItDRAYlaJPqCcpN2FP) | [Timar](https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D) | [FRENCH CONNEXION, Pt.3](https://open.spotify.com/album/2hFWii4JgG7lYZIR309Vec) | 3:28 |
-| 76 | [BBL](https://open.spotify.com/track/3zoUavHhrlojdvFOxZo1Ny) | [OG Plugging](https://open.spotify.com/artist/4nNMVdEVJRDHBVpKbvtsPx) | [BBL](https://open.spotify.com/album/5vETXvgVjoVMQPuduE0pqM) | 2:15 |
-| 77 | [Maman ne dort pas](https://open.spotify.com/track/13s4WADIFnSBfLYJ8KW4hr) | [Djadja & Dinaz](https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v) | [Matière Noire](https://open.spotify.com/album/7zfXEgQCawBuwXsG5ycP4A) | 3:30 |
-| 78 | [ATL](https://open.spotify.com/track/6FfgsAZ4s1D6X7jKNpw7lt) | [La Mano 1.9](https://open.spotify.com/artist/78iJ2FMbYAFY3djO4PbWZi), [Gazo](https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I), [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [ATL](https://open.spotify.com/album/727sWTkDYJa8EcqR7uLrt2) | 2:43 |
-| 79 | [On s'en remettra](https://open.spotify.com/track/7JvzRToaM519jq828PQtX2) | [Bigflo & Oli](https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs) | [On s'en remettra](https://open.spotify.com/album/0qVfilKlmNjBrjeR2jSugx) | 3:04 |
-| 80 | [Ballon D'or](https://open.spotify.com/track/3ygslH1eoPaSrhW8ewR4Og) | [Le Crime](https://open.spotify.com/artist/00edlcHg3ILdHtrYL54bxX), [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Casus Belli](https://open.spotify.com/album/14hA41kJGeJi4MfY3EcMqk) | 3:26 |
+| 76 | [Maman ne dort pas](https://open.spotify.com/track/13s4WADIFnSBfLYJ8KW4hr) | [Djadja & Dinaz](https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v) | [Matière Noire](https://open.spotify.com/album/7zfXEgQCawBuwXsG5ycP4A) | 3:30 |
+| 77 | [BBL](https://open.spotify.com/track/3zoUavHhrlojdvFOxZo1Ny) | [OG Plugging](https://open.spotify.com/artist/4nNMVdEVJRDHBVpKbvtsPx) | [BBL](https://open.spotify.com/album/5vETXvgVjoVMQPuduE0pqM) | 2:15 |
+| 78 | [On s'en remettra](https://open.spotify.com/track/7JvzRToaM519jq828PQtX2) | [Bigflo & Oli](https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs) | [On s'en remettra](https://open.spotify.com/album/0qVfilKlmNjBrjeR2jSugx) | 3:04 |
+| 79 | [Ballon D'or](https://open.spotify.com/track/3ygslH1eoPaSrhW8ewR4Og) | [Le Crime](https://open.spotify.com/artist/00edlcHg3ILdHtrYL54bxX), [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Casus Belli](https://open.spotify.com/album/14hA41kJGeJi4MfY3EcMqk) | 3:26 |
+| 80 | [ATL](https://open.spotify.com/track/6FfgsAZ4s1D6X7jKNpw7lt) | [La Mano 1.9](https://open.spotify.com/artist/78iJ2FMbYAFY3djO4PbWZi), [Gazo](https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I), [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [ATL](https://open.spotify.com/album/727sWTkDYJa8EcqR7uLrt2) | 2:43 |
 | 81 | [PILIER](https://open.spotify.com/track/14Gt0PQM7nxO5Etc2wwcpU) | [Ninho](https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH) | [M.I.L.S 4](https://open.spotify.com/album/11XkHp613L7iXDGbQV9lAJ) | 3:10 |
 | 82 | [RANIA](https://open.spotify.com/track/11toKjZRD7soOuH5ZFpWkL) | [Niro](https://open.spotify.com/artist/1wAtSe79kItIb9nf5EhI2Q) | [RANIA](https://open.spotify.com/album/1FjfhevUGJ8RjvAi3ZhMPV) | 3:42 |
 | 83 | [Outfit](https://open.spotify.com/track/1HQwlH7X57uel45g0gAX8l) | [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [Outfit](https://open.spotify.com/album/4NZPLdLPNP6WTS0TjdPdlt) | 2:28 |

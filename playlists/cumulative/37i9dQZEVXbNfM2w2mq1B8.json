@@ -8906,7 +8906,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 248215,
       "name": "Danoto kopay",
       "url": "https://open.spotify.com/track/1NCd6Euj3t2wiYRgPaX162"
@@ -18768,7 +18768,7 @@
       ],
       "date_added": "2026-12-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-19",
+      "date_removed": null,
       "duration_ms": 217225,
       "name": "Imash da vzimash",
       "url": "https://open.spotify.com/track/6ICcpYBbiwunKgt12VEGPD"
@@ -29867,6 +29867,24 @@
     },
     {
       "album": {
+        "name": "Peperudka",
+        "url": "https://open.spotify.com/album/1G9Zn1gD0vowwxOiofVYA8"
+      },
+      "artists": [
+        {
+          "name": "Stefcho Bend",
+          "url": "https://open.spotify.com/artist/3eurqBUqxPJRHcaUCKZxrA"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179124,
+      "name": "Peperudka",
+      "url": "https://open.spotify.com/track/6B2N7yH9ywX96N7nqeHG5D"
+    },
+    {
+      "album": {
         "name": "\u00f7 (Deluxe)",
         "url": "https://open.spotify.com/album/3T4tUhGYeRNVUGevb0wThu"
       },
@@ -35454,7 +35472,7 @@
       ],
       "date_added": "2021-12-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 165900,
       "name": "Snowman",
       "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
@@ -46052,7 +46070,7 @@
       ],
       "date_added": "2026-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 209874,
       "name": "\u0413\u0443\u0431\u044f \u0442\u0435 \u0431\u0430\u0432\u043d\u043e",
       "url": "https://open.spotify.com/track/6s0PycZ5IjaRJ9PffDP22T"
@@ -49316,7 +49334,7 @@
       ],
       "date_added": "2026-04-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 241960,
       "name": "\u041c\u043e\u043c\u0447\u0435 \u0431\u0435\u0437 \u0441\u044a\u0440\u0446\u0435",
       "url": "https://open.spotify.com/track/751kslplg7iAx3bD98pZgs"

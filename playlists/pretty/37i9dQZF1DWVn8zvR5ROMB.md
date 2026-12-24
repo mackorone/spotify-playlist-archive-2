@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVn8zvR5ROMB.md) - [plain]
 
 > Country music's latest offerings featuring Matt Schuster, Twin Fin and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 413,996 likes - 119 songs - 6 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 414,030 likes - 119 songs - 6 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVn8zvR5ROMB.md) - [plain]
 | 26 | [Addicted to Dance Halls](https://open.spotify.com/track/7LIAjG8oE8NRcj8BUC3HcG) | [Hayden Haddock](https://open.spotify.com/artist/5p0bBvnrdTP0HeZWLIZJQL), [Tracy Byrd](https://open.spotify.com/artist/0xxJO75NeIAF5jYruLYIDT) | [Addicted to Dance Halls](https://open.spotify.com/album/4wyIfgiXwSkuo7EAoENePU) | 3:16 |
 | 27 | [Not Enough](https://open.spotify.com/track/41eqQhK74eoFbnKZPuDVqZ) | [Noah Brigden](https://open.spotify.com/artist/5EdacsFISJ3eDuq0Knbbub) | [Not Enough](https://open.spotify.com/album/5eK4Hh96Ee3T3VoDJHqci0) | 4:01 |
 | 28 | [Love Yourself](https://open.spotify.com/track/4LogTYa7OEU8N0YuRjZHm9) | [Cammy Barnes](https://open.spotify.com/artist/28J1DHByWcyaurTUQ8Rzs9) | [Love Yourself](https://open.spotify.com/album/0VZa8qr1JlEP1nMzCLj1MF) | 2:25 |
-| 29 | [Heart of the Matter](https://open.spotify.com/track/58WMKsSn1O2Vrl54e3GQf0) | [Adam Doleac](https://open.spotify.com/artist/4NsVVzuaZGk4aya8Pyacew) | [Heart of the Matter](https://open.spotify.com/album/2yB7BkRTi4KbkUiXwUWdWn) | 5:00 |
+| 29 | [Heart of the Matter](https://open.spotify.com/track/58WMKsSn1O2Vrl54e3GQf0) | [Adam Doleac](https://open.spotify.com/artist/4NsVVzuaZGk4aya8Pyacew) | [The Heart of the Matter](https://open.spotify.com/album/2yB7BkRTi4KbkUiXwUWdWn) | 5:00 |
 | 30 | [Moon Over Georgia \(Her POV\)](https://open.spotify.com/track/2uX0EwnYSqB2N5osaSD9RF) | [Mae Estes](https://open.spotify.com/artist/6352GDDDFjnbhNMDbCRIuX) | [Moon Over Georgia \(Her POV\)](https://open.spotify.com/album/1KRv82YBM7Tbq0Eec2VQPs) | 3:24 |
 | 31 | [Take A Bow](https://open.spotify.com/track/6aT0go0WEnWxmzOMBYUod1) | [Logan Michael](https://open.spotify.com/artist/3id1CBPBWkf8n5eeIM7q1y) | [Take A Bow](https://open.spotify.com/album/7xjdDk7b7rRmvfmsF1cjXc) | 3:28 |
 | 32 | [Entertained Yet?](https://open.spotify.com/track/6YDNGuSxTTAhHih5t8Smoi) | [Halle Kearns](https://open.spotify.com/artist/1qhXfHiXKvDP2563X2uFpY) | [Entertained Yet?](https://open.spotify.com/album/1phAROblUzBgGI907kGW2l) | 4:04 |

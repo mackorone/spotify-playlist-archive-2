@@ -1,6 +1,6 @@
 {
   "description": "Real nasty house \ud83d\udd25\ud83d\udd25 featuring VENGA",
-  "num_followers": 1309363,
+  "num_followers": 1309334,
   "original_name": "Nasty Bits",
   "owner": {
     "name": "Spotify",
@@ -1133,6 +1133,22 @@
       "url": "https://open.spotify.com/track/4Nl32YRv6I3SenFccnCXN2"
     },
     {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "Shook Ones, PT. III",
+        "url": "https://open.spotify.com/album/3O9VVRJeKfnT0XBTZIhRVb"
+      },
+      "artists": [
+        {
+          "name": "HNTR",
+          "url": "https://open.spotify.com/artist/3R0yz9xgTmCOLQMPcJ6MuU"
+        }
+      ],
+      "duration_ms": 218398,
+      "name": "Shook Ones, PT. III",
+      "url": "https://open.spotify.com/track/1pZVr0g2zWmsCXoUjFqNZZ"
+    },
+    {
       "added_at": "2026-07-10 04:01:45",
       "album": {
         "name": "I Can Dance",
@@ -1151,22 +1167,6 @@
       "duration_ms": 176363,
       "name": "I Can Dance",
       "url": "https://open.spotify.com/track/3vF5tKs2uDgmFd3TzwrJ17"
-    },
-    {
-      "added_at": "2026-01-09 16:39:37",
-      "album": {
-        "name": "Shook Ones, PT. III",
-        "url": "https://open.spotify.com/album/3O9VVRJeKfnT0XBTZIhRVb"
-      },
-      "artists": [
-        {
-          "name": "HNTR",
-          "url": "https://open.spotify.com/artist/3R0yz9xgTmCOLQMPcJ6MuU"
-        }
-      ],
-      "duration_ms": 218398,
-      "name": "Shook Ones, PT. III",
-      "url": "https://open.spotify.com/track/1pZVr0g2zWmsCXoUjFqNZZ"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -1465,6 +1465,22 @@
       "url": "https://open.spotify.com/track/5NWRdre3LrjUqu219gGspZ"
     },
     {
+      "added_at": "2026-09-11 04:01:44",
+      "album": {
+        "name": "BADDIE",
+        "url": "https://open.spotify.com/album/0g1RE8cvHgGNfeOHxXGe2D"
+      },
+      "artists": [
+        {
+          "name": "Matt Faulk",
+          "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
+        }
+      ],
+      "duration_ms": 190170,
+      "name": "BADDIE",
+      "url": "https://open.spotify.com/track/5aCfSFFmhyaKASq13OPlaA"
+    },
+    {
       "added_at": "2026-08-28 04:01:56",
       "album": {
         "name": "Plain Jane",
@@ -1483,22 +1499,6 @@
       "duration_ms": 179074,
       "name": "Plain Jane",
       "url": "https://open.spotify.com/track/6qHO2D1ZEvpSiHNnfclRAa"
-    },
-    {
-      "added_at": "2026-09-11 04:01:44",
-      "album": {
-        "name": "BADDIE",
-        "url": "https://open.spotify.com/album/0g1RE8cvHgGNfeOHxXGe2D"
-      },
-      "artists": [
-        {
-          "name": "Matt Faulk",
-          "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
-        }
-      ],
-      "duration_ms": 190170,
-      "name": "BADDIE",
-      "url": "https://open.spotify.com/track/5aCfSFFmhyaKASq13OPlaA"
     },
     {
       "added_at": "2026-07-10 04:01:45",
@@ -1563,30 +1563,6 @@
     {
       "added_at": "2026-01-09 16:39:37",
       "album": {
-        "name": "WHO (You Know What I'm Waiting For)",
-        "url": "https://open.spotify.com/album/5UsK5bC1PptKzN6YGNxsaH"
-      },
-      "artists": [
-        {
-          "name": "Tujamo",
-          "url": "https://open.spotify.com/artist/2vVNxGBvKRQMWwI5c8KmYh"
-        },
-        {
-          "name": "Plastik Funk",
-          "url": "https://open.spotify.com/artist/7wmCy21VjfmbP8DznMJe8v"
-        },
-        {
-          "name": "Luciana",
-          "url": "https://open.spotify.com/artist/4ugGMtXC28CVR5hlYJy9wV"
-        }
-      ],
-      "duration_ms": 134400,
-      "name": "WHO (You Know What I'm Waiting For)",
-      "url": "https://open.spotify.com/track/6eTWVeUjiHH9BeWZI5oyyq"
-    },
-    {
-      "added_at": "2026-01-09 16:39:37",
-      "album": {
         "name": "Earthquake",
         "url": "https://open.spotify.com/album/0NksrZrnQcFMSxiRnu6den"
       },
@@ -1615,6 +1591,30 @@
       "duration_ms": 178182,
       "name": "Unf*ck Your Mind",
       "url": "https://open.spotify.com/track/3Ccc7QTLZwsJoqa9j7unue"
+    },
+    {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "WHO (You Know What I'm Waiting For)",
+        "url": "https://open.spotify.com/album/5UsK5bC1PptKzN6YGNxsaH"
+      },
+      "artists": [
+        {
+          "name": "Tujamo",
+          "url": "https://open.spotify.com/artist/2vVNxGBvKRQMWwI5c8KmYh"
+        },
+        {
+          "name": "Plastik Funk",
+          "url": "https://open.spotify.com/artist/7wmCy21VjfmbP8DznMJe8v"
+        },
+        {
+          "name": "Luciana",
+          "url": "https://open.spotify.com/artist/4ugGMtXC28CVR5hlYJy9wV"
+        }
+      ],
+      "duration_ms": 134400,
+      "name": "WHO (You Know What I'm Waiting For)",
+      "url": "https://open.spotify.com/track/6eTWVeUjiHH9BeWZI5oyyq"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -1749,22 +1749,6 @@
       "url": "https://open.spotify.com/track/6w8CTLwDoG60RZwUs1oDXd"
     },
     {
-      "added_at": "2026-08-14 04:01:19",
-      "album": {
-        "name": "HIM",
-        "url": "https://open.spotify.com/album/476P50D7vX7U1LaMOKJHNI"
-      },
-      "artists": [
-        {
-          "name": "Matt Faulk",
-          "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
-        }
-      ],
-      "duration_ms": 197272,
-      "name": "HIM",
-      "url": "https://open.spotify.com/track/16zqNYSHjvKTNnvhKRQmp0"
-    },
-    {
       "added_at": "2026-05-15 15:18:31",
       "album": {
         "name": "I Wanna Dance",
@@ -1779,6 +1763,22 @@
       "duration_ms": 183998,
       "name": "I Wanna Dance",
       "url": "https://open.spotify.com/track/2DqGfTYbejCSIe0DGsqClz"
+    },
+    {
+      "added_at": "2026-08-14 04:01:19",
+      "album": {
+        "name": "HIM",
+        "url": "https://open.spotify.com/album/476P50D7vX7U1LaMOKJHNI"
+      },
+      "artists": [
+        {
+          "name": "Matt Faulk",
+          "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
+        }
+      ],
+      "duration_ms": 197272,
+      "name": "HIM",
+      "url": "https://open.spotify.com/track/16zqNYSHjvKTNnvhKRQmp0"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -1819,22 +1819,6 @@
       "duration_ms": 177458,
       "name": "Paradise",
       "url": "https://open.spotify.com/track/6HuYuY6eUIVaTZWpTDpNbq"
-    },
-    {
-      "added_at": "2026-11-06 21:33:56",
-      "album": {
-        "name": "The Return of the OG",
-        "url": "https://open.spotify.com/album/0TDzwSBrbIZ3ytK74AIwQ1"
-      },
-      "artists": [
-        {
-          "name": "Malaa",
-          "url": "https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS"
-        }
-      ],
-      "duration_ms": 138750,
-      "name": "The Return of the OG",
-      "url": "https://open.spotify.com/track/1M7Sq0l10P9H4aJ7vaqorv"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -1893,6 +1877,22 @@
       "url": "https://open.spotify.com/track/1gWJZZoUzScXlKgXEKuxFr"
     },
     {
+      "added_at": "2026-11-06 21:33:56",
+      "album": {
+        "name": "The Return of the OG",
+        "url": "https://open.spotify.com/album/0TDzwSBrbIZ3ytK74AIwQ1"
+      },
+      "artists": [
+        {
+          "name": "Malaa",
+          "url": "https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS"
+        }
+      ],
+      "duration_ms": 138750,
+      "name": "The Return of the OG",
+      "url": "https://open.spotify.com/track/1M7Sq0l10P9H4aJ7vaqorv"
+    },
+    {
       "added_at": "2026-08-07 04:01:21",
       "album": {
         "name": "Dance MF",
@@ -1907,42 +1907,6 @@
       "duration_ms": 134310,
       "name": "Dance MF",
       "url": "https://open.spotify.com/track/1kzO3wvwDS9faw9oWzuuSl"
-    },
-    {
-      "added_at": "2026-12-04 05:01:01",
-      "album": {
-        "name": "F#ck it",
-        "url": "https://open.spotify.com/album/76G1hpJejGfRmTvSAJtaMb"
-      },
-      "artists": [
-        {
-          "name": "Malaa",
-          "url": "https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS"
-        },
-        {
-          "name": "Illegal Music",
-          "url": "https://open.spotify.com/artist/1GtUSudmcirmaUqcgBzu3u"
-        }
-      ],
-      "duration_ms": 179527,
-      "name": "F#ck it",
-      "url": "https://open.spotify.com/track/5ke7cXQU3hHBAc24TOL2CI"
-    },
-    {
-      "added_at": "2026-01-09 16:39:37",
-      "album": {
-        "name": "Let Me Clear My Throat",
-        "url": "https://open.spotify.com/album/2b6Uc8pfLq9SeITcAobTMt"
-      },
-      "artists": [
-        {
-          "name": "Devault",
-          "url": "https://open.spotify.com/artist/1VBAKMui4zm5MnBWNn3NbL"
-        }
-      ],
-      "duration_ms": 161818,
-      "name": "Let Me Clear My Throat",
-      "url": "https://open.spotify.com/track/7dP5EtY64b0dWwcWXb8Xlq"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -1965,6 +1929,22 @@
       "url": "https://open.spotify.com/track/4ati0obORrjjYFtYWqKTQY"
     },
     {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "Let Me Clear My Throat",
+        "url": "https://open.spotify.com/album/2b6Uc8pfLq9SeITcAobTMt"
+      },
+      "artists": [
+        {
+          "name": "Devault",
+          "url": "https://open.spotify.com/artist/1VBAKMui4zm5MnBWNn3NbL"
+        }
+      ],
+      "duration_ms": 161818,
+      "name": "Let Me Clear My Throat",
+      "url": "https://open.spotify.com/track/7dP5EtY64b0dWwcWXb8Xlq"
+    },
+    {
       "added_at": "2026-10-02 04:01:32",
       "album": {
         "name": "3D",
@@ -1983,6 +1963,26 @@
       "duration_ms": 187500,
       "name": "3D",
       "url": "https://open.spotify.com/track/6ep0hLz1DJS78kdWDWtgLT"
+    },
+    {
+      "added_at": "2026-12-04 05:01:01",
+      "album": {
+        "name": "F#ck it",
+        "url": "https://open.spotify.com/album/76G1hpJejGfRmTvSAJtaMb"
+      },
+      "artists": [
+        {
+          "name": "Malaa",
+          "url": "https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS"
+        },
+        {
+          "name": "Illegal Music",
+          "url": "https://open.spotify.com/artist/1GtUSudmcirmaUqcgBzu3u"
+        }
+      ],
+      "duration_ms": 179527,
+      "name": "F#ck it",
+      "url": "https://open.spotify.com/track/5ke7cXQU3hHBAc24TOL2CI"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -2045,22 +2045,6 @@
       "url": "https://open.spotify.com/track/59oNw10kWdQbWaYl2mYUVM"
     },
     {
-      "added_at": "2026-07-17 04:01:08",
-      "album": {
-        "name": "No Bite",
-        "url": "https://open.spotify.com/album/5erPjmJ7ZdhvpuFtta4me2"
-      },
-      "artists": [
-        {
-          "name": "Marten H\u00f8rger",
-          "url": "https://open.spotify.com/artist/0EdUwJSqkMmsH6Agg3G8Ls"
-        }
-      ],
-      "duration_ms": 181417,
-      "name": "No Bite",
-      "url": "https://open.spotify.com/track/7EJHzVwc2j2wr7vD8QOHAx"
-    },
-    {
       "added_at": "2026-07-10 04:01:45",
       "album": {
         "name": "Bangarang",
@@ -2075,6 +2059,22 @@
       "duration_ms": 135836,
       "name": "Bangarang",
       "url": "https://open.spotify.com/track/6CiFAikDkRPxUfDX8BtpSu"
+    },
+    {
+      "added_at": "2026-07-17 04:01:08",
+      "album": {
+        "name": "No Bite",
+        "url": "https://open.spotify.com/album/5erPjmJ7ZdhvpuFtta4me2"
+      },
+      "artists": [
+        {
+          "name": "Marten H\u00f8rger",
+          "url": "https://open.spotify.com/artist/0EdUwJSqkMmsH6Agg3G8Ls"
+        }
+      ],
+      "duration_ms": 181417,
+      "name": "No Bite",
+      "url": "https://open.spotify.com/track/7EJHzVwc2j2wr7vD8QOHAx"
     },
     {
       "added_at": "2026-11-06 21:33:56",
@@ -2153,6 +2153,38 @@
       "url": "https://open.spotify.com/track/1PEngfnmX0SOrE1Y4CWLvE"
     },
     {
+      "added_at": "2026-07-17 04:01:08",
+      "album": {
+        "name": "Salt on my lips",
+        "url": "https://open.spotify.com/album/0FasIYtmgj7NY5QqScruCH"
+      },
+      "artists": [
+        {
+          "name": "Chapter & Verse",
+          "url": "https://open.spotify.com/artist/5yPVuutf3WAXUt1VqDaN1t"
+        }
+      ],
+      "duration_ms": 219534,
+      "name": "Salt on my lips",
+      "url": "https://open.spotify.com/track/29qf4tjIsZbpjXCfLa6UWf"
+    },
+    {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "Ice Cold",
+        "url": "https://open.spotify.com/album/31TlX2Ge3rHi1fDpC87REU"
+      },
+      "artists": [
+        {
+          "name": "Matt Faulk",
+          "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
+        }
+      ],
+      "duration_ms": 194076,
+      "name": "Ice Cold",
+      "url": "https://open.spotify.com/track/17WGZkgxe1U2qYpT7wjUQV"
+    },
+    {
       "added_at": "2026-01-09 16:39:37",
       "album": {
         "name": "Animal",
@@ -2173,36 +2205,24 @@
       "url": "https://open.spotify.com/track/0N4X1hvBtjRkF8zbD1FOGc"
     },
     {
-      "added_at": "2026-01-09 16:39:37",
+      "added_at": "2026-08-28 04:01:56",
       "album": {
-        "name": "Ice Cold",
-        "url": "https://open.spotify.com/album/31TlX2Ge3rHi1fDpC87REU"
+        "name": "Thirsty (feat. Datti)",
+        "url": "https://open.spotify.com/album/0hIj4ej1K7JEdwBbp8aY3U"
       },
       "artists": [
         {
-          "name": "Matt Faulk",
-          "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
-        }
-      ],
-      "duration_ms": 194076,
-      "name": "Ice Cold",
-      "url": "https://open.spotify.com/track/17WGZkgxe1U2qYpT7wjUQV"
-    },
-    {
-      "added_at": "2026-07-17 04:01:08",
-      "album": {
-        "name": "Salt on my lips",
-        "url": "https://open.spotify.com/album/0FasIYtmgj7NY5QqScruCH"
-      },
-      "artists": [
+          "name": "BIJOU",
+          "url": "https://open.spotify.com/artist/3abRKajGbb3kLMy9AWzfMA"
+        },
         {
-          "name": "Chapter & Verse",
-          "url": "https://open.spotify.com/artist/5yPVuutf3WAXUt1VqDaN1t"
+          "name": "Datti",
+          "url": "https://open.spotify.com/artist/0QJjhIiIMNvHGyltsojy5Q"
         }
       ],
-      "duration_ms": 219534,
-      "name": "Salt on my lips",
-      "url": "https://open.spotify.com/track/29qf4tjIsZbpjXCfLa6UWf"
+      "duration_ms": 194545,
+      "name": "Thirsty",
+      "url": "https://open.spotify.com/track/5DEvDR22e6iJuKWhNSxTRP"
     },
     {
       "added_at": "2026-11-06 21:33:56",
@@ -2237,42 +2257,6 @@
       "url": "https://open.spotify.com/track/1oGns5fvUsvrsm9TtYQdmN"
     },
     {
-      "added_at": "2026-09-18 04:02:27",
-      "album": {
-        "name": "Disconnect",
-        "url": "https://open.spotify.com/album/1RVHBdgKYwmlfiKCrMKfzB"
-      },
-      "artists": [
-        {
-          "name": "BYOR",
-          "url": "https://open.spotify.com/artist/0Upxnyh9nIUNSOmNE8WF4R"
-        }
-      ],
-      "duration_ms": 138181,
-      "name": "Disconnect",
-      "url": "https://open.spotify.com/track/2OBxGsKYLjnRX3VpdAHlBI"
-    },
-    {
-      "added_at": "2026-08-28 04:01:56",
-      "album": {
-        "name": "Thirsty (feat. Datti)",
-        "url": "https://open.spotify.com/album/0hIj4ej1K7JEdwBbp8aY3U"
-      },
-      "artists": [
-        {
-          "name": "BIJOU",
-          "url": "https://open.spotify.com/artist/3abRKajGbb3kLMy9AWzfMA"
-        },
-        {
-          "name": "Datti",
-          "url": "https://open.spotify.com/artist/0QJjhIiIMNvHGyltsojy5Q"
-        }
-      ],
-      "duration_ms": 194545,
-      "name": "Thirsty",
-      "url": "https://open.spotify.com/track/5DEvDR22e6iJuKWhNSxTRP"
-    },
-    {
       "added_at": "2026-01-09 16:39:37",
       "album": {
         "name": "Circus",
@@ -2289,20 +2273,20 @@
       "url": "https://open.spotify.com/track/0vswyChRwvb8oSsevapdZd"
     },
     {
-      "added_at": "2026-01-23 05:00:24",
+      "added_at": "2026-09-18 04:02:27",
       "album": {
-        "name": "All Night Long",
-        "url": "https://open.spotify.com/album/1aBJSTjI0YP88ZUZRabB6X"
+        "name": "Disconnect",
+        "url": "https://open.spotify.com/album/1RVHBdgKYwmlfiKCrMKfzB"
       },
       "artists": [
         {
-          "name": "DJ Susan",
-          "url": "https://open.spotify.com/artist/1E3qGlNjHcdqAYMT4Wi6cm"
+          "name": "BYOR",
+          "url": "https://open.spotify.com/artist/0Upxnyh9nIUNSOmNE8WF4R"
         }
       ],
-      "duration_ms": 204000,
-      "name": "All Night Long",
-      "url": "https://open.spotify.com/track/3z6iNWPSuT1YeytMUNlqkP"
+      "duration_ms": 138181,
+      "name": "Disconnect",
+      "url": "https://open.spotify.com/track/2OBxGsKYLjnRX3VpdAHlBI"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -2323,6 +2307,22 @@
       "duration_ms": 217846,
       "name": "Renegade Master - Don Diablo Edit",
       "url": "https://open.spotify.com/track/4lNAIalHgxfJGztrrxVFom"
+    },
+    {
+      "added_at": "2026-01-23 05:00:24",
+      "album": {
+        "name": "All Night Long",
+        "url": "https://open.spotify.com/album/1aBJSTjI0YP88ZUZRabB6X"
+      },
+      "artists": [
+        {
+          "name": "DJ Susan",
+          "url": "https://open.spotify.com/artist/1E3qGlNjHcdqAYMT4Wi6cm"
+        }
+      ],
+      "duration_ms": 204000,
+      "name": "All Night Long",
+      "url": "https://open.spotify.com/track/3z6iNWPSuT1YeytMUNlqkP"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -2365,6 +2365,22 @@
       "url": "https://open.spotify.com/track/1pnkha1hAbEinnneiO6ICF"
     },
     {
+      "added_at": "2026-01-16 05:00:37",
+      "album": {
+        "name": "Try Again",
+        "url": "https://open.spotify.com/album/2JCGaCPj0RnyiVPtwbVtoL"
+      },
+      "artists": [
+        {
+          "name": "James Kennedy",
+          "url": "https://open.spotify.com/artist/5bayykQX2eN93SZW3Av1PJ"
+        }
+      ],
+      "duration_ms": 108398,
+      "name": "Try Again",
+      "url": "https://open.spotify.com/track/1fq81fwfle9L3Z0dRERDvP"
+    },
+    {
       "added_at": "2026-01-09 16:39:37",
       "album": {
         "name": "Cocaine Inside My Blunts (Dave Summer Remix)",
@@ -2385,20 +2401,20 @@
       "url": "https://open.spotify.com/track/2rJqvBhCrN9Bt4nrK6fLOC"
     },
     {
-      "added_at": "2026-01-16 05:00:37",
+      "added_at": "2026-01-09 16:39:37",
       "album": {
-        "name": "Try Again",
-        "url": "https://open.spotify.com/album/2JCGaCPj0RnyiVPtwbVtoL"
+        "name": "Tease",
+        "url": "https://open.spotify.com/album/7pkI6v49HH4NPz79BdvCvx"
       },
       "artists": [
         {
-          "name": "James Kennedy",
-          "url": "https://open.spotify.com/artist/5bayykQX2eN93SZW3Av1PJ"
+          "name": "N2N",
+          "url": "https://open.spotify.com/artist/3ZnVC33s8MBcF0KmAC4rj5"
         }
       ],
-      "duration_ms": 108398,
-      "name": "Try Again",
-      "url": "https://open.spotify.com/track/1fq81fwfle9L3Z0dRERDvP"
+      "duration_ms": 183500,
+      "name": "Tease",
+      "url": "https://open.spotify.com/track/6uyPxNh9jZSdwQkfaOF9FF"
     },
     {
       "added_at": "2026-07-17 04:01:08",
@@ -2415,22 +2431,6 @@
       "duration_ms": 162002,
       "name": "Bad B*tch",
       "url": "https://open.spotify.com/track/70uaBDprZurGxVSwaLmvvZ"
-    },
-    {
-      "added_at": "2026-01-09 16:39:37",
-      "album": {
-        "name": "Tease",
-        "url": "https://open.spotify.com/album/7pkI6v49HH4NPz79BdvCvx"
-      },
-      "artists": [
-        {
-          "name": "N2N",
-          "url": "https://open.spotify.com/artist/3ZnVC33s8MBcF0KmAC4rj5"
-        }
-      ],
-      "duration_ms": 183500,
-      "name": "Tease",
-      "url": "https://open.spotify.com/track/6uyPxNh9jZSdwQkfaOF9FF"
     }
   ],
   "unique_name": "Nasty Bits",

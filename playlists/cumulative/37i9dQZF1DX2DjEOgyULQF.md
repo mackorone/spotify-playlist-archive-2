@@ -4,7 +4,7 @@
 
 > Ambient with the soothing sounds of water, rain and birds.
 
-558 songs - 1 day 2 hr 20 min
+559 songs - 1 day 2 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -446,7 +446,7 @@
 | [Song of the Forest](https://open.spotify.com/track/25pX7clkjhZ0Nd9vsNxWnz) | [Silent Peaks](https://open.spotify.com/artist/78cVzWtdhDa6Mfx5uKo0YV) | [Song of the Forest](https://open.spotify.com/album/0ZpNKgschn5HdrmjXZIh9T) | 3:05 | 2026-04-03 |  |
 | [Soothing Ripples](https://open.spotify.com/track/7GBZtRWRBnA0zhnuNrvoct) | [Applied Rest](https://open.spotify.com/artist/2riZE0wAuN7vPwKnEo8eGX) | [Soothing Ripples](https://open.spotify.com/album/4c2ImLyXKB23EToI6NP8UE) | 2:49 | 2023-04-28 | 2025-03-02 |
 | [Soothing River Currents](https://open.spotify.com/track/5wadEWywibUs6MUP61h8kE) | [Binaural Healing Frequencies](https://open.spotify.com/artist/0O3hasNaQ353zIkDpwn4Ul) | [Soothing River Currents](https://open.spotify.com/album/74sFp2e1f4L9PKjonje0J5) | 2:50 | 2023-12-01 | 2025-02-13 |
-| [Soothing Serenity \(with nature sounds\)](https://open.spotify.com/track/6EPxRu1Z5XoBn0VFe35Jqa) | [Ethereva](https://open.spotify.com/artist/7ENBky1SWWXNoK9pHt5SUh) | [Soothing Serenity \(with nature sounds\)](https://open.spotify.com/album/0cwLt4Iaj7x0bDrEWRwojj) | 2:35 | 2026-09-21 |  |
+| [Soothing Serenity \(with nature sounds\)](https://open.spotify.com/track/6EPxRu1Z5XoBn0VFe35Jqa) | [Ethereva](https://open.spotify.com/artist/7ENBky1SWWXNoK9pHt5SUh) | [Soothing Serenity \(with nature sounds\)](https://open.spotify.com/album/0cwLt4Iaj7x0bDrEWRwojj) | 2:35 | 2026-09-21 | 2026-12-24 |
 | [Sound Of Morning](https://open.spotify.com/track/1Q2DZ6TvsmuZtsOvuqpLnJ) | [Oliver Ólafsson](https://open.spotify.com/artist/0xgumNwunVskpeLSl8FyjU) | [Sound of Morning](https://open.spotify.com/album/2KH6p1kYs3ThudS0qpyr4u) | 2:51 | 2026-04-03 | 2026-06-27 |
 | [Spa Rituals](https://open.spotify.com/track/1t2XiLdfC6zk4cRV2WNxvP) | [Ayivah](https://open.spotify.com/artist/4MFiKatqBIbFbdEZscWA8o) | [Spa Rituals](https://open.spotify.com/album/1HgapXIzrXEU18Wgw5Jhyb) | 2:31 | 2024-02-15 | 2024-04-02 |
 | [Sparkles Between Trees](https://open.spotify.com/track/1KivTompzOiBdFec5jkS8E) | [Ayala Cola](https://open.spotify.com/artist/5z98YuplLBTQttqAgkNyfA) | [Sparkles Between Trees](https://open.spotify.com/album/3lnKB5L6PHUGkFUCc3rskG) | 2:41 | 2026-04-03 |  |
@@ -467,6 +467,7 @@
 | [Sunrise in a Jar](https://open.spotify.com/track/0e5XpVnnRRLrIYb1tcuBTE) | [Stone Steps](https://open.spotify.com/artist/4FDTSH6593ZrweLvsonjQ5) | [Sunrise in a Jar](https://open.spotify.com/album/1Nzkj2cu59W15lC5Ps3OLV) | 3:21 | 2024-04-01 | 2024-06-04 |
 | [Sunrise In Zen](https://open.spotify.com/track/15ykqWIK6EJzZZqOcClrtF) | [Lost Lumina](https://open.spotify.com/artist/6hxR80dFvGZxlRm3Sd33KQ) | [Sunrise In Zen](https://open.spotify.com/album/6mNo4Z9EMW0iAvCkbMwtPq) | 2:36 | 2026-04-03 |  |
 | [Surface Water](https://open.spotify.com/track/74cd9khXUG4UsEAKZLCuKO) | [Elements Of Matter](https://open.spotify.com/artist/2msV34nEca2EAuKzEUp2Ef) | [Surface Water](https://open.spotify.com/album/1eEODxWpy92t2vU3gbvBND) | 2:43 | 2025-04-11 | 2026-04-04 |
+| [surfaces](https://open.spotify.com/track/31kWLkOYI74S9vAua9Ufh8) | [lifeforms](https://open.spotify.com/artist/3153ixk7cbVysVwkjKDXZ2) | [surfaces](https://open.spotify.com/album/11wR9RSmuKkz5tWY4iUnZL) | 2:10 | 2026-12-07 |  |
 | [Swells of Peace](https://open.spotify.com/track/2dIc6DpyULpWApOIcfrJ9R) | [Beyond Observable](https://open.spotify.com/artist/1U6qKU6BSASFb54OOKP3bq) | [Swells of Peace](https://open.spotify.com/album/0JdcL1uvu23PI3A0pdYEPF) | 2:23 | 2024-04-01 | 2025-09-11 |
 | [Symbolic](https://open.spotify.com/track/24gnyEWYUMkZvPncFgimt6) | [Qualeis](https://open.spotify.com/artist/6HaHca1Dcrxamb4r1b0eig) | [Symbolic](https://open.spotify.com/album/2kleGofzY0AVL7bzSAuf9m) | 2:49 | 2026-08-19 |  |
 | [Taigara](https://open.spotify.com/track/7K7ZAr3k3yiDTkBbYjTn3r) | [Pristeen](https://open.spotify.com/artist/2JzmfMXbib68VSo6nL23qj) | [Taigara](https://open.spotify.com/album/4vDUobGl0tDNkhC45JOZYD) | 2:36 | 2026-01-08 |  |

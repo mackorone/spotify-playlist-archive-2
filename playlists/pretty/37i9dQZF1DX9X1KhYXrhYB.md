@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9X1KhYXrhYB.md) - [plain]
 
 > Secrets will be spilled\. Listen to the music from Yellowjackets, now streaming on Paramount+.
 
-[Spotify](https://open.spotify.com/user/spotify) - 188,614 likes - 162 songs - 10 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 188,725 likes - 162 songs - 10 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

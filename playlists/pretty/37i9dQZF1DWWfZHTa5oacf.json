@@ -1,6 +1,6 @@
 {
   "description": "Kickstart your sundowner party with these hits. ",
-  "num_followers": 298825,
+  "num_followers": 298918,
   "original_name": "Bollywood Sundowner",
   "owner": {
     "name": "Spotify",
@@ -16,6 +16,10 @@
       },
       "artists": [
         {
+          "name": "Pritam",
+          "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+        },
+        {
           "name": "Benny Dayal",
           "url": "https://open.spotify.com/artist/61if35zz1W11GejEkxTLEQ"
         },
@@ -24,8 +28,8 @@
           "url": "https://open.spotify.com/artist/6uskWv5K2FA0YOAYr7JOUz"
         },
         {
-          "name": "Pritam",
-          "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+          "name": "Mayur Puri",
+          "url": "https://open.spotify.com/artist/1XUGerdrjDBJxF9ZfxMqDj"
         }
       ],
       "duration_ms": 280369,

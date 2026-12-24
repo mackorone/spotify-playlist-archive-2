@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-[Nuvora](https://open.spotify.com/user/11141650175) - 560 likes - 124 songs - 6 hr 38 min
+[Nuvora](https://open.spotify.com/user/11141650175) - 561 likes - 126 songs - 6 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -132,5 +132,7 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 | 122 | [Same Hearts](https://open.spotify.com/track/0F6DnOxKI46a889kEDbzpG) | [GIUCA](https://open.spotify.com/artist/2b96cZLLX1g9UKa9ivOUOh) | [Same Hearts](https://open.spotify.com/album/1whUcpoju07W7mem5aHqBQ) | 2:29 |
 | 123 | [SYNONYMZ](https://open.spotify.com/track/6NNfL0Zh41JbaEH9lfAzsO) | [Lab](https://open.spotify.com/artist/4tqwYzTGnf5gnnFKS8Evqh) | [SYNONYMZ](https://open.spotify.com/album/0EuB0hs1i2bwD4D13gZiMT) | 3:44 |
 | 124 | [Lit Up](https://open.spotify.com/track/482Sdwiat84fs9fDidQPVG) | [olivernorthAmerica](https://open.spotify.com/artist/1mRWVbh6glTDUIlAmu8SZW) | [Lit Up](https://open.spotify.com/album/5Q37N2TUAXriFm9a9DYKdJ) | 2:18 |
+| 125 | [Moonlight girl](https://open.spotify.com/track/0v4zoBvebv0ceHmwtOHjW9) | [A22](https://open.spotify.com/artist/2z2B6pvMGpaGFua5bmNCjw) | [Moonlight girl](https://open.spotify.com/album/54Tw87I8gmaVowWZtlUTdj) | 1:00 |
+| 126 | [I Solemnly](https://open.spotify.com/track/2cewGyMK4CVZLvu1ESDxLu) | [Mo’Betta aka Netgain](https://open.spotify.com/artist/54dweNQLB9qQHKwKbfp0FJ) | [I Solemnly](https://open.spotify.com/album/5dty8kTzZKSDVnKPEzpfWK) | 2:11 |
 
-Snapshot ID: `AAADrl2wsraBdKc37F47+9cXkOFTedrE`
+Snapshot ID: `AAADsHUfKaGxDDPW/rDVO4Jon6kCGxZG`

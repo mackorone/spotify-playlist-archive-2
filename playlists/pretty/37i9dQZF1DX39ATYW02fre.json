@@ -1,6 +1,6 @@
 {
   "description": "Beautiful electronic music for melancholy moments.",
-  "num_followers": 279211,
+  "num_followers": 279229,
   "original_name": "Melantronic",
   "owner": {
     "name": "Spotify",
@@ -423,18 +423,22 @@
     {
       "added_at": "2026-11-13 00:00:55",
       "album": {
-        "name": "open this wall",
-        "url": "https://open.spotify.com/album/1NjMj1u1EQxn8oESg40bPA"
+        "name": "Dawn",
+        "url": "https://open.spotify.com/album/57TxOlFzG9yvAKEdjjm2yB"
       },
       "artists": [
         {
-          "name": "berlioz",
-          "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141"
+          "name": "SG Lewis",
+          "url": "https://open.spotify.com/artist/0GG2cWaonE4JPrjcCCQ1EG"
+        },
+        {
+          "name": "Clairo",
+          "url": "https://open.spotify.com/artist/3l0CmX0FuQjFxr8SK7Vqag"
         }
       ],
-      "duration_ms": 156688,
-      "name": "open this wall",
-      "url": "https://open.spotify.com/track/4m30cfL2qOwlFsuGqMOZ8k"
+      "duration_ms": 180000,
+      "name": "Throwaway (with Clairo)",
+      "url": "https://open.spotify.com/track/2MnEG4htbbdfoUsyzxZ4BM"
     },
     {
       "added_at": "2026-11-13 00:00:55",
@@ -455,22 +459,18 @@
     {
       "added_at": "2026-11-13 00:00:55",
       "album": {
-        "name": "Dawn",
-        "url": "https://open.spotify.com/album/57TxOlFzG9yvAKEdjjm2yB"
+        "name": "open this wall",
+        "url": "https://open.spotify.com/album/1NjMj1u1EQxn8oESg40bPA"
       },
       "artists": [
         {
-          "name": "SG Lewis",
-          "url": "https://open.spotify.com/artist/0GG2cWaonE4JPrjcCCQ1EG"
-        },
-        {
-          "name": "Clairo",
-          "url": "https://open.spotify.com/artist/3l0CmX0FuQjFxr8SK7Vqag"
+          "name": "berlioz",
+          "url": "https://open.spotify.com/artist/3k3RY7kR8f0vp8Cq27P141"
         }
       ],
-      "duration_ms": 180000,
-      "name": "Throwaway (with Clairo)",
-      "url": "https://open.spotify.com/track/2MnEG4htbbdfoUsyzxZ4BM"
+      "duration_ms": 156688,
+      "name": "open this wall",
+      "url": "https://open.spotify.com/track/4m30cfL2qOwlFsuGqMOZ8k"
     },
     {
       "added_at": "2026-11-13 00:00:55",
@@ -663,22 +663,22 @@
     {
       "added_at": "2026-11-13 00:00:55",
       "album": {
-        "name": "Heal",
-        "url": "https://open.spotify.com/album/7gaxDMKBKIeTbvXzlxUjY8"
+        "name": "Need Your Love to Live",
+        "url": "https://open.spotify.com/album/1F6IqgZJlqc0pTz2dG9pU4"
       },
       "artists": [
         {
-          "name": "TABLE",
-          "url": "https://open.spotify.com/artist/3dVbynuMd3pZFhRF4X0Goy"
+          "name": "bari",
+          "url": "https://open.spotify.com/artist/4JSQ2UfsInSo0H2p3fnOOE"
         },
         {
-          "name": "dublon",
-          "url": "https://open.spotify.com/artist/5Nzul0jB2OCPX7vmCFoJXD"
+          "name": "TABLE",
+          "url": "https://open.spotify.com/artist/3dVbynuMd3pZFhRF4X0Goy"
         }
       ],
-      "duration_ms": 118294,
-      "name": "Heal",
-      "url": "https://open.spotify.com/track/2Hvjrpsts297K6ymNEggAf"
+      "duration_ms": 190730,
+      "name": "Need Your Love to Live",
+      "url": "https://open.spotify.com/track/5DZZX7eikqDuUNlFLXDFVw"
     },
     {
       "added_at": "2026-11-13 00:00:55",
@@ -699,22 +699,22 @@
     {
       "added_at": "2026-11-13 00:00:55",
       "album": {
-        "name": "Need Your Love to Live",
-        "url": "https://open.spotify.com/album/1F6IqgZJlqc0pTz2dG9pU4"
+        "name": "Heal",
+        "url": "https://open.spotify.com/album/7gaxDMKBKIeTbvXzlxUjY8"
       },
       "artists": [
         {
-          "name": "bari",
-          "url": "https://open.spotify.com/artist/4JSQ2UfsInSo0H2p3fnOOE"
-        },
-        {
           "name": "TABLE",
           "url": "https://open.spotify.com/artist/3dVbynuMd3pZFhRF4X0Goy"
+        },
+        {
+          "name": "dublon",
+          "url": "https://open.spotify.com/artist/5Nzul0jB2OCPX7vmCFoJXD"
         }
       ],
-      "duration_ms": 190730,
-      "name": "Need Your Love to Live",
-      "url": "https://open.spotify.com/track/5DZZX7eikqDuUNlFLXDFVw"
+      "duration_ms": 118294,
+      "name": "Heal",
+      "url": "https://open.spotify.com/track/2Hvjrpsts297K6ymNEggAf"
     },
     {
       "added_at": "2026-11-13 00:00:55",
@@ -811,6 +811,22 @@
     {
       "added_at": "2026-11-13 00:00:55",
       "album": {
+        "name": "October",
+        "url": "https://open.spotify.com/album/5PdBG1Q3tLZlSLoxB1LtK8"
+      },
+      "artists": [
+        {
+          "name": "Icarus",
+          "url": "https://open.spotify.com/artist/0nUF7iT0e6D5xEl743Jfu3"
+        }
+      ],
+      "duration_ms": 354102,
+      "name": "October",
+      "url": "https://open.spotify.com/track/6FIQ8o2hqlDmHQFoBKmKgW"
+    },
+    {
+      "added_at": "2026-11-13 00:00:55",
+      "album": {
         "name": "Ride At Dawn",
         "url": "https://open.spotify.com/album/7DiasgKMXc817JWAUi1org"
       },
@@ -827,22 +843,6 @@
       "duration_ms": 173554,
       "name": "Ride At Dawn",
       "url": "https://open.spotify.com/track/55Q7oDS8Y4e6dYyqZKax7d"
-    },
-    {
-      "added_at": "2026-11-13 00:00:55",
-      "album": {
-        "name": "October",
-        "url": "https://open.spotify.com/album/5PdBG1Q3tLZlSLoxB1LtK8"
-      },
-      "artists": [
-        {
-          "name": "Icarus",
-          "url": "https://open.spotify.com/artist/0nUF7iT0e6D5xEl743Jfu3"
-        }
-      ],
-      "duration_ms": 354102,
-      "name": "October",
-      "url": "https://open.spotify.com/track/6FIQ8o2hqlDmHQFoBKmKgW"
     },
     {
       "added_at": "2026-11-13 00:00:55",

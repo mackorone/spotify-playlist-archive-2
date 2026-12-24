@@ -4,7 +4,7 @@
 
 > Your daily update of the most played tracks right now \- Germany.
 
-4,707 songs - 9 day 12 hr 39 min
+4,708 songs - 9 day 12 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -3620,7 +3620,7 @@
 | [Schwer zu lieben](https://open.spotify.com/track/7G2SsN4ZGxnye6WL8342gp) | [AYLIVA](https://open.spotify.com/artist/2rEVnwCPBeGkWMv425KoG1) | [Schwarzes Herz](https://open.spotify.com/album/0Xsdw4O63MRbnZn81z7Uws) | 2:37 | 2023-08-26 | 2023-09-24 |
 | [Schwerste Tage](https://open.spotify.com/track/21vbHZ1AJrxntjsgVfgTGW) | [Samra](https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0) | [Schwerste Tage](https://open.spotify.com/album/7x9rqAWYuvcuPTwjTZvuQ6) | 2:18 | 2025-02-15 | 2025-02-17 |
 | [Schön, dass du da warst](https://open.spotify.com/track/4VeJoK6YHCecZTsJS1clMq) | [Chapo102](https://open.spotify.com/artist/36caCzfSrrL7a8Mvd1SuRr), [102 Boyz](https://open.spotify.com/artist/78TTCmh2koperK5NBn7DgR) | [Schön, dass du da warst](https://open.spotify.com/album/2CvzWoK3kqqymwMHNL6A30) | 2:47 | 2025-07-12 | 2025-07-27 |
-| [Schön, dass du da warst](https://open.spotify.com/track/5QwZ0cUK4zI0NcSi8CIJ0d) | [Chapo102](https://open.spotify.com/artist/36caCzfSrrL7a8Mvd1SuRr), [102 Boyz](https://open.spotify.com/artist/78TTCmh2koperK5NBn7DgR) | [Fahrt ins Blaue](https://open.spotify.com/album/2XxZIwmuF0vBZr1pJBDey1) | 2:47 | 2026-12-08 |  |
+| [Schön, dass du da warst](https://open.spotify.com/track/5QwZ0cUK4zI0NcSi8CIJ0d) | [Chapo102](https://open.spotify.com/artist/36caCzfSrrL7a8Mvd1SuRr), [102 Boyz](https://open.spotify.com/artist/78TTCmh2koperK5NBn7DgR) | [Fahrt ins Blaue](https://open.spotify.com/album/2XxZIwmuF0vBZr1pJBDey1) | 2:47 | 2026-12-08 | 2026-12-24 |
 | [Schöne Dinge](https://open.spotify.com/track/5ddeAZkgc1JMI9glEwHAOx) | [Chapo102](https://open.spotify.com/artist/36caCzfSrrL7a8Mvd1SuRr), [102 Boyz](https://open.spotify.com/artist/78TTCmh2koperK5NBn7DgR) | [Schöne Dinge](https://open.spotify.com/album/6ovsDQNSiLosfbEKaGtkKl) | 2:39 | 2025-09-20 | 2025-09-22 |
 | [schönhauser \(feat\. Gustav\)](https://open.spotify.com/track/0jsnXwAKMBZ455LiT5ovGj) | [Zartmann](https://open.spotify.com/artist/0pVHBkObr9UNIWpms1e4I0), [Gustav](https://open.spotify.com/artist/2WmxTCUVOyGsqn4GA7VxuC), [01099](https://open.spotify.com/artist/3Z3aTg9PwJ37e8xeO0aUC9) | [schönhauser EP](https://open.spotify.com/album/5WuZ1IE5sEBIRSlJUcXjdq) | 2:00 | 2025-04-05 | 2025-04-18 |
 | [SCHÜTT ES EIN](https://open.spotify.com/track/6A165mYJHpo8p9pEIVDx1D) | [Scorpion Gang](https://open.spotify.com/artist/4CD6drviDJ8wccEAZuc9y4), [Summer Cem](https://open.spotify.com/artist/3drqpTL4sQOckmAfF9i1wg), [BILLA JOE](https://open.spotify.com/artist/72y6W9pGy97xTM44dwy3F6) | [SCHÜTT ES EIN](https://open.spotify.com/album/28AE6Z2W2sAQrwBumGk6gT) | 2:26 | 2021-06-13 | 2021-06-14 |
@@ -4633,6 +4633,7 @@
 | [XAYÎN](https://open.spotify.com/track/0YQ66kj6lI1AAFFPJKTh8S) | [Deno419](https://open.spotify.com/artist/3YVjSNOTyXBeEisqAJ2EAG), [Eno](https://open.spotify.com/artist/3GBBxBdoolb0B5YizZq9bF) | [XAYÎN](https://open.spotify.com/album/6ILcc9cDK2APuWHHZqN8dm) | 2:28 | 2021-10-10 | 2021-10-11 |
 | [XOX](https://open.spotify.com/track/2TqYWeFkqhvBOlVe5EMQsv) | [LACAZETTE](https://open.spotify.com/artist/7rBed6Ya7Hwa2fXbh5btJE) | [XOX](https://open.spotify.com/album/6bCHzS9M7jbFXRnKfQscdg) | 2:30 | 2025-07-19 | 2025-08-03 |
 | [XXX](https://open.spotify.com/track/0zjyny664CjoovUWfDP835) | [LACAZETTE](https://open.spotify.com/artist/7rBed6Ya7Hwa2fXbh5btJE), [Avie](https://open.spotify.com/artist/3HjE47TE0eAsXavKpEOp7i), [Kolja Goldstein](https://open.spotify.com/artist/3rZxAl7fnH4NDynhJm3MUm) | [XXX](https://open.spotify.com/album/6RRbBgWuvaOGhCqnM6YBqr) | 3:50 | 2026-01-17 | 2026-02-02 |
+| [Y&Y \(sag nochmal\)](https://open.spotify.com/track/0Fusk8kkbsfbjUmHIB4Yie) | [Akim4t4](https://open.spotify.com/artist/6kiOlOxSUYIi77bxrcLgn4) | [Y&Y \(sag nochmal\)](https://open.spotify.com/album/5nTEfSBDwGqVeVjKbFG37a) | 2:19 | 2026-12-23 |  |
 | [Ya Habibi](https://open.spotify.com/track/315qV7Sx21xfDerY4SC5nF) | [Samra](https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0) | [Ya Habibi](https://open.spotify.com/album/0nCs0vsIAcYNEyDlDvth78) | 2:24 | 2024-08-24 | 2024-09-01 |
 | [Yalli Nassini](https://open.spotify.com/track/4QMDIWqalKFYSrENWsIHpc) | [Samra](https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0) | [Yalli Nassini](https://open.spotify.com/album/4iNimSnn9ke44xxX2iEMvX) | 2:57 | 2025-09-13 | 2025-09-15 |
 | [Yamaha](https://open.spotify.com/track/3BqKiQiU88lXb9UdKWAEFi) | [Bobby Vandamme](https://open.spotify.com/artist/054k3bx4tpjx1tfypvq3eq) | [Yamaha](https://open.spotify.com/album/3MkxlMhkRZMYzOt3ps70pa) | 2:49 | 2023-06-10 | 2023-06-15 |

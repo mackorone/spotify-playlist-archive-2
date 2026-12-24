@@ -1,6 +1,6 @@
 {
   "description": "L\u2019alternatif qu\u00e9b\u00e9cois \u00e0 plein volume. Photo: Kamilou",
-  "num_followers": 10583,
+  "num_followers": 10587,
   "original_name": "ALT_QC",
   "owner": {
     "name": "Spotify",
@@ -979,6 +979,22 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
+        "name": "Shotgun",
+        "url": "https://open.spotify.com/album/1iZ0lfz4ICkV3iht0kcXOk"
+      },
+      "artists": [
+        {
+          "name": "Nicholas Cangiano",
+          "url": "https://open.spotify.com/artist/7dwVih1QdpLWuZ0OeslLcg"
+        }
+      ],
+      "duration_ms": 186571,
+      "name": "Shotgun",
+      "url": "https://open.spotify.com/track/3FR6I74FRcFyT3DQqOzA6a"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
         "name": "White Claw Addict",
         "url": "https://open.spotify.com/album/2VzRYpxNzoqq534enPB2RH"
       },
@@ -1011,38 +1027,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Shotgun",
-        "url": "https://open.spotify.com/album/1iZ0lfz4ICkV3iht0kcXOk"
-      },
-      "artists": [
-        {
-          "name": "Nicholas Cangiano",
-          "url": "https://open.spotify.com/artist/7dwVih1QdpLWuZ0OeslLcg"
-        }
-      ],
-      "duration_ms": 186571,
-      "name": "Shotgun",
-      "url": "https://open.spotify.com/track/3FR6I74FRcFyT3DQqOzA6a"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
-        "name": "Living Light",
-        "url": "https://open.spotify.com/album/3EPWOMRIcIkxkyUIKGFCjC"
-      },
-      "artists": [
-        {
-          "name": "Plus!",
-          "url": "https://open.spotify.com/artist/4T3kfNwk72BFFtDhfCONnW"
-        }
-      ],
-      "duration_ms": 213269,
-      "name": "Living Light",
-      "url": "https://open.spotify.com/track/0nzwzVPFrPRswVFYh5nGD6"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "higher! higher! (for Paul)",
         "url": "https://open.spotify.com/album/7sZvaGDXY06bTVO9gK5BkQ"
       },
@@ -1059,18 +1043,18 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Crystal",
-        "url": "https://open.spotify.com/album/1xRLXxn2gvFyHIt1rv9C7C"
+        "name": "Living Light",
+        "url": "https://open.spotify.com/album/3EPWOMRIcIkxkyUIKGFCjC"
       },
       "artists": [
         {
-          "name": "Fleeting Colours",
-          "url": "https://open.spotify.com/artist/2PCSx52krNo1ngn9H1tdBB"
+          "name": "Plus!",
+          "url": "https://open.spotify.com/artist/4T3kfNwk72BFFtDhfCONnW"
         }
       ],
-      "duration_ms": 209520,
-      "name": "Autumn",
-      "url": "https://open.spotify.com/track/2ecyAWrG0b2M2rU7KOvsUz"
+      "duration_ms": 213269,
+      "name": "Living Light",
+      "url": "https://open.spotify.com/track/0nzwzVPFrPRswVFYh5nGD6"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1107,6 +1091,22 @@
       "duration_ms": 334333,
       "name": "Overwhelmed and Unprepared",
       "url": "https://open.spotify.com/track/11y1l29W0zhq2c5Fv58kGs"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Crystal",
+        "url": "https://open.spotify.com/album/1xRLXxn2gvFyHIt1rv9C7C"
+      },
+      "artists": [
+        {
+          "name": "Fleeting Colours",
+          "url": "https://open.spotify.com/artist/2PCSx52krNo1ngn9H1tdBB"
+        }
+      ],
+      "duration_ms": 209520,
+      "name": "Autumn",
+      "url": "https://open.spotify.com/track/2ecyAWrG0b2M2rU7KOvsUz"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1311,22 +1311,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Shura",
-        "url": "https://open.spotify.com/album/6aa0g0tsRhD5xOt8QvWYib"
-      },
-      "artists": [
-        {
-          "name": "TEKE::TEKE",
-          "url": "https://open.spotify.com/artist/2muMdTToIY0P9819HvSYyu"
-        }
-      ],
-      "duration_ms": 282108,
-      "name": "Shura",
-      "url": "https://open.spotify.com/track/3uEfuZ2zdYEARmL6hG9pKM"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Hail Mary",
         "url": "https://open.spotify.com/album/1pBrdXujAE8sqU6R0JQnZ5"
       },
@@ -1339,6 +1323,22 @@
       "duration_ms": 158986,
       "name": "Hail Mary",
       "url": "https://open.spotify.com/track/3RY2ZZ9CYeWh7spVMEABtZ"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Shura",
+        "url": "https://open.spotify.com/album/6aa0g0tsRhD5xOt8QvWYib"
+      },
+      "artists": [
+        {
+          "name": "TEKE::TEKE",
+          "url": "https://open.spotify.com/artist/2muMdTToIY0P9819HvSYyu"
+        }
+      ],
+      "duration_ms": 282108,
+      "name": "Shura",
+      "url": "https://open.spotify.com/track/3uEfuZ2zdYEARmL6hG9pKM"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1375,22 +1375,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "virer doux",
-        "url": "https://open.spotify.com/album/26b4AFbqEW5MNxICrUwwAl"
-      },
-      "artists": [
-        {
-          "name": "comment debord",
-          "url": "https://open.spotify.com/artist/6C16UJJjE6FE2VwenTrElQ"
-        }
-      ],
-      "duration_ms": 253741,
-      "name": "virer doux",
-      "url": "https://open.spotify.com/track/4QRNaONuHp9jlFWQIdR0XK"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "BASS WOMB ROOM: My \u201890s 4-Track Demos x Field Recordings",
         "url": "https://open.spotify.com/album/6fjU91qQwCfo7tlQ2yQx8p"
       },
@@ -1403,6 +1387,22 @@
       "duration_ms": 221587,
       "name": "... And The Next Day",
       "url": "https://open.spotify.com/track/5InE9SicL7UXEdGeg92g9n"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "virer doux",
+        "url": "https://open.spotify.com/album/26b4AFbqEW5MNxICrUwwAl"
+      },
+      "artists": [
+        {
+          "name": "comment debord",
+          "url": "https://open.spotify.com/artist/6C16UJJjE6FE2VwenTrElQ"
+        }
+      ],
+      "duration_ms": 253741,
+      "name": "virer doux",
+      "url": "https://open.spotify.com/track/4QRNaONuHp9jlFWQIdR0XK"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1431,22 +1431,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Turbulences",
-        "url": "https://open.spotify.com/album/4dQGQcGmBtC07HVxmo7ZAj"
-      },
-      "artists": [
-        {
-          "name": "Man\u00e8ges",
-          "url": "https://open.spotify.com/artist/3aHCC5XL7q7F6UCfOOL4XO"
-        }
-      ],
-      "duration_ms": 229201,
-      "name": "Turbulences",
-      "url": "https://open.spotify.com/track/0u19lGnitw5hKYxqL6zdQZ"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Junior",
         "url": "https://open.spotify.com/album/5kedqTpxG8Dd9FwFqZyuZr"
       },
@@ -1459,6 +1443,22 @@
       "duration_ms": 277539,
       "name": "Domino",
       "url": "https://open.spotify.com/track/5qtFKisp6GhBvSoHMH630f"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Turbulences",
+        "url": "https://open.spotify.com/album/4dQGQcGmBtC07HVxmo7ZAj"
+      },
+      "artists": [
+        {
+          "name": "Man\u00e8ges",
+          "url": "https://open.spotify.com/artist/3aHCC5XL7q7F6UCfOOL4XO"
+        }
+      ],
+      "duration_ms": 229201,
+      "name": "Turbulences",
+      "url": "https://open.spotify.com/track/0u19lGnitw5hKYxqL6zdQZ"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1479,22 +1479,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Bingo!",
-        "url": "https://open.spotify.com/album/6TRNx1xO2gLDKHd85qtNOC"
-      },
-      "artists": [
-        {
-          "name": "La S\u00e9curit\u00e9",
-          "url": "https://open.spotify.com/artist/5ijO3JnnKpoAOTU4QaDgdW"
-        }
-      ],
-      "duration_ms": 127493,
-      "name": "Nah Nah",
-      "url": "https://open.spotify.com/track/0oIwCUL8r2XDNYcYZ2PuuD"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Amaro",
         "url": "https://open.spotify.com/album/2bq7mOidVQrgdhNq5ZveNq"
       },
@@ -1507,6 +1491,22 @@
       "duration_ms": 178200,
       "name": "Washing Machine",
       "url": "https://open.spotify.com/track/061FmEAYZyUEY0hONIJ3OZ"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Bingo!",
+        "url": "https://open.spotify.com/album/6TRNx1xO2gLDKHd85qtNOC"
+      },
+      "artists": [
+        {
+          "name": "La S\u00e9curit\u00e9",
+          "url": "https://open.spotify.com/artist/5ijO3JnnKpoAOTU4QaDgdW"
+        }
+      ],
+      "duration_ms": 127493,
+      "name": "Nah Nah",
+      "url": "https://open.spotify.com/track/0oIwCUL8r2XDNYcYZ2PuuD"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1543,22 +1543,6 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "La fin du monde",
-        "url": "https://open.spotify.com/album/4pajF2yHY5567kh2Kbt0pj"
-      },
-      "artists": [
-        {
-          "name": "17sport",
-          "url": "https://open.spotify.com/artist/1epy3HZYlmUj6gGcU4d1bT"
-        }
-      ],
-      "duration_ms": 205161,
-      "name": "La fin du monde",
-      "url": "https://open.spotify.com/track/6mWaPThaMStSYeh9Yp9RmR"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
         "name": "Seul",
         "url": "https://open.spotify.com/album/3veZxdSOEopgxyOxouEvXj"
       },
@@ -1575,34 +1559,18 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "half smile",
-        "url": "https://open.spotify.com/album/5G1gVUZZilR2abtg15VI6A"
+        "name": "La fin du monde",
+        "url": "https://open.spotify.com/album/4pajF2yHY5567kh2Kbt0pj"
       },
       "artists": [
         {
-          "name": "Hockitay",
-          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
+          "name": "17sport",
+          "url": "https://open.spotify.com/artist/1epy3HZYlmUj6gGcU4d1bT"
         }
       ],
-      "duration_ms": 228240,
-      "name": "half smile",
-      "url": "https://open.spotify.com/track/0TpdlGxaVraIe1dDXdFehk"
-    },
-    {
-      "added_at": "2026-12-18 05:02:13",
-      "album": {
-        "name": "Requiems",
-        "url": "https://open.spotify.com/album/2BmmdZYovmaDjO6PbXrYsi"
-      },
-      "artists": [
-        {
-          "name": "Mykalle",
-          "url": "https://open.spotify.com/artist/6mgKqE0FKpgUK4Yf9ZBxi0"
-        }
-      ],
-      "duration_ms": 269480,
-      "name": "Requiem II",
-      "url": "https://open.spotify.com/track/3on6lHEfvaSjmCAaMxQ1Fh"
+      "duration_ms": 205161,
+      "name": "La fin du monde",
+      "url": "https://open.spotify.com/track/6mWaPThaMStSYeh9Yp9RmR"
     },
     {
       "added_at": "2026-12-18 05:02:13",
@@ -1623,18 +1591,54 @@
     {
       "added_at": "2026-12-18 05:02:13",
       "album": {
-        "name": "Oniromancie",
-        "url": "https://open.spotify.com/album/3qlJTfFLMf536LZ8gUbhKe"
+        "name": "half smile",
+        "url": "https://open.spotify.com/album/5G1gVUZZilR2abtg15VI6A"
       },
       "artists": [
         {
-          "name": "Laurence-Anne",
-          "url": "https://open.spotify.com/artist/0OuxZ5aNvFlurweMR8qq3B"
+          "name": "Hockitay",
+          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
         }
       ],
-      "duration_ms": 216146,
-      "name": "Polymorphe",
-      "url": "https://open.spotify.com/track/1UfDzEfCPcfuZ5lLYKXwIm"
+      "duration_ms": 228240,
+      "name": "half smile",
+      "url": "https://open.spotify.com/track/0TpdlGxaVraIe1dDXdFehk"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Du soleil dans l\u2019oeil",
+        "url": "https://open.spotify.com/album/4WaP4xIVuZcUhJM2yXCdIe"
+      },
+      "artists": [
+        {
+          "name": "Mon Doux Saigneur",
+          "url": "https://open.spotify.com/artist/7uRYXdN5CZeHV5nYOGol9x"
+        },
+        {
+          "name": "Kl\u00f4 Pelgag",
+          "url": "https://open.spotify.com/artist/7vYe47XsRmlUuaA9ZSC9fi"
+        }
+      ],
+      "duration_ms": 257359,
+      "name": "Hook IV",
+      "url": "https://open.spotify.com/track/1eiiIwFz5JyRzlCaUnbHLP"
+    },
+    {
+      "added_at": "2026-12-18 05:02:13",
+      "album": {
+        "name": "Requiems",
+        "url": "https://open.spotify.com/album/2BmmdZYovmaDjO6PbXrYsi"
+      },
+      "artists": [
+        {
+          "name": "Mykalle",
+          "url": "https://open.spotify.com/artist/6mgKqE0FKpgUK4Yf9ZBxi0"
+        }
+      ],
+      "duration_ms": 269480,
+      "name": "Requiem II",
+      "url": "https://open.spotify.com/track/3on6lHEfvaSjmCAaMxQ1Fh"
     }
   ],
   "unique_name": "ALT_QC",

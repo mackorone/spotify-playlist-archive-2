@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hcTuUCeYxa.md) - [plain]
 
 > Die besten Neuheiten von Alt\-Pop bis Indie\-Rock\. Cover: Dressed Like Boys
 
-[Spotify](https://open.spotify.com/user/spotify) - 177,966 likes - 89 songs - 5 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 177,959 likes - 89 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

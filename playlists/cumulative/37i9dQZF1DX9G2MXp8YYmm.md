@@ -4,7 +4,7 @@
 
 > Popun sevilen isimleri\. Kapak: EFO, Gökhan Doğanay
 
-851 songs - 1 day 19 hr 28 min
+852 songs - 1 day 19 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -194,7 +194,7 @@
 | [Bu Aşk](https://open.spotify.com/track/04IZuGEpJ6u1CZfwzGnGtj) | [Bilal Sonses](https://open.spotify.com/artist/6iBdV6h17D1kOnK9lFyWo3) | [Bu Aşk](https://open.spotify.com/album/42LQvEF6eV6CPVQDuy9t5V) | 2:21 | 2025-01-23 | 2025-02-11 |
 | [Bu Aşk](https://open.spotify.com/track/6HZlnr3eRUrPY9nnMRhQ06) | [Samet Kardeşler](https://open.spotify.com/artist/4Jah47VbnOtQGLtmdrDRXp), [Sıla Şahin](https://open.spotify.com/artist/7p71hjdN4GlGgIsmCQIvuC) | [Bu Aşk](https://open.spotify.com/album/2A7WbHun5kFmeBcytyz8Kl) | 2:49 | 2026-12-01 |  |
 | [Bu Bir Vedaymış](https://open.spotify.com/track/52OzBTrMMPnTxOb71BeaOw) | [Ebru Yaşar](https://open.spotify.com/artist/0Qbd0AGWuzggX61s306wZN), [Shawty](https://open.spotify.com/artist/6B8uJGKax0QnL9hQSu8pVn) | [Bu Bir Vedaymış](https://open.spotify.com/album/7LbnMEHCGNBeiZ7gP1b1kE) | 2:41 | 2026-11-24 |  |
-| [Bu Defa Başka](https://open.spotify.com/track/6EVr51QfMgxOPHRU7EAxyC) | [İrem Derici](https://open.spotify.com/artist/5h2jTdwf4p0dM34aBykPzZ) | [Bu Defa Başka](https://open.spotify.com/album/5C0S20dqu127a97KCXKzvQ) | 3:37 | 2025-10-16 |  |
+| [Bu Defa Başka](https://open.spotify.com/track/6EVr51QfMgxOPHRU7EAxyC) | [İrem Derici](https://open.spotify.com/artist/5h2jTdwf4p0dM34aBykPzZ) | [Bu Defa Başka](https://open.spotify.com/album/5C0S20dqu127a97KCXKzvQ) | 3:37 | 2025-10-16 | 2026-12-24 |
 | [Bu Defa Başka](https://open.spotify.com/track/3cdSx77FBFq9v1ev47rdi9) | [Özcan Deniz](https://open.spotify.com/artist/4VU1nemTk5QFsrclcN8VFl) | [Bu Defa Başka](https://open.spotify.com/album/2vhfEzHDlOLfxbi9Cda1oO) | 3:45 | 2025-12-11 | 2026-01-05 |
 | [Bu Delikanlıyı Unutamazsın \(feat\. Yıldız Tilbe\)](https://open.spotify.com/track/3X9TAWJhrQtpQHqDoCLv76) | [Rober Hatemo](https://open.spotify.com/artist/3aYxHPDvu8SETLVJBEUqld), [Yıldız Tilbe](https://open.spotify.com/artist/4525TiJDbBD4mZJ7EZArT0) | [Bu Delikanlıyı Unutamazsın \(feat\. Yıldız Tilbe\)](https://open.spotify.com/album/7BgY2YD3RX33jCY6LYqWD4) | 3:05 | 2024-12-19 | 2025-01-14 |
 | [bu dünya yıkılsa üzülmem](https://open.spotify.com/track/22oFULHjHaJlw3miDQq4bj) | [TUANA](https://open.spotify.com/artist/2FkaZzzDTwnz1l1mK9DoT6) | [bu dünya yıkılsa üzülmem](https://open.spotify.com/album/3zrNyzQ8fKINUxIraf0uhM) | 3:34 | 2026-08-27 | 2026-09-30 |
@@ -712,6 +712,7 @@
 | [Uçurumlar](https://open.spotify.com/track/6yORKL9Z81FgAKhES34xmG) | [Ceren Sagu](https://open.spotify.com/artist/4F85cxjAmlT0r7DZKu3ABX) | [Uçurumlar](https://open.spotify.com/album/3OD01SSLj7ve2GLSBjRHzj) | 2:11 | 2026-01-12 | 2026-02-27 |
 | [Vakitsiz Geldin](https://open.spotify.com/track/4sXE51Fg8kmWLzoi9cXvun) | [Ebru Gündeş](https://open.spotify.com/artist/5AboYJAlMb9FGadTTDKRoN) | [Aşığım Hâlâ](https://open.spotify.com/album/26zTtSG5cpSRvIS7ibxG0O) | 3:41 | 2024-06-27 | 2024-11-11 |
 | [Vaktimiz Dar Sevgilim](https://open.spotify.com/track/61J7Zh1Nj0vCive6SKdy7O) | [Bengü Beker](https://open.spotify.com/artist/3D1JNJeLVPBmwhCbyqlTHW) | [Bir Yol Bu](https://open.spotify.com/album/2OAJgY6y0u5IIRJES9mP03) | 4:54 | 2025-05-15 | 2025-08-20 |
+| [vasiyet](https://open.spotify.com/track/738T9j1VjSGY8JTyWcgYYT) | [wayb](https://open.spotify.com/artist/29gpTAlwRTTA0LPefQr22Y), [Afra](https://open.spotify.com/artist/4TofTRvEUQsznrSPnYnHx9) | [vasiyet](https://open.spotify.com/album/40gQ8mCkyXMnPXFvgNLDlh) | 2:41 | 2026-12-22 |  |
 | [Vay](https://open.spotify.com/track/6j9GkmIC8yTqovupNVYOKU) | [Selin Sümbültepe](https://open.spotify.com/artist/0KmKUL5Vh4hWu4y94z4L2l) | [Vay](https://open.spotify.com/album/1UDtrI9k7CGQ921YMPNaYA) | 3:48 | 2026-11-17 | 2026-12-01 |
 | [Vazgeçemem](https://open.spotify.com/track/0CMXBZFcJZkqCpTVnGsiod) | [Mela Bedel](https://open.spotify.com/artist/55WpZ8ig2SFNvQpDHPUrgY), [Azer Bülbül](https://open.spotify.com/artist/2E7qpjo4NUBhV8tEUdPVkJ) | [Vazgeçemem](https://open.spotify.com/album/665aKvT1hmIZ3ixjNNa0T1) | 3:58 | 2025-12-18 | 2026-02-21 |
 | [Vazgeçmem](https://open.spotify.com/track/4NfDePPzLzpjWeAMoL4xat) | [Sinan Akçıl](https://open.spotify.com/artist/31czVneIywpUwJTNOVviJx), [Ece Mumay](https://open.spotify.com/artist/5FK1YzcREfjBuxM8i7UtBe) | [4K](https://open.spotify.com/album/1mPLFeBrXi3wjDJWTqjI70) | 2:38 | 2025-12-04 | 2025-12-12 |

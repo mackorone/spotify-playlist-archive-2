@@ -517,6 +517,36 @@
     },
     {
       "album": {
+        "name": "Andama Chandama (From \"Dada\")",
+        "url": "https://open.spotify.com/album/6yEqkkgiVjYXhQTUYZc8RR"
+      },
+      "artists": [
+        {
+          "name": "Thaman S",
+          "url": "https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN"
+        },
+        {
+          "name": "Anantha Sriram",
+          "url": "https://open.spotify.com/artist/5wE0KHIPasAq9oKW3PkDpq"
+        },
+        {
+          "name": "Mohit Chauhan",
+          "url": "https://open.spotify.com/artist/5GnnSrwNCGyfAU4zuIytiS"
+        },
+        {
+          "name": "Anjana Sowmya",
+          "url": "https://open.spotify.com/artist/1MRWm9vbsdOdqD1GYQEihD"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199055,
+      "name": "Andama Chandama - From \"Dada\"",
+      "url": "https://open.spotify.com/track/6sZzAxHLj7y1HWUOPyM9bY"
+    },
+    {
+      "album": {
         "name": "Kantara (Original Motion Picture Soundtrack) - Telugu",
         "url": "https://open.spotify.com/album/3JAZdby0ZF1JJhccCZuu6f"
       },

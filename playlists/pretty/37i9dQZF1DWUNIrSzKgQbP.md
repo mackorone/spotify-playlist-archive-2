@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUNIrSzKgQbP.md) - [plain]
 
 > Snowy days, cozy nights.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,615,571 likes - 75 songs - 5 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,615,416 likes - 75 songs - 5 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,14 +44,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUNIrSzKgQbP.md) - [plain]
 | 34 | [Razor Love \- Spotify Singles](https://open.spotify.com/track/5Rxt8qv4DGDbypKLHSDI5i) | [Folk Bitch Trio](https://open.spotify.com/artist/26jdbJyBkpr6LivDYvKp2r) | [Razor Love \- Spotify Singles](https://open.spotify.com/album/0000G6yFp7EdStmeLsx5js) | 6:04 |
 | 35 | [Cruiser](https://open.spotify.com/track/1oVaXqagAZm932jKdXzMhJ) | [Red House Painters](https://open.spotify.com/artist/2GATzeg62cr6sH29wSOVWe) | [Old Ramon](https://open.spotify.com/album/4rL0RzmHMQyHiZqJVdt7A8) | 8:39 |
 | 36 | [The Prize](https://open.spotify.com/track/0jjKQ2llPNyulyA2Dn1YER) | [Emma Ogier](https://open.spotify.com/artist/7lVBH2nQlHcpcU4RiY7izm) | [Fly 1111](https://open.spotify.com/album/6tq0sS8PvlJMBWEXGn70fM) | 4:20 |
-| 37 | [I Wish](https://open.spotify.com/track/0La342lZJ1Rl7IYac4yW6e) | [Julia Jacklin](https://open.spotify.com/artist/12fRkVfO2fUsz1QHgDAG3g), [The Maes](https://open.spotify.com/artist/6zdezqzQF6UyMqd7c9aYJa) | [The Gem](https://open.spotify.com/album/1nkNzpjmKmAOypmfp7a8Ic) | 3:00 |
-| 38 | [Bushel Hyde](https://open.spotify.com/track/5JlTE3LEsYAXzEIwShI7CI) | [Jessica Pratt](https://open.spotify.com/artist/5KTykbPcDB4GYS49jcHbWh) | [Jessica Pratt](https://open.spotify.com/album/0iO91QmtRa5h2wRZ0CNAzS) | 4:10 |
+| 37 | [Bushel Hyde](https://open.spotify.com/track/5JlTE3LEsYAXzEIwShI7CI) | [Jessica Pratt](https://open.spotify.com/artist/5KTykbPcDB4GYS49jcHbWh) | [Jessica Pratt](https://open.spotify.com/album/0iO91QmtRa5h2wRZ0CNAzS) | 4:10 |
+| 38 | [I Wish](https://open.spotify.com/track/0La342lZJ1Rl7IYac4yW6e) | [Julia Jacklin](https://open.spotify.com/artist/12fRkVfO2fUsz1QHgDAG3g), [The Maes](https://open.spotify.com/artist/6zdezqzQF6UyMqd7c9aYJa) | [The Gem](https://open.spotify.com/album/1nkNzpjmKmAOypmfp7a8Ic) | 3:00 |
 | 39 | [Little Green Apples](https://open.spotify.com/track/4AGapwTVJn5t8PEMJsWMRu) | [Cleveland Francis](https://open.spotify.com/artist/4OuTq9Su53T9NB8dhkyFGb) | [Beyond the Willow Tree](https://open.spotify.com/album/7ct8EaU4ZsJEYYoZRouzFM) | 3:16 |
-| 40 | [Human Angel](https://open.spotify.com/track/61zz94XBPkkIpKTH29QsmO) | [June McDoom](https://open.spotify.com/artist/01dkMVgxs4d9pNMIOgyXVV) | [Follow The Light](https://open.spotify.com/album/5VHfVW8PISNYyVG9Hb4G2Y) | 2:59 |
-| 41 | [Not Looking Back Anymore](https://open.spotify.com/track/1chcjN7TF0uuF3FOnBIGtl) | [Sylvie](https://open.spotify.com/artist/027ntpFbzyT1mGw71h1OaZ) | [New Season](https://open.spotify.com/album/0Hci3QTWU3ErP8pXyDq7SU) | 3:58 |
+| 40 | [Not Looking Back Anymore](https://open.spotify.com/track/1chcjN7TF0uuF3FOnBIGtl) | [Sylvie](https://open.spotify.com/artist/027ntpFbzyT1mGw71h1OaZ) | [New Season](https://open.spotify.com/album/0Hci3QTWU3ErP8pXyDq7SU) | 3:58 |
+| 41 | [Human Angel](https://open.spotify.com/track/61zz94XBPkkIpKTH29QsmO) | [June McDoom](https://open.spotify.com/artist/01dkMVgxs4d9pNMIOgyXVV) | [Follow The Light](https://open.spotify.com/album/5VHfVW8PISNYyVG9Hb4G2Y) | 2:59 |
 | 42 | [Shrike](https://open.spotify.com/track/5uIYONgpUQ7t0v7D6CTMBt) | [Hozier](https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS) | [Nina Cried Power \- EP](https://open.spotify.com/album/78o6vcPIRwoph8a3StqaTU) | 5:00 |
-| 43 | [Officially](https://open.spotify.com/track/5zEGUX84ukOQBT1BjSydoe) | [Way Dynamic](https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk) | [Massive Shoe](https://open.spotify.com/album/28zRKn5vdicCOTvW8ZMlta) | 3:25 |
-| 44 | [Je Ne Blâme Personne](https://open.spotify.com/track/2ddbp6l8vNsmgS4959b3pK) | [Ben Kweller](https://open.spotify.com/artist/7bhMBjjQhgPX0q9S4Ajncn) | [Je Ne Blâme Personne](https://open.spotify.com/album/2aLAgLDQLlZ2qDd6gyk8eH) | 3:16 |
+| 43 | [Je Ne Blâme Personne](https://open.spotify.com/track/2ddbp6l8vNsmgS4959b3pK) | [Ben Kweller](https://open.spotify.com/artist/7bhMBjjQhgPX0q9S4Ajncn) | [Je Ne Blâme Personne](https://open.spotify.com/album/2aLAgLDQLlZ2qDd6gyk8eH) | 3:16 |
+| 44 | [Officially](https://open.spotify.com/track/5zEGUX84ukOQBT1BjSydoe) | [Way Dynamic](https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk) | [Massive Shoe](https://open.spotify.com/album/28zRKn5vdicCOTvW8ZMlta) | 3:25 |
 | 45 | [Santiago](https://open.spotify.com/track/311eCUllypOnSLZH7Xbd32) | [Richy Mitch & The Coal Miners](https://open.spotify.com/artist/4qU7IJSReZnsLy5907Mtau) | [Colorado's On Fire Again](https://open.spotify.com/album/2cP15DvWBWQuNF4wnFxq5n) | 2:44 |
 | 46 | [Caroline](https://open.spotify.com/track/1klizELqhJ2Fvq2uTwJfi0) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [Caroline](https://open.spotify.com/album/6TyfpQX6WOsP57uztuZwnI) | 2:49 |
 | 47 | [Traveling Alone](https://open.spotify.com/track/65oAtBPpdlrKtVCIioBsiT) | [Jason Isbell](https://open.spotify.com/artist/3Q8wgwyVVv0z4UEh1HB0KY) | [Southeastern](https://open.spotify.com/album/1bg476ZQn7hmcXaU05SHV4) | 4:29 |

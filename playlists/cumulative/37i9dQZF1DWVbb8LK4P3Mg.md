@@ -4,13 +4,13 @@
 
 > Enjoy the wonderful holiday season with K\-Pop! \(Cover: george\)
 
-276 songs - 15 hr 58 min
+277 songs - 16 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [12월의 기적 Miracles in December](https://open.spotify.com/track/4HJEQr2hdXxKrRdNU5ible) | [EXO](https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O) | [12월의 기적 Miracles in December](https://open.spotify.com/album/7taKyOK4LYB8uEDoR0x2NQ) | 4:33 | 2021-12-21 | 2022-07-29 |
 | [5 Christmas Languages](https://open.spotify.com/track/5wy21ZeTCwveMpA5cktc7S) | [JAMIE](https://open.spotify.com/artist/2YXlVLKq3X3soXd2aXUtIT) | [5 Christmas Languages](https://open.spotify.com/album/2iI6CpAodkzQyYxFbxHApH) | 3:24 | 2021-12-21 |  |
-| [A miracle 3days ago](https://open.spotify.com/track/5qKVSthaAAitawItqZjJpI) | [Moon Byul](https://open.spotify.com/artist/1eTft3tXynrKdo6XD7QHLL) | [The Present](https://open.spotify.com/album/5ZHr2d9elKGljFZiKN5H9j) | 4:00 | 2022-12-23 |  |
+| [A miracle 3days ago](https://open.spotify.com/track/5qKVSthaAAitawItqZjJpI) | [Moon Byul](https://open.spotify.com/artist/1eTft3tXynrKdo6XD7QHLL) | [The Present](https://open.spotify.com/album/5ZHr2d9elKGljFZiKN5H9j) | 4:00 | 2022-12-23 | 2026-12-24 |
 | [A Slippery Christmas \(Feat\. Chan\)](https://open.spotify.com/track/06m4f8pAOZbrPSw54xDYPj) | [SHIRT](https://open.spotify.com/artist/5LFkuWvCFR1up60k4gU1qi), [Chan](https://open.spotify.com/artist/5Jte273iLRGrRRMA5yJy3F) | [A Slippery Christmas](https://open.spotify.com/album/7KZNP0Tar7wIBdPFYQuAsi) | 3:20 | 2021-12-21 | 2022-12-02 |
 | [After LIKE \(Holiday Remix\)](https://open.spotify.com/track/5ZzFww6qXDJZIhObXrJ8E2) | [IVE](https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ) | [Spotify Singles \- Holiday](https://open.spotify.com/album/6naCRqrE036Uojfz7Jk64c) | 2:52 | 2024-01-08 | 2026-11-20 |
 | [After LIKE \- Holiday Remix](https://open.spotify.com/track/7DMsSbvw9BOp4BpxraTtNX) | [IVE](https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ) | [Spotify Singles \- Holiday](https://open.spotify.com/album/6LNdcxlSXwXv2UFKQ3pvMk) | 2:52 | 2022-11-16 | 2024-04-19 |
@@ -25,6 +25,7 @@
 | [Because It's Christmas](https://open.spotify.com/track/0LTg6vXUAfr4Pgw2vTjWXM) | [BTOB](https://open.spotify.com/artist/2hcsKca6hCfFMwwdbFvenJ) | [The Winter's Tale](https://open.spotify.com/album/2YFp86lm2xLii6VuJZAyIG) | 3:45 | 2021-12-21 | 2022-07-29 |
 | [Because It's Christmas](https://open.spotify.com/track/4hqJ7ikAK2dXTeptTi58Di) | [BTOB](https://open.spotify.com/artist/2hcsKca6hCfFMwwdbFvenJ) | [The Winter's Tale](https://open.spotify.com/album/1WrPy47aE3pCJvrHYjJ33v) | 3:45 | 2021-12-21 | 2024-04-19 |
 | [Because It's Christmas](https://open.spotify.com/track/1oWe4At8PLglBRAeQVcglM) | [Sung Si Kyung](https://open.spotify.com/artist/7jFUYMpMUBDL4JQtMZ5ilc), [Park Hyo Shin](https://open.spotify.com/artist/57htMBtzpppc1yoXgjbslj), [Lee Seok Hoon](https://open.spotify.com/artist/16sxdaE9mk0Kis9CTP7Uot), [Seo In Guk](https://open.spotify.com/artist/433F0GjVZRnsjP8ztGEso1), [VIXX](https://open.spotify.com/artist/5BkB3rXc0qIdUtuEnhbK0A) | [Jelly Christmas 2012 HEART PROJECT](https://open.spotify.com/album/5kSKeRULoRvNeBdcQoCzxJ) | 3:45 | 2026-12-21 |  |
+| [Beep Beep \(Carol Remix\)](https://open.spotify.com/track/0oTJYSn4PJF4c3VvIqZkFJ) | [LNGSHOT](https://open.spotify.com/artist/2F4oTJOWkcD1JaTeKEa9h6) | [Beep Beep \(Carol Remix\)](https://open.spotify.com/album/5fO6QHDh0OPuB5pu6M6hp3) | 3:19 | 2026-12-24 |  |
 | [Before Our Night Is Over](https://open.spotify.com/track/394qYjT7uu43TIdVgor8bX) | [10CM](https://open.spotify.com/artist/6zn0ihyAApAYV51zpXxdEp) | [5.1](https://open.spotify.com/album/3uzxXo7V7MD8IOxDHbXgWg) | 3:34 | 2021-12-21 | 2024-06-07 |
 | [Best Christmas Ever](https://open.spotify.com/track/2Ma3UUb4b1c7Y0fLyLpHfo) | [Wonder Girls](https://open.spotify.com/artist/3Cv2vi3WTl8VZOTdrBkKdM) | [A Very Special Christmas 25th Anniversary](https://open.spotify.com/album/2eMfhq6WQXRARD6wvjWgBw) | 3:56 | 2021-12-21 | 2022-07-28 |
 | [Best Christmas Ever](https://open.spotify.com/track/6hDPNRduaE4doDCFpOOVGf) | [Wonder Girls](https://open.spotify.com/artist/3Cv2vi3WTl8VZOTdrBkKdM) | [A Very Special Christmas 25th Anniversary](https://open.spotify.com/album/4hj1YWhD0NfnO22F8rm21b) | 3:56 | 2021-12-21 | 2022-12-10 |

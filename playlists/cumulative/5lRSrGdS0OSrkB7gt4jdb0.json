@@ -311,6 +311,24 @@
     },
     {
       "album": {
+        "name": "Customer Service",
+        "url": "https://open.spotify.com/album/4iZQPnSSp67KqtZop27Wi1"
+      },
+      "artists": [
+        {
+          "name": "Sugar Pit",
+          "url": "https://open.spotify.com/artist/5xd7qZAa7qyYO8QpsEEBkv"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 112857,
+      "name": "Customer Service",
+      "url": "https://open.spotify.com/track/5Pnh1Ye2dhQOAQmxfxOV0R"
+    },
+    {
+      "album": {
         "name": "The Black Parade / Living with Ghosts (The 10th Anniversary Edition)",
         "url": "https://open.spotify.com/album/29mlJg2PpuihKDNYZalIxw"
       },

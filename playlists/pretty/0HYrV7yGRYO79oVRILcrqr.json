@@ -1,12 +1,12 @@
 {
   "description": "\ud83d\udc49 Free Pitch : audiartist.com | Insta : stardust_from_sun | Email : musiqueslibre2droit@gmail.com | \ud83c\udfb8 Rock &#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul. Soulful rhythms, timeless riffs, and electrifying energy. Follow now and vibe with the best of rock and blues!",
-  "num_followers": 2090,
+  "num_followers": 2091,
   "original_name": "\ud83c\udfb8 Rock Music Hits   Blues Rock, Classic Rock, Southern Rock, Hard Rock, Rhythm and Blues (R&B), So",
   "owner": {
     "name": "Audiartist",
     "url": "https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24"
   },
-  "snapshot_id": "AAAOC7jWK9IBA088xFL6HxyYwQ/SYehM",
+  "snapshot_id": "AAAOEtNkGm0nwdADTQ2omuF9AjvdMB28",
   "tracks": [
     {
       "added_at": "2026-11-27 09:35:38",
@@ -3737,6 +3737,22 @@
       "url": "https://open.spotify.com/track/6T1f9aEXj3P7lp1Eb0YLdh"
     },
     {
+      "added_at": "2026-12-23 08:31:08",
+      "album": {
+        "name": "Return Home",
+        "url": "https://open.spotify.com/album/6slfJqJn8ZqJeZK8umk1Nu"
+      },
+      "artists": [
+        {
+          "name": "Midnight Cove",
+          "url": "https://open.spotify.com/artist/07ro1HkP3ZysjdZH0vQAhC"
+        }
+      ],
+      "duration_ms": 205964,
+      "name": "Return Home",
+      "url": "https://open.spotify.com/track/1i4ZNAj21ehFOKnjDqyKPK"
+    },
+    {
       "added_at": "2026-12-22 14:16:47",
       "album": {
         "name": "Distant Echo",
@@ -3831,6 +3847,102 @@
       "duration_ms": 247588,
       "name": "Cu\u00e1nto",
       "url": "https://open.spotify.com/track/4Z1UvD3AAPBZuVsy3dWNXO"
+    },
+    {
+      "added_at": "2026-12-23 13:18:16",
+      "album": {
+        "name": "What We Fear the Most",
+        "url": "https://open.spotify.com/album/6c7h4cdh0y4LNRsqfZM1zI"
+      },
+      "artists": [
+        {
+          "name": "Attic Theory",
+          "url": "https://open.spotify.com/artist/0oOXpZTNdHDl8M1S3xQhhN"
+        }
+      ],
+      "duration_ms": 254146,
+      "name": "Your Light",
+      "url": "https://open.spotify.com/track/1l7OQFbmcIFZ6yI8hKQIkZ"
+    },
+    {
+      "added_at": "2026-12-23 15:45:12",
+      "album": {
+        "name": "Break the Walls",
+        "url": "https://open.spotify.com/album/1r8zL7koKiba4nWkhZAOjW"
+      },
+      "artists": [
+        {
+          "name": "Eyewonder",
+          "url": "https://open.spotify.com/artist/382fgUv3X5FVJYa4tlBHsu"
+        }
+      ],
+      "duration_ms": 189521,
+      "name": "Break the Walls",
+      "url": "https://open.spotify.com/track/5fM2U7gWzsjwNkGC8r1bS5"
+    },
+    {
+      "added_at": "2026-12-23 16:00:16",
+      "album": {
+        "name": "Back to the Love",
+        "url": "https://open.spotify.com/album/0cRpXv6h8Jm8rsa3jb4J2m"
+      },
+      "artists": [
+        {
+          "name": "Carl Speaks",
+          "url": "https://open.spotify.com/artist/4kYWW4xqLmYW5ocMbp2xwY"
+        }
+      ],
+      "duration_ms": 278000,
+      "name": "Soul to Soul",
+      "url": "https://open.spotify.com/track/7CW5KSMeYPqpMjGf5hfvnI"
+    },
+    {
+      "added_at": "2026-12-23 19:40:11",
+      "album": {
+        "name": "Today",
+        "url": "https://open.spotify.com/album/4xkYUUXMptUVrqbglaDmBu"
+      },
+      "artists": [
+        {
+          "name": "Whisky Sugar",
+          "url": "https://open.spotify.com/artist/6OqFOZbNzmvC2BodLx9Iw6"
+        }
+      ],
+      "duration_ms": 365568,
+      "name": "Today",
+      "url": "https://open.spotify.com/track/11YfVYB25wyOzJKm3On71H"
+    },
+    {
+      "added_at": "2026-12-23 20:30:34",
+      "album": {
+        "name": "Younger than me",
+        "url": "https://open.spotify.com/album/28tnVK443Iad6dXZhXjoy4"
+      },
+      "artists": [
+        {
+          "name": "Ryan Carter",
+          "url": "https://open.spotify.com/artist/4Ovl9uvPDW9amj3ID8oNgN"
+        }
+      ],
+      "duration_ms": 225960,
+      "name": "Younger than me",
+      "url": "https://open.spotify.com/track/4k2Td9LhInoJvf71BDL94q"
+    },
+    {
+      "added_at": "2026-12-23 20:31:17",
+      "album": {
+        "name": "The One",
+        "url": "https://open.spotify.com/album/7xLy8FOihxHsfm8n0WyxHM"
+      },
+      "artists": [
+        {
+          "name": "Yesterdays Fate",
+          "url": "https://open.spotify.com/artist/0T2Hw6JRZgA046GCeQotiR"
+        }
+      ],
+      "duration_ms": 245000,
+      "name": "The One",
+      "url": "https://open.spotify.com/track/0AVu0IKEYEUCbfPgM816Kf"
     }
   ],
   "unique_name": "\ud83c\udfb8 Rock Music Hits   Blues Rock, Classic Rock, Southern Rock, Hard Rock, Rhythm and Blues (R&B), So",

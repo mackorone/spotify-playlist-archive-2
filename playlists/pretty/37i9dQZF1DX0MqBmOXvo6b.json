@@ -1,6 +1,6 @@
 {
   "description": "Conc\u00e9ntrate al m\u00e1ximo, sin distracciones.",
-  "num_followers": 442870,
+  "num_followers": 442893,
   "original_name": "Concentraci\u00f3n Perfecta",
   "owner": {
     "name": "Spotify",
@@ -475,6 +475,22 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
+        "name": "Into the Unknown",
+        "url": "https://open.spotify.com/album/4LEyZZo2zNN9kmBiaQSKiR"
+      },
+      "artists": [
+        {
+          "name": "Mont Eval",
+          "url": "https://open.spotify.com/artist/0QRraRSvyFyBeQLp44amC4"
+        }
+      ],
+      "duration_ms": 172097,
+      "name": "Into the Unknown",
+      "url": "https://open.spotify.com/track/58fzqWnRTNaQsUM8pVeyoY"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
         "name": "Aperetif",
         "url": "https://open.spotify.com/album/441Vp8czTgLjVLFPPZxHxP"
       },
@@ -503,22 +519,6 @@
       "duration_ms": 150183,
       "name": "Lost in your light",
       "url": "https://open.spotify.com/track/03WCxjmI3kGMf4UPMVcFHp"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
-        "name": "Into the Unknown",
-        "url": "https://open.spotify.com/album/4LEyZZo2zNN9kmBiaQSKiR"
-      },
-      "artists": [
-        {
-          "name": "Mont Eval",
-          "url": "https://open.spotify.com/artist/0QRraRSvyFyBeQLp44amC4"
-        }
-      ],
-      "duration_ms": 172097,
-      "name": "Into the Unknown",
-      "url": "https://open.spotify.com/track/58fzqWnRTNaQsUM8pVeyoY"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -683,22 +683,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "The Pond",
-        "url": "https://open.spotify.com/album/2ipoCdTtDNjEhFZYBHaPpw"
-      },
-      "artists": [
-        {
-          "name": "Kisane",
-          "url": "https://open.spotify.com/artist/58DEdEFdrIavjVMzUTiWlN"
-        }
-      ],
-      "duration_ms": 148714,
-      "name": "The Pond",
-      "url": "https://open.spotify.com/track/0sP3vS5hPhIRz694UxUJ7w"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "From a Distance",
         "url": "https://open.spotify.com/album/7joeG2oftim1xUZGqznAxa"
       },
@@ -715,6 +699,22 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
+        "name": "The Pond",
+        "url": "https://open.spotify.com/album/2ipoCdTtDNjEhFZYBHaPpw"
+      },
+      "artists": [
+        {
+          "name": "Kisane",
+          "url": "https://open.spotify.com/artist/58DEdEFdrIavjVMzUTiWlN"
+        }
+      ],
+      "duration_ms": 148714,
+      "name": "The Pond",
+      "url": "https://open.spotify.com/track/0sP3vS5hPhIRz694UxUJ7w"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
         "name": "Nostrella",
         "url": "https://open.spotify.com/album/6mnbS5euvB84IagWWvESNB"
       },
@@ -727,22 +727,6 @@
       "duration_ms": 156321,
       "name": "Nostrella",
       "url": "https://open.spotify.com/track/0LH9FWqGcPXzwZ3yTDhjXS"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
-        "name": "somewhere else, together",
-        "url": "https://open.spotify.com/album/1qLrUd6oXUZoNGZAVY8mDX"
-      },
-      "artists": [
-        {
-          "name": "Aquilegia",
-          "url": "https://open.spotify.com/artist/4XF98HJsL7ue3NksOvebiJ"
-        }
-      ],
-      "duration_ms": 189108,
-      "name": "somewhere else, together",
-      "url": "https://open.spotify.com/track/4Pl37bufUvxJOhLJIfLCcl"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -779,6 +763,22 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
+        "name": "somewhere else, together",
+        "url": "https://open.spotify.com/album/1qLrUd6oXUZoNGZAVY8mDX"
+      },
+      "artists": [
+        {
+          "name": "Aquilegia",
+          "url": "https://open.spotify.com/artist/4XF98HJsL7ue3NksOvebiJ"
+        }
+      ],
+      "duration_ms": 189108,
+      "name": "somewhere else, together",
+      "url": "https://open.spotify.com/track/4Pl37bufUvxJOhLJIfLCcl"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
         "name": "Amenable",
         "url": "https://open.spotify.com/album/7lTPmvctkCtwVtMyJZtPaw"
       },
@@ -795,22 +795,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Little Boy",
-        "url": "https://open.spotify.com/album/22j6ckEXQqatndRT7AFLYT"
-      },
-      "artists": [
-        {
-          "name": "Haru Kitamura",
-          "url": "https://open.spotify.com/artist/6qjQ8iKIjHkc6x5wodNJiD"
-        }
-      ],
-      "duration_ms": 122000,
-      "name": "Little Boy",
-      "url": "https://open.spotify.com/track/4ugfH6l185E6ahXiWQdmdD"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Quiet Steps",
         "url": "https://open.spotify.com/album/5MvMdWhiBnZj815YxnQvqP"
       },
@@ -823,6 +807,22 @@
       "duration_ms": 166535,
       "name": "Quiet Steps",
       "url": "https://open.spotify.com/track/7hYeMmEdabacQXrhNvnJJK"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Little Boy",
+        "url": "https://open.spotify.com/album/22j6ckEXQqatndRT7AFLYT"
+      },
+      "artists": [
+        {
+          "name": "Haru Kitamura",
+          "url": "https://open.spotify.com/artist/6qjQ8iKIjHkc6x5wodNJiD"
+        }
+      ],
+      "duration_ms": 122000,
+      "name": "Little Boy",
+      "url": "https://open.spotify.com/track/4ugfH6l185E6ahXiWQdmdD"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -987,22 +987,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Fleur De Vie",
-        "url": "https://open.spotify.com/album/2OfATe9Y1JiETaENiHb6o9"
-      },
-      "artists": [
-        {
-          "name": "Jonas Bergsson",
-          "url": "https://open.spotify.com/artist/46L8889dejsvPsDQIUMlvZ"
-        }
-      ],
-      "duration_ms": 176717,
-      "name": "Fleur De Vie",
-      "url": "https://open.spotify.com/track/3XI8tZp7AGsBwtl3x3jJQ9"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Noct\u00e9",
         "url": "https://open.spotify.com/album/6c93p8mX7rQtckEI2waoYK"
       },
@@ -1031,6 +1015,22 @@
       "duration_ms": 157347,
       "name": "Deep Blue",
       "url": "https://open.spotify.com/track/2qmKMYVvHxOQqW0GbMr5VR"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Fleur De Vie",
+        "url": "https://open.spotify.com/album/2OfATe9Y1JiETaENiHb6o9"
+      },
+      "artists": [
+        {
+          "name": "Jonas Bergsson",
+          "url": "https://open.spotify.com/artist/46L8889dejsvPsDQIUMlvZ"
+        }
+      ],
+      "duration_ms": 176717,
+      "name": "Fleur De Vie",
+      "url": "https://open.spotify.com/track/3XI8tZp7AGsBwtl3x3jJQ9"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -1067,22 +1067,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Secret Meadow",
-        "url": "https://open.spotify.com/album/3vqbinG3yAqZhYdCuq9eKM"
-      },
-      "artists": [
-        {
-          "name": "Cole Neumann",
-          "url": "https://open.spotify.com/artist/74auvTTfi03X3mGsJxUqEi"
-        }
-      ],
-      "duration_ms": 147524,
-      "name": "Secret Meadow",
-      "url": "https://open.spotify.com/track/0CtYYa8anV9WcP4R7WEP6c"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Como Nights",
         "url": "https://open.spotify.com/album/3bZKW7ymUplTt1CDlyfg9F"
       },
@@ -1095,6 +1079,22 @@
       "duration_ms": 150854,
       "name": "Como Nights",
       "url": "https://open.spotify.com/track/38LK6J6rTadvqkZ2cdYlyc"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Secret Meadow",
+        "url": "https://open.spotify.com/album/3vqbinG3yAqZhYdCuq9eKM"
+      },
+      "artists": [
+        {
+          "name": "Cole Neumann",
+          "url": "https://open.spotify.com/artist/74auvTTfi03X3mGsJxUqEi"
+        }
+      ],
+      "duration_ms": 147524,
+      "name": "Secret Meadow",
+      "url": "https://open.spotify.com/track/0CtYYa8anV9WcP4R7WEP6c"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -1163,22 +1163,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Irenic",
-        "url": "https://open.spotify.com/album/3bFSZrJMYMzAh62F1ujuhx"
-      },
-      "artists": [
-        {
-          "name": "Davignon",
-          "url": "https://open.spotify.com/artist/6X9fOKgbMi7PCa7ZuB7ktE"
-        }
-      ],
-      "duration_ms": 177323,
-      "name": "Irenic",
-      "url": "https://open.spotify.com/track/6TOY3VJAAMb2uRfYLBvCXR"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Azalea",
         "url": "https://open.spotify.com/album/7JrtcBMTT9RUSzxWGREtNU"
       },
@@ -1191,6 +1175,22 @@
       "duration_ms": 143750,
       "name": "Azalea",
       "url": "https://open.spotify.com/track/0Y8MBkgAK872pVX48wWpL5"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Irenic",
+        "url": "https://open.spotify.com/album/3bFSZrJMYMzAh62F1ujuhx"
+      },
+      "artists": [
+        {
+          "name": "Davignon",
+          "url": "https://open.spotify.com/artist/6X9fOKgbMi7PCa7ZuB7ktE"
+        }
+      ],
+      "duration_ms": 177323,
+      "name": "Irenic",
+      "url": "https://open.spotify.com/track/6TOY3VJAAMb2uRfYLBvCXR"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -1243,22 +1243,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Quietude",
-        "url": "https://open.spotify.com/album/0zrdKP0swSycsebdyDYIIA"
-      },
-      "artists": [
-        {
-          "name": "Naskal",
-          "url": "https://open.spotify.com/artist/2vpioEdP5cRy9DiJpF90i2"
-        }
-      ],
-      "duration_ms": 156405,
-      "name": "Quietude",
-      "url": "https://open.spotify.com/track/1NWn90rDxmnBTl6qaa1aZj"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Daffodils",
         "url": "https://open.spotify.com/album/2McYGbue7ucLoac2dHLYWs"
       },
@@ -1287,6 +1271,22 @@
       "duration_ms": 146515,
       "name": "Only Illusions",
       "url": "https://open.spotify.com/track/4012c458CqXwqUCv4RLlRj"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Quietude",
+        "url": "https://open.spotify.com/album/0zrdKP0swSycsebdyDYIIA"
+      },
+      "artists": [
+        {
+          "name": "Naskal",
+          "url": "https://open.spotify.com/artist/2vpioEdP5cRy9DiJpF90i2"
+        }
+      ],
+      "duration_ms": 156405,
+      "name": "Quietude",
+      "url": "https://open.spotify.com/track/1NWn90rDxmnBTl6qaa1aZj"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -1435,22 +1435,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Particle rise",
-        "url": "https://open.spotify.com/album/1jeycRIxUrfUgKxTzDRrKR"
-      },
-      "artists": [
-        {
-          "name": "Ama Hemmah",
-          "url": "https://open.spotify.com/artist/6hTWxjJtaTM4iQQuOexVqY"
-        }
-      ],
-      "duration_ms": 152850,
-      "name": "Particle rise",
-      "url": "https://open.spotify.com/track/0D1cenBb72xRFkD4CErjP3"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Stigen",
         "url": "https://open.spotify.com/album/5CnR7KZSqePtcSbHuAQkX0"
       },
@@ -1479,6 +1463,22 @@
       "duration_ms": 133058,
       "name": "Shadows On The Lawn",
       "url": "https://open.spotify.com/track/0GcwEkklAbxpJIiNCafBct"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Particle rise",
+        "url": "https://open.spotify.com/album/1jeycRIxUrfUgKxTzDRrKR"
+      },
+      "artists": [
+        {
+          "name": "Ama Hemmah",
+          "url": "https://open.spotify.com/artist/6hTWxjJtaTM4iQQuOexVqY"
+        }
+      ],
+      "duration_ms": 152850,
+      "name": "Particle rise",
+      "url": "https://open.spotify.com/track/0D1cenBb72xRFkD4CErjP3"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -1579,6 +1579,22 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
+        "name": "A passing season",
+        "url": "https://open.spotify.com/album/7uFAhV4JjbE5B7xgvxYTx7"
+      },
+      "artists": [
+        {
+          "name": "Rowan Guthrie",
+          "url": "https://open.spotify.com/artist/5UZOjfjGjEFQ5v3HGf02YG"
+        }
+      ],
+      "duration_ms": 175354,
+      "name": "A passing season",
+      "url": "https://open.spotify.com/track/0kcNgvxO5miMzPqkFYoeqK"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
         "name": "Sound Of Mind",
         "url": "https://open.spotify.com/album/2dqXzH1k1etLj9Bmx17Rjk"
       },
@@ -1611,18 +1627,18 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "A passing season",
-        "url": "https://open.spotify.com/album/7uFAhV4JjbE5B7xgvxYTx7"
+        "name": "Villa Cortese",
+        "url": "https://open.spotify.com/album/0Q9SFuITF91V41glxx88Dn"
       },
       "artists": [
         {
-          "name": "Rowan Guthrie",
-          "url": "https://open.spotify.com/artist/5UZOjfjGjEFQ5v3HGf02YG"
+          "name": "Livia Marcella",
+          "url": "https://open.spotify.com/artist/3KwM0iGMCIBr2BJbDB8RQq"
         }
       ],
-      "duration_ms": 175354,
-      "name": "A passing season",
-      "url": "https://open.spotify.com/track/0kcNgvxO5miMzPqkFYoeqK"
+      "duration_ms": 159466,
+      "name": "Villa Cortese",
+      "url": "https://open.spotify.com/track/0XBYGS44lCaxUKtrjJEWtu"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -1639,22 +1655,6 @@
       "duration_ms": 135437,
       "name": "Veiled Memory",
       "url": "https://open.spotify.com/track/56owYDwyHyN0211FP8X9UD"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
-        "name": "Villa Cortese",
-        "url": "https://open.spotify.com/album/0Q9SFuITF91V41glxx88Dn"
-      },
-      "artists": [
-        {
-          "name": "Livia Marcella",
-          "url": "https://open.spotify.com/artist/3KwM0iGMCIBr2BJbDB8RQq"
-        }
-      ],
-      "duration_ms": 159466,
-      "name": "Villa Cortese",
-      "url": "https://open.spotify.com/track/0XBYGS44lCaxUKtrjJEWtu"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -1691,22 +1691,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Within Reach",
-        "url": "https://open.spotify.com/album/0tu8xdyVBnJLHC1irTvhog"
-      },
-      "artists": [
-        {
-          "name": "Waqar Jachin",
-          "url": "https://open.spotify.com/artist/2JrcIKr4EduwMg6DJdvnKu"
-        }
-      ],
-      "duration_ms": 153301,
-      "name": "Within Reach",
-      "url": "https://open.spotify.com/track/22WL29LGZvVsIYC64cP1ai"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Quiet Suns",
         "url": "https://open.spotify.com/album/1Bmt8Tgb1ofB11VNUGLZzc"
       },
@@ -1719,6 +1703,22 @@
       "duration_ms": 131374,
       "name": "Quiet Suns",
       "url": "https://open.spotify.com/track/14bchJRy9GEEC8Ctb9YBPr"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Within Reach",
+        "url": "https://open.spotify.com/album/0tu8xdyVBnJLHC1irTvhog"
+      },
+      "artists": [
+        {
+          "name": "Waqar Jachin",
+          "url": "https://open.spotify.com/artist/2JrcIKr4EduwMg6DJdvnKu"
+        }
+      ],
+      "duration_ms": 153301,
+      "name": "Within Reach",
+      "url": "https://open.spotify.com/track/22WL29LGZvVsIYC64cP1ai"
     },
     {
       "added_at": "2026-12-18 04:00:14",
@@ -1787,22 +1787,6 @@
     {
       "added_at": "2026-12-18 04:00:14",
       "album": {
-        "name": "Som Pam",
-        "url": "https://open.spotify.com/album/03ES28hUW0veZhTCIsSyC0"
-      },
-      "artists": [
-        {
-          "name": "Malika North",
-          "url": "https://open.spotify.com/artist/33vhpKFGk0MKgcJgI2l5Xq"
-        }
-      ],
-      "duration_ms": 178285,
-      "name": "Som Pam",
-      "url": "https://open.spotify.com/track/4u9WkXJwh7OTat9tMAT3Qf"
-    },
-    {
-      "added_at": "2026-12-18 04:00:14",
-      "album": {
         "name": "Highland",
         "url": "https://open.spotify.com/album/26aPY0RbEgpgaf8zMpPTHA"
       },
@@ -1815,6 +1799,22 @@
       "duration_ms": 167000,
       "name": "Highland",
       "url": "https://open.spotify.com/track/3LfTQeunHVYq4yatmvkuuC"
+    },
+    {
+      "added_at": "2026-12-18 04:00:14",
+      "album": {
+        "name": "Som Pam",
+        "url": "https://open.spotify.com/album/03ES28hUW0veZhTCIsSyC0"
+      },
+      "artists": [
+        {
+          "name": "Malika North",
+          "url": "https://open.spotify.com/artist/33vhpKFGk0MKgcJgI2l5Xq"
+        }
+      ],
+      "duration_ms": 178285,
+      "name": "Som Pam",
+      "url": "https://open.spotify.com/track/4u9WkXJwh7OTat9tMAT3Qf"
     },
     {
       "added_at": "2026-12-18 04:00:14",

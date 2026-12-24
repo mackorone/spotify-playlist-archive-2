@@ -1,6 +1,6 @@
 {
   "description": "Pura rolita pa' empedar con la plebada en el marat\u00f3n Guadalupe - Reyes ",
-  "num_followers": 141130,
+  "num_followers": 141158,
   "original_name": "Guadalupe - Reyes ",
   "owner": {
     "name": "Spotify",
@@ -627,22 +627,6 @@
     {
       "added_at": "2026-12-11 06:00:32",
       "album": {
-        "name": "Pisteando Con La Regida, Vol. 4",
-        "url": "https://open.spotify.com/album/46usMaMchiqRsPqLEVrriB"
-      },
-      "artists": [
-        {
-          "name": "Fuerza Regida",
-          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-        }
-      ],
-      "duration_ms": 168266,
-      "name": "Sentimental",
-      "url": "https://open.spotify.com/track/6FcXAcGKSzBGgpSlH3A8z0"
-    },
-    {
-      "added_at": "2026-12-11 06:00:32",
-      "album": {
         "name": "Mon Amour (Remix)",
         "url": "https://open.spotify.com/album/4TWsxSw8df17aja6JSaar5"
       },
@@ -695,6 +679,22 @@
       "duration_ms": 158264,
       "name": "altafarra_remix",
       "url": "https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb"
+    },
+    {
+      "added_at": "2026-12-11 06:00:32",
+      "album": {
+        "name": "Pisteando Con La Regida, Vol. 4",
+        "url": "https://open.spotify.com/album/46usMaMchiqRsPqLEVrriB"
+      },
+      "artists": [
+        {
+          "name": "Fuerza Regida",
+          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+        }
+      ],
+      "duration_ms": 168266,
+      "name": "Sentimental",
+      "url": "https://open.spotify.com/track/6FcXAcGKSzBGgpSlH3A8z0"
     },
     {
       "added_at": "2026-12-11 06:00:32",
@@ -1267,26 +1267,6 @@
     {
       "added_at": "2026-12-11 06:00:32",
       "album": {
-        "name": "No Quiere Salir",
-        "url": "https://open.spotify.com/album/2uqpfbEYw8AMnLxGtqMjUg"
-      },
-      "artists": [
-        {
-          "name": "Millonario",
-          "url": "https://open.spotify.com/artist/2N2aJ1SXQxMkhHD8C6fhYD"
-        },
-        {
-          "name": "Asmed",
-          "url": "https://open.spotify.com/artist/03LtkSHCEhzQtKTdt7R1Ad"
-        }
-      ],
-      "duration_ms": 209520,
-      "name": "No Quiere Salir",
-      "url": "https://open.spotify.com/track/4D7e8opeFSkFhXQXXZey3a"
-    },
-    {
-      "added_at": "2026-12-11 06:00:32",
-      "album": {
         "name": "Lo Siento BB:/ (with Bad Bunny & Julieta Venegas)",
         "url": "https://open.spotify.com/album/4589OIFRZp41qbsp7TWFCx"
       },
@@ -1307,6 +1287,26 @@
       "duration_ms": 207301,
       "name": "Lo Siento BB:/ (with Bad Bunny & Julieta Venegas)",
       "url": "https://open.spotify.com/track/4gzsuuZypVbxs0Af1LSZyB"
+    },
+    {
+      "added_at": "2026-12-11 06:00:32",
+      "album": {
+        "name": "No Quiere Salir",
+        "url": "https://open.spotify.com/album/2uqpfbEYw8AMnLxGtqMjUg"
+      },
+      "artists": [
+        {
+          "name": "Millonario",
+          "url": "https://open.spotify.com/artist/2N2aJ1SXQxMkhHD8C6fhYD"
+        },
+        {
+          "name": "Asmed",
+          "url": "https://open.spotify.com/artist/03LtkSHCEhzQtKTdt7R1Ad"
+        }
+      ],
+      "duration_ms": 209520,
+      "name": "No Quiere Salir",
+      "url": "https://open.spotify.com/track/4D7e8opeFSkFhXQXXZey3a"
     },
     {
       "added_at": "2026-12-11 06:00:32",
@@ -1471,18 +1471,22 @@
     {
       "added_at": "2026-12-11 06:00:32",
       "album": {
-        "name": "Dulce Beat",
-        "url": "https://open.spotify.com/album/5aamU0jIrX7bsjUsPCFVAK"
+        "name": "Brasi\u00f1ero",
+        "url": "https://open.spotify.com/album/4ORp0ienDVsqLMYYEiDhxa"
       },
       "artists": [
         {
-          "name": "Belanova",
-          "url": "https://open.spotify.com/artist/3oNy8cjBtJzLC07I70sklp"
+          "name": "El More",
+          "url": "https://open.spotify.com/artist/6ZkosMYAiABvJfjHlM1gkS"
+        },
+        {
+          "name": "Dj Drewther",
+          "url": "https://open.spotify.com/artist/2k0GqjU0ypOK1ishkR8Ppx"
         }
       ],
-      "duration_ms": 216333,
-      "name": "Por Ti",
-      "url": "https://open.spotify.com/track/1foeacjwgWD6UMmirTXwL5"
+      "duration_ms": 142111,
+      "name": "Brasi\u00f1ero",
+      "url": "https://open.spotify.com/track/7pMA8qYpb1t3G7OXIez00a"
     },
     {
       "added_at": "2026-12-11 06:00:32",
@@ -1523,22 +1527,18 @@
     {
       "added_at": "2026-12-11 06:00:32",
       "album": {
-        "name": "Brasi\u00f1ero",
-        "url": "https://open.spotify.com/album/4ORp0ienDVsqLMYYEiDhxa"
+        "name": "Dulce Beat",
+        "url": "https://open.spotify.com/album/5aamU0jIrX7bsjUsPCFVAK"
       },
       "artists": [
         {
-          "name": "El More",
-          "url": "https://open.spotify.com/artist/6ZkosMYAiABvJfjHlM1gkS"
-        },
-        {
-          "name": "Dj Drewther",
-          "url": "https://open.spotify.com/artist/2k0GqjU0ypOK1ishkR8Ppx"
+          "name": "Belanova",
+          "url": "https://open.spotify.com/artist/3oNy8cjBtJzLC07I70sklp"
         }
       ],
-      "duration_ms": 142111,
-      "name": "Brasi\u00f1ero",
-      "url": "https://open.spotify.com/track/7pMA8qYpb1t3G7OXIez00a"
+      "duration_ms": 216333,
+      "name": "Por Ti",
+      "url": "https://open.spotify.com/track/1foeacjwgWD6UMmirTXwL5"
     },
     {
       "added_at": "2026-12-11 06:00:32",

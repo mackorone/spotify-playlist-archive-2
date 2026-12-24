@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUTC08ZxLjSQ.md) - [plain]
 
 > The best new music by independent artists and labels from the MENA region\. Updates every Wednesday\. Cover: Jacklin\. Artwork: Isu Kim
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,144 likes - 75 songs - 3 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,155 likes - 75 songs - 3 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUTC08ZxLjSQ.md) - [plain]
 | 7 | [روميو](https://open.spotify.com/track/5kPUj4pfgZOHnWHZxBO6AI) | [RAMY](https://open.spotify.com/artist/7nLFVXAvSbhHfbBMHbr0nS) | [روميو](https://open.spotify.com/album/7FjY0vyEd48SMhzHhWnwrC) | 2:35 |
 | 8 | [Fe Sanya](https://open.spotify.com/track/6aigpacaG47ZngBSVckCh8) | [Hasnaa](https://open.spotify.com/artist/6SKtCxfqVRlTtxKZOlh6H6), [el\-Maghrabi](https://open.spotify.com/artist/2cyinXFWqn5knXAPkwxznJ) | [Fe Sanya](https://open.spotify.com/album/5j42zMV14YHBsdj6XsqkVu) | 3:32 |
 | 9 | [الدنيا حلوة](https://open.spotify.com/track/3dL0SPbACIYAXkMpjuVGm6) | [Crashendo](https://open.spotify.com/artist/2zC5ghA71eHQekiHCaLolD) | [الدنيا حلوة](https://open.spotify.com/album/6rRZktFBhMdgRN6R5Xr8fs) | 3:33 |
-| 10 | [Mazloom](https://open.spotify.com/track/7hRJllVuQdwjYj2avHba70) | [JAYY](https://open.spotify.com/artist/6mWwNuK5JqMBwHMzq7LCDU) | [Mazloom](https://open.spotify.com/album/1qU2NpMvo0N4hbr4dodvPJ) | 2:55 |
+| 10 | [Mazloom](https://open.spotify.com/track/7hRJllVuQdwjYj2avHba70) | [JAYY](https://open.spotify.com/artist/4qsNbShRuRGlvUwA0ly0rT) | [Mazloom](https://open.spotify.com/album/1qU2NpMvo0N4hbr4dodvPJ) | 2:55 |
 | 11 | [Mi amore](https://open.spotify.com/track/3W6UUGz9IOYmdgH2sDP7dW) | [KAPO](https://open.spotify.com/artist/4wBIRnApFLa3Bg0kCwSM1k) | [Chambre 7](https://open.spotify.com/album/0lYmNBWy9mfUf42Wlk7RYs) | 2:41 |
 | 12 | [3Lafekra](https://open.spotify.com/track/4RNzC5hvSCqt6Lva182bKj) | [Omaarr](https://open.spotify.com/artist/40f8gJJimKAaU6IJsU5N2M) | [3Lafekra](https://open.spotify.com/album/1oak3gCOnKERIyG2QN4ZFg) | 3:11 |
 | 13 | [Al Jannani \- الجنني](https://open.spotify.com/track/0CcFczsg4S3X8zliQ6wulw) | [Jafar amin](https://open.spotify.com/artist/5K2jz523RQaW8D6JpSqNLI) | [Al Jannani \- الجنني](https://open.spotify.com/album/6kSO4H7WtuGk5jmPFJ5DrK) | 2:37 |

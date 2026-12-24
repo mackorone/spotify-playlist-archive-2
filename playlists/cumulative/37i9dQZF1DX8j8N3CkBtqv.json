@@ -4672,7 +4672,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 263548,
       "name": "Besharam",
       "url": "https://open.spotify.com/track/18LS0GXKwUQLaJ0Xf8DVh2"
@@ -31164,6 +31164,36 @@
       "duration_ms": 250153,
       "name": "Tay",
       "url": "https://open.spotify.com/track/6BVbf0z1UuJBYsJCdtEiqz"
+    },
+    {
+      "album": {
+        "name": "Tedhe Raaste",
+        "url": "https://open.spotify.com/album/23lIF0dBtO8vgCNiUl3cjX"
+      },
+      "artists": [
+        {
+          "name": "Pranjal Sahu",
+          "url": "https://open.spotify.com/artist/0jNETbZi2W1629lNUlvChz"
+        },
+        {
+          "name": "Dikshyant",
+          "url": "https://open.spotify.com/artist/2yqpqCw2H3bRLQnPZtpuOy"
+        },
+        {
+          "name": "Marz",
+          "url": "https://open.spotify.com/artist/5V7bS224vebOH5hCq5nlMB"
+        },
+        {
+          "name": "CAE",
+          "url": "https://open.spotify.com/artist/6BSdDiZhSCiGBMoemXvcY6"
+        }
+      ],
+      "date_added": "2026-12-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195529,
+      "name": "Tedhe Raaste",
+      "url": "https://open.spotify.com/track/13uSW33XvOZoVhKOL5MSX7"
     },
     {
       "album": {

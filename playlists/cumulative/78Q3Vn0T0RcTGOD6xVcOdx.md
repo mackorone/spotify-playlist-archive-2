@@ -4,7 +4,7 @@
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-542 songs - 1 day 6 hr 57 min
+544 songs - 1 day 7 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -224,6 +224,7 @@
 | [I Just Might](https://open.spotify.com/track/12bYYQaLqHliSXvRIYlq8G) | [Bruno Mars](https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C) | [I Just Might](https://open.spotify.com/album/2YOfpbW6kCd2XHW2Ln2Uih) | 3:32 | 2026-10-07 |  |
 | [I Love You, I'm Sorry](https://open.spotify.com/track/51rfRCiUSvxXlCSCfIztBy) | [Gracie Abrams](https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5) | [The Secret of Us](https://open.spotify.com/album/56bdWeO40o3WfAD2Lja4dl) | 2:37 | 2025-01-24 | 2026-06-12 |
 | [I Repeat You Like a Song](https://open.spotify.com/track/0RTgUyrdnY4oiGBQyP3PZL) | [Maikena](https://open.spotify.com/artist/3TUk7MTBTrppDVJuCg6YzY) | [I Repeat You Like a Song](https://open.spotify.com/album/7brIz978bN93MelRMhrAmb) | 4:23 | 2026-06-13 | 2026-10-08 |
+| [I Solemnly](https://open.spotify.com/track/2cewGyMK4CVZLvu1ESDxLu) | [Mo’Betta aka Netgain](https://open.spotify.com/artist/54dweNQLB9qQHKwKbfp0FJ) | [I Solemnly](https://open.spotify.com/album/5dty8kTzZKSDVnKPEzpfWK) | 2:11 | 2026-12-23 |  |
 | [I Want It All](https://open.spotify.com/track/7Fz6tWUxIZBR9sh3DlvEcd) | [Blue Scarr](https://open.spotify.com/artist/1gTOD1oLGnXEK81NvlQWSi) | [I Want It All](https://open.spotify.com/album/5i92y6ZZ6zS9HlE4IaP5zc) | 2:48 | 2026-11-27 | 2026-12-19 |
 | [I'll Follow](https://open.spotify.com/track/30EGgezbFTSZ2RBI2Zhcs5) | [BOLO BOIS](https://open.spotify.com/artist/5xQVUYIGVCMe8cBEqYWZWO) | [I'll Follow](https://open.spotify.com/album/0YGDdfOPnLNsK6te5whKYy) | 3:56 | 2026-11-26 | 2026-12-19 |
 | [I.C.U](https://open.spotify.com/track/1fsmHfg1Lpdi9pUud1LbtH) | [Con BLUE](https://open.spotify.com/artist/3a8dlyzdYvveAnt4vpOVNx) | [I.C.U](https://open.spotify.com/album/5BpnjgMVboDwIFiy5nwpGg) | 1:09 | 2026-12-10 |  |
@@ -321,6 +322,7 @@
 | [Money & Power](https://open.spotify.com/track/7FLNhnSboUnPj6sv6Ue1LN) | [Cuzzo Guapp](https://open.spotify.com/artist/50SKfJ8vhjgbfbep2ogHgC) | [Money & Power](https://open.spotify.com/album/3TqrmqVxiOsFZqZaclE66l) | 2:00 | 2026-11-23 | 2026-12-14 |
 | [Mono](https://open.spotify.com/track/2HtOCOJ3OQJ327NJgjrTLj) | [Nilo Senn](https://open.spotify.com/artist/3PV7pMosaF4ZzlFpU4uBhI), [JunkSoul](https://open.spotify.com/artist/1pLNRHwZYRrbZXr6qobBFQ) | [Mono](https://open.spotify.com/album/4YRpgx6qcNqzYcMYHJhqho) | 4:41 | 2026-06-13 | 2026-10-08 |
 | [Moode Structure](https://open.spotify.com/track/2ZqgQFl6MzzivFBuk8mCzK) | [Eugen Grieg](https://open.spotify.com/artist/7IVbRI6RTbOj5ACRJIHCou), [MOHAA](https://open.spotify.com/artist/6PSioLt0RTf8cPQLVhCEoT), [Vapor Loop](https://open.spotify.com/artist/74r57qxsA5sbwOMYJgKLcO), [Nebruk](https://open.spotify.com/artist/097AaJD5m9i4cuDnfWw5BU) | [Mood Structure](https://open.spotify.com/album/20nYGgiH0kR7A6VJIL4tnh) | 4:13 | 2026-06-13 | 2026-10-08 |
+| [Moonlight girl](https://open.spotify.com/track/0v4zoBvebv0ceHmwtOHjW9) | [A22](https://open.spotify.com/artist/2z2B6pvMGpaGFua5bmNCjw) | [Moonlight girl](https://open.spotify.com/album/54Tw87I8gmaVowWZtlUTdj) | 1:00 | 2026-12-23 |  |
 | [Moonlit Floor \(Kiss Me\)](https://open.spotify.com/track/5G345YEhvleYxQLfYUlEFv) | [LISA](https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT) | [Moonlit Floor \(Kiss Me\)](https://open.spotify.com/album/1OGxb1Z5KDBVOwDtyKu8wz) | 2:35 | 2025-01-24 | 2026-06-12 |
 | [Mountain](https://open.spotify.com/track/2RGcGPItJNXmw5MazAGs1j) | [NNORDY](https://open.spotify.com/artist/1R1dAtbD4rJuanx1xDZ3rl) | [NNORDY](https://open.spotify.com/album/55etQLFDgOxWi9zZ0hEPgQ) | 5:03 | 2026-12-13 |  |
 | [Mr\. Know It All](https://open.spotify.com/track/2g5kPQh1EexoG8kGZH2nOZ) | [Teddy Swims](https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump) | [Mr\. Know It All](https://open.spotify.com/album/6pSMDQxVmzO16b4feWczz1) | 3:18 | 2026-10-07 |  |

@@ -1,6 +1,6 @@
 {
   "description": "Homespun holiday cheer from your favorite roots artists",
-  "num_followers": 16344,
+  "num_followers": 16711,
   "original_name": "Americana Christmas",
   "owner": {
     "name": "Spotify",
@@ -383,6 +383,22 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
+        "name": "More Than Christmas",
+        "url": "https://open.spotify.com/album/4EUqxpsyCxWbhimLELMNJ6"
+      },
+      "artists": [
+        {
+          "name": "Caroline Spence",
+          "url": "https://open.spotify.com/artist/4De2r7QdHl1eZwnEnQ1IzE"
+        }
+      ],
+      "duration_ms": 213693,
+      "name": "More Than Christmas",
+      "url": "https://open.spotify.com/track/2AUHUlz3WsgArd1uZ4bHEj"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
         "name": "December Song",
         "url": "https://open.spotify.com/album/4oepkwqAEiysj5ObhWFNUK"
       },
@@ -399,22 +415,6 @@
       "duration_ms": 215280,
       "name": "December Song",
       "url": "https://open.spotify.com/track/6jmtD3wBCznMagjURJHVBx"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
-        "name": "More Than Christmas",
-        "url": "https://open.spotify.com/album/4EUqxpsyCxWbhimLELMNJ6"
-      },
-      "artists": [
-        {
-          "name": "Caroline Spence",
-          "url": "https://open.spotify.com/artist/4De2r7QdHl1eZwnEnQ1IzE"
-        }
-      ],
-      "duration_ms": 213693,
-      "name": "More Than Christmas",
-      "url": "https://open.spotify.com/track/2AUHUlz3WsgArd1uZ4bHEj"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -451,22 +451,6 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "Merry Christmas Y'all",
-        "url": "https://open.spotify.com/album/2ytD9ryKkaaoV1QpEinoyh"
-      },
-      "artists": [
-        {
-          "name": "Presley Haile",
-          "url": "https://open.spotify.com/artist/7ns8HLT4c0KMeGqbk24CiH"
-        }
-      ],
-      "duration_ms": 191784,
-      "name": "Corpus Christi Christmas",
-      "url": "https://open.spotify.com/track/1eRecE0pftdJtIoBpcK3gD"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
         "name": "Live From BBC Radio 2",
         "url": "https://open.spotify.com/album/70nPdV7ZMFzddatb5WjgrE"
       },
@@ -479,6 +463,22 @@
       "duration_ms": 131746,
       "name": "Have Yourself A Merry Little Christmas - Live From BBC Radio 2",
       "url": "https://open.spotify.com/track/1upIC70GIjvJJ4iJ5i85Ny"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
+        "name": "Merry Christmas Y'all",
+        "url": "https://open.spotify.com/album/2ytD9ryKkaaoV1QpEinoyh"
+      },
+      "artists": [
+        {
+          "name": "Presley Haile",
+          "url": "https://open.spotify.com/artist/7ns8HLT4c0KMeGqbk24CiH"
+        }
+      ],
+      "duration_ms": 191784,
+      "name": "Corpus Christi Christmas",
+      "url": "https://open.spotify.com/track/1eRecE0pftdJtIoBpcK3gD"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -627,6 +627,22 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
+        "name": "Rockin' Around The Christmas Tree / Jingle Bell Rock",
+        "url": "https://open.spotify.com/album/0g4mDVf9xNJzzL6stSLRAN"
+      },
+      "artists": [
+        {
+          "name": "Sierra Ferrell",
+          "url": "https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t"
+        }
+      ],
+      "duration_ms": 143909,
+      "name": "Jingle Bell Rock",
+      "url": "https://open.spotify.com/track/5J4d2HZ7MN8l8ue83VTiGS"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
         "name": "I Heard the Bells",
         "url": "https://open.spotify.com/album/3inmUzW5uliXu4hNQdpDUl"
       },
@@ -647,22 +663,6 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "Rockin' Around The Christmas Tree / Jingle Bell Rock",
-        "url": "https://open.spotify.com/album/0g4mDVf9xNJzzL6stSLRAN"
-      },
-      "artists": [
-        {
-          "name": "Sierra Ferrell",
-          "url": "https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t"
-        }
-      ],
-      "duration_ms": 143909,
-      "name": "Jingle Bell Rock",
-      "url": "https://open.spotify.com/track/5J4d2HZ7MN8l8ue83VTiGS"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
         "name": "HARK!",
         "url": "https://open.spotify.com/album/41h4pqwFRxXDXWsd61hHad"
       },
@@ -679,18 +679,18 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "A Dotted Line",
-        "url": "https://open.spotify.com/album/3ujidZyCiCruwocS0bDmt2"
+        "name": "For Christmas",
+        "url": "https://open.spotify.com/album/6ZAI9hpgCoNtxpF0cpup0G"
       },
       "artists": [
         {
-          "name": "Nickel Creek",
-          "url": "https://open.spotify.com/artist/3bcLBxvaI7GsBzGp3WHnwQ"
+          "name": "Amanda Shires",
+          "url": "https://open.spotify.com/artist/5yN0nwLpUCaZ2gr67bndCN"
         }
       ],
-      "duration_ms": 262786,
-      "name": "Christmas Eve",
-      "url": "https://open.spotify.com/track/2V3w0JAQYU39IgTlHGMAXZ"
+      "duration_ms": 198088,
+      "name": "Blame It on the Mistletoe",
+      "url": "https://open.spotify.com/track/2COaokC9QUFmEVf6dCeXAh"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -711,18 +711,18 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "For Christmas",
-        "url": "https://open.spotify.com/album/6ZAI9hpgCoNtxpF0cpup0G"
+        "name": "A Dotted Line",
+        "url": "https://open.spotify.com/album/3ujidZyCiCruwocS0bDmt2"
       },
       "artists": [
         {
-          "name": "Amanda Shires",
-          "url": "https://open.spotify.com/artist/5yN0nwLpUCaZ2gr67bndCN"
+          "name": "Nickel Creek",
+          "url": "https://open.spotify.com/artist/3bcLBxvaI7GsBzGp3WHnwQ"
         }
       ],
-      "duration_ms": 198088,
-      "name": "Blame It on the Mistletoe",
-      "url": "https://open.spotify.com/track/2COaokC9QUFmEVf6dCeXAh"
+      "duration_ms": 262786,
+      "name": "Christmas Eve",
+      "url": "https://open.spotify.com/track/2V3w0JAQYU39IgTlHGMAXZ"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -999,6 +999,22 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
+        "name": "Christmas is Right Here",
+        "url": "https://open.spotify.com/album/64nzajicSCtDOXYbedroJv"
+      },
+      "artists": [
+        {
+          "name": "Lori McKenna",
+          "url": "https://open.spotify.com/artist/1OV5mEATxtVma7fleFaUyl"
+        }
+      ],
+      "duration_ms": 183966,
+      "name": "Wonderful Christmastime",
+      "url": "https://open.spotify.com/track/79JkCtAeosUtWlgheu6sAj"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
         "name": "A Clay Street Country Christmas",
         "url": "https://open.spotify.com/album/6pejhIzadTgu2BFkF7ncza"
       },
@@ -1031,34 +1047,18 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "Christmas is Right Here",
-        "url": "https://open.spotify.com/album/64nzajicSCtDOXYbedroJv"
+        "name": "Christmas Tree in the Window",
+        "url": "https://open.spotify.com/album/2rwOJbEi8XzqrNHPl705ES"
       },
       "artists": [
         {
-          "name": "Lori McKenna",
-          "url": "https://open.spotify.com/artist/1OV5mEATxtVma7fleFaUyl"
+          "name": "Dawes",
+          "url": "https://open.spotify.com/artist/0CDUUM6KNRvgBFYIbWxJwV"
         }
       ],
-      "duration_ms": 183966,
-      "name": "Wonderful Christmastime",
-      "url": "https://open.spotify.com/track/79JkCtAeosUtWlgheu6sAj"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
-        "name": "Hard Candy Christmas",
-        "url": "https://open.spotify.com/album/59UntnrXY6QbVLQB8XuSXl"
-      },
-      "artists": [
-        {
-          "name": "Lola Kirke",
-          "url": "https://open.spotify.com/artist/1g5bYOQ7ZHGbn0tuUHxSgE"
-        }
-      ],
-      "duration_ms": 207735,
-      "name": "Hard Candy Christmas",
-      "url": "https://open.spotify.com/track/70z0rebvMVZNPJwB2LYC8u"
+      "duration_ms": 264000,
+      "name": "Christmas Tree in the Window",
+      "url": "https://open.spotify.com/track/0yvWyeKe1Og8DDprkEv8gS"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -1083,34 +1083,18 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "Christmas Tree in the Window",
-        "url": "https://open.spotify.com/album/2rwOJbEi8XzqrNHPl705ES"
+        "name": "Hard Candy Christmas",
+        "url": "https://open.spotify.com/album/59UntnrXY6QbVLQB8XuSXl"
       },
       "artists": [
         {
-          "name": "Dawes",
-          "url": "https://open.spotify.com/artist/0CDUUM6KNRvgBFYIbWxJwV"
+          "name": "Lola Kirke",
+          "url": "https://open.spotify.com/artist/1g5bYOQ7ZHGbn0tuUHxSgE"
         }
       ],
-      "duration_ms": 264000,
-      "name": "Christmas Tree in the Window",
-      "url": "https://open.spotify.com/track/0yvWyeKe1Og8DDprkEv8gS"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
-        "name": "The Devil You Know",
-        "url": "https://open.spotify.com/album/4ftjmx3yacX5yEvFXlc8Pk"
-      },
-      "artists": [
-        {
-          "name": "Todd Snider",
-          "url": "https://open.spotify.com/artist/6uXJm6sZx9IVPrN2laTOP5"
-        }
-      ],
-      "duration_ms": 232840,
-      "name": "Happy New Year",
-      "url": "https://open.spotify.com/track/6xK0xnWFCZBXZ8ftz0CFqP"
+      "duration_ms": 207735,
+      "name": "Hard Candy Christmas",
+      "url": "https://open.spotify.com/track/70z0rebvMVZNPJwB2LYC8u"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -1135,6 +1119,22 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
+        "name": "The Devil You Know",
+        "url": "https://open.spotify.com/album/4ftjmx3yacX5yEvFXlc8Pk"
+      },
+      "artists": [
+        {
+          "name": "Todd Snider",
+          "url": "https://open.spotify.com/artist/6uXJm6sZx9IVPrN2laTOP5"
+        }
+      ],
+      "duration_ms": 232840,
+      "name": "Happy New Year",
+      "url": "https://open.spotify.com/track/6xK0xnWFCZBXZ8ftz0CFqP"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
         "name": "The Christmas Song",
         "url": "https://open.spotify.com/album/0hs1LUkCfcNvSMNmTEAgxw"
       },
@@ -1155,22 +1155,6 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "I'll Be Home For Christmas",
-        "url": "https://open.spotify.com/album/55QFgvx4XeO2IHViGcHRZJ"
-      },
-      "artists": [
-        {
-          "name": "Jamestown Revival",
-          "url": "https://open.spotify.com/artist/4w1ZBtHF0HxrGqQdB7i1it"
-        }
-      ],
-      "duration_ms": 176095,
-      "name": "I'll Be Home For Christmas",
-      "url": "https://open.spotify.com/track/5JbMcvqOl1BqgtnV58Hczx"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
         "name": "Winter Wonderland",
         "url": "https://open.spotify.com/album/6H69IpUOiZqIYZ9W529Hfy"
       },
@@ -1187,18 +1171,34 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
-        "name": "Is It Far To Bethlehem?",
-        "url": "https://open.spotify.com/album/4X7AnDouIRYOU1vclZ7Nn5"
+        "name": "I'll Be Home For Christmas",
+        "url": "https://open.spotify.com/album/55QFgvx4XeO2IHViGcHRZJ"
       },
       "artists": [
         {
-          "name": "Kacy & Clayton",
-          "url": "https://open.spotify.com/artist/7oJ1EabmX7ejrie3NBzn0p"
+          "name": "Jamestown Revival",
+          "url": "https://open.spotify.com/artist/4w1ZBtHF0HxrGqQdB7i1it"
         }
       ],
-      "duration_ms": 202013,
-      "name": "Is It Far To Bethlehem?",
-      "url": "https://open.spotify.com/track/4ZnEbEj9GONWSV1WSRcvcD"
+      "duration_ms": 176095,
+      "name": "I'll Be Home For Christmas",
+      "url": "https://open.spotify.com/track/5JbMcvqOl1BqgtnV58Hczx"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
+        "name": "Kid On Christmas",
+        "url": "https://open.spotify.com/album/70dq1feEPWzESCayzL0DMW"
+      },
+      "artists": [
+        {
+          "name": "Madi Diaz",
+          "url": "https://open.spotify.com/artist/7E1o9IcnpiFQDlAUk2H7Az"
+        }
+      ],
+      "duration_ms": 245293,
+      "name": "Kid On Christmas",
+      "url": "https://open.spotify.com/track/3BDlXhWvdcymPm5eMIwtXm"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -1235,6 +1235,22 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
+        "name": "Is It Far To Bethlehem?",
+        "url": "https://open.spotify.com/album/4X7AnDouIRYOU1vclZ7Nn5"
+      },
+      "artists": [
+        {
+          "name": "Kacy & Clayton",
+          "url": "https://open.spotify.com/artist/7oJ1EabmX7ejrie3NBzn0p"
+        }
+      ],
+      "duration_ms": 202013,
+      "name": "Is It Far To Bethlehem?",
+      "url": "https://open.spotify.com/track/4ZnEbEj9GONWSV1WSRcvcD"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
         "name": "Run Run Rudolph",
         "url": "https://open.spotify.com/album/0EqYc3ksSCvtYEAvDKL8XU"
       },
@@ -1255,22 +1271,6 @@
       "duration_ms": 174841,
       "name": "Run Run Rudolph",
       "url": "https://open.spotify.com/track/1peneheWnX3aKzzGrYxzMU"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
-        "name": "Kid On Christmas",
-        "url": "https://open.spotify.com/album/70dq1feEPWzESCayzL0DMW"
-      },
-      "artists": [
-        {
-          "name": "Madi Diaz",
-          "url": "https://open.spotify.com/artist/7E1o9IcnpiFQDlAUk2H7Az"
-        }
-      ],
-      "duration_ms": 245293,
-      "name": "Kid On Christmas",
-      "url": "https://open.spotify.com/track/3BDlXhWvdcymPm5eMIwtXm"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -1495,6 +1495,22 @@
     {
       "added_at": "2026-12-15 16:06:09",
       "album": {
+        "name": "A John Prine Christmas",
+        "url": "https://open.spotify.com/album/51feGjlV8hDiJ4U7XO9Kcb"
+      },
+      "artists": [
+        {
+          "name": "John Prine",
+          "url": "https://open.spotify.com/artist/0nJUwPwC9Ti4vvuJ0q3MfT"
+        }
+      ],
+      "duration_ms": 239066,
+      "name": "Silver Bells",
+      "url": "https://open.spotify.com/track/1O2VFSZjgdGow1TXKjg6oB"
+    },
+    {
+      "added_at": "2026-12-15 16:06:09",
+      "album": {
         "name": "Christmas Alone (Live from the Blue Room)",
         "url": "https://open.spotify.com/album/3zDVgEGn74AjkKShyC3gGn"
       },
@@ -1672,9 +1688,9 @@
           "url": "https://open.spotify.com/artist/0nJUwPwC9Ti4vvuJ0q3MfT"
         }
       ],
-      "duration_ms": 239066,
-      "name": "Silver Bells",
-      "url": "https://open.spotify.com/track/1O2VFSZjgdGow1TXKjg6oB"
+      "duration_ms": 205000,
+      "name": "Everything Is Cool",
+      "url": "https://open.spotify.com/track/3otZFpBehn0Qj5u1NZLlvT"
     },
     {
       "added_at": "2026-12-15 16:06:09",
@@ -1691,22 +1707,6 @@
       "duration_ms": 205533,
       "name": "Falalalalove Ya",
       "url": "https://open.spotify.com/track/1lqznumZx7Y6vIgs5jLdhb"
-    },
-    {
-      "added_at": "2026-12-15 16:06:09",
-      "album": {
-        "name": "Trim This Tree",
-        "url": "https://open.spotify.com/album/1RtkLK0XliS3tzDHGCZoGm"
-      },
-      "artists": [
-        {
-          "name": "Old Crow Medicine Show",
-          "url": "https://open.spotify.com/artist/4DBi4EYXgiqbkxvWUXUzMi"
-        }
-      ],
-      "duration_ms": 235720,
-      "name": "Trim This Tree",
-      "url": "https://open.spotify.com/track/4zDOxq3WyPmTu9GNFP8g8Y"
     }
   ],
   "unique_name": "Americana Christmas",

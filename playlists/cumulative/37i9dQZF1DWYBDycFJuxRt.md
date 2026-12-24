@@ -2,9 +2,9 @@
 
 ### [New Music Wednesday](https://open.spotify.com/playlist/37i9dQZF1DWYBDycFJuxRt)
 
-> 今週も話題の新曲を最速で。 Cover: Chevon \*👉 <a href="https://spice.eplus.jp/articles/351254">連動記事</a>をSPICEでチェック!
+> 今週も話題の新曲を最速で。 Cover: Chevon \*👉 <a href="https://spice.eplus.jp/articles/351442">連動記事</a>をSPICEでチェック!
 
-17,406 songs - 46 day 7 hr 43 min
+17,406 songs - 46 day 7 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -10361,7 +10361,6 @@
 | [Trace](https://open.spotify.com/track/3gISKkx0tIGgkXBNUey4qc) | [DURDN](https://open.spotify.com/artist/5u1MCRvQ3cA2Y9BpLSZIeg) | [Trace](https://open.spotify.com/album/2EVfxenOjheLe4lZJw3HWu) | 4:49 | 2026-12-15 | 2026-12-23 |
 | [Trace](https://open.spotify.com/track/5x9WF5tsjeTZNBQmVmmqe5) | [milet](https://open.spotify.com/artist/45ft4DyTCEJfQwTBHXpdhM) | [The Story of Us](https://open.spotify.com/album/60naGDgc9FpNszd6YFrhHB) | 4:00 | 2026-03-03 | 2026-03-11 |
 | [Traces](https://open.spotify.com/track/5b9sdOfsG30qP4ig5zYwDh) | [Michael Kaneko](https://open.spotify.com/artist/36a3BbcVBJMiBGeHzpAxHb) | [Reprise](https://open.spotify.com/album/0e27fGyK96o3H2zGv2WKNu) | 3:13 | 2026-11-03 | 2026-11-11 |
-| [Track 2](https://open.spotify.com/track/3GjWTBz0tT46bljdzIU1Hb) | [MAN WITH A MISSION](https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ) | [THE CIRCUS](https://open.spotify.com/album/0J6HrgbBhe1GGqrkXXLPL6) | 0:00 | 2026-12-22 |  |
 | [Track Suit \(Feat\. Tade Dust\)](https://open.spotify.com/track/4xKgqKp5f2MPk8zmUQkrex) | [BLASÉ](https://open.spotify.com/artist/6XsOOgLCtnkkOv2uhZXuB0), [Tade Dust](https://open.spotify.com/artist/5IECecf5uGto7A00WNAkD9) | [Debugging](https://open.spotify.com/album/1mKifxJ2tQAlcGj4Kfwugz) | 2:51 | 2024-05-21 | 2024-05-29 |
 | [tragedy](https://open.spotify.com/track/2gBHAPP6S0KYN7v0586hCd) | [Chilli Beans.](https://open.spotify.com/artist/48apiuEaHdddhdRvfFjPB7) | [tragedy](https://open.spotify.com/album/1tORqfJ2N9ZMMSeDgZq3E9) | 2:43 | 2025-04-29 | 2025-05-07 |
 | [Tragedy](https://open.spotify.com/track/3USyknoDIPjjPn2rxJQQCL) | [JAPANDA](https://open.spotify.com/artist/0pWjgVjEsnv3AREqtGYbdx) | [Tragedy](https://open.spotify.com/album/41ZfDkmAE82KPR7b8ulmcC) | 3:56 | 2024-01-23 | 2024-01-31 |
@@ -10452,6 +10451,7 @@
 | [TURN OVER](https://open.spotify.com/track/6ziP75gvL7yO4ev2bykzvo) | [9Lana](https://open.spotify.com/artist/6ZmaNdAeG1XOHj6SKoeNNZ) | [TURN OVER](https://open.spotify.com/album/1qOkVrCsStW8IqpHzGfv7e) | 3:35 | 2025-07-01 | 2025-07-09 |
 | [turn right, turn left](https://open.spotify.com/track/5mJZ7nedFFTj2R2L4au40H) | [tonun](https://open.spotify.com/artist/4eF1tYcUa9voNDX7xVTrZG) | [turn right, turn left](https://open.spotify.com/album/0fVT7R3fZAFVO6RWRoJQDr) | 3:39 | 2025-11-11 | 2025-11-19 |
 | [Turn the Lights Back On](https://open.spotify.com/track/1KTemUlHzS0SvVtTjY1NTw) | [Billy Joel](https://open.spotify.com/artist/6zFYqv1mOsgBRQbae3JJ9e) | [Turn the Lights Back On](https://open.spotify.com/album/4csPGLYTb7kt85U377UCuC) | 3:58 | 2024-02-06 | 2024-02-14 |
+| [Turn The Tables](https://open.spotify.com/track/3GjWTBz0tT46bljdzIU1Hb) | [MAN WITH A MISSION](https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ) | [THE CIRCUS](https://open.spotify.com/album/0J6HrgbBhe1GGqrkXXLPL6) | 4:39 | 2026-12-22 |  |
 | [Turning Point](https://open.spotify.com/track/7CVjLrdRkzT74i9xPvRrKu) | [Natural Lag](https://open.spotify.com/artist/56imRTaCuJwSxQDveltEVU) | [Natural Lag Best Album \-Turning Point\-](https://open.spotify.com/album/44tIPey3DyaCGcyFVIPoyM) | 5:04 | 2025-07-01 | 2025-07-09 |
 | [Turquoise](https://open.spotify.com/track/1oAe9le4gkjeqIoVl1FQZW) | [Sisters In The Velvet](https://open.spotify.com/artist/1XoEFInxxL0pnpFJBkzPNZ) | [Mother's Octave](https://open.spotify.com/album/0xiUNA6NFXK2LABnafRkeG) | 5:14 | 2025-11-11 | 2025-11-19 |
 | [Turtle,Puma and Flamingo](https://open.spotify.com/track/6qm3FsCI9Fo5FTkK63BEmB) | [KICK THE CAN CREW](https://open.spotify.com/artist/5MRAExqyhUPkktT9yWNvIe) | [Turtle,Puma and Flamingo](https://open.spotify.com/album/5hJ6iEKn86tNTawQL3d7eh) | 2:18 | 2023-05-24 | 2023-05-31 |

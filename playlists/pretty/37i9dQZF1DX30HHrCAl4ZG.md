@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30HHrCAl4ZG.md) - [plain]
 
 > Explore all things indie rock right now\. Featuring music from Julien Baker
 
-[Spotify](https://open.spotify.com/user/spotify) - 800,259 likes - 140 songs - 8 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 800,199 likes - 140 songs - 8 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -149,4 +149,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30HHrCAl4ZG.md) - [plain]
 | 139 | [Sixteen](https://open.spotify.com/track/03mN5X7xFtv6uuBGsB43aY) | [Rainbow Kitten Surprise](https://open.spotify.com/artist/4hz8tIajF2INpgM0qzPJz2) | [Sixteen](https://open.spotify.com/album/3cZ1wUsjtA7rdd4imnyd2i) | 3:26 |
 | 140 | [Choo Choo](https://open.spotify.com/track/2CftoriIV6cBsAcFMzm5Cx) | [Friko](https://open.spotify.com/artist/5HViQsHNdOovxKa420CPGR) | [Choo Choo](https://open.spotify.com/album/1K9FBRQLKXTdbXr7kkzC7t) | 3:20 |
 
-Snapshot ID: `AAAAAASZwjLJ2Q/caw18NIWJUP8hTFON`
+Snapshot ID: `AAAAAMIpbLY0VgxqDjiz4eVrr4HwhYEA`

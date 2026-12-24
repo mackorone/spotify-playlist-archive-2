@@ -4,7 +4,7 @@
 
 > These are some independent rock bands you need to hear.
 
-758 songs - 1 day 22 hr 41 min
+761 songs - 1 day 22 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -546,6 +546,7 @@
 | [Searching for gold](https://open.spotify.com/track/5e25FIH9dH5BOArsdZd7zm) | [VIBE](https://open.spotify.com/artist/3JYPwdF2X6M7rv0AL9xGTo) | [YOU CANNOT BE SERIOUS](https://open.spotify.com/album/4AquZxIQcvhnbNUOESi7OO) | 3:39 | 2026-03-27 | 2026-04-20 |
 | [Searching For The Meaning Of Life](https://open.spotify.com/track/2dDRJHzBOszwRqvi9m4xTh) | [The Render Line](https://open.spotify.com/artist/5h7q4HzHvLpDZl0YUVOuMR) | [You Can Do The Impossible](https://open.spotify.com/album/6zuAnc1h4qrD6OCoosnKfh) | 2:36 | 2026-08-17 | 2026-10-11 |
 | [Season 2](https://open.spotify.com/track/3E3HFi5uwVHOv7R37gzHuu) | [Tenkila](https://open.spotify.com/artist/5SnRmKiQScFAV0ScEVdRM0) | [Season 2](https://open.spotify.com/album/3PRuwaXPbL17pqH1OnpNke) | 3:44 | 2026-04-02 | 2026-04-20 |
+| [Self Control](https://open.spotify.com/track/4sMWXe2N4CZj6PhcbNqXbN) | [Glass & Gold](https://open.spotify.com/artist/1dL78t5KWXFFXtB1Obvkfc) | [Self Control](https://open.spotify.com/album/2ynuqffBfphj6YLSLSbs4h) | 2:35 | 2026-12-23 |  |
 | [Send the Chariot \(Tetsuo is Born\)](https://open.spotify.com/track/4cIf5kdFjQaQPukZavybb4) | [Resident Hero](https://open.spotify.com/artist/6ov0ZOdwUGfWOPPP1DhfzY) | [Send the Chariot \(Tetsuo is Born\)](https://open.spotify.com/album/7kYqPexPJbs0s47VZxoxFv) | 3:00 | 2026-12-03 |  |
 | [Set Your Life On Fire](https://open.spotify.com/track/5Nx6BHTGLSITqrERad64nk) | [The Last Pioneers](https://open.spotify.com/artist/47VNhQMeBaWxOZG6aJHYvM) | [Set Your Life On Fire](https://open.spotify.com/album/4rUIlLpeOwgUvfJ8NMkmeD) | 3:28 | 2026-05-02 | 2026-05-26 |
 | [Seven Lonely People](https://open.spotify.com/track/3ocMF7DBq8yujdIdACsdEc) | [There Will Be Robots](https://open.spotify.com/artist/4Q0upjqxErqYJsGxHB7TPf) | [Seven Lonely People](https://open.spotify.com/album/7KQLW76v12XsJYVE9LHf6W) | 4:44 | 2026-06-15 | 2026-08-08 |
@@ -687,6 +688,7 @@
 | [Timewaster](https://open.spotify.com/track/5LwBGdNj4Vk7hPAP2EqECk) | [PØRTERS](https://open.spotify.com/artist/7DWxOAA8RP8Cu0B8ucNy0Q) | [Timewaster](https://open.spotify.com/album/0Zo0pv0cD2ZrszpAw7EJjE) | 3:35 | 2026-03-26 | 2026-04-20 |
 | [To Rule the Ashes](https://open.spotify.com/track/77e04bK25khHgiScrDOY0i) | [American Thought Criminals](https://open.spotify.com/artist/0ASVg1JnnEPszuOe6CSNKk) | [Over the Target](https://open.spotify.com/album/2Lf8xmMCpCFEZgg45lbt7l) | 2:36 | 2026-01-15 | 2026-02-18 |
 | [To The Moon](https://open.spotify.com/track/6DVsYLEObwwI5j8TMbMecX) | [Stopgap Solution](https://open.spotify.com/artist/0H2WxOdnVCqVeXCwyfJgAb) | [To The Moon](https://open.spotify.com/album/2ElBuY7uYQpk55T1GHgZz5) | 3:44 | 2026-04-15 | 2026-06-13 |
+| [Today](https://open.spotify.com/track/11YfVYB25wyOzJKm3On71H) | [Whisky Sugar](https://open.spotify.com/artist/6OqFOZbNzmvC2BodLx9Iw6) | [Today](https://open.spotify.com/album/4xkYUUXMptUVrqbglaDmBu) | 6:05 | 2026-12-23 |  |
 | [Tommy and Gina](https://open.spotify.com/track/1z9H58eKt42OUphDl0lcCV) | [Golden Greyline](https://open.spotify.com/artist/14DQ2kFzKCkK8NxbK2az3l) | [Tommy and Gina](https://open.spotify.com/album/7mh2bvzLF1HlC7QWRTgOTz) | 3:24 | 2026-04-27 | 2026-05-26 |
 | [Tonight](https://open.spotify.com/track/6bGdPY1JouZH9X6vfRw5wT) | [LOWSTONE](https://open.spotify.com/artist/6k0RzhlZFShZMv5nMdX6tI) | [Tonight](https://open.spotify.com/album/3UvJthTugKEgXskFI5pmR6) | 5:56 | 2026-04-10 | 2026-05-08 |
 | [Too Good To Ignore](https://open.spotify.com/track/1oTPNzxF7XROhYe6AEvTfz) | [Penny Deluxe](https://open.spotify.com/artist/4IqTVknJLCF3Z1gjDPKe2t) | [Too Good To Ignore](https://open.spotify.com/album/42CINCmx63mfUPpe1floNp) | 6:43 | 2026-03-14 |  |
@@ -695,6 +697,7 @@
 | [Tragic Lullaby](https://open.spotify.com/track/0ygYT9IiBh07owS9z0owCX) | [Theo Ford](https://open.spotify.com/artist/2ohDR2ERUEVCG3RgeXSS7S) | [Timelapse](https://open.spotify.com/album/71NZkMm8F19VNaLbFDQkYE) | 6:20 | 2025-12-30 | 2026-05-17 |
 | [Trashed](https://open.spotify.com/track/2RgEsoX97YilRR1BA8V4mp) | [Mare E Sheehan](https://open.spotify.com/artist/7AoXGlS8YP1Kf2HtjAJmAW) | [Trashed](https://open.spotify.com/album/4FDuK1FdjshRFxpHPYmZ7I) | 3:12 | 2026-08-03 | 2026-09-01 |
 | [tried](https://open.spotify.com/track/4tpbidJIGZLC0aAEC6odzb) | [Shunk](https://open.spotify.com/artist/359TdwOBcq9EK1vT8IuQ5J) | [tried](https://open.spotify.com/album/462ANaG1kidEM2E9L9JbzK) | 4:17 | 2025-11-11 | 2025-12-12 |
+| [Trouble](https://open.spotify.com/track/4bAbgD2Tv3v1d0fuJNg1ar) | [The Jaded Lips](https://open.spotify.com/artist/6orV08XQAM5wA7Sm1BlrLx) | [Trouble](https://open.spotify.com/album/766W9V5Bg6ZX5rm46fuVWX) | 4:32 | 2026-12-23 |  |
 | [Twisting the Knife](https://open.spotify.com/track/3bbYJ9kP7fJkux2JZzSmvN) | [moberod](https://open.spotify.com/artist/49lLlq5yOsfgHQnypG2Cdd) | [Twisting the Knife](https://open.spotify.com/album/1G3EqM6MNhagdMwIbNZ7NU) | 2:40 | 2026-05-26 | 2026-08-08 |
 | [Two Souls](https://open.spotify.com/track/0y0ykZ1dkGc38jen90qV1j) | [Upwood Avenue](https://open.spotify.com/artist/6vxgfCzu5GGJWOfARnonrI) | [Two Souls](https://open.spotify.com/album/3j90ztJwBxuyHuXoibG5Pa) | 4:00 | 2026-07-01 | 2026-08-08 |
 | [Un Rato Más](https://open.spotify.com/track/13Uh63MZHQSGbAIqYisQoS) | [Ruiz de Lope](https://open.spotify.com/artist/3UxGJoUiyIIIu3LYMBelzR) | [Un Rato Más](https://open.spotify.com/album/60Nv8JoGyzxDKKiv28i5mC) | 3:08 | 2025-11-11 | 2025-12-12 |

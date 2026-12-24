@@ -1,6 +1,6 @@
 {
   "description": "Queeeima pared\u00e3o! Pra forrozeiro sofrer dan\u00e7ando e dan\u00e7ar sofrendo, bora.",
-  "num_followers": 283747,
+  "num_followers": 283782,
   "original_name": "Bora arrochar",
   "owner": {
     "name": "Spotify",
@@ -419,6 +419,22 @@
     {
       "added_at": "2026-04-30 22:01:08",
       "album": {
+        "name": "Batom de Ouro",
+        "url": "https://open.spotify.com/album/7nvdFAVwTz9D2ioC8polNu"
+      },
+      "artists": [
+        {
+          "name": "Os Bar\u00f5es Da Pisadinha",
+          "url": "https://open.spotify.com/artist/5Lv2GUVwqmQBPwrTrxucE5"
+        }
+      ],
+      "duration_ms": 169586,
+      "name": "Eu Acho Que N\u00e3o",
+      "url": "https://open.spotify.com/track/5uaK6bYrpEqRkJjERzAXfT"
+    },
+    {
+      "added_at": "2026-04-30 22:01:08",
+      "album": {
         "name": "Revoada No Colch\u00e3o",
         "url": "https://open.spotify.com/album/7hzvwdgrY4xuqKehIntS3o"
       },
@@ -435,22 +451,6 @@
       "duration_ms": 153448,
       "name": "Revoada No Colch\u00e3o",
       "url": "https://open.spotify.com/track/4kGdnA7FzSVsXC29LPghej"
-    },
-    {
-      "added_at": "2026-04-30 22:01:08",
-      "album": {
-        "name": "Batom de Ouro",
-        "url": "https://open.spotify.com/album/7nvdFAVwTz9D2ioC8polNu"
-      },
-      "artists": [
-        {
-          "name": "Os Bar\u00f5es Da Pisadinha",
-          "url": "https://open.spotify.com/artist/5Lv2GUVwqmQBPwrTrxucE5"
-        }
-      ],
-      "duration_ms": 169586,
-      "name": "Eu Acho Que N\u00e3o",
-      "url": "https://open.spotify.com/track/5uaK6bYrpEqRkJjERzAXfT"
     },
     {
       "added_at": "2026-04-30 22:01:08",
@@ -811,26 +811,6 @@
     {
       "added_at": "2026-04-30 22:01:08",
       "album": {
-        "name": "Agora Estou Sofrendo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2cjxqUYoTchRHLYeoWGJW8"
-      },
-      "artists": [
-        {
-          "name": "Calcinha Preta Lan\u00e7amentos",
-          "url": "https://open.spotify.com/artist/2X7oZ0IhFI8Xus8BtY7MWa"
-        },
-        {
-          "name": "Gusttavo Lima",
-          "url": "https://open.spotify.com/artist/68DFoiE5f1vmclxYowxd76"
-        }
-      ],
-      "duration_ms": 258968,
-      "name": "Agora Estou Sofrendo - Ao Vivo",
-      "url": "https://open.spotify.com/track/18EfjSH1r9Jf6vx52eby5c"
-    },
-    {
-      "added_at": "2026-04-30 22:01:08",
-      "album": {
         "name": "Ele N\u00e3o Tem",
         "url": "https://open.spotify.com/album/1H3osN9EmZy0a8DGV27hXy"
       },
@@ -847,6 +827,26 @@
       "duration_ms": 212192,
       "name": "Ele N\u00e3o Tem",
       "url": "https://open.spotify.com/track/1JHvLQWHUoYuapwQikeDuD"
+    },
+    {
+      "added_at": "2026-04-30 22:01:08",
+      "album": {
+        "name": "Agora Estou Sofrendo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2cjxqUYoTchRHLYeoWGJW8"
+      },
+      "artists": [
+        {
+          "name": "Calcinha Preta Lan\u00e7amentos",
+          "url": "https://open.spotify.com/artist/2X7oZ0IhFI8Xus8BtY7MWa"
+        },
+        {
+          "name": "Gusttavo Lima",
+          "url": "https://open.spotify.com/artist/68DFoiE5f1vmclxYowxd76"
+        }
+      ],
+      "duration_ms": 258968,
+      "name": "Agora Estou Sofrendo - Ao Vivo",
+      "url": "https://open.spotify.com/track/18EfjSH1r9Jf6vx52eby5c"
     },
     {
       "added_at": "2026-04-30 22:01:08",

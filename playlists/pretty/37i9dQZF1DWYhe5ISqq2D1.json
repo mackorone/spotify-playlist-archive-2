@@ -1,6 +1,6 @@
 {
   "description": "\u65e5\u672c\u306e\u30b7\u30f3\u30ac\u30fc\u30bd\u30f3\u30b0\u30e9\u30a4\u30bf\u30fc\u3092\u7279\u96c6\u3002Featuring Japanese Singer-Songwriters. Cover: \u3042\u3044\u307f\u3087\u3093 Aimyon",
-  "num_followers": 65842,
+  "num_followers": 65849,
   "original_name": "\u30b7\u30f3\u30ac\u30fc\u30bd\u30f3\u30b0\u30e9\u30a4\u30bf\u30fc Singer-Songwriter Japan",
   "owner": {
     "name": "Spotify",
@@ -711,22 +711,6 @@
     {
       "added_at": "2026-12-22 17:27:04",
       "album": {
-        "name": "\u30a8\u30e1\u30e9\u30eb\u30c9",
-        "url": "https://open.spotify.com/album/4Aa7p5Ii6nCNESA0GRUGSX"
-      },
-      "artists": [
-        {
-          "name": "Tatsuya Kitani",
-          "url": "https://open.spotify.com/artist/7mvhRvEAHiCTQHUnH7fgnv"
-        }
-      ],
-      "duration_ms": 237517,
-      "name": "\u30a8\u30e1\u30e9\u30eb\u30c9",
-      "url": "https://open.spotify.com/track/6m93jhY37ewvEMkUu0rMh6"
-    },
-    {
-      "added_at": "2026-12-22 17:27:04",
-      "album": {
         "name": "LOST",
         "url": "https://open.spotify.com/album/0MzeVNFK9IxQkBsI6Pwmgz"
       },
@@ -743,18 +727,18 @@
     {
       "added_at": "2026-12-22 17:27:04",
       "album": {
-        "name": "\u304b\u308f\u3044\u304f\u306a\u3044",
-        "url": "https://open.spotify.com/album/2ZE9YvGYP2IelN3TKEb5e9"
+        "name": "\u30a8\u30e1\u30e9\u30eb\u30c9",
+        "url": "https://open.spotify.com/album/4Aa7p5Ii6nCNESA0GRUGSX"
       },
       "artists": [
         {
-          "name": "\u300e\u30e6\u30a4\u30ab\u300f",
-          "url": "https://open.spotify.com/artist/2EqaSEa0WkE59Aca9iXSYj"
+          "name": "Tatsuya Kitani",
+          "url": "https://open.spotify.com/artist/7mvhRvEAHiCTQHUnH7fgnv"
         }
       ],
-      "duration_ms": 217528,
-      "name": "\u304b\u308f\u3044\u304f\u306a\u3044",
-      "url": "https://open.spotify.com/track/6zYZuhJGcWzeQYWuWneYFd"
+      "duration_ms": 237517,
+      "name": "\u30a8\u30e1\u30e9\u30eb\u30c9",
+      "url": "https://open.spotify.com/track/6m93jhY37ewvEMkUu0rMh6"
     },
     {
       "added_at": "2026-12-22 17:27:04",
@@ -771,6 +755,22 @@
       "duration_ms": 266576,
       "name": "\u306a\u3093\u3066\u306d",
       "url": "https://open.spotify.com/track/7zPNqoaHUQ4Xd6WaBOoYP1"
+    },
+    {
+      "added_at": "2026-12-22 17:27:04",
+      "album": {
+        "name": "\u304b\u308f\u3044\u304f\u306a\u3044",
+        "url": "https://open.spotify.com/album/2ZE9YvGYP2IelN3TKEb5e9"
+      },
+      "artists": [
+        {
+          "name": "\u300e\u30e6\u30a4\u30ab\u300f",
+          "url": "https://open.spotify.com/artist/2EqaSEa0WkE59Aca9iXSYj"
+        }
+      ],
+      "duration_ms": 217528,
+      "name": "\u304b\u308f\u3044\u304f\u306a\u3044",
+      "url": "https://open.spotify.com/track/6zYZuhJGcWzeQYWuWneYFd"
     },
     {
       "added_at": "2026-12-22 17:27:04",
@@ -1131,6 +1131,22 @@
     {
       "added_at": "2026-12-22 17:27:04",
       "album": {
+        "name": "\u771f\u3063\u76f4\u3050\u751f\u304d\u3066\u3086\u304f",
+        "url": "https://open.spotify.com/album/76b9hDG1hiJxvcxVVZin6R"
+      },
+      "artists": [
+        {
+          "name": "LEX",
+          "url": "https://open.spotify.com/artist/2KpK4apOMD6evPHoPggSVF"
+        }
+      ],
+      "duration_ms": 204870,
+      "name": "\u771f\u3063\u76f4\u3050\u751f\u304d\u3066\u3086\u304f",
+      "url": "https://open.spotify.com/track/4pnVEXdQcFYqCj8bVa1c3T"
+    },
+    {
+      "added_at": "2026-12-22 17:27:04",
+      "album": {
         "name": "\u98fd\u3005 - Akiaki",
         "url": "https://open.spotify.com/album/2pK0DdmBYd4Dkgvwt8zdxR"
       },
@@ -1163,22 +1179,6 @@
     {
       "added_at": "2026-12-22 17:27:04",
       "album": {
-        "name": "ONE (not lonely)",
-        "url": "https://open.spotify.com/album/6WcBBzMbDLQJN01XTLNvuq"
-      },
-      "artists": [
-        {
-          "name": "HIRAIDAI",
-          "url": "https://open.spotify.com/artist/7JthQ6zwNzfxRfIEjp6wUs"
-        }
-      ],
-      "duration_ms": 193222,
-      "name": "ONE (not lonely)",
-      "url": "https://open.spotify.com/track/2P5IWgdG5u1VBiPnk1zauz"
-    },
-    {
-      "added_at": "2026-12-22 17:27:04",
-      "album": {
         "name": "last YOUNG",
         "url": "https://open.spotify.com/album/3RdiFpu4iqPdWoaLIp9seL"
       },
@@ -1195,18 +1195,18 @@
     {
       "added_at": "2026-12-22 17:27:04",
       "album": {
-        "name": "\u771f\u3063\u76f4\u3050\u751f\u304d\u3066\u3086\u304f",
-        "url": "https://open.spotify.com/album/76b9hDG1hiJxvcxVVZin6R"
+        "name": "ONE (not lonely)",
+        "url": "https://open.spotify.com/album/6WcBBzMbDLQJN01XTLNvuq"
       },
       "artists": [
         {
-          "name": "LEX",
-          "url": "https://open.spotify.com/artist/2KpK4apOMD6evPHoPggSVF"
+          "name": "HIRAIDAI",
+          "url": "https://open.spotify.com/artist/7JthQ6zwNzfxRfIEjp6wUs"
         }
       ],
-      "duration_ms": 204870,
-      "name": "\u771f\u3063\u76f4\u3050\u751f\u304d\u3066\u3086\u304f",
-      "url": "https://open.spotify.com/track/4pnVEXdQcFYqCj8bVa1c3T"
+      "duration_ms": 193222,
+      "name": "ONE (not lonely)",
+      "url": "https://open.spotify.com/track/2P5IWgdG5u1VBiPnk1zauz"
     },
     {
       "added_at": "2026-12-22 17:27:04",
@@ -1239,6 +1239,22 @@
       "duration_ms": 204028,
       "name": "\u6ce3\u304d\u307c\u304f\u308d",
       "url": "https://open.spotify.com/track/3tp97fHO15tZfMX3UZORBN"
+    },
+    {
+      "added_at": "2026-12-22 17:27:04",
+      "album": {
+        "name": "\u541b\u304c\u7b11\u3046\u307e\u3067",
+        "url": "https://open.spotify.com/album/2T5NVuADz9G0CTD2KsyKYw"
+      },
+      "artists": [
+        {
+          "name": "SUDA MASAKI",
+          "url": "https://open.spotify.com/artist/6n4SsAp5VjvIBg3s9QCcPX"
+        }
+      ],
+      "duration_ms": 222200,
+      "name": "\u541b\u304c\u7b11\u3046\u307e\u3067",
+      "url": "https://open.spotify.com/track/1gihIOZOPx8m4QZXi933Zl"
     },
     {
       "added_at": "2026-12-22 17:27:04",
@@ -1279,34 +1295,34 @@
     {
       "added_at": "2026-12-22 17:27:04",
       "album": {
-        "name": "\u541b\u304c\u7b11\u3046\u307e\u3067",
-        "url": "https://open.spotify.com/album/2T5NVuADz9G0CTD2KsyKYw"
-      },
-      "artists": [
-        {
-          "name": "SUDA MASAKI",
-          "url": "https://open.spotify.com/artist/6n4SsAp5VjvIBg3s9QCcPX"
-        }
-      ],
-      "duration_ms": 222200,
-      "name": "\u541b\u304c\u7b11\u3046\u307e\u3067",
-      "url": "https://open.spotify.com/track/1gihIOZOPx8m4QZXi933Zl"
-    },
-    {
-      "added_at": "2026-12-22 17:27:04",
-      "album": {
         "name": "\u611b\u306a\u3093\u3066",
         "url": "https://open.spotify.com/album/4cPOrjOLMnDZDyeVpk0yZp"
       },
       "artists": [
         {
-          "name": "\u308c\u3093",
+          "name": "\u4e94\u9ce5 \u84ee",
           "url": "https://open.spotify.com/artist/2Hf3gzOBTpBaL0SqyPjX8m"
         }
       ],
       "duration_ms": 215000,
       "name": "\u611b\u306a\u3093\u3066",
       "url": "https://open.spotify.com/track/5O2RScbUHtFInUWpDLugjm"
+    },
+    {
+      "added_at": "2026-12-22 17:27:04",
+      "album": {
+        "name": "\u305f\u3060\u3044\u307e\u305d\u304b\u308a",
+        "url": "https://open.spotify.com/album/7H7mwQRxcKhpO5SqsiovNF"
+      },
+      "artists": [
+        {
+          "name": "\u306b\u3057\u306a",
+          "url": "https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70"
+        }
+      ],
+      "duration_ms": 298954,
+      "name": "\u305f\u3060\u3044\u307e\u305d\u304b\u308a",
+      "url": "https://open.spotify.com/track/1CtZI8hbKdouZBYz2R0OUC"
     },
     {
       "added_at": "2026-12-22 17:27:04",
@@ -1327,22 +1343,6 @@
     {
       "added_at": "2026-12-22 17:27:04",
       "album": {
-        "name": "\u6843\u6e90\u90f7",
-        "url": "https://open.spotify.com/album/4ccysiboJvLpmL8v498Nik"
-      },
-      "artists": [
-        {
-          "name": "Lavt",
-          "url": "https://open.spotify.com/artist/3kurKHNGI2UWzHksW45bnn"
-        }
-      ],
-      "duration_ms": 178866,
-      "name": "\u6843\u6e90\u90f7",
-      "url": "https://open.spotify.com/track/2YMIfuGzpiQKAkCQkRyXm5"
-    },
-    {
-      "added_at": "2026-12-22 17:27:04",
-      "album": {
         "name": "\u30c8\u30e9\u30a4\u30a2\u30f3\u30b0\u30eb",
         "url": "https://open.spotify.com/album/0SqbHQ3SlC2BggRyKhoBq7"
       },
@@ -1359,18 +1359,18 @@
     {
       "added_at": "2026-12-22 17:27:04",
       "album": {
-        "name": "\u305f\u3060\u3044\u307e\u305d\u304b\u308a",
-        "url": "https://open.spotify.com/album/7H7mwQRxcKhpO5SqsiovNF"
+        "name": "\u6843\u6e90\u90f7",
+        "url": "https://open.spotify.com/album/4ccysiboJvLpmL8v498Nik"
       },
       "artists": [
         {
-          "name": "\u306b\u3057\u306a",
-          "url": "https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70"
+          "name": "Lavt",
+          "url": "https://open.spotify.com/artist/3kurKHNGI2UWzHksW45bnn"
         }
       ],
-      "duration_ms": 298954,
-      "name": "\u305f\u3060\u3044\u307e\u305d\u304b\u308a",
-      "url": "https://open.spotify.com/track/1CtZI8hbKdouZBYz2R0OUC"
+      "duration_ms": 178866,
+      "name": "\u6843\u6e90\u90f7",
+      "url": "https://open.spotify.com/track/2YMIfuGzpiQKAkCQkRyXm5"
     },
     {
       "added_at": "2026-12-22 17:27:04",
@@ -1439,6 +1439,22 @@
     {
       "added_at": "2026-12-22 17:27:04",
       "album": {
+        "name": "24/7",
+        "url": "https://open.spotify.com/album/7vo4GuZzwVuUOUF4CINZOE"
+      },
+      "artists": [
+        {
+          "name": "Leina",
+          "url": "https://open.spotify.com/artist/0ufoLkr55gheQNunOgkTae"
+        }
+      ],
+      "duration_ms": 216020,
+      "name": "24/7",
+      "url": "https://open.spotify.com/track/40fy1jNLpRK5cvrlxM4KV2"
+    },
+    {
+      "added_at": "2026-12-22 17:27:04",
+      "album": {
         "name": "F.A.C.E.",
         "url": "https://open.spotify.com/album/6pHEI6UgQrfYkCW6K0irla"
       },
@@ -1455,34 +1471,18 @@
     {
       "added_at": "2026-12-22 17:27:04",
       "album": {
-        "name": "\u305d\u3057\u3066\u50d5\u306f\u9014\u65b9\u306b\u66ae\u308c\u308b (Spotify BLUE? It's Okay Ver.)",
-        "url": "https://open.spotify.com/album/1mWiuwhV5RBXLPCAHyq3LA"
+        "name": "\u304a\u304b\u3048\u308a",
+        "url": "https://open.spotify.com/album/6arLY2Jrh33TN8pgiXuywb"
       },
       "artists": [
         {
-          "name": "\u306b\u3057\u306a",
-          "url": "https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70"
+          "name": "Furui Riho",
+          "url": "https://open.spotify.com/artist/6OgsusVzVrkzCvbXpv6GWh"
         }
       ],
-      "duration_ms": 328000,
-      "name": "\u305d\u3057\u3066\u50d5\u306f\u9014\u65b9\u306b\u66ae\u308c\u308b - Spotify BLUE? It's Okay Ver.",
-      "url": "https://open.spotify.com/track/21F8twSEPo58JWpRqUZH9v"
-    },
-    {
-      "added_at": "2026-12-22 17:27:04",
-      "album": {
-        "name": "24/7",
-        "url": "https://open.spotify.com/album/7vo4GuZzwVuUOUF4CINZOE"
-      },
-      "artists": [
-        {
-          "name": "Leina",
-          "url": "https://open.spotify.com/artist/0ufoLkr55gheQNunOgkTae"
-        }
-      ],
-      "duration_ms": 216020,
-      "name": "24/7",
-      "url": "https://open.spotify.com/track/40fy1jNLpRK5cvrlxM4KV2"
+      "duration_ms": 241013,
+      "name": "\u304a\u304b\u3048\u308a",
+      "url": "https://open.spotify.com/track/0GuBOCqUMUj3McwN3buStC"
     },
     {
       "added_at": "2026-12-22 17:27:04",
@@ -1503,6 +1503,22 @@
     {
       "added_at": "2026-12-22 17:27:04",
       "album": {
+        "name": "\u305d\u3057\u3066\u50d5\u306f\u9014\u65b9\u306b\u66ae\u308c\u308b (Spotify BLUE? It's Okay Ver.)",
+        "url": "https://open.spotify.com/album/1mWiuwhV5RBXLPCAHyq3LA"
+      },
+      "artists": [
+        {
+          "name": "\u306b\u3057\u306a",
+          "url": "https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70"
+        }
+      ],
+      "duration_ms": 328000,
+      "name": "\u305d\u3057\u3066\u50d5\u306f\u9014\u65b9\u306b\u66ae\u308c\u308b - Spotify BLUE? It's Okay Ver.",
+      "url": "https://open.spotify.com/track/21F8twSEPo58JWpRqUZH9v"
+    },
+    {
+      "added_at": "2026-12-22 17:27:04",
+      "album": {
         "name": "\u6771\u4eac",
         "url": "https://open.spotify.com/album/22uUjNDqFYV6lcBH5JPyE0"
       },
@@ -1515,22 +1531,6 @@
       "duration_ms": 276053,
       "name": "\u6771\u4eac",
       "url": "https://open.spotify.com/track/6Tn7NuAV0n4oFoyyoHv6EG"
-    },
-    {
-      "added_at": "2026-12-22 17:27:04",
-      "album": {
-        "name": "\u304a\u304b\u3048\u308a",
-        "url": "https://open.spotify.com/album/6arLY2Jrh33TN8pgiXuywb"
-      },
-      "artists": [
-        {
-          "name": "Furui Riho",
-          "url": "https://open.spotify.com/artist/6OgsusVzVrkzCvbXpv6GWh"
-        }
-      ],
-      "duration_ms": 241013,
-      "name": "\u304a\u304b\u3048\u308a",
-      "url": "https://open.spotify.com/track/0GuBOCqUMUj3McwN3buStC"
     },
     {
       "added_at": "2026-12-22 17:27:04",
@@ -1583,18 +1583,18 @@
     {
       "added_at": "2026-12-22 17:27:04",
       "album": {
-        "name": "\u30a8\u30a4\u30ea\u30a2\u30f3\u30ba",
-        "url": "https://open.spotify.com/album/3EA7B04OTtcHQQHd4mSsN2"
+        "name": "UKA",
+        "url": "https://open.spotify.com/album/3Ny0YtVTGx1Ll2jmvYeHYI"
       },
       "artists": [
         {
-          "name": "Tani Yuuki",
-          "url": "https://open.spotify.com/artist/0B1ce3uNrzkdm76NXI4mhX"
+          "name": "syudou",
+          "url": "https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa"
         }
       ],
-      "duration_ms": 215263,
-      "name": "\u30a8\u30a4\u30ea\u30a2\u30f3\u30ba",
-      "url": "https://open.spotify.com/track/3KMnigy4FVqZbi5bgD8wgG"
+      "duration_ms": 175600,
+      "name": "\u30d0\u30ed\u30f3",
+      "url": "https://open.spotify.com/track/6lSFbukSZrPoRvUbsGmgGn"
     },
     {
       "added_at": "2026-12-22 17:27:04",

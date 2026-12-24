@@ -4,7 +4,7 @@
 
 > New and approved indie pop\. Cover: Remi Wolf
 
-2,588 songs - 5 day 18 hr 11 min
+2,589 songs - 5 day 18 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2542,6 +2542,7 @@
 | [Word Problems](https://open.spotify.com/track/1qHNW4pILWzE7sZWN9smrH) | [Deborah's Child](https://open.spotify.com/artist/6UleRY4Q1BRd2gRmPjFCQF) | [Word Problems](https://open.spotify.com/album/4YLQashsa2iqJgzhvloAjt) | 2:33 | 2021-02-28 | 2021-03-22 |
 | [Words Ain't Enough](https://open.spotify.com/track/5hFGGQukKw4vKgxRg3KeBC) | [Tessa Violet](https://open.spotify.com/artist/5DD5GZd4ElmQTy9NleMvKJ) | [Bad Ideas](https://open.spotify.com/album/22Q7rFTYQyqwcgmpNJbjrP) | 2:04 | 2020-10-20 | 2021-05-28 |
 | [Work It On Out](https://open.spotify.com/track/2pPWGBZzE1h46lgYv6CgYn) | [Haiva Ru](https://open.spotify.com/artist/2KjR229AjvbIGlrkjDBguA) | [Bloom Baby Bloom](https://open.spotify.com/album/1OeU8CeNl7tLWNWrKTQ8QO) | 3:45 | 2021-05-06 | 2021-09-24 |
+| [Worse Not Better](https://open.spotify.com/track/0UDI6eEnA1fB31FuxTC5T9) | [Beeson](https://open.spotify.com/artist/2x2B1ZRBmx1TTzvPuKj0I8) | [Worse Not Better](https://open.spotify.com/album/2nlKF1A5HmgJMZTZ3q73na) | 3:08 | 2026-12-04 |  |
 | [Worst Case Kid](https://open.spotify.com/track/55LDOljPVryLbJbHQKmSIN) | [Tommy Lefroy](https://open.spotify.com/artist/3vldh5Ceynytj6Iglw4haP) | [Worst Case Kid](https://open.spotify.com/album/4x3VQ9ef3MvMB7hnZEBfcd) | 2:32 | 2023-01-13 | 2023-01-24 |
 | [Worst Enemy](https://open.spotify.com/track/7CPdfsjklD8kToH2PMVJww) | [Jess Benko](https://open.spotify.com/artist/6U53xCCVXmyimAgsBjCS8P) | [Worst Enemy](https://open.spotify.com/album/11P429MEIOCg43pP5UEcBt) | 2:46 | 2021-03-09 | 2021-10-16 |
 | [Would You Love Me Anyway?](https://open.spotify.com/track/3NzCQuUAMhCSzLRuo6YWIY) | [Tatiana Hazel](https://open.spotify.com/artist/5NvrRBcK6hRuboOL0CtZXU) | [Would You Love Me Anyway?](https://open.spotify.com/album/3cqcMqt1X0hdxGlTD8ugHW) | 4:12 | 2023-10-13 | 2024-01-13 |
@@ -2585,7 +2586,7 @@
 | [Young Mistakes](https://open.spotify.com/track/40M9EC8kBbzOe9jIDwJ1dK) | [Ben Chandler](https://open.spotify.com/artist/5spCYJNfwMEdTpMrir8dJF) | [Young Mistakes](https://open.spotify.com/album/5VQXsENfCGGvZvyZcwD3aX) | 2:51 | 2021-06-03 | 2021-06-04 |
 | [Your Apartment](https://open.spotify.com/track/2F8GiqfSE1JSjLGHlHMmQa) | [Wallows](https://open.spotify.com/artist/0NIPkIjTV8mB795yEIiPYL) | [Your Apartment](https://open.spotify.com/album/4bchmgK2VJWV9fHapF5nms) | 3:18 | 2024-02-16 | 2024-09-22 |
 | [Your Drugs](https://open.spotify.com/track/6PPxKutSxVks6WoVHGvXDs) | [j ember](https://open.spotify.com/artist/4UUDpbs7gikfzHz0CRvdnv) | [Your Drugs](https://open.spotify.com/album/4llATXF3wt0UJuQKlg7iqc) | 3:23 | 2020-10-13\* | 2020-11-13 |
-| [your hand in mine](https://open.spotify.com/track/77MB8bA6c2fUHVgUD2SeI5) | [Lola Blue](https://open.spotify.com/artist/6qdCzMXnKVyrxoa0ibl1at) | [your hand in mine](https://open.spotify.com/album/4XapD00kJ6twsXysur20Jp) | 2:57 | 2026-10-30 |  |
+| [your hand in mine](https://open.spotify.com/track/77MB8bA6c2fUHVgUD2SeI5) | [Lola Blue](https://open.spotify.com/artist/6qdCzMXnKVyrxoa0ibl1at) | [your hand in mine](https://open.spotify.com/album/4XapD00kJ6twsXysur20Jp) | 2:57 | 2026-10-30 | 2026-12-24 |
 | [Your Love \(Déjà Vu\)](https://open.spotify.com/track/5DYD4zlGiFlkpLaf2Bk8Vl) | [Glass Animals](https://open.spotify.com/artist/4yvcSjfu4PC0CYQyLy4wSq) | [Your Love \(Déjà Vu\)](https://open.spotify.com/album/7xz9Hi6y8KaYlLNSkvme0W) | 3:54 | 2021-02-24 | 2021-05-24 |
 | [Your New Favorite Song](https://open.spotify.com/track/6mxvsThgEclVwrA0ZPWbkQ) | [Wallows](https://open.spotify.com/artist/0NIPkIjTV8mB795yEIiPYL) | [Your New Favorite Song](https://open.spotify.com/album/0xIQsahcD55CfVddCz0Cue) | 3:07 | 2025-01-10 | 2025-05-13 |
 | [Your Turn Now](https://open.spotify.com/track/6TOqKF7YDBwUqIsJnJSNWi) | [Imani Graham](https://open.spotify.com/artist/3z3RfAKT2rmzCfPoXSKfEA) | [Your Turn Now](https://open.spotify.com/album/2DbPkr1polKSxyWCX4R4w3) | 2:22 | 2026-03-31 | 2026-04-11 |

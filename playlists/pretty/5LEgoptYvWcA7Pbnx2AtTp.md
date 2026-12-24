@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5LEgoptYvWcA7Pbnx2AtTp.md) - [plain]
 
 > Questionable in both morals and taste.
 
-[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 10 likes - 201 songs - 11 hr 24 min
+[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 10 likes - 202 songs - 11 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,5 +209,6 @@ pretty - [cumulative](/playlists/cumulative/5LEgoptYvWcA7Pbnx2AtTp.md) - [plain]
 | 199 | [We Like To Party! \(The Vengabus\)](https://open.spotify.com/track/73ljrkSg4A0q3ByU0Cu7mw) | [Vengaboys](https://open.spotify.com/artist/0cwmNvclzPd8mQnoHuIksj) | [The Party Album!](https://open.spotify.com/album/2hy9sLDt7IVAvJRGVdzZnx) | 3:42 |
 | 200 | [Mother Teresa](https://open.spotify.com/track/7HOB0JHQrEaaindf6ZRZ7L) | [Victor Jones](https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD) | [The Construct](https://open.spotify.com/album/0J0iFQu0BFcAnBICa2mg7D) | 2:35 |
 | 201 | [Dirt Man](https://open.spotify.com/track/0yM1sU6TAp8OEhwTC1ImNN) | [Carter Vail](https://open.spotify.com/artist/4Bu9DnBZ12oX7MiiaJy9hK) | [Songs From The Internet](https://open.spotify.com/album/1ReabFSPvG8LqZkdNpimFX) | 0:35 |
+| 202 | [Customer Service](https://open.spotify.com/track/5Pnh1Ye2dhQOAQmxfxOV0R) | [Sugar Pit](https://open.spotify.com/artist/5xd7qZAa7qyYO8QpsEEBkv) | [Customer Service](https://open.spotify.com/album/4iZQPnSSp67KqtZop27Wi1) | 1:52 |
 
-Snapshot ID: `AAABGBvnbc8I6iKcz75DPI0RPvub0EEM`
+Snapshot ID: `AAABGa+TrgF+RSS78FadnxLHW7a9ecDd`

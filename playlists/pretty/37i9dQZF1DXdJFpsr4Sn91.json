@@ -1,6 +1,6 @@
 {
   "description": "Nousussa olevat hitit. \ud83c\udf2a\ufe0f ",
-  "num_followers": 58964,
+  "num_followers": 58956,
   "original_name": "Nousussa",
   "owner": {
     "name": "Spotify",
@@ -515,6 +515,22 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
+        "name": "M\u00e4 nautin",
+        "url": "https://open.spotify.com/album/6NdaH9R08mFvjSMscSJA0C"
+      },
+      "artists": [
+        {
+          "name": "Senya",
+          "url": "https://open.spotify.com/artist/49OC47dLyKYSl2EPaZLUaO"
+        }
+      ],
+      "duration_ms": 195997,
+      "name": "M\u00e4 nautin",
+      "url": "https://open.spotify.com/track/2aDIZo4JlcfE4xzrEUhEzw"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
         "name": "Is It Time?",
         "url": "https://open.spotify.com/album/7tQZYNAQfx2FE1vuVtsymB"
       },
@@ -551,38 +567,6 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "M\u00e4 nautin",
-        "url": "https://open.spotify.com/album/6NdaH9R08mFvjSMscSJA0C"
-      },
-      "artists": [
-        {
-          "name": "Senya",
-          "url": "https://open.spotify.com/artist/49OC47dLyKYSl2EPaZLUaO"
-        }
-      ],
-      "duration_ms": 195997,
-      "name": "M\u00e4 nautin",
-      "url": "https://open.spotify.com/track/2aDIZo4JlcfE4xzrEUhEzw"
-    },
-    {
-      "added_at": "2026-12-17 22:00:05",
-      "album": {
-        "name": "marras",
-        "url": "https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst"
-      },
-      "artists": [
-        {
-          "name": "finnj\u00e4vel",
-          "url": "https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT"
-        }
-      ],
-      "duration_ms": 207718,
-      "name": "summer's over",
-      "url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI"
-    },
-    {
-      "added_at": "2026-12-17 22:00:05",
-      "album": {
         "name": "BRATZIT",
         "url": "https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC"
       },
@@ -599,6 +583,22 @@
       "duration_ms": 141101,
       "name": "BRATZIT",
       "url": "https://open.spotify.com/track/5vDouridCzcpAacDJWOabI"
+    },
+    {
+      "added_at": "2026-12-17 22:00:05",
+      "album": {
+        "name": "marras",
+        "url": "https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst"
+      },
+      "artists": [
+        {
+          "name": "finnj\u00e4vel",
+          "url": "https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT"
+        }
+      ],
+      "duration_ms": 207718,
+      "name": "summer's over",
+      "url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI"
     },
     {
       "added_at": "2026-12-17 22:00:05",
@@ -863,22 +863,22 @@
     {
       "added_at": "2026-12-17 22:00:05",
       "album": {
-        "name": "HULIGAANI (feat. Trebla)",
-        "url": "https://open.spotify.com/album/6RhZBIyjMVOKzBpdHHId1Z"
+        "name": "Joki",
+        "url": "https://open.spotify.com/album/5RhuVQHcGxvdBpsmeYwdtB"
       },
       "artists": [
         {
-          "name": "Diogi",
-          "url": "https://open.spotify.com/artist/7irUub9i4hf8MO0hwUaxUM"
+          "name": "Coevisto",
+          "url": "https://open.spotify.com/artist/6ntNjeOd8U1y1cFSdp6isr"
         },
         {
-          "name": "Trebla",
-          "url": "https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE"
+          "name": "Ella Salo",
+          "url": "https://open.spotify.com/artist/2vUt7sDnHhUm8TMouc3o0I"
         }
       ],
-      "duration_ms": 182128,
-      "name": "HULIGAANI (feat. Trebla)",
-      "url": "https://open.spotify.com/track/5rofcEhyrWzr3TOAjMLhGN"
+      "duration_ms": 198320,
+      "name": "Joki",
+      "url": "https://open.spotify.com/track/1UIQksFc0StKMDjaTiuNOi"
     }
   ],
   "unique_name": "Nousussa",

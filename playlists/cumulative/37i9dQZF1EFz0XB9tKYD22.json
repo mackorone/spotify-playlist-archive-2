@@ -70,7 +70,7 @@
       ],
       "date_added": "2024-02-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-20",
+      "date_removed": null,
       "duration_ms": 240840,
       "name": "23 Degrees And South",
       "url": "https://open.spotify.com/track/3eKwcOjuBr5xKwuguvUIYE"
@@ -4195,6 +4195,28 @@
     },
     {
       "album": {
+        "name": "Reis Van Je Leven",
+        "url": "https://open.spotify.com/album/28s89qy7dUeIaXo3pQVwPd"
+      },
+      "artists": [
+        {
+          "name": "Marco Borsato",
+          "url": "https://open.spotify.com/artist/3D2GUXbtlL3r2d5HJEnsFD"
+        },
+        {
+          "name": "Sita",
+          "url": "https://open.spotify.com/artist/02uub1BfviQldBChLDdlJF"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 268200,
+      "name": "Lopen Op Het Water",
+      "url": "https://open.spotify.com/track/5x8VDZFBpamWYnj8TtamGb"
+    },
+    {
+      "album": {
         "name": "Onderweg",
         "url": "https://open.spotify.com/album/6aNqB0DO4ni5VNDEjDwH8g"
       },
@@ -4210,7 +4232,7 @@
       ],
       "date_added": "2026-01-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 268466,
       "name": "Lopen Op Het Water",
       "url": "https://open.spotify.com/track/3w0op8UIfndZVmTiQzo4z1"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0GM7eS316so.md) - [plain]
 
 > Loosen up your soul for 2027\. 💃 ✨ 🕺
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,652 likes - 70 songs - 5 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,697 likes - 70 songs - 5 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 {
   "description": "Let\u2019s get it on....",
-  "num_followers": 387923,
+  "num_followers": 388033,
   "original_name": "Sexy R&B",
   "owner": {
     "name": "Spotify",
@@ -859,22 +859,6 @@
     {
       "added_at": "2024-09-02 12:32:28",
       "album": {
-        "name": "Three Kings",
-        "url": "https://open.spotify.com/album/4q9nPVz5Nt6KEqtcxk6SI8"
-      },
-      "artists": [
-        {
-          "name": "TGT",
-          "url": "https://open.spotify.com/artist/1lEXbUjKjHQ7uc9jFfEViJ"
-        }
-      ],
-      "duration_ms": 233133,
-      "name": "Lessons in Love",
-      "url": "https://open.spotify.com/track/4JVdfd11wMY1yOXblCTskJ"
-    },
-    {
-      "added_at": "2024-09-02 12:32:28",
-      "album": {
         "name": "Gossip Columns",
         "url": "https://open.spotify.com/album/4OmqJXPhD5FOqwdg5tBsnu"
       },
@@ -895,22 +879,18 @@
     {
       "added_at": "2024-09-02 12:32:28",
       "album": {
-        "name": "Look How Long",
-        "url": "https://open.spotify.com/album/0ObU1HpJzqahdHUy7qbN6F"
+        "name": "Three Kings",
+        "url": "https://open.spotify.com/album/4q9nPVz5Nt6KEqtcxk6SI8"
       },
       "artists": [
         {
-          "name": "Loose Ends",
-          "url": "https://open.spotify.com/artist/4q3lWHEW55hoLJNzZskFVo"
-        },
-        {
-          "name": "Sunay Suleyman",
-          "url": "https://open.spotify.com/artist/5XOt8DizAeCLP92Y1l8BHp"
+          "name": "TGT",
+          "url": "https://open.spotify.com/artist/1lEXbUjKjHQ7uc9jFfEViJ"
         }
       ],
-      "duration_ms": 209626,
-      "name": "Love Controversy, Pt. 1",
-      "url": "https://open.spotify.com/track/65vHeUg08NqpNjgp4J78Th"
+      "duration_ms": 233133,
+      "name": "Lessons in Love",
+      "url": "https://open.spotify.com/track/4JVdfd11wMY1yOXblCTskJ"
     },
     {
       "added_at": "2024-09-02 12:32:28",
@@ -931,6 +911,26 @@
       "duration_ms": 299866,
       "name": "Friendly Skies (feat. Ginuwine)",
       "url": "https://open.spotify.com/track/580qfiaOR7n9PuKbRUi7qx"
+    },
+    {
+      "added_at": "2024-09-02 12:32:28",
+      "album": {
+        "name": "Look How Long",
+        "url": "https://open.spotify.com/album/0ObU1HpJzqahdHUy7qbN6F"
+      },
+      "artists": [
+        {
+          "name": "Loose Ends",
+          "url": "https://open.spotify.com/artist/4q3lWHEW55hoLJNzZskFVo"
+        },
+        {
+          "name": "Sunay Suleyman",
+          "url": "https://open.spotify.com/artist/5XOt8DizAeCLP92Y1l8BHp"
+        }
+      ],
+      "duration_ms": 209626,
+      "name": "Love Controversy, Pt. 1",
+      "url": "https://open.spotify.com/track/65vHeUg08NqpNjgp4J78Th"
     },
     {
       "added_at": "2024-09-02 12:32:28",

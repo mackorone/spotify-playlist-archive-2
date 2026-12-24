@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 
 > Nieuw: Issah & Jonna Fraser, Sarah Julia, Josua Peter, Franky Rizardo, Langa en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 303,062 likes - 68 songs - 3 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 303,045 likes - 68 songs - 3 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

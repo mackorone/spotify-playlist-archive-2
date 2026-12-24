@@ -4,7 +4,7 @@
 
 > Spotifyが注目する、J\-Hip Hopの「その先」を担うフレッシュなアーティスト。Cover: Esosa Vee
 
-2,261 songs - 4 day 5 hr 57 min
+2,262 songs - 4 day 5 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1315,6 +1315,7 @@
 | [Nottin' Broken \(feat\. ACE COOL\)](https://open.spotify.com/track/1HBgwKxhJ3PMpHVFrjwjbs) | [STACK THE PINK](https://open.spotify.com/artist/3NoSLTyqIc9Zonh4V7JtXt), [ACE COOL](https://open.spotify.com/artist/10a2cJsUTQchTROyBwH14G) | [Nottin' Broken \(feat\. ACE COOL\)](https://open.spotify.com/album/4N8j8oRYbhI4t1hXYADkzv) | 2:10 | 2025-02-25 | 2025-06-25 |
 | [Nottin' Broken \(feat\. ACE COOL\)](https://open.spotify.com/track/54SiCLqBqOmLJtsqrYWiqE) | [STACK THE PINK](https://open.spotify.com/artist/3NoSLTyqIc9Zonh4V7JtXt), [ACE COOL](https://open.spotify.com/artist/10a2cJsUTQchTROyBwH14G) | [Nottin' Broken \(feat\. ACE COOL\)](https://open.spotify.com/album/6W9aHn3wF4QsJab3Q1PSFK) | 2:10 | 2025-05-16 | 2025-05-18 |
 | [nova](https://open.spotify.com/track/0RYnLHPWOZvhOTUtCPRzyQ) | [MK woop](https://open.spotify.com/artist/3AUCOiwJCLQmRotHBdCW7j) | [nova](https://open.spotify.com/album/1ZjYdNWYL3PSeK9spX5vhI) | 1:35 | 2024-07-30 | 2024-09-04 |
+| [numb](https://open.spotify.com/track/1xumapgYWHK5HCFjuqBlXk) | [cheise](https://open.spotify.com/artist/6LYtA4WDx9qHaTfaZhKtZX) | [numb](https://open.spotify.com/album/0zGkIcghw6TlHHocFQZu8h) | 2:18 | 2026-12-22 |  |
 | [Number\_1](https://open.spotify.com/track/3O4cfn1uecXpxILi0qf2BX) | [BABYWOODROSE](https://open.spotify.com/artist/1XzfqpnX0VAcE77JE21mPB) | [Number\_1](https://open.spotify.com/album/1uB2JDlQyBxPSY4Whp450n) | 1:56 | 2026-01-20 | 2026-02-04 |
 | [Ocean](https://open.spotify.com/track/4odOC8MmhKBR7JPjQ3lITl) | [Lil Bell Dice](https://open.spotify.com/artist/30RS2ps9J6Z9rifPSY7vO1) | [By your side](https://open.spotify.com/album/0h4QIOkxslDqAmMApa1fIk) | 3:00 | 2025-07-29 | 2025-11-12 |
 | [OD on the beat \- Songwars](https://open.spotify.com/track/0LQgnUP4acKgSd5DfZrDIj) | [Hanemii](https://open.spotify.com/artist/7un3CBibLdJpaUssEQ0eny) | [OD on the beat \- Songwars](https://open.spotify.com/album/6folMs8FJTQSSZXydUwYd8) | 3:03 | 2026-05-26 | 2026-07-15 |

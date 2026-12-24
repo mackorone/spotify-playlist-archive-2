@@ -1,15 +1,15 @@
 {
   "description": "Your daily update of the most played tracks right now - South Africa.",
-  "num_followers": 70135,
+  "num_followers": 70151,
   "original_name": "Top 50 - South Africa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "Mr4IcAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "Mr9Z8AAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Nayvee's Prayer",
         "url": "https://open.spotify.com/album/346z7pvdI3XnhRnebDdz1w"
@@ -33,7 +33,7 @@
       "url": "https://open.spotify.com/track/5egspxTv2n1RX7etEQqXul"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Awulutho Wena",
         "url": "https://open.spotify.com/album/2rFhajmLJkXFyZrW1uXZDw"
@@ -53,7 +53,7 @@
       "url": "https://open.spotify.com/track/6AHXrxdVlMDI7Zs7buBGiT"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "MIDNIGHT IN DIEPKLOOF ZONE 2",
         "url": "https://open.spotify.com/album/3e1A9lW2b20SFZFmYeFuu5"
@@ -73,7 +73,31 @@
       "url": "https://open.spotify.com/track/2gQeDLTAReVA7cZU5rU9hb"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "Amazwi",
+        "url": "https://open.spotify.com/album/2SvyplGFdicTBMJvIGnlM1"
+      },
+      "artists": [
+        {
+          "name": "Thatohatsi",
+          "url": "https://open.spotify.com/artist/1g6DVpTS6w8meqwY8QGy1L"
+        },
+        {
+          "name": "Sjava",
+          "url": "https://open.spotify.com/artist/4RfOLIFy2xEmlWzXEVmLJn"
+        },
+        {
+          "name": "Shaunmusiq",
+          "url": "https://open.spotify.com/artist/1rz8BeoVHWRTcj2253dM85"
+        }
+      ],
+      "duration_ms": 450886,
+      "name": "Ama hem hem",
+      "url": "https://open.spotify.com/track/2SiwIx9l5dTkxg0pAPSU8e"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "The Lawd's Selection Vol -1",
         "url": "https://open.spotify.com/album/0PnWFzCQnuVFjiwoPWrWSN"
@@ -125,47 +149,27 @@
       "url": "https://open.spotify.com/track/177p3g9OvZAJrvrVShnHaT"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
-        "name": "Luqale sakudlala",
-        "url": "https://open.spotify.com/album/1aqGyinECF4WLGCPOPG1xT"
+        "name": "Luqale Sakudlala (feat. KAMAPHANGA)",
+        "url": "https://open.spotify.com/album/18anKYsWUR5jskBzLuuvAz"
       },
       "artists": [
         {
           "name": "G-Jealous",
           "url": "https://open.spotify.com/artist/0FbbF0rKiD7zN90OMJqCn7"
+        },
+        {
+          "name": "KaMaphanga",
+          "url": "https://open.spotify.com/artist/3TAuv0wVtWx12GLfYwKR3N"
         }
       ],
       "duration_ms": 219167,
-      "name": "Luqale sakudlala",
-      "url": "https://open.spotify.com/track/7pfoxzRahKsNhDMejTE14u"
+      "name": "Luqale Sakudlala (feat. KAMAPHANGA)",
+      "url": "https://open.spotify.com/track/1JWbVuQHwOxchFglTn2Rwq"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "Amazwi",
-        "url": "https://open.spotify.com/album/2SvyplGFdicTBMJvIGnlM1"
-      },
-      "artists": [
-        {
-          "name": "Thatohatsi",
-          "url": "https://open.spotify.com/artist/1g6DVpTS6w8meqwY8QGy1L"
-        },
-        {
-          "name": "Sjava",
-          "url": "https://open.spotify.com/artist/4RfOLIFy2xEmlWzXEVmLJn"
-        },
-        {
-          "name": "Shaunmusiq",
-          "url": "https://open.spotify.com/artist/1rz8BeoVHWRTcj2253dM85"
-        }
-      ],
-      "duration_ms": 450886,
-      "name": "Ama hem hem",
-      "url": "https://open.spotify.com/track/2SiwIx9l5dTkxg0pAPSU8e"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "uBabawakho (feat. Naledi Aphiwe)",
         "url": "https://open.spotify.com/album/5uuCgA1HWZXs4digkLr8uJ"
@@ -185,7 +189,27 @@
       "url": "https://open.spotify.com/track/6ryBdod4b1wZPM4UjD5gk9"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "Ingelosi",
+        "url": "https://open.spotify.com/album/6HPO6q4PQx0w08zJYFkBWZ"
+      },
+      "artists": [
+        {
+          "name": "Skopoloti",
+          "url": "https://open.spotify.com/artist/0121YCqriy1eZhzFjZFCjg"
+        },
+        {
+          "name": "Malebuli",
+          "url": "https://open.spotify.com/artist/4s71T1xXbURAEiIiRs8psm"
+        }
+      ],
+      "duration_ms": 243748,
+      "name": "Ingelosi",
+      "url": "https://open.spotify.com/track/5qSybdMXaG929mNHzLfrKC"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Trend after Trend",
         "url": "https://open.spotify.com/album/3jipOPLisILySRpm2IlDc9"
@@ -213,27 +237,7 @@
       "url": "https://open.spotify.com/track/1JJh4qzoGQU4pFitL870i3"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "Ingelosi",
-        "url": "https://open.spotify.com/album/6HPO6q4PQx0w08zJYFkBWZ"
-      },
-      "artists": [
-        {
-          "name": "Skopoloti",
-          "url": "https://open.spotify.com/artist/0121YCqriy1eZhzFjZFCjg"
-        },
-        {
-          "name": "Malebuli",
-          "url": "https://open.spotify.com/artist/4s71T1xXbURAEiIiRs8psm"
-        }
-      ],
-      "duration_ms": 243748,
-      "name": "Ingelosi",
-      "url": "https://open.spotify.com/track/5qSybdMXaG929mNHzLfrKC"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Inkanyezi",
         "url": "https://open.spotify.com/album/3nPujMA2fT8W8MKRi4rNzt"
@@ -249,7 +253,7 @@
       "url": "https://open.spotify.com/track/2KvVTO2N5a0zKMlDZZMBOK"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Imikhonto",
         "url": "https://open.spotify.com/album/6X5yIlflEhPDxmuEe2Uki6"
@@ -265,7 +269,7 @@
       "url": "https://open.spotify.com/track/40Pz55sGOiG7enWMDnq36u"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "The Chant (Deep Grove)",
         "url": "https://open.spotify.com/album/5U2tAp7xuKiYudtNeEq9LV"
@@ -289,7 +293,7 @@
       "url": "https://open.spotify.com/track/5Gj90uUP0zovXPkW5Ziu8V"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Ta Boots",
         "url": "https://open.spotify.com/album/3DH2HrvQ39egiueLv3njJY"
@@ -321,27 +325,7 @@
       "url": "https://open.spotify.com/track/1NvNFR107GGB7GmxAG1zgU"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "Ubumina",
-        "url": "https://open.spotify.com/album/21ed0N1On2ubTNR3cQTD5F"
-      },
-      "artists": [
-        {
-          "name": "Mzukulu",
-          "url": "https://open.spotify.com/artist/2cvAWNKeSNVAfSZqAQIIS3"
-        },
-        {
-          "name": "OmaThwala",
-          "url": "https://open.spotify.com/artist/2ckRDcWI4kPdGiPZxEPJrx"
-        }
-      ],
-      "duration_ms": 297882,
-      "name": "Isesheli",
-      "url": "https://open.spotify.com/track/2pekVGWhF5WqfqwLOOdqQ7"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "uMoya 2.0 (Tycoon Remix)",
         "url": "https://open.spotify.com/album/48pXjU8aOvXbV56KFCeY5C"
@@ -373,51 +357,27 @@
       "url": "https://open.spotify.com/track/4iQGPl0iUSUJiAlHPNRkdJ"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
-        "name": "Awuyiphumuze",
-        "url": "https://open.spotify.com/album/3VFuhDO3hOZCCkrZktpGkD"
+        "name": "Ubumina",
+        "url": "https://open.spotify.com/album/21ed0N1On2ubTNR3cQTD5F"
       },
       "artists": [
         {
-          "name": "Ntencane",
-          "url": "https://open.spotify.com/artist/3PKVcK4wKrfPi7qDz1odsV"
+          "name": "Mzukulu",
+          "url": "https://open.spotify.com/artist/2cvAWNKeSNVAfSZqAQIIS3"
+        },
+        {
+          "name": "OmaThwala",
+          "url": "https://open.spotify.com/artist/2ckRDcWI4kPdGiPZxEPJrx"
         }
       ],
-      "duration_ms": 320339,
-      "name": "UKHETHE MINA",
-      "url": "https://open.spotify.com/track/35nJgry48wr2AaxRfouhfD"
+      "duration_ms": 297882,
+      "name": "Isesheli",
+      "url": "https://open.spotify.com/track/2pekVGWhF5WqfqwLOOdqQ7"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "Isithembu",
-        "url": "https://open.spotify.com/album/0SpkbEmC1ZDLoEHGXn8kOl"
-      },
-      "artists": [
-        {
-          "name": "Zulu Queens",
-          "url": "https://open.spotify.com/artist/5csAaiFcC1qKkVPgUJfXID"
-        },
-        {
-          "name": "Lwah Ndlunkulu",
-          "url": "https://open.spotify.com/artist/2h9NlcdGxIEnnh5aQuSeZ1"
-        },
-        {
-          "name": "MaWhoo",
-          "url": "https://open.spotify.com/artist/5kwZB1xNLgB3lln1JGS2B9"
-        },
-        {
-          "name": "Feza",
-          "url": "https://open.spotify.com/artist/1UwTwoC4T1i6vzwsQgIWB0"
-        }
-      ],
-      "duration_ms": 261076,
-      "name": "Distance",
-      "url": "https://open.spotify.com/track/0L4SSGbkayyR1RxePf4T4C"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Baba Yilwa",
         "url": "https://open.spotify.com/album/7l0wDdT3ohzkWE9WncimvS"
@@ -445,83 +405,51 @@
       "url": "https://open.spotify.com/track/7CbWbPUUmRYBI0uio0Bc7L"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
-        "name": "Gumba Fire (feat. Mr JazziQ)",
-        "url": "https://open.spotify.com/album/2fsKLXdCsMSGXYGTvQiigD"
+        "name": "Isithembu",
+        "url": "https://open.spotify.com/album/0SpkbEmC1ZDLoEHGXn8kOl"
       },
       "artists": [
         {
-          "name": "Focalistic",
-          "url": "https://open.spotify.com/artist/2GJMSZ7M3D0KyyKRhYgWju"
+          "name": "Zulu Queens",
+          "url": "https://open.spotify.com/artist/5csAaiFcC1qKkVPgUJfXID"
         },
         {
-          "name": "Optimist Music ZA",
-          "url": "https://open.spotify.com/artist/69FMBSIEqfCYBg5xqWdDQV"
+          "name": "Lwah Ndlunkulu",
+          "url": "https://open.spotify.com/artist/2h9NlcdGxIEnnh5aQuSeZ1"
         },
         {
-          "name": "Benzoo",
-          "url": "https://open.spotify.com/artist/4v7teU7vW1QTe4GPPCSLD3"
+          "name": "MaWhoo",
+          "url": "https://open.spotify.com/artist/5kwZB1xNLgB3lln1JGS2B9"
         },
         {
-          "name": "Mellow & Sleazy",
-          "url": "https://open.spotify.com/artist/5MJ5f1XKD9yu7aWfG8OGjz"
-        },
-        {
-          "name": "Mr JazziQ",
-          "url": "https://open.spotify.com/artist/1nVEvn7RMNxj27rn0WE13E"
+          "name": "Feza",
+          "url": "https://open.spotify.com/artist/1UwTwoC4T1i6vzwsQgIWB0"
         }
       ],
-      "duration_ms": 382300,
-      "name": "Gumba Fire (feat. Mr JazziQ)",
-      "url": "https://open.spotify.com/track/2PlkObdcr418UPobt3cufb"
+      "duration_ms": 261076,
+      "name": "Distance",
+      "url": "https://open.spotify.com/track/0L4SSGbkayyR1RxePf4T4C"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
-        "name": "Ingoma Ezimnandi (iGwijo)",
-        "url": "https://open.spotify.com/album/48dafdlRsaeEXNCQaMM4NL"
+        "name": "Awuyiphumuze",
+        "url": "https://open.spotify.com/album/3VFuhDO3hOZCCkrZktpGkD"
       },
       "artists": [
         {
-          "name": "Culture Motion",
-          "url": "https://open.spotify.com/artist/4jhZ5khxnhWSQyH9GM9WZZ"
-        },
-        {
-          "name": "Pro-Tee",
-          "url": "https://open.spotify.com/artist/73BxSTlHA75wmlJ4yPxaBc"
+          "name": "Ntencane",
+          "url": "https://open.spotify.com/artist/3PKVcK4wKrfPi7qDz1odsV"
         }
       ],
-      "duration_ms": 259537,
-      "name": "Ingoma Ezimnandi (iGwijo)",
-      "url": "https://open.spotify.com/track/0R5wcIFNQi8ZDOgVcSSEOs"
+      "duration_ms": 320339,
+      "name": "UKHETHE MINA",
+      "url": "https://open.spotify.com/track/35nJgry48wr2AaxRfouhfD"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "MAYVIS",
-        "url": "https://open.spotify.com/album/24hB22GCffWSxZyTmfuCAb"
-      },
-      "artists": [
-        {
-          "name": "Dlala Thukzin",
-          "url": "https://open.spotify.com/artist/5kmceQl1Y7lveTVbcy5ycD"
-        },
-        {
-          "name": "MK Productions",
-          "url": "https://open.spotify.com/artist/6jUYsFkr46ErYnMV82HgQ8"
-        },
-        {
-          "name": "Blaq Seed",
-          "url": "https://open.spotify.com/artist/1BQ05DaaqFSpBdBs6gw81v"
-        }
-      ],
-      "duration_ms": 360000,
-      "name": "Ungenzani",
-      "url": "https://open.spotify.com/track/4vGofrv3muNtIaJHsq7Cj1"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Macheleni",
         "url": "https://open.spotify.com/album/0SbBAoofs5o6x6TVzGAhil"
@@ -545,43 +473,7 @@
       "url": "https://open.spotify.com/track/1OxylTR62SMRiHI3zsWRD8"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "Polo",
-        "url": "https://open.spotify.com/album/2dvWyrcer1aO9SroMQPhG2"
-      },
-      "artists": [
-        {
-          "name": "Empro",
-          "url": "https://open.spotify.com/artist/7qW54SKGCLpQmny8mOL9wT"
-        },
-        {
-          "name": "Mlindo The Vocalist",
-          "url": "https://open.spotify.com/artist/09CY8fzqhZHR7rQAULoreI"
-        }
-      ],
-      "duration_ms": 246193,
-      "name": "Polo",
-      "url": "https://open.spotify.com/track/63MqzVOUF0ktjRszQhNfpV"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "One reason",
-        "url": "https://open.spotify.com/album/6MQfabqvcQr8eMBU2fjpWY"
-      },
-      "artists": [
-        {
-          "name": "Smakahle",
-          "url": "https://open.spotify.com/artist/2NYeHiXrmHxWIyG5dO0xvu"
-        }
-      ],
-      "duration_ms": 221779,
-      "name": "Kwangehla",
-      "url": "https://open.spotify.com/track/7sXoVy2LPH1GW6QLTs54pl"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "WAV. SZN",
         "url": "https://open.spotify.com/album/71zaIsNlXApjfHLVgDkDtz"
@@ -613,7 +505,39 @@
       "url": "https://open.spotify.com/track/5YBS8PXXOWEcbWFXoLWlRn"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "Gumba Fire (feat. Mr JazziQ)",
+        "url": "https://open.spotify.com/album/2fsKLXdCsMSGXYGTvQiigD"
+      },
+      "artists": [
+        {
+          "name": "Focalistic",
+          "url": "https://open.spotify.com/artist/2GJMSZ7M3D0KyyKRhYgWju"
+        },
+        {
+          "name": "Optimist Music ZA",
+          "url": "https://open.spotify.com/artist/69FMBSIEqfCYBg5xqWdDQV"
+        },
+        {
+          "name": "Benzoo",
+          "url": "https://open.spotify.com/artist/4v7teU7vW1QTe4GPPCSLD3"
+        },
+        {
+          "name": "Mellow & Sleazy",
+          "url": "https://open.spotify.com/artist/5MJ5f1XKD9yu7aWfG8OGjz"
+        },
+        {
+          "name": "Mr JazziQ",
+          "url": "https://open.spotify.com/artist/1nVEvn7RMNxj27rn0WE13E"
+        }
+      ],
+      "duration_ms": 382300,
+      "name": "Gumba Fire (feat. Mr JazziQ)",
+      "url": "https://open.spotify.com/track/2PlkObdcr418UPobt3cufb"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Imizamo Yami",
         "url": "https://open.spotify.com/album/3Lfbsj7w7y2qzKbnDsicPI"
@@ -629,7 +553,91 @@
       "url": "https://open.spotify.com/track/46rac4X07nXvGTPezZKMSu"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "MAYVIS",
+        "url": "https://open.spotify.com/album/24hB22GCffWSxZyTmfuCAb"
+      },
+      "artists": [
+        {
+          "name": "Dlala Thukzin",
+          "url": "https://open.spotify.com/artist/5kmceQl1Y7lveTVbcy5ycD"
+        },
+        {
+          "name": "MK Productions",
+          "url": "https://open.spotify.com/artist/6jUYsFkr46ErYnMV82HgQ8"
+        },
+        {
+          "name": "Blaq Seed",
+          "url": "https://open.spotify.com/artist/1BQ05DaaqFSpBdBs6gw81v"
+        }
+      ],
+      "duration_ms": 360000,
+      "name": "Ungenzani",
+      "url": "https://open.spotify.com/track/4vGofrv3muNtIaJHsq7Cj1"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "Ro Dhwa Bose (Available)",
+        "url": "https://open.spotify.com/album/3URD2iEz7FJ9YK0RAT7Mbr"
+      },
+      "artists": [
+        {
+          "name": "Poobington",
+          "url": "https://open.spotify.com/artist/1ue9oEVioYpBEUlvPHnas4"
+        },
+        {
+          "name": "ManGee Beats",
+          "url": "https://open.spotify.com/artist/3ChEHNB8Gk208kI32ylZM1"
+        },
+        {
+          "name": "Shandesh",
+          "url": "https://open.spotify.com/artist/5ZJCmUoFCgVzfXtralZ9Wy"
+        }
+      ],
+      "duration_ms": 260787,
+      "name": "Ro Dhwa Bose (Available)",
+      "url": "https://open.spotify.com/track/3ixhG59h4PU5tZcXzzbB9b"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "One reason",
+        "url": "https://open.spotify.com/album/6MQfabqvcQr8eMBU2fjpWY"
+      },
+      "artists": [
+        {
+          "name": "Smakahle",
+          "url": "https://open.spotify.com/artist/2NYeHiXrmHxWIyG5dO0xvu"
+        }
+      ],
+      "duration_ms": 221779,
+      "name": "Kwangehla",
+      "url": "https://open.spotify.com/track/7sXoVy2LPH1GW6QLTs54pl"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "Ingoma Ezimnandi (iGwijo)",
+        "url": "https://open.spotify.com/album/48dafdlRsaeEXNCQaMM4NL"
+      },
+      "artists": [
+        {
+          "name": "Culture Motion",
+          "url": "https://open.spotify.com/artist/4jhZ5khxnhWSQyH9GM9WZZ"
+        },
+        {
+          "name": "Pro-Tee",
+          "url": "https://open.spotify.com/artist/73BxSTlHA75wmlJ4yPxaBc"
+        }
+      ],
+      "duration_ms": 259537,
+      "name": "Ingoma Ezimnandi (iGwijo)",
+      "url": "https://open.spotify.com/track/0R5wcIFNQi8ZDOgVcSSEOs"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "TEZE",
         "url": "https://open.spotify.com/album/07Mrm3YPvCqZidPGhiUtpy"
@@ -649,7 +657,47 @@
       "url": "https://open.spotify.com/track/22lzLVsOQasHbhIByuuJvj"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "Polo",
+        "url": "https://open.spotify.com/album/2dvWyrcer1aO9SroMQPhG2"
+      },
+      "artists": [
+        {
+          "name": "Empro",
+          "url": "https://open.spotify.com/artist/7qW54SKGCLpQmny8mOL9wT"
+        },
+        {
+          "name": "Mlindo The Vocalist",
+          "url": "https://open.spotify.com/artist/09CY8fzqhZHR7rQAULoreI"
+        }
+      ],
+      "duration_ms": 246193,
+      "name": "Polo",
+      "url": "https://open.spotify.com/track/63MqzVOUF0ktjRszQhNfpV"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "Amanxeba",
+        "url": "https://open.spotify.com/album/3A3JFmEMkrIpKUGubH4KJH"
+      },
+      "artists": [
+        {
+          "name": "Sami'Kay",
+          "url": "https://open.spotify.com/artist/7zlPsI1JA3iBmLOZIlLRQ7"
+        },
+        {
+          "name": "Misokuhle",
+          "url": "https://open.spotify.com/artist/7ch05S0MB1zfGB50F7PRCL"
+        }
+      ],
+      "duration_ms": 415440,
+      "name": "Amanxeba",
+      "url": "https://open.spotify.com/track/1Cy9Zxtx0h8BrqfNrYr3nY"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Unomzekelo",
         "url": "https://open.spotify.com/album/0R9NzxplvyN8Z0afwh1GgD"
@@ -665,7 +713,7 @@
       "url": "https://open.spotify.com/track/1Z4zy0QA6k9klpxLPeOiHI"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Wo Lo",
         "url": "https://open.spotify.com/album/3XGKDBPLXGHtphJcgoey6g"
@@ -701,95 +749,63 @@
       "url": "https://open.spotify.com/track/6q0rkUDedTnHR7RrzR99au"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
-        "name": "Amanxeba",
-        "url": "https://open.spotify.com/album/3A3JFmEMkrIpKUGubH4KJH"
+        "name": "Setla",
+        "url": "https://open.spotify.com/album/2nvNEt8wz95Aet8to3GBcX"
       },
       "artists": [
         {
-          "name": "Sami'Kay",
-          "url": "https://open.spotify.com/artist/7zlPsI1JA3iBmLOZIlLRQ7"
+          "name": "Uncool MC",
+          "url": "https://open.spotify.com/artist/6t3c6bpXVLzQGiKf00urM1"
         },
         {
-          "name": "Misokuhle",
-          "url": "https://open.spotify.com/artist/7ch05S0MB1zfGB50F7PRCL"
+          "name": "DJ Maphorisa",
+          "url": "https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi"
+        },
+        {
+          "name": "N T S A K O XVI",
+          "url": "https://open.spotify.com/artist/4nZhRvCMJPp7Y9t64bHAPb"
+        },
+        {
+          "name": "Focalistic",
+          "url": "https://open.spotify.com/artist/2GJMSZ7M3D0KyyKRhYgWju"
+        },
+        {
+          "name": "Shaun 101",
+          "url": "https://open.spotify.com/artist/1wPZgHAIMRbPLCj2mgBRUY"
         }
       ],
-      "duration_ms": 415440,
-      "name": "Amanxeba",
-      "url": "https://open.spotify.com/track/1Cy9Zxtx0h8BrqfNrYr3nY"
+      "duration_ms": 359000,
+      "name": "Setla",
+      "url": "https://open.spotify.com/track/56q4H7jJ1vYxfvmH2GkQRJ"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
-        "name": "Ro Dhwa Bose (Available)",
-        "url": "https://open.spotify.com/album/3URD2iEz7FJ9YK0RAT7Mbr"
+        "name": "Izinja Zam: Vol. I",
+        "url": "https://open.spotify.com/album/0HQLuYklJlPPnAH4Fk3IsH"
       },
       "artists": [
         {
-          "name": "Poobington",
-          "url": "https://open.spotify.com/artist/1ue9oEVioYpBEUlvPHnas4"
+          "name": "Zee Nxumalo",
+          "url": "https://open.spotify.com/artist/5m5lgddffBHA2pv0m5E2Ro"
         },
         {
-          "name": "ManGee Beats",
-          "url": "https://open.spotify.com/artist/3ChEHNB8Gk208kI32ylZM1"
+          "name": "Funky Qla",
+          "url": "https://open.spotify.com/artist/1raznef8uIDK0SAlPabb86"
         },
         {
-          "name": "Shandesh",
-          "url": "https://open.spotify.com/artist/5ZJCmUoFCgVzfXtralZ9Wy"
+          "name": "Dlala Thukzin",
+          "url": "https://open.spotify.com/artist/5kmceQl1Y7lveTVbcy5ycD"
         }
       ],
-      "duration_ms": 260787,
-      "name": "Ro Dhwa Bose (Available)",
-      "url": "https://open.spotify.com/track/3ixhG59h4PU5tZcXzzbB9b"
+      "duration_ms": 341694,
+      "name": "Ngithathiwe",
+      "url": "https://open.spotify.com/track/7nFewePsCT0FJpIfKkVZsP"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "Number 10",
-        "url": "https://open.spotify.com/album/4gOEofThrZpLlmv1ma2lM8"
-      },
-      "artists": [
-        {
-          "name": "LIMIT NALA",
-          "url": "https://open.spotify.com/artist/0ysbLY7TUvj3AKV2W7ZCFY"
-        }
-      ],
-      "duration_ms": 299413,
-      "name": "Ama Baffalo Nama Elephant",
-      "url": "https://open.spotify.com/track/4UpZ20g0vLuU9cFMEae9hn"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "Who I Am",
-        "url": "https://open.spotify.com/album/0aCFxXlFzAm9dLtx5IFuYE"
-      },
-      "artists": [
-        {
-          "name": "Sam Deep",
-          "url": "https://open.spotify.com/artist/46R9PUVbIOMjSUtMsQZbQq"
-        },
-        {
-          "name": "Nia Pearl",
-          "url": "https://open.spotify.com/artist/7kIugQ8wJXbh4k72hgMuyK"
-        },
-        {
-          "name": "Boohle",
-          "url": "https://open.spotify.com/artist/6fHE8xZBCxzwer9DIbOmv4"
-        },
-        {
-          "name": "Mano",
-          "url": "https://open.spotify.com/artist/3NzhVoa20crNtp1p4zE8um"
-        }
-      ],
-      "duration_ms": 379057,
-      "name": "Shela",
-      "url": "https://open.spotify.com/track/3UpOAGqJltveyi8DQYr0WI"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "NGOMOYA",
         "url": "https://open.spotify.com/album/05HX31ytzjPOO53EqrIu0c"
@@ -825,79 +841,35 @@
       "url": "https://open.spotify.com/track/62auSQwzIlyVuqUsxd4w63"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
-        "name": "Setla",
-        "url": "https://open.spotify.com/album/2nvNEt8wz95Aet8to3GBcX"
+        "name": "Who I Am",
+        "url": "https://open.spotify.com/album/0aCFxXlFzAm9dLtx5IFuYE"
       },
       "artists": [
         {
-          "name": "Uncool MC",
-          "url": "https://open.spotify.com/artist/6t3c6bpXVLzQGiKf00urM1"
+          "name": "Sam Deep",
+          "url": "https://open.spotify.com/artist/46R9PUVbIOMjSUtMsQZbQq"
         },
         {
-          "name": "DJ Maphorisa",
-          "url": "https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi"
+          "name": "Nia Pearl",
+          "url": "https://open.spotify.com/artist/7kIugQ8wJXbh4k72hgMuyK"
         },
         {
-          "name": "N T S A K O XVI",
-          "url": "https://open.spotify.com/artist/4nZhRvCMJPp7Y9t64bHAPb"
+          "name": "Boohle",
+          "url": "https://open.spotify.com/artist/6fHE8xZBCxzwer9DIbOmv4"
         },
         {
-          "name": "Focalistic",
-          "url": "https://open.spotify.com/artist/2GJMSZ7M3D0KyyKRhYgWju"
-        },
-        {
-          "name": "Shaun 101",
-          "url": "https://open.spotify.com/artist/1wPZgHAIMRbPLCj2mgBRUY"
+          "name": "Mano",
+          "url": "https://open.spotify.com/artist/3NzhVoa20crNtp1p4zE8um"
         }
       ],
-      "duration_ms": 359000,
-      "name": "Setla",
-      "url": "https://open.spotify.com/track/56q4H7jJ1vYxfvmH2GkQRJ"
+      "duration_ms": 379057,
+      "name": "Shela",
+      "url": "https://open.spotify.com/track/3UpOAGqJltveyi8DQYr0WI"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "Izinja Zam: Vol. I",
-        "url": "https://open.spotify.com/album/0HQLuYklJlPPnAH4Fk3IsH"
-      },
-      "artists": [
-        {
-          "name": "Zee Nxumalo",
-          "url": "https://open.spotify.com/artist/5m5lgddffBHA2pv0m5E2Ro"
-        },
-        {
-          "name": "Funky Qla",
-          "url": "https://open.spotify.com/artist/1raznef8uIDK0SAlPabb86"
-        },
-        {
-          "name": "Dlala Thukzin",
-          "url": "https://open.spotify.com/artist/5kmceQl1Y7lveTVbcy5ycD"
-        }
-      ],
-      "duration_ms": 341694,
-      "name": "Ngithathiwe",
-      "url": "https://open.spotify.com/track/7nFewePsCT0FJpIfKkVZsP"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "One reason",
-        "url": "https://open.spotify.com/album/6MQfabqvcQr8eMBU2fjpWY"
-      },
-      "artists": [
-        {
-          "name": "Smakahle",
-          "url": "https://open.spotify.com/artist/2NYeHiXrmHxWIyG5dO0xvu"
-        }
-      ],
-      "duration_ms": 268146,
-      "name": "Ngisebenzel' ikhaya",
-      "url": "https://open.spotify.com/track/5Uxp65KHIX36jpkuVJmDfA"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Yimi umaqondana",
         "url": "https://open.spotify.com/album/7j5RodVWmaPj5Nu7KE1D2P"
@@ -913,7 +885,63 @@
       "url": "https://open.spotify.com/track/7N1xuoaI37vpWuGXXUEqDI"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "One reason",
+        "url": "https://open.spotify.com/album/6MQfabqvcQr8eMBU2fjpWY"
+      },
+      "artists": [
+        {
+          "name": "Smakahle",
+          "url": "https://open.spotify.com/artist/2NYeHiXrmHxWIyG5dO0xvu"
+        }
+      ],
+      "duration_ms": 268146,
+      "name": "Ngisebenzel' ikhaya",
+      "url": "https://open.spotify.com/track/5Uxp65KHIX36jpkuVJmDfA"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "Who I Am",
+        "url": "https://open.spotify.com/album/0aCFxXlFzAm9dLtx5IFuYE"
+      },
+      "artists": [
+        {
+          "name": "Sam Deep",
+          "url": "https://open.spotify.com/artist/46R9PUVbIOMjSUtMsQZbQq"
+        },
+        {
+          "name": "Thatohatsi",
+          "url": "https://open.spotify.com/artist/1g6DVpTS6w8meqwY8QGy1L"
+        }
+      ],
+      "duration_ms": 382442,
+      "name": "Thandaza",
+      "url": "https://open.spotify.com/track/5z6nmZGMQoQGlrB8RhJ5s5"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "Chocolate Gaga",
+        "url": "https://open.spotify.com/album/7JOVTihYKcR2iUiFvuAZhf"
+      },
+      "artists": [
+        {
+          "name": "Kaycherlow NLL",
+          "url": "https://open.spotify.com/artist/6OnsnxQ7sqm2kbreJrhQjS"
+        },
+        {
+          "name": "Cliff Kayden",
+          "url": "https://open.spotify.com/artist/4MunDlTichtF1P0MiseovJ"
+        }
+      ],
+      "duration_ms": 283582,
+      "name": "Chocolate Gaga",
+      "url": "https://open.spotify.com/track/0sz5lMk2ifLqcbqHTFVLeC"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "uBhanyazile",
         "url": "https://open.spotify.com/album/6lRouipryqjU61JGR9YKWH"
@@ -933,75 +961,7 @@
       "url": "https://open.spotify.com/track/2vAXhH6mBuKPD3hb0xHQne"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "Ezohlala Nawe",
-        "url": "https://open.spotify.com/album/19HJdQq2cDuNgN6VjT96P2"
-      },
-      "artists": [
-        {
-          "name": "MENZI MUSIC",
-          "url": "https://open.spotify.com/artist/5afMmKIQumBXjSdEpTzS0Q"
-        }
-      ],
-      "duration_ms": 277629,
-      "name": "Vuma",
-      "url": "https://open.spotify.com/track/7csqXkDbGhTXVNqGFmbwUa"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "Phumelela",
-        "url": "https://open.spotify.com/album/3lxNDi25VzuR7xRRe6pZbm"
-      },
-      "artists": [
-        {
-          "name": "Skillz",
-          "url": "https://open.spotify.com/artist/6zUtuBYmxb5cxAiEIQGLJf"
-        },
-        {
-          "name": "Simmy",
-          "url": "https://open.spotify.com/artist/3MjlXVCfmLdY9QQ2GCd7iA"
-        },
-        {
-          "name": "Zeh McGeba",
-          "url": "https://open.spotify.com/artist/1dllQgzSDUNbXbtk5INbhj"
-        }
-      ],
-      "duration_ms": 463611,
-      "name": "Phumelela",
-      "url": "https://open.spotify.com/track/3JP8KIKHcuCsngfWtq1ok0"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "Garage FM",
-        "url": "https://open.spotify.com/album/3CIaeK8zQdRU25BdMtdjq2"
-      },
-      "artists": [
-        {
-          "name": "Njelic",
-          "url": "https://open.spotify.com/artist/7MKSufJrPmpqpg2mVWJET1"
-        },
-        {
-          "name": "MalumNator",
-          "url": "https://open.spotify.com/artist/25IVkspnS4ZKKxGVyOgVnK"
-        },
-        {
-          "name": "De Mthuda",
-          "url": "https://open.spotify.com/artist/1w2P5nNsO5W7FYq2Oui0cM"
-        },
-        {
-          "name": "Ntokzin",
-          "url": "https://open.spotify.com/artist/01n03WadoqgmHHDQ24v3kV"
-        }
-      ],
-      "duration_ms": 352706,
-      "name": "Tsotsi",
-      "url": "https://open.spotify.com/track/5p2wRZJBkyCcp2ISCB2XND"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "SASEZOLA",
         "url": "https://open.spotify.com/album/1UbsUDmRnBB2ik0uHnkuWq"
@@ -1029,27 +989,59 @@
       "url": "https://open.spotify.com/track/1NNIWalTKTHhn3hLkgJXQ1"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
-        "name": "Who I Am",
-        "url": "https://open.spotify.com/album/0aCFxXlFzAm9dLtx5IFuYE"
+        "name": "Number 10",
+        "url": "https://open.spotify.com/album/4gOEofThrZpLlmv1ma2lM8"
       },
       "artists": [
         {
-          "name": "Sam Deep",
-          "url": "https://open.spotify.com/artist/46R9PUVbIOMjSUtMsQZbQq"
-        },
-        {
-          "name": "Thatohatsi",
-          "url": "https://open.spotify.com/artist/1g6DVpTS6w8meqwY8QGy1L"
+          "name": "LIMIT NALA",
+          "url": "https://open.spotify.com/artist/0ysbLY7TUvj3AKV2W7ZCFY"
         }
       ],
-      "duration_ms": 382442,
-      "name": "Thandaza",
-      "url": "https://open.spotify.com/track/5z6nmZGMQoQGlrB8RhJ5s5"
+      "duration_ms": 299413,
+      "name": "Ama Baffalo Nama Elephant",
+      "url": "https://open.spotify.com/track/4UpZ20g0vLuU9cFMEae9hn"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "Ezohlala Nawe",
+        "url": "https://open.spotify.com/album/19HJdQq2cDuNgN6VjT96P2"
+      },
+      "artists": [
+        {
+          "name": "MENZI MUSIC",
+          "url": "https://open.spotify.com/artist/5afMmKIQumBXjSdEpTzS0Q"
+        }
+      ],
+      "duration_ms": 277629,
+      "name": "Vuma",
+      "url": "https://open.spotify.com/track/7csqXkDbGhTXVNqGFmbwUa"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "Imfene Yakho",
+        "url": "https://open.spotify.com/album/37qp7a0y1pZZjXhCQCEq56"
+      },
+      "artists": [
+        {
+          "name": "Isitha sama ex",
+          "url": "https://open.spotify.com/artist/2GOfe0DJ3DguIIisSvb7R0"
+        },
+        {
+          "name": "KaMaphanga",
+          "url": "https://open.spotify.com/artist/3TAuv0wVtWx12GLfYwKR3N"
+        }
+      ],
+      "duration_ms": 296100,
+      "name": "Imfene Yakho",
+      "url": "https://open.spotify.com/track/6OZCjoMHM7V0xL0IJ87Fhl"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
       "album": {
         "name": "Owabulala uBaba (feat. Shenge Wasehlalankosi)",
         "url": "https://open.spotify.com/album/0EeBrTvKndFAlTJs9F0vzk"
@@ -1069,88 +1061,112 @@
       "url": "https://open.spotify.com/track/147kezfuJH8bfd5Yglt47q"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
-        "name": "All I Want Is You",
-        "url": "https://open.spotify.com/album/493HYe7N5pleudEZRyhE7R"
+        "name": "The Soul Healer",
+        "url": "https://open.spotify.com/album/20BBxmXwkJBdkzn1lKZUol"
       },
       "artists": [
         {
-          "name": "Miguel",
-          "url": "https://open.spotify.com/artist/360IAlyVv4PCEVjgyMZrxK"
-        }
-      ],
-      "duration_ms": 195373,
-      "name": "Sure Thing",
-      "url": "https://open.spotify.com/track/0JXXNGljqupsJaZsgSbMZV"
-    },
-    {
-      "added_at": "2026-12-22 16:09:50",
-      "album": {
-        "name": "Chocolate Gaga",
-        "url": "https://open.spotify.com/album/7JOVTihYKcR2iUiFvuAZhf"
-      },
-      "artists": [
-        {
-          "name": "Kaycherlow NLL",
-          "url": "https://open.spotify.com/artist/6OnsnxQ7sqm2kbreJrhQjS"
+          "name": "Beekay Monalayzzar",
+          "url": "https://open.spotify.com/artist/4JWpONb9Zo8S3YBFCGKmgR"
         },
         {
-          "name": "Cliff Kayden",
-          "url": "https://open.spotify.com/artist/4MunDlTichtF1P0MiseovJ"
+          "name": "REEL ZAYO",
+          "url": "https://open.spotify.com/artist/5yItI3yNlZ6PBW8xqpPTh7"
+        },
+        {
+          "name": "Jayy D Musiq",
+          "url": "https://open.spotify.com/artist/4YRUyDhoDne3QunlIlhnt4"
+        },
+        {
+          "name": "Mntomnandi",
+          "url": "https://open.spotify.com/artist/4rRzXEnh16PdZMcccDW46x"
         }
       ],
-      "duration_ms": 283582,
-      "name": "Chocolate Gaga",
-      "url": "https://open.spotify.com/track/0sz5lMk2ifLqcbqHTFVLeC"
+      "duration_ms": 332447,
+      "name": "Khanyisa",
+      "url": "https://open.spotify.com/track/3GsPtcvp0lpkBwoiFVnoN5"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
-        "name": "SZEID",
-        "url": "https://open.spotify.com/album/56XKbiXriGXIin6Uq5S5tq"
+        "name": "Everybody Wanna Be In Love",
+        "url": "https://open.spotify.com/album/2SLy7tznXk2DrcYyW5imnY"
       },
       "artists": [
         {
-          "name": "Royal MusiQ",
-          "url": "https://open.spotify.com/artist/0UDlBvCj6BwV8uYLf8zzKS"
+          "name": "Calvin Fallo",
+          "url": "https://open.spotify.com/artist/2zMD4U9OQAR3xuq6cjer8p"
         }
       ],
-      "duration_ms": 276139,
-      "name": "H\u2019s On The Table",
-      "url": "https://open.spotify.com/track/5oAunHKYK1vPSAjpQDlyNC"
+      "duration_ms": 411428,
+      "name": "Everybody Wanna Be In Love",
+      "url": "https://open.spotify.com/track/6c4MbGlY1XHjnHuF2HeZUX"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
-        "name": "Uyinkinga owami",
-        "url": "https://open.spotify.com/album/4ZZAPR2ESJvkoO86dJSEZ8"
+        "name": "TRUE COLOURS",
+        "url": "https://open.spotify.com/album/7MVUr7a9jWPdH5EJJLGnJh"
       },
       "artists": [
         {
-          "name": "Smakahle",
-          "url": "https://open.spotify.com/artist/2NYeHiXrmHxWIyG5dO0xvu"
+          "name": "Inkos'yamagcokama",
+          "url": "https://open.spotify.com/artist/6wq5brCC7NSFUDJ8rL0fcF"
         }
       ],
-      "duration_ms": 265848,
-      "name": "Uyinkinga owami",
-      "url": "https://open.spotify.com/track/31dApWSU8DIH8lFw3lHbM8"
+      "duration_ms": 221474,
+      "name": "AMABULAWO",
+      "url": "https://open.spotify.com/track/47F1eJNUYIvzU3MwdWI7VS"
     },
     {
-      "added_at": "2026-12-22 16:09:50",
+      "added_at": "2026-12-23 16:34:59",
       "album": {
-        "name": "Turning Point",
-        "url": "https://open.spotify.com/album/0aihmuRLi1gBkxk4mbNfcv"
+        "name": "Phumelela",
+        "url": "https://open.spotify.com/album/3lxNDi25VzuR7xRRe6pZbm"
       },
       "artists": [
         {
-          "name": "Mario",
-          "url": "https://open.spotify.com/artist/20s0P9QLxGqKuCsGwFsp7w"
+          "name": "Skillz",
+          "url": "https://open.spotify.com/artist/6zUtuBYmxb5cxAiEIQGLJf"
+        },
+        {
+          "name": "Simmy",
+          "url": "https://open.spotify.com/artist/3MjlXVCfmLdY9QQ2GCd7iA"
+        },
+        {
+          "name": "Zeh McGeba",
+          "url": "https://open.spotify.com/artist/1dllQgzSDUNbXbtk5INbhj"
         }
       ],
-      "duration_ms": 249120,
-      "name": "Let Me Love You",
-      "url": "https://open.spotify.com/track/7GaFYUqP2WdR4KTPk7cXoP"
+      "duration_ms": 463611,
+      "name": "Phumelela",
+      "url": "https://open.spotify.com/track/3JP8KIKHcuCsngfWtq1ok0"
+    },
+    {
+      "added_at": "2026-12-23 16:34:59",
+      "album": {
+        "name": "Big 30 Finale / Seanamarena",
+        "url": "https://open.spotify.com/album/57vF4OPryjx9dJHUWZhVTd"
+      },
+      "artists": [
+        {
+          "name": "Makhadzi Entertainment",
+          "url": "https://open.spotify.com/artist/24Hon9044L6JUKWcqQSjma"
+        },
+        {
+          "name": "Memie",
+          "url": "https://open.spotify.com/artist/0xobBIVoTC1mgQA54u17uX"
+        },
+        {
+          "name": "Prince Benza",
+          "url": "https://open.spotify.com/artist/5jCHpUIjSnOXUzVaxwBA2k"
+        }
+      ],
+      "duration_ms": 286944,
+      "name": "Seanamarena (feat. Prince Benza)",
+      "url": "https://open.spotify.com/track/3Cwd4tkBaTbpqzuFGL8A3B"
     }
   ],
   "unique_name": "Top 50 - South Africa",

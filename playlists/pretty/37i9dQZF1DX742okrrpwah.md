@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 
 > Rsko x Mauvais Djo, David Guetta x Seth Hills, Loïc Nottet  et Lous and The Yakuza au top des nouveautés de la semaine !
 
-[Spotify](https://open.spotify.com/user/spotify) - 419,903 likes - 63 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 419,873 likes - 63 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

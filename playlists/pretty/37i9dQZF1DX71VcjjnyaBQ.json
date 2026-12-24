@@ -1,6 +1,6 @@
 {
   "description": "Soft jazz for slow mornings, first coffee, and the quiet before the day starts.",
-  "num_followers": 449586,
+  "num_followers": 449599,
   "original_name": "Good Morning Jazz",
   "owner": {
     "name": "Spotify",
@@ -587,6 +587,30 @@
     {
       "added_at": "2026-12-11 13:06:28",
       "album": {
+        "name": "Going Home",
+        "url": "https://open.spotify.com/album/7auXfJEUlOjhquq5JAFaq8"
+      },
+      "artists": [
+        {
+          "name": "Arne Torvik Trio",
+          "url": "https://open.spotify.com/artist/7wIjlaL576ezBXdBuC3rGZ"
+        },
+        {
+          "name": "Bj\u00f8rnar Kaldefoss Tveite",
+          "url": "https://open.spotify.com/artist/6UlcsS6DYRuJmx1keoSc66"
+        },
+        {
+          "name": "\u00d8ystein Aarnes Vik",
+          "url": "https://open.spotify.com/artist/4j7webqY2iLUDsHzMjgd9u"
+        }
+      ],
+      "duration_ms": 283266,
+      "name": "Going Home",
+      "url": "https://open.spotify.com/track/10csxHiNeiIya5IRKop4Pa"
+    },
+    {
+      "added_at": "2026-12-11 13:06:28",
+      "album": {
         "name": "Boo's Blues",
         "url": "https://open.spotify.com/album/7cLgwx3J525qJrIbYOohuU"
       },
@@ -615,30 +639,6 @@
       "duration_ms": 226973,
       "name": "BUT BEAUTIFUL",
       "url": "https://open.spotify.com/track/3kFmqdyWdJqj5ZIxFZPJqo"
-    },
-    {
-      "added_at": "2026-12-11 13:06:28",
-      "album": {
-        "name": "Going Home",
-        "url": "https://open.spotify.com/album/7auXfJEUlOjhquq5JAFaq8"
-      },
-      "artists": [
-        {
-          "name": "Arne Torvik Trio",
-          "url": "https://open.spotify.com/artist/7wIjlaL576ezBXdBuC3rGZ"
-        },
-        {
-          "name": "Bj\u00f8rnar Kaldefoss Tveite",
-          "url": "https://open.spotify.com/artist/6UlcsS6DYRuJmx1keoSc66"
-        },
-        {
-          "name": "\u00d8ystein Aarnes Vik",
-          "url": "https://open.spotify.com/artist/4j7webqY2iLUDsHzMjgd9u"
-        }
-      ],
-      "duration_ms": 283266,
-      "name": "Going Home",
-      "url": "https://open.spotify.com/track/10csxHiNeiIya5IRKop4Pa"
     },
     {
       "added_at": "2026-12-11 13:06:28",
@@ -1103,26 +1103,6 @@
     {
       "added_at": "2026-12-11 13:06:28",
       "album": {
-        "name": "Bud Shank and Bill Perkins",
-        "url": "https://open.spotify.com/album/1YexsZvfHo2a91d5wcMDiZ"
-      },
-      "artists": [
-        {
-          "name": "Bud Shank",
-          "url": "https://open.spotify.com/artist/2UuKUaomk3bZ0nHM3Y3FdW"
-        },
-        {
-          "name": "Bill Perkins",
-          "url": "https://open.spotify.com/artist/3hszaXRiD1mC582INBUhOL"
-        }
-      ],
-      "duration_ms": 200600,
-      "name": "A Sinner Kissed an Angel",
-      "url": "https://open.spotify.com/track/7snDsIyC2wKPrXv7oyI4t5"
-    },
-    {
-      "added_at": "2026-12-11 13:06:28",
-      "album": {
         "name": "Bloodline",
         "url": "https://open.spotify.com/album/4ErrMUDXuRoVxuxxJW58XG"
       },
@@ -1143,6 +1123,26 @@
       "duration_ms": 359982,
       "name": "Theo",
       "url": "https://open.spotify.com/track/7nkBgHk9BmewU7ZowAfGdD"
+    },
+    {
+      "added_at": "2026-12-11 13:06:28",
+      "album": {
+        "name": "Bud Shank and Bill Perkins",
+        "url": "https://open.spotify.com/album/1YexsZvfHo2a91d5wcMDiZ"
+      },
+      "artists": [
+        {
+          "name": "Bud Shank",
+          "url": "https://open.spotify.com/artist/2UuKUaomk3bZ0nHM3Y3FdW"
+        },
+        {
+          "name": "Bill Perkins",
+          "url": "https://open.spotify.com/artist/3hszaXRiD1mC582INBUhOL"
+        }
+      ],
+      "duration_ms": 200600,
+      "name": "A Sinner Kissed an Angel",
+      "url": "https://open.spotify.com/track/7snDsIyC2wKPrXv7oyI4t5"
     },
     {
       "added_at": "2026-12-11 13:06:28",

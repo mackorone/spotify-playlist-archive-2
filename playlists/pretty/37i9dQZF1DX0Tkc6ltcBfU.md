@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0Tkc6ltcBfU.md) - [plain]
 
 > The hottest out the South\. Cover: Jeezy
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,261,402 likes - 106 songs - 4 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,261,314 likes - 106 songs - 4 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

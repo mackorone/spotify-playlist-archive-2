@@ -4,7 +4,7 @@
 
 > Naye Indie gaano ka khazana, featuring UKato, Kimeraa, Samad Khan, Rishabh Sharma and other exciting artists.
 
-1,724 songs - 3 day 22 hr 59 min
+1,725 songs - 3 day 23 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -228,7 +228,7 @@
 | [Beqabu](https://open.spotify.com/track/1gsg1dpxEylMO7Iiz7DAV6) | [Bharg](https://open.spotify.com/artist/5mUENA9ewpJd5z9KuwOKrd) | [NIKAMMA](https://open.spotify.com/album/0sco8sEz0VIAuAoJiHIAIp) | 2:57 | 2023-11-24 | 2024-01-13 |
 | [beqarari](https://open.spotify.com/track/1NpcIJFgAQhRvjjZD0OaQF) | [Ashish Zachariah](https://open.spotify.com/artist/51xtFCX1WhS6mMni1EVMGT), [Aditi Raj](https://open.spotify.com/artist/2D793ikB8gkaPFFbFkMgS7) | [beqarari](https://open.spotify.com/album/77OLHBAAwpdF2zj2XWcme1) | 4:01 | 2024-07-19 | 2024-08-31 |
 | [Berang](https://open.spotify.com/track/1YnNzDtqdYOmiW7PMSpqxg) | [Raveena Paul](https://open.spotify.com/artist/3JShaTOiYkvAT6XoaU38se), [Reena Gilbert](https://open.spotify.com/artist/0MTZdlgu4KBHtWotp2ShV0) | [Berang](https://open.spotify.com/album/45ZIuB3SzUQqMxyIbnWbyX) | 3:16 | 2023-10-06 | 2023-11-25 |
-| [Besharam](https://open.spotify.com/track/18LS0GXKwUQLaJ0Xf8DVh2) | [More Pankh](https://open.spotify.com/artist/4VZo2ncHGNHWhhqL8SA7fx) | [Besharam](https://open.spotify.com/album/0mJVOVvkoymd71bQBMbImC) | 4:23 | 2026-12-18 |  |
+| [Besharam](https://open.spotify.com/track/18LS0GXKwUQLaJ0Xf8DVh2) | [More Pankh](https://open.spotify.com/artist/4VZo2ncHGNHWhhqL8SA7fx) | [Besharam](https://open.spotify.com/album/0mJVOVvkoymd71bQBMbImC) | 4:23 | 2026-12-18 | 2026-12-24 |
 | [Beshumar](https://open.spotify.com/track/6BdfabYQIflgSlZmFY7O19) | [The Western Ghats](https://open.spotify.com/artist/3vX5K7r9Icdjsrlax4FzWv) | [Beshumar](https://open.spotify.com/album/3NNAhq0EbFISI9wOJXNVAZ) | 2:55 | 2024-10-25 | 2025-01-18 |
 | [Betabiyaan](https://open.spotify.com/track/7pv3jYk70LbTsKOhYzqOWo) | [Sayuj Jain](https://open.spotify.com/artist/2Bcqwyd8GPNHyeqo3EbtDO) | [Betabiyaan](https://open.spotify.com/album/1p7qu0SWTkMBCxkqz9QvJ4) | 3:22 | 2024-03-29 | 2024-05-18 |
 | [Better Than This](https://open.spotify.com/track/3AKXYHa9w1gyX1fEAwDssN) | [Mary Ann Alexander](https://open.spotify.com/artist/5Nd0pl530GmwyCK1lRGQqd) | [Better Than This](https://open.spotify.com/album/1qRLVRUB4QJkNzxNIah5Pc) | 2:06 | 2026-02-27 | 2026-05-02 |
@@ -1481,6 +1481,7 @@
 | [Tasveer](https://open.spotify.com/track/1ghNR3ElQVDYdagjYRhdgS) | [Trishita Recs](https://open.spotify.com/artist/4lB0A51UgKHZ00Uhuta9K4) | [Tasveer](https://open.spotify.com/album/2jr3qbOt1ZTwrsCs6Mr9zJ) | 2:53 | 2024-12-20 | 2025-02-11 |
 | [Tasveerein](https://open.spotify.com/track/5dMPzJoAZGwR4nEAMJBMjI) | [Antariksh](https://open.spotify.com/artist/4RzIOJu74yNYeSHL3ri60l) | [Tasveerein](https://open.spotify.com/album/3fmjBEQ5Ey37ZsdtwIMGLN) | 4:39 | 2024-08-09 | 2024-09-21 |
 | [Tay](https://open.spotify.com/track/6BVbf0z1UuJBYsJCdtEiqz) | [Sameer Rahat](https://open.spotify.com/artist/0GjCAhxXdNW2Cje8YIHxp0) | [Tay](https://open.spotify.com/album/2gdPF9DsWwxo9ndPYRK70X) | 4:10 | 2024-06-28 | 2024-08-10 |
+| [Tedhe Raaste](https://open.spotify.com/track/13uSW33XvOZoVhKOL5MSX7) | [Pranjal Sahu](https://open.spotify.com/artist/0jNETbZi2W1629lNUlvChz), [Dikshyant](https://open.spotify.com/artist/2yqpqCw2H3bRLQnPZtpuOy), [Marz](https://open.spotify.com/artist/5V7bS224vebOH5hCq5nlMB), [CAE](https://open.spotify.com/artist/6BSdDiZhSCiGBMoemXvcY6) | [Tedhe Raaste](https://open.spotify.com/album/23lIF0dBtO8vgCNiUl3cjX) | 3:15 | 2026-12-18 |  |
 | [Tera Ho Gaya](https://open.spotify.com/track/59FM7MmPIP1MsQE5cMlAAn) | [Vismay Patel](https://open.spotify.com/artist/43jHbOAD9UtOEO1la8CVHs) | [Tera Ho Gaya](https://open.spotify.com/album/2E6IlsJetcFPCCtqxLLCJs) | 2:58 | 2023-10-27 | 2024-01-13 |
 | [Tera Khayal](https://open.spotify.com/track/17mvp8g7We0IZVaANkMtJP) | [Anweshaa](https://open.spotify.com/artist/785G4rs8cdeU7kKM2XgoI3) | [Tera Khayal](https://open.spotify.com/album/4gSG51ZqunBiSLLMiuC3AM) | 4:28 | 2023-09-22 | 2023-10-21 |
 | [Tera Mera](https://open.spotify.com/track/0eVznzYEvesP8BoebU9KBG) | [Somo](https://open.spotify.com/artist/5pWZnW7sp77EYl6xAAtfHY) | [Tera Mera](https://open.spotify.com/album/2vt2vlvgyC8ngyh8OsXx5I) | 2:16 | 2024-09-06 | 2024-09-28 |

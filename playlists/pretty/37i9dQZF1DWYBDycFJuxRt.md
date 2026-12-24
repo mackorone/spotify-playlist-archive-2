@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 
 ### [New Music Wednesday](https://open.spotify.com/playlist/37i9dQZF1DWYBDycFJuxRt)
 
-> 今週も話題の新曲を最速で。 Cover: Chevon \*👉 <a href="https://spice.eplus.jp/articles/351254">連動記事</a>をSPICEでチェック!
+> 今週も話題の新曲を最速で。 Cover: Chevon \*👉 <a href="https://spice.eplus.jp/articles/351442">連動記事</a>をSPICEでチェック!
 
-[Spotify](https://open.spotify.com/user/spotify) - 256,874 likes - 65 songs - 4 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 256,875 likes - 65 songs - 4 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 | 5 | [Muddy](https://open.spotify.com/track/57gSqZvJvFIhhjJU9mSt8n) | [礼賛](https://open.spotify.com/artist/6s47v81SP75AAu01joweqx) | [Muddy](https://open.spotify.com/album/7DX0DvuVsGo3L7Js4TkPlg) | 3:46 |
 | 6 | [神様々](https://open.spotify.com/track/4PChu7Wm55P84y48dLP79i) | [CLAN QUEEN](https://open.spotify.com/artist/7MDWmWGdcgGcxawAnA1FUY) | [神様々](https://open.spotify.com/album/6ypeWgiENfoREByD83G9aQ) | 3:21 |
 | 7 | [誰我為](https://open.spotify.com/track/17H7M64CBIFVld2KcZhl4c) | [LiSA](https://open.spotify.com/artist/0blbVefuxOGltDBa00dspv) | [誰我為](https://open.spotify.com/album/013qNXmYmGysosxpwbBToA) | 4:05 |
-| 8 | [Track 2](https://open.spotify.com/track/3GjWTBz0tT46bljdzIU1Hb) | [MAN WITH A MISSION](https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ) | [THE CIRCUS](https://open.spotify.com/album/0J6HrgbBhe1GGqrkXXLPL6) | 0:00 |
+| 8 | [Turn The Tables](https://open.spotify.com/track/3GjWTBz0tT46bljdzIU1Hb) | [MAN WITH A MISSION](https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ) | [THE CIRCUS](https://open.spotify.com/album/0J6HrgbBhe1GGqrkXXLPL6) | 4:39 |
 | 9 | [A.T.W](https://open.spotify.com/track/6UyQEtrdEsCdd8ADAahRrA) | [Number\_i](https://open.spotify.com/artist/4XFkDALFTsSHVnRtJSsaMN) | [REBON / BUGS LIFE / DIGITAL GIRL \(Deluxe\)](https://open.spotify.com/album/1CxHp0x8ELlxsHK4tTj4tD) | 2:20 |
 | 10 | [All I Need](https://open.spotify.com/track/4ct2etFyywolz7YDIPddGi) | [Litty](https://open.spotify.com/artist/7bpKgZBJlORKsMKNMoGwc0) | [All I Need](https://open.spotify.com/album/5l0Jqs3dfS87zTLSU6WBjF) | 2:10 |
 | 11 | [GOTTA BE ME](https://open.spotify.com/track/34Bau0KPqLAG1g9OHtd64w) | [Esosa Vee](https://open.spotify.com/artist/5kPHeikKvfVPeoJ9n1BgfN) | [GOTTA BE ME](https://open.spotify.com/album/2IGNvccCBx3E3DlUvN2z4l) | 3:13 |
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 | 64 | [恋は突然](https://open.spotify.com/track/3zaLJ2GMqUt0qnS66hrExz) | [ハシリコミーズ](https://open.spotify.com/artist/4NVdO6VBd0AiwHr1byOcmP) | [恋は突然](https://open.spotify.com/album/1kziblQjQZCsyKjgw7BwVU) | 3:14 |
 | 65 | [f \(r\) iction](https://open.spotify.com/track/6u4ZZzAr6ZYwyJstReL6uO) | [ナナジュウハチ](https://open.spotify.com/artist/1ob5ucPtn4jVgjmYOaWRGe) | [f \(r\) iction](https://open.spotify.com/album/0cM120LQquy3EFmtbYAM3J) | 3:04 |
 
-Snapshot ID: `AAAAAGOSsxZOSMEgOsjFZACyNmGPECuS`
+Snapshot ID: `AAAAAPGNunuxgziX+cibLfU/z4LF+lB+`

@@ -2,7 +2,7 @@
 
 ### [La Posada](https://open.spotify.com/playlist/37i9dQZF1DWSODGCFPHOmt)
 
-> Música navideña para las fiestas decembrinas\. Cover: Ilusion Eterno
+> Música navideña para las fiestas decembrinas\. Cover: Chino Pacas
 
 158 songs - 8 hr 25 min
 

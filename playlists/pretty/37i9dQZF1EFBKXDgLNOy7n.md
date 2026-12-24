@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBKXDgLNOy7n.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/1uu0bFedEiZmJYPoqdB6uH">Shane MacGowan</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 78 likes - 104 songs - 5 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 81 likes - 104 songs - 5 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,8 +36,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBKXDgLNOy7n.md) - [plain]
 | 26 | [The Parting Glass](https://open.spotify.com/track/7yMHWJX9uLYJbR5im1BTcr) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Rum Sodomy & The Lash \(Expanded Edition\)](https://open.spotify.com/album/2wRH4pcI8TIQFCK1MeByWO) | 2:17 |
 | 27 | [Sayonara](https://open.spotify.com/track/6DeOcQkwweyF1zEEanJCYs) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Hell's Ditch \(Expanded Edition\)](https://open.spotify.com/album/6vWXyEHqnvo4C5xniFTmR8) | 3:07 |
 | 28 | [Waxie's Dargle](https://open.spotify.com/track/1WLdObWbGaZiEqQXxs8VOY) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Red Roses for Me \(Expanded Edition\)](https://open.spotify.com/album/34iDTYlDC64HeosvJQ3VhK) | 1:54 |
-| 29 | [Wild Cats of Kilkenny](https://open.spotify.com/track/3nP0dFUXqDefiHvg37TtgI) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Rum Sodomy & The Lash \(Expanded Edition\)](https://open.spotify.com/album/2wRH4pcI8TIQFCK1MeByWO) | 2:48 |
-| 30 | [Christmas Lullaby](https://open.spotify.com/track/6JPkzuFuar662x4L6HD0FQ) | [Weeping Willows](https://open.spotify.com/artist/6f3he2xOHHHSZ0JVhTRIVj) | [Songs of Winter](https://open.spotify.com/album/60eyUmeZBEXU71nn37JYZz) | 4:12 |
+| 29 | [Christmas Lullaby](https://open.spotify.com/track/6JPkzuFuar662x4L6HD0FQ) | [Weeping Willows](https://open.spotify.com/artist/6f3he2xOHHHSZ0JVhTRIVj) | [Songs of Winter](https://open.spotify.com/album/60eyUmeZBEXU71nn37JYZz) | 4:12 |
+| 30 | [Wild Cats of Kilkenny](https://open.spotify.com/track/3nP0dFUXqDefiHvg37TtgI) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Rum Sodomy & The Lash \(Expanded Edition\)](https://open.spotify.com/album/2wRH4pcI8TIQFCK1MeByWO) | 2:48 |
 | 31 | [Bottle of Smoke](https://open.spotify.com/track/1UEM1odhWQbVoUMw4WkZdR) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [If I Should Fall from Grace with God \(Expanded Edition\)](https://open.spotify.com/album/4V92Puney9WxGPecKtLG4L) | 2:47 |
 | 32 | [Nancy Whisky](https://open.spotify.com/track/0VPmJjvhwrRXKgHseTieDF) | [Shane MacGowan & The Popes](https://open.spotify.com/artist/2gRhYk5tJ3cGg63VmgUemN) | [The Snake](https://open.spotify.com/album/5IUy3DAYY40WTZFSbi5j5u) | 2:58 |
 | 33 | [Jesse James](https://open.spotify.com/track/7cjs0nYg57bdEn6FqYDwCJ) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Rum Sodomy & The Lash \(Expanded Edition\)](https://open.spotify.com/album/2wRH4pcI8TIQFCK1MeByWO) | 2:58 |
@@ -113,4 +113,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBKXDgLNOy7n.md) - [plain]
 | 103 | [Jukebox](https://open.spotify.com/track/0NDw8k6zPWHrwnt44UiqpP) | [The Popes](https://open.spotify.com/artist/6UXBk0CSeNtXrU0Wdk02uR) | [Holloway Boulevard](https://open.spotify.com/album/2BmBfwSRZDR0lASzmmgd29) | 3:04 |
 | 104 | [The Recruiting Sergeant](https://open.spotify.com/track/7HFnL3qiZEXSPfsyAQOkiL) | [ReGael](https://open.spotify.com/artist/5ASDQpBDLlyOOVBIb7GrWe) | [Coastlines](https://open.spotify.com/album/7sOkvlVTIH003fO40bdB6z) | 2:23 |
 
-Snapshot ID: `AclBdgAAAABlP3orcwLmaQ+4NsiyMeyJ`
+Snapshot ID: `AclHSAAAAAA7kkefXoaQCNzk/dbusY9w`

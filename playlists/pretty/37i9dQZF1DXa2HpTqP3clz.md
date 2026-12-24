@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa2HpTqP3clz.md) - [plain]
 
 > Today's Bluegrass and old time favorites\. Cover: Tatiana Hargreaves, Laurie Lewis, and Lindsay Lou
 
-[Spotify](https://open.spotify.com/user/spotify) - 168,733 likes - 75 songs - 4 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 168,725 likes - 75 songs - 4 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -51,8 +51,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa2HpTqP3clz.md) - [plain]
 | 41 | [Willow](https://open.spotify.com/track/0xa49uKD6IdtaXgvLud3Bi) | [Sister Sadie](https://open.spotify.com/artist/0rWSUQEtdCxT9Y1Hd0eGl8) | [Willow](https://open.spotify.com/album/2A0IALbZpxPXJ4ij9Dnsxp) | 3:27 |
 | 42 | [Never Losing Me](https://open.spotify.com/track/3eOmIcNf2Oc4aaqkiCbYyJ) | [Susto](https://open.spotify.com/artist/7foyQbi7GKriLiv1GPVEwt), [Holler Choir](https://open.spotify.com/artist/2OI5njTRiCAdhWF0UDUkAw), [Susto Stringband](https://open.spotify.com/artist/1nRwDuf4z8nUSvRhAsUf4d) | [Never Losing Me](https://open.spotify.com/album/23MHdoOY8YrvORHbpPEQl7) | 2:53 |
 | 43 | [Sandhill Cranes](https://open.spotify.com/track/56voaeBUVgb4inHaFJXSGz) | [Birds of Play](https://open.spotify.com/artist/3GXu0jfY6YTUeqElGLv5kC) | [Murmurations, Vol\. 2](https://open.spotify.com/album/3u64Gq2Pji5gdCKdCMcTsG) | 4:39 |
-| 44 | [Wall Guitar \(Since You Said Goodbye\)](https://open.spotify.com/track/1NkoCD7N4J4X3V1t38LVOz) | [Alison Brown](https://open.spotify.com/artist/01ts5a7R3WkeE2oKIouXEK), [Steve Martin](https://open.spotify.com/artist/1Bd4UVlqlaKEXYRG3wgrCK), [Vince Gill](https://open.spotify.com/artist/3IhWQSrLj8EJjdvjFTpCyo) | [Wall Guitar \(Since You Said Goodbye\)](https://open.spotify.com/album/2a15WcuEBGzKhPzvJ4Dhzm) | 3:19 |
-| 45 | [Work Song \(I Can Still Sing\)](https://open.spotify.com/track/3VDvqw41vBUXaqK9FPzkYz) | [Cris Jacobs](https://open.spotify.com/artist/1WAu5oR3vtpCZCbGvhrevc), [Lindsay Lou](https://open.spotify.com/artist/6yULqqTzvfwsEonNzu7iJQ) | [Work Song \(I Can Still Sing\)](https://open.spotify.com/album/2deofjFoM5Rwugpm0iF3Yj) | 3:29 |
+| 44 | [Work Song \(I Can Still Sing\)](https://open.spotify.com/track/3VDvqw41vBUXaqK9FPzkYz) | [Cris Jacobs](https://open.spotify.com/artist/1WAu5oR3vtpCZCbGvhrevc), [Lindsay Lou](https://open.spotify.com/artist/6yULqqTzvfwsEonNzu7iJQ) | [Work Song \(I Can Still Sing\)](https://open.spotify.com/album/2deofjFoM5Rwugpm0iF3Yj) | 3:29 |
+| 45 | [Wall Guitar \(Since You Said Goodbye\)](https://open.spotify.com/track/1NkoCD7N4J4X3V1t38LVOz) | [Alison Brown](https://open.spotify.com/artist/01ts5a7R3WkeE2oKIouXEK), [Steve Martin](https://open.spotify.com/artist/1Bd4UVlqlaKEXYRG3wgrCK), [Vince Gill](https://open.spotify.com/artist/3IhWQSrLj8EJjdvjFTpCyo) | [Wall Guitar \(Since You Said Goodbye\)](https://open.spotify.com/album/2a15WcuEBGzKhPzvJ4Dhzm) | 3:19 |
 | 46 | [Give That Wildman a Knife/ Bellows Falls/ Waitin' On a Hannah](https://open.spotify.com/track/7lNq4xjEtOVBfLdlU48g6T) | [The Stray Birds](https://open.spotify.com/artist/6cPMzk1hDgzdIe8vkAhcNM) | [The Stray Birds](https://open.spotify.com/album/2x0Qf4JKbzTxJHX66XBr0t) | 5:01 |
 | 47 | [Make Me Stay or Make Me Go](https://open.spotify.com/track/2HNsjA02EScFsBj3VIg2RS) | [Sister Sadie](https://open.spotify.com/artist/0rWSUQEtdCxT9Y1Hd0eGl8) | [Make Me Stay or Make Me Go](https://open.spotify.com/album/3QkAYftQee59XEOOGoPeFN) | 3:11 |
 | 48 | [Knee Deep in Bluegrass](https://open.spotify.com/track/1OUD7ceuWPD2DHFXly0voV) | [Ashby Frank](https://open.spotify.com/artist/1Z3CpFgkHqQNA8F73CgkqT) | [Knee Deep in Bluegrass](https://open.spotify.com/album/1DwPW07YVEUjtv6g3Q2lfC) | 3:02 |
@@ -82,6 +82,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa2HpTqP3clz.md) - [plain]
 | 72 | [Let’s Sing Our Song](https://open.spotify.com/track/4Kq8ljJO7tLWtzgiI0ZrFW) | [Jason Carter](https://open.spotify.com/artist/3qg6YysLbvZgzhzKcTAf4r), [Michael Cleveland](https://open.spotify.com/artist/1l5b0hxCDTDF6cXYa3h5wk), [John Cowan](https://open.spotify.com/artist/6aOabUkAto0WT1xZ5qLBZY) | [Let’s Sing Our Song](https://open.spotify.com/album/6CMRU9CtorShQRCTgKpYcz) | 3:59 |
 | 73 | [Kentucky Highway](https://open.spotify.com/track/1N21yfPTidop9tkz3P5Kul) | [Williamson Branch](https://open.spotify.com/artist/4iX67MvaviUQqfP6j9JWxN) | [Kentucky Highway](https://open.spotify.com/album/1MxjkNcs20cCVFvCyjN1ET) | 3:39 |
 | 74 | [Dovetail Cabin](https://open.spotify.com/track/5nAmwwchqC5sJSwdMRbLWN) | [The Last Revel](https://open.spotify.com/artist/2PyWfmEeKmRNhQkAJ1zJXw) | [Dovetail Cabin](https://open.spotify.com/album/4NjaFWxCAdlf9b4DWLKk5u) | 2:52 |
-| 75 | [Odds of Getting Even](https://open.spotify.com/track/6hOcy7MbHW5I4QqZLZXddc) | [Caitlin Canty](https://open.spotify.com/artist/3QOwPxkPpGvhbiPaEs7Pnl) | [Odds of Getting Even](https://open.spotify.com/album/4LNRayY1XsEqVjo2lDPohE) | 3:15 |
+| 75 | [She Left Me Standing on the Mountain](https://open.spotify.com/track/7JPuc4cWW62fMpL4iRldWY) | [Watkins Family Hour](https://open.spotify.com/artist/6zoDxs0nnHuD3dKmi7xIIj), [Willie Watson](https://open.spotify.com/artist/5j9IEu1SEY0JslCPmfVsgq) | [Vol\. II](https://open.spotify.com/album/67FkMHssT1EBNS6KzZTGoY) | 3:25 |
 
 Snapshot ID: `AAAAAJX82I5vpxE7hO+0lzUr2CTj0tp5`

@@ -1,6 +1,6 @@
 {
   "description": "pral\u00e9m de outfit. AURA. Foto: Bruno Kroz",
-  "num_followers": 151316,
+  "num_followers": 151310,
   "original_name": "O Drip",
   "owner": {
     "name": "Spotify",
@@ -555,26 +555,6 @@
     {
       "added_at": "2026-11-27 15:17:05",
       "album": {
-        "name": "KIT NOVO",
-        "url": "https://open.spotify.com/album/59D6Nai1sKVyUr9ZWjHeOq"
-      },
-      "artists": [
-        {
-          "name": "Galick",
-          "url": "https://open.spotify.com/artist/0NwxDrYgtiPOK5nmXmNp2H"
-        },
-        {
-          "name": "Nick Dilla",
-          "url": "https://open.spotify.com/artist/0hvbSOeyTC6RccJRlaiI8j"
-        }
-      ],
-      "duration_ms": 157655,
-      "name": "KIT NOVO",
-      "url": "https://open.spotify.com/track/2DPjad5luoIoVifhhtfvIc"
-    },
-    {
-      "added_at": "2026-11-27 15:17:05",
-      "album": {
         "name": "Aruanda",
         "url": "https://open.spotify.com/album/3yAkAVR4BaXNxtSuzzXtHU"
       },
@@ -595,6 +575,26 @@
       "duration_ms": 200000,
       "name": "Foco",
       "url": "https://open.spotify.com/track/4HZC8iPPDSyqmoOmnHlXYN"
+    },
+    {
+      "added_at": "2026-11-27 15:17:05",
+      "album": {
+        "name": "KIT NOVO",
+        "url": "https://open.spotify.com/album/59D6Nai1sKVyUr9ZWjHeOq"
+      },
+      "artists": [
+        {
+          "name": "Galick",
+          "url": "https://open.spotify.com/artist/0NwxDrYgtiPOK5nmXmNp2H"
+        },
+        {
+          "name": "Nick Dilla",
+          "url": "https://open.spotify.com/artist/0hvbSOeyTC6RccJRlaiI8j"
+        }
+      ],
+      "duration_ms": 157655,
+      "name": "KIT NOVO",
+      "url": "https://open.spotify.com/track/2DPjad5luoIoVifhhtfvIc"
     },
     {
       "added_at": "2026-11-27 15:17:05",

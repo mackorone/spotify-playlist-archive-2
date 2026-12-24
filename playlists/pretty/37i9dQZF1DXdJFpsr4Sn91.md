@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 
 > Nousussa olevat hitit\. 🌪️
 
-[Spotify](https://open.spotify.com/user/spotify) - 58,964 likes - 50 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 58,956 likes - 50 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,11 +37,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 | 27 | [Helahoito](https://open.spotify.com/track/6uSuEu5nMDNlEZuZOcGxCQ) | [Benjamin](https://open.spotify.com/artist/5FgAhHocNrSCn7Ox87uyef) | [Helahoito](https://open.spotify.com/album/34zM5zslQ2AsWwAhP9rhqV) | 3:11 |
 | 28 | [Spotlight](https://open.spotify.com/track/3ZJD0WtycqCumq58Lrpdiu) | [Lage](https://open.spotify.com/artist/7zakYXqhliziu6I44dJa9c) | [Spotlight](https://open.spotify.com/album/6VwTeoRtfBmQttXOKaSEUq) | 2:38 |
 | 29 | [Voidaaks rikkoo hiljaisuus](https://open.spotify.com/track/2g1bCHeYTpcL9mEUJ2Nm5v) | [ELLIMEI](https://open.spotify.com/artist/6rPI72mU3VRYb9YCKGi3ra), [KAUKUA](https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ) | [Voidaaks rikkoo hiljaisuus](https://open.spotify.com/album/37AvpNQzvi0OuJcdEWpb4E) | 2:44 |
-| 30 | [Is It Time?](https://open.spotify.com/track/3C0PGpoJoWbSu7RRmcTBWi) | [Samuell](https://open.spotify.com/artist/6McHq84vR6u1UNTdBiMKvV), [Jesse Puljujärvi](https://open.spotify.com/artist/1gJhzSCdDYBR3d9OJMD9vM) | [Is It Time?](https://open.spotify.com/album/7tQZYNAQfx2FE1vuVtsymB) | 2:29 |
-| 31 | [Ne varotti sust](https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF) | [jambo](https://open.spotify.com/artist/1fy2OEMI7TX9ayBKxErHK0) | [Ne varotti sust](https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK) | 2:57 |
-| 32 | [Mä nautin](https://open.spotify.com/track/2aDIZo4JlcfE4xzrEUhEzw) | [Senya](https://open.spotify.com/artist/49OC47dLyKYSl2EPaZLUaO) | [Mä nautin](https://open.spotify.com/album/6NdaH9R08mFvjSMscSJA0C) | 3:15 |
-| 33 | [summer's over](https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI) | [finnjävel](https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT) | [marras](https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst) | 3:27 |
-| 34 | [BRATZIT](https://open.spotify.com/track/5vDouridCzcpAacDJWOabI) | [Victor Nordis](https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp), [S4RA](https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB) | [BRATZIT](https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC) | 2:21 |
+| 30 | [Mä nautin](https://open.spotify.com/track/2aDIZo4JlcfE4xzrEUhEzw) | [Senya](https://open.spotify.com/artist/49OC47dLyKYSl2EPaZLUaO) | [Mä nautin](https://open.spotify.com/album/6NdaH9R08mFvjSMscSJA0C) | 3:15 |
+| 31 | [Is It Time?](https://open.spotify.com/track/3C0PGpoJoWbSu7RRmcTBWi) | [Samuell](https://open.spotify.com/artist/6McHq84vR6u1UNTdBiMKvV), [Jesse Puljujärvi](https://open.spotify.com/artist/1gJhzSCdDYBR3d9OJMD9vM) | [Is It Time?](https://open.spotify.com/album/7tQZYNAQfx2FE1vuVtsymB) | 2:29 |
+| 32 | [Ne varotti sust](https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF) | [jambo](https://open.spotify.com/artist/1fy2OEMI7TX9ayBKxErHK0) | [Ne varotti sust](https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK) | 2:57 |
+| 33 | [BRATZIT](https://open.spotify.com/track/5vDouridCzcpAacDJWOabI) | [Victor Nordis](https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp), [S4RA](https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB) | [BRATZIT](https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC) | 2:21 |
+| 34 | [summer's over](https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI) | [finnjävel](https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT) | [marras](https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst) | 3:27 |
 | 35 | [W](https://open.spotify.com/track/2vrAiDBNyQA040lLd9cs6z) | [Alina Burnet](https://open.spotify.com/artist/6pBVcV1vX0IUU9Rr1xtB2J) | [W](https://open.spotify.com/album/2kfSV0m5oSJe7N7FKlZIgs) | 2:15 |
 | 36 | [En ole terapeutti, mutta voin kuunnella \(feat\. Ida Paul\)](https://open.spotify.com/track/5VAsyawAir1oMpDVXhkoAg) | [Keko Salata](https://open.spotify.com/artist/18KcOgLds5SUgIpQIveiJN), [Ida Paul](https://open.spotify.com/artist/69pjn3Oxt0azUYEw9NE4S0) | [En ole terapeutti, mutta voin kuunnella \(feat\. Ida Paul\)](https://open.spotify.com/album/7thuRe8swBOBt3UEgV6gbZ) | 2:43 |
 | 37 | [Lapsuudensankari](https://open.spotify.com/track/16KLqW6EqlPiGliBO1IdfY) | [KAUKUA](https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ) | [Lapsuudensankari](https://open.spotify.com/album/3cLY8rCIQiFvmHnOqEZIGn) | 2:35 |
@@ -57,6 +57,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 | 47 | [Herkkisten liiga](https://open.spotify.com/track/7vVfrEznUhDS3o4CND3QNb) | [VIIVI](https://open.spotify.com/artist/3OrwN1mr1zEbdm0OqnPphh) | [Herkkisten liiga](https://open.spotify.com/album/5xKaloO6TrGWYP4x8fPeE8) | 3:05 |
 | 48 | [Isosisko](https://open.spotify.com/track/1vRDoHBJzlpd9Vxviyb1Le) | [F](https://open.spotify.com/artist/38wI9qgPMb7FoMu2IrzXht) | [Isosisko](https://open.spotify.com/album/3zl7QoxDNRm3BAnqrWwhyO) | 2:44 |
 | 49 | [Mä en oo sun äiti](https://open.spotify.com/track/6HARhsjs6YGymmboAl9q6C) | [Raama](https://open.spotify.com/artist/20kmSFD8zNsPmiKMfGgIWb) | [Mä en oo sun äiti](https://open.spotify.com/album/6iwcrOKv774e5wmuK9YCpz) | 2:36 |
-| 50 | [HULIGAANI \(feat\. Trebla\)](https://open.spotify.com/track/5rofcEhyrWzr3TOAjMLhGN) | [Diogi](https://open.spotify.com/artist/7irUub9i4hf8MO0hwUaxUM), [Trebla](https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE) | [HULIGAANI \(feat\. Trebla\)](https://open.spotify.com/album/6RhZBIyjMVOKzBpdHHId1Z) | 3:02 |
+| 50 | [Joki](https://open.spotify.com/track/1UIQksFc0StKMDjaTiuNOi) | [Coevisto](https://open.spotify.com/artist/6ntNjeOd8U1y1cFSdp6isr), [Ella Salo](https://open.spotify.com/artist/2vUt7sDnHhUm8TMouc3o0I) | [Joki](https://open.spotify.com/album/5RhuVQHcGxvdBpsmeYwdtB) | 3:18 |
 
 Snapshot ID: `AAAAAGCl5nxaIaKlxYyl8EL4j+MzzOb5`

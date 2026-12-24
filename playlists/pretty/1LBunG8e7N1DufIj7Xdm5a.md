@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,629 songs - 13 day 2 hr 58 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,641 songs - 13 day 3 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5637,5 +5637,17 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5627 | [Tropical Chill](https://open.spotify.com/track/19OCnUvRm496xFgedwIVjn) | [Mistika Vibz](https://open.spotify.com/artist/0fCofM5jiVA9qVGYQIZpAe) | [Tropical Chill](https://open.spotify.com/album/1sNzdTmG41ddkmTkqbqbVH) | 2:48 |
 | 5628 | [Bandido](https://open.spotify.com/track/1hIMoIq7VlQzu5Uomk3Khy) | [Mala Fama G](https://open.spotify.com/artist/6CmxGetOUMaZvdL2QQeLRY), [EL TIO ZETTA](https://open.spotify.com/artist/52prEhuq9zDgQht8UfCLe0) | [Bandido](https://open.spotify.com/album/5WUvYWNx8c8XghVtoKGf7R) | 2:44 |
 | 5629 | [Little Red Riding Hood](https://open.spotify.com/track/6ECWlwPCsO0rlDMFSiCT3r) | [Apex89](https://open.spotify.com/artist/0jdPGIACeHmp89qaOUEsWZ) | [Little Red Riding Hood](https://open.spotify.com/album/4MckZH8GMyLCyZrkoRoMsR) | 4:29 |
+| 5630 | [PCH](https://open.spotify.com/track/7fwBbBWE9vwiGzEmIHw30L) | [Chaotic Hearts](https://open.spotify.com/artist/0AnkSBsvP4dDvfXrqE6eLq) | [PCH](https://open.spotify.com/album/4OozgpiLIOpwwJQQMQRivm) | 4:58 |
+| 5631 | [Menace To Society](https://open.spotify.com/track/1oU44MsqZpxvSLRuNRmaZN) | [Soy Blad](https://open.spotify.com/artist/0XYBHSGRLzXKmVUzaUowpm) | [Menace To Society](https://open.spotify.com/album/200UKglNwOtE48f5U4iSSe) | 3:33 |
+| 5632 | [Dowry](https://open.spotify.com/track/1s0AUJrfZBCP1eeynpeDwi) | [Omahsia](https://open.spotify.com/artist/0tt8sWNj4lLcoIRLNgSE1r) | [Dowry](https://open.spotify.com/album/0I7HGL9EzAOuj1Vebaei23) | 2:26 |
+| 5633 | [Twins](https://open.spotify.com/track/6o72T9mXRUbAnZPnhKHySk) | [Soy Blad](https://open.spotify.com/artist/0XYBHSGRLzXKmVUzaUowpm) | [Twins](https://open.spotify.com/album/5RydUAsBOu814VehKlimF6) | 1:00 |
+| 5634 | [miami](https://open.spotify.com/track/6vWK8nS6YAOQXPFtpkKwHd) | [Lenay](https://open.spotify.com/artist/4NGQEs8rzLgKe5VbNqiV3D) | [11:11](https://open.spotify.com/album/3I4ZLtJ3o1dXtaQ40it6sx) | 2:42 |
+| 5635 | [Boom Clap](https://open.spotify.com/track/113sWqjcYyjbb4caE8wVsV) | [Charli xcx](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5) | [SUCKER](https://open.spotify.com/album/4UWPrrDdzEsdMUDzYM8FC6) | 2:49 |
+| 5636 | [Más Que Suficiente](https://open.spotify.com/track/7kMWgcRA1VriM9EX27rOUV) | [Bala](https://open.spotify.com/artist/1KSyJ6T61RxbnR3ksp5Ehp) | [Luz y Sombra](https://open.spotify.com/album/2LPmnzwAfNw8DhD9fGgkOH) | 2:40 |
+| 5637 | [Diet Alcoholic](https://open.spotify.com/track/0BV1RWa9q0F4ReAmgIFiOJ) | [Soy Blad](https://open.spotify.com/artist/0XYBHSGRLzXKmVUzaUowpm), [Blad Bentancur](https://open.spotify.com/artist/6dw74wy2YPAuguPtzmxWv2) | [Diet Alcoholic](https://open.spotify.com/album/4BPb1FPsb4SxU1t32PB80p) | 3:31 |
+| 5638 | [Roast](https://open.spotify.com/track/2FAQCOzUjDvGkpoX2NSveA) | [Soy Blad](https://open.spotify.com/artist/0XYBHSGRLzXKmVUzaUowpm), [Dani Hoyos](https://open.spotify.com/artist/4bqt2fwx0Hxx7f1TDV9R6z) | [Roast](https://open.spotify.com/album/5CDqPIu2UQHjjRacDVTdbD) | 3:29 |
+| 5639 | [Arrastrada y Manipuladora](https://open.spotify.com/track/643vpUYF79Ti5s3bIxPRCo) | [Alan Bentancur](https://open.spotify.com/artist/5UVa2X9o1JsL66W2FcajsV), [Blad Bentancur](https://open.spotify.com/artist/6dw74wy2YPAuguPtzmxWv2) | [Arrastrada y Manipuladora](https://open.spotify.com/album/3lmQ3ypXxURFx5zMcNsSsb) | 4:09 |
+| 5640 | [Dear Porcupines](https://open.spotify.com/track/0KmNmEhKuskWrIS0hrJUyB) | [Soy Blad](https://open.spotify.com/artist/0XYBHSGRLzXKmVUzaUowpm) | [Dear Porcupines](https://open.spotify.com/album/7yubjRdIHzAOwfQM0dWTvg) | 3:45 |
+| 5641 | [Date Cuenta \- Demo Versión](https://open.spotify.com/track/5nQQPtYNlk2Pnb6xg2KNMv) | [Soy Blad](https://open.spotify.com/artist/0XYBHSGRLzXKmVUzaUowpm) | [Date Cuenta \(Demo Versión\)](https://open.spotify.com/album/5DF9k1GrvvHXlg8qcMShyx) | 3:27 |
 
-Snapshot ID: `AAALZbJJNugxJCu7nNqJh99rdE3sxd30`
+Snapshot ID: `AAALcSg3/kyqby6RJYrLNb654r2ssm4Z`

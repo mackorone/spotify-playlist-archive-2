@@ -1,6 +1,6 @@
 {
   "description": "Obscure, dreamy and nostalgic synth sounds from all over the world. ",
-  "num_followers": 493713,
+  "num_followers": 493808,
   "original_name": "Darkwave",
   "owner": {
     "name": "Spotify",
@@ -791,6 +791,22 @@
     {
       "added_at": "2026-12-04 06:00:32",
       "album": {
+        "name": "NITE",
+        "url": "https://open.spotify.com/album/17JLn0AZ13uzp8t8W3UZs5"
+      },
+      "artists": [
+        {
+          "name": "Nite",
+          "url": "https://open.spotify.com/artist/2tXXoTykabsZNETr1Sr1zC"
+        }
+      ],
+      "duration_ms": 226153,
+      "name": "Easy",
+      "url": "https://open.spotify.com/track/47i8p3nhMLK0HDlOUVwJku"
+    },
+    {
+      "added_at": "2026-12-04 06:00:32",
+      "album": {
         "name": "Faceless",
         "url": "https://open.spotify.com/album/4HJRvSf9ZqpPZ0P1yw3Lcj"
       },
@@ -807,22 +823,6 @@
       "duration_ms": 160000,
       "name": "Faceless",
       "url": "https://open.spotify.com/track/66MOYDHKNj8iu8FafNJIOc"
-    },
-    {
-      "added_at": "2026-12-04 06:00:32",
-      "album": {
-        "name": "NITE",
-        "url": "https://open.spotify.com/album/17JLn0AZ13uzp8t8W3UZs5"
-      },
-      "artists": [
-        {
-          "name": "Nite",
-          "url": "https://open.spotify.com/artist/2tXXoTykabsZNETr1Sr1zC"
-        }
-      ],
-      "duration_ms": 226153,
-      "name": "Easy",
-      "url": "https://open.spotify.com/track/47i8p3nhMLK0HDlOUVwJku"
     }
   ],
   "unique_name": "Darkwave",

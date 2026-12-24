@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFCf0gDr9BCw9.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/5fDwKN0rk0zEGCIvuj9XFs">Billy Strayhorn</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 683 likes - 180 songs - 13 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 682 likes - 180 songs - 13 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -189,4 +189,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFCf0gDr9BCw9.md) - [plain]
 | 179 | [House on a Hill](https://open.spotify.com/track/1mq8MMOu9j3E5xCBu5B4L8) | [Darius de Haas](https://open.spotify.com/artist/4yYe2kXNFtGFEExk6Py57R) | [Day Dream \(Variations on Strayhorn\)](https://open.spotify.com/album/51grlB2aN7VwTUEbdvk49v) | 1:22 |
 | 180 | [Got No Time](https://open.spotify.com/track/1JmMx3NHZvtCg5n4W66jXQ) | [Darius de Haas](https://open.spotify.com/artist/4yYe2kXNFtGFEExk6Py57R) | [Day Dream \(Variations on Strayhorn\)](https://open.spotify.com/album/51grlB2aN7VwTUEbdvk49v) | 1:12 |
 
-Snapshot ID: `AclBngAAAAASPsSv3r6cKGepCMdsWQIG`
+Snapshot ID: `AclHPgAAAAC0IAmFC/CUPban7nplSPVB`

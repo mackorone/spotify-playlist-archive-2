@@ -74,7 +74,7 @@
       ],
       "date_added": "2026-02-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 125137,
       "name": "A1 (Feeling Disorder)",
       "url": "https://open.spotify.com/track/5lsnlGFJTOytJFgJH5tuMu"
@@ -694,6 +694,24 @@
       "duration_ms": 207244,
       "name": "Best in Me",
       "url": "https://open.spotify.com/track/1EtCx9MIr69aUKFw57HwpV"
+    },
+    {
+      "album": {
+        "name": "Beta",
+        "url": "https://open.spotify.com/album/4gsFVC2N6mrMo5Q5lmBHIz"
+      },
+      "artists": [
+        {
+          "name": "Mutoriah",
+          "url": "https://open.spotify.com/artist/23fYD3tClohzF1Afng7tPJ"
+        }
+      ],
+      "date_added": "2026-02-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193666,
+      "name": "Beta",
+      "url": "https://open.spotify.com/track/7xO9Xzb6UqP2bFmCUYTAI2"
     },
     {
       "album": {

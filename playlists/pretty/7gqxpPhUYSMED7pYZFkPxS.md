@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/7gqxpPhUYSMED7pYZFkPxS.md) - [plain]
 
 > Bright, melodic and uplifting synthwave inspired by the golden era of the early 2010s\. Expect nostalgic 80s vibes, emotional melodies and feel\-good energy\. Inspired by artists like Mitch Murder, FM\-84 and Futurecop!\. Perfect for sunset drives, neon nights and positive retro moods.
 
-[Synthbuster](https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i) - 2,054 likes - 50 songs - 3 hr 10 min
+[Synthbuster](https://open.spotify.com/user/31vvnyelqs6ybpp6yh3iqm5rjx2i) - 2,057 likes - 50 songs - 3 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "Les hits marocains du moment. Cover: Zouhair Bahaoui, RYM",
+  "description": "Les hits marocains du moment. Cover: LAZARO",
   "name": "Hit Maghribi",
   "tracks": [
     {
@@ -1228,6 +1228,32 @@
       "duration_ms": 159661,
       "name": "Belbala",
       "url": "https://open.spotify.com/track/4Oagap5XW3qs8J9Kkmr855"
+    },
+    {
+      "album": {
+        "name": "BENT SULTAN",
+        "url": "https://open.spotify.com/album/2CG76G21ayuh5pVXB9tXEc"
+      },
+      "artists": [
+        {
+          "name": "Bayadis",
+          "url": "https://open.spotify.com/artist/3wH1WgRZB3Ld4EEriSqRfU"
+        },
+        {
+          "name": "Inkonnu",
+          "url": "https://open.spotify.com/artist/7ggM69yllqpMykcU8Tror4"
+        },
+        {
+          "name": "Tchubi",
+          "url": "https://open.spotify.com/artist/4ouJcIm4Q12DGd0FpPSXO1"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211929,
+      "name": "BENT SULTAN",
+      "url": "https://open.spotify.com/track/700STiYvbIYg5WGc3c0aNL"
     },
     {
       "album": {
@@ -3467,6 +3493,24 @@
     },
     {
       "album": {
+        "name": "GHALAT x GHALAT",
+        "url": "https://open.spotify.com/album/408RCFv5NOX1IbbCmWOu58"
+      },
+      "artists": [
+        {
+          "name": "LAZARO",
+          "url": "https://open.spotify.com/artist/471CLfthkGwHrnegKOcTbx"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181800,
+      "name": "GHALAT x GHALAT",
+      "url": "https://open.spotify.com/track/2zZzCSgNh5BB0VcgJYGgt5"
+    },
+    {
+      "album": {
         "name": "Ghali",
         "url": "https://open.spotify.com/album/6lJYLIGoeGsEEk1gdsClwg"
       },
@@ -4682,7 +4726,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 192415,
       "name": "KALIMAT",
       "url": "https://open.spotify.com/track/1JxvJa1Eu2NUM8DChk79lp"
@@ -5794,6 +5838,24 @@
       "duration_ms": 188800,
       "name": "Lili Nhari",
       "url": "https://open.spotify.com/track/3ukdQfWkGzNZN3gxB2us7O"
+    },
+    {
+      "album": {
+        "name": "Lily",
+        "url": "https://open.spotify.com/album/1UVu6vrryDqN15Chl0CLl4"
+      },
+      "artists": [
+        {
+          "name": "Shr",
+          "url": "https://open.spotify.com/artist/31G6pp1Vk8pLxASeTsGRCp"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184242,
+      "name": "Lily",
+      "url": "https://open.spotify.com/track/2zY7T4YPy3xbI8X6GWBEl9"
     },
     {
       "album": {
@@ -9332,7 +9394,7 @@
       ],
       "date_added": "2025-08-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 205013,
       "name": "Tach",
       "url": "https://open.spotify.com/track/3rV8MANOSXW2BnskGzpggB"
@@ -9948,7 +10010,7 @@
       ],
       "date_added": "2026-03-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 179782,
       "name": "WARDA",
       "url": "https://open.spotify.com/track/6h12Wm7WN4HUwKiquHjaNK"

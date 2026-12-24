@@ -4,7 +4,7 @@
 
 > Approved my Marlon and Clavicular \- most popular tiktok phonk \- best phonk 2026 \-  viral phonk \- viral sigma \- best sigma male \- sigma workout \- sad sigma songs
 
-885 songs - 1 day 16 hr 0 min
+886 songs - 1 day 16 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -535,6 +535,7 @@
 | [Money So Big \- Instrumental](https://open.spotify.com/track/0Iw5plp58VoLfieype0buV) | [XTENTION STUDIOS](https://open.spotify.com/artist/3WpKx4C8unhDWk5QKjQvMb) | [Money So Big \(Instrumental\)](https://open.spotify.com/album/0tYdncj4Gkiq12PDVpcqHU) | 2:40 | 2023-06-12 |  |
 | [MONTAGEM \- PR FUNK](https://open.spotify.com/track/6YC5ibtCMyXU1RQ1LkQLIn) | [S3BZS](https://open.spotify.com/artist/6zFMFB1JvNHkHvCSudF4id) | [MONTAGEM \- PR FUNK](https://open.spotify.com/album/79gX4oNb3k71P2J0XjN2Bn) | 1:01 | 2023-07-07 | 2025-12-13 |
 | [MONTAGEM \- PR FUNK](https://open.spotify.com/track/6njJR3OIp3oA0Kc4aC9Tzf) | [S3BZS](https://open.spotify.com/artist/6zFMFB1JvNHkHvCSudF4id), [Mc Gw](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2), [Mc Menor Do Alvorada](https://open.spotify.com/artist/0ivrHNM8urVaCkgRX8rtKH) | [MONTAGEM \- PR FUNK](https://open.spotify.com/album/2HuMAoXpr6HDryNHipbCpB) | 1:01 | 2025-12-12 |  |
+| [MONTAGEM AURA](https://open.spotify.com/track/61awamlj7QnXvpkiB9vzau) | [ofSAiNT](https://open.spotify.com/artist/1AouCGvSjZCGl99egROZVj) | [MONTAGEM AURA](https://open.spotify.com/album/6WnbSHOoybSVcz1ZVQJSLJ) | 1:45 | 2026-12-23 |  |
 | [MONTAGEM EVERYTHING](https://open.spotify.com/track/0pHIuLQMhble3oeR0EK3x1) | [VanMilli](https://open.spotify.com/artist/1s88hf4zKPipX1ISioKDP0), [Brazilian Phonk](https://open.spotify.com/artist/3FCAiyv56i76cs8c8BpW3V) | [MONTAGEM EVERYTHING](https://open.spotify.com/album/5Q1TydLSmsA3TkdzTabDCa) | 1:03 | 2025-04-27 | 2025-07-08 |
 | [Montagem Mysterious Game](https://open.spotify.com/track/7vOmSP2647oNUGGEhWd1cr) | [LXNGVX](https://open.spotify.com/artist/5IpS1TN1Crp8Ym4zjiIrtK) | [Montagem Mysterious Game](https://open.spotify.com/album/1l8if9zQ8F0MEHVWYrMREe) | 1:43 | 2024-01-20 |  |
 | [MONTAGEM PENSAR](https://open.spotify.com/track/2pwta4hCOmHMTGI4uYpERE) | [Phonknight](https://open.spotify.com/artist/1nIwABuN4D2w2SaE4ML7OA) | [MONTAGEM PENSAR](https://open.spotify.com/album/42sKSa3d6q4oq0ViITJWdq) | 1:09 | 2026-07-22 | 2026-11-05 |
@@ -616,7 +617,7 @@
 | [PHONK DA FAVELADA](https://open.spotify.com/track/18qzn4XoVwC5lnwv1EBpxX) | [2KE](https://open.spotify.com/artist/2vPnS0IpayC2RVFuQA08R4), [broke](https://open.spotify.com/artist/79sjpbumf3CjvJJI2Jsb2b) | [PHONK DE FAVELADA](https://open.spotify.com/album/6o4gGogHB1Z90bM3JL6I0Z) | 2:24 | 2023-07-31 | 2023-09-26 |
 | [Phonk Nation](https://open.spotify.com/track/2IQJkefhgO2u8x9XPKMZQc) | [Bgnzinho](https://open.spotify.com/artist/5Km5CmAW8ReOXLd26uLPXL) | [Phonk Nation](https://open.spotify.com/album/5DbVxuZA4K4VXkhlp23bmg) | 2:43 | 2023-06-18 | 2023-07-21 |
 | [PHONKY TOWN](https://open.spotify.com/track/0BRbI3ZMPXuj9yA7ChDGOW) | [PlayaPhonk](https://open.spotify.com/artist/1SwmXTElW9TlkK2Rydgb4D) | [PHONKY TOWN](https://open.spotify.com/album/3e6HcRWTkyGi6dA0Zg5pxw) | 2:21 | 2023-06-12 |  |
-| [Pique](https://open.spotify.com/track/5mCQ2WOAg3DrSvrW8qUwSK) | [ofSAiNT](https://open.spotify.com/artist/1AouCGvSjZCGl99egROZVj) | [Pique](https://open.spotify.com/album/3CEugfaE8zjSJg8uRR5u5g) | 1:53 | 2026-12-16 |  |
+| [Pique](https://open.spotify.com/track/5mCQ2WOAg3DrSvrW8qUwSK) | [ofSAiNT](https://open.spotify.com/artist/1AouCGvSjZCGl99egROZVj) | [Pique](https://open.spotify.com/album/3CEugfaE8zjSJg8uRR5u5g) | 1:53 | 2026-12-16 | 2026-12-24 |
 | [PISTOL RAIN](https://open.spotify.com/track/34dBMbDtfplWWCLFkOGU7S) | [Burgos](https://open.spotify.com/artist/3chqU15yLP7B3XRQpILQY2) | [PISTOL RAIN](https://open.spotify.com/album/1aRwdtXo8iFghwZiH88yW4) | 2:41 | 2023-09-05 | 2023-12-14 |
 | [Piztol](https://open.spotify.com/track/6S94JvWt1KwQlOIJxTmmey) | [PDX](https://open.spotify.com/artist/3HcOnCJezaaZX57fGilReE) | [Piztol](https://open.spotify.com/album/77WwDSTFEpngYb3cY3lbhJ) | 1:59 | 2024-01-28 | 2024-02-21 |
 | [Plastic Jesus](https://open.spotify.com/track/5fYULkLk8YtYayLbuQO0IK) | [Paul Maxwell](https://open.spotify.com/artist/6BYc2LukpoHK13KVqA5lkb) | [Year of the Dog](https://open.spotify.com/album/3fzGDR0c74TtGd4Fm8pX7i) | 2:46 | 2025-10-19 | 2026-01-15 |

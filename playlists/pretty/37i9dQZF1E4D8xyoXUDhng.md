@@ -2,7 +2,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1E4D8xyoXUDhng.md) - [plain]
 
 ### [Callie Day Radio](https://open.spotify.com/playlist/37i9dQZF1E4D8xyoXUDhng)
 
-> With Isaac Cates, Mikael Karlsson, Marvin Winans and more
+> With Isaac Cates, Mikael Karlsson, Donald Lawrence & The Tri\-City Singers and more
 
 [Spotify](https://open.spotify.com/user/spotify) - 0 likes - 50 songs - 4 hr 58 min
 

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcQLgwrlNRLz.md) - [plain]
 
 > Le plus chauds d'Afrique Francophone\. Cover: Lamoula$
 
-[Spotify](https://open.spotify.com/user/spotify) - 21,075 likes - 80 songs - 4 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 21,090 likes - 80 songs - 4 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,8 +35,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcQLgwrlNRLz.md) - [plain]
 | 25 | [M3lo](https://open.spotify.com/track/7ELft1cx8anhsXE405kckI) | [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh) | [Mélo](https://open.spotify.com/album/3YjNC4de1PEvhuyZjMyxJU) | 2:18 |
 | 26 | [I love you](https://open.spotify.com/track/2QcTf5lLMrrWTiElDInpTb) | [Dadju](https://open.spotify.com/artist/4sbXXFzEWJY2zsZjelerjX), [Tayc](https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60) | [I love you](https://open.spotify.com/album/58fJZLZiBzdbcEEIxi3FC6) | 3:57 |
 | 27 | [PARTY](https://open.spotify.com/track/7CpyeFIWBB4ym9A8jhsD5b) | [Didi B](https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4), [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh) | [PARTY](https://open.spotify.com/album/2H5Lo5fKfJgenaMW2YVj6J) | 2:45 |
-| 28 | [Bouwéy](https://open.spotify.com/track/3sxcR3k3ZkNmvmXQB28Qnr) | [1T1](https://open.spotify.com/artist/29DEO5ubNTmLbFSEZDP2we), [Theomaa](https://open.spotify.com/artist/49j7GvUPWXDkBZf3uUwMe6) | [CHORD](https://open.spotify.com/album/7t1nqu0zfrVlPCxukwIxRc) | 2:37 |
-| 29 | [WAWA](https://open.spotify.com/track/462ovsCRTaqwyt2o35h8aM) | [Kodes](https://open.spotify.com/artist/3fnfvu19t4JYyEkRldXsO5), [Himra](https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS) | [WAWA](https://open.spotify.com/album/2HS79kHfpCK7PG1scD5agg) | 2:40 |
+| 28 | [WAWA](https://open.spotify.com/track/462ovsCRTaqwyt2o35h8aM) | [Kodes](https://open.spotify.com/artist/3fnfvu19t4JYyEkRldXsO5), [Himra](https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS) | [WAWA](https://open.spotify.com/album/2HS79kHfpCK7PG1scD5agg) | 2:40 |
+| 29 | [Bouwéy](https://open.spotify.com/track/3sxcR3k3ZkNmvmXQB28Qnr) | [1T1](https://open.spotify.com/artist/29DEO5ubNTmLbFSEZDP2we), [Theomaa](https://open.spotify.com/artist/49j7GvUPWXDkBZf3uUwMe6) | [CHORD](https://open.spotify.com/album/7t1nqu0zfrVlPCxukwIxRc) | 2:37 |
 | 30 | [T.I.A \- A COLORS SHOW](https://open.spotify.com/track/1CBcqxqfrImhinNsC08sej) | [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh) | [T.I.A \- A COLORS SHOW](https://open.spotify.com/album/5bZnJCwm9vRanQPpGbMW5B) | 3:41 |
 | 31 | [Trop parler](https://open.spotify.com/track/3S1BOUUpxzHoSddKKsrg5z) | [Franglish](https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw) | [MOOD3 \(Glish\)](https://open.spotify.com/album/1WnYvTAoJM8BfXj4DpLCYR) | 3:03 |
 | 32 | [Coco](https://open.spotify.com/track/1HXC5IiGUqTEFl18IJ42Lm) | [Ninho](https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH), [Niska](https://open.spotify.com/artist/7CUFPNi1TU8RowpnFRSsZV) | [Coco](https://open.spotify.com/album/230L56lWpmJBSmZA7Fvsua) | 2:28 |
@@ -73,8 +73,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcQLgwrlNRLz.md) - [plain]
 | 63 | [Coco \(feat\. Tayc\)](https://open.spotify.com/track/6MG8MRq1odNsWCasM9IehW) | [Guy2Bezbar](https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh), [Tayc](https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60) | [Coco \(feat\. Tayc\)](https://open.spotify.com/album/5hGsaXtfKcheS0r0AzMhgi) | 3:18 |
 | 64 | [SO MAWA \(feat\. Mauvais djo\)](https://open.spotify.com/track/64KtizdhpvWuiJJho1VSQ2) | [R2](https://open.spotify.com/artist/2D8Vb8JwQhndC6H6heA1kD), [Mauvais djo](https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9) | [JEUNE&INNOCENT](https://open.spotify.com/album/5R2uDxo567c0A9DDV9pSki) | 3:25 |
 | 65 | [Libérer Pij](https://open.spotify.com/track/4ljXuc8tNCiCeh7y6jFuvD) | [JP N'DA](https://open.spotify.com/artist/5CbbTJgFtwDyJ6nTELpZ3d) | [Libérer Pij](https://open.spotify.com/album/5UY8N1UhSy9nZw3yQ0ZPk5) | 2:14 |
-| 66 | [Buku Jero](https://open.spotify.com/track/0XjxAKtHWLtC48h2IcuMIr) | [Mbosso](https://open.spotify.com/artist/2aD5NzVGvpZmoMKu07M6Sa) | [Buku Jero](https://open.spotify.com/album/4F43Xeo1WqnVcZkXBwJIBL) | 2:49 |
-| 67 | [Tchaga](https://open.spotify.com/track/6uHOemfDIfQDJFkOHRLnyt) | [Lamoula$](https://open.spotify.com/artist/4cNtgPYsS8zJp72VrSky1L) | [Tchaga](https://open.spotify.com/album/26cXNBeZr6PMp14c4gWo9v) | 2:31 |
+| 66 | [Tchaga](https://open.spotify.com/track/6uHOemfDIfQDJFkOHRLnyt) | [Lamoula$](https://open.spotify.com/artist/4cNtgPYsS8zJp72VrSky1L) | [Tchaga](https://open.spotify.com/album/26cXNBeZr6PMp14c4gWo9v) | 2:31 |
+| 67 | [Buku Jero](https://open.spotify.com/track/0XjxAKtHWLtC48h2IcuMIr) | [Mbosso](https://open.spotify.com/artist/2aD5NzVGvpZmoMKu07M6Sa) | [Buku Jero](https://open.spotify.com/album/4F43Xeo1WqnVcZkXBwJIBL) | 2:49 |
 | 68 | [Mauvais Djo](https://open.spotify.com/track/7AmfXdfiKwP75MDSkbGEWQ) | [Fior 2 Bior](https://open.spotify.com/artist/1Aa3gpwuQeWHXUkjCa6BrL) | [Mauvais Djo](https://open.spotify.com/album/7lIt0vOwXo4jQgRGaS7xKH) | 2:24 |
 | 69 | [Chebaba](https://open.spotify.com/track/2GrBcbY5ui7yYD9cz1qalO) | [DOUPI PAPILLON](https://open.spotify.com/artist/0Ndfw3wuP0M6OTL0jv96le) | [Chebaba](https://open.spotify.com/album/1oxFxatESpXiF5NxLToR74) | 3:22 |
 | 70 | [MOUSSO](https://open.spotify.com/track/1SCbrmRhSSCAtXw0Mui9un) | [Roseline Layo](https://open.spotify.com/artist/3vrK28yYXzDOifqaD3YyEI), [Oumou Sangaré](https://open.spotify.com/artist/65CKKZilbcSKkAPC9a5Mvh) | [DIVAS](https://open.spotify.com/album/6hdqkXEnPI1YscyRKSVOEp) | 3:37 |

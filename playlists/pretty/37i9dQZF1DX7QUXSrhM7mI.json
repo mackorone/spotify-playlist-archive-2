@@ -1,6 +1,6 @@
 {
   "description": "A dreamy, beautiful musical companion to your time for rest and relaxation.",
-  "num_followers": 98463,
+  "num_followers": 98475,
   "original_name": "Lazy Afternoon",
   "owner": {
     "name": "Spotify",
@@ -967,6 +967,22 @@
     {
       "added_at": "2026-07-26 19:49:10",
       "album": {
+        "name": "Something You Do",
+        "url": "https://open.spotify.com/album/5nva0GpwF5LjRvjdNKLOxM"
+      },
+      "artists": [
+        {
+          "name": "Lindsey Lomis",
+          "url": "https://open.spotify.com/artist/7qY2O8bWspXlSwQl5JAkvn"
+        }
+      ],
+      "duration_ms": 199078,
+      "name": "Something You Do",
+      "url": "https://open.spotify.com/track/61G7t6N3nAgdUSCHaKMXSt"
+    },
+    {
+      "added_at": "2026-07-26 19:49:10",
+      "album": {
         "name": "Backflips in a Restaurant (Deluxe)",
         "url": "https://open.spotify.com/album/6dKDh72QTH8hJz3I4WLREI"
       },
@@ -995,22 +1011,6 @@
       "duration_ms": 238319,
       "name": "Moonbeam",
       "url": "https://open.spotify.com/track/6JWYMfs0pJdNrf3b6aP5Xu"
-    },
-    {
-      "added_at": "2026-07-26 19:49:10",
-      "album": {
-        "name": "Something You Do",
-        "url": "https://open.spotify.com/album/5nva0GpwF5LjRvjdNKLOxM"
-      },
-      "artists": [
-        {
-          "name": "Lindsey Lomis",
-          "url": "https://open.spotify.com/artist/7qY2O8bWspXlSwQl5JAkvn"
-        }
-      ],
-      "duration_ms": 199078,
-      "name": "Something You Do",
-      "url": "https://open.spotify.com/track/61G7t6N3nAgdUSCHaKMXSt"
     },
     {
       "added_at": "2026-07-26 19:49:10",

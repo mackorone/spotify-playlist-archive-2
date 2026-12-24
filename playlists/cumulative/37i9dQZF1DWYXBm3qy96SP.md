@@ -4,7 +4,7 @@
 
 > 世界中のロックシーンを彩る話題曲をチェック。Cover: South Arcade
 
-2,467 songs - 6 day 0 hr 20 min
+2,468 songs - 6 day 0 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -599,6 +599,7 @@
 | [Dodging Sunshine \(Fever Dreams\)](https://open.spotify.com/track/1ln5j3zS7KDa4IYHJb2HyN) | [DREAMERS](https://open.spotify.com/artist/1FgsVeOhRYuSw2ghkIXV0A), [Robert DeLong](https://open.spotify.com/artist/42crL07E4WPfVovyUtMpvC) | [Dodging Sunshine \(Fever Dreams\)](https://open.spotify.com/album/44WZJyA2WFQyFoXvczQXGc) | 3:36 | 2023-06-01 | 2023-06-09 |
 | [Dog](https://open.spotify.com/track/1MwBrXBadrxeRBC6wr1aFG) | [Peter McPoland](https://open.spotify.com/artist/23E65IfLBGQv0FBrMwCcG2) | [Piggy](https://open.spotify.com/album/7N3POXqNxFtLe4vSKU137z) | 4:27 | 2023-08-10 | 2023-08-18 |
 | [Dog Song](https://open.spotify.com/track/3X610Y3QXfGMKc5zG45EJ4) | [Dolo Tonight](https://open.spotify.com/artist/3ED1AG2E67Epo3MBFVOFj9) | [Dog Song](https://open.spotify.com/album/05hpBiCDUiQ2R8tmTCLXKl) | 1:43 | 2023-12-07 | 2023-12-15 |
+| [Dogfight](https://open.spotify.com/track/2Vs5hiO0uAIyjNA8r0H1vl) | [Carrie Okay](https://open.spotify.com/artist/5Xcl05w3NMn0R7SEcfIWjT), [salem ilese](https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT), [Alna](https://open.spotify.com/artist/42CbYw1Y9fAdCr6UND2P5f), [LØLØ](https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0) | [Dogfight](https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej) | 2:29 | 2026-12-17 |  |
 | [Dogs](https://open.spotify.com/track/0etXcXbnJcj6xrZIWrgDnv) | [Hitsujibungaku](https://open.spotify.com/artist/6S8w5rLsEwjN21jQeRES0n) | [Dogs](https://open.spotify.com/album/5GBbfSqRtmtx3vqCm75uuC) | 4:56 | 2026-03-26 | 2026-07-29 |
 | [Doll](https://open.spotify.com/track/718j4dLgigKSHiRYiHuhMC) | [Arches](https://open.spotify.com/artist/5ngnmnu2W3UT2C1SEMkIqR) | [Doll](https://open.spotify.com/album/233GhcZaDayKcSfRtx5rW3) | 3:31 | 2024-04-11 | 2024-07-19 |
 | [doll](https://open.spotify.com/track/6tM3TfDXxXWxb6ZACxO897) | [Hitsujibungaku](https://open.spotify.com/artist/6S8w5rLsEwjN21jQeRES0n) | [doll](https://open.spotify.com/album/1Do3N6dQQH4vcRpRoSIjnI) | 3:29 | 2025-09-18 | 2025-10-17 |
@@ -1683,7 +1684,7 @@
 | [PSYCHO KILLER \(featuring Victoria De Angelis\)](https://open.spotify.com/track/0wtV4bNxm87xBX7hdcRkRl) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [PSYCHO KILLER \(featuring Victoria De Angelis\)](https://open.spotify.com/album/3Thd54fS872SfhVe35JckI) | 4:25 | 2023-10-26 | 2023-12-01 |
 | [Pull Me Through](https://open.spotify.com/track/3l6RgZRKf4FfSc2FJlesEL) | [Royal Blood](https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15) | [Pull Me Through](https://open.spotify.com/album/74fPzfR0HUN9IFqgNlB1Ji) | 3:08 | 2023-07-13 | 2023-08-11 |
 | [Pump It Up](https://open.spotify.com/track/5CuRrPva7D9cwZYj2vJhT5) | [Midtown](https://open.spotify.com/artist/5dePEjHD5QEEKixOHXuRRA) | [Pump It Up](https://open.spotify.com/album/4wOR76zRz4baHfAp0Ua2Ek) | 3:25 | 2023-05-04 | 2023-05-12 |
-| [Punched In The Head](https://open.spotify.com/track/5aYGNl8tDxpl5tURCF3UW0) | [Cowboy Hunters](https://open.spotify.com/artist/5GSSYBJxAbpSyj2w2vr5Cp) | [Punched In The Head](https://open.spotify.com/album/62V5yNNUirACiRWOXe4ydI) | 1:58 | 2026-10-08 |  |
+| [Punched In The Head](https://open.spotify.com/track/5aYGNl8tDxpl5tURCF3UW0) | [Cowboy Hunters](https://open.spotify.com/artist/5GSSYBJxAbpSyj2w2vr5Cp) | [Punched In The Head](https://open.spotify.com/album/62V5yNNUirACiRWOXe4ydI) | 1:58 | 2026-10-08 | 2026-12-24 |
 | [Punching Bag](https://open.spotify.com/track/7fudux10sVIxILOocZaHrW) | [Set It Off](https://open.spotify.com/artist/06bDwgCHeMAwhgI8il4Y5k) | [Punching Bag](https://open.spotify.com/album/4KmzB82Fr509bPq87gG1QS) | 2:59 | 2023-03-23 | 2023-05-05 |
 | [Punching the Flowers](https://open.spotify.com/track/56es3ImztwXSwpYmtS6c4A) | [Death Cab for Cutie](https://open.spotify.com/artist/0YrtvWJMgSdVrk3SfNjTbx) | [Punching the Flowers](https://open.spotify.com/album/7M1MydZE4a34uIo3iQrthu) | 3:11 | 2026-04-30 | 2026-06-03 |
 | [Punisher](https://open.spotify.com/track/5bCYvbaEVCEWrGZZONYitY) | [K.Flay](https://open.spotify.com/artist/0pCNk4D3E2xtszsm6hMsWr) | [MONO](https://open.spotify.com/album/3FlWIVe5XsMGNqjAqI70ZM) | 3:14 | 2023-09-15 | 2023-09-22 |

@@ -1,6 +1,6 @@
 {
   "description": "Wyzwania, cele, zadania, spotkania, dedlajny\u2026 ale najpierw kawa.",
-  "num_followers": 113056,
+  "num_followers": 113051,
   "original_name": "... ale najpierw kawa",
   "owner": {
     "name": "Spotify",
@@ -227,26 +227,6 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
-        "name": "AGUA",
-        "url": "https://open.spotify.com/album/5Y5rJEiGpeNsSHCEwgKGIF"
-      },
-      "artists": [
-        {
-          "name": "Maluma",
-          "url": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
-        },
-        {
-          "name": "Shakira",
-          "url": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
-        }
-      ],
-      "duration_ms": 191107,
-      "name": "AGUA",
-      "url": "https://open.spotify.com/track/5UIyNcyxW33PXKyf86GJW9"
-    },
-    {
-      "added_at": "2026-12-11 16:56:07",
-      "album": {
         "name": "Grand Theft Auto VI: Original Score",
         "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF"
       },
@@ -267,6 +247,26 @@
       "duration_ms": 299887,
       "name": "My Only Vice (feat. The Weeknd)",
       "url": "https://open.spotify.com/track/2YzJU1k9F9TSXbN9wGzOTl"
+    },
+    {
+      "added_at": "2026-12-11 16:56:07",
+      "album": {
+        "name": "AGUA",
+        "url": "https://open.spotify.com/album/5Y5rJEiGpeNsSHCEwgKGIF"
+      },
+      "artists": [
+        {
+          "name": "Maluma",
+          "url": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
+        },
+        {
+          "name": "Shakira",
+          "url": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+        }
+      ],
+      "duration_ms": 191107,
+      "name": "AGUA",
+      "url": "https://open.spotify.com/track/5UIyNcyxW33PXKyf86GJW9"
     },
     {
       "added_at": "2026-12-11 16:56:07",
@@ -1039,6 +1039,22 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
+        "name": "Kochanie!",
+        "url": "https://open.spotify.com/album/0qu9Ob1sWLmUYcUfwA81KT"
+      },
+      "artists": [
+        {
+          "name": "Micha\u0142 Szpak",
+          "url": "https://open.spotify.com/artist/4YT4KZPvKUyqgSgtXAJeS4"
+        }
+      ],
+      "duration_ms": 172000,
+      "name": "Kochanie!",
+      "url": "https://open.spotify.com/track/4P8CXaK6JujCRu45IaZu5x"
+    },
+    {
+      "added_at": "2026-12-11 16:56:07",
+      "album": {
         "name": "Nie wszystko z\u0142oto, co si\u0119 \u015bwieci",
         "url": "https://open.spotify.com/album/4O8TGeIiouXQHRCGAuaZ0G"
       },
@@ -1051,26 +1067,6 @@
       "duration_ms": 181770,
       "name": "Nie wszystko z\u0142oto, co si\u0119 \u015bwieci",
       "url": "https://open.spotify.com/track/5LZocXXj5vhNcHzZLGp3VB"
-    },
-    {
-      "added_at": "2026-12-11 16:56:07",
-      "album": {
-        "name": "SPOS\u00d3B",
-        "url": "https://open.spotify.com/album/2hO8mkfUQSuq0wHa4NfB0e"
-      },
-      "artists": [
-        {
-          "name": "Grubson",
-          "url": "https://open.spotify.com/artist/7ChbI909duz2evHDqsYsSa"
-        },
-        {
-          "name": "Kajetan Wolas",
-          "url": "https://open.spotify.com/artist/6tpxFh5TlBxnHzrAfFlCXj"
-        }
-      ],
-      "duration_ms": 193988,
-      "name": "SPOS\u00d3B",
-      "url": "https://open.spotify.com/track/1PRfKvxWbyJiPYMVzddOV9"
     }
   ],
   "unique_name": "... ale najpierw kawa",

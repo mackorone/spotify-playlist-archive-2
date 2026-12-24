@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0cc8YMQWsSzODyTpdVB6mI.md) - [plain]
 
 > To travel between house, deep house and positive vibes for summer !
 
-[Kitsuné Musique](https://open.spotify.com/user/maisonkitsune) - 51,172 likes - 57 songs - 3 hr 23 min
+[Kitsuné Musique](https://open.spotify.com/user/maisonkitsune) - 51,169 likes - 57 songs - 3 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

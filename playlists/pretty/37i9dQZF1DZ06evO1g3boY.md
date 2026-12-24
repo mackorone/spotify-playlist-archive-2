@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1g3boY.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 175,558 likes - 50 songs - 3 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 175,564 likes - 50 songs - 3 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1g3boY.md) - [plain]
 | 49 | [Só Isso](https://open.spotify.com/track/6HWD7W8mDDnSy18GFwuHt7) | [Emicida](https://open.spotify.com/artist/2d9LRvQJnAXRijqIJDDs2K) | [Pra Quem Já Mordeu um Cachorro por Comida Até Que Eu Cheguei Longe](https://open.spotify.com/album/26HxsUCUfYg5xDixUcBjla) | 3:51 |
 | 50 | [Só por Isso Eu Vim](https://open.spotify.com/track/25HtOBkWsZQq5Vkmawxaea) | [Alaíde Costa](https://open.spotify.com/artist/2KkoeJkkFr802J5gPjlRGs), [Emicida](https://open.spotify.com/artist/2d9LRvQJnAXRijqIJDDs2K) | [Só por Isso Eu Vim](https://open.spotify.com/album/2QR20ZVpnxIT5ZiwS9J4Mx) | 3:19 |
 
-Snapshot ID: `ayhsAAAAAAD2lR4Ipe5o1MFVFN4UQu6t`
+Snapshot ID: `ayhsAAAAAAB8TooJhXrLfxoK6clm6Tw/`

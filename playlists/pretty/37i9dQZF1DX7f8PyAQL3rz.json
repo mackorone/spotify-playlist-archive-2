@@ -1,6 +1,6 @@
 {
   "description": "deixa elaaa, deixa ela dan\u00e7ar \ud83c\udde7\ud83c\uddf7 \ud83c\uddef\ud83c\uddf2",
-  "num_followers": 1420665,
+  "num_followers": 1420561,
   "original_name": "creme",
   "owner": {
     "name": "Spotify",
@@ -731,6 +731,22 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
+        "name": "Bad Lion",
+        "url": "https://open.spotify.com/album/2UogjCEGDKX6Hi2ZQezwMk"
+      },
+      "artists": [
+        {
+          "name": "Red Lion",
+          "url": "https://open.spotify.com/artist/1CVi4dMBerAVL39oXop5fS"
+        }
+      ],
+      "duration_ms": 177931,
+      "name": "Rihanna Rio",
+      "url": "https://open.spotify.com/track/3lwzOyVCUBhOB1Y0fIz0i7"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
         "name": "Papatunes & Friends",
         "url": "https://open.spotify.com/album/6rEMpRdRwEgjL18EvpHhzZ"
       },
@@ -763,18 +779,18 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
-        "name": "Bad Lion",
-        "url": "https://open.spotify.com/album/2UogjCEGDKX6Hi2ZQezwMk"
+        "name": "Fuso (Live Video)",
+        "url": "https://open.spotify.com/album/2nz1nxfjdNj9glQo2x7Ee1"
       },
       "artists": [
         {
-          "name": "Red Lion",
-          "url": "https://open.spotify.com/artist/1CVi4dMBerAVL39oXop5fS"
+          "name": "Duquesa",
+          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
         }
       ],
-      "duration_ms": 177931,
-      "name": "Rihanna Rio",
-      "url": "https://open.spotify.com/track/3lwzOyVCUBhOB1Y0fIz0i7"
+      "duration_ms": 184340,
+      "name": "Fuso - Live Video",
+      "url": "https://open.spotify.com/track/1n82XCje65LKbtER78qF0Y"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -799,22 +815,6 @@
       "duration_ms": 162113,
       "name": "FLOW",
       "url": "https://open.spotify.com/track/2fpZGEohu6WjY23OtvsYue"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "Fuso (Live Video)",
-        "url": "https://open.spotify.com/album/2nz1nxfjdNj9glQo2x7Ee1"
-      },
-      "artists": [
-        {
-          "name": "Duquesa",
-          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
-        }
-      ],
-      "duration_ms": 184340,
-      "name": "Fuso - Live Video",
-      "url": "https://open.spotify.com/track/1n82XCje65LKbtER78qF0Y"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -971,6 +971,34 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
+        "name": "SymSesh #002 - Piranha Sexy",
+        "url": "https://open.spotify.com/album/2RQwkWvVhr4xfoWcWbLnFs"
+      },
+      "artists": [
+        {
+          "name": "Fontes",
+          "url": "https://open.spotify.com/artist/0TcujpNyXBNScchl8oh06P"
+        },
+        {
+          "name": "tarisiix",
+          "url": "https://open.spotify.com/artist/4b5I4xEeXjnhiWqMFQU3Si"
+        },
+        {
+          "name": "Batista",
+          "url": "https://open.spotify.com/artist/5P7LznAMG6vFpraIIoE3qp"
+        },
+        {
+          "name": "SYMSESH",
+          "url": "https://open.spotify.com/artist/2HSd4mxyhiYrKnMkluyjV4"
+        }
+      ],
+      "duration_ms": 120000,
+      "name": "SymSesh #002 - Piranha Sexy",
+      "url": "https://open.spotify.com/track/1tvYxnTEjDSpVwlvRCUdyV"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
         "name": "EU TE BUSCO \u00c0S 6",
         "url": "https://open.spotify.com/album/5fnWHCNRiUMvTEIx8ByJYC"
       },
@@ -1011,34 +1039,6 @@
       "duration_ms": 221538,
       "name": "FREQU\u00caNCIA",
       "url": "https://open.spotify.com/track/3yEMsxcXJrKGJMcYxvKQUE"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "SymSesh #002 - Piranha Sexy",
-        "url": "https://open.spotify.com/album/2RQwkWvVhr4xfoWcWbLnFs"
-      },
-      "artists": [
-        {
-          "name": "Fontes",
-          "url": "https://open.spotify.com/artist/0TcujpNyXBNScchl8oh06P"
-        },
-        {
-          "name": "tarisiix",
-          "url": "https://open.spotify.com/artist/4b5I4xEeXjnhiWqMFQU3Si"
-        },
-        {
-          "name": "Batista",
-          "url": "https://open.spotify.com/artist/5P7LznAMG6vFpraIIoE3qp"
-        },
-        {
-          "name": "SYMSESH",
-          "url": "https://open.spotify.com/artist/2HSd4mxyhiYrKnMkluyjV4"
-        }
-      ],
-      "duration_ms": 120000,
-      "name": "SymSesh #002 - Piranha Sexy",
-      "url": "https://open.spotify.com/track/1tvYxnTEjDSpVwlvRCUdyV"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -1239,6 +1239,30 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
+        "name": "MUSICAS PARA ELEVADOR",
+        "url": "https://open.spotify.com/album/1jFa66HKY5ddl2UGR9Y1pG"
+      },
+      "artists": [
+        {
+          "name": "Baby T",
+          "url": "https://open.spotify.com/artist/5dv1JeruTM0jHepHgHxqTf"
+        },
+        {
+          "name": "137 Records",
+          "url": "https://open.spotify.com/artist/77v0PQBtyhbSpuDysJA7Qb"
+        },
+        {
+          "name": "808 Luke",
+          "url": "https://open.spotify.com/artist/2keoDDeLnCh60v17ZQf7sa"
+        }
+      ],
+      "duration_ms": 161856,
+      "name": "MARTINA",
+      "url": "https://open.spotify.com/track/2QOxeIlhFvLyIwQvkoeznG"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
         "name": "Nas Ruas Vol.1",
         "url": "https://open.spotify.com/album/1VxGiWbMN5McWZZERHcF0j"
       },
@@ -1263,30 +1287,6 @@
       "duration_ms": 146060,
       "name": "Praiou",
       "url": "https://open.spotify.com/track/5fXT2P9gOQpzAX1nSaFxQO"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "MUSICAS PARA ELEVADOR",
-        "url": "https://open.spotify.com/album/1jFa66HKY5ddl2UGR9Y1pG"
-      },
-      "artists": [
-        {
-          "name": "Baby T",
-          "url": "https://open.spotify.com/artist/5dv1JeruTM0jHepHgHxqTf"
-        },
-        {
-          "name": "137 Records",
-          "url": "https://open.spotify.com/artist/77v0PQBtyhbSpuDysJA7Qb"
-        },
-        {
-          "name": "808 Luke",
-          "url": "https://open.spotify.com/artist/2keoDDeLnCh60v17ZQf7sa"
-        }
-      ],
-      "duration_ms": 161856,
-      "name": "MARTINA",
-      "url": "https://open.spotify.com/track/2QOxeIlhFvLyIwQvkoeznG"
     },
     {
       "added_at": "2026-12-11 03:01:49",
@@ -1343,6 +1343,34 @@
     {
       "added_at": "2026-12-11 03:01:49",
       "album": {
+        "name": "BAILA IGUAL VINI",
+        "url": "https://open.spotify.com/album/2dq5BaKXGJDum1p169N8vM"
+      },
+      "artists": [
+        {
+          "name": "Arthurzim",
+          "url": "https://open.spotify.com/artist/60chcKrdgEA7TZbi4fWVri"
+        },
+        {
+          "name": "3X",
+          "url": "https://open.spotify.com/artist/46VTErrP5GnZwq602AEVLp"
+        },
+        {
+          "name": "OLIE",
+          "url": "https://open.spotify.com/artist/3lhjMeQAJL0YU6Hc4MGPTl"
+        },
+        {
+          "name": "JHXW",
+          "url": "https://open.spotify.com/artist/6DsMACWhJ5AgWLkZA2f5BV"
+        }
+      ],
+      "duration_ms": 160718,
+      "name": "BAILA IGUAL VINI",
+      "url": "https://open.spotify.com/track/4GNQdhAwDz6Qv1Wa8Lx6zH"
+    },
+    {
+      "added_at": "2026-12-11 03:01:49",
+      "album": {
         "name": "Escolhas",
         "url": "https://open.spotify.com/album/1a6S7FW7Qh1xBYVsXEH34S"
       },
@@ -1371,34 +1399,6 @@
       "duration_ms": 181079,
       "name": "Escolhas",
       "url": "https://open.spotify.com/track/1Mr9eFlc36B0geFXvVvNEA"
-    },
-    {
-      "added_at": "2026-12-11 03:01:49",
-      "album": {
-        "name": "BAILA IGUAL VINI",
-        "url": "https://open.spotify.com/album/2dq5BaKXGJDum1p169N8vM"
-      },
-      "artists": [
-        {
-          "name": "Arthurzim",
-          "url": "https://open.spotify.com/artist/60chcKrdgEA7TZbi4fWVri"
-        },
-        {
-          "name": "3X",
-          "url": "https://open.spotify.com/artist/46VTErrP5GnZwq602AEVLp"
-        },
-        {
-          "name": "OLIE",
-          "url": "https://open.spotify.com/artist/3lhjMeQAJL0YU6Hc4MGPTl"
-        },
-        {
-          "name": "JHXW",
-          "url": "https://open.spotify.com/artist/6DsMACWhJ5AgWLkZA2f5BV"
-        }
-      ],
-      "duration_ms": 160718,
-      "name": "BAILA IGUAL VINI",
-      "url": "https://open.spotify.com/track/4GNQdhAwDz6Qv1Wa8Lx6zH"
     },
     {
       "added_at": "2026-12-11 03:01:49",

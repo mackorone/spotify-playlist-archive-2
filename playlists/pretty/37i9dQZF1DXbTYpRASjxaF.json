@@ -1,6 +1,6 @@
 {
   "description": "copos pro alto, cada um com o seu. Foto: Oklin",
-  "num_followers": 137870,
+  "num_followers": 137871,
   "original_name": "Cop\u00e3o na M\u00e3o",
   "owner": {
     "name": "Spotify",
@@ -391,6 +391,30 @@
     {
       "added_at": "2026-12-11 13:28:47",
       "album": {
+        "name": "SUA FAVORITA",
+        "url": "https://open.spotify.com/album/1307xU8fubUQzLFHRnlJ3e"
+      },
+      "artists": [
+        {
+          "name": "BUDAH",
+          "url": "https://open.spotify.com/artist/08zSkHjCY3ypH4gdBVHWgO"
+        },
+        {
+          "name": "AJULLIACOSTA",
+          "url": "https://open.spotify.com/artist/0eHkGhhUyp3LZdtZjaA8gd"
+        },
+        {
+          "name": "Franco, The Sir!",
+          "url": "https://open.spotify.com/artist/2dSdEXb846NGEN95MkLTYU"
+        }
+      ],
+      "duration_ms": 153191,
+      "name": "SUA FAVORITA",
+      "url": "https://open.spotify.com/track/4M4gvIsQmAZTRyfrFwnkIA"
+    },
+    {
+      "added_at": "2026-12-11 13:28:47",
+      "album": {
         "name": "Donas do Plaque",
         "url": "https://open.spotify.com/album/42Ni9CX6XB5OuteqOIjG6L"
       },
@@ -415,30 +439,6 @@
       "duration_ms": 242352,
       "name": "Donas do Plaque",
       "url": "https://open.spotify.com/track/0mdytA1LWltYL5LPzE3ltU"
-    },
-    {
-      "added_at": "2026-12-11 13:28:47",
-      "album": {
-        "name": "SUA FAVORITA",
-        "url": "https://open.spotify.com/album/1307xU8fubUQzLFHRnlJ3e"
-      },
-      "artists": [
-        {
-          "name": "BUDAH",
-          "url": "https://open.spotify.com/artist/08zSkHjCY3ypH4gdBVHWgO"
-        },
-        {
-          "name": "AJULLIACOSTA",
-          "url": "https://open.spotify.com/artist/0eHkGhhUyp3LZdtZjaA8gd"
-        },
-        {
-          "name": "Franco, The Sir!",
-          "url": "https://open.spotify.com/artist/2dSdEXb846NGEN95MkLTYU"
-        }
-      ],
-      "duration_ms": 153191,
-      "name": "SUA FAVORITA",
-      "url": "https://open.spotify.com/track/4M4gvIsQmAZTRyfrFwnkIA"
     },
     {
       "added_at": "2026-12-11 13:28:47",
@@ -835,26 +835,22 @@
     {
       "added_at": "2026-12-11 13:28:47",
       "album": {
-        "name": "Mentiras pro KayG",
-        "url": "https://open.spotify.com/album/7bx8HbegrAyZtelJIDAK94"
+        "name": "NOITE DE ENTRETENIMENTO",
+        "url": "https://open.spotify.com/album/3wxZmiRdtoNOBwt30ouH6u"
       },
       "artists": [
         {
-          "name": "KayG",
-          "url": "https://open.spotify.com/artist/23FGpj6N9wtORIuMoXu9Uk"
+          "name": "Yuri Redicopa",
+          "url": "https://open.spotify.com/artist/0pVJXCGsBydS7rq0R4w4hm"
         },
         {
-          "name": "Boaventura",
-          "url": "https://open.spotify.com/artist/0HNv7LfoPFCBtfdeiFIXPe"
-        },
-        {
-          "name": "Tevito",
-          "url": "https://open.spotify.com/artist/6CWmfPTRsOY4dVgOjaMimf"
+          "name": "wBoy",
+          "url": "https://open.spotify.com/artist/6IGiSwB4WOac9EkGQMTNRI"
         }
       ],
-      "duration_ms": 195555,
-      "name": "Mentiras pro kayg",
-      "url": "https://open.spotify.com/track/7AKo34ACJn6fAdmHNOPdHV"
+      "duration_ms": 93105,
+      "name": "NOITE DE ENTRETENIMENTO",
+      "url": "https://open.spotify.com/track/17xUUwXGJAF8FLi25thYcP"
     },
     {
       "added_at": "2026-12-11 13:28:47",
@@ -879,22 +875,26 @@
     {
       "added_at": "2026-12-11 13:28:47",
       "album": {
-        "name": "NOITE DE ENTRETENIMENTO",
-        "url": "https://open.spotify.com/album/3wxZmiRdtoNOBwt30ouH6u"
+        "name": "Mentiras pro KayG",
+        "url": "https://open.spotify.com/album/7bx8HbegrAyZtelJIDAK94"
       },
       "artists": [
         {
-          "name": "Yuri Redicopa",
-          "url": "https://open.spotify.com/artist/0pVJXCGsBydS7rq0R4w4hm"
+          "name": "KayG",
+          "url": "https://open.spotify.com/artist/23FGpj6N9wtORIuMoXu9Uk"
         },
         {
-          "name": "wBoy",
-          "url": "https://open.spotify.com/artist/6IGiSwB4WOac9EkGQMTNRI"
+          "name": "Boaventura",
+          "url": "https://open.spotify.com/artist/0HNv7LfoPFCBtfdeiFIXPe"
+        },
+        {
+          "name": "Tevito",
+          "url": "https://open.spotify.com/artist/6CWmfPTRsOY4dVgOjaMimf"
         }
       ],
-      "duration_ms": 93105,
-      "name": "NOITE DE ENTRETENIMENTO",
-      "url": "https://open.spotify.com/track/17xUUwXGJAF8FLi25thYcP"
+      "duration_ms": 195555,
+      "name": "Mentiras pro kayg",
+      "url": "https://open.spotify.com/track/7AKo34ACJn6fAdmHNOPdHV"
     },
     {
       "added_at": "2026-12-11 13:28:47",
@@ -983,30 +983,6 @@
     {
       "added_at": "2026-12-11 13:28:47",
       "album": {
-        "name": "Na Rlk da Pj / Tormento dos Boys (Vol. 1 & 2)",
-        "url": "https://open.spotify.com/album/4dFSmrGd7ug8llnGKgA88e"
-      },
-      "artists": [
-        {
-          "name": "MC Vinny",
-          "url": "https://open.spotify.com/artist/0dNyaMJp0r9zBYG86JgRDI"
-        },
-        {
-          "name": "Mc Luanna",
-          "url": "https://open.spotify.com/artist/6VpdTQWCRE01WVoEuby2a6"
-        },
-        {
-          "name": "Bomfino",
-          "url": "https://open.spotify.com/artist/4husm50pr6Alqw34LaHzGl"
-        }
-      ],
-      "duration_ms": 173850,
-      "name": "De Ponta a Ponta",
-      "url": "https://open.spotify.com/track/6fOf4fzG755OAAaknPIavi"
-    },
-    {
-      "added_at": "2026-12-11 13:28:47",
-      "album": {
         "name": "Permita-se",
         "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
       },
@@ -1027,6 +1003,30 @@
       "duration_ms": 149538,
       "name": "Papo de Signo",
       "url": "https://open.spotify.com/track/6zcrlroHEsdgNRx4hR68v6"
+    },
+    {
+      "added_at": "2026-12-11 13:28:47",
+      "album": {
+        "name": "Na Rlk da Pj / Tormento dos Boys (Vol. 1 & 2)",
+        "url": "https://open.spotify.com/album/4dFSmrGd7ug8llnGKgA88e"
+      },
+      "artists": [
+        {
+          "name": "MC Vinny",
+          "url": "https://open.spotify.com/artist/0dNyaMJp0r9zBYG86JgRDI"
+        },
+        {
+          "name": "Mc Luanna",
+          "url": "https://open.spotify.com/artist/6VpdTQWCRE01WVoEuby2a6"
+        },
+        {
+          "name": "Bomfino",
+          "url": "https://open.spotify.com/artist/4husm50pr6Alqw34LaHzGl"
+        }
+      ],
+      "duration_ms": 173850,
+      "name": "De Ponta a Ponta",
+      "url": "https://open.spotify.com/track/6fOf4fzG755OAAaknPIavi"
     },
     {
       "added_at": "2026-12-11 13:28:47",

@@ -1,6 +1,6 @@
 {
   "description": "The sound of the underground. Cover: Gallows",
-  "num_followers": 483467,
+  "num_followers": 483424,
   "original_name": "The Pit",
   "owner": {
     "name": "Spotify",
@@ -551,6 +551,22 @@
     {
       "added_at": "2026-12-21 00:00:06",
       "album": {
+        "name": "Eye Of The Storm",
+        "url": "https://open.spotify.com/album/6U8HnZ70DQygqtvm98RAxp"
+      },
+      "artists": [
+        {
+          "name": "Five Finger Death Punch",
+          "url": "https://open.spotify.com/artist/5t28BP42x2axFnqOOMg3CM"
+        }
+      ],
+      "duration_ms": 195161,
+      "name": "Eye Of The Storm",
+      "url": "https://open.spotify.com/track/6bdtZqgRGJzN2Rb7alYCeZ"
+    },
+    {
+      "added_at": "2026-12-21 00:00:06",
+      "album": {
         "name": "fangs!! (feat. Jacob Charlton)",
         "url": "https://open.spotify.com/album/6I2I9MQKAia21pTz5SparO"
       },
@@ -567,22 +583,6 @@
       "duration_ms": 233426,
       "name": "fangs!! (feat. Jacob Charlton)",
       "url": "https://open.spotify.com/track/0QzSO1N189wfc4XYHUZg3w"
-    },
-    {
-      "added_at": "2026-12-21 00:00:06",
-      "album": {
-        "name": "Eye Of The Storm",
-        "url": "https://open.spotify.com/album/6U8HnZ70DQygqtvm98RAxp"
-      },
-      "artists": [
-        {
-          "name": "Five Finger Death Punch",
-          "url": "https://open.spotify.com/artist/5t28BP42x2axFnqOOMg3CM"
-        }
-      ],
-      "duration_ms": 195161,
-      "name": "Eye Of The Storm",
-      "url": "https://open.spotify.com/track/6bdtZqgRGJzN2Rb7alYCeZ"
     },
     {
       "added_at": "2026-12-21 00:00:06",
@@ -651,22 +651,6 @@
     {
       "added_at": "2026-12-21 00:00:06",
       "album": {
-        "name": "UNWANTED",
-        "url": "https://open.spotify.com/album/25RVSt8ZWQSJJ83j9RvfxL"
-      },
-      "artists": [
-        {
-          "name": "thrown",
-          "url": "https://open.spotify.com/artist/5eBCPtU2iPbzuMRre9BePt"
-        }
-      ],
-      "duration_ms": 114140,
-      "name": "don't be fooled",
-      "url": "https://open.spotify.com/track/6U2dmcIOpqRHPIW2UeqXb3"
-    },
-    {
-      "added_at": "2026-12-21 00:00:06",
-      "album": {
         "name": "Death To Something",
         "url": "https://open.spotify.com/album/4PiPObaFqaRSOgRaknNrJ6"
       },
@@ -679,6 +663,22 @@
       "duration_ms": 195818,
       "name": "Chains",
       "url": "https://open.spotify.com/track/5jnXvYY1Ppwf8uAXClMvsp"
+    },
+    {
+      "added_at": "2026-12-21 00:00:06",
+      "album": {
+        "name": "UNWANTED",
+        "url": "https://open.spotify.com/album/25RVSt8ZWQSJJ83j9RvfxL"
+      },
+      "artists": [
+        {
+          "name": "thrown",
+          "url": "https://open.spotify.com/artist/5eBCPtU2iPbzuMRre9BePt"
+        }
+      ],
+      "duration_ms": 114140,
+      "name": "don't be fooled",
+      "url": "https://open.spotify.com/track/6U2dmcIOpqRHPIW2UeqXb3"
     },
     {
       "added_at": "2026-12-21 00:00:06",
@@ -779,22 +779,6 @@
     {
       "added_at": "2026-12-21 00:00:06",
       "album": {
-        "name": "Graceless",
-        "url": "https://open.spotify.com/album/1wuUydn2HW0pnmQnTFNJtL"
-      },
-      "artists": [
-        {
-          "name": "Suicide Silence",
-          "url": "https://open.spotify.com/artist/6HZr7Fs2VfV1PYHIwo8Ylc"
-        }
-      ],
-      "duration_ms": 167470,
-      "name": "Cursed Since Birth",
-      "url": "https://open.spotify.com/track/12ZqLRhJ73zanzXjf8ae6e"
-    },
-    {
-      "added_at": "2026-12-21 00:00:06",
-      "album": {
         "name": "Crocodile Tears",
         "url": "https://open.spotify.com/album/2kwVPnmtUElXnNnEI8CkKG"
       },
@@ -807,6 +791,22 @@
       "duration_ms": 197001,
       "name": "Crocodile Tears",
       "url": "https://open.spotify.com/track/61VUDeW18eWtAkF88OBC1V"
+    },
+    {
+      "added_at": "2026-12-21 00:00:06",
+      "album": {
+        "name": "Graceless",
+        "url": "https://open.spotify.com/album/1wuUydn2HW0pnmQnTFNJtL"
+      },
+      "artists": [
+        {
+          "name": "Suicide Silence",
+          "url": "https://open.spotify.com/artist/6HZr7Fs2VfV1PYHIwo8Ylc"
+        }
+      ],
+      "duration_ms": 167470,
+      "name": "Cursed Since Birth",
+      "url": "https://open.spotify.com/track/12ZqLRhJ73zanzXjf8ae6e"
     },
     {
       "added_at": "2026-12-21 00:00:06",
@@ -1099,22 +1099,6 @@
     {
       "added_at": "2026-12-21 00:00:06",
       "album": {
-        "name": "Bring You Back",
-        "url": "https://open.spotify.com/album/1PFGGX3O52cyWPRneJHoK6"
-      },
-      "artists": [
-        {
-          "name": "Oceans Ate Alaska",
-          "url": "https://open.spotify.com/artist/48zUWAXpgEXfpttz23pCNQ"
-        }
-      ],
-      "duration_ms": 224000,
-      "name": "Bring You Back",
-      "url": "https://open.spotify.com/track/6X26YFr9c2xFILZ1QXjL5E"
-    },
-    {
-      "added_at": "2026-12-21 00:00:06",
-      "album": {
         "name": "Precinct 3 / Scavenger",
         "url": "https://open.spotify.com/album/3zPrUvKsKqARv9v1UOzS1d"
       },
@@ -1127,6 +1111,22 @@
       "duration_ms": 196906,
       "name": "Precinct 3",
       "url": "https://open.spotify.com/track/7CVKE0c9CI9mGi6wlY2jka"
+    },
+    {
+      "added_at": "2026-12-21 00:00:06",
+      "album": {
+        "name": "Bring You Back",
+        "url": "https://open.spotify.com/album/1PFGGX3O52cyWPRneJHoK6"
+      },
+      "artists": [
+        {
+          "name": "Oceans Ate Alaska",
+          "url": "https://open.spotify.com/artist/48zUWAXpgEXfpttz23pCNQ"
+        }
+      ],
+      "duration_ms": 224000,
+      "name": "Bring You Back",
+      "url": "https://open.spotify.com/track/6X26YFr9c2xFILZ1QXjL5E"
     },
     {
       "added_at": "2026-12-21 00:00:06",
@@ -1211,22 +1211,6 @@
     {
       "added_at": "2026-12-21 00:00:06",
       "album": {
-        "name": "Landfall",
-        "url": "https://open.spotify.com/album/4m7ho0oxRsgEnqMFPBIHdE"
-      },
-      "artists": [
-        {
-          "name": "Wage War",
-          "url": "https://open.spotify.com/artist/6bu7CtcOMWcS0BMq7snHW6"
-        }
-      ],
-      "duration_ms": 222418,
-      "name": "Landfall",
-      "url": "https://open.spotify.com/track/4mMItGEzQyEX7kZ6q2uUYd"
-    },
-    {
-      "added_at": "2026-12-21 00:00:06",
-      "album": {
         "name": "FULLY LXADED",
         "url": "https://open.spotify.com/album/6URJuWpCOT0okUKmzBBoK7"
       },
@@ -1239,6 +1223,22 @@
       "duration_ms": 174000,
       "name": "FULLY LXADED",
       "url": "https://open.spotify.com/track/6PlglMPBAatGSSGORRnmHA"
+    },
+    {
+      "added_at": "2026-12-21 00:00:06",
+      "album": {
+        "name": "Landfall",
+        "url": "https://open.spotify.com/album/4m7ho0oxRsgEnqMFPBIHdE"
+      },
+      "artists": [
+        {
+          "name": "Wage War",
+          "url": "https://open.spotify.com/artist/6bu7CtcOMWcS0BMq7snHW6"
+        }
+      ],
+      "duration_ms": 222418,
+      "name": "Landfall",
+      "url": "https://open.spotify.com/track/4mMItGEzQyEX7kZ6q2uUYd"
     },
     {
       "added_at": "2026-12-21 00:00:06",
@@ -1263,22 +1263,6 @@
     {
       "added_at": "2026-12-21 00:00:06",
       "album": {
-        "name": "Wheel",
-        "url": "https://open.spotify.com/album/1C6Aj4KUtw0DjICsm4bVpr"
-      },
-      "artists": [
-        {
-          "name": "Narrow Head",
-          "url": "https://open.spotify.com/artist/4g6ODwOQYRZLsP89kEoBIu"
-        }
-      ],
-      "duration_ms": 254346,
-      "name": "Wheel",
-      "url": "https://open.spotify.com/track/27acAqEh3ELyZzJSh0RWd3"
-    },
-    {
-      "added_at": "2026-12-21 00:00:06",
-      "album": {
         "name": "Without You",
         "url": "https://open.spotify.com/album/7ggUOoHHp1e55mCzrPkFb9"
       },
@@ -1291,6 +1275,22 @@
       "duration_ms": 245148,
       "name": "Without You",
       "url": "https://open.spotify.com/track/70ylRIQ5Hkz8CUPd0gfnLi"
+    },
+    {
+      "added_at": "2026-12-21 00:00:06",
+      "album": {
+        "name": "Wheel",
+        "url": "https://open.spotify.com/album/1C6Aj4KUtw0DjICsm4bVpr"
+      },
+      "artists": [
+        {
+          "name": "Narrow Head",
+          "url": "https://open.spotify.com/artist/4g6ODwOQYRZLsP89kEoBIu"
+        }
+      ],
+      "duration_ms": 254346,
+      "name": "Wheel",
+      "url": "https://open.spotify.com/track/27acAqEh3ELyZzJSh0RWd3"
     },
     {
       "added_at": "2026-12-21 00:00:06",
@@ -1311,22 +1311,6 @@
     {
       "added_at": "2026-12-21 00:00:06",
       "album": {
-        "name": "Zero Day",
-        "url": "https://open.spotify.com/album/2026dnWlENNtXR8ze8vWDV"
-      },
-      "artists": [
-        {
-          "name": "Ghostemane",
-          "url": "https://open.spotify.com/artist/3uL4UpqShC4p2x1dJutoRW"
-        }
-      ],
-      "duration_ms": 145129,
-      "name": "Zero Day",
-      "url": "https://open.spotify.com/track/66D8mKcsfB1mzeVPTzKfav"
-    },
-    {
-      "added_at": "2026-12-21 00:00:06",
-      "album": {
         "name": "Nerv(e)",
         "url": "https://open.spotify.com/album/4PTPoytSPlZZSwWTlXwFLF"
       },
@@ -1339,6 +1323,22 @@
       "duration_ms": 159000,
       "name": "Nerv(e)",
       "url": "https://open.spotify.com/track/37SHR6iwSXTQ6zPtQluxDD"
+    },
+    {
+      "added_at": "2026-12-21 00:00:06",
+      "album": {
+        "name": "Zero Day",
+        "url": "https://open.spotify.com/album/2026dnWlENNtXR8ze8vWDV"
+      },
+      "artists": [
+        {
+          "name": "Ghostemane",
+          "url": "https://open.spotify.com/artist/3uL4UpqShC4p2x1dJutoRW"
+        }
+      ],
+      "duration_ms": 145129,
+      "name": "Zero Day",
+      "url": "https://open.spotify.com/track/66D8mKcsfB1mzeVPTzKfav"
     },
     {
       "added_at": "2026-12-21 00:00:06",
@@ -1359,22 +1359,6 @@
     {
       "added_at": "2026-12-21 00:00:06",
       "album": {
-        "name": "Song Of The Swamp",
-        "url": "https://open.spotify.com/album/7jx0RyYXimNfJDm7ohjIUN"
-      },
-      "artists": [
-        {
-          "name": "Wage War",
-          "url": "https://open.spotify.com/artist/6bu7CtcOMWcS0BMq7snHW6"
-        }
-      ],
-      "duration_ms": 198118,
-      "name": "Song Of The Swamp",
-      "url": "https://open.spotify.com/track/3nImaje8npYkUGZG4AQlc4"
-    },
-    {
-      "added_at": "2026-12-21 00:00:06",
-      "album": {
         "name": "Shadow",
         "url": "https://open.spotify.com/album/2hd231cssl94Wx2seSvy3V"
       },
@@ -1387,6 +1371,22 @@
       "duration_ms": 262784,
       "name": "Shadow",
       "url": "https://open.spotify.com/track/77azOBV68Xo1X7Vy4dHEXU"
+    },
+    {
+      "added_at": "2026-12-21 00:00:06",
+      "album": {
+        "name": "Song Of The Swamp",
+        "url": "https://open.spotify.com/album/7jx0RyYXimNfJDm7ohjIUN"
+      },
+      "artists": [
+        {
+          "name": "Wage War",
+          "url": "https://open.spotify.com/artist/6bu7CtcOMWcS0BMq7snHW6"
+        }
+      ],
+      "duration_ms": 198118,
+      "name": "Song Of The Swamp",
+      "url": "https://open.spotify.com/track/3nImaje8npYkUGZG4AQlc4"
     },
     {
       "added_at": "2026-12-21 00:00:06",
@@ -1443,22 +1443,6 @@
     {
       "added_at": "2026-12-21 00:00:06",
       "album": {
-        "name": "Sweet Dreams",
-        "url": "https://open.spotify.com/album/34OnONyHRuXR8rZOd9wg4D"
-      },
-      "artists": [
-        {
-          "name": "Wage War",
-          "url": "https://open.spotify.com/artist/6bu7CtcOMWcS0BMq7snHW6"
-        }
-      ],
-      "duration_ms": 187460,
-      "name": "Sweet Dreams",
-      "url": "https://open.spotify.com/track/4QNZw2JBmrL4FSVIqvgNpd"
-    },
-    {
-      "added_at": "2026-12-21 00:00:06",
-      "album": {
         "name": "Growing Different Limbs",
         "url": "https://open.spotify.com/album/7i41p72B1O46TVAit3eZB0"
       },
@@ -1479,6 +1463,42 @@
       "duration_ms": 200287,
       "name": "Growing Different Limbs",
       "url": "https://open.spotify.com/track/2Kh9Wt5b0rMjTfX0JSARGA"
+    },
+    {
+      "added_at": "2026-12-21 00:00:06",
+      "album": {
+        "name": "Sweet Dreams",
+        "url": "https://open.spotify.com/album/34OnONyHRuXR8rZOd9wg4D"
+      },
+      "artists": [
+        {
+          "name": "Wage War",
+          "url": "https://open.spotify.com/artist/6bu7CtcOMWcS0BMq7snHW6"
+        }
+      ],
+      "duration_ms": 187460,
+      "name": "Sweet Dreams",
+      "url": "https://open.spotify.com/track/4QNZw2JBmrL4FSVIqvgNpd"
+    },
+    {
+      "added_at": "2026-12-21 00:00:06",
+      "album": {
+        "name": "Kill Me First",
+        "url": "https://open.spotify.com/album/2SAoqo4aCJO8wshF6Lf1dX"
+      },
+      "artists": [
+        {
+          "name": "The Ghost Inside",
+          "url": "https://open.spotify.com/artist/6kQB2RN7WwryMdJ1MoQh1E"
+        },
+        {
+          "name": "Lakeview",
+          "url": "https://open.spotify.com/artist/4m7IOKt2QRPsoHJSWBmeZD"
+        }
+      ],
+      "duration_ms": 187464,
+      "name": "Kill Me First",
+      "url": "https://open.spotify.com/track/1mFvTywPa4teyAeo9frqAY"
     },
     {
       "added_at": "2026-12-21 00:00:06",
@@ -1515,22 +1535,18 @@
     {
       "added_at": "2026-12-21 00:00:06",
       "album": {
-        "name": "Kill Me First",
-        "url": "https://open.spotify.com/album/2SAoqo4aCJO8wshF6Lf1dX"
+        "name": "Night Whispers & Shining Lights",
+        "url": "https://open.spotify.com/album/3hfTkcKLG1sSLQhjKW6tq2"
       },
       "artists": [
         {
-          "name": "The Ghost Inside",
-          "url": "https://open.spotify.com/artist/6kQB2RN7WwryMdJ1MoQh1E"
-        },
-        {
-          "name": "Lakeview",
-          "url": "https://open.spotify.com/artist/4m7IOKt2QRPsoHJSWBmeZD"
+          "name": "Soilwork",
+          "url": "https://open.spotify.com/artist/7wqP36o9lqWteOCxBnXlwx"
         }
       ],
-      "duration_ms": 187464,
-      "name": "Kill Me First",
-      "url": "https://open.spotify.com/track/1mFvTywPa4teyAeo9frqAY"
+      "duration_ms": 232213,
+      "name": "Night Whispers & Shining Lights",
+      "url": "https://open.spotify.com/track/38uBpv9HZwZf93FJNY3eEi"
     },
     {
       "added_at": "2026-12-21 00:00:06",
@@ -1547,22 +1563,6 @@
       "duration_ms": 237384,
       "name": "If Not Now, When",
       "url": "https://open.spotify.com/track/1wVwPtygptewuftXzfsBYc"
-    },
-    {
-      "added_at": "2026-12-21 00:00:06",
-      "album": {
-        "name": "Night Whispers & Shining Lights",
-        "url": "https://open.spotify.com/album/3hfTkcKLG1sSLQhjKW6tq2"
-      },
-      "artists": [
-        {
-          "name": "Soilwork",
-          "url": "https://open.spotify.com/artist/7wqP36o9lqWteOCxBnXlwx"
-        }
-      ],
-      "duration_ms": 232213,
-      "name": "Night Whispers & Shining Lights",
-      "url": "https://open.spotify.com/track/38uBpv9HZwZf93FJNY3eEi"
     },
     {
       "added_at": "2026-12-21 00:00:06",

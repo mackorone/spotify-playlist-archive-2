@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3S03NWbWkrR1e7DPH9rf9Z.md) - [plain]
 
 > BIG ROOM NEVER DIES \- big room \- bigroom \- bigroom songs \- big room music \- festival music \- future rave songs \- big room dance \- party music \- mainstage songs \- mainstage music \- rave songs \- new edm \- edm songs
 
-[Revealed Recordings](https://open.spotify.com/user/revealedrec) - 210,859 likes - 200 songs - 9 hr 29 min
+[Revealed Recordings](https://open.spotify.com/user/revealedrec) - 210,845 likes - 200 songs - 9 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/3S03NWbWkrR1e7DPH9rf9Z.md) - [plain]
 | 199 | [Brighter](https://open.spotify.com/track/2FmQv4uDrTBw9Hor1dCdBb) | [Domeno](https://open.spotify.com/artist/7yMAFCnx0clryFBMwaQI3Y) | [Brighter](https://open.spotify.com/album/4HWqkhmqLAfLJCuy2mS1tz) | 3:00 |
 | 200 | [Explode](https://open.spotify.com/track/04ErJiS734u76JgX5JQayC) | [Dimitri Vegas & Like Mike](https://open.spotify.com/artist/73jBynjsVtofjRpdpRAJGk), [Timmy Trumpet](https://open.spotify.com/artist/0CbeG1224FS58EUx4tPevZ), [Darius & Finlay](https://open.spotify.com/artist/1w67D3PakcxjYGt6xPnnke), [Dimitri Vegas](https://open.spotify.com/artist/2HkAI0YrEcgoR8QdaURqhO), [Brennan Heart](https://open.spotify.com/artist/5QySqc6yAFDx9m7fedFZmC) | [Explode](https://open.spotify.com/album/2QryHAeKDPpFc5gww7Of3o) | 2:39 |
 
-Snapshot ID: `AAAW1H8bHedLL3Am4jUGRepEHwG0F37c`
+Snapshot ID: `AAAW1ueUEW+mLDCTyPIZjxcqAslb/WgA`

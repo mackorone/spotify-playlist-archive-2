@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 
 > cover: Faye Wong <a href="https://loremandfriends.substack.com/p/26\-year\-end\-reflections\-from\-junior"> !!!!!!last substack of 2026 here!!!!!</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,184,886 likes - 159 songs - 9 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,185,021 likes - 159 songs - 9 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

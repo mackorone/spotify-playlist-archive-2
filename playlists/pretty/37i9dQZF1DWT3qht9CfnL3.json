@@ -1,6 +1,6 @@
 {
   "description": "LA P*TA GAMA LA MAMI \ud83d\udcf8 Nasty Vato ",
-  "num_followers": 313099,
+  "num_followers": 313101,
   "original_name": "El Diablo Viste a La Gama ",
   "owner": {
     "name": "Spotify",
@@ -899,6 +899,26 @@
     {
       "added_at": "2026-12-11 06:00:26",
       "album": {
+        "name": "CACHETONA",
+        "url": "https://open.spotify.com/album/5rIoD8uCYOPj27Z13wQhnc"
+      },
+      "artists": [
+        {
+          "name": "Carit Br",
+          "url": "https://open.spotify.com/artist/7n1ph39OlZ6pVHVmal0bkD"
+        },
+        {
+          "name": "Alexito Mix",
+          "url": "https://open.spotify.com/artist/1EJlMs9YAmWYkkZrQ01DK4"
+        }
+      ],
+      "duration_ms": 143638,
+      "name": "CACHETONA",
+      "url": "https://open.spotify.com/track/2jAfuKzBhq3ydjmhI0tUFA"
+    },
+    {
+      "added_at": "2026-12-11 06:00:26",
+      "album": {
         "name": "MODO CHAKALON",
         "url": "https://open.spotify.com/album/5EBFVJPchw9dyLJRrzc3qr"
       },
@@ -919,26 +939,6 @@
       "duration_ms": 159612,
       "name": "MODO CHAKALON",
       "url": "https://open.spotify.com/track/4E8dl7KQEDxLy8sGmiSefU"
-    },
-    {
-      "added_at": "2026-12-11 06:00:26",
-      "album": {
-        "name": "CACHETONA",
-        "url": "https://open.spotify.com/album/5rIoD8uCYOPj27Z13wQhnc"
-      },
-      "artists": [
-        {
-          "name": "Carit Br",
-          "url": "https://open.spotify.com/artist/7n1ph39OlZ6pVHVmal0bkD"
-        },
-        {
-          "name": "Alexito Mix",
-          "url": "https://open.spotify.com/artist/1EJlMs9YAmWYkkZrQ01DK4"
-        }
-      ],
-      "duration_ms": 143638,
-      "name": "CACHETONA",
-      "url": "https://open.spotify.com/track/2jAfuKzBhq3ydjmhI0tUFA"
     },
     {
       "added_at": "2026-12-11 06:00:26",
@@ -1011,38 +1011,6 @@
     {
       "added_at": "2026-12-11 06:00:26",
       "album": {
-        "name": "Los Extraterrestres - Otra Dimension",
-        "url": "https://open.spotify.com/album/6cM4MzyjtE9hJqOEFOjlTL"
-      },
-      "artists": [
-        {
-          "name": "Wisin & Yandel",
-          "url": "https://open.spotify.com/artist/1wZtkThiXbVNtj6hee6dz9"
-        }
-      ],
-      "duration_ms": 169320,
-      "name": "Aprovechalo",
-      "url": "https://open.spotify.com/track/1Lemz4ontF9cKujEkDWiBO"
-    },
-    {
-      "added_at": "2026-12-11 06:00:26",
-      "album": {
-        "name": "candyOperreo",
-        "url": "https://open.spotify.com/album/0ILOLC0v8YFOVuyKu1RWmD"
-      },
-      "artists": [
-        {
-          "name": "Jose Alatorre",
-          "url": "https://open.spotify.com/artist/2elQouERAEbISjxoAO3cPy"
-        }
-      ],
-      "duration_ms": 120479,
-      "name": "candyOperreo",
-      "url": "https://open.spotify.com/track/66IBtyHXlV1TpTOrslG113"
-    },
-    {
-      "added_at": "2026-12-11 06:00:26",
-      "album": {
         "name": "Az\u00f3tala",
         "url": "https://open.spotify.com/album/1TBmqJYGALVmI3MVzVTPtZ"
       },
@@ -1063,6 +1031,38 @@
       "duration_ms": 156734,
       "name": "Az\u00f3tala",
       "url": "https://open.spotify.com/track/4tCXVTfdgsA3DZKkqr8jsP"
+    },
+    {
+      "added_at": "2026-12-11 06:00:26",
+      "album": {
+        "name": "candyOperreo",
+        "url": "https://open.spotify.com/album/0ILOLC0v8YFOVuyKu1RWmD"
+      },
+      "artists": [
+        {
+          "name": "Jose Alatorre",
+          "url": "https://open.spotify.com/artist/2elQouERAEbISjxoAO3cPy"
+        }
+      ],
+      "duration_ms": 120479,
+      "name": "candyOperreo",
+      "url": "https://open.spotify.com/track/66IBtyHXlV1TpTOrslG113"
+    },
+    {
+      "added_at": "2026-12-11 06:00:26",
+      "album": {
+        "name": "Los Extraterrestres - Otra Dimension",
+        "url": "https://open.spotify.com/album/6cM4MzyjtE9hJqOEFOjlTL"
+      },
+      "artists": [
+        {
+          "name": "Wisin & Yandel",
+          "url": "https://open.spotify.com/artist/1wZtkThiXbVNtj6hee6dz9"
+        }
+      ],
+      "duration_ms": 169320,
+      "name": "Aprovechalo",
+      "url": "https://open.spotify.com/track/1Lemz4ontF9cKujEkDWiBO"
     },
     {
       "added_at": "2026-12-11 06:00:26",

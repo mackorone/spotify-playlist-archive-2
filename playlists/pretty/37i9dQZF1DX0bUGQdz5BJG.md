@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0bUGQdz5BJG.md) - [plain]
 
 > Your ears on the ground in Music City\. Cover: KC Bruner
 
-[Spotify](https://open.spotify.com/user/spotify) - 255,197 likes - 211 songs - 11 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 255,220 likes - 211 songs - 11 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 {
   "description": "A m\u00fasica certa para o seu momento de adora\u00e7\u00e3o. Foto: Isadora Pompeo",
-  "num_followers": 1224293,
+  "num_followers": 1224354,
   "original_name": "Louvor & Adora\u00e7\u00e3o",
   "owner": {
     "name": "Spotify",
@@ -615,6 +615,26 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
+        "name": "Deus Coloca O Ch\u00e3o (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1ntpRjk2x5nSwb7eEaX2mN"
+      },
+      "artists": [
+        {
+          "name": "Felipe Ara\u00fajo",
+          "url": "https://open.spotify.com/artist/47uyFQHOD02S0lj9ptRpoB"
+        },
+        {
+          "name": "Deive Leonardo",
+          "url": "https://open.spotify.com/artist/2yXSYL4govoGkKNqq6BJQW"
+        }
+      ],
+      "duration_ms": 341540,
+      "name": "Deus Coloca O Ch\u00e3o - Ao Vivo",
+      "url": "https://open.spotify.com/track/5S0FRi4n38dDHrDl3C5MSR"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
         "name": "Nada Mais/Uma Vez",
         "url": "https://open.spotify.com/album/6gQlQS55W8vZ3bjTmByVa1"
       },
@@ -635,26 +655,6 @@
       "duration_ms": 392184,
       "name": "Nada Mais/Uma Vez",
       "url": "https://open.spotify.com/track/6iRxHMWx0ACA8NoDZ8NN60"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
-        "name": "Deus Coloca O Ch\u00e3o (Ao Vivo)",
-        "url": "https://open.spotify.com/album/1ntpRjk2x5nSwb7eEaX2mN"
-      },
-      "artists": [
-        {
-          "name": "Felipe Ara\u00fajo",
-          "url": "https://open.spotify.com/artist/47uyFQHOD02S0lj9ptRpoB"
-        },
-        {
-          "name": "Deive Leonardo",
-          "url": "https://open.spotify.com/artist/2yXSYL4govoGkKNqq6BJQW"
-        }
-      ],
-      "duration_ms": 341540,
-      "name": "Deus Coloca O Ch\u00e3o - Ao Vivo",
-      "url": "https://open.spotify.com/track/5S0FRi4n38dDHrDl3C5MSR"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -991,18 +991,22 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "A Gl\u00f3ria Desta \u00daltima Casa (Ao Vivo)",
-        "url": "https://open.spotify.com/album/1VcoQzbEkRobO2YUvol2HK"
+        "name": "A Promessa Nasceu",
+        "url": "https://open.spotify.com/album/49q3KwfTAqchT3bQM82nzF"
       },
       "artists": [
         {
-          "name": "Samuel Messias",
-          "url": "https://open.spotify.com/artist/5cFlGTfDoYwRGZrtEO92MJ"
+          "name": "Aline Barros",
+          "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
+        },
+        {
+          "name": "Sarah Beatriz",
+          "url": "https://open.spotify.com/artist/5eo3eRvCHJhgMDL6K1cbMT"
         }
       ],
-      "duration_ms": 431470,
-      "name": "A Gl\u00f3ria Desta \u00daltima Casa (Ao Vivo)",
-      "url": "https://open.spotify.com/track/74EFSXhkUmwwWFZZdk9U56"
+      "duration_ms": 306103,
+      "name": "A Promessa Nasceu",
+      "url": "https://open.spotify.com/track/0cXgwmIeq1KdakfFPK8VUr"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1027,42 +1031,18 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "A Promessa Nasceu",
-        "url": "https://open.spotify.com/album/49q3KwfTAqchT3bQM82nzF"
+        "name": "A Gl\u00f3ria Desta \u00daltima Casa (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1VcoQzbEkRobO2YUvol2HK"
       },
       "artists": [
         {
-          "name": "Aline Barros",
-          "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
-        },
-        {
-          "name": "Sarah Beatriz",
-          "url": "https://open.spotify.com/artist/5eo3eRvCHJhgMDL6K1cbMT"
+          "name": "Samuel Messias",
+          "url": "https://open.spotify.com/artist/5cFlGTfDoYwRGZrtEO92MJ"
         }
       ],
-      "duration_ms": 306103,
-      "name": "A Promessa Nasceu",
-      "url": "https://open.spotify.com/track/0cXgwmIeq1KdakfFPK8VUr"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
-        "name": "\u00c9 Ele",
-        "url": "https://open.spotify.com/album/7KlZpsjIMUEPApVyY7RC1h"
-      },
-      "artists": [
-        {
-          "name": "Drops INA",
-          "url": "https://open.spotify.com/artist/0KKcTiB0jc5ZWK1a0JfuUh"
-        },
-        {
-          "name": "Paulo Vicente",
-          "url": "https://open.spotify.com/artist/1kKEkCw8fhGuPOWI2JYDFO"
-        }
-      ],
-      "duration_ms": 495857,
-      "name": "\u00c9 Ele",
-      "url": "https://open.spotify.com/track/4yEKHiUQA70cjfWnEL2m13"
+      "duration_ms": 431470,
+      "name": "A Gl\u00f3ria Desta \u00daltima Casa (Ao Vivo)",
+      "url": "https://open.spotify.com/track/74EFSXhkUmwwWFZZdk9U56"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1087,6 +1067,26 @@
       "duration_ms": 377246,
       "name": "O C\u00e9u Responde Diferente - Ao Vivo",
       "url": "https://open.spotify.com/track/6edijq5bkyxoXa1MOXmqAD"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "\u00c9 Ele",
+        "url": "https://open.spotify.com/album/7KlZpsjIMUEPApVyY7RC1h"
+      },
+      "artists": [
+        {
+          "name": "Drops INA",
+          "url": "https://open.spotify.com/artist/0KKcTiB0jc5ZWK1a0JfuUh"
+        },
+        {
+          "name": "Paulo Vicente",
+          "url": "https://open.spotify.com/artist/1kKEkCw8fhGuPOWI2JYDFO"
+        }
+      ],
+      "duration_ms": 495857,
+      "name": "\u00c9 Ele",
+      "url": "https://open.spotify.com/track/4yEKHiUQA70cjfWnEL2m13"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1371,8 +1371,8 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Fiel \u00e9 Deus",
-        "url": "https://open.spotify.com/album/2DxTfnkSxyNWz6PfsQUZKb"
+        "name": "Aquele que faz (Ao vivo)",
+        "url": "https://open.spotify.com/album/023vQlSjsHmOUg40EzSI1M"
       },
       "artists": [
         {
@@ -1382,15 +1382,11 @@
         {
           "name": "Julliany Souza",
           "url": "https://open.spotify.com/artist/0d71FlLkqZzdpEQifcngQq"
-        },
-        {
-          "name": "L\u00e9o Brand\u00e3o",
-          "url": "https://open.spotify.com/artist/7Hy3BcTukq6HpDzVFrnJ8L"
         }
       ],
-      "duration_ms": 503584,
-      "name": "Fiel \u00e9 Deus",
-      "url": "https://open.spotify.com/track/1EzlXvFPrQ8d7Ar4L9kOSx"
+      "duration_ms": 484615,
+      "name": "Aquele que faz - Ao vivo",
+      "url": "https://open.spotify.com/track/10021uQQwRiEiJzHXnWfMw"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1463,8 +1459,8 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Aquele que faz (Ao vivo)",
-        "url": "https://open.spotify.com/album/023vQlSjsHmOUg40EzSI1M"
+        "name": "Fiel \u00e9 Deus",
+        "url": "https://open.spotify.com/album/2DxTfnkSxyNWz6PfsQUZKb"
       },
       "artists": [
         {
@@ -1474,11 +1470,15 @@
         {
           "name": "Julliany Souza",
           "url": "https://open.spotify.com/artist/0d71FlLkqZzdpEQifcngQq"
+        },
+        {
+          "name": "L\u00e9o Brand\u00e3o",
+          "url": "https://open.spotify.com/artist/7Hy3BcTukq6HpDzVFrnJ8L"
         }
       ],
-      "duration_ms": 484615,
-      "name": "Aquele que faz - Ao vivo",
-      "url": "https://open.spotify.com/track/10021uQQwRiEiJzHXnWfMw"
+      "duration_ms": 503584,
+      "name": "Fiel \u00e9 Deus",
+      "url": "https://open.spotify.com/track/1EzlXvFPrQ8d7Ar4L9kOSx"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1515,6 +1515,22 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
+        "name": "Cora\u00e7\u00e3o Ensin\u00e1vel (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3vBQ9NCbF4zGHHMKelHce2"
+      },
+      "artists": [
+        {
+          "name": "Gabriell J\u00fanior",
+          "url": "https://open.spotify.com/artist/7MLz6FXaGXB3yfjb0baqDH"
+        }
+      ],
+      "duration_ms": 439808,
+      "name": "Cora\u00e7\u00e3o Ensin\u00e1vel - Ao Vivo",
+      "url": "https://open.spotify.com/track/6nLkv6wekzWwJumF5S7hhM"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
         "name": "Palavras",
         "url": "https://open.spotify.com/album/6ItUOVRPgGEJYGNinSw625"
       },
@@ -1527,26 +1543,6 @@
       "duration_ms": 317043,
       "name": "Palavras",
       "url": "https://open.spotify.com/track/690ypxquSmzDvvVB9eqhPc"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
-        "name": "Si\u00e3o / Derrama (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5L110gAsaoP4ONmUYngUm9"
-      },
-      "artists": [
-        {
-          "name": "Lukas Agustinho",
-          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
-        },
-        {
-          "name": "Gabriela Rocha",
-          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
-        }
-      ],
-      "duration_ms": 508733,
-      "name": "Si\u00e3o / Derrama - Ao Vivo",
-      "url": "https://open.spotify.com/track/3wCoKihdYveDT1a1KJ5Xuc"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1571,18 +1567,18 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Cora\u00e7\u00e3o Ensin\u00e1vel (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3vBQ9NCbF4zGHHMKelHce2"
+        "name": "Em Chamas",
+        "url": "https://open.spotify.com/album/538L0Wf7PCyPgMinwTKRHF"
       },
       "artists": [
         {
-          "name": "Gabriell J\u00fanior",
-          "url": "https://open.spotify.com/artist/7MLz6FXaGXB3yfjb0baqDH"
+          "name": "Thiago Henrique Ferreira",
+          "url": "https://open.spotify.com/artist/5a1tFptqVhzR6kMx7fKkpy"
         }
       ],
-      "duration_ms": 439808,
-      "name": "Cora\u00e7\u00e3o Ensin\u00e1vel - Ao Vivo",
-      "url": "https://open.spotify.com/track/6nLkv6wekzWwJumF5S7hhM"
+      "duration_ms": 293636,
+      "name": "Formoso \u00c9s",
+      "url": "https://open.spotify.com/track/3U4q2GF74auTHdz0FZZTWM"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1603,6 +1599,26 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
+        "name": "Si\u00e3o / Derrama (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5L110gAsaoP4ONmUYngUm9"
+      },
+      "artists": [
+        {
+          "name": "Lukas Agustinho",
+          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
+        },
+        {
+          "name": "Gabriela Rocha",
+          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+        }
+      ],
+      "duration_ms": 508733,
+      "name": "Si\u00e3o / Derrama - Ao Vivo",
+      "url": "https://open.spotify.com/track/3wCoKihdYveDT1a1KJ5Xuc"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
         "name": "Poderoso Deus (Medley)",
         "url": "https://open.spotify.com/album/6inDdpqWMqmciGgui8JUnl"
       },
@@ -1615,6 +1631,22 @@
       "duration_ms": 455597,
       "name": "Poderoso Deus (Medley) - Ao Vivo",
       "url": "https://open.spotify.com/track/3ruNAACfSrIgiZddm3zlmt"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "Melhores Hinos da Harpa Crist\u00e3 - Vol. 1",
+        "url": "https://open.spotify.com/album/1jGMIkrynxMTiDvycQMOW0"
+      },
+      "artists": [
+        {
+          "name": "Giselli Cristina",
+          "url": "https://open.spotify.com/artist/3UZ4OGYI3ycaPT42PUS25B"
+        }
+      ],
+      "duration_ms": 291285,
+      "name": "Consagrado ao Senhor",
+      "url": "https://open.spotify.com/track/3H8BCFDnvCgDwDPT1ChC31"
     },
     {
       "added_at": "2026-12-22 13:35:34",
@@ -1655,54 +1687,6 @@
     {
       "added_at": "2026-12-22 13:35:34",
       "album": {
-        "name": "Em Chamas",
-        "url": "https://open.spotify.com/album/538L0Wf7PCyPgMinwTKRHF"
-      },
-      "artists": [
-        {
-          "name": "Thiago Henrique Ferreira",
-          "url": "https://open.spotify.com/artist/5a1tFptqVhzR6kMx7fKkpy"
-        }
-      ],
-      "duration_ms": 293636,
-      "name": "Formoso \u00c9s",
-      "url": "https://open.spotify.com/track/3U4q2GF74auTHdz0FZZTWM"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
-        "name": "Melhores Hinos da Harpa Crist\u00e3 - Vol. 1",
-        "url": "https://open.spotify.com/album/1jGMIkrynxMTiDvycQMOW0"
-      },
-      "artists": [
-        {
-          "name": "Giselli Cristina",
-          "url": "https://open.spotify.com/artist/3UZ4OGYI3ycaPT42PUS25B"
-        }
-      ],
-      "duration_ms": 291285,
-      "name": "Consagrado ao Senhor",
-      "url": "https://open.spotify.com/track/3H8BCFDnvCgDwDPT1ChC31"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
-        "name": "Vou Seguir",
-        "url": "https://open.spotify.com/album/7MKPG8Puatu6YPUCYwUKBy"
-      },
-      "artists": [
-        {
-          "name": "Gabriela Rocha",
-          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
-        }
-      ],
-      "duration_ms": 288022,
-      "name": "Vou Seguir",
-      "url": "https://open.spotify.com/track/7HQ4iOLhrrTAna6RuciH5E"
-    },
-    {
-      "added_at": "2026-12-22 13:35:34",
-      "album": {
         "name": "Preto no Branco - Sess\u00e3o de Natal",
         "url": "https://open.spotify.com/album/1lwAIqLN4xXtDQNcQ7gi0G"
       },
@@ -1727,6 +1711,22 @@
       "duration_ms": 243640,
       "name": "Seja bem-vindo",
       "url": "https://open.spotify.com/track/39kewwSyOV4M7gecUvqsh1"
+    },
+    {
+      "added_at": "2026-12-22 13:35:34",
+      "album": {
+        "name": "Vou Seguir",
+        "url": "https://open.spotify.com/album/7MKPG8Puatu6YPUCYwUKBy"
+      },
+      "artists": [
+        {
+          "name": "Gabriela Rocha",
+          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+        }
+      ],
+      "duration_ms": 288022,
+      "name": "Vou Seguir",
+      "url": "https://open.spotify.com/track/7HQ4iOLhrrTAna6RuciH5E"
     },
     {
       "added_at": "2026-12-22 13:35:34",

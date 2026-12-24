@@ -1,6 +1,6 @@
 {
   "description": "Una dosis con lo m\u00e1s ching\u00f3n pa'l gusto mexicano,  Alfonso Andr\u00e9 en portada. ",
-  "num_followers": 943529,
+  "num_followers": 943432,
   "original_name": "La + Chingona",
   "owner": {
     "name": "Spotify",
@@ -1427,26 +1427,6 @@
     {
       "added_at": "2026-12-18 06:00:11",
       "album": {
-        "name": "Caligaris S\u00ed",
-        "url": "https://open.spotify.com/album/0pofzzqSiZiKMRKEQN03VA"
-      },
-      "artists": [
-        {
-          "name": "Los Caligaris",
-          "url": "https://open.spotify.com/artist/13wFTN72PGSUxzEHJP5Ljs"
-        },
-        {
-          "name": "Paty Cant\u00fa",
-          "url": "https://open.spotify.com/artist/7K9rdoOJSiKXoVXPlSkGKT"
-        }
-      ],
-      "duration_ms": 195328,
-      "name": "Viento a tu favor",
-      "url": "https://open.spotify.com/track/1ccyIJaHqG4Gf3eb9VkfNk"
-    },
-    {
-      "added_at": "2026-12-18 06:00:11",
-      "album": {
         "name": "Perro de Pavlov",
         "url": "https://open.spotify.com/album/0eFUlktiO4tZFskaWVQaq4"
       },
@@ -1475,6 +1455,26 @@
       "duration_ms": 174880,
       "name": "Cada Vez Que Me Voy",
       "url": "https://open.spotify.com/track/2poAH0O2ori8T3SJztgv4Q"
+    },
+    {
+      "added_at": "2026-12-18 06:00:11",
+      "album": {
+        "name": "Caligaris S\u00ed",
+        "url": "https://open.spotify.com/album/0pofzzqSiZiKMRKEQN03VA"
+      },
+      "artists": [
+        {
+          "name": "Los Caligaris",
+          "url": "https://open.spotify.com/artist/13wFTN72PGSUxzEHJP5Ljs"
+        },
+        {
+          "name": "Paty Cant\u00fa",
+          "url": "https://open.spotify.com/artist/7K9rdoOJSiKXoVXPlSkGKT"
+        }
+      ],
+      "duration_ms": 195328,
+      "name": "Viento a tu favor",
+      "url": "https://open.spotify.com/track/1ccyIJaHqG4Gf3eb9VkfNk"
     },
     {
       "added_at": "2026-12-18 06:00:11",

@@ -4,7 +4,7 @@
 
 > 
 
-178 songs - 12 hr 27 min
+179 songs - 12 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -135,6 +135,7 @@
 | [Sirens](https://open.spotify.com/track/6i7olOxVWLxv9khPk8tvBO) | [Ludwig Göransson](https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL) | [The Odyssey \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/22A9rMK5gv0rQyW1yrhXZR) | 2:39 | 2026-07-24 |  |
 | [Slaughterhouse \(feat\. Bryan Garris\)](https://open.spotify.com/track/2ClgEn1FZxchrqRZ04JZzj) | [Motionless In White](https://open.spotify.com/artist/6MwPCCR936cYfM1dLsGVnl), [Bryan Garris](https://open.spotify.com/artist/7I25a8b3zJkLqCW2Ikfpfe), [Knocked Loose](https://open.spotify.com/artist/4qrHkx5cgWIslciLXUMrYw) | [Scoring The End Of The World](https://open.spotify.com/album/0DoVnWjNFYoUfq7qe36jxh) | 4:23 | 2026-02-13 |  |
 | [SLEEPWALKING](https://open.spotify.com/track/2n6BioVglQPO8vFYwX261s) | [Breezee](https://open.spotify.com/artist/5Rp3IEFrKbq1sCRWez5XoE) | [SLEEPWALKING](https://open.spotify.com/album/6vhlph50lXxhSaBFoj6hjC) | 3:15 | 2026-03-30 | 2026-07-25 |
+| [So Fine](https://open.spotify.com/track/6KbwCku0kfegSak3qJYDlh) | [Mint Condition](https://open.spotify.com/artist/4MT97VeycuegSicrrphisJ) | [From The Mint Factory](https://open.spotify.com/album/7hzFhf3WpRUNM52MVjgCVe) | 6:16 | 2026-12-23 |  |
 | [Something To Believe In](https://open.spotify.com/track/4kin4clo4ALSnwb33SYsdE) | [Jeremy Jordan](https://open.spotify.com/artist/0vKWxtht5v5MoAu4DID0Ub), [Kara Lindsay](https://open.spotify.com/artist/4wwo2P1bzRnLwJwjHrbZnv) | [Newsies \(Original Broadway Cast Recording\)](https://open.spotify.com/album/2eeKB2KD7VwbWtcovqLzpS) | 3:31 | 2025-11-05 |  |
 | [Song For Isabelle](https://open.spotify.com/track/6u9Rx9oQbS949L5udUvYzi) | [Pierce The Veil](https://open.spotify.com/artist/4iJLPqClelZOBCBifm8Fzv) | [Misadventures](https://open.spotify.com/album/4wIX07SiESzMbSLCK3qCWQ) | 4:50 | 2026-07-24 |  |
 | [Spain](https://open.spotify.com/track/6taXUSSvSQjzuyNzkykKm1) | [US Air Force Airmen Of Note](https://open.spotify.com/artist/4Tccxc2yd5ee0mrfMih7iS), [Dave Steinmeyer](https://open.spotify.com/artist/5VwDsaYpsNXgC7hscS93KL), [Joe Eckert](https://open.spotify.com/artist/35heeunUICwAu1HnAGCE7y), [Gary Hall](https://open.spotify.com/artist/4dOffTYJjLUe88NzK7GVmU) | [Somewhere Out There](https://open.spotify.com/album/7hLR2cPiVN2IyC2jxjDFSQ) | 5:18 | 2026-11-24 |  |

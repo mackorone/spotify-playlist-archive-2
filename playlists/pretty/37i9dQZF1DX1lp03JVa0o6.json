@@ -1,13 +1,29 @@
 {
   "description": "Today's biggest dance hits! Cover: X CLUB., KETTAMA\n",
-  "num_followers": 447465,
+  "num_followers": 447428,
   "original_name": "Dance Generation",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHYkM9Tmm+p67d35+GjOIIRfbzmR",
+  "snapshot_id": "AAAAAHtbxRGW9YswXaFExq0MaFrAHCU2",
   "tracks": [
+    {
+      "added_at": "2026-10-15 13:00:26",
+      "album": {
+        "name": "Got To Do",
+        "url": "https://open.spotify.com/album/20TS1WaOBsMkzH0zdOeevB"
+      },
+      "artists": [
+        {
+          "name": "Disco Lines",
+          "url": "https://open.spotify.com/artist/5Kmr0b3ip8g9P2i0dLTC3Z"
+        }
+      ],
+      "duration_ms": 169323,
+      "name": "Got To Do",
+      "url": "https://open.spotify.com/track/3JGVhjbPvMdxKqDE7NDJEK"
+    },
     {
       "added_at": "2026-11-26 13:00:36",
       "album": {
@@ -27,22 +43,6 @@
       "duration_ms": 128571,
       "name": "Go",
       "url": "https://open.spotify.com/track/0RvQI7WdtCqacWSm5nKWhr"
-    },
-    {
-      "added_at": "2026-10-15 13:00:26",
-      "album": {
-        "name": "Got To Do",
-        "url": "https://open.spotify.com/album/20TS1WaOBsMkzH0zdOeevB"
-      },
-      "artists": [
-        {
-          "name": "Disco Lines",
-          "url": "https://open.spotify.com/artist/5Kmr0b3ip8g9P2i0dLTC3Z"
-        }
-      ],
-      "duration_ms": 169323,
-      "name": "Got To Do",
-      "url": "https://open.spotify.com/track/3JGVhjbPvMdxKqDE7NDJEK"
     },
     {
       "added_at": "2026-12-17 13:00:40",
@@ -105,48 +105,20 @@
       "url": "https://open.spotify.com/track/1UZVJ5rRvLkFJgUaL9V5zz"
     },
     {
-      "added_at": "2026-12-18 04:00:49",
+      "added_at": "2026-10-15 13:00:26",
       "album": {
-        "name": "Lights Burn (Sidhu tour version)",
-        "url": "https://open.spotify.com/album/3oZhG6iJieK9bOxHuxU4va"
+        "name": "Just A Little Bit More",
+        "url": "https://open.spotify.com/album/1tahMnSGCdaf45wlxB3szC"
       },
       "artists": [
         {
-          "name": "Fred again..",
-          "url": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
-        },
-        {
-          "name": "Sidhu Moose Wala",
-          "url": "https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ"
-        },
-        {
-          "name": "Steel Banglez",
-          "url": "https://open.spotify.com/artist/6k970rXaWAWVfWMjqWtFNI"
+          "name": "Mau P",
+          "url": "https://open.spotify.com/artist/0w1sbtZVQoK6GzV4A4OkCv"
         }
       ],
-      "duration_ms": 181132,
-      "name": "Lights Burn (Sidhu tour version)",
-      "url": "https://open.spotify.com/track/2C3HCPAXbuPo7j6c1GgKBu"
-    },
-    {
-      "added_at": "2026-12-17 13:00:40",
-      "album": {
-        "name": "Way To Go (Reimagined)",
-        "url": "https://open.spotify.com/album/5aEqEd8mEFxrnmjJp69uG1"
-      },
-      "artists": [
-        {
-          "name": "Empire Of The Sun",
-          "url": "https://open.spotify.com/artist/67hb7towEyKvt5Z8Bx306c"
-        },
-        {
-          "name": "Alan Walker",
-          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
-        }
-      ],
-      "duration_ms": 227181,
-      "name": "Way To Go - Alan Walker Remix",
-      "url": "https://open.spotify.com/track/3DIZwJZCWSYEM8JjL8miii"
+      "duration_ms": 214038,
+      "name": "Just A Little Bit More",
+      "url": "https://open.spotify.com/track/3wRO9Pt5iPbZTs8YT1x69Q"
     },
     {
       "added_at": "2026-10-15 13:00:26",
@@ -167,26 +139,6 @@
       "duration_ms": 176456,
       "name": "Where You Really Come From",
       "url": "https://open.spotify.com/track/0Oiwu7DlTKNZHnrI5muVTK"
-    },
-    {
-      "added_at": "2026-12-17 13:00:40",
-      "album": {
-        "name": "School (KAYTRANADA Remix)",
-        "url": "https://open.spotify.com/album/6fdGsUXZtKpos64c5C5Oiq"
-      },
-      "artists": [
-        {
-          "name": "Madonna",
-          "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW"
-        },
-        {
-          "name": "KAYTRANADA",
-          "url": "https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu"
-        }
-      ],
-      "duration_ms": 288736,
-      "name": "School - KAYTRANADA Remix",
-      "url": "https://open.spotify.com/track/1C8dypNzFXxxX6sCNRn3ex"
     },
     {
       "added_at": "2026-10-15 13:00:26",
@@ -229,22 +181,6 @@
       "url": "https://open.spotify.com/track/6cNbh4S4L2sq0ki1y5U5lJ"
     },
     {
-      "added_at": "2026-10-15 13:00:26",
-      "album": {
-        "name": "Just A Little Bit More",
-        "url": "https://open.spotify.com/album/1tahMnSGCdaf45wlxB3szC"
-      },
-      "artists": [
-        {
-          "name": "Mau P",
-          "url": "https://open.spotify.com/artist/0w1sbtZVQoK6GzV4A4OkCv"
-        }
-      ],
-      "duration_ms": 214038,
-      "name": "Just A Little Bit More",
-      "url": "https://open.spotify.com/track/3wRO9Pt5iPbZTs8YT1x69Q"
-    },
-    {
       "added_at": "2026-11-19 13:00:37",
       "album": {
         "name": "Shine",
@@ -263,6 +199,30 @@
       "duration_ms": 164885,
       "name": "Shine",
       "url": "https://open.spotify.com/track/5XjlelkkyKiuBMX0m8SzK5"
+    },
+    {
+      "added_at": "2026-12-18 04:00:49",
+      "album": {
+        "name": "Lights Burn (Sidhu tour version)",
+        "url": "https://open.spotify.com/album/3oZhG6iJieK9bOxHuxU4va"
+      },
+      "artists": [
+        {
+          "name": "Fred again..",
+          "url": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
+        },
+        {
+          "name": "Sidhu Moose Wala",
+          "url": "https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ"
+        },
+        {
+          "name": "Steel Banglez",
+          "url": "https://open.spotify.com/artist/6k970rXaWAWVfWMjqWtFNI"
+        }
+      ],
+      "duration_ms": 181132,
+      "name": "Lights Burn (Sidhu tour version)",
+      "url": "https://open.spotify.com/track/2C3HCPAXbuPo7j6c1GgKBu"
     },
     {
       "added_at": "2026-12-17 13:00:40",
@@ -285,6 +245,26 @@
       "url": "https://open.spotify.com/track/6JOHiWwki5KUij99CCcqZ4"
     },
     {
+      "added_at": "2026-12-17 13:00:40",
+      "album": {
+        "name": "Way To Go (Reimagined)",
+        "url": "https://open.spotify.com/album/5aEqEd8mEFxrnmjJp69uG1"
+      },
+      "artists": [
+        {
+          "name": "Empire Of The Sun",
+          "url": "https://open.spotify.com/artist/67hb7towEyKvt5Z8Bx306c"
+        },
+        {
+          "name": "Alan Walker",
+          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
+        }
+      ],
+      "duration_ms": 227181,
+      "name": "Way To Go - Alan Walker Remix",
+      "url": "https://open.spotify.com/track/3DIZwJZCWSYEM8JjL8miii"
+    },
+    {
       "added_at": "2026-12-03 13:00:37",
       "album": {
         "name": "Cosmic Stardust Disco",
@@ -299,6 +279,26 @@
       "duration_ms": 245205,
       "name": "Cosmic Stardust Disco",
       "url": "https://open.spotify.com/track/03eV44kRA5QHwZqZe7IeHz"
+    },
+    {
+      "added_at": "2026-12-17 13:00:40",
+      "album": {
+        "name": "School (KAYTRANADA Remix)",
+        "url": "https://open.spotify.com/album/6fdGsUXZtKpos64c5C5Oiq"
+      },
+      "artists": [
+        {
+          "name": "Madonna",
+          "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW"
+        },
+        {
+          "name": "KAYTRANADA",
+          "url": "https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu"
+        }
+      ],
+      "duration_ms": 288736,
+      "name": "School - KAYTRANADA Remix",
+      "url": "https://open.spotify.com/track/1C8dypNzFXxxX6sCNRn3ex"
     },
     {
       "added_at": "2026-12-10 13:00:29",
@@ -481,26 +481,6 @@
       "url": "https://open.spotify.com/track/6ognsNkoRGcvG1qD5wkzWx"
     },
     {
-      "added_at": "2026-12-03 13:00:37",
-      "album": {
-        "name": "AHHCade (Deluxe)",
-        "url": "https://open.spotify.com/album/4tHqU9WNHwD0eYCupMVbx9"
-      },
-      "artists": [
-        {
-          "name": "PNAU",
-          "url": "https://open.spotify.com/artist/6n28c9qs9hNGriNa72b26u"
-        },
-        {
-          "name": "LATASH\u00c1",
-          "url": "https://open.spotify.com/artist/2lW1SPnxy7JqGV84TcSINi"
-        }
-      ],
-      "duration_ms": 194168,
-      "name": "So Alive",
-      "url": "https://open.spotify.com/track/5YjHN8CF0FFjBTrMJ3okj9"
-    },
-    {
       "added_at": "2026-10-15 13:00:26",
       "album": {
         "name": "DANGER DANGER (feat. Skepta)",
@@ -549,6 +529,22 @@
       "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
     },
     {
+      "added_at": "2026-11-12 13:00:23",
+      "album": {
+        "name": "Laneway Switch",
+        "url": "https://open.spotify.com/album/0gEQPQdK2cVwAc2uU3tnB1"
+      },
+      "artists": [
+        {
+          "name": "Kalus",
+          "url": "https://open.spotify.com/artist/2k6FiPBKN4TzVqXHs9FTZE"
+        }
+      ],
+      "duration_ms": 143571,
+      "name": "Laneway Switch",
+      "url": "https://open.spotify.com/track/1E88rOrQ0vWFqitNzdEGjj"
+    },
+    {
       "added_at": "2026-11-26 13:00:36",
       "album": {
         "name": "Let Me Drive",
@@ -567,6 +563,26 @@
       "duration_ms": 131250,
       "name": "Let Me Drive",
       "url": "https://open.spotify.com/track/1insRESoT56MebemKYc2JG"
+    },
+    {
+      "added_at": "2026-10-15 13:00:26",
+      "album": {
+        "name": "Genie in a Bottle (Levi Mix)",
+        "url": "https://open.spotify.com/album/2cUZ5RyG48l4PurHGi4iNu"
+      },
+      "artists": [
+        {
+          "name": "Levi",
+          "url": "https://open.spotify.com/artist/1M4OBXDWyLtubqa3SBLxwC"
+        },
+        {
+          "name": "Christina Aguilera",
+          "url": "https://open.spotify.com/artist/1l7ZsJRRS8wlW3WfJfPfNS"
+        }
+      ],
+      "duration_ms": 161280,
+      "name": "Genie in a Bottle (Levi Mix)",
+      "url": "https://open.spotify.com/track/1jIH1ugCqobuVG13P59POG"
     },
     {
       "added_at": "2026-12-03 13:00:37",
@@ -603,6 +619,26 @@
       "duration_ms": 179076,
       "name": "Pop This",
       "url": "https://open.spotify.com/track/0S9kUWMb4SoO1lnjvcRD7d"
+    },
+    {
+      "added_at": "2026-12-03 13:00:37",
+      "album": {
+        "name": "AHHCade (Deluxe)",
+        "url": "https://open.spotify.com/album/4tHqU9WNHwD0eYCupMVbx9"
+      },
+      "artists": [
+        {
+          "name": "PNAU",
+          "url": "https://open.spotify.com/artist/6n28c9qs9hNGriNa72b26u"
+        },
+        {
+          "name": "LATASH\u00c1",
+          "url": "https://open.spotify.com/artist/2lW1SPnxy7JqGV84TcSINi"
+        }
+      ],
+      "duration_ms": 194168,
+      "name": "So Alive",
+      "url": "https://open.spotify.com/track/5YjHN8CF0FFjBTrMJ3okj9"
     },
     {
       "added_at": "2026-12-03 13:00:37",
@@ -709,22 +745,6 @@
       "url": "https://open.spotify.com/track/2rhmjUU57blXd38ket5gNE"
     },
     {
-      "added_at": "2026-11-12 13:00:23",
-      "album": {
-        "name": "Laneway Switch",
-        "url": "https://open.spotify.com/album/0gEQPQdK2cVwAc2uU3tnB1"
-      },
-      "artists": [
-        {
-          "name": "Kalus",
-          "url": "https://open.spotify.com/artist/2k6FiPBKN4TzVqXHs9FTZE"
-        }
-      ],
-      "duration_ms": 143571,
-      "name": "Laneway Switch",
-      "url": "https://open.spotify.com/track/1E88rOrQ0vWFqitNzdEGjj"
-    },
-    {
       "added_at": "2026-10-29 13:00:08",
       "album": {
         "name": "Time After Time",
@@ -747,26 +767,6 @@
       "duration_ms": 160011,
       "name": "Time After Time",
       "url": "https://open.spotify.com/track/4ldTexWwh69o6yrBaho5e2"
-    },
-    {
-      "added_at": "2026-10-15 13:00:26",
-      "album": {
-        "name": "Genie in a Bottle (Levi Mix)",
-        "url": "https://open.spotify.com/album/2cUZ5RyG48l4PurHGi4iNu"
-      },
-      "artists": [
-        {
-          "name": "Levi",
-          "url": "https://open.spotify.com/artist/1M4OBXDWyLtubqa3SBLxwC"
-        },
-        {
-          "name": "Christina Aguilera",
-          "url": "https://open.spotify.com/artist/1l7ZsJRRS8wlW3WfJfPfNS"
-        }
-      ],
-      "duration_ms": 161280,
-      "name": "Genie in a Bottle (Levi Mix)",
-      "url": "https://open.spotify.com/track/1jIH1ugCqobuVG13P59POG"
     },
     {
       "added_at": "2026-10-22 13:00:24",
@@ -943,6 +943,26 @@
     {
       "added_at": "2026-10-15 13:00:26",
       "album": {
+        "name": "Get Shaky",
+        "url": "https://open.spotify.com/album/2QBBTLp8egbbcx4ZFn11oJ"
+      },
+      "artists": [
+        {
+          "name": "Joe Hunt",
+          "url": "https://open.spotify.com/artist/6GZR8ecgFdUz69ADiMz1Yf"
+        },
+        {
+          "name": "Carter Walsh",
+          "url": "https://open.spotify.com/artist/5JL7mddmhq9K6dZqEaAyHG"
+        }
+      ],
+      "duration_ms": 179342,
+      "name": "Get Shaky",
+      "url": "https://open.spotify.com/track/31lQj7xMCEBA1bOwXVu7Pn"
+    },
+    {
+      "added_at": "2026-10-15 13:00:26",
+      "album": {
         "name": "Can I Ride",
         "url": "https://open.spotify.com/album/4N2frseoAuec502jnHYCb8"
       },
@@ -1107,26 +1127,6 @@
       "duration_ms": 211368,
       "name": "Long Jacket",
       "url": "https://open.spotify.com/track/7wFwf1j6nn7uneEF6oTAiR"
-    },
-    {
-      "added_at": "2026-10-15 13:00:26",
-      "album": {
-        "name": "Get Shaky",
-        "url": "https://open.spotify.com/album/2QBBTLp8egbbcx4ZFn11oJ"
-      },
-      "artists": [
-        {
-          "name": "Joe Hunt",
-          "url": "https://open.spotify.com/artist/6GZR8ecgFdUz69ADiMz1Yf"
-        },
-        {
-          "name": "Carter Walsh",
-          "url": "https://open.spotify.com/artist/5JL7mddmhq9K6dZqEaAyHG"
-        }
-      ],
-      "duration_ms": 179342,
-      "name": "Get Shaky",
-      "url": "https://open.spotify.com/track/31lQj7xMCEBA1bOwXVu7Pn"
     },
     {
       "added_at": "2026-10-15 13:00:26",

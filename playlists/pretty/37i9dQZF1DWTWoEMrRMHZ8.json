@@ -1,6 +1,6 @@
 {
   "description": "As belas novidades da MPB. Foto: Julia Mestre",
-  "num_followers": 352120,
+  "num_followers": 352102,
   "original_name": "Divina MPB",
   "owner": {
     "name": "Spotify",
@@ -267,18 +267,22 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
-        "name": "Mares da Espanha / Palavras de Rita / Diz Que Fui Por A\u00ed (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0K3AFoxXjbC8s845JsUYBz"
+        "name": "O Descobridor dos Sete Mares",
+        "url": "https://open.spotify.com/album/1xeubLQ2TWyEgZOMNNqkBN"
       },
       "artists": [
         {
-          "name": "Maria Beth\u00e2nia",
-          "url": "https://open.spotify.com/artist/3f5VCwd57gZsqMad28jyLV"
+          "name": "Seu Jorge",
+          "url": "https://open.spotify.com/artist/0i1s9WcIu0PrUvHzALgofo"
+        },
+        {
+          "name": "Bruna Marquezine",
+          "url": "https://open.spotify.com/artist/26Sw3Wjs0PtHIqHOtWm62W"
         }
       ],
-      "duration_ms": 152094,
-      "name": "Mares da Espanha - Ao Vivo",
-      "url": "https://open.spotify.com/track/4JezCGwd9kujHk55Z2cPfZ"
+      "duration_ms": 297233,
+      "name": "O Descobridor dos Sete Mares",
+      "url": "https://open.spotify.com/track/4m4wb65Mtpss0tzaLWvG99"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -303,22 +307,18 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
-        "name": "O Descobridor dos Sete Mares",
-        "url": "https://open.spotify.com/album/1xeubLQ2TWyEgZOMNNqkBN"
+        "name": "Mares da Espanha / Palavras de Rita / Diz Que Fui Por A\u00ed (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0K3AFoxXjbC8s845JsUYBz"
       },
       "artists": [
         {
-          "name": "Seu Jorge",
-          "url": "https://open.spotify.com/artist/0i1s9WcIu0PrUvHzALgofo"
-        },
-        {
-          "name": "Bruna Marquezine",
-          "url": "https://open.spotify.com/artist/26Sw3Wjs0PtHIqHOtWm62W"
+          "name": "Maria Beth\u00e2nia",
+          "url": "https://open.spotify.com/artist/3f5VCwd57gZsqMad28jyLV"
         }
       ],
-      "duration_ms": 297233,
-      "name": "O Descobridor dos Sete Mares",
-      "url": "https://open.spotify.com/track/4m4wb65Mtpss0tzaLWvG99"
+      "duration_ms": 152094,
+      "name": "Mares da Espanha - Ao Vivo",
+      "url": "https://open.spotify.com/track/4JezCGwd9kujHk55Z2cPfZ"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -355,6 +355,26 @@
       "duration_ms": 173100,
       "name": "\u00c9 Segredo",
       "url": "https://open.spotify.com/track/6st5PHzmcwv6XlDyEHqHbJ"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
+        "name": "The Other Side",
+        "url": "https://open.spotify.com/album/22o8Fo8iJJ9gbBJQSUy5wY"
+      },
+      "artists": [
+        {
+          "name": "Seu Jorge",
+          "url": "https://open.spotify.com/artist/0i1s9WcIu0PrUvHzALgofo"
+        },
+        {
+          "name": "Marisa Monte",
+          "url": "https://open.spotify.com/artist/0rSTXALHu0EKAawPLBdODH"
+        }
+      ],
+      "duration_ms": 259406,
+      "name": "Quando Chego",
+      "url": "https://open.spotify.com/track/0ZkeFizpOgRGH6dwROpBVI"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -399,26 +419,6 @@
       "duration_ms": 233091,
       "name": "M\u00e1quina do Rio",
       "url": "https://open.spotify.com/track/7IRJGLQeC1w0hmi55vX86b"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
-        "name": "The Other Side",
-        "url": "https://open.spotify.com/album/22o8Fo8iJJ9gbBJQSUy5wY"
-      },
-      "artists": [
-        {
-          "name": "Seu Jorge",
-          "url": "https://open.spotify.com/artist/0i1s9WcIu0PrUvHzALgofo"
-        },
-        {
-          "name": "Marisa Monte",
-          "url": "https://open.spotify.com/artist/0rSTXALHu0EKAawPLBdODH"
-        }
-      ],
-      "duration_ms": 259406,
-      "name": "Quando Chego",
-      "url": "https://open.spotify.com/track/0ZkeFizpOgRGH6dwROpBVI"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -751,6 +751,22 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
+        "name": "AMARINA Canta Kid Abelha",
+        "url": "https://open.spotify.com/album/4iuSPxyDs724tP27eWWrEP"
+      },
+      "artists": [
+        {
+          "name": "AMARINA",
+          "url": "https://open.spotify.com/artist/51NkA7l8OQvbk3p40xzdYG"
+        }
+      ],
+      "duration_ms": 227410,
+      "name": "L\u00e1grimas e Chuva",
+      "url": "https://open.spotify.com/track/5nZ8tWzucUEgElfP919F3A"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
         "name": "Garotos II (Ao Vivo)",
         "url": "https://open.spotify.com/album/7zY74hy1FpTWzsHo6zCVEw"
       },
@@ -791,22 +807,6 @@
       "duration_ms": 201501,
       "name": "Viver At\u00e9 os 100",
       "url": "https://open.spotify.com/track/4qu5ZZDGgOhcnz3DdUwdVs"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
-        "name": "AMARINA Canta Kid Abelha",
-        "url": "https://open.spotify.com/album/4iuSPxyDs724tP27eWWrEP"
-      },
-      "artists": [
-        {
-          "name": "AMARINA",
-          "url": "https://open.spotify.com/artist/51NkA7l8OQvbk3p40xzdYG"
-        }
-      ],
-      "duration_ms": 227410,
-      "name": "L\u00e1grimas e Chuva",
-      "url": "https://open.spotify.com/track/5nZ8tWzucUEgElfP919F3A"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -955,22 +955,6 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
-        "name": "Dez Vidas",
-        "url": "https://open.spotify.com/album/6d4sMgo6fDkPxnDPuj2fX5"
-      },
-      "artists": [
-        {
-          "name": "Tuyo",
-          "url": "https://open.spotify.com/artist/3Ujv6sa60JRiaxS8RVuNOj"
-        }
-      ],
-      "duration_ms": 189668,
-      "name": "N\u00e3o Importa",
-      "url": "https://open.spotify.com/track/24wejC7yyV0EjHoeJeGtZw"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
         "name": "Viva Donato",
         "url": "https://open.spotify.com/album/1NDiIYFG9wXz1U1FUlegRl"
       },
@@ -987,6 +971,22 @@
       "duration_ms": 170450,
       "name": "Falta de Ar",
       "url": "https://open.spotify.com/track/58myXg6RN7eUBst4LhmZKj"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
+        "name": "Dez Vidas",
+        "url": "https://open.spotify.com/album/6d4sMgo6fDkPxnDPuj2fX5"
+      },
+      "artists": [
+        {
+          "name": "Tuyo",
+          "url": "https://open.spotify.com/artist/3Ujv6sa60JRiaxS8RVuNOj"
+        }
+      ],
+      "duration_ms": 189668,
+      "name": "N\u00e3o Importa",
+      "url": "https://open.spotify.com/track/24wejC7yyV0EjHoeJeGtZw"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -1043,26 +1043,6 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
-        "name": "OUTRA DAN\u00c7A",
-        "url": "https://open.spotify.com/album/0VMl05rXaLW8YDFjS7pEc0"
-      },
-      "artists": [
-        {
-          "name": "Juliano Holanda",
-          "url": "https://open.spotify.com/artist/3wg2dojocgkzfZFx66oHSt"
-        },
-        {
-          "name": "Roberta Campos",
-          "url": "https://open.spotify.com/artist/5CC2At3k0Xnyc5s9yHdyax"
-        }
-      ],
-      "duration_ms": 194222,
-      "name": "OUTRA DAN\u00c7A",
-      "url": "https://open.spotify.com/track/2HbFETge1WIhYpKw2BlJHm"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
         "name": "A Paz",
         "url": "https://open.spotify.com/album/7bplnsf0SiATd2ttUgTaxo"
       },
@@ -1083,6 +1063,26 @@
       "duration_ms": 273031,
       "name": "A Paz",
       "url": "https://open.spotify.com/track/3ouuEgaeWNHBQQFDjZcG4l"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
+        "name": "OUTRA DAN\u00c7A",
+        "url": "https://open.spotify.com/album/0VMl05rXaLW8YDFjS7pEc0"
+      },
+      "artists": [
+        {
+          "name": "Juliano Holanda",
+          "url": "https://open.spotify.com/artist/3wg2dojocgkzfZFx66oHSt"
+        },
+        {
+          "name": "Roberta Campos",
+          "url": "https://open.spotify.com/artist/5CC2At3k0Xnyc5s9yHdyax"
+        }
+      ],
+      "duration_ms": 194222,
+      "name": "OUTRA DAN\u00c7A",
+      "url": "https://open.spotify.com/track/2HbFETge1WIhYpKw2BlJHm"
     },
     {
       "added_at": "2026-12-18 03:00:13",
@@ -1151,6 +1151,22 @@
     {
       "added_at": "2026-12-18 03:00:13",
       "album": {
+        "name": "Reconstruir / Mancha de Dend\u00ea",
+        "url": "https://open.spotify.com/album/5rcaJoROklX83yCv1YPKsC"
+      },
+      "artists": [
+        {
+          "name": "Fran",
+          "url": "https://open.spotify.com/artist/1vrYVHeXLynVOgRmAxzHq1"
+        }
+      ],
+      "duration_ms": 176409,
+      "name": "Mancha de Dend\u00ea",
+      "url": "https://open.spotify.com/track/6ilAuzERZj7AnA2vGcnScQ"
+    },
+    {
+      "added_at": "2026-12-18 03:00:13",
+      "album": {
         "name": "Mais Uma Flor",
         "url": "https://open.spotify.com/album/15DpNDco72qFNsUaedBIOA"
       },
@@ -1167,22 +1183,6 @@
       "duration_ms": 274949,
       "name": "Mais Uma Flor",
       "url": "https://open.spotify.com/track/7IbkhLHcUXPB84mCEkrgcB"
-    },
-    {
-      "added_at": "2026-12-18 03:00:13",
-      "album": {
-        "name": "Reconstruir / Mancha de Dend\u00ea",
-        "url": "https://open.spotify.com/album/5rcaJoROklX83yCv1YPKsC"
-      },
-      "artists": [
-        {
-          "name": "Fran",
-          "url": "https://open.spotify.com/artist/1vrYVHeXLynVOgRmAxzHq1"
-        }
-      ],
-      "duration_ms": 176409,
-      "name": "Mancha de Dend\u00ea",
-      "url": "https://open.spotify.com/track/6ilAuzERZj7AnA2vGcnScQ"
     },
     {
       "added_at": "2026-12-18 03:00:13",

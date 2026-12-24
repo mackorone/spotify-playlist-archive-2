@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3ND264N08pv.md) - [plain]
 
 > Hardcore, Frenchcore and uptempo to get you pumped
 
-[Spotify](https://open.spotify.com/user/spotify) - 98,195 likes - 50 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 98,208 likes - 50 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -52,11 +52,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3ND264N08pv.md) - [plain]
 | 42 | [The FOMO](https://open.spotify.com/track/5wfRtFvcoeRQh03fuXOd6q) | [Noxiouz](https://open.spotify.com/artist/3a898qKIO2UeKsWMKH7R38), [Kili](https://open.spotify.com/artist/5MOwAeqyaDS3fFo5jEqvXV), [Complex](https://open.spotify.com/artist/3vJ219v2BFfCtlwd8snjK5) | [The FOMO](https://open.spotify.com/album/4LINhO5yRImXtNG2BPtvbx) | 3:28 |
 | 43 | [Bring The Hammer Down](https://open.spotify.com/track/2zjlS4UQAgZaxtJCDB79Mt) | [The Dark Horror](https://open.spotify.com/artist/3e7LfI39pUL22PeGn1mlFa), [The Straikerz](https://open.spotify.com/artist/23YqfnxHhNcTMAkU4hxl1l) | [Bring The Hammer Down](https://open.spotify.com/album/6dvA9ZepS0SFnVXkKi9E1F) | 2:20 |
 | 44 | [No Mercy](https://open.spotify.com/track/7lwbUfP0iTVG9bZS3VQdU7) | [Dimitri K](https://open.spotify.com/artist/1WXsfnqh2lT56nFMI5Pc0E) | [No Mercy](https://open.spotify.com/album/2p5dKH6CI5On3gOUo4Czii) | 4:32 |
-| 45 | [Quiet Children](https://open.spotify.com/track/6Yl0mqb4jUT82H0AgVJFsV) | [Radical Redemption](https://open.spotify.com/artist/3Ij56hbjOTHq8RgutQwfxC), [Bössels](https://open.spotify.com/artist/5NpFx3WsQcRwlVJ8eq6XwC) | [Quiet Children](https://open.spotify.com/album/1Kw8bEYg9GSxKy46Ga4a5h) | 2:48 |
+| 45 | [Uptempo Airlines](https://open.spotify.com/track/1nk67tv0nCtBkjYJ5Oa2km) | [Gezellige Uptempo](https://open.spotify.com/artist/7H94tjDpGeDAoLEaQR0tOv), [Pinotello](https://open.spotify.com/artist/1WjmW8uqn4LwwsJxrDMM4d) | [Uptempo Airlines](https://open.spotify.com/album/6odpg6tRWQ9ZzJA8jT1tuP) | 2:44 |
 | 46 | [RECKLESS](https://open.spotify.com/track/5JeMxnOJoVRRCupHZTLXEw) | [TOZA](https://open.spotify.com/artist/4EGv5uSV4xrFpAfrkvW71L), [Lil Texas](https://open.spotify.com/artist/76raIy8boaM9sf9gMGXGJ5) | [RECKLESS](https://open.spotify.com/album/2gWiPWgY15f84iCo3LP4CE) | 2:40 |
-| 47 | [Uptempo Airlines](https://open.spotify.com/track/1nk67tv0nCtBkjYJ5Oa2km) | [Gezellige Uptempo](https://open.spotify.com/artist/7H94tjDpGeDAoLEaQR0tOv), [Pinotello](https://open.spotify.com/artist/1WjmW8uqn4LwwsJxrDMM4d) | [Uptempo Airlines](https://open.spotify.com/album/6odpg6tRWQ9ZzJA8jT1tuP) | 2:44 |
+| 47 | [Quiet Children](https://open.spotify.com/track/6Yl0mqb4jUT82H0AgVJFsV) | [Radical Redemption](https://open.spotify.com/artist/3Ij56hbjOTHq8RgutQwfxC), [Bössels](https://open.spotify.com/artist/5NpFx3WsQcRwlVJ8eq6XwC) | [Quiet Children](https://open.spotify.com/album/1Kw8bEYg9GSxKy46Ga4a5h) | 2:48 |
 | 48 | [RPG](https://open.spotify.com/track/1TBk77NylAFvQbkmKBYePi) | [N\-Vitral](https://open.spotify.com/artist/5yirHkilaq4YSjO9BY6oy3), [Satirized](https://open.spotify.com/artist/6dVybI9eELKRKF3VilNGzh), [BOMBSQUAD](https://open.spotify.com/artist/7fyZZzdEhPZmZWrqrYS0tl) | [RPG](https://open.spotify.com/album/5XKRd978I6t3pb0U82hTuV) | 2:56 |
-| 49 | [Tequila In My Eyes](https://open.spotify.com/track/0J0zdINlrNtCxTWnyEbwKV) | [Dr\. Peacock](https://open.spotify.com/artist/4RbUYWWjEBb4umwqakOEd3), [The Sickest Squad](https://open.spotify.com/artist/1NGSmZz3W7RduM185NLWdk) | [Tequila In My Eyes](https://open.spotify.com/album/3Nkiil4rkVDYD4oRnCqAPJ) | 3:03 |
-| 50 | [Funk Faker](https://open.spotify.com/track/7LiW603Jdv3P9Jnr07a7zl) | [Noxiouz](https://open.spotify.com/artist/3a898qKIO2UeKsWMKH7R38) | [Funk Faker](https://open.spotify.com/album/2lGHsTPYHpS2SYJreSlxiv) | 2:36 |
+| 49 | [Funk Faker](https://open.spotify.com/track/7LiW603Jdv3P9Jnr07a7zl) | [Noxiouz](https://open.spotify.com/artist/3a898qKIO2UeKsWMKH7R38) | [Funk Faker](https://open.spotify.com/album/2lGHsTPYHpS2SYJreSlxiv) | 2:36 |
+| 50 | [Tequila In My Eyes](https://open.spotify.com/track/0J0zdINlrNtCxTWnyEbwKV) | [Dr\. Peacock](https://open.spotify.com/artist/4RbUYWWjEBb4umwqakOEd3), [The Sickest Squad](https://open.spotify.com/artist/1NGSmZz3W7RduM185NLWdk) | [Tequila In My Eyes](https://open.spotify.com/album/3Nkiil4rkVDYD4oRnCqAPJ) | 3:03 |
 
 Snapshot ID: `AAAAAHAzv2YuSPshH4U/wLiCgrZ4ClsT`

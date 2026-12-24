@@ -1,6 +1,6 @@
 {
   "description": "African Praise music taking you all the way up!",
-  "num_followers": 27701,
+  "num_followers": 27712,
   "original_name": "Higher",
   "owner": {
     "name": "Spotify",
@@ -253,6 +253,22 @@
       "url": "https://open.spotify.com/track/0ewbIJFfBhsrg3gt7n68zP"
     },
     {
+      "added_at": "2026-03-13 00:01:19",
+      "album": {
+        "name": "Reckless Lover",
+        "url": "https://open.spotify.com/album/6P1Sbx3KoBeJpLCc7PllDB"
+      },
+      "artists": [
+        {
+          "name": "Paul Tomisin",
+          "url": "https://open.spotify.com/artist/5lFNvgjjW0gug2hAG5RPrQ"
+        }
+      ],
+      "duration_ms": 537386,
+      "name": "Reckless Lover",
+      "url": "https://open.spotify.com/track/65jA8kJUA3BHyH1h1QGkwk"
+    },
+    {
       "added_at": "2026-01-30 00:01:25",
       "album": {
         "name": "Unending Joy",
@@ -271,22 +287,6 @@
       "duration_ms": 585453,
       "name": "Unending Joy",
       "url": "https://open.spotify.com/track/5Ze3zGf8vy3KNI64MAyOXa"
-    },
-    {
-      "added_at": "2026-03-13 00:01:19",
-      "album": {
-        "name": "Reckless Lover",
-        "url": "https://open.spotify.com/album/6P1Sbx3KoBeJpLCc7PllDB"
-      },
-      "artists": [
-        {
-          "name": "Paul Tomisin",
-          "url": "https://open.spotify.com/artist/5lFNvgjjW0gug2hAG5RPrQ"
-        }
-      ],
-      "duration_ms": 537386,
-      "name": "Reckless Lover",
-      "url": "https://open.spotify.com/track/65jA8kJUA3BHyH1h1QGkwk"
     },
     {
       "added_at": "2026-05-01 00:02:20",
@@ -319,6 +319,30 @@
       "duration_ms": 488149,
       "name": "MY GOD, YOU ARE GOOD",
       "url": "https://open.spotify.com/track/5Kipo6rCgdizoEKxyRvbST"
+    },
+    {
+      "added_at": "2026-11-06 00:02:01",
+      "album": {
+        "name": "Gbayin Gbope / Korin Iyin (Medley)",
+        "url": "https://open.spotify.com/album/4bMoUYGl6GRydOfKrDqZts"
+      },
+      "artists": [
+        {
+          "name": "EmmaOMG",
+          "url": "https://open.spotify.com/artist/7a03YaPRYV8Ym2LwMPvDJz"
+        },
+        {
+          "name": "The OhEmGee Band",
+          "url": "https://open.spotify.com/artist/0IOcTumhI9iYAbFJEerdvx"
+        },
+        {
+          "name": "The OhEmGee Choir",
+          "url": "https://open.spotify.com/artist/3anQm3u8qGQyPeAOh0bAzb"
+        }
+      ],
+      "duration_ms": 736921,
+      "name": "Gbayin Gbope / Korin Iyin (Medley)",
+      "url": "https://open.spotify.com/track/1ZTwvEivl97wmdyXnHa1GA"
     },
     {
       "added_at": "2025-12-12 00:01:22",
@@ -373,30 +397,6 @@
       "url": "https://open.spotify.com/track/4VGnb9i2pDrPhppHLmfVHb"
     },
     {
-      "added_at": "2026-11-06 00:02:01",
-      "album": {
-        "name": "Gbayin Gbope / Korin Iyin (Medley)",
-        "url": "https://open.spotify.com/album/4bMoUYGl6GRydOfKrDqZts"
-      },
-      "artists": [
-        {
-          "name": "EmmaOMG",
-          "url": "https://open.spotify.com/artist/7a03YaPRYV8Ym2LwMPvDJz"
-        },
-        {
-          "name": "The OhEmGee Band",
-          "url": "https://open.spotify.com/artist/0IOcTumhI9iYAbFJEerdvx"
-        },
-        {
-          "name": "The OhEmGee Choir",
-          "url": "https://open.spotify.com/artist/3anQm3u8qGQyPeAOh0bAzb"
-        }
-      ],
-      "duration_ms": 736921,
-      "name": "Gbayin Gbope / Korin Iyin (Medley)",
-      "url": "https://open.spotify.com/track/1ZTwvEivl97wmdyXnHa1GA"
-    },
-    {
       "added_at": "2026-09-11 00:01:55",
       "album": {
         "name": "REVIVAL",
@@ -449,22 +449,6 @@
       "url": "https://open.spotify.com/track/1XXPxP2QYn1pPhF1oDd6Th"
     },
     {
-      "added_at": "2026-01-09 00:01:28",
-      "album": {
-        "name": "With My Name",
-        "url": "https://open.spotify.com/album/5TjR8fM9WlOCcikQzHQXCB"
-      },
-      "artists": [
-        {
-          "name": "Moses Bliss",
-          "url": "https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM"
-        }
-      ],
-      "duration_ms": 221743,
-      "name": "With My Name",
-      "url": "https://open.spotify.com/track/5WDbJHOq4PksAQVxQbWEQV"
-    },
-    {
       "added_at": "2026-10-23 00:01:22",
       "album": {
         "name": "Locked In",
@@ -479,6 +463,22 @@
       "duration_ms": 180923,
       "name": "Locked In",
       "url": "https://open.spotify.com/track/4CLnVtnk9008KqvBUnsyuE"
+    },
+    {
+      "added_at": "2026-01-09 00:01:28",
+      "album": {
+        "name": "With My Name",
+        "url": "https://open.spotify.com/album/5TjR8fM9WlOCcikQzHQXCB"
+      },
+      "artists": [
+        {
+          "name": "Moses Bliss",
+          "url": "https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM"
+        }
+      ],
+      "duration_ms": 221743,
+      "name": "With My Name",
+      "url": "https://open.spotify.com/track/5WDbJHOq4PksAQVxQbWEQV"
     },
     {
       "added_at": "2026-09-25 00:01:16",
@@ -531,6 +531,26 @@
       "duration_ms": 192676,
       "name": "EZI CHINEKE (DRILL)",
       "url": "https://open.spotify.com/track/4LNulzWo7heM1Kznwfrm0t"
+    },
+    {
+      "added_at": "2026-05-29 00:01:49",
+      "album": {
+        "name": "Holy Spirit",
+        "url": "https://open.spotify.com/album/3o3pHXAbeUh0uTG2cZ9vJ2"
+      },
+      "artists": [
+        {
+          "name": "KHAEL",
+          "url": "https://open.spotify.com/artist/7f1NLCuBpkGnSbwEVClaGW"
+        },
+        {
+          "name": "Moses Bliss",
+          "url": "https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM"
+        }
+      ],
+      "duration_ms": 159220,
+      "name": "Holy Spirit",
+      "url": "https://open.spotify.com/track/6qMEFM7wncWmD6LvxXdZnQ"
     },
     {
       "added_at": "2026-10-16 00:01:42",
@@ -587,26 +607,6 @@
       "duration_ms": 161946,
       "name": "Father's House",
       "url": "https://open.spotify.com/track/46bcoIj9BhA7395s5tlZMN"
-    },
-    {
-      "added_at": "2026-05-29 00:01:49",
-      "album": {
-        "name": "Holy Spirit",
-        "url": "https://open.spotify.com/album/3o3pHXAbeUh0uTG2cZ9vJ2"
-      },
-      "artists": [
-        {
-          "name": "KHAEL",
-          "url": "https://open.spotify.com/artist/7f1NLCuBpkGnSbwEVClaGW"
-        },
-        {
-          "name": "Moses Bliss",
-          "url": "https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM"
-        }
-      ],
-      "duration_ms": 159220,
-      "name": "Holy Spirit",
-      "url": "https://open.spotify.com/track/6qMEFM7wncWmD6LvxXdZnQ"
     },
     {
       "added_at": "2026-11-13 00:01:52",
@@ -669,6 +669,22 @@
       "url": "https://open.spotify.com/track/072Sq0ueJbKXahJvg21OC8"
     },
     {
+      "added_at": "2026-12-18 00:01:41",
+      "album": {
+        "name": "CHRISTO DISCO (Deluxe)",
+        "url": "https://open.spotify.com/album/0G4FTW0V8k9HQDR5F17ViV"
+      },
+      "artists": [
+        {
+          "name": "AratheJay",
+          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
+        }
+      ],
+      "duration_ms": 185793,
+      "name": "Mighty Defender",
+      "url": "https://open.spotify.com/track/7JfAnCSbINnSfR8TZ171O2"
+    },
+    {
       "added_at": "2026-09-25 00:01:16",
       "album": {
         "name": "Ayaya",
@@ -713,22 +729,6 @@
       "url": "https://open.spotify.com/track/18oSLr0nINKjtvCAQZB8qr"
     },
     {
-      "added_at": "2026-12-18 00:01:41",
-      "album": {
-        "name": "CHRISTO DISCO (Deluxe)",
-        "url": "https://open.spotify.com/album/0G4FTW0V8k9HQDR5F17ViV"
-      },
-      "artists": [
-        {
-          "name": "AratheJay",
-          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
-        }
-      ],
-      "duration_ms": 185793,
-      "name": "Mighty Defender",
-      "url": "https://open.spotify.com/track/7JfAnCSbINnSfR8TZ171O2"
-    },
-    {
       "added_at": "2026-08-28 00:01:39",
       "album": {
         "name": "YAHWEH",
@@ -761,26 +761,6 @@
       "url": "https://open.spotify.com/track/2XqCY3rGj9lQtfghvaucTT"
     },
     {
-      "added_at": "2026-09-25 00:01:16",
-      "album": {
-        "name": "Already Loved",
-        "url": "https://open.spotify.com/album/0s3raoXRQiFVnnUDZ7H9oP"
-      },
-      "artists": [
-        {
-          "name": "Limoblaze",
-          "url": "https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT"
-        },
-        {
-          "name": "Johnny Drille",
-          "url": "https://open.spotify.com/artist/4f8vvLN5Rt3WszqOqVR9e9"
-        }
-      ],
-      "duration_ms": 226605,
-      "name": "Already Loved",
-      "url": "https://open.spotify.com/track/1eQcRsCGoDTiRmTLPzPbae"
-    },
-    {
       "added_at": "2026-12-04 00:01:19",
       "album": {
         "name": "THIS GOD II",
@@ -799,6 +779,26 @@
       "duration_ms": 254377,
       "name": "THIS GOD II",
       "url": "https://open.spotify.com/track/3WKmYm44dzkcXnba02MCBt"
+    },
+    {
+      "added_at": "2026-09-25 00:01:16",
+      "album": {
+        "name": "Already Loved",
+        "url": "https://open.spotify.com/album/0s3raoXRQiFVnnUDZ7H9oP"
+      },
+      "artists": [
+        {
+          "name": "Limoblaze",
+          "url": "https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT"
+        },
+        {
+          "name": "Johnny Drille",
+          "url": "https://open.spotify.com/artist/4f8vvLN5Rt3WszqOqVR9e9"
+        }
+      ],
+      "duration_ms": 226605,
+      "name": "Already Loved",
+      "url": "https://open.spotify.com/track/1eQcRsCGoDTiRmTLPzPbae"
     },
     {
       "added_at": "2026-11-20 00:01:48",
@@ -829,22 +829,6 @@
       "url": "https://open.spotify.com/track/1WMk0lkidxPEoKGTzUhFaM"
     },
     {
-      "added_at": "2026-10-30 00:01:07",
-      "album": {
-        "name": "LAMB",
-        "url": "https://open.spotify.com/album/1bZ52j2YLxloVYBdVJJgGn"
-      },
-      "artists": [
-        {
-          "name": "Princeton South",
-          "url": "https://open.spotify.com/artist/5BoFZUfqPCRXgzBUWEU8wn"
-        }
-      ],
-      "duration_ms": 168461,
-      "name": "BOUNDLESS LOVE",
-      "url": "https://open.spotify.com/track/037nCZ4isleHMcRyeAIv6C"
-    },
-    {
       "added_at": "2026-10-23 00:01:22",
       "album": {
         "name": "Kwa Neema",
@@ -865,6 +849,38 @@
       "url": "https://open.spotify.com/track/75z0PDyGgrN4VCkU2xiNvV"
     },
     {
+      "added_at": "2026-10-30 00:01:07",
+      "album": {
+        "name": "LAMB",
+        "url": "https://open.spotify.com/album/1bZ52j2YLxloVYBdVJJgGn"
+      },
+      "artists": [
+        {
+          "name": "Princeton South",
+          "url": "https://open.spotify.com/artist/5BoFZUfqPCRXgzBUWEU8wn"
+        }
+      ],
+      "duration_ms": 168461,
+      "name": "BOUNDLESS LOVE",
+      "url": "https://open.spotify.com/track/037nCZ4isleHMcRyeAIv6C"
+    },
+    {
+      "added_at": "2026-10-16 00:01:42",
+      "album": {
+        "name": "Jesus Don Win",
+        "url": "https://open.spotify.com/album/3CdAw62SeDBFxoSzUeNTPY"
+      },
+      "artists": [
+        {
+          "name": "Chinwe Zoe",
+          "url": "https://open.spotify.com/artist/4uJO4oUQkFkxTTPMGAL9nL"
+        }
+      ],
+      "duration_ms": 353750,
+      "name": "Jesus Don Win",
+      "url": "https://open.spotify.com/track/5dfhfZ8CXlxCehe5cJGKtE"
+    },
+    {
       "added_at": "2026-09-11 00:01:55",
       "album": {
         "name": "Super Power II Pack",
@@ -883,22 +899,6 @@
       "duration_ms": 148607,
       "name": "Super Power II",
       "url": "https://open.spotify.com/track/06GKUmEBjcUAeM0FfbSphf"
-    },
-    {
-      "added_at": "2026-10-16 00:01:42",
-      "album": {
-        "name": "Jesus Don Win",
-        "url": "https://open.spotify.com/album/3CdAw62SeDBFxoSzUeNTPY"
-      },
-      "artists": [
-        {
-          "name": "Chinwe Zoe",
-          "url": "https://open.spotify.com/artist/4uJO4oUQkFkxTTPMGAL9nL"
-        }
-      ],
-      "duration_ms": 353750,
-      "name": "Jesus Don Win",
-      "url": "https://open.spotify.com/track/5dfhfZ8CXlxCehe5cJGKtE"
     },
     {
       "added_at": "2026-08-21 00:01:32",
@@ -935,6 +935,22 @@
       "duration_ms": 244137,
       "name": "Thank You (Psalm 7:17)",
       "url": "https://open.spotify.com/track/7zCdoLDBEmdgkrYc4rAkHY"
+    },
+    {
+      "added_at": "2026-11-06 00:02:01",
+      "album": {
+        "name": "Highly Favoured",
+        "url": "https://open.spotify.com/album/7g86ABeBB7MIBuNXKtWXqy"
+      },
+      "artists": [
+        {
+          "name": "Lilian Nneji",
+          "url": "https://open.spotify.com/artist/2Ay5bXW6SZOV8sOkqkfNpa"
+        }
+      ],
+      "duration_ms": 392437,
+      "name": "Grateful",
+      "url": "https://open.spotify.com/track/0DVZEuscIw7Gqma9h5fXGt"
     },
     {
       "added_at": "2026-11-20 00:01:48",
@@ -983,22 +999,6 @@
     {
       "added_at": "2026-11-06 00:02:01",
       "album": {
-        "name": "Highly Favoured",
-        "url": "https://open.spotify.com/album/7g86ABeBB7MIBuNXKtWXqy"
-      },
-      "artists": [
-        {
-          "name": "Lilian Nneji",
-          "url": "https://open.spotify.com/artist/2Ay5bXW6SZOV8sOkqkfNpa"
-        }
-      ],
-      "duration_ms": 392437,
-      "name": "Grateful",
-      "url": "https://open.spotify.com/track/0DVZEuscIw7Gqma9h5fXGt"
-    },
-    {
-      "added_at": "2026-11-06 00:02:01",
-      "album": {
         "name": "Awesome Odogwu",
         "url": "https://open.spotify.com/album/3Q0g7cpzO4rvebRQISXvlj"
       },
@@ -1035,22 +1035,6 @@
     {
       "added_at": "2026-10-30 00:01:07",
       "album": {
-        "name": "Sofri Sofri",
-        "url": "https://open.spotify.com/album/07hSwtYeFxIzQj8MshWTFa"
-      },
-      "artists": [
-        {
-          "name": "nina shezz",
-          "url": "https://open.spotify.com/artist/3Ikru0a7ptudLEI5kBRdw8"
-        }
-      ],
-      "duration_ms": 130485,
-      "name": "Sofri Sofri",
-      "url": "https://open.spotify.com/track/5NcrAC3Wf8XdSwRGwSFzrd"
-    },
-    {
-      "added_at": "2026-10-30 00:01:07",
-      "album": {
         "name": "AFFIRMED",
         "url": "https://open.spotify.com/album/2ymLCxSwoP4uZof0gH7LTD"
       },
@@ -1063,6 +1047,22 @@
       "duration_ms": 155089,
       "name": "THE DAY",
       "url": "https://open.spotify.com/track/6rx68bkerYYaQJB76gVWxB"
+    },
+    {
+      "added_at": "2026-10-30 00:01:07",
+      "album": {
+        "name": "Sofri Sofri",
+        "url": "https://open.spotify.com/album/07hSwtYeFxIzQj8MshWTFa"
+      },
+      "artists": [
+        {
+          "name": "nina shezz",
+          "url": "https://open.spotify.com/artist/3Ikru0a7ptudLEI5kBRdw8"
+        }
+      ],
+      "duration_ms": 130485,
+      "name": "Sofri Sofri",
+      "url": "https://open.spotify.com/track/5NcrAC3Wf8XdSwRGwSFzrd"
     },
     {
       "added_at": "2026-11-06 00:02:01",
@@ -1085,6 +1085,22 @@
       "url": "https://open.spotify.com/track/1wIxkiisXdRDA6DgMuRem8"
     },
     {
+      "added_at": "2026-03-27 00:01:12",
+      "album": {
+        "name": "Jehovah Move",
+        "url": "https://open.spotify.com/album/6BZRvHDc4aHW40nIjr5mBm"
+      },
+      "artists": [
+        {
+          "name": "Sikaflames",
+          "url": "https://open.spotify.com/artist/1g45lpGTrdvpcNlQ3ZQnRg"
+        }
+      ],
+      "duration_ms": 221077,
+      "name": "Jehovah Move",
+      "url": "https://open.spotify.com/track/6qW4DOv4LVcjIuP96YTMX3"
+    },
+    {
       "added_at": "2026-10-30 00:01:07",
       "album": {
         "name": "God's Got Me",
@@ -1103,22 +1119,6 @@
       "duration_ms": 186428,
       "name": "God's Got Me",
       "url": "https://open.spotify.com/track/2vUyR4TFdNJ70Ghhkzw5jY"
-    },
-    {
-      "added_at": "2026-03-27 00:01:12",
-      "album": {
-        "name": "Jehovah Move",
-        "url": "https://open.spotify.com/album/6BZRvHDc4aHW40nIjr5mBm"
-      },
-      "artists": [
-        {
-          "name": "Sikaflames",
-          "url": "https://open.spotify.com/artist/1g45lpGTrdvpcNlQ3ZQnRg"
-        }
-      ],
-      "duration_ms": 221077,
-      "name": "Jehovah Move",
-      "url": "https://open.spotify.com/track/6qW4DOv4LVcjIuP96YTMX3"
     },
     {
       "added_at": "2026-11-27 00:01:31",
@@ -1157,22 +1157,6 @@
       "url": "https://open.spotify.com/track/6xVJYsNecWgmm603J0anpo"
     },
     {
-      "added_at": "2026-02-13 00:01:36",
-      "album": {
-        "name": "uptown",
-        "url": "https://open.spotify.com/album/3tVKCVSO21t2ZVdnid4EBe"
-      },
-      "artists": [
-        {
-          "name": "IMRSQD",
-          "url": "https://open.spotify.com/artist/3SjPZFpbGUgmdGqpLIZ2lc"
-        }
-      ],
-      "duration_ms": 123428,
-      "name": "uptown",
-      "url": "https://open.spotify.com/track/3VGUd7kzUu7e7z93Ij4Vcs"
-    },
-    {
       "added_at": "2026-12-11 00:02:00",
       "album": {
         "name": "Gratitude",
@@ -1187,6 +1171,22 @@
       "duration_ms": 304921,
       "name": "LORD I'M GRATEFUL",
       "url": "https://open.spotify.com/track/6dXTX3YiPjOs4LdM0tj9Or"
+    },
+    {
+      "added_at": "2026-02-13 00:01:36",
+      "album": {
+        "name": "uptown",
+        "url": "https://open.spotify.com/album/3tVKCVSO21t2ZVdnid4EBe"
+      },
+      "artists": [
+        {
+          "name": "IMRSQD",
+          "url": "https://open.spotify.com/artist/3SjPZFpbGUgmdGqpLIZ2lc"
+        }
+      ],
+      "duration_ms": 123428,
+      "name": "uptown",
+      "url": "https://open.spotify.com/track/3VGUd7kzUu7e7z93Ij4Vcs"
     },
     {
       "added_at": "2026-11-13 00:01:52",
@@ -1305,22 +1305,6 @@
       "url": "https://open.spotify.com/track/0yzSnOcqUEXXdtdPovjtCA"
     },
     {
-      "added_at": "2026-10-23 00:01:22",
-      "album": {
-        "name": "Obuliwo",
-        "url": "https://open.spotify.com/album/0YDd5KDb9XgMCkbWLbk6Wi"
-      },
-      "artists": [
-        {
-          "name": "Emec King",
-          "url": "https://open.spotify.com/artist/22hhNlyJtjk82HXmlCBYRs"
-        }
-      ],
-      "duration_ms": 200071,
-      "name": "Obuliwo",
-      "url": "https://open.spotify.com/track/5p77UmBB635OCmdIJsTzi0"
-    },
-    {
       "added_at": "2026-11-13 00:01:52",
       "album": {
         "name": "KOLEBAJE",
@@ -1339,6 +1323,22 @@
       "duration_ms": 179183,
       "name": "KOLEBAJE",
       "url": "https://open.spotify.com/track/33A0BDZtzIvmjQcOWKjqRg"
+    },
+    {
+      "added_at": "2026-10-23 00:01:22",
+      "album": {
+        "name": "Obuliwo",
+        "url": "https://open.spotify.com/album/0YDd5KDb9XgMCkbWLbk6Wi"
+      },
+      "artists": [
+        {
+          "name": "Emec King",
+          "url": "https://open.spotify.com/artist/22hhNlyJtjk82HXmlCBYRs"
+        }
+      ],
+      "duration_ms": 200071,
+      "name": "Obuliwo",
+      "url": "https://open.spotify.com/track/5p77UmBB635OCmdIJsTzi0"
     },
     {
       "added_at": "2026-10-16 00:01:42",
@@ -1383,22 +1383,22 @@
     {
       "added_at": "2026-11-27 00:01:31",
       "album": {
-        "name": "No Weapon",
-        "url": "https://open.spotify.com/album/6sQ5B1W2XnQt8NEqXQiC0e"
+        "name": "How Far",
+        "url": "https://open.spotify.com/album/2lsoQNx8qi0wk80UdLx5RZ"
       },
       "artists": [
         {
-          "name": "B Jazz",
-          "url": "https://open.spotify.com/artist/6dK4RRKNrcATMmMySMmU5d"
+          "name": "Scott Evans",
+          "url": "https://open.spotify.com/artist/7cNvuCgJHQfzdOZlhQ3W5r"
         },
         {
-          "name": "Moses Akoh",
-          "url": "https://open.spotify.com/artist/6mUEeS22r3xn9ksKKgENrT"
+          "name": "Kofi Karikari",
+          "url": "https://open.spotify.com/artist/0xhT4axNpehsv6iBReJgAE"
         }
       ],
-      "duration_ms": 549000,
-      "name": "No Weapon",
-      "url": "https://open.spotify.com/track/3UXlrXic53pVfbfsu8tgJ2"
+      "duration_ms": 128644,
+      "name": "How Far",
+      "url": "https://open.spotify.com/track/2xUZXpudHO6X9rhcnFEatR"
     },
     {
       "added_at": "2026-10-23 00:01:22",
@@ -1435,42 +1435,22 @@
     {
       "added_at": "2026-11-27 00:01:31",
       "album": {
-        "name": "How Far",
-        "url": "https://open.spotify.com/album/2lsoQNx8qi0wk80UdLx5RZ"
+        "name": "No Weapon",
+        "url": "https://open.spotify.com/album/6sQ5B1W2XnQt8NEqXQiC0e"
       },
       "artists": [
         {
-          "name": "Scott Evans",
-          "url": "https://open.spotify.com/artist/7cNvuCgJHQfzdOZlhQ3W5r"
+          "name": "B Jazz",
+          "url": "https://open.spotify.com/artist/6dK4RRKNrcATMmMySMmU5d"
         },
         {
-          "name": "Kofi Karikari",
-          "url": "https://open.spotify.com/artist/0xhT4axNpehsv6iBReJgAE"
+          "name": "Moses Akoh",
+          "url": "https://open.spotify.com/artist/6mUEeS22r3xn9ksKKgENrT"
         }
       ],
-      "duration_ms": 128644,
-      "name": "How Far",
-      "url": "https://open.spotify.com/track/2xUZXpudHO6X9rhcnFEatR"
-    },
-    {
-      "added_at": "2026-03-27 00:01:12",
-      "album": {
-        "name": "After The Storm",
-        "url": "https://open.spotify.com/album/0KAOzTgE6sRm9LKOoFsPW4"
-      },
-      "artists": [
-        {
-          "name": "Del B",
-          "url": "https://open.spotify.com/artist/6lDz9VhPe8FMyUEWpMdj2t"
-        },
-        {
-          "name": "DJ Boat",
-          "url": "https://open.spotify.com/artist/0Btky5ia7ihAQE8UEXPmbQ"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "After The Storm",
-      "url": "https://open.spotify.com/track/4hXheeJyYrG8j6YpKzZd38"
+      "duration_ms": 549000,
+      "name": "No Weapon",
+      "url": "https://open.spotify.com/track/3UXlrXic53pVfbfsu8tgJ2"
     },
     {
       "added_at": "2026-12-04 00:01:19",
@@ -1493,24 +1473,24 @@
       "url": "https://open.spotify.com/track/6CwyOCOhe50bAOhVz8Fu8o"
     },
     {
-      "added_at": "2026-11-13 00:01:52",
+      "added_at": "2026-03-27 00:01:12",
       "album": {
-        "name": "Only One Name (Live)",
-        "url": "https://open.spotify.com/album/24rezn0RDOp5Aso5EpIOYT"
+        "name": "After The Storm",
+        "url": "https://open.spotify.com/album/0KAOzTgE6sRm9LKOoFsPW4"
       },
       "artists": [
         {
-          "name": "Esther Jonathan",
-          "url": "https://open.spotify.com/artist/2VwZIHK1W8Izjud3aASxA9"
+          "name": "Del B",
+          "url": "https://open.spotify.com/artist/6lDz9VhPe8FMyUEWpMdj2t"
         },
         {
-          "name": "David Dam",
-          "url": "https://open.spotify.com/artist/1vNw15c6UztXmCZTCwTPdc"
+          "name": "DJ Boat",
+          "url": "https://open.spotify.com/artist/0Btky5ia7ihAQE8UEXPmbQ"
         }
       ],
-      "duration_ms": 458971,
-      "name": "Only One Name - Live",
-      "url": "https://open.spotify.com/track/097s8eGUUEFjL8DxiEBOJ1"
+      "duration_ms": 168000,
+      "name": "After The Storm",
+      "url": "https://open.spotify.com/track/4hXheeJyYrG8j6YpKzZd38"
     },
     {
       "added_at": "2026-12-11 00:02:00",
@@ -1533,20 +1513,48 @@
       "url": "https://open.spotify.com/track/7mPQUotuockXEOjRel1j7R"
     },
     {
-      "added_at": "2026-11-20 00:01:48",
+      "added_at": "2026-11-13 00:01:52",
       "album": {
-        "name": "Omeriwo",
-        "url": "https://open.spotify.com/album/1iq5v62OmLO14qq6Q8m3Vg"
+        "name": "Only One Name (Live)",
+        "url": "https://open.spotify.com/album/24rezn0RDOp5Aso5EpIOYT"
       },
       "artists": [
         {
-          "name": "Dr Ugonma",
-          "url": "https://open.spotify.com/artist/1ezWgINGP5TC8PIOm0pSJc"
+          "name": "Esther Jonathan",
+          "url": "https://open.spotify.com/artist/2VwZIHK1W8Izjud3aASxA9"
+        },
+        {
+          "name": "David Dam",
+          "url": "https://open.spotify.com/artist/1vNw15c6UztXmCZTCwTPdc"
         }
       ],
-      "duration_ms": 262475,
-      "name": "Omeriwo",
-      "url": "https://open.spotify.com/track/6sHw5PDrt0SarVTsrSzsLR"
+      "duration_ms": 458971,
+      "name": "Only One Name - Live",
+      "url": "https://open.spotify.com/track/097s8eGUUEFjL8DxiEBOJ1"
+    },
+    {
+      "added_at": "2026-09-18 00:01:36",
+      "album": {
+        "name": "Riverside",
+        "url": "https://open.spotify.com/album/51PsOEme7VfzdNxYiSwGo5"
+      },
+      "artists": [
+        {
+          "name": "LAMB CULTURE.",
+          "url": "https://open.spotify.com/artist/7ekDyLis0zh78DffR8wjW9"
+        },
+        {
+          "name": "Benji Kasule",
+          "url": "https://open.spotify.com/artist/53sV72PJJCP9xX96d6eFgh"
+        },
+        {
+          "name": "Johay",
+          "url": "https://open.spotify.com/artist/5AMZQzbWtj39A4bRoObz9e"
+        }
+      ],
+      "duration_ms": 193658,
+      "name": "Riverside",
+      "url": "https://open.spotify.com/track/3mr4ss6jZzRWRgQoSRNUSf"
     }
   ],
   "unique_name": "Higher",

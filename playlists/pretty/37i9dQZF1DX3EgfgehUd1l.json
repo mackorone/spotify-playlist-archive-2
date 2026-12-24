@@ -1,6 +1,6 @@
 {
   "description": "Vintage easy listening from the fifties...",
-  "num_followers": 179536,
+  "num_followers": 179541,
   "original_name": "Easy 50s",
   "owner": {
     "name": "Spotify",
@@ -919,22 +919,6 @@
     {
       "added_at": "2023-10-17 16:18:55",
       "album": {
-        "name": "Oh Baby! Best Of Volume 1 1951-1954",
-        "url": "https://open.spotify.com/album/5oB98W4XDmCRohkPNYozF2"
-      },
-      "artists": [
-        {
-          "name": "The Four Knights",
-          "url": "https://open.spotify.com/artist/7wzsyXOEYmwxPXCcposy74"
-        }
-      ],
-      "duration_ms": 127386,
-      "name": "I Get So Lonely (When I Dream About You)",
-      "url": "https://open.spotify.com/track/1LvJvqApB38VYkZDoFfhxC"
-    },
-    {
-      "added_at": "2023-10-17 16:18:55",
-      "album": {
         "name": "Frankie Laine's Greatest Hits",
         "url": "https://open.spotify.com/album/0Z1J1n3fJPA53HLGtzi8HD"
       },
@@ -947,6 +931,22 @@
       "duration_ms": 174693,
       "name": "Moonlight Gambler",
       "url": "https://open.spotify.com/track/27jaiKKAGY0HXVXkOGnUJW"
+    },
+    {
+      "added_at": "2023-10-17 16:18:55",
+      "album": {
+        "name": "Oh Baby! Best Of Volume 1 1951-1954",
+        "url": "https://open.spotify.com/album/5oB98W4XDmCRohkPNYozF2"
+      },
+      "artists": [
+        {
+          "name": "The Four Knights",
+          "url": "https://open.spotify.com/artist/7wzsyXOEYmwxPXCcposy74"
+        }
+      ],
+      "duration_ms": 127386,
+      "name": "I Get So Lonely (When I Dream About You)",
+      "url": "https://open.spotify.com/track/1LvJvqApB38VYkZDoFfhxC"
     },
     {
       "added_at": "2023-10-17 16:18:55",
@@ -999,22 +999,6 @@
     {
       "added_at": "2023-10-17 16:18:55",
       "album": {
-        "name": "Skiffle - From Britain to Broadway",
-        "url": "https://open.spotify.com/album/5wxaPwp9lFcVpcjzr8YsNS"
-      },
-      "artists": [
-        {
-          "name": "Johnny Duncan & The Blue Grass Boys",
-          "url": "https://open.spotify.com/artist/5fEbMt6fvVtVp9RGkNWU5k"
-        }
-      ],
-      "duration_ms": 151186,
-      "name": "Last Train to San Fernando",
-      "url": "https://open.spotify.com/track/63fDzYusBC0MeUkmM856ug"
-    },
-    {
-      "added_at": "2023-10-17 16:18:55",
-      "album": {
         "name": "Pure... '50s",
         "url": "https://open.spotify.com/album/01YaGa6qd4HjIPjyJI8mpb"
       },
@@ -1027,6 +1011,22 @@
       "duration_ms": 157586,
       "name": "High Noon (Do Not Forsake Me)",
       "url": "https://open.spotify.com/track/2KA7Kytj9Ahdb6tX74EJJ3"
+    },
+    {
+      "added_at": "2023-10-17 16:18:55",
+      "album": {
+        "name": "Skiffle - From Britain to Broadway",
+        "url": "https://open.spotify.com/album/5wxaPwp9lFcVpcjzr8YsNS"
+      },
+      "artists": [
+        {
+          "name": "Johnny Duncan & The Blue Grass Boys",
+          "url": "https://open.spotify.com/artist/5fEbMt6fvVtVp9RGkNWU5k"
+        }
+      ],
+      "duration_ms": 151186,
+      "name": "Last Train to San Fernando",
+      "url": "https://open.spotify.com/track/63fDzYusBC0MeUkmM856ug"
     },
     {
       "added_at": "2023-10-17 16:18:55",
@@ -1319,18 +1319,22 @@
     {
       "added_at": "2023-10-17 16:18:55",
       "album": {
-        "name": "Original Hits - 50s",
-        "url": "https://open.spotify.com/album/5F5iEKIrS6EZmItYyvAQjx"
+        "name": "Hits",
+        "url": "https://open.spotify.com/album/52dzyLWumJQhP25q0BCBRX"
       },
       "artists": [
         {
-          "name": "Laurie London",
-          "url": "https://open.spotify.com/artist/0oqCI59nwfnmdeofg0TApe"
+          "name": "Frankie Laine",
+          "url": "https://open.spotify.com/artist/3cgO5CdhEHKMxldjZlP5ix"
+        },
+        {
+          "name": "Percy Faith & His Orchestra",
+          "url": "https://open.spotify.com/artist/24DQLSng7bKZD4GXLIaQbv"
         }
       ],
-      "duration_ms": 141520,
-      "name": "He's Got the Whole World in His Hands",
-      "url": "https://open.spotify.com/track/1P3ZqCqZVd2MTTTpM6GljU"
+      "duration_ms": 140253,
+      "name": "A Woman in Love (with Percy Faith & His Orchestra)",
+      "url": "https://open.spotify.com/track/51kNuqPnmllwTygxcMhC7P"
     }
   ],
   "unique_name": "Easy 50s",

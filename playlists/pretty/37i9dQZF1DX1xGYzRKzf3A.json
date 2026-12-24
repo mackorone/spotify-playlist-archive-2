@@ -1,6 +1,6 @@
 {
   "description": "Tierra linda que siempre sue\u00f1o, y que muy dentro llevo. Ciudad de Monterrey \u2665\ufe0f",
-  "num_followers": 182107,
+  "num_followers": 182160,
   "original_name": "Coraz\u00f3n Regio ",
   "owner": {
     "name": "Spotify",
@@ -311,22 +311,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Mucho Barato",
-        "url": "https://open.spotify.com/album/12Fkvf2oi1B6yjDwkMrUog"
-      },
-      "artists": [
-        {
-          "name": "Control Machete",
-          "url": "https://open.spotify.com/artist/628gUkswCfCS1hIOOHmIpK"
-        }
-      ],
-      "duration_ms": 215266,
-      "name": "Comprendes, Mendes?",
-      "url": "https://open.spotify.com/track/2YRDxUyqAXbukcjClvuYsd"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Vol. 4",
         "url": "https://open.spotify.com/album/7LP8ofOXYH2AGzc8ZCt0Oe"
       },
@@ -339,6 +323,22 @@
       "duration_ms": 183093,
       "name": "Vato Sencillo",
       "url": "https://open.spotify.com/track/1QkDbaPjLHycyBsJzOHexj"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Mucho Barato",
+        "url": "https://open.spotify.com/album/12Fkvf2oi1B6yjDwkMrUog"
+      },
+      "artists": [
+        {
+          "name": "Control Machete",
+          "url": "https://open.spotify.com/artist/628gUkswCfCS1hIOOHmIpK"
+        }
+      ],
+      "duration_ms": 215266,
+      "name": "Comprendes, Mendes?",
+      "url": "https://open.spotify.com/track/2YRDxUyqAXbukcjClvuYsd"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -371,6 +371,22 @@
       "duration_ms": 168720,
       "name": "Celoso",
       "url": "https://open.spotify.com/track/0NZtpFRzI4ZygqISV7fTtD"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Aqu\u00ed Est\u00e1n!..",
+        "url": "https://open.spotify.com/album/05XTL5zW5DH7JvoFrRLPnF"
+      },
+      "artists": [
+        {
+          "name": "El Poder Del Norte",
+          "url": "https://open.spotify.com/artist/4E9GScOUpq8PgyRhItXx7x"
+        }
+      ],
+      "duration_ms": 143306,
+      "name": "Pero Me Perdonas",
+      "url": "https://open.spotify.com/track/0GB7KpAMq8wqhFQXm18hgR"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -411,22 +427,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Aqu\u00ed Est\u00e1n!..",
-        "url": "https://open.spotify.com/album/05XTL5zW5DH7JvoFrRLPnF"
-      },
-      "artists": [
-        {
-          "name": "El Poder Del Norte",
-          "url": "https://open.spotify.com/artist/4E9GScOUpq8PgyRhItXx7x"
-        }
-      ],
-      "duration_ms": 143306,
-      "name": "Pero Me Perdonas",
-      "url": "https://open.spotify.com/track/0GB7KpAMq8wqhFQXm18hgR"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Sincopa",
         "url": "https://open.spotify.com/album/6XpSHxvcHf2VbRpDnMN091"
       },
@@ -459,22 +459,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Cumbias Sin Control",
-        "url": "https://open.spotify.com/album/4WA8OOdFDDoYUoCDnde5UX"
-      },
-      "artists": [
-        {
-          "name": "Control",
-          "url": "https://open.spotify.com/artist/69BX3Y0Y9rzA039eZX2hdx"
-        }
-      ],
-      "duration_ms": 215066,
-      "name": "Cumbia Con La Luna",
-      "url": "https://open.spotify.com/track/0mgTAs7MVas9SyGNQeKFJp"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Soy As\u00ed",
         "url": "https://open.spotify.com/album/1O50KpV6dUvOLMhnmzdLU3"
       },
@@ -487,6 +471,22 @@
       "duration_ms": 227000,
       "name": "Ay! Papacito",
       "url": "https://open.spotify.com/track/3DCtZsugr1hf5YNvykBn7j"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Cumbias Sin Control",
+        "url": "https://open.spotify.com/album/4WA8OOdFDDoYUoCDnde5UX"
+      },
+      "artists": [
+        {
+          "name": "Control",
+          "url": "https://open.spotify.com/artist/69BX3Y0Y9rzA039eZX2hdx"
+        }
+      ],
+      "duration_ms": 215066,
+      "name": "Cumbia Con La Luna",
+      "url": "https://open.spotify.com/track/0mgTAs7MVas9SyGNQeKFJp"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -507,22 +507,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Barrio Bravo",
-        "url": "https://open.spotify.com/album/0ZCip2zkf5EGx7j4QeRRUD"
-      },
-      "artists": [
-        {
-          "name": "Celso Pi\u00f1a",
-          "url": "https://open.spotify.com/artist/6PmfbeAL7jAauFPNyQ5UPi"
-        }
-      ],
-      "duration_ms": 346800,
-      "name": "Cumbia sobre el r\u00edo / Interludio",
-      "url": "https://open.spotify.com/track/77wwKKYeNZnXZ8xChSiSxN"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Pistoleros Famosos",
         "url": "https://open.spotify.com/album/1nJzOScwb2SsJtemleHGrI"
       },
@@ -539,18 +523,18 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Cumbias Sin Control",
-        "url": "https://open.spotify.com/album/4WA8OOdFDDoYUoCDnde5UX"
+        "name": "Barrio Bravo",
+        "url": "https://open.spotify.com/album/0ZCip2zkf5EGx7j4QeRRUD"
       },
       "artists": [
         {
-          "name": "Control",
-          "url": "https://open.spotify.com/artist/69BX3Y0Y9rzA039eZX2hdx"
+          "name": "Celso Pi\u00f1a",
+          "url": "https://open.spotify.com/artist/6PmfbeAL7jAauFPNyQ5UPi"
         }
       ],
-      "duration_ms": 172706,
-      "name": "Tao, Tao",
-      "url": "https://open.spotify.com/track/71J3ktUHU5n0EWAfD7VVFX"
+      "duration_ms": 346800,
+      "name": "Cumbia sobre el r\u00edo / Interludio",
+      "url": "https://open.spotify.com/track/77wwKKYeNZnXZ8xChSiSxN"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -571,6 +555,22 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
+        "name": "Cumbias Sin Control",
+        "url": "https://open.spotify.com/album/4WA8OOdFDDoYUoCDnde5UX"
+      },
+      "artists": [
+        {
+          "name": "Control",
+          "url": "https://open.spotify.com/artist/69BX3Y0Y9rzA039eZX2hdx"
+        }
+      ],
+      "duration_ms": 172706,
+      "name": "Tao, Tao",
+      "url": "https://open.spotify.com/track/71J3ktUHU5n0EWAfD7VVFX"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
         "name": "El Desorden",
         "url": "https://open.spotify.com/album/07XhIDBf3asLUakoprXiek"
       },
@@ -583,6 +583,22 @@
       "duration_ms": 234944,
       "name": "El Desorden",
       "url": "https://open.spotify.com/track/5wTJR7wThGAXecobfYhytr"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Que Hago Aqu\u00ed?",
+        "url": "https://open.spotify.com/album/6CQphijyJq4b6slAFrRXf6"
+      },
+      "artists": [
+        {
+          "name": "Gloria Trevi",
+          "url": "https://open.spotify.com/artist/1Db5GsIoVWYktPoD2nnPZZ"
+        }
+      ],
+      "duration_ms": 221600,
+      "name": "Dr. Psiquiatra",
+      "url": "https://open.spotify.com/track/6FmwfLbteUqHfcz10Ab9yY"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -603,22 +619,6 @@
       "duration_ms": 213613,
       "name": "Aunque no sea conmigo (feat. Caf\u00e9 Tacvba)",
       "url": "https://open.spotify.com/track/199gJ6b1aihvmEqdQZr0qT"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
-        "name": "Que Hago Aqu\u00ed?",
-        "url": "https://open.spotify.com/album/6CQphijyJq4b6slAFrRXf6"
-      },
-      "artists": [
-        {
-          "name": "Gloria Trevi",
-          "url": "https://open.spotify.com/artist/1Db5GsIoVWYktPoD2nnPZZ"
-        }
-      ],
-      "duration_ms": 221600,
-      "name": "Dr. Psiquiatra",
-      "url": "https://open.spotify.com/track/6FmwfLbteUqHfcz10Ab9yY"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -675,22 +675,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Por Amor A Ti",
-        "url": "https://open.spotify.com/album/1O8ZCkuCwPpvTAzhdNOUQy"
-      },
-      "artists": [
-        {
-          "name": "Arnulfo Jr. \"Rey Y As\"",
-          "url": "https://open.spotify.com/artist/02nFFG9OM3C6J5jSSa5zdg"
-        }
-      ],
-      "duration_ms": 217813,
-      "name": "Soy De La Calle",
-      "url": "https://open.spotify.com/track/4ANwRC8rQJHkaciHKYfUzQ"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Nuestra Navidad",
         "url": "https://open.spotify.com/album/2Qor7EZHAQTWGObOaSXaSm"
       },
@@ -703,6 +687,22 @@
       "duration_ms": 230600,
       "name": "Hoy Vi A Santa Claus Besar A Mama",
       "url": "https://open.spotify.com/track/20xpEy5KeTKAvaDU3csbTD"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Por Amor A Ti",
+        "url": "https://open.spotify.com/album/1O8ZCkuCwPpvTAzhdNOUQy"
+      },
+      "artists": [
+        {
+          "name": "Arnulfo Jr. \"Rey Y As\"",
+          "url": "https://open.spotify.com/artist/02nFFG9OM3C6J5jSSa5zdg"
+        }
+      ],
+      "duration_ms": 217813,
+      "name": "Soy De La Calle",
+      "url": "https://open.spotify.com/track/4ANwRC8rQJHkaciHKYfUzQ"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -871,26 +871,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "TRR TAC TAC",
-        "url": "https://open.spotify.com/album/412ep8ZENWHQs1LjXoiepT"
-      },
-      "artists": [
-        {
-          "name": "De Parranda",
-          "url": "https://open.spotify.com/artist/0OTHm6AFLxgeTm0gHNOuWi"
-        },
-        {
-          "name": "Los Morales",
-          "url": "https://open.spotify.com/artist/6ApQFyQipz7e35stMrNG4h"
-        }
-      ],
-      "duration_ms": 187000,
-      "name": "TRR TAC TAC",
-      "url": "https://open.spotify.com/track/4BmSms8iycKEFP8HVL1mlu"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Cumbias Para Bailar",
         "url": "https://open.spotify.com/album/6iDK4vCNdRCpClfTPLk4ne"
       },
@@ -911,18 +891,22 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "ROY",
-        "url": "https://open.spotify.com/album/5Y3U9m4IX1RYja8CpUibj8"
+        "name": "TRR TAC TAC",
+        "url": "https://open.spotify.com/album/412ep8ZENWHQs1LjXoiepT"
       },
       "artists": [
         {
-          "name": "Nsqk",
-          "url": "https://open.spotify.com/artist/1jtvmXiemNFkPO11NMdjfu"
+          "name": "De Parranda",
+          "url": "https://open.spotify.com/artist/0OTHm6AFLxgeTm0gHNOuWi"
+        },
+        {
+          "name": "Los Morales",
+          "url": "https://open.spotify.com/artist/6ApQFyQipz7e35stMrNG4h"
         }
       ],
-      "duration_ms": 275226,
-      "name": "Coraz\u00f3n : Classics",
-      "url": "https://open.spotify.com/track/6V0NuH6KjxjR1GPHPtro53"
+      "duration_ms": 187000,
+      "name": "TRR TAC TAC",
+      "url": "https://open.spotify.com/track/4BmSms8iycKEFP8HVL1mlu"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -943,6 +927,22 @@
       "duration_ms": 209440,
       "name": "Insomnio",
       "url": "https://open.spotify.com/track/179kBZK7Vil0uCDJDewswz"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "ROY",
+        "url": "https://open.spotify.com/album/5Y3U9m4IX1RYja8CpUibj8"
+      },
+      "artists": [
+        {
+          "name": "Nsqk",
+          "url": "https://open.spotify.com/artist/1jtvmXiemNFkPO11NMdjfu"
+        }
+      ],
+      "duration_ms": 275226,
+      "name": "Coraz\u00f3n : Classics",
+      "url": "https://open.spotify.com/track/6V0NuH6KjxjR1GPHPtro53"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -995,6 +995,22 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
+        "name": "Pante\u00f3n Rococ\u00f3",
+        "url": "https://open.spotify.com/album/1mTglsLyY3nJ3Qj7vPtbpg"
+      },
+      "artists": [
+        {
+          "name": "Panteon Rococo",
+          "url": "https://open.spotify.com/artist/11mqrDSFRRz8g0Wb3syJj5"
+        }
+      ],
+      "duration_ms": 180826,
+      "name": "Ac\u00e1bame de Matar",
+      "url": "https://open.spotify.com/track/5VXLuJ4E1FqtAAWLvnpMzV"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
         "name": "ATP",
         "url": "https://open.spotify.com/album/5YAMa7LhSMdWOs1dF93g4V"
       },
@@ -1011,22 +1027,6 @@
       "duration_ms": 180000,
       "name": "MIATA \u1559(\u21c0\u2038\u21bc\u2036)\u1557",
       "url": "https://open.spotify.com/track/1k15ZgRhn8OxFalYbeaZ1h"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
-        "name": "Pante\u00f3n Rococ\u00f3",
-        "url": "https://open.spotify.com/album/1mTglsLyY3nJ3Qj7vPtbpg"
-      },
-      "artists": [
-        {
-          "name": "Panteon Rococo",
-          "url": "https://open.spotify.com/artist/11mqrDSFRRz8g0Wb3syJj5"
-        }
-      ],
-      "duration_ms": 180826,
-      "name": "Ac\u00e1bame de Matar",
-      "url": "https://open.spotify.com/track/5VXLuJ4E1FqtAAWLvnpMzV"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1063,34 +1063,18 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Ens\u00e9\u00f1ame",
-        "url": "https://open.spotify.com/album/6wrBXd8mUK0dp3yMM29kWK"
+        "name": "Muchacha Encantadora",
+        "url": "https://open.spotify.com/album/1RQiiNOHONxx63024KO320"
       },
       "artists": [
         {
-          "name": "Bobby Pulido",
-          "url": "https://open.spotify.com/artist/4EEZg8R3dxbTCCQ1DVWtHg"
+          "name": "Los Vallenatos De La Cumbia",
+          "url": "https://open.spotify.com/artist/5UCIvTadkKiXUebOXSNYLn"
         }
       ],
-      "duration_ms": 186280,
-      "name": "Se Muri\u00f3 De Amor",
-      "url": "https://open.spotify.com/track/5iuGn3RXvfvHIyIe8fyxBE"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
-        "name": "ROY",
-        "url": "https://open.spotify.com/album/5Y3U9m4IX1RYja8CpUibj8"
-      },
-      "artists": [
-        {
-          "name": "Nsqk",
-          "url": "https://open.spotify.com/artist/1jtvmXiemNFkPO11NMdjfu"
-        }
-      ],
-      "duration_ms": 186769,
-      "name": "El Tiempo Que Necesites",
-      "url": "https://open.spotify.com/track/3BqIGyhQL2wMCm7ySVc633"
+      "duration_ms": 287346,
+      "name": "Muchacha Encantadora",
+      "url": "https://open.spotify.com/track/159c1Rvj1ThYoObWHXTC09"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1111,18 +1095,18 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Muchacha Encantadora",
-        "url": "https://open.spotify.com/album/1RQiiNOHONxx63024KO320"
+        "name": "ROY",
+        "url": "https://open.spotify.com/album/5Y3U9m4IX1RYja8CpUibj8"
       },
       "artists": [
         {
-          "name": "Los Vallenatos De La Cumbia",
-          "url": "https://open.spotify.com/artist/5UCIvTadkKiXUebOXSNYLn"
+          "name": "Nsqk",
+          "url": "https://open.spotify.com/artist/1jtvmXiemNFkPO11NMdjfu"
         }
       ],
-      "duration_ms": 287346,
-      "name": "Muchacha Encantadora",
-      "url": "https://open.spotify.com/track/159c1Rvj1ThYoObWHXTC09"
+      "duration_ms": 186769,
+      "name": "El Tiempo Que Necesites",
+      "url": "https://open.spotify.com/track/3BqIGyhQL2wMCm7ySVc633"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1143,6 +1127,22 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
+        "name": "Ens\u00e9\u00f1ame",
+        "url": "https://open.spotify.com/album/6wrBXd8mUK0dp3yMM29kWK"
+      },
+      "artists": [
+        {
+          "name": "Bobby Pulido",
+          "url": "https://open.spotify.com/artist/4EEZg8R3dxbTCCQ1DVWtHg"
+        }
+      ],
+      "duration_ms": 186280,
+      "name": "Se Muri\u00f3 De Amor",
+      "url": "https://open.spotify.com/track/5iuGn3RXvfvHIyIe8fyxBE"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
         "name": "ERROR",
         "url": "https://open.spotify.com/album/0el7KHRPZwYXPwXNeSNdJB"
       },
@@ -1155,6 +1155,22 @@
       "duration_ms": 231854,
       "name": "CHOKE",
       "url": "https://open.spotify.com/track/1GQv9r0tn00ZfHTw92jAcW"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Hola Chicuelos",
+        "url": "https://open.spotify.com/album/3MecKdIIiFxEOX9HZNmyZf"
+      },
+      "artists": [
+        {
+          "name": "Plastilina Mosh",
+          "url": "https://open.spotify.com/artist/4PtVXWSOmF4Tox1jj6ctSq"
+        }
+      ],
+      "duration_ms": 216600,
+      "name": "Peligroso Pop",
+      "url": "https://open.spotify.com/track/5lwPvoxq9H3eAawY4236zP"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1187,22 +1203,6 @@
       "duration_ms": 206693,
       "name": "Contrabando Y Traici\u00f3n",
       "url": "https://open.spotify.com/track/4ywFED25vV4cgi3cqPSNFg"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
-        "name": "Hola Chicuelos",
-        "url": "https://open.spotify.com/album/3MecKdIIiFxEOX9HZNmyZf"
-      },
-      "artists": [
-        {
-          "name": "Plastilina Mosh",
-          "url": "https://open.spotify.com/artist/4PtVXWSOmF4Tox1jj6ctSq"
-        }
-      ],
-      "duration_ms": 216600,
-      "name": "Peligroso Pop",
-      "url": "https://open.spotify.com/track/5lwPvoxq9H3eAawY4236zP"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1255,22 +1255,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Falsa Traici\u00f3n",
-        "url": "https://open.spotify.com/album/0hgNADfjKFvsM3SwgKRqnR"
-      },
-      "artists": [
-        {
-          "name": "Sonido Mazter",
-          "url": "https://open.spotify.com/artist/2Je9VeZnmnpDrCIwWu3wuM"
-        }
-      ],
-      "duration_ms": 150213,
-      "name": "Casi Siempre Estoy Pensando En Ti",
-      "url": "https://open.spotify.com/track/313aLoAv5EAuPDxXqpFTIe"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "La Historia De Los Exitos Pop A La Mexicana (Version Mexico)",
         "url": "https://open.spotify.com/album/7MKVC6X35HgOEhE2Pp61oK"
       },
@@ -1283,6 +1267,22 @@
       "duration_ms": 240480,
       "name": "Qu\u00edtame Ese Hombre Del Coraz\u00f3n - Norte\u00f1a Version",
       "url": "https://open.spotify.com/track/1JffhRkcjxOEN2fDDVWCHA"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Falsa Traici\u00f3n",
+        "url": "https://open.spotify.com/album/0hgNADfjKFvsM3SwgKRqnR"
+      },
+      "artists": [
+        {
+          "name": "Sonido Mazter",
+          "url": "https://open.spotify.com/artist/2Je9VeZnmnpDrCIwWu3wuM"
+        }
+      ],
+      "duration_ms": 150213,
+      "name": "Casi Siempre Estoy Pensando En Ti",
+      "url": "https://open.spotify.com/track/313aLoAv5EAuPDxXqpFTIe"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1371,22 +1371,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Con Ganas De T\u00ed",
-        "url": "https://open.spotify.com/album/5A7OXdZt9pNJbhjdelWlpr"
-      },
-      "artists": [
-        {
-          "name": "El Poder Del Norte",
-          "url": "https://open.spotify.com/artist/4E9GScOUpq8PgyRhItXx7x"
-        }
-      ],
-      "duration_ms": 177440,
-      "name": "De Qu\u00e9 Sirvi\u00f3",
-      "url": "https://open.spotify.com/track/2pDoCPfvoR5CE8AUH6JT2l"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Arrastrando La Cobija (Cl\u00e1sicos Digitalizados)",
         "url": "https://open.spotify.com/album/7oIVq1jmETB2pIjmi1x2EK"
       },
@@ -1399,6 +1383,22 @@
       "duration_ms": 186573,
       "name": "Arrastrando La Cobija",
       "url": "https://open.spotify.com/track/1eKN8fGmXwsOg5mBfQD2KI"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Con Ganas De T\u00ed",
+        "url": "https://open.spotify.com/album/5A7OXdZt9pNJbhjdelWlpr"
+      },
+      "artists": [
+        {
+          "name": "El Poder Del Norte",
+          "url": "https://open.spotify.com/artist/4E9GScOUpq8PgyRhItXx7x"
+        }
+      ],
+      "duration_ms": 177440,
+      "name": "De Qu\u00e9 Sirvi\u00f3",
+      "url": "https://open.spotify.com/track/2pDoCPfvoR5CE8AUH6JT2l"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1419,22 +1419,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Aqui Esta",
-        "url": "https://open.spotify.com/album/6jfyXseqlu9UypEkn7M4RM"
-      },
-      "artists": [
-        {
-          "name": "David Olivarez",
-          "url": "https://open.spotify.com/artist/41WfhF5UfpKXMpkkCXbeCm"
-        }
-      ],
-      "duration_ms": 253022,
-      "name": "So\u00f1ador",
-      "url": "https://open.spotify.com/track/5RzWVF7MJ0qQE0de4nMdjg"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Cholos al Punto",
         "url": "https://open.spotify.com/album/2cPLZSwKE24J1sZLqzoIg1"
       },
@@ -1447,6 +1431,22 @@
       "duration_ms": 159056,
       "name": "Cholos al Punto",
       "url": "https://open.spotify.com/track/7knvkQS97TeGHM4MdoohpB"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Aqui Esta",
+        "url": "https://open.spotify.com/album/6jfyXseqlu9UypEkn7M4RM"
+      },
+      "artists": [
+        {
+          "name": "David Olivarez",
+          "url": "https://open.spotify.com/artist/41WfhF5UfpKXMpkkCXbeCm"
+        }
+      ],
+      "duration_ms": 253022,
+      "name": "So\u00f1ador",
+      "url": "https://open.spotify.com/track/5RzWVF7MJ0qQE0de4nMdjg"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1659,18 +1659,18 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "La Torcida",
-        "url": "https://open.spotify.com/album/57BeeRdXBw4fyXQY7zREZo"
+        "name": "Un Poco De Tiempo",
+        "url": "https://open.spotify.com/album/3FXtE0YmR088BH0XsjCDiH"
       },
       "artists": [
         {
-          "name": "Regio Cumbiero",
-          "url": "https://open.spotify.com/artist/59jFbMnPvm9yO67bzIgShL"
+          "name": "El Pega Pega de Emilio Reyna",
+          "url": "https://open.spotify.com/artist/0x52e0YL0cI2UXC6w3C630"
         }
       ],
-      "duration_ms": 295601,
-      "name": "La Torcida",
-      "url": "https://open.spotify.com/track/5Tv05AFXTYDFmF6d1SNTph"
+      "duration_ms": 174432,
+      "name": "Mi Chica Fea",
+      "url": "https://open.spotify.com/track/6CgrdLEEXwjHDaDIdHKfiQ"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1691,18 +1691,18 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Un Poco De Tiempo",
-        "url": "https://open.spotify.com/album/3FXtE0YmR088BH0XsjCDiH"
+        "name": "La Torcida",
+        "url": "https://open.spotify.com/album/57BeeRdXBw4fyXQY7zREZo"
       },
       "artists": [
         {
-          "name": "El Pega Pega de Emilio Reyna",
-          "url": "https://open.spotify.com/artist/0x52e0YL0cI2UXC6w3C630"
+          "name": "Regio Cumbiero",
+          "url": "https://open.spotify.com/artist/59jFbMnPvm9yO67bzIgShL"
         }
       ],
-      "duration_ms": 174432,
-      "name": "Mi Chica Fea",
-      "url": "https://open.spotify.com/track/6CgrdLEEXwjHDaDIdHKfiQ"
+      "duration_ms": 295601,
+      "name": "La Torcida",
+      "url": "https://open.spotify.com/track/5Tv05AFXTYDFmF6d1SNTph"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1891,22 +1891,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "22 Exitos",
-        "url": "https://open.spotify.com/album/1Clyyw4jsXIdcZ9ZXV8GOk"
-      },
-      "artists": [
-        {
-          "name": "Los Invasores De Nuevo Le\u00f3n",
-          "url": "https://open.spotify.com/artist/5CGtBYmVPeLhI1kM2Fn9Gv"
-        }
-      ],
-      "duration_ms": 181386,
-      "name": "El Preso de Nuevo Le\u00f3n",
-      "url": "https://open.spotify.com/track/6wxe34W9Vy8PWwlkIy0Bf4"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "\u00cdconos 25 \u00c9xitos",
         "url": "https://open.spotify.com/album/0rUQEWfnveBDeFFiseFOsJ"
       },
@@ -1919,6 +1903,22 @@
       "duration_ms": 138640,
       "name": "Recordando Monterrey",
       "url": "https://open.spotify.com/track/6Fibv5E2GYxaH9HQCqxu9w"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "22 Exitos",
+        "url": "https://open.spotify.com/album/1Clyyw4jsXIdcZ9ZXV8GOk"
+      },
+      "artists": [
+        {
+          "name": "Los Invasores De Nuevo Le\u00f3n",
+          "url": "https://open.spotify.com/artist/5CGtBYmVPeLhI1kM2Fn9Gv"
+        }
+      ],
+      "duration_ms": 181386,
+      "name": "El Preso de Nuevo Le\u00f3n",
+      "url": "https://open.spotify.com/track/6wxe34W9Vy8PWwlkIy0Bf4"
     },
     {
       "added_at": "2026-06-08 18:17:51",

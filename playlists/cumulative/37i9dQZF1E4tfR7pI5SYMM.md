@@ -2,7 +2,7 @@
 
 ### [Bipolar Superstar Radio](https://open.spotify.com/playlist/37i9dQZF1E4tfR7pI5SYMM)
 
-> With Autoimmune, Juice, Bad Scullianz and more
+> With Autoimmune, Sanguine, Juice and more
 
 1,344 songs - 3 day 17 hr 37 min
 

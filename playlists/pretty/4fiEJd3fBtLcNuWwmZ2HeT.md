@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4fiEJd3fBtLcNuWwmZ2HeT.md) - [plain]
 
 > Adicta a mi novia
 
-[bpdhoe](https://open.spotify.com/user/megaalexpro3000) - 2 likes - 531 songs - 1 day 6 hr 33 min
+[bpdhoe](https://open.spotify.com/user/megaalexpro3000) - 2 likes - 540 songs - 1 day 7 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -539,5 +539,14 @@ pretty - [cumulative](/playlists/cumulative/4fiEJd3fBtLcNuWwmZ2HeT.md) - [plain]
 | 529 | [Schadenfreude](https://open.spotify.com/track/2OregsirjLYVdL7DfT3n5W) | [ぐちり](https://open.spotify.com/artist/7AhWr9uwljlOcqY6eiX7ww) | [Mugenhouyou](https://open.spotify.com/album/3Jcm3UheVWkyhnUwnqHW4D) | 2:53 |
 | 530 | [おくすりちょうだい](https://open.spotify.com/track/0wQGkL12Uutn406obKNzI8) | [アザミ](https://open.spotify.com/artist/7hvp5ittRpuSvksfusEkmv) | [おくすりちょうだい](https://open.spotify.com/album/0Wg5AVB28YUfQEpY5nE7Wz) | 2:55 |
 | 531 | [パイロマニア](https://open.spotify.com/track/3beFEeuH5gZFNoAZvQ6Len) | [いめ44](https://open.spotify.com/artist/4CSVdny5D5zLXpPvNYQ37y) | [パイロマニア](https://open.spotify.com/album/3rXclflAauGpCsy8tQHe8k) | 3:53 |
+| 532 | [LaVI\-Bavellabion \(feat\. GUMI\)](https://open.spotify.com/track/1SHKESkYoiMyHfPTrQ2yJ0) | [SLAVE.V\-V\-R](https://open.spotify.com/artist/1onKSSP12ag3LqViv4sBzR), [メグッポイド](https://open.spotify.com/artist/36JmKF8ae9cmpYmbL5fZXD) | [LaVI\-Bavellabion](https://open.spotify.com/album/0LslvgjP9CtPVNpGncOIO8) | 4:09 |
+| 533 | [Gusha Gusha](https://open.spotify.com/track/3rSoIYT5ho0euBCAlZe4Bi) | [ロス](https://open.spotify.com/artist/1ZJ9RKrUKQB5wEl5Liv4kL) | [Gusha Gusha](https://open.spotify.com/album/3M6T97K6rwAoERkXv9Lt0p) | 3:28 |
+| 534 | [Sar\-gedy \- \(\-流\-\)](https://open.spotify.com/track/31BsbSYgcLTqD0BgjVRVX9) | [三木谷奈々](https://open.spotify.com/artist/4zLojwG5eb36OjWvGZ8Th3) | [魔法少女ノ魔女裁判　コンプリートオリジナルサウンドトラック](https://open.spotify.com/album/65EKlDvjsh94N7GKhInDyl) | 5:56 |
+| 535 | [MAdEaR MAdEaR \(feat\. 夢ノ結唱 ROSE\)](https://open.spotify.com/track/3oJQaDMjJyj2yFmSQx0Gfr) | [SLAVE.V\-V\-R](https://open.spotify.com/artist/1onKSSP12ag3LqViv4sBzR), [夢ノ結唱 ROSE](https://open.spotify.com/artist/1fkyVWtgEKb9epNQUD6UQ9) | [MAdEaR MAdEaR](https://open.spotify.com/album/1SqLIXgcddMPLGxAHL43q6) | 3:45 |
+| 536 | [愛の残滓](https://open.spotify.com/track/2IyQLVA3VZNBcrYLITdWDy) | [藍月なくる](https://open.spotify.com/artist/76jymFPvOx0wxV8nEEewSq) | [愛の残滓](https://open.spotify.com/album/1HdwUxafy1hhgqJloLzDDv) | 3:37 |
+| 537 | [DArime](https://open.spotify.com/track/0kritjShzqod0o0IPpYWDE) | [根本真澄](https://open.spotify.com/artist/73GotB1q29MItO1oJh7GrB) | [魔法少女ノ魔女裁判　コンプリートオリジナルサウンドトラック](https://open.spotify.com/album/65EKlDvjsh94N7GKhInDyl) | 4:10 |
+| 538 | [EmA \- \(\-常\-\)](https://open.spotify.com/track/2Zk5M9edyFWZibIJXKExnl) | [日彩](https://open.spotify.com/artist/0XDUJniEgLPSp4P3f3Ot7m), [近藤佑輔](https://open.spotify.com/artist/2DGAyUn7J0ZtSTgaSslITS) | [魔法少女ノ魔女裁判　コンプリートオリジナルサウンドトラック](https://open.spotify.com/album/65EKlDvjsh94N7GKhInDyl) | 4:28 |
+| 539 | [gDie Divil JIO](https://open.spotify.com/track/6zyyj3EsKqSBuALHHC3Fpn) | [根本真澄](https://open.spotify.com/artist/73GotB1q29MItO1oJh7GrB) | [魔法少女ノ魔女裁判　コンプリートオリジナルサウンドトラック](https://open.spotify.com/album/65EKlDvjsh94N7GKhInDyl) | 3:49 |
+| 540 | [bloom](https://open.spotify.com/track/5V3uqGnTUoMoeclTOJMKJP) | [三木谷奈々](https://open.spotify.com/artist/4zLojwG5eb36OjWvGZ8Th3) | [魔法少女ノ魔女裁判　コンプリートオリジナルサウンドトラック](https://open.spotify.com/album/65EKlDvjsh94N7GKhInDyl) | 4:59 |
 
-Snapshot ID: `AAAKlpWSpe/V+kY9jNCagmNqJEq98JEI`
+Snapshot ID: `AAAKn8pGr9F5vzH1EUcOFKyX7bEu20RN`

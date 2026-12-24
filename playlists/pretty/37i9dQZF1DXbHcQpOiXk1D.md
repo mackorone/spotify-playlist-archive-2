@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbHcQpOiXk1D.md) - [plain]
 
 > The best from Britain's vibrant scene\. Cover: Moses Boyd
 
-[Spotify](https://open.spotify.com/user/spotify) - 339,309 likes - 75 songs - 5 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 339,323 likes - 75 songs - 5 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -73,15 +73,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbHcQpOiXk1D.md) - [plain]
 | 63 | [Never Let Me Go](https://open.spotify.com/track/1iz5M5tGpcwW1jfNCIdIa5) | [Tar Blanche](https://open.spotify.com/artist/7bEipnF8YKYRRIga66A6Xl) | [Never Let Me Go](https://open.spotify.com/album/4pU5Fe1cVJLRj8BqDyRSJx) | 3:51 |
 | 64 | [Change](https://open.spotify.com/track/2uv3a1ldsRDax1xAldu0Tw) | [CROOKS INC.](https://open.spotify.com/artist/50HRK8mAnUhlSOOp7MgZxp) | [Kismet](https://open.spotify.com/album/49H3UEmVZXpJwCIEg7eq48) | 3:08 |
 | 65 | [Day x2 \(feat\. MIKE & Marco Bernardis\)](https://open.spotify.com/track/0IHLe0jsqkQokL1At1vwBS) | [Venna](https://open.spotify.com/artist/7qKJMpPZfyGHHwPgsjgFCP), [MIKE](https://open.spotify.com/artist/1wlzPS1hSNrkriIIwLFTmU), [Marco Bernardis](https://open.spotify.com/artist/2paaQ0WHxSynDwZkcBtdbv) | [Day x2 \(feat\. MIKE & Marco Bernardis\)](https://open.spotify.com/album/11BEsLzTeQyffuSXa3W6Fe) | 3:19 |
-| 66 | [All Time \(feat\. Tawiah\)](https://open.spotify.com/track/3zpS6M5WsdliAa5DWc03Br) | [Alfa Mist](https://open.spotify.com/artist/2i1CPudyCUjL50Wqjv8AMI), [Tawiah](https://open.spotify.com/artist/7HRQKKdC8gtmcV3DyCmrAN) | [All Time \(feat\. Tawiah\)](https://open.spotify.com/album/3ms6dSKt2HBnwvI2SbtXip) | 3:48 |
-| 67 | [Acid Jazz Revenge](https://open.spotify.com/track/6Pxz8ReFmfZS8V7nr4KxJp) | [Galliano](https://open.spotify.com/artist/5wCNzQ86Wfer6KdOxaPlQG) | [Unreliable Memories of Contested Conversations](https://open.spotify.com/album/6TvgsdZeKxKFUTTeGrZmct) | 4:33 |
+| 66 | [Acid Jazz Revenge](https://open.spotify.com/track/6Pxz8ReFmfZS8V7nr4KxJp) | [Galliano](https://open.spotify.com/artist/5wCNzQ86Wfer6KdOxaPlQG) | [Unreliable Memories of Contested Conversations](https://open.spotify.com/album/6TvgsdZeKxKFUTTeGrZmct) | 4:33 |
+| 67 | [All Time \(feat\. Tawiah\)](https://open.spotify.com/track/3zpS6M5WsdliAa5DWc03Br) | [Alfa Mist](https://open.spotify.com/artist/2i1CPudyCUjL50Wqjv8AMI), [Tawiah](https://open.spotify.com/artist/7HRQKKdC8gtmcV3DyCmrAN) | [All Time \(feat\. Tawiah\)](https://open.spotify.com/album/3ms6dSKt2HBnwvI2SbtXip) | 3:48 |
 | 68 | [How We Next Evolve?](https://open.spotify.com/track/2ItTNwQ690Lcxj98SEhsAM) | [Louis VI](https://open.spotify.com/artist/7tQDfSGEfN1CJcCmnnN4FV), [NATURE](https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1), [Yelfris Valdés](https://open.spotify.com/artist/5maB2WqB6U2Mi7DKZQYmcS) | [How We Next Evolve?](https://open.spotify.com/album/5IvSI41DOuaDkxfzpSEShH) | 3:59 |
 | 69 | [Smiley](https://open.spotify.com/track/3bVzCiIlDQHRj6AceYv5IQ) | [DARGZ](https://open.spotify.com/artist/0AggcZhPMyJglaaruoxJpN), [Blue Lab Beats](https://open.spotify.com/artist/4YLUMAgNyttwx4hUHgtBtR), [birty](https://open.spotify.com/artist/4p81Kbhx0mkop7JXpKoqlA) | [Smiley](https://open.spotify.com/album/4qrWD7B7c7y3sUACC1VPwD) | 2:34 |
 | 70 | [balance](https://open.spotify.com/track/1UbFmeNiUpZUvVuLq2j8nu) | [cktrl](https://open.spotify.com/artist/2eO4klJg324zroGqnBkqk3) | [balance](https://open.spotify.com/album/5JXZK9UfkbChAMN0zyKmtk) | 2:54 |
-| 71 | [Dawn Patrol](https://open.spotify.com/track/0k0iArgkcuCIbug49dhrzR) | [Yazz Ahmed](https://open.spotify.com/artist/1srvW9AP2k4GLhS3hlC3IN) | [Dawn Patrol](https://open.spotify.com/album/5BPZwwJTfD90jBlE9I8Wic) | 7:00 |
-| 72 | [Reverse](https://open.spotify.com/track/3JD2p4jLnXYpTfNw6Toz2Y) | [Marla Kether](https://open.spotify.com/artist/6FkMrtFxVIbhdx0y62sTCU), [Sofia Grant](https://open.spotify.com/artist/00k1APrXylDwP3HInytxvI) | [Reverse](https://open.spotify.com/album/5MTX1WtLafoufvJ2x1sAot) | 3:16 |
-| 73 | [Ode To Friend](https://open.spotify.com/track/51h16aD5I2qGmuE46fYKjz) | [Frida Touray](https://open.spotify.com/artist/1MgSB6mX42chKoI7UjkdSm) | [Ode To Friend](https://open.spotify.com/album/4JqxoQZmtPSo2OPIWIEbsr) | 3:29 |
-| 74 | [Never Gonna Be A Boxer](https://open.spotify.com/track/38d90hGqh10VeQXDmlbYcE) | [Knats](https://open.spotify.com/artist/0l2OFUKz7eXLlPfO1LrGt7) | [Never Gonna Be A Boxer](https://open.spotify.com/album/7rtY9Btpo8FbCMtKhCocNs) | 6:12 |
+| 71 | [Reverse](https://open.spotify.com/track/3JD2p4jLnXYpTfNw6Toz2Y) | [Marla Kether](https://open.spotify.com/artist/6FkMrtFxVIbhdx0y62sTCU), [Sofia Grant](https://open.spotify.com/artist/00k1APrXylDwP3HInytxvI) | [Reverse](https://open.spotify.com/album/5MTX1WtLafoufvJ2x1sAot) | 3:16 |
+| 72 | [Dawn Patrol](https://open.spotify.com/track/0k0iArgkcuCIbug49dhrzR) | [Yazz Ahmed](https://open.spotify.com/artist/1srvW9AP2k4GLhS3hlC3IN) | [Dawn Patrol](https://open.spotify.com/album/5BPZwwJTfD90jBlE9I8Wic) | 7:00 |
+| 73 | [Never Gonna Be A Boxer](https://open.spotify.com/track/38d90hGqh10VeQXDmlbYcE) | [Knats](https://open.spotify.com/artist/0l2OFUKz7eXLlPfO1LrGt7) | [Never Gonna Be A Boxer](https://open.spotify.com/album/7rtY9Btpo8FbCMtKhCocNs) | 6:12 |
+| 74 | [Ode To Friend](https://open.spotify.com/track/51h16aD5I2qGmuE46fYKjz) | [Frida Touray](https://open.spotify.com/artist/1MgSB6mX42chKoI7UjkdSm) | [Ode To Friend](https://open.spotify.com/album/4JqxoQZmtPSo2OPIWIEbsr) | 3:29 |
 | 75 | [A Future Untold](https://open.spotify.com/track/6gthXQDyhf3OaWw3QvuYtA) | [Shabaka](https://open.spotify.com/artist/6ywMpa6AmGJpV5Sbyy58Js) | [A Future Untold / Marwa The Mountain](https://open.spotify.com/album/7shmmsOvUVpzmxPiipmxAv) | 3:22 |
 
 Snapshot ID: `AAAAAHw0vhR486v5JOo77YeupJCXxMQ1`

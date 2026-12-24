@@ -1,6 +1,6 @@
 {
   "description": "Turn up the volume for some filthy bassline! ",
-  "num_followers": 289544,
+  "num_followers": 289578,
   "original_name": "Bassline Bangers",
   "owner": {
     "name": "Spotify",
@@ -635,6 +635,22 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
+        "name": "Tell Me",
+        "url": "https://open.spotify.com/album/29O0vTV2qSxnRcQJ1lBezT"
+      },
+      "artists": [
+        {
+          "name": "JKAY",
+          "url": "https://open.spotify.com/artist/5FUk0Dg9iGOJHvf6oHECcO"
+        }
+      ],
+      "duration_ms": 118392,
+      "name": "Tell Me",
+      "url": "https://open.spotify.com/track/6QPw48EJjPeLpAVqCMunGd"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
         "name": "Combat (feat. Gardna)",
         "url": "https://open.spotify.com/album/1JhrnCt2mtkLDx6V7RU2tG"
       },
@@ -651,22 +667,6 @@
       "duration_ms": 147000,
       "name": "Combat (feat. Gardna)",
       "url": "https://open.spotify.com/track/6skKv1NTay0aBQhfLX5dP1"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
-        "name": "Tell Me",
-        "url": "https://open.spotify.com/album/29O0vTV2qSxnRcQJ1lBezT"
-      },
-      "artists": [
-        {
-          "name": "JKAY",
-          "url": "https://open.spotify.com/artist/5FUk0Dg9iGOJHvf6oHECcO"
-        }
-      ],
-      "duration_ms": 118392,
-      "name": "Tell Me",
-      "url": "https://open.spotify.com/track/6QPw48EJjPeLpAVqCMunGd"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -803,22 +803,18 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "Foxtrot Oscar (Swear Down Remix)",
-        "url": "https://open.spotify.com/album/4iQPZBbDFjTNgSALgTtqWl"
+        "name": "Hit The Ground",
+        "url": "https://open.spotify.com/album/0dWpeo9sWga7EWg19nOCZJ"
       },
       "artists": [
         {
-          "name": "Dizzee Rascal",
-          "url": "https://open.spotify.com/artist/0gusqTJKxtU1UTmNRMHZcv"
-        },
-        {
-          "name": "Swear Down",
-          "url": "https://open.spotify.com/artist/77D463HA56F4uS1h7VPFkJ"
+          "name": "Gentlemens Club",
+          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
         }
       ],
-      "duration_ms": 266057,
-      "name": "Foxtrot Oscar (Swear Down Remix)",
-      "url": "https://open.spotify.com/track/5GMWuDENuIgBFSzMctUAIK"
+      "duration_ms": 196521,
+      "name": "Hit The Ground",
+      "url": "https://open.spotify.com/track/658noe7AopzUVafqSR6x61"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -839,18 +835,22 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "Hit The Ground",
-        "url": "https://open.spotify.com/album/0dWpeo9sWga7EWg19nOCZJ"
+        "name": "Foxtrot Oscar (Swear Down Remix)",
+        "url": "https://open.spotify.com/album/4iQPZBbDFjTNgSALgTtqWl"
       },
       "artists": [
         {
-          "name": "Gentlemens Club",
-          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
+          "name": "Dizzee Rascal",
+          "url": "https://open.spotify.com/artist/0gusqTJKxtU1UTmNRMHZcv"
+        },
+        {
+          "name": "Swear Down",
+          "url": "https://open.spotify.com/artist/77D463HA56F4uS1h7VPFkJ"
         }
       ],
-      "duration_ms": 196521,
-      "name": "Hit The Ground",
-      "url": "https://open.spotify.com/track/658noe7AopzUVafqSR6x61"
+      "duration_ms": 266057,
+      "name": "Foxtrot Oscar (Swear Down Remix)",
+      "url": "https://open.spotify.com/track/5GMWuDENuIgBFSzMctUAIK"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -915,22 +915,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "Never Gonna Let You Go",
-        "url": "https://open.spotify.com/album/4Qz2OUHDJxPQ5C1A3zmPCw"
-      },
-      "artists": [
-        {
-          "name": "JKAY",
-          "url": "https://open.spotify.com/artist/5FUk0Dg9iGOJHvf6oHECcO"
-        }
-      ],
-      "duration_ms": 133714,
-      "name": "Never Gonna Let You Go",
-      "url": "https://open.spotify.com/track/4MS1iRCJAcQLXmZPAyFMHh"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "BANGERS ONLY",
         "url": "https://open.spotify.com/album/4voo1XkJvNSITyhxSHGLy3"
       },
@@ -943,6 +927,22 @@
       "duration_ms": 185217,
       "name": "Take It Underground",
       "url": "https://open.spotify.com/track/2opBz7WhOjx58AwrqeD3vF"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "Never Gonna Let You Go",
+        "url": "https://open.spotify.com/album/4Qz2OUHDJxPQ5C1A3zmPCw"
+      },
+      "artists": [
+        {
+          "name": "JKAY",
+          "url": "https://open.spotify.com/artist/5FUk0Dg9iGOJHvf6oHECcO"
+        }
+      ],
+      "duration_ms": 133714,
+      "name": "Never Gonna Let You Go",
+      "url": "https://open.spotify.com/track/4MS1iRCJAcQLXmZPAyFMHh"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -1063,26 +1063,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "the_1",
-        "url": "https://open.spotify.com/album/2dBiSTOvZ6Q0r3owadT63F"
-      },
-      "artists": [
-        {
-          "name": "Nori",
-          "url": "https://open.spotify.com/artist/7slFzVc5aRrBk0U69aQiXJ"
-        },
-        {
-          "name": "TS7",
-          "url": "https://open.spotify.com/artist/4EV6hgVc6KD0SFOIJJLFki"
-        }
-      ],
-      "duration_ms": 141437,
-      "name": "the_1",
-      "url": "https://open.spotify.com/track/2kdUxRznNPG1G0PdyvA8aE"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "Inside The Rider (DJ Q Edit)",
         "url": "https://open.spotify.com/album/179LwpIK6WQIOywG1ldVLu"
       },
@@ -1099,6 +1079,26 @@
       "duration_ms": 236571,
       "name": "Inside The Rider - DJ Q Edit",
       "url": "https://open.spotify.com/track/4aYOasbeZxnf5OZmF5kUuw"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "the_1",
+        "url": "https://open.spotify.com/album/2dBiSTOvZ6Q0r3owadT63F"
+      },
+      "artists": [
+        {
+          "name": "Nori",
+          "url": "https://open.spotify.com/artist/7slFzVc5aRrBk0U69aQiXJ"
+        },
+        {
+          "name": "TS7",
+          "url": "https://open.spotify.com/artist/4EV6hgVc6KD0SFOIJJLFki"
+        }
+      ],
+      "duration_ms": 141437,
+      "name": "the_1",
+      "url": "https://open.spotify.com/track/2kdUxRznNPG1G0PdyvA8aE"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -1367,18 +1367,22 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "NO MORE PAIN",
-        "url": "https://open.spotify.com/album/1o1nkytV9caZFcfKOAR5RI"
+        "name": "Doin It",
+        "url": "https://open.spotify.com/album/6NxeYAE3qgfGm1XLhIoqK8"
       },
       "artists": [
         {
-          "name": "BSEARL",
-          "url": "https://open.spotify.com/artist/3e3riRnIankd5kcDNvsZFi"
+          "name": "T2",
+          "url": "https://open.spotify.com/artist/4Q5MS10mWfrDyiXVeAAzVd"
+        },
+        {
+          "name": "H-Boogie",
+          "url": "https://open.spotify.com/artist/7urIf7U9vPaWyst283oMPj"
         }
       ],
-      "duration_ms": 207428,
-      "name": "NO MORE PAIN",
-      "url": "https://open.spotify.com/track/0C6zxAQJzd8VN8gV9mBYbW"
+      "duration_ms": 177352,
+      "name": "Doin It",
+      "url": "https://open.spotify.com/track/6EoyD1HY9dg9TnIjxI3vf6"
     }
   ],
   "unique_name": "Bassline Bangers",

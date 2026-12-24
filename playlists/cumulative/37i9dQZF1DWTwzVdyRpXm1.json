@@ -10075,6 +10075,28 @@
     },
     {
       "album": {
+        "name": "Rog",
+        "url": "https://open.spotify.com/album/1jrZM1mAX8qq2YibIT6O1b"
+      },
+      "artists": [
+        {
+          "name": "Ali Zafar",
+          "url": "https://open.spotify.com/artist/3cKNppGLfcxdt9CtoHEZmQ"
+        },
+        {
+          "name": "Rashmeet Kaur",
+          "url": "https://open.spotify.com/artist/15UQcr22jcc6DJjy3sLv3J"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 275999,
+      "name": "Rog",
+      "url": "https://open.spotify.com/track/2393iaCOk5rWozTYO5T3jn"
+    },
+    {
+      "album": {
         "name": "Ruaan (From \"Tiger 3\")",
         "url": "https://open.spotify.com/album/2jsxdl0v2q8wswcMfj93YQ"
       },

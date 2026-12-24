@@ -1,6 +1,6 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as.Los Chavalitos, Joss Favela en portada.",
-  "num_followers": 533241,
+  "num_followers": 533266,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
@@ -591,6 +591,26 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Bien Positivo",
+        "url": "https://open.spotify.com/album/22n1PzVQeJfjouj4bkU9YG"
+      },
+      "artists": [
+        {
+          "name": "Grupo Primer Grado",
+          "url": "https://open.spotify.com/artist/3eRCLeO8w7xvvg1o39acC7"
+        },
+        {
+          "name": "Linea M",
+          "url": "https://open.spotify.com/artist/0HwIz0sUkYsV0nFuKfC2V3"
+        }
+      ],
+      "duration_ms": 153586,
+      "name": "Bien Positivo",
+      "url": "https://open.spotify.com/track/3fT487dNhFYz3kzgfW5n1Z"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Dulce Amargo",
         "url": "https://open.spotify.com/album/0xw1ObVPQtZLK3NLNVDlGZ"
       },
@@ -619,26 +639,6 @@
       "duration_ms": 198466,
       "name": "Cuando Se Haga De Noche",
       "url": "https://open.spotify.com/track/2gBbXhcJKwji4r3aWTEksV"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Bien Positivo",
-        "url": "https://open.spotify.com/album/22n1PzVQeJfjouj4bkU9YG"
-      },
-      "artists": [
-        {
-          "name": "Grupo Primer Grado",
-          "url": "https://open.spotify.com/artist/3eRCLeO8w7xvvg1o39acC7"
-        },
-        {
-          "name": "Linea M",
-          "url": "https://open.spotify.com/artist/0HwIz0sUkYsV0nFuKfC2V3"
-        }
-      ],
-      "duration_ms": 153586,
-      "name": "Bien Positivo",
-      "url": "https://open.spotify.com/track/3fT487dNhFYz3kzgfW5n1Z"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -727,18 +727,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Siempre Para Arriba",
-        "url": "https://open.spotify.com/album/2AYsMgvFIUXHULXjTOFfuz"
+        "name": "Que Te Vas (En Vivo)",
+        "url": "https://open.spotify.com/album/6N8asR6tJrNnLcQhcrO3J6"
       },
       "artists": [
         {
-          "name": "Los Tigres Del Norte",
-          "url": "https://open.spotify.com/artist/3hYtANQYrE6pd2PbtEyTIy"
+          "name": "De Parranda",
+          "url": "https://open.spotify.com/artist/0OTHm6AFLxgeTm0gHNOuWi"
+        },
+        {
+          "name": "Los Morales",
+          "url": "https://open.spotify.com/artist/6ApQFyQipz7e35stMrNG4h"
         }
       ],
-      "duration_ms": 194306,
-      "name": "Siempre Para Arriba",
-      "url": "https://open.spotify.com/track/6aOxAL1cgF3ar7Z7ZBFcl5"
+      "duration_ms": 216812,
+      "name": "Que Te Vas - En Vivo",
+      "url": "https://open.spotify.com/track/65BDsvfQ4rthtxlO07sm47"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -775,22 +779,18 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Que Te Vas (En Vivo)",
-        "url": "https://open.spotify.com/album/6N8asR6tJrNnLcQhcrO3J6"
+        "name": "Siempre Para Arriba",
+        "url": "https://open.spotify.com/album/2AYsMgvFIUXHULXjTOFfuz"
       },
       "artists": [
         {
-          "name": "De Parranda",
-          "url": "https://open.spotify.com/artist/0OTHm6AFLxgeTm0gHNOuWi"
-        },
-        {
-          "name": "Los Morales",
-          "url": "https://open.spotify.com/artist/6ApQFyQipz7e35stMrNG4h"
+          "name": "Los Tigres Del Norte",
+          "url": "https://open.spotify.com/artist/3hYtANQYrE6pd2PbtEyTIy"
         }
       ],
-      "duration_ms": 216812,
-      "name": "Que Te Vas - En Vivo",
-      "url": "https://open.spotify.com/track/65BDsvfQ4rthtxlO07sm47"
+      "duration_ms": 194306,
+      "name": "Siempre Para Arriba",
+      "url": "https://open.spotify.com/track/6aOxAL1cgF3ar7Z7ZBFcl5"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -811,22 +811,6 @@
       "duration_ms": 180052,
       "name": "Caf\u00e9 de Talega",
       "url": "https://open.spotify.com/track/4Z0AdTuipXmOGr3fTHeyOW"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Para Ya Saben Quien",
-        "url": "https://open.spotify.com/album/0BLNc8tUgZJgZqw5GDrYBv"
-      },
-      "artists": [
-        {
-          "name": "Gerardo Coronel",
-          "url": "https://open.spotify.com/artist/6JoYL9QYbdgPb6EuE5J2pC"
-        }
-      ],
-      "duration_ms": 201774,
-      "name": "Para Ya Saben Quien",
-      "url": "https://open.spotify.com/track/6qbN6LWApfySSYuOx6Emr0"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -863,6 +847,38 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Para Ya Saben Quien",
+        "url": "https://open.spotify.com/album/0BLNc8tUgZJgZqw5GDrYBv"
+      },
+      "artists": [
+        {
+          "name": "Gerardo Coronel",
+          "url": "https://open.spotify.com/artist/6JoYL9QYbdgPb6EuE5J2pC"
+        }
+      ],
+      "duration_ms": 201774,
+      "name": "Para Ya Saben Quien",
+      "url": "https://open.spotify.com/track/6qbN6LWApfySSYuOx6Emr0"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Tras del Dolor",
+        "url": "https://open.spotify.com/album/3lITpzSz4nIoLvn5oK0wLQ"
+      },
+      "artists": [
+        {
+          "name": "Los Hnos Rodriguez",
+          "url": "https://open.spotify.com/artist/4pLBsWSdyApz2k5JtPnmGU"
+        }
+      ],
+      "duration_ms": 254717,
+      "name": "Tras del Dolor",
+      "url": "https://open.spotify.com/track/5MhzgiRcnmK2ihDfJUx7IK"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Ya Estuvo Bueno",
         "url": "https://open.spotify.com/album/7pztHDjdl3wvjhjpBebAob"
       },
@@ -891,22 +907,6 @@
       "duration_ms": 190714,
       "name": "El error de mi vida",
       "url": "https://open.spotify.com/track/01fgPfRLD5PzzLsMYPNmpq"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
-        "name": "Tras del Dolor",
-        "url": "https://open.spotify.com/album/3lITpzSz4nIoLvn5oK0wLQ"
-      },
-      "artists": [
-        {
-          "name": "Los Hnos Rodriguez",
-          "url": "https://open.spotify.com/artist/4pLBsWSdyApz2k5JtPnmGU"
-        }
-      ],
-      "duration_ms": 254717,
-      "name": "Tras del Dolor",
-      "url": "https://open.spotify.com/track/5MhzgiRcnmK2ihDfJUx7IK"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1131,6 +1131,22 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
+        "name": "Rosa",
+        "url": "https://open.spotify.com/album/20wsrMJZ1Smo40DTbzgGDU"
+      },
+      "artists": [
+        {
+          "name": "Conjunto Rienda Real",
+          "url": "https://open.spotify.com/artist/5N3AyFVEE8vJa7AZEl7nD3"
+        }
+      ],
+      "duration_ms": 178176,
+      "name": "Rosa",
+      "url": "https://open.spotify.com/track/2ajrqUiKcLiIfHS1amp1UZ"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
         "name": "Deli",
         "url": "https://open.spotify.com/album/4leFgTpQRveiOxDJ2y99RE"
       },
@@ -1151,18 +1167,18 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Rosa",
-        "url": "https://open.spotify.com/album/20wsrMJZ1Smo40DTbzgGDU"
+        "name": "Corridos En Vivo Fiesta Privada Vol 2",
+        "url": "https://open.spotify.com/album/4zk1ll7jJETuVITNkZTffP"
       },
       "artists": [
         {
-          "name": "Conjunto Rienda Real",
-          "url": "https://open.spotify.com/artist/5N3AyFVEE8vJa7AZEl7nD3"
+          "name": "Grupo Exclusivo",
+          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
         }
       ],
-      "duration_ms": 178176,
-      "name": "Rosa",
-      "url": "https://open.spotify.com/track/2ajrqUiKcLiIfHS1amp1UZ"
+      "duration_ms": 212618,
+      "name": "El Sapo",
+      "url": "https://open.spotify.com/track/13WvgzaoACBTlCvW3aNkTQ"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1235,22 +1251,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Huapangos Time",
-        "url": "https://open.spotify.com/album/6XN4KDwGF2I3HNPllptNSZ"
-      },
-      "artists": [
-        {
-          "name": "Los Buitres De Culiacan Sinaloa",
-          "url": "https://open.spotify.com/artist/535ap2f16rTOKTMPTkvbGB"
-        }
-      ],
-      "duration_ms": 577778,
-      "name": "Huapangos Time",
-      "url": "https://open.spotify.com/track/6crlDcHe5DGBkng2Qfbn9D"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Gustos Caros",
         "url": "https://open.spotify.com/album/7xtw1gFmRtuZV1uh3H5Z8z"
       },
@@ -1267,18 +1267,18 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Corridos En Vivo Fiesta Privada Vol 2",
-        "url": "https://open.spotify.com/album/4zk1ll7jJETuVITNkZTffP"
+        "name": "Huapangos Time",
+        "url": "https://open.spotify.com/album/6XN4KDwGF2I3HNPllptNSZ"
       },
       "artists": [
         {
-          "name": "Grupo Exclusivo",
-          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
+          "name": "Los Buitres De Culiacan Sinaloa",
+          "url": "https://open.spotify.com/artist/535ap2f16rTOKTMPTkvbGB"
         }
       ],
-      "duration_ms": 212618,
-      "name": "El Sapo",
-      "url": "https://open.spotify.com/track/13WvgzaoACBTlCvW3aNkTQ"
+      "duration_ms": 577778,
+      "name": "Huapangos Time",
+      "url": "https://open.spotify.com/track/6crlDcHe5DGBkng2Qfbn9D"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1547,26 +1547,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Chivaton",
-        "url": "https://open.spotify.com/album/7gV6LqPP86ec3xUtu7iJg5"
-      },
-      "artists": [
-        {
-          "name": "Equipo Reforzado",
-          "url": "https://open.spotify.com/artist/79l11SbRoVI27ZHUMZ05Ru"
-        },
-        {
-          "name": "La Zenda Norte\u00f1a",
-          "url": "https://open.spotify.com/artist/01brs471Oes6kMnkVJBfGG"
-        }
-      ],
-      "duration_ms": 170000,
-      "name": "Chivaton",
-      "url": "https://open.spotify.com/track/11va64JymU3mHA4UhFQ5ZK"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Y Se Logro",
         "url": "https://open.spotify.com/album/3SFVEshPdEFhSQOb1Wd84t"
       },
@@ -1583,6 +1563,26 @@
       "duration_ms": 147666,
       "name": "Y Se Logro",
       "url": "https://open.spotify.com/track/2c6kUOPQfCjVWcC9FctYNF"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Chivaton",
+        "url": "https://open.spotify.com/album/7gV6LqPP86ec3xUtu7iJg5"
+      },
+      "artists": [
+        {
+          "name": "Equipo Reforzado",
+          "url": "https://open.spotify.com/artist/79l11SbRoVI27ZHUMZ05Ru"
+        },
+        {
+          "name": "La Zenda Norte\u00f1a",
+          "url": "https://open.spotify.com/artist/01brs471Oes6kMnkVJBfGG"
+        }
+      ],
+      "duration_ms": 170000,
+      "name": "Chivaton",
+      "url": "https://open.spotify.com/track/11va64JymU3mHA4UhFQ5ZK"
     },
     {
       "added_at": "2026-12-18 06:00:21",
@@ -1703,22 +1703,6 @@
     {
       "added_at": "2026-12-18 06:00:21",
       "album": {
-        "name": "Mi Versi\u00f3n",
-        "url": "https://open.spotify.com/album/4Ag9O7l4v6Z50FtfoptUgo"
-      },
-      "artists": [
-        {
-          "name": "Grupo otro estilo",
-          "url": "https://open.spotify.com/artist/0eOpVjUVJbfkZidyb44JI8"
-        }
-      ],
-      "duration_ms": 207750,
-      "name": "Mi Versi\u00f3n",
-      "url": "https://open.spotify.com/track/5ktty7oDBrF6a6lZmeSmFv"
-    },
-    {
-      "added_at": "2026-12-18 06:00:21",
-      "album": {
         "name": "Se Pudo",
         "url": "https://open.spotify.com/album/4ntQtGDf75vbRRr4zcZO1t"
       },
@@ -1731,6 +1715,22 @@
       "duration_ms": 170323,
       "name": "Se Pudo",
       "url": "https://open.spotify.com/track/32nsaXNbVf46f4q9A3RjK1"
+    },
+    {
+      "added_at": "2026-12-18 06:00:21",
+      "album": {
+        "name": "Mi Versi\u00f3n",
+        "url": "https://open.spotify.com/album/4Ag9O7l4v6Z50FtfoptUgo"
+      },
+      "artists": [
+        {
+          "name": "Grupo otro estilo",
+          "url": "https://open.spotify.com/artist/0eOpVjUVJbfkZidyb44JI8"
+        }
+      ],
+      "duration_ms": 207750,
+      "name": "Mi Versi\u00f3n",
+      "url": "https://open.spotify.com/track/5ktty7oDBrF6a6lZmeSmFv"
     },
     {
       "added_at": "2026-12-18 06:00:21",

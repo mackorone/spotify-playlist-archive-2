@@ -1,6 +1,6 @@
 {
   "description": "Muito romance, groove suave e R&B feitos no Brasil. ",
-  "num_followers": 73858,
+  "num_followers": 73868,
   "original_name": "su\u00edte.",
   "owner": {
     "name": "Spotify",
@@ -587,22 +587,6 @@
     {
       "added_at": "2026-12-11 03:01:45",
       "album": {
-        "name": "o segredo \u00e9 mil",
-        "url": "https://open.spotify.com/album/7rPJ8YyBsJ1F7vqInVqaGf"
-      },
-      "artists": [
-        {
-          "name": "Jun Alcan",
-          "url": "https://open.spotify.com/artist/7CPlbqxyWd17sV44Morx3V"
-        }
-      ],
-      "duration_ms": 165505,
-      "name": "o segredo \u00e9 mil",
-      "url": "https://open.spotify.com/track/4LNuDOJFsNzq7FoG87c1eU"
-    },
-    {
-      "added_at": "2026-12-11 03:01:45",
-      "album": {
         "name": "Abre Alas",
         "url": "https://open.spotify.com/album/5QbIpuG7a3X9d3ItR53zT5"
       },
@@ -619,6 +603,22 @@
       "duration_ms": 311811,
       "name": "Abre Alas",
       "url": "https://open.spotify.com/track/5fIxKygXuceGxfawPWrnni"
+    },
+    {
+      "added_at": "2026-12-11 03:01:45",
+      "album": {
+        "name": "o segredo \u00e9 mil",
+        "url": "https://open.spotify.com/album/7rPJ8YyBsJ1F7vqInVqaGf"
+      },
+      "artists": [
+        {
+          "name": "Jun Alcan",
+          "url": "https://open.spotify.com/artist/7CPlbqxyWd17sV44Morx3V"
+        }
+      ],
+      "duration_ms": 165505,
+      "name": "o segredo \u00e9 mil",
+      "url": "https://open.spotify.com/track/4LNuDOJFsNzq7FoG87c1eU"
     },
     {
       "added_at": "2026-12-11 03:01:45",

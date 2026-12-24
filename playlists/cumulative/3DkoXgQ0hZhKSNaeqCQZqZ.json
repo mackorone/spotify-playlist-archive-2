@@ -2800,7 +2800,7 @@
       ],
       "date_added": "2026-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 271500,
       "name": "DOG DAYS",
       "url": "https://open.spotify.com/track/4LhTxI4fZSdVMBtEJjaII4"
@@ -3084,7 +3084,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 122000,
       "name": "DRUG",
       "url": "https://open.spotify.com/track/2Q7pPuFjPq1ox862ry93nQ"
@@ -5958,7 +5958,7 @@
       ],
       "date_added": "2024-07-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 136423,
       "name": "JUST ARTIST STRUGGLES",
       "url": "https://open.spotify.com/track/2wZUYejbABGk8QPZZbadFa"
@@ -6922,7 +6922,7 @@
       ],
       "date_added": "2026-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 123441,
       "name": "MAK 2",
       "url": "https://open.spotify.com/track/5RoYMcCBm05AhFo5yCDu0Y"
@@ -7978,6 +7978,36 @@
       "duration_ms": 213000,
       "name": "No Matter What - 2025",
       "url": "https://open.spotify.com/track/2nttEafE6enCe92fHAzB4l"
+    },
+    {
+      "album": {
+        "name": "No Matter What (2026)",
+        "url": "https://open.spotify.com/album/2GRK3FlQtRyQBSCS8kpTtf"
+      },
+      "artists": [
+        {
+          "name": "Vylet Pony",
+          "url": "https://open.spotify.com/artist/1kM5BZXs7FFN8Dj1WpgH2j"
+        },
+        {
+          "name": "Sylver Stripe",
+          "url": "https://open.spotify.com/artist/0aohwwtpLSJi4RAXQkjKkb"
+        },
+        {
+          "name": "NekoSnicker",
+          "url": "https://open.spotify.com/artist/0u5lrFG404zDUFTmcBmijo"
+        },
+        {
+          "name": "Dexter Daybreaker",
+          "url": "https://open.spotify.com/artist/32rPckov3NCvAG9rXUTyas"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 302604,
+      "name": "No Matter What - 2026",
+      "url": "https://open.spotify.com/track/3CP7pmfH0P5xlWJvbA5458"
     },
     {
       "album": {
@@ -10460,7 +10490,7 @@
       ],
       "date_added": "2026-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 123428,
       "name": "so easy",
       "url": "https://open.spotify.com/track/53hxm0izOrho4RydGI8NRT"
@@ -10728,7 +10758,7 @@
       ],
       "date_added": "2026-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 130663,
       "name": "soul barking",
       "url": "https://open.spotify.com/track/1sCxdx3VqI38DOnjV3rUuG"
@@ -11254,6 +11284,50 @@
       "duration_ms": 175269,
       "name": "Take Me Up",
       "url": "https://open.spotify.com/track/1GyuPucfVlZAHw7CUmq4eo"
+    },
+    {
+      "album": {
+        "name": "Catch",
+        "url": "https://open.spotify.com/album/4ftXW7dTyMcG5ggVvBt7Vj"
+      },
+      "artists": [
+        {
+          "name": "lleenine",
+          "url": "https://open.spotify.com/artist/5SvHZexlEJKf2Jmk8lgh85"
+        },
+        {
+          "name": "Jaylaflame",
+          "url": "https://open.spotify.com/artist/5UdUCGK24WtRFRcXyzxN6U"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132413,
+      "name": "Take My Time",
+      "url": "https://open.spotify.com/track/1XKmcmvHOZ7akF5jy9iXtO"
+    },
+    {
+      "album": {
+        "name": "Take Your Time",
+        "url": "https://open.spotify.com/album/1598zzlXILb4bWwAVKpsBy"
+      },
+      "artists": [
+        {
+          "name": "SPIRIT LINK",
+          "url": "https://open.spotify.com/artist/4k42mHalwBTdZWvAy3ucTc"
+        },
+        {
+          "name": "fearozzles",
+          "url": "https://open.spotify.com/artist/4XgmepqLvHMHSFgHbTKWns"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166285,
+      "name": "Take Your Time",
+      "url": "https://open.spotify.com/track/2aaKfYOPduYLZuZpGzWsr1"
     },
     {
       "album": {
@@ -12298,7 +12372,7 @@
       ],
       "date_added": "2026-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 480687,
       "name": "UNVEILED",
       "url": "https://open.spotify.com/track/0YqGLR9MOWVTkFbzx0GJhz"

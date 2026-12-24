@@ -2,7 +2,7 @@
 
 ### [Kannada Indie](https://open.spotify.com/playlist/37i9dQZF1DX55uyETlpZlJ)
 
-> Catch up with the Indie Songs from 'namma ooru'<br/>Cover : Shreyas B Rao
+> Catch up with the Indie Songs from 'namma ooru'<br/>Cover : Vasuki Vaibhav
 
 765 songs - 1 day 19 hr 12 min
 

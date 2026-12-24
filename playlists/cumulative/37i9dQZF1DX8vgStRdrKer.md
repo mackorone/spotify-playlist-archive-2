@@ -4,7 +4,7 @@
 
 > This playlist features gospel songs from Africa and beyond aimed at bringing you up close with the Lord\. Cover:  Mercy Chinwo
 
-919 songs - 3 day 10 hr 16 min
+920 songs - 3 day 10 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -122,7 +122,7 @@
 | [Boku](https://open.spotify.com/track/3EX183tnITp6RMePnXFAfl) | [Yadah](https://open.spotify.com/artist/3NVaeJiV5H9k9Y67G0hI3q), [Ada Ehi](https://open.spotify.com/artist/27aJyju2K5sLLiCgZKemnt) | [God, In all Seasons](https://open.spotify.com/album/755o89dLMkJLE3OR4T8GOc) | 3:57 | 2026-01-30 |  |
 | [Bow Down](https://open.spotify.com/track/2FYeysP3WwvZB9OlrJWJrX) | [Samuel Okemiri](https://open.spotify.com/artist/6Pm09rb09YirZyBwTjPQcQ) | [Bow Down](https://open.spotify.com/album/5ZYoUlkl58Uh2sqIXrHMF0) | 2:55 | 2025-06-06 | 2025-06-27 |
 | [Brighter Days](https://open.spotify.com/track/34XwFfq1XGOF0HHyVQl1nx) | [Blessing Offor](https://open.spotify.com/artist/55qfDfgj4Qi3JGe6KpqGtC) | [Brighter Days](https://open.spotify.com/album/6KSuDvpfQOEt7aD55Krul6) | 3:28 | 2023-09-15 | 2024-03-16 |
-| [Broken Pieces](https://open.spotify.com/track/5qKJo4x97ou5Kdz8CT6mjv) | [Onos](https://open.spotify.com/artist/1xzshfPnhdGrVKze5zCcl0) | [Broken Pieces](https://open.spotify.com/album/2K2pa1AqRjNUChNI2cvkHH) | 9:32 | 2026-10-30 |  |
+| [Broken Pieces](https://open.spotify.com/track/5qKJo4x97ou5Kdz8CT6mjv) | [Onos](https://open.spotify.com/artist/1xzshfPnhdGrVKze5zCcl0) | [Broken Pieces](https://open.spotify.com/album/2K2pa1AqRjNUChNI2cvkHH) | 9:32 | 2026-10-30 | 2026-12-24 |
 | [Broken Pieces](https://open.spotify.com/track/4Go1h3lxxvLvQAu0VH2APR) | [Phil Thompson](https://open.spotify.com/artist/3NYwlCIjzmWwNdLPGT9UV8), [Grace Idowu](https://open.spotify.com/artist/77XL22LWpJkV8djPjCNoNH) | [Broken Pieces](https://open.spotify.com/album/2GkBQoMhK1xUXgRm37WMr3) | 9:00 | 2025-10-03 | 2026-05-22 |
 | [BURN](https://open.spotify.com/track/1IG95S18k0RC5nUpyFCRfF) | [Esua](https://open.spotify.com/artist/4d4PXQtoasXLoQHuguk2U2), [Steph Ade](https://open.spotify.com/artist/3HqZE7YMwvtMRBUw3GvoGU) | [BURN](https://open.spotify.com/album/67GxAXdtyiSkbBbm8XIGYV) | 3:34 | 2025-02-28 | 2025-06-06 |
 | [Burn \- Live](https://open.spotify.com/track/2bCgY5Cud7djpC0mATonOi) | [Dunsin Oyekan](https://open.spotify.com/artist/49BZ6sJNhvubVBsomYuLFM), [John Wilds](https://open.spotify.com/artist/7EtFuC5bUGDUyl6QLyYCvg) | [Burn \(Live\)](https://open.spotify.com/album/1oUyDYpRxf1UXG7ApONxCI) | 27:15 | 2026-02-06 |  |
@@ -393,6 +393,7 @@
 | [I Won't Let Go](https://open.spotify.com/track/3TwnDOJmK3mBnHaaquocEq) | [Tres Dei](https://open.spotify.com/artist/0QxXcWpb9kKHHbx10pIVcC) | [I Won't Let Go](https://open.spotify.com/album/2N3VFJJMsWKTrdKxvRvt0r) | 3:52 | 2025-05-09 | 2025-08-09 |
 | [I'M BLESSED](https://open.spotify.com/track/4YEafuhU1hLqlyGxP4fF5f) | [Kevin Adams & Voices of Praise](https://open.spotify.com/artist/1gjLvPTniUzZAzokFsuMDV) | [I'M BLESSED](https://open.spotify.com/album/1PNHuxikN3sQWr1LbTOp4u) | 2:56 | 2026-07-10 | 2026-08-07 |
 | [I'm Ready](https://open.spotify.com/track/4MeBfW1xgl07PR7pnE0Bwz) | [K3ndrick](https://open.spotify.com/artist/0ULEmCfIKnFCdZfZsTmxG5), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT) | [I'm Ready](https://open.spotify.com/album/6S7gLUI8nQr3HRW79IjTaH) | 3:05 | 2024-11-22 | 2025-03-09 |
+| [I'm Ready](https://open.spotify.com/track/3euaYWtDeaFevJsN92BMWg) | [Nnamdi Bonny](https://open.spotify.com/artist/1QlYMSiYIKX34AEVizRAE6) | [I'm Ready](https://open.spotify.com/album/7hWg69GQcBn7BNyAKJJHCs) | 7:39 | 2026-11-27 |  |
 | [I'm The One](https://open.spotify.com/track/6Xbdxs1Gj8SBLh5ko37DrT) | [Benji Kasule](https://open.spotify.com/artist/53sV72PJJCP9xX96d6eFgh), [Theresa Phondo](https://open.spotify.com/artist/6mCpEfb5IMFQ2Iqtl1h8iX) | [I'm The One](https://open.spotify.com/album/5EnaXIgJh65O3wFj1BMYOM) | 3:03 | 2025-09-05 | 2025-10-15 |
 | [Iba](https://open.spotify.com/track/0EWnPlQCVV2fTp0EGvLnjY) | [Nathaniel Bassey](https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn), [Dunsin Oyekan](https://open.spotify.com/artist/49BZ6sJNhvubVBsomYuLFM), [Dasola Akinbule](https://open.spotify.com/artist/5HCuA4YozzSyHhEPmbYoy6) | [Iba](https://open.spotify.com/album/3bdmsRx4jXf9I2w4x5lY3d) | 10:25 | 2023-10-20 | 2024-03-16 |
 | [Idi Ebube](https://open.spotify.com/track/7Cg94EAs6wePmyRbZhPGj4) | [Preye Odede](https://open.spotify.com/artist/7Aqgu2MNhHNHobtzJB1DlK) | [Idi Ebube](https://open.spotify.com/album/2Z7QAmd2g7fXSLpgLZ2Mkn) | 7:49 | 2025-01-17 | 2025-05-30 |

@@ -1,12 +1,12 @@
 {
   "description": "Check out the latest hits from Sandalwood!\nCover : Anna from Mexico",
-  "num_followers": 77511,
+  "num_followers": 77518,
   "original_name": "Latest Kannada",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALqGDXzlNIwbMlogPwcI7IT/mudc",
+  "snapshot_id": "AAAAACkfsLLrQecQTkVKiY0ScVPwZPnG",
   "tracks": [
     {
       "added_at": "2026-12-04 10:50:32",
@@ -151,6 +151,34 @@
       "duration_ms": 219847,
       "name": "Pabbar Theme Song (From \"Pabbar\")",
       "url": "https://open.spotify.com/track/2eqO58VGUXhNnC20r1M3B6"
+    },
+    {
+      "added_at": "2026-12-23 09:19:06",
+      "album": {
+        "name": "Rise Song (From \"Slum Dog 33 Temple Road - Kannada\")",
+        "url": "https://open.spotify.com/album/1DuKtF0K8xcnEtuNw1MONU"
+      },
+      "artists": [
+        {
+          "name": "Harshavardhan Rameshwar",
+          "url": "https://open.spotify.com/artist/5CTu6FKerxlvZrsLb6BYaU"
+        },
+        {
+          "name": "Sarah Black",
+          "url": "https://open.spotify.com/artist/42HHTJt9IDWgxElbHzZStO"
+        },
+        {
+          "name": "Pavithra Chari",
+          "url": "https://open.spotify.com/artist/16IvLiMrXTMDCT1o2btRrG"
+        },
+        {
+          "name": "Nagarjun Sharma",
+          "url": "https://open.spotify.com/artist/0uXY8mYhnn5FqdsmxYbKbk"
+        }
+      ],
+      "duration_ms": 203452,
+      "name": "Rise Song - From \"Slum Dog 33 Temple Road - Kannada\"",
+      "url": "https://open.spotify.com/track/6FqkEOox8TeiOCgsNVasNv"
     },
     {
       "added_at": "2026-12-15 07:25:45",

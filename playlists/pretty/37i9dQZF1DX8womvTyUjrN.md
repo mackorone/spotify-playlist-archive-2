@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8womvTyUjrN.md) - [plain]
 
 > The new wave of Latin pop 🌊 Cover: GALE
 
-[Spotify](https://open.spotify.com/user/spotify) - 292,978 likes - 50 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 292,928 likes - 50 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8womvTyUjrN.md) - [plain]
 | 26 | [Una Vez Más](https://open.spotify.com/track/5qHY2RgmTO9pBgRiZWMg60) | [Chita](https://open.spotify.com/artist/7ejyCwT1b7MIwHVCVO8HjX) | [Una Vez Más](https://open.spotify.com/album/4NiZ1mlAfCvJxyWRIGX1vj) | 3:31 |
 | 27 | [sin tu camisa!](https://open.spotify.com/track/2tYcMG2OLqkLdHEqDPtNdq) | [Nina](https://open.spotify.com/artist/1m2sKm6i2WIAvWxRrqunWt) | [mixtape: veronica valentina!](https://open.spotify.com/album/3P51iMADMvnpHleVMZw1lH) | 2:34 |
 | 28 | [Down](https://open.spotify.com/track/5C2G9fJkUplRPY4aEOMgoI) | [ZTVZ](https://open.spotify.com/artist/6WCmoxe1uqfNMFPqHkwzfs) | [Down](https://open.spotify.com/album/1SWoztqnHAcvlYPP9bUQyI) | 2:35 |
-| 29 | [Equilibrar la Balanza \(Oops I did It\)](https://open.spotify.com/track/42TyvbFEvrA4HLqSe170tS) | [Denise Rosenthal](https://open.spotify.com/artist/73SBwOgH6mrS09OyFHdR62) | [Equilibrar la Balanza \| Daltonismo](https://open.spotify.com/album/2VPxqkYjl8gPhQsheutnRI) | 3:27 |
+| 29 | [Equilibrar la Balanza \(Oops I did It\)](https://open.spotify.com/track/42TyvbFEvrA4HLqSe170tS) | [Denise Rosenthal](https://open.spotify.com/artist/73SBwOgH6mrS09OyFHdR62) | [La Rabia](https://open.spotify.com/album/2VPxqkYjl8gPhQsheutnRI) | 3:27 |
 | 30 | [EL ANILLO](https://open.spotify.com/track/67wCgbdbkh1w40DhOQa5ag) | [Gus](https://open.spotify.com/artist/3tQrRoZiGXR5uMkaCYf8S4) | [EL ANILLO](https://open.spotify.com/album/0HV3gafLxMQXyvqfydZ0bn) | 2:22 |
 | 31 | [Bendito](https://open.spotify.com/track/1MvzjfVnm4GkLZ8rZWNnfU) | [Jerry Di](https://open.spotify.com/artist/7f02bxFbZIOVdSbYRNYvLT), [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY) | [Bendito](https://open.spotify.com/album/3SdyThKHergmdgs5vH8WS4) | 2:33 |
 | 32 | [Migajas](https://open.spotify.com/track/6X0xjArooU3ErLHpJAhx7w) | [Yami Safdie](https://open.spotify.com/artist/4RWJOoYwgF978LOn8Fainp) | [Bienvenida de Soltera](https://open.spotify.com/album/1Y6KmzdMpcO4l9KLRHzNiE) | 2:35 |

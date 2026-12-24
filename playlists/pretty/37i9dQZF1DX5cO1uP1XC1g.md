@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5cO1uP1XC1g.md) - [plain]
 
 > Your home for the hottest in Arabic pop<br/>Cover: Adam
 
-[Spotify](https://open.spotify.com/user/spotify) - 604,592 likes - 50 songs - 2 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 604,614 likes - 50 songs - 2 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5cO1uP1XC1g.md) - [plain]
 | 17 | [Shoft Kalam](https://open.spotify.com/track/2HtFhMMHqwdobOT1DQC0Iu) | [Marwan Pablo](https://open.spotify.com/artist/56chSp36PsMhpQvUn1kdR3), [Lege\-Cy](https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9), [HatemBas](https://open.spotify.com/artist/5kapqwWcLC1LL2xjaxEwJU) | [Shoft Kalam](https://open.spotify.com/album/1swHEm5aUSHiK5tGm8ToHX) | 3:29 |
 | 18 | [Nesena](https://open.spotify.com/track/43D4HrgNzOW3DOf5Skp7wg) | [Cairokee](https://open.spotify.com/artist/2GVksDv9UpY60i4CvytrZK) | [Supernova](https://open.spotify.com/album/6bMRDWTllCiFBjlbVwiKUh) | 3:35 |
 | 19 | [Chou Meshta2li](https://open.spotify.com/track/489M9YlC0nOZeWY7ljkXfX) | [Wael Kfoury](https://open.spotify.com/artist/09A6IffSw0t8L8sfuOCVws) | [Chou Meshta2li](https://open.spotify.com/album/6hMW6x28JG2O1k3UVBmpbN) | 2:51 |
-| 20 | [Eja El Leil](https://open.spotify.com/track/5wrqSPp8UvEQNM8lN8fKvm) | [AL SHAMI](https://open.spotify.com/artist/597R32EkdYgLMf1tQcHF8k) | [HAWIYYA](https://open.spotify.com/album/1p5uDStREifKSljcs9Waqr) | 2:52 |
+| 20 | [Eja El Leil](https://open.spotify.com/track/5wrqSPp8UvEQNM8lN8fKvm) | [AL SHAMI](https://open.spotify.com/artist/597R32EkdYgLMf1tQcHF8k) | [HAWIYYAH](https://open.spotify.com/album/1p5uDStREifKSljcs9Waqr) | 2:52 |
 | 21 | [MITSUBISHI / متسوبيشي](https://open.spotify.com/track/5vKPXdlcP46Jaf8Q6X4haV) | [Saint Levant](https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT), [Haifa Wehbe](https://open.spotify.com/artist/05ai8foZsZwk0cni0IOuNj) | [MITSUBISHI / متسوبيشي](https://open.spotify.com/album/04QMt1vLtMIvjuqPibU56o) | 2:34 |
 | 22 | [Baklem Nafsi \(From "Ezma"\)](https://open.spotify.com/track/3sjUMYe10I7WOSNcv0llZD) | [Bahaa Sultan](https://open.spotify.com/artist/2KJgliIl1dMyeOMyCcnYv7) | [Baklem Nafsi \(From "Ezma"\)](https://open.spotify.com/album/1d5zG7QYqdWp262xOTdTJr) | 3:31 |
 | 23 | [Baba](https://open.spotify.com/track/1GkBG6kv0tDEDALIG7NR2K) | [Amr Diab](https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M) | [Ebtadena](https://open.spotify.com/album/5HeCKPHYZYu75JKHtzdDRI) | 3:15 |

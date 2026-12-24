@@ -2627,6 +2627,24 @@
     },
     {
       "album": {
+        "name": "From The Mint Factory",
+        "url": "https://open.spotify.com/album/7hzFhf3WpRUNM52MVjgCVe"
+      },
+      "artists": [
+        {
+          "name": "Mint Condition",
+          "url": "https://open.spotify.com/artist/4MT97VeycuegSicrrphisJ"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 376840,
+      "name": "So Fine",
+      "url": "https://open.spotify.com/track/6KbwCku0kfegSak3qJYDlh"
+    },
+    {
+      "album": {
         "name": "Newsies (Original Broadway Cast Recording)",
         "url": "https://open.spotify.com/album/2eeKB2KD7VwbWtcovqLzpS"
       },

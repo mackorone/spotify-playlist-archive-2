@@ -1,12 +1,12 @@
 {
   "description": "Unwind to the best Indian classical sounds out there.",
-  "num_followers": 128405,
+  "num_followers": 128417,
   "original_name": "Raga Lounge",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFaBAuBnj1/1597bK04kh4XetkZp",
+  "snapshot_id": "AAAAABslCP//2cAThiPpNBTL5nN2UyJn",
   "tracks": [
     {
       "added_at": "2026-12-15 04:37:06",
@@ -83,22 +83,18 @@
     {
       "added_at": "2026-12-15 04:37:06",
       "album": {
-        "name": "Naina Saavan",
-        "url": "https://open.spotify.com/album/7DYQJTPNFGhIwvBEyqME4v"
+        "name": "Hamari Atariya Pe",
+        "url": "https://open.spotify.com/album/69Xub3KBhraFYbiMzvrcNi"
       },
       "artists": [
         {
-          "name": "KhoslaRaghu",
-          "url": "https://open.spotify.com/artist/20tfEk8GA9lO1i0cZsslKS"
-        },
-        {
-          "name": "Purusharth Jain",
-          "url": "https://open.spotify.com/artist/5qHTw4EBukwn3GFseugVmc"
+          "name": "Madhubanti Bagchi",
+          "url": "https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h"
         }
       ],
-      "duration_ms": 264000,
-      "name": "Naina Saavan",
-      "url": "https://open.spotify.com/track/4zDxjgxg2gZDSnKCUIyQJA"
+      "duration_ms": 306857,
+      "name": "Hamari Atariya Pe",
+      "url": "https://open.spotify.com/track/7gugdkAKlzjgjymPXYPW1m"
     },
     {
       "added_at": "2026-12-15 04:37:06",
@@ -135,22 +131,18 @@
     {
       "added_at": "2026-12-15 04:37:06",
       "album": {
-        "name": "Kaliyaan",
-        "url": "https://open.spotify.com/album/3fl0YteOBNVB020BXkgpS1"
+        "name": "Barse More Naina",
+        "url": "https://open.spotify.com/album/0xVOTxx8rhWsD25L6sw6jg"
       },
       "artists": [
         {
-          "name": "Lost Stories",
-          "url": "https://open.spotify.com/artist/4RCALXqxv2udxtuLatKPSi"
-        },
-        {
-          "name": "Bawari Basanti",
-          "url": "https://open.spotify.com/artist/4SroVVRKitVKrlYdV5Ulf8"
+          "name": "KhoslaRaghu",
+          "url": "https://open.spotify.com/artist/20tfEk8GA9lO1i0cZsslKS"
         }
       ],
-      "duration_ms": 159622,
-      "name": "Kaliyaan",
-      "url": "https://open.spotify.com/track/2imK2X4ah7bVms1TjSAB19"
+      "duration_ms": 198000,
+      "name": "Barse More Naina",
+      "url": "https://open.spotify.com/track/5uujAs6ESgsPXwUYvbwlON"
     },
     {
       "added_at": "2026-12-15 04:37:06",
@@ -243,34 +235,42 @@
     {
       "added_at": "2026-12-15 04:37:06",
       "album": {
-        "name": "Barse More Naina",
-        "url": "https://open.spotify.com/album/0xVOTxx8rhWsD25L6sw6jg"
+        "name": "Kaliyaan",
+        "url": "https://open.spotify.com/album/3fl0YteOBNVB020BXkgpS1"
+      },
+      "artists": [
+        {
+          "name": "Lost Stories",
+          "url": "https://open.spotify.com/artist/4RCALXqxv2udxtuLatKPSi"
+        },
+        {
+          "name": "Bawari Basanti",
+          "url": "https://open.spotify.com/artist/4SroVVRKitVKrlYdV5Ulf8"
+        }
+      ],
+      "duration_ms": 159622,
+      "name": "Kaliyaan",
+      "url": "https://open.spotify.com/track/2imK2X4ah7bVms1TjSAB19"
+    },
+    {
+      "added_at": "2026-12-15 04:37:06",
+      "album": {
+        "name": "Naina Saavan",
+        "url": "https://open.spotify.com/album/7DYQJTPNFGhIwvBEyqME4v"
       },
       "artists": [
         {
           "name": "KhoslaRaghu",
           "url": "https://open.spotify.com/artist/20tfEk8GA9lO1i0cZsslKS"
-        }
-      ],
-      "duration_ms": 198000,
-      "name": "Barse More Naina",
-      "url": "https://open.spotify.com/track/5uujAs6ESgsPXwUYvbwlON"
-    },
-    {
-      "added_at": "2026-12-15 04:37:06",
-      "album": {
-        "name": "Hamari Atariya Pe",
-        "url": "https://open.spotify.com/album/69Xub3KBhraFYbiMzvrcNi"
-      },
-      "artists": [
+        },
         {
-          "name": "Madhubanti Bagchi",
-          "url": "https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h"
+          "name": "Purusharth Jain",
+          "url": "https://open.spotify.com/artist/5qHTw4EBukwn3GFseugVmc"
         }
       ],
-      "duration_ms": 306857,
-      "name": "Hamari Atariya Pe",
-      "url": "https://open.spotify.com/track/7gugdkAKlzjgjymPXYPW1m"
+      "duration_ms": 264000,
+      "name": "Naina Saavan",
+      "url": "https://open.spotify.com/track/4zDxjgxg2gZDSnKCUIyQJA"
     },
     {
       "added_at": "2026-12-15 04:37:06",
@@ -323,6 +323,22 @@
     {
       "added_at": "2026-12-15 04:37:06",
       "album": {
+        "name": "Naina",
+        "url": "https://open.spotify.com/album/1VcvGG0fZipohfDRaoA5gh"
+      },
+      "artists": [
+        {
+          "name": "Bombay the Artist",
+          "url": "https://open.spotify.com/artist/2Qa5HYyDrPrArARMDJfDbJ"
+        }
+      ],
+      "duration_ms": 138600,
+      "name": "Naina",
+      "url": "https://open.spotify.com/track/4K0TR5DK2XKXuHdNmSFp2e"
+    },
+    {
+      "added_at": "2026-12-15 04:37:06",
+      "album": {
         "name": "Manva Mera",
         "url": "https://open.spotify.com/album/5MFO8NU4nP5mU5ShAtZvSw"
       },
@@ -343,22 +359,6 @@
       "duration_ms": 237536,
       "name": "Manva Mera",
       "url": "https://open.spotify.com/track/4KHeyyU6JFCaCU4EZ2fKd0"
-    },
-    {
-      "added_at": "2026-12-15 04:37:06",
-      "album": {
-        "name": "Naina",
-        "url": "https://open.spotify.com/album/1VcvGG0fZipohfDRaoA5gh"
-      },
-      "artists": [
-        {
-          "name": "Bombay the Artist",
-          "url": "https://open.spotify.com/artist/2Qa5HYyDrPrArARMDJfDbJ"
-        }
-      ],
-      "duration_ms": 138600,
-      "name": "Naina",
-      "url": "https://open.spotify.com/track/4K0TR5DK2XKXuHdNmSFp2e"
     },
     {
       "added_at": "2026-12-15 04:37:06",
@@ -803,22 +803,6 @@
     {
       "added_at": "2026-12-15 04:37:06",
       "album": {
-        "name": "O Re Sawariya (From \"Laagi Chhoote Na\")",
-        "url": "https://open.spotify.com/album/1JzvpWAB9CyyixNsgoAEvn"
-      },
-      "artists": [
-        {
-          "name": "Richa Sharma",
-          "url": "https://open.spotify.com/artist/2hgViyN0RqyQQpfjIb0g3W"
-        }
-      ],
-      "duration_ms": 194171,
-      "name": "O Re Sawariya (From \"Laagi Chhoote Na\")",
-      "url": "https://open.spotify.com/track/6PhXG9hkBKkZ1zQQFJkt5l"
-    },
-    {
-      "added_at": "2026-12-15 04:37:06",
-      "album": {
         "name": "Piya Mere",
         "url": "https://open.spotify.com/album/10ruqoIbD4Q5UWEDP4i8zH"
       },
@@ -835,6 +819,22 @@
       "duration_ms": 193144,
       "name": "Piya Mere",
       "url": "https://open.spotify.com/track/7Arvf7vYFiPV7OovVT6GYh"
+    },
+    {
+      "added_at": "2026-12-15 04:37:06",
+      "album": {
+        "name": "O Re Sawariya (From \"Laagi Chhoote Na\")",
+        "url": "https://open.spotify.com/album/1JzvpWAB9CyyixNsgoAEvn"
+      },
+      "artists": [
+        {
+          "name": "Richa Sharma",
+          "url": "https://open.spotify.com/artist/2hgViyN0RqyQQpfjIb0g3W"
+        }
+      ],
+      "duration_ms": 194171,
+      "name": "O Re Sawariya (From \"Laagi Chhoote Na\")",
+      "url": "https://open.spotify.com/track/6PhXG9hkBKkZ1zQQFJkt5l"
     },
     {
       "added_at": "2026-12-15 04:37:06",
@@ -1159,30 +1159,6 @@
     {
       "added_at": "2026-12-15 04:37:06",
       "album": {
-        "name": "Raynnn",
-        "url": "https://open.spotify.com/album/56WpRiOza3CSEPTIiwWNpP"
-      },
-      "artists": [
-        {
-          "name": "Shashaa Tirupati",
-          "url": "https://open.spotify.com/artist/12CpR4SNDzVIlDoPSeNFeW"
-        },
-        {
-          "name": "Shabeer",
-          "url": "https://open.spotify.com/artist/4SWuEFMjBl4HMF8DuGV2Xf"
-        },
-        {
-          "name": "Ben Parag",
-          "url": "https://open.spotify.com/artist/62UT2WpXc0Ru255jslrGIe"
-        }
-      ],
-      "duration_ms": 191530,
-      "name": "Raynnn",
-      "url": "https://open.spotify.com/track/6s8L1ZCtlfEkoYhpqy38A9"
-    },
-    {
-      "added_at": "2026-12-15 04:37:06",
-      "album": {
         "name": "Raga Darbari Kannada & Dhun in Rag Mishra Pilu",
         "url": "https://open.spotify.com/album/2tIWCH1Sx2Lxk6C8Rk1qS9"
       },
@@ -1207,6 +1183,30 @@
       "duration_ms": 909000,
       "name": "Dhun in Raga Mishra Pilu",
       "url": "https://open.spotify.com/track/0Ft7ehrvzxaSx4Z7TYz9CU"
+    },
+    {
+      "added_at": "2026-12-15 04:37:06",
+      "album": {
+        "name": "Raynnn",
+        "url": "https://open.spotify.com/album/56WpRiOza3CSEPTIiwWNpP"
+      },
+      "artists": [
+        {
+          "name": "Shashaa Tirupati",
+          "url": "https://open.spotify.com/artist/12CpR4SNDzVIlDoPSeNFeW"
+        },
+        {
+          "name": "Shabeer",
+          "url": "https://open.spotify.com/artist/4SWuEFMjBl4HMF8DuGV2Xf"
+        },
+        {
+          "name": "Ben Parag",
+          "url": "https://open.spotify.com/artist/62UT2WpXc0Ru255jslrGIe"
+        }
+      ],
+      "duration_ms": 191530,
+      "name": "Raynnn",
+      "url": "https://open.spotify.com/track/6s8L1ZCtlfEkoYhpqy38A9"
     },
     {
       "added_at": "2026-12-15 04:37:06",
@@ -1387,26 +1387,6 @@
     {
       "added_at": "2026-12-15 04:37:06",
       "album": {
-        "name": "Pankh",
-        "url": "https://open.spotify.com/album/5tT24mhfEUpKSpgdfAPtx3"
-      },
-      "artists": [
-        {
-          "name": "Kaushiki Chakraborty",
-          "url": "https://open.spotify.com/artist/4qWXi8Qj92dQOEJihdVqjI"
-        },
-        {
-          "name": "Shantanu Moitra",
-          "url": "https://open.spotify.com/artist/6hpDlOvqsnIxrPegGTWVY1"
-        }
-      ],
-      "duration_ms": 365000,
-      "name": "Nayi Bhor",
-      "url": "https://open.spotify.com/track/7cpYb0cqkPhIFX8Rnex93e"
-    },
-    {
-      "added_at": "2026-12-15 04:37:06",
-      "album": {
         "name": "Neer Bharan",
         "url": "https://open.spotify.com/album/4hYwar8PBO70C4eAbrACtw"
       },
@@ -1423,6 +1403,26 @@
       "duration_ms": 348000,
       "name": "Neer Bharan",
       "url": "https://open.spotify.com/track/6bfKZYgAaMgRLZYTxK0T9f"
+    },
+    {
+      "added_at": "2026-12-15 04:37:06",
+      "album": {
+        "name": "Pankh",
+        "url": "https://open.spotify.com/album/5tT24mhfEUpKSpgdfAPtx3"
+      },
+      "artists": [
+        {
+          "name": "Kaushiki Chakraborty",
+          "url": "https://open.spotify.com/artist/4qWXi8Qj92dQOEJihdVqjI"
+        },
+        {
+          "name": "Shantanu Moitra",
+          "url": "https://open.spotify.com/artist/6hpDlOvqsnIxrPegGTWVY1"
+        }
+      ],
+      "duration_ms": 365000,
+      "name": "Nayi Bhor",
+      "url": "https://open.spotify.com/track/7cpYb0cqkPhIFX8Rnex93e"
     },
     {
       "added_at": "2026-12-15 04:37:06",
@@ -1467,26 +1467,6 @@
     {
       "added_at": "2026-12-15 04:37:06",
       "album": {
-        "name": "Rung",
-        "url": "https://open.spotify.com/album/7eh36qK7s7eThfg7GAnWMB"
-      },
-      "artists": [
-        {
-          "name": "Hari & Sukhmani",
-          "url": "https://open.spotify.com/artist/4hbKHVGQLndhi1Pa7gQNNj"
-        },
-        {
-          "name": "Dhruv Sangari",
-          "url": "https://open.spotify.com/artist/6VGfXWL2EDRPXa6BcfuCyO"
-        }
-      ],
-      "duration_ms": 326741,
-      "name": "Rung",
-      "url": "https://open.spotify.com/track/2PNdWB44ar4HlRbrJfHELg"
-    },
-    {
-      "added_at": "2026-12-15 04:37:06",
-      "album": {
         "name": "Mohanam",
         "url": "https://open.spotify.com/album/1piZvuK9Rmli3wiCk3VETp"
       },
@@ -1507,6 +1487,26 @@
       "duration_ms": 359960,
       "name": "Mohanam",
       "url": "https://open.spotify.com/track/3QZfNbGGwSoh6dEcJyhXAs"
+    },
+    {
+      "added_at": "2026-12-15 04:37:06",
+      "album": {
+        "name": "Rung",
+        "url": "https://open.spotify.com/album/7eh36qK7s7eThfg7GAnWMB"
+      },
+      "artists": [
+        {
+          "name": "Hari & Sukhmani",
+          "url": "https://open.spotify.com/artist/4hbKHVGQLndhi1Pa7gQNNj"
+        },
+        {
+          "name": "Dhruv Sangari",
+          "url": "https://open.spotify.com/artist/6VGfXWL2EDRPXa6BcfuCyO"
+        }
+      ],
+      "duration_ms": 326741,
+      "name": "Rung",
+      "url": "https://open.spotify.com/track/2PNdWB44ar4HlRbrJfHELg"
     },
     {
       "added_at": "2026-12-15 04:37:06",
@@ -1667,22 +1667,6 @@
     {
       "added_at": "2026-12-15 04:37:06",
       "album": {
-        "name": "Swar Sadhna",
-        "url": "https://open.spotify.com/album/303Pkb83Anu8cMovTksOen"
-      },
-      "artists": [
-        {
-          "name": "Kaushiki Chakrabarty, Yogesh Samsi, Brajeshwar Mukherjee, Yogesh Dutt",
-          "url": "https://open.spotify.com/artist/0MmJO9ML6eMRRUUWsJf5oQ"
-        }
-      ],
-      "duration_ms": 2112156,
-      "name": "Raga Shuddh Kalyan",
-      "url": "https://open.spotify.com/track/61OYo9t6Pq8U9uLRgGNulT"
-    },
-    {
-      "added_at": "2026-12-15 04:37:06",
-      "album": {
         "name": "Jugalbandi 2",
         "url": "https://open.spotify.com/album/4RlDoF53xUIiKYC0TEgbxz"
       },
@@ -1703,6 +1687,22 @@
       "duration_ms": 1309387,
       "name": "Raag Mishra Shirvranjani Taal Deepchandi",
       "url": "https://open.spotify.com/track/21CxzCrRgjPe5nFFe3ks9j"
+    },
+    {
+      "added_at": "2026-12-15 04:37:06",
+      "album": {
+        "name": "Swar Sadhna",
+        "url": "https://open.spotify.com/album/303Pkb83Anu8cMovTksOen"
+      },
+      "artists": [
+        {
+          "name": "Kaushiki Chakrabarty, Yogesh Samsi, Brajeshwar Mukherjee, Yogesh Dutt",
+          "url": "https://open.spotify.com/artist/0MmJO9ML6eMRRUUWsJf5oQ"
+        }
+      ],
+      "duration_ms": 2112156,
+      "name": "Raga Shuddh Kalyan",
+      "url": "https://open.spotify.com/track/61OYo9t6Pq8U9uLRgGNulT"
     },
     {
       "added_at": "2026-12-15 04:37:06",
@@ -2131,26 +2131,18 @@
     {
       "added_at": "2026-12-15 04:37:06",
       "album": {
-        "name": "Aaye Na Tum Sajan",
-        "url": "https://open.spotify.com/album/4Gm2oUiw20caVY4EIg2t68"
+        "name": "Rangi Saari",
+        "url": "https://open.spotify.com/album/4OO59v0mS6n4XPmypvb8gJ"
       },
       "artists": [
         {
-          "name": "Muskan Srivastava",
-          "url": "https://open.spotify.com/artist/2qHcjeVyYijdsZdmG302ZQ"
-        },
-        {
-          "name": "Aakash Rajan",
-          "url": "https://open.spotify.com/artist/0RDjGRm28CVB47PJMaSnrW"
-        },
-        {
-          "name": "Flutronic",
-          "url": "https://open.spotify.com/artist/4ietXW3zN3JrVrseieYY9P"
+          "name": "Avanti Patel",
+          "url": "https://open.spotify.com/artist/4LPRI62WeBuYjw3MA4GTqf"
         }
       ],
-      "duration_ms": 214736,
-      "name": "Aaye Na Tum Sajan",
-      "url": "https://open.spotify.com/track/27mA4RBKzR3cuIGK7orBII"
+      "duration_ms": 225923,
+      "name": "Rangi Saari",
+      "url": "https://open.spotify.com/track/6eeGohvQ306B3TNUeSGaxQ"
     }
   ],
   "unique_name": "Raga Lounge",

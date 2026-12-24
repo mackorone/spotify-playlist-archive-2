@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,090 likes - 234 songs - 14 hr 52 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,091 likes - 241 songs - 15 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -236,11 +236,18 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 226 | [Серебро Господа](https://open.spotify.com/track/34iardpmmzaVUOTF3bubpJ) | [100летов](https://open.spotify.com/artist/6lfzfw6xsO9Gk9HBKecgpc) | [Серебро Господа](https://open.spotify.com/album/4sACFRClHcHog31ERaJvmb) | 6:02 |
 | 227 | [Yalvarış](https://open.spotify.com/track/3sPVWZZtcoyvsNM8eylIud) | [NFO](https://open.spotify.com/artist/1TXsOVf00XwzHksRo8T67s) | [Yalvarış](https://open.spotify.com/album/0asXd1Txn7DcnMhAeafbyt) | 3:56 |
 | 228 | [Funeral Season](https://open.spotify.com/track/6T1f9aEXj3P7lp1Eb0YLdh) | [Resident Hero](https://open.spotify.com/artist/6ov0ZOdwUGfWOPPP1DhfzY) | [Funeral Season](https://open.spotify.com/album/7cgfaAq5RB7qSVxH1yAVJ9) | 3:44 |
-| 229 | [Sweet Dreamz](https://open.spotify.com/track/4uwQIUGXwhjzCMJTU52bBu) | [Michael Alan](https://open.spotify.com/artist/6hf4BUjh6hMSTgM6EYrncn) | [Distant Echo](https://open.spotify.com/album/2C5f96ykd2h5aX2e8UPniZ) | 4:02 |
-| 230 | [Toward a Promised Land](https://open.spotify.com/track/74zLuZzUxOqkxOaroXLTdN) | [Oracles of Happy](https://open.spotify.com/artist/1YvDp9DvAA1UTN3mQgfUkF) | [Trouble in Paradise](https://open.spotify.com/album/3lAWKIWHkuC3NEWe1FLv9R) | 3:34 |
-| 231 | [Bikers vs Bangers vs Bosses](https://open.spotify.com/track/4AeiJIbypDTBEk0C3BXPF2) | [The New Old](https://open.spotify.com/artist/0YPr7kEbKKF1wICVeL71tb) | [Bikers vs Bangers vs Bosses](https://open.spotify.com/album/7LxbkRUj94nxijIKrKeOxa) | 3:59 |
-| 232 | [War of Cowards](https://open.spotify.com/track/0cUo0X634X07kYtrREZs9w) | [The Hidden Jester](https://open.spotify.com/artist/4inPHWpBxcVwikYzuhQRrc) | [Eight Songs About Love & Hate](https://open.spotify.com/album/5irQ894eNxmWC6YHOXmTsy) | 4:06 |
-| 233 | [Yo Vencere](https://open.spotify.com/track/2Kzxcz7xMpjM3P2FASyEeS) | [Lily Suarez](https://open.spotify.com/artist/4n5pyBbmvQPxXYhWzOhobk) | [Cielo](https://open.spotify.com/album/3R8V2WU91dpsNiunvdFff1) | 3:26 |
-| 234 | [Cuánto](https://open.spotify.com/track/4Z1UvD3AAPBZuVsy3dWNXO) | [Proyecto Austero](https://open.spotify.com/artist/3BKSXPjZx4LSMToAoqQGEK) | [Latente](https://open.spotify.com/album/20uF286hrFDpPOUpndbRwX) | 4:07 |
+| 229 | [Return Home](https://open.spotify.com/track/1i4ZNAj21ehFOKnjDqyKPK) | [Midnight Cove](https://open.spotify.com/artist/07ro1HkP3ZysjdZH0vQAhC) | [Return Home](https://open.spotify.com/album/6slfJqJn8ZqJeZK8umk1Nu) | 3:25 |
+| 230 | [Sweet Dreamz](https://open.spotify.com/track/4uwQIUGXwhjzCMJTU52bBu) | [Michael Alan](https://open.spotify.com/artist/6hf4BUjh6hMSTgM6EYrncn) | [Distant Echo](https://open.spotify.com/album/2C5f96ykd2h5aX2e8UPniZ) | 4:02 |
+| 231 | [Toward a Promised Land](https://open.spotify.com/track/74zLuZzUxOqkxOaroXLTdN) | [Oracles of Happy](https://open.spotify.com/artist/1YvDp9DvAA1UTN3mQgfUkF) | [Trouble in Paradise](https://open.spotify.com/album/3lAWKIWHkuC3NEWe1FLv9R) | 3:34 |
+| 232 | [Bikers vs Bangers vs Bosses](https://open.spotify.com/track/4AeiJIbypDTBEk0C3BXPF2) | [The New Old](https://open.spotify.com/artist/0YPr7kEbKKF1wICVeL71tb) | [Bikers vs Bangers vs Bosses](https://open.spotify.com/album/7LxbkRUj94nxijIKrKeOxa) | 3:59 |
+| 233 | [War of Cowards](https://open.spotify.com/track/0cUo0X634X07kYtrREZs9w) | [The Hidden Jester](https://open.spotify.com/artist/4inPHWpBxcVwikYzuhQRrc) | [Eight Songs About Love & Hate](https://open.spotify.com/album/5irQ894eNxmWC6YHOXmTsy) | 4:06 |
+| 234 | [Yo Vencere](https://open.spotify.com/track/2Kzxcz7xMpjM3P2FASyEeS) | [Lily Suarez](https://open.spotify.com/artist/4n5pyBbmvQPxXYhWzOhobk) | [Cielo](https://open.spotify.com/album/3R8V2WU91dpsNiunvdFff1) | 3:26 |
+| 235 | [Cuánto](https://open.spotify.com/track/4Z1UvD3AAPBZuVsy3dWNXO) | [Proyecto Austero](https://open.spotify.com/artist/3BKSXPjZx4LSMToAoqQGEK) | [Latente](https://open.spotify.com/album/20uF286hrFDpPOUpndbRwX) | 4:07 |
+| 236 | [Your Light](https://open.spotify.com/track/1l7OQFbmcIFZ6yI8hKQIkZ) | [Attic Theory](https://open.spotify.com/artist/0oOXpZTNdHDl8M1S3xQhhN) | [What We Fear the Most](https://open.spotify.com/album/6c7h4cdh0y4LNRsqfZM1zI) | 4:14 |
+| 237 | [Break the Walls](https://open.spotify.com/track/5fM2U7gWzsjwNkGC8r1bS5) | [Eyewonder](https://open.spotify.com/artist/382fgUv3X5FVJYa4tlBHsu) | [Break the Walls](https://open.spotify.com/album/1r8zL7koKiba4nWkhZAOjW) | 3:09 |
+| 238 | [Soul to Soul](https://open.spotify.com/track/7CW5KSMeYPqpMjGf5hfvnI) | [Carl Speaks](https://open.spotify.com/artist/4kYWW4xqLmYW5ocMbp2xwY) | [Back to the Love](https://open.spotify.com/album/0cRpXv6h8Jm8rsa3jb4J2m) | 4:38 |
+| 239 | [Today](https://open.spotify.com/track/11YfVYB25wyOzJKm3On71H) | [Whisky Sugar](https://open.spotify.com/artist/6OqFOZbNzmvC2BodLx9Iw6) | [Today](https://open.spotify.com/album/4xkYUUXMptUVrqbglaDmBu) | 6:05 |
+| 240 | [Younger than me](https://open.spotify.com/track/4k2Td9LhInoJvf71BDL94q) | [Ryan Carter](https://open.spotify.com/artist/4Ovl9uvPDW9amj3ID8oNgN) | [Younger than me](https://open.spotify.com/album/28tnVK443Iad6dXZhXjoy4) | 3:45 |
+| 241 | [The One](https://open.spotify.com/track/0AVu0IKEYEUCbfPgM816Kf) | [Yesterdays Fate](https://open.spotify.com/artist/0T2Hw6JRZgA046GCeQotiR) | [The One](https://open.spotify.com/album/7xLy8FOihxHsfm8n0WyxHM) | 4:05 |
 
-Snapshot ID: `AAAOC7jWK9IBA088xFL6HxyYwQ/SYehM`
+Snapshot ID: `AAAOEtNkGm0nwdADTQ2omuF9AjvdMB28`

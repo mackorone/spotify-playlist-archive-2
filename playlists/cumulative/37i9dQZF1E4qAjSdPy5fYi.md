@@ -2,7 +2,7 @@
 
 ### [Kittydog Radio](https://open.spotify.com/playlist/37i9dQZF1E4qAjSdPy5fYi)
 
-> With SPARKLEWOLF RADIO, UrvTek, Learke and more
+> With SPARKLEWOLF RADIO, STYXVII, UrvTek and more
 
 417 songs - 18 hr 59 min
 
@@ -67,7 +67,7 @@
 | [BLOODSUCKER](https://open.spotify.com/track/2yqlvyL0057XusSfpi9YaZ) | [astrid](https://open.spotify.com/artist/5XnEaGhnWsAywwADYeeZi1) | [HELLRAISER](https://open.spotify.com/album/2YCTjmK4MCBHIfmF67XTjC) | 2:44 | 2026-10-17 | 2026-10-18 |
 | [BOARD GAME](https://open.spotify.com/track/1Igt5ktZquhARK8upr7UOx) | [Kittydog](https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v) | [BOARD GAME](https://open.spotify.com/album/0G6qS6tzPs9b8x6syT81l7) | 1:57 | 2025-09-12 |  |
 | [BOGOS BINTED](https://open.spotify.com/track/5YGCBEMw5M687kDntOnVYX) | [Ida Deerz](https://open.spotify.com/artist/5sfvNysQqGIyLAyd2CxHnO), [Kaj Strife](https://open.spotify.com/artist/0wywVUxVDUc9Z45Xzq6k2w), [2a03fox](https://open.spotify.com/artist/5O9Kn8XmhZnYIhOL3lT5I9) | [idaidaida](https://open.spotify.com/album/2MH0snsDzFgboLpkp3eKyI) | 2:53 | 2025-10-08 | 2025-10-10 |
-| [BORIS JOHNSON DEATH INCANTATION](https://open.spotify.com/track/16R88ooV2sjP4KPFzsm1ot) | [MAILPUP](https://open.spotify.com/artist/1YXXjmAQ98z6jyry7yj3Mk) | [FANSERVICE](https://open.spotify.com/album/54YEanuOUpFwTM178pBDLM) | 2:06 | 2026-05-29 | 2026-12-13 |
+| [BORIS JOHNSON DEATH INCANTATION](https://open.spotify.com/track/16R88ooV2sjP4KPFzsm1ot) | [MAILPUP](https://open.spotify.com/artist/1YXXjmAQ98z6jyry7yj3Mk) | [FANSERVICE](https://open.spotify.com/album/54YEanuOUpFwTM178pBDLM) | 2:06 | 2026-05-29 |  |
 | [BORIS JOHNSON DEATH INCANTATION](https://open.spotify.com/track/1z8vrhnn3OxVDwUB3H4978) | [MAILPUP](https://open.spotify.com/artist/1YXXjmAQ98z6jyry7yj3Mk) | [FANSERVICE](https://open.spotify.com/album/1iRaZxijTjfQ0qZiU6BoZK) | 2:06 | 2025-09-13 | 2026-03-19 |
 | [BORKYCORE](https://open.spotify.com/track/4KwNRnasvtfwRpGElwklTM) | [Ida Deerz](https://open.spotify.com/artist/5sfvNysQqGIyLAyd2CxHnO), [Kaj Strife](https://open.spotify.com/artist/0wywVUxVDUc9Z45Xzq6k2w) | [idaidaida](https://open.spotify.com/album/2MH0snsDzFgboLpkp3eKyI) | 1:26 | 2025-09-20 | 2025-09-21 |
 | [BR0KE MY HE4RT](https://open.spotify.com/track/7EybtoUOLaTHOWbimVLb7C) | [D3s1ph3r](https://open.spotify.com/artist/01jFnAwn0INqOjRi0DjRp7) | [N0T 4B0UT U](https://open.spotify.com/album/4nmUiQ0ifEXH4QBrSGHvlx) | 1:45 | 2026-07-22 | 2026-08-09 |
@@ -146,7 +146,7 @@
 | [femboifoxxx](https://open.spotify.com/track/72vTaHJmwwd3SBMgB4hOY6) | [621 gecs](https://open.spotify.com/artist/3NjokjblTaaMSU0aI74QfG) | [femboifoxxx](https://open.spotify.com/album/2aGCTjo2kg1Xj3TGCYu029) | 2:46 | 2025-08-24 | 2026-02-15 |
 | [femboifoxxx \- ALIXI Remix](https://open.spotify.com/track/56oiUUOZiCBi5uyXKqlQl7) | [621 gecs](https://open.spotify.com/artist/3NjokjblTaaMSU0aI74QfG), [alixi](https://open.spotify.com/artist/0bzWS6Q4P3c5xDWxL9a1n0) | [femboifoxxx: recolors](https://open.spotify.com/album/4V10aB2NrKxaA56uyJHYb1) | 2:51 | 2026-06-27 | 2026-07-07 |
 | [Fetch Da Bone!](https://open.spotify.com/track/0dCwGBFcHgri6pchDwgrAR) | [SPARKLEWOLF RADIO](https://open.spotify.com/artist/1qIh3IaG7woULdhZ919jL0) | [Fetch Da Bone!](https://open.spotify.com/album/49qsIpvayxHzW0CMs7jT0L) | 2:12 | 2026-10-25 | 2026-10-26 |
-| [Fix You](https://open.spotify.com/track/1uXd50WJFeS1zg3GlQTXsv) | [Rueckus](https://open.spotify.com/artist/5w9vKV2lL3zHp1i6QsUDWY) | [Fix You](https://open.spotify.com/album/1JtBtCyI3iaJPVboLhRX2R) | 3:45 | 2026-02-01 |  |
+| [Fix You](https://open.spotify.com/track/1uXd50WJFeS1zg3GlQTXsv) | [Rueckus](https://open.spotify.com/artist/5w9vKV2lL3zHp1i6QsUDWY) | [Fix You](https://open.spotify.com/album/1JtBtCyI3iaJPVboLhRX2R) | 3:45 | 2026-02-01 | 2026-12-24 |
 | [FIXER UPPER](https://open.spotify.com/track/4ejToesWQ8eD5XYvDQ4F77) | [Rueckus](https://open.spotify.com/artist/5w9vKV2lL3zHp1i6QsUDWY) | [FIXER UPPER](https://open.spotify.com/album/2iK8eFbAqrq0eGbBioOy7n) | 2:56 | 2026-10-09 | 2026-12-22 |
 | [Folie à Deux](https://open.spotify.com/track/3NaH9aP8PTPj3uvaKM3jLC) | [STOMACH BOOK](https://open.spotify.com/artist/079cEjjSpv5dOLH5xsGdvN) | [STOMACH BOOK](https://open.spotify.com/album/6Vbtpo67ePu1IS9hZf2xOY) | 2:56 | 2025-09-13 | 2026-03-13 |
 | [Fox Paws](https://open.spotify.com/track/7tiPt81dGVuX14yNVe8cvT) | [Autumn J.](https://open.spotify.com/artist/5F2rhyaflgXmVeW7NMUXAW) | [Fox Paws](https://open.spotify.com/album/0nsb8DM6Dhzb4LrHN5zC8g) | 2:57 | 2024-12-15 | 2026-07-02 |

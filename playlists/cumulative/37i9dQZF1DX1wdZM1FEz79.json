@@ -2804,7 +2804,7 @@
       ],
       "date_added": "2021-12-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-18",
+      "date_removed": null,
       "duration_ms": 195882,
       "name": "EVEREST (with Sam Kim)",
       "url": "https://open.spotify.com/track/1c3WMOE7Q0dCFN6bjT8KWo"
@@ -7512,7 +7512,7 @@
       ],
       "date_added": "2026-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 165733,
       "name": "Old letter",
       "url": "https://open.spotify.com/track/20fsWz0qTmd4D92tqGQlzo"
@@ -9826,7 +9826,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 206000,
       "name": "Summer Saturday",
       "url": "https://open.spotify.com/track/3p3Cj61xnj9rdcLAlFD27A"
@@ -11748,6 +11748,24 @@
       "duration_ms": 215084,
       "name": "Where Are We Now - Acoustic Version",
       "url": "https://open.spotify.com/track/3NZn88t5LgPZBwbyJ4giZz"
+    },
+    {
+      "album": {
+        "name": "Where Are You",
+        "url": "https://open.spotify.com/album/5g06Zuy1IX4B8ycICUKo2i"
+      },
+      "artists": [
+        {
+          "name": "kimminseong",
+          "url": "https://open.spotify.com/artist/6kEcqDj4yNNQtE3hNjWjgq"
+        }
+      ],
+      "date_added": "2026-12-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173900,
+      "name": "Where Are You",
+      "url": "https://open.spotify.com/track/46Ult6K7OiMgzuo2t8KWWP"
     },
     {
       "album": {

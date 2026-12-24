@@ -1,6 +1,6 @@
 {
   "description": "Filthy bass bangers to soundtrack your sesh",
-  "num_followers": 167673,
+  "num_followers": 167685,
   "original_name": "Proper Naughty ",
   "owner": {
     "name": "Spotify",
@@ -163,26 +163,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "SODP",
-        "url": "https://open.spotify.com/album/4KGTPtq3QFEzvjIGINoRI8"
+        "name": "Lose It All",
+        "url": "https://open.spotify.com/album/5i8IP4wrPsUYEI3bQISNMe"
       },
       "artists": [
         {
-          "name": "Sigma",
-          "url": "https://open.spotify.com/artist/01pKrlgPJhm5dB4lneYAqS"
+          "name": "[IVY]",
+          "url": "https://open.spotify.com/artist/3bXszy3HMRqUhnON4Bpojw"
         },
         {
-          "name": "Basslayerz",
-          "url": "https://open.spotify.com/artist/3jBkpEV3zrHLO6r2iKZeew"
-        },
-        {
-          "name": "Scrufizzer",
-          "url": "https://open.spotify.com/artist/3JmGsgVoGUN1Ro1jLfi7k1"
+          "name": "Kaya Vitalis",
+          "url": "https://open.spotify.com/artist/2JlV6S5ko0BCkx0BxG7SGP"
         }
       ],
-      "duration_ms": 155657,
-      "name": "SODP",
-      "url": "https://open.spotify.com/track/4XVj17nyyCDynk59WJ2mgx"
+      "duration_ms": 204137,
+      "name": "Lose It All",
+      "url": "https://open.spotify.com/track/0Zq2IfabhVry15laf5Irtk"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -211,22 +207,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Lose It All",
-        "url": "https://open.spotify.com/album/5i8IP4wrPsUYEI3bQISNMe"
+        "name": "SODP",
+        "url": "https://open.spotify.com/album/4KGTPtq3QFEzvjIGINoRI8"
       },
       "artists": [
         {
-          "name": "[IVY]",
-          "url": "https://open.spotify.com/artist/3bXszy3HMRqUhnON4Bpojw"
+          "name": "Sigma",
+          "url": "https://open.spotify.com/artist/01pKrlgPJhm5dB4lneYAqS"
         },
         {
-          "name": "Kaya Vitalis",
-          "url": "https://open.spotify.com/artist/2JlV6S5ko0BCkx0BxG7SGP"
+          "name": "Basslayerz",
+          "url": "https://open.spotify.com/artist/3jBkpEV3zrHLO6r2iKZeew"
+        },
+        {
+          "name": "Scrufizzer",
+          "url": "https://open.spotify.com/artist/3JmGsgVoGUN1Ro1jLfi7k1"
         }
       ],
-      "duration_ms": 204137,
-      "name": "Lose It All",
-      "url": "https://open.spotify.com/track/0Zq2IfabhVry15laf5Irtk"
+      "duration_ms": 155657,
+      "name": "SODP",
+      "url": "https://open.spotify.com/track/4XVj17nyyCDynk59WJ2mgx"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -447,22 +447,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Questions",
-        "url": "https://open.spotify.com/album/1QQzctbO3Arq5F97iJmRBx"
-      },
-      "artists": [
-        {
-          "name": "Basstripper",
-          "url": "https://open.spotify.com/artist/1tSiIyp5dxfbEaS0nZGMEl"
-        }
-      ],
-      "duration_ms": 161142,
-      "name": "Questions",
-      "url": "https://open.spotify.com/track/266xYVttcrhmklf7IT362r"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Options",
         "url": "https://open.spotify.com/album/0coZoi5RIGHl1myhhZLZi6"
       },
@@ -487,8 +471,24 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Messed Up",
-        "url": "https://open.spotify.com/album/5lnTtWSd9nFA6eCjWy7zal"
+        "name": "Questions",
+        "url": "https://open.spotify.com/album/1QQzctbO3Arq5F97iJmRBx"
+      },
+      "artists": [
+        {
+          "name": "Basstripper",
+          "url": "https://open.spotify.com/artist/1tSiIyp5dxfbEaS0nZGMEl"
+        }
+      ],
+      "duration_ms": 161142,
+      "name": "Questions",
+      "url": "https://open.spotify.com/track/266xYVttcrhmklf7IT362r"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "IDENTITY",
+        "url": "https://open.spotify.com/album/2h8tXxZMjFrPuXQzAdhMHY"
       },
       "artists": [
         {
@@ -496,17 +496,13 @@
           "url": "https://open.spotify.com/artist/6DnQYUjtYusK9QJts9HqSC"
         },
         {
-          "name": "Turno",
-          "url": "https://open.spotify.com/artist/1TVDml0EOLsjUxBCFzqWes"
-        },
-        {
-          "name": "Mila Falls",
-          "url": "https://open.spotify.com/artist/5m1yocXnIqkhC8dyQQd6Ve"
+          "name": "Window Kid",
+          "url": "https://open.spotify.com/artist/0Gt5eU7AuKfotkBLgjyg9p"
         }
       ],
-      "duration_ms": 156342,
-      "name": "Messed Up",
-      "url": "https://open.spotify.com/track/5B7tYgOD3Fuf9ld9WKdqzX"
+      "duration_ms": 138857,
+      "name": "Stepped Out",
+      "url": "https://open.spotify.com/track/2aFOksjnCer3eQK8BMgNZN"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -527,26 +523,6 @@
       "duration_ms": 251162,
       "name": "Weightless",
       "url": "https://open.spotify.com/track/4xcs7L0yjCawHMGwRTqzYM"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Heart & Soul",
-        "url": "https://open.spotify.com/album/1nxwMs1fUObRVCj0Nv65k8"
-      },
-      "artists": [
-        {
-          "name": "Hamdi",
-          "url": "https://open.spotify.com/artist/7vvicoei9BbKpZix8qSeLg"
-        },
-        {
-          "name": "D Double E",
-          "url": "https://open.spotify.com/artist/6bwkMlweHsBCpI2a0C5nnN"
-        }
-      ],
-      "duration_ms": 195428,
-      "name": "Heart & Soul",
-      "url": "https://open.spotify.com/track/6B92qqLTgnAZBo46AuDkM8"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -579,6 +555,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Heart & Soul",
+        "url": "https://open.spotify.com/album/1nxwMs1fUObRVCj0Nv65k8"
+      },
+      "artists": [
+        {
+          "name": "Hamdi",
+          "url": "https://open.spotify.com/artist/7vvicoei9BbKpZix8qSeLg"
+        },
+        {
+          "name": "D Double E",
+          "url": "https://open.spotify.com/artist/6bwkMlweHsBCpI2a0C5nnN"
+        }
+      ],
+      "duration_ms": 195428,
+      "name": "Heart & Soul",
+      "url": "https://open.spotify.com/track/6B92qqLTgnAZBo46AuDkM8"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "fondofme",
         "url": "https://open.spotify.com/album/1caBJnGrPXT0eSzdNduS50"
       },
@@ -599,8 +595,8 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "IDENTITY",
-        "url": "https://open.spotify.com/album/2h8tXxZMjFrPuXQzAdhMHY"
+        "name": "Messed Up",
+        "url": "https://open.spotify.com/album/5lnTtWSd9nFA6eCjWy7zal"
       },
       "artists": [
         {
@@ -608,13 +604,17 @@
           "url": "https://open.spotify.com/artist/6DnQYUjtYusK9QJts9HqSC"
         },
         {
-          "name": "Window Kid",
-          "url": "https://open.spotify.com/artist/0Gt5eU7AuKfotkBLgjyg9p"
+          "name": "Turno",
+          "url": "https://open.spotify.com/artist/1TVDml0EOLsjUxBCFzqWes"
+        },
+        {
+          "name": "Mila Falls",
+          "url": "https://open.spotify.com/artist/5m1yocXnIqkhC8dyQQd6Ve"
         }
       ],
-      "duration_ms": 138857,
-      "name": "Stepped Out",
-      "url": "https://open.spotify.com/track/2aFOksjnCer3eQK8BMgNZN"
+      "duration_ms": 156342,
+      "name": "Messed Up",
+      "url": "https://open.spotify.com/track/5B7tYgOD3Fuf9ld9WKdqzX"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -663,22 +663,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Piano Shadow",
-        "url": "https://open.spotify.com/album/3HsOsRulDvmrFKRBY7etCo"
-      },
-      "artists": [
-        {
-          "name": "A.M.C",
-          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
-        }
-      ],
-      "duration_ms": 184827,
-      "name": "Piano Shadow",
-      "url": "https://open.spotify.com/track/4umfqOB9sLSJmk1o2fizFQ"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Bad Boy Flows",
         "url": "https://open.spotify.com/album/6xAt9yuZuGIeiZUkHQZnJy"
       },
@@ -691,6 +675,22 @@
       "duration_ms": 161724,
       "name": "Bad Boy Flows",
       "url": "https://open.spotify.com/track/2ciwhvkH8vxYI8SBhFAYRY"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Piano Shadow",
+        "url": "https://open.spotify.com/album/3HsOsRulDvmrFKRBY7etCo"
+      },
+      "artists": [
+        {
+          "name": "A.M.C",
+          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
+        }
+      ],
+      "duration_ms": 184827,
+      "name": "Piano Shadow",
+      "url": "https://open.spotify.com/track/4umfqOB9sLSJmk1o2fizFQ"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -747,22 +747,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Shadow Reign",
-        "url": "https://open.spotify.com/album/7mZ8hnwE151WQ2QHqdWJkL"
-      },
-      "artists": [
-        {
-          "name": "A.M.C",
-          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
-        }
-      ],
-      "duration_ms": 159085,
-      "name": "Shadow Reign",
-      "url": "https://open.spotify.com/track/17l0gx7CDNlExrTIZh1xmJ"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Nakal (ft. Eka)",
         "url": "https://open.spotify.com/album/0go7h69yCkDkdQ2YMDIuQV"
       },
@@ -779,6 +763,22 @@
       "duration_ms": 183506,
       "name": "Nakal (ft. Eka)",
       "url": "https://open.spotify.com/track/5dyOP4LozmybQl2hgGQMdx"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Shadow Reign",
+        "url": "https://open.spotify.com/album/7mZ8hnwE151WQ2QHqdWJkL"
+      },
+      "artists": [
+        {
+          "name": "A.M.C",
+          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
+        }
+      ],
+      "duration_ms": 159085,
+      "name": "Shadow Reign",
+      "url": "https://open.spotify.com/track/17l0gx7CDNlExrTIZh1xmJ"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -903,6 +903,30 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Winner",
+        "url": "https://open.spotify.com/album/6zyPEuxwgovdnQQAAhv5SQ"
+      },
+      "artists": [
+        {
+          "name": "T & Sugah",
+          "url": "https://open.spotify.com/artist/6jsS2mOTAxVrlSUWiPLXpH"
+        },
+        {
+          "name": "Macky Gee",
+          "url": "https://open.spotify.com/artist/5EDztvTkyoKtK0ZdEdhOFx"
+        },
+        {
+          "name": "Blvk H3ro",
+          "url": "https://open.spotify.com/artist/29v52R5tPpJ0Hrh1VnmZoZ"
+        }
+      ],
+      "duration_ms": 209655,
+      "name": "Winner",
+      "url": "https://open.spotify.com/track/3kB3o4vzt1NxMbKKv5VHaJ"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Top Of My Game",
         "url": "https://open.spotify.com/album/7kC0H6RKxFX9VaDlIOrgKX"
       },
@@ -931,30 +955,6 @@
       "duration_ms": 192861,
       "name": "Cash4Gold",
       "url": "https://open.spotify.com/track/1Fr6RsdLxupOXUVno8KWmW"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Winner",
-        "url": "https://open.spotify.com/album/6zyPEuxwgovdnQQAAhv5SQ"
-      },
-      "artists": [
-        {
-          "name": "T & Sugah",
-          "url": "https://open.spotify.com/artist/6jsS2mOTAxVrlSUWiPLXpH"
-        },
-        {
-          "name": "Macky Gee",
-          "url": "https://open.spotify.com/artist/5EDztvTkyoKtK0ZdEdhOFx"
-        },
-        {
-          "name": "Blvk H3ro",
-          "url": "https://open.spotify.com/artist/29v52R5tPpJ0Hrh1VnmZoZ"
-        }
-      ],
-      "duration_ms": 209655,
-      "name": "Winner",
-      "url": "https://open.spotify.com/track/3kB3o4vzt1NxMbKKv5VHaJ"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1159,26 +1159,18 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Round To Ya Speaker (Hoax Remix)",
-        "url": "https://open.spotify.com/album/6Ibygk86KtdXkq9nfQKcnI"
+        "name": "Tha Beat",
+        "url": "https://open.spotify.com/album/2GAdVytpUlKBEP2wn3BfsC"
       },
       "artists": [
         {
-          "name": "Ana\u00efs",
-          "url": "https://open.spotify.com/artist/6o96xU0mXSSthZ01IGtn6k"
-        },
-        {
-          "name": "Hoax",
-          "url": "https://open.spotify.com/artist/3W1enT2cxmP2PjLG5zwmby"
-        },
-        {
-          "name": "DRIIA",
-          "url": "https://open.spotify.com/artist/4bBcD1Iabv9tLFcZ6FGdys"
+          "name": "Gentlemens Club",
+          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
         }
       ],
-      "duration_ms": 235885,
-      "name": "Round To Ya Speaker - Hoax Remix",
-      "url": "https://open.spotify.com/track/4kfJwkKazFS4yiZP473cHv"
+      "duration_ms": 198260,
+      "name": "Tha Beat",
+      "url": "https://open.spotify.com/track/7s4E0ngx0GKhgq938N0HEH"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1199,18 +1191,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Tha Beat",
-        "url": "https://open.spotify.com/album/2GAdVytpUlKBEP2wn3BfsC"
+        "name": "Round To Ya Speaker (Hoax Remix)",
+        "url": "https://open.spotify.com/album/6Ibygk86KtdXkq9nfQKcnI"
       },
       "artists": [
         {
-          "name": "Gentlemens Club",
-          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
+          "name": "Ana\u00efs",
+          "url": "https://open.spotify.com/artist/6o96xU0mXSSthZ01IGtn6k"
+        },
+        {
+          "name": "Hoax",
+          "url": "https://open.spotify.com/artist/3W1enT2cxmP2PjLG5zwmby"
+        },
+        {
+          "name": "DRIIA",
+          "url": "https://open.spotify.com/artist/4bBcD1Iabv9tLFcZ6FGdys"
         }
       ],
-      "duration_ms": 198260,
-      "name": "Tha Beat",
-      "url": "https://open.spotify.com/track/7s4E0ngx0GKhgq938N0HEH"
+      "duration_ms": 235885,
+      "name": "Round To Ya Speaker - Hoax Remix",
+      "url": "https://open.spotify.com/track/4kfJwkKazFS4yiZP473cHv"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1335,26 +1335,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "South of the Thames",
-        "url": "https://open.spotify.com/album/5jyqJlZAF9wnKkneyoizKc"
-      },
-      "artists": [
-        {
-          "name": "SKALAH",
-          "url": "https://open.spotify.com/artist/5a1P3oJAiCkIu67CaLajlx"
-        },
-        {
-          "name": "Novelist",
-          "url": "https://open.spotify.com/artist/4OPTZC24954HYBeHKeoLSc"
-        }
-      ],
-      "duration_ms": 172082,
-      "name": "South of the Thames",
-      "url": "https://open.spotify.com/track/23AlkF4Vp1EMadT6JvBWU1"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Missed Calls",
         "url": "https://open.spotify.com/album/5mf0f9iNU83IxJnPf3iUDc"
       },
@@ -1371,6 +1351,26 @@
       "duration_ms": 141176,
       "name": "Missed Calls",
       "url": "https://open.spotify.com/track/79NJIix91eQZfRIj112lvZ"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "South of the Thames",
+        "url": "https://open.spotify.com/album/5jyqJlZAF9wnKkneyoizKc"
+      },
+      "artists": [
+        {
+          "name": "SKALAH",
+          "url": "https://open.spotify.com/artist/5a1P3oJAiCkIu67CaLajlx"
+        },
+        {
+          "name": "Novelist",
+          "url": "https://open.spotify.com/artist/4OPTZC24954HYBeHKeoLSc"
+        }
+      ],
+      "duration_ms": 172082,
+      "name": "South of the Thames",
+      "url": "https://open.spotify.com/track/23AlkF4Vp1EMadT6JvBWU1"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1411,6 +1411,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Outta Control",
+        "url": "https://open.spotify.com/album/60aXe6yVgonzkTm2c1xtp7"
+      },
+      "artists": [
+        {
+          "name": "Eskei83",
+          "url": "https://open.spotify.com/artist/2mwfx4gHhYVlrKjhEM5Q3R"
+        },
+        {
+          "name": "Gourski",
+          "url": "https://open.spotify.com/artist/3EM7Lbvh6bxGQoHPm3zySB"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "Outta Control",
+      "url": "https://open.spotify.com/track/3VtyRWncTIs26CsqCYicCg"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Stop & Search (Break Remix)",
         "url": "https://open.spotify.com/album/6P0300o8G5NJ3jeCvnjzuB"
       },
@@ -1443,26 +1463,6 @@
       "duration_ms": 249951,
       "name": "Stop & Search - Break Remix",
       "url": "https://open.spotify.com/track/4YWUvv870M07dtEZMZ3DMT"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Outta Control",
-        "url": "https://open.spotify.com/album/60aXe6yVgonzkTm2c1xtp7"
-      },
-      "artists": [
-        {
-          "name": "Eskei83",
-          "url": "https://open.spotify.com/artist/2mwfx4gHhYVlrKjhEM5Q3R"
-        },
-        {
-          "name": "Gourski",
-          "url": "https://open.spotify.com/artist/3EM7Lbvh6bxGQoHPm3zySB"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "Outta Control",
-      "url": "https://open.spotify.com/track/3VtyRWncTIs26CsqCYicCg"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1527,22 +1527,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Forever",
-        "url": "https://open.spotify.com/album/6kuPjoX0uIkkoUKTt51ScD"
-      },
-      "artists": [
-        {
-          "name": "Kings Of The Rollers",
-          "url": "https://open.spotify.com/artist/3OHnTiMsWYjSyj52aKmrBP"
-        }
-      ],
-      "duration_ms": 266742,
-      "name": "Forever",
-      "url": "https://open.spotify.com/track/09FPGnR2R4t3v1FgIBGBJD"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Our Story",
         "url": "https://open.spotify.com/album/1lRk8O907WP5hTvhCa68UL"
       },
@@ -1563,6 +1547,22 @@
       "duration_ms": 206296,
       "name": "Our Story",
       "url": "https://open.spotify.com/track/1TgHTZxYU6lFBF07Zd4Snx"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Forever",
+        "url": "https://open.spotify.com/album/6kuPjoX0uIkkoUKTt51ScD"
+      },
+      "artists": [
+        {
+          "name": "Kings Of The Rollers",
+          "url": "https://open.spotify.com/artist/3OHnTiMsWYjSyj52aKmrBP"
+        }
+      ],
+      "duration_ms": 266742,
+      "name": "Forever",
+      "url": "https://open.spotify.com/track/09FPGnR2R4t3v1FgIBGBJD"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1599,26 +1599,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Told Em (VIP)",
-        "url": "https://open.spotify.com/album/4lkjA5S2SP8dOxBpr5v0Cp"
-      },
-      "artists": [
-        {
-          "name": "ENiGMA Dubz",
-          "url": "https://open.spotify.com/artist/7ygSJBM6sZ0vXGJvjnL1V5"
-        },
-        {
-          "name": "Dread MC",
-          "url": "https://open.spotify.com/artist/2U5JmM5bTJuARrzQYnDAKn"
-        }
-      ],
-      "duration_ms": 213793,
-      "name": "Told Em - VIP",
-      "url": "https://open.spotify.com/track/0Xx8pbfMv4OOoMQzNpjUkL"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "On Sight",
         "url": "https://open.spotify.com/album/07Jcx9In4WdY7GjugmLQG2"
       },
@@ -1635,6 +1615,26 @@
       "duration_ms": 198000,
       "name": "On Sight",
       "url": "https://open.spotify.com/track/0ijGlidUPwYb4m7rrzAhmn"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Told Em (VIP)",
+        "url": "https://open.spotify.com/album/4lkjA5S2SP8dOxBpr5v0Cp"
+      },
+      "artists": [
+        {
+          "name": "ENiGMA Dubz",
+          "url": "https://open.spotify.com/artist/7ygSJBM6sZ0vXGJvjnL1V5"
+        },
+        {
+          "name": "Dread MC",
+          "url": "https://open.spotify.com/artist/2U5JmM5bTJuARrzQYnDAKn"
+        }
+      ],
+      "duration_ms": 213793,
+      "name": "Told Em - VIP",
+      "url": "https://open.spotify.com/track/0Xx8pbfMv4OOoMQzNpjUkL"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1695,26 +1695,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Like Me VIP",
-        "url": "https://open.spotify.com/album/1HUlKOM1WnqvLDey9WAt2v"
-      },
-      "artists": [
-        {
-          "name": "ENiGMA Dubz",
-          "url": "https://open.spotify.com/artist/7ygSJBM6sZ0vXGJvjnL1V5"
-        },
-        {
-          "name": "Trilla Jermaine Trilloski",
-          "url": "https://open.spotify.com/artist/1c1ppVMEkBrVj2jX4e6NbW"
-        }
-      ],
-      "duration_ms": 221169,
-      "name": "Like Me VIP",
-      "url": "https://open.spotify.com/track/5D1jCVewWbJUkstND666k5"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "WAR",
         "url": "https://open.spotify.com/album/0aDqiRhqWa21aHWEVqqKv8"
       },
@@ -1735,18 +1715,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Back To My Roots EP",
-        "url": "https://open.spotify.com/album/0Zi46RSjOxnHhcYaorSa8A"
+        "name": "Like Me VIP",
+        "url": "https://open.spotify.com/album/1HUlKOM1WnqvLDey9WAt2v"
       },
       "artists": [
         {
-          "name": "Turno",
-          "url": "https://open.spotify.com/artist/1TVDml0EOLsjUxBCFzqWes"
+          "name": "ENiGMA Dubz",
+          "url": "https://open.spotify.com/artist/7ygSJBM6sZ0vXGJvjnL1V5"
+        },
+        {
+          "name": "Trilla Jermaine Trilloski",
+          "url": "https://open.spotify.com/artist/1c1ppVMEkBrVj2jX4e6NbW"
         }
       ],
-      "duration_ms": 222171,
-      "name": "Invasion",
-      "url": "https://open.spotify.com/track/0EArar8p2qXMqBWvDYvwJ5"
+      "duration_ms": 221169,
+      "name": "Like Me VIP",
+      "url": "https://open.spotify.com/track/5D1jCVewWbJUkstND666k5"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1767,6 +1751,22 @@
       "duration_ms": 329142,
       "name": "Darker Than Dark",
       "url": "https://open.spotify.com/track/2fcu2BpLq3BfvEGor9kCOS"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Back To My Roots EP",
+        "url": "https://open.spotify.com/album/0Zi46RSjOxnHhcYaorSa8A"
+      },
+      "artists": [
+        {
+          "name": "Turno",
+          "url": "https://open.spotify.com/artist/1TVDml0EOLsjUxBCFzqWes"
+        }
+      ],
+      "duration_ms": 222171,
+      "name": "Invasion",
+      "url": "https://open.spotify.com/track/0EArar8p2qXMqBWvDYvwJ5"
     },
     {
       "added_at": "2026-12-04 00:00:23",

@@ -4,7 +4,7 @@
 
 > le canzoni di cui siamo ossessionati 💛 Pinguini in cover
 
-807 songs - 1 day 17 hr 32 min
+808 songs - 1 day 17 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -98,7 +98,7 @@
 | [BLU](https://open.spotify.com/track/2vQmvvGDjLy8qNzzOE2drg) | [Mida](https://open.spotify.com/artist/2Pr26KMbfrX8zb8Vk6jFHe) | [BLU](https://open.spotify.com/album/2ktDbWsnkegDPBQLPJO9H4) | 2:41 | 2026-11-12 | 2026-12-11 |
 | [Blue](https://open.spotify.com/track/6kfLv8uKJNS5DfodQAzpco) | [Tedua](https://open.spotify.com/artist/1AgAVqo74e2q4FVvg0xpT7) | [RYAN TED](https://open.spotify.com/album/2U9mwmcJrUmkIpJm9gq8n7) | 2:52 | 2026-05-28 | 2026-07-17 |
 | [BOCCONE AMARO \(feat\. Frah Quintale\)](https://open.spotify.com/track/5bUputnF7CN24u5YypmAiy) | [IRBIS](https://open.spotify.com/artist/2u9Wpl7T6gCu1t3ymd6aXL), [Frah Quintale](https://open.spotify.com/artist/7BgEOZ9w3Y4IMShXTMu1nN) | [BOCCONE AMARO \(feat\. Frah Quintale\)](https://open.spotify.com/album/3a6IKyhI2gmtVDgSerpqgJ) | 3:09 | 2025-03-27 | 2025-04-18 |
-| [Body](https://open.spotify.com/track/2FKmClmLP57HaPjwPXQIno) | [Epoque](https://open.spotify.com/artist/5xNhapdkr2QQJoAkK9h67k) | [Body](https://open.spotify.com/album/5Qn0lVNrFuR0oEWhcFT5gJ) | 2:10 | 2026-12-10 |  |
+| [Body](https://open.spotify.com/track/2FKmClmLP57HaPjwPXQIno) | [Epoque](https://open.spotify.com/artist/5xNhapdkr2QQJoAkK9h67k) | [Body](https://open.spotify.com/album/5Qn0lVNrFuR0oEWhcFT5gJ) | 2:10 | 2026-12-10 | 2026-12-24 |
 | [bollicine](https://open.spotify.com/track/01SWo42ZIDViMJXB6Hbws7) | [Rose Villain](https://open.spotify.com/artist/2aya6KuqjXEhHBqYKsTPLs) | [bollicine](https://open.spotify.com/album/7csXUKUPccgkQL1H6FAYDB) | 2:40 | 2025-09-23 | 2026-01-23 |
 | [BOMBE](https://open.spotify.com/track/6pnVB2KOEjuJi7Umwef0tj) | [Sayf](https://open.spotify.com/artist/3HAwumPgGOSXlZSyGWuLhB) | [BOMBE](https://open.spotify.com/album/2IFxsGqWZlkOY53q11vDpt) | 2:40 | 2026-11-12 |  |
 | [BOOSTER](https://open.spotify.com/track/62UEDjQEgBx7GDKDiSoz3i) | [Tananai](https://open.spotify.com/artist/35V1WomiedCJeGfupcPm7s) | [CALMOCOBRA](https://open.spotify.com/album/5Lxs0AM3WPdKzWxYhrYYgv) | 3:15 | 2024-11-06 | 2025-05-30 |
@@ -694,6 +694,7 @@
 | [SPIAGGE](https://open.spotify.com/track/29vydXyOsVviJH0xuQammy) | [SENZA CRI](https://open.spotify.com/artist/73yuykr68rP33twpiNpIoX) | [SPIAGGE](https://open.spotify.com/album/204IypitKgeI1J833cKAuq) | 2:51 | 2025-11-11 | 2026-03-13 |
 | [Spirito Libero](https://open.spotify.com/track/6AT8BqPSI5cb8DpmtMu3E5) | [Shablo](https://open.spotify.com/artist/6hkKbkZGvAXuvle2FhCnxy), [Guè](https://open.spotify.com/artist/7F2utINZ6tSokSiZTQBE27), [Joshua](https://open.spotify.com/artist/5MmLJMV7gqiV3RgmqTgAKO), [Tormento](https://open.spotify.com/artist/2av4MrhPDUQLG3py1i0h7L) | [Spirito Libero \(feat\. Guè, Joshua, Tormento\)](https://open.spotify.com/album/5YzPlEnke0TCwqtyY0BVEo) | 3:00 | 2025-05-15 | 2025-05-23 |
 | [Spiritualé \(feat\. Sayf\)](https://open.spotify.com/track/0h5iymuq9mF29RHNeCGAh6) | [Biagio Antonacci](https://open.spotify.com/artist/0Qd65xBSFzdm3zCEu2ThQF), [Sayf](https://open.spotify.com/artist/3HAwumPgGOSXlZSyGWuLhB) | [MUSTANG](https://open.spotify.com/album/1K9z9whnNp06tzftsiyEAV) | 2:20 | 2026-09-24 | 2026-12-18 |
+| [Splendida follia ཚེ \(con centomilacarie e Gianna Nannini\)](https://open.spotify.com/track/6DkGeTHNIpVr59pgL2f4aU) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [centomilacarie](https://open.spotify.com/artist/0SqAMjiB62nTuKn7DHctSa), [Gianna Nannini](https://open.spotify.com/artist/0h0p7RkMjCUMdcf0nXmHjX) | [SANGHA](https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD) | 3:17 | 2026-12-23 |  |
 | [Spogliami](https://open.spotify.com/track/0yDCcAlCuvKLE34cxMRVDp) | [Baustelle](https://open.spotify.com/artist/02G0wSA5mAINnHX3nTCaHi) | [Spogliami](https://open.spotify.com/album/2Aq48XzFY1UZA1PAAJobcS) | 3:19 | 2025-01-09 | 2025-01-24 |
 | [STANDING OVATION](https://open.spotify.com/track/7sLuIU9m41huRHZRqxBBYI) | [Tancredi](https://open.spotify.com/artist/6BeaPpdgW7R4Q1ZGqENbV0) | [STANDING OVATION](https://open.spotify.com/album/4nCtjuCLQipDKLVUb9jfPq) | 2:41 | 2024-11-13 | 2024-12-20 |
 | [Stella stellina](https://open.spotify.com/track/2wNoBWBMt1bpoAzPX2lAi0) | [Ermal Meta](https://open.spotify.com/artist/4XWTdNlsP8jqo5BDn5hgmd) | [Stella stellina](https://open.spotify.com/album/0wVfHOSUm3hEgjPL3VtnvS) | 3:18 | 2026-02-25 | 2026-03-20 |

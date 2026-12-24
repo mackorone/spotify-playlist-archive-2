@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/6UztFn6QlpVV2mxivfMFol">Hannah Wilson</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-231 songs - 12 hr 5 min
+233 songs - 12 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -102,6 +102,7 @@
 | [Hunter](https://open.spotify.com/track/1My0Hfu5dTCbYisBk9ZRGr) | [Galantis](https://open.spotify.com/artist/4sTQVOfp9vEMCemLw50sbu) | [The Aviary](https://open.spotify.com/album/7DNmxxEuJe19wNVrinaXx4) | 3:03 | 2022-05-25 |  |
 | [I Believe](https://open.spotify.com/track/6FeljyjrAnDRxY353qaBZt) | [Will Manning](https://open.spotify.com/artist/0ABzOSdX8CJyoE5KsDe5TV) | [I Believe](https://open.spotify.com/album/4Qe8RT45vxnlQvLEKrt6R7) | 2:55 | 2025-08-17 |  |
 | [I Don't Wanna](https://open.spotify.com/track/10zj4ifnklN7ChSaXgy6XL) | [MOTi](https://open.spotify.com/artist/1vo8zHmO1KzkuU9Xxh6J7W), [Liu](https://open.spotify.com/artist/3DnNQH13SfSOjZDsVEa0ht), [Raphaella](https://open.spotify.com/artist/3rJPS8fYBokXpYw1mS9wr0) | [Club Zero Cool, Vol\. 2](https://open.spotify.com/album/66vRCER2aWBuV0tXEhO0t1) | 2:23 | 2022-05-25 |  |
+| [I Found You](https://open.spotify.com/track/36NNqAJmcT6aFS0RZPKA1u) | [Kato](https://open.spotify.com/artist/1udruffum7CorOphFUMB9A) | [I Found You](https://open.spotify.com/album/0YPD2aXaaMnSX2iFxN57GX) | 2:35 | 2026-12-23 |  |
 | [I Love You But You're Making Me Sad](https://open.spotify.com/track/1wkpY848iJvl8B93XqRZpS) | [Dolores Forever](https://open.spotify.com/artist/32ttgKG3BxUVYxlBdmLBMi) | [I Love You But You're Making Me Sad](https://open.spotify.com/album/3BNara0XxzSHxw1ynSPRZP) | 2:55 | 2025-02-13 | 2026-12-18 |
 | [I Love You But You're Making Me Sad](https://open.spotify.com/track/5m1j6B6XnABjnDDlxGAqFP) | [Dolores Forever](https://open.spotify.com/artist/32ttgKG3BxUVYxlBdmLBMi) | [I Love You But You're Making Me Sad](https://open.spotify.com/album/77yB51DbVjsj3MPtP7Eos2) | 2:55 | 2026-12-17 |  |
 | [Island](https://open.spotify.com/track/3HdrHSnfKYa1AAVdmilsxt) | [Tjuvjakt](https://open.spotify.com/artist/0XDfNJsQy7B3q0GfsMHSkp) | [Tjuvjakt](https://open.spotify.com/album/4xD2AdE5l9uqHoH1y2hrhY) | 2:55 | 2023-12-13 | 2026-11-25 |
@@ -114,6 +115,7 @@
 | [Just Miss Love \(feat\. Saint Wilder\)](https://open.spotify.com/track/3KlvJZnYxqxTHuIz85ltx1) | [Benny Benassi](https://open.spotify.com/artist/4Ws2otunReOa6BbwxxpCt6), [Burak Yeter](https://open.spotify.com/artist/4ON1ruy5ijE7ZPQthbrkgI), [Saint Wilder](https://open.spotify.com/artist/7egpYmPWaTX6xTFbZiAgmD) | [Just Miss Love \(feat\. Saint Wilder\)](https://open.spotify.com/album/2Fr6emULXNjU1bFupojapb) | 3:27 | 2023-12-13 |  |
 | [Karma](https://open.spotify.com/track/2m9yuSBGTIR4rh0oWzIfck) | [Dara Rolins](https://open.spotify.com/artist/6Tv7lGZFGzalpRGE3aonac) | [Znova a zas](https://open.spotify.com/album/5PEAczWXGou79zP6b1CRLK) | 3:06 | 2025-11-13 |  |
 | [Karma](https://open.spotify.com/track/6Nct7w4ZHT0vJVkbrTkI7N) | [Dara Rolins](https://open.spotify.com/artist/6Tv7lGZFGzalpRGE3aonac) | [Znova a zas](https://open.spotify.com/album/31wkAriWa5RoZ9Wq6NGrKp) | 3:06 | 2025-11-05 | 2025-11-14 |
+| [Keep Me Up](https://open.spotify.com/track/4U8HGyQPnClspBlkHBYQbv) | [KREAM](https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5), [BJOERN](https://open.spotify.com/artist/7fNc8ClzpuYFYVhBOmD6aN) | [Keep Me Up](https://open.spotify.com/album/7BFK1xjZqGecYVt7Cgu8xp) | 3:51 | 2026-12-23 |  |
 | [Kilimanjaro](https://open.spotify.com/track/2sEZK5zMHECzHqd0TwpusQ) | [Dolores Forever](https://open.spotify.com/artist/32ttgKG3BxUVYxlBdmLBMi) | [Kilimanjaro](https://open.spotify.com/album/5HvTQ7QabtScNHn8jAJCZk) | 3:27 | 2023-04-19 |  |
 | [Last One On My Mind](https://open.spotify.com/track/49X0xXnEaD4QogX7wevj5s) | [Beverley Knight](https://open.spotify.com/artist/30AzZL0valZQ62OIQiFWvk) | [The Fifth Chapter](https://open.spotify.com/album/34zBuaI0qXuvCD9WrG0NbC) | 2:44 | 2023-12-13 | 2026-04-28 |
 | [Last One On My Mind](https://open.spotify.com/track/5GqXJIFLTN6cCSKojL326c) | [Beverley Knight](https://open.spotify.com/artist/30AzZL0valZQ62OIQiFWvk) | [Last One On My Mind](https://open.spotify.com/album/1Uy6JJzeVXvLJrIgiWjrjQ) | 2:44 | 2023-07-28 | 2023-12-14 |

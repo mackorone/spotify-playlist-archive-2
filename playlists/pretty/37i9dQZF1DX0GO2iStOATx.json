@@ -1,6 +1,6 @@
 {
   "description": "Punjabi aa gaye oye!",
-  "num_followers": 242624,
+  "num_followers": 242671,
   "original_name": "This Is Diljit Dosanjh",
   "owner": {
     "name": "Spotify",
@@ -727,6 +727,30 @@
     {
       "added_at": "2026-11-13 09:04:06",
       "album": {
+        "name": "AURA",
+        "url": "https://open.spotify.com/album/1qP2ICZGtjDGBayZ7JuQcT"
+      },
+      "artists": [
+        {
+          "name": "Diljit Dosanjh",
+          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
+        },
+        {
+          "name": "MixSingh",
+          "url": "https://open.spotify.com/artist/05dG9pMLRWenxzvSmefE6U"
+        },
+        {
+          "name": "Raj Ranjodh",
+          "url": "https://open.spotify.com/artist/183DgO92lAqgpVVNKI7ZKF"
+        }
+      ],
+      "duration_ms": 158000,
+      "name": "Kufar",
+      "url": "https://open.spotify.com/track/7oODxqLHmajTXnGK0hWfj1"
+    },
+    {
+      "added_at": "2026-11-13 09:04:06",
+      "album": {
         "name": "El Sue\u00f1o (feat. Tru-Skool)",
         "url": "https://open.spotify.com/album/0O6WVv0kgaPZdKTMap1DhY"
       },
@@ -763,30 +787,6 @@
       "duration_ms": 148619,
       "name": "Icon",
       "url": "https://open.spotify.com/track/4OmhUrKAKTBxdvscSfx1gp"
-    },
-    {
-      "added_at": "2026-11-13 09:04:06",
-      "album": {
-        "name": "AURA",
-        "url": "https://open.spotify.com/album/1qP2ICZGtjDGBayZ7JuQcT"
-      },
-      "artists": [
-        {
-          "name": "Diljit Dosanjh",
-          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
-        },
-        {
-          "name": "MixSingh",
-          "url": "https://open.spotify.com/artist/05dG9pMLRWenxzvSmefE6U"
-        },
-        {
-          "name": "Raj Ranjodh",
-          "url": "https://open.spotify.com/artist/183DgO92lAqgpVVNKI7ZKF"
-        }
-      ],
-      "duration_ms": 158000,
-      "name": "Kufar",
-      "url": "https://open.spotify.com/track/7oODxqLHmajTXnGK0hWfj1"
     },
     {
       "added_at": "2026-11-13 09:04:06",

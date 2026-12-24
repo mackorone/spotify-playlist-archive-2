@@ -1,6 +1,6 @@
 {
   "description": "Hits e novidades do pop experimental no mesmo palco! Foto: Caike Souza",
-  "num_followers": 351627,
+  "num_followers": 351592,
   "original_name": "Palco POP",
   "owner": {
     "name": "Spotify",
@@ -279,38 +279,6 @@
     {
       "added_at": "2026-12-18 15:42:35",
       "album": {
-        "name": "Estrela",
-        "url": "https://open.spotify.com/album/7rqbuDl2LJx0ebJUWDKjsJ"
-      },
-      "artists": [
-        {
-          "name": "UANA",
-          "url": "https://open.spotify.com/artist/2fHwMQjss3D6RfkPN0ZkwO"
-        }
-      ],
-      "duration_ms": 187578,
-      "name": "A Estrela",
-      "url": "https://open.spotify.com/track/4ccQhtL76jcpLcPoIMiMnq"
-    },
-    {
-      "added_at": "2026-12-18 15:42:35",
-      "album": {
-        "name": "Sandu\u00edches Naturais",
-        "url": "https://open.spotify.com/album/3HEGcK45hwXR5VMqRxJ6A4"
-      },
-      "artists": [
-        {
-          "name": "Elana Dara",
-          "url": "https://open.spotify.com/artist/4wh03gpwWgB5koOyZr8XxB"
-        }
-      ],
-      "duration_ms": 150000,
-      "name": "Sandu\u00edches Naturais",
-      "url": "https://open.spotify.com/track/0aBwncYAD2fiCw2n5F6JWn"
-    },
-    {
-      "added_at": "2026-12-18 15:42:35",
-      "album": {
         "name": "SoulTrem & SempreQueTuQuiser",
         "url": "https://open.spotify.com/album/2niIJCO6M3V7adSZAZJNYD"
       },
@@ -331,6 +299,22 @@
     {
       "added_at": "2026-12-18 15:42:35",
       "album": {
+        "name": "Estrela",
+        "url": "https://open.spotify.com/album/7rqbuDl2LJx0ebJUWDKjsJ"
+      },
+      "artists": [
+        {
+          "name": "UANA",
+          "url": "https://open.spotify.com/artist/2fHwMQjss3D6RfkPN0ZkwO"
+        }
+      ],
+      "duration_ms": 187578,
+      "name": "A Estrela",
+      "url": "https://open.spotify.com/track/4ccQhtL76jcpLcPoIMiMnq"
+    },
+    {
+      "added_at": "2026-12-18 15:42:35",
+      "album": {
         "name": "Seda de Casulo",
         "url": "https://open.spotify.com/album/65GZdJGVYl19N72Wf0HskJ"
       },
@@ -343,6 +327,38 @@
       "duration_ms": 150422,
       "name": "Ningu\u00e9m Morre de Amor",
       "url": "https://open.spotify.com/track/3wSeJH8vZyhWmvIU0QubWo"
+    },
+    {
+      "added_at": "2026-12-18 15:42:35",
+      "album": {
+        "name": "Sandu\u00edches Naturais",
+        "url": "https://open.spotify.com/album/3HEGcK45hwXR5VMqRxJ6A4"
+      },
+      "artists": [
+        {
+          "name": "Elana Dara",
+          "url": "https://open.spotify.com/artist/4wh03gpwWgB5koOyZr8XxB"
+        }
+      ],
+      "duration_ms": 150000,
+      "name": "Sandu\u00edches Naturais",
+      "url": "https://open.spotify.com/track/0aBwncYAD2fiCw2n5F6JWn"
+    },
+    {
+      "added_at": "2026-12-18 15:42:35",
+      "album": {
+        "name": "Eita",
+        "url": "https://open.spotify.com/album/74C6nKytgeKGdnw4yyblzH"
+      },
+      "artists": [
+        {
+          "name": "Gabriel Elias",
+          "url": "https://open.spotify.com/artist/5M06IyTZgyRlWeNjazqsZK"
+        }
+      ],
+      "duration_ms": 183867,
+      "name": "Eita",
+      "url": "https://open.spotify.com/track/2jpk5ZjsJ2sF26TR4fv2CU"
     },
     {
       "added_at": "2026-12-18 15:42:35",
@@ -367,22 +383,6 @@
       "duration_ms": 189692,
       "name": "Eleger",
       "url": "https://open.spotify.com/track/1dcLtOzeqLtkFPZy3ZudHE"
-    },
-    {
-      "added_at": "2026-12-18 15:42:35",
-      "album": {
-        "name": "Eita",
-        "url": "https://open.spotify.com/album/74C6nKytgeKGdnw4yyblzH"
-      },
-      "artists": [
-        {
-          "name": "Gabriel Elias",
-          "url": "https://open.spotify.com/artist/5M06IyTZgyRlWeNjazqsZK"
-        }
-      ],
-      "duration_ms": 183867,
-      "name": "Eita",
-      "url": "https://open.spotify.com/track/2jpk5ZjsJ2sF26TR4fv2CU"
     },
     {
       "added_at": "2026-12-18 15:42:35",
@@ -439,6 +439,26 @@
     {
       "added_at": "2026-12-18 15:42:35",
       "album": {
+        "name": "Chegou o Ver\u00e3o",
+        "url": "https://open.spotify.com/album/5rnqd30RrT8Td1eLFJRvLG"
+      },
+      "artists": [
+        {
+          "name": "Voraz",
+          "url": "https://open.spotify.com/artist/54emVun9PakI9opV4aT5Jb"
+        },
+        {
+          "name": "Tx\u00e9llo",
+          "url": "https://open.spotify.com/artist/4VS0ojdhDJZt9DDTyjZDKU"
+        }
+      ],
+      "duration_ms": 161216,
+      "name": "Chegou o Ver\u00e3o",
+      "url": "https://open.spotify.com/track/1p0TdLdru1xTm2XsQBRxzh"
+    },
+    {
+      "added_at": "2026-12-18 15:42:35",
+      "album": {
         "name": "BALANGAND\u00c3",
         "url": "https://open.spotify.com/album/6R1pXWsS7g0vNCJD8emxir"
       },
@@ -479,26 +499,6 @@
     {
       "added_at": "2026-12-18 15:42:35",
       "album": {
-        "name": "Chegou o Ver\u00e3o",
-        "url": "https://open.spotify.com/album/5rnqd30RrT8Td1eLFJRvLG"
-      },
-      "artists": [
-        {
-          "name": "Voraz",
-          "url": "https://open.spotify.com/artist/54emVun9PakI9opV4aT5Jb"
-        },
-        {
-          "name": "Tx\u00e9llo",
-          "url": "https://open.spotify.com/artist/4VS0ojdhDJZt9DDTyjZDKU"
-        }
-      ],
-      "duration_ms": 161216,
-      "name": "Chegou o Ver\u00e3o",
-      "url": "https://open.spotify.com/track/1p0TdLdru1xTm2XsQBRxzh"
-    },
-    {
-      "added_at": "2026-12-18 15:42:35",
-      "album": {
         "name": "Te Amar \u00c9 F\u00e1cil",
         "url": "https://open.spotify.com/album/6xwdyB2q5EsStdMYQgYX40"
       },
@@ -531,6 +531,26 @@
     {
       "added_at": "2026-12-18 15:42:35",
       "album": {
+        "name": "minhalma",
+        "url": "https://open.spotify.com/album/3aFS39fqooedR00y7AmIdi"
+      },
+      "artists": [
+        {
+          "name": "UNNA X",
+          "url": "https://open.spotify.com/artist/0WNiUQbsRbS1Q5UXGAtN8V"
+        },
+        {
+          "name": "Carla Sol",
+          "url": "https://open.spotify.com/artist/5fsVgeMY2QWGXbNW6rIjgN"
+        }
+      ],
+      "duration_ms": 199500,
+      "name": "minhalma",
+      "url": "https://open.spotify.com/track/7hsW1GzSEcb2wkDY8cJogX"
+    },
+    {
+      "added_at": "2026-12-18 15:42:35",
+      "album": {
         "name": "Noturno",
         "url": "https://open.spotify.com/album/4gXC0yDQK58P5Baj1C49PA"
       },
@@ -543,26 +563,6 @@
       "duration_ms": 148000,
       "name": "Noturno",
       "url": "https://open.spotify.com/track/1q5LFR4l4g5RhUI9sP1Zaj"
-    },
-    {
-      "added_at": "2026-12-18 15:42:35",
-      "album": {
-        "name": "Baby, l\u00e1 onde?",
-        "url": "https://open.spotify.com/album/1KN3NoJYzoeyffdUje6AYn"
-      },
-      "artists": [
-        {
-          "name": "Giovanna",
-          "url": "https://open.spotify.com/artist/4osnH08CXtOVX57JrBDePA"
-        },
-        {
-          "name": "Diima",
-          "url": "https://open.spotify.com/artist/3U8tpoAuUtanEur6WCpqFk"
-        }
-      ],
-      "duration_ms": 206415,
-      "name": "Baby, l\u00e1 onde?",
-      "url": "https://open.spotify.com/track/0wWEfSm8cY7bX1yQzuD6wc"
     },
     {
       "added_at": "2026-12-18 15:42:35",
@@ -599,22 +599,22 @@
     {
       "added_at": "2026-12-18 15:42:35",
       "album": {
-        "name": "minhalma",
-        "url": "https://open.spotify.com/album/3aFS39fqooedR00y7AmIdi"
+        "name": "Baby, l\u00e1 onde?",
+        "url": "https://open.spotify.com/album/1KN3NoJYzoeyffdUje6AYn"
       },
       "artists": [
         {
-          "name": "UNNA X",
-          "url": "https://open.spotify.com/artist/0WNiUQbsRbS1Q5UXGAtN8V"
+          "name": "Giovanna",
+          "url": "https://open.spotify.com/artist/4osnH08CXtOVX57JrBDePA"
         },
         {
-          "name": "Carla Sol",
-          "url": "https://open.spotify.com/artist/5fsVgeMY2QWGXbNW6rIjgN"
+          "name": "Diima",
+          "url": "https://open.spotify.com/artist/3U8tpoAuUtanEur6WCpqFk"
         }
       ],
-      "duration_ms": 199500,
-      "name": "minhalma",
-      "url": "https://open.spotify.com/track/7hsW1GzSEcb2wkDY8cJogX"
+      "duration_ms": 206415,
+      "name": "Baby, l\u00e1 onde?",
+      "url": "https://open.spotify.com/track/0wWEfSm8cY7bX1yQzuD6wc"
     },
     {
       "added_at": "2026-12-18 15:42:35",
@@ -671,22 +671,6 @@
     {
       "added_at": "2026-12-18 15:42:35",
       "album": {
-        "name": "Miragem",
-        "url": "https://open.spotify.com/album/1Hu7oxpLBXFeJgz1epgEvH"
-      },
-      "artists": [
-        {
-          "name": "Dora Sanches",
-          "url": "https://open.spotify.com/artist/229B0BZwb8NWvQpmt5rXJR"
-        }
-      ],
-      "duration_ms": 213429,
-      "name": "Miragem",
-      "url": "https://open.spotify.com/track/4EeabehFz5I7NY7va3jdlI"
-    },
-    {
-      "added_at": "2026-12-18 15:42:35",
-      "album": {
         "name": "L\u00f3tus",
         "url": "https://open.spotify.com/album/2MmihnLyHR6arfyTpB4KId"
       },
@@ -719,6 +703,22 @@
       "duration_ms": 181666,
       "name": "Manh\u00e3 de Sol",
       "url": "https://open.spotify.com/track/6IK8FcpWZ1j6VJvAqnjH0g"
+    },
+    {
+      "added_at": "2026-12-18 15:42:35",
+      "album": {
+        "name": "Miragem",
+        "url": "https://open.spotify.com/album/1Hu7oxpLBXFeJgz1epgEvH"
+      },
+      "artists": [
+        {
+          "name": "Dora Sanches",
+          "url": "https://open.spotify.com/artist/229B0BZwb8NWvQpmt5rXJR"
+        }
+      ],
+      "duration_ms": 213429,
+      "name": "Miragem",
+      "url": "https://open.spotify.com/track/4EeabehFz5I7NY7va3jdlI"
     },
     {
       "added_at": "2026-12-18 15:42:35",
@@ -771,22 +771,6 @@
     {
       "added_at": "2026-12-18 15:42:35",
       "album": {
-        "name": "Minha Solid\u00e3o",
-        "url": "https://open.spotify.com/album/1xlzjASuzIOSk3l2SVQdSu"
-      },
-      "artists": [
-        {
-          "name": "Luisa Meirelles",
-          "url": "https://open.spotify.com/artist/0lwH9AE7SHTN8JZf0lYZmU"
-        }
-      ],
-      "duration_ms": 184380,
-      "name": "Minha Solid\u00e3o",
-      "url": "https://open.spotify.com/track/2g6MDfkuJglDyRR2LREkfS"
-    },
-    {
-      "added_at": "2026-12-18 15:42:35",
-      "album": {
         "name": "Ai Que Cal\u00f4",
         "url": "https://open.spotify.com/album/6MscgVM25m95jo0K7LXlzd"
       },
@@ -799,6 +783,22 @@
       "duration_ms": 171500,
       "name": "Ai Que Cal\u00f4",
       "url": "https://open.spotify.com/track/41gcVLYbBmt3nzHEfXI04Q"
+    },
+    {
+      "added_at": "2026-12-18 15:42:35",
+      "album": {
+        "name": "Minha Solid\u00e3o",
+        "url": "https://open.spotify.com/album/1xlzjASuzIOSk3l2SVQdSu"
+      },
+      "artists": [
+        {
+          "name": "Luisa Meirelles",
+          "url": "https://open.spotify.com/artist/0lwH9AE7SHTN8JZf0lYZmU"
+        }
+      ],
+      "duration_ms": 184380,
+      "name": "Minha Solid\u00e3o",
+      "url": "https://open.spotify.com/track/2g6MDfkuJglDyRR2LREkfS"
     },
     {
       "added_at": "2026-12-18 15:42:35",
@@ -975,6 +975,22 @@
     {
       "added_at": "2026-12-18 15:42:35",
       "album": {
+        "name": "acho que sou rom\u00e2ntica",
+        "url": "https://open.spotify.com/album/7wuDPrpaqH1SSR2hbBqPbJ"
+      },
+      "artists": [
+        {
+          "name": "Clau",
+          "url": "https://open.spotify.com/artist/13A9x5VINTOaVnYxK4rbNQ"
+        }
+      ],
+      "duration_ms": 152042,
+      "name": "eu me entendo mal",
+      "url": "https://open.spotify.com/track/0bUkkwW1as6wy2ca6qkgtD"
+    },
+    {
+      "added_at": "2026-12-18 15:42:35",
+      "album": {
         "name": "Tudo Pelo Show",
         "url": "https://open.spotify.com/album/0urOGdgpK9kCBGkfgqNm8J"
       },
@@ -991,18 +1007,18 @@
     {
       "added_at": "2026-12-18 15:42:35",
       "album": {
-        "name": "acho que sou rom\u00e2ntica",
-        "url": "https://open.spotify.com/album/7wuDPrpaqH1SSR2hbBqPbJ"
+        "name": "festa fantasia",
+        "url": "https://open.spotify.com/album/0VoB4DdayQJeL4cMYYaTUL"
       },
       "artists": [
         {
-          "name": "Clau",
-          "url": "https://open.spotify.com/artist/13A9x5VINTOaVnYxK4rbNQ"
+          "name": "Aya Florez",
+          "url": "https://open.spotify.com/artist/5pAEIWr1snmCkKSiXWbfjv"
         }
       ],
-      "duration_ms": 152042,
-      "name": "eu me entendo mal",
-      "url": "https://open.spotify.com/track/0bUkkwW1as6wy2ca6qkgtD"
+      "duration_ms": 180688,
+      "name": "ai que droga",
+      "url": "https://open.spotify.com/track/5C0goM6uqChuwbESLDH6tV"
     },
     {
       "added_at": "2026-12-18 15:42:35",
@@ -1039,22 +1055,6 @@
       "duration_ms": 133814,
       "name": "iaiaia",
       "url": "https://open.spotify.com/track/3HUkh5Wunkm8GPMRQ4zc88"
-    },
-    {
-      "added_at": "2026-12-18 15:42:35",
-      "album": {
-        "name": "festa fantasia",
-        "url": "https://open.spotify.com/album/0VoB4DdayQJeL4cMYYaTUL"
-      },
-      "artists": [
-        {
-          "name": "Aya Florez",
-          "url": "https://open.spotify.com/artist/5pAEIWr1snmCkKSiXWbfjv"
-        }
-      ],
-      "duration_ms": 180688,
-      "name": "ai que droga",
-      "url": "https://open.spotify.com/track/5C0goM6uqChuwbESLDH6tV"
     },
     {
       "added_at": "2026-12-18 15:42:35",
@@ -1099,6 +1099,22 @@
     {
       "added_at": "2026-12-18 15:42:35",
       "album": {
+        "name": "Vira-Lata",
+        "url": "https://open.spotify.com/album/2RWiBGCEzDz7L5C2DSK5NA"
+      },
+      "artists": [
+        {
+          "name": "Zant",
+          "url": "https://open.spotify.com/artist/0GVaM9LtM51CEGq6FJ3MC8"
+        }
+      ],
+      "duration_ms": 136089,
+      "name": "Vira-Lata",
+      "url": "https://open.spotify.com/track/5WdudMiWgSdl9w6T9Icb7N"
+    },
+    {
+      "added_at": "2026-12-18 15:42:35",
+      "album": {
         "name": "Avenida",
         "url": "https://open.spotify.com/album/3QkxmiABwuf0tl6Hxp9qcO"
       },
@@ -1131,22 +1147,6 @@
       "duration_ms": 174250,
       "name": "SAUDADE NUNCA \u00c9 DE GRA\u00c7A",
       "url": "https://open.spotify.com/track/7r8wOSXABuVgD0z9ABWey1"
-    },
-    {
-      "added_at": "2026-12-18 15:42:35",
-      "album": {
-        "name": "Vira-Lata",
-        "url": "https://open.spotify.com/album/2RWiBGCEzDz7L5C2DSK5NA"
-      },
-      "artists": [
-        {
-          "name": "Zant",
-          "url": "https://open.spotify.com/artist/0GVaM9LtM51CEGq6FJ3MC8"
-        }
-      ],
-      "duration_ms": 136089,
-      "name": "Vira-Lata",
-      "url": "https://open.spotify.com/track/5WdudMiWgSdl9w6T9Icb7N"
     },
     {
       "added_at": "2026-12-18 15:42:35",
@@ -1199,6 +1199,22 @@
       "duration_ms": 201230,
       "name": "Tento",
       "url": "https://open.spotify.com/track/6gD3Vj0wlOoX5Fdt07PR9g"
+    },
+    {
+      "added_at": "2026-12-18 15:42:35",
+      "album": {
+        "name": "Amor Cigano",
+        "url": "https://open.spotify.com/album/6AAQAh5OGUoYMOdIo8AOCu"
+      },
+      "artists": [
+        {
+          "name": "bia balugani",
+          "url": "https://open.spotify.com/artist/1UPnWfEg8eRQB38APaumd1"
+        }
+      ],
+      "duration_ms": 227347,
+      "name": "Amor Cigano",
+      "url": "https://open.spotify.com/track/2uMWLffjWA5rJUhwgm2eBx"
     },
     {
       "added_at": "2026-12-18 15:42:35",
@@ -1335,22 +1351,6 @@
       "duration_ms": 194407,
       "name": "Sem foto, sem v\u00eddeo",
       "url": "https://open.spotify.com/track/1qYD1qpRCi53yAfXrez1r8"
-    },
-    {
-      "added_at": "2026-12-18 15:42:35",
-      "album": {
-        "name": "Amor Cigano",
-        "url": "https://open.spotify.com/album/6AAQAh5OGUoYMOdIo8AOCu"
-      },
-      "artists": [
-        {
-          "name": "bia balugani",
-          "url": "https://open.spotify.com/artist/1UPnWfEg8eRQB38APaumd1"
-        }
-      ],
-      "duration_ms": 227347,
-      "name": "Amor Cigano",
-      "url": "https://open.spotify.com/track/2uMWLffjWA5rJUhwgm2eBx"
     },
     {
       "added_at": "2026-12-18 15:42:35",

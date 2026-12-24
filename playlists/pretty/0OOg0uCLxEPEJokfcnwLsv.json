@@ -1,12 +1,12 @@
 {
   "description": "These are some independent rock bands you need to hear.",
-  "num_followers": 1574,
+  "num_followers": 1590,
   "original_name": "Unsigned Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAHmd9gP7i5AF2M5L/YyEtLWnuMCfh9",
+  "snapshot_id": "AAAHnpRoFrbB+J72pX1byKJWse87mxso",
   "tracks": [
     {
       "added_at": "2026-08-18 04:07:14",
@@ -23,6 +23,22 @@
       "duration_ms": 277740,
       "name": "Where Did You Sleep Last Night",
       "url": "https://open.spotify.com/track/5vMHbAgEDngb6bD2XLbkl6"
+    },
+    {
+      "added_at": "2026-12-23 02:43:26",
+      "album": {
+        "name": "Emotion",
+        "url": "https://open.spotify.com/album/7J82pWQhx5awohpz3HMmOF"
+      },
+      "artists": [
+        {
+          "name": "Silverbird",
+          "url": "https://open.spotify.com/artist/035EbN0ZDZgyxcR2nzZUvW"
+        }
+      ],
+      "duration_ms": 285234,
+      "name": "Emotion",
+      "url": "https://open.spotify.com/track/2Pjas2Cs3He6bpQjo7nBoP"
     },
     {
       "added_at": "2026-02-16 17:20:50",
@@ -1085,20 +1101,52 @@
       "url": "https://open.spotify.com/track/0AMHkV0W3r1dmMxsr0zesY"
     },
     {
-      "added_at": "2026-12-23 02:43:26",
+      "added_at": "2026-12-23 15:57:33",
       "album": {
-        "name": "Emotion",
-        "url": "https://open.spotify.com/album/7J82pWQhx5awohpz3HMmOF"
+        "name": "Self Control",
+        "url": "https://open.spotify.com/album/2ynuqffBfphj6YLSLSbs4h"
       },
       "artists": [
         {
-          "name": "Silverbird",
-          "url": "https://open.spotify.com/artist/035EbN0ZDZgyxcR2nzZUvW"
+          "name": "Glass & Gold",
+          "url": "https://open.spotify.com/artist/1dL78t5KWXFFXtB1Obvkfc"
         }
       ],
-      "duration_ms": 285234,
-      "name": "Emotion",
-      "url": "https://open.spotify.com/track/2Pjas2Cs3He6bpQjo7nBoP"
+      "duration_ms": 155092,
+      "name": "Self Control",
+      "url": "https://open.spotify.com/track/4sMWXe2N4CZj6PhcbNqXbN"
+    },
+    {
+      "added_at": "2026-12-23 22:46:03",
+      "album": {
+        "name": "Trouble",
+        "url": "https://open.spotify.com/album/766W9V5Bg6ZX5rm46fuVWX"
+      },
+      "artists": [
+        {
+          "name": "The Jaded Lips",
+          "url": "https://open.spotify.com/artist/6orV08XQAM5wA7Sm1BlrLx"
+        }
+      ],
+      "duration_ms": 272520,
+      "name": "Trouble",
+      "url": "https://open.spotify.com/track/4bAbgD2Tv3v1d0fuJNg1ar"
+    },
+    {
+      "added_at": "2026-12-23 22:48:43",
+      "album": {
+        "name": "Today",
+        "url": "https://open.spotify.com/album/4xkYUUXMptUVrqbglaDmBu"
+      },
+      "artists": [
+        {
+          "name": "Whisky Sugar",
+          "url": "https://open.spotify.com/artist/6OqFOZbNzmvC2BodLx9Iw6"
+        }
+      ],
+      "duration_ms": 365568,
+      "name": "Today",
+      "url": "https://open.spotify.com/track/11YfVYB25wyOzJKm3On71H"
     }
   ],
   "unique_name": "Unsigned Rock",

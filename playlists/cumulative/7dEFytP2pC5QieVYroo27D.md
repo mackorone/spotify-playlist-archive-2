@@ -4,7 +4,7 @@
 
 > Driving synths, punchy beats and melodies that move you\. Emotional, danceable synthpop with energy and character from emerging artists\. Submit your track → sbmt.to&\#x2F;synthbuster
 
-89 songs - 5 hr 16 min
+90 songs - 5 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -60,6 +60,7 @@
 | [Manic Pixie Dream Girl](https://open.spotify.com/track/3ywKeYxWyLHKihUu0xknzS) | [Torppsbride](https://open.spotify.com/artist/4AajIi9uAigYLb5TuldkdU) | [Torppsbride](https://open.spotify.com/album/2bqd4S68erlqooFzIL5SD1) | 3:40 | 2026-09-29 |  |
 | [Midnight Crush](https://open.spotify.com/track/3C3IDQHFAaGTthGpuGmQdy) | [nezzi](https://open.spotify.com/artist/6ga1iWniLAZq6AkWKnsbUE) | [Midnight Crush](https://open.spotify.com/album/7hXf4sG6r42rzEhyTHP8dp) | 3:54 | 2026-11-06 |  |
 | [More Than Love](https://open.spotify.com/track/0q8HLYYWzJaht75bPepoP8) | [Past Day](https://open.spotify.com/artist/2mxowI0Z2cKNUDvI4otdW5) | [Last Year in Asia](https://open.spotify.com/album/48CIE7XBpFMKhq90KuvCWS) | 2:22 | 2026-12-14 |  |
+| [Mr\. Lonely \- umemurashuri & Kenta Remix](https://open.spotify.com/track/3saLG7jrUIkBLlPBXhaBSg) | [CrowsAlive](https://open.spotify.com/artist/0BtSmHZCyI4mWMcBZXezUV), [Kenta](https://open.spotify.com/artist/5APIjiFxn8gyTmWcOnVgV2), [umemurashuri](https://open.spotify.com/artist/0pn4jwrplqUgHdua0cStX6) | [Mr\. Lonely \(umemurashuri & Kenta Remix\)](https://open.spotify.com/album/3HlZdiJTEUWXmGQ7EIDHl0) | 3:50 | 2026-12-23 |  |
 | [Nightlight Boy](https://open.spotify.com/track/2ySP5bZ6RjdLqZw8DLnZ5V) | [Colonnades](https://open.spotify.com/artist/1TcIm9KSS0IK6NJEHusVt3) | [Nightlight Boy](https://open.spotify.com/album/1BTVLupPfQH421Yl8kECKn) | 3:52 | 2026-12-15 |  |
 | [NIGHTMARE](https://open.spotify.com/track/1BWNAI0RpjX7y3GmIX3mMQ) | [Samy Rocchi](https://open.spotify.com/artist/4glGYB4HxcGcBwPKZQsUxw) | [NIGHTMARE](https://open.spotify.com/album/3ltgWvAK8nskLbXLg4mej5) | 3:53 | 2026-11-06 |  |
 | [Pappagallo](https://open.spotify.com/track/7sXuG311A5KStxO0sybBDx) | [Tommy Countach](https://open.spotify.com/artist/4tKMwiR2EuJ4wPOsb7b7yM) | [Pappagallo EP](https://open.spotify.com/album/0CoyX0gG76lOfFE9BBu5lH) | 3:14 | 2026-11-07 |  |

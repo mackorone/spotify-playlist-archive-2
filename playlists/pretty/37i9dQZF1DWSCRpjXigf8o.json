@@ -1,6 +1,6 @@
 {
   "description": "\u723d\u3084\u304b\u306a1\u65e5\u3092\u3001\u30b9\u30ed\u30fc\u301c\u30df\u30c3\u30c9\u30c6\u30f3\u30dd\u306a\u97f3\u697d\u3068\u5171\u306b\u5fc3\u5730\u3088\u304f\u30b9\u30bf\u30fc\u30c8\u3057\u307e\u305b\u3093\u304b\uff1f\uff1f",
-  "num_followers": 88486,
+  "num_followers": 88483,
   "original_name": "Mid Tempo Magic",
   "owner": {
     "name": "Spotify",
@@ -415,22 +415,6 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "ARE WE GONNA SING?",
-        "url": "https://open.spotify.com/album/0p886Wigw8LQsk1Dq0i0st"
-      },
-      "artists": [
-        {
-          "name": "Sam Tompkins",
-          "url": "https://open.spotify.com/artist/04uu8U3I1h26Fp2NBkPTRZ"
-        }
-      ],
-      "duration_ms": 173000,
-      "name": "CAUGHT IN THE MIDDLE",
-      "url": "https://open.spotify.com/track/3rZ8MPU2GY4Vfv3mRnxUP9"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
         "name": "Love, At The End Of The World",
         "url": "https://open.spotify.com/album/4N1jjlEFahaPfBEGBKkIEQ"
       },
@@ -443,6 +427,22 @@
       "duration_ms": 180768,
       "name": "Love, At The End Of The World",
       "url": "https://open.spotify.com/track/5TDzozeZNIzs6oSTDngBbd"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "ARE WE GONNA SING?",
+        "url": "https://open.spotify.com/album/0p886Wigw8LQsk1Dq0i0st"
+      },
+      "artists": [
+        {
+          "name": "Sam Tompkins",
+          "url": "https://open.spotify.com/artist/04uu8U3I1h26Fp2NBkPTRZ"
+        }
+      ],
+      "duration_ms": 173000,
+      "name": "CAUGHT IN THE MIDDLE",
+      "url": "https://open.spotify.com/track/3rZ8MPU2GY4Vfv3mRnxUP9"
     },
     {
       "added_at": "2026-02-19 15:16:11",
@@ -843,22 +843,6 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "You Are Spring!",
-        "url": "https://open.spotify.com/album/10FoDGoTLJ1fmOwpLbJRjT"
-      },
-      "artists": [
-        {
-          "name": "Tasha",
-          "url": "https://open.spotify.com/artist/4ZbFpxbORhzU78ve8e62Ej"
-        }
-      ],
-      "duration_ms": 276546,
-      "name": "Special",
-      "url": "https://open.spotify.com/track/6XMIGkfs34gxTn0lBRBKQT"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
         "name": "Maybe I Still Love You",
         "url": "https://open.spotify.com/album/1Ma4Uq57VElIYB5o8ZRYkQ"
       },
@@ -871,6 +855,22 @@
       "duration_ms": 241331,
       "name": "Maybe I Still Love You",
       "url": "https://open.spotify.com/track/2Oof4NCIrXZmYBViU9XAfw"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "You Are Spring!",
+        "url": "https://open.spotify.com/album/10FoDGoTLJ1fmOwpLbJRjT"
+      },
+      "artists": [
+        {
+          "name": "Tasha",
+          "url": "https://open.spotify.com/artist/4ZbFpxbORhzU78ve8e62Ej"
+        }
+      ],
+      "duration_ms": 276546,
+      "name": "Special",
+      "url": "https://open.spotify.com/track/6XMIGkfs34gxTn0lBRBKQT"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -889,22 +889,6 @@
       "url": "https://open.spotify.com/track/1VlehMw5J8ySV6UkkuOiT2"
     },
     {
-      "added_at": "2026-02-19 15:16:11",
-      "album": {
-        "name": "dandelions",
-        "url": "https://open.spotify.com/album/4yWnb5waN424BvaVNA7N50"
-      },
-      "artists": [
-        {
-          "name": "brb.",
-          "url": "https://open.spotify.com/artist/2XBiI8PjCnjJ3XKWtiKcvc"
-        }
-      ],
-      "duration_ms": 192142,
-      "name": "dandelions",
-      "url": "https://open.spotify.com/track/692Q0Ry0X0BV1C9XhORcVF"
-    },
-    {
       "added_at": "2026-11-06 10:13:47",
       "album": {
         "name": "Half Time",
@@ -919,6 +903,22 @@
       "duration_ms": 221109,
       "name": "Half Time",
       "url": "https://open.spotify.com/track/7vnDJaomEwLJljbe3e13Zq"
+    },
+    {
+      "added_at": "2026-02-19 15:16:11",
+      "album": {
+        "name": "dandelions",
+        "url": "https://open.spotify.com/album/4yWnb5waN424BvaVNA7N50"
+      },
+      "artists": [
+        {
+          "name": "brb.",
+          "url": "https://open.spotify.com/artist/2XBiI8PjCnjJ3XKWtiKcvc"
+        }
+      ],
+      "duration_ms": 192142,
+      "name": "dandelions",
+      "url": "https://open.spotify.com/track/692Q0Ry0X0BV1C9XhORcVF"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -1173,22 +1173,6 @@
       "url": "https://open.spotify.com/track/7xRga53GguD9bLi2NtaIv3"
     },
     {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "Safe Place",
-        "url": "https://open.spotify.com/album/1JVaV7mszfevApAkTzzEAP"
-      },
-      "artists": [
-        {
-          "name": "\u00c5lborg",
-          "url": "https://open.spotify.com/artist/5RG6CMtljJC7BbVIfx0j7V"
-        }
-      ],
-      "duration_ms": 258122,
-      "name": "Safe Place",
-      "url": "https://open.spotify.com/track/2YAhGrQnWduKC9JGHR8BFj"
-    },
-    {
       "added_at": "2026-02-19 15:16:11",
       "album": {
         "name": "Wonder, Won't You?",
@@ -1203,6 +1187,22 @@
       "duration_ms": 217080,
       "name": "My Way Home",
       "url": "https://open.spotify.com/track/1PmHzy1AebjGRue4hYVkpM"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Safe Place",
+        "url": "https://open.spotify.com/album/1JVaV7mszfevApAkTzzEAP"
+      },
+      "artists": [
+        {
+          "name": "\u00c5lborg",
+          "url": "https://open.spotify.com/artist/5RG6CMtljJC7BbVIfx0j7V"
+        }
+      ],
+      "duration_ms": 258122,
+      "name": "Safe Place",
+      "url": "https://open.spotify.com/track/2YAhGrQnWduKC9JGHR8BFj"
     },
     {
       "added_at": "2026-05-14 15:00:30",
@@ -1223,18 +1223,18 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Sleeping",
-        "url": "https://open.spotify.com/album/3MaY7jwsacEjRQDw8sG98V"
+        "name": "Void,",
+        "url": "https://open.spotify.com/album/4skNJkAvcZmDW0yZXKBDJ0"
       },
       "artists": [
         {
-          "name": "Fenne Lily",
-          "url": "https://open.spotify.com/artist/7iPH2BRBF9wKa6ljxvdext"
+          "name": "Fuyumi Abe",
+          "url": "https://open.spotify.com/artist/3LMkQzoTUDoZaLhM58O2Ej"
         }
       ],
-      "duration_ms": 212391,
-      "name": "Sleeping",
-      "url": "https://open.spotify.com/track/7IqurzUAAiSkZtH0CmO04u"
+      "duration_ms": 195774,
+      "name": "Void,",
+      "url": "https://open.spotify.com/track/0Wbjjfu5EifuNKDO0ClcP4"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -1255,18 +1255,18 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Void,",
-        "url": "https://open.spotify.com/album/4skNJkAvcZmDW0yZXKBDJ0"
+        "name": "Sleeping",
+        "url": "https://open.spotify.com/album/3MaY7jwsacEjRQDw8sG98V"
       },
       "artists": [
         {
-          "name": "Fuyumi Abe",
-          "url": "https://open.spotify.com/artist/3LMkQzoTUDoZaLhM58O2Ej"
+          "name": "Fenne Lily",
+          "url": "https://open.spotify.com/artist/7iPH2BRBF9wKa6ljxvdext"
         }
       ],
-      "duration_ms": 195774,
-      "name": "Void,",
-      "url": "https://open.spotify.com/track/0Wbjjfu5EifuNKDO0ClcP4"
+      "duration_ms": 212391,
+      "name": "Sleeping",
+      "url": "https://open.spotify.com/track/7IqurzUAAiSkZtH0CmO04u"
     },
     {
       "added_at": "2026-02-19 15:16:11",
@@ -1369,22 +1369,6 @@
       "url": "https://open.spotify.com/track/6IpniKTQXAEjc2erLByfo2"
     },
     {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "Grace, Flair and Distance",
-        "url": "https://open.spotify.com/album/3Q4kLbPexP7VnH4jymSPo6"
-      },
-      "artists": [
-        {
-          "name": "jo from school",
-          "url": "https://open.spotify.com/artist/3aDv6CO1l66pfxOz0RUQtT"
-        }
-      ],
-      "duration_ms": 187382,
-      "name": "Release",
-      "url": "https://open.spotify.com/track/7jdWMabWHk9c9nq4dMNPmQ"
-    },
-    {
       "added_at": "2026-03-26 11:46:20",
       "album": {
         "name": "a plumber",
@@ -1415,6 +1399,22 @@
       "duration_ms": 181000,
       "name": "covent garden",
       "url": "https://open.spotify.com/track/0YIiDc0bIbvm2doecnf7fU"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Grace, Flair and Distance",
+        "url": "https://open.spotify.com/album/3Q4kLbPexP7VnH4jymSPo6"
+      },
+      "artists": [
+        {
+          "name": "jo from school",
+          "url": "https://open.spotify.com/artist/3aDv6CO1l66pfxOz0RUQtT"
+        }
+      ],
+      "duration_ms": 187382,
+      "name": "Release",
+      "url": "https://open.spotify.com/track/7jdWMabWHk9c9nq4dMNPmQ"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -1481,22 +1481,6 @@
       "url": "https://open.spotify.com/track/2IUAGDffoWoasAGUPu5sM5"
     },
     {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "One Life To Give",
-        "url": "https://open.spotify.com/album/1DnpAElpk83B3mKAoiZSmE"
-      },
-      "artists": [
-        {
-          "name": "Elise Elvira",
-          "url": "https://open.spotify.com/artist/4UgJMtggKFjXHMoTDS5KjU"
-        }
-      ],
-      "duration_ms": 165975,
-      "name": "One Life To Give",
-      "url": "https://open.spotify.com/track/5eYyHqwe3jHaPrzQjWP6pp"
-    },
-    {
       "added_at": "2026-02-19 15:16:11",
       "album": {
         "name": "Silent Storm",
@@ -1515,6 +1499,22 @@
       "duration_ms": 206030,
       "name": "Bloom feat. KIKI",
       "url": "https://open.spotify.com/track/6BsLjqplB626oHZbQvSndr"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "One Life To Give",
+        "url": "https://open.spotify.com/album/1DnpAElpk83B3mKAoiZSmE"
+      },
+      "artists": [
+        {
+          "name": "Elise Elvira",
+          "url": "https://open.spotify.com/artist/4UgJMtggKFjXHMoTDS5KjU"
+        }
+      ],
+      "duration_ms": 165975,
+      "name": "One Life To Give",
+      "url": "https://open.spotify.com/track/5eYyHqwe3jHaPrzQjWP6pp"
     },
     {
       "added_at": "2026-02-19 15:16:11",

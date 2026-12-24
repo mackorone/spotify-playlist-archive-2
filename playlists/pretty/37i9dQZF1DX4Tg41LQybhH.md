@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4Tg41LQybhH.md) - [plain]
 
 > Your personalized GTA San Andreas radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 6,387 likes - 148 songs - 11 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 6,478 likes - 148 songs - 11 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,8 +37,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4Tg41LQybhH.md) - [plain]
 | 27 | [Let It Whip](https://open.spotify.com/track/3h5IJ0EzVpkiaoL174GC3M) | [Dazz Band](https://open.spotify.com/artist/4n7L1vYXp4Dt0HfxaLBj9l) | [20th Century Masters: The Millennium Collection: Best Of The Dazz Band](https://open.spotify.com/album/3wT0A6ZVGve1QkFKQrafJG) | 4:47 |
 | 28 | [Been Caught Stealing](https://open.spotify.com/track/51Gkc1TxvyQ9K8y0pQRmQM) | [Jane's Addiction](https://open.spotify.com/artist/02NfyD6AlLA12crYzw5YcR) | [Ritual De Lo Habitual](https://open.spotify.com/album/7acrrQejzV4ybWWTM8TmPf) | 3:33 |
 | 29 | [Sensitivity](https://open.spotify.com/track/3lRgzwd3g1TewI4zjgbh9V) | [Ralph Tresvant](https://open.spotify.com/artist/6MLDcHrNh4OqxDZAjMt5pt) | [Ralph Tresvant](https://open.spotify.com/album/59xCSAdPeDW21sCrkE6B6c) | 4:41 |
-| 30 | [It's Funky Enough \- Remastered Single](https://open.spotify.com/track/63LiOsvf1w1DSbmjbxjh4b) | [The D.O.C.](https://open.spotify.com/artist/2htToCUWzqrvOX6ISJY1nd) | [No One Can Do It Better](https://open.spotify.com/album/3wAMdnbT6F7EM1c4mVe6zD) | 4:29 |
-| 31 | [It Takes Two](https://open.spotify.com/track/3Yxmpx64AdWAzG3qAD4Dty) | [Rob Base & DJ EZ Rock](https://open.spotify.com/artist/6vwFR7NilfrQ4AX0d41fWu) | [Profilin': The Hits](https://open.spotify.com/album/6a6h1DRImqxSsXfn3bk6XU) | 5:01 |
+| 30 | [It Takes Two](https://open.spotify.com/track/3Yxmpx64AdWAzG3qAD4Dty) | [Rob Base & DJ EZ Rock](https://open.spotify.com/artist/6vwFR7NilfrQ4AX0d41fWu) | [Profilin': The Hits](https://open.spotify.com/album/6a6h1DRImqxSsXfn3bk6XU) | 5:01 |
+| 31 | [It's Funky Enough \- Remastered Single](https://open.spotify.com/track/63LiOsvf1w1DSbmjbxjh4b) | [The D.O.C.](https://open.spotify.com/artist/2htToCUWzqrvOX6ISJY1nd) | [No One Can Do It Better](https://open.spotify.com/album/3wAMdnbT6F7EM1c4mVe6zD) | 4:29 |
 | 32 | [The Ghetto](https://open.spotify.com/track/3B6WDceNe6lUQnczntRIuf) | [Too $hort](https://open.spotify.com/artist/4sb7rZNN93BSS6Gqgepo4v) | [Short Dog's In The House](https://open.spotify.com/album/3zelBkWHW8aaKkSSX1fdSt) | 5:02 |
 | 33 | [Tainted Love](https://open.spotify.com/track/2ADfheRRkK5P2f1t8si3Lj) | [Gloria Jones](https://open.spotify.com/artist/08BQmH2M3Ew9XjMHaHsl1l) | [Vixen](https://open.spotify.com/album/0vBH7dsa3ZY44AeGimirdZ) | 2:42 |
 | 34 | [I Don't Give A Fuck](https://open.spotify.com/track/2EMauqGtcQBe2WpALvKh3j) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh) | [2Pacalypse Now](https://open.spotify.com/album/5Ijk8JGsEkwCZd5i0Iy09a) | 4:20 |
@@ -94,9 +94,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4Tg41LQybhH.md) - [plain]
 | 84 | [Welcome To The Jungle](https://open.spotify.com/track/4fnGw1e3iYLlRqzJjhXUQI) | [Guns N' Roses](https://open.spotify.com/artist/3qm84nBOXUEQ2vnTfUTTFC) | [Lean On Me \(Original Soundtrack\)](https://open.spotify.com/album/5f4qQxCg1mLFz7qMkGH2tN) | 4:33 |
 | 85 | [Low Rider](https://open.spotify.com/track/4DagZHq2NslXErKEnAhp92) | [War](https://open.spotify.com/artist/3ICyfoySNDZqtBVmaBT84I) | [The Best Of Setco Vol\. 51](https://open.spotify.com/album/5U34yNn6l4nww5qI1H5KS2) | 3:13 |
 | 86 | [Eazy\-er Said Than Dunn](https://open.spotify.com/track/0LuV6XKDFjd3fmfE8MVaM7) | [Eazy\-E](https://open.spotify.com/artist/7B4hKK0S9QYnaoqa9OuwgX) | [Eazy\-Duz\- It/5150 Home 4 Tha Sick \(World\) \[Explicit\]](https://open.spotify.com/album/0Onvyw9m5nY0TFnFM8dwYF) | 3:41 |
-| 87 | [Rebel Without A Pause](https://open.spotify.com/track/1zONdCQrEJ4t3mlzKQADEN) | [Public Enemy](https://open.spotify.com/artist/6Mo9PoU6svvhgEum7wh2Nd) | [It Takes A Nation Of Millions To Hold Us Back](https://open.spotify.com/album/03Mx6yaV7k4bsEmcTH8J49) | 5:02 |
-| 88 | [Smokin'](https://open.spotify.com/track/37neU3YM4yysrailQPlMl6) | [Boston](https://open.spotify.com/artist/29kkCKKGXheHuoO829FxWK) | [Boston](https://open.spotify.com/album/01OahkTPRCleDjobtRk7ST) | 4:21 |
-| 89 | [Personal Jesus \- 2006 Remaster](https://open.spotify.com/track/3gv4AhWWneEu2oh1Egz652) | [Depeche Mode](https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX) | [The Best of Depeche Mode, Volume 1](https://open.spotify.com/album/3PIszA6UT9iI99izK60AdV) | 3:45 |
+| 87 | [Personal Jesus \- 2006 Remaster](https://open.spotify.com/track/3gv4AhWWneEu2oh1Egz652) | [Depeche Mode](https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX) | [The Best of Depeche Mode, Volume 1](https://open.spotify.com/album/3PIszA6UT9iI99izK60AdV) | 3:45 |
+| 88 | [Rebel Without A Pause](https://open.spotify.com/track/1zONdCQrEJ4t3mlzKQADEN) | [Public Enemy](https://open.spotify.com/artist/6Mo9PoU6svvhgEum7wh2Nd) | [It Takes A Nation Of Millions To Hold Us Back](https://open.spotify.com/album/03Mx6yaV7k4bsEmcTH8J49) | 5:02 |
+| 89 | [Smokin'](https://open.spotify.com/track/37neU3YM4yysrailQPlMl6) | [Boston](https://open.spotify.com/artist/29kkCKKGXheHuoO829FxWK) | [Boston](https://open.spotify.com/album/01OahkTPRCleDjobtRk7ST) | 4:21 |
 | 90 | [Let The Music Use You](https://open.spotify.com/track/0vpXry3pru4sIm7VraagKY) | [The Nightwriters](https://open.spotify.com/artist/06SAdf9QB0xFf5BicN99SV) | [Frankie Knuckles Presents: His Greatest Hits from Trax Records](https://open.spotify.com/album/4d5YuKmY2IwltrdzNVCZyD) | 7:57 |
 | 91 | [Promised Land](https://open.spotify.com/track/67c4UClxMejugp63qjUrXk) | [Joe Smooth](https://open.spotify.com/artist/4BIamAD25vwYldaOWTEsXd) | [Promised Land](https://open.spotify.com/album/5Ogio3M1CRlOf1EZ5ymjSk) | 5:32 |
 | 92 | [Rusty Cage](https://open.spotify.com/track/2s53BFN2aKtiBA93tRQtGj) | [Soundgarden](https://open.spotify.com/artist/5xUf6j4upBrXZPg6AI4MRK) | [Badmotorfinger](https://open.spotify.com/album/6xcVSvwLab2mjHMth1Aomp) | 4:25 |

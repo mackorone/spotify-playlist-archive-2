@@ -1,12 +1,12 @@
 {
   "description": "These are some independent alternative rock bands you need to hear. Updated weekly.",
-  "num_followers": 1006,
+  "num_followers": 1014,
   "original_name": "Unsigned Alternative Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAERqi1/dUHt/MdCiMz8wZGW3YtAzmI",
+  "snapshot_id": "AAAESTq83GVthoZygwBPGwdyPqnB+D6L",
   "tracks": [
     {
       "added_at": "2026-02-16 17:21:01",
@@ -1079,6 +1079,54 @@
       "duration_ms": 161904,
       "name": "No Lessons Learnt",
       "url": "https://open.spotify.com/track/4smRKiskaosix6PXMdQCD9"
+    },
+    {
+      "added_at": "2026-12-23 15:57:44",
+      "album": {
+        "name": "Self Control",
+        "url": "https://open.spotify.com/album/2ynuqffBfphj6YLSLSbs4h"
+      },
+      "artists": [
+        {
+          "name": "Glass & Gold",
+          "url": "https://open.spotify.com/artist/1dL78t5KWXFFXtB1Obvkfc"
+        }
+      ],
+      "duration_ms": 155092,
+      "name": "Self Control",
+      "url": "https://open.spotify.com/track/4sMWXe2N4CZj6PhcbNqXbN"
+    },
+    {
+      "added_at": "2026-12-23 22:23:11",
+      "album": {
+        "name": "Loose Change",
+        "url": "https://open.spotify.com/album/6bgi9118jYzGvzk1TSFXMp"
+      },
+      "artists": [
+        {
+          "name": "The Jaded Lips",
+          "url": "https://open.spotify.com/artist/6orV08XQAM5wA7Sm1BlrLx"
+        }
+      ],
+      "duration_ms": 200136,
+      "name": "Loose Change",
+      "url": "https://open.spotify.com/track/5DJqXml2pvbfThLNduxlAj"
+    },
+    {
+      "added_at": "2026-12-23 22:40:32",
+      "album": {
+        "name": "Truth or Dare",
+        "url": "https://open.spotify.com/album/2rwFawNZlTdW2AnfZPeXb5"
+      },
+      "artists": [
+        {
+          "name": "JOLEY",
+          "url": "https://open.spotify.com/artist/2cXxoIGWmm4vhzkC9DWoVH"
+        }
+      ],
+      "duration_ms": 155217,
+      "name": "Truth or Dare",
+      "url": "https://open.spotify.com/track/6RAD7Lin0BQtx21XcsthS7"
     }
   ],
   "unique_name": "Unsigned Alternative Rock",

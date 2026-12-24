@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/7sZbq8QGyMnhKPcLJvCUFD.md) - [plain]
 
 > The best NCS songs that are copyright free and safe music for gaming, live streaming, studying\. Official playlist from NoCopyrightSounds\. Cover: Don Diablo
 
-[NCS](https://open.spotify.com/user/nocopyrightsounds) - 700,101 likes - 2,006 songs - 4 day 11 hr 15 min
+[NCS](https://open.spotify.com/user/nocopyrightsounds) - 699,997 likes - 2,006 songs - 4 day 11 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -135,7 +135,7 @@ pretty - [cumulative](/playlists/cumulative/7sZbq8QGyMnhKPcLJvCUFD.md) - [plain]
 | 125 | [Pull Me Down](https://open.spotify.com/track/3ysFjthEQXXmFsf2CHYt2o) | [CERES](https://open.spotify.com/artist/32kPQzj1rk4nnGIIJpIUic), [TAME](https://open.spotify.com/artist/4XVJFkO6gIO0LfchyJnP1r) | [Pull Me Down](https://open.spotify.com/album/1szGUtIYKcUTupTyAlKSvg) | 2:06 |
 | 126 | [Gamble](https://open.spotify.com/track/2QgfKQW5j8SFnRuqNwMfuE) | [Rameses B](https://open.spotify.com/artist/06EfEcjc0vdvI6VNL0soIO), [eerie](https://open.spotify.com/artist/34Ms8SDF1EGvcSULOKjgaV) | [Gamble](https://open.spotify.com/album/0awmZjIkNdatJWQICueKsB) | 2:24 |
 | 127 | [Recall \- Remix](https://open.spotify.com/track/2rBNXaopVw8ixHcQnvIgOT) | [gabriawll](https://open.spotify.com/artist/5jMwLnp7dI0H2YFvXpCaMH) | [Recall \(Alternate Versions\)](https://open.spotify.com/album/51fAo0jjuzLclbM1VGKAKH) | 2:07 |
-| 128 | [Savannah 2026 \- Japanese Version](https://open.spotify.com/track/1OQFq2EHr4tjLsJF6IaKWg) | [Diviners](https://open.spotify.com/artist/22lnnGKlaDxk8sfzCNRJuA), [れん](https://open.spotify.com/artist/2Hf3gzOBTpBaL0SqyPjX8m) | [Savannah 2026 \(Japanese Version\)](https://open.spotify.com/album/2e07qaqjNokyuGhUc1aSmF) | 3:10 |
+| 128 | [Savannah 2026 \- Japanese Version](https://open.spotify.com/track/1OQFq2EHr4tjLsJF6IaKWg) | [Diviners](https://open.spotify.com/artist/22lnnGKlaDxk8sfzCNRJuA), [五鳥 蓮](https://open.spotify.com/artist/2Hf3gzOBTpBaL0SqyPjX8m) | [Savannah 2026 \(Japanese Version\)](https://open.spotify.com/album/2e07qaqjNokyuGhUc1aSmF) | 3:10 |
 | 129 | [PRETEND](https://open.spotify.com/track/2TCakdqhxjNeQ9zLskVGSd) | [RezaDead](https://open.spotify.com/artist/0x9bzpifUdZFBQw7R1UWPT), [prodcrucial](https://open.spotify.com/artist/0EDZR0iQpx69eoXs1ETZC0) | [PRETEND](https://open.spotify.com/album/3m8iVraaWeu5x0aVLHog9f) | 1:44 |
 | 130 | [Nervous](https://open.spotify.com/track/3Ded5FbpzJYQ7G9WRv0iZv) | [Sean Pitaro](https://open.spotify.com/artist/70Jj7g4luHdokdNJXizH0W) | [Nervous](https://open.spotify.com/album/0UnQYyptoOifva5zrEwTI7) | 2:25 |
 | 131 | [Feel Good Funk](https://open.spotify.com/track/2jElfWdcul95hdywpEcCkM) | [Syn Cole](https://open.spotify.com/artist/6i1GVNJCyyssRwXmnaeEFH), [Nakama](https://open.spotify.com/artist/1kd6WqngBvP0Vthu1sGI0j) | [Feel Good Funk](https://open.spotify.com/album/3t4mt4bgAc6MpkIemI7gSf) | 1:36 |

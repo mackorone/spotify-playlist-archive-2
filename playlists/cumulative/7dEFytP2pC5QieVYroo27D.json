@@ -969,6 +969,32 @@
     },
     {
       "album": {
+        "name": "Mr. Lonely (umemurashuri & Kenta Remix)",
+        "url": "https://open.spotify.com/album/3HlZdiJTEUWXmGQ7EIDHl0"
+      },
+      "artists": [
+        {
+          "name": "CrowsAlive",
+          "url": "https://open.spotify.com/artist/0BtSmHZCyI4mWMcBZXezUV"
+        },
+        {
+          "name": "Kenta",
+          "url": "https://open.spotify.com/artist/5APIjiFxn8gyTmWcOnVgV2"
+        },
+        {
+          "name": "umemurashuri",
+          "url": "https://open.spotify.com/artist/0pn4jwrplqUgHdua0cStX6"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230909,
+      "name": "Mr. Lonely - umemurashuri & Kenta Remix",
+      "url": "https://open.spotify.com/track/3saLG7jrUIkBLlPBXhaBSg"
+    },
+    {
+      "album": {
         "name": "Nightlight Boy",
         "url": "https://open.spotify.com/album/1BTVLupPfQH421Yl8kECKn"
       },

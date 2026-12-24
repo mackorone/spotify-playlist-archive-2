@@ -4,7 +4,7 @@
 
 > For those who like a little bit of coffee with their Jesus.
 
-639 songs - 1 day 15 hr 27 min
+640 songs - 1 day 15 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -95,7 +95,7 @@
 | [Call on Your Name](https://open.spotify.com/track/11uopkJGlq3ur9GZIeI7qE) | [Elle Limebear](https://open.spotify.com/artist/7MCV4p3QmcYDMTfiE0ZWMD) | [Call on Your Name](https://open.spotify.com/album/1eW4OSXW82QK5ckhxZriYQ) | 5:09 | 2020-08-31 | 2024-06-24 |
 | [Called My Name](https://open.spotify.com/track/5Lf8ghjxSHI29R4LnlQqVa) | [Munn](https://open.spotify.com/artist/3cKS6z9VNfN9u5ZyNiph4l), [Dylan Stiles](https://open.spotify.com/artist/4qpXsbG051Mn4vXWHBcXij) | [Called My Name](https://open.spotify.com/album/37rU2RlGc5BwQ96dM4quFL) | 2:48 | 2026-07-29 |  |
 | [Calling Me Home](https://open.spotify.com/track/6M31tD9sFCe7Myvo3iQHJZ) | [Dâmares Gomes](https://open.spotify.com/artist/5vH1WRgVmc2mwF0iXgOibC) | [Calling Me Home](https://open.spotify.com/album/1Q8ZPBPyPK1Kz3jDVb04Ru) | 3:00 | 2025-08-06 | 2026-07-30 |
-| [can we go back?](https://open.spotify.com/track/1sFe6QY3NKZyithQsM8p34) | [Shaylee Simeone](https://open.spotify.com/artist/0gp2s7j9MdVVkcu7UIfpHQ), [Savannah Locke](https://open.spotify.com/artist/0GGJB62JqywhEnwBPGwOGb) | [can we go back?](https://open.spotify.com/album/5EVAsySKxqcy4FbJ2fnuDU) | 4:06 | 2026-12-07 |  |
+| [can we go back?](https://open.spotify.com/track/1sFe6QY3NKZyithQsM8p34) | [Shaylee Simeone](https://open.spotify.com/artist/0gp2s7j9MdVVkcu7UIfpHQ), [Savannah Locke](https://open.spotify.com/artist/0GGJB62JqywhEnwBPGwOGb) | [can we go back?](https://open.spotify.com/album/5EVAsySKxqcy4FbJ2fnuDU) | 4:06 | 2026-12-07 | 2026-12-24 |
 | [Can You Tell](https://open.spotify.com/track/3RUd4bwwIF0hZFFwC6O0su) | [Kaelob Mecum](https://open.spotify.com/artist/0Mz8GEgLhb3heEDpRTtnr4), [Caylie Bryant](https://open.spotify.com/artist/7kvngYXa2bVPZt0fOT2r7O) | [Can You Tell](https://open.spotify.com/album/4y4tKRrEJQwofQGhLW7K8H) | 3:16 | 2026-12-07 |  |
 | [Can't Break Me](https://open.spotify.com/track/5T3xgaE0nlt9Qsh9gYt6wi) | [Loyalty Is Timeless](https://open.spotify.com/artist/4nrLoDjMYktNRjtdGqfB9W) | [The Message](https://open.spotify.com/album/57Q66hQZ53YKKTiyB8bAKG) | 2:50 | 2026-07-29 | 2026-12-08 |
 | [Can’t Keep A Secret](https://open.spotify.com/track/6YiUHNjJDJaAJCBaBG0lBZ) | [Amanda Nolan](https://open.spotify.com/artist/1M62wAGkipCrvniBF6ZCa8) | [Can’t Keep A Secret](https://open.spotify.com/album/1aKlGxC90P7YDKJfYAat5Y) | 2:30 | 2026-03-23 | 2026-07-30 |
@@ -371,6 +371,7 @@
 | [More Than Anything](https://open.spotify.com/track/6EDa0a42UOJHgcy4WIqwMY) | [Vineyard Worship](https://open.spotify.com/artist/7cvnCTBvMm6OvTutfCpxjL), [Samuel Lane](https://open.spotify.com/artist/7gjXbYoKHoNcdxVCBWpEKo) | [More Than Anything](https://open.spotify.com/album/0XZ65qQkiiz1TMDkZAsm92) | 7:17 | 2020-08-31 | 2025-10-11 |
 | [More Than Anything](https://open.spotify.com/track/7i0MfRdyGrNddq0H1dqSHR) | [Vineyard Worship](https://open.spotify.com/artist/7cvnCTBvMm6OvTutfCpxjL), [Samuel Lane](https://open.spotify.com/artist/7gjXbYoKHoNcdxVCBWpEKo) | [Here](https://open.spotify.com/album/2KA8x4fFCG9HGhmFszrorh) | 7:17 | 2020-08-31 | 2024-04-19 |
 | [More Than Enough \- Stripped Down](https://open.spotify.com/track/72eWVAzxNLrduXEThcHS9r) | [CèJae](https://open.spotify.com/artist/15AlBadiR2gLPibtqELUH3) | [More Than Enough \(Stripped Down\)](https://open.spotify.com/album/7wPGyBG4GKS2YfRZd6yMsT) | 2:52 | 2025-10-10 | 2026-07-13 |
+| [Mothers Womb](https://open.spotify.com/track/0v7tqM086OM3qguLPv79Zl) | [ALTAR POETRY](https://open.spotify.com/artist/3c1TfhJzB4ZYEiaWQPRNdv), [Cory Simon](https://open.spotify.com/artist/3cotWBCaWoM2BIG24Dy1f6), [Kelly B.](https://open.spotify.com/artist/2NoppAhDqgz87PiUyV3tte) | [Mothers Womb](https://open.spotify.com/album/6IWdFdH83oYb9L2sSMLvvb) | 4:36 | 2026-12-07 |  |
 | [MR\. JESUS](https://open.spotify.com/track/5JHNROLLIK63ftUgp24Nwh) | [Bridge Music](https://open.spotify.com/artist/2dlCuzBPpSIeyY4ZCJBKGS), [Reggie Dartey](https://open.spotify.com/artist/2hDO9Hvuh8vrSCYm3yRBui), [Eben](https://open.spotify.com/artist/0RiFbgEIISn8DwOutzHis1) | [MR\. JESUS](https://open.spotify.com/album/0fK4QeHvamWjrI766mfg4Z) | 2:23 | 2026-04-17 | 2026-07-30 |
 | [My Forever](https://open.spotify.com/track/1R8I3H65pxDY4t9ujP0huO) | [Sal Ly](https://open.spotify.com/artist/0FozbkkgjGS40HDmqhC5WZ) | [My Forever](https://open.spotify.com/album/3tTVKzLEPClBY7e4TT1RP6) | 4:09 | 2026-12-07 |  |
 | [my love](https://open.spotify.com/track/19aX2kum5XVr26sv4lGrPm) | [Cade Biers](https://open.spotify.com/artist/4s8x6Fq67IQGuLVQUYUuPj) | [my love](https://open.spotify.com/album/2ZMgGsefNIyIktAkNDCzZS) | 3:16 | 2026-07-29 |  |

@@ -203,6 +203,24 @@
     },
     {
       "album": {
+        "name": "Ressed / Falter",
+        "url": "https://open.spotify.com/album/2W5eUJfrd2nPwhFUM2Fq9q"
+      },
+      "artists": [
+        {
+          "name": "GB",
+          "url": "https://open.spotify.com/artist/4YMJGenzGCHYz30PRdTJP8"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180624,
+      "name": "4",
+      "url": "https://open.spotify.com/track/5ss7Pv4U9LddFAiBhqa7dQ"
+    },
+    {
+      "album": {
         "name": "HOPELESSNESS",
         "url": "https://open.spotify.com/album/6zrFK6ltxpZZ0HmMgfOwbw"
       },
@@ -15804,6 +15822,24 @@
       "duration_ms": 260015,
       "name": "Snow",
       "url": "https://open.spotify.com/track/2YBkUWb9FVtP0QU9FX0lUl"
+    },
+    {
+      "album": {
+        "name": "Here I Go Again On My Own",
+        "url": "https://open.spotify.com/album/5qKWWoTkFPxQxva9ol0E3x"
+      },
+      "artists": [
+        {
+          "name": "The Remote Viewer",
+          "url": "https://open.spotify.com/artist/4T5BYqlzFmS2stSqawIeco"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179973,
+      "name": "Snow It Falls On",
+      "url": "https://open.spotify.com/track/0Cabsp1VdA7SWNOgWPbKW3"
     },
     {
       "album": {

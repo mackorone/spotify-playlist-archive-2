@@ -1,12 +1,12 @@
 {
   "description": "The best new AUS & NZ Rap. Cover: Youngn Lipz",
-  "num_followers": 142681,
+  "num_followers": 142677,
   "original_name": "Local Hype",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAH0ED5kjISusTGT7mKdayZl/BpbC",
+  "snapshot_id": "AAAAAKusmitNfPuTyI3UYOTW5mYZZdL9",
   "tracks": [
     {
       "added_at": "2026-10-08 13:01:08",
@@ -41,6 +41,38 @@
       "url": "https://open.spotify.com/track/1mUJ0kk0U5qeMY4PO1kTv0"
     },
     {
+      "added_at": "2026-11-05 13:00:16",
+      "album": {
+        "name": "Balance",
+        "url": "https://open.spotify.com/album/7vRrWAQVo694dxrzaXCJAT"
+      },
+      "artists": [
+        {
+          "name": "Hooligan Hefs",
+          "url": "https://open.spotify.com/artist/1VXE1xqGNlT9HG6TcjpQ9I"
+        }
+      ],
+      "duration_ms": 122890,
+      "name": "Balance",
+      "url": "https://open.spotify.com/track/0ePDhKFen59WuvDXOD6mVf"
+    },
+    {
+      "added_at": "2026-10-15 13:00:38",
+      "album": {
+        "name": "Effortless",
+        "url": "https://open.spotify.com/album/5aetSrrhTetpi8jXtxpcaW"
+      },
+      "artists": [
+        {
+          "name": "Kerser",
+          "url": "https://open.spotify.com/artist/6aZHwfhoXFdJJvZdijsmy7"
+        }
+      ],
+      "duration_ms": 245142,
+      "name": "Effortless",
+      "url": "https://open.spotify.com/track/5O3wwWyc6xJKJpCdyOge1R"
+    },
+    {
       "added_at": "2026-10-08 13:01:08",
       "album": {
         "name": "Lethal",
@@ -73,42 +105,6 @@
       "url": "https://open.spotify.com/track/500g5HAVcbzzB8VUo4yX21"
     },
     {
-      "added_at": "2026-12-18 03:41:50",
-      "album": {
-        "name": "surfcloud",
-        "url": "https://open.spotify.com/album/3615t4I8MTTP37TrLmJ3zy"
-      },
-      "artists": [
-        {
-          "name": "Cult Sh\u03c6tta",
-          "url": "https://open.spotify.com/artist/3kjbXyjmFY15U6cCclZL3P"
-        },
-        {
-          "name": "DON!",
-          "url": "https://open.spotify.com/artist/6o6tpGl2HzLCQ0hGdRndQ5"
-        }
-      ],
-      "duration_ms": 109649,
-      "name": "wedlock",
-      "url": "https://open.spotify.com/track/3TqqKUoNVI3aytLsWqchiV"
-    },
-    {
-      "added_at": "2026-10-15 13:00:38",
-      "album": {
-        "name": "Effortless",
-        "url": "https://open.spotify.com/album/5aetSrrhTetpi8jXtxpcaW"
-      },
-      "artists": [
-        {
-          "name": "Kerser",
-          "url": "https://open.spotify.com/artist/6aZHwfhoXFdJJvZdijsmy7"
-        }
-      ],
-      "duration_ms": 245142,
-      "name": "Effortless",
-      "url": "https://open.spotify.com/track/5O3wwWyc6xJKJpCdyOge1R"
-    },
-    {
       "added_at": "2026-12-10 13:00:27",
       "album": {
         "name": "The Proctor 2021 (5th Anniversary)",
@@ -123,22 +119,6 @@
       "duration_ms": 221305,
       "name": "Have Me - Bonus Track",
       "url": "https://open.spotify.com/track/43tUfYq9cTdU3ewAGFu4Hh"
-    },
-    {
-      "added_at": "2026-11-05 13:00:16",
-      "album": {
-        "name": "Balance",
-        "url": "https://open.spotify.com/album/7vRrWAQVo694dxrzaXCJAT"
-      },
-      "artists": [
-        {
-          "name": "Hooligan Hefs",
-          "url": "https://open.spotify.com/artist/1VXE1xqGNlT9HG6TcjpQ9I"
-        }
-      ],
-      "duration_ms": 122890,
-      "name": "Balance",
-      "url": "https://open.spotify.com/track/0ePDhKFen59WuvDXOD6mVf"
     },
     {
       "added_at": "2026-11-05 13:00:16",
@@ -191,6 +171,26 @@
       "duration_ms": 268581,
       "name": "OLD NEWS",
       "url": "https://open.spotify.com/track/7cXnNEJKqMepBEH8D2Eq6C"
+    },
+    {
+      "added_at": "2026-12-18 03:41:50",
+      "album": {
+        "name": "surfcloud",
+        "url": "https://open.spotify.com/album/3615t4I8MTTP37TrLmJ3zy"
+      },
+      "artists": [
+        {
+          "name": "Cult Sh\u03c6tta",
+          "url": "https://open.spotify.com/artist/3kjbXyjmFY15U6cCclZL3P"
+        },
+        {
+          "name": "DON!",
+          "url": "https://open.spotify.com/artist/6o6tpGl2HzLCQ0hGdRndQ5"
+        }
+      ],
+      "duration_ms": 109649,
+      "name": "wedlock",
+      "url": "https://open.spotify.com/track/3TqqKUoNVI3aytLsWqchiV"
     },
     {
       "added_at": "2026-12-17 13:00:41",
@@ -309,22 +309,6 @@
       "url": "https://open.spotify.com/track/0RDFwdaqjGfl4TclZssohw"
     },
     {
-      "added_at": "2026-12-10 13:00:27",
-      "album": {
-        "name": "Nation",
-        "url": "https://open.spotify.com/album/3xQrZHRnFkbD4mA7ZLBnql"
-      },
-      "artists": [
-        {
-          "name": "Miko Mal",
-          "url": "https://open.spotify.com/artist/1Eb4Yx0nxEYO46IwWAqLM7"
-        }
-      ],
-      "duration_ms": 100000,
-      "name": "Nation",
-      "url": "https://open.spotify.com/track/0c6sm0yjHlvJ9Q9r3ThwmQ"
-    },
-    {
       "added_at": "2026-11-26 13:00:21",
       "album": {
         "name": "Flow At?",
@@ -345,20 +329,20 @@
       "url": "https://open.spotify.com/track/3052KVfZeDRxZ0626RtUux"
     },
     {
-      "added_at": "2026-12-10 13:00:27",
+      "added_at": "2026-11-05 13:00:16",
       "album": {
-        "name": "SO COOL!",
-        "url": "https://open.spotify.com/album/2i9eDudEOXKJpHEHDIbzw5"
+        "name": "Never Fall",
+        "url": "https://open.spotify.com/album/5W0yszAU9LDezojYkaIY0u"
       },
       "artists": [
         {
-          "name": "thatboykwame",
-          "url": "https://open.spotify.com/artist/5ywIxMaX80lDjSzzj7wqto"
+          "name": "The 046",
+          "url": "https://open.spotify.com/artist/0rJUZobNG4r8bsot6DiF8g"
         }
       ],
-      "duration_ms": 86245,
-      "name": "SO COOL!",
-      "url": "https://open.spotify.com/track/2qciO5cfMVv47n2s8ydIaN"
+      "duration_ms": 164578,
+      "name": "Never Fall",
+      "url": "https://open.spotify.com/track/0twsKg9A3nrBiRVH1S4G5K"
     },
     {
       "added_at": "2026-11-05 13:00:16",
@@ -417,52 +401,52 @@
       "url": "https://open.spotify.com/track/7ynnIE2JkTcPfpWaH1DxMy"
     },
     {
-      "added_at": "2026-12-03 13:00:39",
+      "added_at": "2026-12-10 13:00:27",
       "album": {
-        "name": "Lame",
-        "url": "https://open.spotify.com/album/5GE5DcfmotleTv5I6aOPrB"
+        "name": "Nation",
+        "url": "https://open.spotify.com/album/3xQrZHRnFkbD4mA7ZLBnql"
       },
       "artists": [
         {
-          "name": "Scan00",
-          "url": "https://open.spotify.com/artist/6FEBSjvekMMIvlTjreV3rd"
-        },
-        {
-          "name": ".cutspace",
-          "url": "https://open.spotify.com/artist/2m4VJTsvqmF14oRsPaBm3E"
-        },
-        {
-          "name": "chinapoet",
-          "url": "https://open.spotify.com/artist/0sGxcnS5CqaIqPohP9Cgy7"
+          "name": "Miko Mal",
+          "url": "https://open.spotify.com/artist/1Eb4Yx0nxEYO46IwWAqLM7"
         }
       ],
-      "duration_ms": 146346,
-      "name": "Lame",
-      "url": "https://open.spotify.com/track/7zkY9GC51vDx4b2pLEIQzu"
+      "duration_ms": 100000,
+      "name": "Nation",
+      "url": "https://open.spotify.com/track/0c6sm0yjHlvJ9Q9r3ThwmQ"
     },
     {
-      "added_at": "2026-12-04 01:22:57",
+      "added_at": "2026-12-10 22:28:28",
       "album": {
-        "name": "Fortitude Gully",
-        "url": "https://open.spotify.com/album/4jYNXCrLVTNwkUbhr6Dl3m"
+        "name": "Yeah, and then you wake up:",
+        "url": "https://open.spotify.com/album/2bLdoFbbjwQ22ZWV7Wk3oe"
       },
       "artists": [
         {
-          "name": "the browns",
-          "url": "https://open.spotify.com/artist/5R9WQFD2wG71yiC7lhKzmb"
-        },
-        {
-          "name": "aywy",
-          "url": "https://open.spotify.com/artist/6r38VaW3wElzmIlJ69Cz2L"
-        },
-        {
-          "name": "L-FRESH The LION",
-          "url": "https://open.spotify.com/artist/1pWigxBjUwEk9xH0Ks1r8L"
+          "name": "Isaac Puerile",
+          "url": "https://open.spotify.com/artist/0aH9E0OKr6OeB4x4azs6X4"
         }
       ],
-      "duration_ms": 163404,
-      "name": "Fortitude Gully",
-      "url": "https://open.spotify.com/track/1NRCRncLNmFb38JTBGtbbj"
+      "duration_ms": 162181,
+      "name": "elephant",
+      "url": "https://open.spotify.com/track/0L0J3QYWVoplmJPwVhocIW"
+    },
+    {
+      "added_at": "2026-12-10 13:00:27",
+      "album": {
+        "name": "SO COOL!",
+        "url": "https://open.spotify.com/album/2i9eDudEOXKJpHEHDIbzw5"
+      },
+      "artists": [
+        {
+          "name": "thatboykwame",
+          "url": "https://open.spotify.com/artist/5ywIxMaX80lDjSzzj7wqto"
+        }
+      ],
+      "duration_ms": 86245,
+      "name": "SO COOL!",
+      "url": "https://open.spotify.com/track/2qciO5cfMVv47n2s8ydIaN"
     },
     {
       "added_at": "2026-11-26 13:00:21",
@@ -521,6 +505,30 @@
       "url": "https://open.spotify.com/track/2zrn5j6m5RyCI8P5aCWZdh"
     },
     {
+      "added_at": "2026-12-03 13:00:39",
+      "album": {
+        "name": "Lame",
+        "url": "https://open.spotify.com/album/5GE5DcfmotleTv5I6aOPrB"
+      },
+      "artists": [
+        {
+          "name": "Scan00",
+          "url": "https://open.spotify.com/artist/6FEBSjvekMMIvlTjreV3rd"
+        },
+        {
+          "name": ".cutspace",
+          "url": "https://open.spotify.com/artist/2m4VJTsvqmF14oRsPaBm3E"
+        },
+        {
+          "name": "chinapoet",
+          "url": "https://open.spotify.com/artist/0sGxcnS5CqaIqPohP9Cgy7"
+        }
+      ],
+      "duration_ms": 146346,
+      "name": "Lame",
+      "url": "https://open.spotify.com/track/7zkY9GC51vDx4b2pLEIQzu"
+    },
+    {
       "added_at": "2026-11-12 13:00:20",
       "album": {
         "name": "SILLY (feat. Sez on the beat)",
@@ -557,6 +565,30 @@
       "url": "https://open.spotify.com/track/4r9z1Ap7vTvvY50ZA1VX3b"
     },
     {
+      "added_at": "2026-12-04 01:22:57",
+      "album": {
+        "name": "Fortitude Gully",
+        "url": "https://open.spotify.com/album/4jYNXCrLVTNwkUbhr6Dl3m"
+      },
+      "artists": [
+        {
+          "name": "the browns",
+          "url": "https://open.spotify.com/artist/5R9WQFD2wG71yiC7lhKzmb"
+        },
+        {
+          "name": "aywy",
+          "url": "https://open.spotify.com/artist/6r38VaW3wElzmIlJ69Cz2L"
+        },
+        {
+          "name": "L-FRESH The LION",
+          "url": "https://open.spotify.com/artist/1pWigxBjUwEk9xH0Ks1r8L"
+        }
+      ],
+      "duration_ms": 163404,
+      "name": "Fortitude Gully",
+      "url": "https://open.spotify.com/track/1NRCRncLNmFb38JTBGtbbj"
+    },
+    {
       "added_at": "2026-10-08 13:01:08",
       "album": {
         "name": "Crossed Out",
@@ -587,22 +619,6 @@
       "duration_ms": 158000,
       "name": "WATCH OUT",
       "url": "https://open.spotify.com/track/1W6HoP2xEjo0azvDAhlCnf"
-    },
-    {
-      "added_at": "2026-11-05 13:00:16",
-      "album": {
-        "name": "Never Fall",
-        "url": "https://open.spotify.com/album/5W0yszAU9LDezojYkaIY0u"
-      },
-      "artists": [
-        {
-          "name": "The 046",
-          "url": "https://open.spotify.com/artist/0rJUZobNG4r8bsot6DiF8g"
-        }
-      ],
-      "duration_ms": 164578,
-      "name": "Never Fall",
-      "url": "https://open.spotify.com/track/0twsKg9A3nrBiRVH1S4G5K"
     },
     {
       "added_at": "2026-11-19 13:00:36",
@@ -643,6 +659,22 @@
       "duration_ms": 196098,
       "name": "GOBSMACKED",
       "url": "https://open.spotify.com/track/6RMjFU9FW5rlIwERCcxSsh"
+    },
+    {
+      "added_at": "2026-10-08 13:01:08",
+      "album": {
+        "name": "HIM",
+        "url": "https://open.spotify.com/album/3y2v2sPbg91vGzTcXrTX8r"
+      },
+      "artists": [
+        {
+          "name": "ONEFOUR",
+          "url": "https://open.spotify.com/artist/6kQfGeicc9EiQMzAYX0f9U"
+        }
+      ],
+      "duration_ms": 172444,
+      "name": "HIM",
+      "url": "https://open.spotify.com/track/3nIZYfa1Ij4XrarJd1TNXP"
     },
     {
       "added_at": "2026-12-03 13:00:39",
@@ -721,22 +753,6 @@
       "url": "https://open.spotify.com/track/0EhUI0dqaWqyLs67Hk05IQ"
     },
     {
-      "added_at": "2026-12-10 22:28:28",
-      "album": {
-        "name": "Yeah, and then you wake up:",
-        "url": "https://open.spotify.com/album/2bLdoFbbjwQ22ZWV7Wk3oe"
-      },
-      "artists": [
-        {
-          "name": "Isaac Puerile",
-          "url": "https://open.spotify.com/artist/0aH9E0OKr6OeB4x4azs6X4"
-        }
-      ],
-      "duration_ms": 162181,
-      "name": "elephant",
-      "url": "https://open.spotify.com/track/0L0J3QYWVoplmJPwVhocIW"
-    },
-    {
       "added_at": "2026-11-12 13:00:20",
       "album": {
         "name": "meditate",
@@ -805,22 +821,6 @@
       "url": "https://open.spotify.com/track/43cVCCCCtgbHkS1HwCcx6O"
     },
     {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
-        "name": "HIM",
-        "url": "https://open.spotify.com/album/3y2v2sPbg91vGzTcXrTX8r"
-      },
-      "artists": [
-        {
-          "name": "ONEFOUR",
-          "url": "https://open.spotify.com/artist/6kQfGeicc9EiQMzAYX0f9U"
-        }
-      ],
-      "duration_ms": 172444,
-      "name": "HIM",
-      "url": "https://open.spotify.com/track/3nIZYfa1Ij4XrarJd1TNXP"
-    },
-    {
       "added_at": "2026-12-03 13:00:39",
       "album": {
         "name": "CHOSEN",
@@ -871,6 +871,22 @@
       "duration_ms": 206571,
       "name": "punch drunk love",
       "url": "https://open.spotify.com/track/6i3xar4oEfBPgmTS8GYaoG"
+    },
+    {
+      "added_at": "2026-10-08 13:01:08",
+      "album": {
+        "name": "Down Under",
+        "url": "https://open.spotify.com/album/5umHYBfJAjay2kclXZaO1e"
+      },
+      "artists": [
+        {
+          "name": "Youngn Lipz",
+          "url": "https://open.spotify.com/artist/36PxHmbx5QrRTpuCaw4FuV"
+        }
+      ],
+      "duration_ms": 131223,
+      "name": "Down Under",
+      "url": "https://open.spotify.com/track/0pix73eaOwBURno4UHghTW"
     },
     {
       "added_at": "2026-11-26 13:00:21",
@@ -1045,22 +1061,6 @@
       "url": "https://open.spotify.com/track/2NVGfu0uZEd2yVUQGXnIGx"
     },
     {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
-        "name": "Down Under",
-        "url": "https://open.spotify.com/album/5umHYBfJAjay2kclXZaO1e"
-      },
-      "artists": [
-        {
-          "name": "Youngn Lipz",
-          "url": "https://open.spotify.com/artist/36PxHmbx5QrRTpuCaw4FuV"
-        }
-      ],
-      "duration_ms": 131223,
-      "name": "Down Under",
-      "url": "https://open.spotify.com/track/0pix73eaOwBURno4UHghTW"
-    },
-    {
       "added_at": "2026-11-05 13:00:16",
       "album": {
         "name": "EXTRAORDINARY",
@@ -1225,6 +1225,26 @@
       "url": "https://open.spotify.com/track/6k15cYdLOjmEMSWHHCArUj"
     },
     {
+      "added_at": "2026-10-08 13:01:08",
+      "album": {
+        "name": "devil instead (feat. ChillinIt)",
+        "url": "https://open.spotify.com/album/6qIpBkPE2MCxy8PhfPwv3X"
+      },
+      "artists": [
+        {
+          "name": "Jet Walker",
+          "url": "https://open.spotify.com/artist/4warK7747ZZIvygZIzEVN7"
+        },
+        {
+          "name": "Chillinit",
+          "url": "https://open.spotify.com/artist/5TUXXyB6ZKCdd0vQx6yR2J"
+        }
+      ],
+      "duration_ms": 162880,
+      "name": "devil instead (feat. ChillinIt)",
+      "url": "https://open.spotify.com/track/3SYFfi3z24JxNdrPd84i7u"
+    },
+    {
       "added_at": "2026-11-05 13:00:16",
       "album": {
         "name": "CBA",
@@ -1369,26 +1389,6 @@
       "url": "https://open.spotify.com/track/2ndsnYzWDhP1wDm6WrGWQJ"
     },
     {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
-        "name": "devil instead (feat. ChillinIt)",
-        "url": "https://open.spotify.com/album/6qIpBkPE2MCxy8PhfPwv3X"
-      },
-      "artists": [
-        {
-          "name": "Jet Walker",
-          "url": "https://open.spotify.com/artist/4warK7747ZZIvygZIzEVN7"
-        },
-        {
-          "name": "Chillinit",
-          "url": "https://open.spotify.com/artist/5TUXXyB6ZKCdd0vQx6yR2J"
-        }
-      ],
-      "duration_ms": 162880,
-      "name": "devil instead (feat. ChillinIt)",
-      "url": "https://open.spotify.com/track/3SYFfi3z24JxNdrPd84i7u"
-    },
-    {
       "added_at": "2026-11-05 13:00:16",
       "album": {
         "name": "EAST OF THE SUN",
@@ -1403,6 +1403,22 @@
       "duration_ms": 97296,
       "name": "Halo 3",
       "url": "https://open.spotify.com/track/7lilWMb2ZZtndaqQ8b1hQz"
+    },
+    {
+      "added_at": "2026-10-08 13:01:08",
+      "album": {
+        "name": "F*CK YOURSELF FREESTYLE",
+        "url": "https://open.spotify.com/album/3S2Estfuhrn3wOiX5MOaN3"
+      },
+      "artists": [
+        {
+          "name": "YNG Martyr",
+          "url": "https://open.spotify.com/artist/357dDcxIE2hkKGn03PClIF"
+        }
+      ],
+      "duration_ms": 232087,
+      "name": "F*CK YOURSELF FREESTYLE",
+      "url": "https://open.spotify.com/track/7qn8jPsr9LLXEdZjSZPKDP"
     },
     {
       "added_at": "2026-10-08 13:01:08",
@@ -1555,22 +1571,6 @@
     {
       "added_at": "2026-10-08 13:01:08",
       "album": {
-        "name": "F*CK YOURSELF FREESTYLE",
-        "url": "https://open.spotify.com/album/3S2Estfuhrn3wOiX5MOaN3"
-      },
-      "artists": [
-        {
-          "name": "YNG Martyr",
-          "url": "https://open.spotify.com/artist/357dDcxIE2hkKGn03PClIF"
-        }
-      ],
-      "duration_ms": 232087,
-      "name": "F*CK YOURSELF FREESTYLE",
-      "url": "https://open.spotify.com/track/7qn8jPsr9LLXEdZjSZPKDP"
-    },
-    {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
         "name": "Blue",
         "url": "https://open.spotify.com/album/3hUrvTpfo0EuaMW2XWtUAM"
       },
@@ -1587,6 +1587,26 @@
       "duration_ms": 144911,
       "name": "Blue",
       "url": "https://open.spotify.com/track/0NowSHIyFaQLeFWhE2Aiij"
+    },
+    {
+      "added_at": "2026-10-08 13:01:08",
+      "album": {
+        "name": "Thug like me",
+        "url": "https://open.spotify.com/album/1kG3r2LtTVqf5x97TQWLCO"
+      },
+      "artists": [
+        {
+          "name": "Stallyano",
+          "url": "https://open.spotify.com/artist/6K0zfmmgJ0PxQ1PUpRMtot"
+        },
+        {
+          "name": "Mista LT",
+          "url": "https://open.spotify.com/artist/297Nn16JjUcYBY47isCGHR"
+        }
+      ],
+      "duration_ms": 140322,
+      "name": "Thug like me",
+      "url": "https://open.spotify.com/track/6zTL4nbyPzJzC5DlzvTIv1"
     },
     {
       "added_at": "2026-10-08 13:01:08",
@@ -1739,26 +1759,6 @@
       "duration_ms": 156194,
       "name": "BUNUBA BABY",
       "url": "https://open.spotify.com/track/7vJWLvuDuXDd9hK0eGjgKT"
-    },
-    {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
-        "name": "Thug like me",
-        "url": "https://open.spotify.com/album/1kG3r2LtTVqf5x97TQWLCO"
-      },
-      "artists": [
-        {
-          "name": "Stallyano",
-          "url": "https://open.spotify.com/artist/6K0zfmmgJ0PxQ1PUpRMtot"
-        },
-        {
-          "name": "Mista LT",
-          "url": "https://open.spotify.com/artist/297Nn16JjUcYBY47isCGHR"
-        }
-      ],
-      "duration_ms": 140322,
-      "name": "Thug like me",
-      "url": "https://open.spotify.com/track/6zTL4nbyPzJzC5DlzvTIv1"
     },
     {
       "added_at": "2026-10-08 13:01:08",

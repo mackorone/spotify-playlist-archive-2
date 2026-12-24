@@ -4952,7 +4952,7 @@
       ],
       "date_added": "2025-05-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 180716,
       "name": "Don\u2019t Say You Love Me",
       "url": "https://open.spotify.com/track/27xkOIER6uDLKALIelHylZ"
@@ -10244,7 +10244,7 @@
       ],
       "date_added": "2021-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-23",
+      "date_removed": null,
       "duration_ms": 130973,
       "name": "Jingle Bell Rock",
       "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
@@ -24400,7 +24400,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 251387,
       "name": "\u53ea\u8981\u548c\u4f60\u5728\u4e00\u8d77",
       "url": "https://open.spotify.com/track/6BnnESswToNUBdif5h9aGP"
@@ -29010,7 +29010,7 @@
       ],
       "date_added": "2026-10-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 214200,
       "name": "\u7070\u59d1\u5a18",
       "url": "https://open.spotify.com/track/6VGlD9ot0bY1AeLqA5w0Ps"
@@ -30820,7 +30820,7 @@
       ],
       "date_added": "2025-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 220933,
       "name": "\u803f\u803f\u65bc\u61f7",
       "url": "https://open.spotify.com/track/027DJzimsjm1M1hflEWLnv"
@@ -31218,6 +31218,24 @@
       "duration_ms": 185357,
       "name": "\u842c\u4e00\u4f60\u662f\u500b\u597d\u4eba",
       "url": "https://open.spotify.com/track/6lwMbAQ6RLzlXrX5Zh1rG6"
+    },
+    {
+      "album": {
+        "name": "U 87",
+        "url": "https://open.spotify.com/album/3Y1KyBOAPB5CpPEWAIxbgB"
+      },
+      "artists": [
+        {
+          "name": "Eason Chan",
+          "url": "https://open.spotify.com/artist/2QcZxAgcs2I1q7CtCkl6MI"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 277040,
+      "name": "\u8461\u8404\u6210\u719f\u6642",
+      "url": "https://open.spotify.com/track/3ehzxWtA5tXu8o3zFdhNSq"
     },
     {
       "album": {

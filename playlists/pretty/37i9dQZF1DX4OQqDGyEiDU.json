@@ -1,6 +1,6 @@
 {
   "description": "Explore the current wave of VOCALOID culture. Cover: Sheeno Mirin",
-  "num_followers": 121391,
+  "num_followers": 121396,
   "original_name": "VOCALOID now",
   "owner": {
     "name": "Spotify",
@@ -887,22 +887,6 @@
     {
       "added_at": "2026-12-22 15:00:31",
       "album": {
-        "name": "\u304f\u3089\u3057\u30a2\u30bd\u30fc\u30c8",
-        "url": "https://open.spotify.com/album/15bUakbuDdhL0sHTLsli39"
-      },
-      "artists": [
-        {
-          "name": "\u96fb\u01c2\u9be8",
-          "url": "https://open.spotify.com/artist/6xcEdIK4pJTFHXLyvuUaXm"
-        }
-      ],
-      "duration_ms": 195693,
-      "name": "\u7ae5\u8a71\u306b\u306a\u3063\u305f\u3089\u3044\u3044\u306e\u306b",
-      "url": "https://open.spotify.com/track/0ZWQbOQpHp9UzpduRGfISw"
-    },
-    {
-      "added_at": "2026-12-22 15:00:31",
-      "album": {
         "name": "\u82b1\u3068\u6c34\u98f4\u3001\u6700\u7d42\u96fb\u8eca",
         "url": "https://open.spotify.com/album/5fgdRwwC6kohkB1WMT8QMR"
       },
@@ -919,18 +903,34 @@
     {
       "added_at": "2026-12-22 15:00:31",
       "album": {
-        "name": "\u751f\u304d\u308b",
-        "url": "https://open.spotify.com/album/3lGl6NSRdGA3awMzOhzkBk"
+        "name": "\u304f\u3089\u3057\u30a2\u30bd\u30fc\u30c8",
+        "url": "https://open.spotify.com/album/15bUakbuDdhL0sHTLsli39"
       },
       "artists": [
         {
-          "name": "Siinamota",
-          "url": "https://open.spotify.com/artist/4qfQTMwNNuBKJ4rF9Lo4bD"
+          "name": "\u96fb\u01c2\u9be8",
+          "url": "https://open.spotify.com/artist/6xcEdIK4pJTFHXLyvuUaXm"
         }
       ],
-      "duration_ms": 221500,
-      "name": "\u5c11\u5973A",
-      "url": "https://open.spotify.com/track/2Vqbs0uzYFRVcgsbFzlJ7T"
+      "duration_ms": 195693,
+      "name": "\u7ae5\u8a71\u306b\u306a\u3063\u305f\u3089\u3044\u3044\u306e\u306b",
+      "url": "https://open.spotify.com/track/0ZWQbOQpHp9UzpduRGfISw"
+    },
+    {
+      "added_at": "2026-12-22 15:00:31",
+      "album": {
+        "name": "\u30ed\u30a6\u30ef\u30fc",
+        "url": "https://open.spotify.com/album/47wjnpsptGxku8RY0i8Gup"
+      },
+      "artists": [
+        {
+          "name": "\u306c\u3086\u308a",
+          "url": "https://open.spotify.com/artist/3ZIOAB6YRggYj0LIG6JLXx"
+        }
+      ],
+      "duration_ms": 230000,
+      "name": "\u30ed\u30a6\u30ef\u30fc",
+      "url": "https://open.spotify.com/track/3eIGW5DUVP5zkGFXZSZQ6o"
     }
   ],
   "unique_name": "VOCALOID now",

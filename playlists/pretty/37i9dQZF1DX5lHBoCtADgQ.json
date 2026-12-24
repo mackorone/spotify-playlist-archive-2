@@ -1,6 +1,6 @@
 {
   "description": "Enjoy the folk from Punjab. Cover: Surinder Kaur",
-  "num_followers": 55100,
+  "num_followers": 55119,
   "original_name": "Folk Punjabi",
   "owner": {
     "name": "Spotify",
@@ -699,6 +699,26 @@
     {
       "added_at": "2026-12-18 08:35:16",
       "album": {
+        "name": "Bulleya",
+        "url": "https://open.spotify.com/album/5LfOrNvwxA6uzq3lSxPxct"
+      },
+      "artists": [
+        {
+          "name": "Gary Sidana",
+          "url": "https://open.spotify.com/artist/6u3udaZVm2zdnn2uKlMLXd"
+        },
+        {
+          "name": "DAMAN BEDI",
+          "url": "https://open.spotify.com/artist/3rKcHYVLLjy1xb7pBZ6oSs"
+        }
+      ],
+      "duration_ms": 163764,
+      "name": "Ik Nukta",
+      "url": "https://open.spotify.com/track/4mIvxU55Q2uXi15qShrnqx"
+    },
+    {
+      "added_at": "2026-12-18 08:35:16",
+      "album": {
         "name": "Laung Gawacha",
         "url": "https://open.spotify.com/album/6eciLqlcTTkfXU6p9gB8wa"
       },
@@ -735,26 +755,6 @@
       "duration_ms": 189767,
       "name": "Challa",
       "url": "https://open.spotify.com/track/6kXvZYkGp4dpYOuKfvIEF7"
-    },
-    {
-      "added_at": "2026-12-18 08:35:16",
-      "album": {
-        "name": "Bulleya",
-        "url": "https://open.spotify.com/album/5LfOrNvwxA6uzq3lSxPxct"
-      },
-      "artists": [
-        {
-          "name": "Gary Sidana",
-          "url": "https://open.spotify.com/artist/6u3udaZVm2zdnn2uKlMLXd"
-        },
-        {
-          "name": "DAMAN BEDI",
-          "url": "https://open.spotify.com/artist/3rKcHYVLLjy1xb7pBZ6oSs"
-        }
-      ],
-      "duration_ms": 163764,
-      "name": "Ik Nukta",
-      "url": "https://open.spotify.com/track/4mIvxU55Q2uXi15qShrnqx"
     },
     {
       "added_at": "2026-12-18 08:35:16",

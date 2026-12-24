@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnW46G73SM.md) - [plain]
 
 > شجّع المنتَج المحلي\. الغلاف: رحال
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,192 likes - 99 songs - 4 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,196 likes - 99 songs - 4 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnW46G73SM.md) - [plain]
 | 10 | [DAYE3](https://open.spotify.com/track/17jpXqiNjB28XcHS33RWOX) | [Abdullah Aley](https://open.spotify.com/artist/3HQOgLwtrDCeY7OAnfsI2Y), [TOTTI](https://open.spotify.com/artist/6sm3nTKVNrdKN3iAo73oda) | [DAYE3](https://open.spotify.com/album/2IMQhLSi9iVsXRUDyVsUAs) | 3:32 |
 | 11 | [يا روح \- تتر مسلسل عنبر الموت](https://open.spotify.com/track/1zERa6ala2Ibd4QTipiHo6) | [Mina Samy](https://open.spotify.com/artist/6b2YMk5FFcYt1dVVpjl2oQ), [Nagham Saleh](https://open.spotify.com/artist/0wrEkzmsrMABB9Kd3IBuuL) | [يا روح \- تتر مسلسل عنبر الموت](https://open.spotify.com/album/2jA18tDla1n5yNwPFvFMOs) | 2:02 |
 | 12 | [Tegry We Tensany](https://open.spotify.com/track/2Bop4ge8MimUq8zoV04ERw) | [Sine](https://open.spotify.com/artist/1MQryKKB1q19LauQsB4GzI) | [Tegry We Tensany](https://open.spotify.com/album/4mpHNm2O3lEpCPszJeuVeW) | 3:08 |
-| 13 | [Mazloom](https://open.spotify.com/track/7hRJllVuQdwjYj2avHba70) | [JAYY](https://open.spotify.com/artist/6mWwNuK5JqMBwHMzq7LCDU) | [Mazloom](https://open.spotify.com/album/1qU2NpMvo0N4hbr4dodvPJ) | 2:55 |
+| 13 | [Mazloom](https://open.spotify.com/track/7hRJllVuQdwjYj2avHba70) | [JAYY](https://open.spotify.com/artist/4qsNbShRuRGlvUwA0ly0rT) | [Mazloom](https://open.spotify.com/album/1qU2NpMvo0N4hbr4dodvPJ) | 2:55 |
 | 14 | [BARRA \(TuRut Tu\)](https://open.spotify.com/track/7AhNMVTi06ZYIelcA8P5fy) | [Lella Fadda](https://open.spotify.com/artist/2yV4zQzvNPMyHncf60u9sr), [Yovel](https://open.spotify.com/artist/3T9jmRxEug5S7ufkL3xAaD) | [BARRA \(TuRut Tu\)](https://open.spotify.com/album/2hjE2k9fmJMtZeUd5pPnR5) | 2:33 |
 | 15 | [عني تسمع](https://open.spotify.com/track/1yTIdpjMcPEsKCDTaOEfVV) | [Dalia Omar](https://open.spotify.com/artist/4BTYqwzIds7SK6mRNnH8HW), [Fady Haroun](https://open.spotify.com/artist/1D2jk1MgsTms2iiJgNRXdV) | [عني تسمع](https://open.spotify.com/album/1M58JfV7THaG9KKohDx14G) | 2:46 |
 | 16 | [MESH KEFAYA?](https://open.spotify.com/track/5SfhA96z1qjYAiKFBZOhYa) | [Basel](https://open.spotify.com/artist/0pntJgYm8uDwNbsOXMajer) | [MESH KEFAYA?](https://open.spotify.com/album/5m0wk6OF5zdpcurOCOMgOe) | 3:34 |

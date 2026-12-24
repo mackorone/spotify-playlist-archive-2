@@ -2,7 +2,7 @@
 
 ### [Callie Day Radio](https://open.spotify.com/playlist/37i9dQZF1E4D8xyoXUDhng)
 
-> With Isaac Cates, Mikael Karlsson, Marvin Winans and more
+> With Isaac Cates, Mikael Karlsson, Donald Lawrence & The Tri\-City Singers and more
 
 2,052 songs - 6 day 15 hr 6 min
 

@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8cOUiye1o2.md) - [plain]
 
 > 'Daddy Cool' is here to make the entire nation groove on his tunes! Cover \- King
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,025,026 likes - 79 songs - 4 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,025,131 likes - 79 songs - 4 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Tere Bina Piya](https://open.spotify.com/track/5uqcDtk8jX86C1KPWuyMxx) | [Sachin\-Jigar](https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO), [Sonu Nigam](https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2), [Shreya Ghoshal](https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy), [Priya Saraiya](https://open.spotify.com/artist/6q29t5RuXxlBuqIZsOMQss) | [KING](https://open.spotify.com/album/4jwlRm5FNPIfTehYDvu1si) | 3:56 |
+| 1 | [Tere Bina Piya](https://open.spotify.com/track/5uqcDtk8jX86C1KPWuyMxx) | [Sachin\-Jigar](https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO), [Sonu Nigam](https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2), [Shreya Ghoshal](https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy), [Priya Saraiya](https://open.spotify.com/artist/6q29t5RuXxlBuqIZsOMQss) | [KING](https://open.spotify.com/album/4jwlRm5FNPIfTehYDvu1si) | 3:55 |
 | 2 | [Aankhein \(From "Call Me Bae \- Season 2"\)](https://open.spotify.com/track/4ex8JkotXskFOZ45zjss4k) | [Vishal Mishra](https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507) | [Aankhein \(From "Call Me Bae \- Season 2"\)](https://open.spotify.com/album/0f9zReHE5NU49H9BYFDMWf) | 4:13 |
 | 3 | [Saath Chale \(From "Between Distances"\)](https://open.spotify.com/track/7gZFunTjsmVvZ3KVHJbzVO) | [Aditya Rikhari](https://open.spotify.com/artist/3ozYqVCLohfpXIhalkhM8D), [Bismil](https://open.spotify.com/artist/1dU8OXH7zI79wpLxei4EDu), [Shikhar Saxena](https://open.spotify.com/artist/7BEvfFMDEh6L6q8Oycvq1D) | [Saath Chale \(From "Between Distances"\)](https://open.spotify.com/album/3jU8jnFsaMn3QJKCugH87l) | 3:25 |
 | 4 | [Jaan Hai Tu Meri Title Track \- From "Jaan Hai Tu Meri"](https://open.spotify.com/track/4uznGt8Yv6gz85hnzJWNbJ) | [Vishal Mishra](https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507), [Raj Shekhar](https://open.spotify.com/artist/2DFCHTDIA0t638a4mm37dK) | [Jaan Hai Tu Meri Title Track \(From "Jaan Hai Tu Meri"\)](https://open.spotify.com/album/6nEBIwtCYtu5V5yq7Wvnez) | 4:47 |

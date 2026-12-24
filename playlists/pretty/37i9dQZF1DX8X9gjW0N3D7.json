@@ -1,6 +1,6 @@
 {
   "description": "De la musique qu\u00e9b\u00e9coise pour tous les go\u00fbts.  Photo: dee holt",
-  "num_followers": 70815,
+  "num_followers": 70812,
   "original_name": "Qu\u00e9b\u00e9cois Contemporain",
   "owner": {
     "name": "Spotify",
@@ -863,22 +863,6 @@
     {
       "added_at": "2026-12-18 05:02:11",
       "album": {
-        "name": "Ease Your Mind",
-        "url": "https://open.spotify.com/album/6dZrX3G7FhaEDIXSU5UgYA"
-      },
-      "artists": [
-        {
-          "name": "Ghostly Kisses",
-          "url": "https://open.spotify.com/artist/7EkzQPP0cgt2qCnXUg6PHj"
-        }
-      ],
-      "duration_ms": 182946,
-      "name": "Ease Your Mind",
-      "url": "https://open.spotify.com/track/73c34EROCHGpIDvSPUbqZ5"
-    },
-    {
-      "added_at": "2026-12-18 05:02:11",
-      "album": {
         "name": "Super bien!",
         "url": "https://open.spotify.com/album/77W5QOajnFZoldYWtIqq7I"
       },
@@ -891,6 +875,22 @@
       "duration_ms": 215288,
       "name": "Super bien!",
       "url": "https://open.spotify.com/track/3t2ya5ED1KFuHVmpn0o5Az"
+    },
+    {
+      "added_at": "2026-12-18 05:02:11",
+      "album": {
+        "name": "Ease Your Mind",
+        "url": "https://open.spotify.com/album/6dZrX3G7FhaEDIXSU5UgYA"
+      },
+      "artists": [
+        {
+          "name": "Ghostly Kisses",
+          "url": "https://open.spotify.com/artist/7EkzQPP0cgt2qCnXUg6PHj"
+        }
+      ],
+      "duration_ms": 182946,
+      "name": "Ease Your Mind",
+      "url": "https://open.spotify.com/track/73c34EROCHGpIDvSPUbqZ5"
     },
     {
       "added_at": "2026-12-18 05:02:11",
@@ -931,22 +931,6 @@
     {
       "added_at": "2026-12-18 05:02:11",
       "album": {
-        "name": "Black Cloud",
-        "url": "https://open.spotify.com/album/2D0ndfrBJoVA45FnDQC7cS"
-      },
-      "artists": [
-        {
-          "name": "Matt Holubowski",
-          "url": "https://open.spotify.com/artist/384YLF1kNQk9Ccl8pn7BSO"
-        }
-      ],
-      "duration_ms": 269653,
-      "name": "Black Cloud",
-      "url": "https://open.spotify.com/track/7jta9IhHuBzggV5khD9o4v"
-    },
-    {
-      "added_at": "2026-12-18 05:02:11",
-      "album": {
         "name": "Malgr\u00e9 la temp\u00eate (Deluxe)",
         "url": "https://open.spotify.com/album/2LKIx3NVFNyalSbbvp4VAi"
       },
@@ -959,6 +943,22 @@
       "duration_ms": 199266,
       "name": "OLI",
       "url": "https://open.spotify.com/track/4tnXRWJqHTAvaS8kJSNs24"
+    },
+    {
+      "added_at": "2026-12-18 05:02:11",
+      "album": {
+        "name": "Black Cloud",
+        "url": "https://open.spotify.com/album/2D0ndfrBJoVA45FnDQC7cS"
+      },
+      "artists": [
+        {
+          "name": "Matt Holubowski",
+          "url": "https://open.spotify.com/artist/384YLF1kNQk9Ccl8pn7BSO"
+        }
+      ],
+      "duration_ms": 269653,
+      "name": "Black Cloud",
+      "url": "https://open.spotify.com/track/7jta9IhHuBzggV5khD9o4v"
     },
     {
       "added_at": "2026-12-18 05:02:11",
@@ -1075,22 +1075,6 @@
     {
       "added_at": "2026-12-18 05:02:11",
       "album": {
-        "name": "pauvre pomme",
-        "url": "https://open.spotify.com/album/3ZTHNhGuk2adX1dIEQVxNv"
-      },
-      "artists": [
-        {
-          "name": "Etienne Dufresne",
-          "url": "https://open.spotify.com/artist/1wVdxcnaMBJy3MII8nZalv"
-        }
-      ],
-      "duration_ms": 237253,
-      "name": "pauvre pomme",
-      "url": "https://open.spotify.com/track/4W5Ny48E1oUxnYDRqurBPX"
-    },
-    {
-      "added_at": "2026-12-18 05:02:11",
-      "album": {
         "name": "Ribbons (Wolastoqey Version)",
         "url": "https://open.spotify.com/album/4UHaB0vDIX9HHDZ2Q4B8cz"
       },
@@ -1103,6 +1087,22 @@
       "duration_ms": 167184,
       "name": "Ribbons - Wolastoqey Version",
       "url": "https://open.spotify.com/track/60MYNfVgdePiteLrPgTq3P"
+    },
+    {
+      "added_at": "2026-12-18 05:02:11",
+      "album": {
+        "name": "pauvre pomme",
+        "url": "https://open.spotify.com/album/3ZTHNhGuk2adX1dIEQVxNv"
+      },
+      "artists": [
+        {
+          "name": "Etienne Dufresne",
+          "url": "https://open.spotify.com/artist/1wVdxcnaMBJy3MII8nZalv"
+        }
+      ],
+      "duration_ms": 237253,
+      "name": "pauvre pomme",
+      "url": "https://open.spotify.com/track/4W5Ny48E1oUxnYDRqurBPX"
     },
     {
       "added_at": "2026-12-18 05:02:11",
@@ -1143,18 +1143,18 @@
     {
       "added_at": "2026-12-18 05:02:11",
       "album": {
-        "name": "I don't know",
-        "url": "https://open.spotify.com/album/3Ybf5umAW3SsLNg96iHEqu"
+        "name": "Reflexiones",
+        "url": "https://open.spotify.com/album/2oxeurp6jOwxCXGlNhTmeA"
       },
       "artists": [
         {
-          "name": "Bye Parula",
-          "url": "https://open.spotify.com/artist/3CokWxStGaVakZGwOmIZjm"
+          "name": "Gabriella Olivo",
+          "url": "https://open.spotify.com/artist/16TtQYVADdkb4Ay75wCVhO"
         }
       ],
-      "duration_ms": 181106,
-      "name": "I don't know",
-      "url": "https://open.spotify.com/track/6XWdaebxDMgRG7j1xcOOYK"
+      "duration_ms": 209280,
+      "name": "Me doy cuenta",
+      "url": "https://open.spotify.com/track/6TWVvpKrhxDsTV9jrQaZXy"
     },
     {
       "added_at": "2026-12-18 05:02:11",
@@ -1179,18 +1179,18 @@
     {
       "added_at": "2026-12-18 05:02:11",
       "album": {
-        "name": "Reflexiones",
-        "url": "https://open.spotify.com/album/2oxeurp6jOwxCXGlNhTmeA"
+        "name": "I don't know",
+        "url": "https://open.spotify.com/album/3Ybf5umAW3SsLNg96iHEqu"
       },
       "artists": [
         {
-          "name": "Gabriella Olivo",
-          "url": "https://open.spotify.com/artist/16TtQYVADdkb4Ay75wCVhO"
+          "name": "Bye Parula",
+          "url": "https://open.spotify.com/artist/3CokWxStGaVakZGwOmIZjm"
         }
       ],
-      "duration_ms": 209280,
-      "name": "Me doy cuenta",
-      "url": "https://open.spotify.com/track/6TWVvpKrhxDsTV9jrQaZXy"
+      "duration_ms": 181106,
+      "name": "I don't know",
+      "url": "https://open.spotify.com/track/6XWdaebxDMgRG7j1xcOOYK"
     },
     {
       "added_at": "2026-12-18 05:02:11",
@@ -1231,18 +1231,22 @@
     {
       "added_at": "2026-12-18 05:02:11",
       "album": {
-        "name": "Sous-bois",
-        "url": "https://open.spotify.com/album/53kSoH8auDnrL91XJsWXiC"
+        "name": "\u00c0 chaque ann\u00e9e",
+        "url": "https://open.spotify.com/album/5hPfxNHm2cpNovQFigeKuB"
       },
       "artists": [
         {
-          "name": "Nicolas G\u00e9mus",
-          "url": "https://open.spotify.com/artist/26G3zw1ksovIyzq8pYRjXj"
+          "name": "Olivier Couture",
+          "url": "https://open.spotify.com/artist/5whPaL8m91IdIvF7f7qqJq"
+        },
+        {
+          "name": "Gabriel Fredette",
+          "url": "https://open.spotify.com/artist/11PwmjAI0MyeST8BA7ipB4"
         }
       ],
-      "duration_ms": 242053,
-      "name": "Cendres",
-      "url": "https://open.spotify.com/track/4yLkTYwLbvvqm6p4stPKz1"
+      "duration_ms": 121194,
+      "name": "\u00c0 chaque ann\u00e9e (feat. Gabriel Fredette)",
+      "url": "https://open.spotify.com/track/1yjfABm3BYD94VXZSZxTRp"
     },
     {
       "added_at": "2026-12-18 05:02:11",

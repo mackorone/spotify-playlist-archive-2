@@ -1,6 +1,6 @@
 {
   "description": "You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now. \ud83e\udea9\ud83d\udd7a\ud83c\udffd",
-  "num_followers": 242706,
+  "num_followers": 242720,
   "original_name": "Christian Dance",
   "owner": {
     "name": "Spotify",
@@ -819,34 +819,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Carro Roto",
-        "url": "https://open.spotify.com/album/4G37lL9PJKWC60lpdDBnuj"
-      },
-      "artists": [
-        {
-          "name": "David Muguercia",
-          "url": "https://open.spotify.com/artist/5nMM1vcEVt8ZMtMozqQ4fu"
-        },
-        {
-          "name": "Frank Miami",
-          "url": "https://open.spotify.com/artist/036v4kwZy1i0z79JX4or5K"
-        },
-        {
-          "name": "Alan Walker",
-          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
-        },
-        {
-          "name": "Jay Kalyl",
-          "url": "https://open.spotify.com/artist/0sHeKC0Zcxpz4wOHHE5oJ7"
-        }
-      ],
-      "duration_ms": 204261,
-      "name": "Mi Fe",
-      "url": "https://open.spotify.com/track/0mVJt4uEPJZAjJGiBnUPtN"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "Reflections",
         "url": "https://open.spotify.com/album/6Kts569p0GmhI3LHDxcW1T"
       },
@@ -895,6 +867,34 @@
       "duration_ms": 153000,
       "name": "Your Love Never Fails",
       "url": "https://open.spotify.com/track/0okgfcFPwNNDOWj3PTmnaI"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Carro Roto",
+        "url": "https://open.spotify.com/album/4G37lL9PJKWC60lpdDBnuj"
+      },
+      "artists": [
+        {
+          "name": "David Muguercia",
+          "url": "https://open.spotify.com/artist/5nMM1vcEVt8ZMtMozqQ4fu"
+        },
+        {
+          "name": "Frank Miami",
+          "url": "https://open.spotify.com/artist/036v4kwZy1i0z79JX4or5K"
+        },
+        {
+          "name": "Alan Walker",
+          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
+        },
+        {
+          "name": "Jay Kalyl",
+          "url": "https://open.spotify.com/artist/0sHeKC0Zcxpz4wOHHE5oJ7"
+        }
+      ],
+      "duration_ms": 204261,
+      "name": "Mi Fe",
+      "url": "https://open.spotify.com/track/0mVJt4uEPJZAjJGiBnUPtN"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -967,26 +967,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Jumping Fences (GREGATRON Remix)",
-        "url": "https://open.spotify.com/album/3xohme0JhBOoJ9Q4nVrQvC"
-      },
-      "artists": [
-        {
-          "name": "Kim Viera",
-          "url": "https://open.spotify.com/artist/4cmSUhjO83qNmK2AvxKQ41"
-        },
-        {
-          "name": "Gregatron",
-          "url": "https://open.spotify.com/artist/4UAW2WE55RisozVgdh7rQX"
-        }
-      ],
-      "duration_ms": 161360,
-      "name": "Jumping Fences - GREGATRON Remix",
-      "url": "https://open.spotify.com/track/7F3OGOKsNgjfy6Oa7YSLol"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "Praise (Reyer Remix)",
         "url": "https://open.spotify.com/album/7zXw7h3RkosuphJ9pKO3ov"
       },
@@ -1003,6 +983,26 @@
       "duration_ms": 160955,
       "name": "Praise - Reyer Remix",
       "url": "https://open.spotify.com/track/6lYmKR5FeAasPAvNuDGhd1"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Jumping Fences (GREGATRON Remix)",
+        "url": "https://open.spotify.com/album/3xohme0JhBOoJ9Q4nVrQvC"
+      },
+      "artists": [
+        {
+          "name": "Kim Viera",
+          "url": "https://open.spotify.com/artist/4cmSUhjO83qNmK2AvxKQ41"
+        },
+        {
+          "name": "Gregatron",
+          "url": "https://open.spotify.com/artist/4UAW2WE55RisozVgdh7rQX"
+        }
+      ],
+      "duration_ms": 161360,
+      "name": "Jumping Fences - GREGATRON Remix",
+      "url": "https://open.spotify.com/track/7F3OGOKsNgjfy6Oa7YSLol"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1111,22 +1111,22 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "What Freedom Feels Like",
-        "url": "https://open.spotify.com/album/35sAGBJKAd11NRY4QqYUXF"
+        "name": "Panorama",
+        "url": "https://open.spotify.com/album/3im4azOVIjhYWRD3a8u8Ic"
       },
       "artists": [
         {
-          "name": "HAGEN",
-          "url": "https://open.spotify.com/artist/5sNiOisnOxzmvejSav3iwT"
+          "name": "KA2SH",
+          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
         },
         {
-          "name": "CARISSA M.",
-          "url": "https://open.spotify.com/artist/3mTDpdfDaxZb4fCRKhFNp6"
+          "name": "Coron3l",
+          "url": "https://open.spotify.com/artist/1Tw9uSXSbqS2LFaYEh6wXg"
         }
       ],
-      "duration_ms": 166911,
-      "name": "What Freedom Feels Like",
-      "url": "https://open.spotify.com/track/3A1UybUdTZOf0RSRqKBc8I"
+      "duration_ms": 188793,
+      "name": "Panorama",
+      "url": "https://open.spotify.com/track/02cqJ7yEmzwJoEzlWwdEn4"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1167,22 +1167,22 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Panorama",
-        "url": "https://open.spotify.com/album/3im4azOVIjhYWRD3a8u8Ic"
+        "name": "What Freedom Feels Like",
+        "url": "https://open.spotify.com/album/35sAGBJKAd11NRY4QqYUXF"
       },
       "artists": [
         {
-          "name": "KA2SH",
-          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
+          "name": "HAGEN",
+          "url": "https://open.spotify.com/artist/5sNiOisnOxzmvejSav3iwT"
         },
         {
-          "name": "Coron3l",
-          "url": "https://open.spotify.com/artist/1Tw9uSXSbqS2LFaYEh6wXg"
+          "name": "CARISSA M.",
+          "url": "https://open.spotify.com/artist/3mTDpdfDaxZb4fCRKhFNp6"
         }
       ],
-      "duration_ms": 188793,
-      "name": "Panorama",
-      "url": "https://open.spotify.com/track/02cqJ7yEmzwJoEzlWwdEn4"
+      "duration_ms": 166911,
+      "name": "What Freedom Feels Like",
+      "url": "https://open.spotify.com/track/3A1UybUdTZOf0RSRqKBc8I"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1303,22 +1303,22 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "ELIJAH LEVEL EP",
-        "url": "https://open.spotify.com/album/42HqbTzC7Rw2L05IBUnJPy"
+        "name": "Energy (EchoStorms Remix)",
+        "url": "https://open.spotify.com/album/1kRddLhejNCrVFcpci3UsX"
       },
       "artists": [
         {
-          "name": "Gaise Baba",
-          "url": "https://open.spotify.com/artist/5pFY8yo0PDefGs7laYnNwo"
+          "name": "LZ7",
+          "url": "https://open.spotify.com/artist/0OaQ5i3Ufxi4Vx5mWUNgWW"
         },
         {
-          "name": "Holy drill",
-          "url": "https://open.spotify.com/artist/3SN6XTw03dI5Cn49oeqz6j"
+          "name": "EchoStorms",
+          "url": "https://open.spotify.com/artist/6buVxxQZC5V3NzSUjFOM8A"
         }
       ],
-      "duration_ms": 175238,
-      "name": "Elijah Level EDM",
-      "url": "https://open.spotify.com/track/4ea0T3YrxaKA7q15n6JrCH"
+      "duration_ms": 173333,
+      "name": "Energy - EchoStorms Remix",
+      "url": "https://open.spotify.com/track/6GhjGsYPSglelleu3kIFmt"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1339,22 +1339,22 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Energy (EchoStorms Remix)",
-        "url": "https://open.spotify.com/album/1kRddLhejNCrVFcpci3UsX"
+        "name": "ELIJAH LEVEL EP",
+        "url": "https://open.spotify.com/album/42HqbTzC7Rw2L05IBUnJPy"
       },
       "artists": [
         {
-          "name": "LZ7",
-          "url": "https://open.spotify.com/artist/0OaQ5i3Ufxi4Vx5mWUNgWW"
+          "name": "Gaise Baba",
+          "url": "https://open.spotify.com/artist/5pFY8yo0PDefGs7laYnNwo"
         },
         {
-          "name": "EchoStorms",
-          "url": "https://open.spotify.com/artist/6buVxxQZC5V3NzSUjFOM8A"
+          "name": "Holy drill",
+          "url": "https://open.spotify.com/artist/3SN6XTw03dI5Cn49oeqz6j"
         }
       ],
-      "duration_ms": 173333,
-      "name": "Energy - EchoStorms Remix",
-      "url": "https://open.spotify.com/track/6GhjGsYPSglelleu3kIFmt"
+      "duration_ms": 175238,
+      "name": "Elijah Level EDM",
+      "url": "https://open.spotify.com/track/4ea0T3YrxaKA7q15n6JrCH"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1483,6 +1483,22 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
+        "name": "Set Me Free",
+        "url": "https://open.spotify.com/album/7IOvT8ETGfgnVZz8Nu2qDX"
+      },
+      "artists": [
+        {
+          "name": "Kislaw",
+          "url": "https://open.spotify.com/artist/3TyDnNCINpwLxJiRbT6uuh"
+        }
+      ],
+      "duration_ms": 182120,
+      "name": "Set Me Free",
+      "url": "https://open.spotify.com/track/4aYgVf36gWXIXuCMANtqVm"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
         "name": "Save Me (Illingworth Remix)",
         "url": "https://open.spotify.com/album/2sQfKLbAINkecLodd0ixrY"
       },
@@ -1499,22 +1515,6 @@
       "duration_ms": 220952,
       "name": "Save Me (Illingworth Remix)",
       "url": "https://open.spotify.com/track/2Z30tqgcOPEw4aDQ5tGGjt"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
-        "name": "Set Me Free",
-        "url": "https://open.spotify.com/album/7IOvT8ETGfgnVZz8Nu2qDX"
-      },
-      "artists": [
-        {
-          "name": "Kislaw",
-          "url": "https://open.spotify.com/artist/3TyDnNCINpwLxJiRbT6uuh"
-        }
-      ],
-      "duration_ms": 182120,
-      "name": "Set Me Free",
-      "url": "https://open.spotify.com/track/4aYgVf36gWXIXuCMANtqVm"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1559,6 +1559,22 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
+        "name": "Lie To You",
+        "url": "https://open.spotify.com/album/3D7u8J5f08c83xp5c0x4ST"
+      },
+      "artists": [
+        {
+          "name": "Alphein",
+          "url": "https://open.spotify.com/artist/75P85rryVJ2yn4pGCUH6XL"
+        }
+      ],
+      "duration_ms": 200689,
+      "name": "Lie To You",
+      "url": "https://open.spotify.com/track/68Lsmc0bIN6d5a845hmUD9"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
         "name": "GRACE OF GOD",
         "url": "https://open.spotify.com/album/49ckozfEQnoxWzqcYvZMKc"
       },
@@ -1579,22 +1595,6 @@
       "duration_ms": 164000,
       "name": "GRACE OF GOD - GOSPEL AMAPIANO",
       "url": "https://open.spotify.com/track/6wWkqH634OUM6Hm2bwDtli"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
-        "name": "Lie To You",
-        "url": "https://open.spotify.com/album/3D7u8J5f08c83xp5c0x4ST"
-      },
-      "artists": [
-        {
-          "name": "Alphein",
-          "url": "https://open.spotify.com/artist/75P85rryVJ2yn4pGCUH6XL"
-        }
-      ],
-      "duration_ms": 200689,
-      "name": "Lie To You",
-      "url": "https://open.spotify.com/track/68Lsmc0bIN6d5a845hmUD9"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1727,6 +1727,22 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
+        "name": "How He Works",
+        "url": "https://open.spotify.com/album/7yYKuNcA2a2NR87RaO8Yyp"
+      },
+      "artists": [
+        {
+          "name": "Ish D",
+          "url": "https://open.spotify.com/artist/5P6jJ9rSUU5KMnoQDmaPuo"
+        }
+      ],
+      "duration_ms": 197000,
+      "name": "How He Works",
+      "url": "https://open.spotify.com/track/5JkuXQbw1gFrICo0lRBz2o"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
         "name": "Medicine",
         "url": "https://open.spotify.com/album/1N1WyvdhOBKsKgqwPGBMRk"
       },
@@ -1763,22 +1779,6 @@
       "duration_ms": 174720,
       "name": "Better Off (Ok Evan Remix)",
       "url": "https://open.spotify.com/track/1ybhxQzinBAIKAVKMeLDUG"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
-        "name": "How He Works",
-        "url": "https://open.spotify.com/album/7yYKuNcA2a2NR87RaO8Yyp"
-      },
-      "artists": [
-        {
-          "name": "Ish D",
-          "url": "https://open.spotify.com/artist/5P6jJ9rSUU5KMnoQDmaPuo"
-        }
-      ],
-      "duration_ms": 197000,
-      "name": "How He Works",
-      "url": "https://open.spotify.com/track/5JkuXQbw1gFrICo0lRBz2o"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1895,22 +1895,6 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "SO GOOD !!!",
-        "url": "https://open.spotify.com/album/38Wte6dKVNhHlyFzV6C9Ds"
-      },
-      "artists": [
-        {
-          "name": "Poetics",
-          "url": "https://open.spotify.com/artist/6sdgbah9YMIS5jSYdyzpBP"
-        }
-      ],
-      "duration_ms": 120700,
-      "name": "SO GOOD !!!",
-      "url": "https://open.spotify.com/track/0RXUiNQgDTs6KnXCxb7H27"
-    },
-    {
-      "added_at": "2026-12-18 05:00:31",
-      "album": {
         "name": "Stand In Peace",
         "url": "https://open.spotify.com/album/6uSI7VYmhYJx9VZr9L8uX0"
       },
@@ -1931,22 +1915,18 @@
     {
       "added_at": "2026-12-18 05:00:31",
       "album": {
-        "name": "Fire Fall (Paris Jones Remix)",
-        "url": "https://open.spotify.com/album/71Leq69TgDsIy5mlGlbBrh"
+        "name": "SO GOOD !!!",
+        "url": "https://open.spotify.com/album/38Wte6dKVNhHlyFzV6C9Ds"
       },
       "artists": [
         {
-          "name": "Seth & Nirva",
-          "url": "https://open.spotify.com/artist/4Om5bNcFn2zgwJPWXbTDJL"
-        },
-        {
-          "name": "Paris Jones",
-          "url": "https://open.spotify.com/artist/1buXx0RSkvGYCCiAl03JIp"
+          "name": "Poetics",
+          "url": "https://open.spotify.com/artist/6sdgbah9YMIS5jSYdyzpBP"
         }
       ],
-      "duration_ms": 250378,
-      "name": "Fire Fall - Paris Jones Remix",
-      "url": "https://open.spotify.com/track/4qeMpbZvw0szCC4doevP9d"
+      "duration_ms": 120700,
+      "name": "SO GOOD !!!",
+      "url": "https://open.spotify.com/track/0RXUiNQgDTs6KnXCxb7H27"
     },
     {
       "added_at": "2026-12-18 05:00:31",
@@ -1963,6 +1943,26 @@
       "duration_ms": 217440,
       "name": "Out of the Darkness",
       "url": "https://open.spotify.com/track/6na0OmLZnWgYe0WoOIxK7B"
+    },
+    {
+      "added_at": "2026-12-18 05:00:31",
+      "album": {
+        "name": "Fire Fall (Paris Jones Remix)",
+        "url": "https://open.spotify.com/album/71Leq69TgDsIy5mlGlbBrh"
+      },
+      "artists": [
+        {
+          "name": "Seth & Nirva",
+          "url": "https://open.spotify.com/artist/4Om5bNcFn2zgwJPWXbTDJL"
+        },
+        {
+          "name": "Paris Jones",
+          "url": "https://open.spotify.com/artist/1buXx0RSkvGYCCiAl03JIp"
+        }
+      ],
+      "duration_ms": 250378,
+      "name": "Fire Fall - Paris Jones Remix",
+      "url": "https://open.spotify.com/track/4qeMpbZvw0szCC4doevP9d"
     },
     {
       "added_at": "2026-12-18 05:00:31",

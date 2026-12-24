@@ -1,6 +1,6 @@
 {
   "description": "fresh air, hot coffee, & fall harvests",
-  "num_followers": 255578,
+  "num_followers": 255565,
   "original_name": "Farmers Market",
   "owner": {
     "name": "Spotify",
@@ -663,6 +663,22 @@
     {
       "added_at": "2026-08-28 04:02:26",
       "album": {
+        "name": "Hotel California (2013 Remaster)",
+        "url": "https://open.spotify.com/album/2widuo17g5CEC66IbzveRu"
+      },
+      "artists": [
+        {
+          "name": "Eagles",
+          "url": "https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL"
+        }
+      ],
+      "duration_ms": 311068,
+      "name": "Try and Love Again - 2013 Remaster",
+      "url": "https://open.spotify.com/track/3ULgE72PnMaeV6lzA0G6Jv"
+    },
+    {
+      "added_at": "2026-08-28 04:02:26",
+      "album": {
         "name": "Nation of Two",
         "url": "https://open.spotify.com/album/5f6Eu9QtujgGggq5qbbycV"
       },
@@ -691,22 +707,6 @@
       "duration_ms": 164280,
       "name": "There She Goes",
       "url": "https://open.spotify.com/track/43z6scIZU2QcEieMQFAJRG"
-    },
-    {
-      "added_at": "2026-08-28 04:02:26",
-      "album": {
-        "name": "Hotel California (2013 Remaster)",
-        "url": "https://open.spotify.com/album/2widuo17g5CEC66IbzveRu"
-      },
-      "artists": [
-        {
-          "name": "Eagles",
-          "url": "https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL"
-        }
-      ],
-      "duration_ms": 311068,
-      "name": "Try and Love Again - 2013 Remaster",
-      "url": "https://open.spotify.com/track/3ULgE72PnMaeV6lzA0G6Jv"
     },
     {
       "added_at": "2026-08-28 04:02:26",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 
 > Neue Musik von SYML, Haftbefehl, LACAZETTE, Juju, David Guetta, Anna Grey & vielen mehr!
 
-[Spotify](https://open.spotify.com/user/spotify) - 940,355 likes - 61 songs - 2 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 940,297 likes - 61 songs - 2 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

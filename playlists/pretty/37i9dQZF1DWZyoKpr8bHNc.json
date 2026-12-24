@@ -1,6 +1,6 @@
 {
   "description": "Timeless & classic Arabic songs. Cover: Warda",
-  "num_followers": 132028,
+  "num_followers": 132126,
   "original_name": "Arabic Classics",
   "owner": {
     "name": "Spotify",
@@ -387,18 +387,18 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Master of Andalusian Folklore: Traditional Syrian Songs",
-        "url": "https://open.spotify.com/album/3vnpDLv3yONaJBcs3Du2HN"
+        "name": "Greatest Hits",
+        "url": "https://open.spotify.com/album/7ALk1jLl63umul7khEyEjD"
       },
       "artists": [
         {
-          "name": "Sabah Fakhri",
-          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
+          "name": "Nour Mehanna",
+          "url": "https://open.spotify.com/artist/5AILvx0r074KUi1FDzRsoF"
         }
       ],
-      "duration_ms": 160413,
-      "name": "Ya Tera Tiri",
-      "url": "https://open.spotify.com/track/2jhP3W3ihZZ5VqBtYWtAoJ"
+      "duration_ms": 376386,
+      "name": "Wahashtini",
+      "url": "https://open.spotify.com/track/3tNjYMW0KORaE2tK1Sjd7J"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -419,18 +419,18 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Ana Moush Kafer",
-        "url": "https://open.spotify.com/album/4A3pPnIVNk84KqJODnLu7N"
+        "name": "Master of Andalusian Folklore: Traditional Syrian Songs",
+        "url": "https://open.spotify.com/album/3vnpDLv3yONaJBcs3Du2HN"
       },
       "artists": [
         {
-          "name": "Ziad Rahbani",
-          "url": "https://open.spotify.com/artist/56F07EgoDt7uxzQUb6HZnT"
+          "name": "Sabah Fakhri",
+          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
         }
       ],
-      "duration_ms": 303666,
-      "name": "Ana Moush Kafer - 2008 Remastered",
-      "url": "https://open.spotify.com/track/6BE0jeBho94oFSeF3a3nmP"
+      "duration_ms": 160413,
+      "name": "Ya Tera Tiri",
+      "url": "https://open.spotify.com/track/2jhP3W3ihZZ5VqBtYWtAoJ"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -451,6 +451,22 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
+        "name": "Ana Moush Kafer",
+        "url": "https://open.spotify.com/album/4A3pPnIVNk84KqJODnLu7N"
+      },
+      "artists": [
+        {
+          "name": "Ziad Rahbani",
+          "url": "https://open.spotify.com/artist/56F07EgoDt7uxzQUb6HZnT"
+        }
+      ],
+      "duration_ms": 303666,
+      "name": "Ana Moush Kafer - 2008 Remastered",
+      "url": "https://open.spotify.com/track/6BE0jeBho94oFSeF3a3nmP"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
         "name": "Greatest Hits",
         "url": "https://open.spotify.com/album/7ALk1jLl63umul7khEyEjD"
       },
@@ -460,25 +476,9 @@
           "url": "https://open.spotify.com/artist/5AILvx0r074KUi1FDzRsoF"
         }
       ],
-      "duration_ms": 376386,
-      "name": "Wahashtini",
-      "url": "https://open.spotify.com/track/3tNjYMW0KORaE2tK1Sjd7J"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
-        "name": "Agmal Aghany Laila Mourad",
-        "url": "https://open.spotify.com/album/3lRQi4vBYzvNtxoRJ5qXOw"
-      },
-      "artists": [
-        {
-          "name": "Laila Mourad",
-          "url": "https://open.spotify.com/artist/56OChX6qMfZmYVGB4NMCHc"
-        }
-      ],
-      "duration_ms": 332291,
-      "name": "Ana Alby Daleely",
-      "url": "https://open.spotify.com/track/3bwlnMq8hwTgIRI7abv2At"
+      "duration_ms": 389773,
+      "name": "Al-Hobbi Koullou",
+      "url": "https://open.spotify.com/track/5ndZ0322fIgfW7eTgRr5Ly"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -495,6 +495,22 @@
       "duration_ms": 457810,
       "name": "Laktob Aourak El Chagar",
       "url": "https://open.spotify.com/track/2mpt58YGh6hdfCTCA1uHAw"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
+        "name": "Agmal Aghany Laila Mourad",
+        "url": "https://open.spotify.com/album/3lRQi4vBYzvNtxoRJ5qXOw"
+      },
+      "artists": [
+        {
+          "name": "Laila Mourad",
+          "url": "https://open.spotify.com/artist/56OChX6qMfZmYVGB4NMCHc"
+        }
+      ],
+      "duration_ms": 332291,
+      "name": "Ana Alby Daleely",
+      "url": "https://open.spotify.com/track/3bwlnMq8hwTgIRI7abv2At"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -540,9 +556,9 @@
           "url": "https://open.spotify.com/artist/5AILvx0r074KUi1FDzRsoF"
         }
       ],
-      "duration_ms": 389773,
-      "name": "Al-Hobbi Koullou",
-      "url": "https://open.spotify.com/track/5ndZ0322fIgfW7eTgRr5Ly"
+      "duration_ms": 449226,
+      "name": "Ibaati Gawab",
+      "url": "https://open.spotify.com/track/1czNqDPs2M3AKufyOxinDR"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -567,18 +583,18 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "With an Oud Around Beirut",
-        "url": "https://open.spotify.com/album/37g61Be46cWx2HXFG38lmM"
+        "name": "Master of Andalusian Folklore: Traditional Syrian Songs",
+        "url": "https://open.spotify.com/album/3vnpDLv3yONaJBcs3Du2HN"
       },
       "artists": [
         {
-          "name": "Wadih El Safi",
-          "url": "https://open.spotify.com/artist/3f4YDbTkTN4DzVFodIBS8Z"
+          "name": "Sabah Fakhri",
+          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
         }
       ],
-      "duration_ms": 727053,
-      "name": "Alalah Toud",
-      "url": "https://open.spotify.com/track/4pV9OyOLe5wRh5XFsM50yt"
+      "duration_ms": 666840,
+      "name": "Alloulou al-Mamdood / Loulou Bi Loulou",
+      "url": "https://open.spotify.com/track/5W9KJkUcyLchbT3fV0kX8l"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -599,34 +615,18 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Master of Andalusian Folklore: Traditional Syrian Songs",
-        "url": "https://open.spotify.com/album/3vnpDLv3yONaJBcs3Du2HN"
+        "name": "With an Oud Around Beirut",
+        "url": "https://open.spotify.com/album/37g61Be46cWx2HXFG38lmM"
       },
       "artists": [
         {
-          "name": "Sabah Fakhri",
-          "url": "https://open.spotify.com/artist/2rm6vleqjlsZRsxQm3umpg"
+          "name": "Wadih El Safi",
+          "url": "https://open.spotify.com/artist/3f4YDbTkTN4DzVFodIBS8Z"
         }
       ],
-      "duration_ms": 666840,
-      "name": "Alloulou al-Mamdood / Loulou Bi Loulou",
-      "url": "https://open.spotify.com/track/5W9KJkUcyLchbT3fV0kX8l"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
-        "name": "Greatest Hits",
-        "url": "https://open.spotify.com/album/7ALk1jLl63umul7khEyEjD"
-      },
-      "artists": [
-        {
-          "name": "Nour Mehanna",
-          "url": "https://open.spotify.com/artist/5AILvx0r074KUi1FDzRsoF"
-        }
-      ],
-      "duration_ms": 449226,
-      "name": "Ibaati Gawab",
-      "url": "https://open.spotify.com/track/1czNqDPs2M3AKufyOxinDR"
+      "duration_ms": 727053,
+      "name": "Alalah Toud",
+      "url": "https://open.spotify.com/track/4pV9OyOLe5wRh5XFsM50yt"
     },
     {
       "added_at": "2025-09-15 06:53:21",
@@ -663,22 +663,6 @@
     {
       "added_at": "2025-09-15 06:53:21",
       "album": {
-        "name": "Shta'na Aa Lebnan",
-        "url": "https://open.spotify.com/album/68MPtU6JYWEq0kc7WWszOd"
-      },
-      "artists": [
-        {
-          "name": "Zaki Nassif",
-          "url": "https://open.spotify.com/artist/1ck2Isye239BEWAEocqmTT"
-        }
-      ],
-      "duration_ms": 250984,
-      "name": "Habayebna Hawalayna",
-      "url": "https://open.spotify.com/track/3mJetRKi2uyhXGE1j8NnF9"
-    },
-    {
-      "added_at": "2025-09-15 06:53:21",
-      "album": {
         "name": "Habibi",
         "url": "https://open.spotify.com/album/1fcbJS5Ous4vC0Sdx0GrdK"
       },
@@ -691,6 +675,22 @@
       "duration_ms": 327439,
       "name": "Habibi",
       "url": "https://open.spotify.com/track/1VSLxZvSN0RAeION7bK8AL"
+    },
+    {
+      "added_at": "2025-09-15 06:53:21",
+      "album": {
+        "name": "Shta'na Aa Lebnan",
+        "url": "https://open.spotify.com/album/68MPtU6JYWEq0kc7WWszOd"
+      },
+      "artists": [
+        {
+          "name": "Zaki Nassif",
+          "url": "https://open.spotify.com/artist/1ck2Isye239BEWAEocqmTT"
+        }
+      ],
+      "duration_ms": 250984,
+      "name": "Habayebna Hawalayna",
+      "url": "https://open.spotify.com/track/3mJetRKi2uyhXGE1j8NnF9"
     },
     {
       "added_at": "2025-09-15 06:53:21",

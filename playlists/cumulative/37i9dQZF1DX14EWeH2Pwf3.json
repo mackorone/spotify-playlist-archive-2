@@ -2462,7 +2462,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 133608,
       "name": "ASFALTO E FANGO",
       "url": "https://open.spotify.com/track/60eFKZdY8yZvFYmIOKtEju"
@@ -3026,7 +3026,7 @@
       ],
       "date_added": "2024-07-18",
       "date_added_asterisk": false,
-      "date_removed": "2024-12-13",
+      "date_removed": null,
       "duration_ms": 160591,
       "name": "Bad Boy (feat. Shiva, Capo Plaza)",
       "url": "https://open.spotify.com/track/2RtHstoMxzCZp3QaR5unjR"
@@ -3495,6 +3495,28 @@
     },
     {
       "album": {
+        "name": "Silenzio Assordante",
+        "url": "https://open.spotify.com/album/5VX34okgsGyOyzIXwGaYFn"
+      },
+      "artists": [
+        {
+          "name": "Latrelle",
+          "url": "https://open.spotify.com/artist/2mUoO8KgRQOOzR0VoUWoEV"
+        },
+        {
+          "name": "N'",
+          "url": "https://open.spotify.com/artist/5r2RIg0giawu4KBxNK0KL8"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "Bella d\u2019Inverno",
+      "url": "https://open.spotify.com/track/1NpGvpvBMm8Gy12GYxIwdy"
+    },
+    {
+      "album": {
         "name": "TRAUMA",
         "url": "https://open.spotify.com/album/09xCJhx72yNShO44mjQgF9"
       },
@@ -3528,6 +3550,40 @@
       "duration_ms": 130486,
       "name": "BENIHANA",
       "url": "https://open.spotify.com/track/4D1aJZlCbzptGSDsyV1qVo"
+    },
+    {
+      "album": {
+        "name": "SILK ROAD",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+      },
+      "artists": [
+        {
+          "name": "Night Skinny",
+          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+        },
+        {
+          "name": "Achille Lauro",
+          "url": "https://open.spotify.com/artist/0lI3rF4hi4op6UxqlLHPzv"
+        },
+        {
+          "name": "Tony Boy",
+          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
+        },
+        {
+          "name": "Simba La Rue",
+          "url": "https://open.spotify.com/artist/2PEMswqQspTSsAltdeF5kO"
+        },
+        {
+          "name": "FT Kings",
+          "url": "https://open.spotify.com/artist/2iRUfXetAwNoxIN42BQ5hq"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187773,
+      "name": "BENNY BLANCO (feat. Achille Lauro, Tony Boy, Simba La Rue)",
+      "url": "https://open.spotify.com/track/2kg6Iin5TUKLfNWFVpoagK"
     },
     {
       "album": {
@@ -5962,7 +6018,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 164000,
       "name": "CHROME HEARTS (feat. Nerissima Serpe)",
       "url": "https://open.spotify.com/track/6bOwCTgqiUIEuGNdwTDpi5"
@@ -8154,7 +8210,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 164705,
       "name": "Due siga (feat. Sgribaz)",
       "url": "https://open.spotify.com/track/2wzKI79hs4eMQ3WxEFUEO4"
@@ -8999,6 +9055,28 @@
     },
     {
       "album": {
+        "name": "La Cura",
+        "url": "https://open.spotify.com/album/3IgZ3jMJ409H9yGNp8k2gD"
+      },
+      "artists": [
+        {
+          "name": "22simba",
+          "url": "https://open.spotify.com/artist/4Xsf5hhfIyhTgiVymlPLA7"
+        },
+        {
+          "name": "Marracash",
+          "url": "https://open.spotify.com/artist/5AZuEF0feCXMkUCwQiQlW7"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172067,
+      "name": "Fanculo (feat. Marracash)",
+      "url": "https://open.spotify.com/track/4nljs64Ezcv0k3cRupTe0j"
+    },
+    {
+      "album": {
         "name": "Radio Gotham",
         "url": "https://open.spotify.com/album/6hGUJpYzwN9DPqVUC2onlU"
       },
@@ -9702,7 +9780,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 159157,
       "name": "Formidabile (feat. Massimo Pericolo)",
       "url": "https://open.spotify.com/track/2q4s2l8OS6bfVyq0kCQGgl"
@@ -20838,7 +20916,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 170625,
       "name": "PROIETTILI (feat. Noyz Narcos, Gu\u00e8, RRARI DAL TACCO)",
       "url": "https://open.spotify.com/track/6aCwrGD1DSdpTcE4NATPdR"
@@ -21916,6 +21994,24 @@
       "duration_ms": 158022,
       "name": "Ridere di Te (2026)",
       "url": "https://open.spotify.com/track/0HVfLomqxqMyOXh37yob8d"
+    },
+    {
+      "album": {
+        "name": "LIVIDI",
+        "url": "https://open.spotify.com/album/5RJs4L88hm2dwHHcQk2Gbg"
+      },
+      "artists": [
+        {
+          "name": "Nabi",
+          "url": "https://open.spotify.com/artist/5CqlDzj8DSqsklkXuTYfSd"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197142,
+      "name": "Riguardando Le Vecchie Foto",
+      "url": "https://open.spotify.com/track/7px0MV5OnlXyhxvvwRrJ3L"
     },
     {
       "album": {
@@ -25125,6 +25221,32 @@
     },
     {
       "album": {
+        "name": "Toma",
+        "url": "https://open.spotify.com/album/0SiaJGdA1ZPtCJtrswG36Y"
+      },
+      "artists": [
+        {
+          "name": "DDM",
+          "url": "https://open.spotify.com/artist/0G8zq8IrKIR5at4Lsq2XmV"
+        },
+        {
+          "name": "Whizy",
+          "url": "https://open.spotify.com/artist/5Cb508kGFzNJvPDsu9KgP2"
+        },
+        {
+          "name": "Yung Snapp",
+          "url": "https://open.spotify.com/artist/4y5lvMadZv6NAv8RgcCRem"
+        }
+      ],
+      "date_added": "2026-12-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148656,
+      "name": "Toma",
+      "url": "https://open.spotify.com/track/38bG0nfR5wAnRjIBPCG4vW"
+    },
+    {
+      "album": {
         "name": "VERA BADDIE",
         "url": "https://open.spotify.com/album/4KakTQXezMez5owYFuGAF2"
       },
@@ -26196,7 +26318,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-24",
       "duration_ms": 186506,
       "name": "Una paglia in Due",
       "url": "https://open.spotify.com/track/2Y7IIK2uGE7vk0sMVfBiU7"

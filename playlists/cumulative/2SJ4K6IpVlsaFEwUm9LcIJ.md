@@ -4,7 +4,7 @@
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-1,131 songs - 2 day 21 hr 8 min
+1,133 songs - 2 day 21 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -19,6 +19,7 @@
 | [21 insecurities](https://open.spotify.com/track/7dVmclFw8bSqjBfwZANhFp) | [500](https://open.spotify.com/artist/1KN20bvE2G6dx9A0bUQayu) | [21 insecurities](https://open.spotify.com/album/5K7mmZFVJciov84zg1Ovsl) | 3:05 | 2025-10-08 | 2025-11-15 |
 | [23](https://open.spotify.com/track/2BP54vmLS8Xdw294EuiH67) | [Torus](https://open.spotify.com/artist/4YlNFCrxoTfxFtZwPoGjLW) | [Dandelion1](https://open.spotify.com/album/3hXubcAnVll5tpxNMjURn9) | 2:22 | 2026-01-30 | 2026-03-13 |
 | [2357 A.D.](https://open.spotify.com/track/6zyZk3KUtCjrQSbNkOaAtl) | [Space Dimension Controller](https://open.spotify.com/artist/7rZjYMRC5pTV089WKn1Y4s) | [Welcome to Mikrosector\-50](https://open.spotify.com/album/5hhiFP1t4UhkI0JL397ogf) | 2:36 | 2025-10-08 | 2025-11-15 |
+| [4](https://open.spotify.com/track/5ss7Pv4U9LddFAiBhqa7dQ) | [GB](https://open.spotify.com/artist/4YMJGenzGCHYz30PRdTJP8) | [Ressed / Falter](https://open.spotify.com/album/2W5eUJfrd2nPwhFUM2Fq9q) | 3:00 | 2026-12-23 |  |
 | [4 DEGREES](https://open.spotify.com/track/3IDQXyHYuX2rdLnNfVzT3g) | [ANOHNI](https://open.spotify.com/artist/6VJZYivuYJGCrPuOAnI7Qo) | [HOPELESSNESS](https://open.spotify.com/album/6zrFK6ltxpZZ0HmMgfOwbw) | 3:51 | 2024-10-22 | 2024-11-14 |
 | [400 & 57](https://open.spotify.com/track/1KlSberDtUJKrXQsEujQr3) | [Pia Fraus](https://open.spotify.com/artist/15cjYStG6SRmTS9d5wNVxT) | [In Solarium](https://open.spotify.com/album/13ZC7qriL0nNYB04lK4CXB) | 3:56 | 2024-10-25 | 2024-11-14 |
 | [50 Ways to Leave Your Lover](https://open.spotify.com/track/6Qb7gtV6Q4MnUjSbkFcopl) | [Paul Simon](https://open.spotify.com/artist/2CvCyf1gEVhI0mX6aFXmVI) | [Still Crazy After All These Years](https://open.spotify.com/album/4A366gjTrYQwmRtkTezF2W) | 3:37 | 2025-03-06 | 2025-05-09 |
@@ -865,6 +866,7 @@
 | [Smokin' Room](https://open.spotify.com/track/0b5mG38TIGgU0T7T1IYfiJ) | [Rufus & Chaka Khan](https://open.spotify.com/artist/1YLsqPcFg1rj7VvhfwnDWm), [Chaka Khan](https://open.spotify.com/artist/6mQfAAqZGBzIfrmlZCeaYT) | [Rags To Rufus](https://open.spotify.com/album/127CLXCibn1ARC1CGExGav) | 4:22 | 2026-02-14 | 2026-03-13 |
 | [Snake Eyes \(again\)](https://open.spotify.com/track/1Hkx2RQA79iG4jiip6bE3N) | [Horse Jumper of Love](https://open.spotify.com/artist/6U1lmwvy3I9dIYu9RalJi6) | [Gates of Heaven / Snake Eyes \(again\)](https://open.spotify.com/album/6Ek7TQ6Halv6mbhuzRuvcZ) | 3:00 | 2024-03-13 | 2024-05-16 |
 | [Snow](https://open.spotify.com/track/2YBkUWb9FVtP0QU9FX0lUl) | [Jack Zade](https://open.spotify.com/artist/1vEOK6baiByvx1AahjR5yN) | [Snow](https://open.spotify.com/album/50f0dY2lyEkXwjbm8JF8Qz) | 4:20 | 2025-05-14 | 2025-07-04 |
+| [Snow It Falls On](https://open.spotify.com/track/0Cabsp1VdA7SWNOgWPbKW3) | [The Remote Viewer](https://open.spotify.com/artist/4T5BYqlzFmS2stSqawIeco) | [Here I Go Again On My Own](https://open.spotify.com/album/5qKWWoTkFPxQxva9ol0E3x) | 2:59 | 2026-12-23 |  |
 | [Snowfall Serenade](https://open.spotify.com/track/4y3GGDrMxmoPRkZoPZ7WNc) | [Volodja Brodsky](https://open.spotify.com/artist/3j7qT7OdjOJBQTkJS5jwtd) | [Raindrops](https://open.spotify.com/album/5L7VeMZzhPfTqF0cd6nPHB) | 4:01 | 2025-11-04 | 2026-01-15 |
 | [So Hot \(Wash Away All Of My Tears\)](https://open.spotify.com/track/1dAdOyOijI184VtSWr9f4I) | [Spacemen 3](https://open.spotify.com/artist/1ZOlVrZ2MtNSY9LcFYklDB) | [Playing With Fire](https://open.spotify.com/album/0Ju8YUtJB0RMw8NZXgXe6n) | 2:38 | 2025-07-28 | 2025-09-11 |
 | [So I Can See You](https://open.spotify.com/track/5ytSN7DOaQxcD6xekBr2hi) | [TONE](https://open.spotify.com/artist/1jXcm44WywntufGUiGvYei), [Coby Sey](https://open.spotify.com/artist/0d0XAaRW0dxgAtvZ1clgLX) | [So I Can See You](https://open.spotify.com/album/6MRiDgydJF9mk2NjDyXTyo) | 3:04 | 2025-07-12 | 2025-09-11 |

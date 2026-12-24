@@ -1,6 +1,6 @@
 {
   "description": "Mantras for meditation",
-  "num_followers": 243303,
+  "num_followers": 243348,
   "original_name": "Magical Mantras",
   "owner": {
     "name": "Spotify",
@@ -187,22 +187,6 @@
     {
       "added_at": "2026-12-10 03:29:55",
       "album": {
-        "name": "Ancient Chants from India, Vol. 10",
-        "url": "https://open.spotify.com/album/5uT4LDe2IIoOD1pzXSCDCz"
-      },
-      "artists": [
-        {
-          "name": "Mahakatha",
-          "url": "https://open.spotify.com/artist/5yMmIhZ6dUYvVjjqzFOOzN"
-        }
-      ],
-      "duration_ms": 250271,
-      "name": "Shree Saraswati Mantra for Knowledge and Wisdom",
-      "url": "https://open.spotify.com/track/7vf3fOCQRzLJ3tWV6b0XTj"
-    },
-    {
-      "added_at": "2026-12-10 03:29:55",
-      "album": {
         "name": "Mantras for Precarious Times",
         "url": "https://open.spotify.com/album/1bSEZ4sgMJNKeP2sYyuwnX"
       },
@@ -215,6 +199,22 @@
       "duration_ms": 492600,
       "name": "Om Gum Ganapatayei Namaha (Removing of Obstacles)",
       "url": "https://open.spotify.com/track/6GihlKiR0Q01NCG6UHa1y9"
+    },
+    {
+      "added_at": "2026-12-10 03:29:55",
+      "album": {
+        "name": "Ancient Chants from India, Vol. 10",
+        "url": "https://open.spotify.com/album/5uT4LDe2IIoOD1pzXSCDCz"
+      },
+      "artists": [
+        {
+          "name": "Mahakatha",
+          "url": "https://open.spotify.com/artist/5yMmIhZ6dUYvVjjqzFOOzN"
+        }
+      ],
+      "duration_ms": 250271,
+      "name": "Shree Saraswati Mantra for Knowledge and Wisdom",
+      "url": "https://open.spotify.com/track/7vf3fOCQRzLJ3tWV6b0XTj"
     },
     {
       "added_at": "2026-12-10 03:29:55",
@@ -487,22 +487,6 @@
     {
       "added_at": "2026-12-10 03:29:55",
       "album": {
-        "name": "Buddhist Mantras, Vol. 1",
-        "url": "https://open.spotify.com/album/1oOuBr8IZQ6PLvT5nLzC0t"
-      },
-      "artists": [
-        {
-          "name": "Tinna T\u00ecnh",
-          "url": "https://open.spotify.com/artist/6PYJL7J4R74JFJBpobiyO3"
-        }
-      ],
-      "duration_ms": 456622,
-      "name": "Medicine Buddha",
-      "url": "https://open.spotify.com/track/7jNagGQtwQxeAFoJAhPDia"
-    },
-    {
-      "added_at": "2026-12-10 03:29:55",
-      "album": {
         "name": "Namami Shamishan",
         "url": "https://open.spotify.com/album/6SWdJmXFwZzXEI35V82EpX"
       },
@@ -515,6 +499,22 @@
       "duration_ms": 286896,
       "name": "Namami Shamishan",
       "url": "https://open.spotify.com/track/6nGtJ1HhbqWvgEKL2WJbj3"
+    },
+    {
+      "added_at": "2026-12-10 03:29:55",
+      "album": {
+        "name": "Buddhist Mantras, Vol. 1",
+        "url": "https://open.spotify.com/album/1oOuBr8IZQ6PLvT5nLzC0t"
+      },
+      "artists": [
+        {
+          "name": "Tinna T\u00ecnh",
+          "url": "https://open.spotify.com/artist/6PYJL7J4R74JFJBpobiyO3"
+        }
+      ],
+      "duration_ms": 456622,
+      "name": "Medicine Buddha",
+      "url": "https://open.spotify.com/track/7jNagGQtwQxeAFoJAhPDia"
     },
     {
       "added_at": "2026-12-10 03:29:55",
@@ -627,22 +627,6 @@
     {
       "added_at": "2026-12-10 03:29:55",
       "album": {
-        "name": "Surya Namaskar Mantra",
-        "url": "https://open.spotify.com/album/5ieRV5tHmeh7te16fj4xeJ"
-      },
-      "artists": [
-        {
-          "name": "Uma Mohan",
-          "url": "https://open.spotify.com/artist/3IJsrpcwlIt9wYIFISmc4q"
-        }
-      ],
-      "duration_ms": 393750,
-      "name": "Surya Namaskar Mantra",
-      "url": "https://open.spotify.com/track/2bluDkLDqccMQZT9igz2Jq"
-    },
-    {
-      "added_at": "2026-12-10 03:29:55",
-      "album": {
         "name": "Aditya Hridayam Stotram",
         "url": "https://open.spotify.com/album/5EnMGmc66Q5ZkFmc9v5G59"
       },
@@ -659,18 +643,18 @@
     {
       "added_at": "2026-12-10 03:29:55",
       "album": {
-        "name": "In The Lap Of The Master",
-        "url": "https://open.spotify.com/album/1DILWzzJrIFZJ2yxovYtfa"
+        "name": "Surya Namaskar Mantra",
+        "url": "https://open.spotify.com/album/5ieRV5tHmeh7te16fj4xeJ"
       },
       "artists": [
         {
-          "name": "Sounds of Isha",
-          "url": "https://open.spotify.com/artist/07dLDdQaGtCzRksu1phXbG"
+          "name": "Uma Mohan",
+          "url": "https://open.spotify.com/artist/3IJsrpcwlIt9wYIFISmc4q"
         }
       ],
-      "duration_ms": 375760,
-      "name": "Rudrashtakam",
-      "url": "https://open.spotify.com/track/6mCgtFIQzX4CM44c4Aiot0"
+      "duration_ms": 393750,
+      "name": "Surya Namaskar Mantra",
+      "url": "https://open.spotify.com/track/2bluDkLDqccMQZT9igz2Jq"
     },
     {
       "added_at": "2026-12-10 03:29:55",
@@ -687,6 +671,22 @@
       "duration_ms": 277714,
       "name": "Argala Stotram",
       "url": "https://open.spotify.com/track/2JQsqfPLZHvGfFjuxeJKqB"
+    },
+    {
+      "added_at": "2026-12-10 03:29:55",
+      "album": {
+        "name": "In The Lap Of The Master",
+        "url": "https://open.spotify.com/album/1DILWzzJrIFZJ2yxovYtfa"
+      },
+      "artists": [
+        {
+          "name": "Sounds of Isha",
+          "url": "https://open.spotify.com/artist/07dLDdQaGtCzRksu1phXbG"
+        }
+      ],
+      "duration_ms": 375760,
+      "name": "Rudrashtakam",
+      "url": "https://open.spotify.com/track/6mCgtFIQzX4CM44c4Aiot0"
     },
     {
       "added_at": "2026-12-10 03:29:55",
@@ -743,18 +743,26 @@
     {
       "added_at": "2026-12-10 03:29:55",
       "album": {
-        "name": "Anand (Bliss)",
-        "url": "https://open.spotify.com/album/0gbuTZhOYD0DhCzmVkKNme"
+        "name": "Tvameva Mata Cha Pita Tvameva",
+        "url": "https://open.spotify.com/album/34WWbToLqZuq4PIVtVQmiJ"
       },
       "artists": [
         {
-          "name": "Snatam Kaur",
-          "url": "https://open.spotify.com/artist/6NvMFz8onERoCM6bKjTASJ"
+          "name": "Sanatana Bharat",
+          "url": "https://open.spotify.com/artist/1sXo5MDxuXxF3Svq3v0HFW"
+        },
+        {
+          "name": "Upadhyay",
+          "url": "https://open.spotify.com/artist/0xkzavIlPS4PUtvkfIm6w6"
+        },
+        {
+          "name": "Amrita Chaturvedi",
+          "url": "https://open.spotify.com/artist/15L5cGvj9QNJicO6rVVKze"
         }
       ],
-      "duration_ms": 475826,
-      "name": "Mul Mantra",
-      "url": "https://open.spotify.com/track/65x8PLeBCisLJVSibyXemB"
+      "duration_ms": 806844,
+      "name": "Tvameva Mata Cha Pita Tvameva",
+      "url": "https://open.spotify.com/track/6ApbR2J85fA6TbhOTZWry4"
     },
     {
       "added_at": "2026-12-10 03:29:55",
@@ -783,26 +791,18 @@
     {
       "added_at": "2026-12-10 03:29:55",
       "album": {
-        "name": "Tvameva Mata Cha Pita Tvameva",
-        "url": "https://open.spotify.com/album/34WWbToLqZuq4PIVtVQmiJ"
+        "name": "Anand (Bliss)",
+        "url": "https://open.spotify.com/album/0gbuTZhOYD0DhCzmVkKNme"
       },
       "artists": [
         {
-          "name": "Sanatana Bharat",
-          "url": "https://open.spotify.com/artist/1sXo5MDxuXxF3Svq3v0HFW"
-        },
-        {
-          "name": "Upadhyay",
-          "url": "https://open.spotify.com/artist/0xkzavIlPS4PUtvkfIm6w6"
-        },
-        {
-          "name": "Amrita Chaturvedi",
-          "url": "https://open.spotify.com/artist/15L5cGvj9QNJicO6rVVKze"
+          "name": "Snatam Kaur",
+          "url": "https://open.spotify.com/artist/6NvMFz8onERoCM6bKjTASJ"
         }
       ],
-      "duration_ms": 806844,
-      "name": "Tvameva Mata Cha Pita Tvameva",
-      "url": "https://open.spotify.com/track/6ApbR2J85fA6TbhOTZWry4"
+      "duration_ms": 475826,
+      "name": "Mul Mantra",
+      "url": "https://open.spotify.com/track/65x8PLeBCisLJVSibyXemB"
     },
     {
       "added_at": "2026-12-10 03:29:55",
@@ -1023,22 +1023,6 @@
     {
       "added_at": "2026-12-10 03:29:55",
       "album": {
-        "name": "Radha Gayatri Mantra",
-        "url": "https://open.spotify.com/album/1YclhxXl0KxiRirfCpe0XC"
-      },
-      "artists": [
-        {
-          "name": "Madhura Kumbhar",
-          "url": "https://open.spotify.com/artist/3q0ggfvzCytxP87t7iQ5kt"
-        }
-      ],
-      "duration_ms": 1458206,
-      "name": "Radha Gayatri Mantra",
-      "url": "https://open.spotify.com/track/4bEFprglnmUAU8cvrZMTv6"
-    },
-    {
-      "added_at": "2026-12-10 03:29:55",
-      "album": {
         "name": "Maha Mritunjay Mantra",
         "url": "https://open.spotify.com/album/33n1vZq8hq2yOwm6nk1Rwm"
       },
@@ -1055,6 +1039,22 @@
       "duration_ms": 1032000,
       "name": "Maha Mritunjay Mantra",
       "url": "https://open.spotify.com/track/2VPMBwthYsmETrZ6WGsPcD"
+    },
+    {
+      "added_at": "2026-12-10 03:29:55",
+      "album": {
+        "name": "Radha Gayatri Mantra",
+        "url": "https://open.spotify.com/album/1YclhxXl0KxiRirfCpe0XC"
+      },
+      "artists": [
+        {
+          "name": "Madhura Kumbhar",
+          "url": "https://open.spotify.com/artist/3q0ggfvzCytxP87t7iQ5kt"
+        }
+      ],
+      "duration_ms": 1458206,
+      "name": "Radha Gayatri Mantra",
+      "url": "https://open.spotify.com/track/4bEFprglnmUAU8cvrZMTv6"
     },
     {
       "added_at": "2026-12-10 03:29:55",
@@ -1331,18 +1331,26 @@
     {
       "added_at": "2026-12-10 03:29:55",
       "album": {
-        "name": "Gayatri Mantra 108 Times",
-        "url": "https://open.spotify.com/album/6ownMtjFdSqL4USFMfzqul"
+        "name": "Ram Naam Chanting",
+        "url": "https://open.spotify.com/album/2a3szoALUteejLabQS39M1"
       },
       "artists": [
         {
-          "name": "Amit Sawant",
-          "url": "https://open.spotify.com/artist/1Vd1MrlSSOKlCG1nL3amJj"
+          "name": "Palak Sharma",
+          "url": "https://open.spotify.com/artist/4NO7tLuZuP8T3KfvGUYtuG"
+        },
+        {
+          "name": "JusKeys",
+          "url": "https://open.spotify.com/artist/3WOftlTipq4ezwzR72Pkwc"
+        },
+        {
+          "name": "Traditional",
+          "url": "https://open.spotify.com/artist/1U5zgr455OGyIkLNXvDdrf"
         }
       ],
-      "duration_ms": 3390400,
-      "name": "Gayatri Mantra 108 Times",
-      "url": "https://open.spotify.com/track/20PZKyB4QLEMgAkbAHnzFX"
+      "duration_ms": 1081463,
+      "name": "Ram Naam Chanting",
+      "url": "https://open.spotify.com/track/0Ardq6W5vPAttUuQR2WGt2"
     }
   ],
   "unique_name": "Magical Mantras",
